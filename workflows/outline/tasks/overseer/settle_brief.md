@@ -5,7 +5,8 @@ The context of the task lists under `points` each point where the sources differ
 
 Each point gets one of two rulings:
 
-- `change-brief`: the sources are right. Change `content/<story>/.plan/brief.md` first, then write the ruling.
+- `change-brief`: the sources are right. Change the brief first, `brief.md` and where it holds the change also
+  `brief.yaml`, then write the ruling.
 - `keep-brief`: the brief stays as it is. The reason says why. Where the brief already tells what the point
   asks for, this is the ruling, and the reason names the place in the brief.
 

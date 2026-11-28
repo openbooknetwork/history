@@ -1,7 +1,7 @@
 # Agree the brief
 
-The brief, `content/<story>/.plan/brief.md`, is agreed as it stands now: its sections, what each tells, its
-battles and its page counts. Every point against it is settled by now.
+The brief, `brief.md` and `brief.yaml` in `content/<story>/.plan/`, is agreed as it stands now: its sections, what
+each tells, its battles and its page counts. Every point against it is settled by now.
 
 Who agrees:
 
@@ -18,5 +18,5 @@ brief:
   agreed: <the value of `brief` in the context>
 ```
 
-Keep the other parts of the file. A change of the brief after this asks for the agreement again, with a new
-value.
+Keep the other parts of the file. A change of either file of the brief after this asks for the agreement
+again, with a new value.

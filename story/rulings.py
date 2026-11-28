@@ -9,7 +9,9 @@ with its reason. A person writes them, or the agent that stands in for one.
         ruling: change-brief  # or keep-brief
         reason: Verneuil reads wrongly without the victory the Dauphin's army had won.
     brief:
-      agreed: 3f9a1c...       # what stands for brief.md as it was agreed
+      agreed: 3f9a1c...       # what stands for the brief as it was agreed
+    page-lists:
+      agreed: 7c1e02...       # what stands for the page lists as they were agreed
 """
 
 import yaml
@@ -49,7 +51,8 @@ class Rulings:
         }
         return [point for point in points if point not in settled]
 
-    def agrees(self, brief):
-        """True when the brief as it is now is the one that was agreed. `brief` is what stands for the file."""
-        agreed = self.read().get("brief")
-        return bool(brief) and isinstance(agreed, dict) and agreed.get("agreed") == brief
+    def agrees(self, value, part="brief"):
+        """True when a part of the story as it is now is the one that was agreed: the brief, or the page lists
+        under `page-lists`. `value` is what stands for the part as it is now."""
+        agreed = self.read().get(part)
+        return bool(value) and isinstance(agreed, dict) and agreed.get("agreed") == value

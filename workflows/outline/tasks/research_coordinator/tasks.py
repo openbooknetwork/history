@@ -6,8 +6,9 @@ the work of a task is in the markdown file of this folder that has the task's na
 `find-articles`. The context of the task's signal names it, and Winslow shows the files as the docs of each task.
 """
 
+from story.constraints import BriefWritten
+
 from ...constraints import ArticlesFetched, ArticlesListed, ReferencesFetched, ReferencesListed
-from ...disk import sections, written
 from ..base import OutlineTask
 
 
@@ -15,10 +16,8 @@ class FindArticles(OutlineTask):
     """The Wikipedia articles of the story are found and listed in `wikipedia.urls`."""
 
     groups = "research-coordinator"
-
-    def can_check(self):
-        self.block_if(not written(self.story / ".plan" / "brief.md"), "the story has no brief yet")
-        return True
+    dependencies = "write-brief"
+    checkability_constraints = BriefWritten
 
     def check(self):
         found, least = len(self.wikipedia.addresses), self.wikipedia.least
@@ -87,8 +86,7 @@ class WriteSourceMap(OutlineTask):
     checkability_constraints = (ArticlesListed, ArticlesFetched, ReferencesListed, ReferencesFetched)
 
     def check(self):
-        brief = sections(self.story / ".plan" / "brief.md")
-        lacks = self.source_map.summary(brief, self.wikipedia.files + self.references.files)
+        lacks = self.source_map.summary(self.brief.sections, self.wikipedia.files + self.references.files)
         if lacks:
             self.require_action(f"the source map lacks: {lacks}", context={"instructions": self.instructions})
         return True

@@ -14,7 +14,7 @@ import requests
 import yaml
 from pypdf import PdfReader
 
-from .disk import addresses
+from story.disk import addresses
 
 ADDRESS = re.compile(r"^https?://([a-z-]+)\.wikipedia\.org/wiki/([^?#]+)")
 REDIRECT = re.compile(

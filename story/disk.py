@@ -1,10 +1,10 @@
-"""What the tasks of the outline read from the disk."""
+"""What the tasks read from the disk."""
 
-import hashlib
 import re
 from pathlib import Path
 
-CONTENT = Path(__file__).resolve().parents[2] / "content"
+ROOT = Path(__file__).resolve().parents[1]
+CONTENT = ROOT / "content"
 
 
 def written(file):
@@ -21,12 +21,8 @@ def addresses(file):
 
 
 def sections(brief):
-    """The sections a brief names, each as `<number> <id>`: its headings `### 010 macedon-rising, ...`."""
+    """The sections a brief tells, each as `<number> <id>`: its headings `### 010 macedon-rising, ...`."""
     if not brief.is_file():
         return []
     return [f"{number} {name}" for number, name in re.findall(r"^### (\d{3}) ([a-z0-9-]+)", brief.read_text(), re.M)]
 
-
-def digest(file):
-    """What stands for the file as it is now: it changes with any change of the file. Nothing where there is none."""
-    return hashlib.sha256(file.read_bytes()).hexdigest() if file.is_file() else None

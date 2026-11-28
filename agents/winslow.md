@@ -9,6 +9,10 @@ when each is done.
 Your tasks are the ones in the group named after your role. Your dispatch names the story and the Winslow
 session. `apply_filter` with the session and the query `!g <your role>` gives the keys of your tasks.
 
+Where your dispatch also names a section, a battle or a page, your role has one task for each of them, and yours
+are the ones with that value. `roster` with the session gives every task its `key`, its `groups` and its
+`parameters`: take the tasks of your group whose parameters are the ones your dispatch names.
+
 ## The two calls
 
 - **`check_tasks` looks.** Winslow reads the story's folder and says, for each task, whether its work is done.

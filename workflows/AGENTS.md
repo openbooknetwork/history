@@ -15,7 +15,9 @@ rules of a task. This file adds what holds for this repository alone.
 - `tasks/base.py` holds what every task of the workflow has, such as the story's folder.
 - `constraints.py` holds the rules that two or more tasks share.
 - A class or a function that reads the story's folder sits beside these, in a file of its own: `sources.py`,
-  `sourcemap.py`, `disk.py`.
+  `sourcemap.py`.
+- What two workflows share is in the package `story/` at the root of the repository, imported by its name:
+  `from story.brief import Brief`. A workflow cannot import from another workflow.
 
 ## Roles
 

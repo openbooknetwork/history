@@ -1,14 +1,30 @@
-"""The tasks of the overseer: `!g overseer` selects them. They are the points where the outline waits for a
-ruling. A person gives it, or the agent that stands in for one, and `.plan/rulings.yaml` keeps it with its reason.
+"""The tasks of the overseer: `!g overseer` selects them. They are the brief, and the points where the outline
+waits for a ruling. A person gives it, or the agent that stands in for one, and `.plan/rulings.yaml` keeps it with
+its reason.
 
 A task without `run` asks for the action until the ruling is on the disk. `slice-brief` has a `run`: the overseer
 only starts it. How to do the work of a task is in the markdown file of this folder that has the task's name.
 """
 
-from ...constraints import BriefSliced, SourceMapWritten
-from ...disk import digest, written
+from story.constraints import BriefAgreed, BriefSliced, BriefWritten
+from story.disk import written
+
+from ...constraints import SourceMapWritten
 from ..base import OutlineTask
 from ..research_coordinator.tasks import WriteSourceMap
+
+
+class WriteBrief(OutlineTask):
+    """The brief is written: `.plan/brief.md` says what the story is and what each section tells, and
+    `.plan/brief.yaml` lists the sections with what each is sized for. The two agree."""
+
+    groups = "overseer"
+
+    def check(self):
+        lacks = self.brief.summary()
+        if lacks:
+            self.require_action(f"the brief lacks: {lacks}", context={"instructions": self.instructions})
+        return True
 
 
 class AgreeCoverage(OutlineTask):
@@ -51,7 +67,7 @@ class AgreeBrief(OutlineTask):
 
     groups = "overseer"
     dependencies = (AgreeCoverage, SettleBrief)
-    checkability_constraints = SourceMapWritten
+    checkability_constraints = (BriefWritten, SourceMapWritten)
 
     def can_check(self):
         sections = self.rulings.unruled(self.source_map.thin)
@@ -62,7 +78,7 @@ class AgreeBrief(OutlineTask):
         return True
 
     def check(self):
-        brief = digest(self.story / ".plan" / "brief.md")
+        brief = self.brief.digest
         if not self.rulings.agrees(brief):
             self.require_action(
                 "the brief as it stands is not agreed in .plan/rulings.yaml",
@@ -76,11 +92,7 @@ class WriteRules(OutlineTask):
 
     groups = "overseer"
     dependencies = AgreeBrief
-
-    def can_check(self):
-        agreed = self.rulings.agrees(digest(self.story / ".plan" / "brief.md"))
-        self.block_if(not agreed, "the brief as it stands is not agreed")
-        return True
+    checkability_constraints = BriefAgreed
 
     def check(self):
         if not written(self.story / ".plan" / "rules.md"):
@@ -95,12 +107,8 @@ class SliceBrief(OutlineTask):
     groups = "overseer"
     dependencies = AgreeBrief
     success_constraints = BriefSliced
+    runnability_constraints = BriefAgreed
     populate_missing_context = True
-
-    def can_run(self):
-        agreed = self.rulings.agrees(digest(self.story / ".plan" / "brief.md"))
-        self.block_if(not agreed, "the brief as it stands is not agreed")
-        return True
 
     def run(self):
         self.brief.write()

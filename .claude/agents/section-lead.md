@@ -21,7 +21,7 @@ Read these first:
 
 - `agents/report.md` in full: the channels, the dispatch form, the fault list and the fix log.
 - On a story that has the folder `.plan/log/`: `agents/log.md`, and "Reports" in `agents/overseer.md`. There
-  your agents end with one line, and `node scripts/next.mjs <story> <section>` says what is still to do: you do
+  your agents end with one line, and `python3 flows/storylog.py open <story> <section>` says what is still to do: you do
   not report while it lists anything.
 - "Whose work it is", "Dispatches", "Managers" and "When something changes upstream" in `agents/overseer.md`.
   They hold for you as they hold for the overseer.

@@ -1,5 +1,5 @@
 // PostToolUse on Edit, Write and Bash. Writes each change of a story's file to the story's log as an `edit` event
-// (scripts/fault.mjs, improvements-spec.md), so no agent types the record of a change. A story is on the log once
+// (flows/storylog.py, improvements-spec.md), so no agent types the record of a change. A story is on the log once
 // its .plan/log folder exists: for any other story this does nothing.
 //   Edit   the file, with the old and the new text as the tool was given them
 //   Write  the file, as written whole
@@ -13,12 +13,11 @@
 import fs from 'fs';
 import path from 'path';
 import crypto from 'crypto';
-import { input, role, place } from './lib.mjs';
-import { append, onLog } from '../scripts/fault.mjs';
+import { input, run, place, onLog, logged } from './lib.mjs';
 import { kindOf } from '../scripts/pipeline.mjs';
 
 const hook = input(), t = hook.tool_input ?? {};
-const who = hook.agent_id ? role(hook.agent_type) : 'main', agent = hook.agent_id ?? 'main';
+const me = run(hook), who = me?.role ?? 'main', agent = me?.id ?? 'main';
 const CUT = 4000;
 const cut = s => { s = String(s ?? ''); return s.length > CUT ? `${s.slice(0, CUT)}… (${s.length} characters)` : s; };
 const TEXT = /\.(md|ya?ml|json|geojson|[cm]?js|urls|txt)$/;
@@ -54,8 +53,8 @@ if (hook.tool_name === 'Edit' || hook.tool_name === 'Write') {
   const p = place(String(t.file_path ?? ''));
   if (!p || !onLog(p.dir)) process.exit(0);
   const rel = path.relative(process.cwd(), path.resolve(t.file_path)), at = stamp(rel);
-  append(p.dir, p.section, { type: 'edit', agent, role: who, file: rel, mtime: at?.[0] ?? null,
-    ...(hook.tool_name === 'Edit' ? { old: cut(t.old_string), new: cut(t.new_string), ...(t.replace_all ? { all: true } : {}) } : { whole: true, ...(hook.tool_response?.type === 'create' ? { created: true } : {}) }) });
+  logged(p.story, [{ section: p.section, type: 'edit', agent, role: who, file: rel, mtime: at?.[0] ?? null,
+    ...(hook.tool_name === 'Edit' ? { old: cut(t.old_string), new: cut(t.new_string), ...(t.replace_all ? { all: true } : {}) } : { whole: true, ...(hook.tool_response?.type === 'create' ? { created: true } : {}) }) }]);
   const m = load(p.story); if (m) { m[rel] = at; save(p.story, m); }
   process.exit(0);
 }
@@ -64,12 +63,13 @@ if (hook.tool_name === 'Bash') {
   const stories = [];
   (function find(dir, depth) { for (const e of fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }) : []) { if (!e.isDirectory() || e.name.startsWith('.')) continue; const full = path.join(dir, e.name); if (fs.existsSync(path.join(full, 'story.yaml'))) { if (onLog(full)) stories.push([e.name, full]); } else if (depth < 2) find(full, depth + 1); } })('content', 0);
   for (const [story, dir] of stories) {
-    const was = load(story), now = walk(dir, was);
+    const was = load(story), now = walk(dir, was), found = [];
     if (was) for (const [rel, at] of Object.entries(now)) {
       if (was[rel] && was[rel][2] === at[2]) continue;          // written again with what it held: no change
       const p = place(rel);
-      append(dir, p?.section ?? null, { type: 'edit', agent, role: who, file: rel, mtime: at[0], whole: true, by: 'command', hash: at[2], ...(was[rel] ? { was: was[rel][2] ?? null } : { created: true }), ...(p && generated(p, rel) ? { generated: true } : {}) });
+      found.push({ section: p?.section ?? null, type: 'edit', agent, role: who, file: rel, mtime: at[0], whole: true, by: 'command', hash: at[2], ...(was[rel] ? { was: was[rel][2] ?? null } : { created: true }), ...(p && generated(p, rel) ? { generated: true } : {}) });
     }
+    logged(story, found);
     save(story, now);
   }
 }

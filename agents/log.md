@@ -42,18 +42,18 @@ A fault is an edit and its reason. You owe a reason for each edit you make as a 
 edit to a file that is not your own work.
 
 ```
-node scripts/fault.mjs why <story> <section> --by <your role>
-node scripts/fault.mjs why <story> <section> --by <your role> <edit id> ... --severity <wrong|weak|taste>
+python3 flows/storylog.py why <story> <section> --by <your role>
+python3 flows/storylog.py why <story> <section> --by <your role> <edit id> ... --severity <wrong|weak|taste>
                            --kind <kind> --source "<the line of the source it rests on, with its file>"
 ```
 
 Where you have more than two reasons to give, write them all to one file and give them in one call:
 
 ```
-node scripts/fault.mjs why <story> <section> --by <your role> --from <a file in your scratchpad>
+python3 flows/storylog.py why <story> <section> --by <your role> --from <a file in your scratchpad>
 ```
 
-The file is a YAML list, an entry a reason: `edits` with the ids, `severity`, `kind`, `source`, and `claim` and
+The file is a JSON list, an entry a reason: `edits` with the ids, `severity`, `kind`, `source`, and `claim` and
 `introduced` where you can tell. Nothing is written unless every entry is right, and the answer names each
 problem, so you fix the file and send it again.
 
@@ -68,7 +68,7 @@ that made the fault, where you can tell.
 Work you cannot do from where you stand goes to its owner. A decision that is the user's goes to `user`.
 
 ```
-node scripts/fault.mjs ask <story> <section> --by <your role> --for <role|user> --what "<what must change>"
+python3 flows/storylog.py ask <story> <section> --by <your role> --for <role|user> --what "<what must change>"
                            [--file <path>] [--source "<line>"] [--severity <s>]
 ```
 
@@ -77,13 +77,13 @@ a rule or the sources let you answer it, answer it and go on.
 
 ## Answer an ask
 
-- An ask of your list that you did: `node scripts/fault.mjs reply <story> <ask id> --by <your role> done`.
+- An ask of your list that you did: `python3 flows/storylog.py reply <story> <ask id> --by <your role> done`.
 - One you will not do: `... declined --why "<the reason>"`.
 - As a checker, an ask of yours that its owner answered: `... agreed`, or `... again --why "<what is still wrong>"`.
 
 ## End
 
-Run `node scripts/fault.mjs line <story> <section> --by <your role>` and end with the line it prints, alone:
+Run `python3 flows/storylog.py line <story> <section> --by <your role>` and end with the line it prints, alone:
 
 ```
 ok 1 0

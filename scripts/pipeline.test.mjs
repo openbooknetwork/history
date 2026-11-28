@@ -7,7 +7,7 @@ import fs from 'fs';
 import path from 'path';
 import { spawnSync } from 'child_process';
 import { fileURLToPath } from 'url';
-import { PIPELINE, VIEWS, KINDS, NEEDS, viewName, graph, waves } from './pipeline.mjs';
+import { PIPELINE, VIEWS, KINDS, viewName } from './pipeline.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), root = path.join(here, '..');
 const units = Object.entries(PIPELINE).flatMap(([role, tasks]) => Object.entries(tasks).map(([task, e]) => [role, task, e]));
@@ -65,39 +65,6 @@ test('no start-up list passes its budget', { skip: !built && `${STORY} is not in
   }
 });
 
-test('each need names a first run of the table, and the needs of the whole pipeline go round in no circle', () => {
-  for (const [id, needs] of Object.entries(NEEDS)) for (const x of [id, ...needs]) {
-    const [role, task] = x.split('.');
-    assert.ok(PIPELINE[role]?.[task], `${id} names ${x}, which is no task of the table`);
-    assert.ok(!['fix', 'recheck'].includes(task), `${x}: a fix and a recheck are the gate's, and have no needs`);
-  }
-  const steps = [...new Set(units.map(([, , e]) => e.step))];
-  const order = waves(graph({ steps, scopes: ['all', 'section', 'battle'], battles: ['b'] })).flat();
-  assert.equal(order.length, Object.keys(NEEDS).length);
-  for (const [id, needs] of Object.entries(NEEDS)) for (const n of needs)
-    assert.ok(order.findIndex(x => x.startsWith(n)) < order.findIndex(x => x.startsWith(id)), `${id} comes before ${n}`);
-});
-
-test('a section\'s build starts with the drawing, and its fact check waits for the texts, the images and each battle', () => {
-  const nodes = graph({ battles: ['a', 'b'] }), by = Object.fromEntries(nodes.map(n => [n.id, n]));
-  assert.deepEqual(waves(nodes)[0], ['cartographer.draw']);
-  assert.deepEqual(by['fact-checker.check'].needs, ['section-writer.write', 'image-finder.find', 'battle-auditor.audit:a', 'battle-auditor.audit:b']);
-  assert.deepEqual(by['battle-auditor.audit:b'].needs, ['battle-implementor.build:b']);
-  assert.deepEqual(graph().find(n => n.id === 'fact-checker.check').needs, ['section-writer.write', 'image-finder.find']);
-});
-
-test('needs that go round in a circle are an error that names the circle', () => {
-  const nodes = [{ id: 'a', needs: ['c'] }, { id: 'b', needs: ['a'] }, { id: 'c', needs: ['b'] }, { id: 'd', needs: [] }];
-  assert.throws(() => waves(nodes), /circle.*a -> c -> b -> a/);
-});
-
-test('a task that runs a page each is a node for each page, and what needs it waits for them all', () => {
-  const nodes = graph({ pages: ['a', 'b'] }), by = Object.fromEntries(nodes.map(n => [n.id, n]));
-  assert.deepEqual(by['fact-checker.check:a'].needs, ['section-writer.write', 'image-finder.find']);
-  assert.equal(by['fact-checker.check:b'].page, 'b');
-  assert.deepEqual(by['section-reviewer.review'].needs, ['fact-checker.check:a', 'fact-checker.check:b']);
-  assert.ok(!by['fact-checker.check']);
-});
 
 test('a start-up list cut to a page holds that page\'s passages, files, card and captions, and no other page\'s', () => {
   const r = spawnSync('node', [path.join(here, 'brief.mjs'), 'joan-of-arc', 'fact-checker', '050', '--task', 'check', '--pages', 'paris'], { cwd: root, encoding: 'utf8' });

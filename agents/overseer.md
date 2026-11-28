@@ -142,14 +142,14 @@ too:
   `stale`.
 - **On a commit.** Inside an agent, `git commit -a` and `git add -A` are refused.
 
-`/story-pipeline:section` builds one section as a workflow, for a story on the log. It holds no order of its
-own. `NEEDS` in `scripts/pipeline.mjs` says which tasks each first run is made from, and
-`node scripts/order.mjs <story> <section>` prints the order that follows, and names the circle where the needs
-go round in one. The workflow starts each task the moment the tasks it needs have ended. As each checker ends,
-and once more at the end, it asks the gate, `node scripts/next.mjs <story> <section>`, and dispatches each fix
-and each recheck the gate lists, until it lists none. It rules on nothing: it returns the gate's last list, and
-the section's lead rules on the lines `rule`, `agree` and `why` that are left in it. To change the order of the
-work, change `NEEDS`, and nothing else.
+`flows/section.sh <story> <section>` builds one section, for a story on the log, with the Winslow workflow of
+`flows/build`. The order of the work is the `dependencies` of the tasks in `flows/build/tasks.py`, and nothing
+else holds it. Each task is the work of one role, done by a session of its own, and what is left of it is read
+from the story's log: a first run where there is none, a fix where the role has open asks, and a recheck where
+a task the checker depends on has run after it. So a second run of the workflow does only what is left, and
+the script runs it again while a run did some work. It rules on nothing: the task `rulings` shows the lines
+`rule`, `agree` and `why` that are left, for the section's lead or the user to answer.
+To change the order of the work, change those `dependencies`.
 
 ## Lean by default
 
@@ -319,7 +319,7 @@ its handoff and ends, and a fresh one takes over.
 **A story on the log** (`agents/log.md`). An agent ends with one line, such as `ok 1 0`: its result, the asks
 still open of its and for it, and the asks that wait for a ruling. Its report is made from the log and saved to
 `reports/` as before, and you read it only where the line is not `ok 0 0`. Before you close a step, and before a
-section's lead reports, run `node scripts/next.mjs <story> [section]`: it lists every owner with open asks, every
+section's lead reports, run `python3 flows/storylog.py open <story> [section]`: it lists every owner with open asks, every
 checker in whose files somebody else changed something since it last looked, every ask that waits for you, and
 every edit that owes its reason. Dispatch what it lists and rule on what waits. A section, and the story, is
 done when it prints that nothing is left, and not before.

@@ -1,4 +1,4 @@
-// Tests of the log of a story's build: the hooks that write to it and the views made from it (scripts/fault.mjs,
+// Tests of the log of a story's build: the hooks that write to it and the views made from it (flows/storylog.py,
 // hooks/capture.mjs, hooks/agent-end.mjs), on a small made-up story in a temporary folder.
 // Run from the repo root: node --test scripts/
 import test from 'node:test';
@@ -22,7 +22,7 @@ function story({ log = true } = {}) {
   return { cwd, put };
 }
 const run = (cwd, script, args = [], stdin = undefined) => { const r = spawnSync('node', [path.join(root, script), ...args], { cwd, encoding: 'utf8', input: stdin }); return { status: r.status, out: `${r.stdout}${r.stderr}`.trim() }; };
-const fault = (cwd, ...args) => run(cwd, 'scripts/fault.mjs', args);
+const fault = (cwd, ...args) => { const r = spawnSync('python3', [path.join(root, 'flows', 'storylog.py'), ...args], { cwd, encoding: 'utf8' }); return { status: r.status, out: `${r.stdout}${r.stderr}`.trim() }; };
 const hook = (cwd, name, input) => run(cwd, `hooks/${name}.mjs`, [], JSON.stringify(input));
 const lines = cwd => { const d = path.join(cwd, 'content', A, '.plan', 'log'); return fs.existsSync(d) ? fs.readdirSync(d).flatMap(n => fs.readFileSync(path.join(d, n), 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l))) : []; };
 const edit = (cwd, role, file, old, now, id = 'a1') => hook(cwd, 'capture', { hook_event_name: 'PostToolUse', tool_name: 'Edit', agent_id: id, agent_type: role, tool_input: { file_path: path.join(cwd, file), old_string: old, new_string: now } });
@@ -140,23 +140,22 @@ test('every reason of a run goes in with one call from a file, and nothing is wr
   const { cwd, put } = story();
   edit(cwd, 'fact-checker', TEXT, '8 May', '7 May'); edit(cwd, 'fact-checker', TEXT, 'Alpha', 'Alfa'); edit(cwd, 'fact-checker', TEXT, 'Beta', 'Bета');
   const ids = lines(cwd).filter(e => e.type === 'edit').map(e => e.id);
-  put('why.yaml', `- edits: [${ids[0]}, nope12]\n  severity: wrong\n  kind: date\n  source: "a.txt: 7 May"\n- edits: [${ids[1]}]\n  severity: big\n  kind: name\n`);
-  const bad = fault(cwd, 'why', A, '020', '--by', 'fact-checker', '--from', 'why.yaml');
+  put('why.json', JSON.stringify([{ edits: [ids[0], 'nope12'], severity: 'wrong', kind: 'date', source: 'a.txt: 7 May' }, { edits: [ids[1]], severity: 'big', kind: 'name' }]));
+  const bad = fault(cwd, 'why', A, '020', '--by', 'fact-checker', '--from', 'why.json');
   assert.equal(bad.status, 2);
   assert.match(bad.out, /nothing was written/); assert.match(bad.out, /entry 1: no edit has the id nope12/);
   assert.match(bad.out, /entry 2: severity is wrong, weak or taste/); assert.match(bad.out, /entry 2: kind and source are both needed/);
   assert.equal(lines(cwd).filter(e => e.type === 'why').length, 0);
-  put('why.yaml', `- edits: [${ids[0]}, ${ids[1]}]\n  severity: wrong\n  kind: date\n  source: "a.txt: 7 May"\n- edits: [${ids[2]}]\n  severity: taste\n  kind: name\n  source: "b.txt: Beta"\n`);
-  const good = fault(cwd, 'why', A, '020', '--by', 'fact-checker', '--from', 'why.yaml');
+  put('why.json', JSON.stringify([{ edits: [ids[0], ids[1]], severity: 'wrong', kind: 'date', source: 'a.txt: 7 May' }, { edits: [ids[2]], severity: 'taste', kind: 'name', source: 'b.txt: Beta' }]));
+  const good = fault(cwd, 'why', A, '020', '--by', 'fact-checker', '--from', 'why.json');
   assert.equal(good.status, 0); assert.match(good.out, /2 reasons written for 3 edits. 0 of fact-checker's edits in 020 still owe a why/);
 });
 
 test('two agents of one role work side by side: each owes the reasons of its own edits alone', async () => {
   const { cwd } = story();
   edit(cwd, 'fact-checker', TEXT, '8 May', '7 May', 'one'); edit(cwd, 'fact-checker', TEXT, 'Alpha', 'Alfa', 'two');
-  const { events, unexplained } = await import('./fault.mjs');
-  const all = events(path.join(cwd, 'content', A));
-  assert.equal(unexplained(all, 'fact-checker', '020').length, 2);
-  assert.deepEqual(unexplained(all, 'fact-checker', '020', 'one').map(e => e.new), ['7 May']);
-  assert.deepEqual(unexplained(all, 'fact-checker', '020', 'two').map(e => e.new), ['Alfa']);
+  const owed = agent => JSON.parse(fault(cwd, 'run', A, '020', '--by', 'fact-checker', ...(agent ? ['--agent', agent] : [])).out).owed;
+  assert.equal(owed(), 2);
+  assert.equal(owed('one'), 1);
+  assert.equal(owed('two'), 1);
 });

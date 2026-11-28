@@ -1,0 +1,31 @@
+# Workflows
+
+The workflows of this folder are Winslow workflows. Before you write or change one, read
+https://winslow-workflow.org/agent-guide/ in full: it says which part of Winslow serves each need, and the
+rules of a task. This file adds what holds for this repository alone.
+
+## Layout
+
+- One folder for each workflow: `outline/`.
+- `workflow.py` holds the workflow and its options. A story is the option `story`, its folder name.
+- `tasks/` holds one folder for each role, named after it: `tasks/research_coordinator/`. Its `tasks.py` holds
+  the role's tasks. Beside it, the markdown file that has a task's name says how to do its work:
+  `find_articles.md` for the task `find-articles`. The task's signal names that file in its context, and
+  Winslow shows the files of the folder as the docs of each task.
+- `tasks/base.py` holds what every task of the workflow has, such as the story's folder.
+- `constraints.py` holds the rules that two or more tasks share.
+- A class or a function that reads the story's folder sits beside these, in a file of its own: `sources.py`,
+  `sourcemap.py`, `disk.py`.
+
+## Roles
+
+- A task belongs to the role that does it, and its group is that role: `groups = "research-coordinator"`.
+  An agent finds its tasks with the filter `!g <role>`.
+- Work the agent does itself is a task without `run`. Work the agent only starts, such as a fetch, is a task
+  with `run`. Both carry the role's group.
+
+## What a rule finds missing
+
+A shared rule gives a count as its reason. It gives the things counted as the context only to a task that
+sets `populate_missing_context = True`: the task whose agent acts on them. A task the rule only blocks gets
+the count alone.

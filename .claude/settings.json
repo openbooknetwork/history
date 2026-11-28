@@ -80,6 +80,17 @@
           }
         ]
       }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR\"/hooks/agent-end.mjs",
+            "timeout": 120
+          }
+        ]
+      }
     ]
   }
 }

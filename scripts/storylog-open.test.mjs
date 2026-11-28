@@ -1,4 +1,4 @@
-// Tests of the gate of a section, scripts/next.mjs, on a small made-up story in a temporary folder.
+// Tests of what is still open in a section, `python3 flows/storylog.py open`, on a small made-up story in a temporary folder.
 // Run from the repo root: node --test scripts/
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -17,8 +17,8 @@ function story() {
   return cwd;
 }
 const run = (cwd, script, args, stdin) => { const r = spawnSync('node', [path.join(root, script), ...args], { cwd, encoding: 'utf8', input: stdin }); return { status: r.status, out: `${r.stdout}${r.stderr}`.trim() }; };
-const fault = (cwd, ...args) => run(cwd, 'scripts/fault.mjs', args);
-const next = cwd => run(cwd, 'scripts/next.mjs', [A, '020']);
+const fault = (cwd, ...args) => { const r = spawnSync('python3', [path.join(root, 'flows', 'storylog.py'), ...args], { cwd, encoding: 'utf8' }); return { status: r.status, out: `${r.stdout}${r.stderr}`.trim() }; };
+const next = cwd => fault(cwd, 'open', A, '020');
 const edit = (cwd, role, file, old, now) => run(cwd, 'hooks/capture.mjs', [], JSON.stringify({ tool_name: 'Edit', agent_id: 'a1', agent_type: role, tool_input: { file_path: path.join(cwd, file), old_string: old, new_string: now } }));
 
 test('a section with nothing in its log is done', () => {

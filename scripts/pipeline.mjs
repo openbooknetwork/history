@@ -10,13 +10,6 @@
 //   makes    the kinds of file a maker owns: a change it makes to one needs no reason
 //   settles  the kinds of file a checker has the last word on. Each kind has one checker, and a change to a file
 //            of that kind by anybody else is that checker's to look at again.
-//   needs    the tasks whose work this one is made from, each as "role.task": it starts once they have ended.
-//            Only the first run of a piece of work has needs. A fix, a recheck and a manager's run have none:
-//            scripts/next.mjs lists a fix and a recheck from the log, and a manager's run is its team's tasks.
-//            `NEEDS` below holds them in one place, and `graph` and `waves` make the order from them.
-//   per      `page` where the first run is one agent for each page of the section, side by side, each with the
-//            passages, the built files and the captions of its page alone: a start-up list a fifth of the
-//            section's, sent again on every turn
 //   reads    the views the agent gets as it starts, by name, and nothing else
 //   budget   the most those views may hold with the role's definition, in thousands of tokens
 //            The budgets are set with the story's sources fetched: where they are not on the machine, the passages hold
@@ -109,7 +102,7 @@ export const PIPELINE = {
   'fact-checker': {
     'plan-check': section('checker', 'plan-check', { settles: ['plan'],
       reads: [...START, 'names', 'passages', 'plan:pages', 'plan:map', 'plan:text', 'plan:battles', 'decisions', 'asks'], budget: 160 }),
-    check: section('checker', 'facts', { per: 'page', settles: ['texts', 'captions', 'cards'],
+    check: section('checker', 'facts', { settles: ['texts', 'captions', 'cards'],
       reads: [...START, 'names', 'passages', 'plan:pages', 'plan:text', 'plan:battles', 'built', 'images', 'captions', 'decisions', 'asks'], budget: 170 }),
     recheck: section('checker', 'facts', { settles: ['texts', 'captions', 'cards'],
       reads: [...START, 'built', 'images', 'captions', 'asks', 'since'], budget: 35 }),
@@ -165,83 +158,6 @@ Object.assign(PIPELINE, {
     recheck: wide('checker', 'story', 'all', { settles: [], reads: [...WIDE, 'since'], budget: 210 }),
   },
 });
-
-// The order of the work, as what each first run is made from. Nothing else says what runs before what:
-// workflows/section.js and `node scripts/order.mjs` both follow this. A need of a battle's task, by a section's
-// task, is a need of each battle of the section that has phases, and of none where it has no such battle.
-export const NEEDS = {
-  'research-coordinator.survey': [],
-  'section-coordinator.pre-plan': ['research-coordinator.survey'],
-  'editor.pre-plans': ['section-coordinator.pre-plan'],
-  'researcher.claims': ['editor.pre-plans'],
-  'research-reviewer.review': ['researcher.claims'],
-  'names.decide': ['research-reviewer.review'],
-  'map-architect.design': ['names.decide'],
-  'section-coordinator.plan': ['map-architect.design'],
-  'battle-coordinator.plan': ['section-coordinator.plan'],
-  'fact-checker.plan-check': ['section-coordinator.plan', 'battle-coordinator.plan'],
-  'map-keeper.draw': ['fact-checker.plan-check'],
-  'cartographer.draw': ['map-keeper.draw'],
-  'map-auditor.audit': ['cartographer.draw'],
-  // the writer needs the marker ids and not the final borders, so it does not wait for the map audit
-  'section-writer.write': ['cartographer.draw'],
-  'battle-implementor.build': ['map-auditor.audit', 'section-writer.write'],
-  'battle-auditor.audit': ['battle-implementor.build'],
-  'image-finder.find': ['section-writer.write'],
-  // a caption and a marker's image are text the fact check reads, so the images are its input as the texts are
-  'fact-checker.check': ['section-writer.write', 'image-finder.find', 'battle-auditor.audit'],
-  'section-reviewer.review': ['fact-checker.check'],
-  'editor.texts': ['section-reviewer.review'],
-  'story-auditor.audit': ['editor.texts'],
-};
-for (const [id, needs] of Object.entries(NEEDS)) { const [role, task] = id.split('.'); if (PIPELINE[role]?.[task]) PIPELINE[role][task].needs = needs; }
-
-// the roles that take captures of the built pages, and so are dispatched with `serve: static`
-export const SERVES = ['cartographer', 'map-auditor', 'map-keeper', 'battle-implementor', 'battle-auditor'];
-// The steps a section's build is made of, after its plan is checked and the shared map is audited.
-export const BUILD = ['maps', 'texts', 'phases', 'images', 'facts'];
-
-// The tasks of the given steps and scopes as the nodes of a graph, each with the nodes it needs. A need whose
-// task is of another step or scope was met before these steps began, and is left out. A battle's task is a node
-// for each battle, and a task that runs `per: 'page'` a node for each page.
-export function graph({ steps = BUILD, scopes = ['section', 'battle'], battles = [], pages = [] } = {}) {
-  const inside = id => { const [role, task] = id.split('.'), e = PIPELINE[role]?.[task]; return e?.needs && steps.includes(e.step) && scopes.includes(e.scope) ? e : null; };
-  // the nodes of one task: one for each battle or page it runs for. A battle's task needs the same battle's.
-  const ids = (id, battle) => { const e = inside(id); return e.scope === 'battle' ? (battle ? [battle] : battles).map(b => `${id}:${b}`) : e.per === 'page' && pages.length ? pages.map(p => `${id}:${p}`) : [id]; };
-  const nodes = [];
-  for (const id of Object.keys(NEEDS)) {
-    const e = inside(id);
-    if (!e) continue;
-    const [role, task] = id.split('.');
-    const each = e.scope === 'battle' ? battles.map(b => [b, null]) : e.per === 'page' && pages.length ? pages.map(p => [null, p]) : [[null, null]];
-    for (const [battle, page] of each)
-      nodes.push({ id: battle || page ? `${id}:${battle ?? page}` : id, role, task, step: e.step, kind: e.kind, battle, page,
-        needs: e.needs.filter(inside).flatMap(n => ids(n, battle)) });
-  }
-  return nodes;
-}
-// The nodes in waves: each wave is what can start once the waves before it have ended. Where the needs go round
-// in a circle nothing in it can ever start, and the circle is the error's message.
-export function waves(nodes) {
-  const done = new Set(), out = [];
-  let left = [...nodes];
-  while (left.length) {
-    const wave = left.filter(n => n.needs.every(x => done.has(x)));
-    if (!wave.length) {
-      const by = Object.fromEntries(left.map(n => [n.id, n])), path = [left[0].id];
-      for (;;) {
-        const next = by[path.at(-1)].needs.find(x => by[x]);
-        if (!next) throw new Error(`${path.at(-1)} needs ${by[path.at(-1)].needs.filter(x => !done.has(x)).join(', ')}, which is no task of these steps`);
-        if (path.includes(next)) throw new Error(`the needs go round in a circle, so none of these can start: ${[...path.slice(path.indexOf(next)), next].join(' -> ')}`);
-        path.push(next);
-      }
-    }
-    out.push(wave.map(n => n.id));
-    for (const n of wave) done.add(n.id);
-    left = left.filter(n => !done.has(n.id));
-  }
-  return out;
-}
 
 // the entry of a role and a task, or null where the table does not hold it
 export const entry = (role, task) => PIPELINE[role]?.[task] ?? null;

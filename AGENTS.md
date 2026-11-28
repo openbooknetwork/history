@@ -4,6 +4,8 @@ Working notes for coding agents in this repository. `README.md` covers the proje
 
 Run every command from the repo root, and the book's commands as `./node_modules/.bin/harita <args>`.
 
+Before you write or change a workflow, read `workflows/AGENTS.md` in full.
+
 ## Commits and pull requests
 
 No commit and no pull request of this repository names an AI as an author. Never add a `Co-Authored-By` line, a

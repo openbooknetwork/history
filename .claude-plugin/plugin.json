@@ -1,7 +1,7 @@
 {
   "name": "story-pipeline",
   "version": "0.1.0",
-  "description": "Builds a map story for a book on harita and kitap: the agents of the pipeline, the hooks that hold its channels, and the workflow of one section.",
+  "description": "Builds a map story for a book on harita and kitap: the agents of the pipeline, and the hooks that hold its channels.",
   "agents": [
     "./.claude/agents/battle-auditor.md",
     "./.claude/agents/battle-coordinator.md",
@@ -26,6 +26,5 @@
     "./.claude/agents/translation-reviewer.md",
     "./.claude/agents/translator.md"
   ],
-  "workflows": "./workflows/",
   "hooks": "./hooks/hooks.json"
 }

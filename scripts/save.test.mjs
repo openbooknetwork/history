@@ -114,8 +114,14 @@ const hook = (command, agent) => spawnSync('node', [path.join(root, 'hooks', 'co
 test('inside an agent the hook refuses a git command that writes', () => {
   for (const c of ['git stash -q && node x.mjs', 'git commit -m x -- a', 'node x.mjs; git add a', 'git -C content push origin work', 'git branch -D old', 'ls\ngit checkout -- a', 'git reset --hard']) {
     const r = hook(c, true);
-    assert.equal(r.status, 2, c); assert.match(r.stderr, /No agent runs a git command that writes/); assert.match(r.stderr, /scripts\/fault\.mjs since/);
+    assert.equal(r.status, 2, c); assert.match(r.stderr, /No agent runs a git command that writes/); assert.match(r.stderr, /flows\/storylog\.py since/);
   }
+});
+
+test('a session started as a role is held as an agent is: no agent id, and the role as its agent type', () => {
+  const as = type => spawnSync('node', [path.join(root, 'hooks', 'commit.mjs')], { input: JSON.stringify({ tool_name: 'Bash', tool_input: { command: 'git commit -m x -- a' }, session_id: 's1', agent_type: type }), encoding: 'utf8' });
+  assert.equal(as('cartographer').status, 2);
+  assert.equal(as('no-role-of-the-pipeline').status, 0);
 });
 
 test('inside an agent the hook passes a git command that reads, and a command with no git', () => {

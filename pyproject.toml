@@ -1,0 +1,18 @@
+[project]
+name = "history-flows"
+version = "0.1.0"
+description = "The Winslow workflows that build a story of this book."
+requires-python = ">=3.12"
+dependencies = [
+    "winslow[mcp]>=0.8.2",
+    "pyyaml>=6",
+    "requests>=2.34.2",
+    "pypdf>=7.2.0",
+]
+
+[tool.uv]
+# cryptography 46 and later ship no build for Intel Macs, and a build from source needs OpenSSL's headers.
+constraint-dependencies = [
+    "cryptography<46; sys_platform == 'darwin' and platform_machine == 'x86_64'",
+    "cryptography>=46; sys_platform != 'darwin' or platform_machine != 'x86_64'",
+]

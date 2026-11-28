@@ -21,7 +21,9 @@ import { storyDir } from './story-dir.mjs';
 import { INPUTS } from './role-inputs.mjs';
 import { toolsCard, zonesCard, apiCardText } from './cards.mjs';
 import { PIPELINE, entry, kindOf, viewName } from './pipeline.mjs';
-import { events, onLog, openAsks, since as changedSince } from './fault.mjs';
+// the views of the story's log, as flows/storylog.py prints them
+const onLog = dir => fs.existsSync(path.join(dir, '.plan', 'log'));
+const logView = (...words) => { try { return JSON.parse(spawnSync('python3', [path.join(here, '..', 'flows', 'storylog.py'), ...words, '--json'], { encoding: 'utf8' }).stdout); } catch { return []; } };
 
 const stop = message => { console.error(message); process.exit(2); };
 const args = process.argv.slice(2);
@@ -297,11 +299,11 @@ if (unit) {
     const files = [...new Set(taken)].flatMap(id => [path.join(dir, 'shared', 'images', id, 'image.yaml'), path.join('content', 'shared', 'images', id, 'image.yaml')].filter(f => fs.existsSync(f)).slice(0, 1));
     if (files.length) groups.push(['The captions of the section\'s images', files]);
   }
-  const open = [], log = onLog(dir) ? events(dir) : null, where = one ? section : 'story';
+  const open = [], log = onLog(dir), where = one ? section : 'story';
   // The open work that is this role's: the open asks of the story's log, and, of a story built before there was
   // a log, the open faults of its fault list.
   if (reads.has('asks')) open.push(write('asks', `What is open in ${section} for ${role} to do.`,
-    [...(log ? openAsks(log, role, where).map(a => ({ ask: a.id, from: a.by, file: a.file, what: a.what, source: a.source })) : []), ...lists('faults').filter(f => f?.state === 'open' && f?.owner === role)]));
+    [...(log ? logView('asks', story, where, '--for', role).map(a => ({ ask: a.id, from: a.by, file: a.file, what: a.what, source: a.source })) : []), ...lists('faults').filter(f => f?.state === 'open' && f?.owner === role)]));
   // What others changed in the kinds of file this role has the last word on. From the log it is every such edit
   // after the role's own last event. A fix log holds no time, so of a story built before there was a log it is
   // read from the order: the entries after the last one this role made.
@@ -309,7 +311,7 @@ if (unit) {
     const settles = new Set(unit.settles ?? []);
     const fixes = lists('fixes'), last = fixes.map(x => x?.by).lastIndexOf(role);
     const old = log ? [] : fixes.slice(last + 1).filter(x => x?.by !== role && settles.has(kindOf(String(x?.file ?? ''))));
-    const now = log ? changedSince(log, role, where).map(e => ({ edit: e.id, by: e.role, file: e.file, ...(e.whole ? { changed: e.generated ? 'written again by its generator' : 'the whole file' } : { old: e.old, new: e.new }), why: e.why ?? 'none yet' })) : [];
+    const now = log ? logView('since', story, where, '--for', role).map(e => ({ edit: e.id, by: e.role, file: e.file, ...(e.whole ? { changed: e.generated ? 'written again by its generator' : 'the whole file' } : { old: e.old, new: e.new }), why: e.why ?? 'none yet' })) : [];
     open.push(write('since', `What others changed in ${section} after ${role}'s last run, in the files ${role} has the last word on (${[...settles].join(', ') || 'none'}).`, [...now, ...old]));
   }
   if (open.length) groups.push(['What is open for you', open]);

@@ -14,35 +14,33 @@ Read the `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`, i
   each.
 - **One id, one thing.** No page id and no battle id is in two sections.
 
-The context of the task lists under `faults` what a script already sees of these.
+The context of the task lists under `across` what a script already sees of these.
 
-## Putting a fault right
+## The review
 
-A fault you can put right, put right in the section's `pages.yaml`: a page out of order, an id in two sections.
+You change no page list: each is its coordinator's. Every fault you find goes into your review, and the
+coordinator puts it right. A fault of two sections, such as a marker id in both, goes into the file of each.
 
-A fault only the section's coordinator can put right goes to `content/<story>/.plan/faults.yaml`. That
-coordinator's task then asks for it:
-
-```yaml
-faults:
-  - id: 030-relief-missing      # no two alike
-    section: "030"              # the section whose list has the fault
-    says: The relief of the city is on no page of the list.
-    open: true
-```
-
-When the coordinator has put it right and you have read the list again, set `open: false`. Keep the entries of
-the file.
-
-## The record
-
-When you have read the lists as they stand and no fault is open, write to `content/<story>/.plan/reviews.yaml`
-the value the context gives under `page-lists`:
+A review is a folder, a round, with one file for each section. Make the folder the context gives under `write`.
+The context gives under `files` the name of the file of each section: write one file for every section, under
+exactly that name, also for a section that passes.
 
 ```yaml
-page-lists:
-  reviewed: <the value of `page-lists` in the context>
+failures:
+  - page: orleans
+    says: "The relief of the city is on no page of the list."
+actioned: false
 ```
 
-A change of a page list after that asks for the review again, with a new value. Check the task again before you
-write the value, where you changed a list yourself: the value follows the lists.
+- Each failure has what it `says`, and the `page` it is about where it is about one.
+- Put every text in double quotes, with a `\"` for a double quote inside.
+- A section that passes has `failures: []`.
+
+The context gives the folder of the last round under `review`, where there is one. Where a failure has a
+`reply`, the coordinator holds that its list is right. Accept it and leave the failure out, or keep it.
+
+Then check the task again. While a section has failures, the task waits for its coordinator, and asks you again
+once every coordinator has answered. The faults a script sees from one section to another, which the context
+gives under `across`, go into the round too: while one remains, the task asks for a new round.
+
+While the task waits, its context gives under `pending` how many failures each section has left.

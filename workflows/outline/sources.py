@@ -176,17 +176,14 @@ class Sources:
             raise ValueError(f"the page gave {len(text)} characters of text")
         file.write_text(f"{address}\n\n{text}\n")
 
-    def fetch(self, log=print):
-        """Fetches each address that has no file yet. Returns the addresses that failed."""
+    def fetch(self, log):
+        """Fetches each address that has no file yet."""
         self.folder.mkdir(parents=True, exist_ok=True)
-        failed = []
         for address in self.missing:
             file = self.file(address)
             try:
                 self.article(address, file) if ADDRESS.match(address) else self.other(address, file)
                 log(f"fetched {file.name}")
             except Exception as error:
-                failed.append(address)
                 log(f"FAILED {address}: {error}")
             time.sleep(PAUSE)
-        return failed

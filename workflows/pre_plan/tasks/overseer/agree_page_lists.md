@@ -19,5 +19,5 @@ page-lists:
   agreed: <the value of `page-lists` in the context>
 ```
 
-Keep the other parts of the file. A change of a page list after this asks for the review and the agreement
-again.
+Keep the other parts of the file. A page added, dropped or split after this, or a battle given phases or
+taken from them, asks for the agreement again.

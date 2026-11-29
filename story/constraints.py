@@ -1,7 +1,4 @@
-"""The rules that tasks of more than one workflow rest on. Each is read from the story's folder, and none from
-another task. A rule rejects with its reason, and the list that holds it gives the status. The reason is a count.
-The context holds the things counted, for a task that sets `populate_missing_context`.
-"""
+"""The rules that tasks of more than one workflow rest on."""
 
 from winslow import Constraint
 
@@ -20,7 +17,7 @@ class BriefAgreed(Constraint):
 
 
 class BriefSliced(Constraint):
-    """The slices of the brief are cut from the brief as it stands, by their hash. A task of one section, which has
+    """The slices of the brief are cut from the brief as it stands. A task of one section, which has
     a `section`, rests on that section's slice alone. A task of the whole story rests on every slice."""
 
     def apply(self, task):

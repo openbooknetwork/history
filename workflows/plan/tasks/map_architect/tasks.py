@@ -1,0 +1,66 @@
+"""The tasks of the map-architect: `!g map-architect` selects them.
+"""
+
+from story.constraints import BriefAgreed, BriefSliced
+from story.disk import ROOT, first
+
+from ...claims import read_from
+from ...constraints import ClaimsReviewed, PageListAgreed
+from ...mapdesign import MapDesign, in_short
+from ...names import Names
+from ...storyfile import StoryFile
+from story.task import StoryTask
+
+
+class DesignMap(StoryTask):
+    """The map of the story is designed: `map-design.yaml` holds the box it shows, the families of colour and the
+    zones each section's maps draw, read from every section's claims as they stand. A claim that comes, goes or
+    says another thing asks for the design again."""
+
+    groups = "map-architect"
+    dependencies = "decide-names"
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
+
+    def can_check(self):
+        said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
+        self.block_if(Names(self.story).lacks(ids, said), "the names are not decided from the claims as they stand")
+        return True
+
+    def check(self):
+        design = MapDesign(self.story)
+        said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
+        pages = {each.number: [page.get("id") for page in each.pages] for each in self.page_lists.lists}
+        lacks = design.lacks(ids, said, pages)
+        if lacks:
+            self.require_action(
+                f"the map design lacks: {in_short(lacks)}",
+                context={
+                    "instructions": self.instructions,
+                    "file": str(design.file.relative_to(ROOT)),
+                    "claims": str((self.story / ".plan" / "research").relative_to(ROOT)),
+                    "names": str(Names(self.story).file.relative_to(ROOT)),
+                    "read": said,
+                    "lacks": first(lacks),
+                },
+            )
+        return True
+
+
+class ApplyMap(StoryTask):
+    """The map fields of `story.yaml` are those of the map design, which the map engine reads from there."""
+
+    groups = "map-architect"
+    dependencies = DesignMap
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
+
+    def can_check(self):
+        said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
+        pages = {each.number: [page.get("id") for page in each.pages] for each in self.page_lists.lists}
+        self.block_if(MapDesign(self.story).lacks(ids, said, pages), "the map design is not whole")
+        return True
+
+    def run(self):
+        StoryFile(self.story).write(MapDesign(self.story).story_fields())
+
+    def check(self):
+        return StoryFile(self.story).map_fields() == MapDesign(self.story).story_fields()

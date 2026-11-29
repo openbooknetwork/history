@@ -9,8 +9,7 @@ it before the research, with no `rests_on` yet.
       markers: [danube, getic-town, peuce]
       battles: []                  # a battle is { id: thebes-335, phases: false }
 
-`built-from.yaml` beside it holds what stands for the slice of the brief the list was written from, and
-`.plan/reviews.yaml` what stands for the page lists the editor read.
+`built-from.yaml` beside it holds what stands for the slice of the brief the list was written from.
 
 A page list is read with every value as text, so a `when` is the string it is written as.
 """
@@ -20,8 +19,8 @@ import re
 
 import yaml
 
-from story.brief import Brief
-from story.faults import Faults
+from .brief import Brief
+from .disk import tally
 
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 BATTLE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*-\d+")
@@ -102,16 +101,14 @@ class PageList:
         )
         if "battles" in page and not whole:
             lacks.append("`battles` as a list of `{ id: <name>-<year>, phases: true or false }`")
-        if "rests_on" in page:
-            lacks.append("no `rests_on`, which comes with the full plan")
         extra = sorted(set(page) - {*PARTS, "phase_of", "rests_on"})
         if extra:
             lacks.append(f"no part named {', '.join(extra)}")
         return lacks
 
-    def lacks(self, slice_digest, faults):
+    def lacks(self, slice_digest):
         """What the page list lacks, a line each: nothing where it is whole. `slice_digest` stands for the section's
-        slice of the brief as it is now, and `faults` are the open faults of the section."""
+        slice of the brief as it is now."""
         if not self.file.is_file():
             return ["pages.yaml is not written"]
         pages = self.pages
@@ -129,8 +126,6 @@ class PageList:
         for page in pages:
             if "phase_of" in page and page["phase_of"] not in phased:
                 lacks.append(f"pages.yaml: a battle with phases as `phase_of` for the page `{page.get('id')}`")
-        if faults:
-            lacks.append(f"faults.yaml: {len(faults)} open faults of the section put right")
         if not slice_digest or self.built_from != slice_digest:
             lacks.append("built-from.yaml: what stands for the brief's slice as it is now, under `brief`")
         return lacks
@@ -140,9 +135,8 @@ class PageLists:
     """The page lists of one story, for the sections that have a slice of the brief. It holds no state."""
 
     def __init__(self, story):
-        self.brief, self.faults = Brief(story), Faults(story)
+        self.brief = Brief(story)
         self.lists = [PageList(story, entry) for entry in self.brief.cut]
-        self.reviews = story / ".plan" / "reviews.yaml"
 
     def of(self, number):
         return next((pages for pages in self.lists if pages.number == number), None)
@@ -152,15 +146,15 @@ class PageLists:
         pages = self.of(number)
         if not pages:
             return [f"the section {number} has no slice of the brief"]
-        return pages.lacks(self.brief.slice_digest(number), self.faults.open(number))
+        return pages.lacks(self.brief.slice_digest(number))
 
     def summary(self, number):
         """What the page list of a section lacks in a line: each kind of gap once, with how many pages have it."""
-        kinds = {}
-        for lack in self.lacks(number):
-            kind = re.sub(r" for the page `[^`]*`|(?<=the id) `[^`]*`", "", lack)
-            kinds[kind] = kinds.get(kind, 0) + 1
-        return "; ".join(kind if count == 1 else f"{kind} ({count} pages)" for kind, count in kinds.items())
+        return tally(self.lacks(number), (r" for the page `[^`]*`|(?<=the id) `[^`]*`", ""), unit="pages")
+
+    def agreed(self, rulings):
+        """True when the page lists as they are now are the ones that were agreed."""
+        return rulings.agrees(self.digest, "page-lists")
 
     @property
     def incomplete(self):
@@ -169,13 +163,15 @@ class PageLists:
 
     @property
     def digest(self):
-        """What stands for the page lists as they are now: it changes with any change of a list, and when a list
-        was confirmed against a new slice of the brief."""
-        parts = hashlib.sha256()
-        for pages in self.lists:
-            content = pages.file.read_bytes() if pages.file.is_file() else b""
-            parts.update(b"\0".join((pages.number.encode(), content, str(pages.built_from).encode())) + b"\0")
-        return parts.hexdigest()
+        """What stands for the page lists as they are now: their shape, for each page that is no phase page its id
+        and its battles, and the slice of the brief each list was confirmed against. What is written about a page
+        can be put right later, and the agreement stands."""
+        shape = [
+            (pages.number, pages.built_from, [(page.get("id"), page.get("battles")) for page in pages.pages
+                                              if "phase_of" not in page])
+            for pages in self.lists
+        ]
+        return hashlib.sha256(repr(shape).encode()).hexdigest()
 
     def across(self):
         """The faults a script can see from one section to the next, each a mapping with what it `says`."""
@@ -203,18 +199,3 @@ class PageLists:
                     says = f"the {kind} id `{name}` is in more than one section"
                     faults.append({"sections": sections, "says": says})
         return faults
-
-    @property
-    def reviewed(self):
-        """True when the page lists as they are now are the ones the editor read."""
-        record = read(self.reviews)
-        part = record.get("page-lists") if isinstance(record, dict) else None
-        return isinstance(part, dict) and part.get("reviewed") == self.digest
-
-    def review_lacks(self):
-        """What the review of the page lists lacks, a line each: nothing where they are reviewed as they stand."""
-        faults = self.across()
-        lacks = [f"{len(faults)} faults from one section to another put right"] if faults else []
-        if not self.reviewed:
-            lacks.append("reviews.yaml: what stands for the page lists as they are now, under `page-lists: reviewed`")
-        return lacks

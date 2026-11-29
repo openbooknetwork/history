@@ -6,7 +6,7 @@ rules of a task. This file adds what holds for this repository alone.
 
 ## Layout
 
-- One folder for each workflow: `outline/`.
+- One folder for each workflow: `outline/`, `pre_plan/`, `plan/`.
 - `workflow.py` holds the workflow and its options. A story is the option `story`, its folder name.
 - `tasks/` holds one folder for each role, named after it: `tasks/research_coordinator/`. Its `tasks.py` holds
   the role's tasks. Beside it, the markdown file that has a task's name says how to do its work:

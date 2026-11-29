@@ -14,7 +14,7 @@ with its reason. A person writes them, or the agent that stands in for one.
       agreed: 7c1e02...       # what stands for the page lists as they were agreed
 """
 
-import yaml
+from .disk import load
 
 RULINGS = ("change-brief", "keep-brief")
 
@@ -27,11 +27,7 @@ class Rulings:
 
     def read(self):
         """The file as a mapping: an empty one where it is missing or is no mapping."""
-        try:
-            data = yaml.safe_load(self.file.read_text()) if self.file.is_file() else None
-        except yaml.YAMLError:
-            data = None
-        return data if isinstance(data, dict) else {}
+        return load(self.file)
 
     def entries(self, part):
         entries = self.read().get(part)

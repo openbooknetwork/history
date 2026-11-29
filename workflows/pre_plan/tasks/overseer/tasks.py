@@ -1,17 +1,16 @@
 """The tasks of the overseer: `!g overseer` selects them. Here the overseer agrees the page lists. A person gives
 the ruling, or the agent that stands in for one, and `.plan/rulings.yaml` keeps it.
-
-How to do the work of a task is in the markdown file of this folder that has the task's name.
 """
 
 from story.constraints import BriefAgreed, BriefSliced
+from story.reviews import round_passed
 
 from ...constraints import PageListsWritten
-from ..base import PrePlanTask
+from story.task import StoryTask
 from ..editor.tasks import ReviewPageLists
 
 
-class AgreePageLists(PrePlanTask):
+class AgreePageLists(StoryTask):
     """The page lists as they stand are agreed. A change of a list afterwards asks for the agreement again."""
 
     groups = "overseer"
@@ -19,13 +18,14 @@ class AgreePageLists(PrePlanTask):
     checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten)
 
     def can_check(self):
-        lacks = self.page_lists.review_lacks()
-        self.block_if(lacks, f"the page lists as they stand are not reviewed: {'; '.join(lacks)}")
+        passed = round_passed(self, "page-lists", len(self.page_lists.lists))
+        self.block_if(not passed, "the last review of the page lists has not passed")
+        self.block_if(self.page_lists.across(), "faults from one section to another remain")
         return True
 
     def check(self):
         value = self.page_lists.digest
-        if not self.rulings.agrees(value, "page-lists"):
+        if not self.page_lists.agreed(self.rulings):
             counts = [
                 {"section": pages.number, "pages": len(pages.pages), "expected": pages.expected}
                 for pages in self.page_lists.lists

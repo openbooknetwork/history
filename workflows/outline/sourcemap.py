@@ -12,7 +12,8 @@ tasks. The YAML holds what a task has to rule on:
 
 import re
 
-import yaml
+from story.disk import load, tally
+
 
 KINDS = ("wikipedia", "scholarly", "primary", "institution")
 
@@ -26,11 +27,7 @@ class SourceMap:
 
     def read(self):
         """The YAML as a mapping: an empty one where the file is missing or is no mapping."""
-        try:
-            data = yaml.safe_load(self.data.read_text()) if self.data.is_file() else None
-        except yaml.YAMLError:
-            data = None
-        return data if isinstance(data, dict) else {}
+        return load(self.data)
 
     @property
     def coverage(self):
@@ -58,12 +55,11 @@ class SourceMap:
 
     def summary(self, sections, files):
         """What the map lacks in a line: each kind of gap once, with how many things have it."""
-        kinds = {}
-        for lack in self.lacks(sections, files):
-            kind = re.sub(r" for (the section \d{3}|the point `[^`]*`|`[^`]*`).*$", "", lack)
-            kind = re.sub(r"the heading `## \d{3} [^`]*`", "a heading for a section of the brief", kind)
-            kinds[kind] = kinds.get(kind, 0) + 1
-        return "; ".join(kind if count == 1 else f"{kind} ({count} times)" for kind, count in kinds.items())
+        return tally(
+            self.lacks(sections, files),
+            (r" for (the section \d{3}|the point `[^`]*`|`[^`]*`).*$", ""),
+            (r"the heading `## \d{3} [^`]*`", "a heading for a section of the brief"),
+        )
 
     def text_lacks(self, sections, files):
         if not self.text.is_file():

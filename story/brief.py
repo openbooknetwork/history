@@ -26,7 +26,7 @@ import re
 
 import yaml
 
-from .disk import sections
+from .disk import load, sections, tally
 
 HEAD = "Slice of brief.md for {number}, cut by the task slice-brief. It is not edited: a change goes into brief.md."
 RANGE = re.compile(r"(\d{3})(?:\s*[–-]\s*(\d{3}))?")
@@ -85,11 +85,7 @@ class Brief:
     @property
     def entries(self):
         """The sections of the YAML, each a mapping: none where the file is missing or holds no such list."""
-        try:
-            data = yaml.safe_load(self.data.read_text()) if self.data.is_file() else None
-        except yaml.YAMLError:
-            data = None
-        entries = data.get("sections") if isinstance(data, dict) else None
+        entries = load(self.data).get("sections")
         return [entry for entry in entries if isinstance(entry, dict)] if isinstance(entries, list) else []
 
     @property
@@ -146,12 +142,11 @@ class Brief:
 
     def summary(self):
         """What the brief lacks in a line: each kind of gap once, with how many sections have it."""
-        kinds = {}
-        for lack in self.lacks():
-            kind = re.sub(r" for the section \d{3}", "", lack)
-            kind = re.sub(r"`### \d{3} [^`]*`|the section `[^`]*` of brief.md", "a section", kind)
-            kinds[kind] = kinds.get(kind, 0) + 1
-        return "; ".join(kind if count == 1 else f"{kind} ({count} times)" for kind, count in kinds.items())
+        return tally(
+            self.lacks(),
+            (r" for the section \d{3}", ""),
+            (r"`### \d{3} [^`]*`|the section `[^`]*` of brief.md", "a section"),
+        )
 
     @property
     def cut(self):
@@ -178,12 +173,10 @@ class Brief:
         }
 
     def stale(self, numbers=None):
-        """The sections whose slice is not the one the brief gives as it stands: all of them, or the ones named.
-        A file of a slice is compared by its hash."""
+        """The sections whose slice is not the one the brief gives as it stands: all of them, or the ones named."""
 
         def differs(file, text):
-            wanted = hashlib.sha256(text.encode()).digest()
-            return not file.is_file() or hashlib.sha256(file.read_bytes()).digest() != wanted
+            return not file.is_file() or file.read_text() != text
 
         numbers = self.numbers if numbers is None else numbers
         return [number for number in numbers if any(differs(*slice) for slice in self.slices(number).items())]
@@ -197,3 +190,10 @@ class Brief:
         for file in self.folder.iterdir():
             if file not in files:
                 file.unlink()
+
+
+def section_parameters(workflow_config):
+    """The parameters of a task of one section: one instance for each section that has a slice of the brief."""
+    from .disk import CONTENT
+
+    return [{"section": str(entry["number"])} for entry in Brief(CONTENT / workflow_config.story).cut]

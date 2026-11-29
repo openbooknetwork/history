@@ -46,10 +46,18 @@ brief: <the value of `brief` in the context>
 It says which slice of the brief the list was written from. Where the task asks again because the slice changed,
 read the slice again, change the list where the change asks for it, and write the new value.
 
-## A fault
+## The review
 
-The context lists under `faults` what another role found in your list and could not put right itself. Put each
-right in `pages.yaml`. The role that wrote a fault closes it.
+The editor reads every page list together and writes a review, with one file for each section. Where the file of
+your section has failures, the task asks you again. The context gives them under `failures`, and gives your file
+under `review`.
+
+1. Put each failure right in `pages.yaml`. Where you hold that the list is right as it stands, add `reply` to
+   that failure in your file, saying why, in double quotes.
+2. Then set `actioned: true` in your file, and change nothing else in it.
+
+Set `actioned: true` only on that file, and only when it has failures. Where the task is blocked because the
+limit of reviews is reached, set nothing: a person resolves it.
 
 ## Your report
 

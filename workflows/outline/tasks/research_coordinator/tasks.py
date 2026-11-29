@@ -1,10 +1,4 @@
-"""The tasks of the research-coordinator: `!g research-coordinator` selects them.
-
-A task without `run` is work the agent does itself: its `check` asks for the action until the work is on the
-disk. A task with `run` is work the agent only starts. A rule two tasks share is in `constraints.py`. How to do
-the work of a task is in the markdown file of this folder that has the task's name, `find_articles.md` for
-`find-articles`. The context of the task's signal names it, and Winslow shows the files as the docs of each task.
-"""
+"""The tasks of the research-coordinator."""
 
 from story.constraints import BriefWritten
 

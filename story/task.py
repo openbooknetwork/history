@@ -8,7 +8,7 @@ from winslow import Task
 
 from .brief import Brief
 from .disk import CONTENT, ROOT
-from .faults import Faults
+from .pagelists import PageLists
 from .rulings import Rulings
 
 
@@ -16,8 +16,7 @@ class StoryTask(Task):
     class Meta:
         abstract = True
 
-    # True on a task whose agent acts on what a rule finds missing: the rule then gives the list as the context of
-    # its rejection. A task the same rule only blocks gets the count alone.
+    # True on a task whose agent acts on what a shared rule finds missing: the rule then gives the list as context.
     populate_missing_context = False
 
     @property
@@ -31,14 +30,14 @@ class StoryTask(Task):
         return Brief(self.story)
 
     @property
+    def page_lists(self):
+        """The story's page lists, read from the disk in the same way."""
+        return PageLists(self.story)
+
+    @property
     def rulings(self):
         """The story's rulings, read from the disk in the same way."""
         return Rulings(self.story)
-
-    @property
-    def faults(self):
-        """The story's faults, read from the disk in the same way."""
-        return Faults(self.story)
 
     @cached_property
     def instructions(self):

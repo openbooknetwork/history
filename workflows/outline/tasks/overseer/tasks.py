@@ -1,9 +1,6 @@
 """The tasks of the overseer: `!g overseer` selects them. They are the brief, and the points where the outline
 waits for a ruling. A person gives it, or the agent that stands in for one, and `.plan/rulings.yaml` keeps it with
 its reason.
-
-A task without `run` asks for the action until the ruling is on the disk. `slice-brief` has a `run`: the overseer
-only starts it. How to do the work of a task is in the markdown file of this folder that has the task's name.
 """
 
 from story.constraints import BriefAgreed, BriefSliced, BriefWritten

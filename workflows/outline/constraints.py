@@ -1,10 +1,4 @@
-"""The rules that more than one task of the outline rests on, and no other workflow. Each is read from the story's
-folder, and none from another task. A rule only one task has is in that task's own `can_check` or `check`.
-
-A rule rejects with its reason, and the list that holds it gives the status: blocked as a gate, failed as a
-success rule. The reason is a count. The context holds the things counted, for a task that sets
-`populate_missing_context`: the one that acts on them, and not each task the rule blocks.
-"""
+"""The rules that more than one task of the outline rests on, and no other workflow."""
 
 from winslow import Constraint
 

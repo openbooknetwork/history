@@ -4,9 +4,9 @@
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, first
 
-from ...claims import read_from
+from story.claims import read_from
 from ...constraints import ClaimsReviewed, PageListAgreed
-from ...names import Names, in_short
+from story.names import Names, in_short
 from story.task import StoryTask
 
 

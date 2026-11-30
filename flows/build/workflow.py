@@ -3,7 +3,7 @@
 `flows/section.sh <story> <section>` runs it until nothing is left to do. To run it once, from the folder
 `flows`, for a story that is on the log (agents/log.md):
 
-    uv run winslow run --mode headless --workflow build --story joan-of-arc --section 020
+    uv run winslow run --mode headless --workflow old-build --story joan-of-arc --section 020
 
 `tasks.py` holds the tasks, and `cache.py` the section's plan, which says how many of them there are.
 
@@ -25,6 +25,8 @@ from winslow import ConfigOption, Workflow
 
 
 class Build(Workflow):
+    # The old pipeline's port: the build of `workflows/build` takes the name `build`.
+    name = "old-build"
     story = ConfigOption(identifier=True, help_text="The story's folder name.")
     section = ConfigOption(identifier=True, help_text="The section's three digits.")
     scratchpad = ConfigOption(default=".cache/scratch", help_text="Where each agent keeps its own files.")

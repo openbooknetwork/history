@@ -3,9 +3,9 @@
 from story.brief import section_parameters
 from story.disk import ROOT
 from story.task import StoryTask
-from winslow import Parameter, ReviewCycle
+from winslow import Parameter
 
-from ..claims import Claims
+from story.claims import Claims
 
 
 class SectionTask(StoryTask):
@@ -33,21 +33,3 @@ class SectionTask(StoryTask):
         """The files of the section a signal names in its context, each from the repository's root."""
         files = {"file": self.claims.file, "pages": self.page_lists.of(self.section).file}
         return {name: str(file.relative_to(ROOT)) for name, file in files.items()}
-
-
-class PlanReviews(ReviewCycle):
-    """The review cycle of a section's plan and of its battles' plans, under the review path `plan/<number>`."""
-
-    max_reviews = 5
-
-    def get_review_path(self):
-        return f"plan/{self.section}"
-
-
-class SectionReviews(ReviewCycle):
-    """The review cycle of a section's claims, under the review path `claims/<number>`."""
-
-    max_reviews = 5
-
-    def get_review_path(self):
-        return f"claims/{self.section}"

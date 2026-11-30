@@ -117,10 +117,10 @@ Where the task says the plan lacks something, the context lists under `lacks` ea
 
 ## The review
 
-A fact-checker reads your plan. Where the last review has failures for it, the task asks you again: the context
-gives them under `failures` and your review file under `review`. Put each right, or add `reply` to that failure
-in double quotes where the plan stands, then set `actioned: true` in that file. Where the task is blocked because
-the limit of reviews is reached, set nothing: a person resolves it.
+A fact-checker reads your plan. Where its last review has failures, the task asks you again: the context gives them
+under `failures` by reviewer, and your review file of each reviewer under `reviews`. Put each right, or add `reply`
+to that failure in double quotes where your work stands, then set `actioned: true` in each of those files. Where the
+task is blocked because the limit of reviews is reached, set nothing: a person resolves it.
 
 ## Your report
 

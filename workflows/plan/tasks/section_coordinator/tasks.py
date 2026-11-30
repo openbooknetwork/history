@@ -4,27 +4,26 @@ its own."""
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, first, tally
 from story.reviews import ask_for_failures, block_at_limit, round_passed
-from winslow import ReviewRole
+from winslow import Producer
 
-from ...claims import read_from
+from story.claims import read_from
 from ...constraints import PageListAgreed
 from ...fullplan import section_plan_lacks
-from ...mapdesign import MapDesign
-from ...names import Names
-from ..base import PlanReviews, SectionTask
+from story.mapdesign import MapDesign
+from story.names import Names
+from ..base import SectionTask
 
 
-class WritePlan(PlanReviews, SectionTask):
+class WritePlan(Producer, SectionTask):
     """The full plan of one section is written: `pages.yaml` completed with the claims each page rests on, and
     `map.yaml`, `text.yaml` and `battles.yaml` beside it, with a card for each battle that has a card alone."""
 
     groups = "section-coordinator"
-    review_role = ReviewRole.PRODUCER
     dependencies = ("review-claims", "decide-names", "design-map")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
 
     def can_check(self):
-        passed = round_passed(self, f"claims/{self.section}", 1)
+        passed = round_passed(self, "review-claims", {"section": self.section}, 1)
         self.block_if(not passed, "the claims of the section have no passed review")
         said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
         self.block_if(Names(self.story).lacks(ids, said), "the names are not decided from the claims as they stand")

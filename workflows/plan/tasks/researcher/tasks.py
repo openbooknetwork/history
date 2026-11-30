@@ -3,19 +3,18 @@
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import first
 from story.reviews import ask_for_failures, block_at_limit
-from winslow import ReviewRole
+from winslow import Producer
 
-from ...claims import in_short
+from story.claims import in_short
 from ...constraints import PageListAgreed
-from ..base import SectionReviews, SectionTask
+from ..base import SectionTask
 
 
-class WriteClaims(SectionReviews, SectionTask):
+class WriteClaims(Producer, SectionTask):
     """The claims of one section are written: `research/<number>.yaml`, each claim with a quote that stands in the
     file it names. It is the producer of a review cycle: the researcher puts the failures of a review right."""
 
     groups = "researcher"
-    review_role = ReviewRole.PRODUCER
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
 
     def can_check(self):

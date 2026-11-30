@@ -22,14 +22,15 @@ You change no page list: each is its coordinator's. Every fault you find goes in
 coordinator puts it right. A fault of two sections, such as a marker id in both, goes into the file of each.
 
 A review is a folder, a round, with one file for each section. Make the folder the context gives under `write`.
-The context gives under `files` the name of the file of each section: write one file for every section, under
-exactly that name, also for a section that passes.
+The context gives under `files` the file of each section and its `seen`: write one file for every section,
+under exactly that name and with that `seen`, also for a section that passes.
 
 ```yaml
 failures:
   - page: orleans
     says: "The relief of the city is on no page of the list."
 actioned: false
+seen: 0              # the `seen` the context gives for this file
 ```
 
 - Each failure has what it `says`, and the `page` it is about where it is about one.

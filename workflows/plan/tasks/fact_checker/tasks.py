@@ -1,28 +1,26 @@
 """The tasks of the fact-checker, one for each section: a fact-checker takes the one whose `section` is its own."""
 
 from story.constraints import BriefAgreed, BriefSliced
-from story.reviews import block_while_pending
-from winslow import ReviewRole
-from winslow.exceptions import ReviewCycleError
-from winslow.review import producers_of
+from story.reviews import ask_for_review, block_while_pending, review_context
+from winslow import Reviewer
 
 from ...battleplan import BattlePlan
 from ...fullplan import section_list_lacks
-from ...claims import read_from
+from story.claims import read_from
 from ...constraints import PageListAgreed, SectionPlanned
-from ...mapdesign import MapDesign
-from ..base import PlanReviews, SectionTask
+from story.mapdesign import MapDesign
+from ..base import SectionTask
 from ..battle_coordinator.tasks import WriteBattlePlan
 from ..section_coordinator.tasks import WritePlan
 
 
-class CheckPlan(PlanReviews, SectionTask):
+class CheckPlan(Reviewer, SectionTask):
     """The plan of one section and its battles' plans are checked against the sources. It is the reviewer of the
     review cycle of the section's plan: it writes a round once every plan of the section is whole, and waits while
     a plan has failures."""
 
     groups = "fact-checker"
-    review_role = ReviewRole.REVIEWER
+    max_reviews = 5
     dependencies = (WritePlan, WriteBattlePlan)
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned)
 
@@ -42,20 +40,8 @@ class CheckPlan(PlanReviews, SectionTask):
         return True
 
     def check(self):
-        count = self.get_current_review_count()
-        context = {
-            "instructions": self.instructions,
-            **self.files(),
-            "write": str(self.review_folder() / f"review-{count + 1}"),
-            # The file of each plan in a round is named by the identity key of the task that writes it.
-            "files": {getattr(p, "battle", "section"): f"{p.identity_key}.yaml" for p in producers_of(self)},
-            **({"review": str(self.review_folder() / f"review-{count}")} if count else {}),
-        }
-        try:
-            wanted = self.review_is_wanted()
-        except ReviewCycleError as error:
-            message = f"the last review of the plan of the section {self.section} cannot be read: {error}"
-            self.require_action(message, context=context)
-        if wanted:
-            self.require_action(f"the plan of the section {self.section} wants review {count + 1}", context=context)
+        # The file of each plan in a round is named by the identity key of the task that writes it.
+        context = {"instructions": self.instructions, **self.files(),
+                   **review_context(self, lambda p: getattr(p, "battle", "section"))}
+        ask_for_review(self, f"the plan of the section {self.section}", context)
         return True

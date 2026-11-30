@@ -6,25 +6,23 @@ from story.disk import CONTENT, ROOT, first, tally
 from story.pagelists import PageLists
 from story.reviews import ask_for_failures, block_at_limit
 from story.task import StoryTask
-from winslow import Parameter, ReviewRole
+from winslow import Parameter, Producer
 
 from ...battleplan import BattlePlan
 from ...fullplan import section_list_lacks
-from ...claims import read_from
+from story.claims import read_from
 from ...constraints import PageListAgreed, SectionPlanned
-from ...mapdesign import MapDesign
-from ..base import PlanReviews
+from story.mapdesign import MapDesign
 from ..section_coordinator.tasks import WritePlan
 
 
-class WriteBattlePlan(PlanReviews, StoryTask):
+class WriteBattlePlan(Producer, StoryTask):
     """The plan of one battle with phases is written: `battles/<battle id>.yaml` in its section's plan, its phase
     pages in the section's `pages.yaml`, and its card. It is a producer of the review cycle of its section's plan."""
 
     section = Parameter()
     battle = Parameter()
     groups = "battle-coordinator"
-    review_role = ReviewRole.PRODUCER
     dependencies = WritePlan
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned)
 

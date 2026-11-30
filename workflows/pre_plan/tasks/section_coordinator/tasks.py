@@ -6,17 +6,15 @@ from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, written
 from story.reviews import ask_for_failures, block_at_limit
 from story.task import StoryTask
-from winslow import Parameter, ReviewCycle, ReviewRole
+from winslow import Parameter, Producer
 
 
-class WritePageList(ReviewCycle, StoryTask):
+class WritePageList(Producer, StoryTask):
     """The page list of one section is written: `pages.yaml` in the section's folder of the plan, from the
     section's slice of the brief as it stands. It is a producer of the editor's review cycle."""
 
     section = Parameter()
     groups = "section-coordinator"
-    review_role = ReviewRole.PRODUCER
-    review_path = "page-lists"
     checkability_constraints = (BriefAgreed, BriefSliced)
 
     @classmethod

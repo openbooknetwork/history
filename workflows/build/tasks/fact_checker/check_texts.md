@@ -1,0 +1,82 @@
+# Check the facts of your section
+
+Check the texts of your section against the sources: each page that is no phase page, in the folder the context
+gives under `pages`, with its `page.yaml` and the notes of its `markers.yaml`, and each card of a battle that has a
+card alone. The context gives the plan's folder under `plan`.
+
+Hold no fact to be true because you remember it, or because the plan or the claims say it. A fact passes when
+you have read it in a source file of the story.
+
+Read these first:
+
+- `agents/evidence.md` in full.
+- Points 1 and 6 of "What matters, in order" in `agents/text.md`.
+- `content/<story>/.plan/names.yaml`, and `content/<story>/.plan/research/<number>.yaml`, the claims of your
+  section with the standing of each.
+- Each page of the section in folder order: `page.yaml`, `text/en.md` and the notes of `markers.yaml`, which you
+  check as you check a text.
+- `pages.yaml`, `text.yaml` and `battles.yaml` of the plan, and for each page the files its entry of `text.yaml` names.
+- `content/<story>/.plan/rules.md`, the standing rules of this story.
+
+## Steps
+
+1. **List.** For each text, list every claim that could be wrong: each date, each person with their office and
+   side, each place, each number, each "first", "largest" or "last", and each statement that one event caused
+   another. Mark the claims the story turns on.
+2. **Support.** Start from the passages of the section, `uv run python -m story.validators.passages <story>
+   <number>`, which writes `content/<story>/.plan/passages-<number>-<page id>.md`, one a page and `-2`, `-3` for the
+   parts of a long one, with each claim and the passage of each of its quotes: most claims are settled from them with
+   no search. For what they do not hold, find the claim in a source file with `node scripts/find-in-sources.mjs
+   <story> --out <a file in your scratchpad> <term or range> ...`, all the lookups of a page in one call. Look first
+   in the files the plan names for the page, then in every other file under `.wikipedia/` and `.references/`. A
+   passage the file itself tags as lacking a citation supports nothing, and neither does an article tagged as having
+   no footnotes, a redirect or a disambiguation page. A claim is `found` where a file says it, `differs` where the
+   file says otherwise, `unsourced` where no file has it, and `thin` where the story turns on it and only `wikipedia`
+   files have it.
+3. **Attribution.** The body names no witness and no historian: "Who says it" and "Notes" in `agents/text.md`. A
+   claim the files differ on is `disputed` where the body tells one account as the fact: its fix is a wording true
+   for each account or a clause that it is disputed.
+4. **Meaning.** Read each sentence beside the passage it rests on. It is `overstated` where the text is surer
+   than the source: "about" or "perhaps" dropped, one account told as the fact, a question the source leaves open
+   told as settled, a cause the source only suggests.
+5. **Wording.** Start from `uv run python -m story.validators.close_wording <story> <number>`, which lists each
+   sentence that follows a passage
+   closely: the list is where to look first, and no verdict. A close translation of a source in another language
+   counts. Note each sentence that follows a source's wording or the order of its clauses.
+6. **Cards.** A battle with a card alone has no battle audit: you are its check. Check its card's `battle.yaml`
+   line by line against the files: its sides and commanders, each strength and casualty figure with its author,
+   its date and its site.
+7. **Page files.** Check each page's `date`, `when` and `tally` against its text and the claims, and that each of
+   its `sources` is a work the page's files cite for what the text says.
+
+## The review
+
+You change no text: the texts are the writer's. Each claim that is not `found`, each sentence of step 5 and each
+fault of a card or a page file goes into your review, with the sentence of the text, what the file supports, and the
+file's sentence with the file's name. A fault of a marker's position, a zone, a route, or a page's `date`, `when` or
+`tally` is the maps': it goes into your report. A review is a folder, a round. Make the folder the context gives
+under `write`, and write in it the file the context gives under `files`, with the `seen` it gives for that file, also
+where the texts pass:
+
+```yaml
+failures:
+  - page: jargeau
+    says: "The text has 12 June; Cagny, line 4410, has Sunday 12 June and the Journal 11 June: give both."
+actioned: false
+seen: 0              # the `seen` the context gives for this file
+```
+
+- Each failure has what it `says` and the `page` it is about, with the `source` sentence it goes against.
+- Put every text in double quotes, with a `\"` for a double quote inside.
+- Texts that pass have `failures: []`.
+
+The context gives the folder of your last round under `review`, where there is one. Where a failure has a `reply`,
+the writer holds that the text is right. Accept it and leave it out, or keep it.
+
+Then check the task again. While the texts have failures, for you or for the other reviewer, the task waits for the
+writer, and asks you again once the writer has answered.
+
+## Your report
+
+Under `unresolved` each claim the claims mark `open` or `disputed`, with how the text tells it, the claims the story
+turns on with the work each rests on, the count of claims you checked per page, and each failure you wrote.

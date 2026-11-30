@@ -44,8 +44,8 @@ right so it reads again, and change nothing else in it.
 ## The review
 
 A review is a folder, a round, with one file for the researcher. Make the folder the context gives under `write`,
-and in it the file the context names under `files`, under exactly that name. Change no earlier round, except to
-put a broken file right.
+and in it the file the context names under `files`, under exactly that name, with the `seen` it gives. Change no
+earlier round, except to put a broken file right.
 
 ```yaml
 failures:
@@ -54,6 +54,7 @@ failures:
   - page: reims
     says: "No claim gives who crowned the king."
 actioned: false
+seen: 0              # the `seen` the context gives for this file
 ```
 
 - Each failure has what it `says` and the `claim` or the `page` it is about, or neither for a fault of the whole

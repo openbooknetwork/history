@@ -1,0 +1,121 @@
+"""The phase pages of one battle as its implementor builds them: a generator `.plans/<battle id>.mjs` that writes a
+folder for each phase page of the plan, with a battle plan as the page's emblem, and the text of each phase page."""
+
+import hashlib
+import json
+
+from .disk import ROOT, read_json_yaml
+from .maps import SectionMaps, run
+from .validators.names_check import NamesFileError, names_check
+from .validators.rules_lint import lint
+from .validators.units_check import Unreadable, units_check
+
+
+class BattlePages:
+    """The phase pages of one battle. It holds no state: every answer is read from the story's folder."""
+
+    def __init__(self, story, page_list, battle):
+        self.story, self.list, self.battle = story, page_list, battle
+        self.maps = SectionMaps(story, page_list)
+        self.generator = story / ".plans" / f"{battle}.mjs"
+        self.plan_file = page_list.folder / "battles" / f"{battle}.yaml"
+        # the digest of the inputs and files of the last second run that changed nothing
+        self.checked = story / ".plan" / f"{battle}.checked"
+
+    def pages(self):
+        """The ids of the battle's phase pages, in the order of the plan."""
+        return [p.get("id") for p in self.list.pages if isinstance(p, dict) and p.get("phase_of") == self.battle]
+
+    def folders(self):
+        """The folder of each phase page that has one, by its id."""
+        return {page: folder for page in self.pages() if (folder := self.maps.page_folder(page))}
+
+    def own(self, line):
+        """True for a line about a file of one of the battle's phase pages."""
+        return any(f"/{folder.name}/" in line for folder in self.folders().values())
+
+    def lacks(self):
+        """What the battle's phase pages lack against its plan, a line each: nothing where every page stands."""
+        if not self.pages():
+            return []
+        lacks = [] if self.generator.is_file() else [f"its generator `.plans/{self.battle}.mjs`"]
+        plan, _ = read_json_yaml(self.plan_file) if self.plan_file.is_file() else (None, None)
+        planned = {unit.get("id") for side in (plan or {}).get("sides") or [] for unit in side.get("units") or []}
+        drawn = set()
+        folders = self.folders()
+        for page in self.pages():
+            folder = folders.get(page)
+            if folder is None:
+                lacks.append(f"the phase page `{page}`: its folder `<nnn>-{page}`, one only")
+                continue
+            data, _ = read_json_yaml(folder / "page.yaml") if (folder / "page.yaml").is_file() else (None, None)
+            emblem = data.get("emblem") if isinstance(data, dict) else None
+            units = emblem.get("units") if isinstance(emblem, dict) else None
+            if not (isinstance(emblem, dict) and emblem.get("kind") == "battle-plan" and units):
+                lacks.append(f"the phase page `{page}`: a page.yaml with a `battle-plan` emblem and its units")
+            drawn |= {unit.get("id") for unit in units or [] if isinstance(unit, dict)}
+            text = folder / "text" / "en.md"
+            if not (text.is_file() and text.read_text().strip()):
+                lacks.append(f"the phase page `{page}`: its text, text/en.md")
+        missing = sorted(planned - drawn)
+        lacks += [f"the unit `{unit}` of the battle's plan, on one of its phase pages" for unit in missing]
+        return lacks
+
+    def written(self):
+        """A digest of each file a generator of the section could write: the section's pages and the story's shared
+        files."""
+        folders = [self.maps.folder, self.story / "shared"]
+        files = sorted(f for folder in folders if folder.is_dir() for f in folder.rglob("*") if f.is_file())
+        return {str(f): hashlib.sha256(f.read_bytes()).hexdigest() for f in files}
+
+    def inputs(self):
+        """A digest of what a run of the generator rests on and of what it wrote: while it stands, a second run
+        would show nothing new."""
+        files = [self.generator, self.plan_file] + sorted((self.story / ".plans").glob("*.mjs"))
+        found = {str(f): hashlib.sha256(f.read_bytes()).hexdigest() for f in files if f.is_file()}
+        return hashlib.sha256(json.dumps([found, self.written()], sort_keys=True).encode()).hexdigest()
+
+    def rerun_wanted(self):
+        """True unless a second run of the generator already changed nothing, with the same inputs and files."""
+        return not (self.checked.is_file() and self.checked.read_text() == self.inputs())
+
+    def rerun(self):
+        """What a second run of the generator shows, a line each: nothing where it runs and changes no file. A
+        file it changes outside the battle's phase pages counts too: a generator writes its own pages only."""
+        before = self.written()
+        said, ok = run(["node", str(self.generator.relative_to(ROOT))])
+        if not ok:
+            return [f"a run of the generator that ends well, not: {' '.join(said[-3:])}"]
+        after = self.written()
+        changed = sorted(f for f in before.keys() | after.keys() if before.get(f) != after.get(f))
+        if not changed:
+            self.checked.write_text(self.inputs())
+        return [f"a second run of the generator that changes no file, not {f}" for f in changed]
+
+    def check_lacks(self):
+        """What the book's checks find in the battle's phase pages, a line each: a second run of the generator that
+        changes a file, the units check, the engine's check, the names check and the linter."""
+        name, number, ids = self.story.name, self.list.number, self.pages()
+        # The generator runs once only for the same inputs: a reviewer's gate asks too, and two runs at once would
+        # each see the other's writes.
+        lacks = self.rerun() if self.rerun_wanted() else []
+        if lacks:
+            return lacks
+        try:
+            units = units_check(name, number, ids)
+            # blocks on each other or outside the map are faults; a marker on a block or a thin block are notes
+            faults = [line for line in units["lines"] if line.lstrip().startswith(("overlap", "outside"))]
+            lacks += [f"units-check: {line.strip()}" for line in faults]
+        except Unreadable as error:
+            lacks.append(f"units-check: {error}")
+        said, _ = run(["./node_modules/.bin/harita", "check", name, *ids, "--places"])
+        lacks += [f"harita check: {line}" for line in said if self.own(line) and not line.startswith("waiting:")]
+        try:
+            lacks += [f"names-check: {line}" for line in names_check(name, [number])
+                      if self.own(line) and " is first named in " not in line]
+        except (NamesFileError, FileNotFoundError) as error:
+            lacks.append(f"names-check: {error}")
+        faults, _ = lint(name, [number])
+        lacks += [f"rules-lint: {f.get('file')}: {f.get('field')}: {f.get('new') or f.get('old')}"
+                  for f in faults if self.own(str(f.get("file")))]
+        return lacks

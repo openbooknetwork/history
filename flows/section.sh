@@ -10,7 +10,7 @@ runs() { cat ../content/*/"$1"/.plan/log/"$2".jsonl ../content/"$1"/.plan/log/"$
 for pass in 1 2 3 4 5 6; do
   echo "== pass $pass"
   before=$(runs "$1" "$2")
-  uv run winslow run --mode headless --workflow build --story "$1" --section "$2"; status=$?
+  uv run winslow run --mode headless --workflow old-build --story "$1" --section "$2"; status=$?
   # every task is done, or the pass ran nothing: another pass would find the same
   [ $status -eq 0 ] || [ "$(runs "$1" "$2")" = "$before" ] && exit $status
 done

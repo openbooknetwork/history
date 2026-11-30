@@ -4,10 +4,10 @@
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, first
 
-from ...claims import read_from
+from story.claims import read_from
 from ...constraints import ClaimsReviewed, PageListAgreed
-from ...mapdesign import MapDesign, in_short
-from ...names import Names
+from story.mapdesign import MapDesign, in_short
+from story.names import Names
 from ...storyfile import StoryFile
 from story.task import StoryTask
 

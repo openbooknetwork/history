@@ -75,7 +75,7 @@ def section_list_lacks(page_lists, section):
 
 def section_plan_lacks(story, page_lists, claims, section, ids):
     """What the section's plan lacks, without what concerns its phase pages, which are its battles' work."""
-    from .mapdesign import MapDesign
+    from story.mapdesign import MapDesign
 
     pages = page_lists.of(section)
     data, _ = claims.read() if claims.file.is_file() else (None, None)

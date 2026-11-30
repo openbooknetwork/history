@@ -21,14 +21,15 @@ you have read it in a source file of the story. Read `agents/evidence.md` first.
 
 You change no plan: each is its coordinator's. Every fault goes into your review, and the coordinator puts it
 right. A review is a folder, a round, with one file for each plan: the section's plan and each battle's. Make the
-folder the context gives under `write`. The context gives under `files` the name of the file of each plan: write
-one for every plan, under exactly that name, also for a plan that passes.
+folder the context gives under `write`. The context gives under `files` the file of each plan and its `seen`:
+write one for every plan, under exactly that name and with that `seen`, also for a plan that passes.
 
 ```yaml
 failures:
   - page: patay
     says: "Lignerolles is not in the passage the route names."
 actioned: false
+seen: 0              # the `seen` the context gives for this file
 ```
 
 - Each failure has what it `says`, and the `page` it is about where it is about one.

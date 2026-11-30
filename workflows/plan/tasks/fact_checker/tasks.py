@@ -20,6 +20,7 @@ class CheckPlan(Reviewer, SectionTask):
     a plan has failures."""
 
     groups = "fact-checker"
+    agent_name = "fact-checker-{section}"
     max_reviews = 5
     dependencies = (WritePlan, WriteBattlePlan)
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned)

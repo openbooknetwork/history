@@ -14,6 +14,7 @@ class AuditBattle(Reviewer, BattleTask):
     of the battle."""
 
     groups = "battle-auditor"
+    agent_name = "battle-auditor-{section}-{battle}"
     dependencies = BuildBattle
     checkability_constraints = (BriefAgreed, BriefSliced)
 

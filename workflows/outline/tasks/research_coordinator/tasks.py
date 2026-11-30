@@ -10,6 +10,7 @@ class FindArticles(OutlineTask):
     """The Wikipedia articles of the story are found and listed in `wikipedia.urls`."""
 
     groups = "research-coordinator"
+    agent_name = "research-coordinator"
     dependencies = "write-brief"
     checkability_constraints = BriefWritten
 
@@ -27,6 +28,7 @@ class FetchArticles(OutlineTask):
     """Every article of `wikipedia.urls` is in `.wikipedia/`, as `<Title>.wiki`."""
 
     groups = "research-coordinator"
+    agent_name = "research-coordinator"
     dependencies = FindArticles
     checkability_constraints = ArticlesListed
     success_constraints = ArticlesFetched
@@ -40,6 +42,7 @@ class FindReferences(OutlineTask):
     """The sources other than Wikipedia are found and listed in `references.urls`."""
 
     groups = "research-coordinator"
+    agent_name = "research-coordinator"
     dependencies = FetchArticles
     # Without these the task asks for the action before the articles whose footnotes lead to the sources are on disk.
     checkability_constraints = (ArticlesListed, ArticlesFetched)
@@ -61,6 +64,7 @@ class FetchReferences(OutlineTask):
     with another address of the same work, or to take off the list."""
 
     groups = "research-coordinator"
+    agent_name = "research-coordinator"
     dependencies = FindReferences
     checkability_constraints = ReferencesListed
     success_constraints = ReferencesFetched
@@ -75,6 +79,7 @@ class WriteSourceMap(OutlineTask):
     and `.plan/sources.yaml` what each section rests on and where the sources differ from the brief."""
 
     groups = "research-coordinator"
+    agent_name = "research-coordinator"
     dependencies = FetchReferences
     # Without these the task asks for the map before the sources it describes are listed and on disk.
     checkability_constraints = (ArticlesListed, ArticlesFetched, ReferencesListed, ReferencesFetched)

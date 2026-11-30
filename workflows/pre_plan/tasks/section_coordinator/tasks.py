@@ -15,6 +15,7 @@ class WritePageList(Producer, StoryTask):
 
     section = Parameter()
     groups = "section-coordinator"
+    agent_name = "section-coordinator-{section}"
     checkability_constraints = (BriefAgreed, BriefSliced)
 
     @classmethod

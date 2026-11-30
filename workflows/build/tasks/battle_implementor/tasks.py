@@ -15,6 +15,7 @@ class BuildBattle(Producer, BattleTask):
     book's checks pass on them. Its reviewer is the battle auditor."""
 
     groups = "battle-implementor"
+    agent_name = "battle-implementor-{section}-{battle}"
     dependencies = DrawMaps
     checkability_constraints = (BriefAgreed, BriefSliced)
 

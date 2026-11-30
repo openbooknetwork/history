@@ -26,6 +26,7 @@ class EditStory(Reviewer, StoryTask):
     fix it asks for goes through their reviews again."""
 
     groups = "editor"
+    agent_name = "editor"
     dependencies = (WriteTexts, BuildBattle, *SECTION_REVIEWERS, PlaceImages)
     checkability_constraints = (BriefAgreed, BriefSliced)
 

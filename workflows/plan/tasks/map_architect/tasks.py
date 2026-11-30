@@ -18,6 +18,7 @@ class DesignMap(StoryTask):
     says another thing asks for the design again."""
 
     groups = "map-architect"
+    agent_name = "map-architect"
     dependencies = "decide-names"
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
 
@@ -50,6 +51,7 @@ class ApplyMap(StoryTask):
     """The map fields of `story.yaml` are those of the map design, which the map engine reads from there."""
 
     groups = "map-architect"
+    agent_name = "map-architect"
     dependencies = DesignMap
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
 

@@ -17,6 +17,7 @@ class ExportPlan(StoryTask):
     book's validators read the Markdown. Winslow writes them; nobody edits them."""
 
     groups = "overseer"
+    agent_name = "overseer"
     checkability_constraints = (BriefAgreed, BriefSliced)
 
     def can_check(self):
@@ -45,6 +46,7 @@ class PlaceImages(StoryTask):
     generator writes, with the port of generated-check."""
 
     groups = "overseer"
+    agent_name = "overseer"
     checkability_constraints = (BriefAgreed, BriefSliced)
 
     # by name: the tasks of the sections import this module for ExportPlan

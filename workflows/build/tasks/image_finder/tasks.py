@@ -14,6 +14,7 @@ class FindImages(Producer, SectionTask):
     credit, or `none`, in `.plan/images/<number>.yaml`. Its reviewer is the fact checker of the images."""
 
     groups = "image-finder"
+    agent_name = "image-finder-{section}"
     dependencies = WriteTexts
     checkability_constraints = (BriefAgreed, BriefSliced)
 

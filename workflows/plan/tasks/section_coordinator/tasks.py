@@ -19,6 +19,7 @@ class WritePlan(Producer, SectionTask):
     `map.yaml`, `text.yaml` and `battles.yaml` beside it, with a card for each battle that has a card alone."""
 
     groups = "section-coordinator"
+    agent_name = "section-coordinator-{section}"
     dependencies = ("review-claims", "decide-names", "design-map")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
 

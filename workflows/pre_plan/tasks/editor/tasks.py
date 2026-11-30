@@ -14,6 +14,7 @@ class ReviewPageLists(Reviewer, StoryTask):
     writes a round with a file for each section, and waits while a section has failures to put right."""
 
     groups = "editor"
+    agent_name = "editor"
     dependencies = WritePageList
     checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten)
 

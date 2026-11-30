@@ -18,6 +18,7 @@ class DrawZones(Producer, StoryTask):
     second run of the generator changes no file. It is the producer of the review cycle of the zones."""
 
     groups = "map-keeper"
+    agent_name = "map-keeper"
     dependencies = ExportPlan
     checkability_constraints = (BriefAgreed, BriefSliced)
 

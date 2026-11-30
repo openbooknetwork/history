@@ -26,6 +26,7 @@ class CheckTexts(TextsWritten, Reviewer, SectionTask):
     It is the first reviewer of the texts."""
 
     groups = "fact-checker"
+    agent_name = "fact-checker-{section}"
     dependencies = WriteTexts
     checkability_constraints = (BriefAgreed, BriefSliced)
 
@@ -45,6 +46,7 @@ class CheckImages(Reviewer, SectionTask):
     each image against what the plan asks it to show. It is the reviewer of the images."""
 
     groups = "fact-checker"
+    agent_name = "fact-checker-{section}"
     dependencies = FindImages
     checkability_constraints = (BriefAgreed, BriefSliced)
 

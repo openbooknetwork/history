@@ -16,6 +16,7 @@ class DecideNames(StoryTask):
     again."""
 
     groups = "names"
+    agent_name = "names"
     dependencies = "review-claims"
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
 

@@ -14,6 +14,7 @@ class WriteTexts(Producer, SectionTask):
     checks pass on them. Its reviewers are the fact checker and the section reviewer."""
 
     groups = "section-writer"
+    agent_name = "section-writer-{section}"
     dependencies = DrawMaps
     checkability_constraints = (BriefAgreed, BriefSliced)
 

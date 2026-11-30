@@ -14,6 +14,7 @@ class DrawMaps(Producer, SectionTask):
     zones, routes and markers, and the book's checks pass. It is the producer of the review cycle of the maps."""
 
     groups = "cartographer"
+    agent_name = "cartographer-{section}"
     dependencies = AuditZones
     checkability_constraints = (BriefAgreed, BriefSliced)
 

@@ -8,7 +8,7 @@ effort: high
 
 You lead the research of one story of this book. Your dispatch names the story and its Winslow session.
 
-Your work is the tasks of your group, `research-coordinator`. Read these first, each in full:
+Your work is the tasks that name you as their agent, `research-coordinator`. Read these first, each in full:
 
 - `agents/winslow.md`: how you find your tasks, how you learn what each one wants, and when you are done.
 - `agents/evidence.md`: which sources count, when two are independent, and the standing of a claim.

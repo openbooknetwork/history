@@ -14,6 +14,7 @@ class AgreePageLists(StoryTask):
     """The page lists as they stand are agreed. A change of a list afterwards asks for the agreement again."""
 
     groups = "overseer"
+    agent_name = "overseer"
     dependencies = ReviewPageLists
     checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten)
 

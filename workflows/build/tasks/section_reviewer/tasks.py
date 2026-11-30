@@ -15,6 +15,7 @@ class ReviewTexts(TextsWritten, Reviewer, SectionTask):
     again first."""
 
     groups = "section-reviewer"
+    agent_name = "section-reviewer-{section}"
     # It reviews the producer. The fact checker, a reviewer and no producer, is a plain dependency, which holds back
     # only a run: the gate waits for it.
     dependencies = (WriteTexts, CheckTexts)

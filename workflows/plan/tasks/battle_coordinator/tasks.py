@@ -23,6 +23,7 @@ class WriteBattlePlan(Producer, StoryTask):
     section = Parameter()
     battle = Parameter()
     groups = "battle-coordinator"
+    agent_name = "battle-coordinator-{section}-{battle}"
     dependencies = WritePlan
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned)
 

@@ -15,6 +15,7 @@ class ReviewClaims(Reviewer, SectionTask):
     is there or the researcher has actioned the last one, and waits while the last one has failures."""
 
     groups = "research-reviewer"
+    agent_name = "research-reviewer-{section}"
     max_reviews = 5
     dependencies = WriteClaims
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)

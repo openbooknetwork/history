@@ -16,6 +16,7 @@ class AuditZones(Reviewer, StoryTask):
     review cycle of the zones: it writes a round once the zones stand, and waits while they have failures."""
 
     groups = "map-auditor"
+    agent_name = "map-auditor"
     dependencies = DrawZones
     checkability_constraints = (BriefAgreed, BriefSliced)
 
@@ -39,6 +40,7 @@ class AuditMaps(Reviewer, SectionTask):
     have failures."""
 
     groups = "map-auditor"
+    agent_name = "map-auditor-{section}"
     # by name: the cartographer's module imports this one for AuditZones
     dependencies = "DrawMaps"
     checkability_constraints = (BriefAgreed, BriefSliced)

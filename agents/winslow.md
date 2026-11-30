@@ -6,12 +6,10 @@ when each is done.
 
 ## Your tasks
 
-Your tasks are the ones in the group named after your role. Your dispatch names the story and the Winslow
-session. `apply_filter` with the session and the query `!g <your role>` gives the keys of your tasks.
-
-Where your dispatch also names a section, a battle or a page, your role has one task for each of them, and yours
-are the ones with that value. `roster` with the session gives every task its `key`, its `groups` and its
-`parameters`: take the tasks of your group whose parameters are the ones your dispatch names.
+Your dispatch names the story, the Winslow session and your agent name, such as `section-writer-040`. Your tasks
+are the ones that name you as their agent. `apply_filter` with the session and the query `!a <your agent name>`
+gives their keys. The filter matches a name that contains yours, so keep the keys whose `agent_name` in `roster`
+is exactly yours.
 
 ## The two calls
 
@@ -54,5 +52,5 @@ what a task wants.
 
 - A task is done when its check passes. The check reads the disk, so the only way to finish a task is to do
   its work.
-- You work on the tasks of your own group.
-- Winslow starts no agent and you start none: each role is a session of its own.
+- You work on the tasks that name you as their agent.
+- You start no agent: each agent is a session of its own.

@@ -16,6 +16,7 @@ class WriteBrief(OutlineTask):
     `.plan/brief.yaml` lists the sections with what each is sized for. The two agree."""
 
     groups = "overseer"
+    agent_name = "overseer"
 
     def check(self):
         lacks = self.brief.summary()
@@ -28,6 +29,7 @@ class AgreeCoverage(OutlineTask):
     """Each section that rests on Wikipedia alone has a ruling that lets it go on."""
 
     groups = "overseer"
+    agent_name = "overseer"
     dependencies = WriteSourceMap
     checkability_constraints = SourceMapWritten
 
@@ -45,6 +47,7 @@ class SettleBrief(OutlineTask):
     """Each point where the sources differ from the brief has a ruling: the brief changes, or it stays."""
 
     groups = "overseer"
+    agent_name = "overseer"
     dependencies = WriteSourceMap
     checkability_constraints = SourceMapWritten
 
@@ -63,6 +66,7 @@ class AgreeBrief(OutlineTask):
     """The brief as it stands is agreed. A change of the brief afterwards asks for the agreement again."""
 
     groups = "overseer"
+    agent_name = "overseer"
     dependencies = (AgreeCoverage, SettleBrief)
     checkability_constraints = (BriefWritten, SourceMapWritten)
 
@@ -88,6 +92,7 @@ class WriteRules(OutlineTask):
     """The standing rules of the story are written in `.plan/rules.md`."""
 
     groups = "overseer"
+    agent_name = "overseer"
     dependencies = AgreeBrief
     checkability_constraints = BriefAgreed
 
@@ -102,6 +107,7 @@ class SliceBrief(OutlineTask):
     slices stale, and the task fails until they are cut again."""
 
     groups = "overseer"
+    agent_name = "overseer"
     dependencies = AgreeBrief
     success_constraints = BriefSliced
     runnability_constraints = BriefAgreed

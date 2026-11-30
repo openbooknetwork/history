@@ -15,6 +15,7 @@ class WriteClaims(Producer, SectionTask):
     file it names. It is the producer of a review cycle: the researcher puts the failures of a review right."""
 
     groups = "researcher"
+    agent_name = "researcher-{section}"
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
 
     def can_check(self):

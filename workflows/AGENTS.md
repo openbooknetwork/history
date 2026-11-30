@@ -21,10 +21,12 @@ rules of a task. This file adds what holds for this repository alone.
 
 ## Roles
 
-- A task belongs to the role that does it, and its group is that role: `groups = "research-coordinator"`.
-  An agent finds its tasks with the filter `!g <role>`.
-- Work the agent does itself is a task without `run`. Work the agent only starts, such as a fetch, is a task
-  with `run`. Both carry the role's group.
+- A task names the agent that does it: `agent_name = "<role>"` for a task of the story,
+  `"<role>-{section}"` for a task of one section, and `"<role>-{section}-{battle}"` for a task of one battle.
+  One agent works every task of its name, and finds them with the filter `!a <agent name>`.
+- Its group is its role, `groups = "research-coordinator"`, for filters alone.
+- Work the agent does itself is a task without `run`. Work Winslow does, such as a fetch, is a task with `run`,
+  and names the agent that acts where its run cannot finish.
 
 ## What a rule finds missing
 

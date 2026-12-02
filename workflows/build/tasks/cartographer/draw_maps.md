@@ -49,6 +49,8 @@ Write only the section's page files, routes and markers, and your generator.
 
 ## The review
 
+A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
+
 A map auditor checks your maps against the sources and the captures. Where its last review has failures, the task
 asks you again: the context gives them under `failures` by reviewer, and your review file of each reviewer under
 `reviews`. Put each right, or add `reply` to that failure in double quotes where your work stands, then set

@@ -4,8 +4,7 @@ from winslow import Constraint
 
 from story.reviews import round_passed
 
-from story.claims import Claims, read_from
-from .fullplan import section_plan_lacks
+from story.claims import Claims
 
 
 class PageListAgreed(Constraint):
@@ -32,14 +31,4 @@ class ClaimsReviewed(Constraint):
             if not round_passed(task, "review-claims", {"section": pages.number}, 1) or claims.lacks(ids):
                 waiting.append(pages.number)
         self.reject_if(waiting, f"the claims of {len(waiting)} sections are not whole with a passed review")
-        return True
-
-
-class SectionPlanned(Constraint):
-    """The plan of the task's section is whole, apart from its battles' phase pages."""
-
-    def apply(self, task):
-        _, ids = read_from(task.story, [pages.number for pages in task.page_lists.lists])
-        lacks = section_plan_lacks(task.story, task.page_lists, Claims(task.story, task.section), task.section, ids)
-        self.reject_if(lacks, f"the plan of the section {task.section} is not whole")
         return True

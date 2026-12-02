@@ -69,6 +69,8 @@ not_found:
 
 ## The review
 
+A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
+
 A reviewer reads your claims and writes a review file. Where its last review has failures, the task asks you
 again. The context gives them under `failures` by reviewer, each with what it `says` and the `claim` or the
 `page` it is about, and gives the review file of each reviewer under `reviews`.

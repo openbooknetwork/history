@@ -23,7 +23,7 @@ class BuildBattle(Producer, BattleTask):
         # The phase pages take their numbers after the battle's page, so the section's maps stand first. A
         # dependency holds back only a run: the gate waits for them.
         self.block_if(self.maps.lacks(), f"the maps of the section {self.section} do not stand")
-        self.block_if(not self.battle_pages.plan_file.is_file(), f"the battle {self.battle} has no plan")
+        self.block_if(not self.battle_pages.plan_whole(), f"the battle {self.battle} has no whole plan")
         block_at_limit(self, f"the battle {self.battle}")
         return True
 

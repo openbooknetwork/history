@@ -4,7 +4,7 @@ of `scripts/plan-schemas/battle.schema.json`, with its phase pages in the sectio
 
 from story.disk import read_json_yaml
 
-from .fullplan import about, card_lacks, schema_lacks
+from story.fullplan import about, card_lacks, schema_lacks
 
 
 class BattlePlan:

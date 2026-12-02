@@ -4,7 +4,12 @@ folder for each phase page of the plan, with a battle plan as the page's emblem,
 import hashlib
 import json
 
+from .battleplan import BattlePlan
+from .claims import read_from
 from .disk import ROOT, read_json_yaml
+from .fullplan import section_list_lacks
+from .mapdesign import MapDesign
+from .pagelists import PageLists
 from .maps import SectionMaps, run
 from .validators.names_check import NamesFileError, names_check
 from .validators.rules_lint import lint
@@ -21,6 +26,14 @@ class BattlePages:
         self.plan_file = page_list.folder / "battles" / f"{battle}.yaml"
         # the digest of the inputs and files of the last second run that changed nothing
         self.checked = story / ".plan" / f"{battle}.checked"
+
+    def plan_whole(self):
+        """True when the battle's plan is whole, as the plan workflow's check of it says."""
+        _, ids = read_from(self.story, [pages.number for pages in PageLists(self.story).lists])
+        design, _ = MapDesign(self.story).read()
+        lists = section_list_lacks(PageLists(self.story), self.list.number)
+        plan = BattlePlan(self.story, self.list, self.battle)
+        return self.plan_file.is_file() and not plan.lacks(lists, ids, design if isinstance(design, dict) else {})
 
     def pages(self):
         """The ids of the battle's phase pages, in the order of the plan."""

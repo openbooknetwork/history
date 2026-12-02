@@ -2,6 +2,9 @@
 
 from winslow import Constraint
 
+from .claims import Claims, read_from
+from .fullplan import section_plan_lacks
+
 
 class BriefWritten(Constraint):
     def apply(self, task):
@@ -27,4 +30,14 @@ class BriefSliced(Constraint):
         self.reject_if(
             stale, f"{len(stale)} slices of the brief are not cut from the brief as it stands", context=context
         )
+        return True
+
+
+class SectionPlanned(Constraint):
+    """The plan of the task's section is whole, apart from its battles' phase pages."""
+
+    def apply(self, task):
+        _, ids = read_from(task.story, [pages.number for pages in task.page_lists.lists])
+        lacks = section_plan_lacks(task.story, task.page_lists, Claims(task.story, task.section), task.section, ids)
+        self.reject_if(lacks, f"the plan of the section {task.section} is not whole")
         return True

@@ -29,14 +29,35 @@ Search the file for the quote and read the passage around it.
 Check in full each date, each place and each figure, every `agreed` claim, every entry of `not_found`, and each
 claim the story turns on. Of the rest, read one in three.
 
+## Who finds it fixes it
+
+A fault you can put right from where you stand, with no research of the producer's, you put right yourself in the
+producer's file: a wording, a quote you have read in its file, a date or a figure the source gives, a name in its
+form. List each such fix in your round file under `fixed`, with what it was about and what you changed, and the
+producer is not asked about it:
+
+```yaml
+fixed:
+  - claim: "040.7"
+    did: "Added Trevelyan's line for the date, which the claim gave with no quote."
+```
+
+A fault you cannot fix so, or one you are not sure of, goes into your review as a failure, and the producer puts
+it right.
+
 ## What you do with a fault
 
-You change no claim: the claims file is the researcher's. Every fault you find goes into your review, and the
+You change the producer's work only as "Who finds it fixes it" says. Every fault you find goes into your review, and the
 researcher puts it right.
 
 The context gives the folder of the last round under `review`, where there is one. Where its failures have a
 `reply`, the researcher holds that the claim is right as it stands. Accept the reply and leave the failure out
 of your new review, or keep it where the reply does not hold.
+
+A round after the first checks what changed: each failure of the last round, against the researcher's fix or
+reply, and each claim the researcher added or changed since. The claims a round passed stand: a new failure in
+one of them is only for a fault the story turns on, such as a wrong date, a wrong side or a figure no quote
+gives. A review that finds new faults each round never ends, and the researcher answers what you asked.
 
 Where the task says the last review cannot be read, a file in the folder under `review` is broken: put its YAML
 right so it reads again, and change nothing else in it.

@@ -49,14 +49,40 @@ Read these first:
 7. **Page files.** Check each page's `date`, `when` and `tally` against its text and the claims, and that each of
    its `sources` is a work the page's files cite for what the text says.
 
+## Who finds it fixes it
+
+A fault you can put right from where you stand, with no research of the producer's, you put right yourself in the
+producer's file: a wording, a quote you have read in its file, a date or a figure the source gives, a name in its
+form. List each such fix in your round file under `fixed`, with what it was about and what you changed, and the
+producer is not asked about it:
+
+```yaml
+fixed:
+  - page: jargeau
+    did: "The garrison was given as one figure; it now gives the three counts of the sources."
+```
+
+A fault you cannot fix so, or one you are not sure of, goes into your review as a failure, and the producer puts
+it right.
+
+Fix only in the files of the producer you review. The plan's files, the claims, the names, the map design and the
+section's plan, are the plan workflow's: a fault in them goes into your report, never into a fix.
+
+Where a script writes the file, a page generator of `.plans/` or a battle's generator, the fix goes into the script,
+and you run it: the file shows the change, and the next run keeps it. A file says it is written by a script in its
+first line.
+
+The texts have other reviewers, who do not see a fix of yours: fix only a fact, as its source gives it, and leave
+the wording to the section reviewer.
+
 ## The review
 
-You change no text: the texts are the writer's. Each claim that is not `found`, each sentence of step 5 and each
-fault of a card or a page file goes into your review, with the sentence of the text, what the file supports, and the
-file's sentence with the file's name. A fault of a marker's position, a zone, a route, or a page's `date`, `when` or
-`tally` is the maps': it goes into your report. A review is a folder, a round. Make the folder the context gives
-under `write`, and write in it the file the context gives under `files`, with the `seen` it gives for that file, also
-where the texts pass:
+You change the producer's work only as "Who finds it fixes it" says. Each claim that is not `found`, each sentence
+of step 5 and each fault of a card or a page file goes into your review, with the sentence of the text, what the
+file supports, and the file's sentence with the file's name. A fault of a marker's position, a zone, a route, or a
+page's `date`, `when` or `tally` is the maps': it goes into your report. A review is a folder, a round. Make the
+folder the context gives under `write`, and write in it the file the context gives under `files`, with the `seen` it
+gives for that file, also where the texts pass:
 
 ```yaml
 failures:
@@ -72,6 +98,11 @@ seen: 0              # the `seen` the context gives for this file
 
 The context gives the folder of your last round under `review`, where there is one. Where a failure has a `reply`,
 the writer holds that the text is right. Accept it and leave it out, or keep it.
+
+A round after the first checks what changed: each failure of the last round, against the producer's fix or reply,
+and what the producer added or changed since. What a round passed stands: a new failure in it is only for a fault
+the story turns on, such as a wrong date, a wrong side or a figure no source gives. A review that finds new faults
+each round never ends.
 
 Then check the task again. While the texts have failures, for you or for the other reviewer, the task waits for the
 writer, and asks you again once the writer has answered.

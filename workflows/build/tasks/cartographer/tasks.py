@@ -1,6 +1,6 @@
 """The tasks of the cartographer, one for each section: a cartographer takes the one whose `section` is its own."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
 from story.disk import ROOT, first, tally
 from story.reviews import ask_for_failures, block_at_limit, depended, reviewer_passed
 from winslow import Producer
@@ -16,7 +16,8 @@ class DrawMaps(Producer, SectionTask):
     groups = "cartographer"
     agent_name = "cartographer-{section}"
     dependencies = AuditZones
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    # the section's plan is the plan workflow's: its maps start once it is whole
+    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned)
 
     def can_check(self):
         # A dependency holds back only a run: the gate waits for the zones' audit.

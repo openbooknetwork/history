@@ -1,13 +1,13 @@
 """The tasks of the fact-checker, one for each section: a fact-checker takes the one whose `section` is its own."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
 from story.reviews import ask_for_review, block_while_pending, review_context
 from winslow import Reviewer
 
-from ...battleplan import BattlePlan
-from ...fullplan import section_list_lacks
+from story.battleplan import BattlePlan
+from story.fullplan import section_list_lacks
 from story.claims import read_from
-from ...constraints import PageListAgreed, SectionPlanned
+from ...constraints import PageListAgreed
 from story.mapdesign import MapDesign
 from ..base import SectionTask
 from ..battle_coordinator.tasks import WriteBattlePlan

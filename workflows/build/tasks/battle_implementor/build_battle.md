@@ -47,6 +47,8 @@ Write only the battle's generator and its phase pages. A fault of the card or of
 
 ## The review
 
+A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
+
 A battle auditor checks your battle against its plan, its sources and the captures. Where its last review has
 failures, the task asks you again: the context gives them under `failures` by reviewer, and your review file of each
 reviewer under `reviews`. Put each right, in the generator where the generator writes it, or add `reply` to that

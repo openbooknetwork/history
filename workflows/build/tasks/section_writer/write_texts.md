@@ -59,6 +59,8 @@ of their `page.yaml` and the card of a battle that has a card alone.
 
 ## The review
 
+A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
+
 The fact checker reads your texts against the sources, then the section reviewer reads them as the reader does. Where a
 last review has failures, the task asks you again: the context gives them under `failures` by reviewer, and your review
 file of each reviewer under `reviews`. Put each right in the text, or add `reply` to that failure in double quotes where

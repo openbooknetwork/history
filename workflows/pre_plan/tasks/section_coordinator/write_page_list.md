@@ -48,6 +48,8 @@ read the slice again, change the list where the change asks for it, and write th
 
 ## The review
 
+A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
+
 The editor reads every page list together and writes a review, with one file for each section. Where the file of
 your section has failures, the task asks you again. The context gives them under `failures` by reviewer, and
 gives your file of each reviewer under `reviews`.

@@ -1,17 +1,17 @@
 """The tasks of the battle-coordinator, one for each battle with phases: a coordinator takes the one whose
 `battle` is its own."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
 from story.disk import CONTENT, ROOT, first, tally
 from story.pagelists import PageLists
 from story.reviews import ask_for_failures, block_at_limit
 from story.task import StoryTask
 from winslow import Parameter, Producer
 
-from ...battleplan import BattlePlan
-from ...fullplan import section_list_lacks
+from story.battleplan import BattlePlan
+from story.fullplan import section_list_lacks
 from story.claims import read_from
-from ...constraints import PageListAgreed, SectionPlanned
+from ...constraints import PageListAgreed
 from story.mapdesign import MapDesign
 from ..section_coordinator.tasks import WritePlan
 

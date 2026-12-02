@@ -8,7 +8,7 @@ from winslow import Producer
 
 from story.claims import read_from
 from ...constraints import PageListAgreed
-from ...fullplan import section_plan_lacks
+from story.fullplan import section_plan_lacks
 from story.mapdesign import MapDesign
 from story.names import Names
 from ..base import SectionTask

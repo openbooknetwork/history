@@ -134,3 +134,11 @@ To resolve, one of:
   another reviewer listed fixes after its own last round.
 - In Winslow: a reviewer's `fixed` entries count toward the `seen` of the producer's other reviewers, and not toward
   its own file, or it would ask itself again.
+
+## No task writes a story's summary and cover (to resolve)
+
+The Expedition of the Thousand came out of the build with no `summary` and no `cover` in its story.yaml, so the story's
+start view showed no text and the main page no picture. In the old pipeline the overseer wrote both. In the new
+workflows `apply-map` writes only the map fields, and no task writes the rest of story.yaml. They were added by hand.
+To resolve: a task of the build's end, the overseer's, whose check holds that story.yaml has a summary in the form
+of the other stories and a cover that is an image folder of the story, after place-images and before the editor.

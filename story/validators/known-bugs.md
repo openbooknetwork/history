@@ -104,36 +104,16 @@ These live in `story/images/contact_sheet.py`, the port of the script.
   an entity such as `&amp;` in a page id is shown as the character.
 - An image.yaml without `file` makes it crash.
 
-## images-place and generators that place images themselves (to resolve)
+## images-place and generators that place images themselves (resolved)
 
-Seen in the Expedition of the Thousand, 1 December 2026: after place-images, generated-check found section 060's
-markers.yaml files differing from what `.plans/pages060.mjs` writes. That generator reads
-`.plan/images/060.yaml` itself and writes each marker's image id from it. images-place also rewrites placeholder
-names inside the generators of `.plans/` (9 places in that story), so it edited a generator that already resolves
-the ids, and the two outputs no longer agreed. No agent edited a page file by hand. The overseer put it right in
-the generator; the cause is to be confirmed from its report.
+A generator copied placeholder names from the plan at its run, so images-place could not put ids in its source. The
+build no longer writes ids into any file: place-images writes the story's image index, `shared/images.yaml`, and
+kitap resolves each name through it. images-place stays for the stories of the old pipeline.
 
-To resolve and prevent, one of:
-- images-place leaves alone a generator that reads `.plan/images/`, and lets it place its own images by running.
-- Or the instructions of the cartographer and the battle implementor say a generator writes placeholders and never
-  reads the images list, so images-place alone places images.
-Then a test of place-images on a story whose generator resolves the images, beside one whose generator does not.
+## A reviewer's own fixes are not seen by the other reviewers (resolved)
 
-## A reviewer's own fixes are not seen by the other reviewers (to resolve)
-
-Under "who finds it fixes it", a reviewer puts a small fault right in the producer's file and lists it under
-`fixed` in its round. The producer's other reviewers are not asked about it: Winslow asks a reviewer again when the
-producer's actioned count changes, and a reviewer's own fix does not change it. It matters where a producer has more
-than one reviewer: the texts, with the fact checker, the section reviewer and the editor. A wording fix of the
-section reviewer or the editor that changes a meaning by mistake is never fact-checked, and the editor's fixes come
-after every other review passed. Today only the instructions soften it: the fact checker fixes facts alone, and the
-section reviewer and the editor only wording that changes no fact.
-
-To resolve, one of:
-- In history: a text reviewer's check also reads the other reviewers' latest rounds, and asks for a round where
-  another reviewer listed fixes after its own last round.
-- In Winslow: a reviewer's `fixed` entries count toward the `seen` of the producer's other reviewers, and not toward
-  its own file, or it would ask itself again.
+Winslow 0.10 binds a review to a fingerprint of the producer's work. A change by anyone, a reviewer's own fix
+included, asks every reviewer of the producer again.
 
 ## No task writes a story's summary and cover (to resolve)
 

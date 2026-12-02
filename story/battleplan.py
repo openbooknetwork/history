@@ -3,6 +3,7 @@ of `scripts/plan-schemas/battle.schema.json`, with its phase pages in the sectio
 `content/<story>/shared/battles/<battle id>/battle.yaml`."""
 
 from story.disk import read_json_yaml
+from story.reviews import digest
 
 from story.fullplan import about, card_lacks, schema_lacks
 
@@ -13,6 +14,18 @@ class BattlePlan:
     def __init__(self, story, page_list, battle):
         self.story, self.list, self.battle = story, page_list, battle
         self.file = page_list.folder / "battles" / f"{battle}.yaml"
+
+    def card(self):
+        return self.story / "shared" / "battles" / self.battle / "battle.yaml"
+
+    def fingerprint(self):
+        """The fingerprint of the battle's plan: its file, its ground, its card, and its phase pages in the section's
+        pages.yaml."""
+        data, _ = read_json_yaml(self.list.file) if self.list.file.is_file() else (None, None)
+        own = [p for p in data if isinstance(p, dict) and p.get("phase_of") == self.battle] \
+            if isinstance(data, list) else []
+        ground = self.file.with_name(f"{self.battle}-ground.geojson")
+        return digest(own, [self.file, ground, self.card()])
 
     @property
     def phased(self):

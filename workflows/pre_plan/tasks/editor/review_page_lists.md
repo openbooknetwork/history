@@ -37,32 +37,30 @@ it right.
 You change the producer's work only as "Who finds it fixes it" says. Every fault you find goes into your review, and the
 coordinator puts it right. A fault of two sections, such as a marker id in both, goes into the file of each.
 
-A review is a folder, a round, with one file for each section. Make the folder the context gives under `write`.
-The context gives under `files` the file of each section and its `seen`: write one file for every section,
-under exactly that name and with that `seen`, also for a section that passes.
+A review is a folder, a round, with one file for each section. The context gives under `files` the file of each section
+and its `fingerprint`: write one file for every section, under exactly that name and with that `fingerprint` in double
+quotes, also for a section that passes.
 
 ```yaml
 failures:
   - page: orleans
     says: "The relief of the city is on no page of the list."
 actioned: false
-seen: 0              # the `seen` the context gives for this file
+fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
 - Each failure has what it `says`, and the `page` it is about where it is about one.
 - Put every text in double quotes, with a `\"` for a double quote inside.
 - A section that passes has `failures: []`.
 
-The context gives the folder of the last round under `review`, where there is one. Where a failure has a
-`reply`, the coordinator holds that its list is right. Accept it and leave the failure out, or keep it.
+Write the round in a folder `.review-<n>.tmp` beside the folder the context gives under `write`, with `<n>` the
+number in that folder's name. Then move it to the `write` path with one `mv`, so Winslow never reads half a round.
 
-A round after the first checks what changed: each failure of the last round, against the producer's fix or reply,
-and what the producer added or changed since. What a round passed stands: a new failure in it is only for a fault
-the story turns on, such as a wrong date, a wrong side or a figure no source gives. A review that finds new faults
-each round never ends.
+The context gives the folder of the last round under `review`, where there is one. A round after the first checks what
+changed: each failure of the last round, against the producer's fix, and what the producer added or changed since. This
+includes your own fixes of the last round, since your own change also asks you again. What a round passed stands: a new
+failure in it is only for a fault the story turns on, such as a wrong date, a wrong side or a figure no source gives. A
+review that finds new faults each round never ends.
 
-Then check the task again. While a section has failures, the task waits for its coordinator, and asks you again
-once every coordinator has answered. The faults a script sees from one section to another, which the context
-gives under `across`, go into the round too: while one remains, the task asks for a new round.
-
-While the task waits, its context gives under `pending` how many failures each section has left.
+Then check the task again. The faults a script sees from one section to another, which the context gives under `across`,
+go into the round too: while one remains, the task asks for a new round.

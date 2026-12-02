@@ -33,11 +33,14 @@ Both return a batch id. `batch` with the session and that id gives each task of 
   work, then `check_tasks` on the task.
 - **`FAILED`.** The work is Winslow's. `run_tasks` on the task. Where it is still `FAILED`, act on its message
   and its context, and run it again.
-- **`BLOCKED`.** A task before it is not done. Do that one first. Where it is not yours, stop and report.
+- **`BLOCKED`.** A task before it is not done. Do that one first. Where it is not yours, stop and report. A
+  review task that is `BLOCKED` with "waiting for producers" or "a producer has open failures" stops: that work
+  is another agent's.
 
 The message says what is missing, as a count where there are many things. The context holds the things counted,
-and the file of instructions. The instructions say how to do the work: follow them, and nothing else decides
-what a task wants.
+and the file of instructions under `instructions`. Beside the task's own keys, a context may hold `failures`, the
+failures of a producer's work by reviewer, and `tasks`, the keys of the producers the message is about. The
+instructions say how to do the work: follow them, and nothing else decides what a task wants.
 
 ## The loop
 

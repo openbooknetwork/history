@@ -75,10 +75,13 @@ A reviewer reads your claims and writes a review file. Where its last review has
 again. The context gives them under `failures` by reviewer, each with what it `says` and the `claim` or the
 `page` it is about, and gives the review file of each reviewer under `reviews`.
 
-1. Put each failure right in your claims file: correct the claim, or add the claim or the second quote it asks
-   for. Where you hold that a claim is right as it stands, or your search found nothing more, add `reply` to
-   that failure in the review file, saying why.
-2. Then set `actioned: true` in each review file the context names, and change nothing else in it.
+Put each failure right in your claims file: correct the claim, or add the claim or the second quote it asks for.
+Write nothing into the review file: Winslow sees the change and asks the reviewer again. A fix for one reviewer
+asks every reviewer again.
+
+Where you hold that a claim is right as it stands, or your search found nothing more, leave the claim unchanged.
+Add `reply` to that failure in the reviewer's file, saying why, and set `actioned: true` in that file. A person then
+decides:
 
 ```yaml
 failures:
@@ -90,9 +93,9 @@ actioned: true
 
 Put a `reply` in double quotes, with a `\"` for a double quote inside. A colon in the words then does no harm.
 
-`actioned: true` says: I have answered these failures. Set it only on those files, and only when it has
-failures. The reviewer then writes a new review. Where the task is blocked because the limit of reviews is
-reached, set nothing: a person resolves it.
+`actioned: true` says: my work stands as it is for these failures. Set it only for failures you leave unchanged,
+and change nothing else in the file. Where the task is blocked because the limit of reviews is reached, set
+nothing: a person resolves it.
 
 Where the task says the claims lack something, the context lists under `lacks` each thing that is missing.
 

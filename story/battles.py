@@ -10,6 +10,7 @@ from .disk import ROOT, read_json_yaml
 from .fullplan import section_list_lacks
 from .mapdesign import MapDesign
 from .pagelists import PageLists
+from .reviews import digest
 from .maps import SectionMaps, run
 from .validators.names_check import NamesFileError, names_check
 from .validators.rules_lint import lint
@@ -26,6 +27,17 @@ class BattlePages:
         self.plan_file = page_list.folder / "battles" / f"{battle}.yaml"
         # the digest of the inputs and files of the last second run that changed nothing
         self.checked = story / ".plan" / f"{battle}.checked"
+
+    def fingerprint(self):
+        """The fingerprint of the implementor's work: the generator and each phase page's files, of its texts
+        `text/en.md` alone. The plan and the card are the plan's."""
+        paths = [self.generator]
+        for page in self.pages():
+            folder = self.folders().get(page)
+            if folder is not None:
+                paths += sorted(f for f in folder.rglob("*") if f.is_file() and
+                                ("text" not in f.relative_to(folder).parts[:-1] or f.name == "en.md"))
+        return digest(self.pages(), paths)
 
     def plan_whole(self):
         """True when the battle's plan is whole, as the plan workflow's check of it says."""

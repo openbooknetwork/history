@@ -14,8 +14,11 @@ text, the cartographer as `image: <name>` on a marker, and the card in its `imag
 
 import re
 
+import json
+
 from .disk import CONTENT, read_json_yaml
 from .maps import SectionMaps
+from .reviews import digest
 
 PARTS = ("caption", "credit", "file")
 
@@ -32,6 +35,31 @@ def image_folders(story):
     return {f.parent.name: f.parent for root in roots if root.is_dir() for f in root.rglob("image.yaml")}
 
 
+def index_file(story):
+    """The story's image index, which kitap resolves a name through: `shared/images.yaml`."""
+    return story / "shared" / "images.yaml"
+
+
+def index(story):
+    """The story's image index as it parses: each name and the id of its image folder, or `none`."""
+    data = load(index_file(story))
+    return {str(name): str(image) for name, image in data.items()} if isinstance(data, dict) else {}
+
+
+def index_text(story, page_lists):
+    """The image index the sections' lists give, as its file is written: each placeholder that took an image or
+    `none`, and is no image folder's id, every name quoted."""
+    held, entries = image_folders(story), {}
+    for pages in page_lists.lists:
+        for entry in load(SectionImages(story, pages).file) or []:
+            name = str(entry.get("placeholder") or "") if isinstance(entry, dict) else ""
+            image = str(entry.get("image") or "") if name else ""
+            if name and image and name not in held:
+                entries[name] = image
+    head = "# The image of each name the texts, markers and cards hold. Written from .plan/images/; change it there.\n"
+    return head + "".join(f"{json.dumps(name)}: {json.dumps(image)}\n" for name, image in sorted(entries.items()))
+
+
 class SectionImages:
     """The images of one section. It holds no state: every answer is read from the story's folder."""
 
@@ -39,6 +67,13 @@ class SectionImages:
         self.story, self.list = story, page_list
         self.maps = SectionMaps(story, page_list)
         self.file = story / ".plan" / "images" / f"{page_list.number}.yaml"
+
+    def fingerprint(self):
+        """The fingerprint of the finder's work: the list and each image folder it names."""
+        data = load(self.file)
+        held = image_folders(self.story)
+        named = [str(e.get("image")) for e in data if isinstance(e, dict)] if isinstance(data, list) else []
+        return digest(paths=[self.file, *(held[n] for n in dict.fromkeys(named) if n in held)])
 
     def placeholders(self):
         """The names of the images the section's plan asks for, and of every placeholder its texts, markers and cards
@@ -67,11 +102,11 @@ class SectionImages:
 
     def standing(self, found=None):
         """The placeholders that still stand in the section's texts, markers and cards: each name there that is no
-        image folder's id. Nothing once the images are placed."""
+        image folder's id and has no entry in the story's image index. Nothing once the images are placed."""
         if found is None:
             found = self.found()
-        held = image_folders(self.story)
-        return list(dict.fromkeys(name for name in found if name not in held))
+        held, named = image_folders(self.story), index(self.story)
+        return list(dict.fromkeys(name for name in found if name not in held and name not in named))
 
     def lacks(self):
         """What the section's list of images lacks, a line each: nothing where every placeholder has its image or

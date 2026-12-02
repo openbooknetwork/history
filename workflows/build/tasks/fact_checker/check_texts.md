@@ -77,35 +77,35 @@ the wording to the section reviewer.
 
 ## The review
 
-You change the producer's work only as "Who finds it fixes it" says. Each claim that is not `found`, each sentence
-of step 5 and each fault of a card or a page file goes into your review, with the sentence of the text, what the
-file supports, and the file's sentence with the file's name. A fault of a marker's position, a zone, a route, or a
-page's `date`, `when` or `tally` is the maps': it goes into your report. A review is a folder, a round. Make the
-folder the context gives under `write`, and write in it the file the context gives under `files`, with the `seen` it
-gives for that file, also where the texts pass:
+You change the producer's work only as "Who finds it fixes it" says. Each claim that is not `found`, each sentence of
+step 5 and each fault of a card or a page file goes into your review, with the sentence of the text, what the file
+supports, and the file's sentence with the file's name. A fault of a marker's position, a zone, a route, or a page's
+`date`, `when` or `tally` is the maps': it goes into your report. A review is a folder, a round. Write in it the file
+the context gives under `files`, with the `fingerprint` it gives for that file in double quotes, also where the texts
+pass:
 
 ```yaml
 failures:
   - page: jargeau
     says: "The text has 12 June; Cagny, line 4410, has Sunday 12 June and the Journal 11 June: give both."
 actioned: false
-seen: 0              # the `seen` the context gives for this file
+fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
 - Each failure has what it `says` and the `page` it is about, with the `source` sentence it goes against.
 - Put every text in double quotes, with a `\"` for a double quote inside.
 - Texts that pass have `failures: []`.
 
-The context gives the folder of your last round under `review`, where there is one. Where a failure has a `reply`,
-the writer holds that the text is right. Accept it and leave it out, or keep it.
+Write the round in a folder `.review-<n>.tmp` beside the folder the context gives under `write`, with `<n>` the
+number in that folder's name. Then move it to the `write` path with one `mv`, so Winslow never reads half a round.
 
-A round after the first checks what changed: each failure of the last round, against the producer's fix or reply,
-and what the producer added or changed since. What a round passed stands: a new failure in it is only for a fault
-the story turns on, such as a wrong date, a wrong side or a figure no source gives. A review that finds new faults
-each round never ends.
+The context gives the folder of your last round under `review`, where there is one. A round after the first checks what
+changed: each failure of the last round, against the producer's fix, and what the producer added or changed since. This
+includes your own fixes of the last round, since your own change also asks you again. What a round passed stands: a new
+failure in it is only for a fault the story turns on, such as a wrong date, a wrong side or a figure no source gives. A
+review that finds new faults each round never ends.
 
-Then check the task again. While the texts have failures, for you or for the other reviewer, the task waits for the
-writer, and asks you again once the writer has answered.
+Then check the task again.
 
 ## Your report
 

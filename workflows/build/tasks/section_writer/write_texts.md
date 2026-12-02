@@ -63,9 +63,11 @@ A reviewer puts a small fault right in your file itself, and lists it under `fix
 
 The fact checker reads your texts against the sources, then the section reviewer reads them as the reader does. Where a
 last review has failures, the task asks you again: the context gives them under `failures` by reviewer, and your review
-file of each reviewer under `reviews`. Put each right in the text, or add `reply` to that failure in double quotes where
-the text stands, then set `actioned: true` in each of those files. A fix for one reviewer asks the other again. Where
-the task is blocked because the limit of reviews is reached, set nothing: a person resolves it.
+file of each reviewer under `reviews`. Put each right in the text, and write nothing into the review file: Winslow sees
+the change and asks the reviewers again. A fix for one reviewer asks every reviewer again. Where the text stands as it
+is, leave it unchanged for that failure, add `reply` to it in double quotes, and set `actioned: true` in that reviewer's
+file: a person then decides. Do this only for failures you leave unchanged. Where the task is blocked because the limit
+of reviews is reached, set nothing: a person resolves it.
 
 ## Your report
 

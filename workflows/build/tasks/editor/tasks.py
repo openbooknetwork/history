@@ -1,7 +1,7 @@
 """The tasks of the editor, who reads the whole story in order, as the reader does."""
 
 from story.constraints import BriefAgreed, BriefSliced
-from story.reviews import ask_for_review, block_while_pending, review_context, reviewer_passed
+from story.reviews import review_context, reviewer_passed
 from story.task import StoryTask
 from story.validators.names_check import NamesFileError, names_check
 from winslow import Reviewer
@@ -27,23 +27,19 @@ class EditStory(Reviewer, StoryTask):
 
     groups = "editor"
     agent_name = "editor"
+    max_reviews = 8
     dependencies = (WriteTexts, BuildBattle, *SECTION_REVIEWERS, PlaceImages)
     checkability_constraints = (BriefAgreed, BriefSliced)
 
-    def reviews(self, task):
-        return isinstance(task, (WriteTexts, BuildBattle))
-
     def can_check(self):
-        # its own failures first: while a writer acts on them, the sections' reviewers show them as pending elsewhere
-        block_while_pending(self, "the story")
         waiting = [t for t in self.dependent_tasks if isinstance(t, SECTION_REVIEWERS) and not reviewer_passed(t)]
         self.block_if(waiting, f"waits for {len(waiting)} reviews of the sections to pass",
                       context={"tasks": [t.identity_key for t in waiting]})
-        # placed, by the placeholders that stand: generated-check is the place-images task's, which runs generators
+        # placed: each placeholder that stands has an entry in the story's image index
         self.block_if(standing(self.story, self.page_lists), "the images are not placed")
         return True
 
-    def check(self):
+    def agent_context(self):
         # Where a name is first named turns on every section's texts: the editor's question, which no writer could
         # settle alone.
         try:
@@ -51,6 +47,4 @@ class EditStory(Reviewer, StoryTask):
         except (NamesFileError, FileNotFoundError) as error:
             first = [str(error)]
         label = lambda p: f"{p.section} {p.battle}" if isinstance(p, BuildBattle) else p.section  # noqa: E731
-        context = {"instructions": self.instructions, "first_named": first, **review_context(self, label)}
-        ask_for_review(self, "the story", context)
-        return True
+        return {"instructions": self.instructions, "first_named": first, **review_context(self, label)}

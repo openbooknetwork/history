@@ -5,7 +5,6 @@ from story.claims import read_from
 from story.disk import first, tally
 from story.mapdesign import MapDesign
 from story.markdown import files
-from story.reviews import ask_for_failures, block_at_limit
 from story.task import StoryTask
 from story.zones import Zones
 from winslow import Producer
@@ -30,11 +29,15 @@ class DrawZones(Producer, StoryTask):
         # zones-lib reads the claim ids from research.md, which export-plan writes: a dependency holds back only a run
         current = all(f.is_file() and f.read_text() == text for f, text in files(self.story, self.page_lists).items())
         self.block_if(not current, "research.md and names.md are not exported from the plan as it stands")
-        block_at_limit(self, "the zones")
         return True
 
+    def review_fingerprint(self):
+        return Zones(self.story).fingerprint()
+
+    def agent_context(self):
+        return {"instructions": self.instructions}
+
     def check(self):
-        context = {"instructions": self.instructions}
         zones = Zones(self.story)
         # The generator runs only once the files stand, and once only for the same inputs: a run of node takes
         # minutes, and a review cycle task is checked in every run batch. The engine's own check waits for the
@@ -42,6 +45,5 @@ class DrawZones(Producer, StoryTask):
         lacks = zones.lacks() or (zones.rerun() if zones.rerun_wanted() else [])
         if lacks:
             short = tally(lacks, (r" `[^`]*`|(?<=, not) .*$", ""))
-            self.require_action(f"the zones lack: {short}", context={**context, "lacks": first(lacks)})
-        ask_for_failures(self, "the zones", context)
+            self.require_action(f"the zones lack: {short}", context={"lacks": first(lacks)})
         return True

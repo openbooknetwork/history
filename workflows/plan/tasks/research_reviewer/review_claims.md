@@ -50,23 +50,17 @@ it right.
 You change the producer's work only as "Who finds it fixes it" says. Every fault you find goes into your review, and the
 researcher puts it right.
 
-The context gives the folder of the last round under `review`, where there is one. Where its failures have a
-`reply`, the researcher holds that the claim is right as it stands. Accept the reply and leave the failure out
-of your new review, or keep it where the reply does not hold.
-
-A round after the first checks what changed: each failure of the last round, against the researcher's fix or
-reply, and each claim the researcher added or changed since. The claims a round passed stand: a new failure in
-one of them is only for a fault the story turns on, such as a wrong date, a wrong side or a figure no quote
-gives. A review that finds new faults each round never ends, and the researcher answers what you asked.
-
-Where the task says the last review cannot be read, a file in the folder under `review` is broken: put its YAML
-right so it reads again, and change nothing else in it.
+The context gives the folder of the last round under `review`, where there is one. A round after the first checks
+what changed: each failure of the last round, against the researcher's fix, and each claim the researcher added or
+changed since. This includes your own fixes of the last round, since your own change also asks you again. The
+claims a round passed stand: a new failure in one of them is only for a fault the story turns on, such as a wrong
+date, a wrong side or a figure no quote gives. A review that finds new faults each round never ends, and the
+researcher answers what you asked.
 
 ## The review
 
-A review is a folder, a round, with one file for the researcher. Make the folder the context gives under `write`,
-and in it the file the context names under `files`, under exactly that name, with the `seen` it gives. Change no
-earlier round, except to put a broken file right.
+A review is a folder, a round, with one file for the researcher. Write in it the file the context names under
+`files`, under exactly that name, with the `fingerprint` it gives, in double quotes. Change no earlier round.
 
 ```yaml
 failures:
@@ -75,14 +69,15 @@ failures:
   - page: reims
     says: "No claim gives who crowned the king."
 actioned: false
-seen: 0              # the `seen` the context gives for this file
+fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
 - Each failure has what it `says` and the `claim` or the `page` it is about, or neither for a fault of the whole
   section. Put every text in double quotes, with a `\"` for a double quote inside.
 - Where the claims pass, write `failures: []`.
-- Then check the task again. Where a failure stands, the task waits for the researcher, and asks you again once
-  the researcher has answered.
+- Write the round in a folder `.review-<n>.tmp` beside the folder the context gives under `write`, with `<n>` the
+  number in that folder's name. Then move it to the `write` path with one `mv`, so Winslow never reads half a round.
+- Then check the task again.
 
 ## Your report
 

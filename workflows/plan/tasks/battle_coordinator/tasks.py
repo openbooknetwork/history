@@ -4,7 +4,6 @@
 from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
 from story.disk import CONTENT, ROOT, first, tally
 from story.pagelists import PageLists
-from story.reviews import ask_for_failures, block_at_limit
 from story.task import StoryTask
 from winslow import Parameter, Producer
 
@@ -41,18 +40,19 @@ class WriteBattlePlan(Producer, StoryTask):
     def depends_on(self, task):
         return getattr(task, "section", None) == self.section
 
-    def can_check(self):
-        block_at_limit(self, f"the plan of the battle {self.battle}")
-        return True
+    def review_fingerprint(self):
+        return BattlePlan(self.story, self.page_lists.of(self.section), self.battle).fingerprint()
 
-    def check(self):
-        pages = self.page_lists.of(self.section)
-        context = {
+    def agent_context(self):
+        return {
             "instructions": self.instructions,
             "section": self.section,
             "battle": self.battle,
-            "folder": str(pages.folder.relative_to(ROOT)),
+            "folder": str(self.page_lists.of(self.section).folder.relative_to(ROOT)),
         }
+
+    def check(self):
+        pages = self.page_lists.of(self.section)
         _, ids = read_from(self.story, [each.number for each in self.page_lists.lists])
         design, _ = MapDesign(self.story).read()
         list_lacks = section_list_lacks(self.page_lists, self.section)
@@ -61,6 +61,5 @@ class WriteBattlePlan(Producer, StoryTask):
         if lacks:
             short = tally(lacks, (r" `[^`]*`|(?<=the id) [0-9.]+", ""))
             message = f"the plan of the battle {self.battle} lacks: {short}"
-            self.require_action(message, context={**context, "lacks": first(lacks)})
-        ask_for_failures(self, f"the plan of the battle {self.battle}", context)
+            self.require_action(message, context={"lacks": first(lacks)})
         return True

@@ -2,7 +2,6 @@
 
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import first
-from story.reviews import ask_for_failures, block_at_limit
 from winslow import Producer
 
 from story.claims import in_short
@@ -18,15 +17,15 @@ class WriteClaims(Producer, SectionTask):
     agent_name = "researcher-{section}"
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
 
-    def can_check(self):
-        block_at_limit(self, f"the claims of the section {self.section}")
-        return True
+    def review_fingerprint(self):
+        return self.claims.fingerprint()
+
+    def agent_context(self):
+        return {"instructions": self.instructions, "section": self.section, **self.files()}
 
     def check(self):
-        context = {"instructions": self.instructions, "section": self.section, **self.files()}
         lacks = self.claims.lacks(self.pages)
         if lacks:
             message = f"the claims of the section {self.section} lack: {in_short(lacks)}"
-            self.require_action(message, context={**context, "lacks": first(lacks)})
-        ask_for_failures(self, f"the claims of the section {self.section}", context)
+            self.require_action(message, context={"lacks": first(lacks)})
         return True

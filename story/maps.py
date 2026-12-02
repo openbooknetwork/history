@@ -5,9 +5,14 @@ implementor's."""
 
 import json
 import re
+import shutil
 import subprocess
+import tempfile
+from pathlib import Path
 
 from .disk import ROOT, read_json_yaml
+from .reviews import digest
+from .validators.generated_check import DATA, regenerated
 from .validators.names_check import NamesFileError, names_check
 from .validators.rules_lint import lint
 
@@ -27,8 +32,17 @@ def ids(value):
 
 def route_ids(folder):
     """The ids of the routes of a folder, as the engine reads them: a route's `id`, else its file's name."""
+    return route_ids_in(folder.glob("*.geojson") if folder.is_dir() else [])
+
+
+def route_ids_of(file):
+    """The id a route file gives, as the engine reads it, in a set."""
+    return route_ids_in([file])
+
+
+def route_ids_in(files):
     found = set()
-    for file in folder.glob("*.geojson") if folder.is_dir() else []:
+    for file in files:
         try:
             feature = json.loads(file.read_text())
         except (OSError, ValueError):
@@ -55,6 +69,76 @@ class SectionMaps:
     def __init__(self, story, page_list):
         self.story, self.list = story, page_list
         self.folder = story / "pages" / f"{page_list.number}-{page_list.name}"
+        # the digest of the generator and the section's files at the last run that changed nothing
+        self.checked = story / ".plan" / f"pages{page_list.number}.checked"
+
+    @property
+    def generator(self):
+        """The section's page generator, `.plans/pages<number>.mjs`, or None where the maps have none."""
+        found = sorted((self.story / ".plans").glob(f"pages{self.list.number}.*js"))
+        return found[0] if found else None
+
+    def fingerprint(self):
+        """The fingerprint of the cartographer's work: group.yaml, each page that is no phase page with its
+        page.yaml but its `sources` (the writer's), its markers and its routes, the section's page generator, and
+        the shared markers and routes its pages name."""
+        parts, paths = {}, [self.folder / "group.yaml"]
+        planned = self.plan("map.yaml")
+        planned = planned if isinstance(planned, dict) else {}
+        named_markers, named_routes = set(), set()
+        for page in (p for p in self.pages() if isinstance(p.get("id"), str)):
+            named_markers |= set(ids(page.get("markers")))
+            entry = planned.get(page["id"])
+            named_routes |= set(ids(entry.get("routes"))) if isinstance(entry, dict) else set()
+            folder = self.page_folder(page["id"])
+            if folder is None:
+                parts[page["id"]] = None
+                continue
+            data, _ = read_json_yaml(folder / "page.yaml") if (folder / "page.yaml").is_file() else (None, None)
+            parts[page["id"]] = {k: v for k, v in data.items() if k != "sources"} if isinstance(data, dict) else data
+            paths += [folder / "markers.yaml", folder / "routes"]
+        shared, _ = read_json_yaml(self.story / "shared" / "markers.yaml") \
+            if (self.story / "shared" / "markers.yaml").is_file() else (None, None)
+        shared = shared if isinstance(shared, dict) else {}
+        parts["shared markers"] = {m: shared[m] for m in sorted(named_markers) if m in shared}
+        routes = self.story / "shared" / "routes"
+        paths += [f for f in sorted(routes.glob("*.geojson")) if route_ids_of(f) & named_routes] if routes.is_dir() \
+            else []
+        return digest(parts, paths + ([self.generator] if self.generator else []))
+
+    def inputs(self):
+        """A digest of what a run of the generator can read and of the section's data files: the plan and its
+        records but the run records, every script of .plans/, and the section's pages. While it stands, a second run
+        shows nothing new."""
+        plan = self.story / ".plan"
+        files = sorted(f for f in plan.rglob("*") if f.is_file() and f.suffix != ".checked") if plan.is_dir() else []
+        files += sorted((self.story / ".plans").rglob("*.*js"))
+        files += sorted(f for f in self.folder.rglob("*") if f.is_file() and DATA.search(f.name)) \
+            if self.folder.is_dir() else []
+        return digest(paths=files) if files else ""
+
+    def regenerate_wanted(self):
+        """True where the section has a page generator and no run of it with these inputs changed nothing."""
+        return self.generator is not None and not (self.checked.is_file() and self.checked.read_text() == self.inputs())
+
+    def regenerate(self):
+        """What a run of the section's page generator shows, a line each: nothing where it writes the files as they
+        stand. It runs in a copy of the story, so the check writes nothing in the story and two checks at once see
+        nothing of each other. The copy is under the repository, where node finds the generators' packages."""
+        scratch = ROOT / ".winslow" / "local"
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch, prefix="generator-") as root:
+            copy = Path(root) / "content" / self.story.name
+            for part in (".plan", ".plans", "pages", "shared"):
+                if (self.story / part).is_dir():
+                    # the image files are no generator's input, and the bulk of a story
+                    skip = shutil.ignore_patterns("images") if part == "shared" else None
+                    shutil.copytree(self.story / part, copy / part, ignore=skip)
+            parts = (f"pages/{self.folder.name}", "shared")
+            problems = regenerated(str(copy), [self.generator.name], cwd=root, parts=parts)
+        if not problems:
+            self.checked.write_text(self.inputs())
+        return [f"page generator: {line.replace(str(copy), str(self.story.relative_to(ROOT)))}" for line in problems]
 
     def pages(self):
         """The pages of the plan that are the cartographer's: every page but the phase pages."""

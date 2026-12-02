@@ -82,24 +82,25 @@ def standing(folder, placeholders):
     return problems
 
 
-def snapshot(folder):
-    """The bytes of every YAML and GeoJSON file under pages/ and shared/, by path."""
+def snapshot(folder, parts=("pages", "shared")):
+    """The bytes of every YAML and GeoJSON file under pages/ and shared/, or under the given parts, by path."""
     found = {}
-    for file in [f for part in ("pages", "shared") for f in files(js_join(folder, part), DATA)]:
+    for file in [f for part in parts for f in files(js_join(folder, part), DATA)]:
         with open(file, "rb") as f:
             found[file] = f.read()
     return found
 
 
-def regenerated(folder):
+def regenerated(folder, names=None, cwd=None, parts=("pages", "shared")):
     """A line for each file a page generator of .plans/ adds, changes or removes, and for a generator that fails.
-    Each generator is run with node from the repository root, and every file is put back as it was."""
+    Each generator is run with node from the repository root, and every file is put back as it was. `names` takes
+    those generators alone, run from `cwd`, and `parts` the folders compared."""
     problems = []
     gens = js_join(folder, ".plans")
-    for name in js_sort(n for n, _ in entries(gens) if PAGE_GENERATOR.match(n)):
-        before = snapshot(folder)
-        run = subprocess.run(["node", js_join(gens, name)], stdin=subprocess.DEVNULL, capture_output=True)
-        after = snapshot(folder)
+    for name in js_sort(n for n, _ in entries(gens) if PAGE_GENERATOR.match(n) and (names is None or n in names)):
+        before = snapshot(folder, parts)
+        run = subprocess.run(["node", js_join(gens, name)], stdin=subprocess.DEVNULL, capture_output=True, cwd=cwd)
+        after = snapshot(folder, parts)
         if run.returncode != 0:
             first = js_trim(run.stderr.decode("utf-8", "replace")).split("\n")[0]
             problems.append(f"{js_join(gens, name)}: the generator fails: {first}")

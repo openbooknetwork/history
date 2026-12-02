@@ -1,11 +1,9 @@
 """The tasks of the overseer of the build. Each is one for the story."""
 
-import sys
 
 from story.claims import Claims, read_from
 from story.constraints import BriefAgreed, BriefSliced
-from story.imagelist import SectionImages, standing
-from story.maps import run
+from story.imagelist import SectionImages, index_file, index_text, standing
 from story.markdown import files
 from story.names import Names
 from story.reviews import reviewer_passed
@@ -40,10 +38,10 @@ class ExportPlan(StoryTask):
 
 
 class PlaceImages(StoryTask):
-    """Each image id stands in the place of its placeholder, in the story's texts, markers, cards and page
-    generators, once every section's texts, battles and images passed their reviews. Winslow places them, with the
-    port of images-place; the check holds that no placeholder stands and that every generated file is what its
-    generator writes, with the port of generated-check."""
+    """The story's image index, `shared/images.yaml`, gives each placeholder its image, once every section's texts,
+    battles and images passed their reviews. kitap resolves a name through it, so no producer's file changes and no
+    review opens again. Winslow writes it from the sections' lists; the check holds that it is what the lists give
+    and that every placeholder that stands has an entry."""
 
     groups = "overseer"
     agent_name = "overseer"
@@ -53,8 +51,7 @@ class PlaceImages(StoryTask):
     dependencies = ("AuditZones", "AuditMaps", "CheckTexts", "ReviewTexts", "AuditBattle", "CheckImages")
 
     def can_check(self):
-        # A dependency holds back only a run, and generated-check puts back every file a run of a generator changed:
-        # no section may still be at work. Every review passed, and every list is whole.
+        # A dependency holds back only a run: every review passed, and every list is whole.
         waiting = [t for t in self.dependent_tasks if not reviewer_passed(t)]
         self.block_if(waiting, f"waits for {len(waiting)} reviews of the sections to pass",
                       context={"tasks": [t.identity_key for t in waiting]})
@@ -62,18 +59,18 @@ class PlaceImages(StoryTask):
         self.block_if(unlisted, f"the images of {len(unlisted)} sections are not all listed")
         return True
 
+    def agent_context(self):
+        return {"instructions": self.instructions}
+
     def run(self):
-        run([sys.executable, "-m", "story.validators.images_place", self.story.name])
+        index_file(self.story).write_text(index_text(self.story, self.page_lists))
 
     def check(self):
-        context = {"instructions": self.instructions}
-        if standing(self.story, self.page_lists):
-            said, ok = run([sys.executable, "-m", "story.validators.images_place", self.story.name, "--dry-run"])
-            if ok:
-                return False
-            # A placeholder images-place cannot take: a line a page generator writes by hand, or a name no list has.
-            self.require_action("images-place cannot place every placeholder", context={**context, "said": said})
-        said, ok = run([sys.executable, "-m", "story.validators.generated_check", self.story.name])
-        if not ok:
-            self.require_action("a generated file is not what its generator writes", context={**context, "said": said})
+        file = index_file(self.story)
+        if not (file.is_file() and file.read_text() == index_text(self.story, self.page_lists)):
+            return False
+        left = standing(self.story, self.page_lists)
+        if left:
+            self.require_action(f"{sum(map(len, left.values()))} placeholders stand that no list of images names",
+                                context={"standing": left})
         return True

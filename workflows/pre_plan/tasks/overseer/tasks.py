@@ -3,7 +3,7 @@ the ruling, or the agent that stands in for one, and `.plan/rulings.yaml` keeps 
 """
 
 from story.constraints import BriefAgreed, BriefSliced
-from story.reviews import round_passed
+from story.reviews import depended, reviewer_passed
 
 from ...constraints import PageListsWritten
 from story.task import StoryTask
@@ -19,7 +19,7 @@ class AgreePageLists(StoryTask):
     checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten)
 
     def can_check(self):
-        passed = round_passed(self, ReviewPageLists.get_name(), {}, len(self.page_lists.lists))
+        passed = reviewer_passed(depended(self, ReviewPageLists))
         self.block_if(not passed, "the last review of the page lists has not passed")
         self.block_if(self.page_lists.across(), "faults from one section to another remain")
         return True

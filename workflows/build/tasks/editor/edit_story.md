@@ -61,36 +61,35 @@ second introduction cut to a clause, and send a fix that would touch a fact to t
 
 ## The review
 
-You change the producer's work only as "Who finds it fixes it" says. Each fault goes into
-the file of the section or the battle that should change, with the page and what it should do. A fault of a plan, a
-map or an image goes into your report. A writer's fix goes through the fact check and the section's review again
-before you read it once more. The context gives under `files` the file of each section and of each battle, by its
-section number, and a battle's by its section number and its id. Write a file for every one, under exactly that
-name and with its `seen`, also for those that pass.
-Make the folder the context gives under `write`, and write the files in it:
+You change the producer's work only as "Who finds it fixes it" says. Each fault goes into the file of the section or the
+battle that should change, with the page and what it should do. A fault of a plan, a map or an image goes into your
+report. A writer's fix goes through the fact check and the section's review again before you read it once more. The
+context gives under `files` the file of each section and of each battle, by its section number, and a battle's by its
+section number and its id. Write a file for every one, under exactly that name and with its `fingerprint` in double
+quotes, also for those that pass:
 
 ```yaml
 failures:
   - page: reims
     says: "Reims is introduced again in full; 030 orleans introduces it already."
 actioned: false
-seen: 0              # the `seen` the context gives for this file
+fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
 - Each failure has what it `says`, and the `page` it is about.
 - Put every text in double quotes, with a `\"` for a double quote inside.
 - Sections that pass have `failures: []`.
 
-The context gives the folder of your last round under `review`, where there is one. Where a failure has a `reply`,
-the producer holds that its work is right. Accept it and leave it out, or keep it.
+Write the round in a folder `.review-<n>.tmp` beside the folder the context gives under `write`, with `<n>` the
+number in that folder's name. Then move it to the `write` path with one `mv`, so Winslow never reads half a round.
 
-A round after the first checks what changed: each failure of the last round, against the producer's fix or reply,
-and what the producer added or changed since. What a round passed stands: a new failure in it is only for a fault
-the story turns on, such as a wrong date, a wrong side or a figure no source gives. A review that finds new faults
-each round never ends.
+The context gives the folder of your last round under `review`, where there is one. A round after the first checks what
+changed: each failure of the last round, against the producer's fix, and what the producer added or changed since. This
+includes your own fixes of the last round, since your own change also asks you again. What a round passed stands: a new
+failure in it is only for a fault the story turns on, such as a wrong date, a wrong side or a figure no source gives. A
+review that finds new faults each round never ends.
 
-Then check the task again. While a producer has failures, for you or for another reviewer, the task waits, and asks
-you again once every producer has answered.
+Then check the task again.
 
 ## Your report
 

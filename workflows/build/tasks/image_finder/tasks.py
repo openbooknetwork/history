@@ -2,7 +2,6 @@
 
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, first, tally
-from story.reviews import ask_for_failures, block_at_limit
 from winslow import Producer
 
 from ..base import SectionTask
@@ -22,16 +21,19 @@ class FindImages(Producer, SectionTask):
         # The texts and the markers hold the placeholders, so they stand first. A dependency holds back only a run.
         self.block_if(self.maps.lacks() or self.texts.lacks(), f"the maps or the texts of the section {self.section} "
                       "do not stand")
-        block_at_limit(self, f"the images of the section {self.section}")
         return True
 
+    def review_fingerprint(self):
+        return self.images.fingerprint()
+
+    def agent_context(self):
+        return {"instructions": self.instructions, **self.pages_context(),
+                "list": str(self.images.file.relative_to(ROOT)), "placeholders": self.images.placeholders()}
+
     def check(self):
-        context = {"instructions": self.instructions, **self.pages_context(),
-                   "list": str(self.images.file.relative_to(ROOT)), "placeholders": self.images.placeholders()}
         lacks = self.images.lacks()
         if lacks:
             short = tally(lacks, (r"(?<=placeholder) `[^`]*`|(?<=image) `[^`]*`|, not `[^`]*`|(?<=file) `[^`]*`", ""))
             message = f"the images of the section {self.section} lack: {short}"
-            self.require_action(message, context={**context, "lacks": first(lacks)})
-        ask_for_failures(self, f"the images of the section {self.section}", context)
+            self.require_action(message, context={"lacks": first(lacks)})
         return True

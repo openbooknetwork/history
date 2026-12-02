@@ -3,7 +3,6 @@
 
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import first, tally
-from story.reviews import ask_for_failures, block_at_limit
 from winslow import Producer
 
 from ..base import BattleTask
@@ -24,11 +23,15 @@ class BuildBattle(Producer, BattleTask):
         # dependency holds back only a run: the gate waits for them.
         self.block_if(self.maps.lacks(), f"the maps of the section {self.section} do not stand")
         self.block_if(not self.battle_pages.plan_whole(), f"the battle {self.battle} has no whole plan")
-        block_at_limit(self, f"the battle {self.battle}")
         return True
 
+    def review_fingerprint(self):
+        return self.battle_pages.fingerprint()
+
+    def agent_context(self):
+        return {"instructions": self.instructions, **self.battle_context()}
+
     def check(self):
-        context = {"instructions": self.instructions, **self.battle_context()}
         # The checks run the generator, so they wait until every page stands.
         lacks = self.battle_pages.lacks() or self.battle_pages.check_lacks()
         if lacks:
@@ -36,6 +39,5 @@ class BuildBattle(Producer, BattleTask):
                           (r"^(harita check|names-check|rules-lint|units-check): .*$", r"\1"),
                           (r"(?<=unit) `[^`]*`|(?<=generator) `[^`]*`|(?<=folder) `[^`]*`|(?<=, not):? .*$", ""))
             message = f"the battle {self.battle} lacks: {short}"
-            self.require_action(message, context={**context, "lacks": first(lacks)})
-        ask_for_failures(self, f"the battle {self.battle}", context)
+            self.require_action(message, context={"lacks": first(lacks)})
         return True

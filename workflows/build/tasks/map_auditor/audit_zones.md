@@ -57,31 +57,31 @@ first line.
 ## The review
 
 You change the producer's work only as "Who finds it fixes it" says. Every fault goes into your review, and the map
-keeper puts it right. A review is a folder, a round. Make the folder the context gives under `write`, and write in
-it the file the context gives under `files`, with the `seen` it gives for that file, also where the zones pass:
+keeper puts it right. A review is a folder, a round. Write in it the file the context gives under `files`, with the
+`fingerprint` it gives for that file in double quotes, also where the zones pass:
 
 ```yaml
 failures:
   - zone: english-normandy-1420
     says: "Mont-Saint-Michel is inside the zone, and claim 010.38 puts it outside."
 actioned: false
-seen: 0              # the `seen` the context gives for this file
+fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
 - Each failure has what it `says`, and the `zone` it is about where it is about one.
 - Put every text in double quotes, with a `\"` for a double quote inside.
 - Zones that pass have `failures: []`.
 
-The context gives the folder of the last round under `review`, where there is one. Where a failure has a
-`reply`, the map keeper holds that the zone is right. Accept it and leave it out, or keep it.
+Write the round in a folder `.review-<n>.tmp` beside the folder the context gives under `write`, with `<n>` the
+number in that folder's name. Then move it to the `write` path with one `mv`, so Winslow never reads half a round.
 
-A round after the first checks what changed: each failure of the last round, against the producer's fix or reply,
-and what the producer added or changed since. What a round passed stands: a new failure in it is only for a fault
-the story turns on, such as a wrong date, a wrong side or a figure no source gives. A review that finds new faults
-each round never ends.
+The context gives the folder of the last round under `review`, where there is one. A round after the first checks what
+changed: each failure of the last round, against the producer's fix, and what the producer added or changed since. This
+includes your own fixes of the last round, since your own change also asks you again. What a round passed stands: a new
+failure in it is only for a fault the story turns on, such as a wrong date, a wrong side or a figure no source gives. A
+review that finds new faults each round never ends.
 
-Then check the task again. While the zones have failures, the task waits for the map keeper, and asks you again
-once the map keeper has answered.
+Then check the task again.
 
 ## Your report
 

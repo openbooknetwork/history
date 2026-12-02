@@ -1,7 +1,7 @@
 """The tasks of the editor, who reads the sections of a story together."""
 
 from story.constraints import BriefAgreed, BriefSliced
-from story.reviews import ask_for_review, block_while_pending, review_context
+from story.reviews import review_context
 from story.task import StoryTask
 from winslow import Reviewer
 
@@ -18,20 +18,17 @@ class ReviewPageLists(Reviewer, StoryTask):
     dependencies = WritePageList
     checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten)
 
-    def can_check(self):
-        block_while_pending(self, "the page lists")
-        return True
-
-    def check(self):
-        count, across = self.get_current_review_count(), self.page_lists.across()
-        context = {
+    def agent_context(self):
+        return {
             "instructions": self.instructions,
-            "across": across,
+            "across": self.page_lists.across(),
             **review_context(self, lambda producer: producer.section),
         }
-        ask_for_review(self, "the page lists", context)
-        # Faults across sections go into a round too, while the limit allows one.
-        if across and count < self.get_max_reviews():
-            message = f"{len(across)} faults from one section to another remain: write a new round"
-            self.require_action(message, context=context)
+
+    def check(self):
+        # Faults across sections go into a round too, while the limit allows one. The mixin asks for a round of
+        # changed lists before this check runs.
+        across = self.page_lists.across()
+        if across and self.review_folder.last_round < self.get_max_reviews():
+            self.require_action(f"{len(across)} faults from one section to another remain: write a new round")
         return True

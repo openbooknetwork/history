@@ -9,6 +9,7 @@ import subprocess
 
 from .disk import CONTENT, ROOT, read_json_yaml
 from .mapdesign import MapDesign
+from .reviews import digest
 
 BOOK = CONTENT / "shared" / "zones"
 
@@ -94,6 +95,10 @@ class Zones:
             if family != zone.get("family"):
                 lacks.append(f"the zone `{ident}`: the family `{zone.get('family')}` of the map design, by its id")
         return lacks
+
+    def fingerprint(self):
+        """The fingerprint of the map keeper's work: the zones, their entries, the generator and its ground."""
+        return digest(paths=[self.folder, self.entries_file, self.generator, self.ground])
 
     def inputs(self):
         """A digest of what a run of the generator rests on and of what it wrote: while it stands, a second run

@@ -21,6 +21,7 @@ import yaml
 
 from .brief import Brief
 from .disk import tally
+from .reviews import digest
 
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 BATTLE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*-\d+")
@@ -60,6 +61,11 @@ class PageList:
         self.folder = story / ".plan" / f"{self.number}-{self.name}"
         self.file = self.folder / "pages.yaml"
         self.record = self.folder / "built-from.yaml"
+
+    def fingerprint(self):
+        """The fingerprint of the page list as its coordinator writes it: what it says of each page that is no
+        phase page. The plan adds `rests_on` and the phase pages later, which leave it as it is."""
+        return digest([{part: page.get(part) for part in PARTS} for page in self.pages if "phase_of" not in page])
 
     @property
     def pages(self):

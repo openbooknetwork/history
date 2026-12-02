@@ -23,6 +23,7 @@ import hashlib
 import re
 import unicodedata
 from story.disk import read_text_yaml, tally
+from story.reviews import digest
 
 TYPES = ("Event", "Person", "Figure", "Battle", "Border")
 STANDINGS = ("agreed", "single", "disputed", "open")
@@ -70,6 +71,10 @@ class Claims:
     def __init__(self, story, number):
         self.story, self.number = story, number
         self.file = story / ".plan" / "research" / f"{number}.yaml"
+
+    def fingerprint(self):
+        """The fingerprint of the researcher's work: the claims file."""
+        return digest(paths=[self.file])
 
     @property
     def entries(self):

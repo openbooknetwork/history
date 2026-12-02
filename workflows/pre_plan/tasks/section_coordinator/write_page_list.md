@@ -54,12 +54,13 @@ The editor reads every page list together and writes a review, with one file for
 your section has failures, the task asks you again. The context gives them under `failures` by reviewer, and
 gives your file of each reviewer under `reviews`.
 
-1. Put each failure right in `pages.yaml`. Where you hold that the list is right as it stands, add `reply` to
-   that failure in your file, saying why, in double quotes.
-2. Then set `actioned: true` in each of those files, and change nothing else in them.
+Put each failure right in `pages.yaml`, and write nothing into the review file: Winslow sees the change and asks
+the editor again. A fix for one reviewer asks every reviewer again.
 
-Set `actioned: true` only on those files, and only when it has failures. Where the task is blocked because the
-limit of reviews is reached, set nothing: a person resolves it.
+Where you hold that the list is right as it stands, leave it unchanged for that failure. Add `reply` to that
+failure in your file, saying why, in double quotes, and set `actioned: true` in that file. A person then decides.
+Do this only for failures you leave unchanged. Where the task is blocked because the limit of reviews is reached,
+set nothing: a person resolves it.
 
 ## Your report
 

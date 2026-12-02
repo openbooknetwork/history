@@ -4,7 +4,6 @@ its own."""
 from story.brief import section_parameters
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, written
-from story.reviews import ask_for_failures, block_at_limit
 from story.task import StoryTask
 from winslow import Parameter, Producer
 
@@ -22,21 +21,23 @@ class WritePageList(Producer, StoryTask):
     def get_parameters(cls, workflow_config):
         return section_parameters(workflow_config)
 
+    def review_fingerprint(self):
+        return self.page_lists.of(self.section).fingerprint()
+
+    def agent_context(self):
+        return {
+            "instructions": self.instructions,
+            "section": self.section,
+            "folder": str(self.page_lists.of(self.section).folder.relative_to(ROOT)),
+            "brief": self.brief.slice_digest(self.section),
+        }
+
     def can_check(self):
         self.block_if(not written(self.story / ".plan" / "rules.md"), ".plan/rules.md is not written")
-        block_at_limit(self, f"the page list of the section {self.section}")
         return True
 
     def check(self):
-        pages = self.page_lists.of(self.section)
-        context = {
-            "instructions": self.instructions,
-            "section": self.section,
-            "folder": str(pages.folder.relative_to(ROOT)),
-            "brief": self.brief.slice_digest(self.section),
-        }
         lacks = self.page_lists.summary(self.section)
         if lacks:
-            self.require_action(f"the page list of the section {self.section} lacks: {lacks}", context=context)
-        ask_for_failures(self, f"the page list of the section {self.section}", context)
+            self.require_action(f"the page list of the section {self.section} lacks: {lacks}")
         return True

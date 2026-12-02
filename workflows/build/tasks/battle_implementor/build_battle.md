@@ -49,11 +49,13 @@ Write only the battle's generator and its phase pages. A fault of the card or of
 
 A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
 
-A battle auditor checks your battle against its plan, its sources and the captures. Where its last review has
-failures, the task asks you again: the context gives them under `failures` by reviewer, and your review file of each
-reviewer under `reviews`. Put each right, in the generator where the generator writes it, or add `reply` to that
-failure in double quotes where your work stands, then set `actioned: true` in each of those files. Where the task is
-blocked because the limit of reviews is reached, set nothing: a person resolves it.
+A battle auditor checks your battle against its plan, its sources and the captures. Where its last review has failures,
+the task asks you again: the context gives them under `failures` by reviewer, and your review file of each reviewer
+under `reviews`. Put each right, in the generator where the generator writes it, and write nothing into the review file:
+Winslow sees the change and asks the reviewers again. A fix for one reviewer asks every reviewer again. Where your work
+stands as it is, leave it unchanged for that failure, add `reply` to it in double quotes, and set `actioned: true` in
+that reviewer's file: a person then decides. Do this only for failures you leave unchanged. Where the task is blocked
+because the limit of reviews is reached, set nothing: a person resolves it.
 
 ## Your report
 

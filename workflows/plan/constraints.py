@@ -2,7 +2,7 @@
 
 from winslow import Constraint
 
-from story.reviews import round_passed
+from story.reviews import producer_key, round_passed
 
 from story.claims import Claims
 
@@ -28,7 +28,8 @@ class ClaimsReviewed(Constraint):
         waiting = []
         for pages in task.page_lists.lists:
             claims, ids = Claims(task.story, pages.number), [p.get("id") for p in pages.pages if "phase_of" not in p]
-            if not round_passed(task, "review-claims", {"section": pages.number}, 1) or claims.lacks(ids):
+            work = {producer_key("write-claims", {"section": pages.number}): claims.fingerprint()}
+            if not round_passed(task, "review-claims", {"section": pages.number}, work) or claims.lacks(ids):
                 waiting.append(pages.number)
         self.reject_if(waiting, f"the claims of {len(waiting)} sections are not whole with a passed review")
         return True

@@ -1,8 +1,8 @@
 """The tasks of the cartographer, one for each section: a cartographer takes the one whose `section` is its own."""
 
 from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
-from story.disk import ROOT, first, tally
-from story.reviews import ask_for_failures, block_at_limit, depended, reviewer_passed
+from story.disk import first, tally
+from story.reviews import depended, reviewer_passed
 from winslow import Producer
 
 from ..base import SectionTask
@@ -22,23 +22,23 @@ class DrawMaps(Producer, SectionTask):
     def can_check(self):
         # A dependency holds back only a run: the gate waits for the zones' audit.
         self.block_if(not reviewer_passed(depended(self, AuditZones)), "the zones have no passed audit")
-        block_at_limit(self, f"the maps of the section {self.section}")
         return True
 
+    def review_fingerprint(self):
+        return self.maps.fingerprint()
+
+    def agent_context(self):
+        return self.pages_context() | {"instructions": self.instructions}
+
     def check(self):
-        context = {
-            "instructions": self.instructions,
-            "section": self.section,
-            "plan": str(self.page_list.folder.relative_to(ROOT)),
-            "pages": str(self.maps.folder.relative_to(ROOT)),
-        }
-        # The book's checks run once the files stand: before that they report only what is missing.
-        lacks = self.maps.lacks() or self.maps.check_lacks()
+        # The book's checks run once the files stand: before that they report only what is missing. The page
+        # generator runs once for the same inputs, and every file it changes is put back for the generator to take.
+        maps = self.maps
+        lacks = maps.lacks() or (maps.regenerate() if maps.regenerate_wanted() else []) or maps.check_lacks()
         if lacks:
-            short = tally(lacks, (r"^the page `[^`]*`: ", ""), (r"^(harita check|names-check|rules-lint): .*$", r"\1"),
+            short = tally(lacks, (r"^the page `[^`]*`: ", ""), (r"^(harita check|names-check|rules-lint|page generator): .*$", r"\1"),
                           (r"(?<=marker) `[^`]*`|(?<=route) `[^`]*`|(?<=folder) `[^`]*`", ""),
                           (r"(?<=battles.yaml), `[^`]*`", ""))
             message = f"the maps of the section {self.section} lack: {short}"
-            self.require_action(message, context={**context, "lacks": first(lacks)})
-        ask_for_failures(self, f"the maps of the section {self.section}", context)
+            self.require_action(message, context={"lacks": first(lacks)})
         return True

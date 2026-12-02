@@ -1,7 +1,9 @@
 """The texts of one section as its writer writes them: `text/en.md` in the folder of each page of the plan that is no
 phase page. The phase pages' texts are the battle implementor's."""
 
+from .disk import read_json_yaml
 from .maps import SectionMaps, run
+from .reviews import digest
 from .validators.names_check import NamesFileError, names_check
 from .validators.rules_lint import lint
 
@@ -12,6 +14,22 @@ class SectionTexts:
     def __init__(self, story, page_list):
         self.story, self.list = story, page_list
         self.maps = SectionMaps(story, page_list)
+
+    def fingerprint(self):
+        """The fingerprint of the writer's work: `text/en.md` of each page that is no phase page, the `sources` of
+        its page.yaml, and the card of each battle with a card alone."""
+        parts, paths = {}, []
+        for page in (p for p in self.maps.pages() if isinstance(p.get("id"), str)):
+            folder = self.maps.page_folder(page["id"])
+            if folder is None:
+                continue
+            data, _ = read_json_yaml(folder / "page.yaml") if (folder / "page.yaml").is_file() else (None, None)
+            parts[page["id"]] = data.get("sources") if isinstance(data, dict) else None
+            paths.append(folder / "text" / "en.md")
+        battles = self.maps.plan("battles.yaml")
+        paths += [self.story / "shared" / "battles" / str(b.get("id")) / "battle.yaml"
+                  for b in battles if isinstance(b, dict) and not b.get("phases")] if isinstance(battles, list) else []
+        return digest(parts, paths)
 
     def own(self, line):
         """True for a line about a text of the section that is the writer's: no phase page's."""

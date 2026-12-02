@@ -12,6 +12,7 @@ import re
 from jsonschema import validators
 
 from story.disk import ROOT, read_json_yaml
+from story.reviews import digest
 
 SCHEMAS = ROOT / "scripts" / "plan-schemas"
 FILES = ("pages", "map", "text", "battles")
@@ -94,6 +95,19 @@ class FullPlan:
     def __init__(self, story, page_list):
         self.story, self.list = story, page_list
         self.folder = page_list.folder
+
+    def fingerprint(self):
+        """The fingerprint of the coordinator's work: map.yaml, text.yaml and battles.yaml, each page of pages.yaml
+        that is no phase page, and the card of each battle with a card alone. The page list's parts and the phase
+        pages are written by the page list's coordinator and the battles' tasks, but a change to a page of its own
+        counts."""
+        data, _ = read_json_yaml(self.list.file) if self.list.file.is_file() else (None, None)
+        own = [p for p in data if isinstance(p, dict) and not p.get("phase_of")] if isinstance(data, list) else data
+        battles, _ = read_json_yaml(self.folder / "battles.yaml") if (self.folder / "battles.yaml").is_file() \
+            else (None, None)
+        cards = [self.story / "shared" / "battles" / str(b.get("id")) / "battle.yaml"
+                 for b in battles if isinstance(b, dict) and not b.get("phases")] if isinstance(battles, list) else []
+        return digest(own, [self.folder / f"{name}.yaml" for name in FILES if name != "pages"] + cards)
 
     def read(self):
         """The four files as they parse, by name, and what keeps each from being read."""

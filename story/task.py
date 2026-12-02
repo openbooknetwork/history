@@ -4,11 +4,12 @@ import inspect
 from functools import cached_property
 from pathlib import Path
 
-from winslow import Task
+from winslow import Producer, Task
 
 from .brief import Brief
 from .disk import CONTENT, ROOT
 from .pagelists import PageLists
+from .reviews import producer_reviews
 from .rulings import Rulings
 
 
@@ -38,6 +39,34 @@ class StoryTask(Task):
     def rulings(self):
         """The story's rulings, read from the disk in the same way."""
         return Rulings(self.story)
+
+    def agent_context(self):
+        """What every signal of the task names in its context, beside the signal's own keys: the instructions and the
+        files its agent works on. A Producer or Reviewer signals before the task's own check, so its signals carry
+        this too."""
+        return {}
+
+    def with_agent_context(self, context):
+        """The context of a signal, with the task's own keys under it. A context that cannot be read is said in
+        `context_error`, so a broken file never hides the status."""
+        try:
+            own = self.agent_context()
+            # a producer that leaves its work as it is sets `actioned` in a reviewer's last file
+            reviews = producer_reviews(self) if isinstance(self, Producer) else {}
+            own = {**own, **({"reviews": reviews} if reviews else {})}
+        except Exception as error:  # noqa: BLE001 - any fault of a file the context reads
+            own = {"context_error": f"{type(error).__name__}: {error}"}
+        return {**own, **(context or {})}
+
+    # Winslow keeps an override of the signals legal, and its _if forms and the review mixins call these.
+    def block(self, msg, context=None):
+        super().block(msg, context=self.with_agent_context(context))
+
+    def fail(self, msg, context=None):
+        super().fail(msg, context=self.with_agent_context(context))
+
+    def require_action(self, msg, context=None):
+        super().require_action(msg, context=self.with_agent_context(context))
 
     @cached_property
     def instructions(self):

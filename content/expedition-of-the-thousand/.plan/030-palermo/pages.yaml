@@ -1,0 +1,98 @@
+- id: the-feint-and-the-pass
+  title: "The Feint and the Pass"
+  date: "17–26 May 1860"
+  when: 1860-05-17
+  tells: >-
+    From Calatafimi the Thousand march by Alcamo and Partinico to the pass of Renda, then cross the hills by night
+    to Altofonte (then Parco). Pressed by von Mechel's column and by troops from Palermo, Garibaldi falls back to
+    Piana degli Albanesi (then Piana dei Greci) on 24 May and sends Orsini with the guns, the baggage and the
+    wounded down the road to Corleone; von Mechel follows him, sure he chases the whole force. The Thousand turn
+    off by Marineo to Misilmeri, join La Masa's squadre, go up to the pass of Gibilrossa on 26 May and at nightfall
+    start down towards Palermo.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11",
+    "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19", "030.60", "030.61"]
+  markers: [parco, piana-dei-greci, corleone, marineo, misilmeri, gibilrossa]
+  battles: []
+- id: into-palermo
+  title: "Into Palermo"
+  date: "27–30 May 1860"
+  when: 1860-05-27
+  tells: >-
+    Before dawn on 27 May the vanguard storms the Ponte dell'Ammiraglio and breaks in at the Porta Termini, and
+    Garibaldi halts at the Fiera Vecchia. The city rises and builds barricades; the Bourbon fleet, the
+    Castellammare fort and the guns at the Royal Palace bombard the town. In three days of street fighting Lanza's
+    troops are held to the district round the Royal Palace, the Castellammare and the Mint. On 30 May, as an
+    armistice begins, von Mechel's column, back from Corleone, forces its way in by the Porta Termini.
+  rests_on: ["030.2", "030.3", "030.5", "030.13", "030.17", "030.19", "030.20", "030.21", "030.22", "030.23",
+    "030.24", "030.25", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31", "030.32", "030.33", "030.34",
+    "030.35", "030.36", "030.37", "030.38", "030.39", "030.40", "030.41", "030.42", "030.43", "030.44", "030.45",
+    "030.61", "030.63"]
+  markers: [ponte-dell-ammiraglio, porta-termini, fiera-vecchia, pretorio, royal-palace, castellammare]
+  battles:
+    - { id: palermo-1860, phases: true }
+- id: palermo-the-descent
+  title: "Palermo: the descent"
+  date: "Night of 26 to 27 May 1860"
+  when: 1860-05-27
+  tells: >-
+    At nightfall the column of the Thousand and the squadre goes down a steep track from the pass of Gibilrossa to
+    the plain near Ciaculli. A loose horse sets off a panic and a few shots, the squadre lose their way near La
+    Favara, and the divisions come together again at the Scaffa crossroads, a mile from the Porta Termini. Ahead
+    the Bourbon line on the lower Oreto is thin, and von Mechel's column is far away near Corleone.
+  phase_of: palermo-1860
+  markers: []
+  battles: []
+- id: palermo-the-bridge-and-the-gate
+  title: "Palermo: the bridge and the gate"
+  date: "Dawn, 27 May 1860"
+  when: 1860-05-27
+  tells: >-
+    Shouting at Settecannoli loses the surprise. Tüköry's vanguard is stopped by a volley at the Ponte
+    dell'Ammiraglio and the squadre run into the gardens, until the Genoese Carabineers and Bixio's companies carry
+    the bridge and the Ponte delle Teste. At the Porta Termini the Thousand pull down a high barricade under fire
+    from Marra's men at the Porta Sant'Antonino and from a warship, and break in; Tüköry is mortally wounded.
+    Garibaldi halts at the Fiera Vecchia at about four in the morning.
+  phase_of: palermo-1860
+  markers: []
+  battles: []
+- id: palermo-the-city-rises
+  title: "Palermo: the city rises"
+  date: "27 to 28 May 1860"
+  when: 1860-05-27
+  tells: >-
+    Garibaldi sets up his headquarters at the Piazza Pretoria, bells ring and barricades go up, and Landi's troops
+    are driven from the Piazza Bologni to the Royal Palace. The fleet, the Castellammare fort and the Palace guns
+    shell the town. By noon the Bourbons hold only the Palace district, the Mint and the Castellammare. On 28 May
+    Lanza calls Bonanno's battalions and Cataldo's troops in to the Palace, and some 2,000 prisoners break out of
+    the Vicaria.
+  phase_of: palermo-1860
+  markers: []
+  battles: []
+- id: palermo-the-truce
+  title: "Palermo: the truce"
+  date: "29 to 30 May 1860"
+  when: 1860-05-29
+  tells: >-
+    On 29 May the Bourbons make their strongest effort: the men of Bergamo take the Cathedral, a counter-attack
+    from the Porta Nuova drives them back, and Garibaldi holds the line at its east end; Trevelyan has Sirtori take
+    the Montalto bastion. Buonopane's two battalions land at the Castellammare and march round to the Palace, on a
+    date the sources give differently. On 30 May Lanza asks for a conference and the firing stops; as the
+    armistice begins, von Mechel's column, back from Corleone, forces its way in by the Porta Termini and holds the
+    Fiera Vecchia under the truce.
+  phase_of: palermo-1860
+  markers: []
+  battles: []
+- id: the-garrison-sails-away
+  title: "The Garrison Sails Away"
+  date: "30 May – 19 June 1860"
+  when: 1860-05-30
+  tells: >-
+    On 30 May Garibaldi meets Lanza's generals on Admiral Mundy's flagship, HMS Hannibal, and an armistice is
+    signed; on 31 May it is extended while Letizia asks Naples for orders. The convention of 6 June lets some
+    20,000 Bourbon soldiers leave with the honours of war. They embark from 7 June, the last sail on 19 June, and
+    the Castellammare garrison marches out and frees its prisoners. Of all Sicily the Bourbons keep only the forts
+    of Messina, Syracuse and Milazzo, and on Augusta the sources differ.
+  rests_on: ["030.2", "030.21", "030.41", "030.45", "030.46", "030.47", "030.48", "030.49", "030.50", "030.51",
+    "030.52", "030.53", "030.54", "030.55", "030.56", "030.57", "030.58", "030.59", "030.62"]
+  markers: [palermo-harbour, quattro-venti, castellammare-handover, syracuse-fort]
+  battles: []

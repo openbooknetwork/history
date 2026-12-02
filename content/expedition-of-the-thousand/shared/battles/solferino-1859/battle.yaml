@@ -1,0 +1,21 @@
+lnglat: [10.566, 45.372]
+name: "Battle of Solferino"
+date: "24 June 1859"
+result: "French and Piedmontese victory; the Austrians fall back behind the Mincio"
+source: https://en.wikipedia.org/wiki/Battle_of_Solferino
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  piedmont-sardinia: { color: "#7d8a2e", color_dark: "#b3c25a" }
+  austria: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "France and Piedmont-Sardinia"
+    color: france
+    commanders: ["Napoleon III", "Victor Emmanuel II"]
+    strength: "Wylly: 173,603 (118,019 French, 55,584 Piedmontese); Thayer: about 138,000"
+    casualties: "Wylly: 17,191 killed, wounded and missing; Thayer: 17,000; Bolton King: 12,000 French killed and wounded, the Piedmontese loss relatively nearly as heavy"
+  - name: "Austrian Empire"
+    color: austria
+    commanders: ["Franz Joseph"]
+    strength: "Wylly: 189,648; Thayer: about 129,000"
+    casualties: "Wylly: 21,737 killed, wounded and missing (639 officers, 21,098 men)"

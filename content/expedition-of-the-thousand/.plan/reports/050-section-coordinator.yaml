@@ -1,0 +1,28 @@
+- step: plan
+  task: write-plan
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/050-across-the-strait/pages.yaml
+    - content/expedition-of-the-thousand/.plan/050-across-the-strait/map.yaml
+    - content/expedition-of-the-thousand/.plan/050-across-the-strait/text.yaml
+    - content/expedition-of-the-thousand/.plan/050-across-the-strait/battles.yaml
+    - content/expedition-of-the-thousand/shared/battles/reggio-1860/battle.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved:
+    - "The naples frame holds a strip of the Papal States, but map-design.yaml gives papal-1860 no section 050, so
+      the page leaves it bare. Proposed: the map architect adds 050 (page naples) to papal-1860."
+  stale: []
+  pages: {planned: 3, brief: 3}
+  add_drop_split: []
+  brief_misfits:
+    - "the-crossing tells had the sailing from Taormina and Cosenz landing above Villa San Giovanni; the sources
+      give Giardini and Favazzina. Corrected in pages.yaml, ruled in decisions.md."
+  design_lacks: ["papal-1860 for section 050"]
+  single_disputed_open:
+    the-crossing: ["050.2", "050.5", "050.9", "050.10", "050.12"]
+    up-calabria: ["050.13", "050.14", "050.19", "050.21", "050.24", "050.36"]
+    naples: []
+  notes:
+    - "story/pagelists.py line 125 compares `phases` to the string \"true\", but YAML is read with real booleans,
+      so a `phase_of` page may be reported as lacking its battle. It does not touch 050."

@@ -1,0 +1,38 @@
+- step: plan
+  task: plan-check
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/030-palermo/map.yaml
+    - content/expedition-of-the-thousand/.plan/030-palermo/battles/palermo-1860.yaml
+    - content/expedition-of-the-thousand/.plan/faults/030.yaml
+    - content/expedition-of-the-thousand/.plan/fixes/030.yaml
+  faults: [030-fact-checker-1, 030-fact-checker-2]
+  unresolved: []
+  stale: []
+  checked: "7 routes, 4 zones (3 distinct), 1 card (2 sides, strengths and casualties) and the 13 unit figures of the battle plan, 7 page dates"
+- step: texts
+  task: check-texts (review 3)
+  status: pass
+  changed_files: []
+  faults: []
+  unresolved:
+    - "030.5 von Mechel's strength (disputed): told as 'some of his best troops', no figure."
+    - "030.9 Orsini's column (disputed): no size given in the body."
+    - "030.12 hour at Misilmeri (disputed): 'in the night'."
+    - "030.18 time of the climb to Gibilrossa (disputed): 'that day', descent at nightfall."
+    - "030.19 attacking force (disputed): 'some 750 fit men and a few thousand squadre', true for Trevelyan and roughly for Garibaldi's 3,000 in all."
+    - "030.20 garrison (disputed): '16,000 to 24,000'."
+    - "030.24 force at the bridges (disputed): 'thin'."
+    - "030.40 Buonopane's landing (disputed): 'that night or during the truce'."
+    - "030.42 hour of von Mechel's entry (disputed): 'just past noon ... by one account that morning'."
+    - "030.49 length of the truce (disputed): 'about a day'."
+    - "030.52 second prolongation (disputed): 'extended again'."
+    - "030.59 Augusta (disputed): given up by one account, holding out by another."
+    - "030.61 when von Mechel heard of the attack (disputed): not told."
+  stale: []
+  turns_on:
+    - "030.17 weak south-east side: Trevelyan ch. XVI; delli Franci cap. VII."
+    - "030.21 / 030.53 Palermo given up by the convention of 6 June: Mundy, Trevelyan, Thayer."
+    - "030.59 forts left to the Bourbons: Mundy ch. XV; Bolton King ch. XXXI."
+  claims_checked: { the-feint-and-the-pass: 24, into-palermo: 27, the-garrison-sails-away: 22 }
+  note: "Texts changed after review 2 were checked again in full; claims beyond the digest found in sources (Pilo an exile, guides, woods, two of five guns: Trevelyan; cartridges: Thayer; short of provisions: Mundy). Close wording: none."

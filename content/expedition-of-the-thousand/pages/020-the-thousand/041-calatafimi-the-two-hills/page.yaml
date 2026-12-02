@@ -1,0 +1,27 @@
+# Written by content/expedition-of-the-thousand/.plans/calatafimi-1860.mjs. Change it there and run it again.
+title: "Calatafimi: the two hills"
+date: "15 May 1860"
+when: 1860-05-15
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Thousand (May 1860), Longmans 1909, ch. XIV."
+  - "G. Garibaldi, Autobiography, tr. A. Werner, vol. 2, Smith and Innes 1889, ch. IV."
+  - "G. C. Abba, Da Quarto al Faro: noterelle d'uno dei Mille, Bologna 1882, 15 and 16 May."
+  - "P. Crociani, \"Landi, Francesco\", Dizionario Biografico degli Italiani 63 (2004)."
+  - "A. Dumas, The Garibaldians in Sicily, Routledge 1861, ch. V."
+bbox: [12.82807, 37.87079, 12.86288, 37.89963]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: garibaldi, type: artillery, at: [12.83242, 37.88184], width: 180, depth: 150, facing: 38, id: orsini-guns, name: 'The few old guns of the Thousand under Giordano Orsini, on the high road'}
+    - {side: garibaldi, type: infantry, at: [12.83566, 37.87925], width: 280, depth: 150, facing: 38, id: bixio-battalion, name: 'Nino Bixio''s battalion, the 1st to 4th companies, in reserve'}
+    - {side: garibaldi, type: infantry, at: [12.84364, 37.88003], width: 450, depth: 150, facing: 38, id: thousand-companies, name: The companies of the Thousand under Giuseppe Garibaldi}
+    - {side: garibaldi, type: light, at: [12.84265, 37.88387], width: 380, depth: 150, facing: 38, id: genoese-carabineers, name: 'The carabineers from Genoa under Mosto, skirmishing in front'}
+    - {side: garibaldi, type: light, at: [12.84803, 37.87788], width: 200, depth: 150, facing: 38, id: santanna-squadre, name: 'Sicilian squadre under Baron Sant''Anna, about 150 or 200'}
+    - {side: two-sicilies, type: light, at: [12.8496, 37.88609], width: 450, depth: 150, facing: 218, id: sforza-front, name: The front line of the 8th Cacciatori under Major Sforza}
+    - {side: two-sicilies, type: infantry, at: [12.8539, 37.88974], width: 420, depth: 150, facing: 218, id: sforza-supports, name: 'The 8th Cacciatori under Major Sforza, on the top of the hill'}
+  arrows:
+    - {side: garibaldi, path: [[12.83131, 37.87851], [12.83239, 37.8799], [12.83675, 37.8811], [12.84164, 37.8799]], width: 70, id: thousand-climb, name: The Thousand leave the high road and climb a foot-track to the top of the Pietralunga}
+    - {side: garibaldi, path: [[12.84233, 37.88119], [12.84222, 37.88241], [12.84228, 37.88306]], width: 50, id: carabineers-down, name: The carabineers from Genoa go half way down toward the valley}
+markers: [calatafimi-the-two-hills-pietralunga, calatafimi-the-two-hills-pianto-romano, calatafimi-the-two-hills-garibaldi, calatafimi-the-two-hills-bixio, calatafimi-the-two-hills-sforza, calatafimi-the-two-hills-landi, calatafimi]

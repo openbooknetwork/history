@@ -1,0 +1,30 @@
+# Written by content/expedition-of-the-thousand/.plans/calatafimi-1860.mjs. Change it there and run it again.
+title: "Calatafimi: the valley"
+date: "15 May 1860"
+when: 1860-05-15
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Thousand (May 1860), Longmans 1909, ch. XIV."
+  - "G. Garibaldi, Autobiography, tr. A. Werner, vol. 2, Smith and Innes 1889, ch. IV."
+  - "G. C. Abba, Da Quarto al Faro: noterelle d'uno dei Mille, Bologna 1882, 15 and 16 May."
+  - "P. Crociani, \"Landi, Francesco\", Dizionario Biografico degli Italiani 63 (2004)."
+bbox: [12.82807, 37.87079, 12.86288, 37.89963]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: garibaldi, type: artillery, at: [12.83242, 37.88184], width: 180, depth: 150, facing: 38, id: orsini-guns, name: 'The few old guns of the Thousand under Giordano Orsini, on the high road'}
+    - {side: garibaldi, type: infantry, at: [12.83566, 37.87925], width: 280, depth: 150, facing: 38, id: bixio-battalion, name: 'Nino Bixio''s battalion, the 1st to 4th companies, in reserve'}
+    - {side: garibaldi, type: infantry, at: [12.84855, 37.88502], width: 400, depth: 150, facing: 38, id: thousand-companies, name: 'The companies of the Thousand under Giuseppe Garibaldi: the leading companies at the foot of the Pianto Romano'}
+    - {side: garibaldi, type: light, at: [12.84265, 37.88387], width: 380, depth: 150, facing: 38, id: genoese-carabineers, name: 'The carabineers from Genoa under Mosto, skirmishing in front'}
+    - {side: garibaldi, type: light, at: [12.84803, 37.87788], width: 200, depth: 150, facing: 38, id: santanna-squadre, name: 'Sicilian squadre under Baron Sant''Anna, about 150 or 200'}
+    - {side: two-sicilies, type: light, at: [12.84537, 37.88987], width: 400, depth: 150, facing: 218, id: sforza-front, name: 'The front line of the 8th Cacciatori under Major Sforza, thrown back'}
+    - {side: two-sicilies, type: infantry, at: [12.85065, 37.88716], width: 420, depth: 150, facing: 218, id: sforza-supports, name: 'The 8th Cacciatori under Major Sforza, on the lower slopes'}
+  arrows:
+    - {side: two-sicilies, path: [[12.84835, 37.88629], [12.84528, 37.88625], [12.84255, 37.88553]], width: 70, id: sforza-advance, name: The Cacciatori come down into the valley and climb toward the Pietralunga}
+    - {side: garibaldi, path: [[12.84258, 37.88483], [12.84236, 37.88519], [12.84232, 37.88545]], width: 60, id: carabineers-fire, name: The carabineers from Genoa open fire, style: fire}
+    - {side: garibaldi, path: [[12.84434, 37.88075], [12.84619, 37.88247], [12.84785, 37.88431]], width: 90, id: thousand-charge, name: The leading companies charge down the slope without orders}
+    - {side: two-sicilies, path: [[12.84228, 37.8857], [12.843, 37.8879], [12.84474, 37.88923]], width: 70, id: sforza-front-back, name: The Bourbon front line breaks and falls back across the valley, style: dashed}
+  clashes:
+    - {at: [12.8496, 37.88609], size: 140}
+markers: [calatafimi-the-valley-pietralunga, calatafimi-the-valley-pianto-romano, calatafimi-the-valley-garibaldi, calatafimi-the-valley-bixio, calatafimi-the-valley-sforza, calatafimi-the-valley-landi, calatafimi]

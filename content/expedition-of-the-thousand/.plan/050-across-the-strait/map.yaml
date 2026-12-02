@@ -1,0 +1,119 @@
+# map.yaml of 050 across-the-strait: the cartographer and the map auditor read it. By page id.
+the-crossing:
+  bbox: [15.1, 37.75, 16.0, 38.4]
+  zones: [garibaldi-sicily-1860, two-sicilies-mainland-1860]
+  routes:
+    - id: garibaldi-strait-1860
+      family: garibaldi
+      stations: [Giardini-Naxos, Porto Salvo]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VI, pp. 125-127; Forbes, ch. XIII"
+      basis: sourced
+      why: "Both ends are given. No source gives the course at sea, only that the steamers made for the Calabrian coast toward Capo dell'Armi (Forbes), so the line across is drawn straight."
+    - id: garibaldi-melito-reggio-1860
+      family: garibaldi
+      stations: [Porto Salvo, Melito di Porto Salvo, Capo dell'Armi, Sbarre, Reggio Calabria]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VI, pp. 129-130"
+      basis: sourced
+      why: "Trevelyan takes the march of 20 August over Capo dell'Armi, and Bixio's main column into Reggio by the high road through Sbarre. Garibaldi's own column, into the upper town by Spirito Santo, is told in the text and not drawn: no source gives its line through the hills."
+    - id: cosenz-strait-1860
+      family: garibaldi
+      stations: [Torre Faro, Favazzina, Solano]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VI, pp. 131-132; delli Franci, Cronica, cap. XI"
+      basis: sourced
+      why: "The Faro, the landing at Favazzina and the climb to Solano are each given. The sea crossing is drawn straight."
+  markers:
+    giardini-naxos: { name: "Giardini-Naxos", what: "Garibaldi sails for Calabria, evening of 18 August 1860", basis: sourced }
+    melito: { name: "Melito di Porto Salvo", what: "Garibaldi lands at Porto Salvo, 19 August 1860", basis: sourced, why: "The beach of Porto Salvo is a mile from Melito (Trevelyan p. 127). The marker stands on the shore by the town." }
+    reggio: { name: "Reggio Calabria", what: "The town and its castle taken, 21 August 1860", basis: sourced, why: "It waits under the card's swords; the text links Reggio." }
+    faro-crossing: { name: "Torre Faro", what: "Cosenz's boats cross to Calabria, 21 August 1860", basis: sourced, why: "An id of its own: 040 marks the Faro as `faro` for the gathering of the boats." }
+    favazzina: { name: "Favazzina", what: "Cosenz's men land and climb to Solano, 21 August 1860", basis: sourced, rank: 1 }
+    villa-san-giovanni: { name: "Villa San Giovanni", what: "Briganti marches on Reggio and falls back, 21 August 1860", basis: sourced }
+  unmarked:
+    Taormina: "Giardini lies below it. The text names Taormina only to place Giardini."
+    Messina: "where the Bourbon ships watched, with the Faro. 040 marks it, and the text names it once."
+    Capo dell'Armi: "a station of the march to Reggio, passed through."
+    Sbarre: "a station of Bixio's column, passed through."
+    Spirito Santo: "where Garibaldi's column came into the upper town. It is inside Reggio, under the card."
+    Piazza Duomo of Reggio: "the square of the fight, inside Reggio, under the card."
+    Scilla: "named to place Favazzina. Its castle surrenders on up-calabria, where the text names it."
+    Bagnara Calabra: "named to place Favazzina."
+    Solano: "the end of Cosenz's route, which carries it."
+    Aspromonte: "the mountains Cosenz climbed into: a range, not a place to mark."
+    Gallico: "where delli Franci has Briganti halt. The marker at Villa San Giovanni carries his march."
+    Catena: "as Gallico."
+up-calabria:
+  bbox: [15.4, 38.05, 16.9, 40.1]
+  zones: [garibaldi-calabria-1860, two-sicilies-calabria-lost-1860]
+  routes:
+    - id: ghio-retreat-1860
+      family: two-sicilies
+      stations: [Vibo Valentia, Tiriolo, Soveria Mannelli]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VII, pp. 141-149"
+      basis: reconstruction
+      why: "Trevelyan has Ghio's army leave Monteleone by the one high road north, and Garibaldi overtake its tail five miles beyond Tiriolo on 29 August before it halts at Soveria. The line between follows the trunk road; no source maps it."
+    - id: garibaldi-calabria-1860
+      family: garibaldi
+      stations: [Villa San Giovanni, Nicotera, Mileto, Vibo Valentia, Tiriolo, Soveria Mannelli, Cosenza, Castrovillari, Rotonda]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VII, pp. 141-157; Forbes, ch. XVI-XVIII"
+      basis: sourced
+      why: "Trevelyan gives each station: Nicotera for the landing of Medici's men, Mileto and Monteleone on 27 August, Tiriolo, Soveria on 30 August, Cosenza on the 31st, Castrovillari on 1 September and Rotonda on the 2nd. The road between stations is drawn by the trunk road."
+  markers:
+    piale: { name: "Piale", what: "Two Bourbon brigades lay down their arms, 23 August 1860", basis: sourced, why: "Piale and Villa San Giovanni below it are a mile apart (Trevelyan, ch. VI, claim 050.32); the one marker stands for both, and the text names Villa San Giovanni." }
+    monteleone: { name: "Vibo Valentia", what: "Vial's army falls back from here, late August 1860", basis: sourced, why: "The text writes Vibo Valentia (then Monteleone), as names.yaml asks." }
+    soveria-mannelli: { name: "Soveria Mannelli", what: "Ghio's army gives up without a fight, 30 August 1860", basis: sourced }
+    cosenza: { name: "Cosenza", what: "Garibaldi rides into the lit-up town, 31 August 1860", basis: sourced }
+    castrovillari: { name: "Castrovillari", what: "Garibaldi halts for the night, 1 September 1860", basis: sourced, why: "Trevelyan alone gives the night (claim 050.21, single); Forbes has him leave Cosenza for it." }
+    rotonda: { name: "Rotonda", what: "Garibaldi turns off the high road for Sapri, 2 September 1860", basis: sourced }
+  unmarked:
+    Villa San Giovanni: "the surrender of 23 August is marked at Piale, a mile above it."
+    Punta del Pezzo: "a fort given up with the brigades, by Piale; told in the text."
+    Altafiumara: "a fort of the Strait, 24 August, a few km from Piale: it would wait under Piale's marker; told in the text."
+    Torre Cavallo: "as Altafiumara."
+    Scilla: "its castle surrenders on 24 August; as Altafiumara."
+    Pizzo: "where Vial took ship; named in the text, and it stands beside Vibo Valentia."
+    Mileto: "where Briganti was killed; a station of the route, named in the text."
+    Nicotera: "a station of the route, passed through."
+    Tiriolo: "a station of both routes, passed through."
+    Castelluccio: "where Caldarelli's column was, a few miles past Rotonda; named in the text."
+    Sapri: "where Garibaldi turned off for, told on this page and reached on the next; the naples route carries it."
+    Basilicata: "a province, named as Garibaldi leaves Calabria."
+    Salerno: "outside the frame; marked on naples."
+    Cava de' Tirreni: "outside the frame: where the Bourbon force was ordered back to."
+    Calabria: "a region, which the zone garibaldi-calabria-1860 shows; not a place to mark."
+    Naples: "outside the frame: where Vial sails and toward which the Bourbon force falls back; marked on naples."
+naples:
+  bbox: [13.3, 39.85, 16.2, 41.4]
+  zones: [garibaldi-south-1860, two-sicilies-north-1860]
+  routes:
+    - id: garibaldi-sapri-salerno-1860
+      family: garibaldi
+      stations: [Rotonda, Sapri, Eboli, Salerno]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VII, pp. 155-165; Forbes, ch. XIX-XX"
+      basis: reconstruction
+      why: "Trevelyan takes Garibaldi from Rotonda down the Lao gorge to the coast and by boat to Sapri on 3 September, up to the Lagonegro high road at Il Fortino on the 4th, and on by Eboli to Salerno on the 6th. The stations are his; the lines between are drawn by the roads and the coast, which no source maps."
+    - id: garibaldi-train-naples-1860
+      family: garibaldi
+      stations: [Vietri sul Mare, Naples]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VIII, pp. 177-183; Forbes, ch. XX; Elliot, ch. III"
+      basis: sourced
+      why: "By the railway from Vietri, by Pompeii and the Vesuvius line, on 7 September."
+    - id: francis-gaeta-1860
+      family: two-sicilies
+      stations: [Naples, Gaeta]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. VII, p. 165, and ch. VIII, p. 175; Elliot, ch. III"
+      basis: sourced
+      why: "By sea from the Palace of Naples to Gaeta, on the evening of 6 September. The course along the coast is drawn round the headlands."
+  markers:
+    naples-entry: { name: "Naples", what: "Garibaldi comes in by train, 7 September 1860", basis: sourced }
+    gaeta: { name: "Gaeta", what: "Francis II sails here from Naples, 6 September 1860", basis: sourced }
+    salerno: { name: "Salerno", what: "Garibaldi rides in at evening, 6 September 1860", basis: sourced }
+  unmarked:
+    Vietri sul Mare: "two miles from Salerno, where the train left; the route carries it."
+    Sapri: "a station of the route from Rotonda."
+    Eboli: "a station of the route; named in the text only if a claim carries it, and none does."
+    Rotonda: "the start of the route, marked on up-calabria."
+    Cava de' Tirreni: "where the Bourbon force from Salerno fell back; told on up-calabria."
+    Capua: "named only in the account of the zones, as land the king's zone keeps; the page's text does not tell of it, and 060 marks it where it is fought for."
+  bare:
+    two-sicilies-calabria-lost-1860: "The land it colours on up-calabria that no zone of this page holds is Apulia and the Abruzzi. The map design leaves them bare from September to November 1860, where no claim says who held them (map-design.yaml, notes; garibaldi-south-1860 and two-sicilies-north-1860, basis)."
+    papal-1860: "The frame's north-west corner holds a strip of the Papal States beyond Gaeta and Fondi, which the-marches of 060 shows. The map design gives papal-1860 no section 050, so this page may not name it; the report asks for it."

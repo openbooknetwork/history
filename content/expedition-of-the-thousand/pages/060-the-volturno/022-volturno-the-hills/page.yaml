@@ -1,0 +1,40 @@
+# Written by content/expedition-of-the-thousand/.plans/volturno-1860.mjs. Change it there and run it again.
+title: "The Volturno: Sant'Angelo, Castel Morrone and Maddaloni"
+date: "1 October 1860, morning"
+when: 1860-10-01
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Making of Italy (1911), ch. XII and XIII and appendix L."
+  - "Bolton King, A History of Italian Unity, vol. 2 (1899), ch. XXXII."
+bbox: [14.19541, 41.02872, 14.44568, 41.14452]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[14.45, 41.15686], [14.4472, 41.15435], [14.44352, 41.1546], [14.44091, 41.15417], [14.43778, 41.15236], [14.43338, 41.15293], [14.43052, 41.14386], [14.42824, 41.13627], [14.42574, 41.13314], [14.41974, 41.13526], [14.41865, 41.13863], [14.41008, 41.14207], [14.40237, 41.14017], [14.40361, 41.14231], [14.40401, 41.14372], [14.39399, 41.15109], [14.38589, 41.15233], [14.38107, 41.15652], [14.38109, 41.1601], [14.37841, 41.16139], [14.36242, 41.15867], [14.35218, 41.15238], [14.34563, 41.14783], [14.34653, 41.14268], [14.34394, 41.14036], [14.33563, 41.14378], [14.32633, 41.14471], [14.31917, 41.13997], [14.31105, 41.14342], [14.30217, 41.14481], [14.29834, 41.14831], [14.29531, 41.14844], [14.29498, 41.14597], [14.30428, 41.14149], [14.30456, 41.13798], [14.30091, 41.13809], [14.29673, 41.13942], [14.29038, 41.13395], [14.27283, 41.13309], [14.26064, 41.13125], [14.25166, 41.13422], [14.23035, 41.13146], [14.22861, 41.12979], [14.22979, 41.12717], [14.2345, 41.12201], [14.2338, 41.11803], [14.22489, 41.11315], [14.22485, 41.10952], [14.21984, 41.10909], [14.21089, 41.11395], [14.20267, 41.11551], [14.20199, 41.11381], [14.20911, 41.1109], [14.20967, 41.10976], [14.20287, 41.10649], [14.1918, 41.09881], [14.18322, 41.10228], [14.17455, 41.09924], [14.16761, 41.09829], [14.1614, 41.10052], [14.15655, 41.10551], [14.15, 41.1042]], width: 90, id: volturno, name: The Volturno}
+  units:
+    - {side: garibaldi, type: artillery, at: [14.24427, 41.08617], width: 500, depth: 500, facing: 306, id: arch-guns, name: Two guns under the Roman arch at the entrance of Santa Maria}
+    - {side: garibaldi, type: infantry, at: [14.25321, 41.0934], width: 700, depth: 500, facing: 306, id: sicilians, name: 'Sicilians holding the amphitheatre of ancient Capua, outside Santa Maria'}
+    - {side: garibaldi, type: infantry, at: [14.25917, 41.07983], width: 1100, depth: 500, facing: 306, id: milbitz, name: 'Garibaldini under General Milbitz, holding Santa Maria; Garibaldi with them from early morning'}
+    - {side: two-sicilies, type: artillery, at: [14.22759, 41.10019], width: 700, depth: 500, facing: 126, id: bourbon-batteries, name: Bourbon batteries in the plain before Santa Maria}
+    - {side: two-sicilies, type: infantry, at: [14.23891, 41.09476], width: 1100, depth: 500, facing: 126, id: tabacchi, name: 'Bourbon columns under General Tabacchi, on the railway embankment and at Sant’Agostino'}
+    - {side: two-sicilies, type: infantry, at: [14.26573, 41.102], width: 900, depth: 500, facing: 110, id: gap-columns, name: Bourbon columns in the sunken lanes between Santa Maria and Sant’Angelo; Ritucci commands the attack from Capua}
+    - {side: garibaldi, type: infantry, at: [14.3992, 41.04772], width: 2400, depth: 500, facing: 45, id: bixio, name: 'Garibaldini under Nino Bixio at Maddaloni, 5,653 (Trevelyan) or 5,000 (King)'}
+    - {side: garibaldi, type: infantry, at: [14.35511, 41.11919], width: 700, depth: 500, facing: 0, id: bronzetti, name: 'Pilade Bronzetti in the castle of Castel Morrone, 283 (Trevelyan) or 300 (King)'}
+    - {side: garibaldi, type: infantry, at: [14.27526, 41.11557], width: 1800, depth: 500, facing: 290, id: medici, name: 'Garibaldini under Giacomo Medici, 4,000 (Trevelyan), holding the upper village of Sant’Angelo and charging with the bayonet; Garibaldi leads them'}
+    - {side: two-sicilies, type: infantry, at: [14.24666, 41.11466], width: 1000, depth: 500, facing: 100, id: sant-angelo-columns, name: 'Bourbon columns in the lower part of Sant’Angelo, after storming the battery on the Capua road'}
+    - {side: two-sicilies, type: infantry, at: [14.28599, 41.12371], width: 1100, depth: 500, facing: 180, id: tifata-column, name: Bourbon column climbing the wooded slopes of Monte Tifata}
+    - {side: two-sicilies, type: infantry, at: [14.35511, 41.12823], width: 1000, depth: 500, facing: 180, id: ruiz, name: 'Bourbon column under General Ruiz, held before Castel Morrone: 5,000 (Trevelyan) or 4,000 (King)'}
+    - {side: two-sicilies, type: infantry, at: [14.43615, 41.09114], width: 1100, depth: 500, facing: 225, id: von-mechel, name: 'Swiss column under Johann Lukas von Mechel, beaten off from the Arches of the Valley: 3,000 in the attack (Trevelyan), 8,000 (King)'}
+  arrows:
+    - {side: two-sicilies, path: [[14.21686, 41.11285], [14.22759, 41.11466], [14.2401, 41.11466]], width: 200, id: sant-angelo-assault, name: Bourbon columns storm the forward battery on the Capua road and pour into the lower village}
+    - {side: two-sicilies, path: [[14.28241, 41.13637], [14.28479, 41.13185], [14.28599, 41.12642]], width: 200, id: tifata-climb, name: A Bourbon column crosses the Volturno by the ferries and climbs Monte Tifata}
+    - {side: two-sicilies, path: [[14.36584, 41.13999], [14.35988, 41.13547], [14.35571, 41.13049]], width: 200, id: ruiz-attack, name: Ruiz’s column comes on through the hills against Castel Morrone}
+    - {side: two-sicilies, path: [[14.43377, 41.09386], [14.42781, 41.07757], [14.41827, 41.064]], width: 220, id: von-mechel-attack, name: At six in the morning the Swiss climb Monte Longano and storm the Mills at the end of the aqueduct}
+    - {side: two-sicilies, path: [[14.42542, 41.06038], [14.43496, 41.07124], [14.43853, 41.08752]], width: 220, id: von-mechel-retreat, name: 'Von Mechel’s column, beaten off by Bixio, falls back', style: dashed}
+  clashes:
+    - {at: [14.255, 41.11512], size: 450}
+    - {at: [14.28539, 41.12009], size: 400}
+    - {at: [14.35511, 41.12371], size: 400}
+    - {at: [14.24547, 41.09431], size: 400}
+markers: [volturno-the-hills-medici, volturno-the-hills-bronzetti, volturno-the-hills-ruiz, volturno-the-hills-bixio, volturno-the-hills-von-mechel, volturno-the-hills-milbitz]

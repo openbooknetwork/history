@@ -1,0 +1,25 @@
+- step: map
+  task: design-map, apply-map
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/map-design.yaml
+    - content/expedition-of-the-thousand/story.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved:
+    - "Who held Apulia and the Abruzzi from September to November 1860: no claim says. Both are left out of every
+      zone of those months (cloud ruling in decisions.md)."
+    - "harita patterns could not run: story.yaml has only its map fields so far (no id, title or languages).
+      Tuscany (plain) and the Two Sicilies (crossed) share the teal they have in napoleonic-wars and meet on
+      italy-in-1859 and the-war-of-1859. Run the check once story.yaml is whole, and give Tuscany a new colour
+      if it lists the pair."
+    - "agents/winslow.md says to follow the task's instructions, so the brief's Map part was not written.
+      .claude/agents/map-architect.md still asks for it and should be brought in line with design_map.md."
+  stale: []
+  families: [garibaldi, two-sicilies, france, piedmont-sardinia, austria, papal, tuscany, parma, modena, sicilians,
+    britain]
+  shared_zones: []
+  reconstructions: [piedmont-1860, austria-venetia-1859, france-nice-savoy-1860, papal-1860,
+    garibaldi-sicily-june-1860, two-sicilies-june-1860, garibaldi-calabria-1860, two-sicilies-calabria-lost-1860,
+    garibaldi-south-1860, two-sicilies-north-1860, piedmont-marches-1860, papal-rome-1860, piedmont-south-1860,
+    two-sicilies-gaeta-1860]

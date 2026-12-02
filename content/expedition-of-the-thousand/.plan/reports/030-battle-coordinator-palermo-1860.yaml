@@ -1,0 +1,18 @@
+- step: plan
+  task: battle-plan
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/030-palermo/battles/palermo-1860.yaml
+    - content/expedition-of-the-thousand/.plan/030-palermo/battles/palermo-1860-ground.geojson
+    - content/expedition-of-the-thousand/.plan/030-palermo/pages.yaml
+    - content/expedition-of-the-thousand/shared/battles/palermo-1860/battle.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved: []
+  stale: []
+  notes:
+    - "Phases (reconstruction share): the descent, night 26-27 May (low: only the column's order and the pre-attack places of Landi, Cataldo and the Palace troops); the bridge and the gate, dawn 27 May (none); the city rises, 27-28 May (low: where Marra's men and Follo's posts went); the truce, 29-30 May (low: the starting places of the Bergamo company and Sirtori's party)."
+    - "Figures that differ: Garibaldi's force (030.19), the garrison (030.20), the bridge posts (030.24), von Mechel's column (030.5), Buonopane's date (030.40), von Mechel's hour (030.42), the Montalto date (030.39)."
+    - "Unknown: the strength of every unit but the squadre, the Thousand, the bridge posts, Buonopane and von Mechel; the Oreto line's width; Garibaldian casualties (no source)."
+    - "Section plan: no change needed. The sources tell four phases; the plan gave none by count, so the four follow the research's phase claims."
+    - "Ground: ground.mjs --osm found the Fiume Oreto (first try failed on an Overpass 502, the retry wrote the file)."

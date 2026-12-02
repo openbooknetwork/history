@@ -1,0 +1,7 @@
+On the morning of 15 May 1860 the Thousand come up the high road from Salemi toward [Calatafimi](@calatafimi). Where the road dips into a valley they leave their few old guns on it and turn right, up a foot-track to the top of a bare hill, the [Pietralunga](@calatafimi-the-two-hills-pietralunga).
+
+[Garibaldi](@calatafimi-the-two-hills-garibaldi) draws up his men on the slope in their companies. The first four companies, the battalion of [Nino Bixio](@calatafimi-the-two-hills-bixio), his second in command, stand behind them in reserve. The carabineers, riflemen from Genoa and the best shots of the Thousand, go half way down toward the valley as skirmishers. Most of the squadre, the armed Sicilian bands, keep to the hilltops around and watch; a small band of 150 to 200 stands on Garibaldi's right.
+
+Across a short, deep valley rises a higher and steeper hill, the [Pianto Romano](@calatafimi-the-two-hills-pianto-romano), its open slope cut by low terraces. On its top stands a battalion of the 8th Cacciatori, Bourbon light infantry, under [Major Sforza](@calatafimi-the-two-hills-sforza). General [Francesco Landi](@calatafimi-the-two-hills-landi), the Bourbon commander, has sent it out of Calatafimi to march about the country and impress the rebels, with no orders to fight. He stays in the town with the rest of his twenty companies, some 3,000 to 4,000 men in all.
+
+The Bourbon soldiers wear bright uniforms; most of the Thousand wear their own clothes. For a time the two sides watch each other across the valley, and no shot is fired.

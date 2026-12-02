@@ -1,0 +1,15 @@
+- step: research
+  task: review-claims
+  status: faults
+  changed_files:
+    - .winslow/local/reviews/plan-expedition-of-the-thousand-f2b9e72d/review-claims-8ed57773/review-1/write-claims-8bf512ed.yaml
+  faults: ["060.2", "060.5", "060.7", "060.24", "060.26", "060.28", "060.29", "060.31", "060.33", "060.34",
+    "060.40", "060.50", "060.52", "060.53", "060.55", "060.58", "page gaeta", "page the-marches"]
+  unresolved:
+    - "sources.md lists delli Franci (bub-gb-PZaSPpUDag8C) for Cajazzo, the Volturno, the Garigliano and Gaeta, and
+      names it for the Bourbon plan of the Volturno. The file read is only his first volume: it ends 'FINE DELLA
+      PARTE PRIMA', in mid-September 1860. No claim rests on it, so the source map needs fixing by the
+      research-coordinator. I left sources.md alone: my task's instructions let me write only the review."
+  stale: []
+  checked_in_full: 41
+  sampled: 18

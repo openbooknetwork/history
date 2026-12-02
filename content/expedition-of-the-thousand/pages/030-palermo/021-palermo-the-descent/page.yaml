@@ -1,0 +1,38 @@
+# Written by content/expedition-of-the-thousand/.plans/palermo-1860.mjs. Change it there and run it again.
+title: "Palermo: the descent"
+date: "Night of 26 to 27 May 1860"
+when: 1860-05-27
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Thousand (May 1860) (Longmans, 1909), ch. XVI–XVII and App. P."
+  - "G. Garibaldi, Autobiography, tr. A. Werner, vol. 2, 1849–1872 (Smith and Innes, 1889), ch. VIII."
+  - "W. R. Thayer, The Life and Times of Cavour, vol. 2 (Houghton Mifflin, 1911), ch. XXX."
+  - "G. delli Franci, Cronica della campagna d'autunno del 1860 (Naples, 1870), cap. VII."
+  - "R. Mundy, H.M.S. Hannibal at Palermo and Naples (Murray, 1863), ch. X–XII."
+bbox: [13.288, 38.058, 13.425, 38.145]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[13.33, 38.08254], [13.33406, 38.0853], [13.33678, 38.08586], [13.33694, 38.08709], [13.33939, 38.08821], [13.34311, 38.08806], [13.34407, 38.08983], [13.34723, 38.09177], [13.34817, 38.09058], [13.3499, 38.08968], [13.35187, 38.09106], [13.35072, 38.09253], [13.35123, 38.09448], [13.35174, 38.09454], [13.35182, 38.0933], [13.35324, 38.09275], [13.35469, 38.0935], [13.3535, 38.09507], [13.35386, 38.09608], [13.35572, 38.09692], [13.35623, 38.09528], [13.35734, 38.09517], [13.35823, 38.09646], [13.36054, 38.09671], [13.36173, 38.09834], [13.36593, 38.09914], [13.37229, 38.10397], [13.37647, 38.10797], [13.38109, 38.11063]], width: 40, id: oreto, name: The Oreto}
+  works:
+    - {side: two-sicilies, path: [[13.35142, 38.091409999999996], [13.350779999999999, 38.094829999999995], [13.351289999999999, 38.09489], [13.35137, 38.09365], [13.352789999999999, 38.0931], [13.354239999999999, 38.093849999999996], [13.35305, 38.09542], [13.353409999999998, 38.09643], [13.355269999999999, 38.097269999999995], [13.35578, 38.09563], [13.35689, 38.09552], [13.35778, 38.09681], [13.36009, 38.09706], [13.361279999999999, 38.09869], [13.36548, 38.099489999999996], [13.371839999999999, 38.104319999999994], [13.376019999999999, 38.10832]], width: 40, id: oreto-line, name: 'The Bourbon first line on the lower Oreto, from the cemetery above Guadagna to the bridges'}
+  units:
+    - {side: garibaldi, type: infantry, at: [13.38013, 38.1062], width: 270, depth: 270, facing: 314, id: vanguard, name: 'The vanguard of picked men under Lajos Tüköry, with Giuseppe Missori; two or three score (Trevelyan), a small band (Garibaldi)'}
+    - {side: garibaldi, type: irregular, at: [13.38423, 38.10306], width: 420, depth: 450, facing: 314, id: squadre, name: 'The Sicilian squadre under Giuseppe La Masa, rather more than 3,000 (Trevelyan)'}
+    - {side: garibaldi, type: infantry, at: [13.3876, 38.10048], width: 270, depth: 270, facing: 314, id: genoese-carabineers, name: The Genoese Carabineers}
+    - {side: garibaldi, type: infantry, at: [13.39006, 38.0986], width: 280, depth: 270, facing: 314, id: bixio-companies, name: The leading companies of Nino Bixio}
+    - {side: garibaldi, type: infantry, at: [13.39326, 38.09614], width: 340, depth: 320, facing: 314, id: thousand-main-body, name: 'Garibaldi with the rest of the Thousand; the Thousand about 750 in all (Trevelyan, Thayer), the whole column about 3,000 (Garibaldi)'}
+    - {side: two-sicilies, type: infantry, at: [13.3766, 38.109], width: 270, depth: 270, facing: 134, id: oreto-posts, name: 'Captain Giuseppe Follo’s posts at the Oreto bridges: a battalion (Cava, Thayer), 260 Cacciatori (de’ Sivo) or one company (delli Franci)'}
+    - {side: two-sicilies, type: infantry, at: [13.3808, 38.1105], width: 270, depth: 270, facing: 134, id: oreto-posts, name: 'Captain Giuseppe Follo’s posts at the Oreto bridges: a battalion (Cava, Thayer), 260 Cacciatori (de’ Sivo) or one company (delli Franci)'}
+    - {side: two-sicilies, type: infantry, at: [13.3632, 38.1097], width: 270, depth: 270, facing: 135, id: marra-troops, name: General Marra’s riflemen with two guns at the Porta Sant’Antonino}
+    - {side: two-sicilies, type: infantry, at: [13.359, 38.1149], width: 270, depth: 270, facing: 135, id: landi-troops, name: General Francesco Landi’s troops at the Piazza Bologni}
+    - {side: two-sicilies, type: infantry, at: [13.3536, 38.1106], width: 360, depth: 270, facing: 90, id: palace-troops, name: 'Lanza’s troops at the Royal Palace; the garrison of Palermo 16,000 to 24,000 in all, by author'}
+    - {side: two-sicilies, type: infantry, at: [13.355, 38.139], width: 320, depth: 270, facing: 135, id: cataldo-troops, name: General Cataldo’s troops at the Quattro Venti and the Vicaria prison}
+    - {side: two-sicilies, type: infantry, at: [13.302, 38.077], width: 360, depth: 270, facing: 90, id: bonanno-battalions, name: General Bonanno’s battalions near Parco and Monreale}
+    - {side: two-sicilies, type: artillery, at: [13.367, 38.124], width: 270, depth: 270, facing: 180, id: castellammare-garrison, name: The garrison and guns of the Castellammare fort}
+    - {side: two-sicilies, type: ships, at: [13.383, 38.1262], width: 600, depth: 270, facing: 270, id: fleet, name: 'The Bourbon warships in the roads, two by delli Franci', count: 2}
+  arrows:
+    - {side: garibaldi, path: [[13.415, 38.066], [13.412, 38.074], [13.405, 38.085], [13.399, 38.09], [13.3955, 38.0937]], width: 110, id: descent, name: The column goes down the steep track from the pass of Gibilrossa to the plain near Ciaculli}
+    - {side: garibaldi, path: [[13.403, 38.088], [13.395, 38.0885], [13.386, 38.0935], [13.3848, 38.0995]], width: 90, id: squadre-astray, name: 'The squadre lose their way near La Favara in the dark, then find the column at the Scaffa'}
+markers: [palermo-the-descent-gibilrossa, palermo-the-descent-garibaldi, palermo-the-descent-la-masa, palermo-the-descent-tukory, palermo-the-descent-follo, palermo-the-descent-lanza]

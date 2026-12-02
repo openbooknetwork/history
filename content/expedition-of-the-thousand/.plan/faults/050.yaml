@@ -1,0 +1,31 @@
+- id: 050-map-auditor-1
+  severity: wrong
+  file: content/expedition-of-the-thousand/.plans/pages050.mjs
+  field: naples, route garibaldi-sapri-salerno-1860, coordinates from the coast near Tortora to Sapri
+  new: "the stretch from the coast near Tortora to Sapri drawn on the sea, close along the shore, and the page written again"
+  source: "Trevelyan, Garibaldi and the Making of Italy, ch. VII, p. 156 (lines 9956-9958 of archive.org-download-garibaldiandmak00trevgoog-garibaldiandmak00trevgoog-djvu.txt.txt): 'on the morning of September 3 struck the coast at some point not far from Tortora and Maratea. Thence a small boat took them on to Sapri'"
+  kind: map
+  claim: "050.22"
+  introduced: maps
+  owner: cartographer
+  state: open
+- id: 050-map-auditor-2
+  severity: wrong
+  file: content/expedition-of-the-thousand/.plan/050-across-the-strait/map.yaml
+  field: naples.bare
+  new: "two-sicilies-calabria-lost-1860 listed under bare: Apulia and the Abruzzi, which the map design leaves bare from September to November 1860"
+  source: "content/expedition-of-the-thousand/.plan/map-design.yaml, notes: 'as are Apulia and the Abruzzi from September to November 1860, where no claim says who held them'; plan-check: 'naples leaves bare 18.1% of what a laptop shows of it'"
+  kind: plan
+  introduced: plan
+  owner: section-coordinator
+  state: fixed
+- id: 050-map-auditor-3
+  severity: taste
+  file: content/expedition-of-the-thousand/.plan/050-across-the-strait/map.yaml
+  field: up-calabria.unmarked, naples.unmarked
+  new: "Calabria and Naples under up-calabria.unmarked, Capua under naples.unmarked, each with its reason"
+  source: "node scripts/plan-check.mjs: 'the account of up-calabria names Calabria, Naples, and the page marks none of them'; 'the account of naples names Capua'"
+  kind: plan
+  introduced: plan
+  owner: section-coordinator
+  state: fixed

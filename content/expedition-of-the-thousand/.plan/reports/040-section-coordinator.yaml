@@ -1,0 +1,24 @@
+- step: plan
+  task: plan
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/040-sicily-won/pages.yaml
+    - content/expedition-of-the-thousand/.plan/040-sicily-won/map.yaml
+    - content/expedition-of-the-thousand/.plan/040-sicily-won/text.yaml
+    - content/expedition-of-the-thousand/.plan/040-sicily-won/battles.yaml
+    - content/expedition-of-the-thousand/shared/battles/milazzo-1860/battle.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved:
+    - "How many Bixio had shot at Bronte (040.37): told as disputed, six (Abba), thirty-two (Forbes), a few (Trevelyan)."
+  stale: []
+  pages: "4, as the brief expects; no page added, dropped or split; Milazzo keeps a card and no phase pages"
+  brief_against_sources: >-
+    The agreed tells of bronte-and-the-strait said "five men shot on 10 August", which no strong source carries;
+    the date of the rising (2 August) rests on Wikipedia alone. Both put right in pages.yaml, logged in decisions.md.
+  map_design_lacks: >-
+    papal-1860, austria-venetia-1859 and france-nice-savoy-1860 do not list section 040, but the Turin-to-Messina
+    frame of messina-and-the-king shows their land, and papal-1860 is in the frame of bronte-and-the-strait too.
+    The task refuses them, so map.yaml lists them under `bare`; the map-architect should add "040" to their
+    sections and pages, and the plan then moves them from `bare` to `zones`.
+  single_disputed_open: [reinforcements, milazzo, messina-and-the-king, bronte-and-the-strait]

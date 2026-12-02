@@ -1,0 +1,21 @@
+- step: texts
+  task: check-texts
+  status: pass
+  changed_files: []
+  faults: []
+  unresolved:
+    - "020.2 disputed, the numbers of the Thousand: told as 'nearly 1,150 sail; by another, 1,084 leave Quarto' and 'nearly 1,100, or 1,089 by an exact count' landed."
+    - "020.7 disputed, Zambianchi's crossing: told as 'On 18 or 20 May'; the place (Grotte di Castro or near Acquapendente) is left out."
+    - "020.11 disputed, British ships and the Bourbon fire: two views told side by side, no verdict."
+    - "020.16 disputed, where Sant'Anna joins: 'either to the farm on the evening of 12 May or to Salemi on the 13th'."
+    - "020.20/020.21 disputed, strengths: '3,000 to 4,000 regular soldiers'; 'about 1,200 by one count, against some 2,000 by the end'."
+    - "020.23 disputed, the day of Vita: 'by one account they have held Vita since the day before'."
+    - "020.25 disputed, squadre in the fight: '150 to 200'; the 250 of the Fasti Militari rests on Wikipedia alone and is left out."
+    - "020.31 disputed, losses: Trevelyan's 'some thirty dead and more than a hundred gravely hurt' alone; the Wikipedia counts are thin and left out."
+    - "020.32 disputed, 'Bixio, here we make Italy or die': told as legend (Bartoccini, DBI); Garibaldi's words 'by one account' (Trevelyan)."
+    - "020.33 disputed, Landi bribed: told as what Bourbon supporters later say, with Garibaldi's denial (Crociani, DBI)."
+  stale: []
+  round: 3
+  round_3: "Checked what changed after the section reviewer's round 1. Salemi: the clause 'Not all of the Thousand are glad of it' is cut, so it adds no claim. Calatafimi: cut toward 300 words, and three sentences reworded. Each changed sentence was rechecked against the passages: the early charge down 'across the valley' (020.26: Trevelyan, Garibaldi, Abba), 'two hours or more' (020.26, Trevelyan), fourteen of twenty companies with six kept in the town (020.21, Trevelyan), 'some thirty are dead and more than a hundred badly wounded, likely more than the Bourbons lose' (020.31, Trevelyan; Abba 'più di trenta'), and the Bixio words as legend (020.32). All found, no failures. The loss sentence follows Trevelyan's wording closely ('thirty killed and upwards of a hundred severely wounded — probably a larger loss than that of the enemy'). It is left to the section reviewer: under check_texts.md a round after the first adds a failure only for a fault the story turns on, and this is a matter of wording."
+  checked: "round 2 of the four text pages (phase pages are the battle auditor's). Round 1's one failure, King listed in calatafimi's sources with no sentence resting on him, is fixed: page.yaml no longer lists him, and pages020.mjs keeps the page's sources on a rerun. No text changed since round 1. Rechecked for faults the story turns on, none found: quarto-to-talamone 14 claims, marsala 12, salemi 15, calatafimi 18. Turning claims: the landing and its date (Trevelyan, Garibaldi, Mundy), the British part (Trevelyan, Thayer, King, Garibaldi), the dictatorship (Trevelyan, Abba, Thayer), Calatafimi won by Garibaldi (Crociani, Trevelyan, King)."
+  note: "Salemi has Landi disarming 'the villages around Alcamo'; Crociani names Partinico and Alcamo. Left as it stands: close enough, and naming Partinico would put a place in the text that is not on the map."

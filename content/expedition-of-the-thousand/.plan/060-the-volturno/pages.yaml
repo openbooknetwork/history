@@ -1,0 +1,105 @@
+- id: the-marches
+  title: "Through the Pope's Lands"
+  date: "September 1860"
+  when: 1860-09-10
+  tells: >-
+    Piedmont's army invades the Papal Marches and Umbria, takes Pesaro and Perugia, beats Lamoricière's papal
+    army at Castelfidardo on 18 September and takes Ancona at the end of the month, opening the road south.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11",
+    "060.12", "060.61", "060.62"]
+  markers: [pesaro, perugia, castelfidardo, loreto, ancona]
+  battles:
+    - { id: castelfidardo-1860, phases: false }
+- id: the-volturno
+  title: "The Volturno"
+  date: "19 September – 2 October 1860"
+  when: 1860-09-19
+  tells: >-
+    The Garibaldini are beaten at Caiazzo, 19–21 September; on 1–2 October the Bourbon army makes its last great
+    attack along the Volturno and is thrown back from Santa Maria, Sant'Angelo and Maddaloni.
+  rests_on: ["060.13", "060.14", "060.15", "060.16", "060.17", "060.18", "060.19", "060.20", "060.21", "060.22",
+    "060.23", "060.24", "060.25", "060.26", "060.27", "060.28", "060.29", "060.30", "060.31", "060.60"]
+  markers: [caiazzo, capua, santa-maria-capua-vetere, sant-angelo-in-formis, maddaloni, caserta]
+  battles:
+    - { id: volturno-1860, phases: true }
+- id: volturno-the-fog
+  title: "The Volturno: the fog"
+  date: "1 October 1860, before dawn"
+  when: 1860-10-01
+  tells: >-
+    After midnight a heavy fog covers the plain, and the Bourbon columns come out of Capua one by one. Some climb
+    the sunken lanes into the almost empty gap between Sant'Angelo and Santa Maria; to the south Tabacchi's columns
+    rout the defenders of the cemetery and San Tammaro and take the railway embankment and Sant'Agostino in front
+    of Santa Maria. Garibaldi, come out by an early train from Caserta, stands with Milbitz in Santa Maria: two
+    guns under the Roman arch begin a ten hours' duel, the Sicilians hold the amphitheatre, and Türr feeds in parts
+    of the reserve.
+  phase_of: volturno-1860
+  markers: []
+  battles: []
+- id: volturno-the-hills
+  title: "The Volturno: Sant'Angelo, Castel Morrone and Maddaloni"
+  date: "1 October 1860, morning"
+  when: 1860-10-01
+  tells: >-
+    Riding to Sant'Angelo, Garibaldi's carriage is ambushed at the Ciccarelli bridge. The Bourbons storm the
+    forward battery on the Capua road and pour into the lower village, and others cross by the ferries and climb
+    Monte Tifata; Garibaldi leads Medici's 4,000 in charge after charge. In the hills Bronzetti's few hundred hold
+    the castle of Castel Morrone against Ruiz's column, and at Maddaloni Von Mechel's Swiss storm the Mills and
+    drive in Bixio's right before the column is beaten off. The figures of each fight are given with their
+    authors.
+  phase_of: volturno-1860
+  markers: []
+  battles: []
+- id: volturno-the-counterstroke
+  title: "The Volturno: the counterstroke"
+  date: "1 October 1860, afternoon"
+  when: 1860-10-01
+  tells: >-
+    Garibaldi brings the last reserves from Caserta to Santa Maria, at three by Trevelyan and at two by King, and
+    leads them out. They clear the road to Sant'Angelo and sweep the plain toward Capua; by sunset every position
+    lost at dawn is retaken, and the Bourbons fall back into Capua.
+  phase_of: volturno-1860
+  markers: []
+  battles: []
+- id: near-teano
+  title: "The Meeting near Teano"
+  date: "October 1860"
+  when: 1860-10-13
+  tells: >-
+    Victor Emmanuel leads his army over the Tronto into the Neapolitan kingdom and beats the Bourbon loyalists
+    round Isernia; the south votes for union in the plebiscites of 21 October, and on 26 October Garibaldi meets
+    the king near Teano and hails him King of Italy.
+  rests_on: ["060.32", "060.33", "060.34", "060.35", "060.36", "060.37", "060.38"]
+  markers: [macerone, isernia, teano, naples-plebiscite]
+  battles: []
+- id: capua-and-caprera
+  title: "Capua, and Home to Caprera"
+  date: "November 1860"
+  when: 1860-11-01
+  tells: >-
+    Capua falls on 2 November and the Piedmontese drive the Bourbons from the Garigliano back on Gaeta; Garibaldi
+    rides into Naples beside the king, lays down the dictatorship, refuses his rewards and sails for Caprera.
+  rests_on: ["060.39", "060.40", "060.41", "060.42", "060.43", "060.44", "060.45", "060.46"]
+  markers: [garigliano, capua-falls, mola-di-gaeta, naples-handover, caprera]
+  battles: []
+- id: gaeta
+  title: "Gaeta and the Kingdom of Italy"
+  date: "November 1860 – March 1861"
+  when: 1860-11-05
+  tells: >-
+    Francis II holds out in Gaeta under siege until 13 February 1861 and goes into exile in Rome; the citadel of
+    Messina and Civitella del Tronto fall in March, and the Kingdom of Italy is proclaimed on 17 March 1861.
+  rests_on: ["060.47", "060.48", "060.49", "060.50", "060.51", "060.52", "060.65"]
+  markers: [gaeta-siege, messina-citadel-1861, civitella-del-tronto, turin-1861]
+  battles:
+    - { id: gaeta-1860, phases: false }
+- id: after-the-thousand
+  title: "After the Thousand"
+  date: "1862 – 1882"
+  when: 1862-08
+  tells: >-
+    Garibaldi marches on Rome and is shot and stopped at Aspromonte in 1862; the Italian army enters Rome in 1870;
+    Garibaldi dies on Caprera in 1882, and his story is told as legend.
+  rests_on: ["060.53", "060.54", "060.55", "060.56", "060.57", "060.59"]
+  markers: [aspromonte, rome-1870, caprera-later-years]
+  battles: []

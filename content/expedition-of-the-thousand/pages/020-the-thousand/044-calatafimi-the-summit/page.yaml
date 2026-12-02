@@ -1,0 +1,30 @@
+# Written by content/expedition-of-the-thousand/.plans/calatafimi-1860.mjs. Change it there and run it again.
+title: "Calatafimi: the summit"
+date: "15 May 1860"
+when: 1860-05-15
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Thousand (May 1860), Longmans 1909, ch. XIV."
+  - "G. Garibaldi, Autobiography, tr. A. Werner, vol. 2, Smith and Innes 1889, ch. IV."
+  - "G. C. Abba, Da Quarto al Faro: noterelle d'uno dei Mille, Bologna 1882, 15 and 16 May."
+  - "F. Bartoccini, \"Bixio, Nino\", Dizionario Biografico degli Italiani 10 (1968)."
+  - "P. Crociani, \"Landi, Francesco\", Dizionario Biografico degli Italiani 63 (2004)."
+bbox: [12.82807, 37.87079, 12.86288, 37.89963]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: garibaldi, type: artillery, at: [12.83242, 37.88184], width: 180, depth: 150, facing: 38, id: orsini-guns, name: 'The few old guns of the Thousand under Giordano Orsini, on the high road'}
+    - {side: garibaldi, type: infantry, at: [12.84852, 37.89308], width: 250, depth: 150, facing: 38, id: bixio-battalion, name: 'Nino Bixio''s battalion, the 1st to 4th companies, on the left'}
+    - {side: garibaldi, type: infantry, at: [12.85345, 37.89001], width: 400, depth: 150, facing: 38, id: thousand-companies, name: 'The companies of the Thousand under Giuseppe Garibaldi, over the summit'}
+    - {side: garibaldi, type: light, at: [12.85443, 37.88366], width: 200, depth: 150, facing: 38, id: santanna-squadre, name: 'Sicilian squadre under Baron Sant''Anna, about 150 or 200'}
+    - {side: two-sicilies, type: infantry, at: [12.85565, 37.89416], width: 380, depth: 150, facing: 38, id: sforza-supports, name: 'The 8th Cacciatori under Major Sforza, in flight toward Calatafimi'}
+    - {side: two-sicilies, type: infantry, at: [12.84927, 37.89766], width: 300, depth: 150, facing: 38, id: landi-supports, name: 'Francesco Landi''s supports, sent out from Calatafimi, in flight with the rest'}
+    - {side: two-sicilies, type: infantry, at: [12.85316, 37.89823], width: 260, depth: 150, facing: 218, id: landi-reserve, name: 'At least six companies Landi keeps in Calatafimi, some 2 km beyond the edge of the map'}
+  arrows:
+    - {side: garibaldi, path: [[12.851, 37.88752], [12.85214, 37.88853], [12.85282, 37.88937]], width: 100, id: last-charge, name: Garibaldi leads the last charge up the bank and over the summit}
+    - {side: garibaldi, path: [[12.84607, 37.89058], [12.84703, 37.89171], [12.84789, 37.89244]], width: 80, id: bixio-charge, name: Bixio's battalion on the left}
+    - {side: garibaldi, path: [[12.83367, 37.88164], [12.83902, 37.88635], [12.84671, 37.88903]], width: 60, id: orsini-fire, name: A gun of the Thousand fires from the road on to the hill, style: fire}
+    - {side: two-sicilies, path: [[12.85582, 37.88992], [12.85586, 37.89173], [12.85563, 37.89325]], width: 90, id: sforza-flight, name: The Bourbon troops flee across the summit and down toward Calatafimi, style: dashed}
+    - {side: two-sicilies, path: [[12.84721, 37.89527], [12.84796, 37.89618], [12.84876, 37.89706]], width: 80, id: landi-supports-flight, name: Landi's supports flee with the rest, style: dashed}
+markers: [calatafimi-the-summit-pianto-romano, calatafimi-the-summit-garibaldi, calatafimi-the-summit-orsini, calatafimi-the-summit-landi, calatafimi]

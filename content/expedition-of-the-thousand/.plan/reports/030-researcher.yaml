@@ -1,0 +1,15 @@
+- step: research
+  task: write-claims
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/research/030.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved:
+    - "into-palermo tells puts Lanza's troops at the Fiera Vecchia through 27-29 May; sources say Bourbons held it only from 30 May (030.43). Ruled in decisions.md: plan follows the claims."
+    - "the-garrison-sails-away tells says western Sicily; Mundy and King say all Sicily but Messina, Syracuse, Milazzo, with Augusta disputed (030.59)."
+  stale:
+    - content/expedition-of-the-thousand/.plan/030-palermo/pages.yaml
+  claims: {agreed: 46, single: 5, disputed: 8, open: 0}
+  not_found: []
+  thin: []

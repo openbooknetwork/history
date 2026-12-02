@@ -1,0 +1,31 @@
+- step: texts
+  task: check
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/pages/040-sicily-won/010-reinforcements/text/en.md
+    - content/expedition-of-the-thousand/pages/040-sicily-won/020-milazzo/text/en.md
+    - content/expedition-of-the-thousand/pages/040-sicily-won/020-milazzo/page.yaml
+    - content/expedition-of-the-thousand/pages/040-sicily-won/040-bronte-and-the-strait/text/en.md
+    - content/expedition-of-the-thousand/.plan/040-sicily-won/text.yaml
+  faults: []
+  unresolved:
+    - "040.2 disputed: Medici's men, told as about 2,500 by one count and 3,000 by another."
+    - "040.5 disputed: Cosenz's men, told as 1,240 or about 1,500."
+    - "040.16 disputed: Bourbon strength at Milazzo; the body says the counts differ, the card gives each author's."
+    - "040.18 disputed: Bourbon losses at Milazzo; the body says far fewer, the card gives each author's."
+    - "040.22 disputed: the castle's garrison leaves on 24 or 25 July, both told."
+    - "040.25 disputed: Cavour's part, told with both readings."
+    - "040.28 disputed: Clary's army, told as 15,000 or 20,000 (fifteen to twenty thousand on page 010)."
+    - "040.37 disputed: the shot at Bronte, told as six, thirty-two or a few."
+    - "040.39 disputed: the judgement of Bixio's repression, told with two views; Riall's left out (unread)."
+    - "040.46 disputed: arrival at Golfo Aranci, told as 13 August or dawn on 14 August."
+    - "Syracuse and Augusta after Milazzo: King has them evacuated, Garibaldi's Autobiography and Forbes have them still held; the text now says Francis II holds little more than Messina."
+  stale: []
+  turns_on:
+    - "Milazzo a Garibaldian victory that decides who holds Sicily (040.14, 040.19): Bolton King, Trevelyan, Dizionario Biografico (Garibaldi), Cambridge Modern History."
+    - "Milazzo the last fighting in Sicily (040.20): Trevelyan, ch. V."
+    - "Garibaldini losses of about 750 to 800 (040.17): Trevelyan, Forbes."
+    - "The King's two letters and Garibaldi's answer (040.23, 040.24): Trevelyan, ch. V, from Litta's diary."
+    - "The convention of Messina, 28 July (040.27): Trevelyan, Thayer, Forbes, Dizionario Biografico (Medici)."
+    - "The executions at Bronte (040.37): Abba, Forbes, Trevelyan."
+  checked: "reinforcements 27, milazzo 31, messina-and-the-king 24, bronte-and-the-strait 26 claims, the Milazzo card (2 sides, strengths, losses, date, site), 15 marker notes, 4 page dates"

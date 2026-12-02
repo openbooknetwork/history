@@ -1,0 +1,117 @@
+# map.yaml of section 040 sicily-won. The cartographer and the map auditor read it. Coordinates in a marker's
+# `what` are for the cartographer and appear in no text. Every zone of the section is cut as map-design.yaml
+# gives it; the edge of the Messina tip in June and July is a reconstruction there, and the text does not speak of it.
+reinforcements:
+  bbox: [8.4, 36.5, 16.2, 40.2]
+  zones: [garibaldi-sicily-june-1860, two-sicilies-june-1860, piedmont-1860]
+  routes:
+    - id: medici-1860-cagliari-palermo
+      family: garibaldi
+      stations: [Cagliari, Castellammare del Golfo, Palermo]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. III; Dizionario Biografico, \"Medici, Giacomo\""
+      basis: sourced
+      why: "Trevelyan gives the sailing from Cagliari on 16 June and the landing at Castellammare (040.47, 040.1), and Trevelyan and the Dizionario Biografico the march to Palermo (040.3)."
+    - id: medici-1860-north-coast
+      family: garibaldi
+      stations: [Palermo, Barcellona]
+      passage: "Forbes, The Campaign of Garibaldi, ch. VI; Thayer, Life and Times of Cavour, vol. 2, ch. XXXI"
+      basis: reconstruction
+      why: "Forbes gives the north-coast road from Palermo (040.48) and Thayer Barcellona as its end (040.49); no source names the towns between, so the line keeps to the coast road and turns inland at no point."
+  markers:
+    castellammare-del-golfo: { name: Castellammare del Golfo, what: "Medici's expedition lands, night of 17–18 June 1860; about 38.026 N 12.881 E. In the colour of garibaldi", basis: sourced, rank: 5 }
+    palermo-dictatorship: { name: Palermo, what: "Garibaldi's dictatorship governs Sicily, June–July 1860; about 38.116 N 13.362 E. In the colour of garibaldi", basis: sourced, rank: 4 }
+    cagliari: { name: Cagliari, what: "Medici's three ships sail for Sicily, 16 June 1860; about 39.224 N 9.122 E. In the colour of piedmont-sardinia", basis: sourced, rank: 3 }
+    barcellona: { name: Barcellona Pozzo di Gotto, what: "Medici makes it his headquarters, 5 July 1860; about 38.149 N 15.211 E. In the colour of garibaldi", basis: sourced, rank: 4 }
+  unmarked:
+    Genoa: "Cosenz sails from it on 2 July (040.4); off the frame, told in the text, and his voyage is not drawn, since the frame is Sicily and Sardinia"
+    Messina: "Clary's army there is told in the text; the town is marked on the page of the convention"
+    Syracuse: "a Bourbon fort of June (030.59), marked in 030; this page's text does not turn on it"
+    Turin: "La Farina is Cavour's agent; the city is marked on the page of the King's letters"
+milazzo:
+  bbox: [14.85, 37.98, 15.70, 38.33]
+  zones: [garibaldi-sicily-june-1860, two-sicilies-june-1860]
+  routes:
+    - id: bosco-1860-messina-milazzo
+      family: two-sicilies
+      stations: [Messina, Merì, Milazzo]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. IV"
+      basis: reconstruction
+      why: "Trevelyan has Bosco come by the high road from Messina toward Medici's line, which lay at Merì, and then wheel off across the plain to Milazzo (040.11, 040.52); the road over the hills is not traced in any source, so the line runs from Messina to near Merì and across the plain to the town."
+    - id: cosenz-1860-patti-meri
+      family: garibaldi
+      stations: [Patti, Merì]
+      passage: "Forbes, The Campaign of Garibaldi, ch. VIII"
+      basis: sourced
+      why: "Forbes alone puts the landing of Cosenz's 600 at Patti on 18 July (040.51); Trevelyan and Forbes bring them to Merì (040.12)."
+    - id: garibaldi-1860-palermo-meri
+      family: garibaldi
+      stations: [Palermo, Patti, Barcellona, Merì]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. IV; Forbes, The Campaign of Garibaldi, ch. VIII"
+      basis: sourced
+      why: "Garibaldi sails on the City of Aberdeen on 18 July, lands at Patti before dawn on the 19th and drives by Barcellona to Merì (040.13). Palermo is off the frame: the line comes in from the west by sea."
+    - id: garibaldini-1860-meri-milazzo
+      family: garibaldi
+      stations: [Merì, Milazzo]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. IV; Bolton King, A History of Italian Unity, vol. 2, ch. XXXI"
+      basis: reconstruction
+      why: "The army lay at Merì on 19 July (040.12, 040.13) and attacked Bosco's position on the isthmus before the town on the 20th (040.14); the lines of advance across the plain are not drawn, only the one arrow from the camp to the town."
+  markers:
+    milazzo: { name: Milazzo, what: "Garibaldini take the town in the afternoon, 20 July 1860; about 38.221 N 15.242 E. In the colour of garibaldi", basis: sourced, rank: 4 }
+    milazzo-castle: { name: Milazzo castle, what: "Bosco's men hold out, then leave by sea, 24–25 July 1860; about 38.227 N 15.238 E. In the colour of two-sicilies", basis: sourced, rank: 3 }
+    meri: { name: Merì, what: "Medici, Cosenz and Garibaldi join forces, 18–19 July 1860; about 38.167 N 15.250 E. In the colour of garibaldi", basis: sourced, rank: 4 }
+    patti: { name: Patti, what: "Garibaldi lands before dawn, 19 July 1860; about 38.139 N 14.965 E. In the colour of garibaldi", basis: sourced, rank: 3 }
+  unmarked:
+    Messina: "Bosco marches out of it; the start of his route, marked on the page of the convention"
+    Barcellona: "Medici's headquarters, marked on the page before; here a station of Garibaldi's drive"
+    Palermo: "where Garibaldi sails from, off the frame"
+messina-and-the-king:
+  bbox: [6.6, 37.6, 16.4, 45.9]
+  zones: [garibaldi-sicily-1860, two-sicilies-mainland-1860, piedmont-1860]
+  bare:
+    papal-1860: "the Papal States stand in the frame between Turin and Messina, but map-design.yaml does not give the zone to section 040; left bare until the map-architect adds 040 to it (reported), rather than drawn outside the design"
+    austria-venetia-1859: "Venetia stands at the frame's north-east edge; the map design does not give the zone to 040; left bare until it does (reported)"
+    france-nice-savoy-1860: "Nice and Savoy stand at the frame's north-west edge; the map design does not give the zone to 040; left bare until it does (reported)"
+  routes:
+    - id: litta-1860-turin-milazzo
+      family: piedmont-sardinia
+      stations: [Turin, Milazzo]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. V"
+      basis: sourced
+      why: "Litta takes the King's two letters at the Palace at Turin on 22 July and reaches Garibaldi at Milazzo on the morning of 27 July (040.23); his way between is not given, and the line is drawn straight."
+    - id: medici-1860-milazzo-messina
+      family: garibaldi
+      stations: [Milazzo, Messina]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. V"
+      basis: reconstruction
+      why: "Medici's division fought at Milazzo on 20 July (040.14) and led the vanguard into Messina before 28 July (040.27); the road between is not given, so the line follows the coast east."
+  markers:
+    messina: { name: Messina, what: "Town handed to the Garibaldini by convention, 28 July 1860; about 38.194 N 15.554 E. In the colour of garibaldi", basis: sourced, rank: 4 }
+    messina-citadel: { name: Citadel of Messina, what: "Bourbon garrison keeps it under the convention, 28 July 1860; about 38.191 N 15.566 E. In the colour of two-sicilies", basis: sourced, rank: 3 }
+    turin-cavour: { name: Turin, what: "The King gives Litta two letters for Garibaldi, 22 July 1860; about 45.070 N 7.687 E. In the colour of piedmont-sardinia", basis: sourced, rank: 4 }
+  unmarked:
+    Milazzo: "where Litta finds Garibaldi; the end of his route, marked on the page before"
+    Paris: "France's pressure on Cavour is told, not placed (040.25)"
+    Naples: "the revolution Cavour hoped to raise there (040.26) is told; the city enters the map in section 050"
+bronte-and-the-strait:
+  bbox: [8.4, 36.6, 16.4, 41.5]
+  zones: [garibaldi-sicily-1860, two-sicilies-mainland-1860, piedmont-1860]
+  bare:
+    papal-1860: "Lazio may show at the frame's north edge on a tall screen; the map design does not give the zone to 040; left bare until the map-architect adds 040 to it (reported)"
+  routes:
+    - id: garibaldi-1860-faro-aranci-palermo
+      family: garibaldi
+      stations: [Torre Faro, Golfo Aranci, Palermo]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. V; Garibaldi, Autobiography, vol. 2, Third Period, ch. XI"
+      basis: sourced
+      why: "Garibaldi sails with Bertani from the Faro on the evening of 12 August on the Washington to the Golfo degli Aranci, and from there to Palermo (040.43, 040.44, 040.45). Both passages put a stop between the gulf and Palermo (Caprera in Trevelyan; La Maddalena and Cagliari in the Autobiography); those stops are not drawn, and the line runs from the gulf to Palermo."
+  markers:
+    bronte: { name: Bronte, what: "Peasants rise; Bixio's council of war has men shot, August 1860; about 37.786 N 14.834 E. In the colour of garibaldi", basis: sourced, rank: 5 }
+    randazzo: { name: Randazzo, what: "Bixio's repression goes on from Bronte, August 1860; about 37.877 N 14.950 E. In the colour of garibaldi", basis: sourced, rank: 3 }
+    faro: { name: Torre Faro, what: "Garibaldi's camp and boats for the crossing, August 1860; about 38.267 N 15.645 E. In the colour of garibaldi", basis: sourced, rank: 4 }
+    golfo-degli-aranci: { name: Golfo Aranci, what: "Garibaldi comes for Bertani's volunteers, 13–14 August 1860; about 40.994 N 9.618 E. In the colour of piedmont-sardinia", basis: sourced, rank: 4 }
+  unmarked:
+    Etna: "the mountain is on the base map; the villages under it are told in the text"
+    Castiglione: "Abba names it after Randazzo (040.40); told in the text, since the page's icons stay few"
+    Genoa: "where Bertani's volunteers gathered; off the frame"
+    Messina: "the citadel still Bourbon is marked on the page before"
+    Palermo: "the end of Garibaldi's voyage, marked on the first page of the section"

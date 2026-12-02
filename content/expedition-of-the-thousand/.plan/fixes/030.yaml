@@ -1,0 +1,14 @@
+- fault: 030-fact-checker-1
+  by: fact-checker
+  file: content/expedition-of-the-thousand/.plan/030-palermo/map.yaml
+  field: the-feint-and-the-pass.routes.mechel-1860-corleone.stations and why
+  old: "stations: [Monreale, pass of Renda, Piana degli Albanesi, Corleone]; why: 'Von Mechel attacks from Monreale on 21 May (030.4), comes over the heights on 24 May (030.7) and catches Orsini behind Corleone on 27 May (030.13). The stations between are inferred from these places, and the line ends at Corleone, the last place two sources agree on.'"
+  new: "stations: [Monreale, the Rebottone heights above Altofonte, Piana degli Albanesi, Corleone]; why: names Trevelyan's crossing over the head waters of the Oreto to the Rebottone mountains by the Portelle-Puzzilli pass on 24 May, says no source sends him by Renda, and says the point is placed above Altofonte as no source gives the pass's place"
+  commit: d0e58277
+- fault: 030-fact-checker-2
+  by: fact-checker
+  file: content/expedition-of-the-thousand/.plan/030-palermo/battles/palermo-1860.yaml
+  field: sides.Garibaldini.units.vanguard.strength
+  old: "unknown: a small band of picked men (Garibaldi)"
+  new: "two or three score picked men (Trevelyan); a small band (Garibaldi)"
+  commit: d0e58277

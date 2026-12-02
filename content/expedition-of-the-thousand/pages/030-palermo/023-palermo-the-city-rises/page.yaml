@@ -1,0 +1,36 @@
+# Written by content/expedition-of-the-thousand/.plans/palermo-1860.mjs. Change it there and run it again.
+title: "Palermo: the city rises"
+date: "27 to 28 May 1860"
+when: 1860-05-27
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Thousand (May 1860) (Longmans, 1909), ch. XVI–XVII and App. P."
+  - "G. Garibaldi, Autobiography, tr. A. Werner, vol. 2, 1849–1872 (Smith and Innes, 1889), ch. VIII."
+  - "W. R. Thayer, The Life and Times of Cavour, vol. 2 (Houghton Mifflin, 1911), ch. XXX."
+  - "G. delli Franci, Cronica della campagna d'autunno del 1860 (Naples, 1870), cap. VII."
+  - "R. Mundy, H.M.S. Hannibal at Palermo and Naples (Murray, 1863), ch. X–XII."
+bbox: [13.345, 38.105, 13.386, 38.128]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[13.33, 38.08254], [13.33406, 38.0853], [13.33678, 38.08586], [13.33694, 38.08709], [13.33939, 38.08821], [13.34311, 38.08806], [13.34407, 38.08983], [13.34723, 38.09177], [13.34817, 38.09058], [13.3499, 38.08968], [13.35187, 38.09106], [13.35072, 38.09253], [13.35123, 38.09448], [13.35174, 38.09454], [13.35182, 38.0933], [13.35324, 38.09275], [13.35469, 38.0935], [13.3535, 38.09507], [13.35386, 38.09608], [13.35572, 38.09692], [13.35623, 38.09528], [13.35734, 38.09517], [13.35823, 38.09646], [13.36054, 38.09671], [13.36173, 38.09834], [13.36593, 38.09914], [13.37229, 38.10397], [13.37647, 38.10797], [13.38109, 38.11063]], width: 40, id: oreto, name: The Oreto}
+  units:
+    - {side: garibaldi, type: infantry, at: [13.3622, 38.1158], width: 140, depth: 120, facing: 270, id: thousand-main-body, name: 'Garibaldi and the Thousand, with his headquarters at the Piazza Pretoria; the Thousand about 750 in all (Trevelyan, Thayer)'}
+    - {side: garibaldi, type: irregular, at: [13.3655, 38.1185], width: 200, depth: 130, facing: 270, id: squadre, name: 'The Sicilian squadre under Giuseppe La Masa, rather more than 3,000 (Trevelyan), in the streets'}
+    - {side: garibaldi, type: irregular, at: [13.361, 38.1205], width: 280, depth: 150, facing: 270, id: insurgents, name: 'The people of Palermo at the barricades, and from 28 May many of the 2,000 freed prisoners of the Vicaria'}
+    - {side: garibaldi, type: irregular, at: [13.3645, 38.1113], width: 260, depth: 140, facing: 270, id: insurgents, name: 'The people of Palermo at the barricades, and from 28 May many of the 2,000 freed prisoners of the Vicaria'}
+    - {side: two-sicilies, type: infantry, at: [13.3553, 38.1133], width: 160, depth: 120, facing: 90, id: landi-troops, name: 'Landi’s troops, driven from the Piazza Bologni to the Royal Palace'}
+    - {side: two-sicilies, type: infantry, at: [13.3536, 38.1106], width: 260, depth: 150, facing: 90, id: palace-troops, name: 'Lanza’s troops in the Palace district, cut off from the harbour and the fleet; the garrison of Palermo 16,000 to 24,000 in all, by author'}
+    - {side: two-sicilies, type: infantry, at: [13.35, 38.1092], width: 200, depth: 120, facing: 90, id: bonanno-battalions, name: 'General Bonanno’s battalions, called back to the Palace'}
+    - {side: two-sicilies, type: infantry, at: [13.3503, 38.1124], width: 200, depth: 120, facing: 90, id: cataldo-troops, name: 'General Cataldo’s troops, brought round to the Palace at dawn on 28 May'}
+    - {side: two-sicilies, type: artillery, at: [13.367, 38.124], width: 170, depth: 120, facing: 200, id: castellammare-garrison, name: The garrison and guns of the Castellammare fort}
+    - {side: two-sicilies, type: ships, at: [13.383, 38.1262], width: 400, depth: 130, facing: 270, id: fleet, name: 'The Bourbon warships in the roads, two by delli Franci', count: 2}
+  arrows:
+    - {side: two-sicilies, path: [[13.3584, 38.1151], [13.357, 38.1146], [13.356, 38.1139]], width: 50, id: landi-retreat, name: Garibaldi drives Landi’s troops from the Piazza Bologni, style: dashed}
+    - {side: two-sicilies, path: [[13.336, 38.106], [13.343, 38.108], [13.348, 38.109]], width: 70, id: bonanno-recall, name: Bonanno’s battalions come down from near Parco and Monreale to the Palace}
+    - {side: two-sicilies, path: [[13.354, 38.1375], [13.35, 38.13], [13.3478, 38.12], [13.3492, 38.1138]], width: 70, id: cataldo-round, name: 'Cataldo leaves the Quattro Venti and the Vicaria and goes round to the Palace, dawn of 28 May'}
+    - {side: two-sicilies, path: [[13.3845, 38.1245], [13.3645, 38.117]], width: 50, id: fleet-fire, name: The fleet shells the town from shortly after six on 27 May, style: fire}
+    - {side: two-sicilies, path: [[13.3662, 38.123], [13.363, 38.118]], width: 50, id: castellammare-fire, name: The Castellammare fort shells the town, style: fire}
+    - {side: two-sicilies, path: [[13.3556, 38.111], [13.3602, 38.115]], width: 50, id: palace-fire, name: The guns at the Palace shell the centre from the other end, style: fire}
+markers: [palermo-the-city-rises-garibaldi, palermo-the-city-rises-landi, palermo-the-city-rises-lanza, palermo-the-city-rises-bonanno, palermo-the-city-rises-cataldo, palermo-the-city-rises-mint]

@@ -1,0 +1,38 @@
+- step: build
+  task: check-texts
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/pages/060-the-volturno/010-the-marches/text/en.md
+    - content/expedition-of-the-thousand/pages/060-the-volturno/020-the-volturno/text/en.md
+    - content/expedition-of-the-thousand/pages/060-the-volturno/050-gaeta/text/en.md
+    - content/expedition-of-the-thousand/pages/060-the-volturno/060-after-the-thousand/text/en.md
+    - content/expedition-of-the-thousand/shared/battles/castelfidardo-1860/battle.yaml
+    - content/expedition-of-the-thousand/.plan/060-the-volturno/battles.yaml
+    - content/expedition-of-the-thousand/.plan/research/060.yaml
+  review: .winslow/local/reviews/build-expedition-of-the-thousand-3ef5e78b/check-texts-2a8c33f5/review-1/write-texts-88607c84.yaml
+  failures: []
+  unresolved:
+    - "060.1 disputed: the text says 11 September, or the 10th by another account."
+    - "060.8 and 060.66 disputed: Cialdini has 13,000 to more than 16,000 men, fewer than 5,000 engaged; the Papal count runs from 4,600 to 6,550."
+    - "060.11 disputed: Ancona gives up on the 29th, or on the 24th or 25th."
+    - "060.14 disputed: some 7,000 or at least 12,000 Bourbons at Caiazzo; 200 to 250 lost."
+    - "060.19 disputed: the text dates the battle 1 October, and leaves out the Cambridge Modern History's 12 October, as the plan rules."
+    - "060.20 disputed: 20,000 to 24,000 against 28,000 to 30,000, or 40,000."
+    - "060.28, 060.30 disputed: 2,089 prisoners on 2 October and 1,065 lost before Capua (Trevelyan); the Italian Wikipedia's figures are not told."
+    - "060.29 disputed: 306 killed, 1,328 wounded, 389 missing, or about 1,800."
+    - "060.31 disputed: the text says it is disputed whether the Bersaglieri fight on 1 October."
+    - "060.32, 060.35, 060.37 disputed: the 13th or 15th; Sicily votes on the 21st or 22nd; the place of the meeting is given as Teano, Caianello (on the 25th) or the Taverna della Catena."
+    - "060.41, 060.42, 060.44, 060.46 disputed: 10,000 or 12,000 in Capua; Mola on 2 November or after the crossing; the dictatorship laid down on 8 November or on the 7th; Garibaldi sails early on the 9th or on the night before."
+    - "060.48 disputed: 10,000 to 20,000 men in Gaeta."
+    - "060.53 disputed: Aspromonte on 29 August, or the 27th or 28th."
+    - "Douglas Scotti's rank of general stands only in the Italian Wikipedia (Giuseppe_Garibaldi.wiki); King names him with no rank."
+    - "Trevelyan's Appendix K gives the Piedmontese losses at Castelfidardo as 62 killed and 140 wounded. The plan left them out (060.63) as Wikipedia alone; they now stand in 060.66 for the card's makers to use if they wish."
+  turns_on:
+    - "Castelfidardo, a Piedmontese victory on 18 September 1860: King, Trevelyan, the staff history."
+    - "The Volturno, a Garibaldian victory on 1-2 October 1860: Trevelyan, King."
+    - "The plebiscite of 21 October 1860: Trevelyan, King."
+    - "The meeting near Teano, 26 October 1860: Trevelyan, King, the Cambridge Modern History, the Treccani encyclopedia."
+    - "Gaeta capitulates on 13 February 1861: King, the Treccani biography of Francis II, the Cambridge Modern History."
+    - "The Kingdom of Italy is proclaimed on 17 March 1861: the Cambridge Modern History."
+    - "Rome entered on 20 September 1870: King."
+  checked: "the-marches 24, the-volturno 31, near-teano 22, capua-and-caprera 21, gaeta 18, after-the-thousand 17; the cards castelfidardo-1860 (8 lines) and gaeta-1860 (6 lines)"

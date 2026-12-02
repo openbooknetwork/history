@@ -1,0 +1,20 @@
+- step: plan
+  task: plan
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/030-palermo/pages.yaml
+    - content/expedition-of-the-thousand/.plan/030-palermo/map.yaml
+    - content/expedition-of-the-thousand/.plan/030-palermo/text.yaml
+    - content/expedition-of-the-thousand/.plan/030-palermo/battles.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved:
+    - "Augusta in June 1860: held (Bolton King) or evacuated (Mundy), 030.59. The plan leaves it unmarked and the text gives both."
+  stale: []
+  notes:
+    - "Pages 3, as the brief expects. No page added, dropped or split."
+    - "Corrected tells: into-palermo (Fiera Vecchia, strongholds), the-garrison-sails-away (030.59), the-feint-and-the-pass (030.18)."
+    - "Marker syracuse-fort added to the-garrison-sails-away; Augusta left off."
+    - "The map design lacks no family or zone for 030."
+    - "Pages on single, disputed or open claims: the-feint-and-the-pass (030.5, 9, 12, 18, 19, 60, 61), into-palermo (030.5, 19, 20, 24, 32, 33, 37, 39, 40, 42, 44, 61, 63), the-garrison-sails-away (030.46, 49, 52, 59, 62)."
+    - "plan-check prints only that battles/palermo-1860.yaml is missing: the battle coordinator writes it after this task. No card is mine to write, since palermo-1860 has phases."

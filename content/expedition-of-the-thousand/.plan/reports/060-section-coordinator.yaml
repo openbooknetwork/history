@@ -1,0 +1,24 @@
+- step: plan
+  task: write-plan
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/060-the-volturno/pages.yaml
+    - content/expedition-of-the-thousand/.plan/060-the-volturno/map.yaml
+    - content/expedition-of-the-thousand/.plan/060-the-volturno/text.yaml
+    - content/expedition-of-the-thousand/.plan/060-the-volturno/battles.yaml
+    - content/expedition-of-the-thousand/shared/battles/castelfidardo-1860/battle.yaml
+    - content/expedition-of-the-thousand/shared/battles/gaeta-1860/battle.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved:
+    - "No claim of any section gives why Piedmont invaded the Papal States, which the brief asks the reader to
+      know. The plan tells what was done and not why. Proposed: a researcher adds the cause to 060 from
+      Trevelyan ch. X (\"Cavour invades the Papal States\") and King ch. XXXII; then the-marches gets one clause."
+  stale: []
+  pages: "6, as the brief expects (plus the Volturno's phase pages, which its battle coordinator plans)"
+  notes:
+    - "No page added, dropped or split; no battle's phases changed."
+    - "Markers: sessa-aurunca taken off near-teano (060.39 gives no date or event); teano kept on the town with a 'near here' note."
+    - "plan-check prints one problem only: battles/volturno-1860.yaml is missing. That file is the next task (write-battle-plan, volturno-1860)."
+    - "Map design lacks nothing for 060. gaeta's frame spans all Italy, so Venetia shows; the design gives austria-venetia-1859 only to the-marches and after-the-thousand."
+    - "Pages on single, disputed or open claims: all six. Disputed: the-marches (060.1, 060.8, 060.11), the-volturno (060.14, 060.19, 060.20, 060.25-060.31), near-teano (060.32, 060.35, 060.37), capua-and-caprera (060.41, 060.42, 060.44, 060.46), gaeta (060.48, 060.51, 060.65), after-the-thousand (060.53). Single: 060.4, 060.6, 060.9, 060.10, 060.12, 060.16, 060.18, 060.21-060.23, 060.39, 060.57, 060.59-060.62."

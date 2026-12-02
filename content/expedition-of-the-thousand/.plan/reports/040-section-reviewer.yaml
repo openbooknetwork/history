@@ -1,0 +1,21 @@
+- step: texts
+  task: review
+  round: 2
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/pages/040-sicily-won/020-milazzo/text/en.md
+    - content/expedition-of-the-thousand/pages/040-sicily-won/030-messina-and-the-king/text/en.md
+    - content/expedition-of-the-thousand/pages/040-sicily-won/040-bronte-and-the-strait/text/en.md
+    - .winslow/local/reviews/build-expedition-of-the-thousand-3ef5e78b/review-texts-9eacaae8/review-2/write-texts-990f29ba.yaml
+  faults: []
+  unresolved: []
+  stale: []
+  pages_with_failures: []
+  map_faults:
+    - page: messina-and-the-king
+      says: "The text names Milazzo, where Litta reaches Garibaldi, and Naples; the map labels neither. Litta's route ends at an unlabelled Milazzo. Capture: .cache/rev040/shots/messina-and-the-king.png"
+    - page: bronte-and-the-strait
+      says: "The text names Etna and Messina, and the map labels neither. Capture: .cache/rev040/shots/bronte-and-the-strait.png"
+    - page: reinforcements
+      says: "The text names Genoa, off the frame, and Messina, unlabelled. The plan's left_out accepts Genoa. Capture: .cache/rev040/shots/reinforcements.png"
+  plan: "No change. Round 1's one failure (why Milazzo castle surrenders) is fixed. Three bodies run over the soft limit of 300 words: milazzo 343, messina-and-the-king 323, bronte-and-the-strait 308. No writer report gives a reason. Round 2 takes new failures only where the story turns on them, so I filed none for length (cloud ruling: careful side, the hard limit of 350 holds)."

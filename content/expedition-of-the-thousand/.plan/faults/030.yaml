@@ -1,0 +1,26 @@
+- id: 030-fact-checker-1
+  severity: wrong
+  file: content/expedition-of-the-thousand/.plan/030-palermo/map.yaml
+  field: the-feint-and-the-pass.routes.mechel-1860-corleone.stations
+  replaces: clause
+  old: "pass of Renda"
+  new: "the Rebottone heights above Altofonte"
+  source: "Trevelyan, Garibaldi and the Thousand, ch. XV, lines 14369-14372 and 14401-14403: 'part of Von Mechel's four battalions were moving from Monreale across the head waters of the Oreto, clearly intent on occupying the Rebottone mountains above and behind the Cozzo di Crasto' ... 'who had ascended the Rebottone mountains by the Portelle-Puzzilli pass'"
+  kind: map
+  claim: "030.7"
+  introduced: plan
+  owner: section-coordinator
+  state: fixed
+- id: 030-fact-checker-2
+  severity: weak
+  file: content/expedition-of-the-thousand/.plan/030-palermo/battles/palermo-1860.yaml
+  field: sides.Garibaldini.units.vanguard.strength
+  replaces: value
+  old: "unknown: a small band of picked men (Garibaldi)"
+  new: "two or three score picked men (Trevelyan); a small band (Garibaldi)"
+  source: "Trevelyan, Garibaldi and the Thousand, ch. XVI, lines 15433-15435: 'Tukory, leading on the two or three score picked men of the Thousand who formed the vanguard'"
+  kind: battle
+  claim: "030.26"
+  introduced: battle-plan
+  owner: battle-coordinator
+  state: fixed

@@ -1,0 +1,144 @@
+the-marches:
+  bbox: [11.6, 42.5, 14.3, 44.2]
+  zones: [piedmont-1860, austria-venetia-1859, papal-1860, garibaldi-south-1860, two-sicilies-north-1860]
+  routes:
+    - id: cialdini-1860-marches
+      family: piedmont-sardinia
+      stations: [La Cattolica, Pesaro, Fano, Senigallia, Jesi, Osimo, Castelfidardo, Ancona]
+      passage: "King, History of Italian Unity vol. 2, ch. XXXII (Castelfidardo, pp. 166-167); Trevelyan, Garibaldi and the Making of Italy, ch. X-XI"
+      basis: sourced
+      why: >-
+        King gives the crossing at La Cattolica, the coast road and Pesaro and Senigallia; Trevelyan gives Pesaro
+        and Fano and the turn inland by Jesi and Osimo to stop Lamoricière near Loreto. The road between the
+        named towns follows the coast and then the Esino valley, which no source draws.
+    - id: della-rocca-1860-umbria
+      family: piedmont-sardinia
+      stations: [Borgo San Sepolcro, Perugia]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. X (pp. 217-218); King, History of Italian Unity vol. 2, ch. XXXII (p. 166)"
+      basis: sourced
+      why: >-
+        Trevelyan has Della Rocca's corps enter Umbria by the upper Tiber valley and go from Borgo San Sepolcro
+        down the banks of the Tiber to the foot of Perugia's hill; King says he advanced into Umbria towards
+        Perugia. The road follows the Tiber between the two. Orvieto, which the Cambridge Modern History has
+        taken on the 11th, is left off the route.
+  markers:
+    pesaro: { name: Pesaro, what: "the Papal fortress Cialdini takes on his way south", basis: sourced, why: "Trevelyan and King name it." }
+    perugia: { name: Perugia, what: "taken from its Papal garrison by Della Rocca, 14 September", basis: sourced, why: "King, the Cambridge Modern History and Trevelyan name it." }
+    castelfidardo: { name: Castelfidardo, what: "the hill town that names the battle of 18 September", basis: sourced, why: "King and the staff history name the hills of Castelfidardo.", rank: 2 }
+    loreto: { name: Loreto, what: "the Papal troops who fled here surrender, 19 September", basis: sourced, why: "The staff history names the surrender at the bridges of Loreto.", rank: 1 }
+    ancona: { name: Ancona, what: "the fortress port that surrenders at the end of September", basis: sourced, why: "Trevelyan, King and the Cambridge Modern History name it." }
+  unmarked:
+    Fano: "named in the text as a fortress taken on the way; Pesaro marks the coast road"
+    Senigallia: "named in the text as taken on the way, by King"
+    Orvieto: "named only by the Cambridge Modern History, with a date and no event of its own"
+    Jesi: "a station of Cialdini's route, which the route shows"
+    Osimo: "a station of Cialdini's route, which the route shows"
+    Tronto: "the frontier river the text names at the end of the page; the next page draws the crossing"
+
+the-volturno:
+  bbox: [14.08, 40.98, 14.5, 41.24]
+  zones: [garibaldi-south-1860, two-sicilies-north-1860]
+  routes: []
+  markers:
+    caiazzo: { name: Caiazzo, what: "the Bourbons storm the hill town, 21 September 1860", basis: sourced, why: "Trevelyan and Forbes name it." }
+    capua: { name: Capua, what: "the Bourbon fortress the attack of 1 October comes out of", basis: sourced, why: "Trevelyan and King name it.", rank: 3 }
+    santa-maria-capua-vetere: { name: Santa Maria Capua Vetere, what: "Milbitz's post, held through the attack of 1 October", basis: sourced, why: "Trevelyan, King and the Italian article name it.", rank: 2 }
+    sant-angelo-in-formis: { name: Sant'Angelo in Formis, what: "Medici's post under Monte Tifata, held on 1 October", basis: sourced, why: "Trevelyan, King and the Italian article name it.", rank: 1 }
+    maddaloni: { name: Maddaloni, what: "Bixio's post, where Von Mechel's column is beaten off", basis: sourced, why: "Trevelyan and King name it." }
+    caserta: { name: Caserta, what: "Türr's reserve; a Bourbon column gives up, 2 October", basis: sourced, why: "Trevelyan and King name it." }
+  unmarked:
+    Castel Morrone: "named in the text for Bronzetti's stand; the phase pages mark it"
+    Monte Tifata: "named in the text with Sant'Angelo, which it stands over"
+    Casertavecchia: "the place of the surrender of 2 October in Trevelyan; Caserta marks it on this page and the phase pages give the detail"
+    Amorosi: "Von Mechel's base, named in the text; the phase pages draw his march"
+    Dugenta: "named in the text with Amorosi"
+
+near-teano:
+  bbox: [13.3, 40.6, 15.0, 43.0]
+  zones: [garibaldi-south-1860, two-sicilies-north-1860, piedmont-marches-1860, papal-rome-1860]
+  bare:
+    piedmont-south-1860: "The Abruzzi and Apulia, which the map design leaves bare from September to November 1860: no claim says who held them before the plebiscites joined the south to Piedmont, the land piedmont-south-1860 colours on the next page."
+  routes:
+    - id: victor-emmanuel-1860-south
+      family: piedmont-sardinia
+      stations: [Tronto, Macerone, Isernia, Teano]
+      passage: "King, History of Italian Unity vol. 2, ch. XXXII (the King in the Abruzzi, p. 177); Trevelyan, Garibaldi and the Making of Italy, ch. XIV"
+      basis: reconstruction
+      why: >-
+        The crossing of the Tronto (060.32), Cialdini's van at Macerone near Isernia (060.34) and the meeting
+        near Teano (060.37) are sourced; no claim names the road through the Abruzzi between them, so the line
+        runs straight from each sourced place to the next, Tronto, Macerone, Isernia, Teano, with no other bend.
+        The route ends at Teano as the town nearest the meeting, not as its place.
+  markers:
+    macerone: { name: Macerone, what: "Cialdini's van beats Douglas Scotti, 20 October", basis: sourced, why: "King names it and Trevelyan puts it near Isernia.", rank: 2 }
+    isernia: { name: Isernia, what: "loyalists beat a Garibaldian force, 17 October 1860", basis: sourced, why: "Trevelyan and King name it.", rank: 1 }
+    teano: { name: Teano, what: "Garibaldi meets the king near here, 26 October 1860", basis: sourced, why: "The town is sourced. The place of the meeting is disputed (060.37): Trevelyan has the Taverna della Catena between Caianello and Vairano, the Cambridge Modern History Caianello, King Teano. rules.md says no page puts it at Teano itself, so the marker's note and the text say near." }
+    naples-plebiscite: { name: Naples, what: "the mainland votes for union, 21 October", basis: sourced, why: "Trevelyan and King give the vote and its result." }
+  unmarked:
+    Tronto: "the frontier river the king crosses; the route starts on it"
+    Caianello: "named in the text as one of the places given for the meeting"
+    Vairano Patenora: "named in the text as one of the places given for the meeting"
+    Taverna della Catena: "named in the text as Trevelyan's place for the meeting; marking it would choose one account"
+    Calvi Risorta: "named only in the Cambridge Modern History's placing of Caianello"
+    Sessa Aurunca: "the pre-plan marked it; the one claim names Sessa in a list of actions with no date or event (060.39), so it stays a name on the next page and gets no marker"
+    Palermo: "the Sicilian vote is told in the text; the frame does not reach Sicily"
+
+capua-and-caprera:
+  bbox: [8.9, 40.3, 15.0, 42.0]
+  zones: [piedmont-south-1860, papal-rome-1860, two-sicilies-gaeta-1860, austria-venetia-1859]
+  routes:
+    - id: cialdini-1860-garigliano
+      family: piedmont-sardinia
+      stations: [Garigliano, Mola di Gaeta, Gaeta]
+      passage: "King, History of Italian Unity vol. 2, ch. XXXII (battle of the Garigliano, p. 179)"
+      basis: reconstruction
+      why: >-
+        King has Cialdini win the right bank of the Garigliano on 3 November, take Mola after a sharp fight and
+        begin the siege of Gaeta on 5 November. The point of the crossing is not given; the route crosses the
+        lower river on the road to Mola, inferred from Mola being the next place named.
+    - id: garibaldi-1860-caprera
+      family: garibaldi
+      stations: [Naples, Caprera]
+      passage: "Trevelyan, Garibaldi and the Making of Italy, ch. XV; Mundy, H.M.S. Hannibal at Palermo and Naples, entry of 8 November 1860"
+      basis: reconstruction
+      why: The two ends are sourced; the course across the Tyrrhenian is not, and is drawn as the open sea between them.
+  markers:
+    garigliano: { name: Garigliano, what: "the river line Cialdini forces, 3 November", basis: reconstruction, why: "King names the river and the right bank won on 3 November, but no point on it; the marker stands on the lower river on the road to Mola." }
+    capua-falls: { name: Capua, what: "the fortress raises the white flag, dawn of 2 November", basis: sourced, why: "Trevelyan and the Treccani entry on Francis II give the surrender.", rank: 1 }
+    mola-di-gaeta: { name: Formia, what: "then Mola di Gaeta; taken after a sharp fight, November", basis: sourced, why: "Trevelyan and King name the action at Mola; its day is disputed (060.42)." }
+    naples-handover: { name: Naples, what: "Garibaldi lays down the dictatorship, November 1860", basis: sourced, why: "Trevelyan, Mundy and King give the ceremony; its day is disputed (060.44).", rank: 2 }
+    caprera: { name: Caprera, what: "Garibaldi's island farm, where he sails home", basis: sourced, why: "Trevelyan, Mundy and the Cambridge Modern History name it." }
+  unmarked:
+    Sessa Aurunca: "named in the text from the Cambridge Modern History's list of actions, with no date (060.39)"
+    Sant'Angelo in Formis: "named in the text as the church from which the officers saw the white flag"
+    Monte Tifata: "named in the text for the signal of the bombardment"
+
+gaeta:
+  bbox: [6.8, 37.6, 18.6, 46.6]
+  zones: [piedmont-south-1860, papal-rome-1860, two-sicilies-gaeta-1860, austria-venetia-1859]
+  routes: []
+  markers:
+    gaeta-siege: { name: Gaeta, what: "Francis II besieged, 5 November 1860 to 13 February 1861", basis: sourced, why: "King, the Cambridge Modern History and the Treccani entry on Francis II give the siege." }
+    messina-citadel-1861: { name: Citadel of Messina, what: "the Bourbon citadel gives up, March 1861", basis: sourced, why: "The Treccani entry on Francis II names its surrender in March." }
+    civitella-del-tronto: { name: Civitella del Tronto, what: "the last Bourbon fortress gives up, March 1861", basis: sourced, why: "King and the Treccani entry name it; the day is disputed (060.51)." }
+    turin-1861: { name: Turin, what: "the first Italian Parliament meets, 18 February 1861", basis: sourced, why: "The Cambridge Modern History names Turin; no quote names the place of the proclamation of 17 March, so the note does not." }
+  unmarked:
+    Rome: "where Francis II goes into exile, told in the text; the papal zone shows it"
+
+after-the-thousand:
+  bbox: [8.9, 37.6, 16.6, 42.6]
+  zones: [italy-1861, papal-rome-1860, austria-venetia-1859]
+  # No route for 1862. The Cambridge Modern History has him at Palermo in June 1862, and the Treccani biography
+  # has him cross from Sicily to Calabria and be stopped on Aspromonte; no strong source gives his road through
+  # Sicily or where he crossed. The one file that names a landing, between Melito di Porto Salvo and Capo
+  # dell'Armi on 25 August, is the Italian Wikipedia article Giuseppe_Garibaldi.wiki alone (it cites Montanelli),
+  # and the narrows the route crossed before rest on nothing. A route keeps to one surface, so any line from
+  # Palermo to Aspromonte would need a crossing point: the page draws none, and the marker on Aspromonte and
+  # the text carry the march.
+  routes: []
+  markers:
+    aspromonte: { name: Aspromonte, what: "Garibaldi shot and taken by royal troops, August 1862", basis: sourced, why: "The Treccani biography, King and the 1911 Britannica name it; the day is disputed (060.53)." }
+    rome-1870: { name: Rome, what: "the Italian army enters by Porta Pia, 20 September 1870", basis: sourced, why: "King gives the breach near Porta Pia." }
+    caprera-later-years: { name: Caprera, what: "Garibaldi's last years; he dies here, June 1882", basis: sourced, why: "The Treccani biography and Trevelyan give his death there." }
+  unmarked:
+    Palermo: "where the march of 1862 starts, told in the text; no route is drawn, since no strong source gives the road or the crossing"

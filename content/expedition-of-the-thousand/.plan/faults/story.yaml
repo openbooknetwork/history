@@ -1,0 +1,12 @@
+- id: story-map-auditor-050-1
+  severity: wrong
+  file: content/expedition-of-the-thousand/story.yaml
+  field: id, title, languages, default_language
+  replaces: clause
+  old: ""
+  new: "id: expedition-of-the-thousand; title: \"The Expedition of the Thousand\"; languages: [en]; default_language: en, put before the map fields"
+  source: "harita build: 'story.yaml: id: Invalid input: expected string, received undefined; title: Invalid input; languages: Invalid input: expected array'. The id is the folder name, the title the heading of .plan/brief.md, and the languages those of content/black-death/story.yaml before translation"
+  kind: check
+  introduced: brief
+  owner: overseer
+  state: fixed

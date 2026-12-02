@@ -1,0 +1,19 @@
+lnglat: [15.6497, 38.1069]
+name: "Battle of Reggio"
+date: "21 August 1860"
+result: "Garibaldian victory; the castle surrenders the same day"
+source: https://it.wikipedia.org/wiki/Battaglia_di_Piazza_Duomo
+default_language: en
+families:
+  garibaldi: { color: "#c62828", color_dark: "#ef5350" }
+  two-sicilies: { color: "#00897b", color_dark: "#4db6ac" }
+sides:
+  - name: "Garibaldini"
+    color: garibaldi
+    commanders: ["Giuseppe Garibaldi", "Nino Bixio"]
+    strength: "The force that crossed: Trevelyan 3,360; King 4,000; Forbes 4,200"
+    casualties: "Trevelyan about 150 killed and wounded; Forbes 7"
+  - name: "Kingdom of the Two Sicilies"
+    color: two-sicilies
+    commanders: ["General Gallotti", "Colonel Dusmet"]
+    strength: "Trevelyan about 1,000, mostly of the 14th line; Forbes about 1,500"

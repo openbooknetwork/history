@@ -1,0 +1,180 @@
+# text.yaml of section 010 italy-divided. The writer, the fact checker, the reviewer and the image finder read it.
+# Each page rests on the claims of research/010.yaml named in its rests_on; a disputed claim is told with the
+# wording the claim gives as true for each account, or with its authors.
+section:
+  years: "1807 to April 1860, chiefly 1859 to April 1860"
+  opens: >-
+    The story's first section: the reader knows only its summary. Garibaldi is born at Nice in 1807, and the
+    section opens on his life to 1849, the one page the brief gives it, before it turns to Italy in 1859. In 1859
+    Italy is seven states: Piedmont-Sardinia under Victor Emmanuel II, with Cavour at the head of its government;
+    Lombardy-Venetia under Austria; the duchies of Parma and Modena and the Grand Duchy of Tuscany, all under
+    Austria's sway; the Papal States of Pius IX; and the Kingdom of the Two Sicilies under Ferdinand II.
+  introduces: [Giuseppe Garibaldi, Anita Garibaldi, Nice, Rio Grande do Sul, Montevideo, Juan Manuel de Rosas, the
+    Italian Legion, the red shirt, the Roman Republic, Rome, the San Pancrazio, San Marino, Tivoli, Mandriole,
+    Ravenna, Comacchio, Piedmont-Sardinia, Victor Emmanuel II, Count Cavour, Turin, Lombardy, Venetia, Milan,
+    Venice, the Duchy of Parma, the Duchy of Modena, Tuscany, Florence, Lucca, the Papal States, Pius IX, the
+    Romagna, the Kingdom of the Two Sicilies, Naples, Palermo, Ferdinand II, Francis II, Napoleon III, Plombières,
+    Austria, Franz Joseph, the Ticino, the Cacciatori delle Alpi, Karl von Urban, Varese, San Fermo, Como, Ferenc
+    Gyulai, Patrice de MacMahon, Magenta, Solferino, San Martino, Ludwig von Benedek, Manfredo Fanti, the Mincio,
+    Villafranca, Mantua, Peschiera, Emilia, Bologna, Savoy, Chambéry, the Treaty of Turin, the Gancia convent,
+    Francesco Riso, Carini, Trevelyan, Bolton King, Thayer, Wylly]
+  hands_on: >-
+    In April 1860 Piedmont-Sardinia holds Lombardy without Mantua and Peschiera, and Tuscany and Emilia, which
+    voted to join it in March; it has given Nice, Garibaldi's birthplace, and Savoy to France by the Treaty of
+    Turin. Austria keeps Venetia with Mantua and Peschiera. The Pope keeps Rome, Lazio, Umbria and the Marches.
+    Francis II, king since May 1859, holds Naples and Sicily, where the Gancia revolt of 4 April has been put down
+    in Palermo but armed bands still hold out in the hills after their defeat at Carini on 18 April. Cavour is
+    back in power since 20 January 1860. Unsettled: whether anyone will go to the help of the Sicilian bands,
+    which is where section 020 begins.
+  left_out:
+    - { event: "Garibaldi's part in the war of 1848 in Lombardy, after his landing at Nice", why: "no claim of the reviewed digest carries it; the brief gives his life before 1859 one page, which turns on South America, Rome and the retreat" }
+    - { event: "the fighting before Magenta: Montebello, Palestro and the Austrian advance to the Sesia", why: "no claim of the digest carries them, and the brief names Magenta and Solferino alone" }
+    - { event: "the flight of the dukes of Parma and Modena and of the Grand Duke of Tuscany, and the risings of the Romagna, in 1859", why: "in Bolton King's passage (ch. XXVII) but on no line of the digest; the page tells the outcome, the votes of March 1860 (010.27)" }
+    - { event: "the Austrian strength and loss at Magenta, and a card for it", why: "the brief and rules.md tell Magenta in the text with no card, and no claim gives its figures" }
+    - { event: "the exact edge of Nice and Savoy and the plebiscites held there in April 1860", why: "no claim gives the line or the votes; the map design draws France's frontier of today and the text says nothing of the line" }
+pages:
+  garibaldi-before-1859:
+    account: >-
+      Giuseppe Garibaldi is born at Nice on 4 July 1807 (010.1). For his part in a Mazzinian plot he flees, and
+      Piedmont condemns him to death in his absence in 1834 (010.2; Britannica gives 3 June 1834). In South
+      America he fights for the rebel republic of Rio Grande do Sul against the Brazilian Empire, then for Uruguay
+      at Montevideo against Rosas of Argentina (010.3). At Montevideo he forms the Italian Legion and gives it the
+      red shirt (010.4); Trevelyan says its men were the first to wear it (010.31, told with his name). He comes
+      home in June 1848, landing at Nice (010.5); the day is the 21st in Trevelyan and the DBI and the 24th in
+      Britannica (010.32), so the text says June 1848. In 1849 he and his Legion defend the Roman Republic
+      against the French and beat them at the San Pancrazio gate on 30 April (010.6). When Rome falls he leads a
+      column out at nightfall on 2 July (010.33, Trevelyan; Garibaldi's memoirs put the column at Tivoli the next
+      morning), three to four thousand men (010.8: about 4,000 in Trevelyan, 3,000 in Bolton King), hunted
+      through central Italy by several armies to the neutral Republic of San Marino (010.7). In the flight beyond
+      it Anita dies on 4 August 1849 (010.9), in the marshes between Ravenna and Comacchio (010.10: Trevelyan and
+      Garibaldi's memoirs name the farm at Mandriole by the pine forest of Ravenna, Britannica and the DBI the
+      marshes of Comacchio). Why it matters: this is the leader, and the red shirt, of the Thousand of 1860. The map shows no borders on this page, since no source gives those
+      of 1849: the route of the retreat and four markers tell it. Rio Grande do Sul and Montevideo lie outside the
+      map and are told in the text. The route's line between its named stations is drawn along the roads, and
+      the text does not speak of it.
+    files:
+      - { file: .references/archive.org-download-garibaldisdefenc0000gari-w3e8-garibaldisdefenc0000gari-w3e8-djvu.txt.txt, read: "ch. II Anita, the life in South America and the return to Italy; ch. XII-XV the retreat, San Marino and Cesenatico, the death of Anita" }
+      - { file: .references/treccani.it-enciclopedia-giuseppe-garibaldi-Dizionario-Biografico.txt, read: "from his birth to the death of Anita, 1807-1849" }
+      - { file: .references/en.wikisource.org-wiki-1911-Encyclop-C3-A6dia-Britannica-Garibaldi-Giuseppe.txt, read: "the paragraphs to 1849" }
+      - { file: .references/archive.org-download-autobiographygi00garigoog-autobiographygi00garigoog-djvu.txt.txt, read: "the march from Rome and the death of Anita at La Mandriola, about l. 1600 to 1720" }
+    passages: ["Trevelyan, Defence of the Roman Republic, ch. II and XII-XV", "DBI, Garibaldi, to 1849", "Britannica 1911, Garibaldi, to 1849", "Garibaldi, Autobiography vol. 2, the retreat"]
+    disputes:
+      - { claim: "010.8", how: "the column is three to four thousand men, or about 4,000 in Trevelyan and 3,000 in Bolton King" }
+      - { claim: "010.10", how: "Anita dies in the marshes between Ravenna and Comacchio; Trevelyan and the memoirs name the farm at Mandriole" }
+      - { claim: "010.32", how: "the landing is told as June 1848, with no day" }
+    sources:
+      - "G. M. Trevelyan, Garibaldi's Defence of the Roman Republic (London: Longmans, 1907), ch. II, XII-XV."
+      - "Dizionario Biografico degli Italiani, vol. 52 (Rome, 1999), \"Garibaldi, Giuseppe\"."
+      - "Encyclopaedia Britannica, 11th ed. (1911), \"Garibaldi, Giuseppe\"."
+      - "Giuseppe Garibaldi, Autobiography, tr. A. Werner, vol. 2 (London: Smith and Innes, 1889)."
+    images:
+      - { name: garibaldi-portrait-1849, shows: "a portrait of Garibaldi from about 1849, in the red shirt or the dress of the Legion" }
+      - { name: anita-garibaldi-portrait, shows: "a nineteenth-century portrait of Anita Garibaldi", "on": marker mandriole }
+      - { name: san-pancrazio-1849, shows: "a print or painting of the fighting at the Porta San Pancrazio or on the Janiculum, 1849", "on": marker rome-1849 }
+  italy-in-1859:
+    account: >-
+      From 1849 to 1859 Italy is seven states: Piedmont-Sardinia, Austria's Lombardy-Venetia, the duchies of
+      Parma and Modena, Tuscany, the Papal States and the Kingdom of the Two Sicilies; the eight of 1815 became
+      seven when Lucca passed to Tuscany (010.12). Austria rules Lombardy-Venetia from Milan and holds sway over
+      the duchies, Tuscany and the Romagna, where the Pope's writ runs but the Austrian general governs (010.12,
+      Bolton King). Only Piedmont, under Victor Emmanuel II with Count Cavour at the head of its government
+      (010.14), has escaped that rule. In July 1858 Cavour meets Napoleon III in secret at Plombières in the
+      Vosges, and they agree on a war on Austria that would give Piedmont a kingdom of North Italy, Italy paying
+      France with Savoy and perhaps Nice (010.13); the day is given as 20 July, 21 July or 20-22 July by different
+      authors (010.34), so the text says July 1858. In the south Ferdinand II is king of the Two Sicilies; he dies
+      on 22 May 1859 and his young son Francis II, untrained in affairs of state, succeeds him (010.15). Why it
+      matters: the war Plombières prepares is the one that will open Italy to change, and the Two Sicilies are
+      the state the Thousand will bring down. The zones are the seven states by their frontiers of 1815. The
+      markers on Turin, Venice, Florence, Rome, Naples and Palermo stand on the seats of the states as
+      reconstructions, since the claims name the states and not their capitals; the text names each city with
+      its state, and says nothing of how the markers were placed.
+    files:
+      - { file: .references/archive.org-download-rshistoryofitali02kinguoft-rshistoryofitali02kinguoft-djvu.txt.txt, read: "ch. XXIV The Congress of Paris (the condition of Italy) and ch. XXVI Plombières" }
+      - { file: .references/archive.org-download-ahistoryitalian00kinggoog-ahistoryitalian00kinggoog-djvu.txt.txt, read: "the Congress of Vienna and the eight states, the opening chapter" }
+      - { file: .references/archive.org-download-cambridgemodernh11actouoft-cambridgemodernh11actouoft-djvu.txt.txt, read: "ch. XIV Cavour and the Kingdom of Italy (1849-61), by E. Masi: Italy 1849-1859, Plombières, Naples" }
+      - { file: .references/archive.org-download-in.ernet.dli.2015.49915-2015.49915.Garibaldi-And-The-Thousand-may1860-djvu.txt.txt, read: "ch. IV Cavour brings the Democrats and Napoleon III into his camp, Plombières" }
+    passages: ["Bolton King vol. 2, ch. XXIV and XXVI", "Bolton King vol. 1, the eight states of 1815", "Cambridge Modern History vol. 11, ch. XIV", "Trevelyan, Garibaldi and the Thousand, ch. IV"]
+    disputes:
+      - { claim: "010.34", how: "the meeting at Plombières is told as July 1858, with no day" }
+    sources:
+      - "Bolton King, A History of Italian Unity, 1814-1871, vols. 1-2 (London: Nisbet, 1899), vol. 2, ch. XXIV, XXVI."
+      - "The Cambridge Modern History, vol. 11 (Cambridge, 1909), ch. XIV, by E. Masi."
+      - "G. M. Trevelyan, Garibaldi and the Thousand (London: Longmans, 1909), ch. IV."
+    images:
+      - { name: cavour-portrait, shows: "a photograph or portrait of Count Cavour, about 1858-1860", "on": marker turin }
+      - { name: napoleon-iii-portrait-1859, shows: "a portrait of Napoleon III from the late 1850s" }
+      - { name: ferdinand-ii-two-sicilies-portrait, shows: "a portrait of Ferdinand II of the Two Sicilies", "on": marker naples }
+  the-war-of-1859:
+    account: >-
+      Austria sends Piedmont an ultimatum on 23 April 1859 to disarm within three days; Piedmont refuses, and on
+      29 April the Austrian army crosses the Ticino (010.16). Garibaldi, made a Sardinian general, commands the
+      volunteer Cacciatori delle Alpi (010.11). On 4 June the French, with the Piedmontese behind MacMahon's corps,
+      beat Gyulai's Austrians at Magenta, which is taken by nightfall (010.19), and the Austrians fall back
+      (010.35: in good order in Bolton King, almost panic-stricken in Thayer). On the Alpine flank Garibaldi
+      crosses the Ticino by night, beats Urban at Varese and again at San Fermo on 27 May, and opens Como (010.17);
+      the day of Varese is 26 May in Trevelyan, Bolton King and Thayer, 23 May in the DBI, and Garibaldi himself
+      was unsure (010.18), so the text gives late May, or 26 May with the note that others differ. At Solferino on
+      24 June the French under Napoleon III and the Piedmontese under Victor Emmanuel beat the Austrian army, with
+      Franz Joseph present: the French take the heights of Solferino, the Piedmontese fight Benedek's corps at San
+      Martino all day, and it falls back that night (010.20, 010.38, the wording true for each account), and the
+      Austrians retire behind the Mincio. The card gives the strengths and losses with their authors (010.21 to
+      010.24). An armistice follows on 8 July, and at Villafranca the two emperors agree that Austria cedes
+      Lombardy, without Mantua and Peschiera, to France to pass to Piedmont, while Venetia stays Austrian; the
+      terms are made with hardly a word to Victor Emmanuel (010.25). The day of the meeting is 11 July in the
+      Cambridge Modern History, Thayer and Wylly and 9 July in Bolton King (010.26), so the text says July or 11
+      July with the note. Cavour resigns in anger (010.14). Why it matters: Piedmont grows, but the peace leaves
+      Venetia to Austria and Cavour out of office. The zones show the states as the war opens; the change Villafranca makes is told in the
+      text and shown on the next page. The allied route's line from Magenta through Milan to Solferino is a
+      reconstruction joining the places King names; the text does not speak of it.
+    files:
+      - { file: .references/archive.org-download-campaignofmagent00wylluoft-campaignofmagent00wylluoft-djvu.txt.txt, read: "ch. VI The Battle of Magenta, ch. IX The Battle of Solferino, ch. X The Peace of Villafranca" }
+      - { file: .references/archive.org-download-rshistoryofitali02kinguoft-rshistoryofitali02kinguoft-djvu.txt.txt, read: "ch. XXVII The War of 1859" }
+      - { file: .references/archive.org-download-lifeandtimescav00thaygoog-lifeandtimescav00thaygoog-djvu.txt.txt, read: "ch. XXIII Magenta and Solferino, ch. XXV Villafranca" }
+      - { file: .references/archive.org-download-in.ernet.dli.2015.49915-2015.49915.Garibaldi-And-The-Thousand-may1860-djvu.txt.txt, read: "ch. V Garibaldi's Alpine Campaign, 1859, and ch. VI Villafranca and After" }
+    passages: ["Wylly ch. VI, IX and X", "Bolton King vol. 2, ch. XXVII", "Thayer vol. 2, ch. XXIII and XXV", "Trevelyan, Garibaldi and the Thousand, ch. V-VI"]
+    disputes:
+      - { claim: "010.18", how: "Varese is told as late May 1859, or as 26 May with the note that the DBI gives the 23rd and Garibaldi was unsure" }
+      - { claim: "010.21", how: "the strengths are given on the card with Wylly's and Thayer's figures side by side; the text gives no single total" }
+      - { claim: "010.26", how: "the meeting at Villafranca is told as July 1859, or as 11 July with the note that Bolton King gives the 9th" }
+      - { claim: "010.35", how: "the Austrians fall back from Magenta, with no word on their order" }
+      - { claim: "010.38", how: "the Piedmontese fight Benedek's corps at San Martino all day, and it falls back that night" }
+    sources:
+      - "H. C. Wylly, The Campaign of Magenta and Solferino, 1859 (London: Swan Sonnenschein, 1907), ch. VI, IX, X."
+      - "Bolton King, A History of Italian Unity, 1814-1871, vol. 2 (London: Nisbet, 1899), ch. XXVII."
+      - "W. R. Thayer, The Life and Times of Cavour, vol. 2 (Boston: Houghton Mifflin, 1911), ch. XXIII, XXV."
+      - "G. M. Trevelyan, Garibaldi and the Thousand (London: Longmans, 1909), ch. V-VI."
+    images:
+      - { name: solferino-1859-painting, shows: "a nineteenth-century painting of the battle of Solferino, such as Napoleon III at Solferino", "on": card solferino-1859 }
+      - { name: magenta-1859-painting, shows: "a nineteenth-century painting or print of the battle of Magenta", "on": marker magenta }
+      - { name: cacciatori-delle-alpi-1859, shows: "a print of Garibaldi's Cacciatori delle Alpi in 1859, at Varese or San Fermo", "on": marker san-fermo }
+  nice-and-savoy:
+    account: >-
+      On 11 and 12 March 1860 Tuscany and Emilia vote, practically unanimously (the Cambridge Modern History), for union with Piedmont, and the King
+      signs the decrees of union on 18 and 22 March (010.27; the days of the decrees in the Cambridge Modern
+      History alone, 010.37). Cavour, back in power since 20 January (010.14), pays the price of Napoleon III's
+      consent: by the Treaty of Turin, signed on 24 March 1860, Piedmont-Sardinia cedes Nice and Savoy to France
+      (010.28), and Garibaldi's birthplace becomes French. In Palermo, at dawn on 4 April, the bell of the Gancia
+      convent gives the signal for a revolt; the government knew of it, its troops storm and sack the convent, the
+      city does not rise, and the leader, Francesco Riso, falls mortally wounded (010.29). The country round
+      Palermo rises at the signal, and armed bands hold out in the mountains against the royal columns; they are
+      beaten at Carini on 18 April (010.36, Trevelyan alone gives the day) but not crushed (010.30). Why it
+      matters: Piedmont now holds the north and centre but has paid for it with Nice, and the bands in the
+      Sicilian hills are the rising Garibaldi will be asked to help. The markers on Florence, Bologna and Chambéry
+      stand for votes and a cession of whole regions and are reconstructions; the text names the regions, and says
+      nothing of how the markers were placed. The edge of Nice and Savoy follows France's frontier of today, and
+      the text says nothing of the line.
+    files:
+      - { file: .references/archive.org-download-rshistoryofitali02kinguoft-rshistoryofitali02kinguoft-djvu.txt.txt, read: "ch. XXIX The Annexation of the Centre (Savoy and Nice, the plebiscites) and ch. XXX The Unitarians (the Della Gancia rising)" }
+      - { file: .references/archive.org-download-lifeandtimescav00thaygoog-lifeandtimescav00thaygoog-djvu.txt.txt, read: "ch. XXVIII Annexation and Cession" }
+      - { file: .references/archive.org-download-cambridgemodernh11actouoft-cambridgemodernh11actouoft-djvu.txt.txt, read: "ch. XIV, by E. Masi: the plebiscites and the Treaty of Turin, 1860" }
+      - { file: .references/archive.org-download-in.ernet.dli.2015.49915-2015.49915.Garibaldi-And-The-Thousand-may1860-djvu.txt.txt, read: "ch. VIII Sicily: the revolt of April 4, 1860, Rosolino Pilo and the hope of Garibaldi's coming" }
+    passages: ["Bolton King vol. 2, ch. XXIX-XXX", "Thayer vol. 2, ch. XXVIII", "Cambridge Modern History vol. 11, ch. XIV", "Trevelyan, Garibaldi and the Thousand, ch. VIII"]
+    sources:
+      - "Bolton King, A History of Italian Unity, 1814-1871, vol. 2 (London: Nisbet, 1899), ch. XXIX, XXX."
+      - "W. R. Thayer, The Life and Times of Cavour, vol. 2 (Boston: Houghton Mifflin, 1911), ch. XXVIII."
+      - "The Cambridge Modern History, vol. 11 (Cambridge, 1909), ch. XIV, by E. Masi."
+      - "G. M. Trevelyan, Garibaldi and the Thousand (London: Longmans, 1909), ch. VIII."
+    images:
+      - { name: nice-1860-cession, shows: "a print or photograph of Nice about 1860, or of the vote or ceremony of its cession to France", "on": marker nice-1860 }
+      - { name: gancia-convent-palermo, shows: "the church and convent of the Gancia (Santa Maria degli Angeli) in Palermo, or a print of the revolt of 4 April 1860", "on": marker gancia }
+      - { name: tuscany-plebiscite-1860, shows: "a print of the vote of March 1860 in Tuscany or Emilia", "on": marker florence-plebiscite }

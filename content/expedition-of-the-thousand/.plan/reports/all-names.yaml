@@ -1,0 +1,18 @@
+- step: names
+  task: decide
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/names.yaml
+  faults: []
+  unresolved:
+    - "The Mills at Maddaloni (060.60): Trevelyan's word alone; no source read gives the Italian name, so the entry
+      keeps his form and says only where the site is, rather than guess an Italian name."
+  stale:
+    - content/expedition-of-the-thousand/.plan/names.md
+  notes:
+    - "Only 060's claims had changed since the last names (its read value). All other sections stood as read."
+    - "Added from 060: the Adriatic Sea (060.2), Porta Sant'Antonio of Perugia (060.62, the source's 'the
+      Sant'Antonio gate'), the Mills at Maddaloni (060.60), Sumatra (060.57), the liberals (060.33, lower case)
+      and the Italian Parliament (060.52)."
+    - "Every existing entry that cites a 060 claim still finds its name in that claim."
+    - "Counts now: 98 people, 198 places, 26 states and peoples. No form changed against another story's names."

@@ -1,0 +1,118 @@
+id: volturno-1860
+name: Battle of the Volturno
+date: "1–2 October 1860"
+sources:
+  - { file: .references/archive.org-download-garibaldiandmak00trevgoog-garibaldiandmak00trevgoog-djvu.txt.txt, gives: "Trevelyan, Garibaldi and the Making of Italy, ch. XII-XIII and appendix L: Garibaldi's line, the Bourbon plan, the fog and the columns out of Capua, Santa Maria, the Ciccarelli bridge and Sant'Angelo, Castel Morrone, Maddaloni, the afternoon counterstroke, the strengths and the losses", claims: ["060.16", "060.17", "060.18", "060.19", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27", "060.28", "060.29", "060.30", "060.60"] }
+  - { file: .references/archive.org-download-rshistoryofitali02kinguoft-rshistoryofitali02kinguoft-djvu.txt.txt, gives: "King, A History of Italian Unity vol. 2, pp. 171-173: the length of the line, the date, the strengths, Bixio at Maddaloni, Bronzetti at Castel Morrone, the hour of the reserves, the losses and the Bersaglieri", claims: ["060.17", "060.19", "060.20", "060.24", "060.25", "060.26", "060.27", "060.29", "060.31"] }
+  - { file: .references/en.wikisource.org-wiki-1911-Encyclop-C3-A6dia-Britannica-Garibaldi-Giuseppe.txt, gives: "the 1911 Britannica: the Bourbon army 40,000 strong and the Bersaglieri in the battle", claims: ["060.20", "060.31"] }
+  - { file: .wikipedia/Battaglia_del_Volturno.wiki, gives: "the Italian article, read beside the scholarly sources only: the line from Sant'Angelo to Santa Maria, the column of 2 October, the losses", claims: ["060.17", "060.28", "060.29", "060.30", "060.31"] }
+ground:
+  field: >-
+    The plain of Capua south and east of the Volturno, which bends round the fortress of Capua on the west and runs
+    under Monte Tifata on the north (the river shape is in volturno-1860-ground.geojson, from scripts/ground.mjs and
+    OpenStreetMap). Garibaldi's line faces the river and Capua from Santa Maria on the railway in the plain, by
+    Sant'Angelo in Formis under Monte Tifata, to the castle of Castel Morrone in the hills, with Bixio at Maddaloni
+    on the east and the reserve at Caserta behind the middle (060.17). In front of Santa Maria lie the cemetery,
+    San Tammaro, the railway embankment and the buildings of Sant'Agostino (060.21); the plain between Sant'Angelo
+    and Santa Maria is cut by lanes sunk ten feet into the tufa (060.21). At Maddaloni the fight is on Monte
+    Longano and at the Mills at the east end of the aqueduct, the Arches of the Valley (060.60, 060.24). The places
+    are drawn at their places of today: Capua about [14.213, 41.106], Santa Maria Capua Vetere about [14.255,
+    41.083], Sant'Angelo in Formis about [14.262, 41.117], Monte Tifata about [14.285, 41.110], Castel Morrone about
+    [14.355, 41.120], Caserta about [14.333, 41.074], Maddaloni about [14.383, 41.036], and the Arches of the
+    Valley (Ponti della Valle) about [14.418, 41.062].
+  facing: >-
+    The Garibaldini face north and west, toward the Volturno and Capua (060.17). Ritucci's columns face south and
+    east out of Capua against Santa Maria and Sant'Angelo; Von Mechel's column faces south-west, coming from Amorosi
+    and Dugenta against Maddaloni, and Ruiz's column, sent round through the hills, faces south toward Castel
+    Morrone (060.18, 060.26).
+  front: >-
+    over twelve miles from the railway at Santa Maria to the heights of Sant'Angelo and Castel Morrone (King,
+    060.17), with Maddaloni beyond on the east
+  basis: sourced
+sides:                         # each side from the west flank to the east, the reserve last
+  - name: Garibaldini
+    family: garibaldi
+    units:
+      - { id: milbitz, type: infantry, commander: "General Milbitz, with Garibaldi from early morning", strength: unknown, claim: "060.17" }
+      - { id: arch-guns, type: artillery, commander: unknown, strength: "two guns (Trevelyan)", claim: "060.22" }
+      - { id: sicilians, type: infantry, commander: unknown, strength: unknown, claim: "060.22" }
+      - { id: medici, type: infantry, commander: "Giacomo Medici", strength: "4,000 (Trevelyan)", claim: "060.23" }
+      - { id: bronzetti, type: infantry, commander: "Pilade Bronzetti", strength: "283 (Trevelyan); 300 (King)", claim: "060.26" }
+      - { id: bixio, type: infantry, commander: "Nino Bixio", strength: "5,653 (Trevelyan); 5,000 (King)", claim: "060.25" }
+      - { id: turr-reserve, type: infantry, commander: "István Türr", strength: unknown, claim: "060.17" }
+  - name: Kingdom of the Two Sicilies
+    family: two-sicilies
+    units:
+      - { id: tabacchi, type: infantry, commander: "General Tabacchi", strength: unknown, claim: "060.21" }
+      - { id: bourbon-batteries, type: artillery, commander: unknown, strength: unknown, claim: "060.22" }
+      - { id: gap-columns, type: infantry, commander: "unknown; Giosuè Ritucci commands the attack from Capua", strength: unknown, claim: "060.21" }
+      - { id: sant-angelo-columns, type: infantry, commander: unknown, strength: unknown, claim: "060.23" }
+      - { id: tifata-column, type: infantry, commander: unknown, strength: unknown, claim: "060.23" }
+      - { id: ruiz, type: infantry, commander: "General Ruiz", strength: "5,000 (Trevelyan); 4,000 (King)", claim: "060.26" }
+      - { id: von-mechel, type: infantry, commander: "Johann Lukas von Mechel", strength: "Trevelyan: 3,000 Swiss in the attack, of a wing of 8,000 that counts Ruiz's 5,000; King: 8,000", claim: "060.25" }
+phases:
+  - page: volturno-the-fog
+    title: "The Volturno: the fog"
+    opens: >-
+      Garibaldi's line stands as 060.17 gives it: Milbitz in Santa Maria, Medici in Sant'Angelo and on Monte
+      Tifata, Bronzetti in the castle of Castel Morrone, Bixio at Maddaloni, Türr's reserve at Caserta. The guns
+      under the Roman arch stand at the entrance of Santa Maria and the Sicilians in the amphitheatre (060.22).
+      Ritucci's army is inside Capua (060.18, 060.21). Von Mechel's column is on the road from Dugenta toward
+      Maddaloni and Ruiz's column in the hills toward Castel Morrone (060.18, 060.26); both are drawn at the north
+      and east edges of the frame, where no source fixes them (reconstruction from 060.18).
+    moves:
+      - { unit: gap-columns, does: "come out of Capua in the fog and climb the sunken lanes into the almost undefended gap between Sant'Angelo and Santa Maria", basis: sourced, claim: "060.21" }
+      - { unit: tabacchi, does: "come out of Capua under cover of the fog, rout the defenders of the cemetery and San Tammaro, and seize the railway embankment and Sant'Agostino in front of Santa Maria", basis: sourced, claim: "060.21" }
+      - { unit: bourbon-batteries, does: "open on Santa Maria from the plain before it", basis: sourced, claim: "060.22" }
+      - { unit: arch-guns, does: "begin their ten hours' duel with the Bourbon batteries from under the Roman arch", basis: sourced, claim: "060.22" }
+      - { unit: sicilians, does: "hold the amphitheatre of ancient Capua outside Santa Maria", basis: sourced, claim: "060.22" }
+      - { unit: milbitz, does: "holds Santa Maria, with Garibaldi come out by an early train from Caserta", basis: sourced, claim: "060.22" }
+      - { unit: turr-reserve, does: "sends parts of the reserve from Caserta to Milbitz at Garibaldi's order", basis: sourced, claim: "060.22" }
+    decides: >-
+      The Bourbons have a footing inside Garibaldi's line at its weakest point and hold the ground in front of
+      Santa Maria, but Santa Maria itself holds (060.21, 060.22).
+  - page: volturno-the-hills
+    title: "The Volturno: Sant'Angelo, Castel Morrone and Maddaloni"
+    opens: >-
+      Santa Maria holds as at the end of the fog, with Tabacchi's men on the embankment and at Sant'Agostino and
+      the gap columns between Santa Maria and Sant'Angelo (060.21, 060.22). Medici holds Sant'Angelo and Monte
+      Tifata with the forward battery on the road to Capua (060.17, 060.23). Bronzetti is in the castle of Castel
+      Morrone, Bixio in his line at Maddaloni with its right on Monte Longano and the Mills (060.17, 060.60).
+    moves:
+      - { unit: gap-columns, does: "lie in wait in the lane under the Ciccarelli bridge and fire on Garibaldi's carriage as he drives to Sant'Angelo", basis: sourced, claim: "060.23" }
+      - { unit: sant-angelo-columns, does: "storm the forward battery on the road to Capua and pour into the lower part of Sant'Angelo", basis: sourced, claim: "060.23" }
+      - { unit: tifata-column, does: "cross the Volturno by the ferries and climb Monte Tifata through the forest of San Vito", basis: sourced, claim: "060.23" }
+      - { unit: medici, does: "makes charge after charge with the bayonet through the morning, led by Garibaldi", basis: sourced, claim: "060.23" }
+      - { unit: ruiz, does: "comes on through the hills against the castle of Castel Morrone and is held there for hours", basis: sourced, claim: "060.26" }
+      - { unit: bronzetti, does: "holds the castle of Castel Morrone against Ruiz's column", basis: sourced, claim: "060.26" }
+      - { unit: von-mechel, does: "attacks at six in the morning, climbs Monte Longano, storms the Mills at the east end of the aqueduct and drives in Bixio's right wing", basis: sourced, claim: "060.60" }
+      - { unit: bixio, does: "beats off Von Mechel's column and drives it back", basis: sourced, claim: "060.24" }
+      - { unit: von-mechel, does: "retreats from before Bixio at the Arches of the Valley", basis: sourced, claim: "060.24" }
+    decides: >-
+      The east end of the line holds: Von Mechel is beaten off at Maddaloni (060.24) and Ruiz is delayed at Castel
+      Morrone (060.26), so the two Bourbon forces do not meet at Caserta as planned (060.18). At Sant'Angelo the
+      fight goes on, the Bourbons in the lower village and on Monte Tifata (060.23).
+  - page: volturno-the-counterstroke
+    title: "The Volturno: the counterstroke"
+    opens: >-
+      Santa Maria still holds (060.22); the Bourbon columns hold the plain between it and Sant'Angelo and the ground
+      in front of it (060.21, 060.27); Medici holds the upper part of Sant'Angelo (060.23). Von Mechel has gone back
+      from Maddaloni (060.24). Ruiz's column is not drawn: no claim places it after Castel Morrone. The last
+      reserves stand at Caserta (060.27).
+    moves:
+      - { unit: turr-reserve, does: "brings the last reserves from Caserta to Santa Maria, at three in the afternoon by Trevelyan and at two by King", basis: sourced, claim: "060.27" }
+      - { unit: turr-reserve, does: "goes out of Santa Maria northward under Garibaldi and clears the road to Sant'Angelo", basis: sourced, claim: "060.27" }
+      - { unit: milbitz, does: "goes forward with the reserves and retakes the embankment and the ground in front of Santa Maria", basis: reconstruction, why: "060.27 has every position lost at dawn retaken before sunset; which of the Garibaldian units took back the ground in front of Santa Maria no claim says" }
+      - { unit: medici, does: "retakes the lower village and the battery on the Capua road", basis: reconstruction, why: "060.27 has every position lost at dawn retaken before sunset; that Medici's men retook Sant'Angelo's no claim says" }
+      - { unit: tabacchi, does: "falls back across the plain into Capua", basis: sourced, claim: "060.27" }
+      - { unit: gap-columns, does: "fall back across the plain into Capua", basis: sourced, claim: "060.27" }
+      - { unit: sant-angelo-columns, does: "fall back into Capua", basis: sourced, claim: "060.27" }
+    decides: >-
+      By sunset every position lost at dawn is retaken and the Bourbons are back in Capua (060.27): the attack on
+      Naples has failed.
+card:
+  site: the line of the Volturno, from Santa Maria Capua Vetere by Sant'Angelo in Formis to Maddaloni
+  sides:
+    - { name: Garibaldini, family: garibaldi, commanders: [Giuseppe Garibaldi, Giacomo Medici, Nino Bixio, István Türr], strength: "Trevelyan: about 20,000; King: 24,000", casualties: "Trevelyan, official, both days: 306 killed, 1,328 wounded, 389 missing; King: 1,800" }
+    - { name: Kingdom of the Two Sicilies, family: two-sicilies, commanders: [Giosuè Ritucci, Johann Lukas von Mechel], strength: "Trevelyan: 28,000 to 30,000; 1911 Britannica: 40,000", casualties: "Trevelyan: 1,065 before Capua (260 killed, 731 wounded, 74 prisoners), 200 at the Arches of the Valley, 2,089 prisoners near Old Caserta on 2 October" }
+  outcome: Garibaldian victory; the Bourbon attack is thrown back into Capua, and a column near Caserta surrenders on 2 October

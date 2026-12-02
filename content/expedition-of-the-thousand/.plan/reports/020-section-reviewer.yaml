@@ -1,0 +1,36 @@
+- step: build
+  task: review-texts
+  status: fail
+  changed_files:
+    - content/expedition-of-the-thousand/pages/020-the-thousand/040-calatafimi/text/en.md
+    - content/expedition-of-the-thousand/pages/020-the-thousand/043-calatafimi-the-terraces/text/en.md
+  failures:
+    - "calatafimi: about 340 words, over the soft limit with no reason given; cut toward 300"
+    - "salemi: \"Not all of the Thousand are glad of it\" has no cause; give one a claim carries or cut it"
+  for_others:
+    - "map: salemi names Marsala and Alcamo, where its two routes start, and neither has a marker"
+    - "map: marsala names Palermo, where the British ships' route starts, and it has no marker"
+    - "map: calatafimi-the-summit puts the Pianto Romano marker south of the fight for the summit; agrees with
+      the map auditor's finding that the marker is 1.4 km off the hill's top"
+    - "names: names-check reads \"King of the Two Sicilies\" in quarto-to-talamone as Bolton King first named
+      in 020 (row says 010); a false match in names.md, not a text fault"
+- step: build
+  task: review-texts
+  round: 2
+  status: faults
+  changed_files:
+    - content/expedition-of-the-thousand/pages/020-the-thousand/040-calatafimi/text/en.md
+  faults: []
+  unresolved: []
+  stale: []
+  checked: "Round 1's two failures are fixed: salemi's unexplained clause is cut, and calatafimi is cut to 297 words.
+    Calatafimi's 'drive them back' now reads 'drive the Cacciatori back'. close_wording, rules-lint: clean."
+  ruling: "The loss sentence of calatafimi stays as it is. It gives figures only, and close_wording passes it. A
+    rewording would only move the same numbers around."
+  for_others:
+    - "map: marsala names Palermo, where the British ships start, and has no marker for it"
+    - "map: salemi names Marsala and Alcamo, where its two routes start, and has no marker for either"
+    - "map: calatafimi names Salemi and Palermo with no marker; Pianto Romano and Pietralunga are 1.4 and 0.7 km
+      off, as the map auditor found"
+    - "names: names-check reads 'King of the Two Sicilies' in quarto-to-talamone as Bolton King. It is a false
+      match in names.yaml, not a fault in the text"

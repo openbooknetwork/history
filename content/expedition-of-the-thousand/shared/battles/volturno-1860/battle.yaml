@@ -1,0 +1,20 @@
+lnglat: [14.27, 41.095]
+name: "Battle of the Volturno"
+date: "1–2 October 1860"
+result: "Garibaldian victory; the Bourbon attack is thrown back into Capua, and a column near Caserta surrenders on 2 October"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Volturno
+default_language: en
+families:
+  garibaldi: { color: "#c62828", color_dark: "#ef5350" }
+  two-sicilies: { color: "#00897b", color_dark: "#4db6ac" }
+sides:
+  - name: "Garibaldini"
+    color: garibaldi
+    commanders: ["Giuseppe Garibaldi", "Giacomo Medici", "Nino Bixio", "István Türr"]
+    strength: "Trevelyan: about 20,000; King: 24,000"
+    casualties: "Trevelyan, official, both days: 306 killed, 1,328 wounded, 389 missing; King: 1,800"
+  - name: "Kingdom of the Two Sicilies"
+    color: two-sicilies
+    commanders: ["Giosuè Ritucci", "Johann Lukas von Mechel"]
+    strength: "Trevelyan: 28,000 to 30,000; 1911 Britannica: 40,000"
+    casualties: "Trevelyan: 1,065 before Capua (260 killed, 731 wounded, 74 prisoners), 200 at the Arches of the Valley, 2,089 prisoners near Old Caserta on 2 October"

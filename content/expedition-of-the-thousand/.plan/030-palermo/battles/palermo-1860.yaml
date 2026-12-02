@@ -1,0 +1,195 @@
+id: palermo-1860
+name: Taking of Palermo
+date: "27–30 May 1860"
+sources:
+  - file: .references/archive.org-download-in.ernet.dli.2015.49915-2015.49915.Garibaldi-And-The-Thousand-may1860-djvu.txt.txt
+    gives: >-
+      Trevelyan, ch. XVI and XVII and App. P: the Bourbon line on the lower Oreto, the descent from Gibilrossa, the
+      bridge, the Porta Termini, the rising, the bombardment, Lanza drawing in round the Palace, the fight at the
+      Cathedral and the Montalto bastion, Buonopane's battalions, von Mechel's return, the garrison's figures and
+      the Neapolitan count of losses
+    claims: ["030.17", "030.19", "030.20", "030.22", "030.23", "030.24", "030.25", "030.26", "030.27", "030.28",
+      "030.29", "030.30", "030.31", "030.34", "030.35", "030.38", "030.39", "030.40", "030.41", "030.42",
+      "030.43", "030.44", "030.45"]
+  - file: .references/archive.org-download-hmshannibalatpa00mundgoog-hmshannibalatpa00mundgoog-djvu.txt.txt
+    gives: >-
+      Mundy, H.M.S. Hannibal at Palermo, ch. X to XII, who watched from the harbour: the bombardment and its hours,
+      the strongholds left to the Bourbons, the troops called back from Parco, Buonopane's landing at the citadel,
+      von Mechel's men coming in from the Botanical Gardens, the stop of the firing on 30 May
+    claims: ["030.29", "030.31", "030.34", "030.35", "030.40", "030.41", "030.42", "030.43", "030.45"]
+  - file: .references/archive.org-download-autobiographygi00garigoog-autobiographygi00garigoog-djvu.txt.txt
+    gives: >-
+      Garibaldi, Autobiography II, ch. VIII: the column's size, the loose horse, the vanguard under Tüköry and
+      Missori, the Ammiraglio bridge, the Porta Termini, the Fiera Vecchia, the headquarters at the Palazzo
+      Pretorio, the barricades, the strongholds, the attack on the Porta Termini of 30 May
+    claims: ["030.19", "030.22", "030.25", "030.26", "030.28", "030.29", "030.30", "030.34", "030.42"]
+  - file: .references/archive.org-download-bub-gb-PZaSPpUDag8C-bub-gb-PZaSPpUDag8C-djvu.txt.txt
+    gives: >-
+      delli Franci, Cronica, cap. VII, from the Bourbon side: the open side of the city, the Ponte delle Teste by
+      the Porta Termini, Follo's company at the bridges, Marra at the Porta Sant'Antonino, the troops called back,
+      the Vicaria, the Montalto bastion, Buonopane, von Mechel's column at the Porta Termini and the Fiera Vecchia
+    claims: ["030.17", "030.20", "030.23", "030.24", "030.27", "030.31", "030.35", "030.36", "030.39", "030.40",
+      "030.42", "030.43"]
+  - file: .references/archive.org-download-lifeandtimescav00thaygoog-lifeandtimescav00thaygoog-djvu.txt.txt
+    gives: >-
+      Thayer, Life and Times of Cavour, ch. XXX: the Scaffa crossroads, the check at the bridge, the fire from the
+      Porta Sant'Antonino and a warship, Landi at the Piazza Bologni, the Vicaria, the Bergamasks at the Cathedral,
+      Buonopane's battalions
+    claims: ["030.19", "030.20", "030.22", "030.24", "030.25", "030.27", "030.28", "030.30", "030.36", "030.38",
+      "030.39", "030.40"]
+ground:
+  field: >-
+    The city of Palermo and the plain south-east of it, the Conca d'Oro, between the hills of Gibilrossa and the
+    sea. The column comes down a steep track from the pass of Gibilrossa to the plain near Ciaculli, by La Favara
+    to the Scaffa crossroads, about a mile from the Porta Termini (030.22). The Bourbon first line runs along the
+    lower Oreto from the cemetery above Guadagna to the bridges near the Scaffa, the Ponte dell'Ammiraglio and the
+    Ponte delle Teste, in front of the Porta Termini (030.23); this south-eastern side, turned to the sea, is the
+    one Lanza left weakly held (030.17). Inside the walls the fight runs from the Porta Termini and the Fiera
+    Vecchia (the Piazza Rivoluzione of today) through the Piazza Pretoria and the Piazza Bologni to the Cathedral,
+    the Porta Nuova and the Royal Palace at the south-west end of the old town (030.28, 030.29, 030.30, 030.38);
+    the Castellammare fort stands by the harbour at the north-east end, and the fleet lies in the roads off it
+    (030.31, 030.34). The Botanical Gardens lie just outside the Porta Termini (030.42). The Oreto is the one water
+    of the field: `node scripts/ground.mjs 13.33,38.05,13.45,38.135 --osm` found the Fiume Oreto (OpenStreetMap,
+    7.2 km in the box) and no lake, and its shape is in battles/palermo-1860-ground.geojson. The sea is the
+    coastline the map already draws.
+  facing: >-
+    On 27 May the Garibaldini face north-west, from the plain towards the Oreto bridges and the Porta Termini
+    (030.22, 030.25). The Bourbon posts on the lower Oreto face south-east, out over the river towards the plain
+    (reconstruction: the line of 030.23 guards the city from the side Garibaldi came by). Inside the city from 27
+    May the Bourbons face inward from their strongholds, the Palace district in the south-west and the
+    Castellammare in the north-east, and the insurgents hold the streets between (030.34).
+  front: >-
+    unknown: no source measures the Oreto line, which runs from the cemetery above Guadagna to the two bridges
+    (030.23), and the street fighting of 27 to 30 May has no single front
+  basis: sourced
+sides:
+  # The Garibaldini from the head of the column to its tail as it comes down on 26 to 27 May, then the city.
+  - name: Garibaldini
+    family: garibaldi
+    units:
+      - { id: vanguard, type: infantry, commander: "Lajos Tüköry, with Giuseppe Missori", strength: "two or three score picked men (Trevelyan); a small band (Garibaldi)", claim: "030.26" }
+      - { id: squadre, type: irregulars, commander: "Giuseppe La Masa", strength: "rather more than 3,000 (Trevelyan)", claim: "030.19" }
+      - { id: genoese-carabineers, type: infantry, strength: unknown, claim: "030.25" }
+      - { id: bixio-companies, type: infantry, commander: "Nino Bixio", strength: unknown, claim: "030.25" }
+      - { id: thousand-main-body, type: infantry, commander: "Giuseppe Garibaldi", strength: "the Thousand about 750 in all, with the vanguard, the Carabineers and Bixio's companies (Trevelyan, Thayer); Garibaldi gives about 3,000 for the whole column", claim: "030.19" }
+      - { id: bergamo-company, type: infantry, strength: unknown, claim: "030.38" }
+      - { id: sirtori-party, type: infantry, commander: "Giuseppe Sirtori", strength: unknown, claim: "030.39" }
+      - { id: insurgents, type: irregulars, commander: "none named: the people of Palermo, and from 28 May many of the 2,000 freed prisoners of the Vicaria", strength: unknown, claim: "030.30" }
+  # The Bourbons from the harbour in the north-east, round by the Palace in the south-west, to the Oreto in the
+  # south-east; the two forces from outside the city last.
+  - name: Two Sicilies
+    family: two-sicilies
+    units:
+      - { id: fleet, type: warships, commander: "none named", strength: "unknown: two warships in the roads (delli Franci)", claim: "030.31" }
+      - { id: castellammare-garrison, type: artillery, commander: "none named", strength: unknown, claim: "030.31" }
+      - { id: cataldo-troops, type: infantry, commander: "General Cataldo", strength: unknown, claim: "030.35" }
+      - { id: bonanno-battalions, type: infantry, commander: "General Bonanno", strength: unknown, claim: "030.35" }
+      - { id: palace-troops, type: infantry, commander: "Ferdinando Lanza", strength: "the garrison of Palermo 16,000 to 24,000 in all, by author (030.20); how many stood at the Palace no source gives", claim: "030.34" }
+      - { id: landi-troops, type: infantry, commander: "Francesco Landi", strength: unknown, claim: "030.30" }
+      - { id: marra-troops, type: infantry, commander: "General Marra", strength: "unknown: riflemen with two guns (Trevelyan)", claim: "030.27" }
+      - { id: oreto-posts, type: infantry, commander: "Captain Giuseppe Follo", strength: "a battalion of the 6th of the line (Cava, in Trevelyan; Thayer a battalion), 260 men of the 2nd Cacciatori (de' Sivo, in Trevelyan), one company (delli Franci)", claim: "030.24" }
+      - { id: buonopane-battalions, type: light infantry, commander: "Colonel Buonopane", strength: "two battalions (Trevelyan)", claim: "030.40" }
+      - { id: mechel-column, type: infantry, commander: "Johann Lukas von Mechel, with Major Bosco", strength: "four battalions (Trevelyan); four battalions, four guns and two squadrons (delli Franci); three or four thousand (Trevelyan); five or six thousand (Garibaldi)", claim: "030.5" }
+phases:
+  - page: palermo-the-descent
+    title: "Palermo: the descent"
+    opens: >-
+      The column stands at the pass of Gibilrossa at nightfall on 26 May (030.18): the vanguard at its head, the
+      squadre, the Genoese Carabineers, Bixio's companies and the rest of the Thousand with Garibaldi (030.19,
+      030.25, 030.26; the order within the column is a reconstruction from the order in which 030.25 has them
+      meet the enemy at the bridge). The Bourbon first line holds the lower Oreto from the cemetery above Guadagna
+      to the Ponte dell'Ammiraglio and the Ponte delle Teste, with only Follo's weak posts at the bridges (030.17,
+      030.23, 030.24). Marra holds the Porta Sant'Antonino with riflemen and two guns (030.27). Landi's troops are
+      at the Piazza Bologni (030.30), Cataldo's at the Quattro Venti and the Vicaria (030.35), Bonanno's battalions
+      out near Parco and Monreale (030.35, 030.14), the Castellammare fort by the harbour and the fleet in the roads
+      (030.27, 030.31), and Lanza at the Royal Palace (030.2, 030.34). The places of Landi, Cataldo and the Palace
+      troops are those the sources give them as the fight reaches them on 27 and 28 May, set back to the night
+      before (reconstruction: no source moves them before the attack). Von Mechel's column is away chasing
+      Orsini towards Corleone (030.13), off the frame, and is not drawn.
+    moves:
+      - { unit: vanguard, does: "leads the column down the steep track from the pass to the plain near Ciaculli", basis: sourced, claim: "030.22" }
+      - { unit: thousand-main-body, does: "follows down the track to the plain; a loose horse sets off a panic and a few shots in the column", basis: sourced, claim: "030.22" }
+      - { unit: squadre, does: "lose their way near La Favara in the dark", basis: sourced, claim: "030.22" }
+      - { unit: thousand-main-body, does: "the divisions come together again at the Scaffa crossroads, about a mile from the Porta Termini", basis: sourced, claim: "030.22" }
+    decides: >-
+      Before dawn on 27 May the column is together at the Scaffa, a mile from the gate, in front of the weakest part
+      of the Bourbon line, which has not moved.
+  - page: palermo-the-bridge-and-the-gate
+    title: "Palermo: the bridge and the gate"
+    opens: >-
+      The column stands at the Scaffa crossroads, the vanguard ahead on the road to the Ponte dell'Ammiraglio, the
+      squadre close behind it, then the Genoese Carabineers, Bixio's companies and Garibaldi with the rest (030.22,
+      030.25). Follo's posts hold the two bridges on the Oreto (030.23, 030.24); Marra holds the Porta
+      Sant'Antonino with riflemen and two guns outside it, on the flank of the Porta Termini (030.27); a warship
+      lies in the harbour (030.27); a high barricade stands where the Porta Termini had been (030.27).
+    moves:
+      - { unit: squadre, does: "shout and fire at Settecannoli, and the surprise is lost", basis: sourced, claim: "030.25" }
+      - { unit: vanguard, does: "Tüköry's picked men dash at the Ponte dell'Ammiraglio and are stopped by a volley", basis: sourced, claim: "030.25" }
+      - { unit: squadre, does: "run off the road into the gardens behind the vanguard", basis: sourced, claim: "030.25" }
+      - { unit: genoese-carabineers, does: "come up with Bixio's leading companies and carry the Ponte dell'Ammiraglio, then the Ponte delle Teste", basis: sourced, claim: "030.25" }
+      - { unit: bixio-companies, does: "carry the two bridges with the Carabineers", basis: sourced, claim: "030.25" }
+      - { unit: oreto-posts, does: "flee from the bridges towards the city", basis: sourced, claim: "030.25" }
+      - { unit: marra-troops, does: "fire into the flank of the Thousand at the Porta Termini with riflemen and two guns from the Porta Sant'Antonino", basis: sourced, claim: "030.27" }
+      - { unit: fleet, does: "a warship in the harbour fires on the Porta Termini", basis: sourced, claim: "030.27" }
+      - { unit: vanguard, does: "pulls down the barricade at the Porta Termini with the Thousand behind it and breaks into the city", basis: sourced, claim: "030.27" }
+      - { unit: vanguard, does: "Tüköry, who led it, falls at the Porta Termini, mortally wounded", basis: sourced, claim: "030.26" }
+      - { unit: thousand-main-body, does: "Garibaldi rides in by the Porta Termini and halts at the Fiera Vecchia at about four in the morning", basis: sourced, claim: "030.28" }
+    decides: >-
+      The bridges and the gate are carried at dawn on 27 May, and Garibaldi is inside the city at the Fiera Vecchia
+      with the Thousand and the squadre.
+  - page: palermo-the-city-rises
+    title: "Palermo: the city rises"
+    opens: >-
+      Garibaldi is at the Fiera Vecchia with the Thousand and the squadre behind the Porta Termini (030.28). Landi's
+      troops hold the Piazza Bologni (030.30), Lanza the Royal Palace (030.34), Cataldo's troops the Quattro Venti
+      and the Vicaria (030.35), the Castellammare garrison its fort by the harbour, and the fleet the roads
+      (030.31); Bonanno's battalions are out near Parco and Monreale (030.35). Marra's men and Follo's posts have
+      fallen back into the town; where they went no source says, and they are drawn from here as part of the
+      Palace troops (reconstruction: the Bourbons inside the walls are held to the Palace district, 030.34).
+    moves:
+      - { unit: thousand-main-body, does: "Garibaldi sets up his headquarters at the Piazza Pretoria, in the centre of the city, and keeps them there", basis: sourced, claim: "030.29" }
+      - { unit: insurgents, does: "the city rises: bells ring, barricades go up, and the people join the Thousand and the squadre in the streets", basis: sourced, claim: "030.30" }
+      - { unit: thousand-main-body, does: "Garibaldi drives Landi's troops from the Piazza Bologni", basis: sourced, claim: "030.30" }
+      - { unit: landi-troops, does: "fall back from the Piazza Bologni to the Royal Palace", basis: sourced, claim: "030.30" }
+      - { unit: fleet, does: "shells the town from shortly after six in the morning of 27 May, with a lull at eight and again from three in the afternoon until dark", basis: sourced, claim: "030.31" }
+      - { unit: castellammare-garrison, does: "shells the town from the fort", basis: sourced, claim: "030.31" }
+      - { unit: palace-troops, does: "the guns at the Palace shell the centre from the other end", basis: sourced, claim: "030.31" }
+      - { unit: palace-troops, does: "by noon of 27 May hold only the Palace district with the Archbishop's palace, while the Mint and the Castellammare hold apart", basis: sourced, claim: "030.34" }
+      - { unit: bonanno-battalions, does: "are called back from near Parco and Monreale and come down the hill to the Palace", basis: sourced, claim: "030.35" }
+      - { unit: cataldo-troops, does: "at dawn on 28 May leave the Quattro Venti and the Vicaria and go round to the Palace", basis: sourced, claim: "030.35" }
+      - { unit: insurgents, does: "about 2,000 prisoners break out of the Vicaria when its guards leave, and many join the insurgents", basis: sourced, claim: "030.36" }
+    decides: >-
+      By 28 May Lanza has drawn his troops in round the Royal Palace, cut off from the harbour and the fleet; the
+      Bourbons hold the Palace district and, apart from it, the Mint and the Castellammare, and the insurgents hold
+      the rest of the city (030.34, 030.35).
+  - page: palermo-the-truce
+    title: "Palermo: the truce"
+    opens: >-
+      The Bourbons hold the Royal Palace and the district round it with the Archbishop's palace, and apart from it
+      the Mint and the Castellammare fort (030.34); the fleet lies in the roads (030.31). The Garibaldini and the
+      insurgents hold the rest of the city, with Garibaldi's headquarters at the Piazza Pretoria (030.29, 030.34).
+      The men of Bergamo face the Cathedral and Sirtori's party the Montalto bastion by the Palace (030.38, 030.39;
+      their places before the attack are a reconstruction from where they attack). Von Mechel's column is on its
+      way back from Corleone (030.42) and Buonopane's battalions are at sea from Naples (030.40); neither is yet in
+      the frame.
+    moves:
+      - { unit: palace-troops, does: "make their strongest effort of the four days on 29 May", basis: sourced, claim: "030.38" }
+      - { unit: bergamo-company, does: "take the Cathedral and make the Archbishop's palace untenable", basis: sourced, claim: "030.38" }
+      - { unit: palace-troops, does: "counter-attack from the Porta Nuova and drive the men of Bergamo back", basis: sourced, claim: "030.38" }
+      - { unit: thousand-main-body, does: "Garibaldi leads a party up and pushes the Bourbons back to the Cathedral, whose east end stays the line", basis: sourced, claim: "030.38" }
+      - { unit: sirtori-party, does: "takes the Montalto gate and bastion by the Palace and holds it (Trevelyan; Thayer puts it on the first day, then says it seems to have fallen on the 29th)", basis: sourced, claim: "030.39" }
+      - { unit: buonopane-battalions, does: "land at the Castellammare and march round outside the town by the English gardens to the Royal Palace; in the night of 29 to 30 May in Trevelyan, Mundy and Thayer, during the truce in delli Franci", basis: sourced, claim: "030.40" }
+      - { unit: mechel-column, does: "camps the night outside the Porta Termini by the Botanical Gardens", basis: sourced, claim: "030.42" }
+      - { unit: palace-troops, does: "on the morning of 30 May Lanza asks for a conference on the British admiral's ship; the firing stops shortly before ten, and an armistice is to begin at noon", basis: sourced, claim: "030.41" }
+      - { unit: mechel-column, does: "as the armistice begins on 30 May forces its way in by the Porta Termini and pushes the Garibaldini back to the Fiera Vecchia; just past noon in Mundy and Trevelyan, in the morning in the Italian article", basis: sourced, claim: "030.42" }
+      - { unit: mechel-column, does: "is ordered by Lanza to halt and holds the Fiera Vecchia under the truce", basis: sourced, claim: "030.43" }
+    decides: >-
+      The truce of 30 May finds the Bourbons held to the Palace district, the Mint, the Castellammare and, newly,
+      the Fiera Vecchia; the rest of the city is Garibaldi's, and the fighting ends in the armistice that the next
+      page carries to the convention of 6 June (030.41, 030.43, 030.53).
+card:
+  site: Palermo, from the Ponte dell'Ammiraglio on the Oreto in by the Porta Termini to the Royal Palace
+  sides:
+    - { name: Garibaldini, family: garibaldi, commanders: ["Giuseppe Garibaldi", "Nino Bixio", "Lajos Tüköry", "Giuseppe La Masa"], strength: "About 750 of the Thousand and rather more than 3,000 squadre (Trevelyan; Thayer the same 750); about 3,000 in all (Garibaldi); the city rose behind them" }
+    - { name: Two Sicilies, family: two-sicilies, commanders: ["Ferdinando Lanza", "Johann Lukas von Mechel"], strength: "16,000 to 20,000 by its chiefs' estimates, without von Mechel's four battalions, and 20,861 by the official count of 23 May (Trevelyan); 24,000 (Cava, delli Franci); about 20,000 (Thayer, Bolton King)", casualties: "208 killed and 562 wounded in the first two days (the Neapolitan official count, in Trevelyan); about 800 wounded shipped out in the armistice (Mundy, Trevelyan)" }
+  outcome: "Garibaldian victory; Lanza's garrison, held to the Palace district and the Castellammare, asks for an armistice on 30 May and gives up the city by the convention of 6 June"

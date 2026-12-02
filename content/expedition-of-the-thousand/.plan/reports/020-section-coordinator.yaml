@@ -1,0 +1,26 @@
+- step: plan
+  task: write-plan
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/020-the-thousand/pages.yaml
+    - content/expedition-of-the-thousand/.plan/020-the-thousand/map.yaml
+    - content/expedition-of-the-thousand/.plan/020-the-thousand/text.yaml
+    - content/expedition-of-the-thousand/.plan/020-the-thousand/battles.yaml
+    - content/expedition-of-the-thousand/.plan/names.yaml
+    - content/expedition-of-the-thousand/.plan/faults/020.yaml
+    - content/expedition-of-the-thousand/.plan/fixes/020.yaml
+  faults: [020-section-coordinator-1]
+  unresolved:
+    - "The map design gives papal-1860 in 020 to quarto-to-talamone alone, but the marsala frame (8.0-14.2 E,
+      36.9-43.2 N) takes in the Papal coast of Lazio. The plan lists it under `bare`; the map architect should
+      add marsala to the zone's 020 pages, or the cartographer narrows the frame."
+  stale: []
+  page_count: "4, as the brief expects (4), plus the phase pages of calatafimi-1860, planned by its own task"
+  add_drop_split: []
+  brief_misfits:
+    - "quarto-to-talamone: 'arms and powder' became 'ammunition, arms and old cannon' (020.4), and the missed
+      ammunition boats are told as the reason for Talamone."
+    - "Zambianchi's column ends after the page's dates (18-20 May); a clause tells it with both authors (020.7)."
+  rests_on_single_disputed_open:
+    single: [salemi]
+    disputed: [quarto-to-talamone, marsala, salemi, calatafimi]

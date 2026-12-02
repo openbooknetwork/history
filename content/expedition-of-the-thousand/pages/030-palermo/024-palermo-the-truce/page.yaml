@@ -1,0 +1,39 @@
+# Written by content/expedition-of-the-thousand/.plans/palermo-1860.mjs. Change it there and run it again.
+title: "Palermo: the truce"
+date: "29 to 30 May 1860"
+when: 1860-05-29
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Thousand (May 1860) (Longmans, 1909), ch. XVI–XVII and App. P."
+  - "G. Garibaldi, Autobiography, tr. A. Werner, vol. 2, 1849–1872 (Smith and Innes, 1889), ch. VIII."
+  - "W. R. Thayer, The Life and Times of Cavour, vol. 2 (Houghton Mifflin, 1911), ch. XXX."
+  - "G. delli Franci, Cronica della campagna d'autunno del 1860 (Naples, 1870), cap. VII."
+  - "R. Mundy, H.M.S. Hannibal at Palermo and Naples (Murray, 1863), ch. X–XII."
+bbox: [13.345, 38.104, 13.386, 38.128]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[13.33, 38.08254], [13.33406, 38.0853], [13.33678, 38.08586], [13.33694, 38.08709], [13.33939, 38.08821], [13.34311, 38.08806], [13.34407, 38.08983], [13.34723, 38.09177], [13.34817, 38.09058], [13.3499, 38.08968], [13.35187, 38.09106], [13.35072, 38.09253], [13.35123, 38.09448], [13.35174, 38.09454], [13.35182, 38.0933], [13.35324, 38.09275], [13.35469, 38.0935], [13.3535, 38.09507], [13.35386, 38.09608], [13.35572, 38.09692], [13.35623, 38.09528], [13.35734, 38.09517], [13.35823, 38.09646], [13.36054, 38.09671], [13.36173, 38.09834], [13.36593, 38.09914], [13.37229, 38.10397], [13.37647, 38.10797], [13.38109, 38.11063]], width: 40, id: oreto, name: The Oreto}
+  units:
+    - {side: garibaldi, type: infantry, at: [13.3586, 38.1143], width: 130, depth: 120, facing: 270, id: thousand-main-body, name: 'Garibaldi’s party, holding the line at the east end of the Cathedral'}
+    - {side: garibaldi, type: infantry, at: [13.359, 38.1165], width: 120, depth: 120, facing: 240, id: bergamo-company, name: 'The men of Bergamo, driven back from the Cathedral'}
+    - {side: garibaldi, type: infantry, at: [13.3562, 38.1085], width: 130, depth: 120, facing: 300, id: sirtori-party, name: 'Giuseppe Sirtori’s party, holding the Montalto gate and bastion'}
+    - {side: garibaldi, type: irregular, at: [13.361, 38.1205], width: 280, depth: 150, facing: 270, id: insurgents, name: 'The people of Palermo at the barricades, and from 28 May many of the 2,000 freed prisoners of the Vicaria'}
+    - {side: garibaldi, type: irregular, at: [13.3632, 38.111], width: 220, depth: 130, facing: 270, id: insurgents, name: 'The people of Palermo at the barricades, and from 28 May many of the 2,000 freed prisoners of the Vicaria'}
+    - {side: two-sicilies, type: infantry, at: [13.3536, 38.1106], width: 280, depth: 160, facing: 90, id: palace-troops, name: 'Lanza’s troops round the Royal Palace, with Landi’s, Bonanno’s and Cataldo’s; the garrison of Palermo 16,000 to 24,000 in all, by author'}
+    - {side: two-sicilies, type: infantry, at: [13.3549, 38.1134], width: 120, depth: 120, facing: 90, id: palace-troops, name: 'Lanza’s troops round the Royal Palace, with Landi’s, Bonanno’s and Cataldo’s; the garrison of Palermo 16,000 to 24,000 in all, by author'}
+    - {side: two-sicilies, type: light, at: [13.35, 38.111], width: 200, depth: 120, facing: 90, id: buonopane-battalions, name: 'Colonel Buonopane’s two battalions of light infantry, landed from Naples'}
+    - {side: two-sicilies, type: infantry, at: [13.3668, 38.1143], width: 160, depth: 120, facing: 270, id: mechel-column, name: 'Von Mechel’s column with Major Bosco, holding the Fiera Vecchia under the truce: four battalions, three or four thousand men (Trevelyan); four battalions, four guns and two squadrons (delli Franci); five or six thousand (Garibaldi)'}
+    - {side: two-sicilies, type: artillery, at: [13.367, 38.124], width: 170, depth: 120, facing: 200, id: castellammare-garrison, name: The garrison and guns of the Castellammare fort}
+    - {side: two-sicilies, type: ships, at: [13.383, 38.1262], width: 400, depth: 130, facing: 270, id: fleet, name: 'The Bourbon warships in the roads, two by delli Franci', count: 2}
+  arrows:
+    - {side: garibaldi, path: [[13.3603, 38.1168], [13.3582, 38.1158], [13.3566, 38.1149]], width: 60, id: bergamo-attack, name: 'The men of Bergamo take the Cathedral, 29 May'}
+    - {side: two-sicilies, path: [[13.353, 38.1122], [13.3552, 38.1146], [13.3578, 38.1155]], width: 60, id: porta-nuova-sortie, name: Lanza’s troops counter-attack from the Porta Nuova and drive the men of Bergamo back}
+    - {side: garibaldi, path: [[13.3598, 38.1093], [13.3574, 38.1087]], width: 50, id: sirtori-attack, name: Sirtori’s party takes the Montalto gate and bastion}
+    - {side: two-sicilies, path: [[13.366, 38.1252], [13.36, 38.1282], [13.3525, 38.13], [13.3484, 38.122], [13.3487, 38.1122]], width: 70, id: buonopane-march, name: Buonopane’s battalions land at the Castellammare and march round outside the town by the English Garden to the Palace}
+    - {side: two-sicilies, path: [[13.373, 38.1112], [13.3713, 38.1128], [13.37, 38.114], [13.3681, 38.1143]], width: 70, id: mechel-entry, name: 'Von Mechel’s column comes in from the Botanical Garden by the Porta Termini, 30 May'}
+  clashes:
+    - {at: [13.3573, 38.1147], size: 80}
+    - {at: [13.3652, 38.1143], size: 90}
+markers: [palermo-the-truce-garibaldi, palermo-the-truce-sirtori, palermo-the-truce-lanza, palermo-the-truce-buonopane, palermo-the-truce-von-mechel, palermo-the-truce-mint]

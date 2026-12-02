@@ -1,0 +1,21 @@
+- step: texts
+  task: review
+  round: 1
+  status: faults
+  changed_files:
+    - content/expedition-of-the-thousand/pages/030-palermo/010-the-feint-and-the-pass/text/en.md
+    - content/expedition-of-the-thousand/pages/030-palermo/020-into-palermo/text/en.md
+    - content/expedition-of-the-thousand/pages/030-palermo/030-the-garrison-sails-away/text/en.md
+    - .winslow/local/reviews/build-expedition-of-the-thousand-3ef5e78b/review-texts-4d6f052e/review-1/write-texts-a7017546.yaml
+  faults: []
+  unresolved: []
+  stale: []
+  pages_with_failures: [the-garrison-sails-away]
+  map_faults:
+    - page: the-feint-and-the-pass
+      says: "The text names Calatafimi, Alcamo, Partinico, the pass of Renda, Monreale and Palermo, and the map labels none of them. Route 1 starts at an unlabelled dot. Palermo itself is not labelled. Capture: .cache/sr030-shots/the-feint-and-the-pass.png"
+    - page: into-palermo
+      says: "The text names the Porta Sant'Antonino, the Mint, the Vicaria prison and the Cathedral, and the page has no markers for them. Capture: .cache/sr030-shots/into-palermo.png"
+    - page: the-garrison-sails-away
+      says: "The text names the forts of Messina and Milazzo, and Augusta, and the map marks only Syracuse (and the Palermo markers). Capture: .cache/sr030-shots/the-garrison-sails-away.png"
+  plan: "No change. The bodies of the-feint-and-the-pass (340 words) and into-palermo (344) are over the soft limit of 300 and close to the hard limit of 350, so the writer has little room."

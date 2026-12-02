@@ -1,0 +1,20 @@
+lnglat: [12.85, 37.89]
+name: "Battle of Calatafimi"
+date: "15 May 1860"
+result: "Garibaldian victory; Landi falls back on Palermo"
+source: https://en.wikipedia.org/wiki/Battle_of_Calatafimi
+default_language: en
+families:
+  garibaldi: { color: "#c62828", color_dark: "#ef5350" }
+  two-sicilies: { color: "#00897b", color_dark: "#4db6ac" }
+sides:
+  - name: "Garibaldini"
+    color: garibaldi
+    commanders: ["Giuseppe Garibaldi", "Nino Bixio"]
+    strength: "Trevelyan: about 1,200 with Sant'Anna's squadre; King: 800 of Garibaldi's own men and 1,500 squadre"
+    casualties: "Trevelyan: thirty killed and over a hundred badly wounded; Abba: more than thirty dead on the hill"
+  - name: "Kingdom of the Two Sicilies"
+    color: two-sicilies
+    commanders: ["Francesco Landi", "Major Sforza"]
+    strength: "Engaged: some 2,000 (Trevelyan, Garibaldi). Landi's whole force: 3,000 (Trevelyan), 3,500 (King), about 4,000 (an eyewitness in Mundy)"
+    casualties: "Trevelyan: probably fewer than Garibaldi's"

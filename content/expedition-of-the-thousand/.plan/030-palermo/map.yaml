@@ -1,0 +1,120 @@
+the-feint-and-the-pass:
+  bbox: [12.75, 37.74, 13.6, 38.2]
+  zones: [two-sicilies-1859]
+  routes:
+    - id: thousand-1860-to-parco
+      family: garibaldi
+      stations: [Calatafimi-Segesta, Alcamo, Partinico, Borgetto, pass of Renda, Altofonte]
+      passage: "Trevelyan, Garibaldi and the Thousand, ch. XV (17 to 22 May); claims 030.1, 030.60, 030.6"
+      basis: reconstruction
+      why: >-
+        Trevelyan names each station, and Thayer and the Italian article give Alcamo, Partinico and Borgetto. The
+        line follows the high road to Renda; the night march from Renda to Altofonte went by a mountain track no
+        source draws, so that leg runs straight over the hills.
+    - id: thousand-1860-feint
+      family: garibaldi
+      stations: [Altofonte, Piana degli Albanesi, the Corleone road south of Piana, Marineo, Misilmeri, Gibilrossa]
+      passage: "Trevelyan, ch. XV and XVI; Garibaldi, Autobiography II, ch. VII (24 to 26 May); claims 030.7, 030.8, 030.11, 030.12, 030.18"
+      basis: reconstruction
+      why: >-
+        The towns are named by Trevelyan and by Garibaldi, who says he followed the Corleone road "for a time" and
+        then turned off to the left. No source says where he turned off, so the bend is placed a few kilometres
+        south of Piana degli Albanesi, and the legs between the towns follow the shortest way over the hills.
+    - id: orsini-1860-corleone
+      family: garibaldi
+      stations: [Piana degli Albanesi, Corleone]
+      passage: "Trevelyan, ch. XV; Garibaldi, Autobiography II, ch. VII; claims 030.8, 030.13"
+      basis: reconstruction
+      why: >-
+        Both name the Corleone road and its end; the line follows the road of today between the two towns. The
+        flight beyond Corleone is not drawn: where the column went after 27 May rests on Trevelyan alone (030.61).
+    - id: mechel-1860-corleone
+      family: two-sicilies
+      stations: [Monreale, the Rebottone heights above Altofonte, Piana degli Albanesi, Corleone]
+      passage: "Trevelyan, ch. XV; delli Franci, Cronica, cap. VII; claims 030.4, 030.7, 030.13"
+      basis: reconstruction
+      why: >-
+        Von Mechel attacks from Monreale on 21 May (030.4). On 24 May Trevelyan has part of his four battalions
+        cross from Monreale over the head waters of the Oreto and climb the Rebottone mountains, above and behind
+        the Cozzo di Crasto, by the Portelle-Puzzilli pass (030.7); no source sends him by the pass of Renda. The
+        point on the Rebottone heights is placed above Altofonte, since no source gives the pass's place. He
+        follows Orsini by Piana and catches him behind Corleone on 27 May (030.13), and the line ends at
+        Corleone, the last place two sources agree on.
+  markers:
+    parco: { name: Altofonte, what: "the Thousand camp above the town on 22 May 1860, about 38.044 N 13.296 E", basis: sourced, rank: 1 }
+    piana-dei-greci: { name: Piana degli Albanesi, what: "the Thousand fall back here and the feint begins, 24 May 1860, about 37.995 N 13.284 E", basis: sourced, rank: 2 }
+    corleone: { name: Corleone, what: "von Mechel catches Orsini's column behind the town, 27 May 1860, about 37.813 N 13.301 E", basis: sourced }
+    marineo: { name: Marineo, what: "the Thousand rest here, morning of 25 May 1860, about 37.951 N 13.415 E", basis: sourced }
+    misilmeri: { name: Misilmeri, what: "the council of war decides to attack Palermo, 26 May 1860, about 38.033 N 13.449 E", basis: sourced, rank: 1 }
+    gibilrossa: { name: Gibilrossa, what: "the pass where La Masa's squadre join and the descent starts, 26 May 1860, about 38.066 N 13.415 E", basis: reconstruction, why: "Trevelyan, App. P, names the convent and the pass of Gibilrossa; the point is the Portella di Gibilrossa, the saddle on the road from Misilmeri to Palermo, where the monument to the Thousand stands.", rank: 2 }
+  unmarked:
+    Alcamo: "passed through on 17 May; a station of the route only"
+    Partinico: "passed through on 18 May; a station of the route only"
+    Borgetto: "Bixio's rearguard bivouac, 18 May; a station of the route only"
+    Renda: "the camp of 18 to 21 May; a station of the route, and the eighth icon would break the limit"
+    Monreale: "von Mechel's base and Pilo's death above it; told in the text, a station of the Bourbon route"
+    Cozzo di Crasto: "the hill above Altofonte where the camp stood; the parco marker carries it"
+    Calatafimi-Segesta: "marked on the page before; the first station of the route"
+    Giuliana and Chiusa Sclafani: "where Trevelyan alone puts von Mechel on 28 May (030.61, disputed)"
+    Palermo: "the goal, in the frame; marked on the next page"
+into-palermo:
+  bbox: [13.33, 38.05, 13.45, 38.135]
+  zones: [two-sicilies-1859]
+  routes:
+    - id: thousand-1860-into-palermo
+      family: garibaldi
+      stations: [Gibilrossa, Ciaculli, La Favara, Scaffa, Ponte dell'Ammiraglio, Porta Termini, Piazza Rivoluzione, Piazza Pretoria]
+      passage: "Trevelyan, Garibaldi and the Thousand, ch. XVI and XVII and App. P; Garibaldi, Autobiography II, ch. VIII; claims 030.22, 030.25, 030.27, 030.28, 030.29"
+      basis: reconstruction
+      why: >-
+        Trevelyan's App. P gives the route by the foot-track from the Gibilrossa pass to the plain, and the claims
+        give each station from Ciaculli to the Piazza Pretoria. The line between the stations follows the old
+        roads of the plain and the Via Garibaldi; no source draws it.
+    - id: mechel-1860-into-palermo
+      family: two-sicilies
+      stations: [Botanical Garden of Palermo, Porta Termini, Piazza Rivoluzione]
+      passage: "Trevelyan, ch. XVII; Mundy, H.M.S. Hannibal at Palermo, ch. XII; delli Franci, Cronica, cap. VII; claim 030.42"
+      basis: reconstruction
+      why: >-
+        The sources agree that the column camped by the Botanical Garden, came in by the Porta Termini and took the
+        Fiera Vecchia (030.42, 030.43); the hour is disputed, the way is not. The line runs the few hundred metres
+        between the three places.
+  markers:
+    ponte-dell-ammiraglio: { name: Ponte dell'Ammiraglio, what: "the vanguard carries the bridge at dawn, 27 May 1860, about 38.109 N 13.377 E", basis: sourced }
+    porta-termini: { name: Porta Termini, what: "the barricade falls and the Thousand break in, 27 May 1860, about 38.114 N 13.370 E", basis: reconstruction, why: "the gate is gone; placed at the east end of the Via Garibaldi, the old strada di Porta Termini, on the line of the city wall.", rank: 2 }
+    fiera-vecchia: { name: Piazza Rivoluzione, what: "Garibaldi's first halt in the city, about 4 a.m., 27 May 1860, about 38.114 N 13.367 E", basis: sourced, rank: 1 }
+    pretorio: { name: Piazza Pretoria, what: "Garibaldi's headquarters through the fighting, 27 May 1860, about 38.116 N 13.362 E", basis: sourced }
+    royal-palace: { name: Royal Palace, what: "Lanza's troops are held round it, 27–30 May 1860, about 38.111 N 13.353 E", basis: sourced }
+    castellammare: { name: Castellammare fort, what: "the fort shells the town, 27–30 May 1860, about 38.124 N 13.367 E", basis: sourced }
+  unmarked:
+    Ciaculli: "a station of the route; the phase pages carry the night march"
+    La Favara: "where the squadre lost their way; a station of the route"
+    Scaffa: "the crossroads where the column came together; a station of the route"
+    Settecannoli: "where the shouting lost the surprise; told in the text and on the phase pages"
+    Ponte delle Teste: "the second bridge, a few hundred metres from the first; told in the text"
+    Porta Sant'Antonino: "the Bourbon flank fire at the Porta Termini; told in the text and on the phase pages"
+    Piazza Bologni: "Landi driven out; told in the text"
+    Palermo Cathedral: "fought for on 29 May; the eighth icon would break the limit, so the phase pages carry it"
+    Archbishop's Palace: "held by the Bourbons with the Palace district; told in the text"
+    Porta Nuova: "the Bourbon counter-attack of 29 May; told in the text and on the phase pages"
+    Montalto bastion: "Sirtori's gain of 29 May, on Trevelyan alone (030.39, single); told in the text"
+    Mint: "one of the Bourbon strongholds; told in the text"
+    Vicaria prison: "the prisoners break out on 28 May; told in the text"
+    Quattro Venti: "Cataldo's troops leave it on 28 May; marked on the next page for the camp of June"
+    Botanical Garden of Palermo: "von Mechel's camp of 29 May; a station of his route"
+    English Garden: "Buonopane's way round to the Palace, its date disputed (030.40); told in the text and left to the phase pages"
+    Gibilrossa: "marked on the page before; the first station of the route"
+the-garrison-sails-away:
+  bbox: [12.3, 36.6, 15.75, 38.35]
+  zones: [garibaldi-sicily-june-1860, two-sicilies-june-1860]
+  markers:
+    castellammare-handover: { name: Castellammare fort, what: "the garrison marches out and the prisoners go free, 19 June 1860, about 38.124 N 13.367 E", basis: sourced, rank: 3 }
+    palermo-harbour: { name: Mole of Palermo, what: "20,000 Bourbon soldiers embark, 7–19 June 1860, about 38.130 N 13.368 E", basis: sourced, rank: 2 }
+    quattro-venti: { name: Quattro Venti, what: "the Bourbon troops camp here to wait for ships, June 1860, about 38.140 N 13.355 E", basis: reconstruction, why: "Trevelyan and Garibaldi name the Quattro Venti and the plain to Monte Pellegrino; the marker stands at the old suburb north-west of the harbour, not at a point any source gives.", rank: 1 }
+    syracuse-fort: { name: Syracuse, what: "its fort still holds for Francis II, June 1860, about 37.059 N 15.293 E", basis: sourced }
+  unmarked:
+    Augusta: "Mundy says it had been evacuated, Bolton King counts it among the forts still held (030.59, disputed); a marker would take one side, so the text gives both"
+    Messina: "inside the Bourbon zone of the north-east tip; marked in section 040"
+    Milazzo: "inside the Bourbon zone of the north-east tip; marked in section 040"
+    Monte Pellegrino: "the plain of the Bourbon camp; the quattro-venti marker carries it"
+    Naples: "where the transports sailed to; off the frame, told in the text"

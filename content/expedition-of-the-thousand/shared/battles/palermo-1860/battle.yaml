@@ -1,0 +1,19 @@
+lnglat: [13.370, 38.114]
+name: "Taking of Palermo"
+date: "27–30 May 1860"
+result: "Garibaldian victory; Lanza's garrison, held to the Palace district and the Castellammare, asks for an armistice on 30 May and gives up the city by the convention of 6 June"
+source: https://it.wikipedia.org/wiki/Insurrezione_di_Palermo_(1860)
+default_language: en
+families:
+  garibaldi: { color: "#c62828", color_dark: "#ef5350" }
+  two-sicilies: { color: "#00897b", color_dark: "#4db6ac" }
+sides:
+  - name: "Garibaldini"
+    color: garibaldi
+    commanders: ["Giuseppe Garibaldi", "Nino Bixio", "Lajos Tüköry", "Giuseppe La Masa"]
+    strength: "About 750 of the Thousand and rather more than 3,000 squadre (Trevelyan; Thayer the same 750); about 3,000 in all (Garibaldi); the city rose behind them"
+  - name: "Two Sicilies"
+    color: two-sicilies
+    commanders: ["Ferdinando Lanza", "Johann Lukas von Mechel"]
+    strength: "16,000 to 20,000 by its chiefs' estimates, without von Mechel's four battalions, and 20,861 by the official count of 23 May (Trevelyan); 24,000 (Cava, delli Franci); about 20,000 (Thayer, Bolton King)"
+    casualties: "208 killed and 562 wounded in the first two days (the Neapolitan official count, in Trevelyan); about 800 wounded shipped out in the armistice (Mundy, Trevelyan)"

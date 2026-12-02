@@ -1,0 +1,20 @@
+lnglat: [13.565, 43.455]
+name: "Battle of Castelfidardo"
+date: "18 September 1860"
+result: "Piedmontese victory; the Papal army breaks up, and Lamoricière reaches Ancona with a few horsemen"
+source: https://en.wikipedia.org/wiki/Battle_of_Castelfidardo
+default_language: en
+images: [castelfidardo-battle-painting-74cc1c]
+families:
+  piedmont-sardinia: { color: "#7d8a2e", color_dark: "#b3c25a" }
+  papal: { color: "#9e9ac8", color_dark: "#c5c2e8" }
+sides:
+  - name: "Piedmont-Sardinia"
+    color: piedmont-sardinia
+    commanders: ["Enrico Cialdini"]
+    strength: "King: 13,000; the official return, after Trevelyan: 16,449 present, 4,880 engaged"
+  - name: "Papal States"
+    color: papal
+    commanders: ["Louis de Lamoricière", "Georges de Pimodan"]
+    strength: "Papal bulletin, after Trevelyan: 6,550 present; Lamoricière: 4,600; King: 5,000"
+    casualties: "Italian staff history: 88 killed, about 400 wounded, about 600 captured"

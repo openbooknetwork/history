@@ -1,0 +1,31 @@
+- step: texts
+  task: check
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/pages/050-across-the-strait/030-naples/text/en.md
+  faults: []
+  unresolved:
+    - "050.2 disputed: the landing, told as dawn on 19 August, or the 20th by one account."
+    - "050.5 disputed: the force that crossed, told as about 3,400 to 4,200 by different counts."
+    - "050.9 disputed: Reggio's garrison, told as about 1,000 or 1,500."
+    - "050.10 disputed: Garibaldian losses at Reggio, told as seven in one count and about 150 in another."
+    - "050.12 disputed: Cosenz's men, told as 1,000 to 1,500; Wikipedia's 1,268 not used."
+    - "050.13 disputed: whether Melendez's men fought two hours, told as disputed."
+    - "050.14 disputed: the men who surrendered at Villa San Giovanni, told as 3,500 or 9,000."
+    - "050.19 disputed: Ghio's army, told as about 10,000 by most counts and 11,000 by one."
+    - "050.24 disputed: the order to fall back to La Cava, told as 4 or 5 September, with no place."
+    - "Round 2 fixes on naples: the train party's count (Elliot 15-20, Forbes 15 and more, Trevelyan packed)
+      dropped; the nearest troops now 'at least two days' march behind' (Trevelyan two days, Forbes 60-70 miles)."
+    - "Page file sources, for the maps: up-calabria's text gives King's 9,000 and the 1911 Britannica's 11,000,
+      and its sources list neither work. Left to the page file's owner, not changed."
+  stale: []
+  turns_on:
+    - "Reggio taken and its castle surrendered on 21 August (050.6): Trevelyan, Forbes, delli Franci, Britannica 1911."
+    - "The landing near Melito unopposed, the ships drawn to the Faro (050.4): Trevelyan, Forbes, Thayer."
+    - "The surrenders at Villa San Giovanni (23 August) and Soveria Mannelli (30 August) without a battle
+      (050.13, 050.18): Trevelyan, Forbes, delli Franci, Thayer, DBI (Cosenz)."
+    - "Francis II leaves Naples for Gaeta on 6 September, the fleet stays (050.25): Trevelyan, Elliot, DBI."
+    - "Garibaldi enters Naples by train on 7 September, received by Liborio Romano (050.27, 050.28): Trevelyan,
+      Forbes, Elliot, King, Thayer, DBI (Romano)."
+  checked: "the-crossing 30, up-calabria 28, naples 22 claims, the Reggio card (2 sides, strengths, losses,
+    date, site), 15 marker notes, 3 page dates"

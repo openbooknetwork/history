@@ -1,0 +1,19 @@
+lnglat: [13.585, 41.207]
+name: "Siege of Gaeta"
+date: "5 November 1860 – 13 February 1861"
+result: "Piedmontese victory; Gaeta capitulates on 13 February 1861 and Francis II goes into exile in Rome"
+source: https://en.wikipedia.org/wiki/Siege_of_Gaeta_(1860%E2%80%931861)
+default_language: en
+images: [gaeta-siege-1861-6c71b9]
+families:
+  piedmont-sardinia: { color: "#7d8a2e", color_dark: "#b3c25a" }
+  two-sicilies: { color: "#00897b", color_dark: "#4db6ac" }
+sides:
+  - name: "Piedmont-Sardinia"
+    color: piedmont-sardinia
+    commanders: ["Enrico Cialdini"]
+  - name: "Kingdom of the Two Sicilies"
+    color: two-sicilies
+    commanders: ["Francis II"]
+    strength: "King: 20,000; Cambridge Modern History: some 10,000"
+    casualties: "Severo: 367 lost to fire and explosions and 144 dead of wounds, 569 wounded, 200 deserted or missing"

@@ -1,0 +1,113 @@
+# map.yaml of section 010 italy-divided. The cartographer and the map auditor read it, by page id.
+# Coordinates in a marker's `what` are for the cartographer and appear in no text. The zones are the map
+# design's; their basis is in map-design.yaml. A marker of a state's capital stands for the state's ruler, as a
+# reconstruction: the claims name the states, not their seats.
+garibaldi-before-1859:
+  bbox: [6.6, 41.3, 13.6, 45.2]
+  zones: []
+  routes:
+    - id: garibaldi-1849-retreat
+      family: garibaldi
+      stations: [Rome, Tivoli, Terni, Todi, Orvieto, Montepulciano, Arezzo, Citerna, San Marino, Cesenatico,
+        Magnavacca, Mandriole]
+      passage: "Trevelyan, Garibaldi's Defence of the Roman Republic, ch. XII The Retreat I (Rome to Arezzo), ch.
+        XIII The Retreat II (Tuscany to San Marino), ch. XIV San Marino and Cesenatico, ch. XV The Death of Anita"
+      basis: sourced
+      why: >-
+        Trevelyan names each station in this order. From Cesenatico the column put to sea in fishing boats, and
+        Garibaldi landed about four miles north of Magnavacca (Trevelyan, ch. XV, note on Bonnet), not in the
+        port; the station Magnavacca stands for that landing, and the leg Cesenatico to Magnavacca runs along the
+        coast by sea. The line between the named stations follows the roads and is drawn for legibility.
+  markers:
+    nice: { name: Nice, what: "Garibaldi's birthplace, 4 July 1807 (010.1); about 43.70 N 7.27 E. In the colour of garibaldi", basis: sourced, rank: 3 }
+    rome-1849: { name: Rome, what: "the Roman Republic's defence, the French beaten at the San Pancrazio gate on 30 April 1849 (010.6); the column left the city on 2 July from under the Porta San Giovanni (010.33), across Rome from the marker; on the Janiculum by the Porta San Pancrazio, about 41.886 N 12.461 E. In the colour of garibaldi", basis: sourced, rank: 5 }
+    san-marino: { name: San Marino, what: "the neutral republic the column reached, end of July 1849 (010.7); about 43.936 N 12.447 E", basis: sourced, rank: 4 }
+    mandriole: { name: Mandriole, what: "the Guiccioli farm where Anita died, 4 August 1849 (010.9, 010.10); about 44.58 N 12.24 E. In the colour of garibaldi", basis: sourced, why: "Trevelyan and Garibaldi's memoirs name the farm at Mandriole; Britannica and the DBI give only the marshes of Comacchio, which take in Mandriole. The note names no second account: the text gives the dispute.", rank: 4 }
+  bare:
+    piedmont-1859: "no claim gives the borders of 1849 (map-design ruling); the page tells a man's life and a march, carried by its route and markers"
+    austria-1859: "as for piedmont-1859: no claim gives the borders of 1849"
+    parma-1859: "as for piedmont-1859: no claim gives the borders of 1849"
+    modena-1859: "as for piedmont-1859: no claim gives the borders of 1849"
+    tuscany-1859: "as for piedmont-1859: no claim gives the borders of 1849"
+    papal-1859: "as for piedmont-1859: the Roman Republic of 1849 held the Pope's land, and no claim draws it"
+    two-sicilies-1859: "as for piedmont-1859: no claim gives the borders of 1849"
+  unmarked:
+    Rio Grande do Sul: "in South America, outside the story's map; told in the text"
+    Montevideo: "in South America, outside the story's map; told in the text"
+    the San Pancrazio: "the gate of the fight of 30 April 1849, under the rome-1849 marker"
+    Tivoli: "a station of the route only"
+    Ravenna: "named in the wording of the dispute over the place of Anita's death; Mandriole is marked"
+    Comacchio: "named in the wording of the dispute over the place of Anita's death; Mandriole is marked"
+italy-in-1859:
+  bbox: [6.0, 37.4, 18.6, 46.8]
+  zones: [piedmont-1859, austria-1859, parma-1859, modena-1859, tuscany-1859, papal-1859, two-sicilies-1859]
+  markers:
+    turin: { name: Turin, what: "Victor Emmanuel's capital, where Cavour heads the government (010.14); about 45.070 N 7.686 E. In the colour of piedmont-sardinia", basis: reconstruction, why: "010.12 and 010.14 name the kingdom and its government; Turin as its seat is inferred, and 010.28 names the city for the treaty of 1860.", rank: 5 }
+    milan: { name: Milan, what: "the capital of Austria's Lombardy under Radetzky's rule (010.12); about 45.464 N 9.190 E. In the colour of austria", basis: sourced, why: "the Cambridge Modern History quote of 010.12 names Milan with Lombardo-Venetia.", rank: 4 }
+    venice: { name: Venice, what: "Venetia, Austria's other Italian province (010.12); about 45.438 N 12.335 E. In the colour of austria", basis: reconstruction, why: "010.12 names Lombardy-Venetia; Venice as the seat of Venetia is inferred, and 010.25 names Venice as staying Austrian.", rank: 3 }
+    florence: { name: Florence, what: "the capital of the Grand Duchy of Tuscany (010.12); about 43.769 N 11.256 E. In the colour of tuscany", basis: reconstruction, why: "010.12 names Tuscany, not its capital; the marker stands on the seat of the Grand Duke.", rank: 3 }
+    rome: { name: Rome, what: "the Pope's capital, ruler of the Papal States (010.12); about 41.902 N 12.453 E. In the colour of papal", basis: reconstruction, why: "010.12 names the Papal States; Rome as the Pope's seat is inferred from 010.7, where the city falls to the French in 1849.", rank: 4 }
+    naples: { name: Naples, what: "the capital of the Two Sicilies; Ferdinand II dies 22 May 1859 (010.15); about 40.852 N 14.268 E. In the colour of two-sicilies", basis: reconstruction, why: "010.12 calls the state the Kingdom of Naples and Sicily; Naples as the king's seat is inferred.", rank: 4 }
+    palermo: { name: Palermo, what: "the chief city of Sicily, the island half of the Two Sicilies (010.12); about 38.116 N 13.361 E. In the colour of two-sicilies", basis: reconstruction, why: "010.12 names the kingdom; Palermo is named in 010.29 for the revolt of April 1860. Marked here so the reader meets the island's city before the revolt.", rank: 3 }
+  unmarked:
+    Plombières: "in the Vosges, north of the story's map; told in the text"
+    Parma: "the duchy is shown by its zone; the city's marker was dropped at the page-list review to keep seven icons"
+    Modena: "the duchy is shown by its zone, as Parma"
+    Lucca: "a clause of history in 010.12 only, inside the tuscany zone"
+    the Romagna: "inside the papal zone; told in the text as land under Austrian sway"
+the-war-of-1859:
+  bbox: [8.2, 44.9, 11.4, 46.1]
+  zones: [piedmont-1859, austria-1859, parma-1859, modena-1859, tuscany-1859, papal-1859, two-sicilies-1859]
+  routes:
+    - id: garibaldi-1859-alps
+      family: garibaldi
+      stations: [Castelletto, Sesto Calende, Varese, San Fermo, Como]
+      passage: "Trevelyan, Garibaldi and the Thousand, ch. V Garibaldi's Alpine Campaign, 1859: the night crossing
+        of the Ticino from Castelletto to Sesto Calende, 22-23 May, then Varese, San Fermo and Como"
+      basis: sourced
+      why: Trevelyan names each station in this order; the line between them follows the roads, drawn for legibility.
+    - id: allies-1859-magenta-solferino
+      family: france
+      stations: [Magenta, Milan, Solferino]
+      passage: "Bolton King, A History of Italian Unity, vol. 2, ch. XXVII The War of 1859: Magenta, the Allies at
+        Milan, Solferino"
+      basis: reconstruction
+      why: >-
+        King gives the battle at Magenta on 4 June, the entry of the two sovereigns into Milan on 8 June and the
+        battle at Solferino on 24 June; the roads between are not traced, so the line joins the three places.
+        The French and the Piedmontese marched together; the route takes France's colour since Napoleon III led
+        the allied army, and the text names both.
+  markers:
+    magenta: { name: Magenta, what: "the French, with the Piedmontese behind them, beat Gyulai, 4 June 1859 (010.19); about 45.465 N 8.884 E. In the colour of france", basis: sourced, rank: 4 }
+    varese: { name: Varese, what: "Garibaldi's Cacciatori beat Urban, May 1859 (010.17; the day is disputed, 010.18); about 45.820 N 8.825 E. In the colour of garibaldi", basis: sourced, rank: 3 }
+    san-fermo: { name: San Fermo, what: "the Cacciatori take the heights above Como, 27 May 1859 (010.17); about 45.809 N 9.044 E. In the colour of garibaldi", basis: sourced, rank: 3 }
+    solferino: { name: Solferino, what: "the French take the heights of Solferino, 24 June 1859 (010.20); under the battle card, about 45.372 N 10.566 E. In the colour of france", basis: sourced, rank: 2 }
+    san-martino: { name: San Martino, what: "the Piedmontese fight Benedek's corps all day, 24 June 1859 (010.20, 010.38); about 45.437 N 10.553 E. In the colour of piedmont-sardinia", basis: sourced, rank: 3 }
+    villafranca: { name: Villafranca, what: "the two emperors meet and agree the peace, July 1859 (010.25; the day is disputed, 010.26); about 45.354 N 10.845 E", basis: sourced, rank: 4 }
+  unmarked:
+    the Ticino: "the river the Austrians crossed on 29 April and Garibaldi on 23 May; on the base map and in the route"
+    Como: "the last station of Garibaldi's route; the town San Fermo opened, told in the text"
+    Milan: "a station of the allied route; its marker was dropped at the page-list review to keep seven icons"
+    Pozzolengo: "in Bolton King's account of the end at San Martino only, a clause of the dispute"
+    the Mincio: "the river the Austrians fell back behind; on the base map"
+    Mantua: "left to Austria at Villafranca; told in the text, shown on the next page by austria-venetia-1859"
+    Peschiera: "as Mantua"
+    Turin: "marked on italy-in-1859; the page's events lie in Lombardy"
+nice-and-savoy:
+  bbox: [5.5, 37.6, 18.6, 46.8]
+  zones: [piedmont-1860, austria-venetia-1859, france-nice-savoy-1860, papal-1860, two-sicilies-1859]
+  markers:
+    florence-plebiscite: { name: Florence, what: "Tuscany votes to join Piedmont, 11-12 March 1860 (010.27); about 43.769 N 11.256 E. In the colour of piedmont-sardinia", basis: reconstruction, why: "010.27 gives a vote of all Tuscany; the marker stands on its capital, marked as the Grand Duke's seat on italy-in-1859.", rank: 4 }
+    bologna: { name: Bologna, what: "Emilia votes to join Piedmont, 11-12 March 1860 (010.27); about 44.494 N 11.343 E. In the colour of piedmont-sardinia", basis: reconstruction, why: "010.27 gives a vote of all Emilia; the marker stands on Bologna, where Bolton King (vol. 2, ch. XXVIII and XXIX) puts the junta and the assembly of the Romagna in 1859.", rank: 3 }
+    nice-1860: { name: Nice, what: "ceded to France by the Treaty of Turin, 24 March 1860 (010.28); about 43.70 N 7.27 E. In the colour of france", basis: sourced, rank: 5 }
+    chambery: { name: Chambéry, what: "Savoy, ceded to France with Nice, 24 March 1860 (010.28); about 45.564 N 5.917 E. In the colour of france", basis: reconstruction, why: "010.28 names Savoy, not a town; the marker stands on Savoy's chief town, which no claim names.", rank: 3 }
+    gancia: { name: Gancia convent, what: "the revolt of 4 April 1860, stormed by the troops (010.29); the church of Santa Maria degli Angeli in the Kalsa of Palermo, about 38.117 N 13.370 E. In the colour of two-sicilies", basis: sourced, why: "010.29 names the Gancia convent in Palermo; its site in the city (the church and the Kalsa) is a locating note no source file of the story gives, and appears in no text.", rank: 5 }
+  unmarked:
+    Turin: "the treaty's name; marked on italy-in-1859"
+    Palermo: "the city of the revolt, under the gancia marker; its own marker was dropped at the page-list review"
+    Carini: "where the bands were beaten on 18 April (010.36); a clause, and the page keeps to the revolt"
+    Tuscany: "shown by the piedmont-1860 zone it joins"
+    Emilia: "shown by the piedmont-1860 zone it joins"
+    Savoy: "shown by the france-nice-savoy-1860 zone"
+    Parma: "inside Emilia; its marker was dropped at the page-list review"
+    Modena: "inside Emilia, as Parma"

@@ -1,0 +1,24 @@
+- id: 050-map-auditor-2
+  severity: wrong
+  file: content/expedition-of-the-thousand/.plan/050-across-the-strait/map.yaml
+  field: naples.bare
+  replaces: value
+  old: "papal-1860 alone"
+  new: "papal-1860, and two-sicilies-calabria-lost-1860: \"The land it colours on up-calabria that no zone of this page holds is Apulia and the Abruzzi. The map design leaves them bare from September to November 1860, where no claim says who held them (map-design.yaml, notes; garibaldi-south-1860 and two-sicilies-north-1860, basis).\""
+  source: "content/expedition-of-the-thousand/.plan/map-design.yaml, notes"
+  kind: plan
+  introduced: plan
+  owner: section-coordinator
+  state: fixed
+- id: 050-map-auditor-3
+  severity: taste
+  file: content/expedition-of-the-thousand/.plan/050-across-the-strait/map.yaml
+  field: up-calabria.unmarked, naples.unmarked
+  replaces: clause
+  old: ""
+  new: "up-calabria: Calabria: \"a region, which the zone garibaldi-calabria-1860 shows; not a place to mark.\" Naples: \"outside the frame: where Vial sails and toward which the Bourbon force falls back; marked on naples.\" naples: Capua: \"named only in the account of the zones, as land the king's zone keeps; the page's text does not tell of it, and 060 marks it where it is fought for.\""
+  source: "node scripts/plan-check.mjs notes"
+  kind: plan
+  introduced: plan
+  owner: section-coordinator
+  state: fixed

@@ -1,0 +1,313 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+extent: [5.3, 36.3, 18.8, 47.1]
+land: ["Italy", "France", "Vatican"]
+countries: ["Italy", "France", "Vatican", "San Marino", "Monaco", "Switzerland", "Liechtenstein", "Austria",
+  "Germany", "Slovenia", "Croatia", "Hungary", "Bosnia and Herz.", "Montenegro", "Albania", "Malta", "Tunisia",
+  "Algeria"]
+max_zoom: 16
+families:
+  - id: garibaldi
+    state: "Garibaldi's volunteers, the Thousand and the Garibaldini, and the land his dictatorship held in Victor Emmanuel's name, 1860."
+    priority: 0
+    color: "#c62828"
+    color_dark: "#ef5350"
+    aliases: ["garibaldini", "thousand", "cacciatori"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: two-sicilies
+    state: "The Kingdom of the Two Sicilies under the Bourbons, its army and its fleet."
+    priority: 1
+    color: "#00897b"
+    color_dark: "#4db6ac"
+    pattern: cross
+    aliases: ["bourbon", "naples"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: france
+    state: "France under Napoleon III, its army in 1849 and 1859, and Nice and Savoy from 1860."
+    priority: 1
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    sections: ["010", "020"]
+  - id: piedmont-sardinia
+    state: "Piedmont-Sardinia, the kingdom of Victor Emmanuel II, and the Kingdom of Italy it becomes on 17 March 1861."
+    priority: 2
+    color: "#7d8a2e"
+    color_dark: "#b3c25a"
+    aliases: ["piedmont", "sardinia", "italy"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: austria
+    state: "The Austrian Empire: Lombardy-Venetia to 1859, Venetia after it, and its army."
+    priority: 3
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    sections: ["010", "020", "060"]
+  - id: papal
+    state: "The Papal States of Pius IX and the Papal army."
+    priority: 3
+    color: "#9e9ac8"
+    color_dark: "#c5c2e8"
+    pattern: cross
+    aliases: ["papal-states"]
+    sections: ["010", "020", "060"]
+  - id: tuscany
+    state: "The Grand Duchy of Tuscany, with Lucca, until 1860."
+    priority: 3
+    color: "#00897b"
+    color_dark: "#4db6ac"
+    sections: ["010"]
+  - id: parma
+    state: "The Duchy of Parma, until 1860."
+    priority: 3
+    color: "#f06292"
+    color_dark: "#f8a5c2"
+    pattern: dots
+    sections: ["010"]
+  - id: modena
+    state: "The Duchy of Modena, until 1860."
+    priority: 3
+    color: "#6a1b9a"
+    color_dark: "#b07cd0"
+    pattern: hatch
+    sections: ["010"]
+  - id: sicilians
+    state: "The Sicilian squadre and the risings of the island, on routes and battle plans only."
+    priority: 4
+    color: "#e67e22"
+    color_dark: "#f5a35c"
+    pattern: hatch
+    aliases: ["squadre", "picciotti"]
+    sections: ["020", "030", "040"]
+  - id: britain
+    state: "Britain and its warships at Marsala and Palermo, on markers and routes only."
+    priority: 4
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    pattern: hatch
+    sections: ["020", "030"]
+zones:
+  # Italy of 1849 to 1859, the seven states of 010.12.
+  - id: piedmont-1859
+    family: piedmont-sardinia
+    land: "The Kingdom of Sardinia as it stood from 1815 to 1859: Piedmont, Liguria with Genoa, Savoy, Nice and the island of Sardinia."
+    years: "1849 to July 1859"
+    basis: "By states: the claim names the kingdom, and its edges are its frontiers of 1815 with France, Switzerland, Lombardy-Venetia and Parma."
+    claims: ["010.12"]
+    reconstruction: "false"
+    sections: ["010"]
+    pages: { "010": ["italy-in-1859", "the-war-of-1859"] }
+  - id: austria-1859
+    family: austria
+    land: "Lombardy-Venetia, Austria's kingdom in northern Italy, from the Ticino to Friuli."
+    years: "1849 to July 1859"
+    basis: "By states: the claim names Lombardy-Venetia, and its edges are its frontiers of 1815."
+    claims: ["010.12"]
+    reconstruction: "false"
+    sections: ["010"]
+    pages: { "010": ["italy-in-1859", "the-war-of-1859"] }
+  - id: parma-1859
+    family: parma
+    land: "The Duchy of Parma, with Piacenza."
+    years: "1849 to 1859"
+    basis: "By states: the claim names the duchy, and its edges are its frontiers of 1815."
+    claims: ["010.12"]
+    reconstruction: "false"
+    sections: ["010"]
+    pages: { "010": ["italy-in-1859", "the-war-of-1859"] }
+  - id: modena-1859
+    family: modena
+    land: "The Duchy of Modena, between Parma, Tuscany and the Papal Romagna."
+    years: "1849 to 1859"
+    basis: "By states: the claim names the duchy, and its edges are its frontiers of 1815."
+    claims: ["010.12"]
+    reconstruction: "false"
+    sections: ["010"]
+    pages: { "010": ["italy-in-1859", "the-war-of-1859"] }
+  - id: tuscany-1859
+    family: tuscany
+    land: "The Grand Duchy of Tuscany, with Lucca."
+    years: "1849 to 1859"
+    basis: "By states: the claim names Tuscany and says Lucca passed to it; its edges are its frontiers of 1815 with Lucca inside."
+    claims: ["010.12"]
+    reconstruction: "false"
+    sections: ["010"]
+    pages: { "010": ["italy-in-1859", "the-war-of-1859"] }
+  - id: papal-1859
+    family: papal
+    land: "The Papal States from the Po to the Neapolitan frontier: the Romagna, the Marches, Umbria and Lazio with Rome."
+    years: "1849 to 1859"
+    basis: "By states: the claim names the Papal States and the Romagna, and the edges are their frontiers of 1815."
+    claims: ["010.12"]
+    reconstruction: "false"
+    sections: ["010"]
+    pages: { "010": ["italy-in-1859", "the-war-of-1859"] }
+  - id: two-sicilies-1859
+    family: two-sicilies
+    land: "The Kingdom of the Two Sicilies: the mainland south of the Papal States, and the island of Sicily."
+    years: "1849 to early June 1860"
+    basis: "By states: the claim names the kingdom; its one land edge is the frontier of 1815 with the Papal States."
+    claims: ["010.12"]
+    reconstruction: "false"
+    sections: ["010", "020", "030"]
+    pages: { "010": ["italy-in-1859", "the-war-of-1859", "nice-and-savoy"], "030": ["the-feint-and-the-pass", "into-palermo"] }
+  # The north after Villafranca, the unions and the Treaty of Turin.
+  - id: piedmont-1860
+    family: piedmont-sardinia
+    land: "Piedmont-Sardinia after the unions of March 1860: Piedmont, Liguria and Sardinia, Lombardy without Mantua and Peschiera, Parma, Modena, the Romagna and Tuscany, without Nice and Savoy."
+    years: "March to September 1860"
+    basis: "By provinces, with no line: Lombardy less Mantua and Peschiera by Villafranca (010.25); Tuscany and Emilia by the votes and decrees of March 1860 (010.27, 010.37); Nice and Savoy left out by the Treaty of Turin (010.28). That Emilia takes in the Romagna is inferred: the claims name Emilia and not its parts."
+    claims: ["010.25", "010.27", "010.28", "010.37"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060"]
+    pages: { "010": ["nice-and-savoy"], "060": ["the-marches"] }
+  - id: austria-venetia-1859
+    family: austria
+    land: "Venetia, with the fortresses of Mantua and Peschiera on the Mincio, left to Austria at Villafranca."
+    years: "from July 1859, and still in 1862"
+    basis: "By provinces: Venetia and the two fortresses (010.25). The edge round Mantua and Peschiera is inferred from the line of the Mincio; no claim gives it."
+    claims: ["010.25"]
+    reconstruction: "true"
+    sections: ["010", "020", "060"]
+    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone"], "060": ["the-marches", "capua-and-caprera", "gaeta", "after-the-thousand"] }
+  - id: france-nice-savoy-1860
+    family: france
+    land: "Nice and Savoy, ceded by Piedmont-Sardinia to France."
+    years: "from 24 March 1860"
+    basis: "By provinces, as the Treaty of Turin names them (010.28). No claim gives the new frontier above Nice, so the zone keeps to France's frontier of today, and the text says nothing of the line."
+    claims: ["010.28"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone"] }
+  - id: papal-1860
+    family: papal
+    land: "The Papal States without the Romagna: the Marches, Umbria and Lazio with Rome."
+    years: "March to September 1860"
+    basis: "Inferred: the Romagna went with Emilia to Piedmont (010.27, which names Emilia and not its parts); the other edges are the frontiers of 1815."
+    claims: ["010.27"]
+    reconstruction: "true"
+    sections: ["010", "020", "060"]
+    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone"], "060": ["the-marches"] }
+  # Sicily won, June to August 1860.
+  - id: garibaldi-sicily-june-1860
+    family: garibaldi
+    land: "Sicily without its north-east tip, the land from Milazzo to Messina and the Faro."
+    years: "June to July 1860"
+    basis: "The sources list the forts the Bourbons kept (030.59: Messina, Syracuse and Milazzo, with Augusta disputed) and put Clary's army at Messina and Bosco's at Milazzo (040.28, 040.29); the edge of the tip is inferred. The forts of Syracuse and Augusta are markers, not cut out of the zone."
+    claims: ["030.59", "040.3", "040.28", "040.29"]
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["the-garrison-sails-away"], "040": ["reinforcements", "milazzo"] }
+  - id: two-sicilies-june-1860
+    family: two-sicilies
+    land: "The mainland kingdom, and in Sicily the north-east tip from Milazzo to Messina and the Faro."
+    years: "June to July 1860"
+    basis: "The same edge as garibaldi-sicily-june-1860, inferred from the forts and armies of 030.59, 040.28 and 040.29; the mainland keeps its frontier of 1815."
+    claims: ["030.59", "040.28", "040.29"]
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["the-garrison-sails-away"], "040": ["reinforcements", "milazzo"] }
+  - id: garibaldi-sicily-1860
+    family: garibaldi
+    land: "All Sicily; the citadel of Messina, still Bourbon, is a marker."
+    years: "late July to August 1860"
+    basis: "By the island: after Milazzo and the convention of Messina only the citadel stayed Bourbon (040.20, 040.27). The edge is the sea."
+    claims: ["040.20", "040.27"]
+    reconstruction: "false"
+    sections: ["040", "050"]
+    pages: { "040": ["messina-and-the-king", "bronte-and-the-strait"], "050": ["the-crossing"] }
+  - id: two-sicilies-mainland-1860
+    family: two-sicilies
+    land: "The mainland kingdom, from the Papal frontier to the Strait of Messina."
+    years: "late July to August 1860"
+    basis: "By states: the kingdom less Sicily (040.20, 040.27); its land edge is the frontier of 1815."
+    claims: ["040.20", "040.27"]
+    reconstruction: "false"
+    sections: ["040", "050"]
+    pages: { "040": ["messina-and-the-king", "bronte-and-the-strait"], "050": ["the-crossing"] }
+  # The mainland, August to November 1860.
+  - id: garibaldi-calabria-1860
+    family: garibaldi
+    land: "Sicily and the Calabrias, to the border of the Basilicata."
+    years: "late August to early September 1860"
+    basis: "Inferred from the surrenders: Reggio (050.6), the forts of the Strait (050.15), Vial's army gone from Monteleone (050.16) and Ghio's at Soveria Mannelli (050.18), and Garibaldi out of Calabria on 2 September (050.22). The edge is the old border of the Calabrian provinces; no claim draws it."
+    claims: ["050.6", "050.15", "050.16", "050.18", "050.22"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["up-calabria"] }
+  - id: two-sicilies-calabria-lost-1860
+    family: two-sicilies
+    land: "The mainland kingdom without the Calabrias."
+    years: "late August to early September 1860"
+    basis: "The same edge as garibaldi-calabria-1860, inferred; the force at Salerno is still the king's (050.24)."
+    claims: ["050.18", "050.22", "050.24"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["up-calabria"] }
+  - id: garibaldi-south-1860
+    family: garibaldi
+    land: "Sicily and the mainland from Calabria to Naples and the Volturno: the Calabrias, the Basilicata, Salerno and Naples."
+    years: "September to early November 1860"
+    basis: "Inferred: Naples and Salerno are Garibaldi's from 6 and 7 September (050.26, 050.27), he crosses the Basilicata (050.22), and his line runs on the Volturno (060.17). Apulia and the Abruzzi are named in no claim and are left out of every zone of these months."
+    claims: ["050.22", "050.26", "050.27", "060.17"]
+    reconstruction: "true"
+    sections: ["050", "060"]
+    pages: { "050": ["naples"], "060": ["the-marches", "the-volturno", "near-teano"] }
+  - id: two-sicilies-north-1860
+    family: two-sicilies
+    land: "The land Francis II still held behind the Volturno and the Garigliano: Capua, Gaeta and the north of the Terra di Lavoro, with the Molise."
+    years: "September to early November 1860"
+    basis: "Inferred: the Bourbon army holds Capua and attacks from it (060.13, 060.18), the king's council sits at Gaeta (060.18), and loyalists rise round Isernia in the Molise (060.33). The line of the Volturno is sourced; the edge from it to the Molise is not. The Abruzzi, risen against the king (060.12), are left out."
+    claims: ["060.12", "060.13", "060.17", "060.18", "060.33"]
+    reconstruction: "true"
+    sections: ["050", "060"]
+    pages: { "050": ["naples"], "060": ["the-marches", "the-volturno", "near-teano"] }
+  - id: piedmont-marches-1860
+    family: piedmont-sardinia
+    land: "Piedmont-Sardinia with the Marches and Umbria, taken from the Pope in September 1860."
+    years: "late September to early November 1860"
+    basis: "By provinces, with no line: Cialdini takes Pesaro, Loreto and Ancona, Della Rocca Perugia (060.1, 060.2, 060.5, 060.10, 060.11). The edge with the land left to the Pope is inferred from these places."
+    claims: ["060.1", "060.2", "060.5", "060.10", "060.11"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["near-teano"] }
+  - id: papal-rome-1860
+    family: papal
+    land: "Rome and Lazio, the land left to the Pope once the Marches and Umbria were taken."
+    years: "late September 1860 to September 1870"
+    basis: "Inferred: what is left of the Papal States after the Marches and Umbria (060.5, 060.11); Rome is still the Pope's in 1861 and falls in 1870 (060.50, 060.54). No claim gives the edge."
+    claims: ["060.5", "060.11", "060.50", "060.54"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["near-teano", "capua-and-caprera", "gaeta", "after-the-thousand"] }
+  # The south under Victor Emmanuel, and the Kingdom of Italy.
+  - id: piedmont-south-1860
+    family: piedmont-sardinia
+    land: "Piedmont-Sardinia with the Marches, Umbria and the whole south, Sicily and the mainland, which the plebiscites joined to it."
+    years: "November 1860 to March 1861"
+    basis: "By states: the south votes for union on 21 October (060.35, 060.36) and Garibaldi lays down the dictatorship on 8 November (060.44); Capua falls and the Bourbons fall back on Gaeta (060.40, 060.42). The edge with Lazio is inferred, as in papal-rome-1860."
+    claims: ["060.35", "060.36", "060.40", "060.42", "060.44"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["capua-and-caprera", "gaeta"] }
+  - id: italy-1861
+    same_as: piedmont-south-1860
+    family: piedmont-sardinia
+    years: "from 17 March 1861"
+    claims: ["060.52"]
+    sections: ["060"]
+    pages: { "060": ["after-the-thousand"] }
+  - id: two-sicilies-gaeta-1860
+    family: two-sicilies
+    land: "Gaeta, its fortress and its promontory, where Francis II held out."
+    years: "November 1860 to 13 February 1861"
+    basis: "By the place: the Bourbons fall back on Gaeta and are besieged there from 5 November until it capitulates (060.42, 060.47, 060.49). The edge of the besieged ground is inferred. Civitella del Tronto and the citadel of Messina are markers."
+    claims: ["060.42", "060.47", "060.49"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["capua-and-caprera", "gaeta"] }
+notes: "The box holds every place of the story, from Savoy and the Valtellina to the south of Sicily and from Chambéry to the heel of Apulia, with Sardinia, Caprera and Corsica. The zones are clipped to Italy, France and the Vatican: France for Savoy and Nice, the Vatican as part of the Papal States. San Marino is left out of the land, so it shows as the separate republic it was. A state's zone is cut in stages, one zone for each stage, so each page shows one zone of each family and no zone is cut on a page where its cutter is not. Garibaldi's land has a family of its own, though he held it in Victor Emmanuel's name (040.8), since the story turns on the difference until 8 November 1860. The garibaldi-before-1859 page (1849) has no zones: no claim gives the borders of 1849, and its routes and markers carry it. Austria's lands outside Lombardy-Venetia (the Trentino, Trieste) are named in no claim and are left bare, as are Apulia and the Abruzzi from September to November 1860, where no claim says who held them. Tuscany and the Two Sicilies keep the colours they have in napoleonic-wars, plain and crossed; so do France, Austria, the Papal States, Parma and Piedmont-Sardinia, the last without its pattern there, since it is the largest zone of most pages. Britain keeps its colour and takes a hatch, which sets it apart from the plain red of Garibaldi's men. The story keeps no tally."
+read:
+  "010": "0a36c23a9da98facd75b6e37b38c273258f3605366cefe03f4202230d4e24739"
+  "020": "68b7ae6304b19cb16cb0173c92137872dbe62601dacd8ade84c8fd87f9b5de80"
+  "030": "a41d8a31b13fd60215f74394d928f73e397037ee5b2902d1ea31ff6013376e4d"
+  "040": "e84eebc1f1aa144e1769b59eeec3979d7a0678b6eaa1e9e1f511bd3d79b50e52"
+  "050": "d5c6eb92ab9d092e2322c696768e19ce3049db4800b7dcb56c36ca54a89d9e4b"
+  "060": "a24e6b4fadcbf5374fc53dc787c3466cd18a8f824a5b3181cb9a0020926a42b1"

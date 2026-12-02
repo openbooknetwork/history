@@ -1,0 +1,20 @@
+- step: plan
+  task: write-battle-plan
+  status: pass
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/020-the-thousand/battles/calatafimi-1860.yaml
+    - content/expedition-of-the-thousand/.plan/020-the-thousand/pages.yaml
+    - content/expedition-of-the-thousand/shared/battles/calatafimi-1860/battle.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  faults: []
+  unresolved: []
+  phases:
+    - "calatafimi-the-two-hills: 1 of 7 moves reconstruction (the Bourbon front line's first place)"
+    - "calatafimi-the-valley: all sourced"
+    - "calatafimi-the-terraces: all sourced"
+    - "calatafimi-the-summit: 1 of 7 moves reconstruction (Bixio's battalion in the last charge)"
+  figures_disputed:
+    - "strengths on the field (020.21), Landi's whole force (020.20), the squadre who fought (020.25), losses (020.31)"
+  unknown: ["the width of the front", "the strength of each unit but Sant'Anna's band, the two Bourbon guns and Landi's reserve"]
+  plan_changes:
+    - "The research tells six phases; the plan has four, by the cloud ruling in decisions.md."

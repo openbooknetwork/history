@@ -1,0 +1,142 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+quarto-to-talamone:
+  bbox: [8.4, 41.9, 12.6, 44.8]
+  zones: [piedmont-1860, france-nice-savoy-1860, austria-venetia-1859, papal-1860, two-sicilies-1859]
+  routes:
+    - id: thousand-1860-quarto-talamone
+      family: garibaldi
+      stations: [Quarto, Genoa, Talamone]
+      passage: "Trevelyan, Garibaldi and the Thousand, ch. XI, lines 10715-11138; Abba, Da Quarto al Faro, entries of 5 and 7 May, lines 428-760"
+      basis: reconstruction
+      why: >-
+        The two ends are sourced (020.1, 020.4): boarded off Quarto at dawn on 6 May, anchored off Talamone a
+        little after nine on 7 May. Trevelyan has the ships pass the ammunition boats unseen "probably close off
+        Genoa", so the line runs past Genoa first; from there down the Ligurian and Tuscan coast, which he names
+        (the Maremma), and no track at sea is given.
+    - id: thousand-1860-santo-stefano
+      family: garibaldi
+      stations: [Talamone, Porto Santo Stefano]
+      passage: "Trevelyan, ch. XII, lines 11640-11665; Garibaldi, Autobiography vol. 2, ch. III, lines 6435-6530"
+      basis: reconstruction
+      why: >-
+        Both ends are sourced (020.5): on 9 May the steamers "sailed across the gulf" to Porto Santo Stefano.
+        The line crosses the gulf between the Argentario and the mainland; no track is given.
+    - id: zambianchi-1860
+      family: garibaldi
+      stations: [Talamone, Scansano, Pitigliano, Grotte di Castro]
+      passage: "Trevelyan, ch. XII, lines 11400-11450; Bolton King, A History of Italian Unity vol. 2, ch. XXXI, lines 6774-6810"
+      basis: reconstruction
+      why: >-
+        Trevelyan gives the stations: up country to Scansano and Pitigliano, then over the Papal frontier on the
+        night of 18-19 May as far as Grotte di Castro. King puts the crossing on 20 May and the attack near
+        Acquapendente (020.7, disputed), so the line stops at Grotte di Castro, Trevelyan's town, and the text
+        gives both. The roads between are not given. The column's march is after the page's dates: the route
+        shows where it was sent, and the text tells what came of it in a clause.
+  markers:
+    genoa: { name: Genoa, what: "the port where the volunteers gathered and from which they left for Quarto on the evening of 5 May; about 44.41 N 8.93 E. In the piedmont-sardinia colour", basis: sourced }
+    quarto: { name: Quarto dei Mille, what: "the shore by the Villa Spinola where the volunteers were rowed out on the night of 5-6 May and boarded the Piemonte and Lombardo at dawn; the rock of the embarkation, about 44.39 N 9.01 E. In the garibaldi colour", basis: sourced, rank: 2 }
+    talamone: { name: Talamone, what: "the small Tuscan port where the steamers anchored on 7 May and stayed until the morning of 9 May; about 42.56 N 11.13 E. In the garibaldi colour", basis: sourced, rank: 2 }
+    orbetello: { name: Orbetello, what: "the fortress whose commandant, Lieutenant-Colonel Giorgini, let the Thousand take ammunition, arms and old cannon from its stores, 7-8 May; about 42.44 N 11.21 E. In the piedmont-sardinia colour", basis: sourced }
+    porto-santo-stefano: { name: Porto Santo Stefano, what: "where the steamers took coal from the government store on 9 May and sailed for Sicily in the afternoon; about 42.44 N 11.12 E. In the garibaldi colour", basis: sourced }
+  unmarked:
+    Grotte di Castro: "the end of Zambianchi's route, where Trevelyan sets the skirmish with the Papal gendarmes; it falls after the page's dates and is told in a clause."
+    Acquapendente: "King's place for the attack on Zambianchi (020.7); named in the clause that gives the dispute."
+    Livorno: "where the Tuscan volunteers of Zambianchi's column came from (020.6); it changes nothing on the map."
+    the Maremma: "the coast the steamers passed on 7 May; a name in the text only."
+    Tuscany: "the grand duchy joined to Piedmont-Sardinia in March 1860; its land is coloured by piedmont-1860, and a marker would add nothing."
+marsala:
+  bbox: [8.0, 36.9, 14.2, 43.2]
+  zones: [piedmont-1860, two-sicilies-1859]
+  bare:
+    papal-1860: "the Papal coast of Lazio falls in the frame, but the map design gives papal-1860 in section 020 to quarto-to-talamone alone; the voyage keeps to the open sea west of it. Raised in the report for the map architect."
+    austria-venetia-1859: "a phone's frame takes in a corner of Venetia, but the map design gives the zone in section 020 to quarto-to-talamone alone; nothing of the page happens there. Raised in the report for the map architect."
+    france-nice-savoy-1860: "a phone's frame takes in the coast of Nice, but the map design gives the zone in section 020 to quarto-to-talamone alone; nothing of the page happens there. Raised in the report for the map architect."
+  routes:
+    - id: thousand-1860-voyage
+      family: garibaldi
+      stations: [Porto Santo Stefano, Marettimo, Marsala]
+      passage: "Trevelyan, ch. XII, lines 11660-11776, and ch. XIII, lines 11777-12330; Garibaldi, Autobiography vol. 2, ch. III, lines 6586-6640"
+      basis: reconstruction
+      why: >-
+        The ends are sourced (020.5, 020.8). Trevelyan has the ships steer for the north-west corner of Sicily,
+        away from the usual routes, and sight Marettimo, the outermost of the Egadi; Garibaldi has the head
+        pointing to Marettimo. The track at sea between is not given, so the line runs straight from Porto Santo
+        Stefano to Marettimo, then round to Marsala.
+    - id: britain-1860-argus-intrepid
+      family: britain
+      stations: [Palermo, Marsala]
+      passage: "Trevelyan, ch. XIII, lines 12240-12250"
+      basis: reconstruction
+      why: >-
+        Both ends are sourced (020.10): HMS Argus and Intrepid left the squadron at Palermo at nightfall on 10 May
+        and reached Marsala at ten the next morning. The track round the west of the island is not given; the
+        line keeps to the sea off the north-west coast.
+  markers:
+    marsala: { name: Marsala, what: "the harbour where the Thousand landed on 11 May, the Piemonte inside the mole and the Lombardo aground at the mouth, with HMS Argus and Intrepid at anchor well outside the port; about 37.79 N 12.43 E. In the garibaldi colour", basis: sourced }
+  unmarked:
+    Palermo: "the start of the British ships' route; the base map names the city, and section 030 marks it for its own events."
+    Marettimo: "a station of the voyage only, the island the ships steered for."
+    Genoa: "the voyage's start was told on the page before; this page's route begins at Porto Santo Stefano."
+    Porto Santo Stefano: "the start of the voyage, marked on the page before; the route begins there."
+salemi:
+  bbox: [12.3, 37.65, 13.1, 38.05]
+  zones: [two-sicilies-1859]
+  routes:
+    - id: thousand-1860-salemi
+      family: garibaldi
+      stations: [Marsala, Rampagallo, Salemi]
+      passage: "Trevelyan, ch. XIII, lines 12709-12839; Garibaldi, Autobiography vol. 2, ch. III, lines 6725-6760; Abba, entries of 12 and 13 May, lines 1442-1737"
+      basis: reconstruction
+      why: >-
+        The stations are sourced (020.13): out of Marsala at dawn on 12 May, the night at the farm of Rampagallo
+        (Garibaldi's farm of Mistretta), into Salemi on 13 May. Where Rampagallo lies is not given beyond "on the
+        way", so the station stands on the road from Marsala to Salemi, about half way; the road itself is not
+        given.
+    - id: landi-1860-calatafimi
+      family: two-sicilies
+      stations: [Alcamo, Calatafimi]
+      passage: "Trevelyan, ch. XIII, lines 12815-12825; the Dizionario Biografico, \"Landi, Francesco\""
+      basis: reconstruction
+      why: >-
+        Trevelyan has Landi march from Alcamo to Calatafimi on the morning of 13 May (020.19); both ends are
+        sourced and the road between is not given.
+  markers:
+    salemi: { name: Salemi, what: "the hill town the Thousand entered on 13 May, where Garibaldi took the dictatorship of Sicily in Victor Emmanuel's name on 14 May and the squadre came in; about 37.82 N 12.80 E. In the garibaldi colour", basis: sourced, rank: 2 }
+    calatafimi-landi: { name: Calatafimi, what: "the town where Landi's column arrived on 13 May, was joined by two more battalions and waited until the 15th; about 37.92 N 12.86 E. In the two-sicilies colour", basis: sourced }
+  unmarked:
+    Marsala: "the start of the march; marked on the page before for the landing."
+    Rampagallo: "the farm where the Thousand camped on 12 May and, in Trevelyan, the first squadre joined; a station of the route, since the claims do not place it."
+    Alcamo: "Baron Sant'Anna's town and the start of Landi's route; a name in the text and a station only."
+calatafimi:
+  bbox: [12.76, 37.84, 12.92, 37.94]
+  zones: [two-sicilies-1859]
+  routes:
+    - id: thousand-1860-vita
+      family: garibaldi
+      stations: [Salemi, Vita, Pietralunga]
+      passage: "Trevelyan, ch. XIV, lines 13126-13300; Abba, entry of 15 May, lines 1791-1866; Garibaldi, Autobiography vol. 2, ch. IV, lines 6764-6800"
+      basis: reconstruction
+      why: >-
+        The stations are sourced (020.23): by the high road through Vita, the guns left on the road beyond it,
+        and a foot-track up the north face of the Pietralunga. The road is not drawn from a source; the line
+        follows the high road from Salemi to Vita and turns up the hill. The day is disputed (Trevelyan and Abba
+        15 May, Garibaldi Vita on the 14th), and the route carries no date.
+    - id: landi-1860-retreat
+      family: two-sicilies
+      stations: [Calatafimi, Alcamo]
+      passage: "Trevelyan, ch. XIV, lines 13680-13720; the Dizionario Biografico, \"Landi, Francesco\""
+      basis: reconstruction
+      why: >-
+        Landi left Calatafimi in the night of 15-16 May and reached Palermo at dawn on 17 May (020.30);
+        Trevelyan has his men pass by Partinico and Montelepre. The frame holds only the first stretch, so the
+        route runs out of the frame toward Alcamo, on the road to Palermo; the rest is told in the text and the
+        march from Calatafimi to Palermo is drawn by section 030 for the Thousand.
+  markers:
+    vita: { name: Vita, what: "the village the Thousand passed through on the high road from Salemi, the guns left on the road beyond it; about 37.87 N 12.83 E. In the garibaldi colour", basis: sourced }
+    pietralunga: { name: Pietralunga, what: "the hill facing the Pianto Romano across a short deep valley, where the Thousand drew up in their companies on the morning of 15 May; 37.8827 N 12.8335 E, as the Battaglia di Calatafimi article gives Monte Pietralunga, east of the Salemi-Calatafimi road about a kilometre north of Vita. In the garibaldi colour", basis: sourced }
+    pianto-romano: { name: Pianto Romano, what: "the terraced hill held by Sforza's 8th Cacciatori and taken by the Thousand with the bayonet, 15 May; its ossuary on the top, 37.8972 N 12.8364 E, as the Battaglia di Calatafimi article gives the top. In the two-sicilies colour", basis: sourced, rank: 2 }
+    calatafimi: { name: Calatafimi, what: "the town behind the hill where Landi kept at least six companies, and which he left in the night after the battle; Garibaldi in it on 16 May; about 37.92 N 12.86 E. In the two-sicilies colour", basis: sourced }
+  unmarked:
+    Salemi: "the start of the march, marked on the page before."
+    Palermo: "where Landi's column arrived at dawn on 17 May; out of the frame, and told in the text."
+    Partinico: "a place on Landi's retreat; out of the frame, marked by section 030."

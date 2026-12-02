@@ -1,0 +1,21 @@
+lnglat: [15.243, 38.208]
+name: "Battle of Milazzo"
+date: "20 July 1860"
+result: "Garibaldian victory; Bosco's men hold the castle and leave it by sea under terms on 24–25 July"
+source: https://en.wikipedia.org/wiki/Battle_of_Milazzo_(1860)
+default_language: en
+families:
+  garibaldi: { color: "#c62828", color_dark: "#ef5350" }
+  two-sicilies: { color: "#00897b", color_dark: "#4db6ac" }
+images: [milazzo-1860-battle-print-2892af]
+sides:
+  - name: "Garibaldini"
+    color: garibaldi
+    commanders: ["Giuseppe Garibaldi", "Giacomo Medici", "Enrico Cosenz"]
+    strength: "Probably 4,000 to 5,000, at most 5,700 (Trevelyan)"
+    casualties: "750 to 800 killed and wounded (Trevelyan, Forbes); over 150 killed (Forbes)"
+  - name: "Two Sicilies"
+    color: two-sicilies
+    commanders: ["Ferdinando Beneventano del Bosco"]
+    strength: "Disputed: over 3,000 in Bosco's column (Trevelyan); 2,500 in the plain (Bosco); 1,500 in action (Bourbon account, in Thayer)"
+    casualties: "Disputed: 116 killed and wounded (Bosco); 40 dead, 88 wounded, 21 prisoners (Neapolitan account, in Thayer); not over 200 (Forbes)"

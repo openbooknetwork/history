@@ -1,0 +1,33 @@
+# Written by content/expedition-of-the-thousand/.plans/calatafimi-1860.mjs. Change it there and run it again.
+title: "Calatafimi: the terraces"
+date: "15 May 1860"
+when: 1860-05-15
+zones: []
+routes: []
+sources:
+  - "G. M. Trevelyan, Garibaldi and the Thousand (May 1860), Longmans 1909, ch. XIV."
+  - "G. Garibaldi, Autobiography, tr. A. Werner, vol. 2, Smith and Innes 1889, ch. IV."
+  - "G. C. Abba, Da Quarto al Faro: noterelle d'uno dei Mille, Bologna 1882, 15 and 16 May."
+  - "Bolton King, A History of Italian Unity 1814-1871, vol. 2, Nisbet 1899, ch. XXXI."
+  - "P. Crociani, \"Landi, Francesco\", Dizionario Biografico degli Italiani 63 (2004)."
+bbox: [12.82807, 37.87079, 12.86288, 37.89963]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: garibaldi, type: artillery, at: [12.83242, 37.88184], width: 180, depth: 150, facing: 38, id: orsini-guns, name: 'The few old guns of the Thousand under Giordano Orsini, on the high road'}
+    - {side: garibaldi, type: infantry, at: [12.84519, 37.88998], width: 250, depth: 150, facing: 38, id: bixio-battalion, name: 'Nino Bixio''s battalion, the 1st to 4th companies, the left wing of the attack'}
+    - {side: garibaldi, type: infantry, at: [12.8503, 37.88681], width: 360, depth: 150, facing: 38, id: thousand-companies, name: 'The companies of the Thousand under Giuseppe Garibaldi, under the last bank'}
+    - {side: garibaldi, type: light, at: [12.85443, 37.88366], width: 200, depth: 150, facing: 38, id: santanna-squadre, name: 'Sicilian squadre under Baron Sant''Anna, about 150 or 200'}
+    - {side: two-sicilies, type: infantry, at: [12.85337, 37.88949], width: 420, depth: 150, facing: 218, id: sforza-supports, name: 'The 8th Cacciatori under Major Sforza, front line and supports together, pressed up to the top'}
+    - {side: two-sicilies, type: artillery, at: [12.85774, 37.8885], width: 150, depth: 150, facing: 218, id: bourbon-guns, name: Two Bourbon cannon on the east end of the Pianto Romano}
+    - {side: two-sicilies, type: infantry, at: [12.84772, 37.893], width: 300, depth: 150, facing: 218, id: landi-supports, name: 'Francesco Landi''s supports, sent out from Calatafimi, until fourteen of twenty companies are engaged'}
+    - {side: two-sicilies, type: infantry, at: [12.85316, 37.89823], width: 260, depth: 150, facing: 218, id: landi-reserve, name: 'At least six companies Landi keeps in Calatafimi, some 2 km beyond the edge of the map'}
+  arrows:
+    - {side: garibaldi, path: [[12.8468, 37.88324], [12.8485, 37.88483], [12.84967, 37.88616]], width: 100, id: thousand-terraces, name: The Thousand climb the hill terrace by terrace with the bayonet}
+    - {side: garibaldi, path: [[12.83511, 37.88017], [12.83814, 37.88575], [12.84222, 37.88872], [12.84438, 37.88945]], width: 80, id: bixio-up, name: Bixio's battalion comes down from the reserve and up as the left wing}
+    - {side: garibaldi, path: [[12.84981, 37.87793], [12.85252, 37.88084], [12.85391, 37.88284]], width: 60, id: santanna-up, name: Sant'Anna's band goes in on the right}
+    - {side: two-sicilies, path: [[12.86183, 37.91191], [12.85379, 37.90358], [12.84797, 37.89399]], width: 90, id: landi-supports-out, name: Supports march out from Calatafimi to the hill}
+    - {side: two-sicilies, path: [[12.85678, 37.88841], [12.85429, 37.88777], [12.85188, 37.88709]], width: 60, id: bourbon-guns-fire, name: The two Bourbon cannon fire on the attackers, style: fire}
+  clashes:
+    - {at: [12.85188, 37.88812], size: 140}
+markers: [calatafimi-the-terraces-pianto-romano, calatafimi-the-terraces-garibaldi, calatafimi-the-terraces-bixio, calatafimi-the-terraces-santanna, calatafimi-the-terraces-landi, calatafimi]

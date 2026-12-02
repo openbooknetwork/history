@@ -1,0 +1,147 @@
+id: calatafimi-1860
+name: Battle of Calatafimi
+date: "15 May 1860"
+sources:
+  - file: .references/archive.org-download-in.ernet.dli.2015.49915-2015.49915.Garibaldi-And-The-Thousand-may1860-djvu.txt.txt
+    gives: >-
+      Trevelyan, Garibaldi and the Thousand, ch. XIV, lines 12995-13536: Sforza's battalion on the Pianto Romano
+      and Landi in Calatafimi, the march by Vita, the Pietralunga and the valley between, the Thousand's order on
+      the slope, Bixio's reserve, the squadre, the first charge, the terraces, the two Bourbon cannon, Orsini's
+      guns on the road, the fourteen companies engaged and the six kept back, the last charge and the flight
+    claims: ["020.3", "020.18", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.28",
+      "020.30", "020.31"]
+  - file: .references/archive.org-download-autobiographygi00garigoog-autobiographygi00garigoog-djvu.txt.txt
+    gives: "Garibaldi's Autobiography, vol. 2 ch. IV: the heights of Vita facing the Pianto Romano, Mosto's Carabineers in front, the guns on the left on the high road, the van driven back, the terraces, the stones and the last charge"
+    claims: ["020.21", "020.23", "020.24", "020.26", "020.27", "020.28", "020.29", "020.30"]
+  - file: .references/archive.org-download-daquartoalfarono00abbauoft-daquartoalfarono00abbauoft-djvu.txt.txt
+    gives: "Abba, Da Quarto al Faro, 15 May: the march by Vita, the guns on the road to the left, the first line broken, the terraces taken with the bayonet, the gun firing from the road, the dead on the hill"
+    claims: ["020.23", "020.24", "020.25", "020.26", "020.27", "020.28", "020.31"]
+  - file: .references/treccani.it-enciclopedia-francesco-landi-Dizionario-Biografico.txt
+    gives: "Landi's biography in the Dizionario Biografico: the columns sent out from Calatafimi, the attack opened at the end of the morning by six companies of the 8th Cacciatori and a platoon of cavalry, at least six companies kept in the town, the fight to mid-afternoon, the night march to Palermo"
+    claims: ["020.18", "020.19", "020.21", "020.22", "020.26", "020.27", "020.29", "020.30"]
+  - file: .references/archive.org-download-rshistoryofitali02kinguoft-rshistoryofitali02kinguoft-djvu.txt.txt
+    gives: "King, A History of Italian Unity, vol. 2: the strengths and the seven terraces stormed"
+    claims: ["020.20", "020.21", "020.27", "020.29"]
+ground:
+  field: >-
+    Two bare hills north-east of Vita, on the road from Salemi to Calatafimi. Nearly a mile beyond Vita the high
+    road reaches the northern edge of the Vita plateau and dips into a valley; the Thousand turn right off it up
+    a foot-track to the top of the Pietralunga (020.23). Opposite, across a short but deep valley, is the higher,
+    steeper Pianto Romano, its slope open and cut by low terraces, seven in King's count (020.23, 020.27); the
+    town of Calatafimi lies behind it, beyond another valley (020.28: the defenders flee down the far side toward
+    the town). Trevelyan's passage puts a small stream with poplars at the bottom of the valley between the two
+    hills, which no claim carries: it is not drawn. scripts/ground.mjs found no river or lake in the box
+    12.80,37.86,12.90,37.94 in Natural Earth, and OpenStreetMap did not answer on two tries, so no ground file is
+    written and the builder draws no water. The places of the two hills are those of map.yaml: the Pianto Romano
+    at its ossuary (sourced), the Pietralunga south-west of it beside the road from Vita (reconstruction from
+    020.23).
+  facing: >-
+    The Thousand on the Pietralunga face north-east across the valley toward the Pianto Romano and Calatafimi,
+    with the high road and their guns on their left (020.24) and Sant'Anna's band on their right (020.25). The
+    Bourbon troops on the Pianto Romano face south-west toward them (020.23). The bearings come from the places
+    of map.yaml, a reconstruction.
+  front: unknown
+  basis: reconstruction
+sides:                         # each side from its left flank to its right
+  - name: Garibaldini
+    family: garibaldi
+    units:
+      - { id: orsini-guns, type: artillery, commander: Giordano Orsini, strength: "unknown: a few old guns", claim: "020.24" }
+      - { id: bixio-battalion, type: infantry, commander: Nino Bixio, strength: "unknown: the 1st to 4th companies", claim: "020.3" }
+      - { id: thousand-companies, type: infantry, commander: Giuseppe Garibaldi, strength: unknown, claim: "020.24" }
+      - { id: genoese-carabineers, type: light, commander: "Mosto (Garibaldi's Autobiography)", strength: unknown, claim: "020.24" }
+      - { id: santanna-squadre, type: light, commander: Baron Sant'Anna, strength: "some 200 (Trevelyan); about 150 (Dumas)", claim: "020.25" }
+  - name: Kingdom of the Two Sicilies
+    family: two-sicilies
+    units:
+      - { id: sforza-front, type: light, commander: Major Sforza, strength: unknown, claim: "020.26" }
+      - { id: sforza-supports, type: infantry, commander: Major Sforza, strength: "unknown: the rest of the 8th Cacciatori; Landi's biographer has six companies open the attack", claim: "020.22" }
+      - { id: bourbon-guns, type: artillery, commander: unknown, strength: "two cannon (Trevelyan)", claim: "020.27" }
+      - { id: landi-supports, type: infantry, commander: Francesco Landi, strength: "unknown: the companies sent out until fourteen of twenty were engaged (Trevelyan)", claim: "020.27" }
+      - { id: landi-reserve, type: infantry, commander: Francesco Landi, strength: "at least six companies (Landi's biographer; six in Trevelyan)", claim: "020.27" }
+phases:
+  - page: calatafimi-the-two-hills
+    title: "Calatafimi: the two hills"
+    opens: >-
+      The Thousand march north-east up the high road from Vita (020.23). Sforza's 8th Cacciatori stand on the top
+      of the Pianto Romano, sent out from Calatafimi with no orders to fight (020.22), and Landi keeps the rest of
+      his force in the town behind (020.18, 020.23). The squadre are on the hilltops around, as watchers; they are
+      not drawn as units, since no claim places them beyond "the surrounding hilltops" (020.25).
+    moves:
+      - { unit: orsini-guns, does: "stay on the high road at the top of the Vita plateau, on the left of the line", basis: sourced, claim: "020.24" }
+      - { unit: thousand-companies, does: "turn right off the road up a foot-track and draw up in their companies on the slope of the Pietralunga, facing the Pianto Romano", basis: sourced, claim: "020.23" }
+      - { unit: bixio-battalion, does: "forms the reserve on the Pietralunga, behind the companies", basis: sourced, claim: "020.24" }
+      - { unit: genoese-carabineers, does: "go half way down the slope toward the valley as a skirmishing line in front of the Thousand", basis: sourced, claim: "020.24" }
+      - { unit: santanna-squadre, does: "take post on Garibaldi's right", basis: sourced, claim: "020.25" }
+      - { unit: sforza-front, does: "stands in the front line on the slope of the Pianto Romano facing the Pietralunga", basis: reconstruction, why: "020.26 has the Bourbon front line come down from the hill and fall back on its supports on the lower slopes; where it stood before that is inferred from the phase after" }
+      - { unit: sforza-supports, does: "stand on the Pianto Romano behind the front line", basis: sourced, claim: "020.23" }
+    decides: >-
+      The two sides stand on facing hills across the short, deep valley, and no shot has been fired. The
+      Thousand hold the Pietralunga with the road and their guns on their left; the Bourbon battalion holds the
+      higher hill, with Calatafimi behind it.
+  - page: calatafimi-the-valley
+    title: "Calatafimi: the valley"
+    opens: >-
+      As the first phase ends: the Thousand in their companies on the Pietralunga, Bixio's battalion in reserve,
+      the Carabineers half way down, Orsini's guns on the road on the left, Sant'Anna's band on the right
+      (020.24, 020.25); the 8th Cacciatori on the Pianto Romano, Landi in Calatafimi (020.23). It is the late
+      morning (020.26).
+    moves:
+      - { unit: sforza-front, does: "comes down into the valley and begins to climb the lower slopes of the Pietralunga", basis: sourced, claim: "020.26" }
+      - { unit: genoese-carabineers, does: "open fire on the Bourbon troops climbing toward them", basis: sourced, claim: "020.26" }
+      - { unit: thousand-companies, does: "the leading companies charge down the slope without orders and across the valley", basis: sourced, claim: "020.26" }
+      - { unit: sforza-front, does: "breaks and falls back across the valley to its supports on the lower slopes of the Pianto Romano", basis: sourced, claim: "020.26" }
+      - { unit: sforza-supports, does: "hold the lower slopes of the Pianto Romano, where the front line rallies on them", basis: sourced, claim: "020.26" }
+    decides: >-
+      The Bourbon attack is thrown back across the valley, and the leading companies of the Thousand are at the
+      foot of the Pianto Romano, where the 8th Cacciatori stand to hold the hill.
+  - page: calatafimi-the-terraces
+    title: "Calatafimi: the terraces"
+    opens: >-
+      The leading companies of the Thousand are at the foot of the Pianto Romano; the 8th Cacciatori, front line
+      and supports together, hold its lower slopes (020.26). Bixio's battalion is still in reserve on the
+      Pietralunga (020.24), Orsini's guns on the road (020.24), Landi's other companies in Calatafimi (020.27).
+    moves:
+      - { unit: thousand-companies, does: "climb the hill terrace by terrace with the bayonet for two hours or more, under rifle fire", basis: sourced, claim: "020.27" }
+      - { unit: bixio-battalion, does: "comes down from the reserve on the Pietralunga and becomes the left wing of the attack", basis: sourced, claim: "020.24" }
+      - { unit: santanna-squadre, does: "go into the fight in support of Garibaldi's right wing", basis: sourced, claim: "020.25" }
+      - { unit: bourbon-guns, does: "fire from the east end of the Pianto Romano", basis: sourced, claim: "020.27" }
+      - { unit: landi-supports, does: "march out from Calatafimi to the hill as supports, until fourteen of Landi's twenty companies are engaged", basis: sourced, claim: "020.27" }
+      - { unit: sforza-supports, does: "fall back up the hill from terrace to terrace", basis: sourced, claim: "020.27" }
+      - { unit: landi-reserve, does: "stay in Calatafimi with Landi", basis: sourced, claim: "020.27" }
+    decides: >-
+      The Thousand reach the last bank below the summit; the defenders, now some fourteen companies, are pressed
+      up to the top of the hill.
+  - page: calatafimi-the-summit
+    title: "Calatafimi: the summit"
+    opens: >-
+      The Thousand, Bixio's battalion on the left and Sant'Anna's band on the right, are under the last bank near
+      the top of the Pianto Romano (020.24, 020.25, 020.28). The Bourbon troops hold the summit above them
+      (020.28), their cannon on the east end of the hill (020.27); Landi's reserve is in Calatafimi (020.27).
+    moves:
+      - { unit: sforza-supports, does: "throw stones and earth down the bank on the attackers", basis: sourced, claim: "020.28" }
+      - { unit: orsini-guns, does: "one gun fires from the road on to the hill", basis: sourced, claim: "020.28" }
+      - { unit: thousand-companies, does: "Garibaldi leads the last charge up the bank and over the summit", basis: sourced, claim: "020.28" }
+      - { unit: bixio-battalion, does: "goes up in the last charge with the rest", basis: reconstruction, why: "020.3 has Bixio lead his battalion in the assault on the hill; no claim names it in the last charge itself" }
+      - { unit: sforza-supports, does: "flee across the summit and down the far side toward Calatafimi", basis: sourced, claim: "020.28" }
+      - { unit: landi-supports, does: "flee with the rest down the far side toward Calatafimi", basis: sourced, claim: "020.28" }
+      - { unit: landi-reserve, does: "stays in Calatafimi", basis: sourced, claim: "020.27" }
+    decides: >-
+      Garibaldi is master of the field (020.29). In the night Landi leaves Calatafimi and falls back on Palermo,
+      which his column reaches at dawn on 17 May after fights with armed Sicilians; Garibaldi is in Calatafimi on
+      16 May (020.30). The retreat is told on this page, with no phase of its own: no claim places units for it on
+      the field.
+card:
+  site: the hill of Pianto Romano, south-west of Calatafimi, in western Sicily
+  sides:
+    - name: Garibaldini
+      family: garibaldi
+      commanders: [Giuseppe Garibaldi, Nino Bixio]
+      strength: "Trevelyan: about 1,200 with Sant'Anna's squadre; King: 800 of Garibaldi's own men and 1,500 squadre"
+      casualties: "Trevelyan: thirty killed and over a hundred badly wounded; Abba: more than thirty dead on the hill"
+    - name: Kingdom of the Two Sicilies
+      family: two-sicilies
+      commanders: [Francesco Landi, Major Sforza]
+      strength: "Engaged: some 2,000 (Trevelyan, Garibaldi). Landi's whole force: 3,000 (Trevelyan), 3,500 (King), about 4,000 (an eyewitness in Mundy)"
+      casualties: "Trevelyan: probably fewer than Garibaldi's"
+  outcome: "Garibaldian victory; Landi falls back on Palermo"

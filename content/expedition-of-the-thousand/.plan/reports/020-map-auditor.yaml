@@ -1,0 +1,21 @@
+- step: build
+  task: audit-maps
+  status: fail
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/020-the-thousand/map.yaml
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  checked: "4 pages, 5 zones, 9 routes, 12 markers; the phase pages are the battle auditor's"
+  failures:
+    - "calatafimi: pianto-romano 1.4 km off the hill's top (article gives 37.8972 N 12.8364 E)"
+    - "calatafimi: pietralunga 0.7 km off (article gives 37.8827 N 12.8335 E); basis can be sourced"
+  for_others:
+    - "battle implementor: .plans/calatafimi-1860.mjs builds its frame on [12.84, 37.88], bearing 38, u = 1420;
+      with the article's points it is about 1.63 km at bearing 9. It must move with the two markers."
+    - "map architect: add marsala to the 020 pages of papal-1860, austria-venetia-1859 and
+      france-nice-savoy-1860; its frame shows Lazio bare, and a phone Nice and Venetia. Listed under `bare`."
+    - "names: names-check fails on Rubattino, Argus, Intrepid, Capri, Partenope, Stromboli, Carabineers and
+      Bolton King's section; not a map fault."
+  unresolved:
+    - "zambianchi-1860, thousand-1860-salemi, thousand-1860-vita, landi-1860-*: roads not given; lines run
+      station to station. Rampagallo stands half way by the plan's guess."
+    - "thousand-1860-quarto-talamone and thousand-1860-voyage: no track at sea given; only the ports and Marettimo."

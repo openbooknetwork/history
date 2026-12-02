@@ -1,0 +1,48 @@
+- id: garibaldi-before-1859
+  title: "Garibaldi Before 1859"
+  date: "1807 – 1849"
+  when: 1849-04-30
+  tells: >-
+    Born at Nice in 1807, Garibaldi flees Piedmont after a plot of 1834 and is condemned to death in his absence;
+    in South America he fights for Rio Grande do Sul and for Uruguay, where his Italian Legion takes the red shirt.
+    He comes home in 1848, defends the Roman Republic against the French in 1849, and leads three to four thousand
+    men out of Rome to San Marino; in the flight beyond it Anita dies in the marshes between Ravenna and Comacchio.
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10", "010.31",
+    "010.32", "010.33"]
+  markers: [nice, rome-1849, san-marino, mandriole]
+  battles: []
+- id: italy-in-1859
+  title: "Italy in 1859"
+  date: "January 1859"
+  when: 1859-01
+  tells: >-
+    Italy is split among Piedmont-Sardinia, Austrian Lombardy and Venetia, the duchies of Parma and Modena,
+    Tuscany, the Papal States and the Kingdom of the Two Sicilies, with Austria the power behind the duchies,
+    Tuscany and the Romagna, and Cavour has won Napoleon III to a war on Austria at Plombières in July 1858.
+  rests_on: ["010.12", "010.13", "010.14", "010.15", "010.34"]
+  markers: [turin, milan, venice, florence, rome, naples, palermo]
+  battles: []
+- id: the-war-of-1859
+  title: "The War of 1859"
+  date: "April – July 1859"
+  when: 1859-04-29
+  tells: >-
+    Austria invades Piedmont on 29 April 1859. France and Piedmont beat Austria at Magenta and Solferino while
+    Garibaldi's Cacciatori delle Alpi win at Varese and San Fermo; at Villafranca Napoleon III makes peace with
+    Franz Joseph, and Piedmont gains Lombardy without Mantua and Peschiera.
+  rests_on: ["010.11", "010.14", "010.16", "010.17", "010.18", "010.19", "010.20", "010.21", "010.22", "010.23",
+    "010.24", "010.25", "010.26", "010.35", "010.38"]
+  markers: [magenta, varese, san-fermo, solferino, san-martino, villafranca]
+  battles:
+    - { id: solferino-1859, phases: false }
+- id: nice-and-savoy
+  title: "Nice and Savoy"
+  date: "March – April 1860"
+  when: 1860-03-11
+  tells: >-
+    Tuscany and Emilia vote to join Piedmont, Cavour pays Napoleon III with Nice and Savoy by the Treaty of Turin
+    of 24 March, and on 4 April a revolt at the Gancia convent in Palermo is put down while its bands hold out in
+    the hills.
+  rests_on: ["010.14", "010.27", "010.28", "010.29", "010.30", "010.36", "010.37"]
+  markers: [florence-plebiscite, bologna, nice-1860, chambery, gancia]
+  battles: []

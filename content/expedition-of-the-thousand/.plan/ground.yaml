@@ -1,0 +1,958 @@
+story: expedition-of-the-thousand
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - abruzzo
+  - alpes-maritimes
+  - aosta
+  - basilicata
+  - bologna
+  - calabria
+  - campobasso
+  - ferrara
+  - forli
+  - frosinone
+  - isernia
+  - liguria
+  - lombardia
+  - marche
+  - massa
+  - modena
+  - parma
+  - piacenza
+  - piemonte
+  - pordenone
+  - provincia-di-avellino
+  - provincia-di-benevento
+  - provincia-di-caserta
+  - provincia-di-latina
+  - provincia-di-napoli
+  - provincia-di-roma
+  - provincia-di-salerno
+  - provincia-di-viterbo
+  - puglia
+  - ravenna
+  - reggio-emilia
+  - rieti
+  - rimini
+  - sardegna
+  - savoie
+  - sicilia
+  - ticino
+  - toscana
+  - udine
+  - umbria
+  - veneto
+  - volturno
+standing: []
+lines:
+  - 'n': 1
+    kind: sourced
+    claim: '010.12'
+    feature: piemonte
+    from: [6.6027, 45.1035]
+    to: [6.6027, 45.1035]
+    points: 691
+    km: 1001
+  - 'n': 2
+    kind: sourced
+    claim: '010.12'
+    feature: aosta
+    from: [7.0221, 45.9253]
+    to: [7.0221, 45.9253]
+    points: 143
+    km: 264.1
+  - 'n': 3
+    kind: sourced
+    claim: '010.12'
+    feature: liguria
+    from: [7.4779, 43.8655]
+    to: [7.4779, 43.8655]
+    points: 498
+    km: 652.9
+  - 'n': 4
+    kind: sourced
+    claim: '010.12'
+    feature: sardegna
+    from: [8.1338, 40.7289]
+    to: [8.1338, 40.7289]
+    points: 585
+    km: 1024.6
+  - 'n': 5
+    kind: sourced
+    claim: '010.12'
+    feature: sardegna
+    from: [8.2097, 40.9958]
+    to: [8.2097, 40.9958]
+    points: 30
+    km: 43.4
+  - 'n': 6
+    kind: sourced
+    claim: '010.12'
+    feature: sardegna
+    from: [8.2246, 39.1571]
+    to: [8.2246, 39.1571]
+    points: 15
+    km: 30.2
+  - 'n': 7
+    kind: sourced
+    claim: '010.12'
+    feature: sardegna
+    from: [8.346, 39.0909]
+    to: [8.346, 39.0909]
+    points: 30
+    km: 49.5
+  - 'n': 8
+    kind: sourced
+    claim: '010.12'
+    feature: sardegna
+    from: [9.3731, 41.2219]
+    to: [9.3731, 41.2219]
+    points: 21
+    km: 18.1
+  - 'n': 9
+    kind: sourced
+    claim: '010.12'
+    feature: sardegna
+    from: [9.437, 41.1859]
+    to: [9.437, 41.1859]
+    points: 20
+    km: 19.3
+  - 'n': 10
+    kind: sourced
+    claim: '010.28'
+    feature: savoie
+    from: [5.6005, 45.6556]
+    to: [5.6005, 45.6556]
+    points: 245
+    km: 540.6
+  - 'n': 11
+    kind: sourced
+    claim: '010.28'
+    feature: alpes-maritimes
+    from: [7.6879, 44.0908]
+    to: [7.6879, 44.0908]
+    points: 172
+    km: 355.4
+  - 'n': 12
+    kind: sourced
+    claim: '010.12'
+    feature: lombardia
+    from: [8.4984, 45.2919]
+    to: [8.4984, 45.2919]
+    points: 772
+    km: 1145.4
+  - 'n': 13
+    kind: sourced
+    claim: '010.25'
+    feature: veneto
+    from: [10.6405, 45.563]
+    to: [10.6405, 45.563]
+    points: 822
+    km: 1047.3
+  - 'n': 14
+    kind: sourced
+    claim: '010.25'
+    feature: veneto
+    from: [12.3166, 45.4431]
+    to: [12.3166, 45.4431]
+    points: 8
+    km: 11.4
+  - 'n': 15
+    kind: sourced
+    claim: '010.25'
+    feature: veneto
+    from: [12.32, 45.3541]
+    to: [12.32, 45.3541]
+    points: 12
+    km: 28.9
+  - 'n': 16
+    kind: sourced
+    claim: '010.25'
+    feature: udine
+    from: [12.7485, 46.641]
+    to: [12.7485, 46.641]
+    points: 201
+    km: 428.2
+  - 'n': 17
+    kind: sourced
+    claim: '010.25'
+    feature: pordenone
+    from: [12.5001, 46.4042]
+    to: [12.5001, 46.4042]
+    points: 165
+    km: 222.5
+  - 'n': 18
+    kind: sourced
+    claim: '010.12'
+    feature: piacenza
+    from: [10.0719, 45.0375]
+    to: [10.0719, 45.0375]
+    points: 175
+    km: 268.3
+  - 'n': 19
+    kind: sourced
+    claim: '010.12'
+    feature: parma
+    from: [9.86, 44.7608]
+    to: [9.86, 44.7608]
+    points: 145
+    km: 288.4
+  - 'n': 20
+    kind: sourced
+    claim: '010.12'
+    feature: massa
+    from: [10.1433, 43.9751]
+    to: [10.1433, 43.9751]
+    points: 129
+    km: 173.9
+  - 'n': 21
+    kind: sourced
+    claim: '010.12'
+    feature: modena
+    from: [10.4712, 44.2246]
+    to: [10.4712, 44.2246]
+    points: 153
+    km: 302.5
+  - 'n': 22
+    kind: sourced
+    claim: '010.12'
+    feature: reggio-emilia
+    from: [10.1357, 44.3418]
+    to: [10.1357, 44.3418]
+    points: 115
+    km: 237.9
+  - 'n': 23
+    kind: sourced
+    claim: '010.12'
+    feature: toscana
+    from: [9.687, 44.3636]
+    to: [9.687, 44.3636]
+    points: 681
+    km: 924.7
+  - 'n': 24
+    kind: sourced
+    claim: '010.12'
+    feature: toscana
+    from: [9.7846, 43.0284]
+    to: [9.7846, 43.0284]
+    points: 11
+    km: 19.8
+  - 'n': 25
+    kind: sourced
+    claim: '010.12'
+    feature: toscana
+    from: [10.0503, 42.5819]
+    to: [10.0503, 42.5819]
+    points: 15
+    km: 13.6
+  - 'n': 26
+    kind: sourced
+    claim: '010.12'
+    feature: toscana
+    from: [10.1014, 42.784]
+    to: [10.1014, 42.784]
+    points: 65
+    km: 98.6
+  - 'n': 27
+    kind: sourced
+    claim: '010.12'
+    feature: toscana
+    from: [10.2944, 42.328]
+    to: [10.2944, 42.328]
+    points: 6
+    km: 7.9
+  - 'n': 28
+    kind: sourced
+    claim: '010.12'
+    feature: toscana
+    from: [10.8618, 42.3663]
+    to: [10.8618, 42.3663]
+    points: 13
+    km: 21.7
+  - 'n': 29
+    kind: sourced
+    claim: '010.12'
+    feature: toscana
+    from: [12.1708, 43.8046]
+    to: [12.1708, 43.8046]
+    points: 22
+    km: 15.9
+  - 'n': 30
+    kind: sourced
+    claim: '010.12'
+    feature: bologna
+    from: [11.2636, 44.8042]
+    to: [11.2636, 44.8042]
+    points: 198
+    km: 340.3
+  - 'n': 31
+    kind: sourced
+    claim: '010.12'
+    feature: ferrara
+    from: [12.3934, 44.7935]
+    to: [12.3934, 44.7935]
+    points: 170
+    km: 295.7
+  - 'n': 32
+    kind: sourced
+    claim: '010.12'
+    feature: ravenna
+    from: [12.2696, 44.6298]
+    to: [12.2696, 44.6298]
+    points: 141
+    km: 259.9
+  - 'n': 33
+    kind: sourced
+    claim: '010.12'
+    feature: forli
+    from: [12.3856, 44.2285]
+    to: [12.3856, 44.2285]
+    points: 137
+    km: 228.8
+  - 'n': 34
+    kind: sourced
+    claim: '010.12'
+    feature: rimini
+    from: [12.4907, 43.965]
+    to: [12.4907, 43.965]
+    points: 153
+    km: 200.7
+  - 'n': 35
+    kind: sourced
+    claim: '060.2'
+    feature: marche
+    from: [12.1935, 43.6442]
+    to: [12.1935, 43.6442]
+    points: 402
+    km: 533.3
+  - 'n': 36
+    kind: sourced
+    claim: '060.2'
+    feature: umbria
+    from: [11.889, 42.8504]
+    to: [11.889, 42.8504]
+    points: 486
+    km: 506.4
+  - 'n': 37
+    kind: sourced
+    claim: '060.2'
+    feature: umbria
+    from: [12.4076, 43.6101]
+    to: [12.4076, 43.6101]
+    points: 15
+    km: 12.3
+  - 'n': 38
+    kind: sourced
+    claim: '010.12'
+    feature: provincia-di-roma
+    from: [12.7744, 41.4209]
+    to: [12.7744, 41.4209]
+    points: 240
+    km: 514.8
+  - 'n': 39
+    kind: sourced
+    claim: '010.12'
+    feature: provincia-di-viterbo
+    from: [11.7398, 42.1599]
+    to: [11.7398, 42.1599]
+    points: 226
+    km: 327.8
+  - 'n': 40
+    kind: sourced
+    claim: '010.12'
+    feature: provincia-di-latina
+    from: [12.56, 41.6163]
+    to: [12.56, 41.6163]
+    points: 152
+    km: 329.5
+  - 'n': 41
+    kind: sourced
+    claim: '010.12'
+    feature: provincia-di-latina
+    from: [13.4147, 40.7859]
+    to: [13.4147, 40.7859]
+    points: 6
+    km: 4.9
+  - 'n': 42
+    kind: sourced
+    claim: '010.12'
+    feature: frosinone
+    from: [13.4199, 41.4001]
+    to: [13.4199, 41.4001]
+    points: 181
+    km: 281.5
+  - 'n': 43
+    kind: sourced
+    claim: '010.12'
+    feature: rieti
+    from: [12.5197, 42.2958]
+    to: [12.5197, 42.2958]
+    points: 302
+    km: 321.8
+  - 'n': 44
+    kind: sourced
+    claim: '060.12'
+    feature: abruzzo
+    from: [13.012, 42.099]
+    to: [13.012, 42.099]
+    points: 419
+    km: 535.8
+  - 'n': 45
+    kind: sourced
+    claim: '060.33'
+    feature: campobasso
+    from: [14.7634, 42.078]
+    to: [14.7634, 42.078]
+    points: 181
+    km: 260.2
+  - 'n': 46
+    kind: sourced
+    claim: '060.33'
+    feature: isernia
+    from: [14.4904, 41.7761]
+    to: [14.4904, 41.7761]
+    points: 186
+    km: 209.1
+  - 'n': 47
+    kind: sourced
+    claim: '050.26'
+    feature: provincia-di-salerno
+    from: [15.6467, 40.0469]
+    to: [15.6467, 40.0469]
+    points: 268
+    km: 409.4
+  - 'n': 48
+    kind: sourced
+    claim: '050.27'
+    feature: provincia-di-napoli
+    from: [13.8491, 40.7153]
+    to: [13.8491, 40.7153]
+    points: 21
+    km: 29.1
+  - 'n': 49
+    kind: sourced
+    claim: '050.27'
+    feature: provincia-di-napoli
+    from: [14.0101, 40.9368]
+    to: [14.0101, 40.9368]
+    points: 125
+    km: 237.1
+  - 'n': 50
+    kind: sourced
+    claim: '060.17'
+    feature: provincia-di-caserta
+    from: [14.0101, 40.9368]
+    to: [14.0101, 40.9368]
+    points: 164
+    km: 269.8
+  - 'n': 51
+    kind: sourced
+    claim: '010.12'
+    feature: provincia-di-benevento
+    from: [14.3566, 41.1493]
+    to: [14.3566, 41.1493]
+    points: 168
+    km: 237.2
+  - 'n': 52
+    kind: sourced
+    claim: '010.12'
+    feature: provincia-di-benevento
+    from: [14.6724, 40.9889]
+    to: [14.6724, 40.9889]
+    points: 10
+    km: 14.5
+  - 'n': 53
+    kind: sourced
+    claim: '010.12'
+    feature: provincia-di-avellino
+    from: [14.6538, 40.8939]
+    to: [14.6538, 40.8939]
+    points: 167
+    km: 297.3
+  - 'n': 54
+    kind: sourced
+    claim: '010.12'
+    feature: puglia
+    from: [14.9319, 41.6073]
+    to: [14.9319, 41.6073]
+    points: 476
+    km: 1037.1
+  - 'n': 55
+    kind: sourced
+    claim: '050.22'
+    feature: basilicata
+    from: [15.3443, 40.8207]
+    to: [15.3443, 40.8207]
+    points: 409
+    km: 515.6
+  - 'n': 56
+    kind: sourced
+    claim: '050.22'
+    feature: calabria
+    from: [15.624, 38.0921]
+    to: [15.624, 38.0921]
+    points: 308
+    km: 782.3
+  - 'n': 57
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [11.9222, 36.8284]
+    to: [11.9222, 36.8284]
+    points: 22
+    km: 36.8
+  - 'n': 58
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [12.0305, 37.9844]
+    to: [12.0305, 37.9844]
+    points: 11
+    km: 14
+  - 'n': 59
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [12.2732, 37.9395]
+    to: [12.2732, 37.9395]
+    points: 17
+    km: 19.9
+  - 'n': 60
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [12.427, 37.797]
+    to: [12.427, 37.797]
+    points: 363
+    km: 942.1
+  - 'n': 61
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [13.1531, 38.7023]
+    to: [13.1531, 38.7023]
+    points: 10
+    km: 10.6
+  - 'n': 62
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [14.3428, 38.5473]
+    to: [14.3428, 38.5473]
+    points: 5
+    km: 5.4
+  - 'n': 63
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [14.5425, 38.5869]
+    to: [14.5425, 38.5869]
+    points: 11
+    km: 11.7
+  - 'n': 64
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [14.7938, 38.5716]
+    to: [14.7938, 38.5716]
+    points: 11
+    km: 19.1
+  - 'n': 65
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [14.8994, 38.4817]
+    to: [14.8994, 38.4817]
+    points: 21
+    km: 27
+  - 'n': 66
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [14.9453, 38.4123]
+    to: [14.9453, 38.4123]
+    points: 13
+    km: 19.9
+  - 'n': 67
+    kind: sourced
+    claim: '040.20'
+    feature: sicilia
+    from: [15.187, 38.789]
+    to: [15.187, 38.789]
+    points: 17
+    km: 13.4
+  - 'n': 68
+    kind: sourced
+    claim: '010.16'
+    feature: ticino
+    from: [8.6211, 45.7263]
+    to: [9.206, 45.162]
+    points: 25
+    km: 83.2
+  - 'n': 69
+    kind: estimate
+    why: the Po below the Ticino, the frontier of 1815 between the Sardinian Oltrepò (Voghera) and Austrian Lombardy; no claim names it, drawn in few points
+    from: [9.206, 45.162]
+    to: [9.6, 45.12]
+    points: 5
+    km: 33.2
+  - 'n': 70
+    kind: estimate
+    why: 'a line through Emilia, Piedmont and Lake Maggiore, outside Lombardy: it only closes the Sardinian land of Pavia'
+    from: [9.6, 45.12]
+    to: [8.6211, 45.7263]
+    points: 5
+    km: 381.6
+  - 'n': 71
+    kind: estimate
+    why: >-
+      the Var and the Estéron, the frontier of the county of Nice with France before 1860 (010.28 names Nice): Puget-Théniers inside, Vence, Grasse and
+      Entrevaux outside; Natural Earth lacks the rivers and no OpenStreetMap server gave the Var
+    from: [7.2, 43.62]
+    to: [6.75, 44.1]
+    points: 9
+    km: 75.5
+  - 'n': 72
+    kind: estimate
+    why: 'a line north, east and south of the county of Nice, outside the Alpes-Maritimes: it only closes the county'
+    from: [6.75, 44.1]
+    to: [7.2, 43.62]
+    points: 7
+    km: 356.5
+  - 'n': 73
+    kind: estimate
+    why: >-
+      the Mincio, by which Austria keeps the fortresses of Peschiera and Mantua (010.25: Lombardy ceded "without Mantua and Peschiera"); no claim gives the
+      line, and the map design infers it from the river: from mid Lake Garda by Peschiera and Goito to Le Grazie above Mantua, then to the Po at Borgoforte, in
+      few points
+    from: [10.64, 45.7]
+    to: [10.74, 45.04]
+    points: 11
+    km: 75.3
+  - 'n': 74
+    kind: estimate
+    why: >-
+      the Po below Borgoforte as the south edge of the land Austria keeps round Mantua: no claim gives the Mantuan land south of the river to Austria, so it is
+      left with Lombardy
+    from: [10.74, 45.04]
+    to: [11.45, 44.98]
+    points: 5
+    km: 57.7
+  - 'n': 75
+    kind: estimate
+    why: 'a line through Venetia and the Trentino, outside Lombardy: it only closes the land round Mantua'
+    from: [11.45, 44.98]
+    to: [10.64, 45.7]
+    points: 4
+    km: 187.2
+  - 'n': 76
+    kind: estimate
+    why: >-
+      the frontier of 1815 between the Papal States and the Kingdom of Naples in the south of Lazio: Terracina, Vallecorsa, Ceprano, Boville and Veroli Papal;
+      Monte San Biagio, Fondi, Lenola, Pico, Monte San Giovanni Campano, Isola del Liri and Sora Neapolitan; no claim gives the line
+    from: [13.29, 41.2]
+    to: [13.53, 41.83]
+    points: 12
+    km: 78
+  - 'n': 77
+    kind: estimate
+    why: 'a line through the Abruzzi, the Terra di Lavoro and the sea, all Neapolitan: it only closes the Neapolitan south of Lazio, with Ponza'
+    from: [13.53, 41.83]
+    to: [13.29, 41.2]
+    points: 8
+    km: 335.4
+  - 'n': 78
+    kind: estimate
+    why: >-
+      the frontier of 1815 between the Papal States and the Kingdom of Naples in the Sabina: Poggio Bustone, Rieti and Rocca Sinibalda Papal; Leonessa,
+      Cittaducale, Petrella Salto and the Cicolano Neapolitan, with Amatrice and Accumoli to the east; no claim gives the line
+    from: [12.93, 42.66]
+    to: [13.07, 42.1]
+    points: 8
+    km: 64.8
+  - 'n': 79
+    kind: estimate
+    why: 'a line through the Abruzzi, the Marches and Umbria, outside the province of Rieti: it only closes its Neapolitan part'
+    from: [13.07, 42.1]
+    to: [12.93, 42.66]
+    points: 5
+    km: 197.5
+  - 'n': 80
+    kind: estimate
+    why: >-
+      the edge of the north-east tip of Sicily that the Bourbons held until Milazzo: Clary's army at Messina and Bosco's at Milazzo (040.28, 040.29), the forts
+      of Messina and Milazzo (030.59); Merì and Barcellona, where Garibaldi drove from Patti (040.13), outside; no source gives a line
+    from: [15.17, 38.26]
+    to: [15.6, 38.08]
+    points: 7
+    km: 44.2
+  - 'n': 81
+    kind: estimate
+    why: 'the open sea round the tip of Sicily, south of the Aeolian islands: the coast cuts it'
+    from: [15.6, 38.08]
+    to: [15.17, 38.26]
+    points: 5
+    km: 112.8
+  - 'n': 82
+    kind: estimate
+    why: >-
+      the Papal enclave of Benevento, inside the kingdom: Forbes, The Campaign of Garibaldi in the Two Sicilies, "a small territory in the heart of Principato
+      Ultra, which for eight centuries has been in the possession of the Papal See"; Spedizione_dei_Mille.wiki, "allora territori pontifici all'interno del
+      Regno delle Due Sicilie"; Papal_States.wiki has it annexed by November 1860; no source gives its bounds (a circle of 9 km)
+    from: [14.78, 41.2109]
+    to: [14.78, 41.2109]
+    points: 25
+    km: 56.4
+  - 'n': 83
+    kind: estimate
+    why: >-
+      the Papal enclave of Pontecorvo on the Liri, inside the kingdom: Spedizione_dei_Mille.wiki names it with Benevento, "allora territori pontifici
+      all'interno del Regno delle Due Sicilie"; Papal_States.wiki has it annexed by November 1860; no source gives its bounds (a circle of 5 km)
+    from: [13.666, 41.504]
+    to: [13.666, 41.504]
+    points: 25
+    km: 31.3
+  - 'n': 84
+    kind: sourced
+    claim: '060.17'
+    feature: volturno
+    from: [13.9197, 41.0255]
+    to: [14.4617, 41.1791]
+    points: 17
+    km: 52.1
+  - 'n': 85
+    kind: estimate
+    why: >-
+      the east edge of the Bourbon ground above the Volturno: Amorosi, from which von Mechel marches on Maddaloni (060.18), inside; Benevento outside; no source
+      gives a line
+    from: [14.4617, 41.1791]
+    to: [14.5, 41.38]
+    points: 4
+    km: 27.4
+  - 'n': 86
+    kind: estimate
+    why: 'a line through the Molise, Lazio and the sea: it only closes the land north of the Volturno'
+    from: [14.5, 41.38]
+    to: [13.9197, 41.0255]
+    points: 5
+    km: 242
+  - 'n': 87
+    kind: estimate
+    why: Capua, the Bourbon fortress on the south bank of the Volturno, from which Ritucci attacks (060.13, 060.18) (a circle of 2 km)
+    from: [14.213, 41.124]
+    to: [14.213, 41.124]
+    points: 25
+    km: 12.5
+  - 'n': 88
+    kind: estimate
+    why: >-
+      Gaeta, its fortress and its promontory, where Francis II held out from 5 November 1860 to 13 February 1861 (060.42, 060.47, 060.49); the bounds of the
+      besieged ground are no source's (a circle of 3 km)
+    from: [13.578, 41.24]
+    to: [13.578, 41.24]
+    points: 25
+    km: 18.8
+zones:
+  piedmont-1859:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 68, 69, 70, 71, 72]
+    edge_km: 2761
+    sourced_km: 2828
+    estimated_km: 111
+    other_km: 0
+    inside: {turin: ok, genoa: ok, quarto: ok, cagliari: ok, caprera: ok, nice: ok, chambery: ok, annecy: ok, novara: ok, vigevano: ok, mortara: ok, voghera: ok, puget: ok, tende: ok}
+    outside: {pavia: ok, milan: ok, magenta: ok, varese: ok, piacenza: ok, massa: ok, grasse: ok, vence: ok, entrevaux: ok, ajaccio: ok, lugano: ok}
+  austria-1859:
+    lines: [12, 13, 14, 15, 16, 17, 68, 69, 70]
+    edge_km: 1911
+    sourced_km: 1878
+    estimated_km: 35
+    other_km: 0
+    inside: {pavia: ok, milan: ok, magenta: ok, varese: ok, como: ok, brescia: ok, solferino: ok, san_martino: ok, mantua: ok, peschiera: ok, verona: ok, venice: ok, udine: ok}
+    outside: {vigevano: ok, mortara: ok, voghera: ok, novara: ok, trento: ok, trieste: ok, lugano: ok, piacenza: ok, ferrara: ok}
+  parma-1859:
+    lines: [18, 19]
+    edge_km: 396
+    sourced_km: 398
+    estimated_km: 0
+    other_km: 0
+    inside: {parma: ok, piacenza: ok}
+    outside: {voghera: ok, modena: ok, reggio_emilia: ok, massa: ok, genoa: ok}
+  modena-1859:
+    lines: [20, 21, 22]
+    edge_km: 504
+    sourced_km: 509
+    estimated_km: 0
+    other_km: 0
+    inside: {modena: ok, reggio_emilia: ok, massa: ok}
+    outside: {parma: ok, bologna: ok, lucca: ok, florence: ok, mantua: ok}
+  tuscany-1859:
+    lines: [20, 23, 24, 25, 26, 27, 28, 29]
+    edge_km: 1014
+    sourced_km: 1010
+    estimated_km: 0
+    other_km: 4
+    inside: {florence: ok, lucca: ok, livorno: ok, talamone: ok, orbetello: ok}
+    outside: {massa: ok, bologna: ok, perugia: ok, viterbo: ok}
+  papal-1859:
+    lines: [30, 31, 32, 33, 34, 35, 36, 38, 39, 40, 42, 43, 76, 78, 79, 82, 83]
+    cut_by: [37, 41, 77]
+    edge_km: 1666
+    sourced_km: 1532
+    estimated_km: 213
+    other_km: 0
+    inside: {benevento: ok, pontecorvo: ok, bologna: ok, ferrara: ok, ravenna: ok, rimini: ok, pesaro: ok, ancona: ok, loreto: ok, perugia: ok, orvieto: ok, rome: ok, viterbo: ok, terracina: ok, frosinone: ok, veroli: ok, ceprano: ok, rieti: ok, poggio_bustone: ok, ascoli: ok}
+    outside: {florence: ok, modena: ok, fondi: ok, gaeta: ok, sora: ok, cassino: ok, cittaducale: ok, leonessa: ok, amatrice: ok, civitella: ok, teramo: ok, venice: ok}
+  two-sicilies-1859:
+    lines: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 76, 77, 78, 79, 82, 83]
+    cut_by: [52]
+    edge_km: 3509
+    sourced_km: 3399
+    estimated_km: 215
+    other_km: 0
+    inside: {naples: ok, palermo: ok, marsala: ok, calatafimi: ok, messina: ok, gaeta: ok, fondi: ok, sora: ok, cassino: ok, cittaducale: ok, leonessa: ok, amatrice: ok, civitella: ok, laquila: ok, bari: ok, reggio: ok, capua: ok, lipari: ok, avellino: ok}
+    outside: {benevento: ok, pontecorvo: ok, terracina: ok, ceprano: ok, veroli: ok, rieti: ok, ascoli: ok, rome: ok, perugia: ok}
+  piedmont-1860:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 73, 74, 75]
+    cut_by: [18, 19]
+    edge_km: 3821
+    sourced_km: 3725
+    estimated_km: 115
+    other_km: 0
+    inside: {turin: ok, genoa: ok, cagliari: ok, caprera: ok, milan: ok, magenta: ok, pavia: ok, brescia: ok, solferino: ok, san_martino: ok, suzzara: ok, parma: ok, modena: ok, massa: ok, florence: ok, talamone: ok, bologna: ok, ravenna: ok, rimini: ok}
+    outside: {nice: ok, chambery: ok, annecy: ok, tende: ok, mantua: ok, peschiera: ok, verona: ok, pesaro: ok, perugia: ok, rome: ok}
+  austria-venetia-1859:
+    lines: [12, 13, 14, 15, 16, 17, 73, 74, 75]
+    edge_km: 1245
+    sourced_km: 1170
+    estimated_km: 117
+    other_km: 0
+    inside: {mantua: ok, peschiera: ok, verona: ok, venice: ok, udine: ok}
+    outside: {solferino: ok, san_martino: ok, brescia: ok, milan: ok, suzzara: ok, ferrara: ok, trento: ok, trieste: ok}
+  france-nice-savoy-1860:
+    lines: [10, 11, 71, 72]
+    edge_km: 822
+    sourced_km: 766
+    estimated_km: 68
+    other_km: 0
+    inside: {nice: ok, chambery: ok, annecy: ok, puget: ok, tende: ok}
+    outside: {turin: ok, genoa: ok, grasse: ok, vence: ok, entrevaux: ok, ajaccio: ok}
+  papal-1860:
+    lines: [35, 36, 38, 39, 40, 42, 43, 76, 78, 79, 82, 83]
+    cut_by: [37, 41, 77]
+    edge_km: 1113
+    sourced_km: 980
+    estimated_km: 213
+    other_km: 0
+    inside: {benevento: ok, pontecorvo: ok, pesaro: ok, ancona: ok, loreto: ok, castelfidardo: ok, perugia: ok, orvieto: ok, rome: ok, viterbo: ok, terracina: ok, ceprano: ok, rieti: ok, ascoli: ok}
+    outside: {bologna: ok, ravenna: ok, rimini: ok, florence: ok, fondi: ok, gaeta: ok, sora: ok, cittaducale: ok, amatrice: ok, civitella: ok}
+  garibaldi-sicily-june-1860:
+    lines: [57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 80]
+    cut_by: [81]
+    edge_km: 1079
+    sourced_km: 1047
+    estimated_km: 31
+    other_km: 1
+    inside: {palermo: ok, marsala: ok, calatafimi: ok, catania: ok, syracuse: ok, bronte: ok, patti: ok, meri: ok, barcellona: ok, taormina: ok}
+    outside: {milazzo: ok, messina: ok, faro: ok, reggio: ok, naples: ok}
+  two-sicilies-june-1860:
+    lines: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 60, 76, 77, 78, 79, 80, 81, 82, 83]
+    cut_by: [52, 57, 58, 59, 61, 62, 63, 64, 65, 66, 67]
+    edge_km: 2497
+    sourced_km: 2362
+    estimated_km: 249
+    other_km: 0
+    inside: {milazzo: ok, messina: ok, faro: ok, reggio: ok, naples: ok, gaeta: ok, bari: ok}
+    outside: {palermo: ok, catania: ok, meri: ok, barcellona: ok, patti: ok, rome: ok, terracina: ok, benevento: ok, pontecorvo: ok}
+  garibaldi-sicily-1860:
+    lines: [57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67]
+    edge_km: 1120
+    sourced_km: 1120
+    estimated_km: 0
+    other_km: 0
+    inside: {palermo: ok, messina: ok, milazzo: ok, faro: ok, catania: ok, syracuse: ok, bronte: ok}
+    outside: {reggio: ok, naples: ok}
+  two-sicilies-mainland-1860:
+    lines: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 76, 77, 78, 79, 82, 83]
+    cut_by: [52]
+    edge_km: 2389
+    sourced_km: 2279
+    estimated_km: 215
+    other_km: 0
+    inside: {reggio: ok, naples: ok, gaeta: ok, bari: ok, monteleone: ok}
+    outside: {messina: ok, faro: ok, palermo: ok, rome: ok, terracina: ok, benevento: ok, pontecorvo: ok}
+  garibaldi-calabria-1860:
+    lines: [56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67]
+    edge_km: 1902
+    sourced_km: 1902
+    estimated_km: 0
+    other_km: 0
+    inside: {messina: ok, reggio: ok, monteleone: ok, pizzo: ok, soveria: ok, cosenza: ok}
+    outside: {rotonda: ok, castelluccio: ok, sapri: ok, salerno: ok, naples: ok}
+  two-sicilies-calabria-lost-1860:
+    lines: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 76, 77, 78, 79, 82, 83]
+    cut_by: [52]
+    edge_km: 1834
+    sourced_km: 1837
+    estimated_km: 215
+    other_km: 0
+    inside: {rotonda: ok, castelluccio: ok, sapri: ok, salerno: ok, naples: ok, bari: ok}
+    outside: {reggio: ok, monteleone: ok, soveria: ok, cosenza: ok, messina: ok, benevento: ok, pontecorvo: ok}
+  garibaldi-south-1860:
+    lines: [47, 48, 49, 50, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 84, 86, 87]
+    cut_by: [85]
+    edge_km: 2600
+    sourced_km: 2605
+    estimated_km: 13
+    other_km: 0
+    inside: {palermo: ok, reggio: ok, cosenza: ok, rotonda: ok, sapri: ok, salerno: ok, naples: ok, santa_maria: ok, sant_angelo: ok, caserta: ok, maddaloni: ok, castel_morrone: ok}
+    outside: {capua: ok, caiazzo: ok, amorosi: ok, teano: ok, sessa: ok, gaeta: ok, isernia: ok, bari: ok, foggia: ok, pescara: ok, avellino: ok, benevento: ok}
+  two-sicilies-north-1860:
+    lines: [40, 41, 42, 45, 46, 50, 51, 76, 77, 83, 84, 85, 86, 87]
+    cut_by: [52, 82]
+    edge_km: 591
+    sourced_km: 557
+    estimated_km: 154
+    other_km: 0
+    inside: {capua: ok, caiazzo: ok, amorosi: ok, teano: ok, sessa: ok, gaeta: ok, mola: ok, fondi: ok, sora: ok, cassino: ok, isernia: ok, campobasso: ok}
+    outside: {santa_maria: ok, sant_angelo: ok, caserta: ok, maddaloni: ok, castel_morrone: ok, naples: ok, benevento: ok, pontecorvo: ok, pescara: ok, laquila: ok, terracina: ok, ceprano: ok, foggia: ok}
+  piedmont-marches-1860:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 73, 74, 75]
+    cut_by: [18, 19, 37]
+    edge_km: 4032
+    sourced_km: 3942
+    estimated_km: 115
+    other_km: 0
+    inside: {turin: ok, milan: ok, florence: ok, bologna: ok, pesaro: ok, ancona: ok, loreto: ok, castelfidardo: ok, perugia: ok, orvieto: ok}
+    outside: {rome: ok, viterbo: ok, rieti: ok, mantua: ok, nice: ok, teramo: ok}
+  papal-rome-1860:
+    lines: [38, 39, 40, 42, 43, 76, 78]
+    cut_by: [41, 77, 79]
+    edge_km: 660
+    sourced_km: 561
+    estimated_km: 121
+    other_km: 0
+    inside: {rome: ok, viterbo: ok, terracina: ok, frosinone: ok, ceprano: ok, rieti: ok}
+    outside: {perugia: ok, orvieto: ok, ancona: ok, gaeta: ok, fondi: ok, sora: ok, cittaducale: ok}
+  piedmont-south-1860:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 73, 74, 75, 76, 77, 78]
+    cut_by: [18, 19, 37, 52, 53, 79, 82, 83]
+    edge_km: 7241
+    sourced_km: 7186
+    estimated_km: 238
+    other_km: 0
+    inside: {turin: ok, milan: ok, ancona: ok, perugia: ok, naples: ok, capua: ok, benevento: ok, pontecorvo: ok, palermo: ok, messina: ok, civitella: ok, teramo: ok, bari: ok, fondi: ok, mola: ok}
+    outside: {rome: ok, viterbo: ok, terracina: ok, mantua: ok, venice: ok, nice: ok}
+  two-sicilies-gaeta-1860:
+    lines: [88]
+    edge_km: 19
+    sourced_km: 0
+    estimated_km: 19
+    other_km: 0
+    inside: {gaeta: ok}
+    outside: {mola: ok, fondi: ok, capua: ok}
+totals:
+  zones: 23
+  sourced_lines: 69
+  estimated_lines: 19
+  sourced_km: 19477
+  estimated_km: 2388

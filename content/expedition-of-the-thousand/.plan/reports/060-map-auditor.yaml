@@ -1,0 +1,20 @@
+- step: build
+  task: audit-maps
+  status: faults
+  round: 2
+  changed_files:
+    - content/expedition-of-the-thousand/.plan/decisions.md
+  checked: "9 pages, 8 zones, 5 routes, 27 markers; round-1 failures on gaeta, after-the-thousand and near-teano all fixed"
+  faults:
+    - "capua-and-caprera: austria-venetia-1859 missing; plan-check fails on a phone (review-2)"
+  for_others:
+    - "names: names.md row of 'citadel of Messina' says 040 (040.20); names-check finds it first in 060 gaeta."
+    - "map keeper: gaeta-siege stands 1.0 km outside two-sicilies-gaeta-1860, messina-citadel-1861 0.1 km off
+      piedmont-south-1860; the zones' coast, not the markers."
+    - "plan: plan-check notes ask for unmarked entries (Marches, Umbria, Volturno, Molise, Porta Pia and others)."
+  unresolved:
+    - "victor-emmanuel-1860-south: no road given between Tronto, Macerone, Isernia and Teano; straight legs."
+    - "cialdini-1860-garigliano: crossing point not given; drawn on the lower river on the road to Mola."
+    - "garibaldi-1860-caprera: course at sea not given; open sea between the ends."
+    - "near-teano: Abruzzi and Apulia left bare, Sept-Nov 1860, as no claim says who held them."
+  stale: []

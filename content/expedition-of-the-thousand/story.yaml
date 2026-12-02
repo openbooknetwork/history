@@ -1,0 +1,21 @@
+# One story: a timeline shown on one map.
+id: expedition-of-the-thousand
+title: "The Expedition of the Thousand"
+languages: [en]               # widened to the site's languages at the translation step
+default_language: en
+extent: [5.3, 36.3, 18.8, 47.1]
+land: [Italy, France, Vatican]
+countries: [Italy, France, Vatican, San Marino, Monaco, Switzerland, Liechtenstein, Austria, Germany, Slovenia, Croatia, Hungary, Bosnia and Herz., Montenegro, Albania, Malta, Tunisia, Algeria]
+max_zoom: 16
+families:
+  garibaldi: {priority: 0, color: '#c62828', color_dark: '#ef5350', aliases: [garibaldini, thousand, cacciatori]}
+  two-sicilies: {priority: 1, color: '#00897b', color_dark: '#4db6ac', pattern: cross, aliases: [bourbon, naples]}
+  france: {priority: 1, color: '#1f4e9c', color_dark: '#5b8ee0'}
+  piedmont-sardinia: {priority: 2, color: '#7d8a2e', color_dark: '#b3c25a', aliases: [piedmont, sardinia, italy]}
+  austria: {priority: 3, color: '#d4a017', color_dark: '#f2c94c'}
+  papal: {priority: 3, color: '#9e9ac8', color_dark: '#c5c2e8', pattern: cross, aliases: [papal-states]}
+  tuscany: {priority: 3, color: '#00897b', color_dark: '#4db6ac'}
+  parma: {priority: 3, color: '#f06292', color_dark: '#f8a5c2', pattern: dots}
+  modena: {priority: 3, color: '#6a1b9a', color_dark: '#b07cd0', pattern: hatch}
+  sicilians: {priority: 4, color: '#e67e22', color_dark: '#f5a35c', pattern: hatch, aliases: [squadre, picciotti]}
+  britain: {priority: 4, color: '#c0392b', color_dark: '#ef6b5b', pattern: hatch}

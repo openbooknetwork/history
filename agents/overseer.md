@@ -123,6 +123,12 @@ Keep `rules.md` current from `final-brief` on. A ruling that every later agent h
 the moment you make it, and `decisions.md` keeps its reason. Every agent reads `rules.md`. Only you, the user and
 whoever reviews the run read `decisions.md`, so no rule stands there alone.
 
+`rules.md` is an input of the build, as the brief is: every agent's work rests on it. From the start of the build
+workflow it does not change. A rule that has to be added or changed after that is not applied on the run, by you or
+by a reviewer: end the session, change the rule, write the reason to `decisions.md`, and start the build again, so
+that every agent works and reviews from the same rules. A ruling on one case, that no later agent has to follow, is
+no rule: it goes to `decisions.md` alone and the build goes on.
+
 Write to `decisions.md` as you go: a step that ends, a choice made in the user's place, and what is left to do.
 One line each, with the reason. A step that ends has the line `step <name>: done`, with the date and what it
 made. After a break, a restart or a compaction, read `decisions.md` and `rules.md` again, and run the launcher:

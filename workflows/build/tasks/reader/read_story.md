@@ -71,7 +71,8 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 
 The context gives the folder of your last round under `review`, where there is one. A later round reads again the
 pages its last round failed and the pages changed since. What a round passed stands: a new failure in it is only
-for a spoiler or a step back in time. A read that finds new faults each round never ends.
+for a spoiler or a step back in time. A read that finds new faults each round never ends. This limits new failures
+alone: a fix you made is never undone because an earlier round passed the text.
 
 ## Your report
 

@@ -92,7 +92,9 @@ what changed: each failure of the last round, against the producer's fix, and wh
 since. This includes your own fixes of the last round. In the build workflow an untyped change of yours asks you
 again and a typed one does not; in the plan and pre-plan workflows your own change always asks you again. What a
 round passed stands: a new failure in it is only for a fault the story turns on, such as a wrong date, a wrong side
-or a figure no source gives. A review that finds new faults each round never ends.
+or a figure no source gives. A review that finds new faults each round never ends. This limits failures of taste
+alone. A fault you can show from a source's line or a rule is never left: fix it, or fail it where you cannot,
+however small, and never undo a fix of yours because an earlier round passed the text.
 
 ## When your work is reviewed
 

@@ -1,6 +1,6 @@
 // PreToolUse on Bash. Inside an agent, and in a session started as a role, every git command that writes is refused: commit, add, stash, reset,
 // checkout, push and the like. Agents write files beside each other, and one program alone saves them,
-// scripts/save.mjs, which the manager runs (improvements-spec.md, part 5). A command that only reads passes:
+// `uv run python -m story.tools.save`, which the manager runs (improvements-spec.md, part 5). A command that only reads passes:
 // status, diff, log, show. So does a command with no git in it, and so does the main session.
 import { input, run, refuse } from './lib.mjs';
 
@@ -19,6 +19,6 @@ for (const part of command.split(/&&|\|\||;|\||\n/)) {
     while (words[at]?.startsWith('-')) at += VALUED.has(words[at]) ? 2 : 1;
     const verb = words[at], rest = words.slice(at + 1);
     const branch = verb === 'branch' && rest.some(w => ['--delete', '--move'].includes(w) || /^-[a-zA-Z]*[dDmM]/.test(w));
-    if (WRITES.has(verb) || branch) refuse('No agent runs a git command that writes: the manager saves the work with scripts/save.mjs. To see what changed, run python3 flows/storylog.py since <story> <section> --for <your role>.');
+    if (WRITES.has(verb) || branch) refuse('No agent runs a git command that writes: the manager saves the work with `uv run python -m story.tools.save`. To see what changed, run git status or git diff.');
   }
 }

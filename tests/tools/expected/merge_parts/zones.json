@@ -1,0 +1,23 @@
+{
+ "status": 0,
+ "stdout": "first: 5 zones\nsecond: 1 zones\nthird: 1 zones\nno page missing\nno page 0\n",
+ "stderr": "",
+ "files": {
+  "content/demo/.plans/zones.yaml": "first: [rome-264, Carthage, 'a,b', 12, x$&y]\nsecond: [b]\nthird: [c]\nmissing: [d]\n0: []\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: [b]\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [rome-264, \"Carthage\", \"a, b\", 12, \"x$&y\"]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/story.yaml": "id: demo\n"
+ },
+ "input": {
+  "content/demo/story.yaml": "id: demo\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/.plans/zones.yaml": "first: [rome-264, Carthage, 'a,b', 12, x$&y]\nsecond: [b]\nthird: [c]\nmissing: [d]\n0: []\n"
+ }
+}

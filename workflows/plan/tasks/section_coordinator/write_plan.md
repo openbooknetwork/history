@@ -27,7 +27,9 @@ into your report. A page whose `tells` no source gives has an entry in `not_foun
 needs no `rests_on`.
 
 A battle with phases is planned by its own task: give it its entry in `battles.yaml` with `id`, `page` and
-`phases: true` alone, and write no phase page.
+`phases: true` alone, and write no phase page. The `account` of the page that holds its card leads into the battle
+and stops where the fighting starts: the course, the result and the losses are the phase pages', as "A battle
+with phase pages" in `agents/text.md` says.
 
 ## The work
 
@@ -39,12 +41,19 @@ A battle with phases is planned by its own task: give it its entry in `battles.y
    the markers `pages.yaml` gives it. For each page fix its frame, and its zones, routes and markers. A zone is a
    zone of the map design that serves your section, and on the pages the design gives it where it gives pages. A
    route's family is a family of the design that serves your section. Give each route and marker its basis. A
-   `reconstruction` says in `why` what it is inferred from. Give each route the passage that gives its stations.
+   `reconstruction` says in `why` what it is inferred from, and what no source leads to stays off the map. Give each
+   route the passage that gives its stations, by its author and its place in the work.
 3. **Cards.** Write the card of each battle that has a card alone,
    `content/<story>/shared/battles/<battle id>/battle.yaml`, from its entry in `battles.yaml`: the sides with
    their families, the commanders, strengths and casualties, and the outcome. Its format is "Battles" in
    `node_modules/@openbooknetwork/harita/README.md`. A side's family is a family or an alias of the map design.
-4. **Plan files**, in the layouts below. Then check the task, and put right what it lists.
+   The battle coordinator writes the card of a battle with phases. An image the plan gives the card goes in its
+   `images` list by its name, as a placeholder. Every card stands before a page that shows it is built.
+4. **Plan files**, in the layouts below. Run `uv run python -m story.validators.plan_check <story> <number>` and
+   fix each problem it prints, until it prints `ok`. Then check the task, and put right what it lists. One fact
+   stands in one file: a page's title, date and markers are in `pages.yaml` alone, and the other files name a page
+   by its id and repeat nothing of it. Every event of your section's claims is on a page, or under `left_out` in
+   `text.yaml` with its reason.
 
 ```yaml
 # map.yaml: the cartographer and the map auditor read it. By page id.
@@ -117,17 +126,11 @@ Where the task says the plan lacks something, the context lists under `lacks` ea
 
 ## The review
 
-A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
-
-A fact-checker reads your plan. Where its last review has failures, the task asks you again: the context gives them
-under `failures` by reviewer, and your review file of each reviewer under `reviews`. Put each right, and write nothing
-into the review file: Winslow sees the change and asks the reviewers again. A fix for one reviewer asks every reviewer
-again. Where your work stands as it is, leave it unchanged for that failure, add `reply` to it in double quotes, and set
-`actioned: true` in that reviewer's file: a person then decides. Do this only for failures you leave unchanged. Where
-the task is blocked because the limit of reviews is reached, set nothing: a person resolves it.
+A fact-checker reads your plan. Answer its review as "When your work is reviewed" in `agents/reviews.md` says.
 
 ## Your report
 
 The page count beside the count the brief expected, each page you would add, drop or split, each point where the
 brief's lines did not fit the sources, each family or zone the map design lacks, and the id of each page that
-rests on a `single`, `disputed` or `open` claim.
+rests on a `single`, `disputed`, `open` or `thin` claim. Each decision that is the plan's own and rests on no
+source, such as two events merged into one page, is a line of the report too.

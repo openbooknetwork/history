@@ -29,38 +29,16 @@ Search the file for the quote and read the passage around it.
 Check in full each date, each place and each figure, every `agreed` claim, every entry of `not_found`, and each
 claim the story turns on. Of the rest, read one in three.
 
-## Who finds it fixes it
-
-A fault you can put right from where you stand, with no research of the producer's, you put right yourself in the
-producer's file: a wording, a quote you have read in its file, a date or a figure the source gives, a name in its
-form. List each such fix in your round file under `fixed`, with what it was about and what you changed, and the
-producer is not asked about it:
-
-```yaml
-fixed:
-  - claim: "040.7"
-    did: "Added Trevelyan's line for the date, which the claim gave with no quote."
-```
-
-A fault you cannot fix so, or one you are not sure of, goes into your review as a failure, and the producer puts
-it right.
-
-## What you do with a fault
-
-You change the producer's work only as "Who finds it fixes it" says. Every fault you find goes into your review, and the
-researcher puts it right.
-
-The context gives the folder of the last round under `review`, where there is one. A round after the first checks
-what changed: each failure of the last round, against the researcher's fix, and each claim the researcher added or
-changed since. This includes your own fixes of the last round, since your own change also asks you again. The
-claims a round passed stand: a new failure in one of them is only for a fault the story turns on, such as a wrong
-date, a wrong side or a figure no quote gives. A review that finds new faults each round never ends, and the
-researcher answers what you asked.
-
 ## The review
 
-A review is a folder, a round, with one file for the researcher. Write in it the file the context names under
-`files`, under exactly that name, with the `fingerprint` it gives, in double quotes. Change no earlier round.
+Fix what you can and write each round as "Fixing while you review", "A round" and "A later round" in
+`agents/reviews.md` say. Every fault you do not fix goes into your review, and the researcher puts it right. A
+later round also checks each claim the researcher added or changed since, and a new failure in a claim a round
+passed is only for a figure no quote gives, or another fault the story turns on. The researcher answers what you
+asked.
+
+A review has one file, for the researcher. Change no earlier round. Each failure names the `claim` or the `page` it
+is about, or neither for a fault of the whole section. Where the claims pass, write `failures: []`:
 
 ```yaml
 failures:
@@ -68,16 +46,12 @@ failures:
     says: "The quote gives the date of the surrender, not who commanded."
   - page: reims
     says: "No claim gives who crowned the king."
+fixed:
+  - claim: "040.7"
+    did: "Added Trevelyan's line for the date, which the claim gave with no quote."
 actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
-
-- Each failure has what it `says` and the `claim` or the `page` it is about, or neither for a fault of the whole
-  section. Put every text in double quotes, with a `\"` for a double quote inside.
-- Where the claims pass, write `failures: []`.
-- Write the round in a folder `.review-<n>.tmp` beside the folder the context gives under `write`, with `<n>` the
-  number in that folder's name. Then move it to the `write` path with one `mv`, so Winslow never reads half a round.
-- Then check the task again.
 
 ## Your report
 

@@ -41,7 +41,7 @@ npm version minor && git push --follow-tags
 
 ## Photographs
 
-`scripts/fetch-candidates.mjs` searches Wikimedia Commons with the terms in a queries file and downloads
+`story/images/fetch_candidates.py` searches Wikimedia Commons with the terms in a queries file and downloads
 candidate photos with their author and licence into `content/<story>/.candidates/<page>/`, plus an `index.yaml`
 describing each file. A candidate the book already holds is not downloaded again, and `index.yaml` lists it with
 `held: <image id>`. Review the candidates, and add each chosen one by its `url` from `index.yaml` with
@@ -66,5 +66,5 @@ Keep the file in `.cache/`, which git ignores, and pass it with `--queries`. `--
 `.candidates/<name>/` so that two fetches at once keep separate index files.
 
 ```
-node scripts/fetch-candidates.mjs maya-civilization --queries .cache/image-queries.yaml --limit 6
+uv run python -m story.images.fetch_candidates maya-civilization --queries .cache/image-queries.yaml --limit 6
 ```

@@ -4,21 +4,19 @@ polygonToLine and bboxClip, point-in-polygon-hao's test with robust-predicates' 
 geodesic distance to a line, length, along and area. Natural Earth's land, as topojson-client draws it from
 world-atlas, is here too.
 
-The trigonometry is fdlibm's, as Node's. Where turf loops over thousands of segments or vertices, numpy does the
-work: a point's place against a ring takes only exact float arithmetic, which numpy does as JavaScript does, and the
-distance to a line is first estimated by numpy for every segment and then computed exactly, as turf would, for
-the segments the estimate cannot rule out, so the answer is turf's to the last bit."""
+Where turf loops over thousands of segments or vertices, numpy does the work: a point's place against a ring takes
+only exact float arithmetic, and the distance to a line is first estimated by numpy for every segment and then
+computed exactly, as turf would, for the segments the estimate cannot rule out."""
 
 import json
 import math
+from math import asin, atan2, cos, sin
 from bisect import bisect_left
 from fractions import Fraction
 from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
-
-from .js_like import js_asin, js_atan2, js_cos, js_sin
 
 EARTH_RADIUS = 63710088e-1
 FACTORS = {"kilometers": EARTH_RADIUS / 1e3, "degrees": 360 / (2 * math.pi), "radians": 1}
@@ -28,7 +26,7 @@ LAND = Path("node_modules/world-atlas/land-10m.json")
 # --- helpers ---------------------------------------------------------------------------------------------------
 
 def degrees_to_radians(degrees):
-    """turf's degreesToRadians, which first takes the angle modulo 360 as JavaScript's % does."""
+    """turf's degreesToRadians, which first takes the angle modulo 360, keeping its sign."""
     return math.fmod(degrees, 360) * math.pi / 180
 
 
@@ -76,18 +74,18 @@ def distance(a, b, units="kilometers"):
     d_lat = degrees_to_radians(b[1] - a[1])
     d_lon = degrees_to_radians(b[0] - a[0])
     lat1, lat2 = degrees_to_radians(a[1]), degrees_to_radians(b[1])
-    s_lat, s_lon = js_sin(d_lat / 2), js_sin(d_lon / 2)
-    h = s_lat * s_lat + s_lon * s_lon * js_cos(lat1) * js_cos(lat2)
-    return 2 * js_atan2(math.sqrt(h), math.sqrt(1 - h)) * FACTORS[units]
+    s_lat, s_lon = sin(d_lat / 2), sin(d_lon / 2)
+    h = s_lat * s_lat + s_lon * s_lon * cos(lat1) * cos(lat2)
+    return 2 * atan2(math.sqrt(h), math.sqrt(1 - h)) * FACTORS[units]
 
 
 def bearing(a, b):
     """turf.bearing, from a to b, in degrees from north."""
     lon1, lon2 = degrees_to_radians(a[0]), degrees_to_radians(b[0])
     lat1, lat2 = degrees_to_radians(a[1]), degrees_to_radians(b[1])
-    x = js_sin(lon2 - lon1) * js_cos(lat2)
-    y = js_cos(lat1) * js_sin(lat2) - js_sin(lat1) * js_cos(lat2) * js_cos(lon2 - lon1)
-    return radians_to_degrees(js_atan2(x, y))
+    x = sin(lon2 - lon1) * cos(lat2)
+    y = cos(lat1) * sin(lat2) - sin(lat1) * cos(lat2) * cos(lon2 - lon1)
+    return radians_to_degrees(atan2(x, y))
 
 
 def destination(origin, dist, heading, units="kilometers"):
@@ -95,8 +93,8 @@ def destination(origin, dist, heading, units="kilometers"):
     lng1, lat1 = degrees_to_radians(origin[0]), degrees_to_radians(origin[1])
     b = degrees_to_radians(heading)
     r = dist / FACTORS[units]
-    lat2 = js_asin(js_sin(lat1) * js_cos(r) + js_cos(lat1) * js_sin(r) * js_cos(b))
-    lng2 = lng1 + js_atan2(js_sin(b) * js_sin(r) * js_cos(lat1), js_cos(r) - js_sin(lat1) * js_sin(lat2))
+    lat2 = asin(sin(lat1) * cos(r) + cos(lat1) * sin(r) * cos(b))
+    lng2 = lng1 + atan2(sin(b) * sin(r) * cos(lat1), cos(r) - sin(lat1) * sin(lat2))
     return [radians_to_degrees(lng2), radians_to_degrees(lat2)]
 
 
@@ -139,7 +137,7 @@ def ring_area(coords):
         lower = coords[i]
         middle = coords[0 if i + 1 == n else i + 1]
         upper = coords[(i + 2) % n if i + 2 >= n else i + 2]
-        total += (upper[0] * (math.pi / 180) - lower[0] * (math.pi / 180)) * js_sin(middle[1] * (math.pi / 180))
+        total += (upper[0] * (math.pi / 180) - lower[0] * (math.pi / 180)) * sin(middle[1] * (math.pi / 180))
     return total * (EARTH_RADIUS * EARTH_RADIUS / 2)
 
 
@@ -347,7 +345,7 @@ def boolean_point_in_polygon(pt, f):
 def _vector(lnglat):
     """nearest-point-on-line's lngLatToVector."""
     lat, lng = degrees_to_radians(lnglat[1]), degrees_to_radians(lnglat[0])
-    return (js_cos(lat) * js_cos(lng), js_cos(lat) * js_sin(lng), js_sin(lat))
+    return (cos(lat) * cos(lng), cos(lat) * sin(lng), sin(lat))
 
 
 def _dot(a, b):
@@ -380,8 +378,8 @@ def _nearest_on_segment(a, b, c):
     near = i1 if _dot(vc, i1) > _dot(vc, i2) else i2
     unit = _normalize(axis)
     if _dot(_cross(va, near), unit) >= 0 and _dot(_cross(near, vb), unit) >= 0:
-        lat = radians_to_degrees(js_asin(min(max(near[2], -1), 1)))
-        return [radians_to_degrees(js_atan2(near[1], near[0])), lat]
+        lat = radians_to_degrees(asin(min(max(near[2], -1), 1)))
+        return [radians_to_degrees(atan2(near[1], near[0])), lat]
     return a if _dot(va, vc) > _dot(vb, vc) else b
 
 

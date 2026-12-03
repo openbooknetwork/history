@@ -4,7 +4,6 @@ measured in a browser on 25 Nov 2026. A battle card docks at the end edge of a l
 
 import math
 
-from .common import js_round
 
 SCREENS = [
     {"name": "laptop", "pane": [792, 818], "pad": [40, 40]},
@@ -17,9 +16,22 @@ MAP, PAD, DOCK = SCREENS[0]["pane"], SCREENS[0]["pad"][0], 467
 ICON, THUMB = 20, 40
 
 
+class OffMap(ValueError):
+    """A point that is no place on Earth: a latitude past 90 degrees or a longitude past 180."""
+
+
+# the edge of a web map: MapLibre draws no further north or south
+EDGE = 85.0511
+
+
 def merc(lnglat):
-    """Web mercator, the world one unit wide."""
+    """Web mercator, the world one unit wide. A point beyond the edge of a web map is drawn on the edge, as MapLibre
+    draws it; a point that is no place on Earth raises OffMap."""
     lng, lat = lnglat
+    if not (math.isfinite(lng) and math.isfinite(lat) and -180 <= lng <= 180 and -90 <= lat <= 90):
+        raise OffMap(f"[{lng}, {lat}] is no place on Earth: a latitude lies between -90 and 90 and a longitude "
+                     f"between -180 and 180. Are its lng and lat swapped? A point is written [lng, lat].")
+    lat = max(-EDGE, min(EDGE, lat))
     return [lng / 360, -math.log(math.tan(math.pi / 4 + lat * math.pi / 360)) / (2 * math.pi)]
 
 
@@ -71,5 +83,5 @@ def crowded(bbox, places, card=False):
             px = math.hypot(at[i][1][0] - at[j][1][0], at[i][1][1] - at[j][1][1]) * k
             room = (at[i][2] + at[j][2]) / 2
             if px < room:
-                out.append([at[i][0], at[j][0], js_round(px), room])
+                out.append([at[i][0], at[j][0], round(px), room])
     return out

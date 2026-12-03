@@ -23,15 +23,18 @@ Read these in full first:
 
 1. **Pages.** Make the section's folder with its `group.yaml` and its `title`, and for each page of `pages.yaml`
    that is no phase page its folder, `<nnn>-<page id>`, with `page.yaml`: the title, `date`, `when`, `bbox`, the
-   ids of its zones, routes and markers, its battle, its tally where the story has one, and its `sources`. The
-   phase pages are the battle implementor's: leave a gap in the numbers after a battle's page for them.
+   ids of its zones, routes and markers, its battle, its tally where the story has one, and its `sources`. A page
+   that already has a folder keeps its id. The phase pages are the battle implementor's: leave a gap in the numbers
+   after a battle's page for them. The page that holds the card of a battle with phases shows the armies coming to
+   the field and nothing of how it ends: a retreat, a flight or a zone the battle wins goes on the page after its
+   phases. `agents/pages.md`, Battle plans.
 2. **Zones.** List on each page the zones `map.yaml` gives it. The map keeper drew them, and you draw none: a
    zone that is missing, or whose border does not fit your page, goes into your report.
 3. **Routes and markers.** Draw each route through the stations `map.yaml` gives it, into the page's `routes/`
    folder, and place each marker by the coordinates of its article, in the page's `markers.yaml`. Keep a sea
    route on water and a land route on land along its whole length, and test it with
-   `node scripts/route-surface.mjs <story> <section number>`: put right each stretch it lists, or say in your
-   report why it stands, such as a stretch within two kilometres of a port the route calls at. Where the page's
+   `uv run python -m story.validators.route_surface <story> <section number>`: put right each stretch it lists, or say
+   in your report why it stands, such as a stretch within two kilometres of a port the route calls at. Where the page's
    `images` in `text.yaml` gives an image to a marker, write its name as the marker's `image`: it is a placeholder
    until the story's images are placed. The marker ids of `pages.yaml` are frozen: the section's writer links them,
    so write each as planned, in its order, and rename none. A marker that needs another id goes into your report.
@@ -43,21 +46,15 @@ Read these in full first:
    check of the section's pages, the names check and the linter, each on the section's map files. Where it says the
    maps lack something, the context lists under `lacks` each thing that is missing: fix each in a file you wrote, or
    in your generator and run it again. A page with no text yet waits for it, and the check passes: write no text.
-   Take no capture and start no server: the map auditor looks at the pages.
+   Take no capture and start no server: the map auditor looks at the pages. A problem that names a text or a
+   battle another agent has yet to write stays as it is.
 
 Write only the section's page files, routes and markers, and your generator.
 
 ## The review
 
-A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
-
-A map auditor checks your maps against the sources and the captures. Where its last review has failures, the task asks
-you again: the context gives them under `failures` by reviewer, and your review file of each reviewer under `reviews`.
-Put each right, and write nothing into the review file: Winslow sees the change and asks the reviewers again. A fix for
-one reviewer asks every reviewer again. Where your work stands as it is, leave your work unchanged for that failure, add
-`reply` to it in double quotes, and set `actioned: true` in that reviewer's file: a person then decides. Do this only
-for failures you leave unchanged. Where the task is blocked because the limit of reviews is reached, set nothing: a
-person resolves it.
+A map auditor checks your maps against the sources and the captures. Answer its review as "When your work is
+reviewed" in `agents/reviews.md` says.
 
 ## Your report
 

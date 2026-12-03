@@ -1,0 +1,27 @@
+{
+ "steps": [
+  {
+   "args": [
+    "pack",
+    "--from",
+    "src"
+   ],
+   "code": 0,
+   "stdout": "transcripts-pack/pack-001.tar.gz: 1 transcripts, 0.0 MB\ntranscripts-pack/pack-002.tar.gz: 2 transcripts, 0.0 MB\n3 transcripts are packed in 2 archives. Commit transcripts-pack/.\n",
+   "stderr": ""
+  }
+ ],
+ "files": {
+  "transcripts-pack/manifest.json": "{\n \"packs\": [\n  {\n   \"archive\": \"pack-001.tar.gz\",\n   \"files\": 1,\n   \"at\": \"<time>\"\n  },\n  {\n   \"archive\": \"pack-002.tar.gz\",\n   \"files\": 2,\n   \"at\": \"<time>\"\n  }\n ],\n \"files\": {\n  \"a.jsonl\": {\n   \"sha\": \"1905da59e2fb6c4049952c39c2504eded8089593c355d69e690582d82b991065\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"b.jsonl\": {\n   \"sha\": \"1905da59e2fb6c4049952c39c2504eded8089593c355d69e690582d82b991065\",\n   \"pack\": \"pack-002.tar.gz\"\n  },\n  \"c.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-002.tar.gz\"\n  }\n }\n}\n",
+  "transcripts-pack/pack-001.tar.gz": [
+   "._a.jsonl",
+   "a.jsonl"
+  ],
+  "transcripts-pack/pack-002.tar.gz": [
+   "._b.jsonl",
+   "._c.jsonl",
+   "b.jsonl",
+   "c.jsonl"
+  ]
+ }
+}

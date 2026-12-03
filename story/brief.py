@@ -27,6 +27,7 @@ import re
 import yaml
 
 from .disk import load, sections, tally
+from .parsecache import parsed
 
 HEAD = "Slice of brief.md for {number}, cut by the task slice-brief. It is not edited: a change goes into brief.md."
 RANGE = re.compile(r"(\d{3})(?:\s*[–-]\s*(\d{3}))?")
@@ -153,7 +154,7 @@ class Brief:
         """The sections that have a slice in `.plan/brief/`, each a mapping with its `number` and its `id`, in the
         order of the numbers. A workflow that comes after the outline takes its sections from here."""
         files = sorted(self.folder.glob("*.yaml")) if self.folder.is_dir() else []
-        entries = (yaml.safe_load(file.read_text()) for file in files)
+        entries = (parsed("safe", file.read_text(), yaml.safe_load) for file in files)
         return [entry for entry in entries if isinstance(entry, dict) and entry.get("number")]
 
     def slice_digest(self, number):

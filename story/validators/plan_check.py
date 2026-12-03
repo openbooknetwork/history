@@ -1,5 +1,5 @@
-"""Checks the plans of a story against their schemas and against each other, ported from scripts/plan-check.mjs.
-From the root of the repository:
+"""Checks the plans of a story against their schemas and against each other, ported from scripts/plan-check.mjs,
+now retired. From the root of the repository:
 
     python -m story.validators.plan_check <story> [section number ...]
 
@@ -10,6 +10,7 @@ schemas it checks that one fact stands in one file, that the pages run in time o
 that its neighbours colour, and notes the places an account names and its map does not mark and the markers that
 stand on each other at a page's opening view. Prints the notes, then ok or each problem."""
 
+import json
 import os
 import re
 import sys
@@ -17,42 +18,83 @@ from pathlib import Path
 
 import regex
 
-from .common import story_dir
-from .plan_js import (JS_NOT_S, UNDEF, CORE_LOADER, YamlError, basename, is_num, join, js_entries, js_gt, js_includes,
-                      js_iter, js_json, js_keys, js_map, js_string, js_trim, js_values, key, load_yaml, nullish, opt,
-                      prop, read_text, readdir, js_sort, say, strict_eq, truthy, u16len, u16slice)
+from .. import yamlread
+from .common import say, story_dir
 from .plan_zones import bare_land, built_neighbour, parse_json, walk
-from .view import crowded
+from .view import OffMap, crowded
 
 SCHEMAS = Path(__file__).resolve().parents[2] / "scripts" / "plan-schemas"
-USAGE = "usage: node scripts/plan-check.mjs <story> [section number ...], from the repo root"
+USAGE = "usage: python -m story.validators.plan_check <story> [section number ...], from the repo root"
+MISSING = object()  # a plan file that is not there, or a field a mapping lacks
 
 
 class Stop(Exception):
-    """A run that cannot check anything: the script's message, and exit code 2."""
+    """A run that cannot check anything: the message, and exit code 2."""
 
 
 def kind(v):
-    """A value's JSON Schema type, where a number with no fraction is an integer, as in JavaScript."""
+    """A value's JSON Schema type, where a number with no fraction is an integer."""
     if isinstance(v, list):
         return "array"
     if v is None:
         return "null"
-    if is_num(v):
+    if isinstance(v, bool):
+        return "boolean"
+    if isinstance(v, (int, float)):
         return "integer" if v == v and abs(v) != float("inf") and float(v).is_integer() else "number"
-    return {bool: "boolean", str: "string", dict: "object"}[type(v)]
+    return {str: "string", dict: "object"}[type(v)]
 
 
-def js_join(items, sep):
-    """Array.prototype.join: null and undefined as nothing."""
-    return sep.join("" if x is None or x is UNDEF else js_string(x) for x in items)
+def show(v):
+    """A value as a message prints it."""
+    if v is None or v is MISSING:
+        return "none"
+    if isinstance(v, bool):
+        return "true" if v else "false"
+    if isinstance(v, list):
+        return ", ".join(show(x) for x in v)
+    return str(v)
+
+
+def get(o, k, default=None):
+    """A field of a mapping; default where o is no mapping or lacks it."""
+    return o.get(k, default) if isinstance(o, dict) else default
+
+
+def listed(v):
+    """v where it is a list, else no items."""
+    return v if isinstance(v, list) else []
+
+
+def same(a, b):
+    """Equal and of the same kind: true is not 1."""
+    return a == b and isinstance(a, bool) == isinstance(b, bool)
+
+
+def among(items, v):
+    """Whether v is one of items, by same()."""
+    return any(same(x, v) for x in items)
+
+
+def hashable(v):
+    """A value as a key of a set: a mapping or a list by its identity."""
+    return id(v) if isinstance(v, (dict, list)) else (type(v) is bool, v)
+
+
+def entries(v):
+    """The (key, value) pairs of a mapping, or of a list by its indexes as text."""
+    if isinstance(v, dict):
+        return list(v.items())
+    if isinstance(v, list):
+        return [(str(i), x) for i, x in enumerate(v)]
+    return []
 
 
 _patterns = {}
 
 
 def pattern(source):
-    """A schema's pattern as JavaScript's RegExp with no flags reads it: \\d is ASCII and $ ends the string."""
+    """A schema's pattern as JSON Schema reads it, an ECMA regex: \\d is ASCII and $ ends the string."""
     if source not in _patterns:
         out, i, in_class = [], 0, False
         while i < len(source):
@@ -70,22 +112,14 @@ def pattern(source):
 
 def order(when):
     """A when as a number that sorts: a year BC counts backwards and its months forwards. None for no date."""
-    m = re.match(r"(-?)([0-9]{4})(?:-([0-9]{2}))?(?:-([0-9]{2}))?\Z", js_string(when))
+    m = re.match(r"(-?)([0-9]{4})(?:-([0-9]{2}))?(?:-([0-9]{2}))?\Z", str(yamlread.text(when)))
     if not m:
         return None
     return (-1 if m[1] else 1) * int(m[2]) * 10000 + int(m[3] or 0) * 100 + int(m[4] or 0)
 
 
-def js_in(k, o):
-    """k in o, for a mapping or a list."""
-    k = js_string(k)
-    if isinstance(o, dict):
-        return k in o
-    return k == "length" or (k.isdigit() and k.isascii() and str(int(k)) == k and int(k) < len(o))
-
-
 def escape(s):
-    """A string as a literal of a JavaScript regex, escaped as the script escapes it."""
+    """A string as a literal of a regex."""
     return re.sub(r"[.*+?^${}()|[\]\\]", lambda m: "\\" + m[0], s)
 
 
@@ -102,7 +136,7 @@ class Checker:
     def schema(self, name):
         """A plan schema of scripts/plan-schemas/."""
         if name not in self.schemas:
-            self.schemas[name] = parse_json(read_text(SCHEMAS / f"{name}.schema.json"))
+            self.schemas[name] = parse_json(yamlread.read(SCHEMAS / f"{name}.schema.json"))
         return self.schemas[name]
 
     def validate(self, v, s, at, file):
@@ -110,45 +144,52 @@ class Checker:
         def say_(text):
             """Notes a problem of the value at `at`."""
             self.problems.append(f"{file}: {at or 'the file'} {text}")
-        enum = opt(s, "enum")
-        if truthy(enum) and not js_includes(enum, v):
-            return say_(f"is {js_json(v)}, not one of {js_join(enum, ', ')}")
-        if truthy(opt(s, "type")):
-            t = opt(s, "type")
+        if not isinstance(s, dict):
+            return None
+        enum = s.get("enum")
+        if isinstance(enum, list) and not among(enum, v):
+            return say_(f"is {json.dumps(v, ensure_ascii=False, separators=(",", ":"))}, not one of {show(enum)}")
+        if s.get("type"):
+            t = s["type"]
             types, k = (t if isinstance(t, list) else [t]), kind(v)
-            if not js_includes(types, k) and not (k == "integer" and js_includes(types, "number")):
-                shown = ("a list" if k == "array" else "a mapping") if k in ("object", "array") else js_json(v)
-                return say_(f"is {shown}, not {js_join(types, ' or ')}")
-        if isinstance(v, str) and truthy(opt(s, "pattern")) and not pattern(opt(s, "pattern")).search(v):
-            say_(f'is "{v}", which is not of the form {js_string(opt(s, "pattern"))}')
+            if k not in types and not (k == "integer" and "number" in types):
+                shown = ("a list" if k == "array" else "a mapping") if k in ("object", "array") else \
+                    json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+                return say_(f"is {shown}, not {' or '.join(map(str, types))}")
+        if isinstance(v, str) and s.get("pattern") and not pattern(s["pattern"]).search(v):
+            say_(f'is "{v}", which is not of the form {s["pattern"]}')
         if isinstance(v, list):
-            low, high = opt(s, "minItems"), opt(s, "maxItems")
-            if truthy(low) and len(v) < low:
-                say_(f"has {len(v)} entries, fewer than {js_string(low)}")
-            if truthy(high) and len(v) > high:
-                say_(f"has {len(v)} entries, more than {js_string(high)}")
-            if truthy(opt(s, "items")):
+            low, high = s.get("minItems"), s.get("maxItems")
+            if low and len(v) < low:
+                say_(f"has {len(v)} entries, fewer than {low}")
+            if high and len(v) > high:
+                say_(f"has {len(v)} entries, more than {high}")
+            if isinstance(s.get("items"), dict):
                 for i, x in enumerate(v):
-                    self.validate(x, opt(s, "items"), f"{at}[{js_string(nullish(opt(x, 'id'), i))}]", file)
+                    ident = get(x, "id")
+                    self.validate(x, s["items"], f"{at}[{show(i if ident is None else ident)}]", file)
         elif isinstance(v, dict):
-            for k in js_iter(nullish(opt(s, "required"), [])):
-                if opt(v, k) is UNDEF:
-                    say_(f"has no {js_string(k)}")
-            more = opt(s, "additionalProperties")
+            for k in listed(s.get("required")):
+                if k not in v:
+                    say_(f"has no {k}")
+            more = s.get("additionalProperties")
             for k, x in v.items():
-                sub = nullish(opt(opt(s, "properties"), k), more if isinstance(more, dict) or more is None else None)
-                if truthy(sub):
+                sub = get(s.get("properties"), k)
+                if sub is None:
+                    sub = more if isinstance(more, dict) else None
+                if isinstance(sub, dict):
                     self.validate(x, sub, f"{at}.{k}" if at else k, file)
                 elif more is False:
                     say_(f"has an unknown field {k}")
+        return None
 
     def load(self, file, name):
-        """A plan file, checked against its schema: UNDEF where it is missing, None where it is no YAML."""
+        """A plan file, checked against its schema: MISSING where it is not there, None where it is no YAML."""
         if not os.path.exists(file):
-            return UNDEF
+            return MISSING
         try:
-            doc = load_yaml(read_text(file))
-        except YamlError as e:
+            doc = yamlread.load(yamlread.read(file))
+        except yamlread.YamlError as e:
             self.problems.append(f"{file}: is not valid YAML, {e.reason}")
             return None
         self.validate(doc, self.schema(name), "", file)
@@ -162,42 +203,48 @@ class Checker:
                 if not (f.endswith(".geojson") and "zones" in f.split("/")):
                     continue
                 try:
-                    doc = parse_json(read_text(f))
-                    n = opt(prop(nullish(opt(prop(doc, "features"), 0), doc), "properties"), "name")
-                    if truthy(n):
-                        values = js_values(n) if isinstance(n, (dict, list)) else []
-                        name = nullish(opt(n, "en"), values[0] if values else UNDEF) \
-                            if isinstance(n, (dict, list)) else n
-                        self.zone_names[basename(f, ".geojson")] = js_string(name)
+                    doc = parse_json(yamlread.read(f))
+                    features = get(doc, "features")
+                    first = features[0] if isinstance(features, list) and features and features[0] is not None \
+                        else doc
+                    n = get(get(first, "properties"), "name")
+                    if isinstance(n, dict):
+                        n = n["en"] if n.get("en") is not None else next(iter(n.values()), None)
+                    elif isinstance(n, list):
+                        n = n[0] if n else None
+                    if n:
+                        self.zone_names[os.path.basename(f)[:-len(".geojson")]] = show(n)
                 except Exception:
                     pass  # no drawing
             for f in files:
-                if basename(f) != "zones.yaml":
+                if os.path.basename(f) != "zones.yaml":
                     continue
                 try:
-                    for k, v in js_entries(nullish(load_yaml(read_text(f), CORE_LOADER), {})):
-                        if truthy(opt(v, "name")):
-                            self.zone_names[k] = js_string(opt(v, "name"))
-                except Exception:
-                    pass  # not a list of zones
+                    doc = yamlread.load(yamlread.read(f))
+                except yamlread.YamlError:
+                    continue  # not a list of zones
+                for k, v in entries(doc):
+                    if get(v, "name"):
+                        self.zone_names[k] = show(v["name"])
             self.zone_names[""] = ""
         return self.zone_names.get(ident, "") if isinstance(ident, str) else ""
 
     def run(self):
         """Checks the story's sections, and returns (notes, problems), each once, in the order found."""
-        plan = join(self.dir, ".plan")
-        sections = js_sort([n for n in readdir(plan) if re.match(r"[0-9]{3}-", n) and os.path.isdir(join(plan, n))]) \
+        plan = os.path.join(self.dir, ".plan")
+        sections = sorted(n for n in os.listdir(plan)
+                          if re.match(r"[0-9]{3}-", n) and os.path.isdir(os.path.join(plan, n))) \
             if os.path.exists(plan) else []
         checked = [n for n in sections if not self.only or n[:3] in self.only]
         if not checked:
             raise Stop(f"{plan} holds no section folder{f' numbered {", ".join(self.only)}' if self.only else ''}")
-        places = self.places(join(plan, "names.md"))
+        places = self.places(os.path.join(plan, "names.md"))
         last = None  # the page ahead, across sections
         marked, battle_home = {}, {}
         for name in sections:
-            folder, check, before = join(plan, name), name in checked, len(self.problems)
-            pages = self.load(join(folder, "pages.yaml"), "pages")
-            if pages is UNDEF:
+            folder, check, before = os.path.join(plan, name), name in checked, len(self.problems)
+            pages = self.load(os.path.join(folder, "pages.yaml"), "pages")
+            if pages is MISSING:
                 if check:
                     self.problems.append(f"{folder}: has no pages.yaml")
                 continue
@@ -210,7 +257,7 @@ class Checker:
     def places(file):
         """The places of names.md: the first cell of each row of the tables under its "Places" heading."""
         found, in_places = {}, False
-        for line in read_text(file).split("\n") if os.path.exists(file) else []:
+        for line in yamlread.read(file).split("\n") if os.path.exists(file) else []:
             if line.startswith("## "):
                 in_places = re.match(r"## Places\b", line, re.ASCII) is not None
                 continue
@@ -226,54 +273,58 @@ class Checker:
 
         def f(n):
             """A file of the section's folder."""
-            return join(folder, n)
+            return os.path.join(folder, n)
 
-        items = [p for p in pages if truthy(p) and isinstance(p, (dict, list))] if isinstance(pages, list) else []
-        ids = {key(prop(p, "id")) for p in items}
+        items = [p for p in pages if isinstance(p, (dict, list))] if isinstance(pages, list) else []
+        ids = {hashable(get(p, "id")) for p in items}
         for p in items:
-            pid, when = prop(p, "id"), prop(p, "when")
+            pid, when = get(p, "id"), get(p, "when")
             o = order(when)
             if o is not None and last and o < last["o"]:
-                problems.append(f"{f('pages.yaml')}: {js_string(pid)} starts at {js_string(when)}, before "
-                                f"{js_string(last['id'])} ahead of it at {js_string(last['when'])}")
+                problems.append(f"{f('pages.yaml')}: {show(pid)} starts at {show(yamlread.text(when))}, before "
+                                f"{show(last['id'])} ahead of it at {show(yamlread.text(last['when']))}")
             if o is not None:
                 last = {"o": o, "id": pid, "when": when}
-            if sum(1 for q in items if strict_eq(prop(q, "id"), pid)) > 1:
-                problems.append(f"{f('pages.yaml')}: the id {js_string(pid)} stands twice")
-            for m in js_iter(nullish(prop(p, "markers"), [])):
-                if key(m) in marked and marked[key(m)] != name:
-                    problems.append(f"{f('pages.yaml')}: {js_string(pid)} marks {js_string(m)}, which "
-                                    f"{marked[key(m)]} marks too")
+            if sum(1 for q in items if same(get(q, "id"), pid)) > 1:
+                problems.append(f"{f('pages.yaml')}: the id {show(pid)} stands twice")
+            for m in listed(get(p, "markers")):
+                if hashable(m) in marked and marked[hashable(m)] != name:
+                    problems.append(f"{f('pages.yaml')}: {show(pid)} marks {show(m)}, which "
+                                    f"{marked[hashable(m)]} marks too")
                 else:
-                    marked[key(m)] = name
+                    marked[hashable(m)] = name
         plan_map, text, battles = self.load(f("map.yaml"), "map"), self.load(f("text.yaml"), "text"), \
             self.load(f("battles.yaml"), "battles")
-        if plan_map is UNDEF and text is UNDEF and battles is UNDEF:
+        if plan_map is MISSING and text is MISSING and battles is MISSING:
             for p in items:
-                if truthy(prop(p, "rests_on")):
-                    problems.append(f"{f('pages.yaml')}: {js_string(prop(p, 'id'))} has rests_on, and the section "
+                rests_on = get(p, "rests_on")
+                if isinstance(rests_on, (dict, list)) or rests_on:
+                    problems.append(f"{f('pages.yaml')}: {show(get(p, 'id'))} has rests_on, and the section "
                                     "has no map.yaml, text.yaml and battles.yaml yet")
             return last
         for n, doc in (("map.yaml", plan_map), ("text.yaml", text), ("battles.yaml", battles)):
-            if doc is UNDEF:
+            if doc is MISSING:
                 problems.append(f"{folder}: has no {n}")
         for p in items:
-            if not truthy(opt(prop(p, "rests_on"), "length")) and not truthy(prop(p, "phase_of")):
-                problems.append(f"{f('pages.yaml')}: {js_string(prop(p, 'id'))} has no rests_on")
-        is_map = truthy(plan_map) and isinstance(plan_map, (dict, list))
-        text_pages = opt(text, "pages")
+            rests_on = get(p, "rests_on")
+            if not (isinstance(rests_on, (list, str)) and rests_on) and not get(p, "phase_of"):
+                problems.append(f"{f('pages.yaml')}: {show(get(p, 'id'))} has no rests_on")
+        is_map = isinstance(plan_map, (dict, list))
+        text_pages = get(text, "pages")
         refs = [("map.yaml", plan_map if is_map else {}),
-                ("text.yaml", text_pages if truthy(text_pages) and isinstance(text_pages, (dict, list)) else {})]
+                ("text.yaml", text_pages if isinstance(text_pages, (dict, list)) else {})]
         for n, doc in refs:
-            for ident in js_keys(doc):
-                if key(ident) not in ids:
+            keys = [k for k, _ in entries(doc)]
+            for ident in keys:
+                if hashable(ident) not in ids:
                     problems.append(f"{f(n)}: {ident} is no page of pages.yaml")
+            given = plan_map if n == "map.yaml" else text
             for p in items:
-                if not js_in(prop(p, "id"), doc) and not truthy(prop(p, "phase_of")) \
-                        and truthy(plan_map if n == "map.yaml" else text):
-                    problems.append(f"{f(n)}: has no entry for the page {js_string(prop(p, 'id'))}")
-        bl = [b for b in battles if truthy(b) and isinstance(b, (dict, list))] if isinstance(battles, list) else []
-        if check and is_map:
+                if show(get(p, "id")) not in keys and not get(p, "phase_of") \
+                        and given is not MISSING and given is not None:
+                    problems.append(f"{f(n)}: has no entry for the page {show(get(p, 'id'))}")
+        bl = [b for b in battles if isinstance(b, (dict, list))] if isinstance(battles, list) else []
+        if check and isinstance(plan_map, dict):
             self.bare(f, name, items, plan_map)
         if check and places:
             self.unmarked(f, items, plan_map, text, places)
@@ -285,38 +336,40 @@ class Checker:
         """Land a page would leave bare that the page before or after it colours."""
         planned = []
         for p in items:
-            entry = opt(plan_map, prop(p, "id"))
-            if not truthy(prop(p, "phase_of")) and truthy(entry):
-                planned.append({"id": prop(p, "id"), "bbox": prop(entry, "bbox"),
-                                "zones": nullish(prop(entry, "zones"), []), "bare": prop(entry, "bare")})
+            entry = get(plan_map, get(p, "id"))
+            if not get(p, "phase_of") and isinstance(entry, dict):
+                planned.append({"id": get(p, "id"), "bbox": entry.get("bbox"),
+                                "zones": entry.get("zones") or [], "bare": entry.get("bare")})
         for b in bare_land(self.dir, planned, built_neighbour(self.dir, name, -1), built_neighbour(self.dir, name, 1)):
             zone = b["zone"]
             self.problems.append(
-                f"{f('map.yaml')}: {js_string(b['page'])} leaves bare {js_string(b['share'])}% of what a "
-                f"{b['screen']} shows of it, land that {zone} colours on {js_string(b['neighbour'])}. List {zone} in "
+                f"{f('map.yaml')}: {show(b['page'])} leaves bare {b['share']:g}% of what a "
+                f"{b['screen']} shows of it, land that {zone} colours on {show(b['neighbour'])}. List {zone} in "
                 f"its zones, or another stage of that state, or say why under bare: {{ {zone}: <why> }}")
 
     def unmarked(self, f, items, plan_map, text, places):
         """A place a page's account names and its map does not mark. A text checker that finds one after the maps
         have passed their audit costs a round of drawing and a recheck, so the plan says it here."""
         for p in items:
-            pid = prop(p, "id")
-            account = opt(opt(opt(text, "pages"), pid), "account")
-            told = f"{js_string(nullish(prop(p, 'tells'), ''))} {js_string(nullish(account, ''))}"
-            m = opt(plan_map, pid)
-            if not js_trim(told) or not truthy(m):
+            pid = get(p, "id")
+            account = get(get(get(text, "pages"), pid), "account")
+            tells = get(p, "tells")
+            told = f"{'' if tells is None else show(tells)} {'' if account is None else show(account)}"
+            m = get(plan_map, pid)
+            if not told.strip() or not (isinstance(m, (dict, list)) or m):
                 continue
-            markers = js_values(nullish(prop(m, "markers"), {}))
-            names = " | ".join(js_string(nullish(opt(x, "name"), "")) for x in markers)
-            left = nullish(prop(m, "unmarked"), {})
+            markers = [x for _, x in entries(get(m, "markers"))]
+            names = " | ".join("" if get(x, "name") is None else show(get(x, "name")) for x in markers)
+            left = get(m, "unmarked")
             # a region a zone of the page shows by name needs no marker: Macedon under "Macedon and Thrace"
-            shown = " | ".join(self.zone_name(z) for z in js_map(nullish(prop(m, "zones"), []))).lower()
+            shown = " | ".join(self.zone_name(z) for z in listed(get(m, "zones"))).lower()
             missing = [place for place in places
-                       if u16slice(place.lower(), 0, max(5, u16len(place) - 2)) not in shown
-                       and named(place).search(told) and place not in names and opt(left, place) is UNDEF]
+                       if place.lower()[:max(5, len(place) - 2)] not in shown
+                       and named(place).search(told) and place not in names
+                       and not (isinstance(left, dict) and place in left)]
             if missing:
                 self.notes.append(
-                    f"note: {f('map.yaml')}: the account of {js_string(pid)} names {', '.join(missing)}, and the page "
+                    f"note: {f('map.yaml')}: the account of {show(pid)} names {', '.join(missing)}, and the page "
                     f"{'does not mark it' if len(missing) == 1 else 'marks none of them'}. Mark what a reader has to "
                     "find on the map, and name the rest under unmarked: { <place>: <why> }")
 
@@ -325,38 +378,44 @@ class Checker:
         shows one at a time and the plan says which leads, by a rank. A marker's point is the "about 43.70 N
         24.48 E" of its `what`."""
         imaged = set()
-        for e in js_values(nullish(opt(text, "pages"), {})):
-            images = opt(e, "images")
-            for i in images if isinstance(images, list) else []:
-                m = re.match(f"marker ({JS_NOT_S}+)\\Z", js_string(nullish(opt(i, "on"), "")))
+        for _, e in entries(get(text, "pages")):
+            for i in listed(get(e, "images")):
+                m = re.match(r"marker (\S+)\Z", show(get(i, "on", "")))
                 if m:
                     imaged.add(m[1])
         for p in items:
-            pid = prop(p, "id")
-            m = opt(plan_map, pid)
-            bbox, markers = opt(m, "bbox"), opt(m, "markers")
-            if not isinstance(bbox, list) or len(bbox) != 4 or not truthy(markers) \
-                    or not isinstance(markers, (dict, list)):
+            pid = get(p, "id")
+            m = get(plan_map, pid)
+            bbox, markers = get(m, "bbox"), get(m, "markers")
+            if not isinstance(bbox, list) or len(bbox) != 4 or not isinstance(markers, (dict, list)):
                 continue
             spots = []
-            for ident, x in js_entries(markers):
-                if not js_includes(nullish(prop(p, "markers"), []), ident):
+            for ident, x in entries(markers):
+                if ident not in (get(p, "markers") or []):
                     continue
                 at = re.search(r"([0-9]+(?:\.[0-9]+)?) ([NS]),? ([0-9]+(?:\.[0-9]+)?) ([EW])",
-                               js_string(nullish(opt(x, "what"), "")))
+                               show(get(x, "what", "")))
                 if at:
                     spots.append([ident, [(-1 if at[4] == "W" else 1) * float(at[3]),
                                           (-1 if at[2] == "S" else 1) * float(at[1])], ident in imaged])
-            card = any(strict_eq(prop(x, "page"), pid) for x in bl)
+            card = any(same(get(x, "page", MISSING), pid) for x in bl)
             for a, b, px, _ in crowded(bbox, spots, card):
                 def rank(ident):
                     """A marker's rank, 0 where it has none."""
-                    return nullish(opt(opt(markers, ident), "rank"), 0)
-                lead, wait = (b, a) if js_gt(rank(b), rank(a)) else (a, b)
+                    r = get(get(markers, ident), "rank")
+                    return 0 if r is None else r
+
+                def above(x, y):
+                    """Whether rank x is above rank y."""
+                    try:
+                        return x > y
+                    except TypeError:
+                        return False
+                lead, wait = (b, a) if above(rank(b), rank(a)) else (a, b)
                 if check:
-                    by = "its rank" if js_gt(rank(lead), rank(wait)) else "the page's order"
+                    by = "its rank" if above(rank(lead), rank(wait)) else "the page's order"
                     self.notes.append(
-                        f"note: {f('map.yaml')}: on {js_string(pid)}, {wait} waits under {lead} at the opening view, "
+                        f"note: {f('map.yaml')}: on {show(pid)}, {wait} waits under {lead} at the opening view, "
                         f"about {px} pixels away. {lead} leads by {by}. See that the text links {wait}, or give it "
                         "the higher rank")
 
@@ -364,58 +423,58 @@ class Checker:
         """Each battle in battles.yaml once, on its page, with its own file where it has phases."""
         problems = self.problems
         for b in bl:
-            bid = prop(b, "id")
-            if key(bid) in battle_home:
-                problems.append(f"{f('battles.yaml')}: {js_string(bid)} is a battle of {battle_home[key(bid)]} too")
-            battle_home[key(bid)] = name
-            if key(prop(b, "page")) not in ids:
-                problems.append(f"{f('battles.yaml')}: {js_string(bid)} is on {js_string(prop(b, 'page'))}, which is "
+            bid = get(b, "id")
+            if hashable(bid) in battle_home:
+                problems.append(f"{f('battles.yaml')}: {show(bid)} is a battle of {battle_home[hashable(bid)]} too")
+            battle_home[hashable(bid)] = name
+            if hashable(get(b, "page")) not in ids:
+                problems.append(f"{f('battles.yaml')}: {show(bid)} is on {show(get(b, 'page'))}, which is "
                                 "no page of pages.yaml")
-            own = f(join("battles", f"{js_string(bid)}.yaml"))
-            phases = prop(b, "phases")
+            own = f(os.path.join("battles", f"{show(bid)}.yaml"))
+            phases = get(b, "phases")
             if phases is True:
-                extra = [k for k in js_keys(b) if k not in ("id", "page", "phases")]
+                extra = [k for k in (b if isinstance(b, dict) else []) if k not in ("id", "page", "phases")]
                 if extra:
-                    problems.append(f"{f('battles.yaml')}: {js_string(bid)} has phases, so {', '.join(extra)} belong "
-                                    f"in battles/{js_string(bid)}.yaml alone")
+                    problems.append(f"{f('battles.yaml')}: {show(bid)} has phases, so {', '.join(extra)} belong "
+                                    f"in battles/{show(bid)}.yaml alone")
                 doc = self.load(own, "battle")
-                if doc is UNDEF:
-                    problems.append(f"{own}: is missing, and {js_string(bid)} has phases")
-                elif truthy(doc) and not strict_eq(prop(doc, "id"), bid):
-                    problems.append(f"{own}: its id is {js_string(prop(doc, 'id'))}")
-                for ph in js_iter(nullish(opt(doc, "phases"), [])):
-                    page = opt(ph, "page")
-                    if truthy(page) and key(page) not in ids:
-                        problems.append(f"{own}: the phase page {js_string(page)} is no page of pages.yaml")
+                if doc is MISSING:
+                    problems.append(f"{own}: is missing, and {show(bid)} has phases")
+                elif (isinstance(doc, (dict, list)) or doc) and not same(get(doc, "id", MISSING), bid):
+                    problems.append(f"{own}: its id is {show(get(doc, 'id'))}")
+                for ph in listed(get(doc, "phases")):
+                    page = get(ph, "page")
+                    if page and hashable(page) not in ids:
+                        problems.append(f"{own}: the phase page {show(page)} is no page of pages.yaml")
             elif phases is False:
                 for k in ("name", "date", "site", "sides", "outcome"):
-                    if prop(b, k) is UNDEF:
-                        problems.append(f"{f('battles.yaml')}: {js_string(bid)} has a card alone and no {k}")
+                    if get(b, k, MISSING) is MISSING:
+                        problems.append(f"{f('battles.yaml')}: {show(bid)} has a card alone and no {k}")
                 if os.path.exists(own):
-                    problems.append(f"{own}: stands, and battles.yaml gives {js_string(bid)} no phases")
+                    problems.append(f"{own}: stands, and battles.yaml gives {show(bid)} no phases")
         for p in items:
-            pid = prop(p, "id")
-            for b in js_iter(nullish(prop(p, "battles"), [])):
-                bid = prop(b, "id")
-                hit = next((x for x in bl if strict_eq(prop(x, "id"), bid)), None)
+            pid = get(p, "id")
+            for b in listed(get(p, "battles")):
+                bid = get(b, "id")
+                hit = next((x for x in bl if same(get(x, "id", MISSING), bid)), None)
                 if hit is None:
-                    problems.append(f"{f('pages.yaml')}: {js_string(pid)} names the battle {js_string(bid)}, which "
+                    problems.append(f"{f('pages.yaml')}: {show(pid)} names the battle {show(bid)}, which "
                                     "battles.yaml lacks")
-                elif not strict_eq(prop(hit, "page"), pid):
-                    problems.append(f"{f('pages.yaml')}: {js_string(pid)} names the battle {js_string(bid)}, which "
-                                    f"battles.yaml puts on {js_string(prop(hit, 'page'))}")
-                elif not strict_eq(prop(hit, "phases"), prop(b, "phases")):
-                    problems.append(f"{f('pages.yaml')}: {js_string(pid)} gives {js_string(bid)} phases: "
-                                    f"{js_string(prop(b, 'phases'))}, and battles.yaml "
-                                    f"{js_string(prop(hit, 'phases'))}")
+                elif not same(get(hit, "page", MISSING), pid):
+                    problems.append(f"{f('pages.yaml')}: {show(pid)} names the battle {show(bid)}, which "
+                                    f"battles.yaml puts on {show(get(hit, 'page'))}")
+                elif not same(get(hit, "phases", MISSING), get(b, "phases", MISSING)):
+                    problems.append(f"{f('pages.yaml')}: {show(pid)} gives {show(bid)} phases: "
+                                    f"{show(get(b, 'phases'))}, and battles.yaml "
+                                    f"{show(get(hit, 'phases'))}")
         for b in bl:
-            bid = prop(b, "id")
-            if not any(strict_eq(prop(x, "id"), bid) for p in items for x in js_map(nullish(prop(p, "battles"), []))):
-                problems.append(f"{f('battles.yaml')}: no page of pages.yaml names the battle {js_string(bid)}")
+            bid = get(b, "id")
+            if not any(same(get(x, "id", MISSING), bid) for p in items for x in listed(get(p, "battles"))):
+                problems.append(f"{f('battles.yaml')}: no page of pages.yaml names the battle {show(bid)}")
         for p in items:
-            of = prop(p, "phase_of")
-            if truthy(of) and not any(strict_eq(prop(b, "id"), of) and prop(b, "phases") is True for b in bl):
-                problems.append(f"{f('pages.yaml')}: {js_string(prop(p, 'id'))} is a phase of {js_string(of)}, which "
+            of = get(p, "phase_of")
+            if of and not any(same(get(b, "id", MISSING), of) and get(b, "phases") is True for b in bl):
+                problems.append(f"{f('pages.yaml')}: {show(get(p, 'id'))} is a phase of {show(of)}, which "
                                 "is no battle with phases of battles.yaml")
 
 
@@ -430,7 +489,7 @@ def named(place):
 
 
 def check(story, only=()):
-    """Checks a story's plans, or the sections numbered in only: (notes, problems). Raises Stop with the script's
+    """Checks a story's plans, or the sections numbered in only: (notes, problems). Raises Stop with the
     message where there is nothing to check."""
     folder = story_dir(story) if story else None
     if not folder:
@@ -445,7 +504,7 @@ def main(argv):
         return 2
     try:
         notes, problems = check(argv[0], argv[1:])
-    except Stop as e:
+    except (Stop, OffMap) as e:
         say("err", str(e))
         return 2
     for n in notes:

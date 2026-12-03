@@ -9,7 +9,8 @@ prints each image the story shows in more than one place, a place being a page o
 
 The script draws with sharp, the port with Pillow: what is printed is the script's byte for byte, the sheets have
 the script's size, tiles and labels, and their pixels differ a little, by the resampling and the font.
-`contact_sheet()` returns the lines and the sheets' layout; it raises Crash where node throws.
+`contact_sheet()` returns the lines and the sheets' layout; it raises Crash for a file that is no YAML or a value
+of the wrong kind.
 
 The thumbnail and label helpers here serve the candidate sheets of story/images/fetch_candidates.py too."""
 
@@ -20,22 +21,13 @@ import sys
 
 from PIL import Image, ImageCms, ImageDraw, ImageFont
 
-from story.validators.common import story_dir
-from story.validators.js_like import (UNDEFINED, YamlError, entries, js_get, js_iter, js_join, js_string, js_trim,
-                                      js_truthy, load_yaml, locale_key, nullish, read_text)
-from story.validators.plan_js import js_object, key, say
+from story import yamlread
+from story.validators.common import say, story_dir
 
-USAGE = "usage: node scripts/contact-sheet.mjs <story id>, from the repo root"
+USAGE = "usage: uv run python -m story.images.contact_sheet <story id>, from the repo root"
 W, H, LABEL, COLS, PER = 180, 150, 20, 8, 40
 BACKGROUND = (0xF4, 0xF2, 0xEC)
-# the names a plain JavaScript object answers for without holding them, on which places[id].add throws
-PROTOTYPE = {"constructor", "__defineGetter__", "__defineSetter__", "hasOwnProperty", "__lookupGetter__",
-             "__lookupSetter__", "isPrototypeOf", "propertyIsEnumerable", "toString", "valueOf", "__proto__",
-             "toLocaleString"}
-# the start of a line, as ^ with the m flag finds it in JavaScript: after \n, \r, U+2028 or U+2029
-JS_LINE_START = r"(?:(?<=[\n\r  ])|\A)"
-JS_SPACE = "[\t\n\v\f\r    -     　﻿]"
-IMAGE_LINE = re.compile(rf"{JS_LINE_START}@image{JS_SPACE}+((?:(?!{JS_SPACE}).)+)", re.S)
+IMAGE_LINE = re.compile(r"(?:^|(?<=\r))@image\s+(\S+)", re.M)
 # the five entities of XML and character references, which an SVG's text may hold; any other & breaks it
 ENTITY = re.compile(r"&(?:(amp|lt|gt|quot|apos)|#([0-9]+)|#x([0-9a-fA-F]+));")
 NAMED = {"amp": "&", "lt": "<", "gt": ">", "quot": '"', "apos": "'"}
@@ -43,30 +35,15 @@ SRGB = ImageCms.createProfile("sRGB")
 
 
 class Crash(Exception):
-    """Where node throws: the line of its stack trace that names the error, which the command prints."""
-
-
-def path_arg(value):
-    """A value path.join takes, or node's TypeError for one that is no string."""
-    if isinstance(value, str):
-        return value
-    if value is UNDEFINED or value is None:
-        got = js_string(value)
-    elif isinstance(value, bool):
-        got = f"type boolean ({js_string(value)})"
-    elif isinstance(value, (int, float)):
-        got = f"type number ({js_string(value)})"
-    else:
-        got = f"an instance of {'Array' if isinstance(value, list) else 'Object'}"
-    raise Crash(f'TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string. Received {got}')
+    """A story the sheets cannot be made of: a file that is no YAML, or a value of the wrong kind."""
 
 
 def load_file(file):
-    """yaml.load of a file as the script reads it, with node's error line where js-yaml throws."""
+    """A YAML file's data. Raises Crash for one that is no YAML."""
     try:
-        return load_yaml(read_text(file))
-    except YamlError as e:
-        raise Crash(e.line) from None
+        return yamlread.load(yamlread.read(file))
+    except yamlread.YamlError as e:
+        raise Crash(f"{file}: {e.line}") from None
 
 
 def spread(value):
@@ -159,14 +136,19 @@ def paste_thumb(sheet, thumb, left, top):
 
 def collect(folder, files):
     """Each image folder's original by its id, below a folder and in its group folders."""
-    if not os.path.exists(folder):
+    if not os.path.isdir(folder):
         return
-    for name, is_dir in entries(folder):
-        if not is_dir:
+    for name in sorted(os.listdir(folder)):
+        full = os.path.join(folder, name)
+        if not os.path.isdir(full) or os.path.islink(full):
             continue
-        full, meta = js_join(folder, name), js_join(folder, name, "image.yaml")
+        meta = os.path.join(full, "image.yaml")
         if os.path.exists(meta):
-            files[name] = js_join(full, path_arg(js_get(load_file(meta), "file")))
+            data = load_file(meta)
+            file = data.get("file") if isinstance(data, dict) else None
+            if not isinstance(file, str):
+                raise Crash(f"{meta}: its `file` is no text")
+            files[name] = os.path.join(full, file)
         else:
             collect(full, files)
 
@@ -178,37 +160,38 @@ class _Story:
         self.story, self.files = story, files
         self.tiles, self.places = [], {}
         self.markers = {**spread(self.load("content/shared/markers.yaml")),
-                        **spread(self.load(js_join(story, "shared/markers.yaml")))}
+                        **spread(self.load(os.path.join(story, "shared/markers.yaml")))}
 
     @staticmethod
     def read(file):
         """A file's text, '' where it is missing."""
-        return read_text(file) if os.path.exists(file) else ""
+        return yamlread.read(file) if os.path.exists(file) else ""
 
     def load(self, file):
-        """A YAML file's value, null where it is missing or blank."""
+        """A YAML file's value, None where it is missing or blank. Raises Crash for one that is no YAML."""
         text = self.read(file)
-        if not js_trim(text):
+        if not text.strip():
             return None
         try:
-            return load_yaml(text)
-        except YamlError as e:
-            raise Crash(e.line) from None
+            return yamlread.load(text)
+        except yamlread.YamlError as e:
+            raise Crash(f"{file}: {e.line}") from None
 
     def battle_dir(self, battle):
         """The folder of a battle with its battle.yaml, the story's before the shared one."""
-        for folder in (js_join(self.story, "shared/battles", battle), js_join("content/shared/battles", battle)):
-            if os.path.exists(js_join(folder, "battle.yaml")):
+        for folder in (os.path.join(self.story, "shared/battles", battle),
+                       os.path.join("content/shared/battles", battle)):
+            if os.path.exists(os.path.join(folder, "battle.yaml")):
                 return folder
         return None
 
     def walk(self, folder):
-        """Every page below a folder, its subfolders in localeCompare order."""
-        for name, is_dir in sorted(entries(folder), key=lambda e: locale_key(e[0])):
-            if not is_dir:
+        """Every page below a folder, its subfolders in the order of their names."""
+        for name in sorted(os.listdir(folder), key=str.casefold):
+            full = os.path.join(folder, name)
+            if not os.path.isdir(full) or os.path.islink(full):
                 continue
-            full = js_join(folder, name)
-            page_file = js_join(full, "page.yaml")
+            page_file = os.path.join(full, "page.yaml")
             if not os.path.exists(page_file):
                 self.walk(full)
                 continue
@@ -216,43 +199,37 @@ class _Story:
 
     def page(self, full, page_id, page):
         """The images a page shows, each once, as tiles."""
-        page = {} if nullish(page) else page
+        page = page if isinstance(page, dict) else {}
         ids = []
 
         def show(image, place):
             """An image the page shows, at a place."""
             ids.append(image)
-            k = js_string(image)
-            if k in PROTOTYPE:
-                raise Crash("TypeError: places[id].add is not a function")
-            self.places.setdefault(k, {})[place] = True
-        for m in IMAGE_LINE.finditer(self.read(js_join(full, "text/en.md"))):
+            self.places.setdefault(str(image), {})[place] = True
+        for m in IMAGE_LINE.finditer(self.read(os.path.join(full, "text/en.md"))):
             show(m[1], f"page {page_id}")
-        on = js_get(page, "markers")
-        on = [] if nullish(on) else on
+        on = page.get("markers") or []
         if not isinstance(on, list):
-            raise Crash("TypeError: (page.markers ?? []).map is not a function or its return value is not iterable")
-        own = self.load(js_join(full, "markers.yaml"))
-        markers = list(spread({} if nullish(own) else own).values())
-        markers += [self.markers.get(js_string(i), UNDEFINED) for i in on]
+            raise Crash(f"{full}/page.yaml: its `markers` is no list")
+        own = self.load(os.path.join(full, "markers.yaml"))
+        markers = list(spread(own).values())
+        markers += [self.markers.get(str(i)) for i in on]
         for m in markers:
-            if js_truthy(js_get(m, "image")):
+            if isinstance(m, dict) and m.get("image"):
                 show(m["image"], f"page {page_id}")
-        battle = js_get(page, "battle")
+        battle = page.get("battle")
         folder = isinstance(battle, str) and self.battle_dir(battle)
         if folder:
-            images = js_get(self.load(js_join(folder, "battle.yaml")), "images")
-            images = [] if nullish(images) else images
-            if not isinstance(images, (list, str)):
-                kind = "object" if isinstance(images, dict) else \
-                    f"{'boolean' if isinstance(images, bool) else 'number'} {js_string(images)}"
-                raise Crash(f"TypeError: {kind} is not iterable (cannot read property Symbol(Symbol.iterator))")
-            for image in js_iter(images):
+            card = self.load(os.path.join(folder, "battle.yaml"))
+            images = (card.get("images") if isinstance(card, dict) else None) or []
+            if not isinstance(images, list):
+                raise Crash(f"{folder}/battle.yaml: its `images` is no list")
+            for image in images:
                 show(image, f"card of {battle}")
-        seen = set()
+        seen = []
         for image in ids:
-            if key(image) not in seen:
-                seen.add(key(image))
+            if image not in seen:   # 123 and "123" are two images, as they are two values
+                seen.append(image)
                 self.tiles.append({"page": page_id, "id": image})
 
 
@@ -265,14 +242,14 @@ def contact_sheet(story_id):
         return None
     story = str(story)
     files = {}
-    collect(js_join(story, "shared/images"), files)
+    collect(os.path.join(story, "shared/images"), files)
     collect("content/shared/images", files)
     walked = _Story(story, files)
-    pages = js_join(story, "pages")
+    pages = os.path.join(story, "pages")
     if not os.path.isdir(pages):
-        raise Crash(f"Error: ENOENT: no such file or directory, scandir '{pages}'")
+        raise Crash(f"{pages}: no such folder")
     walked.walk(pages)
-    tiles, lines, sheets, missing = walked.tiles, [], [], {}
+    tiles, lines, sheets, missing = walked.tiles, [], [], []
     os.makedirs(".cache", exist_ok=True)
     try:
         for s in range((len(tiles) + PER - 1) // PER):
@@ -282,13 +259,13 @@ def contact_sheet(story_id):
             for i, t in enumerate(part):
                 left, top = (i % COLS) * W, (i // COLS) * (H + LABEL)
                 # an original in the asset store alone has its image.yaml and no file; a placeholder has no folder
-                k = js_string(t["id"])
+                k = str(t["id"])
                 listed, file = k in files, files.get(k)
                 thumb = thumbnail(file, W - 8, H - 8) if file and os.path.exists(file) else None
                 if thumb:
                     paste_thumb(sheet, thumb, left + 4, top + 4)
                 else:
-                    missing[key(t["id"])] = True
+                    missing += [t["id"]] if t["id"] not in missing else []
                 text = t["page"] if thumb else f"{t['page']}: {'no original here' if listed else 'placeholder'}"
                 draw_label(sheet, left, top + H, W, text, (0x22, 0x22, 0x22), 14)
                 layout.append({"page": t["page"], "id": t["id"], "label": text, "picture": thumb is not None})
@@ -302,14 +279,14 @@ def contact_sheet(story_id):
     if missing:
         lines.append(f"{len(missing)} images have no picture on this machine, an original that is in the store alone "
                      "or a placeholder: their tiles are labels.")
-    for image, at in js_object(walked.places.items()).items():
+    for image, at in walked.places.items():
         if len(at) > 1:
             lines.append(f"{image} shows {len(at)} times: {', '.join(at)}")
     return {"lines": lines, "sheets": sheets}
 
 
 def main(argv):
-    """The command line: the script's output, status 2 for no story, 1 where node throws."""
+    """The command line: the lines, status 2 for no story, 1 for a story whose files cannot be read."""
     story_id = argv[0] if argv else ""
     try:
         result = contact_sheet(story_id)

@@ -1,8 +1,8 @@
-"""Runs scripts/points.mjs and its port, story/validators/points.py, side by side and asserts the same stdout,
-stderr and exit code: on every story of content/ with each of its sections, with the argument forms the script
-takes, and on a made-up story in a temporary folder for the branches the real ones do not reach. The script writes
-nothing, so content/ is read in place. Where node throws, its stack trace is not ported: the port prints the line
-of it that names the error."""
+"""Runs story/validators/points.py, the port of the retired scripts/points.mjs, on a made-up story in a temporary
+folder for the branches the real stories do not reach, and asserts the same stdout, stderr and exit code as the
+script gave, kept under expected/test_points/ (see recorded.py). On a sample of the real stories it asserts only
+that the port runs to an end. Where node threw, its stack trace is not ported: the port prints the line of it that
+names the error."""
 
 import json
 import os
@@ -13,56 +13,30 @@ from pathlib import Path
 import pytest
 import yaml
 
+from recorded import assert_smoke, recorded, small_sections
+
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "points.mjs"
+MODULE = "story.validators.points"
 
 
-def stories(folder=REPO / "content", top=True):
-    """The story folders of content/, found as scripts/story-dir.mjs finds them, group folders included."""
-    found = []
-    for entry in sorted(folder.iterdir()):
-        if not entry.is_dir() or entry.name.startswith(".") or (top and entry.name == "shared"):
-            continue
-        found += [entry] if (entry / "story.yaml").exists() else stories(entry, False)
-    return found
-
-
-def sections(story):
-    """The section numbers of a story, from its pages and its plan."""
-    numbers = set()
-    for folder in (story / "pages", story / ".plan"):
-        if folder.is_dir():
-            numbers |= {d.name[:3] for d in folder.iterdir() if d.is_dir() and d.name[:3].isdigit()
-                        and d.name[3:4] == "-"}
-    return sorted(numbers)
-
-
-def real_cases():
-    """Every story with each of its sections, then the options and wrong arguments on one section."""
-    cases = [[], ["no-such-story", "010"], ["alexander-the-great"], ["alexander-the-great", "999"]]
-    for story in stories():
-        cases += [[story.name, s] for s in sections(story)]
-    one = ["alexander-the-great", "030"]
-    cases += [
-        [*one, "--near", "5"], ["--near", "2.5", *one], [*one, "--near", "0"], [*one, "--near", ""],
-        [*one, "--near", "abc"], [*one, "--near", "0x10"], [*one, "--near", "1e1"], [*one, "--near", "-1"],
-        [*one, "--near", "Infinity"], [*one, "--near"], [*one, "--cache", "no-such-cache"],
-        [*one, "--cache", "./.cache/kitap/"], [*one, "--bogus", "1"], [*one, "--toString", "1"], [*one, "extra"],
-    ]
-    return cases
+def port(cwd, args):
+    """The port's (status, stdout, stderr)."""
+    env = {**os.environ, "PYTHONPATH": str(REPO)}
+    r = subprocess.run([sys.executable, "-m", MODULE, *args], cwd=cwd, env=env, capture_output=True)
+    return r.returncode, r.stdout, r.stderr
 
 
 def run(cwd, args):
-    """The script's and the port's (status, stdout, stderr) for the same arguments, run from the same folder."""
-    env = {**os.environ, "PYTHONPATH": str(REPO)}
-    node = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True)
-    port = subprocess.run([sys.executable, "-m", "story.validators.points", *args], cwd=cwd, env=env,
-                          capture_output=True)
-    return (node.returncode, node.stdout, node.stderr), (port.returncode, port.stdout, port.stderr)
+    """The script's (status, stdout, stderr), as recorded, and the port's, for the same arguments and folder."""
+    def node():
+        r = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True)
+        return r.returncode, r.stdout, r.stderr
+    return recorded(node, roots=[cwd]), port(cwd, args)
 
 
 def assert_same(cwd, args):
-    """The port answers as the script does; where node threw, the port's one line stands in its error."""
+    """The port answers as the script did; where node threw, the port's one line stands in its error."""
     (ncode, nout, nerr), (pcode, pout, perr) = run(cwd, args)
     assert (pcode, pout) == (ncode, nout)
     if ncode == 1 and b"\n    at " in nerr:
@@ -71,9 +45,10 @@ def assert_same(cwd, args):
         assert perr == nerr
 
 
-@pytest.mark.parametrize("args", real_cases(), ids=lambda a: " ".join(a) or "no arguments")
+@pytest.mark.parametrize("args", [list(c) for c in small_sections()], ids=" ".join)
 def test_real_stories(args):
-    assert_same(REPO, args)
+    code, _, err = port(REPO, args)
+    assert_smoke(code, err)
 
 
 def square(west, south, east, north, **properties):

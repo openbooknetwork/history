@@ -1,8 +1,8 @@
 # Write the source map
 
 Write what each fetched source is and which sections it serves, in two files of `content/<story>/.plan/`:
-`sources.md` for a reader and `sources.yaml` for the tasks. The two agree. You read for coverage and write no
-claim. The sources are in `content/<story>/.wikipedia/` and `content/<story>/.references/`.
+`sources.md` for a reader and `sources.yaml` for the tasks. The two agree. The sources are in
+`content/<story>/.wikipedia/` and `content/<story>/.references/`.
 
 ## sources.md
 

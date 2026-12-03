@@ -1,0 +1,9 @@
+[
+ {
+  "text": "- id: 010-rules-lint-1\n  severity: wrong\n  file: content/beta/pages/010-x/010-a/page.yaml\n  field: when\n  new: a `when` for the page's date\n  source: 'spec.md 3.1: every page has a `when`; node_modules/@openbooknetwork/harita/README.md, page.yaml, gives its form'\n  kind: order\n  introduced: maps\n  owner: cartographer\n  state: open\n- id: 010-rules-lint-2\n  severity: wrong\n  file: content/beta/pages/010-x/030-c/page.yaml\n  field: when\n  new: a `when` for the page's date (1200,1201), such as 1200\n  source: 'spec.md 3.1: every page has a `when`; node_modules/@openbooknetwork/harita/README.md, page.yaml, gives its form'\n  kind: order\n  introduced: maps\n  owner: cartographer\n  state: open\n- id: 010-rules-lint-3\n  severity: wrong\n  file: content/beta/pages/010-x/030-c/page.yaml\n  field: battle\n  old: b\n  new: b-1200, with the battle's folder renamed to it\n  source: 'agents/pages.md, Battle cards, and spec.md 2.3: a battle id has the form <name>-<year>'\n  kind: battle\n  introduced: plan\n  owner: section-coordinator\n  state: open\n- id: 010-rules-lint-4\n  severity: wrong\n  file: content/beta/pages/010-x/040-d/page.yaml\n  field: when\n  new: 'a `when` for the page''s date ({''year'': 1200}), such as 1200'\n  source: 'spec.md 3.1: every page has a `when`; node_modules/@openbooknetwork/harita/README.md, page.yaml, gives its form'\n  kind: order\n  introduced: maps\n  owner: cartographer\n  state: open\n"
+ },
+ {
+  "text": "content/beta/markers.yaml: duplicated mapping key 'a' (2:1)\ncontent/beta/zones.yaml: but found another document (2:1)\ncontent/beta/battles/b/battle.yaml: duplicated mapping key '1' (2:1)\n"
+ },
+ 1
+]

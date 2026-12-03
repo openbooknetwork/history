@@ -1,0 +1,37 @@
+[
+ 1,
+ {
+  "text": "content/s/pages/a/text/en.md:2: the placeholder wall still stands, and its image is wall-111111\ncontent/s/shared/images.yaml:2: the placeholder wall still stands, and its image is wall-111111\n"
+ },
+ {
+  "text": ""
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  image: coin-3f9a1c\n- placeholder: wall\n  image: wall-111111\n"
+    }
+   ],
+   [
+    "s/shared/images.yaml",
+    {
+     "text": "\"coin\": \"coin-3f9a1c\"\n\"wall\": \"wall-222222\"\n"
+    }
+   ],
+   [
+    "s/pages/a/text/en.md",
+    {
+     "text": "@image coin\n@image wall\n"
+    }
+   ]
+  ]
+ }
+]

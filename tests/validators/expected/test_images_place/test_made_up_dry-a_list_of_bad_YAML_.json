@@ -1,0 +1,115 @@
+[
+ 1,
+ {
+  "text": ""
+ },
+ {
+  "text": "file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217\n\t\tthrow new YAMLException(message, mark);\n\t\t      ^\n\nYAMLException: deficient indentation (2:1)\n\n 1 | a: [\n 2 | \n-----^\n    at YAMLException.throwAt (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217:9)\n    at throwError (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1893:16)\n    at skipFlowSeparationSpace (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2267:127)\n    at readFlowCollection (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2280:3)\n    at parseNode (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2490:142)\n    at readBlockMapping (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2427:7)\n    at parseNode (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2490:82)\n    at readDocument (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2579:7)\n    at parseEvents (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2624:3)\n    at loadDocuments (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2645:29) {\n  reason: 'deficient indentation',\n  mark: {\n    name: '',\n    buffer: 'a: [\\n',\n    position: 5,\n    line: 1,\n    column: 0,\n    snippet: ' 1 | a: [\\n 2 | \\n-----^'\n  }\n}\n\nNode.js v26.13.1\n"
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": "title: s\n"
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "a: [\n"
+    }
+   ],
+   [
+    "s/shared/images/coin-3f9a1c/image.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/shared/battles/b/battle.yaml",
+    {
+     "text": "title: x\nimages:\n- coin\n  - wall\n-   field\n- unknown-three\n- coin-3f9a1c\nother:\n- coin\nsides:\n- images:\n  - field\n"
+    }
+   ],
+   [
+    "s/pages/.hidden/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/images/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/page.yaml",
+    {
+     "text": "image: coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/markers.yaml",
+    {
+     "text": "- name: a\n  image: coin\n- name: b\n  image:   field  \n- name: c\n  image: wall\n  image: coin\r\n  image: unknown-two\n  image: coin extra\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/notes/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en.md",
+    {
+     "text": "# A page\n\n@image coin\n\n@image wall\n\nSome text.\n@image wall\n@image tower caption\n  @image  river trailing words\n@image coin-3f9a1c\n@image unknown-one\n@image field\r\n@image 7\n@image wall"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/fr-ca.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en_gb.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/.plans/pages010.mjs",
+    {
+     "text": "const a = 'coin', b = \"coin\", c = `coin`, d = 'coin\", e = 'coins';\nconst f = ['wall', 'tower', 'dot.star', 'dotxstar', '7', \"field\"];\n"
+    }
+   ],
+   [
+    "s/.plans/lib.js",
+    {
+     "text": "'coin'\n"
+    }
+   ],
+   [
+    "s/.plans/notes.ts",
+    {
+     "text": "'coin'\n"
+    }
+   ],
+   [
+    "s/.plans/zones.cjs",
+    {
+     "text": "x('wall')\n"
+    }
+   ],
+   [
+    "s/.plans/sub/a.mjs",
+    {
+     "text": "'coin'\n"
+    }
+   ]
+  ]
+ }
+]

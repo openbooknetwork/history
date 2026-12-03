@@ -1,6 +1,6 @@
 """The tasks of the section reviewer, one for each section: a reviewer takes the one whose `section` is its own."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, TypesComputed
 from story.reviews import depended, review_context, reviewer_passed
 from winslow import Reviewer
 
@@ -18,9 +18,11 @@ class ReviewTexts(Reviewer, SectionTask):
     agent_name = "section-reviewer-{section}"
     # It reviews the producer. The fact checker, a reviewer and no producer, is a plain dependency, which holds back
     # only a run: the gate waits for it.
-    max_reviews = 8
+    max_reviews = 12
+    content_types = ("fact", "wording")
     dependencies = (WriteTexts, CheckTexts)
     checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = TypesComputed
 
     def can_check(self):
         passed = reviewer_passed(depended(self, CheckTexts))

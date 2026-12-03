@@ -1,0 +1,121 @@
+[
+ 1,
+ {
+  "text": "content/s/pages/.hidden/x.yml:1: the placeholder coin still stands, and its image is coin-3f9a1c\ncontent/s/pages/a/text/en.md:1: the placeholder coin still stands, and its image is coin-3f9a1c\ncontent/s/pages/a/text/en.md:4: the placeholder coin still stands, and its image is coin-3f9a1c\ncontent/s/pages/a/text/en.md:6: the placeholder coin still stands, and its image is coin-3f9a1c\ncontent/s/pages/a/text/en.md:5: the placeholder dot.star still stands, and its image is dot-star-abcdef\ncontent/s/pages/a/text/en.md:5: the placeholder 8 still stands, and its image is 1.5\ncontent/s/shared/sub/k.yaml:1: the placeholder coin still stands, and its image is coin-3f9a1c\ncontent/s/.plans/lib.js:1: the placeholder coin still stands, and its image is coin-3f9a1c\ncontent/s/.plans/zones.mjs:1: the placeholder coin still stands, and its image is coin-3f9a1c\n"
+ },
+ {
+  "text": ""
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/.plan/images/020.yml",
+    {
+     "text": "- placeholder: x\n"
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  image: coin-3f9a1c\n- placeholder: wall\n  image: none\n- placeholder: tower\n- placeholder: dot.star\n  image: dot-star-abcdef\n- placeholder: 7\n  image: 0\n- placeholder: 8\n  image: 1.5\n- placeholder: 0\n  image: zero-000000\n- just a text\n"
+    }
+   ],
+   [
+    "s/other/x.md",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/shared/z.yml",
+    {
+     "text": "z: 1\n"
+    }
+   ],
+   [
+    "s/shared/sub/k.yaml",
+    {
+     "text": "k: coin\n"
+    }
+   ],
+   [
+    "s/pages/.hidden/x.yml",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/pages/a/notes.txt",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/pages/a/page.yaml",
+    {
+     "text": "title: same\n"
+    }
+   ],
+   [
+    "s/pages/a/gone.geojson",
+    {
+     "text": "{}\n"
+    }
+   ],
+   [
+    "s/pages/a/images/i.yaml",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/pages/a/text/en.md",
+    {
+     "text": "coin at the start\n@image coin-3f9a1c\nxcoin coin_x coin-y y-coin\n(coin) 'coin' \"wall\" tower\ndot.star dotxstar 8\n\tcoin\r\n"
+    }
+   ],
+   [
+    "s/.plans/pages010.mjs",
+    {
+     "text": "import fs from 'node:fs';\nconst S = 'content/s';\nfs.writeFileSync(`${S}/pages/a/page.yaml`, 'title: same\\n');\nfs.writeFileSync(`${S}/shared/z.yml`, 'z: 1\\n');\n"
+    }
+   ],
+   [
+    "s/.plans/lib.js",
+    {
+     "text": "// coin\n"
+    }
+   ],
+   [
+    "s/.plans/zones.mjs",
+    {
+     "text": "const a = 'coin';\n"
+    }
+   ],
+   [
+    "s/.plans/pages020.mjs",
+    {
+     "text": "import fs from 'node:fs';\nconst S = 'content/s';\nfs.writeFileSync(`${S}/pages/a/page.yaml`, 'title: changed\\n');\nfs.writeFileSync(`${S}/pages/a/new.yaml`, 'new: 1\\n');\nfs.mkdirSync(`${S}/pages/b/deep`, { recursive: true });\nfs.writeFileSync(`${S}/pages/b/deep/route.geojson`, '{}\\n');\nfs.rmSync(`${S}/pages/a/gone.geojson`);\nfs.rmSync(`${S}/shared/sub`, { recursive: true });\nfs.writeFileSync(`${S}/pages/a/images/i.yaml`, 'changed: 1\\n');\nfs.writeFileSync(`${S}/pages/a/notes.txt`, 'changed\\n');\nfs.writeFileSync(`${S}/.plan/out.yaml`, 'written: 1\\n');\n"
+    }
+   ],
+   [
+    "s/.plans/pages030.cjs",
+    {
+     "text": "process.stderr.write('\\u3000 \\n  first line of the fault  \\nsecond line\\n');\nprocess.exit(3);\n"
+    }
+   ],
+   [
+    "s/.plans/pages04.mjs",
+    {
+     "text": "process.exit(1)\n"
+    }
+   ]
+  ]
+ }
+]

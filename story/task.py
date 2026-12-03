@@ -4,12 +4,12 @@ import inspect
 from functools import cached_property
 from pathlib import Path
 
-from winslow import Producer, Task
+from winslow import Producer, Reviewer, Task
 
 from .brief import Brief
 from .disk import CONTENT, ROOT
 from .pagelists import PageLists
-from .reviews import producer_reviews
+from .reviews import producer_reviews, wrong_changes
 from .rulings import Rulings
 
 
@@ -53,7 +53,9 @@ class StoryTask(Task):
             own = self.agent_context()
             # a producer that leaves its work as it is sets `actioned` in a reviewer's last file
             reviews = producer_reviews(self) if isinstance(self, Producer) else {}
-            own = {**own, **({"reviews": reviews} if reviews else {})}
+            # a reviewer's change named wrong wakes every reviewer, itself first, so each signal gives the right line
+            retype = wrong_changes(self) if isinstance(self, Reviewer) else {}
+            own = {**own, **({"reviews": reviews} if reviews else {}), **({"retype": retype} if retype else {})}
         except Exception as error:  # noqa: BLE001 - any fault of a file the context reads
             own = {"context_error": f"{type(error).__name__}: {error}"}
         return {**own, **(context or {})}

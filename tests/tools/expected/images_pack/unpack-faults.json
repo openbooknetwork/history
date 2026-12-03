@@ -1,0 +1,42 @@
+{
+ "exit": 1,
+ "files": {
+  "content/s/shared/images/a/image.jpg": "99124f806bc3b419d37ac573192acec5823aaa1c508f7eea1a6aec21d8cc291a",
+  "content/s/shared/images/a/image.yaml": "c8dade71cc4f1d431fd77e6f309c9878e806f301a456c9aceee4306a387be45d",
+  "content/s/shared/images/b/image.jpg": "0063d7660ed630e73ec1d8055051ed757ced9d3051795edb45b65dda0bd5d4ad",
+  "content/s/shared/images/b/image.yaml": "2e129666e93274a8de13d21f1a266fc763e9998376b5e2d095ab5cadb088f997",
+  "content/s/shared/images/c/image.jpg": "4b1c2102fd68feda470f838c834110881c3387b19d036e08563da390daa21d5a",
+  "content/s/shared/images/c/image.yaml": "7ac2ec0c0fd8ac4322cf2f7667704d90553a4a6b4144891310fc2a05ea1fa932",
+  "content/s/shared/images/d/image.jpg": "ab90b11836e7dd5814b9004fa89a58c1e27634273c0b58300be9736e05014c80",
+  "content/s/shared/images/d/image.yaml": "9097e85ce5d2ebccf742465ee51f0781bf96ed9ca3513a9b5fa7e2e1411b7b46",
+  "images-pack/notes.txt": "6bbf954ab0045bc546f16a6db16c95afef820dccd807348411ea924dabb972e9",
+  "images-pack/pack-1.tar.gz": [
+   [
+    "content/s/shared/images/a/._image.jpg",
+    "00e66102cd8aaa13c84f8e53101d63db2386c63db64751da0fc632c21952038c"
+   ],
+   [
+    "content/s/shared/images/a/image.jpg",
+    "99124f806bc3b419d37ac573192acec5823aaa1c508f7eea1a6aec21d8cc291a"
+   ],
+   [
+    "content/s/shared/images/b/._image.jpg",
+    "00e66102cd8aaa13c84f8e53101d63db2386c63db64751da0fc632c21952038c"
+   ],
+   [
+    "content/s/shared/images/b/image.jpg",
+    "0063d7660ed630e73ec1d8055051ed757ced9d3051795edb45b65dda0bd5d4ad"
+   ],
+   [
+    "content/s/shared/images/c/._image.jpg",
+    "00e66102cd8aaa13c84f8e53101d63db2386c63db64751da0fc632c21952038c"
+   ],
+   [
+    "content/s/shared/images/c/image.jpg",
+    "4b1c2102fd68feda470f838c834110881c3387b19d036e08563da390daa21d5a"
+   ]
+  ]
+ },
+ "stderr": "MISMATCH: content/s/shared/images/b/image.jpg does not match the sha256 in content/s/shared/images/b/image.yaml\nno sha256 in content/s/shared/images/c/image.yaml, cannot verify content/s/shared/images/c/image.jpg\n",
+ "stdout": "extracted pack-1.tar.gz\nVerified 4 originals, 1 mismatch.\nBefore the merge: git rm -r images-pack\n"
+}

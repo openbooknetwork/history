@@ -11,6 +11,8 @@ import tempfile
 from pathlib import Path
 
 from .disk import ROOT, read_json_yaml
+# The plan and page files are only read here and by the callers of SectionMaps.plan, which build new mappings and
+# digests from them, so the memo's own data is handed out with copy=False.
 from .reviews import digest
 from .validators.generated_check import DATA, regenerated
 from .validators.names_check import NamesFileError, names_check
@@ -94,10 +96,11 @@ class SectionMaps:
             if folder is None:
                 parts[page["id"]] = None
                 continue
-            data, _ = read_json_yaml(folder / "page.yaml") if (folder / "page.yaml").is_file() else (None, None)
+            data, _ = read_json_yaml(folder / "page.yaml", copy=False) if (folder / "page.yaml").is_file() \
+                else (None, None)
             parts[page["id"]] = {k: v for k, v in data.items() if k != "sources"} if isinstance(data, dict) else data
             paths += [folder / "markers.yaml", folder / "routes"]
-        shared, _ = read_json_yaml(self.story / "shared" / "markers.yaml") \
+        shared, _ = read_json_yaml(self.story / "shared" / "markers.yaml", copy=False) \
             if (self.story / "shared" / "markers.yaml").is_file() else (None, None)
         shared = shared if isinstance(shared, dict) else {}
         parts["shared markers"] = {m: shared[m] for m in sorted(named_markers) if m in shared}
@@ -152,14 +155,15 @@ class SectionMaps:
 
     def plan(self, name):
         """A file of the section's plan as it parses, empty where it does not."""
-        data, _ = read_json_yaml(self.list.folder / name) if (self.list.folder / name).is_file() else (None, None)
+        file = self.list.folder / name
+        data, _ = read_json_yaml(file, copy=False) if file.is_file() else (None, None)
         return data
 
     def markers_of(self, folder):
         """The marker ids the page's folder and the story's shared markers define."""
         found = set()
         for file in (folder / "markers.yaml", self.story / "shared" / "markers.yaml"):
-            data, _ = read_json_yaml(file) if file.is_file() else (None, None)
+            data, _ = read_json_yaml(file, copy=False) if file.is_file() else (None, None)
             found |= set(data) if isinstance(data, dict) else set()
         return found
 
@@ -168,7 +172,8 @@ class SectionMaps:
         folder = self.page_folder(page["id"])
         if folder is None:
             return [f"its folder `<nnn>-{page['id']}`, one only"]
-        data, problem = read_json_yaml(folder / "page.yaml") if (folder / "page.yaml").is_file() else (None, None)
+        data, problem = read_json_yaml(folder / "page.yaml", copy=False) if (folder / "page.yaml").is_file() \
+            else (None, None)
         if not isinstance(data, dict):
             return [f"a page.yaml that reads as a mapping{f', not: {problem}' if problem else ''}"]
         lacks = [f"its `{part}`" for part in PARTS if not data.get(part)]
@@ -192,7 +197,7 @@ class SectionMaps:
     def lacks(self):
         """What the section's maps lack against its plan, a line each: nothing where every page stands."""
         file = self.folder / "group.yaml"
-        group, _ = read_json_yaml(file) if file.is_file() else (None, None)
+        group, _ = read_json_yaml(file, copy=False) if file.is_file() else (None, None)
         whole = isinstance(group, dict) and group.get("title")
         lacks = [] if whole else [f"`{self.folder.name}/group.yaml` with a title"]
         planned = self.plan("map.yaml") or {}

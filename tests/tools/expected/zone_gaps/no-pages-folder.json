@@ -1,0 +1,6 @@
+{
+ "status": 1,
+ "stdout": "",
+ "stderr": "node:fs:1956\n  const result = binding.readdir(\n                         ^\n\nError: ENOENT: no such file or directory, scandir 'content/rome/pages'\n    at Object.readdirSync (node:fs:1956:26)\n    at walk (file:///Users/can/code/openbooknetwork/history/scripts/zone-gaps.mjs:43:24)\n    at readPages (file:///Users/can/code/openbooknetwork/history/scripts/zone-gaps.mjs:44:5)\n    at main (file:///Users/can/code/openbooknetwork/history/scripts/zone-gaps.mjs:114:17)\n    at file:///Users/can/code/openbooknetwork/history/scripts/zone-gaps.mjs:135:68\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5) {\n  errno: -2,\n  code: 'ENOENT',\n  syscall: 'scandir',\n  path: 'content/rome/pages'\n}\n\nNode.js v26.13.1\n",
+ "fingerprint": null
+}

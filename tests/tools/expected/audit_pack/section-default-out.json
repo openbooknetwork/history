@@ -1,0 +1,15 @@
+[
+ 0,
+ "s 020: 1 pages (delta)\n\nplaceholders   ok  (Ns)  .cache/audit/s-020/placeholders.txt\nrules-lint     FAILS, 10 lines  (Ns)  .cache/audit/s-020/rules-lint.txt\n                - id: 020-rules-lint-1\n                  severity: wrong\n                  file: content/s/pages/020-second/010-delta/page.yaml\nnames-check    FAILS, 1 lines  (Ns)  .cache/audit/s-020/names-check.txt\n                content/s/.plan/names.md: no such file\ncard-guard     ok  (Ns)  .cache/audit/s-020/card-guard.txt\npoints         2 lines to read  (Ns)  .cache/audit/s-020/points.txt\nroute-surface  1 lines to read  (Ns)  .cache/audit/s-020/route-surface.txt\nbuild          FAILS, 0 lines  (Ns)  .cache/audit/s-020/build.txt\nzone-gaps      1 lines to read  (Ns)  .cache/audit/s-020/zone-gaps.txt\n                .cache/kitap/stories/s/zones.json is missing: build the story first, the build writes its zones there\n\nA check that is not ok has its whole output in its file. Read the files you need together, in one turn.\n",
+ "",
+ {
+  ".cache/audit/s-020/build.txt": "\n",
+  ".cache/audit/s-020/card-guard.txt": "content/s has no YAML plan: no section folder of content/s/.plan holds a battles.yaml. Nothing to check.\n",
+  ".cache/audit/s-020/names-check.txt": "content/s/.plan/names.md: no such file\n",
+  ".cache/audit/s-020/placeholders.txt": "ok\n",
+  ".cache/audit/s-020/points.txt": "note: .cache/kitap/stories/s/zones.json is missing, so every zone is its drawing, uncut. Build the story to test what the reader sees.\n\n\n0 of 0 lines, from content/s/pages/020-second: 1 pages, 0 places.\n",
+  ".cache/audit/s-020/route-surface.txt": "0 routes of content/s/pages/020-second: 0 with a stretch to judge.\n",
+  ".cache/audit/s-020/rules-lint.txt": "- id: 020-rules-lint-1\n  severity: wrong\n  file: content/s/pages/020-second/010-delta/page.yaml\n  field: when\n  new: a `when` for the page's date\n  source: 'spec.md 3.1: every page has a `when`; node_modules/@openbooknetwork/harita/README.md, page.yaml, gives its form'\n  kind: order\n  introduced: maps\n  owner: cartographer\n  state: open\n",
+  ".cache/audit/s-020/zone-gaps.txt": ".cache/kitap/stories/s/zones.json is missing: build the story first, the build writes its zones there\n"
+ }
+]

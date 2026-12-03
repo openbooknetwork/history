@@ -6,12 +6,16 @@ one thing the sources say, with the words of a source that carry it. `<number>` 
 Read these first:
 
 - `agents/evidence.md` in full: which sources count, when two are independent, and the standing of a claim.
-- The file the context gives under `pages`, your section's pages. Each page's `tells` is what you have to find
-  in the sources.
-- `content/<story>/.plan/sources.md`, the source map: under your section's heading, the files to read and the
-  chapters or headings in them. The files are in `content/<story>/.wikipedia/` and `.references/`. A book is
-  long: search it for a name or a date, and read around what you find.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
+- The file the context gives under `pages`, your section's pages. Each page's `tells` is what you have to find in
+  the sources.
+- `content/<story>/.plan/sources.md`, the source map. Under your section's heading it gives the files to read and
+  the chapters or headings in them. The files are in `content/<story>/.wikipedia/` and `.references/`.
+
+A book is long: search it for a name or a date, and read around what you find. One command does the searching:
+`uv run python -m story.tools.find_in_sources <story> --in <part of a file's name>,... <term> <term> ...` prints
+each hit of every term with the lines around it. A range, `<part of a file's name>:<first line>-<last line>`,
+prints those lines. Give all the names, places and figures of a page in one call, and not a term a turn.
 
 ## The claims
 
@@ -40,8 +44,7 @@ claims:
 
 - Put what a claim `says` and each `quote` in double quotes, with a `\"` for a double quote inside. A colon or
   a quote mark in the words then does no harm to the file.
-- A claim keeps its id for good. A new claim takes the next number, and the number of a claim that goes is left
-  unused.
+- A claim keeps its id for good, as "The standing of a claim" in `agents/evidence.md` says.
 - `file` is the name of a file in `.wikipedia/` or `.references/`, the name alone and no folder.
 - `quote` is the source's own words, copied from the file as they stand there, at least four of them. Leave
   out a stretch in the middle with `…`. The check finds the quote in the file by its words: case, spacing and
@@ -62,26 +65,17 @@ not_found:
 
 ## The standing
 
-- A date, a place or a figure is `agreed` only with a second account that is independent of the first.
-- For each claim the story turns on, and each strength and casualty figure, look for a second source.
-- Where two sources differ, keep both and make the claim `disputed`. Where a source says a point is not known,
-  that is the claim, and it is `open`.
+Give each claim its standing, `agreed`, `single`, `disputed` or `open`, as "The standing of a claim" in
+`agents/evidence.md` says. For each claim the story turns on, and each strength and casualty figure, look for a
+second source that is independent of the first. Where two sources differ, keep both and make the claim
+`disputed`.
 
 ## The review
 
-A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
-
-A reviewer reads your claims and writes a review file. Where its last review has failures, the task asks you
-again. The context gives them under `failures` by reviewer, each with what it `says` and the `claim` or the
-`page` it is about, and gives the review file of each reviewer under `reviews`.
-
-Put each failure right in your claims file: correct the claim, or add the claim or the second quote it asks for.
-Write nothing into the review file: Winslow sees the change and asks the reviewer again. A fix for one reviewer
-asks every reviewer again.
-
-Where you hold that a claim is right as it stands, or your search found nothing more, leave the claim unchanged.
-Add `reply` to that failure in the reviewer's file, saying why, and set `actioned: true` in that file. A person then
-decides:
+A reviewer reads your claims and writes a review file. Answer it as "When your work is reviewed" in
+`agents/reviews.md` says. Each failure has what it `says` and the `claim` or the `page` it is about. Put each right
+in your claims file: correct the claim, or add the claim or the second quote it asks for. Where you hold that a
+claim is right as it stands, or your search found nothing more, leave the claim unchanged and reply:
 
 ```yaml
 failures:
@@ -92,10 +86,7 @@ actioned: true
 ```
 
 Put a `reply` in double quotes, with a `\"` for a double quote inside. A colon in the words then does no harm.
-
-`actioned: true` says: my work stands as it is for these failures. Set it only for failures you leave unchanged,
-and change nothing else in the file. Where the task is blocked because the limit of reviews is reached, set
-nothing: a person resolves it.
+`actioned: true` says: my work stands as it is for these failures.
 
 Where the task says the claims lack something, the context lists under `lacks` each thing that is missing.
 

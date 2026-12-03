@@ -1,5 +1,5 @@
 """Land that a plan would leave bare on a page and that the page before or after it colours, ported from
-scripts/plan-zones.mjs, which scripts/plan-check.mjs calls.
+scripts/plan-zones.mjs, which scripts/plan-check.mjs called; both are retired.
 
 For each page of a section's map.yaml it lays a grid of points over the page's frame on each screen of view.py.
 A point a neighbour colours and the page leaves bare counts against the neighbour's zone that holds it, and a zone
@@ -17,39 +17,34 @@ import re
 
 import numpy as np
 
-from .plan_js import (UNDEF, basename, join, js_entries, js_includes, js_iter, js_map, js_object, js_sort,
-                      js_string, load_yaml, nullish, opt, prop, read_text, readdir, truthy)
-from .common import js_round
+from .. import yamlread
 from .view import frames
 
 GRID, SHARE = (48, 30), 0.002
 
 
 def read(file):
-    """A YAML file as js-yaml's JSON schema reads it, or None for one that is missing or does not parse."""
+    """A YAML file's data, or None for one that is missing or does not parse."""
     try:
-        return load_yaml(read_text(file))
-    except Exception:
+        return yamlread.load(yamlread.read(file))
+    except (OSError, yamlread.YamlError):
         return None
 
 
 def parse_json(text):
-    """JSON.parse: a mapping keeps a JavaScript object's order, and NaN or Infinity is no JSON."""
-    def refuse(name):
-        """Refuses NaN and Infinity, which JSON.parse does not read."""
-        raise ValueError(f"{name} is no JSON")
-    return json.loads(text, object_pairs_hook=js_object, parse_constant=refuse)
+    """A JSON text's value."""
+    return json.loads(text)
 
 
 def walk(folder, test, found=None):
-    """The files under a folder that pass test(name, path), in Node's order, skipping folders whose name starts
-    with a dot. A link is a file here, as a Dirent of Node says."""
+    """The files under a folder that pass test(name, path), each folder's entries sorted by name, skipping folders
+    whose name starts with a dot. A link is a file here."""
     found = [] if found is None else found
     if not os.path.exists(folder):
         return found
     entries = {e.name: e for e in os.scandir(folder)}
-    for name in sorted(entries, key=os.fsencode):
-        full = join(folder, name)
+    for name in sorted(entries):
+        full = os.path.join(folder, name)
         if entries[name].is_dir(follow_symlinks=False):
             if not name.startswith("."):
                 walk(full, test, found)
@@ -58,17 +53,27 @@ def walk(folder, test, found=None):
     return found
 
 
+def _get(o, k):
+    """A field of a mapping, None where o is no mapping or lacks it."""
+    return o.get(k) if isinstance(o, dict) else None
+
+
+def _list(v):
+    """v where it is a list, else no items."""
+    return v if isinstance(v, list) else []
+
+
 def rings_of(g):
     """The rings of a geometry, each a list of [lng, lat], holes as rings too."""
-    if not truthy(g):
+    if not isinstance(g, dict):
         return []
-    kind = opt(g, "type")
+    kind = g.get("type")
     if kind == "Polygon":
-        return prop(g, "coordinates")
+        return _list(g.get("coordinates"))
     if kind == "MultiPolygon":
-        return [r for part in prop(g, "coordinates") for r in (part if isinstance(part, list) else [part])]
+        return [r for part in _list(g.get("coordinates")) for r in (part if isinstance(part, list) else [part])]
     if kind == "GeometryCollection":
-        return [r for x in js_map(prop(g, "geometries")) for r in rings_of(x)]
+        return [r for x in _list(g.get("geometries")) for r in rings_of(x)]
     return []
 
 
@@ -111,24 +116,25 @@ class Shape:
 
 def state(ident):
     """A zone's state: its id without the year it ends with. A state at another stage is the same state."""
-    return re.sub(r"-[0-9]+[a-z]?\Z", "", js_string(ident), count=1)
+    return re.sub(r"-[0-9]+[a-z]?\Z", "", str(ident), count=1)
 
 
-def bare_land(story, pages, before, after, cache=join(".cache", "kitap")):
+def bare_land(story, pages, before, after, cache=os.path.join(".cache", "kitap")):
     """Land each page of a section would leave bare that a neighbour colours: [{page, zone, neighbour, screen,
     share}]. story: the story's folder. pages: the section's pages in order, each {id, bbox, zones, bare}.
     before, after: the neighbour of the first and of the last page, {id, zones}, or None."""
     files, alias = {}, {}
     for f in walk(story, lambda n, full: n.endswith(".geojson") and "zones" in full.split("/")):
-        files.setdefault(basename(f, ".geojson"), f)
+        files.setdefault(os.path.basename(f)[:-len(".geojson")], f)
     for f in walk(story, lambda n, full: n == "zones.yaml"):
-        for k, v in js_entries(nullish(read(f), {})):
-            if truthy(opt(v, "zone")) and k not in alias:
-                alias[k] = opt(v, "zone")
+        doc = read(f)
+        for k, v in doc.items() if isinstance(doc, dict) else []:
+            if _get(v, "zone") and k not in alias:
+                alias[k] = v["zone"]
     built = {}
     try:
-        built = nullish(prop(parse_json(read_text(join(cache, "stories", basename(story), "zones.json"))), "shapes"),
-                        {})
+        file = os.path.join(cache, "stories", os.path.basename(story), "zones.json")
+        built = parse_json(yamlread.read(file)).get("shapes") or {}
     except Exception:
         pass  # no build yet
     shapes = {}
@@ -136,24 +142,25 @@ def bare_land(story, pages, before, after, cache=join(".cache", "kitap")):
     def shape(ident, seen=None):
         """A zone's shape, or None for a zone with none yet."""
         seen = set() if seen is None else seen
-        ident = js_string(ident)
+        ident = str(ident)
         if ident in shapes:
             return shapes[ident]
         s = None
-        geometry = opt(opt(built, ident), "geometry")
-        if truthy(geometry):
+        geometry = _get(_get(built, ident), "geometry")
+        if isinstance(geometry, dict):
             rings = rings_of(geometry)
             s = Shape(rings) if rings else None
         elif ident in files:
             try:
-                doc = parse_json(read_text(files[ident]))
-                parts = js_map(prop(doc, "features")) if opt(doc, "type") == "FeatureCollection" else [doc]
-                rings = [r for f in parts for r in rings_of(nullish(prop(f, "geometry"), f))]
+                doc = parse_json(yamlread.read(files[ident]))
+                parts = doc["features"] if doc.get("type") == "FeatureCollection" else [doc]
+                geometries = [f["geometry"] if f.get("geometry") is not None else f for f in parts]
+                rings = [r for g in geometries for r in rings_of(g)]
                 if rings:
                     s = Shape(rings)
             except Exception:
                 pass  # a drawing that does not parse is no shape
-        elif truthy(alias.get(ident)) and ident not in seen:
+        elif alias.get(ident) and ident not in seen:
             seen.add(ident)
             s = shape(alias[ident], seen)
         shapes[ident] = s
@@ -164,8 +171,8 @@ def bare_land(story, pages, before, after, cache=join(".cache", "kitap")):
         bbox = p["bbox"]
         if not isinstance(bbox, list) or len(bbox) != 4:
             continue
-        zones = nullish(p["zones"], [])
-        own = [z for z in (shape(ident) for ident in js_map(zones)) if z]
+        zones = _list(p["zones"])
+        own = [z for z in (shape(ident) for ident in zones) if z]
         neighbours = [nb for nb in (pages[i - 1] if i else before, pages[i + 1] if i < len(pages) - 1 else after) if nb]
         # a zone is reported once, for the screen that shows most of the land the page would leave bare
         worst = {}
@@ -188,9 +195,9 @@ def bare_land(story, pages, before, after, cache=join(".cache", "kitap")):
             for rank, nb in enumerate(neighbours):
                 # a point counts for the first zone of each neighbour that holds it
                 left = bare.copy()
-                for ident in js_iter(nullish(opt(nb, "zones"), [])):
-                    if js_includes(zones, ident) or opt(p["bare"], ident) is not UNDEF \
-                            or any(state(z) == state(ident) for z in js_map(zones)):
+                for ident in _list(_get(nb, "zones")):
+                    if ident in zones or (isinstance(p["bare"], dict) and str(ident) in p["bare"]) \
+                            or any(state(z) == state(ident) for z in zones):
                         continue
                     z = shape(ident)
                     if not z:
@@ -200,37 +207,35 @@ def bare_land(story, pages, before, after, cache=join(".cache", "kitap")):
                     if not c:
                         continue
                     left &= ~hit
-                    k = f"{js_string(ident)} {js_string(opt(nb, 'id'))}"
+                    k = (str(ident), _get(nb, "id"))
                     counts[k] = counts.get(k, 0) + c
-                    # the script meets the points column by column, so a zone comes first by its first point
+                    # the points are met column by column, so a zone comes first by its first point
                     at = (int(np.flatnonzero(hit)[0]), rank)
                     first[k] = min(first.get(k, at), at)
             for k in sorted(counts, key=lambda k: first[k]):
-                parts = k.split(" ")
-                ident, nb = parts[0], parts[1] if len(parts) > 1 else UNDEF
+                ident, nb = k
                 share = counts[k] / (GRID[0] * GRID[1])
                 if share >= SHARE and share > (worst[ident]["share"] if ident in worst else 0):
                     worst[ident] = {"share": share, "nb": nb, "screen": screen["name"]}
         for ident, x in worst.items():
             out.append({"page": p["id"], "zone": ident, "neighbour": x["nb"], "screen": x["screen"],
-                        "share": js_round(x["share"] * 1000) / 10})
+                        "share": round(x["share"] * 100, 1)})
     return out
 
 
 def built_neighbour(story, section_folder, side):
     """The page beside a section, from the story's built pages: the last of the section before (side < 0), the
     first of the one after. {id, zones}, or None."""
-    folder = join(story, "pages")
-    sections = js_sort([n for n in readdir(folder) if re.match(r"[0-9]{3}-", n)]) if os.path.exists(folder) else []
+    folder = os.path.join(story, "pages")
+    sections = sorted(n for n in os.listdir(folder) if re.match(r"[0-9]{3}-", n)) if os.path.exists(folder) else []
     at = next((i for i, n in enumerate(sections) if n[:3] == section_folder[:3]), -1)
     index = -1 if at < 0 else at - 1 if side < 0 else at + 1
     if not 0 <= index < len(sections):
         return None
     beside = sections[index]
-    files = js_sort(walk(join(folder, beside), lambda n, full: n == "page.yaml"))
+    files = sorted(walk(os.path.join(folder, beside), lambda n, full: n == "page.yaml"))
     file = (files[-1] if side < 0 else files[0]) if files else None
     page = read(file) if file else None
-    if not truthy(page):
+    if not isinstance(page, dict):
         return None
-    zones = opt(page, "zones")
-    return {"id": f"{beside}/{basename(os.path.dirname(file))}", "zones": zones if isinstance(zones, list) else []}
+    return {"id": f"{beside}/{os.path.basename(os.path.dirname(file))}", "zones": _list(page.get("zones"))}

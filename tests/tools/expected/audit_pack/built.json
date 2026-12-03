@@ -1,0 +1,10 @@
+[
+ 0,
+ "s all: 1 pages (alpha)\n\nplaceholders   FAILS, 4 lines  (Ns)  pack/placeholders.txt\n                built\n                3 pages\n                mkdir: : No such file or directory\nbuild          ok  (Ns)  pack/build.txt\nzone-gaps      1 lines to read  (Ns)  pack/zone-gaps.txt\n                .cache/kitap/stories/s/zones.json is missing: build the story first, the build writes its zones there\n\nA check that is not ok has its whole output in its file. Read the files you need together, in one turn.\n",
+ "",
+ {
+  "pack/build.txt": "built\n3 pages\n",
+  "pack/placeholders.txt": "built\n3 pages\nmkdir: : No such file or directory\n3 problems\n",
+  "pack/zone-gaps.txt": ".cache/kitap/stories/s/zones.json is missing: build the story first, the build writes its zones there\n"
+ }
+]

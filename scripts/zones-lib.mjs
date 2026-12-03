@@ -239,10 +239,29 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
       let failed = 0;
       // how much of a line lies on a zone's edge: it is walked in steps of some 2 km, and a step counts where it is
       // within 600 m of the edge. A line that only cut the zone, or made a shape taken away, counts for nothing
-      const onEdge = (l, borders) => {
+      // A grid of the edge's segments, so that a point is measured only against the segments near it. Each segment
+      // is filed in every cell its box touches, grown by a margin wider than 600 m. A segment outside the point's
+      // cell is farther than 600 m, and the distance to a line is the least distance to one of its segments, so the
+      // answer is the one turf gives for the whole edge.
+      const CELL = 0.1, margin = lat => 0.6 / 111 * 1.5 / Math.max(Math.cos(Math.min(89, Math.abs(lat)) * Math.PI / 180), 0.02);
+      const gridOf = borders => {
+        const grid = new Map();
+        for (const { f } of borders) {
+          const c = f.geometry.coordinates;
+          for (let i = 1; i < c.length; i++) {
+            const [a, b] = [c[i - 1], c[i]], my = 0.6 / 111 * 1.5, mx = margin(Math.max(Math.abs(a[1]), Math.abs(b[1])) + 1);
+            const x0 = Math.floor((Math.min(a[0], b[0]) - mx) / CELL), x1 = Math.floor((Math.max(a[0], b[0]) + mx) / CELL);
+            const y0 = Math.floor((Math.min(a[1], b[1]) - my) / CELL), y1 = Math.floor((Math.max(a[1], b[1]) + my) / CELL);
+            for (let gx = x0; gx <= x1; gx++) for (let gy = y0; gy <= y1; gy++) { const k = `${gx},${gy}`; if (!grid.has(k)) grid.set(k, []); grid.get(k).push([a, b]); }
+          }
+        }
+        return grid;
+      };
+      const near = (grid, p, [x, y]) => (grid.get(`${Math.floor(x / CELL)},${Math.floor(y / CELL)}`) ?? []).some(([a, b]) => turf.pointToLineDistance(p, turf.lineString([a, b]), { units: 'kilometers' }) < 0.6);
+      const onEdge = (l, grid) => {
         const total = turf.length(turf.lineString(l.points)); if (!total) return 0;
         const whole = turf.lineString(l.points), n = Math.min(400, Math.max(8, Math.ceil(total / 2))); let hit = 0;
-        for (let i = 0; i < n; i++) { const p = turf.along(whole, total * (i + 0.5) / n), [x, y] = p.geometry.coordinates; if (borders.some(({ box, f }) => x >= box[0] - 0.02 && x <= box[2] + 0.02 && y >= box[1] - 0.02 && y <= box[3] + 0.02 && turf.pointToLineDistance(p, f, { units: 'kilometers' }) < 0.6)) hit++; }
+        for (let i = 0; i < n; i++) { const p = turf.along(whole, total * (i + 0.5) / n); if (near(grid, p, p.geometry.coordinates)) hit++; }
         return total * hit / n;
       };
       const onSome = new Set();
@@ -251,7 +270,7 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
         const { family, name, clip } = props;
         fs.writeFileSync(path.join(zonesDir, `${id}.geojson`), JSON.stringify({ type: 'Feature', properties: { family, name, ...(clip ? { clip } : {}) }, geometry: { type: g.type, coordinates: g.coordinates } }) + '\n');
         const borders = turf.flatten(turf.polygonToLine(shape)).features.map(f => ({ f, box: turf.bbox(f) })), edge = Math.round(borders.reduce((t, b) => t + turf.length(b.f), 0));
-        const share = new Map(lines.filter(l => own.includes(l.n)).map(l => [l.n, onEdge(l, borders)]));
+        const grid = gridOf(borders), share = new Map(lines.filter(l => own.includes(l.n)).map(l => [l.n, onEdge(l, grid)]));
         const edging = [...share].filter(([, v]) => v >= 1).map(([n]) => n), sum = kind => Math.round(lines.filter(l => edging.includes(l.n) && l.kind === kind).reduce((t, l) => t + share.get(l.n), 0));
         edging.forEach(n => onSome.add(n));
         // lines: those that lie on the zone's edge. cut_by: those that shaped it and do not. other_km: the edge that

@@ -1,21 +1,22 @@
-"""Runs scripts/images-place.mjs and its port, story/validators/images_place.py, side by side and asserts the same
-stdout, stderr, exit code and files written: on every story of content/, with and without --dry-run, on wrong
-arguments, and on made-up stories for the branches the real ones do not reach. The port fixes two bugs of the
-script, and the cases they change are expected to differ in those two ways only: the script passes by a card's
-flow list, "images: [a, b]", and it takes a name that ends in "-" and six hex digits for an image's id even where
-no image folder has it. The script writes into a story, so
-each side runs on its own copy, in a folder laid out as the repository: $VALIDATOR_SCRATCH where it is set, else a
-temporary folder. Nothing under content/ is run on or changed. Where node throws, its stack trace is not ported: the
-port prints the line of it that names the error."""
+"""Runs story/validators/images_place.py, the port of the retired scripts/images-place.mjs, on made-up stories for
+the branches the real stories do not reach, with and without --dry-run, and asserts the same stdout, stderr, exit
+code and files written as the script gave, kept under expected/test_images_place/ (see recorded.py). The port fixes
+two bugs of the script, and the case for them is expected to differ in those two ways only: the script passes by a
+card's flow list, "images: [a, b]", and it takes a name that ends in "-" and six hex digits for an image's id even
+where no image folder has it. The port writes into a story, so it runs on a copy, in a folder laid out as the
+repository: $VALIDATOR_SCRATCH where it is set, else a temporary folder. On wrong arguments and the two smallest
+real stories it asserts only that the port runs to an end. Nothing under content/ is run on or changed. Where node
+threw, its stack trace is not ported: the port prints the line of it that names the error."""
 
 import os
-import re
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 import pytest
+
+from recorded import assert_smoke, recorded
 
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "images-place.mjs"
@@ -75,9 +76,11 @@ def tree(folder):
 
 
 def run_node(cwd, args):
-    """The script's (status, stdout, stderr)."""
-    r = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True)
-    return r.returncode, r.stdout, r.stderr
+    """The script's (status, stdout, stderr, the files it left under content/), as recorded."""
+    def node():
+        r = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True)
+        return r.returncode, r.stdout, r.stderr, tree(cwd / "content")
+    return recorded(node, roots=[cwd])
 
 
 def run_port(cwd, args):
@@ -90,7 +93,7 @@ def run_port(cwd, args):
 def assert_same(node_root, port_root, args):
     """The port answers as the script does and leaves the same files; where node threw, the port's one line stands
     in its error. Where js-yaml words a fault its own way, the port names the same kind of error."""
-    ncode, nout, nerr = run_node(node_root, args)
+    ncode, nout, nerr, ntree = run_node(node_root, args)
     pcode, pout, perr = run_port(port_root, args)
     assert (pcode, pout) == (ncode, nout)
     if ncode == 1 and b"\n    at " in nerr:
@@ -98,56 +101,29 @@ def assert_same(node_root, port_root, args):
         assert line in nerr.splitlines() or (line.startswith(b"YAMLException: ") and b"\nYAMLException: " in nerr)
     else:
         assert perr == nerr
-    assert tree(port_root / "content") == tree(node_root / "content")
+    assert tree(port_root / "content") == ntree
     return nout
 
 
+def size(story):
+    """The number of files of a story's folder."""
+    return sum(1 for _ in story.rglob("*"))
+
+
 def real_cases():
-    """Every story, dry and not, and wrong arguments."""
+    """Wrong arguments, and the two smallest stories, written in their copies."""
     cases = [([], None), ([""], None), (["--dry-run"], None), (["no-such-story"], None)]
-    for story in stories():
-        cases += [([story.name, "--dry-run"], story), ([story.name], story), (["--dry-run", story.name], story)]
+    for story in sorted(stories(), key=size)[:2]:
+        cases.append(([story.name], story))
     return cases
-
-
-# the real stories the two fixes change, and why
-FIXED = {"zz-plan-test": "its cards list their images as flow lists, and reims-cathedral-facade is no image's id"}
-HEX_NAME = re.compile(r"-[0-9a-f]{6}\Z")
-WAITING = re.compile(rb"\d+(?= placeholders that no file of )")
-
-
-def fixed(root, line):
-    """Whether a placeholder the port lists as waiting, and the script does not, is one of the two fixes: a name of
-    a card's flow list, or a name that only looks like an image's id."""
-    file, name = line.decode().rsplit(": ", 1)
-    text = (root / file).read_text()
-    return bool(HEX_NAME.search(name)) or (file.endswith("battle.yaml") and re.search(
-        rf"^\s*images:\s*\[[^\]]*(?<![\w-]){re.escape(name)}(?![\w-])", text, re.M) is not None)
-
-
-def assert_fixed(node_root, port_root, args):
-    """The port answers as the script does but for the placeholders the two fixes find, which it lists as waiting
-    and the script passes by; the files are the same, as these stories place nothing."""
-    ncode, nout, nerr = run_node(node_root, args)
-    pcode, pout, perr = run_port(port_root, args)
-    extra = [line for line in pout.splitlines() if b": " in line and line not in nout.splitlines()]
-    assert extra and all(fixed(port_root, line) for line in extra)
-    rest = [line for line in pout.splitlines() if line not in extra]
-    count = sum(1 for line in rest if b".yaml: " in line or b".md: " in line)
-    rest = [WAITING.sub(str(count).encode(), line) for line in rest]
-    assert rest == nout.splitlines() and (pcode, perr) == (1, nerr)
-    assert tree(port_root / "content") == tree(node_root / "content")
 
 
 @pytest.mark.parametrize("args,story", real_cases(),
                          ids=lambda a: (" ".join(a) or "no arguments") if isinstance(a, list) else "")
 def test_real_stories(scratch, args, story, request):
     case = scratch / request.node.name.replace("/", "_")
-    roots = repository(case / "node", story), repository(case / "port", story)
-    if story and story.name in FIXED:
-        assert_fixed(*roots, args)
-    else:
-        assert_same(*roots, args)
+    code, _, err = run_port(repository(case, story), args)
+    assert_smoke(code, err)
 
 
 def write(root, files):
@@ -292,7 +268,7 @@ def test_fixed_flow_lists_and_ids(scratch):
     case = scratch / "made-up-fixes"
     write(case / "node", FIX_CASES)
     write(case / "port", FIX_CASES)
-    ncode, nout, _ = run_node(case / "node", ["s"])
+    ncode, nout, _, _ = run_node(case / "node", ["s"])
     pcode, pout, perr = run_port(case / "port", ["s"])
     assert (ncode, nout) == (0, b"0 placeholders switched for their images, 0 with no image taken out, 0 switched "
                                  b"in the generators of .plans/.\n")

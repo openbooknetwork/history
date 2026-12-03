@@ -1,5 +1,5 @@
-"""Which zone holds each place a section marks, page by page, and how far the place is from the zone's edge. Ported
-from scripts/points.mjs, whose header says it all; run from the repository root:
+"""Which zone holds each place a section marks, page by page, and how far the place is from the zone's edge. Run from
+the repository root:
 
     python -m story.validators.points <story> <section number> [--near <km>] [--cache <dir>]
 
@@ -10,37 +10,57 @@ zone's shape is the one the build drew, <cache>/stories/<story>/zones.json, else
 
     <km>  <place>  <page>: in <zone>, <km> from its edge[, the coast], <km> from <the nearest other zone>
 
-`points()` returns what the script prints, a text for each console.log, and raises Unreadable where the script
-stops with status 2."""
+`points()` returns what the command prints, a text for each line, and raises Unreadable where it stops with
+status 2."""
 
 import json
 import math
-import posixpath
+import os
 import re
 import sys
 
 import numpy as np
 
 from . import turf
+from .. import yamlread
 from .common import story_dir
-from .js_like import (UNDEFINED, YamlError, js_cos, js_fixed, js_get, js_hypot, js_items, js_iter, js_join,
-                      js_number, js_string, js_to_number, js_truthy, load_yaml, nullish, numbered, read_text, walk)
 
-USAGE = "usage: node scripts/points.mjs <story> <section number> [--near <km>] [--cache <dir>], from the repo root"
-# what `flag in opts` also finds on a plain object: Object.prototype's names, which the script takes as options
-PROTOTYPE = {"constructor", "__defineGetter__", "__defineSetter__", "hasOwnProperty", "__lookupGetter__",
-             "__lookupSetter__", "isPrototypeOf", "propertyIsEnumerable", "toString", "valueOf", "__proto__",
-             "toLocaleString"}
+USAGE = ("usage: python -m story.validators.points <story> <section number> [--near <km>] [--cache <dir>], "
+         "from the repo root")
 
 
 class Unreadable(Exception):
-    """The section cannot be read: the script prints the message to stderr and ends with status 2."""
+    """The section cannot be read: the command prints the message to stderr and ends with status 2."""
 
 
 def read(file):
-    """A YAML file's value, {} for an empty one."""
-    value = load_yaml(read_text(file))
-    return {} if nullish(value) else value
+    """A YAML file's value, {} for an empty one. Raises yamlread.YamlError."""
+    value = yamlread.load(yamlread.read(file))
+    return {} if value is None else value
+
+
+def get(value, key, default=None):
+    """value[key] where value is a mapping, else the default."""
+    found = value.get(key) if isinstance(value, dict) else None
+    return default if found is None else found
+
+
+def numbered(folder, number):
+    """The first folder in folder whose name starts with '<number>-', by name, or None."""
+    names = sorted(os.listdir(folder)) if os.path.isdir(folder) else []
+    return next((n for n in names if n.startswith(f"{number}-") and os.path.isdir(os.path.join(folder, n))), None)
+
+
+def walk(folder, test, found=None):
+    """Every file under folder that test(name, path) accepts, each folder's entries by name, case ignored."""
+    found = [] if found is None else found
+    for name in sorted(os.listdir(folder), key=str.casefold) if os.path.isdir(folder) else []:
+        full = os.path.join(folder, name)
+        if os.path.isdir(full) and not os.path.islink(full):
+            walk(full, test, found)
+        elif test(name, full):
+            found.append(full)
+    return found
 
 
 def read_json(file):
@@ -56,26 +76,19 @@ def bare(name):
 
 def km(v):
     """A distance as the lines print it: a tenth below 10 km, whole kilometres above."""
-    return js_fixed(v, 1) if v < 10 else js_fixed(v, 0)
+    return f"{v:.1f}" if v < 10 else f"{v:.0f}"
 
 
 def _key(value):
-    """A key under which JavaScript's Set and Map tell values apart: by type and value, an object by itself."""
-    if isinstance(value, bool):
-        return ("b", value)
-    if isinstance(value, (int, float)):
-        return ("n", float(value))
-    if isinstance(value, str) or value is None or value is UNDEFINED:
-        return ("s", value) if isinstance(value, str) else ("u", repr(value))
-    return ("o", id(value))
+    """A key that tells ids apart by type and value, a mapping or a list by itself."""
+    return (type(value).__name__, value) if isinstance(value, (str, int, float, bool, type(None))) else ("o", id(value))
 
 
 def _outside(p, box):
-    """True where a point lies outside a page's bbox; a corner the YAML does not give is no border, as a
-    comparison with undefined is false."""
-    if not js_truthy(box):
+    """True where a point lies outside a page's bbox; a corner that is no number is no border."""
+    if not isinstance(box, list):
         return False
-    w, s, e, n = (js_get(box, str(i)) for i in range(4))
+    w, s, e, n = (box + [None] * 4)[:4]
 
     def number(v):
         """True for a number, which a bool is not."""
@@ -88,67 +101,62 @@ def _outside(p, box):
 def _section_pages(story, number):
     """The section's pages, [{id, markers, zones, bbox}], where they come from, and the notes printed first."""
     notes = []
-    plan_name = numbered(js_join(story, ".plan"), number)
-    if plan_name and posixpath.exists(js_join(story, ".plan", plan_name, "pages.yaml")):
-        folder = js_join(story, ".plan", plan_name)
-        map_file = js_join(folder, "map.yaml")
-        plan_map = read(map_file) if posixpath.exists(map_file) else {}
-        if not posixpath.exists(map_file):
+    plan_name = numbered(os.path.join(story, ".plan"), number)
+    if plan_name and os.path.exists(os.path.join(story, ".plan", plan_name, "pages.yaml")):
+        folder = os.path.join(story, ".plan", plan_name)
+        map_file = os.path.join(folder, "map.yaml")
+        plan_map = read(map_file) if os.path.exists(map_file) else {}
+        if not os.path.exists(map_file):
             notes.append(f"note: {folder} has no map.yaml yet, so no page has zones or a frame.\n")
-        listed = read(js_join(folder, "pages.yaml"))
+        listed = read(os.path.join(folder, "pages.yaml"))
         pages = []
         for p in listed if isinstance(listed, list) else [listed]:
-            if not js_truthy(js_get(p, "id")) or js_truthy(js_get(p, "phase_of")):
+            if not get(p, "id") or get(p, "phase_of"):
                 continue
-            entry = js_get(plan_map, js_string(p["id"]))
-            pages.append({"id": p["id"], "markers": _or(js_get(p, "markers"), []),
-                          "zones": _or(js_get(entry, "zones"), []), "bbox": _or(js_get(entry, "bbox"), None)})
-        return pages, js_join(folder, "pages.yaml"), notes
-    name = numbered(js_join(story, "pages"), number)
+            entry = get(plan_map, str(p["id"]))
+            pages.append({"id": p["id"], "markers": get(p, "markers", []),
+                          "zones": get(entry, "zones", []), "bbox": get(entry, "bbox")})
+        return pages, os.path.join(folder, "pages.yaml"), notes
+    name = numbered(os.path.join(story, "pages"), number)
     if not name:
         raise Unreadable(f"{story} has no section numbered {number}, in .plan/ or in pages/")
-    source = js_join(story, "pages", name)
+    source = os.path.join(story, "pages", name)
     pages = []
     for file in walk(source, lambda n, full: n == "page.yaml"):
         page = read(file)
-        if js_get(js_get(page, "emblem"), "kind") == "battle-plan":
+        if get(get(page, "emblem"), "kind") == "battle-plan":
             continue
-        box = js_get(page, "bbox")
-        pages.append({"id": bare(posixpath.basename(posixpath.dirname(file))),
-                      "markers": _or(js_get(page, "markers"), []), "zones": _or(js_get(page, "zones"), []),
+        box = get(page, "bbox")
+        pages.append({"id": bare(os.path.basename(os.path.dirname(file))),
+                      "markers": get(page, "markers", []), "zones": get(page, "zones", []),
                       "bbox": box if isinstance(box, list) else None})
     return pages, source, notes
 
 
-def _or(value, default):
-    """value ?? default."""
-    return default if nullish(value) else value
-
-
 class _Story:
-    """The places, zones and families of a story, read as the script reads them, each at most once."""
+    """The places, zones and families of a story, each read at most once."""
 
     def __init__(self, story, cache):
         self.story = story
         self.points = {}
         for file in walk(story, lambda n, full: n == "markers.yaml"):
-            for ident, m in js_items(read(file)):
-                if isinstance(js_get(m, "lnglat"), list):
+            markers = read(file)
+            for ident, m in markers.items() if isinstance(markers, dict) else []:
+                if isinstance(get(m, "lnglat"), list):
                     self.points.setdefault(ident, m["lnglat"])
-        self.cache_file = js_join(cache, "stories", posixpath.basename(story), "zones.json")
+        self.cache_file = os.path.join(cache, "stories", os.path.basename(story), "zones.json")
         self.built = None
-        if posixpath.exists(self.cache_file):
-            self.built = _or(js_get(read_json(self.cache_file), "shapes"), {})
+        if os.path.exists(self.cache_file):
+            self.built = get(read_json(self.cache_file), "shapes", {})
         self.drawings = self.aliases = None
-        story_file = read(js_join(story, "story.yaml"))
-        self.families = _or(js_get(js_get(story_file, "harita"), "families"),
-                            _or(js_get(story_file, "families"), {}))
+        story_file = read(os.path.join(story, "story.yaml"))
+        self.families = get(get(story_file, "harita"), "families", get(story_file, "families", {}))
         self.zones = {}
         self.coast = {}
 
     def rank(self, z):
         """The priority of a zone's family, Infinity for a family with none."""
-        return _or(js_get(js_get(self.families, js_string(z["family"])), "priority"), math.inf)
+        return get(get(self.families, str(z["family"])), "priority", math.inf)
 
     def drawing(self, ident, seen=None):
         """A zone's drawing from a zones folder, or of the zone it names in a zones.yaml: {feature, family}."""
@@ -156,42 +164,43 @@ class _Story:
         if self.drawings is None:
             self.drawings, self.aliases = {}, {}
             for file in walk(self.story, lambda n, full: n.endswith(".geojson") and "zones" in full.split("/")):
-                self.drawings.setdefault(posixpath.basename(file)[: -len(".geojson")], file)
-            for file in walk(js_join("content", "shared", "zones"), lambda n, full: n == "zone.geojson"):
-                self.drawings.setdefault(posixpath.basename(posixpath.dirname(file)), file)
+                self.drawings.setdefault(os.path.basename(file)[: -len(".geojson")], file)
+            for file in walk(os.path.join("content", "shared", "zones"), lambda n, full: n == "zone.geojson"):
+                self.drawings.setdefault(os.path.basename(os.path.dirname(file)), file)
             for file in walk(self.story, lambda n, full: n == "zones.yaml"):
-                for k, v in js_items(read(file)):
-                    if js_truthy(js_get(v, "zone")):
+                zones = read(file)
+                for k, v in zones.items() if isinstance(zones, dict) else []:
+                    if get(v, "zone"):
                         self.aliases.setdefault(k, v)
-        key = js_string(ident)
+        key = str(ident)
         if self.drawings.get(key):
             doc = read_json(self.drawings[key])
-            f = doc["features"][0] if js_get(doc, "type") == "FeatureCollection" else doc
-            return {"feature": f, "family": _or(js_get(js_get(f, "properties"), "family"), None)}
+            f = doc["features"][0] if get(doc, "type") == "FeatureCollection" else doc
+            return {"feature": f, "family": get(get(f, "properties"), "family")}
         if key not in self.aliases or key in seen:
             return None
         seen.add(key)
         alias = self.aliases[key]
-        of = self.drawing(js_string(alias["zone"]), seen)
-        return of and {"feature": of["feature"], "family": _or(js_get(alias, "family"), of["family"])}
+        of = self.drawing(str(alias["zone"]), seen)
+        return of and {"feature": of["feature"], "family": get(alias, "family", of["family"])}
 
     def zone(self, ident):
         """A zone ready to measure, {id, uncut, family, feature, box, rings}, or None for one with no shape."""
-        key = js_string(ident)
+        key = str(ident)
         if key not in self.zones:
-            cut = js_get(self.built, key) if self.built is not None else None
-            cut = cut if js_truthy(js_get(cut, "geometry")) else None
+            cut = get(self.built, key)
+            cut = cut if get(cut, "geometry") else None
             drawn = None if cut else self.drawing(ident)
-            feature = cut if cut is not None else (drawn["feature"] if drawn else UNDEFINED)
+            feature = cut if cut is not None else (drawn["feature"] if drawn else None)
             self.zones[key] = {
-                "id": ident, "uncut": not cut, "family": drawn["family"] if drawn else UNDEFINED, "feature": feature,
+                "id": ident, "uncut": not cut, "family": drawn["family"] if drawn else None, "feature": feature,
                 "box": turf.bbox(feature), "rings": rings(feature),
-            } if js_truthy(js_get(feature, "geometry")) else None
+            } if get(feature, "geometry") else None
         return self.zones[key]
 
     def to_coast(self, p):
         """km from a point to the coast, by Natural Earth land within a degree and a half of it."""
-        key = " ".join(js_number(v) for v in p)
+        key = tuple(p)
         if key not in self.coast:
             box = [p[0] - 1.5, p[1] - 1.5, p[0] + 1.5, p[1] + 1.5]
             near = [turf.bbox_clip(f, box) for f, b in turf.land_polygons()
@@ -218,12 +227,12 @@ def rings(feature):
 
 def to_rings(p, rings_):
     """km from a point to the nearest of some rings; a ring whose box lies farther than the best so far is
-    skipped, the rings taken nearest box first, as the script takes them."""
-    kx, ky = 111.32 * js_cos(p[1] * math.pi / 180), 110.57
+    skipped, the rings taken nearest box first."""
+    kx, ky = 111.32 * math.cos(p[1] * math.pi / 180), 110.57
 
     def floor(b):
         """No nearer than this to a ring in box b, by a flat earth and a margin."""
-        return js_hypot(max(b[0] - p[0], 0, p[0] - b[2]) * kx, max(b[1] - p[1], 0, p[1] - b[3]) * ky) * 0.98
+        return math.hypot(max(b[0] - p[0], 0, p[0] - b[2]) * kx, max(b[1] - p[1], 0, p[1] - b[3]) * ky) * 0.98
 
     best = math.inf
     for low, r in sorted(((floor(r["box"]), r) for r in rings_), key=lambda e: e[0]):
@@ -240,8 +249,8 @@ def inside(p, z):
 
 
 def points(story_name, number, near=math.inf, cache=".cache/kitap"):
-    """What points.mjs prints for a section: a text for each line it logs, notes first, then the lines within
-    near km, then the places with no point, the zones with no shape and the count."""
+    """What the command prints for a section: a text for each line, notes first, then the lines within near km,
+    then the places with no point, the zones with no shape and the count."""
     story = story_dir(story_name)
     if not story:
         raise Unreadable(f"{story_name}: no story folder has that name")
@@ -254,14 +263,14 @@ def points(story_name, number, near=math.inf, cache=".cache/kitap"):
     lines, missing, shapeless = [], {}, {}
     for page in pages:
         shown = []
-        for ident in js_iter(page["zones"]):
+        for ident in _items(page["zones"]):
             z = s.zone(ident)
             if z is None:
                 shapeless.setdefault(_key(ident), ident)
             else:
                 shown.append(z)
-        for ident in js_iter(page["markers"]):
-            p = s.points.get(js_string(ident))
+        for ident in _items(page["markers"]):
+            p = s.points.get(str(ident))
             if p is None:
                 missing.setdefault(_key(ident), ident)
                 continue
@@ -271,20 +280,25 @@ def points(story_name, number, near=math.inf, cache=".cache/kitap"):
     if kept:
         out.append("\n".join(kept))
     if missing:
-        out.append(f"\nno lnglat in any markers.yaml of {story}: {', '.join(js_string(m) for m in missing.values())}")
+        out.append(f"\nno lnglat in any markers.yaml of {story}: {', '.join(str(m) for m in missing.values())}")
     if shapeless:
         out.append("\nno shape, in the build or in a zones folder: "
-                   + ", ".join(js_string(z) for z in shapeless.values()))
+                   + ", ".join(str(z) for z in shapeless.values()))
     places = {_key(m): m for page in pages for m in (page["markers"] if isinstance(page["markers"], list)
                                                       else [page["markers"]])}
     out.append(f"\n{len(kept)} of {len(lines)} lines, from {source}: {len(pages)} pages, {len(places)} places.")
     return out
 
 
+def _items(value):
+    """The items of a list, the characters of a text, nothing for anything else: what a page's list holds."""
+    return value if isinstance(value, (list, str)) else []
+
+
 def _line(s, page, shown, ident, p):
     """The (key, text) of one place on one page."""
     def holds(z, among):
-        """among.includes(z): the very zone, as JavaScript compares objects."""
+        """Whether among holds the very zone z."""
         return any(z is y for y in among)
 
     every = [z for z in shown if inside(p, z)]
@@ -305,45 +319,48 @@ def _line(s, page, shown, ident, p):
         if not len(page["zones"]):
             text = "bare, the page has no zones"
         elif nxt:
-            text = f"bare, {km(nxt['km'])} km from {js_string(nxt['id'])}"
+            text = f"bare, {km(nxt['km'])} km from {nxt['id']}"
         else:
             text = "bare, no zone of the page has a shape"
     else:
         edge = min(to_rings(p, z["rings"]) for z in holders)
         at_coast = cut and edge < 25 and abs(s.to_coast(p) - edge) <= max(1.5, edge * 0.2)
         key = next_km if at_coast else min(edge, next_km)
-        text = (f"in {' and '.join(js_string(z['id']) for z in holders)}{'' if cut else ' (uncut)'}"
-                + (f", drawn over {' and '.join(js_string(z['id']) for z in under)}" if under else "")
+        text = (f"in {' and '.join(str(z['id']) for z in holders)}{'' if cut else ' (uncut)'}"
+                + (f", drawn over {' and '.join(str(z['id']) for z in under)}" if under else "")
                 + f", {km(edge)} km from its edge{', the coast' if at_coast else ''}"
-                + (f", {km(nxt['km'])} km from {js_string(nxt['id'])}" if nxt else ""))
+                + (f", {km(nxt['km'])} km from {nxt['id']}" if nxt else ""))
     shown_key = ("-" if key == math.inf else km(key)).rjust(6)
-    return key, f"{shown_key} km  {js_string(ident)}  {js_string(page['id'])}: {text}{off}"
+    return key, f"{shown_key} km  {ident}  {page['id']}: {text}{off}"
 
 
 def main(argv):
-    """The command line: the script's arguments, its output, its status."""
+    """The command line: its arguments, its output, its status."""
     near, cache, names = math.inf, ".cache/kitap", []
     i = 0
     while i < len(argv):
         flag = argv[i][2:] if argv[i].startswith("--") else None
         if flag is None:
             names.append(argv[i])
-        elif (flag in ("near", "cache") or flag in PROTOTYPE) and i + 1 < len(argv):
+        elif flag in ("near", "cache") and i + 1 < len(argv):
             i += 1
             if flag == "cache":
                 cache = argv[i]
-            elif flag == "near":
-                near = js_to_number(argv[i])
+            else:
+                try:
+                    near = float(argv[i])
+                except ValueError:
+                    return _stop(f"--near takes a number\n{USAGE}")
         else:
             return _stop(f"unknown option {argv[i]}\n{USAGE}")
         i += 1
-    if len(names) != 2 or math.isnan(near):
+    if len(names) != 2:
         return _stop(USAGE)
     try:
         out = points(names[0], names[1], near, cache)
     except Unreadable as e:
         return _stop(str(e))
-    except YamlError as e:      # node throws: its stack trace is not ported, the line naming the error stands for it
+    except yamlread.YamlError as e:
         print(e.line, file=sys.stderr)
         return 1
     for text in out:
@@ -352,7 +369,7 @@ def main(argv):
 
 
 def _stop(message):
-    """Prints a message to stderr as the script's stop() does, and gives its status."""
+    """Prints a message to stderr and gives the status 2."""
     print(message, file=sys.stderr)
     return 2
 

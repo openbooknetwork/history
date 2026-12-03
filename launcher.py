@@ -2,7 +2,7 @@
 model call of its own: it reads the statuses from Winslow and starts each agent as a `claude -p` process of its
 own, which ends when its work is done. Run from the root of the repository, with the Winslow server running:
 
-    uv run winslow serve --endpoints mcp --port 8866
+    uv run winslow serve --endpoints mcp ws --port 8866
     uv run python launcher.py <workflow> <story> [--session <id>] [--every 20] [--dry-run]
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
@@ -17,6 +17,7 @@ import asyncio
 import json
 import re
 import subprocess
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -26,7 +27,6 @@ from mcp.client.streamable_http import streamable_http_client
 URL = "http://127.0.0.1:8866/mcp"
 ROLES = Path(".claude/agents")
 LOGS = Path(".winslow/local/agents")
-WINSLOW = ["mcp__winslow__" + tool for tool in ("roster", "apply_filter", "check_tasks", "run_tasks", "batch")]
 TRIES = 2
 
 
@@ -37,20 +37,15 @@ def front_matter(role):
     return dict(re.findall(r"^(\w+): *(.*)$", head, re.M))
 
 
-def role_definition(role):
-    """The definition of a role for `--agents`: who it is in one line, and where it learns the rest. The tools and
-    the model are those of the role's file, with Winslow's tools, and no Agent: an agent starts no agent."""
-    fields = front_matter(role)
-    tools = [t.strip() for t in fields.get("tools", "Read, Write, Edit, Glob, Grep, Bash").split(",")]
-    return {
-        "description": f"The {role} of a story of this book.",
-        "prompt": (f"You are the {role} of a story of this book. Your dispatch names the story, its Winslow session "
-                   "and your agent name, and your work is the tasks that name you as their agent. Read "
-                   "`agents/winslow.md` in full: it says how you find your tasks, how you learn what each one "
-                   "wants, and when you are done."),
-        "tools": [t for t in tools if t != "Agent" and not t.startswith("mcp__")] + WINSLOW,
-        "model": fields.get("model", "opus"),
-    }
+def command(role, dispatch):
+    """The command that starts an agent of a role. Claude Code loads the role from its file, `.claude/agents/<role>.md`:
+    its prompt, tools, model and effort. The launcher adds only the dispatch, the Winslow server, and no hooks."""
+    if not (ROLES / f"{role}.md").is_file():
+        raise SystemExit(f"no role file .claude/agents/{role}.md: a task names a role that has none")
+    tools = [t.strip() for t in front_matter(role).get("tools", "").split(",") if t.strip()]
+    mcp = json.dumps({"mcpServers": {"winslow": {"type": "http", "url": URL}}})
+    return ["claude", "-p", dispatch, "--agent", role, "--mcp-config", mcp, "--strict-mcp-config",
+            "--settings", json.dumps({"disableAllHooks": True}), "--output-format", "json", "--allowedTools", *tools]
 
 
 def text(result):
@@ -78,20 +73,17 @@ class Launcher:
         role = (task.get("groups") or [name])[0]
         params = "".join(f"\n{key}: \"{value}\"" for key, value in (task.get("parameters") or {}).items())
         dispatch = f"story: {self.story}\nwinslow session: {self.session}\nagent name: {name}{params}"
+        dispatch += "\n\nRead `agents/winslow.md` in full: it says how you find your tasks, what each one wants, and " \
+                    "when you are done."
         dispatch += f"\n\n{self.note}" if self.note else ""
         if self.dry:
             print(f"would start {name} ({role}) with:\n  " + dispatch.replace("\n", "\n  "), flush=True)
             return
-        definition = role_definition(role)
-        mcp = json.dumps({"mcpServers": {"winslow": {"type": "http", "url": URL}}})
         LOGS.mkdir(parents=True, exist_ok=True)
         log = LOGS / f"{self.story}-{name}-{sum(self.tried.values())}.json"
-        process = subprocess.Popen(
-            ["claude", "-p", dispatch, "--agents", json.dumps({role: definition}), "--agent", role,
-             "--mcp-config", mcp, "--strict-mcp-config", "--settings", json.dumps({"disableAllHooks": True}),
-             "--output-format", "json", "--allowedTools", *definition["tools"]],
-            stdin=subprocess.DEVNULL, stdout=log.open("w"), stderr=subprocess.STDOUT)
-        self.agents[name] = (process, log)
+        process = subprocess.Popen(command(role, dispatch), stdin=subprocess.DEVNULL, stdout=log.open("w"),
+                                   stderr=subprocess.STDOUT)
+        self.agents[name] = (process, log, time.monotonic())
         print(f"started {name} ({role})", flush=True)
 
     def running(self):
@@ -110,13 +102,14 @@ class Launcher:
 
     def ended(self):
         """Forgets each agent whose process ended, and says what it cost."""
-        for name, (process, log) in list(self.agents.items()):
+        for name, (process, log, began) in list(self.agents.items()):
             if process.poll() is None:
                 continue
             del self.agents[name]
             try:
                 result = json.loads(log.read_text())
-                said = f"{result.get('total_cost_usd', 0):.2f} usd, {round(result.get('duration_ms', 0) / 60000)} min"
+                # the clock of the launcher: Claude's own duration_ms leaves out much of a long run
+                said = f"{result.get('total_cost_usd', 0):.2f} usd, {round((time.monotonic() - began) / 60)} min"
             except ValueError:
                 said = f"exit {process.returncode}, see {log}"
             print(f"ended {name}: {said}", flush=True)
@@ -169,20 +162,43 @@ async def main():
     parser.add_argument("--dry-run", action="store_true", help="one round that says which agents it would start")
     parser.add_argument("--note", help="a line every agent gets in its dispatch, such as who gives the rulings")
     args = parser.parse_args()
-    async with streamable_http_client(URL) as (read, write):
-        async with ClientSession(read, write) as client:
-            await client.initialize()
-            call = lambda name, **values: client.call_tool(name, values)  # noqa: E731
-            session = args.session
-            if not session:
-                started = json.loads(text(await call("start_session", workflow=args.workflow,
-                                                     values={"story": args.story})))
-                session = started["session"]["session_id"]
-            print(f"session {session}", flush=True)
-            launcher = Launcher(call, args.story, session, args.dry_run, args.note)
-            while await launcher.round() and not args.dry_run:
-                await asyncio.sleep(args.every)
+    launcher, session, done = None, args.session, False
+    # the server can stop for a moment, as when it restarts: the launcher waits, connects again and goes on with the
+    # agents it started, which outlive the connection
+    while not done:
+        try:
+            async with streamable_http_client(URL) as (read, write):
+                async with ClientSession(read, write) as client:
+                    await client.initialize()
+                    call = lambda name, **values: client.call_tool(name, values)  # noqa: E731
+                    if not session:
+                        started = json.loads(text(await call("start_session", workflow=args.workflow,
+                                                             values={"story": args.story})))
+                        session = started["session"]["session_id"]
+                    if launcher is None:
+                        print(f"session {session}", flush=True)
+                        launcher = Launcher(call, args.story, session, args.dry_run, args.note)
+                    launcher.call = call
+                    while await launcher.round() and not args.dry_run:
+                        await asyncio.sleep(args.every)
+                    done = True
+        except Exception as err:  # a lost server shows as an exception group of httpx errors
+            if not unreachable(err):
+                raise
+            print(f"the server at {URL} does not answer; trying again in {RETRY} s", flush=True)
+            await asyncio.sleep(RETRY)
 
+
+RETRY = 10
+
+
+def unreachable(err):
+    """True when an error, or each error of a group, says the server could not be reached or dropped the line."""
+    if isinstance(err, BaseExceptionGroup):
+        return all(unreachable(e) for e in err.exceptions)
+    names = {cls.__name__ for cls in type(err).__mro__}
+    return bool(names & {"ConnectError", "RemoteProtocolError", "ReadError", "ConnectionError", "ClosedResourceError",
+                         "McpError"})
 
 if __name__ == "__main__":
     asyncio.run(main())

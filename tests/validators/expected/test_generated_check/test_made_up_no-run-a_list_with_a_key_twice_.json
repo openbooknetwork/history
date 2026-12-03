@@ -1,0 +1,121 @@
+[
+ 1,
+ {
+  "text": ""
+ },
+ {
+  "text": "file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217\n\t\tthrow new YAMLException(message, mark);\n\t\t      ^\n\nYAMLException: duplicated mapping key (2:3)\n\n 1 | - placeholder: coin\n 2 |   placeholder: wall\n-------^\n    at YAMLException.throwAt (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217:9)\n    at throwError$1 (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1543:16)\n    at addMappingValue (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1629:86)\n    at addValue (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1647:3)\n    at constructFromEvents (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1708:5)\n    at loadDocuments (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2645:9)\n    at Module.load (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2689:20)\n    at file:///Users/can/code/openbooknetwork/history/scripts/generated-check.mjs:30:24\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26 {\n  reason: 'duplicated mapping key',\n  mark: {\n    name: '',\n    buffer: '- placeholder: coin\\n  placeholder: wall\\n',\n    position: 22,\n    line: 1,\n    column: 2,\n    snippet: ' 1 | - placeholder: coin\\n 2 |   placeholder: wall\\n-------^'\n  }\n}\n\nNode.js v26.13.1\n"
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/.plan/images/020.yml",
+    {
+     "text": "- placeholder: x\n"
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  placeholder: wall\n"
+    }
+   ],
+   [
+    "s/other/x.md",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/shared/z.yml",
+    {
+     "text": "z: 1\n"
+    }
+   ],
+   [
+    "s/shared/sub/k.yaml",
+    {
+     "text": "k: coin\n"
+    }
+   ],
+   [
+    "s/pages/.hidden/x.yml",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/pages/a/notes.txt",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/pages/a/page.yaml",
+    {
+     "text": "title: same\n"
+    }
+   ],
+   [
+    "s/pages/a/gone.geojson",
+    {
+     "text": "{}\n"
+    }
+   ],
+   [
+    "s/pages/a/images/i.yaml",
+    {
+     "text": "coin\n"
+    }
+   ],
+   [
+    "s/pages/a/text/en.md",
+    {
+     "text": "coin at the start\n@image coin-3f9a1c\nxcoin coin_x coin-y y-coin\n(coin) 'coin' \"wall\" tower\ndot.star dotxstar 8\n\tcoin\r\n"
+    }
+   ],
+   [
+    "s/.plans/pages010.mjs",
+    {
+     "text": "import fs from 'node:fs';\nconst S = 'content/s';\nfs.writeFileSync(`${S}/pages/a/page.yaml`, 'title: same\\n');\nfs.writeFileSync(`${S}/shared/z.yml`, 'z: 1\\n');\n"
+    }
+   ],
+   [
+    "s/.plans/lib.js",
+    {
+     "text": "// coin\n"
+    }
+   ],
+   [
+    "s/.plans/zones.mjs",
+    {
+     "text": "const a = 'coin';\n"
+    }
+   ],
+   [
+    "s/.plans/pages020.mjs",
+    {
+     "text": "import fs from 'node:fs';\nconst S = 'content/s';\nfs.writeFileSync(`${S}/pages/a/page.yaml`, 'title: changed\\n');\nfs.writeFileSync(`${S}/pages/a/new.yaml`, 'new: 1\\n');\nfs.mkdirSync(`${S}/pages/b/deep`, { recursive: true });\nfs.writeFileSync(`${S}/pages/b/deep/route.geojson`, '{}\\n');\nfs.rmSync(`${S}/pages/a/gone.geojson`);\nfs.rmSync(`${S}/shared/sub`, { recursive: true });\nfs.writeFileSync(`${S}/pages/a/images/i.yaml`, 'changed: 1\\n');\nfs.writeFileSync(`${S}/pages/a/notes.txt`, 'changed\\n');\nfs.writeFileSync(`${S}/.plan/out.yaml`, 'written: 1\\n');\n"
+    }
+   ],
+   [
+    "s/.plans/pages030.cjs",
+    {
+     "text": "process.stderr.write('\\u3000 \\n  first line of the fault  \\nsecond line\\n');\nprocess.exit(3);\n"
+    }
+   ],
+   [
+    "s/.plans/pages04.mjs",
+    {
+     "text": "process.exit(1)\n"
+    }
+   ]
+  ]
+ }
+]

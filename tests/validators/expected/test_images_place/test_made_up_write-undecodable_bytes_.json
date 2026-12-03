@@ -1,0 +1,133 @@
+[
+ 1,
+ {
+  "text": "9 placeholders switched for their images, 7 with no image taken out, 7 switched in the generators of .plans/.\n3 placeholders with no image that a generator still names, to take out by hand:\ncontent/s/.plans/pages010.mjs: wall\ncontent/s/.plans/pages010.mjs: tower\ncontent/s/.plans/zones.cjs: wall\n3 placeholders that no file of content/s/.plan/images names:\ncontent/s/pages/010-a/010-p/markers.yaml: unknown-two\ncontent/s/pages/010-a/010-p/text/en.md: unknown-one\ncontent/s/shared/battles/b/battle.yaml: unknown-three\n"
+ },
+ {
+  "text": ""
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": "title: s\n"
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  image: coin-3f9a1c\n- placeholder: wall\n  image: none\n- placeholder: tower\n- placeholder: dot.star\n  image: dot-star-abcdef\n- placeholder: 7\n  image: 1.5\n- placeholder: 7\n  image: true\n- placeholder: ''\n  image: lost-000000\n- just a text\n- [a, list]\n"
+    }
+   ],
+   [
+    "s/.plan/images/notes.txt",
+    {
+     "text": "- placeholder: coin\n  image: other-333333\n"
+    }
+   ],
+   [
+    "s/.plan/images/020.yaml",
+    {
+     "text": "- placeholder: river\n  image: [river-111111, x]\n- placeholder: field\n  image: field-222222\n"
+    }
+   ],
+   [
+    "s/shared/images/coin-3f9a1c/image.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/shared/battles/b/battle.yaml",
+    {
+     "text": "title: x\nimages:\n- coin-3f9a1c\n-   field-222222\n- unknown-three\n- coin-3f9a1c\nother:\n- coin\nsides:\n- images:\n  - field\n"
+    }
+   ],
+   [
+    "s/pages/.hidden/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/images/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/page.yaml",
+    {
+     "text": "image: coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/markers.yaml",
+    {
+     "text": "- name: a\n  image: coin-3f9a1c\n- name: b\n  image:   field-222222  \n- name: c\n  image: coin-3f9a1c\r\n  image: unknown-two\n  image: coin extra\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/notes/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en.md",
+    {
+     "text": "# A page\n\n@image coin-3f9a1c\n\nSome text.\n  @image  river-111111,x trailing words\n@image coin-3f9a1c\n@image unknown-one\n@image field\r\n@image true"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/fr-ca.md",
+    {
+     "text": "@image coin-3f9a1c\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/de.md",
+    {
+     "text": "��@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en_gb.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/.plans/pages010.mjs",
+    {
+     "text": "const a = 'coin-3f9a1c', b = \"coin-3f9a1c\", c = `coin-3f9a1c`, d = 'coin\", e = 'coins';\nconst f = ['wall', 'tower', 'dot-star-abcdef', 'dotxstar', 'true', \"field-222222\"];\n"
+    }
+   ],
+   [
+    "s/.plans/lib.js",
+    {
+     "text": "'coin-3f9a1c'\n"
+    }
+   ],
+   [
+    "s/.plans/notes.ts",
+    {
+     "text": "'coin'\n"
+    }
+   ],
+   [
+    "s/.plans/zones.cjs",
+    {
+     "text": "x('wall')\n"
+    }
+   ],
+   [
+    "s/.plans/sub/a.mjs",
+    {
+     "text": "'coin'\n"
+    }
+   ]
+  ]
+ }
+]

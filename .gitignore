@@ -13,7 +13,7 @@ content/**/images/**/image.*
 !content/**/images/**/image.yaml
 .claude/settings.local.json
 
-# Section slices of the digest and of names.md, made afresh by scripts/slice.mjs
+# Section slices of the digest and of names.md, made by the old pipeline's scripts/slice.mjs, now retired
 content/**/.plan/research-*.md
 content/**/.plan/names-*.md
 content/**/.plan/passages-*.md

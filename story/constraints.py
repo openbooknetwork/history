@@ -4,6 +4,7 @@ from winslow import Constraint
 
 from .claims import Claims, read_from
 from .fullplan import section_plan_lacks
+from .reviews import wrong_changes
 
 
 class BriefWritten(Constraint):
@@ -40,4 +41,16 @@ class SectionPlanned(Constraint):
         _, ids = read_from(task.story, [pages.number for pages in task.page_lists.lists])
         lacks = section_plan_lacks(task.story, task.page_lists, Claims(task.story, task.section), task.section, ids)
         self.reject_if(lacks, f"the plan of the section {task.section} is not whole")
+        return True
+
+
+class TypesComputed(Constraint):
+    """Each change in the reviewer's last round names the types `story.fingerprint --since` computes for it, so no
+    change named wrong wakes every reviewer. The context gives each wrong file with the line it should hold."""
+
+    def apply(self, task):
+        wrong = wrong_changes(task)
+        if wrong:
+            task.require_action(f"{len(wrong)} files of the last round name the wrong types of their change",
+                                context={"retype": wrong})
         return True

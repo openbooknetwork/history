@@ -12,6 +12,8 @@ import re
 from jsonschema import validators
 
 from story.disk import ROOT, read_json_yaml
+# The plan's files are only read: the checks build lists of lacks and never change what they parse, so the memo's
+# own data is handed out with copy=False.
 from story.reviews import digest
 
 SCHEMAS = ROOT / "scripts" / "plan-schemas"
@@ -37,7 +39,7 @@ def card_lacks(story, battle, design, name=None, date=None):
     file = story / "shared" / "battles" / battle / "battle.yaml"
     if not file.is_file():
         return [f"its card, shared/battles/{battle}/battle.yaml, for the battle `{battle}`"]
-    card, problem = read_json_yaml(file)
+    card, problem = read_json_yaml(file, copy=False)
     if problem or not isinstance(card, dict):
         return [f"a card that reads, for the battle `{battle}`: {problem or 'it is no mapping'}"]
     lacks = [f"the card of `{battle}`: its `{part}`" for part in ("name", "date", "result") if not card.get(part)]
@@ -101,10 +103,10 @@ class FullPlan:
         that is no phase page, and the card of each battle with a card alone. The page list's parts and the phase
         pages are written by the page list's coordinator and the battles' tasks, but a change to a page of its own
         counts."""
-        data, _ = read_json_yaml(self.list.file) if self.list.file.is_file() else (None, None)
+        data, _ = read_json_yaml(self.list.file, copy=False) if self.list.file.is_file() else (None, None)
         own = [p for p in data if isinstance(p, dict) and not p.get("phase_of")] if isinstance(data, list) else data
-        battles, _ = read_json_yaml(self.folder / "battles.yaml") if (self.folder / "battles.yaml").is_file() \
-            else (None, None)
+        battles_file = self.folder / "battles.yaml"
+        battles, _ = read_json_yaml(battles_file, copy=False) if battles_file.is_file() else (None, None)
         cards = [self.story / "shared" / "battles" / str(b.get("id")) / "battle.yaml"
                  for b in battles if isinstance(b, dict) and not b.get("phases")] if isinstance(battles, list) else []
         return digest(own, [self.folder / f"{name}.yaml" for name in FILES if name != "pages"] + cards)
@@ -117,7 +119,7 @@ class FullPlan:
             if not file.is_file():
                 lacks.append(f"{name}.yaml is not written")
                 continue
-            data, problem = read_json_yaml(file)
+            data, problem = read_json_yaml(file, copy=False)
             if problem:
                 lacks.append(f"{name}.yaml is no YAML, {problem}")
             else:

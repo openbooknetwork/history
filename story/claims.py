@@ -22,9 +22,12 @@ spacing are left out of the comparison, and a quote with … in it is found part
 import hashlib
 import re
 import unicodedata
+
 from story.disk import read_text_yaml, tally
 from story.reviews import digest
 
+# The claims are only read: no reader of Claims changes a claim or its quotes, so the memo's own data is handed
+# out with copy=False.
 TYPES = ("Event", "Person", "Figure", "Battle", "Border")
 STANDINGS = ("agreed", "single", "disputed", "open")
 KINDS = ("wikipedia", "scholarly", "primary", "institution")
@@ -98,7 +101,7 @@ class Claims:
 
     def read(self):
         """The file as it parses, with every value as text, and what stops it from parsing."""
-        return read_text_yaml(self.file)
+        return read_text_yaml(self.file, copy=False)
 
     def source(self, name):
         """The file of a source by its bare name, in the folder of the fetched articles or of the other sources."""

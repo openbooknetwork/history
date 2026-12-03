@@ -13,4 +13,4 @@ comment:
 https://en.wikipedia.org/wiki/Alexander_the_Great  # the king, his life and campaigns
 ```
 
-You read for coverage here and write no claim. Fetching the articles is the next task, and Winslow runs it.
+Fetching the articles is the next task, and Winslow runs it.

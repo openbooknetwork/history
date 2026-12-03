@@ -1,0 +1,9 @@
+[
+ {
+  "text": "- id: 010-rules-lint-1\n  severity: wrong\n  file: content/zeta/pages/010-a/010-a/page.yaml\n  field: when\n  new: a `when` for the page's date\n  source: 'spec.md 3.1: every page has a `when`; node_modules/@openbooknetwork/harita/README.md, page.yaml, gives its form'\n  kind: order\n  introduced: maps\n  owner: cartographer\n  state: open\n"
+ },
+ {
+  "text": "content/zeta/story.yaml: deficient indentation (2:1)\ncontent/zeta/pages/010-a/010-a/page.yaml: bad indentation of a mapping entry (1:4)\n"
+ },
+ 1
+]

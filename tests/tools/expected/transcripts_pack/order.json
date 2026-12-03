@@ -1,0 +1,51 @@
+{
+ "steps": [
+  {
+   "args": [
+    "pack",
+    "--from",
+    "src"
+   ],
+   "code": 0,
+   "stdout": "transcripts-pack/pack-001.tar.gz: 16 transcripts, 0.0 MB\n16 transcripts are packed in 1 archives. Commit transcripts-pack/.\n",
+   "stderr": ""
+  }
+ ],
+ "files": {
+  "transcripts-pack/manifest.json": "{\n \"packs\": [\n  {\n   \"archive\": \"pack-001.tar.gz\",\n   \"files\": 16,\n   \"at\": \"<time>\"\n  }\n ],\n \"files\": {\n  \"A.json\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"B.json\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"Z~1.json\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"a-b.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"a.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"a1.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"a_b.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"ab.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"agent-x.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"e.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"f.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"sess-1/z.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"sess-1.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"sess-10.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"sess-2.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"é.jsonl\": {\n   \"sha\": \"ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356\",\n   \"pack\": \"pack-001.tar.gz\"\n  }\n }\n}\n",
+  "transcripts-pack/pack-001.tar.gz": [
+   "._A.json",
+   "._B.json",
+   "._Z~1.json",
+   "._a-b.jsonl",
+   "._a.jsonl",
+   "._a1.jsonl",
+   "._a_b.jsonl",
+   "._ab.jsonl",
+   "._agent-x.jsonl",
+   "._e.jsonl",
+   "._f.jsonl",
+   "._sess-1.jsonl",
+   "._sess-10.jsonl",
+   "._sess-2.jsonl",
+   "._é.jsonl",
+   "A.json",
+   "B.json",
+   "Z~1.json",
+   "a-b.jsonl",
+   "a.jsonl",
+   "a1.jsonl",
+   "a_b.jsonl",
+   "ab.jsonl",
+   "agent-x.jsonl",
+   "e.jsonl",
+   "f.jsonl",
+   "sess-1.jsonl",
+   "sess-1/._z.jsonl",
+   "sess-1/z.jsonl",
+   "sess-10.jsonl",
+   "sess-2.jsonl",
+   "é.jsonl"
+  ]
+ }
+}

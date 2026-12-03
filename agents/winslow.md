@@ -19,9 +19,8 @@ is exactly yours.
 - **`run_tasks` lets Winslow work.** It is for work Winslow does itself, such as a fetch. Winslow makes the
   change for a task whose work is not done, and checks it again. A task that has already passed in this session
   is not processed: Winslow trusts that success.
-- **`run_tasks` with the option `{"force_run": true}`** runs a task again that has already passed, which
-  normally would not be processed. The author of the task must ensure its run logic is idempotent, or the
-  second run risks unintended issues. Use it only where the task's instructions say its run can be repeated.
+- **`run_tasks` with the option `{"force_run": true}`** runs a task again that has already passed. Use it only
+  where the task's instructions say its run can be repeated.
 
 Both return a batch id. `batch` with the session and that id gives each task of the batch its `status`, its
 `signal_message` and its `signal_context`. Ask again while the batch's own `status` is not `FINISHED`.

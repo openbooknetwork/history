@@ -1,6 +1,7 @@
 """The tasks of the battle implementor, one for each battle with phases: an implementor takes the one whose
 `battle` is its own."""
 
+from story import changes
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import first, tally
 from winslow import Producer
@@ -15,6 +16,7 @@ class BuildBattle(Producer, BattleTask):
 
     groups = "battle-implementor"
     agent_name = "battle-implementor-{section}-{battle}"
+    content_types = changes.DECLARED["build-battle"]
     dependencies = DrawMaps
     checkability_constraints = (BriefAgreed, BriefSliced)
 
@@ -27,6 +29,9 @@ class BuildBattle(Producer, BattleTask):
 
     def review_fingerprint(self):
         return self.battle_pages.fingerprint()
+
+    def accepts_change(self, types, before, after):
+        return changes.accepts(types, before, after, self.content_types)
 
     def agent_context(self):
         return {"instructions": self.instructions, **self.battle_context()}

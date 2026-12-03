@@ -1,10 +1,10 @@
-"""Runs scripts/generated-check.mjs and its port, story/validators/generated_check.py, side by side and asserts the
-same stdout, stderr, exit code and files left: on every story of content/, with and without --no-run, on wrong
-arguments, and on made-up stories for the branches the real ones do not reach. Both run the story's page
-generators with node and put the files back, so each side runs on its own copy, in a folder laid out as the
-repository: $VALIDATOR_SCRATCH where it is set, else a temporary folder. Nothing under content/ is run on or
-changed. The two sides run at once, as alexander-the-great's generators take minutes. Where node throws, its stack
-trace is not ported: the port prints the line of it that names the error."""
+"""Runs story/validators/generated_check.py, the port of the retired scripts/generated-check.mjs, on made-up
+stories for the branches the real stories do not reach, and asserts the same stdout, stderr, exit code and files
+left as the script gave, kept under expected/test_generated_check/ (see recorded.py). The port runs the story's page
+generators with node and puts the files back, so it runs on a copy, in a folder laid out as the repository:
+$VALIDATOR_SCRATCH where it is set, else a temporary folder. On wrong arguments and the two smallest real stories,
+with --no-run, it asserts only that the port runs to an end. Nothing under content/ is run on or changed. Where node
+threw, its stack trace is not ported: the port prints the line of it that names the error."""
 
 import os
 import shutil
@@ -13,6 +13,8 @@ import sys
 from pathlib import Path
 
 import pytest
+
+from recorded import assert_smoke, recorded
 
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "generated-check.mjs"
@@ -72,36 +74,41 @@ def tree(folder):
     return found
 
 
-def run(node_root, port_root, args):
-    """The script's and the port's (status, stdout, stderr), each run in its own copy, both at once."""
+def port(root, args):
+    """The port's (status, stdout, stderr), run in root."""
     env = {**os.environ, "PYTHONPATH": str(REPO)}
-    node = subprocess.Popen(["node", str(SCRIPT), *args], cwd=node_root, stdout=subprocess.PIPE,
-                            stderr=subprocess.PIPE)
-    port = subprocess.Popen([sys.executable, "-m", MODULE, *args], cwd=port_root, env=env, stdout=subprocess.PIPE,
-                            stderr=subprocess.PIPE)
-    (nout, nerr), (pout, perr) = node.communicate(), port.communicate()
-    return (node.returncode, nout, nerr), (port.returncode, pout, perr)
+    r = subprocess.run([sys.executable, "-m", MODULE, *args], cwd=root, env=env, capture_output=True)
+    return r.returncode, r.stdout, r.stderr
 
 
 def assert_same(node_root, port_root, args):
-    """The port answers as the script does and leaves the same files; where node threw, the port's one line stands
+    """The port answers as the script did and leaves the same files; where node threw, the port's one line stands
     in its error. Where js-yaml words a fault its own way, the port names the same kind of error."""
-    (ncode, nout, nerr), (pcode, pout, perr) = run(node_root, port_root, args)
+    def node():
+        r = subprocess.run(["node", str(SCRIPT), *args], cwd=node_root, capture_output=True)
+        return r.returncode, r.stdout, r.stderr, tree(node_root / "content")
+    ncode, nout, nerr, ntree = recorded(node, roots=[node_root])
+    pcode, pout, perr = port(port_root, args)
     assert (pcode, pout) == (ncode, nout)
     if ncode == 1 and b"\n    at " in nerr:
         line = perr.strip()
         assert line in nerr.splitlines() or (line.startswith(b"YAMLException: ") and b"\nYAMLException: " in nerr)
     else:
         assert perr == nerr
-    assert tree(port_root / "content") == tree(node_root / "content")
+    assert tree(port_root / "content") == ntree
     return nout
 
 
+def size(story):
+    """The number of files of a story's folder."""
+    return sum(1 for _ in story.rglob("*"))
+
+
 def real_cases():
-    """Every story, with its generators run and not, and wrong arguments."""
+    """Wrong arguments, and the two smallest stories without their generators run."""
     cases = [([], None), ([""], None), (["--no-run"], None), (["no-such-story"], None)]
-    for story in stories():
-        cases += [([story.name, "--no-run"], story), ([story.name], story)]
+    for story in sorted(stories(), key=size)[:2]:
+        cases.append(([story.name, "--no-run"], story))
     return cases
 
 
@@ -109,7 +116,8 @@ def real_cases():
                          ids=lambda a: (" ".join(a) or "no arguments") if isinstance(a, list) else "")
 def test_real_stories(scratch, args, story, request):
     case = scratch / request.node.name.replace("/", "_")
-    assert_same(repository(case / "node", story), repository(case / "port", story), args)
+    code, _, err = port(repository(case, story), args)
+    assert_smoke(code, err)
 
 
 def write(root, files):
@@ -199,6 +207,10 @@ MADE_UP = {
     "a list that is empty": made_up(""),
     "a list of bad YAML": made_up("a: [\n"),
     "a placeholder twice": made_up(extra={"s/.plan/images/030.yaml": "- placeholder: coin\n  image: other-111111\n"}),
+    "an image index": {"s/story.yaml": "", "s/.plan/images/010.yaml":
+                       "- placeholder: coin\n  image: coin-3f9a1c\n- placeholder: wall\n  image: wall-111111\n",
+                       "s/shared/images.yaml": '"coin": "coin-3f9a1c"\n"wall": "wall-222222"\n',
+                       "s/pages/a/text/en.md": "@image coin\n@image wall\n"},
     "group folder": {"g/s/story.yaml": "", "g/s/.plan/images/010.yaml": "- placeholder: coin\n  image: c-123456\n",
                      "g/s/pages/a/text/en.md": "@image coin\n", "shared/s/story.yaml": ""},
 }

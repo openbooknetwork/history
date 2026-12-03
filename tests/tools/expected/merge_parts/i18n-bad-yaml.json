@@ -1,0 +1,23 @@
+{
+ "status": 1,
+ "stdout": "",
+ "stderr": "file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217\n\t\tthrow new YAMLException(message, mark);\n\t\t      ^\n\nYAMLException: deficient indentation (2:1)\n\n 1 | a: [1\n 2 | \n-----^\n    at YAMLException.throwAt (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217:9)\n    at throwError (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1893:16)\n    at skipFlowSeparationSpace (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2267:127)\n    at readFlowCollection (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2298:3)\n    at parseNode (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2490:142)\n    at readBlockMapping (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2427:7)\n    at parseNode (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2490:82)\n    at readDocument (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2579:7)\n    at parseEvents (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2624:3)\n    at loadDocuments (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2645:29) {\n  reason: 'deficient indentation',\n  mark: {\n    name: '',\n    buffer: 'a: [1\\n',\n    position: 6,\n    line: 1,\n    column: 0,\n    snippet: ' 1 | a: [1\\n 2 | \\n-----^'\n  }\n}\n\nNode.js v26.13.1\n",
+ "files": {
+  "content/demo/.i18n-parts/a.tr.yaml": "a: [1\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/story.yaml": "id: demo\n"
+ },
+ "input": {
+  "content/demo/story.yaml": "id: demo\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/.i18n-parts/a.tr.yaml": "a: [1\n"
+ }
+}

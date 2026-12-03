@@ -1,0 +1,121 @@
+[
+ 2,
+ {
+  "text": ""
+ },
+ {
+  "text": "content/s/.plan/images/020.yaml: the placeholder coin stands twice\n"
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": "title: s\n"
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  image: a-111111\n"
+    }
+   ],
+   [
+    "s/.plan/images/020.yaml",
+    {
+     "text": "- placeholder: wall\n- placeholder: coin\n  image: none\n"
+    }
+   ],
+   [
+    "s/shared/images/coin-3f9a1c/image.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/shared/battles/b/battle.yaml",
+    {
+     "text": "title: x\nimages:\n- coin\n  - wall\n-   field\n- unknown-three\n- coin-3f9a1c\nother:\n- coin\nsides:\n- images:\n  - field\n"
+    }
+   ],
+   [
+    "s/pages/.hidden/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/images/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/page.yaml",
+    {
+     "text": "image: coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/markers.yaml",
+    {
+     "text": "- name: a\n  image: coin\n- name: b\n  image:   field  \n- name: c\n  image: wall\n  image: coin\r\n  image: unknown-two\n  image: coin extra\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/notes/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en.md",
+    {
+     "text": "# A page\n\n@image coin\n\n@image wall\n\nSome text.\n@image wall\n@image tower caption\n  @image  river trailing words\n@image coin-3f9a1c\n@image unknown-one\n@image field\r\n@image 7\n@image wall"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/fr-ca.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en_gb.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/.plans/pages010.mjs",
+    {
+     "text": "const a = 'coin', b = \"coin\", c = `coin`, d = 'coin\", e = 'coins';\nconst f = ['wall', 'tower', 'dot.star', 'dotxstar', '7', \"field\"];\n"
+    }
+   ],
+   [
+    "s/.plans/lib.js",
+    {
+     "text": "'coin'\n"
+    }
+   ],
+   [
+    "s/.plans/notes.ts",
+    {
+     "text": "'coin'\n"
+    }
+   ],
+   [
+    "s/.plans/zones.cjs",
+    {
+     "text": "x('wall')\n"
+    }
+   ],
+   [
+    "s/.plans/sub/a.mjs",
+    {
+     "text": "'coin'\n"
+    }
+   ]
+  ]
+ }
+]

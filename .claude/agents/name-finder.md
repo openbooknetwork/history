@@ -45,17 +45,15 @@ Read these first:
    ```
    `status` is `sourced` with quotes from two files, `single` with one, and `unsourced` with none. An `unsourced`
    entry has no `name`.
-4. **Check.** Run `node scripts/quotes-check.mjs --names <lang>` and fix each problem it prints. Done when it
-   prints `ok`.
+4. **Check.** Run `uv run python -m story.tools.quotes_check --names <lang>` and fix each problem it prints. Done
+   when it prints `ok`.
 5. **Compare.** List each string of `content/*/i18n/<lang>.yaml` that writes one of your names in another form.
    Change none of them.
 6. **Report.** How many names are `sourced`, `single` and `unsourced`. The works you read, with what each is. Each
    `unsourced` name with what you searched for. Each name two sources write in two ways. The strings of step 5,
    each with the form it has and the form your file has.
 
-Write only `i18n/names/<lang>.yaml` and `content/<story>/names-<lang>.urls`. That is your own work. A fault you find in another role's file you fix there too, as "Who finds it fixes it" in `agents/report.md` says.
+Write only `i18n/names/<lang>.yaml` and `content/<story>/names-<lang>.urls`. That is your own work.
 
-Your dispatch opens with the block of "The dispatch" in `agents/report.md`, and your task is `find` or `add`: with
-`add` you look up the names the dispatch's `names` gives.
-
-Open your report with the block of `agents/report.md`.
+Your prompt is the block of "The dispatch" in `agents/report.md`, and your task is `find` or `add`: with `add` you
+look up the names the dispatch's `names` gives. End with the block of "The report" there.

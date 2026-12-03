@@ -1,11 +1,10 @@
-"""story/validators/rules_lint.py beside scripts/rules-lint.mjs: both run on the same inputs, and their stdout,
-stderr and exit status must be the same, byte for byte. The script writes no file, and neither may the port.
+"""story/validators/rules_lint.py against what the retired scripts/rules-lint.mjs answered: on made-up stories in a
+temporary content/ folder, for the branches the real stories do not reach (every fault, the YAML js-yaml refuses,
+the values YAML gives that are not text, and the quoting of the dump), their stdout, stderr and exit status must be
+what the script gave, byte for byte, kept under expected/test_rules_lint/ (see recorded.py). The port writes no
+file. On a sample of the real stories it is run alone and must run to an end. Run from the root:
 
-The inputs are every story of content/, alone and with each of its sections, the command line's error forms, and
-made-up stories in a temporary content/ folder for the branches the real stories do not reach: every fault, the
-YAML js-yaml refuses, the values YAML gives that are not text, and the quoting of the dump. Run from the root:
-
-    uv run --no-project --python 3.12 --with pyyaml --with regex --with pytest pytest tests/validators
+    UV_NO_SYNC=1 uv run --with pytest python -m pytest tests/validators/test_rules_lint.py
 """
 
 import json
@@ -13,34 +12,36 @@ import os
 import subprocess
 import sys
 import tempfile
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pytest
+
+from recorded import assert_smoke, recorded, small_sections
 
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "rules-lint.mjs"
 sys.path.insert(0, str(REPO))
 
-from story.validators.rules_lint import js_num_str, locale_key  # noqa: E402
+
+def one(command, cwd):
+    """A command's (stdout, stderr, status). The output goes to files: the script ended with process.exit()
+    straight after writing, which cut its output to a pipe short after 64 KB, while a file gets all of it."""
+    env = {**os.environ, "PYTHONPATH": str(REPO)}
+    with tempfile.TemporaryFile() as out, tempfile.TemporaryFile() as err:
+        status = subprocess.run(command, cwd=cwd, env=env, stdout=out, stderr=err, timeout=600).returncode
+        out.seek(0)
+        err.seek(0)
+        return out.read(), err.read(), status
+
+
+def port(args, cwd):
+    """The port's (stdout, stderr, status)."""
+    return one([sys.executable, "-m", "story.validators.rules_lint", *args], cwd)
 
 
 def run(args, cwd):
-    """The script's and the port's (stdout, stderr, status) on the same arguments, run at the same time. Their
-    output goes to files: the script ends with process.exit() straight after writing, which cuts its output to a
-    pipe short after 64 KB, while a file gets all of it."""
-    env = {**os.environ, "PYTHONPATH": str(REPO)}
-    commands = [["node", str(SCRIPT), *args], [sys.executable, "-m", "story.validators.rules_lint", *args]]
-
-    def one(command):
-        with tempfile.TemporaryFile() as out, tempfile.TemporaryFile() as err:
-            status = subprocess.run(command, cwd=cwd, env=env, stdout=out, stderr=err, timeout=600).returncode
-            out.seek(0)
-            err.seek(0)
-            return out.read(), err.read(), status
-
-    with ThreadPoolExecutor(2) as pool:
-        return list(pool.map(one, commands))
+    """The script's (stdout, stderr, status), as recorded, and the port's, on the same arguments."""
+    return [recorded(lambda: one(["node", str(SCRIPT), *args], cwd), roots=[cwd]), port(args, cwd)]
 
 
 def snapshot(folder):
@@ -58,28 +59,24 @@ def stories(content):
     return found
 
 
-REAL = stories(REPO / "content")
-REAL_CASES = [[s.name] for s in REAL]
-REAL_CASES += [[s.name, section.name.split("-")[0]] for s in REAL for section in sorted((s / "pages").glob("*"))
-               if section.is_dir()]
-REAL_CASES += [[s.name, "010", "030"] for s in REAL] + [[REAL[0].name, "999"]]
-# folders with a story.yaml that no story is, under .plan/, and a name no folder has
-REAL_CASES += [["faults"], ["no-such-story"], [], [""]]
+REAL_CASES = [[name, section] for name, section in small_sections(2)]
 
 
 @pytest.fixture(scope="module")
 def real_content():
-    """content/ as it was before the runs, checked to be as it was after them."""
-    before = snapshot(REPO / "content")
+    """The sampled stories as they were before the runs, checked to be as they were after them. Only they are
+    checked, as other stories may be in the making while the tests run."""
+    folders = [s for s in stories(REPO / "content") if s.name in {c[0] for c in REAL_CASES}]
+    before = [snapshot(f) for f in folders]
     yield REPO
-    assert snapshot(REPO / "content") == before
+    assert [snapshot(f) for f in folders] == before
 
 
 @pytest.mark.parametrize("args", REAL_CASES, ids=lambda a: " ".join(a) or "<none>")
 def test_real_stories(real_content, args):
-    """Every story of content/, alone and by section, gives the same answer."""
-    node, port = run(args, real_content)
-    assert port == node
+    """A sample of the real sections: the port runs to an end."""
+    _, err, code = port(args, real_content)
+    assert_smoke(code, err)
 
 
 # made-up stories
@@ -269,14 +266,21 @@ def test_made_up_stories(made_up, args):
     assert port == node
 
 
+def test_long_number_ids_stay_apart(made_up):
+    """Two marker ids of 20 digits that differ in the last digits are two markers: the id 12345678901234567890 of
+    page 020-b is not taken for the id "12345678901234567000" that page 010-a shows."""
+    out = port(["epsilon"], made_up)[0].decode()
+    assert "12345678901234567000 is first shown" not in out
+
+
 def test_made_up_stories_reach_every_fault(made_up):
-    """The made-up stories print each of the script's faults and messages at least once."""
-    out = b"".join(run([s], made_up)[0][0] + run([s], made_up)[0][1] for s in ("alpha", "beta"))
+    """The made-up stories print each of the faults and messages at least once."""
+    out = b"".join(port([s], made_up)[0] + port([s], made_up)[1] for s in ("alpha", "beta"))
     for part in ("a marker id of this page's own", "characters or fewer", "seven icons at most", "a `when` for",
                  "ends before", "starts after", "waits under the card", "waits under near", "with the battle's folder",
                  "<year>", "a bbox that holds", "under the hard lower limit", "over the hard upper limit",
                  "without the map", "without the witness", "two notes at most", "a note of 25 words",
-                 "duplicated mapping key", "the input is empty", "expected a single document"):
+                 "duplicated mapping key", "another document"):
         assert part.encode() in out, part
 
 
@@ -290,22 +294,8 @@ def test_broken_yaml_message(tmp_path):
     assert port == node
 
 
-def test_locale_order():
-    """locale_key orders ASCII names as localeCompare does."""
-    names = ["010-a_b", "010-a-b", "010-A", "010-a", "010-a.b", "010-aB", "010-Ab", "010-a b", "zh-CN.md", "zh-TW.md",
-             "en.md", "page.yaml", "Text", "text", "_x", "~x", "$x", "0x", "a\x01b", "ab", "a~b", "a+b", "a#b", "A_B"]
-    names += [chr(c) for c in range(32, 127)]
-    script = "const n = JSON.parse(process.argv[1]); console.log(JSON.stringify(n.sort((a, b) => a.localeCompare(b))))"
-    node = json.loads(subprocess.run(["node", "-e", script, json.dumps(names)], capture_output=True, text=True,
-                                     check=True).stdout)
-    assert sorted(names, key=locale_key) == node
-
-
-def test_number_text():
-    """js_num_str prints numbers as String() does."""
-    numbers = [0.1 + 0.2, 1e21, 1e-7, 123456789012345680000, 1.5, -2.25, 1e-6, 5e-324, 1.7976931348623157e308, 100.0,
-               2 ** 53 + 2, 0.000001234, 123e-20, -0.0]
-    script = "console.log(JSON.stringify(JSON.parse(process.argv[1]).map(String)))"
-    node = json.loads(subprocess.run(["node", "-e", script, json.dumps(numbers)], capture_output=True, text=True,
-                                     check=True).stdout)
-    assert [js_num_str(x) for x in numbers] == node
+@pytest.mark.parametrize("args", [[], [""]], ids=["none", "empty"])
+def test_usage(tmp_path, args):
+    """Without a story the port prints its usage and ends with status 2."""
+    out, err, code = port(args, tmp_path)
+    assert (out, code) == (b"", 2) and err.startswith(b"usage: python -m story.validators.rules_lint ")

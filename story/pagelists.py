@@ -20,7 +20,8 @@ import re
 import yaml
 
 from .brief import Brief
-from .disk import tally
+from .disk import parse_base, tally
+from .parsecache import parsed
 from .reviews import digest
 
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
@@ -32,8 +33,10 @@ PARTS = (*TEXTS, "markers", "battles")
 
 def read(file):
     """A YAML file with every value as text. Nothing where it is missing or is no YAML."""
+    text = file.read_text() if file.is_file() else None
     try:
-        return yaml.load(file.read_text(), Loader=yaml.BaseLoader) if file.is_file() else None
+        # copy=False: a page list is only read; no caller of PageList changes its pages or their parts.
+        return parsed("base", text, parse_base, copy=False) if text is not None else None
     except yaml.YAMLError:
         return None
 

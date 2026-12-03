@@ -1,0 +1,11 @@
+{
+ "code": 1,
+ "stdout": "harita-0.13.2-fix.patch: applied to harita 0.13.2\nkitap-1.0.0-fix.patch: does not apply to kitap 1.0.0\n",
+ "stderr": "",
+ "files": {
+  "node_modules/@openbooknetwork/harita/package.json": "{\"name\": \"@openbooknetwork/harita\", \"version\": \"0.13.2\"}",
+  "node_modules/@openbooknetwork/harita/src/a.txt": "one\n2\nthree\n",
+  "node_modules/@openbooknetwork/kitap/package.json": "{\"name\": \"@openbooknetwork/kitap\", \"version\": \"1.0.0\"}",
+  "node_modules/@openbooknetwork/kitap/src/a.txt": "something\nelse\n"
+ }
+}

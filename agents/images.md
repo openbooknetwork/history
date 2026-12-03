@@ -15,8 +15,9 @@ image file changes, `./node_modules/.bin/harita rehash` writes its new sha256.
 
 A text, a marker and a card first hold a placeholder, the name its plan gives an image, such as
 `@image hydaspes-coin`. The image finder lists which image each placeholder took in
-`content/<story>/.plan/images/<section number>.yaml`, and `node scripts/images-place.mjs <story>` writes the ids
-in their place once every section is reviewed. A placeholder with no image goes with its line.
+`content/<story>/.plan/images/<section number>.yaml`. Once every section is reviewed, Winslow writes the story's
+image index, `content/<story>/shared/images.yaml`, from those lists, and the name then shows its image. The name
+itself stays where it stands. A placeholder with no image goes with its line.
 
 Choose an image whose licence in `index.yaml` is public domain, CC0, CC BY or CC BY-SA, the licences that allow
 the book to show it with a credit.
@@ -33,7 +34,7 @@ painted. A card keeps one image when Commons has nothing more that fits.
 
 An image shows in one place of a story: on one page, in its text or on its markers, or on one battle's card. A card
 can take an image a page of another chapter shows, when Commons has nothing else for that side.
-`node scripts/contact-sheet.mjs <story>` prints each image that shows in more than one place.
+`uv run python -m story.images.contact_sheet <story>` prints each image that shows in more than one place.
 
 Images on nearby pages differ in kind: two portraits from one manuscript or one series go in different chapters.
 The same command draws every image the story shows in page order to `.cache/<story>-images-<n>.png`. Open the

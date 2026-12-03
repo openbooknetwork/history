@@ -1,0 +1,73 @@
+[
+ 0,
+ {
+  "text": "0 placeholders switched for their images, 0 with no image taken out, 0 switched in the generators of .plans/.\n"
+ },
+ {
+  "text": ""
+ },
+ {
+  "dict": [
+   [
+    "g/shared/images/c-123456/image.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "g/t/story.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "g/t/pages/010-a/text/en.md",
+    {
+     "text": "@image c-123456\n@image d-123456\n"
+    }
+   ],
+   [
+    "shared/images/kept-abcdef/image.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/story.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  image: coin-3f9a1c\n- placeholder: wall\n  image: none\n- placeholder: tower\n- placeholder: dot.star\n  image: dot-star-abcdef\n- placeholder: 7\n  image: 1.5\n- placeholder: 7\n  image: true\n- placeholder: ''\n  image: lost-000000\n- just a text\n- [a, list]\n- placeholder: river\n  image: [river-111111, x]\n- placeholder: field\n  image: field-222222\n"
+    }
+   ],
+   [
+    "s/shared/images/coin-3f9a1c/image.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/shared/battles/b/battle.yaml",
+    {
+     "text": "title: x\nimages: [coin, wall,field ,unknown-four, coin-3f9a1c, kept-abcdef, c-123456, river-aaaaaa]\nimages:   [ field ]\n"
+    }
+   ],
+   [
+    "s/pages/010-a/markers.yaml",
+    {
+     "text": "- name: a\n  image: look-alike-abcdef\n"
+    }
+   ],
+   [
+    "s/pages/010-a/text/en.md",
+    {
+     "text": "@image look-alike-abcdef\n@image kept-abcdef\n@image c-123456\n"
+    }
+   ]
+  ]
+ }
+]

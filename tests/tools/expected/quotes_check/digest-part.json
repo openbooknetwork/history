@@ -1,0 +1,10 @@
+{
+ "args": [
+  "tale",
+  "--digest",
+  "content/group/tale/.plan/research/010.md"
+ ],
+ "code": 1,
+ "stdout": "content/group/tale/.plan/research/010.md:4: claim 010.2 stands twice, give the later line the next free number\ncontent/group/tale/.plan/research/010.md:6: \"the Thousand … landed at\" is not in content/group/tale/.wikipedia/Garibaldi.txt, copy the quote again from the file\ncontent/group/tale/.plan/research/010.md:7: no file Nowhere.txt, fetch it with ./node_modules/.bin/harita sources <story>\ncontent/group/tale/.plan/research/010.md:8: \"A long sentence about the 𝔣ancy siege of Gaeta that goes on \" is not in content/group/tale/.wikipedia/Garibaldi.txt, copy the quote again from the file\ncontent/group/tale/.plan/research/010.md:9: the line has no claim id, open it with <section number>.<n>\ncontent/group/tale/.plan/research/010.md:10: the line has no quote, end it with \"<quote>\" (<file>, heading, <kind>)\ncontent/group/tale/.plan/research/010.md:12: \"not a line\" is not in content/group/tale/.wikipedia/Garibaldi.txt, copy the quote again from the file\n7 problems in 11 quotes\n",
+ "stderr": ""
+}

@@ -1,0 +1,49 @@
+[
+ 0,
+ {
+  "text": "ok: no placeholder is left unplaced in s\n"
+ },
+ {
+  "text": ""
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  image: coin-3f9a1c\n"
+    }
+   ],
+   [
+    "s/shared/z.yml",
+    {
+     "text": "z: 1\n"
+    }
+   ],
+   [
+    "s/pages/a/page.yaml",
+    {
+     "text": "title: same\n"
+    }
+   ],
+   [
+    "s/pages/a/text/en.md",
+    {
+     "text": "@image coin-3f9a1c\n"
+    }
+   ],
+   [
+    "s/.plans/pages010.mjs",
+    {
+     "text": "import fs from 'node:fs';\nconst S = 'content/s';\nfs.writeFileSync(`${S}/pages/a/page.yaml`, 'title: same\\n');\nfs.writeFileSync(`${S}/shared/z.yml`, 'z: 1\\n');\n"
+    }
+   ]
+  ]
+ }
+]

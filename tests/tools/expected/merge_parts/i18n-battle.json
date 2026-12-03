@@ -1,0 +1,26 @@
+{
+ "status": 1,
+ "stdout": "merged 1 strings into content/demo/i18n/de.yaml\n",
+ "stderr": "b.tr.yaml: battles.x.name goes into shared/battles/<id>/i18n/tr.yaml as battle.<field>, nothing merged\n",
+ "files": {
+  "content/demo/.i18n-parts/a.de.yaml": "pages.first.title: Erste\n",
+  "content/demo/.i18n-parts/b.tr.yaml": "pages.first.title: İlk\nbattles.x.name: X\n",
+  "content/demo/i18n/de.yaml": "pages.first.title: \"Erste\"\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/story.yaml": "id: demo\n"
+ },
+ "input": {
+  "content/demo/story.yaml": "id: demo\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/.i18n-parts/a.de.yaml": "pages.first.title: Erste\n",
+  "content/demo/.i18n-parts/b.tr.yaml": "pages.first.title: İlk\nbattles.x.name: X\n"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "steps": [
+  {
+   "args": [],
+   "code": 2,
+   "stdout": "",
+   "stderr": "usage: uv run python -m story.tools.transcripts_pack pack [--from <folder>] | unpack [--to <folder>], from the repo root\n"
+  },
+  {
+   "args": [
+    "bogus"
+   ],
+   "code": 2,
+   "stdout": "",
+   "stderr": "usage: uv run python -m story.tools.transcripts_pack pack [--from <folder>] | unpack [--to <folder>], from the repo root\n"
+  },
+  {
+   "args": [
+    "pack",
+    "extra"
+   ],
+   "code": 2,
+   "stdout": "",
+   "stderr": "usage: uv run python -m story.tools.transcripts_pack pack [--from <folder>] | unpack [--to <folder>], from the repo root\n"
+  },
+  {
+   "args": [
+    "pack",
+    "--from"
+   ],
+   "code": 2,
+   "stdout": "",
+   "stderr": "--from takes a folder\n"
+  },
+  {
+   "args": [
+    "unpack",
+    "--to",
+    ""
+   ],
+   "code": 2,
+   "stdout": "",
+   "stderr": "--to takes a folder\n"
+  },
+  {
+   "args": [
+    "--from",
+    "a",
+    "--from",
+    "b",
+    "pack"
+   ],
+   "code": 2,
+   "stdout": "",
+   "stderr": "usage: uv run python -m story.tools.transcripts_pack pack [--from <folder>] | unpack [--to <folder>], from the repo root\n"
+  },
+  {
+   "args": [
+    "--to",
+    "out",
+    "pack",
+    "--from",
+    "none"
+   ],
+   "code": 0,
+   "stdout": "none holds no transcripts: nothing to pack\n",
+   "stderr": ""
+  }
+ ],
+ "files": {}
+}

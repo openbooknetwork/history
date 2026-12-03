@@ -1,0 +1,68 @@
+{
+ "steps": [
+  {
+   "args": [
+    "pack",
+    "--from",
+    "src"
+   ],
+   "code": 0,
+   "stdout": "transcripts-pack/pack-001.tar.gz: 2 transcripts, 0.0 MB\n2 transcripts are packed in 1 archives. Commit transcripts-pack/.\n",
+   "stderr": ""
+  },
+  {
+   "args": [
+    "pack",
+    "--from",
+    "src"
+   ],
+   "code": 0,
+   "stdout": "nothing new among 2 transcripts since the last pack\n",
+   "stderr": ""
+  },
+  {
+   "args": [
+    "pack",
+    "--from",
+    "./src"
+   ],
+   "code": 0,
+   "stdout": "transcripts-pack/pack-002.tar.gz: 2 transcripts, 0.0 MB\n3 transcripts are packed in 2 archives. Commit transcripts-pack/.\n",
+   "stderr": ""
+  },
+  {
+   "args": [
+    "unpack",
+    "--to",
+    "back"
+   ],
+   "code": 0,
+   "stdout": "3 transcripts written to back, each as it was packed.\n",
+   "stderr": ""
+  },
+  {
+   "args": [
+    "unpack",
+    "--to",
+    "again"
+   ],
+   "code": 1,
+   "stdout": "",
+   "stderr": "transcripts-pack/pack-002.tar.gz is missing\n"
+  }
+ ],
+ "files": {
+  "again/sess-1/subagents/agent-x.jsonl": "{\"b\":1}\n",
+  "again/sess-1.jsonl": "{\"a\":1}\n",
+  "back/sess-1/subagents/agent-x.jsonl": "{\"b\":1}\n",
+  "back/sess-1/subagents/agent-y.jsonl": "{\"c\":1}\n",
+  "back/sess-1.jsonl": "{\"a\":1}\n{\"a\":2}\n",
+  "transcripts-pack/manifest.json": "{\n \"packs\": [\n  {\n   \"archive\": \"pack-001.tar.gz\",\n   \"files\": 2,\n   \"at\": \"<time>\"\n  },\n  {\n   \"archive\": \"pack-002.tar.gz\",\n   \"files\": 2,\n   \"at\": \"<time>\"\n  }\n ],\n \"files\": {\n  \"sess-1/subagents/agent-x.jsonl\": {\n   \"sha\": \"b9d7ad32a6eef91e51dd3e37f399cc701170a4403efb94ed2d1d3ba649ad42f5\",\n   \"pack\": \"pack-001.tar.gz\"\n  },\n  \"sess-1.jsonl\": {\n   \"sha\": \"e91bd3062f38c3f1df2165d987872b022fb39a08c642a6fbc3b862dd2a2aaf24\",\n   \"pack\": \"pack-002.tar.gz\"\n  },\n  \"sess-1/subagents/agent-y.jsonl\": {\n   \"sha\": \"8e325816cf2d9e97b7611a0c80bb71ea45c10fdbd1df2411972ddd407272cb70\",\n   \"pack\": \"pack-002.tar.gz\"\n  }\n }\n}\n",
+  "transcripts-pack/pack-001.tar.gz": [
+   "._sess-1.jsonl",
+   "sess-1.jsonl",
+   "sess-1/subagents/._agent-x.jsonl",
+   "sess-1/subagents/agent-x.jsonl"
+  ]
+ }
+}

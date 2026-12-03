@@ -12,8 +12,10 @@ from pathlib import Path
 from winslow import Producer, fingerprint
 from winslow.conf import settings
 from winslow.exceptions import ReviewCycleError
-from winslow.review import ReviewFolder
+from winslow.review import ReviewFolder, ReviewState
 from winslow.util import identity_digest
+
+from . import changes
 
 
 def digest(parts=(), paths=()):
@@ -21,7 +23,10 @@ def digest(parts=(), paths=()):
     producers, then the content of the files and folders that are its own alone."""
     text = json.dumps(parts, sort_keys=True, ensure_ascii=False, default=str)
     files = fingerprint(*paths) if paths else ""
-    return hashlib.sha256(f"{text}\n{files}".encode()).hexdigest()
+    value = hashlib.sha256(f"{text}\n{files}".encode()).hexdigest()
+    # the snapshot of this version, which a typed change of the work is checked against (see story.changes)
+    changes.save(value, parts, paths)
+    return value
 
 
 def reviewed(reviewer):
@@ -42,6 +47,31 @@ def review_context(reviewer, label):
                   for p in reviewed(reviewer)},
         **({"review": str(folder.round_path(count))} if count else {}),
     }
+
+
+def wrong_changes(reviewer):
+    """The files of the reviewer's last round whose `changes` and `after` are not the lines of their change, each by
+    its path with the two lines to write, or the removal of them where the work did not change. A file with one of
+    the two takes the producer's work now as its `after`. Winslow wakes every reviewer for a change named wrong."""
+    wrong = {}
+    for producer in reviewed(reviewer):
+        try:
+            file = reviewer.review_folder.last_file(producer.identity_key)
+        except ReviewCycleError:
+            continue
+        if file is None or (file.changes is None and file.after is None):
+            continue
+        after = file.after if file.after is not None else producer.review_fingerprint()
+        named = set(map(str, file.changes)) if isinstance(file.changes, list) else None
+        if after == file.fingerprint:
+            if named != set() or file.after is None:
+                wrong[str(file.path)] = "remove the lines `after` and `changes`: the work did not change"
+            continue
+        kinds = changes.computed(file.fingerprint, after)
+        types = changes.recorded(None if kinds is None else set(kinds), producer.get_content_types())
+        if named != types or file.after is None:
+            wrong[str(file.path)] = f'after: "{after}"\nchanges: [{", ".join(sorted(types))}]'
+    return wrong
 
 
 def producer_reviews(producer):
@@ -71,9 +101,14 @@ def passed(folder, fingerprints):
 
 
 def reviewer_passed(reviewer):
-    """True when the reviewer's last round passed each producer it reviews, as the work stands now. A dependency
-    holds back only a task's run, so a task that waits on a review asks this in its gate."""
-    return passed(reviewer.review_folder, {p.identity_key: p.review_fingerprint() for p in reviewed(reviewer)})
+    """True when the reviewer passed each producer it reviews, as the work stands now: by its last round, or by a
+    typed change since that does not wake it (Winslow's state). A dependency holds back only a task's run, so a task
+    that waits on a review asks this in its gate. A round that cannot be read is no passed round."""
+    try:
+        states = reviewer.review_states()
+    except ReviewCycleError:
+        return False
+    return bool(states) and all(review.state is ReviewState.PASSED for review in states)
 
 
 def round_passed(task, reviewer, parameters, fingerprints):

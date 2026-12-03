@@ -1,6 +1,6 @@
 """The tasks of the editor, who reads the whole story in order, as the reader does."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, TypesComputed
 from story.reviews import review_context, reviewer_passed
 from story.task import StoryTask
 from story.validators.names_check import NamesFileError, names_check
@@ -28,8 +28,10 @@ class EditStory(Reviewer, StoryTask):
     groups = "editor"
     agent_name = "editor"
     max_reviews = 8
+    content_types = ("fact",)
     dependencies = (WriteTexts, BuildBattle, *SECTION_REVIEWERS, PlaceImages)
     checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = TypesComputed
 
     def can_check(self):
         waiting = [t for t in self.dependent_tasks if isinstance(t, SECTION_REVIEWERS) and not reviewer_passed(t)]

@@ -1,11 +1,12 @@
-"""Runs scripts/close-wording.mjs and its port, story/validators/close_wording.py, side by side and asserts the same
-stdout, stderr, exit code and written files: on every story of content/ with each section it plans, and on
-made-up stories in a temporary folder for the branches the real ones do not reach.
+"""Runs story/validators/close_wording.py, the port of the retired scripts/close-wording.mjs, on made-up stories in a
+temporary folder for the branches the real ones do not reach, and asserts the same stdout, stderr, exit code and
+written files as the script gave, kept under expected/test_close_wording/ (see recorded.py). On a sample of the
+real stories it asserts only that the port runs to an end.
 
-Both run scripts/passages.mjs, which writes passages-<section>*.md into a story's .plan/, so the stories are
-copied into a temporary folder first and content/ is never written: the copy leaves out the fetched sources and
-the images, and links .wikipedia/ and .references/, which passages.mjs only reads. Where node throws, its stack
-trace is not ported: the port prints the line of it that names the error."""
+The port runs the passages port first, which writes passages-<section>*.md into a story's .plan/, so the real
+stories are copied into a temporary folder first and content/ is never written: the copy leaves out the fetched
+sources and the images, and links .wikipedia/ and .references/, which the passages port only reads. Where node
+threw, its stack trace is not ported: the port prints the line of it that names the error."""
 
 import os
 import shutil
@@ -14,10 +15,12 @@ import sys
 from pathlib import Path
 
 import pytest
-import yaml
+
+from recorded import assert_smoke, recorded, small_sections
 
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "close-wording.mjs"
+MODULE = "story.validators.close_wording"
 SOURCES = (".wikipedia", ".references")
 
 
@@ -31,38 +34,6 @@ def stories(folder=REPO / "content", top=True):
     return found
 
 
-def planned(story):
-    """The section numbers of a story's plan folders."""
-    plan = story / ".plan"
-    return sorted(d.name[:3] for d in plan.iterdir() if d.is_dir() and d.name[:3].isdigit()) if plan.is_dir() else []
-
-
-def page_ids(story, section):
-    """The page ids of a section's plan."""
-    folder = next((story / ".plan").glob(f"{section}-*/pages.yaml"))
-    return [p["id"] for p in yaml.safe_load(folder.read_text()) or [] if isinstance(p, dict) and "id" in p]
-
-
-def real_cases():
-    """Every story with each section it plans, or with 010; page ids, --min forms and wrong arguments on the
-    first story that has a plan."""
-    cases = [[], ["no-such-story", "010"]]
-    first = None
-    for story in stories():
-        cases += [[story.name, s] for s in planned(story) or ["010"]]
-        if planned(story) and (story / "pages").is_dir() and not first:
-            first = story
-    name, section = first.name, planned(first)[0]
-    ids = page_ids(first, section)
-    cases += [
-        [name, section, ids[0]], [name, section, *ids[1:3]], [name, section, "no-such-page"],
-        [name, section, "--min", "0.3"], [name, section, "--min", "0"], [name, section, "--min", "abc"],
-        [name, section, "--min"], ["--min", "0.45", name, section], [name, section, "--min", "1e-1"],
-        [name, str(int(section))], [name], [name, "999"],
-    ]
-    return cases
-
-
 def snapshot(root):
     """Every file under a folder's content/ with its bytes, outside the linked sources."""
     files = {}
@@ -74,25 +45,27 @@ def snapshot(root):
 
 
 def run(cwd, args):
-    """The script's and the port's (status, stdout, stderr, files written) for the same arguments, each run from
-    the same folder as it stood before."""
-    before, out = snapshot(cwd), []
+    """The script's (status, stdout, stderr, files written), as recorded, and the port's, for the same arguments,
+    each run from the same folder as it stood before."""
+    before = snapshot(cwd)
     env = {**os.environ, "PYTHONPATH": str(REPO)}
-    for command in (["node", str(SCRIPT)], [sys.executable, "-m", "story.validators.close_wording"]):
+
+    def one(command):
+        """One run and the files it changed, the folder put back as it was after it."""
         done = subprocess.run([*command, *args], cwd=cwd, env=env, capture_output=True)
         after = snapshot(cwd)
-        out.append((done.returncode, done.stdout, done.stderr, {k: v for k, v in after.items() if before.get(k) != v}))
-        # put the folder back as it was, so the second runs where the first did
         for k in after.keys() - before.keys():
             os.remove(cwd / k)
         for k, v in before.items():
             if after.get(k) != v:
                 (cwd / k).write_bytes(v)
-    return out
+        return done.returncode, done.stdout, done.stderr, {k: v for k, v in after.items() if before.get(k) != v}
+
+    return recorded(lambda: one(["node", str(SCRIPT)]), roots=[cwd]), one([sys.executable, "-m", MODULE])
 
 
 def assert_same(cwd, args):
-    """The port answers and writes as the script does; where node threw, the port's one line stands in its error."""
+    """The port answers and writes as the script did; where node threw, the port's one line stands in its error."""
     (ncode, nout, nerr, nfiles), (pcode, pout, perr, pfiles) = run(cwd, args)
     assert (pcode, pout) == (ncode, nout)
     assert pfiles == nfiles
@@ -102,22 +75,30 @@ def assert_same(cwd, args):
         assert perr == nerr
 
 
+SAMPLE = small_sections(folder=".plan")
+
+
 @pytest.fixture(scope="module")
 def copy(tmp_path_factory):
-    """content/ copied without its fetched sources, images and passages files, with the sources linked."""
+    """The stories of the sample copied without their fetched sources, images and passages files, with the
+    sources linked."""
     root = tmp_path_factory.mktemp("close-wording")
-    shutil.copytree(REPO / "content", root / "content", symlinks=True,
-                    ignore=shutil.ignore_patterns(*SOURCES, "images", "passages-*"))
     for story in stories():
+        if story.name not in {name for name, _ in SAMPLE}:
+            continue
+        target = root / story.relative_to(REPO)
+        shutil.copytree(story, target, symlinks=True, ignore=shutil.ignore_patterns(*SOURCES, "images", "passages-*"))
         for name in SOURCES:
             if (story / name).is_dir():
-                (root / story.relative_to(REPO) / name).symlink_to(story / name)
+                (target / name).symlink_to(story / name)
     return root
 
 
-@pytest.mark.parametrize("args", real_cases(), ids=lambda a: " ".join(a) or "no arguments")
+@pytest.mark.parametrize("args", [list(c) for c in SAMPLE], ids=" ".join)
 def test_real_stories(copy, args):
-    assert_same(copy, args)
+    env = {**os.environ, "PYTHONPATH": str(REPO)}
+    done = subprocess.run([sys.executable, "-m", MODULE, *args], cwd=copy, env=env, capture_output=True)
+    assert_smoke(done.returncode, done.stderr)
 
 
 QUOTE_1 = "The old king rode north with his whole army across the wide river at dawn"

@@ -1,5 +1,5 @@
 """The claims and names of a story as Markdown, `.plan/research.md` and `.plan/names.md`, in the layout the book's
-validators read: `scripts/passages.mjs`, `rules-lint.mjs`, `names-check.mjs`, `plan-check.mjs` and `zones-lib.mjs`.
+validators read: passages, rules_lint, names_check and plan_check of story/validators/, and `scripts/zones-lib.mjs`.
 The YAML files are the record; these two are made from them and never edited."""
 
 import re

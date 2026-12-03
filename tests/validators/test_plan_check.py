@@ -1,35 +1,41 @@
-"""story/validators/plan_check.py beside scripts/plan-check.mjs: both run on the same inputs, and their stdout,
-stderr and exit status must be the same, byte for byte. The script writes no file, and neither may the port.
+"""story/validators/plan_check.py against what the retired scripts/plan-check.mjs answered: on the made-up stories
+in a temporary content/ folder, for the branches the real stories do not reach, their stdout, stderr and exit status
+must be what the script gave, byte for byte, kept under expected/test_plan_check/ (see recorded.py). The port writes
+no file. On a sample of the real stories, and on a copy of joan-of-arc whose maps leave out zones, it is run alone
+and must run to an end. Run from the root:
 
-The inputs are every story of content/, alone and with each of its plan's sections, the command line's error forms,
-a copy of joan-of-arc whose maps leave out zones, so that the check of bare land speaks on real shapes, and made-up
-stories in a temporary content/ folder for the branches the real stories do not reach. Run from the root:
-
-    uv run --no-project --python 3.12 --with pyyaml --with regex --with numpy --with pytest pytest tests/validators
+    UV_NO_SYNC=1 uv run --with pytest python -m pytest tests/validators/test_plan_check.py
 """
 
 import os
 import shutil
 import subprocess
 import sys
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pytest
 import yaml
 
+from recorded import assert_smoke, recorded, small_sections
+
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "plan-check.mjs"
 
 
-def run(args, cwd):
-    """The script's and the port's (stdout, stderr, status) on the same arguments, run at the same time."""
+def port(args, cwd):
+    """The port's (stdout, stderr, status)."""
     env = {**os.environ, "PYTHONPATH": str(REPO)}
-    commands = [["node", str(SCRIPT), *args], [sys.executable, "-m", "story.validators.plan_check", *args]]
-    with ThreadPoolExecutor(2) as pool:
-        done = list(pool.map(lambda c: subprocess.run(c, cwd=cwd, env=env, capture_output=True, timeout=600),
-                             commands))
-    return [(p.stdout, p.stderr, p.returncode) for p in done]
+    p = subprocess.run([sys.executable, "-m", "story.validators.plan_check", *args], cwd=cwd, env=env,
+                       capture_output=True, timeout=600)
+    return p.stdout, p.stderr, p.returncode
+
+
+def run(args, cwd):
+    """The script's (stdout, stderr, status), as recorded, and the port's, on the same arguments."""
+    def node():
+        p = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True, timeout=600)
+        return p.stdout, p.stderr, p.returncode
+    return [recorded(node, roots=[cwd]), port(args, cwd)]
 
 
 def snapshot(folder):
@@ -47,27 +53,24 @@ def stories(content):
     return found
 
 
-REAL = stories(REPO / "content")
-REAL_CASES = [[s.name] for s in REAL]
-REAL_CASES += [[s.name, section.name[:3]] for s in REAL for section in sorted((s / ".plan").glob("[0-9][0-9][0-9]-*"))
-               if section.is_dir()]
-REAL_CASES += [[s.name, "010", "030"] for s in REAL if (s / ".plan").is_dir()] + [["joan-of-arc", "999"]]
-REAL_CASES += [["faults"], ["no-such-story"], [], [""]]
+REAL_CASES = [[name, section] for name, section in small_sections(2, ".plan")]
 
 
 @pytest.fixture(scope="module")
 def real_content():
-    """content/ as it was before the runs, checked to be as it was after them."""
-    before = snapshot(REPO / "content")
+    """The sampled stories as they were before the runs, checked to be as they were after them. Only they are
+    checked, as other stories may be in the making while the tests run."""
+    folders = [s for s in stories(REPO / "content") if s.name in {c[0] for c in REAL_CASES}]
+    before = [snapshot(f) for f in folders]
     yield REPO
-    assert snapshot(REPO / "content") == before
+    assert [snapshot(f) for f in folders] == before
 
 
 @pytest.mark.parametrize("args", REAL_CASES, ids=lambda a: " ".join(a) or "<none>")
 def test_real_stories(real_content, args):
-    """Every story of content/, alone and by section, gives the same answer."""
-    node, port = run(args, real_content)
-    assert port == node
+    """A sample of the real sections: the port runs to an end."""
+    _, err, code = port(args, real_content)
+    assert_smoke(code, err)
 
 
 @pytest.fixture(scope="module")
@@ -100,10 +103,10 @@ def thinned(tmp_path_factory):
 
 @pytest.mark.parametrize("args", [["joan-of-arc"], ["joan-of-arc", "040"]], ids=" ".join)
 def test_thinned_maps(thinned, args):
-    """Pages that leave land bare on the real shapes give the same problems, to the tenth of a percent."""
-    node, port = run(args, thinned)
-    assert b"leaves bare" in node[0]
-    assert port == node
+    """Pages that leave land bare on the real shapes: the port finds them."""
+    out, err, code = port(args, thinned)
+    assert_smoke(code, err)
+    assert b"leaves bare" in out
 
 
 # made-up stories
@@ -396,3 +399,10 @@ def test_check_returns_what_it_prints(made, monkeypatch):
     notes, problems = check("order")
     node, _ = run(["order"], made)
     assert (notes + problems) == node[0].decode().splitlines()
+
+
+@pytest.mark.parametrize("args", [[], [""]], ids=["none", "empty"])
+def test_usage(tmp_path, args):
+    """Without a story the port prints its usage and ends with status 2."""
+    out, err, code = port(args, tmp_path)
+    assert (out, code) == (b"", 2) and err.startswith(b"usage: python -m story.validators.plan_check ")

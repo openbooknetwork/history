@@ -7,7 +7,9 @@ pages, how a disputed event is told, and what the story leaves out.
 Take the rules from the agreed brief and from the rulings of `content/<story>/.plan/rulings.yaml`. Each ruling
 that binds later work becomes a rule, in the words a writer or a cartographer can follow.
 
-A rule that holds for every story belongs in `agents/` and not in this file.
+A rule that holds for every story belongs in `agents/` and not in this file. How a doubt or a dispute is told is
+`agents/text.md`'s: a text names no author and no book, since the sources list names them. A rule here says which
+claims are in doubt, never that a text names who doubts them.
 
 ```
 # Story rules

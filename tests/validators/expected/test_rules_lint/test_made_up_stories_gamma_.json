@@ -1,0 +1,9 @@
+[
+ {
+  "text": "- id: 010-rules-lint-1\n  severity: wrong\n  file: content/grp/gamma/pages/010-one/010-a/page.yaml\n  field: zones\n  old: league\n  new: a zones.yaml entry on the same outline whose name carries no date, or the page's. The name \"League of 1450\" starts after the page's date, 1300\n  source: 'agents/pages.md, Zones and markers from page to page: a zone''s legend name carries no date'\n  kind: map\n  introduced: maps\n  owner: cartographer\n  state: open\n- id: 010-rules-lint-2\n  severity: wrong\n  file: content/grp/gamma/pages/010-one/010-a/text/fr.md\n  field: body\n  new: a body of at least 150 words and at most 350, with 300 the limit to aim under. It runs 7 words, 143 under the hard lower limit\n  source: 'agents/text.md, What matters, in order, 7: a body is never under 150 words and never over 350'\n  kind: wording\n  introduced: texts\n  owner: section-reviewer\n  state: open\n- id: 010-rules-lint-3\n  severity: wrong\n  file: content/grp/gamma/pages/010-one/020-b/page.yaml\n  field: markers\n  old: athens\n  new: a marker id of this page's own, with a note that tells this page's event. athens is first shown on 010-one/010-a (no date), and its note reads \"The city of Athens\"\n  source: 'agents/pages.md, Zones and markers from page to page: a marker''s note tells the event of its own page'\n  kind: map\n  introduced: plan\n  owner: cartographer\n  state: open\n"
+ },
+ {
+  "text": ""
+ },
+ 1
+]

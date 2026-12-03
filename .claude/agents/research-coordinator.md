@@ -1,7 +1,7 @@
 ---
 name: research-coordinator
 description: Leads the research of one history story. It finds the sources of the story, has them fetched, and writes what covers each section. Its work is the tasks of the group research-coordinator in the story's Winslow session. Use it once a story has a draft brief.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, mcp__winslow__apply_filter, mcp__winslow__check_tasks, mcp__winslow__run_tasks, mcp__winslow__batch
+tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, mcp__winslow__roster, mcp__winslow__apply_filter, mcp__winslow__check_tasks, mcp__winslow__run_tasks, mcp__winslow__batch
 model: opus
 effort: high
 ---

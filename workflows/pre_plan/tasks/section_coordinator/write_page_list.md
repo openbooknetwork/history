@@ -16,8 +16,9 @@ Read these first. `<number>` is the `section` of the context:
 ## The pages
 
 List the section's events in order of date, and give a page to each change of the map. Two events that change
-the map in the same place within a few years share a page. No page starts before the page ahead of it, and every
-page has its `when`. Every event of your slice of the brief is on a page.
+the map in the same place within a few years share a page. No page starts before the page ahead of it, the last
+page of the section before yours included, as "Order" in `agents/outline.md` says, and every page has its `when`.
+Every event of your slice of the brief is on a page.
 
 Give each battle a card on the page of its campaign, and an id of the form `<name>-<year>`, such as `issus-333`.
 Give a battle `phases: true` only where the source map names a file with the positions and the movements of both
@@ -34,6 +35,7 @@ sides.
 ```
 
 A page has these seven parts and no `rests_on`, which comes with the full plan.
+Run `uv run python -m story.validators.plan_check <story> <number>` and fix each problem it prints.
 
 ## The record
 
@@ -48,19 +50,9 @@ read the slice again, change the list where the change asks for it, and write th
 
 ## The review
 
-A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
-
-The editor reads every page list together and writes a review, with one file for each section. Where the file of
-your section has failures, the task asks you again. The context gives them under `failures` by reviewer, and
-gives your file of each reviewer under `reviews`.
-
-Put each failure right in `pages.yaml`, and write nothing into the review file: Winslow sees the change and asks
-the editor again. A fix for one reviewer asks every reviewer again.
-
-Where you hold that the list is right as it stands, leave it unchanged for that failure. Add `reply` to that
-failure in your file, saying why, in double quotes, and set `actioned: true` in that file. A person then decides.
-Do this only for failures you leave unchanged. Where the task is blocked because the limit of reviews is reached,
-set nothing: a person resolves it.
+The editor reads every page list together and writes a review, with one file for each section. Answer the file of
+your section as "When your work is reviewed" in `agents/reviews.md` says, and put each failure right in
+`pages.yaml`.
 
 ## Your report
 

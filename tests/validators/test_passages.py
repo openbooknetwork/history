@@ -1,27 +1,28 @@
-"""story/validators/passages.py beside scripts/passages.mjs: both run on the same inputs, and their stdout, stderr,
-exit status and the files they write must be the same, byte for byte.
+"""story/validators/passages.py, the port of the retired scripts/passages.mjs: on a made-up story its stdout,
+stderr, exit status and the files it writes must be what the script gave, byte for byte, as kept under
+expected/test_passages/ (see recorded.py). On a sample of the real stories it is only run, to see it end.
 
-The scripts write into a story's .plan folder, so each runs on its own copy of the stories, made in a temporary
-folder: story.yaml and .plan copied, the sources linked. Before each case both copies get back the passages files
-the real stories hold, so the removal of an earlier run's files is compared too. The inputs are every section of
-every story of content/ that has a plan, with page ids, windows and part files, the command line's error forms,
-and a made-up story for the branches the real ones do not reach. Run from the root:
+The port writes into a story's .plan folder, so it runs on a copy made in a temporary folder: story.yaml and .plan
+copied, the sources linked. Before each case the copy gets back the passages files it was made with, so the
+removal of an earlier run's files is compared too. Run from the root:
 
-    uv run --no-project --python 3.12 --with pyyaml --with regex --with numpy --with pytest pytest tests/validators
+    UV_NO_SYNC=1 uv run --with pytest python -m pytest tests/validators/test_passages.py
 """
 
 import os
 import shutil
 import subprocess
 import sys
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pytest
 
+from recorded import assert_smoke, recorded, small_sections
+
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "passages.mjs"
 CONTENT = REPO / "content"
+MODULE = "story.validators.passages"
 
 
 def stories(content):
@@ -35,7 +36,6 @@ def stories(content):
 
 
 REAL = stories(CONTENT)
-PLANNED = [s for s in REAL if (s / ".plan").is_dir()]
 UNPLANNED = [s for s in REAL if not (s / ".plan").is_dir()]
 
 A_TEXT = ("x" + "\U0001d504" * 300 + " Joan  of\nArc rode to the  city of\r\nOrléans in spring, and then"
@@ -105,12 +105,7 @@ MADE = {
     ".references/Empty.txt": "",
 }
 
-CASES = [[s.name, d.name[:3]] for s in PLANNED for d in sorted((s / ".plan").glob("[0-9][0-9][0-9]-*")) if d.is_dir()]
-CASES += [
-    ["joan-of-arc", "010", "domremy", "two-kings"], ["joan-of-arc", "050", "--around", "300"],
-    ["joan-of-arc", "020", "--around", "250", "the-voices"],
-    ["joan-of-arc", "030", "--part", "content/joan-of-arc/.plan/research/030.md"],
-    ["joan-of-arc", "040", "--around", "400", "--part", "content/joan-of-arc/.plan/research/040.md"],
+CASES = [
     ["made", "010"], ["made", "010", "first", "long"], ["made", "010", "--around", "300"],
     ["made", "010", "--around", "1.5"], ["made", "010", "--around", "-50"], ["made", "010", "--around", "Infinity"],
     ["made", "010", "--around", "0x20"], ["made", "010", "--around", "abc"], ["made", "010", "--around", ""],
@@ -128,21 +123,25 @@ def snapshot(story):
             for p in sorted(plan.rglob("*")) if p.is_file()}
 
 
+def copy_story(story, root):
+    """A copy of a real story under root: story.yaml and .plan copied, the sources linked."""
+    copy = root / story.relative_to(REPO)
+    copy.mkdir(parents=True)
+    shutil.copy(story / "story.yaml", copy)
+    if (story / ".plan").is_dir():
+        shutil.copytree(story / ".plan", copy / ".plan", symlinks=True)
+    for d in (".wikipedia", ".references"):
+        if (story / d).exists():
+            os.symlink(story / d, copy / d)
+
+
 @pytest.fixture(scope="module")
 def roots(tmp_path_factory):
-    """Two copies of the stories, one for the script and one for the port, and the passages files to restore."""
+    """Two folders holding the made-up story, one for the script and one for the port, and its passages files to
+    restore."""
     made = []
     for side in ("node", "port"):
         root = tmp_path_factory.mktemp(side)
-        for story in PLANNED + UNPLANNED:
-            copy = root / story.relative_to(REPO)
-            copy.mkdir(parents=True)
-            shutil.copy(story / "story.yaml", copy)
-            if story in PLANNED:
-                shutil.copytree(story / ".plan", copy / ".plan", symlinks=True)
-                for d in (".wikipedia", ".references"):
-                    if (story / d).exists():
-                        os.symlink(story / d, copy / d)
         story = root / "content" / "made"
         story.mkdir(parents=True)
         (story / "story.yaml").write_text("title: made\n")
@@ -150,8 +149,8 @@ def roots(tmp_path_factory):
             (story / rel).parent.mkdir(parents=True, exist_ok=True)
             (story / rel).write_bytes(text.encode("utf-8"))
         made.append(root)
-    plans = [p.relative_to(made[0]) for p in stories(made[0] / "content") if (p / ".plan").is_dir()]
-    kept = {rel: {p.name: p.read_bytes() for p in (made[0] / rel / ".plan").glob("passages-*")} for rel in plans}
+    rel = Path("content/made")
+    kept = {rel: {p.name: p.read_bytes() for p in (made[0] / rel / ".plan").glob("passages-*")}}
     return made, kept
 
 
@@ -165,22 +164,19 @@ def restore(root, kept):
 
 
 def run(args, roots):
-    """The script's and the port's (stdout, stderr, status, files of each plan) on the same arguments, each on its
-    own copy, run at the same time."""
+    """The script's (stdout, stderr, status, files of each plan), as recorded, and the port's, on the same
+    arguments, each on its own copy."""
     (node_root, port_root), kept = roots
     env = {**os.environ, "PYTHONPATH": str(REPO)}
-    for root in (node_root, port_root):
-        restore(root, kept)
 
     def one(command, root):
         """One side's run and the files it leaves."""
+        restore(root, kept)
         p = subprocess.run(command, cwd=root, env=env, capture_output=True, timeout=600)
-        return p.stdout, p.stderr, p.returncode, {rel: snapshot(root / rel) for rel in kept}
+        return p.stdout, p.stderr, p.returncode, {str(rel): snapshot(root / rel) for rel in kept}
 
-    with ThreadPoolExecutor(2) as pool:
-        node = pool.submit(one, ["node", str(SCRIPT), *args], node_root)
-        port = pool.submit(one, [sys.executable, "-m", "story.validators.passages", *args], port_root)
-        return node.result(), port.result()
+    node = recorded(lambda: one(["node", str(SCRIPT), *args], node_root), roots=[node_root])
+    return node, one([sys.executable, "-m", MODULE, *args], port_root)
 
 
 @pytest.fixture(scope="module")
@@ -188,7 +184,7 @@ def real_content():
     """content/ as it was before the runs, checked to be as it was after them."""
     def state():
         """The size and time of each passages file of the real stories."""
-        return {p: (p.stat().st_size, p.stat().st_mtime_ns) for s in PLANNED for p in (s / ".plan").glob("passages-*")}
+        return {p: (p.stat().st_size, p.stat().st_mtime_ns) for s in REAL for p in (s / ".plan").glob("passages-*")}
     before = state()
     yield
     assert state() == before
@@ -202,12 +198,23 @@ def test_side_by_side(real_content, roots, args):
     assert port[3] == node[3]
 
 
+@pytest.mark.parametrize("story,section", small_sections(folder=".plan"), ids=" ".join)
+def test_real_stories(real_content, tmp_path, story, section):
+    """The port runs to an end on a copy of a small real section."""
+    copy_story(next(s for s in REAL if s.name == story), tmp_path)
+    env = {**os.environ, "PYTHONPATH": str(REPO)}
+    p = subprocess.run([sys.executable, "-m", MODULE, story, section], cwd=tmp_path, env=env, capture_output=True)
+    assert_smoke(p.returncode, p.stderr)
+
+
 @pytest.mark.parametrize("story", [s.name for s in UNPLANNED[:1]])
-def test_story_without_plan(roots, story):
-    """A story with no .plan folder stops both with exit status 1; Node prints its own trace of the error."""
-    node, port = run([story, "010"], roots)
-    assert (node[0], node[2]) == (port[0], port[2]) == (b"", 1)
-    assert b"ENOENT" in node[1] and b"FileNotFoundError" in port[1]
+def test_real_story_without_plan(tmp_path, story):
+    """A story with no .plan folder stops the port with exit status 1, as it stopped the script."""
+    copy_story(next(s for s in REAL if s.name == story), tmp_path)
+    env = {**os.environ, "PYTHONPATH": str(REPO)}
+    p = subprocess.run([sys.executable, "-m", MODULE, story, "010"], cwd=tmp_path, env=env, capture_output=True)
+    assert (p.stdout, p.returncode) == (b"", 1)
+    assert b"FileNotFoundError" in p.stderr
 
 
 def test_passages_returns_what_it_prints(roots, monkeypatch):
@@ -222,4 +229,4 @@ def test_passages_returns_what_it_prints(roots, monkeypatch):
     printed = (f"{r['file']}: {r['lines']} lines, {r['pages']} pages, {r['claims']} claims, {r['placed']} of "
                f"{r['quotes']} quotes placed.\nA file a page, each one Read: {' '.join(r['made'])}\n")
     assert printed.encode() == node[0]
-    assert {rel: snapshot(port_root / rel) for rel in kept} == node[3]
+    assert {str(rel): snapshot(port_root / rel) for rel in kept} == node[3]

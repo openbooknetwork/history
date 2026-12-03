@@ -1,0 +1,9 @@
+[
+ {
+  "text": "content/broken/.plan/010-dup/pages.yaml: is not valid YAML, duplicated mapping key 'id'\ncontent/broken/.plan/020-empty/pages.yaml: the file is null, not array\ncontent/broken/.plan/030-comment/pages.yaml: the file is null, not array\ncontent/broken/.plan/050-two/pages.yaml: is not valid YAML, but found another document\ncontent/broken/.plan/060-complex/pages.yaml: is not valid YAML, found unhashable key\ncontent/broken/.plan/080-ok/map.yaml: is not valid YAML, duplicated mapping key 'fine'\ncontent/broken/.plan/080-ok/text.yaml: the file is null, not object\ncontent/broken/.plan/080-ok/pages.yaml: fine has no rests_on\ncontent/broken/.plan/090-scalars/pages.yaml: [n].title is null, not string\ncontent/broken/.plan/090-scalars/pages.yaml: [n].date is 16, not string\ncontent/broken/.plan/090-scalars/pages.yaml: [n].when is \"1e3\", which is not of the form ^-?\\d{4}(-\\d{2}(-\\d{2})?)?$\ncontent/broken/.plan/090-scalars/pages.yaml: [n].tells is 0.5, not string\ncontent/broken/.plan/090-scalars/pages.yaml: [n].rests_on[0] is 10.1, not string\ncontent/broken/.plan/090-scalars/pages.yaml: n has rests_on, and the section has no map.yaml, text.yaml and battles.yaml yet\n"
+ },
+ {
+  "text": ""
+ },
+ 1
+]

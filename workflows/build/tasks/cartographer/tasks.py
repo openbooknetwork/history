@@ -1,5 +1,6 @@
 """The tasks of the cartographer, one for each section: a cartographer takes the one whose `section` is its own."""
 
+from story import changes
 from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
 from story.disk import first, tally
 from story.reviews import depended, reviewer_passed
@@ -15,6 +16,7 @@ class DrawMaps(Producer, SectionTask):
 
     groups = "cartographer"
     agent_name = "cartographer-{section}"
+    content_types = changes.DECLARED["draw-maps"]
     dependencies = AuditZones
     # the section's plan is the plan workflow's: its maps start once it is whole
     checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned)
@@ -26,6 +28,9 @@ class DrawMaps(Producer, SectionTask):
 
     def review_fingerprint(self):
         return self.maps.fingerprint()
+
+    def accepts_change(self, types, before, after):
+        return changes.accepts(types, before, after, self.content_types)
 
     def agent_context(self):
         return self.pages_context() | {"instructions": self.instructions}

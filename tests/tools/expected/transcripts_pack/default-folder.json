@@ -1,0 +1,36 @@
+{
+ "steps": [
+  {
+   "args": [
+    "pack"
+   ],
+   "code": 0,
+   "stdout": "<cwd>/home/.claude/projects/<munged> holds no transcripts: nothing to pack\n",
+   "stderr": ""
+  },
+  {
+   "args": [
+    "pack"
+   ],
+   "code": 0,
+   "stdout": "transcripts-pack/pack-001.tar.gz: 1 transcripts, 0.0 MB\n1 transcripts are packed in 1 archives. Commit transcripts-pack/.\n",
+   "stderr": ""
+  },
+  {
+   "args": [
+    "unpack"
+   ],
+   "code": 0,
+   "stdout": "1 transcripts written to .cache/transcripts, each as it was packed.\n",
+   "stderr": ""
+  }
+ ],
+ "files": {
+  ".cache/transcripts/s.jsonl": "{\"s\":1}\n",
+  "transcripts-pack/manifest.json": "{\n \"packs\": [\n  {\n   \"archive\": \"pack-001.tar.gz\",\n   \"files\": 1,\n   \"at\": \"<time>\"\n  }\n ],\n \"files\": {\n  \"s.jsonl\": {\n   \"sha\": \"c3bd574438e76401a28f0d9561655210390eceb2156526e900b97e891d81b291\",\n   \"pack\": \"pack-001.tar.gz\"\n  }\n }\n}\n",
+  "transcripts-pack/pack-001.tar.gz": [
+   "._s.jsonl",
+   "s.jsonl"
+  ]
+ }
+}

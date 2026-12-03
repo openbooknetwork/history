@@ -1,18 +1,19 @@
 # Decide the names of the story
 
-Decide how the story writes each name, in the file the context of the task gives under `file`. Coordinators,
-writers, the cartographer and the translators all take a name from it, so each name has one form there for any
-year of the story.
+Decide how the story writes each name, in the file the context of the task gives under `file`.
+
+Coordinators, writers, the cartographer and the translators take each name from your file, so a name has one form
+there for any year of the story.
 
 Read these first:
 
 - Every claims file in the folder the context gives under `claims`, one for each section: the people, places and
   states the sources name, and the forms the sources write.
 - `content/<story>/.plan/brief.md`, for the sections and their years.
-- `content/<story>/.plan/rules.md`, the standing rules of this story.
 - `node_modules/@openbooknetwork/kitap/writing/README.md`, for the book's rules on names and dates.
-- The names file of a story of the same period, where `content/*/.plan/` holds one, so a person keeps one form
-  across stories.
+- The names file of a story of the same period, `names.yaml` or `names.md` in its `.plan/`, where
+  `content/*/.plan/` holds one, so a person keeps one form across stories.
+- `content/<story>/.plan/rules.md`, the standing rules of this story.
 
 You write the names file and no other. A claim you find wrong is the researcher's: say so in your report.
 

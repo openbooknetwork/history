@@ -1,0 +1,25 @@
+{
+ "steps": [
+  {
+   "args": [
+    "pack",
+    "--from",
+    "none"
+   ],
+   "code": 0,
+   "stdout": "none holds no transcripts: nothing to pack\n",
+   "stderr": ""
+  },
+  {
+   "args": [
+    "pack",
+    "--from",
+    "src"
+   ],
+   "code": 0,
+   "stdout": "nothing new among 0 transcripts since the last pack\n",
+   "stderr": ""
+  }
+ ],
+ "files": {}
+}

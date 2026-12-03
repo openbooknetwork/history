@@ -1,5 +1,5 @@
 """Puts each image's id in place of its placeholder, once every section of a story is reviewed. Ported from
-scripts/images-place.mjs, whose header says it all; run from the repository root:
+scripts/images-place.mjs, now retired (its header, in git history, says it all); run from the repository root:
 
     python -m story.validators.images_place <story> [--dry-run]
 
@@ -16,28 +16,51 @@ for an image's id.
 `place()` returns a Placed with the counts and the lists, and writes the files unless dry; it raises Unplaceable
 where the script stops with status 2. The command ends with 1 where a placeholder is left in a file."""
 
+import os
 import re
 import sys
 from dataclasses import dataclass, field
 
-from .common import CONTENT, story_dir
-from .js_like import JS_S, YamlError, entries, js_get, js_join, js_string, js_truthy, load_yaml, nullish
-from .plan_js import js_sort, read_text, say, write_text
+from ..yamlread import YamlError, load, read as read_text
+from .common import CONTENT, say, story_dir, write_text
 
-USAGE = "usage: node scripts/images-place.mjs <story> [--dry-run], from the repo root"
-# JavaScript's \w with no u flag is ASCII, and its . stops at every line terminator, \r among them
+USAGE = "usage: python -m story.validators.images_place <story> [--dry-run], from the repo root"
+# a name: ASCII letters, digits, _ and -; a line's rest stops at a line end
 _W = "[A-Za-z0-9_-]"
 _DOT = r"[^\n\r\u2028\u2029]"
-TEXT_LINE = re.compile(rf"({JS_S}*@image{JS_S}+)({_W}+)({_DOT}*)\Z")
-MARKER_LINE = re.compile(rf"({JS_S}*image:{JS_S}*)({_W}+)({JS_S}*)\Z")
-ENTRY_LINE = re.compile(rf"({JS_S}*-{JS_S}*)({_W}+)({JS_S}*)\Z")
-AN_ENTRY = re.compile(rf"{JS_S}*-{JS_S}")
-IMAGES_KEY = re.compile(rf"{JS_S}*images:{JS_S}*\Z")
+_S = r"\s"
+TEXT_LINE = re.compile(rf"({_S}*@image{_S}+)({_W}+)({_DOT}*)\Z")
+MARKER_LINE = re.compile(rf"({_S}*image:{_S}*)({_W}+)({_S}*)\Z")
+ENTRY_LINE = re.compile(rf"({_S}*-{_S}*)({_W}+)({_S}*)\Z")
+AN_ENTRY = re.compile(rf"{_S}*-{_S}")
+IMAGES_KEY = re.compile(rf"{_S}*images:{_S}*\Z")
 # a card's images as a flow list, "images: [a, b]", and one item of it
-FLOW_LINE = re.compile(rf"({JS_S}*images:{JS_S}*\[)([^\]]*)(\]{JS_S}*)\Z")
-FLOW_ITEM = re.compile(rf"({JS_S}*)({_W}+)({JS_S}*)\Z")
+FLOW_LINE = re.compile(rf"({_S}*images:{_S}*\[)([^\]]*)(\]{_S}*)\Z")
+FLOW_ITEM = re.compile(rf"({_S}*)({_W}+)({_S}*)\Z")
 TEXT_NAME = re.compile(r"[a-z-]+\.md\Z")
 GENERATOR = re.compile(r"\.[cm]?js\Z")
+
+
+def entries(folder):
+    """The (name, is a folder) of each entry of a folder, by name; [] for a folder that is not there."""
+    if not os.path.isdir(folder):
+        return []
+    with os.scandir(folder) as it:
+        return sorted((e.name, e.is_dir(follow_symlinks=False)) for e in it)
+
+
+def as_text(value):
+    """A value of YAML as the text that goes into a file: true or false for a boolean, a list's items joined by
+    commas, null for none."""
+    if value is None:
+        return "null"
+    if isinstance(value, bool):
+        return "true" if value else "false"
+    if isinstance(value, float) and value.is_integer():
+        return str(int(value))
+    if isinstance(value, list):
+        return ",".join("" if v is None else as_text(v) for v in value)
+    return str(value)
 
 
 class Unplaceable(Exception):
@@ -61,20 +84,18 @@ class Placed:
 
 def placements(lists):
     """Each placeholder of the images files in lists and its image id, None for none, in the order they first
-    come. The script asks whether the placeholder as YAML gave it is known, and keeps it as a string: so only a
-    placeholder written as text can stand twice, and a second number overwrites the first."""
+    come. A placeholder written as text that stands twice is an error; a number given twice keeps the last image."""
     placed = {}
-    names = js_sort(n for n, _ in entries(lists) if n.endswith(".yaml"))
-    for name in names:
-        doc = load_yaml(read_text(js_join(lists, name)))
+    for name in sorted(n for n, _ in entries(lists) if n.endswith(".yaml")):
+        doc = load(read_text(os.path.join(lists, name)))
         for e in doc if isinstance(doc, list) else []:
-            placeholder = js_get(e, "placeholder")
-            if not js_truthy(placeholder):
+            placeholder = e.get("placeholder") if isinstance(e, dict) else None
+            if not placeholder:
                 continue
             if isinstance(placeholder, str) and placeholder in placed:
-                raise Unplaceable(f"{js_join(lists, name)}: the placeholder {placeholder} stands twice")
-            image = js_get(e, "image")
-            placed[js_string(placeholder)] = None if nullish(image) or image == "none" else js_string(image)
+                raise Unplaceable(f"{os.path.join(lists, name)}: the placeholder {placeholder} stands twice")
+            image = e.get("image")
+            placed[as_text(placeholder)] = None if image is None or image == "none" else as_text(image)
     return placed
 
 
@@ -83,20 +104,20 @@ def image_ids(folder):
     in, and of content/."""
     ids, here = set(), folder
     while True:
-        ids.update(name for name, is_dir in entries(js_join(here, "shared", "images")) if is_dir)
+        ids.update(name for name, is_dir in entries(os.path.join(here, "shared", "images")) if is_dir)
         if here == str(CONTENT) or "/" not in here:
             return ids
         here = here.rsplit("/", 1)[0]
 
 
 def files(folder, found=None):
-    """The texts, markers.yaml and battle.yaml files under folder, in readdirSync order, past folders and files
+    """The texts, markers.yaml and battle.yaml files under folder, by name, past folders and files
     whose name starts with a dot and every one named images."""
     found = [] if found is None else found
     for name, is_dir in entries(folder):
         if name.startswith(".") or name == "images":
             continue
-        full = js_join(folder, name)
+        full = os.path.join(folder, name)
         if is_dir:
             files(full, found)
         elif name in ("markers.yaml", "battle.yaml") or (TEXT_NAME.match(name) and folder.rsplit("/", 1)[-1] == "text"):
@@ -192,7 +213,7 @@ def place(story, dry=False):
     if not folder:
         raise Unplaceable(f"no story folder is named {story}")
     folder = str(folder)
-    lists = js_join(folder, ".plan", "images")
+    lists = os.path.join(folder, ".plan", "images")
     placed = placements(lists)
     result = Placed(lists)
     ids = image_ids(folder)
@@ -201,9 +222,9 @@ def place(story, dry=False):
         after = place_in_pages(file, placed, ids, result)
         if after != before and not dry:
             write_text(file, after)
-    gens = js_join(folder, ".plans")
-    for name in js_sort(n for n, _ in entries(gens) if GENERATOR.search(n)):
-        file = js_join(gens, name)
+    gens = os.path.join(folder, ".plans")
+    for name in sorted(n for n, _ in entries(gens) if GENERATOR.search(n)):
+        file = os.path.join(gens, name)
         before = read_text(file)
         after = place_in_generator(file, placed, result)
         if after != before and not dry:
@@ -237,7 +258,7 @@ def main(argv):
     except Unplaceable as e:
         say("err", str(e))
         return 2
-    except YamlError as e:      # an images file that is no YAML: node throws, and the line naming the error stands
+    except YamlError as e:      # an images file that is no YAML
         say("err", e.line)
         return 1
     for line in report(result, dry):

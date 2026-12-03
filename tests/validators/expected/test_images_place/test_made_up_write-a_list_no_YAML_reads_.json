@@ -1,0 +1,115 @@
+[
+ 1,
+ {
+  "text": ""
+ },
+ {
+  "text": "file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217\n\t\tthrow new YAMLException(message, mark);\n\t\t      ^\n\nYAMLException: duplicated mapping key (2:3)\n\n 1 | - placeholder: coin\n 2 |   placeholder: wall\n-------^\n    at YAMLException.throwAt (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1217:9)\n    at throwError$1 (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1543:16)\n    at addMappingValue (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1629:86)\n    at addValue (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1647:3)\n    at constructFromEvents (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:1708:5)\n    at loadDocuments (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2645:9)\n    at Module.load (file:///Users/can/code/openbooknetwork/history/node_modules/js-yaml/dist/js-yaml.mjs:2689:20)\n    at file:///Users/can/code/openbooknetwork/history/scripts/images-place.mjs:30:20\n    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)\n    at async node:internal/modules/esm/loader:650:26 {\n  reason: 'duplicated mapping key',\n  mark: {\n    name: '',\n    buffer: '- placeholder: coin\\n  placeholder: wall\\n',\n    position: 22,\n    line: 1,\n    column: 2,\n    snippet: ' 1 | - placeholder: coin\\n 2 |   placeholder: wall\\n-------^'\n  }\n}\n\nNode.js v26.13.1\n"
+ },
+ {
+  "dict": [
+   [
+    "s/story.yaml",
+    {
+     "text": "title: s\n"
+    }
+   ],
+   [
+    "s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  placeholder: wall\n"
+    }
+   ],
+   [
+    "s/shared/images/coin-3f9a1c/image.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "s/shared/battles/b/battle.yaml",
+    {
+     "text": "title: x\nimages:\n- coin\n  - wall\n-   field\n- unknown-three\n- coin-3f9a1c\nother:\n- coin\nsides:\n- images:\n  - field\n"
+    }
+   ],
+   [
+    "s/pages/.hidden/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/images/text/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/page.yaml",
+    {
+     "text": "image: coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/markers.yaml",
+    {
+     "text": "- name: a\n  image: coin\n- name: b\n  image:   field  \n- name: c\n  image: wall\n  image: coin\r\n  image: unknown-two\n  image: coin extra\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/notes/en.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en.md",
+    {
+     "text": "# A page\n\n@image coin\n\n@image wall\n\nSome text.\n@image wall\n@image tower caption\n  @image  river trailing words\n@image coin-3f9a1c\n@image unknown-one\n@image field\r\n@image 7\n@image wall"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/fr-ca.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/pages/010-a/010-p/text/en_gb.md",
+    {
+     "text": "@image coin\n"
+    }
+   ],
+   [
+    "s/.plans/pages010.mjs",
+    {
+     "text": "const a = 'coin', b = \"coin\", c = `coin`, d = 'coin\", e = 'coins';\nconst f = ['wall', 'tower', 'dot.star', 'dotxstar', '7', \"field\"];\n"
+    }
+   ],
+   [
+    "s/.plans/lib.js",
+    {
+     "text": "'coin'\n"
+    }
+   ],
+   [
+    "s/.plans/notes.ts",
+    {
+     "text": "'coin'\n"
+    }
+   ],
+   [
+    "s/.plans/zones.cjs",
+    {
+     "text": "x('wall')\n"
+    }
+   ],
+   [
+    "s/.plans/sub/a.mjs",
+    {
+     "text": "'coin'\n"
+    }
+   ]
+  ]
+ }
+]

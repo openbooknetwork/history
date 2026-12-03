@@ -1,6 +1,6 @@
 """The tasks of the map auditor: one for the story's zones, and one for each section's maps."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, TypesComputed
 from story.reviews import review_context
 from story.task import StoryTask
 from winslow import Reviewer
@@ -17,6 +17,7 @@ class AuditZones(Reviewer, StoryTask):
     agent_name = "map-auditor"
     dependencies = DrawZones
     checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = TypesComputed
 
     def agent_context(self):
         return {"instructions": self.instructions, **review_context(self, lambda p: "zones")}
@@ -31,6 +32,7 @@ class AuditMaps(Reviewer, SectionTask):
     # by name: the cartographer's module imports this one for AuditZones
     dependencies = "DrawMaps"
     checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = TypesComputed
 
     def agent_context(self):
         return self.pages_context() | {"instructions": self.instructions, **review_context(self, lambda p: "maps")}

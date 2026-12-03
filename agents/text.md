@@ -33,15 +33,15 @@ Where two of these pull apart, the earlier one wins.
 
 The text tells the story and nothing else. The reader is inside it, and a sentence about the book takes them out.
 No sentence of a body or a note names the map, a page, a chapter, the book or the story itself.
-`scripts/rules-lint.mjs` fails a text that does.
+`story/validators/rules_lint.py` fails a text that does.
 
 - **No map.** Not "the map shows", "on the map", "the line drawn along the river", "is not marked" or "the box
   at the top". A change of the map is told as the event: "Normandy is now English".
 - **No pages and no chapters.** Not "this page follows Arrian", "a later chapter tells it", "the next pages" or
   "in this chapter". What another page tells gets its clause as part of the story, or nothing.
 - **No book.** Not "the account here follows him", "this book counts" or "from here this story calls him
-  Charles VII". The account the text follows is simply told, and a note gives each author's view: "Bosworth
-  thinks it most likely the Trojan pass. Hammond takes it to be the Shipka."
+  Charles VII". The account the text follows is simply told, and a dispute is told in a wording true for every
+  account: "by the Trojan pass or the Shipka".
 - **No excuse for the drawing.** A border or a route that is a reconstruction gets no sentence: not "the routes
   are approximate" and not "the sources do not give the exact roads". Its basis stays in the plan. Something
   unknown is told only where it is part of the history, as a historian would tell it: "Where Sochi stood is not
@@ -70,7 +70,7 @@ to be from God."
 - **A quote keeps its speaker and its own tense**, and is introduced in the present: "'Bishop, I die through
   you,' she says."
 
-`scripts/rules-lint.mjs` reports a body sentence that names a count or an account as someone's ("by Lang's
+`story/validators/rules_lint.py` reports a body sentence that names a count or an account as someone's ("by Lang's
 count"), reports speech in the past ("she said", "he recalled", "told her judges"), speaks of historians or
 says "according to".
 
@@ -87,13 +87,13 @@ present with the past: what came before the page's event is told in the present 
 has been English since 1420", and "Who says it" above keeps the reports that pull a body into the past out of
 it. A quote keeps its own tense.
 
-A person or a place takes the form `content/<story>/.plan/names.md` gives it for the year of the page.
+A person or a place takes the form `content/<story>/.plan/names.yaml` gives it for the year of the page.
 
 ## Notes
 
 A page has a note if and only if its text would confuse a reader without it: a quote whose moment the body
 cannot give, or a word of the time the sentence has no room to explain. A note has 25 words at most, and a page
-has two notes at most. Most pages have none. `scripts/rules-lint.mjs` reports a longer note and a third one.
+has two notes at most. Most pages have none. `story/validators/rules_lint.py` reports a longer note and a third one.
 
 The body marks the sentence with an escaped marker, `\*` and then `\*\*`: without the backslash Markdown reads
 the marker as italics. After the body comes the heading `### Notes`, with one paragraph per note that starts
@@ -123,3 +123,31 @@ without a link.
 
 A page tells its own event. An event another page tells gets one clause and the reader moves on. No text points at
 another page or chapter: "Only the story" above.
+
+## The story moves forward
+
+The book tells history as a story, and the reader meets it page by page. Each page tells what happens next, in its
+own moment.
+
+- **No page tells what a later page tells.** No result, death or fall before its page comes, and no "would later",
+  "was to prove" or "never again". A page may say what is at stake, or what a side fears or hopes, where the sources
+  give it.
+- **No page goes back.** A page does not tell again what the reader has read. An earlier event a page needs gets one
+  clause.
+- **It holds for all of a page.** The title, the map, the images and their captions keep to the page's moment too:
+  no retreat drawn before the battle, no picture of the aftermath on the eve, no title that names the end.
+- **The card is a summary.** A battle's card keeps its result and its figures: the reader opens it on purpose.
+
+### A battle with phase pages
+
+The page that holds the card of a battle with phase pages leads into the battle and stops where the fighting
+starts: why the armies meet there, who leads them, how many they are, and what hangs on the day. Its map is drawn
+as "Battle plans" in `agents/pages.md` says.
+
+- The first phase page opens where the lead page stops. Where the lines or the first moves are the first phase's, the
+  lead page leaves them to it.
+- Each phase page tells only its phase, forward from the one before.
+- The last phase page tells how the battle ends: who holds the field, who falls back, and the losses the sources
+  give. What follows goes on that page or the page after it.
+
+A battle with a card alone has no phase pages: its page tells the whole battle, from the start to the end.

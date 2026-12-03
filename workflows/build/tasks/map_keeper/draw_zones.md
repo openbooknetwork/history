@@ -25,11 +25,17 @@ Read these in full first:
    with `scripts/zones-lib.mjs`. A shape is made of lines, and each line says what it rests on:
    - `src(claim, ...)` where a claim gives the line: along a river, a lake's shore or a region of today that the
      claim names, or through the towns it lists. Fetch every river, lake, region and range you need first, in
-     one call: `node scripts/ground.mjs <west,south,east,north> --name <name>,<name>,... --out-dir
-     content/<story>/.plan/ground`. A region of today takes `--kind region`. It reads Natural Earth from disk. A
-     name it lacks, a small river or a stream, it says so: run it once more for those names with `--osm`, which
-     asks the OpenStreetMap servers and may wait a minute and a half, or draw the line as an estimate. A range
-     comes as an area round the mountains and no crest: use its edge, or `est`.
+     one call:
+
+     ```
+     uv run python -m story.tools.ground <west,south,east,north> --name <name>,<name>,... \
+       --out-dir content/<story>/.plan/ground
+     ```
+
+     A region of today takes `--kind region`. The command reads Natural Earth from disk, and prints each name it
+     lacks, such as a small river or a stream. Run it once more for those names with `--osm`, which asks the
+     OpenStreetMap servers and may wait a minute and a half, or draw the line as an estimate. A range comes as an
+     area round the mountains, with no crest: use its edge, or `est`.
    - `est(why, points)` where no source gives a line. The `why` says what you inferred it from. Give few points
      and no detail the sources lack.
 
@@ -39,9 +45,10 @@ Read these in full first:
    is that zone of `content/shared/zones/`: give it an entry in `shared/zones.yaml` that takes its outline under
    the story's id. Before you draw a state's lands, run `./node_modules/.bin/harita zones --like <file>`: a zone
    of `content/shared/zones/` that covers the same land is taken as it is, through an entry in `zones.yaml`. A
-   zone of another story that covers it goes into your report, since moving it into the book is not yours. A
+   zone of another story that covers it goes into your report: moving it into the book is not your work. A
    zone of the design with `same_as` takes the outline of that zone through an entry in `shared/zones.yaml`. A
-   zone that stands and that you do not draw is read with `standing(id)`.
+   zone that stands and that you do not draw is read with `standing(id)`. Where the map design gives a zone no
+   basis, leave it undrawn and report it.
 2. **Stages.** A zone is cut once for the whole story. Where the pages show a zone cut back in stages, give each
    stage its `zones.yaml` entry, as "Zones and markers from page to page" in `agents/pages.md` says.
 3. **Run.** Run your generator, `node content/<story>/.plans/zones.mjs`, then check the task. The check runs the
@@ -56,15 +63,8 @@ Write only the story's zones, their `zones.yaml` entries, their generator and th
 
 ## The review
 
-A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
-
-A map auditor checks your zones against the sources. Where its last review has failures, the task asks you again: the
-context gives them under `failures` by reviewer, and your review file of each reviewer under `reviews`. Put each right
-in the generator or in `zones.yaml`, and write nothing into the review file: Winslow sees the change and asks the
-reviewers again. A fix for one reviewer asks every reviewer again. Where your work stands as it is, leave it unchanged
-for that failure, add `reply` to it in double quotes, and set `actioned: true` in that reviewer's file: a person then
-decides. Do this only for failures you leave unchanged. Where the task is blocked because the limit of reviews is
-reached, set nothing: a person resolves it.
+A map auditor checks your zones against the sources. Answer its review as "When your work is reviewed" in
+`agents/reviews.md` says, and put each failure right in the generator or in `zones.yaml`.
 
 ## Your report
 

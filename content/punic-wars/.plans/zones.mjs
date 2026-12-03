@@ -271,10 +271,22 @@ const r4 = x => Math.round(x * 1e4) / 1e4;
 const dir = path.join(story, 'shared', 'zones');
 fs.rmSync(dir, { recursive: true, force: true });
 fs.mkdirSync(dir, { recursive: true });
-for (const [id, z] of Object.entries(Z)) {
-  const g = z.geometry.geometry ?? z.geometry;
+// Zones drawn once (harita 0.4.0): an id that shared/zones.yaml lists as `{zone: <other id>}` takes the other zone's
+// outline, so it gets no file of its own. Its geometry here must still match the zone it names.
+const aliases = Object.fromEntries(fs.readFileSync(path.join(story, 'shared', 'zones.yaml'), 'utf8').split('\n')
+  .map(l => l.match(/^([\w-]+):\s*\{\s*zone:\s*([\w-]+)/)).filter(Boolean).map(m => [m[1], m[2]]));
+const coordsOf = id => {
+  const g = Z[id].geometry.geometry ?? Z[id].geometry;
   if (g.type !== 'Polygon') throw new Error(`${id}: ${g.type}`);
-  const coordinates = g.coordinates.map(r => densify(r).map(p => p.map(r4)));
+  return g.coordinates.map(r => densify(r).map(p => p.map(r4)));
+};
+for (const [id, target] of Object.entries(aliases)) {
+  if (!Z[id] || !Z[target]) throw new Error(`shared/zones.yaml: ${id} -> ${target} names a zone this generator does not draw`);
+  if (JSON.stringify(coordsOf(id)) !== JSON.stringify(coordsOf(target))) throw new Error(`${id} no longer has the outline of ${target}: update shared/zones.yaml`);
+}
+for (const [id, z] of Object.entries(Z)) {
+  if (aliases[id]) continue;
+  const coordinates = coordsOf(id);
   const properties = { family: z.family, name: z.en, ...(z.clip ? { clip: z.clip } : {}) };
   fs.writeFileSync(path.join(dir, id + '.geojson'), JSON.stringify({ type: 'Feature', properties, geometry: { type: 'Polygon', coordinates } }) + '\n');
 }

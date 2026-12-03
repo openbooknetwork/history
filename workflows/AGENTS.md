@@ -6,14 +6,15 @@ rules of a task. This file adds what holds for this repository alone.
 
 ## Layout
 
-- One folder for each workflow: `outline/`, `pre_plan/`, `plan/`.
+- One folder for each workflow, in the order a story runs them: `outline/`, `pre_plan/`, `plan/`, `build/`.
 - `workflow.py` holds the workflow and its options. A story is the option `story`, its folder name.
 - `tasks/` holds one folder for each role, named after it: `tasks/research_coordinator/`. Its `tasks.py` holds
   the role's tasks. Beside it, the markdown file that has a task's name says how to do its work:
   `find_articles.md` for the task `find-articles`. The task's signal names that file in its context, and
   Winslow shows the files of the folder as the docs of each task.
-- `tasks/base.py` holds what every task of the workflow has, such as the story's folder.
-- `constraints.py` holds the rules that two or more tasks share.
+- `tasks/base.py`, where a workflow has one, holds what every task of the workflow has, such as the story's
+  folder.
+- `constraints.py`, where a workflow has one, holds the rules that two or more tasks share.
 - A class or a function that reads the story's folder sits beside these, in a file of its own: `sources.py`,
   `sourcemap.py`.
 - What two workflows share is in the package `story/` at the root of the repository, imported by its name:

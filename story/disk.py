@@ -5,6 +5,8 @@ from pathlib import Path
 
 import yaml
 
+from .parsecache import parsed
+
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 
@@ -37,17 +39,25 @@ def text(value):
 
 def load(file):
     """A YAML file as a mapping: an empty one where it is missing, is no YAML or is no mapping."""
+    text = file.read_text() if file.is_file() else None
     try:
-        data = yaml.safe_load(file.read_text()) if file.is_file() else None
+        data = parsed("safe", text, yaml.safe_load) if text is not None else None
     except yaml.YAMLError:
         data = None
     return data if isinstance(data, dict) else {}
 
 
-def read_text_yaml(file):
-    """A YAML file with every value as text, and what stops it from parsing: (data, None) or (None, the reason)."""
+def parse_base(text):
+    """A YAML text with every value as text."""
+    return yaml.load(text, Loader=yaml.BaseLoader)
+
+
+def read_text_yaml(file, copy=True):
+    """A YAML file with every value as text, and what stops it from parsing: (data, None) or (None, the reason).
+    With copy False the data is the memo's own and must not be changed."""
+    text = file.read_text(errors="replace")
     try:
-        return yaml.load(file.read_text(errors="replace"), Loader=yaml.BaseLoader), None
+        return parsed("base", text, parse_base, copy=copy), None
     except yaml.YAMLError as error:
         where = getattr(error, "problem_mark", None)
         return None, f"line {where.line + 1}: {error.problem}" if where else " ".join(str(error).split())
@@ -95,10 +105,17 @@ for tag, pattern, starts in (
     _JsonRules.add_implicit_resolver(tag, re.compile(pattern), list(starts))
 
 
-def read_json_yaml(file):
-    """A YAML file read with JSON's rules, and what stops it from parsing: (data, None) or (None, the reason)."""
+def parse_json_rules(text):
+    """A YAML text with JSON's rules."""
+    return yaml.load(text, Loader=_JsonRules)
+
+
+def read_json_yaml(file, copy=True):
+    """A YAML file read with JSON's rules, and what stops it from parsing: (data, None) or (None, the reason).
+    With copy False the data is the memo's own and must not be changed."""
+    text = file.read_text(errors="replace")
     try:
-        return yaml.load(file.read_text(errors="replace"), Loader=_JsonRules), None
+        return parsed("json-rules", text, parse_json_rules, copy=copy), None
     except yaml.YAMLError as error:
         where = getattr(error, "problem_mark", None)
         return None, f"line {where.line + 1}: {error.problem}" if where else " ".join(str(error).split())

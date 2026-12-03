@@ -10,57 +10,32 @@ Read the `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`, i
 - **Nothing missing.** Each event the brief gives a section is on a page of its list. An event several sections
   each left to another is on no page: name it.
 - **Told once.** Each event has one page.
+- **Forward only.** Each page's `title` and `tells` keep to its own moment: none names an end a later page tells,
+  and none tells again what an earlier page told, as "The story moves forward" in `agents/text.md` says.
 - **Marked once.** No two sections mark one place under one marker id. A place two sections need has an id in
   each.
 - **One id, one thing.** No page id and no battle id is in two sections.
 
 The context of the task lists under `across` what a script already sees of these.
 
-## Who finds it fixes it
-
-A fault you can put right from where you stand, with no research of the producer's, you put right yourself in the
-producer's file: a wording, a quote you have read in its file, a date or a figure the source gives, a name in its
-form. List each such fix in your round file under `fixed`, with what it was about and what you changed, and the
-producer is not asked about it:
-
-```yaml
-fixed:
-  - page: reims
-    did: "Its tells gave the coronation a day early; the brief and the sources give 17 July."
-```
-
-A fault you cannot fix so, or one you are not sure of, goes into your review as a failure, and the producer puts
-it right.
-
 ## The review
 
-You change the producer's work only as "Who finds it fixes it" says. Every fault you find goes into your review, and the
-coordinator puts it right. A fault of two sections, such as a marker id in both, goes into the file of each.
-
-A review is a folder, a round, with one file for each section. The context gives under `files` the file of each section
-and its `fingerprint`: write one file for every section, under exactly that name and with that `fingerprint` in double
-quotes, also for a section that passes.
+Fix what you can and write each round as "Fixing while you review", "A round" and "A later round" in
+`agents/reviews.md` say. Every fault you do not fix goes into your review, and the coordinator puts it right. A
+fault of two sections, such as a marker id in both, goes into the file of each. A review has one file for each
+section: write one for every section the context gives under `files`. Each failure names the `page` it is about,
+where it is about one. A section that passes has `failures: []`:
 
 ```yaml
 failures:
   - page: orleans
     says: "The relief of the city is on no page of the list."
+fixed:
+  - page: reims
+    did: "Its tells gave the coronation a day early; the brief and the sources give 17 July."
 actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
-- Each failure has what it `says`, and the `page` it is about where it is about one.
-- Put every text in double quotes, with a `\"` for a double quote inside.
-- A section that passes has `failures: []`.
-
-Write the round in a folder `.review-<n>.tmp` beside the folder the context gives under `write`, with `<n>` the
-number in that folder's name. Then move it to the `write` path with one `mv`, so Winslow never reads half a round.
-
-The context gives the folder of the last round under `review`, where there is one. A round after the first checks what
-changed: each failure of the last round, against the producer's fix, and what the producer added or changed since. This
-includes your own fixes of the last round, since your own change also asks you again. What a round passed stands: a new
-failure in it is only for a fault the story turns on, such as a wrong date, a wrong side or a figure no source gives. A
-review that finds new faults each round never ends.
-
-Then check the task again. The faults a script sees from one section to another, which the context gives under `across`,
-go into the round too: while one remains, the task asks for a new round.
+The faults a script sees from one section to another, which the context gives under `across`, go into the round
+too: while one remains, the task asks for a new round.

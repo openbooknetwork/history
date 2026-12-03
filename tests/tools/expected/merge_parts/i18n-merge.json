@@ -1,0 +1,30 @@
+{
+ "status": 0,
+ "stdout": "merged 10 strings into content/demo/i18n/tr.yaml\nmerged 1 strings into content/demo/i18n/pt-BR.yaml\nmerged 0 strings into content/demo/i18n/de.yaml\n",
+ "stderr": "",
+ "files": {
+  "content/demo/i18n/de.yaml": "",
+  "content/demo/i18n/pt-BR.yaml": "pages.first.title: \"Primeiro\"\n",
+  "content/demo/i18n/tr.yaml": "pages.first.title: \"İlk\"\n12: \"twelve\"\nold: \"kept\"\nquote: \"say \\\"hi\\\"\\\\n\"\nnl: \"two\\nlines\\ttab\\u0001\"\nemoji: \"😀 ok\"\nnum: \"1.5\"\nbool: \"true\"\nnull: \"null\"\nlist: \"[\\\"a\\\",null,3]\"\nobj: \"{\\\"a\\\":1}\"\n3: \"three\"\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/story.yaml": "id: demo\n"
+ },
+ "input": {
+  "content/demo/story.yaml": "id: demo\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/i18n/tr.yaml": "pages.first.title: \"Birinci\"\n12: twelve\nold: kept\n",
+  "content/demo/.i18n-parts/b.tr.yaml": "pages.first.title: İlk\nnum: 1.50\nbool: true\nnull: ~\nlist: [a, ~, 3]\nobj: {a: 1}\n3: three\n",
+  "content/demo/.i18n-parts/a.tr.yaml": "quote: 'say \"hi\"\\n'\nnl: \"two\\nlines\\ttab\\u0001\"\nemoji: \"😀 ok\"\n",
+  "content/demo/.i18n-parts/c.pt-BR.yaml": "pages.first.title: Primeiro\n",
+  "content/demo/.i18n-parts/empty.de.yaml": "",
+  "content/demo/.i18n-parts/notes.txt": "skip me\n"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "args": [
+  "tale",
+  "--digest"
+ ],
+ "code": 1,
+ "stdout": "content/group/tale/.plan/research.md:7: claim 010.2 stands twice, give the later line the next free number\ncontent/group/tale/.plan/research.md:9: \"the Thousand … landed at\" is not in content/group/tale/.wikipedia/Garibaldi.txt, copy the quote again from the file\ncontent/group/tale/.plan/research.md:10: no file Nowhere.txt, fetch it with ./node_modules/.bin/harita sources <story>\ncontent/group/tale/.plan/research.md:11: \"A long sentence about the 𝔣ancy siege of Gaeta that goes on \" is not in content/group/tale/.wikipedia/Garibaldi.txt, copy the quote again from the file\ncontent/group/tale/.plan/research.md:12: the line has no claim id, open it with <section number>.<n>\ncontent/group/tale/.plan/research.md:13: the line has no quote, end it with \"<quote>\" (<file>, heading, <kind>)\ncontent/group/tale/.plan/research.md:15: \"not a line\" is not in content/group/tale/.wikipedia/Garibaldi.txt, copy the quote again from the file\ncontent/group/tale/.plan/010-landing/pages.yaml: landing: claim 10.3 is not in the digest, name a line it has\ncontent/group/tale/.plan/010-landing/pages.yaml: march: claim 010.9 is not in the digest, name a line it has\ncontent/group/tale/.plan/010-landing/text.yaml: landing: claim 011.1 is not in the digest, name a line it has\ncontent/group/tale/.plan/010-landing/text.yaml: landing: claim null is not in the digest, name a line it has\ncontent/group/tale/.plan/030-gaeta/pages.yaml: gaeta: claim true is not in the digest, name a line it has\ncontent/group/tale/.plan/030-gaeta/pages.yaml: gaeta: claim null is not in the digest, name a line it has\ncontent/group/tale/.plan/030-gaeta/pages.yaml: gaeta: claim 16.1 is not in the digest, name a line it has\n14 problems in 11 quotes\n",
+ "stderr": ""
+}

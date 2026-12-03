@@ -1,0 +1,24 @@
+{
+ "status": 0,
+ "stdout": "merged 3 strings into content/demo/i18n/tr.yaml\n",
+ "stderr": "",
+ "files": {
+  "content/demo/i18n/tr.yaml": "pages.first.title: \"Birinci\"\npages.second.title: \"İkinci\"\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/story.yaml": "id: demo\n"
+ },
+ "input": {
+  "content/demo/story.yaml": "id: demo\n",
+  "content/demo/pages/010-one/010-first/page.yaml": "title: First\nzones: [old]\nmap: x\n",
+  "content/demo/pages/010-one/020-second/page.yaml": "title: Second\r\nzones: []\r\n",
+  "content/demo/pages/020-two/010-third/page.yaml": "title: Third\n",
+  "content/demo/pages/020-two/020-first/page.yaml": "title: Again\nzones: [a]\nzones: [b]\n",
+  "content/demo/pages/030-loose.txt": "not a page\n",
+  "content/demo/.i18n-parts/a.tr.yaml": "pages.first.title: İlk\n",
+  "content/demo/.i18n-parts/b.tr.yaml": "pages.first.title: Birinci\npages.second.title: İkinci\n"
+ }
+}

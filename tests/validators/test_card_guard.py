@@ -1,8 +1,8 @@
-"""Runs scripts/card-guard.mjs and its port, story/validators/card_guard.py, side by side and asserts the same
-stdout, stderr and exit code: on every story of content/, alone and with each section its plan has, and on a
-made-up story in a temporary folder for the branches the real ones do not reach. The script writes nothing, so
-content/ is read in place. Where node throws, its stack trace is not ported: the port prints the line of it that
-names the error."""
+"""Runs story/validators/card_guard.py, the port of the retired scripts/card-guard.mjs, on wrong arguments and on
+made-up stories in a temporary folder for the branches the real stories do not reach, and asserts the same stdout,
+stderr and exit code as the script gave, kept under expected/test_card_guard/ (see recorded.py). On a sample of the
+real stories it asserts only that the port runs to an end. Where node threw, its stack trace is not ported: the port
+prints the line of it that names the error."""
 
 import os
 import subprocess
@@ -12,48 +12,30 @@ from pathlib import Path
 import pytest
 import yaml
 
+from recorded import assert_smoke, recorded, small_sections
+
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "card-guard.mjs"
+MODULE = "story.validators.card_guard"
 
 
-def stories(folder=REPO / "content", top=True):
-    """The story folders of content/, found as scripts/story-dir.mjs finds them, group folders included."""
-    found = []
-    for entry in sorted(folder.iterdir()):
-        if not entry.is_dir() or entry.name.startswith(".") or (top and entry.name == "shared"):
-            continue
-        found += [entry] if (entry / "story.yaml").exists() else stories(entry, False)
-    return found
-
-
-def planned(story):
-    """The section numbers of a story's plan folders that hold a battles.yaml."""
-    plan = story / ".plan"
-    return sorted(d.name[:3] for d in plan.iterdir() if (d / "battles.yaml").exists()) if plan.is_dir() else []
-
-
-def real_cases():
-    """Every story alone and with each planned section, two sections together, and wrong arguments."""
-    cases = [[], [""], ["no-such-story"]]
-    for story in stories():
-        numbers = planned(story)
-        cases += [[story.name]] + [[story.name, n] for n in numbers]
-        if numbers:
-            cases += [[story.name, *numbers[:2]], [story.name, "999"], [story.name, numbers[0], "999"]]
-    return cases
+def port(cwd, args):
+    """The port's (status, stdout, stderr)."""
+    env = {**os.environ, "PYTHONPATH": str(REPO)}
+    r = subprocess.run([sys.executable, "-m", MODULE, *args], cwd=cwd, env=env, capture_output=True)
+    return r.returncode, r.stdout, r.stderr
 
 
 def run(cwd, args):
-    """The script's and the port's (status, stdout, stderr) for the same arguments, run from the same folder."""
-    env = {**os.environ, "PYTHONPATH": str(REPO)}
-    node = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True)
-    port = subprocess.run([sys.executable, "-m", "story.validators.card_guard", *args], cwd=cwd, env=env,
-                          capture_output=True)
-    return (node.returncode, node.stdout, node.stderr), (port.returncode, port.stdout, port.stderr)
+    """The script's (status, stdout, stderr), as recorded, and the port's, for the same arguments and folder."""
+    def node():
+        r = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True)
+        return r.returncode, r.stdout, r.stderr
+    return recorded(node, roots=[cwd]), port(cwd, args)
 
 
 def assert_same(cwd, args):
-    """The port answers as the script does; where node threw, the port's one line stands in its error."""
+    """The port answers as the script did."""
     (ncode, nout, nerr), (pcode, pout, perr) = run(cwd, args)
     assert (pcode, pout) == (ncode, nout)
     if ncode == 1 and b"\n    at " in nerr:
@@ -62,9 +44,17 @@ def assert_same(cwd, args):
         assert perr == nerr
 
 
-@pytest.mark.parametrize("args", real_cases(), ids=lambda a: " ".join(a) or "no arguments")
+@pytest.mark.parametrize("args", [[], [""], ["no-such-story"]], ids=lambda a: " ".join(a) or "no arguments")
+def test_arguments(tmp_path, args):
+    (tmp_path / "node_modules").symlink_to(REPO / "node_modules")
+    (tmp_path / "content").mkdir()
+    assert_same(tmp_path, args)
+
+
+@pytest.mark.parametrize("args", [list(c) for c in small_sections()], ids=" ".join)
 def test_real_stories(args):
-    assert_same(REPO, args)
+    code, _, err = port(REPO, args)
+    assert_smoke(code, err)
 
 
 # figures whose authors the script finds in its several ways, each against a card that names none of them

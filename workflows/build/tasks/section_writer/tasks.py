@@ -1,5 +1,6 @@
 """The tasks of the section writer, one for each section: a writer takes the one whose `section` is its own."""
 
+from story import changes
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import first, tally
 from winslow import Producer
@@ -15,6 +16,8 @@ class WriteTexts(Producer, SectionTask):
     groups = "section-writer"
     agent_name = "section-writer-{section}"
     dependencies = DrawMaps
+    # A reviewer that changes the work writes the types of its change, as story.fingerprint computes them.
+    content_types = changes.DECLARED["write-texts"]
     checkability_constraints = (BriefAgreed, BriefSliced)
 
     def can_check(self):
@@ -24,6 +27,9 @@ class WriteTexts(Producer, SectionTask):
 
     def review_fingerprint(self):
         return self.texts.fingerprint()
+
+    def accepts_change(self, types, before, after):
+        return changes.accepts(types, before, after, self.content_types)
 
     def agent_context(self):
         return {"instructions": self.instructions, **self.pages_context()}

@@ -4,6 +4,10 @@ For whoever gathers the sources of a story, plans or draws from them, or checks 
 
 ## Which sources count
 
+The digest is the claims of a story: one file for each section, `content/<story>/.plan/research/<section
+number>.yaml`. `research.md` beside that folder shows them as one text. It is made from the files, and nobody edits
+it.
+
 A source counts when it names its author and cites its own sources. The digest marks each quote with its kind:
 
 - `scholarly`: a journal article, a book of a university press, an encyclopedia with signed entries.
@@ -32,7 +36,7 @@ Each line of the digest is one claim with an id, `<section number>.<n>`, and one
 | `open` | the sources say it is not known | the text says it is not known |
 
 A line keeps its id for good. A new line takes the next number, and the number of a line that goes is left unused.
-Plans and faults name a claim by its id, so `grep -rn "<id>" content/<story>/.plan` lists what rests on it.
+Plans and reviews name a claim by its id, so `grep -rn "<id>" content/<story>/.plan` lists what rests on it.
 
 ## Claims a story turns on
 

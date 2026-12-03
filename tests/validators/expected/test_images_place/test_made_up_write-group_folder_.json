@@ -1,0 +1,37 @@
+[
+ 0,
+ {
+  "text": "1 placeholders switched for their images, 0 with no image taken out, 0 switched in the generators of .plans/.\n"
+ },
+ {
+  "text": ""
+ },
+ {
+  "dict": [
+   [
+    "g/s/story.yaml",
+    {
+     "text": ""
+    }
+   ],
+   [
+    "g/s/.plan/images/010.yaml",
+    {
+     "text": "- placeholder: coin\n  image: c-123456\n"
+    }
+   ],
+   [
+    "g/s/pages/010-a/text/en.md",
+    {
+     "text": "@image c-123456\n"
+    }
+   ],
+   [
+    "shared/s/story.yaml",
+    {
+     "text": ""
+    }
+   ]
+  ]
+ }
+]

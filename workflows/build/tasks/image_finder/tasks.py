@@ -1,5 +1,6 @@
 """The tasks of the image finder, one for each section: a finder takes the one whose `section` is its own."""
 
+from story import changes
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, first, tally
 from winslow import Producer
@@ -14,6 +15,7 @@ class FindImages(Producer, SectionTask):
 
     groups = "image-finder"
     agent_name = "image-finder-{section}"
+    content_types = changes.DECLARED["find-images"]
     dependencies = WriteTexts
     checkability_constraints = (BriefAgreed, BriefSliced)
 
@@ -25,6 +27,9 @@ class FindImages(Producer, SectionTask):
 
     def review_fingerprint(self):
         return self.images.fingerprint()
+
+    def accepts_change(self, types, before, after):
+        return changes.accepts(types, before, after, self.content_types)
 
     def agent_context(self):
         return {"instructions": self.instructions, **self.pages_context(),

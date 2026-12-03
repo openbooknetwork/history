@@ -1,5 +1,6 @@
 """The tasks of the map keeper. Each is one for the story."""
 
+from story import changes
 from story.constraints import BriefAgreed, BriefSliced
 from story.claims import read_from
 from story.disk import first, tally
@@ -18,6 +19,7 @@ class DrawZones(Producer, StoryTask):
 
     groups = "map-keeper"
     agent_name = "map-keeper"
+    content_types = changes.DECLARED["draw-zones"]
     dependencies = ExportPlan
     checkability_constraints = (BriefAgreed, BriefSliced)
 
@@ -33,6 +35,9 @@ class DrawZones(Producer, StoryTask):
 
     def review_fingerprint(self):
         return Zones(self.story).fingerprint()
+
+    def accepts_change(self, types, before, after):
+        return changes.accepts(types, before, after, self.content_types)
 
     def agent_context(self):
         return {"instructions": self.instructions}

@@ -52,8 +52,6 @@ expectations updated.
 
 ## Shared, in the ports
 
-- `view.py` uses Python's `math.log` and `math.tan`, which can differ from node's in the last place: it could
-  matter only at the rounding edge of a pixel figure. The geometry ports use `js_like.py`'s fdlibm port instead.
 - `common.story_dir` follows symlinks, where the script's readdir does not.
 
 ## images-place

@@ -17,6 +17,8 @@ import re
 import json
 
 from .disk import CONTENT, read_json_yaml
+# The image lists and image.yaml files are only read: the index, the lacks and the digests are built anew from
+# them, so the memo's own data is handed out with copy=False.
 from .maps import SectionMaps
 from .reviews import digest
 
@@ -25,7 +27,7 @@ PARTS = ("caption", "credit", "file")
 
 def load(file):
     """A file as it parses, or None where it is missing or does not."""
-    data, problem = read_json_yaml(file) if file.is_file() else (None, None)
+    data, problem = read_json_yaml(file, copy=False) if file.is_file() else (None, None)
     return None if problem else data
 
 
@@ -113,7 +115,7 @@ class SectionImages:
         `none`, and each image folder its caption, credit and file."""
         if not self.file.is_file():
             return [f".plan/images/{self.list.number}.yaml is not written"]
-        data, problem = read_json_yaml(self.file)
+        data, problem = read_json_yaml(self.file, copy=False)
         if problem or not isinstance(data, list):
             return [f".plan/images/{self.list.number}.yaml as a list{f', not: {problem}' if problem else ''}"]
         entries = {str(e.get("placeholder")): e for e in data if isinstance(e, dict) and e.get("placeholder")}
@@ -132,7 +134,7 @@ class SectionImages:
             if folder is None:
                 lacks.append(f"the placeholder `{name}`: an image folder of its id, or `none`, not `{image}`")
                 continue
-            meta, _ = read_json_yaml(folder / "image.yaml")
+            meta, _ = read_json_yaml(folder / "image.yaml", copy=False)
             meta = meta if isinstance(meta, dict) else {}
             lacks += [f"the image `{image}`: its `{part}` in image.yaml" for part in PARTS if not meta.get(part)]
             if meta.get("file") and not (folder / str(meta["file"])).is_file():

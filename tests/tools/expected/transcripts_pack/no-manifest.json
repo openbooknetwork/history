@@ -1,0 +1,25 @@
+{
+ "steps": [
+  {
+   "args": [
+    "unpack"
+   ],
+   "code": 1,
+   "stdout": "",
+   "stderr": "transcripts-pack/manifest.json names no archive\n"
+  },
+  {
+   "args": [
+    "unpack",
+    "--to",
+    "x"
+   ],
+   "code": 1,
+   "stdout": "",
+   "stderr": "transcripts-pack/manifest.json names no archive\n"
+  }
+ ],
+ "files": {
+  "transcripts-pack/manifest.json": "not json"
+ }
+}

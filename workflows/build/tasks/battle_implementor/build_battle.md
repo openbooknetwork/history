@@ -15,9 +15,9 @@ Read these first:
 - `pages.yaml` and `battles.yaml` of the plan, the context's `plan`, and the battle's card,
   `content/<story>/shared/battles/<battle id>/battle.yaml`.
 - `content/<story>/.plan/names.yaml`, `content/<story>/.plan/rules.md` and `agents/text.md`.
-- The passages of the section's claims: `uv run python -m story.validators.passages <story> <number>` writes them, a
-  file a page, with `-2`,
-  `-3` for the parts of a long one.
+- The passages of the section's claims: `uv run python -m story.validators.passages <story> <number>` writes them,
+  a file a page, as `content/<story>/.plan/passages-<number>-<page id>.md`, with `-2`, `-3` for the parts of a
+  long one.
 
 Read no manual whole and no code of the engine or of a script: what a command does is in its first lines.
 
@@ -28,36 +28,37 @@ Read no manual whole and no code of the engine or of a script: what a command do
    `battle-plan`. Place each unit where the battle's plan puts it, under the id the plan gives it. Where the plan
    marks a position `reconstruction`, no text speaks of it: `agents/text.md`, Only the story. Where the plan marks a
    width `unknown`, pick one that reads well on the map, and keep it out of every text. Draw the river or the lake of
-   the field from the ground file where the plan has one. Where it is missing and the field needs one, `node
-   scripts/ground.mjs` gives it in one command. Write the generator whole, read it once, and change it with as few
-   edits as it takes.
-2. **Phase texts.** Write the `text/en.md` of each phase page once, after the generator. Each tells what moves in
-   this phase and why, with each commander linked to their units' marker.
-3. **Check and look.** After each run of the generator, run `uv run python -m story.validators.units_check <story>
-   <section number>`: it says
-   which blocks stand on each other, which markers stand on a block and which block is too small on a phone. Part
-   the blocks first. Then check the task: it compares the pages with the plan, and once they stand it runs the
-   generator once more and says whether a file changed, then the units check, the engine's check, the names check
-   and the linter, each on the phase pages. Where it says the battle lacks something, the context lists under
-   `lacks` each thing that is missing. Then run `node scripts/audit-pack.mjs <story> <section number> --battle
-   <battle id>` once for its captures, at a laptop's and a phone's size and with the mouse over a unit of each side,
-   and fix what they show wrong.
+   the field from the ground file where the plan has one. Where it is missing and the field needs one,
+   `uv run python -m story.tools.ground` gives it in one command. Write the generator whole, read it once, and
+   change it with as few edits as it takes.
+2. **Phase texts.** Write the `text/en.md` of each phase page once, after the generator: a page with no text
+   builds and shows a placeholder, so write no stand-in text first. Each text tells what moves in this phase and
+   why, with each commander linked to their units' marker. Read the text of the page that holds the
+   battle's card first: the first phase opens where it stops, each phase goes forward from the one before and tells
+   nothing again, and the last phase tells how the battle ends and the losses the sources give. Where the lead page
+   tells part of the fighting, report it as a fault of the texts. `agents/text.md`, A battle with phase pages.
+3. **Check and look.** After each run of the generator, run
+   `uv run python -m story.validators.units_check <story> <section number>`: it says which blocks stand on each
+   other, which markers stand on a block and which block is too small on a phone. Move the blocks apart first. Then
+   check the task: it compares the pages with the plan, and once they stand it runs the generator once more and
+   says whether a file changed, then the units check, the engine's check, the names check and the linter, each on
+   the phase pages. Where it says the battle lacks something, the context lists under `lacks` each thing that is
+   missing: fix each in the generator or in a phase text. Then run
+   `uv run python -m story.tools.audit_pack <story> <section number> --battle <battle id>` once for its captures,
+   at a laptop's and a phone's size and with the mouse over a unit of each side. Read its summary, then the
+   captures and the files of the checks that are not ok, together in one turn, and fix what they show wrong. Start
+   no server and take no capture by hand.
 
 Write only the battle's generator and its phase pages. A fault of the card or of the plan goes into your report.
 
 ## The review
 
-A reviewer puts a small fault right in your file itself, and lists it under `fixed` in its review: keep that change.
-
-A battle auditor checks your battle against its plan, its sources and the captures. Where its last review has failures,
-the task asks you again: the context gives them under `failures` by reviewer, and your review file of each reviewer
-under `reviews`. Put each right, in the generator where the generator writes it, and write nothing into the review file:
-Winslow sees the change and asks the reviewers again. A fix for one reviewer asks every reviewer again. Where your work
-stands as it is, leave it unchanged for that failure, add `reply` to it in double quotes, and set `actioned: true` in
-that reviewer's file: a person then decides. Do this only for failures you leave unchanged. Where the task is blocked
-because the limit of reviews is reached, set nothing: a person resolves it.
+A battle auditor checks your battle against its plan, its sources and the captures. Answer its review as "When
+your work is reviewed" in `agents/reviews.md` says, and put each failure right in the generator where the generator
+writes it.
 
 ## Your report
 
-One short paragraph: what you built, each position that is a reconstruction, and each figure where the plan's
-sources differ with the one the card shows.
+One short paragraph: what you built, each position that is a reconstruction, each figure where the plan's sources
+differ from the one the card shows, each fault of the card, the plan or the lead page's text, and each problem of
+the check that is left.

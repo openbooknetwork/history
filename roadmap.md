@@ -23,6 +23,7 @@ the new definitions.
 | `maps` to `facts`, one section | the section's team | three times | `benchmark.mjs setup build` |
 | `phases` | battle-coordinator, battle-implementor, battle-auditor | no | section 020 has no battle with phases |
 | `edit` | editor | no | needs every section's texts |
+| `read` | reader | no | needs a whole built story |
 | `story` | story-auditor | no | needs a whole story |
 | `name-forms`, `translation` | name-finder, translator, translation-reviewer | no | shelved in `spec.md` |
 
@@ -209,6 +210,38 @@ skipped where the hashes of its inputs have not changed, and a shorter first rea
   and the maps lack, and the map auditor left two markers 5 km off for the cartographer. Each cost a fix and a
   recheck after the maps had passed.
 - **A hook passes input it cannot parse**, and a hook that fails lets everything through.
+- **The plan workflow lets a plan through that the build refuses** (Genpei War run, 2 Dec 2026). Section 060's plan
+  gave three marker ids to a second page each. `harita check` refuses that, and the cartographer, which draws the
+  plan as written, failed twice and stopped the build. `scripts/plan-check.mjs` also found six pages that leave a
+  family's land bare with no reason. No task of the plan workflow runs either check. To do: make `plan-check`
+  and the marker-id rule of `rules-lint` gates of the plan workflow, so a plan is fixed before any page is drawn.
+  `content/genpei-war/.plan/run/notes.md` has the details.
+- **The launcher starts agents that find nothing to do** (Genpei War run). Some agents start and find their task
+  already done, or blocked on another task, then end within a minute at $0.10 to $0.20 each. This is likely a race
+  between the launcher's check and the end of the agent before it. To do: check the agent's tasks again just
+  before starting it.
+- **The launcher hides why a session did not start.** A workflow named by its folder (`pre_plan`, where Winslow
+  knows `pre-plan`) ends in a `TypeError`. To do: print the server's reason, which lists the workflows it knows.
+- **`quotes-check` and `names-check` are gates of no workflow** (Genpei War run). At the end, six digest quotes did
+  not stand in their files and nine rows of `names.md` named the wrong first section; every task had passed.
+  To do: run `quotes-check` at the research review, and `names-check` at the texts' review.
+- **`names-check` cannot tell two places of one bare name apart.** "Awa" in a text is matched to the row of Awa
+  on Shikoku where the text means Awa on the Bōsō peninsula.
+- **A review's limit counts the rounds of its whole life** (story audit, 2 Dec 2026). Winslow's `max_reviews`
+  counts passed rounds too, so every later fix by another reviewer, the editor or the story auditor uses one.
+  Section 040's fact check of the Genpei War stopped at 8: seven from the build, one for the audit's fix, and a
+  section reviewer's one-word fix asked for a ninth. The limits of `CheckTexts` and `ReviewTexts` are now 12. A
+  limit of the rounds since the last change of the producer's own work would be the right count.
+- **A slow check holds its claim, and the next batch waits behind it** (3 Dec 2026). A check batch of
+  `fact-checker-040` held `write-texts (040)` while its check ran; the agent's next batch logged "claimed by another
+  batch - waiting for release". It looked like a deadlock, with the server idle, but it is not one: the check of a
+  section's texts runs `harita check`, names-check and rules-lint as child processes (`story.maps.run`, a timeout of
+  900 s), and the server waits on them. A reproduction found no cycle (Winslow `tests/test_batch_claim_deadlock.py`).
+  To do: a shorter timeout and `stdin=subprocess.DEVNULL` in `story.maps.run`; Winslow could log a claim wait that
+  passes a few minutes with the holder's batch and phase, and let a second check batch reuse a check that is
+  already running.
+- **Two reviewers that fix on the fly ask each other again.** A fix by the section reviewer reopens the fact check,
+  and a fix by the fact checker reopens the review, even for a single word.
 
 ## On hold: the pipeline as a state machine with gates
 

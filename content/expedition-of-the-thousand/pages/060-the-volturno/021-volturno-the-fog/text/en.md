@@ -1,4 +1,4 @@
-After midnight on 1 October 1860 a heavy fog covers the plain between Capua and Monte Tifata, and the Bourbon regiments come out of the gate of the fortress one by one. Their commander-in-chief, Giosuè Ritucci, attacks against his own judgement: Francis II's council at Gaeta has ordered the attack, with a second force to come against Maddaloni from the north-east and meet the first at Caserta.
+After midnight on 1 October 1860 a heavy fog covers the plain between Capua and Monte Tifata, and the Bourbon regiments come out of the gate of the fortress one by one. They march against Santa Maria and Sant'Angelo, as the plan of Francis II's council orders.
 
 The plain is cut by lanes sunk ten feet into the soft tufa, and a man cannot see them from a few yards away. Before dawn some Bourbon columns climb them unseen into the almost undefended gap between Sant'Angelo and Santa Maria, the weakest point of Garibaldi's line. To the south the fog hides the columns of [General Tabacchi](@volturno-the-fog-tabacchi), who rout the defenders of the cemetery and San Tammaro and seize the railway embankment and the buildings of Sant'Agostino in front of Santa Maria.
 

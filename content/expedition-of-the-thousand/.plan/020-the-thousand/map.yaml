@@ -46,11 +46,7 @@ quarto-to-talamone:
     Tuscany: "the grand duchy joined to Piedmont-Sardinia in March 1860; its land is coloured by piedmont-1860, and a marker would add nothing."
 marsala:
   bbox: [8.0, 36.9, 14.2, 43.2]
-  zones: [piedmont-1860, two-sicilies-1859]
-  bare:
-    papal-1860: "the Papal coast of Lazio falls in the frame, but the map design gives papal-1860 in section 020 to quarto-to-talamone alone; the voyage keeps to the open sea west of it. Raised in the report for the map architect."
-    austria-venetia-1859: "a phone's frame takes in a corner of Venetia, but the map design gives the zone in section 020 to quarto-to-talamone alone; nothing of the page happens there. Raised in the report for the map architect."
-    france-nice-savoy-1860: "a phone's frame takes in the coast of Nice, but the map design gives the zone in section 020 to quarto-to-talamone alone; nothing of the page happens there. Raised in the report for the map architect."
+  zones: [piedmont-1860, two-sicilies-1859, papal-1860, austria-venetia-1859, france-nice-savoy-1860]
   routes:
     - id: thousand-1860-voyage
       family: garibaldi
@@ -121,16 +117,6 @@ calatafimi:
         and a foot-track up the north face of the Pietralunga. The road is not drawn from a source; the line
         follows the high road from Salemi to Vita and turns up the hill. The day is disputed (Trevelyan and Abba
         15 May, Garibaldi Vita on the 14th), and the route carries no date.
-    - id: landi-1860-retreat
-      family: two-sicilies
-      stations: [Calatafimi, Alcamo]
-      passage: "Trevelyan, ch. XIV, lines 13680-13720; the Dizionario Biografico, \"Landi, Francesco\""
-      basis: reconstruction
-      why: >-
-        Landi left Calatafimi in the night of 15-16 May and reached Palermo at dawn on 17 May (020.30);
-        Trevelyan has his men pass by Partinico and Montelepre. The frame holds only the first stretch, so the
-        route runs out of the frame toward Alcamo, on the road to Palermo; the rest is told in the text and the
-        march from Calatafimi to Palermo is drawn by section 030 for the Thousand.
   markers:
     vita: { name: Vita, what: "the village the Thousand passed through on the high road from Salemi, the guns left on the road beyond it; about 37.87 N 12.83 E. In the garibaldi colour", basis: sourced }
     pietralunga: { name: Pietralunga, what: "the hill facing the Pianto Romano across a short deep valley, where the Thousand drew up in their companies on the morning of 15 May; 37.8827 N 12.8335 E, as the Battaglia di Calatafimi article gives Monte Pietralunga, east of the Salemi-Calatafimi road about a kilometre north of Vita. In the garibaldi colour", basis: sourced }

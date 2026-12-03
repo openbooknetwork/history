@@ -4,4 +4,6 @@ All day [General Milbitz](@volturno-the-counterstroke-milbitz) has held Santa Ma
 
 The columns of [General Tabacchi](@volturno-the-counterstroke-tabacchi), the columns of the gap and those of Sant'Angelo fall back across the plain from north and south, meet on the parade ground before Capua, and go back through the gate they came out of twelve hours before. At Maddaloni [Nino Bixio](@volturno-the-counterstroke-bixio) holds the line he has kept against von Mechel's Swiss.
 
-The attack that was to open the road back to Naples has failed. Garibaldi rides back to Sant'Angelo in the dusk, and his men lie down to sleep where they stand, tired and hungry.
+A few Piedmontese gunners have helped at Santa Maria; whether a battalion of Piedmontese Bersaglieri (light infantry) arrives in time to fight on 1 October is disputed. The attack that was to open the road back to Naples has failed. Garibaldi rides back to Sant'Angelo in the dusk, and his men lie down to sleep where they stand, tired and hungry.
+
+On 2 October a Bourbon column cut off near Caserta is caught between two fires and gives up; by one count 2,089 of its men are taken prisoner. The Garibaldini count 306 killed, 1,328 wounded and 389 missing, or about 1,800 lost by another count; by one account the Bourbon generals admit 1,065 lost before Capua, and 200 more fall at Maddaloni.

@@ -66,11 +66,7 @@ milazzo:
     Palermo: "where Garibaldi sails from, off the frame"
 messina-and-the-king:
   bbox: [6.6, 37.6, 16.4, 45.9]
-  zones: [garibaldi-sicily-1860, two-sicilies-mainland-1860, piedmont-1860]
-  bare:
-    papal-1860: "the Papal States stand in the frame between Turin and Messina, but map-design.yaml does not give the zone to section 040; left bare until the map-architect adds 040 to it (reported), rather than drawn outside the design"
-    austria-venetia-1859: "Venetia stands at the frame's north-east edge; the map design does not give the zone to 040; left bare until it does (reported)"
-    france-nice-savoy-1860: "Nice and Savoy stand at the frame's north-west edge; the map design does not give the zone to 040; left bare until it does (reported)"
+  zones: [garibaldi-sicily-1860, two-sicilies-mainland-1860, piedmont-1860, papal-1860, austria-venetia-1859, france-nice-savoy-1860]
   routes:
     - id: litta-1860-turin-milazzo
       family: piedmont-sardinia
@@ -94,9 +90,7 @@ messina-and-the-king:
     Naples: "the revolution Cavour hoped to raise there (040.26) is told; the city enters the map in section 050"
 bronte-and-the-strait:
   bbox: [8.4, 36.6, 16.4, 41.5]
-  zones: [garibaldi-sicily-1860, two-sicilies-mainland-1860, piedmont-1860]
-  bare:
-    papal-1860: "Lazio may show at the frame's north edge on a tall screen; the map design does not give the zone to 040; left bare until the map-architect adds 040 to it (reported)"
+  zones: [garibaldi-sicily-1860, two-sicilies-mainland-1860, piedmont-1860, papal-1860, austria-venetia-1859]
   routes:
     - id: garibaldi-1860-faro-aranci-palermo
       family: garibaldi

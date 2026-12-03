@@ -90,7 +90,8 @@ const pages = [
   { dir: '030-messina-and-the-king', id: 'messina-and-the-king',
     title: "Messina and the King's Two Letters", date: '22 – 28 July 1860', when: '1860-07-22',
     bbox: [6.6, 37.6, 16.4, 45.9],
-    zones: ['garibaldi-sicily-1860', 'two-sicilies-mainland-1860', 'piedmont-1860'],
+    zones: ['garibaldi-sicily-1860', 'two-sicilies-mainland-1860', 'piedmont-1860', 'papal-1860',
+      'austria-venetia-1859', 'france-nice-savoy-1860'],
     routes: ['litta-1860-turin-milazzo', 'medici-1860-milazzo-messina'],
     routeFiles: {
       // sourced ends: the Palace at Turin and Milazzo; Litta's way between is given by no source, so the line is
@@ -112,7 +113,8 @@ const pages = [
   { dir: '040-bronte-and-the-strait', id: 'bronte-and-the-strait',
     title: 'Bronte and the Strait', date: 'August 1860', when: '1860-08',
     bbox: [8.4, 36.6, 16.4, 41.5],
-    zones: ['garibaldi-sicily-1860', 'two-sicilies-mainland-1860', 'piedmont-1860'],
+    zones: ['garibaldi-sicily-1860', 'two-sicilies-mainland-1860', 'piedmont-1860', 'papal-1860',
+      'austria-venetia-1859'],
     routes: ['garibaldi-1860-faro-aranci-palermo'],
     routeFiles: {
       // sourced: from the Faro north through the Tyrrhenian to the Golfo degli Aranci on the Washington, and from

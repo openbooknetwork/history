@@ -1,0 +1,22 @@
+- id: 060-story-auditor-1
+  severity: weak
+  file: content/expedition-of-the-thousand/shared/battles/castelfidardo-1860/battle.yaml
+  field: sides[0].casualties
+  new: "casualties: \"Trevelyan: 62 killed and 140 wounded\" added to the Piedmont-Sardinia side"
+  source: "research.md 060.66: 'Trevelyan has the Italian losses as 62 killed and 140 wounded' (garibaldiandmak00trevgoog, scholarly); 060.63 gives Wikipedia's 61 and 184. The card gives the Papal losses and none for Piedmont, so the reader sees the losses of one side only."
+  kind: battle
+  claim: "060.66"
+  introduced: battles
+  owner: battle-implementor
+  state: open
+- id: 060-story-auditor-2
+  severity: taste
+  file: content/expedition-of-the-thousand/shared/battles/gaeta-1860/battle.yaml
+  field: sides[0].casualties
+  new: "casualties: \"Severo, citing the Piedmontese report: 112 dead\" added to the Piedmont-Sardinia side, or the side left as it is if Severo's doubt of the figure is thought too strong"
+  source: "research.md 060.65: Severo 'cites the Piedmontese official report as giving 112 dead of its own, a figure he doubts'; the Italian Wikipedia's 46 killed and 321 wounded is wikipedia alone. The card gives the garrison's losses only."
+  kind: battle
+  claim: "060.65"
+  introduced: battles
+  owner: battle-implementor
+  state: open

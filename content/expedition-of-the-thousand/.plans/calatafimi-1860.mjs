@@ -190,6 +190,10 @@ writePlan(page('044-calatafimi-the-summit', 'Calatafimi: the summit', ['trevelya
       arrow('garibaldi', [[-200, -550], [500, -500], [1150, -150]], 60, 'orsini-fire', 'A gun of the Thousand fires from the road on to the hill', 'fire'),
       arrow('two-sicilies', [[1720, 420], [1880, 300], [2000, 180]], 90, 'sforza-flight', 'The Bourbon troops flee across the summit and down toward Calatafimi', 'dashed'),
       arrow('two-sicilies', [[1720, -540], [1840, -550], [1960, -555]], 80, 'landi-supports-flight', "Landi's supports flee with the rest", 'dashed'),
+      // Landi's retreat, told on this page (020.30): a short arrow from his companies at the bbox's north-east edge,
+      // on a bearing of about 70 toward Palermo, ending inside the bbox so a phone shows it. Its line is a
+      // reconstruction, since no source draws the road.
+      arrow('two-sicilies', [[2320, -160], [2560, 30], [2800, 190]], 80, 'landi-retreat', "That night Landi's column leaves Calatafimi for Palermo", 'dashed'),
     ],
   },
   markers: {

@@ -369,3 +369,26 @@
   out by the editor, not sent back to the writer — the print also shows on the card milazzo-1860, the plan puts
   it on the card alone, and taking out an image line changes no fact. The round-1 rulings on "Bolton King; King"
   and "Captain Cava; Cava" still stand: both are false hits of an alias, and the rows are the plan's to change.
+
+## Rulings of 3 Dec 2026, on the story audit's plan faults
+
+- **No blank land between coloured pages.** papal-1860, austria-venetia-1859 and france-nice-savoy-1860 go on every
+  page whose frame shows their land and whose cartographer left them bare for want of the design: marsala,
+  messina-and-the-king, bronte-and-the-strait and naples. map-design.yaml gives them those pages.
+- **Apulia and the Abruzzi** are garibaldi-south-1860's from September to November 1860. They rose against the king
+  (060.12 for the Abruzzi), so they are no longer his, and bare land reads as no state. Their edge is the old frontier
+  of the kingdom, an estimate. The map keeper redraws the zone; the bare lines of naples and near-teano go then.
+- **Austria's dark-mode colour** is `#ffc107` (it was `#f2c94c`), so that it no longer looks like Piedmont's where the two
+  meet on italy-in-1859.
+- **Who says it:** agents/text.md holds; rules.md already says so.
+
+## Ruling of 3 Dec 2026, on the reader's failure on 030 palermo-the-city-rises
+
+The reader (read-story, round 2) failed 023-palermo-the-city-rises for "@image palermo-barricades-1860-e0e7e2". The
+text at the fingerprint it reviewed (b4ae1416…) already reads "@image palermo-barricades-1860", the placeholder that
+shared/images.yaml maps to palermo-barricades-1860-7aca0c; the writer's reply says so, and the file is unchanged since.
+The failure is wrong (most likely read from a stale build). With the user's approval, the failure was removed from the
+round file, as Winslow's rule for a declined failure says.
+
+- session build-20261203T094559-ee8b6124: ended, 3 Dec 2026. All 55 tasks completed; the reader (round 4), the story
+  auditor (round 4) and the editor (round 10) passed with no failure; harita check and plan_check ok.

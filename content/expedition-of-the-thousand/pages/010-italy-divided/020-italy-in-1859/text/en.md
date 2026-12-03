@@ -8,4 +8,4 @@ In July 1858 Cavour meets Napoleon III, Emperor of the French, in secret at Plom
 
 @image napoleon-iii-portrait-1859-2aab3c
 
-Ferdinand II has only a few months to live. He dies on 22 May 1859, and his young son Francis II, kept away from all affairs of state, becomes king.
+On 22 May 1859 Ferdinand II dies, and his young son Francis II, kept away from all affairs of state, becomes king.

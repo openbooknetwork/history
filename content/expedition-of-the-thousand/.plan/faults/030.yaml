@@ -24,3 +24,75 @@
   introduced: battle-plan
   owner: battle-coordinator
   state: fixed
+- id: 030-story-auditor-1
+  severity: taste
+  file: content/expedition-of-the-thousand/pages/030-palermo/010-the-feint-and-the-pass/text/en.md
+  field: body, fourth and fifth paragraphs
+  replaces: clause
+  old: "Von Mechel, sure that he is chasing the whole force, follows Orsini, and on 27 May, on the hills behind Corleone, takes two of Orsini's five guns. In Palermo Lanza believes Garibaldi beaten and in flight."
+  new: "Von Mechel, sure that he is chasing the whole force, follows Orsini; in two days he takes two of Orsini's five guns on the hills behind Corleone. In Palermo Lanza believes Garibaldi beaten and in flight."
+  source: "The paragraph after it opens 'On 25 May the Thousand rest at Marineo': the body tells 27 May and then goes back to 25 May. The reader loses the order of the march at the page's turning point."
+  kind: order
+  introduced: texts
+  owner: section-reviewer
+  state: fixed
+- id: 030-story-auditor-2
+  severity: weak
+  file: content/expedition-of-the-thousand/pages/030-palermo/020-into-palermo/text/en.md
+  field: body, first paragraph
+  replaces: clause
+  old: "Ferdinando Lanza, the King's commander, holds Palermo"
+  new: "Ferdinando Lanza, commander for King Francis II, holds Palermo"
+  source: "names.md, Rules: '\"the King\" alone is never written where Victor Emmanuel and Francis II could both be meant: name the king.' This page names no king; Victor Emmanuel is the king the Thousand fight for. A reader who opens here cannot tell whose commander Lanza is."
+  kind: wording
+  introduced: texts
+  owner: section-reviewer
+  state: open
+- id: 030-story-auditor-3
+  severity: weak
+  file: content/expedition-of-the-thousand/pages/030-palermo/021-palermo-the-descent/text/en.md
+  field: body, third paragraph
+  replaces: clause
+  old: "[Ferdinando Lanza](@palermo-the-descent-lanza), the King's commander in Palermo,"
+  new: "[Ferdinando Lanza](@palermo-the-descent-lanza), Francis II's commander in Palermo,"
+  source: "names.md, Rules: '\"the King\" alone is never written where Victor Emmanuel and Francis II could both be meant: name the king.' No king is named on the page."
+  kind: wording
+  introduced: texts
+  owner: section-reviewer
+  state: open
+- id: 030-story-auditor-4
+  severity: weak
+  file: content/expedition-of-the-thousand/pages/030-palermo/023-palermo-the-city-rises/text/en.md
+  field: body, third paragraph
+  replaces: clause
+  old: "[Ferdinando Lanza](@palermo-the-city-rises-lanza), the King's commander in Palermo,"
+  new: "[Ferdinando Lanza](@palermo-the-city-rises-lanza), Francis II's commander in Palermo,"
+  source: "names.md, Rules: '\"the King\" alone is never written where Victor Emmanuel and Francis II could both be meant: name the king.' No king is named on the page."
+  kind: wording
+  introduced: texts
+  owner: section-reviewer
+  state: open
+- id: 030-story-auditor-5
+  severity: weak
+  file: content/expedition-of-the-thousand/pages/030-palermo/024-palermo-the-truce/text/en.md
+  field: body, third paragraph
+  replaces: clause
+  old: "[Ferdinando Lanza](@palermo-the-truce-lanza), the King's commander,"
+  new: "[Ferdinando Lanza](@palermo-the-truce-lanza), Francis II's commander in Palermo,"
+  source: "names.md, Rules: '\"the King\" alone is never written where Victor Emmanuel and Francis II could both be meant: name the king.' No king is named on the page."
+  kind: wording
+  introduced: texts
+  owner: section-reviewer
+  state: open
+- id: 030-story-auditor-6
+  severity: taste
+  file: content/expedition-of-the-thousand/pages/030-palermo/030-the-garrison-sails-away/text/en.md
+  field: body, first sentence
+  replaces: clause
+  old: "Ferdinando Lanza, the King's commander in Palermo,"
+  new: "Ferdinando Lanza, Francis II's commander in Palermo,"
+  source: "names.md, Rules: name the king. The page names Francis II only four sentences later."
+  kind: wording
+  introduced: texts
+  owner: section-reviewer
+  state: open

@@ -211,7 +211,7 @@ writePlan(page('023-palermo-the-city-rises', 'Palermo: the city rises', '27 to 2
     'palermo-the-city-rises-garibaldi': mark([13.3668, 38.1150], 'Garibaldi', 'Headquarters at the Piazza Pretoria, 27 May 1860', GAR),
     'palermo-the-city-rises-landi': mark([13.3588, 38.1120], 'Landi', 'Driven back to the Palace, 27 May 1860', BOU),
     'palermo-the-city-rises-lanza': mark([13.3540, 38.1072], 'Lanza', 'Draws in round the Royal Palace, 27–28 May', BOU),
-    'palermo-the-city-rises-bonanno': mark([13.3468, 38.1068], 'Bonanno', 'Called back to the Palace, 28 May 1860', BOU),
+    'palermo-the-city-rises-bonanno': mark([13.3468, 38.1068], 'Bonanno', 'Called back to the Palace, 27–28 May 1860', BOU),
     'palermo-the-city-rises-cataldo': mark([13.3478, 38.1152], 'Cataldo', 'Comes round to the Palace, dawn of 28 May 1860', BOU),
     'palermo-the-city-rises-mint': mark([13.3700, 38.1174], 'Mint', 'Still held by the Bourbons, 27 May 1860', BOU, 'castle'),
   },

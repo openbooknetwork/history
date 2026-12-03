@@ -6,6 +6,6 @@ The Piemonte anchors inside the mole. The Lombardo, which sits deeper in the wat
 
 @image landing-at-marsala-9cc3f7
 
-Whether the British ships hold back the Bourbon guns is disputed. By one view, their flags make the Bourbon captain wait an hour or more before he fires. By another, they lie well outside the port, hinder nothing and stop no one from firing. All agree that they give Garibaldi no help and are in no plot with him.
+Whether the British ships hold back the Bourbon guns is disputed. By one view, their flags make the Bourbon captain wait an hour or more before he fires. By another, they lie well outside the port, hinder nothing and stop no one from firing. Both views agree that they give Garibaldi no help and are in no plot with him.
 
 Before he leaves Marsala, Garibaldi calls together the town council, the Decurionato. Its members sign a paper which declares that the Bourbons no longer rule Sicily, and they ask him to take the dictatorship of the island in the name of Victor Emmanuel II, King of Piedmont-Sardinia. He accepts.

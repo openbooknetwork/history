@@ -83,7 +83,9 @@ up-calabria:
     Naples: "outside the frame: where Vial sails and toward which the Bourbon force falls back; marked on naples."
 naples:
   bbox: [13.3, 39.85, 16.2, 41.4]
-  zones: [garibaldi-south-1860, two-sicilies-north-1860]
+  zones: [garibaldi-south-1860, two-sicilies-north-1860, papal-1860]
+  bare:
+    two-sicilies-calabria-lost-1860: "Apulia and the Abruzzi: by ruling of 3 Dec 2026 garibaldi-south-1860 takes them, and they stay bare only until the map keeper redraws it. Remove this line once it is redrawn."
   routes:
     - id: garibaldi-sapri-salerno-1860
       family: garibaldi
@@ -114,6 +116,3 @@ naples:
     Rotonda: "the start of the route, marked on up-calabria."
     Cava de' Tirreni: "where the Bourbon force from Salerno fell back; told on up-calabria."
     Capua: "named only in the account of the zones, as land the king's zone keeps; the page's text does not tell of it, and 060 marks it where it is fought for."
-  bare:
-    two-sicilies-calabria-lost-1860: "The land it colours on up-calabria that no zone of this page holds is Apulia and the Abruzzi. The map design leaves them bare from September to November 1860, where no claim says who held them (map-design.yaml, notes; garibaldi-south-1860 and two-sicilies-north-1860, basis)."
-    papal-1860: "The frame's north-west corner holds a strip of the Papal States beyond Gaeta and Fondi, which the-marches of 060 shows. The map design gives papal-1860 no section 050, so this page may not name it; the report asks for it."

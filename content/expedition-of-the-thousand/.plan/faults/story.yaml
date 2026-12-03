@@ -10,3 +10,13 @@
   introduced: brief
   owner: overseer
   state: fixed
+- id: story-story-auditor-1
+  severity: weak
+  file: content/expedition-of-the-thousand/.plan/map-design.yaml
+  field: the colours of the families austria and piedmont-sardinia
+  new: "one of the two families given a colour further from the other, or a pattern, so that Piedmont and Austria read as two states on italy-in-1859 and the-war-of-1859"
+  source: "harita build --strict: 'warning: families \"austria\" and \"piedmont-sardinia\" look alike on .../020-italy-in-1859: colour distance 28, both plain.' In the phone captures of italy-in-1859 and the-war-of-1859 the olive of Piedmont and the gold of Austria are close in both themes, on the two pages whose point is who holds the north."
+  kind: map
+  introduced: map-design
+  owner: map-architect
+  state: open

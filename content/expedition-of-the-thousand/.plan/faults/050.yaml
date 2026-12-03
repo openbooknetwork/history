@@ -29,3 +29,27 @@
   introduced: plan
   owner: section-coordinator
   state: fixed
+- id: 050-story-auditor-1
+  severity: weak
+  file: content/expedition-of-the-thousand/pages/050-across-the-strait/010-the-crossing/text/en.md
+  field: body, last paragraph
+  replaces: clause
+  old: "who holds the Calabrian shore of the Strait for the king,"
+  new: "who holds the Calabrian shore of the Strait for Francis II,"
+  source: "names.md, Rules: '\"the king\" alone is never written where Victor Emmanuel and Francis II could both be meant: name the king.' No king is named on the page."
+  kind: wording
+  introduced: texts
+  owner: section-reviewer
+  state: open
+- id: 050-story-auditor-2
+  severity: taste
+  file: content/expedition-of-the-thousand/pages/050-across-the-strait/010-the-crossing/text/en.md
+  field: body, first paragraph
+  replaces: clause
+  old: "he sails instead from [Giardini](@giardini-naxos), below Taormina"
+  new: "he sails instead from [Giardini-Naxos](@giardini-naxos) (then Giardini), below Taormina"
+  source: "names.md, Places: 'Giardini-Naxos | whole story; also Giardini', and Rules: 'A place takes the name it has on maps today ... that form is in also and follows once per page in brackets'. The marker's label reads Giardini-Naxos, so the text and the map name the place two ways. The same rule gives Reggio Calabria for 'Reggio' and Bagnara Calabra for 'Bagnara' on this page, Vietri sul Mare for 'Vietri' on naples, and Cava de' Tirreni (then La Cava) for 'La Cava' on up-calabria."
+  kind: wording
+  introduced: texts
+  owner: section-reviewer
+  state: open

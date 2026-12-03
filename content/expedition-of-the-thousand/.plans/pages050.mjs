@@ -102,7 +102,7 @@ const pages = [
     markers: {
       'piale': { lnglat: P.piale, icon: 'flag', color: 'garibaldi', label: 'Piale',
         note: 'Two Bourbon brigades lay down their arms, 23 August 1860' },
-      'monteleone': { lnglat: P.vibo, icon: 'shield', color: 'garibaldi', label: 'Vibo Valentia',
+      'monteleone': { lnglat: P.vibo, icon: 'shield', color: 'two-sicilies', label: 'Vibo Valentia',
         note: "General Vial's army falls back from here, late August 1860" },
       'soveria-mannelli': { lnglat: P.soveria, icon: 'flag', color: 'garibaldi', label: 'Soveria Mannelli',
         image: 'soveria-mannelli-1860-b93870',
@@ -111,13 +111,14 @@ const pages = [
         note: 'Garibaldi rides into the lit-up town, 31 August 1860' },
       'castrovillari': { lnglat: P.castrovillari, icon: 'tent', color: 'garibaldi', label: 'Castrovillari',
         note: 'Garibaldi halts for the night, 1 September 1860' },
-      'rotonda': { lnglat: P.rotonda, icon: 'signpost', color: 'two-sicilies', label: 'Rotonda',
+      'rotonda': { lnglat: P.rotonda, icon: 'signpost', color: 'garibaldi', label: 'Rotonda',
         note: 'Garibaldi leaves the high road for Sapri, 2 September 1860' },
     } },
   { dir: '030-naples', id: 'naples',
     title: 'Naples', date: '6 – 7 September 1860', when: '1860-09-06',
     bbox: [13.3, 39.85, 16.2, 41.4],
-    zones: ['garibaldi-south-1860', 'two-sicilies-north-1860'],
+    // papal-1860: the Papal States reach into the north-west of the frame, by Terracina, and 060 shows them.
+    zones: ['garibaldi-south-1860', 'two-sicilies-north-1860', 'papal-1860'],
     routes: ['garibaldi-sapri-salerno-1860', 'garibaldi-train-naples-1860', 'francis-gaeta-1860'],
     routeFiles: {
       // a reconstruction: Trevelyan's stations joined by the roads and the coast. Down the Lao to the shore by

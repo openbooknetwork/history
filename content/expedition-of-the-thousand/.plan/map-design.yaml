@@ -26,7 +26,7 @@ families:
     priority: 1
     color: "#1f4e9c"
     color_dark: "#5b8ee0"
-    sections: ["010", "020"]
+    sections: ["010", "020", "040"]
   - id: piedmont-sardinia
     state: "Piedmont-Sardinia, the kingdom of Victor Emmanuel II, and the Kingdom of Italy it becomes on 17 March 1861."
     priority: 2
@@ -39,7 +39,7 @@ families:
     priority: 3
     color: "#d4a017"
     color_dark: "#f2c94c"
-    sections: ["010", "020", "060"]
+    sections: ["010", "020", "040", "060"]
   - id: papal
     state: "The Papal States of Pius IX and the Papal army."
     priority: 3
@@ -47,7 +47,7 @@ families:
     color_dark: "#c5c2e8"
     pattern: cross
     aliases: ["papal-states"]
-    sections: ["010", "020", "060"]
+    sections: ["010", "020", "040", "050", "060"]
   - id: tuscany
     state: "The Grand Duchy of Tuscany, with Lucca, until 1860."
     priority: 3
@@ -165,8 +165,8 @@ zones:
     basis: "By provinces: Venetia and the two fortresses (010.25). The edge round Mantua and Peschiera is inferred from the line of the Mincio; no claim gives it."
     claims: ["010.25"]
     reconstruction: "true"
-    sections: ["010", "020", "060"]
-    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone"], "060": ["the-marches", "capua-and-caprera", "gaeta", "after-the-thousand"] }
+    sections: ["010", "020", "040", "060"]
+    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone", "marsala"], "040": ["messina-and-the-king", "bronte-and-the-strait"], "060": ["the-marches", "capua-and-caprera", "gaeta", "after-the-thousand"] }
   - id: france-nice-savoy-1860
     family: france
     land: "Nice and Savoy, ceded by Piedmont-Sardinia to France."
@@ -174,8 +174,8 @@ zones:
     basis: "By provinces, as the Treaty of Turin names them (010.28). No claim gives the new frontier above Nice, so the zone keeps to France's frontier of today, and the text says nothing of the line."
     claims: ["010.28"]
     reconstruction: "true"
-    sections: ["010", "020"]
-    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone"] }
+    sections: ["010", "020", "040"]
+    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone", "marsala"], "040": ["messina-and-the-king"] }
   - id: papal-1860
     family: papal
     land: "The Papal States without the Romagna: the Marches, Umbria and Lazio with Rome."
@@ -183,8 +183,8 @@ zones:
     basis: "Inferred: the Romagna went with Emilia to Piedmont (010.27, which names Emilia and not its parts); the other edges are the frontiers of 1815."
     claims: ["010.27"]
     reconstruction: "true"
-    sections: ["010", "020", "060"]
-    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone"], "060": ["the-marches"] }
+    sections: ["010", "020", "040", "050", "060"]
+    pages: { "010": ["nice-and-savoy"], "020": ["quarto-to-talamone", "marsala"], "040": ["messina-and-the-king", "bronte-and-the-strait"], "050": ["naples"], "060": ["the-marches"] }
   # Sicily won, June to August 1860.
   - id: garibaldi-sicily-june-1860
     family: garibaldi
@@ -243,9 +243,9 @@ zones:
     pages: { "050": ["up-calabria"] }
   - id: garibaldi-south-1860
     family: garibaldi
-    land: "Sicily and the mainland from Calabria to Naples and the Volturno: the Calabrias, the Basilicata, Salerno and Naples."
+    land: "Sicily and the mainland from Calabria to Naples and the Volturno: the Calabrias, the Basilicata, Salerno, Naples, Apulia and the Abruzzi."
     years: "September to early November 1860"
-    basis: "Inferred: Naples and Salerno are Garibaldi's from 6 and 7 September (050.26, 050.27), he crosses the Basilicata (050.22), and his line runs on the Volturno (060.17). Apulia and the Abruzzi are named in no claim and are left out of every zone of these months."
+    basis: "Inferred: Naples and Salerno are Garibaldi's from 6 and 7 September (050.26, 050.27), he crosses the Basilicata (050.22), and his line runs on the Volturno (060.17). Apulia and the Abruzzi are in it too, by ruling of 3 Dec 2026: they rose against the king in these weeks (060.12 for the Abruzzi) and are no longer his, and land left bare between two coloured pages reads as no state. Their edge is the old frontier of the kingdom; how they are held is an estimate."
     claims: ["050.22", "050.26", "050.27", "060.17"]
     reconstruction: "true"
     sections: ["050", "060"]
@@ -254,7 +254,7 @@ zones:
     family: two-sicilies
     land: "The land Francis II still held behind the Volturno and the Garigliano: Capua, Gaeta and the north of the Terra di Lavoro, with the Molise."
     years: "September to early November 1860"
-    basis: "Inferred: the Bourbon army holds Capua and attacks from it (060.13, 060.18), the king's council sits at Gaeta (060.18), and loyalists rise round Isernia in the Molise (060.33). The line of the Volturno is sourced; the edge from it to the Molise is not. The Abruzzi, risen against the king (060.12), are left out."
+    basis: "Inferred: the Bourbon army holds Capua and attacks from it (060.13, 060.18), the king's council sits at Gaeta (060.18), and loyalists rise round Isernia in the Molise (060.33). The line of the Volturno is sourced; the edge from it to the Molise is not. The Abruzzi, risen against the king (060.12), are in garibaldi-south-1860."
     claims: ["060.12", "060.13", "060.17", "060.18", "060.33"]
     reconstruction: "true"
     sections: ["050", "060"]
@@ -303,7 +303,7 @@ zones:
     reconstruction: "true"
     sections: ["060"]
     pages: { "060": ["capua-and-caprera", "gaeta"] }
-notes: "The box holds every place of the story, from Savoy and the Valtellina to the south of Sicily and from Chambéry to the heel of Apulia, with Sardinia, Caprera and Corsica. The zones are clipped to Italy, France and the Vatican: France for Savoy and Nice, the Vatican as part of the Papal States. San Marino is left out of the land, so it shows as the separate republic it was. A state's zone is cut in stages, one zone for each stage, so each page shows one zone of each family and no zone is cut on a page where its cutter is not. Garibaldi's land has a family of its own, though he held it in Victor Emmanuel's name (040.8), since the story turns on the difference until 8 November 1860. The garibaldi-before-1859 page (1849) has no zones: no claim gives the borders of 1849, and its routes and markers carry it. Austria's lands outside Lombardy-Venetia (the Trentino, Trieste) are named in no claim and are left bare, as are Apulia and the Abruzzi from September to November 1860, where no claim says who held them. Tuscany and the Two Sicilies keep the colours they have in napoleonic-wars, plain and crossed; so do France, Austria, the Papal States, Parma and Piedmont-Sardinia, the last without its pattern there, since it is the largest zone of most pages. Britain keeps its colour and takes a hatch, which sets it apart from the plain red of Garibaldi's men. The story keeps no tally."
+notes: "The box holds every place of the story, from Savoy and the Valtellina to the south of Sicily and from Chambéry to the heel of Apulia, with Sardinia, Caprera and Corsica. The zones are clipped to Italy, France and the Vatican: France for Savoy and Nice, the Vatican as part of the Papal States. San Marino is left out of the land, so it shows as the separate republic it was. A state's zone is cut in stages, one zone for each stage, so each page shows one zone of each family and no zone is cut on a page where its cutter is not. Garibaldi's land has a family of its own, though he held it in Victor Emmanuel's name (040.8), since the story turns on the difference until 8 November 1860. The garibaldi-before-1859 page (1849) has no zones: no claim gives the borders of 1849, and its routes and markers carry it. Austria's lands outside Lombardy-Venetia (the Trentino, Trieste) are named in no claim and are left bare. Apulia and the Abruzzi are garibaldi-south-1860's from September to November 1860, by ruling of 3 Dec 2026. Tuscany and the Two Sicilies keep the colours they have in napoleonic-wars, plain and crossed; so do France, Austria, the Papal States, Parma and Piedmont-Sardinia, the last without its pattern there, since it is the largest zone of most pages. Britain keeps its colour and takes a hatch, which sets it apart from the plain red of Garibaldi's men. The story keeps no tally."
 read:
   "010": "0a36c23a9da98facd75b6e37b38c273258f3605366cefe03f4202230d4e24739"
   "020": "68b7ae6304b19cb16cb0173c92137872dbe62601dacd8ade84c8fd87f9b5de80"

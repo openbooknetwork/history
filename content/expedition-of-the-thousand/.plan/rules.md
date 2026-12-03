@@ -18,7 +18,8 @@ The rules every agent of this story follows, beyond `agents/`.
 
 ## Telling
 - **What is in doubt is said as doubt.** The numbers of each side, the part of British ships at Marsala,
-  Cavour's secret dealings and the killings at Bronte are told with the authors who give them.
+  Cavour's secret dealings and the killings at Bronte are told in a wording true for every account, or "by one
+  account". The text names no author and no book: the sources list names them.
 - **The legend is told as legend** where the sources part from it. The Garibaldini's defeat at Caiazzo is told.
 - **The meeting of 26 October was near Teano.** No page puts it at Teano itself. The dispute over the place
   (Teano, Caianello, Vairano) is told only where a source stronger than Wikipedia carries it.

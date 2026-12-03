@@ -113,7 +113,8 @@ const NORTH_OF_VOLTURNO = z.region(VOLTURNO, VEAST,
   z.est('a line through the Molise, Lazio and the sea: it only closes the land north of the Volturno', [end(VEAST), [14.60, 41.75], [13.60, 41.75], [13.60, 40.95], start(VOLTURNO)]));
 const CAPUA = z.town('Capua, the Bourbon fortress on the south bank of the Volturno, from which Ritucci attacks (060.13, 060.18)', [14.213, 41.106], 2);
 const TS_NORTH = z.diff(z.union(z.inter(z.union(CASERTA, BENEVENTO), NORTH_OF_VOLTURNO), CAPUA, MOLISE, NEAP_S), ENCLAVES);
-const GARIBALDI_SOUTH = z.union(SICILY, CALABRIA, BASILICATA, SALERNO, NAPOLI, z.diff(CASERTA, NORTH_OF_VOLTURNO, CAPUA));
+// Apulia and the Abruzzi (with the Neapolitan Sabina), risen against the king: Garibaldi's by ruling of 3 Dec 2026
+const GARIBALDI_SOUTH = z.union(SICILY, CALABRIA, BASILICATA, SALERNO, NAPOLI, z.diff(CASERTA, NORTH_OF_VOLTURNO, CAPUA), APULIA, ABRUZZI, NEAP_RIETI);
 const GAETA = z.town('Gaeta, its fortress and its promontory, where Francis II held out from 5 November 1860 to 13 February 1861 (060.42, 060.47, 060.49); the bounds of the besieged ground are no source\'s', [13.578, 41.213], 3);
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -198,8 +199,8 @@ z.zone('garibaldi-calabria-1860', { family: 'garibaldi', name: GD }, z.union(SIC
 z.zone('two-sicilies-calabria-lost-1860', { family: 'two-sicilies', name: TS }, z.diff(MAINLAND, CALABRIA), {
   inside: pick('rotonda', 'castelluccio', 'sapri', 'salerno', 'naples', 'bari'), outside: pick('reggio', 'monteleone', 'soveria', 'cosenza', 'messina', 'benevento', 'pontecorvo') });
 z.zone('garibaldi-south-1860', { family: 'garibaldi', name: GD }, GARIBALDI_SOUTH, {
-  inside: pick('palermo', 'reggio', 'cosenza', 'rotonda', 'sapri', 'salerno', 'naples', 'santa_maria', 'sant_angelo', 'caserta', 'maddaloni', 'castel_morrone'),
-  outside: pick('capua', 'caiazzo', 'amorosi', 'teano', 'sessa', 'gaeta', 'isernia', 'bari', 'foggia', 'pescara', 'avellino', 'benevento') });
+  inside: pick('palermo', 'reggio', 'cosenza', 'rotonda', 'sapri', 'salerno', 'naples', 'santa_maria', 'sant_angelo', 'caserta', 'maddaloni', 'castel_morrone', 'bari', 'foggia', 'pescara'),
+  outside: pick('capua', 'caiazzo', 'amorosi', 'teano', 'sessa', 'gaeta', 'isernia', 'avellino', 'benevento') });
 z.zone('two-sicilies-north-1860', { family: 'two-sicilies', name: TS }, TS_NORTH, {
   inside: pick('capua', 'caiazzo', 'amorosi', 'teano', 'sessa', 'gaeta', 'mola', 'fondi', 'sora', 'cassino', 'isernia', 'campobasso'),
   outside: pick('santa_maria', 'sant_angelo', 'caserta', 'maddaloni', 'castel_morrone', 'naples', 'benevento', 'pontecorvo', 'pescara', 'laquila', 'terracina', 'ceprano', 'foggia') });

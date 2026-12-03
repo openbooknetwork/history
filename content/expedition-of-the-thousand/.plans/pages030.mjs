@@ -93,7 +93,7 @@ const pages = [
     title: 'Into Palermo', date: '27–30 May 1860', when: '1860-05-27',
     bbox: [13.33, 38.05, 13.45, 38.135], battle: 'palermo-1860',
     zones: ['two-sicilies-1859'],
-    routes: ['thousand-1860-into-palermo', 'mechel-1860-into-palermo'],
+    routes: ['thousand-1860-into-palermo'],
     routeFiles: {
       // the foot-track from the pass down to the plain at Ciaculli, then the old roads of the plain by La Favara and
       // the Scaffa to the bridge and the gate, and the Via Garibaldi to the two piazzas; no source draws the line
@@ -101,25 +101,23 @@ const pages = [
         'Garibaldi and the Thousand come down from Gibilrossa into Palermo, 26–27 May 1860', 'garibaldi',
         [P.gibilrossa, [13.412, 38.074], P.ciaculli, [13.397, 38.092], P.favara, P.scaffa, P.ammiraglio,
           [13.374, 38.112], P.portaTermini, P.fieraVecchia, [13.364, 38.1155], P.pretoria]),
-      // the few hundred metres from the camp by the Botanical Garden to the gate and the Fiera Vecchia
-      'mechel-1860-into-palermo': route('mechel-1860-into-palermo',
-        "Von Mechel's column forces its way in by the Porta Termini, 30 May 1860", 'two-sicilies',
-        [P.botanical, [13.371, 38.113], P.portaTermini, P.fieraVecchia], { offset: 5 }),
+      // von Mechel's entry at the truce, the battle's end, is the arrow mechel-entry of palermo-the-truce
+      // (palermo-1860.mjs), not a route of this page
     },
     markers: {
       'ponte-dell-ammiraglio': { lnglat: P.ammiraglio, icon: 'landmark', color: 'garibaldi',
         label: "Ponte dell'Ammiraglio", image: 'ponte-dell-ammiraglio-bridge-0fb7ca',
-        note: 'The Thousand carry the bridge at dawn, 27 May 1860' },
+        note: 'Old bridge on the road into the city, 27 May 1860' },
       'porta-termini': { lnglat: P.portaTermini, icon: 'door-open', color: 'garibaldi', label: 'Porta Termini', rank: 2,
-        note: 'The Thousand break in at the gate, 27 May 1860' },
+        note: 'South-eastern gate on the road from Gibilrossa, May 1860' },
       'fiera-vecchia': { lnglat: P.fieraVecchia, icon: 'flag', color: 'garibaldi', label: 'Piazza Rivoluzione', rank: 1,
-        note: "Garibaldi's first halt, about 4 a.m., 27 May 1860" },
+        note: 'The old market square inside the gate, May 1860' },
       pretorio: { lnglat: P.pretoria, icon: 'flag', color: 'garibaldi', label: 'Piazza Pretoria',
-        note: "Garibaldi's headquarters, 27–30 May 1860" },
+        note: 'The city hall at the centre of Palermo, May 1860' },
       'royal-palace': { lnglat: P.royalPalace, icon: 'castle', color: 'two-sicilies', label: 'Royal Palace',
-        note: "Lanza's troops are held round it, 27–30 May 1860" },
+        note: "Ferdinando Lanza's headquarters in Palermo, May 1860" },
       castellammare: { lnglat: P.castellammare, icon: 'castle', color: 'two-sicilies', label: 'Castellammare fort',
-        note: 'The fort shells the town, 27–30 May 1860' },
+        note: 'The fort by the harbour, held by the garrison, May 1860' },
     },
     sources: [TREVELYAN, GARIBALDI, THAYER, FRANCI, MUNDY, KING] },
   { dir: '030-the-garrison-sails-away', id: 'the-garrison-sails-away',

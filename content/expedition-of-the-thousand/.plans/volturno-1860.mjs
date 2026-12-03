@@ -57,6 +57,7 @@ const turrCaserta = (name) => unit(G, 'infantry', -1000, 6500, 1300, 450, TO_CAP
 const SOURCES = {
   trevelyan: 'G. M. Trevelyan, Garibaldi and the Making of Italy (1911), ch. XII and XIII and appendix L.',
   king: 'Bolton King, A History of Italian Unity, vol. 2 (1899), ch. XXXII.',
+  britannica: 'Encyclopaedia Britannica, 11th ed. (1911), "Garibaldi, Giuseppe".',
 };
 const q = s => JSON.stringify(s);
 function page(dir, title, date, sources) {
@@ -136,7 +137,7 @@ writePlan(page('022-volturno-the-hills', 'The Volturno: Sant\'Angelo, Castel Mor
 });
 
 // --- 3. the counterstroke: the last reserves go in, and the Bourbons fall back into Capua ---
-writePlan(page('023-volturno-the-counterstroke', 'The Volturno: the counterstroke', '1 October 1860, afternoon', ['trevelyan', 'king']), {
+writePlan(page('023-volturno-the-counterstroke', 'The Volturno: the counterstroke', '1 October 1860, afternoon', ['trevelyan', 'king', 'britannica']), {
   bbox,
   emblem: {
     water,

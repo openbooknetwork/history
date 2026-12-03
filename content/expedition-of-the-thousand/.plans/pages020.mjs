@@ -60,7 +60,7 @@ const pages = [
       quarto: { lnglat: P.quarto, icon: 'ship', color: 'garibaldi', label: 'Quarto dei Mille', rank: 2,
         note: 'The Thousand board two steamers at dawn, 6 May 1860' },
       talamone: { lnglat: P.talamone, icon: 'anchor', color: 'garibaldi', label: 'Talamone', rank: 2,
-        image: 'talamone-fortress-e529bd', note: 'The two steamers lie at anchor here, 7–9 May 1860' },
+        image: 'talamone-fortress', note: 'The two steamers lie at anchor here, 7–9 May 1860' },
       orbetello: { lnglat: P.orbetello, icon: 'castle', color: 'piedmont-sardinia', label: 'Orbetello',
         note: 'Its stores give the Thousand arms and cannon, 7–8 May 1860' },
       'porto-santo-stefano': { lnglat: P.santoStefano, icon: 'anchor', color: 'garibaldi',
@@ -69,7 +69,7 @@ const pages = [
   { dir: '020-marsala', id: 'marsala',
     title: 'The Landing at Marsala', date: '11 May 1860', when: '1860-05-11',
     bbox: [8.0, 36.9, 14.2, 43.2],
-    zones: ['piedmont-1860', 'two-sicilies-1859'],
+    zones: ['piedmont-1860', 'two-sicilies-1859', 'papal-1860', 'austria-venetia-1859', 'france-nice-savoy-1860'],
     routes: ['thousand-1860-voyage', 'britain-1860-argus-intrepid'],
     routeFiles: {
       // straight from Porto Santo Stefano to Marettimo, the island the ships steered for, east of it and round
@@ -84,7 +84,7 @@ const pages = [
           [12.43, 38.0], [12.4, 37.88], [12.39, 37.81], P.marsala], { offset: 5 }),
     },
     markers: {
-      marsala: { lnglat: P.marsala, icon: 'ship', color: 'garibaldi', label: 'Marsala', image: 'marsala-harbour-b3ff4c',
+      marsala: { lnglat: P.marsala, icon: 'ship', color: 'garibaldi', label: 'Marsala', image: 'marsala-harbour',
         note: 'The Thousand land in the harbour, 11 May 1860' },
     } },
   { dir: '030-salemi', id: 'salemi',
@@ -103,7 +103,7 @@ const pages = [
     },
     markers: {
       salemi: { lnglat: P.salemi, icon: 'landmark', color: 'garibaldi', label: 'Salemi', rank: 2,
-        image: 'salemi-hill-town-e611f7', note: 'Garibaldi takes the dictatorship of Sicily, 14 May 1860' },
+        image: 'salemi-hill-town', note: 'Garibaldi takes the dictatorship of Sicily, 14 May 1860' },
       'calatafimi-landi': { lnglat: P.calatafimi, icon: 'flag', color: 'two-sicilies', label: 'Calatafimi',
         note: "Francesco Landi's column waits here, 13–15 May 1860" },
     } },
@@ -111,15 +111,13 @@ const pages = [
     title: 'Calatafimi', date: '15 May 1860', when: '1860-05-15',
     bbox: [12.76, 37.84, 12.92, 37.94], battle: 'calatafimi-1860',
     zones: ['two-sicilies-1859'],
-    routes: ['thousand-1860-vita', 'landi-1860-retreat'],
+    routes: ['thousand-1860-vita'],
     routeFiles: {
       // the high road from Salemi to Vita, on beyond it where the guns were left, and up the hill (020.23); the road
       // is not drawn from a source. The day is disputed, so the route carries no date
       'thousand-1860-vita': route('The Thousand march from Salemi by Vita to the Pietralunga',
         'garibaldi', [P.salemi, [12.812, 37.845], P.vita, [12.834, 37.874], P.pietralunga]),
-      // the first stretch of the retreat, out of the frame toward Alcamo on the road to Palermo (020.30)
-      'landi-1860-retreat': route("Francesco Landi's column falls back from Calatafimi toward Palermo, night of 15–16 May 1860",
-        'two-sicilies', [P.calatafimi, [12.9, 37.94], P.alcamo]),
+      // Landi's retreat after the battle is drawn on the last phase page, calatafimi-the-summit, by calatafimi-1860.mjs
     },
     markers: {
       vita: { lnglat: P.vita, icon: 'house', color: 'garibaldi', label: 'Vita',
@@ -127,9 +125,9 @@ const pages = [
       pietralunga: { lnglat: P.pietralunga, icon: 'mountain', color: 'garibaldi', label: 'Pietralunga',
         note: 'The Thousand draw up on its top, morning of 15 May 1860' },
       'pianto-romano': { lnglat: P.pianto, icon: 'mountain', color: 'two-sicilies', label: 'Pianto Romano', rank: 2,
-        image: 'pianto-romano-ossuary-38bcdf', note: 'The Thousand take the hill with the bayonet, 15 May 1860' },
+        image: 'pianto-romano-ossuary', note: "Major Sforza's Bourbon Cacciatori hold it, 15 May 1860" },
       calatafimi: { lnglat: P.calatafimi, icon: 'castle', color: 'two-sicilies', label: 'Calatafimi',
-        note: 'Francesco Landi leaves it for Palermo, night of 15 May 1860' },
+        note: "Francesco Landi's column holds the town, 13–15 May 1860" },
     } },
 ];
 

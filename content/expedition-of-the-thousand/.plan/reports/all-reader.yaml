@@ -1,0 +1,33 @@
+step: build
+task: read-story
+status: pass
+round: 4
+fixed:
+  maps: 0
+  texts: 0
+  images: 0
+  battle: 0
+sent_back:
+  maps: 0
+  texts: 0
+  images: 0
+  battle: 0
+read_this_round:
+  - "030 palermo phase pages: the squadre are glossed and Lanza is named in full on each page; no spoiler, no step
+    back."
+  - "060 the-volturno: the clause on Garibaldi's deputy in Sicily is reworded and its date dropped; it reads clearly."
+plan_faults:
+  - "060: the-marches runs to the fall of Ancona on 29 September, then the-volturno steps back to
+    19 September. Two threads told one after the other."
+  - "010: italy-in-1859 (January 1859) ends with Ferdinand II's death on 22 May 1859, and the-war-of-1859
+    then starts on 23 April. Francis II's accession would sit better in the war page's time."
+  - "040: messina-and-the-king steps back to 14 and 22 July after milazzo has told 25 July; the threads
+    of the King's letters and of the field run one after the other."
+minor_left_unsent:
+  - "040 bronte-and-the-strait: \"(at the time Golfo degli Aranci)\" where names.md asks for \"(then ...)\";
+    \"Garibaldi's own response\" to Bronte is named but never told. Passed in earlier rounds, so it stands."
+  - "010 nice-and-savoy: Tuscany and Emilia vote to join Piedmont, but no page tells that their rulers fled in
+    1859, and Emilia is never introduced. Passed in earlier rounds, so it stands."
+process:
+  - "The earlier process notes of round 2 stand: image ids in texts and marker generators bypass the
+    index, and lead-page marker notes that tell the battle need a check."

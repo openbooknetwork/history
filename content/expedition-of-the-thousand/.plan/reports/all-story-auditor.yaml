@@ -1,0 +1,155 @@
+- step: story
+  task: audit
+  status: faults
+  changed_files: []
+  faults: [030-story-auditor-1, 030-story-auditor-2, 030-story-auditor-3, 030-story-auditor-4, 030-story-auditor-5, 030-story-auditor-6, 050-story-auditor-1, 050-story-auditor-2, 060-story-auditor-1, 060-story-auditor-2, story-story-auditor-1]
+  unresolved:
+    - "Story rule vs book rule: rules.md says the numbers, Marsala, Cavour and the Bronte killings are 'told with the authors who give them', and the story-auditor definition says a disputed or single figure names its author, but agents/text.md bans historians in the body. The texts follow text.md ('by one count'). Proposed: rules.md and the definition follow text.md, and author names stay on the cards and in the plans."
+    - "Apulia and the Abruzzi have no zone from naples to near-teano (map-design.yaml: 'named in no claim'), so they show as bare land while naples says Francis II 'keeps Gaeta and the land to the north'. Proposed: leave as is unless a source read gives who held them in September-October 1860."
+    - "050-map-auditor-1 (Sapri stretch of the route drawn on land, naples) is still open from an earlier round."
+    - "Store: none. harita check printed ok and harita build --strict passed with the store complete."
+  stale: []
+- step: story
+  task: audit
+  status: blocked
+  changed_files: []
+  faults: []
+  unresolved: []
+  stale: []
+  note: >-
+    audit-story-f7209041 not started. Its check batch 0162131b waits on producers that other batches hold:
+    draw-maps (010-060), build-battle (calatafimi, palermo, volturno) and write-texts (010-060) are still
+    claimed. draw-zones and find-images (010-060) completed. Dispatch the story-auditor again once those finish.
+- step: story
+  task: audit-story-f7209041
+  round: 1
+  status: faults
+  changed_files:
+    - pages/030-palermo/020-into-palermo/text/en.md
+    - pages/030-palermo/021-palermo-the-descent/text/en.md
+    - pages/030-palermo/023-palermo-the-city-rises/text/en.md
+    - pages/030-palermo/024-palermo-the-truce/text/en.md
+    - pages/030-palermo/030-the-garrison-sails-away/text/en.md
+    - pages/050-across-the-strait/010-the-crossing/text/en.md
+    - shared/battles/castelfidardo-1860/battle.yaml
+    - shared/battles/gaeta-1860/battle.yaml
+  counts:
+    fixed: {texts 030: 5, texts 050: 1, texts 060: 2}
+    sent_back: {images 040: 1, images 060: 1}
+  plan_faults:
+    - file: .plan/map-design.yaml, .plan/020-the-thousand/map.yaml, .plan/040-sicily-won/map.yaml
+      wrong: "papal-1860 is given to no page between quarto-to-talamone and the-marches, so the Papal States show blank on marsala, reinforcements, messina-and-the-king and bronte-and-the-strait, whose frames take them in; messina-and-the-king also lacks austria-venetia-1859 and france-nice-savoy-1860 (Venetia and Nice and Savoy blank). I added the zones in the page generators, but the maps check holds each page to the zones of its section's map.yaml, so I reverted. Proposed: add these zones to those pages in map-design.yaml and the two map.yaml, then the cartographers run their generators."
+      against: "agents/pages.md and the audit rule: land a state holds on the pages either side is not left blank; papal-1860 years 'March to September 1860'."
+    - file: story.yaml (families)
+      wrong: "austria #d4a017 and piedmont-sardinia #7d8a2e: the strict build warns they look alike on italy-in-1859 (colour distance 28), where they share a border. Readable in my phone captures in both themes, but close. tuscany also shares #00897b with two-sicilies, told apart by the cross pattern only."
+      against: "harita build --strict warning."
+    - file: .plan/map-design.yaml
+      wrong: "Apulia and the Abruzzi have no zone on naples, the-marches, the-volturno and near-teano, though the pages either side colour them. The design leaves them out as named in no claim (evidence.md: unknown is left out). Proposed: leave as is unless a source gives who held them in September and October 1860."
+      against: "audit rule on blank land between pages; evidence.md on unknown basis."
+    - file: .plan/rules.md
+      wrong: "'told with the authors who give them' clashes with agents/text.md, which bans historians in the body. The texts follow text.md, and the cards name the authors. text.md holds."
+      against: "agents/text.md, Who says it."
+  unresolved:
+    - "Varese: 23, 25 or 26 May 1859 (010.18); told as 'in late May' on the-war-of-1859."
+    - "Anita's death place, Mandriole or the valli di Comacchio (010.10); garibaldi-before-1859."
+    - "Villafranca: 9 or 11 July 1859 (010.26); 'a few days later' on the-war-of-1859."
+    - "Whether the British ships delayed the Bourbon fire at Marsala (020.11); marsala."
+    - "Strengths and losses at Calatafimi, Palermo, Milazzo, the Volturno and Castelfidardo; told as ranges on their pages and by author on the cards."
+    - "The executions at Bronte: six, thirty-two or a few (040.37); bronte-and-the-strait."
+    - "The place and day of the meeting near Teano (060.37); near-teano."
+    - "Whether the Bersaglieri fought on 1 October (060.31); the-volturno."
+    - "Store: none. harita check printed ok and harita build --strict passed with the store complete."
+  stale: []
+- step: story
+  task: audit-story-f7209041
+  round: 2
+  status: pass
+  changed_files: []
+  faults: []
+  counts:
+    fixed: {}
+    sent_back: {}
+  checked:
+    - "images 040: messina-citadel-view-266b94 caption now gives 'Venice, 1690'. Passes."
+    - "images 060: lamoriciere-portrait-38cfc9 caption now says 'undated 19th-century steel engraving'. Passes."
+    - "texts 060: my round-1 card fixes stand. Gaeta casualties gained 'a figure he doubts', which 060.65 carries."
+    - "texts 030: 030-story-auditor-1 fixed by the section reviewer (the 27 May clause on the-feint-and-the-pass)."
+    - "battle palermo-1860: changed only by my typed text fixes of round 1."
+  plan_faults: "As in round 1: papal-1860 and two other zones missing from section 020 and 040 pages; austria and
+    piedmont-sardinia colours too close (the strict build still warns); Apulia and the Abruzzi left blank;
+    rules.md against agents/text.md."
+  unresolved:
+    - "As in round 1, the open questions of the sources, each with its page."
+    - "050-story-auditor-2 (Giardini-Naxos form on the-crossing) is still open; it is taste, and a round 2 adds no new failure for it."
+    - "Store: this round ran harita build --strict with --no-store from the start, as agents/cloud.md says, and it passed. harita check printed ok."
+  stale: []
+- step: story
+  task: audit-story-f7209041
+  round: 3
+  status: pass
+  changed_files:
+    - .plans/zones.mjs
+    - shared/zones/garibaldi-south-1860.geojson
+    - .plan/ground.yaml
+    - pages/060-the-volturno/020-the-volturno/text/en.md
+    - pages/030-palermo/021-palermo-the-descent/text/en.md
+    - pages/030-palermo/022-palermo-the-bridge-and-the-gate/text/en.md
+    - pages/030-palermo/023-palermo-the-city-rises/text/en.md
+    - pages/030-palermo/024-palermo-the-truce/text/en.md
+    - pages/020-the-thousand/043-calatafimi-the-terraces/text/en.md
+  counts:
+    fixed: {zones: 1, texts 060: 1, battle palermo-1860: 4, battle calatafimi-1860: 1}
+    sent_back: {}
+  checked:
+    - "Calatafimi lead page now stops before the fighting; its new sentences (Garibaldi's silence on 14 May, the
+      probable resolve to fight, Landi's order to fall back and his three columns) are in Trevelyan ch. XIV and the
+      Landi DBI. The summit's bribery line rests on 020.33."
+    - "Volturno counterstroke: Bersaglieri dispute (060.31) and losses (060.30) as the claims give them."
+    - "New images: calatafimi-field, sicilian-insurgents, palermo-barricades 7aca0c; each caption gives what and when."
+  plan_faults:
+    - file: .plan/map-design.yaml (garibaldi-south-1860, two-sicilies-north-1860)
+      wrong: "The provinces of Avellino and Benevento (Principato Ultra) are in neither zone, so they show as a
+        bare patch on naples, the-marches, the-volturno and near-teano, between Garibaldi's land and the king's."
+      against: "Ruling of 3 Dec 2026, no blank land between coloured pages; the pages either side colour them."
+      proposed: "Give them to garibaldi-south-1860, as Apulia; the map keeper adds AVELLINO and the rest of
+        BENEVENTO to GARIBALDI_SOUTH in zones.mjs."
+    - file: .plan/050-across-the-strait/map.yaml, .plan/060-the-volturno/map.yaml
+      wrong: "The 'bare' lines for Apulia and the Abruzzi say to remove them once the zone is redrawn; it now is."
+      against: "Ruling of 3 Dec 2026."
+    - file: .plan/060-the-volturno, .plan/010-italy-divided, .plan/040-sicily-won (section plans)
+      wrong: "The reader's three order faults stand: the-marches runs to 29 September before the-volturno goes back
+        to 19 September; italy-in-1859 ends on 22 May 1859 before the-war-of-1859 starts on 23 April;
+        messina-and-the-king goes back to 14 and 22 July after milazzo."
+      against: "audit_story.md, Order: the dates run forward."
+  process:
+    - "A second time, an edit for cohesion across phase pages dropped the glosses a page needs on its own (Lanza,
+      Tüköry, squadre, Sant'Anna). Proposed: rules_lint checks that each page explains the Italian words of
+      names.yaml and gives a name's full form once."
+  unresolved:
+    - "As in rounds 1 and 2, each open question of the sources, with its page."
+    - "Store: harita build --strict failed only on 9 images the store lacks (calatafimi-field, palermo-barricades
+      7aca0c, sicilian-insurgents, ...); not uploaded yet. It passed with --no-store. harita check printed ok."
+  stale: []
+- step: story
+  task: audit-story-f7209041
+  round: 4
+  status: pass
+  changed_files: []
+  faults: []
+  counts:
+    fixed: {}
+    sent_back: {}
+  checked:
+    - "texts 060, the-volturno: my round-3 fix was reworded to \"His deputy there leads that call, and Garibaldi
+      replaces him with a man more opposed to Cavour, the head of Piedmont's government\". It keeps the source's
+      sense (Trevelyan: Depretis led the call for annexation, Mordini was more opposed to Cavour) and drops the
+      17 September date. Passes. Captured at phone size in both themes."
+  plan_faults: "As in round 3: Avellino and Benevento left bare on naples to near-teano; the 'bare' lines of the
+    050 and 060 map.yaml are out of date; the reader's three order faults (the-marches before the-volturno,
+    italy-in-1859 before the-war-of-1859, messina-and-the-king after milazzo); austria and piedmont-sardinia
+    colours close."
+  unresolved:
+    - "As in rounds 1 to 3, each open question of the sources, with its page."
+    - "Store: harita build --strict failed only on 9 images the store lacks (calatafimi-field, palermo-barricades
+      7aca0c, sicilian-insurgents, ...): not uploaded yet. It passed with --no-store. harita check printed ok."
+  stale: []

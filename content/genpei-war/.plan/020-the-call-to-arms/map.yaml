@@ -1,0 +1,181 @@
+# The cartographer and the map auditor read this file. By page id.
+the-princes-call:
+  bbox: [134.95, 34.55, 136.05, 35.15]
+  zones: [taira-1179]
+  routes:
+    - id: mochihito-1180-flight
+      family: minamoto
+      stations: [Mii-dera, Uji, Kōmyōzan]
+      passage: "Murdoch, ch. XI, the flight from Miidera to Uji; Heike IV, The Fight at the Bridge and The Fate of the Prince"
+      basis: reconstruction
+      why: >-
+        The sources give the stations: Mii-dera, the bridge of Uji, and Kōmyōzan on the road to Nara where the
+        prince was cut down. The road between them is inferred; the line runs south from Mii-dera, east of Kyoto,
+        to Uji and on toward Nara, and stops at Kōmyōzan.
+    - id: court-1180-to-fukuhara
+      family: court
+      stations: [Kyoto, Fukuhara]
+      passage: "Heike V, The Change of Capital; Brinkley, ch. XXIV"
+      basis: reconstruction
+      why: >-
+        The sources give the two ends, Kyoto and Fukuhara, and no road between; the line follows the shore of
+        Settsu west from the capital.
+  markers:
+    heian-kyo-1180:
+      name: Kyoto
+      what: "The plot is found out and the prince flees, May 1180"
+      basis: sourced
+    miidera-1180:
+      name: Mii-dera
+      what: "Mochihito and Yorimasa take refuge here, May 1180"
+      basis: sourced
+    byodo-in-1180:
+      name: Byōdō-in
+      what: "Yorimasa takes his own life here, May – June 1180"
+      basis: sourced
+    fukuhara-1180:
+      name: Fukuhara
+      what: "Kiyomori moves the court here, June 1180"
+      basis: sourced
+  unmarked:
+    Nara: "where the prince and Yorimasa were riding; marked on the page nara-burns for its own event"
+    Kōmyōzan: "the end of the prince's route; the sources place it only on the road to Nara"
+    Mount Hiei: "Enryaku-ji refused its help; the text only names it"
+    Uji: "the battle card uji-1180 stands on the bridge, a few hundred metres from the Byōdō-in"
+
+ishibashiyama:
+  bbox: [138.75, 34.75, 140.45, 35.95]
+  zones: [taira-1179, kamakura-1180]
+  bare:
+    yoshinaka-1180: "Yoshinaka rises in Shinano after this page's date; his zone stands from the-fuji-river on"
+  routes:
+    - id: yoritomo-1180-round-the-bay
+      family: minamoto
+      stations: [Hiru-ga-kojima, Ishibashiyama, Cape Manazuru, Awa, Kazusa, Shimōsa, Sumida River, Musashi, Kamakura]
+      passage: "Murdoch, ch. XII, from the rising in Izu to Kamakura; Brinkley, ch. XXV"
+      basis: reconstruction
+      why: >-
+        The sources give each station: the rising in Izu, the battle at Ishibashiyama, the crossing from Manazuru
+        to Awa, and the march through Kazusa, Shimōsa and Musashi, across the Sumida, to Kamakura. The roads
+        between them are inferred: the line keeps to the shore of the bay, and the hiding in the Hakone hills
+        after Ishibashiyama is not drawn.
+  markers:
+    hiru-ga-kojima:
+      name: Hiru-ga-kojima
+      what: "Yoritomo's place of exile; the summons reaches him, 1180"
+      basis: sourced
+    yamaki-manor:
+      name: Yamaki
+      what: "The Hōjō burn the Taira deputy's manor, September 1180"
+      basis: sourced
+      rank: 1
+    cape-manazuru:
+      name: Cape Manazuru
+      what: "Yoritomo escapes by sea to Awa, September 1180"
+      basis: sourced
+    awa-boso-1180:
+      name: Awa
+      what: "Yoritomo lands and gathers the east, September 1180"
+      basis: reconstruction
+      why: "The sources name the province and not the landing place; the marker stands on Awa's shore of the bay."
+    kamakura-1180:
+      name: Kamakura
+      what: "Yoritomo makes his headquarters here, autumn 1180"
+      basis: sourced
+  unmarked:
+    Ishibashiyama: "the battle card ishibashiyama-1180 stands on it"
+    Hakone: "the hills where Yoritomo hid; the text only names them"
+    Sugiyama: "his hiding place in the Hakone hills; the text only names it"
+    Sumida River: "a station of Yoritomo's route, where the Kantō warriors joined him"
+
+the-fuji-river:
+  bbox: [135.6, 34.6, 140.2, 36.9]
+  zones: [taira-1179, kamakura-1180, yoshinaka-1180]
+  routes:
+    - id: koremori-1180-east
+      family: taira
+      stations: [Kyoto, Fuji River]
+      passage: "Heike V, Fujikawa; Murdoch, ch. XII"
+      basis: reconstruction
+      why: >-
+        The sources give the start, the capital, and the end, the right bank of the Fuji River, and no stations
+        between; the line follows the coast road of the Tōkaidō east.
+    - id: takeda-1180-suruga
+      family: minamoto
+      stations: [Kai, Suruga, Fuji River]
+      passage: "Murdoch, ch. XII, the Takeda overrun Suruga"
+      basis: reconstruction
+      why: >-
+        Murdoch gives the Takeda of Kai overrunning Suruga and meeting the Taira at the Fuji River; the road down
+        from Kai is inferred along the valley of the Fuji.
+    - id: yoritomo-1180-ashigara
+      family: minamoto
+      stations: [Kamakura, Ashigara pass, Fuji River]
+      passage: "Murdoch, ch. XII, the march across the Ashigara Pass"
+      basis: sourced
+    - id: yoshinaka-1180-kozuke
+      family: yoshinaka
+      stations: [Kiso, Shinano, Kōzuke]
+      passage: "Murdoch, ch. XII, Yoshinaka's campaign of 1180"
+      basis: reconstruction
+      why: >-
+        Murdoch gives Yoshinaka beating the Taira governor of Shinano and pushing into Kōzuke; no source read
+        names where he met the governor, so the line runs from Kiso across Shinano to the border of Kōzuke.
+  markers:
+    kai-1180:
+      name: Kai
+      what: "The Takeda of Kai join the Minamoto, autumn 1180"
+      basis: sourced
+    kiso-1180:
+      name: Kiso
+      what: "Yoshinaka rises against the Taira, 1180"
+      basis: reconstruction
+      why: "The sources say he was raised in Kiso and rose in Shinano; the place he raised his men is not named."
+  unmarked:
+    Fuji River: "the battle card fujigawa-1180 stands on it"
+    Kamakura: "the start and end of Yoritomo's route; marked on the page before"
+    Suruga: "a station of the Takeda route, which the text names"
+    Ashigara pass: "a station of Yoritomo's route, which the text names"
+    Hitachi: "the Satake of Hitachi are why Yoritomo turned back; the text only names them"
+    Kōzuke: "the end of Yoshinaka's route; the yoshinaka-1180 zone covers it"
+
+nara-burns:
+  bbox: [135.05, 34.5, 136.0, 35.1]
+  zones: [taira-1179, kamakura-1180, yoshinaka-1180]
+  routes:
+    - id: court-1180-to-kyoto
+      family: court
+      stations: [Fukuhara, Kyoto]
+      passage: "Heike V, The Return to the Capital; Murdoch, ch. XI"
+      basis: reconstruction
+      why: "The sources give the two ends and no road; the line follows the shore of Settsu east to the capital."
+    - id: shigehira-1181-nara
+      family: taira
+      stations: [Kyoto, Narasaka, Nara]
+      passage: "Heike V, The Burning of Nara"
+      basis: reconstruction
+      why: >-
+        The Heike gives the monks' lines at Narasaka and Hannya-ji on the road into Nara from the north; the road
+        from the capital to Narasaka is inferred.
+  markers:
+    kyoto-return-1180:
+      name: Kyoto
+      what: "The court comes back from Fukuhara, December 1180"
+      basis: sourced
+    narasaka-1181:
+      name: Narasaka
+      what: "The monks' lines fall to Shigehira, winter 1180–81"
+      basis: sourced
+    todai-ji-1181:
+      name: Tōdai-ji
+      what: "The Great Buddha Hall burns, winter 1180–81"
+      basis: sourced
+      rank: 1
+    kofuku-ji-1181:
+      name: Kōfuku-ji
+      what: "The temple burns with Tōdai-ji, winter 1180–81"
+      basis: sourced
+  unmarked:
+    Fukuhara: "the start of the court's route back; marked on the page the-princes-call"
+    Hannya-ji: "the monks' second line, beside Narasaka; the text only names it"
+    Nara: "the city of the two temples, which are marked"

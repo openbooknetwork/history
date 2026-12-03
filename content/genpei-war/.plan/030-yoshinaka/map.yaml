@@ -1,0 +1,211 @@
+kiyomori-dies:
+  bbox: [134.8, 34.3, 140.4, 38.3]
+  zones: [taira-1181, kamakura-1180, yoshinaka-1180]
+  routes:
+    - id: taira-1181-sunomata
+      family: taira
+      stations: [Kyoto, Sunomata River]
+      passage: "Sadler, Heike vols. VI-VIII: 'the Heike chiefs determined to set out against them … marched against Owari'"
+      basis: reconstruction
+      why: >-
+        The Heike gives the start and the end, the capital and the camp across the Owari (Sunomata) river, and no
+        road between. The line follows the road east by Ōmi and Mino, inferred from the two ends.
+    - id: minamoto-1181-yahagi
+      family: minamoto
+      stations: [Sunomata River, Yahagi River]
+      passage: "Sadler, Heike vols. VI-VIII: 'Yukiie fled to the province of Mikawa where he destroyed the bridge over the Yahagigawa'"
+      basis: sourced
+    - id: taira-1182-yokotagawara
+      family: taira
+      stations: [Echigo, Yokotagawara]
+      passage: "Sadler, Heike vols. VI-VIII: 'Jo-no-Shiro … went forth to the province of Shinano to attack Kiso … pitched his camp at Yokotagawara'"
+      basis: reconstruction
+      why: >-
+        The Heike gives the Jō march from Echigo to Yokotagawara and no road. The line runs from the Echigo plain
+        south up the valley of the Chikuma (Shinano) River, the way between the two, inferred from the ends.
+  markers:
+    heian-kyo-1181:
+      name: Kyoto
+      what: "Kiyomori dies here, March 1181; the famine strikes"
+      basis: sourced
+    yokotagawara:
+      name: Yokotagawara
+      what: "Yoshinaka destroys the Jō army of Echigo"
+      basis: sourced
+    echigo-1181:
+      name: Echigo
+      what: "the Jō's province, which Yoshinaka overruns"
+      basis: reconstruction
+      why: >-
+        A province, not a place: the icon stands on the Echigo plain near today's Niigata, inferred as the
+        heart of the province.
+    shinano-1181:
+      name: Shinano
+      what: "Yoshinaka's province, his base in the war"
+      basis: reconstruction
+      why: >-
+        A province, not a place: the icon stands in the Kiso valley, where Yoshinaka was raised (names.yaml,
+        020.33), as the seat of his power.
+  unmarked:
+    Owari: "the province of the Taira camp; the battle card stands on the river at its border"
+    Mino: "named for the border the river makes; the card marks the river"
+    Mikawa: "named only for Yukiie's flight; the route ends at the Yahagi River"
+    Aizu: "named only as a home of the Jō army's men"
+    Dewa: "named only as a home of the Jō army's men"
+  bare:
+    yoshinaka-1183: "the zone of his hold in 1183, two years after this page; this page marks Shinano and Echigo instead"
+the-army-of-the-north:
+  bbox: [134.8, 34.6, 140.4, 38.0]
+  zones: [taira-1181, kamakura-1180, yoshinaka-1183]
+  routes:
+    - id: minamoto-1183-shinano
+      family: minamoto
+      stations: [Kamakura, Shinano]
+      passage: "Brinkley, ch. XXV: 'Early in the year 1183, Yoritomo sent a force into Shinano'"
+      basis: reconstruction
+      why: >-
+        The sources give the army's goal, Shinano, and no road; the line runs from Kamakura by Kai into Shinano,
+        inferred from the two ends.
+    - id: taira-1183-north
+      family: taira
+      stations: [Kyoto, Hiuchi]
+      passage: "Sadler, Heike vols. VI-VIII: 'on the seventeenth day of the fourth month they left Kyoto for the north'; Murdoch, The Fall of the Taira: 'was poured into Echizen'"
+      basis: reconstruction
+      why: >-
+        The army went up the Hokurikudō (claim 030.17). The line follows that highway's course, up the west shore
+        of Lake Biwa and over into Echizen to Hiuchi; the sources name no station between.
+  markers:
+    heian-kyo-spring-1183:
+      name: Kyoto
+      what: "the Taira army leaves for the north, spring 1183"
+      basis: sourced
+    hiuchi:
+      name: Hiuchi
+      what: "Yoshinaka's fortress, taken by the Taira, spring 1183"
+      basis: sourced
+    shinano-1183:
+      name: Shinano
+      what: "Yoshinaka and Yoritomo make peace, 1183"
+      basis: reconstruction
+      why: >-
+        A province, not a place: the sources give Shinano and no site for the peace. The icon stands in the
+        Kiso valley, Yoshinaka's home.
+    kamakura-hostage-1183:
+      name: Kamakura
+      what: "Yoshinaka's son is sent here as a hostage, 1183"
+      basis: sourced
+  unmarked:
+    Echigo: "Yoshinaka draws back into it; the zone shows it"
+    Echizen: "the province of Hiuchi; the zone and the Hiuchi marker show it"
+    Kaga: "named only for Yukiie's retreat; the zone shows it"
+    Noto: "named only for Yukiie's retreat; the zone shows it"
+kurikara:
+  bbox: [135.6, 34.9, 137.7, 37.1]
+  zones: [taira-1181, yoshinaka-1183]
+  routes:
+    - id: taira-1183-tonamiyama
+      family: taira
+      stations: [Hiuchi, Shinohara, Tonamiyama]
+      passage: "Sadler, Heike vols. VI-VIII: 'eighth day of the fifth month the Heike reached Shinohara in the province of Kaga … they set out towards Tonamiyama, at the boundary of Kaga and Etchu'"
+      basis: reconstruction
+      why: >-
+        The passage gives Shinohara and Tonamiyama in that order. Hiuchi is not in it: the line starts there
+        because the army had taken the fortress before it marched on (claim 030.19).
+    - id: yoshinaka-1183-hannyu
+      family: yoshinaka
+      stations: [Echigo, Hannyu]
+      passage: "Sadler, Heike vols. VI-VIII: 'Kiso Yoshinaka was at Kofu in Echigo, [3] but when he heard of this he marched on Tonamiyama … crossed over the Oyabe and marched to Hannyu a little to the north of Tonamiyama'"
+      basis: reconstruction
+      why: >-
+        The Heike gives the start in Echigo and the end at Hannyu. The line follows the coast road of the
+        Hokurikudō through Etchū, the way between them, inferred from the ends.
+    - id: yoshinaka-1183-shinohara
+      family: yoshinaka
+      stations: [Tonamiyama, Shinohara]
+      passage: "Sadler, Heike vols. VI-VIII: 'Now the Heike had retreated to Shinohara in the province of Kaga'"
+      basis: sourced
+    - id: taira-1183-seta
+      family: taira
+      stations: [Shinohara, Seta]
+      passage: "Murdoch, The Fall of the Taira: 'were simply hunted along the road all the way to Seta'"
+      basis: reconstruction
+      why: >-
+        Murdoch gives the flight's end at Seta and 'the road'; the line follows the Hokurikudō back by Echizen and
+        the west shore of Lake Biwa, the way the army came.
+  markers:
+    tonamiyama:
+      name: Tonamiyama
+      what: "the Taira army rests on the heights, then breaks by night"
+      basis: sourced
+    shinohara:
+      name: Shinohara
+      what: "Yoshinaka beats the Taira again; Sanemori dies"
+      basis: sourced
+      rank: 1
+  unmarked:
+    Kurikara: "the battle card stands on the pass, which the text links"
+    Kurosaka: "a detail of the battle, a few kilometres from the pass"
+    Shiboyama: "a side fight on the Noto border, told in a clause"
+    Seta: "named as the end of the flight; the route ends there"
+    Hiuchi: "the start of the Taira march, shown on the page before"
+the-taira-leave-the-capital:
+  bbox: [129.8, 32.9, 136.4, 36.0]
+  zones: [taira-1183, yoshinaka-1183]
+  bare:
+    kamakura-autumn-1183: "the frame takes in the eastern zone only at its edge; Yoritomo has no part in this page's events"
+  routes:
+    - id: taira-1183-west
+      family: taira
+      stations: [Kyoto, Fukuhara, Dazaifu, Yashima]
+      passage: "Sadler, Heike vols. VI-VIII: 'after setting fire to the Palace of Fukuhara, they escorted His Majesty to his ship'; Brinkley, ch. XXV: 'embarked for the Dazai-fu in Chikuzen'; Genpei War article: 'moved their Court to Yashima'"
+      basis: reconstruction
+      why: >-
+        The stations are sourced. The sea path between them is not: the line runs by sea along the Inland Sea to
+        Kyushu and back east to Yashima, inferred from the stations.
+    - id: yoshinaka-1183-mizushima
+      family: yoshinaka
+      stations: [Kyoto, Mizushima]
+      passage: "Sadler, Heike vols. VI-VIII: 'despatched a force of seven thousand men to the Sanyodo … first day of the tenth month when they arrived at Mizushima in Bitchu'"
+      basis: reconstruction
+      why: >-
+        The Heike gives the San'yōdō as the road and Mizushima as the end; the line follows the San'yōdō west
+        along the coast, inferred from the highway's course.
+    - id: minamoto-1183-muroyama
+      family: minamoto
+      stations: [Kyoto, Muroyama]
+      passage: "Sadler, Heike vols. VI-VIII: 'advanced to Muroyama where they were encamped'"
+      basis: reconstruction
+      why: >-
+        The Heike gives Muroyama as the end and no road; the line follows the San'yōdō west into Harima, inferred
+        from the two ends.
+  markers:
+    heian-kyo-1183:
+      name: Kyoto
+      what: "Yoshinaka enters; Go-Toba made emperor, September 1183"
+      basis: sourced
+    rokuhara-1183:
+      name: Rokuhara
+      what: "the Taira burn their mansions and leave, August 1183"
+      basis: sourced
+    fukuhara-1183:
+      name: Fukuhara
+      what: "the Taira burn the palace and take ship, August 1183"
+      basis: sourced
+    dazaifu-1183:
+      name: Dazaifu
+      what: "the Taira set up Antoku's court, then are driven out"
+      basis: sourced
+    yashima-1183:
+      name: Yashima
+      what: "the Taira build a fortress and a palace for Antoku"
+      basis: sourced
+    muroyama:
+      name: Muroyama
+      what: "the Taira beat Yukiie, late 1183"
+      basis: sourced
+  unmarked:
+    Mizushima: "the battle card stands on the sea off it"
+    Mount Hiei: "named only for Go-Shirakawa's slipping away"
+    Uji bridge: "named only for Yukiie's way into the capital"
+    Kawachi: "named only for Yukiie's flight by sea"
+    Shikoku: "the island of Yashima; the zone shows it"

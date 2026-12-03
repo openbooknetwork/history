@@ -1,0 +1,94 @@
+the-rough-guests:
+  bbox: [134.0, 33.8, 140.2, 37.6]
+  zones: [taira-1183, kamakura-autumn-1183, yoshinaka-1183]
+  routes:
+    - id: yoshinaka-1183-return
+      family: yoshinaka
+      stations: [Harima, Kyoto]
+      passage: "Murdoch, A History of Japan I, ch. XII; the Heike, 'The Fight at Muroyama'"
+      basis: reconstruction
+      why: >-
+        Murdoch has Yoshinaka in Harima when he turns back for Kyoto; the Heike has him gather his men in Bitchū.
+        The route starts in Harima after Murdoch, and the road along the San'yōdō between the two ends is inferred.
+  markers:
+    heian-kyo-guests-1183: { name: Kyoto, what: "Yoshinaka's men plunder the capital, autumn 1183", basis: sourced }
+    kamakura-grant-1183: { name: Kamakura, what: "Yoritomo, granted the manors of the east, stays here", basis: sourced }
+    harima:
+      name: Harima
+      what: "Yoshinaka turns back from the war in the west, late 1183"
+      basis: sourced
+      why: "Murdoch puts him in Harima; the Heike has him in Bitchū, one province further west."
+  unmarked:
+    the Tōkaidō and the Tōsandō: "the grant of their manors to Yoritomo is drawn as the zone kamakura-autumn-1183"
+    Bitchū: "the Heike's place for Yoshinaka's camp; the page follows Murdoch's Harima and the text gives both"
+    Bizen: "named only as Yukiie's province"
+fire-at-the-hojuji:
+  bbox: [135.0, 33.9, 140.0, 36.6]
+  zones: [taira-1183, kamakura-autumn-1183, yoshinaka-1183]
+  bare:
+    kamakura-early-1184: "Mino, Owari, Mikawa, Ise, Ōmi and the land round the capital: Yoshinaka holds Kyoto with his army, but no claim says who held these provinces in the last weeks of 1183. They are Kamakura's only once his brothers take the capital, on the next page."
+  routes:
+    - id: noriyori-yoshitsune-1184-west
+      family: minamoto
+      stations: [Kamakura, Ise]
+      passage: "Murdoch, A History of Japan I, ch. XII"
+      basis: reconstruction
+      why: >-
+        Murdoch has the brothers halt at Ise on the road to Kyoto; the line along the Tōkaidō from Kamakura is
+        inferred. The Heike halts them near Atsuta in Owari instead, and the text gives both.
+  markers:
+    hojuji-palace:
+      name: Hōjūji palace
+      what: "Yoshinaka burns the palace and takes Go-Shirakawa, January 1184"
+      basis: sourced
+      rank: 3
+    mount-hiei: { name: Mount Hiei, what: "its warrior monks guard the Hōjūji, winter 1183–84", basis: sourced, rank: 2 }
+    miidera-1184: { name: Miidera, what: "its warrior monks guard the Hōjūji, winter 1183–84", basis: sourced, rank: 1 }
+    kamakura-1184: { name: Kamakura, what: "Go-Shirakawa's secret call reaches Yoritomo, early 1184", basis: sourced }
+    ise:
+      name: Ise
+      what: "Noriyori and Yoshitsune halt to wait for orders, early 1184"
+      basis: sourced
+      why: "Murdoch's place for the halt; the Heike has them halt near Atsuta in Owari."
+  unmarked:
+    Kyoto: "the Hōjūji palace stands in it, and its marker serves for the capital on this page"
+    Atsuta: "the Heike's place for the halt, given in the text beside Murdoch's Ise"
+    Rokujō riverbed: "named only where the heads are shown"
+the-last-ride:
+  bbox: [135.55, 34.78, 136.25, 35.32]
+  zones: [kamakura-early-1184]
+  bare:
+    yoshinaka-1183: "Yoshinaka's army breaks and he dies at Awazu on this page; no zone of his stands after it"
+  routes:
+    - id: yoshitsune-1184-uji
+      family: minamoto
+      stations: [Uji, Kyoto]
+      passage: "the Heike, 'The Crossing of the Ujikawa'; Murdoch, A History of Japan I, ch. XII"
+      basis: sourced
+      why: "Both give the crossing at Uji and the ride into Kyoto to Go-Shirakawa's palace."
+    - id: yoshinaka-1184-flight
+      family: yoshinaka
+      stations: [Kyoto, Ōtsu, Awazu]
+      passage: "the Heike, 'The Death of Kiso'; Brinkley, 'Fall of Yoshinaka'"
+      basis: sourced
+      why: "The Heike has him flee toward Seta and meet Imai on the shore at Ōtsu; Brinkley and Murdoch name Awazu."
+  markers:
+    uji-bridge-1184:
+      name: Uji Bridge
+      what: "Yoshitsune's horsemen swim the river in flood, early 1184"
+      basis: sourced
+    seta-bridge:
+      name: Seta Bridge
+      what: "Imai Kanehira holds off Noriyori, early 1184"
+      basis: sourced
+      rank: 1
+    heian-kyo-1184: { name: Kyoto, what: "Yoshitsune rides in and guards Go-Shirakawa, early 1184", basis: sourced }
+    lake-biwa: { name: Lake Biwa, what: "Yoshinaka flees along its shore, early 1184", basis: sourced }
+    awazu:
+      name: Awazu
+      what: "Yoshinaka is shot down in a frozen rice field, early 1184"
+      basis: sourced
+      rank: 2
+  unmarked:
+    Ōtsu: "where Yoshinaka meets Imai in the Heike; a station of his route, a few kilometres from Awazu"
+    the Hōjūji palace: "Go-Shirakawa's palace on this page is told, not marked; the Kyoto marker serves"

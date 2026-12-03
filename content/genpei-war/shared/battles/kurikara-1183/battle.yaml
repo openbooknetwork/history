@@ -1,0 +1,18 @@
+lnglat: [136.822, 36.672]
+name: "Battle of Kurikara"
+date: "1183"
+result: "Victory for Yoshinaka; the Taira army breaks and flees into the valley of Kurikara"
+source: https://en.wikipedia.org/wiki/Battle_of_Kurikara_Pass
+default_language: en
+families:
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+  yoshinaka: { color: "#5d7f2e", color_dark: "#9cc463" }
+sides:
+  - name: "Yoshinaka"
+    color: yoshinaka
+    commanders: ["Minamoto no Yoshinaka", "Minamoto no Yukiie", "Imai Kanehira"]
+  - name: "Taira"
+    color: taira
+    commanders: ["Taira no Koremori", "Taira no Michimori"]
+    strength: "70,000 by one account"
+    casualties: "All but about 2,000 by one account; thousands at the least"

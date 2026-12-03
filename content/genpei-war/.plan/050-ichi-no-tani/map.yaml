@@ -1,0 +1,135 @@
+# map.yaml of section 050 ichi-no-tani. The cartographer and the map auditor read it. Coordinates in a marker's
+# `what` are for the cartographer and appear in no text. Every zone is cut as map-design.yaml gives it: taira-1183
+# on the first two pages, taira-1184 on the third, and kamakura-early-1184 under them on all three (Yoshinaka is dead
+# at Awazu before this section opens, so no yoshinaka zone is shown).
+back-to-fukuhara:
+  bbox: [131.8, 32.9, 136.4, 35.5]
+  zones: [taira-1183, kamakura-early-1184]
+  routes:
+    - id: taira-1184-yashima-fukuhara
+      family: taira
+      stations: [Yashima, Fukuhara]
+      passage: "Sadler, The Heike Monogatari, vol. IX ch. V (\"Higuchi is put to death\"), its last paragraph"
+      basis: sourced
+      why: "Sadler's tale gives the start at Yashima in Sanuki and the crossing to the bay of Naniwa in Settsu,
+        where the Taira took their line from Ichi-no-Tani to the Ikuta wood with Fukuhara between (050.1, 050.2).
+        The course across the Inland Sea is not traced: the line runs straight over open water, east of Awaji."
+  markers:
+    fukuhara-1184: { name: Fukuhara, what: "The Taira return to their old capital, early 1184; about 34.680 N
+        135.170 E. In the colour of taira", basis: sourced, rank: 3 }
+    ichi-no-tani-fort: { name: Ichi-no-Tani, what: "The Taira wall from the cliffs to the sea, early 1184; about
+        34.648 N 135.108 E. In the colour of taira", basis: sourced, rank: 4 }
+    ikuta-wood-gate: { name: Ikuta wood, what: "The eastern gate of the Taira line, early 1184; at Ikuta Shrine,
+        about 34.696 N 135.191 E. In the colour of taira", basis: sourced, rank: 2 }
+    yashima-1184: { name: Yashima, what: "Antoku's court and the Taira fleet, 1184; about 34.360 N 134.100 E. In
+        the colour of taira", basis: sourced, rank: 5 }
+  unmarked:
+    Kyoto: "the Minamoto quarrel there is told in the text only as the reason the Taira could come back; marked on
+      the next page, where the army leaves it"
+    Sanuki: "a province, named only as where Yashima lies"
+    Shikoku: "covered by the taira-1183 zone; named in the text as land the Taira hold"
+    Kyushu: "covered in part by the taira-1183 zone; named in the text as where Taira partisans recovered ground"
+    the San'yōdō: "a highway whose provinces the taira-1183 zone covers"
+ichi-no-tani:
+  bbox: [133.9, 34.2, 135.9, 35.2]
+  zones: [taira-1183, kamakura-early-1184]
+  routes:
+    - id: noriyori-1184-kyoto-ikuta
+      family: minamoto
+      stations: [Kyoto, Koyano, Ikuta wood]
+      passage: "Sadler, The Heike Monogatari, vol. IX ch. VI (\"Six battles\") to ch. X (\"The first and second
+        assaults\")"
+      basis: sourced
+      why: "The tale has the main body leave the capital and camp that evening at Koyano in Settsu, then move on
+        the Ikuta wood at dusk on the fifth (050.9, 050.13); Murdoch has Noriyori take the direct road into Harima
+        (050.10). The line follows the coast road from Koyano to the wood."
+    - id: yoshitsune-1184-kyoto-ichi-no-tani
+      family: minamoto
+      stations: [Kyoto, Mikusa, Hiyodori-goe, Ichi-no-Tani]
+      passage: "Sadler, The Heike Monogatari, vol. IX ch. VII (\"The muster at Mikusa\") to ch. XII (\"The descent
+        of the hill\"); Tyler's excerpt, sec. 9.9 and 9.12, with notes"
+      basis: reconstruction
+      why: "The tale gives the stations: out by the Tanba road, the outpost overrun at Mikusa, round through the
+        hills, and down the Hiyodori-goe on the rear of Ichi-no-Tani (050.12, 050.14, 050.17). The tracks between
+        are not traced, and Tyler's notes doubt the Hiyodori-goe as the place of the descent (050.18), so the
+        last leg comes down from the hills just above Ichi-no-Tani and not along the Hiyodori-goe road from
+        Fukuhara."
+  markers:
+    kyoto-march-1184: { name: Kyoto, what: "The eastern army marches out, 19 March 1184; about 35.012 N 135.768 E.
+        In the colour of minamoto", basis: sourced, rank: 2 }
+    mikusa: { name: Mikusa, what: "Yoshitsune overruns a Taira outpost, March 1184; about 34.960 N 135.030 E. In
+        the colour of minamoto", basis: reconstruction, why: "Tyler puts Mikusa near the meeting of Settsu, Tanba
+        and Harima (050.12); the point is Mikusayama in Katō, the hill the name holds today, and the outpost's
+        own site is not given.", rank: 1 }
+    ikuta-wood: { name: Ikuta wood, what: "Noriyori attacks the eastern gate, 20 or 21 March 1184; at Ikuta Shrine, about
+        34.696 N 135.191 E. In the colour of taira", basis: sourced, rank: 3 }
+    ichi-no-tani: { name: Ichi-no-Tani, what: "The Taira camp burns and breaks, 20 or 21 March 1184; about 34.648 N
+        135.108 E. In the colour of taira", basis: sourced, rank: 5 }
+    hiyodorigoe: { name: Hiyodori-goe, what: "The cliff ride of The Tale of the Heike, March 1184; about 34.663 N
+        135.110 E. In the colour of minamoto", basis: reconstruction, why: "The tale puts the descent at the
+        Hiyodori-goe behind Ichi-no-Tani (050.12, 050.17), and Tyler's notes put it rather at a hill near
+        Tekkaiyama just above the coast (050.18). The point stands on the slope above Ichi-no-Tani, between the
+        two readings, and not on the Hiyodori-goe road far to the north.", rank: 4 }
+    yashima-base-1184: { name: Yashima, what: "The Taira base across the sea, March 1184; about 34.360 N 134.100 E.
+        In the colour of taira", basis: sourced, rank: 2 }
+  unmarked:
+    Koyano: "a station of Noriyori's route, where the army camped; the text only passes through it"
+    Fukuhara: "inside the Taira line between the two gates; marked on the page before"
+    Tekkaiyama: "named in the text as the hill Tyler's notes propose for the descent; the hiyodorigoe marker stands
+      between the two readings"
+    Rokko mountains: "the range the Hiyodori-goe crosses, named only in the doubt over the descent"
+    Takasago: "where Noritsune took ship for Yashima; the text only passes through it"
+    Settsu: "a province, named only as where Koyano lies"
+    Harima: "a province the Taira lose after the battle; named in the text, covered by the zones of the next page"
+    Kamakura: "off the frame; the commission came from the retired emperor in Kyoto, not from Kamakura"
+    Shikoku: "the island of Yashima, named only as where the Taira base lies; the yashima-base-1184 marker shows it"
+    Kyushu: "off the frame; named only as land the Taira still hold"
+the-road-west:
+  bbox: [131.0, 33.0, 136.2, 35.4]
+  zones: [taira-1184, kamakura-early-1184]
+  bare:
+    kamakura-1184: "Bungo, in northern Kyushu: Noriyori took it only in 1185 (060.15), and no claim says who held it in late 1184."
+  routes:
+    - id: noriyori-1184-kyoto-fujito
+      family: minamoto
+      stations: [Kyoto, Murotsu, Fujito]
+      passage: "Sadler, The Heike Monogatari, vol. X ch. XVI (\"Fujito\")"
+      basis: reconstruction
+      why: "The tale has Noriyori's army ride out of the capital to Murotsu in Harima and then take post at Fujito
+        in Bizen (050.27, 050.29); Murdoch and Brinkley put the march on the San'yōdō with the Taira fleet on its
+        flank (050.28). The road between the stations is not traced, so the line keeps to the coast road of the
+        San'yōdō."
+    - id: moritsuna-1185-fujito-kojima
+      family: minamoto
+      stations: [Fujito, Kojima]
+      passage: "Sadler, The Heike Monogatari, vol. X ch. XVI (\"Fujito\")"
+      basis: reconstruction
+      why: "The tale gives the crossing from Fujito to Kojima by a shallow a local man showed Moritsuna, twenty-five
+        chō across (050.29, 050.30). The ford itself is not placed, so the line crosses the channel straight
+        south from Fujito."
+    - id: taira-1185-kojima-yashima
+      family: taira
+      stations: [Kojima, Yashima]
+      passage: "Sadler, The Heike Monogatari, vol. X ch. XVI (\"Fujito\")"
+      basis: sourced
+      why: "The tale has the Taira fleet come out from Yashima as far as Kojima and, the day after the fight, go
+        back to Yashima (050.29, 050.30). The course over the water is not traced: the line runs straight
+        across the Inland Sea."
+  markers:
+    kyoto-october-1184: { name: Kyoto, what: "Noriyori leads a new army west, October 1184; about 35.012 N 135.768 E.
+        In the colour of minamoto", basis: sourced, rank: 2 }
+    fujito: { name: Fujito, what: "The Minamoto camp facing Kojima, January 1185; about 34.555 N 133.747 E. In the
+        colour of minamoto", basis: sourced, rank: 3 }
+    kojima: { name: Kojima, what: "Moritsuna rides across and the army lands, January 1185; about 34.520 N 133.790
+        E. In the colour of minamoto", basis: reconstruction, why: "Kojima was an island in 1184; the tale names
+        no landing place (050.30), so the point stands on the island's north shore across the channel from
+        Fujito.", rank: 1 }
+    yashima-january-1185: { name: Yashima, what: "The Taira fleet draws back there from Kojima, January 1185; about
+        34.360 N 134.100 E. In the colour of taira", basis: sourced, rank: 2 }
+  unmarked:
+    Murotsu: "a station of Noriyori's route in Harima; the text only passes through it"
+    the San'yōdō: "a highway, drawn as Noriyori's route and not as a point; it was a marker of the agreed list"
+    Kamakura: "off the frame; Noriyori's return there after Ichi-no-Tani is told in the text"
+    Nagato: "the goal of the march, which Noriyori reaches only in February 1185, section 060"
+    Kyushu: "the goal of the march; named in the text, covered in part by the taira-1184 zone"
+    Bizen: "a province, named only as where Fujito and Kojima lie"

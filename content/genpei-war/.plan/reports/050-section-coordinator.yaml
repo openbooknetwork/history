@@ -1,0 +1,24 @@
+- step: plan
+  task: write-plan
+  status: pass
+  changed_files:
+    - content/genpei-war/.plan/050-ichi-no-tani/pages.yaml
+    - content/genpei-war/.plan/050-ichi-no-tani/map.yaml
+    - content/genpei-war/.plan/050-ichi-no-tani/text.yaml
+    - content/genpei-war/.plan/050-ichi-no-tani/battles.yaml
+    - content/genpei-war/shared/battles/fujito-1185/battle.yaml
+  faults: []
+  unresolved:
+    - "Fujito's date: the page and card say January 1185 as rules.md and the cloud ruling fix it, but no source
+      read gives it. Sadler's tale has the crossing late in the 9th month, and the Kojima article gives 1184
+      (050.32). The overseer should confirm the ruling or give a season."
+  stale: []
+  notes:
+    - "3 pages, as the brief expects. No page to add, drop or split."
+    - "Markers put right (only ids and battles are agreed): suma became mikusa, a station of Yoshitsune's route
+      (050.12). sanyodo became a route, since a highway is no point. kyoto, ichi-no-tani and ikuta-wood got one id
+      per event: one id has one note."
+    - "Wording put right: the tells no longer use 'Heike' alone (names.yaml rule)."
+    - "Map design: no family or zone lacking."
+    - "Pages on single, disputed or open claims: back-to-fukuhara (050.4, 050.5, 050.6); ichi-no-tani (050.7,
+      050.10, 050.11, 050.12 to 050.15, 050.17, 050.18, 050.22, 050.25); the-road-west (050.27 to 050.30, 050.32)."

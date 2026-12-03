@@ -1,0 +1,22 @@
+# Reader, round 4 of read-story-acf4e7a7, 3 Dec 2026
+round: 4
+fixed: {}          # no wording fixes this round
+sent_back: {}      # every producer passes
+changed_since_round_3: [battle 050 ichi-no-tani-1184]   # changes: [fact]; the only producer Winslow named
+reread: [ichi-no-tani, ichi-no-tani-the-two-gates, ichi-no-tani-the-cliff, ichi-no-tani-the-shore]
+result: "The new two-gates text and the moved units of the cliff and shore pages read forward. No spoiler, no step
+  back, and the lead page still stops before the fighting."
+plan_faults:
+  - "the-rough-guests (Autumn – late 1183) opens in the autumn after the-taira-leave-the-capital has reached late 1183,
+    and tells again Yoshinaka's fighting in Bitchū and Harima (Mizushima, Muroyama). The two pages share their months."
+  - "ichi-no-tani and ichi-no-tani-the-two-gates both set out where each Taira commander stands. The two-gates text
+    still opens by listing them again."
+  - "ichi-no-tani-the-cliff tells the riders resting 'at dawn' after ichi-no-tani-the-two-gates opened the battle at
+    six in the morning. It is a small step back that the plan's order of phases causes. It is left as it stands,
+    since round 3 passed the page."
+process:
+  - "The resized images (.webp, -320 and -1280) on assets.openhistorybook.org still return 404, so every page image
+    and card image on a phone shows its alt text. Seen again on the ichi-no-tani card and the shore page."
+  - "Two screenshot runs at once share one Chrome and fail with 'the browser gave no page within 10 s'. Run them one
+    after the other."
+  - "In zsh, $IDS is passed as one argument; use ${=IDS}."

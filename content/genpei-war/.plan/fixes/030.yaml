@@ -1,0 +1,28 @@
+- fault: 030-story-auditor-3
+  by: fact-checker
+  file: content/genpei-war/pages/030-yoshinaka/030-kurikara/text/en.md
+  field: body
+  old: "are not in the earliest tellings. They belong to a later one, often repeated as fact, in which Yoshinaka has learned the trick from Tian Dan, a general of ancient China."
+  new: "are missing from some tellings of the night. Others tell them as fact, and say Yoshinaka took the trick from Tian Dan, a general of ancient China."
+  commit: 58a6e6d6
+- fault: 030-fact-checker-1
+  by: fact-checker
+  file: content/genpei-war/pages/030-yoshinaka/030-kurikara/text/en.md
+  field: body
+  old: "(the same edit as 030-story-auditor-3)"
+  new: "(the same edit as 030-story-auditor-3)"
+  commit: 58a6e6d6
+- fault: 030-fact-checker-2
+  by: fact-checker
+  file: content/genpei-war/pages/030-yoshinaka/010-kiyomori-dies/text/en.md
+  field: body
+  old: "The poet Kamo no Chōmei, who lives through it, counts 42,300 dead in the centre of the capital in two months."
+  new: "By one count, 42,300 people die in the centre of the capital in two months."
+  commit: 58a6e6d6
+- fault: 030-fact-checker-3
+  by: fact-checker
+  file: content/genpei-war/shared/battles/{sunomata-1181,kurikara-1183,mizushima-1183}/battle.yaml
+  field: sides
+  old: "Sunomata: \"The Heike: about 6,000 horsemen\", \"The Heike: some 30,000 horsemen\"; Kurikara: \"The Heike: 70,000\", \"The Heike: all but about 2,000\"; Mizushima: \"The Heike: a thousand ships\", \"The Heike: 7,000 men in 500 ships\""
+  new: "Sunomata: \"About 6,000 horsemen by one account\", \"Some 30,000 horsemen by one account\"; Kurikara: \"70,000 by one account\", \"All but about 2,000 by one account; thousands at the least\"; Mizushima: \"A thousand ships by one account\", \"7,000 men in 500 ships by one account\""
+  commit: 58a6e6d6

@@ -1,0 +1,33 @@
+# Written by content/genpei-war/.plans/ichi-no-tani-1184.mjs. Change it there and run it again.
+title: "Ichi-no-Tani: the two gates"
+date: "20 or 21 March 1184, morning"
+when: 1184-03-20
+zones: []
+routes: []
+sources:
+  - "A. L. Sadler (tr.), The Heike Monogatari, vol. IX"
+  - "Royall Tyler (tr.), The Tale of the Heike, ch. 9 (excerpt, Foreign Policy Research Institute)"
+  - "James Murdoch, A History of Japan, vol. I, ch. XII"
+  - "Frank Brinkley, A History of the Japanese People, ch. XXV"
+bbox: [135.07197, 34.62057, 135.21719, 34.71104]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: taira, path: [[135.10341, 34.65088], [135.10363, 34.6459], [135.10374, 34.64093], [135.10363, 34.63641]], width: 60, id: ichi-no-tani-wall, name: 'The wall of boulders and felled trees at Ichi-no-Tani, from the foot of the cliffs into the shallows'}
+    - {side: taira, path: [[135.1912, 34.67621], [135.19099, 34.68661], [135.1912, 34.69747], [135.19099, 34.70742]], width: 60, id: ikuta-works, name: 'The works through the Ikuta wood, from the hills to the sea'}
+  units:
+    - {side: taira, type: ships, at: [135.10363, 34.62917], width: 1200, depth: 300, facing: 270, id: taira-fleet, name: 'The Taira ships, a rampart beyond the wall where the sea deepens', rows: 2}
+    - {side: taira, type: cavalry, at: [135.12219, 34.65676], width: 600, depth: 320, facing: 0, id: noritsune, name: 'Taira no Noritsune and his brother Michimori, holding the hills behind Ichi-no-Tani'}
+    - {side: taira, type: infantry, at: [135.18826, 34.69114], width: 2400, depth: 300, facing: 90, id: tomomori, name: 'Taira no Tomomori, with Shigehira second, holding the Ikuta wood'}
+    - {side: minamoto, type: cavalry, at: [135.19481, 34.69114], width: 2400, depth: 400, facing: 270, id: noriyori, name: 'The main Minamoto army under Minamoto no Noriyori: some 50,000 to 56,000 horsemen'}
+    - {side: minamoto, type: cavalry, at: [135.1009, 34.64364], width: 1000, depth: 300, facing: 90, id: doi-sanehira, name: 'Doi Sanehira’s riders, 7,000 by one account'}
+    - {side: taira, type: infantry, at: [135.10636, 34.6441], width: 1100, depth: 300, facing: 270, id: tadanori, name: The Taira western army under Taira no Tadanori}
+    - {side: minamoto, type: cavalry, at: [135.10636, 34.66716], width: 450, depth: 320, facing: 160, id: yoshitsune, name: 'Minamoto no Yoshitsune and his riders: 3,000 by one account; at the descent seventy to a hundred by others'}
+  arrows:
+    - {side: minamoto, path: [[135.07524, 34.70742], [135.08616, 34.69566], [135.09817, 34.68028], [135.10527, 34.66943]], width: 150, id: yoshitsune-hill-road, name: Yoshitsune goes round by the hill road to the heights behind the stronghold}
+    - {side: minamoto, path: [[135.08398, 34.64364], [135.09162, 34.64319], [135.09872, 34.64364]], width: 150, id: doi-sanehira-attack, name: Doi Sanehira attacks the western gate}
+    - {side: minamoto, path: [[135.2161, 34.69114], [135.20627, 34.69023], [135.19754, 34.69114]], width: 180, id: noriyori-attack, name: Noriyori attacks the works of the Ikuta wood at six in the morning}
+  clashes:
+    - {at: [135.10363, 34.64364], size: 300}
+    - {at: [135.19153, 34.69114], size: 400}
+markers: [ichi-no-tani-the-two-gates-yoshitsune, ichi-no-tani-the-two-gates-doi-sanehira, ichi-no-tani-the-two-gates-tadanori, ichi-no-tani-the-two-gates-noritsune, ichi-no-tani-the-two-gates-tomomori, ichi-no-tani-the-two-gates-noriyori]

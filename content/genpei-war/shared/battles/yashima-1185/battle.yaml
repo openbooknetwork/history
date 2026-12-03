@@ -1,0 +1,19 @@
+lnglat: [134.11, 34.35]
+name: "Battle of Yashima"
+date: "March 1185"
+result: "Minamoto victory; the Taira escape by sea"
+source: https://en.wikipedia.org/wiki/Battle_of_Yashima
+default_language: en
+families:
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+images: [yashima-folding-screen]
+sides:
+  - name: "Minamoto"
+    color: minamoto
+    commanders: ["Minamoto no Yoshitsune"]
+    strength: "About 150 men in five ships at the crossing"
+  - name: "Taira"
+    color: taira
+    commanders: ["Taira no Munemori"]
+    strength: "No more than 1,000 horsemen, by one account"

@@ -1,0 +1,172 @@
+extent: [129.0, 31.0, 142.5, 41.6]
+land: ["Japan"]
+countries: ["Japan", "South Korea"]
+max_zoom: 15
+families:
+  - id: taira
+    state: "The Taira (Heike) of Kiyomori, the court they ruled until 1183, and the court in exile of Antoku at Dazaifu and Yashima."
+    priority: 1
+    color: "#b8302a"
+    color_dark: "#e2675e"
+    aliases: ["heike", "heishi"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: minamoto
+    state: "The Minamoto (Genji): Yoshitomo's men in 1160, then Yoritomo and his government at Kamakura, with Yukiie, Noriyori and Yoshitsune."
+    priority: 2
+    color: "#3b5f8a"
+    color_dark: "#7fa6d6"
+    aliases: ["genji", "kamakura", "yoritomo"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: yoshinaka
+    state: "Minamoto no Yoshinaka of Kiso and his army, who held Shinano and the Hokurikudō and then the capital, 1180 to 1184."
+    priority: 0
+    color: "#5d7f2e"
+    color_dark: "#9cc463"
+    pattern: hatch
+    aliases: ["kiso"]
+    sections: ["020", "030", "040"]
+  - id: northern-fujiwara
+    state: "The Northern Fujiwara of Hiraizumi, lords of Mutsu and Dewa until 1189."
+    priority: 1
+    color: "#b88a1e"
+    color_dark: "#e2bd55"
+    pattern: dots
+    aliases: ["oshu-fujiwara"]
+    sections: ["010", "070"]
+  - id: court
+    state: "The imperial court at Heian-kyō and the retired emperors' own men, as at Hōgen and the Hōjūji palace; routes and markers only."
+    priority: 3
+    color: "#6b4c8a"
+    color_dark: "#a98bd0"
+    aliases: ["imperial-court"]
+    sections: ["010", "020", "040"]
+  - id: monks
+    state: "The warrior monks of the great temples of Nara and Mount Hiei; routes and markers only."
+    priority: 3
+    color: "#7a5a3a"
+    color_dark: "#c09a72"
+    pattern: cross
+    aliases: ["sohei"]
+    sections: ["010", "020"]
+zones:
+  - id: taira-1179
+    family: taira
+    land: "About thirty of the 66 provinces, drawn as the home provinces round the capital, the San'yōdō and Nankaidō along the Inland Sea, and northern Kyushu."
+    years: "1179 to 1180"
+    basis: "A count of provinces with no list: the Heike's thirty provinces, about half the land. Which provinces is inferred from the Taira's base on the Inland Sea and at Fukuhara."
+    claims: ["010.35"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "010": ["kiyomori-rules"], "020": ["the-princes-call", "ishibashiyama", "the-fuji-river", "nara-burns"] }
+  - id: taira-1181
+    same_as: taira-1179
+    family: taira
+    years: "1181 to 1183"
+    sections: ["030"]
+    pages: { "030": ["kiyomori-dies", "the-army-of-the-north", "kurikara"] }
+  - id: taira-1183
+    family: taira
+    land: "The eight provinces of the San'yōdō and the six of the Nankaidō (Shikoku and Kii, Awaji), won back from Yashima, with ground in Kyushu."
+    years: "late 1183 to March 1184"
+    basis: "By provinces: the San'yōdō and Nankaidō as the Heike lists them, and Kyushu only in part, where Taira partisans recovered ground."
+    claims: ["030.36", "030.37", "050.6"]
+    reconstruction: "false"
+    sections: ["030", "040", "050"]
+    pages: { "030": ["the-taira-leave-the-capital"], "050": ["back-to-fukuhara", "ichi-no-tani"] }
+  - id: taira-1184
+    family: taira
+    land: "Shikoku and the San'yōdō west of Harima, with part of Kyushu, after Ichi-no-Tani; the Inland Sea is theirs."
+    years: "March 1184 to April 1185"
+    basis: "By provinces: the Taira lost Harima and the provinces west of it on the San'yōdō as Noriyori marched, and kept Shikoku and part of Kyushu until Noriyori held Bungo."
+    claims: ["050.26", "060.15"]
+    reconstruction: "true"
+    sections: ["050", "060"]
+    pages: { "050": ["the-road-west"], "060": ["across-to-yashima", "the-fleets-meet"] }
+  - id: kamakura-1180
+    family: minamoto
+    land: "The Kantō round Kamakura: Sagami, Musashi, Awa, Kazusa and Shimōsa, which joined Yoritomo in 1180."
+    years: "late 1180 to 1183"
+    basis: "By provinces: the provinces of Yoritomo's march round the bay and the Kantō warriors who joined him; Hitachi of the Satake left out."
+    claims: ["020.25", "020.32"]
+    reconstruction: "false"
+    sections: ["020", "030"]
+    pages: { "020": ["ishibashiyama", "the-fuji-river", "nara-burns"] }
+  - id: kamakura-autumn-1183
+    family: minamoto
+    land: "The Kantō with Izu and Suruga, and Kai and Tōtōmi under Yoritomo's Takeda and Yasuda allies: the land his men held in autumn 1183. Shinano, Mino, Owari and Ise are left out: Shinano is Yoshinaka's, and Yoritomo's brothers halt at Ise to wait for orders."
+    years: "late 1183 to early 1184"
+    basis: "Overseer ruling after the story audit: the court's order of 1183 (040.5) gave Yoritomo the manors of the Tōkaidō and Tōsandō, which the text tells; it was no hold on the land, and the zone draws only what his men held (040.16). No source draws the line."
+    claims: ["040.5", "040.16"]
+    reconstruction: "true"
+    sections: ["040"]
+  - id: kamakura-early-1184
+    family: minamoto
+    land: "Honshu south of Mutsu and Dewa, from the Kantō to the capital and, as Noriyori marched, along the San'yōdō; the Taira zone of each page lies over it. Bungo is left out: Noriyori held it only in 1185."
+    years: "early 1184 to early 1185"
+    basis: "Inferred from Yoshinaka's fall and the Taira losses after Ichi-no-Tani (050.26); Taira partisans held ground in Kyushu (050.6), and Noriyori took Bungo in 1185 (060.15). No source draws the line."
+    claims: ["030.29", "040.5", "050.6", "050.26", "060.15"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+  - id: kamakura-1184
+    family: minamoto
+    land: "Honshu south of Mutsu and Dewa, from the Kantō to the capital and, as Noriyori marched, along the San'yōdō; the Taira zone of each page lies over it."
+    years: "early 1184 to April 1185"
+    basis: "Inferred from Yoshinaka's fall and the Taira losses after Ichi-no-Tani: what the Taira and the Northern Fujiwara did not hold. No source draws the line."
+    claims: ["030.29", "040.5", "050.26"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["across-to-yashima", "the-fleets-meet"] }
+  - id: kamakura-1185
+    family: minamoto
+    land: "Honshu, Shikoku and Kyushu, all but Mutsu and Dewa, under Yoritomo's governors and stewards."
+    years: "April 1185 to 1189"
+    basis: "Inferred from the end of the Taira and the grant of governors and stewards, which by Murdoch reached every province but Mutsu and Dewa."
+    claims: ["070.13"]
+    reconstruction: "true"
+    sections: ["060", "070"]
+    pages: { "060": ["the-sea-takes-the-emperor"], "070": ["brothers-apart", "the-flight-north", "the-conquest-of-the-north"] }
+  - id: kamakura-1189
+    family: minamoto
+    land: "The whole country, Mutsu and Dewa joined to Kamakura's rule after the Ōshū campaign."
+    years: "1189 to 1192"
+    basis: "By provinces: Mutsu and Dewa passed to Yoritomo in 1189, and his rule reached across the whole country."
+    claims: ["070.36"]
+    reconstruction: "false"
+    sections: ["070"]
+    pages: { "070": ["the-shogun"] }
+  - id: yoshinaka-1180
+    family: yoshinaka
+    land: "Shinano, with Kōzuke where Yoshinaka pushed in 1180."
+    years: "1180 to 1182"
+    basis: "By provinces: Yoshinaka beat the Taira governor of Shinano and pushed into Kōzuke."
+    claims: ["020.33", "020.34"]
+    reconstruction: "false"
+    sections: ["020", "030"]
+    pages: { "020": ["the-fuji-river", "nara-burns"], "030": ["kiyomori-dies"] }
+  - id: yoshinaka-1183
+    family: yoshinaka
+    land: "Shinano and the Hokurikudō: Echigo, Etchū, Kaga, Noto and Echizen."
+    years: "spring 1183 to early 1184"
+    basis: "By provinces, as the sources list them; in the spring of 1183 Echizen only up to the Taira advance, and after Kurikara the whole of it."
+    claims: ["030.11", "030.29"]
+    reconstruction: "false"
+    sections: ["030", "040"]
+    pages: { "030": ["the-army-of-the-north", "kurikara", "the-taira-leave-the-capital"], "040": ["the-rough-guests", "fire-at-the-hojuji"] }
+  - id: fujiwara-mutsu-dewa
+    family: northern-fujiwara
+    land: "Mutsu and Dewa, the far north of Honshu, ruled from Hiraizumi."
+    years: "1170s to 1189"
+    basis: "By provinces: Hidehira ruled Mutsu and Dewa all but independently, and no Kamakura constable entered them."
+    claims: ["010.32", "070.13", "070.16"]
+    reconstruction: "false"
+    sections: ["010", "070"]
+    pages: { "010": ["heiji-rebellion"], "070": ["brothers-apart", "the-flight-north", "the-conquest-of-the-north"] }
+notes: "The box runs from Hakata and the Straits of Shimonoseki in the west to Mutsu and Dewa in the north, and takes in the tip of Korea only as the edge of the sea to China. No story yet draws Japan, so no shared zone exists and every colour is new. The sources give lands by provinces and highways (San'yōdō, Nankaidō, Hokurikudō, Tōkaidō, Tōsandō), never by a line, so each zone follows province borders. Yoshinaka (priority 0) lies over the Taira and Kamakura; the Taira and the Northern Fujiwara (1) lie over Kamakura (2), so a wide Kamakura zone gives up their land. The court and the monks draw routes and markers only."
+read:
+  "010": e9074dcdc8f1bdef86c3a76021f125c5faf281e09346b4464863e39736eebcf7
+  "020": bc3413f5e3b8c75c8b6fc50b22b283c5a38d2281f000eadde7351884128c26d1
+  "030": c425e20323c0345f1f1cf4ff87efd5a49b08cae55aab7d295d2bc2e50a8180c0
+  "040": b94d382d6cdb6ba632e6ece7cc909e3cf144253213eaf0308abcb4307f4749a3
+  "050": 1023b6549d30764d2775145ad378c372b343ef74aae57d654afa4a8bfb373b03
+  "060": 4f1bebd188c730838aac68140fcffa7a52cecc7dcd4d0317c7308180f80dbe96
+  "070": 2ab1433740a74be32cc1725e5904273a265a65c64bf2ec0bd8f4340ab2c0e827

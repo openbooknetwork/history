@@ -1,0 +1,74 @@
+- id: across-to-yashima
+  title: "Across to Yashima"
+  date: "March 1185"
+  when: 1185-03
+  tells: >-
+    Yoshitsune sails from Watanabe through a storm with five boats, lands in Awa and marches through the night on
+    Yashima from the land side; he fires Mure and Takamatsu, the Taira take to their ships, Nasu no Yoichi shoots
+    the fan as the Heike tells it, and the Taira sail by Shido Bay west to Hikoshima.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11",
+    "060.12", "060.13", "060.14"]
+  markers: [watanabe, awa-landing, mure, yashima-1185, shido-bay, hikoshima]
+  battles:
+    - { id: yashima-1185, phases: false }
+- id: the-fleets-meet
+  title: "The Fleets Meet at Dan-no-ura"
+  date: "April 1185"
+  when: 1185-04
+  tells: >-
+    With Noriyori's army ashore in Kyushu behind them, Tomomori comes up from Hikoshima to the Taira fleet at
+    Dan-no-ura to meet Yoshitsune's fleet gathered at Ōshima in Suō; in the Straits of Shimonoseki the two fleets duel with bows,
+    then close, and around noon, as Murdoch and later writers tell it, the tide turns, and Taguchi Shigeyoshi's
+    squadron goes over to the Minamoto.
+  rests_on: ["060.14", "060.15", "060.16", "060.17", "060.18", "060.19", "060.20", "060.21", "060.22", "060.23",
+    "060.24", "060.25", "060.26", "060.27", "060.38"]
+  markers: [oshima-suo, hikoshima-tomomori, dan-no-ura, kanmon-straits, bungo]
+  battles:
+    - { id: dan-no-ura-1185, phases: true }
+- id: dan-no-ura-the-bow-duel
+  title: "Dan-no-ura: the Duel of Bows"
+  date: "25 April 1185, morning"
+  when: 1185-04
+  tells: >-
+    The Taira line forms where the straits widen, in the Heike's three fleets: Yamaga Hidetō's van with his
+    archers in the bows, the Matsuura behind, the Taira nobles with the emperor last, Taguchi Shigeyoshi's squadron
+    in the line. The Minamoto come up from the east, ships abreast with the allies of Kumano and Iyo, and take
+    position some 350 yards off, as Murdoch gives it; a long duel of bows at range settles nothing.
+  phase_of: dan-no-ura-1185
+  markers: []
+  battles: []
+- id: dan-no-ura-the-fleets-close
+  title: "Dan-no-ura: the Fleets Close"
+  date: "25 April 1185, until about noon"
+  when: 1185-04
+  tells: >-
+    The fleets close and board. The Taira van presses on, and until about noon the Minamoto are driven back
+    several times and take the heavier loss. The part of the tide is told two ways: with the Taira in the morning
+    in Murdoch and the later writers, against them from the start in the Heike.
+  phase_of: dan-no-ura-1185
+  markers: []
+  battles: []
+- id: dan-no-ura-taguchi-goes-over
+  title: "Dan-no-ura: Taguchi Goes Over"
+  date: "25 April 1185, about noon"
+  when: 1185-04
+  tells: >-
+    Taguchi Shigeyoshi hauls down the red flag and goes over to the Minamoto with his squadron, and shows them
+    which ships carry the Taira champions; the men of Shikoku and Kyushu follow. The Minamoto shoot down the
+    helmsmen and rowers, the Taira ships drift out of control, and by Yoshitsune's dispatch the rebels are routed
+    at noon.
+  phase_of: dan-no-ura-1185
+  markers: []
+  battles: []
+- id: the-sea-takes-the-emperor
+  title: "The Emperor in the Sea"
+  date: "25 April 1185"
+  when: 1185-04-25
+  tells: >-
+    Antoku, six years old, goes into the sea with his grandmother Tokiko, who in most accounts takes the sword of
+    the regalia with her; Tomomori and the Taira lords drown, Munemori is taken, the jewel and the mirror are
+    saved, and the sword is never found.
+  rests_on: ["060.17", "060.28", "060.29", "060.30", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36",
+    "060.37", "060.38"]
+  markers: [dan-no-ura-antoku, akamagaseki, kanmon-sword]
+  battles: []

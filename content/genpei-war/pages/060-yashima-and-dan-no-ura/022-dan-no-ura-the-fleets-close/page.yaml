@@ -1,0 +1,29 @@
+# Written by content/genpei-war/.plans/dan-no-ura-1185.mjs. Change it there and run it again.
+title: "Dan-no-ura: the Fleets Close"
+date: "25 April 1185, until about noon"
+when: 1185-04
+zones: []
+routes: []
+sources:
+  - "A. L. Sadler (tr.), The Heike Monogatari, vol. XI (1921)"
+  - "James Murdoch, A History of Japan, vol. 1 (1925), ch. XII"
+  - "F. Brinkley and Dairoku Kikuchi, A History of the Japanese People (1915), ch. XXV"
+  - "Wikipedia, Battle of Dan-no-ura"
+bbox: [130.9507, 33.94934, 130.99582, 33.98813]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: taira, type: ships, at: [130.98031, 33.97072], width: 1200, depth: 250, facing: 50, id: yamaga-van, name: 'Taira van under Yamaga Hidetō, 500 ships by one account, his best archers in the bows', rows: 3}
+    - {side: taira, type: ships, at: [130.9754, 33.97082], width: 700, depth: 200, facing: 50, id: matsuura, name: 'The Matsuura band, 300 ships by one account, pressing on behind the van', rows: 2}
+    - {side: taira, type: ships, at: [130.97357, 33.96068], width: 350, depth: 200, facing: 50, id: taguchi, name: Taguchi Shigeyoshi’s squadron of Shikoku men, rows: 2}
+    - {side: taira, type: ships, at: [130.9667, 33.96119], width: 700, depth: 250, facing: 50, id: taira-nobles, name: 'The Taira nobles under Tomomori, 200 ships by one account; Munemori and the emperor Antoku on board, held back in the rear', rows: 2}
+    - {side: minamoto, type: ships, at: [130.98288, 33.97252], width: 800, depth: 250, facing: 230, id: minamoto-main, name: 'Minamoto fleet under Yoshitsune, driven back again and again', rows: 3}
+    - {side: minamoto, type: ships, at: [130.97864, 33.97675], width: 300, depth: 250, facing: 230, id: tanzo, name: 'Tanzō of Kumano, 200 ships by one account', rows: 2}
+    - {side: minamoto, type: ships, at: [130.9872, 33.96823], width: 300, depth: 250, facing: 230, id: kono, name: 'Kōno Michinobu of Iyo, 150 ships by one account', rows: 2}
+  arrows:
+    - {side: taira, path: [[130.97591, 33.96469], [130.97888, 33.96736], [130.98396, 33.97033]], width: 110, id: yamaga-van-attack, name: The Taira van closes and boards}
+    - {side: taira, path: [[130.96934, 33.96658], [130.97187, 33.96871], [130.97432, 33.97007]], width: 80, id: matsuura-on, name: The Matsuura press on behind the van}
+    - {side: minamoto, path: [[130.97761, 33.9706], [130.97955, 33.97232], [130.98275, 33.9742]], width: 90, id: minamoto-main-back, name: The Minamoto are driven back, style: dashed}
+  clashes:
+    - {at: [130.9816, 33.97162], size: 260}
+markers: [dan-no-ura-the-fleets-close-hideto, dan-no-ura-the-fleets-close-taguchi, dan-no-ura-the-fleets-close-tomomori, dan-no-ura-the-fleets-close-yoshitsune, dan-no-ura-the-fleets-close-tanzo, dan-no-ura-the-fleets-close-kono]

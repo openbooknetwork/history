@@ -1,0 +1,27 @@
+- step: plan
+  task: plan
+  status: pass
+  changed_files:
+    - content/genpei-war/.plan/070-the-shogunate/pages.yaml
+    - content/genpei-war/.plan/070-the-shogunate/map.yaml
+    - content/genpei-war/.plan/070-the-shogunate/text.yaml
+    - content/genpei-war/.plan/070-the-shogunate/battles.yaml
+    - content/genpei-war/shared/battles/oshu-1189/battle.yaml
+  faults: []
+  unresolved:
+    - "Shugo and jitō grant: end of 1185 (Brinkley) or early 1186 (Asakawa), 070.12; the page date is 1185 – 1186
+      and the text gives both."
+    - "Koromogawa: 1189 (Azuma Kagami via the articles) against the Heike's year earlier, 070.22; the plan dates it
+      1189."
+    - "Yasuhira's death: Nienosaku (articles) against Ezo (Murdoch, Brinkley), 070.34; the map draws Nienosaku,
+      the text gives both."
+  stale: []
+  pages: "4 of the 4 the brief expects; none added, dropped or split"
+  markers_changed: >-
+    Each repeated place takes a marker id per event: kamakura-1188, kamakura-1189, kamakura-1192, hiraizumi-1189,
+    heian-kyo-1192. rokuhara-1192 dropped, since no claim of 070 names Rokuhara.
+  rests_on_single_disputed: [brothers-apart, the-flight-north, the-conquest-of-the-north, the-shogun]
+  thin: >-
+    070.29, 070.30, 070.32 (the dates of Shirakawa, Mount Atsukashi, Taga and Hiraizumi) and 070.49 rest on
+    Wikipedia alone; dates and a judgement, not claims the story turns on.
+  map_design_lacks: none

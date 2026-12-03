@@ -1,0 +1,19 @@
+lnglat: [130.97, 33.962]
+name: "Battle of Dan-no-ura"
+date: "25 April 1185"
+result: "Decisive Minamoto victory; the Taira fleet is destroyed and the war ends"
+source: https://en.wikipedia.org/wiki/Battle_of_Dan-no-ura
+default_language: en
+families:
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+sides:
+  - name: "Minamoto"
+    color: minamoto
+    commanders: ["Minamoto no Yoshitsune"]
+    strength: "Between about 700 and 3,000 ships; most accounts give 700 to 840"
+  - name: "Taira"
+    color: taira
+    commanders: ["Taira no Tomomori", "Taira no Munemori"]
+    strength: "Between about 500 and 1,000 ships"
+    casualties: "Antoku, Tomomori and Taira lords drowned; Munemori and his son taken"

@@ -1,0 +1,18 @@
+lnglat: [133.76, 34.54]
+name: Battle of Fujito
+date: "Autumn 1184"
+result: Minamoto victory; the Taira fleet draws back to Yashima
+source: https://en.wikipedia.org/wiki/Battle_of_Kojima
+default_language: en
+families:
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+sides:
+  - name: Minamoto
+    color: minamoto
+    commanders: [Minamoto no Noriyori, Sasaki Moritsuna]
+    strength: "About 30,000 horsemen by one account"
+  - name: Taira
+    color: taira
+    commanders: []
+    strength: "About 500 ships by one account"

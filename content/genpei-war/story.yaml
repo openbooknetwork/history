@@ -1,0 +1,19 @@
+# One story: a timeline shown on one map.
+id: genpei-war
+title: "The Genpei War"
+summary: "From the court quarrels that raised the Taira over the Minamoto, through Yoritomo's rising in the east, Yoshinaka's march on the capital, Ichi-no-Tani, Yashima and the sea fight at Dan-no-ura, to the first shogunate at Kamakura."
+cover: dan-no-ura-engi-scroll-5edfbb   # Tosa Mitsunobu, the sea battle of Dan-no-ura, Emperor Antoku Engi, before about 1525; shown on the main page
+span: "1156 – 1192"
+languages: [en]               # widened to the site's languages at the translation step
+default_language: en
+extent: [129.0, 31.0, 142.5, 41.6]
+land: [Japan]
+countries: [Japan, South Korea]
+max_zoom: 15
+families:
+  taira: {priority: 1, color: '#b8302a', color_dark: '#e2675e', aliases: [heike, heishi]}
+  minamoto: {priority: 2, color: '#3b5f8a', color_dark: '#7fa6d6', aliases: [genji, kamakura, yoritomo]}
+  yoshinaka: {priority: 0, color: '#5d7f2e', color_dark: '#9cc463', pattern: hatch, aliases: [kiso]}
+  northern-fujiwara: {priority: 1, color: '#b88a1e', color_dark: '#e2bd55', pattern: dots, aliases: [oshu-fujiwara]}
+  court: {priority: 3, color: '#6b4c8a', color_dark: '#a98bd0', aliases: [imperial-court]}
+  monks: {priority: 3, color: '#7a5a3a', color_dark: '#c09a72', pattern: cross, aliases: [sohei]}

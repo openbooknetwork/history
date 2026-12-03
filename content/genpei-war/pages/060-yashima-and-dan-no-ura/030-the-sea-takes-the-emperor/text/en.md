@@ -1,0 +1,9 @@
+By midday the Taira have lost the battle at [Dan-no-ura](@dan-no-ura-antoku). On the emperor's ship is the child Antoku, six years old, or eight by the Japanese count, with his grandmother Taira no Tokiko, Kiyomori's widow, called the Nun of the Second Rank. She takes the boy in her arms and steps over the side into the [Straits of Shimonoseki](@kanmon-sword). The story goes that she tells him that there is a capital below the waves too. By another account a court lady, Lady Azechi, carries the emperor, and the Nun leaps with the sword.
+
+@image nii-no-ama-antoku
+
+Some of the regalia of the throne go into the sea with them, though which of them, and in whose hands, is told in different ways. The sacred mirror is saved on board, and the jewel is found floating in its box. The sword is lost and never found. The medieval texts disagree on what it was: some call the lost sword a copy, others say a new one was made, or that the old one came back by a miracle. There is a sword at Atsuta Shrine today.
+
+Kenreimon-in, once Taira no Tokuko, Antoku's mother and Kiyomori's daughter, leaps too, but the Minamoto pull her out with a hook. Tomomori drowns himself. By one account he and his foster-brother Ienaga each put on two suits of armour and jump together; in other tellings, and later on the kabuki stage, he goes down with an anchor. Kiyomori's brothers Norimori and Tsunemori die in the water, and so do Sukemori, Arimori, Yukimori and Noritsune. Munemori, head of the Taira, and his son Kiyomune jump as well, but they swim instead of sinking and are hauled out as prisoners.
+
+Yoshitsune reports the battle at [Akamagaseki](@akamagaseki), today's Shimonoseki, in a few lines: "At noon the rebels were routed. Item.—The former Emperor has been drowned." Dan-no-ura ends the Taira bid for power, and with it the war.

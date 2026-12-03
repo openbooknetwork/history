@@ -1,0 +1,58 @@
+- id: kiyomori-dies
+  title: "The Death of Kiyomori"
+  date: "1181 – 1182"
+  when: 1181-03
+  tells: >-
+    Kiyomori dies of a sickness in March 1181 and Munemori leads the Taira. Within three months of his death the
+    Taira stop Minamoto no Yukiie's night crossing of the Sunomata River on the border of Owari and Mino; the
+    sources differ on the month, so the page gives the year alone. In the north the Jō of Echigo march into
+    Shinano against Yoshinaka, and he destroys them at Yokotagawara, in 1181 or 1182 as the sources differ, and
+    overruns Echigo. The Yōwa famine, worst in the capital and the west, halts the great campaigns from mid-1181
+    until the spring of 1183.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.12",
+    "030.13", "030.14"]
+  markers: [heian-kyo-1181, yokotagawara, echigo-1181, shinano-1181]
+  battles: [{ id: sunomata-1181, phases: false }]
+- id: the-army-of-the-north
+  title: "The Army Sent North"
+  date: "Spring 1183"
+  when: 1183-04
+  tells: >-
+    Early in 1183 Yoritomo sends an army into Shinano; Yoshinaka draws back rather than fight his cousin, the two
+    make peace, and Yoshinaka sends his young son to Kamakura as a hostage. The Taira raise a great army under
+    Koremori, a hundred thousand horsemen by the Heike's count, and send it up the Hokurikudō against Yoshinaka.
+    In April and May it takes his fortress of Hiuchi in Echizen, told in the text, where in the tale a monk inside
+    shows the Taira how to drain the lake that guards it, and it pushes Yukiie out of Kaga into Noto.
+  rests_on: ["030.11", "030.15", "030.16", "030.17", "030.18", "030.19", "030.20"]
+  markers: [heian-kyo-spring-1183, hiuchi, shinano-1183, kamakura-hostage-1183]
+  battles: []
+- id: kurikara
+  title: "Kurikara and Shinohara"
+  date: "1183"
+  when: 1183-06
+  tells: >-
+    On the Tonamiyama hills above the Kurikara pass, on the border of Kaga and Etchū, Yoshinaka holds the Taira
+    army on the heights through the day and falls on it after dark from front and rear, driving it into the valley
+    of Kurikara. The oxen with torches on their horns are told as a later telling that some historians repeat,
+    since the Heike tells the night attack without them, and Murdoch and Brinkley count Tonami and Kurikara as two
+    victories. Yoshinaka follows the Taira into Kaga and beats them again at Shinohara, where the old warrior
+    Saitō Sanemori dies, and the Taira are hunted back to Seta. The army of the Taira is gone.
+  rests_on: ["030.16", "030.21", "030.22", "030.23", "030.24", "030.25", "030.26", "030.27", "030.28", "030.29"]
+  markers: [tonamiyama, shinohara]
+  battles: [{ id: kurikara-1183, phases: false }]
+- id: the-taira-leave-the-capital
+  title: "The Taira Leave the Capital"
+  date: "August – December 1183"
+  when: 1183-08
+  tells: >-
+    On 14 August 1183 Munemori burns Rokuhara and leads the Taira out of Kyoto with the child emperor Antoku and
+    the regalia. They burn the palace of Fukuhara, sail for Dazaifu in Kyushu, are driven out, and settle at
+    Yashima off Shikoku, from where they win back fourteen provinces of the San'yōdō and the Nankaidō. Yoshinaka
+    and Yukiie enter the capital with Go-Shirakawa, who makes Antoku's brother Go-Toba emperor without the
+    regalia on 8 September 1183, so Japan has two emperors. Yoshinaka sends an army west, and late in 1183 the
+    Taira beat it at sea off Mizushima, fighting from ships tied together; then they beat Yukiie at Muroyama in
+    Harima, told in the text.
+  rests_on: ["030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38", "030.39",
+    "030.40", "030.41", "030.42", "030.43"]
+  markers: [heian-kyo-1183, rokuhara-1183, fukuhara-1183, dazaifu-1183, yashima-1183, muroyama]
+  battles: [{ id: mizushima-1183, phases: false }]

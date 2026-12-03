@@ -1,0 +1,29 @@
+# Written by content/genpei-war/.plans/dan-no-ura-1185.mjs. Change it there and run it again.
+title: "Dan-no-ura: the Duel of Bows"
+date: "25 April 1185, morning"
+when: 1185-04
+zones: []
+routes: []
+sources:
+  - "A. L. Sadler (tr.), The Heike Monogatari, vol. XI (1921)"
+  - "James Murdoch, A History of Japan, vol. 1 (1925), ch. XII"
+  - "F. Brinkley and Dairoku Kikuchi, A History of the Japanese People (1915), ch. XXV"
+  - "Wikipedia, Battle of Dan-no-ura"
+bbox: [130.9507, 33.94934, 130.99582, 33.98813]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: taira, type: ships, at: [130.97396, 33.96627], width: 1200, depth: 250, facing: 50, id: yamaga-van, name: 'Taira van under Yamaga Hidetō, 500 ships by one account, his best archers in the bows', rows: 3}
+    - {side: taira, type: ships, at: [130.96835, 33.96588], width: 700, depth: 200, facing: 50, id: matsuura, name: 'The Matsuura band, 300 ships by one account', rows: 2}
+    - {side: taira, type: ships, at: [130.97357, 33.96068], width: 350, depth: 200, facing: 50, id: taguchi, name: Taguchi Shigeyoshi’s squadron of Shikoku men, rows: 2}
+    - {side: taira, type: ships, at: [130.9667, 33.96119], width: 700, depth: 250, facing: 50, id: taira-nobles, name: 'The Taira nobles under Tomomori, 200 ships by one account; Munemori and the emperor Antoku on board', rows: 2}
+    - {side: minamoto, type: ships, at: [130.97869, 33.96959], width: 800, depth: 250, facing: 230, id: minamoto-main, name: Minamoto fleet under Yoshitsune, rows: 3}
+    - {side: minamoto, type: ships, at: [130.97445, 33.97381], width: 300, depth: 250, facing: 230, id: tanzo, name: 'Tanzō of Kumano, 200 ships by one account', rows: 2}
+    - {side: minamoto, type: ships, at: [130.98301, 33.96529], width: 300, depth: 250, facing: 230, id: kono, name: 'Kōno Michinobu of Iyo, 150 ships by one account', rows: 2}
+  arrows:
+    - {side: minamoto, path: [[130.99076, 33.97805], [130.98537, 33.97498], [130.98031, 33.97072]], width: 110, id: minamoto-main-up, name: The Minamoto fleet comes up from the east}
+    - {side: minamoto, path: [[130.98589, 33.9829], [130.98063, 33.97969], [130.97585, 33.97516]], width: 70, id: tanzo-up, name: Tanzō takes station on the northern wing}
+    - {side: minamoto, path: [[130.99564, 33.9732], [130.99094, 33.96943], [130.98477, 33.96629]], width: 70, id: kono-up, name: Kōno takes station on the southern wing}
+    - {side: taira, path: [[130.97343, 33.96885], [130.97558, 33.97036]], width: 60, id: taira-volleys, name: Volleys from the archers in the Taira bows, style: fire}
+    - {side: minamoto, path: [[130.97915, 33.96695], [130.97699, 33.96544]], width: 60, id: minamoto-volleys, name: The Minamoto shoot back at long range, style: fire}
+markers: [dan-no-ura-the-bow-duel-hideto, dan-no-ura-the-bow-duel-taguchi, dan-no-ura-the-bow-duel-tomomori, dan-no-ura-the-bow-duel-yoshitsune, dan-no-ura-the-bow-duel-tanzo, dan-no-ura-the-bow-duel-kono]

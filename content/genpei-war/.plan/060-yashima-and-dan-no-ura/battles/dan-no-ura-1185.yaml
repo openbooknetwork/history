@@ -1,0 +1,114 @@
+id: dan-no-ura-1185
+name: Battle of Dan-no-ura
+date: "25 April 1185"
+sources:
+  - file: .references/archive.org-download-TheHeikeMonogatari-HeikeMonogatari.-djvu.txt.txt
+    gives: >-
+      Sadler's Heike, vol. XI, chs. 8 and 9: the place and day, the ships of each side, the allies' ships, the three
+      Taira fleets and Yamaga Hidetō's archers in the bows, the Taira pressing on after the first attack, the tide,
+      Shigeyoshi's desertion and the plan he gives away, the men of Shikoku and Kyushu going over, the sailors and
+      helmsmen cut down
+    claims: ["060.16", "060.17", "060.18", "060.19", "060.20", "060.22", "060.23", "060.24", "060.25", "060.26"]
+  - file: .references/archive.org-download-dli.bengal.10689.2241-10689.2241-djvu.txt.txt
+    gives: >-
+      Murdoch, A History of Japan vol. 1, ch. XII: Tomomori up from Hikoshima, the Taira line where the straits
+      widen into the Inland Sea, the Minamoto opposite at about 350 yards, the archery duel, the close fight with
+      the Minamoto driven back until a little before noon, the turn of the tide, Taguchi's squadron going over,
+      the counts of ships, Yoshitsune's dispatch of the rout at noon
+    claims: ["060.15", "060.16", "060.17", "060.18", "060.19", "060.21", "060.22", "060.23", "060.24", "060.25", "060.37"]
+  - file: .references/archive.org-download-ahistoryofthejap27604gut-27604-8.txt.txt
+    gives: >-
+      Brinkley, A History of the Japanese People, ch. XXV: Noriyori in Bungo, the gathering at Ōshima, the fleets of
+      700 to 800 and some 500, the date, the archery duel at long range, the close fight, Taguchi's desertion
+    claims: ["060.15", "060.16", "060.17", "060.18", "060.21", "060.22", "060.24", "060.25"]
+  - file: .wikipedia/Battle_of_Dan-no-ura.wiki
+    gives: >-
+      the article, after Turnbull and Sansom, read beside the sources above only: the three Taira squadrons and the
+      Minamoto abreast, the long-range archery, the tide, Taguchi's squadron attacking from the rear, the helmsmen
+      and rowers shot down
+    claims: ["060.17", "060.18", "060.20", "060.21", "060.23", "060.25", "060.26", "060.38"]
+ground:
+  field: >-
+    Open water at the eastern mouth of the Straits of Shimonoseki, off Dan-no-ura below Akamagaseki on the Nagato
+    shore of Honshu, with the Kyushu shore at Moji to the south (060.17). The Taira line lies just beyond the spot
+    where the straits begin to widen out into the Inland Sea (060.21). No river or lake lies on the field:
+    scripts/ground.mjs on the box 130.85,33.90,131.08,34.02 found only the coasts, which the map draws. Drawn at the
+    places of today, reconstruction: Dan-no-ura about [130.962, 33.964]; the narrows between Dan-no-ura and Moji
+    about [130.960, 33.958]; the Taira line about 1 km east of the narrows, about [130.975, 33.962]; the Minamoto
+    line some 350 yards (about 320 m) east of it (060.21). Hikoshima, Tomomori's base, lies at the western mouth of
+    the straits about [130.90, 33.95] (060.16), beyond the frame of the phases. Noriyori's army holds Bungo, ashore
+    in Kyushu to the south-east, and takes no part (060.15).
+  facing: >-
+    The Taira face east, out of the straits toward the Inland Sea; the Minamoto face west, into the straits. The
+    sources put the Taira line at the widening of the straits and the Minamoto opposite it (060.21); the compass
+    facing is inferred from the Minamoto coming on from Ōshima in Suō to the east and Tomomori from Hikoshima to
+    the west (060.16).
+  front: unknown
+  basis: sourced
+sides:                         # the Taira from the van to the rear, as the Heike lists them; the Minamoto from the
+                               # Nagato shore on the north to the Kyushu shore on the south, a reconstruction
+  - name: Taira
+    family: taira
+    units:
+      - { id: yamaga-van, type: ships, commander: "Yamaga Hidetō", strength: "500 ships (the Heike), with his best archers in the bows", claim: "060.20" }
+      - { id: matsuura, type: ships, commander: "unknown; the Matsuura band", strength: "300 ships (the Heike)", claim: "060.20" }
+      - { id: taguchi, type: ships, commander: "Taguchi Shigeyoshi", strength: unknown, claim: "060.25" }
+      - { id: taira-nobles, type: ships, commander: "Taira no Tomomori; Taira no Munemori and Antoku on board", strength: "200 ships (the Heike)", claim: "060.20" }
+  - name: Minamoto
+    family: minamoto
+    units:
+      - { id: tanzo, type: ships, commander: "Tanzō", strength: "200 ships (the Heike)", claim: "060.19" }
+      - { id: minamoto-main, type: ships, commander: "Minamoto no Yoshitsune", strength: "the rest of the fleet; the fleet's whole count differs, see the card", claim: "060.20" }
+      - { id: kono, type: ships, commander: "Kōno Michinobu", strength: "150 ships (the Heike)", claim: "060.19" }
+phases:
+  - page: dan-no-ura-the-bow-duel
+    title: "Dan-no-ura: the duel of bows"
+    opens: >-
+      The Taira line is formed off Dan-no-ura where the straits begin to widen (060.21), Tomomori come up from
+      Hikoshima with every ship (060.16). The Heike's three fleets stand van to rear: Yamaga Hidetō's 500 in front
+      with archers in the bows, the Matsuura's 300 behind, the Taira nobles' 200 last (060.20). Taguchi's squadron
+      has its place in the line (060.24); where in it, no source says, and it is drawn beside the Matsuura
+      (reconstruction from 060.24 and 060.25: a place from which it can turn on the Taira rear). The Minamoto come
+      on from the east, ships abreast (060.20).
+    moves:
+      - { unit: minamoto-main, does: "comes up and falls into position opposite the Taira line, about 350 yards from it", basis: sourced, claim: "060.21" }
+      - { unit: tanzo, does: "takes station on the northern wing of the Minamoto line", basis: reconstruction, why: "Tanzō's ships joined before the battle (060.19); no source gives their place in the line, and they are drawn on a wing so the allies show apart" }
+      - { unit: kono, does: "takes station on the southern wing of the Minamoto line", basis: reconstruction, why: "Kōno's ships joined before the battle (060.19); no source gives their place in the line, and they are drawn on a wing so the allies show apart" }
+      - { unit: yamaga-van, does: "looses volleys from the archers in its bows", basis: sourced, claim: "060.20" }
+      - { unit: minamoto-main, does: "exchanges arrows with the Taira at long range", basis: sourced, claim: "060.21" }
+    decides: >-
+      Nothing: the duel of bows at range is long and inconclusive (060.21).
+  - page: dan-no-ura-the-fleets-close
+    title: "Dan-no-ura: the fleets close"
+    opens: >-
+      The two lines stand as the duel left them, about 350 yards apart (060.21), the Taira in their three fleets
+      with Taguchi among them (060.20, 060.24), the Minamoto abreast with the allies on the wings (060.20; the wings
+      a reconstruction, as in the first phase).
+    moves:
+      - { unit: yamaga-van, does: "closes with the Minamoto line and boards, the van leading", basis: sourced, claim: "060.22" }
+      - { unit: matsuura, does: "presses on behind the van into the fight", basis: sourced, claim: "060.22" }
+      - { unit: minamoto-main, does: "is driven back several times and takes the heavier loss until about noon", basis: sourced, claim: "060.22" }
+      - { unit: taira-nobles, does: "holds back in the rear of the line with the emperor's ship", basis: sourced, claim: "060.20" }
+    decides: >-
+      The Taira have the better of the morning and drive the Minamoto back (060.22). The part of the tide is
+      disputed (060.23): Murdoch and the Wikipedia article have it help the Taira now and turn about noon, the
+      Heike has it carry the Taira down against their will from the start. No arrow of the tide is drawn.
+  - page: dan-no-ura-taguchi-goes-over
+    title: "Dan-no-ura: Taguchi goes over"
+    opens: >-
+      Towards noon the lines are locked in the close fight, the Minamoto pushed back toward the east (060.22);
+      Taguchi's squadron is still in the Taira line (060.25).
+    moves:
+      - { unit: taguchi, does: "hauls down the red flag, goes over to the Minamoto and turns on the Taira from the rear", basis: sourced, claim: "060.25" }
+      - { unit: matsuura, does: "goes over to the Minamoto with the other men of Kyushu", basis: reconstruction, why: "060.25 has the men of Shikoku and Kyushu leave the Taira in a body; the Matsuura are a band of Hizen in Kyushu, so their fleet is drawn going over" }
+      - { unit: minamoto-main, does: "leaves the big ships, closes on the ships Taguchi points out, and shoots down their helmsmen and rowers", basis: sourced, claim: "060.26" }
+      - { unit: taira-nobles, does: "drift out of control as their crews fall", basis: sourced, claim: "060.26" }
+    decides: >-
+      The Taira fleet is routed soon after the desertion (060.25); Yoshitsune's dispatch has the rebels routed at
+      noon (060.37). The drowning of the emperor follows on the next page of the section.
+card:
+  site: the Straits of Shimonoseki, off Dan-no-ura and Akamagaseki in Nagato
+  sides:
+    - { name: Minamoto, family: minamoto, commanders: ["Minamoto no Yoshitsune"], strength: "The Heike: 3,000 ships; Azuma Kagami: 840; Murdoch: about 700 in most accounts; Brinkley: 700 to 800" }
+    - { name: Taira, family: taira, commanders: ["Taira no Tomomori", "Taira no Munemori"], strength: "The Heike: 1,000 ships; Azuma Kagami: about 600; Murdoch: no more than 500; Brinkley: some 500", casualties: "Antoku, Tomomori and Taira lords drowned; Munemori and his son taken" }
+  outcome: Decisive Minamoto victory; the Taira fleet is destroyed and the war ends

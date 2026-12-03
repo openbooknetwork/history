@@ -1,0 +1,20 @@
+- step: plan
+  task: plan
+  status: pass
+  changed_files:
+    - content/genpei-war/.plan/040-cousins-at-war/pages.yaml
+    - content/genpei-war/.plan/040-cousins-at-war/map.yaml
+    - content/genpei-war/.plan/040-cousins-at-war/text.yaml
+    - content/genpei-war/.plan/040-cousins-at-war/battles.yaml
+    - content/genpei-war/shared/battles/awazu-1184/battle.yaml
+  faults: []
+  unresolved:
+    - "Awazu and Uji get no Western day: only Wikipedia gives one (21 Feb 1184, New Year's Day 1184), and they disagree. Pages say early 1184."
+    - "Halt of the brothers: map follows Murdoch's Ise; the text gives the Heike's Atsuta too (040.16)."
+  stale: []
+  notes:
+    - "3 pages, as the brief expects. No page added, dropped or split; no phases."
+    - "Markers changed: tokaido and tosando dropped (the grant is drawn as zone kamakura-1183); Kyoto taken off fire-at-the-hojuji (the Hojuji marker stands in it); ids made unique: heian-kyo-guests-1183, kamakura-grant-1183, kamakura-1184, heian-kyo-1184."
+    - "the-rough-guests tells the grant as the manors of the Tokaido and Tosando (040.5), not 'the lands of the east'."
+    - "All three pages rest on single claims; disputed: 040.16 (fire-at-the-hojuji), 040.19 and 040.31 (the-last-ride)."
+    - "The map design lacks no family or zone. The-last-ride shows kamakura-1183 alone; Omi and the home provinces show bare, as no zone covers them in early 1184."

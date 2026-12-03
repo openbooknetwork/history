@@ -1,0 +1,74 @@
+- id: 030-story-auditor-1
+  severity: wrong
+  file: content/genpei-war/pages/030-yoshinaka/010-kiyomori-dies/page.yaml
+  field: zones
+  new: "Show Yoshinaka's lands on 'The Death of Kiyomori' (Shinano, and Echigo after Yokotagawara), as a zone of the yoshinaka family. The map design gives no Yoshinaka zone for 1181-1182, so map-design.yaml needs one, then .plans/zones.mjs and .plans/pages030.mjs."
+  source: "Capture kiyomori-dies.png: Shinano is bare land with a green Yoshinaka marker, between 'Nara Burns' (yoshinaka-1180) and 'The Army Sent North' (yoshinaka-1183), which both show it held. The text has Yoshinaka holding Shinano and overrunning Echigo (020.33, 030.9, 030.11). agents/pages.md: no land shows bare between two pages that show it held. The 030 map plan notes the gap itself."
+  kind: map
+  claim: "030.9"
+  introduced: map-design
+  owner: map-architect
+  state: open
+- id: 030-story-auditor-2
+  severity: weak
+  file: content/genpei-war/shared/battles/mizushima-1183/battle.yaml
+  field: sides[1].commanders
+  replaces: value
+  old: '["Ashikaga Yoshikiyo"]'
+  new: '["Ashikaga (or Yada) Yoshikiyo"]'
+  source: "030.40 (disputed): Yada Yoshikiyo in the Heike, Ashikaga Yoshikiyo in Brinkley. The text gives both; the card settles the family name."
+  kind: battle
+  claim: "030.40"
+  introduced: battles
+  owner: battle-implementor
+  state: open
+- id: 030-story-auditor-3
+  severity: weak
+  file: content/genpei-war/pages/030-yoshinaka/030-kurikara/text/en.md
+  field: body
+  replaces: clause
+  old: "are not in the tale. They belong to a later telling, in which Yoshinaka has learned the trick from Tian Dan, a general of ancient China."
+  new: "are not in the tale's account of the night. Some historians tell them as fact, and say Yoshinaka took the trick from Tian Dan, a general of ancient China."
+  source: "030.24 (disputed): Brinkley and the Kurikara article (after Turnbull) tell the oxen as fact, the article names Tian Dan; Sadler's Heike has no oxen; 'No source read says where the oxen story comes from', and the digest asks for 'a later telling that some historians repeat'. The text gives the oxen an origin no source gives, and leaves out that historians tell them as fact."
+  kind: attribution
+  claim: "030.24"
+  introduced: texts
+  owner: section-writer
+  state: fixed
+- id: 030-fact-checker-1
+  severity: weak
+  file: content/genpei-war/pages/030-yoshinaka/030-kurikara/text/en.md
+  field: body
+  replaces: clause
+  old: "are not in the earliest tellings. They belong to a later one, often repeated as fact, in which Yoshinaka has learned the trick from Tian Dan, a general of ancient China."
+  new: "are missing from some tellings of the night. Others tell them as fact, and say Yoshinaka took the trick from Tian Dan, a general of ancient China."
+  source: "030.24 (disputed): the Heike tells the night attack with no oxen; Brinkley and Battle_of_Kurikara_Pass.wiki tell them as fact, the article with Tian Dan; 'No source read says where the oxen story comes from.' No file says which telling is earliest or later."
+  kind: attribution
+  claim: "030.24"
+  introduced: texts
+  owner: section-writer
+  state: fixed
+- id: 030-fact-checker-2
+  severity: weak
+  file: content/genpei-war/pages/030-yoshinaka/010-kiyomori-dies/text/en.md
+  field: body
+  replaces: clause
+  old: "The poet Kamo no Chōmei, who lives through it, counts 42,300 dead in the centre of the capital in two months."
+  new: "By one count, 42,300 people die in the centre of the capital in two months."
+  source: "030 claim on the Yōwa famine: 'The numbers of those who died in central Kiōto during the fourth and fifth months alone were 42,300'. rules.md and agents/text.md: the body names no author and no witness."
+  kind: attribution
+  introduced: texts
+  owner: section-writer
+  state: fixed
+- id: 030-fact-checker-3
+  severity: weak
+  file: content/genpei-war/shared/battles/sunomata-1181/battle.yaml, kurikara-1183/battle.yaml, mizushima-1183/battle.yaml
+  field: sides
+  old: "Each strength and casualty figure opens with 'The Heike:'"
+  new: "Each figure ends with 'by one account'; Kurikara's casualties add 'thousands at the least'"
+  source: "rules.md: the text names no author and no book. 030.25: Brinkley says only that thousands died."
+  kind: battle
+  claim: "030.25"
+  introduced: battles
+  owner: battle-implementor
+  state: fixed

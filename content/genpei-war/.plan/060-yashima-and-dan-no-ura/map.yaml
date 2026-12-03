@@ -1,0 +1,129 @@
+across-to-yashima:
+  bbox: [130.6, 33.5, 135.8, 35.0]
+  zones: [taira-1184, kamakura-1184]
+  routes:
+    - id: yoshitsune-1185-yashima
+      family: minamoto
+      stations: [Watanabe, Katsuura, the Ōsaka pass, Yashima]
+      passage: "Heike XI, chs. 1 to 3 (Sakaro, The Fight at Katsuura, The Crossing of Osaka); Murdoch ch. XII"
+      basis: reconstruction
+      why: >-
+        The stations are the Heike's. The sea track from Watanabe to the Awa coast is drawn straight across the
+        mouth of Ōsaka Bay, since no source gives it, and the landing stands at Katsuura, the Heike's name; Murdoch
+        names Amako strand and the Wikipedia article Tsubaki Bay, all on the Awa coast. The march runs north over
+        the pass on the Awa and Sanuki border to the shore facing Yashima.
+    - id: kajiwara-1185-yashima
+      family: minamoto
+      stations: [Watanabe, Yashima]
+      passage: "Brinkley ch. XXV, Battle of Yashima; Murdoch ch. XII"
+      basis: reconstruction
+      why: >-
+        Brinkley gives the main fleet's start at Watanabe and its arrival off Yashima on 25 March, after the Taira
+        had gone; the track between, through the eastern Inland Sea, is inferred.
+    - id: taira-1185-flight-west
+      family: taira
+      stations: [Yashima, Shido Bay, Hikoshima]
+      passage: "Heike XI, ch. 7 (The Fight at Shido); Murdoch ch. XII; Brinkley ch. XXV"
+      basis: reconstruction
+      why: >-
+        The stations are sourced: Shido Bay in the Heike and Brinkley, Hikoshima in Murdoch. The track west from
+        Shido down the Inland Sea to the straits is inferred, as no source names a station between.
+  markers:
+    watanabe:
+      name: Watanabe
+      what: "the Minamoto fleet gathers for Yashima, March 1185"
+      basis: sourced
+    awa-landing:
+      name: Katsuura
+      what: "Yoshitsune lands after the storm crossing, March 1185"
+      basis: reconstruction
+      why: >-
+        The sources name the landing three ways, all on the coast of Awa: Katsuura in the Heike, Amako strand in
+        Murdoch, Tsubaki Bay in the Wikipedia article. The marker stands at Katsuura, near today's Komatsushima,
+        the Heike's name and the one names.yaml places.
+    mure:
+      name: Mure
+      what: "Yoshitsune's men fire the houses, March 1185"
+      basis: sourced
+    yashima-1185:
+      name: Yashima
+      what: "the Taira palace, burned as they take to their ships"
+      basis: sourced
+      rank: 2
+    shido-bay:
+      name: Shido Bay
+      what: "the Taira are attacked again and sail west, March 1185"
+      basis: sourced
+    hikoshima:
+      name: Hikoshima
+      what: "Tomomori's base in the straits, spring 1185"
+      basis: sourced
+  unmarked:
+    Takamatsu: "fired with Mure, on the shore facing Yashima; its icon would stand on Yashima's, and the page has six markers and the card"
+    the Ōsaka pass: "a station of Yoshitsune's night march that the route shows"
+    Iyo: "where Kōno Michinobu's ships came from and the Taira's men were away; named in passing"
+the-fleets-meet:
+  bbox: [130.5, 33.0, 132.5, 34.3]
+  zones: [taira-1184, kamakura-1184]
+  routes:
+    - id: minamoto-1185-dan-no-ura
+      family: minamoto
+      stations: [Ōshima, Dan-no-ura]
+      passage: "Brinkley ch. XXV, Battle of Dan-no-ura; Murdoch ch. XII"
+      basis: reconstruction
+      why: >-
+        Brinkley gives the gathering at Ōshima off Suō by 22 April and Murdoch the advance to within reach of the
+        Taira; the track west along the coast of Suō and Nagato to the straits is inferred.
+    - id: tomomori-1185-dan-no-ura
+      family: taira
+      stations: [Hikoshima, Dan-no-ura]
+      passage: "Murdoch ch. XII; Brinkley ch. XXV"
+      basis: sourced
+      why: "Murdoch and Brinkley both have Tomomori come up from Hikoshima to the main fleet; the two are a few miles apart."
+  markers:
+    oshima-suo:
+      name: Ōshima
+      what: "the whole Minamoto fleet gathers, 22 April 1185"
+      basis: sourced
+    hikoshima-tomomori:
+      name: Hikoshima
+      what: "Tomomori sails up to join the fleet, April 1185"
+      basis: sourced
+    dan-no-ura:
+      name: Dan-no-ura
+      what: "the last battle of the war, 25 April 1185"
+      basis: sourced
+      rank: 2
+    kanmon-straits:
+      name: Straits of Shimonoseki
+      what: "the narrow sea where the fleets fought, 25 April 1185"
+      basis: sourced
+    bungo:
+      name: Bungo
+      what: "Noriyori's army holds the province, spring 1185"
+      basis: reconstruction
+      why: "Brinkley names the province alone and no camp; the marker stands near the middle of Bungo."
+  unmarked:
+    Akamagaseki: "the place the battle is named for in the Heike and the Azuma Kagami; marked on the next page"
+    Kumano: "Tanzō's ships came from there; named in passing"
+the-sea-takes-the-emperor:
+  bbox: [130.8, 33.88, 131.08, 34.03]
+  zones: [kamakura-1185]
+  bare:
+    taira-1184: "the Taira fleet is destroyed on this page, and their hold on the straits ends with it"
+  markers:
+    dan-no-ura-antoku:
+      name: Dan-no-ura
+      what: "Antoku drowns with his grandmother, 25 April 1185"
+      basis: sourced
+      rank: 2
+    akamagaseki:
+      name: Akamagaseki
+      what: "Yoshitsune reports the rebels routed at noon, April 1185"
+      basis: sourced
+    kanmon-sword:
+      name: Straits of Shimonoseki
+      what: "the sword of the regalia is lost in the sea, 25 April 1185"
+      basis: sourced
+  unmarked:
+    Atsuta Shrine: "where a sword is kept today; far beyond the frame, and named only in the account of the sword"

@@ -1,0 +1,125 @@
+heian-japan-and-hogen:
+  bbox: [133.4, 33.9, 136.4, 35.5]
+  zones: []
+  routes: []
+  markers:
+    heian-kyo: { name: Kyoto, what: "Heian-kyō, seat of the court since 794", basis: sourced, rank: 2 }
+    enryaku-ji: { name: Enryaku-ji, what: "the temple of Mount Hiei and its warrior monks", basis: sourced }
+    mii-dera: { name: Mii-dera, what: "Onjō-ji at the foot of Mount Hiei, near Ōtsu", basis: sourced }
+    kofuku-ji: { name: Kōfuku-ji, what: "the great temple of Nara and its warrior monks", basis: sourced }
+    shirakawa-palace:
+      name: Shirakawa palace
+      what: "Sutoku's palace, burnt by Kiyomori and Yoshitomo on the night of 29 July 1156"
+      basis: reconstruction
+      why: "The sources place the palace in the Shirakawa quarter east of the Kamo River and give no site within it; the marker stands in that quarter."
+      rank: 3
+    sanuki:
+      name: Sanuki
+      what: "the province on Shikoku where Sutoku was exiled"
+      basis: reconstruction
+      why: "The sources name the province alone; the marker stands at its centre, near Sakaide."
+  unmarked:
+    Mount Hiei: "Enryaku-ji stands for the mountain and its monks."
+    Nara: "Kōfuku-ji stands for the city."
+    Izu islands: "Tametomo's exile is a clause of the text; the islands lie outside the frame."
+    Ise: "named only as the home of Kiyomori's branch of the Taira."
+    Aki: "named only as the province Kiyomori once governed."
+heiji-rebellion:
+  bbox: [135.0, 34.0, 142.0, 39.6]
+  zones: [fujiwara-mutsu-dewa]
+  bare:
+    taira-1179: "the Taira come to rule the court only after this page; their zone stands from kiyomori-rules on"
+  routes:
+    - id: yoshitomo-1160-flight
+      family: minamoto
+      stations: [Heian-kyō, Seta, Mino, Owari]
+      passage: "Murdoch, A History of Japan, vol. 1, ch. The Greatness of the Taira, pp. 305-306"
+      basis: reconstruction
+      why: >-
+        Murdoch has Yoshitomo break through the monks of Mount Hiei, disperse his men at Seta, go on to Aohaka in
+        Mino and get as far as Owari, where he is killed; he names no place in Owari. The line runs through Seta
+        and Mino and ends in southern Owari.
+    - id: yoshitsune-1174-north
+      family: minamoto
+      stations: [Kurama temple, Hiraizumi]
+      passage: "Brinkley, A History of the Japanese People, ch. XXIV; Murdoch, vol. 1, ch. The Fall of the Taira, pp. 355-356"
+      basis: reconstruction
+      why: "The sources give the start at Kurama and the end at Hiraizumi and no road; the line joins the two."
+  markers:
+    sanjo-palace:
+      name: Sanjō palace
+      what: "Go-Shirakawa's palace, seized and burnt on the night of 19 January 1160"
+      basis: sourced
+      rank: 2
+    rokuhara:
+      name: Rokuhara
+      what: "the Taira mansion east of the Kamo River, where Nijō fled and the Minamoto attack failed"
+      basis: sourced
+      rank: 1
+    owari:
+      name: Owari
+      what: "the province where Yoshitomo was killed in his bath, February 1160"
+      basis: reconstruction
+      why: "Murdoch and the article name the province and no place; the marker stands in southern Owari."
+    izu:
+      name: Izu
+      what: "the peninsula Yoritomo was exiled to in 1160"
+      basis: sourced
+    kurama-temple:
+      name: Kurama temple
+      what: "the temple north of the capital where the baby Yoshitsune was placed"
+      basis: sourced
+    hiraizumi:
+      name: Hiraizumi
+      what: "seat of Fujiwara no Hidehira, who took in Yoshitsune about 1174"
+      basis: sourced
+  unmarked:
+    Kumano: "Kiyomori was only on the road to it; the frame does not reach it and the text names it."
+    Mount Hiei: "the monks who held the road on the Minamoto retreat are a clause of the text."
+kiyomori-rules:
+  bbox: [130.0, 33.0, 136.5, 35.6]
+  zones: [taira-1179]
+  routes:
+    - id: taira-inland-sea
+      family: taira
+      stations: [Fukuhara, Ondo channel, Itsukushima]
+      passage: "Murdoch, A History of Japan, vol. 1, ch. The Greatness of the Taira, p. 325"
+      basis: reconstruction
+      why: >-
+        Murdoch says the sea road from Fukuhara to Hiroshima, in Aki, was improved for Kiyomori, the Ondo channel a main part of
+        the work; the line follows the coast of the Inland Sea through the channel to Itsukushima.
+    - id: kiyomori-1179-capital
+      family: taira
+      stations: [Fukuhara, Toba palace]
+      passage: "Murdoch, A History of Japan, vol. 1, ch. The Greatness of the Taira, pp. 324-325"
+      basis: reconstruction
+      why: "Murdoch gives the start at Fukuhara and the coming to the capital, and no road; the line joins Fukuhara to the capital."
+  markers:
+    fukuhara:
+      name: Fukuhara
+      what: "Kiyomori's seat and harbour on the Inland Sea, at today's Kobe"
+      basis: sourced
+    ondo-channel:
+      name: Ondo channel
+      what: "the strait cut on the sea road between Fukuhara and Aki"
+      basis: sourced
+    itsukushima:
+      name: Itsukushima
+      what: "the shrine Kiyomori honoured, rebuilt larger with his money in 1168"
+      basis: sourced
+    shishigatani:
+      name: Shishigatani
+      what: "the villa where the plot of 1177 was hatched"
+      basis: reconstruction
+      why: "The sources name the valley in the hills east of the capital and no site; the marker stands in the valley."
+      rank: 1
+    toba-palace:
+      name: Toba palace
+      what: "where Kiyomori shut up Go-Shirakawa late in 1179"
+      basis: sourced
+      rank: 2
+  unmarked:
+    Kyoto: "the capital is marked on the section's first page; Shishigatani and the Toba palace stand for it here."
+    the Inland Sea: "the water itself shows it, and the route runs along it."
+    Song China: "lies outside the frame; the trade is told in the text."
+    Aki: "Itsukushima stands for the province."

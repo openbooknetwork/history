@@ -1,0 +1,49 @@
+- id: brothers-apart
+  title: "Brothers Apart"
+  date: "1185 – 1186"
+  when: 1185-06
+  tells: >-
+    Yoritomo turns against Yoshitsune, who waits at Koshigoe outside Kamakura and is sent back; Yoshitsune takes a
+    court order against his brother, flees the capital and loses his ships in a storm off Daimotsu Bay, and Shizuka
+    is taken at Yoshino; the court grants Yoritomo the right to name military governors (shugo) and stewards (jitō)
+    across the land.
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6", "070.7", "070.8", "070.9", "070.10", "070.11",
+    "070.12", "070.13", "070.44"]
+  markers: [kamakura-1185, koshigoe, heian-kyo-1185, daimotsu, yoshino]
+  battles: []
+- id: the-flight-north
+  title: "The Flight North"
+  date: "1187 – 1189"
+  when: 1187
+  tells: >-
+    Yoshitsune, hunted across the land, reaches Fujiwara no Hidehira at Hiraizumi; Hidehira dies in 1187, and his
+    son Yasuhira, pressed by Kamakura and the court, attacks Yoshitsune at Koromogawa in 1189, where Yoshitsune
+    dies and Benkei with him.
+  rests_on: ["070.14", "070.15", "070.16", "070.17", "070.18", "070.19", "070.20", "070.21", "070.22", "070.23",
+    "070.24"]
+  markers: [hiraizumi-1187, koromogawa-no-tachi, kamakura-1188]
+  battles: []
+- id: the-conquest-of-the-north
+  title: "The Conquest of the North"
+  date: "Autumn 1189"
+  when: 1189-09
+  tells: >-
+    Yoritomo marches north in three columns, breaks the Fujiwara at Mount Atsukashi, takes Taga Castle, enters a
+    burnt Hiraizumi, and Yasuhira is killed in flight by his own man: Mutsu and Dewa join the realm.
+  rests_on: ["070.13", "070.19", "070.25", "070.26", "070.27", "070.28", "070.29", "070.30", "070.31", "070.32",
+    "070.33", "070.34", "070.35", "070.36", "070.37"]
+  markers: [kamakura-1189, shirakawa-barrier, atsukashiyama, taga-castle, hiraizumi-1189, nienosaku]
+  battles:
+    - { id: oshu-1189, phases: false }
+- id: the-shogun
+  title: "The Shogun"
+  date: "1192"
+  when: 1192
+  tells: >-
+    Go-Shirakawa dies and Yoritomo is named shogun; the military government at Kamakura stands beside the court in
+    Kyoto rather than in its place; after Yoritomo the Hōjō rule through it, and blind singers carry *The Tale of
+    the Heike* and the memory of the war.
+  rests_on: ["070.38", "070.39", "070.40", "070.41", "070.42", "070.43", "070.44", "070.45", "070.46", "070.47",
+    "070.48", "070.49"]
+  markers: [kamakura-1192, heian-kyo-1192]
+  battles: []

@@ -1,0 +1,33 @@
+# Written by content/genpei-war/.plans/ichi-no-tani-1184.mjs. Change it there and run it again.
+title: "Ichi-no-Tani: the shore"
+date: "20 or 21 March 1184"
+when: 1184-03-20
+zones: []
+routes: [taira-1184-ichi-no-tani-yashima]
+sources:
+  - "A. L. Sadler (tr.), The Heike Monogatari, vol. IX"
+  - "Royall Tyler (tr.), The Tale of the Heike, ch. 9 (excerpt, Foreign Policy Research Institute)"
+  - "James Murdoch, A History of Japan, vol. I, ch. XII"
+  - "Frank Brinkley, A History of the Japanese People, ch. XXV"
+  - "JAANUS, Japanese Architecture and Art Net Users System, entry on Kumagai Naozane and Atsumori"
+bbox: [135.07197, 34.62057, 135.21719, 34.71104]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: taira, path: [[135.10341, 34.65088], [135.10363, 34.6459], [135.10374, 34.64093], [135.10363, 34.63641]], width: 60, id: ichi-no-tani-wall, name: 'The wall of boulders and felled trees at Ichi-no-Tani, from the foot of the cliffs into the shallows'}
+    - {side: taira, path: [[135.1912, 34.67621], [135.19099, 34.68661], [135.1912, 34.69747], [135.19099, 34.70742]], width: 60, id: ikuta-works, name: 'The works through the Ikuta wood, from the hills to the sea'}
+  units:
+    - {side: minamoto, type: cavalry, at: [135.11455, 34.65133], width: 450, depth: 320, facing: 180, id: yoshitsune, name: 'Minamoto no Yoshitsune and his riders: 3,000 by one account; at the descent seventy to a hundred by others'}
+    - {side: minamoto, type: cavalry, at: [135.10745, 34.64636], width: 700, depth: 320, facing: 90, id: doi-sanehira, name: 'Doi Sanehira’s riders, 7,000 by one account, over the wall'}
+    - {side: taira, type: infantry, at: [135.11564, 34.64319], width: 700, depth: 320, facing: 180, id: tadanori, name: 'The Taira western army under Taira no Tadanori, crowding into the boats'}
+    - {side: taira, type: cavalry, at: [135.08125, 34.63279], width: 300, depth: 320, facing: 270, id: noritsune, name: 'Taira no Noritsune, riding west along the coast to take ship for Yashima'}
+    - {side: taira, type: ships, at: [135.09053, 34.62419], width: 900, depth: 320, facing: 240, id: taira-fleet, name: 'The Taira ships, sailing for Yashima with Munemori, Antoku and the regalia', rows: 2}
+    - {side: taira, type: infantry, at: [135.16587, 34.65947], width: 900, depth: 300, facing: 250, id: tomomori, name: 'Taira no Tomomori’s army, fleeing from the Ikuta wood'}
+    - {side: minamoto, type: cavalry, at: [135.18116, 34.69114], width: 2400, depth: 400, facing: 270, id: noriyori, name: 'The main Minamoto army under Minamoto no Noriyori: some 50,000 to 56,000 horsemen, over the works'}
+  arrows:
+    - {side: minamoto, path: [[135.19863, 34.69114], [135.19208, 34.69023], [135.18443, 34.69114]], width: 180, id: noriyori-sweep, name: Noriyori sweeps over the works of the Ikuta wood}
+    - {side: taira, path: [[135.18553, 34.68933], [135.18007, 34.67938], [135.17242, 34.66762], [135.16751, 34.66174]], width: 150, id: tomomori-flight, name: Tomomori’s army sees the smoke behind it and breaks, style: dashed}
+    - {side: minamoto, path: [[135.09817, 34.64364], [135.10199, 34.6441], [135.10472, 34.6459]], width: 150, id: doi-sanehira-sweep, name: Doi Sanehira sweeps over the western wall}
+    - {side: taira, path: [[135.11947, 34.6554], [135.11018, 34.64771], [135.09708, 34.64048], [135.08343, 34.63369]], width: 130, id: noritsune-ride, name: Noritsune rides west along the coast to take ship for Yashima, style: dashed}
+    - {side: taira, path: [[135.10254, 34.62781], [135.09817, 34.6251], [135.08725, 34.62329], [135.07306, 34.62148]], width: 150, id: taira-fleet-sails, name: The ships sail for Yashima, style: dashed}
+markers: [ichi-no-tani-the-shore-tomomori, ichi-no-tani-the-shore-noriyori, ichi-no-tani-the-shore-doi-sanehira, ichi-no-tani-the-shore-tadanori, ichi-no-tani-the-shore-noritsune, ichi-no-tani-the-shore-munemori, yashima-march-1184]

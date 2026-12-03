@@ -1,0 +1,13 @@
+- step: battles
+  task: audit
+  status: blocked
+  changed_files:
+    - content/genpei-war/shared/battles/ichi-no-tani-1184/battle.yaml
+    - content/genpei-war/.plan/faults/050.yaml
+    - content/genpei-war/.plan/fixes/050.yaml
+  faults: [050-battle-auditor-1]
+  unresolved: []
+  stale: []
+  note: "Ruling on naming sources applied to this battle's card; phase texts and unit labels were already clean.
+    The full audit has not run: Winslow's check of audit-battle-a3301552 waits on build-battle-f5189511, held by
+    another batch."

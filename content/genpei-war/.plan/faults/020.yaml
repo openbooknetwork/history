@@ -1,0 +1,51 @@
+- id: 020-story-auditor-1
+  severity: weak
+  file: content/genpei-war/pages/020-the-call-to-arms/010-the-princes-call/text/en.md
+  field: body
+  replaces: clause
+  old: "In June Kiyomori moves the court"
+  new: "In the summer of 1180 Kiyomori moves the court"
+  source: "020.15: 'early in the sixth month of 1180' (Adolphson, nirc.nanzan-u.ac.jp-journal-6-article-1527-pdf-download.txt); the Heike's 'third day of the sixth month'. No source gives a Western month; rules.md, Dates: never turn a lunar date by hand into a Western month."
+  kind: fact
+  claim: "020.15"
+  introduced: texts
+  owner: section-writer
+  state: open
+- id: 020-story-auditor-2
+  severity: weak
+  file: content/genpei-war/pages/020-the-call-to-arms/010-the-princes-call/markers.yaml
+  field: fukuhara-1180.note
+  replaces: value
+  old: "Kiyomori moves the court here, June 1180"
+  new: "Kiyomori moves the court here, summer 1180"
+  source: "020.15, as for 020-story-auditor-1: the 6th month by the Japanese count, which no source turns into June."
+  kind: map
+  claim: "020.15"
+  introduced: maps
+  owner: cartographer
+  state: open
+- id: 020-story-auditor-3
+  severity: taste
+  file: content/genpei-war/pages/020-the-call-to-arms/030-the-fuji-river/text/en.md
+  field: body
+  replaces: clause
+  old: "*The Tale of the Heike* gives each side far more men than any other count does."
+  new: "*The Tale of the Heike* gives the Taira seventy thousand men against two hundred thousand; other accounts give fifty thousand against twenty-seven thousand."
+  source: "020.31 (disputed): Heike 70,000 Taira in Suruga against 200,000 Minamoto; Murdoch and Brinkley 50,000 against 27,000. rules.md: army sizes are given with their source, or not at all; the sentence as it stands gives the reader nothing concrete."
+  kind: wording
+  claim: "020.31"
+  introduced: texts
+  owner: section-writer
+  state: open
+- id: 020-story-auditor-4
+  severity: taste
+  file: content/genpei-war/shared/images/todai-ji-daibutsuden-8714a1/image.yaml
+  field: caption
+  replaces: value
+  old: "The Great Buddha Hall (Daibutsuden) of Tōdai-ji, Nara, as it stands today"
+  new: "The Great Buddha Hall (Daibutsuden) of Tōdai-ji, Nara, a later rebuilding of the hall burnt in 1180, photographed in <the year of the photograph, from its Commons page>"
+  source: "agents/images.md and the audit list: a caption says what its image shows and when it was made. On 'Nara Burns' the reader takes an undated photograph of the hall for the one the text burns."
+  kind: image
+  introduced: images
+  owner: image-finder
+  state: open

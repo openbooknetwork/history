@@ -1,0 +1,26 @@
+- id: 060-story-auditor-1
+  severity: weak
+  file: content/genpei-war/pages/060-yashima-and-dan-no-ura/010-across-to-yashima/markers.yaml
+  field: awa-landing.label
+  replaces: value
+  old: "Katsuura"
+  new: "Landing in Awa"
+  source: "060.4 (disputed): Katsuura in the Heike, Amako strand in Murdoch, Tsubaki Bay in the Wikipedia article. The text gives all three; the label settles on the Heike's. The plan (060 map.yaml, awa-landing) keeps the point a reconstruction, so the label alone needs to change, with the text's link word left as it is."
+  kind: map
+  claim: "060.4"
+  introduced: plan
+  owner: cartographer
+  state: open
+- id: 060-story-auditor-2
+  severity: weak
+  file: content/genpei-war/pages/060-yashima-and-dan-no-ura/030-the-sea-takes-the-emperor/text/en.md
+  field: body
+  replaces: clause
+  old: "The three regalia of the throne go overboard too, though which of them, and in whose hands, is told in different ways. The sacred mirror is saved on board,"
+  new: "The regalia go into the sea with them, though which of them, and in whose hands, is told in different ways. The sacred mirror is saved on board,"
+  source: "060.30 (which of the regalia went into the sea is disputed) and 060.32 (the mirror was saved on board). The text first sends all three overboard, then saves the mirror on board."
+  kind: wording
+  claim: "060.30"
+  introduced: texts
+  owner: section-writer
+  state: open

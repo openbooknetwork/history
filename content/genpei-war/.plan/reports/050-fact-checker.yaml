@@ -1,0 +1,14 @@
+- step: texts
+  task: check
+  status: pass
+  changed_files:
+    - content/genpei-war/shared/battles/fujito-1185/battle.yaml
+  faults: [050-fact-checker-1]
+  unresolved:
+    - "050.27 disputed: Noriyori's departure is told as '8 October 1184, or on the 12th day of the 9th month by another account'."
+    - "050.32: Fujito is told as 'late in the 9th month by the Japanese count, still in the autumn of 1184', as rules.md sets; 050-story-auditor-1 is applied in the text but still open in the fault list."
+  stale: []
+  turns_on:
+    - "Cliff ride (050 ichi-no-tani, the-cliff): The Heike Monogatari (Sadler), told as 'as the story goes'."
+    - "Fujito crossing (the-road-west): The Heike Monogatari (Sadler), vol. X; year from the Battle of Kojima article."
+  claims_checked: "Round 8 checked what changed since round 7: the Fujito date (050.32), the card fujito-1185, and every text, marker note and caption of 050 for a named book or author. Rounds 1-7 checked the rest."

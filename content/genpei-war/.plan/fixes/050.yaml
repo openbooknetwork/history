@@ -1,0 +1,14 @@
+- fault: 050-battle-auditor-1
+  by: battle-auditor
+  file: content/genpei-war/shared/battles/ichi-no-tani-1184/battle.yaml
+  field: sides
+  old: "Minamoto strength: \"The Tale of the Heike: some 50,000 horsemen under Noriyori and 10,000 under Yoshitsune; Murdoch 70,000; Brinkley 76,000\"; Taira strength: \"The Tale of the Heike: 100,000 men\"; Taira casualties: \"The Tale of the Heike: two thousand heads\""
+  new: "Minamoto strength: \"Some 50,000 horsemen under Noriyori and 10,000 under Yoshitsune by one account; 70,000 or 76,000 in all by others\"; Taira strength: \"100,000 men by one account\"; Taira casualties: \"Two thousand heads by one account\""
+  commit: 58a6e6d6
+- fault: 050-fact-checker-1
+  by: fact-checker
+  file: content/genpei-war/shared/battles/fujito-1185/battle.yaml
+  field: sides
+  old: "Minamoto strength: \"The Tale of the Heike: about 30,000 horsemen\"; Taira strength: \"The Tale of the Heike: about 500 ships\""
+  new: "Minamoto strength: \"About 30,000 horsemen by one account\"; Taira strength: \"About 500 ships by one account\""
+  commit: 58a6e6d6

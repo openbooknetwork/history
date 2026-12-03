@@ -1,0 +1,18 @@
+lnglat: [135.8075, 34.8925]
+name: "Battle of Uji"
+date: "May – June 1180"
+result: "Taira victory; Yorimasa takes his own life and the prince is killed in flight"
+source: https://en.wikipedia.org/wiki/Battle_of_Uji_(1180)
+default_language: en
+families:
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+sides:
+  - name: "Prince Mochihito, Yorimasa and the monks of Mii-dera"
+    color: minamoto
+    commanders: ["Minamoto no Yorimasa", "Prince Mochihito"]
+    strength: "Between about 350 and 1,500, by different accounts"
+  - name: "Taira"
+    color: taira
+    commanders: ["Taira no Shigehira", "Ashikaga Tadatsuna"]
+    strength: "Between about 20,000 and 28,000, by different accounts"

@@ -1,0 +1,19 @@
+lnglat: [135.76, 35.01]
+name: Heiji Rebellion
+date: January – February 1160
+result: Taira victory
+source: https://en.wikipedia.org/wiki/Heiji_rebellion
+default_language: en
+families:
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+images: [heiji-scroll-sanjo]
+sides:
+  - name: Taira
+    color: taira
+    commanders: [Taira no Kiyomori, Taira no Shigemori, Taira no Yorimori]
+    strength: "About 1,000 in the attack on the palace, by one account"
+  - name: Minamoto and Nobuyori
+    color: minamoto
+    commanders: [Minamoto no Yoshitomo, Fujiwara no Nobuyori]
+    strength: "500 or 600"

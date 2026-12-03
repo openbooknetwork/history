@@ -1,0 +1,75 @@
+- id: back-to-fukuhara
+  title: "Back to Fukuhara"
+  date: "Early 1184"
+  when: 1184-03
+  tells: >-
+    While the Minamoto cousins fight each other, the Taira sail back from Yashima to their old base at Fukuhara
+    and build a stronghold at Ichi-no-Tani, a narrow strip between the mountains and the sea, with a wall of
+    stones from the hills to the water, their ships along the shore and a second gate at the Ikuta wood.
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6"]
+  markers: [fukuhara-1184, ichi-no-tani-fort, ikuta-wood-gate, yashima-1184]
+  battles: []
+- id: ichi-no-tani
+  title: "Ichi-no-Tani"
+  date: "20 or 21 March 1184"
+  when: 1184-03-20
+  tells: >-
+    Sent by the retired emperor to win back the regalia, Noriyori strikes the Ikuta gate from the east while
+    Yoshitsune goes round through the hills by Mikusa; The Tale of the Heike has him ride down the cliff behind
+    the stronghold, a place Tyler's notes doubt. The Taira break, Atsumori and Tadanori die, Shigehira is taken,
+    and the rest escape by sea to Yashima.
+  rests_on: ["050.2", "050.3", "050.4", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13",
+    "050.14", "050.15", "050.16", "050.17", "050.18", "050.19", "050.20", "050.21", "050.22", "050.23", "050.24",
+    "050.25", "050.26"]
+  markers: [kyoto-march-1184, mikusa, ikuta-wood, ichi-no-tani, hiyodorigoe, yashima-base-1184]
+  battles:
+    - { id: ichi-no-tani-1184, phases: true }
+- id: ichi-no-tani-the-two-gates
+  title: "Ichi-no-Tani: the two gates"
+  date: "20 or 21 March 1184, morning"
+  when: 1184-03-20
+  tells: >-
+    The Taira hold the strip between the hills and the sea from the wall at Ichi-no-Tani to the Ikuta wood, their
+    ships offshore: Tomomori and Shigehira at the Ikuta gate, Tadanori over the western army, Noritsune and
+    Michimori in the hills behind. In the tale the fight opens at six in the morning on the 7th day of the 2nd
+    month at both gates: Noriyori's army strikes the Ikuta wood from the east, Doi Sanehira's 7,000 the western
+    gate, while Yoshitsune leads his 3,000 round by the hill road. The first attacks make no headway.
+  phase_of: ichi-no-tani-1184
+  markers: []
+  battles: []
+- id: ichi-no-tani-the-cliff
+  title: "Ichi-no-Tani: the cliff"
+  date: "20 or 21 March 1184"
+  when: 1184-03-20
+  tells: >-
+    As The Tale of the Heike tells it, Yoshitsune sends horses down the cliff behind Ichi-no-Tani first and then
+    rides down at the head of his men: 3,000 in the tale, seventy by Murdoch, seventy-five by Brinkley, no more
+    than a hundred after Sansom. Tyler's notes doubt the Hiyodori-goe as the place and give a hill near
+    Tekkaiyama, just above the coast. The riders set fire to the camp, a strong wind spreads it, and the western
+    army breaks for the sea.
+  phase_of: ichi-no-tani-1184
+  markers: []
+  battles: []
+- id: ichi-no-tani-the-shore
+  title: "Ichi-no-Tani: the shore"
+  date: "20 or 21 March 1184"
+  when: 1184-03-20
+  tells: >-
+    At the Ikuta wood the Taira see the smoke behind them and flee, and the Minamoto sweep over both gates. In the
+    rush for the ships overloaded boats sink and many drown; Noritsune rides west and takes ship for Yashima.
+    Kumagai Naozane kills the young Atsumori on the beach, Okabe Tadazumi kills Tadanori, and Shigehira is taken
+    alive; the tale counts two thousand heads. Munemori escapes by sea with Antoku and the regalia to Yashima.
+  phase_of: ichi-no-tani-1184
+  markers: [yashima-march-1184]
+  battles: []
+- id: the-road-west
+  title: "The Road West"
+  date: "October 1184 – January 1185"
+  when: 1185-01
+  tells: >-
+    Noriyori leads a new eastern army out of the capital along the San'yōdō toward Kyushu, harried by Taira
+    landings from the sea they hold. At Fujito, in January 1185, Sasaki Moritsuna rides his horse across the strait to Kojima and the Taira there give way.
+  rests_on: ["050.27", "050.28", "050.29", "050.30", "050.31", "050.32"]
+  markers: [kyoto-october-1184, fujito, kojima, yashima-january-1185]
+  battles:
+    - { id: fujito-1185, phases: false }

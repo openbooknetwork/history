@@ -1,0 +1,19 @@
+lnglat: [133.72, 34.49]
+name: "Battle of Mizushima"
+date: "Late 1183"
+result: "Taira victory; Yoshinaka's army is routed at sea"
+source: https://en.wikipedia.org/wiki/Battle_of_Mizushima
+default_language: en
+families:
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+  yoshinaka: { color: "#5d7f2e", color_dark: "#9cc463" }
+sides:
+  - name: "Taira"
+    color: taira
+    commanders: ["Taira no Tomomori", "Taira no Noritsune"]
+    strength: "A thousand ships by one account"
+  - name: "Yoshinaka"
+    color: yoshinaka
+    commanders: ["Ashikaga (or Yada) Yoshikiyo"]
+    strength: "7,000 men in 500 ships by one account"
+    casualties: "Yoshikiyo killed"

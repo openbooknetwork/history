@@ -1,0 +1,42 @@
+coverage:
+  "010": [scholarly, primary, institution, wikipedia]
+  "020": [scholarly, primary, institution, wikipedia]
+  "030": [scholarly, primary, wikipedia]
+  "040": [scholarly, primary, institution, wikipedia]
+  "050": [scholarly, primary, institution, wikipedia]
+  "060": [scholarly, primary, institution, wikipedia]
+  "070": [scholarly, primary, institution, wikipedia]
+against-the-brief:
+  - id: calendar
+    says: >-
+      The sources date by the Japanese lunar calendar and the articles turn only some dates into Western ones;
+      the brief mixes the two, giving Ishibashiyama (8th month, Western September) as August 1180 beside
+      Western dates such as Uji, June 1180.
+  - id: 050-fujito-date
+    section: "050"
+    says: >-
+      Fujito falls in the 12th month of Juei 3, which in the Western calendar is January 1185, not late 1184.
+  - id: 030-sunomata-date
+    section: "030"
+    says: >-
+      The article gives Sunomata as 6 August 1181; the tale puts it in the 3rd month of 1181, in spring.
+  - id: 010-heiji-year
+    section: "010"
+    says: >-
+      The Heiji Rebellion began in the 12th month of Heiji 1, which is 1159 as a Japanese year and January 1160
+      as a Western date; sources call it the rising of either year.
+  - id: 030-hiuchi-muroyama
+    section: "030"
+    says: >-
+      Hiuchi, spring 1183, and Muroyama, late 1183, where the Taira beat Yukiie again, are battles the brief
+      lacks.
+  - id: 040-hojuji
+    section: "040"
+    says: >-
+      The Siege of Hōjūjidono is a battle in the capital with an article of its own; the brief tells it in the
+      text, with no card.
+  - id: 010-map-changes
+    section: "010"
+    says: >-
+      Section 010 tells court politics and two fights inside one city: few changes for the map across its
+      three pages.

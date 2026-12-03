@@ -1,0 +1,126 @@
+id: ichi-no-tani-1184
+name: Battle of Ichi-no-Tani
+date: "20 or 21 March 1184"   # 050.11: 20 March after Sansom (Wikipedia), 21 March by Brinkley
+sources:
+  - file: .references/archive.org-download-TheHeikeMonogatari-HeikeMonogatari.-djvu.txt.txt
+    gives: "the Taira line and commands, the Minamoto columns and their strengths, the hour, the descent, the fire,
+      the flight to the ships and the dead (Sadler, vol. IX)"
+    claims: ["050.2", "050.4", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15", "050.16",
+      "050.17", "050.19", "050.20", "050.21", "050.22", "050.23", "050.25"]
+  - file: .references/fpri.org-wp-content-uploads-2016-05-TaleofHeike.txt
+    gives: "the wall and the ships, Mikusa, Yoshitsune's split and the doubt over the place of the descent
+      (Tyler, with notes)"
+    claims: ["050.3", "050.10", "050.12", "050.13", "050.14", "050.18"]
+  - file: .references/archive.org-download-dli.bengal.10689.2241-10689.2241-djvu.txt.txt
+    gives: "the Ikuta line, the earthwork, the first assaults, the riders of the descent, the sweep over both
+      gates and the flight to Yashima (Murdoch, ch. XII)"
+    claims: ["050.2", "050.3", "050.10", "050.16", "050.17", "050.19", "050.20", "050.21", "050.23", "050.24"]
+  - file: .references/archive.org-download-ahistoryofthejap27604gut-27604-8.txt.txt
+    gives: "the Taira host, the Western dates, Noriyori at Ikuta, the riders of the descent, Atsumori and
+      Munemori's escape (Brinkley, ch. XXV)"
+    claims: ["050.4", "050.10", "050.11", "050.17", "050.22", "050.24"]
+  - file: .wikipedia/Battle_of_Ichi-no-Tani.wiki
+    gives: "the strip of shore between the mountains and the sea, the day after Sansom, the detachment of the
+      descent and the count of those who escaped"
+    claims: ["050.2", "050.11", "050.17", "050.23", "050.24"]
+ground:
+  field: >-
+    A narrow strip of shore between the mountains to the north and the sea to the south (050.2). At the west end,
+    Ichi-no-Tani, a wall of stones with barricades of felled trees runs from the foot of the cliffs into the
+    shallows, and where the sea deepens a line of large ships forms a rampart (050.3). At the east end a line of
+    works runs through the Ikuta wood from the hills to the sea (050.2), with Fukuhara between the two gates.
+    The hills behind Ichi-no-Tani, at the foot of the Hiyodori-goe, are held by a Taira detachment (050.12). No
+    river or lake: no source rests a line on one, so no ground file is drawn; the water is the sea, whose coast
+    the map draws.
+  facing: >-
+    The Taira face west at the Ichi-no-Tani wall and east at the Ikuta wood, with their backs to each other and
+    the sea on their left and right; Noriyori faces west against the Ikuta wood, Doi Sanehira east against the
+    western wall, and Yoshitsune comes from the hills to the north (050.13, 050.14).
+  front: >-
+    About 9 km from the Ichi-no-Tani wall to the Ikuta wood, fixed by the two sourced places (050.2); Brinkley
+    says the lines extend several miles (050.4). The width of each gate is unknown.
+  basis: sourced
+sides:                         # each side from west to east
+  - name: Minamoto
+    family: minamoto
+    units:
+      - { id: yoshitsune, type: cavalry, commander: Minamoto no Yoshitsune,
+          strength: "The Tale of the Heike: 3,000 horsemen round by the hill road; at the descent Murdoch seventy,
+          Brinkley seventy-five, Sansom no more than a hundred", claim: "050.14" }
+      - { id: doi-sanehira, type: cavalry, commander: Doi Sanehira, strength: "The Tale of the Heike: 7,000 horsemen",
+          claim: "050.14" }
+      - { id: noriyori, type: cavalry, commander: Minamoto no Noriyori,
+          strength: "The Tale of the Heike: some 50,000 horsemen; Murdoch 50,000; Brinkley 56,000", claim: "050.10" }
+  - name: Taira
+    family: taira
+    units:
+      - { id: tadanori, type: infantry, commander: Taira no Tadanori, strength: unknown, claim: "050.15" }
+      - { id: noritsune, type: cavalry, commander: Taira no Noritsune, strength: unknown, claim: "050.12" }
+      - { id: taira-fleet, type: ships, strength: unknown, claim: "050.3" }
+      - { id: tomomori, type: infantry, commander: Taira no Tomomori, strength: unknown, claim: "050.15" }
+phases:
+  - page: ichi-no-tani-the-two-gates
+    title: "The two gates"
+    opens: >-
+      The Taira hold the strip from the Ichi-no-Tani wall to the Ikuta wood: Tadanori with the western army behind
+      the wall (050.15, 050.3), Noritsune and Michimori on the hills at the foot of the Hiyodori-goe behind
+      Ichi-no-Tani (050.12), the ships offshore beyond the wall (050.3), and Tomomori with Shigehira second at the
+      works of the Ikuta wood (050.15, 050.2). Noriyori's army has camped before the Ikuta wood since the evening
+      of the 5th (050.13); Doi Sanehira stands before the western gate and Yoshitsune has turned off into the
+      hills, after overrunning the Taira outpost at Mikusa (050.12, 050.14).
+    moves:
+      - { unit: noriyori, does: "attacks the works of the Ikuta wood from the east at six in the morning",
+          basis: sourced, claim: "050.11" }
+      - { unit: doi-sanehira, does: attacks the western gate of Ichi-no-Tani from the west, basis: sourced,
+          claim: "050.14" }
+      - { unit: yoshitsune, does: "goes round by the hill road to the heights behind the stronghold", basis: sourced,
+          claim: "050.14" }
+      - { unit: tomomori, does: holds the Ikuta wood, basis: sourced, claim: "050.16" }
+      - { unit: tadanori, does: holds the western wall, basis: sourced, claim: "050.16" }
+    decides: The first assaults at both gates make no headway, and the Taira line holds (050.16).
+  - page: ichi-no-tani-the-cliff
+    title: "The cliff"
+    opens: >-
+      Both gates are still held and Noriyori and Doi Sanehira stand before them (050.16); Yoshitsune is on the
+      heights behind Ichi-no-Tani (050.14). The descent stands on the slope just above the camp, between the
+      tale's Hiyodori-goe and the hill near Tekkaiyama of Tyler's notes, as the section's marker does (050.17,
+      050.18).
+    moves:
+      - { unit: yoshitsune, does: "rides down the cliff onto the rear of the Ichi-no-Tani camp, as the tale tells it",
+          basis: sourced, claim: "050.17" }
+      - { unit: yoshitsune, does: "comes down above the coast at Ichi-no-Tani and not on the Hiyodori-goe road far to
+          the north", basis: reconstruction, why: "Tyler's notes put the descent at a hill near Tekkaiyama just
+          above the coast (050.18); the tale gives no point" }
+      - { unit: yoshitsune, does: sets fire to the houses and huts of the camp; the wind spreads it, basis: sourced,
+          claim: "050.19" }
+      - { unit: tadanori, does: breaks in panic toward the sea, basis: sourced, claim: "050.19" }
+    decides: >-
+      The western end of the Taira line is taken from behind and its camp burns (050.19).
+  - page: ichi-no-tani-the-shore
+    title: "The shore"
+    opens: >-
+      Smoke rises over Ichi-no-Tani and the western army is running for the ships (050.19); at the Ikuta wood
+      Tomomori still faces Noriyori (050.20), and the ships lie offshore (050.3).
+    moves:
+      - { unit: tomomori, does: "sees the smoke behind him and breaks; the Ikuta wood is given up", basis: sourced,
+          claim: "050.20" }
+      - { unit: noriyori, does: sweeps over the works of the Ikuta wood, basis: sourced, claim: "050.20" }
+      - { unit: doi-sanehira, does: sweeps over the western wall, basis: sourced, claim: "050.20" }
+      - { unit: tadanori, does: "crowds into the boats along the shore; overloaded boats sink and many drown",
+          basis: sourced, claim: "050.21" }
+      - { unit: noritsune, does: "rides west along the coast to take ship at Takasago for Yashima", basis: sourced,
+          claim: "050.21" }
+      - { unit: taira-fleet, does: "sails for Yashima with Munemori, Antoku and the regalia", basis: sourced,
+          claim: "050.24" }
+    decides: >-
+      The Taira lose the stronghold. Atsumori is killed by Kumagai Naozane on the beach (050.22), Tadanori by
+      Okabe Tadazumi, and Shigehira is taken alive (050.23); the tale counts two thousand heads (050.25). Munemori
+      escapes with Antoku and the regalia to Yashima, where the beaten army gathers (050.24).
+card:
+  site: Ichi-no-Tani and the Ikuta wood, Settsu, west of present-day Kobe
+  sides:
+    - { name: Minamoto, family: minamoto, commanders: [Minamoto no Noriyori, Minamoto no Yoshitsune],
+        strength: "The Tale of the Heike: some 50,000 horsemen under Noriyori and 10,000 under Yoshitsune; Murdoch 70,000; Brinkley 76,000" }
+    - { name: Taira, family: taira, commanders: [Taira no Munemori, Taira no Tomomori, Taira no Tadanori],
+        strength: "The Tale of the Heike: 100,000 men", casualties: "The Tale of the Heike: two thousand heads" }
+  outcome: Minamoto victory; the Taira escape by sea to Yashima

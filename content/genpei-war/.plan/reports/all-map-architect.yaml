@@ -1,0 +1,16 @@
+- step: map-design
+  task: design
+  status: pass
+  changed_files:
+    - content/genpei-war/.plan/map-design.yaml
+    - content/genpei-war/story.yaml
+  faults: []
+  unresolved: []
+  stale: []
+  notes:
+    - "Families: taira, minamoto (Yoritomo and Kamakura), yoshinaka, northern-fujiwara; court and monks draw only routes and markers."
+    - "Shared zones: none. No story draws Japan yet, so every colour is new."
+    - "Reconstructions: taira-1179 (from the Heike's count of thirty provinces), taira-1184, kamakura-1183, kamakura-1184, kamakura-1185."
+    - "Yoshinaka (priority 0) lies over the Taira and Kamakura. The Taira and the Fujiwara (1) lie over Kamakura (2), so a wide Kamakura zone gives up their land."
+    - "harita patterns could not run: the story has no pages yet. Run it after the cartographer draws."
+    - "The definition asks for a 'Map' part in brief.md, but design_map.md says to write the design file and no other. I followed design_map.md."

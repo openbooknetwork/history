@@ -1,0 +1,23 @@
+# battles.yaml of section 050 ichi-no-tani. The battle agents and the fact checker read it.
+# Ichi-no-Tani has phase pages and is planned by its own task, in battles/ichi-no-tani-1184.yaml.
+# Fujito has a card alone. Its date is the story's rule (rules.md, decisions.md: cloud ruling Fujito); the tale as
+# read puts the crossing late in the 9th month and the Kojima article gives the year 1184 (claim 050.32).
+- id: ichi-no-tani-1184
+  page: ichi-no-tani
+  phases: true
+- id: fujito-1185
+  page: the-road-west
+  phases: false
+  name: Battle of Fujito
+  date: "January 1185"
+  site: Fujito and Kojima, Bizen
+  sides:
+    - name: Minamoto
+      family: minamoto
+      commanders: [Minamoto no Noriyori, Sasaki Moritsuna]
+      strength: "The Tale of the Heike: about 30,000 horsemen"
+    - name: Taira
+      family: taira
+      commanders: []
+      strength: "The Tale of the Heike: about 500 ships"
+  outcome: "Minamoto victory; the Taira fleet draws back to Yashima"

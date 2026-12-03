@@ -1,0 +1,19 @@
+lnglat: [140.56, 37.87]
+images: [oshu-1189-hiraizumi-ruins]
+name: "Ōshū campaign"
+date: "September – October 1189"
+result: "Kamakura victory; the Northern Fujiwara are destroyed, and Mutsu and Dewa pass to Yoritomo"
+source: https://en.wikipedia.org/wiki/Battle_of_%C5%8Csh%C5%AB
+default_language: en
+families:
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+  northern-fujiwara: { color: "#b88a1e", color_dark: "#e2bd55" }
+sides:
+  - name: "Kamakura"
+    color: minamoto
+    commanders: ["Minamoto no Yoritomo"]
+    strength: "About 284,000, by one account"
+  - name: "Northern Fujiwara"
+    color: northern-fujiwara
+    commanders: ["Fujiwara no Yasuhira", "Fujiwara no Kunihira"]
+    strength: "About 170,000 horsemen, by one account"

@@ -1,0 +1,9 @@
+For more than a year Minamoto no Yoshitsune hides around Yoshino, Nara and the capital, hunted by the men of his brother Yoritomo and by the monks of Yoshino. At last, dressed as a wandering monk, he sets out with the warrior monk Benkei and a few other men and travels north along the coast of the Sea of Japan. In the spring of 1187 he reaches [Hiraizumi](@hiraizumi-1187), the seat of Fujiwara no Hidehira, who has sheltered him before. Hidehira, third head of the Northern Fujiwara, rules the provinces of Mutsu and Dewa almost as an independent lord, and has been the court's governor of Mutsu since 1181. By another account Yoshitsune spends three or four years in Mutsu.
+
+Hidehira dies in 1187, a few months after Yoshitsune arrives. He has charged his sons to stand by their guest. His son and heir, Fujiwara no Yasuhira, takes his place. From 1188 Yoritomo, at [Kamakura](@kamakura-1188), presses Yasuhira to kill Yoshitsune or hand him over. He sends his own envoys, has the court send orders to the same end, and asks the court for leave to punish Yasuhira himself.
+
+Yasuhira gives way. On 15 June 1189, or a year earlier by another account, he sends about five hundred horsemen against Yoshitsune's house at [Koromogawa](@koromogawa-no-tachi). Yoshitsune and his few men hold out for a time. Benkei and the last companions die fighting for him; a legend says that Benkei dies on his feet and stays standing after death, and that his enemies fear to come near. When there is no way out, Yoshitsune kills his wife and children and then himself. He is about thirty.
+
+@image benkei-standing-death
+
+The head reaches Kamakura on 7 July, sent by Yasuhira. By one account the head of Yasuhira's own younger brother, who has stood by Yoshitsune as their father asked, goes with it, sent to soften Yoritomo's anger.

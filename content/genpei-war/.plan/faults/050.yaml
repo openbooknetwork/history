@@ -1,0 +1,51 @@
+- id: 050-story-auditor-1
+  severity: wrong
+  file: content/genpei-war/pages/050-ichi-no-tani/030-the-road-west/text/en.md
+  field: body
+  replaces: clause
+  old: "and in January 1185 it takes post at [Fujito](@fujito). The tale puts it there sooner, late in the same 9th month."
+  new: "and late in the 9th month by the Japanese count, in the autumn of 1184, it takes post at [Fujito](@fujito)."
+  source: "050.32: the Heike puts Moritsuna's crossing on the 25th-26th days of the 9th month, and the Kojima article gives 1184; 'No source read gives the 12th month or a Western date of January 1185, which the brief and rules set.' The same date stands in the page's date ('October 1184 – January 1185') and when (1185-01), in the card fujito-1185 (date: January 1185), and in the notes of the markers fujito, kojima and yashima-january-1185. The reader takes an unsourced date as fact and the tale's sourced one as an outlier."
+  kind: fact
+  claim: "050.32"
+  introduced: brief
+  owner: overseer
+  state: open
+- id: 050-story-auditor-2
+  severity: wrong
+  file: content/genpei-war/shared/zones/kamakura-1184.geojson
+  field: geometry
+  new: "Cut Kyushu out of kamakura-1184, or give the zone a stage without it for the pages before Noriyori crosses into Bungo in 1185, in .plans/zones.mjs."
+  source: "kamakura-1184 contains the point 131.6, 33.2 in Bungo, and the captures back-to-fukuhara.png, ichi-no-tani.png and the-road-west.png show part of Kyushu as Kamakura's from early 1184. Noriyori takes Bungo only in 1185 (060.15), the text of 'Back to Fukuhara' says the Taira's friends have won back Kyushu (050.6), and map-design.yaml gives the zone's land as 'Honshu south of Mutsu and Dewa'."
+  kind: map
+  claim: "060.15"
+  introduced: maps
+  owner: map-keeper
+  state: open
+- id: 050-battle-auditor-1
+  severity: wrong
+  file: content/genpei-war/shared/battles/ichi-no-tani-1184/battle.yaml
+  field: sides
+  replaces: clause
+  old: "strength: \"The Tale of the Heike: some 50,000 horsemen under Noriyori and 10,000 under Yoshitsune; Murdoch 70,000; Brinkley 76,000\" (Minamoto); strength: \"The Tale of the Heike: 100,000 men\" and casualties: \"The Tale of the Heike: two thousand heads\" (Taira)"
+  new: "strength: \"Some 50,000 horsemen under Noriyori and 10,000 under Yoshitsune by one account; 70,000 or 76,000 in all by others\"; strength: \"100,000 men by one account\"; casualties: \"Two thousand heads by one account\""
+  source: "rules.md, Telling: 'The text names no author and no book: the sources list names them'; army sizes take 'a wording true for every account ... and names no author'. Figures unchanged, from battles/ichi-no-tani-1184.yaml line 123-125 (050.10, 050.25)."
+  kind: attribution
+  claim: "050.10"
+  introduced: battle-plan
+  owner: battle-auditor
+  state: fixed
+  ruling: "Overseer, 3 Dec 2026: no author or book named in a text; the 070 page on the Heike's memory keeps the title."
+- id: 050-fact-checker-1
+  severity: wrong
+  file: content/genpei-war/shared/battles/fujito-1185/battle.yaml
+  field: sides
+  replaces: clause
+  old: "Minamoto strength: \"The Tale of the Heike: about 30,000 horsemen\"; Taira strength: \"The Tale of the Heike: about 500 ships\""
+  new: "Minamoto strength: \"About 30,000 horsemen by one account\"; Taira strength: \"About 500 ships by one account\""
+  source: "rules.md, Telling: the text names no author and no book (overseer's ruling, 3 Dec 2026). Figures: 'The force under these leaders numbered about thirty thousand horsemen' and 'with about five hundred ships of war rowed out as far as Kojima in Bizen' (archive.org-download-TheHeikeMonogatari-HeikeMonogatari.-djvu.txt.txt, primary), claims 050.27 and 050.29."
+  kind: attribution
+  claim: "050.29"
+  introduced: battles
+  owner: fact-checker
+  state: fixed

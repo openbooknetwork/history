@@ -1,0 +1,9 @@
+Warned that Yoshinaka means to carry him off, Go-Shirakawa asks the monasteries of [Mount Hiei](@mount-hiei) and [Mii-dera](@miidera-1184) for warrior monks, and gathers them as a guard at his [Hōjūji palace](@hojuji-palace) in the east of Kyoto. The child emperor Go-Toba is brought there for safety. In command is Taira no Tomoyasu, a police officer of the court and a favourite of Go-Shirakawa, who has already clashed with Yoshinaka.
+
+Yoshinaka strikes first. On 1 January 1184, the 19th day of the 11th month by the Japanese count, he attacks the palace. By one account twenty thousand men hold it, while desertions have left Yoshinaka six or seven thousand. His men set the buildings on fire, the defenders break and are cut down, and Yoshinaka takes both Go-Shirakawa and Go-Toba into his hands. The next day, by the same account, 630 heads are set out on the Rokujō riverbed, among them that of Meiun, the Tendai abbot.
+
+@image hojuji-fight
+
+Yoshinaka now rules the court. He removes the regent Fujiwara no Motomichi and puts in his place Fujiwara no Moroie, a boy of twelve, and some fifty officials lose their posts. Go-Shirakawa, in fear of him, grants him the old lands of the Taira and, about February 1184, makes him shogun, the emperor's general against the barbarians. At the same time he sends two of his guards in secret to Yoshinaka's cousin Yoritomo, who rules the east from [Kamakura](@kamakura-1184), to ask him for troops against Yoshinaka.
+
+Yoritomo's half-brothers Minamoto no Noriyori and Minamoto no Yoshitsune are already on the road west when news of the fire reaches them, and they halt to wait for orders. By one account they are taking the year's taxes of the east to the capital with five hundred men, and stop in the province of [Ise](@ise). By another they already lead a great army, and stop near Atsuta in Owari. The army Yoritomo sends against Yoshinaka is put at fifty or sixty thousand men.

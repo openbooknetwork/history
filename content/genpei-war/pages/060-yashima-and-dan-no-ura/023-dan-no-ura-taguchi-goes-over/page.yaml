@@ -1,0 +1,31 @@
+# Written by content/genpei-war/.plans/dan-no-ura-1185.mjs. Change it there and run it again.
+title: "Dan-no-ura: Taguchi Goes Over"
+date: "25 April 1185, about noon"
+when: 1185-04
+zones: []
+routes: []
+sources:
+  - "A. L. Sadler (tr.), The Heike Monogatari, vol. XI (1921)"
+  - "James Murdoch, A History of Japan, vol. 1 (1925), ch. XII"
+  - "F. Brinkley and Dairoku Kikuchi, A History of the Japanese People (1915), ch. XXV"
+  - "Wikipedia, Battle of Dan-no-ura"
+bbox: [130.9507, 33.94934, 130.99582, 33.98813]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: taira, type: ships, at: [130.98031, 33.97072], width: 1200, depth: 250, facing: 50, id: yamaga-van, name: 'Taira van under Yamaga Hidetō, 500 ships by one account, his best archers in the bows', rows: 3}
+    - {side: minamoto, type: ships, at: [130.98034, 33.96661], width: 350, depth: 200, facing: 50, id: taguchi, name: 'Taguchi Shigeyoshi’s squadron, gone over to the Minamoto', rows: 2}
+    - {side: minamoto, type: ships, at: [130.96883, 33.96681], width: 600, depth: 250, facing: 230, id: matsuura, name: 'The Matsuura band, gone over to the Minamoto with the men of Kyushu', rows: 2}
+    - {side: taira, type: ships, at: [130.9667, 33.96119], width: 700, depth: 250, facing: 110, id: taira-nobles, name: 'The Taira nobles under Tomomori, drifting as their helmsmen and rowers fall; Munemori and the emperor Antoku on board', rows: 2}
+    - {side: minamoto, type: ships, at: [130.98288, 33.97252], width: 800, depth: 250, facing: 230, id: minamoto-main, name: 'Minamoto fleet under Yoshitsune, closing on the ships Taguchi points out', rows: 3}
+    - {side: minamoto, type: ships, at: [130.97864, 33.97675], width: 300, depth: 250, facing: 230, id: tanzo, name: 'Tanzō of Kumano, 200 ships by one account', rows: 2}
+    - {side: minamoto, type: ships, at: [130.9872, 33.96823], width: 300, depth: 250, facing: 230, id: kono, name: 'Kōno Michinobu of Iyo, 150 ships by one account', rows: 2}
+  arrows:
+    - {side: minamoto, path: [[130.97457, 33.96138], [130.97848, 33.96353], [130.981, 33.96707]], width: 90, id: taguchi-over, name: Taguchi hauls down the red flag and turns on the Taira from the rear}
+    - {side: minamoto, path: [[130.97432, 33.97007], [130.96958, 33.97029], [130.96991, 33.96756]], width: 80, id: matsuura-over, name: The Matsuura go over to the Minamoto}
+    - {side: minamoto, path: [[130.97937, 33.97419], [130.97248, 33.97373], [130.9655, 33.96802], [130.96682, 33.96304]], width: 100, id: minamoto-main-on, name: The Minamoto close on the Taira nobles and shoot down their helmsmen and rowers}
+  clashes:
+    - {at: [130.9816, 33.97162], size: 260}
+    - {at: [130.98109, 33.96772], size: 200}
+    - {at: [130.96649, 33.96281], size: 220}
+markers: [dan-no-ura-taguchi-goes-over-hideto, dan-no-ura-taguchi-goes-over-taguchi, dan-no-ura-taguchi-goes-over-tomomori, dan-no-ura-taguchi-goes-over-yoshitsune, dan-no-ura-taguchi-goes-over-tanzo, dan-no-ura-taguchi-goes-over-kono]

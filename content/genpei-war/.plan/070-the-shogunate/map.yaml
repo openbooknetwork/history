@@ -1,0 +1,144 @@
+brothers-apart:
+  bbox: [134.6, 33.8, 140.4, 36.4]
+  zones: [kamakura-1185, fujiwara-mutsu-dewa]
+  routes:
+    - id: yoshitsune-1185-koshigoe
+      family: minamoto
+      stations: [Kyoto, Koshigoe]
+      passage: "Heike 11.15 (Sadler, Koshigoe); Heike, The Book of Swords"
+      basis: reconstruction
+      why: >-
+        The Heike gives the two ends, the capital and Koshigoe. The line between them follows the Tōkaidō, the
+        road east, which no source here names for this journey.
+    - id: yoshitsune-1185-flight
+      family: minamoto
+      stations: [Kyoto, Daimotsu Bay, Sumiyoshi, Yoshino]
+      passage: "Heike 12.6 (Sadler, The Hogwan Leaves the Capital)"
+      basis: sourced
+  markers:
+    kamakura-1185:
+      name: Kamakura
+      what: "Yoritomo wins the right to name governors and stewards, end of 1185"
+      basis: sourced
+    koshigoe:
+      name: Koshigoe
+      what: "Yoshitsune is kept out of Kamakura, June 1185"
+      basis: sourced
+      rank: 1
+    heian-kyo-1185:
+      name: Kyoto
+      what: "Shōshun's night attack on Yoshitsune fails, November 1185"
+      basis: sourced
+    daimotsu:
+      name: Daimotsu Bay
+      what: "A storm wrecks Yoshitsune's ships, late 1185"
+      basis: sourced
+    yoshino:
+      name: Yoshino
+      what: "Yoshitsune hides; Shizuka is taken, 1185 – 1186"
+      basis: sourced
+  unmarked:
+    Sumiyoshi: "the shore the storm drove Yoshitsune's ship onto; a station of his route, near Daimotsu Bay"
+    Tsurugaoka Hachiman shrine: "where Shizuka danced; it lies in Kamakura, under the Kamakura marker"
+    Horikawa: "Yoshitsune's house in Kyoto, under the Kyoto marker"
+    Mutsu: "shown by the Northern Fujiwara zone"
+    Dewa: "shown by the Northern Fujiwara zone"
+the-flight-north:
+  bbox: [134.8, 33.9, 142.4, 40.6]
+  zones: [kamakura-1185, fujiwara-mutsu-dewa]
+  routes:
+    - id: yoshitsune-1187-north
+      family: minamoto
+      stations: [Yoshino, Nara, Kyoto, Hokurikudō, Hiraizumi]
+      passage: "Heike 12.6 (Sadler, The Hogwan Leaves the Capital); Heike, The Book of Swords; Brinkley, A History of the Japanese People, ch. XXV"
+      basis: reconstruction
+      why: >-
+        The Heike names Yoshino, Nara, the capital and Mutsu; Brinkley and Murdoch send Yoshitsune up the Sea of
+        Japan coast. The line follows the Hokurikudō up that coast, and its turn inland to Hiraizumi is inferred.
+  markers:
+    hiraizumi-1187:
+      name: Hiraizumi
+      what: "Yoshitsune reaches Hidehira, spring 1187"
+      basis: sourced
+    koromogawa-no-tachi:
+      name: Koromogawa
+      what: "Yasuhira's men attack; Yoshitsune dies, 1189"
+      basis: sourced
+      rank: 1
+    kamakura-1188:
+      name: Kamakura
+      what: "Yoritomo presses for Yoshitsune's death, 1188 – 1189"
+      basis: sourced
+  unmarked:
+    Yoshino: "a station of the flight; marked on the page before"
+    Nara: "a station of the flight"
+    Kyoto: "a station of the flight"
+    Sea of Japan: "the coast of the flight, drawn by the route"
+the-conquest-of-the-north:
+  bbox: [137.8, 34.9, 142.4, 41.0]
+  zones: [kamakura-1185, fujiwara-mutsu-dewa]
+  routes:
+    - id: yoritomo-1189-oshu
+      family: minamoto
+      stations: [Kamakura, Shirakawa Barrier, Mount Atsukashi, Taga Castle, Hiraizumi]
+      passage: "Battle of Ōshū (Wikipedia), Defeat of Northern Fujiwara; Murdoch, A History of Japan, vol. 1, ch. XIII"
+      basis: sourced
+      why: >-
+        The article gives the stations of Yoritomo's own column with their dates; Murdoch sends it through
+        Shimotsuke. The line between the stations follows the inland road.
+    - id: yasuhira-1189-flight
+      family: northern-fujiwara
+      stations: [Hiraizumi, Nienosaku]
+      passage: "Battle of Ōshū (Wikipedia), Defeat of Northern Fujiwara"
+      basis: reconstruction
+      why: >-
+        The article gives the two ends, Hiraizumi and Nienosaku in Hinai; the line between them is inferred.
+        Murdoch and Brinkley send Yasuhira to Ezo instead, which the map does not draw.
+  markers:
+    kamakura-1189:
+      name: Kamakura
+      what: "Yoritomo marches north, 1 September 1189"
+      basis: sourced
+    shirakawa-barrier:
+      name: Shirakawa Barrier
+      what: "Yoritomo's column passes, 11 September 1189"
+      basis: sourced
+    atsukashiyama:
+      name: Mount Atsukashi
+      what: "The Fujiwara line breaks, 19 – 21 September 1189"
+      basis: sourced
+    taga-castle:
+      name: Taga Castle
+      what: "Yoritomo's columns meet, 23 September 1189"
+      basis: sourced
+    hiraizumi-1189:
+      name: Hiraizumi
+      what: "Yoritomo enters the burnt city, 3 October 1189"
+      basis: sourced
+    nienosaku:
+      name: Nienosaku
+      what: "Yasuhira is killed by his own man, October 1189"
+      basis: sourced
+  unmarked:
+    Mutsu: "shown by the Northern Fujiwara zone"
+    Dewa: "shown by the Northern Fujiwara zone"
+    Shimotsuke: "a province Yoritomo's column crossed"
+    Ezo: "where Murdoch and Brinkley say Yasuhira fled; told in the text as their account"
+the-shogun:
+  bbox: [129.5, 31.0, 142.4, 41.6]
+  zones: [kamakura-1189]
+  routes: []
+  markers:
+    kamakura-1192:
+      name: Kamakura
+      what: "Envoys bring Yoritomo the title of shogun, 1192"
+      basis: sourced
+    heian-kyo-1192:
+      name: Kyoto
+      what: "Go-Shirakawa dies, spring 1192"
+      basis: sourced
+  bare:
+    fujiwara-mutsu-dewa: "Mutsu and Dewa joined Kamakura's rule in 1189, as the page before tells"
+    kamakura-1185: "the zone of 1185 to 1189 gives way to kamakura-1189, the whole country"
+  unmarked:
+    Sagami River: "where Yoritomo fell from his horse, 1199; after the page's date, told in a clause"

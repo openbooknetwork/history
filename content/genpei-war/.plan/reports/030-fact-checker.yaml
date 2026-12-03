@@ -1,0 +1,21 @@
+- step: texts
+  task: check
+  status: pass
+  changed_files:
+    - content/genpei-war/pages/030-yoshinaka/010-kiyomori-dies/text/en.md
+    - content/genpei-war/pages/030-yoshinaka/030-kurikara/text/en.md
+    - content/genpei-war/shared/battles/sunomata-1181/battle.yaml
+    - content/genpei-war/shared/battles/kurikara-1183/battle.yaml
+    - content/genpei-war/shared/battles/mizushima-1183/battle.yaml
+  faults: [030-story-auditor-3, 030-fact-checker-1, 030-fact-checker-2, 030-fact-checker-3]
+  unresolved:
+    - "030.24 disputed: the torch oxen are told as 'missing from some tellings of the night', with others telling them as fact."
+    - "030.25 disputed: Kurikara losses told as 'by that account barely two thousand of the seventy thousand', 'thousands certainly die'."
+    - "030.40 disputed: Mizushima's leader told as Ashikaga Yoshikiyo, 'which calls him Yada' by one account; the card already has 'Ashikaga (or Yada)', but 030-story-auditor-2 is still open in the fault list."
+    - "030-story-auditor-1 (map: Yoshinaka's lands on kiyomori-dies) stays open: it belongs to the map-architect."
+  stale: []
+  turns_on:
+    - "Kurikara night attack (kurikara): The Heike Monogatari (Sadler), told as 'as the story goes'."
+    - "Yōwa famine dead (kiyomori-dies): the Hōjōki's 42,300, told as 'by one count'."
+  claims_checked: "Round 9 checked what changed since round 8: every sentence the book-name ruling reworded on the four pages,
+    and the three cards. Rounds 1-8 checked the rest."

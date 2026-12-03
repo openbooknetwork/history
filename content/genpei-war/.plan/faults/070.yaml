@@ -1,0 +1,65 @@
+- id: 070-story-auditor-1
+  severity: weak
+  file: content/genpei-war/pages/070-the-shogunate/020-the-flight-north/text/en.md
+  field: body
+  replaces: clause
+  old: "He is thirty-one."
+  new: "He is about thirty."
+  source: "The Heike's 'then aged thirty one' (070.21) is the Japanese count; the Yoshitsune article (Minamoto_no_Yoshitsune.wiki) gives his birth as c. 1159. names.md, Rules: ages are given by the Western count."
+  kind: fact
+  claim: "070.21"
+  introduced: texts
+  owner: section-writer
+  state: open
+- id: 070-story-auditor-2
+  severity: weak
+  file: content/genpei-war/pages/070-the-shogunate/040-the-shogun/text/en.md
+  field: body
+  replaces: clause
+  old: "Some months later envoys bring the patent of shogun"
+  new: "Later that year envoys bring the patent of shogun"
+  source: "070.41 (disputed): Murdoch has the envoys sent in August 1192, Brinkley the commission in the spring of 1192. 'Some months later', after a death in spring, settles on Murdoch."
+  kind: fact
+  claim: "070.41"
+  introduced: texts
+  owner: section-writer
+  state: open
+- id: 070-story-auditor-3
+  severity: weak
+  file: content/genpei-war/pages/070-the-shogunate/020-the-flight-north/markers.yaml
+  field: kamakura-1188.note
+  replaces: value
+  old: "Minamoto no Yoritomo presses for Yoshitsune's death, 1189"
+  new: "Minamoto no Yoritomo presses for Yoshitsune's death, 1188"
+  source: "070.20: the pressure begins in 1188, as the text says ('From 1188 Yoritomo ... presses Yasuhira'); the marker's id says 1188 and its note 1189."
+  kind: map
+  claim: "070.20"
+  introduced: maps
+  owner: cartographer
+  state: open
+- id: 070-story-auditor-4
+  severity: weak
+  file: content/genpei-war/pages/070-the-shogunate/010-brothers-apart/markers.yaml
+  field: kamakura-1185.note
+  replaces: value
+  old: "Minamoto no Yoritomo wins governors and stewards, 1185"
+  new: "Minamoto no Yoritomo wins governors and stewards, 1185–86"
+  source: "070.12 (disputed): the close of 1185 in Brinkley, 1186 in Asakawa. The text says 'at the turn of 1185 and 1186'; the note settles on 1185."
+  kind: map
+  claim: "070.12"
+  introduced: maps
+  owner: cartographer
+  state: open
+- id: 070-story-auditor-5
+  severity: taste
+  file: content/genpei-war/pages/070-the-shogunate/020-the-flight-north/markers.yaml
+  field: koromogawa-no-tachi.note
+  replaces: value
+  old: "Fujiwara no Yasuhira's men kill Yoshitsune, 1189"
+  new: "Fujiwara no Yasuhira's men kill Yoshitsune, 1188 or 1189"
+  source: "070.22 (disputed): 15 June 1189 in the Wikipedia articles, the 4th month of Bunji 4 (1188) in Sadler's Heike. The text gives both."
+  kind: map
+  claim: "070.22"
+  introduced: maps
+  owner: cartographer
+  state: open

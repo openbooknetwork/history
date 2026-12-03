@@ -1,0 +1,18 @@
+lnglat: [136.684, 35.348]
+name: "Battle of the Sunomata River"
+date: "1181"
+result: "Taira victory; Yukiie's night attack fails and he falls back to the Yahagi River"
+source: https://en.wikipedia.org/wiki/Battle_of_Sunomata-gawa
+default_language: en
+families:
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+sides:
+  - name: "Minamoto"
+    color: minamoto
+    commanders: ["Minamoto no Yukiie"]
+    strength: "About 6,000 horsemen by one account"
+  - name: "Taira"
+    color: taira
+    commanders: []
+    strength: "Some 30,000 horsemen by one account"

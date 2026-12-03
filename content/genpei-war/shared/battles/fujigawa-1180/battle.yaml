@@ -1,0 +1,18 @@
+lnglat: [138.625, 35.135]
+name: "Battle of the Fuji River"
+date: "November 1180"
+result: "Minamoto victory; the Taira flee in the night without a fight"
+source: https://en.wikipedia.org/wiki/Battle_of_Fujigawa
+default_language: en
+families:
+  minamoto: { color: "#3b5f8a", color_dark: "#7fa6d6" }
+  taira: { color: "#b8302a", color_dark: "#e2675e" }
+sides:
+  - name: "Minamoto: Yoritomo and the Takeda of Kai"
+    color: minamoto
+    commanders: ["Minamoto no Yoritomo"]
+    strength: "Between 27,000 and 200,000, by different accounts"
+  - name: "Taira"
+    color: taira
+    commanders: ["Taira no Koremori", "Taira no Tadanori"]
+    strength: "Between 50,000 and 70,000, by different accounts"

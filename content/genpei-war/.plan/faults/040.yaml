@@ -1,0 +1,25 @@
+- id: 040-story-auditor-1
+  severity: weak
+  file: content/genpei-war/.plan/map-design.yaml
+  field: zones[kamakura-1183]
+  new: "Draw kamakura-1183 as the land Yoritomo held in late 1183, the Kantō and the provinces next to it, and not every province of the Tōkaidō and Tōsandō east of Ōmi; or leave the manors granted to him as a text matter. Then .plans/zones.mjs."
+  source: "map-design.yaml: kamakura-1183 is 'inferred from the court's order to Yoritomo to take over the manors of the Tōkaidō and Tōsandō' (040.5). An order to take over manors is no hold on the land, and Noriyori and Yoshitsune halt at Ise with 500 men to wait for orders (040.16). Captures the-rough-guests.png and fire-at-the-hojuji.png show Ise, Owari and Mino as Kamakura's in autumn 1183: a border sharper than its basis."
+  kind: map
+  claim: "040.5"
+  introduced: map-design
+  owner: map-architect
+  state: open
+- id: 040-story-auditor-2
+  severity: taste
+  file: content/genpei-war/pages/040-cousins-at-war/020-fire-at-the-hojuji/text/en.md
+  field: body
+  replaces: clause
+  old: "The army Yoritomo sends against Yoshinaka is put at fifty or sixty thousand men."
+  new: "*The Tale of the Heike* puts the army Yoritomo sends against Yoshinaka at sixty thousand men, and other accounts at fifty or sixty thousand."
+  source: "040.17: Heike some sixty thousand (35,000 and 25,000); Murdoch 60,000 'according to some authorities'; Brinkley fifty or sixty thousand. rules.md: army sizes are given with their source, or not at all."
+  kind: attribution
+  claim: "040.17"
+  introduced: texts
+  owner: section-writer
+  state: declined
+  ruling: "Overseer, 2 Dec 2026: rules.md forbids naming an author or a book in a text; a range true for every account stands. The text already gives fifty or sixty thousand."

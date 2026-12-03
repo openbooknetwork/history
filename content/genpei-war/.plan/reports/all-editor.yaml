@@ -1,0 +1,28 @@
+- step: build
+  task: edit-story
+  round: 5
+  status: pass
+  changed_files: []
+  faults: []
+  unresolved: []
+  stale: []
+  plan_faults:
+    - "names.yaml: section of first naming is wrong in 8 rows; each is introduced where the story first names it.
+      Bizen 040->050, Imai Kanehira 030->040, Ise 010->040, Kumano 010->020, Settsu 050->060, the Nankaidō and
+      the San'yōdō 030->050, the Sea of Japan 070->030, the Tōkaidō 040->020."
+    - "names check: two false matches. 'Awa' hits the Shikoku Awa row (060.4) for Awa on Bōsō, which has its own row
+      (020.24). 'Kamakura' hits the alias of the Kamakura government row (070.43) for the town (row 020.25)."
+- step: build
+  task: edit-story
+  round: 6
+  status: pass
+  changed_files: []
+  faults: []
+  unresolved: []
+  stale: []
+  plan_faults:
+    - "names.yaml: section of first naming is wrong in 8 rows, unchanged since round 5: Bizen 040->050, Imai
+      Kanehira 030->040, Ise 010->040, Kumano 010->020, Settsu 050->060, the Nankaidō and the San'yōdō 030->050,
+      the Sea of Japan 070->030, the Tōkaidō 040->020."
+    - "names check: two false matches, unchanged: 'Awa' (Bōsō, row 020.24) hits the Shikoku row 060.4;
+      'Kamakura' (the town, row 020.25) hits the alias of the Kamakura government row 070.43."

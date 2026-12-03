@@ -1,0 +1,191 @@
+- step: story
+  task: audit-story
+  round: 1
+  status: faults
+  fixed:
+    texts: 9     # 020: 2, 030: 1, 040: 1, 050: 1, 060: 1, 070: 3
+    maps: 6      # 020: 1, 030: 1 (card), 050: 1, 060: 1, 070: 2
+    images: 1    # 020: 1
+  sent_back:
+    images: 3    # 020: yoritomo-portrait, 030: minamoto-no-yoshinaka-portrait, 070: yoritomo-jingo-ji-portrait
+                 # captions without the date the image was made
+  plan_faults:
+    - file: content/genpei-war/.plan/map-design.yaml (zone kamakura-1183), then .plans/zones.mjs
+      wrong: "kamakura-1183 takes every province of the Tōkaidō and Tōsandō east of Ōmi, Shinano, Mino, Owari
+        and Ise among them, so 'Rough Guests in the Capital' and 'Fire at the Hōjūji' show them as Kamakura's in
+        autumn 1183. The family priority puts Kamakura over Yoshinaka, so Shinano, Yoshinaka's home province,
+        turns Kamakura blue."
+      source: "040.5 is an order to take over the manors of those circuits, not a hold on the land; 040.16 has
+        Noriyori and Yoshitsune halt at Ise with 500 men to wait for orders. Fault 040-story-auditor-1 of the
+        last audit, still open."
+    - file: the base map of the book (harita's land and water layers)
+      wrong: "Lake Biwa is drawn as land, so on 'Yoshinaka's Last Ride' the marker Lake Biwa, Seta, Ōtsu and
+        Awazu stand on dry ground."
+      source: "040.24: Yoshinaka's end on the shore of the lake. Fault story-story-auditor-1, still open."
+    - file: content/genpei-war/.plan/research/050.yaml and the plan of 050
+      wrong: "The overseer's ruling moved Fujito to autumn 1184, but the battle's id stays fujito-1185, and the
+        route and marker ids moritsuna-1185-fujito-kojima, taira-1185-kojima-yashima and yashima-january-1185
+        keep the old date. Readers see no id, so it was left as it is."
+      source: "050.32; decisions.md, overseer ruling after the story audit."
+    - file: content/genpei-war/.plan/050-ichi-no-tani/map.yaml (zones of back-to-fukuhara, ichi-no-tani, the-road-west)
+      wrong: "The plan gives these pages kamakura-1184, which holds Bungo, so part of Kyushu shows as Kamakura's
+        from early 1184. zones.mjs already draws kamakura-early-1184 for them, without Bungo, but the plan was not
+        changed to name it. I changed the pages, the maps check failed against the plan, and I undid it."
+      source: "060.15: Noriyori holds Bungo only in 1185; 050.6: Taira partisans win back ground in Kyushu. Fault
+        050-story-auditor-2 of the last audit, still open."
+  unresolved:
+    - "Where Yoshitsune's descent at Ichi-no-Tani was made (Hiyodori-goe or Tekkaiyama) is open in the sources,
+      and the pages ichi-no-tani and ichi-no-tani-the-cliff say so."
+    - "The torch oxen at Kurikara: no source read says where the story comes from (030.24); kurikara tells them as
+      a later telling, often repeated as fact."
+    - "The turn of the tide at Dan-no-ura is told two ways (060.23) on the-fleets-meet and
+      dan-no-ura-the-fleets-close."
+    - "Where Yasuhira died, Nienosaku or Ezo (070.34), on the-conquest-of-the-north."
+    - "The strict build fails only because the store holds no upload of genpei-war
+      (meta/genpei-war/latest.json answered 404); with --no-store it passes. Waits for kitap upload --story
+      genpei-war."
+    - "Marker images show as broken in the local captures (nara-burns, kurikara, the-taira-leave-the-capital,
+      brothers-apart, the-flight-north, the-shogun), since the store lacks the story's images. Check again after
+      the upload."
+  notes:
+    - "harita check: ok. rules-lint: ok. Strict build with --no-store: passes."
+    - "All 30 pages captured at 390x780 in the dark theme, and one page per section in the light theme. Labels,
+      cards and phase plans read at phone size."
+    - "The faults of the last audit that the producers could fix were still open on the pages; this round fixed
+      them in the producers' files and generators."
+- step: story
+  task: audit-story
+  round: 2
+  status: passed
+  fixed:
+    images: 1    # 020: yoritomo-portrait-c8f775 caption, its date from the Commons record
+  sent_back: {}
+  checked:
+    - "Round 1 failures: 030 (Yoshinaka portrait, caption now says unknown date, as Commons does) and 070 (the
+      Kamakura statue, now dated by its style) were fixed by the image finder; 020 was not, and I fixed it."
+    - "Texts changed since round 1, fire-at-the-hojuji and the-road-west, match the digest (040.9-040.17,
+      050.27-050.32). My round-1 fixes of maps 020, 030, 050, 060 and 070 still stand in the generators."
+  plan_faults: "As round 1: zone kamakura-1183, Lake Biwa on the base map, the fujito-1185 ids, and the 050 map plan
+    naming kamakura-1184. All still open, for the overseer."
+  unresolved:
+    - "As round 1. The strict build still fails only on the store (genpei-war not uploaded); with --no-store it
+      passes."
+  notes:
+    - "harita check: ok. Captured the-road-west (dark and light), fire-at-the-hojuji and ishibashiyama at 390x780."
+- step: story
+  task: audit-story
+  round: 3 (ruling fix, round file not yet written)
+  status: blocked
+  ruling: "rules.md: no author and no book named in a text. Each source citation of The Tale of the Heike and
+    the Azuma Kagami is now a wording true for every account. 070 the-shogun keeps the title: there it is history."
+  fixed:
+    texts: "020: 3 pages, 030: 4, 040: 2, 050: 6, 060: 5, 070: 1 (the-conquest-of-the-north). changes: [fact]"
+    battle: "050 ichi-no-tani-1184 and 060 dan-no-ura-1185 unit names, in .plans/ichi-no-tani-1184.mjs and
+      dan-no-ura-1185.mjs, run again. Brinkley's name dropped too: Noriyori's army is 'some 50,000 to 56,000
+      horsemen'. changes: [fact]"
+    maps: "050: marker hiyodorigoe note, in .plans/pages050.mjs, run again. changes: [fact]"
+  after:
+    texts-020: "116d64f70b60beac79f292f51e5fe9f50261b0b2f2072186ca1b73432385a717"
+    texts-030: "8eb95fe72e442d53c7a3c1c47c13c7d902b7856371cffc89aa825c95567ab3f6"
+    texts-040: "dbf46723255cdac9d25389fbf8bea87e057b6d7b09ae912e92157a3e7db9cb60"
+    texts-050: "c31cf55bd31618be708bdd7c35e8d285e6ee37b2517ded856b6f2a2e6a40a07a"
+    texts-060: "a56d37014b934556087754ad7f1d0598b7be2779a00b64cab3fc3683dfda560c"
+    texts-070: "f8369d5f3fd6c278ec0e27c49583c934c154109f088ac92a52b1870bc11e1f4a"
+    maps-050: "f50d697b3d09275706983cc7d9f90c464284398350b25ddaa2e8d8a2763abe7f"
+    battle-050-ichi-no-tani-1184: "e758b9e697b6cace835f42437bfdd7ec1cfd9b4a68d054e4781967ac643401bb"
+    battle-060-dan-no-ura-1185: "9da2a924f0be090042bc5de3f2c69ac1a3ecb2f6f835f0537c50a039534479c7"
+  notes:
+    - "harita check: ok after the fixes."
+    - "the-fleets-meet: 'in Yoshitsune's own report' became 'by another', as no one account is named now."
+    - "audit-story-f7209041 stays READY_TO_PROCESS in two check batches (2529df1a, ee09b4d0) and gives no
+      context, so the round file with its write path and fingerprints is not written yet."
+  plan_faults:
+    - file: "content/genpei-war/shared/battles/*/battle.yaml (the cards, plan files): dan-no-ura-1185, fujigawa-1180,
+        heiji-1160, ishibashiyama-1180, oshu-1189, uji-1180, yashima-1185"
+      wrong: "Each card's `strength` names its sources: 'Brinkley: 27,000; Heike: 200,000', 'Azuma Kagami: 284,000',
+        'Murdoch: 600; Wikipedia: about 500'. The card is read by the reader, and rules.md says army sizes are given
+        with a wording true for every account and no author named. Each should become a range or 'by one account'."
+      source: "rules.md, Telling; agents/text.md, \"Who says it\". The cards are the plan's, so I did not change them."
+  notes_session_2:
+    - "Texts, phase pages, marker notes and captions checked again: no author or book named, apart from the-shogun
+      (kept by the ruling) and image captions that name the Tale as the subject of a screen."
+    - "Check batch 6f121079 also stays RUNNING: every draw-maps, write-texts and build-battle task is 'claimed by
+      another batch - waiting for release', and audit-story-f7209041 stays READY_TO_PROCESS with no context. The
+      round-3 file is still not written."
+  notes_session_3:
+    - "Check batch 2872e6f5 hangs as 2529df1a, ee09b4d0 and 6f121079 did: draw-maps, write-texts and build-battle
+      are 'claimed by another batch - waiting for release' with no further log for minutes, and
+      audit-story-f7209041 stays READY_TO_PROCESS with no context. The round-3 file is still not written."
+    - "Since the round-3 fixes, texts 020, 030, 040, 050 and battle 060 dan-no-ura-1185 changed again (the
+      producers at work), so their round-3 'after' fingerprints are stale. Round 3 must read those again."
+    - "Texts checked again: no author or book named, apart from the-shogun, kept by the ruling."
+- step: story
+  task: audit
+  round: 2
+  status: pass
+  changed_files:
+    - content/genpei-war/shared/battles/heiji-1160/battle.yaml
+    - content/genpei-war/shared/battles/uji-1180/battle.yaml
+    - content/genpei-war/shared/battles/ishibashiyama-1180/battle.yaml
+    - content/genpei-war/shared/battles/fujigawa-1180/battle.yaml
+    - content/genpei-war/shared/battles/yashima-1185/battle.yaml
+    - content/genpei-war/shared/battles/dan-no-ura-1185/battle.yaml
+    - content/genpei-war/shared/battles/oshu-1189/battle.yaml
+  fixed: {texts-010: 1, texts-020: 3, texts-060: 1, texts-070: 1, battle-060-dan-no-ura-1185: 1, images-020: 1}
+  sent_back: {}
+  faults: []
+  plan_faults:
+    - "story/battles.py BattlePages.fingerprint leaves out a phase battle's card ('The plan and the card are the plan's'),
+      against the overseer's ruling that the card is the battle implementor's: the Dan-no-ura card fix does not move
+      the implementor's fingerprint, so its reviewers are not asked again."
+  unresolved:
+    - "Round written by hand: Winslow's check batches were held by another batch, so the fingerprints are the ones
+      story.fingerprint gives for the work before my edits, not read from the task's context."
+  stale:
+    - "content/genpei-war/shared/battles/*/i18n: any translation of the seven rewritten strength fields"
+- step: story
+  task: audit-story
+  round: 3
+  status: passed
+  fixed: {}
+  sent_back: {}
+  checked:
+    - "The overseer's rulings after the story audit. zones.mjs draws kamakura-autumn-1183 as map-design.yaml gives
+      it: the five Kantō provinces with Izu, Suruga, Tōtōmi and Kai, and without Shinano, Mino, Owari and Ise.
+      kamakura-1183 is gone from the zones and the pages. All three 040 pages name kamakura-autumn-1183.
+      The 050 pages name kamakura-early-1184, which leaves out Bungo, and kamakura-1184 is on 060 alone."
+    - "Captured at 390x780: the-rough-guests, fire-at-the-hojuji, the-last-ride, back-to-fukuhara, ichi-no-tani,
+      the-road-west, the-taira-leave-the-capital, across-to-yashima. Dark theme for all, light theme for the-rough-guests
+      and the-road-west. Shinano shows as Yoshinaka's in autumn 1183, and Kyushu has no Kamakura land in 050."
+  plan_faults: "None new. The fault of zone kamakura-1183 and the fault of 050 naming kamakura-1184 are closed by the
+    rulings. Lake Biwa on the base map is harita's to fix, by ruling."
+  unresolved:
+    - "As round 1. The strict build fails only because the store has no upload of genpei-war (HTTP 404). With
+      --no-store it passes. It waits for kitap upload --story genpei-war."
+  notes:
+    - "harita check: ok."
+- step: story
+  task: audit-story
+  round: 4
+  status: passed
+  fixed:
+    battle: 1    # 050 ichi-no-tani-1184: ichi-no-tani-the-two-gates, who each commander is. changes: [fact]
+  sent_back: {}
+  checked:
+    - "Every change since round 3: the reader's cuts on 020, 030, 040, 050, 060 and 070, the 050 lead page that now
+      stops where the fighting starts (the flight to Yashima moved to the shore phase page), the 060 lead page
+      (tide and Taguchi now on the phase pages, told two ways), the new Fukuhara image of 050, and the rulings of
+      3 Dec on the-last-ride, fire-at-the-hojuji and the-road-west."
+    - "New claims read in the sources: the hundred thousand Taira (050.4), Noritsune and Michimori sent to the hills
+      (050.12), the Taira readying an advance on the capital (Murdoch, ch. XII, beside 050.6), Yoshinaka's anger at
+      Go-Toba (040.3)."
+    - "Captured all 30 pages at 390x780 in the dark theme, and seven pages, one per section, in the light theme."
+  plan_faults: "None new."
+  unresolved:
+    - "As round 1. The strict build fails only because the store holds no upload of genpei-war (HTTP 404); with
+      --no-store it passes. It waits for kitap upload --story genpei-war."
+  notes:
+    - "harita check: ok. rules-lint: ok."
+    - "Check batches hang again: 13ba8c97 left draw-maps, write-texts and build-battle 'claimed by another batch'
+      and gave audit-story no context. The context came from the finished batch c98e14fb. This is the fifth such
+      hang in this run: a fault of the process, for Winslow's batch claims."

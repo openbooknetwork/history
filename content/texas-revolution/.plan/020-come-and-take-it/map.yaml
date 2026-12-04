@@ -1,0 +1,214 @@
+# map.yaml of 020: the cartographer and the map auditor read it. By page id. Where a `why` gives a lnglat, it is
+# the point the plan places the marker at.
+come-and-take-it:
+  bbox: [-98.7, 29.15, -97.2, 29.75]
+  zones: [mexico-1821, texas-1835]
+  routes:
+    - id: castaneda-1835-gonzales
+      family: mexico
+      stations: [Béxar, the ford at Gonzales, Ezekiel Williams's place, Béxar]
+      passage: "Yoakum, History of Texas, vol. 1, ch. XXII; Bennet, The Battle of Gonzales, pp. 313-316"
+      basis: reconstruction
+      why: >-
+        The stations are sourced: Castañeda comes from Béxar to the west bank opposite Gonzales (020.2), moves about
+        seven miles to Williams's place (020.7) and goes back to Béxar (020.12). No source gives the line of the
+        road, so it runs straight between the stations.
+    - id: moore-1835-gonzales
+      family: texas
+      stations: [Gonzales, the ford at Gonzales, Ezekiel Williams's place]
+      passage: "Yoakum, History of Texas, vol. 1, ch. XXII; Bennet, The Battle of Gonzales, pp. 315-316"
+      basis: sourced
+      why: >-
+        Yoakum has the Texians cross the Guadalupe at seven in the evening of 1 October and follow the camp;
+        Bennet names the camp, Ezekiel Williams's place, and has them march up the river to it.
+  markers:
+    castaneda-camp:
+      name: "Williams's place"
+      what: "Castañeda's camp, attacked at dawn on 2 October 1835"
+      basis: reconstruction
+      why: >-
+        Bennet names Ezekiel Williams's place, about seven miles from the ford; the point, [-97.5217, 29.4389], is
+        the coordinate of the Wikipedia article on the battle, which cites nothing for it. The card stands there too.
+      rank: 1
+    guadalupe-crossing:
+      name: "Guadalupe ford"
+      what: "the ford and ferry at Gonzales, held from 29 September; the Texians cross it on 1 October"
+      basis: reconstruction
+      why: The ford lay by the town (020.2, 020.7); placed on the Guadalupe at Gonzales, [-97.455, 29.50].
+      rank: 2
+    bexar-ugartechea:
+      name: "Béxar"
+      what: "Ugartechea's headquarters, from which the troops ride for the cannon"
+      basis: sourced
+      why: 020.1, 020.12; the town, [-98.494, 29.424].
+      rank: 1
+  unmarked:
+    DeWitt's mound: Castañeda's first camp, 300 yards from the ford; it would stand on the ford's icon.
+
+goliad-and-the-march-on-bexar:
+  bbox: [-98.7, 28.3, -95.8, 29.9]
+  zones: [mexico-1821, texas-1835]
+  routes:
+    - id: cos-1835-bexar
+      family: mexico
+      stations: [Matagorda, Goliad, Béxar]
+      passage: "Bancroft, History of the North Mexican States and Texas, vol. 2, ch. VIII"
+      basis: reconstruction
+      why: >-
+        Bancroft gives the stations and the dates (landed at Matagorda, Goliad on 2 October, Béxar on the 9th,
+        020.15); the line of the road between them is not given.
+    - id: collinsworth-1835-goliad
+      family: texas
+      stations: [Matagorda, Victoria, Goliad]
+      passage: "Yoakum, History of Texas, vol. 1, ch. XXII"
+      basis: reconstruction
+      why: >-
+        Yoakum gives volunteers of Matagorda and the Caney who take Goliad (020.16); the road by Victoria is inferred
+        from Benavides's Tejanos of Victoria joining them on the way (020.18).
+    - id: austin-1835-bexar
+      family: texas
+      stations: [Gonzales, Cibolo Creek, Salado Creek]
+      passage: "Barker, The Texan Revolutionary Army, p. 248"
+      basis: sourced
+      why: Barker gives the start from Gonzales on 12 October, the camp on the Cibolo five days later and the Salado.
+  markers:
+    presidio-la-bahia:
+      name: "Presidio La Bahía"
+      what: "the presidio at Goliad, stormed in the night of 9-10 October 1835"
+      basis: sourced
+      why: 020.16; the presidio still stands, [-97.3817, 28.6467].
+    salado-creek:
+      name: "Salado Creek"
+      what: "the army's camp east of Béxar, from 19 or 20 October 1835"
+      basis: reconstruction
+      why: Yoakum gives a creek five miles east of the town (020.22); placed on the Salado at [-98.42, 29.43].
+    gonzales-army:
+      name: "Gonzales"
+      what: "the volunteers elect Austin to command, October 1835"
+      basis: sourced
+      why: 020.20; the town, [-97.448, 29.503].
+    cos-enters-bexar:
+      name: "Béxar"
+      what: "Cos enters with about 500 men, October 1835"
+      basis: sourced
+      why: 020.15; the town, [-98.494, 29.424].
+  unmarked:
+    Matagorda: a station of two routes; Cos landing there is a clause.
+    Victoria: a station of Collinsworth's route; its Tejanos are told in the text.
+    Cibolo Creek: a camp on the march, passed through.
+
+concepcion:
+  bbox: [-98.56, 29.30, -98.43, 29.45]
+  zones: [mexico-1821, texas-1835]
+  routes:
+    - id: bowie-fannin-1835-concepcion
+      family: texas
+      stations: [Mission Espada, Mission Concepción, the river bend]
+      passage: "Yoakum, History of Texas, vol. 1, ch. XXII"
+      basis: sourced
+      why: Yoakum sends Bowie and Fannin up the river from the camp to Concepción and the bend 500 yards from it.
+    - id: ugartechea-1835-concepcion
+      family: mexico
+      stations: [Béxar, the river bend]
+      passage: "Filisola, Memorias, vol. 2, ch. XI"
+      basis: reconstruction
+      why: >-
+        The troops come out of Béxar (020.27, 020.28); the source gives no road, so the line runs down the river
+        from the town to the prairie before the bend.
+  markers:
+    mission-concepcion:
+      name: "Mission Concepción"
+      what: "the mission by which Bowie and Fannin camp, 27 October 1835"
+      basis: sourced
+      why: 020.24, 020.25; the mission stands, [-98.4924, 29.3908].
+      rank: 2
+    river-bend-camp:
+      name: "the river bend"
+      what: "the Texian camp in the bend, attacked at dawn on 28 October 1835"
+      basis: reconstruction
+      why: >-
+        Yoakum puts the bend about 500 yards from the mission (020.25); the point, [-98.4975, 29.39], is the
+        coordinate of the Wikipedia article on the battle, which agrees with that. The card stands there too.
+      rank: 1
+    mission-espada:
+      name: "Mission Espada"
+      what: "Austin's camp below Béxar, from which the scouts set out, 27 October 1835"
+      basis: sourced
+      why: 020.24; the mission stands, [-98.4566, 29.3178].
+  unmarked:
+    Béxar: the start of the Mexican route; the town is marked on the pages before and after.
+
+the-consultation:
+  bbox: [-98.4, 27.6, -95.7, 30.1]
+  zones: [mexico-1821, texas-1835]
+  routes:
+    - id: westover-1835-lipantitlan
+      family: texas
+      stations: [Goliad, San Patricio, Fort Lipantitlán]
+      passage: "Yoakum, History of Texas, vol. 2, ch. I"
+      basis: reconstruction
+      why: >-
+        Yoakum sends Westover from Goliad to the fort "above San Patricio" (020.36, 020.38); the road by San
+        Patricio is inferred from that and from Groneman, in Wikipedia, who has Westover's men at San Patricio.
+  markers:
+    lipantitlan:
+      name: "Fort Lipantitlán"
+      what: "the small fort the Texians take, 3-4 November 1835"
+      basis: sourced
+      why: 020.36, 020.38; the state historic site, [-97.8175, 27.9647].
+      rank: 2
+    san-patricio:
+      name: "San Patricio"
+      what: "Irish and Mexican settlement below the fort, November 1835"
+      basis: sourced
+      why: 020.38; the town, [-97.772, 27.958].
+      rank: 1
+    san-felipe-consultation:
+      name: "San Felipe"
+      what: "the Consultation meets and sets up a government, November 1835"
+      basis: sourced
+      why: 020.32; the town, [-96.1047, 29.7944].
+  unmarked:
+    Goliad: the start of Westover's route; marked on the page before.
+    Matamoros: where Rodríguez withdraws, far off the frame.
+
+the-storming-of-bexar:
+  bbox: [-98.535, 29.395, -98.475, 29.445]
+  zones: [mexico-1821, texas-1835]
+  markers:
+    main-plaza:
+      name: "Main plaza"
+      what: "Cos's troops hold the plaza behind breastworks, December 1835"
+      basis: sourced
+      why: 020.45, 020.58; the plaza stands, [-98.4937, 29.4245].
+      rank: 2
+    veramendi-house:
+      name: "Veramendi house"
+      what: "house on Soledad Street, a block north of the plaza"
+      basis: reconstruction
+      why: >-
+        Yoakum puts it on the east side of Soledad Street about a hundred yards north of the plaza (020.58); the
+        house is gone, placed at [-98.4943, 29.4256].
+      rank: 1
+    alamo:
+      name: "the Alamo"
+      what: "the walled mission across the river, held by Cos's men, December 1835"
+      basis: sourced
+      why: 020.58; the mission stands, [-98.4861, 29.4260].
+    grass-fight:
+      name: "Grass Fight"
+      what: "Bowie's horsemen strike a pack train, 26 November 1835"
+      basis: reconstruction
+      why: >-
+        Yoakum gives about a mile from the town, and Wikipedia the likely meeting of the Alazán, Apache and San
+        Pedro creeks (020.59); placed at the article's coordinate, [-98.51, 29.41].
+    old-mill:
+      name: "the Old Mill"
+      what: "the Texian camp north of the town, December 1835"
+      basis: reconstruction
+      why: >-
+        Yoakum has the divisions start from the Old Mill, north of the town on the river (020.45, 020.58); the mill
+        is gone, placed on the river at [-98.490, 29.437].
+  unmarked:
+    Acequia Street: a street of the storming, drawn by the phase pages.
+    Soledad Street: a street of the storming, drawn by the phase pages.

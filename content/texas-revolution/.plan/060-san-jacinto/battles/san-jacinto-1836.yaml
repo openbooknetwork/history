@@ -1,0 +1,139 @@
+id: san-jacinto-1836
+name: Battle of San Jacinto
+date: "21 April 1836"
+sources:
+  - file: .references/archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+    gives: "Houston's report: the Texian line from left to right, the cavalry sent out first, the island of timber, the guns at 200 yards; Delgado's diary; the morass behind the camp; the figures"
+    claims: ["060.9", "060.14", "060.15", "060.17", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27", "060.28", "060.29"]
+  - file: .references/archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+    gives: "Barker, with Houston's report: the Mexican camp on the bank of the San Jacinto; the charge, the panic and the figures"
+    claims: ["060.5", "060.8", "060.14", "060.15", "060.21", "060.27", "060.28", "060.29"]
+  - file: .references/archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+    gives: "Santa Anna's Manifesto: his camp from right to left, Cos's arrival, the attack on the wood on his right, the Aldama battalion sent up, Castrillón's fall, the flight to the burned bridge"
+    claims: ["060.5", "060.6", "060.8", "060.9", "060.10", "060.18", "060.20", "060.21", "060.22", "060.23", "060.24"]
+  - file: .references/archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+    gives: "the camp along San Jacinto Bay, its right on a skirt of timber, the breastwork on the left, Sherman under cover of the timber on the Texian left front, Almonte's column beyond the morass"
+    claims: ["060.5", "060.6", "060.10", "060.15", "060.17", "060.19", "060.20", "060.22", "060.26", "060.27", "060.29"]
+  - file: .references/archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+    gives: "the camp asleep; the killing in the rear of the camp, where a gully led down to the lagoon and marsh"
+    claims: ["060.8", "060.10", "060.15", "060.24", "060.28"]
+  - file: .references/archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+    gives: "a Texian eyewitness: the breastwork, the bodies between the works and the lake, Wharton trying to stop the killing"
+    claims: ["060.19", "060.23", "060.24", "060.25"]
+  - file: .references/archive.org-reat-20of-20General-20Woll-20from-20the-20City-20of-20San-20Antonio-20in-201842.-djvu.txt.txt
+    gives: "Seguín: his company in the left wing under Sherman"
+    claims: ["060.16", "060.6"]
+  - file: .wikipedia/Battle_of_San_Jacinto.wiki
+    gives: "Peggy Lake by name, south-east of the breastwork"
+    claims: ["060.24", "060.28", "060.29"]
+ground:
+  field: >-
+    An open prairie between two camps. The Texians stand in a belt of live oaks on Buffalo Bayou, about half a mile
+    from Lynch's Ferry where the bayou meets the San Jacinto River (060.1). The Mexicans camp on a rise of the
+    prairie along San Jacinto Bay, with water and marsh behind them (060.5); their right rests on the point of a
+    skirt of timber, their left on the open prairie behind a breastwork of pack saddles, baggage and brush about
+    five feet high, with a gap for the one gun (060.18, 060.19). An island of timber on the Texian left front hides
+    the forming line (060.20). Behind the camp, to its rear and right, a gully runs down to a lagoon and marsh,
+    Peggy Lake (060.24). The road to Harrisburg crosses Vince's Bayou by Vince's Bridge about eight miles behind the
+    Texian camp (060.11). Water for the drawing: battles/san-jacinto-1836-ground.geojson holds the San Jacinto River
+    and Buffalo Bayou from OpenStreetMap, as the Houston Ship Channel of today. Neither San Jacinto Bay nor Peggy
+    Lake was asked of the ground tool as a line; Peggy Lake no longer exists (Wikipedia's note, 060.24), so its
+    shape is a reconstruction south-east of the breastwork.
+  facing: >-
+    The two lines face each other across the prairie: the Texians from their grove toward the Mexican camp by the
+    bay, the Mexicans from their rise toward the Texian woods. The Texian left faces the wood on the Mexican right,
+    and the Texian right, with the cavalry, the breastwork on the Mexican left (060.17, 060.18, 060.20). The compass
+    bearing, roughly south-east for the Texians and north-west for the Mexicans, is a reconstruction from the two
+    camps' places and from Peggy Lake lying south-east of the breastwork.
+  front: >-
+    unknown: no source gives the width of either line. The gap between the camps is disputed: about three-quarters of a mile, about 400 steps, or a thousand varas
+    (060.6).
+  basis: sourced
+sides:
+  - name: Texas
+    family: texas
+    units:   # left to right, as Houston's report gives the line
+      - { id: second-regiment, type: infantry, commander: Sherman, strength: unknown, claim: "060.17" }
+      - { id: seguin-company, type: infantry, commander: Juan Seguín, strength: unknown, claim: "060.16" }
+      - { id: first-regiment, type: infantry, commander: Burleson, strength: unknown, claim: "060.17" }
+      - { id: twin-sisters, type: artillery, commander: Hockley, strength: "two guns", claim: "060.20" }
+      - { id: regulars, type: infantry, commander: Millard, strength: "four companies", claim: "060.17" }
+      - { id: texian-cavalry, type: cavalry, commander: Lamar, strength: "61 (Houston's report)", claim: "060.17" }
+  - name: Mexico
+    family: mexico
+    units:   # right to left, as Santa Anna gives his camp
+      - { id: chosen-companies, type: infantry, strength: "three companies", claim: "060.18" }
+      - { id: matamoros-battalion, type: infantry, strength: unknown, claim: "060.18" }
+      - { id: mexican-gun, type: artillery, strength: "one gun", claim: "060.18" }
+      - { id: mexican-cavalry, type: cavalry, strength: unknown, claim: "060.18" }
+      - { id: luelmo-reserve, type: infantry, commander: Luelmo, strength: unknown, claim: "060.18" }
+      - { id: cos-reinforcement, type: infantry, commander: Cos, strength: "about 400 (Santa Anna); 500 (Houston); about 540 (Kemp and Kilman)", claim: "060.9" }
+      - { id: almonte-column, type: infantry, commander: Almonte, strength: "about 400 (Kemp and Kilman); 400 or 500 (Bancroft)", claim: "060.26" }
+phases:
+  - page: san-jacinto-the-charge
+    title: "The charge"
+    opens: >-
+      About four in the afternoon. The Texian line forms behind the island of timber on its left front, out of sight
+      of the camp: second-regiment on the left with seguin-company in it (its place within the wing unknown),
+      first-regiment in the centre, twin-sisters on the right of the first regiment, regulars beside the guns, and
+      texian-cavalry on the far right (060.17, 060.16, 060.20). In the Mexican camp on the rise by the bay,
+      chosen-companies hold the wood on the right, matamoros-battalion the centre, mexican-gun the gap of the
+      breastwork on the left with mexican-cavalry and luelmo-reserve by it (060.18, 060.19). cos-reinforcement has
+      stacked arms and rests in the grove beside the camp, and much of the camp, Santa Anna with it, is asleep
+      (060.10); its place in the camp is a reconstruction behind the line.
+    moves:
+      - { unit: texian-cavalry, does: rides out first before the Mexican left to draw its notice, basis: sourced, claim: "060.20" }
+      - { unit: second-regiment, does: advances under cover of the island of timber against the wood on the Mexican right, basis: sourced, claim: "060.20" }
+      - { unit: seguin-company, does: advances with the left wing, basis: sourced, claim: "060.16" }
+      - { unit: first-regiment, does: crosses the open prairie in line toward the Mexican centre, basis: sourced, claim: "060.20" }
+      - { unit: twin-sisters, does: runs forward to within 200 yards of the breastwork and opens fire, basis: sourced, claim: "060.20" }
+      - { unit: regulars, does: advance with the guns on the right of the line, basis: reconstruction, why: "Houston's report has them sustain the artillery on the right (060.17); the phase after has the whole line in the camp" }
+      - { unit: second-regiment, does: takes the wood on the Mexican right from the chosen companies and breaks into the camp first, basis: sourced, claim: "060.20" }
+    decides: >-
+      The Texians cross the prairie largely unseen, to within 200 yards by Martínez Caro, 300 by Bancroft, and the
+      Mexican right is taken before the camp has formed (060.20).
+  - page: san-jacinto-the-rout
+    title: "The rout"
+    opens: >-
+      The Texian line is at the breastwork from the wood on the Mexican right to the gun on the left; matamoros-
+      battalion holds the centre, mexican-gun fires from the gap, cos-reinforcement and luelmo-reserve are behind
+      (060.20, 060.21).
+    moves:
+      - { unit: cos-reinforcement, does: "sends its Aldama battalion up to the matamoros-battalion, by Santa Anna's account", basis: sourced, claim: "060.21" }
+      - { unit: luelmo-reserve, does: "goes forward against the Texian advance and is dispersed, by Santa Anna's account", basis: sourced, claim: "060.21" }
+      - { unit: first-regiment, does: goes over the breastwork into the camp centre, basis: sourced, claim: "060.22" }
+      - { unit: texian-cavalry, does: charges the Mexican left, basis: sourced, claim: "060.20" }
+      - { unit: matamoros-battalion, does: breaks and flees through the camp; Castrillón is killed trying to rally it, basis: sourced, claim: "060.22" }
+      - { unit: mexican-cavalry, does: flees by the road toward Vince's Bridge and finds it gone, basis: sourced, claim: "060.23" }
+    decides: >-
+      The breastwork and the camp are taken in about eighteen minutes by Houston's report, under twenty by
+      Bancroft, perhaps thirty by Barker (060.27). Whether the Mexicans tried to stand is disputed: Santa Anna's
+      columns against Delgado's men fleeing at once and Barker's one confused effort (060.21).
+  - page: san-jacinto-peggy-lake
+    title: "Peggy Lake"
+    opens: >-
+      The Texians hold the camp; the Mexican infantry flees out of its rear and right toward the lagoon and marsh,
+      and the horsemen are gone toward Vince's Bridge (060.23, 060.24).
+    moves:
+      - { unit: matamoros-battalion, does: flees down the gully into the marsh and Peggy Lake, basis: sourced, claim: "060.24" }
+      - { unit: second-regiment, does: follows to the edge of the marsh and the lake and fires on the men in the water, basis: reconstruction, why: "the killing is in the marsh and the lake behind the camp's rear and right (060.24), the side Sherman's regiment broke in on (060.20); which units went there no source says" }
+      - { unit: first-regiment, does: follows through the camp to the marsh, basis: reconstruction, why: "the killing is behind the camp (060.24) and the officers could not hold the men (060.25); which units went there no source says" }
+      - { unit: almonte-column, does: forms from the fugitives beyond the morass and surrenders at the close of day, basis: sourced, claim: "060.26" }
+    decides: >-
+      The Mexican force at San Jacinto is destroyed or taken: Houston reports 630 killed, 208 wounded and 730
+      taken, and Barker holds that scarcely 40 escaped (060.28). Houston and his officers try to stop the killing and
+      cannot (060.25).
+card:
+  site: the prairie by San Jacinto Bay, where Buffalo Bayou meets the San Jacinto River
+  sides:
+    - name: Texas
+      family: texas
+      commanders: [Sam Houston, Sherman, Burleson, Lamar]
+      strength: "Houston's report: 783. Kemp and Kilman, from the rosters: about 910. Santa Anna: about 800. Houston later: never more than 700"
+      casualties: "Barker: 2 killed, 23 wounded, 6 of them mortally. Bancroft: 6 killed, 25 wounded. Kemp and Kilman: 9 killed or mortally wounded, 30 wounded"
+    - name: Mexico
+      family: mexico
+      commanders: [Santa Anna, Cos, Castrillón, Almonte]
+      strength: "Houston's report: upward of 1,500. Kemp and Kilman: about 1,265. Bancroft: at most about 1,300. Barker: 1,150 or 1,200. Rives: not more than 1,150"
+      casualties: "Houston's report: 630 killed, 208 wounded, 730 taken; Rives holds the killed overstated. Hardin, in Wikipedia: 650 killed, 208 wounded, 300 taken"
+  outcome: "Texian victory; Castrillón killed, Almonte surrenders, Santa Anna taken the next day"

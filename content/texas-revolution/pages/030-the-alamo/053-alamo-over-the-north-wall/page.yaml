@@ -1,0 +1,43 @@
+# Written by content/texas-revolution/.plans/alamo-1836.mjs. Change it there and run it again.
+title: "The Alamo: over the north wall"
+date: "6 March 1836"
+when: 1836-03-06
+zones: []
+routes: []
+sources:
+  - "R. Martínez Caro, A True Account of the First Texas Campaign, in C. E. Castañeda, ed., The Mexican Side of the Texan Revolution (1928)"
+  - "H. H. Bancroft, History of the North Mexican States and Texas, vol. 2 (1889), ch. X"
+  - "G. L. Rives, The United States and Mexico, 1821–1848, vol. 1 (1913), ch. XIII"
+bbox: [-98.49311, 29.42274, -98.48218, 29.43034]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-98.48768, 29.432], [-98.48846, 29.43133], [-98.4911, 29.4309], [-98.49288, 29.43007], [-98.49174, 29.42831], [-98.49267, 29.42715], [-98.4921, 29.42649], [-98.49276, 29.42364], [-98.49229, 29.4197], [-98.49284, 29.418]], width: 25, id: san-antonio-river, name: The San Antonio River}
+  works:
+    - {side: neutral, path: [[-98.48792, 29.4252], [-98.48792, 29.42788]], width: 8, id: west-wall-works, name: The west wall}
+    - {side: neutral, path: [[-98.48792, 29.42788], [-98.48519, 29.42788]], width: 8, id: north-wall-works, name: 'The north wall, with its repaired breach'}
+    - {side: neutral, path: [[-98.48519, 29.42788], [-98.48519, 29.42622], [-98.48557, 29.42617]], width: 8, id: east-wall-works, name: The east wall}
+    - {side: neutral, path: [[-98.48792, 29.4252], [-98.48734, 29.4252]], width: 8, id: low-barrack, name: The low barrack on the south side}
+    - {side: neutral, path: [[-98.48734, 29.4252], [-98.48646, 29.42578]], width: 4.800000000000001, id: stockade-works, name: The stockade and the low parapet by the church}
+    - {side: neutral, path: [[-98.48663, 29.42629], [-98.48663, 29.42766]], width: 25.6, id: long-barrack, name: The long barrack}
+    - {side: neutral, path: [[-98.48646, 29.426], [-98.48557, 29.426]], width: 48, id: church-building, name: The church of the mission}
+  units:
+    - {side: texas, type: infantry, at: [-98.48768, 29.42658], width: 176, depth: 38.400000000000006, facing: 270, id: west-wall, name: Texians on the west wall}
+    - {side: texas, type: infantry, at: [-98.48542, 29.42709], width: 144, depth: 38.400000000000006, facing: 90, id: east-wall, name: Texians on the east wall}
+    - {side: texas, type: infantry, at: [-98.48704, 29.42565], width: 72, depth: 38.400000000000006, facing: 143, id: stockade, name: Texians at the stockade and the low parapet by the church}
+    - {side: texas, type: infantry, at: [-98.48597, 29.426], width: 41.6, depth: 41.6, facing: 270, id: church, name: Texians in the church}
+    - {side: mexico, type: cavalry, at: [-98.49056, 29.42643], width: 192, depth: 64, facing: 90, id: cavalry, name: 'Mexican cavalry, about 500 by one count, posted round the fort to cut off escape'}
+    - {side: mexico, type: cavalry, at: [-98.4828, 29.42687], width: 192, depth: 64, facing: 270, id: cavalry, name: 'Mexican cavalry, about 500 by one count, posted round the fort to cut off escape'}
+    - {side: mexico, type: infantry, at: [-98.48712, 29.42745], width: 80, depth: 48, facing: 180, id: duque, name: 'The massed columns and the reserve, led over the north wall by General Juan Valentín Amador'}
+    - {side: mexico, type: infantry, at: [-98.48739, 29.42817], width: 80, depth: 40, facing: 180, id: cos, name: 'Mexican column under General Martín Perfecto de Cos, pouring over the north wall'}
+    - {side: mexico, type: infantry, at: [-98.48602, 29.42745], width: 64, depth: 48, facing: 180, id: romero, name: 'Mexican column under Colonel José María Romero, over the north wall'}
+    - {side: mexico, type: infantry, at: [-98.48643, 29.42875], width: 128, depth: 48, facing: 180, id: reserve, name: 'The Mexican reserve under Antonio López de Santa Anna, about 400 by one count, following the columns over the wall'}
+    - {side: mexico, type: infantry, at: [-98.48759, 29.42541], width: 41.6, depth: 41.6, facing: 0, id: morales, name: 'Mexican column under Colonel Juan Morales, in through the stockade, with the 18-pounder taken'}
+  arrows:
+    - {side: mexico, path: [[-98.48676, 29.42853], [-98.48693, 29.42803], [-98.48709, 29.42771]], width: 35.2, id: duque-over, name: The massed columns go over the north wall}
+    - {side: mexico, path: [[-98.48536, 29.42832], [-98.48569, 29.42795], [-98.48593, 29.42771]], width: 32, id: romero-over, name: Romero’s men go over the wall}
+    - {side: mexico, path: [[-98.4866, 29.42484], [-98.48693, 29.42513], [-98.48729, 29.42535]], width: 32, id: morales-in, name: Morales’s column breaks in through the stockade}
+  clashes:
+    - {at: [-98.48712, 29.42785], size: 48}
+    - {at: [-98.48729, 29.42536], size: 40}
+markers: [alamo-over-the-north-wall-amador, alamo-over-the-north-wall-travis, alamo-over-the-north-wall-morales, alamo-over-the-north-wall-18-pounder]

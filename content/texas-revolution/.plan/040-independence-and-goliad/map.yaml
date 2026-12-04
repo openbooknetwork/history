@@ -1,0 +1,94 @@
+a-government-on-the-run:
+  bbox: [-99.0, 28.4, -94.6, 31.3]
+  zones: [mexico-1821, republic-of-texas-1836]
+  markers:
+    washington-1836:
+      name: Washington-on-the-Brazos
+      what: "the convention elects Burnet and breaks up, 17 March 1836"
+      basis: sourced
+      why: "The town on the Brazos, today Washington, Texas (040.1, 040.10)."
+  unmarked:
+    Gonzales: "Houston rides there to the army; 050 marks it."
+    Harrisburg: "where the government goes; 050 marks it as the capital."
+    the Alamo: "its fall is 030's; here it is news that arrives."
+    Nacogdoches: "where Ellis would have moved the convention; it never went."
+refugio:
+  bbox: [-97.8, 27.85, -96.75, 28.95]
+  zones: [mexico-1821, republic-of-texas-1836]
+  routes:
+    - id: urrea-1836-refugio
+      family: mexico
+      stations: [San Patricio, Refugio]
+      passage: "Urrea, Diary, entries of 12 to 14 March 1836, in Castañeda, The Mexican Side of the Texan Revolution"
+      basis: reconstruction
+      why: "Urrea gives the two ends and Rives two days' march (040.12); the line follows the road from San Patricio to Refugio, which no source draws."
+    - id: texian-1836-refugio
+      family: texas
+      stations: [Goliad, Refugio]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV (King's and Ward's marches)"
+      basis: reconstruction
+      why: "King and then Ward go from Goliad to the mission (040.13, 040.17); the line follows the road between the two, which no source draws."
+    - id: ward-1836-breakout
+      family: texas
+      stations: [Refugio, San Antonio River, Guadalupe River]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV (Ward crosses the San Antonio and marches toward Victoria)"
+      basis: reconstruction
+      why: "Yoakum says Ward went through woods and swamps, crossed the San Antonio River on the 19th, marched toward Victoria and spent the night in the Guadalupe swamp (040.24); the line runs straight from the mission toward Victoria and stops at the Guadalupe short of the town, since the page has him only make for it."
+  markers:
+    goliad-1836:
+      name: Goliad
+      what: "Fannin waits at the presidio, March 1836"
+      basis: sourced
+      why: "Fannin held Presidio La Bahía at Goliad (040.11); place the icon on the presidio."
+    refugio-mission:
+      name: Mission Refugio
+      what: "Ward holds the mission church, 14 March 1836"
+      basis: sourced
+      why: "The mission Urrea reached and attacked (040.12, 040.20); its site in Refugio, Texas, about 28.306 N, 97.275 W."
+    victoria-1836:
+      name: Victoria
+      what: "Houston orders Fannin back to it, 11 March 1836"
+      basis: sourced
+      why: "The town Houston's order names and Ward makes for (040.24, 040.25)."
+  unmarked:
+    San Patricio: "where Urrea's march starts; 020 marks it."
+    the Lopez ranch: "where King was ambushed; no source places it."
+    Gonzales: "Houston's order comes from there; 050 marks it."
+coleto-and-goliad:
+  bbox: [-97.6, 28.35, -96.45, 29.05]
+  zones: [mexico-1821, republic-of-texas-1836]
+  routes:
+    - id: fannin-1836-retreat
+      family: texas
+      stations: [Goliad, Coleto Creek]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV (Shackelford's account of the march and the fight)"
+      basis: reconstruction
+      why: "Fannin marched from Goliad on the road to Victoria and was caught about a mile short of the timber of Coleto Creek (040.26, 040.30); the line follows that road and ends at the battle's card, not at the creek."
+    - id: ward-1836-capture
+      family: texas
+      stations: [Guadalupe River, Victoria, Dimmitt's Landing]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV (Ward sets out toward Victoria on the 21st); Battle_of_Refugio.wiki (Davis: past Victoria toward Lavaca Bay, two miles from Dimmitt's Landing); Boyle, Reminiscences, QTSHA 13"
+      basis: reconstruction
+      why: "The sources place the surrender near Victoria (Yoakum, Smith), between the Lavaca and the Navidad (Boyle), or two miles from Dimmitt's Landing (040.37); the line passes Victoria to the east and ends near Dimmitt's Landing, true to all three."
+  markers:
+    goliad-massacre:
+      name: Goliad
+      what: "the prisoners are shot, Palm Sunday, 27 March 1836"
+      basis: sourced
+      why: "The prisoners were held in the presidio and shot on the roads outside it (040.41); place the icon on Presidio La Bahía."
+    coleto-creek:
+      name: Coleto Creek
+      what: "the timber Fannin never reached, 19 March 1836"
+      basis: reconstruction
+      why: "040.30 gives the timber of the creek a mile beyond the battle; the icon stands where the Goliad-Victoria road crosses the creek, east of the card."
+      rank: 0
+    dimmitts-landing:
+      name: Dimmitt's Landing
+      what: "near here by one account, Ward's men surrender, 21 or 22 March 1836"
+      basis: reconstruction
+      why: "Only Davis (in Wikipedia) names the landing, on Lavaca Bay (040.37); Boyle's 'between the Lavaca and the Navidad' agrees with it. Place it on the west shore of Lavaca Bay near the mouth of the Lavaca."
+  unmarked:
+    Victoria: "Horton rides there and Urrea marches on to it; the refugio page marks it."
+    the San Antonio River: "John Duval swims it; it shows on the base map."
+    Copano: "where Miller's men were taken; 010 marks it."
+    Matamoros: "where Santa Anna says the prisoners could not be sent; off the frame."

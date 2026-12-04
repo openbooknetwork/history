@@ -1,0 +1,32 @@
+# Written by content/texas-revolution/.plans/bexar-1835.mjs. Change it there and run it again.
+title: "Béxar: into the town"
+date: "5 December 1835"
+when: 1835-12-05
+zones: []
+routes: []
+sources:
+  - "H. Yoakum, History of Texas, vol. 2 (1855), ch. I."
+  - "V. Filisola, Memorias para la historia de la guerra de Tejas, vol. 2 (1849)."
+  - "H. H. Bancroft, History of the North Mexican States and Texas, vol. 2 (1889), ch. IX."
+bbox: [-98.49968, 29.41925, -98.4838, 29.43318]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-98.48148, 29.445], [-98.48165, 29.44184], [-98.4824, 29.44077], [-98.48169, 29.4399], [-98.48206, 29.43846], [-98.48092, 29.43707], [-98.48105, 29.43606], [-98.48306, 29.43568], [-98.48433, 29.43362], [-98.48629, 29.43308], [-98.48846, 29.43133], [-98.4911, 29.4309], [-98.49288, 29.43007], [-98.49174, 29.42831], [-98.49267, 29.42715], [-98.4921, 29.42649], [-98.49276, 29.42364], [-98.49229, 29.4197], [-98.49267, 29.41821], [-98.49456, 29.415]], width: 30, id: san-antonio-river, name: The San Antonio River}
+  units:
+    - {side: texas, type: infantry, at: [-98.49308, 29.43101], width: 130, depth: 90, facing: 180, id: burleson-camp, name: 'Burleson’s camp at the Old Mill: the rest of an army of about 700 on 3 December (Cooke, in Barker)'}
+    - {side: mexico, type: infantry, at: [-98.48611, 29.42601], width: 120, depth: 80, facing: 270, id: alamo-garrison, name: 'The Alamo, held by Cos’s garrison: about 800 in all before Ugartechea came (Yoakum), some 300 defenders (Sánchez Navarro)'}
+    - {side: mexico, type: cavalry, at: [-98.48586, 29.42721], width: 100, depth: 60, facing: 270, id: presidial-cavalry, name: 'Presidial cavalry companies under Captains Galán and Barragán, with Inspector Elguezábal'}
+    - {side: mexico, type: artillery, at: [-98.49427, 29.42504], width: 50, depth: 40, facing: 0, id: plaza-breastworks, name: Breastworks and guns at the street entrances of the main plaza}
+    - {side: mexico, type: artillery, at: [-98.49313, 29.42504], width: 50, depth: 40, facing: 0, id: plaza-breastworks, name: Breastworks and guns at the street entrances of the main plaza}
+    - {side: mexico, type: infantry, at: [-98.4937, 29.4245], width: 90, depth: 40, facing: 0, id: morelos-battalion, name: 'The Morelos battalion under Colonel Nicolás Condelle, holding the main plaza'}
+    - {side: texas, type: infantry, at: [-98.49422, 29.42599], width: 80, depth: 50, facing: 180, id: milam-division, name: 'Milam’s division in the de la Garza house: the first of two divisions of 301 men (Yoakum)'}
+    - {side: texas, type: infantry, at: [-98.49306, 29.42599], width: 80, depth: 50, facing: 180, id: johnson-division, name: 'Johnson’s division in the Veramendi house: the second of two divisions of 301 men (Yoakum), with Benavides’s Tejano company'}
+    - {side: texas, type: light, at: [-98.48762, 29.42839], width: 100, depth: 50, facing: 150, id: neill-detachment, name: 'Neill’s detachment east of the river, facing the Alamo'}
+  arrows:
+    - {side: texas, path: [[-98.48792, 29.4292], [-98.487, 29.42812], [-98.48648, 29.42694]], width: 30, id: neill-feint, name: Neill makes a feint on the Alamo before dawn}
+    - {side: texas, path: [[-98.49349, 29.43056], [-98.49427, 29.42857], [-98.49422, 29.42635]], width: 35, id: milam-advance, name: Milam’s division comes down Acequia street to the de la Garza house}
+    - {side: texas, path: [[-98.49277, 29.43056], [-98.49329, 29.42957], [-98.49306, 29.42794], [-98.49306, 29.42635]], width: 35, id: johnson-advance, name: Johnson’s division comes down Soledad street to the Veramendi house}
+    - {side: mexico, path: [[-98.49427, 29.42527], [-98.49422, 29.42568]], width: 30, id: plaza-breastworks-fire, name: The breastworks open fire up the two streets, style: fire}
+    - {side: mexico, path: [[-98.49313, 29.42527], [-98.49306, 29.42568]], width: 30, id: plaza-breastworks-fire, name: The breastworks open fire up the two streets, style: fire}
+markers: [bexar-into-the-town-milam, bexar-into-the-town-johnson, bexar-into-the-town-neill, bexar-into-the-town-burleson, bexar-into-the-town-condelle, bexar-into-the-town-cos]

@@ -1,0 +1,46 @@
+# Written by content/texas-revolution/.plans/san-jacinto-1836.mjs. Change it there and run it again.
+title: "San Jacinto: the rout"
+date: "21 April 1836"
+when: 1836-04-21
+zones: []
+routes: []
+sources:
+  - "L. W. Kemp and Ed Kilman, The Battle of San Jacinto and the San Jacinto Campaign (1947)"
+  - "Eugene C. Barker, \"The San Jacinto Campaign\", Quarterly of the Texas State Historical Association 4 (1901)"
+  - "Antonio López de Santa Anna, Manifesto (1837), in Carlos E. Castañeda, ed., The Mexican Side of the Texan Revolution (1928)"
+  - "Hubert Howe Bancroft, History of the North Mexican States and Texas, vol. 2 (1889)"
+bbox: [-95.091, 29.738, -95.062, 29.758]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-95.07313, 29.77943], [-95.07475, 29.77664], [-95.07967, 29.76527], [-95.07929, 29.76354], [-95.07412, 29.76104], [-95.06897, 29.757], [-95.06619, 29.75307], [-95.06259, 29.74288], [-95.05898, 29.73832], [-95.05188, 29.73387], [-95.04636, 29.73172], [-95.03802, 29.73069]], width: 150, id: san-jacinto-river, name: The San Jacinto River}
+    - {path: [[-95.11739, 29.73805], [-95.11453, 29.73943], [-95.10711, 29.74134], [-95.10581, 29.74213], [-95.09268, 29.75568], [-95.08872, 29.76213], [-95.08337, 29.76406], [-95.07929, 29.76354]], width: 90, id: buffalo-bayou, name: Buffalo Bayou}
+    - {area: [[-95.066, 29.74704], [-95.06568, 29.74659], [-95.0656, 29.74596], [-95.06576, 29.74521], [-95.06615, 29.74437], [-95.06675, 29.74352], [-95.06751, 29.7427], [-95.06839, 29.74198], [-95.06933, 29.7414], [-95.07025, 29.741], [-95.0711, 29.7408], [-95.07182, 29.74083], [-95.07235, 29.74108], [-95.07268, 29.74154], [-95.07276, 29.74216], [-95.0726, 29.74292], [-95.07221, 29.74375], [-95.07161, 29.7446], [-95.07084, 29.74542], [-95.06997, 29.74614], [-95.06903, 29.74673], [-95.06811, 29.74713], [-95.06726, 29.74732], [-95.06654, 29.74729], [-95.066, 29.74704]], id: peggy-lake, name: 'Peggy Lake, the lagoon and marsh behind the Mexican camp'}
+  works:
+    - {side: mexico, path: [[-95.08355, 29.74452], [-95.08157, 29.74637]], width: 30, id: breastwork, name: 'The Mexican breastwork of pack saddles, baggage and brush, about five feet high'}
+    - {side: mexico, path: [[-95.08115, 29.74677], [-95.08002, 29.74783]], width: 30, id: breastwork, name: 'The Mexican breastwork of pack saddles, baggage and brush, about five feet high'}
+  units:
+    - {side: neutral, type: irregular, at: [-95.07971, 29.75475], width: 300, depth: 250, facing: 133, id: island-of-timber, name: The island of timber on the Texian left front}
+    - {side: neutral, type: irregular, at: [-95.07516, 29.75265], width: 350, depth: 220, facing: 313, id: skirt-of-timber, name: The skirt of timber on the Mexican right}
+    - {side: texas, type: infantry, at: [-95.07371, 29.74936], width: 240, depth: 120, facing: 133, id: second-regiment, name: 'Texian 2nd Regiment under Sherman, in the camp from its right'}
+    - {side: texas, type: infantry, at: [-95.07639, 29.74871], width: 120, depth: 110, facing: 133, id: seguin-company, name: 'Juan Seguín’s company of Tejanos, with the left wing in the camp'}
+    - {side: texas, type: infantry, at: [-95.07801, 29.74693], width: 320, depth: 120, facing: 133, id: first-regiment, name: 'Texian 1st Regiment under Burleson, over the breastwork in the camp centre'}
+    - {side: texas, type: artillery, at: [-95.08219, 29.74725], width: 110, depth: 110, facing: 133, id: twin-sisters, name: 'The Twin Sisters, two guns under Hockley'}
+    - {side: texas, type: infantry, at: [-95.0831, 29.74613], width: 160, depth: 120, facing: 133, id: regulars, name: 'Four companies of regulars under Millard, beside the guns'}
+    - {side: texas, type: cavalry, at: [-95.08282, 29.74294], width: 180, depth: 120, facing: 133, id: texian-cavalry, name: 'Texian cavalry under Lamar, 61 men, charging the Mexican left'}
+    - {side: mexico, type: infantry, at: [-95.07605, 29.74558], width: 380, depth: 120, facing: 313, id: matamoros-battalion, name: 'The Matamoros battalion, breaking and fleeing through the camp'}
+    - {side: mexico, type: artillery, at: [-95.08121, 29.74645], width: 110, depth: 110, facing: 313, id: mexican-gun, name: 'The one Mexican gun, firing from the gap of the breastwork'}
+    - {side: mexico, type: cavalry, at: [-95.08998, 29.74247], width: 180, depth: 120, facing: 251, id: mexican-cavalry, name: 'Mexican cavalry, fleeing for Vince’s Bridge'}
+    - {side: mexico, type: infantry, at: [-95.08173, 29.74477], width: 160, depth: 120, facing: 313, id: luelmo-reserve, name: 'The reserve under Luelmo, gone forward and dispersed'}
+    - {side: mexico, type: infantry, at: [-95.07286, 29.74644], width: 300, depth: 120, facing: 313, id: cos-reinforcement, name: Cos’s men; their Aldama battalion is sent up to the Matamoros battalion}
+  arrows:
+    - {side: mexico, path: [[-95.07367, 29.74648], [-95.07447, 29.74627], [-95.07482, 29.74594]], width: 60, id: aldama-sent-up, name: The Aldama battalion is sent up to the Matamoros battalion}
+    - {side: texas, path: [[-95.08028, 29.74878], [-95.07846, 29.7473]], width: 80, id: first-regiment-over, name: The 1st Regiment goes over the breastwork into the camp centre}
+    - {side: texas, path: [[-95.08479, 29.74442], [-95.0841, 29.74373], [-95.08328, 29.74331]], width: 70, id: texian-cavalry-charge, name: The Texian cavalry charges the Mexican left}
+    - {side: mexico, path: [[-95.07545, 29.74534], [-95.07398, 29.74513], [-95.07259, 29.74524]], width: 70, id: matamoros-flight, name: The Matamoros battalion breaks and flees through the camp, style: dashed}
+    - {side: mexico, path: [[-95.08102, 29.74357], [-95.08289, 29.74102], [-95.087, 29.74128], [-95.08917, 29.7423]], width: 70, id: mexican-cavalry-flight, name: 'The Mexican horsemen flee by the road for Vince’s Bridge, eight miles off', style: dashed}
+  clashes:
+    - {at: [-95.0771, 29.74619], size: 160}
+    - {at: [-95.08248, 29.74538], size: 120}
+    - {at: [-95.08053, 29.74589], size: 120}
+markers: [san-jacinto-the-rout-burleson, san-jacinto-the-rout-lamar, san-jacinto-the-rout-castrillon, san-jacinto-the-rout-luelmo, san-jacinto-the-rout-cos, san-jacinto-the-rout-santa-anna]

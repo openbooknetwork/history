@@ -1,0 +1,42 @@
+# Written by content/texas-revolution/.plans/alamo-1836.mjs. Change it there and run it again.
+title: "The Alamo: the barracks"
+date: "6 March 1836"
+when: 1836-03-06
+zones: []
+routes: []
+sources:
+  - "R. Martínez Caro, A True Account of the First Texas Campaign, in C. E. Castañeda, ed., The Mexican Side of the Texan Revolution (1928)"
+  - "H. H. Bancroft, History of the North Mexican States and Texas, vol. 2 (1889), ch. X"
+  - "G. L. Rives, The United States and Mexico, 1821–1848, vol. 1 (1913), ch. XIII"
+bbox: [-98.49311, 29.42274, -98.48218, 29.43034]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-98.48768, 29.432], [-98.48846, 29.43133], [-98.4911, 29.4309], [-98.49288, 29.43007], [-98.49174, 29.42831], [-98.49267, 29.42715], [-98.4921, 29.42649], [-98.49276, 29.42364], [-98.49229, 29.4197], [-98.49284, 29.418]], width: 25, id: san-antonio-river, name: The San Antonio River}
+  works:
+    - {side: neutral, path: [[-98.48792, 29.4252], [-98.48792, 29.42788]], width: 8, id: west-wall-works, name: The west wall}
+    - {side: neutral, path: [[-98.48792, 29.42788], [-98.48519, 29.42788]], width: 8, id: north-wall-works, name: 'The north wall, with its repaired breach'}
+    - {side: neutral, path: [[-98.48519, 29.42788], [-98.48519, 29.42622], [-98.48557, 29.42617]], width: 8, id: east-wall-works, name: The east wall}
+    - {side: neutral, path: [[-98.48792, 29.4252], [-98.48734, 29.4252]], width: 8, id: low-barrack, name: The low barrack on the south side}
+    - {side: neutral, path: [[-98.48734, 29.4252], [-98.48646, 29.42578]], width: 4.800000000000001, id: stockade-works, name: The stockade and the low parapet by the church}
+    - {side: neutral, path: [[-98.48663, 29.42629], [-98.48663, 29.42766]], width: 25.6, id: long-barrack, name: The long barrack}
+    - {side: neutral, path: [[-98.48646, 29.426], [-98.48557, 29.426]], width: 48, id: church-building, name: The church of the mission}
+  units:
+    - {side: texas, type: infantry, at: [-98.48663, 29.42727], width: 80, depth: 38.400000000000006, facing: 270, id: west-wall, name: 'Defenders of the west wall, in the rooms of the long barrack'}
+    - {side: texas, type: infantry, at: [-98.48663, 29.42655], width: 54.400000000000006, depth: 38.400000000000006, facing: 90, id: east-wall, name: 'Defenders of the east wall, in the rooms of the long barrack'}
+    - {side: texas, type: infantry, at: [-98.48623, 29.426], width: 38.400000000000006, depth: 38.400000000000006, facing: 270, id: stockade, name: 'Defenders of the stockade, fallen back into the church'}
+    - {side: texas, type: infantry, at: [-98.4858, 29.426], width: 38.400000000000006, depth: 38.400000000000006, facing: 270, id: church, name: Texians in the church}
+    - {side: mexico, type: cavalry, at: [-98.49056, 29.42643], width: 192, depth: 64, facing: 90, id: cavalry, name: 'Mexican cavalry, about 500 by one count, cutting down the men who run'}
+    - {side: mexico, type: cavalry, at: [-98.4828, 29.42687], width: 192, depth: 64, facing: 270, id: cavalry, name: 'Mexican cavalry, about 500 by one count, cutting down the men who run'}
+    - {side: mexico, type: infantry, at: [-98.48739, 29.42716], width: 64, depth: 41.6, facing: 90, id: duque, name: 'The columns under General Juan Valentín Amador, turning the captured guns on the barrack'}
+    - {side: mexico, type: infantry, at: [-98.48742, 29.42643], width: 56, depth: 41.6, facing: 90, id: cos, name: 'Mexican column under General Martín Perfecto de Cos, inside the walls'}
+    - {side: mexico, type: infantry, at: [-98.48577, 29.4273], width: 64, depth: 40, facing: 270, id: romero, name: 'Mexican column under Colonel José María Romero, inside the walls'}
+    - {side: mexico, type: infantry, at: [-98.48742, 29.42564], width: 48, depth: 41.6, facing: 90, id: morales, name: 'Mexican column under Colonel Juan Morales, inside the walls'}
+  arrows:
+    - {side: mexico, path: [[-98.48712, 29.42716], [-98.48679, 29.42719]], width: 25.6, id: guns-on-barrack, name: The captured guns fire on the doors of the long barrack, style: fire}
+    - {side: texas, path: [[-98.488, 29.4268], [-98.48924, 29.42687], [-98.49023, 29.42658]], width: 28.8, id: west-wall-flight, name: Men who cannot reach the buildings run west towards the river, style: dashed}
+    - {side: texas, path: [[-98.48511, 29.4273], [-98.48412, 29.42738], [-98.48329, 29.42701]], width: 28.8, id: east-wall-flight, name: Men who cannot reach the buildings run east across the prairie, style: dashed}
+  clashes:
+    - {at: [-98.49027, 29.42658], size: 48}
+    - {at: [-98.48321, 29.42701], size: 48}
+markers: [alamo-the-barracks-amador, alamo-the-barracks-long-barrack, alamo-the-barracks-cavalry]

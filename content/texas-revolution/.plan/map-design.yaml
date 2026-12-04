@@ -1,0 +1,110 @@
+extent: [-104, 18.5, -89, 35]        # west, south, east, north
+land: ["Mexico", "United States of America"]
+countries: ["Mexico", "United States of America"]
+max_zoom: 16
+families:
+  - id: texas
+    state: "Texas in revolt: the land the Texians rose in from October 1835, under the provisional government, and the Republic of Texas from 2 March 1836."
+    priority: 0
+    color: "#b03a2e"
+    color_dark: "#ff7a6b"
+    aliases: ["texian", "texians", "republic-of-texas"]
+    sections: ["020", "030", "040", "050", "060"]
+  - id: disputed
+    state: "The land between the Nueces and the Rio Grande, claimed by the Republic of Texas from 1836 and held by Mexico to be outside Texas."
+    priority: 1
+    color: "#8e44ad"
+    color_dark: "#c38fe0"
+    pattern: cross
+    sections: ["060"]
+  - id: comanche
+    state: "Comanchería, the land the Comanche held across north-western Texas and the southern plains."
+    priority: 2
+    color: "#a0662b"
+    color_dark: "#e0a060"
+    pattern: dots
+    sections: ["010"]
+  - id: coahuila-texas
+    state: "The Mexican state of Coahuila and Texas, from 1824 to 1835."
+    priority: 3
+    color: "#2e8b7a"
+    color_dark: "#5fd0bb"
+    pattern: hatch
+    sections: ["010"]
+  - id: usa
+    state: "The United States, east of the Sabine and north of the Red River."
+    priority: 4
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: mexico
+    state: "Mexico, independent from 1821: a federal republic under the constitution of 1824, centralist from October 1835."
+    priority: 5
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["mexican", "mexicans", "centralist"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+zones:
+  - id: mexico-1821
+    family: mexico
+    land: "Mexico within the box: the present-day country, with Texas and the land north of the Rio Grande to the Sabine and the Red River."
+    years: "1821 to 1848"
+    basis: "The land of Mexico within the box; its edge with the United States is the Sabine, as 050.13 gives it, and the Red River, a reconstruction from the line of 1819 between Spain and the United States, which no claim gives."
+    claims: ["010.1", "050.13"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: united-states-1821
+    family: usa
+    land: "The United States within the box: Louisiana and Arkansas, east of the Sabine and north of the Red River."
+    years: "1821 to 1845"
+    basis: "The Sabine as the border, from 050.13; the Red River is a reconstruction from the line of 1819, which no claim gives."
+    claims: ["050.13", "010.14"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: coahuila-and-texas
+    family: coahuila-texas
+    land: "The state of Coahuila and Texas: the present-day state of Coahuila, and Texas from the Nueces east to the Sabine and north to the Red River."
+    years: "1824 to 1835"
+    basis: "The union of the two from 010.6; Texas ends at the Nueces on the south-west (060.55) and the Sabine on the east (050.13). Coahuila follows the present-day state, and the Red River the line of 1819: a reconstruction."
+    claims: ["010.6", "060.55", "050.13"]
+    reconstruction: "true"
+    sections: ["010"]
+  - id: comancheria
+    family: comanche
+    land: "Comanchería: the plains of north-western Texas, north and west of Béxar and the upper colonies, to the Red River."
+    years: "1821 to 1836"
+    basis: "No line: 010.4 says only across north-western Texas and the southern plains; drawn north and west of the settled line of Béxar, Gonzales and the upper Brazos."
+    claims: ["010.4"]
+    reconstruction: "true"
+    sections: ["010"]
+  - id: texas-1835
+    family: texas
+    land: "Texas from the Nueces to the Sabine and north to the Red River, the land of the revolt."
+    years: "October 1835 to March 1836"
+    basis: "The Nueces as the edge of the province (060.55), the Sabine (050.13); no Mexican soldier left in Texas after Cos (020.57). The Red River is a reconstruction from the line of 1819."
+    claims: ["060.55", "050.13", "020.57"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+  - id: republic-of-texas-1836
+    same_as: texas-1835
+    family: texas
+    years: "1836 to 1845"
+    claims: ["030.33", "060.54"]
+    sections: ["030", "040", "050", "060"]
+  - id: nueces-strip
+    family: disputed
+    land: "The land between the Nueces and the Rio Grande, from the Gulf up both rivers to the head of the Nueces."
+    years: "1836 to 1848"
+    basis: "The two rivers as 060.55 and 060.58 give them; the closing line from the head of the Nueces to the Rio Grande is a reconstruction."
+    claims: ["060.55", "060.58", "060.54"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["the-lone-star"] }
+notes: "The box holds Mexico City and Zacatecas in the south-west and New Orleans in the east, with Saltillo, Monclova and Matamoros for the march north. No shared zone covers these lands: content/shared/zones holds only Ottoman-era zones. The usa colours are those of american-revolutionary-war and the mexico colours those of maya-civilization. In 010 Coahuila and Texas lies on Mexico and Comanchería on it. From 020 the texas zone lies on Mexico and shows the land of the revolt and then the land the Republic claimed; the Mexican advance of 1836 is told with routes and markers, not with a zone, since no source gives a line of control. Texas joined the United States in 1845, which the-lone-star tells in its text, so the page keeps the republic's zone. Comanchería is drawn in 010 only; the frames of 020 to 050 lie on the coast and the settled land. Mexican and Texian routes and battle sides take the mexico and texas families; the Tejanos, on both sides, take the family of the side they rode with."
+read:
+  "010": "efcbcf12c486e842d64a12c48c66908dd0f76c58cd93f5817996634508a9571b"
+  "020": "edf6e0b9a169a465321811727bf281f1bca5dc3bd0bb34ef65dbd3ef155f1a5f"
+  "030": "42d4f9e2e9fbebc5e90711c071ce09eb6a416fccbc999d55d0cc33cf10ad332e"
+  "040": "1f89d80edd759031d89378d3682243c5714d39f034ac9546ad22f667d8a5da82"
+  "050": "a5414f4720252d72e4e4aad0e4bfb1b34da061b11b915e6d2a53a9a779d9d78a"
+  "060": "0abe7a5a7ac8008ee2ddc86f54b89a04da39a1f790dee5ce4b86c525196984fa"

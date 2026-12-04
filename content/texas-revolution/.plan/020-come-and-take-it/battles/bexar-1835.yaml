@@ -1,0 +1,134 @@
+id: bexar-1835
+name: Storming of Béxar
+date: "5–10 December 1835"
+sources:
+  - file: .references/archive.org-download-historyoftexasfr02yoak-historyoftexasfr02yoak-djvu.txt.txt
+    gives: >-
+      Yoakum, vol. 2, ch. I, with his plan of the town: the two divisions from the Old Mill, Neill's feint on the
+      Alamo, Acequia and Soledad streets, the Garza and Veramendi houses, the house taken on the 6th, Karnes's
+      house and Milam's death on the 7th, the Navarro house and the Zambrano Row, the priest's house, the retreat
+      to the Alamo, the flag of truce and the terms, and the figures
+    claims: ["020.42", "020.44", "020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.53", "020.54",
+      "020.55", "020.56", "020.58"]
+  - file: .references/archive.org-download-memoriasparalah00almogoog-memoriasparalah00almogoog-djvu.txt.txt
+    gives: >-
+      Filisola, Memorias, vol. 2, from the Mexican side: the houses taken on the 5th a block north of the plaza,
+      the breastworks at the street entrances, the even day of the 6th, the Navarro house by the Morelos quarters
+      on the 8th, Ugartechea's column on the 9th, Condelle at the priest's house, Cos at the Alamo, the order to
+      withdraw and the presidial companies that rode off
+    claims: ["020.44", "020.45", "020.46", "020.48", "020.49", "020.51", "020.52", "020.53", "020.58"]
+  - file: .references/archive.org-download-laguerradetejas-La-20guerra-20de-20Tejas-20-djvu.txt.txt
+    gives: "Sánchez Navarro, La guerra de Tejas: the defence of the priest's house under Condelle, and the surrender"
+    claims: ["020.44", "020.50", "020.54"]
+  - file: .references/archive.org-download-texascontestofci01garr-texascontestofci01garr-djvu.txt.txt
+    gives: "Garrison, ch. XVII: Milam's call, the dates of the end and the losses"
+    claims: ["020.42", "020.47", "020.53", "020.54", "020.56"]
+  - file: .references/archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+    gives: "Bancroft, ch. IX: the Alamo across the river, Benavides's company, the figures and how far they part"
+    claims: ["020.44", "020.55", "020.56", "020.58", "020.60"]
+ground:
+  field: >-
+    The town of Béxar (San Antonio) on the west bank of the San Antonio River. From the Old Mill, the Texian base
+    on the river north of the town, Acequia street and Soledad street run south to the main plaza, entering it at
+    its north-west and north-east corners; the Veramendi and de la Garza houses stand nearly opposite each other
+    on the two streets, a block north of the plaza, and the priest's house on the north side of the plaza (020.45,
+    020.58). The military plaza lies west of the main plaza (020.46). The Alamo stands across the river to the
+    north-east (020.58). `uv run python -m story.tools.ground -98.51,29.415,-98.48,29.445 --osm` found the San
+    Antonio River (OpenStreetMap, 4.4 km in the box), San Pedro Creek, Alazan Creek and a stretch of the Acequia,
+    and no lake; the San Antonio River, the one water the sources name in the fight, is in
+    battles/bexar-1835-ground.geojson.
+  facing: >-
+    The Texians face south, from the Old Mill down the two streets towards the main plaza (020.45). The garrison
+    faces north from the breastworks at the street entrances of the plaza (020.45), and from the Alamo west over
+    the river towards the town (reconstruction: the Alamo fires on the Texians in the town, from where 020.58 puts
+    it).
+  front: >-
+    unknown: the two Texian divisions hold the two streets that enter the plaza at its north-west and north-east
+    corners, a block north of it (020.45, 020.58), so the front is the width of the plaza's north side, which no
+    source measures
+  basis: sourced
+sides:
+  # The Texians from west to east as they go in, then the camp behind them.
+  - name: Texians
+    family: texas
+    units:
+      - { id: milam-division, type: infantry, commander: "Ben Milam", strength: "unknown: the first of two divisions of 301 men (Yoakum)", claim: "020.45" }
+      - { id: johnson-division, type: infantry, commander: "Frank W. Johnson", strength: "unknown: the second of two divisions of 301 men (Yoakum), with Plácido Benavides's Tejano company", claim: "020.45" }
+      - { id: neill-detachment, type: detachment, commander: "James C. Neill", strength: unknown, claim: "020.45" }
+      - { id: burleson-camp, type: infantry, commander: "Edward Burleson", strength: "unknown: the rest of an army of about 700 on 3 December (Cooke, in Barker)", claim: "020.44" }
+  # The garrison from the plaza in the west to the Alamo in the east, then the column from outside.
+  - name: Mexico
+    family: mexico
+    units:
+      - { id: plaza-breastworks, type: artillery, commander: "none named", strength: unknown, claim: "020.45" }
+      - { id: morelos-battalion, type: infantry, commander: "Nicolás Condelle", strength: unknown, claim: "020.50" }
+      - { id: presidial-cavalry, type: cavalry, commander: "Juan Galán and Manuel Barragán, with Inspector Elguezábal", strength: "unknown: about 175 of them rode off at the end (Filisola, Wikipedia)", claim: "020.51" }
+      - { id: alamo-garrison, type: infantry, commander: "Martín Perfecto de Cos", strength: "unknown: the garrison about 800 in all before Ugartechea came (Yoakum); some 300 defenders (Sánchez Navarro)", claim: "020.44" }
+      - { id: ugartechea-column, type: infantry, commander: "Domingo de Ugartechea", strength: "500 convicts and 100 regulars (Yoakum); 47 Morelos infantry, 14 gunners, 150 presidial cavalry and 400 replacements (Filisola)", claim: "020.44" }
+phases:
+  - page: bexar-into-the-town
+    title: "Béxar: into the town"
+    opens: >-
+      Before dawn on 5 December the two divisions stand at the Old Mill north of the town, Milam's on the west
+      for Acequia street and Johnson's on the east for Soledad street (020.42, 020.45, 020.58), with Burleson's
+      camp behind them at the Old Mill (020.44, 020.58; that the camp stays there is a reconstruction from 020.58,
+      which makes the mill the Texian base). Neill's detachment is east of the river, facing the Alamo (020.45).
+      The garrison holds the main plaza behind breastworks and guns at its street entrances (020.45), with the
+      Morelos battalion at the plaza (020.50) and the Alamo across the river held (020.45, 020.58). Where the
+      presidial cavalry stands before the last night no source says; it is drawn at the Alamo, where it is at
+      the end (reconstruction from 020.51).
+    moves:
+      - { unit: neill-detachment, does: "makes a feint on the Alamo across the river before dawn to draw the garrison's eyes", basis: sourced, claim: "020.45" }
+      - { unit: milam-division, does: "comes down from the Old Mill by Acequia street towards the north-west corner of the main plaza", basis: sourced, claim: "020.45" }
+      - { unit: johnson-division, does: "comes down from the Old Mill by Soledad street towards the north-east corner of the main plaza", basis: sourced, claim: "020.45" }
+      - { unit: plaza-breastworks, does: "open fire from the breastworks at the street entrances of the plaza", basis: sourced, claim: "020.45" }
+      - { unit: milam-division, does: "takes the de la Garza house, about a hundred yards north of the plaza, and holds it under heavy fire", basis: sourced, claim: "020.45" }
+      - { unit: johnson-division, does: "takes the Veramendi house, nearly opposite the Garza house, and holds it under heavy fire", basis: sourced, claim: "020.45" }
+    decides: >-
+      By the end of 5 December the Texians hold two houses a block north of the main plaza, one on each street,
+      and the garrison holds the plaza and the Alamo.
+  - page: bexar-house-by-house
+    title: "Béxar: house by house"
+    opens: >-
+      Milam's division holds the Garza house and Johnson's the Veramendi house, a block north of the plaza
+      (020.45, 020.58). The garrison holds the plaza, its breastworks and the roofs between (020.45, 020.46), and
+      the Alamo across the river (020.58). Burleson's camp is at the Old Mill (020.58; reconstruction as before).
+    moves:
+      - { unit: morelos-battalion, does: "mans the roofs between the Texians and the plaza and fires through loopholes", basis: sourced, claim: "020.46" }
+      - { unit: milam-division, does: "a detachment takes the house to the right of the Garza house, carrying the Texian line west towards the military plaza (Yoakum; Filisola has no side gain that day)", basis: sourced, claim: "020.46" }
+      - { unit: alamo-garrison, does: "fires on the Texians from a new trench across the river on 7 December", basis: sourced, claim: "020.47" }
+      - { unit: milam-division, does: "Henry Karnes breaks into a house with a crowbar and the Texians take it, on 7 December", basis: sourced, claim: "020.47" }
+      - { unit: milam-division, does: "Milam is killed by a rifle shot as he crosses to the Veramendi house, and the officers give the command to Johnson", basis: sourced, claim: "020.47" }
+      - { unit: milam-division, does: "takes the Navarro house next to the Morelos quarters, in the night of 7 December (Yoakum) or at 8 a.m. on the 8th (Filisola)", basis: sourced, claim: "020.48" }
+      - { unit: milam-division, does: "fights room by room through the Zambrano Row, both sides breaking through the same walls", basis: sourced, claim: "020.48" }
+      - { unit: morelos-battalion, does: "defends the Navarro house and the Zambrano Row room by room", basis: sourced, claim: "020.48" }
+    decides: >-
+      By 8 December the Texians hold a line of houses west of the Garza house, by the Morelos quarters, and Milam
+      is dead; the garrison still holds the plaza.
+  - page: bexar-the-priests-house
+    title: "Béxar: the priest's house"
+    opens: >-
+      The Texians hold the Garza and Veramendi houses and the houses taken west of them to the Zambrano Row
+      (020.45, 020.46, 020.48), now under Johnson (020.47). The Morelos battalion under Condelle holds the main
+      plaza and the priest's house on its north side (020.50, 020.58). Cos is at the Alamo, preparing a general
+      attack (020.50). Burleson's camp is at the Old Mill (020.58; reconstruction as before). Ugartechea's column
+      is on the road from Laredo, off the frame to the south-west (020.49; the side it comes in by is a
+      reconstruction from Laredo's place).
+    moves:
+      - { unit: ugartechea-column, does: "slips into Béxar, during the attack (Yoakum) or at dawn on 9 December (Filisola), and brings more mouths than food", basis: sourced, claim: "020.49" }
+      - { unit: johnson-division, does: "about a hundred men set out from the Garza house and seize the priest's house on the north side of the plaza, which commands it", basis: sourced, claim: "020.50" }
+      - { unit: morelos-battalion, does: "Condelle's men drive them back three times as they try to break out into the plaza", basis: sourced, claim: "020.50" }
+      - { unit: morelos-battalion, does: "falls back from the town across the river into the Alamo in the night", basis: sourced, claim: "020.51" }
+      - { unit: presidial-cavalry, does: "four companies, about 175 mounted men, ride off from the Alamo towards the Rio Grande", basis: sourced, claim: "020.51" }
+      - { unit: alamo-garrison, does: "Cos sends Sánchez Navarro under a white flag, who agrees terms with Burleson", basis: sourced, claim: "020.54" }
+      - { unit: burleson-camp, does: "Burleson comes into the town to treat", basis: sourced, claim: "020.54" }
+    decides: >-
+      The town is the Texians', the garrison is crowded into the Alamo, and Cos capitulates: the terms are agreed at
+      2 a.m. on 10 December (Yoakum) and signed on the 11th (Bancroft, Garrison), and Cos marches out on 14
+      December with 1,105 men by the Texian count or more than 800 by Filisola's (020.53, 020.54, 020.55).
+card:
+  site: the town of Béxar, from the Old Mill to the main plaza, and the Alamo across the river
+  sides:
+    - { name: Texians, family: texas, commanders: ["Ben Milam", "Frank W. Johnson", "Edward Burleson"], strength: "Yoakum: 301 in the storming; Cooke, in Barker: an army of about 700 on 3 December", casualties: "Garrison: 2 killed and 26 wounded; Barr, in Wikipedia: 5 or 6 killed and 30 to 35 wounded" }
+    - { name: Mexico, family: mexico, commanders: ["Martín Perfecto de Cos", "Nicolás Condelle", "Domingo de Ugartechea"], strength: "Yoakum: about 800, and about 1,400 with Ugartechea's column; Sánchez Navarro: some 300 defenders", casualties: "Garrison: about 150 killed and wounded; Yoakum: killed not over 150; Bancroft: the counts allow 100 to 400" }
+  outcome: "Texian victory; Cos capitulates and leaves Texas with his garrison"

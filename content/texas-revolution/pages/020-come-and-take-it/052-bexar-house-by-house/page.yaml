@@ -1,0 +1,31 @@
+# Written by content/texas-revolution/.plans/bexar-1835.mjs. Change it there and run it again.
+title: "Béxar: house by house"
+date: "6 to 8 December 1835"
+when: 1835-12-06
+zones: []
+routes: []
+sources:
+  - "H. Yoakum, History of Texas, vol. 2 (1855), ch. I."
+  - "V. Filisola, Memorias para la historia de la guerra de Tejas, vol. 2 (1849)."
+  - "G. P. Garrison, Texas: A Contest of Civilizations (1903), ch. XVII."
+bbox: [-98.49968, 29.41925, -98.4838, 29.43318]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-98.48148, 29.445], [-98.48165, 29.44184], [-98.4824, 29.44077], [-98.48169, 29.4399], [-98.48206, 29.43846], [-98.48092, 29.43707], [-98.48105, 29.43606], [-98.48306, 29.43568], [-98.48433, 29.43362], [-98.48629, 29.43308], [-98.48846, 29.43133], [-98.4911, 29.4309], [-98.49288, 29.43007], [-98.49174, 29.42831], [-98.49267, 29.42715], [-98.4921, 29.42649], [-98.49276, 29.42364], [-98.49229, 29.4197], [-98.49267, 29.41821], [-98.49456, 29.415]], width: 30, id: san-antonio-river, name: The San Antonio River}
+  units:
+    - {side: texas, type: infantry, at: [-98.49308, 29.43101], width: 130, depth: 90, facing: 180, id: burleson-camp, name: 'Burleson’s camp at the Old Mill: the rest of an army of about 700 on 3 December (Cooke, in Barker)'}
+    - {side: mexico, type: infantry, at: [-98.48611, 29.42601], width: 120, depth: 80, facing: 270, id: alamo-garrison, name: 'The Alamo, held by Cos’s garrison: about 800 in all before Ugartechea came (Yoakum), some 300 defenders (Sánchez Navarro)'}
+    - {side: mexico, type: cavalry, at: [-98.48586, 29.42721], width: 100, depth: 60, facing: 270, id: presidial-cavalry, name: 'Presidial cavalry companies under Captains Galán and Barragán, with Inspector Elguezábal'}
+    - {side: mexico, type: artillery, at: [-98.49427, 29.42504], width: 50, depth: 40, facing: 0, id: plaza-breastworks, name: Breastworks and guns at the street entrances of the main plaza}
+    - {side: mexico, type: artillery, at: [-98.49313, 29.42504], width: 50, depth: 40, facing: 0, id: plaza-breastworks, name: Breastworks and guns at the street entrances of the main plaza}
+    - {side: texas, type: infantry, at: [-98.49306, 29.42599], width: 80, depth: 50, facing: 180, id: johnson-division, name: 'Johnson’s division in the Veramendi house: the second of two divisions of 301 men (Yoakum), with Benavides’s Tejano company'}
+    - {side: mexico, type: infantry, at: [-98.49499, 29.42464], width: 100, depth: 40, facing: 0, id: morelos-battalion, name: 'The Morelos battalion under Condelle, on the roofs and in the Zambrano Row'}
+    - {side: texas, type: infantry, at: [-98.49483, 29.42568], width: 170, depth: 50, facing: 180, id: milam-division, name: 'Milam’s division, under Johnson after Milam falls: from the de la Garza house west to the Navarro house and the Zambrano Row'}
+  arrows:
+    - {side: texas, path: [[-98.49411, 29.42608], [-98.49494, 29.42622], [-98.49561, 29.42599]], width: 30, id: milam-push-west, name: The Texians take house after house west of the de la Garza house}
+    - {side: mexico, path: [[-98.49463, 29.42486], [-98.49411, 29.42522], [-98.49349, 29.42563]], width: 30, id: morelos-roof-fire, name: Soldiers on the roofs fire through loopholes, style: fire}
+    - {side: mexico, path: [[-98.48658, 29.42604], [-98.48957, 29.42613], [-98.49246, 29.42604]], width: 20, id: alamo-trench-fire, name: 'Fire from a new trench across the river, 7 December', style: fire}
+  clashes:
+    - {at: [-98.4955, 29.42513], size: 40}
+markers: [bexar-house-by-house-milam, bexar-house-by-house-johnson, bexar-house-by-house-karnes, bexar-house-by-house-burleson, bexar-house-by-house-condelle, bexar-house-by-house-cos]

@@ -1,0 +1,55 @@
+step: build
+task: audit-story
+status: pass
+round: 2
+round_2: "Every producer passes. The san-jacinto phase plans now read at phone size, in both themes. The
+  editor's velasco fix (Santa Anna, not Green, taken back ashore) and the reader's the-assault wording keep my fixes.
+  camp-on-the-brazos says 'Rusk, its secretary of war' by an away ruling; it still says who he is. No new fixes."
+fixed:
+  texts: 6        # 020 concepcion, 030 the-assault and the-dead-and-the-living, 040 refugio, 050 camp-on-the-brazos, 060 velasco
+  battle: 3       # bexar-into-the-town, alamo-the-columns-mass, san-jacinto-peggy-lake
+  maps: 0
+  zones: 0
+  images: 0
+sent_back:
+  battle: 1       # san-jacinto: the phase plans are too wide to read on a phone
+  texts: 0
+  maps: 0
+  zones: 0
+  images: 0
+plan_faults:
+  - file: .plan/map-design.yaml
+    says: "From 1835 one Texian zone (texas-1835, then republic-of-texas-1836) covers all of Texas north of the Nueces.
+      So Béxar and the Alamo are drawn as Texian while Cos holds them (come-and-take-it to the-storming-of-bexar) and
+      while Santa Anna holds them (the-siege-begins, while-the-alamo-holds, the-assault, the-dead-and-the-living).
+      Goliad is drawn Texian after Urrea takes it (coleto-and-goliad). This goes against 020.14, 030.17 and 040.35.
+      Proposed ruling: the Mexican-held towns get a Mexican-coloured zone on those pages, or the land of 1835–36 is
+      drawn as contested."
+  - file: .plan/030-the-alamo (plan of alamo-the-church)
+    says: "The last Alamo phase page gives no losses. The plan puts them on the-dead-and-the-living, but agents/text.md
+      says the last phase page tells how the battle ends and its losses (030.49, 030.50). The reader found this too."
+  - file: .plan/research/030.yaml
+    says: "030.48 is marked agreed ('no man of the garrison was left alive'), but Bancroft line 11070 and
+      Susanna_Dickinson.wiki line 39 tell of Brigido Guerrero, who later claimed he was spared. The claim should note
+      him. The text now says 'by most accounts'."
+process:
+  - "The names check splits a sentence after a lone initial ('Thomas J.'), so first mentions such as
+    'Thomas J. Rusk' cannot stand (away ruling in decisions.md). Fix the sentence split in the names check."
+  - "My fixes were saved before my round was written. Winslow saw them as untyped changes, and the fact checkers,
+    section reviewers and battle auditors of 020, 030, 050 and 060 started again and reworded three of them while I
+    worked (concepcion, velasco, bexar-into-the-town). Their wordings stand. They also showed that one fix of mine
+    was wrong: Bancroft does give Austin holding back at Concepción. A reviewer of the last compartment should not
+    trigger a re-review of earlier compartments before its round lands. Perhaps the round should be written first,
+    or the edits kept in a scratch copy until the fingerprint runs."
+unresolved:
+  - page: the-dead-and-the-living
+    question: "Whether any man of the Alamo garrison survived (Brigido Guerrero's claim; Henry Warnell in the
+      Wikipedia article). Answered as 'by most accounts not one man survives'."
+  - page: the-assault
+    question: "How many men held the Alamo: 145 to 156 at the start, 182 to 257 dead. Told as 'somewhere between
+      about 180 and 260'."
+  - page: concepcion
+    question: "Whether Austin pressed for an attack on Béxar after Concepción or held back (Wikipedia after Barr
+      against Bancroft). Both accounts are told."
+  - build: "harita build --strict fails only because the store holds no upload of texas-revolution (HTTP 404). With
+    --no-store it builds. The image markers of the static build show broken thumbnails for the same reason."

@@ -1,0 +1,177 @@
+on-the-colorado:
+  bbox: [-98.8, 28.9, -95.9, 30.3]
+  zones: [republic-of-texas-1836, mexico-1821]
+  routes:
+    - id: sesma-1836-to-the-colorado
+      family: mexico
+      stations: [Béxar, Gonzales, Colorado River two miles above Beason's Crossing]
+      passage: "Filisola, Memorias, vol. 2, the march of Ramírez y Sesma, 11 to 22 March; Barker 1901, on the night of 21 March"
+      basis: reconstruction
+      why: >-
+        Filisola and Barker give Béxar and a camp on the west bank two miles above the Texians, and 050.12
+        (Wikipedia, and Santa Anna's "as it did at Gonzales") the ruins of Gonzales; the road between them is drawn along the road from Béxar to San Felipe, which no source traces.
+    - id: houston-1836-gonzales-to-the-colorado
+      family: texas
+      stations: [Gonzales, Burnam's Crossing, Beason's Crossing]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV, from the night of 13 March to the 26th; Rives, vol. 1, ch. XIV"
+      basis: sourced
+      why: >-
+        Yoakum and Kemp and Kilman give the crossing at Burnam's on 17 March and the march down the east bank to
+        Beason's; the line between the stations follows the roads of the time as no source draws them.
+  markers:
+    burned-gonzales:
+      name: Gonzales
+      what: "Town burned as the army leaves, night of 13 March 1836"
+      basis: sourced
+      rank: 2
+    burnams-crossing:
+      name: Burnam's Crossing
+      what: "Army crosses the Colorado, 17 March 1836"
+      basis: sourced
+    beasons-crossing:
+      name: Beason's Crossing
+      what: "Houston's camp on the Colorado, 19 or 20 to 26 March 1836"
+      basis: sourced
+      rank: 2
+    sesma-on-the-colorado:
+      name: Ramírez y Sesma's camp
+      what: "Mexican camp across the river, from 21 or 22 March 1836"
+      basis: reconstruction
+      why: "Barker puts it on the west bank two miles above the Texians; no source gives the site closer than that."
+  unmarked:
+    Béxar: "where the two Mexicans and Ramírez y Sesma came from; a route station, told in the text"
+    DeWees's Crossing: "the second camp seven miles above Beason's (Wikipedia alone); its icon would stand on Beason's"
+    Guadalupe River: "where the guns were thrown; a river on the base map"
+  bare:
+    united-states-1821: "the frame ends far west of the Sabine, and no screen shows Louisiana"
+the-runaway-scrape:
+  bbox: [-97.8, 28.8, -93.3, 31.9]
+  zones: [republic-of-texas-1836, mexico-1821, united-states-1821]
+  routes:
+    - id: settlers-1836-flight-east
+      family: texas
+      stations: [Gonzales, Colorado River, San Felipe, Groce's, Robbins's Ferry, Nacogdoches, San Augustine, Sabine River]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV, on the families sent to Robbins's ferry; Seguín, Personal Memoirs, on his family's flight to San Augustine"
+      basis: reconstruction
+      why: >-
+        No source traces the flight as one road. The stations are the places the claims give the fugitives: the
+        crossings of the army's retreat, Robbins's Ferry on the Trinity where Wyly Martin took the families (050.35),
+        and San Augustine, where Seguín's family stopped (050.19). Yoakum names Robbins's Ferry the middle crossing
+        of the Trinity, Kemp and Kilman give its road "on to the Sabine" (050.36), and Seguín puts San Augustine
+        east of Nacogdoches; the line through Nacogdoches is inferred from these.
+  markers:
+    gonzales-ruins:
+      name: Gonzales
+      what: "Ramírez y Sesma finds only burned ruins, March 1836"
+      basis: sourced
+    trinity-crossing:
+      name: Robbins's Ferry
+      what: "Crossing of the Trinity on the road east, April 1836"
+      basis: sourced
+    san-augustine-refuge:
+      name: San Augustine
+      what: "Seguín's family ends its flight here, spring 1836"
+      basis: sourced
+    sabine-crossing:
+      name: Sabine River
+      what: "Fleeing settlers make for the United States, spring 1836"
+      basis: reconstruction
+      why: >-
+        The sources name the Sabine and no crossing of it; the marker stands where the road from San Augustine
+        reached the river, inferred from the road "on to the Sabine" of 050.36 and San Augustine of 050.19.
+  unmarked:
+    Colorado River: "a river on the base map and a route station"
+    Brazos River: "a river on the base map and a route station"
+    Nacogdoches: "a route station the text passes through"
+the-road-to-harrisburg:
+  bbox: [-96.8, 29.1, -94.6, 30.4]
+  zones: [republic-of-texas-1836, mexico-1821]
+  routes:
+    - id: santa-anna-1836-to-harrisburg
+      family: mexico
+      stations: [the Atascosito crossing, San Felipe, Thompson's Ferry, Harrisburg, New Washington]
+      passage: "Santa Anna, Manifesto of 1837, in Castañeda, The Mexican Side of the Texan Revolution, the march from the Colorado to New Washington"
+      basis: sourced
+      why: "Santa Anna names each station; the line between them follows the roads as no source draws them."
+    - id: houston-1836-groces-to-buffalo-bayou
+      family: texas
+      stations: [Groce's, Donoho's, McCurley's, Roberts's place, Buffalo Bayou opposite Harrisburg]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV, from the crossing of 12 April, and ch. V to the 18th; Kemp and Kilman, the march to Harrisburg"
+      basis: sourced
+      why: "Yoakum and Kemp and Kilman give the stations; the line between them is the road as no source draws it."
+    - id: burnet-1836-to-galveston
+      family: texas
+      stations: [Harrisburg, New Washington, Anahuac, Galveston Island]
+      passage: "Bancroft, North Mexican States and Texas, vol. 2, ch. XI, on the removal of the government to Galveston"
+      basis: reconstruction
+      why: >-
+        Bancroft gives the stations: down Buffalo Bayou to New Washington, across to Anahuac, and from there to
+        Galveston Island in the steamer Cayuga; the course on the water is inferred.
+  markers:
+    thompsons-ferry-crossing:
+      name: Thompson's Ferry
+      what: "Santa Anna crosses the Brazos, 11 or 12 April 1836"
+      basis: sourced
+    harrisburg-burned:
+      name: Harrisburg
+      what: "Found empty and burned, 15 to 18 April 1836"
+      basis: sourced
+      rank: 2
+    new-washington:
+      name: Morgan's Point
+      what: "Burnet escapes by boat, 17 April 1836"
+      basis: sourced
+    galveston-refuge:
+      name: Galveston Island
+      what: "The government's last refuge, April 1836"
+      basis: sourced
+    the-fork-of-the-road:
+      name: Roberts's place
+      what: "Army takes the Harrisburg road, 16 or 17 April 1836"
+      basis: sourced
+  unmarked:
+    San Felipe: "a route station; its burning is the page before"
+    Donoho's: "a route station where the army gathered"
+    McCurley's: "a route station a few miles before the fork"
+    Robbins's Ferry: "where Wyly Martin took the families; the page before marks it"
+    Fort Bend: "the town by Thompson's Ferry, named with it in the text"
+    Anahuac: "a station of the government's flight to Galveston (Bancroft); the text does not name it"
+    Buffalo Bayou: "a stream on the base map and a route station"
+camp-on-the-brazos:
+  bbox: [-96.8, 29.4, -95.0, 30.5]
+  zones: [republic-of-texas-1836, mexico-1821]
+  routes:
+    - id: government-1836-to-harrisburg
+      family: texas
+      stations: [Washington-on-the-Brazos, Harrisburg]
+      passage: "Yoakum, History of Texas, vol. 2, ch. III, the end of the convention; Bancroft, vol. 2, ch. XI"
+      basis: reconstruction
+      why: "The sources give the two towns and no road; the line is drawn straight."
+    - id: houston-1836-colorado-to-groces
+      family: texas
+      stations: [Beason's Crossing, San Felipe, Mill Creek, Groce's]
+      passage: "Yoakum, History of Texas, vol. 2, ch. IV, 26 to 31 March; Rives, vol. 1, ch. XIV"
+      basis: sourced
+      why: "Rives gives the camp on Mill Creek and Yoakum the bottom opposite Groce's; the line follows the road up the west bank."
+  markers:
+    washington-abandoned:
+      name: Washington-on-the-Brazos
+      what: "Convention swears in Burnet, 17 March 1836"
+      basis: sourced
+    harrisburg-capital:
+      name: Harrisburg
+      what: "Burnet's government sits here from 22 March 1836"
+      basis: sourced
+    san-felipe-burned:
+      name: San Felipe
+      what: "Burned behind the army, 29 or 30 March 1836"
+      basis: sourced
+    groces-landing:
+      name: Groce's
+      what: "Army camps and drills, 31 March to 12 April 1836"
+      basis: sourced
+      rank: 2
+  unmarked:
+    Fort Bend: "where Wyly Martin was sent to hold the crossing; the next page marks the crossing for Santa Anna"
+    Mill Creek: "a camp of one night on the march"
+    Beason's Crossing: "the start of the march; the page before marks it"

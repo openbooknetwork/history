@@ -1,0 +1,141 @@
+- id: a-divided-texas
+  title: "A Divided Texas"
+  date: "January – early February 1836"
+  when: 1836-01
+  tells: >-
+    At San Felipe the governor, Henry Smith, and the council quarrel and each claims to rule, so that Texas has no
+    working government. At the end of December the plan to march on Matamoros takes most of the men, the horses
+    and the winter stores of Béxar to Goliad under Johnson and Grant; the council gives the command of the plan to
+    both Johnson and Fannin. Houston rides to Goliad and Refugio and talks most of Johnson's men out of it, but
+    Johnson and Grant go on to San Patricio, and Fannin gathers about four hundred men at Goliad. Fewer than a
+    hundred men are left in the Alamo under Neill. Bowie, sent to destroy its defences, stays to hold them and
+    comes on 19 January; Travis comes on 3 February, then Crockett, and when Neill leaves, Travis and Bowie share
+    the command.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.59",
+    "030.60"]
+  markers: [san-felipe-council, alamo-neill, goliad-fannin-quarters, refugio, matamoros]
+  battles: []
+- id: santa-anna-marches-north
+  title: "Santa Anna Marches North"
+  date: "January – February 1836"
+  when: 1836-02
+  tells: >-
+    Santa Anna gathers an army of about 6,000 men at Saltillo and marches north by Monclova through desert, snow
+    and cold, losing men and pack animals on the way. He reaches the presidio of San Juan Bautista on the Rio
+    Grande on 12 February, the day Ramírez y Sesma's vanguard crosses the river and makes for Béxar. Urrea's
+    column goes from Saltillo to Matamoros and crosses the river on 17 or 18 February, to take the coast road
+    against the men of the Matamoros plan.
+  rests_on: ["030.11", "030.12", "030.13", "030.14", "030.15", "030.16"]
+  markers: [saltillo-1836, monclova, presidio-del-rio-grande, matamoros-urrea]
+  battles: []
+- id: the-siege-begins
+  title: "The Siege Begins"
+  date: "23–24 February 1836"
+  when: 1836-02-23
+  tells: >-
+    On 23 February the Mexican army enters Béxar without a fight. Travis, Bowie and the garrison of about 150,
+    with Tejano families and others, shut themselves in the old mission of the Alamo, and Seguín's Tejanos fall
+    back with them. Santa Anna demands surrender at discretion, Travis answers with a cannon shot, and a red flag
+    of no quarter goes up on the church of San Fernando. Bowie falls ill and Travis takes the whole command; his
+    letter of 24 February asks for help "to the People of Texas & All Americans in the World", and Seguín is
+    sent out through the Mexican lines with another plea.
+  rests_on: ["030.17", "030.18", "030.19", "030.20", "030.21", "030.22", "030.23", "030.24"]
+  markers: [san-fernando-church, alamo-church]
+  battles: []
+- id: while-the-alamo-holds
+  title: "While the Alamo Holds"
+  date: "26 February – 4 March 1836"
+  when: 1836-02-26
+  tells: >-
+    Fannin starts from Goliad with about 300 men to help the Alamo and turns back the same day. Urrea surprises
+    Johnson's men at San Patricio before dawn on 27 February and ambushes Grant's at Agua Dulce Creek on 2 March;
+    Grant is killed. Men from Gonzales, 32 by most accounts, ride into the Alamo on 1 March, and Bonham rides back in on 3 March.
+    At Washington-on-the-Brazos the convention declares Texas independent on 2 March, not knowing whether the
+    Alamo still stands, and on 4 March names Sam Houston to command the army.
+  rests_on: ["030.4", "030.25", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31", "030.32", "030.33",
+    "030.34", "030.35"]
+  markers: [goliad-fannin, san-patricio-1836, agua-dulce, washington-on-the-brazos, alamo-holds]
+  battles: []
+- id: the-assault
+  title: "The Assault"
+  date: "6 March 1836"
+  when: 1836-03-06
+  tells: >-
+    After twelve days of siege Santa Anna orders the storm for the next dawn without waiting for his heavy guns.
+    Before dawn on 6 March four Mexican columns under Cos, Duque, Romero and Morales close on the walls of the
+    Alamo, with the reserve behind them and cavalry posted to cut off escape, against a garrison spread thin along
+    its posts. The phase pages tell the assault, from the first rush to the last fight in the church.
+  rests_on: ["030.36", "030.37", "030.38", "030.39"]
+  markers: [north-wall, palisade]
+  battles:
+    - { id: alamo-1836, phases: true }
+- id: alamo-the-first-rush
+  title: "The Alamo: the first rush"
+  date: "6 March 1836"
+  when: 1836-03-06
+  tells: >-
+    The four columns close on the walls in silence, Cos on the north-west corner, Duque on the north wall, Romero
+    on the east and Morales on the stockade by the church, until shouts from one of them wake the garrison. The
+    Texian guns tear the columns, Duque falls wounded, and the attack wavers.
+  phase_of: alamo-1836
+  markers: []
+  battles: []
+- id: alamo-the-columns-mass
+  title: "The Alamo: the columns mass"
+  date: "6 March 1836"
+  when: 1836-03-06
+  tells: >-
+    Held at the east and west walls, Romero's and Cos's columns swing north and mass with Duque's men below the
+    north wall. Seeing the charge waver, Santa Anna sends in his reserve to the same side.
+  phase_of: alamo-1836
+  markers: []
+  battles: []
+- id: alamo-over-the-north-wall
+  title: "The Alamo: over the north wall"
+  date: "6 March 1836"
+  when: 1836-03-06
+  tells: >-
+    Led by General Amador, the massed troops go over the north wall and take its guns; Travis is killed early, at
+    the gun of the north or north-west battery. At the same time Morales's column breaks in through the stockade on the south
+    and takes the great 18-pounder of the south-west corner.
+  phase_of: alamo-1836
+  markers: []
+  battles: []
+- id: alamo-the-barracks
+  title: "The Alamo: the barracks"
+  date: "6 March 1836"
+  when: 1836-03-06
+  tells: >-
+    The defenders leave the outer walls for the rooms of the long barrack and the church and fire through
+    loopholes. The Mexicans turn the captured guns on the doors and take the rooms one by one. Men who cannot reach
+    the buildings run for the open, west towards the river and east across the prairie, and the cavalry cuts them
+    down.
+  phase_of: alamo-1836
+  markers: []
+  battles: []
+- id: alamo-the-church
+  title: "The Alamo: the church"
+  date: "6 March 1836"
+  when: 1836-03-06
+  tells: >-
+    Bowie, sick in bed in a room of the long barrack, is killed there. The church is taken last, and every one of
+    its defenders is killed. The sources put the end of the fight within an hour of the first rush or about
+    ninety minutes after it.
+  phase_of: alamo-1836
+  markers: []
+  battles: []
+- id: the-dead-and-the-living
+  title: "The Dead and the Living"
+  date: "March 1836"
+  when: 1836-03-06
+  tells: >-
+    No man of the garrison is left alive; the few found after the fight are killed at Santa Anna's order, and the
+    sources give the number of the defenders and of the Mexican dead differently. Santa Anna spares Susanna
+    Dickinson and her child, the Tejano women and children, and Travis's enslaved man Joe, and the bodies of the
+    defenders are burned. How Crockett died, in the fight or shot after he surrendered, is told with the accounts
+    that give each, and Travis's line in the sand as a story first printed in 1873. Dickinson and Joe set out east
+    for Gonzales with the news.
+  rests_on: ["030.48", "030.49", "030.50", "030.51", "030.52", "030.53", "030.54", "030.55", "030.56", "030.57",
+    "030.58"]
+  markers: [alamo-fallen]
+  battles: []

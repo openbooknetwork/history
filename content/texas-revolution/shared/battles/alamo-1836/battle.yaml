@@ -1,0 +1,20 @@
+lnglat: [-98.4861, 29.4260]
+name: "Battle of the Alamo"
+date: "6 March 1836"
+result: "Mexican victory; the garrison killed to a man"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Alamo
+default_language: en
+families:
+  mexico: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  texas: { color: "#b03a2e", color_dark: "#ff7a6b" }
+sides:
+  - name: "Mexico"
+    color: mexico
+    commanders: ["Antonio López de Santa Anna", "Martín Perfecto de Cos"]
+    strength: "Martínez Caro: 1,400 by the order of 5 March. Bancroft: about 2,500. Rives: 2,000 to 2,400"
+    casualties: "Santa Anna: 70 killed, about 300 wounded. Martínez Caro: 300 killed, over 100 of the wounded dead later. Sánchez Navarro: 11 officers and 110 men killed, 19 officers and 247 men wounded"
+  - name: "Texas"
+    color: texas
+    commanders: ["William B. Travis", "James Bowie"]
+    strength: "Martínez Caro: 183. Rives: 188"
+    casualties: "All killed. Ruiz (in Bancroft): 182 bodies burned. Sánchez Navarro: 257"

@@ -1,0 +1,853 @@
+# Claims of section 060, San Jacinto.
+# Barker's article of 1901 is used for the battle, the capture and Velasco. His letter of 1922 (30234851) withdraws
+# only "some of the documents" printed with the article, the controversial reminiscences on Houston, and no
+# figure or date used here: the strengths and losses below rest on Houston's report and the Mexican accounts.
+# Filisola's Representation (1837, in Castañeda) and his Memorias (1849) agree on the retreat: the later work
+# withdraws nothing used here. Bancroft's History of Mexico is not used in this section.
+claims:
+  - id: "060.1"
+    type: Event
+    says: "On the morning of 20 April 1836 Houston's army reached Lynch's Ferry, where Buffalo Bayou meets the San Jacinto, and halted in a belt of timber on the bayou about half a mile from the ferry."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "about ten o'clock on the morning of the 20th, within half a mile of the ferry, in a fine belt of timber"
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "On the morning of April 20, as soon as we could see we set out for the ferry"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "where they arrived early in the forenoon"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "the Texans fell back about half a mile, to establish themselves in a live-oak grove on the bank of the bayou"
+  - id: "060.2"
+    type: Event
+    says: "At the ferry the Texians took a boat loaded with flour and supplies meant for Santa Anna's army; Winters says it was also to carry his army across the bayou."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "they captured a boat laden with supplies for Santa Anna"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "new flat-boat, loaded with provisions, was captured"
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "It was loaded with flour and supplies"
+  - id: "060.3"
+    type: Event
+    says: "On 19 April Houston crossed Buffalo Bayou below Harrisburg, leaving the baggage and the sick in a guarded camp opposite the town, and marched on through the night."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "on the evening of the 19th. Some 248 men, mostly sick and non-effective, were left with the baggage at the camp"
+      - file: archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+        kind: scholarly
+        quote: "leaving the baggage and the sick under a camp guard. Marching all night"
+  - id: "060.4"
+    type: Event
+    says: "Santa Anna had burned Harrisburg, and then New Washington, before he marched for Lynch's Ferry."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "Burning Harrisburg, Santa Anna sped after them"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "His Excellency ordered both Harrisburg and New Washington burned before we left"
+  - id: "060.5"
+    type: Event
+    says: "Santa Anna came up on the afternoon of the 20th, exchanged cannon fire, and drew back to camp on a rise of the prairie by San Jacinto Bay, with water and marsh behind him."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "I retired about one thousand varas and camped on a hill that gave me an advantageous position, with water on the rear"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "formed their camp near the southern edge"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "encamped with his whole force along the margin of San Jacinto bay"
+  - id: "060.6"
+    type: Figure
+    says: "The distance between the two camps is given differently: about three-quarters of a mile (Kemp and Kilman, Bancroft), about 400 steps (Seguín), and Santa Anna fell back about a thousand varas from the Texian woods."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "about three-fourths of a mile from the Texas camp"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "two armies were about three-quarters of a mile apart"
+      - file: archive.org-reat-20of-20General-20Woll-20from-20the-20City-20of-20San-20Antonio-20in-201842.-djvu.txt.txt
+        kind: primary
+        quote: "distant about, 400 steps from ours"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "I retired about one thousand varas and camped on a hill"
+  - id: "060.7"
+    type: Event
+    says: "Late on the 20th Sherman led mounted men against the Mexican left; Mexican infantry drove them back, and two Texians were wounded, one mortally. Lamar, a private, did so well that he was given the cavalry the next day."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "returned with two men seriously wounded, one of whom afterwards died"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "About one hundred mounted men sallied forth from the woods and daringly threw themselves upon my escort placed on our left"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "so distinguished himself that on the next day he was placed in command of the cavalry"
+  - id: "060.8"
+    type: Event
+    says: "About nine in the morning of 21 April General Cos reached Santa Anna's camp with reinforcements."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+        kind: scholarly
+        quote: "nine o'clock on Thursday morning General Cos arrived"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "On the morning of the 21st, General Cos arrived with some four"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "arrived with four hundred men from the battalions of Aldama"
+  - id: "060.9"
+    type: Figure
+    says: "Cos's reinforcement: Santa Anna says about 400 came into camp, 100 more being left with baggage near Harrisburg (followed by Barker, Bancroft and Rives); Houston's report says 500, and Kemp and Kilman about 540."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "He left one hundred men under the command of Colonel Mariano Garcia to bring up the baggage that was detained at a bad crossing near Harrisburg"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "with some 540 picked troops, swelling the enemy forces to about 1265"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "And Texan writers almost uniformly put Cos's reinforcements at 500"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "the enemy were reinforced by 500 choice troops, under the command of General Cos"
+  - id: "060.10"
+    type: Event
+    says: "Cos's men had marched without sleep or food for about a day; Santa Anna let them stack arms and rest, and in the afternoon much of the camp, Santa Anna with it, was asleep."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "had neither slept nor eaten in twenty-four hours"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "they were ordered to stack their arms, divest themselves of their accoutrements, and take their rest in the adjoining grove"
+      - file: archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Anna himself was taking a siesta"
+  - id: "060.11"
+    type: Event
+    says: "On 21 April Deaf Smith and a few men destroyed Vince's Bridge, about eight miles behind the Texian camp, on the road to Harrisburg and the Brazos."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "Deaf Smith with some others to destroy Vince's bridge, about eight miles"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "a detail to destroy the bridge and prevent further enemy reinforcements"
+      - file: archive.org-reat-20of-20General-20Woll-20from-20the-20City-20of-20San-20Antonio-20in-201842.-djvu.txt.txt
+        kind: primary
+        quote: "However, the bridge was destroyed, and Smith returned"
+  - id: "060.12"
+    type: Event
+    says: "Why the bridge was destroyed is disputed: Houston and Bancroft say to stop more reinforcements and cut off Santa Anna's escape; Barker holds it was only to stop reinforcements, not to make the fight a struggle to the death, and that the bayou could be headed in a few hours."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "would prevent the arrival of additional reinforcements and cut off all means of escape for Santa Anna in case of his defeat"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "for the purpose of making the approaching conflict a death struggle, but to obstruct the march of additional Mexican reinforcements"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "thus cutting off all possibility of escape"
+  - id: "060.13"
+    type: Event
+    says: "About noon on the 21st Houston held a council of war; its officers were split or for waiting to be attacked, and the attack was made that afternoon."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "Shortly before noon, General Houston held a council of war"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "the four seniors and Rusk voted in favor of receiving the attack"
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "The next morning, April 21, a council of war was held"
+  - id: "060.14"
+    type: Figure
+    says: "The Texian strength at San Jacinto: 783 in Houston's report; about 910 by the rosters Kemp and Kilman count; 'only the 800' in Santa Anna's account; Houston later said never more than 700."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "Conclusive evidence in official records brings the total number at San Jacinto up to 910"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "Houston, who had but seven hundred and eighty-three men"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "with Houston, out of 1500 men, only the 800 with which he"
+  - id: "060.15"
+    type: Figure
+    says: "The Mexican strength after Cos came: upward of 1,500 in Houston's report; about 1,265 for Kemp and Kilman; at most about 1,300 for Bancroft; 1,150 or 1,200 for Barker and not more than 1,150 for Rives, from the Mexican accounts."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "increasing their effective force to upward of 1500"
+      - file: archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Santa Anna had not more than eleven hundred and fifty men in all"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "his force could barely have amounted to 1,300 men"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "Texas historians generally, following Houston's official report of the battle of San Jacinto, place this number much higher"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "increased Santa Anna's strength to eleven hun- dred and fifty or twelve hundred"
+  - id: "060.16"
+    type: Person
+    says: "Juan Seguín's company of Tejanos fought on the Texian side at San Jacinto. Seguín puts his company in the left wing under Sherman; Hardin, in Wikipedia, says the Tejanos wore playing cards in their hats so that they would not be taken for Mexican soldiers."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-reat-20of-20General-20Woll-20from-20the-20City-20of-20San-20Antonio-20in-201842.-djvu.txt.txt
+        kind: primary
+        quote: "was in the left wing, under Colonel Sherman"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "provided the ''Tejanos'' wear playing cards in their hats to identify them as Texian soldiers"
+  - id: "060.17"
+    type: Battle
+    says: "The Texian line, from left to right: Sherman's 2nd Regiment, Burleson's 1st Regiment in the centre, the artillery (the Twin Sisters) under Hockley, four companies of regulars under Millard, and the cavalry under Lamar on the far right, 61 men by Houston's report."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "The second regiment, under the command of Colonel Sherman, formed the left wing of the army … Our cavalry, 61 in number, commanded by Colonel Mirabeau B. Lamar"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "on the right was placed the artillery, sustained by four companies of regular infantry under"
+      - file: archive.org-reat-20of-20General-20Woll-20from-20the-20City-20of-20San-20Antonio-20in-201842.-djvu.txt.txt
+        kind: primary
+        quote: "was in the left wing, under Colonel Sherman"
+  - id: "060.18"
+    type: Battle
+    says: "Santa Anna's own account of his camp: three picked companies held the woods on his right, the Matamoros battalion the centre, and his one cannon the left, covered by the cavalry and a reserve column under Luelmo."
+    standing: single
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "by three chosen companies; in the center the regular battalion of Matamoros in battle formation took its place; and to the left was our cannon, protected by the cavalry"
+  - id: "060.19"
+    type: Battle
+    says: "The Mexicans threw up a breastwork about five feet high on their left, of pack saddles, baggage and brush, with a gap for the cannon."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "breastwork, about five feet high, to be thrown up on his left, constructed of pack-saddles, baggage, sacks of hard bread"
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "Their breastworks were composed of baggage, saddle bags, and brush, in all about four or five feet high"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "They threw up breastworks of trunks, baggage, pack-saddles and other equipment"
+  - id: "060.20"
+    type: Battle
+    says: "The charge, about four in the afternoon: hidden by the trees and the rise, the Texian line crossed the open prairie largely unseen (Martínez Caro says undiscovered to within 200 yards; Bancroft has the Mexicans open fire at 300); the cavalry went first against the Mexican left, the two cannon fired from 200 yards, and Sherman's regiment on the left broke into the camp first, with the cry 'Remember the Alamo'."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "The artillery advanced and took station within 200 yards of the"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "They succeeded in advancing to within 200 yards from our trenches without being discovered"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "Sherman's regiment, which had advanced under cover of the island of timber on the Texan left front, was the first to break into the Mexican camp"
+  - id: "060.21"
+    type: Battle
+    says: "What the Mexicans did under the charge is disputed: Santa Anna says he sent the Aldama battalion to support the Matamoros battalion and formed two counter-attack columns; Delgado saw the men flee in small groups at once, and Barker writes of one confused effort and then panic."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "I ordered the permanent battalion of Aldama to reenforce that of Matamoros which was sustaining the line of battle"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "I saw our men flying in small groups"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "The Mexicans made one confused effort to sustain the charge, then broke and fled in utter panic"
+  - id: "060.22"
+    type: Battle
+    says: "The Texians took the breastwork and the camp; General Castrillón, trying to rally the men, was killed."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "who ran from side to side to restore order among our ranks, fell mortally wounded"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "tried to rally the swarthy Latins, but he was killed"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "In vain the brave Castrillon endeavored to restore order"
+  - id: "060.23"
+    type: Battle
+    says: "The rout: Mexican horsemen and fugitives fled toward Vince's Bridge, found it gone, and were shot or drowned at the swollen bayou; the pursuit went on until dark."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "only to find that the bridge was gone"
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "Only a few followed the flying Mexicans to Vince's bayou"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "We continued at full speed until we reached the bridge on the Brazos, eight miles away, but only to find it burned"
+  - id: "060.24"
+    type: Battle
+    says: "The worst killing was behind the Mexican camp, in the marsh and the lagoon, the lake Wikipedia names Peggy Lake: men and horses fell so thickly there that the bodies made a bridge across the water."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "works and the lake; here the Mexicans and horses killed made a bridge across the bayou"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "Men and horses, dead and dying, in the morass in the rear and right of the Mexican camp, formed a bridge for the pursuing Texans"
+      - file: archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+        kind: scholarly
+        quote: "destruction was in the rear of the camp, where a gully led down toward the lagoon and marsh"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "where the bodies were so thickly piled upon each other that they formed a bridge across it"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "Many Mexican soldiers retreated through the marsh to Peggy Lake."
+  - id: "060.25"
+    type: Battle
+    says: "Houston and other officers tried to stop the killing and could not hold back their men."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "Houston tried to check the execution but the fury of his men was beyond restraint"
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "General Wharton tried to get us to cease"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "Many Texian officers, including Houston and Rusk, attempted to stop the slaughter, but they were unable to gain control of the men"
+  - id: "060.26"
+    type: Battle
+    says: "At the end of the day Almonte, who had kept a column together beyond the marsh, surrendered formally with it: about 400 men for Kemp and Kilman, 400 or 500 for Bancroft."
+    standing: agreed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "had surrendered formally with about 400 men"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "together a column of some 400 or 500 strong"
+  - id: "060.27"
+    type: Figure
+    says: "How long the fight lasted: about eighteen minutes from close action to the taking of the camp in Houston's report, less than twenty minutes for Bancroft, perhaps thirty for Barker; the pursuit and the killing went on until dark."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "The conflict lasted about eighteen minutes from the time of close action until we were in possession"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "though the battle proper lasted perhaps not more than thirty minutes"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "In less than twenty minutes after the Texans"
+  - id: "060.28"
+    type: Figure
+    says: "Mexican losses: Houston reported 630 killed, 208 wounded and 730 prisoners; Rives holds the killed overstated, since Santa Anna had no more than about 1,150 men; Hardin, in Wikipedia, gives 650 killed, 208 wounded and 300 captured. Barker holds that scarcely 40 escaped."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "630 Mexicans killed, 208 wounded, and 730 taken prisoner"
+      - file: archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Houston's report as to the number of his prisoners is very likely exact, the error consisting in an overestimate of those who were killed"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "unless he counted the wounded twice, disposed of only 1,360, and it is well established that scarcely 40 escaped"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "650 Mexican soldiers were killed, 208 wounded, and 300 captured"
+  - id: "060.29"
+    type: Figure
+    says: "Texian losses: Barker gives 2 killed and 23 wounded, 6 of them mortally; Bancroft gives 6 killed and 25 wounded; Kemp and Kilman 9 killed or mortally wounded and 30 wounded; Wikipedia 11 killed or mortally wounded and 30 wounded."
+    standing: disputed
+    pages: [san-jacinto]
+    quotes:
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "two were killed and twenty-three wounded — six mortally"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "The loss of the Texans was 6 killed on the field and 25 wounded, two of whom died"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "only nine Texans were killed or mortally wounded, and thirty wounded less seriously"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "Eleven Texians were killed and mortally wounded, with 30 others, including Houston, wounded."
+  - id: "060.30"
+    type: Person
+    says: "Houston, commander of the Texian army, was shot in the ankle during the charge."
+    standing: agreed
+    pages: [san-jacinto, through-the-mud]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "his ankle shattered by a rifle ball"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "received a shot in the ankle"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "They took me to Houston, whom I found suffering from a wound in his foot"
+  - id: "060.31"
+    type: Event
+    says: "Santa Anna escaped the field, hid in the marsh by the creek of the burned bridge, put on a common soldier's clothes, and was caught on 22 April; the Mexican prisoners gave him away by crying out his name as he was brought into camp."
+    standing: agreed
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "Sylvester and his comrades caught the fugitive trying to hide in the high grass"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "At eleven o’clock of the 22nd I was overtaken again by my pursuers just as I was crossing a plain"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "recognized by the ejaculations of the other captives"
+      - file: archive.org-download-jstor-27784928-27784928-djvu.txt.txt
+        kind: primary
+        quote: "Mexican prisoners clapped their hands, and gave other signs of joy, shouting"
+  - id: "060.32"
+    type: Event
+    says: "Brought before the wounded Houston, Santa Anna agreed to order his armies out; the same day he wrote to Filisola to fall back to Béxar."
+    standing: agreed
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "That same day he sent despatches to Filisola, ordering him to withdraw to Bejar"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "Filisola was to fall back from Fort Bend to San Antonio"
+      - file: archive.org-o-20and-20The-20San-20Jacinto-20Campaign-20by-20L-20W-20Kemp-20and-20Ed-20Kilman-djvu.txt.txt
+        kind: scholarly
+        quote: "In the end Santa Anna agreed to write an order commanding all Mexican troops to evacuate Texas"
+  - id: "060.33"
+    type: Event
+    says: "General Cos was caught and brought into camp on 24 April."
+    standing: single
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "On the 24th General Cos was brought prisoner into camp"
+  - id: "060.34"
+    type: Event
+    says: "Filisola, by Fort Bend on the Brazos, heard of the defeat on 22 April, drew his divisions and Urrea's together at Mrs Powell's place on the 25th, and a council of war decided to retreat beyond the Colorado."
+    standing: single
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "The home of Mrs. Powell, where I ordered the concentration to take place"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "unanimously decided to retreat beyond the Colorado"
+  - id: "060.35"
+    type: Event
+    says: "Whether Urrea wanted to go on fighting is disputed: Urrea says he opposed the retreat and was overruled, and called it a flight; Filisola denies that Urrea opposed it at the council."
+    standing: disputed
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "Urrea states that he was opposed to this decision, but had to submit to the general-in-chief"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "He claims that I abandoned our position and began a retreat"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "Urrea urged Filisola to continue the campaign."
+  - id: "060.36"
+    type: Figure
+    says: "The Mexican troops still in Texas numbered about 4,000: Filisola's own table gives 2,573 with him at Mrs Powell's and 1,505 more in posts at Béxar, Goliad and Matagorda."
+    standing: single
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "whole force on this date was 2,573 men of all arms"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "There were, besides, 1505 men stationed in detachments at different places"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "An additional 4,000 troops remained under the commands of Urrea and General"
+  - id: "060.37"
+    type: Event
+    says: "Heavy rain flooded the rivers between the Brazos and the Colorado; on the branches of the San Bernard the army waded knee-deep in mud, and it took nine days to drag the artillery and wagons out, with much baggage left behind."
+    standing: agreed
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "We encamped there on the 29th and it required nine days of the most painful work"
+      - file: archive.org-download-memoriasparalah00almogoog-memoriasparalah00almogoog-djvu.txt.txt
+        kind: primary
+        quote: "todo puede asegurarse nadaba en el lodo"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "The roads, where not inundated, were knee-deep in mud."
+      - file: archive.org-reat-20of-20General-20Woll-20from-20the-20City-20of-20San-20Antonio-20in-201842.-djvu.txt.txt
+        kind: primary
+        quote: "marsh, where some of their wagons"
+  - id: "060.38"
+    type: Event
+    says: "The Mexican army fell back from the Colorado by Victoria and Goliad, and had crossed the Nueces by late May."
+    standing: agreed
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "and the whole Mexican army had already crossed the Nueces"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "The Mexican army had moved from Victoria to Goliad, and thence continued its retreat toward Matamoros"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "he recrossed the Guadalupe and the Nueces, writing from the right bank of the latter to the government"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "By late May, the Mexican troops had crossed the Nueces"
+  - id: "060.39"
+    type: Event
+    says: "The last of the army, under Andrade, reached Matamoros on 18 June."
+    standing: single
+    pages: [through-the-mud]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "pushed forward reaching Matamoros, June 18th"
+  - id: "060.40"
+    type: Event
+    says: "At Velasco on 14 May 1836 Santa Anna and the interim president David G. Burnet signed two treaties, a public one and a secret one; the Texas State Library counts ten articles in the first and six in the second."
+    standing: agreed
+    pages: [velasco]
+    quotes:
+      - file: tsl.texas.gov-treasures-republic-velasco-01.txt
+        kind: institution
+        quote: "The public treaty consisted of ten articles; a second, secret treaty consisted of six additional articles."
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "Here on May 14, 1836, two treaties"
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "it was not until May 14th, that I was able to reduce their unreasonable pretensions"
+  - id: "060.41"
+    type: Event
+    says: "The public treaty: hostilities to end, Santa Anna not to take up arms against Texas, the Mexican troops to go beyond the Rio Grande, property to be restored, prisoners exchanged, and Santa Anna sent to Veracruz when it was thought proper."
+    standing: agreed
+    pages: [velasco]
+    quotes:
+      - file: tsl.texas.gov-exhibits-texas175-velasco.txt
+        kind: institution
+        quote: "The Mexican troops will evacuate the territory of Texas passing to the other side of the Rio Grande del Norte"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "the restoration of property taken by the Mexicans"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "Santa Anna was to be sent to Vera Cruz as soon as it should be deemed proper"
+  - id: "060.42"
+    type: Event
+    says: "The secret treaty: Texas would free Santa Anna at once, and he pledged to use his influence in Mexico City for a hearing of a Texan mission and the recognition of independence, and for a treaty of limits with Texas not beyond the Rio Grande."
+    standing: agreed
+    pages: [velasco]
+    quotes:
+      - file: tsl.texas.gov-treasures-republic-velasco-01.txt
+        kind: institution
+        quote: "In the secret agreement, the Texans agreed to release Santa Anna immediately in exchange for his pledge to use his influence to secure Mexican recognition of Texas independence."
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "a treaty of comity, amity, and limits should be established between Mexico and Texas"
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "in return for his solemn pledge to use his influence in securing an acknowledgment of Texan independence"
+  - id: "060.43"
+    type: Event
+    says: "What the treaties meant is disputed: the Texan reading is a pledge toward recognition of independence and the Rio Grande as the border; Santa Anna held they came to a truce, the freeing of prisoners and himself, and a promise only to get the Texan commissioners a hearing."
+    standing: disputed
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "they reduce themselves to a suspension of hostilities favorable to the army … My promise to use my influence to secure a hearing for their commissioners would not contribute"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "the independence that had been declared by the convention might be acknowledged"
+      - file: tsl.texas.gov-treasures-republic-velasco-01.txt
+        kind: institution
+        quote: "The Texas border would be the Rio Grande."
+  - id: "060.44"
+    type: Event
+    says: "The government in Mexico City refused the treaties because Santa Anna had signed them as a prisoner; by Bancroft an act of 21 May declared null whatever he agreed in captivity."
+    standing: agreed
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "on May 21st an act was published"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "made by Santa Anna while in captivity would be regarded as null"
+      - file: tsl.texas.gov-treasures-republic-velasco-01.txt
+        kind: institution
+        quote: "the Mexican government refused to accept the treaties on the grounds that Santa Anna had signed them as a captive"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "Denouncing any agreements signed by a prisoner, Mexican authorities refused to recognize the Republic of Texas."
+  - id: "060.45"
+    type: Event
+    says: "On 26 May, on the retreat between Goliad and San Patricio, Filisola ratified the public treaty and went on withdrawing under it."
+    standing: agreed
+    pages: [velasco, through-the-mud]
+    quotes:
+      - file: tsl.texas.gov-treasures-republic-velasco-01.txt
+        kind: institution
+        quote: "On May 26, General Vicente Filisola began withdrawing Mexican troops in fulfillment of the public treaty."
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "On May 26th, General Filisola ratified the public treaty"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "on its bank the treaty was ratified"
+  - id: "060.46"
+    type: Event
+    says: "On 1 June Santa Anna went aboard the schooner Invincible at Velasco to sail for Veracruz; volunteers newly come from New Orleans raised an outcry, and on 4 June he was taken back ashore and held."
+    standing: agreed
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "in full view of the town of Velasco, I embarked on the Invincible"
+      - file: archive.org-download-historyoftexasfr02yoak-historyoftexasfr02yoak-djvu.txt.txt
+        kind: primary
+        quote: "went on board the armed schooner Invincible, commanded by Captain J. Brown"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "In the afternoon of the 4th the captives were landed"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "but on June 4 soldiers seized Santa Anna and put him under military arrest"
+  - id: "060.47"
+    type: Figure
+    says: "The volunteers with General Thomas J. Green numbered 230 by Green's account (Yoakum, Bancroft) and 130 by Santa Anna's and Caro's."
+    standing: disputed
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-historyoftexasfr02yoak-historyoftexasfr02yoak-djvu.txt.txt
+        kind: primary
+        quote: "General Thomas J. Green, with two hundred and thirty volunteers"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "Both Santa Anna and Caro give 130 as the number."
+  - id: "060.48"
+    type: Event
+    says: "From mid-June Santa Anna was held in a house near Columbia, for about a month and a half."
+    standing: agreed
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+        kind: primary
+        quote: "where I was kept for a month and a half"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "to the neighborhood of Columbia"
+  - id: "060.49"
+    type: Event
+    says: "After a plot to free him was found, Santa Anna was moved to Orozimbo and kept in irons."
+    standing: single
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "He was, however, removed to Orazimbo and confined in irons."
+  - id: "060.50"
+    type: Event
+    says: "Men of the army wanted Santa Anna tried by court-martial and shot at Goliad; Houston opposed it, and it was not done."
+    standing: agreed
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "where it was intended that the execution should take place on the spot where Fannin had been put to death"
+      - file: archive.org-download-historyoftexasfr02yoak-historyoftexasfr02yoak-djvu.txt.txt
+        kind: primary
+        quote: "it was resolved to conduct the captive to headquarters, and place him before a court-martial"
+  - id: "060.51"
+    type: Event
+    says: "In the election of the first Monday of September 1836 the voters chose Houston president by a large majority, with Lamar as vice-president, adopted the constitution, and voted almost to a man for annexation to the United States."
+    standing: agreed
+    pages: [velasco, the-lone-star]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "The first Monday in September was appointed election day"
+      - file: archive.org-download-historyoftexasfr02yoak-historyoftexasfr02yoak-djvu.txt.txt
+        kind: primary
+        quote: "as president by a large majority, and Mirabeau B. Lamar was elected"
+      - file: Battle_of_San_Jacinto.wiki
+        kind: wikipedia
+        quote: "ratified the constitution drawn up by the Convention of 1836, and approved a resolution to request annexation to the United States"
+  - id: "060.52"
+    type: Event
+    says: "The first Congress of the Republic met at Columbia on 3 October 1836."
+    standing: single
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "On October 3d, the first Texan congress met at"
+  - id: "060.53"
+    type: Event
+    says: "Houston took office as president on 22 October 1836, earlier than the constitution set, as Burnet and Zavala stood down."
+    standing: agreed
+    pages: [velasco, the-lone-star]
+    quotes:
+      - file: archive.org-download-historyoftexasfr02yoak-historyoftexasfr02yoak-djvu.txt.txt
+        kind: primary
+        quote: "On Saturday, the 22d of October, President Houston was duly installed into office"
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "Houston was inducted into office"
+  - id: "060.54"
+    type: Border
+    says: "Mexico never recognised the Republic of Texas; only the Treaty of Guadalupe Hidalgo of 1848 ended its claim to Texas."
+    standing: agreed
+    pages: [the-lone-star]
+    quotes:
+      - file: archive.org-download-jstor-27784886-27784886-djvu.txt.txt
+        kind: scholarly
+        quote: "it was not until the settlement of the Mexican War by the treaty of Guadalupe Hidalgo in 1848 that Mexico formally renounced her claims to Texas"
+      - file: tsl.texas.gov-treasures-republic-velasco-01.txt
+        kind: institution
+        quote: "Mexico was not to recognize Texas independence until the U.S.-Mexican War was settled by the Treaty of Guadalupe Hidalgo in 1848."
+  - id: "060.55"
+    type: Border
+    says: "From 1836 the Republic claimed the Rio Grande as its border to the southwest, while Texas as a Mexican province had never reached beyond the Nueces; the land between the two rivers stayed in dispute."
+    standing: agreed
+    pages: [the-lone-star]
+    quotes:
+      - file: archive.org-download-annexationoftexa00smit-annexationoftexa00smit-djvu.txt.txt
+        kind: scholarly
+        quote: "After declaring their independence the Texans asserted a boundary line, which followed on the southwest the Rio Grande river"
+      - file: archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+        kind: scholarly
+        quote: "province had never extended on the Gulf beyond the river Nueces"
+  - id: "060.56"
+    type: Event
+    says: "The United States annexed Texas: President Polk signed the act admitting it as a state on 29 December 1845, and the state government took over in February 1846."
+    standing: agreed
+    pages: [the-lone-star]
+    quotes:
+      - file: archive.org-download-annexationoftexa00smit-annexationoftexa00smit-djvu.txt.txt
+        kind: scholarly
+        quote: "Seven days later it was signed by the President, and so the long struggle ended"
+      - file: Texas_annexation.wiki
+        kind: wikipedia
+        quote: "President Polk signed the legislation making the former Republic of Texas a state of the Union on December 29, 1845"
+  - id: "060.57"
+    type: Border
+    says: "The Treaty of Guadalupe Hidalgo, signed on 2 February 1848, ended the war between the United States and Mexico and drew the border up the middle of the Rio Grande from its mouth."
+    standing: agreed
+    pages: [the-lone-star]
+    quotes:
+      - file: avalon.law.yale.edu-19th-century-guadhida.asp.txt
+        kind: primary
+        quote: "The boundary line between the two Republics shall commence in the Gulf of Mexico, three leagues from land, opposite the mouth of the Rio Grande"
+      - file: Mexican–American_War.wiki
+        kind: wikipedia
+        quote: "The treaty gave the U.S. undisputed control of Texas, established the U.S.–Mexican border along the Rio Grande"
+  - id: "060.58"
+    type: Event
+    says: "The war between the United States and Mexico began in the spring of 1846 in the land between the Nueces and the Rio Grande, a few months after annexation."
+    standing: single
+    pages: [the-lone-star]
+    quotes:
+      - file: Mexican–American_War.wiki
+        kind: wikipedia
+        quote: "which had been sent into the contested territory north of the Rio Grande and south of the Nueces River"
+  - id: "060.59"
+    type: Event
+    says: "After the battle the Texan government, with Santa Anna and most of the Mexican officers, went by steamer to Galveston and from there to Velasco."
+    standing: single
+    pages: [velasco]
+    quotes:
+      - file: archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+        kind: scholarly
+        quote: "went to Galveston, whence, for want of accomodation, they removed to Velasco"

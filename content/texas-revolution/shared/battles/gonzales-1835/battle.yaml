@@ -1,0 +1,21 @@
+lnglat: [-97.5217, 29.4389]
+name: "Battle of Gonzales"
+date: "2 October 1835"
+result: "Texian victory; Castañeda withdraws to Béxar without the cannon"
+source: https://en.wikipedia.org/wiki/Battle_of_Gonzales
+images: [come-and-take-it-flag]
+default_language: en
+families:
+  texas: { color: "#b03a2e", color_dark: "#ff7a6b" }
+  mexico: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Texians"
+    color: texas
+    commanders: ["John Henry Moore"]
+    strength: "Bennet: about 150; Yoakum: 168, fifty of them mounted"
+    casualties: "No man killed in any account; Rives: one slightly wounded"
+  - name: "Mexico"
+    color: mexico
+    commanders: ["Francisco de Castañeda"]
+    strength: "Filisola: 80; Yoakum: 100 cavalry; Bennet: about 200 after reinforcements"
+    casualties: "Rives: one killed; Yoakum: a few killed; Linn, in Bancroft: none"

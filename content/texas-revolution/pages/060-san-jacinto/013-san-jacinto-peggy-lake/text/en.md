@@ -1,0 +1,5 @@
+With the camp taken, the Mexican foot soldiers flee out of its rear and right, down a gully toward the lagoon and the marsh of [Peggy Lake](@san-jacinto-peggy-lake-lake). The Texians follow and fire on the men in the water. Men and horses fall so thickly in the marsh and the lake that their bodies make a bridge across it. [Sam Houston](@san-jacinto-peggy-lake-houston), the Texian commander, tries to stop the killing, and so does his adjutant, General John A. Wharton, but they cannot hold their men back. Only a few Texians ride after the horsemen to the bayou at the burned bridge, where many of the fugitives are shot or drown, and the pursuit goes on until dark.
+
+Beyond the morass, [Almonte](@san-jacinto-peggy-lake-almonte) keeps a column of 400 or 500 men together out of the fugitives. At the close of the day he surrenders it.
+
+The Texians hold the field and the camp, and the Mexican force at San Jacinto is destroyed. About 630 Mexicans are killed, perhaps fewer, 208 are wounded and up to 730 are taken; scarcely 40 get away. Eight to eleven Texians are killed or die of their wounds, and between 17 and 30 more are wounded.

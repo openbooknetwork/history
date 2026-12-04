@@ -1,0 +1,20 @@
+lnglat: [-97.2747, 28.3058]
+name: "Battle of Refugio"
+date: "12–16 March 1836"
+result: "Mexican victory; Ward breaks out by night, King's men are taken and shot"
+source: https://en.wikipedia.org/wiki/Battle_of_Refugio
+images: [urrea-portrait]
+default_language: en
+families:
+  mexico: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  texas: { color: "#b03a2e", color_dark: "#ff7a6b" }
+sides:
+  - name: "Mexico"
+    color: mexico
+    commanders: ["José de Urrea", "Carlos de la Garza"]
+    casualties: "Urrea: 11 killed, 37 wounded. Texian witnesses (in Bancroft): 200 to 500"
+  - name: "Texas"
+    color: texas
+    commanders: ["Amon B. King", "William Ward"]
+    strength: "King: about 28 (Yoakum). Ward: 100 (Yoakum) to 150 (Smith)"
+    casualties: "Urrea: 30 of King's men shot as prisoners"

@@ -1,0 +1,234 @@
+story: texas-revolution
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - coahuila
+  - rio-grande
+  - sabine
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: 'the mouth of the Sabine through Sabine Lake and Sabine Pass to the open Gulf: the coast cuts it'
+    from: [-93.8, 29.99]
+    to: [-93.85, 28.8]
+    points: 3
+    km: 132.7
+  - 'n': 2
+    kind: estimate
+    why: 'the open Gulf off the Sabine, out to the edge of the map: the coast cuts it'
+    from: [-93.85, 25]
+    to: [-93.85, 28.8]
+    points: 2
+    km: 422.5
+  - 'n': 3
+    kind: sourced
+    claim: '050.13'
+    feature: sabine
+    from: [-93.7965, 29.9903]
+    to: [-94.0674, 31.9983]
+    points: 90
+    km: 270.4
+  - 'n': 4
+    kind: estimate
+    why: due north from the Sabine at 32° N to the Red River, the line of 1819 between Spain and the United States; no claim gives it
+    from: [-94.0674, 31.9983]
+    to: [-94.043, 33.56]
+    points: 2
+    km: 173.7
+  - 'n': 5
+    kind: estimate
+    why: 'the Red River, the line of 1819 between Spain and the United States, which no claim gives: drawn along the river of Natural Earth in few points'
+    from: [-94.043, 33.56]
+    to: [-97.17, 33.74]
+    points: 11
+    km: 309.1
+  - 'n': 6
+    kind: estimate
+    why: 'the Red River, the line of 1819 between Spain and the United States, which no claim gives: drawn along the river of Natural Earth in few points'
+    from: [-97.17, 33.74]
+    to: [-99.99, 34.58]
+    points: 9
+    km: 294.6
+  - 'n': 7
+    kind: estimate
+    why: north along the 100th meridian from the Red River, the line of 1819, to the edge of the map; no claim gives it
+    from: [-99.99, 34.58]
+    to: [-99.99, 35]
+    points: 2
+    km: 46.7
+  - 'n': 8
+    kind: estimate
+    why: 'the edge of the map round Mexico and the open Gulf: the box of the map design and the coast cut it'
+    from: [-93.85, 25]
+    to: [-99.99, 35]
+    points: 6
+    km: 4992.7
+  - 'n': 9
+    kind: estimate
+    why: 'the edge of the map round the United States and the open Gulf: the box of the map design and the coast cut it'
+    from: [-99.99, 35]
+    to: [-93.85, 25]
+    points: 4
+    km: 2601.2
+  - 'n': 10
+    kind: estimate
+    why: >-
+      the Nueces, the line between Coahuila and Texas on the maps of the day (Almonte, memoriasparalah00almogoog, line 21627; 060.55 gives only that the
+      province never reached on the Gulf beyond it). The state government gave Almonte another line, by the Aransas and the Medina (lines 21630-21641), which
+      would leave Refugio and San Patricio out of Texas: the line of the maps is kept. Drawn along the river of Natural Earth in few points
+    from: [-97.52, 27.87]
+    to: [-99.24, 28.42]
+    points: 5
+    km: 227
+  - 'n': 11
+    kind: estimate
+    why: >-
+      the Nueces, the line between Coahuila and Texas on the maps of the day (Almonte, memoriasparalah00almogoog, line 21627; 060.55 gives only that the
+      province never reached on the Gulf beyond it). The state government gave Almonte another line, by the Aransas and the Medina (lines 21630-21641), which
+      would leave Refugio and San Patricio out of Texas: the line of the maps is kept. Drawn along the river of Natural Earth in few points
+    from: [-99.24, 28.42]
+    to: [-100.17, 30.02]
+    points: 5
+    km: 229.4
+  - 'n': 12
+    kind: estimate
+    why: 'the mouth of the Nueces through Nueces and Corpus Christi Bays to the open Gulf: the coast cuts it'
+    from: [-97.52, 27.87]
+    to: [-96.9, 27.75]
+    points: 3
+    km: 62.4
+  - 'n': 13
+    kind: estimate
+    why: >-
+      the west edge of the province above the head of the Nueces, which no source gives: drawn due north to the Red River at the 100th meridian, where the line
+      of 1819 leaves the river
+    from: [-100.17, 30.02]
+    to: [-99.99, 34.58]
+    points: 3
+    km: 507.6
+  - 'n': 14
+    kind: estimate
+    why: 'the open Gulf off the coast of Texas, from the Sabine to the Nueces: the coast cuts it'
+    from: [-93.85, 28.8]
+    to: [-96.9, 27.75]
+    points: 3
+    km: 320.8
+  - 'n': 15
+    kind: estimate
+    why: 'from the head of the Nueces south-west to the Rio Grande above the mouth of the Devils River: the strip''s north-west end, which no source gives'
+    from: [-100.17, 30.02]
+    to: [-101.04, 29.46]
+    points: 3
+    km: 104.6
+  - 'n': 16
+    kind: sourced
+    claim: '060.55'
+    feature: rio-grande
+    from: [-101.0397, 29.4606]
+    to: [-99.8444, 27.7926]
+    points: 81
+    km: 247.1
+  - 'n': 17
+    kind: sourced
+    claim: '060.55'
+    feature: rio-grande
+    from: [-99.8444, 27.7926]
+    to: [-97.1393, 25.9659]
+    points: 147
+    km: 449.1
+  - 'n': 18
+    kind: estimate
+    why: 'the open Gulf off the coast between the Rio Grande and the Nueces: the coast cuts it'
+    from: [-97.1393, 25.9659]
+    to: [-96.9, 27.75]
+    points: 3
+    km: 221.9
+  - 'n': 19
+    kind: estimate
+    why: 'the outline of the present-day state of Coahuila, which no source gives for 1824-1835: Coahuila is drawn as the state of today, south of the Rio Grande'
+    from: [-102.321, 29.894]
+    to: [-102.321, 29.894]
+    points: 117
+    km: 2080.9
+  - 'n': 20
+    kind: estimate
+    why: >-
+      the edge of Coahuila with the land of Tamaulipas round Laredo, which no source gives: Coahuila reached the line with Texas (Yoakum,
+      historyoftexasfr01yoak, line 3418, "extended from the Medina southward"; Almonte, memoriasparalah00almogoog, lines 21636-21641), and is drawn from the Rio
+      Grande where present-day Coahuila leaves it north-east to the Nueces at Cotulla, north of Laredo
+    from: [-99.8444, 27.7926]
+    to: [-99.24, 28.42]
+    points: 2
+    km: 91.5
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the edge of Comanchería with the settled land, which no source gives (010.4 says only "across north-western Texas and the southern plains"): drawn north
+      and west of Béxar, Gonzales and the upper Brazos, from the map's west edge to the Red River
+    from: [-104, 30.4]
+    to: [-97.17, 33.74]
+    points: 7
+    km: 967
+  - 'n': 22
+    kind: estimate
+    why: 'the edge of the map north and west of the plains: the box of the map design cuts Comanchería'
+    from: [-99.99, 35]
+    to: [-104, 30.4]
+    points: 3
+    km: 876.7
+zones:
+  mexico-1821:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8]
+    edge_km: 6643
+    sourced_km: 270
+    estimated_km: 5461
+    other_km: 912
+    inside: {mexico_city: ok, zacatecas: ok, saltillo: ok, matamoros: ok, laredo: ok, bexar: ok, nacogdoches: ok, llano_estacado: ok}
+    outside: {natchitoches: ok, new_orleans: ok, little_rock: ok}
+  united-states-1821:
+    lines: [1, 2, 3, 4, 5, 6, 7, 9]
+    edge_km: 4251
+    sourced_km: 270
+    estimated_km: 3538
+    other_km: 443
+    inside: {natchitoches: ok, new_orleans: ok, little_rock: ok}
+    outside: {nacogdoches: ok, bexar: ok, anahuac: ok}
+  coahuila-and-texas:
+    lines: [1, 3, 4, 5, 6, 10, 12, 13, 14, 15, 19, 20]
+    cut_by: [11, 16]
+    edge_km: 4342
+    sourced_km: 270
+    estimated_km: 4071
+    other_km: 1
+    inside: {saltillo: ok, monclova: ok, guerrero: ok, bexar: ok, goliad: ok, nacogdoches: ok, san_felipe: ok, nueces_head: ok, carrizo: ok}
+    outside: {matamoros: ok, laredo: ok, zacatecas: ok, natchitoches: ok, mexico_city: ok}
+  comancheria:
+    lines: [6, 7, 21, 22]
+    edge_km: 2185
+    sourced_km: 0
+    estimated_km: 2185
+    other_km: 0
+    inside: {llano_estacado: ok, upper_brazos: ok}
+    outside: {bexar: ok, gonzales: ok, san_felipe: ok, nacogdoches: ok, little_rock: ok}
+  texas-1835:
+    lines: [1, 3, 4, 5, 6, 10, 11, 12, 13, 14]
+    edge_km: 2528
+    sourced_km: 270
+    estimated_km: 2257
+    other_km: 1
+    inside: {bexar: ok, goliad: ok, gonzales: ok, nacogdoches: ok, san_felipe: ok, washington: ok, harrisburg: ok, san_jacinto: ok, velasco: ok, refugio: ok, victoria: ok, anahuac: ok, san_patricio: ok}
+    outside: {laredo: ok, matamoros: ok, saltillo: ok, natchitoches: ok}
+  nueces-strip:
+    lines: [10, 11, 12, 15, 16, 17, 18]
+    edge_km: 1541
+    sourced_km: 696
+    estimated_km: 845
+    other_km: 0
+    inside: {laredo: ok}
+    outside: {san_patricio: ok, bexar: ok, matamoros: ok, guerrero: ok}
+totals:
+  zones: 6
+  sourced_lines: 3
+  estimated_lines: 19
+  sourced_km: 967
+  estimated_km: 14663

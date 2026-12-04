@@ -1,0 +1,37 @@
+# Written by content/texas-revolution/.plans/san-jacinto-1836.mjs. Change it there and run it again.
+title: "San Jacinto: Peggy Lake"
+date: "21 April 1836"
+when: 1836-04-21
+zones: []
+routes: []
+sources:
+  - "L. W. Kemp and Ed Kilman, The Battle of San Jacinto and the San Jacinto Campaign (1947)"
+  - "Eugene C. Barker, \"The San Jacinto Campaign\", Quarterly of the Texas State Historical Association 4 (1901)"
+  - "Antonio López de Santa Anna, Manifesto (1837), in Carlos E. Castañeda, ed., The Mexican Side of the Texan Revolution (1928)"
+  - "Hubert Howe Bancroft, History of the North Mexican States and Texas, vol. 2 (1889)"
+  - "J. W. Winters, \"An Account of the Battle of San Jacinto\", Quarterly of the Texas State Historical Association 6 (1902)"
+  - "G. L. Rives, The United States and Mexico, 1821–1848, vol. 1 (1913)"
+bbox: [-95.091, 29.738, -95.062, 29.758]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-95.07313, 29.77943], [-95.07475, 29.77664], [-95.07967, 29.76527], [-95.07929, 29.76354], [-95.07412, 29.76104], [-95.06897, 29.757], [-95.06619, 29.75307], [-95.06259, 29.74288], [-95.05898, 29.73832], [-95.05188, 29.73387], [-95.04636, 29.73172], [-95.03802, 29.73069]], width: 150, id: san-jacinto-river, name: The San Jacinto River}
+    - {path: [[-95.11739, 29.73805], [-95.11453, 29.73943], [-95.10711, 29.74134], [-95.10581, 29.74213], [-95.09268, 29.75568], [-95.08872, 29.76213], [-95.08337, 29.76406], [-95.07929, 29.76354]], width: 90, id: buffalo-bayou, name: Buffalo Bayou}
+    - {area: [[-95.066, 29.74704], [-95.06568, 29.74659], [-95.0656, 29.74596], [-95.06576, 29.74521], [-95.06615, 29.74437], [-95.06675, 29.74352], [-95.06751, 29.7427], [-95.06839, 29.74198], [-95.06933, 29.7414], [-95.07025, 29.741], [-95.0711, 29.7408], [-95.07182, 29.74083], [-95.07235, 29.74108], [-95.07268, 29.74154], [-95.07276, 29.74216], [-95.0726, 29.74292], [-95.07221, 29.74375], [-95.07161, 29.7446], [-95.07084, 29.74542], [-95.06997, 29.74614], [-95.06903, 29.74673], [-95.06811, 29.74713], [-95.06726, 29.74732], [-95.06654, 29.74729], [-95.066, 29.74704]], id: peggy-lake, name: 'Peggy Lake, the lagoon and marsh behind the Mexican camp'}
+  works:
+    - {side: mexico, path: [[-95.08355, 29.74452], [-95.08157, 29.74637]], width: 30, id: breastwork, name: 'The Mexican breastwork of pack saddles, baggage and brush, about five feet high'}
+    - {side: mexico, path: [[-95.08115, 29.74677], [-95.08002, 29.74783]], width: 30, id: breastwork, name: 'The Mexican breastwork of pack saddles, baggage and brush, about five feet high'}
+  units:
+    - {side: neutral, type: irregular, at: [-95.07971, 29.75475], width: 300, depth: 250, facing: 133, id: island-of-timber, name: The island of timber on the Texian left front}
+    - {side: neutral, type: irregular, at: [-95.07516, 29.75265], width: 350, depth: 220, facing: 313, id: skirt-of-timber, name: The skirt of timber on the Mexican right}
+    - {side: texas, type: infantry, at: [-95.06977, 29.74788], width: 240, depth: 120, facing: 133, id: second-regiment, name: Texian 2nd Regiment under Sherman}
+    - {side: texas, type: infantry, at: [-95.07231, 29.74723], width: 120, depth: 110, facing: 133, id: seguin-company, name: Juan Seguín’s company of Tejanos}
+    - {side: texas, type: infantry, at: [-95.07513, 29.74458], width: 320, depth: 120, facing: 133, id: first-regiment, name: Texian 1st Regiment under Burleson}
+    - {side: mexico, type: infantry, at: [-95.072, 29.74513], width: 380, depth: 120, facing: 133, id: matamoros-battalion, name: 'Mexican infantry, fleeing down the gully into the marsh and the lake'}
+    - {side: mexico, type: infantry, at: [-95.06577, 29.74128], width: 300, depth: 120, facing: 313, id: almonte-column, name: 'Almonte’s column, 400 or 500 men gathered from the fugitives beyond the morass; it surrenders at the close of day'}
+  arrows:
+    - {side: mexico, path: [[-95.07591, 29.74571], [-95.07392, 29.74545], [-95.0726, 29.74549]], width: 70, id: flight-to-the-lake, name: The Mexicans flee down the gully toward the lagoon and the marsh, style: dashed}
+    - {side: texas, path: [[-95.07785, 29.7468], [-95.07566, 29.74502]], width: 80, id: first-regiment-follows, name: The Texians follow through the camp}
+    - {side: texas, path: [[-95.07356, 29.74924], [-95.07178, 29.74878], [-95.0703, 29.74832]], width: 80, id: second-regiment-follows, name: The Texians follow to the edge of the marsh}
+    - {side: texas, path: [[-95.06952, 29.74719], [-95.06902, 29.74554]], width: 60, id: fire-on-the-lake, name: The Texians fire on the men in the water, style: fire}
+markers: [san-jacinto-peggy-lake-lake, san-jacinto-peggy-lake-houston, san-jacinto-peggy-lake-almonte]

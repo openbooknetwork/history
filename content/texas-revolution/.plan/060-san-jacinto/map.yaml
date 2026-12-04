@@ -1,0 +1,183 @@
+# map.yaml of 060: the cartographer and the map auditor read it. By page id.
+san-jacinto:
+  bbox: [-95.34, 29.64, -94.95, 29.81]
+  zones: [mexico-1821, republic-of-texas-1836]
+  routes:
+    - id: houston-19-20-april-1836
+      family: texas
+      stations: [Harrisburg crossing, Vince's Bridge, Lynch's Ferry, Texian camp]
+      passage: "Barker, The San Jacinto Campaign (1901), the march of 19-20 April; Kemp and Kilman, The Road to San Jacinto"
+      basis: sourced
+      why: >-
+        Barker: Houston marched down the left bank of Buffalo Bayou, crossed below the mouth of Sims's Bayou and
+        pressed on across Vince's Bridge towards the San Jacinto; then fell back half a mile from the ferry to the
+        grove on the bayou (060.1, 060.3).
+    - id: santa-anna-april-1836
+      family: mexico
+      stations: [Harrisburg, New Washington, Mexican camp]
+      passage: "Santa Anna, Manifesto, in Castañeda, The Mexican Side (1928), on 15-20 April; Barker (1901), on the 20th"
+      basis: sourced
+      why: >-
+        Santa Anna burns Harrisburg, goes on to New Washington, burns it and marches for Lynch's Ferry (060.4);
+        Barker has the Mexicans file into the prairie from the direction of New Washington (060.5). The road
+        between is drawn along the bay shore: a reconstruction.
+    - id: cos-21-april-1836
+      family: mexico
+      stations: [Harrisburg, Vince's Bridge, Mexican camp]
+      passage: "Yoakum, History of Texas, vol. 2 (1855), ch. V, the morning of 21 April"
+      basis: reconstruction
+      why: >-
+        Yoakum sees Cos advancing from the direction of Vince's Bridge, and Santa Anna has him leave his baggage at
+        a bad crossing near Harrisburg (060.9): the road from Harrisburg by the bridge is inferred from the two.
+  markers:
+    harrisburg-crossing:
+      name: Harrisburg
+      what: "Houston crosses Buffalo Bayou below the town, 19 April 1836"
+      basis: reconstruction
+      why: "Barker: below the mouth of Sims's Bayou; placed there, opposite the burned town (060.3)."
+    lynchs-ferry:
+      name: Lynch's Ferry
+      what: "Texians take a boat of flour, morning of 20 April 1836"
+      basis: sourced
+      why: "Where Buffalo Bayou meets the San Jacinto (060.1); today the Lynchburg Ferry."
+      rank: 2
+    texian-camp:
+      name: Texian camp
+      what: "Houston's army in the oak grove, 20–21 April 1836"
+      basis: reconstruction
+      why: "A belt of live oaks on the bayou about half a mile from the ferry (060.1)."
+      rank: 1
+    mexican-camp:
+      name: Mexican camp
+      what: "Santa Anna camps by San Jacinto Bay, 20 April 1836"
+      basis: reconstruction
+      why: >-
+        A rise of the prairie by San Jacinto Bay, water and marsh behind it (060.5); about three-quarters of a mile
+        from the Texian camp by Kemp and Kilman and Bancroft (060.6), the distance taken for the drawing.
+    vinces-bridge:
+      name: Vince's Bridge
+      what: "Deaf Smith destroys the bridge, 21 April 1836"
+      basis: reconstruction
+      why: "Where the road to Harrisburg crossed Vince's Bayou, about eight miles behind the Texian camp (060.11)."
+  unmarked:
+    New Washington: "a station of Santa Anna's route; its burning is a clause, and 050 marks the place"
+    San Jacinto River: "a river the map shows"
+    San Jacinto Bay: "the water behind the Mexican camp, which the map shows"
+    Peggy Lake: "the killing there is the phase pages'; the lead page draws nothing of how the battle ends"
+through-the-mud:
+  bbox: [-98.3, 25.6, -94.7, 30.1]
+  zones: [mexico-1821, republic-of-texas-1836]
+  routes:
+    - id: filisola-retreat-1836
+      family: mexico
+      stations: [Fort Bend, Mrs Powell's place, San Bernard River, Atascosito crossing, Victoria, Goliad, Nueces River, Matamoros]
+      passage: "Bancroft, North Mexican States and Texas, vol. 2 (1889), ch. XI, pp. 265-268 and 278; Yoakum, vol. 2 (1855), ch. VI, pp. 162-163"
+      basis: reconstruction
+      why: >-
+        The stations are sourced: Mrs Powell's on the road to Victoria about fifteen miles from Fort Bend, the main
+        source of the San Bernard, the Atascosito crossing of the Colorado (9 May), Victoria (13 or 14 May), then
+        Goliad toward Matamoros (060.34, 060.37, 060.38). The road between them, and the crossing of the Nueces by
+        San Patricio, are inferred: Bancroft has the army between Goliad and San Patricio on 26 May (060.45).
+  markers:
+    santa-anna-taken:
+      name: Santa Anna taken
+      what: "Santa Anna caught in a soldier's clothes, 22 April 1836"
+      basis: reconstruction
+      why: "Kemp and Kilman: in the high grass, slipping toward Vince's Bayou (060.31); placed on the bayou near the field."
+    fort-bend-news:
+      name: Richmond
+      what: "Fort Bend: Filisola hears of the defeat, 22 April 1836"
+      basis: sourced
+      why: "Fort Bend on the Brazos, today Richmond (060.34); the label takes the name of today, the note the name of then."
+    mrs-powells:
+      name: Mrs Powell's place
+      what: "Council of war votes to retreat, 25 April 1836"
+      basis: reconstruction
+      why: "On the road to Victoria about fifteen miles from Fort Bend (Bancroft, Yoakum; 060.34); no source gives the spot."
+    san-bernard-mud:
+      name: San Bernard River
+      what: "Army stuck in flood and mud for nine days, May 1836"
+      basis: reconstruction
+      why: "Bancroft: camped on the main source of the San Bernard (060.37); placed where the road to the Colorado crosses it."
+    nueces-crossing:
+      name: Nueces River
+      what: "Last Mexican troops cross the Nueces, late May 1836"
+      basis: reconstruction
+      why: "Crossed by late May (060.38) on the road from Goliad by San Patricio (060.45); placed at San Patricio."
+    matamoros-1836:
+      name: Matamoros
+      what: "Andrade's rearguard reaches the town, 18 June 1836"
+      basis: sourced
+      why: "060.39."
+  unmarked:
+    Atascosito crossing: "a station of the route"
+    Victoria: "a station of the route"
+    Goliad: "a station of the route"
+    Colorado River: "a river the map shows"
+    Béxar: "named only as where Santa Anna's order sends Filisola"
+velasco:
+  bbox: [-100.6, 18.8, -93.6, 30.3]
+  zones: [mexico-1821, republic-of-texas-1836, united-states-1821]
+  markers:
+    galveston-steamer:
+      name: Galveston
+      what: "Government and prisoners land on the way to Velasco"
+      basis: sourced
+      why: "060.59."
+    velasco-signing:
+      name: Velasco
+      what: "Two treaties signed 14 May; Santa Anna held 4 June 1836"
+      basis: sourced
+      why: "At the mouth of the Brazos, today in Freeport (060.40, 060.46)."
+      rank: 3
+    mexico-city-refusal:
+      name: Mexico City
+      what: "Government declares the treaties null, May 1836"
+      basis: sourced
+      why: "060.44."
+    columbia-congress:
+      name: West Columbia
+      what: "Columbia: first Congress of Texas meets, 3 October 1836"
+      basis: sourced
+      why: "060.52; Santa Anna was held near the town from mid-June (060.48)."
+      rank: 2
+    orozimbo:
+      name: Orozimbo
+      what: "Santa Anna kept in irons after a plot, 1836"
+      basis: reconstruction
+      why: "A plantation near West Columbia on the Brazos (names.yaml); no claim gives the spot (060.49)."
+      rank: 1
+  unmarked:
+    Goliad: "named as where the army meant to shoot Santa Anna; nothing happened there"
+    Mugerero: "the stream between Goliad and San Patricio where Filisola ratified, a clause; no source places it"
+    New Orleans: "where the volunteers came from, outside the frame's event"
+    Veracruz: "where the Invincible was to sail; it never sailed"
+the-lone-star:
+  bbox: [-101.6, 18.8, -93.3, 31.6]
+  zones: [mexico-1821, republic-of-texas-1836, nueces-strip, united-states-1821]
+  markers:
+    houston-takes-office:
+      name: West Columbia
+      what: "Columbia: Houston takes office, 22 October 1836"
+      basis: reconstruction
+      why: >-
+        Yoakum has him installed before the two houses (060.53), and the Congress sat at Columbia (060.52): the
+        place is inferred from the two.
+    nueces-mouth:
+      name: Nueces River
+      what: "Old edge of the Mexican province of Texas"
+      basis: sourced
+      why: "060.55: the province never reached beyond the Nueces on the Gulf; placed at the river's mouth."
+    rio-grande-mouth:
+      name: Rio Grande
+      what: "Border from its mouth by the treaty of 2 February 1848"
+      basis: sourced
+      why: "060.57: the line begins in the Gulf opposite the mouth of the Rio Grande."
+    guadalupe-hidalgo:
+      name: Guadalupe Hidalgo
+      what: "Treaty that ends the war is signed, 2 February 1848"
+      basis: sourced
+      why: "The treaty's own title (060.57, Avalon); today a part of Mexico City."
+  unmarked:
+    Washington: "where Polk signed the annexation; outside the map's box"
+    Mexico City: "the government that never recognised the republic; Guadalupe Hidalgo stands for it"

@@ -1,0 +1,193 @@
+# map.yaml of 030 the-alamo: the cartographer and the map auditor read it. By page id.
+a-divided-texas:
+  bbox: [-99.3, 25.6, -95.5, 30.3]
+  zones: [mexico-1821, texas-1835]
+  routes:
+    - id: johnson-grant-1835-goliad
+      family: texas
+      stations: [Béxar, Goliad]
+      passage: "Rives, The United States and Mexico, vol. 1, ch. XIII; Bancroft, North Mexican States and Texas, vol. 2, ch. IX"
+      basis: sourced
+      why: "Johnson and Grant order the volunteers from Béxar to Goliad at the end of December 1835 (030.2, 030.60)."
+    - id: bowie-1836-alamo
+      family: texas
+      stations: [Goliad, Béxar]
+      passage: "Bancroft, North Mexican States and Texas, vol. 2, ch. X; Rives, vol. 1, ch. XIII"
+      basis: sourced
+      why: "Houston sends Bowie from Goliad to the Alamo in mid-January (030.6); he arrives on 19 January (030.59)."
+    - id: houston-1836-refugio
+      family: texas
+      stations: [Goliad, Refugio]
+      passage: "Barker, The Texan Revolutionary Army, QTSHA 9 (1906); Garrison, Texas, ch. XVII"
+      basis: sourced
+      why: "Houston finds the men at Goliad and Refugio and talks most of Johnson's men out of the plan (030.3)."
+  markers:
+    san-felipe-council:
+      name: San Felipe
+      what: "Governor Smith and the council break, January 1836"
+      basis: sourced
+      why: "030.1: the council at San Felipe moves to impeach Smith."
+    alamo-neill:
+      name: the Alamo
+      what: "Fewer than a hundred men left under Neill, January 1836"
+      basis: sourced
+      why: "030.5; the Alamo is in Béxar, by every source."
+    goliad-fannin-quarters:
+      name: Goliad
+      what: "Fannin gathers about 400 men, early February 1836"
+      basis: sourced
+      why: "030.4."
+    refugio:
+      name: Refugio
+      what: "Houston talks Johnson's men out of the plan, January 1836"
+      basis: sourced
+      why: "030.3."
+    matamoros:
+      name: Matamoros
+      what: "The Texian volunteers' goal, winter 1835–36"
+      basis: sourced
+      why: "030.2, 030.3: the plan to march on Matamoros."
+  unmarked:
+    San Patricio: "Johnson and Grant go on there; while-the-alamo-holds marks it for Urrea's attack."
+    Béxar: "the Alamo stands for it on this page; a second icon on the same spot would only wait under it."
+
+santa-anna-marches-north:
+  bbox: [-102.0, 25.0, -96.8, 30.0]
+  zones: [mexico-1821, texas-1835]
+  routes:
+    - id: santa-anna-1836-north
+      family: mexico
+      stations: [Saltillo, Monclova, San Juan Bautista, Béxar]
+      passage: "Martínez Caro, A True Account, in Castañeda, The Mexican Side, 1928; Rives, vol. 1, ch. XIII"
+      basis: sourced
+      why: "The stations from 030.11, 030.14 and 030.15; the leg from San Juan Bautista to Béxar is the vanguard's of 12–23 February (030.14, 030.17)."
+    - id: urrea-1836-matamoros
+      family: mexico
+      stations: [Saltillo, Matamoros]
+      passage: "Rives, vol. 1, ch. XIII; Urrea, Diary, in Castañeda, The Mexican Side, 1928"
+      basis: sourced
+      why: "030.16: Urrea leaves Saltillo on the last day of January for Matamoros and crosses the river there."
+  markers:
+    saltillo-1836:
+      name: Saltillo
+      what: "Santa Anna reviews his army, January 1836"
+      basis: sourced
+      why: "030.11."
+    monclova:
+      name: Monclova
+      what: "Cos's men join the march, early February 1836"
+      basis: sourced
+      why: "030.11."
+    presidio-del-rio-grande:
+      name: San Juan Bautista
+      what: "Santa Anna reaches the Rio Grande, 12 February 1836"
+      basis: sourced
+      why: "030.14, 030.15: the town of Río Grande, the presidio of San Juan Bautista."
+    matamoros-urrea:
+      name: Matamoros
+      what: "Urrea crosses the Rio Grande, 17 or 18 February 1836"
+      basis: sourced
+      why: "030.16; the diary and Rives give the 17th, Wikipedia the 18th, which the text tells."
+  unmarked:
+    Laredo: "only a presidial company stayed there; a scout of Seguín's reported Santa Anna there wrongly (030.15)."
+    Béxar: "the end of the route; the-siege-begins tells the entry."
+
+the-siege-begins:
+  bbox: [-98.4985, 29.4205, -98.4805, 29.4300]
+  zones: [texas-1835]
+  markers:
+    san-fernando-church:
+      name: San Fernando
+      what: "Santa Anna raises the red flag of no quarter, 23 February 1836"
+      basis: sourced
+      why: "030.19: the flag on the church of San Fernando (Bancroft, the Alamo Trust)."
+      rank: 1
+    alamo-church:
+      name: the Alamo
+      what: "The garrison shuts itself in, 23 February 1836"
+      basis: sourced
+      why: "030.17, 030.18."
+      rank: 2
+  unmarked:
+    Goliad: "where Seguín carries the plea; off this frame."
+
+while-the-alamo-holds:
+  bbox: [-99.0, 27.4, -95.6, 30.6]
+  zones: [mexico-1821, republic-of-texas-1836]
+  routes:
+    - id: urrea-1836-coast
+      family: mexico
+      stations: [Matamoros, San Patricio, Agua Dulce Creek]
+      passage: "Urrea, Diary, entries of 17 February to 2 March 1836, in Castañeda, The Mexican Side, 1928"
+      basis: sourced
+      why: "030.16, 030.26, 030.28: Urrea's own diary gives each station; Agua Dulce is ten leagues from San Patricio."
+    - id: gonzales-men-1836
+      family: texas
+      stations: [Gonzales, Béxar]
+      passage: "Bancroft, North Mexican States and Texas, vol. 2, ch. X; Rives, vol. 1, ch. XIII"
+      basis: sourced
+      why: "030.31: the men of Gonzales break into the Alamo on 1 March."
+  markers:
+    goliad-fannin:
+      name: Goliad
+      what: "Fannin sets out for the Alamo and turns back, February 1836"
+      basis: sourced
+      why: "030.25; the date is the 26th or the 28th, which the text tells."
+    san-patricio-1836:
+      name: San Patricio
+      what: "Urrea surprises Johnson's men, 27 February 1836"
+      basis: sourced
+      why: "030.26."
+    agua-dulce:
+      name: Agua Dulce Creek
+      what: "Urrea's dragoons kill Grant, 2 March 1836"
+      basis: reconstruction
+      why: "030.28: Urrea puts the ambush at the crossing of Agua Dulce, ten leagues from San Patricio; the point on the creek is inferred from that distance."
+    washington-on-the-brazos:
+      name: Washington-on-the-Brazos
+      what: "Texas declares its independence, 2 March 1836"
+      basis: sourced
+      why: "030.33."
+    alamo-holds:
+      name: the Alamo
+      what: "Men from Gonzales ride in, 1 March 1836"
+      basis: sourced
+      why: "030.31, 030.32."
+  unmarked:
+    Gonzales: "the start of the route of its 32 men; 050 marks the town for its own events."
+    Cibolo Creek: "where Seguín waits for Fannin; the text passes through it."
+
+the-assault:
+  bbox: [-98.4890, 29.4235, -98.4835, 29.4280]
+  zones: [republic-of-texas-1836]
+  markers:
+    north-wall:
+      name: the north wall
+      what: "Duque's column's goal, 6 March 1836"
+      basis: sourced
+      why: "030.39: Duque's column against the north wall and its repaired breach."
+    palisade:
+      name: the palisade
+      what: "Morales's column's goal, 6 March 1836"
+      basis: sourced
+      why: "030.39, 030.43: the stockade and low parapet by the church."
+
+the-dead-and-the-living:
+  bbox: [-98.7, 29.2, -97.2, 29.75]
+  zones: [republic-of-texas-1836]
+  routes:
+    - id: dickinson-1836-gonzales
+      family: texas
+      stations: [Béxar, Gonzales]
+      passage: "Bancroft, North Mexican States and Texas, vol. 2, ch. X"
+      basis: sourced
+      why: "030.57: Dickinson and Joe bring the news from Béxar to Gonzales."
+  markers:
+    alamo-fallen:
+      name: the Alamo
+      what: "The garrison dies to a man, 6 March 1836"
+      basis: sourced
+      why: "030.48."
+  unmarked:
+    Gonzales: "the end of Dickinson's ride; 050 tells her arrival there and marks the town."
+    the funeral pyres: "no source read gives where the bodies were burned, so it stays off the map."

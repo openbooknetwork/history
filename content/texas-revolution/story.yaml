@@ -1,0 +1,19 @@
+# One story: a timeline shown on one map.
+id: texas-revolution
+title: "The Texas Revolution"
+summary: "From Mexican Texas and its colonies, through Gonzales, the taking of Béxar, the Alamo, Goliad and the flight east, to San Jacinto and the treaties of Velasco."
+span: "1821 – 1836"
+languages: [en]               # widened to the site's languages at the translation step
+default_language: en
+# A first extent, for the survey: Mexico City in the south, New Orleans in the east. The map design settles it.
+extent: [-104.0, 18.5, -89.0, 35.0]
+land: [Mexico, United States of America]
+countries: [Mexico, United States of America]
+max_zoom: 16
+families:
+  texas: {priority: 0, color: '#b03a2e', color_dark: '#ff7a6b', aliases: [texian, texians, republic-of-texas]}
+  disputed: {priority: 1, color: '#8e44ad', color_dark: '#c38fe0', pattern: cross}
+  comanche: {priority: 2, color: '#a0662b', color_dark: '#e0a060', pattern: dots}
+  coahuila-texas: {priority: 3, color: '#2e8b7a', color_dark: '#5fd0bb', pattern: hatch}
+  usa: {priority: 4, color: '#2d7dd2', color_dark: '#6fb6ff'}
+  mexico: {priority: 5, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [mexican, mexicans, centralist]}

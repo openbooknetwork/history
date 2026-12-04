@@ -1,0 +1,46 @@
+# Written by content/texas-revolution/.plans/san-jacinto-1836.mjs. Change it there and run it again.
+title: "San Jacinto: the charge"
+date: "21 April 1836"
+when: 1836-04-21
+zones: []
+routes: []
+sources:
+  - "L. W. Kemp and Ed Kilman, The Battle of San Jacinto and the San Jacinto Campaign (1947)"
+  - "Eugene C. Barker, \"The San Jacinto Campaign\", Quarterly of the Texas State Historical Association 4 (1901)"
+  - "Antonio López de Santa Anna, Manifesto (1837), in Carlos E. Castañeda, ed., The Mexican Side of the Texan Revolution (1928)"
+  - "Hubert Howe Bancroft, History of the North Mexican States and Texas, vol. 2 (1889)"
+  - "Juan N. Seguín, Personal Memoirs (1858)"
+bbox: [-95.091, 29.738, -95.062, 29.758]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-95.07313, 29.77943], [-95.07475, 29.77664], [-95.07967, 29.76527], [-95.07929, 29.76354], [-95.07412, 29.76104], [-95.06897, 29.757], [-95.06619, 29.75307], [-95.06259, 29.74288], [-95.05898, 29.73832], [-95.05188, 29.73387], [-95.04636, 29.73172], [-95.03802, 29.73069]], width: 150, id: san-jacinto-river, name: The San Jacinto River}
+    - {path: [[-95.11739, 29.73805], [-95.11453, 29.73943], [-95.10711, 29.74134], [-95.10581, 29.74213], [-95.09268, 29.75568], [-95.08872, 29.76213], [-95.08337, 29.76406], [-95.07929, 29.76354]], width: 90, id: buffalo-bayou, name: Buffalo Bayou}
+    - {area: [[-95.066, 29.74704], [-95.06568, 29.74659], [-95.0656, 29.74596], [-95.06576, 29.74521], [-95.06615, 29.74437], [-95.06675, 29.74352], [-95.06751, 29.7427], [-95.06839, 29.74198], [-95.06933, 29.7414], [-95.07025, 29.741], [-95.0711, 29.7408], [-95.07182, 29.74083], [-95.07235, 29.74108], [-95.07268, 29.74154], [-95.07276, 29.74216], [-95.0726, 29.74292], [-95.07221, 29.74375], [-95.07161, 29.7446], [-95.07084, 29.74542], [-95.06997, 29.74614], [-95.06903, 29.74673], [-95.06811, 29.74713], [-95.06726, 29.74732], [-95.06654, 29.74729], [-95.066, 29.74704]], id: peggy-lake, name: 'Peggy Lake, the lagoon and marsh behind the Mexican camp'}
+  works:
+    - {side: mexico, path: [[-95.08355, 29.74452], [-95.08157, 29.74637]], width: 30, id: breastwork, name: 'The Mexican breastwork of pack saddles, baggage and brush, about five feet high'}
+    - {side: mexico, path: [[-95.08115, 29.74677], [-95.08002, 29.74783]], width: 30, id: breastwork, name: 'The Mexican breastwork of pack saddles, baggage and brush, about five feet high'}
+  units:
+    - {side: neutral, type: irregular, at: [-95.07971, 29.75475], width: 300, depth: 250, facing: 133, id: island-of-timber, name: The island of timber on the Texian left front}
+    - {side: neutral, type: irregular, at: [-95.07516, 29.75265], width: 350, depth: 220, facing: 313, id: skirt-of-timber, name: The skirt of timber on the Mexican right}
+    - {side: texas, type: infantry, at: [-95.07489, 29.74958], width: 240, depth: 120, facing: 133, id: second-regiment, name: 'Texian 2nd Regiment under Sherman: takes the wood and breaks into the camp first'}
+    - {side: texas, type: infantry, at: [-95.07823, 29.7507], width: 120, depth: 110, facing: 133, id: seguin-company, name: 'Juan Seguín’s company of Tejanos, in the left wing'}
+    - {side: texas, type: infantry, at: [-95.08095, 29.74921], width: 320, depth: 120, facing: 133, id: first-regiment, name: 'Texian 1st Regiment under Burleson, the centre'}
+    - {side: texas, type: artillery, at: [-95.08287, 29.7478], width: 110, depth: 110, facing: 133, id: twin-sisters, name: 'The Twin Sisters, two guns under Hockley'}
+    - {side: texas, type: infantry, at: [-95.08378, 29.74669], width: 160, depth: 120, facing: 133, id: regulars, name: 'Four companies of regulars under Millard, beside the guns'}
+    - {side: texas, type: cavalry, at: [-95.08524, 29.74479], width: 180, depth: 120, facing: 133, id: texian-cavalry, name: 'Texian cavalry under Lamar, 61 men'}
+    - {side: mexico, type: infantry, at: [-95.07187, 29.75083], width: 160, depth: 120, facing: 313, id: chosen-companies, name: 'The three chosen companies, driven from the wood on the Mexican right'}
+    - {side: mexico, type: infantry, at: [-95.07835, 29.7482], width: 380, depth: 120, facing: 313, id: matamoros-battalion, name: 'The Matamoros battalion, the Mexican centre'}
+    - {side: mexico, type: artillery, at: [-95.08121, 29.74645], width: 110, depth: 110, facing: 313, id: mexican-gun, name: 'The one Mexican gun, in the gap of the breastwork'}
+    - {side: mexico, type: cavalry, at: [-95.08102, 29.74357], width: 180, depth: 120, facing: 313, id: mexican-cavalry, name: 'Mexican cavalry, covering the gun on the left'}
+    - {side: mexico, type: infantry, at: [-95.07933, 29.74516], width: 160, depth: 120, facing: 313, id: luelmo-reserve, name: The reserve column under Luelmo}
+    - {side: mexico, type: infantry, at: [-95.07367, 29.74648], width: 300, depth: 120, facing: 313, id: cos-reinforcement, name: 'Cos’s men, 400 to 540 strong, resting with arms stacked; much of the camp asleep'}
+  arrows:
+    - {side: texas, path: [[-95.09064, 29.74981], [-95.08841, 29.74725], [-95.08555, 29.74516]], width: 70, id: texian-cavalry-out, name: 'The Texian cavalry rides out first, before the Mexican left'}
+    - {side: texas, path: [[-95.08299, 29.75631], [-95.08128, 29.75368], [-95.07843, 29.75197], [-95.0758, 29.75032]], width: 80, id: second-regiment-advance, name: Sherman’s regiment advances under cover of the island of timber and takes the wood}
+    - {side: texas, path: [[-95.0861, 29.7534], [-95.08125, 29.74945]], width: 80, id: first-regiment-advance, name: The 1st Regiment crosses the open prairie toward the Mexican centre}
+    - {side: texas, path: [[-95.08242, 29.74743], [-95.08143, 29.74663]], width: 60, id: twin-sisters-fire, name: The Twin Sisters fire on the breastwork from 200 yards, style: fire}
+    - {side: mexico, path: [[-95.07425, 29.75178], [-95.07314, 29.75149], [-95.0724, 29.75126]], width: 60, id: chosen-companies-driven, name: The chosen companies are driven from the wood, style: dashed}
+  clashes:
+    - {at: [-95.07354, 29.75071], size: 160}
+markers: [san-jacinto-the-charge-sherman, san-jacinto-the-charge-seguin, san-jacinto-the-charge-burleson, san-jacinto-the-charge-hockley, san-jacinto-the-charge-lamar, san-jacinto-the-charge-santa-anna]

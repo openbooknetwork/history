@@ -1,0 +1,94 @@
+- id: come-and-take-it
+  title: "Come and Take It"
+  date: "2 October 1835"
+  when: 1835-10-02
+  tells: >-
+    Ugartechea sends troops from Béxar under Castañeda to take back the cannon of Gonzales. The settlers bury it,
+    hold the ferry, gather some 150 men under John Henry Moore, cross the Guadalupe in the night and fire on the
+    Mexican camp at dawn, under the words "come and take it". Castañeda goes back to Béxar without the gun.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11",
+    "020.12", "020.13"]
+  markers: [castaneda-camp, guadalupe-crossing, bexar-ugartechea]
+  battles: [{ id: gonzales-1835, phases: false }]
+- id: goliad-and-the-march-on-bexar
+  title: "Goliad and the March on Béxar"
+  date: "October 1835"
+  when: 1835-10-10
+  tells: >-
+    Cos, Santa Anna's brother-in-law, passes Goliad with about 500 men and enters Béxar. Behind him volunteers,
+    Tejanos among them, storm the presidio at Goliad in the night of 9–10 October and cut Béxar off from the coast.
+    At Gonzales the men elect Austin to lead them, and the army marches west to Salado Creek, east of Béxar. Juan
+    Seguín's Tejanos join it.
+  rests_on: ["020.14", "020.15", "020.16", "020.17", "020.18", "020.19", "020.20", "020.21", "020.22", "020.23"]
+  markers: [presidio-la-bahia, salado-creek, gonzales-army, cos-enters-bexar]
+  battles: []
+- id: concepcion
+  title: "Concepción"
+  date: "28 October 1835"
+  when: 1835-10-28
+  tells: >-
+    Bowie and Fannin, sent from the camp at Mission Espada to find a closer camp, stop in a bend of the San Antonio
+    River by Mission Concepción. Cos's troops attack them in fog at dawn and are driven back after half an hour.
+    Austin wants to push on into Béxar; his officers hold the town too strong, and the siege goes on.
+  rests_on: ["020.24", "020.25", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31"]
+  markers: [mission-concepcion, river-bend-camp, mission-espada]
+  battles: [{ id: concepcion-1835, phases: false }]
+- id: the-consultation
+  title: "The Consultation"
+  date: "November 1835"
+  when: 1835-11-03
+  tells: >-
+    Delegates meet at San Felipe, with none from the Tejano districts. They declare for the constitution of 1824,
+    not yet for independence, set up a provisional government under Henry Smith and name Sam Houston to command an
+    army still to be raised. On the Nueces, Texians from Goliad take the small Fort Lipantitlán on 3 November and
+    beat off its garrison the next day.
+  rests_on: ["020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38"]
+  markers: [lipantitlan, san-patricio, san-felipe-consultation]
+  battles: []
+- id: the-storming-of-bexar
+  title: "The Storming of Béxar"
+  date: "November – December 1835"
+  when: 1835-11-26
+  tells: >-
+    Austin leaves for the United States and Burleson takes the command. The siege drags on, and the Grass Fight
+    takes a pack train that carries fodder, not silver. On 4 December, with the siege about to be raised, Milam calls
+    for men to go into the town. The phase pages tell the storming, from 5 December, house by house, to its end.
+  rests_on: ["020.14", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44", "020.58", "020.59", "020.60"]
+  markers: [main-plaza, alamo, veramendi-house, grass-fight, old-mill]
+  battles: [{ id: bexar-1835, phases: true }]
+- id: bexar-into-the-town
+  title: "Béxar: into the town"
+  date: "5 December 1835"
+  when: 1835-12-05
+  tells: >-
+    Before dawn Neill makes a feint on the Alamo across the river. Two divisions come down from the Old Mill,
+    Milam's by Acequia street and Johnson's by Soledad street, towards the main plaza, whose street entrances are
+    closed by breastworks and guns. Milam's men take the de la Garza house and Johnson's the Veramendi house, a
+    block north of the plaza, and hold them under heavy fire.
+  phase_of: bexar-1835
+  markers: []
+  battles: []
+- id: bexar-house-by-house
+  title: "Béxar: house by house"
+  date: "6 to 8 December 1835"
+  when: 1835-12-06
+  tells: >-
+    Mexican soldiers fire from the roofs through loopholes. The Texians push west towards the military plaza;
+    Karnes breaks into a house with a crowbar, and Milam is killed as he crosses to the Veramendi house, leaving
+    the command to Johnson. The Texians take the Navarro house by the Morelos quarters and fight room by room
+    through the Zambrano Row, both sides breaking through the same walls.
+  phase_of: bexar-1835
+  markers: []
+  battles: []
+- id: bexar-the-priests-house
+  title: "Béxar: the priest's house"
+  date: "8 to 10 December 1835"
+  when: 1835-12-08
+  tells: >-
+    Ugartechea's column slips in with convicts and no food. In the night about a hundred Texians seize the
+    priest's house on the main plaza, and Condelle's men throw them back three times. The garrison falls back
+    into the Alamo, where some 175 horsemen ride off for the Rio Grande. Cos sends Sánchez Navarro under a white
+    flag, and the terms let the garrison leave Texas; the sources part by a day on when.
+  phase_of: bexar-1835
+  markers: []
+  battles: []

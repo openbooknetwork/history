@@ -1,0 +1,121 @@
+# Markers that pages switch on by id. lnglat is [longitude, latitude].
+# One id has one note: a place marked again on another page takes an id of its own. Each section's cartographer
+# writes and changes only its own block.
+# --- 010 mexican-texas, 1821–1835: written by cartographer-010 ---
+bexar-1821:
+  lnglat: [-98.494, 29.425]
+  icon: landmark
+  color: mexico
+  label: "Béxar"
+  note: "Chief town of Texas, held by Mexico from 1821"
+goliad-1821:
+  lnglat: [-97.383, 28.648]
+  icon: castle
+  color: mexico
+  label: "Goliad"
+  note: "La Bahía, the second settled place of Texas, 1821"
+nacogdoches-1823:
+  lnglat: [-94.655, 31.603]
+  icon: house
+  color: mexico
+  label: "Nacogdoches"
+  note: "Abandoned in 1820, settled again by 1823"
+saltillo-1824:
+  lnglat: [-101.0, 25.423]
+  icon: congress
+  color: coahuila-texas
+  label: "Saltillo"
+  note: "Congress of Coahuila and Texas meets, August 1824"
+san-felipe-1824:
+  lnglat: [-96.1, 29.803]
+  icon: house
+  color: coahuila-texas
+  label: "San Felipe"
+  note: "Capital of Austin's colony, founded July 1824"
+  image: austin-map-of-texas
+gonzales-1825:
+  lnglat: [-97.452, 29.502]
+  icon: house
+  color: coahuila-texas
+  label: "Gonzales"
+  note: "Chief town of DeWitt's colony, from 1825"
+victoria-1825:
+  lnglat: [-97.004, 28.805]
+  icon: house
+  color: coahuila-texas
+  label: "Victoria"
+  note: "Martín de León's town on the Guadalupe, from 1825"
+nacogdoches-1834:
+  lnglat: [-94.655, 31.603]
+  icon: landmark
+  color: coahuila-texas
+  label: "Nacogdoches"
+  note: "Its department holds 9,000 settlers, 1834"
+anahuac-1832:
+  lnglat: [-94.683, 29.765]
+  icon: anchor
+  color: mexico
+  label: "Anahuac"
+  note: "Settlers besiege the customs post, June 1832"
+  rank: 2
+velasco-1832:
+  lnglat: [-95.31, 28.945]
+  icon: castle
+  color: mexico
+  label: "Velasco"
+  note: "Settlers take the fort, 26 June 1832"
+  rank: 2
+brazoria-1832:
+  lnglat: [-95.569, 29.044]
+  icon: flag
+  color: coahuila-texas
+  label: "Brazoria"
+  note: "Settlers march from here on Anahuac, 4 June 1832"
+  rank: 1
+nacogdoches-1832:
+  lnglat: [-94.655, 31.603]
+  icon: swords
+  color: coahuila-texas
+  label: "Nacogdoches"
+  note: "Settlers drive Piedras's garrison out, 2 August 1832"
+  rank: 2
+san-felipe-1833:
+  lnglat: [-96.1, 29.803]
+  icon: scroll
+  color: coahuila-texas
+  label: "San Felipe"
+  note: "Convention sends Austin to Mexico City, April 1833"
+  rank: 1
+saltillo-1834:
+  lnglat: [-101.0, 25.423]
+  icon: flag
+  color: coahuila-texas
+  label: "Saltillo"
+  note: "Austin is arrested on his way home, January 1834"
+mexico-city-1834:
+  lnglat: [-99.133, 19.433]
+  icon: landmark
+  color: mexico
+  label: "Mexico City"
+  note: "Austin is held here, 1834 to July 1835"
+zacatecas-1835:
+  lnglat: [-102.573, 22.77]
+  icon: swords
+  color: mexico
+  label: "Zacatecas"
+  note: "Santa Anna crushes the state's militia, May 1835"
+anahuac-1835:
+  lnglat: [-94.683, 29.765]
+  icon: flag
+  color: mexico
+  label: "Anahuac"
+  note: "Travis forces Tenorio's garrison out, 30 June 1835"
+  rank: 2
+copano-1835:
+  lnglat: [-97.105, 28.13]
+  icon: ship
+  color: mexico
+  label: "Copano"
+  note: "General Cos lands with troops, September 1835"
+  image: martin-perfecto-de-cos
+# --- end 010 ---

@@ -1,0 +1,165 @@
+id: alamo-1836
+name: Battle of the Alamo
+date: "6 March 1836"
+sources:
+  - file: .references/archive.org-download-mexicansideoftex0000anto-mexicansideoftex0000anto-djvu.txt.txt
+    gives: "the four columns and the reserve, the force of 1,400, the first rush, Duque's fall, the reserve sent in,
+      the north side gained, the rooms and the guns turned on them, the fight at the south entrance, the dead
+      (Martínez Caro, in Castañeda)"
+    claims: ["030.37", "030.38", "030.40", "030.41", "030.42", "030.43", "030.44", "030.48", "030.49", "030.50"]
+  - file: .references/archive.org-download-nmexstatestexas01bancroft-nmexstatestexas01bancroft-djvu.txt.txt
+    gives: "the four columns and their commanders, the cavalry posted against escape, Duque at the north wall, the
+      columns massing north, Travis at the north-west gun, Amador, Morales at the stockade, the long barrack and the
+      church, the dead (Bancroft, vol. 2, ch. X)"
+    claims: ["030.36", "030.37", "030.38", "030.39", "030.41", "030.42", "030.43", "030.44", "030.46", "030.47",
+      "030.49"]
+  - file: .references/archive.org-download-unitedstatesmexi01riveuoft-unitedstatesmexi01riveuoft-djvu.txt.txt
+    gives: "three points of attack, Travis's body near the north-west corner, the fall back to the convent and the
+      church, Bowie in bed, the church last (Rives, vol. 1, ch. XIII)"
+    claims: ["030.36", "030.37", "030.38", "030.39", "030.42", "030.44", "030.46", "030.49"]
+  - file: .references/archive.org-download-laguerradetejas-La-20guerra-20de-20Tejas-20-djvu.txt.txt
+    gives: "the four columns, the hour, Bowie's death, the Texian dead and the Mexican loss by rank (Sánchez
+      Navarro)"
+    claims: ["030.37", "030.46", "030.47", "030.49", "030.50"]
+  - file: .references/archive.org-download-memoriasparalah00almogoog-memoriasparalah00almogoog-djvu.txt.txt
+    gives: "the shouts that woke the garrison and the reserve sent in (Filisola, Memorias)"
+    claims: ["030.40", "030.41", "030.50"]
+  - file: .wikipedia/Battle_of_the_Alamo.wiki
+    gives: "where each column struck, the cavalry and the reserve, Duque's wound, Cos veering north under fire from
+      the west wall, the 18-pounder of the south-west corner, the guns turned on the barracks, the flight towards
+      the river and the east prairie"
+    claims: ["030.38", "030.39", "030.40", "030.41", "030.43", "030.44", "030.45", "030.49", "030.50"]
+  - file: .wikipedia/Batalla_de_El_Álamo.wiki
+    gives: "the defenders who could not reach the buildings, killed by the cavalry"
+    claims: ["030.45"]
+  - file: .references/archive.org-download-texascontestofci01garr-texascontestofci01garr-djvu.txt.txt
+    gives: "the dates of the siege, three points of attack, no man left alive (Garrison)"
+    claims: ["030.36", "030.37", "030.48", "030.50"]
+  - file: .references/thealamo.org-remember-battle-and-revolution.txt
+    gives: "the length of the fight (the Alamo Trust)"
+    claims: ["030.47"]
+ground:
+  field: >-
+    The walled enclosure of the old mission of the Alamo, across the San Antonio River from Béxar, which lies to
+    its west: men fleeing west from the west wall run towards the river (030.45). The enclosure has a north wall
+    with a repaired breach and a gun at its north-west corner (030.39, 030.42), a west wall (030.39), an east wall
+    (030.39) and, on the south, a stockade and a low parapet by the church (030.39, 030.43), with the great
+    18-pounder at the south-west corner (030.43). Inside stand the long barrack and the church (030.44). The
+    river is drawn from battles/alamo-1836-ground.geojson (OpenStreetMap); no line of either side rests on it.
+  facing: >-
+    The garrison faces outward from all four walls. The columns face the walls from outside: Cos the north-west
+    corner and the west wall, Duque the north wall, Romero the east wall and Morales the stockade on the south
+    (030.39); the cavalry rings the fort to cut off escape (030.37).
+  front: >-
+    unknown: no claim gives the length of the walls or the size of the enclosure.
+  basis: sourced
+sides:                         # each side round the fort, from the south-west corner by the west and north
+  - name: Mexico
+    family: mexico
+    units:
+      - { id: cos, type: infantry, commander: Martín Perfecto de Cos, strength: unknown, claim: "030.39" }
+      - { id: duque, type: infantry, commander: Francisco Duque, strength: unknown, claim: "030.39" }
+      - { id: reserve, type: infantry, commander: Antonio López de Santa Anna,
+          strength: "Wikipedia (after Edmondson): 400", claim: "030.38" }
+      - { id: romero, type: infantry, commander: José María Romero, strength: unknown, claim: "030.39" }
+      - { id: morales, type: infantry, commander: Juan Morales, strength: unknown, claim: "030.39" }
+      - { id: cavalry, type: cavalry, strength: "Wikipedia (after Edmondson): 500", claim: "030.38" }
+  - name: Texas
+    family: texas
+    units:
+      - { id: southwest-battery, type: artillery, strength: unknown, claim: "030.43" }
+      - { id: west-wall, type: infantry, strength: unknown, claim: "030.41" }
+      - { id: north-battery, type: artillery, commander: William B. Travis, strength: unknown, claim: "030.42" }
+      - { id: east-wall, type: infantry, strength: unknown, claim: "030.41" }
+      - { id: church, type: infantry, strength: unknown, claim: "030.46" }
+      - { id: stockade, type: infantry, strength: unknown, claim: "030.43" }
+phases:
+  - page: alamo-the-first-rush
+    title: "The first rush"
+    opens: >-
+      Before dawn the four columns stand outside the walls, one to a side: Cos before the north-west corner, Duque
+      before the north wall, Romero before the east wall and Morales before the stockade on the south (030.39).
+      The cavalry is posted round the fort (030.37), and the reserve stands back from the north side (where:
+      reconstruction, from the phase after it, when it is sent in there). The garrison holds its posts on the
+      walls: the north battery with Travis, the west and east walls, the 18-pounder of the south-west corner, the
+      stockade, and the church.
+    moves:
+      - { unit: cos, does: closes in silence on the north-west corner and the west wall, basis: sourced,
+          claim: "030.39" }
+      - { unit: duque, does: closes in silence on the repaired breach of the north wall, basis: sourced,
+          claim: "030.39" }
+      - { unit: romero, does: closes in silence on the east wall, basis: sourced, claim: "030.39" }
+      - { unit: morales, does: closes in silence on the stockade and low parapet by the church, basis: sourced,
+          claim: "030.39" }
+      - { unit: north-battery, does: "woken by shouts from one column, fires into the columns", basis: sourced,
+          claim: "030.40" }
+      - { unit: duque, does: "is torn by the guns; Duque falls wounded and the column wavers", basis: sourced,
+          claim: "030.40" }
+    decides: "The surprise is lost and the first rush is stopped at the walls."
+  - page: alamo-the-columns-mass
+    title: "The columns mass"
+    opens: >-
+      The columns stand at the foot of the walls on all four sides, held there; Duque's column wavers below the
+      north wall (030.40, 030.41). The reserve and the cavalry stand where the first phase left them.
+    moves:
+      - { unit: west-wall, does: fires on Cos's column from the west wall, basis: sourced, claim: "030.41" }
+      - { unit: cos, does: swings north from the west wall and masses with Duque's column, basis: sourced,
+          claim: "030.41" }
+      - { unit: romero, does: swings north from the east wall and masses with Duque's column, basis: sourced,
+          claim: "030.41" }
+      - { unit: reserve, does: is sent in by Santa Anna against the north side, basis: sourced, claim: "030.41" }
+    decides: "Three columns and the reserve stand in one mass below the north wall."
+  - page: alamo-over-the-north-wall
+    title: "Over the north wall"
+    opens: >-
+      Cos, Duque, Romero and the reserve are massed below the north wall; Morales still stands before the stockade
+      on the south (030.41, 030.43).
+    moves:
+      - { unit: duque, does: "with the massed columns and the reserve, led by Amador, goes over the north wall",
+          basis: sourced, claim: "030.42" }
+      - { unit: north-battery, does: "loses its guns; Travis is killed at the gun of the north or north-west battery", basis: sourced,
+          claim: "030.42" }
+      - { unit: morales, does: breaks in through the stockade, basis: sourced, claim: "030.43" }
+      - { unit: southwest-battery, does: is overrun and loses the 18-pounder to Morales's men, basis: sourced,
+          claim: "030.43" }
+    decides: "The Mexicans are inside the walls on the north and on the south, and hold the guns of both."
+  - page: alamo-the-barracks
+    title: "The barracks"
+    opens: >-
+      The Mexicans hold the north wall and the south-west corner and pour into the enclosure (030.42, 030.43). The
+      defenders still stand on the west and east walls and at the stockade; the church holds.
+    moves:
+      - { unit: west-wall, does: falls back into the rooms of the long barrack, basis: sourced, claim: "030.44" }
+      - { unit: east-wall, does: falls back into the rooms of the long barrack, basis: sourced, claim: "030.44" }
+      - { unit: stockade, does: falls back into the church, basis: sourced, claim: "030.44" }
+      - { unit: duque, does: "turns the captured guns on the doors and takes the rooms one by one",
+          basis: sourced, claim: "030.44" }
+      - { unit: west-wall, does: "those who cannot reach the buildings run west towards the river",
+          basis: sourced, claim: "030.45" }
+      - { unit: east-wall, does: "those who cannot reach the buildings run east across the prairie",
+          basis: sourced, claim: "030.45" }
+      - { unit: cavalry, does: "cuts down the men who run, west and east of the fort", basis: sourced,
+          claim: "030.45" }
+    decides: "The outer walls are lost, and the defenders left alive are shut in the long barrack and the church."
+  - page: alamo-the-church
+    title: "The church"
+    opens: >-
+      The Mexicans hold the enclosure and the outer walls; the last defenders hold the church and rooms of the long
+      barrack (030.44).
+    moves:
+      - { unit: duque, does: "takes the last rooms of the long barrack, where Bowie, sick in bed, is killed",
+          basis: sourced, claim: "030.46" }
+      - { unit: church, does: holds out last and is killed to a man, basis: sourced, claim: "030.46" }
+    decides: "The Alamo is taken and none of its garrison is left alive."
+card:
+  site: the Alamo, across the San Antonio River from Béxar
+  sides:
+    - { name: Mexico, family: mexico, commanders: [Antonio López de Santa Anna, Martín Perfecto de Cos],
+        strength: "Martínez Caro: 1,400 by the order of 5 March. Bancroft: about 2,500. Rives: 2,000 to 2,400",
+        casualties: "Santa Anna: 70 killed, about 300 wounded. Martínez Caro: 300 killed, over 100 of the wounded
+          dead later. Sánchez Navarro: 11 officers and 110 men killed,
+          19 officers and 247 men wounded" }
+    - { name: Texas, family: texas, commanders: [William B. Travis, James Bowie],
+        strength: "Martínez Caro: 183. Rives: 188",
+        casualties: "All killed. Ruiz (in Bancroft): 182 bodies burned. Sánchez Navarro: 257" }
+  outcome: Mexican victory; the garrison killed to a man

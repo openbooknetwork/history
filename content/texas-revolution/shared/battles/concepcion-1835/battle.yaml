@@ -1,0 +1,21 @@
+lnglat: [-98.4975, 29.39]
+name: "Battle of Concepción"
+date: "28 October 1835"
+result: "Texian victory; the Mexicans fall back to Béxar and lose a gun"
+source: https://en.wikipedia.org/wiki/Battle_of_Concepción
+images: [james-bowie-portrait]
+default_language: en
+families:
+  texas: { color: "#b03a2e", color_dark: "#ff7a6b" }
+  mexico: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Texians"
+    color: texas
+    commanders: ["James Bowie", "James W. Fannin"]
+    strength: "Yoakum: 90; Filisola and Garrison: about 100"
+    casualties: "One killed, Richard Andrews (Yoakum)"
+  - name: "Mexico"
+    color: mexico
+    commanders: ["José María Mendoza", "Rafael Ugartechea"]
+    strength: "Yoakum: about 400; Filisola: cavalry and 50 Morelos infantry with a four-pounder"
+    casualties: "Filisola: 13 killed and 35 wounded; Yoakum: about 60 killed; Bowie, in Bancroft: 67 killed"

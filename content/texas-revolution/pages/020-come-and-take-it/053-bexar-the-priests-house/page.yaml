@@ -1,0 +1,36 @@
+# Written by content/texas-revolution/.plans/bexar-1835.mjs. Change it there and run it again.
+title: "Béxar: the priest’s house"
+date: "8 to 10 December 1835"
+when: 1835-12-08
+zones: []
+routes: []
+sources:
+  - "H. Yoakum, History of Texas, vol. 2 (1855), ch. I."
+  - "V. Filisola, Memorias para la historia de la guerra de Tejas, vol. 2 (1849)."
+  - "J. J. Sánchez Navarro, La guerra de Tejas: memorias de un soldado, 1960 edition."
+  - "G. P. Garrison, Texas: A Contest of Civilizations (1903), ch. XVII."
+  - "H. H. Bancroft, History of the North Mexican States and Texas, vol. 2 (1889), ch. IX."
+bbox: [-98.49968, 29.41925, -98.4838, 29.43318]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[-98.48148, 29.445], [-98.48165, 29.44184], [-98.4824, 29.44077], [-98.48169, 29.4399], [-98.48206, 29.43846], [-98.48092, 29.43707], [-98.48105, 29.43606], [-98.48306, 29.43568], [-98.48433, 29.43362], [-98.48629, 29.43308], [-98.48846, 29.43133], [-98.4911, 29.4309], [-98.49288, 29.43007], [-98.49174, 29.42831], [-98.49267, 29.42715], [-98.4921, 29.42649], [-98.49276, 29.42364], [-98.49229, 29.4197], [-98.49267, 29.41821], [-98.49456, 29.415]], width: 30, id: san-antonio-river, name: The San Antonio River}
+  units:
+    - {side: texas, type: infantry, at: [-98.49308, 29.43101], width: 130, depth: 90, facing: 180, id: burleson-camp, name: 'Burleson’s camp at the Old Mill: the rest of an army of about 700 on 3 December (Cooke, in Barker)'}
+    - {side: mexico, type: infantry, at: [-98.48611, 29.42601], width: 120, depth: 80, facing: 270, id: alamo-garrison, name: 'The Alamo, held by Cos’s garrison: about 800 in all before Ugartechea came (Yoakum), some 300 defenders (Sánchez Navarro)'}
+    - {side: texas, type: infantry, at: [-98.49306, 29.42599], width: 80, depth: 50, facing: 180, id: johnson-division, name: 'Johnson’s division in the Veramendi house: the second of two divisions of 301 men (Yoakum), with Benavides’s Tejano company'}
+    - {side: texas, type: infantry, at: [-98.49483, 29.42568], width: 170, depth: 50, facing: 180, id: milam-division, name: 'Milam’s old division, now under Johnson, holding the houses from the de la Garza house to the Zambrano Row'}
+    - {side: texas, type: infantry, at: [-98.4936, 29.42509], width: 70, depth: 40, facing: 180, id: johnson-division, name: 'A party of about a hundred Texians from the de la Garza house, in the priest’s house on the north side of the plaza'}
+    - {side: mexico, type: infantry, at: [-98.48741, 29.42601], width: 90, depth: 50, facing: 270, id: morelos-battalion, name: 'The Morelos battalion under Condelle, fallen back into the Alamo'}
+    - {side: mexico, type: infantry, at: [-98.48611, 29.42721], width: 90, depth: 60, facing: 270, id: ugartechea-column, name: 'Ugartechea’s column from Laredo, crowded into the Alamo: 500 convicts and 100 regulars (Yoakum), or some 600 by Filisola'}
+    - {side: mexico, type: cavalry, at: [-98.48834, 29.42061], width: 100, depth: 60, facing: 200, id: presidial-cavalry, name: 'Four presidial companies, about 175 mounted men under Galán and Barragán, riding off for the Rio Grande'}
+  arrows:
+    - {side: mexico, path: [[-98.49865, 29.41998], [-98.4971, 29.42224], [-98.49576, 29.42414]], width: 35, id: ugartechea-entry, name: Ugartechea’s column slips into the town from the road to Laredo}
+    - {side: texas, path: [[-98.49401, 29.42577], [-98.4937, 29.4255], [-98.4936, 29.4253]], width: 30, id: priests-house-attack, name: About a hundred Texians seize the priest’s house}
+    - {side: mexico, path: [[-98.4937, 29.4245], [-98.49061, 29.42504], [-98.48792, 29.42586]], width: 35, id: morelos-fall-back, name: The garrison falls back from the town across the river into the Alamo, style: dashed}
+    - {side: mexico, path: [[-98.48586, 29.42568], [-98.48669, 29.42314], [-98.48813, 29.42106]], width: 35, id: presidial-ride-off, name: The presidial companies ride off for the Rio Grande, style: dashed}
+    - {side: mexico, path: [[-98.48669, 29.42658], [-98.48957, 29.42712], [-98.49298, 29.42672]], width: 25, id: flag-of-truce, name: Sánchez Navarro goes under a white flag to treat with Burleson}
+    - {side: texas, path: [[-98.49329, 29.43056], [-98.49339, 29.42884], [-98.4936, 29.42721]], width: 25, id: burleson-to-town, name: Burleson comes into the town to treat}
+  clashes:
+    - {at: [-98.4936, 29.42473], size: 60}
+markers: [bexar-the-priests-house-johnson, bexar-the-priests-house-burleson, bexar-the-priests-house-condelle, bexar-the-priests-house-cos, bexar-the-priests-house-ugartechea, bexar-the-priests-house-galan]

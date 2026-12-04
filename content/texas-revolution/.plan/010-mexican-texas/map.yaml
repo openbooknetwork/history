@@ -1,0 +1,135 @@
+# map.yaml of 010 mexican-texas: the cartographer and the map auditor read it. By page id.
+# No route: the settlers' marches of 1832 and 1835 have no family in the map design for 010 (texas serves 020
+# on), and Cos's march from the coast to Béxar falls in October 1835, on 020.
+mexican-texas:
+  bbox: [-103.5, 24.8, -93.0, 34.2]
+  zones: [mexico-1821, united-states-1821, coahuila-and-texas, comancheria]
+  markers:
+    bexar-1821:
+      name: Béxar
+      what: "the chief town of Texas, one of its two settled places, 1821"
+      basis: sourced
+      why: "Barker names San Antonio and La Bahía as the two settled places of 1821 (010.3); the town is today's San Antonio."
+    goliad-1821:
+      name: Goliad
+      what: "La Bahía, the second settled place of Texas, 1821"
+      basis: sourced
+      why: "Barker, 010.3; the town is today's Goliad."
+    nacogdoches-1823:
+      name: Nacogdoches
+      what: "abandoned in 1820, it sends a member to the province's committee by 1823"
+      basis: sourced
+      why: "Barker and Mexican_Texas.wiki, 010.3; the town is today's Nacogdoches."
+    saltillo-1824:
+      name: Saltillo
+      what: "capital of Coahuila and Texas, its congress meets in August 1824"
+      basis: sourced
+      why: "Garrison and Yoakum, 010.7; the town is today's Saltillo."
+  unmarked:
+    Mexico City: "Iturbide's army enters it in 1821, a clause of the text; it lies outside the frame."
+    Monclova: "the capital moves there in 1833, after this page's years: a clause, with no event of its own here."
+    Coahuila: "the zone coahuila-and-texas shows it by name."
+the-colonies:
+  bbox: [-99.6, 27.6, -93.3, 32.4]
+  zones: [mexico-1821, united-states-1821, coahuila-and-texas, comancheria]
+  markers:
+    san-felipe-1824:
+      name: San Felipe
+      what: "capital of Austin's colony, founded on the Brazos in 1824"
+      basis: sourced
+      why: "Barker, Bancroft, Rives, 010.42: at the lower Atascosito crossing of the Brazos, today's San Felipe."
+    gonzales-1825:
+      name: Gonzales
+      what: "chief town of DeWitt's colony, from 1825"
+      basis: sourced
+      why: "Garrison, 010.11; today's Gonzales on the Guadalupe."
+    victoria-1825:
+      name: Victoria
+      what: "Martín de León's town on the Guadalupe, from 1825"
+      basis: sourced
+      why: "Bancroft and Garrison, 010.11; today's Victoria."
+    nacogdoches-1834:
+      name: Nacogdoches
+      what: "the eastern department, 9,000 settlers by Almonte's count of 1834"
+      basis: sourced
+      why: "Bancroft after Almonte, 010.5; the town stands for its department."
+  unmarked:
+    Béxar: "named only for its department's count in 1834; marked on mexican-texas."
+    Brazos: "the river the colony took root on: the map shows it, and the marker of San Felipe stands on it."
+    Guadalupe: "a river: the markers of Gonzales and Victoria stand on it."
+closing-the-border:
+  bbox: [-96.9, 28.6, -93.6, 32.0]
+  zones: [mexico-1821, united-states-1821, coahuila-and-texas, comancheria]
+  markers:
+    anahuac-1832:
+      name: Anahuac
+      what: "customs post on Galveston Bay, besieged by settlers in June 1832"
+      basis: sourced
+      why: "Mexican_Texas.wiki and Rives, 010.19 and 010.20; today's Anahuac."
+      rank: 2
+    velasco-1832:
+      name: Velasco
+      what: "fort at the mouth of the Brazos, taken by settlers in June 1832"
+      basis: sourced
+      why: "Barker, 010.19 and 010.21: at the mouth of the Brazos, today's Freeport."
+      rank: 2
+    brazoria-1832:
+      name: Brazoria
+      what: "the settlers march from here on Anahuac, 4 June 1832"
+      basis: sourced
+      why: "Barker, 010.20; today's Brazoria."
+      rank: 1
+    nacogdoches-1832:
+      name: Nacogdoches
+      what: "settlers drive Piedras's garrison out, 2 August 1832"
+      basis: sourced
+      why: "Bancroft and Yoakum, 010.25."
+      rank: 2
+  unmarked:
+    Turtle Bayou: "the settlers' camp where they declare for Santa Anna: a clause, near Anahuac."
+    Angelina River: "Piedras is ambushed at its crossing after leaving Nacogdoches: a clause; the site is not given."
+    Matamoros: "where the garrison of Velasco is shipped: outside the frame."
+the-end-of-the-federation:
+  bbox: [-104.0, 18.8, -93.5, 30.8]
+  zones: [mexico-1821, united-states-1821, coahuila-and-texas, comancheria]
+  markers:
+    san-felipe-1833:
+      name: San Felipe
+      what: "the convention of April 1833 sends Austin to Mexico City"
+      basis: sourced
+      why: "Yoakum and Barker, 010.42 and 010.28."
+      rank: 1
+    saltillo-1834:
+      name: Saltillo
+      what: "Austin arrested on his way home, January 1834 by most accounts"
+      basis: sourced
+      why: "Barker and Bancroft, 010.29 and 010.30."
+    mexico-city-1834:
+      name: Mexico City
+      what: "Austin held here, 1834 to July 1835"
+      basis: sourced
+      why: "Barker, 010.29 and 010.31."
+    zacatecas-1835:
+      name: Zacatecas
+      what: "Santa Anna crushes the state's militia, May 1835"
+      basis: sourced
+      why: "Bancroft, 010.34: the battle was fought near Guadalupe, outside the city; the marker stands for both."
+    anahuac-1835:
+      name: Anahuac
+      what: "Travis forces Tenorio's garrison out, 30 June 1835"
+      basis: sourced
+      why: "Barker, Rives and Garrison, 010.38."
+      rank: 2
+    copano-1835:
+      name: Copano
+      what: "General Cos lands with troops, September 1835, by most accounts"
+      basis: sourced
+      why: "Texas_Revolution.wiki and Barker, 010.41; Bancroft has Matagorda, which the text gives as the other account."
+  unmarked:
+    Béxar: "Juan Seguín's town meeting and Cos's goal: clauses; the march to it falls on 020."
+    Monclova: "the state capital whose legislature adjourns in May 1835: a clause."
+    Guadalupe (Zacatecas): "the field of the battle, next to Zacatecas: the marker of Zacatecas stands for it."
+    Veracruz: "Austin sails from it in July 1835: a clause."
+    Velasco: "Austin lands there on 1 September 1835: a clause; marked for 1832 on closing-the-border."
+    Matagorda: "Bancroft's landing place for Cos: a clause, as the other account."
+    Harrisburg: "some of Travis's men came from it: a clause."

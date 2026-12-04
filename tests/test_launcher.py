@@ -290,6 +290,24 @@ def test_the_rounds_are_those_of_the_sessions_own_workflow(local):
     assert (line["workflow"], line["rounds"]) == ("build-a-story-1", ["build-a-story-1/check-texts-1/review-7"])
 
 
+@pytest.mark.parametrize("answer", [{"error": "session s-1 is not open"}, "no such session"])
+def test_a_session_that_gives_no_roster_ends_the_launcher(local, capsys, answer):
+    # the overseer ended the session while the launcher ran: Winslow answers with no task
+    one = a_launcher(roster=[answer])
+    assert asyncio.run(one.round()) is False
+    assert not one.agents
+    assert "session s-1 gives no roster" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("name", ["pre_plan", "pre-plan"])
+def test_a_workflow_is_found_by_its_folder_name_or_by_winslows(local, name):
+    # Winslow writes `pre-plan` in the manifest; the workflow's folder is `pre_plan`
+    manifest(local.path, "s-1", "pre-plan", "a-story", "pre-plan-a-story-1")
+    one = a_launcher()
+    one.workflow = name
+    assert one.namespace() == "pre-plan-a-story-1"
+
+
 @pytest.mark.parametrize("workflow, story", [("plan", "a-story"), ("build", "b-story"), (None, None)])
 def test_with_no_manifest_of_the_session_the_rounds_are_unknown(local, workflow, story):
     # the manifest is of another workflow or story, or there is none: no folder is guessed

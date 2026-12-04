@@ -165,7 +165,10 @@ class Launcher:
             except (OSError, ValueError):
                 return None
             values = manifest.get("workflow_values") or {}
-            if manifest.get("workflow_class") == self.workflow and values.get("story") == self.story:
+            # Winslow names a workflow with hyphens, `pre-plan`, where its folder has an underscore, `pre_plan`:
+            # either spelling starts it
+            same = str(manifest.get("workflow_class")).replace("_", "-") == self.workflow.replace("_", "-")
+            if same and values.get("story") == self.story:
                 self.folder = manifest.get("workflow_namespace")
         return self.folder
 
@@ -262,8 +265,15 @@ class Launcher:
 
     async def round(self):
         """One round. Returns False when nothing is left to do."""
-        roster = [json.loads(part.text) for part in (await self.call("roster", session_id=self.session)).content]
-        tasks = {t["key"]: t for t in roster}
+        answer = (await self.call("roster", session_id=self.session)).content
+        try:
+            roster = [json.loads(part.text) for part in answer]
+            tasks = {t["key"]: t for t in roster}
+        except (ValueError, KeyError, TypeError):
+            # no roster: the session is not open, as when its overseer ended it while the launcher ran
+            said = " ".join(str(getattr(part, "text", part)) for part in answer)[:300]
+            print(f"session {self.session} gives no roster, so the launcher ends: {said}", flush=True)
+            return False
         outcomes = await self.batch("check_tasks", list(tasks))
         checked = now()
         failed = [key for key, o in outcomes.items() if o["status"] == "FAILED"]

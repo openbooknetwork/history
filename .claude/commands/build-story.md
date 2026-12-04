@@ -1,20 +1,24 @@
 ---
-description: Build a story with the pipeline, as its overseer. Local by default, with the user at the terminal; "cloud" runs unattended to a pull request
-argument-hint: <story id> [local|cloud] [first workflow] [last workflow]
+description: Build a story with the pipeline, as its overseer. Local by default, with the user at the terminal; "away" runs on this machine with the overseer ruling; "cloud" runs unattended to a pull request
+argument-hint: <story id> [local|away|cloud] [first workflow] [last workflow]
 arguments: [story, mode, first, last]
 disable-model-invocation: true
 ---
 
 Build the story `$story` with this repo's pipeline. The arguments as typed: $ARGUMENTS
 
-- `local` or `cloud` says where this runs. With neither word it is **local**, and a workflow's name in that place
-  is the first workflow.
+- `local`, `away` or `cloud` says where this runs and who rules. With none of these words it is **local**, and a
+  workflow's name in that place is the first workflow.
 - The workflows are `outline`, `pre-plan`, `plan` and `build`, in that order. With no first workflow, start at
   `outline`: a workflow whose work is done ends at once.
 - The last workflow: stop after it and report. With none it is `build`.
 
-You are the overseer. Read agents/overseer.md whole, and follow it. In both modes:
+You are the overseer. Read agents/overseer.md whole, and follow it. In every mode:
 
+- **Winslow is reached in two ways only.** You run `launcher.py`, and the agents it starts use the
+  `mcp__winslow__*` tools. Write no client or script of your own that talks to the Winslow server, and start no
+  agent of a workflow by hand. A task is done when its Winslow check says so, and never because you judge it so:
+  where the launcher leaves a task, read its message and put right what stops it.
 - **Run.** Start the Winslow server in the background, then run the launcher for each workflow in turn, as "The
   run" in agents/overseer.md says. Run the launcher in the background, with its output in a file, and read the
   file's last lines when it ends.
@@ -52,6 +56,22 @@ ask: run the workflows.
 Commits are the user's. At each stop, and as each workflow ends, give the user one commit command that names the
 paths of what changed. Do not push and open no pull request. When the story passes `story`, tell the user how to
 read the story with `npm run dev`.
+
+## Away
+
+This machine, and nobody at the terminal: the rulings are yours. Read "Rulings" in agents/cloud.md and rule as it
+says, on the careful side, at every point where "Local" stops for the user. Stop for nothing but a task the
+launcher leaves that you cannot clear.
+
+- Give the launcher `--note "The user is away: the overseer's rulings are yours, as agents/cloud.md says."`.
+- Where `content/$story/.plan/brief.md` is missing, write the brief yourself as its task's file and
+  agents/outline.md say, from the story's id and anything the user typed with it, and `story.yaml` with it.
+- Write each ruling where its task's file says, and into `decisions.md` as `away ruling: <what> — <reason>`, so
+  the user reads them in one place.
+- The rest of agents/cloud.md does not apply: no branch, no commit, no push and no pull request. Commits are the
+  user's. Leave the work in the working folder.
+- End with the report of every mode, then the `away ruling` lines, and one commit command that names the paths of
+  what changed.
 
 ## Cloud
 

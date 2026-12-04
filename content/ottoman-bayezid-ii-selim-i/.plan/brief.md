@@ -41,7 +41,8 @@ Ismail's rise from 1501, its first page shows that state at the page's own date.
 - Otranto is given up in September 1481; Gedik Ahmed Pasha, who took it, is put to death in 1482
 - Cem comes back in 1482 with Kasım of Karaman, fails before Konya and Ankara, and sails to Rhodes in July; the
   Knights promise him passage and keep him, and the sultan pays them each year to do so
-- Herzegovina taken in 1483; the last of Karaman's rule in the Taurus
+- Herzegovina's last stronghold, Herceg Novi, taken in 1482, which ends the duchy; the last of Karaman's rule in
+  the Taurus
 
 **Battles:** Yenişehir (card)
 
@@ -52,14 +53,18 @@ Ismail's rise from 1501, its first page shows that state at the page's own date.
 **Tells:**
 - The campaign of 1484 against Stephen of Moldavia: Kilia and Akkerman fall, the Black Sea has no port left
   outside the sultan's reach, and the Crimean khan rides with the army
+- Stephen strikes back: Cătlăbuga, November 1485, where he beats an Ottoman force after Kilia
 - The frontier with the Mamluks: Dulkadir and Ramazan between two states; the war opens in Cilicia in 1485, and
-  Adana and Tarsus change hands
+  Adana and Tarsus change hands; two Ottoman defeats before Adana in February and March 1486, in the second of
+  which Hersekzade Ahmed Pasha is taken prisoner
 - Ağa Çayırı, August 1488: the Mamluks beat the Ottoman army near Adana; the war goes on with no decision
 - Cem moved through France, then handed to Pope Innocent VIII in 1489; what he costs the sultan, and what the
   sultan cannot risk while he lives
 - Peace in 1491, with the border where it was
 
-**Battles:** Kilia and Akkerman (card), Ağa Çayırı (card; phase pages if the sources give positions)
+**Battles:** Kilia and Akkerman (card), Ağa Çayırı (card). Ağa Çayırı has no phase pages: its positions are
+found only in a Wikipedia article that rests on a book not read. Cătlăbuga and the fights before Adana are told
+in the text, with no card.
 
 **Pages:** 7
 
@@ -116,6 +121,7 @@ Ismail's rise from 1501, its first page shows that state at the page's own date.
   farthest away, known for his raids into Georgia
 - Selim crosses the Black Sea to Caffa, where his son Süleyman governs, and marches on Edirne to ask for a
   province in Europe; Çorlu, August 1511, where his father's army beats him and he escapes by sea
+- Ahmed makes war in Anatolia in 1512: he takes Konya and fights his nephew Mehmed
 - The Janissaries will not have Ahmed in the capital; Selim is called, and Bayezid gives up the throne on 24
   April 1512
 - Bayezid dies on the road to Dimetoka a month later
@@ -178,8 +184,8 @@ the going over of Khayr Bey, and the rout. A ruling that takes its phase pages o
 
 **Tells:**
 - Tumanbay is made sultan in Cairo and refuses to rule in Selim's name; the fight near Gaza in December 1516
-- The army crosses Sinai in January; Ridaniya, 22 January 1517: Tumanbay's ditch and guns are turned by a march
-  around them
+- The army crosses Sinai in January; Ridaniya, 22 January 1517 (23 January in Emecen, said as such): Tumanbay's
+  ditch and guns are turned by a march around them
 - Three days of fighting in the streets of Cairo; Tumanbay's raids from the Nile's west bank, his capture, and
   his hanging at the Zuwayla gate in April
 - The Sharif of Mecca sends the keys of the holy cities; the grain and gold of Egypt, and the trade of the Red
@@ -195,7 +201,8 @@ the going over of Khayr Bey, and the rout. A ruling that takes its phase pages o
 
 **Tells:**
 - The way home through Syria; a new arsenal and a larger fleet, and the talk of Rhodes
-- Hayreddin Barbarossa puts Algiers under the sultan in 1519; a rising in central Anatolia the same year
+- Hayreddin Barbarossa offers Algiers to the sultan in 1519, in a letter of its people dated October; when the
+  sultan accepted is not told as a date; a rising in central Anatolia the same year
 - Selim dies near Çorlu in September 1520; the state of 1481 beside the state of 1520, and Süleyman, his only
   son, who takes the throne unopposed
 

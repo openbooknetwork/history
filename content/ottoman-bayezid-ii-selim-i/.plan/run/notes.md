@@ -3,3 +3,5 @@
 - `story.yaml` came without `countries` and `families`, and `harita build` refused it: added a first form of both.
 - The first build of every cloud session cannot run before the story has a page: `harita build --story` ends with "no pages".
 - To fix in the process (the user's ruling, 2026-12-04): `/build-story` should validate `story.yaml` before any workflow starts, and stop where a field the build asks for is missing, such as `countries` and `families`. In this run the fault showed only at the first build, and the overseer repaired the file by hand.
+- The main session has no `mcp__winslow__end_session` tool, so the overseer of a cloud run cannot end a session: each is left open.
+- Each agent's result file opens with a line of stderr ("Ignoring 5 permissions.allow entries ... this workspace has not been trusted"), so the file is no JSON as it stands and `costs.jsonl` holds `usd: null`. The cost is summed by skipping to the first `{`.

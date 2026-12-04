@@ -115,8 +115,8 @@ it asks. Do them as `agents/winslow.md` says.
   present the ruling is the user's: show what the task's file says to show, and ask. In a cloud run it is yours,
   as "Rulings" in `agents/cloud.md` says. Write the ruling to `rulings.yaml` in the form the task's file gives.
 - **`write-rules`.** Write `content/<story>/.plan/rules.md` as `write_rules.md` says.
-- **`place-images`.** Winslow writes the story's image index. The task asks you only for a name that no list of
-  images names, as `place_images.md` says.
+- **`place-images`.** Winslow writes the story's image index. The task asks you for a name that no list of
+  images names and for the story's cover in `story.yaml`, as `place_images.md` says.
 - `slice-brief` and `export-plan` are Winslow's own work: the launcher runs them.
 
 Once the claims are reviewed, read with the user each claim that "Claims a story turns on" in `agents/evidence.md`

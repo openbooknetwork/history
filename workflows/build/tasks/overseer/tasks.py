@@ -3,7 +3,7 @@
 
 from story.claims import Claims, read_from
 from story.constraints import BriefAgreed, BriefSliced
-from story.imagelist import SectionImages, index_file, index_text, standing
+from story.imagelist import SectionImages, cover_choices, cover_lack, index_file, index_text, standing
 from story.markdown import files
 from story.names import Names
 from story.reviews import reviewer_passed
@@ -41,7 +41,8 @@ class PlaceImages(StoryTask):
     """The story's image index, `shared/images.yaml`, gives each placeholder its image, once every section's texts,
     battles and images passed their reviews. kitap resolves a name through it, so no producer's file changes and no
     review opens again. Winslow writes it from the sections' lists; the check holds that it is what the lists give
-    and that every placeholder that stands has an entry."""
+    and that every placeholder that stands has an entry. The story then has every image it will have, so the check
+    also holds that `story.yaml` names a cover among them: the overseer chooses it."""
 
     groups = "overseer"
     agent_name = "overseer"
@@ -69,8 +70,16 @@ class PlaceImages(StoryTask):
         file = index_file(self.story)
         if not (file.is_file() and file.read_text() == index_text(self.story, self.page_lists)):
             return False
+        # one signal for both: a name that stands is only reported, so alone it would hide the cover for good
+        asks, context = [], {}
         left = standing(self.story, self.page_lists)
         if left:
-            self.require_action(f"{sum(map(len, left.values()))} placeholders stand that no list of images names",
-                                context={"standing": left})
+            asks.append(f"{sum(map(len, left.values()))} placeholders stand that no list of images names")
+            context["standing"] = left
+        lack = cover_lack(self.story)
+        if lack:
+            asks.append(lack)
+            context["images"] = cover_choices(self.story)
+        if asks:
+            self.require_action("; ".join(asks), context=context)
         return True

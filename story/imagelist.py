@@ -16,7 +16,7 @@ import re
 
 import json
 
-from .disk import CONTENT, read_json_yaml
+from .disk import CONTENT, load as mapping, read_json_yaml
 # The image lists and image.yaml files are only read: the index, the lacks and the digests are built anew from
 # them, so the memo's own data is handed out with copy=False.
 from .maps import SectionMaps
@@ -35,6 +35,22 @@ def image_folders(story):
     """Each image folder of the story and of the book, by its id."""
     roots = [story / "shared" / "images", CONTENT / "shared" / "images"]
     return {f.parent.name: f.parent for root in roots if root.is_dir() for f in root.rglob("image.yaml")}
+
+
+def cover_lack(story):
+    """What the story's cover lacks, as one line, or None: `cover` in `story.yaml` names the image of the story's
+    card on the main page and of its link preview, and is the id of an image folder of the story or of the book."""
+    named = mapping(story / "story.yaml").get("cover")
+    if not named:
+        return "story.yaml names no cover"
+    return None if str(named) in image_folders(story) else f"the cover of story.yaml, {named}, is no image folder"
+
+
+def cover_choices(story):
+    """The ids a cover is chosen among: the story's own image folders, and those of the book its index names."""
+    folders = image_folders(story)
+    own = story / "shared" / "images"
+    return sorted(id for id, folder in folders.items() if folder.is_relative_to(own) or id in index(story).values())
 
 
 def index_file(story):

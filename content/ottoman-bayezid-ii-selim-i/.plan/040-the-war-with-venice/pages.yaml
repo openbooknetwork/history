@@ -1,0 +1,44 @@
+- id: the-fleet-sails-west
+  title: "The Fleet Sails West"
+  date: "Summer 1499"
+  when: 1499-06
+  tells: With Cem dead, Bayezid goes to war with Venice. Kemal Reis joins the great fleet of Davud Pasha, which sails from Gallipoli at the end of June while the army marches through Greece on Lepanto; the Venetian captain-general Antonio Grimani gathers his fleet at Modon.
+  markers: [gallipoli-1499, lepanto, modon-1499, coron, sapienza]
+  battles: []
+- id: zonchio
+  title: "Zonchio and Lepanto"
+  date: "August 1499"
+  when: 1499-08-12
+  tells: Off Cape Zonchio the Venetian carracks grapple Burak Reis's great ship and burn with it on 12 August; on 20, 22 and 25 August the Ottoman fleet fights its way north past the Venetians and the French into the gulf of Lepanto, and Lepanto surrenders to the sultan at the end of the month.
+  markers: [cape-zonchio, navarino, sapienza, lepanto]
+  battles:
+    - { id: zonchio-1499, phases: true }
+- id: raid-into-friuli
+  title: "Raiders in Friuli"
+  date: "Autumn 1499"
+  when: 1499-09
+  tells: Ottoman horsemen from Bosnia cross the Isonzo into Friuli, burn the country as far as the Tagliamento and drive off thousands of captives, within sight of Venice's mainland; raids also fall on Venetian Dalmatia.
+  markers: [isonzo, tagliamento, gorizia, udine, venice]
+  battles: []
+- id: the-two-eyes
+  title: "The Two Eyes of Venice"
+  date: "Summer 1500"
+  when: 1500-07
+  tells: Bayezid himself leads the army to Modon while Kemal Reis's fleet holds the sea; Modon is stormed in August 1500, and Navarino and Coron give up, so Venice loses its "two eyes" in the Morea.
+  markers: [modon-1499, coron, navarino, sapienza]
+  battles:
+    - { id: modon-1500, phases: false }
+- id: venice-finds-allies
+  title: "Venice Finds Allies"
+  date: "1500 – 1501"
+  when: 1500-11-08
+  tells: A Spanish and Venetian army under Gonzalo de Córdoba and Benedetto Pesaro besieges the castle of Saint George and takes Cephalonia on 24 December 1500; in 1501 Durazzo falls to the Ottomans, and in October a French and Venetian fleet besieges Mytilene on Lesbos and sails off after some twenty days.
+  markers: [cephalonia, durazzo, mytilene]
+  battles: []
+- id: the-peace-of-1503
+  title: "The Peace of 1503"
+  date: "1502 – 1503"
+  when: 1502-08
+  tells: Pesaro takes Santa Maura in August 1502, but Bayezid will make no peace until it is given back; the armistice at the end of 1502 and the treaty of 1503 leave Venice Cephalonia and only Nauplia and Monemvasia in the Morea, and say what it pays.
+  markers: [santa-maura, cephalonia, nauplia, monemvasia, lepanto, modon-1499, coron, durazzo]
+  battles: []

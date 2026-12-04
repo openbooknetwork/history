@@ -16,3 +16,8 @@
 - step brief: done, 2026-12-04 — the brief was on the branch.
 - step survey: done, 2026-12-04 — 129 Wikipedia and 101 reference addresses, sources.md and sources.yaml; no section rests on wikipedia alone. Cost so far: $8.27.
 - session outline-20261204T211949-0effdeb4: every task completed, left open — the main session has no `end_session` tool.
+- cloud ruling: page lists agreed as they stand — every section's count matches the brief (59 pages in eleven sections), and the editor read them together; Marj Dabiq is the one battle with phases.
+- 2026-12-04: the page lists give phases to Zonchio, Chaldiran, Marj Dabiq and Ridaniya as the brief does; the line above that names Marj Dabiq alone is the overseer agent's loose wording.
+- step pre-plans: done, 2026-12-04 — eleven page lists, 59 pages.
+- step pre-plan-check: done, 2026-12-04 — the editor read the lists together, and they are agreed. Cost so far: $16.59.
+- session pre-plan-20261204T214642-2ef91757: every task completed, left open — no `end_session` tool in the main session.

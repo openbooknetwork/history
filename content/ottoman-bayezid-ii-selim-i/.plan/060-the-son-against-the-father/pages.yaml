@@ -1,0 +1,49 @@
+- id: three-sons-wait
+  title: "Three Sons Wait"
+  date: "June 1511"
+  when: 1511-06
+  tells: >-
+    Where the three sons stand as the old sultan fails: Ahmed of Amasya, whom the viziers favour, come to Ankara;
+    Korkud at Manisa; Selim, the youngest and the farthest away, who held Trebizond for some twenty-four years and
+    raided into Georgia, crossed the Black Sea in 1510 to Caffa, where his son Süleyman governs, and now marches by
+    Akkerman to Kilia to ask for a province in Europe.
+  markers: [amasya-1511, ankara-1511, manisa, trebizond, caffa, akkerman-1511, kilia-1511, istanbul-1511, edirne-1511]
+  battles: []
+- id: corlu
+  title: "Çorlu"
+  date: "August 1511"
+  when: 1511-08
+  tells: >-
+    Selim, given Semendire but staying near the capital, marches on Edirne; his father's army beats him near Çorlu
+    on 3 August 1511, and he escapes by Ahyolu and the sea back to Caffa.
+  markers: [semendire, edirne-1511, corlu, ahyolu, caffa]
+  battles: [{ id: corlu-1511, phases: false }]
+- id: ahmed-in-anatolia
+  title: "Ahmed Makes War in Anatolia"
+  date: "Autumn 1511 – Spring 1512"
+  when: 1511-09
+  tells: >-
+    After Çorlu, Ahmed acts as sultan of Anatolia: he comes to Üsküdar and is kept out of the capital, takes Konya,
+    fights his nephew Mehmed, and will not go back to his province when his father orders it.
+  markers: [uskudar, istanbul-1511, konya-1511, amasya-1511]
+  battles: []
+- id: the-father-gives-way
+  title: "The Father Gives Way"
+  date: "March – June 1512"
+  when: 1512-03
+  tells: >-
+    The Janissaries will not have Ahmed; Bayezid calls Selim from Caffa as commander, and on 24 April 1512 gives up
+    the throne to him. Bayezid leaves for Dimetoka and dies on the road, about a month later; whether he was
+    poisoned is a report, told as doubt.
+  markers: [caffa, istanbul-1512, dimetoka]
+  battles: []
+- id: selim-clears-the-field
+  title: "Selim Clears the Field"
+  date: "July 1512 – April 1513"
+  when: 1512-07
+  tells: >-
+    Selim crosses to Anatolia and drives Ahmed back to Amasya; wintering at Bursa he has his nephews killed and
+    Korkud taken at Manisa and strangled; Ahmed marches on Bursa and is beaten at Yenişehir in April 1513, taken
+    and put to death.
+  markers: [istanbul-1512, bursa-1512, ankara-1512, amasya-1512, manisa, yenisehir-1513]
+  battles: [{ id: yenisehir-1513, phases: false }]

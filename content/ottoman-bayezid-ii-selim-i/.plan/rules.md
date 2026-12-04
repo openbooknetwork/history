@@ -8,14 +8,14 @@ The rules every agent of this story follows, beyond `agents/`.
 - **Pages and sections run in time order.** Sections may overlap in years (070 ends with Kemah, 19 May 1515; 080
   opens with Turnadağ, 13 June 1515). Where a section needs an earlier state, its first page shows that state at
   the page's own date.
-- **Phase pages for four battles only:** Chaldiran, Marj Dabiq, Ridaniya and Zonchio. Zonchio's phase pages stand
-  only if the sources give positions; Marj Dabiq's only if the research finds them, and a ruling that takes them
+- **Phase pages for three battles only:** Chaldiran, Marj Dabiq and Ridaniya. Marj Dabiq's stand only if the research finds them, and a ruling that takes them
   out names what was looked for.
-- **Card only:** Yenişehir 1481, Kilia and Akkerman, Ağa Çayırı, Krbava Field, Modon, Çubukova, Çorlu, Yenişehir
+- **Card only:** Zonchio, Yenişehir 1481, Kilia and Akkerman, Ağa Çayırı, Krbava Field, Modon, Çubukova, Çorlu, Yenişehir
   1513, Turnadağ, Koçhisar, the fight near Gaza. Ağa Çayırı has no phase pages: its positions rest only on a
-  Wikipedia article drawn from a book not read.
-- **Told in text, with no card:** Cătlăbuga (November 1485) and the two Ottoman defeats before Adana (February and
-  March 1486).
+  Wikipedia article drawn from a book not read. Zonchio has none for the same reason: the Venetian line of 12 August
+  (claim 040.17) is in a Wikipedia article alone.
+- **Told in text, with no card:** Cătlăbuga (November 1485) and the two Ottoman defeats before Adana (1486, with
+  no month: the articles differ and the stronger source gives the year alone).
 - **No chapter on how people lived.** The capital and the government have their pages in the story before this.
 
 ## Telling
@@ -30,6 +30,21 @@ The rules every agent of this story follows, beyond `agents/`.
 - **Herzegovina** ends in 1482, with the fall of Herceg Novi, not 1483.
 - **Algiers:** 1519 is the date of Hayreddin's offer, in a letter of October 1519. No date is given for the
   sultan's acceptance.
+
+## Claims that rest on Wikipedia alone
+A claim whose every quote is of the kind `wikipedia` is not told where the story turns on it, and its figures and
+days are not given. For these claims:
+- **040.17, the Venetian line at Zonchio:** the wings, their captains and their counts of ships are in no text,
+  card or drawing. The course of the fight is told from the other claims.
+- **040.25, the losses at Zonchio:** not told. Burak's carrack and the two Venetian great ships burn, from 040.13.
+- **020.50, the Gülek Pass:** not told as the line of the peace of 1491. The peace leaves the border where it was.
+- **020.47, plague before the peace of 1491:** not told.
+- **050.33, the sultan's bedchamber in the earthquake:** not told.
+- **010.31, Duke Vlatko after Novi:** his estates and his move to Rab are not told. The fall of Novi is told from
+  010.30, with its two datings.
+- **010.13:** Cem takes İnegöl; the figure of 4,000 is not given.
+- **010.36:** the siege of Konya is of 1482, with no day.
+- **020.23:** Hersekzade's defeat before Adana is of 1486, with no day and no month.
 
 ## Words and names
 - The forms of the story before this one stand, such as "Istanbul" for the capital after 1453.

@@ -68,6 +68,10 @@ Fix what you can and write each round as `agents/reviews.md` says, from "Fixing 
 round". The texts have other reviewers, who do not see a fix of yours: fix only a fact, as its source gives it, and
 leave the wording to the section reviewer.
 
+In a later round the context lists the changed sentences under `changed`. For each one that holds a date, a figure
+or a name, open the passage it rests on and write its line: the claim's id, or the file and the line, in `did`
+where you fix it, in `says` where you fail it, and in your report where it stands.
+
 Each claim that is not `found`, each sentence of step 5 and each fault of a card or a page file that you do not
 fix goes into your review, with the sentence of the text, what the file supports, and the file's sentence with the
 file's name. A fault of a marker's position, a zone, a route, or a page's `date`, `when` or `tally` is the maps':

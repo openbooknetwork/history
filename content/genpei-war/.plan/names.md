@@ -80,9 +80,9 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Imai Kanehira; Imai; Kanehira | Yoshinaka's foster-brother and chief retainer, who held Seta in 1184 and took his own life at Awazu | 030 (030.23) |  |
 | Ashikaga Yoshikiyo; Yada Yoshikiyo; Yoshikiyo | the Minamoto commander killed at Mizushima in 1183; the sources differ on his family name | 030 (030.40) |  |
 | Nenoi Yukichika | a retainer of Yoshinaka who held Uji against Yoritomo's army in 1184, by Brinkley's account | 040 (040.19) |  |
-| Nishina | a retainer of Yoshinaka at Uji in 1184, by the Heike; no source read gives his first name | 040 (040.19) |  |
-| Takanashi | a retainer of Yoshinaka at Uji in 1184, by the Heike; no source read gives his first name | 040 (040.19) |  |
-| Yamada | a retainer of Yoshinaka at Uji in 1184, by the Heike; no source read gives his first name | 040 (040.19) |  |
+| Nishina | a retainer of Yoshinaka at Uji in 1184, by The Tale of the Heike; no source read gives his first name | 040 (040.19) |  |
+| Takanashi | a retainer of Yoshinaka at Uji in 1184, by The Tale of the Heike; no source read gives his first name | 040 (040.19) |  |
+| Yamada | a retainer of Yoshinaka at Uji in 1184, by The Tale of the Heike; no source read gives his first name | 040 (040.19) |  |
 | Sasaki Takatsuna; Takatsuna | a warrior of Yoritomo's who, in the tale, won the race across the Uji River in 1184 | 040 (040.22) |  |
 | Kajiwara Kagesue; Kagesue | Kajiwara Kagetoki's son, who raced Sasaki Takatsuna across the Uji River in the tale | 040 (040.22) |  |
 | Ichijō Jirō | a commander of Yoritomo's army against whom Yoshinaka made his last charge near Awazu | 040 (040.26) |  |
@@ -167,7 +167,7 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Watanabe | whole story | Chūō ward, Osaka | 060 (060.1) |  |
 | Daimotsu Bay | whole story | Amagasaki, Hyōgo Prefecture | 070 (070.7) |  |
 | Yashima | whole story | Yashima, Takamatsu, Kagawa Prefecture; an island in 1185 | 030 (030.36) |  |
-| Katsuura | whole story | the coast near Komatsushima, Tokushima Prefecture; Yoshitsune's landing place in the Heike | 060 (060.4) |  |
+| Katsuura | whole story | the coast near Komatsushima, Tokushima Prefecture; Yoshitsune's landing place in The Tale of the Heike | 060 (060.4) |  |
 | Amako strand | whole story | the coast of Tokushima Prefecture; Yoshitsune's landing place in Murdoch | 060 (060.4) |  |
 | Tsubaki Bay | whole story | the coast of Tokushima Prefecture; Yoshitsune's landing place in the Wikipedia article | 060 (060.4) |  |
 | Takamatsu | whole story | Takamatsu, Kagawa Prefecture | 060 (060.6) |  |
@@ -306,3 +306,20 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 - Japanese titles are given in English, with the Japanese term once where it matters: shogun (sei-i taishōgun), regent (sesshō, kampaku; under the Hōjō, shikken), chancellor (daijō-daijin), military governors (shugo), stewards (jitō).
 - Works are written in italics with their usual English form: The Tale of the Heike, the Azuma Kagami, the Gukanshō, the Gyokuyō, the Hōjōki, the Genpei Seisuiki.
 - A man whose given name no source read gives is written by his family name alone, as Nishina; no given name is guessed.
+
+## Works
+
+Each is written in italics.
+
+- *The Tale of the Heike*, first named in 020 (020.40)
+- *Azuma Kagami*, first named in 060 (060.10)
+- *Gukanshō*, first named in 060 (060.30)
+- *Gyokuyō*, first named in 020 (020.2)
+- *Hōjōki*, first named in 030 (030.13)
+- *Genpei Seisuiki*, first named in 060 (060.10)
+
+## Checks
+
+The rules names-check reads in each text and in each marker's note.
+
+- "the Heike" only inside "The Tale of the Heike": the Heike is the tale's title; the clan is the Taira

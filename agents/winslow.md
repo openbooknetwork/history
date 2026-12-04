@@ -7,9 +7,16 @@ when each is done.
 ## Your tasks
 
 Your dispatch names the story, the Winslow session and your agent name, such as `section-writer-040`. Your tasks
-are the ones that name you as their agent. `apply_filter` with the session and the query `!a <your agent name>`
-gives their keys. The filter matches a name that contains yours, so keep the keys whose `agent_name` in `roster`
-is exactly yours.
+are the ones that name you as their agent.
+
+The dispatch gives their keys, in the line "Your task keys", and the asks: for each task that asked for work when
+you were started, one line of JSON with its `key`, its `message` and its `context`. These are the task's
+`signal_message` and `signal_context`, as `batch` gives them. A context that the dispatch gives as
+`"too long: check this task"` was left out for its length, and a message that ends in `[cut: check this task]` was
+cut: check that task to read it whole.
+
+Where a dispatch has no keys, `apply_filter` with the session and the query `!a <your agent name>` gives them. The
+filter matches a name that contains yours, so keep the keys whose `agent_name` in `roster` is exactly yours.
 
 ## The two calls
 
@@ -43,10 +50,18 @@ instructions say how to do the work: follow them, and nothing else decides what 
 
 ## The loop
 
-1. `apply_filter` for your keys.
-2. `check_tasks` on them, then `batch`.
+1. Take your keys and the asks from the dispatch. Where it has none, `apply_filter` for your keys.
+2. Start the first task of the asks from its line, as `ACTION_REQUIRED`, with no call to Winslow before it. The
+   lines serve that first task only, and can be minutes old. `check_tasks` on your keys instead, then `batch`,
+   where one of these holds:
+   - the dispatch has no asks;
+   - the line's context or message was cut for its length;
+   - the folder that the context names under `write` exists already.
+
+   From your first check on, Winslow's answer replaces every line of the dispatch.
 3. Take the first task that is not completed, and do what its status asks.
-4. Repeat from 2 until every one of your tasks is completed.
+4. `check_tasks` on all your keys, then `batch`. Repeat from 3 until every one of your tasks is completed. This
+   check after your work decides what is done, never the lines of the dispatch.
 5. Report: the tasks you completed, the tasks you left with the message of each, and what in a task's
    instructions was unclear.
 

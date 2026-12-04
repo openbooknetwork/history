@@ -24,11 +24,22 @@ story. Coordinators, writers, the cartographer and the translators take a name f
         claim: "010.5"
     rules:
       - "Dates are in the Julian calendar, as the sources give them."
+    works:                             # each is written in italics; left out where the story names none
+      - name: "The Tale of the Heike"
+        claim: "020.40"
+    checks:                            # the rules of `rules` a script can check; left out where there is none
+      - phrase: "the Heike"            # written only inside one of the longer forms of `within`
+        within: ["The Tale of the Heike"]
+        say: "the Heike is the tale's title; the clan is the Taira"
+      - phrase: "the King"             # written only on a page that writes one of the words of `needs`
+        needs: ["Francis", "Victor Emmanuel"]
+        say: "name the king: two kings are in this story"
     read:                              # for each section, what stands for what its claims said when read
       "010": 3f9a...
 
 An entry that stands in no claim, such as the writer of a source, gives the `section` it belongs to in place of
-`claim`. The file is read with every value as text.
+`claim`. The file is read with every value as text. story/validators/names_check.py reads `works` and `checks`
+and reports each breach in a text or a marker's note.
 """
 
 from story.disk import read_text_yaml, tally, text
@@ -39,6 +50,44 @@ KINDS = {
     "states": ("name", "years"),
 }
 LISTS = ("also", "other_forms")
+TELLERS = ("within", "needs")
+
+
+def texts(value):
+    """True for a list that is not empty, each item a text."""
+    return isinstance(value, list) and bool(value) and all(text(item) for item in value)
+
+
+def work_lacks(works, ids):
+    """What the list `works` lacks, a line each."""
+    if not isinstance(works, list):
+        return ["names.yaml: `works` as a list, each work with its `name` and its `claim`"]
+    lacks = []
+    for work in works:
+        if not (isinstance(work, dict) and text(work.get("name"))):
+            lacks.append("a mapping with its `name` for each entry of `works`")
+        elif not (isinstance(work.get("claim"), str) and work["claim"] in ids):
+            lacks.append(f"a `claim` that is the id of a claim of the story for `{work['name']}` of `works`")
+    return lacks
+
+
+def check_lacks(checks):
+    """What the list `checks` lacks, a line each."""
+    if not isinstance(checks, list):
+        return ["names.yaml: `checks` as a list, each check with its `phrase`, `within` or `needs`, and `say`"]
+    lacks = []
+    for check in checks:
+        if not (isinstance(check, dict) and text(check.get("phrase"))):
+            lacks.append("a mapping with its `phrase` for each entry of `checks`")
+            continue
+        given = [part for part in TELLERS if part in check]
+        if len(given) != 1:
+            lacks.append(f"`within` or `needs`, and not both for `{check['phrase']}` of `checks`")
+        elif not texts(check[given[0]]):
+            lacks.append(f"`{given[0]}` as a list of forms for `{check['phrase']}` of `checks`")
+        if not text(check.get("say")):
+            lacks.append(f"its `say` for `{check['phrase']}` of `checks`")
+    return lacks
 
 
 class Names:
@@ -103,6 +152,8 @@ class Names:
         rules = data.get("rules")
         if not (isinstance(rules, list) and rules and all(text(rule) for rule in rules)):
             lacks.append("names.yaml: `rules`, a list of the rules for a date and a foreign name")
+        lacks += work_lacks(data["works"], ids) if "works" in data else []
+        lacks += check_lacks(data["checks"]) if "checks" in data else []
         return lacks
 
 

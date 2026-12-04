@@ -62,8 +62,10 @@ agent is at work, and prints what is left. A workflow is done when every one of 
 
 **Ending a session.** The launcher never ends a session: you do, once you are content with its work. When the
 launcher has ended, check every task of the session (`check_tasks` on all of them). Where every task is completed,
-read what the workflow made, and for `build` the reader's and the story auditor's last rounds. If you are content,
-end the session with `end_session` and its id, without `force`, and write `session <id>: ended` to `decisions.md`.
+read what the workflow made, and for `build` the last rounds of the reader, the story auditor and the two seats,
+`revise-facts` and `revise-wording`, which read last what the editor, the reader and the auditor changed. If you
+are content, end the session with `end_session` and its id, without `force`, and write `session <id>: ended` to
+`decisions.md`.
 Where a task is not completed, or the result does not content you, leave the session open: put right what stops it
 and run the launcher again with `--session`. A session left open holds its tasks' claims and shows in every list of
 sessions, so end each one you are done with, a dry run's too.
@@ -99,6 +101,7 @@ A step is known by its name in `decisions.md` and in these notes.
 | `edit` | `build` | the cohesion of the whole | `editor` |
 | `read` | `build` | the built story read in order on a phone, as a story | `reader` |
 | `story` | `build`, then you | the whole story audited, then checked | `story-auditor`, you |
+| `revise` | `build` | after the audit and before your check: each sentence they changed, read by the two seats | a fact checker, a section reviewer |
 | `name-forms`, `translation` | none | each language's names, then its texts | name finders, translators |
 
 ## Your tasks

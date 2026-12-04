@@ -60,8 +60,7 @@ round", with these changes for an audit of the whole story:
   names, the map design and the section plans, are the plan workflow's: a fault in them goes into your report,
   never into a fix or a failure. A producer whose work follows a fault of the plan passes.
 - The zone generator is one of the scripts a fix goes into.
-- Your fixes go through the producer's other reviewers again, who read them before your next round. Keep each fix
-  to the fault: a fix that grows into a rewrite goes to the producer as a failure.
+- Keep each fix to the fault: a fix that grows into a rewrite goes to the producer as a failure.
 
 Each fault goes into the file of the producer that should change, with the page and what it should do. The
 context gives under `files` the file of each producer: `zones`, `maps <section>`, `texts <section>`,

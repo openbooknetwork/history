@@ -1,8 +1,8 @@
 """The task of the story auditor, who reads the finished story as its reader meets it, against the sources."""
 
-from story.constraints import BriefAgreed, BriefSliced, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
 from story.reviews import review_context, reviewer_passed
-from story.task import StoryTask
+from story.task import StoryTask, TypesByStory
 from winslow import Reviewer
 
 from ..battle_implementor.tasks import BuildBattle
@@ -17,7 +17,7 @@ from ..section_writer.tasks import WriteTexts
 PRODUCERS = (DrawZones, DrawMaps, WriteTexts, BuildBattle, FindImages)
 
 
-class AuditStory(Reviewer, StoryTask):
+class AuditStory(TypesByStory, Reviewer, StoryTask):
     """The story is audited as a whole, once the editor and the reader passed it: its pages, maps, battles and images
     against the sources. It is one reviewer of every producer of the story, beside their own reviewers: a fault it
     fixes itself, and a fix it asks for goes back to the producer and through that producer's reviews again."""
@@ -25,10 +25,12 @@ class AuditStory(Reviewer, StoryTask):
     groups = "story-auditor"
     agent_name = "story-auditor"
     max_reviews = 4
-    content_types = ("fact", "geometry")
+    # `fact` and `geometry` are the maps', battles', zones' and images'. Of a text it reads a fact changed by the
+    # section's reviewers or by the story's.
+    content_types = ("fact", "geometry", "section-fact", "story-fact")
     dependencies = (*PRODUCERS, *SECTION_REVIEWERS, EditStory, ReadStory)
     checkability_constraints = (BriefAgreed, BriefSliced)
-    success_constraints = TypesComputed
+    success_constraints = (TypesComputed, SelfChecked)
 
     def can_check(self):
         # A dependency holds back only a run: every review of the sections, the editor's and the reader's passed the

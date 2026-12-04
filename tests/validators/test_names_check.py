@@ -196,3 +196,226 @@ MADE_UP_CASES = [
 @pytest.mark.parametrize("args", MADE_UP_CASES, ids=lambda a: " ".join(a) or "empty")
 def test_made_up_stories(made_up, args):
     assert_same(made_up, args)
+
+
+# The rules a story states for a script: two places of one name, and the `checks` and `works` of names.yaml. The
+# script never had them, so nothing is recorded: each case is a wording a reviewer fixed in a real build.
+
+RULES_NAMES = """# Names of a made-up story
+
+## People
+
+| Name | Who | First named in | Other forms in the sources |
+|---|---|---|---|
+| Yoritomo | lord of Kamakura | 010 | |
+| Lanza | commander at Palermo | 010 | |
+| Francis II | king of the Two Sicilies | 010 | |
+| Taguchi Shigeyoshi | a magnate of Shikoku | | Shigeyoshi of Awa, Awa no Mimbu Shigeyoshi |
+
+## Places
+
+| Name | Years | Today | First named in |
+|---|---|---|---|
+| Awa (Bōsō) | whole story | Chiba Prefecture | 010 |
+| Awa (Shikoku) | whole story | Tokushima Prefecture | 010 |
+| Awaji | whole story | Awaji Island | 010 |
+| Iyo (old) | whole story | Ehime Prefecture | 010 |
+| Iyo (new) | whole story | Ehime Prefecture | 010 |
+| the Awa-Naruto strait | whole story | the Naruto Strait | 010 |
+
+## States and peoples
+
+| Name | Adjective | Years | First named in |
+|---|---|---|---|
+| the Taira; Heike | Taira | whole story | 010 |
+
+## Rules
+
+- Works are in italics: The Tale of the Heike.
+"""
+
+RULES_YAML = """works:
+  - name: "The Tale of the Heike"
+    claim: "010.1"
+checks:
+  - phrase: "the Heike"
+    within: ["The Tale of the Heike"]
+    say: "the Heike is the tale's title; the clan is the Taira"
+  - phrase: "the King"
+    needs: ["Francis", "Victor Emmanuel"]
+    say: "name the king: two kings are in this story"
+  - phrase: "no teller"
+  - "no mapping"
+"""
+
+RULES_PAGES = {
+    "010-heike": ("By the Heike, the Taira open with a bow duel.\n\n*The Tale of the Heike* says so.\n", {
+        "duel": {"label": "duel", "note": "the bow duel, as the Heike has it"}}),
+    "020-italics": ("The Tale of the Heike tells of it.\n\n_The Tale of the Heike_ and **bold** tell it.\n\n"
+                    "The Tale of the Heike\\* is a song.\n\n***The Tale of the Heike*** is sung.\n\n"
+                    "* The Tale of the Heike is in a list, *sung*.\n", {}),
+    "030-awa": ("Yoritomo escapes by boat across the bay to Awa.\n", {
+        "sea": {"label": "Awa", "note": "Yoritomo escapes by sea to Awa"},
+        "camp": {"label": "the King's camp, as the Heike has it"}}),
+    "040-awaji": ("They pass Awaji and the Awa-Naruto strait.\n", {}),
+    "050-told": ("Yoritomo lands in Awa.\n\nThe Bōsō peninsula lies east.\n", {
+        "shore": {"label": "landing", "note": "Yoritomo lands in Awa"}}),
+    "060-king": ("Lanza is the King's commander.\n\nIt is for the king to say.\n\nThe King waits.\n", {}),
+    "070-teller": ("Lanza is the King's commander.\n\nIn the end Francis II sails.\n", {
+        "palace": {"label": "palace", "note": "the King's palace"}}),
+    "090-forms": ("Awa no Mimbu Shigeyoshi changed sides. Iyo is far.\n", {}),
+    "080-note": ("Lanza waits.\n", {
+        "court": {"label": "court", "note": "the King's court"},
+        "fort": {"label": "fort", "note": "held for the King, Francis II"}}),
+}
+
+SHARED = ("070-teller", "080-note")   # the pages that show the marker of shared/markers.yaml
+PAGE = "content/rules/pages/010-start/{}/"
+NOTE = PAGE + "markers.yaml"
+SAYS = {"within": "the Heike is the tale's title; the clan is the Taira",
+        "needs": "name the king: two kings are in this story",
+        "places": 'the page does not say which place it is; names.md has "Awa (Bōsō)", "Awa (Shikoku)"'}
+
+
+def in_note(page, marker, note, phrase, say, file=None):
+    """The line of a breach in a marker's note: it opens with the folder of the page that shows the marker."""
+    return (f'{PAGE.format(page)}: the note of the marker {marker}, in {file or NOTE.format(page)}, reads '
+            f'"{note}", where "{phrase}": {SAYS[say]}')
+
+
+RULE_REPORTS = {
+    "within": [PAGE.format("010-heike") + f'text/en.md: "the Heike" (line 1): {SAYS["within"]}',
+               in_note("010-heike", "duel", "the bow duel, as the Heike has it", "the Heike", "within")],
+    "works": [PAGE.format("020-italics") + f'text/en.md: "The Tale of the Heike" (line {line}): a work is written '
+              "in italics, *The Tale of the Heike*; a \\* is no italics" for line in (1, 5, 9)],
+    "places": [in_note("030-awa", "sea", "Yoritomo escapes by sea to Awa", "Awa", "places"),
+               PAGE.format("030-awa") + f'text/en.md: "Awa" (line 1): {SAYS["places"]}'],
+    "needs": [PAGE.format("060-king") + f'text/en.md: "the King" (line {line}): {SAYS["needs"]}' for line in (1, 5)]
+    + [in_note("080-note", "court", "the King's court", "the King", "needs"),
+       in_note("080-note", "throne", "the King's throne", "the King", "needs", "content/rules/shared/markers.yaml")],
+}
+
+
+def rules_story(root, names_yaml):
+    """A made-up story with a page for each rule a script checks, under root/content/rules."""
+    s = "content/rules/"
+    files = {s + "story.yaml": "title: rules\n", s + ".plan/names.md": RULES_NAMES}
+    if names_yaml:
+        files[s + ".plan/names.yaml"] = names_yaml
+    files[s + "shared/markers.yaml"] = {"throne": {"label": "throne", "note": "the King's throne"}}
+    for page, (text, markers) in RULES_PAGES.items():
+        folder = s + f"pages/010-start/{page}/"
+        files[folder + "page.yaml"] = {"markers": [*markers, *(["throne"] if page in SHARED else [])]}
+        files[folder + "text/en.md"] = text
+        if markers:
+            files[folder + "markers.yaml"] = markers
+    write(root, files)
+
+
+def rule_problems(root, monkeypatch, sections=()):
+    """What the check says of the made-up story of the rules."""
+    from story.validators.names_check import names_check
+    monkeypatch.chdir(root)
+    return names_check("rules", sections)
+
+
+@pytest.fixture
+def rules(tmp_path, monkeypatch):
+    """The problems of the made-up story of the rules, with its `checks` and `works`."""
+    rules_story(tmp_path, RULES_YAML)
+    return rule_problems(tmp_path, monkeypatch)
+
+
+def test_rules_report_the_real_fixes_and_no_more(rules):
+    """One wording per check from the fixes of two builds. Not reported: "Awaji" and "Awa-Naruto" for "Awa", "the
+    king" in lower case, a name in italics, a page or a note that tells elsewhere, and every label."""
+    assert rules == sorted(line for lines in RULE_REPORTS.values() for line in lines)
+
+
+@pytest.mark.parametrize("check", list(RULE_REPORTS))
+def test_rules_cases(rules, check):
+    for line in RULE_REPORTS[check]:
+        assert line in rules
+
+
+def test_rules_possessive_matches_and_lower_case_does_not(rules):
+    king = [line for line in rules if "060-king" in line]
+    assert [line.split(": ")[1] for line in king] == ['"the King" (line 1)', '"the King" (line 5)']
+
+
+def test_rules_note_mark_is_no_italics(rules):
+    marks = [line for line in rules if "020-italics" in line]
+    assert "(line 5)" in marks[1] and not any("(line 3)" in line for line in marks)
+
+
+def test_rules_bold_italics_count_and_a_list_mark_opens_none(rules):
+    marks = [line for line in rules if "020-italics" in line]
+    assert len(marks) == 3 and "(line 9)" in marks[2] and not any("(line 7)" in line for line in marks)
+
+
+def test_rules_longer_form_of_another_row_is_no_place(rules):
+    """ "Awa no Mimbu Shigeyoshi" is a man, by the other forms of his row. """
+    assert not [line for line in rules if "090-forms" in line and '"Awa"' in line.split(": ")[1]]
+
+
+def test_rules_brackets_with_no_telling_word_raise_nothing(rules):
+    """ "Iyo (old)" and "Iyo (new)": no page could clear the report. """
+    assert not [line for line in rules if '"Iyo"' in line]
+
+
+def test_rules_teller_elsewhere_on_the_page_meets_needs(rules):
+    assert not [line for line in rules if "070-teller" in line or "050-told" in line or "marker fort" in line]
+
+
+def test_rules_label_is_not_read(rules):
+    assert not [line for line in rules if "marker camp" in line]
+
+
+def test_rules_story_with_no_checks(tmp_path, monkeypatch):
+    """With no names.yaml, and with one that has no `checks` and no `works`, only the two places are told apart."""
+    rules_story(tmp_path, "")
+    assert rule_problems(tmp_path, monkeypatch) == RULE_REPORTS["places"]
+    rules_story(tmp_path, "rules:\n  - \"Dates are Julian.\"\n")
+    assert rule_problems(tmp_path, monkeypatch) == RULE_REPORTS["places"]
+
+
+def test_rules_of_one_section_only(tmp_path, monkeypatch):
+    rules_story(tmp_path, RULES_YAML)
+    assert rule_problems(tmp_path, monkeypatch, ["020"]) == []
+
+
+def section_of_rules():
+    """The texts and the maps of the made-up section, as the checks of write-texts and draw-maps filter with."""
+    from types import SimpleNamespace
+
+    from story.disk import ROOT
+    from story.maps import SectionMaps
+    from story.texts import SectionTexts
+    maps, texts = SectionMaps.__new__(SectionMaps), SectionTexts.__new__(SectionTexts)
+    maps.folder, maps.list = ROOT / "content/rules/pages/010-start", SimpleNamespace(pages=[])
+    texts.maps = maps
+    return texts, maps
+
+
+@pytest.mark.parametrize("check", list(RULE_REPORTS))
+def test_texts_own_keeps_a_report_of_each_check(rules, check):
+    texts, _ = section_of_rules()
+    reports = [line for line in RULE_REPORTS[check] if "/text/" in line]
+    assert reports and all(texts.own(line) for line in reports)
+    assert set(reports) <= {line for line in rules if texts.own(line)}
+
+
+@pytest.mark.parametrize("check", ["within", "places", "needs"])
+def test_maps_own_keeps_a_report_of_each_check(rules, check):
+    """A work is read in the texts alone. The note of `needs` in shared/markers.yaml is kept too: its line opens
+    with the folder of the page that shows it."""
+    _, maps = section_of_rules()
+    reports = [line for line in RULE_REPORTS[check] if "/text/" not in line]
+    assert reports and all(maps.own(line) for line in reports)
+    assert set(reports) <= {line for line in rules if maps.own(line)}
+
+
+def test_maps_own_keeps_a_note_of_the_shared_markers(rules):
+    _, maps = section_of_rules()
+    shared = [line for line in rules if "shared/markers.yaml" in line]
+    assert len(shared) == 1 and maps.own(shared[0]) and "/080-note/" in shared[0]

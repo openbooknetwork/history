@@ -88,6 +88,61 @@ def test_accepts_a_change_only_of_its_named_types(tmp_path, monkeypatch):
     assert changes.accepts(every, "a", "missing", every)
 
 
+def test_a_change_of_a_text_is_named_by_the_compartment_of_its_author(tmp_path, monkeypatch):
+    monkeypatch.setattr(changes, "SNAPSHOTS", tmp_path)
+    versions = {"a": TEXT, "b": TEXT.replace("dies in", "dies at"), "c": TEXT.replace("1181", "1180")}
+    for name, text in versions.items():
+        (tmp_path / f"{name}.json").write_text(json.dumps(snapshot(**{"text/en.md": text})))
+    texts = changes.DECLARED["write-texts"]
+    assert set(texts) == {f"{c}-{kind}" for c in ("section", "story", "revise") for kind in ("fact", "wording")}
+
+    def accepts(types, after="b", compartment="story"):
+        return changes.accepts(types, "a", after, texts, compartment)
+
+    # the prefix of the author's compartment, and a fact may reword
+    assert accepts(["story-wording"]) and accepts(["story-fact"]) and accepts(["story-fact", "story-wording"])
+    assert accepts(["section-wording"], compartment="section") and accepts(["revise-fact"], "c", "revise")
+    # another compartment's name, a plain name and a mix of two are refused
+    assert not accepts(["section-wording"]) and not accepts(["revise-fact"])
+    assert not accepts(["wording"]) and not accepts(["fact", "wording"])
+    assert not accepts(["story-wording", "section-wording"]) and not accepts(["story-fact", "revise-wording"])
+    # a wording that changes a number is a fact
+    assert not accepts(["story-wording"], "c") and accepts(["story-fact"], "c")
+    # a missing snapshot records all six names, which are a mix: today's rule accepted the whole declared set
+    assert not accepts(list(texts), "missing") and not accepts(["story-fact"], "missing")
+    # with no compartment the rule is the plain one: a battle's, a map's, a story's built before the wall
+    assert changes.accepts(["wording"], "a", "b", ("fact", "wording"))
+    assert not changes.accepts(["story-wording"], "a", "b", ("fact", "wording"))
+
+
+@pytest.mark.parametrize("computed, compartment, expected", [
+    ({"fact"}, "story", {"story-fact"}),
+    ({"fact", "wording"}, "revise", {"revise-fact", "revise-wording"}),
+    ({"wording"}, "section", {"section-wording"}),
+    ({"geometry"}, "story", set(changes.TEXT_TYPES)),            # a kind the text does not declare: the declared set
+    (set(), "story", set(changes.TEXT_TYPES)),
+    (None, "story", set(changes.TEXT_TYPES)),                    # a missing snapshot
+    ({"fact"}, None, set(changes.TEXT_TYPES)),                   # a plain name is none of the text's
+])
+def test_a_change_of_a_text_records_its_kinds_with_the_compartment(computed, compartment, expected):
+    assert changes.recorded(computed, changes.TEXT_TYPES, compartment) == expected
+
+
+def test_the_compartment_and_the_types_of_a_task_by_story():
+    assert changes.compartment("edit-story", "write-texts") == "story"
+    assert changes.compartment("revise-wording", "write-texts", "a-story") == "revise"
+    # the editor's fix of a battle is named plain, and so is any change of a reviewer with no compartment
+    assert changes.compartment("edit-story", "build-battle") is None
+    assert changes.compartment("check-images", "find-images") is None
+    assert changes.compartment("check-images", "write-texts") is None
+    # a story built before the wall keeps the plain types and has no compartment
+    for story in changes.BEFORE_WALL:
+        assert changes.compartment("edit-story", "write-texts", story) is None
+        assert changes.declared("write-texts", story) == ("fact", "wording")
+        assert changes.declared("draw-maps", story) == changes.ALL
+    assert changes.declared("write-texts", "a-story") == changes.TEXT_TYPES
+
+
 @pytest.mark.parametrize("computed, expected", [
     ({"geometry"}, {"geometry"}),                          # a subset: as computed
     ({"fact", "geometry"}, {"fact", "geometry"}),
@@ -128,15 +183,18 @@ def snapshots(tmp_path, monkeypatch):
 
 
 def test_since_prints_after_and_the_recorded_types(snapshots, monkeypatch, capsys):
-    texts = changes.DECLARED["write-texts"]
+    texts = ("fact", "wording")
     assert fingerprint.since("a", "b", texts) == 'after: "b"\nchanges: [fact]'
     assert fingerprint.since("a", "c", texts) == 'after: "c"\nchanges: [wording]'
     assert fingerprint.since("a", "c", ("fact", "geometry")) == 'after: "c"\nchanges: [fact, geometry]'
     assert fingerprint.since("missing", "a", texts) == 'after: "a"\nchanges: [fact, wording]'
     assert fingerprint.since("a", "a", texts).startswith("no change")
     monkeypatch.setattr(fingerprint, "fingerprint", lambda *args: "b")
-    fingerprint.main(["genpei-war", "texts", "030", "--since", "a"])
-    assert capsys.readouterr().out == 'after: "b"\nchanges: [fact]\n'
+    # the command checks the change first (tests/test_fingerprint.py), then prints the two lines
+    monkeypatch.setattr(fingerprint.selfcheck, "reports", lambda *args: [])
+    monkeypatch.setattr(fingerprint.selfcheck, "close", lambda *args: [])
+    fingerprint.main(["genpei-war", "texts", "030", "--since", "a", "--round", str(snapshots / "r-1" / "review-1")])
+    assert capsys.readouterr().out.endswith('after: "b"\nchanges: [fact]\n')
     fingerprint.main(["genpei-war", "texts", "030"])
     assert capsys.readouterr().out == "b\n"
 
@@ -164,8 +222,9 @@ def round_file(folder, number, **fields):
 
 @pytest.fixture
 def reviewer(tmp_path, monkeypatch, snapshots):
+    # a producer with the plain types and no compartment, such as the images: tests/test_reviews.py has the text's
     producer = SimpleNamespace(identity_key="write-texts-1", get_content_types=lambda: frozenset({"fact", "wording"}),
-                               review_fingerprint=lambda: "b")
+                               review_fingerprint=lambda: "b", get_name=lambda: "find-images")
     monkeypatch.setattr(reviews, "reviewed", lambda _: [producer])
     return FakeReviewer(tmp_path / "check-texts-1")
 

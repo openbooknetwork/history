@@ -4,7 +4,7 @@ from winslow import Constraint
 
 from .claims import Claims, read_from
 from .fullplan import section_plan_lacks
-from .reviews import wrong_changes
+from .reviews import unchecked, wrong_changes
 
 
 class BriefWritten(Constraint):
@@ -44,6 +44,12 @@ class SectionPlanned(Constraint):
         return True
 
 
+# How a round file is put right: Winslow parses a round again only when the stamp of the round's folder changes
+# (winslow.review.files, the index of a folder), and a file written in place leaves the stamp as it was.
+MOVE_IN = ("write each file anew beside the old one and `mv` it over the old one, inside the round's folder: a file "
+           "changed in place is not read again")
+
+
 class TypesComputed(Constraint):
     """Each change in the reviewer's last round names the types `story.fingerprint --since` computes for it, so no
     change named wrong wakes every reviewer. The context gives each wrong file with the line it should hold."""
@@ -51,6 +57,19 @@ class TypesComputed(Constraint):
     def apply(self, task):
         wrong = wrong_changes(task)
         if wrong:
-            task.require_action(f"{len(wrong)} files of the last round name the wrong types of their change",
-                                context={"retype": wrong})
+            task.require_action(f"{len(wrong)} files of the last round name the wrong types of their change; "
+                                f"{MOVE_IN}", context={"retype": wrong})
+        return True
+
+
+class SelfChecked(Constraint):
+    """Each change of a text in the reviewer's last round is checked by the reviewer itself: the round file holds
+    the lines of `story.fingerprint --since`, and each changed date, figure or name has its claim or its source in
+    `fixed`. The context gives each file with what it lacks (story.reviews.unchecked)."""
+
+    def apply(self, task):
+        found = unchecked(task)
+        if found:
+            task.require_action(f"{len(found)} files of the last round hold an unchecked change; {MOVE_IN}",
+                                context={"unchecked": found})
         return True

@@ -54,6 +54,16 @@ states:
     claim: "010.5"
 rules:
   - "Dates are in the Julian calendar, as the sources give them."
+works:                             # each work a text names, which it writes in italics
+  - name: "The Tale of the Heike"
+    claim: "020.40"
+checks:
+  - phrase: "the King"
+    needs: ["Francis", "Victor Emmanuel"]
+    say: "name the king: two kings are in this story"
+  - phrase: "the Heike"
+    within: ["The Tale of the Heike"]
+    say: "the Heike is the tale's title; the clan is the Taira"
 read:
   "010": <the value of `read` in the context, for each section>
 ```
@@ -64,7 +74,16 @@ read:
   and `forms` gives each other form with its years.
 - `claim` is the id of the claim where the name first stands. An entry that stands in no claim, such as the writer
   of a source, gives the number of its `section` in place of `claim`. An entry has the one or the other.
-- `also`, `other_forms` and `forms` are left out where an entry has none.
+- `also`, `other_forms` and `forms` are left out where an entry has none, and so are `works` and `checks`.
+
+A rule of `rules` is prose, which only a reader checks. So for each rule that keeps a phrase for one use, write an
+entry of `checks` too: the names check then reads every text and every marker's note for it, before any reviewer.
+`phrase` is matched as written, capitals included, so "the King" also finds "The King" and "the King's" and
+leaves "the king" alone. Give `needs` where the phrase is right only beside a name: the page must write one of
+those words somewhere. Give `within` where the phrase is right only inside a longer form: it is reported
+anywhere else. An entry has the one or the other, and `say` is the line the writer reads when the check finds
+it. Two places of one name need no entry: give each `name` its place in brackets, "Awa (Bōsō)" and "Awa
+(Shikoku)", and a page that writes "Awa" must write one of the words in the brackets.
 
 ## The record
 

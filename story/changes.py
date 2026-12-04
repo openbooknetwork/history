@@ -13,6 +13,11 @@ The types, the same for every producer:
 - `layout`: how a page is framed and drawn: its box, an icon, a line's style, a unit's rows.
 
 A change is accepted when it names every type it records (`recorded`). A change named `fact` may also reword.
+
+The text of a section has the wall. Its reviewers sit in three compartments in order, `section`, `story` and
+`revise`, and a change of the text is named by the compartment of the reviewer that made it: `story-fact`,
+`section-wording`. A reviewer lists the names it reads again, so a change of a later compartment asks no earlier
+one. Battles, maps, zones and images keep the four plain names.
 """
 
 import hashlib
@@ -30,8 +35,39 @@ SNAPSHOTS = ROOT / ".winslow" / "local" / "snapshots"
 
 # The types each producer declares, by its task's name: its `content_types`.
 ALL = ("fact", "geometry", "layout", "wording")
-DECLARED = {"write-texts": ("fact", "wording"), "find-images": ("fact", "wording"), "draw-maps": ALL,
+TEXT_TYPES = ("section-fact", "section-wording", "story-fact", "story-wording", "revise-fact", "revise-wording")
+DECLARED = {"write-texts": TEXT_TYPES, "find-images": ("fact", "wording"), "draw-maps": ALL,
             "build-battle": ALL, "draw-zones": ("fact", "geometry")}
+# The compartment of each reviewer that may change a text, by its task's name. A reviewer with no entry, such as
+# `check-images` or an auditor of maps or battles, names its changes plain.
+COMPARTMENT = {"check-texts": "section", "review-texts": "section", "edit-story": "story", "read-story": "story",
+               "audit-story": "story", "revise-facts": "revise", "revise-wording": "revise"}
+# The stories built before the self-check and the wall, by folder name. Their round files name a change of a text
+# `fact` or `wording`, and Winslow reads no change from a file that names a type its producer does not declare:
+# every pass a typed change carried would be lost, and the finished story's reviews would open again. So for these
+# stories the text and its reviewers keep the plain types of PLAIN and no compartment, and `story.reviews.unchecked`
+# holds none of their rounds.
+BEFORE_WALL = ("genpei-war", "expedition-of-the-thousand")
+PLAIN = {"write-texts": ("fact", "wording"), "check-texts": ("fact",), "review-texts": ("fact", "wording"),
+         "edit-story": ("fact",), "audit-story": ("fact", "geometry"), "revise-facts": ("fact",),
+         "revise-wording": ("fact", "wording")}
+
+
+def plain(name, story):
+    """The types a task of this name has in this story where they are not the ones its class sets: those of PLAIN
+    for a story of BEFORE_WALL, else None. `story` is the story's folder name."""
+    return PLAIN.get(name) if story in BEFORE_WALL else None
+
+
+def declared(name, story=None):
+    """The types the producer of this task name declares in a story."""
+    return plain(name, story) or DECLARED[name]
+
+
+def compartment(reviewer, producer, story=None):
+    """The compartment a reviewer's change of a producer's work is named with, by the two task names: None for any
+    producer but the text, for a reviewer with no compartment, and in a story of BEFORE_WALL."""
+    return COMPARTMENT.get(reviewer) if producer == "write-texts" and story not in BEFORE_WALL else None
 
 # The words that turn a sentence into its opposite.
 NEGATIONS = {"not", "no", "never", "nor", "none", "nothing", "without", "neither", "cannot"}
@@ -162,20 +198,27 @@ def computed(before, after):
     return sorted({kind for kind, _ in types_of(old, new)})
 
 
-def recorded(computed, declared):
+def recorded(computed, declared, compartment=None):
     """The types a change records, of a producer that declares these types: the computed ones, as a set, where there
-    are some and the producer declares each. Anything else, no type, a type the producer does not declare, a missing
-    snapshot (None), records the whole declared set: always accepted, it wakes too many reviewers, never too few."""
+    are some and the producer declares each. With a compartment each computed kind is named `<compartment>-<kind>`.
+    Anything else, no type, a type the producer does not declare, a missing snapshot (None), records the whole
+    declared set: it wakes too many reviewers, never too few."""
     declared = set(declared)
+    if computed and compartment:
+        computed = {f"{compartment}-{kind}" for kind in computed}
     return computed if computed and computed <= declared else declared
 
 
-def accepts(types, before, after, declared):
+def accepts(types, before, after, declared, compartment=None):
     """True when a change named with these types names every type it records. A change named `fact` may also
-    reword."""
+    reword. With a compartment, the one of the reviewer that made the change, a name of another compartment, a
+    plain name and a mix of two are refused: so is the whole declared set of a change with no snapshot."""
+    types, prefix = set(types), f"{compartment}-" if compartment else ""
+    if not all(name.startswith(prefix) for name in types):
+        return False
     kinds = computed(before, after)
-    allowed = set(types) | ({"wording"} if "fact" in types else set())
-    return recorded(None if kinds is None else set(kinds), declared) <= allowed
+    allowed = types | ({f"{prefix}wording"} if f"{prefix}fact" in types else set())
+    return recorded(None if kinds is None else set(kinds), declared, compartment) <= allowed
 
 
 def wording_kept(before, after):

@@ -35,7 +35,8 @@ runs `git add`, `commit` and `push`. No other agent runs a `git` command that wr
 
 At the end of each step:
 
-1. Copy the agents' cost records, `.winslow/local/agents/*.json`, into `content/<story>/.plan/run/`.
+1. Copy the agents' cost records, `.winslow/local/agents/*.json` and `.winslow/local/agents/costs.jsonl`, into
+   `content/<story>/.plan/run/`.
 2. Run `uv run python -m story.tools.transcripts_pack pack`. It adds what is new among the session's transcripts
    to `transcripts-pack/`. The transcripts end with the session, and they say why a step cost what it did.
 3. Save with the step's name in the message, `--also transcripts-pack`, and `--push`. The branch then reads as

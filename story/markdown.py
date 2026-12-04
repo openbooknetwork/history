@@ -69,6 +69,17 @@ def place_years(entry):
     return "; ".join([cell(entry.get("years")), *(f"also {form}" for form in also)])
 
 
+def check_line(check):
+    """One check of the names as a line: its phrase, where a text may write it, and what the check says."""
+    def forms_of(part):
+        value = check.get(part)
+        return ", ".join(f'"{cell(form)}"' for form in value) if isinstance(value, list) else ""
+
+    where = f"only inside {forms_of('within')}" if "within" in check else \
+        f"only on a page that also writes one of {forms_of('needs')}"
+    return f'- "{cell(check.get("phrase"))}" {where}: {cell(check.get("say"))}'
+
+
 TABLES = (
     ("people", "People", ("Who", "First named in", "Other forms in the sources"), forms,
      lambda e: (e.get("who"), first(e), ", ".join(e.get("other_forms") or []))),
@@ -81,7 +92,9 @@ TABLES = (
 
 
 def names(story):
-    """The names of the story as tables, a table for people, places and states, then the rules."""
+    """The names of the story as tables, a table for people, places and states, then the rules, the works and
+    the checks. The works and the checks are lists and no tables: names-check takes a table's rows for names,
+    and reads the two from names.yaml."""
     data, _ = Names(story).read()
     data = data if isinstance(data, dict) else {}
     out = [f"# Names of {story.name}", "", MADE.format(source="`.plan/names.yaml`"), ""]
@@ -92,6 +105,15 @@ def names(story):
                 out.append("| " + " | ".join([name(entry), *(cell(v) for v in values(entry))]) + " |")
         out.append("")
     out += ["## Rules", ""] + [f"- {cell(rule)}" for rule in data.get("rules") or []] + [""]
+    works = [w for w in data.get("works") or [] if isinstance(w, dict)] if isinstance(data.get("works"), list) else []
+    if works:
+        out += ["## Works", "", "Each is written in italics.", ""]
+        out += [f"- *{cell(w.get('name'))}*, first named in {first(w)}" for w in works] + [""]
+    checks = [c for c in data.get("checks") or [] if isinstance(c, dict)] if isinstance(data.get("checks"), list) \
+        else []
+    if checks:
+        out += ["## Checks", "", "The rules names-check reads in each text and in each marker's note.", ""]
+        out += [check_line(c) for c in checks] + [""]
     return "\n".join(out)
 
 

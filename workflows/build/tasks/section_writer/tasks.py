@@ -3,13 +3,15 @@
 from story import changes
 from story.constraints import BriefAgreed, BriefSliced
 from story.disk import first, tally
+from story.reviews import author_of
+from story.task import TypesByStory
 from winslow import Producer
 
 from ..base import SectionTask
 from ..cartographer.tasks import DrawMaps
 
 
-class WriteTexts(Producer, SectionTask):
+class WriteTexts(TypesByStory, Producer, SectionTask):
     """The texts of one section are written: one for each page of its plan that is no phase page, and the book's
     checks pass on them. Its reviewers are the fact checker and the section reviewer."""
 
@@ -29,7 +31,14 @@ class WriteTexts(Producer, SectionTask):
         return self.texts.fingerprint()
 
     def accepts_change(self, types, before, after):
-        return changes.accepts(types, before, after, self.content_types)
+        # A change is named by the compartment of its author, which Winslow does not pass on: the round file that
+        # holds the change says who made it. No author, or two, is a refusal, and a refused change asks everyone.
+        story = self.story.name
+        if changes.plain(self.get_name(), story):
+            return changes.accepts(types, before, after, self.get_content_types())
+        author = author_of(self, before, after)
+        compartment = changes.compartment(author, self.get_name(), story) if author else None
+        return bool(compartment) and changes.accepts(types, before, after, self.get_content_types(), compartment)
 
     def agent_context(self):
         return {"instructions": self.instructions, **self.pages_context()}

@@ -1,0 +1,156 @@
+"""The four workflows load as Winslow loads them, each with its task graph, on a finished story of content/. The
+reviewers of a text hold the check of their own change (story.constraints.SelfChecked)."""
+
+import sys
+
+import pytest
+from winslow.exceptions import TaskBlock
+from winslow.orchestrator import Orchestrator
+from winslow.review.graph import review_graph
+
+from story import changes
+from story.constraints import SelfChecked, TypesComputed
+from story.disk import CONTENT
+
+STORY = "expedition-of-the-thousand"
+SEATS = {"revise-facts", "revise-wording"}
+SELF_CHECKED = {"check-texts", "review-texts", "edit-story", "read-story", "audit-story", *SEATS}
+SECTION, LATER = {"check-texts", "review-texts"}, ("story-fact", "story-wording", "revise-fact", "revise-wording")
+
+
+def load(name, story, monkeypatch):
+    """The workflow of that name for the story, with its tasks, as `winslow show --initialize` builds it."""
+    monkeypatch.setattr(sys, "argv", ["winslow", "show", "--workflow", name, "--initialize", "--story", story])
+    base, unknown = Orchestrator.parse_args()
+    orchestrator = Orchestrator(base, unknown_args=unknown)
+    orchestrator.workflow_registry.collect_classes(orchestrator.directory)
+    orchestrator._collect_caches()
+    kind = orchestrator.workflow_registry[name]
+    workflow = kind(orchestrator.orchestrator_config, orchestrator._parse_workflow_args(kind),
+                    root_dir=orchestrator.directory)
+    workflow.initialize_tasks()
+    return workflow
+
+
+@pytest.fixture(autouse=True)
+def story():
+    if not (CONTENT / STORY).is_dir():
+        pytest.skip(f"{STORY} is not in content/")
+
+
+@pytest.mark.parametrize("name", ["outline", "pre-plan", "plan", "build"])
+def test_each_workflow_loads_its_task_graph(name, monkeypatch):
+    assert load(name, STORY, monkeypatch).tasks
+
+
+def test_the_reviewers_of_a_text_hold_the_self_check(monkeypatch):
+    tasks = load("build", STORY, monkeypatch).tasks
+    held = {}
+    for task in tasks:
+        constraints = [c for group in task._constraint_instances.values() for c in group]
+        if task._check_eligibility() and any(isinstance(c, SelfChecked) for c in constraints):
+            assert any(isinstance(c, TypesComputed) for c in constraints)
+            held[task.get_name()] = held.get(task.get_name(), 0) + 1
+    assert set(held) == SELF_CHECKED - SEATS     # the story was built before the wall: it has no seats
+    # one fact check and one review of the texts for each section
+    assert held["check-texts"] == held["review-texts"] > 1 and held["edit-story"] == 1
+
+
+def graph(monkeypatch, walled):
+    """The review graph of the build, as `winslow show --reviews` prints it. The story of content/ was built before
+    the wall: `walled` reads it as a story built with the wall."""
+    if walled:
+        monkeypatch.setattr(changes, "BEFORE_WALL", ())
+    return review_graph(load("build", STORY, monkeypatch), {"story": STORY})
+
+
+def names(keys):
+    return {key.rsplit("-", 1)[0] for key in keys}
+
+
+def test_no_section_role_is_asked_by_a_change_of_a_later_compartment(monkeypatch):
+    texts = [p for p in graph(monkeypatch, walled=True)["producers"] if p["task"] == "write-texts"]
+    assert len(texts) > 1
+    for producer in texts:
+        wakes = producer["wakes"]
+        assert producer["declares"] == sorted(changes.TEXT_TYPES)
+        assert all(not names(wakes[name]) & SECTION for name in LATER)
+        assert names(wakes["section-fact"]) == {"check-texts", "review-texts", "edit-story", "audit-story", *SEATS}
+        assert names(wakes["section-wording"]) == {"review-texts", "revise-wording"}
+        assert names(wakes["story-fact"]) == {"edit-story", "audit-story", *SEATS}
+        assert names(wakes["story-wording"]) == {"revise-wording"}
+        # both seats under `revise-fact`, the wording seat alone under `revise-wording`
+        assert names(wakes["revise-fact"]) == SEATS and names(wakes["revise-wording"]) == {"revise-wording"}
+        # the reader names no type of a text; an untyped change asks all seven
+        assert all("read-story" not in names(wakes[name]) for name in changes.TEXT_TYPES)
+        assert names(wakes["untyped"]) == SELF_CHECKED and names(producer["reviewers"]) == SELF_CHECKED
+
+
+def test_battles_maps_zones_and_images_keep_their_rows_with_and_without_the_wall(monkeypatch):
+    plain = graph(monkeypatch, walled=False)
+    others = {p["key"]: p for p in plain["producers"] if p["task"] != "write-texts"}
+    assert {p["task"] for p in others.values()} == {"draw-zones", "draw-maps", "build-battle", "find-images"}
+    assert all(not names(p["reviewers"]) & SEATS for p in others.values())
+    walled = graph(monkeypatch, walled=True)
+    assert {p["key"]: p for p in walled["producers"] if p["task"] != "write-texts"} == others
+    # a story built before the wall keeps the plain types of its texts
+    text = next(p for p in plain["producers"] if p["task"] == "write-texts")
+    assert text["declares"] == ["fact", "wording"]
+    assert names(text["wakes"]["wording"]) == {"review-texts", "read-story"}
+    assert names(text["wakes"]["fact"]) == SELF_CHECKED - SEATS
+
+
+def test_a_story_built_before_the_wall_has_no_seats(monkeypatch):
+    """Its build is finished: a new reviewer would ask for a first round of every text, and open it again."""
+    old = load("build", STORY, monkeypatch)
+    seats = [task for task in old.tasks if task.get_name() in SEATS]
+    assert len(seats) == 2 and not any(task._check_eligibility() for task in seats)
+    assert not any(task["task"] in SEATS for task in review_graph(old, {"story": STORY})["reviewers"])
+    for task in old.tasks:
+        assert not names(r.identity_key for r in getattr(task, "reviewers", ())) & SEATS
+    monkeypatch.setattr(changes, "BEFORE_WALL", ())
+    new = load("build", STORY, monkeypatch)
+    assert all(task._check_eligibility() for task in new.tasks if task.get_name() in SEATS)
+
+
+def test_the_seats_come_last_and_review_the_texts_alone(monkeypatch):
+    found = graph(monkeypatch, walled=True)
+    seats = {r["task"]: r for r in found["reviewers"] if r["task"] in SEATS}
+    texts = {p["key"] for p in found["producers"] if p["task"] == "write-texts"}
+    assert set(seats) == SEATS and all(set(seat["reviewed"]) == texts for seat in seats.values())
+    assert seats["revise-facts"]["groups"] == ["fact-checker"] and seats["revise-facts"]["agent_name"] == "fact-checker"
+    assert seats["revise-wording"]["groups"] == ["section-reviewer"]
+    assert seats["revise-wording"]["agent_name"] == "section-reviewer"
+    assert seats["revise-facts"]["content_types"] == ["revise-fact", "section-fact", "story-fact"]
+    assert seats["revise-wording"]["content_types"] == sorted(changes.TEXT_TYPES)
+    assert {seat["max_reviews"] for seat in seats.values()} == {12}
+    assert "audit-story" in names(seats["revise-facts"]["waits_for"])
+    assert {"audit-story", "revise-facts"} <= names(seats["revise-wording"]["waits_for"])
+    # no task of the build waits for a seat but the wording seat
+    waiting = [t["task"] for t in [*found["producers"], *found["reviewers"]] if names(t["waits_for"]) & SEATS]
+    assert waiting == ["revise-wording"]
+
+
+def test_the_seats_wait_for_the_story_audit_and_the_wording_seat_for_the_fact_seat(monkeypatch):
+    monkeypatch.setattr(changes, "BEFORE_WALL", ())
+    tasks = {t.get_name(): t for t in load("build", STORY, monkeypatch).tasks if t.get_name() in SEATS}
+    passed = set()
+    for task in tasks.values():
+        # the module as Winslow loaded it
+        monkeypatch.setattr(sys.modules[type(task).__module__], "reviewer_passed",
+                            lambda reviewer: reviewer.get_name() in passed)
+
+    def blocked(name):
+        try:
+            return not tasks[name].can_check()
+        except TaskBlock as block:
+            return str(block)
+
+    assert "story audit" in blocked("revise-facts") and "story audit" in blocked("revise-wording")
+    passed.add("audit-story")
+    assert blocked("revise-facts") is False and "fact seat" in blocked("revise-wording")
+    passed.add("revise-facts")
+    assert blocked("revise-wording") is False
+    # a fix of the auditor opens the audit again, and both seats wait again
+    passed.discard("audit-story")
+    assert "story audit" in blocked("revise-facts") and "story audit" in blocked("revise-wording")

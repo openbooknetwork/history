@@ -7,9 +7,14 @@ own, which ends when its work is done. Run from the root of the repository, with
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
 agent name that has a task in ACTION_REQUIRED and no agent at work. A role's tools and model are those of its file
-in .claude/agents/. Each agent's result is in .winslow/local/agents/. The launcher ends when no task asks for work
-and no agent is at work, and prints what is left. An agent whose tasks ask for the same thing after two runs is
-started no more: a person looks at it.
+in .claude/agents/. The launcher ends when no task asks for work and no agent is at work, and prints what is left. An
+agent whose tasks ask for the same thing after two runs is started no more: a person looks at it.
+
+An agent's dispatch carries its task keys and what Winslow asked of each task that asks, so the agent starts its
+first task without asking Winslow. Each agent's result is a file of its own in .winslow/local/agents/, named by the
+story, the agent and the time of its start. For each agent that ends, the launcher adds a line to costs.jsonl in
+that folder: its tasks, the review rounds written while it ran, its cost and its time. The rounds are those of the
+session's own workflow folder, which the launcher reads from the manifest Winslow keeps of the session.
 """
 
 import argparse
@@ -19,7 +24,10 @@ import re
 import subprocess
 import time
 from collections import Counter
+from datetime import UTC, datetime
+from glob import escape
 from pathlib import Path
+from types import SimpleNamespace
 
 from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
@@ -27,7 +35,21 @@ from mcp.client.streamable_http import streamable_http_client
 URL = "http://127.0.0.1:8866/mcp"
 ROLES = Path(".claude/agents")
 LOGS = Path(".winslow/local/agents")
+REVIEWS = Path(".winslow/local/reviews")
+# Where Winslow keeps the manifest of each open session.
+SESSIONS = Path(".winslow/local/state/open")
 TRIES = 2
+# The most bytes of a dispatch's asks: Linux allows about 128 KB for one argument of a command.
+CAP = 60_000
+TOO_LONG = "too long: check this task"
+CUT = " [cut: check this task]"
+# A round folder, as Winslow names it.
+ROUND = re.compile(r"review-[1-9][0-9]*")
+START = ("Start your first task from its line: do not ask Winslow for your tasks or check them first. A context with "
+         "`review`\nis a later round. The lines can be minutes old and serve that first task only: once you check a "
+         "task, Winslow's\nanswer replaces them all. Where the folder under `write` exists already, check the task "
+         "first. You MUST check all\nyour task keys after your work and before you report: that check decides what is "
+         "done, never these lines.")
 
 
 def front_matter(role):
@@ -52,12 +74,77 @@ def text(result):
     return "".join(part.text for part in result.content)
 
 
+def now():
+    """The time, in UTC."""
+    return datetime.now(UTC)
+
+
+def asks_block(keys, asks, at):
+    """The part of a dispatch that gives an agent its task keys and what Winslow asked of each task that asks, one
+    line of JSON a task. Over CAP bytes the longest context gives way to a note, then the next longest. Where the
+    block is still too long with no context left, the long messages are cut to one length, the longest with which
+    the block fits. Keys stay."""
+    asks = [dict(ask) for ask in asks]
+
+    def block():
+        lines = "\n".join(json.dumps(ask, ensure_ascii=False) for ask in asks)
+        return (f"Your task keys: {json.dumps(keys)}\nWhat Winslow asked of you at {at:%Y-%m-%dT%H:%M:%SZ}, one task "
+                f"a line:\n{lines}\n{START}")
+
+    def size(ask):
+        return len(json.dumps(ask["context"], ensure_ascii=False).encode())
+
+    while len(block().encode()) > CAP:
+        long = [ask for ask in asks if ask["context"] != TOO_LONG]
+        if not long:
+            break
+        max(long, key=size)["context"] = TOO_LONG
+    if len(block().encode()) <= CAP:
+        return block()
+    said = [str(ask["message"] or "").encode() for ask in asks]
+
+    def cut(limit):
+        for ask, message in zip(asks, said):
+            if len(message) > limit:
+                ask["message"] = message[:limit].decode(errors="ignore") + CUT
+        return len(block().encode()) <= CAP
+
+    # the most bytes of a message with which the block fits: every longer message is cut to it
+    least, most = 0, max(map(len, said))
+    while least < most:
+        middle = (least + most + 1) // 2
+        least, most = (middle, most) if cut(middle) else (least, middle - 1)
+    cut(least)
+    return block()
+
+
+def letters(number):
+    """What a time stamp gains where its file exists: nothing for 0, then b to z, then bb."""
+    found = ""
+    while number:
+        number, digit = divmod(number - 1, 25)
+        found = "bcdefghijklmnopqrstuvwxyz"[digit] + found
+    return found
+
+
+def round_folders(namespace, keys):
+    """The round folders of some task keys in one workflow's folder, `<namespace>/<key>/review-<n>`: another story's
+    workflow can hold the same keys. None where the namespace is not known."""
+    if namespace is None:
+        return None
+    return {f"{namespace}/{key}/{folder.name}"
+            for key in keys for folder in (REVIEWS / namespace).glob(f"{escape(key)}/review-*")
+            if folder.is_dir() and ROUND.fullmatch(folder.name)}
+
+
 class Launcher:
-    def __init__(self, call, story, session, dry, note):
+    def __init__(self, call, workflow, story, session, dry, note):
         self.call, self.story, self.session, self.dry, self.note = call, story, session, dry, note
+        self.workflow = workflow  # the workflow's name, such as `build`
+        self.folder = None        # the workflow's folder under the reviews, once the session's manifest gives it
         self.tried = Counter()   # runs of an agent name while its tasks asked the same thing
         self.asked = {}          # what an agent name's tasks asked when its last run started
-        self.agents = {}         # the process of each agent name at work, and the file of its result
+        self.agents = {}         # each agent name at work: its process, the file of its result, and its start
 
     async def batch(self, tool, keys):
         """Submits a check or run batch and returns each task's outcome, by key."""
@@ -68,23 +155,75 @@ class Launcher:
                 return answer["tasks"]
             await asyncio.sleep(1)
 
-    def start(self, name, task):
-        """Starts the agent of a name as a process of its own, with the dispatch its tasks need."""
+    def namespace(self):
+        """The name of the folder that holds this session's reviews, such as `build-genpei-war-ff5b6496`: the
+        `workflow_namespace` of the manifest Winslow wrote for the session. None where no manifest of this
+        workflow and story is found: the name ends in a digest that only Winslow computes."""
+        if self.folder is None:
+            try:
+                manifest = json.loads((SESSIONS / self.session / "manifest.json").read_text())
+            except (OSError, ValueError):
+                return None
+            values = manifest.get("workflow_values") or {}
+            if manifest.get("workflow_class") == self.workflow and values.get("story") == self.story:
+                self.folder = manifest.get("workflow_namespace")
+        return self.folder
+
+    def start(self, name, task, keys, asks, at):
+        """Starts the agent of a name as a process of its own, with the dispatch its tasks need: the keys of all its
+        tasks, and what Winslow asked of those that ask, as the check at the time `at` gave it."""
         role = (task.get("groups") or [name])[0]
         params = "".join(f"\n{key}: \"{value}\"" for key, value in (task.get("parameters") or {}).items())
         dispatch = f"story: {self.story}\nwinslow session: {self.session}\nagent name: {name}{params}"
         dispatch += "\n\nRead `agents/winslow.md` in full: it says how you find your tasks, what each one wants, and " \
                     "when you are done."
+        dispatch += f"\n\n{asks_block(keys, asks, at)}"
         dispatch += f"\n\n{self.note}" if self.note else ""
         if self.dry:
             print(f"would start {name} ({role}) with:\n  " + dispatch.replace("\n", "\n  "), flush=True)
             return
         LOGS.mkdir(parents=True, exist_ok=True)
-        log = LOGS / f"{self.story}-{name}-{sum(self.tried.values())}.json"
-        process = subprocess.Popen(command(role, dispatch), stdin=subprocess.DEVNULL, stdout=log.open("w"),
-                                   stderr=subprocess.STDOUT)
-        self.agents[name] = (process, log, time.monotonic())
+        log, result = self.result_file(name)
+        agent = SimpleNamespace(log=log, began=time.monotonic(), keys=keys, tasks=[ask["key"] for ask in asks],
+                                rounds=round_folders(self.namespace(), keys))
+        try:
+            with result:
+                agent.process = subprocess.Popen(command(role, dispatch), stdin=subprocess.DEVNULL, stdout=result,
+                                                 stderr=subprocess.STDOUT)
+        except OSError as err:
+            # the system refused the command, as with an argument that is too long: the launcher goes on
+            self.costs_line(name, agent, {}, None)
+            print(f"could not start {name} ({role}): {err}", flush=True)
+            return
+        self.agents[name] = agent
         print(f"started {name} ({role})", flush=True)
+
+    def costs_line(self, name, agent, result, code):
+        """Adds an agent's line to the costs file, and returns the line: its tasks, the round folders new since its
+        start, its cost and its time. The cost is None, unknown, where the result does not give it."""
+        before, after = agent.rounds, round_folders(self.namespace(), agent.keys)
+        line = {"time": f"{now():%Y-%m-%dT%H:%M:%SZ}", "story": self.story, "workflow": self.namespace(),
+                "session": self.session, "agent": name, "tasks": agent.tasks,
+                "rounds": None if after is None else sorted(after - (before or set())),
+                "usd": result.get("total_cost_usd"),
+                # the clock of the launcher: Claude's own duration_ms leaves out much of a long run
+                "seconds": round(time.monotonic() - agent.began), "session_id": result.get("session_id"),
+                "exit": code, "log": agent.log.name}
+        # the whole line in one write, so that two launchers never mix their lines
+        with (LOGS / "costs.jsonl").open("a") as costs:
+            costs.write(json.dumps(line) + "\n")
+        return line
+
+    def result_file(self, name):
+        """A new file for an agent's result, and the file open: its name holds the time of the start, and a letter
+        too where that name is taken, so no result is written over."""
+        number = 0
+        while True:
+            log = LOGS / f"{self.story}-{name}-{now():%Y%m%dT%H%M%SZ}{letters(number)}.json"
+            try:
+                return log, log.open("x")
+            except FileExistsError:
+                number += 1
 
     def running(self):
         """The command lines of the agents of this session that run, started by this launcher or one before it.
@@ -98,47 +237,59 @@ class Launcher:
         """True when an agent of this name and session runs that this launcher did not start: one a launcher
         before it started, which goes on after that launcher ends."""
         agent = f"agent name: {name}"
-        return any(f"{agent}\n" in line or f"{agent} " in line for line in self.running())
+        # the name is in the dispatch's first paragraph, up to the first blank line: a context after it can hold
+        # the same words
+        heads = [line.split("\n\n")[0] + "\n" for line in self.running()]
+        return any(f"{agent}\n" in head or f"{agent} " in head for head in heads)
 
     def ended(self):
-        """Forgets each agent whose process ended, and says what it cost."""
-        for name, (process, log, began) in list(self.agents.items()):
-            if process.poll() is None:
+        """Forgets each agent whose process ended, says what it cost, and adds its line to the costs file. Returns
+        the names that ended."""
+        names = []
+        for name, agent in list(self.agents.items()):
+            if agent.process.poll() is None:
                 continue
             del self.agents[name]
+            names.append(name)
             try:
-                result = json.loads(log.read_text())
-                # the clock of the launcher: Claude's own duration_ms leaves out much of a long run
-                said = f"{result.get('total_cost_usd', 0):.2f} usd, {round((time.monotonic() - began) / 60)} min"
-            except ValueError:
-                said = f"exit {process.returncode}, see {log}"
-            print(f"ended {name}: {said}", flush=True)
+                result = json.loads(agent.log.read_text())
+            except (OSError, ValueError):
+                result = None
+            line = self.costs_line(name, agent, result if isinstance(result, dict) else {}, agent.process.returncode)
+            said = f"exit {line['exit']}, see {agent.log}" if line["usd"] is None else f"{line['usd']:.2f} usd"
+            print(f"ended {name}: {said}, {round(line['seconds'] / 60)} min", flush=True)
+        return names
 
     async def round(self):
         """One round. Returns False when nothing is left to do."""
         roster = [json.loads(part.text) for part in (await self.call("roster", session_id=self.session)).content]
         tasks = {t["key"]: t for t in roster}
         outcomes = await self.batch("check_tasks", list(tasks))
+        checked = now()
         failed = [key for key, o in outcomes.items() if o["status"] == "FAILED"]
         if failed and not self.dry:
             outcomes |= await self.batch("run_tasks", failed)
-        self.ended()
-        asking = {}
+        ended = self.ended()
+        asking, sent = {}, {}
         for key, o in outcomes.items():
             name = tasks[key].get("agent_name")
             if o["status"] == "ACTION_REQUIRED" and name:
                 # the context too: two rounds of failures can carry the same message
                 said = json.dumps(o.get("signal_context"), sort_keys=True)
                 asking.setdefault(name, []).append((key, o.get("signal_message"), said))
+                sent.setdefault(name, []).append(
+                    {"key": key, "message": o.get("signal_message"), "context": o.get("signal_context")})
         for name, asks in asking.items():
-            if name in self.agents or self.running_elsewhere(name):
+            # an agent that ended in this round may have worked after the check: its asks wait for the next check
+            if name in self.agents or name in ended or self.running_elsewhere(name):
                 continue
             same = self.asked.get(name) == asks
             self.tried[name] = self.tried[name] + 1 if same else 1
             if self.tried[name] > TRIES:
                 continue
             self.asked[name] = asks
-            self.start(name, tasks[asks[0][0]])
+            keys = [task["key"] for task in roster if task.get("agent_name") == name]
+            self.start(name, tasks[asks[0][0]], keys, sent[name], checked)
         stuck = [name for name in asking if self.tried[name] > TRIES]
         # a run this round can open a gate the round checked before it, so a round with a run is never the last
         if not failed and not self.agents and not self.running() and set(asking) <= set(stuck):
@@ -177,7 +328,7 @@ async def main():
                         session = started["session"]["session_id"]
                     if launcher is None:
                         print(f"session {session}", flush=True)
-                        launcher = Launcher(call, args.story, session, args.dry_run, args.note)
+                        launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, args.note)
                     launcher.call = call
                     while await launcher.round() and not args.dry_run:
                         await asyncio.sleep(args.every)

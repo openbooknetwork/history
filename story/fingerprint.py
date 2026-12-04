@@ -6,19 +6,31 @@
     uv run python -m story.fingerprint <story> battle <section> <battle>
     uv run python -m story.fingerprint <story> zones
 
-A reviewer that changed the work adds `--since <fingerprint>`, the fingerprint its context gave for the producer's
-file, and gets the two lines it copies into that file: `after`, the fingerprint now, and `changes`, the types of the
-change between the two, computed from their snapshots (story.changes.recorded).
+A reviewer that changed the work adds `--since <fingerprint> --round <path>`: the fingerprint its context gave for
+the producer's file, and the path its context gives under `write`. The command then checks the change before it
+prints (story.selfcheck):
+
+- It runs the names check and the linter on the files that differ between the two versions. Where they report, it
+  prints their lines and "not checked", prints no `after`, and ends with status 1.
+- Else it prints three lists: each sentence that differs, old and new; every earlier `did` of any reviewer for a
+  page of those sentences; and the lines of the close-wording script for the new sentences of a text.
+- Then the two lines the reviewer copies into that file: `after`, the fingerprint now, and `changes`, the types of
+  the change between the two, computed from their snapshots (story.changes.recorded). A change of a text is named
+  with the compartment of the reviewer whose folder `--round` is in: `story-fact` for the editor's.
+
+The zones have no section, so their change is listed and not checked. `--since` without `--round` prints this text.
 """
 
 import sys
+from pathlib import Path
 
-from . import changes
+from . import changes, selfcheck
 from .battles import BattlePages
 from .disk import CONTENT
 from .imagelist import SectionImages
 from .maps import SectionMaps
 from .pagelists import PageLists
+from .reviews import producer_key
 from .texts import SectionTexts
 from .zones import Zones
 
@@ -40,29 +52,85 @@ def fingerprint(story_id, kind, section=None, battle=None):
 # The producer of each kind, by its task's name.
 PRODUCERS = {"texts": "write-texts", "maps": "draw-maps", "images": "find-images", "battle": "build-battle",
              "zones": "draw-zones"}
+UNKNOWN = "  not known: a snapshot is missing"
+NOT_CHECKED = "not checked: put these right and run again"
 
 
-def since(before, after, declared):
+def since(before, after, declared, compartment=None):
     """The lines a reviewer copies for the change from one fingerprint to the other, of a producer that declares
-    these types. The fingerprint now has its snapshot, as computing it saved one."""
+    these types, named with the reviewer's compartment where the work is a text. The fingerprint now has its
+    snapshot, as computing it saved one."""
     if before == after:
         return "no change: write neither `after` nor `changes`"
     kinds = changes.computed(before, after)
-    types = changes.recorded(None if kinds is None else set(kinds), declared)
+    types = changes.recorded(None if kinds is None else set(kinds), declared, compartment)
     return f'after: "{after}"\nchanges: [{", ".join(sorted(types))}]'
 
 
+def parameters(kind, section=None, battle=None):
+    """The parameters of the producer of a kind, which its identity key is made from."""
+    return {**({"section": section} if kind != "zones" else {}), **({"battle": battle} if kind == "battle" else {})}
+
+
+def checked(before, now, round_path, story_id, kind, section=None, battle=None):
+    """What the command prints for a change, as lines, and whether the change is checked: the reports of the
+    names check and the linter alone where there are some, else the three lists."""
+    differing = selfcheck.differing(before, now)
+    if kind != "zones":
+        # with no snapshot of the version before, every file of the work as it stands is checked
+        files = differing if differing is not None else changes.load(now) or {}
+        found = selfcheck.reports(story_id, section, [name for name in files if name != "part"])
+        if found:
+            return [*found, NOT_CHECKED], False
+    lines = ["changed sentences, old then new:"]
+    if differing is None:
+        return [*lines, UNKNOWN, "earlier fixes of the changed pages:", UNKNOWN,
+                "close wording of the new sentences:", UNKNOWN], True
+    pairs = {name: selfcheck.sentences(old, new, name) for name, (old, new) in differing.items()}
+    for name, found in pairs.items():
+        lines.append(f"  {name}:")
+        for old, new in found:
+            lines += [f"    old: {old}" if old is not None else "    old: (none)",
+                      f"    new: {new}" if new is not None else "    new: (none)"]
+    pages = sorted({page for page in map(selfcheck.page_of, differing) if page})
+    key = producer_key(PRODUCERS[kind], parameters(kind, section, battle))
+    lines.append("earlier fixes of the changed pages:")
+    earlier = selfcheck.earlier(Path(round_path).parent.parent, key, pages)
+    lines += [f"  {e['reviewer']}, round {e['round']}, {e['page']}: {e['did']}" for e in earlier] or ["  (none)"]
+    lines.append("close wording of the new sentences:")
+    new = [new for name, found in pairs.items() if name.endswith(".md") for _, new in found if new]
+    close = selfcheck.close(story_id, section, pages, new) if kind == "texts" else []
+    lines += [f"  {line}" for line in close] or ["  (none)"]
+    return lines, True
+
+
+def option(args, name):
+    """The value of an option and the arguments without it: None where it is not given, "" where it has no value."""
+    if name not in args:
+        return None, args
+    at = args.index(name)
+    return (args[at + 1] if at + 1 < len(args) else ""), args[:at] + args[at + 2:]
+
+
 def main(args):
-    before = None
-    if "--since" in args:
-        at = args.index("--since")
-        before, args = (args[at + 1] if at + 1 < len(args) else None), args[:at] + args[at + 2:]
-        if not before:
-            sys.exit(__doc__)
+    before, args = option(args, "--since")
+    round_path, args = option(args, "--round")
+    if before == "" or round_path == "" or (before is None) != (round_path is None):
+        sys.exit(__doc__)
     if len(args) < 2 or args[1] not in {*KINDS, "zones"} or (args[1] != "zones" and len(args) < 3):
         sys.exit(__doc__)
     now = fingerprint(*args)
-    print(since(before, now, changes.DECLARED[PRODUCERS[args[1]]]) if before else now)
+    if not before:
+        print(now)
+        return
+    if before != now:
+        lines, ok = checked(before, now, round_path, *args)
+        print("\n".join(lines))
+        if not ok:
+            sys.exit(1)
+    # the fixer's task is the name of its folder, the one above the round's, without its digest
+    producer, fixer = PRODUCERS[args[1]], Path(round_path).parent.name.rsplit("-", 1)[0]
+    print(since(before, now, changes.declared(producer, args[0]), changes.compartment(fixer, producer, args[0])))
 
 
 if __name__ == "__main__":

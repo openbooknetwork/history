@@ -40,7 +40,8 @@ tells you nothing to do.
 ## Who finds it fixes it
 
 An agent that finds a fault fixes it then and there. To write a fault down and wait for somebody else to fix it
-costs a round for a thing you could have closed.
+costs a round for a thing you could have closed. A later round of a review reads what "A later round" in
+`agents/reviews.md` says, and fixes or fails what it finds there in the same way.
 
 - **Fix what you find,** in whatever file it is, where you have in front of you what the fix rests on: the line
   of the source, the entry of the plan, the rule. A wrong date in a text, a marker's note, a zone missing from a
@@ -65,7 +66,7 @@ its cause with a rule or a script.
 ## Turns
 
 Your whole context is sent again on every turn, so what you read once you pay for on each turn after it. Keep
-your turns few.
+your turns few. The steps of `agents/reviews.md`, Check your own change, are not turns to save.
 
 - Calls that do not wait on each other go in one turn: several files to read, several passages to find, several
   checks to run. One lookup a turn is the costly way to work.

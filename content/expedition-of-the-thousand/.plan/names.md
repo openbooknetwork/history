@@ -354,3 +354,9 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 - The royal army of Victor Emmanuel is "Piedmontese" until 17 March 1861 and "Italian" after it; the sources' "Sardinian" and "North Italian" are not written.
 - Italian words keep their Italian form, explained once per page: the squadre (bands of armed Sicilians), the picciotti (their young men), the Cacciatori delle Alpi (Hunters of the Alps), the Bersaglieri (light infantry), the Decurionato (the town council of Marsala).
 - Ships keep the names the sources give, and a British warship takes HMS before its name once per page: the Piemonte, the Lombardo, HMS Hannibal.
+
+## Checks
+
+The rules names-check reads in each text and in each marker's note.
+
+- "the King" only on a page that also writes one of "Francis", "Victor Emmanuel": name the king: two kings are in this story

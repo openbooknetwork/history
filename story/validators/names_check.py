@@ -8,6 +8,15 @@ section than its "First named in" gives, and a name several people of the People
 without the words that tell which of them it means, in its text or on its map. `names_check()` returns the
 problems; the command line prints them one a line, or `ok`, and ends with status 1 when there is one.
 
+It also checks the rules a story states for a script, in a page's text and in the notes of its markers, never in
+a label, which is told apart by where it sits on the map:
+
+- a name two rows of the Places table share, "Awa (Bōsō)" and "Awa (Shikoku)", on a page that writes none of the
+  words in their brackets;
+- a phrase of `checks` of `.plan/names.yaml` outside each longer form of its `within`, or on a page that writes
+  none of the words of its `needs`;
+- a work of `works` of names.yaml that a text does not write in italics.
+
 It reads YAML with story/yamlread.py. story/validators/close_wording.py shares its patterns and readers."""
 
 import json
@@ -48,6 +57,11 @@ SKIPPED = re.compile(r"\s*(@|>)")
 LINK = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
 LIST_MARK = re.compile(r"^\s*(?:[-+]|[0-9]+\.)\s+", re.M)
 SENTENCE_END = regex.compile(r"(?<=[.!?][)’']*) (?=[^\p{Ll}])")
+QUOTED = re.compile('“[^”]*”|"[^"]*"')
+# A run of a line in italics, between two `*`, two `***` or two `_`: `**` is bold, `\*` is the mark of a note,
+# and a `*` before a space opens a list item.
+ITALICS = re.compile(r"(?<![\\*])(\*\*\*|\*)(?![\s*])(?:\\\*|[^*])+?(?<![\s\\*])\1(?!\*)"
+                     r"|(?<![\\\w])_(?![\s_])[^_]+?(?<!\s)_(?![\w_])")
 
 
 def said_entries(v):
@@ -103,10 +117,11 @@ def number(s):
     return int(m[0]) if m else None
 
 
-def sentences(md):
-    """A text as sentences, without its headings, sources list, @ lines, block quotes, quotations and markup."""
+def kept_lines(md):
+    """The lines of a text that are read, each with its number in the file: no heading, sources list, @ line or
+    block quote."""
     kept, sources = [], False
-    for line in md.split("\n"):
+    for at, line in enumerate(md.split("\n"), 1):
         heading = HEADING.match(line)
         if heading:
             sources = bool(SOURCES.match(strip(heading[1])))
@@ -114,23 +129,50 @@ def sentences(md):
                 continue
         if sources or SKIPPED.match(line):
             continue
-        kept.append(line)
+        kept.append((at, line))
+    return kept
+
+
+def sentences(md):
+    """A text as sentences, without its headings, sources list, @ lines, block quotes, quotations and markup."""
     out = []
-    for para in re.split(r"\n\s*\n", "\n".join(kept)):
+    for para in re.split(r"\n\s*\n", "\n".join(line for _, line in kept_lines(md))):
         para = LINK.sub(lambda m: m[1], para)
-        para = re.sub('“[^”]*”|"[^"]*"', " … ", para)
+        para = QUOTED.sub(" … ", para)
         para = re.sub(r"[*_`]", "", re.sub(r"\\\*", " ", para))
         para = strip(re.sub(r"\s+", " ", LIST_MARK.sub("", para)))
         out += [s for s in SENTENCE_END.split(para) if s]
     return out
 
 
+def plain_lines(md):
+    """The lines of a text as `sentences()` cleans them, each with its number in the file. A quotation or a link
+    that runs over several lines keeps their count."""
+    def over(m, kept):
+        return kept + "\n" * (m[0].count("\n") - kept.count("\n"))
+
+    out, para = [], []
+    for at, line in [*kept_lines(md), (0, "")]:
+        if strip(line):
+            para.append((at, line))
+            continue
+        text = LINK.sub(lambda m: over(m, m[1]), "\n".join(line for _, line in para))
+        text = QUOTED.sub(lambda m: over(m, " … "), text)
+        text = re.sub(r"[*_`]", "", re.sub(r"\\\*", " ", text))
+        cleaned = [strip(re.sub(r"\s+", " ", LIST_MARK.sub("", line))) for line in text.split("\n")]
+        out += [(at, line) for (at, _), line in zip(para, cleaned) if line]
+        para = []
+    return out
+
+
 class Row:
     """A row of a table of names.md. Rows of the People table get `key`, `rest` and `telling` when grouped."""
 
-    def __init__(self, table, name, forms, who, first, several):
+    def __init__(self, table, name, forms, who, first, several, brackets=()):
         self.table, self.name, self.forms, self.who, self.first, self.several = table, name, forms, who, first, several
         self.key, self.rest, self.telling = None, [], set()
+        self.brackets = list(brackets)   # what the Name cell says in brackets: "Awa (Shikoku)" gives "Shikoku"
+        self.others = []                 # the forms of its "Other forms" cell, which a text does not write
 
 
 class NamesFileError(Exception):
@@ -168,7 +210,9 @@ def read_rows(names_file, known, stems):
         # "Andromachus, Menedemus, Caranus" is three people, "Nicanor, the fleet commander" is one
         several = len(parts) > 1 and all(regex.fullmatch(r"\p{Lu}[\p{L}\p{M}-]*", p) for p in parts)
         forms = [f for f in map(plain, parts if several else name.split(";")) if f]
-        rows.append(Row(table, plain(name), forms, cell("Who"), cell("First named in"), several))
+        brackets = re.findall(r"\(([^)]*)\)", cell("Name"))
+        rows.append(Row(table, plain(name), forms, cell("Who"), cell("First named in"), several, brackets))
+        rows[-1].others = [f for f in map(plain, cell("Other forms").split(", ")) if f]
     return rows
 
 
@@ -203,6 +247,60 @@ def group_people(rows):
         if len(rows_) > 1 or rows_[0].rest:
             shared[key] = rows_
     return shared
+
+
+def group_places(rows):
+    """The names two rows or more of the Places table share, where brackets tell each apart, each to its rows,
+    to the words of the brackets, in lower case, and to the longer forms of names.md that hold the name and
+    mean another row: "Awa" to "bōsō" and "shikoku", and to "Awa no Mimbu Shigeyoshi". A name whose brackets
+    give no word of more than three letters is left out: no page could tell its places apart."""
+    groups = {}
+    for row in rows:
+        if row.table == "Places":
+            groups.setdefault(row.name, []).append(row)
+    shared = {}
+    for name, rows_ in groups.items():
+        if name and len(rows_) > 1 and all(r.brackets for r in rows_):
+            telling = {w.lower() for r in rows_ for b in r.brackets for w in words(b) if len(w) > 3}
+            longer = {f for r in rows for f in [*r.forms, *r.others] if f != name and finder(name).search(f)}
+            if telling:
+                shared[name] = (rows_, telling, [finder(f) for f in sorted(longer, key=lambda f: -len(f))])
+    return shared
+
+
+def texts_of(v):
+    """A list's items where each is a text with more than white space, else None."""
+    whole = isinstance(v, list) and v and all(isinstance(x, str) and strip(x) for x in v)
+    return [strip(x) for x in v] if whole else None
+
+
+def stated(story):
+    """The `checks` and the `works` of a story's names.yaml: each check as (phrase, "within" or "needs", its
+    forms, what to say), and each work's name. An entry of another shape is left out: story/names.py refuses it
+    when the names are decided. Both are empty for a story with no names.yaml."""
+    file = os.path.join(story, ".plan/names.yaml")
+    data = load_or_empty(file) if os.path.exists(file) else {}
+    checks, works = [], []
+    for entry in said_entries(get(data, "checks")) if isinstance(get(data, "checks"), list) else []:
+        phrase, say = get(entry, "phrase"), get(entry, "say")
+        kinds = [kind for kind in ("within", "needs") if texts_of(get(entry, kind))]
+        if isinstance(phrase, str) and strip(phrase) and isinstance(say, str) and len(kinds) == 1:
+            checks.append((strip(phrase), kinds[0], texts_of(entry[kinds[0]]), strip(say)))
+    for entry in said_entries(get(data, "works")) if isinstance(get(data, "works"), list) else []:
+        name = get(entry, "name")
+        if isinstance(name, str) and strip(name):
+            works.append(strip(name))
+    return checks, works
+
+
+def marker_notes(story):
+    """The note of every marker of a story that has one, by the marker's id as text, with the file it stands in;
+    the first file that has an id gives its note, as in `map_words()`."""
+    out = {}
+    for f in files_named(story, lambda n, _: n == "markers.yaml"):
+        for id_, m in mapping_items(load_or_empty(f)):
+            out.setdefault(str(id_), (f, strip(said(get(m, "note")))))
+    return {id_: found for id_, found in out.items() if found[1]}
 
 
 def page_texts(pages_dir):
@@ -435,6 +533,61 @@ def names_check(name, sections=()):
             for key, rows_ in untold(text):
                 problems.append(f'{where}: the {item} reads "{reads}", where "{key}" stands without the words that '
                                 'tell who it is; names.md has ' + ", ".join(f'"{r.name}"' for r in rows_))
+
+    # The rules the story states for a script. Each reads a line of a text or the note of a marker, and asks the
+    # whole page for the words that tell: the page's text, and for a note the note too.
+    places = group_places(rows)
+    checks, works = stated(story)
+
+    def breaks(text, page):
+        """What a line or a note breaks, each as (the phrase, what to say of it)."""
+        found = []
+        for key, (rows_, telling, longer) in places.items():
+            rest = text
+            for form in longer:
+                rest = form.sub(" · ", rest)
+            if finder(key).search(rest) and not telling & {w.lower() for w in words(page)}:
+                found.append((key, "the page does not say which place it is; names.md has "
+                              + ", ".join(f'"{r.name} ({r.brackets[0]})"' for r in rows_)))
+        for phrase, kind, forms_, say in checks:
+            rest = text
+            for form in forms_ if kind == "within" else []:
+                rest = finder(form).sub(" · ", rest)
+            if finder(phrase).search(rest) and not (kind == "needs" and any(finder(f).search(page) for f in forms_)):
+                found.append((phrase, say))
+        return found
+
+    page_text = {}
+    for file in pages:
+        raw = read(file)
+        lines = plain_lines(raw)
+        page_text[os.path.dirname(os.path.dirname(file))] = page = " ".join(line for _, line in lines)
+        if not wanted(file):
+            continue
+        for at, line in lines:
+            problems += [f'{file}: "{phrase}" (line {at}): {say}' for phrase, say in breaks(line, page)]
+        for at, line in kept_lines(raw) if works else []:
+            italics = [m.span() for m in ITALICS.finditer(line)]
+            for work in works:
+                bare = [m for m in finder(work).finditer(line)
+                        if not any(a < m.start() and m.end() < b for a, b in italics)]
+                if bare:
+                    problems.append(f'{file}: "{work}" (line {at}): a work is written in italics, *{work}*; '
+                                    'a \\* is no italics')
+
+    # A line opens with the page's folder, so the checks of its maps and of its battle keep it, though the
+    # marker stands in shared/markers.yaml. A marker of several pages is read on each.
+    notes = marker_notes(story)
+    for file in sorted(files_named(pages_dir, lambda n, _: n == "page.yaml")) if places or checks else []:
+        ids = get(load_or_empty(file), "markers")
+        for id_ in [str(i) for i in ids if isinstance(i, (str, int, float))] if wanted(file) and isinstance(
+                ids, list) else []:
+            if id_ not in notes:
+                continue
+            where, note = notes[id_]
+            page = f"{page_text.get(os.path.dirname(file), '')} {plain(note)}"
+            problems += [f'{os.path.dirname(file)}/: the note of the marker {id_}, in {where}, reads "{note}", '
+                         f'where "{phrase}": {say}' for phrase, say in breaks(plain(note), page)]
 
     for name_, files in unknown.items():
         at = [f for f in files if wanted(f)]

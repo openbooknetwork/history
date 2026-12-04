@@ -1,8 +1,8 @@
 """The tasks of the editor, who reads the whole story in order, as the reader does."""
 
-from story.constraints import BriefAgreed, BriefSliced, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
 from story.reviews import review_context, reviewer_passed
-from story.task import StoryTask
+from story.task import StoryTask, TypesByStory
 from story.validators.names_check import NamesFileError, names_check
 from winslow import Reviewer
 
@@ -20,7 +20,7 @@ from ..section_writer.tasks import WriteTexts
 SECTION_REVIEWERS = (AuditZones, AuditMaps, CheckTexts, ReviewTexts, AuditBattle, CheckImages)
 
 
-class EditStory(Reviewer, StoryTask):
+class EditStory(TypesByStory, Reviewer, StoryTask):
     """The story is read across its sections, once every section's texts, battles and images passed their reviews
     and the images are placed. It is a reviewer of every section's texts and battles, beside their own reviewers: a
     fix it asks for goes through their reviews again."""
@@ -28,10 +28,11 @@ class EditStory(Reviewer, StoryTask):
     groups = "editor"
     agent_name = "editor"
     max_reviews = 8
-    content_types = ("fact",)
+    # `fact` is a battle's. Of a text it reads a fact changed by the section's reviewers or by the story's.
+    content_types = ("fact", "section-fact", "story-fact")
     dependencies = (WriteTexts, BuildBattle, *SECTION_REVIEWERS, PlaceImages)
     checkability_constraints = (BriefAgreed, BriefSliced)
-    success_constraints = TypesComputed
+    success_constraints = (TypesComputed, SelfChecked)
 
     def can_check(self):
         waiting = [t for t in self.dependent_tasks if isinstance(t, SECTION_REVIEWERS) and not reviewer_passed(t)]

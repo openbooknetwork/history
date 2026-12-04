@@ -1,6 +1,6 @@
 """The task of the reader, who reads the built story in order on a phone, as someone who does not know the history."""
 
-from story.constraints import BriefAgreed, BriefSliced, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
 from story.reviews import review_context, reviewer_passed
 from story.task import StoryTask
 from winslow import Reviewer
@@ -23,11 +23,12 @@ class ReadStory(Reviewer, StoryTask):
     groups = "reader"
     agent_name = "reader"
     max_reviews = 4
-    # A spoiler or a jump lies in the words as much as in the facts, so a change of either asks for a new read.
+    # A spoiler or a jump lies in the words as much as in the facts, so a change of either asks for a new read: of
+    # a map, a battle or an image. It names no type of a text, so no reviewer's fix of a text asks it again.
     content_types = ("fact", "wording")
     dependencies = (*PRODUCERS, *SECTION_REVIEWERS, EditStory)
     checkability_constraints = (BriefAgreed, BriefSliced)
-    success_constraints = TypesComputed
+    success_constraints = (TypesComputed, SelfChecked)
 
     def can_check(self):
         # The reader reads the story as its reviews of the sections and the editor's passed it. A producer's fix

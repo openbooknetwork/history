@@ -44,12 +44,13 @@ fixed:
   - page: the-fall-of-palermo
     did: "The title named the city's fall, which the next page tells; it now names the march in."
 after: "4b7d10e2"
-changes: [wording]
+changes: [story-wording]
 ```
 
 A fix that changes what the story claims, or what a map shows, is no `wording`: send it to the producer as a
 failure. So is a page to write again or split, an image to change and a retreat drawn before its battle, and a
-fix whose printed `changes` name more than `wording`, which you undo. The producer is the one whose file changes:
+fix whose printed `changes` name more than `story-wording` for a text, or more than `wording` for any other work,
+which you undo. The producer is the one whose file changes:
 `texts` for a text or a title, `maps` for a map, `battle` for a phase page, `images` for an image or a caption.
 
 A fault of the plan, such as two pages that tell one event, goes into your report and not into a failure.
@@ -71,8 +72,10 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 
 The context gives the folder of your last round under `review`, where there is one. A later round reads again the
 pages its last round failed and the pages changed since. What a round passed stands: a new failure in it is only
-for a spoiler or a step back in time. A read that finds new faults each round never ends. This limits new failures
-alone: a fix you made is never undone because an earlier round passed the text.
+for a fault the story turns on, such as a spoiler or a step back in time. A review that finds new faults each round
+never ends. This limits failures of taste alone. A fault you can show from a source's line or a rule is never left:
+fix it, or fail it where you cannot, however small, and never undo a fix of yours because an earlier round passed
+the text.
 
 ## Your report
 

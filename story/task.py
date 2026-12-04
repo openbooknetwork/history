@@ -5,12 +5,69 @@ from functools import cached_property
 from pathlib import Path
 
 from winslow import Producer, Reviewer, Task
+from winslow.exceptions import MisconfigurationError, signal_context
 
+from . import changes
 from .brief import Brief
 from .disk import CONTENT, ROOT
 from .pagelists import PageLists
-from .reviews import producer_reviews, wrong_changes
+from .reviews import TOO_LONG, producer_reviews, size, unchecked, wrong_changes
 from .rulings import Rulings
+
+
+def fits(context):
+    """True for a context Winslow takes with a signal: JSON data within SIGNAL_CONTEXT_SIZE_BYTES. It raises an
+    error of the task for any other, which no agent can answer."""
+    try:
+        signal_context(context)
+    except MisconfigurationError:
+        return False
+    return True
+
+
+def within_limit(own, context):
+    """The task's own keys under the keys of a signal, cut where the two do not fit a signal together. First each
+    `changed` list goes, then the task's longest keys, one by one. `context_error` says what was left out. The
+    signal's own keys are never cut."""
+    if fits({**own, **context}):
+        return {**own, **context}
+    own, left = dict(own), []
+    files = own.get("files")
+    def listed(entry):
+        # a list alone is cut: "nothing changed" stays what it says
+        return isinstance(entry, dict) and isinstance(entry.get("changed"), list)
+
+    if isinstance(files, dict) and any(listed(entry) for entry in files.values()):
+        own["files"] = {label: {**entry, "changed": TOO_LONG} if listed(entry) else entry
+                        for label, entry in files.items()}
+        left.append("the `changed` lists")
+
+    def cut():
+        said = {"context_error": f"too long for a signal, left out: {', '.join(left)}"} if left else {}
+        return {**own, **said, **context}
+
+    while own and not fits(cut()):
+        longest = max(own, key=lambda key: size(own[key]))
+        del own[longest]
+        left.append(f"`{longest}`")
+    return cut()
+
+
+class _ContentTypes:
+    """`get_content_types` of a task class and of a task: the types its class sets, and for a task of a story built
+    before the wall the plain types it had then (story.changes.PLAIN). Winslow asks the task, so the round files
+    of such a story are read as they were written."""
+
+    def __get__(self, task, kind):
+        of_class = super(TypesByStory, kind).get_content_types
+        plain = changes.plain(kind.get_name(), task.workflow_config.story) if task is not None else None
+        return of_class if plain is None else lambda: frozenset(plain)
+
+
+class TypesByStory:
+    """The mixin of a producer or a reviewer whose types follow the wall: declare it before Producer or Reviewer."""
+
+    get_content_types = _ContentTypes()
 
 
 class StoryTask(Task):
@@ -55,10 +112,13 @@ class StoryTask(Task):
             reviews = producer_reviews(self) if isinstance(self, Producer) else {}
             # a reviewer's change named wrong wakes every reviewer, itself first, so each signal gives the right line
             retype = wrong_changes(self) if isinstance(self, Reviewer) else {}
-            own = {**own, **({"reviews": reviews} if reviews else {}), **({"retype": retype} if retype else {})}
+            # a fix with no `after` leaves the reviewer in review, where no success constraint runs: each signal says it
+            held = unchecked(self) if isinstance(self, Reviewer) else {}
+            own = {**own, **({"reviews": reviews} if reviews else {}), **({"retype": retype} if retype else {}),
+                   **({"unchecked": held} if held else {})}
         except Exception as error:  # noqa: BLE001 - any fault of a file the context reads
             own = {"context_error": f"{type(error).__name__}: {error}"}
-        return {**own, **(context or {})}
+        return within_limit(own, context or {})
 
     # Winslow keeps an override of the signals legal, and its _if forms and the review mixins call these.
     def block(self, msg, context=None):

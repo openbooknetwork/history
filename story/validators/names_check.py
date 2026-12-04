@@ -57,6 +57,8 @@ SKIPPED = re.compile(r"\s*(@|>)")
 LINK = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
 LIST_MARK = re.compile(r"^\s*(?:[-+]|[0-9]+\.)\s+", re.M)
 SENTENCE_END = regex.compile(r"(?<=[.!?][)’']*) (?=[^\p{Ll}])")
+# An initial with its full stop, inside a name or at the end of a piece of a text: the "J." of "Thomas J. Green".
+INITIAL = regex.compile(r"(?<![\p{L}\p{M}])\p{Lu}\p{M}*\.(?= |\Z)")
 QUOTED = re.compile('“[^”]*”|"[^"]*"')
 # A run of a line in italics, between two `*`, two `***` or two `_`: `**` is bold, `\*` is the mark of a note,
 # and a `*` before a space opens a list item.
@@ -133,15 +135,38 @@ def kept_lines(md):
     return kept
 
 
-def sentences(md):
-    """A text as sentences, without its headings, sources list, @ lines, block quotes, quotations and markup."""
+def initial(w, name):
+    """Whether the word that opens a name is an initial, one letter with its full stop: the "J" of
+    "J. W. E. Wallace". The "U" of "U Thant" is a word."""
+    return bool(INITIAL.match(name)) and name.startswith(w + ".")
+
+
+def uncut(pieces, whole):
+    """The sentences of a paragraph, where a piece that ends with an initial is joined to the next piece when one
+    of the names of `whole` runs over the cut: the full stop of "Thomas J. Green" ends no sentence. The name is
+    looked for in all the pieces that follow, so each cut of "J. W. E. Wallace" is undone."""
+    out = []
+    for at, piece in enumerate(pieces):
+        if out and regex.search(r"(?<![\p{L}\p{M}])\p{Lu}\p{M}*\.\Z", out[-1]):
+            head = plain(out[-1])
+            joined = f"{head} {plain(' '.join(pieces[at:]))}"
+            if any(m.start() < len(head) < m.end() for rx in whole for m in rx.finditer(joined)):
+                out[-1] = f"{out[-1]} {piece}"
+                continue
+        out.append(piece)
+    return out
+
+
+def sentences(md, whole=()):
+    """A text as sentences, without its headings, sources list, @ lines, block quotes, quotations and markup.
+    `whole` are the finders of the names that hold an initial: no sentence ends inside one of them."""
     out = []
     for para in re.split(r"\n\s*\n", "\n".join(line for _, line in kept_lines(md))):
         para = LINK.sub(lambda m: m[1], para)
         para = QUOTED.sub(" … ", para)
         para = re.sub(r"[*_`]", "", re.sub(r"\\\*", " ", para))
         para = strip(re.sub(r"\s+", " ", LIST_MARK.sub("", para)))
-        out += [s for s in SENTENCE_END.split(para) if s]
+        out += uncut([s for s in SENTENCE_END.split(para) if s], whole)
     return out
 
 
@@ -224,8 +249,10 @@ def group_people(rows):
         if row.table != "People" or row.several or " and " in row.name:
             continue
         key, *rest = words(row.name) or [""]
-        # "the Bastard of Orléans" and "the Gesta" share no name: a word in lower case is no name to share
-        if not capital(key):
+        # "the Bastard of Orléans" and "the Gesta" share no name: a word in lower case is no name to share. Nor is
+        # an initial: "J. W. E. Wallace" and "J. M. Porro Gutiérrez" share no "J", and the "J" of "Thomas J. Green"
+        # means neither
+        if not capital(key) or initial(key, row.name):
             continue
         row.key = key
         row.rest = [w.lower() for w in rest if len(w) > 3 and not numeral(w)]
@@ -444,7 +471,9 @@ def names_check(name, sections=()):
                 or (len(stem(w)) > 3 and stem(w) in stems))
 
     # the word that opens a sentence is taken for a name only when no text of the story writes it in lower case
-    texts = [(file, sentences(read(file))) for file in pages]
+    # and no sentence ends at the initial of a name of names.md: "Thomas J. Green" is read whole
+    whole = [finder(f) for f in forms if INITIAL.search(f)]
+    texts = [(file, sentences(read(file), whole)) for file in pages]
     common = {w for _, ss in texts for s in ss for w in words(s) if not capital(w)}
 
     def opener(w):

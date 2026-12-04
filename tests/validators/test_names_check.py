@@ -419,3 +419,82 @@ def test_maps_own_keeps_a_note_of_the_shared_markers(rules):
     _, maps = section_of_rules()
     shared = [line for line in rules if "shared/markers.yaml" in line]
     assert len(shared) == 1 and maps.own(shared[0]) and "/080-note/" in shared[0]
+
+
+# Initials. In the build of the Texas Revolution the story auditor wrote two full names of names.md, and the check
+# reported `"J" stands without the words that tell who it is`: it ended a sentence at the full stop of the
+# initial, so it never saw the name whole, and it took "J" for a name that two other people share.
+
+INITIALS_NAMES = """# Names of a made-up story
+
+## People
+
+| Name | Who | First named in | Other forms in the sources |
+|---|---|---|---|
+| J. W. E. Wallace; Wallace | Moore's second in command at Gonzales | 010 | |
+| J. M. Porro Gutiérrez; Porro Gutiérrez | Spanish historian | 010 | |
+| Thomas J. Rusk; Rusk | secretary of war of the interim government | 010 | |
+| Thomas J. Green; Green | general of the volunteers from the United States | 010 | |
+| Santa Anna; General Santa Anna | president of Mexico | 010 | |
+"""
+
+GREEN = "But 130 or 230 volunteers under General Thomas J. Green have just come.\n"
+RUSK = "The cabinet sends Thomas J. Rusk, its secretary of war, to bring on a battle.\n"
+
+
+def initials(root, monkeypatch, pages):
+    """What the check says of a made-up story with the people of INITIALS_NAMES and the given page texts."""
+    s = "content/initials/"
+    files = {s + "story.yaml": "title: initials\n", s + ".plan/names.md": INITIALS_NAMES}
+    for page, text in pages.items():
+        files[s + f"pages/010-start/{page}/page.yaml"] = {}
+        files[s + f"pages/010-start/{page}/text/en.md"] = text
+    write(root, files)
+    from story.validators.names_check import names_check
+    monkeypatch.chdir(root)
+    return names_check("initials")
+
+
+def test_a_full_name_with_an_initial_is_read_whole(tmp_path, monkeypatch):
+    """The two real sentences. "Thomas" alone would be reported on the second page: nothing there tells Rusk
+    from Green but the name itself."""
+    assert initials(tmp_path, monkeypatch, {"010-green": GREEN, "020-rusk": "Santa Anna waits. " + RUSK}) == []
+
+
+def test_an_initial_is_no_shared_name(tmp_path, monkeypatch):
+    """Two people whose names open with "J." share no "J", in a text or after the end of a sentence."""
+    from story.validators.names_check import group_people, read_rows
+    write(tmp_path, {"names.md": INITIALS_NAMES})
+    assert sorted(group_people(read_rows(str(tmp_path / "names.md"), set(), set()))) == ["Santa", "Thomas"]
+    assert initials(tmp_path, monkeypatch, {"010-j": "Santa Anna reads the plan J. Wallace rides.\n"}) == []
+
+
+def test_a_shared_name_beside_initials_still_reports(tmp_path, monkeypatch):
+    """ "Thomas" alone is still asked for the words that tell who it is, and a sentence still ends at an initial
+    that no name of names.md runs over: "Green" opens the second one and tells nothing of the first. """
+    pages = {"010-bare": "Thomas rides to the river.\n", "020-cut": "Santa Anna meets Thomas J. Green rides away.\n",
+             "030-told": "Thomas, the secretary of war, rides to the river.\n"}
+    says = ': "Thomas" stands without the words that tell who it is; names.md has "Thomas J. Rusk; Rusk", ' \
+           '"Thomas J. Green; Green"'
+    page = "content/initials/pages/010-start/{}/text/en.md"
+    assert initials(tmp_path, monkeypatch, pages) == [page.format("010-bare") + says]
+
+
+def test_a_name_with_several_initials_is_read_whole():
+    """Each cut inside the name is undone, and the sentence still ends after the name."""
+    from story.validators.names_check import INITIAL, finder, sentences
+    forms = ["J. W. E. Wallace", "José M. J. Carbajal", "Thomas J. Green", "Wallace"]
+    whole = [finder(f) for f in forms if INITIAL.search(f)]
+    text = "Moore rides with J. W. E. Wallace. Then José M. J. Carbajal meets Thomas J. Green. Rusk waits.\n"
+    assert sentences(text, whole) == ["Moore rides with J. W. E. Wallace.",
+                                      "Then José M. J. Carbajal meets Thomas J. Green.", "Rusk waits."]
+    assert sentences("He takes plan J. W. Smith rides. E. Wallace too.\n", whole) == [
+        "He takes plan J.", "W.", "Smith rides.", "E.", "Wallace too."]
+
+
+def test_a_name_of_one_letter_with_no_full_stop_is_shared(tmp_path):
+    """ "U Thant" and "U Nu" share "U": only a letter with its full stop is an initial."""
+    from story.validators.names_check import group_people, read_rows
+    table = INITIALS_NAMES + "| U Thant | secretary-general | 010 | |\n| U Nu | prime minister | 010 | |\n"
+    write(tmp_path, {"names.md": table})
+    assert sorted(group_people(read_rows(str(tmp_path / "names.md"), set(), set()))) == ["Santa", "Thomas", "U"]

@@ -10,6 +10,7 @@ folder, `.winslow/local/agents`."""
 import json
 import re
 from dataclasses import dataclass, field
+from datetime import datetime
 from pathlib import Path
 
 from story.disk import ROOT
@@ -36,18 +37,32 @@ def text_of(content):
 class Session:
     """One agent's session: its id, the agent, story and Winslow session of its dispatch, and its events in order.
     An event is ("said", text) for the dispatch, ("result", text) for what a tool gave back, and
-    (tool name, text) for a call of a tool: its command, or the path of its file."""
+    (tool name, text) for a call of a tool: its command, or the path of its file. `times` has the time of each
+    event, in seconds since 1970, or None where its line gives none."""
 
     id: str
     agent: str
     story: str
     winslow: str
     events: list = field(default_factory=list)
+    times: list = field(default_factory=list)
+
+    def add(self, event, time=None):
+        self.events.append(event)
+        self.times.append(time)
 
     @property
     def role(self):
         """The role of the agent: its name without its section and battle."""
         return re.sub(r"-[0-9]{3}(-.*)?$", "", self.agent)
+
+
+def time_of(data):
+    """The time a line of a transcript was written, in seconds since 1970, or None where it gives none."""
+    try:
+        return datetime.fromisoformat(str(data.get("timestamp")).replace("Z", "+00:00")).timestamp()
+    except ValueError:
+        return None
 
 
 def read(transcripts, story=None):
@@ -72,18 +87,18 @@ def read(transcripts, story=None):
                     if not all(head.values()) or (story and head["story"][1] != story):
                         break
                     session = Session(file.stem, head["agent name"][1], head["story"][1], head["winslow session"][1])
-                    session.events.append(("said", said))
+                    session.add(("said", said), time_of(data))
                     continue
                 for block in content if isinstance(content, list) else []:
                     if not isinstance(block, dict):
                         continue
                     if block.get("type") == "tool_result":
-                        session.events.append(("result", text_of(block.get("content"))))
+                        session.add(("result", text_of(block.get("content"))), time_of(data))
                     elif block.get("type") == "tool_use" and block.get("id") not in seen:
                         seen.add(block.get("id"))
                         given = block.get("input") or {}
                         text = given.get("command") or given.get("file_path") or json.dumps(given)
-                        session.events.append((str(block.get("name")), str(text)))
+                        session.add((str(block.get("name")), str(text)), time_of(data))
         if session:
             sessions.append(session)
     return sessions

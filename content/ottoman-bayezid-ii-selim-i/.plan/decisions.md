@@ -28,3 +28,10 @@
 - cloud ruling: thin claims — nine claims rest on Wikipedia alone (010.13, 010.31, 010.36, 020.23, 020.47, 020.50, 040.17, 040.25, 050.33). None is told where the story turns on it; the ruling on each is in `rules.md`, "Claims that rest on Wikipedia alone". The claims stay in the research files, so nothing built on the other claims moves.
 - cloud ruling: Zonchio loses its phase pages and keeps its card — the Venetian line of 12 August 1499 (040.17) is in a Wikipedia article alone, drawn from Crowley, who was not read; the brief gave phase pages only "if the sources give positions", and Ağa Çayırı was ruled the same way. Changed: `040-the-war-with-venice/pages.yaml` (`phases: false`) and `rules.md`.
 - 2026-12-04: `rules.md` also drops "February and March" from the defeats before Adana — the days are in Wikipedia articles that differ, and the TDV entry gives 1486 alone.
+- cloud ruling: page lists agreed again after Zonchio lost its phase pages — every section holds the brief's count of story pages (59); 070, 090 and 100 count 9 for 6 only because each adds the three phase pages of Chaldiran, Marj Dabiq and Ridaniya, the three battles `rules.md` gives phases. 040 now holds 6 with Zonchio as a card.
+- step research: done, 2026-12-04 — 517 claims in eleven files, each reviewed.
+- step names: done, 2026-12-04 — names.yaml.
+- step map-design: done, 2026-12-04 — map-design.yaml, and the map fields of story.yaml.
+- step plans: done, 2026-12-04 — eleven section plans; battle plans for Chaldiran, Marj Dabiq and Ridaniya.
+- step plan-check: done, 2026-12-04 — every plan passed its fact check. Cost so far: $163.25.
+- session plan-20261204T215320-046212d2: every task completed, left open — no `end_session` tool in the main session.

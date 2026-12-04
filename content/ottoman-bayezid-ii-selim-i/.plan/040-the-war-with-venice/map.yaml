@@ -53,7 +53,13 @@ zonchio:
       stations: [Sapientza, Pylos]
       passage: "Fisher, ch. 6, lines 3738-3739; Battle of Zonchio (Wikipedia), Previous movements, line 35"
       basis: sourced
-      why: "Fisher: the Turks set sail slowly north along the west coast of the Morea; Wikipedia: between 8 and 10 August Davud Pasha moved the fleet from Sapienza to Navarino. Drawn close under the shore, as Miller and Iorga have it. The way on north from Navarino is the phase pages', not this page's."
+      why: "Fisher: the Turks set sail slowly north along the west coast of the Morea; Wikipedia: between 8 and 10 August Davud Pasha moved the fleet from Sapienza to Navarino. Drawn close under the shore, as Miller and Iorga have it."
+    - id: davud-1499-lepanto
+      family: ottomans
+      stations: [Pylos, Chlemoutsi, Kyllini, Cape Araxos, Nafpaktos]
+      passage: "Fisher, ch. 6, lines 3786-3794; Iorga, vol. 2, lines 48650-48729"
+      basis: sourced
+      why: "Fisher: the Turks reached Castle Tornese on 22 August, fought off Belvedere, Chiarenza and Cape de Pappas, and entered the gulf of Corinth; Iorga has the fleet pass Chiarenza and Punta di Pagata with the army beside it. Drawn close under the shore, as all accounts keep it. Belvedere is no place of today's maps and is not a station."
     - id: grimani-1499-navarino
       family: venice
       stations: [Methoni, Pylos]
@@ -66,16 +72,26 @@ zonchio:
       passage: "Iorga, vol. 2, line 48668; Battle of Zonchio (Wikipedia), Previous movements, line 35"
       basis: reconstruction
       why: "Iorga has Loredan come newly from Corfu; Wikipedia dates his joining to 8 August. The course down the coast is inferred. Corfu lies north of the frame, so the route enters it from the north."
+    - id: grimani-1499-tornese
+      family: venice
+      stations: [Pylos, Zakynthos, Chlemoutsi]
+      passage: "Fisher, ch. 6, lines 3758-3759 and 3785-3786"
+      basis: reconstruction
+      why: "Fisher: after the first day the Venetians sailed for Zante, where the French had come, and with them gathered at Castle Tornese. The stations are Fisher's; the course at sea between them is inferred."
   markers:
     sapienza-zonchio: { name: Sapientza, what: "the anchorage the Ottoman fleet leaves for Navarino, 8 to 10 August 1499; 36.75 N 21.71 E. In the ottomans colour", basis: sourced, rank: 1 }
     modon-zonchio: { name: Methoni, what: "the port the Venetian fleet sails from to follow the Ottomans, August 1499; 36.82 N 21.71 E. In the venice colour", basis: sourced, rank: 2 }
-    navarino-1499: { name: Pylos, what: "Navarino, Zonchio to the Venetians, off which the fleets manoeuvre for three days, August 1499; the old castle at 36.96 N 21.66 E. In the venice colour", basis: sourced }
-    lepanto-siege-1499: { name: Nafpaktos, what: "Lepanto, besieged by Mustafa Pasha's army with the sultan's camp near, August 1499; 38.39 N 21.83 E. In the venice colour", basis: sourced }
+    navarino-1499: { name: Pylos, what: "Navarino, Zonchio to the Venetians, off which the fleets manoeuvre and the three ships burn, August 1499; the old castle at 36.96 N 21.66 E. In the venice colour", basis: sourced }
+    lepanto-siege-1499: { name: Nafpaktos, what: "Lepanto, besieged by Mustafa Pasha's army with the sultan's camp near, surrenders at the end of August 1499; 38.39 N 21.83 E. In the venice colour, as the zones of this page hold it", basis: sourced }
   unmarked:
     Corfu: "where Loredan comes from; north of the frame, and his route enters from the north."
-    Proti: "Prodano, the islet off Navarino named for the battle; the battle's card and phase pages place it."
-    Zante: "Zakynthos, where the Venetians go after the first day; the phase pages' place."
-    Chlemoutsi: "Castle Tornese, where the allies gather to bar the gulf; the phase pages' place."
+    Proti: "Prodano, the islet off Navarino by which the three ships burn; the card stands there."
+    Zante: "Zakynthos, where the Venetians go after the first day and meet the French; a station of their route."
+    Chlemoutsi: "Castle Tornese, where the allies gather to bar the gulf; a station of both routes."
+    Kyllini: "Chiarenza, one of the three later fights; a station of the Ottoman route."
+    Cape Araxos: "Fisher's Cape de Pappas, the last of the three later fights; a station of the Ottoman route."
+    Rio and Antirrio: "Rhion and Antirrhion, where Bayezid builds the two forts after Lepanto falls; named in the text only."
+    Cherso: "where Grimani is banished; far off the frame, named in the text only."
 raid-into-friuli:
   bbox: [11.3, 42.8, 18.9, 46.7]
   zones: [ottomans-1499, venice-1499, hungary-1481, ragusa-1481, papal-states-1481, naples-1481]

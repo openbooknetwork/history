@@ -10,50 +10,20 @@
   title: "Zonchio and Lepanto"
   date: "August 1499"
   when: 1499-08-12
-  tells: The Ottoman fleet creeps north from Sapienza along the west coast of the Morea, close under the shore, and the Venetian fleet follows from Modon, reinforced by Andrea Loredan from Corfu. For three days the fleets manoeuvre off Navarino, the Venetians' Zonchio, while the army besieges Lepanto, the fleet's goal. The battle off Zonchio, the later fights on the way north and the surrender of Lepanto at the end of August are told on the battle's own pages.
-  rests_on: ["040.4", "040.5", "040.7", "040.9", "040.10", "040.15", "040.18"]
+  tells: >-
+    The Ottoman fleet creeps north from Sapienza along the west coast of the Morea, close under the shore, while the
+    army besieges Lepanto, the fleet's goal. The Venetian fleet follows from Modon, joined by Andrea Loredan from
+    Corfu, and off Navarino, the Venetians' Zonchio, Loredan and Alban d'Armer lay their great ships against the
+    carrack they take for Kemal Reis's. It is Burak Reis's: they board it, it takes fire, and all three ships burn.
+    Grimani holds back and most of his fleet never fights. Most accounts give 12 August; Hammer, Zinkeisen and
+    Bostan give 28 July. A French squadron joins the Venetians at Zante, and on three days in August the allies
+    attack the fleet off the coast of Elis, the army marching beside it, but cannot stop it. It enters the gulf,
+    and Lepanto surrenders at the end of August, unsacked, on 26, 28 or 29 August by account. Bayezid builds two
+    forts at Rhion and Antirrhion, and Venice brings Grimani home in chains.
+  rests_on: ["040.4", "040.5", "040.7", "040.9", "040.10", "040.13", "040.14", "040.15", "040.16", "040.18", "040.19", "040.20", "040.21", "040.22", "040.23", "040.24"]
   markers: [sapienza-zonchio, modon-zonchio, navarino-1499, lepanto-siege-1499]
   battles:
     - { id: zonchio-1499, phases: false }
-- id: zonchio-the-burning-carracks
-  title: "Zonchio: the Burning Carracks"
-  date: "12 August 1499"
-  when: 1499-08-12
-  tells: >-
-    The Ottoman fleet leaves Navarino for Prodano, its galleys rowing and towing the sailing ships, and Grimani's
-    fleet comes on with its great ships in front. Andrea Loredan and Alban d'Armer lay their two great ships against
-    the carrack they take for Kemal Reis's. It is Burak Reis's. They grapple and board it, the carrack takes fire,
-    and all three ships burn: Loredan and Burak die, and d'Armer dies or is taken by account. Grimani holds back,
-    most of his fleet never joins the fight, and he draws off to the open sea. Most accounts give 12 August;
-    Hammer, Zinkeisen and Bostan, who draws on Ottoman sources, give 28 July.
-  phase_of: zonchio-1499
-  markers: []
-  battles: []
-- id: zonchio-the-way-north
-  title: "Zonchio: the Way North"
-  date: "20 to 25 August 1499"
-  when: 1499-08-20
-  tells: >-
-    The Venetians go to Zante, where a French squadron of 22 or 24 ships joins them, and the allies gather off
-    Castle Tornese to bar the way into the Gulf of Corinth. The Ottoman fleet comes up the coast of Elis close under
-    the shore, the army marching beside it with its marksmen. Fire ships fail, and on three days the allies attack,
-    off Belvedere, Chiarenza and Cape Papas in Fisher's account; Wikipedia gives 20, 22 and 25 August. They take a
-    few galleys but cannot stop the fleet.
-  phase_of: zonchio-1499
-  markers: []
-  battles: []
-- id: zonchio-lepanto-falls
-  title: "Zonchio: Lepanto Falls"
-  date: "25 to 29 August 1499"
-  when: 1499-08-26
-  tells: >-
-    The French sail off to Cephalonia and the Venetians to Zante, on 26 and 27 August in Fisher, and the Ottoman fleet
-    enters the gulf and reaches Lepanto; İnalcık has it there on 25 August. With the fleet come and relief gone, the town surrenders to the sultan's army
-    and is not sacked: on 26, 28 or 29 August by account. Bayezid has two forts built facing each other at Rhion and
-    Antirrhion, at the mouth of the gulf, and Venice brings Grimani home in chains.
-  phase_of: zonchio-1499
-  markers: []
-  battles: []
 - id: raid-into-friuli
   title: "Raiders in Friuli"
   date: "Autumn 1499"

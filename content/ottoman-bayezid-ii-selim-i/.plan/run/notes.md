@@ -6,3 +6,4 @@
 - The main session has no `mcp__winslow__end_session` tool, so the overseer of a cloud run cannot end a session: each is left open.
 - Each agent's result file opens with a line of stderr ("Ignoring 5 permissions.allow entries ... this workspace has not been trusted"), so the file is no JSON as it stands and `costs.jsonl` holds `usd: null`. The cost is summed by skipping to the first `{`.
 - plan: a fact checker's failure that only `map-design.yaml` can answer has no way back to the map architect. The coordinator of 080 could only reply with `actioned: true`, the task stood BLOCKED ("actioned, but the work is the version that failed"), and the overseer wrote the design's basis by hand. The task's file does not say what a coordinator does in that case.
+- build: the first start of the build launcher, with `setsid nohup`, ended after its session line and started no agent; started again on the same session with plain `nohup`, it ran.

@@ -1,47 +1,56 @@
 - id: kilia-and-akkerman
   title: "Kilia and Akkerman"
-  date: "Summer 1484 – 1486"
-  when: 1484-07-05
+  date: "July 1484 – November 1485"
+  when: 1484-07-06
   tells: >-
-    Bayezid marches on Stephen of Moldavia with the Crimean khan Meñli Giray beside him and the fleet offshore;
-    Kilia falls on 15 July 1484 and Akkerman on 4 August, and no port of the Black Sea is left outside the
-    sultan's reach. Stephen, with Polish help, beats an Ottoman force at Cătlăbuga near Kilia on 16 November 1485,
-    but cannot take the forts back, and in 1486 makes a peace that leaves them to the sultan.
-  markers: [kilia, akkerman, catlabuga, suceava, crimea]
+    Bayezid marches on Stephen of Moldavia in person, with the Crimean khan Mengli Giray beside him and the fleet
+    bringing the siege guns by sea. Kilia surrenders on 15 July 1484 and Akkerman in early August, and the whole
+    coast of the Black Sea is the sultan's. Stephen turns to Poland; in 1485 Ottoman raiders burn Suceava, and on
+    16 November 1485 Stephen, with Polish horse, beats them at Cătlăbuga near Kilia. He cannot take the forts back,
+    and the sources tell differently when and how he made his peace with the sultan.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12"]
+  markers: [kiliya-1484, akkerman-1484, catlabuga-1485, suceava-1485]
   battles:
     - { id: kilia-akkerman-1484, phases: false }
 - id: between-two-sultans
   title: "Between Two Sultans"
-  date: "1485"
+  date: "1484 – 1485"
   when: 1485
   tells: >-
-    Dulkadir, under Bayezid's father-in-law Alaüddevle, and Ramazan, which holds Adana, are Turkmen lords between
-    the Ottoman and the Mamluk states and turn from one to the other. Cem's flight to Cairo and a seized envoy
-    sharpen the quarrel; Alaüddevle strikes at Mamluk Malatya in 1484, and in 1485 an Ottoman army crosses into
-    Cilicia and takes Adana and Tarsus.
-  markers: [elbistan, malatya, adana, tarsus]
+    Dulkadir, under Bayezid's father-in-law Alaüddevle, and Ramazan, which holds Adana for the Mamluks, are Turkmen
+    lords between the Ottoman and the Mamluk sultans and turn from one to the other. Qaitbay's welcome to Cem and
+    the seizure of an embassy from India bound for Bayezid sharpen the quarrel. Alaüddevle, with Ottoman troops,
+    lays siege to Mamluk Malatya, and the accounts differ on how the fighting there ends. In 1485 Karagöz Pasha,
+    governor of Karaman, crosses into Cilicia, takes Adana and Tarsus and sends the Ramazan lord Ömer Bey prisoner
+    to Istanbul.
+  rests_on: ["020.13", "020.14", "020.15", "020.16", "020.17", "020.18", "020.19"]
+  markers: [elbistan-1484, malatya-1484, adana-1485, tarsus-1485]
   battles: []
 - id: before-adana
   title: "Before Adana"
-  date: "February – March 1486"
-  when: 1486-02-09
+  date: "1486 – 1487"
+  when: 1486
   tells: >-
-    A Mamluk army beats the Ottomans before Adana on 9 February 1486, and again on 15 March, when the reinforcements
-    under Hersekzade Ahmed Pasha, the sultan's son-in-law, are routed and he is taken prisoner to Cairo. Cilicia
-    goes back to the Mamluks; in 1487 the grand vizier Davud Pasha leads a new army but fights only the rebel
-    tribes behind him.
-  markers: [adana, tarsus, gulek-pass]
+    A Mamluk army under Azbak falls on the troops Karagöz Pasha left in Cilicia and beats them before Adana early in
+    1486. The relief army of Hersekzade Ahmed Pasha, beylerbey of Anatolia and the sultan's son-in-law, is beaten
+    in its turn when Karagöz Pasha and Hızır Beyoğlu Mehmed, unwilling to serve under him, hold back; Hersekzade,
+    wounded, is taken to Qaitbay in Cairo. Adana and Tarsus are Mamluk again. The grand vizier Koca Davud Pasha then
+    leads a large army into Karaman, but fights only the rebel Turgutlu and Varsak tribes behind him.
+  rests_on: ["020.20", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.28", "020.53"]
+  markers: [adana-1486, tarsus-1486]
   battles: []
 - id: aga-cayiri
   title: "Ağa Çayırı"
-  date: "August 1488"
-  when: 1488-08
+  date: "1488 – 1489"
+  when: 1488-08-16
   tells: >-
-    Hadım Ali Pasha brings an army into Cilicia while Hersekzade Ahmed, freed, leads the fleet; Venice refuses
-    Famagusta and a storm wrecks the ships. The Mamluks beat the Ottoman army at Ağa Çayırı near Adana in August
-    1488, take Adana back after a siege of three months, and the Turkmen lords, Alaüddevle among them, turn to
-    Cairo. The war goes on with no decision.
-  markers: [aga-cayiri, adana, iskenderun, famagusta]
+    Hadım Ali Pasha brings an army into Cilicia while Hersekzade Ahmed, freed, leads the fleet. Venice refuses the
+    sultan Famagusta on Cyprus, and a storm wrecks the fleet off İskenderun, so the Mamluk army comes through the
+    coastal pass. In mid-August 1488 Azbak beats the Ottoman army at Ağa Çayırı between Adana and Tarsus, and it
+    falls back to Ereğli. Azbak takes Adana after a siege, Alaüddevle goes over to the Mamluks, and the war goes on
+    with no decision.
+  rests_on: ["020.29", "020.30", "020.31", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37"]
+  markers: [adana-1488, iskenderun-1488, famagusta-1488]
   battles:
     - { id: aga-cayiri-1488, phases: false }
 - id: cem-in-rome
@@ -49,27 +58,34 @@
   date: "March 1489"
   when: 1489-03-13
   tells: >-
-    The Knights have moved Cem through Savoy to Bourganeuf in France; on 13 March 1489 he reaches Rome and Pope
-    Innocent VIII. The sultan pays for his keeping, 45,000 ducats a year, and dares no war in the west while a
-    pope can loose a rival for his throne.
-  markers: [nice, bourganeuf, rome]
+    The Knights have held Cem in France since 1482: at Nice, at Chambéry, and in castles of the order, among them
+    Bourganeuf. In March 1489 he lands at Civitavecchia and on 13 March enters Rome, where Pope Innocent VIII
+    receives him and lodges him in Castel Sant'Angelo. The sultan pays some 40,000 to 45,000 ducats a year for his
+    keeping, and dares no war in the west while a Christian power can loose a rival for his throne.
+  rests_on: ["020.38", "020.39", "020.40", "020.41", "020.42"]
+  markers: [nice-1482, bourganeuf-cem, rome-1489]
   battles: []
 - id: kayseri
   title: "The Mamluks at Kayseri"
   date: "1490"
   when: 1490
   tells: >-
-    In 1490 a Mamluk army crosses the Taurus into Karaman and lays siege to Kayseri, and falls back to Cilicia
-    when Hersekzade Ahmed comes against it. Both sides are worn out by the cost of the war.
-  markers: [kayseri, gulek-pass, adana]
+    In 1490 Azbak, with Alaüddevle, crosses into Karaman and lays siege to Kayseri, and Hersekzade Ahmed is sent
+    against him. Most accounts have the Mamluks lift the siege as he comes near and fall back to Cilicia, plundering
+    round Niğde; one has Hersekzade come too late and be taken a second time. Both sultans are worn out by the cost
+    of the war, and Qaitbay can hardly pay his troops.
+  rests_on: ["020.43", "020.44", "020.45"]
+  markers: [kayseri-1490, nigde-1490]
   battles: []
 - id: the-peace-of-1491
   title: "The Peace of 1491"
   date: "1491"
-  when: 1491-05
+  when: 1491
   tells: >-
-    With famine and plague in the land, the two sultans make peace in 1491: the border is fixed at the Gülek Pass
-    and the Cilician plain stays with the Mamluks, as it was before the war. Six years of war have won Bayezid
-    nothing in the east, and in December 1490 he has bought from the pope Cem's keeping for another year.
-  markers: [gulek-pass, adana, tarsus]
+    With famine in Anatolia and Egypt, an envoy of the ruler of Tunis and the mufti Molla Arab bring the two sultans
+    to peace in 1491. Adana, Tarsus and the forts of the Cilician plain stay with the Mamluks, as foundations for
+    Mecca and Medina, so the border stands where it stood before the war. Six years of war have won Bayezid
+    nothing in the east, and in late 1490 his envoy Mustafa Bey has paid the pope for Cem's keeping years ahead.
+  rests_on: ["020.46", "020.48", "020.49", "020.51", "020.52"]
+  markers: [adana-1491, tarsus-1491]
   battles: []

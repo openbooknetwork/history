@@ -1,0 +1,166 @@
+# map.yaml of section 060, the son against the father: by page id.
+three-sons-wait:
+  bbox: [25.5, 37.8, 43.0, 47.2]
+  zones: [ottomans-1503, crimea-1481, moldavia-1484, wallachia-1481, hungary-1481, poland-1481, georgia-1481, safavids-1508, dulkadir-1481, chios-1481, venice-1503, knights-1481]
+  routes:
+    - id: selim-1510-caffa
+      family: selim
+      stations: [Trabzon, Caffa]
+      passage: "Söylemez, section 1 (Trabzon 30 September, Caffa 10 October 1510); Emecen, TDV 'Selim I'"
+      basis: reconstruction
+      why: The two ends are given. The crossing went by sea, and the line across the Black Sea between them is drawn straight, as no source gives the course.
+    - id: selim-1511-kilia
+      family: selim
+      stations: [Caffa, Akkerman, Kilia]
+      passage: "Emecen, TDV 'Selim I' (Kefe'den Akkirman'a ... Kili civarına, June 1511); Söylemez, section 1"
+      basis: reconstruction
+      why: The stations are given. The road between them is drawn by land along the coast of the steppe, past Perekop, which no source names.
+    - id: korkud-1511-manisa
+      family: korkud
+      stations: [Antalya, Manisa]
+      passage: "Emecen, TDV 'Korkut, Şehzade' (Zilhicce 916 / March 1511)"
+      basis: reconstruction
+      why: The two ends are given; the road between them over the hills of Teke is drawn straight.
+    - id: ahmed-1511-ankara
+      family: ahmed
+      stations: [Amasya, Ankara]
+      passage: "Emecen, TDV 'Selim I' (Ahmed ise Ankara'ya gelmişti)"
+      basis: reconstruction
+      why: The route follows Emecen, who brings Ahmed to Ankara. Fisher, from Venetian reports, has him at Bolu, four days from Istanbul; the text gives both, and the map draws only Emecen's end.
+  markers:
+    amasya-1511: { name: Amasya, what: "Ahmed's seat; the viziers back him as heir", basis: sourced }
+    manisa-1511: { name: Manisa, what: "Korkut seizes Saruhan without leave, March 1511", basis: sourced }
+    trebizond-1510: { name: Trabzon, what: "Selim's seat for some 24 years, left September 1510", basis: sourced }
+    caffa-1510: { name: Caffa, what: "Selim joins his son Süleyman here, October 1510", basis: sourced }
+    akkerman-1511: { name: Akkerman, what: "Selim comes here from Caffa on his way to Kilia, 1511", basis: sourced }
+    kilia-1511: { name: Kilia, what: "Selim asks for a province in Europe, June 1511", basis: sourced }
+    edirne-1511: { name: Edirne, what: "Bayezid, old and ill, holds court here, 1511", basis: sourced }
+  unmarked:
+    Ankara: "Ahmed's end point in Emecen, disputed with Fisher's Bolu; the route ends there and the text gives both."
+    Bolu: "Fisher's account of where Ahmed came; a name in the text only."
+    Antalya: "Korkut's old province, the start of his route only."
+    Istanbul: "The capital is named in the text; the sultan and his court are at Edirne this year."
+    Georgia: "Selim's raids of 1508; the Georgian zone shows the land, and the text names it."
+    Silistra: "The province Selim asks for; a name in the text only."
+
+corlu:
+  bbox: [25.0, 40.5, 36.0, 46.5]
+  zones: [ottomans-1503, crimea-1481, moldavia-1484, wallachia-1481, hungary-1481, poland-1481]
+  routes:
+    - id: selim-1511-edirne
+      family: selim
+      stations: [Kilia, Eski Zağra, Edirne, Çorlu]
+      passage: "Söylemez, section 1 (Eski Zağra; Edirne; Uğraş near Çorlu); Hammer, book 21, at Çorlu"
+      basis: reconstruction
+      why: The stations are given in order. The road from Kilia across the Dobruja and the Balkan range to Eski Zağra is drawn by the passes, which no source names.
+    - id: bayezid-1511-istanbul
+      family: ottomans
+      stations: [Edirne, Çorlu]
+      passage: "Söylemez, section 1 (Edirne'den İstanbul'a gitmekte olan babasına Çorlu civarında); Fisher, ch. 8"
+      basis: sourced
+      why: The sultan's road from Edirne toward Istanbul, on which Selim caught him near Çorlu.
+    - id: selim-1511-flight
+      family: selim
+      stations: [Çorlu, Ahyolu, Caffa]
+      passage: "Emecen, TDV 'Selim I' (Ahyolu, 3 August 1511); Söylemez, section 1; Hammer, book 21"
+      basis: reconstruction
+      why: The stations are given. The ride from Çorlu to Ahyolu and the sea passage to Caffa are drawn straight, as no source gives the way.
+  markers:
+    eski-zagra-1511: { name: Eski Zağra, what: "Selim halts here instead of going to Semendire, 1511", basis: sourced }
+    edirne-selim-1511: { name: Edirne, what: "Selim enters as his father leaves for Istanbul, 1511", basis: sourced }
+    corlu-town-1511: { name: Çorlu, what: "Bayezid's army routs Selim's men nearby, August 1511", basis: sourced }
+    ahyolu-1511: { name: Ahyolu, what: "Selim takes ship for Caffa, 3 August 1511", basis: sourced }
+    caffa-1511: { name: Caffa, what: "Selim is back at his son's town, August 1511", basis: sourced }
+  unmarked:
+    Semendire: "The province given to Selim, which he never reached; a name in the text, and marking it would stretch the frame to the Danube at Belgrade."
+    Istanbul: "Where the sultan was going; a name in the text only."
+    Uğraşdere: "The field near Çorlu, given as Uğraşdere, Ograşköy or Sirtköy; the card stands there, and the text names the variants."
+
+ahmed-in-anatolia:
+  bbox: [27.5, 36.8, 38.5, 42.3]
+  zones: [ottomans-1503, dulkadir-1481, safavids-1508, georgia-1481, chios-1481, knights-1481, venice-1503]
+  routes:
+    - id: ahmed-1511-konya
+      family: ahmed
+      stations: [Üsküdar, Gebze, Konya]
+      passage: "Söylemez, section 3 (Üsküdar'da ... Gebze'ye gitti; Konya'yı savunan Şehzade Mehmed); Turan, TDV 'Bayezid II' (Geri dönen Ahmed Konya'yı ele geçirdi); Fisher, ch. 8"
+      basis: reconstruction
+      why: The stations are given by Söylemez; the road across Anatolia from Gebze to Konya is drawn by Eskişehir, which no source names for this march.
+  markers:
+    uskudar-1511: { name: Üsküdar, what: "Ahmed waits to cross, September 1511", basis: sourced, rank: 2 }
+    istanbul-1511: { name: Istanbul, what: "The Janissaries rise against Ahmed, 21 September 1511", basis: sourced, rank: 1 }
+    konya-1511: { name: Konya, what: "Ahmed takes the city from his nephew Mehmed, 1511", basis: sourced }
+    amasya-1512: { name: Amasya, what: "Nur Ali's Kizilbash beat Ahmed's men nearby, 1512", basis: sourced }
+  unmarked:
+    Karahisar: "Where Nur Ali raided, with Niksar; names in the text only."
+    Niksar: "As Karahisar."
+
+the-father-gives-way:
+  bbox: [25.5, 40.3, 36.2, 47.0]
+  zones: [ottomans-1503, crimea-1481, moldavia-1484, wallachia-1481, hungary-1481, poland-1481]
+  routes:
+    - id: selim-1512-istanbul
+      family: selim
+      stations: [Caffa, Akkerman, Kilia, Istanbul]
+      passage: "Söylemez, section 5 (Akkirman ve Kili yoluyla İstanbul'a); Hammer, book 21; Creasy, ch. 7"
+      basis: reconstruction
+      why: The stations are given. The road from Kilia to Istanbul is drawn by the Dobruja and the coast road of Thrace, which no source names.
+    - id: korkud-1512-istanbul
+      family: korkud
+      stations: [Mihaliç, Istanbul]
+      passage: "Söylemez, section 4 (Mihaliç'ten üç gemiyle ... 30 Mart 1512'de Kumkapı'ya)"
+      basis: reconstruction
+      why: The two ends are given; the crossing of the Sea of Marmara is drawn straight.
+  markers:
+    caffa-1512: { name: Caffa, what: "Selim sets out, called to lead the army, March 1512", basis: sourced }
+    istanbul-1512: { name: Istanbul, what: "Bayezid gives up the throne to Selim, April 1512", basis: sourced }
+    dimetoka-1512: { name: Dimetoka, what: "Bayezid's birthplace, where he set out to retire and which he never reached, 1512", basis: sourced }
+  unmarked:
+    Akkerman: "Where Selim crossed the frozen river; a station of his route and a name in the text."
+    Kilia: "A station of Selim's route only."
+    Yenibahçe: "Selim's camp outside the walls; inside the Istanbul marker at this frame."
+    Mihaliç: "Korkut's start; the start of his route only."
+    Söğütlü: "One of three places given for Bayezid's death, with Aja near Havsa and Abalar near Çorlu; the sources differ, so none is marked."
+    Manisa: "Where Korkut was sent back; a name in the text only."
+  bare:
+    safavids-1508: "Off the frame on every screen; the page looks north and west."
+
+selim-clears-the-field:
+  bbox: [26.5, 37.8, 38.5, 42.0]
+  zones: [ottomans-1503, dulkadir-1481, safavids-1508, georgia-1481, chios-1481, knights-1481, venice-1503]
+  routes:
+    - id: selim-1512-ankara
+      family: selim
+      stations: [Üsküdar, Ankara, Bursa]
+      passage: "Emecen, TDV 'Selim I' (18 July; Bursa 23 November 1512); Hammer, book 22 (über Angora, ohne ihn erreichen zu können)"
+      basis: reconstruction
+      why: The stations are given; the roads between them are drawn by İzmit and Eskişehir, which no source names for this march.
+    - id: ahmed-1512-retreat
+      family: ahmed
+      stations: [Afyon, Ankara, Amasya, Darende]
+      passage: "Emecen, TDV 'Selim I' (Afyon'da bulunan Şehzade Ahmed Ankara'ya çekildi ... Amasya'ya ve ardından Dârende'ye)"
+      basis: sourced
+    - id: selim-1513-manisa
+      family: selim
+      stations: [Bursa, Manisa]
+      passage: "Emecen, TDV 'Korkut, Şehzade'; Hammer, book 22"
+      basis: reconstruction
+      why: Selim rode from his winter quarters at Bursa on Manisa; the two ends are given and the road between is drawn straight.
+    - id: ahmed-1513-yenisehir
+      family: ahmed
+      stations: [Amasya, Yenişehir]
+      passage: "Emecen, TDV 'Selim I' (Ahmed ... Amasya'yı yeniden; Yenişehir ovası); Hammer, book 22 (Mit anbrechendem Frühlinge brach Ahmed von Amasia)"
+      basis: reconstruction
+      why: Ahmed marched from Amasya on Bursa and was met in the plain of Yenişehir; the road between is drawn by Ankara's north, which no source names.
+  markers:
+    istanbul-crossing-1512: { name: Istanbul, what: "Selim leaves Süleyman to hold the city, July 1512", basis: sourced }
+    ankara-1512: { name: Ankara, what: "Selim marches by Ankara but cannot catch Ahmed, 1512", basis: sourced }
+    amasya-1513: { name: Amasya, what: "Ahmed retakes his old seat and marches west, 1513", basis: sourced }
+    bursa-1512: { name: Bursa, what: "Selim winters here and has five nephews killed, 1512", basis: sourced }
+    manisa-1513: { name: Manisa, what: "Korkut flees as Selim rides on his seat, 1513", basis: sourced }
+    yenisehir-town-1513: { name: Yenişehir, what: "Ahmed is beaten in the plain nearby, April 1513", basis: sourced }
+  unmarked:
+    Afyon: "Where Ahmed stood when Selim crossed; the start of his route only."
+    Darende: "The end of Ahmed's retreat; the end of his route only."
+    Eğrigöz: "Emet, near which Korkut was strangled on the road to Bursa; Iorga has him taken by the sea near Smyrna, so the place is a name in the text only."
+    Üsküdar: "The start of Selim's route only."

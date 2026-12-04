@@ -1,0 +1,125 @@
+against-the-shah:
+  bbox: [28.4, 36.4, 48.6, 42.4]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481]
+  markers:
+    istanbul-1514: { name: Istanbul, what: "the mufti of Istanbul, Sarıgörez Nureddin, gives his ruling against the shah; about 41.01 N 28.98 E", basis: sourced, why: "Varlık names the Istanbul mufti (070.3)." }
+    tokat-1512: { name: Tokat, what: "Nur Ali Halife takes Tokat and has the sermon read in the shah's name, 1512; about 40.31 N 36.55 E", basis: sourced }
+    tabriz-1513: { name: Tabriz, what: "Shah Ismail's capital; about 38.08 N 46.29 E", basis: sourced }
+    diyarbekir-1514: { name: Diyarbakır, what: "Amid, seat of the shah's governor Muhammad Khan Ustajlu; about 37.91 N 40.24 E", basis: reconstruction, why: "The sources give Diyarbekir, the province, as Ustajlu's; the marker stands on Amid, its chief town, which 050 gives as taken by Ismail in 1507." }
+  unmarked:
+    Anatolia: "The region the listing covers; no source names the places where the shah's followers were killed or held."
+    Morea: "Emecen sends part of the shah's followers west to the Morea and Rumelia; a region, named in the text only."
+    Rumelia: "As the Morea."
+    Edirne: "Selim leaves from Edirne on the next page, which marks it; this page names no event there."
+
+the-march-east:
+  bbox: [26.2, 36.8, 40.6, 42.2]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481]
+  routes:
+    - id: selim-1514-east
+      family: ottomans
+      stations: [Edirne, Istanbul, İzmit, Konya, Kayseri, Sivas, Erzincan]
+      passage: "Emecen, 'Selim I', TDİA, the Iran campaign of 1514; Varlık, 'Çaldıran Savaşı', TDİA, the march; Hammer, Geschichte des osmanischen Reiches II, Selim's Persian campaign (the march by Konia and Kaissarije to Siwas, the letter from Erfendschan)"
+      basis: sourced
+      why: "Emecen gives Edirne, Istanbul, İzmit, Konya, Kayseri and Sivas, and Varlık and Hammer the letter from Erzincan. Varlık has the army go by Yenişehir and Seyitgazi to Konya; those two are left off as the page names them nowhere. The line between stations follows the roads and is the cartographer's."
+  markers:
+    edirne-1514: { name: Edirne, what: "Selim sets out against the shah, 20 March 1514; about 41.68 N 26.56 E", basis: sourced }
+    izmit-1514: { name: İzmit, what: "Selim declares war on the shah by letter; about 40.77 N 29.92 E", basis: sourced, why: "Emecen and Hammer, after Feridun; the chroniclers have Maltepe, one stage before." }
+    konya-1514: { name: Konya, what: "the army passes on its way east, spring 1514; about 37.87 N 32.48 E", basis: sourced }
+    kayseri-1514: { name: Kayseri, what: "a reserve is left between Kayseri and Sivas; about 38.72 N 35.49 E", basis: sourced }
+    sivas-1514: { name: Sivas, what: "the army is counted, 2 July 1514; about 39.75 N 37.02 E", basis: sourced }
+    erzincan-1514: { name: Erzincan, what: "Selim's camp: he calls the shah to battle, July 1514; about 39.75 N 39.49 E", basis: sourced }
+  unmarked:
+    Istanbul: "The army passes through on its way to İzmit; no event of the page is there."
+    Maltepe: "Named only where the text gives the chroniclers' place of the letter."
+
+the-janissaries-protest:
+  bbox: [38.4, 37.8, 46.2, 41.4]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, georgia-1481]
+  routes:
+    - id: selim-1514-chaldiran
+      family: ottomans
+      stations: [Erzincan, Eleşkirt, Chaldiran]
+      passage: "Varlık, 'Çaldıran Savaşı', TDİA, the march from Erzincan and the plain of Eleşkirt; Hammer, Geschichte des osmanischen Reiches II, the forty stations from Erfendschan"
+      basis: reconstruction
+      why: "Hammer counts forty stations from Erzincan without a road the claims give, and Varlık puts the army on the plain of Eleşkirt before the battle. The route joins Erzincan, Eleşkirt and the plain of Chaldiran by the upper Euphrates and the Aras valley, inferred from those three places."
+  markers:
+    erzincan-1514: { name: Erzincan, what: "Selim's camp: he calls the shah to battle, July 1514; about 39.75 N 39.49 E", basis: sourced, why: "Hammer places Hemdem Pasha's death here; Emecen gives no place." }
+    eleskirt: { name: Eleşkirt, what: "the Janissaries protest at the sultan's tent, August 1514; about 39.80 N 42.67 E", basis: sourced, why: "Varlık and Taştan put the firing at the tent on the plain of Eleşkirt; Hammer tells it of the return. The marker stands on the town of the plain." }
+    khoy-1514: { name: Khoy, what: "Shah Ismail's army gathers near Khoy, August 1514; about 38.55 N 44.95 E", basis: sourced }
+    chaldiran-plain: { name: Chaldiran, what: "the plain where the shah has promised to give battle; about 39.07 N 44.33 E", basis: reconstruction, why: "The sources give the plain of Chaldiran near Khoy and no point; the marker stands in the plain round today's Chaldoran, north-west of Khoy." }
+  unmarked:
+    Erzurum: "Not named on this page."
+
+chaldiran:
+  bbox: [42.6, 38.2, 46.4, 40.2]
+  zones: [ottomans-1503, safavids-1508, georgia-1481]
+  routes:
+    - id: selim-1514-to-the-field
+      family: ottomans
+      stations: [Eleşkirt, Chaldiran]
+      passage: "Varlık, 'Çaldıran Savaşı', TDİA, the march to the plain; Emecen, 'Selim I', TDİA, the news of the shah at Khoy"
+      basis: reconstruction
+      why: "The army comes to the plain from the plain of Eleşkirt (Varlık); the road between is inferred."
+    - id: ismail-1514-to-the-field
+      family: safavids
+      stations: [Khoy, Chaldiran]
+      passage: "Emecen, 'Selim I', TDİA, the spy's news that the shah is moving on Khoy; Hammer, Geschichte des osmanischen Reiches II, the prisoners' word of the shah at Choi"
+      basis: reconstruction
+      why: "The sources bring the shah to Khoy and the battle to the plain near it; the leg from Khoy to the plain is inferred. Where the shah came to Khoy from no claim says, so nothing before Khoy is drawn."
+  markers:
+    chaldiran: { name: Chaldiran, what: "the plain where the two armies meet, 23 August 1514; about 39.07 N 44.33 E", basis: reconstruction, why: "As chaldiran-plain: the plain is given and no point. The battle card stands on the same point." }
+    khoy-1514: { name: Khoy, what: "Shah Ismail's army gathers near Khoy, August 1514; about 38.55 N 44.95 E", basis: sourced }
+  unmarked:
+    Tabriz: "The shah's capital behind him; its fall is the next page's, and the lead page draws nothing of how the battle ends."
+
+a-week-in-tabriz:
+  bbox: [34.6, 37.4, 48.6, 41.8]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481]
+  routes:
+    - id: selim-1514-tabriz
+      family: ottomans
+      stations: [Chaldiran, Tabriz]
+      passage: "Varlık, 'Çaldıran Savaşı', TDİA, the entry into Tabriz; Hammer, Geschichte des osmanischen Reiches II, Selim in Tabriz"
+      basis: sourced
+      why: "The army goes from the field to Tabriz; the road between is the cartographer's."
+    - id: selim-1514-return
+      family: ottomans
+      stations: [Tabriz, Kars, Erzurum, Bayburt, Amasya]
+      passage: "Varlık, 'Çaldıran Savaşı', TDİA, the return by Kars and Bayburt; Hammer, Geschichte des osmanischen Reiches II, the keys of Baiburd at Erserum and winter quarters at Amasia"
+      basis: reconstruction
+      why: "Varlık gives Kars and Bayburt, Hammer Erzurum and Amasya. Hammer has Selim set out for Karabakh and turn when the Janissaries refused at the Aras; no source gives the place, so the route runs from Tabriz to Kars and draws no leg towards Karabakh. The road from Bayburt to Amasya is inferred."
+  markers:
+    tabriz-1514: { name: Tabriz, what: "Selim enters the shah's capital, September 1514; about 38.08 N 46.29 E", basis: sourced }
+    karabakh: { name: Karabakh, what: "where Selim meant to winter, autumn 1514; about 39.80 N 47.00 E", basis: reconstruction, why: "A region the sources name; the marker stands in the Karabakh lowland between the Kura and the Aras." }
+    kars: { name: Kars, what: "the army turns home by Kars, autumn 1514; about 40.60 N 43.10 E", basis: sourced }
+    bayburt-1514: { name: Bayburt, what: "the fortress gives itself up, autumn 1514; about 40.26 N 40.23 E", basis: sourced }
+    kigi-1514: { name: Kiğı, what: "the fortress gives itself up, autumn 1514; about 39.31 N 40.35 E", basis: sourced, why: "On Emecen's word alone." }
+    amasya-1514: { name: Amasya, what: "Selim's winter quarters, from mid-November 1514; about 40.65 N 35.83 E", basis: sourced }
+  unmarked:
+    Erzurum: "Selim takes Bayburt's keys there; a station of the road, named in the text only."
+    Aras: "A river named only for the dispute over where the Janissaries fired at the tent."
+
+kemah:
+  bbox: [34.6, 37.0, 49.0, 41.6]
+  zones: [ottomans-1515, safavids-1515, dulkadir-1481, mamluks-1481, georgia-1481]
+  routes:
+    - id: biyikli-1515-kemah
+      family: ottomans
+      stations: [Erzincan, Kemah]
+      passage: "Hammer, Geschichte des osmanischen Reiches II, Biiklü Mohammedpascha sent from winter quarters to Kumach; Şahin, 'Kemah', TDİA"
+      basis: sourced
+    - id: selim-1515-kemah
+      family: ottomans
+      stations: [Amasya, Kemah]
+      passage: "Emecen, 'Selim I', TDİA, the march on Kemah of 19 April 1515"
+      basis: sourced
+      why: "Emecen gives the start and the goal; the road between is the cartographer's."
+  markers:
+    amasya-1515: { name: Amasya, what: "the Janissaries riot in winter quarters, 22 February 1515; about 40.65 N 35.83 E", basis: sourced }
+    erzincan-1515: { name: Erzincan, what: "Bıyıklı Mehmed Pasha's seat, whence he besieges Kemah; about 39.75 N 39.49 E", basis: sourced }
+    kemah: { name: Kemah, what: "the Safavid fortress is stormed, 19 May 1515; about 39.60 N 39.03 E", basis: sourced, rank: 1, why: "On the left bank of the Euphrates (Karasu), Şahin." }
+    ardabil-1515: { name: Ardabil, what: "Shah Ismail draws back, spring 1515; about 38.25 N 48.30 E", basis: sourced, why: "Varlık alone." }
+  unmarked:
+    Euphrates: "The river Kemah stands on; the river is on the base map."
+    Sivas: "Selim goes on to Sivas after Kemah; that march opens the next section."

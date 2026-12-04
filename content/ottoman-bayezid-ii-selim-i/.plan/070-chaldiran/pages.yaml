@@ -3,55 +3,106 @@
   date: "1513 – March 1514"
   when: 1513-12
   tells: >-
-    Shah Ismail rules from Tabriz to Diyarbekir, and his Kizilbash followers in Anatolia look to him. Selim takes
-    rulings from the mufti and Kemalpaşazade that war on the shah as a heretic is a duty, has his followers in
-    Anatolia listed, and many are killed or sent west, where "40,000" is a chronicler's figure that later work
-    doubts; he closes the border and stops the trade in Persian silk.
-  markers: [edirne-1514, istanbul-1514, bursa-1514, amasya-1514, tokat-1513, tabriz-1514, diyarbekir-1514]
+    Shah Ismail rules from Tabriz, and his governor Muhammad Khan Ustajlu holds Diyarbekir for him; the Kizilbash
+    of Anatolia look to the shah, and in 1512 his deputy Nur Ali Halife took Tokat and had the Friday sermon read
+    in Ismail's name. Selim takes rulings from the mufti of Istanbul, Sarıgörez Nureddin, and from Kemalpaşazade
+    that war on the shah and his followers as heretics is a religious duty. He has the shah's followers in
+    Anatolia searched out and listed, and many are killed, imprisoned or sent west: "40,000" is the chroniclers'
+    figure, which Emecen holds untrue. He closes the border to merchants and bans Persian silk.
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5"]
+  markers: [istanbul-1514, tokat-1512, tabriz-1513, diyarbekir-1514]
   battles: []
 - id: the-march-east
   title: "The March across Anatolia"
   date: "20 March – July 1514"
   when: 1514-03-20
   tells: >-
-    Selim leaves Edirne on 20 March 1514 and from Izmit declares war on the shah by letter; the army marches by
-    Konya and Kayseri to Sivas, where it is counted on 2 July and a reserve is left behind against a Kizilbash
-    rising. It reaches the Safavid border on 13 July, and ahead of it the shah's men burn the crops, the grazing
-    and the villages; at Erzincan Selim writes again to call the shah to battle.
-  markers: [edirne-1514, istanbul-1514, izmit-1514, konya-1514, kayseri-1514, sivas-1514, erzincan-1514]
+    Selim leaves Edirne on 20 March 1514 (19 March in Hammer) and from İzmit declares war on the shah by letter;
+    the army marches by Konya and Kayseri to Sivas, where it is counted on 2 July and a reserve is left between
+    Sivas and Kayseri against a Kizilbash rising, the sizes of the two given with their authors. It reaches the
+    Safavid border on 13 July, and ahead of it the shah's men burn the crops, the grazing and the villages; from
+    Erzincan Selim writes again to call the shah to battle.
+  rests_on: ["070.6", "070.7", "070.8", "070.9", "070.10", "070.11", "070.12"]
+  markers: [edirne-1514, izmit-1514, konya-1514, kayseri-1514, sivas-1514, erzincan-1514]
   battles: []
 - id: the-janissaries-protest
   title: "The Burnt Country"
   date: "July – August 1514"
   when: 1514-07-24
   tells: >-
-    Past Erzincan the army marches for weeks through burnt country with no enemy in sight and short of food. Selim
-    puts to death Hemdem Pasha, who counselled going back, on 24 July; on 14 August the Janissaries protest, firing
-    at the sultan's tent by one account, and he faces them down, as news comes that the shah is moving on Khoy.
-    The army turns south-east to the plain of Chaldiran.
-  markers: [erzincan-1514, eleskirt, khoy-1514, chaldiran]
+    Past Erzincan the army marches for weeks through burnt country with no enemy in sight and short of food.
+    Selim puts to death Hemdem Pasha, beylerbey of Karaman, who spoke for a return, on 24 July; on 14 August the
+    Janissaries protest, firing at the sultan's tent on the plain of Eleşkirt by one account, and he faces them
+    down with a short, hard speech, as news comes that the shah is moving on Khoy. The army presses on to the
+    plain of Chaldiran.
+  rests_on: ["070.11", "070.13", "070.14", "070.15", "070.16", "070.17"]
+  markers: [erzincan-1514, eleskirt, khoy-1514, chaldiran-plain]
   battles: []
 - id: chaldiran
   title: "Chaldiran"
   date: "23 August 1514"
   when: 1514-08-23
   tells: >-
-    On the plain of Chaldiran the Ottomans draw up with the guns and the wagons chained in the centre and the
-    Janissaries' muskets behind them; the Kizilbash horse charge both wings. The Anatolian wing draws them onto
-    the guns, the Rumelian wing breaks and Hasan Pasha falls, and the Janissaries turn the day; the shah is
-    wounded and escapes. The size of each army is given with its authors.
-  markers: [chaldiran, khoy-1514, tabriz-1514]
+    The two armies meet on the plain of Chaldiran near Khoy. Selim brings guns, the Janissaries' muskets and a
+    barrier of wagons; Shah Ismail brings Kizilbash horse and no guns. In the council of war the viziers urge a
+    day's rest and the defterdar Piri Mehmed Çelebi an attack at once, before Kizilbash sympathisers in the army
+    can go over, and Selim orders the attack. The commanders of each side, whether the shah led a wing himself,
+    and the size of each army are given with their authors. The page stops where the fighting starts.
+  rests_on: ["070.18", "070.19", "070.22", "070.23", "070.24", "070.31", "070.32"]
+  markers: [chaldiran, khoy-1514]
   battles:
     - { id: chaldiran-1514, phases: true }
+- id: chaldiran-the-charges
+  title: "Chaldiran: the two charges"
+  date: "23 August 1514"
+  when: 1514-08-23
+  tells: >-
+    The Ottoman line: the Janissaries behind their barrier of wagons and camels in the centre, the sultan and the
+    viziers behind them, Hadım Sinan Pasha's Anatolian and Karaman horse on the right and Hasan Pasha's Rumelians
+    on the left, each wing ending in azabs with chained guns behind them, and Selim's plan for the azabs to open
+    and unmask the guns; where the guns stood is told two ways. The shah's horse charges both wings at once. On
+    the Ottoman right Sinan Pasha has his azabs fall back behind the guns, the guns fire, the wing of Muhammad Khan
+    Ustajlu is shattered and Ustajlu is killed.
+  phase_of: chaldiran-1514
+  markers: []
+  battles: []
+- id: chaldiran-the-left-breaks
+  title: "Chaldiran: the left breaks"
+  date: "23 August 1514"
+  when: 1514-08-23
+  tells: >-
+    On the Ottoman left the shah's charge, led by the shah himself in most accounts, overruns the azabs before
+    they can clear the guns, so the guns do little harm. Hasan Pasha falls at the first onset and the Rumelian
+    horse is driven back on the sultan's rear, while Sinan Pasha's men scatter the Persian foot of Mir Abd
+    al-Baqi in the centre, as Varlık tells it. The day hangs on the Janissaries.
+  phase_of: chaldiran-1514
+  markers: []
+  battles: []
+- id: chaldiran-the-janissaries
+  title: "Chaldiran: the Janissaries"
+  date: "23 August 1514"
+  when: 1514-08-23
+  tells: >-
+    Selim sends fresh troops to the left, has the wagon barrier opened and the Janissaries fire, with the guns;
+    how many musketeers fired is given with each author. The shah's horse breaks. Ismail is wounded and his horse
+    falls, and he escapes when Mirza Sultan Ali gives himself up crying that he is the shah; he flees for Tabriz.
+    The camp falls to the victors with the shah's treasure, his women and his emirs, and the prisoners are killed.
+    The dead of each side as each author gives them.
+  phase_of: chaldiran-1514
+  markers: []
+  battles: []
 - id: a-week-in-tabriz
   title: "A Week in Tabriz"
   date: "September – November 1514"
   when: 1514-09-05
   tells: >-
-    Selim enters Tabriz in the first week of September, on the 5th by one source and the 6th by another, has the
-    Friday sermon read in his name and stays about a week; he sends the shah's treasure and many craftsmen and
-    scholars west. The army will not winter in Karabakh, and he goes back by Kars and Bayburt to Amasya, while
-    Bayburt and Kiğı give themselves up.
+    Selim enters Tabriz in the first week of September, on the 5th by Varlık and Hammer and the 6th by Emecen, has
+    the Friday sermon read in his name and stays about a week; he sends the shah's treasure and many craftsmen and
+    scholars west. He means to winter in Karabakh, but the Janissaries will not, and he goes back by Kars and
+    Bayburt to Amasya, harried by Georgian and Safavid horse, while Bayburt and Kiğı give themselves up. On the
+    road he dismisses the grand vizier Hersekzade Ahmed Pasha and the vizier Dukakinzade Ahmed Pasha, and
+    reaches Amasya about mid-November.
+  rests_on: ["070.34", "070.35", "070.36", "070.37", "070.38", "070.39", "070.40", "070.41"]
   markers: [tabriz-1514, karabakh, kars, bayburt-1514, kigi-1514, amasya-1514]
   battles: []
 - id: kemah
@@ -59,8 +110,11 @@
   date: "Winter 1514 – May 1515"
   when: 1515-02-22
   tells: >-
-    Selim winters at Amasya, where the Janissaries riot to go home on 22 February 1515 and the grand vizier
-    Dukakinzade Ahmed Pasha is put to death. In April he marches east again, and the Safavid fortress of Kemah on
-    the Euphrates falls on 19 May 1515, while the shah draws back to Ardabil.
-  markers: [amasya-1514, kemah, erzincan-1514, ardabil-1515]
+    Selim winters at Amasya, where on 22 February 1515 the Janissaries, pressing to go home, plunder the houses of
+    the vizier Piri Mehmed Pasha and of Selim's tutor Halimi Çelebi; Selim holds Dukakinzade Ahmed Pasha, grand
+    vizier again by Emecen, to blame, wounds him with his own dagger and has him put to death. Bıyıklı Mehmed
+    Pasha, governor of Erzincan, is sent to besiege the Safavid fortress of Kemah on the Euphrates; Selim marches
+    from Amasya on 19 April, and Kemah is stormed on 19 May 1515, as the shah draws back to Ardabil.
+  rests_on: ["070.40", "070.41", "070.42", "070.43", "070.44", "070.45", "070.46"]
+  markers: [amasya-1515, erzincan-1515, kemah, ardabil-1515]
   battles: []

@@ -1,0 +1,130 @@
+# map.yaml of section 100, Cairo: the cartographer and the map auditor read it. By page id.
+tumanbay-and-gaza:
+  bbox: [30.6, 29.4, 37.0, 34.2]
+  zones: [ottomans-1516c, mamluks-1516b, venice-1503, sharifate-1481, ramazan-1481, dulkadir-1481, knights-1481]
+  routes:
+    - id: sinan-1516-gaza
+      family: ottomans
+      stations: [Damascus, Jisr Ya'qub, Lake of Tiberias, Ramla, Gaza, Khan Yunis]
+      passage: "Turan, 'Hadım Sinan Paşa' (sent from Damascus on 1 December 1516; by Cisriyâkub, the lake of Tiberias and Remle to Gaza; the meeting at Khan Yunis, south-west of Gaza, 21 December); Emecen, 'Selim I' (Sinan Pasha sent ahead to Gaza with 4,000)"
+      basis: sourced
+    - id: ghazali-1516-gaza
+      family: mamluks
+      stations: [Cairo, Salihiyya, Arish, Khan Yunis]
+      passage: "Hammer, vol. 2, about lines 33471-33500 (the army leaves Cairo at the end of October and meets the Ottomans at the caravanserai of Khan Yunis); Emecen, 'Ridâniye Savaşı' (al-Ghazali sent to Gaza)"
+      basis: reconstruction
+      why: The sources give Cairo and Khan Yunis only. The stations between are those of the desert road the Ottoman army takes the other way in January (Muir, claim 100.9).
+  markers:
+    cairo-1516-10: { name: Cairo, what: "Tumanbay made sultan, 10 October 1516", basis: sourced, rank: 2 }
+    damascus-1516-12: { name: Damascus, what: "Selim's camp; Sinan Pasha leads the vanguard south, December 1516", basis: sourced }
+    gaza-1516-12: { name: Gaza, what: "its people rise on a false report and are massacred, December 1516", basis: sourced }
+    khan-yunis-1516: { name: Khan Yunis, what: "the caravanserai where the fight is fought, 21 December 1516; it waits under the card", basis: sourced }
+  unmarked:
+    Baisan: "Ibn Iyas's place for the fight, al-Sheri'a near Baisan, is a variant the text names; the card stands at Khan Yunis as the rule and the TDV entries give it."
+    Jisr Ya'qub: "a station of Sinan Pasha's march in Turan, on the route."
+    Lake of Tiberias: "a station of Sinan Pasha's march in Turan, on the route."
+    Ramla: "a station of Sinan Pasha's march in Turan, on the route; Hammer has its people punished with those of Gaza."
+ridaniya:
+  bbox: [30.9, 29.7, 34.8, 31.8]
+  zones: [ottomans-1516c, mamluks-1516b]
+  routes:
+    - id: selim-1517-sinai
+      family: ottomans
+      stations: [Gaza, Arish, Salihiyya, Bilbeis, Khanqa, Birkat al-Hajj]
+      passage: "Muir, The Mameluke or Slave Dynasty, about lines 8500-8520 (Arish, Salahia, Bilbeis, Khanka, Birkat al Hajj on 20 January); Emecen, 'Selim I' (Gaza 9 January, Arish 11, Salihiyya 16)"
+      basis: sourced
+    - id: tumanbay-1517-ridaniya
+      family: mamluks
+      stations: [Cairo, Ridaniya]
+      passage: "Ibn Iyas, tr. Salmon, about lines 5085-5760 (the camp and the ditch at Raidaniyya); Emecen, 'Ridâniye Savaşı' (Tumanbay comes to the line with 20,000)"
+      basis: sourced
+  markers:
+    gaza-1517-01: { name: Gaza, what: "Selim joins the vanguard, 2 January 1517", basis: sourced }
+    arish-1517: { name: Arish, what: "the army comes out of the desert short of water, 11 January 1517", basis: sourced }
+    salihiyya-1517: { name: Salihiyya, what: "where Tumanbay meant to meet the Ottomans; reached 16 January 1517", basis: sourced }
+    birkat-al-hajj-1517: { name: Birkat al-Hajj, what: "the last camp and muster before the battle, 20 January 1517", basis: sourced, rank: 1 }
+    muqattam-1517: { name: Muqattam hills, what: "the hills where Tumanbay's ditch begins, January 1517", basis: sourced, rank: 1 }
+    cairo-1517-01: { name: Cairo, what: "Tumanbay digs his line outside the city, January 1517", basis: sourced, rank: 2 }
+  unmarked:
+    Bilbeis: "a station of the march, on the route."
+    Khanqa: "a station of the march, on the route."
+    Matariyya: "the end of the ditch in Ibn Iyas; the phase pages of ridaniya-1517 draw the line."
+    Sinai: "the desert the route crosses; a region, not a place."
+cairo-streets:
+  bbox: [31.15, 29.97, 31.32, 30.10]
+  zones: [ottomans-1517]
+  routes:
+    - id: tumanbay-1517-cairo-flight
+      family: mamluks
+      stations: [Cairo, Giza]
+      passage: "Muir, about lines 8560-8570 (the sultan fled across the Nile to Jizeh); Kanat, 'Tomanbay' (crossed the Nile by boat)"
+      basis: sourced
+  markers:
+    bulaq-1517: { name: Bulaq, what: "Selim's camp on the island; the Citadel's keys brought, January 1517", basis: sourced }
+    citadel-of-cairo-1517-01: { name: Citadel of Cairo, what: "Selim comes up before it on the second day of the street fighting, January 1517", basis: sourced }
+    bab-zuwayla-1517-02: { name: Zuwayla gate, what: "Selim rides through in state, February 1517", basis: sourced }
+    giza-1517-01: { name: Giza, what: "Tumanbay escapes over the Nile, end of January 1517", basis: sourced }
+  unmarked:
+    Ridaniya: "where the troops come from; the page before marks it."
+    Bab al-Nasr: "the gate of Selim's entry in Ibn Iyas; a name in passing."
+    Upper Egypt: "where Tumanbay goes on; a region off the frame."
+end-of-tumanbay:
+  bbox: [31.0, 29.85, 31.4, 30.15]
+  zones: [ottomans-1517]
+  routes:
+    - id: selim-1517-giza
+      family: ottomans
+      stations: [Bulaq, Giza]
+      passage: "Emecen, 'Selim I' (15 March, Selim crosses the Nile towards Giza); Muir, about lines 8630-8640 (the armies meet under the Pyramids, end of March)"
+      basis: reconstruction
+      why: Emecen gives the crossing towards Giza and not its place; the route starts from the camp at Bulaq, where the page before puts Selim.
+  markers:
+    giza-1517-03: { name: Giza, what: "Tumanbay beaten near the Pyramids, end of March 1517", basis: sourced }
+    citadel-of-cairo-1517-03: { name: Citadel of Cairo, what: "the Mamluk emirs held here are put to death, 1517", basis: sourced }
+    bab-zuwayla-1517-04: { name: Zuwayla gate, what: "Tumanbay hanged here, 13 April 1517", basis: sourced, rank: 2 }
+  unmarked:
+    Terrûce: "Kanat's place of the betrayal; no source read locates it, so it stays off the map (research not_found)."
+    Upper Egypt: "the land whose supplies Tumanbay cuts off; a region off the frame."
+holy-cities-and-red-sea:
+  bbox: [28.5, 11.8, 46.0, 31.8]
+  zones: [ottomans-1517, sharifate-1481, venice-1503, knights-1481, ramazan-1481, dulkadir-1481, safavids-1516b]
+  routes:
+    - id: selim-1517-alexandria
+      family: ottomans
+      stations: [Cairo, Alexandria, Rosetta, Roda]
+      passage: "Emecen, 'Selim I' (to Alexandria to see the fleet, 28 May; Rosetta on the way back; Roda island, 12 June)"
+      basis: sourced
+  markers:
+    alexandria-1517: { name: Alexandria, what: "Selim sees his fleet, 28 May 1517", basis: sourced }
+    cairo-1517-07: { name: Cairo, what: "Abu Numayy brings the keys of the Kaaba, July 1517", basis: sourced }
+    suez-1517: { name: Suez, what: "the Red Sea fleet's yard, now the sultan's, 1517", basis: sourced }
+    jeddah-1517: { name: Jeddah, what: "Selman Reis holds it against a Portuguese fleet, 1517", basis: sourced }
+    mecca-1517: { name: Mecca, what: "its sharif accepts Selim's protection, July 1517", basis: sourced }
+    medina-1517: { name: Medina, what: "under Selim's protection with Mecca, July 1517", basis: sourced }
+    aden-1517: { name: Aden, what: "under threat from the Portuguese at the Red Sea's mouth", basis: sourced }
+  unmarked:
+    Rosetta: "a station of Selim's return from Alexandria, on the route."
+    Roda: "the island Selim returns to, on the route."
+    Suakin: "named with Aden and Jeddah as threatened; a name in passing."
+leaving-egypt:
+  bbox: [27.5, 29.5, 37.5, 41.8]
+  zones: [ottomans-1517, venice-1503, knights-1481, ramazan-1481, dulkadir-1481, safavids-1516b, sharifate-1481]
+  routes:
+    - id: caliph-1517-istanbul
+      family: caliphate
+      stations: [Cairo, Alexandria, Istanbul]
+      passage: "Emecen, 'Selim I' (the caliph, notables, scholars and craftsmen sent to Istanbul with the fleet); Arnold, The Caliphate, about lines 5070-5075 (banished to Constantinople in June 1517)"
+      basis: reconstruction
+      why: Emecen sends the caliph by sea with the fleet, and the fleet lay at Alexandria (claim 100.45); the sea lane is inferred. Muir and Hammer have Selim take him along overland, and the text says so.
+    - id: selim-1517-return
+      family: ottomans
+      stations: [Cairo, Gaza, Damascus]
+      passage: "Emecen, 'Selim I' (Cairo to 10 September, Gaza, Damascus 7 October); Muir (the thousand camels of spoil)"
+      basis: sourced
+  markers:
+    cairo-1517-09: { name: Cairo, what: "Khayr Bey made governor; Selim leaves, September 1517", basis: sourced }
+    alexandria-1517-06: { name: Alexandria, what: "the fleet sails for Istanbul with the spoil, 1517", basis: sourced }
+    istanbul-1517: { name: Istanbul, what: "the caliph al-Mutawakkil is brought here, 1517", basis: sourced }
+    damascus-1517-10: { name: Damascus, what: "Selim arrives from Gaza, 7 October 1517", basis: sourced }
+  unmarked:
+    Gaza: "a station of Selim's return, on the route."

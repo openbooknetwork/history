@@ -2,34 +2,39 @@
   title: "Granada and the Exiles"
   date: "1492"
   when: 1492-01
-  tells: Granada falls to Castile and Aragon in January 1492; Kemal Reis, sent west some years before, raids the coasts of Spain and North Africa; the Jews driven from Spain by the decree of that spring are received in Istanbul, Salonica and other towns of the sultan.
-  markers: [granada, malaga, almeria, bejaia, salonica, edirne]
+  tells: Granada surrenders to Ferdinand and Isabella on 2 January 1492; Kemal Reis, sent west by Bayezid in 1487 at the plea of Granada's last ruler, sacks Málaga, works from Djerba, Béjaïa and Annaba, and in 1492 raids the coasts of France, the Balearics and Malta before he comes back to Gallipoli; the Jews whom the decree of 31 March 1492 drives from Spain are received by the sultan's order, and Istanbul and Thessaloniki fill with them.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5"]
+  markers: [granada, malaga, bejaia, gallipoli-1492, istanbul-1492, salonica]
   battles: []
 - id: the-field-of-blood
   title: "The Field of Blood"
-  date: "Summer – September 1493"
-  when: 1493-07
-  tells: Hadım Yakup Pasha's raiders cross the Sava and the Una, fail before Jajce and plunder Carniola and Styria; on the way home they meet the Croatian army of ban Derenčin on Krbava Field on 9 September 1493 and cut down the Croatian nobility, with no land gained; peace follows in April 1495.
-  markers: [jajce, modrus, krbava-field, udbina, senj, sava, una]
+  date: "August – 9 September 1493"
+  when: 1493-08
+  tells: Hadım Yakub Pasha, sanjak bey of Bosnia, leads his raiders past Jajce, where Kanizsai's sortie turns him away, across the Una and the Kupa, and plunders Carniola, southern Styria and the country round Zagreb; ban Derenčin and the Frankopan counts end their own war to bar his way home, and on Krbava Field near Udbina on 9 September 1493 the Croatian army is destroyed and its nobility killed or taken, with no land gained; a truce of three years follows in 1495.
+  rests_on: ["030.6", "030.7", "030.8", "030.9", "030.10", "030.11", "030.12", "030.13", "030.14", "030.15"]
+  markers: [jajce, una, zagreb, modrus, udbina]
   battles: [{ id: krbava-field-1493, phases: false }]
 - id: cem-at-naples
   title: "Cem's Last Journey"
   date: "January – February 1495"
   when: 1495-01
-  tells: Charles VIII of France marches on Naples and takes Cem from Pope Alexander VI in Rome; Cem falls ill on the road and dies at Naples that February, poisoned or not as the sources dispute; his body is sent home four years later and buried at Bursa.
-  markers: [rome-1495, naples]
+  tells: Charles VIII of France marches on Naples and, entering Rome, makes Pope Alexander VI give Cem up to him in January 1495; Cem falls ill on the road before Capua and dies on 25 February, three days after Charles enters Naples, poisoned or not as the sources dispute; his body is held in Italy for money and comes home only in 1499, by Vlorë and Gallipoli, to be buried at Bursa.
+  rests_on: ["030.16", "030.17", "030.18", "030.19", "030.20", "030.21"]
+  markers: [rome-1495, capua, naples-1495, bursa-1499]
   battles: []
 - id: the-new-fleet
   title: "A Fleet with Guns"
   date: "1495 – 1498"
-  when: 1496-10
-  tells: Bayezid has larger ships built, among them the Göke for Kemal Reis, armed with the strongest guns of the time, and takes corsairs into his pay; Kemal Reis sails from Istanbul in October 1496 to the Gulf of Taranto and Modon, and in 1497 and 1498 raids the Aegean islands and Crete and escorts pilgrims to Egypt.
-  markers: [golden-horn-arsenal, gallipoli-1496, gulf-of-taranto, modon-1496, chios, sitia, rosetta]
+  when: 1495-03
+  tells: With Charles VIII marching south, Bayezid calls the pirate captains to Istanbul and sets workmen to rebuild the fleet; in 1495 he takes Kemal Reis into his pay and has him build with Burak Reis at Sinop a new göke, the largest type of warship of the time, and Kemal arms the fleet with long-range guns; a Venetian envoy counts over 250 ships in 1496, and in 1498 Kemal carries the revenues for Mecca and Medina to Alexandria and takes the Rhodian knight Centurione on the way back.
+  rests_on: ["030.22", "030.23", "030.24", "030.25", "030.26", "030.27"]
+  markers: [istanbul-1496, sinop-1495, alexandria-1498]
   battles: []
 - id: poland-and-moldavia
   title: "Poland in Moldavia"
   date: "1497 – 1498"
   when: 1497-06
-  tells: John I Albert of Poland invades Moldavia in 1497 and besieges Suceava; Stephen, with Ottoman and Tatar help, beats the retreating Poles in the Cosmin Forest that October; in 1498 Ottoman and Tatar raiders ride deep into Poland, as far as Lwów.
-  markers: [suceava-1497, cosmin-forest, lwow, lentesti]
+  tells: John I Albert of Poland enters Moldavia in June 1497 and turns to Suceava, whose castle he cannot take; on the retreat that October Stephen's Moldavians, with Ottoman help, destroy the Polish army in the forests of Bukovina; in 1498 the sanjak beys of Kiliya and Bilhorod-Dnistrovskyi ride into Poland as far as Lviv.
+  rests_on: ["030.28", "030.29", "030.30", "030.31", "030.32", "030.33"]
+  markers: [suceava-1497, cosmin-forest, lwow, kiliya-1498, akkerman-1498]
   battles: []

@@ -1,0 +1,123 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+the-end-of-dulkadir:
+  bbox: [34.4, 37.2, 38.4, 40.2]
+  zones: [ottomans-1515, dulkadir-1481, mamluks-1481, safavids-1515, ramazan-1481]
+  routes:
+    - id: sinan-1515-dulkadir
+      family: ottomans
+      stations: [Sivas, Elbistan, Göksun plain, Turnadağ]
+      passage: "Turan, TDV 'Hadım Sinan Paşa' (Sivas, 5 June 1515); Hammer, GOR II, book 23, pp. 426–427 (Elbistan, the plain of Göksun, the foot of Turnadağ)"
+      basis: reconstruction
+      why: The stations are the sources'; the line between them is inferred along the valleys from Sivas over the Taurus to Elbistan and west to Göksun.
+    - id: selim-1515-incesu
+      family: ottomans
+      stations: [Sivas, İncesu, Göksun]
+      passage: "Köker, section 2.2 (İncesu, between Ürgüp and Kayseri); Hammer, GOR II, book 23, p. 426 (the bank of the İncesu); Emecen, TDV 'Selim I' (at Göksun when the news came)"
+      basis: reconstruction
+      why: Selim follows Sinan at a short distance and camps at İncesu; Emecen has him at Göksun on the news of the victory. The road between is inferred.
+  markers:
+    sivas-1515: { name: Sivas, what: "Selim sends Sinan Pasha against Dulkadir, 5 June 1515", basis: sourced }
+    kayseri-1515: { name: Kayseri, what: "Ali Bey's sanjak on the Dulkadir border, 1514–1515", basis: sourced }
+    incesu-1515: { name: İncesu, what: "Selim's camp as Sinan marches, June 1515", basis: sourced }
+    goksun-1515: { name: Göksun, what: "Selim gets the head, gives Ali Bey Dulkadir, June 1515", basis: sourced, rank: 2 }
+    elbistan-1515: { name: Elbistan, what: "Dulkadir's seat; Sinan Pasha's camp, June 1515", basis: sourced }
+    maras-1515: { name: Kahramanmaraş, what: "Dulkadir's seat, passes held by Alaüddevle, June 1515", basis: sourced }
+  unmarked:
+    Ördekli: "Yinanç and Köker put it between Göksun and Andırın, and Köker also has a village of Ördekli between Göksun and Afşin: no site can be fixed, and the battle card near Göksun stands for it."
+    Bozok: "Ali Bey's second sanjak, named once in the text; the page turns on the campaign of June 1515. It lies inside dulkadir-1481 and is not drawn apart: from 13 June 1515 Ali Bey, who holds it, rules all Dulkadir, as the basis of that zone in map-design.yaml says."
+    Kemah: "the start of the section, taken on 19 May 1515 on the last page of 070; named only."
+    Cairo: "where the head is sent; far outside the frame, and marked on cairo-looks-north."
+    Çinçin pass: "Köker names the pass Alaüddevle crossed to Turnadağ; no source places it."
+
+amid-and-the-kurdish-beys:
+  bbox: [38.4, 35.8, 43.0, 40.0]
+  zones: [ottomans-1515, safavids-1515, mamluks-1481, dulkadir-1481]
+  routes:
+    - id: biyikli-1515-amid
+      family: ottomans
+      stations: [Erzincan, Hasankeyf, Diyarbakır]
+      passage: "Hammer, GOR II, book 23, pp. 435–437, from Ebulfazl fol. 86–87"
+      basis: reconstruction
+      why: Hammer has Bıyıklı at Erzincan when İdris names Hasankeyf as the meeting place of the Kurdish beys and the Ottoman troops, who join there as he asked and march on Amid. The road between is inferred.
+    - id: biyikli-1515-mardin
+      family: ottomans
+      stations: [Diyarbakır, Mardin]
+      passage: "İlhan, TDV 'Bıyıklı Mehmed Paşa'"
+      basis: reconstruction
+      why: The army follows Qara Khan, halts at Cuska and turns on Mardin; Cuska is not placed by any source, so the line runs straight on the road south.
+    - id: qara-khan-1515-retreat
+      family: safavids
+      stations: [Diyarbakır, Mardin, Sinjar]
+      passage: "İlhan, TDV 'Bıyıklı Mehmed Paşa'; Hammer, GOR II, book 23, p. 437"
+      basis: reconstruction
+      why: The stations are the sources'; the road between them is inferred.
+  markers:
+    amid-1515: { name: Diyarbakır, what: "relieved; gives its keys to Bıyıklı, September 1515", basis: sourced, rank: 2, why: "The marker tells the change, and the zone under it stays the shah's to April 1516, as the basis of ottomans-1515 in map-design.yaml says: Qara Khan besieges the city again in spring 1516, and no source draws a line before Koçhisar." }
+    mardin-1515: { name: Mardin, what: "Qara Khan's seat; the town gives up, October 1515", basis: sourced, rank: 2, why: "The marker tells the change, and the zone under it stays the shah's: the citadel holds out, and Qara Khan takes the town again in 1516." }
+    sinjar-1515: { name: Sinjar, what: "Qara Khan falls back here, autumn 1515", basis: sourced }
+    hasankeyf-1515: { name: Hasankeyf, what: "Melik Halil's seat; the beys join the Ottomans, 1515", basis: sourced }
+    bitlis-1515: { name: Bitlis, what: "İdris's home town; its bey comes over, 1515", basis: sourced }
+    egil-1515: { name: Eğil, what: "its bey comes over to Selim, 1515 or 1516", basis: sourced }
+    cizre-1515: { name: Cizre, what: "its bey comes over to Selim, 1515 or 1516", basis: sourced }
+  unmarked:
+    Çemişkezek: "named in the list of beys; far to the north of the frame's action, and its bey is marked by none of his deeds on this page."
+    Siirt: "held with Hasankeyf; named only."
+    Silvan: "in the list of beys; named only."
+    Palu: "in the list of beys; named only."
+    Sason: "in the list of beys; named only."
+    Cuska: "where the army halted before Mardin; no source places it."
+    Bayburt: "Bıyıklı's sanjak with Erzincan; named only."
+
+kochisar:
+  bbox: [37.6, 35.9, 42.4, 38.7]
+  zones: [ottomans-1516, safavids-1516, kurdish-beys-1516, mamluks-1481, dulkadir-1481]
+  routes:
+    - id: qara-khan-1516-return
+      family: safavids
+      stations: [Sinjar, Mardin, Diyarbakır]
+      passage: "İlhan, TDV 'Bıyıklı Mehmed Paşa'; Taştemir, TDV 'Mardin'"
+      basis: reconstruction
+      why: Qara Khan comes back from Sinjar, retakes Mardin and besieges Amid again (İlhan); the road is inferred.
+    - id: qara-khan-1516-kochisar
+      family: safavids
+      stations: [Diyarbakır, Mardin, Kızıltepe]
+      passage: "İlhan, TDV 'Bıyıklı Mehmed Paşa'; Tan, section 2.1"
+      basis: reconstruction
+      why: He lifts the siege, falls back on Mardin and moves to the plain of Koçhisar (İlhan, Tan); the road is inferred.
+    - id: biyikli-1516-kochisar
+      family: ottomans
+      stations: [Diyarbakır, Kızıltepe]
+      passage: "İlhan, TDV 'Bıyıklı Mehmed Paşa'; Hammer, GOR II, book 23, pp. 441–442"
+      basis: reconstruction
+      why: The Ottoman army marches out of Diyarbakır by Karaköprü and catches Qara Khan at Dede Kargın; Karaköprü is not placed by any source, and the line is drawn straight.
+  markers:
+    amid-1516: { name: Diyarbakır, what: "besieged again by Qara Khan, spring 1516", basis: sourced }
+    mardin-1516: { name: Mardin, what: "town taken again; citadel holds out, 1516", basis: sourced, rank: 2 }
+    sinjar-1516: { name: Sinjar, what: "Qara Khan's base; comes over after Koçhisar, 1516", basis: sourced }
+    ergani-1516: { name: Ergani, what: "comes over to the Ottomans after Koçhisar, 1516", basis: sourced }
+    birecik-1516: { name: Birecik, what: "comes over to the Ottomans after Koçhisar, 1516", basis: sourced }
+  unmarked:
+    Karaköprü: "where the Ottoman force was caught; İlhan names it and Hammer has a bridge between Diyarbekir and Kerch, and neither places it."
+    Çermik: "comes over with Ergani; named only, as it stands close to Ergani."
+    Ruha: "when it came in is disputed (080.38); named only."
+    Harput: "when it came in is disputed (080.38); named only."
+    Mosul: "when it came in is disputed (080.38); named only."
+    Akşehir: "where Qara Khan's head reaches Selim; far outside the frame."
+    Karaman: "Hüsrev Pasha's province; the reinforcement's road is given by no source."
+
+cairo-looks-north:
+  bbox: [30.6, 29.6, 42.6, 39.6]
+  zones: [ottomans-1516, mamluks-1481, dulkadir-1481, ramazan-1481, safavids-1516, kurdish-beys-1516, venice-1503, sharifate-1481]
+  routes: []
+  markers:
+    cairo-1516-06: { name: Cairo, what: "Qansuh al-Ghawri gets two heads from Selim, 1515–1516", basis: sourced }
+    aleppo-1516-06: { name: Aleppo, what: "the Mamluk north, facing the Ottomans, 1516", basis: sourced }
+    elbistan-1516: { name: Elbistan, what: "Sinan Pasha is refused the Euphrates, spring 1516", basis: sourced, rank: 2 }
+    malatya-1516-06: { name: Malatya, what: "still Mamluk on the new frontier, 1516", basis: sourced }
+    ayntab-1516-06: { name: Gaziantep, what: "still Mamluk on the road to Aleppo, 1516", basis: sourced }
+    birecik-1516-06: { name: Birecik, what: "Ottoman on the Euphrates after Koçhisar, 1516", basis: sourced }
+  unmarked:
+    Kahramanmaraş: "Dulkadir's other seat, inside its zone; Elbistan stands for it on this page."
+    Damascus: "named as the seat of Mamluk Syria; the page turns on the northern frontier."
+    Istanbul: "where Sinan Pasha set out on 28 April 1516; outside the frame, and no road is given."
+    Akşehir: "where Qara Khan's head reached Selim; named only."

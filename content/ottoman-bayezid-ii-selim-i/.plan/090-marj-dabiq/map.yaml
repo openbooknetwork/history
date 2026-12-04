@@ -1,0 +1,141 @@
+al-ghawri-at-aleppo:
+  bbox: [29.5, 29.3, 39.5, 37.6]
+  zones: [ottomans-1516, mamluks-1481, safavids-1516, dulkadir-1481, ramazan-1481, kurdish-beys-1516, sharifate-1481, venice-1503, knights-1481]
+  routes:
+    - id: ghawri-1516-north
+      family: mamluks
+      stations: [Cairo, Gaza, Damascus, Homs, Hama, Aleppo]
+      passage: "Ibn Iyas, tr. Salmon, An Account of the Ottoman Conquest of Egypt, pp. 23 to 36 (from 'left for Syria and Aleppo' to the stay at Hama); Muir, The Mameluke or Slave Dynasty of Egypt, ch. XX; claims 090.1, 090.3, 090.4"
+      basis: reconstruction
+      why: >-
+        Ibn Iyas names each station in turn: Gaza, where the governor Dolat Bai met the sultan (p. 34), Damascus
+        (p. 35), Homs and Hama (pp. 35 to 36), and Aleppo (claim 090.4). No source draws the road between them;
+        the line follows the old post road of Syria, along the coast of Sinai to Gaza and inland by Damascus, Homs
+        and Hama to Aleppo.
+  markers:
+    cairo-1516-05: { name: Cairo, what: "al-Ghawri marches out for Syria, May 1516", basis: sourced }
+    gaza-1516-06: { name: Gaza, what: "al-Ghawri passes, met by its governor, June 1516", basis: sourced, why: "Ibn Iyas, tr. Salmon, p. 34. No claim of the section gives the stop; the text names Gaza as a station of the march." }
+    damascus-1516-06: { name: Damascus, what: "al-Ghawri enters the city in state, June 1516", basis: sourced }
+    aleppo-1516-07: { name: Aleppo, what: "al-Ghawri enters the city, 11 July 1516", basis: sourced }
+  unmarked:
+    Homs: "a station of al-Ghawri's road only"
+    Hama: "a station of al-Ghawri's road, where Janbirdi al-Ghazali received him; marked on the damascus page for its own event"
+    Istanbul: "named as Selim's capital only; marked on the next page"
+
+selim-turns-south:
+  bbox: [28.0, 35.6, 40.0, 41.6]
+  zones: [ottomans-1516, mamluks-1481, safavids-1516, dulkadir-1481, ramazan-1481, kurdish-beys-1516, venice-1503, knights-1481]
+  routes:
+    - id: selim-1516-south
+      family: ottomans
+      stations: [Istanbul, Üsküdar, Konya, Kayseri, Elbistan, Malatya, Gaziantep]
+      passage: "Emecen, TDV İslâm Ansiklopedisi, 'Selim I', the campaign of 1516 (from 5 June to the camp outside Antep, 20 August), and 'Mercidâbık Muharebesi' ('Kendisi Kayseri üzerinden Elbistan'a gitti'); Hammer, Geschichte des osmanischen Reiches II, book 23, pp. 461 to 467; claims 090.10, 090.11, 090.14"
+      basis: reconstruction
+      why: >-
+        Emecen names the stations: out of Istanbul on 5 June, the plain of Konya on 1 July, by Kayseri to
+        Elbistan, where Selim met Hadım Sinan Pasha on 23 July, the plain of Malatya, left on 6 August, and the camp
+        outside Antep on 20 August; Hammer has him cross to Üsküdar. The line between the stations follows the old
+        roads, which no source draws. Akşehir, where Emecen has Selim on 26 June, is left as a point of the road and
+        not a station, since the names step gives it no form.
+    - id: ghawri-1516-dabiq
+      family: mamluks
+      stations: [Aleppo, Marj Dabiq]
+      passage: "Ibn Iyas, tr. Salmon, p. 45 ('left the Aleppo Maidan on Tuesday, the 20th of Rejeb'); Muir, ch. XX; claim 090.15"
+      basis: reconstruction
+      why: "Ibn Iyas and Muir give the start and the camp, a day's march north of Aleppo; the line follows the road north along the Quwayq, which Emecen puts Dabiq on."
+  markers:
+    istanbul-1516: { name: Istanbul, what: "Selim marches out for the east, 5 June 1516", basis: sourced }
+    konya-1516: { name: Konya, what: "Selim camps on the plain, 1 July 1516", basis: sourced }
+    elbistan-1516-07: { name: Elbistan, what: "Selim joins Hadım Sinan Pasha's army, 23 July 1516", basis: sourced }
+    malatya-1516: { name: Malatya, what: "Selim turns on the Mamluks and marches, 6 August 1516", basis: sourced }
+    ayntab-1516: { name: Gaziantep, what: "its governor gives Selim the keys, 18 August 1516", basis: sourced }
+    aleppo-1516-08: { name: Aleppo, what: "al-Ghawri leads his army out north, 19 August 1516", basis: sourced }
+    dabiq: { name: Marj Dabiq, what: "the Mamluk camp and the field of 24 August 1516", basis: sourced, why: "Emecen puts Dabiq about 38 km north of Aleppo, by the Quwayq on the road from Antioch to Manbij (claim 090.16); the marker stands at the village of Dabiq." }
+  unmarked:
+    Üsküdar: "the crossing of the Bosporus, a station of the route only"
+    Kayseri: "a station of the route only"
+    Tohma: "the stream by Malatya where Emecen (2004) puts the decision; the Malatya marker carries it"
+    Cairo: "al-Ghawri's capital, named only; marked on the page before"
+
+marj-dabiq:
+  bbox: [36.4, 35.95, 37.9, 37.3]
+  zones: [ottomans-1516, mamluks-1481, dulkadir-1481]
+  routes:
+    - id: selim-1516-dabiq
+      family: ottomans
+      stations: [Gaziantep, Marj Dabiq]
+      passage: "Emecen, TDV İslâm Ansiklopedisi, 'Selim I' and 'Mercidâbık Muharebesi', the march from Antep to the field; claims 090.14, 090.17"
+      basis: reconstruction
+      why: "Emecen has Selim camp outside Antep on 20 August and meet the Mamluks at Dabiq on 24 August; no source gives the way between, and the line runs south by the shortest road to the plain."
+    - id: ghawri-1516-dabiq
+      family: mamluks
+      stations: [Aleppo, Marj Dabiq]
+      passage: "Ibn Iyas, tr. Salmon, p. 45; Muir, ch. XX; claim 090.15"
+      basis: reconstruction
+      why: "As on the page before: the start and the camp are sourced, the road along the Quwayq is inferred."
+  markers:
+    dabiq: { name: Marj Dabiq, what: "the Mamluk camp and the field of 24 August 1516", basis: sourced, why: "As on the page before; the card stands on the plain beside it." }
+    aleppo-1516-08: { name: Aleppo, what: "al-Ghawri leads his army out north, 19 August 1516", basis: sourced }
+  unmarked:
+    Quwayq: "the river of the plain, named in the text only"
+
+aleppo-opens-its-gates:
+  bbox: [35.3, 33.2, 38.6, 37.0]
+  zones: [ottomans-1516b, mamluks-1516, dulkadir-1481, ramazan-1481, venice-1503]
+  routes:
+    - id: mamluks-1516-flight
+      family: mamluks
+      stations: [Marj Dabiq, Aleppo, Damascus]
+      passage: "Ibn Iyas, tr. Salmon, pp. 48 to 49; Muir, ch. XX ('full flight towards Damascus for the gates of Aleppo were closed against them'); claim 090.36"
+      basis: reconstruction
+      why: "Ibn Iyas and Muir have the beaten Mamluks turned away at Aleppo and flee on to Damascus; the line follows the road south by Hama and Homs, which no source names for the flight."
+    - id: selim-1516-aleppo
+      family: ottomans
+      stations: [Marj Dabiq, Aleppo]
+      passage: "Ibn Iyas, tr. Salmon, p. 48 ('left Merj Dabek and entered Aleppo'); Emecen, 'Selim I'; claim 090.37"
+      basis: reconstruction
+      why: "Both ends are sourced; the line follows the road south along the Quwayq."
+  markers:
+    aleppo-1516-selim: { name: Aleppo, what: "Selim enters the city and stays 17 days, from 28 August 1516", basis: sourced }
+    dabiq: { name: Marj Dabiq, what: "the Mamluk camp and the field of 24 August 1516", basis: sourced }
+  unmarked:
+    Damascus: "where the beaten Mamluks flee; the end of their route, marked on the next page for Selim's stay"
+  bare:
+    safavids-1516b: "east of the Euphrates and out of every frame of this page"
+
+damascus:
+  bbox: [35.3, 33.2, 38.6, 36.6]
+  zones: [ottomans-1516b, mamluks-1516, ramazan-1481, venice-1503]
+  routes:
+    - id: selim-1516-damascus
+      family: ottomans
+      stations: [Aleppo, Hama, Homs, Damascus]
+      passage: "Hammer, Geschichte des osmanischen Reiches II, book 23, pp. 480 to 481 ('Ungehindert setzte Selim seinen Marsch nach Himss' to the entry into Damascus); Emecen, 'Selim I', the march to Damascus; claims 090.42, 090.45"
+      basis: reconstruction
+      why: "Hammer and Emecen name Hama, Homs and Damascus as the towns that gave themselves up on the march; the line follows the road between them, which no source draws."
+  markers:
+    aleppo-1516-selim: { name: Aleppo, what: "Selim enters the city and stays 17 days, from 28 August 1516", basis: sourced }
+    hama: { name: Hama, what: "gives itself up to Selim and takes a sanjak bey, September 1516", basis: sourced }
+    homs: { name: Homs, what: "gives itself up to Selim and takes a sanjak bey, September 1516", basis: sourced }
+    damascus-1516-09: { name: Damascus, what: "Selim camps outside at Mastaba from 27 September 1516, enters the city twelve days later and leaves it on 15 December", basis: sourced }
+  unmarked:
+    Mastaba: "the suburb of Damascus where Selim camped; the Damascus marker carries it"
+    Cairo: "where the Mamluk amirs went from Damascus; out of the frame, told in the text"
+  bare:
+    dulkadir-1481: "north of Gaziantep; the frame starts below it on every screen"
+    safavids-1516b: "east of the Euphrates and out of every frame of this page"
+
+the-coast-and-the-emirs:
+  bbox: [33.8, 31.1, 37.3, 34.9]
+  zones: [ottomans-1516c, mamluks-1516b, venice-1503]
+  markers:
+    damascus-1516-09: { name: Damascus, what: "Selim camps outside at Mastaba from 27 September 1516, enters the city twelve days later and leaves it on 15 December", basis: sourced }
+    tripoli: { name: Tripoli, what: "its citadel and province pass to Selim, autumn 1516", basis: sourced }
+    beirut: { name: Beirut, what: "passes under Ottoman rule with its region, 1516", basis: sourced }
+    safed: { name: Safed, what: "its citadel and province pass to Selim, autumn 1516", basis: sourced }
+    jerusalem: { name: Jerusalem, what: "Selim names its governor at Damascus, autumn 1516", basis: sourced, why: "Hammer alone (claim 090.47); the text says so." }
+    gaza-1516-vanguard: { name: Gaza, what: "the goal of Selim's vanguard from Damascus, December 1516", basis: sourced }
+    mount-lebanon: { name: Mount Lebanon, what: "the Druze emirs come in to Selim, autumn 1516", basis: reconstruction, why: "Hammer names the Druze of the Lebanon and Emecen the Ma'n family under Fakhr al-Din (claim 090.49); neither gives a seat, so the marker stands on the Chouf, the Ma'n country of the later sources, as a label of the mountain." }
+  unmarked:
+    Sidon: "no source of the section names it for 1516; the agreed list had a marker for it, now dropped"
+    Khan Yunis: "the fight of 21 December belongs to section 100"

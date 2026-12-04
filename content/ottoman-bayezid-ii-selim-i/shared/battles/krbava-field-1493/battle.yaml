@@ -1,0 +1,21 @@
+lnglat: [15.79, 44.52]
+name: "Battle of Krbava Field"
+date: "9 September 1493"
+result: "Ottoman victory; the Croatian nobility killed or taken, no land gained"
+source: https://en.wikipedia.org/wiki/Battle_of_Krbava_Field
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  croatia: { color: "#1e5aa8", color_dark: "#6a9be0" }
+images: [krbava-field-today]
+sides:
+  - name: "Ottoman raiders"
+    color: ottomans
+    commanders: ["Hadım Yakub Pasha"]
+    strength: "Hammer and Kužić: about 8,000; Iorga: 2,000 sipahis of the Porte with akıncıs"
+    casualties: "Kužić: about 1,000"
+  - name: "Croatia and Hungary"
+    color: croatia
+    commanders: ["Emerik Derenčin"]
+    strength: "Kužić: about 11,600 (2,400 horse, 9,200 foot); Iorga: 2,000 horse and 6,000 foot"
+    casualties: "Kekez: from 1,000 to 26,000 in the sources; a report of days after, in Kekez: 3,500; Hammer: 5,700; Kužić: about 9,600"

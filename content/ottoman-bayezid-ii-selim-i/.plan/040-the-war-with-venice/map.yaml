@@ -1,0 +1,159 @@
+# map.yaml of section 040, the war with Venice, 1499 to 1503. By page id. The cartographer and the map auditor read it.
+# Place forms are those of names.yaml: a label writes its `name`, and the text may write the form after it in brackets.
+the-fleet-sails-west:
+  bbox: [19.4, 35.9, 27.3, 42.2]
+  zones: [ottomans-1484, venice-1489, chios-1481, knights-1481, ragusa-1481, naples-1481, wallachia-1481, hungary-1481]
+  routes:
+    - id: bayezid-1499-lepanto
+      family: ottomans
+      stations: [Edirne, Plovdiv, Samokov, Skopje, Bitola, Nafpaktos]
+      passage: "Fisher, Foreign Relations of Turkey, ch. 6, lines 3640-3641"
+      basis: reconstruction
+      why: "Fisher gives the stations from Edirne by Plovdiv, Samokov, Skopje and Monastir (Bitola) to Lepanto; the road between them is not given, so the line joins the towns. Beyond Bitola the way through Thessaly to the gulf is inferred: Kiel (İnebahtı) has the sultan's camp near Lepanto, and no source names a station between."
+    - id: davud-1499-sapienza
+      family: ottomans
+      stations: [Gallipoli, Lemnos, Chios, Nafplio, Kythira, Sapientza]
+      passage: "Battle of Zonchio (Wikipedia), Background, lines 28 and 30; Fisher, ch. 6, lines 3620 and 3701-3702"
+      basis: reconstruction
+      why: "Fisher has the fleet leave the Straits in June, pass the Negroponte and Napoli di Romania (Nafplio), and lie becalmed at Sapienza off Modon; Wikipedia alone has it sail from Gallipoli on 30 June for Lemnos and Chios, and lie between Cerigo (Kythira) and Negroponte on 5 July. Negroponte (Euboea) is passed but is no station: names.yaml gives it no form; the line from Chios to Nafplio runs past the south cape of Euboea. The fleet passed Nafplio and Kythira at sea and touched neither: the line runs off the mouth of the Gulf of Argolis and between Cape Malea and Kythira, and its course between the stations is inferred. Drawn at sea, clear of the coasts."
+    - id: grimani-1499-modon
+      family: venice
+      stations: [Corfu, Methoni]
+      passage: "Zinkeisen, vol. 2, line 28830; Fisher, ch. 6, line 3711"
+      basis: sourced
+      why: "Zinkeisen: the fleet sailed first to Corfu and then anchored in the harbour of Modon. Drawn at sea along the west coast of Greece."
+  markers:
+    edirne-1499: { name: Edirne, what: "where the sultan sets out with the army for Lepanto, summer 1499; 41.68 N 26.56 E. In the ottomans colour", basis: sourced }
+    gallipoli-1499: { name: Gallipoli, what: "the fleet of Davud Pasha leaves the Straits, June 1499 (Wikipedia gives 30 June from Gallipoli); 40.41 N 26.67 E. In the ottomans colour", basis: sourced, why: "Fisher has the fleet sail from the Straits in June; Gallipoli, the fleet's base on the Straits, is named by Wikipedia alone." }
+    sapienza-1499: { name: Sapientza, what: "the island off Modon where contrary winds hold the Ottoman fleet for weeks, July 1499; 36.75 N 21.71 E. In the ottomans colour", basis: sourced }
+    modon-1499: { name: Methoni, what: "Venice's port in the south-west Morea, where Grimani's fleet lies at anchor, July 1499; 36.82 N 21.71 E. In the venice colour", basis: sourced, rank: 2 }
+    lepanto-1499: { name: Nafpaktos, what: "Venice's last town on the Gulf of Corinth, the goal of the army and the fleet, summer 1499; 38.39 N 21.83 E. In the venice colour", basis: sourced }
+  unmarked:
+    Corfu: "where the Venetian fleet gathers first; a station of Grimani's route, and nothing turns on it on this page."
+    Plovdiv: "a station of the army's route, named by Fisher."
+    Samokov: "a station of the army's route, named by Fisher."
+    Skopje: "a station of the army's route, named by Fisher."
+    Bitola: "Monastir, a station of the army's route, named by Fisher."
+    Lemnos: "a station of the fleet's route, named by Wikipedia alone."
+    Coron: "Koroni, a Venetian town the venice zone shows; nothing happens there on this page."
+    Nauplia: "Nafplio, a Venetian town the venice zone shows, and a station of the fleet's route, which passes it (Fisher)."
+    Cerigo: "Kythira, a station of the fleet's route, which lies between Cerigo and Negroponte on 5 July (Wikipedia alone)."
+    Monemvasia: "a Venetian town the venice zone shows; nothing happens there on this page."
+    Navarino: "Pylos, a Venetian town the venice zone shows; it matters on the next page."
+    Cephalonia: "Kefalonia, Ottoman since 1485; the ottomans zone shows it."
+    Santa Maura: "Lefkada, Ottoman; the ottomans zone shows it."
+    Milan: "Ludovico Sforza's duchy, named for his urging of the sultan; outside the frame."
+    Istanbul: "named only for the closing of the ports; the capital needs no marker here."
+zonchio:
+  bbox: [20.5, 36.55, 22.4, 38.55]
+  zones: [ottomans-1484, venice-1489]
+  routes:
+    - id: davud-1499-navarino
+      family: ottomans
+      stations: [Sapientza, Pylos]
+      passage: "Fisher, ch. 6, lines 3738-3739; Battle of Zonchio (Wikipedia), Previous movements, line 35"
+      basis: sourced
+      why: "Fisher: the Turks set sail slowly north along the west coast of the Morea; Wikipedia: between 8 and 10 August Davud Pasha moved the fleet from Sapienza to Navarino. Drawn close under the shore, as Miller and Iorga have it. The way on north from Navarino is the phase pages', not this page's."
+    - id: grimani-1499-navarino
+      family: venice
+      stations: [Methoni, Pylos]
+      passage: "Fisher, ch. 6, lines 3738-3740"
+      basis: reconstruction
+      why: "Fisher: the Venetians followed from Modon. Drawn to seaward of the Ottoman route, since the Ottomans kept to the shore; the course at sea is inferred."
+    - id: loredan-1499-navarino
+      family: venice
+      stations: [Corfu, Pylos]
+      passage: "Iorga, vol. 2, line 48668; Battle of Zonchio (Wikipedia), Previous movements, line 35"
+      basis: reconstruction
+      why: "Iorga has Loredan come newly from Corfu; Wikipedia dates his joining to 8 August. The course down the coast is inferred. Corfu lies north of the frame, so the route enters it from the north."
+  markers:
+    sapienza-zonchio: { name: Sapientza, what: "the anchorage the Ottoman fleet leaves for Navarino, 8 to 10 August 1499; 36.75 N 21.71 E. In the ottomans colour", basis: sourced, rank: 1 }
+    modon-zonchio: { name: Methoni, what: "the port the Venetian fleet sails from to follow the Ottomans, August 1499; 36.82 N 21.71 E. In the venice colour", basis: sourced, rank: 2 }
+    navarino-1499: { name: Pylos, what: "Navarino, Zonchio to the Venetians, off which the fleets manoeuvre for three days, August 1499; the old castle at 36.96 N 21.66 E. In the venice colour", basis: sourced }
+    lepanto-siege-1499: { name: Nafpaktos, what: "Lepanto, besieged by Mustafa Pasha's army with the sultan's camp near, August 1499; 38.39 N 21.83 E. In the venice colour", basis: sourced }
+  unmarked:
+    Corfu: "where Loredan comes from; north of the frame, and his route enters from the north."
+    Proti: "Prodano, the islet off Navarino named for the battle; the battle's card and phase pages place it."
+    Zante: "Zakynthos, where the Venetians go after the first day; the phase pages' place."
+    Chlemoutsi: "Castle Tornese, where the allies gather to bar the gulf; the phase pages' place."
+raid-into-friuli:
+  bbox: [11.3, 42.8, 18.9, 46.7]
+  zones: [ottomans-1499, venice-1499, hungary-1481, ragusa-1481, papal-states-1481, naples-1481]
+  routes:
+    - id: iskender-1499-friuli
+      family: ottomans
+      stations: [Sarajevo, Isonzo, Gradisca d'Isonzo, Tagliamento]
+      passage: "Fisher, ch. 6, lines 3827 and 3839-3841; Hammer, vol. 2, lines 21764-21772"
+      basis: reconstruction
+      why: "Fisher has İskender Pasha lead his troops from Sarajevo into Friuli, ravage the land round the Isonzo in September and send horse across the Tagliamento; Hammer has them camp between Gradisca and Udine at the end of September. The way from Sarajevo to the Isonzo is not given and is inferred through the Bosnian and Croatian hinterland, inland of Venice's Dalmatian towns. The ride beyond the Tagliamento towards Vicenza is told in the text and not drawn: no source gives where it stopped."
+  markers:
+    gradisca-1499: { name: "Gradisca d'Isonzo", what: "the fortress where Andrea Zancani stays behind his walls while the raiders camp on the plain towards Udine, end of September 1499; 45.89 N 13.50 E. In the venice colour", basis: sourced, rank: 2 }
+    tagliamento-1499: { name: Tagliamento, what: "the river some 2,000 riders cross towards Vicenza, autumn 1499 (Hammer); at Codroipo, 45.95 N 12.97 E. In the ottomans colour", basis: reconstruction, why: "Fisher and Hammer say horsemen crossed the Tagliamento but give no ford; the marker stands on the river where the road from Udine to the west crosses it." }
+    venice-1499: { name: Venice, what: "the city that fears an attack as the raiders come within sight of its mainland, autumn 1499; 45.44 N 12.33 E. In the venice colour", basis: sourced }
+    zara-1499: { name: Zadar, what: "Zara, Venice's town in Dalmatia, raided as the war begins, 1499; 44.12 N 15.23 E. In the venice colour", basis: sourced }
+    makarska-1499: { name: Makarska, what: "taken with the coast as far as the Neretva in the raids of 1499 (Hammer); 43.30 N 17.02 E. In the ottomans colour", basis: sourced }
+  unmarked:
+    Sarajevo: "where İskender Pasha sets out; a station of the route."
+    Isonzo: "the river the raiders cross in September; it runs past Gradisca, whose marker stands on it, and the route crosses it."
+    Udine: "named for the camp on the plain between Gradisca and Udine; Gradisca marks the camp."
+    Vicenza: "the direction some riders took beyond the Tagliamento; no source says they reached it."
+    Friuli: "a province; the raid's ground, which the route crosses."
+    Dalmatia: "Venice's coast; the venice zone shows it."
+    Neretva: "the river that ends the coast taken in 1499; Makarska marks it."
+    Bosnia: "İskender Pasha's province; the ottomans zone shows it."
+    Lepanto: "named only to date the raid after its fall; south of the frame."
+the-two-eyes:
+  bbox: [21.0, 36.4, 23.3, 37.9]
+  zones: [ottomans-1499, venice-1499]
+  routes:
+    - id: bayezid-1500-modon
+      family: ottomans
+      stations: [Leontari, Methoni]
+      passage: "Hammer, vol. 2, line 21962; Zinkeisen, vol. 2, line 29162"
+      basis: reconstruction
+      why: "Hammer and Zinkeisen have the sultan stay at Leontari before moving on Modon; the road through Messenia is not given, so the line joins the two."
+  markers:
+    leontari-1500: { name: Leontari, what: "the sultan's camp in the Morea before the siege of Modon, summer 1500; 37.36 N 22.13 E. In the ottomans colour", basis: sourced }
+    modon-1500: { name: Methoni, what: "Venice's port, besieged through July and stormed on 9 or 10 August 1500; 36.82 N 21.71 E. In the venice colour", basis: sourced, rank: 1 }
+    navarino-1500: { name: Pylos, what: "Navarino, which gives up once Modon has fallen, August 1500; the old castle at 36.96 N 21.66 E. In the venice colour", basis: sourced, rank: 2 }
+    coron-1500: { name: Koroni, what: "Coron, whose townsmen make it surrender, 15 August 1500; 36.80 N 21.96 E. In the venice colour", basis: sourced }
+    nauplia-1500: { name: Nafplio, what: "Nauplia, which holds out, and the sultan gives up its siege, 1500; 37.57 N 22.80 E. In the venice colour", basis: sourced }
+  unmarked:
+    Sapienza: "Sapientza, off Modon; the fleet's place on this page is the sea before Modon."
+    Mecca: "named for the revenues of Modon and Coron; far outside the frame."
+    Medina: "as Mecca."
+    Corfu: "where some of the relief galleys came from; outside the frame."
+    Zante: "Zakynthos, where Pesaro gathered the Venetian fleet (Fisher); outside the frame, told in text."
+venice-finds-allies:
+  bbox: [19.0, 36.4, 27.3, 41.9]
+  zones: [ottomans-1500, venice-1500, chios-1481, knights-1481, ragusa-1481, naples-1481]
+  markers:
+    saint-george-1500: { name: Kefalonia, what: "the castle of Saint George, taken by Gonzalo de Córdoba and Pesaro, 24 December 1500; 38.15 N 20.53 E. In the venice colour", basis: sourced }
+    navarino-1501: { name: Pylos, what: "Navarino, won back by Venice by a ruse in December 1500 and retaken by Kemal Reis in May 1501; 36.96 N 21.66 E. In the ottomans colour", basis: sourced }
+    durazzo-1501: { name: Durrës, what: "Durazzo, Venice's port in Albania, taken by the Ottomans in the summer of 1501; 41.31 N 19.45 E. In the ottomans colour", basis: sourced }
+    mytilene-1501: { name: Mytilene, what: "besieged for some twenty days by the French and Venetians, October 1501; 39.11 N 26.56 E. In the ottomans colour", basis: sourced }
+  unmarked:
+    Avlona: "Vlorë, where İnalcık has a Venetian landing destroyed in August 1501; told in text, it changes nothing on the map."
+    Elbasan: "the sanjak of Mehmed Bey, whom Hammer names as Durazzo's taker; told in text."
+    Cerigo: "Kythira, where a storm wrecks much of the French fleet; told in text."
+    Hungary: "Venice's ally in the league; the hungary zone lies north of the frame."
+    Rome: "the pope, Venice's ally; outside the frame."
+    Spain: "Gonzalo de Córdoba's kingdom; outside the frame."
+    France: "Louis XII's kingdom; outside the frame."
+the-peace-of-1503:
+  bbox: [19.0, 36.2, 29.5, 41.9]
+  zones: [ottomans-1503, venice-1503, chios-1481, knights-1481, ragusa-1481, naples-1481]
+  markers:
+    santa-maura-1502: { name: Lefkada, what: "Santa Maura, taken by Pesaro on 30 August 1502 and given back at the peace; the fortress at 38.84 N 20.71 E. In the venice colour", basis: sourced, why: "The map shows the state of the peace, with the island Ottoman; the marker tells the Venetian capture of 1502." }
+    istanbul-1502: { name: Istanbul, what: "where the treaty that serves as the armistice is signed, 14 December 1502; 41.01 N 28.98 E. In the ottomans colour", basis: sourced }
+    cephalonia-1503: { name: Kefalonia, what: "the island Venice keeps at the peace of 1503; the castle of Saint George at 38.15 N 20.53 E. In the venice colour", basis: sourced }
+    nauplia-1503: { name: Nafplio, what: "one of Venice's two towns left in the Morea by the peace of 1503; 37.57 N 22.80 E. In the venice colour", basis: sourced, rank: 2 }
+    monemvasia-1503: { name: Monemvasia, what: "the other Venetian town left in the Morea by the peace of 1503; 36.69 N 23.06 E. In the venice colour", basis: sourced, rank: 1 }
+  unmarked:
+    Lepanto: "Nafpaktos, kept by the sultan; the ottomans zone shows it."
+    Modon: "Methoni, kept by the sultan; the ottomans zone shows it."
+    Coron: "Koroni, kept by the sultan; the ottomans zone shows it."
+    Navarino: "Pylos, kept by the sultan; the ottomans zone shows it."
+    Durazzo: "Durrës, kept by the sultan; the ottomans zone shows it."
+    Zante: "Zakynthos, which pays 500 ducats a year in the Turkish articles (Fisher); the venice zone shows it."
+    Patras: "named by Iorga alone among Venice's holdings; told in text as his, not marked."

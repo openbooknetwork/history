@@ -1,0 +1,137 @@
+id: ridaniya-1517
+name: Battle of Ridaniya
+date: "22 January 1517"
+sources:
+  - file: .references/islamansiklopedisi.org.tr-ridaniye-savasi.txt
+    gives: "Emecen: the line and its guns, the Ottoman order, the turn towards the Muqattam, the Mamluks leaving the ditch, the breaking of their left, the camels, the charge on the Ottoman right, the losses and the length"
+    claims: ["100.11", "100.12", "100.13", "100.14", "100.15", "100.17", "100.18", "100.19", "100.20", "100.22", "100.24", "100.26", "100.27", "100.28"]
+  - file: .references/archive.org-download-india.history.resource.106144-106144-djvu.txt.txt
+    gives: "Ibn Iyas: the ditch and the line from Jebel Ahmar to the fields of Matariyya, the forage camels, the 20,000 horse, the two Ottoman forces, the taking of the camp, Tumanbay's last stand"
+    claims: ["100.11", "100.14", "100.19", "100.20", "100.21", "100.23", "100.26", "100.27"]
+  - file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt
+    gives: "Hammer: the guns hidden by the road at Ridania near Adiliyya, the going around the Muqattam, the Ottoman right and left, the armoured squadron from the Mamluk left, the deaths at Sinan's side, the losses"
+    claims: ["100.11", "100.15", "100.16", "100.18", "100.23", "100.24", "100.28"]
+  - file: .references/archive.org-download-mamelukeorslaved00sirw-mamelukeorslaved00sirw-djvu.txt.txt
+    gives: "Muir: the main body before the entrenchment, a party over the Mocattam into the flank, the flight up the Nile"
+    claims: ["100.20", "100.26"]
+  - file: .references/islamansiklopedisi.org.tr-tomanbay.txt
+    gives: "Kanat: the army split in two, the light guns and muskets, Tumanbay at the centre and then the right"
+    claims: ["100.20", "100.21", "100.24"]
+  - file: .references/islamansiklopedisi.org.tr-hadim-sinan-pasa.txt
+    gives: "Turan: Sinan Pasha on the right wing, his death"
+    claims: ["100.18", "100.23", "100.24"]
+  - file: .references/islamansiklopedisi.org.tr-yunus-pasa.txt
+    gives: "Emecen: Yunus Pasha at the left of the centre, his march on the Mamluks who struck Sinan"
+    claims: ["100.18", "100.25"]
+  - file: .references/archive.org-download-historyofottoman00creauoft-historyofottoman00creauoft-djvu.txt.txt
+    gives: "Creasy: the armoured band from the Egyptian left at the sultan's banner, the losses after Hammer"
+    claims: ["100.17", "100.24", "100.28"]
+ground:
+  field: >-
+    The open plain north-east of Cairo at Ridaniya (today's Abbasiya), where the road from Birkat al-Hajj and
+    Khanqa comes in by Adiliyya (Hammer, 100.11). The Mamluk line ran behind a ditch, shields and wooden screens
+    from Jebel Ahmar, the north end of the Muqattam hills, to the fields of Matariyya (Ibn Iyas, 100.11, 100.19);
+    Emecen runs the ditch from the Muqattam to the Nile (100.11). The guns stood along the ditch, some heavy ones
+    buried in the sand, with about a thousand camel loads of forage behind them and Tumanbay's camp at Ridaniya
+    behind the line (100.19, 100.26). The hills close the line's south-east end and give the ground the
+    Ottomans went around by (100.15, 100.20). The Nile, west of the field, is drawn from
+    battles/ridaniya-1517-ground.geojson (Natural Earth; no OpenStreetMap server answered); the Ismailiya Canal
+    the same command lists is of the nineteenth century and is left out. The Nile's bed at Cairo lay further east
+    in 1517 than today, which no source of the story measures.
+  facing: >-
+    The Mamluks face north-east, towards the road from Birkat al-Hajj; the Ottomans come from the north-east and
+    face south-west. The facing is a reconstruction from the places: Birkat al-Hajj, where the Ottomans camped
+    (100.9, 100.13), lies north-east of a line drawn from Jebel Ahmar to Matariyya (100.19).
+  front: >-
+    The ditch: 4 miles in some Ottoman sources, the mile unstated (Emecen, 100.12). Jebel Ahmar and the fields of
+    Matariyya, the two ends Ibn Iyas gives (100.19), are some 6 to 7 km apart: a reconstruction from the two
+    places.
+  basis: sourced
+sides:
+  # Ottomans from their left, on the side of the Muqattam hills, to their right, on the side of Matariyya.
+  - name: Ottoman Empire
+    family: ottomans
+    units:
+      - { id: flank-column, type: infantry with light guns and muskets, strength: unknown, claim: "100.20" }
+      - { id: rumeli, type: cavalry, commander: "Küçük Sinan Pasha (Emecen; Hammer gives the army of Rumelia to Yunus Pasha)", strength: unknown, claim: "100.18" }
+      - { id: yunus, type: cavalry, commander: Yunus Pasha, strength: unknown, claim: "100.18" }
+      - { id: janissaries, type: janissary musketeers, commander: Ayas Agha, strength: unknown, claim: "100.18" }
+      - { id: ottoman-guns, type: artillery, strength: unknown, claim: "100.21" }
+      - { id: selim, type: household troops, commander: Selim I, strength: unknown, claim: "100.18" }
+      - { id: sinan, type: cavalry, commander: Hadım Sinan Pasha, strength: unknown, claim: "100.18" }
+      - { id: vassals, type: cavalry, commander: "Şehsuvaroğlu Ali Bey, Mahmud Bey Ramazanoğlu and Ferruhşad Bey (Hammer)", strength: unknown, claim: "100.18" }
+      - { id: anatolia, type: cavalry, commander: "Mustafa Pasha (Emecen; Hammer gives the troops of Anatolia to Sinan Pasha)", strength: unknown, claim: "100.18" }
+  # Mamluks from their right, at Jebel Ahmar, to their left, at the fields of Matariyya.
+  - name: Mamluk Sultanate
+    family: mamluks
+    units:
+      - { id: mamluk-vanguard, type: cavalry, strength: unknown, claim: "100.19" }
+      - { id: mamluk-right, type: cavalry, strength: unknown, claim: "100.19" }
+      - { id: mamluk-guns, type: artillery behind the ditch and shields, strength: "some Ottoman sources: 200 guns, a number Emecen doubts", claim: "100.11" }
+      - { id: tumanbay, type: armoured cavalry, commander: "Tumanbay, with Alan Bay and Kurt Bay", strength: unknown, claim: "100.24" }
+      - { id: mamluk-left, type: cavalry, strength: unknown, claim: "100.22" }
+      - { id: camel-train, type: camels with forage sacks and banners, strength: "Ibn Iyas: about a thousand camel loads", claim: "100.19" }
+      - { id: mamluk-camp, type: camp, strength: unknown, claim: "100.26" }
+phases:
+  - page: ridaniya-the-turn
+    title: "The march around the guns"
+    opens: >-
+      The Mamluk horse stands behind the ditch from Jebel Ahmar (mamluk-right) to the fields of Matariyya
+      (mamluk-left), the guns along the ditch behind shields, the camel train behind the guns and the camp behind
+      the line at Ridaniya (100.11, 100.19, 100.26); Tumanbay's armoured squadron stands on the left of the line,
+      from which Hammer has it ride out (100.24). The Ottomans come on from Birkat al-Hajj in order of battle:
+      rumeli on the left, the centre with yunus at its left, the Janissaries on the sultan's left, Selim, and Sinan
+      Pasha on his right, then the vassals and anatolia on the right (100.18). The flank column is at the left of
+      the Ottoman line, the side of the hills; its place before it moves is a reconstruction from the way it
+      goes. Ottoman guns go with the infantry (100.20, 100.21).
+    moves:
+      - { unit: mamluk-vanguard, does: "rides out in front of the ditch to draw the Ottomans onto the guns", basis: sourced, claim: "100.19" }
+      - { unit: rumeli, does: "advances in order towards the line, then short of gun range wheels left towards the Muqattam hills", basis: sourced, claim: "100.20" }
+      - { unit: selim, does: "the centre advances in order and turns with the army towards the Muqattam", basis: sourced, claim: "100.20" }
+      - { unit: anatolia, does: "the right comes on along the road by Ridaniya, facing the line as the Mamluks expected", basis: reconstruction, why: "Ibn Iyas has one Ottoman force come on by the camp at Ridaniya (100.20); that it is the right, on the side of the road, rests on the ground" }
+      - { unit: flank-column, does: "goes around by Jebel Ahmar, outside the reach of the hidden guns, onto the Mamluk right flank", basis: sourced, claim: "100.15" }
+      - { unit: mamluk-guns, does: "the crews try to turn the guns to the flank and have no time to", basis: sourced, claim: "100.20" }
+      - { unit: mamluk-vanguard, does: "falls back behind the ditch", basis: reconstruction, why: "the phase after it, where the Mamluk horse forms on the plain" }
+    decides: "The hidden guns face empty ground: the Mamluks can no longer fight from behind the ditch."
+  - page: ridaniya-the-charge
+    title: "Tumanbay's charge"
+    opens: >-
+      The flank column stands on the Mamluk right by Jebel Ahmar with its light guns (100.20); the Ottoman line
+      faces the ditch from the north-east, turned towards the hills (100.20). The Mamluk horse has come out of the
+      ditch and forms again on the plain in front of it (100.22).
+    moves:
+      - { unit: flank-column, does: "fires light guns and muskets into the Mamluk flank", basis: sourced, claim: "100.20" }
+      - { unit: ottoman-guns, does: "open a heavy fire on the plain", basis: sourced, claim: "100.21" }
+      - { unit: janissaries, does: "advance firing their muskets", basis: sourced, claim: "100.22" }
+      - { unit: mamluk-left, does: "breaks under the fire", basis: sourced, claim: "100.22" }
+      - { unit: camel-train, does: "driven at the Ottoman guns to screen an attack, bolts back and tramples Mamluk horsemen", basis: sourced, claim: "100.22" }
+      - { unit: tumanbay, does: "charges from the Mamluk left at Selim's banner and strikes Sinan Pasha's column on the Ottoman right; Kanat and Turan have it strike the centre first", basis: sourced, claim: "100.24" }
+      - { unit: sinan, does: "Sinan Pasha, taken for the sultan in Hammer, falls to lances and is carried to his tent, where he dies", basis: sourced, claim: "100.23" }
+      - { unit: yunus, does: "marches fast on the Mamluks who struck Sinan's column and scatters them", basis: sourced, claim: "100.25" }
+    decides: "The Mamluk left is broken and Tumanbay's charge, though it kills the grand vizier, does not reach Selim."
+  - page: ridaniya-the-rout
+    title: "The rout"
+    opens: >-
+      The Mamluk left is broken and the charge scattered (100.22, 100.25); the flank column stands on the slopes of
+      Jebel Ahmar above the Mamluk camp (100.26). Tumanbay holds the field with a few men (100.26).
+    moves:
+      - { unit: flank-column, does: "comes down from Jebel Ahmar on Tumanbay's camp and takes his guns, shields and wagons", basis: sourced, claim: "100.26" }
+      - { unit: mamluk-right, does: "flees with the rest of the army two miles up the Nile", basis: sourced, claim: "100.26" }
+      - { unit: mamluk-left, does: "flees up the Nile", basis: sourced, claim: "100.26" }
+      - { unit: tumanbay, does: "holds on, then folds up the royal standard and withdraws towards Cairo with a handful of emirs", basis: sourced, claim: "100.26" }
+      - { unit: janissaries, does: "cross the ditch and hold the line of the guns", basis: reconstruction, why: "the guns and the camp are taken in this phase, and the Ottomans hold the field after it" }
+    decides: "The Mamluk army is routed and its guns taken: the road into Cairo is open."
+card:
+  site: Ridaniya, outside Cairo, between Jebel Ahmar and the fields of Matariyya
+  sides:
+    - name: Ottoman Empire
+      family: ottomans
+      commanders: [Selim I, Hadım Sinan Pasha, Yunus Pasha, Mustafa Pasha, Küçük Sinan Pasha, Ayas Agha]
+      strength: "Emecen: 20,000 at the last muster, half the army left on the eastern frontier"
+      casualties: "Emecen: somewhat fewer than the Mamluk losses; the grand vizier Sinan Pasha killed"
+    - name: Mamluk Sultanate
+      family: mamluks
+      commanders: [Tumanbay, Alan Bay, Kurt Bay, Janbirdi al-Ghazali]
+      strength: "Ibn Iyas: some 20,000 horse, Mamluks and Bedouin, under about thirty standards (Emecen gives the same after him)"
+      casualties: "Emecen: about 4,000 dead; Hammer: 25,000"
+  outcome: "Ottoman victory; Tumanbay withdraws towards Cairo, and the Ottomans enter the city"

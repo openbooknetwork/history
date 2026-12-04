@@ -3,61 +3,120 @@
   date: "May – July 1516"
   when: 1516-07
   tells: >-
-    Sultan Qansuh al-Ghawri leaves Cairo with the Mamluk army and the Abbasid caliph al-Mutawakkil and comes up
-    through Damascus to Aleppo, saying he comes to make peace between Selim and Shah Ismail, as Selim says he
-    marches on the shah. The Mamluk way of war: horsemen trained to the lance and the bow, who hold guns in
-    contempt, in a state short of money and of men.
-  markers: [cairo-1516-05, gaza-1516, damascus-1516, aleppo-1516-08]
+    Sultan Qansuh al-Ghawri, an old man of seventy or more, leaves Cairo in May 1516 with the Mamluk army, the Abbasid
+    caliph al-Mutawakkil III, the four chief judges and the Ottoman prince Kasım, and comes up by Gaza, Damascus,
+    Homs and Hama to Aleppo, which he enters on 11 July. He says he comes to make peace between Selim and Shah
+    Ismail, as Selim's envoys say their master marches on the shah; Ibn Iyas says he came to watch, fearing the
+    winner would invade Egypt. The Mamluk way of war: bought slave horsemen, famed archers, who scorn guns and
+    leave them to lesser troops, in a state whose treasury was filled by heavy taxes and whose amirs were paid
+    less than before.
+  rests_on: ["090.1", "090.2", "090.3", "090.4", "090.5", "090.6", "090.7", "090.8", "090.9", "090.12", "090.29",
+    "090.33", "090.53", "090.56"]
+  markers: [cairo-1516-05, gaza-1516-06, damascus-1516-06, aleppo-1516-07]
   battles: []
 - id: selim-turns-south
   title: "Selim Turns South"
-  date: "July – August 1516"
-  when: 1516-07-30
+  date: "June – August 1516"
+  when: 1516-08-06
   tells: >-
-    Selim, out of Istanbul since 5 June, joins Sinan Pasha's army on 23 July; the envoys of each side are turned
-    back with insults, and on 30 July he names the Mamluk sultan and Aleppo as his goal. From the plain of
-    Malatya he marches by Ayntab toward Aleppo, and al-Ghawri leads his army north to meet him at Dabiq.
-  markers: [istanbul-1516, konya-1516, malatya-1516, ayntab-1516, aleppo-1516-08, dabiq]
+    Selim, out of Istanbul since 5 June, marches by Konya and Kayseri and joins the grand vizier Hadım Sinan
+    Pasha at Elbistan on 23 July. The envoys of each side are turned back with insults, and at the end of July or
+    in the first days of August, by the Tohma, he names the Mamluk sultan and Aleppo as his goal. On 6 August he
+    leaves the plain of Malatya for Aleppo; the governor of Gaziantep (then Ayntab) gives up its keys on 18 August,
+    and on 19 August al-Ghawri leads his army north out of Aleppo to the plain of Dabiq to wait for him.
+  rests_on: ["090.6", "090.7", "090.10", "090.11", "090.12", "090.13", "090.14", "090.15", "090.54"]
+  markers: [istanbul-1516, konya-1516, elbistan-1516-07, malatya-1516, ayntab-1516, aleppo-1516-08, dabiq]
   battles: []
 - id: marj-dabiq
   title: "Marj Dabiq"
   date: "24 August 1516"
   when: 1516-08-24
   tells: >-
-    On the plain of Dabiq north of Aleppo the two armies meet: al-Ghawri and the caliph in the centre, Sibay on
-    the right and Khayr Bey, governor of Aleppo, on the left, against Selim's line of guns and wagons with the
-    Janissaries behind them. The numbers of each army are told as the authors give them. The phase pages tell
-    the Mamluk charge into the Ottoman wings, the guns and the muskets of the centre that hold, and Khayr Bey's
-    flight from the field, the rout and the death of the old sultan.
-  markers: [dabiq, marj-dabiq, aleppo-1516-08]
+    On Sunday 24 August 1516 the two armies meet on the plain of Dabiq, a day's march north of Aleppo, held to be
+    the place of David's tomb: al-Ghawri under his standard with the caliph and Prince Kasım at his right, Sibay,
+    governor of Damascus, and Khayr Bey, governor of Aleppo, on the wings, against Selim's line of guns chained
+    wagon to wagon with the Janissaries behind them and the beylerbeys of Anatolia and Rumelia on the wings. The
+    numbers of each army and of the guns are told as the authors give them. The phase pages tell the Mamluk charge
+    into the Ottoman wings, the guns and the muskets of the centre that hold, and Khayr Bey's flight from the
+    field, the rout and the death of the old sultan.
+  rests_on: ["090.16", "090.17", "090.18", "090.19", "090.20", "090.29", "090.32", "090.33", "090.34", "090.53",
+    "090.54", "090.55", "090.56"]
+  markers: [dabiq, aleppo-1516-08]
   battles:
     - id: marj-dabiq-1516
       phases: true
+- id: marj-dabiq-the-charge
+  title: "Marj Dabiq: the Mamluk charge"
+  date: "24 August 1516"
+  when: 1516-08-24
+  tells: >-
+    The Mamluks attack first. The older mamluks, the Qaranisa, go in under the atabek Sudun al-Ajami with Sibay,
+    while al-Ghawri keeps his own bought mamluks, the julban, beside him. The Mamluk horse lose men to the guns
+    and the muskets, then fan out against both Ottoman wings: Khayr Bey's horse strike the Anatolian wing and
+    Sibay's the Rumelian. Both wings are shaken and fall back. Ibn Iyas says the Mamluks took seven standards,
+    the guns on their carriages and the musketeers, and that Selim thought of retreat.
+  phase_of: marj-dabiq-1516
+  markers: []
+  battles: []
+- id: marj-dabiq-the-centre-holds
+  title: "Marj Dabiq: the centre holds"
+  date: "24 August 1516"
+  when: 1516-08-24
+  tells: >-
+    The Ottoman centre holds. Troops from the centre go out to the wings, and the Janissaries' muskets stop the
+    Mamluk charge; Hammer lays the day on the Ottoman guns. The julban do not move, as word goes round that the
+    sultan has told them to stay out of the fight and leave it to the Qaranisa. Sudun al-Ajami falls, and so does
+    Sibay, thrown from his horse and killed on the Ottoman left, and the Mamluk wing they led breaks.
+  phase_of: marj-dabiq-1516
+  markers: []
+  battles: []
+- id: marj-dabiq-the-rout
+  title: "Marj Dabiq: the rout"
+  date: "24 August 1516"
+  when: 1516-08-24
+  tells: >-
+    Khayr Bey leaves the field with his wing and the Mamluk left falls apart. Whether this was treason is in
+    doubt: Ibn Iyas says he was in league with Selim, and Emecen calls the story that he spread word of the
+    sultan's death untrue. Al-Ghawri dies on the field as he turns to flee, of a stroke and a fall from his horse
+    in Ibn Iyas; how he died, and what became of his body, are told several ways. The fighting
+    lasts until the afternoon, the Mamluk army scatters and the Ottomans take its camp. The dead of each side are
+    given as each author gives them.
+  phase_of: marj-dabiq-1516
+  markers: []
+  battles: []
 - id: aleppo-opens-its-gates
   title: "Aleppo Opens Its Gates"
   date: "28 August – September 1516"
   when: 1516-08-28
   tells: >-
-    The Mamluks who fled the field are shut out of Aleppo, which opens its gates; Selim enters on 28 August and
-    stays seventeen days, and the caliph al-Mutawakkil, left behind by the beaten army, comes into his hands.
-  markers: [aleppo-1516-08, dabiq]
+    The Mamluks who fled the field are shut out of Aleppo by its people and flee on to Damascus; the city opens its
+    gates, and Selim enters on 28 August and stays seventeen days. The caliph al-Mutawakkil, left behind by the
+    beaten army, comes into his hands with three of the chief judges; the Friday prayer is said in Selim's name,
+    about a million in gold is found in the citadel, and Khayr Bey submits and is received with favour.
+  rests_on: ["090.26", "090.36", "090.37", "090.38", "090.39", "090.40", "090.41", "090.52"]
+  markers: [aleppo-1516-selim, dabiq]
   battles: []
 - id: damascus
   title: "Hama, Homs and Damascus"
   date: "September – October 1516"
-  when: 1516-09-15
+  when: 1516-09-27
   tells: >-
-    Selim marches south from Aleppo with his household troops; Hama and Homs receive him, and Damascus follows.
-    He camps outside the city from 27 September and stays the autumn.
-  markers: [aleppo-1516-08, hama, homs, damascus-1516]
+    Selim marches south from Aleppo with about 12,000 household troops; Hama and Homs give themselves up and are
+    given sanjak beys, and the Mamluk amirs gathered at Damascus leave it. He camps outside the city at Mastaba from
+    the end of September and enters it twelve days after he came.
+  rests_on: ["090.42", "090.43", "090.44", "090.45", "090.46", "090.52"]
+  markers: [aleppo-1516-selim, hama, homs, damascus-1516-09]
   battles: []
 - id: the-coast-and-the-emirs
   title: "The Coast and the Emirs of Lebanon"
   date: "October – December 1516"
-  when: 1516-10
+  when: 1516-12-15
   tells: >-
-    From Damascus the sultan's rule runs to the coast, to Tripoli, Beirut and Safed, and south toward Jerusalem;
-    the emirs of the Lebanon mountains come in to Selim at Damascus. In December Sinan Pasha goes ahead toward
-    Gaza with 4,000 men, and on 15 December Selim leaves Damascus for the south.
-  markers: [damascus-1516, tripoli, beirut, sidon, safed, jerusalem, gaza-1516, mount-lebanon]
+    From Damascus the sultan's rule runs to the coast: Tripoli and Safed with their provinces, and Beirut; Hammer
+    has Selim name governors of Tripoli, Jerusalem and Safed. The commanders of the Syrian castles, the Arab emirs
+    and the Druze of Mount Lebanon come in to Selim at Damascus, and the Ma'n family under Fakhr al-Din accepts his
+    rule. In December a vanguard goes ahead toward Gaza, under Hadım Sinan Pasha with 4,000 men in Emecen, and on
+    15 December Selim leaves Damascus for the south.
+  rests_on: ["090.47", "090.48", "090.49", "090.50", "090.51", "090.52"]
+  markers: [damascus-1516-09, tripoli, beirut, safed, jerusalem, gaza-1516-vanguard, mount-lebanon]
   battles: []

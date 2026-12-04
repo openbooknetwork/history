@@ -1,0 +1,150 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+# Files are named from the story's folder. Fisher = .references/archive.org-download-ForeignRelationsOfTurkey14811512-Foreign-Relations-of-Turkey-1481-1512-djvu.txt.txt;
+# Hammer = .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt; Zinkeisen = .references/archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt;
+# Iorga = .references/archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt;
+# Rossi = .references/archive.org-the-crusades-vol-3-Setton-20Wisconsin-20History-20of-20the-20Crusades-20vol-203-djvu.txt.txt;
+# Thuasne = .references/archive.org-0Djem-sultan-20fils-20de-20Mohammed-20II-20frere-20de-20Bayezid-20II-201459-1495-djvu.txt.txt.
+the-death-of-the-conqueror:
+  bbox: [26.8, 36.6, 37.2, 42.3]
+  zones: [ottomans-1481, karaman-1481, ramazan-1481, dulkadir-1481, mamluks-1481, knights-1481, chios-1481, cyprus-1481, venice-1481, crimea-1481, wallachia-1481, moldavia-1481, georgia-1481, aq-qoyunlu-1481]
+  routes:
+    - id: bayezid-1481-accession
+      family: ottomans
+      stations: [Amasya, Üsküdar, Istanbul]
+      passage: "Hammer, vol. 2, book 19, from about line 17221 (Skutari on the ninth day); Turan, TDV 'Bayezid II', the accession (7 May to 21 May)"
+      basis: reconstruction
+      why: >-
+        The ends are sourced (010.3, 010.7): Bayezid set out from Amasya with about 4,000 horsemen and reached
+        Üsküdar, across from Istanbul, then crossed into the city. No source gives his road across Anatolia, so the
+        line runs straight from Amasya to Üsküdar and over the Bosporus.
+  markers:
+    gebze-1481: { name: Gebze, what: "the camp where Mehmed II died, 3 May 1481; about 40.80 N 29.43 E. In the ottomans colour", basis: reconstruction, why: "The place is disputed (010.2): Hammer has the Hünkâr Çayırı between Üsküdar and Gebze, Zinkeisen near Gebze, Fisher after Neşri Maltepe. The marker stands at Gebze, the town two of the accounts name; the text gives the dispute.", rank: 2 }
+    istanbul-1481: { name: Istanbul, what: "the capital, where the Janissaries kill the grand vizier and plunder, and Bayezid takes the throne, May 1481; about 41.01 N 28.97 E. In the ottomans colour", basis: sourced }
+    amasya-1481: { name: Amasya, what: "Bayezid's seat as governor, from which he rides for the throne; about 40.65 N 35.83 E. In the ottomans colour", basis: sourced }
+    konya-1481: { name: Konya, what: "Cem's seat as governor of Karaman, half as far from Istanbul as Amasya; about 37.87 N 32.49 E. In the ottomans colour", basis: sourced }
+  unmarked:
+    Üsküdar: "where Bayezid reached the Bosporus on 21 May (Turan) or the ninth day (Hammer); a station of the route, too close to Istanbul for its own icon."
+    Maltepe: "Fisher's place for the camp (010.2); a name in the clause on the dispute."
+    the Hünkâr Çayırı: "Hammer's meadow for the camp (010.2); a name in the clause on the dispute, with no site of its own in the sources."
+yenisehir:
+  bbox: [27.8, 29.6, 38.4, 41.4]
+  zones: [ottomans-1481, karaman-1481, ramazan-1481, dulkadir-1481, mamluks-1481, knights-1481, cyprus-1481, chios-1481, venice-1481, sharifate-1481, aq-qoyunlu-1481]
+  routes:
+    - id: cem-1481-bursa
+      family: cem
+      stations: [Konya, İnegöl, Bursa]
+      passage: "Fisher, ch. 3, lines 807-940; Hammer, vol. 2, book 19, lines 17487-17515"
+      basis: reconstruction
+      why: >-
+        The ends are sourced: Cem marched from Konya on Bursa (010.12), which opened its gates to him (010.14).
+        İnegöl, on the road below Uludağ, rests on the Cem Sultan article alone (010.13). The road from Konya
+        to İnegöl is not given; the line runs north by the shortest way.
+    - id: bayezid-1481-yenisehir
+      family: ottomans
+      stations: [Üsküdar, İzmit, İznik, Yenişehir]
+      passage: "Fisher, ch. 3, lines 940-960; Hammer, vol. 2, book 19, lines 17487-17682"
+      basis: reconstruction
+      why: >-
+        The stations are sourced: Bayezid gathered the army at Üsküdar (Hammer 17487); his son Abdullah joined him at
+        Nikomedien, İzmit (Hammer 17561); he came to Nicäa, İznik, the same day as his army drove Gedik Nasuh back,
+        and at morning went on through the pass to Yenişehir (Hammer 17599-17601; Fisher 941, Abdullah joins him at
+        Isnik). The roads between the stations are not given; the line joins the towns in order.
+    - id: cem-1481-flight
+      family: cem
+      stations: [Yenişehir, Eskişehir, Konya, Tarsus, Adana, Aleppo, Damascus, Jerusalem, Cairo]
+      passage: "Fisher, ch. 3, lines 960-967; Zinkeisen, vol. 2, line 26250"
+      basis: reconstruction
+      why: >-
+        The stations are sourced (010.19, 010.22): Eskişehir by the morning after the battle, Konya a week later,
+        then Tarsus, Adana, Aleppo, Damascus and Jerusalem to Cairo at the end of September. The roads between are
+        not given; the line joins the towns in order.
+  markers:
+    konya-cem-1481: { name: Konya, what: "Cem's seat, from which he marches on Bursa and to which he flees after the battle; about 37.87 N 32.49 E. In the cem colour", basis: sourced }
+    inegol-1481: { name: İnegöl, what: "the town Cem takes with 4,000 men, late May 1481; about 40.08 N 29.51 E. In the cem colour", basis: sourced, why: "The Cem Sultan article alone names the town (010.13)." }
+    bursa-1481: { name: Bursa, what: "the old capital, where Cem has coins struck and is proclaimed sultan, 28 May 1481; about 40.19 N 29.06 E. In the cem colour", basis: sourced, rank: 2 }
+    yenisehir: { name: Yenişehir, what: "the town by whose river the brothers fight, June 1481; about 40.26 N 29.65 E. In the ottomans colour", basis: sourced }
+    aleppo-1481: { name: Aleppo, what: "a Mamluk city where Cem is received on his flight, summer 1481; about 36.20 N 37.16 E. In the mamluks colour", basis: sourced }
+    cairo-1481: { name: Cairo, what: "Qaitbay's capital, where Cem arrives at the end of September 1481; about 30.04 N 31.24 E. In the mamluks colour", basis: sourced }
+  unmarked:
+    Üsküdar: "where Bayezid gathered the army; the start of his route, marked on the page before."
+    İzmit: "a station of Bayezid's route only, where his son Abdullah joined him (Hammer 17561)."
+    İznik: "a station of Bayezid's route only, where Gedik Nasuh tried to hold the approach."
+    Eskişehir: "a station of Cem's flight only."
+    Tarsus: "a station of Cem's flight only."
+    Adana: "a station of Cem's flight only."
+    Damascus: "a station of Cem's flight only."
+    Jerusalem: "a station of Cem's flight only."
+    Vlorë: "where Gedik Ahmed came from to join Bayezid; out of the frame, marked on the next page."
+otranto:
+  bbox: [15.5, 38.4, 30.2, 43.6]
+  zones: [ottomans-1481, naples-1481, papal-states-1481, venice-1481, ragusa-1481, herzegovina-1481, hungary-1481, wallachia-1481, moldavia-1481, spain-1481, chios-1481, knights-1481, crimea-1481]
+  routes:
+    - id: gedik-1481-recall
+      family: ottomans
+      stations: [Vlorë, Yenişehir]
+      passage: "Fisher, ch. 3, lines 885-945; Reindl-Kiel, TDV 'Gedik Ahmed Paşa', Otranto and 1481"
+      basis: reconstruction
+      why: >-
+        Gedik Ahmed was gathering troops at Valona when Mehmed died and was called back to fight Cem, reaching
+        Bayezid just before Yenişehir (010.21, 010.23, 010.24). Both ends are sourced; no source gives his road
+        across the Balkans and Thrace, so the line runs straight between them.
+  markers:
+    otranto: { name: Otranto, what: "the town the Ottoman garrison gives up to Naples, 10 September 1481; about 40.15 N 18.49 E. In the ottomans colour", basis: sourced, rank: 2 }
+    vlore-1481: { name: Vlorë, what: "where Gedik Ahmed gathers troops for Italy when Mehmed dies, spring 1481; about 40.47 N 19.49 E. In the ottomans colour", basis: sourced }
+    edirne-1482: { name: Edirne, what: "where Gedik Ahmed is strangled after a banquet, 18 November 1482; about 41.68 N 26.56 E. In the ottomans colour", basis: sourced }
+  unmarked:
+    Istanbul: "where Gedik Ahmed was arrested after Yenişehir (010.27); a name in the text, as the event turns on his death at Edirne."
+    Gallipoli: "where Bayezid forbade the ships to carry men to Otranto (010.24); a name in the text only."
+    Yenişehir: "the end of Gedik Ahmed's route, marked on the page before for the battle."
+herceg-novi:
+  bbox: [16.6, 41.4, 20.6, 44.2]
+  zones: [herzegovina-1481, ottomans-1482, venice-1481, ragusa-1481, hungary-1481, naples-1481]
+  markers:
+    herceg-novi: { name: Herceg Novi, what: "Duke Vlatko's last stronghold, taken by the Ottomans early in 1482; about 42.45 N 18.54 E. In the herzegovina colour", basis: sourced }
+  unmarked:
+    Rab: "the island where Vlatko later settled under Venice (010.31); far out of the frame, a clause in the text."
+    Ragusa: "the republic beside Novi, shown by its zone; no claim ties it to the siege."
+cem-to-rhodes:
+  bbox: [27.0, 34.6, 37.0, 41.0]
+  zones: [ottomans-1482, karaman-1481, ramazan-1481, dulkadir-1481, mamluks-1481, knights-1481, cyprus-1481, chios-1481, venice-1481, aq-qoyunlu-1481]
+  routes:
+    - id: cem-1482-konya-ankara
+      family: cem
+      stations: [Adana, Ereğli, Konya, Ankara]
+      passage: "Fisher, ch. 3, lines 1115-1150; Thuasne, ch. 1, lines 5560-5660; Zinkeisen, vol. 2, 26038-26400"
+      basis: reconstruction
+      why: >-
+        The stations are sourced: Cem met Kasım at Adana (010.33); the two left Adana for Ereğli (Thuasne 5567),
+        besieged Konya (010.35, 010.36) and turned to Ankara (010.37). The roads between are not given; the line
+        joins the towns in order.
+    - id: cem-1482-to-the-sea
+      family: cem
+      stations: [Ankara, Ereğli, Anamur]
+      passage: "Fisher, ch. 3, lines 1146-1180; Rossi, line 18736; Thuasne, ch. 1, lines 5646-5660"
+      basis: reconstruction
+      why: >-
+        After the rout at Ankara Cem fled to Ereğli (Fisher 1172-1173), into the Taurus of stony Cilicia, and took ship
+        at Anamur (010.37, 010.39, 010.40). The stations are sourced; his road through the mountains from Ereğli is
+        not given, so the line runs straight from Ereğli to Anamur.
+    - id: cem-1482-rhodes
+      family: cem
+      stations: [Anamur, Rhodes]
+      passage: "Rossi, lines 18736-18751; Şakiroğlu, TDV 'Cem Sultan'"
+      basis: reconstruction
+      why: >-
+        Cem boarded a galley of the Order at Anamur and reached Rhodes on 29 July 1482 (010.39, 010.40). The
+        course at sea is not given; the line keeps off the south coast of Anatolia.
+  markers:
+    adana-1482: { name: Adana, what: "where Cem meets Kasım of Karaman and promises him Karaman, spring 1482; about 37.00 N 35.32 E. In the cem colour", basis: sourced }
+    konya-1482: { name: Konya, what: "held by Ali Pasha against Cem and Kasım, from 27 May 1482; about 37.87 N 32.49 E. In the ottomans colour", basis: sourced }
+    ankara-1482: { name: Ankara, what: "where troops from Amasya scatter Cem's army, June 1482; about 39.93 N 32.85 E. In the ottomans colour", basis: sourced }
+    anamur-1482: { name: Anamur, what: "where Cem boards a galley of the Knights, July 1482; about 36.08 N 32.83 E. In the cem colour", basis: sourced }
+    rhodes-1482: { name: Rhodes, what: "the Knights' island, where Cem lands on 29 July 1482; about 36.44 N 28.22 E. In the knights colour", basis: sourced, rank: 2 }
+    silifke-1483: { name: Silifke, what: "where Kasım lives under Bayezid after Cem's flight; about 36.38 N 33.93 E. In the karaman colour", basis: sourced }
+  unmarked:
+    Cairo: "where Cem set out from in spring 1482; out of the frame, marked on the yenisehir page."
+    Ereğli: "a station of Cem's routes only, on the road from Adana (Thuasne 5567) and after Ankara (Fisher 1172-1173)."
+    Aleppo: "whose governor Qaitbay ordered to help Cem (010.34); a name in the text only."
+    Jerusalem: "where Bayezid offered Cem a pension to live (010.38); out of the frame, a name in the text."
+    İçel: "the mountains where Mahmud, son of Turgut, was made bey after Kasım (010.45); shown by the karaman zone."
+    Villefranche: "where Cem landed in France in October 1482 (010.41); far out of the frame, told in a clause and on the pages of section 020."

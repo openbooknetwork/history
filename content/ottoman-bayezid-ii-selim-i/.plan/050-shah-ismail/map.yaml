@@ -1,0 +1,164 @@
+the-shah-in-tabriz:
+  bbox: [37.5, 33.0, 50.5, 42.5]
+  zones: [ottomans-1503, safavids-1503, aq-qoyunlu-1503, georgia-1481, dulkadir-1481, mamluks-1481]
+  routes:
+    - id: ismail-1500-1503
+      family: safavids
+      stations: [Sharur, Tabriz, Hamadan]
+      passage: "Gündüz, TDV 'Şah İsmâil' (2010), file line 90, from the battle of Sharur in spring 907/1502 to Hamadan; Hammer, vol. 2, book 21 (file lines 22987-23000)"
+      basis: reconstruction
+      why: >-
+        The route starts at Sharur, after the Shirvan campaign: Gündüz (file line 90) has Ismail leave Erzincan
+        in the summer of 1500 against Shirvan, take Baku and Shamakhi, and only in spring 907/1502 beat Alvand at
+        Sharur, and no claim of the section carries the Shirvan march, so Erzincan stands as a marker alone and no
+        line joins it to Sharur. The stations are the victory at Sharur (050.3), the entry into Tabriz (050.4) and
+        the victory near Hamadan (050.6), in that order; the roads between them are inferred, and the march of
+        1502-1503 from Tabriz to Hamadan is drawn straight, as no source gives its way.
+  markers:
+    ardabil: { name: Ardabil, what: "Seat of the Safavid order, where Ismail is born, 1487", basis: sourced }
+    tabriz-1503: { name: Tabriz, what: "Ismail's capital, where he was proclaimed shah", basis: sourced }
+    sharur: { name: Sharur, what: "Ismail beats Alvand of the Aq Qoyunlu", basis: sourced }
+    hamadan:
+      name: Hamadan
+      what: "Ismail beats Sultan Murad near the city, 1503"
+      basis: reconstruction
+      why: "Gündüz and Hammer put the battle near Hamadan and give no field; the marker stands on the city."
+    erzincan-1503: { name: Erzincan, what: "The Kizilbash tribes gather round Ismail, summer 1500", basis: sourced }
+  unmarked:
+    Nakhchivan: "named only to place Sharur"
+    Baghdad: "where Murad flees; it is marked on dulkadir-and-baghdad, where Ismail takes it"
+the-sultans-answer:
+  bbox: [20.5, 31.5, 53.0, 43.0]
+  zones: [ottomans-1503, venice-1503, knights-1481, chios-1481, mamluks-1481, dulkadir-1481, ramazan-1481, safavids-1503, aq-qoyunlu-1503, georgia-1481]
+  routes:
+    - id: kizilbash-deported-1503
+      family: kizilbash
+      stations: [Teke, Methoni, Koroni]
+      passage: "Hammer, vol. 2, book 21 (file line 23268); Artan, after Sadeddin (file line 211); Fisher, ch. 7 (file line 5260)"
+      basis: reconstruction
+      why: >-
+        Hammer and Artan send the Kizilbash of Teke and Hamid to Modon and Coron (050.10); the way is not given.
+        Drawn as one line from Teke to the two towns, which says only where they went. Fisher's Lepanto is
+        marked and not routed.
+  markers:
+    istanbul-1505: { name: Istanbul, what: "Bayezid's mosque is built, 1500–1505", basis: sourced }
+    modon-1503: { name: Methoni, what: "Kizilbash of Teke and Hamid settled in the town", basis: sourced, rank: 2 }
+    coron-1503: { name: Koroni, what: "Kizilbash of Teke and Hamid settled in the town", basis: sourced, rank: 1 }
+    lepanto-1503: { name: Nafpaktos, what: "The shah's followers sent to refill the town", basis: sourced }
+    isfahan: { name: Isfahan, what: "Bayezid's envoys greet Ismail, winter 1504–1505", basis: sourced }
+  bare:
+    naples-1481: "The design ends Naples in 1503, when Spain takes it; no zone of the design draws southern Italy after, and the page's text does not speak of Italy."
+  unmarked:
+    Teke: "a region, named as the deportees' home; the route starts there"
+    Hamid: "a region, named as the deportees' home"
+    Tabriz: "Ismail's capital, marked on the page before"
+the-indian-ocean:
+  bbox: [25.0, 14.5, 74.5, 43.0]
+  zones: [ottomans-1503, mamluks-1481, sharifate-1481, safavids-1508, dulkadir-1481, ramazan-1481, venice-1503, knights-1481, chios-1481, georgia-1481]
+  routes:
+    - id: husayn-fleet-1507
+      family: mamluks
+      stations: [Jeddah, Chaul, Diu]
+      passage: "es-Seyyid, TDV 'Kansu Gavri' (2001), the paragraph on the Portuguese (file lines 86-87); Muir, The Mameluke Dynasty, on al-Ghawri (file lines 8065-8101)"
+      basis: reconstruction
+      why: >-
+        es-Seyyid and Muir give Jeddah, fortified first, then the fight off Chaul and the defeat off Diu
+        (050.23, 050.24); the course at sea is inferred, out of the Red Sea by Aden and across the Arabian Sea.
+  markers:
+    diu: { name: Diu, what: "Portuguese destroy the Mamluk fleet, 3 February 1509", basis: sourced }
+    chaul: { name: Chaul, what: "Mamluk fleet beats the Portuguese; Lorenzo de Almeida dies", basis: sourced }
+    jeddah-husayn: { name: Jeddah, what: "Husayn al-Kurdi fortifies the port against the Portuguese", basis: sourced }
+    suez-1510: { name: Suez, what: "New Mamluk fleet built with Ottoman timber and guns", basis: sourced }
+    cairo-1510: { name: Cairo, what: "Al-Ghawri asks the sultan for help, 1510", basis: sourced }
+    edirne-1510: { name: Edirne, what: "Al-Ghawri's envoy asks Bayezid for iron and guns, 1510", basis: sourced }
+  unmarked:
+    Samos: "where one convoy of stores is wrecked; a clause of the text, and no source gives the convoys' way"
+the-earthquake:
+  bbox: [25.8, 39.6, 30.2, 42.4]
+  zones: [ottomans-1503]
+  routes:
+    - id: bayezid-1509
+      family: ottomans
+      stations: [Istanbul, Edirne]
+      passage: "Hammer, vol. 2, book 21 (file line 23600)"
+      basis: reconstruction
+      why: "Hammer has the sultan leave the ruins of Istanbul for Edirne (050.32); the road is inferred, the main road of Thrace by Çorlu."
+  markers:
+    istanbul-1509: { name: Istanbul, what: "Walls, 109 mosques and 1,070 houses fall, September 1509", basis: sourced }
+    edirne-1509: { name: Edirne, what: "Bayezid takes refuge here; the earth shakes again", basis: sourced }
+    gallipoli-1509: { name: Gallipoli, what: "The quake breaks the fortress, September 1509", basis: sourced }
+  unmarked:
+    Çorlu: "named only among the towns where damage was reported"
+    Didymoteicho: "named only among the towns where damage was reported, as Dimetoka"
+sahkulu:
+  bbox: [27.5, 35.8, 38.0, 40.6]
+  zones: [ottomans-1503, dulkadir-1481, ramazan-1481, mamluks-1481, knights-1481, safavids-1508]
+  routes:
+    - id: sahkulu-1511
+      family: kizilbash
+      stations: [Antalya, Elmalı, Burdur, Altıntaş, Kütahya, Alaşehir, Antalya, Kızılkaya, Beyşehir, Kayseri, Çubukova]
+      passage: "Emecen, TDV 'Şahkulu Baba Tekeli' (2010), the account of the rising (file lines 84-86); Hammer, vol. 2, book 21 (file lines 23918-24127)"
+      basis: reconstruction
+      why: >-
+        The stations are Emecen's, from the reports in the Topkapı archive, in his order: Antalya, Elmalı, Burdur,
+        Altıntaş burned on the way to Kütahya, the victory in the Alaşehir plain, back to Antalya, the retreat to
+        Kızılkaya, the break-out to Beyşehir and the flight east to the fight near Sivas; Kayseri is Hammer's and
+        Söylemez's way east. The roads between are inferred, and Çubukova's exact place is unknown.
+    - id: ali-pasha-1511
+      family: ottomans
+      stations: [Altıntaş, Kızılkaya, Beyşehir, Çubukova]
+      passage: "Emecen, TDV 'Şahkulu Baba Tekeli' (file line 86); İpşirli, TDV 'Atik Ali Paşa' (file line 83)"
+      basis: reconstruction
+      why: >-
+        Emecen has Ali Pasha meet Prince Ahmed at Altıntaş, reach Kızılkaya on 15 June and ride after Şahkulu for
+        fourteen days to the fight near Sivas (050.39, 050.41). The way of the chase is inferred along Şahkulu's.
+  markers:
+    antalya: { name: Antalya, what: "Şahkulu's men sack the market, March 1511", basis: sourced }
+    elmali: { name: Elmalı, what: "Şahkulu burns the town and its mosques, spring 1511", basis: sourced }
+    burdur: { name: Burdur, what: "Şahkulu routs the town's defenders, April 1511", basis: sourced }
+    kutahya: { name: Kütahya, what: "Governor Karagöz Ahmed Pasha impaled, 22 April 1511", basis: sourced }
+    kizilkaya:
+      name: Kızılkaya
+      what: "Şahkulu's base, where Ali Pasha shuts him in, June 1511"
+      basis: reconstruction
+      why: >-
+        Emecen puts Şahkulu's base at Kızılkaya, by Yalınlıköy near Antalya, and gives no more; the marker stands at
+        today's Kızılkaya, in Bucak district north of Antalya, the place of that name in Teke.
+    sivas-1511: { name: Sivas, what: "Ali Pasha catches Şahkulu near the city, July 1511", basis: sourced }
+  unmarked:
+    Manisa: "where Korkut goes; named only to say why he left Antalya"
+    Alaşehir: "a station of Şahkulu's route only"
+    Altıntaş: "where Ali Pasha and Prince Ahmed meet; a station of the routes only"
+    Beyşehir: "a station of the routes only"
+    Kayseri: "a station of the routes only"
+    Çubukova: "the battle card stands there"
+dulkadir-and-baghdad:
+  bbox: [34.0, 32.0, 46.5, 41.0]
+  zones: [ottomans-1503, dulkadir-1481, ramazan-1481, mamluks-1481, safavids-1503, aq-qoyunlu-1503, georgia-1481]
+  routes:
+    - id: ismail-1507
+      family: safavids
+      stations: [Erzincan, Kayseri, Elbistan, Kahramanmaraş]
+      passage: "Gündüz, TDV 'Şah İsmâil' (file line 91); the anonymous merchant, in Grey, A Narrative of Italian Travels (file lines 8797-8812)"
+      basis: reconstruction
+      why: >-
+        Gündüz has Ismail set out from Erzincan into Ottoman land and come by Kayseri to Maraş and Elbistan; the
+        merchant has him march from Erzincan by Kayseri, ravage the district of Elbistan ("Bastan", El Bostan in
+        Grey's note) and then move on Maraş (050.17, 050.18). Elbistan before Kahramanmaraş follows the merchant.
+        The route ends at Kahramanmaraş: the way home is not drawn, as the sources differ on it, Gündüz sending
+        him straight back to Tabriz and Hammer and Fisher having him take Harput and Amid on the way (050.20).
+        The roads between the stations are inferred.
+  markers:
+    elbistan-1507: { name: Elbistan, what: "Ismail burns Alaüddevle's seat, 1507", basis: sourced }
+    kahramanmaras-1507: { name: Kahramanmaraş, what: "Ismail lays waste the town, 1507", basis: sourced }
+    turnadag-1507:
+      name: Turnadağ
+      what: "Alaüddevle shelters on the mountain, 1507"
+      basis: reconstruction
+      why: "Yinanç names Turnadağ and gives no place; the marker stands on Turna Dağı near Göksun, as the names list identifies it."
+    diyarbakir-1507: { name: Diyarbakır, what: "Kizilbash governor Muhammad Khan Ustajlu holds the city", basis: sourced }
+    baghdad: { name: Baghdad, what: "Ismail takes the city without a fight, 1508", basis: sourced }
+  unmarked:
+    Kayseri: "where Ismail pays for his supplies; a station of the route only"
+    Harput: "taken with Diyarbakır; named in the text only"
+    Ankara: "where Ottoman troops are sent to watch; named in the text only"

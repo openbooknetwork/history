@@ -183,6 +183,7 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Muir | William Muir, British historian of the Mamluks | 020 (020.44) |  |
 | Lane-Poole | Stanley Lane-Poole, British historian of Egypt | 090 (090.7) |  |
 | Miller | William Miller, British historian of Latin Greece | 040 (040.1) |  |
+| David | the prophet David, whose tomb Muslims honoured on the plain of Marj Dabiq | 090 (090.16) |  |
 
 ## Places
 
@@ -394,6 +395,16 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Syria | whole story | Syria, Lebanon, Israel, Palestine and Jordan | 090 (090.1) |  |
 | Sinai | whole story | the Sinai peninsula, Egypt | 100 (100.9) |  |
 | the Hejaz | whole story | western Saudi Arabia | 110 (110.29) |  |
+| Danube | whole story | the Danube, the river that reaches the Black Sea through its delta in Romania and Ukraine | 020 (020.1) |  |
+| Dniester | whole story | the Dniester, the river that reaches the Black Sea at Bilhorod-Dnistrovskyi, Ukraine | 030 (030.32) |  |
+| Euphrates | whole story | the Euphrates, the river of eastern Turkey, Syria and Iraq | 070 (070.44) |  |
+| Tigris | whole story | the Tigris, the river of Diyarbakır, Mosul and Iraq | 080 (080.32) |  |
+| Quwayq | whole story | the Quwayq, the river of Aleppo, Syria | 090 (090.16) |  |
+| Nile | whole story | the Nile, Egypt | 100 (100.11) |  |
+| Red Sea | whole story | the Red Sea | 050 (050.22) |  |
+| Eğil | whole story | Eğil, Diyarbakır Province, Turkey | 080 (080.27) |  |
+| Balearic Islands | whole story; also Balearic | the Balearic Islands, Spain | 030 (030.3) |  |
+| Malta | whole story | Malta | 030 (030.3) |  |
 
 ## States and peoples
 

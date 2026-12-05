@@ -4,6 +4,6 @@ The commanders of the Syrian castles come to Damascus to do homage, and so do th
 
 Syria, Lebanon and Palestine are now Ottoman, and the road to Egypt is open. Selim stays on into the winter. Damascus was the seat of the caliphs long ago, and he spends his days at its tombs and monuments and with its sheikhs.
 
-Then news comes that makes him prepare for war, small as his force at Damascus is: Janbirdi al-Ghazali is marching from Cairo toward Gaza with 5,000 Mamluks. Selim sends a vanguard ahead toward [Gaza](@gaza-1516-vanguard). By one account it is his grand vizier, Hadım Sinan Pasha, with 4,000 men. By another it is Mehmed Bey, son of Isa Bey, with 2,000 horsemen as governor of Gaza, and Sinan Pasha takes over the vanguard later.
+Then news comes that makes him prepare for war, small as his force at Damascus is: a Mamluk army under Janbirdi al-Ghazali is marching from Cairo toward Gaza. Selim sends a vanguard ahead toward [Gaza](@gaza-1516-vanguard). By one account it is his grand vizier, Hadım Sinan Pasha, with 4,000 men. By another it is Mehmed Bey, son of Isa Bey, with 2,000 horsemen as governor of Gaza, and Sinan Pasha takes over the vanguard later.
 
 By December the moment looks right. Shah Ismail is a long way off at Tabriz, the peace with Hungary has been renewed, and at Istanbul the fleet stands ready to sail, loaded with guns, war stores and food. The weather favours a march too, and on 15 December 1516 Selim leaves Damascus with his army and heads south.

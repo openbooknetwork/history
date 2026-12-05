@@ -1,6 +1,6 @@
 With Tumanbay dead, Selim stays on in [Cairo](@cairo-1517-07), living mostly on an island in the river. His fleet, sent from Istanbul with guns and supplies, has been delayed and reaches [Alexandria](@alexandria-1517) only with difficulty. At the end of May Selim goes down to see it, tours the city, and is back in Cairo by 12 June.
 
-In July Abu Numayy, the son of Barakat, the Sharif of Mecca, who rules the holy city, comes to Cairo and hands Selim the keys of the Kaaba, in a silver basin by one account. Selim takes [Mecca](@mecca-1517) and [Medina](@medina-1517) under his protection, on 6 July by one dating. Mecca keeps the standing it had under the Mamluks, and the Friday prayer now names the sultan by their old title, servant of the two holy sanctuaries.
+In July Abu Numayy, the son of Barakat, the Sharif of Mecca, who rules the holy city, comes to Cairo and hands Selim the keys of the Kaaba, in a silver basin by one account. Selim takes [Mecca](@mecca-1517) and [Medina](@medina-1517) under his protection, on 6 July by one dating. Mecca keeps the standing it had under the Mamluks, and the Friday prayer now names the sultan by the Mamluk sultans' old title, servant of the two holy sanctuaries.
 
 @image kaaba-key
 

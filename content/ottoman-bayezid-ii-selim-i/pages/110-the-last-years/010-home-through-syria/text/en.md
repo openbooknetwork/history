@@ -8,4 +8,4 @@ Selim reaches [Aleppo](@aleppo-1518) on 22 February 1518, or by another account 
 
 At nightfall on 25 July 1518, after two years away, Selim enters [Istanbul](@istanbul-1518) and goes to the Topkapı Palace with no ceremony. He is at [Edirne](@edirne-1518) within ten days. There he sees his son Süleyman, who has stood in for him, and sends him back to his post at Manisa.
 
-From Edirne Selim watches the West. On 16 March 1517, while he was in Egypt, a council of the church in Rome declared war on the Turks. Now Pope Leo X sends four cardinals to the emperor and to three kings, those of France and Spain among them, to raise a common campaign. This threat, most likely, is what keeps Selim from a new war in the east.
+From Edirne Selim watches the West. On 16 March 1517, while he was in Egypt, a council of the church in Rome declared war on the Turks. Now Pope Leo X sends four cardinals to the emperor and to the Spanish, English and French kings to raise a common campaign. This threat, most likely, is what keeps Selim from a new war in the east.

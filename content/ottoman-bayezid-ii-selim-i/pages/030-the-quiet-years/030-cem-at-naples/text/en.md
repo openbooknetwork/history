@@ -1,4 +1,4 @@
-Cem, a younger son of Mehmed II, has been a hostage in western hands since 1482, when his last bid for the throne against his brother Bayezid failed, and in the pope's keeping in Rome since 1489. While he lives, the sultan dares no war in the west.
+Cem, a younger son of Mehmed II, has been a hostage in western hands since 1482, when his last bid for the throne against his brother Bayezid failed, and in the pope's keeping in Rome since 1489. While Cem lives, his keepers can always set him up against Bayezid, and the sultan moves with caution.
 
 @image cem-portrait
 

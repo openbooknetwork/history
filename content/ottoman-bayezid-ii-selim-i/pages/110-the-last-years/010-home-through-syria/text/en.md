@@ -1,4 +1,4 @@
-In September 1517 Selim leaves Egypt by the road he came on. From Gaza he reaches [Damascus](@damascus-1518) on 7 October and stays through the winter. He sends to Istanbul for Piri Mehmed Pasha, the third vizier, who has been his deputy in the capital, and makes him grand vizier over the head of the second vizier. Before he leaves, he gives Damascus to Janbirdi al-Ghazali, the Mamluk emir who went over to him, to govern for the sultan as beylerbey, or governor-general.
+Selim left Egypt in September 1517 by the road he had come on, and passed through Gaza. Since 7 October he has been at [Damascus](@damascus-1518), and he stays there through the winter. He sends to Istanbul for Piri Mehmed Pasha, the third vizier, who has been his deputy in the capital, and makes him grand vizier over the head of the second vizier. Before he leaves, he gives Damascus to Janbirdi al-Ghazali, the Mamluk emir who went over to him, to govern for the sultan as beylerbey, or governor-general.
 
 @image piri-mehmed-pasha
 

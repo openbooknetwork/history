@@ -1,4 +1,4 @@
-In the middle of May 1516 Qansuh al-Ghawri, Mamluk sultan of Egypt and Syria and a man of seventy or more, leads his army out of [Cairo](@cairo-1516-05) for Syria. With him go al-Mutawakkil III, the Abbasid caliph of Cairo, and the four chief judges. For the first time a sultan gives the caliph no money for the campaign, and the caliph has to borrow. Prince Kasım comes too. He is a son of Selim's brother Ahmed who has fled to Egypt.
+In the middle of May 1516 Qansuh al-Ghawri, Mamluk sultan of Egypt and Syria and a man of seventy or more, leads his army out of [Cairo](@cairo-1516-05) for Syria. With him go al-Mutawakkil III, the Abbasid caliph of Cairo, and the four chief judges. For the first time a sultan gives the caliph no money for the campaign, and the caliph has to borrow. Prince Kasım comes too. He is a son of Selim's brother Ahmed, and has fled to Egypt.
 
 @image qansuh-al-ghawri-portrait
 

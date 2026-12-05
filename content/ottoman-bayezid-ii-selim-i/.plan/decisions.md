@@ -51,7 +51,7 @@
 - step images: NOT done — the images of 010, 020, 030 and 040 are found and checked; 050 to 110 have none, and `place-images` has not run.
 - step facts: the fact check and the review of every section's texts completed once; each asks again after its section's images.
 - steps edit, read, story, revise: not started.
-- Cost counted to here: $354.13, from `total_cost_usd` of the agents' records. Not counted: the agents that three restarts of the container and two stops by the overseer ended in mid-run.
+- Cost counted to the first stop: $354.13, from `total_cost_usd` of the agents' records. Not counted: the agents that three restarts of the container and two stops by the overseer ended in mid-run.
 - sessions outline-20261204T211949-0effdeb4, pre-plan-20261204T214642-2ef91757, plan-20261204T215320-046212d2 and build-20261204T230231-a977a96c: left open in the container, which is not kept. A build elsewhere starts a new session, and its checks read the disk.
 
 ## What is left to do
@@ -62,3 +62,4 @@
 4. Run `plan` and then `build` again: `uv run python launcher.py build ottoman-bayezid-ii-selim-i --alone image-finder`. The image finders of 050 to 110 start from nothing in a new checkout: their candidates and query files were in `.candidates/` and `.cache/`, which git leaves out.
 5. Then `place-images`, the edit, the read, the story audit and the two seats, and the checks of "When the build workflow is done" in `agents/overseer.md`.
 - 2026-12-05, 17:05 UTC: the user asked for the workflow to go on in the cloud after all; `plan` runs first for the pages `plan_check` lists, then `build`.
+- 2026-12-05, 17:15 UTC: stopped again on the user's word, ten minutes into `plan` — Commons still refuses the container, so the images cannot be found here. In those minutes the fact checkers of 010, 040 and 090 read their plans again, and those of 020 and 070 were ended in mid-run; the build launcher did not start. Cost counted to here: $355.78. "What is left to do" above stands as it is.

@@ -87,11 +87,11 @@ const pages = [
     markers: {
       jajce: { lnglat: P.jajce, icon: 'castle', color: 'hungary', label: 'Jajce', image: 'jajce-fortress',
         note: 'Holds against Hadım Yakub Pasha, 1493' },
-      una: { lnglat: P.ostrovica, icon: 'waves', color: 'ottomans', label: 'Una',
+      una: { lnglat: P.ostrovica, icon: 'waves', color: 'hungary', label: 'Una',
         note: 'The raiders cross at Ostrovica, 1493' },
       zagreb: { lnglat: P.zagreb, icon: 'flame', color: 'hungary', label: 'Zagreb',
         note: 'Its country plundered by the raiders, 1493' },
-      modrus: { lnglat: P.modrus, icon: 'flag', color: 'ottomans', label: 'Modruš',
+      modrus: { lnglat: P.modrus, icon: 'flag', color: 'hungary', label: 'Modruš',
         note: 'The raiders gather again before the battle, 1493' },
       udbina: { lnglat: P.udbina, icon: 'castle', color: 'hungary', label: 'Udbina',
         note: 'The battle is fought nearby, 9 September 1493' },

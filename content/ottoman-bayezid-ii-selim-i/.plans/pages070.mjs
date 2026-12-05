@@ -36,8 +36,8 @@ const route = (id, name, color, coords, extra = {}) => ({ type: 'Feature',
   properties: { id, name, style: 'solid', arrows: true, color, ...extra },
   geometry: { type: 'LineString', coordinates: coords } });
 
-// erzincan-1514 and khoy-1514 stand on two pages each under the plan's ids, which are frozen: the writer links them.
-// Ids are global in a story, so each is one marker with one note, the plan's `what`, in shared/markers.yaml.
+// erzincan-1514 and khoy-1514 are shared/markers.yaml's (written below), each shown on one page of this section; the
+// next page that marks the same place has an id of its own (decisions.md, cloud ruling of 5 December 2026).
 const erzincan1514 = { lnglat: P.erzincan, icon: 'tent', color: 'safavids', label: 'Erzincan',
   note: 'Selim camps and calls the shah to battle, July 1514' };
 const khoy1514 = { lnglat: P.khoy, icon: 'tent', color: 'safavids', label: 'Khoy',
@@ -50,7 +50,7 @@ const pages = [
   { dir: '010-against-the-shah', id: 'against-the-shah',
     title: 'Against the Shah', date: '1513 – March 1514', when: '1513-12',
     bbox: [28.4, 36.4, 48.6, 42.4],
-    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481'],
+    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481', 'ramazan-1481', 'venice-1503'],
     routes: [], routeFiles: {},
     markers: {
       'istanbul-1514': { lnglat: P.istanbul, icon: 'scroll', color: 'ottomans', label: 'Istanbul',
@@ -66,7 +66,7 @@ const pages = [
   { dir: '020-the-march-east', id: 'the-march-east',
     title: 'The March across Anatolia', date: '20 March – July 1514', when: '1514-03-20',
     bbox: [26.2, 36.8, 40.6, 42.2],
-    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481'],
+    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481', 'ramazan-1481', 'venice-1503'],
     routes: ['selim-1514-east'],
     routeFiles: {
       // Edirne by the Thracian road to Istanbul, north round the lakes of Büyükçekmece and Küçükçekmece, over the Bosporus to Üsküdar and along the north shore of the gulf
@@ -94,7 +94,7 @@ const pages = [
   { dir: '030-the-janissaries-protest', id: 'the-janissaries-protest',
     title: 'The Burnt Country', date: 'July – August 1514', when: '1514-07-24',
     bbox: [38.4, 37.8, 46.2, 41.4],
-    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'georgia-1481'],
+    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'georgia-1481', 'mamluks-1481'],
     routes: ['selim-1514-chaldiran'],
     routeFiles: {
       // up the Euphrates by Tercan and Aşkale to Erzurum, down the Aras by Pasinler and Horasan, over to Eleşkirt,
@@ -105,8 +105,10 @@ const pages = [
           [44.00, 39.40], P.chaldiran]),
     },
     markers: {
-      // Hammer places Hemdem Pasha's death at Erzincan (map.yaml)
-      'erzincan-1514': erzincan1514,
+      // Hammer places Hemdem Pasha's death at Erzincan (map.yaml); an id of this page's own, since erzincan-1514's
+      // note tells 020's event
+      'erzincan-1514-hemdem': { lnglat: P.erzincan, icon: 'skull', color: 'ottomans', label: 'Erzincan',
+        note: 'Selim has Hemdem Pasha put to death, 24 July 1514' },
       'eleskirt': { lnglat: P.eleskirt, icon: 'megaphone', color: 'safavids', label: 'Eleşkirt',
         note: "The Janissaries protest at Selim's tent, 14 August 1514" },
       'khoy-1514': khoy1514,
@@ -132,12 +134,14 @@ const pages = [
       'chaldiran': { lnglat: P.chaldiran, icon: 'map-pin', color: 'safavids', label: 'Chaldiran',
         image: 'chaldiran-plain-today',
         note: 'The two armies meet on the plain, 23 August 1514' },
-      'khoy-1514': khoy1514,
+      // an id of this page's own, since khoy-1514's note tells 030's event
+      'khoy-1514-shah': { lnglat: P.khoy, icon: 'tent', color: 'safavids', label: 'Khoy',
+        note: 'Shah Ismail comes up from Khoy to the plain, August 1514' },
     } },
   { dir: '050-a-week-in-tabriz', id: 'a-week-in-tabriz',
     title: 'A Week in Tabriz', date: 'September – November 1514', when: '1514-09-05',
     bbox: [34.6, 37.4, 48.6, 41.8],
-    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481'],
+    zones: ['ottomans-1503', 'safavids-1508', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481', 'ramazan-1481'],
     routes: ['selim-1514-tabriz', 'selim-1514-return'],
     routeFiles: {
       // from the plain down by Khoy and Marand to Tabriz
@@ -171,7 +175,7 @@ const pages = [
   { dir: '060-kemah', id: 'kemah',
     title: 'Kemah', date: 'Winter 1514 – May 1515', when: '1515-02-22',
     bbox: [34.6, 37.0, 49.0, 41.6],
-    zones: ['ottomans-1515', 'safavids-1515', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481'],
+    zones: ['ottomans-1515', 'safavids-1515', 'dulkadir-1481', 'mamluks-1481', 'georgia-1481', 'ramazan-1481'],
     routes: ['biyikli-1515-kemah', 'selim-1515-kemah'],
     routeFiles: {
       // down the Euphrates (Karasu) from Erzincan to Kemah

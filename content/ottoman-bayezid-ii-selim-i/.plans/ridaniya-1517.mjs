@@ -29,6 +29,8 @@ const SECTION = 'pages/100-cairo';
 
 const f = frame([31.286, 30.0885], 335), P = f.p;
 const MAM = f.face(90), OTT = f.face(270), TURNED = f.face(225), FACING_PLAIN = f.face(250), ALONG = f.face(0);
+// Up the Nile is south: the flight goes towards -u and -w, south-south-west, towards the Nile above Cairo.
+const FLIGHT = f.face(240);
 const bbox = f.box([[-4600, -2700], [3000, 2900]], 0);
 
 const unit = (side, type, u, w, width, depth, facing, id, name, extra = {}) => ({ side, type, at: P(u, w), width, depth, facing, id, name, ...extra });
@@ -165,8 +167,8 @@ writePlan(page('023-ridaniya-the-rout', 'Ridaniya: the rout', '22 January 1517',
     units: [
       mamlukGuns('Mamluk guns along the ditch, taken by the Ottomans'),
       camp("Tumanbay's camp at Ridaniya, with his guns, shields and wagons, taken"),
-      unit('mamluks', 'cavalry', -300, -2300, 1000, 260, OTT, 'mamluk-right', 'Mamluk horse of the right, fleeing up the Nile'),
-      unit('mamluks', 'cavalry', 1150, -2300, 900, 260, OTT, 'mamluk-left', 'Mamluk horse of the left, fleeing up the Nile'),
+      unit('mamluks', 'cavalry', -3950, -1650, 800, 260, FLIGHT, 'mamluk-right', 'Mamluk horse of the right, fleeing up the Nile'),
+      unit('mamluks', 'cavalry', -3250, -2250, 800, 260, FLIGHT, 'mamluk-left', 'Mamluk horse of the left, fleeing up the Nile'),
       unit('mamluks', 'knights', -2550, -2300, 300, 260, OTT, 'tumanbay', 'Tumanbay with a handful of emirs, withdrawing towards Cairo'),
       unit('ottomans', 'handguns', -1800, -1500, 400, 260, ALONG, 'flank-column', 'Ottoman infantry come down from Jebel Ahmar, in the Mamluk camp'),
       unit('ottomans', 'handguns', -200, -420, 500, 260, OTT, 'janissaries', 'The Janissaries on the line of the Mamluk guns'),
@@ -179,8 +181,8 @@ writePlan(page('023-ridaniya-the-rout', 'Ridaniya: the rout', '22 January 1517',
     ],
     arrows: [
       arrow('ottomans', [[-3650, -300], [-3000, -1350], [-2000, -1500]], 120, 'flank-column-descent', "The column comes down from Jebel Ahmar on Tumanbay's camp"),
-      arrow('mamluks', [[-2300, 200], [-800, -900], [-350, -2150]], 130, 'mamluk-right-flight', 'The Mamluk right flees up the Nile', 'dashed'),
-      arrow('mamluks', [[-800, 350], [900, -700], [1150, -2150]], 130, 'mamluk-left-flight', 'The Mamluk left flees up the Nile', 'dashed'),
+      arrow('mamluks', [[-2500, 100], [-3100, -700], [-3850, -1450]], 130, 'mamluk-right-flight', 'The Mamluk right flees up the Nile', 'dashed'),
+      arrow('mamluks', [[-900, 300], [-2300, -800], [-3150, -2050]], 130, 'mamluk-left-flight', 'The Mamluk left flees up the Nile', 'dashed'),
       arrow('mamluks', [[-600, 950], [-750, -250], [-1900, -1900], [-2450, -2150]], 90, 'tumanbay-withdrawal', 'Tumanbay folds up the royal standard and withdraws towards Cairo', 'dashed'),
       arrow('ottomans', [[-1650, 950], [-900, 350], [-250, -280]], 110, 'janissaries-cross', 'The Janissaries cross the ditch'),
     ],
@@ -189,7 +191,7 @@ writePlan(page('023-ridaniya-the-rout', 'Ridaniya: the rout', '22 January 1517',
   markers: {
     ...jebelAhmar('ridaniya-the-rout', 'The column comes down from here'),
     'ridaniya-the-rout-camp': mark(-800, -1900, 'Ridaniya', 'Tumanbay’s camp, taken', 'mamluks', 'flag'),
-    'ridaniya-the-rout-tumanbay': mark(-2950, -1950, 'Tumanbay', 'Folds up the royal standard', 'mamluks'),
+    'ridaniya-the-rout-tumanbay': mark(-2150, -2500, 'Tumanbay', 'Folds up the royal standard', 'mamluks'),
     'ridaniya-the-rout-selim': mark(-950, 2300, 'Selim I', 'Holds the field', 'ottomans'),
   },
 });

@@ -1,6 +1,6 @@
 against-the-shah:
   bbox: [28.4, 36.4, 48.6, 42.4]
-  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481, ramazan-1481, venice-1503]
   markers:
     istanbul-1514: { name: Istanbul, what: "the mufti of Istanbul, Sarıgörez Nureddin, gives his ruling against the shah; about 41.01 N 28.98 E", basis: sourced, why: "Varlık names the Istanbul mufti (070.3)." }
     tokat-1512: { name: Tokat, what: "Nur Ali Halife takes Tokat and has the sermon read in the shah's name, 1512; about 40.31 N 36.55 E", basis: sourced }
@@ -14,7 +14,7 @@ against-the-shah:
 
 the-march-east:
   bbox: [26.2, 36.8, 40.6, 42.2]
-  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481, ramazan-1481, venice-1503]
   routes:
     - id: selim-1514-east
       family: ottomans
@@ -35,7 +35,7 @@ the-march-east:
 
 the-janissaries-protest:
   bbox: [38.4, 37.8, 46.2, 41.4]
-  zones: [ottomans-1503, safavids-1508, dulkadir-1481, georgia-1481]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, georgia-1481, mamluks-1481]
   routes:
     - id: selim-1514-chaldiran
       family: ottomans
@@ -44,7 +44,7 @@ the-janissaries-protest:
       basis: reconstruction
       why: "Hammer counts forty stations from Erzincan without a road the claims give, and Varlık puts the army on the plain of Eleşkirt before the battle. The route joins Erzincan, Eleşkirt and the plain of Chaldiran by the upper Euphrates and the Aras valley, inferred from those three places."
   markers:
-    erzincan-1514: { name: Erzincan, what: "Selim's camp: he calls the shah to battle, July 1514; about 39.75 N 39.49 E", basis: sourced, why: "Hammer places Hemdem Pasha's death here; Emecen gives no place." }
+    erzincan-1514-hemdem: { name: Erzincan, what: "Selim has Hemdem Pasha put to death, 24 July 1514; about 39.75 N 39.49 E", basis: sourced, why: "Hammer places Hemdem Pasha's death here; Emecen gives no place." }
     eleskirt: { name: Eleşkirt, what: "the Janissaries protest at the sultan's tent, August 1514; about 39.80 N 42.67 E", basis: sourced, why: "Varlık and Taştan put the firing at the tent on the plain of Eleşkirt; Hammer tells it of the return. The marker stands on the town of the plain." }
     khoy-1514: { name: Khoy, what: "Shah Ismail's army gathers near Khoy, August 1514; about 38.55 N 44.95 E", basis: sourced }
     chaldiran-plain: { name: Chaldiran, what: "the plain where the shah has promised to give battle; about 39.07 N 44.33 E", basis: reconstruction, why: "The sources give the plain of Chaldiran near Khoy and no point; the marker stands in the plain round today's Chaldoran, north-west of Khoy." }
@@ -69,13 +69,13 @@ chaldiran:
       why: "The sources bring the shah to Khoy and the battle to the plain near it; the leg from Khoy to the plain is inferred. Where the shah came to Khoy from no claim says, so nothing before Khoy is drawn."
   markers:
     chaldiran: { name: Chaldiran, what: "the plain where the two armies meet, 23 August 1514; about 39.07 N 44.33 E", basis: reconstruction, why: "As chaldiran-plain: the plain is given and no point. The battle card stands on the same point." }
-    khoy-1514: { name: Khoy, what: "Shah Ismail's army gathers near Khoy, August 1514; about 38.55 N 44.95 E", basis: sourced }
+    khoy-1514-shah: { name: Khoy, what: "Shah Ismail comes up from Khoy to the plain, August 1514; about 38.55 N 44.95 E", basis: sourced }
   unmarked:
     Tabriz: "The shah's capital behind him; its fall is the next page's, and the lead page draws nothing of how the battle ends."
 
 a-week-in-tabriz:
   bbox: [34.6, 37.4, 48.6, 41.8]
-  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481]
+  zones: [ottomans-1503, safavids-1508, dulkadir-1481, mamluks-1481, georgia-1481, ramazan-1481]
   routes:
     - id: selim-1514-tabriz
       family: ottomans
@@ -102,7 +102,7 @@ a-week-in-tabriz:
 
 kemah:
   bbox: [34.6, 37.0, 49.0, 41.6]
-  zones: [ottomans-1515, safavids-1515, dulkadir-1481, mamluks-1481, georgia-1481]
+  zones: [ottomans-1515, safavids-1515, dulkadir-1481, mamluks-1481, georgia-1481, ramazan-1481]
   routes:
     - id: biyikli-1515-kemah
       family: ottomans

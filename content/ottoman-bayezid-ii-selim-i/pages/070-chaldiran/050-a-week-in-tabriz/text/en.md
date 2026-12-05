@@ -8,4 +8,4 @@ On the way the fortress of [Bayburt](@bayburt-1514), besieged by the Ottoman com
 
 The troops plunder the country they pass through, and Selim holds his ministers to blame. On 28 October he dismisses the grand vizier Hersekzade Ahmed Pasha, and with him the vizier Dukakinzade Ahmed Pasha.
 
-About the middle of November Selim reaches [Amasya](@amasya-1514) and takes up winter quarters there. The beylerbeys of Rumelia and Anatolia are ordered to winter there too, so that no single place has to feed the whole army.
+About the middle of November Selim reaches [Amasya](@amasya-1514) and takes up winter quarters there. The beylerbeys of Rumelia and Anatolia are ordered to winter there too, so that the army does not go short of food.

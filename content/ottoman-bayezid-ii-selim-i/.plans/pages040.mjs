@@ -37,7 +37,7 @@ const pages = [
   { dir: '010-the-fleet-sails-west', id: 'the-fleet-sails-west',
     title: 'The Fleet Sails West', date: 'Summer 1499', when: '1499-06',
     bbox: [19.4, 35.9, 27.3, 42.2],
-    zones: ['ottomans-1484', 'venice-1489', 'chios-1481', 'knights-1481', 'ragusa-1481', 'naples-1481', 'wallachia-1481', 'hungary-1481'],
+    zones: ['ottomans-1484', 'venice-1489', 'chios-1481', 'knights-1481', 'ragusa-1481', 'naples-1481', 'wallachia-1481', 'hungary-1481', 'moldavia-1484'],
     routes: [['bayezid-1499-lepanto', 'davud-1499-sapienza'], 'grimani-1499-modon'],
     routeFiles: {
       // reconstruction: Fisher's stations Edirne, Plovdiv, Samokov, Skopje and Bitola (Monastir), joined town to
@@ -176,7 +176,7 @@ const pages = [
   { dir: '060-the-peace-of-1503', id: 'the-peace-of-1503',
     title: 'The Peace of 1503', date: '1502 – 1503', when: '1502-08',
     bbox: [19.0, 36.2, 29.5, 41.9],
-    zones: ['ottomans-1503', 'venice-1503', 'chios-1481', 'knights-1481', 'ragusa-1481', 'naples-1481'],
+    zones: ['ottomans-1503', 'venice-1503', 'chios-1481', 'knights-1481', 'ragusa-1481', 'naples-1481', 'mamluks-1481'],
     routes: [],
     routeFiles: {},
     markers: {

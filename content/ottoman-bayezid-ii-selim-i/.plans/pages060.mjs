@@ -40,12 +40,16 @@ const W = {
   budjak: [[30.0, 46.05], [29.62, 45.84], [29.4, 45.6]],
   // from Kiliya over the Danube at Isaccea, down the Dobruja by Babadag, Medgidia and Dobrich to Provadiya
   dobruja: [[28.46, 45.27], [28.71, 44.90], [28.27, 44.25], [27.83, 43.57], [27.44, 43.18]],
-  // from Provadiya over the Balkan range by the pass above Varbitsa to Sliven
-  balkan: [[26.8, 42.85], [26.32, 42.68]],
+  // from Provadiya by Aytos and Kırklareli toward Edirne, to the meadow of Çukurçayır short of the city
+  toEdirne: [[27.25, 42.70], [27.22, 41.73], [26.68, 41.67]],
+  // from before Edirne round the north of the city and up the Maritsa by Svilengrad, Harmanli and Dimitrovgrad
+  upMaritsa: [[26.58, 41.74], [26.20, 41.77], [25.90, 41.93], [25.59, 42.06]],
+  // from Stara Zagora back to Edirne by Nova Zagora, Yambol and down the Tundzha by Elhovo
+  tundzha: [[26.01, 42.49], [26.51, 42.48], [26.57, 42.17]],
+  // the ride from Çorlu to Pomorie by Lüleburgaz, Kırklareli and Aytos, round the head of the Gulf of Burgas
+  toAhyolu: [[27.35, 41.40], [27.22, 41.73], [27.25, 42.70]],
   // from Provadiya by Aytos and Kırklareli, then by Lüleburgaz and behind Silivri and the lagoons, along the coast road of Thrace
   thraceCoast: [[27.25, 42.70], [27.22, 41.73], [27.35, 41.40], [28.25, 41.13], [28.7, 41.10]],
-  // from Stara Zagora to Edirne down the Maritsa by Simeonovgrad
-  maritsa: [[25.83, 42.03]],
   // the road from Edirne to Çorlu by Babaeski and Lüleburgaz
   thraceRoad: [[27.09, 41.43], [27.35, 41.40]],
   // round the head of the Gulf of İzmit by İzmit, then up to Eskişehir
@@ -108,16 +112,20 @@ const pages = [
     routes: ['selim-1511-edirne', 'bayezid-1511-istanbul', 'selim-1511-flight'],
     battle: 'corlu-1511',
     routeFiles: {
-      // the stations are given in order; from Kiliya the road crosses the Danube at Isaccea, runs down the Dobruja
-      // and over the Balkan range by the pass above Varbitsa, then down the Maritsa to Edirne and on to Çorlu
+      // the stations are given in order: Selim comes before Edirne first and meets his father there, sets out for
+      // Smederevo and gets as far as Stara Zagora, then turns back into Edirne and goes on to Çorlu. From Kiliya the
+      // road crosses the Danube at Isaccea, runs down the Dobruja and by Aytos and Kırklareli to before Edirne, up
+      // the Maritsa to Stara Zagora, back by the Tundzha to Edirne, and on to Çorlu
       'selim-1511-edirne': route('Selim marches from Kiliya by Stara Zagora and Edirne to Çorlu, summer 1511', 'selim',
-        [P.kiliya, ...W.dobruja, ...W.balkan, P.staraZagora, ...W.maritsa, P.edirne, ...W.thraceRoad, P.corlu]),
+        [P.kiliya, ...W.dobruja, ...W.toEdirne, ...W.upMaritsa, P.staraZagora, ...W.tundzha, P.edirne,
+          ...W.thraceRoad, P.corlu]),
       // the sultan's road from Edirne toward Istanbul, by Babaeski and Lüleburgaz to Çorlu; it runs beside Selim's
       'bayezid-1511-istanbul': route("Bayezid II's army leaves Edirne for Istanbul, 1511", 'ottomans',
         [P.edirne, ...W.thraceRoad, P.corlu], { offset: 5 }),
-      // the ride from Çorlu to Pomorie is drawn straight, and the sea passage to Feodosia keeps south of the Crimea
+      // the ride from Çorlu to Pomorie keeps to land round the head of the Gulf of Burgas, and the sea passage to
+      // Feodosia keeps south of the Crimea
       'selim-1511-flight': route('Selim flees from Çorlu to Pomorie (Ahyolu) and sails for Feodosia, August 1511',
-        'selim', [P.corlu, P.pomorie, ...W.crimeanSea, P.feodosia]),
+        'selim', [P.corlu, ...W.toAhyolu, P.pomorie, ...W.crimeanSea, P.feodosia]),
     },
     markers: {
       'eski-zagra-1511': { lnglat: P.staraZagora, icon: 'tent', color: ottomans, label: 'Stara Zagora (Eski Zağra)',

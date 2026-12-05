@@ -31,7 +31,7 @@ families:
     color: "#c47a2c"
     color_dark: "#eaa864"
     pattern: dots
-    sections: ["010", "020", "050", "080", "090", "100", "110"]
+    sections: ["010", "020", "050", "070", "080", "090", "100", "110"]
   - id: kurdish-beys
     state: "The Kurdish beys of Bitlis, Cizre, Hasankeyf, Eğil, Çemişkezek, Silvan, Palu and Sason, who came over to Selim through İdris of Bitlis and kept their lands, 1515 to 1520."
     priority: 0
@@ -55,7 +55,7 @@ families:
     color_dark: "#92dacb"
     pattern: hatch
     aliases: ["venetians"]
-    sections: ["010", "020", "030", "040", "050", "060", "080", "090", "100", "110"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090", "100", "110"]
   - id: knights
     state: "The Knights of Saint John at Rhodes, with Kos, Leros and the castle of Bodrum."
     priority: 0
@@ -108,7 +108,7 @@ families:
     color_dark: "#f5c5f8"
     pattern: hatch
     aliases: ["mamluk", "tumanbay"]
-    sections: ["010", "020", "030", "050", "070", "080", "090", "100"]
+    sections: ["010", "020", "030", "040", "050", "070", "080", "090", "100"]
   - id: safavids
     state: "Safavid Iran of Shah Ismail, from 1501."
     priority: 3
@@ -136,7 +136,7 @@ families:
     color: "#7e5a2c"
     color_dark: "#bf9a68"
     pattern: cross
-    sections: ["010", "020", "030", "060"]
+    sections: ["010", "020", "030", "040", "060"]
   - id: wallachia
     state: "Wallachia, a tributary of the sultan."
     priority: 7
@@ -444,7 +444,7 @@ zones:
     basis: "By towns: the Ramazan lords held Adana and Misis; the Ottoman hold of 1485 and 1486 is told in the text. The peace of 1491 left the plain to the Mamluks, at the Gülek Pass in Finkel alone."
     claims: ["020.15", "020.26", "020.49", "020.50"]
     reconstruction: "true"
-    sections: ["010", "020", "050", "080", "090", "100", "110"]
+    sections: ["010", "020", "050", "070", "080", "090", "100", "110"]
   - id: kurdish-beys-1516
     family: kurdish-beys
     land: "The lands of the Kurdish beys round Lake Van and the upper Tigris: Bitlis, Cizre, Hasankeyf with Siirt, Eğil, Çemişkezek, Silvan, Palu and Sason."
@@ -546,7 +546,7 @@ zones:
     years: "1503 to 1520"
     basis: "By towns, as the peace gives them: Venice kept Cephalonia, Nauplia and Monemvasia and lost Durazzo."
     claims: ["040.50", "040.58"]
-    sections: ["040", "050", "060", "080", "090", "100", "110"]
+    sections: ["040", "050", "060", "070", "080", "090", "100", "110"]
     pages: { "040": ["the-peace-of-1503"] }
   # ---- The Mamluks ----
   - id: mamluks-1481
@@ -556,7 +556,7 @@ zones:
     basis: "By provinces and towns, with the frontier against Dulkadir and the Ottomans from 020.13 and 080.45. The Cilician plain stays Mamluk at the peace of 1491, as Turan, Fisher and Hammer have it against Iorga."
     claims: ["020.13", "020.15", "020.49", "080.45"]
     reconstruction: "true"
-    sections: ["010", "020", "030", "050", "070", "080", "090"]
+    sections: ["010", "020", "030", "040", "050", "070", "080", "090"]
     pages: { "090": ["al-ghawri-at-aleppo", "selim-turns-south", "marj-dabiq"] }
   - id: mamluks-1516
     family: mamluks
@@ -671,7 +671,7 @@ zones:
     basis: "By towns, as for ottomans-1484."
     claims: ["020.5"]
     reconstruction: "true"
-    sections: ["020", "030", "060"]
+    sections: ["020", "030", "040", "060"]
     pages: { "020": ["between-two-sultans", "cem-in-rome"] }
   - id: wallachia-1481
     family: wallachia

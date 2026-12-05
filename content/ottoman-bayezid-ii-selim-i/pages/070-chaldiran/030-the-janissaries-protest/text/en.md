@@ -1,4 +1,4 @@
-From [Erzincan](@erzincan-1514) the army marches on for weeks through burnt country. No Safavid army shows itself, food grows scarcer every day, and the soldiers, the Janissaries above all, begin to grumble about going home. Selim holds council after council and will not hear of turning back.
+From [Erzincan](@erzincan-1514-hemdem) the army marches on for weeks through burnt country. No Safavid army shows itself, food grows scarcer every day, and the soldiers, the Janissaries above all, begin to grumble about going home. Selim holds council after council and will not hear of turning back.
 
 The viziers send Hemdem Pasha, the beylerbey or governor-general of Karaman, to speak for them. He has been at Selim's side since they were boys, and the sultan loves and trusts him. Selim has him put to death on 24 July, as a warning to all who think as he does, and gives Karaman to Zeynel Pasha.
 

@@ -20,8 +20,8 @@ emblem:
   units:
     - {side: mamluks, type: artillery, at: [31.28506, 30.08812], width: 5600, depth: 220, facing: 65, id: mamluk-guns, name: 'Mamluk guns along the ditch, taken by the Ottomans', count: 14}
     - {side: mamluks, type: camp, at: [31.27715, 30.07293], width: 500, depth: 500, facing: 65, id: mamluk-camp, name: 'Tumanbay''s camp at Ridaniya, with his guns, shields and wagons, taken'}
-    - {side: mamluks, type: cavalry, at: [31.26567, 30.07725], width: 1000, depth: 260, facing: 245, id: mamluk-right, name: 'Mamluk horse of the right, fleeing up the Nile'}
-    - {side: mamluks, type: cavalry, at: [31.25931, 30.08914], width: 900, depth: 260, facing: 245, id: mamluk-left, name: 'Mamluk horse of the left, fleeing up the Nile'}
+    - {side: mamluks, type: cavalry, at: [31.28781, 30.04981], width: 800, depth: 260, facing: 215, id: mamluk-right, name: 'Mamluk horse of the right, fleeing up the Nile'}
+    - {side: mamluks, type: cavalry, at: [31.27909, 30.05325], width: 800, depth: 260, facing: 215, id: mamluk-left, name: 'Mamluk horse of the left, fleeing up the Nile'}
     - {side: mamluks, type: knights, at: [31.27555, 30.0588], width: 300, depth: 260, facing: 245, id: tumanbay, name: 'Tumanbay with a handful of emirs, withdrawing towards Cairo'}
     - {side: ottomans, type: handguns, at: [31.27978, 30.06801], width: 400, depth: 260, facing: 335, id: flank-column, name: 'Ottoman infantry come down from Jebel Ahmar, in the Mamluk camp'}
     - {side: ottomans, type: handguns, at: [31.28293, 30.08525], width: 500, depth: 260, facing: 245, id: janissaries, name: The Janissaries on the line of the Mamluk guns}
@@ -33,8 +33,8 @@ emblem:
     - {side: ottomans, type: cavalry, at: [31.29178, 30.10981], width: 900, depth: 260, facing: 225, id: anatolia, name: The Anatolian troops under Mustafa Pasha}
   arrows:
     - {side: ottomans, path: [[31.29919, 30.05743], [31.28646, 30.05874], [31.28066, 30.06637]], width: 120, id: flank-column-descent, name: The column comes down from Jebel Ahmar on Tumanbay's camp}
-    - {side: mamluks, path: [[31.29797, 30.07041], [31.28104, 30.0785], [31.26731, 30.07741]], width: 130, id: mamluk-right-flight, name: The Mamluk right flees up the Nile, style: dashed}
-    - {side: mamluks, path: [[31.2928, 30.08328], [31.27546, 30.0932], [31.26072, 30.08971]], width: 130, id: mamluk-left-flight, name: The Mamluk left flees up the Nile, style: dashed}
+    - {side: mamluks, path: [[31.29791, 30.06839], [31.29302, 30.06041], [31.28925, 30.05139]], width: 130, id: mamluk-right-flight, name: The Mamluk right flees up the Nile, style: dashed}
+    - {side: mamluks, path: [[31.29277, 30.08227], [31.28856, 30.06658], [31.28053, 30.05484]], width: 130, id: mamluk-left-flight, name: The Mamluk left flees up the Nile, style: dashed}
     - {side: mamluks, path: [[31.29757, 30.08721], [31.28694, 30.0814], [31.27646, 30.06566], [31.27652, 30.06019]], width: 90, id: tumanbay-withdrawal, name: Tumanbay folds up the royal standard and withdraws towards Cairo, style: dashed}
     - {side: ottomans, path: [[31.30218, 30.0786], [31.29324, 30.08246], [31.28446, 30.08538]], width: 110, id: janissaries-cross, name: The Janissaries cross the ditch}
   clashes:

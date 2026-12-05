@@ -4,4 +4,4 @@ The Mamluk army is routed and flees two miles upriver. [Tumanbay](@ridaniya-the-
 
 How long the fighting lasts is told two ways. In one account the battle runs seven or eight hours from the morning, with pauses and manoeuvres. In the other the Mamluk army is beaten and in full retreat in about an hour, and Tumanbay holds on some eighty minutes more.
 
-The losses are uncertain too. The Mamluk dead are put at about 4,000, with somewhat fewer on the Ottoman side; another account has 25,000 Mamluks lying on the plain around Ridaniya. Among the Ottoman dead is the grand vizier, Hadım Sinan Pasha.
+The losses are uncertain too. The Mamluk dead are put at about 4,000, with somewhat fewer on the Ottoman side; another account has 25,000 Mamluks lying on the plain around Ridaniya.

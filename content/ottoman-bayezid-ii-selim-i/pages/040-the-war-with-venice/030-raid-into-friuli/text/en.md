@@ -1,4 +1,4 @@
-Nafpaktos has fallen at the end of August 1499. Bayezid II sends İskender Pasha Mihaloğlu, the governor of Bosnia, into Friuli, Venice's mainland province north-east of the city. His family leads the raiders of the frontier, and he himself has raided as far as Venice once before, twenty-four years ago.
+Nafpaktos has fallen at the end of August 1499. To split Venice's forces and carry the war closer to Venice itself, Bayezid II sends İskender Pasha Mihaloğlu, the governor of Bosnia, into Friuli, Venice's mainland province north-east of the city. His family leads the raiders of the frontier, and he himself has raided as far as Venice once before, twenty-four years ago.
 
 He rides out of Sarajevo with about 10,000 horsemen, and perhaps 5,000 men on foot besides. In September they cross the Isonzo and burn the country around it. At the end of the month they camp on the plain between [Gradisca d'Isonzo](@gradisca-1499) and Udine and cut Friuli off from help. The Venetian commander, Andrea Zancani, stays behind the walls of Gradisca and lets the raiders come and go as they please. Venice banishes him for it.
 

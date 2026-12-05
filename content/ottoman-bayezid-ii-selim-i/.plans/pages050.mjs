@@ -83,7 +83,7 @@ const pages = [
     markers: {
       'istanbul-1505': { lnglat: P.istanbul, icon: 'landmark', color: 'ottomans', label: 'Istanbul', image: 'bayezid-ii-mosque',
         note: "Bayezid's mosque is built, 1500–1505" },
-      'modon-1503': { lnglat: P.methoni, icon: 'house', color: 'ottomans', label: 'Methoni', image: 'methoni-castle', rank: 2,
+      'modon-1503': { lnglat: P.methoni, icon: 'house', color: 'ottomans', label: 'Methoni', image: 'methoni-castle-1503', rank: 2,
         note: 'Kizilbash of Teke and Hamid are settled in the town' },
       'coron-1503': { lnglat: P.koroni, icon: 'house', color: 'ottomans', label: 'Koroni', rank: 1,
         note: 'Kizilbash of Teke and Hamid are settled in the town' },

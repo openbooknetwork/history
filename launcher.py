@@ -138,11 +138,14 @@ def round_folders(namespace, keys):
 
 
 class Launcher:
-    def __init__(self, call, workflow, story, session, dry, note, most=None):
+    def __init__(self, call, workflow, story, session, dry, note, most=None, alone=()):
         self.call, self.story, self.session, self.dry, self.note = call, story, session, dry, note
         # the most agents at work at once, or None for no limit: each builds the story, and a small machine has
         # memory for a few builds only
         self.most = most
+        # the roles of which one agent works at a time, such as the image finder: Wikimedia Commons refuses the
+        # downloads of several that fetch at once from one address
+        self.alone = set(alone)
         self.workflow = workflow  # the workflow's name, such as `build`
         self.folder = None        # the workflow's folder under the reviews, once the session's manifest gives it
         self.tried = Counter()   # runs of an agent name while its tasks asked the same thing
@@ -248,6 +251,11 @@ class Launcher:
         heads = [line.split("\n\n")[0] + "\n" for line in self.running()]
         return any(f"{agent}\n" in head or f"{agent} " in head for head in heads)
 
+    def role_at_work(self, role):
+        """True when an agent of this role and session runs: its name is the role, or the role and a hyphen."""
+        heads = [line.split("\n\n")[0] + "\n" for line in self.running()]
+        return any(re.search(rf"agent name: {re.escape(role)}(-[^ \n]*)?[ \n]", head) for head in heads)
+
     def ended(self):
         """Forgets each agent whose process ended, says what it cost, and adds its line to the costs file. Returns
         the names that ended."""
@@ -283,7 +291,7 @@ class Launcher:
         if failed and not self.dry:
             outcomes |= await self.batch("run_tasks", failed)
         ended = self.ended()
-        asking, sent = {}, {}
+        asking, sent, begun = {}, {}, set()
         for key, o in outcomes.items():
             name = tasks[key].get("agent_name")
             if o["status"] == "ACTION_REQUIRED" and name:
@@ -299,6 +307,10 @@ class Launcher:
             # at the limit, the agent waits for a later round: nothing is counted against it
             if self.most and len(self.agents) >= self.most and not self.dry:
                 continue
+            role = (tasks[asks[0][0]].get("groups") or [name])[0]
+            if role in self.alone and not self.dry and (role in begun or self.role_at_work(role)):
+                continue
+            begun.add(role)
             same = self.asked.get(name) == asks
             self.tried[name] = self.tried[name] + 1 if same else 1
             if self.tried[name] > TRIES:
@@ -329,6 +341,8 @@ async def main():
     parser.add_argument("--dry-run", action="store_true", help="one round that says which agents it would start")
     parser.add_argument("--note", help="a line every agent gets in its dispatch, such as who gives the rulings")
     parser.add_argument("--most", type=int, help="the most agents at work at once; by default no limit")
+    parser.add_argument("--alone", action="append", default=[], metavar="ROLE",
+                        help="a role of which one agent works at a time, such as image-finder; may be given again")
     args = parser.parse_args()
     launcher, session, done = None, args.session, False
     # the server can stop for a moment, as when it restarts: the launcher waits, connects again and goes on with the
@@ -345,7 +359,7 @@ async def main():
                         session = started["session"]["session_id"]
                     if launcher is None:
                         print(f"session {session}", flush=True)
-                        launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, args.note, args.most)
+                        launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, args.note, args.most, args.alone)
                     launcher.call = call
                     while await launcher.round() and not args.dry_run:
                         await asyncio.sleep(args.every)

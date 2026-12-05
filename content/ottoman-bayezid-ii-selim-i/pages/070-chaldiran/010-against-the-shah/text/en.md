@@ -1,6 +1,6 @@
 Selim has been sultan since April 1512, and his brothers are dead. His great rival now is Shah Ismail, who has ruled from [Tabriz](@tabriz-1513) since 1501 or 1502. On the Ottoman border the shah's governor, Muhammad Khan Ustajlu, holds the province of Diyarbekir in his name from [Diyarbakır](@diyarbekir-1514).
 
-@image kizilbash-taj
+@image kizilbash-taj-1514
 
 The shah has followers inside Selim's lands as well: the Kizilbash, Turkmen tribesmen of Anatolia who wear his red cap and look to him as their master. His deputies keep stirring them to revolt. In 1512 one of these deputies, Nur Ali Halife, seized [Tokat](@tokat-1512) and had the Friday sermon read in the shah's name.
 

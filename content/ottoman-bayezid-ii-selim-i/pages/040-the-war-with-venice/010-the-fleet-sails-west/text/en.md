@@ -4,7 +4,7 @@ The goal of both army and fleet is [Nafpaktos](@lepanto-1499) (then Lepanto), th
 
 In June 1499 the fleet sails out past [Gallipoli](@gallipoli-1499) under Davud Pasha, the Kapudan Pasha, or admiral of the fleet. Two corsair captains in the sultan's pay, Kemal Reis and Burak Reis, each command one of its two great carracks, among the largest ships afloat.
 
-@image kemal-reis-portrait
+@image kemal-reis-portrait-1499
 
 How many ships sail is not known: the estimates run from 150 to 400, against 95 to 150 Venetian ships, fewer but with more large ones.
 

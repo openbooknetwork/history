@@ -4,7 +4,7 @@ There word comes that al-Ghawri is at Aleppo and means to keep Ottoman troops of
 
 Selim's envoys had told al-Ghawri that the army was marching on the shah. At the end of July or early in August Selim names his goal openly: the Mamluk sultan and Aleppo.
 
-@image selim-army-on-the-march
+@image selim-army-on-the-march-1516
 
 On 6 August he leaves the plain of [Malatya](@malatya-1516) and turns south. Two days later he sends al-Ghawri a harsh letter calling him to fight. On 18 August Yunus Bey, the Mamluk governor of [Gaziantep](@ayntab-1516), then called Ayntab, goes over to Selim and hands him the keys of its castle. From 20 August Selim camps outside the town while his scouts watch the Mamluks.
 

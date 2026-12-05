@@ -1,4 +1,4 @@
-In the summer of 1502 Benedetto Pesaro, Venice's captain-general of the sea, attacks [Lefkada](@santa-maura-1502) (then Santa Maura) with a squadron of the pope's. After about two weeks its fortress falls, on 30 August 1502. Of the islands off the west coast of Greece, it is the last still in Ottoman hands.
+In the summer of 1502 Benedetto Pesaro, Venice's captain-general of the sea, attacks [Lefkada](@santa-maura-1502) (then Santa Maura) with a squadron of the pope's. Of the islands off the west coast of Greece, it is the last still in Ottoman hands. After about two weeks its fortress falls, on 30 August 1502.
 
 The loss enrages Bayezid II. He will make no peace unless the island is given back, and Venice gives way. Its envoy Zaccaria di Freschi reaches [Istanbul](@istanbul-1502) in December, and on 14 December 1502 a treaty of thirty-one articles is signed there. It serves as an armistice, and its chief condition is the return of Lefkada. The final peace is sworn in 1503: the doge takes his oath in May, and the last act is done in Istanbul in August.
 

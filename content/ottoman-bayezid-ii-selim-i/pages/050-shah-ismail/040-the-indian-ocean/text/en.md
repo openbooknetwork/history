@@ -6,4 +6,4 @@ In [Cairo](@cairo-1510) Qansuh al-Ghawri, Mamluk sultan since 1501, answers with
 
 With no fleet left, al-Ghawri turns to the Ottomans, his enemies in the war that ended in 1491. In 1510 his envoy comes to Bayezid's court, then at [Edirne](@edirne-1510), to ask for iron, guns and ships.
 
-Bayezid sends timber, copper, iron, guns, oars and masts; by one reckoning, timber for thirty ships, 300 iron guns, 150 masts and 3,000 oars. One convoy, under Kemal Reis, is wrecked off Samos. With the stores go shipwrights and about 1,000 Anatolian levends, fighting men of the sea, led by the captain Selman Reis. At [Suez](@suez-1510) they set to work on a new Mamluk fleet, and its ships are finished the next year.
+Bayezid sends timber, copper, iron, guns, oars and masts; by one reckoning, timber for thirty ships, 300 iron guns, 150 masts and 3,000 oars. One convoy, under the corsair Kemal Reis, is wrecked off Samos. With the stores go shipwrights and about 1,000 Anatolian levends, fighting men of the sea, led by the captain Selman Reis. At [Suez](@suez-1510) they set to work on a new Mamluk fleet, and its ships are finished the next year.

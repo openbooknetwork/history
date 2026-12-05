@@ -34,14 +34,22 @@ const SYRIA_N_S = [P.damascus, [36.0, 33.3], [35.82, 33.12], P.jisrYaqub, [35.56
 
 // The Nile at Cairo, drawn as water on the two city pages (cairo-streets, end-of-tumanbay), since the base map draws
 // no river at that scale. Reconstruction: south of Roda and north of Gezira the line is Natural Earth's (story/tools/
-// ground.py, box 31.0,29.85,31.4,30.15); between them it splits round Roda and round the island off Bulaq (Gezira),
+// ground.py, boxes 31.0,29.3,31.4,30.25 and 30.9,30.1,31.4,30.5), from 29.3 in the south to the head of the Delta and
+// along its two branches to 30.34 and 30.5, so that it runs off the frame on every screen; between them it splits round Roda and round the island off Bulaq (Gezira),
 // drawn by hand from today's islands, since no Overpass server answered for them. The river ran further east in 1517
 // and the island off Bulaq was younger and smaller (Selim's camp, Muir, claim 100.29): the channels are today's, and
 // widths are chosen to read on a phone.
 const NILE_ROW = () => ({ id: 'nile', name: 'The Nile' });
-const J1 = [31.2265, 30.0365], J2 = [31.226, 30.08], RODA_S = [31.225, 29.996];
+const J1 = [31.2265, 30.0365], J2 = [31.226, 30.08], RODA_S = [31.225, 29.996], DELTA = [31.14527, 30.17532];
 const NILE = [
-  { path: [[31.29523, 29.85], [31.28867, 29.88496], [31.27597, 29.92268], [31.26181, 29.9488], [31.23634, 29.97443],
+  // south of the frame: Natural Earth from 29.3, so the river runs off every screen
+  { path: [[31.21572, 29.3], [31.21201, 29.34821], [31.21347, 29.35973], [31.21689, 29.36534], [31.22226, 29.37112],
+    [31.22682, 29.37971], [31.22779, 29.39387], [31.22535, 29.40534], [31.21575, 29.41743], [31.21347, 29.42857],
+    [31.21534, 29.43708], [31.22014, 29.4429], [31.22698, 29.44831], [31.23463, 29.45592], [31.24415, 29.47317],
+    [31.26181, 29.53168], [31.26783, 29.53795], [31.27467, 29.54169], [31.28028, 29.54719], [31.28297, 29.55895],
+    [31.27125, 29.58771], [31.26865, 29.59992], [31.27044, 29.62519], [31.27727, 29.64456], [31.2885, 29.65872],
+    [31.30364, 29.66881], [31.28036, 29.69656], [31.27198, 29.71259], [31.26865, 29.73343], [31.27247, 29.75418],
+    [31.29013, 29.78437], [31.2968, 29.80536], [31.29648, 29.84333], [31.28867, 29.88496], [31.27597, 29.92268], [31.26181, 29.9488], [31.23634, 29.97443],
     [31.22535, 29.98937], RODA_S], width: 550 },
   // west of Roda, the main stream, and east of it, the narrow arm by the old city
   { path: [RODA_S, [31.2195, 30.008], [31.218, 30.019], [31.221, 30.029], J1], width: 450 },
@@ -49,8 +57,22 @@ const NILE = [
   // east of the island off Bulaq, the main stream by Bulaq, and west of it, towards Giza's bank
   { path: [J1, [31.2305, 30.043], [31.2325, 30.052], [31.2335, 30.062], [31.231, 30.072], J2], width: 400 },
   { path: [J1, [31.2235, 30.04], [31.2165, 30.048], [31.2135, 30.058], [31.2145, 30.068], [31.219, 30.077], J2], width: 300 },
-  { path: [J2, [31.232, 30.095], [31.2374, 30.11461], [31.23691, 30.12385], [31.232, 30.15]], width: 500 },
-].map(w => ({ ...w, ...NILE_ROW() }));
+  // north of Gezira to the head of the Delta (Natural Earth's Nile and Rosetta Branch), then the two branches past
+  // the frame
+  { path: [J2, [31.232, 30.095], [31.2374, 30.11461], [31.23691, 30.12385], [31.23406, 30.13337], [31.22845, 30.14106],
+    [31.21852, 30.1461], [31.17945, 30.15009], [31.16627, 30.15587], DELTA], width: 500 },
+  { path: [DELTA, [31.11793, 30.18899], [31.09327, 30.20665], [31.08115, 30.2117], [31.06756, 30.2215], [31.05958, 30.22374],
+    [31.05079, 30.22175], [31.03688, 30.21227], [31.02923, 30.20942], [31.00872, 30.20966], [30.99098, 30.2152],
+    [30.97861, 30.22565], [30.97389, 30.2405], [30.97275, 30.26289], [30.96974, 30.2733], [30.96339, 30.2777],
+    [30.95045, 30.28498], [30.92677, 30.29169], [30.91993, 30.30569], [30.91798, 30.31578], [30.91822, 30.32697],
+    [30.91676, 30.33605], [30.90927, 30.33979], [30.9, 30.34184]], width: 400, name: 'The Rosetta branch of the Nile' },
+  { path: [DELTA, [31.13421, 30.19241], [31.11525, 30.21536], [31.11109, 30.22683], [31.11085, 30.25499], [31.10792, 30.27082],
+    [31.1006, 30.2777], [31.10402, 30.32229], [31.10361, 30.33234], [31.09278, 30.34394], [31.06682, 30.36054],
+    [31.05576, 30.37458], [31.08693, 30.37014], [31.10654, 30.38239], [31.10361, 30.40123], [31.10345, 30.41271],
+    [31.11907, 30.41096], [31.12501, 30.40265], [31.13494, 30.42841], [31.13575, 30.44623], [31.15455, 30.46125],
+    [31.17945, 30.46955], [31.17897, 30.48806], [31.1998, 30.49742], [31.20332, 30.5]], width: 400,
+    name: 'The Damietta branch of the Nile' },
+].map(w => ({ ...NILE_ROW(), ...w }));
 
 const route = (name, color, coords, extra = {}) => ({ type: 'Feature',
   properties: { name, style: 'solid', arrows: true, color, ...extra },

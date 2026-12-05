@@ -36,16 +36,15 @@ const route = (id, name, color, coords, extra = {}) => ({ type: 'Feature',
   properties: { id, name, style: 'solid', arrows: true, color, ...extra },
   geometry: { type: 'LineString', coordinates: coords } });
 
-// A marker's note tells the event of its own page (agents/pages.md), so a page that marks a place another page
-// marks takes an id of its own: erzincan-1514 and khoy-1514 stand on one page each, and the later page has
-// erzincan-1514-07 and khoy-1514-08. They once stood in shared/markers.yaml, and a rerun takes them out of it.
+// erzincan-1514 and khoy-1514 stand on two pages each under the plan's ids, which are frozen: the writer links them.
+// Ids are global in a story, so each is one marker with one note, the plan's `what`, in shared/markers.yaml.
 const erzincan1514 = { lnglat: P.erzincan, icon: 'tent', color: 'safavids', label: 'Erzincan',
-  note: 'Selim calls the shah to battle by letter, July 1514' };
+  note: 'Selim camps and calls the shah to battle, July 1514' };
 const khoy1514 = { lnglat: P.khoy, icon: 'tent', color: 'safavids', label: 'Khoy',
   note: "Shah Ismail's army gathers near Khoy, August 1514" };
 
-const SHARED = {};
-const DROPPED = new Set(['erzincan-1514', 'khoy-1514']);
+const SHARED = { 'erzincan-1514': erzincan1514, 'khoy-1514': khoy1514 };
+const DROPPED = new Set(['erzincan-1514-07', 'khoy-1514-08']);
 
 const pages = [
   { dir: '010-against-the-shah', id: 'against-the-shah',
@@ -107,8 +106,7 @@ const pages = [
     },
     markers: {
       // Hammer places Hemdem Pasha's death at Erzincan (map.yaml)
-      'erzincan-1514-07': { lnglat: P.erzincan, icon: 'tent', color: 'safavids', label: 'Erzincan',
-        note: 'Selim has Hemdem Pasha put to death, 24 July 1514' },
+      'erzincan-1514': erzincan1514,
       'eleskirt': { lnglat: P.eleskirt, icon: 'megaphone', color: 'safavids', label: 'Eleşkirt',
         note: "The Janissaries protest at Selim's tent, 14 August 1514" },
       'khoy-1514': khoy1514,
@@ -134,8 +132,7 @@ const pages = [
       'chaldiran': { lnglat: P.chaldiran, icon: 'map-pin', color: 'safavids', label: 'Chaldiran',
         image: 'chaldiran-plain-today',
         note: 'The two armies meet on the plain, 23 August 1514' },
-      'khoy-1514-08': { lnglat: P.khoy, icon: 'tent', color: 'safavids', label: 'Khoy',
-        note: 'Shah Ismail marches from Khoy to the plain, August 1514' },
+      'khoy-1514': khoy1514,
     } },
   { dir: '050-a-week-in-tabriz', id: 'a-week-in-tabriz',
     title: 'A Week in Tabriz', date: 'September – November 1514', when: '1514-09-05',

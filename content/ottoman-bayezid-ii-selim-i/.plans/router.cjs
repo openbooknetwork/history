@@ -3,7 +3,8 @@
 // 0.01° grid (A*) and pulls it straight again. Usage from a script: fix(mode, coords) -> coords.
 // CLI: node router.cjs <sea|land> <route.geojson>...  rewrites the files in place.
 const fs = require('fs'), path = require('path');
-const R = p => require(path.resolve('node_modules', p));
+// resolved from this file's folder up, so a run from a copy of the story under the repository finds them too
+const R = p => require(p);
 const turf = R('@turf/turf'), topo = R('topojson-client');
 const atlas = R('world-atlas/land-10m.json');
 const land = turf.flatten(topo.feature(atlas, atlas.objects.land)).features.map(f => ({ f, b: turf.bbox(f) }));

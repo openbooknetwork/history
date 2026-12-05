@@ -19,3 +19,16 @@
 - images: after three and a half hours two of eleven sections had their images. The finders of 070 and 080 each ran a fetch for two hours against "too many requests" from Commons, with waits of 600 seconds, and ended with nothing. The overseer stopped the launcher and the eight finders at 08:15 UTC and started the launcher again with `--most 1`, so one fetch runs at a time. The candidates and the query files already on disk stay for the next run.
 - images: one finder at a time works: 010 took 32 minutes and 020 took 45, each with its list written. But `--most 1` held every other agent back too, so the launcher took a second option, `--alone <role>`, a role of which one agent works at a time, and the build went on with `--most 6 --alone image-finder`.
 - plans: nothing checks that an image name is in one section's plan alone. Four names were in two, and it showed only when two image lists met in the build: the finders of 010, 020 and 030 could not finish, and the overseer renamed them by hand. A check at the plan step (plan_check, across the sections' text.yaml) would close it.
+
+## To inspect after the run (the user's ruling, 2026-12-05)
+
+The overseer of a cloud session has no `mcp__winslow__*` tools, though the Winslow server runs in the same container.
+
+- **Why.** A session's MCP tools are fixed when it starts. The repo has no `.mcp.json`, and the server is started by the overseer after the session is already running. The launcher's agents get the tools because the launcher hands each one `--mcp-config` with the server's address.
+- **What it cost this run.** The overseer could not check a task or read a roster: it read the launcher's output, which gives the counts by status only when it ends, and Winslow's state on disk (`.winslow/local/state/open/<session>/tasks/*.json`), which holds the last time each task completed and lags. It could not end a session: `outline`, `pre-plan`, `plan` and `build` are left open. A plain "where are we" from the user took several turns to answer.
+- **A change to try, not tested.**
+  1. A `.mcp.json` at the repo's root: `{ "mcpServers": { "winslow": { "type": "http", "url": "http://127.0.0.1:8866/mcp" } } }`.
+  2. A SessionStart hook that starts `uv run winslow serve --endpoints mcp ws --port 8866`, so the server answers before the session looks for it.
+  3. `/build-story` stops at once where the overseer has no `mcp__winslow__end_session` tool, beside the check of `story.yaml` noted above.
+- **What is not known.** Whether a cloud session connects to its MCP servers before or after a SessionStart hook has the server up, and whether it tries again where the first try fails. Winslow serves over HTTP alone (`winslow serve --endpoints ws web mcp`), so the session cannot launch it as a stdio server.
+- **Beside it.** The rule of `/build-story`, "write no client or script of your own that talks to the Winslow server", leaves an overseer without the tools no way to read a live status. Either the tools reach the overseer, or the rule allows the read-only calls (`roster`, `check_tasks`).

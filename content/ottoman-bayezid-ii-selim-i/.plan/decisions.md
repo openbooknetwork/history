@@ -61,3 +61,4 @@
 3. `uv run python -m story.validators.plan_check ottoman-bayezid-ii-selim-i` lists pages of 060, 090, 100 and 110 that leave bare a sliver a neighbouring page colours: the plan launcher asks their coordinators.
 4. Run `plan` and then `build` again: `uv run python launcher.py build ottoman-bayezid-ii-selim-i --alone image-finder`. The image finders of 050 to 110 start from nothing in a new checkout: their candidates and query files were in `.candidates/` and `.cache/`, which git leaves out.
 5. Then `place-images`, the edit, the read, the story audit and the two seats, and the checks of "When the build workflow is done" in `agents/overseer.md`.
+- 2026-12-05, 17:05 UTC: the user asked for the workflow to go on in the cloud after all; `plan` runs first for the pages `plan_check` lists, then `build`.

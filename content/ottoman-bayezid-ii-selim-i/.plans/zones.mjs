@@ -70,10 +70,16 @@ z.zone('chios-1481', { family: 'chios', name: 'Chios under the Genoese Maona' },
 // west of the story before's box (its outline stops at 11° E) to the Adda
 const OTRANTO = [18.49, 40.15], LEPANTO = [21.83, 38.39], CORFU = [19.92, 39.62], RAVENNA = [12.2, 44.42], KOTOR = [18.77, 42.42], ZARA = [15.23, 44.12], CANDIA = [25.13, 35.34];
 const O_WHY = 'the Ottoman lands at Mehmed II\'s death, the shared outline ottomans-1481 drawn for the story before (010.23, 040.12); no source of this story gives its lines';
-const O81 = outlineOf('ottomans-1481', O_WHY, { skip: [OTRANTO] });   // without Otranto, given up in September 1481 (010.25)
+const O81 = outlineOf('ottomans-1481', O_WHY, { skip: [OTRANTO], tol: 0 });   // without Otranto, given up in September 1481 (010.25)
+// Two corners where the build's rounding made an overlap of some 1 km2. At each the Ottoman outline has a sharp corner
+// with a point close beside it, so the build rounds the Ottoman side tightly and the neighbour's side widely, and the
+// neighbour comes to lie over the Ottoman land. The neighbour is cut back by a small box round the corner, which leaves
+// a few km2 of mountain or coast in no zone: no source gives either line.
+const NOTCH_ISPIR = z.mask([[40.335, 40.512], [40.372, 40.512], [40.372, 40.566], [40.335, 40.566]]);
+const NOTCH_SUDAK = z.mask([[35.09, 44.85], [35.135, 44.85], [35.135, 44.905], [35.09, 44.905]]);
 // The Venetian outline of 1478 still holds the islands and coasts Venice gave up at the peace of 1479; the story
 // before cut it by its Ottoman zone, so it is cut here by the Ottoman outline of 1481
-const VEN_PARTS = partsOf('venetian-colonies-1478');
+const VEN_PARTS = partsOf('venetian-colonies-1478', 0);   // not simplified: its edge with the Ottoman outline stays the one line the two were drawn on
 const V_WHY = after('venetian-colonies-1478', 'the lands of Venice before the war of 1499, its towns by 040.11');
 const vpart = p => z.diff(partShape(VEN_PARTS.find(pt => holds(pt, p)), V_WHY), O81);
 const V_MAIN = vpart(ZARA), V_RAVENNA = vpart(RAVENNA), V_ALB = vpart(KOTOR), V_CORFU = vpart(CORFU), V_LEPANTO = vpart(LEPANTO);
@@ -176,7 +182,7 @@ const DI = z.region(z.est('the edge of Diyarbekir and Arab Iraq, which the Aq Qo
 const SAF03 = z.diff(SAF08, DI, KHUZ);
 const aqIn = { Tabriz: [46.3, 38.07], Hamadan: [48.51, 34.8], Isfahan: [51.67, 32.65], Shiraz: [52.54, 29.6], Kerman: [57.08, 30.28], Kemah: [38.48, 39.6], Erzincan: [39.49, 39.75] };
 const aqOut = { Mashhad: [59.6, 36.3], Riyadh: [46.72, 24.69], Aleppo: [37.16, 36.2] };
-z.zone('aq-qoyunlu-1481', { family: 'aq-qoyunlu', name: 'Aq Qoyunlu' }, AQ, { inside: { ...aqIn, Amid: [40.22, 37.91], Baghdad: [44.4, 33.3], Mosul: [43.13, 36.34] }, outside: { ...aqOut, Ahvaz: [48.67, 31.32] } });
+z.zone('aq-qoyunlu-1481', { family: 'aq-qoyunlu', name: 'Aq Qoyunlu' }, z.diff(AQ, NOTCH_ISPIR), { inside: { ...aqIn, Amid: [40.22, 37.91], Baghdad: [44.4, 33.3], Mosul: [43.13, 36.34] }, outside: { ...aqOut, Ahvaz: [48.67, 31.32] } });
 z.zone('safavids-1503', { family: 'safavids', name: 'Safavid Iran of Shah Ismail' }, SAF03, { inside: aqIn, outside: { ...aqOut, Amid: [40.22, 37.91], Baghdad: [44.4, 33.3], Mosul: [43.13, 36.34], Harput: [39.25, 38.7], Ahvaz: [48.67, 31.32] } });
 z.zone('safavids-1508', { family: 'safavids', name: 'Safavid Iran of Shah Ismail' }, SAF08, { inside: { ...aqIn, Amid: [40.22, 37.91], Harput: [39.25, 38.7], Mardin: [40.73, 37.31], Urfa: [38.79, 37.16], Baghdad: [44.4, 33.3], Mosul: [43.13, 36.34], Ahvaz: [48.67, 31.32] }, outside: aqOut });
 
@@ -223,7 +229,7 @@ z.zone('ottomans-1517', { family: 'ottomans', name: OTT }, O17, { inside: { ...o
 // ---------------------------------------------------------------------------------------------------------------
 // Georgia, the north and Europe, after the outlines of the story before
 z.zone('georgia-1481', { family: 'georgia', name: 'Georgian kingdoms' }, outlineOf('georgia-1451', after('georgia-1451', 'the Georgian lands Selim raided from Trebizond (060.5)')), { inside: { Tbilisi: [44.79, 41.72], Kutaisi: [42.7, 42.27] }, outside: { Trebizond: [39.72, 41.0], Tabriz: [46.3, 38.07] } });
-z.zone('crimea-1481', { family: 'crimea', name: 'Crimean Khanate' }, outlineOf('crimea-1451', after('crimea-1451', 'the Crimean Khanate, the sultan\'s ally (020.4, 060.6)')), { inside: { Bakhchysarai: [33.86, 44.75], Perekop: [33.69, 46.16] }, outside: { Caffa: [35.38, 45.03] } });
+z.zone('crimea-1481', { family: 'crimea', name: 'Crimean Khanate' }, z.diff(outlineOf('crimea-1451', after('crimea-1451', 'the Crimean Khanate, the sultan\'s ally (020.4, 060.6)')), NOTCH_SUDAK), { inside: { Bakhchysarai: [33.86, 44.75], Perekop: [33.69, 46.16] }, outside: { Caffa: [35.38, 45.03] } });
 const POL_EAST = z.region(z.est('the Lithuanian lands of the steppe to the Dnieper, with Kiev and Bratslav, east of the story before\'s Poland: the Dnieper drawn in few points through Kiev and Cherkasy; no source of this story gives the line', [[27.3, 52.3], [30.6, 52.3], [30.5, 51.2], [30.52, 50.45], [31.4, 49.8], [32.06, 49.44], [33.4, 49.07]]),
   z.est('the steppe edge of the Lithuanian lands with the Crimean Khanate and Moldavia, on the Dniester and in the open steppe; no source gives the line', [[33.4, 49.07], [33.0, 48.5], [31.0, 47.8], [29.5, 48.2], [27.3, 48.4], [27.3, 52.3]]));
 z.zone('poland-1481', { family: 'poland', name: 'Poland and Lithuania' }, z.union(outlineOf('poland-1451', after('poland-1451', 'Poland with Red Ruthenia and Podolia')), POL_EAST), { inside: { Kraków: [19.94, 50.06], Lwów: [24.03, 49.84], Kiev: [30.5, 50.45], Kamianets: [26.58, 48.68] } });

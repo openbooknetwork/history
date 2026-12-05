@@ -6,4 +6,4 @@ Methoni falls by chance. Four or five Venetian relief galleys break into the har
 
 At [Koroni](@coron-1500) (then Coron) the frightened townspeople overrule their commanders and surrender on 15 August. Pylos gives up once its commander is sure that Methoni has fallen. The revenues of Methoni and Koroni go to the holy cities, Mecca and Medina. Nafplio holds out, and the sultan gives up its siege.
 
-Venice has lost its first two holdings on the mainland of Greece, the two ports from which it has kept watch on the sea lanes to the east. In Venice the councillors weep at the news.
+Venice has lost its first two holdings on the mainland of Greece, the two ports from which it has kept watch on the sea lanes to the east. When the news reaches Venice, one of the republic's high councils weeps.

@@ -111,7 +111,7 @@ const pages = [
       'elbistan-1516-07': { lnglat: P.elbistan, icon: 'users', color: 'dulkadir', label: 'Elbistan',
         note: 'Selim joins Hadım Sinan Pasha, 23 July 1516' },
       'malatya-1516': { lnglat: P.malatya, icon: 'flag', color: 'mamluks', label: 'Malatya',
-        image: 'selim-army-on-the-march', note: 'Selim marches on the Mamluks, 6 August 1516' },
+        image: 'selim-army-on-the-march-1516', note: 'Selim marches on the Mamluks, 6 August 1516' },
       'ayntab-1516': { lnglat: P.ayntab, icon: 'key', color: 'mamluks', label: 'Gaziantep',
         note: 'Its governor gives Selim the keys, 18 August 1516' },
     } },

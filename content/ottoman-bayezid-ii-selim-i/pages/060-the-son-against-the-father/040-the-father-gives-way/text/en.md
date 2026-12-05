@@ -1,4 +1,4 @@
-In March 1512 Bayezid II gives way. Pressed by the Janissaries and by his court, he names Selim commander of the army against Prince Ahmed and calls him to Istanbul. Selim rides from [Feodosia (then Caffa)](@caffa-1512) in deep winter with about 3,000 horsemen, half of them Crimean Tatars, and loses many men to the cold. Near Bilhorod-Dnistrovskyi (then Akkerman) they cross a frozen river on the ice, and they go on by Kiliya (then Kilia).
+In March 1512 Bayezid II gives way. Pressed by the Janissaries and by his court, he names Selim commander of the army against Prince Ahmed and calls him to Istanbul. Selim rides from [Feodosia (then Caffa)](@caffa-1512) in deep winter with about 3,000 horsemen, half of them Crimean Tatars, and loses many men to the cold. Near Bilhorod-Dnistrovskyi (then Akkerman) they cross a river on the ice, and they go on by Kiliya (then Kilia).
 
 @image bayezid-ii-old-sultan
 
@@ -8,7 +8,7 @@ On 19 April Selim reaches [Istanbul](@istanbul-1512) and pitches his tent outsid
 
 @image selim-accession-1512
 
-Bayezid asks to end his days at [Didymoteicho (then Dimetoka)](@dimetoka-1512), where he was born. After some twenty days in the palace he sets out, and Selim walks beside his carriage to the city gate. He dies on the road, on 26 May, 2 June or 10 June 1512. The place is given three ways, one of them a village near Çorlu.
+Bayezid asks to end his days at [Didymoteicho (then Dimetoka)](@dimetoka-1512), where he was born. After some twenty days in the palace he sets out, and Selim walks beside his carriage to the city gate. He dies on the road, on 26 May, 2 June or 10 June 1512. The place of his death is uncertain: by one account, a village near Çorlu.
 
 @image didymoteicho-castle
 

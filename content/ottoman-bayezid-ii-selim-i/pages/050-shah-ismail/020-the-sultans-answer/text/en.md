@@ -6,7 +6,7 @@ Some time before, in years no record fixes, he has moved Kizilbash out of Teke, 
 
 Ismail has sent an envoy to the sultan to ask that his followers be free to leave Anatolia, and Bayezid has refused, saying that their wish has no pious ground. Men on the empire's borders to the south and east keep a lookout for Kizilbash on the move, and the leaders who are caught are punished.
 
-Yet the sultan keeps the peace with the shah. In the winter of 1504–1505, while Ismail stays at [Isfahan](@isfahan), Bayezid's envoys come to congratulate him on his victories over the Aq Qoyunlu.
+Yet the sultan keeps the peace with the shah. In the winter of 1504–1505, while Ismail stays at [Isfahan](@isfahan), Bayezid's envoys come to congratulate him on his victories.
 
 @image bayezid-ii-mosque
 

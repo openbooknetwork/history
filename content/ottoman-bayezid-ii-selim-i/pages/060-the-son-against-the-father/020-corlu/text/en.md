@@ -1,4 +1,4 @@
-Bayezid II tries to buy his son off. He gives Selim the province of Smederevo (then Semendire), far to the west, with leave to make war on Hungary, and promises not to put Prince Ahmed on the throne while he lives.
+Bayezid II tries to buy his son off. He gives Selim the province of Smederevo (then Semendire), far to the west, with leave to make war on Hungary, and promises not to put his brother Prince Ahmed on the throne while he lives.
 
 Selim takes the province but does not go to it. News comes that Şahkulu's Kizilbash rebels have beaten the sultan's troops in Anatolia, and Selim makes it his reason to halt at [Stara Zagora (then Eski Zağra)](@eski-zagra-1511), where he calls the beys of Rumelia and their men to him. His father orders him again and again to move on, and he does not obey.
 

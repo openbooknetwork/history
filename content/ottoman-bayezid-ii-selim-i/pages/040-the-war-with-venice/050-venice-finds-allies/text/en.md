@@ -1,4 +1,4 @@
-Venice has lost Methoni and Koroni in August 1500, and it looks for help. Benedetto Pesaro has been its captain-general of the sea since Melchior Trevisan died in July, and King Ferdinand sends Gonzalo de Córdoba, the Great Captain, with a Spanish fleet.
+Venice has lost Methoni and Koroni in August 1500, and it looks for help. Benedetto Pesaro has been its captain-general of the sea since Melchior Trevisan, who replaced Antonio Grimani in that post, died in July, and King Ferdinand sends Gonzalo de Córdoba, the Great Captain, with a Spanish fleet.
 
 @image gonzalo-de-cordoba-portrait
 

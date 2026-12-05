@@ -44,3 +44,20 @@
 - 2026-12-05: `launcher.py` takes `--alone <role>` — Commons refuses the downloads of several image finders at once, and a limit on all agents held the checks and reviews back behind them.
 - 2026-12-05: four image names stood in the plans of two sections each, and the image lists of both sections failed on them: `bayezid-ii-portrait` (010, 020), `kemal-reis-portrait` (030, 040), `kizilbash-taj` (050, 070), `selim-army-on-the-march` (070, 090). The overseer gave the later section's name its year (`-1491`, `-1499`, `-1514`, `-1516`) in that section's `text.yaml`, its text, its marker and its image list — no agent of the build may write another section's plan, and the image finders of 010 and 020 each ended three runs on it.
 - cloud ruling: the reviewers are right to ask for the names of rivers and places the texts left out — the writers of 020, 030, 080 and 090 each made the change and undid it, because the names check knows only the rows of `names.yaml`, and replied `actioned: true`. The overseer added the rows, each with the claim that names it: Danube (020.1), Dniester (030.32), Euphrates (070.44), Tigris (080.32), Quwayq (090.16), Nile (100.11), Red Sea (050.22), Eğil (080.27), Balearic Islands and Malta (030.3), and the prophet David (090.16). The Sava got no row: no claim has the raiders cross it. In the one review whose last round still stood as actioned (030, round 2) the overseer set `actioned: false`, so the writer is asked again.
+- 2026-12-05, 13:00 UTC: the cloud run stops here on the user's word, to go on from another machine — Wikimedia Commons refuses the thumbnail downloads from the container's address ("429, waiting 600s"), with one image finder at a time too, and every task left waits on the images.
+- step maps: done, 2026-12-05 — 54 shared zones, audited; the maps of eleven sections, audited.
+- step texts: done, 2026-12-05 — 68 texts: 59 pages and 9 phase pages.
+- step phases: done, 2026-12-05 — Chaldiran, Marj Dabiq and Ridaniya, three phase pages each, audited.
+- step images: NOT done — the images of 010, 020, 030 and 040 are found and checked; 050 to 110 have none, and `place-images` has not run.
+- step facts: the fact check and the review of every section's texts completed once; each asks again after its section's images.
+- steps edit, read, story, revise: not started.
+- Cost counted to here: $354.13, from `total_cost_usd` of the agents' records. Not counted: the agents that three restarts of the container and two stops by the overseer ended in mid-run.
+- sessions outline-20261204T211949-0effdeb4, pre-plan-20261204T214642-2ef91757, plan-20261204T215320-046212d2 and build-20261204T230231-a977a96c: left open in the container, which is not kept. A build elsewhere starts a new session, and its checks read the disk.
+
+## What is left to do
+
+1. `uv run python -m story.tools.images_pack unpack`, then `./node_modules/.bin/harita sources ottoman-bayezid-ii-selim-i` for the sources, which git leaves out.
+2. The build fails on `zones "ottomans-1482" and "wallachia-1481" overlap by 1.1 km2` (the limit is 1). Neither zone file changed since they were audited. Suspected and not confirmed: section 040's page `the-fleet-sails-west` took `moldavia-1484` beside `wallachia-1481` after the audit, which changes how the build rounds the borders they share. It is the map keeper's to put right, and no task of the build asks for it.
+3. `uv run python -m story.validators.plan_check ottoman-bayezid-ii-selim-i` lists pages of 060, 090, 100 and 110 that leave bare a sliver a neighbouring page colours: the plan launcher asks their coordinators.
+4. Run `plan` and then `build` again: `uv run python launcher.py build ottoman-bayezid-ii-selim-i --alone image-finder`. The image finders of 050 to 110 start from nothing in a new checkout: their candidates and query files were in `.candidates/` and `.cache/`, which git leaves out.
+5. Then `place-images`, the edit, the read, the story audit and the two seats, and the checks of "When the build workflow is done" in `agents/overseer.md`.

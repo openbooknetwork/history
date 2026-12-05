@@ -1,0 +1,20 @@
+# The reader's report on ottoman-bayezid-ii-selim-i, task read-story-acf4e7a7, round 1 (2026-12-05).
+# Read: all 68 pages in order, text, page.yaml, markers, cards, and phone captures (390x780) opened and in Text view.
+fixed:
+  texts: 1      # 110 home-through-syria: the opening told again the end of leaving-egypt; now one earlier event, story-wording
+sent_back:
+  texts: 7      # 010 otranto (spoiler: the Knights keep Cem), 010 cem-to-rhodes, 030 cem-at-naples, 040 zonchio,
+                # 040 the-peace-of-1503, 090 selim-turns-south (repeats), 060 corlu (card cites "the Wikipedia article")
+  maps: 3       # 090 damascus (map does not change: Syria still Mamluk), 100 cairo-streets and end-of-tumanbay (no Nile drawn)
+  battle: 0
+  images: 0
+plan_faults:
+  - "Section 010 runs back in time twice: otranto ends with Gedik Ahmed's death on 18 November 1482, then herceg-novi goes back to autumn 1481 and cem-to-rhodes to spring 1482. The order also makes otranto give away Cem's keeping by the Knights of Rhodes. Gedik Ahmed's fall belongs after cem-to-rhodes, or otranto should end with his release and his march on Kasım Bey."
+  - "Section 050 runs back in time: the-indian-ocean runs from February 1509 to 1511 (the Suez fleet finished the next year), then the-earthquake goes back to September 1509. Swap the two pages."
+  - "Sections 090 and 100 tell one event twice: the-coast-and-the-emirs ends with Janbirdi al-Ghazali marching on Gaza and Selim's vanguard under Hadım Sinan Pasha sent after him (December 1516). tumanbay-and-gaza then goes back to 10 October and tells the march and the vanguard again. The vanguard belongs to tumanbay-and-gaza alone."
+  - "Smaller: cairo-looks-north ends on 1 July 1516, and al-ghawri-at-aleppo goes back to mid-May; sahkulu ends in July 1511, and three-sons-wait goes back to June. Both stay inside the overlap rules.md allows."
+process:
+  - "The build stops on 'zones \"ottomans-1482\" and \"wallachia-1481\" overlap by 1.1 km2', as decisions.md, 'What is left to do' 2, says. To capture, I built with a scratch copy of harita in .cache/reader-harita whose overlap limit was raised; no file of the book was touched. The map keeper still has to put the overlap right."
+  - "The image originals are not in this checkout (images_pack not unpacked), so every card and text image of 010 to 040 shows its alt text in the captures. I did not read that as a fault of the images."
+  - "content/ottoman-bayezid-ii-selim-i/pages/050-shah-ismail/ holds six empty, untracked folders named '010-*' to '060-*', each with an empty text/ folder, left by a glob that did not expand. They are harmless to the build; whoever owns 050 should delete them."
+  - "read_story.md lets the reader fix 'a \"would later\" cut' and 'a clause that tells an earlier page again'. But story.fingerprint types every cut clause, and every 'After' turned into 'Since', as story-fact. Four of the five fixes I tried came out fact and went back as failures, so in practice the reader can make only a few kinds of fix. Either the tool or the task file should change."

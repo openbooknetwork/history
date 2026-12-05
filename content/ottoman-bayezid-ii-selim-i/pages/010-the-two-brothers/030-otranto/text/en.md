@@ -4,4 +4,4 @@ Naples has besieged the town under Alfonso, Duke of Calabria, the king's son, wi
 
 Gedik Ahmed reaches Bayezid in time for the battle against Cem at Yenişehir. But when he comes to Istanbul after the victory, the sultan has him arrested, suspecting that he favours Cem. The Janissaries and the household troops rise and force his release. Bayezid gives him back his rank as vizier and sends him against Kasım Bey of Karaman, who has risen in his old lands.
 
-The suspicion stays. By one account old grudges count as well: Gedik Ahmed has protested against giving up the war in Italy, he holds the loyalty of the troops, and he scorns the idea of paying the Knights of Rhodes to keep Cem. On 18 November 1482, after a banquet for the viziers at the New Palace in [Edirne](@edirne-1482), he is strangled.
+The suspicion stays. By one account old grudges count as well: Gedik Ahmed has protested against giving up the war in Italy, and he holds the loyalty of the troops. On 18 November 1482, after a banquet for the viziers at the New Palace in [Edirne](@edirne-1482), he is strangled.

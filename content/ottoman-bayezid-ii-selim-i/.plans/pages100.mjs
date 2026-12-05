@@ -32,6 +32,26 @@ const SINAI_W_E = [[32.32, 30.85], [32.78, 30.98], [33.0, 31.01], [33.4, 31.04]]
 const SYRIA_N_S = [P.damascus, [36.0, 33.3], [35.82, 33.12], P.jisrYaqub, [35.56, 32.9], P.tiberias, [35.45, 32.7],
   [35.18, 32.57], [35.0, 32.45], [34.95, 32.3], P.ramla, [34.65, 31.75]];
 
+// The Nile at Cairo, drawn as water on the two city pages (cairo-streets, end-of-tumanbay), since the base map draws
+// no river at that scale. Reconstruction: south of Roda and north of Gezira the line is Natural Earth's (story/tools/
+// ground.py, box 31.0,29.85,31.4,30.15); between them it splits round Roda and round the island off Bulaq (Gezira),
+// drawn by hand from today's islands, since no Overpass server answered for them. The river ran further east in 1517
+// and the island off Bulaq was younger and smaller (Selim's camp, Muir, claim 100.29): the channels are today's, and
+// widths are chosen to read on a phone.
+const NILE_ROW = () => ({ id: 'nile', name: 'The Nile' });
+const J1 = [31.2265, 30.0365], J2 = [31.226, 30.08], RODA_S = [31.225, 29.996];
+const NILE = [
+  { path: [[31.29523, 29.85], [31.28867, 29.88496], [31.27597, 29.92268], [31.26181, 29.9488], [31.23634, 29.97443],
+    [31.22535, 29.98937], RODA_S], width: 550 },
+  // west of Roda, the main stream, and east of it, the narrow arm by the old city
+  { path: [RODA_S, [31.2195, 30.008], [31.218, 30.019], [31.221, 30.029], J1], width: 450 },
+  { path: [RODA_S, [31.2315, 30.01], [31.2335, 30.022], [31.231, 30.032], J1], width: 150 },
+  // east of the island off Bulaq, the main stream by Bulaq, and west of it, towards Giza's bank
+  { path: [J1, [31.2305, 30.043], [31.2325, 30.052], [31.2335, 30.062], [31.231, 30.072], J2], width: 400 },
+  { path: [J1, [31.2235, 30.04], [31.2165, 30.048], [31.2135, 30.058], [31.2145, 30.068], [31.219, 30.077], J2], width: 300 },
+  { path: [J2, [31.232, 30.095], [31.2374, 30.11461], [31.23691, 30.12385], [31.232, 30.15]], width: 500 },
+].map(w => ({ ...w, ...NILE_ROW() }));
+
 const route = (name, color, coords, extra = {}) => ({ type: 'Feature',
   properties: { name, style: 'solid', arrows: true, color, ...extra },
   geometry: { type: 'LineString', coordinates: coords } });
@@ -94,7 +114,7 @@ const pages = [
     } },
   { dir: '030-cairo-streets', id: 'cairo-streets',
     title: 'Three days in the streets of Cairo', date: 'January – February 1517', when: '1517-01-26',
-    bbox: [31.15, 29.97, 31.32, 30.10],
+    bbox: [31.15, 29.97, 31.32, 30.10], water: NILE,
     zones: ['ottomans-1517'],
     routes: ['tumanbay-1517-cairo-flight'],
     routeFiles: {
@@ -116,7 +136,7 @@ const pages = [
     } },
   { dir: '040-end-of-tumanbay', id: 'end-of-tumanbay',
     title: 'The end of Tumanbay', date: 'February – April 1517', when: '1517-02',
-    bbox: [31.0, 29.85, 31.4, 30.15],
+    bbox: [31.0, 29.85, 31.4, 30.15], water: NILE,
     zones: ['ottomans-1517'],
     routes: ['selim-1517-giza'],
     routeFiles: {
@@ -233,6 +253,8 @@ for (const p of pages) {
   const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
   const kept = old.match(/^sources:\n(?:  - .*\n)+/m);
   y += kept ? kept[0] : 'sources:\n' + planSources(p.id).map(s => `  - ${q(s)}\n`).join('');
+  if (p.water) y += 'emblem:\n  kind: battle-plan\n  water:\n' + p.water.map(w =>
+    `    - {path: ${list(w.path)}, width: ${w.width}, id: ${w.id}, name: ${w.name}}\n`).join('');
   fs.writeFileSync(file, y);
   fs.writeFileSync(path.join(dir, 'markers.yaml'),
     HEAD + Object.entries(p.markers).map(([id, m]) => yamlMarker(id, m)).join(''));

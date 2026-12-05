@@ -147,7 +147,7 @@ const pages = [
         note: 'The beaten Mamluks flee the field, 24 August 1516' },
     } },
   { dir: '080-damascus', id: 'damascus',
-    zones: ['ottomans-1516b', 'mamluks-1516', 'ramazan-1481', 'venice-1503'],
+    zones: ['ottomans-1516c', 'mamluks-1516b', 'ramazan-1481', 'venice-1503'],
     routes: ['selim-1516-damascus'],
     routeFiles: {
       // south from Aleppo on the post road by Hama and Homs to Damascus; Hammer and Emecen name the towns

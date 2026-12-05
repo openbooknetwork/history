@@ -69,9 +69,13 @@ z.zone('chios-1481', { family: 'chios', name: 'Chios under the Genoese Maona' },
 // Venice, after the outline of 1478 in the story before (the state of 1481: the towns of 040.11), with the mainland
 // west of the story before's box (its outline stops at 11° E) to the Adda
 const OTRANTO = [18.49, 40.15], LEPANTO = [21.83, 38.39], CORFU = [19.92, 39.62], RAVENNA = [12.2, 44.42], KOTOR = [18.77, 42.42], ZARA = [15.23, 44.12], CANDIA = [25.13, 35.34];
+const O_WHY = 'the Ottoman lands at Mehmed II\'s death, the shared outline ottomans-1481 drawn for the story before (010.23, 040.12); no source of this story gives its lines';
+const O81 = outlineOf('ottomans-1481', O_WHY, { skip: [OTRANTO] });   // without Otranto, given up in September 1481 (010.25)
+// The Venetian outline of 1478 still holds the islands and coasts Venice gave up at the peace of 1479; the story
+// before cut it by its Ottoman zone, so it is cut here by the Ottoman outline of 1481
 const VEN_PARTS = partsOf('venetian-colonies-1478');
 const V_WHY = after('venetian-colonies-1478', 'the lands of Venice before the war of 1499, its towns by 040.11');
-const vpart = p => partShape(VEN_PARTS.find(pt => holds(pt, p)), V_WHY);
+const vpart = p => z.diff(partShape(VEN_PARTS.find(pt => holds(pt, p)), V_WHY), O81);
 const V_MAIN = vpart(ZARA), V_RAVENNA = vpart(RAVENNA), V_ALB = vpart(KOTOR), V_CORFU = vpart(CORFU), V_LEPANTO = vpart(LEPANTO);
 // the part of the Morea, Crete and the islands, which in the story before ran over the sea to Africa: kept north of
 // 34.5° and west of the Dodecanese
@@ -82,7 +86,10 @@ const MESSENIA = z.inter(V_SOUTH, z.mask([[21.4, 36.6], [22.15, 36.6], [22.15, 3
 const DURAZZO = z.inter(V_ALB, z.mask([[19.25, 41.1], [19.75, 41.1], [19.75, 41.5], [19.25, 41.5]]));
 const CEPHALONIA = z.region(z.est('the open sea round Cephalonia and Ithaca, which Venice kept at the peace of 1503 (040.58); the coast cuts it, Santa Maura to the north left out', [[20.25, 38.0], [20.85, 37.98], [20.92, 38.25], [20.8, 38.53], [20.5, 38.53], [20.3, 38.35], [20.25, 38.0]]));
 const ZANTE = z.region(z.est('the open sea round Zante, Venice\'s by 1489 as the design has it (no claim gives it); the coast cuts it', [[20.55, 37.6], [21.05, 37.6], [21.05, 37.98], [20.55, 37.98], [20.55, 37.6]]));
-const V_CYPRUS = outlineOf('cyprus-1451', 'Cyprus, which passed to Venice from Queen Catherine in 1489 (the design; no claim gives it), after the shared outline cyprus-1451 of the island', { tol: 0.002 });
+// Cyprus: the island alone. The shared cyprus-1451 leaves the land round Nicosia out, so the island is drawn here
+const CYPRUS = z.region(z.est('the open sea round Cyprus, the Lusignan kingdom to February 1489 and Venice\'s after it (the design: the island alone; no claim gives a line); the coast cuts it', [[32.1, 34.95], [32.2, 35.25], [32.9, 35.45], [33.6, 35.42], [34.3, 35.75], [34.75, 35.75], [34.55, 35.45], [34.2, 35.0], [34.2, 34.85], [33.65, 34.62], [32.95, 34.5], [32.35, 34.6], [32.1, 34.95]]));
+const V_CYPRUS = CYPRUS;
+z.zone('cyprus-1481', { family: 'cyprus', name: 'Kingdom of Cyprus' }, CYPRUS, { inside: { Nicosia: [33.36, 35.17], Famagusta: [33.94, 35.12], Kyrenia: [33.32, 35.34], 'Cape Greco': [34.07, 34.965] }, outside: { Silifke: [33.93, 36.38], Latakia: [35.78, 35.52] } });
 const vcut = s => z.diff(s, RAGUSA_CUT, KNIGHTS_CUT, CHIOS);
 const V81 = vcut(z.union(V_MAIN, ADDA, V_RAVENNA, V_ALB, V_CORFU, V_LEPANTO, V_SOUTH));
 const V89 = vcut(z.union(V_MAIN, ADDA, V_RAVENNA, V_ALB, V_CORFU, V_LEPANTO, V_SOUTH, ZANTE, V_CYPRUS));
@@ -111,8 +118,8 @@ z.zone('karaman-1481', { family: 'karaman', name: 'Karaman under Kasım Bey' }, 
 const RAMAZAN = z.diff(z.region(z.est('the land of the Ramazan lords, Adana and Misis in the eastern Cilician plain (020.15): Mamluk Tarsus and Sis outside, Dulkadir\'s edge to the north-east; no source gives a line', [[35.0, 36.55], [35.0, 37.15], [35.55, 37.3], [36.0, 37.2], [36.15, 36.95], [36.0, 36.7], [35.8, 36.5], [35.0, 36.55]])), DULKADIR_CUT);
 z.zone('ramazan-1481', { family: 'ramazan', name: 'Lords of Ramazan' }, RAMAZAN, { inside: { Adana: [35.32, 37.0], Misis: [35.63, 36.96] }, outside: { Tarsus: [34.9, 36.92], Sis: [35.82, 37.45] } });
 
-// The Sharifate: the Hejaz by the provinces of Mecca and Medina of today, kept to the coast and its hills
-const HEJAZ = z.diff(z.union(z.area('100.46', z.feature('makkah')), z.area('100.46', z.feature('madinah'))), z.mask([[41.2, 27.5], [46.0, 27.5], [46.0, 18.0], [41.2, 18.0]]));
+// The Sharifate: the Hejaz, which 110.29 names, by the provinces of Mecca and Medina of today, kept to the coast and its hills
+const HEJAZ = z.diff(z.union(z.area('110.29', z.feature('makkah')), z.area('110.29', z.feature('madinah'))), z.mask([[41.2, 27.5], [46.0, 27.5], [46.0, 18.0], [41.2, 18.0]]));
 z.zone('sharifate-1481', { family: 'sharifate', name: 'Sharifate of Mecca' }, HEJAZ, { inside: { Mecca: [39.83, 21.42], Medina: [39.61, 24.47], Jeddah: [39.17, 21.54], Yanbu: [38.06, 24.09] }, outside: { Riyadh: [46.72, 24.69], Aqaba: [35.0, 29.53] } });
 
 // Granada, the last of the emirate
@@ -140,8 +147,8 @@ z.zone('kurdish-beys-1516', { family: 'kurdish-beys', name: 'Kurdish beys' }, KU
 // ---------------------------------------------------------------------------------------------------------------
 // The Mamluks: the outline of 1469 in the story before (whose box stopped at 29.5° N), with Egypt to Aswan and Sinai
 const MAM_REF = outlineOf('mamluks-1469', after('mamluks-1469', 'the Mamluk Sultanate by provinces and towns, its frontier with Dulkadir and the Ottomans as 020.13 and 080.45 give it'));
-const EGYPT_S = z.region(z.est('Egypt south of the story before\'s box, to Aswan and the first cataract, and Sinai: the desert of the west at 25° E and Nubia beyond Aswan no state of the story; no source gives the line', [[25.0, 30.3], [25.0, 23.9], [35.7, 23.9]]),
-  z.est('the Red Sea and the Gulf of Aqaba off Egypt and Sinai, the Hejaz coast left out: the coast cuts it', [[35.7, 23.9], [35.3, 25.5], [34.8, 27.2], [34.6, 28.0], [34.75, 28.6], [34.95, 29.45], [34.95, 30.3], [25.0, 30.3]]));
+const EGYPT_S = z.region(z.est('Egypt west of 31° E and south of the story before\'s box, with Alexandria, to Aswan and the first cataract, and Sinai: the desert of the west at 25° E and Nubia beyond Aswan no state of the story; no source gives the line', [[31.3, 30.3], [31.3, 32.0], [25.0, 32.0], [25.0, 23.9], [35.7, 23.9]]),
+  z.est('the Red Sea and the Gulf of Aqaba off Egypt and Sinai, the Hejaz coast left out: the coast cuts it', [[35.7, 23.9], [35.3, 25.5], [34.8, 27.2], [34.6, 28.0], [34.75, 28.6], [34.95, 29.45], [34.95, 30.3], [31.3, 30.3]]));
 const MAM = z.union(MAM_REF, EGYPT_S);
 z.zone('mamluks-1481', { family: 'mamluks', name: 'Mamluk Sultanate' }, MAM, { inside: { Cairo: [31.24, 30.04], Aswan: [32.9, 24.09], Damascus: [36.3, 33.51], Aleppo: [37.16, 36.2], Gaza: [34.46, 31.5], Tarsus: [34.9, 36.92], Malatya: [38.31, 38.35], Ayntab: [37.38, 37.07] }, outside: { Urfa: [38.79, 37.16], Amid: [40.22, 37.91], Konya: [32.49, 37.87], Mecca: [39.83, 21.42] } });
 
@@ -166,7 +173,7 @@ const SAF08 = z.union(AQ_REF, PERSIA_E, KHUZ);
 // DI: Diyarbekir and Arab Iraq, left to the Aq Qoyunlu after Hamadan
 const DI = z.region(z.est('the edge of Diyarbekir and Arab Iraq, which the Aq Qoyunlu kept after Hamadan (050.6, 050.7), with Ismail\'s lands, Erzincan, Kemah, Van and Persian Iraq: Harput and Çemişkezek inside, Kemah outside; no source gives the line', [[38.4, 38.9], [39.6, 39.05], [40.5, 38.95], [41.5, 38.7], [42.3, 38.5], [43.0, 37.6], [44.3, 37.2], [45.5, 35.5], [46.0, 34.0], [47.5, 33.0], [47.6, 32.6], [47.6, 31.0], [48.0, 30.5], [48.3, 29.8]]),
   z.est('a line round the west of Diyarbekir and Arab Iraq, in the desert and the Mamluk lands: it only closes them', [[48.3, 29.8], [47.0, 29.0], [40.0, 32.0], [38.0, 37.0], [38.4, 38.9]]));
-const SAF03 = z.diff(SAF08, DI);
+const SAF03 = z.diff(SAF08, DI, KHUZ);
 const aqIn = { Tabriz: [46.3, 38.07], Hamadan: [48.51, 34.8], Isfahan: [51.67, 32.65], Shiraz: [52.54, 29.6], Kerman: [57.08, 30.28], Kemah: [38.48, 39.6], Erzincan: [39.49, 39.75] };
 const aqOut = { Mashhad: [59.6, 36.3], Riyadh: [46.72, 24.69], Aleppo: [37.16, 36.2] };
 z.zone('aq-qoyunlu-1481', { family: 'aq-qoyunlu', name: 'Aq Qoyunlu' }, AQ, { inside: { ...aqIn, Amid: [40.22, 37.91], Baghdad: [44.4, 33.3], Mosul: [43.13, 36.34] }, outside: { ...aqOut, Ahvaz: [48.67, 31.32] } });
@@ -175,8 +182,6 @@ z.zone('safavids-1508', { family: 'safavids', name: 'Safavid Iran of Shah Ismail
 
 // ---------------------------------------------------------------------------------------------------------------
 // The Ottoman stages, from the shared outline of 1481
-const O_WHY = 'the Ottoman lands at Mehmed II\'s death, the shared outline ottomans-1481 drawn for the story before (010.23, 040.12); no source of this story gives its lines';
-const O81 = outlineOf('ottomans-1481', O_WHY, { skip: [OTRANTO] });   // without Otranto, given up in September 1481 (010.25)
 // the Budjak between the Kilia arm of the Danube and the Dniester (020.5)
 const KILIA = z.src('020.5', z.feature('kilia-arm'), [28.79, 45.31], [29.66, 45.22]);
 const BSEA = z.est('the open sea off the Budjak coast: the coast cuts it', [end(KILIA), [30.0, 45.4], [30.6, 46.0], [30.48, 46.1]]);
@@ -187,7 +192,8 @@ const ZETA = outlineOf('zeta-1451', 'Zeta, the Crnojević\'s land, a sanjak from
 const ERZ = z.area('080.21', z.feature('erzincan')), BAY = z.area('080.21', z.feature('bayburt'));   // the sanjaks of Erzincan and Bayburt, with Kemah (070.45)
 const KELKIT = z.region(z.est('the land between the frontier of 1503 and the sanjaks of Erzincan and Bayburt (080.21), with Kelkit and Şiran; no source gives a line', [[38.3, 39.9], [39.0, 40.35], [39.6, 40.55], [40.1, 40.68], [40.3, 40.35], [39.6, 40.0], [38.6, 39.6], [38.3, 39.9]]));
 const SINJAR = z.town('Sinjar, which came over after Koçhisar (080.37)', [41.87, 36.32], 15);
-const UH = z.region(AS2, KW, z.est('Ruha (Urfa) and Harput, which came in during the siege of Mardin or in the autumn of 1516 (080.38): the land between the Euphrates and Amid, Mamluk Birecik to the west; no source gives a line', [[38.75, 38.98], [38.6, 38.5], [38.3, 37.8], [37.95, 37.3], [38.0, 36.75], [39.3, 36.7], [39.75, 37.3]]));
+const BIRECIK = z.town('Birecik, which gave itself up after Koçhisar (080.37), the castle on the Euphrates crossing', [37.99, 37.03], 12);
+const UH = z.region(AS2, KW, z.est('Ruha (Urfa) and Harput, which came in during the siege of Mardin or in the autumn of 1516 (080.38): the land between the Euphrates and Amid, Birecik on the river already Ottoman (080.37); no source gives a line', [[38.75, 38.98], [38.6, 38.5], [38.3, 37.8], [37.95, 37.3], [38.0, 36.75], [39.3, 36.7], [39.75, 37.3]]));
 const MOSUL = z.town('Mosul, which İlhan has come in with Ruha and Harput (080.38)', [43.13, 36.34], 20);
 
 const O82 = z.union(O81, NOVI);
@@ -196,7 +202,7 @@ const O99 = z.union(O84, V_LEPANTO, ZETA);
 const O00 = z.union(O99, MESSENIA);
 const O03 = z.diff(z.union(O00, DURAZZO), CEPHALONIA);
 const O15 = z.union(O03, ERZ, BAY, KELKIT);
-const O16 = z.union(O15, AMID, SINJAR);
+const O16 = z.union(O15, AMID, SINJAR, BIRECIK);
 const O16b = z.union(O16, NORTH16, UH, MOSUL);
 const O16c = z.union(O16b, SYRIA);
 const O17 = z.union(O16b, MAM);
@@ -209,7 +215,7 @@ z.zone('ottomans-1499', { family: 'ottomans', name: OTT }, O99, { inside: { ...o
 z.zone('ottomans-1500', { family: 'ottomans', name: OTT }, O00, { inside: { ...oIn, Lepanto: LEPANTO, Modon: MODON, Coron: CORON, Navarino: NAVARINO }, outside: { ...oOut, Durazzo: DURRES } });
 z.zone('ottomans-1503', { family: 'ottomans', name: OTT }, O03, { inside: { ...oIn, Modon: MODON, Durazzo: DURRES, 'Santa Maura': [20.66, 38.72] }, outside: { ...oOut, Cephalonia: CEPH, Nauplia: [22.8, 37.57], Kemah: [38.48, 39.6] } });
 z.zone('ottomans-1515', { family: 'ottomans', name: OTT }, O15, { inside: { ...oIn, Kemah: [38.48, 39.6], Erzincan: [39.49, 39.75], Bayburt: [40.23, 40.26] }, outside: { ...oOut, Amid: [40.22, 37.91], Malatya: [38.31, 38.35] } });
-z.zone('ottomans-1516', { family: 'ottomans', name: OTT }, O16, { inside: { ...oIn, Amid: [40.22, 37.91], Mardin: [40.73, 37.31], Ergani: [39.76, 38.27], Çermik: [39.45, 38.14], Sinjar: [41.87, 36.32] }, outside: { ...oOut, Urfa: [38.79, 37.16], Harput: [39.25, 38.7], Aleppo: [37.16, 36.2], Malatya: [38.31, 38.35] } });
+z.zone('ottomans-1516', { family: 'ottomans', name: OTT }, O16, { inside: { ...oIn, Amid: [40.22, 37.91], Mardin: [40.73, 37.31], Ergani: [39.76, 38.27], Çermik: [39.45, 38.14], Sinjar: [41.87, 36.32], Birecik: [37.99, 37.03] }, outside: { ...oOut, Urfa: [38.79, 37.16], Harput: [39.25, 38.7], Aleppo: [37.16, 36.2], Malatya: [38.31, 38.35] } });
 z.zone('ottomans-1516b', { family: 'ottomans', name: OTT }, O16b, { inside: { ...oIn, Aleppo: [37.16, 36.2], Malatya: [38.31, 38.35], Ayntab: [37.38, 37.07], Urfa: [38.79, 37.16], Harput: [39.25, 38.7], Mosul: [43.13, 36.34] }, outside: { ...oOut, Hama: [36.75, 35.13], Damascus: [36.3, 33.51], Baghdad: [44.4, 33.3] } });
 z.zone('ottomans-1516c', { family: 'ottomans', name: OTT }, O16c, { inside: { ...oIn, Damascus: [36.3, 33.51], Tripoli: [35.84, 34.43], Beirut: [35.5, 33.89], Gaza: [34.46, 31.5], Jerusalem: [35.23, 31.78] }, outside: { ...oOut, Cairo: [31.24, 30.04], 'El Arish': [33.8, 31.13] } });
 z.zone('ottomans-1517', { family: 'ottomans', name: OTT }, O17, { inside: { ...oIn, Cairo: [31.24, 30.04], Alexandria: [29.92, 31.2], Aswan: [32.9, 24.09], Damascus: [36.3, 33.51] }, outside: { ...oOut, Baghdad: [44.4, 33.3] } });
@@ -217,41 +223,47 @@ z.zone('ottomans-1517', { family: 'ottomans', name: OTT }, O17, { inside: { ...o
 // ---------------------------------------------------------------------------------------------------------------
 // Georgia, the north and Europe, after the outlines of the story before
 z.zone('georgia-1481', { family: 'georgia', name: 'Georgian kingdoms' }, outlineOf('georgia-1451', after('georgia-1451', 'the Georgian lands Selim raided from Trebizond (060.5)')), { inside: { Tbilisi: [44.79, 41.72], Kutaisi: [42.7, 42.27] }, outside: { Trebizond: [39.72, 41.0], Tabriz: [46.3, 38.07] } });
-z.zone('crimea-1481', { family: 'crimea', name: 'Crimean Khanate' }, outlineOf('crimea-1451', after('crimea-1451', 'the Crimean Khanate, the sultan\'s ally (020.4, 060.6)')), { inside: { Bakhchysarai: [33.86, 44.75], Perekop: [33.69, 46.16] } });
+z.zone('crimea-1481', { family: 'crimea', name: 'Crimean Khanate' }, outlineOf('crimea-1451', after('crimea-1451', 'the Crimean Khanate, the sultan\'s ally (020.4, 060.6)')), { inside: { Bakhchysarai: [33.86, 44.75], Perekop: [33.69, 46.16] }, outside: { Caffa: [35.38, 45.03] } });
 const POL_EAST = z.region(z.est('the Lithuanian lands of the steppe to the Dnieper, with Kiev and Bratslav, east of the story before\'s Poland: the Dnieper drawn in few points through Kiev and Cherkasy; no source of this story gives the line', [[27.3, 52.3], [30.6, 52.3], [30.5, 51.2], [30.52, 50.45], [31.4, 49.8], [32.06, 49.44], [33.4, 49.07]]),
   z.est('the steppe edge of the Lithuanian lands with the Crimean Khanate and Moldavia, on the Dniester and in the open steppe; no source gives the line', [[33.4, 49.07], [33.0, 48.5], [31.0, 47.8], [29.5, 48.2], [27.3, 48.4], [27.3, 52.3]]));
 z.zone('poland-1481', { family: 'poland', name: 'Poland and Lithuania' }, z.union(outlineOf('poland-1451', after('poland-1451', 'Poland with Red Ruthenia and Podolia')), POL_EAST), { inside: { Kraków: [19.94, 50.06], Lwów: [24.03, 49.84], Kiev: [30.5, 50.45], Kamianets: [26.58, 48.68] } });
 z.zone('hungary-1481', { family: 'hungary', name: 'Kingdom of Hungary' }, outlineOf('hungary-1480', after('hungary-1480', 'Hungary with Croatia, Slavonia, Transylvania, Jajce, Srebrenik and Belgrade; Jajce held in 1493 (030.7) and Krbava gained the Ottomans no land (030.14)')), { inside: { Buda: [19.04, 47.5], Belgrade: [20.46, 44.82], Jajce: [17.27, 44.34], Srebrenik: [18.49, 44.70], Zagreb: [15.98, 45.81] }, outside: { Sarajevo: [18.41, 43.86] } });
 z.zone('moldavia-1481', { family: 'moldavia', name: 'Principality of Moldavia' }, outlineOf('moldavia-1465', after('moldavia-1465', 'Moldavia between the Carpathians, the Dniester and the Black Sea, with Kilia and Akkerman until 1484 (020.5)')), { inside: { Suceava: [26.25, 47.65], Kilia: [29.26, 45.43], Akkerman: [30.35, 46.2] } });
-z.zone('wallachia-1481', { family: 'wallachia', name: 'Wallachia' }, outlineOf('wallachia-1462', after('wallachia-1462', 'Wallachia between the southern Carpathians and the Danube')), { inside: { Târgoviște: [25.46, 44.93] } });
+z.zone('wallachia-1481', { family: 'wallachia', name: 'Wallachia' }, outlineOf('wallachia-1462', after('wallachia-1462', 'Wallachia between the southern Carpathians and the Danube')), { inside: { Târgoviște: [25.46, 44.93] }, outside: { Giurgiu: [25.97, 43.9] } });
 const NAPLES = outlineOf('naples-1480', after('naples-1480', 'the Kingdom of Naples, the south of Italy below the Papal States (010.25 for Otranto)'));
 z.zone('naples-1481', { family: 'naples', name: 'Kingdom of Naples' }, NAPLES, { inside: { Naples: [14.25, 40.85], Bari: [16.87, 41.12] }, outside: { Rome: [12.5, 41.9], Palermo: [13.36, 38.12] } });
 z.zone('papal-states-1481', { family: 'papacy', name: 'Papal States' }, outlineOf('papal-states-1451', after('papal-states-1451', 'the Papal States, from Rome across Umbria and the Marches to Romagna')), { inside: { Rome: [12.5, 41.9], Perugia: [12.39, 43.11], Ancona: [13.52, 43.62] }, outside: { Naples: [14.25, 40.85], Florence: [11.25, 43.77] } });
 
-// France: the kingdom of today without the lands of the Empire and Savoy, Corsica and Roussillon
+// France: the kingdom of today without the lands of the Empire and Savoy and Corsica; with Roussillon until September 1493
 const KEDGE = z.est('the kingdom\'s edge on the east, with Lorraine, Alsace, the county of Burgundy, Bresse, Savoy and Nice outside: along the Meuse, the Saône and the Rhône to Lyon, then between Dauphiné and Provence and Savoy to the Var (the design: France without Savoy and Nice); no source gives the line', [[5.0, 50.2], [5.3, 49.5], [5.65, 48.6], [5.6, 48.0], [5.6, 47.6], [5.3, 47.2], [5.1, 46.6], [4.85, 46.2], [4.85, 45.75], [5.1, 45.6], [5.7, 45.5], [6.0, 45.3], [6.6, 45.0], [6.9, 44.6], [6.95, 44.2], [7.0, 43.85], [6.95, 43.6], [7.2, 43.0]]);
 const EMPIRE = z.region(KEDGE, z.est('a line east of the kingdom, in the sea and the lands of the Empire: it only closes them', [[7.2, 43.0], [10.0, 43.0], [10.0, 51.5], [5.0, 51.5], [5.0, 50.2]]));
 const CORB = z.est('the edge of Roussillon and the Cerdagne along the Corbières, held by France from 1463 and given back to Aragon in 1493 (no claim gives it), after the Pyrénées-Orientales of today; no source gives the line', [[3.2, 42.93], [2.86, 42.91], [2.38, 42.85], [2.33, 42.71], [2.10, 42.66], [1.96, 42.60], [1.72, 42.50]]);
 const ROUSSILLON = z.region(CORB, z.est('south of the Pyrenees and the open sea: Spain and the coast cut it, and it only closes Roussillon', [[1.72, 42.50], [1.6, 42.2], [3.6, 42.2], [3.6, 42.93], [3.2, 42.93]]));
 const BRITTANY = z.region(z.est('the march of Brittany with Normandy, Maine, Anjou and Poitou, Nantes inside, the duchy outside the kingdom until Anne\'s marriage to Charles VIII in December 1491 (the design); no source gives the line', [[-1.5, 48.75], [-1.05, 48.6], [-1.05, 48.3], [-1.1, 47.9], [-1.05, 47.6], [-1.2, 47.3], [-1.9, 46.95], [-2.3, 46.95]]),
   z.est('the open sea round Brittany: the coast cuts it', [[-2.3, 46.95], [-5.5, 47.5], [-5.5, 48.9], [-1.5, 48.75]]));
-const FR92 = z.noIslands(z.diff(z.country('France'), EMPIRE, ROUSSILLON), [[9.1, 42.15]]);
-z.zone('france-1481', { family: 'france', name: 'Kingdom of France' }, z.diff(FR92, BRITTANY), { inside: { Paris: [2.35, 48.86], Marseille: [5.37, 43.3], Lyon: [4.83, 45.76] }, outside: { Nantes: [-1.55, 47.22], Nice: [7.27, 43.7], Chambéry: [5.92, 45.57], Perpignan: [2.9, 42.7], Ajaccio: [8.74, 41.92] } });
-z.zone('france-1492', { family: 'france', name: 'Kingdom of France' }, FR92, { inside: { Paris: [2.35, 48.86], Nantes: [-1.55, 47.22], Rennes: [-1.68, 48.11] }, outside: { Nice: [7.27, 43.7], Perpignan: [2.9, 42.7], Ajaccio: [8.74, 41.92] } });
+// the French part of Roussillon and the Cerdagne, French until Charles VIII gave Perpignan back to Ferdinand on the eve
+// of the Italian war (Charles_VIII_of_France.wiki line 86), by the treaty of Barcelona in 1493
+const R_FR = z.inter(ROUSSILLON, z.country('France'));
+const FR92 = z.noIslands(z.diff(z.country('France'), EMPIRE), [[9.1, 42.15]]);
+const FR93 = z.diff(FR92, R_FR);
+z.zone('france-1481', { family: 'france', name: 'Kingdom of France' }, z.diff(FR92, BRITTANY), { inside: { Paris: [2.35, 48.86], Marseille: [5.37, 43.3], Lyon: [4.83, 45.76], Perpignan: [2.9, 42.7] }, outside: { Nantes: [-1.55, 47.22], Nice: [7.27, 43.7], Chambéry: [5.92, 45.57], Ajaccio: [8.74, 41.92] } });
+z.zone('france-1492', { family: 'france', name: 'Kingdom of France' }, FR92, { inside: { Paris: [2.35, 48.86], Nantes: [-1.55, 47.22], Rennes: [-1.68, 48.11], Perpignan: [2.9, 42.7] }, outside: { Nice: [7.27, 43.7], Ajaccio: [8.74, 41.92] } });
+z.zone('france-1493', { family: 'france', name: 'Kingdom of France' }, FR93, { inside: { Paris: [2.35, 48.86], Nantes: [-1.55, 47.22], Rennes: [-1.68, 48.11] }, outside: { Nice: [7.27, 43.7], Perpignan: [2.9, 42.7], Ajaccio: [8.74, 41.92] } });
 
-// Castile and Aragon: the kingdoms of today with Roussillon, and Sicily, Sardinia and Malta
+// Castile and Aragon: the kingdoms of today, with Roussillon from September 1493, and Sicily, Sardinia and Malta
 const SP_WHY = 'the crowns of Ferdinand and Isabella, which no source of the story bounds: the kingdom of today with Roussillon and the Balearics';
 const PENINSULA = z.diff(z.region(z.est(`${SP_WHY}; the open sea round the peninsula, Africa left out, the coast cuts it`, [[-1.0, 44.0], [-9.8, 44.0], [-9.8, 37.0], [-7.4, 37.0], [-6.5, 36.5], [-5.6, 36.0], [-4.5, 36.3], [-2.0, 36.55], [-1.0, 37.3], [0.5, 38.3], [4.5, 39.2], [4.6, 40.1], [3.6, 42.9]]),
   z.est(`${SP_WHY}; a line inside France north of the Pyrenees: France cuts it, and it only closes the peninsula`, [[3.6, 42.9], [3.0, 43.2], [-1.0, 44.0]])), z.country('Portugal'), z.diff(z.country('France'), ROUSSILLON), z.country('Andorra'));
 const ISLES = z.region(z.est('the open sea round Sicily, Sardinia and Malta, the crown of Aragon\'s (the design; 030.3 has Kemal Reis strike the Balearics and Malta); the coasts cut it, Corsica, Calabria and Tunisia left out', [[7.9, 38.7], [8.0, 41.3], [9.9, 41.3], [10.0, 39.0], [12.2, 38.5], [15.0, 38.6], [15.62, 38.27], [15.45, 37.0], [15.2, 36.6], [14.7, 35.7], [14.2, 35.7], [12.2, 37.4], [7.9, 38.7]]));
 const SPAIN = z.union(PENINSULA, ISLES);
-const spIn = { Toledo: [-4.02, 39.86], Barcelona: [2.17, 41.39], Palermo: [13.36, 38.12], Cagliari: [9.11, 39.22], Palma: [2.65, 39.57], Valletta: [14.51, 35.9], Málaga: [-4.42, 36.72], Perpignan: [2.9, 42.7] };
-z.zone('spain-1481', { family: 'spain', name: 'Castile and Aragon' }, z.diff(SPAIN, GRANADA), { inside: spIn, outside: { Granada: [-3.6, 37.18], Lisbon: [-9.14, 38.72], Naples: [14.25, 40.85] } });
-z.zone('spain-1492', { family: 'spain', name: 'Spain' }, SPAIN, { inside: { ...spIn, Granada: [-3.6, 37.18] }, outside: { Lisbon: [-9.14, 38.72], Naples: [14.25, 40.85] } });
+const spIn = { Toledo: [-4.02, 39.86], Barcelona: [2.17, 41.39], Palermo: [13.36, 38.12], Cagliari: [9.11, 39.22], Palma: [2.65, 39.57], Valletta: [14.51, 35.9], Málaga: [-4.42, 36.72] };
+z.zone('spain-1481', { family: 'spain', name: 'Castile and Aragon' }, z.diff(SPAIN, GRANADA, R_FR), { inside: { ...spIn, Girona: [2.82, 41.98] }, outside: { Granada: [-3.6, 37.18], Lisbon: [-9.14, 38.72], Naples: [14.25, 40.85], Perpignan: [2.9, 42.7] } });
+// spain-1492 is shown only from 1494 (030, the pages of Charles VIII's Italian war), with Roussillon given back
+z.zone('spain-1492', { family: 'spain', name: 'Spain' }, SPAIN, { inside: { ...spIn, Granada: [-3.6, 37.18], Perpignan: [2.9, 42.7] }, outside: { Lisbon: [-9.14, 38.72], Naples: [14.25, 40.85] } });
 const ORAN = z.town('Oran, Spain\'s from 1509 (the design: the African towns taken by 1510)', [-0.64, 35.7], 12);
 const BEJAIA = z.town('Bejaia, Spain\'s from 1510 (the design: the African towns taken by 1510)', [5.08, 36.75], 12);
 const TRIPOLI = z.town('Tripoli in Africa, Spain\'s from 1510 (the design: the African towns taken by 1510)', [13.18, 32.89], 12);
-z.zone('spain-1504', { family: 'spain', name: 'Spain' }, z.union(SPAIN, NAPLES, ORAN, BEJAIA, TRIPOLI), { inside: { ...spIn, Granada: [-3.6, 37.18], Naples: [14.25, 40.85], Oran: [-0.64, 35.7], Tripoli: [13.18, 32.89] }, outside: { Lisbon: [-9.14, 38.72], Algiers: [3.06, 36.75], Tunis: [10.18, 36.8] } });
+z.zone('spain-1504', { family: 'spain', name: 'Spain' }, z.union(SPAIN, NAPLES, ORAN, BEJAIA, TRIPOLI), { inside: { ...spIn, Granada: [-3.6, 37.18], Perpignan: [2.9, 42.7], Naples: [14.25, 40.85], Oran: [-0.64, 35.7], Tripoli: [13.18, 32.89] }, outside: { Lisbon: [-9.14, 38.72], Algiers: [3.06, 36.75], Tunis: [10.18, 36.8] } });
 
 // Portugal: the kingdom within its lasting borders, the border of today with Castile
 const PORTUGAL = z.diff(z.region(z.est('the open sea off Portugal and a line inside Castile beyond the border of today, which is the kingdom\'s lasting border (the design); Castile cuts it', [[-10.5, 36.6], [-6.0, 36.6], [-6.0, 42.3], [-10.5, 42.3], [-10.5, 36.6]])), z.country('Spain'));

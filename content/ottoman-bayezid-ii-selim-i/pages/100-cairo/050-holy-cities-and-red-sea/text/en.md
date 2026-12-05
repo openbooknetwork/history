@@ -1,0 +1,9 @@
+With Tumanbay dead, Selim stays on in [Cairo](@cairo-1517-07), living mostly on an island in the river. His fleet, sent from Istanbul with guns and supplies, has been delayed and reaches [Alexandria](@alexandria-1517) only with difficulty. At the end of May Selim goes down to see it, tours the city, and is back in Cairo by 12 June.
+
+In July Abu Numayy, the son of Barakat, the Sharif of Mecca, who rules the holy city, comes to Cairo and hands Selim the keys of the Kaaba, in a silver basin by one account. Selim takes [Mecca](@mecca-1517) and [Medina](@medina-1517) under his protection, on 6 July by one dating. Mecca keeps the standing it had under the Mamluks, and the Friday prayer now names the sultan by their old title, servant of the two holy sanctuaries.
+
+@image kaaba-key
+
+The title brings a duty: the upkeep of the sheikhs and the poor of the holy cities now falls to the sultan, and Egypt's grain feeds them. Ibn Ji'an, the keeper of the Mamluk treasury, writes out all of Egypt's revenues for him on parchment. Venetian envoys pay him the tribute of 8,000 ducats for Cyprus that until now went to the Mamluk sultans. By one account Selim doubles the yearly gift his father sent to Mecca, and the pilgrim caravan carries 200,000 ducats in all, with grain and rice for both cities.
+
+The sea lanes come with Egypt too. Since the first years of the century Portuguese ships in the eastern seas have seized vessels sailing for [Jeddah](@jeddah-1517) and [Suez](@suez-1517) with goods and pilgrims. They have cut the eastern trade and the Mamluks' customs revenue, and threatened [Aden](@aden-1517), Jeddah and the holy cities themselves. The late sultan al-Ghawri has fortified Jeddah against them, and his fleet of 1513, built at Suez, has sailed there under Selman Reis. Now the defence of these waters is Selim's, and in 1517 he sends Selman Reis to defend Jeddah against a Portuguese fleet.

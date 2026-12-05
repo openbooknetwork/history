@@ -1,0 +1,41 @@
+# Written by content/ottoman-bayezid-ii-selim-i/.plans/chaldiran-1514.mjs. Change it there and run it again.
+title: "Chaldiran: the Janissaries"
+date: "23 August 1514"
+when: 1514-08-23
+zones: []
+routes: []
+sources:
+  - "Mustafa Çetin Varlık, \"Çaldıran Savaşı\", TDV İslâm Ansiklopedisi"
+  - "Joseph von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2"
+  - "Nicolae Iorga, Geschichte des osmanischen Reiches, vol. 2 (1909)"
+  - "Feridun Emecen, \"Selim I\", TDV İslâm Ansiklopedisi"
+  - "Tuna Kaan Taştan, \"A Record of the Battle of Chaldiran in Portuguese Governor Afonso de Albuquerque's Letter to King Manuel I\""
+  - "Masoumeh Ekhtiari Charoymaghi, \"Venedik ve Safevî Kaynaklarına Göre Çaldıran Savaşı\", ATAD"
+  - "Percy Sykes, A History of Persia, vol. 2 (1915)"
+  - "Charles Grey (ed.), A Narrative of Italian Travels in Persia (Hakluyt Society, 1873)"
+bbox: [44.29182, 39.032, 44.37281, 39.108]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: ottomans, path: [[44.31554, 39.06231], [44.31606, 39.06864]], width: 40, id: wagon-barrier, name: 'The Janissaries’ barrier of wagons and camels, opened'}
+    - {side: ottomans, path: [[44.31588, 39.07407], [44.31554, 39.07769]], width: 40, id: wagon-barrier, name: 'The Janissaries’ barrier of wagons and camels, opened'}
+  units:
+    - {side: ottomans, type: infantry, at: [44.30825, 39.04377], width: 1000, depth: 200, facing: 90, id: anatolian-azabs, name: 'Anatolian azabs of Hadım Sinan Pasha, behind the guns of the right'}
+    - {side: ottomans, type: artillery, at: [44.31149, 39.04377], width: 1000, depth: 220, facing: 90, id: right-guns, name: 'Guns of the right, chained together behind the azabs'}
+    - {side: ottomans, type: cavalry, at: [44.34215, 39.06457], width: 1200, depth: 300, facing: 90, id: anatolian-horse, name: 'Anatolian and Karaman horse under Hadım Sinan Pasha, masters of their side of the field'}
+    - {side: ottomans, type: infantry, at: [44.31357, 39.07], width: 1500, depth: 200, facing: 90, id: janissaries, name: 'Janissaries, the barrier opened, firing on the shah’s horse: seven volleys in one account'}
+    - {side: ottomans, type: cavalry, at: [44.30339, 39.08086], width: 1000, depth: 300, facing: 90, id: sultan-household, name: 'Fresh troops of the sultan’s household, sent to the broken left'}
+    - {side: ottomans, type: cavalry, at: [44.2976, 39.06729], width: 900, depth: 300, facing: 90, id: rumelian-horse, name: 'Rumelian horse, broken, at the sultan’s rear'}
+    - {side: ottomans, type: artillery, at: [44.31149, 39.09623], width: 1000, depth: 220, facing: 90, id: left-guns, name: 'Guns of the left, firing with the Janissaries'}
+    - {side: ottomans, type: infantry, at: [44.30281, 39.10166], width: 600, depth: 200, facing: 200, id: rumelian-azabs, name: 'Rumelian azabs, overrun'}
+    - {side: safavids, type: cavalry, at: [44.36703, 39.04377], width: 1000, depth: 300, facing: 270, id: ustajlu-wing, name: 'Safavid left, broken'}
+    - {side: safavids, type: infantry, at: [44.3624, 39.07271], width: 1000, depth: 300, facing: 270, id: safavid-centre, name: 'Safavid foot of Mir Abd al-Baqi, scattered'}
+    - {side: safavids, type: cavalry, at: [44.3624, 39.09352], width: 1300, depth: 400, facing: 90, id: shah-wing, name: 'Safavid right, broken by the muskets and the guns; the shah, wounded, flees for Tabriz'}
+  arrows:
+    - {side: ottomans, path: [[44.30628, 39.07271], [44.30454, 39.07724], [44.30397, 39.07995]], width: 100, id: household-to-the-left, name: Selim sends fresh troops to the broken left}
+    - {side: ottomans, path: [[44.31496, 39.07271], [44.31033, 39.07814], [44.3057, 39.08357]], width: 220, id: janissaries-fire, name: The Janissaries fire on the shah’s horse, style: fire}
+    - {side: ottomans, path: [[44.31033, 39.09443], [44.30686, 39.09171], [44.30454, 39.089]], width: 200, id: left-guns-fire, name: The guns of the left open fire, style: fire}
+    - {side: safavids, path: [[44.30165, 39.08719], [44.30917, 39.10347], [44.33694, 39.10347], [44.35893, 39.09533]], width: 160, id: shah-flight, name: The shah’s horse breaks and flees east, style: dashed}
+  clashes:
+    - {at: [44.30281, 39.08628], size: 260}
+markers: [chaldiran-the-janissaries-selim, chaldiran-the-janissaries-ismail, chaldiran-the-janissaries-camp]

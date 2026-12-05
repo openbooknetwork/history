@@ -1,0 +1,243 @@
+// Writes the page files, routes and markers of section 100, cairo. Run from the repo root:
+//   node content/ottoman-bayezid-ii-selim-i/.plans/pages100.mjs
+// Each page file it writes opens with a comment naming this script: change a page here and run it again, never by
+// hand. The plan is content/ottoman-bayezid-ii-selim-i/.plan/100-cairo/{pages,map}.yaml. The phase pages of
+// ridaniya-1517 (021-023) are the battle implementor's. The sources give the stations of each route and no road:
+// the comment over each says what the line follows between them.
+import fs from 'node:fs';
+import path from 'node:path';
+
+const STORY = 'content/ottoman-bayezid-ii-selim-i';
+const SEC = `${STORY}/pages/100-cairo`;
+const HEAD = '# Written by content/ottoman-bayezid-ii-selim-i/.plans/pages100.mjs. Change it there and run it again.\n';
+const q = s => JSON.stringify(s);
+
+// Places, by the coordinates of their articles; the zone generator's points (zones.mjs) where it has the place.
+const P = {
+  cairo: [31.24, 30.04], damascus: [36.3, 33.51], gaza: [34.46, 31.5], khanYunis: [34.306, 31.346],
+  jisrYaqub: [35.628, 33.009], tiberias: [35.53, 32.795], ramla: [34.866, 31.928], rafah: [34.245, 31.287],
+  arish: [33.8, 31.13], salihiyya: [31.98, 30.77], bilbeis: [31.567, 30.417], khanqa: [31.368, 30.21],
+  birkatAlHajj: [31.355, 30.135], ridaniya: [31.285, 30.07], muqattam: [31.29, 30.03],
+  bulaq: [31.23, 30.063], citadel: [31.26, 30.029], babZuwayla: [31.258, 30.043], giza: [31.21, 30.012],
+  alexandria: [29.92, 31.2], rosetta: [30.416, 31.404], roda: [31.228, 30.017], suez: [32.55, 29.967],
+  jeddah: [39.173, 21.543], mecca: [39.826, 21.423], medina: [39.611, 24.467], aden: [45.019, 12.786],
+  istanbul: [28.955, 41.013],
+};
+
+// The desert road of northern Sinai, south of the Bardawil lagoon: Qantara, Qatya and Bir al-Abd (no source names
+// them; the road the Ottoman army took in January 1517, Muir, claim 100.9, between Salihiyya and Arish).
+const SINAI_W_E = [[32.32, 30.85], [32.78, 30.98], [33.0, 31.01], [33.4, 31.04]];
+// Damascus to the coastal plain by the bridge of Jisr Ya'qub, the west shore of the lake of Tiberias, Lajjun and
+// Wadi Ara: the old road of Turan's stations (Sinan Pasha, December 1516).
+const SYRIA_N_S = [P.damascus, [36.0, 33.3], [35.82, 33.12], P.jisrYaqub, [35.56, 32.9], P.tiberias, [35.45, 32.7],
+  [35.18, 32.57], [35.0, 32.45], [34.95, 32.3], P.ramla, [34.65, 31.75]];
+
+const route = (name, color, coords, extra = {}) => ({ type: 'Feature',
+  properties: { name, style: 'solid', arrows: true, color, ...extra },
+  geometry: { type: 'LineString', coordinates: coords } });
+
+const pages = [
+  { dir: '010-tumanbay-and-gaza', id: 'tumanbay-and-gaza',
+    title: 'Tumanbay and the fight near Gaza', date: 'October – December 1516', when: '1516-12-21',
+    bbox: [30.6, 29.4, 37.0, 34.2], battle: 'gaza-1516',
+    zones: ['ottomans-1516c', 'mamluks-1516b', 'venice-1503', 'sharifate-1481', 'ramazan-1481', 'dulkadir-1481', 'knights-1481'],
+    routes: ['ghazali-1516-gaza', 'sinan-1516-gaza'],
+    routeFiles: {
+      // sourced: Turan's stations, Damascus, Jisr Ya'qub, the lake of Tiberias, Ramla, Gaza, and the meeting at Khan
+      // Yunis south-west of Gaza
+      'sinan-1516-gaza': route("Hadım Sinan Pasha's vanguard marches from Damascus by Gaza to Khan Yunis, December 1516", 'ottomans',
+        [...SYRIA_N_S, P.gaza, [34.4, 31.43], P.khanYunis]),
+      // reconstruction: the sources give Cairo and Khan Yunis only; the stations between are those of the desert road
+      // the Ottoman army takes the other way in January (Muir, claim 100.9)
+      'ghazali-1516-gaza': route("Janbirdi al-Ghazali's Mamluks march from Cairo across Sinai to Khan Yunis, end of October – December 1516", 'mamluks',
+        [P.cairo, P.khanqa, P.bilbeis, P.salihiyya, ...SINAI_W_E, P.arish, [34.0, 31.2], P.rafah, P.khanYunis]),
+    },
+    markers: {
+      'cairo-1516-10': { lnglat: P.cairo, icon: 'crown', color: 'mamluks', label: 'Cairo', rank: 2,
+        note: 'Tumanbay made sultan, 10 October 1516' },
+      'damascus-1516-12': { lnglat: P.damascus, icon: 'tent', color: 'ottomans', label: 'Damascus',
+        note: "Selim I's camp; Hadım Sinan Pasha leads the vanguard, 1516" },
+      'gaza-1516-12': { lnglat: P.gaza, icon: 'flame', color: 'ottomans', label: 'Gaza',
+        note: 'Its people rise on a false report and are massacred, 1516' },
+      'khan-yunis-1516': { lnglat: P.khanYunis, icon: 'landmark', color: 'ottomans', label: 'Khan Yunis',
+        note: 'The caravanserai where the fight is fought, 21 Dec. 1516' },
+    } },
+  { dir: '020-ridaniya', id: 'ridaniya',
+    title: 'Across Sinai to Ridaniya', date: 'January 1517', when: '1517-01',
+    bbox: [30.9, 29.7, 34.8, 31.8], battle: 'ridaniya-1517',
+    zones: ['ottomans-1516c', 'mamluks-1516b'],
+    routes: ['tumanbay-1517-ridaniya', 'selim-1517-sinai'],
+    routeFiles: {
+      // sourced: Muir's and Emecen's stations, Gaza, Arish, Salihiyya, Bilbeis, Khanqa, Birkat al-Hajj; between Gaza and
+      // Arish the coast road by Rafah, between Arish and Salihiyya the desert road south of the Bardawil lagoon
+      'selim-1517-sinai': route('Selim I marches from Gaza across Sinai to Birkat al-Hajj, January 1517', 'ottomans',
+        [P.gaza, [34.4, 31.43], P.khanYunis, P.rafah, [34.0, 31.2], P.arish, ...[...SINAI_W_E].reverse(), P.salihiyya,
+          P.bilbeis, P.khanqa, P.birkatAlHajj]),
+      // sourced: from the city out to the camp and the ditch at Ridaniya (Ibn Iyas)
+      'tumanbay-1517-ridaniya': route("Tumanbay's Mamluks march out of Cairo to the line at Ridaniya, January 1517", 'mamluks',
+        [P.cairo, [31.262, 30.055], P.ridaniya]),
+    },
+    markers: {
+      'gaza-1517-01': { lnglat: P.gaza, icon: 'flag', color: 'ottomans', label: 'Gaza',
+        note: 'Selim I joins his vanguard, 2 January 1517' },
+      'arish-1517': { lnglat: P.arish, icon: 'droplet', color: 'mamluks', label: 'Arish',
+        note: 'The army comes out of the desert short of water, 11 Jan 1517' },
+      'salihiyya-1517': { lnglat: P.salihiyya, icon: 'tent', color: 'mamluks', label: 'Salihiyya',
+        note: 'The Ottoman army reaches it, 16 January 1517' },
+      'birkat-al-hajj-1517': { lnglat: P.birkatAlHajj, icon: 'tent', color: 'mamluks', label: 'Birkat al-Hajj', rank: 1,
+        note: "Selim I's last camp and muster, 20 January 1517" },
+      'muqattam-1517': { lnglat: P.muqattam, icon: 'mountain', color: 'mamluks', label: 'Muqattam hills', rank: 1,
+        image: 'muqattam-hills',
+        note: "Tumanbay's ditch begins under them, January 1517" },
+      'cairo-1517-01': { lnglat: P.cairo, icon: 'shield', color: 'mamluks', label: 'Cairo', rank: 2,
+        note: 'Tumanbay digs his line outside the city, January 1517' },
+    } },
+  { dir: '030-cairo-streets', id: 'cairo-streets',
+    title: 'Three days in the streets of Cairo', date: 'January – February 1517', when: '1517-01-26',
+    bbox: [31.15, 29.97, 31.32, 30.10],
+    zones: ['ottomans-1517'],
+    routes: ['tumanbay-1517-cairo-flight'],
+    routeFiles: {
+      // sourced: Tumanbay crosses the Nile by boat to Giza (Muir, Kanat); the line leaves the streets by the south-west
+      // and crosses the river by Roda
+      'tumanbay-1517-cairo-flight': route('Tumanbay escapes from Cairo over the Nile to Giza, end of January 1517', 'mamluks',
+        [P.babZuwayla, [31.245, 30.035], [31.232, 30.025], [31.222, 30.018], P.giza]),
+    },
+    markers: {
+      'bulaq-1517': { lnglat: P.bulaq, icon: 'tent', color: 'ottomans', label: 'Bulaq',
+        note: "Selim I's camp; the Citadel's keys brought, January 1517" },
+      'citadel-of-cairo-1517-01': { lnglat: P.citadel, icon: 'castle', color: 'ottomans', label: 'Citadel of Cairo',
+        image: 'citadel-of-cairo',
+        note: 'Selim I comes up before it in the street fighting, Jan. 1517' },
+      'bab-zuwayla-1517-02': { lnglat: P.babZuwayla, icon: 'landmark', color: 'ottomans', label: 'Zuwayla gate',
+        note: 'Selim I rides through in state, February 1517' },
+      'giza-1517-01': { lnglat: P.giza, icon: 'sailboat', color: 'ottomans', label: 'Giza',
+        note: 'Tumanbay escapes over the Nile, end of January 1517' },
+    } },
+  { dir: '040-end-of-tumanbay', id: 'end-of-tumanbay',
+    title: 'The end of Tumanbay', date: 'February – April 1517', when: '1517-02',
+    bbox: [31.0, 29.85, 31.4, 30.15],
+    zones: ['ottomans-1517'],
+    routes: ['selim-1517-giza'],
+    routeFiles: {
+      // reconstruction: Emecen gives the crossing towards Giza and not its place; the route starts from the camp at
+      // Bulaq, where the page before puts Selim, crosses the Nile and runs south to Giza
+      'selim-1517-giza': route('Selim I crosses the Nile from Bulaq towards Giza, March 1517', 'ottomans',
+        [P.bulaq, [31.218, 30.05], [31.212, 30.03], P.giza]),
+    },
+    markers: {
+      'giza-1517-03': { lnglat: P.giza, icon: 'swords', color: 'ottomans', label: 'Giza',
+        image: 'giza-pyramids-early-view',
+        note: 'Tumanbay beaten near the Pyramids, end of March 1517' },
+      'citadel-of-cairo-1517-03': { lnglat: P.citadel, icon: 'skull', color: 'ottomans', label: 'Citadel of Cairo',
+        note: 'The Mamluk emirs held here are put to death, 1517' },
+      'bab-zuwayla-1517-04': { lnglat: P.babZuwayla, icon: 'landmark', color: 'ottomans', label: 'Zuwayla gate', rank: 2,
+        image: 'bab-zuwayla',
+        note: 'Tumanbay hanged here, 13 April 1517' },
+    } },
+  { dir: '050-holy-cities-and-red-sea', id: 'holy-cities-and-red-sea',
+    title: 'The holy cities and the Red Sea', date: 'May – July 1517', when: '1517-05',
+    bbox: [28.5, 11.8, 46.0, 31.8],
+    zones: ['ottomans-1517', 'sharifate-1481', 'venice-1503', 'knights-1481', 'ramazan-1481', 'dulkadir-1481', 'safavids-1516b'],
+    routes: ['selim-1517-alexandria'],
+    routeFiles: {
+      // sourced: Emecen's stations, Cairo, Alexandria, Rosetta, Roda; out by the west of the Delta and Damanhur, back
+      // by Rosetta and up the Rosetta branch of the Nile
+      'selim-1517-alexandria': route('Selim I rides from Cairo to Alexandria and back by Rosetta to Roda, May – June 1517', 'ottomans',
+        [P.cairo, [31.0, 30.35], [30.7, 30.7], [30.47, 31.04], [30.2, 31.15], P.alexandria, [30.1, 31.12], [30.33, 31.2],
+          P.rosetta, [30.55, 31.0], [30.85, 30.6], [31.1, 30.2], P.roda]),
+    },
+    markers: {
+      'alexandria-1517': { lnglat: P.alexandria, icon: 'anchor', color: 'ottomans', label: 'Alexandria',
+        note: 'Selim I sees his fleet, 28 May 1517' },
+      'cairo-1517-07': { lnglat: P.cairo, icon: 'key', color: 'ottomans', label: 'Cairo',
+        note: 'Abu Numayy brings the keys of the Kaaba, July 1517' },
+      'suez-1517': { lnglat: P.suez, icon: 'anchor', color: 'ottomans', label: 'Suez',
+        note: "The Red Sea fleet's yard, now the sultan's, 1517" },
+      'jeddah-1517': { lnglat: P.jeddah, icon: 'shield', color: 'sharifate', label: 'Jeddah',
+        image: 'jeddah-portuguese-view',
+        note: 'Selman Reis holds it against a Portuguese fleet, 1517' },
+      'mecca-1517': { lnglat: P.mecca, icon: 'moon-star', color: 'sharifate', label: 'Mecca',
+        note: "Its sharif accepts Selim I's protection, July 1517" },
+      'medina-1517': { lnglat: P.medina, icon: 'moon-star', color: 'sharifate', label: 'Medina',
+        note: "Under Selim I's protection with Mecca, July 1517" },
+      'aden-1517': { lnglat: P.aden, icon: 'ship', label: 'Aden',
+        note: 'Threatened by Portuguese fleets at the Red Sea mouth, 1517' },
+    } },
+  { dir: '060-leaving-egypt', id: 'leaving-egypt',
+    title: "The caliph, Khayr Bey and Piri Reis's map", date: '1517', when: '1517-09',
+    bbox: [27.5, 29.5, 37.5, 41.8],
+    zones: ['ottomans-1517', 'venice-1503', 'knights-1481', 'ramazan-1481', 'dulkadir-1481', 'safavids-1516b', 'sharifate-1481'],
+    routes: ['caliph-1517-istanbul', 'selim-1517-return'],
+    routeFiles: {
+      // reconstruction: Emecen sends the caliph by sea with the fleet, and the fleet lay at Alexandria (claim 100.45);
+      // down the Delta to Alexandria, then the sea lane west of Rhodes, through the Aegean between the islands, the
+      // Dardanelles and the Sea of Marmara, none of which a source gives
+      'caliph-1517-istanbul': route('The caliph al-Mutawakkil is carried from Cairo to Alexandria and with the fleet to Istanbul, 1517', 'caliphate',
+        [P.cairo, [31.0, 30.35], [30.7, 30.7], [30.47, 31.04], [30.2, 31.15], P.alexandria, [29.9, 31.35], [28.6, 33.5],
+          [27.5, 35.85], [26.95, 36.5], [26.5, 37.3], [26.47, 37.65], [26.3, 38.15], [26.2, 38.3], [26.25, 38.55], [25.75, 38.95],
+          [25.8, 39.6], [26.05, 40.0], [26.25, 40.06], [26.38, 40.125], [26.39, 40.15], [26.392, 40.172], [26.397, 40.186], [26.42, 40.205], [26.48, 40.23],
+          [26.55, 40.3], [26.75, 40.45], [27.4, 40.65], [28.4, 40.9], [28.85, 40.95], [28.95, 40.998], P.istanbul]),
+      // sourced: Emecen's stations, Cairo, Gaza, Damascus; the desert road across Sinai, then north by the coastal
+      // plain and the bridge of Jisr Ya'qub, as Sinan Pasha's march of December 1516 the other way
+      'selim-1517-return': route('Selim I marches from Cairo by Gaza to Damascus, September – October 1517', 'ottomans',
+        [P.cairo, P.khanqa, P.bilbeis, P.salihiyya, ...SINAI_W_E, P.arish, [34.0, 31.2], P.rafah, P.khanYunis, [34.4, 31.43],
+          P.gaza, ...[...SYRIA_N_S].reverse()]),
+    },
+    markers: {
+      'cairo-1517-09': { lnglat: P.cairo, icon: 'scroll', color: 'ottomans', label: 'Cairo',
+        image: 'khayr-bey-complex',
+        note: 'Khayr Bey made governor; Selim I leaves, September 1517' },
+      'alexandria-1517-06': { lnglat: P.alexandria, icon: 'ship', color: 'ottomans', label: 'Alexandria',
+        note: 'The fleet sails for Istanbul with the spoil, 1517' },
+      'istanbul-1517': { lnglat: P.istanbul, icon: 'landmark', color: 'ottomans', label: 'Istanbul',
+        note: 'The caliph al-Mutawakkil is brought here, 1517' },
+      'damascus-1517-10': { lnglat: P.damascus, icon: 'flag', color: 'ottomans', label: 'Damascus',
+        note: 'Selim I arrives from Gaza, 7 October 1517' },
+    } },
+];
+
+// The sources of each page are the plan's (text.yaml, each page's `sources`).
+const plan = fs.readFileSync(`${STORY}/.plan/100-cairo/text.yaml`, 'utf8');
+const planSources = id => {
+  const at = plan.indexOf(`\n  ${id}:\n`);
+  if (at < 0) throw new Error('no page ' + id);
+  const rest = plan.slice(at + 1);
+  const next = rest.slice(1).search(/\n  [a-z][a-z-]*:\n/);
+  const block = next < 0 ? rest : rest.slice(0, next + 1);
+  const m = block.match(/\n    sources:\n((?:      - .*\n)+)/);
+  if (!m) throw new Error('no sources for ' + id);
+  return m[1].split('\n').filter(Boolean).map(l => JSON.parse(l.replace(/^ {6}- /, '')));
+};
+
+const list = a => '[' + a.map(x => Array.isArray(x) ? list(x) : x).join(', ') + ']';
+const yamlMarker = (id, m) => {
+  let s = `${id}:\n  lnglat: [${m.lnglat.join(', ')}]\n  icon: ${m.icon}\n`;
+  if (m.color) s += `  color: ${m.color}\n`;
+  if (m.image) s += `  image: ${m.image}\n`;
+  s += `  label: ${q(m.label)}\n  note: ${q(m.note)}\n`;
+  if (m.rank) s += `  rank: ${m.rank}\n`;
+  return s;
+};
+
+fs.mkdirSync(SEC, { recursive: true });
+fs.writeFileSync(path.join(SEC, 'group.yaml'), HEAD + 'title: "Cairo"\n');
+for (const p of pages) {
+  const dir = path.join(SEC, p.dir);
+  fs.mkdirSync(path.join(dir, 'routes'), { recursive: true });
+  let y = HEAD + `title: ${q(p.title)}\ndate: ${q(p.date)}\nwhen: ${p.when}\nbbox: [${p.bbox.join(', ')}]\n` +
+    `zones: ${list(p.zones)}\nroutes: ${list(p.routes)}\nmarkers: ${list(Object.keys(p.markers))}\n`;
+  if (p.battle) y += `battle: ${p.battle}\n`;
+  // A reviewer may fill the sources in page.yaml: a rerun keeps the lines already there.
+  const file = path.join(dir, 'page.yaml');
+  const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+  const kept = old.match(/^sources:\n(?:  - .*\n)+/m);
+  y += kept ? kept[0] : 'sources:\n' + planSources(p.id).map(s => `  - ${q(s)}\n`).join('');
+  fs.writeFileSync(file, y);
+  fs.writeFileSync(path.join(dir, 'markers.yaml'),
+    HEAD + Object.entries(p.markers).map(([id, m]) => yamlMarker(id, m)).join(''));
+  for (const [id, f] of Object.entries(p.routeFiles)) {
+    fs.writeFileSync(path.join(dir, 'routes', id + '.geojson'), JSON.stringify(f) + '\n');
+  }
+}
+console.log('section 100: wrote', pages.length, 'pages');

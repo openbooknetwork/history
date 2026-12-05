@@ -1,0 +1,42 @@
+# Written by content/ottoman-bayezid-ii-selim-i/.plans/ridaniya-1517.mjs. Change it there and run it again.
+title: "Ridaniya: the rout"
+date: "22 January 1517"
+when: 1517-01-22
+zones: []
+routes: []
+sources:
+  - "F. Emecen, 'Ridâniye Savaşı', TDV İslâm Ansiklopedisi, 2008"
+  - "Ibn Iyas, An Account of the Ottoman Conquest of Egypt, tr. W. H. Salmon, 1921"
+  - "W. Muir, The Mameluke or Slave Dynasty of Egypt, 1896"
+  - "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2, 1828"
+  - "E. S. Creasy, History of the Ottoman Turks, 1878"
+bbox: [31.24743, 30.04046, 31.33347, 30.12418]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[31.22276, 30], [31.22088, 30.00776], [31.2374, 30.11461], [31.23691, 30.12385]], width: 500, id: nile, name: The Nile}
+  works:
+    - {side: mamluks, path: [[31.30026, 30.06185], [31.2934, 30.07553], [31.286, 30.0885], [31.2786, 30.10147], [31.27174, 30.11515]], width: 40, style: trench, id: ditch, name: 'Tumanbay''s ditch, with its shields and wooden screens, from Jebel Ahmar to the fields of Matariyya'}
+  units:
+    - {side: mamluks, type: artillery, at: [31.28506, 30.08812], width: 5600, depth: 220, facing: 65, id: mamluk-guns, name: 'Mamluk guns along the ditch, taken by the Ottomans', count: 14}
+    - {side: mamluks, type: camp, at: [31.27715, 30.07293], width: 500, depth: 500, facing: 65, id: mamluk-camp, name: 'Tumanbay''s camp at Ridaniya, with his guns, shields and wagons, taken'}
+    - {side: mamluks, type: cavalry, at: [31.26567, 30.07725], width: 1000, depth: 260, facing: 245, id: mamluk-right, name: 'Mamluk horse of the right, fleeing up the Nile'}
+    - {side: mamluks, type: cavalry, at: [31.25931, 30.08914], width: 900, depth: 260, facing: 245, id: mamluk-left, name: 'Mamluk horse of the left, fleeing up the Nile'}
+    - {side: mamluks, type: knights, at: [31.27555, 30.0588], width: 300, depth: 260, facing: 245, id: tumanbay, name: 'Tumanbay with a handful of emirs, withdrawing towards Cairo'}
+    - {side: ottomans, type: handguns, at: [31.27978, 30.06801], width: 400, depth: 260, facing: 335, id: flank-column, name: 'Ottoman infantry come down from Jebel Ahmar, in the Mamluk camp'}
+    - {side: ottomans, type: handguns, at: [31.28293, 30.08525], width: 500, depth: 260, facing: 245, id: janissaries, name: The Janissaries on the line of the Mamluk guns}
+    - {side: ottomans, type: cavalry, at: [31.31469, 30.07021], width: 900, depth: 260, facing: 225, id: rumeli, name: The army of Rumelia under Küçük Sinan Pasha}
+    - {side: ottomans, type: cavalry, at: [31.30187, 30.08796], width: 300, depth: 260, facing: 335, id: yunus, name: Yunus Pasha}
+    - {side: ottomans, type: artillery, at: [31.30441, 30.083], width: 450, depth: 220, facing: 225, id: ottoman-guns, name: Ottoman guns, count: 5}
+    - {side: ottomans, type: cavalry, at: [31.30714, 30.0886], width: 500, depth: 260, facing: 225, id: selim, name: 'Selim I with the household troops, holding the field'}
+    - {side: ottomans, type: cavalry, at: [31.2994, 30.10093], width: 600, depth: 260, facing: 225, id: vassals, name: 'Troops of Dulkadir and Adana under Şehsuvaroğlu Ali Bey, Mahmud Bey Ramazanoğlu and Ferruhşad Bey'}
+    - {side: ottomans, type: cavalry, at: [31.29178, 30.10981], width: 900, depth: 260, facing: 225, id: anatolia, name: The Anatolian troops under Mustafa Pasha}
+  arrows:
+    - {side: ottomans, path: [[31.29919, 30.05743], [31.28646, 30.05874], [31.28066, 30.06637]], width: 120, id: flank-column-descent, name: The column comes down from Jebel Ahmar on Tumanbay's camp}
+    - {side: mamluks, path: [[31.29797, 30.07041], [31.28104, 30.0785], [31.26731, 30.07741]], width: 130, id: mamluk-right-flight, name: The Mamluk right flees up the Nile, style: dashed}
+    - {side: mamluks, path: [[31.2928, 30.08328], [31.27546, 30.0932], [31.26072, 30.08971]], width: 130, id: mamluk-left-flight, name: The Mamluk left flees up the Nile, style: dashed}
+    - {side: mamluks, path: [[31.29757, 30.08721], [31.28694, 30.0814], [31.27646, 30.06566], [31.27652, 30.06019]], width: 90, id: tumanbay-withdrawal, name: Tumanbay folds up the royal standard and withdraws towards Cairo, style: dashed}
+    - {side: ottomans, path: [[31.30218, 30.0786], [31.29324, 30.08246], [31.28446, 30.08538]], width: 110, id: janissaries-cross, name: The Janissaries cross the ditch}
+  clashes:
+    - {at: [31.27882, 30.06981], size: 200}
+markers: [ridaniya-the-rout-jebel-ahmar, ridaniya-the-rout-camp, ridaniya-the-rout-tumanbay, ridaniya-the-rout-selim]

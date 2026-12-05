@@ -1,0 +1,18 @@
+# Zones that take the outline of a shared zone or of another zone of this story, under their own name. Written by
+# hand beside content/ottoman-bayezid-ii-selim-i/.plans/zones.mjs, which draws the zones they name.
+#
+# The shared zones of the map design. ottomans-1481 is the shared zone itself and needs no entry.
+dulkadir-1481: { zone: dulkadir-1451, name: "Beylik of Dulkadir" }
+knights-1481: { zone: knights-1421, name: "Knights of Saint John" }
+ragusa-1481: { zone: ragusa-1451, name: "Republic of Ragusa" }
+# Stages. A zone is cut once for the whole story by every zone of a lower priority number that shares any page with
+# it, so a state that only loses land to such a zone keeps one outline, and each stage is an entry that shares its
+# pages with the zone that takes the land:
+mamluks-1516: { zone: mamluks-1481, name: "Mamluk Sultanate" }                    # with ottomans-1516b: Aleppo and the north gone
+mamluks-1516b: { zone: mamluks-1481, name: "Mamluk Sultanate" }                   # with ottomans-1516c: Egypt and Sinai left
+safavids-1515: { zone: safavids-1508, name: "Safavid Iran of Shah Ismail" }       # with ottomans-1515: Erzincan, Bayburt and Kemah gone
+safavids-1516: { zone: safavids-1508, name: "Safavid Iran of Shah Ismail" }       # with ottomans-1516 and kurdish-beys-1516: Amid, Mardin and the beys' lands gone
+safavids-1516b: { zone: safavids-1508, name: "Safavid Iran of Shah Ismail" }      # with ottomans-1516b, -1516c, -1517: Urfa, Harput and Mosul gone too
+aq-qoyunlu-1503: { zone: aq-qoyunlu-1481, name: "Aq Qoyunlu" }                    # with safavids-1503: Diyarbekir and Arab Iraq left
+moldavia-1484: { zone: moldavia-1481, name: "Principality of Moldavia" }          # with ottomans-1484 and -1503: Kilia, Akkerman and the Budjak gone
+hafsids-1519: { zone: hafsids-1492, name: "Hafsid kingdom of Tunis" }             # with spain-1504 and algiers-1519: Bejaia and Tripoli gone

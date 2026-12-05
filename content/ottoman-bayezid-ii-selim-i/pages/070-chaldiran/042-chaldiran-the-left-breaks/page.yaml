@@ -1,0 +1,39 @@
+# Written by content/ottoman-bayezid-ii-selim-i/.plans/chaldiran-1514.mjs. Change it there and run it again.
+title: "Chaldiran: the left breaks"
+date: "23 August 1514"
+when: 1514-08-23
+zones: []
+routes: []
+sources:
+  - "Mustafa Çetin Varlık, \"Çaldıran Savaşı\", TDV İslâm Ansiklopedisi"
+  - "Joseph von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2"
+  - "Nicolae Iorga, Geschichte des osmanischen Reiches, vol. 2 (1909)"
+  - "Masoumeh Ekhtiari Charoymaghi, \"Venedik ve Safevî Kaynaklarına Göre Çaldıran Savaşı\", ATAD"
+  - "Percy Sykes, A History of Persia, vol. 2 (1915)"
+bbox: [44.29182, 39.032, 44.37281, 39.108]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: ottomans, path: [[44.31554, 39.06231], [44.31612, 39.07], [44.31554, 39.07769]], width: 40, id: wagon-barrier, name: The Janissaries’ barrier of wagons and camels}
+  units:
+    - {side: ottomans, type: infantry, at: [44.30825, 39.04377], width: 1000, depth: 200, facing: 90, id: anatolian-azabs, name: 'Anatolian azabs of Hadım Sinan Pasha, behind the guns of the right'}
+    - {side: ottomans, type: artillery, at: [44.31149, 39.04377], width: 1000, depth: 220, facing: 90, id: right-guns, name: 'Guns of the right, chained together behind the azabs'}
+    - {side: ottomans, type: cavalry, at: [44.34215, 39.06457], width: 1200, depth: 300, facing: 90, id: anatolian-horse, name: 'Anatolian and Karaman horse under Hadım Sinan Pasha, scattering the Safavid foot'}
+    - {side: ottomans, type: infantry, at: [44.31357, 39.07], width: 1500, depth: 200, facing: 90, id: janissaries, name: 'Janissaries with their muskets, behind the barrier; 10,000 to 15,000, or only 2,000 to 4,000, by the account'}
+    - {side: ottomans, type: cavalry, at: [44.3057, 39.07], width: 1000, depth: 300, facing: 90, id: sultan-household, name: 'Selim I with his household troops, the shah’s horse at his rear'}
+    - {side: ottomans, type: cavalry, at: [44.29818, 39.07362], width: 900, depth: 300, facing: 90, id: rumelian-horse, name: 'Rumelian horse, broken when Hasan Pasha falls, driven back on the sultan’s rear'}
+    - {side: ottomans, type: artillery, at: [44.31149, 39.09623], width: 1000, depth: 220, facing: 90, id: left-guns, name: 'Guns of the left, masked by their own azabs: they do little harm'}
+    - {side: ottomans, type: infantry, at: [44.30281, 39.10166], width: 600, depth: 200, facing: 200, id: rumelian-azabs, name: 'Rumelian azabs of Hasan Pasha, overrun before they can clear the guns'}
+    - {side: safavids, type: cavalry, at: [44.36471, 39.04377], width: 1000, depth: 300, facing: 270, id: ustajlu-wing, name: 'Safavid left, broken, its commander dead'}
+    - {side: safavids, type: infantry, at: [44.36008, 39.07271], width: 1000, depth: 300, facing: 270, id: safavid-centre, name: 'Safavid foot of Mir Abd al-Baqi, scattered'}
+    - {side: safavids, type: cavalry, at: [44.30165, 39.08719], width: 1300, depth: 400, facing: 225, id: shah-wing, name: 'Safavid right with Shah Ismail, by most accounts, through the Ottoman left and at the sultan’s rear'}
+  arrows:
+    - {side: safavids, path: [[44.32074, 39.09623], [44.3138, 39.10347], [44.30454, 39.09895], [44.30165, 39.09171]], width: 160, id: shah-overruns, name: The shah’s horse overruns the Rumelian azabs and rides round behind the guns}
+    - {side: ottomans, path: [[44.31033, 39.08538], [44.30397, 39.08086], [44.29992, 39.07543]], width: 90, id: rumelian-horse-back, name: The Rumelian horse is driven back on the sultan’s rear, style: dashed}
+    - {side: ottomans, path: [[44.31322, 39.09804], [44.30802, 39.10076], [44.30454, 39.10121]], width: 70, id: rumelian-azabs-flight, name: The Rumelian azabs are cut up and scatter, style: dashed}
+    - {side: ottomans, path: [[44.3057, 39.04919], [44.3219, 39.051], [44.33694, 39.06005], [44.33983, 39.06367]], width: 120, id: anatolian-horse-attack, name: Sinan Pasha’s horse rides on against the Safavid centre}
+    - {side: safavids, path: [[44.34967, 39.07], [44.3543, 39.07136], [44.35777, 39.07271]], width: 80, id: safavid-centre-flight, name: The Safavid foot scatters, style: dashed}
+  clashes:
+    - {at: [44.29934, 39.07995], size: 240}
+    - {at: [44.34446, 39.06819], size: 240}
+markers: [chaldiran-the-left-breaks-selim, chaldiran-the-left-breaks-sinan, chaldiran-the-left-breaks-hasan, chaldiran-the-left-breaks-ismail, chaldiran-the-left-breaks-abd-al-baqi]

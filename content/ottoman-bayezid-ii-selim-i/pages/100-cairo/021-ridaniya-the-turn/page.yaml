@@ -1,0 +1,42 @@
+# Written by content/ottoman-bayezid-ii-selim-i/.plans/ridaniya-1517.mjs. Change it there and run it again.
+title: "Ridaniya: the march around the guns"
+date: "Morning, 22 January 1517"
+when: 1517-01-22
+zones: []
+routes: []
+sources:
+  - "F. Emecen, 'Ridâniye Savaşı', TDV İslâm Ansiklopedisi, 2008"
+  - "Ibn Iyas, An Account of the Ottoman Conquest of Egypt, tr. W. H. Salmon, 1921"
+  - "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2, 1828"
+  - "W. Muir, The Mameluke or Slave Dynasty of Egypt, 1896"
+  - "C. Kanat, 'Tomanbay', TDV İslâm Ansiklopedisi, 2012"
+bbox: [31.24743, 30.04046, 31.33347, 30.12418]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[31.22276, 30], [31.22088, 30.00776], [31.2374, 30.11461], [31.23691, 30.12385]], width: 500, id: nile, name: The Nile}
+  works:
+    - {side: mamluks, path: [[31.30026, 30.06185], [31.2934, 30.07553], [31.286, 30.0885], [31.2786, 30.10147], [31.27174, 30.11515]], width: 40, style: trench, id: ditch, name: 'Tumanbay''s ditch, with its shields and wooden screens, from Jebel Ahmar to the fields of Matariyya'}
+  units:
+    - {side: mamluks, type: artillery, at: [31.28506, 30.08812], width: 5600, depth: 220, facing: 65, id: mamluk-guns, name: 'Mamluk guns from Alexandria and the Citadel, behind the ditch and its shields, some heavy ones buried in the sand; 200 in some Ottoman sources, a figure in doubt', count: 14}
+    - {side: mamluks, type: camp, at: [31.27715, 30.07293], width: 500, depth: 500, facing: 65, id: mamluk-camp, name: Tumanbay's camp at Ridaniya}
+    - {side: mamluks, type: irregular, at: [31.2828, 30.0872], width: 2000, depth: 220, facing: 65, id: camel-train, name: 'About a thousand camel loads of forage, with white and red banners, behind the guns'}
+    - {side: mamluks, type: cavalry, at: [31.28734, 30.07208], width: 2600, depth: 260, facing: 65, id: mamluk-right, name: 'Mamluk horse of the right, by Jebel Ahmar'}
+    - {side: mamluks, type: cavalry, at: [31.27725, 30.08345], width: 900, depth: 260, facing: 65, id: mamluk-vanguard, name: 'The Mamluk vanguard, back behind the ditch'}
+    - {side: mamluks, type: knights, at: [31.27769, 30.09011], width: 700, depth: 260, facing: 65, id: tumanbay, name: 'Tumanbay''s armoured squadron, with Alan Bay and Kurt Bay'}
+    - {side: mamluks, type: cavalry, at: [31.27089, 30.10282], width: 2000, depth: 260, facing: 65, id: mamluk-left, name: 'Mamluk horse of the left, towards the fields of Matariyya'}
+    - {side: ottomans, type: handguns, at: [31.29722, 30.05363], width: 500, depth: 260, facing: 335, id: flank-column, name: 'Ottoman infantry with light guns and muskets, come around by Jebel Ahmar onto the Mamluk flank'}
+    - {side: ottomans, type: cavalry, at: [31.31469, 30.07021], width: 900, depth: 260, facing: 200, id: rumeli, name: 'The army of Rumelia under Küçük Sinan Pasha, on the Ottoman left'}
+    - {side: ottomans, type: cavalry, at: [31.31096, 30.07718], width: 600, depth: 260, facing: 200, id: yunus, name: 'Yunus Pasha, at the left of the centre'}
+    - {side: ottomans, type: handguns, at: [31.30905, 30.08289], width: 500, depth: 260, facing: 200, id: janissaries, name: 'The Janissary musketeers under their agha, Ayas Agha, on the sultan’s left'}
+    - {side: ottomans, type: artillery, at: [31.30419, 30.08341], width: 450, depth: 220, facing: 200, id: ottoman-guns, name: 'Ottoman guns, going with the infantry', count: 5}
+    - {side: ottomans, type: cavalry, at: [31.30645, 30.08882], width: 500, depth: 260, facing: 200, id: selim, name: 'Selim I with the household troops, in the centre'}
+    - {side: ottomans, type: cavalry, at: [31.30312, 30.09396], width: 600, depth: 260, facing: 200, id: sinan, name: 'The grand vizier Hadım Sinan Pasha, on the sultan’s right'}
+    - {side: ottomans, type: cavalry, at: [31.29961, 30.10052], width: 600, depth: 260, facing: 200, id: vassals, name: 'Troops of Dulkadir and Adana under Şehsuvaroğlu Ali Bey, Mahmud Bey Ramazanoğlu and Ferruhşad Bey'}
+    - {side: ottomans, type: cavalry, at: [31.29178, 30.10981], width: 900, depth: 260, facing: 245, id: anatolia, name: 'The Anatolian troops under Mustafa Pasha, on the Ottoman right'}
+  arrows:
+    - {side: mamluks, path: [[31.29748, 30.09167], [31.2913, 30.08716], [31.27866, 30.08402]], width: 110, id: mamluk-vanguard-sortie, name: 'The Mamluk vanguard rides out to draw the Ottomans onto the guns, then falls back', style: dashed}
+    - {side: ottomans, path: [[31.32684, 30.1021], [31.31404, 30.0939], [31.31375, 30.0848], [31.31676, 30.07704]], width: 140, id: ottoman-turn, name: 'The Ottoman left and centre advance in order and, short of gun range, turn towards the Muqattam hills'}
+    - {side: ottomans, path: [[31.31624, 30.11975], [31.30495, 30.11517], [31.29366, 30.11058]], width: 120, id: anatolia-advance, name: The Ottoman right comes on towards the line}
+    - {side: ottomans, path: [[31.33367, 30.08291], [31.32852, 30.06685], [31.31399, 30.05546], [31.29903, 30.05237]], width: 110, id: flank-column-march, name: 'An Ottoman column goes around by Jebel Ahmar, outside the reach of the hidden guns'}
+markers: [ridaniya-the-turn-jebel-ahmar, ridaniya-the-turn-kucuk-sinan, ridaniya-the-turn-selim, ridaniya-the-turn-mustafa, ridaniya-the-turn-vassals, ridaniya-the-turn-tumanbay]

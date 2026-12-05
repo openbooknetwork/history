@@ -1,0 +1,41 @@
+# Written by content/ottoman-bayezid-ii-selim-i/.plans/chaldiran-1514.mjs. Change it there and run it again.
+title: "Chaldiran: the two charges"
+date: "23 August 1514"
+when: 1514-08-23
+zones: []
+routes: []
+sources:
+  - "Mustafa Çetin Varlık, \"Çaldıran Savaşı\", TDV İslâm Ansiklopedisi"
+  - "Joseph von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2"
+  - "Nicolae Iorga, Geschichte des osmanischen Reiches, vol. 2 (1909)"
+  - "Şerafettin Turan, \"Hadım Sinan Paşa\", TDV İslâm Ansiklopedisi"
+  - "Tuna Kaan Taştan, \"A Record of the Battle of Chaldiran in Portuguese Governor Afonso de Albuquerque's Letter to King Manuel I\""
+  - "Masoumeh Ekhtiari Charoymaghi, \"Venedik ve Safevî Kaynaklarına Göre Çaldıran Savaşı\", ATAD"
+  - "Percy Sykes, A History of Persia, vol. 2 (1915)"
+bbox: [44.29182, 39.032, 44.37281, 39.108]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: ottomans, path: [[44.31554, 39.06231], [44.31612, 39.07], [44.31554, 39.07769]], width: 40, id: wagon-barrier, name: The Janissaries’ barrier of wagons and camels}
+  units:
+    - {side: ottomans, type: infantry, at: [44.30825, 39.04377], width: 1000, depth: 200, facing: 90, id: anatolian-azabs, name: 'Anatolian azabs of Hadım Sinan Pasha, 10,000: they fall back over the chains behind the guns'}
+    - {side: ottomans, type: artillery, at: [44.31149, 39.04377], width: 1000, depth: 220, facing: 90, id: right-guns, name: 'Guns of the right, chained together behind the azabs'}
+    - {side: ottomans, type: cavalry, at: [44.30339, 39.04965], width: 1200, depth: 300, facing: 90, id: anatolian-horse, name: 'Anatolian and Karaman horse under Hadım Sinan Pasha and Zeynel Pasha, drawn back behind the guns'}
+    - {side: ottomans, type: infantry, at: [44.31357, 39.07], width: 1500, depth: 200, facing: 90, id: janissaries, name: 'Janissaries with their muskets, behind the barrier; 10,000 to 15,000, or only 2,000 to 4,000, by the account'}
+    - {side: ottomans, type: cavalry, at: [44.3057, 39.07], width: 1000, depth: 300, facing: 90, id: sultan-household, name: 'Selim I with his household troops and the viziers Hersekzade Ahmed, Dukakinzade Ahmed and Mustafa Pasha'}
+    - {side: ottomans, type: cavalry, at: [44.31207, 39.08538], width: 1200, depth: 300, facing: 90, id: rumelian-horse, name: 'Rumelian horse under Hasan Pasha, beylerbey of Rumelia'}
+    - {side: ottomans, type: artillery, at: [44.31149, 39.09623], width: 1000, depth: 220, facing: 90, id: left-guns, name: 'Guns of the left, chained together behind the azabs'}
+    - {side: ottomans, type: infantry, at: [44.31496, 39.09623], width: 1000, depth: 200, facing: 90, id: rumelian-azabs, name: 'Rumelian azabs of Hasan Pasha, 8,000, in front of the guns'}
+    - {side: safavids, type: cavalry, at: [44.31785, 39.04557], width: 1500, depth: 400, facing: 270, id: ustajlu-wing, name: 'Safavid left under Muhammad Khan Ustajlu, shattered by the guns'}
+    - {side: safavids, type: infantry, at: [44.34851, 39.07], width: 1400, depth: 300, facing: 270, id: safavid-centre, name: Safavid centre under Mir Abd al-Baqi and Seyyid Haydar}
+    - {side: safavids, type: cavalry, at: [44.31901, 39.09578], width: 1500, depth: 400, facing: 270, id: shah-wing, name: 'Safavid right with Shah Ismail, by most accounts, charging the Ottoman left'}
+  arrows:
+    - {side: safavids, path: [[44.35661, 39.04919], [44.33926, 39.04738], [44.32074, 39.04557]], width: 160, id: ustajlu-charge, name: Muhammad Khan Ustajlu charges the Anatolian and Karaman troops}
+    - {side: safavids, path: [[44.35661, 39.09081], [44.33926, 39.09352], [44.3219, 39.09578]], width: 160, id: shah-charge, name: The shah’s wing charges the Ottoman left at the same moment}
+    - {side: ottomans, path: [[44.31554, 39.04015], [44.31149, 39.03788], [44.30825, 39.04015]], width: 80, id: anatolian-azabs-back, name: The Anatolian azabs fall back behind the guns and jump in over the chains, style: dashed}
+    - {side: ottomans, path: [[44.31264, 39.05417], [44.30744, 39.05462], [44.30454, 39.05281]], width: 80, id: anatolian-horse-back, name: Sinan Pasha’s horse falls back with them, style: dashed}
+    - {side: ottomans, path: [[44.31264, 39.04377], [44.31554, 39.04467]], width: 200, id: right-guns-fire, name: The guns of the right open fire all together, style: fire}
+  clashes:
+    - {at: [44.31403, 39.04377], size: 260}
+    - {at: [44.3164, 39.09623], size: 240}
+markers: [chaldiran-the-charges-selim, chaldiran-the-charges-sinan, chaldiran-the-charges-hasan, chaldiran-the-charges-ustajlu, chaldiran-the-charges-ismail, chaldiran-the-charges-abd-al-baqi]

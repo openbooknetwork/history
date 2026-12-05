@@ -2,7 +2,7 @@ Bayezid II meets the shah's rise with vigilance, not war. Kizilbash from Anatoli
 
 Some time before, in years no record fixes, he has moved Kizilbash out of Teke, the country round Antalya, and out of the lands round Burdur. He has settled them as colonists in the towns just taken from Venice in the Morea: [Methoni](@modon-1503), then called Modon, and [Koroni](@coron-1503), then Coron. By one account he has sent them to [Nafpaktos](@lepanto-1503), then Lepanto, as well.
 
-@image methoni-castle
+@image methoni-castle-1503
 
 Ismail has sent an envoy to the sultan to ask that his followers be free to leave Anatolia, and Bayezid has refused, saying that their wish has no pious ground. Men on the empire's borders to the south and east keep a lookout for Kizilbash on the move, and the leaders who are caught are punished.
 

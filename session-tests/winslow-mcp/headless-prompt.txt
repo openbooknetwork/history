@@ -1,0 +1,13 @@
+This is a test of the Winslow MCP connection. Do exactly these steps, in order, and nothing else. Write no file.
+
+1. Call the tool mcp__winslow__roster with session_id "SESSION". Note whether it answered, and how many tasks it gave.
+2. Run this command with Bash: session-tests/winslow-mcp/keep-server.sh restart
+3. Run this command with Bash: sleep 20 && session-tests/winslow-mcp/keep-server.sh status
+4. Call mcp__winslow__roster with the same session_id again. If the call fails, copy the error word for word, wait with
+   "sleep 15" in Bash, and call it once more. Do this at most three times.
+5. Report in this form, and nothing after it:
+   before restart: <answered with N tasks | failed: error>
+   status after restart: <the three lines of step 3>
+   after restart, try 1: <answered with N tasks | failed: error>
+   after restart, try 2: <...>      (only where there was one)
+   after restart, try 3: <...>      (only where there was one)

@@ -110,7 +110,7 @@ const pages = [
         note: 'Selim camps on the plain, 1 July 1516' },
       'elbistan-1516-07': { lnglat: P.elbistan, icon: 'users', color: 'dulkadir', label: 'Elbistan',
         note: 'Selim joins Hadım Sinan Pasha, 23 July 1516' },
-      'malatya-1516': { lnglat: P.malatya, icon: 'flag', color: 'dulkadir', label: 'Malatya',
+      'malatya-1516': { lnglat: P.malatya, icon: 'flag', color: 'mamluks', label: 'Malatya',
         image: 'selim-army-on-the-march', note: 'Selim marches on the Mamluks, 6 August 1516' },
       'ayntab-1516': { lnglat: P.ayntab, icon: 'key', color: 'mamluks', label: 'Gaziantep',
         note: 'Its governor gives Selim the keys, 18 August 1516' },
@@ -179,7 +179,7 @@ const pages = [
         note: 'Selim names its governor, autumn 1516' },
       'gaza-1516-vanguard': { lnglat: P.gaza, icon: 'flag', color: 'ottomans', label: 'Gaza',
         note: "The goal of Selim's vanguard, December 1516" },
-      'mount-lebanon': { lnglat: P.chouf, icon: 'mountain', color: 'ottomans', label: 'Mount Lebanon',
+      'mount-lebanon': { lnglat: P.chouf, icon: 'mountain', color: 'druze', label: 'Mount Lebanon',
         note: 'The Druze emirs come in to Selim, autumn 1516' },
     } },
 ];

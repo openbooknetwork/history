@@ -41,7 +41,7 @@
     field, the rout and the death of the old sultan.
   rests_on: ["090.16", "090.17", "090.18", "090.19", "090.20", "090.29", "090.32", "090.33", "090.34", "090.53",
     "090.54", "090.55", "090.56"]
-  markers: [dabiq, aleppo-1516-08]
+  markers: [dabiq-1516-battle, aleppo-1516-battle]
   battles:
     - id: marj-dabiq-1516
       phases: true
@@ -94,7 +94,7 @@
     beaten army, comes into his hands with three of the chief judges; the Friday prayer is said in Selim's name,
     about a million in gold is found in the citadel, and Khayr Bey submits and is received with favour.
   rests_on: ["090.26", "090.36", "090.37", "090.38", "090.39", "090.40", "090.41", "090.52"]
-  markers: [aleppo-1516-selim, dabiq]
+  markers: [aleppo-1516-selim, dabiq-1516-flight]
   battles: []
 - id: damascus
   title: "Hama, Homs and Damascus"
@@ -105,7 +105,7 @@
     given sanjak beys, and the Mamluk amirs gathered at Damascus leave it. He camps outside the city at Mastaba from
     the end of September and enters it twelve days after he came.
   rests_on: ["090.42", "090.43", "090.44", "090.45", "090.46", "090.52"]
-  markers: [aleppo-1516-selim, hama, homs, damascus-1516-09]
+  markers: [aleppo-1516-09, hama, homs, damascus-1516-09]
   battles: []
 - id: the-coast-and-the-emirs
   title: "The Coast and the Emirs of Lebanon"
@@ -118,5 +118,5 @@
     rule. In December a vanguard goes ahead toward Gaza, under Hadım Sinan Pasha with 4,000 men in Emecen, and on
     15 December Selim leaves Damascus for the south.
   rests_on: ["090.47", "090.48", "090.49", "090.50", "090.51", "090.52"]
-  markers: [damascus-1516-09, tripoli, beirut, safed, jerusalem, gaza-1516-vanguard, mount-lebanon]
+  markers: [damascus-1516-emirs, tripoli, beirut, safed, jerusalem, gaza-1516-vanguard, mount-lebanon]
   battles: []

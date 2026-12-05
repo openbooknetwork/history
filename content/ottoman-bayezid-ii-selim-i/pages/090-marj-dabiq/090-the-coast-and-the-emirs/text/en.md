@@ -1,4 +1,4 @@
-Selim spends the autumn of 1516 at [Damascus](@damascus-1516-09), lodged in a palace of the city. The city and its citadel are his, and so are the citadels of [Tripoli](@tripoli) and [Safed](@safed) with their provinces. [Beirut](@beirut) and its region also pass under Ottoman rule. Early in October, by one account, he names governors for Tripoli, [Jerusalem](@jerusalem) and Safed.
+Selim spends the autumn of 1516 at [Damascus](@damascus-1516-emirs), lodged in a palace of the city. The city and its citadel are his, and so are the citadels of [Tripoli](@tripoli) and [Safed](@safed) with their provinces. [Beirut](@beirut) and its region also pass under Ottoman rule. Early in October, by one account, he names governors for Tripoli, [Jerusalem](@jerusalem) and Safed.
 
 The commanders of the Syrian castles come to Damascus to do homage, and so do the Arab emirs and the Druze families of [Mount Lebanon](@mount-lebanon). One of the powerful families among them, the Ma'n, accepts Ottoman rule under its chief Fakhr al-Din. Selim gives the Ma'n chief a sanjak, a district to govern, with a banner and a drum.
 

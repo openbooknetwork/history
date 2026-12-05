@@ -1,4 +1,4 @@
-On the morning of Sunday 24 August 1516 the two armies face each other on the plain of [Marj Dabiq](@dabiq), about 38 kilometres north of [Aleppo](@aleppo-1516-08), beside a river. Marj means meadow in Arabic, and Muslims honour the tomb of a prophet on the plain. Selim has come down on it from Gaziantep.
+On the morning of Sunday 24 August 1516 the two armies face each other on the plain of [Marj Dabiq](@dabiq-1516-battle), about 38 kilometres north of [Aleppo](@aleppo-1516-battle), beside a river. Marj means meadow in Arabic, and Muslims honour the tomb of a prophet on the plain. Selim has come down on it from Gaziantep.
 
 @image dabiq-plain
 

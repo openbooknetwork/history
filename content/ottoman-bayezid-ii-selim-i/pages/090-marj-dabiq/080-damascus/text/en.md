@@ -1,4 +1,4 @@
-In September 1516 Selim marches south from [Aleppo](@aleppo-1516-selim) with about 12,000 of his household troops. He has left most of the provincial cavalry to guard Diyarbekir against Shah Ismail, so his whole army is down to about 20,000 men. Aleppo will not do as a base, while at Damascus he can join his fleet and take in fresh troops. After Marj Dabiq he thinks the Mamluks are broken and will not rally.
+In September 1516 Selim marches south from [Aleppo](@aleppo-1516-09) with about 12,000 of his household troops. He has left most of the provincial cavalry to guard Diyarbekir against Shah Ismail, so his whole army is down to about 20,000 men. Aleppo will not do as a base, while at Damascus he can join his fleet and take in fresh troops. After Marj Dabiq he thinks the Mamluks are broken and will not rally.
 
 No one bars his road. [Hama](@hama) and [Homs](@homs) give themselves up, and each at once gets a sanjak bey, an Ottoman district governor.
 

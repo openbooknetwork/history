@@ -1,4 +1,4 @@
-The Mamluks who escape the rout at [Marj Dabiq](@dabiq) ride for [Aleppo](@aleppo-1516-selim). The townspeople have hated the sultan's mamluks ever since they came ahead from Cairo, broke into houses and abused women and children. Now the people fall on them, kill a number of them, take their arms and horses, and shut them out. The survivors flee on to Damascus.
+The Mamluks who escape the rout at [Marj Dabiq](@dabiq-1516-flight) ride for [Aleppo](@aleppo-1516-selim). The townspeople have hated the sultan's mamluks ever since they came ahead from Cairo, broke into houses and abused women and children. Now the people fall on them, kill a number of them, take their arms and horses, and shut them out. The survivors flee on to Damascus.
 
 Aleppo gives itself up without a fight. Selim arrives on 28 August 1516, and its people meet him with honour on the open ground before the city. He stays seventeen days. The caliph al-Mutawakkil, left behind by the beaten army, comes to him there with three of the four chief judges. Selim receives him with respect and keeps him under watch.
 

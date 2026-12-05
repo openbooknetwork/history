@@ -61,7 +61,7 @@ const sharedRoutes = {
 const sharedMarkers = {
   'aleppo-1516-08': { lnglat: P.aleppo, icon: 'flag', color: 'mamluks', label: 'Aleppo',
     note: 'Al-Ghawri leads his army out north, 19 August 1516' },
-  dabiq: { lnglat: P.dabiq, icon: 'tent', color: 'mamluks', label: 'Marj Dabiq', image: 'dabiq-plain',
+  dabiq: { lnglat: P.dabiq, icon: 'tent', color: 'mamluks', label: 'Marj Dabiq',
     note: 'The Mamluk camp and the field of 24 August 1516' },
   'aleppo-1516-selim': { lnglat: P.aleppo, icon: 'key', color: 'ottomans', label: 'Aleppo', image: 'aleppo-citadel',
     note: 'Selim enters, 28 August 1516, and stays 17 days' },
@@ -123,7 +123,13 @@ const pages = [
       'selim-1516-dabiq': route('selim-1516-dabiq', 'Selim marches from Gaziantep to Marj Dabiq, 20 – 24 August 1516',
         'ottomans', [P.ayntab, P.kilis, P.dabiq]),
     },
-    markers: {} },
+    // the places of the page before, with ids of this page's own for the battle day (cloud ruling, decisions.md)
+    markers: {
+      'dabiq-1516-battle': { lnglat: P.dabiq, icon: 'tent', color: 'mamluks', label: 'Marj Dabiq', image: 'dabiq-plain',
+        note: 'The armies meet on the plain, 24 August 1516' },
+      'aleppo-1516-battle': { lnglat: P.aleppo, icon: 'flag', color: 'mamluks', label: 'Aleppo',
+        note: 'The Mamluk base behind the field, 24 August 1516' },
+    } },
   { dir: '070-aleppo-opens-its-gates', id: 'aleppo-opens-its-gates',
     zones: ['ottomans-1516b', 'mamluks-1516', 'dulkadir-1481', 'ramazan-1481', 'venice-1503'],
     routes: ['mamluks-1516-flight', 'selim-1516-aleppo'],
@@ -136,7 +142,10 @@ const pages = [
       'selim-1516-aleppo': route('selim-1516-aleppo', 'Selim marches from Marj Dabiq to Aleppo, August 1516',
         'ottomans', back(QUWAYQ), { offset: 5 }),
     },
-    markers: {} },
+    markers: {
+      'dabiq-1516-flight': { lnglat: P.dabiq, icon: 'tent', color: 'mamluks', label: 'Marj Dabiq',
+        note: 'The beaten Mamluks flee the field, 24 August 1516' },
+    } },
   { dir: '080-damascus', id: 'damascus',
     zones: ['ottomans-1516b', 'mamluks-1516', 'ramazan-1481', 'venice-1503'],
     routes: ['selim-1516-damascus'],
@@ -146,6 +155,8 @@ const pages = [
         'ottomans', back(NORTH)),
     },
     markers: {
+      'aleppo-1516-09': { lnglat: P.aleppo, icon: 'key', color: 'ottomans', label: 'Aleppo',
+        note: 'Selim leaves for Damascus, mid-September 1516' },
       hama: { lnglat: P.hama, icon: 'key', color: 'ottomans', label: 'Hama',
         note: 'Gives itself up to Selim, September 1516' },
       homs: { lnglat: P.homs, icon: 'key', color: 'ottomans', label: 'Homs',
@@ -156,6 +167,8 @@ const pages = [
     routes: [],
     routeFiles: {},
     markers: {
+      'damascus-1516-emirs': { lnglat: P.damascus, icon: 'tent', color: 'ottomans', label: 'Damascus',
+        note: 'Emirs come in to Selim; he leaves 15 December 1516' },
       tripoli: { lnglat: P.tripoli, icon: 'castle', color: 'ottomans', label: 'Tripoli', image: 'tripoli-citadel',
         note: 'Its citadel and province pass to Selim, autumn 1516' },
       beirut: { lnglat: P.beirut, icon: 'anchor', color: 'ottomans', label: 'Beirut',

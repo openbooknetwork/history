@@ -74,8 +74,8 @@ marj-dabiq:
       basis: reconstruction
       why: "As on the page before: the start and the camp are sourced, the road along the Quwayq is inferred."
   markers:
-    dabiq: { name: Marj Dabiq, what: "the Mamluk camp and the field of 24 August 1516", basis: sourced, why: "As on the page before; the card stands on the plain beside it." }
-    aleppo-1516-08: { name: Aleppo, what: "al-Ghawri leads his army out north, 19 August 1516", basis: sourced }
+    dabiq-1516-battle: { name: Marj Dabiq, what: "the armies meet on the plain, 24 August 1516", basis: sourced, why: "At the place of the dabiq marker of the page before; the card stands on the plain beside it. An id of its own, as the note tells this page's event." }
+    aleppo-1516-battle: { name: Aleppo, what: "the Mamluk base, a day's march behind the field, 24 August 1516", basis: sourced }
   unmarked:
     Quwayq: "the river of the plain, named in the text only"
 
@@ -97,7 +97,7 @@ aleppo-opens-its-gates:
       why: "Both ends are sourced; the line follows the road south along the Quwayq."
   markers:
     aleppo-1516-selim: { name: Aleppo, what: "Selim enters the city and stays 17 days, from 28 August 1516", basis: sourced }
-    dabiq: { name: Marj Dabiq, what: "the Mamluk camp and the field of 24 August 1516", basis: sourced }
+    dabiq-1516-flight: { name: Marj Dabiq, what: "the beaten Mamluks flee the field, 24 August 1516", basis: sourced }
   unmarked:
     Damascus: "where the beaten Mamluks flee; the end of their route, marked on the next page for Selim's stay"
   bare:
@@ -114,7 +114,7 @@ damascus:
       basis: reconstruction
       why: "Hammer and Emecen name Hama, Homs and Damascus as the towns that gave themselves up on the march; the line follows the road between them, which no source draws."
   markers:
-    aleppo-1516-selim: { name: Aleppo, what: "Selim enters the city and stays 17 days, from 28 August 1516", basis: sourced }
+    aleppo-1516-09: { name: Aleppo, what: "Selim leaves the city for Damascus after 17 days, mid-September 1516", basis: sourced }
     hama: { name: Hama, what: "gives itself up to Selim and takes a sanjak bey, September 1516", basis: sourced }
     homs: { name: Homs, what: "gives itself up to Selim and takes a sanjak bey, September 1516", basis: sourced }
     damascus-1516-09: { name: Damascus, what: "Selim camps outside at Mastaba from 27 September 1516, enters the city twelve days later and leaves it on 15 December", basis: sourced }
@@ -129,7 +129,7 @@ the-coast-and-the-emirs:
   bbox: [33.8, 31.1, 37.3, 34.9]
   zones: [ottomans-1516c, mamluks-1516b, venice-1503]
   markers:
-    damascus-1516-09: { name: Damascus, what: "Selim camps outside at Mastaba from 27 September 1516, enters the city twelve days later and leaves it on 15 December", basis: sourced }
+    damascus-1516-emirs: { name: Damascus, what: "the castles' commanders and the emirs come in to Selim; he leaves for the south on 15 December 1516", basis: sourced }
     tripoli: { name: Tripoli, what: "its citadel and province pass to Selim, autumn 1516", basis: sourced }
     beirut: { name: Beirut, what: "passes under Ottoman rule with its region, 1516", basis: sourced }
     safed: { name: Safed, what: "its citadel and province pass to Selim, autumn 1516", basis: sourced }

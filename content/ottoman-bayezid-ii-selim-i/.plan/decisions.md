@@ -35,3 +35,5 @@
 - step plans: done, 2026-12-04 — eleven section plans; battle plans for Chaldiran, Marj Dabiq and Ridaniya.
 - step plan-check: done, 2026-12-04 — every plan passed its fact check. Cost so far: $163.25.
 - session plan-20261204T215320-046212d2: every task completed, left open — no `end_session` tool in the main session.
+- cloud ruling: section 010 map.yaml zones of yenisehir (+ georgia, wallachia, moldavia, crimea, hungary 1481), otranto (+ mamluks-1481) and cem-to-rhodes (+ wallachia, moldavia, crimea 1481) follow the map auditor's fix in audit-maps review 1 — the plan left land bare on a phone that the neighbouring pages colour, and the cartographer's check holds the pages to map.yaml.
+- 2026-12-05: `launcher.py` takes `--most <n>` — twice the build broke on the machine's memory (the server killed, then the container restarted) with every agent started at once; a third repair by hand would be a fault of the process. The build runs with `--most 8`.

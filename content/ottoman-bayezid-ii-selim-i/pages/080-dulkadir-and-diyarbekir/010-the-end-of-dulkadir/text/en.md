@@ -1,4 +1,4 @@
-Dulkadir is a Turkmen state with its seats at [Elbistan](@elbistan-1515) and [Maraş](@maras-1515), under the protection of the Mamluk sultan Qansuh al-Ghawri in Cairo. Its bey since 1480, Alaüddevle, is Selim's grandfather on his mother's side. In 1514 he pleaded his age and stayed away from the march against Shah Ismail, and his men have raided the Ottoman supply trains, then and again this year.
+Dulkadir is a Turkmen state with its seats at [Elbistan](@elbistan-1515) and [Kahramanmaraş](@maras-1515) (then Maraş), under the protection of the Mamluk sultan Qansuh al-Ghawri in Cairo. Its bey since 1480, Alaüddevle, is Selim's grandfather on his mother's side. In 1514 he pleaded his age and stayed away from the march against Shah Ismail, and his men have raided the Ottoman supply trains, then and again this year.
 
 Since Chaldiran Selim has given [Kayseri](@kayseri-1515), on the Dulkadir border, to Alaüddevle's nephew and rival Ali Bey, and Bozok too, which Ali Bey has taken from Alaüddevle's son. The Mamluk sultan has asked Selim to remove Ali Bey; Selim has answered that Ali Bey should rule Dulkadir instead.
 

@@ -183,3 +183,25 @@ def test_a_story_with_no_battle_plan_asks_the_names_role_for_no_commander(monkey
     task = next(t for t in tasks if t.get_name() == "name-battle-people")
     assert not [t for t in tasks if t.get_name() == "write-battle-plan"]
     assert {d.get_name() for d in task.dependent_tasks} == {"decide-names"} and task.check() is True
+
+
+def test_the_last_task_of_the_build_asks_the_overseer_to_list_the_story_on_the_main_page(monkeypatch):
+    from winslow.exceptions import TaskActionRequired
+
+    tasks = load("build", STORY, monkeypatch).tasks
+    task = next(t for t in tasks if t.get_name() == "list-story")
+    waits_for = {d.get_name() for d in task.dependent_tasks}
+    # the two seats where the story has them: a story built before the wall has none
+    seats = {t.get_name() for t in tasks if t.get_name() in SEATS and t.is_eligible()}
+    assert task.agent_name == "overseer" and waits_for == {"place-images", "audit-story", *seats}
+    # Winslow's terminal task: it runs last, and it is the only one of the build
+    assert task.is_terminal and [t.get_name() for t in tasks if t.is_terminal] == ["list-story"]
+    assert not [t for t in tasks if task in t.dependent_tasks]
+    overseer_tasks = sys.modules[type(task).__module__]                  # the module as Winslow loaded it
+    assert task.check() is True                                          # the story is in site.yaml
+    monkeypatch.setattr(overseer_tasks, "read_text_yaml", lambda file: ({"stories": ["another"]}, None))
+    with pytest.raises(TaskActionRequired) as asked:
+        task.check()
+    assert "the main page does not list the story" in str(asked.value)
+    monkeypatch.setattr(overseer_tasks, "read_text_yaml", lambda file: ({"title": "no list"}, None))
+    assert task.check() is True                                          # no list: every story is shown

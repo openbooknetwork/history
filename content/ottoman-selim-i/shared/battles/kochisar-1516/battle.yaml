@@ -1,0 +1,18 @@
+lnglat: [40.59, 37.19]
+name: "Battle of Koçhisar"
+date: "May 1516"
+result: "Ottoman victory; Qara Khan Ustajlu is killed and his army scatters, and Diyarbekir passes to the Ottomans"
+source: https://en.wikipedia.org/wiki/Battle_of_Koçhisar
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  safavids: { color: "#0f6f80", color_dark: "#55b9c9" }
+sides:
+  - name: "Ottoman Empire and the Kurdish beys"
+    color: ottomans
+    commanders: ["Bıyıklı Mehmed Pasha", "Hüsrev Pasha", "İdris of Bitlis"]
+    strength: "İdris, in Hammer and Tan: a reinforcement of 20,000; Hammer's order of battle: 6,000 horse under Hüsrev Pasha, 4,000 Kurds and 2,000 Janissaries"
+  - name: "Safavid Iran"
+    color: safavids
+    commanders: ["Qara Khan Ustajlu"]
+    casualties: "Qara Khan and the chief Safavid commanders killed (Tan, İlhan)"

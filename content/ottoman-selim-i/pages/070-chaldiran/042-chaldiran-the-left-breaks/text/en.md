@@ -1,0 +1,7 @@
+On the Ottoman left the azabs cannot clear the way in time. The shah's horsemen are among them before they can draw back, and the guns behind them, masked by their own men, do little harm. The Safavid charge, with [Shah Ismail](@chaldiran-the-left-breaks-ismail) at its head in most accounts, cuts the azabs to pieces and rides on into the horse of Rumelia.
+
+[Hasan Pasha](@chaldiran-the-left-breaks-hasan) falls at the first onset. Without him his horsemen break. The shah's men drive them back across the field until they crowd onto [Selim](@chaldiran-the-left-breaks-selim)'s rearguard, and the Safavid horse is now behind the sultan's own position. The plan Ismail set out with, to turn a flank and strike the Ottoman centre from behind, has worked on this side.
+
+On the other wing the day goes the opposite way. With the Safavid left broken in front of the guns, the troops of [Hadım Sinan Pasha](@chaldiran-the-left-breaks-sinan) do not stop. By one account they ride on into the Safavid centre and scatter the Persian foot soldiers of [Mir Abd al-Baqi](@chaldiran-the-left-breaks-abd-al-baqi); other accounts give the shah no foot soldiers at all.
+
+So each side has broken one wing of the other. But the Ottoman right is winning far from the sultan, while the shah's horsemen are at his back. Between them stand only the Janissaries behind their closed barrier of wagons, and the outcome of the battle now rests on them.

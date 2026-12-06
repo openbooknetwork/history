@@ -1,0 +1,43 @@
+# One story: a timeline shown on one map. The sixth story of the Ottoman series, after ottoman-bayezid-ii.
+id: ottoman-selim-i
+title: "Selim I: Chaldiran and the Conquest of Egypt"
+summary: "Selim I's eight years on the Ottoman throne: how he took it from his father in 1512, the battle of Chaldiran in 1514, and the conquest of Syria and Egypt in 1516 and 1517."
+cover: chaldiran-selimname-1524-0a8473   # Battle of Chaldiran, Selim-name of Şükri-i Bitlisi, 1524; shown on the main page
+span: "1511 – 1520"
+languages: [en]               # widened to the site's languages at the translation step
+default_language: en
+# A first extent, for the survey: Venice and Rome in the west, Tabriz in the east, the Polish border in the north,
+# Mecca in the south. The map design settles it, and whether Cem's years in France need more of the west.
+extent: [-6.0, 11.0, 75.0, 51.0]
+land: [Turkey, Greece, Bulgaria, Macedonia, Albania, Serbia, Kosovo, Montenegro, Bosnia and Herz., Croatia, Slovenia, Hungary, Slovakia, Romania, Moldova, Ukraine, Russia, Poland, Belarus, Lithuania, Italy, San Marino, Vatican, Malta, France, Monaco, Spain, Portugal, Andorra, Algeria, Tunisia, Libya, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Saudi Arabia, Iraq, Iran, Georgia, Armenia, Azerbaijan]
+# A first list of the countries drawn with borders, the same as `land`, and no families yet: the map design settles
+# both. The build asks for the two fields.
+countries: [Portugal, Spain, Andorra, France, Monaco, Switzerland, Italy, San Marino, Vatican, Malta, Austria, Germany, Czechia, Slovakia, Poland, Lithuania, Belarus, Slovenia, Croatia, Bosnia and Herz., Montenegro, Albania, Serbia, Kosovo, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Russia, Hungary, Turkey, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Sudan, Libya, Tunisia, Algeria, Morocco, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Kuwait, Iraq, Iran, Georgia, Armenia, Azerbaijan, Turkmenistan, Uzbekistan, Afghanistan, Pakistan, India, Eritrea, Ethiopia, Djibouti, Somalia]
+families:
+  dulkadir: {priority: 0, color: '#b6425b', color_dark: '#f18f9e', pattern: cross}
+  ramazan: {priority: 0, color: '#c47a2c', color_dark: '#eaa864', pattern: dots}
+  kurdish-beys: {priority: 0, color: '#a0522d', color_dark: '#d98c63', pattern: hatch, aliases: [kurds]}
+  sharifate: {priority: 0, color: '#3f8f4f', color_dark: '#82cf90', pattern: dots, aliases: [mecca]}
+  venice: {priority: 0, color: '#4da495', color_dark: '#92dacb', pattern: hatch, aliases: [venetians]}
+  knights: {priority: 0, color: '#5d6d7e', color_dark: '#95a5b5', pattern: cross, aliases: [hospitallers, knights-of-rhodes]}
+  chios: {priority: 0, color: '#00ab73', color_dark: '#74e1ad', pattern: cross}
+  hayreddin: {priority: 0, color: '#4b3b8f', color_dark: '#8f7fd6', pattern: hatch, aliases: [barbarossa]}
+  ottomans: {priority: 1, color: '#b5352a', color_dark: '#e8695c', aliases: [ottoman, janissaries, bayezid]}
+  mamluks: {priority: 2, color: '#b67dba', color_dark: '#f5c5f8', pattern: hatch, aliases: [mamluk, tumanbay]}
+  safavids: {priority: 3, color: '#0f6f80', color_dark: '#55b9c9', aliases: [safavid, persia]}
+  georgia: {priority: 10, color: '#7b9e3a', color_dark: '#b8d77a', pattern: cross, aliases: [georgians]}
+  papacy: {priority: 12, color: '#e6b800', color_dark: '#ffd84d', pattern: dots, aliases: [papal-states]}
+  france: {priority: 14, color: '#2a52be', color_dark: '#6f8fe6', aliases: [french]}
+  spain: {priority: 15, color: '#b7950b', color_dark: '#e5c44a', aliases: [castile, aragon, spanish]}
+  portugal: {priority: 16, color: '#3a4fa0', color_dark: '#7f90dd', pattern: dots, aliases: [portuguese]}
+  hafsids: {priority: 17, color: '#c9a227', color_dark: '#ecd06a', pattern: cross}
+  selim: {priority: 19, color: '#2c3e50', color_dark: '#8fa3b8'}
+  ahmed: {priority: 20, color: '#27ae60', color_dark: '#6fdc9a'}
+  kizilbash: {priority: 22, color: '#e8740c', color_dark: '#ffa65c', aliases: [sahkulu]}
+  druze: {priority: 28, color: '#5d4037', color_dark: '#a1887f'}
+  bedouin: {priority: 29, color: '#a3a35a', color_dark: '#d6d68f', pattern: dots, aliases: [arabs]}
+  caliphate: {priority: 30, color: '#3b3b3b', color_dark: '#bdbdbd', aliases: [abbasids]}
+  water: {priority: 31, color: '#5b9bd5', color_dark: '#2c5d87'}
+  crimea: {priority: 8, color: '#8e5fd6', color_dark: '#c3a3f2', aliases: [tatars]}
+smoothing: 4
+max_zoom: 14

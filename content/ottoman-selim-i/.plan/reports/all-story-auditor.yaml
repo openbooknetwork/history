@@ -1,0 +1,45 @@
+step: build
+task: audit-story
+status: pass
+round: .winslow/local/reviews/build-ottoman-selim-i-29759d2b/audit-story-f7209041/review-2
+fixed:            # round 1: texts 2 (060 the-father-gives-way, 110 home-through-syria); round 2: none
+  texts: 0
+  maps: 0
+  battle: 0
+  images: 0
+  zones: 0
+sent_back:
+  texts: 0
+  maps: 0
+  battle: 0
+  images: 0
+  zones: 0
+checked_in_round_2:
+  - "maps 070, 090, 100, 110: the zones listed to close bare land (decisions.md, 2026-12-06). plan_check prints ok
+    and no page leaves land bare. Captured at 390x780 the nine pages whose zones changed, death-at-corlu in light too."
+  - "texts 060 selim-clears-the-field, 080 kochisar: sentences split, nothing else changed; 080.32 kept."
+  - "texts 110 home-through-syria: in the present now. 10 September 1517 for leaving Cairo (Emecen, line
+    'Kahire'de 10 Eylül'e kadar kalan'), Gaza and 7 October kept."
+plan_faults:
+  - file: .plan/map-design.yaml (ottomans-1515, safavids-1515) and .plan/080-dulkadir-and-diyarbekir/map.yaml
+    says: "Still open from round 1: on amid-and-the-kurdish-beys, Diyarbakır (Amid) is drawn as the shah's, but its
+      text has the city give its keys to Bıyıklı in September 1515 (080.21, 080.24). Proposed: a stage
+      ottomans-1515b with Amid, from the amid page on."
+  - file: .plan/research/110.yaml
+    says: "Still open from round 1: no claim backs Yunus Pasha's death on the road out of Egypt on
+      home-through-syria. Emecen does (islamansiklopedisi.org.tr-selim-i.txt, line 98). Proposed: add the claim."
+  - file: .plan/080 and .plan/090 page order
+    says: "Still open from round 1: cairo-looks-north ends on 1 July 1516, then al-ghawri-at-aleppo goes back to
+      mid-May 1516. The march on Gaza is told on both the-coast-and-the-emirs and tumanbay-and-gaza (090.50, 100.4)."
+unresolved:
+  - "The strict build passed only with --no-store: the store holds no upload of ottoman-selim-i yet (HTTP 404)."
+  - "the-father-gives-way: whether Bayezid was poisoned (060.32), told 'by some Western accounts'."
+  - "the-father-gives-way: whether Şahkulu died in July 1511 (060.53)."
+  - "marj-dabiq-the-rout: whether Khayr Bey's flight was treason, and how al-Ghawri died."
+  - "ridaniya: whether al-Ghazali betrayed Tumanbay before the battle (100.16)."
+  - "leaving-egypt: the caliphate's hand-over, told as a later tradition (100.56)."
+  - "death-at-corlu: where, when and of what Selim died (110.22-110.25)."
+notes:
+  - "harita check: ok. A local build shows the images as broken icons, since they come from
+    assets.openhistorybook.org."
+  - "The --out of 'harita build --strict' still wrote to dist/, as well as to the folder given."

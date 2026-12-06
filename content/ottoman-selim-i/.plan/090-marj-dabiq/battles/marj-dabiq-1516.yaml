@@ -1,0 +1,119 @@
+id: marj-dabiq-1516
+name: Battle of Marj Dabiq
+date: "24 August 1516"
+sources:
+  - file: .references/islamansiklopedisi.org.tr-mercidabik-muharebesi.txt
+    gives: "Emecen: the place by the Quwayq, the date, the Ottoman centre, guns chained before the Janissaries and the two wings with their commanders, the Mamluk wings, Khayr Bey's horse on the Anatolian wing and Sibay's on the Rumelian, the charge fanning out, the wings reinforced from the centre and the muskets, Sibay's fall, Khayr Bey's withdrawal, the julban, the end in the afternoon, the figures"
+    claims: ["090.16", "090.17", "090.18", "090.20", "090.21", "090.22", "090.23", "090.24", "090.25", "090.26", "090.27", "090.31", "090.32", "090.33", "090.34", "090.35"]
+  - file: .references/archive.org-download-india.history.resource.106144-106144-djvu.txt.txt
+    gives: "Ibn Iyas: the tomb of David, the sultan under his standard with the caliph at his right and Kasım beside the caliph, Sibay on the right and Khayr Bey on the left, the Qaranisa first engaged with Sudun and Sibay, the seven standards and the guns taken, the julban held back, Sudun and Sibay fallen and the right broken, Khayr Bey's flight, the sultan's death, his body never found, the hours of the battle"
+    claims: ["090.16", "090.17", "090.18", "090.19", "090.21", "090.23", "090.24", "090.25", "090.26", "090.27", "090.28", "090.30", "090.31", "090.35", "090.55", "090.56"]
+  - file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt
+    gives: "Hammer: the meadow of Dabiq, the two Ottoman wings and the guns in front behind a wagon barrier, the Mamluk wings reversed, the guns and the idle julban, the Qaranisa put at the head, the sultan's head brought to Selim, the figures"
+    claims: ["090.16", "090.18", "090.20", "090.22", "090.23", "090.26", "090.27", "090.28", "090.31", "090.32", "090.33", "090.34", "090.35"]
+  - file: .references/archive.org-download-historyofegyptin00lane-historyofegyptin00lane-djvu.txt.txt
+    gives: "Lane-Poole: the date, the Turks' numbers and artillery, Khayr Bey's desertion, the strength of al-Ghawri's mamluks"
+    claims: ["090.17", "090.22", "090.26", "090.33"]
+  - file: .references/archive.org-download-mamelukeorslaved00sirw-mamelukeorslaved00sirw-djvu.txt.txt
+    gives: "Muir: the plain a day's journey north of Aleppo, Selim's thought of falling back, al-Ghawri's death"
+    claims: ["090.15", "090.21", "090.27"]
+  - file: .references/islamansiklopedisi.org.tr-hayir-bey.txt
+    gives: "Khayr Bey's withdrawal and the collapse of the left"
+    claims: ["090.25", "090.53"]
+  - file: .references/archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+    gives: "Iorga: the governor of Damascus cut down by an Ottoman"
+    claims: ["090.24"]
+ground:
+  field: >-
+    The plain (marj) of Dabiq, held to be the place of David's tomb, about 38 km north of Aleppo by the Quwayq
+    river, on the road from Antioch to Manbij (090.16), a day's march north of Aleppo (090.15): open ground for
+    horse. No claim rests either line on the river, a hill or the road. The Ottoman centre rests on its own line
+    of gun carriages chained together before the Janissaries (090.20; Hammer: a wagon barrier). The ground tool
+    finds no river in Natural Earth for the box 37.1,36.4,37.5,36.7, and with --osm no Overpass server answered
+    (two runs), so no ground file is written: the Quwayq is not drawn, and the battle implementor draws no water.
+  facing: >-
+    The Ottomans face south, the Mamluks north. Reconstruction: Selim comes down from Ayntab in the north and
+    camps at Tel Habeş the day before (090.14; Emecen's passage on Tel Habeş, which no claim holds), and al-Ghawri
+    comes up from Aleppo in the south (090.15). This is borne out by the wings: Emecen has Khayr Bey, on the
+    Mamluk left, strike the Anatolian wing on the Ottoman right, and Sibay, on the Mamluk right, the Rumelian
+    wing on the Ottoman left (090.18, 090.20, 090.21), so each wing faces the one across from it.
+  front: "unknown: no source gives the width of either line"
+  basis: reconstruction
+sides:
+  - name: Ottoman Empire
+    family: ottomans
+    units:   # right to left, facing south: from west to east
+      - { id: anatolian-wing, type: cavalry, commander: "Zeynel Pasha, beylerbey of Anatolia, with Hüsrev Pasha of Karaman, Şehsuvaroğlu Ali Bey and Mahmud Bey Ramazanoğlu", strength: "Emecen after Hadidi: 20,000", claim: "090.20" }
+      - { id: guns, type: artillery, strength: "Emecen: about 300 gun carriages; a Venetian report in Hammer: 50 carriages; Ibn Zunbul and Suheili: 500 guns", claim: "090.34" }
+      - { id: janissaries, type: infantry, strength: "Emecen after Hadidi: 12,000 with muskets; a Venetian report in Hammer: 8,000, 4,000 of them arquebusiers", claim: "090.32" }
+      - { id: household, type: cavalry, commander: "Selim I, with the grand vizier Hadım Sinan Pasha", strength: "Emecen after Hadidi: 30,000", claim: "090.20" }
+      - { id: rumelian-wing, type: cavalry, commander: "Bıyıklı Mehmed Pasha of Diyarbekir and Mehmed Pasha of Rum, with, in Emecen, Yusuf Pasha of Rumelia and Saadet Giray", strength: "Emecen after Hadidi: 20,000", claim: "090.20" }
+  - name: Mamluk Sultanate
+    family: mamluks
+    units:   # left to right, facing north: from west to east
+      - { id: khayr-bey-wing, type: cavalry, commander: "Khayr Bey, governor of Aleppo (Ibn Iyas, Emecen; Hammer puts him on the right)", strength: unknown, claim: "090.18" }
+      - { id: qaranisa, type: cavalry, commander: "the atabek Sudun al-Ajami", strength: unknown, claim: "090.21" }
+      - { id: julban, type: cavalry, commander: "Qansuh al-Ghawri, under his standard, with the caliph al-Mutawakkil III at his right and Prince Kasım beside the caliph", strength: "Lane-Poole: al-Ghawri's own mamluks, 5,000 to 14,000 horsemen", claim: "090.19" }
+      - { id: sibay-wing, type: cavalry, commander: "Sibay, governor of Damascus (Ibn Iyas, Emecen; Hammer puts him on the left)", strength: unknown, claim: "090.18" }
+phases:
+  - page: marj-dabiq-the-charge
+    title: "The Mamluk charge"
+    opens: >-
+      Sunday morning, 24 August 1516, on the plain of Dabiq (090.16, 090.17). The Ottoman line faces south
+      (facing: reconstruction). In the centre the guns stand in front, chained carriage to carriage, with the
+      janissaries and their muskets behind them, and behind these the household with Selim and Hadım Sinan Pasha
+      (090.20). On the right the anatolian-wing of Zeynel Pasha and Hüsrev Pasha with the lords of Dulkadir and
+      Ramazan; on the left the rumelian-wing of Bıyıklı Mehmed Pasha (090.20). Across the plain the Mamluks face
+      north: khayr-bey-wing on their left, sibay-wing on their right (090.18, as Ibn Iyas and Emecen give it);
+      in the centre al-Ghawri under his standard with the caliph at his right and Kasım beside him (090.19,
+      090.56), his julban kept beside him (090.23); the qaranisa under Sudun al-Ajami stand before the centre,
+      at the head of the battle (090.21, 090.23: Hammer has al-Ghawri put the Qaranisa at the head; the place
+      before the centre is a reconstruction from it).
+    moves:
+      - { unit: qaranisa, does: "go in first under Sudun al-Ajami, with Sibay; they lose men to the guns and the muskets, then fan out against both Ottoman wings", basis: sourced, claim: "090.21" }
+      - { unit: khayr-bey-wing, does: "strikes the anatolian-wing", basis: sourced, claim: "090.21" }
+      - { unit: sibay-wing, does: "strikes the rumelian-wing", basis: sourced, claim: "090.21" }
+      - { unit: anatolian-wing, does: "is shaken and falls back", basis: sourced, claim: "090.21" }
+      - { unit: rumelian-wing, does: "is shaken and falls back", basis: sourced, claim: "090.21" }
+      - { unit: julban, does: "stand with the sultan and do not go in", basis: sourced, claim: "090.23" }
+    decides: "Both Ottoman wings give ground; Ibn Iyas has the Mamluks take seven standards, the guns on their carriages and the musketeers, and Selim think of retreat (090.21)."
+  - page: marj-dabiq-the-centre-holds
+    title: "The centre holds"
+    opens: >-
+      The anatolian-wing and the rumelian-wing have fallen back before khayr-bey-wing, sibay-wing and the
+      qaranisa (090.21); the guns, the janissaries and the household hold the centre (090.20, 090.22); the julban
+      stand with al-Ghawri (090.23).
+    moves:
+      - { unit: household, does: "sends troops out from the centre to both wings", basis: sourced, claim: "090.22" }
+      - { unit: janissaries, does: "fire their muskets and stop the Mamluk charge", basis: sourced, claim: "090.22" }
+      - { unit: guns, does: "fire on the Mamluk horse (Hammer lays the defeat on the Ottoman guns)", basis: sourced, claim: "090.22" }
+      - { unit: julban, does: "stay out of the fight, on word that the sultan has told them to leave it to the Qaranisa", basis: sourced, claim: "090.23" }
+      - { unit: qaranisa, does: "break as Sudun al-Ajami falls", basis: sourced, claim: "090.24" }
+      - { unit: sibay-wing, does: "breaks as Sibay is thrown from his horse and killed on the Ottoman left", basis: sourced, claim: "090.24" }
+    decides: "The Mamluk charge is stopped; the atabek and the governor of Damascus are dead and the Mamluk right is broken (090.24)."
+  - page: marj-dabiq-the-rout
+    title: "The rout"
+    opens: >-
+      The Mamluk right is broken, with Sudun al-Ajami and Sibay dead (090.24). khayr-bey-wing still stands on the
+      Mamluk left across from the anatolian-wing; al-Ghawri and the julban stand in the centre (090.23); the
+      Ottoman centre and both wings, reinforced, hold the line (090.22).
+    moves:
+      - { unit: khayr-bey-wing, does: "leaves the field, and the Mamluk left collapses", basis: sourced, claim: "090.25" }
+      - { unit: household, does: "marches on the Mamluk sultan and scatters the centre", basis: reconstruction, why: "Emecen's passage has the Ottoman centre march on the sultan and scatter his men; no claim holds it, and 090.31 gives the scattering and the camp taken" }
+      - { unit: julban, does: "break and scatter with the rest of the army", basis: sourced, claim: "090.31" }
+      - { unit: julban, does: "al-Ghawri dies on the field as he turns to flee", basis: sourced, claim: "090.27" }
+    decides: "An Ottoman victory: the fighting lasts until the afternoon (Ibn Iyas, Emecen), the Mamluk army scatters, the Ottomans take its camp, and al-Ghawri is the first Mamluk sultan to die on the field (090.30, 090.31)."
+card:
+  site: the plain of Dabiq, about 38 km north of Aleppo
+  sides:
+    - name: Ottoman Empire
+      family: ottomans
+      commanders: [Selim I, Hadım Sinan Pasha, Zeynel Pasha, Bıyıklı Mehmed Pasha]
+      strength: "Emecen: no more than 80,000 (other sources: about 120,000); a Venetian report in Hammer: 8,000 Janissaries and 25,000–30,000 horse; guns: about 300 carriages (Emecen), 50 (Venetian report), 500 (Ibn Zunbul)"
+      casualties: "Ibn Iyas: over 10,000 in the first Mamluk charge"
+    - name: Mamluk Sultanate
+      family: mamluks
+      commanders: [Qansuh al-Ghawri, Sudun al-Ajami, Sibay, Khayr Bey]
+      strength: "Emecen: 70,000–80,000; Hammer: 50,000; a Venetian report in Hammer: 12,000 mamluks, 60,000 with the Arabs"
+      casualties: "Hammer: hardly 1,000 Qaranisa; a Venetian report in him: about 1,000; Emecen: about 2,000 executed after the battle; al-Ghawri, Sudun al-Ajami and Sibay killed"
+  outcome: "Ottoman victory; al-Ghawri dies on the field"

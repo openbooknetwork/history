@@ -1,0 +1,21 @@
+lnglat: [44.33, 39.07]
+name: "Battle of Chaldiran"
+date: "23 August 1514"
+result: "Ottoman victory; the shah, wounded, flees to Tabriz"
+source: https://islamansiklopedisi.org.tr/caldiran-savasi
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  safavids: { color: "#0f6f80", color_dark: "#55b9c9" }
+images: [chaldiran-chehel-sotoun]
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Selim I", "Hersekzade Ahmed Pasha", "Hadım Sinan Pasha", "Hasan Pasha"]
+    strength: "Varlık: 100,000; Hammer: over 120,000; Giovio and Sanuto: 200,000 or 300,000; Emecen: 40,000–60,000"
+    casualties: "Hasan-i Rumlu: 3,000 dead; Âlem-ârâ-yı Safevî: 20,000; Giovio: 30,000; among them the beylerbey of Rumelia and ten sanjak beys (Varlık)"
+  - name: "Safavid Iran"
+    color: safavids
+    commanders: ["Shah Ismail", "Muhammad Khan Ustajlu", "Mir Abd al-Baqi"]
+    strength: "Sykes: about 60,000; Sanuto: 73,000; Iorga: 30,000; Zeno: 24,000; Angiolello: about 20,000; Emecen: 40,000–60,000"
+    casualties: "Hasan-i Rumlu: 2,000 dead; Âlem-ârâ-yı Safevî: 7,000; fourteen khans (Hammer)"

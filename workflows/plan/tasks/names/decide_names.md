@@ -72,8 +72,15 @@ read:
 - One entry for one person, place or state, and a name is once in its list. A person and a place may share a
   name. Where a form changes within the story, it is still one entry: `name` is the form of most of the story,
   and `forms` gives each other form with its years.
-- `claim` is the id of the claim where the name first stands. An entry that stands in no claim, such as the writer
-  of a source, gives the number of its `section` in place of `claim`. An entry has the one or the other.
+- `claim` is the id of the earliest claim, in the order of the sections, that names it. It says where the sources
+  name it, and nothing about the texts: `names.md` shows it as "First named in", and a text may well name it in
+  another section. An entry that stands in no claim, such as the writer of a source, gives the number of its
+  `section` in place of `claim`. An entry has the one or the other.
+- Two people of one name. Before you give two entries one name, or one entry to a man whom claims of different
+  years name, search the story's source files for the name: `.plan/sources.md` lists them. They are one entry only
+  where a source says in its own words that they are one man. Else they are two entries: each `who` says what it
+  rests on, and an entry of `checks` with `needs` tells them apart. Where no source read settles it, `who` says
+  so.
 - `also`, `other_forms` and `forms` are left out where an entry has none, and so are `works` and `checks`.
 
 A rule of `rules` is prose, which only a reader checks. So for each rule that keeps a phrase for one use, write an

@@ -136,8 +136,7 @@ class BattlePages:
         said, _ = run(["./node_modules/.bin/harita", "check", name, *ids, "--places"])
         lacks += [f"harita check: {line}" for line in said if self.own(line) and not line.startswith("waiting:")]
         try:
-            lacks += [f"names-check: {line}" for line in names_check(name, [number])
-                      if self.own(line) and " is first named in " not in line]
+            lacks += [f"names-check: {line}" for line in names_check(name, [number]) if self.own(line)]
         except (NamesFileError, FileNotFoundError) as error:
             lacks.append(f"names-check: {error}")
         faults, _ = lint(name, [number])

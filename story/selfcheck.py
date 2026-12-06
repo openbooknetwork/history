@@ -45,12 +45,12 @@ def differing(before, after):
 
 def reports(story, section, files):
     """What the names check and the linter report on these files of one section, a line each, as the writer's
-    check words them (story.texts.SectionTexts.check_lacks). `story` is the story's name. Where a name is first
-    named is a question of the whole story, and is left out. A names file that cannot be read is a report."""
+    check words them (story.texts.SectionTexts.check_lacks). `story` is the story's name. A names file that cannot
+    be read is a report."""
     files = {str(file) for file in files}
     try:
         lines = [f"names-check: {line}" for line in names_check(story, [section])
-                 if any(line.startswith(f"{file}:") for file in files) and " is first named in " not in line]
+                 if any(line.startswith(f"{file}:") for file in files)]
     except (NamesFileError, FileNotFoundError) as error:
         lines = [f"names-check: {error}"]
     faults, _ = lint(story, [section])

@@ -3,7 +3,7 @@
 from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
 from story.reviews import review_context, reviewer_passed
 from story.task import StoryTask, TypesByStory
-from story.validators.names_check import NamesFileError, names_check
+from story.validators.names_check import NamesFileError, first_named
 from winslow import Reviewer
 
 from story.imagelist import standing
@@ -43,10 +43,10 @@ class EditStory(TypesByStory, Reviewer, StoryTask):
         return True
 
     def agent_context(self):
-        # Where a name is first named turns on every section's texts: the editor's question, which no writer could
-        # settle alone.
+        # A name the texts name in an earlier section than its row's may stand there with no introduction: the
+        # editor's question, which no writer could settle alone.
         try:
-            first = [line for line in names_check(self.story.name) if " is first named in " in line]
+            first = first_named(self.story.name)
         except (NamesFileError, FileNotFoundError) as error:
             first = [str(error)]
         label = lambda p: f"{p.section} {p.battle}" if isinstance(p, BuildBattle) else p.section  # noqa: E731

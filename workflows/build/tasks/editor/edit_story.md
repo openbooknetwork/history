@@ -23,8 +23,8 @@ Read these first:
   `agents/text.md`, A battle with phase pages.
 - **Introductions.** Each person, state and place is introduced in full on the first page that names it, and by its
   form in `names.yaml` everywhere. A later page keeps a few words on who a person is. The context lists under
-  `first_named` each name the names check finds first named in another section than its row says: introduce it
-  where the story first names it, or say why the row should change.
+  `first_named` each name the texts name in an earlier section than the one its row gives, which is where the
+  sources first name it: see that the page that first names it introduces it in full. The row stands as it is.
 - **Hand over.** Each section's `opens` is what the section before it `hands_on`, and the last page of a section
   and the first of the next read as one story.
 - **The map.** A border that differs between two pages changed on a page between them. A family keeps its state,

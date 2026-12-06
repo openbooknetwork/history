@@ -1,0 +1,9 @@
+İstanbul’un fatihi II. Mehmed, 1481 baharında hedefini kimseye söylemediği bir sefer için ordusuyla Anadolu’ya geçer. Devleti Avrupa’daki toprakları, yani Rumeli’yi ve Anadolu’nun çoğunu elinde tutar, Ağustos 1480’den beri de İtalya’nın topuğundaki Otranto’ya sahiptir. Kaynakların çoğunun verdiği tarihle 3 Mayıs’ta, sefer daha başlamadan Mehmed ordugâhında ölür. Ordugâh [Gebze’nin](@gebze-1481) yakınında bir çayırda, bir başka anlatıma göre de Maltepe’de kuruludur.
+
+İki oğlu da ordugâhtan uzaktadır. Büyük oğul Bayezid [Amasya’yı](@amasya-1481) yönetir, küçük oğul Cem Sultan ise Karaman’ı, başkente Amasya’nın aşağı yukarı yarısı kadar uzaklıktaki [Konya’dan](@konya-1481) yönetir. Sadrazam Karamânî Mehmed Paşa Cem’i tutar ve Cem gelene kadar ölümü gizli tutmaya çalışır, ama ulakları yolda yakalanır. [İstanbul](@istanbul-1481) muhafızı İshak Paşa ile Anadolu beylerbeyi olan ve Bayezid’e evlilik yoluyla bağlı bulunan Sinan Paşa büyük kardeşten yanadır.
+
+Sultanın daimi piyadesi olan yeniçeriler ölümü öğrenince şehre geçer, sadrazamı öldürür, zenginlerin ve aralarında Yahudilerin de bulunduğu gayrimüslimlerin evlerini yağmalar. İshak Paşa onları çoğunlukla para vaatleriyle yatıştırır ve paşalar Bayezid’in oğlu Korkut’u vekil olarak tahta oturtur.
+
+@image bayezid-ii-portrait
+
+Bayezid yaklaşık 4.000 atlıyla Amasya’dan yola çıkar ve 20 ya da 21 Mayıs’ta İstanbul’a girer. 22 Mayıs’taki divanda Korkut yönetimi ona bırakır ve Bayezid, II. Bayezid olarak hüküm sürmeye başlar. Yeniçeriler para ister, öldürme ve yağma için de af dilerler. Sultan parayı cülus bahşişi ve gündeliklerine zam olarak verir; onları affedip affetmediği konusunda anlatımlar ayrılır. Bir anlatıma göre her kapıkulu süvarisi devletin gümüş parası akçeden 1.000, her yeniçeri 300 akçe alır; bir başkasına göre her kapıkulu askeri 3.000 akçe alır ve bir yeniçerinin gündeliği 5 akçeye çıkar. Bayezid, babasının gelir sağlamak için dirliğe çevirdiği vakıfları da eski sahiplerine geri verir.

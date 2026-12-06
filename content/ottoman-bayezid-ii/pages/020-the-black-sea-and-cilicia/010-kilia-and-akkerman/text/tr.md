@@ -1,0 +1,9 @@
+II. Bayezid 1484 yazında Boğdan voyvodası Büyük Stefan’a karşı bizzat sefere çıkar. Boğdan’ın denizde hâlâ elinde tuttuğu iki limanı ister: Tuna deltasındaki [Kili’yi](@kiliya-1484) ve kuzeydoğuda, Turla’nın geniş halicindeki [Belgorod-Dnestrovski’yi](@akkerman-1484) (o zamanki adıyla Akkirman). Ordu karadan yürüyüp Tuna’yı geçer, donanma da erzak, savaş malzemesi ve kuşatma toplarıyla kıyı boyunca ilerler.
+
+Toplar 6 Temmuz’da Kili’ye ateş açar ve gece gündüz ateş eder. Kasabayı birkaç yüz Boğdanlı savunur ve 15 Temmuz’da teslim olurlar. Kırım hanı ve sultanın tâbisi Mengli Giray, Tatarlarıyla orduya katılır ve birlikte Akkirman üzerine yürürler. Akkirman ağustos başında teslim olur: anlatımların çoğuna göre 4 Ağustos’ta, bir başkasına göre on altı günlük bir kuşatmanın ardından. Bu iki kaleyle denizin bütün kıyısı ve Tuna’nın ağızları sultanın olur.
+
+Stefan yardım için Lehistan’a başvurur. Bir anlatıma göre 12 Eylül 1485’te Kolomıya’da Kral IV. Kazimierz’e bağlılık yemini eder. O uzaktayken Rumeli beylerbeyi Hadım Ali Paşa atlılar ve bir miktar yeniçeriyle Boğdan’a akın eder ve 19 Eylül’de adamları Stefan’ın başkenti [Suceava’yı](@suceava-1485) yakar.
+
+@image stephen-the-great-portrait
+
+Sonra uç beyleri Mihaloğlu İskender Bey ile Malkoçoğlu Bali Bey kendi başlarına akına çıkar. 16 Kasım 1485’te Stefan, yanında iki üç bin Leh atlısıyla geri dönmüştür ve onları Kili yakınındaki [Cătlăbuga Gölü’nün](@catlabuga-1485) kıyısında yakalar, yener ve ganimetlerini geri alır. Bir Leh hesabına göre Osmanlıların 8.000, Stefan’ın tarafının 3.000 ölüsü vardır. Akıncılar Tuna’nın ötesine kaçar, ama Stefan anlaşılan kalelere saldıracak kadar güçlü değildir ve kaleler Osmanlı’da kalır. Savaşının nasıl bittiği iki türlü anlatılır: 1487’de ödenen haraç ve iki yıllık birikmiş borçla, ya da ancak Lehistan’ın 1489’da sultanla kendi barışını yapmasından sonra ödenen haraçla.

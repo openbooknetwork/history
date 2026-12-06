@@ -1,0 +1,5 @@
+Osmanlı merkezi dağılmaz. [Selim](@marj-dabiq-the-centre-holds-selim) ve [Hadım Sinan Paşa](@marj-dabiq-the-centre-holds-selim) merkezden iki kanada da asker gönderir ve kanatlar toparlanır. Yeniçeriler tüfekleriyle ateş açar, toplar zincirli hatlarından Memlük atlılarına ateş eder ve Memlük hücumu durur.
+
+Memlük hattının arkasında culban yerinden kıpırdamaz. Karanisa arasında, [Gavri’nin](@marj-dabiq-the-centre-holds-ghawri) kendi memlüklerine savaşın dışında kalmalarını ve işi kıdemlilere bırakmalarını emrettiği söylentisi dolaşır. Bir başka anlatıma göre culban, ilk hücumun şerefi başkalarına verildiği için gücenip kendiliğinden geri durur. Her iki durumda da sultanın kendi memlükleri savaşa girmez.
+
+Osmanlı solunda Şam valisi [Sıbay](@marj-dabiq-the-centre-holds-sibay) çarpışmada atından düşer ve bir Osmanlı askeri onu öldürür. Atabek [Sudun](@marj-dabiq-the-centre-holds-sudun) da düşer. İki komutanı da ölen Memlük sağı bozulur ve büyük bir kısmı dönüp geri gider. Öbür kanatta [Hayır Bey](@marj-dabiq-the-centre-holds-khayr-bey) ve atlıları hâlâ Anadolu kanadıyla çarpışmaktadır.

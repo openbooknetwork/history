@@ -1,0 +1,5 @@
+Önce Memlükler saldırır. Memlük ordusunun komutanı atabek [Sudun](@marj-dabiq-the-charge-sudun), kıdemli memlükler olan karanisayı hücuma sürer, Şam valisi [Sıbay](@marj-dabiq-the-charge-sibay) da onlarla birlikte atılır. Sultan [Gavri](@marj-dabiq-the-charge-ghawri), satın aldığı kendi memlüklerini, yani culbanı sancağının altında yanında tutar ve ileri göndermez.
+
+Atlılar, topların yeniçerilerin önünde arabadan arabaya zincirlenmiş durduğu Osmanlı merkezine saldırır ve toplardan, tüfeklerden adam kaybeder. Sonra bir yelpaze gibi iki yana açılır ve iki Osmanlı kanadına yüklenirler. Halep valisi [Hayır Bey](@marj-dabiq-the-charge-khayr-bey) atlılarıyla Osmanlı sağındaki Anadolu kanadına, Sıbay’ın atlıları da soldaki Rumeli kanadına vurur.
+
+İki kanat da saldırının hızıyla sarsılır ve geri çekilir; merkezi topların ve yeniçerilerin arkasında [Selim’in](@marj-dabiq-the-charge-selim) ve sadrazam [Hadım Sinan Paşa’nın](@marj-dabiq-the-charge-selim) kapıkulu askerleri tek başına tutmak zorunda kalır. Bir anlatıma göre Memlükler yedi sancağı, arabalarındaki topları ve tüfekçileri ele geçirir. Osmanlı hattı öylesine tehlikededir ki Selim geri çekilmeyi düşünür.

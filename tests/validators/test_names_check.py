@@ -2,7 +2,11 @@
 made-up stories in a temporary folder for the branches the real stories do not reach, and asserts the same stdout,
 stderr and exit code as the script gave, kept under expected/test_names_check/ (see recorded.py). On a sample of the
 real stories it asserts only that the port runs to an end. Where node threw, its stack trace is not ported: the port
-prints the line of it that names the error."""
+prints the line of it that names the error.
+
+The port differs from the script in one thing, on purpose: the script's lines "is first named in" are gone, as a
+row's "First named in" says where the sources name it and is no promise about the texts. `first_named()` gives the
+editor the rows the texts name in an earlier section."""
 
 import json
 import os
@@ -34,10 +38,19 @@ def run(cwd, args):
     return recorded(node, roots=[cwd]), port(cwd, args)
 
 
+def without_first_named(code, out):
+    """What the script gave without its lines "is first named in": `ok` and status 0 where it gave no other."""
+    lines = out.split(b"\n")
+    kept = [line for line in lines if b" is first named in " not in line]
+    if kept == lines:
+        return code, out
+    return (code, b"\n".join(kept)) if any(kept) else (0, b"ok\n")
+
+
 def assert_same(cwd, args):
-    """The port answers as the script did."""
+    """The port answers as the script did, less the lines on where a name is first named."""
     (ncode, nout, nerr), (pcode, pout, perr) = run(cwd, args)
-    assert (pcode, pout) == (ncode, nout)
+    assert (pcode, pout) == without_first_named(ncode, nout)
     if ncode == 1 and b"\n    at " in nerr:
         assert perr.strip() and perr.strip() in nerr.splitlines()
     else:
@@ -196,6 +209,33 @@ MADE_UP_CASES = [
 @pytest.mark.parametrize("args", MADE_UP_CASES, ids=lambda a: " ".join(a) or "empty")
 def test_made_up_stories(made_up, args):
     assert_same(made_up, args)
+
+
+def test_no_line_says_where_a_name_is_first_named(made_up):
+    code, out, _ = port(made_up, ["made-up"])
+    assert code == 1 and b" is first named in " not in out and b"has no row in names.md" in out
+
+
+def test_first_named_gives_the_rows_named_before_their_section_and_none_named_after(made_up):
+    env = {**os.environ, "PYTHONPATH": str(REPO)}
+    code = "from story.validators.names_check import first_named; print(chr(10).join(first_named('made-up')))"
+    said = subprocess.run([sys.executable, "-c", code], cwd=made_up, env=env, capture_output=True, text=True)
+    lines = said.stdout.strip().split("\n")
+    one = "content/made-up/pages/010-start/010-one/text/en.md"
+    three = "content/made-up/pages/020-next/group-a/010-three/text/en.md"
+    # Alexander, Philip III and the three officers have rows of 020 and stand in 010; Gedrosia's row is 030
+    assert lines == sorted([
+        f'"Alexander" is named in 010-start, in {one}, before the section of its row, 020: see that this page '
+        "introduces it",
+        f'"Andromachus Menedemus Caranus" is named in 010-start, in {one}, before the section of its row, 020: see '
+        "that this page introduces it",
+        f'"Gedrosia" is named in 020-next, in {three}, before the section of its row, 030: see that this page '
+        "introduces it",
+        f'"Philip III" is named in 010-start, in {one}, before the section of its row, 020: see that this page '
+        "introduces it",
+    ])
+    # Lonely and the Bastard of Orléans have rows of 010 and are first named in 020: no line
+    assert not any("Lonely" in line or "Bastard" in line for line in lines)
 
 
 # The rules a story states for a script: two places of one name, and the `checks` and `works` of names.yaml. The

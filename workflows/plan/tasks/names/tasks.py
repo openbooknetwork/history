@@ -6,7 +6,7 @@ from story.disk import ROOT, first
 
 from story.claims import read_from
 from ...constraints import ClaimsReviewed, PageListAgreed
-from story.names import Names, in_short
+from story.names import Names, in_short, unnamed_commanders
 from story.task import StoryTask
 
 
@@ -33,6 +33,32 @@ class DecideNames(StoryTask):
                     "claims": str((self.story / ".plan" / "research").relative_to(ROOT)),
                     "read": said,
                     "lacks": first(lacks),
+                },
+            )
+        return True
+
+
+class NameBattlePeople(StoryTask):
+    """The commanders of the battle plans stand in the names: a battle plan is written after the names are decided,
+    and may name a commander no claim of its section names. Each commander of a plan is written in forms the names
+    file holds. A story with no battle with phases has nothing to name."""
+
+    groups = "names"
+    agent_name = "names"
+    dependencies = ("decide-names", "write-battle-plan")
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
+
+    def check(self):
+        unnamed, commanders = unnamed_commanders(self.story, self.page_lists)
+        if unnamed:
+            count = sum(map(len, unnamed.values()))
+            self.require_action(
+                f"commanders of the battle plans that the names do not name: {count}",
+                context={
+                    "instructions": self.instructions,
+                    "file": str(Names(self.story).file.relative_to(ROOT)),
+                    "unnamed": unnamed,
+                    "commanders": commanders,
                 },
             )
         return True

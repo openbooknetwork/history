@@ -42,7 +42,9 @@ An entry that stands in no claim, such as the writer of a source, gives the `sec
 and reports each breach in a text or a marker's note.
 """
 
-from story.disk import read_text_yaml, tally, text
+import re
+
+from story.disk import read_json_yaml, read_text_yaml, tally, text
 
 KINDS = {
     "people": ("name", "who"),
@@ -155,6 +157,96 @@ class Names:
         lacks += work_lacks(data["works"], ids) if "works" in data else []
         lacks += check_lacks(data["checks"]) if "checks" in data else []
         return lacks
+
+
+def commanders(plan):
+    """Every commander text of a battle plan as it parses, in its order: of each unit of `sides`, then of each side
+    of the `card`."""
+    if not isinstance(plan, dict):
+        return []
+    sides = [side for side in plan.get("sides") or [] if isinstance(side, dict)]
+    said = [unit.get("commander") for side in sides for unit in side.get("units") or [] if isinstance(unit, dict)]
+    card = plan.get("card") if isinstance(plan.get("card"), dict) else {}
+    for side in card.get("sides") or []:
+        named = side.get("commanders") if isinstance(side, dict) else None
+        said += named if isinstance(named, list) else [named]
+    return list(dict.fromkeys(one.strip() for one in said if text(one)))
+
+
+NOBODY = ("unknown", "unnamed", "none")
+
+
+def people_of(commander):
+    """The people a commander text names. What follows its first comma or bracket says who they are or what they
+    lead, and is left out: "Franjo Berislavić, with the horse of the Zrinskis and the Blagajs" names Franjo
+    Berislavić. What is left is cut at " and " and at ";", and each piece loses the words in lower case that open
+    it: "the ban Emerik Derenčin" names Emerik Derenčin, and "al-Ghawri" stays whole. "unknown" names nobody."""
+    head = re.split(r"[,(]", commander)[0]
+    people = []
+    for piece in re.split(r";|\s+and\s+", head):
+        words = piece.split()
+        while words and not any(letter.isupper() for letter in words[0]):
+            words.pop(0)
+        name = " ".join(words)
+        if name and name.lower() not in NOBODY:
+            people.append(name)
+    return people
+
+
+def forms_of(entry):
+    """The forms a text may write for an entry of names.yaml: its `name`, each `also` and each name of `forms`. A
+    `name` that tells two people apart by words in brackets, "Ali Pasha (Konya)", is its form without them, and
+    a form that opens with "the" is also its form without it."""
+    also = entry.get("also") if isinstance(entry.get("also"), list) else []
+    timed = [form.get("name") for form in entry.get("forms") or [] if isinstance(form, dict)] \
+        if isinstance(entry.get("forms"), list) else []
+    forms = [re.sub(r"\s*\([^)]*\)\s*$", "", form).strip() for form in [entry.get("name"), *also, *timed]
+             if text(form)]
+    # "the Matsuura" also names the "Matsuura band"
+    return forms + [form[4:] for form in forms if form.startswith("the ")]
+
+
+def named(person, finders):
+    """True where every word of a commander's piece that holds a capital letter stands inside a form of the names
+    file. `finders` are the forms as patterns of whole words, the longest first, so "Bıyıklı Mehmed Pasha of
+    Diyarbekir" is named by a man's entry and a place's, and "Mehmed Pasha of Rum" is not named by the "Mehmed" of
+    another man, as its "Pasha" stands in no form."""
+    rest = person
+    for finder in finders:
+        rest = finder.sub(" ", rest)
+    return not any(letter.isupper() for letter in rest)
+
+
+def unnamed_commanders(story, page_lists):
+    """The commanders of the story's battle plans that the names file does not name, by battle, and every
+    commander text of those battles, for the role to read against the entries. A commander is named where the
+    forms of the file's entries, of `people`, `places` and `states`, hold every word of his piece that has a
+    capital letter. A battle whose commanders are all named is left out. So is one whose plan is not written or
+    does not parse, which is its coordinator's to put right, and so is every battle while the names are not
+    written, which is the task `decide-names`. Battles with phases alone have a plan."""
+    names = Names(story)
+    data, problem = names.read() if names.file.is_file() else (None, "not written")
+    if problem or not isinstance(data, dict) or not isinstance(data.get("people"), list):
+        return {}, {}
+    entries = [entry for kind in KINDS for entry in data.get(kind) or [] if isinstance(entry, dict)] \
+        if all(isinstance(data.get(kind) or [], list) for kind in KINDS) else []
+    forms = sorted({form for entry in entries for form in forms_of(entry)}, key=len, reverse=True)
+    finders = [re.compile(rf"(?<![\w-]){re.escape(form)}(?!\w|-\w)") for form in forms]
+    unnamed, said = {}, {}
+    for pages in page_lists.lists:
+        for battle in pages.battles:
+            if battle.get("phases") not in (True, "true"):
+                continue
+            file = pages.folder / "battles" / f"{battle.get('id')}.yaml"
+            plan, problem = read_json_yaml(file) if file.is_file() else (None, "not written")
+            if problem:
+                continue
+            every = commanders(plan)
+            lacking = [person for one in every for person in people_of(one) if not named(person, finders)]
+            if lacking:
+                unnamed[battle["id"]] = list(dict.fromkeys(lacking))
+                said[battle["id"]] = every
+    return unnamed, said
 
 
 def in_short(lacks):

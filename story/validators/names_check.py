@@ -3,10 +3,15 @@ scripts/names-check.mjs, now retired. From the root of the repository:
 
     python -m story.validators.names_check <story> [section number ...]
 
-It reports three things: a capitalised word of a text that names.md does not write, a row first named in another
-section than its "First named in" gives, and a name several people of the People table share that a page uses
-without the words that tell which of them it means, in its text or on its map. `names_check()` returns the
-problems; the command line prints them one a line, or `ok`, and ends with status 1 when there is one.
+It reports two things: a capitalised word of a text that names.md does not write, and a name several people of
+the People table share that a page uses without the words that tell which of them it means, in its text or on its
+map. `names_check()` returns the problems; the command line prints them one a line, or `ok`, and ends with status
+1 when there is one.
+
+A row's "First named in" says where the sources first name it: the section of its claim, decided before any text
+is written. It is no fault of a text or of a row that the texts first name it elsewhere, so the check reports
+none. `first_named()` gives the editor the rows the texts name in an earlier section than that one, where the
+page may lack the introduction.
 
 It also checks the rules a story states for a script, in a page's text and in the notes of its markers, never in
 a label, which is told apart by where it sits on the map:
@@ -435,6 +440,25 @@ def names_check(name, sections=()):
     """The problems of a story's texts against its names.md, sorted, one a line; [] for none.
     `sections` are the section numbers as given on the command line, such as "030" or "30". Raises
     NamesFileError where it cannot check (status 2), and FileNotFoundError for a story with no pages/."""
+    return sorted(scan(name, sections)[0])
+
+
+def first_named(name):
+    """The rows the texts of a story name in an earlier section than the section of their row, a line each, sorted:
+    the editor's to read, since such a page may name a person or a place with no introduction. A row the texts
+    name in its own section or later gives no line. Raises as `names_check` does."""
+    lines = []
+    for row, section, file in scan(name)[1]:
+        said_ = number(row.first)
+        if said_ is not None and number(section) < said_:
+            lines.append(f'"{row.name}" is named in {section}, in {file}, before the section of its row, '
+                         f"{row.first}: see that this page introduces it")
+    return sorted(lines)
+
+
+def scan(name, sections=()):
+    """The problems of a story's texts against its names.md, and each row the texts name with the section and the
+    file that first name it."""
     story = story_dir(name) if name else None
     if not story:
         raise NamesFileError(USAGE)
@@ -623,15 +647,7 @@ def names_check(name, sections=()):
         if at:
             more = f" (and on {len(at) - 1} more page{'s' if len(at) > 2 else ''})" if len(at) > 1 else ""
             problems.append(f'{at[0]}: "{name_}" has no row in names.md{more}')
-    for row in rows:
-        said_, file = number(row.first), first_page.get(row)
-        if said_ is None or not file or not wanted(file):
-            continue
-        section = section_of(file)
-        if number(section) != said_:
-            problems.append(f'{names_file}: "{row.name}" is first named in {section}, in {file}, and its row says '
-                            f"{row.first}")
-    return sorted(problems)
+    return problems, [(row, section_of(first_page[row]), first_page[row]) for row in rows if row in first_page]
 
 
 def write(stream, text):

@@ -14,10 +14,15 @@ Coordinators, writers, the cartographer and the translators all take a name from
 there for any year of the story.
 
 Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `decide-names`. Its file, `workflows/plan/tasks/names/decide_names.md`, says what to decide,
-the layout of the names file, `content/<story>/.plan/names.yaml`, and what your report holds.
+check passes. You have two tasks, each with its file in `workflows/plan/tasks/names/`:
 
-Read these first:
+- `decide-names`, with `decide_names.md`: what to decide, the layout of the names file,
+  `content/<story>/.plan/names.yaml`, and what your report holds.
+- `name-battle-people`, with `name_battle_people.md`: once the battle plans are written, the commanders they name
+  that the names file does not.
+
+For `decide-names`, read these first. For `name-battle-people`, read what its file names, and the claims of the
+battle's section alone:
 
 - `content/<story>/.plan/brief.md`, for the sections and their years.
 - Every claims file of `content/<story>/.plan/research/`, in full: the people, places and states the sources name, and

@@ -48,8 +48,7 @@ def test_sentences_pairs_what_changed_and_lists_the_lines_of_another_file():
 
 def test_reports_keeps_the_lines_of_the_files_and_words_them_as_the_writers_check_does(monkeypatch):
     said = [f'{CLIFF}: "the King" (line 5): name the king', f'{MARCH}: "Awa" (line 2): which Awa',
-            f'content/a-story/.plan/names.md: "Awa" is first named in 050, in {CLIFF}, and its row says 040',
-            f'{CLIFF}: "Noriyori" is first named in 050']
+            'content/a-story/.plan/names.md: a line of the names file, which is no file of the section']
     faults = [{"file": CLIFF, "field": "text", "new": "a long sentence"}, {"file": MARCH, "field": "text", "old": "x"},
               {"file": f"{PAGES}/022-the-cliff/page.yaml", "field": "title", "new": "y"}]
     asked = []

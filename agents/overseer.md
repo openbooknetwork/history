@@ -188,8 +188,8 @@ own.
 1. Check the story as "Checking a story" in `agents/pages.md` says.
 2. Run `uv run python -m story.validators.rules_lint <story>`,
    `uv run python -m story.validators.names_check <story>` and
-   `uv run python -m story.validators.generated_check <story>`, while no agent is writing pages. The first and
-   the last must print `ok`. `generated_check` finds a generated file that is not what its generator writes.
+   `uv run python -m story.validators.generated_check <story>`, while no agent is writing pages. Each must print
+   `ok`. `generated_check` finds a generated file that is not what its generator writes.
 3. Sum the run's cost from `.winslow/local/agents/*.json`, one file for each agent's session (`total_cost_usd`),
    and write it to `decisions.md`.
 4. The user then reads the story on a phone.

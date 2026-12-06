@@ -52,11 +52,8 @@ class SectionTexts:
         ids = [page["id"] for page in self.maps.pages()]
         said, _ = run(["./node_modules/.bin/harita", "check", name, *ids, "--places"])
         lacks = [f"harita check: {line}" for line in said if self.own(line) and not line.startswith("waiting:")]
-        # Where a name is first named turns on which sections are written so far: a story-wide question, which
-        # no section's writer can settle. The rest of the names check is the section's.
         try:
-            lacks += [f"names-check: {line}" for line in names_check(name, [number])
-                      if self.own(line) and " is first named in " not in line]
+            lacks += [f"names-check: {line}" for line in names_check(name, [number]) if self.own(line)]
         except (NamesFileError, FileNotFoundError) as error:
             lacks.append(f"names-check: {error}")
         faults, _ = lint(name, [number])

@@ -154,3 +154,32 @@ def test_the_seats_wait_for_the_story_audit_and_the_wording_seat_for_the_fact_se
     # a fix of the auditor opens the audit again, and both seats wait again
     passed.discard("audit-story")
     assert "story audit" in blocked("revise-facts") and "story audit" in blocked("revise-wording")
+
+
+def test_the_names_role_is_asked_for_the_commanders_of_the_battle_plans(monkeypatch):
+    from winslow.exceptions import TaskActionRequired
+
+    task = next(t for t in load("plan", STORY, monkeypatch).tasks if t.get_name() == "name-battle-people")
+    names_tasks = sys.modules[type(task).__module__]     # the module as Winslow loaded it
+    waits_for = {d.get_name() for d in task.dependent_tasks}
+    assert task.agent_name == "names" and waits_for == {"decide-names", "write-battle-plan"}
+    monkeypatch.setattr(names_tasks, "unnamed_commanders", lambda story, lists: ({}, {}))
+    assert task.check() is True
+    unnamed = {"the-ford": ["İsmail Bey", "Franjo Berislavić"]}
+    said = {"the-ford": ["İsmail Bey, of the sipahis of the Porte", "Franjo Berislavić"]}
+    monkeypatch.setattr(names_tasks, "unnamed_commanders", lambda story, lists: (unnamed, said))
+    with pytest.raises(TaskActionRequired) as asked:
+        task.check()
+    assert "commanders of the battle plans that the names do not name: 2" in str(asked.value)
+
+
+def test_a_story_with_no_battle_plan_asks_the_names_role_for_no_commander(monkeypatch):
+    from story.pagelists import PageList
+
+    # the story read as one whose page lists give no battle: no battle plan task stands, and the task still loads,
+    # waits for the names alone, and passes
+    monkeypatch.setattr(PageList, "battles", property(lambda self: []))
+    tasks = load("plan", STORY, monkeypatch).tasks
+    task = next(t for t in tasks if t.get_name() == "name-battle-people")
+    assert not [t for t in tasks if t.get_name() == "write-battle-plan"]
+    assert {d.get_name() for d in task.dependent_tasks} == {"decide-names"} and task.check() is True

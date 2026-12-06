@@ -1,0 +1,7 @@
+The Croatian horse is now far up the field, fighting the akıncıs, the Ottoman light horsemen, with swords and mixed in among them. When word reaches [Hadım Yakub Pasha](@krbava-the-ambush-yakub) that the ban's foot has almost no horse left to cover it, he orders a general attack by trumpet.
+
+The horse waiting in hiding, perhaps 3,000 men, strikes the left wing from behind. Against it stands only the small following of [Bernardin Frankopan](@krbava-the-ambush-bernardin) and Nikola Frankopan. In the confusion these horsemen cannot form for a counter-charge, and nearly all of them fall one by one. Bernardin Frankopan pulls back with the few survivors of his band. His foot breaks and is destroyed as it flees toward the Krbava stream.
+
+In the middle of the field the first wave of Ottoman horse comes up. The akıncıs open out to let it through, and it strikes the Croatian horse with the lance before the Croats can form again. Many of them fall to that first blow, the horse of [Ivan Frankopan of Cetin](@krbava-the-ambush-cetin) among them. In the second clash the rest find that the armour of the Ottoman horsemen stands up to their blows. [Franjo Berislavić](@krbava-the-ambush-berislavic) leaves his right wing and gets away up the wooded slope nearest to him.
+
+The Ottoman horse, far more numerous, rides straight on into the foot. The ban's foot is now struck from the front and from behind, and the left wing is gone.

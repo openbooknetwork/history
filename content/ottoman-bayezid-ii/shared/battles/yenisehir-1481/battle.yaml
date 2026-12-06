@@ -1,0 +1,19 @@
+lnglat: [29.65, 40.25]
+name: "Battle of Yenişehir"
+date: "June 1481"
+result: "Victory of Bayezid II; Cem flees to Konya and on to Cairo"
+source: https://en.wikipedia.org/wiki/Battle_of_Yeni%C5%9Fehir
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  cem: { color: "#e84393", color_dark: "#f78fc0" }
+images: [cem-sultan-portrait]
+sides:
+  - name: "Bayezid II"
+    color: ottomans
+    commanders: ["Bayezid II", "Sinan Pasha", "Gedik Ahmed Pasha"]
+    strength: "Fisher: Gedik Ahmed Pasha brought 16,000 from Valona; the whole army not given"
+  - name: "Cem"
+    color: cem
+    commanders: ["Cem", "Gedik Nasuh"]
+    strength: "Fisher: perhaps 20,000 at Bursa"

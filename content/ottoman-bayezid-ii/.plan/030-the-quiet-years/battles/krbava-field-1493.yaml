@@ -1,0 +1,131 @@
+id: krbava-field-1493
+name: Battle of Krbava Field
+date: "9 September 1493"
+sources:
+  - file: .references/hrcak.srce.hr-file-229955.txt
+    gives: >-
+      Kužić, "Bitka Hrvata", the military analysis of the battle (file lines 510-686, 809-861) and the figures
+      (lines 950-1086): the raiders gathered again before Modruš and coming out on the north-west edge of Krbava
+      Field; the ban's army in three mixed groups, right wing Berislavić, centre Ivan Frankopan of Cetin, left wing
+      Bernardin and Nikola Frankopan, the ban probably with a reserve of foot; the horse of each group; the larger
+      body of Ottoman horse sent round in hiding on a right-hand turn; the feint of the akıncıs and the pursuit by
+      the Croatian horse, the foot trying to follow; the trumpet, the blow of the hidden horse on the left wing
+      and Bernardin's foot destroyed fleeing toward the Krbava stream; Berislavić leaving the field by the wooded
+      slope; the foot of the centre and the left surrounded with the reserve; the four stages of the battle; the
+      fight moving south-east to north-west over the plain with woods on both flanks and the dead lying about a
+      mile long; the horse of Mehmed Bey on the right and of İsmail Bey on the left striking the foot; the
+      surrender when the ban was taken
+    claims: ["030.8", "030.10", "030.11", "030.12"]
+  - file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt
+    gives: "Hammer II: the pass barred, the talks, the way cut through a wood, the battle at Udbina on 9 September, 5,700 dead, the three Derenčins taken, of the three Frankopans one killed, one taken, one escaped"
+    claims: ["030.9", "030.12", "030.13"]
+  - file: .references/archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+    gives: "Iorga: the ban with the count of Cetin, Nikola and Bernardin Frankopan, two Zrinskis and two Blagajs, 2,000 horse and 6,000 foot, against 2,000 picked sipahis of the Porte mixed with akıncıs; a short fight, the whole Croatian nobility taken or killed"
+    claims: ["030.10", "030.11", "030.13"]
+  - file: .references/hrcak.srce.hr-file-313014.txt
+    gives: "Kekez: the date, the dead from 1,000 to 26,000 in the sources, a report of days after with 3,500 dead and the ban among them, no land lost"
+    claims: ["030.10", "030.12", "030.13", "030.14"]
+ground:
+  field: >-
+    Krbava Field near Udbina (030.10), a long plain running north-west to south-east between wooded slopes on
+    both sides (Kužić, lines 829-830). The Krbava stream runs down the plain from near Udbina to the north-west;
+    Bernardin's foot fled toward it (Kužić, line 672). The ground file krbava-field-1493-ground.geojson holds the
+    stream, from OpenStreetMap (Natural Earth has nothing that small). The raiders, gathered again before Modruš,
+    came out on the north-west edge of the field (030.8). The fight moved over the plain from south-east to
+    north-west, and the dead lay over about one mile (about 1,400 to 1,480 m) and a good width (Kužić, lines
+    821-830).
+  facing: >-
+    The ban's army faces north-west, up the field toward the Ottomans; the Ottoman main body faces south-east.
+    Sourced: the Ottomans come out on the north-west edge (030.8) and the ban's army fights its way from south-east
+    to north-west (030.10, Kužić lines 825-830). So the Croatian right wing, Berislavić, stands on the north-east
+    side of the plain and the left wing, the Frankopans of Brinje and Tržac, on the south-west side.
+  front: "unknown: no source gives the width of either line; the field of the dead, about a mile long, is the length of the fight, not of a front"
+  basis: sourced
+sides:
+  - name: Ottoman raiders
+    family: ottomans
+    units:   # right to left, facing south-east: the Ottoman right faces the Croatian left
+      - { id: hidden-horse, type: cavalry, strength: "Kužić: about 3,000, a figure he doubts", claim: "030.10" }
+      - { id: mehmed-bey-horse, type: cavalry, commander: "Mehmed Bey, of the sipahis of the Porte", strength: "Kužić: the two regiments of Mehmed Bey and İsmail Bey together 2,000; Iorga: 2,000 picked sipahis of the Porte", claim: "030.11" }
+      - { id: akinci-screen, type: light cavalry, strength: unknown, claim: "030.10" }
+      - { id: pasha-main, type: cavalry, commander: Hadım Yakub Pasha, strength: "Kužić: the sipahis and akıncıs of the sanjak of Bosnia about 4,000, with the Anatolian emirs' bands making the army about 8,000; Hammer: 8,000", claim: "030.11" }
+      - { id: ismail-bey-horse, type: cavalry, commander: "İsmail Bey, of the sipahis of the Porte", strength: "with mehmed-bey-horse, 2,000 (Kužić)", claim: "030.11" }
+  - name: Croatia and Hungary
+    family: croatia
+    units:   # right to left, facing north-west: the Croatian right faces the Ottoman left
+      - { id: berislavic-horse, type: cavalry, commander: "Franjo Berislavić, with the horse of the Zrinskis and the Blagajs", strength: "Kužić: 600 (600 to 800 Slavonian horse)", claim: "030.10" }
+      - { id: berislavic-foot, type: infantry, commander: Franjo Berislavić, strength: "Kužić: about 2,000 Slavonian foot", claim: "030.11" }
+      - { id: cetin-horse, type: cavalry, commander: "Ivan Frankopan of Cetin, with the horse of the late count of Krbava", strength: "Kužić: 800", claim: "030.10" }
+      - { id: cetin-foot, type: infantry, commander: Ivan Frankopan of Cetin, strength: "Kužić: the foot of the Frankopans and the count of Krbava about 5,000 together, shared with the left wing", claim: "030.11" }
+      - { id: ban-reserve, type: infantry, commander: Emerik Derenčin, strength: "Kužić: about 2,000 hired foot, with no more than 100 horse", claim: "030.11" }
+      - { id: frankopan-horse, type: cavalry, commander: "Bernardin Frankopan and Nikola Frankopan", strength: "Kužić: 300 each, 600", claim: "030.10" }
+      - { id: frankopan-foot, type: infantry, commander: "Bernardin Frankopan and Nikola Frankopan", strength: "part of the 5,000 Frankopan foot (Kužić)", claim: "030.11" }
+phases:
+  - page: krbava-the-feint
+    title: "The feint"
+    opens: >-
+      Morning of 9 September 1493, after six by Divnić, about nine by Hasištejnsky (Kužić, lines 809-811). The
+      ban's army stands across the plain facing north-west in three mixed groups set close together: on the right
+      berislavic-horse in front of berislavic-foot, in the centre cetin-horse before cetin-foot, on the left
+      frankopan-horse before frankopan-foot (030.10). The ban probably leads ban-reserve, which stands behind the
+      centre (030.10 for the reserve; behind the centre is a reconstruction from its being a reserve). Horse in
+      front of foot in each group is a reconstruction from Kužić's account that the horse rode off and left the
+      foot without cover. At the north-west edge of the field the Ottoman main body under Hadım Yakub Pasha, out
+      of the Croats' sight, with akinci-screen thrown forward toward the ban's line (030.8, 030.10).
+      hidden-horse has already gone round on a right-hand turn, in hiding, into the depth beyond the ban's left
+      (030.10); its way along the wooded south-west slope is a reconstruction from the ground and from where it
+      strikes.
+    moves:
+      - { unit: hidden-horse, does: "goes round the ban's army on a right-hand turn, hidden, and waits behind its left wing for the signal", basis: sourced, claim: "030.10" }
+      - { unit: akinci-screen, does: "attacks the front of the ban's army and, after the first contact, flees back north-west toward the main body, as planned", basis: sourced, claim: "030.10" }
+      - { unit: berislavic-horse, does: "most of it takes up the challenge and rides after the akıncıs in broken order", basis: sourced, claim: "030.10" }
+      - { unit: cetin-horse, does: "most of the horse of the centre follows", basis: sourced, claim: "030.10" }
+      - { unit: frankopan-horse, does: "most of the horse of the left follows, leaving only the small following of Bernardin and Nikola", basis: sourced, claim: "030.10" }
+      - { unit: frankopan-foot, does: "tries to follow the horse, and falls behind", basis: sourced, claim: "030.10" }
+      - { unit: cetin-foot, does: "probably tries to follow as well (Kužić)", basis: sourced, claim: "030.10" }
+    decides: "The Croatian horse is drawn north-west after the akıncıs, away from its foot, which is left with almost no cover; the Ottoman main body is still unseen."
+  - page: krbava-the-ambush
+    title: "The ambush"
+    opens: >-
+      The Croatian horse is far up the field to the north-west, fighting the akıncıs with swords, mixed in among
+      them; the foot of the left and the centre is strung out behind it; berislavic-foot and ban-reserve stand
+      behind (030.10). Their places are a reconstruction from the phase before. hidden-horse waits in the rear of
+      the left wing; the Ottoman main body stands at the north-west edge (030.10).
+    moves:
+      - { unit: pasha-main, does: "told that the Christian foot is without cover, Hadım Yakub Pasha orders the general attack by trumpet", basis: sourced, claim: "030.10" }
+      - { unit: hidden-horse, does: "strikes from behind into the left wing; the few horse of Bernardin and Nikola cannot form for a counter-charge and nearly all fall", basis: sourced, claim: "030.10" }
+      - { unit: frankopan-foot, does: "breaks and is destroyed fleeing south-west toward the Krbava stream", basis: sourced, claim: "030.10" }
+      - { unit: frankopan-horse, does: "Bernardin Frankopan pulls back with the few survivors of his band", basis: sourced, claim: "030.10" }
+      - { unit: akinci-screen, does: "opens out as the first wave of Ottoman horse comes up in the middle of the field, which strikes the mixed Croatian horse with the lance", basis: sourced, claim: "030.10" }
+      - { unit: pasha-main, does: "its armoured horse charges the Croatian horse in the middle of the field, then rides on into the foot", basis: sourced, claim: "030.10" }
+      - { unit: cetin-horse, does: "many fall to the first lance blow; the rest find the Ottoman horse armoured in the second clash", basis: sourced, claim: "030.10" }
+      - { unit: berislavic-horse, does: "Berislavić leaves the field and gets away up the wooded slope nearest to him, on the right", basis: sourced, claim: "030.10" }
+    decides: "The left wing is destroyed, the Croatian horse is beaten and Berislavić is gone; the Ottoman horse is on the foot from the front and from behind."
+  - page: krbava-the-encirclement
+    title: "The encirclement"
+    opens: >-
+      The foot of the centre and of the left is already surrounded, with what is left of ban-reserve (030.10).
+      berislavic-foot stands on the right with no horse; where it went no source says, and it is shown among the
+      foot caught in the ring, a reconstruction from Kužić's count of over 2,400 Slavonian dead (030.12). The
+      ban's men push north-west toward the main body under Hadım Yakub Pasha (030.10).
+    moves:
+      - { unit: ban-reserve, does: "the ban's men put the weight of their attack on the Ottoman main body with Hadım Yakub Pasha at its head, leaving their rear and flanks open", basis: sourced, claim: "030.10" }
+      - { unit: mehmed-bey-horse, does: "strikes again and again into the rear and the flank of the foot from the Ottoman right", basis: sourced, claim: "030.10" }
+      - { unit: ismail-bey-horse, does: "strikes again and again into the other flank from the Ottoman left, cutting down the foot trying to follow the ban", basis: sourced, claim: "030.10" }
+      - { unit: cetin-foot, does: "fights hardest of the army with the ban's contingent, and is cut down from the place of the ambush to the place of surrender", basis: sourced, claim: "030.12" }
+      - { unit: ban-reserve, does: "the ban is taken; the Christian soldiers give themselves up and the fighting stops", basis: sourced, claim: "030.10" }
+    decides: "An Ottoman victory: the Croatian army is destroyed and its nobility killed or taken; the dead lie over about a mile of the plain (030.10, 030.12)."
+card:
+  site: Krbava Field, near Udbina
+  sides:
+    - name: Ottoman raiders
+      family: ottomans
+      commanders: [Hadım Yakub Pasha]
+      strength: "Hammer and Kužić: about 8,000; Iorga: 2,000 sipahis of the Porte with akıncıs"
+      casualties: "Kužić: about 1,000"
+    - name: Croatia and Hungary
+      family: croatia
+      commanders: [Emerik Derenčin, Bernardin Frankopan, Ivan Frankopan of Cetin, Franjo Berislavić]
+      strength: "Kužić: about 11,600 (2,400 horse, 9,200 foot); Iorga: 2,000 horse and 6,000 foot"
+      casualties: "Kekez: from 1,000 to 26,000 in the sources; a report of days after, in Kekez: 3,500; Hammer: 5,700; Kužić: about 9,600"
+  outcome: "Ottoman victory; the Croatian nobility killed or taken, no land gained"

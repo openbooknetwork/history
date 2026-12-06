@@ -1,0 +1,19 @@
+lnglat: [35.1, 36.95]
+name: "Battle of Ağa Çayırı"
+date: "mid-August 1488"
+result: "Mamluk victory; the Ottoman army falls back to Ereğli"
+source: https://en.wikipedia.org/wiki/Battle_of_Aga-Cayiri
+default_language: en
+families:
+  mamluks: { color: "#b67dba", color_dark: "#f5c5f8" }
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+images: [mamluk-helmet-15th-century]
+sides:
+  - name: "Mamluk Sultanate"
+    color: mamluks
+    commanders: ["Azbak"]
+    strength: "Fisher: about 40,000"
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Hadım Ali Pasha"]
+    strength: "Fisher: about 60,000"

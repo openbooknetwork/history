@@ -1,0 +1,119 @@
+granada-and-the-exiles:
+  bbox: [-6.0, 33.5, 30.5, 44.5]
+  zones: [granada-1491, spain-1481, portugal-1481, france-1492, hafsids-1492, papal-states-1481, naples-1481, venice-1489, ragusa-1481, ottomans-1484, knights-1481, chios-1481, hungary-1481, wallachia-1481, mamluks-1481]
+  routes:
+    - id: kemal-reis-1492
+      family: ottomans
+      stations: [Annaba, Balearic Islands, Malta, Gallipoli]
+      passage: "Bostan, TDV 'Kemal Reis', the paragraph of 892-901 AH"
+      basis: reconstruction
+      why: Bostan names the coasts of France, the Balearics and Malta struck in 1492 and the return to Gallipoli, in that order, but no start and no line at sea. The start at Annaba, one of his North African bases, and the sea path between the stations are inferred; the French coast, which he names without a town, is left off the line.
+  markers:
+    granada: { name: Granada, what: "Ferdinand and Isabella enter, 2 January 1492", basis: sourced }
+    malaga: { name: Málaga, what: "sacked by Kemal Reis", basis: sourced }
+    bejaia: { name: Béjaïa, what: "a base of Kemal Reis's raids", basis: sourced }
+    gallipoli-1492: { name: Gallipoli, what: "Kemal Reis comes back with booty, 1492", basis: sourced }
+    istanbul-1492: { name: Istanbul, what: "Jews from Spain settle, from 1492", basis: sourced }
+    salonica: { name: Thessaloniki, what: "Jews from Spain settle, from 1492", basis: sourced }
+  unmarked:
+    Djerba: "a base of Kemal Reis's beside Béjaïa; the page marks one base for all three"
+    Annaba: "the start of the route; a base beside Béjaïa"
+    Malta: "a coast struck in 1492; a station of the route, passed through"
+the-field-of-blood:
+  bbox: [13.4, 43.2, 18.6, 46.8]
+  zones: [ottomans-1484, hungary-1481, venice-1489, ragusa-1481, papal-states-1481, naples-1481]
+  routes:
+    - id: yakub-pasha-1493
+      family: ottomans
+      stations: [Jajce, Una, Slunj, Kupa, Zagreb, Modruš, Krbava Field]
+      passage: "Hammer, GOR II, the raid of 1493 (file lines 20740-20800); Kužić on the plunder and the rally before Modruš"
+      basis: reconstruction
+      why: Hammer gives Jajce, the Una crossing at Ostrovica, Slunj and the Kupa in order, after Sadeddin; Kužić the plunder round Zagreb and the rally before Modruš; Krbava Field is the battle. The line between the stations is inferred, and the plunder of Carniola and Styria is told in text, not drawn, since no source gives its course.
+    - id: derencin-1493
+      family: croatia
+      stations: [Brinje, Krbava Field]
+      passage: "Kužić, the truce below Sokolac at the end of August 1493; Hammer, GOR II, the Croats bar the way back"
+      basis: reconstruction
+      why: Kužić puts the ban's camp below Sokolac at Brinje when the truce is made, and the battle is on Krbava Field; the road between is inferred.
+  markers:
+    jajce: { name: Jajce, what: "holds against Yakub Pasha, 1493", basis: sourced }
+    una: { name: Una, what: "raiders cross at Ostrovica, 1493", basis: reconstruction, why: "Hammer gives Ostrovica on the Una; the point stands at the castle's site on the river." }
+    zagreb: { name: Zagreb, what: "its country plundered, 1493", basis: sourced }
+    modrus: { name: Modruš, what: "the raiders gather again before the battle, 1493", basis: sourced }
+    udbina: { name: Udbina, what: "the battle is fought nearby, 9 September 1493", basis: sourced }
+  unmarked:
+    Slunj: "a station the raiders pass through"
+    Kupa: "a river the raiders cross; a station of the route"
+    Celje: "plundered in Styria, outside the frame's point of the event"
+    Ptuj: "plundered in Styria, outside the frame's point of the event"
+    Brinje: "the ban's camp below Sokolac; the start of his route"
+    Krbava Field: "the battle's site; the card stands there, and Udbina marks the field"
+cem-at-naples:
+  bbox: [11.0, 37.0, 30.0, 43.8]
+  zones: [papal-states-1481, naples-1481, spain-1492, venice-1489, ragusa-1481, ottomans-1484, hungary-1481, wallachia-1481, knights-1481, chios-1481, moldavia-1484, crimea-1481, mamluks-1481, poland-1481]
+  routes:
+    - id: charles-viii-1495
+      family: france
+      stations: [Rome, Capua, Aversa, Naples]
+      passage: "Thuasne, Djem-Sultan, the march from Rome to Naples (file lines 32600-33520)"
+      basis: reconstruction
+      why: Thuasne gives Cem leaving Rome with the king, falling ill before Capua, and carried by litter to Aversa and then Naples; the line between them is inferred.
+    - id: cem-body-1499
+      family: cem
+      stations: [Naples, Vlorë, Gallipoli, Bursa]
+      passage: "Fisher, Foreign Relations of Turkey, ch. 3, the return of Jem's body (file lines 2536-2544)"
+      basis: reconstruction
+      why: Fisher gives the body carried to Valona in April 1499 and to Gallipoli and Bursa in August; the sea path between is inferred.
+  markers:
+    rome-1495: { name: Rome, what: "the pope gives Cem up to Charles VIII, January 1495", basis: sourced }
+    capua: { name: Capua, what: "Cem falls ill on the march, February 1495", basis: sourced }
+    naples-1495: { name: Naples, what: "Cem dies here, 25 February 1495, by Thuasne and the TDV; Fisher has Capua", basis: sourced }
+    bursa-1499: { name: Bursa, what: "Cem buried at the Muradiye, 1499", basis: sourced }
+  unmarked:
+    Aversa: "a station of the march, passed through"
+    Vlorë: "a station of the body's road home"
+    Gallipoli: "a station of the body's road home"
+    Istanbul: "alms given for Cem's soul; named in passing"
+    Edirne: "alms given for Cem's soul; named in passing"
+the-new-fleet:
+  bbox: [24.0, 30.0, 36.0, 43.0]
+  zones: [ottomans-1484, mamluks-1481, venice-1489, knights-1481, chios-1481, wallachia-1481, moldavia-1484, crimea-1481, hungary-1481, poland-1481]
+  routes:
+    - id: kemal-reis-1498
+      family: ottomans
+      stations: [Istanbul, Alexandria]
+      passage: "Bostan, TDV 'Kemal Reis', the year 903 AH"
+      basis: reconstruction
+      why: Bostan has Kemal carry the revenues for Mecca and Medina by sea to Alexandria in 1498; the start at Istanbul, where the fleet lay, and the sea lane through the Aegean are inferred.
+  markers:
+    istanbul-1496: { name: Istanbul, what: "the fleet rebuilt, over 250 ships by 1496", basis: sourced }
+    sinop-1495: { name: Sinop, what: "a new göke built, 1495", basis: sourced }
+    alexandria-1498: { name: Alexandria, what: "Kemal Reis brings the revenues for Mecca, 1498", basis: sourced }
+  unmarked:
+    Rhodes: "the knight Centurione's order; the fight is placed nowhere by the sources"
+    Mecca: "the holy city the revenues are for; outside the frame"
+    Medina: "the holy city the revenues are for; outside the frame"
+poland-and-moldavia:
+  bbox: [22.5, 44.8, 31.5, 50.6]
+  zones: [poland-1481, moldavia-1484, ottomans-1484, hungary-1481, wallachia-1481, crimea-1481]
+  routes:
+    - id: john-albert-1497
+      family: poland
+      stations: [Lviv, Suceava, Bukovina forests, Lviv]
+      passage: "Iorga, GOR II, the campaign of 1497 (file lines 47480-47512)"
+      basis: reconstruction
+      why: Iorga gives the Poles' turn to Suceava, the defeat in the forests of Bukovina on the retreat and the king in Lemberg on 12 November; the start at Lviv and the line between the stations are inferred.
+    - id: danube-begs-1498
+      family: ottomans
+      stations: [Bilhorod-Dnistrovskyi, Lviv]
+      passage: "Iorga, GOR II, 1498 (file lines 47513-47517); Hammer, GOR II, the two raids of 1498 (file lines 21060-21100)"
+      basis: reconstruction
+      why: Iorga has the sanjak beys of Kiliya and Akkerman before Lemberg in May 1498, and claim 030.32 the Dniester crossed by a bridge of boats; the line between is inferred.
+  markers:
+    suceava-1497: { name: Suceava, what: "the Poles fail before its castle, autumn 1497", basis: sourced }
+    cosmin-forest: { name: Cosmin Forest, what: "the Polish army destroyed, October 1497", basis: reconstruction, why: "Iorga gives only the forests of Bukovina; the site follows the battle article's name, on the road from Suceava to Chernivtsi." }
+    lwow: { name: Lviv, what: "Ottoman raiders before its walls, May 1498", basis: sourced }
+    kiliya-1498: { name: Kiliya, what: "its sanjak bey rides into Poland, 1498", basis: sourced }
+    akkerman-1498: { name: Bilhorod-Dnistrovskyi, what: "its sanjak bey rides into Poland, 1498", basis: sourced }
+  unmarked:
+    Dniester: "the river crossed by a bridge of boats; it shows on the base map"

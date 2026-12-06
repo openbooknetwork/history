@@ -1,0 +1,13 @@
+# Zones that take the outline of a shared zone or of another zone of this story, under their own name. Written by
+# hand beside content/ottoman-bayezid-ii/.plans/zones.mjs, which draws the zones they name.
+#
+# The shared zones of the map design. ottomans-1481 is the shared zone itself and needs no entry.
+dulkadir-1481: { zone: dulkadir-1451, name: "Beylik of Dulkadir" }
+knights-1481: { zone: knights-1421, name: "Knights of Saint John" }
+ragusa-1481: { zone: ragusa-1451, name: "Republic of Ragusa" }
+crimea-1481: { zone: crimea-1481, name: "Crimean Khanate" }
+# Stages. A zone is cut once for the whole story by every zone of a lower priority number that shares any page with
+# it, so a state that only loses land to such a zone keeps one outline, and each stage is an entry that shares its
+# pages with the zone that takes the land:
+aq-qoyunlu-1503: { zone: aq-qoyunlu-1481, name: "Aq Qoyunlu" }                    # with safavids-1503: Diyarbekir and Arab Iraq left
+moldavia-1484: { zone: moldavia-1481, name: "Principality of Moldavia" }          # with ottomans-1484 and -1503: Kilia, Akkerman and the Budjak gone

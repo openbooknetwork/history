@@ -1,0 +1,17 @@
+lnglat: [29.27, 45.45]
+name: "Kilia and Akkerman"
+date: "July – August 1484"
+result: "Ottoman victory; Kilia surrenders on 15 July and Akkerman in early August 1484"
+source: https://en.wikipedia.org/wiki/Moldavian_Campaign_(1484–1486)
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  moldavia: { color: "#7e5a2c", color_dark: "#bf9a68" }
+images: [akkerman-fortress-walls]
+sides:
+  - name: "Ottoman Empire and the Crimean Khanate"
+    color: ottomans
+    commanders: ["Bayezid II", "Mengli Giray"]
+  - name: "Moldavia"
+    color: moldavia
+    commanders: []

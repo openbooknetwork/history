@@ -1,0 +1,13 @@
+step: build
+task: read-story
+status: pass
+changed_files:
+  - content/ottoman-selim-i/pages/110-the-last-years/010-home-through-syria/text/en.md
+unresolved: []
+stale: []
+# Round 3 of read-story-acf4e7a7. It read again the pages changed since round 2: the texts of
+# the-father-gives-way, selim-clears-the-field, kochisar, ridaniya and home-through-syria, and the maps of the
+# nine pages that list a zone to close a bare patch. All rounds: fixed 2, both texts (100 ridaniya in round 2,
+# 110 home-through-syria in round 3: a past body sentence put in the present with its date). Sent back: 0.
+# No fault of the plan. In the local static build the page images came out as broken icons in the captures;
+# the images are unchanged since round 2 and the strict build passes, so no failure was written.

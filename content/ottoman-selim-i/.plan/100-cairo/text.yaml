@@ -1,0 +1,252 @@
+# text.yaml of section 100, Cairo: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "October 1516 – October 1517"
+  opens: >-
+    Al-Ghawri fell at Marj Dabiq in August 1516, and Selim holds Syria, Lebanon and Palestine to Gaza from his camp
+    outside Damascus. Khayr Bey, the governor of Aleppo, has gone over to him, and the Abbasid caliph al-Mutawakkil,
+    left behind by the beaten army, is in his hands. The Mamluks still hold Egypt and Sinai. The section before ends
+    with Sinan Pasha going ahead towards Gaza with 4,000 men and Selim leaving Damascus on 15 December.
+  introduces:
+    - Tumanbay
+    - Janbirdi al-Ghazali
+    - Yunus Pasha
+    - Ayas Agha
+    - Abu Numayy
+    - Barakat, the Sharif of Mecca
+    - Piri Reis
+    - Khan Yunis
+    - Arish
+    - Salihiyya
+    - Ridaniya
+    - Muqattam hills
+    - Bulaq
+    - Citadel of Cairo
+    - Zuwayla gate
+    - Giza
+    - Mecca
+    - Medina
+    - Aden
+  hands_on: >-
+    Egypt is an Ottoman province under Khayr Bey, with a garrison in the Citadel; the Mamluk sultanate is ended and
+    Tumanbay is dead. The sultan protects Mecca and Medina, feeds them from Egypt and has the Red Sea to defend
+    against the Portuguese. The caliph is in Istanbul. Selim is in Damascus from 7 October 1517 with the spoil of
+    Egypt, and Janbirdi al-Ghazali, who went over to him, is still to be given Syria (section 110).
+  left_out:
+    - event: "The Ottoman capture of Gaza on 28 October 1516, and the Wikipedia lead that gives that date to the battle"
+      why: "Wikipedia alone gives it (claim 100.6), and the decided date is 21 December; the brief's ruling lets a page name 28 October, and this plan does not, as the date belongs to the capture of Gaza and not to the fight."
+    - event: "Al-Mutawakkil's release by Süleyman, his return to Cairo and death in 1538 (Lane-Poole)"
+      why: "After Selim's death, outside the story's years; no claim of the section."
+    - event: "Al-Ghawri's son Muhammad among those shipped to Istanbul (Emecen, claim 100.54's quote)"
+      why: "A name in a list; the page names the caliph and the notables, scholars and craftsmen."
+pages:
+  tumanbay-and-gaza:
+    account: >-
+      After al-Ghawri's death Tumanbay, his Circassian nephew, great dawadar and deputy in Cairo, is made sultan
+      after first refusing; the caliph's old father performs the investiture, as the caliph is Selim's prisoner
+      (Kanat: Friday 10 October; Ibn Iyas: Friday 14 Ramadan). Selim offers him Egypt from Gaza onwards as his
+      governor if coins are struck and the Friday prayer said in Selim's name. Tumanbay leans to it, but his emirs
+      refuse and the envoys are killed. He sends Janbirdi al-Ghazali towards Gaza; Selim sends the grand vizier
+      Sinan Pasha ahead from Damascus. The two meet at Khan Yunis, south-west of Gaza, on 21 December 1516: the
+      Mamluks are beaten, many emirs fall, and al-Ghazali, wounded, rides back to Cairo with a few men. In Gaza the
+      people, told the Mamluks had won, rise on the Ottoman garrison, and Selim has them massacred. Ibn Iyas places
+      the fight at al-Sheri'a near Baisan and Arnold dates it 19 December. The map shows Egypt and Sinai still
+      Mamluk. The Mamluk route between Cairo and Khan Yunis is a reconstruction along the desert road.
+    files:
+      - { file: .references/islamansiklopedisi.org.tr-tomanbay.txt, read: "Tumanbay's accession, Selim's offer, the fight at Gaza" }
+      - { file: .references/islamansiklopedisi.org.tr-hadim-sinan-pasa.txt, read: "Gaza, Khan Yunis, 21 December" }
+      - { file: .references/archive.org-download-india.history.resource.106144-106144-djvu.txt.txt, read: "lines 3850-3930, the accession; 4020-5045, al-Ghazali sent to Gaza and beaten" }
+      - { file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt, read: "lines 33400-33500, the envoys, the army of al-Ghazali and the order at Khan Yunis" }
+      - { file: .references/islamansiklopedisi.org.tr-ridaniye-savasi.txt, read: "the opening paragraphs, al-Ghazali sent to Gaza" }
+    passages: ["Ibn Iyas, tr. Salmon, the year 922, Ramadan to Dhu'l-Qa'da", "Hammer, vol. 2, book 24"]
+    disputes:
+      - { claim: "100.2", how: "the envoys were killed: Hammer has the emir Alan Bay behead them, Kanat has Tumanbay order it; the body says they were killed and names both accounts in a clause or neither" }
+      - { claim: "100.3", how: "al-Ghazali's force is given as Emecen's 5,000 and Hammer's 10,000, with Ibn Iyas calling it small" }
+      - { claim: "100.4", how: "Sinan Pasha's vanguard: 4,000 in Emecen, 5,000 in Hammer" }
+      - { claim: "100.6", how: "the body tells the fight at Khan Yunis on 21 December 1516 and adds that Ibn Iyas puts it near Baisan" }
+      - { claim: "100.7", how: "the order of battle is Hammer's alone and goes on the card's commanders; the body need not give it" }
+    sources:
+      - "C. Kanat, 'Tomanbay', TDV İslâm Ansiklopedisi, 2012"
+      - "Ş. Turan, 'Hadım Sinan Paşa', TDV İslâm Ansiklopedisi, 1997"
+      - "F. Emecen, 'Ridâniye Savaşı', TDV İslâm Ansiklopedisi, 2008"
+      - "Ibn Iyas, An Account of the Ottoman Conquest of Egypt, tr. W. H. Salmon, 1921"
+      - "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2, 1828"
+    images:
+      - { name: khan-yunis-caravanserai, shows: "the Mamluk caravanserai (khan) of Khan Yunis, built in 1387", "on": card gaza-1516 }
+      - { name: mamluk-horseman, shows: "a Mamluk horseman in armour, of the late fifteenth or early sixteenth century" }
+  ridaniya:
+    account: >-
+      Selim reaches Gaza on 2 January 1517 and leaves it on 9 January; Sinan Pasha and Khayr Bey go ahead with
+      6,000. The army crosses Sinai by Arish (11 January) and Salihiyya (16 January), Bilbeis and Khanqa, and rains
+      spare it the thirst it feared, though Bedouin raid the camp; on 20 January it is at Birkat al-Hajj, a few hours
+      from Cairo, and a muster there counts 20,000, half the army having been left on the eastern frontier (Emecen).
+      Tumanbay wanted to meet the Ottomans at Salihiyya as they came out of the desert, but gave way to his emirs
+      and fortified a line at Ridaniya: a ditch from the Muqattam hills to the Nile (Emecen) or to the fields of
+      Matariyya (Ibn Iyas), guns from Alexandria and the Citadel behind shields and wooden screens, some heavy guns
+      buried in the sand. Some Ottoman sources give the ditch as four miles and the guns as 200, which Emecen doubts.
+      Ibn Iyas gives Tumanbay about 20,000 horse, Mamluks and Bedouin, under about thirty standards. From prisoners,
+      spies and Khayr Bey's men Selim learns of the hidden guns and decides to go around the line by the Muqattam
+      hills. Whether al-Ghazali had already betrayed the plan is disputed. The battle is fought on Thursday 22
+      January 1517; Hammer gives the next day. The account stops as the armies face each other: the course of the
+      battle, Sinan Pasha's death, the losses and the rout are the phase pages'. The map shows the armies coming to
+      the field and nothing of the end.
+    files:
+      - { file: .references/islamansiklopedisi.org.tr-ridaniye-savasi.txt, read: "the march across Sinai, the line at Ridaniya, the plan to go around it" }
+      - { file: .references/islamansiklopedisi.org.tr-selim-i.txt, read: "the Egyptian campaign: Gaza, Arish, Salihiyya, Ridaniya" }
+      - { file: .references/archive.org-download-india.history.resource.106144-106144-djvu.txt.txt, read: "lines 5085-5760, the camp and the ditch at Raidaniyya" }
+      - { file: .references/archive.org-download-mamelukeorslaved00sirw-mamelukeorslaved00sirw-djvu.txt.txt, read: "lines 8480-8530, the march from Arish and the entrenchment at Ridanieh" }
+      - { file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt, read: "lines 33580-33660, the desert march, al-Ghazali, Khayr Bey and the Muqattam" }
+    passages: ["Ibn Iyas, tr. Salmon, the year 922, Dhu'l-Hijja", "Muir, ch. on Tumanbay", "Hammer, vol. 2, book 24"]
+    disputes:
+      - { claim: "100.11", how: "the ditch ran from the Muqattam to the Nile in Emecen, to the fields of Matariyya in Ibn Iyas; say 'from the Muqattam hills towards the Nile' or name both" }
+      - { claim: "100.12", how: "the four miles and 200 guns are some Ottoman sources' figures, and Emecen doubts the guns; given as theirs" }
+      - { claim: "100.13", how: "the 20,000 at the last muster is Emecen's alone; give it as his" }
+      - { claim: "100.14", how: "Tumanbay's 20,000 is Ibn Iyas's, which Emecen repeats; one source, given as about" }
+      - { claim: "100.16", how: "Hammer, from the Ottoman chroniclers, has al-Ghazali betray the plan through Khayr Bey; Muir holds him faithful until after the battle. The body gives both" }
+      - { claim: "100.17", how: "the body gives 22 January 1517 and says Hammer has 23 January; Emecen explains the later date as a slip of the Hijri calendar" }
+    sources:
+      - "F. Emecen, 'Ridâniye Savaşı', TDV İslâm Ansiklopedisi, 2008"
+      - "F. Emecen, 'Selim I', TDV İslâm Ansiklopedisi, 2009"
+      - "Ibn Iyas, An Account of the Ottoman Conquest of Egypt, tr. W. H. Salmon, 1921"
+      - "W. Muir, The Mameluke or Slave Dynasty of Egypt, 1896"
+      - "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2, 1828"
+    images:
+      - { name: muqattam-hills, shows: "the Muqattam hills above Cairo, in an old photograph or engraving", "on": marker muqattam-1517 }
+      - { name: selim-army-to-egypt, shows: "an Ottoman miniature of Selim's army on the march to Egypt, of the sixteenth century" }
+  cairo-streets:
+    account: >-
+      After the battle Ottoman troops enter Cairo without a fight (24 January in Emecen's entry on Selim, the day
+      after the battle in his entry on Ridaniya) and plunder it; Selim stays outside and on 26 January moves his camp
+      to the island off Bulaq, where the keys of the Citadel are brought to him, and on the Friday the prayer is said
+      in his name as servant of the two holy cities. On the night of 27 to 28 January Tumanbay comes back with about
+      7,000 men, cuts down the weak garrison and, with the people on his side, holds much of the city, and the
+      prayer is said once more in his name. For three days Yunus Pasha, Mustafa Pasha and Ayas Agha fight for it
+      street by street and house to house; Yunus is wounded by an arrow and is made grand vizier in Sinan's place
+      (3 February in Emecen), and on the second day Selim himself rides in and comes up to the Citadel. Tumanbay
+      escapes across the Nile to Giza. An amnesty is proclaimed, but 800 Mamluks found in hiding are beheaded; Hammer
+      tells of a general slaughter of 50,000. Selim later rides through the city by Bab al-Nasr and the Zuwayla gate,
+      and on 15 February sits on the throne of Egypt in the Citadel (Emecen). The map shows Egypt Ottoman from this
+      page on.
+    files:
+      - { file: .references/islamansiklopedisi.org.tr-ridaniye-savasi.txt, read: "the last paragraphs, the entry into Cairo and the three days" }
+      - { file: .references/islamansiklopedisi.org.tr-selim-i.txt, read: "the Egyptian campaign: Cairo, 24 January to 15 February" }
+      - { file: .references/islamansiklopedisi.org.tr-yunus-pasa.txt, read: "the fighting in Cairo and the grand vizierate" }
+      - { file: .references/archive.org-download-mamelukeorslaved00sirw-mamelukeorslaved00sirw-djvu.txt.txt, read: "lines 8530-8600, Cairo entered, Tumanbay's return and flight" }
+      - { file: .references/archive.org-download-caliphate029219mbp-caliphate029219mbp-djvu.txt.txt, read: "lines 5040-5052, the khutba for Selim and for Tumanbay" }
+    passages: ["Ibn Iyas, tr. Salmon, lines 5900-6052 (Selim's procession and the plunder)", "Hammer, vol. 2, book 24, about lines 33720-33790"]
+    disputes:
+      - { claim: "100.29", how: "the day of the entry differs in Emecen's two entries; say 'two days after the battle' or 'after the battle'" }
+      - { claim: "100.32", how: "Tumanbay's force is 7,000 in Emecen, 10,000 or 7,000 in Kanat; give about 7,000 and name the higher figure as Kanat's" }
+      - { claim: "100.34", how: "the 800 beheaded is Muir's; Hammer's 50,000 dead, which Creasy repeats, is given as Hammer's and as one account" }
+      - { claim: "100.35", how: "the procession is Ibn Iyas's and the date of 15 February Emecen's; told as theirs" }
+    sources:
+      - "F. Emecen, 'Ridâniye Savaşı', TDV İslâm Ansiklopedisi, 2008"
+      - "F. Emecen, 'Selim I', TDV İslâm Ansiklopedisi, 2009"
+      - "F. Emecen, 'Yûnus Paşa', TDV İslâm Ansiklopedisi, 2013"
+      - "W. Muir, The Mameluke or Slave Dynasty of Egypt, 1896"
+      - "T. W. Arnold, The Caliphate, 1924"
+    images:
+      - { name: cairo-sixteenth-century-view, shows: "an early view of Cairo with the Citadel and the Nile, such as the Venetian plan of about 1549" }
+      - { name: citadel-of-cairo, shows: "the Citadel of Cairo on its spur of the Muqattam", "on": marker citadel-of-cairo-1517-01 }
+  end-of-tumanbay:
+    account: >-
+      From Giza Tumanbay gathers Mamluks and Bedouin, stops the supplies from Upper Egypt and plans to strike
+      Selim's camp on the island; Hammer tells of an Ottoman landing at Giza driven back, with 6,000 Ottoman and
+      4,000 Mamluk dead by his count. Tumanbay offers terms, but the Ottoman envoys are killed on the way, and in
+      reprisal Selim has the emirs held in the Citadel put to death (57 in Muir, 64 in Hammer). On 15 March Selim
+      crosses the Nile towards Giza, and at the end of March Tumanbay is beaten near the Pyramids after two days'
+      fighting. He flees to a Bedouin chief whose life he had once saved (Hasan Mar'i in Hammer), at a place Kanat
+      calls Terrûce, who hands him over in chains on 30 March. Selim receives him with honour and is inclined to
+      spare him, but Khayr Bey and al-Ghazali urge that Ottoman rule is not safe while he lives. He is hanged at the
+      Zuwayla gate on 13 April 1517, and after three days the body is buried, in Kanat in his uncle al-Ghawri's
+      madrasa. He was the last Mamluk sultan. No source read names the Buhayra, and the place of the betrayal stays
+      off the map. Selim's crossing from Bulaq is a reconstruction of its starting point.
+    files:
+      - { file: .references/islamansiklopedisi.org.tr-tomanbay.txt, read: "the raids from Giza, the capture and the hanging" }
+      - { file: .references/islamansiklopedisi.org.tr-selim-i.txt, read: "the Egyptian campaign: 15 March to 13 April" }
+      - { file: .references/archive.org-download-mamelukeorslaved00sirw-mamelukeorslaved00sirw-djvu.txt.txt, read: "lines 8600-8760, Tumanbay at Giza, the Pyramids, the betrayal and death" }
+      - { file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt, read: "lines 33940-34360, Wustaniye, Giza, Hasan Mar'i and the Zuwayla gate" }
+      - { file: .references/archive.org-download-historyofegyptin00lane-historyofegyptin00lane-djvu.txt.txt, read: "lines 21030-21060, the end of Tumanbay" }
+    passages: ["Muir, ch. on Tumanbay", "Hammer, vol. 2, book 24"]
+    disputes:
+      - { claim: "100.37", how: "the losses at Giza are Hammer's alone and given as his, or left out" }
+      - { claim: "100.38", how: "the emirs put to death: 57 in Muir, 64 in Hammer; give both or 'some sixty'" }
+      - { claim: "100.40", how: "the place is Kanat's Terrûce; the body names no region" }
+      - { claim: "100.43", how: "the body gives 13 April 1517 (Kanat, Emecen); Lane-Poole's 14 April may be named" }
+    sources:
+      - "C. Kanat, 'Tomanbay', TDV İslâm Ansiklopedisi, 2012"
+      - "F. Emecen, 'Selim I', TDV İslâm Ansiklopedisi, 2009"
+      - "W. Muir, The Mameluke or Slave Dynasty of Egypt, 1896"
+      - "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2, 1828"
+      - "S. Lane-Poole, A History of Egypt in the Middle Ages, 1901"
+    images:
+      - { name: bab-zuwayla, shows: "the Zuwayla gate of Cairo, Bab Zuwayla, with its two minarets", "on": marker bab-zuwayla-1517-04 }
+      - { name: giza-pyramids-early-view, shows: "an early modern view of the Pyramids of Giza", "on": marker giza-1517-03 }
+  holy-cities-and-red-sea:
+    account: >-
+      The Ottoman fleet, delayed, reaches Alexandria with difficulty; Selim goes down to see it (28 May in Emecen),
+      sees Rosetta on the way back and returns to the island of Roda on 12 June. In Cairo he receives Abu Numayy, son
+      of Barakat, the Sharif of Mecca, who brings the keys of the Kaaba (in a silver basin, in Hammer), and takes Mecca
+      and Medina under his protection (6 July in Emecen); Mecca keeps the standing it had under the Mamluks. Selim
+      takes the Mamluk sultans' title of Servant of the Two Holy Sanctuaries and is so named in the Friday prayer.
+      With Egypt come its revenues, which the treasurer Ibn Ji'an sets out for him, the Venetian tribute for Cyprus
+      (8,000 ducats in Hammer), and the duty of feeding the holy cities: Khayr Bey is later charged with their
+      provisions, and Hammer has Selim send 200,000 ducats with grain and rice by the pilgrim caravan, doubling his
+      father's gift. Since the first years of the century the Portuguese in the Indian Ocean had taken ships bound for
+      the Red Sea, cut the eastern trade and the Mamluks' revenue, and threatened Aden, Suakin, Jeddah and the holy
+      cities; al-Ghawri had walled Jeddah and in 1513 sent a fleet built at Suez there under Selman Reis. Now the
+      defence of the Red Sea is Selim's, and in 1517 Selman holds Jeddah against a Portuguese fleet (İnalcık). The
+      Hejaz is drawn in its own zone, under the sultan's protection; its edge is a reconstruction.
+    files:
+      - { file: .references/islamansiklopedisi.org.tr-selim-i.txt, read: "the Egyptian campaign: Alexandria, Abu Numayy, the holy cities" }
+      - { file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt, read: "lines 35220-35810, Alexandria, the keys of the Kaaba, the revenues and the pilgrim gift" }
+      - { file: .references/islamansiklopedisi.org.tr-kansu-gavri.txt, read: "the Portuguese, Jeddah and the Suez fleet" }
+      - { file: .references/archive.org-download-caliphate029219mbp-caliphate029219mbp-djvu.txt.txt, read: "lines 5300-5330, the title of servant of the holy cities and the Portuguese raids" }
+      - { file: .references/archive.org-the-crusades-vol-6-Setton-20Wisconsin-20History-20of-20the-20Crusades-20vol-206-djvu.txt.txt, read: "lines 16640-16655, İnalcık on Selim and Jeddah" }
+      - { file: .references/islamansiklopedisi.org.tr-hayir-bey.txt, read: "the governorship of Egypt, the provisions of the holy cities, Ibn Ji'an" }
+    passages: ["Hammer, vol. 2, book 24", "İnalcık, in Setton vol. 6, on Selim"]
+    disputes:
+      - { claim: "100.47", how: "the date of 6 July is Emecen's alone; 'in July' or 'on 6 July, in Emecen'" }
+      - { claim: "100.50", how: "the 200,000 ducats, the grain and the doubling of 14,000 are Hammer's figures, given as his" }
+      - { claim: "100.53", how: "Selman's defence of Jeddah in 1517 rests on İnalcık alone; told plainly with no figures" }
+    sources:
+      - "F. Emecen, 'Selim I', TDV İslâm Ansiklopedisi, 2009"
+      - "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2, 1828"
+      - "S. M. es-Seyyid, 'Kansu Gavri', TDV İslâm Ansiklopedisi, 2001"
+      - "T. W. Arnold, The Caliphate, 1924"
+      - "H. İnalcık, 'The Ottoman Turks and the Crusades, 1451-1522', in K. M. Setton (ed.), A History of the Crusades, vol. 6, 1989"
+    images:
+      - { name: kaaba-key, shows: "a key of the Kaaba of the Mamluk or early Ottoman period, in a museum" }
+      - { name: jeddah-portuguese-view, shows: "a sixteenth-century Portuguese view of Jeddah or of Portuguese ships in the Red Sea", "on": marker jeddah-1517 }
+  leaving-egypt:
+    account: >-
+      The caliph al-Mutawakkil III, last Abbasid caliph of Cairo, is taken to Istanbul with other notables, scholars,
+      craftsmen and merchants of Cairo, and with the relics held to be the Prophet's. When he went is told as the
+      sources differ: Emecen sends him by sea with the fleet and Arnold has him banished in June 1517, while Muir and
+      Hammer have Selim take him along when he left. The story that the caliph formally handed the caliphate to Selim
+      is a later tradition: no contemporary source tells it, it first appears in d'Ohsson in the late eighteenth
+      century, and the relics became its symbols; the body tells it as such. Piri Reis, a captain of the fleet that
+      came up the Nile, gives Selim in Cairo his world map of 1513. Khayr Bey, the former governor of Aleppo, is made
+      governor of Egypt in Yunus Pasha's place at the end of August and governs until his death in 1522. Selim leaves
+      Cairo on 10 September with a thousand camels of gold and silver, a garrison left in the Citadel, and comes by
+      Gaza to Damascus on 7 October (Emecen). The caliph's sea route is a reconstruction from Emecen's account.
+    files:
+      - { file: .references/archive.org-download-caliphate029219mbp-caliphate029219mbp-djvu.txt.txt, read: "lines 5060-5130 and 5230-5240, al-Mutawakkil taken to Istanbul and the alleged transfer" }
+      - { file: .references/islamansiklopedisi.org.tr-hilafet.txt, read: "the Ottoman caliphate and the tradition of the handing over" }
+      - { file: .references/islamansiklopedisi.org.tr-selim-i.txt, read: "the Egyptian campaign: Khayr Bey, the shipments to Istanbul, the return" }
+      - { file: .references/islamansiklopedisi.org.tr-piri-reis.txt, read: "the map of 1513 presented in Cairo" }
+      - { file: .references/archive.org-download-mamelukeorslaved00sirw-mamelukeorslaved00sirw-djvu.txt.txt, read: "lines 8740-8770, Selim's departure with the caliph and the spoil" }
+    passages: ["Arnold, The Caliphate, ch. on the Ottoman caliphate", "Emecen, 'Selim I'"]
+    disputes:
+      - { claim: "100.55", how: "the body says the caliph was taken to Istanbul and gives both accounts of when: sent ahead (Emecen, Arnold) or taken along by Selim (Muir, Hammer)" }
+      - { claim: "100.56", how: "the handing over is told as a later tradition, as the brief rules" }
+      - { claim: "100.57", how: "the end of August; Emecen's entries give 29 and 31 August" }
+      - { claim: "100.60", how: "the arrival at Damascus on 7 October is Emecen's; given as his or as 'early October'" }
+    sources:
+      - "T. W. Arnold, The Caliphate, 1924"
+      - "C. Avcı, 'Hilâfet', TDV İslâm Ansiklopedisi, 1998"
+      - "F. Emecen, 'Selim I', TDV İslâm Ansiklopedisi, 2009"
+      - "İ. Bostan, 'Pîrî Reis', TDV İslâm Ansiklopedisi, 2007"
+      - "W. Muir, The Mameluke or Slave Dynasty of Egypt, 1896"
+    images:
+      - { name: piri-reis-map-1513, shows: "the surviving fragment of Piri Reis's world map of 1513, in the Topkapı Palace library" }
+      - { name: khayr-bey-complex, shows: "the funerary complex of Khayr Bey in Cairo", "on": marker cairo-1517-09 }

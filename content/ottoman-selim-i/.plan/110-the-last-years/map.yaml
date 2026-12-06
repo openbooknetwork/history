@@ -1,0 +1,81 @@
+home-through-syria:
+  bbox: [25.5, 29.5, 41.5, 42.5]
+  zones: [ottomans-1517, dulkadir-1481, ramazan-1481, kurdish-beys-1516, sharifate-1481, safavids-1516b, knights-1481, chios-1481, venice-1503]
+  routes:
+    - id: selim-1517-syria
+      family: ottomans
+      stations: [Cairo, Gaza, Damascus, Aleppo]
+      passage: "Emecen, 'Selim I', TDV İslâm Ansiklopedisi, the paragraph beginning 'Kahire’de 10 Eylül’e kadar' (line 98 of the file)"
+      basis: sourced
+      why: "Emecen has Selim go back by the way he came, from Gaza to Damascus (7 October 1517) and on to Aleppo (22 February 1518). Hammer has him leave Damascus for Aleppo in early March: the route holds for both."
+    - id: selim-1518-anatolia
+      family: ottomans
+      stations: [Aleppo, Konya, Istanbul]
+      passage: "Emecen, 'Selim I', TDV İslâm Ansiklopedisi, lines 98 and 99 of the file (6 May from Aleppo, 25 July at Istanbul); Hammer, Geschichte des osmanischen Reiches, vol. 2, lines 36296-36303 of the file"
+      basis: reconstruction
+      why: "The sources give Aleppo and Istanbul and no station between them. Emecen's 'by the way he came' leads the road back over the outward road of 1516 by Konya (section 090); Konya stands for that road and is not marked."
+    - id: selim-1518-edirne
+      family: ottomans
+      stations: [Istanbul, Edirne]
+      passage: "Emecen, 'Selim I', TDV İslâm Ansiklopedisi, line 99 of the file; Hammer, vol. 2, line 36303 of the file"
+      basis: sourced
+  markers:
+    damascus-1518: { name: Damascus, what: "Selim here from 7 October 1517; makes Piri Mehmed grand vizier", basis: sourced }
+    aleppo-1518: { name: Aleppo, what: "Selim gives up a march on the shah, spring 1518", basis: sourced }
+    istanbul-1518: { name: Istanbul, what: "Selim comes home with no ceremony, 25 July 1518", basis: sourced }
+    edirne-1518: { name: Edirne, what: "Selim watches the crusade from Edirne, from August 1518", basis: sourced }
+  unmarked:
+    Cairo: "where the return began, on the page before; a station of the route"
+    Gaza: "passed through on the way to Damascus; a station of the route"
+    Kızılırmak: "where Iorga has Piri Mehmed keep watch; Emecen says only the Iranian frontier, so no point is drawn"
+    Manisa: "where Süleyman is sent back; marked on death-at-corlu"
+    Rome: "the pope's crusade is told in the text and stays off the frame"
+the-fleet-and-algiers:
+  bbox: [1.5, 33.5, 38.5, 42.5]
+  zones: [ottomans-1517, algiers-1519, hafsids-1519, spain-1504, france-1492, papal-states-1481, venice-1503, knights-1481, chios-1481, dulkadir-1481, ramazan-1481, sharifate-1481, safavids-1516b]
+  routes:
+    - id: hayreddin-1519-envoy
+      family: hayreddin
+      stations: [Algiers, Istanbul]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, line 1513 of the file ('He sent an ambassador to Constantinople'); Turan, 'Barbaros Hayreddin Paşa', TDV İslâm Ansiklopedisi, line 85 of the file"
+      basis: sourced
+      why: "Lane-Poole sends the envoy to Constantinople. Turan sends Hacı Hüseyin to the sultan, who by Emecen was at Istanbul from April 1519 and by Iorga at Edirne all that year; the route ends at Istanbul with Lane-Poole. The sea lane between is drawn for legibility only."
+  markers:
+    istanbul-arsenal: { name: Galata arsenal, what: "The sultan's new fleet is readied, 1519", basis: sourced }
+    rhodes-1519: { name: Rhodes, what: "Named as the goal of the new fleet, 1519", basis: sourced }
+    tokat-1519: { name: Tokat, what: "Shah Veli rises near Tokat, spring 1519", basis: sourced }
+    algiers: { name: Algiers, what: "Hayreddin offers Algiers to the sultan, October 1519", basis: sourced }
+  unmarked:
+    Gallipoli: "the old naval base the arsenal replaced in 1515; told in the text only"
+    Dardanelles: "where Zinkeisen has part of the fleet lie; told in the text only"
+    Edirne: "where Iorga has Selim spend 1519; told as the dispute in the text"
+    Turhal: "where Hammer has the rebels hold out, near Tokat; the Tokat marker stands for it"
+    Tlemcen: "where Oruç fell in 1518; a clause of the text"
+    Iran: "the other likely goal of the armament; the Safavid land shows only at the frame's edge and is named in the text"
+death-at-corlu:
+  bbox: [19.0, 20.5, 46.0, 46.5]
+  zones: [ottomans-1517, dulkadir-1481, ramazan-1481, kurdish-beys-1516, sharifate-1481, safavids-1516b, knights-1481, chios-1481, venice-1503, spain-1504, hafsids-1519, papal-states-1481]
+  routes:
+    - id: selim-1520-corlu
+      family: ottomans
+      stations: [Istanbul, Çorlu]
+      passage: "Emecen, 'Selim I', TDV İslâm Ansiklopedisi, line 99 of the file (18 July 1520, after Haydar Çelebi); Hammer, vol. 2, lines 36727-36736 of the file"
+      basis: sourced
+    - id: suleyman-1520-manisa
+      family: ottomans
+      stations: [Manisa, Istanbul]
+      passage: "Emecen, 'Selim I', TDV İslâm Ansiklopedisi, line 99 of the file ('Manisa’dan İstanbul’a gelişine kadar'); Zinkeisen, vol. 2, lines 32969-32978 of the file"
+      basis: sourced
+      why: "The sources give Manisa and Istanbul and no road between; the line between them is drawn for legibility only."
+  markers:
+    corlu-1520: { name: Çorlu, what: "Selim dies here, night of 21 to 22 September 1520", basis: sourced }
+    manisa-1520: { name: Manisa, what: "Süleyman rides for the capital, September 1520", basis: sourced }
+    istanbul-1520: { name: Istanbul, what: "Süleyman takes the throne, September 1520", basis: sourced }
+    cairo-1520: { name: Cairo, what: "Egypt under Khayr Bey for the sultan, from 1517", basis: sourced }
+    mecca-1520: { name: Mecca, what: "Under the sultan's protection from July 1517", basis: sourced }
+    medina-1520: { name: Medina, what: "Under the sultan's protection from July 1517", basis: sourced }
+  unmarked:
+    Edirne: "where Selim was bound; a station of no route, told in the text"
+    İnceğiz: "where Iorga alone has Selim die; told as his account in the text"
+    Damascus: "Syria under Janbirdi al-Ghazali, told in the text; the zone shows it"
+    Sultanselim: "the place of his grave in Istanbul, under the Istanbul marker"

@@ -1,0 +1,34 @@
+# Written by content/ottoman-selim-i/.plans/marj-dabiq-1516.mjs. Change it there and run it again.
+title: "Marj Dabiq: the centre holds"
+date: "24 August 1516"
+when: 1516-08-24
+zones: []
+routes: []
+sources:
+  - "F. Emecen, 'Mercidâbık Muharebesi', TDV İslâm Ansiklopedisi, 2004 (Turkish)."
+  - "J. von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2, 1453-1520, Pest 1828 (German)."
+  - "Ibn Iyas, Badāʾiʿ al-zuhūr, the year 922 (1516-1517), tr. W. H. Salmon, An Account of the Ottoman Conquest of Egypt, Royal Asiatic Society, Oriental Translation Fund 1921."
+  - "S. Lane-Poole, A History of Egypt in the Middle Ages, London, Methuen 1901."
+  - "N. Iorga, Geschichte des osmanischen Reiches, vols. 1-2, Gotha, F. A. Perthes 1908-1909 (German)."
+bbox: [37.20739, 36.502, 37.33261, 36.56985]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: ottomans, type: artillery, at: [37.27, 36.5504], width: 1800, depth: 250, facing: 180, id: guns, name: 'Ottoman guns, chained carriage to carriage: about 300 carriages (Emecen), 50 (a Venetian report in Hammer) or 500 (Ibn Zunbul and Suheili)'}
+    - {side: ottomans, type: infantry, at: [37.27, 36.55357], width: 1600, depth: 250, facing: 180, id: janissaries, name: 'Janissaries with their muskets: 12,000 (Emecen) or 8,000 (a Venetian report in Hammer)'}
+    - {side: ottomans, type: cavalry, at: [37.27, 36.5599], width: 2000, depth: 500, facing: 180, id: household, name: 'Selim and the grand vizier Hadım Sinan Pasha with the household troops; 30,000 (Emecen)'}
+    - {side: ottomans, type: cavalry, at: [37.2331, 36.56352], width: 2400, depth: 400, facing: 180, id: anatolian-wing, name: 'Ottoman right, the army of Anatolia under Zeynel Pasha, with Hüsrev Pasha, Şehsuvaroğlu Ali Bey and Mahmud Bey Ramazanoğlu; 20,000 (Emecen)'}
+    - {side: ottomans, type: cavalry, at: [37.3069, 36.56352], width: 2400, depth: 400, facing: 180, id: rumelian-wing, name: 'Ottoman left under Bıyıklı Mehmed Pasha and Mehmed Pasha of Rum, with Yusuf Pasha of Rumelia and Saadet Giray in Emecen; 20,000 (Emecen)'}
+    - {side: mamluks, type: cavalry, at: [37.2331, 36.55918], width: 2400, depth: 400, facing: 0, id: khayr-bey-wing, name: 'Mamluk left under Khayr Bey, governor of Aleppo'}
+    - {side: mamluks, type: cavalry, at: [37.27, 36.51829], width: 1400, depth: 400, facing: 0, id: julban, name: 'Al-Ghawri under his standard, with the caliph al-Mutawakkil III, Prince Kasım and his own mamluks, the julban; 5,000 to 14,000 horsemen (Lane-Poole)'}
+    - {side: mamluks, type: cavalry, at: [37.28565, 36.53276], width: 900, depth: 300, facing: 180, id: qaranisa, name: 'The qaranisa, broken: the atabek Sudun al-Ajami has fallen'}
+    - {side: mamluks, type: cavalry, at: [37.30913, 36.53186], width: 2400, depth: 400, facing: 180, id: sibay-wing, name: 'Mamluk right, broken: Sibay, governor of Damascus, has fallen'}
+  arrows:
+    - {side: ottomans, path: [[37.26217, 36.56262], [37.25211, 36.56669], [37.24093, 36.56623]], width: 130, id: household-to-right, name: Troops from the centre go out to the Anatolian wing}
+    - {side: ottomans, path: [[37.27783, 36.56262], [37.28789, 36.56669], [37.29907, 36.56623]], width: 130, id: household-to-left, name: Troops from the centre go out to the Rumelian wing}
+    - {side: ottomans, path: [[37.26553, 36.55221], [37.25099, 36.55583]], width: 120, id: janissaries-fire, name: The Janissaries’ muskets stop the Mamluk charge, style: fire}
+    - {side: ottomans, path: [[37.27447, 36.54995], [37.28454, 36.54181]], width: 120, id: guns-fire, name: The guns fire on the Mamluk horse, style: fire}
+    - {side: mamluks, path: [[37.30242, 36.55628], [37.29963, 36.54362], [37.29907, 36.53457]], width: 150, id: mamluk-right-breaks, name: Sibay’s wing and the qaranisa break and fall back, style: dashed}
+  clashes:
+    - {at: [37.2331, 36.56135], size: 300}
+markers: [marj-dabiq-the-centre-holds-selim, marj-dabiq-the-centre-holds-ghawri, marj-dabiq-the-centre-holds-sudun, marj-dabiq-the-centre-holds-sibay, marj-dabiq-the-centre-holds-khayr-bey]

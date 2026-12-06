@@ -1,0 +1,132 @@
+id: chaldiran-1514
+name: Battle of Chaldiran
+date: "23 August 1514"
+sources:
+  - file: .references/islamansiklopedisi.org.tr-caldiran-savasi.txt
+    gives: "Varlık: the Ottoman order of battle (the centre, the two wings, the azabs at the ends of the wings with the chained guns behind them), the shah's two wings and centre, the charges, Sinan Pasha's withdrawal behind the guns, the Persian foot scattered, the left broken and Hasan Pasha's death, the Janissaries sent in, the shah's wound, the camp and the figures"
+    claims: ["070.18", "070.19", "070.20", "070.22", "070.25", "070.26", "070.27", "070.29", "070.30", "070.31", "070.32", "070.33"]
+  - file: .references/archive.org-download-10786983bsb-10786983bsb-djvu.txt.txt
+    gives: "Hammer II: the council of war; the order of battle from the Ottoman chroniclers (the wagon barrier of the Janissaries, the guns at the two ends behind the azabs, the plan to unmask them); the shah's two bodies; the turning of the Ottoman left back on the rearguard; Sinan's azabs over the chains; the wagon barrier opened and seven volleys; the shah's wound and flight; the camp; the figures"
+    claims: ["070.19", "070.20", "070.21", "070.22", "070.24", "070.25", "070.26", "070.27", "070.28", "070.29", "070.30", "070.31", "070.33"]
+  - file: .references/archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+    gives: "Iorga: the shah's army, each wing charging at once, the Rumelian sipahis scattered and Hasan fallen, Ustajlu shot at the first charge, the day hanging on the Janissaries; the figures"
+    claims: ["070.22", "070.25", "070.26", "070.27", "070.28", "070.32", "070.33"]
+  - file: .references/dergipark.org.tr-en-download-article-file-2150189.txt
+    gives: "Taştan: the Safavid commanders by wing, Emecen's and Uzunçarşılı's view of the shah's place, the Janissaries behind the chained gun carriages, the council of war, the figures"
+    claims: ["070.19", "070.20", "070.23", "070.24", "070.28", "070.31", "070.32", "070.33"]
+  - file: .references/dergipark.org.tr-en-download-article-file-1825051.txt
+    gives: "Ekhtiari: the Venetian and Safavid accounts, the reversed wings of Giovio and Sanuto, the shah's army of horse with no guns and no foot, the right wing given to Durmish Khan Shamlu, the figures"
+    claims: ["070.21", "070.22", "070.23", "070.25", "070.26", "070.28", "070.29", "070.31", "070.32", "070.33"]
+  - file: .references/islamansiklopedisi.org.tr-selim-i.txt
+    gives: "Emecen: the date, the centre guarded by the gun carriages, the guns and musketeers sent in by Selim himself"
+    claims: ["070.18", "070.20", "070.27"]
+  - file: .references/islamansiklopedisi.org.tr-hadim-sinan-pasa.txt
+    gives: "Sinan Pasha on the right wing, the guns fired in time, Ustajlu taken and killed"
+    claims: ["070.19", "070.25"]
+  - file: .references/islamansiklopedisi.org.tr-hersekzade-ahmed-pasa.txt
+    gives: "Hersekzade in the centre with the sultan"
+    claims: ["070.19"]
+  - file: .references/archive.org-download-historyofpersia02sykeuoft-historyofpersia02sykeuoft-djvu.txt.txt
+    gives: "Sykes: the shah's army all horse, the figures, the camp"
+    claims: ["070.22", "070.30", "070.31", "070.32"]
+  - file: .references/archive.org-download-narrativeofitali00greyrich-narrativeofitali00greyrich-djvu.txt.txt
+    gives: "Angiolello and Zeno: the shah away at Tabriz, the two generals, the camp taken"
+    claims: ["070.18", "070.23", "070.30", "070.32"]
+  - file: .wikipedia/Battle_of_Chaldiran.wiki
+    gives: "the barrier of carts, the artillery at the centre, the Safavid attack on the wings"
+    claims: ["070.18", "070.20", "070.22"]
+ground:
+  field: >-
+    The plain of Chaldiran near Khoy, north-west of it (070.17, 070.18), open ground for horse. The claims name no
+    river, hill or road that a line rests on. The Ottoman centre rests on its own barrier of wagons and camels
+    (070.20), and each Ottoman wing ends in a body of azabs with chained guns behind them (070.20). Hammer has the
+    Ottomans halt at the mouth of the valley of Chaldiran, on the heights, with the shah camped on its east side,
+    and come down off the heights into the plain at dawn: no claim holds that passage (Hammer II, about lines
+    27310 to 27330), so the heights on the Ottoman side and the shah's camp behind the Safavid line are a
+    reconstruction from it. No source puts water on the field, so the ground tool was not run and no ground file
+    is written.
+  facing: >-
+    The Ottomans face east, the Safavids west. Reconstruction: the Ottomans come to the plain from Eleşkirt to the
+    west and the shah from Khoy to the south-east (070.17; the routes of the chaldiran page's map), and Hammer's
+    passage, which no claim holds, puts the shah's camp on the east side of the valley.
+  front: "unknown: no source gives the width of either line"
+  basis: reconstruction
+sides:
+  - name: Ottoman Empire
+    family: ottomans
+    units:   # right to left, facing east: the Ottoman right faces the Safavid left
+      - { id: anatolian-azabs, type: infantry, commander: Hadım Sinan Pasha, strength: "Varlık: 10,000 (his first figure, given for the Anatolian and Rumelian azabs in that order)", claim: "070.20" }
+      - { id: right-guns, type: artillery, strength: unknown, claim: "070.20" }
+      - { id: anatolian-horse, type: cavalry, commander: "Hadım Sinan Pasha, with Zeynel Pasha", strength: unknown, claim: "070.19" }
+      - { id: janissaries, type: infantry, strength: "Hammer: 10,000 in the army, and 13,500 who fired; Hasan-i Rumlu: 12,000; Albuquerque's letter: 15,000; Iorga: 4,000 musketeers; Emecen: about 2,000 musketeers", claim: "070.28" }
+      - { id: sultan-household, type: cavalry, commander: "Selim I, with Hersekzade Ahmed Pasha, Dukakinzade Ahmed Pasha and Mustafa Pasha", strength: unknown, claim: "070.19" }
+      - { id: rumelian-horse, type: cavalry, commander: Hasan Pasha, strength: unknown, claim: "070.19" }
+      - { id: left-guns, type: artillery, strength: unknown, claim: "070.20" }
+      - { id: rumelian-azabs, type: infantry, commander: Hasan Pasha, strength: "Varlık: 8,000 (his second figure)", claim: "070.20" }
+  - name: Safavid Iran
+    family: safavids
+    units:   # left to right, facing west: the Safavid left faces the Ottoman right
+      - { id: ustajlu-wing, type: cavalry, commander: Muhammad Khan Ustajlu, strength: unknown, claim: "070.22" }
+      - { id: safavid-centre, type: "infantry (Varlık); the other accounts give the shah no foot", commander: "Mir Abd al-Baqi, with Seyyid Haydar", strength: unknown, claim: "070.19" }
+      - { id: shah-wing, type: cavalry, commander: "Shah Ismail (Hammer, Iorga, Varlık); Durmish Khan Shamlu, with the shah behind with his guard (Uzunçarşılı, Emecen, Hasan-i Rumlu)", strength: unknown, claim: "070.22" }
+phases:
+  - page: chaldiran-the-charges
+    title: "The two charges"
+    opens: >-
+      Morning, 23 August 1514. The Ottoman line faces east across the plain (facing: reconstruction). In the
+      centre the janissaries stand behind their barrier of wagons and camels, and behind them the
+      sultan-household with Selim and the viziers (070.19, 070.20). On the right the anatolian-horse of Hadım
+      Sinan Pasha and Zeynel Pasha, with the anatolian-azabs at the end of the wing and the right-guns, chained
+      together, behind them; on the left the rumelian-horse of Hasan Pasha, with the rumelian-azabs and the
+      left-guns the same way (070.19, 070.20: Hammer's and Varlık's place for the guns; Taştan has them chained
+      round the centre). Selim's plan: the azabs, once engaged, open aside and unmask the guns (070.20). Across
+      the plain the shah's army, horse almost wholly and with no guns, in two wings and a centre:
+      ustajlu-wing on its left facing the Ottoman right, safavid-centre under Mir Abd al-Baqi, shah-wing on its
+      right facing the Ottoman left (070.19, 070.22).
+    moves:
+      - { unit: ustajlu-wing, does: "charges the Ottoman right, the Anatolian and Karaman troops", basis: sourced, claim: "070.25" }
+      - { unit: shah-wing, does: "charges the Ottoman left at the same time, to turn both flanks and strike the centre from behind", basis: sourced, claim: "070.22" }
+      - { unit: anatolian-azabs, does: "fall back, as Sinan Pasha orders, to the chained guns and jump in over the chains, instead of opening aside", basis: sourced, claim: "070.25" }
+      - { unit: anatolian-horse, does: "fall back with them behind the guns, bringing the Safavid horse onto the guns", basis: sourced, claim: "070.25" }
+      - { unit: right-guns, does: "open fire all together on the Safavid left", basis: sourced, claim: "070.25" }
+      - { unit: ustajlu-wing, does: "is shattered; Muhammad Khan Ustajlu falls, shot at the first charge (Iorga) or taken and killed (Hadım Sinan Pasha's entry)", basis: sourced, claim: "070.25" }
+    decides: "The Ottoman right holds and the Safavid left is broken with its commander dead; on the left the shah's charge is already on the azabs."
+  - page: chaldiran-the-left-breaks
+    title: "The left breaks"
+    opens: >-
+      The Safavid left is broken before the guns of the Ottoman right (070.25). On the Ottoman left the shah-wing
+      is upon the rumelian-azabs, who stand in front of the left-guns; the janissaries and the
+      sultan-household hold the centre behind the wagon barrier (070.20, 070.26).
+    moves:
+      - { unit: shah-wing, does: "overruns the rumelian-azabs before they can clear the guns", basis: sourced, claim: "070.26" }
+      - { unit: left-guns, does: "are masked by their own azabs and do little harm", basis: sourced, claim: "070.26" }
+      - { unit: rumelian-horse, does: "breaks when Hasan Pasha falls at the first onset, and is driven back on the sultan's rear", basis: sourced, claim: "070.26" }
+      - { unit: anatolian-horse, does: "goes on to scatter the Persian foot of Mir Abd al-Baqi in the centre (Varlık)", basis: sourced, claim: "070.22" }
+      - { unit: safavid-centre, does: "is scattered", basis: sourced, claim: "070.22" }
+    decides: "The Ottoman left is gone and the shah's horse is at the sultan's rear; the day hangs on the Janissaries (Iorga)."
+  - page: chaldiran-the-janissaries
+    title: "The Janissaries"
+    opens: >-
+      The shah-wing has broken the Ottoman left and is in the sultan's rear; the janissaries stand behind the
+      closed wagon barrier with the sultan-household behind them; the Ottoman right has beaten Ustajlu's wing
+      (070.25, 070.26, 070.27).
+    moves:
+      - { unit: sultan-household, does: "Selim sends fresh troops to the broken left", basis: sourced, claim: "070.27" }
+      - { unit: janissaries, does: "the wagon barrier is opened and they fire on the shah's horse, seven volleys by Hammer, with the guns", basis: sourced, claim: "070.27" }
+      - { unit: shah-wing, does: "is broken by the musket and gun fire", basis: sourced, claim: "070.27" }
+      - { unit: shah-wing, does: "the shah is wounded and his horse falls; Mirza Sultan Ali gives himself up as the shah, and Ismail flees for Tabriz with what is left of his army", basis: sourced, claim: "070.29" }
+    decides: "A decisive Ottoman victory: the Safavid army scatters, and its camp, with the shah's treasure, his women and his emirs, falls to the victors, who kill the prisoners (070.18, 070.30)."
+card:
+  site: the plain of Chaldiran, north-west of Khoy
+  sides:
+    - name: Ottoman Empire
+      family: ottomans
+      commanders: [Selim I, Hersekzade Ahmed Pasha, Hadım Sinan Pasha, Hasan Pasha]
+      strength: "Varlık: 100,000; Hammer: over 120,000; Giovio and Sanuto: 200,000 or 300,000; Emecen: 40,000–60,000"
+      casualties: "Hasan-i Rumlu: 3,000 dead; Âlem-ârâ-yı Safevî: 20,000; Giovio: 30,000; among them the beylerbey of Rumelia and ten sanjak beys (Varlık)"
+    - name: Safavid Iran
+      family: safavids
+      commanders: [Shah Ismail, Muhammad Khan Ustajlu, Mir Abd al-Baqi]
+      strength: "Sykes: about 60,000; Sanuto: 73,000; Iorga: 30,000; Zeno: 24,000; Angiolello: about 20,000; Emecen: 40,000–60,000"
+      casualties: "Hasan-i Rumlu: 2,000 dead; Âlem-ârâ-yı Safevî: 7,000; fourteen khans (Hammer)"
+  outcome: "Ottoman victory; the shah, wounded, flees to Tabriz"

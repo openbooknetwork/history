@@ -1,0 +1,20 @@
+lnglat: [31.29, 30.07]
+name: "Battle of Ridaniya"
+date: "22 January 1517"
+result: "Ottoman victory; Tumanbay withdraws towards Cairo, and the Ottomans enter the city"
+source: https://en.wikipedia.org/wiki/Battle_of_Ridaniya
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  mamluks: { color: "#b67dba", color_dark: "#f5c5f8" }
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Selim I", "Hadım Sinan Pasha", "Yunus Pasha", "Mustafa Pasha", "Küçük Sinan Pasha", "Ayas Agha"]
+    strength: "Emecen: 20,000 at the last muster, half the army left on the eastern frontier"
+    casualties: "Emecen: somewhat fewer than the Mamluk losses; the grand vizier Sinan Pasha killed"
+  - name: "Mamluk Sultanate"
+    color: mamluks
+    commanders: ["Tumanbay", "Alan Bay", "Kurt Bay", "Janbirdi al-Ghazali"]
+    strength: "Ibn Iyas: some 20,000 horse, Mamluks and Bedouin, under about thirty standards (Emecen gives the same after him)"
+    casualties: "Emecen: about 4,000 dead; Hammer: 25,000"

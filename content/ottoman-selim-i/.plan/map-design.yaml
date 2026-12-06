@@ -1,0 +1,451 @@
+extent: [-6, 11, 75, 51]        # Málaga and Granada in the west, Diu and Chaul in the east, Aden in the south, Lwów in the north
+land: ["Turkey", "Greece", "Bulgaria", "Macedonia", "Albania", "Serbia", "Kosovo", "Montenegro", "Bosnia and Herz.", "Croatia", "Slovenia", "Hungary", "Slovakia", "Romania", "Moldova", "Ukraine", "Russia", "Poland", "Belarus", "Lithuania", "Italy", "San Marino", "Vatican", "Malta", "France", "Monaco", "Spain", "Portugal", "Andorra", "Algeria", "Tunisia", "Libya", "Cyprus", "N. Cyprus", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Egypt", "Saudi Arabia", "Iraq", "Iran", "Georgia", "Armenia", "Azerbaijan"]
+countries: ["Portugal", "Spain", "Andorra", "France", "Monaco", "Switzerland", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Germany", "Czechia", "Slovakia", "Poland", "Lithuania", "Belarus", "Slovenia", "Croatia", "Bosnia and Herz.", "Montenegro", "Albania", "Serbia", "Kosovo", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Russia", "Hungary", "Turkey", "Cyprus", "N. Cyprus", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Egypt", "Sudan", "Libya", "Tunisia", "Algeria", "Morocco", "Saudi Arabia", "Yemen", "Oman", "United Arab Emirates", "Qatar", "Bahrain", "Kuwait", "Iraq", "Iran", "Georgia", "Armenia", "Azerbaijan", "Turkmenistan", "Uzbekistan", "Afghanistan", "Pakistan", "India", "Eritrea", "Ethiopia", "Djibouti", "Somalia"]
+max_zoom: 14
+smoothing: 4
+families:
+  # On top: the small states and the vassals drawn inside or against a larger zone. None of them shares land with another.
+  - id: dulkadir
+    state: "The Turkmen beylik of Dulkadir, at Elbistan and Maraş: under the Mamluks' protection to 1515, then a vassal of the Ottomans under Ali Bey."
+    priority: 0
+    color: "#b6425b"
+    color_dark: "#f18f9e"
+    pattern: cross
+    sections: ["060", "070", "080", "090", "100", "110"]
+  - id: ramazan
+    state: "The Turkmen lords of Ramazan at Adana and Misis in the Cilician plain, between the Mamluk and the Ottoman sultans."
+    priority: 0
+    color: "#c47a2c"
+    color_dark: "#eaa864"
+    pattern: dots
+    sections: ["060", "070", "080", "090", "100", "110"]
+  - id: kurdish-beys
+    state: "The Kurdish beys of Bitlis, Cizre, Hasankeyf, Eğil, Çemişkezek, Silvan, Palu and Sason, who came over to Selim through İdris of Bitlis and kept their lands, 1515 to 1520."
+    priority: 0
+    color: "#a0522d"
+    color_dark: "#d98c63"
+    pattern: hatch
+    aliases: ["kurds"]
+    sections: ["080", "090", "100", "110"]
+  - id: sharifate
+    state: "The Sharifate of Mecca, the Hejaz with Mecca and Medina: under the Mamluks to 1517, then under the sultan's protection."
+    priority: 0
+    color: "#3f8f4f"
+    color_dark: "#82cf90"
+    pattern: dots
+    aliases: ["mecca"]
+    sections: ["080", "090", "100", "110"]
+  - id: venice
+    state: "The Republic of Venice: the city and its mainland, its towns in Dalmatia, Albania and the Morea, Corfu, Crete and the islands, and Cyprus from 1489."
+    priority: 0
+    color: "#4da495"
+    color_dark: "#92dacb"
+    pattern: hatch
+    aliases: ["venetians"]
+    sections: ["060", "070", "080", "090", "100", "110"]
+  - id: knights
+    state: "The Knights of Saint John at Rhodes, with Kos, Leros and the castle of Bodrum."
+    priority: 0
+    color: "#5d6d7e"
+    color_dark: "#95a5b5"
+    pattern: cross
+    aliases: ["hospitallers", "knights-of-rhodes"]
+    sections: ["060", "080", "090", "100", "110"]
+  - id: chios
+    state: "Chios under the Genoese Maona, a tributary of the sultan."
+    priority: 0
+    color: "#00ab73"
+    color_dark: "#74e1ad"
+    pattern: cross
+    sections: ["060", "110"]
+  - id: hayreddin
+    state: "Algiers under Hayreddin Barbarossa, offered to the sultan in 1519."
+    priority: 0
+    color: "#4b3b8f"
+    color_dark: "#8f7fd6"
+    pattern: hatch
+    aliases: ["barbarossa"]
+    sections: ["110"]
+  # The great states.
+  - id: ottomans
+    state: "The Ottoman state of Bayezid II and Selim I, with the armies and fleets of the sultan."
+    priority: 1
+    color: "#b5352a"
+    color_dark: "#e8695c"
+    aliases: ["ottoman", "janissaries", "bayezid"]
+    sections: ["060", "070", "080", "090", "100", "110"]
+  - id: mamluks
+    state: "The Mamluk Sultanate of Egypt and Syria, of Qaitbay, Qansuh al-Ghawri and Tumanbay, to 1517."
+    priority: 2
+    color: "#b67dba"
+    color_dark: "#f5c5f8"
+    pattern: hatch
+    aliases: ["mamluk", "tumanbay"]
+    sections: ["060", "070", "080", "090", "100"]
+  - id: safavids
+    state: "Safavid Iran of Shah Ismail, from 1501."
+    priority: 3
+    color: "#0f6f80"
+    color_dark: "#55b9c9"
+    aliases: ["safavid", "persia"]
+    sections: ["060", "070", "080", "090", "100", "110"]
+  - id: georgia
+    state: "The Georgian kingdoms and princedoms, drawn as one."
+    priority: 10
+    color: "#7b9e3a"
+    color_dark: "#b8d77a"
+    pattern: cross
+    aliases: ["georgians"]
+    sections: ["060", "070", "080"]
+  - id: crimea
+    state: "The Crimean Khanate, the sultan's vassal, whose Tatar horse followed Selim from Caffa."
+    priority: 8
+    color: "#8e5fd6"     # the colour of ottoman-bayezid-ii, where #17becf looked like the Safavids
+    color_dark: "#c3a3f2"
+    aliases: ["tatars"]
+    sections: ["060", "070"]
+  - id: papacy
+    state: "The Papal States."
+    priority: 12
+    color: "#e6b800"
+    color_dark: "#ffd84d"
+    pattern: dots
+    aliases: ["papal-states"]
+    sections: ["110"]
+  - id: france
+    state: "The Kingdom of France of Louis XI, Charles VIII and Louis XII, and its fleets."
+    priority: 14
+    color: "#2a52be"
+    color_dark: "#6f8fe6"
+    aliases: ["french"]
+    sections: ["110"]
+  - id: spain
+    state: "Castile and Aragon, with Sicily, Sardinia and the Balearics; Spain with Granada from 1492 and Naples from 1504."
+    priority: 15
+    color: "#b7950b"
+    color_dark: "#e5c44a"
+    aliases: ["castile", "aragon", "spanish"]
+    sections: ["110"]
+  - id: portugal
+    state: "The Kingdom of Portugal, and its fleets in the Indian Ocean."
+    priority: 16
+    color: "#3a4fa0"
+    color_dark: "#7f90dd"
+    pattern: dots
+    aliases: ["portuguese"]
+    sections: ["100"]
+  - id: hafsids
+    state: "The Hafsid kingdom of Tunis."
+    priority: 17
+    color: "#c9a227"     # changed: it looked like the Knights and Dulkadir; the colour of ottoman-bayezid-ii
+    color_dark: "#ecd06a"
+    pattern: cross
+    sections: ["110"]
+  # Routes, battle cards and markers only: no zone.
+  - id: selim
+    state: "Prince Selim and his men, the Crimean Tatars among them, before he took the throne; routes and cards only."
+    priority: 19
+    color: "#2c3e50"
+    color_dark: "#8fa3b8"
+    sections: ["060"]
+  - id: ahmed
+    state: "Prince Ahmed and his army in Anatolia, 1511 to 1513; routes and cards only."
+    priority: 20
+    color: "#27ae60"
+    color_dark: "#6fdc9a"
+    sections: ["060"]
+  - id: kizilbash
+    state: "The Kizilbash of Anatolia who rose with Şahkulu in 1511, and the shah's followers in Anatolia; routes and cards only."
+    priority: 22
+    color: "#e8740c"
+    color_dark: "#ffa65c"
+    aliases: ["sahkulu"]
+    sections: ["070"]
+  - id: druze
+    state: "The Druze and the emirs of Mount Lebanon; markers only."
+    priority: 28
+    color: "#5d4037"
+    color_dark: "#a1887f"
+    sections: ["090"]
+  - id: bedouin
+    state: "The Bedouin of Syria and Egypt; routes and markers only."
+    priority: 29
+    color: "#a3a35a"
+    color_dark: "#d6d68f"
+    pattern: dots
+    aliases: ["arabs"]
+    sections: ["090", "100"]
+  - id: caliphate
+    state: "The Abbasid caliph of Cairo, with the Mamluk army in 1516 and taken to Istanbul in 1517; routes only."
+    priority: 30
+    color: "#3b3b3b"
+    color_dark: "#bdbdbd"
+    aliases: ["abbasids"]
+    sections: ["090", "100"]
+  - id: water
+    state: "Rivers and seas on the battle plans; no zone."
+    priority: 31
+    color: "#5b9bd5"
+    color_dark: "#2c5d87"
+    sections: ["070", "090", "100"]
+zones:
+  # ---- The Ottoman state, stage by stage ----
+  - id: ottomans-1503
+    family: ottomans
+    land: "As in 1500, with Durazzo, without Cephalonia, and with Santa Maura given back: the state of the peace of 1503."
+    years: "1503 to May 1515"
+    basis: "By towns, as the peace of 1503 gives them: Venice kept Cephalonia, Santa Maura went back to the sultan, and the Ottomans kept Lepanto, Modon, Coron, Navarino and Durazzo. The towns rest on claims 040.50 and 040.58 of ottoman-bayezid-ii and stand here as an estimate; the eastern edge is the Euphrates against the Mamluks (060.46) and Diyarbekir in the Safavids' hands (070.1)."
+    claims: ["060.46", "070.1"]
+    reconstruction: "true"
+    shared: ottomans-1503
+    sections: ["060", "070"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way", "selim-clears-the-field"], "070": ["against-the-shah", "the-march-east", "the-janissaries-protest", "chaldiran", "a-week-in-tabriz"] }
+  - id: ottomans-1515
+    family: ottomans
+    land: "As in 1503, with Erzincan, Bayburt and Kemah on the upper Euphrates."
+    years: "May 1515 to April 1516"
+    basis: "By towns: Erzincan and Bayburt were given as sanjaks in October 1514, and Kemah was stormed on 19 May 1515. The edge with the shah's land is inferred. Amid, which gave up its keys in September 1515, and Mardin's town, which gave up in October, are not drawn Ottoman before May 1516: Qara Khan took Mardin's town again after the Ottoman troops left it and besieged Amid again until the relief army set out in spring 1516, and no source draws a line before Koçhisar. The page of autumn 1515 shows the land as the campaign found it, and its markers tell what came over."
+    claims: ["070.45", "080.6", "080.21", "080.24", "080.25"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["kemah"], "080": ["the-end-of-dulkadir", "amid-and-the-kurdish-beys"] }
+  - id: ottomans-1516
+    family: ottomans
+    land: "As in 1515, with Amid (Diyarbekir), the town of Mardin, Ergani, Çermik, Birecik and Sinjar."
+    years: "May to August 1516"
+    basis: "By towns: Amid gave itself up in September 1515, and after Koçhisar Birecik, Ergani, Çermik, Sinjar and Mardin's town came over. No source draws the line: it is put together from these towns and the frontier of 080.45."
+    claims: ["080.24", "080.37", "080.45"]
+    reconstruction: "true"
+    sections: ["080", "090"]
+    pages: { "080": ["kochisar", "cairo-looks-north"], "090": ["al-ghawri-at-aleppo", "selim-turns-south", "marj-dabiq"] }
+  - id: ottomans-1516b
+    family: ottomans
+    land: "As in May 1516, with Aleppo and northern Syria, Malatya, Ayntab, Ruha (Urfa), Harput and Mosul."
+    years: "late August to October 1516"
+    basis: "By towns: Aleppo opened its gates after Marj Dabiq; Malatya, Urfa and Harput came in during the siege of Mardin or in the autumn of 1516, and İlhan has Mosul with them. Hammer, who has Mosul still to take, is set aside for İlhan and Özcan."
+    claims: ["080.38", "090.36", "090.52"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["aleppo-opens-its-gates"] }
+  - id: ottomans-1516c
+    family: ottomans
+    land: "As in August 1516, with all Syria, Lebanon and Palestine to Gaza."
+    years: "October 1516 to January 1517"
+    basis: "By provinces: Selim held Damascus, Tripoli and Safed with their provinces, Beirut came under his rule, and with Aleppo he had Syria, Lebanon and Palestine."
+    claims: ["090.47", "090.48", "090.52"]
+    sections: ["090", "100"]
+    pages: { "090": ["damascus", "the-coast-and-the-emirs"], "100": ["tumanbay-and-gaza", "ridaniya"] }
+  - id: ottomans-1517
+    family: ottomans
+    land: "As in 1516, with Egypt and Sinai: the state of 1520."
+    years: "January 1517 to 1520"
+    basis: "By provinces: Egypt, under Khayr Bey from 1517, and Syria were Ottoman provinces by 1520, with eastern Anatolia annexed."
+    claims: ["110.29", "110.31"]
+    sections: ["100", "110"]
+    pages: { "100": ["cairo-streets", "end-of-tumanbay", "holy-cities-and-red-sea", "leaving-egypt"] }
+  # ---- Small states drawn on top ----
+  - id: dulkadir-1481
+    family: dulkadir
+    land: "Elbistan, Maraş and the uplands between the Taurus and the Euphrates, with Bozok."
+    years: "1481 to 1520"
+    basis: "The shared outline of Dulkadir; the sources give the seats and the land between the two sultans, and no change of its edges. Bozok stays inside it: Ali Bey took Bozok and held it as an Ottoman sanjak before June 1515, and after the battle of June 1515 Selim gave all Dulkadir to the same Ali Bey, so no source gives a line between Bozok and the rest, and none is drawn. The text and a marker tell whose Bozok was. Its state from 1481 rested on claim 020.13 of ottoman-bayezid-ii."
+    claims: ["080.1", "080.4", "080.16"]
+    reconstruction: "true"
+    shared: dulkadir-1451
+    sections: ["060", "070", "080", "090", "100", "110"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way", "selim-clears-the-field"] }
+  - id: ramazan-1481
+    family: ramazan
+    land: "Adana, Misis and the eastern Cilician plain."
+    years: "1481 to 1520"
+    basis: "By towns: the Ramazan lords held Adana and Misis; the Ottoman hold of 1485 and 1486 is told in the text. The peace of 1491 left the plain to the Mamluks, at the Gülek Pass in Finkel alone. The towns and the peace rest on claims 020.15, 020.26, 020.49 and 020.50 of ottoman-bayezid-ii and stand here as an estimate; in this story 100.18 has Mahmud Bey Ramazanoğlu lead the men of Adana."
+    claims: ["100.18"]
+    reconstruction: "true"
+    shared: ramazan-1481
+    sections: ["060", "070", "080", "090", "100", "110"]
+  - id: kurdish-beys-1516
+    family: kurdish-beys
+    land: "The lands of the Kurdish beys round Lake Van and the upper Tigris: Bitlis, Cizre, Hasankeyf with Siirt, Eğil, Çemişkezek, Silvan, Palu and Sason."
+    years: "1516 to 1520"
+    basis: "By lordships: the beys named came over and kept their ancestral lands. Hammer and Özcan put it in 1515, İlhan in 1516; the zone stands from Koçhisar on, and the edges are inferred from the seats."
+    claims: ["080.27", "080.28"]
+    reconstruction: "true"
+    sections: ["080", "090", "100", "110"]
+    pages: { "080": ["kochisar", "cairo-looks-north"], "100": ["holy-cities-and-red-sea", "leaving-egypt"] }
+  - id: sharifate-1481
+    family: sharifate
+    land: "The Hejaz, from Yanbu and Medina to south of Mecca, with Jeddah."
+    years: "1481 to 1520"
+    basis: "No line: the sharif kept Mecca's standing under the Mamluks and then the sultan. The edge is inferred from the holy cities and their coast."
+    claims: ["100.46", "110.30"]
+    reconstruction: "true"
+    shared: sharifate-1481
+    sections: ["080", "090", "100", "110"]
+  - id: knights-1481
+    family: knights
+    land: "Rhodes, Kos, Leros and the castle of Bodrum."
+    years: "1481 to 1520"
+    basis: "The shared outline of the Knights' lands; no source of the story gives a change."
+    claims: []
+    reconstruction: "true"
+    shared: knights-1421
+    sections: ["060", "080", "090", "100", "110"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way", "selim-clears-the-field"] }
+  - id: chios-1481
+    family: chios
+    land: "The island of Chios."
+    years: "1481 to 1520"
+    basis: "The island alone, held by the Maona through these years; no source of the story speaks of it as a state."
+    claims: []
+    reconstruction: "true"
+    shared: chios-1481
+    sections: ["060", "110"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way", "selim-clears-the-field"] }
+  - id: algiers-1519
+    family: hayreddin
+    land: "Algiers and the coast round it."
+    years: "1518 to 1520"
+    basis: "By a town: Hayreddin held Algiers after Oruç's death and offered it to the sultan in 1519. The coast round it is inferred."
+    claims: ["110.19", "110.20"]
+    reconstruction: "true"
+    sections: ["110"]
+    pages: { "110": ["the-fleet-and-algiers"] }
+  # ---- Venice ----
+  - id: venice-1503
+    family: venice
+    land: "As in 1500, without Durazzo, and with Cephalonia: Venice after the peace of 1503."
+    years: "1503 to 1520"
+    basis: "By towns, as the peace gives them: Venice kept Cephalonia, Nauplia and Monemvasia and lost Durazzo. The towns rest on claims 040.50 and 040.58 of ottoman-bayezid-ii and stand here as an estimate; Cyprus is Venetian, as 100.51 has Venice pay its tribute."
+    claims: ["100.51"]
+    reconstruction: "true"
+    shared: venice-1503
+    sections: ["060", "070", "080", "090", "100", "110"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way", "selim-clears-the-field"] }
+  # ---- The Mamluks ----
+  - id: mamluks-1481
+    family: mamluks
+    land: "Egypt and Sinai, Syria with Lebanon and Palestine, Tarsus and the Cilician strongholds, Malatya and Ayntab."
+    years: "1481 to August 1516"
+    basis: "By provinces and towns, with the frontier against Dulkadir and the Ottomans from 060.46 and 080.45, with Dulkadir under Mamluk protection (080.1). The Cilician plain stays Mamluk at the peace of 1491, as Turan, Fisher and Hammer have it against Iorga: that and the frontier before 1511 rest on claims 020.13, 020.15 and 020.49 of ottoman-bayezid-ii and stand here as an estimate."
+    claims: ["060.46", "080.1", "080.45"]
+    reconstruction: "true"
+    shared: mamluks-1481
+    sections: ["060", "070", "080", "090"]
+    pages: { "090": ["al-ghawri-at-aleppo", "selim-turns-south", "marj-dabiq"] }
+  - id: mamluks-1516
+    family: mamluks
+    land: "Egypt and Sinai, and Syria south of Aleppo, with Lebanon and Palestine."
+    years: "late August to October 1516"
+    basis: "By towns: Aleppo opened its gates after Marj Dabiq, and Hama, Homs and Damascus follow on the damascus page."
+    claims: ["090.36", "090.42", "090.52"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["aleppo-opens-its-gates"] }
+  - id: mamluks-1516b
+    family: mamluks
+    land: "Egypt and Sinai."
+    years: "October 1516 to January 1517"
+    basis: "By provinces: with Aleppo the Ottomans took Syria, Lebanon and Palestine, and the road to Egypt lay open."
+    claims: ["090.52"]
+    sections: ["090", "100"]
+    pages: { "090": ["damascus", "the-coast-and-the-emirs"], "100": ["tumanbay-and-gaza", "ridaniya"] }
+  # ---- The east ----
+  - id: safavids-1508
+    family: safavids
+    land: "As in 1503, with Diyarbekir (Amid, Harput, Mardin and Urfa), Arab Iraq with Baghdad and Mosul, and Khuzistan."
+    years: "1508 to May 1515"
+    basis: "By towns and regions: Ismail took Amid and Harput in 1507, made Ustajlu Muhammed Khan its governor, and took Baghdad in 1508. Köker's later date for Amid is set aside for Hammer and Fisher. The conquests of 1507 and 1508 rest on claims 050.20 and 050.21 of ottoman-bayezid-ii and stand here as an estimate; in this story Ismail rules from Tabriz (060.45) and holds Diyarbekir under Ustaclu Mehmed Khan (070.1)."
+    claims: ["060.45", "070.1"]
+    reconstruction: "true"
+    shared: safavids-1508
+    sections: ["060", "070"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way", "selim-clears-the-field"], "070": ["against-the-shah", "the-march-east", "the-janissaries-protest", "chaldiran", "a-week-in-tabriz"] }
+  - id: safavids-1515
+    family: safavids
+    land: "As in 1508, without Erzincan, Bayburt and Kemah."
+    years: "May 1515 to April 1516"
+    basis: "By towns: Erzincan and Bayburt were Ottoman sanjaks from October 1514, and Kemah fell on 19 May 1515. Amid and Mardin's town stay inside this zone to April 1516, as for ottomans-1515: the towns that came over in autumn 1515 are told by markers, and the line moves only after Koçhisar."
+    claims: ["070.45", "080.21", "080.24", "080.25"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["kemah"], "080": ["the-end-of-dulkadir", "amid-and-the-kurdish-beys"] }
+  - id: safavids-1516
+    family: safavids
+    land: "As in 1515, without Amid, Mardin, Ergani, Çermik, Birecik, Sinjar and the lands of the Kurdish beys; with Urfa, Harput and Mosul."
+    years: "May to August 1516"
+    basis: "By towns, as for ottomans-1516 and kurdish-beys-1516."
+    claims: ["080.24", "080.27", "080.37"]
+    reconstruction: "true"
+    sections: ["080", "090"]
+    pages: { "080": ["kochisar", "cairo-looks-north"], "090": ["al-ghawri-at-aleppo", "selim-turns-south", "marj-dabiq"] }
+  - id: safavids-1516b
+    family: safavids
+    land: "As in May 1516, without Urfa, Harput and Mosul."
+    years: "autumn 1516 to 1520"
+    basis: "By towns, as for ottomans-1516b."
+    claims: ["080.38"]
+    reconstruction: "true"
+    sections: ["090", "100", "110"]
+    pages: { "090": ["aleppo-opens-its-gates", "damascus", "the-coast-and-the-emirs"] }
+  - id: georgia-1481
+    family: georgia
+    land: "Georgia between the Greater Caucasus, the Black Sea coast north of Trebizond and the upper Kura."
+    years: "1481 to 1520"
+    basis: "No line: the Georgian lands Selim raided from Trebizond, drawn after the outline of the story before; 060.5 gives the raid of 1508."
+    claims: ["060.5"]
+    reconstruction: "true"
+    shared: georgia-1481
+    sections: ["060", "070", "080"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way", "selim-clears-the-field"] }
+  - id: crimea-1481
+    family: crimea
+    land: "The Crimean Khanate in the steppe and the north of the peninsula, without Caffa and the south coast, which are the sultan's."
+    years: "1481 to 1520"
+    basis: "No line: Caffa was an Ottoman province, governed by Selim's son Süleyman (060.6), and the khan's son led Selim's Tatars (060.10); the edges after ottoman-bayezid-ii."
+    claims: ["060.6", "060.10"]
+    reconstruction: "true"
+    sections: ["060", "070"]
+    pages: { "060": ["the-state-selim-takes", "the-father-gives-way"], "070": ["against-the-shah", "the-march-east"] }
+  # ---- Europe and the north ----
+  - id: papal-states-1481
+    family: papacy
+    land: "The Papal States, from Rome and Lazio across Umbria and the Marches to Romagna."
+    years: "1481 to 1520"
+    basis: "No source of the story gives their edges; the outline of the story before."
+    claims: []
+    reconstruction: "true"
+    shared: papal-states-1481
+    sections: ["110"]
+  - id: france-1492
+    family: france
+    land: "As in 1481, with Brittany."
+    years: "1492 to 1520"
+    basis: "As for france-1481."
+    claims: []
+    reconstruction: "true"
+    shared: france-1492
+    sections: ["110"]
+  - id: spain-1504
+    family: spain
+    land: "As in 1492, with the Kingdom of Naples, and Oran, Bejaia and Tripoli on the African coast."
+    years: "1504 to 1520"
+    basis: "No source of the story gives these; drawn from the conquest of Naples and the African towns taken by 1510."
+    claims: []
+    reconstruction: "true"
+    sections: ["110"]
+  - id: hafsids-1519
+    family: hafsids
+    land: "As in 1492, without Bejaia and Tripoli."
+    years: "1510 to 1520"
+    basis: "As for spain-1504."
+    claims: []
+    reconstruction: "true"
+    sections: ["110"]
+notes: "The box runs from Málaga to Chaul because the-indian-ocean marks Diu and Chaul and granada-and-the-exiles Málaga; every other page sits between Bourganeuf, Lwów, Tabriz and Aden. The small states and vassals are priority 0 and lie on top of the great states, so an Ottoman or Mamluk zone needs no hole for Dulkadir, Ramazan, Karaman, Herceg Novi, the Kurdish beys, the Hejaz, the Venetian towns or the Knights. A zone is cut by every zone it shares a page with, so each change of an Ottoman, Venetian, Mamluk or Safavid edge is a stage of its own, and the `pages` of each stage say where it stands; a page shows the state at its date and its text tells the change. The Ottoman hold on Adana and Tarsus in 1485 and 1486 and the Venetian retaking of Navarino and Cephalonia in late 1500 are told in text, not drawn. Zeta, the Crnojević's land, is left bare to 1499: no source of the story names it as a state, and the Ottoman zones take it in from 1499. Khorasan is never drawn Safavid: no page after 1510 shows it. Croatia is drawn in Hungary's zone, Lithuania in Poland's and the Georgian kingdoms as one. Two colours of the story before changed as harita patterns found them alike there: Aq Qoyunlu takes dots, and Poland orange. Since the split, a zone whose outline rested on a claim of ottoman-bayezid-ii names that claim in its basis and is a reconstruction: ottomans-1503, venice-1503, dulkadir-1481, ramazan-1481, mamluks-1481 and safavids-1508. The Hafsids take the gold of ottoman-bayezid-ii, as their old mauve looked like the Knights and Dulkadir; Crimea takes the violet of ottoman-bayezid-ii."
+read:
+  "060": "f92663adc5485a72100a19377c689372d1f1af4c8c381b2c04b5beac34386e98"
+  "070": "24729cb0f19884d1f3038031441e2f627981231d1a38f37823daf6133fc9b37b"
+  "080": "4183780a02caa6a2afd892076af2c1a26f73d0b51f23eeae3d96a919e92d6f84"
+  "090": "481f6dca817723c10508ae93951831765976555de74e6e24a357d280efd8dc7a"
+  "100": "6dea8f30e0fdbe7c9306801a40156219244a2e98a54f80beb7270c3785e075d8"
+  "110": "9ea2b9df24d737f862444064e93ac14f8295d0e383d76ee6864a6936e0d0550a"

@@ -3,6 +3,7 @@
 
 from story.claims import Claims, read_from
 from story.constraints import BriefAgreed, BriefSliced
+from story.disk import ROOT, read_text_yaml
 from story.imagelist import SectionImages, cover_choices, cover_lack, index_file, index_text, standing
 from story.markdown import files
 from story.names import Names
@@ -82,4 +83,48 @@ class PlaceImages(StoryTask):
             context["images"] = cover_choices(self.story)
         if asks:
             self.require_action("; ".join(asks), context=context)
+        return True
+
+
+SITE = ROOT / "site.yaml"
+
+
+def unlisted(story):
+    """True where `site.yaml` gives the main page a list of stories and the list does not name this one. A site
+    file with no list shows every story, so no story is unlisted there, and a file that does not parse is not this
+    task's to say."""
+    site, problem = read_text_yaml(SITE) if SITE.is_file() else (None, "not written")
+    stories = site.get("stories") if not problem and isinstance(site, dict) else None
+    return isinstance(stories, list) and story.name not in stories
+
+
+class ListStory(StoryTask):
+    """The terminal task of the build: the main page lists the story. `site.yaml` orders the stories of the main
+    page, and a story it does not name is built and never shown. Once the story's audit and both revise seats
+    passed, the overseer writes the story's folder name into `stories` at its place."""
+
+    groups = "overseer"
+    agent_name = "overseer"
+    # Winslow runs it last, whatever its priority, and lets no other task depend on it.
+    is_terminal = True
+    checkability_constraints = (BriefAgreed, BriefSliced)
+
+    # by name: the modules of these roles import this one for ExportPlan
+    dependencies = ("PlaceImages", "AuditStory", "ReviseFacts", "ReviseWording")
+
+    def can_check(self):
+        # A dependency holds back only a run: the story is listed once nothing of it is still to change.
+        waiting = [t for t in self.dependent_tasks if t.get_name() != "place-images" and not reviewer_passed(t)]
+        self.block_if(waiting, f"waits for {len(waiting)} reviews of the story to pass",
+                      context={"tasks": [t.identity_key for t in waiting]})
+        return True
+
+    def check(self):
+        if unlisted(self.story):
+            site, _ = read_text_yaml(SITE)
+            self.require_action(
+                "the main page does not list the story",
+                context={"instructions": self.instructions, "file": "site.yaml", "story": self.story.name,
+                         "stories": site["stories"]},
+            )
         return True

@@ -1,0 +1,651 @@
+extent: [-6, 11, 75, 51]        # Málaga and Granada in the west, Diu and Chaul in the east, Aden in the south, Lwów in the north
+land: ["Turkey", "Greece", "Bulgaria", "Macedonia", "Albania", "Serbia", "Kosovo", "Montenegro", "Bosnia and Herz.", "Croatia", "Slovenia", "Hungary", "Slovakia", "Romania", "Moldova", "Ukraine", "Russia", "Poland", "Belarus", "Lithuania", "Italy", "San Marino", "Vatican", "Malta", "France", "Monaco", "Spain", "Portugal", "Andorra", "Algeria", "Tunisia", "Libya", "Cyprus", "N. Cyprus", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Egypt", "Saudi Arabia", "Iraq", "Iran", "Georgia", "Armenia", "Azerbaijan"]
+countries: ["Portugal", "Spain", "Andorra", "France", "Monaco", "Switzerland", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Germany", "Czechia", "Slovakia", "Poland", "Lithuania", "Belarus", "Slovenia", "Croatia", "Bosnia and Herz.", "Montenegro", "Albania", "Serbia", "Kosovo", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Russia", "Hungary", "Turkey", "Cyprus", "N. Cyprus", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Egypt", "Sudan", "Libya", "Tunisia", "Algeria", "Morocco", "Saudi Arabia", "Yemen", "Oman", "United Arab Emirates", "Qatar", "Bahrain", "Kuwait", "Iraq", "Iran", "Georgia", "Armenia", "Azerbaijan", "Turkmenistan", "Uzbekistan", "Afghanistan", "Pakistan", "India", "Eritrea", "Ethiopia", "Djibouti", "Somalia"]
+max_zoom: 14
+smoothing: 4
+families:
+  # On top: the small states and the vassals drawn inside or against a larger zone. None of them shares land with another.
+  - id: karaman
+    state: "Karaman's last rule in the mountains of İçel, under Kasım Bey, to 1483."
+    priority: 0
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    sections: ["010"]
+  - id: herzegovina
+    state: "The last lands of the Duchy of Saint Sava round Herceg Novi, under Duke Vlatko, to January 1482."
+    priority: 0
+    color: "#5e4b8b"
+    color_dark: "#a593d6"
+    pattern: cross
+    sections: ["010"]
+  - id: dulkadir
+    state: "The Turkmen beylik of Dulkadir, at Elbistan and Maraş, under Alaüddevle, between the Mamluk and the Ottoman sultans."
+    priority: 0
+    color: "#b6425b"
+    color_dark: "#f18f9e"
+    pattern: cross
+    sections: ["010", "020", "050", "060"]
+  - id: ramazan
+    state: "The Turkmen lords of Ramazan at Adana and Misis in the Cilician plain, between the Mamluk and the Ottoman sultans."
+    priority: 0
+    color: "#c47a2c"
+    color_dark: "#eaa864"
+    pattern: dots
+    sections: ["010", "020", "050"]
+  - id: sharifate
+    state: "The Sharifate of Mecca, the Hejaz with Mecca and Medina: under the Mamluks to 1517, then under the sultan's protection."
+    priority: 0
+    color: "#3f8f4f"
+    color_dark: "#82cf90"
+    pattern: dots
+    aliases: ["mecca"]
+    sections: ["010", "020", "050"]
+  - id: venice
+    state: "The Republic of Venice: the city and its mainland, its towns in Dalmatia, Albania and the Morea, Corfu, Crete and the islands, and Cyprus from 1489."
+    priority: 0
+    color: "#4da495"
+    color_dark: "#92dacb"
+    pattern: hatch
+    aliases: ["venetians"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: knights
+    state: "The Knights of Saint John at Rhodes, with Kos, Leros and the castle of Bodrum."
+    priority: 0
+    color: "#5d6d7e"
+    color_dark: "#95a5b5"
+    pattern: cross
+    aliases: ["hospitallers", "knights-of-rhodes"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: ragusa
+    state: "The Republic of Ragusa (Dubrovnik), a tributary of the sultan."
+    priority: 0
+    color: "#b3416c"
+    color_dark: "#ef8eac"
+    pattern: dots
+    sections: ["010", "030", "040"]
+  - id: chios
+    state: "Chios under the Genoese Maona, a tributary of the sultan."
+    priority: 0
+    color: "#00ab73"
+    color_dark: "#74e1ad"
+    pattern: cross
+    sections: ["010", "030", "040", "050", "060"]
+  - id: granada
+    state: "The Emirate of Granada, the last of it, to January 1492."
+    priority: 0
+    color: "#d35400"     # changed: it looked like Chios
+    color_dark: "#f39c5a"
+    pattern: cross
+    sections: ["030"]
+  # The great states.
+  - id: ottomans
+    state: "The Ottoman state of Bayezid II and Selim I, with the armies and fleets of the sultan."
+    priority: 1
+    color: "#b5352a"
+    color_dark: "#e8695c"
+    aliases: ["ottoman", "janissaries", "bayezid"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: mamluks
+    state: "The Mamluk Sultanate of Egypt and Syria, of Qaitbay, Qansuh al-Ghawri and Tumanbay, to 1517."
+    priority: 2
+    color: "#b67dba"
+    color_dark: "#f5c5f8"
+    pattern: hatch
+    aliases: ["mamluk", "tumanbay"]
+    sections: ["010", "020", "030", "040", "050"]
+  - id: safavids
+    state: "Safavid Iran of Shah Ismail, from 1501."
+    priority: 3
+    color: "#0f6f80"
+    color_dark: "#55b9c9"
+    aliases: ["safavid", "persia"]
+    sections: ["050", "060"]
+  - id: aq-qoyunlu
+    state: "The Aq Qoyunlu Turkmen state, to its last remnants in Diyarbekir and Arab Iraq, 1507 and 1508."
+    priority: 4
+    color: "#8f8778"
+    color_dark: "#e8e1cf"
+    pattern: dots      # cross in the story before; dots here, as cross looked like Moldavia and the Knights there
+    aliases: ["akkoyunlu"]
+    sections: ["010", "020", "050"]
+  - id: hungary
+    state: "The Kingdom of Hungary, with Croatia and Slavonia, Transylvania, the Bosnian banates of Jajce and Srebrenik, and Belgrade."
+    priority: 5
+    color: "#3d7a2a"
+    color_dark: "#7cc160"
+    sections: ["010", "020", "030", "040", "060"]
+  - id: moldavia
+    state: "Moldavia of Stephen the Great and his son Bogdan."
+    priority: 6
+    color: "#7e5a2c"
+    color_dark: "#bf9a68"
+    pattern: cross
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: wallachia
+    state: "Wallachia, a tributary of the sultan."
+    priority: 7
+    color: "#5b7a99"
+    color_dark: "#9fbad6"
+    pattern: dots
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: crimea
+    state: "The Crimean Khanate of Meñli Giray, the sultan's vassal, and its Tatar horse."
+    priority: 8
+    color: "#8e5fd6"     # #17becf in the stories before; it looked like the Safavids here
+    color_dark: "#c3a3f2"
+    aliases: ["tatars"]
+    sections: ["010", "020", "030", "050", "060"]
+  - id: poland
+    state: "The Kingdom of Poland, drawn with the Grand Duchy of Lithuania joined to it."
+    priority: 9
+    color: "#e07b39"
+    color_dark: "#f5a978"
+    pattern: hatch     # the colour of the story before looked like the Mamluks' there; changed
+    aliases: ["lithuania"]
+    sections: ["020", "030", "060"]
+  - id: georgia
+    state: "The Georgian kingdoms and princedoms, drawn as one."
+    priority: 10
+    color: "#7b9e3a"
+    color_dark: "#b8d77a"
+    pattern: cross
+    aliases: ["georgians"]
+    sections: ["010", "020", "050", "060"]
+  - id: naples
+    state: "The Kingdom of Naples of Ferrante and his heirs, to its conquest by Spain in 1503."
+    priority: 11
+    color: "#1f78b4"
+    color_dark: "#73b3e0"
+    pattern: hatch
+    sections: ["010", "020", "030", "040", "050"]
+  - id: papacy
+    state: "The Papal States."
+    priority: 12
+    color: "#e6b800"
+    color_dark: "#ffd84d"
+    pattern: dots
+    aliases: ["papal-states"]
+    sections: ["010", "020", "030", "040"]
+  - id: cyprus
+    state: "The Lusignan kingdom of Cyprus under Queen Catherine Cornaro, to February 1489."
+    priority: 13
+    color: "#66a61e"
+    color_dark: "#a3d867"
+    pattern: hatch
+    sections: ["010", "020"]
+  - id: france
+    state: "The Kingdom of France of Louis XI, Charles VIII and Louis XII, and its fleets."
+    priority: 14
+    color: "#2a52be"
+    color_dark: "#6f8fe6"
+    aliases: ["french"]
+    sections: ["020", "030", "040"]
+  - id: spain
+    state: "Castile and Aragon, with Sicily, Sardinia and the Balearics; Spain with Granada from 1492 and Naples from 1504."
+    priority: 15
+    color: "#b7950b"
+    color_dark: "#e5c44a"
+    aliases: ["castile", "aragon", "spanish"]
+    sections: ["010", "020", "030", "040"]
+  - id: portugal
+    state: "The Kingdom of Portugal, and its fleets in the Indian Ocean."
+    priority: 16
+    color: "#3a4fa0"
+    color_dark: "#7f90dd"
+    pattern: dots
+    aliases: ["portuguese"]
+    sections: ["030", "050"]
+  - id: hafsids
+    state: "The Hafsid kingdom of Tunis."
+    priority: 17
+    color: "#c9a227"     # changed: it looked like the Knights
+    color_dark: "#ecd06a"
+    pattern: cross
+    sections: ["030"]
+  # Routes, battle cards and markers only: no zone.
+  - id: cem
+    state: "Prince Cem, his army of 1481 and 1482 and his road into exile; routes and cards only."
+    priority: 18
+    color: "#e84393"
+    color_dark: "#f78fc0"
+    aliases: ["jem"]
+    sections: ["010", "020", "030"]
+  - id: selim
+    state: "Prince Selim and his men, the Crimean Tatars among them, before he took the throne; routes and cards only."
+    priority: 19
+    color: "#2c3e50"
+    color_dark: "#8fa3b8"
+    sections: ["060"]
+  - id: ahmed
+    state: "Prince Ahmed and his army in Anatolia, 1511 to 1513; routes and cards only."
+    priority: 20
+    color: "#27ae60"
+    color_dark: "#6fdc9a"
+    sections: ["060"]
+  - id: korkud
+    state: "Prince Korkud and his men; routes only."
+    priority: 21
+    color: "#7f8c8d"
+    color_dark: "#bdc3c7"
+    pattern: dots
+    sections: ["060"]
+  - id: kizilbash
+    state: "The Kizilbash of Anatolia who rose with Şahkulu in 1511, and the shah's followers in Anatolia; routes and cards only."
+    priority: 22
+    color: "#e8740c"
+    color_dark: "#ffa65c"
+    aliases: ["sahkulu"]
+    sections: ["050"]
+  - id: turkmens
+    state: "The Turkmen tribes of the Taurus, the Varsak and the Turgutlu, who rode with Cem and Kasım; routes only."
+    priority: 23
+    color: "#6b8e23"
+    color_dark: "#a8cf62"
+    pattern: hatch
+    aliases: ["varsak", "turgutlu"]
+    sections: ["010", "020"]
+  - id: croatia
+    state: "The Croatian nobility and its army at Krbava Field; routes and cards only, its land drawn in Hungary's zone."
+    priority: 24
+    color: "#1e5aa8"
+    color_dark: "#6a9be0"
+    aliases: ["croats"]
+    sections: ["030"]
+  - id: savoy
+    state: "The Duchy of Savoy, where Cem first landed at Nice; markers only."
+    priority: 25
+    color: "#9b2d5c"
+    color_dark: "#d97aa3"
+    pattern: cross
+    sections: ["020"]
+  - id: milan
+    state: "The Duchy of Milan; markers only."
+    priority: 26
+    color: "#6a8d2f"
+    color_dark: "#a6c96a"
+    pattern: dots
+    sections: ["020", "040"]
+  - id: sephardim
+    state: "The Jews driven from Spain in 1492, and their road to the sultan's towns; routes only."
+    priority: 27
+    color: "#8e7cc3"
+    color_dark: "#bdb0e6"
+    aliases: ["jews-of-spain"]
+    sections: ["030"]
+  - id: water
+    state: "Rivers and seas on the battle plans; no zone."
+    priority: 31
+    color: "#5b9bd5"
+    color_dark: "#2c5d87"
+    sections: ["040"]
+zones:
+  # ---- The Ottoman state, stage by stage ----
+  - id: ottomans-1481
+    family: ottomans
+    land: "The Ottoman lands at Mehmed II's death: the Balkans to the Danube and the Sava, the Morea but for Venice's towns, Anatolia to the Euphrates and Trebizond, Caffa and the Crimean coast, Cephalonia and Santa Maura, and Otranto."
+    years: "May to September 1481"
+    basis: "The shared outline of 1481, drawn for the story before; Otranto is given up in September 1481."
+    claims: ["010.23", "010.25", "040.12"]
+    shared: ottomans-1481
+    sections: ["010"]
+    pages: { "010": ["the-death-of-the-conqueror", "yenisehir", "otranto"] }
+  - id: ottomans-1482
+    family: ottomans
+    land: "As in 1481, without Otranto, and with Herceg Novi and the last lands of the Duchy of Saint Sava."
+    years: "September 1481 to July 1484"
+    basis: "By towns: Otranto surrendered in September 1481, and Novi fell at the turn of 1481 and 1482 and was joined to the Sanjak of Herzegovina."
+    claims: ["010.25", "010.30", "010.31"]
+    sections: ["010", "020"]
+    pages: { "010": ["herceg-novi", "cem-to-rhodes"], "020": ["kilia-and-akkerman"] }
+  - id: ottomans-1484
+    family: ottomans
+    land: "As in 1482, with Kilia and Akkerman and the coast of the Budjak between the Danube and the Dniester, and with İçel."
+    years: "1484 to August 1499"
+    basis: "By towns: with Kilia and Akkerman the whole Black Sea coast was the sultan's. The Budjak between them is inferred from the two towns."
+    claims: ["020.5", "060.43", "010.45"]
+    reconstruction: "true"
+    sections: ["020", "030", "040"]
+    pages: { "020": ["between-two-sultans", "before-adana", "aga-cayiri", "cem-in-rome", "kayseri", "the-peace-of-1491"], "040": ["the-fleet-sails-west", "zonchio"] }
+  - id: ottomans-1499
+    family: ottomans
+    land: "As in 1484, with Lepanto, and with Zeta, the Crnojević's land, a sanjak from 1499."
+    years: "August 1499 to August 1500"
+    basis: "By towns: Lepanto surrendered at the end of August 1499. Zeta is taken in from what the sources say of no other holder after 1499."
+    claims: ["040.22"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["raid-into-friuli", "the-two-eyes"] }
+  - id: ottomans-1500
+    family: ottomans
+    land: "As in 1499, with Modon, Coron and Navarino."
+    years: "August 1500 to 1501"
+    basis: "By towns: Modon was stormed on 9 or 10 August 1500 and Coron gave up on 15 August."
+    claims: ["040.39", "040.42", "040.58"]
+    sections: ["040"]
+    pages: { "040": ["venice-finds-allies"] }
+  - id: ottomans-1503
+    family: ottomans
+    land: "As in 1500, with Durazzo, without Cephalonia, and with Santa Maura given back: the state of the peace of 1503."
+    years: "1503 to May 1515"
+    basis: "By towns, as the peace gives them: Venice kept Cephalonia, Santa Maura went back to the sultan, and the Ottomans kept Lepanto, Modon, Coron, Navarino and Durazzo."
+    claims: ["040.50", "040.58", "060.44"]
+    shared: ottomans-1503
+    sections: ["040", "050", "060"]
+    pages: { "040": ["the-peace-of-1503"] }
+  # ---- Small states drawn on top ----
+  - id: karaman-1481
+    family: karaman
+    land: "The mountains of İçel in the western Taurus, held by Kasım Bey."
+    years: "1481 to 1483"
+    basis: "No line: Karaman's rule ends with Kasım's death in 1483, and its last ground is inferred from Cem's road by Silifke and the outline of Karaman in the story before."
+    claims: ["010.45"]
+    reconstruction: "true"
+    sections: ["010"]
+  - id: herzegovina-1481
+    family: herzegovina
+    land: "Herceg Novi and its coast at the mouth of the Bay of Kotor."
+    years: "1481 to January 1482"
+    basis: "By a town: Novi was the last stronghold of the duchy."
+    claims: ["010.30", "010.31"]
+    sections: ["010"]
+    pages: { "010": ["otranto", "herceg-novi"] }
+  - id: dulkadir-1481
+    family: dulkadir
+    land: "Elbistan, Maraş and the uplands between the Taurus and the Euphrates, with Bozok."
+    years: "1481 to 1520"
+    basis: "The shared outline of Dulkadir: the sources give the beylik between the two sultans and the Dulkadir country Ismail crossed in 1507, and no change of its edges. Its seats and Bozok, inside it, rested on claims 080.1, 080.4 and 080.16 of the story before the split, now of ottoman-selim-i, and stand as an estimate."
+    claims: ["020.13", "020.14", "050.16", "050.17"]
+    reconstruction: "true"
+    shared: dulkadir-1451
+    sections: ["010", "020", "050", "060"]
+  - id: ramazan-1481
+    family: ramazan
+    land: "Adana, Misis and the eastern Cilician plain."
+    years: "1481 to 1520"
+    basis: "By towns: the Ramazan lords held Adana and Misis; the Ottoman hold of 1485 and 1486 is told in the text. The peace of 1491 left the plain to the Mamluks, at the Gülek Pass in Finkel alone."
+    claims: ["020.15", "020.26", "020.49", "020.50"]
+    reconstruction: "true"
+    shared: ramazan-1481
+    sections: ["010", "020", "050"]
+  - id: sharifate-1481
+    family: sharifate
+    land: "The Hejaz, from Yanbu and Medina to south of Mecca, with Jeddah."
+    years: "1481 to 1520"
+    basis: "No line: the sharif held the holy cities under the Mamluks, and Jeddah was the Mamluk sultan's port in 1507. The edge is inferred from the holy cities and their coast, as it was drawn from claims 100.46 and 110.30 of the story before the split, now of ottoman-selim-i; it stands as an estimate."
+    claims: ["020.49", "050.23"]
+    reconstruction: "true"
+    shared: sharifate-1481
+    sections: ["010", "020", "050"]
+  - id: knights-1481
+    family: knights
+    land: "Rhodes, Kos, Leros and the castle of Bodrum."
+    years: "1481 to 1520"
+    basis: "The shared outline of the Knights' lands; no source of the story gives a change."
+    claims: []
+    reconstruction: "true"
+    shared: knights-1421
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: ragusa-1481
+    family: ragusa
+    land: "Ragusa and its coast and islands."
+    years: "1481 to 1520"
+    basis: "The shared outline of Ragusa; no source of the story gives a change."
+    claims: []
+    reconstruction: "true"
+    shared: ragusa-1451
+    sections: ["010", "030", "040"]
+  - id: chios-1481
+    family: chios
+    land: "The island of Chios."
+    years: "1481 to 1520"
+    basis: "The island alone, held by the Maona through these years; no source of the story speaks of it as a state."
+    claims: []
+    reconstruction: "true"
+    shared: chios-1481
+    sections: ["010", "030", "040", "050", "060"]
+  - id: granada-1491
+    family: granada
+    land: "The city of Granada with its Vega and the Alpujarras, all that was left of the emirate."
+    years: "1491 to January 1492"
+    basis: "No line: Málaga and Almería were already Castile's, and the remnant is inferred from the city's surrender."
+    claims: ["030.1"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["granada-and-the-exiles"] }
+  # ---- Venice ----
+  - id: venice-1481
+    family: venice
+    land: "Venice and its mainland to the Adda and Friuli, the coast of Istria, the towns and islands of Dalmatia, Kotor, Budva, Bar and Ulcinj, Durazzo, Corfu, Lepanto, Nauplia, Monemvasia, Modon, Coron and Navarino, Crete, Tinos and Mykonos."
+    years: "1481 to February 1489"
+    basis: "By towns: the towns of 040.11 are Venice's before the war of 1499. The mainland, Dalmatia and the islands are inferred from the story before."
+    claims: ["040.11"]
+    reconstruction: "true"
+    sections: ["010", "020", "030"]
+  - id: venice-1489
+    family: venice
+    land: "As in 1481, with Zante and Cyprus."
+    years: "February 1489 to August 1499"
+    basis: "As in 1481; Cyprus passed to Venice from Queen Catherine in 1489, which no claim of the story gives."
+    claims: ["040.11", "020.31"]
+    reconstruction: "true"
+    sections: ["020", "030", "040"]
+    pages: { "020": ["kayseri", "the-peace-of-1491"], "040": ["the-fleet-sails-west", "zonchio"] }
+  - id: venice-1499
+    family: venice
+    land: "As in 1489, without Lepanto."
+    years: "August 1499 to August 1500"
+    basis: "By towns: Lepanto surrendered at the end of August 1499."
+    claims: ["040.22"]
+    sections: ["040"]
+    pages: { "040": ["raid-into-friuli", "the-two-eyes"] }
+  - id: venice-1500
+    family: venice
+    land: "As in 1499, without Modon, Coron and Navarino."
+    years: "August 1500 to 1501"
+    basis: "By towns: Modon and Coron fell in August 1500 and Navarino gave up; its retaking in December 1500 and Cephalonia's are told in the text."
+    claims: ["040.39", "040.42", "040.48"]
+    sections: ["040"]
+    pages: { "040": ["venice-finds-allies"] }
+  - id: venice-1503
+    family: venice
+    land: "As in 1500, without Durazzo, and with Cephalonia: Venice after the peace of 1503."
+    years: "1503 to 1520"
+    basis: "By towns, as the peace gives them: Venice kept Cephalonia, Nauplia and Monemvasia and lost Durazzo."
+    claims: ["040.50", "040.58"]
+    shared: venice-1503
+    sections: ["040", "050", "060"]
+    pages: { "040": ["the-peace-of-1503"] }
+  # ---- The Mamluks ----
+  - id: mamluks-1481
+    family: mamluks
+    land: "Egypt and Sinai, Syria with Lebanon and Palestine, Tarsus and the Cilician strongholds, Malatya and Ayntab."
+    years: "1481 to August 1516"
+    basis: "By provinces and towns, with the frontier against Dulkadir and the Ottomans from 020.13; its line in the north rested also on claim 080.45 of the story before the split, now of ottoman-selim-i, and stands as an estimate. The Cilician plain stays Mamluk at the peace of 1491, as Turan, Fisher and Hammer have it against Iorga."
+    claims: ["020.13", "020.15", "020.26", "020.49"]
+    reconstruction: "true"
+    shared: mamluks-1481
+    sections: ["010", "020", "030", "040", "050"]
+  # ---- The east ----
+  - id: aq-qoyunlu-1481
+    family: aq-qoyunlu
+    land: "Diyarbekir, Azerbaijan with Tabriz, Armenia, Erzincan and Kemah, Arab Iraq, and western and central Iran with Fars and Kerman."
+    years: "1481 to 1502"
+    basis: "No line: the lands Ismail took from the Aq Qoyunlu by 1508, with the outline of 1474 in the story before."
+    claims: ["050.7"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+  - id: aq-qoyunlu-1503
+    family: aq-qoyunlu
+    land: "Diyarbekir, and Arab Iraq with Baghdad and Mosul."
+    years: "1503 to 1507"
+    basis: "By regions: after Hamadan the Aq Qoyunlu kept Arab Iraq, and Diyarbekir until Ismail took Amid in 1507. Edges inferred."
+    claims: ["050.6", "050.7", "050.20", "050.21"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-shah-in-tabriz", "the-sultans-answer", "dulkadir-and-baghdad"] }
+  - id: safavids-1503
+    family: safavids
+    land: "Azerbaijan with Tabriz and Ardabil, Armenia, Erzincan and Kemah, and western and central Iran with Hamadan, Isfahan, Fars and Kerman; without Arab Iraq, Khuzistan and Khorasan."
+    years: "1503 to 1507"
+    basis: "By regions: after Hamadan Ismail held most of the Aq Qoyunlu lands, all but Arab Iraq, Khorasan and Khuzistan. Edges inferred."
+    claims: ["050.7"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-shah-in-tabriz", "the-sultans-answer", "dulkadir-and-baghdad"] }
+  - id: safavids-1508
+    family: safavids
+    land: "As in 1503, with Diyarbekir (Amid, Harput, Mardin and Urfa), Arab Iraq with Baghdad and Mosul, and Khuzistan."
+    years: "1508 to May 1515"
+    basis: "By towns and regions: Ismail took Amid and Harput in 1507, made Ustajlu Muhammed Khan its governor, and took Baghdad in 1508; he ruled from Tabriz. Köker's later date for Amid is set aside for Hammer and Fisher. Its line against the Ottomans rested also on claim 070.1 of the story before the split, now of ottoman-selim-i, and stands as an estimate."
+    claims: ["050.7", "050.20", "050.21", "060.47"]
+    reconstruction: "true"
+    shared: safavids-1508
+    sections: ["050", "060"]
+    pages: { "050": ["the-indian-ocean", "the-earthquake", "sahkulu"] }
+  - id: georgia-1481
+    family: georgia
+    land: "Georgia between the Greater Caucasus, the Black Sea coast north of Trebizond and the upper Kura."
+    years: "1481 to 1520"
+    basis: "No line: the Georgian lands Selim raided from Trebizond, drawn after the outline of the story before."
+    claims: ["060.5"]
+    reconstruction: "true"
+    shared: georgia-1481
+    sections: ["010", "020", "050", "060"]
+  # ---- Europe and the north ----
+  - id: hungary-1481
+    family: hungary
+    land: "Hungary with Croatia and Slavonia, Transylvania, the banates of Jajce and Srebrenik and Belgrade; without Matthias's conquests in Austria."
+    years: "1481 to 1520"
+    basis: "No line: Jajce held against Yakup Pasha in 1493 and Krbava gained the Ottomans no land; the rest after the outline of 1480 in the story before."
+    claims: ["030.7", "030.14"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "060"]
+  - id: moldavia-1481
+    family: moldavia
+    land: "Moldavia between the Carpathians, the Dniester and the Black Sea, with Kilia and Akkerman."
+    years: "1481 to July 1484"
+    basis: "By towns: Kilia and Akkerman were Moldavia's until 1484; the rest after the outline of 1465 in the story before."
+    claims: ["020.5"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "020": ["kilia-and-akkerman"] }
+  - id: moldavia-1484
+    family: moldavia
+    land: "As in 1481, without Kilia, Akkerman and the Budjak coast."
+    years: "1484 to 1520"
+    basis: "By towns, as for ottomans-1484."
+    claims: ["020.5"]
+    reconstruction: "true"
+    sections: ["020", "030", "040", "050", "060"]
+    pages: { "020": ["between-two-sultans", "cem-in-rome"] }
+  - id: wallachia-1481
+    family: wallachia
+    land: "Wallachia between the southern Carpathians and the Danube, without Giurgiu and Brăila's river forts held by the sultan."
+    years: "1481 to 1520"
+    basis: "No source of the story speaks of Wallachia's edges; the outline of 1462 in the story before."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: crimea-1481
+    family: crimea
+    land: "The Crimean Khanate in the steppe and the north of the peninsula, without Caffa and the south coast, which are the sultan's."
+    years: "1481 to 1520"
+    basis: "No line: the khan was the sultan's ally and Caffa an Ottoman town; edges after the story before."
+    claims: ["020.4", "060.6"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "050", "060"]
+  - id: poland-1481
+    family: poland
+    land: "Poland with Red Ruthenia and Podolia, and the Lithuanian lands of the steppe to the Dnieper."
+    years: "1481 to 1520"
+    basis: "No source of the story gives Poland's edges; the outline of 1451 in the story before, with the Lithuanian steppe added."
+    claims: []
+    reconstruction: "true"
+    sections: ["020", "030", "060"]
+  - id: naples-1481
+    family: naples
+    land: "The Kingdom of Naples, the south of Italy below the Papal States."
+    years: "1481 to 1503"
+    basis: "No source of the story gives its edges; the outline of 1480 in the story before. Otranto is the sultan's on the pages of ottomans-1481."
+    claims: ["010.25"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050"]
+  - id: papal-states-1481
+    family: papacy
+    land: "The Papal States, from Rome and Lazio across Umbria and the Marches to Romagna."
+    years: "1481 to 1520"
+    basis: "No source of the story gives their edges; the outline of the story before."
+    claims: []
+    reconstruction: "true"
+    shared: papal-states-1481
+    sections: ["010", "020", "030", "040"]
+  - id: cyprus-1481
+    family: cyprus
+    land: "The island of Cyprus."
+    years: "1481 to February 1489"
+    basis: "The island alone."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "020": ["between-two-sultans", "before-adana", "aga-cayiri"] }
+  - id: france-1481
+    family: france
+    land: "France with Provence, without Brittany, Savoy and Nice."
+    years: "1481 to 1491"
+    basis: "No source of the story gives its edges; drawn from the kingdom of Charles VIII before his marriage to Anne of Brittany."
+    claims: []
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["cem-in-rome"] }
+  - id: france-1492
+    family: france
+    land: "As in 1481, with Brittany."
+    years: "1492 to 1520"
+    basis: "As for france-1481."
+    claims: []
+    reconstruction: "true"
+    shared: france-1492
+    sections: ["030"]
+  - id: spain-1481
+    family: spain
+    land: "Castile and Aragon on the peninsula, without the Emirate of Granada as it stood in 1491, with Sicily, Malta, Sardinia and the Balearics."
+    years: "1481 to January 1492"
+    basis: "No line: the crowns of Ferdinand and Isabella; Málaga and Almería, taken before 1491, are drawn in."
+    claims: ["030.1", "030.3"]
+    reconstruction: "true"
+    sections: ["010", "020", "030"]
+    pages: { "030": ["granada-and-the-exiles"] }
+  - id: spain-1492
+    family: spain
+    land: "As in 1481, with Granada."
+    years: "1492 to 1503"
+    basis: "By a town: Granada surrendered on 2 January 1492."
+    claims: ["030.1"]
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["the-field-of-blood", "cem-at-naples", "the-new-fleet", "poland-and-moldavia"] }
+  - id: portugal-1481
+    family: portugal
+    land: "The Kingdom of Portugal."
+    years: "1481 to 1520"
+    basis: "The kingdom within its lasting borders."
+    claims: []
+    reconstruction: "true"
+    sections: ["030"]
+  - id: hafsids-1492
+    family: hafsids
+    land: "Tunisia and eastern Algeria to Bejaia and Constantine, with Tripoli."
+    years: "1481 to 1509"
+    basis: "No line: Bejaia and Bône served Kemal Reis as Hafsid ports; the rest from the kingdom's lasting extent."
+    claims: ["030.3"]
+    reconstruction: "true"
+    shared: hafsids-1492
+    sections: ["030"]
+notes: "The box runs from Málaga to Chaul because the-indian-ocean marks Diu and Chaul and granada-and-the-exiles Málaga; every other page sits between Bourganeuf, Lwów, Tabriz and Aden. The small states and vassals are priority 0 and lie on top of the great states, so an Ottoman or Mamluk zone needs no hole for Dulkadir, Ramazan, Karaman, Herceg Novi, the Kurdish beys, the Hejaz, the Venetian towns or the Knights. A zone is cut by every zone it shares a page with, so each change of an Ottoman, Venetian, Mamluk or Safavid edge is a stage of its own, and the `pages` of each stage say where it stands; a page shows the state at its date and its text tells the change. The Ottoman hold on Adana and Tarsus in 1485 and 1486 and the Venetian retaking of Navarino and Cephalonia in late 1500 are told in text, not drawn. Zeta, the Crnojević's land, is left bare to 1499: no source of the story names it as a state, and the Ottoman zones take it in from 1499. Khorasan is never drawn Safavid: no page after 1510 shows it. Croatia is drawn in Hungary's zone, Lithuania in Poland's and the Georgian kingdoms as one. Two colours of the story before changed as harita patterns found them alike there: Aq Qoyunlu takes dots, and Poland orange."
+read:
+  "010": "2d9461c447aedb2bee617a8a1ce5f32aaea74bd97e4e772b5e3f93ba7b898632"
+  "020": "ef6aa944f7a22a77d59ff875e55dddf5d9b4b870c306cf7560a505ebe0e99ce5"
+  "030": "d26181be7783e1624af790551341f0a4ee6ae58ba55cf2c103de0458850bb527"
+  "040": "acb2fdf60b0c4f2b7408ac02cf04e92d8ac872421dea02ae11c4477772a441e3"
+  "050": "3912ae5e22cfd99cc258643471254d65257ab0b22c9a31ae10ddc362761be7ff"
+  "060": "0948ad2c8a9245ad3f1bd55ce430c4e76da771ba97a015ab4c16a9d030ffb8b1"

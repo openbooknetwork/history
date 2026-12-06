@@ -1,0 +1,25 @@
+lnglat: [21.60, 37.00]
+name: "Battle of Zonchio"
+date: "August 1499, or from 28 July by account"
+result: "Ottoman victory: the fleet reaches the Gulf of Lepanto, and Lepanto surrenders"
+source: https://en.wikipedia.org/wiki/Battle_of_Zonchio
+images: [zonchio-woodcut-1499]
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  venice: { color: "#4da495", color_dark: "#92dacb" }
+  france: { color: "#2a52be", color_dark: "#6f8fe6" }
+sides:
+  - name: "Ottoman state"
+    color: ottomans
+    commanders: ["Davud Pasha", "Kemal Reis", "Burak Reis"]
+    strength: "241 ships (Fisher); 260 (Wikipedia, from Crowley); 270 sails, 70 of them galleys (Zinkeisen); 300, 100 of them galleys (Iorga)"
+    casualties: "Burak Reis killed and his carrack burned (all accounts); a few galleys taken in the later fights"
+  - name: "Republic of Venice"
+    color: venice
+    commanders: ["Antonio Grimani", "Andrea Loredan", "Alban d'Armer"]
+    strength: "123 ships (Fisher); about 130 (Zinkeisen); 150 sails (Hammer); 95 (Wikipedia, from Crowley)"
+    casualties: "Two great ships burned and Loredan killed (all accounts); d'Armer killed, or taken (Wikipedia); Lepanto lost"
+  - name: "Kingdom of France"
+    color: france
+    commanders: []
+    strength: "22 ships (Zinkeisen, Wikipedia); 24 (Fisher)"

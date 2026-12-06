@@ -1,0 +1,9 @@
+In the summer of 1484 Bayezid II goes to war in person against Stephen the Great, prince of Moldavia. He wants the two ports Moldavia still holds on the sea: [Kiliya](@kiliya-1484) (then Kilia), in the delta of the Danube, and [Bilhorod-Dnistrovskyi](@akkerman-1484) (then Akkerman), on the wide estuary of the Dniester to the north-east. The army marches overland and crosses the Danube, and the fleet sails along the coast with food, war supplies and the siege guns.
+
+The guns open on Kilia on 6 July and fire day and night. A few hundred Moldavians hold the town, and on 15 July they give it up. Mengli Giray, khan of the Crimea and the sultan's vassal, joins the army with his Tatars, and together they march on Akkerman. It submits in early August: on 4 August by most accounts, after a siege of sixteen days by another. With the two forts, the whole coast of the sea and the mouths of the Danube are the sultan's.
+
+Stephen turns to Poland for help. By one account he does homage to King Casimir IV at Kolomyia on 12 September 1485. While he is away, Hadım Ali Pasha, beylerbey of Rumelia, raids Moldavia with horsemen and some Janissaries, and on 19 September his men burn Stephen's capital, [Suceava](@suceava-1485).
+
+@image stephen-the-great-portrait
+
+Then the frontier beys İskender Mihaloğlu and Bali Malkoçoğlu raid on their own. On 16 November 1485 Stephen, back with two or three thousand Polish horse, catches them by the lake of [Cătlăbuga](@catlabuga-1485), near Kilia, beats them and takes back their booty. A Polish count puts the Ottoman dead at 8,000 against 3,000 on Stephen's side. The raiders flee back across the Danube, but Stephen, it seems, is too weak to attack the forts, and they stay Ottoman. How his war ends is told two ways: with the tribute and two years' arrears paid in 1487, or with tribute only after Poland's own peace with the sultan in 1489.

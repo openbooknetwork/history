@@ -1,0 +1,133 @@
+kilia-and-akkerman:
+  bbox: [24.5, 43.6, 34.8, 48.9]
+  zones: [ottomans-1482, moldavia-1481, wallachia-1481, crimea-1481, poland-1481, hungary-1481, dulkadir-1481]
+  routes:
+    - id: bayezid-1484-kilia
+      family: ottomans
+      stations: [Kiliya, Bilhorod-Dnistrovskyi]
+      passage: "Fisher, The Foreign Relations of Turkey, ch. IV (the campaign of 1484); Iorga, Geschichte des Osmanischen Reiches II, Buch 2, Kap. 3"
+      basis: sourced
+      why: >-
+        The sources give the order of the campaign, Kilia first and then Akkerman, with the khan joining for the
+        march to Akkerman. The road between the two along the coast of the Budjak is drawn as the shortest; no
+        source gives it.
+  markers:
+    kiliya-1484: { name: Kiliya, what: "Kilia surrenders, shelled from 6 July, 15 July 1484", basis: sourced, why: "TDV 'Kili', Iorga and Turan name the fort and the day; Iorga gives the shelling from 6 July. TDV has ten days of fire and Iorga the sultan in the town after eight, so the marker gives no count.", rank: 2 }
+    akkerman-1484: { name: Bilhorod-Dnistrovskyi, what: "Akkerman submits to the sultan, early August 1484", basis: sourced, why: "Bilge, Iorga and Hammer name the fort; the day is disputed, 4 or 9 August." }
+    catlabuga-1485: { name: Cătlăbuga, what: "Stephen beats the Ottoman raiders, 16 November 1485", basis: sourced, why: "Iorga and the battle article place the fight at the lake of Cătlăbuga near Kilia.", rank: 1 }
+    suceava-1485: { name: Suceava, what: "Ottoman raiders burn Stephen's capital, September 1485", basis: sourced, why: "Iorga names Suceava and the day; the campaign article has the raid to Suceava." }
+  unmarked:
+    Kolomyia: "where Stephen did homage to Casimir IV in September 1485, by Iorga alone; told in the text as the turn to Poland"
+    the Danube: "named in the text for the fleet's road; the coast and the river show it"
+    the Crimea: "the khan's land, drawn as the zone of the Crimean Khanate"
+
+between-two-sultans:
+  bbox: [32.5, 35.4, 40.2, 39.8]
+  zones: [ottomans-1484, dulkadir-1481, ramazan-1481, mamluks-1481, cyprus-1481, aq-qoyunlu-1481]
+  routes:
+    - id: karagoz-1485-cilicia
+      family: ottomans
+      stations: [Adana, Tarsus, Gülek Pass]
+      passage: "Fisher, The Foreign Relations of Turkey, ch. IV (the war with Egypt), lines 1766-1769"
+      basis: reconstruction
+      why: >-
+        Fisher has Karagöz Pasha take Adana and Tarsus, leave Musa and Ferhad Beys in charge, and then set out to
+        take the Gülek Pass, so the pass is the last station. The order of the two towns is not given and follows
+        Fisher's naming. No source gives the army's road into Cilicia, and the route does not draw one.
+  markers:
+    elbistan-1484: { name: Elbistan, what: "seat of Alaüddevle of Dulkadir, the sultan's father-in-law", basis: reconstruction, why: "No claim of the section names the seat; the map design draws Dulkadir 'at Elbistan and Maraş'." }
+    malatya-1484: { name: Malatya, what: "Alaüddevle besieges the Mamluk town, 1483 or 1484", basis: sourced, why: "Yiğit and Yinanç name Malatya; the year is 1484 in TDV and 1483 in the Alaüddevle article." }
+    adana-1485: { name: Adana, what: "Karagöz Pasha takes the Ramazan seat, 1485", basis: sourced, why: "Yiğit, Fisher, Muir and Sümer name Adana.", rank: 2 }
+    tarsus-1485: { name: Tarsus, what: "taken by Karagöz Pasha with Adana, 1485", basis: sourced, why: "Yiğit, Fisher and Muir name Tarsus.", rank: 1 }
+  unmarked:
+    Cairo: "where Cem fled in 1481 and the Mamluk sultan sits; named in the text, far off the frame"
+    Istanbul: "where Ömer Bey is sent prisoner; named in the text, off the frame"
+    Misis: "named in the text as the second Ramazan town, by Sümer; Adana marks the lordship"
+
+before-adana:
+  bbox: [33.2, 36.0, 37.2, 38.3]
+  zones: [ottomans-1484, ramazan-1481, mamluks-1481, dulkadir-1481, cyprus-1481]
+  routes: []
+  markers:
+    adana-1486: { name: Adana, what: "two Ottoman armies beaten before the town, 1486", basis: sourced, why: "Fisher, Iorga, Turan and Hammer place the defeats before Adana.", rank: 2 }
+    tarsus-1486: { name: Tarsus, what: "back in Mamluk hands after the defeats of 1486", basis: sourced, why: "Hammer and the war article give Adana and Tarsus Mamluk again.", rank: 1 }
+  unmarked:
+    Cairo: "where Hersekzade is taken prisoner; named in the text, off the frame"
+    Karaman: "the province Davud Pasha's army marches into; a region, which the Ottoman zone shows"
+
+aga-cayiri:
+  bbox: [32.6, 34.4, 37.0, 38.0]
+  zones: [ottomans-1484, ramazan-1481, mamluks-1481, cyprus-1481, dulkadir-1481]
+  routes:
+    - id: mamluks-1488-cilicia
+      family: mamluks
+      stations: [İskenderun, Ağa Çayırı]
+      passage: "Fisher, The Foreign Relations of Turkey, ch. IV (the campaign of 1488); Hammer, Geschichte des Osmanischen Reiches II, the Egyptian war of 1488; Turan, TDV 'Hersekzâde Ahmed Paşa'"
+      basis: reconstruction
+      why: >-
+        The sources give the coastal pass by İskenderun, where the fleet was to stop the Mamluk army, and the field
+        between Adana and Tarsus. The road between them across the plain is inferred; no source gives a station.
+    - id: ali-pasha-1488-retreat
+      family: ottomans
+      stations: [Ağa Çayırı, Gülek Pass, Ereğli]
+      passage: "Iorga, Geschichte des Osmanischen Reiches II, Buch 2, Kap. 2; Fisher, The Foreign Relations of Turkey, ch. IV"
+      basis: reconstruction
+      why: >-
+        Iorga and Fisher give the field and Ereğli, where the beaten army fell back. The Gülek Pass is inferred as
+        the one road from the Cilician plain to Ereğli.
+  markers:
+    adana-1488: { name: Adana, what: "Azbak takes the town after a siege, after August 1488", basis: sourced, why: "The battle article and Fisher give the siege and fall of Adana; the length is disputed." }
+    iskenderun-1488: { name: İskenderun, what: "a storm wrecks Hersekzade's waiting fleet, summer 1488", basis: sourced, why: "Turan has the fleet make for İskenderun and Fisher put the storm in the gulf of Alexandretta, by the coastal pass; Hammer gives the storm. Iorga puts it at Lajazzo (Ayas), across the gulf." }
+    famagusta-1488: { name: Famagusta, what: "the harbour Venice refuses the sultan's fleet, 1488", basis: sourced, why: "Fisher, Hammer and the war article name Famagusta." }
+  unmarked:
+    Tarsus: "named in the text to place the field between Adana and Tarsus; the card marks the field"
+    Ereğli: "the end of the Ottoman retreat, which the route shows"
+
+cem-in-rome:
+  bbox: [0.5, 40.8, 13.6, 47.2]
+  zones: [france-1481, papal-states-1481, naples-1481, venice-1481, spain-1481]
+  routes:
+    - id: cem-1482-rome
+      family: cem
+      stations: [Nice, Chambéry, Bourganeuf, Civitavecchia, Rome]
+      passage: "Setton, A History of the Crusades III, ch. on the Hospitallers at Rhodes (Cem in France and Rome); Thuasne, Djem-Sultan, ch. IV to VII"
+      basis: reconstruction
+      why: >-
+        The stations are those the sources give, in their order: Nice from October 1482, Chambéry, the castles of
+        the order with Bourganeuf among them, the landing at Civitavecchia on 6 March 1489 and Rome. The other
+        castles of Dauphiné, Provence and Auvergne and the port he sailed from are left off, since the claims name
+        neither; the roads between the stations are inferred.
+  markers:
+    nice-1482: { name: Nice, what: "Cem lands in Savoy in the Knights' keeping, October 1482", basis: sourced, why: "Setton, Şakiroğlu and the Cem article name Nice." }
+    bourganeuf-cem: { name: Bourganeuf, what: "the Knights' commandery where Cem is held in France", basis: sourced, why: "Thuasne names Bourganeuf as the commandery Cem was first held at in Auvergne." }
+    rome-1489: { name: Rome, what: "Cem enters Rome and meets Innocent VIII, 13 March 1489", basis: sourced, why: "Setton and the Cem article give the day, after Thuasne's documents." }
+  unmarked:
+    Chambéry: "a station of Cem's route, which the route shows"
+    Civitavecchia: "where Cem lands on 6 March 1489; the route shows it"
+    Castel Sant'Angelo: "Cem's lodging in Rome, named in the text; the Rome marker stands on it"
+    Rhodes: "the Knights' seat, named in the text; far off the frame"
+
+kayseri:
+  bbox: [32.6, 36.0, 38.0, 39.8]
+  zones: [ottomans-1484, dulkadir-1481, ramazan-1481, mamluks-1481, venice-1489]
+  routes: []
+  markers:
+    kayseri-1490: { name: Kayseri, what: "Azbak and Alaüddevle besiege the town, 1490", basis: sourced, why: "Hammer, Yiğit, Fisher and the war article name Kayseri.", rank: 2 }
+    nigde-1490: { name: Niğde, what: "plundered by the Mamluks on their way back, 1490", basis: sourced, why: "Hammer, Yiğit and the war article name the plundering round Niğde.", rank: 1 }
+  unmarked:
+    Karaman: "the province the Mamluks cross into; the Ottoman zone shows it"
+    Cilicia: "where the Mamluks fall back; the Ramazan and Mamluk zones show it"
+
+the-peace-of-1491:
+  bbox: [32.6, 35.2, 38.0, 38.6]
+  zones: [ottomans-1484, ramazan-1481, mamluks-1481, dulkadir-1481, venice-1489]
+  routes: []
+  markers:
+    adana-1491: { name: Adana, what: "left to the Mamluks by the peace of 1491", basis: sourced, why: "Turan, Fisher and Hammer give Adana to the Mamluks; Iorga has it returned, and the map follows the three." , rank: 2 }
+    tarsus-1491: { name: Tarsus, what: "left to the Mamluks with Adana, 1491", basis: sourced, why: "Turan, Fisher and Hammer name Tarsus among the places left.", rank: 1 }
+  unmarked:
+    Tunis: "whose ruler's envoy brought the peace; named in the text, off the frame"
+    Mecca: "named in the text for the foundations the Cilician towns were given to; off the frame"
+    Medina: "named with Mecca; off the frame"
+    Rome: "where Mustafa Bey paid for Cem's keeping; named in the text, off the frame"
+    Gülek Pass: "named as the treaty's line in the war article alone, after Finkel; the text does not give it as the border"

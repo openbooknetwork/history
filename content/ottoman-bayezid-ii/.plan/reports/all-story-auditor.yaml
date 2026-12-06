@@ -1,0 +1,38 @@
+# The story auditor's report on ottoman-bayezid-ii, task audit-story-f7209041, rounds 1 to 3 (2026-12-06).
+# Read: all 37 pages in folder order (page.yaml and text/en.md), the 8 battle cards, rules.md, decisions.md, the
+# reader's report, the claims of 060 behind what-bayezid-leaves, and Kužić for the Krbava phase pages. Captured:
+# every page at 390x780, dark theme, from a static build; one page of each section in the light theme.
+# The report of the old story's audit, which stood in this file, is in ottoman-bayezid-ii-selim-i's history.
+round_1:
+  fixed:
+    texts 060: 1   # what-bayezid-leaves: Akkerman's '4 August' settled the disputed date of 020.3; the days are cut
+  sent_back: {}
+  passed: "zones; maps 010-060; the battle of Krbava Field (phase pages checked against Kužić: the reserve 'most likely' with the ban and the mile of dead keep his own 'vjerojatno' and 'otprilike jedne milje', lines 585 and 822); texts 010-050; images 010-060"
+round_2:
+  checked: "The editor's two changes of edit-story round 4. yenisehir: 'Qaitbay, sultan of the Mamluks, who rule Egypt and Syria' stands on 010.22 and introduces the Mamluks before 020 names them. raid-into-friuli: 'Venice's towns in Dalmatia, the coast of Croatia' stands on 040.32 and names.md's 'today' for Dalmatia; no earlier page names Dalmatia. No other producer changed since round 1; the 060 fix of round 1 was typed story-fact and stands."
+  fixed: {}
+  sent_back: {}
+  passed: "all 20 producers"
+round_3:
+  checked: "The zones listed after the build on 9 pages, as decisions.md gives them: hungary-1481 on the-death-of-the-conqueror (pages010.mjs), dulkadir-1481 on kilia-and-akkerman, sharifate-1481 on the-shah-in-tabriz and the-sultans-answer, venice-1503 and sharifate-1481 on dulkadir-and-baghdad, wallachia-1481 on the-indian-ocean, chios-1481 and wallachia-1481 on the-earthquake, venice-1503, wallachia-1481, moldavia-1484 and crimea-1481 on sahkulu (pages050.mjs). Each zone's state holds that land at the page's date (Venice holds Cyprus from 1489, the Genoese hold Chios, Moldavia has lost Kilia and Akkerman by 1484). Maps 020 was 'read in full': its one change since the build is dulkadir-1481. harita check ok; strict build ok with --no-store. All 8 pages captured at 390x780 in the dark theme, three in the light: the frames lose their blank land, Cyprus is in Venice's colour on dulkadir-and-baghdad and sahkulu, no label is covered. No text, battle or image changed."
+  fixed: {}
+  sent_back: {}
+  passed: "all 20 producers"
+plan_faults:
+  - file: ".plan/060-the-son-against-the-father/map.yaml (zones of three-sons-wait, ahmed-in-anatolia, what-bayezid-leaves)"
+    says: "None of the three takes mamluks-1481 or ramazan-1481, so Mamluk land in their frames (Malatya, Ayntab; Cilicia on the last two) is left blank in both themes, though sahkulu (1511) shows both zones and the Mamluks hold it until 1516. Claims 050 and the map design's own mamluks-1481 and ramazan-1481. Each page should add the two zones; the producer followed the plan, so it passes."
+  - file: ".plan/060-the-son-against-the-father/map.yaml (markers of what-bayezid-leaves)"
+    says: "The text names Bilhorod-Dnistrovskyi, Koroni, Durrës, Lesbos and Bursa, and the page marks none of them (060.43, 060.44, 060.48, 060.49). Akkerman, Koroni and Durrës are the gains the page sums up; the plan should mark at least those three."
+  - file: ".plan/map-design.yaml (aq-qoyunlu-1503 and safavids-1503 on dulkadir-and-baghdad)"
+    says: "Still standing from the old story's audit: the page ends 'The shah now holds Diyarbekir and Baghdad' (050.20, 050.21), but its map keeps Diyarbakır and Baghdad in Aq Qoyunlu land. It should take safavids-1508 and drop aq-qoyunlu-1503."
+  - file: "section plans 010, 030 and 050 (page order), as the reader's report gives them"
+    says: "Three runs back in time stand: otranto ends on 18 November 1482, then herceg-novi goes back to autumn 1481; cem-at-naples ends with the burial of 1499, then the-new-fleet goes back to early 1495; the-indian-ocean runs to 1511, then the-earthquake goes back to September 1509."
+  - file: "section plans (group titles)"
+    says: "010 and 020 carry their years in the section title ('1481 – 1483: The two brothers'); 030 to 060 do not ('The Quiet Years'). One form should hold for all six."
+unresolved:
+  - "The strict build passed only with --no-store: harita build --strict stops on 'the store holds no upload of this story' (HTTP 404); with --no-store it ends well (exit 0, 37 pages). No producer's fault: the story is not uploaded yet. Images and marker pictures show broken in the captures for the same reason."
+  - "krbava-field-today keeps its caption with no date of photographing, as the old story's audit left it for a person to rule on."
+  - "Questions the sources leave open, each told as open on its page: the day and place of Mehmed II's death (the-death-of-the-conqueror); the day of Yenişehir (yenisehir); the fall of Novi, 1482 or 1483-1484 (herceg-novi); the payment for Cem's keeping (cem-to-rhodes); the end of the siege of Kayseri (kayseri); the strengths and losses at Krbava, and the ban's fate (the-field-of-blood, krbava-the-encirclement, cem-at-naples); whether Cem was poisoned (cem-at-naples); the day of Zonchio (zonchio); whether Şahkulu fell at Çubukova (sahkulu); the day and place of Bayezid's death, and whether he was poisoned (the-father-gives-way)."
+process:
+  - "The 060 map plan of the split's new page and its two neighbours left out the Mamluk zones, the same kind of gap as the old story's dulkadir-and-baghdad: a page whose frame takes in a state's land should take its zone. A check that lists the zones whose land falls in a page's bbox and that a page either side shows would close it."
+  - "This file held the old story's audit report after the split: a report the split copies should be moved aside, so the new run does not read another story's rounds as its own."

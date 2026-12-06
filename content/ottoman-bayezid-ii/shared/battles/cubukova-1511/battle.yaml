@@ -1,0 +1,19 @@
+lnglat: [36.6, 39.45]
+name: "Fight at Çubukova"
+date: "2 July 1511"
+result: "The grand vizier Hadım Ali Pasha is killed; the Kizilbash keep the field and go off towards Persia"
+source: https://en.wikipedia.org/wiki/%C5%9Eahkulu_rebellion
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  kizilbash: { color: "#e8740c", color_dark: "#ffa65c" }
+images: [cubukova-janissaries]
+sides:
+  - name: "Ottoman army"
+    color: ottomans
+    commanders: ["Hadım Ali Pasha"]
+    strength: "Emecen: about 2,000, most of them tired"
+    casualties: "Prince Ahmed's report: Ali Pasha and 170 musketeer Janissaries"
+  - name: "Kizilbash of Teke"
+    color: kizilbash
+    commanders: ["Şahkulu"]

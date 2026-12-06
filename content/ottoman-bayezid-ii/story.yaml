@@ -1,0 +1,56 @@
+# One story: a timeline shown on one map. The fifth story of the Ottoman series, after ottoman-mehmed-ii.
+id: ottoman-bayezid-ii
+title: "Bayezid II: Cem, Venice and the Rise of Shah Ismail"
+summary: "Bayezid II's thirty-one years on the Ottoman throne: the war of the brothers and Cem's exile in Europe, the wars with the Mamluks and Venice, the rise of Shah Ismail, and Selim's seizure of the throne in 1512."
+cover: zonchio-venetian-print-ee28d0   # the battle of Zonchio, 1499, a Venetian woodcut of about 1499–1500; shown on the main page
+span: "1481 – 1512"
+languages: [en]               # widened to the site's languages at the translation step
+default_language: en
+# A first extent, for the survey: Venice and Rome in the west, Tabriz in the east, the Polish border in the north,
+# Mecca in the south. The map design settles it, and whether Cem's years in France need more of the west.
+extent: [-6.0, 11.0, 75.0, 51.0]
+land: [Turkey, Greece, Bulgaria, Macedonia, Albania, Serbia, Kosovo, Montenegro, Bosnia and Herz., Croatia, Slovenia, Hungary, Slovakia, Romania, Moldova, Ukraine, Russia, Poland, Belarus, Lithuania, Italy, San Marino, Vatican, Malta, France, Monaco, Spain, Portugal, Andorra, Algeria, Tunisia, Libya, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Saudi Arabia, Iraq, Iran, Georgia, Armenia, Azerbaijan]
+# A first list of the countries drawn with borders, the same as `land`, and no families yet: the map design settles
+# both. The build asks for the two fields.
+countries: [Portugal, Spain, Andorra, France, Monaco, Switzerland, Italy, San Marino, Vatican, Malta, Austria, Germany, Czechia, Slovakia, Poland, Lithuania, Belarus, Slovenia, Croatia, Bosnia and Herz., Montenegro, Albania, Serbia, Kosovo, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Russia, Hungary, Turkey, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Sudan, Libya, Tunisia, Algeria, Morocco, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Kuwait, Iraq, Iran, Georgia, Armenia, Azerbaijan, Turkmenistan, Uzbekistan, Afghanistan, Pakistan, India, Eritrea, Ethiopia, Djibouti, Somalia]
+families:
+  karaman: {priority: 0, color: '#d4a017', color_dark: '#f2c94c'}
+  herzegovina: {priority: 0, color: '#5e4b8b', color_dark: '#a593d6', pattern: cross}
+  dulkadir: {priority: 0, color: '#b6425b', color_dark: '#f18f9e', pattern: cross}
+  ramazan: {priority: 0, color: '#c47a2c', color_dark: '#eaa864', pattern: dots}
+  sharifate: {priority: 0, color: '#3f8f4f', color_dark: '#82cf90', pattern: dots, aliases: [mecca]}
+  venice: {priority: 0, color: '#4da495', color_dark: '#92dacb', pattern: hatch, aliases: [venetians]}
+  knights: {priority: 0, color: '#5d6d7e', color_dark: '#95a5b5', pattern: cross, aliases: [hospitallers, knights-of-rhodes]}
+  ragusa: {priority: 0, color: '#b3416c', color_dark: '#ef8eac', pattern: dots}
+  chios: {priority: 0, color: '#00ab73', color_dark: '#74e1ad', pattern: cross}
+  granada: {priority: 0, color: '#d35400', color_dark: '#f39c5a', pattern: cross}
+  ottomans: {priority: 1, color: '#b5352a', color_dark: '#e8695c', aliases: [ottoman, janissaries, bayezid]}
+  mamluks: {priority: 2, color: '#b67dba', color_dark: '#f5c5f8', pattern: hatch, aliases: [mamluk, tumanbay]}
+  safavids: {priority: 3, color: '#0f6f80', color_dark: '#55b9c9', aliases: [safavid, persia]}
+  aq-qoyunlu: {priority: 4, color: '#8f8778', color_dark: '#e8e1cf', pattern: dots, aliases: [akkoyunlu]}
+  hungary: {priority: 5, color: '#3d7a2a', color_dark: '#7cc160'}
+  moldavia: {priority: 6, color: '#7e5a2c', color_dark: '#bf9a68', pattern: cross}
+  wallachia: {priority: 7, color: '#5b7a99', color_dark: '#9fbad6', pattern: dots}
+  crimea: {priority: 8, color: '#8e5fd6', color_dark: '#c3a3f2', aliases: [tatars]}
+  poland: {priority: 9, color: '#e07b39', color_dark: '#f5a978', pattern: hatch, aliases: [lithuania]}
+  georgia: {priority: 10, color: '#7b9e3a', color_dark: '#b8d77a', pattern: cross, aliases: [georgians]}
+  naples: {priority: 11, color: '#1f78b4', color_dark: '#73b3e0', pattern: hatch}
+  papacy: {priority: 12, color: '#e6b800', color_dark: '#ffd84d', pattern: dots, aliases: [papal-states]}
+  cyprus: {priority: 13, color: '#66a61e', color_dark: '#a3d867', pattern: hatch}
+  france: {priority: 14, color: '#2a52be', color_dark: '#6f8fe6', aliases: [french]}
+  spain: {priority: 15, color: '#b7950b', color_dark: '#e5c44a', aliases: [castile, aragon, spanish]}
+  portugal: {priority: 16, color: '#3a4fa0', color_dark: '#7f90dd', pattern: dots, aliases: [portuguese]}
+  hafsids: {priority: 17, color: '#c9a227', color_dark: '#ecd06a', pattern: cross}
+  cem: {priority: 18, color: '#e84393', color_dark: '#f78fc0', aliases: [jem]}
+  selim: {priority: 19, color: '#2c3e50', color_dark: '#8fa3b8'}
+  ahmed: {priority: 20, color: '#27ae60', color_dark: '#6fdc9a'}
+  korkud: {priority: 21, color: '#7f8c8d', color_dark: '#bdc3c7', pattern: dots}
+  kizilbash: {priority: 22, color: '#e8740c', color_dark: '#ffa65c', aliases: [sahkulu]}
+  turkmens: {priority: 23, color: '#6b8e23', color_dark: '#a8cf62', pattern: hatch, aliases: [varsak, turgutlu]}
+  croatia: {priority: 24, color: '#1e5aa8', color_dark: '#6a9be0', aliases: [croats]}
+  savoy: {priority: 25, color: '#9b2d5c', color_dark: '#d97aa3', pattern: cross}
+  milan: {priority: 26, color: '#6a8d2f', color_dark: '#a6c96a', pattern: dots}
+  sephardim: {priority: 27, color: '#8e7cc3', color_dark: '#bdb0e6', aliases: [jews-of-spain]}
+  water: {priority: 31, color: '#5b9bd5', color_dark: '#2c5d87'}
+smoothing: 4
+max_zoom: 14

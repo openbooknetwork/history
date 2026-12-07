@@ -1,0 +1,11 @@
+Sau Ulm, Grande Armee đuổi theo quân Nga của Kutuzov và số quân Áo còn lại xuôi sông Danube. Kutuzov đánh một trận hậu vệ ở [Amstetten](@austerlitz-amstetten) ngày 5 tháng 11, vượt sang bờ bắc và phá các cây cầu, và ngày 11 tháng 11 đánh vào sư đoàn của Gazan thuộc quân đoàn của Mortier ở [Durenstein](@austerlitz-durenstein), nơi mỗi bên mất khoảng 4.000 người. Ngày 13 tháng 11, Murat và Lannes chiếm nguyên vẹn cây cầu sông Danube ở [Viên](@austerlitz-vienna) bằng cách nói dối rằng một hiệp định đình chiến đã được kí. Ở Viên, quân Pháp tìm thấy 100.000 khẩu súng hoả mai và 500 khẩu pháo.
+
+@image austerlitz-kutuzov-1c891e
+
+Kutuzov rút lên phía bắc vào Morava để hợp với quân đội của Buxhoeveden. Hậu quân của ông dưới quyền Pyotr Bagration, khoảng 7.000 người, chặn Murat và Lannes ở [Schongrabern](@austerlitz-schongrabern) gần Hollabrunn. Murat tưởng đó là toàn bộ quân đội Nga và chấp nhận một đề nghị đình chiến, và khi ông tấn công ngày 16 tháng 11, Bagration cầm cự sáu giờ rồi rút lui trong trật tự. Quân Đồng minh tập hợp ở [Olmutz](@austerlitz-olmutz) dưới quyền Sa hoàng Alexander I và Hoàng đế Franz, theo các cách tính khác nhau là 73.000 đến 89.000 người.
+
+Napoleon dừng lại ở Brunn với khoảng 53.000 người trong tay. Đường liên lạc của ông dài và ý định của Phổ chưa rõ, nên ông cần một trận đánh. Ngày 25 tháng 11, ông phái Savary đến sở chỉ huy quân Đồng minh để bàn chuyện hoà bình, ngày 27 tháng 11 ông chấp nhận một đề nghị đình chiến của Áo, và ra lệnh cho Soult bỏ Austerlitz và cao nguyên Pratzen như thể đang hỗn loạn. Bernadotte được gọi về từ Iglau và Davout từ Viên.
+
+@image austerlitz-bivouac-df8e2e
+
+Các sĩ quan tuỳ tùng của Sa hoàng và tham mưu trưởng Áo Franz von Weyrother thúc giục tấn công, và lời khuyên của Kutuzov lùi về phía dãy Karpat bị bác bỏ. Quân Đồng minh hành quân từ Olmutz và ngày 1 tháng 12 chiếm Pratzen. Hội đồng chiến tranh của họ thông qua kế hoạch của Weyrother: bốn cánh quân sẽ từ các điểm cao tiến xuống đánh cánh phải yếu của quân Pháp trên con suối Goldbach và cắt đứt con đường đi Viên, trong khi Bagration giữ cánh phải trên con đường đi Olmutz và Cận vệ Nga làm dự bị. Napoleon chuyển phần lớn quân đội xuống vùng đất trũng sau con suối Bosenitz, khuất tầm nhìn, và gia cố đồi Santon bên cánh trái bằng 18 khẩu pháo.

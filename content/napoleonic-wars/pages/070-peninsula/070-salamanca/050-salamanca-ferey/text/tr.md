@@ -4,4 +4,4 @@ Clauzel, [Ferey’e](@salamanca-ferey-ferey) müttefikleri ne pahasına olursa o
 
 Ferey bir top güllesiyle ölür. Ardından saldıran Rezende’nin Portekiz tugayı 487 kişi kaybeder. 5. Tümen Fransız sol kanadına yüklenince 1.100’den fazla kayıp vermiş olan Ferey’in hattı ormana dağılır. [Foy’un](@salamanca-ferey-foy) tümeni Alba de Tormes köprüsüne çekilişi korur. Kaledeki İspanyol taburu Wellington’ın haberi olmadan geri çekilmiş olduğundan Fransızlar köprüden geçip kurtulur.
 
-Fransızlar 7.000 ile 10.000 arası ölü ve yaralı, 7.000 esir ve iki kartal sancak kaybeder, müttefiklerin kaybı 3.129 İngiliz, 2.038 Portekizli ve 6 İspanyol ölü ve yaralıdır. Ertesi gün Kral’ın Alman Lejyonu’nun ejderleri García Hernández’de iki Fransız karesini dağıtır. Kral Joseph Madrid’den ayrılır ve Wellington 12 Ağustos’ta kente girer.
+Fransızlar 7.000 ile 10.000 arası ölü ve yaralı, 7.000 esir ve iki kartal sancak kaybeder, müttefiklerin kaybı 3.129 İngiliz, 2.038 Portekizli ve 6 İspanyol ölü ve yaralıdır. Ertesi gün Kralın Alman Lejyonu’nun ejderleri García Hernández’de iki Fransız karesini dağıtır. Kral Joseph Madrid’den ayrılır ve Wellington 12 Ağustos’ta kente girer.

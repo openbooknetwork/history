@@ -1,4 +1,4 @@
-Before dawn on 2 December the allied columns leave the [Pratzen Heights](@austerlitz-deployment-pratzen) for the Goldbach. Kienmayer’s advance guard and Dokhturov’s first column march on Telnitz, Langeron’s second column and Przybyszewski’s third on Sokolnitz. The fourth column under Kolowrat and Miloradovich, with Kutuzov, is to follow them over the heights. [Buxhoeveden](@austerlitz-deployment-buxhoeveden) commands this left wing of about 43,000 men.
+Before dawn on 2 December the allied columns leave the [Pratzen Heights](@austerlitz-deployment-pratzen) for the Goldbach. Kienmayer’s advance guard and Dokhturov’s first column march on Telnitz, Langeron’s second column and Przybyszewski’s third on Sokolnitz. The fourth column under Kollowrat and Miloradovich, with Kutuzov, is to follow them over the heights. [Buxhoeveden](@austerlitz-deployment-buxhoeveden) commands this left wing of about 43,000 men.
 
 @image austerlitz-deployment-cuirassiers-b52835
 

@@ -1,0 +1,7 @@
+Gegen Mittag kommt die Division [Vedels](@bailen-vedel-vedel) die Straße von Guarromán nach [Bailén](@bailen-vedel-town) herab. Reding wendet Coupignys Division gegen sie, mit einem [irischen Bataillon](@bailen-vedel-knoll) und zwei Geschützen auf einem Hügel zu den Bergen hin und dem Linienregiment der Órdenes Militares beim Kloster San Cristóbal. Zwei spanische Offiziere teilen Vedel unter einer Parlamentärflagge mit, dass [Dupont](@bailen-vedel-dupont) eine Waffenruhe vorgeschlagen hat, und Vedel greift trotzdem an.
+
+Cassagnes Legion stürmt den Hügel, während General Boussarts Dragoner um ihn herumreiten, und das irische Bataillon ergibt sich und überlässt Vedel den Hügel und 1 500 Gefangene. Oberst Roches Kolonne greift San Cristóbal an, wo die Linientruppen unter Oberst Francisco [Soler](@bailen-vedel-soler) standhalten.
+
+@image bailen-surrender-ae8b9d
+
+In den Verhandlungen der folgenden Tage willigt Dupont ein, auch Vedels Truppen mit seinen eigenen zu übergeben. Vedel zieht sich die Landstraße entlang zurück, kehrt aber um und streckt die Waffen, als die spanischen Befehlshaber den Franzosen in ihrer Hand drohen. Dupont hat etwa 3 000 Tote und Verwundete und 17 000 Gefangene verloren, die Spanier etwa 1 000 Tote und Verwundete. Die Bedingungen versprechen den Gefangenen die Heimfahrt nach Frankreich, doch die Junta von Sevilla hält sie nicht ein, und die meisten sterben in Gefangenschaft, viele auf der Insel Cabrera.

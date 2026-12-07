@@ -1,0 +1,7 @@
+Pada 14 Oktober Murat bergabung dengan Dupont di Albeck dan memukul mundur korps [Werneck](@ulm-surrender-werneck) ke utara ke arah Heidenheim, dan Adipati Agung Ferdinand meninggalkan Ulm bersama kavaleri. Pada malam hari dua korps Prancis berdiri di depan perkemahan-perkemahan Austria di Michelsberg, dataran tinggi di utara kota. Marmont dan Garda Kekaisaran berada di selatan sungai, dan Soult datang dari Memmingen untuk menutup jalan ke Tirol.
+
+@image ulm-surrender-thevenin-74e3a7
+
+Pada 15 Oktober pasukan Ney menyerbu perkemahan di Michelsberg, dan keesokan harinya pasukan Prancis membombardir Ulm. Pada 17 Oktober [Mack](@ulm-surrender-mack) menandatangani konvensi dengan utusan [Napoleon](@ulm-surrender-napoleon), Ségur, untuk menyerah pada 25 Oktober jika tidak ada bantuan yang datang. Pasukan Murat yang mengejar menyusul Werneck, yang menyerah di Trochtelfingen pada 18 Oktober dengan 8.000 orang menurut satu kisah dan 15.000 menurut kisah lain. Hanya Ferdinand dan beberapa skuadron yang mencapai Bohemia.
+
+Begitu mendengar Werneck menyerah, Mack menyerah pada 20 Oktober. Keesokan harinya garnisun, 23.000 hingga 25.000 orang dengan 18 jenderal dan 60 hingga 65 meriam, berbaris keluar dan meletakkan senjata di depan Grande Armée yang berbaris membentuk setengah lingkaran. Dalam sekitar tiga minggu kampanye itu membuat Austria kehilangan sekitar 60.000 tawanan, sedangkan Prancis kehilangan sekitar 500 orang tewas dan 1.000 orang terluka di Ulm. Mack kemudian diadili di mahkamah militer dan dijatuhi hukuman dua tahun penjara.

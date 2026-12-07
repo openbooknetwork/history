@@ -1,0 +1,7 @@
+Vers 8 h, l’avant-garde alliée attaque [Telnitz](@austerlitz-goldbach-telnitz), tenue par le 3e de ligne français. Des charges répétées chassent les Français du village et les rejettent au-delà du Goldbach. Les premiers hommes de [Davout](@austerlitz-goldbach-davout) arrivent, chassent les alliés de Telnitz et le reperdent face à des hussards, et l’artillerie française arrête toute nouvelle attaque débouchant du village.
+
+@image austerlitz-goldbach-swebach-092e8b
+
+La colonne de [Langeron](@austerlitz-goldbach-langeron) attaque Sokolnitz, tenue par le 26e léger et des tirailleurs. Les premiers assauts échouent, et Langeron bombarde le village et le prend, tandis que la colonne de Przybyszewski attaque le château. Les Français reprennent le village et le reperdent, jusqu’à ce que la division Friant du corps de Davout le reconquière. Les colonnes sont en retard : la cavalerie de Liechtenstein, qui passait vers l’aile droite, a croisé la colonne de Langeron en chemin et l’a retardée.
+
+Sur le Pratzen, [Koutouzov](@austerlitz-goldbach-kutuzov) garde la quatrième colonne sur les hauteurs, mais le tsar lui ordonne d’avancer, et elle commence à descendre la pente. Vers 8 h 45, la brume commence à se lever, et [Napoléon](@austerlitz-goldbach-napoleon) voit le centre allié se dégarnir. Il demande à Soult combien de temps il faut à ses hommes pour atteindre les hauteurs, et Soult répond : « Moins de vingt minutes, sire. »

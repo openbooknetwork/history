@@ -1,0 +1,7 @@
+[Richepanse](@hohenlinden-richepanse-richepanse) zajmuje Maitenbeth i dociera do głównej drogi za plecami [Kollowrata](@hohenlinden-richepanse-kollowrat). Zostawia 8. pułk liniowy i 1. pułk strzelców konnych, by powstrzymywały kawalerię Liechtensteina, a 48. pułk liniowy kieruje na zachód drogą na tyły Austriaków. Pułk rozbija dwa bataliony bawarskie pod wodzą Wredego, a Weyrother zostaje ranny. O 11.00 [Decaen](@hohenlinden-richepanse-decaen) przychodzi z pomocą Drouetowi, który dołącza wtedy do Richepanse’a na drodze, a Decaen zwraca się na wschód przeciw Rieschowi i spycha jego kolumny na wzgórza Albaching.
+
+Około południa Moreau rozkazuje atakować dywizjom Greniera i Grouchy’emu. [Ney](@hohenlinden-richepanse-ney) skręca na południe przeciw Kollowratowi i bierze 1000 jeńców i dziesięć dział, a Grouchy atakuje od czoła. Osaczona z trzech stron kolumna Kollowrata rozpada się w ucieczce, a [arcyksiążę Jan](@hohenlinden-richepanse-john) ucieka na szybkim koniu. Latour cofa się do Isen, a Kienmayer wycofuje się pod osłoną Schwarzenberga.
+
+@image hohenlinden-schopin-246b8a
+
+Austriacy i Bawarczycy tracą około 4600 zabitych i rannych oraz 8950 wziętych do niewoli i 76 dział. Francuzi przyznają się do 1839 zabitych i rannych, zapewne było ich co najmniej 3000. Moreau idzie w pościg w stronę Wiednia, a 25 grudnia arcyksiążę Karol, który zastąpił Jana, zgadza się na rozejm w Steyr, gdy Francuzi stoją 80 km od Wiednia.

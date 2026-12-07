@@ -1,0 +1,7 @@
+Rạng đông ngày 21 tháng 10, hạm đội Anh ở cách mũi Trafalgar khoảng 34 km về phía tây bắc, còn hạm đội liên hợp ở giữa hạm đội Anh và mũi đất. Lúc 6 giờ sáng, [Nelson](@trafalgar-approach-nelson) ra lệnh cho các tàu chuẩn bị chiến đấu. Các tàu dàn thành hai cánh, cánh đầu gió dưới quyền Nelson trên tàu HMS Victory ở phía bắc và cánh cuối gió dưới quyền [Collingwood](@trafalgar-approach-collingwood) trên tàu HMS Royal Sovereign ở phía nam. Gió thổi từ phía sau, họ giương hết buồm, nhưng vì gió nhẹ nên việc tiến sát đối phương mất hàng giờ.
+
+@image trafalgar-approach-pocock-5e241a
+
+Lúc 8 giờ sáng, [Villeneuve](@trafalgar-approach-villeneuve) ra lệnh cho hạm đội cùng quay hướng và đi về Cadiz. Cú quay hướng đảo ngược hàng tàu của ông, khiến phân hạm đội hậu quân của [Dumanoir](@trafalgar-approach-dumanoir) nay đi đầu, và trong gió nhẹ đổi hướng liên tục, các thuỷ thủ đoàn thiếu kinh nghiệm mất gần một tiếng rưỡi. Cuối cùng hạm đội liên hợp xếp thành một hình lưỡi liềm không đều, dài khoảng 8 km, đi về phía bắc, các tàu chậm hơn ở phía cuối gió, gần bờ hơn.
+
+Nelson có 27 tàu chiến tuyến với khoảng 17.000 người và 2.148 khẩu pháo. Villeneuve có 33 tàu, 18 tàu Pháp và 15 tàu Tây Ban Nha, với khoảng 30.000 người và chừng 2.600 khẩu pháo, trong đó có tàu Santisima Trinidad 130 khẩu pháo. Lúc 11 giờ 45 phút, tàu Victory kéo tín hiệu của Nelson: “Nước Anh mong mỗi người làm tròn bổn phận của mình”.

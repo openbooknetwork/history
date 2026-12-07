@@ -1,0 +1,7 @@
+[Melas](@marengo-fontanone-melas) dispose d’environ 30 000 hommes et 100 canons contre 22 000 Français et 15 canons. Son armée franchit la Bormida à partir de 6 h environ par deux ponts, dans une boucle étroite de la rivière, et l’attaque bat son plein à 9 h. À droite, l’avant-garde de Frimont et la division d’O’Reilly, environ 4 500 hommes, poussent au sud vers La Stortiglione. Au centre, Melas mène environ 18 000 hommes contre Marengo, tandis qu’[Ott](@marengo-fontanone-ott), avec 7 500 hommes, attend que la route se dégage puis marche au nord-est vers [Castelceriolo](@marengo-fontanone-castel-ceriolo).
+
+@image marengo-melas-3b2b20
+
+La division Gardanne, postée devant le Fontanone, retarde longtemps le déploiement autrichien avant de se replier derrière le ruisseau, où [Victor](@marengo-fontanone-victor) fait avancer la division Chambarlhac. L’attaque de [Hadik](@marengo-fontanone-hadik) à travers le ruisseau, prise sous un feu venu de deux côtés, échoue, et Hadik est mortellement blessé. La division de Kaim attaque ensuite et est arrêtée à 11 h, tandis qu’à la gauche française la cavalerie de Kellermann repousse les dragons de Pilatti.
+
+Bonaparte, à 5 km de là, comprend vers 10 h qu’il s’agit de l’attaque principale autrichienne. Il fait appeler Desaix et fait avancer ses réserves. [Lannes](@marengo-fontanone-lannes) se déploie sur la droite de Victor, au nord de Marengo, et vers 11 h 30 la colonne d’Ott prend Castelceriolo.

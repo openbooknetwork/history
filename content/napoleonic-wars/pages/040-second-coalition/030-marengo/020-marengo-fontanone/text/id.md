@@ -1,0 +1,7 @@
+[Melas](@marengo-fontanone-melas) memiliki sekitar 30.000 orang dan 100 meriam melawan 22.000 tentara Prancis dengan 15 meriam. Pasukannya menyeberangi Sungai Bormida sejak sekitar pukul 06.00 lewat dua jembatan di sebuah kelokan sempit sungai itu, dan serangan sudah berjalan penuh pukul 09.00. Di sayap kanan, barisan depan Frimont dan divisi O’Reilly, sekitar 4.500 orang, mendesak ke selatan ke arah La Stortiglione. Di tengah, Melas memimpin sekitar 18.000 orang melawan Marengo, sementara [Ott](@marengo-fontanone-ott) dengan 7.500 orang menunggu jalan lengang lalu berbaris ke timur laut ke arah [Castel Ceriolo](@marengo-fontanone-castel-ceriolo).
+
+@image marengo-melas-3b2b20
+
+Divisi Gardanne, yang ditempatkan di depan Fontanone, lama menahan penempatan pasukan Austria sebelum mundur ke balik kali, tempat [Victor](@marengo-fontanone-victor) mendatangkan divisi Chambarlhac. Serangan [Hadik](@marengo-fontanone-hadik) menyeberangi kali terjebak tembakan dari dua sisi dan gagal, dan Hadik terluka parah hingga tewas. Divisi Kaim menyerang berikutnya dan terhenti pukul 11.00, sementara di sayap kiri Prancis kavaleri Kellermann memukul mundur dragon Pilatti.
+
+Bonaparte, 5 km jauhnya, menyadari sekitar pukul 10.00 bahwa inilah serangan utama Austria. Ia memanggil Desaix dan mendatangkan pasukan cadangannya. [Lannes](@marengo-fontanone-lannes) mengambil posisi di sebelah kanan Victor, di utara Marengo, dan sekitar pukul 11.30 kolone Ott merebut Castel Ceriolo.

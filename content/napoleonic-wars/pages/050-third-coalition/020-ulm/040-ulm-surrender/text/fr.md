@@ -1,0 +1,7 @@
+Le 14 octobre, Murat rejoint Dupont à Albeck et repousse le corps de [Werneck](@ulm-surrender-werneck) au nord vers Heidenheim, et l’archiduc Ferdinand quitte Ulm avec la cavalerie. À la nuit, deux corps français se tiennent devant les camps autrichiens du Michelsberg, les hauteurs au nord de la ville. Marmont et la Garde impériale sont au sud du fleuve, et Soult arrive de Memmingen pour fermer la route du Tyrol.
+
+@image ulm-surrender-thevenin-74e3a7
+
+Le 15 octobre, les troupes de Ney enlèvent les camps du Michelsberg, et le lendemain les Français bombardent Ulm. Le 17 octobre, [Mack](@ulm-surrender-mack) signe avec Ségur, envoyé de [Napoléon](@ulm-surrender-napoleon), une convention par laquelle il capitulera le 25 octobre si aucun secours n’arrive. La poursuite de Murat rattrape Werneck, qui capitule à Trochtelfingen le 18 octobre avec 8 000 hommes selon un récit, 15 000 selon un autre. Seuls Ferdinand et quelques escadrons atteignent la Bohême.
+
+En apprenant la capitulation de Werneck, Mack capitule le 20 octobre. Le lendemain, la garnison, de 23 000 à 25 000 hommes avec 18 généraux et 60 à 65 canons, sort et dépose les armes devant la Grande Armée rangée en demi-cercle. En trois semaines environ, la campagne a coûté à l’Autriche quelque 60 000 prisonniers, et aux Français environ 500 tués et 1 000 blessés à Ulm. Mack est plus tard traduit en conseil de guerre et condamné à deux ans de prison.

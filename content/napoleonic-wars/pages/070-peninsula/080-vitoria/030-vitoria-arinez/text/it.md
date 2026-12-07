@@ -1,0 +1,5 @@
+A mezzogiorno la colonna di [Graham](@vitoria-arinez-graham) compare sulla strada di Bilbao, e Jourdan, vedendo il pericolo di essere circondato, ordina a Gazan di ripiegare verso [Vitoria](@vitoria-arinez-town). Graham ricaccia oltre il fiume la divisione di Sarrut, ma non riesce a forzare il passaggio contro le truppe di Reille. Più a est gli spagnoli di [Longa](@vitoria-arinez-longa) sconfiggono la Guardia reale spagnola di Giuseppe e tagliano la strada per Bayonne.
+
+@image vitoria-diorama-d38c36
+
+La 3ª divisione di [Picton](@vitoria-arinez-picton), della colonna di Dalhousie, attraversa il fiume con l’aiuto di Kempt. I cannoni francesi, da 40 a 50 secondo Picton, e un contrattacco sul suo fianco scoperto le costano 1.800 uomini, più di un terzo di tutte le perdite alleate nella battaglia. La 4ª divisione di Cole attraversa più a ovest, e quando Gazan e d’Erlon tentano di resistere al villaggio di [Arinez](@vitoria-arinez-arinez), la 4ª divisione, la Divisione leggera, la 3ª e la 7ª lo prendono avanzando su un’unica linea.

@@ -1,0 +1,7 @@
+Kurz vor 17 Uhr erreicht [Desaix](@marengo-desaix-desaix) Bonaparte nördlich von Cascina Grossa mit der Nachricht, dass Boudets Division mit 6 000 Mann und 9 Geschützen dicht dahinter folgt. Sie entfaltet sich vor [San Giuliano](@marengo-desaix-san-giuliano), mit der 9. leichten Halbbrigade am Rand der Weinberge, während Monnier und Lannes sich im Norden neu ordnen. [Marmont](@marengo-desaix-marmont) zieht die übrigen französischen Geschütze gegen die Spitze der österreichischen Kolonne zusammen.
+
+Boudets Division wirft Saint-Juliens vorderste Brigade zurück, und [Zach](@marengo-desaix-zach) führt Lattermanns Grenadiere vor. Als Marmonts Geschütze auf kurze Entfernung Kartätschen feuern und ein österreichischer Munitionswagen explodiert, fällt [Kellermann](@marengo-desaix-kellermann) mit etwa 400 schweren Reitern den Grenadieren in die Flanke, und sie brechen. Desaix wird beim Angriff vom Pferd geschossen, und Zach gerät mit mindestens 2 000 Mann in Gefangenschaft.
+
+@image marengo-broc-cec6ca
+
+Kellermann und Murat schlagen die Liechtenstein-Dragoner in die Flucht, und die Panik greift auf die österreichische Infanterie über, die zur Bormida zurückströmt. O’Reilly und Frimont halten das Dorf Marengo bis zur Dunkelheit, und Ott kämpft sich zum Brückenkopf zurück. Die Österreicher verlieren etwa 6 500 Tote und Verwundete und fast 8 000 Gefangene, die Franzosen etwa 4 700 Tote und Verwundete und 900 Vermisste oder Gefangene. Am 15. Juni willigt Melas in der Konvention von Alessandria ein, Italien westlich des Ticino zu räumen.

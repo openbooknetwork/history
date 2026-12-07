@@ -1,0 +1,7 @@
+Menjelang pukul 14.00 pasukan sekutu sudah terbelah, dan [Napoleon](@austerlitz-ponds-napoleon) berbalik ke selatan melawan sayap kirinya, yang masih bertempur di Sokolnitz dan Telnitz. Divisi Saint-Hilaire turun dari Pratzen sementara anak buah [Davout](@austerlitz-ponds-davout) menyerang dari Goldbach, dan pasukan sekutu di Sokolnitz kocar-kacir. Kienmayer dan Langeron melarikan diri secepat mungkin, dan [Buxhoeveden](@austerlitz-ponds-buxhoeveden) juga meninggalkan medan perang. Anak buah Przybyszewski, yang ditembaki peluru kartec sejak pagi dan kehabisan peluru, mundur.
+
+@image austerlitz-ponds-gerard-4c448e
+
+Sebagian sayap kiri yang kalah, kini di bawah Dokhturov, lolos ke selatan melintasi [kolam-kolam Satschan](@austerlitz-ponds-pond) yang membeku, dilindungi kavaleri ringan O’Reilly dari pasukan Kienmayer. Napoleon menyuruh meriam dibawa ke dataran tinggi di Augezd, dan menurut kisahnya, tembakan meriam itu memecahkan es sehingga banyak orang dan meriam tenggelam. Ketika kolam-kolam itu dikeringkan beberapa hari kemudian, hanya dua atau tiga mayat dan sekitar 150 bangkai kuda yang ditemukan. Menjelang malam Dokhturov mengumpulkan pasukan yang selamat dekat Neudorf.
+
+Pihak sekutu kehilangan 27.000 hingga 36.000 orang, 15.000 hingga 16.000 di antaranya tewas atau terluka dan 12.000 hingga 20.000 ditawan, beserta 186 meriam dan 45 panji. Pihak Prancis kehilangan sekitar 9.000 orang, 1.288 hingga 1.537 di antaranya tewas.

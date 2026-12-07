@@ -1,0 +1,7 @@
+Hacia las 8:00 la vanguardia aliada ataca [Telnitz](@austerlitz-goldbach-telnitz), defendida por el 3.º de Línea francés. Repetidas cargas expulsan a los franceses de la aldea y los empujan al otro lado del Goldbach. Llegan los primeros hombres de [Davout](@austerlitz-goldbach-davout), echan a los aliados de Telnitz y vuelven a perderla ante los húsares, y la artillería francesa detiene todos los ataques posteriores que salen de la aldea.
+
+@image austerlitz-goldbach-swebach-092e8b
+
+La columna de [Langeron](@austerlitz-goldbach-langeron) ataca Sokolnitz, defendida por el 26.º Ligero y tiradores. Los primeros asaltos fracasan, y Langeron bombardea la aldea y la toma, mientras la columna de Przybyszewski ataca el castillo. Los franceses recuperan la aldea y vuelven a perderla, hasta que la división de Friant, del cuerpo de Davout, la reconquista. Las columnas van con retraso: la caballería de Liechtenstein, al pasar al ala derecha, se ha cruzado en su camino con la columna de Langeron y la ha detenido.
+
+En el Pratzen, [Kutúzov](@austerlitz-goldbach-kutuzov) mantiene la cuarta columna en las alturas, pero el zar le ordena avanzar y la columna empieza a bajar la ladera. Hacia las 8:45 la niebla empieza a disiparse, y [Napoleón](@austerlitz-goldbach-napoleon) ve que el centro aliado se debilita. Pregunta a Soult cuánto tiempo necesitan sus hombres para llegar a las alturas, y Soult responde: «Menos de veinte minutos, señor».

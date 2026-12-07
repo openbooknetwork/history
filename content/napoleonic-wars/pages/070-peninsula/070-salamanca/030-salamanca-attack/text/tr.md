@@ -1,4 +1,4 @@
-3. Tümen iki saf derinliğinde bir hat halinde [Thomières’in](@salamanca-attack-thomieres) tümeninin başına saldırır. Fransız kolları önce onu geri iter, ama bir süngü hücumuyla bozguna uğrar ve Thomières ölür. Yakında İngiliz süvarisini gören Maucune tümenini karelere dizer, hat düzenindeki Leith’in 5. Tümeni de onu tüfek düellosunda yener.
+3. Tümen iki saf derinliğinde bir hat hâlinde [Thomières’in](@salamanca-attack-thomieres) tümeninin başına saldırır. Fransız kolları önce onu geri iter, ama bir süngü hücumuyla bozguna uğrar ve Thomières ölür. Yakında İngiliz süvarisini gören Maucune tümenini karelere dizer, hat düzenindeki Leith’in 5. Tümeni de onu tüfek düellosunda yener.
 
 @image salamanca-pakenham-107237
 

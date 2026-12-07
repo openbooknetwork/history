@@ -1,0 +1,7 @@
+Pour la quatrième tentative de secours de [Mantoue](@rivoli-mantua), Alvinczy rassemble 28 000 hommes au nord, pour descendre l’Adige et traverser les montagnes à l’est du lac de Garde en cinq colonnes. Deux forces plus petites avancent depuis l’est : Bajalics avec 6 200 hommes, de Bassano vers [Vérone](@rivoli-verona), et Provera avec 9 000 hommes et un équipage de pont, depuis Padoue, pour franchir l’Adige près de [Legnago](@rivoli-legnago) et marcher sur Mantoue.
+
+Bonaparte dispose de la division de Joubert, 10 300 hommes, près de Rivoli, des 9 000 hommes de Masséna à Vérone, des 9 000 d’Augereau derrière l’Adige près de Legnago, des 4 000 de Rey à l’ouest du lac de Garde et des 10 000 de Sérurier qui bloquent Mantoue. La brigade de Victor, 2 000 hommes, et trois petites brigades de cavalerie sont en réserve. Provera part le 7 janvier 1797 et Bajalics le lendemain, et le 10 janvier ils menacent Legnago et Vérone.
+
+Alvinczy attaque Joubert le 12 janvier, et Joubert le contient. L’après-midi du 13 janvier, Bonaparte comprend que l’attaque principale vient du nord et ordonne à Masséna, Rey et Victor de marcher sur Rivoli. Il atteint lui-même le plateau à 2 h du matin le 14 janvier, où Joubert, rejoint par Berthier, tient une ligne sur les hauteurs de Trambasore, au nord du village. Cette nuit-là, Provera franchit l’Adige à [Angiari](@rivoli-angiari), en amont de Legnago, et marche sur Mantoue.
+
+@image rivoli-versailles-6d5cdf

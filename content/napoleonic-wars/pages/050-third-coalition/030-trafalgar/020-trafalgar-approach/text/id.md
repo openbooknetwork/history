@@ -1,0 +1,7 @@
+Pada fajar 21 Oktober armada Britania berada sekitar 34 km di barat laut Tanjung Trafalgar, dengan armada gabungan di antara armada itu dan tanjung. Pukul 06.00 [Nelson](@trafalgar-approach-nelson) memerintahkan kapal-kapalnya bersiap untuk bertempur. Mereka membentuk dua kolone, kolone atas angin di bawah Nelson di HMS Victory di utara dan kolone bawah angin di bawah [Collingwood](@trafalgar-approach-collingwood) di HMS Royal Sovereign di selatan. Dengan angin dari belakang mereka mengembangkan semua layar, tetapi karena angin lemah, gerak mendekat itu memakan waktu berjam-jam.
+
+@image trafalgar-approach-pocock-5e241a
+
+Pukul 08.00 [Villeneuve](@trafalgar-approach-villeneuve) memerintahkan armada berbalik bersama-sama dan kembali ke Cádiz. Putaran itu membalik barisannya, sehingga divisi belakang [Dumanoir](@trafalgar-approach-dumanoir) kini berada di depan. Karena angin lemah yang berubah-ubah, para awak yang kurang berpengalaman memerlukan hampir satu setengah jam untuk melakukannya. Armada gabungan akhirnya membentuk bulan sabit tidak rata sepanjang sekitar 8 km yang mengarah ke utara, dengan kapal-kapal yang lebih lambat di sisi bawah angin, lebih dekat ke pantai.
+
+Nelson memiliki 27 kapal garis dengan sekitar 17.000 orang dan 2.148 meriam. Villeneuve memiliki 33 kapal, 18 kapal Prancis dan 15 kapal Spanyol, dengan sekitar 30.000 orang dan sekitar 2.600 meriam, di antaranya Santísima Trinidad yang bersenjata 130 meriam. Pukul 11.45 Victory mengibarkan isyarat Nelson: “Inggris berharap setiap orang akan menunaikan tugasnya.”

@@ -1,0 +1,5 @@
+Die Franzosen weichen auf den Höhenrücken von Zuazo vor [Vitoria](@vitoria-rout-town) zurück, gedeckt von ihren zahlreichen Geschützen, und der Höhenrücken fällt, als Gazan sich weigert, mit d’Erlon zusammenzuwirken. Die Heere Gazans und d’Erlons brechen und fliehen, die Kanoniere lassen ihre Geschütze stehen und reiten auf den Zugpferden davon, und die Straße hinter ihnen ist von Wagen und Kutschen verstopft. Reilles zwei Divisionen halten Graham lange genug auf, dass Zehntausende Franzosen auf der Straße nach Salvatierra entkommen.
+
+@image vitoria-auction-732da3
+
+Die Verbündeten verlieren etwa 5 100 Mann, 3 675 Briten, 921 Portugiesen und 562 Spanier. Die Franzosen verlieren 756 Tote, 4 414 Verwundete und 2 800 Gefangene, dazu [151 Geschütze](@vitoria-rout-guns), und lassen den Wagenzug mit Josephs Gepäck zurück. Viele britische Soldaten halten an, um ihn zu plündern, mehr als 1 Million Pfund an Beute, und Wellington schreibt, das Heer habe „den Abschaum der Erde als gemeine Soldaten“.

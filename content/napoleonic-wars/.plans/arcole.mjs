@@ -9,7 +9,7 @@ const f = frame(ARCOLE, 0);
 const G = 'pages/020-first-coalition/080-arcole';
 const bbox = f.box([[-5300, -6600], [3900, 2200]], 0);
 const adige = { path: [[11.17, 45.366], [11.2, 45.359], [11.225, 45.35], [11.243, 45.342], [11.256, 45.335], [11.264, 45.327], [11.27, 45.318], [11.276, 45.31], [11.287, 45.302], [11.305, 45.297]], width: 130, id: 'adige', name: 'The river Adige' };
-const alpone = { path: [[11.271, 45.4], [11.273, 45.385], [11.275, 45.37], [11.2745, 45.357], [11.272, 45.347], [11.269, 45.337], [11.2655, 45.3265]], width: 35, id: 'alpone', name: 'The Alpone, about 20 yards wide' };
+const alpone = { path: [[11.271, 45.4], [11.273, 45.385], [11.275, 45.37], [11.2745, 45.357], [11.272, 45.347], [11.269, 45.337], [11.2655, 45.3265]], width: 35, id: 'alpone', name: 'The Alpone, about 18 m wide' };
 const dike = (path, id, name) => ({ side: 'neutral', path, width: 30, id, name });
 const dikes = [
   dike([[11.2495, 45.3405], [11.258, 45.3462], [11.266, 45.3512], [11.2728, 45.3562]], 'dike-arcole', 'The dike road from Ronco to the bridge of Arcole'),

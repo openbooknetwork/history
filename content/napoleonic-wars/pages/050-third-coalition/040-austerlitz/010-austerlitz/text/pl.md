@@ -1,0 +1,11 @@
+Po Ulm Wielka Armia idzie za Rosjanami Kutuzowa i resztkami Austriaków w dół Dunaju. Kutuzow stacza bój straży tylnej pod [Amstetten](@austerlitz-amstetten) 5 listopada, przechodzi na północny brzeg i niszczy mosty, a 11 listopada uderza pod [Dürenstein](@austerlitz-durenstein) na dywizję Gazana z korpusu Mortiera, gdzie każda strona traci około 4000 ludzi. 13 listopada Murat i Lannes zdobywają nienaruszony most na Dunaju w [Wiedniu](@austerlitz-vienna), twierdząc, że podpisano rozejm. W Wiedniu Francuzi znajdują 100 000 muszkietów i 500 dział.
+
+@image austerlitz-kutuzov-1c891e
+
+Kutuzow cofa się na północ na Morawy na spotkanie armii Buxhoevedena. Jego straż tylna pod wodzą Piotra Bagrationa, około 7000 ludzi, zatrzymuje Murata i Lannes’a pod [Schöngrabern](@austerlitz-schongrabern) koło Hollabrunn. Murat bierze ją za całą armię rosyjską i przyjmuje propozycję rozejmu, a gdy 16 listopada atakuje, Bagration utrzymuje się przez sześć godzin, po czym wycofuje się w porządku. Sprzymierzeni zbierają się pod [Ołomuńcem](@austerlitz-olmutz) pod wodzą cara Aleksandra I i cesarza Franciszka. Według różnych wyliczeń mają 73 000–89 000 ludzi.
+
+Napoleon zatrzymuje się w Brnie, mając pod ręką około 53 000 ludzi. Jego linie komunikacyjne są długie, zamiary Prus nieznane i potrzebuje bitwy. 25 listopada wysyła Savary’ego do kwatery głównej sprzymierzonych, by mówił o pokoju, 27 listopada przyjmuje austriacką propozycję rozejmu i rozkazuje Soultowi oddać Austerlitz i wzgórza Pratzen, jakby w nieładzie. Bernadotte zostaje wezwany spod Igławy, a Davout z Wiednia.
+
+@image austerlitz-bivouac-df8e2e
+
+Adiutanci cara i austriacki szef sztabu Franz von Weyrother nalegają na atak, a rada Kutuzowa, by cofać się w stronę Karpat, zostaje odrzucona. Sprzymierzeni wyruszają spod Ołomuńca i 1 grudnia zajmują Pratzen. Ich narada przyjmuje plan Weyrothera: cztery kolumny mają zejść ze wzgórz na słabe prawe skrzydło francuskie nad strumieniem Goldbach i przeciąć drogę do Wiednia, a Bagration ma utrzymać prawe skrzydło na drodze do Ołomuńca, podczas gdy gwardia rosyjska pozostaje w odwodzie. Napoleon przesuwa większość armii w nizinę za strumieniem Bosenitz, poza zasięg wzroku, i umacnia wzgórze Santon na lewym skrzydle 18 działami.

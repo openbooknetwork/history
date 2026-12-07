@@ -1,0 +1,7 @@
+À 14 h, l’armée alliée est coupée en deux, et [Napoléon](@austerlitz-ponds-napoleon) se tourne vers le sud contre son aile gauche, qui se bat encore à Sokolnitz et à Telnitz. La division Saint-Hilaire descend du Pratzen tandis que les hommes de [Davout](@austerlitz-ponds-davout) attaquent depuis le Goldbach, et les troupes alliées de Sokolnitz cèdent. Kienmayer et Langeron s’enfuient aussi vite qu’ils le peuvent, et [Buxhoeveden](@austerlitz-ponds-buxhoeveden) quitte lui aussi le champ de bataille. Les hommes de Przybyszewski, sous la mitraille depuis le matin et à court de cartouches, se replient.
+
+@image austerlitz-ponds-gerard-4c448e
+
+Une partie de l’aile gauche battue, désormais sous Dokhtourov, s’échappe vers le sud sur les [étangs de Satschan](@austerlitz-ponds-pond) gelés, couverte par les chevau-légers O’Reilly de Kienmayer. Napoléon fait amener des canons sur les hauteurs d’Augezd, et selon son récit leur feu brise la glace, et beaucoup d’hommes et de canons sont engloutis. Quand les étangs sont vidés quelques jours plus tard, on n’y trouve que deux ou trois corps et quelque 150 chevaux morts. À la nuit, Dokhtourov rassemble les survivants près de Neudorf.
+
+Les alliés perdent de 27 000 à 36 000 hommes, dont 15 000 à 16 000 tués ou blessés et 12 000 à 20 000 prisonniers, ainsi que 186 canons et 45 étendards. Les Français perdent environ 9 000 hommes, dont 1 288 à 1 537 morts.

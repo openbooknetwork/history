@@ -2,4 +2,4 @@
 
 @image rivoli-mccabe-81b3da
 
-Şafaktan önce [Joubert](@rivoli-plat-joubert) saldırır ve Avusturyalıları San Marco şapelinden atar. Saat 9’da Koblos ve Lipthay’ın tugayları Trambasore tepelerindeki Fransızlara karşı saldırıya geçer, Prens Reuss komutasındaki bir kol da boğaz üzerinden Fransız sağını kuşatmaya çalışır. Adige’nin doğu kıyısında Vukassovich [Osteria](@rivoli-plat-osteria) köyünün karşısına bataryalar kurar, bunların ateşi ve Quosdanovich’in baskısı Fransızları Osteria’dan çıkarıp yaylaya sürer.
+Şafaktan önce [Joubert](@rivoli-plat-joubert) saldırır ve Avusturyalıları San Marco şapelinden atar. Saat 9.00’da Koblos ve Lipthay’ın tugayları Trambasore tepelerindeki Fransızlara karşı saldırıya geçer, Prens Reuss komutasındaki bir kol da boğaz üzerinden Fransız sağını kuşatmaya çalışır. Adige’nin doğu kıyısında Vukassovich [Osteria](@rivoli-plat-osteria) köyünün karşısına bataryalar kurar, bunların ateşi ve Quosdanovich’in baskısı Fransızları Osteria’dan çıkarıp yaylaya sürer.

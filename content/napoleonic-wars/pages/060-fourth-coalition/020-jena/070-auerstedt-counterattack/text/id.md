@@ -1,0 +1,7 @@
+Sekitar pukul 10.30 divisi Pangeran Oranje tiba, dan raja mengambil satu-satunya keputusannya hari itu, yaitu membagi divisi itu dan mengirim separuhnya ke masing-masing sayap. Di pihak Prancis divisi [Morand](@auerstedt-counterattack-morand) tiba dan dikirim untuk mengamankan sayap kiri Gudin. [Davout](@auerstedt-counterattack-davout) melihat bahwa pasukan Prusia mulai goyah, dan pukul 11.00 ia memerintahkan seluruh barisannya melancarkan serangan balik.
+
+@image auerstedt-counterattack-lonlay-ac9af4
+
+Morand merebut Sonnenberg di kiri dan [Friant](@auerstedt-counterattack-friant) mendesak ke arah dataran tinggi Eckartsberga di kanan, dan dari kedua dataran tinggi itu meriam-meriam Prancis menembaki sayap-sayap Prusia. Pada tengah hari bagian tengah Schmettau patah dan terdesak mundur menyeberangi Kali Lissbach, kavaleri Blücher sudah habis tenaga, dan raja memerintahkan mundur. Pasukan Prancis yang kelelahan tidak mengejar lebih jauh dari [Auerstedt](@auerstedt-counterattack-village).
+
+Korps Davout kehilangan 7.052 perwira dan prajurit tewas dan terluka, sedangkan pasukan Prusia 13.000 hingga 15.000 orang. Mula-mula Napoleon tidak percaya bahwa satu korps telah mengalahkan pasukan utama Prusia dan berkata bahwa Davout pasti melihat dobel. Kemudian ia mengangkatnya menjadi Adipati Auerstedt. Bernadotte baru tiba di Apolda menjelang sore tanpa ikut bertempur dalam kedua pertempuran itu.

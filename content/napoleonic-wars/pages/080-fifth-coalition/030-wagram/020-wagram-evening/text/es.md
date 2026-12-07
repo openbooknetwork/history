@@ -1,0 +1,7 @@
+A las 18:00 Napoleón ordena atacar el centro austríaco detrás del Russbach, para romper la línea antes de que pueda llegar el archiduque Juan. Tras un bombardeo desde las 19:00, [Oudinot](@wagram-eve-oudinot) lanza parte de su cuerpo al otro lado del arroyo contra Baumersdorf, defendida por la brigada de Hardegg, del II Cuerpo de Hohenzollern. El 10.º Ligero y el 57.º de Línea suben la ladera junto a la aldea en llamas, pero se desbandan cuando Hohenzollern lanza contra ellos a 500 jinetes de los caballos ligeros de Vincent.
+
+Más al oeste, Jacques [MacDonald](@wagram-eve-macdonald) conduce las divisiones de Pierre Dupas y Jean Maximilien Lamarque meseta arriba en Deutsch-Wagram, ocultas por el humo. Parte del I Cuerpo de Bellegarde cede, pero en el humo tropas francesas disparan contra sus aliados sajones, y un contraataque dirigido por Carlos, que cae levemente herido, hace retroceder a los atacantes al otro lado del Russbach. Hacia las 21:00 los sajones de [Bernadotte](@wagram-eve-bernadotte) entran en Deutsch-Wagram por el oeste, se disparan entre sí en el humo y se desbandan.
+
+[Davout](@wagram-eve-davout) ataca Markgrafneusiedl desde las 21:00, con Friant y Morand cruzando el arroyo por el este y Gudin y Puthod avanzando por Grosshofen, y suspende el ataque a las 22:00. El combate se apaga hacia las 23:00. Carlos ordena un ataque en toda la línea para las 4:00, con el fin de envolver los dos extremos de la línea francesa, más corta.
+
+@image wagram-roehn-a7d60e

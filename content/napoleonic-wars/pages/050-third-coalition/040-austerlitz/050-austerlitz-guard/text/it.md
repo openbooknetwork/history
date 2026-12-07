@@ -1,0 +1,7 @@
+Il fratello dello zar, il granduca [Konstantin Pavlovič](@austerlitz-guard-constantine), guida la Guardia imperiale russa contro la divisione di Vandamme vicino allo Staré Vinohrady. Un battaglione del [4º di linea](@austerlitz-guard-4th-line) viene spezzato e perde la sua aquila, l’unico stendardo francese perduto quel giorno. Napoleone manda all’attacco la cavalleria pesante della sua Guardia, e mentre entrambe le parti gettano nella mischia altri cavalieri il combattimento resta in bilico.
+
+@image austerlitz-guard-eagle-efe529
+
+La divisione di Drouet del corpo di Bernadotte si schiera sul fianco della mischia e permette alla cavalleria francese di riordinarsi dietro le sue linee, e l’artiglieria a cavallo della Guardia spara sulla cavalleria e sulla fanteria russe. La Guardia russa cede e viene inseguita per circa 400 m. [Kutuzov](@austerlitz-guard-kutuzov) è gravemente ferito, e suo genero Ferdinand von Tiesenhausen resta ucciso.
+
+A nord la cavalleria pesante di Liechtenstein attacca la cavalleria leggera di Kellermann, che ripiega dietro la divisione di fanteria di Caffarelli. Gli uomini di Caffarelli fermano le cariche, e [Murat](@austerlitz-guard-murat) manda all’attacco le divisioni di corazzieri di Nansouty e d’Hautpoul, che vincono la lunga mischia. Il V Corpo di [Lannes](@austerlitz-guard-lannes) caccia poi Bagration dal campo lungo la strada per Olmütz. Lannes vuole inseguirlo, ma Murat, che comanda questa parte del campo, è contrario.

@@ -1,0 +1,7 @@
+Am 13. Oktober schickt Mack Wernecks Korps nach Norden in Richtung Heidenheim und das Korps [Rieschs](@ulm-elchingen-riesch) an der Donau entlang, um die Brücken zu zerstören. Bei Elchingen findet Riesch das Südende der Brücke bereits in französischer Hand. Er überlässt sie ihnen teilweise abgebrochen und lagert auf den Höhen von Ober- und Unterelchingen. Napoleon erfährt, dass nur Dupont das Nordufer hält, und befiehlt [Ney](@ulm-elchingen-ney) überzusetzen.
+
+@image ulm-elchingen-rugendas-884a3b
+
+Riesch hält die Höhen nach einem Bericht mit etwa 8 000 Mann, nach einem anderen mit fast 15 000. Am 14. Oktober um 8 Uhr überqueren die Elitekompanien von Villattes Brigade aus Loisons Division die Brücke und überwältigen ihre Wache, und Pioniere stellen das Brückenfeld unter Beschuss wieder her. Von Ney selbst geführt, nimmt das 6. leichte Regiment das [Kloster Elchingen](@ulm-elchingen-abbey) auf der Anhöhe und das Dorf Oberelchingen.
+
+Österreichische Reiterei wirft das 39. Linienregiment zurück, doch Roguets Brigade kommt heran, und das 69. Linienregiment drängt Rieschs Männer in die Wälder im Westen. Da Malher weiter östlich übersetzt und Dupont von Nordosten kommt, zieht sich Riesch nach [Ulm](@ulm-elchingen-ulm) zurück, und das 18. Dragonerregiment sprengt ein österreichisches Karree. Die Franzosen geben 793 Tote und Verwundete zu und nehmen 4 000 Gefangene. Ney wird später zum Herzog von Elchingen erhoben.

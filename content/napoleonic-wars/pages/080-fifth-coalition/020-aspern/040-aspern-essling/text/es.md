@@ -1,0 +1,7 @@
+Cuando Carlos sabe hacia las 10:00 que el puente se ha roto, ordena un nuevo ataque en toda la línea. Las columnas de Hiller y Bellegarde vuelven a asaltar Aspern, y poco después de las 13:00 los franceses, exhaustos, abandonan la aldea para siempre. Hacia las 14:00 Carlos concentra unos 150 cañones contra el centro francés, donde una bala de cañón destroza la pierna de [Lannes](@aspern-day2-lannes-wounded). Muere de la herida nueve días después.
+
+@image aspern-lannes-aba50e
+
+El cuerpo de Rosenberg y granaderos dirigidos por Carlos expulsan a Boudet de Essling, salvo de un granero de piedra que Boudet defiende con unos cientos de hombres. Napoleón envía al general Georges Mouton con batallones de la Joven Guardia a recuperar la aldea, y el general Jean Rapp lo sigue con otros dos batallones de la Guardia. Por consejo de Rapp cargan en lugar de limitarse a cubrir una retirada, limpian Essling a la bayoneta, y Rosenberg se repliega hacia Gross-Enzersdorf.
+
+Sin refuerzos ni munición, Napoleón abandona la cabeza de puente, y el ejército se retira a la Lobau durante la noche. Carlos no persigue, y las últimas tropas francesas dejan la orilla izquierda el 23 de mayo. Los franceses pierden entre 20 000 y 23 000 muertos y heridos y 3000 prisioneros, entre ellos Lannes y los generales Saint-Hilaire y Jean-Louis-Brigitte Espagne, y los austríacos, unos 19 000 muertos y heridos y 700 prisioneros. Es la primera derrota de Napoleón en una gran batalla bajo su propio mando desde 1799, y su boletín solo admite 4100 muertos y heridos.

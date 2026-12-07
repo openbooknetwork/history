@@ -8,4 +8,4 @@ Fransızların şehrin yukarısında, [Schwarze Lackenau’da](@aspern-lackenau)
 
 @image aspern-meynier-ae00c7
 
-21 Mayıs’ta Karl yaklaşık 98.000 kişi ve 292 topla beş kol hâlinde genel ilerleme emri verir. Johann von Hiller, Heinrich von Bellegarde ve Hohenzollern-Hechingenli Friedrich Aspern üzerinde birleşecek, Franz Seraph von Rosenberg Essling’e yürüyecek, Lihtenştayn Prensi Johann’ın yedek süvarisi de merkezde ilerleyecektir.
+21 Mayıs’ta Karl yaklaşık 98.000 kişi ve 292 topla beş kol hâlinde genel ilerleme emri verir. Johann von Hiller, Heinrich von Bellegarde ve Hohenzollern-Hechingen Prensi Friedrich Aspern üzerinde birleşecek, Franz Seraph von Rosenberg Essling’e yürüyecek, Liechtenstein Prensi Johann’ın yedek süvarisi de merkezde ilerleyecektir.

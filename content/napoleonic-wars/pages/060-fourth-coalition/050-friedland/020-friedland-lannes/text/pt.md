@@ -1,0 +1,5 @@
+[Bennigsen](@friedland-lannes-bennigsen) pretende apenas cobrir sua marcha para o norte, rumo a Wehlau, mas na manhã de 14 de junho vê o corpo de [Lannes](@friedland-lannes-lannes) aparentemente sozinho a oeste de [Friedland](@friedland-lannes-town) e ordena a seu exército que atravesse o Alle para destruí-lo. Suas pontes de barcos estão todas na cidade ou perto dela, o único caminho de volta. Às 6h, quase 50.000 russos já atravessaram: duas linhas de infantaria entre a estrada de Heinrichsdorf e as curvas do rio, com cavalaria e cossacos à direita, rumo a Heinrichsdorf, e baterias além do rio cobrindo a esquerda.
+
+@image friedland-lannes-vernet-83d2c2
+
+Lannes, com nunca mais de 26.000 homens, envia ajudantes para pedir socorro e mantém a posição, deslocando suas tropas para onde quer que os russos pressionem. Seus atiradores combatem no bosque de Sortlack e diante de Posthenen. A cavalaria de [Grouchy](@friedland-lannes-grouchy) e Nansouty vence a corrida por Heinrichsdorf, e a cabeça do corpo francês e polonês de Mortier chega ali e expulsa os cossacos de Schwonau. Ao meio-dia, Napoleão está no campo com mais 40.000 homens.

@@ -1,0 +1,44 @@
+# it strings for the battle "valmy".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n it
+
+# France
+battle.sides.0.name: "Francia"
+
+# 36,000, 40 guns
+battle.sides.0.strength: "36.000 uomini, 40 cannoni"
+
+# About 300
+battle.sides.0.casualties: "Circa 300"
+
+# Prussia and its allies
+battle.sides.1.name: "La Prussia e i suoi alleati"
+
+# 34,000, 54 guns
+battle.sides.1.strength: "34.000 uomini, 54 cannoni"
+
+# About 200
+battle.sides.1.casualties: "Circa 200"
+
+# Battle of Valmy
+battle.name: "Battaglia di Valmy"
+
+# 20 September 1792
+battle.date: "20 settembre 1792"
+
+# French victory
+battle.result: "Vittoria francese"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# François Christophe de Kellermann
+battle.sides.0.commanders.1: "François Christophe Kellermann"
+
+# Duke of Brunswick
+battle.sides.1.commanders.0: "Duca di Brunswick"
+
+# Prince of Hohenlohe
+battle.sides.1.commanders.1: "Principe di Hohenlohe"
+
+# Count of Clerfayt
+battle.sides.1.commanders.2: "Conte di Clerfayt"

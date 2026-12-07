@@ -1,0 +1,7 @@
+Sebelum fajar 2 Desember kolone-kolone sekutu meninggalkan [Dataran Tinggi Pratzen](@austerlitz-deployment-pratzen) menuju Goldbach. Barisan depan Kienmayer dan kolone pertama Dokhturov berbaris menuju Telnitz, kolone kedua Langeron dan kolone ketiga Przybyszewski menuju Sokolnitz. Kolone keempat di bawah Kollowrat dan Miloradovich, bersama Kutuzov, akan mengikuti mereka melintasi dataran tinggi. [Buxhoeveden](@austerlitz-deployment-buxhoeveden) memimpin sayap kiri ini, yang berkekuatan sekitar 43.000 orang.
+
+@image austerlitz-deployment-cuirassiers-b52835
+
+[Napoleon](@austerlitz-deployment-napoleon) mempertahankan Goldbach dari Telnitz hingga kastel Sokolnitz dengan divisi Legrand dari korps Soult, mula-mula sekitar 5.000 orang. Korps III Davout, yang berbaris 110 km dari Wina dalam 48 jam, akan menambah sayap kanan menjadi sekitar 12.500 orang. Divisi Saint-Hilaire dan Vandamme dari korps Soult, 16.000 orang, menunggu dalam kabut di dataran rendah di antara Puntowitz dan Girzikowitz, di seberang Pratzen.
+
+Di utara, Korps V Lannes dan kavaleri Murat berdiri melintang di jalan ke Olmütz, dengan satu resimen dan 18 meriam di [Santon](@austerlitz-deployment-santon), menghadapi Bagration dan kavaleri Liechtenstein. Korps I Bernadotte, para grenadir, dan Garda Kekaisaran menjadi cadangan di belakang bagian tengah, dekat pos komando Napoleon di bukit Žuráň. Seluruhnya Napoleon memiliki sekitar 72.000 orang dan 157 meriam, sedangkan pihak sekutu sekitar 85.000 orang dengan 318 meriam.

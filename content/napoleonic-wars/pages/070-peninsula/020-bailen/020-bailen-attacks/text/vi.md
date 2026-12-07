@@ -1,0 +1,5 @@
+Rạng đông ngày 19 tháng 7, đội tiền quân của [Dupont](@bailen-attacks-dupont) dưới quyền Tướng Theodore Chabert đụng phải đội đi đầu của [Reding](@bailen-attacks-reding) cách [Bailen](@bailen-attacks-town) vài ki-lô-mét. Reding dàn hai sư đoàn của mình thành một tuyến với 20 khẩu pháo giữa những vườn ô liu bị cắt ngang bởi các khe sâu. Chabert tấn công với 3.000 người và bị đánh lui với tổn thất nặng nề. Dupont đặt sư đoàn của Tướng Barbou ở sông Rumblar để cầm chân Castanos và ra lệnh cho mọi đơn vị khác tiến lên.
+
+@image bailen-reding-b7a4b3
+
+Lo rằng Castanos có thể xuất hiện sau lưng bất cứ lúc nào, Dupont tung quân vào trận ngay khi họ đến và không giữ quân dự bị. Chabert và Tướng [Dupres](@bailen-attacks-dupres) tấn công cánh trái quân Tây Ban Nha, do Vệ binh Wallon giữ, bằng một lữ đoàn bộ binh và kị binh chasseur, nhưng không tiến được bước nào. Dupres bị trọng thương, và pháo Pháp bị pháo binh Tây Ban Nha nặng hơn bắn hỏng. Ở cánh bên kia, kị binh thiết giáp tràn qua một trung đoàn bộ binh Tây Ban Nha và chém các pháo thủ, nhưng phòng tuyến Tây Ban Nha kéo dài ra, tiếp tục bắn và buộc họ phải bỏ lại các khẩu pháo.

@@ -2,7 +2,7 @@
 
 @image leipzig-korennoy-1e4808
 
-[Napolyon](@leipzig-16-napoleon) Drouot’ya Galgenberg tepesinde 150 topluk bir batarya kurdurur, bu batarya Rus II. Kolordusu’nu darmadağın eder. Murat 10.000 Fransız, İtalyan ve Saksonyalı süvariyle büyük kollar halinde açılan boşluğa saldırır, ama Rus, Prusya ve Avusturya süvarisinin daha küçük bölükleri onları kendi toplarının önüne kadar geri sürer. Genç Muhafızlar Wachau ile Liebertwolkwitz’i geri alır, Rus Muhafızları ve Avusturya grenadiyerleri de Rus zırhlı süvarisinin desteğiyle ilerleyişlerini orada durdurur.
+[Napolyon](@leipzig-16-napoleon) Drouot’ya Galgenberg tepesinde 150 topluk bir batarya kurdurur, bu batarya Rus II. Kolordusu’nu darmadağın eder. Murat 10.000 Fransız, İtalyan ve Saksonyalı süvariyle büyük kollar hâlinde açılan boşluğa saldırır, ama Rus, Prusya ve Avusturya süvarisinin daha küçük bölükleri onları kendi toplarının önüne kadar geri sürer. Genç Muhafız Wachau ile Liebertwolkwitz’i geri alır, Rus Muhafızları ve Avusturya grenadiyerleri de Rus zırhlı süvarisinin desteğiyle ilerleyişlerini orada durdurur.
 
 @image leipzig-suchodolski-37b93b
 

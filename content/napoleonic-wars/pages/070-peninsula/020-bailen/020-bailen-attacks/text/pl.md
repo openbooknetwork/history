@@ -1,0 +1,5 @@
+O świcie 19 lipca straż przednia [Duponta](@bailen-attacks-dupont) pod wodzą generała Théodore’a Chaberta natyka się na czołowe oddziały [Redinga](@bailen-attacks-reding) kilka kilometrów przed [Bailén](@bailen-attacks-town). Reding rozwija swoje dwie dywizje w linii z 20 działami wśród gajów oliwnych poprzecinanych głębokimi jarami. Chabert atakuje z 3000 ludzi i zostaje odrzucony z ciężkimi stratami. Dupont ustawia dywizję generała Barbou nad Rumblarem, by powstrzymała Castañosa, a wszystkim pozostałym oddziałom rozkazuje iść naprzód.
+
+@image bailen-reding-b7a4b3
+
+Dupont spodziewa się w każdej chwili Castañosa na tyłach, więc wprowadza oddziały do walki w miarę, jak nadchodzą, i nie zachowuje odwodu. Chabert i generał [Duprès](@bailen-attacks-dupres) z brygadą piechoty i strzelcami konnymi atakują hiszpańskie lewe skrzydło, którego broni Gwardia Walońska, i nie zyskują terenu. Duprès zostaje śmiertelnie ranny, a działa francuskie zostają uciszone przez cięższą artylerię hiszpańską. Na drugim skrzydle kirasjerzy tratują hiszpański pułk piechoty i siekają kanonierów, ale linia hiszpańska się wydłuża, nie przerywa ognia i zmusza ich do porzucenia dział.

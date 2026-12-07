@@ -1,0 +1,7 @@
+Um 18 Uhr befiehlt Napoleon einen Angriff auf das österreichische Zentrum hinter dem Rußbach, um die Linie zu durchbrechen, bevor Erzherzog Johann eintreffen kann. Nach einer Beschießung ab 19 Uhr schickt [Oudinot](@wagram-eve-oudinot) einen Teil seines Korps über den Bach gegen Baumersdorf, das Hardeggs Brigade aus Hohenzollerns II. Korps hält. Das 10. leichte und das 57. Linienregiment ersteigen den Hang neben dem brennenden Dorf, brechen aber, als Hohenzollern 500 Reiter der Chevaulegers Vincent gegen sie führt.
+
+Weiter westlich führt Jacques [MacDonald](@wagram-eve-macdonald), vom Rauch verdeckt, die Divisionen von Pierre Dupas und Jean Maximilien Lamarque bei Deutsch-Wagram auf das Plateau. Ein Teil von Bellegardes I. Korps gibt nach, doch im Rauch feuern französische Truppen auf ihre sächsischen Verbündeten, und ein Gegenangriff unter Karl, der leicht verwundet wird, treibt die Angreifer über den Rußbach zurück. Gegen 21 Uhr dringen die Sachsen [Bernadottes](@wagram-eve-bernadotte) von Westen in Deutsch-Wagram ein, feuern im Rauch aufeinander und brechen.
+
+[Davout](@wagram-eve-davout) greift ab 21 Uhr Markgrafneusiedl an, Friant und Morand überqueren den Bach im Osten, Gudin und Puthod rücken durch Großhofen vor, und um 22 Uhr bricht er den Angriff ab. Gegen 23 Uhr flaut der Kampf ab. Karl befiehlt für 4 Uhr einen Angriff auf der ganzen Linie, um beide Enden der kürzeren französischen Linie zu umfassen.
+
+@image wagram-roehn-a7d60e

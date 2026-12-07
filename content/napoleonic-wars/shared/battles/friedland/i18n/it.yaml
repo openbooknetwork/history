@@ -1,0 +1,41 @@
+# it strings for the battle "friedland".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n it
+
+# French Empire
+battle.sides.0.name: "Impero francese"
+
+# 80,000, 65,000 engaged, 118 guns
+battle.sides.0.strength: "80.000, di cui 65.000 impegnati, 118 cannoni"
+
+# 8,000 to 10,000
+battle.sides.0.casualties: "Da 8.000 a 10.000"
+
+# Russian Empire
+battle.sides.1.name: "Impero russo"
+
+# 46,000 to 60,000, 120 guns
+battle.sides.1.strength: "Da 46.000 a 60.000, 120 cannoni"
+
+# 20,000 to 40,000 killed, wounded and captured, 80 guns
+battle.sides.1.casualties: "Da 20.000 a 40.000 tra morti, feriti e catturati, 80 cannoni"
+
+# Battle of Friedland
+battle.name: "Battaglia di Friedland"
+
+# 14 June 1807
+battle.date: "14 giugno 1807"
+
+# French victory
+battle.result: "Vittoria francese"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Napoleon
+battle.sides.0.commanders.0: "Napoleone"
+
+# Pyotr Bagration
+battle.sides.1.commanders.1: "Pëtr Bagration"
+
+# Andrei Gorchakov
+battle.sides.1.commanders.2: "Andrej Gorčakov"

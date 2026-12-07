@@ -1,0 +1,5 @@
+Au matin du 20 septembre, [Kellermann](@valmy-cannon-kellermann) déploie son armée en un large arc sur les hauteurs à l’ouest de Valmy, la gauche le long de la route de Châlons, le centre sur la colline d’un vieux moulin et la droite sur le [mont Yvron](@valmy-cannon-yvron). Il fait abattre le moulin pour que les artilleurs ennemis ne puissent pas s’en servir pour viser. L’armée de Dumouriez reste au sud-est de Sainte-Menehould, et les troupes de Beurnonville se tiennent derrière Kellermann.
+
+@image valmy-windmill-627be4
+
+Les Prussiens sortent des bois sur les hauteurs autour de l’auberge de la Lune, dos à Paris. [Brunswick](@valmy-cannon-brunswick) y dispose d’environ 34 000 hommes et 54 canons, Kellermann d’environ 36 000 hommes et 40 canons. Le brouillard et la pluie gênent d’abord le tir français, mais une batterie placée près de l’auberge de la Lune arrête la cavalerie prussienne. Un long duel d’artillerie à grande distance s’ensuit, et les batteries françaises s’y montrent supérieures.

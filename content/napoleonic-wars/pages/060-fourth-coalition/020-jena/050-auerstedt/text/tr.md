@@ -2,6 +2,6 @@
 
 @image auerstedt-davout-2adac1
 
-Gudin, Friant ve Morand’ın tümenlerinden oluşan yaklaşık 26.000 kişilik Davout’nun III. Kolordusu, Bernadotte’nin I. Kolordusuyla birlikte [Naumburg’dadır](@auerstedt-naumburg). Berthier’den gelen bir not Davout’ya [Apolda’ya](@auerstedt-apolda) yürümesini bildirir ve Bernadotte’nin onunla gelebileceğini, ama İmparatorun Bernadotte’yi Dornburg’da görmeyi umduğunu ekler. Davout notu saat 4’te iletir ve son yazılı emirlerine uyan Bernadotte Dornburg’a doğru yola çıkar. Davout tek başına yürür.
+Gudin, Friant ve Morand’ın tümenlerinden oluşan yaklaşık 26.000 kişilik Davout’nun III. Kolordusu, Bernadotte’un I. Kolordusuyla birlikte [Naumburg’dadır](@auerstedt-naumburg). Berthier’den gelen bir not Davout’ya [Apolda’ya](@auerstedt-apolda) yürümesini bildirir ve Bernadotte’un onunla gelebileceğini, ama İmparatorun Bernadotte’u Dornburg’da görmeyi umduğunu ekler. Davout notu saat 4.00’te iletir ve son yazılı emirlerine uyan Bernadotte Dornburg’a doğru yola çıkar. Davout tek başına yürür.
 
-Gudin’in tümeni sabah 6.30’dan önce Naumburg’dan çıkar, Saale’yi Kösen’de geçer ve yoğun siste platoya tırmanır. Saat 7’de, tam sis kalkarken, öncü alayı 1. Hafif Süvari Poppel’in dışında Prusya süvarisi ve toplarıyla karşılaşır. Davout Gudin’e Hassenhausen’da mevzilenmesini emreder.
+Gudin’in tümeni sabah 6.30’dan önce Naumburg’dan çıkar, Saale’yi Kösen’de geçer ve yoğun siste platoya tırmanır. Saat 7.00’de, tam sis kalkarken, öncü alayı 1. Hafif Süvari Poppel’in dışında Prusya süvarisi ve toplarıyla karşılaşır. Davout Gudin’e Hassenhausen’da mevzilenmesini emreder.

@@ -1,0 +1,44 @@
+# it strings for the battle "leipzig".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n it
+
+# Austria, Russia, Prussia and Sweden
+battle.sides.0.name: "Austria, Russia, Prussia e Svezia"
+
+# 257,000 and 1,145 guns on 16 – 17 October, 359,000 and 1,500 guns on 18 – 19 October
+battle.sides.0.strength: "257.000 uomini e 1.145 cannoni il 16–17 ottobre, 359.000 uomini e 1.500 cannoni il 18–19 ottobre"
+
+# 54,000–80,000
+battle.sides.0.casualties: "54.000–80.000"
+
+# French Empire and its allies
+battle.sides.1.name: "Impero francese e i suoi alleati"
+
+# 177,000 and 700 guns on 16 – 17 October, 195,000 and 900 guns on 18 – 19 October
+battle.sides.1.strength: "177.000 uomini e 700 cannoni il 16–17 ottobre, 195.000 uomini e 900 cannoni il 18–19 ottobre"
+
+# 60,000–79,000: 38,000 killed and wounded, 30,000–36,000 captured, 5,000–6,000 Saxons defected, 325 guns
+battle.sides.1.casualties: "60.000–79.000: 38.000 tra morti e feriti, 30.000–36.000 catturati, 5.000–6.000 sassoni passati al nemico, 325 cannoni"
+
+# Battle of Leipzig
+battle.name: "Battaglia di Lipsia"
+
+# 16 – 19 October 1813
+battle.date: "16–19 ottobre 1813"
+
+# Coalition victory
+battle.result: "Vittoria della coalizione"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Alexander I
+battle.sides.0.commanders.1: "Alessandro I"
+
+# Charles John
+battle.sides.0.commanders.3: "Carlo Giovanni"
+
+# Napoleon
+battle.sides.1.commanders.0: "Napoleone"
+
+# Joachim Murat
+battle.sides.1.commanders.5: "Gioacchino Murat"

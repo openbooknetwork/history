@@ -1,0 +1,7 @@
+Avant l’aube du 2 décembre, les colonnes alliées quittent le [plateau de Pratzen](@austerlitz-deployment-pratzen) pour le Goldbach. L’avant-garde de Kienmayer et la première colonne de Dokhtourov marchent sur Telnitz, la deuxième colonne de Langeron et la troisième de Przybyszewski sur Sokolnitz. La quatrième colonne, sous Kollowrat et Miloradovitch, avec Koutouzov, doit les suivre par les hauteurs. [Buxhoeveden](@austerlitz-deployment-buxhoeveden) commande cette aile gauche d’environ 43 000 hommes.
+
+@image austerlitz-deployment-cuirassiers-b52835
+
+[Napoléon](@austerlitz-deployment-napoleon) tient le Goldbach, de Telnitz au château de Sokolnitz, avec la division Legrand du corps de Soult, d’abord quelque 5 000 hommes. Le IIIe corps de Davout, qui parcourt 110 km depuis Vienne en 48 heures, doit porter la droite à environ 12 500 hommes. Les divisions Saint-Hilaire et Vandamme du corps de Soult, 16 000 hommes, attendent dans la brume, dans les terrains bas entre Puntowitz et Girzikowitz, face au Pratzen.
+
+Au nord, le Ve corps de Lannes et la cavalerie de Murat se tiennent en travers de la route d’Olmütz, avec un régiment et 18 canons sur le [Santon](@austerlitz-deployment-santon), face à Bagration et à la cavalerie de Liechtenstein. Le Ier corps de Bernadotte, les grenadiers et la Garde impériale sont en réserve derrière le centre, près du poste de commandement de Napoléon sur la butte de Zuran. En tout, Napoléon dispose d’environ 72 000 hommes et 157 canons, les alliés d’environ 85 000 hommes et 318 canons.

@@ -1,0 +1,7 @@
+Am 14. Oktober vereinigt sich Murat bei Albeck mit Dupont und treibt das Korps [Wernecks](@ulm-surrender-werneck) nach Norden in Richtung Heidenheim, und Erzherzog Ferdinand verlässt Ulm mit der Reiterei. Bei Nacht stehen zwei französische Korps vor den österreichischen Lagern auf dem Michelsberg, den Höhen nördlich der Stadt. Marmont und die Kaiserliche Garde stehen südlich des Flusses, und Soult kommt von Memmingen heran, um die Straße nach Tirol zu sperren.
+
+@image ulm-surrender-thevenin-74e3a7
+
+Am 15. Oktober stürmen Neys Truppen die Lager auf dem Michelsberg, und am nächsten Tag beschießen die Franzosen Ulm. Am 17. Oktober unterzeichnet [Mack](@ulm-surrender-mack) mit [Napoleons](@ulm-surrender-napoleon) Gesandtem Ségur eine Konvention, nach der er am 25. Oktober kapituliert, falls keine Hilfe kommt. Murats Verfolgung holt Werneck ein, der am 18. Oktober bei Trochtelfingen nach einem Bericht mit 8 000, nach einem anderen mit 15 000 Mann kapituliert. Nur Ferdinand und einige Schwadronen erreichen Böhmen.
+
+Als Mack von Wernecks Kapitulation hört, kapituliert er am 20. Oktober. Am nächsten Tag marschiert die Besatzung, 23 000 bis 25 000 Mann mit 18 Generalen und 60 bis 65 Geschützen, aus der Stadt und legt vor der im Halbkreis aufgestellten Grande Armée die Waffen nieder. In etwa drei Wochen hat der Feldzug Österreich rund 60 000 Gefangene gekostet, die Franzosen bei Ulm etwa 500 Tote und 1 000 Verwundete. Mack wird später vor ein Kriegsgericht gestellt und zu zwei Jahren Haft verurteilt.

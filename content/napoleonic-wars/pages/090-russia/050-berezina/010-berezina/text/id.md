@@ -1,0 +1,11 @@
+Di Smolensk hanya sekitar 37.000 anak buah Napoleon yang masih sanggup bertempur, dan gudang-gudang perbekalan di sana tidak dapat memberi makan seluruh pasukan. Badai salju pada 14 November membawa salju tebal dan suhu −24 °C. Pasukan meninggalkan kota itu korps demi korps, dan pada 15–18 November Kutuzov, yang berbaris di jalan sejajar di selatan, menyerangnya di sekitar [Krasnoi](@berezina-krasnoi). Garda mempertahankan Krasnoi dan melakukan gerak tipuan pada 17 November yang memungkinkan Davout lolos, tetapi korps Eugène dan Davout babak belur. Pasukan Rusia menawan sekitar 26.000 orang, sebagian besar prajurit yang tertinggal, dan sekitar 230 meriam.
+
+@image berezina-krasnoi-114ffc
+
+Korps III Ney, barisan belakang, meninggalkan Smolensk paling akhir dengan sekitar 3.000 orang dan enam meriam. Pada 18 November korps itu bertemu pasukan Miloradovich di Kali Losvinka dekat Krasnoi dan kehilangan lebih dari separuh anggotanya. Malam itu Ney menyeberangi Sungai Dnieper yang membeku ke utara, dan sambil dikejar pasukan Kazaki Platov ia bergabung kembali dengan Eugène dekat [Orsha](@berezina-orsha) pada 20 November dengan sekitar 800 atau 900 orang.
+
+@image berezina-yvon-d1ff96
+
+Dua pasukan Rusia lagi mendekat. Peter Wittgenstein datang ke selatan dari Sungai Dvina dengan 30.000 orang, dan Laksamana Pavel Chichagov, yang pasukannya telah bebas berkat perdamaian dengan Kesultanan Utsmaniyah, maju dari Minsk dengan 35.000 orang dan merebut kota dan jembatan [Borisov](@berezina-borisov) di Sungai Berezina pada 21 November. Upaya Prancis untuk merebut kembali Borisov pada 23 November gagal, dan pasukan Rusia menghancurkan jembatan itu.
+
+Di [Bobr](@berezina-bobr) korps Victor dan Oudinot bergabung dengan Napoleon, sehingga ia memiliki sekitar 49.000 orang bersenjata dan 40.000 orang yang tertinggal. Sebuah brigade kavaleri Prancis menemukan tempat penyeberangan di Studienka, sekitar 13 km di utara Borisov, dan Jenderal Eblé telah menyimpan peralatan dan tungku tempa untuk membangun jembatan meskipun ada perintah untuk menghancurkannya. Gerakan Oudinot di selatan Borisov membuat pasukan Rusia mengira penyeberangan akan dilakukan di hilir, dan Chichagov memindahkan pasukan utamanya ke selatan.

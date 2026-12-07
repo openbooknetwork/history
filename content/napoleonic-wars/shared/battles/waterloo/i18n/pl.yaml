@@ -1,0 +1,44 @@
+# pl strings for the battle "waterloo".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n pl
+
+# Britain and its allies, and Prussia
+battle.sides.0.name: "Wielka Brytania i jej sojusznicy oraz Prusy"
+
+# 118,000–120,000: Wellington’s army about 68,000 with 156 guns, Blücher’s about 50,000 with 126 guns
+battle.sides.0.strength: "118 000–120 000: armia Wellingtona około 68 000 ze 156 działami, armia Blüchera około 50 000 ze 126 działami"
+
+# 24,000: Wellington’s army 17,000, Blücher’s 6,604–7,000
+battle.sides.0.casualties: "24 000: armia Wellingtona 17 000, armia Blüchera 6604–7000"
+
+# French Empire
+battle.sides.1.name: "Cesarstwo Francuskie"
+
+# 72,000–73,000, 246–252 guns
+battle.sides.1.strength: "72 000–73 000, 246–252 działa"
+
+# 26,000–27,000: 25,000 killed or wounded, 8,000 captured (6,000–7,000 of them wounded), 220 guns, and 15,000 deserted after the battle
+battle.sides.1.casualties: "26 000–27 000: 25 000 zabitych lub rannych, 8000 wziętych do niewoli (w tym 6000–7000 rannych), 220 dział, a po bitwie zdezerterowało 15 000"
+
+# Battle of Waterloo
+battle.name: "Bitwa pod Waterloo"
+
+# 18 June 1815
+battle.date: "18 czerwca 1815 r."
+
+# Coalition victory
+battle.result: "Zwycięstwo koalicji"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Duke of Wellington
+battle.sides.0.commanders.0: "Książę Wellington"
+
+# Earl of Uxbridge
+battle.sides.0.commanders.1: "Hrabia Uxbridge"
+
+# William, Prince of Orange
+battle.sides.0.commanders.4: "Wilhelm, książę Oranii"
+
+# Jean-Baptiste Drouet, Comte d’Erlon
+battle.sides.1.commanders.3: "Jean-Baptiste Drouet, hrabia d’Erlon"

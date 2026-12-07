@@ -1,0 +1,7 @@
+À l’aube du 21 octobre, la flotte britannique se trouve à environ 34 km au nord-ouest du cap Trafalgar, la flotte combinée étant entre elle et le cap. À 6 h, [Nelson](@trafalgar-approach-nelson) ordonne à ses navires de se préparer au combat. Ils forment deux colonnes, la colonne au vent sous Nelson, à bord du HMS Victory, au nord, et la colonne sous le vent sous [Collingwood](@trafalgar-approach-collingwood), à bord du HMS Royal Sovereign, au sud. Vent arrière, ils établissent toutes leurs voiles, mais par une brise légère l’approche dure des heures.
+
+@image trafalgar-approach-pocock-5e241a
+
+À 8 h, [Villeneuve](@trafalgar-approach-villeneuve) ordonne à la flotte de virer de bord ensemble et de remettre le cap sur Cadix. Le virement inverse sa ligne, si bien que la division d’arrière-garde de [Dumanoir](@trafalgar-approach-dumanoir) se retrouve en tête, et par ce vent léger et changeant il faut près d’une heure et demie aux équipages inexpérimentés. La flotte combinée finit par former un croissant irrégulier d’environ 8 km de long, cap au nord, les navires les plus lents sous le vent, plus près de la côte.
+
+Nelson dispose de 27 vaisseaux de ligne, avec environ 17 000 hommes et 2 148 canons. Villeneuve en a 33, 18 français et 15 espagnols, avec quelque 30 000 hommes et environ 2 600 canons, dont le Santísima Trinidad, de 130 canons. À 11 h 45, le Victory hisse le signal de Nelson : « L’Angleterre compte que chacun fera son devoir ».

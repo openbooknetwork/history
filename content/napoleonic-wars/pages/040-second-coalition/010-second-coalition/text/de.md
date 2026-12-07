@@ -1,0 +1,11 @@
+Die Expedition nach Ägypten und die Besetzung Maltas, dessen Ritter Zar Paul I. zu ihrem Schutzherrn gemacht hatten, helfen, eine neue Koalition zusammenzubringen. [Neapel](@second-coalition-naples) verbündet sich im Mai 1798 mit Österreich und im November mit Russland, und Russland verbündet sich im Dezember mit dem Osmanischen Reich und Großbritannien. Preußen bleibt neutral, und Großbritannien und Österreich kämpfen ohne förmlichen Vertrag Seite an Seite. Am 29. November besetzt ein neapolitanisches Heer unter dem österreichischen General Karl Mack Rom, doch die Franzosen treiben es zurück und nehmen unter Jean-Étienne Championnet im Januar 1799 Neapel.
+
+Der Krieg mit Österreich beginnt im März 1799 von Neuem. Erzherzog Karl schlägt Jourdan am 21. März bei Ostrach und am 25. März bei Stockach und zwingt ihn zum Rückzug. In Italien schlägt der russische Feldmarschall Alexander Suworow, der die österreichischen und russischen Heere befehligt, Moreau am 27. April bei Cassano und zieht zwei Tage später in Mailand ein. Er schlägt im Juni MacDonald, der von Neapel nach Norden zieht, an der [Trebbia](@second-coalition-trebbia) und am 15. August bei [Novi](@second-coalition-novi) Joubert, der dabei fällt. Bis zum Jahresende halten die Franzosen in Italien kaum mehr als Genua.
+
+@image second-coalition-trebbia-604301
+
+In der Schweiz verliert Masséna im Juni die erste Schlacht bei Zürich und hält eine Linie hinter der Limmat und der Aare. Als Erzherzog Karl nach Deutschland abzieht, greift Masséna am 25. und 26. September das russische Korps Alexander Rimski-Korsakows bei Zürich an und vertreibt es, während Soult die Österreicher Friedrich von Hotzes an der Linth schlägt, wo Hotze fällt. Suworow, der von Italien über den Gotthardpass zieht, um sich mit Korsakow zu vereinigen, kommt zu spät und führt sein Heer über die Berge nach Osten in Sicherheit.
+
+@image second-coalition-zurich-8cd351
+
+Am 27. August landet ein englisch-russisches Heer unter dem Herzog von York in Nordholland, und die batavische Flotte ergibt sich, ohne einen Schuss abzugeben. Nach einer Niederlage bei [Castricum](@second-coalition-castricum) vereinbaren die Verbündeten am 18. Oktober in Alkmaar ihren Abzug, und bis zum 19. November sind sie fort. Verärgert über Österreich und Großbritannien zieht Paul I. Russland aus der Koalition zurück.

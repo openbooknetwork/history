@@ -1,0 +1,5 @@
+Um 12 Uhr erscheint die Kolonne [Grahams](@vitoria-arinez-graham) auf der Straße von Bilbao, und Jourdan, der die Gefahr der Einschließung sieht, befiehlt Gazan, auf [Vitoria](@vitoria-arinez-town) zurückzuweichen. Graham treibt Sarruts Division über den Fluss zurück, kann aber den Übergang gegen Reilles Truppen nicht erzwingen. Weiter östlich schlagen die Spanier [Longas](@vitoria-arinez-longa) Josephs spanische Königliche Garde und sperren die Straße nach Bayonne.
+
+@image vitoria-diorama-d38c36
+
+[Pictons](@vitoria-arinez-picton) 3. Division aus Dalhousies Kolonne überquert mit Kempts Hilfe den Fluss. Die französischen Geschütze, nach Pictons Bericht 40 bis 50, und ein Gegenangriff auf ihre offene Flanke kosten sie 1 800 Mann, mehr als ein Drittel aller Verluste der Verbündeten in der Schlacht. Coles 4. Division überquert den Fluss weiter westlich, und als Gazan und d’Erlon beim Dorf [Arinez](@vitoria-arinez-arinez) standzuhalten versuchen, nehmen es die 4., die Leichte, die 3. und die 7. Division in einer Linie.

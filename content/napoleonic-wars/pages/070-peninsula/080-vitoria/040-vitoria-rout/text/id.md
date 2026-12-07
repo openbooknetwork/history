@@ -1,0 +1,5 @@
+Pasukan Prancis mundur ke punggung bukit Zuazo di depan [Vitoria](@vitoria-rout-town), dilindungi meriam-meriam mereka yang banyak, dan punggung bukit itu jatuh ketika Gazan menolak bekerja sama dengan d’Erlon. Pasukan Gazan dan d’Erlon kocar-kacir dan melarikan diri. Para penembak meriam meninggalkan meriam mereka dan kabur menunggangi kuda-kuda penarik, dan jalan di belakang mereka tersumbat gerobak dan kereta. Dua divisi Reille menahan Graham cukup lama sehingga puluhan ribu tentara Prancis dapat lolos lewat jalan ke Salvatierra.
+
+@image vitoria-auction-732da3
+
+Pihak sekutu kehilangan sekitar 5.100 orang, 3.675 orang Britania, 921 orang Portugal, dan 562 orang Spanyol. Pihak Prancis kehilangan 756 orang tewas, 4.414 orang terluka, dan 2.800 orang ditawan, beserta [151 meriam](@vitoria-rout-guns), dan meninggalkan iring-iringan gerobak berisi barang-barang Joseph. Banyak prajurit Britania berhenti untuk menjarahnya, lebih dari 1 juta pound sterling barang rampasan, dan Wellington menulis bahwa prajurit biasa di pasukannya adalah “sampah bumi”.

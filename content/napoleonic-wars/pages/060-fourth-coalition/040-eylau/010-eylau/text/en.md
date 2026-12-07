@@ -2,7 +2,7 @@ In November the Grande Armée marches east into Prussian Poland, where many Pole
 
 @image eylau-murat-portrait-d5eea3
 
-The Russian army under the 68-year-old Field Marshal Mikhail Kamensky holds the line of the Wkra north of Warsaw. Davout forces a crossing at Czarnowo on the night of 23 December. On 26 December Lannes with 25,000 to 27,000 men attacks Bennigsen’s 40,000 to 45,000 at [Pułtusk](@eylau-pultusk), and on the same day Golitsyn’s Russians at Gołymin hold off Murat, Augereau and Davout and get away. Both armies then go into winter quarters.
+The Russian army under the 68-year-old Field Marshal Mikhail Kamensky holds the line of the Wkra north of Warsaw. Davout forces a crossing at Czarnowo on the night of 23 to 24 December. On 26 December Lannes with 25,000 to 27,000 men attacks Bennigsen’s 40,000 to 45,000 at [Pułtusk](@eylau-pultusk), and on the same day Golitsyn’s Russians at Gołymin hold off Murat, Augereau and Davout and get away. Both armies then go into winter quarters.
 
 In January Bennigsen, now in command, moves the bulk of his army north into East Prussia, joins the Prussian corps of Anton von L’Estocq, and strikes west at the French left. Bernadotte’s corps fights his advance guard at [Mohrungen](@eylau-mohrungen) on 25 January and falls back. Napoleon orders the rest of his army north to cut the Russians off from the east, but Cossacks capture a messenger with his orders to Bernadotte, and Bennigsen retreats in time.
 

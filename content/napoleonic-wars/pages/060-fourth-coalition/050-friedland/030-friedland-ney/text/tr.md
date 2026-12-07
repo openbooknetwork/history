@@ -2,4 +2,4 @@
 
 @image friedland-ney-meissonier-b9f581
 
-Saat 17’de yoğun bir top ateşinin ardından Ney Sortlack Ormanı’nı alır ve ırmağa doğru ilerler. Sağındaki Marchand’ın tümeni Rus sol kanadının bir kısmını Sortlack’ta Alle’ye dökerken solundaki Bisson’un tümeni ilerler. İkisinin arasındaki boşluğa giren bir Rus süvari hücumu Latour-Maubourg’un dragonları tarafından püskürtülür, ancak ardından Bennigsen’in yedek süvarisi Ney’in piyadesini karmakarışık geri sürer.
+Saat 17.00’de yoğun bir top ateşinin ardından Ney Sortlack Ormanı’nı alır ve ırmağa doğru ilerler. Sağındaki Marchand’ın tümeni Rus sol kanadının bir kısmını Sortlack’ta Alle’ye dökerken solundaki Bisson’un tümeni ilerler. İkisinin arasındaki boşluğa giren bir Rus süvari hücumu Latour-Maubourg’un ejderleri tarafından püskürtülür, ancak ardından Bennigsen’in yedek süvarisi Ney’in piyadesini karmakarışık geri sürer.

@@ -1,0 +1,7 @@
+El 13 de octubre Mack envía el cuerpo de Werneck al norte, hacia Heidenheim, y el cuerpo de [Riesch](@ulm-elchingen-riesch) a lo largo del Danubio para destruir los puentes. En Elchingen Riesch encuentra a los franceses ocupando ya el extremo sur del puente. Se lo deja, en parte desmontado, y acampa en las alturas de Ober-Elchingen y Unter-Elchingen. Napoleón se entera de que solo Dupont ocupa la orilla norte y ordena a [Ney](@ulm-elchingen-ney) que cruce.
+
+@image ulm-elchingen-rugendas-884a3b
+
+Riesch defiende las alturas con unos 8000 hombres según un relato, y con casi 15 000 según otro. A las 8:00 del 14 de octubre las compañías de élite de la brigada de Villatte, de la división de Loison, cruzan el puente y reducen a su guardia, y los ingenieros reparan el tramo bajo el fuego. Dirigido por el propio Ney, el 6.º Ligero toma la [abadía de Elchingen](@ulm-elchingen-abbey), en lo alto de la colina, y la aldea de Ober-Elchingen.
+
+La caballería austríaca hace retroceder al 39.º de Línea, pero llega la brigada de Roguet y el 69.º de Línea empuja a los hombres de Riesch hacia los bosques del oeste. Con Malher cruzando más al este y Dupont llegando desde el nordeste, Riesch se retira hacia [Ulm](@ulm-elchingen-ulm), y el 18.º de Dragones rompe un cuadro austríaco. Los franceses reconocen 793 muertos y heridos y hacen 4000 prisioneros. Más tarde Ney recibe el título de duque de Elchingen.

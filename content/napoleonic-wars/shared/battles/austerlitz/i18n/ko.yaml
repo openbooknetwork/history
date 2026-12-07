@@ -1,0 +1,74 @@
+# ko strings for the battle "austerlitz".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ko
+
+# French Empire
+battle.sides.0.name: "프랑스 제국"
+
+# 65,000 to 75,000
+battle.sides.0.strength: "65,000~75,000명"
+
+# 8,569 to 9,288: 1,288 to 1,537 dead, 6,708 to 6,991 wounded, 573 to 760 captured or missing
+battle.sides.0.casualties: "8,569~9,288명: 전사 1,288~1,537명, 부상 6,708~6,991명, 포로·실종 573~760명"
+
+# Russia and Austria
+battle.sides.1.name: "러시아와 오스트리아"
+
+# 73,000 to 89,000
+battle.sides.1.strength: "73,000~89,000명"
+
+# 27,000 to 36,000: 15,000 to 16,000 killed or wounded, 12,000 to 20,000 captured, 186 guns and 45 standards
+battle.sides.1.casualties: "27,000~36,000명: 전사·부상 15,000~16,000명, 포로 12,000~20,000명, 대포 186문, 군기 45개"
+
+# Battle of Austerlitz
+battle.name: "아우스터리츠 전투"
+
+# 2 December 1805
+battle.date: "1805년 12월 2일"
+
+# French victory
+battle.result: "프랑스군 승리"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Napoleon
+battle.sides.0.commanders.0: "나폴레옹"
+
+# Jean-de-Dieu Soult
+battle.sides.0.commanders.1: "장드디외 술트"
+
+# Louis-Nicolas Davout
+battle.sides.0.commanders.2: "루이 니콜라 다부"
+
+# Jean Lannes
+battle.sides.0.commanders.3: "장 란"
+
+# Jean-Baptiste Bernadotte
+battle.sides.0.commanders.4: "장바티스트 베르나도트"
+
+# Joachim Murat
+battle.sides.0.commanders.5: "조아킴 뮈라"
+
+# Jean-Baptiste Bessières
+battle.sides.0.commanders.6: "장바티스트 베시에르"
+
+# Alexander I
+battle.sides.1.commanders.0: "알렉산드르 1세"
+
+# Mikhail Kutuzov
+battle.sides.1.commanders.1: "미하일 쿠투조프"
+
+# Francis II
+battle.sides.1.commanders.2: "프란츠 2세"
+
+# Franz von Weyrother
+battle.sides.1.commanders.3: "프란츠 폰 바이로터"
+
+# Friedrich Wilhelm von Buxhoeveden
+battle.sides.1.commanders.4: "프리드리히 빌헬름 폰 북스회브덴"
+
+# Pyotr Bagration
+battle.sides.1.commanders.5: "표트르 바그라티온"
+
+# Grand Duke Constantine
+battle.sides.1.commanders.6: "콘스탄틴 파블로비치 대공"

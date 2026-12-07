@@ -1,4 +1,4 @@
-Çar’ın kardeşi Grandük [Konstantin](@austerlitz-guard-constantine), Rus İmparatorluk Muhafızlarını Staré Vinohrady yakınında Vandamme’ın tümenine sürer. [4. Hat Alayı’nın](@austerlitz-guard-4th-line) bir taburu dağılır ve kartalını yitirir. Bu, o gün kaybedilen tek Fransız sancağıdır. Napolyon kendi Muhafızlarının ağır süvarisini savaşa sokar. İki taraf da yeni atlılar sürdükçe çarpışmanın sonucu belirsiz kalır.
+Çar’ın kardeşi Grandük [Konstantin Pavloviç](@austerlitz-guard-constantine), Rus İmparatorluk Muhafızlarını Staré Vinohrady yakınında Vandamme’ın tümenine sürer. [4. Hat Alayı’nın](@austerlitz-guard-4th-line) bir taburu dağılır ve kartalını yitirir. Bu, o gün kaybedilen tek Fransız sancağıdır. Napolyon kendi Muhafızlarının ağır süvarisini savaşa sokar. İki taraf da yeni atlılar sürdükçe çarpışmanın sonucu belirsiz kalır.
 
 @image austerlitz-guard-eagle-efe529
 

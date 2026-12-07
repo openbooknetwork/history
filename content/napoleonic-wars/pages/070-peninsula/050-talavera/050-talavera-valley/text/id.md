@@ -1,0 +1,7 @@
+Victor lalu mendorong anak buah Ruffin ke lembah di antara Medellín dan Segurilla, dan Wellesley memerintahkan brigade kavaleri [Anson](@talavera-valley-anson) untuk memukul mundur mereka. Husar ke-1 dari King’s German Legion maju dengan langkah tetap, tetapi [Dragon Ringan ke-23](@talavera-valley-twenty-third) memacu kuda mereka dan terperosok ke jurang yang tersembunyi. Mereka yang berhasil melewatinya berkuda melewati formasi-formasi segi empat infanteri Prancis menuju kavaleri Beaumont di belakangnya, dan kehilangan 102 orang tewas dan terluka serta 105 orang ditawan sebelum berhasil menerobos keluar.
+
+Serangan Prancis berakhir di situ, dan [Joseph dan Jourdan](@talavera-valley-joseph) tidak pernah mengerahkan cadangan mereka. Pada pagi hari pasukan sekutu mendapati pasukan Prancis telah mundur, meninggalkan orang-orang mereka yang terluka dan dua brigade meriam. Pihak Prancis kehilangan sekitar 7.390 orang dan 17 meriam, pihak Britania antara 5.363 dan 6.268 orang, seperempat pasukan mereka, dan pihak Spanyol beberapa ratus hingga 1.200 orang. Banyak orang yang terluka tewas ketika rumput kering di medan perang terbakar.
+
+Wellesley diangkat menjadi Viscount Wellington dari [Talavera](@talavera-valley-town). Karena Soult datang ke selatan di belakangnya dengan 30.000 orang, ia meninggalkan Talavera pada 4 Agustus, dan pada 20 Agustus seluruh pasukannya sudah kembali menyeberangi pegunungan.
+
+@image talavera-medal-42f045

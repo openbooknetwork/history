@@ -1,0 +1,5 @@
+[Bonaparte](@toulon-bat-bonaparte) gom pháo từ Marseille, Avignon và Tập đoàn quân Ý, trưng dụng súc vật kéo và đồ tiếp tế, gọi lại các pháo thủ giàu kinh nghiệm và huấn luyện bộ binh sử dụng pháo. Đến tháng 12, quân vây thành có hơn 100 khẩu pháo và khoảng 1.600 pháo thủ. Được thăng tiểu đoàn trưởng ngày 19 tháng 10, ông xây khẩu đội pháo Convention trên các điểm cao Arenes để bắn vào pháo đài Malbousquet. Các khẩu đội pháo mới mọc lên đối diện [pháo đài Mulgrave](@toulon-bat-mulgrave): khẩu đội Jacobin trên sống núi l’Evescat ngày 20 tháng 11 và khẩu đội Những người không biết sợ ngày 28 tháng 11.
+
+@image toulon-himely-86ee52
+
+Carteaux bị cách chức ngày 11 tháng 11 và được thay bằng Francois Amedee Doppet, vốn là một bác sĩ, và vài ngày sau Doppet được thay bằng tướng Jacques Francois [Dugommier](@toulon-bat-dugommier) giàu kinh nghiệm, người chấp nhận kế hoạch của Bonaparte. Ngày 30 tháng 11, một cuộc xuất kích của Đồng minh dưới quyền Trung tướng Charles [O’Hara](@toulon-bat-ohara) tràn qua khẩu đội Convention. Quân tấn công truy đuổi quá xa và bị đánh lui bởi một cuộc phản công do Dugommier và Bonaparte chỉ huy. O’Hara bị thương và bị bắt.

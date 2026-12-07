@@ -1,4 +1,4 @@
-Saat 9 sularında [Napolyon](@austerlitz-pratzen-napoleon) “Sert bir darbe ve savaş biter” sözleriyle saldırı emrini verir. Saint-Hilaire’in tümeni sisin örtüsü altında Puntowitz’ten Pratzen’e tırmanır, [Vandamme’ın](@austerlitz-pratzen-vandamme) tümeni de onun solunda Staré Vinohrady’ye, Eski Bağlar’a doğru ilerler. Tepeye vardıklarında güneş sisi yarar ve tepedeki Ruslar karşılarında büyük Fransız kollarını bulur.
+Saat 9.00 sularında [Napolyon](@austerlitz-pratzen-napoleon) “Sert bir darbe ve savaş biter” sözleriyle saldırı emrini verir. Saint-Hilaire’in tümeni sisin örtüsü altında Puntowitz’ten Pratzen’e tırmanır, [Vandamme’ın](@austerlitz-pratzen-vandamme) tümeni de onun solunda Staré Vinohrady’ye, Eski Bağlar’a doğru ilerler. Tepeye vardıklarında güneş sisi yarar ve tepedeki Ruslar karşılarında büyük Fransız kollarını bulur.
 
 @image austerlitz-pratzen-cairn-20354b
 

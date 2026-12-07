@@ -1,0 +1,5 @@
+Quân đoàn IV của [Soult](@eylau-town-soult) và kị binh của Murat đến cao nguyên trước Eylau vào khoảng 14 giờ ngày 7 tháng 2. Hậu quân của [Bagration](@eylau-town-bagration) giữ một vị trí cách thị trấn khoảng 1,5 km và đánh lui đợt tấn công đầu tiên của Pháp, kéo dài thời gian cho pháo binh hạng nặng của Bennigsen đi qua Eylau. Khi quân đoàn của Augereau và Cận vệ Đế chế kéo lên, nâng quân số của Napoleon lên khoảng 45.000 người, Bagration lùi về đạo quân chính trong trật tự.
+
+@image eylau-town-cemetery-cb391c
+
+Một hậu quân thứ hai dưới quyền [Barclay de Tolly](@eylau-town-barclay) giữ chính thị trấn. Quân Pháp tấn công thị trấn vào buổi tối, theo lời Napoleon kể về sau là theo lệnh của ông, dù các bằng chứng khác cho thấy đó là một cuộc đụng độ nhỏ vượt khỏi tầm kiểm soát. Trận đánh trên các đường phố và quanh nghĩa địa nhà thờ kéo dài đến tận đêm khuya và khiến mỗi bên mất khoảng 4.000 người. Barclay bị bắn vào cánh tay, và lúc 22 giờ Bennigsen bỏ thị trấn và lùi phòng tuyến lại một quãng ngắn. Phần lớn binh lính của cả hai quân đội trải qua đêm giá buốt ngoài trời mà không có cái ăn.

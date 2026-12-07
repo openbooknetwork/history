@@ -1,0 +1,5 @@
+Le 16 novembre, Alvinczy envoie Provera avec six bataillons depuis Belfiore et [Mittrowsky](@arcole-dikes-mittrowsky) avec 14 bataillons vers le sud depuis Arcole, pour se rejoindre à l’aube devant la tête de pont française. Provera se heurte à Masséna, le général [Brabeck](@arcole-dikes-brabeck) est tué, et les Autrichiens sont repoussés jusqu’à Belfiore en perdant cinq canons. Mittrowsky et Augereau se battent toute la matinée, sans résultat, jusqu’à ce que les Autrichiens se replient sur Arcole.
+
+@image arcole-ronco-96cdeb
+
+Mittrowsky place quatre bataillons sous le colonel [Sticker](@arcole-dikes-sticker) sur la digue ouest de l’Alpone, garnit la digue est de quatre bataillons sous [Brigido](@arcole-dikes-brigido) et entasse le reste de ses hommes dans Arcole. Les attaques répétées de Bonaparte sur le village échouent toute la journée, tout comme ses tentatives pour franchir l’Adige à [Albaredo](@arcole-dikes-albaredo), que gardent désormais deux bataillons autrichiens, et l’Alpone près de son embouchure. À la nuit tombée, Masséna et Augereau se replient vers la tête de pont, mais des forces importantes restent sur la rive autrichienne de l’Adige.

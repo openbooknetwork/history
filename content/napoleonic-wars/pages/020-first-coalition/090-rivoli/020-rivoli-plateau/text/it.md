@@ -1,0 +1,5 @@
+L’altopiano di [Rivoli](@rivoli-plat-rivoli) si trova sopra la gola dell’Adige, con le pendici del Monte Baldo a nord e a ovest. La strada dal Tirolo segue il fiume e sale all’altopiano attraverso una ripida gola sotto Rivoli. La mattina del 14 gennaio [Alvinczy](@rivoli-plat-alvinczi) ha tre colonne riunite tra Caprino, sulla sua destra, e la cappella di [San Marco](@rivoli-plat-san-marco), sulla sua sinistra. La brigata di [Lusignan](@rivoli-plat-lusignan) compie un aggiramento da ovest, e le colonne di Quosdanovich e Vukassovich scendono lungo le strade sulle due rive dell’Adige.
+
+@image rivoli-mccabe-81b3da
+
+Prima dell’alba [Joubert](@rivoli-plat-joubert) attacca e caccia gli austriaci dalla cappella di San Marco. Alle 9 le brigate di Köblös e Lipthay contrattaccano i francesi sulle alture di Trambasore, mentre una colonna al comando del principe Reuss tenta di aggirare la destra francese attraverso la gola. Sulla riva sinistra dell’Adige Vukassovich piazza batterie di fronte al villaggio di [Osteria](@rivoli-plat-osteria), e il loro fuoco e la pressione di Quosdanovich cacciano i francesi da Osteria e li respingono sull’altopiano.

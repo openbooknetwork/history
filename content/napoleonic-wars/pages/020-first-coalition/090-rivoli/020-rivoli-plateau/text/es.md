@@ -1,0 +1,5 @@
+La meseta de [Rivoli](@rivoli-plat-rivoli) se alza sobre la garganta del Adigio, con las laderas del Monte Baldo al norte y al oeste. La carretera del Tirol sigue el río y sube a la meseta por un desfiladero empinado bajo Rivoli. En la mañana del 14 de enero [Alvinczi](@rivoli-plat-alvinczi) tiene tres columnas reunidas entre Caprino, a su derecha, y la capilla de [San Marco](@rivoli-plat-san-marco), a su izquierda. La brigada de [Lusignan](@rivoli-plat-lusignan) rodea por el oeste, y las columnas de Quosdanovich y Vukassovich bajan por las carreteras de ambas orillas del Adigio.
+
+@image rivoli-mccabe-81b3da
+
+Antes del amanecer [Joubert](@rivoli-plat-joubert) ataca y expulsa a los austríacos de la capilla de San Marco. A las 9:00 las brigadas de Koblos y Lipthay contraatacan a los franceses en las alturas de Trambasore, mientras una columna al mando del príncipe Reuss intenta rodear la derecha francesa por la garganta. En la orilla oriental del Adigio, Vukassovich instala baterías frente a la aldea de [Osteria](@rivoli-plat-osteria), y su fuego y la presión de Quosdanovich expulsan a los franceses de Osteria y los empujan hasta la meseta.

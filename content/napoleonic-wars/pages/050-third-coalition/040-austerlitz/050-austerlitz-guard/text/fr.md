@@ -1,0 +1,7 @@
+Le frère du tsar, le grand-duc [Constantin](@austerlitz-guard-constantine), mène la Garde impériale russe contre la division Vandamme près de Staré Vinohrady. Un bataillon du [4e de ligne](@austerlitz-guard-4th-line) est enfoncé et perd son aigle, le seul drapeau français perdu ce jour-là. Napoléon engage la cavalerie lourde de sa propre Garde, et comme les deux camps jettent toujours plus de cavaliers dans la lutte, l’issue reste incertaine.
+
+@image austerlitz-guard-eagle-efe529
+
+La division Drouet du corps de Bernadotte se déploie sur le flanc du combat et permet à la cavalerie française de se rallier derrière ses lignes, et l’artillerie à cheval de la Garde tire sur la cavalerie et l’infanterie russes. La Garde russe cède et est poursuivie sur environ 400 m. [Koutouzov](@austerlitz-guard-kutuzov) est grièvement blessé, et son gendre Ferdinand von Tiesenhausen est tué.
+
+Au nord, la cavalerie lourde de Liechtenstein attaque la cavalerie légère de Kellermann, qui se replie derrière la division d’infanterie de Caffarelli. Les hommes de Caffarelli arrêtent les charges, et [Murat](@austerlitz-guard-murat) engage les divisions de cuirassiers de Nansouty et de d’Hautpoul, qui l’emportent dans une longue mêlée. Le Ve corps de [Lannes](@austerlitz-guard-lannes) chasse ensuite Bagration du champ de bataille le long de la route d’Olmütz. Lannes veut poursuivre, mais Murat, qui commande cette partie du champ de bataille, s’y oppose.

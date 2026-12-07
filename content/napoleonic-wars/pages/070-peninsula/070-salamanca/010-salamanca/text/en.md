@@ -1,4 +1,4 @@
-In January 1812 Wellington lays siege to [Ciudad Rodrigo](@salamanca-ciudad-rodrigo), held by 1,800 French under General Barrié, and storms it through two breaches on the evening of 19 January, losing about 1,700 men. He then turns south to [Badajoz](@salamanca-badajoz), where 27,000 allied troops besiege 5,000 French under General Philippon from 16 March. On the night of 6 April they storm three breaches and the castle, losing some 4,800 killed and wounded in a few hours, and the troops sack the town for three days, killing or injuring 200 to 300 of its people.
+In January 1812 Wellington lays siege to [Ciudad Rodrigo](@salamanca-ciudad-rodrigo), held by 1,800 French under General Barrié, and storms it through two breaches on the evening of 19 January, losing about 1,700 men. He then turns south to [Badajoz](@salamanca-badajoz), where 27,000 allied troops besiege 5,000 French under General Philippon from 16 March. On the night of 6 to 7 April they storm three breaches and the castle, losing some 4,800 killed and wounded in a few hours, and the troops sack the town for three days, killing or injuring 200 to 300 of its people.
 
 @image salamanca-badajoz-65ac61
 

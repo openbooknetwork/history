@@ -1,0 +1,7 @@
+Krótko przed 17.00 [Desaix](@marengo-desaix-desaix) dociera do Bonapartego na północ od Cascina Grossa z wiadomością, że dywizja Boudeta, 6000 ludzi i 9 dział, jest tuż za nim. Rozwija się ona przed [San Giuliano](@marengo-desaix-san-giuliano), z 9. pułkiem piechoty lekkiej na skraju winnic, a Monnier i Lannes formują się na nowo na północy. [Marmont](@marengo-desaix-marmont) skupia pozostałe działa francuskie przeciw czołu kolumny austriackiej.
+
+Dywizja Boudeta odrzuca czołową brygadę Saint-Juliena, a [Zach](@marengo-desaix-zach) wprowadza grenadierów Lattermanna. Gdy działa Marmonta strzelają kartaczami z bliska, a austriacki wóz z amunicją wylatuje w powietrze, [Kellermann](@marengo-desaix-kellermann) z około 400 ciężkozbrojnymi jeźdźcami szarżuje na skrzydło grenadierów, którzy się łamią. Desaix zostaje w tym ataku zastrzelony i spada z konia, a Zach dostaje się do niewoli z co najmniej 2000 ludzi.
+
+@image marengo-broc-cec6ca
+
+Kellermann i Murat rozbijają dragonów Liechtensteina, a panika udziela się piechocie austriackiej, która ucieka z powrotem nad Bormidę. O’Reilly i Frimont utrzymują wieś Marengo do zmroku, a Ott przebija się z powrotem do przyczółka. Austriacy tracą około 6500 zabitych i rannych oraz prawie 8000 jeńców, Francuzi około 4700 zabitych i rannych oraz 900 zaginionych lub wziętych do niewoli. 15 czerwca Melas zgadza się w konwencji w Alessandrii opuścić Włochy na zachód od Ticino.

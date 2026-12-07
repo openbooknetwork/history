@@ -1,0 +1,7 @@
+Sekitar pukul 08.00 barisan depan sekutu menyerang [Telnitz](@austerlitz-goldbach-telnitz), yang dipertahankan Infanteri Lini ke-3 Prancis. Serbuan yang berulang-ulang mengusir pasukan Prancis dari desa dan menyeberangi Goldbach. Pasukan pertama [Davout](@austerlitz-goldbach-davout) tiba, melempar pasukan sekutu keluar dari Telnitz, lalu kehilangan desa itu lagi kepada pasukan husar. Artileri Prancis menghentikan setiap serangan berikutnya yang keluar dari desa.
+
+@image austerlitz-goldbach-swebach-092e8b
+
+Kolone [Langeron](@austerlitz-goldbach-langeron) menyerang Sokolnitz, yang dipertahankan Infanteri Ringan ke-26 dan para tirailleur. Serbuan-serbuan pertama gagal, dan Langeron membombardir desa itu dan merebutnya, sementara kolone Przybyszewski menyerang kastel. Pasukan Prancis merebut kembali desa itu dan kehilangannya lagi, sampai divisi Friant dari korps Davout merebutnya kembali. Kolone-kolone sekutu terlambat: kavaleri Liechtenstein, yang sedang menyeberang ke sayap kanan, bertabrakan dengan kolone Langeron di tengah jalan dan menghambatnya.
+
+Di Pratzen [Kutuzov](@austerlitz-goldbach-kutuzov) menahan kolone keempat di dataran tinggi, tetapi Tsar memerintahkannya maju dan kolone itu mulai menuruni lereng. Sekitar pukul 08.45 kabut mulai menipis, dan [Napoleon](@austerlitz-goldbach-napoleon) melihat bagian tengah sekutu semakin tipis. Ia bertanya kepada Soult berapa lama anak buahnya perlu untuk mencapai dataran tinggi, dan Soult menjawab, “Kurang dari dua puluh menit, Sire.”

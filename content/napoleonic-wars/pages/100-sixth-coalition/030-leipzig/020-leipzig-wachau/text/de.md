@@ -1,0 +1,9 @@
+Am Morgen des 16. Oktober greift die Böhmische Armee die Dörfer südlich von Leipzig an. Kleists Preußen und eine russische Division kämpfen mit Poniatowski und Augereau um Markkleeberg, bis österreichische Grenadiere die Polen hinaustreiben. Das russische II. Korps unter Eugen von Württemberg und die preußische 9. Brigade dringen in Wachau ein und werden von französischer Artillerie hinausgetrieben. Klenaus österreichisches IV. Korps, 24 500 Mann, nimmt MacDonald und Lauriston Liebertwolkwitz ab und verliert es wieder, während westlich der Pleiße der Angriff [Merveldts](@leipzig-16-merveldt) bei Connewitz und Dölitz scheitert und Merveldt verwundet und gefangen genommen wird.
+
+@image leipzig-korennoy-1e4808
+
+[Napoleon](@leipzig-16-napoleon) lässt Drouot auf dem Galgenberg eine Batterie von 150 Geschützen bilden, die das russische II. Korps zerschlägt. Murat stößt mit 10 000 französischen, italienischen und sächsischen Reitern in massiven Kolonnen in die Lücke, doch kleinere Schwadronen russischer, preußischer und österreichischer Reiterei treiben sie auf ihre eigenen Geschütze zurück. Die Junge Garde nimmt Wachau und Liebertwolkwitz zurück, und die Russische Garde und österreichische Grenadiere halten mit russischen Kürassieren ihren Vormarsch dort auf.
+
+@image leipzig-suchodolski-37b93b
+
+Nördlich der Stadt schickt [Blücher](@leipzig-16-blucher) Yorcks Preußen und Langerons Russen gegen Marmonts VI. Korps bei Möckern, wo die Franzosen in die Mauern des Gutshofs und der Gärten Schießscharten gebrochen haben. Der Kampf dauert bis in die Nacht und kostet die Verbündeten 9 000 Mann und die Franzosen 7 000, dazu 2 000 Gefangene. Im Westen greift Gyulays österreichisches III. Korps Lindenau an und bindet Bertrands IV. Korps, das Napoleon im Süden braucht. Bei Einbruch der Nacht haben die Verbündeten etwa 30 000 Mann verloren und die Franzosen etwa 25 000.

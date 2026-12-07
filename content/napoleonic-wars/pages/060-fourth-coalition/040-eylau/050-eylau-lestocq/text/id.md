@@ -1,0 +1,7 @@
+Korps [Davout](@eylau-lestocq-davout), sekitar 15.000 orang, menyerang sayap kiri Rusia, dan dengan bantuan Saint-Hilaire melengkungkannya ke belakang hingga berdiri tegak lurus terhadap bagian tengah Rusia. Napoleon menahan Garda sebagai cadangan, karena keberadaan pasukan Prusia di bawah [L’Estocq](@eylau-lestocq-lestocq) masih belum diketahui. Menjelang pukul 15.30 sayap kiri Rusia sudah mundur.
+
+@image eylau-lestocq-gros-5e9bd1
+
+Korps L’Estocq, yang tinggal sekitar 6.000 orang setelah barisan belakangnya bertempur melawan [Ney](@eylau-lestocq-ney), berbaris di belakang seluruh posisi Rusia ke sayap kirinya dan menyerang sayap kanan Davout yang terbuka pukul 16.00. Dengan bantuan 36 meriam di bawah Aleksey Yermolov, pasukan Prusia dan Rusia memukul mundur Davout ke garis dari Kutschitten ke arah Anklappen, tempat meriam-meriamnya di dataran tinggi Klein Sausgarten menghentikan mereka saat malam tiba. Sekitar pukul 19.00 divisi terdepan Ney mencapai medan perang di sayap kiri Prancis dan menyerang sayap kanan Rusia, dan pertempuran di sana berlangsung hingga pukul 22.00.
+
+Pukul 23.00 [Bennigsen](@eylau-lestocq-bennigsen) memutuskan untuk mundur, dan pasukan Rusia pergi diam-diam di balik tabir pasukan Kazaki. Perkiraan korban sangat berbeda-beda, dari 15.000 hingga hampir 30.000 orang di pihak Prancis dan dari 15.000 hingga 26.000 orang di pihak Rusia. Ketika berkuda melintasi medan perang keesokan paginya, Ney berkata, “Pembantaian macam apa ini! Dan tanpa hasil!”

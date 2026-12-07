@@ -1,0 +1,7 @@
+Gegen 8 Uhr greift die alliierte Vorhut [Telnitz](@austerlitz-goldbach-telnitz) an, das das französische 3. Linienregiment hält. Wiederholte Angriffe treiben die Franzosen aus dem Dorf und über den Goldbach. Die ersten Männer [Davouts](@austerlitz-goldbach-davout) treffen ein, werfen die Alliierten aus Telnitz, verlieren es wieder an Husaren, und die französische Artillerie hält jeden weiteren Angriff aus dem Dorf heraus auf.
+
+@image austerlitz-goldbach-swebach-092e8b
+
+Die Kolonne [Langerons](@austerlitz-goldbach-langeron) greift Sokolnitz an, das das 26. leichte Regiment und Tirailleure halten. Die ersten Stürme scheitern, und Langeron beschießt das Dorf und nimmt es, während Przybyszewskis Kolonne das Schloss angreift. Die Franzosen nehmen das Dorf zurück und verlieren es wieder, bis Friants Division aus Davouts Korps es zurückerobert. Die Kolonnen sind verspätet: Liechtensteins Reiterei ist auf dem Weg zum rechten Flügel auf Langerons Kolonne gestoßen und hat sie aufgehalten.
+
+Auf der Pratzen hält [Kutusow](@austerlitz-goldbach-kutuzov) die vierte Kolonne auf den Höhen, doch der Zar befiehlt sie vorwärts, und sie beginnt den Abstieg. Gegen 8:45 Uhr beginnt sich der Nebel zu lichten, und [Napoleon](@austerlitz-goldbach-napoleon) sieht, wie sich das alliierte Zentrum leert. Er fragt Soult, wie lange seine Männer bis auf die Höhen brauchen, und Soult antwortet: „Weniger als zwanzig Minuten, Sire.“

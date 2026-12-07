@@ -1,0 +1,7 @@
+Hacia el mediodía la división de [Vedel](@bailen-vedel-vedel) baja por el camino de Guarromán a [Bailén](@bailen-vedel-town). Reding hace girar la división de Coupigny para hacerle frente, con un [batallón irlandés](@bailen-vedel-knoll) y dos cañones en un cerro hacia las colinas y el regimiento de línea de Órdenes Militares en la ermita de San Cristóbal. Dos oficiales españoles comunican a Vedel bajo bandera blanca que [Dupont](@bailen-vedel-dupont) ha propuesto una suspensión de armas, y Vedel ataca de todos modos.
+
+La legión de Cassagne asalta el cerro mientras los dragones del general Boussart lo rodean, y el batallón irlandés se rinde, lo que deja a Vedel el cerro y 1500 prisioneros. La columna del coronel Roche ataca San Cristóbal, donde las tropas de línea del coronel Francisco [Soler](@bailen-vedel-soler) mantienen la posición.
+
+@image bailen-surrender-ae8b9d
+
+En las conversaciones de los días siguientes Dupont acepta rendir las tropas de Vedel además de las suyas. Vedel se retira por la carretera, pero vuelve y depone las armas cuando los jefes españoles amenazan a los franceses que tienen en su poder. Dupont ha perdido unos 3000 muertos y heridos y 17 000 prisioneros; los españoles, unos 1000 muertos y heridos. Las condiciones prometen a los prisioneros el regreso a Francia, pero la junta de Sevilla no las cumple, y la mayoría muere en cautiverio, muchos en la isla de Cabrera.

@@ -1,4 +1,4 @@
-Sabah saat 8 sularında müttefik öncüsü, Fransız 3. Hat Alayı’nın tuttuğu [Telnitz’e](@austerlitz-goldbach-telnitz) saldırır. Art arda gelen hücumlar Fransızları köyden çıkarır ve Goldbach’ın öbür yakasına iter. [Davout’nun](@austerlitz-goldbach-davout) ilk askerleri yetişir, müttefikleri Telnitz’ten atar, sonra köyü süvarilere karşı yeniden yitirir. Fransız topçusu köyden çıkan her yeni saldırıyı durdurur.
+Sabah saat 8.00 sularında müttefik öncüsü, Fransız 3. Hat Alayı’nın tuttuğu [Telnitz’e](@austerlitz-goldbach-telnitz) saldırır. Art arda gelen hücumlar Fransızları köyden çıkarır ve Goldbach’ın öbür yakasına iter. [Davout’nun](@austerlitz-goldbach-davout) ilk askerleri yetişir, müttefikleri Telnitz’ten atar, sonra köyü süvarilere karşı yeniden yitirir. Fransız topçusu köyden çıkan her yeni saldırıyı durdurur.
 
 @image austerlitz-goldbach-swebach-092e8b
 

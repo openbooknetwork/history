@@ -1,0 +1,7 @@
+Für den vierten Entsatz von [Mantua](@rivoli-mantua) sammelt Alvinczy im Norden 28 000 Mann, die in fünf Kolonnen die Etsch herab und durch die Berge östlich des Gardasees ziehen sollen. Von Osten rücken zwei kleinere Verbände vor: Bajalich mit 6 200 Mann von Bassano gegen [Verona](@rivoli-verona) und Provera mit 9 000 Mann und einem Brückentrain von Padua aus, um nahe [Legnago](@rivoli-legnago) die Etsch zu überqueren und auf Mantua zu marschieren.
+
+Bonaparte hat Jouberts Division mit 10 300 Mann bei Rivoli, Massénas 9 000 Mann bei Verona, Augereaus 9 000 Mann hinter der Etsch nahe Legnago, Reys 4 000 Mann westlich des Gardasees und Sérurier mit 10 000 Mann vor Mantua. Victors Brigade mit 2 000 Mann und drei kleine Reiterbrigaden stehen in Reserve. Provera bricht am 7. Januar 1797 auf und Bajalich am Tag danach, und bis zum 10. Januar bedrohen sie Legnago und Verona.
+
+Alvinczy greift Joubert am 12. Januar an, und Joubert hält ihn auf. Am Nachmittag des 13. Januar erkennt Bonaparte, dass der Hauptangriff aus dem Norden kommt, und befiehlt Masséna, Rey und Victor, nach Rivoli zu marschieren. Er selbst erreicht das Plateau am 14. Januar um 2 Uhr. Dort hält Joubert, zu dem Berthier gestoßen ist, eine Linie auf den Höhen von Trambasore nördlich des Dorfes. In dieser Nacht überquert Provera oberhalb von Legnago bei [Angiari](@rivoli-angiari) die Etsch und marschiert auf Mantua.
+
+@image rivoli-versailles-6d5cdf

@@ -1,4 +1,4 @@
-19 Temmuz şafağında [Dupont’un](@bailen-attacks-dupont) General Théodore Chabert komutasındaki öncüsü, [Bailén’e](@bailen-attacks-town) birkaç kilometre kala [Reding’in](@bailen-attacks-reding) önde giden birliklerine çarpar. Reding iki tümenini derin yarlarla bölünmüş zeytinliklerin arasında 20 topla bir hat halinde dizer. Chabert 3.000 askeriyle saldırır ve ağır kayıplarla geri püskürtülür. Dupont, Castaños’u durdurmak için General Barbou’nun tümenini Rumblar Çayı kıyısına yerleştirir ve geri kalan bütün birliklerini ileri sürer.
+19 Temmuz şafağında [Dupont’un](@bailen-attacks-dupont) General Théodore Chabert komutasındaki öncüsü, [Bailén’e](@bailen-attacks-town) birkaç kilometre kala [Reding’in](@bailen-attacks-reding) önde giden birliklerine çarpar. Reding iki tümenini derin yarlarla bölünmüş zeytinliklerin arasında 20 topla bir hat hâlinde dizer. Chabert 3.000 askeriyle saldırır ve ağır kayıplarla geri püskürtülür. Dupont, Castaños’u durdurmak için General Barbou’nun tümenini Rumblar Çayı kıyısına yerleştirir ve geri kalan bütün birliklerini ileri sürer.
 
 @image bailen-reding-b7a4b3
 

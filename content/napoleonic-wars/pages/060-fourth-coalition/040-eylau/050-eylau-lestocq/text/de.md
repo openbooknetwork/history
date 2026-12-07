@@ -1,0 +1,7 @@
+Das Korps [Davouts](@eylau-lestocq-davout), etwa 15 000 Mann stark, greift den russischen linken Flügel an und biegt ihn mit Saint-Hilaires Hilfe zurück, bis er im rechten Winkel zum russischen Zentrum steht. Napoleon hält die Garde in Reserve, weil der Verbleib der Preußen [L’Estocqs](@eylau-lestocq-lestocq) noch unbekannt ist. Bis 15:30 Uhr weicht der russische linke Flügel zurück.
+
+@image eylau-lestocq-gros-5e9bd1
+
+L’Estocqs Korps, nach den Nachhutgefechten mit [Ney](@eylau-lestocq-ney) auf etwa 6 000 Mann geschrumpft, marschiert hinter der ganzen russischen Stellung zu deren linkem Flügel und greift um 16 Uhr Davouts ungedeckten rechten Flügel an. Mit Hilfe von 36 Geschützen unter Alexei Jermolow drängen Preußen und Russen Davout auf eine Linie von Kutschitten in Richtung Anklappen zurück, wo seine Geschütze auf den Höhen von Klein Sausgarten sie bei Einbruch der Nacht aufhalten. Gegen 19 Uhr erreicht Neys vorderste Division das Schlachtfeld auf dem französischen linken Flügel und greift den russischen rechten Flügel an, und dort wird bis 22 Uhr gekämpft.
+
+Um 23 Uhr beschließt [Bennigsen](@eylau-lestocq-bennigsen) den Rückzug, und die Russen ziehen hinter einem Schleier von Kosaken lautlos ab. Die Schätzungen der Verluste gehen weit auseinander, von 15 000 bis fast 30 000 Franzosen und von 15 000 bis 26 000 Russen. Als Ney am nächsten Morgen über das Schlachtfeld reitet, sagt er: „Welch ein Gemetzel! Und ohne Ergebnis!“

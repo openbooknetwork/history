@@ -1,0 +1,7 @@
+Vers midi, la division [Vedel](@bailen-vedel-vedel) descend la route de Guarromán à [Bailén](@bailen-vedel-town). Reding fait pivoter la division Coupigny pour lui faire face, avec un [bataillon irlandais](@bailen-vedel-knoll) et deux canons sur une butte vers les collines et le régiment régulier des Órdenes Militares au monastère de San Cristóbal. Deux officiers espagnols viennent dire à Vedel, sous un drapeau parlementaire, que [Dupont](@bailen-vedel-dupont) a proposé une suspension d’armes, et Vedel attaque malgré tout.
+
+La légion de Cassagne donne l’assaut à la butte pendant que les dragons du général Boussart la contournent, et le bataillon irlandais se rend, laissant à Vedel la butte et 1 500 prisonniers. La colonne du colonel Roche attaque San Cristóbal, où les réguliers du colonel Francisco [Soler](@bailen-vedel-soler) tiennent bon.
+
+@image bailen-surrender-ae8b9d
+
+Lors des pourparlers des jours suivants, Dupont accepte de livrer les troupes de Vedel en même temps que les siennes. Vedel se retire par la grand-route, mais revient déposer les armes quand les chefs espagnols menacent les Français qui sont entre leurs mains. Dupont a perdu environ 3 000 tués et blessés et 17 000 prisonniers, les Espagnols environ 1 000 tués et blessés. Les conditions promettent aux prisonniers le rapatriement en France, mais la junte de Séville ne les respecte pas, et la plupart meurent en captivité, beaucoup sur l’île de Cabrera.

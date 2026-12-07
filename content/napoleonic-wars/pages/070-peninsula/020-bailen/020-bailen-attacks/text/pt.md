@@ -1,0 +1,5 @@
+Ao amanhecer de 19 de julho, a vanguarda de [Dupont](@bailen-attacks-dupont) sob o general Théodore Chabert esbarra nas tropas de frente de [Reding](@bailen-attacks-reding) a poucos quilômetros de [Bailén](@bailen-attacks-town). Reding posiciona suas duas divisões em linha, com 20 canhões, entre olivais cortados por ravinas profundas. Chabert ataca com seus 3.000 homens e é repelido com pesadas perdas. Dupont põe a divisão do general Barbou no Rumblar para conter Castaños e ordena a todas as outras unidades que avancem.
+
+@image bailen-reding-b7a4b3
+
+Esperando a qualquer momento Castaños atrás de si, Dupont lança suas tropas à medida que chegam e não mantém reserva. Chabert e o general [Duprès](@bailen-attacks-dupres) atacam a esquerda espanhola, defendida pela Guarda Valona, com uma brigada de infantaria e os caçadores a cavalo, e não ganham terreno. Duprès é ferido de morte, e os canhões franceses são postos fora de combate pela artilharia espanhola, mais pesada. Na outra ala, os couraceiros atropelam um regimento de infantaria espanhol e matam os artilheiros a sabre, mas a linha espanhola se estende, mantém o fogo e os obriga a abandonar os canhões.

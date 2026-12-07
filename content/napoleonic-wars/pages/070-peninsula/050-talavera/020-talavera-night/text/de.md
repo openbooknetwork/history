@@ -1,0 +1,5 @@
+Am 27. Juli schickt Wellesley Mackenzies 3. Division und Ansons Reiterei vor, um Cuestas Rückzug in die Stellung zu decken. Die Franzosen überqueren am Nachmittag die Alberche, und als Ansons Reiterei irrtümlich zurückgeht, überraschen sie Donkins Brigade und fügen ihr über 400 Mann Verluste zu. Am Abend reiten französische Dragoner nahe an die spanische Linie heran, die außer Schussweite eine Salve auf sie abgibt, und vier [spanische Bataillone](@talavera-night-panic) werfen die Waffen weg und fliehen, nach Wellesleys Bericht fast 2 000 Mann.
+
+@image talavera-victor-06d671
+
+In der Nacht schickt Victor Ruffins Division, um den [Medellín](@talavera-night-medellin) im Handstreich zu nehmen. Zwei ihrer drei Regimenter verirren sich im Dunkeln, doch das [9. leichte Regiment](@talavera-night-ninth) schlägt Löws Brigade der King’s German Legion in die Flucht und erreicht den Gipfel. General [Hill](@talavera-night-hill) schickt Richard Stewarts Brigade den Hügel hinauf und vertreibt die Franzosen. Die Briten verlieren am 27. Juli rund 800 Mann.

@@ -1,0 +1,7 @@
+Para hacer frente a Klenau, Napoleón envía el cuerpo de [Masséna](@wagram-noon-massena) al sur, por delante del frente del ejército austríaco, y cubre el hueco que deja con una gran batería al mando de Jacques [Lauriston](@wagram-noon-lauriston). Masséna cuenta 84 cañones, 60 de la Guardia y 24 del Ejército de Italia, mientras el boletín habla de 100. Desde las 11:00 disparan a entre 350 y 550 m a lo largo de un frente de unos 2 km y obligan a Kollowrat a retroceder. Las columnas de Masséna marchan unos 8 km bajo los cañones austríacos y llegan a la vista de Essling hacia el mediodía.
+
+@image wagram-drouot-b0a716
+
+Para dar tiempo a la batería a desplegarse, [Bessières](@wagram-noon-bessieres) lanza los 2800 coraceros y carabineros de Nansouty contra los austríacos cerca de Sussenbrunn. Rompen un batallón de la frontera militar y capturan una batería, pero los granaderos forman cuadros, la caballería austríaca los rechaza, y Bessières es derribado del caballo por una bala de cañón.
+
+En el este Davout ataca desde las 9:30: lanza a Gudin y Puthod contra [Markgrafneusiedl](@wagram-noon-tower) mientras Friant y Morand, con la caballería de Montbrun y Grouchy, suben a la meseta por el este. [Nordmann](@wagram-noon-nordmann) cae herido de muerte en un contraataque, y hacia el mediodía Friant toma la vieja torre de la iglesia de Markgrafneusiedl. Carlos trae caballería y cinco batallones del centro, pero los franceses ganan el combate de caballería en la meseta, y hacia las 13:00 Rosenberg empieza a retirarse hacia Bockfliess.

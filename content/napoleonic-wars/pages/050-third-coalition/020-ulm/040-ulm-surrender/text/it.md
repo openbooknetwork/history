@@ -1,0 +1,7 @@
+Il 14 ottobre Murat raggiunge Dupont ad Albeck e respinge il corpo di [Werneck](@ulm-surrender-werneck) a nord verso Heidenheim, e l’arciduca Ferdinando lascia Ulma con la cavalleria. Al calar della notte due corpi francesi stanno davanti ai campi austriaci sul Michelsberg, le alture a nord della città. Marmont e la Guardia imperiale sono a sud del fiume, e Soult arriva da Memmingen per chiudere la strada del Tirolo.
+
+@image ulm-surrender-thevenin-74e3a7
+
+Il 15 ottobre le truppe di Ney prendono d’assalto i campi sul Michelsberg, e il giorno dopo i francesi bombardano Ulma. Il 17 ottobre [Mack](@ulm-surrender-mack) firma con Ségur, inviato di [Napoleone](@ulm-surrender-napoleon), una convenzione con cui si impegna ad arrendersi il 25 ottobre se non arriveranno soccorsi. L’inseguimento di Murat raggiunge Werneck, che si arrende a Trochtelfingen il 18 ottobre con 8.000 uomini secondo un resoconto e 15.000 secondo un altro. Solo Ferdinando e pochi squadroni raggiungono la Boemia.
+
+Saputo della resa di Werneck, Mack capitola il 20 ottobre. Il giorno dopo la guarnigione, da 23.000 a 25.000 uomini con 18 generali e da 60 a 65 cannoni, esce dalla città e depone le armi davanti alla Grande Armata schierata a semicerchio. In circa tre settimane la campagna è costata all’Austria circa 60.000 prigionieri, e ai francesi circa 500 morti e 1.000 feriti a Ulma. In seguito Mack viene processato dalla corte marziale e condannato a due anni di prigione.

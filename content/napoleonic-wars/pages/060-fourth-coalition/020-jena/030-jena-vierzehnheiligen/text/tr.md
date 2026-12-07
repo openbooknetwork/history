@@ -1,4 +1,4 @@
-Saat 10 sularında [Ney](@jena-vierzehnheiligen-ney) VI. Kolordusunun öncü birlikleriyle gelir, emir almadan [Lannes](@jena-vierzehnheiligen-lannes) ile Augereau arasındaki boşluktan saldırır ve [Vierzehnheiligen’i](@jena-vierzehnheiligen-village) alır. Saldırısı fazla ileri gider. Prusya toplarının yoğun ateşi altında süvarinin karşı saldırısıyla kuşatılır ve taburları yerlerini korumak için kare düzenine geçer.
+Saat 10.00 sularında [Ney](@jena-vierzehnheiligen-ney) VI. Kolordusunun öncü birlikleriyle gelir, emir almadan [Lannes](@jena-vierzehnheiligen-lannes) ile Augereau arasındaki boşluktan saldırır ve [Vierzehnheiligen’i](@jena-vierzehnheiligen-village) alır. Saldırısı fazla ileri gider. Prusya toplarının yoğun ateşi altında süvarinin karşı saldırısıyla kuşatılır ve taburları yerlerini korumak için kare düzenine geçer.
 
 @image jena-vierzehnheiligen-detaille-dcc49d
 

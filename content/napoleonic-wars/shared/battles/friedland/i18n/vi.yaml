@@ -1,0 +1,38 @@
+# vi strings for the battle "friedland".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n vi
+
+# French Empire
+battle.sides.0.name: "Đế quốc Pháp"
+
+# 80,000, 65,000 engaged, 118 guns
+battle.sides.0.strength: "80.000, 65.000 người tham chiến, 118 khẩu pháo"
+
+# 8,000 to 10,000
+battle.sides.0.casualties: "8.000 đến 10.000"
+
+# Russian Empire
+battle.sides.1.name: "Đế quốc Nga"
+
+# 46,000 to 60,000, 120 guns
+battle.sides.1.strength: "46.000 đến 60.000 người, 120 khẩu pháo"
+
+# 20,000 to 40,000 killed, wounded and captured, 80 guns
+battle.sides.1.casualties: "20.000 đến 40.000 người chết, bị thương và bị bắt, 80 khẩu pháo"
+
+# Battle of Friedland
+battle.name: "Trận Friedland"
+
+# 14 June 1807
+battle.date: "Ngày 14 tháng 6 năm 1807"
+
+# French victory
+battle.result: "Pháp chiến thắng"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Édouard Mortier
+battle.sides.0.commanders.3: "Edouard Mortier"
+
+# Alexandre-Antoine de Sénarmont
+battle.sides.0.commanders.6: "Alexandre-Antoine de Senarmont"

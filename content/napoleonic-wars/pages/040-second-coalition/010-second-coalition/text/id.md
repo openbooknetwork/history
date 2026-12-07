@@ -1,0 +1,11 @@
+Ekspedisi ke Mesir dan perebutan Malta, yang para Ksatria-nya telah menjadikan Tsar Pavel I sebagai pelindung mereka, ikut menyatukan sebuah koalisi baru. [Napoli](@second-coalition-naples) bersekutu dengan Austria pada Mei 1798 dan dengan Rusia pada bulan November, dan Rusia bersekutu dengan Kesultanan Utsmaniyah dan Britania Raya pada bulan Desember. Prusia tetap netral, dan Britania Raya dan Austria bertempur berdampingan tanpa perjanjian resmi. Pada 29 November pasukan Napoli di bawah jenderal Austria Karl Mack menduduki Roma. Namun pasukan Prancis memukulnya mundur dan, di bawah Jean-Étienne Championnet, merebut Napoli pada Januari 1799.
+
+Perang dengan Austria berkobar lagi pada Maret 1799. Adipati Agung Karl mengalahkan Jourdan di Ostrach pada 21 Maret dan di Stockach pada 25 Maret dan memaksanya mundur. Di Italia, marsekal lapangan Rusia Alexander Suvorov, yang memimpin pasukan Austria dan Rusia, mengalahkan Moreau di Cassano pada 27 April dan memasuki Milan dua hari kemudian. Ia mengalahkan Macdonald, yang datang ke utara dari Napoli, di [Trebbia](@second-coalition-trebbia) pada bulan Juni dan Joubert, yang tewas, di [Novi](@second-coalition-novi) pada 15 Agustus. Pada akhir tahun pasukan Prancis hanya menguasai sedikit wilayah di Italia selain Genova.
+
+@image second-coalition-trebbia-604301
+
+Di Swiss, Masséna kalah dalam Pertempuran Zürich Pertama pada bulan Juni dan bertahan di garis di balik Sungai Limmat dan Sungai Aare. Ketika Adipati Agung Karl berangkat ke Jerman, Masséna menyerang korps Rusia di bawah Alexander Korsakov di Zürich pada 25 dan 26 September dan mengusirnya, sementara Soult mengalahkan pasukan Austria di bawah Friedrich von Hotze di Sungai Linth, tempat Hotze tewas. Suvorov, yang melintasi St Gotthard dari Italia untuk bergabung dengan Korsakov, tiba terlambat dan memimpin pasukannya ke timur melintasi pegunungan ke tempat yang aman.
+
+@image second-coalition-zurich-8cd351
+
+Pada 27 Agustus pasukan Britania-Rusia di bawah Adipati York mendarat di Holland Utara, dan armada Bataaf menyerah tanpa melepaskan satu tembakan pun. Setelah kalah di [Castricum](@second-coalition-castricum), pasukan sekutu sepakat di Alkmaar pada 18 Oktober untuk pergi, dan pada 19 November mereka sudah pergi. Karena marah kepada Austria dan Britania Raya, Pavel I menarik Rusia dari koalisi.

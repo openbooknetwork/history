@@ -1,0 +1,7 @@
+Clauzel ordena a [Ferey](@salamanca-ferey-ferey) contener a los aliados a toda costa. Ferey forma siete batallones en una línea de tres de fondo a lo largo de la curva de una ladera, con un batallón en cuadro en cada flanco y sus cañones muy cerca en apoyo, y la 6.ª División de Clinton lo ataca al anochecer. La pendiente es tan empinada que la tercera fila francesa dispara por encima de las cabezas de las dos primeras, y la [brigada de Hulse](@salamanca-ferey-hulse) sufre grandes pérdidas: el 1/11.º de Infantería, 340 hombres de 516, y el 1/61.º, 366 de 546.
+
+@image salamanca-monument-fb2231
+
+Ferey muere de un balazo de cañón. La brigada portuguesa de Rezende ataca después y pierde 487 hombres, y cuando la 5.ª División presiona sobre la izquierda francesa, la línea de Ferey cede hacia el bosque tras perder más de 1100 hombres. La división de [Foy](@salamanca-ferey-foy) cubre la retirada hasta el puente de Alba de Tormes, que los franceses cruzan porque el batallón español de su castillo ha sido retirado sin que Wellington lo sepa.
+
+Los franceses pierden de 7000 a 10 000 muertos y heridos, 7000 prisioneros y dos águilas, y los aliados, 3129 británicos, 2038 portugueses y 6 españoles muertos y heridos. Al día siguiente los dragones de la King's German Legion rompen dos cuadros franceses en García Hernández. El rey José abandona Madrid, y Wellington entra en la ciudad el 12 de agosto.

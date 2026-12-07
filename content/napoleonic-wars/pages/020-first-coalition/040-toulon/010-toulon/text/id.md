@@ -1,0 +1,11 @@
+Setelah para deputi Girondin ditangkap pada 2 Juni 1793, Lyon, Avignon, Nîmes, dan [Marseille](@toulon-marseille) bangkit melawan Konvensi. Di Toulon kaum Federalis mengusir kaum Jacobin, lalu tidak lama kemudian digantikan oleh kaum royalis. Ketika Republik merebut kembali Marseille, komandan royalis Xavier Lebret d’Imbert meminta bantuan Koalisi. Pada 28 Agustus armada Britania-Spanyol di bawah Laksamana Samuel Hood dan Laksamana Juan de Lángara tiba dengan 13.000 tentara Britania, Spanyol, Napoli, dan Sardinia.
+
+D’Imbert menyerahkan pelabuhan, gudang senjatanya, dan 26 kapal garis yang berpangkalan di sana, sekitar sepertiga angkatan laut Prancis. Pada 1 Oktober ia memproklamasikan Louis XVII yang berusia delapan tahun sebagai raja. Pasukan Sekutu menguasai benteng-benteng pantai di sekitar perairan labuh dalam dan luar serta dataran tinggi Mont Faron di utara kota, dan armada mereka menguasai laut. Namun pasukan mereka berbicara dalam bahasa yang berbeda-beda, tunduk kepada pemerintah yang terpisah, dan terlalu sedikit untuk garis pertahanan yang panjang.
+
+@image toulon-fort-81490f
+
+Pasukan republiken di bawah Jenderal Jean François Carteaux tiba di Toulon dari Marseille pada 8 September dan mengambil posisi di sekitar [Ollioules](@toulon-ollioules) dan La Seyne di sisi barat. Jenderal Jean François Cornu de La Poype dengan 6.000 orang dari Tentara Italia menguasai sisi timur, menghadap Mont Faron. Ketika komandan artileri terluka di Ollioules, para wakil Konvensi, Augustin Robespierre dan Antoine Christophe Saliceti, menempatkan seorang kapten muda di posnya: Napoleon Bonaparte, berusia 24 tahun. Seperti Saliceti, ia orang Korsika, dan keluarganya telah melarikan diri dari pulau itu ke Toulon pada bulan Juni.
+
+@image toulon-detaille-c44e5a
+
+Bonaparte mengusulkan untuk merebut benteng l’Éguillette dan Balaguier di dataran tinggi Le Caire. Dari sana meriam dapat menembaki jalur sempit di antara perairan labuh dalam dan luar dan memaksa armada Sekutu pergi. Carteaux hanya mengirim detasemen lemah di bawah Jenderal Henri François Delaborde, yang gagal pada 22 September. Pasukan Sekutu lalu memperkuat puncak bukit itu dengan Benteng Mulgrave, yang oleh pasukan Prancis disebut “Gibraltar Kecil”.

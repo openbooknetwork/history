@@ -1,0 +1,7 @@
+Em 14 de outubro, Murat se junta a Dupont em Albeck e empurra o corpo de [Werneck](@ulm-surrender-werneck) para o norte, rumo a Heidenheim, e o arquiduque Fernando deixa Ulm com a cavalaria. À noite, dois corpos franceses estão diante dos acampamentos austríacos no Michelsberg, as alturas ao norte da cidade. Marmont e a Guarda Imperial estão ao sul do rio, e Soult sobe de Memmingen para fechar a estrada do Tirol.
+
+@image ulm-surrender-thevenin-74e3a7
+
+Em 15 de outubro, as tropas de Ney tomam de assalto os acampamentos do Michelsberg e, no dia seguinte, os franceses bombardeiam Ulm. Em 17 de outubro, [Mack](@ulm-surrender-mack) assina uma convenção com Ségur, enviado de [Napoleão](@ulm-surrender-napoleon), para se render em 25 de outubro se nenhum socorro chegar. A perseguição de Murat alcança Werneck, que se rende em Trochtelfingen em 18 de outubro com 8.000 homens segundo um relato e 15.000 segundo outro. Só Fernando e alguns esquadrões chegam à Boêmia.
+
+Ao saber da rendição de Werneck, Mack capitula em 20 de outubro. No dia seguinte, a guarnição, de 23.000 a 25.000 homens com 18 generais e 60 a 65 canhões, sai e depõe as armas diante da Grande Armée disposta em semicírculo. Em cerca de três semanas, a campanha custou à Áustria uns 60.000 prisioneiros, e aos franceses cerca de 500 mortos e 1.000 feridos em Ulm. Mack é depois julgado por um conselho de guerra e condenado a dois anos de prisão.

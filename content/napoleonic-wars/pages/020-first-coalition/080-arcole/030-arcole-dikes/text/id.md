@@ -1,0 +1,5 @@
+Pada 16 November Alvinczi mengirim Provera dengan enam batalion dari Belfiore dan [Mittrowsky](@arcole-dikes-mittrowsky) dengan 14 batalion ke selatan dari Arcole, untuk bertemu di kubu jembatan Prancis saat fajar. Provera berpapasan dengan Masséna, Jenderal [Brabeck](@arcole-dikes-brabeck) tewas, dan pasukan Austria dikejar kembali ke Belfiore dengan kehilangan lima meriam. Mittrowsky dan Augereau bertempur maju mundur sepanjang pagi sampai pasukan Austria mundur ke Arcole.
+
+@image arcole-ronco-96cdeb
+
+Mittrowsky menempatkan empat batalion di bawah Kolonel [Sticker](@arcole-dikes-sticker) di tanggul barat Sungai Alpone, menjajarkan empat batalion di bawah [Brigido](@arcole-dikes-brigido) di sepanjang tanggul timur, dan memadati Arcole dengan sisa pasukannya. Serangan Bonaparte yang berulang-ulang ke desa itu gagal sepanjang hari. Begitu pula upayanya menyeberangi Sungai Adige di [Albaredo](@arcole-dikes-albaredo), yang kini dijaga dua batalion Austria, dan menyeberangi Sungai Alpone dekat muaranya. Saat malam tiba Masséna dan Augereau mundur ke arah kubu jembatan, tetapi pasukan yang kuat tetap berada di sisi Austria Sungai Adige.

@@ -1,0 +1,9 @@
+Barisan [Wellington](@waterloo-18-wellington) membentang sekitar 4 km di sepanjang punggung bukit Mont-Saint-Jean di belakang jalan cekung Ohain, dengan sebagian besar infanterinya di lereng belakang, di luar jarak pandang musuh. Di depannya ia menempatkan garnisun di tiga peternakan: château Hougoumont di sayap kanannya, La Haye Sainte di samping jalan Brussel di tengah, yang dipertahankan 400 infanteri ringan King’s German Legion, dan Papelotte di sayap kirinya. [Napoleon](@waterloo-18-napoleon) menyusun pasukannya di punggung bukit di seberang, di kedua sisi jalan, dengan Korps I d’Erlon di kanan, Korps II Reille di kiri, dan Korps VI Lobau serta Garda Kekaisaran sebagai cadangan dekat penginapan La Belle Alliance.
+
+Napoleon menunda dimulainya pertempuran agar tanah mengering setelah hujan semalam. Sekitar pukul 11.30, atau pukul 10.00 menurut laporan Wellington, divisi Jérôme menyerang Hougoumont, yang dipertahankan empat kompi ringan Garda di dalam rumah serta jäger Hannover dan pasukan Nassau di hutan. Brigade [Bauduin](@waterloo-18-bauduin) membersihkan hutan itu tetapi dipukul mundur artileri, dan Bauduin tewas. Serangan kedua mencapai gerbang utara, tempat Letnan Dua Legros mendobraknya dengan kapak. Namun Garda Coldstream dan Garda Skotlandia menutup gerbang itu, mengurung orang-orang yang sudah masuk, dan semuanya tewas.
+
+@image waterloo-hougoumont-dighton-0cdd04
+
+Pertempuran di sekitar Hougoumont berlangsung sepanjang sore, dan Napoleon menyuruh rumah itu ditembaki hingga semuanya terbakar kecuali kapel. Ia mengirim 33 batalion, sekitar 14.000 orang, untuk menyerangnya, dan Wellington memakai 21 batalion, sekitar 12.000 orang, untuk mempertahankannya beserta jalan kecil di belakangnya. Hougoumont bertahan sampai akhir pertempuran.
+
+@image waterloo-hougoumont-ruins-e3f1f5

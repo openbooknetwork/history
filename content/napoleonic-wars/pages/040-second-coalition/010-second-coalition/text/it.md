@@ -1,0 +1,11 @@
+La spedizione in Egitto e la presa di Malta, i cui Cavalieri avevano scelto come protettore lo zar Paolo I, contribuiscono a formare una nuova coalizione. Il [Regno di Napoli](@second-coalition-naples) si allea con l’Austria nel maggio 1798 e con la Russia in novembre, e a dicembre la Russia si allea con l’Impero ottomano e con la Gran Bretagna. La Prussia resta neutrale, e Gran Bretagna e Austria combattono fianco a fianco senza un trattato formale. Il 29 novembre un esercito napoletano al comando del generale austriaco Karl Mack occupa Roma, ma i francesi lo respingono e, al comando di Jean Étienne Championnet, prendono Napoli nel gennaio 1799.
+
+La guerra con l’Austria riprende nel marzo 1799. L’arciduca Carlo sconfigge Jourdan a Ostrach il 21 marzo e a Stockach il 25 marzo e lo costringe a ritirarsi. In Italia il feldmaresciallo russo Aleksandr Vasil'evič Suvorov, al comando degli eserciti austriaco e russo, sconfigge Moreau a Cassano il 27 aprile ed entra a Milano due giorni dopo. A giugno batte sulla [Trebbia](@second-coalition-trebbia) Macdonald, che sale da Napoli, e il 15 agosto a [Novi](@second-coalition-novi) Joubert, che resta ucciso; alla fine dell’anno ai francesi resta in Italia poco più di Genova.
+
+@image second-coalition-trebbia-604301
+
+In Svizzera Massena perde a giugno la prima battaglia di Zurigo e tiene una linea dietro la Limmat e l’Aar. Quando l’arciduca Carlo parte per la Germania, il 25 e il 26 settembre Massena attacca a Zurigo il corpo russo di Alexander Korsakov e lo caccia, mentre Soult sconfigge sulla Linth gli austriaci di Friedrich von Hotze, che resta ucciso. Suvorov, che attraversa il San Gottardo dall’Italia per unirsi a Korsakov, arriva troppo tardi e porta in salvo il suo esercito verso est attraverso le montagne.
+
+@image second-coalition-zurich-8cd351
+
+Il 27 agosto un esercito anglo-russo al comando del duca di York sbarca nell’Olanda Settentrionale, e la flotta batava si arrende senza sparare un colpo. Dopo una sconfitta a [Castricum](@second-coalition-castricum) gli alleati si impegnano ad Alkmaar, il 18 ottobre, a partire, e il 19 novembre se ne sono andati. Irritato con l’Austria e la Gran Bretagna, Paolo I ritira la Russia dalla coalizione.

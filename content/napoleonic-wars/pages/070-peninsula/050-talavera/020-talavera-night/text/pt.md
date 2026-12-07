@@ -1,0 +1,5 @@
+Em 27 de julho, Wellesley envia a 3ª Divisão de Mackenzie e a cavalaria de Anson à frente para cobrir a retirada de Cuesta para a posição. Os franceses atravessam o Alberche no meio da tarde e, quando a cavalaria de Anson recua por engano, surpreendem a brigada de Donkin e lhe infligem mais de 400 baixas. À noite, dragões franceses chegam perto da linha espanhola, que lhes dispara uma descarga fora de alcance, e quatro [batalhões espanhóis](@talavera-night-panic) jogam fora as armas e fogem, quase 2.000 homens segundo o relato de Wellesley.
+
+@image talavera-victor-06d671
+
+Naquela noite, Victor envia a divisão de Ruffin para tomar o [Medellín](@talavera-night-medellin) de surpresa. Dois de seus três regimentos se perdem no escuro, mas o [9º Ligeiro](@talavera-night-ninth) desbarata a brigada de Löw, da Legião Germânica do Rei, e chega ao topo. O general [Hill](@talavera-night-hill) manda a brigada de Richard Stewart subir a colina e expulsa os franceses. Os britânicos perdem uns 800 homens em 27 de julho.

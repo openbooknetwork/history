@@ -1,0 +1,5 @@
+[Bonaparte](@toulon-bat-bonaparte) gromadzi działa z Marsylii, Awinionu i Armii Włoch, rekwiruje zwierzęta pociągowe i zapasy, ściąga doświadczonych kanonierów i szkoli piechurów do obsługi dział. W grudniu oblegający mają ponad 100 dział i około 1600 artylerzystów. Awansowany 19 października na szefa batalionu, buduje baterię Konwentu na wzgórzach Arènes przeciw Fortowi Malbousquet. Naprzeciw [Fortu Mulgrave](@toulon-bat-mulgrave) powstają nowe baterie: 20 listopada bateria Jakobinów na grzbiecie l’Evescat, a 28 listopada bateria Ludzi bez Strachu.
+
+@image toulon-himely-86ee52
+
+11 listopada Carteaux zostaje odwołany i zastąpiony przez François Amédée Doppeta, byłego lekarza, a kilka dni później Doppeta zastępuje doświadczony generał Jacques François [Dugommier](@toulon-bat-dugommier), który przyjmuje plan Bonapartego. 30 listopada wypad sprzymierzonych pod wodzą generała porucznika Charlesa [O’Hary](@toulon-bat-ohara) opanowuje baterię Konwentu. Atakujący posuwają się w pościgu zbyt daleko i zostają odparci kontratakiem prowadzonym przez Dugommiera i Bonapartego. O’Hara zostaje ranny i wzięty do niewoli.

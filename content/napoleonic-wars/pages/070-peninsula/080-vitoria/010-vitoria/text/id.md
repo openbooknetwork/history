@@ -1,0 +1,11 @@
+Setelah Salamanca, Raja Joseph meninggalkan Madrid, yang dimasuki Wellington pada 12 Agustus 1812, dan Soult melepaskan Andalusia dan pengepungan Cádiz. Wellington mengepung kastel [Burgos](@vitoria-burgos) sejak 19 September tetapi tidak dapat merebutnya. Pada 21 Oktober ia mundur di depan pasukan-pasukan Prancis yang telah bersatu, lewat Salamanca ke Ciudad Rodrigo, dan kehilangan beberapa ribu orang di sepanjang jalan.
+
+@image vitoria-wellington-fd26dc
+
+Napoleon menarik sekitar 20.000 orang dari Spanyol untuk membangun kembali pasukannya setelah Rusia, dan pada 17 Maret 1813 Joseph meninggalkan Madrid untuk terakhir kalinya. Sejak 20 Mei Wellington membawa 121.000 orang, 53.749 orang Britania, 39.608 orang Spanyol, dan 27.569 orang Portugal, berbaris keluar dari Portugal utara. Ia memimpin pasukan kecil di tengah sebagai tipuan, sementara Sir Thomas Graham membawa bagian terbesar pasukan melintasi pegunungan, menyeberangi Sungai Esla, dan memutari sayap kanan Prancis. Pasukan Prancis mundur melewati Burgos ke arah Sungai Ebro, dan Wellington memindahkan pangkalan perbekalannya ke pelabuhan-pelabuhan di pantai utara.
+
+Pada 20 Juni Joseph dan Marsekal Jourdan berdiri di barat Vitoria dengan Tentara Selatan di bawah Gazan, Tentara Tengah di bawah d’Erlon, dan Tentara Portugal di bawah Reille, 57.000 hingga 60.000 orang dengan 153 meriam. Iring-iringan gerobak barang rampasan yang sangat besar memenuhi jalan-jalan kota. Sungai Zadorra melintasi medan perang dari timur ke barat dan berkelok tajam seperti jepit rambut, dengan Dataran Tinggi La Puebla di selatan dan Monte Arrato di barat laut. Jourdan terbaring sakit demam sepanjang hari pada 20 Juni, hanya sedikit perintah yang diberikan, dan d’Erlon membiarkan tiga jembatan dekat kelokan itu tetap berdiri.
+
+Wellington, dengan 81.000 hingga 90.000 orang dan 96 meriam, membagi pasukannya menjadi empat kolone. Sebanyak 20.000 orang Hill di sayap kanan akan menerobos celah sempit di La Puebla. Bagian tengah kanan di bawah Wellington akan menyeberangi sungai di kelokan, bagian tengah kiri di bawah Dalhousie akan memotong melintasi Monte Arrato, dan 20.000 orang Graham di sayap kiri akan berbaris memutari Monte Arrato dan turun menyusuri jalan dari Bilbao ke belakang garis Prancis.
+
+@image vitoria-jones-8bb2c9

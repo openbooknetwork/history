@@ -6,4 +6,4 @@ Goliath’ın kaptanı Thomas Foley, Guerrier ile sığlık arasında boşluk ol
 
 @image nile-whitcombe-c2b1f2
 
-Bellerophon ve Majestic Fransız merkezine doğru ilerler, Bellerophon kendini 120 toplu Orient’in toplarının önünde bulur. Troubridge’in [Culloden’ı](@nile-van-culloden) alacakaranlıkta [Ebukır Adası](@nile-van-island) açıklarındaki sığlığa oturur ve savaşa katılamaz. Saat 19.00’dan önce Conquérant üç direğini de yitirmiş ve rampa edilmiştir.
+Bellerophon ve Majestic Fransız merkezine doğru ilerler, Bellerophon kendini 120 toplu Orient’in toplarının önünde bulur. Troubridge’in [Culloden’ı](@nile-van-culloden) alacakaranlıkta [Abukir Adası](@nile-van-island) açıklarındaki sığlığa oturur ve savaşa katılamaz. Saat 19.00’dan önce Conquérant üç direğini de yitirmiş ve rampa edilmiştir.

@@ -2,8 +2,8 @@ Güvertesinde güçlü bir piyade birliği bulunan [Redoutable’ın](@trafalgar
 
 @image trafalgar-melee-dighton-5fd743
 
-Savaşa giren Britanya gemileri arttıkça müttefik merkezi ve artçısı gemi gemi ezilir. [Dumanoir](@trafalgar-melee-dumanoir) komutasındaki öncü geç kalmış bir yardım girişiminde bulunur, hattı yaramaz ve dört gemiyle uzaklaşır. Gravina yaralanır ve aylar sonra ölür, İspanyol kaptanlar Churruca ile Alcalá-Galiano öldürülür, [Achille](@trafalgar-melee-achille) de havaya uçar. Nelson vurulduktan üç saat sonra, dört buçukta ölür.
+Savaşa giren İngiliz gemileri arttıkça müttefik merkezi ve artçısı gemi gemi ezilir. [Dumanoir](@trafalgar-melee-dumanoir) komutasındaki öncü geç kalmış bir yardım girişiminde bulunur, hattı yaramaz ve dört gemiyle uzaklaşır. Gravina yaralanır ve aylar sonra ölür, İspanyol kaptanlar Churruca ile Alcalá-Galiano öldürülür, [Achille](@trafalgar-melee-achille) de havaya uçar. Nelson vurulduktan üç saat sonra, dört buçukta ölür.
 
 @image trafalgar-melee-devis-845123
 
-Britanyalılar kendi gemilerinden hiçbirini yitirmeden 17 hat gemisini ele geçirir ve birini yok eder. 458 ölü ve 1.208 yaralı verirler. Müttefiklerin 4.395 ölüsü ve 2.541 yaralısı vardır, 7.000 ile 8.000 arası kişi esir düşer. Ardından gelen fırtınada ele geçirilen gemilerin çoğu batar ya da karaya vurur ve müttefik gemilerinden yalnızca on biri Cádiz’e ulaşır.
+İngilizler kendi gemilerinden hiçbirini yitirmeden 17 hat gemisini ele geçirir ve birini yok eder. 458 ölü ve 1.208 yaralı verirler. Müttefiklerin 4.395 ölüsü ve 2.541 yaralısı vardır, 7.000 ile 8.000 arası kişi esir düşer. Ardından gelen fırtınada ele geçirilen gemilerin çoğu batar ya da karaya vurur ve müttefik gemilerinden yalnızca on biri Cádiz’e ulaşır.

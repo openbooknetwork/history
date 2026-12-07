@@ -1,0 +1,5 @@
+Dataran tinggi [Rivoli](@rivoli-plat-rivoli) terletak di atas ngarai Sungai Adige, dengan lereng-lereng Monte Baldo di utara dan barat. Jalan dari Tirol mengikuti sungai dan naik ke dataran tinggi melalui celah sempit yang curam di bawah Rivoli. Pada pagi 14 Januari [Alvinczi](@rivoli-plat-alvinczi) telah menyatukan tiga kolone di antara Caprino di sayap kanannya dan kapel [San Marco](@rivoli-plat-san-marco) di sayap kirinya. Brigade [Lusignan](@rivoli-plat-lusignan) berbaris memutar ke barat, dan kolone Quosdanovich dan Vukassovich turun menyusuri jalan-jalan di kedua tepi Sungai Adige.
+
+@image rivoli-mccabe-81b3da
+
+Sebelum fajar [Joubert](@rivoli-plat-joubert) menyerang dan mengusir pasukan Austria dari kapel San Marco. Pukul 09.00 brigade Koblos dan Lipthay melancarkan serangan balik terhadap pasukan Prancis di dataran tinggi Trambasore, sementara sebuah kolone di bawah Pangeran Reuss mencoba memutari sayap kanan Prancis melalui ngarai. Di tepi timur Sungai Adige, Vukassovich memasang baterai-baterai meriam di seberang desa [Osteria](@rivoli-plat-osteria). Tembakan mereka dan tekanan Quosdanovich mengusir pasukan Prancis dari Osteria naik ke dataran tinggi.

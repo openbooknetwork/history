@@ -1,0 +1,7 @@
+Der Bruder des Zaren, [Großfürst Konstantin](@austerlitz-guard-constantine), führt die Russische Garde nahe Staré Vinohrady gegen Vandammes Division. Ein Bataillon des [4. Linienregiments](@austerlitz-guard-4th-line) wird zersprengt und verliert seinen Adler, das einzige französische Feldzeichen, das an diesem Tag verloren geht. Napoleon schickt die schwere Reiterei seiner eigenen Garde vor, und da beide Seiten immer mehr Reiter heranführen, steht der Kampf auf der Kippe.
+
+@image austerlitz-guard-eagle-efe529
+
+Drouets Division aus Bernadottes Korps entfaltet sich an der Flanke des Kampfes und lässt die französische Reiterei sich hinter ihren Linien sammeln, und die reitende Artillerie der Garde feuert in die russische Reiterei und Infanterie. Die Russische Garde bricht und wird etwa 400 m weit verfolgt. [Kutusow](@austerlitz-guard-kutuzov) wird schwer verwundet, und sein Schwiegersohn Ferdinand von Tiesenhausen fällt.
+
+Im Norden greift Liechtensteins schwere Reiterei Kellermanns leichte Reiter an, die hinter Caffarellis Infanteriedivision zurückweichen. Caffarellis Männer halten die Angriffe auf, und [Murat](@austerlitz-guard-murat) schickt die Kürassierdivisionen von Nansouty und d’Hautpoul vor, die das lange Handgemenge gewinnen. Danach treibt [Lannes’](@austerlitz-guard-lannes) V. Korps Bagration auf der Straße nach Olmütz vom Schlachtfeld. Lannes will verfolgen, doch Murat, der diesen Teil des Schlachtfelds befehligt, ist dagegen.

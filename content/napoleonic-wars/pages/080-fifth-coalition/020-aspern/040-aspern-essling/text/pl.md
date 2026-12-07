@@ -1,0 +1,7 @@
+Gdy około 10.00 Karol dowiaduje się, że most się zerwał, rozkazuje nowe natarcie na całej linii. Kolumny Hillera i Bellegarde’a znów szturmują Aspern i krótko po 13.00 wyczerpani Francuzi oddają wieś na dobre. Około 14.00 Karol skupia około 150 dział przeciw centrum francuskiemu, gdzie kula armatnia roztrzaskuje nogę [Lannes’owi](@aspern-day2-lannes-wounded). Umiera od rany dziewięć dni później.
+
+@image aspern-lannes-aba50e
+
+Korpus Rosenberga i grenadierzy prowadzeni przez Karola wypierają Boudeta z Essling, z wyjątkiem kamiennego spichlerza, którego Boudet broni z kilkuset ludźmi. Napoleon wysyła generała Georges’a Moutona z batalionami Młodej Gwardii, by odbił wieś, a za nim idzie generał Jean Rapp z dwoma kolejnymi batalionami Gwardii. Za radą Rappa zamiast tylko osłaniać odwrót, nacierają, oczyszczają Essling na bagnety, a Rosenberg cofa się w stronę Groß-Enzersdorf.
+
+Bez posiłków i amunicji Napoleon porzuca przyczółek, a armia w nocy wycofuje się na Lobau. Karol nie ściga, a ostatnie oddziały francuskie opuszczają lewy brzeg do 23 maja. Francuzi tracą 20 000–23 000 zabitych i rannych oraz 3000 wziętych do niewoli, wśród nich Lannes’a oraz generałów Saint-Hilaire’a i Jeana-Louisa-Brigitte’a Espagne’a, a Austriacy około 19 000 zabitych i rannych oraz 700 wziętych do niewoli. To pierwsza od 1799 r. klęska Napoleona w wielkiej bitwie pod jego własnym dowództwem, a jego biuletyn przyznaje się tylko do 4100 zabitych i rannych.

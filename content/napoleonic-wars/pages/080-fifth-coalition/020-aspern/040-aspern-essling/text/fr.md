@@ -1,0 +1,7 @@
+Quand Charles apprend vers 10 h que le pont s’est rompu, il ordonne une nouvelle attaque sur toute la ligne. Les colonnes de Hiller et de Bellegarde reprennent Aspern d’assaut, et peu après 13 h les Français épuisés abandonnent définitivement le village. Vers 14 h, Charles masse environ 150 canons contre le centre français, où un boulet fracasse la jambe de [Lannes](@aspern-day2-lannes-wounded). Il meurt de sa blessure neuf jours plus tard.
+
+@image aspern-lannes-aba50e
+
+Le corps de Rosenberg et des grenadiers menés par Charles chassent Boudet d’Essling, dont il ne garde qu’un grenier de pierre, tenu avec quelques centaines d’hommes. Napoléon envoie le général Georges Mouton reprendre le village avec des bataillons de la Jeune Garde, et le général Jean Rapp le suit avec deux autres bataillons de la Garde. Sur le conseil de Rapp, ils chargent au lieu de se contenter de couvrir un repli, nettoient Essling à la baïonnette, et Rosenberg se replie vers Gross-Enzersdorf.
+
+Sans renforts ni munitions, Napoléon abandonne la tête de pont, et l’armée se retire sur la Lobau pendant la nuit. Charles ne poursuit pas, et les dernières troupes françaises quittent la rive gauche le 23 mai. Les Français perdent de 20 000 à 23 000 tués et blessés et 3 000 prisonniers, dont Lannes et les généraux Saint-Hilaire et Jean Louis Brigitte Espagne, et les Autrichiens environ 19 000 tués et blessés et 700 prisonniers. C’est la première défaite de Napoléon dans une grande bataille sous son propre commandement depuis 1799, et son bulletin n’avoue que 4 100 tués et blessés.

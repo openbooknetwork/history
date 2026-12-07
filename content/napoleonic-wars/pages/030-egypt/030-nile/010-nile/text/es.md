@@ -1,0 +1,11 @@
+Alarmado por los preparativos franceses en Tolón, el Almirantazgo ordena al conde de San Vicente, que manda la Flota del Mediterráneo frente al Tajo, que envíe una escuadra al Mediterráneo. El contraalmirante sir Horatio Nelson zarpa con tres navíos de línea y tres fragatas, pero el 21 de mayo un temporal frente a Tolón desarbola su buque insignia, el Vanguard, y dispersa las fragatas, que no vuelven. El 7 de junio se le unen otros diez navíos de línea al mando del capitán Thomas Troubridge, con la orden de encontrar y destruir la flota francesa.
+
+@image nile-nelson-0c392d
+
+Sin fragatas para explorar, Nelson se entera en [Nápoles](@nile-naples) de que los franceses han pasado hacia Malta, y el 22 de junio de que la han dejado rumbo al este. Deduce que se dirigen a Egipto y navega directamente a [Alejandría](@nile-alexandria); esa noche adelanta en la oscuridad al convoy francés, más lento. Llega a Alejandría el 28 de junio, no encuentra barcos franceses y vira al norte hacia Anatolia y de vuelta al oeste hacia Sicilia. Los exploradores franceses llegan ante Alejandría la tarde siguiente.
+
+Tras aprovisionarse en [Siracusa](@nile-syracuse), Nelson vuelve a zarpar el 24 de julio y el 28 de julio se entera en [Coron](@nile-coron), en Morea, de que los franceses están en Egipto. Brueys, entretanto, ha fondeado sus 13 navíos de línea en la bahía de Abukir, a 32 km al nordeste de Alejandría, porque el canal de entrada al puerto es demasiado poco profundo para los barcos mayores. A sus barcos les faltan comida y agua, y hasta un tercio de los marineros está siempre en tierra, cavando pozos y reuniendo suministros con escolta frente a los ataques beduinos.
+
+@image nile-brueys-61b9f1
+
+Brueys forma sus barcos en una línea de unos 2.6 km de largo, hacia el sudeste desde la isla de Abukir, donde un pequeño fuerte y cañoneras cubren la cabeza de la línea. Los barcos están a unos 150 m unos de otros a lo largo del borde de los bajíos, con cuatro fragatas en el lado de tierra. En la tarde del 1 de agosto los exploradores de Nelson encuentran los transportes franceses en Alejandría, y a las 14:00 los vigías del Zealous avistan la flota fondeada. Nelson ordena atacar de inmediato.

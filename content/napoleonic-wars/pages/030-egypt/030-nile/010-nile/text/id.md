@@ -1,0 +1,11 @@
+Karena cemas melihat persiapan Prancis di Toulon, Admiralitas memerintahkan Earl St Vincent, yang memimpin Armada Laut Tengah di lepas muara Sungai Tagus, untuk mengirim satu skuadron ke Laut Tengah. Laksamana Muda Sir Horatio Nelson berlayar dengan tiga kapal garis dan tiga fregat. Namun pada 21 Mei badai di lepas Toulon mematahkan tiang-tiang kapal benderanya, Vanguard, dan mencerai-beraikan fregat-fregatnya, yang tidak kembali. Pada 7 Juni sepuluh kapal garis lagi di bawah Kapten Thomas Troubridge bergabung dengannya, dengan perintah untuk menemukan dan menghancurkan armada Prancis.
+
+@image nile-nelson-0c392d
+
+Tanpa fregat untuk mengintai, Nelson mendengar di [Napoli](@nile-naples) bahwa pasukan Prancis telah lewat ke arah Malta, dan pada 22 Juni bahwa mereka telah meninggalkan pulau itu dan berlayar ke timur. Ia menyimpulkan bahwa mereka menuju Mesir dan berlayar langsung ke [Aleksandria](@nile-alexandria). Malam itu dalam gelap ia melewati konvoi Prancis yang lebih lambat. Ia mencapai Aleksandria pada 28 Juni, tidak menemukan kapal Prancis, lalu berbelok ke utara ke Anatolia dan kembali ke barat ke Sisilia. Kapal-kapal pengintai Prancis tiba di lepas Aleksandria keesokan malamnya.
+
+Setelah mengambil perbekalan di [Siracusa](@nile-syracuse), Nelson berlayar lagi pada 24 Juli dan mendengar di [Coron](@nile-coron) di Morea pada 28 Juli bahwa pasukan Prancis ada di Mesir. Sementara itu Brueys telah melabuhkan 13 kapal garisnya di Teluk Abu Qir, 32 km di timur laut Aleksandria, karena alur masuk pelabuhan terlalu dangkal bagi kapal-kapal yang lebih besar. Kapal-kapalnya kekurangan makanan dan air, dan setiap saat hingga sepertiga pelautnya berada di darat. Mereka menggali sumur dan mengumpulkan perbekalan di bawah penjagaan terhadap serangan orang-orang Badui.
+
+@image nile-brueys-61b9f1
+
+Brueys menyusun kapal-kapalnya dalam satu barisan sepanjang sekitar 2,6 km ke arah tenggara dari Pulau Abu Qir, tempat sebuah benteng kecil dan kapal-kapal meriam melindungi ujung depan barisan. Kapal-kapal itu berjarak sekitar 150 m satu sama lain di sepanjang tepi beting, dengan empat fregat di sisi darat. Pada sore 1 Agustus kapal-kapal pengintai Nelson menemukan kapal-kapal angkut Prancis di Aleksandria, dan pukul 14.00 para pengamat di kapal Zealous melihat armada yang sedang berlabuh. Nelson memerintahkan serangan segera.

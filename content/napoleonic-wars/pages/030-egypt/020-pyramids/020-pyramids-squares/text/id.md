@@ -1,0 +1,7 @@
+Setelah beristirahat sebentar, [Bonaparte](@pyramids-squares-bonaparte) menyusun kelima divisinya masing-masing menjadi persegi panjang berongga, dengan kavaleri dan perbekalan di dalamnya serta meriam di sudut-sudutnya. Mereka maju ke selatan secara bertingkat, sayap kanan di depan dan sayap kiri dilindungi Sungai Nil. Dari kanan ke kiri ada divisi [Desaix](@pyramids-squares-desaix), Reynier, Dugua, Vial, dan Bon. Bonaparte berkuda di dalam formasi segi empat Dugua, dan Desaix mengirim satu detasemen untuk menduduki desa Biktil.
+
+@image pyramids-lejeune-19b81c
+
+[Murad Bey](@pyramids-squares-murad) menyandarkan sayap kanannya pada Sungai Nil di [Embabeh](@pyramids-squares-embabeh), yang dipertahankan infanteri dan artileri di balik kubu-kubu, dan sayap kirinya pada Biktil. Kavaleri Mamluk-nya, sekitar 6.000 penunggang kuda, berdiri di tengah, sementara pasukan [Ibrahim Bey](@pyramids-squares-ibrahim) mengamati dari tepi timur tanpa dapat menyeberang. Rencana Murad adalah menahan pasukan Prancis di sayap-sayapnya yang berkubu dan mematahkan bagian tengah mereka dengan kavaleri.
+
+Sekitar pukul 15.30 Murad mengirim defterdar-nya, Ayyub Bey, bersama sebagian besar pasukan Mamluk melawan formasi-formasi segi empat. Divisi Desaix, Reynier, dan Dugua bertahan di tempat dan menghalau para penunggang kuda dengan tembakan senapan dan peluru kartec. Serbuan terhadap detasemen Desaix di Biktil juga gagal.

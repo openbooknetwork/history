@@ -1,0 +1,5 @@
+Les Français se replient sur la crête de Zuazo, devant [Vitoria](@vitoria-rout-town), couverts par leurs nombreux canons, et la crête tombe quand Gazan refuse de coopérer avec d’Erlon. Les armées de Gazan et de d’Erlon cèdent et s’enfuient, les canonniers abandonnent leurs pièces et s’en vont sur les chevaux de trait, et la route derrière eux est encombrée de chariots et de voitures. Les deux divisions de Reille contiennent Graham assez longtemps pour que des dizaines de milliers de Français s’échappent par la route de Salvatierra.
+
+@image vitoria-auction-732da3
+
+Les alliés perdent environ 5 100 hommes, 3 675 Britanniques, 921 Portugais et 562 Espagnols. Les Français perdent 756 tués, 4 414 blessés et 2 800 prisonniers, avec [151 canons](@vitoria-rout-guns), et laissent derrière eux le convoi avec les bagages de Joseph. Beaucoup de soldats britanniques s’arrêtent pour le piller, plus d’un million de livres de butin, et Wellington écrit que l’armée a « la lie de la terre pour simples soldats ».

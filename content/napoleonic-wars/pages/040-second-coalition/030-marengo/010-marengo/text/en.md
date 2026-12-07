@@ -8,4 +8,4 @@ The French enter [Milan](@marengo-milan) on 2 June and cross the Po to block the
 
 @image marengo-fort-bard-4c2ce3
 
-Expecting Melas to retreat, Bonaparte spreads his army out. Louis Desaix, back from Egypt, takes Boudet’s division of 6,000 men south towards Novi Ligure, and La Poype’s division goes north of the Po. On 13 June Victor drives an Austrian brigade out of the village of Marengo, east of Alessandria, and deploys his two divisions along the Fontanone stream.
+Expecting Melas to retreat, Bonaparte spreads his army out. Louis Desaix, back from Egypt, takes Boudet’s division of 6,000 men south towards Novi, and La Poype’s division goes north of the Po. On 13 June Victor drives an Austrian brigade out of the village of Marengo, east of Alessandria, and deploys his two divisions along the Fontanone stream.

@@ -1,0 +1,11 @@
+En junio de 1808 Napoleón envía columnas volantes contra los focos de la revuelta. El general de división Pierre Dupont de l'Étang marcha al sur con 13 000 hombres, la mayoría tropas de segunda línea, hacia Sevilla y Cádiz, donde una escuadra francesa al mando del almirante Rosily está fondeada en el puerto. A principios de junio fuerza el puente de Alcolea y toma [Córdoba](@bailen-cordoba), que sus tropas saquean durante cuatro días. Con Andalucía alzada a su alrededor, se repliega Guadalquivir arriba hasta Andújar el 16 de junio con unos 500 carros de botín y 1200 enfermos.
+
+El general Vedel lo sigue con la 2.ª División de Dupont, 6000 hombres, 700 jinetes y 12 cañones, toma al asalto el paso de la [Puerta del Rey](@bailen-puerta-del-rey) en Sierra Morena el 26 de junio y se une a él. Órdenes de Madrid indican a Dupont que se detenga y espere refuerzos. Mantiene dos divisiones en Andújar, sitúa a Vedel en Bailén y un puesto avanzado de 1500 hombres al mando del general Liger-Belair en [Mengíbar](@bailen-mengibar). Con las brigadas de los generales Gobert y Lefranc, que llegan el 15 de julio, tiene más de 20 000 hombres a lo largo del río.
+
+El general Francisco Javier Castaños forma el Ejército de Andalucía, unos 30 000 hombres, en cuatro divisiones al mando de Teodoro Reding, el marqués de Coupigny, Félix Jones y Manuel Lapeña. El 15 de julio Castaños, con 14 000 hombres, abre fuego sobre Andújar desde las alturas de Arjonilla. Al día siguiente Reding vadea el Guadalquivir aguas arriba de Mengíbar y expulsa a Liger-Belair. Gobert llega desde Bailén para cerrar la brecha y recibe un tiro en la cabeza, y el general Dufour lleva su brigada de vuelta a Bailén.
+
+@image bailen-castanos-011213
+
+Dupont llama a la división de Vedel a Andújar el 15 de julio y la devuelve a Bailén al día siguiente. Dufour, advertido de que 10 000 españoles marchan sobre los pasos, va al norte, a La Carolina, y Vedel lo sigue el 17 de julio, dejando vacío Bailén. Reding y Coupigny cruzan en Mengíbar y ocupan la ciudad vacía. En la noche del 18 al 19 de julio Dupont sale de Andújar hacia Bailén con sus carros, Reding marcha al oeste contra él, y Vedel da media vuelta desde La Carolina.
+
+@image bailen-monument-23d648

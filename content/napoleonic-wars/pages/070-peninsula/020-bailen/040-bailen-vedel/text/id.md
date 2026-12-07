@@ -1,0 +1,7 @@
+Menjelang tengah hari divisi [Vedel](@bailen-vedel-vedel) turun menyusuri jalan dari Guarromán ke [Bailén](@bailen-vedel-town). Reding memutar divisi Coupigny untuk menghadapinya, dengan satu [batalion Irlandia](@bailen-vedel-knoll) dan dua meriam di sebuah bukit kecil ke arah perbukitan dan resimen reguler Órdenes Militares di biara San Cristóbal. Dua perwira Spanyol di bawah bendera gencatan senjata memberi tahu Vedel bahwa [Dupont](@bailen-vedel-dupont) telah mengusulkan penghentian pertempuran, tetapi Vedel tetap menyerang.
+
+Legiun Cassagne menyerbu bukit kecil itu sementara dragon Jenderal Boussart berkuda memutarinya, dan batalion Irlandia menyerah, sehingga Vedel menguasai bukit itu dan 1.500 tawanan. Kolone Kolonel Roche menyerang San Cristóbal, tempat pasukan reguler di bawah Kolonel Francisco [Soler](@bailen-vedel-soler) bertahan.
+
+@image bailen-surrender-ae8b9d
+
+Dalam perundingan hari-hari berikutnya Dupont setuju menyerahkan pasukan Vedel bersama pasukannya sendiri. Vedel mundur menyusuri jalan raya, tetapi kembali dan meletakkan senjata ketika para komandan Spanyol mengancam orang-orang Prancis yang berada di tangan mereka. Dupont kehilangan sekitar 3.000 orang tewas dan terluka dan 17.000 orang ditawan, sedangkan pihak Spanyol sekitar 1.000 orang tewas dan terluka. Syarat-syarat penyerahan menjanjikan para tawanan dipulangkan ke Prancis, tetapi junta Sevilla tidak menepatinya, dan sebagian besar dari mereka wafat dalam tahanan, banyak di antaranya di Pulau Cabrera.

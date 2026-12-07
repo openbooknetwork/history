@@ -1,0 +1,7 @@
+El hermano del zar, el gran duque [Constantino](@austerlitz-guard-constantine), lanza la Guardia Imperial rusa contra la división de Vandamme cerca del Staré Vinohrady. Un batallón del [4.º de Línea](@austerlitz-guard-4th-line) se rompe y pierde su águila, el único estandarte francés perdido ese día. Napoleón lanza la caballería pesada de su propia Guardia, y como ambos bandos van sumando jinetes, el combate sigue indeciso.
+
+@image austerlitz-guard-eagle-efe529
+
+La división de Drouet, del cuerpo de Bernadotte, se despliega en el flanco del combate y deja que la caballería francesa se reagrupe tras sus líneas, y la artillería a caballo de la Guardia dispara contra la caballería y la infantería rusas. La Guardia rusa se rompe y es perseguida durante unos 400 m. [Kutúzov](@austerlitz-guard-kutuzov) cae gravemente herido, y su yerno Ferdinand von Tiesenhausen muere.
+
+En el norte, la caballería pesada de Liechtenstein ataca a los jinetes ligeros de Kellermann, que se repliegan tras la división de infantería de Caffarelli. Los hombres de Caffarelli detienen las cargas, y [Murat](@austerlitz-guard-murat) lanza las divisiones de coraceros de Nansouty y d'Hautpoul, que ganan la larga refriega. El V Cuerpo de [Lannes](@austerlitz-guard-lannes) expulsa entonces a Bagratión del campo por la carretera de Olmütz. Lannes quiere perseguirlo, pero Murat, que manda esta parte del campo, se opone.

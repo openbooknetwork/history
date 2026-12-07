@@ -1,0 +1,7 @@
+Lúc 18 giờ, Napoleon ra lệnh tấn công khu trung tâm của quân Áo phía sau con suối Russbach, để chọc thủng phòng tuyến trước khi Đại công tước Johann kịp đến. Sau một trận pháo kích từ 19 giờ, [Oudinot](@wagram-eve-oudinot) phái một phần quân đoàn của mình vượt suối đánh vào Baumersdorf, do lữ đoàn của Hardegg thuộc Quân đoàn II của Hohenzollern giữ. Trung đoàn khinh binh 10 và Trung đoàn bộ binh tuyến 57 leo lên sườn dốc bên cạnh ngôi làng đang cháy, nhưng tan vỡ khi Hohenzollern dẫn 500 kị binh của trung đoàn chevau-légers Vincent đánh vào họ.
+
+Xa hơn về phía tây, Jacques [Macdonald](@wagram-eve-macdonald) dẫn các sư đoàn của Pierre Dupas và Jean Maximilien Lamarque leo lên cao nguyên ở Deutsch-Wagram, được khói che khuất. Một phần Quân đoàn I của Bellegarde núng thế, nhưng trong khói, quân Pháp bắn vào đồng minh Sachsen của mình, và một đợt phản công do Karl dẫn đầu, người bị thương nhẹ, đẩy quân tấn công lùi qua con suối Russbach. Vào khoảng 21 giờ, quân Sachsen của [Bernadotte](@wagram-eve-bernadotte) tiến vào Deutsch-Wagram từ phía tây, bắn lẫn vào nhau trong khói và tan vỡ.
+
+[Davout](@wagram-eve-davout) tấn công Markgrafneusiedl từ 21 giờ, Friant và Morand vượt suối ở phía đông còn Gudin và Puthod tiến qua Großhofen, và ông dừng cuộc tấn công lúc 22 giờ. Giao tranh lắng xuống vào khoảng 23 giờ. Karl ra lệnh tấn công trên toàn tuyến lúc 4 giờ sáng, để bao vây cả hai đầu phòng tuyến ngắn hơn của quân Pháp.
+
+@image wagram-roehn-a7d60e

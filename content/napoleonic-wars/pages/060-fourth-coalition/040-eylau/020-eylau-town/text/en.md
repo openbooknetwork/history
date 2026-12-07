@@ -1,4 +1,4 @@
-[Soult’s](@eylau-town-soult) IV Corps and Murat’s cavalry reach the plateau before Eylau at about 2 p.m. on 7 February. [Bagration’s](@eylau-town-bagration) rearguard holds a position about a mile in front of the town and throws back the first French attack, gaining time for Bennigsen’s heavy artillery to pass through Eylau. As Augereau’s corps and the Imperial Guard come up, giving Napoleon about 45,000 men, Bagration falls back in order to the main army.
+[Soult’s](@eylau-town-soult) IV Corps and Murat’s cavalry reach the plateau before Eylau at about 2 p.m. on 7 February. [Bagration’s](@eylau-town-bagration) rearguard holds a position about 1.5 km in front of the town and throws back the first French attack, gaining time for Bennigsen’s heavy artillery to pass through Eylau. As Augereau’s corps and the Imperial Guard come up, giving Napoleon about 45,000 men, Bagration falls back in order to the main army.
 
 @image eylau-town-cemetery-cb391c
 

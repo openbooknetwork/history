@@ -1,0 +1,5 @@
+A 3ª Divisão cai sobre a cabeça da divisão de [Thomières](@salamanca-attack-thomieres) numa linha de duas fileiras. As colunas francesas de início a repelem, mas são desbaratadas por uma carga à baioneta, e Thomières é morto. Vendo cavalaria britânica por perto, Maucune forma sua divisão em quadrados, e a 5ª Divisão de Leith, em linha, a vence num duelo de mosquetaria.
+
+@image salamanca-pakenham-107237
+
+Quando os homens de Maucune recuam, a brigada pesada de [Le Marchant](@salamanca-attack-le-marchant), o 5º de Guardas Dragões e o 3º e o 4º de Dragões, carrega contra eles e rompe oito batalhões, um após o outro. Le Marchant é morto a tiro à frente de um esquadrão. [Marmont](@salamanca-attack-marmont), correndo para o cavalo, é atingido por uma granada britânica que lhe quebra o braço e duas costelas; seu segundo no comando, Bonet, é ferido logo depois, e o exército francês fica sem comandante por um tempo que vai de 20 minutos a mais de uma hora. Mais a leste, a 4ª Divisão de Cole ataca a divisão de Bonet e os portugueses de Pack sobem o [Arapil Grande](@salamanca-attack-greater), e ambos são repelidos com a ajuda de uma bateria de 40 canhões na colina.

@@ -1,0 +1,5 @@
+In der Nacht vom 17. auf den 18. Dezember beginnt [Dugommier](@toulon-mul-dugommier) bei starkem Regen den allgemeinen Sturm. Die Hauptkolonne greift Fort Mulgrave an, während [Lapoype](@toulon-mul-lapoype) die östlichen Verteidigungswerke auf dem Mont Faron angreift. Der Regen macht die Musketen unbrauchbar, und vieles wird mit dem Bajonett ausgefochten. Die ersten republikanischen Truppen, die in die Werke eindringen, werden zurückgeworfen, bevor Verstärkungen die Besatzung überwältigen. [Bonaparte](@toulon-mul-bonaparte) erhält eine Bajonettwunde im Oberschenkel.
+
+@image toulon-reprise-14b696
+
+Die Franzosen besetzen danach l’Éguillette und Balaguier und bringen Geschütze heran, die beide Reeden beschießen können. Lapoypes Truppen nehmen wichtige Stellungen auf dem Mont Faron. Bei einem Kriegsrat an Bord von Hoods Flaggschiff [Victory](@toulon-mul-victory) beschließen die alliierten Befehlshaber am 18. Dezember, dass die Flotte nicht länger im Hafen bleiben kann und dass die Besatzung die Stadt ohne sie nicht halten kann.

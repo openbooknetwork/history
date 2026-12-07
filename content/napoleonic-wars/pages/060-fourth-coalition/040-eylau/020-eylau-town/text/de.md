@@ -1,0 +1,5 @@
+[Soults](@eylau-town-soult) IV. Korps und Murats Reiterei erreichen das Plateau vor Eylau am 7. Februar gegen 14 Uhr. Die Nachhut [Bagrations](@eylau-town-bagration) hält eine Stellung etwa 1,5 km vor der Stadt und wirft den ersten französischen Angriff zurück, sodass Bennigsens schwere Artillerie Zeit gewinnt, Eylau zu durchqueren. Als Augereaus Korps und die Kaiserliche Garde herankommen und Napoleon damit etwa 45 000 Mann hat, weicht Bagration geordnet zum Hauptheer zurück.
+
+@image eylau-town-cemetery-cb391c
+
+Eine zweite Nachhut unter [Barclay de Tolly](@eylau-town-barclay) hält die Stadt selbst. Die Franzosen greifen sie am Abend an, nach Napoleons späterem Bericht auf seinen Befehl, doch andere Zeugnisse deuten auf ein Scharmützel, das außer Kontrolle geriet. Der Kampf in den Straßen und um den Friedhof dauert bis lange nach Einbruch der Dunkelheit und kostet jede Seite etwa 4 000 Mann. Barclay wird in den Arm geschossen, und um 22 Uhr gibt Bennigsen die Stadt auf und nimmt seine Linie ein kurzes Stück zurück. Die meisten Soldaten beider Heere verbringen die eisige Nacht ohne Verpflegung im Freien.

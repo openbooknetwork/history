@@ -1,0 +1,7 @@
+Verso mezzogiorno la divisione di [Vedel](@bailen-vedel-vedel) scende lungo la strada da Guarromán a [Bailén](@bailen-vedel-town). Reding volge la divisione di Coupigny ad affrontarla, con un [battaglione irlandese](@bailen-vedel-knoll) e due cannoni su un’altura verso le colline e il reggimento regolare delle Órdenes Militares al monastero di San Cristóbal. Due ufficiali spagnoli dicono a Vedel, sotto bandiera bianca, che [Dupont](@bailen-vedel-dupont) ha proposto una sospensione delle armi, e Vedel attacca lo stesso.
+
+La legione di Cassagne assale l’altura mentre i dragoni del generale Boussart la aggirano, e il battaglione irlandese si arrende, lasciando a Vedel l’altura e 1.500 prigionieri. La colonna del colonnello Roche attacca San Cristóbal, dove i regolari del colonnello Francisco [Soler](@bailen-vedel-soler) tengono la posizione.
+
+@image bailen-surrender-ae8b9d
+
+Nei negoziati dei giorni seguenti Dupont accetta di consegnare le truppe di Vedel oltre alle proprie. Vedel si ritira lungo la strada maestra, ma torna indietro e depone le armi quando i comandanti spagnoli minacciano i francesi che hanno in mano. Dupont ha perso circa 3.000 uomini tra morti e feriti e 17.000 prigionieri, gli spagnoli circa 1.000 tra morti e feriti. Le condizioni promettono ai prigionieri il ritorno in Francia, ma la giunta di Siviglia non le rispetta, e la maggior parte muore in prigionia, molti sull’isola di Cabrera.

@@ -1,0 +1,5 @@
+[Napoleon](@friedland-ney-napoleon) melihat bahwa sayap kiri Rusia terjepit di sebidang tanah sempit di antara Sungai Alle dan kali penggilingan Posthenen, dengan kota dan jembatan-jembatannya di belakangnya. Ia menempatkan korps [Ney](@friedland-ney-ney) di antara Posthenen dan Hutan [Sortlack](@friedland-ney-sortlack), Lannes di sebelah kirinya di bagian tengah, dan Mortier di Heinrichsdorf di sayap kiri, dengan Korps I Victor dan Garda Kekaisaran sebagai cadangan di belakang Posthenen. Sore hari dihabiskan untuk menyusun pasukan yang berdatangan di bawah lindungan meriam.
+
+@image friedland-ney-meissonier-b9f581
+
+Pukul 17.00, setelah pemboman yang gencar, Ney merebut Hutan Sortlack dan terus mendesak ke arah sungai. Divisi Marchand di sebelah kanannya mendesak sebagian sayap kiri Rusia ke dalam Sungai Alle di Sortlack, sementara divisi Bisson maju di sebelah kirinya. Serbuan kavaleri Rusia ke celah di antara keduanya dihalau dragon Latour-Maubourg, tetapi kavaleri cadangan Bennigsen lalu memukul mundur infanteri Ney dalam kekacauan.

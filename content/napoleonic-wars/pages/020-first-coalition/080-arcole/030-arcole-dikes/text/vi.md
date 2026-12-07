@@ -1,0 +1,5 @@
+Ngày 16 tháng 11, Alvinczi phái Provera với sáu tiểu đoàn từ Belfiore và [Mittrowsky](@arcole-dikes-mittrowsky) với 14 tiểu đoàn từ Arcole xuống phía nam, hẹn gặp nhau ở đầu cầu của quân Pháp lúc rạng đông. Provera đụng phải Massena, tướng [Brabeck](@arcole-dikes-brabeck) tử trận, và quân Áo bị đuổi về Belfiore, mất năm khẩu pháo. Mittrowsky và Augereau đánh qua đánh lại suốt buổi sáng cho đến khi quân Áo lùi về Arcole.
+
+@image arcole-ronco-96cdeb
+
+Mittrowsky đặt bốn tiểu đoàn dưới quyền Đại tá [Sticker](@arcole-dikes-sticker) trên con đê phía tây sông Alpone, bố trí bốn tiểu đoàn dưới quyền [Brigido](@arcole-dikes-brigido) dọc con đê phía đông và dồn số quân còn lại vào Arcole. Các đợt tấn công liên tiếp của Bonaparte vào ngôi làng thất bại suốt cả ngày, và các nỗ lực vượt sông Adige ở [Albaredo](@arcole-dikes-albaredo), nơi lúc này có hai tiểu đoàn Áo canh giữ, và vượt sông Alpone gần cửa sông cũng vậy. Khi trời tối, Massena và Augereau lùi về phía đầu cầu, nhưng các lực lượng mạnh vẫn ở lại bờ sông Adige phía quân Áo.

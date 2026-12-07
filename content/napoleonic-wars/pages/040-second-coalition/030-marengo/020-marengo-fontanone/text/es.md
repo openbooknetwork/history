@@ -1,0 +1,7 @@
+[Melas](@marengo-fontanone-melas) tiene unos 30 000 hombres y 100 cañones frente a 22 000 franceses con 15 cañones. Su ejército cruza el Bormida desde las 6:00 por dos puentes situados en un estrecho meandro del río, y a las 9:00 el ataque está en pleno desarrollo. A la derecha, la vanguardia de Frimont y la división de O'Reilly, unos 4500 hombres, empujan hacia el sur, en dirección a La Stortiglione. En el centro, Melas encabeza a unos 18 000 hombres contra Marengo, mientras [Ott](@marengo-fontanone-ott), con 7500, espera a que se despeje la carretera y luego marcha al nordeste hacia [Castel Ceriolo](@marengo-fontanone-castel-ceriolo).
+
+@image marengo-melas-3b2b20
+
+La división de Gardanne, situada delante del Fontanone, frena durante mucho tiempo el despliegue austríaco antes de replegarse tras el arroyo, donde [Victor](@marengo-fontanone-victor) hace avanzar la división de Chambarlhac. El ataque de [Hadik](@marengo-fontanone-hadik) a través del arroyo queda atrapado entre dos fuegos y fracasa, y Hadik cae herido de muerte. Después ataca la división de Kaim, que queda detenida a las 11:00, mientras en la izquierda francesa la caballería de Kellermann rechaza a los dragones de Pilatti.
+
+Bonaparte, a 5 km de allí, comprende hacia las 10:00 que se trata del ataque principal austríaco. Manda llamar a Desaix y hace avanzar sus reservas. [Lannes](@marengo-fontanone-lannes) se despliega a la derecha de Victor, al norte de Marengo, y hacia las 11:30 la columna de Ott toma Castel Ceriolo.

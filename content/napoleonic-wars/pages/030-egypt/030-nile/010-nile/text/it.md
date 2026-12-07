@@ -1,0 +1,11 @@
+Allarmato dai preparativi francesi a Tolone, l’Ammiragliato ordina al conte di St Vincent, comandante della Mediterranean Fleet davanti al Tago, di mandare una squadra nel Mediterraneo. Il contrammiraglio sir Horatio Nelson salpa con tre vascelli e tre fregate, ma il 21 maggio una burrasca davanti a Tolone disalbera la sua nave ammiraglia, il Vanguard, e disperde le fregate, che non tornano più. Il 7 giugno lo raggiungono altri dieci vascelli al comando del capitano Thomas Troubridge, con l’ordine di trovare e distruggere la flotta francese.
+
+@image nile-nelson-0c392d
+
+Senza fregate per esplorare, Nelson viene a sapere a [Napoli](@nile-naples) che i francesi sono passati diretti a Malta, e il 22 giugno che ne sono ripartiti verso est. Ne conclude che sono diretti in Egitto e fa vela dritto su [Alessandria d’Egitto](@nile-alexandria), superando quella notte al buio il più lento convoglio francese. Raggiunge Alessandria il 28 giugno, non trova navi francesi e volge a nord verso l’Anatolia, poi di nuovo a ovest verso la Sicilia. Le navi esploratrici francesi arrivano davanti ad Alessandria la sera seguente.
+
+Dopo essersi rifornito a [Siracusa](@nile-syracuse), Nelson riparte il 24 luglio e il 28 luglio a [Corone](@nile-coron), nel Peloponneso, viene a sapere che i francesi sono in Egitto. Brueys intanto ha ancorato i suoi 13 vascelli nella rada di Abukir, 32 km a nord-est di Alessandria, perché il canale d’accesso al porto è troppo basso per le navi più grandi. Le sue navi sono a corto di viveri e d’acqua, e in ogni momento fino a un terzo dei marinai si trova a terra, a scavare pozzi e raccogliere rifornimenti sotto scorta contro gli attacchi dei beduini.
+
+@image nile-brueys-61b9f1
+
+Brueys schiera le sue navi su una linea lunga circa 2,6 km, a sud-est dell’isola di Abukir, dove un piccolo forte e alcune cannoniere coprono la testa della linea. Le navi stanno a circa 150 m l’una dall’altra lungo il margine delle secche, con quattro fregate sul lato verso terra. Nel pomeriggio del 1º agosto le navi esploratrici di Nelson trovano i trasporti francesi ad Alessandria, e alle 14:00 le vedette dello Zealous avvistano la flotta all’ancora. Nelson ordina di attaccare subito.

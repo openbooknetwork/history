@@ -1,0 +1,5 @@
+Hacia las 10:00 [Ney](@jena-vierzehnheiligen-ney) llega con la cabeza de su VI Cuerpo y, sin órdenes, ataca por el hueco entre [Lannes](@jena-vierzehnheiligen-lannes) y Augereau y toma [Vierzehnheiligen](@jena-vierzehnheiligen-village). Su ataque llega demasiado lejos. Bajo el intenso fuego de los cañones prusianos, es contraatacado y envuelto por la caballería, y sus batallones forman cuadros para mantener la posición.
+
+@image jena-vierzehnheiligen-detaille-dcc49d
+
+[Napoleón](@jena-vierzehnheiligen-napoleon) envía a Lannes en ayuda de Ney y mantiene lista la Guardia Imperial detrás del centro. Los jefes prusianos no aprovechan su ventaja. Su infantería, entre ella la división de [Grawert](@jena-vierzehnheiligen-grawert), permanece a campo abierto delante de Vierzehnheiligen bajo el fuego de los cañones franceses y de los tiradores de la aldea y sus huertos. Un general prusiano escribe más tarde que la entrada de la aldea es «el escenario del más terrible derramamiento de sangre y matanza».

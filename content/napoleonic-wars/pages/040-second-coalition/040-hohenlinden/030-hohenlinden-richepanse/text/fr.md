@@ -1,0 +1,7 @@
+[Richepanse](@hohenlinden-richepanse-richepanse) prend Maitenbeth et atteint la grand-route derrière [Kollowrat](@hohenlinden-richepanse-kollowrat). Il laisse le 8e de ligne et le 1er chasseurs contenir la cavalerie de Liechtenstein et lance le 48e de ligne vers l’ouest le long de la route, sur les arrières autrichiens. Celui-ci enfonce deux bataillons bavarois commandés par Wrede, et Weyrother est blessé. À 11 h, [Decaen](@hohenlinden-richepanse-decaen) arrive en soutien de Drouet, qui rejoint alors Richepanse sur la route, et Decaen se tourne vers l’est contre Riesch et repousse ses colonnes sur les hauteurs d’Albaching.
+
+Vers midi, Moreau ordonne aux divisions de Grenier et à Grouchy d’attaquer. [Ney](@hohenlinden-richepanse-ney) pivote vers le sud contre Kollowrat et fait 1 000 prisonniers et prend dix canons, et Grouchy attaque de front. Cernée sur trois côtés, la colonne de Kollowrat se disloque dans la fuite, et l’[archiduc Jean](@hohenlinden-richepanse-john) s’échappe sur un cheval rapide. Latour se retire sur Isen, et Kienmayer se replie, Schwarzenberg couvrant la retraite.
+
+@image hohenlinden-schopin-246b8a
+
+Les Autrichiens et les Bavarois perdent environ 4 600 tués et blessés et 8 950 prisonniers, avec 76 canons. Les Français reconnaissent 1 839 pertes, probablement au moins 3 000. Moreau poursuit vers Vienne, et le 25 décembre l’archiduc Charles, qui a remplacé Jean, accepte un armistice à Steyr, les Français étant à 80 km de Vienne.

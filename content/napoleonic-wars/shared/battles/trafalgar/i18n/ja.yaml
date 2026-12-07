@@ -1,0 +1,44 @@
+# ja strings for the battle "trafalgar".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ja
+
+# United Kingdom
+battle.sides.0.name: "イギリス"
+
+# 27 ships of the line, 4 frigates, 1 schooner, 1 cutter
+battle.sides.0.strength: "戦列艦27隻、フリゲート4隻、スクーナー1隻、カッター1隻"
+
+# 458 killed, 1,208 wounded
+battle.sides.0.casualties: "戦死458人、負傷1,208人"
+
+# France and Spain
+battle.sides.1.name: "フランスとスペイン"
+
+# 33 ships of the line, 5 frigates, 2 brigs
+battle.sides.1.strength: "戦列艦33隻、フリゲート5隻、ブリッグ2隻"
+
+# 4,395 killed, 2,541 wounded, 7,000 to 8,000 captured, 17 ships of the line captured and 1 destroyed
+battle.sides.1.casualties: "戦死4,395人、負傷2,541人、捕虜7,000～8,000人、戦列艦17隻が拿捕され1隻が失われる"
+
+# Battle of Trafalgar
+battle.name: "トラファルガーの海戦"
+
+# 21 October 1805
+battle.date: "1805年10月21日"
+
+# British victory
+battle.result: "イギリス軍の勝利"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Horatio Nelson
+battle.sides.0.commanders.0: "ホレーショ・ネルソン"
+
+# Cuthbert Collingwood
+battle.sides.0.commanders.1: "カスバート・コリングウッド"
+
+# Pierre-Charles Villeneuve
+battle.sides.1.commanders.0: "ピエール・ヴィルヌーヴ"
+
+# Federico Gravina
+battle.sides.1.commanders.1: "フェデリコ・グラビーナ"

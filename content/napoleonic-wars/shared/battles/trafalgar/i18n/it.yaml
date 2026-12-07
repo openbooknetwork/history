@@ -1,0 +1,30 @@
+# it strings for the battle "trafalgar".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n it
+
+# United Kingdom
+battle.sides.0.name: "Regno Unito"
+
+# 27 ships of the line, 4 frigates, 1 schooner, 1 cutter
+battle.sides.0.strength: "27 vascelli, 4 fregate, 1 goletta, 1 cutter"
+
+# 458 killed, 1,208 wounded
+battle.sides.0.casualties: "458 morti, 1.208 feriti"
+
+# France and Spain
+battle.sides.1.name: "Francia e Spagna"
+
+# 33 ships of the line, 5 frigates, 2 brigs
+battle.sides.1.strength: "33 vascelli, 5 fregate, 2 brigantini"
+
+# 4,395 killed, 2,541 wounded, 7,000 to 8,000 captured, 17 ships of the line captured and 1 destroyed
+battle.sides.1.casualties: "4.395 morti, 2.541 feriti, da 7.000 a 8.000 catturati, 17 vascelli catturati e 1 distrutto"
+
+# Battle of Trafalgar
+battle.name: "Battaglia di Trafalgar"
+
+# 21 October 1805
+battle.date: "21 ottobre 1805"
+
+# British victory
+battle.result: "Vittoria britannica"

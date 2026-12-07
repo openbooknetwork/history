@@ -1,0 +1,5 @@
+Le plateau de [Rivoli](@rivoli-plat-rivoli) domine la gorge de l’Adige, avec les pentes du Monte Baldo au nord et à l’ouest. La route du Tyrol suit le fleuve et monte sur le plateau par un défilé escarpé au-dessous de Rivoli. Au matin du 14 janvier, [Alvinczy](@rivoli-plat-alvinczi) a réuni trois colonnes entre Caprino, sur sa droite, et la chapelle de [San Marco](@rivoli-plat-san-marco), sur sa gauche. La brigade de [Lusignan](@rivoli-plat-lusignan) contourne par l’ouest, et les colonnes de Quosdanovich et de Vukassovich descendent les routes des deux rives de l’Adige.
+
+@image rivoli-mccabe-81b3da
+
+Avant le jour, [Joubert](@rivoli-plat-joubert) attaque et chasse les Autrichiens de la chapelle de San Marco. À 9 h, les brigades de Koblos et de Lipthay contre-attaquent les Français sur les hauteurs de Trambasore, tandis qu’une colonne du prince de Reuss tente de tourner la droite française par la gorge. Sur la rive est de l’Adige, Vukassovich installe des batteries face au village d’[Osteria](@rivoli-plat-osteria), et leur feu, joint à la pression de Quosdanovich, chasse les Français d’Osteria et les rejette sur le plateau.

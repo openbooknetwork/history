@@ -1,0 +1,7 @@
+[Richepanse](@hohenlinden-richepanse-richepanse) merebut Maitenbeth dan mencapai jalan utama di belakang [Kollowrat](@hohenlinden-richepanse-kollowrat). Ia meninggalkan Infanteri Lini ke-8 dan Chasseur ke-1 untuk menahan kavaleri Liechtenstein dan membelokkan Infanteri Lini ke-48 ke barat menyusuri jalan ke belakang garis Austria. Pasukan itu menggilas dua batalion Bayern di bawah Wrede, dan Weyrother terluka. Pukul 11.00 [Decaen](@hohenlinden-richepanse-decaen) datang membantu Drouet, yang kemudian bergabung dengan Richepanse di jalan. Decaen berbelok ke timur melawan Riesch dan memukul mundur kolone-kolonenya ke dataran tinggi Albaching.
+
+Sekitar tengah hari Moreau memerintahkan divisi-divisi Grenier dan Grouchy menyerang. [Ney](@hohenlinden-richepanse-ney) berbelok ke selatan melawan Kollowrat dan menawan 1.000 orang serta sepuluh meriam, dan Grouchy menyerang dari depan. Terkepung dari tiga sisi, kolone Kollowrat tercerai-berai dalam pelarian, dan [Adipati Agung Johann](@hohenlinden-richepanse-john) lolos dengan kuda yang cepat. Latour mundur ke Isen, dan Kienmayer mundur dengan Schwarzenberg melindungi gerakan mundur itu.
+
+@image hohenlinden-schopin-246b8a
+
+Pasukan Austria dan Bayern kehilangan sekitar 4.600 orang tewas dan terluka serta 8.950 orang ditawan, dengan 76 meriam. Pihak Prancis mengakui 1.839 korban, padahal mungkin sedikitnya 3.000. Moreau mengejar ke arah Wina, dan pada 25 Desember Adipati Agung Karl, yang telah menggantikan Johann, menyetujui gencatan senjata di Steyr ketika pasukan Prancis berada 80 km dari Wina.

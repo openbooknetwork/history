@@ -1,4 +1,4 @@
-17’yi 18 Aralık’a bağlayan gece, sağanak yağmur altında [Dugommier](@toulon-mul-dugommier) genel saldırıyı başlatır. Ana kol Mulgrave Kalesi’ne saldırırken [La Poype](@toulon-mul-lapoype) Faron Dağı’ndaki doğu savunmalarına yüklenir. Yağmur tüfekleri işe yaramaz hale getirir ve çarpışmanın büyük bölümü süngüyle yapılır. Tahkimata ilk giren cumhuriyet askerleri geri atılır, ardından gelen takviyeler garnizonu bastırır. [Bonaparte](@toulon-mul-bonaparte) uyluğundan süngüyle yaralanır.
+17’yi 18 Aralık’a bağlayan gece, sağanak yağmur altında [Dugommier](@toulon-mul-dugommier) genel saldırıyı başlatır. Ana kol Mulgrave Kalesi’ne saldırırken [La Poype](@toulon-mul-lapoype) Faron Dağı’ndaki doğu savunmalarına yüklenir. Yağmur tüfekleri işe yaramaz hâle getirir ve çarpışmanın büyük bölümü süngüyle yapılır. Tahkimata ilk giren cumhuriyet askerleri geri atılır, ardından gelen takviyeler garnizonu bastırır. [Bonapart](@toulon-mul-bonaparte) uyluğundan süngüyle yaralanır.
 
 @image toulon-reprise-14b696
 

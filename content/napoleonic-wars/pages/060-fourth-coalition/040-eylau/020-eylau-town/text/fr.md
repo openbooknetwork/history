@@ -1,0 +1,5 @@
+Le IVe corps de [Soult](@eylau-town-soult) et la cavalerie de Murat atteignent le plateau devant Eylau vers 14 h le 7 février. L’arrière-garde de [Bagration](@eylau-town-bagration) tient une position à environ 1,5 km en avant de la ville et repousse la première attaque française, ce qui donne à l’artillerie lourde de Bennigsen le temps de traverser Eylau. Quand le corps d’Augereau et la Garde impériale arrivent, ce qui donne à Napoléon environ 45 000 hommes, Bagration se replie en bon ordre sur l’armée principale.
+
+@image eylau-town-cemetery-cb391c
+
+Une seconde arrière-garde, sous [Barclay de Tolly](@eylau-town-barclay), tient la ville elle-même. Les Français l’attaquent le soir, sur l’ordre de Napoléon selon le récit qu’il en fait plus tard, bien que d’autres témoignages laissent penser à une escarmouche qui a dégénéré. Le combat dans les rues et autour du cimetière se poursuit longtemps après la tombée de la nuit et coûte à chaque camp environ 4 000 hommes. Barclay est atteint au bras, et à 22 h Bennigsen abandonne la ville et recule un peu sa ligne. La plupart des hommes des deux armées passent la nuit glaciale à la belle étoile, sans nourriture.

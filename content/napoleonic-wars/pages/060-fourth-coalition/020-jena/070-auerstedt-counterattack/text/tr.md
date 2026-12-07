@@ -1,4 +1,4 @@
-Saat 10.30 sularında Orange Prensi’nin tümeni gelir ve kral günün tek kararını vererek tümeni ikiye böler ve yarısını bir kanada, yarısını öbür kanada gönderir. Fransız tarafında [Morand’ın](@auerstedt-counterattack-morand) tümeni yetişir ve Gudin’in sol yanını korumaya gönderilir. [Davout](@auerstedt-counterattack-davout) Prusyalıların bocaladığını görür ve saat 11’de bütün hattına karşı saldırı emri verir.
+Saat 10.30 sularında Orange Prensi’nin tümeni gelir ve kral günün tek kararını vererek tümeni ikiye böler ve yarısını bir kanada, yarısını öbür kanada gönderir. Fransız tarafında [Morand’ın](@auerstedt-counterattack-morand) tümeni yetişir ve Gudin’in sol yanını korumaya gönderilir. [Davout](@auerstedt-counterattack-davout) Prusyalıların bocaladığını görür ve saat 11.00’de bütün hattına karşı saldırı emri verir.
 
 @image auerstedt-counterattack-lonlay-ac9af4
 

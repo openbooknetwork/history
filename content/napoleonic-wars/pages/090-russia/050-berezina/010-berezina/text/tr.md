@@ -2,10 +2,10 @@ Smolensk’te Napolyon’un askerlerinden yalnızca yaklaşık 37.000’i savaş
 
 @image berezina-krasnoi-114ffc
 
-Artçı olan Ney’nin III. Kolordusu Smolensk’ten yaklaşık 3.000 kişi ve altı topla en son çıkar. 18 Kasım’da Krasnoy yakınındaki Losvinka deresinde Miloradoviç’in birliklerine çarpar ve askerlerinin yarısından fazlasını kaybeder. Ney o gece donmuş Dinyeper’i kuzeye doğru geçer, Platov’un Kazakları tarafından kovalanarak 20 Kasım’da [Orşa](@berezina-orsha) yakınında 800 ya da 900 kişiyle Eugène’e katılır.
+Artçı olan Ney’in III. Kolordusu Smolensk’ten yaklaşık 3.000 kişi ve altı topla en son çıkar. 18 Kasım’da Krasnoy yakınındaki Losvinka deresinde Miloradoviç’in birliklerine çarpar ve askerlerinin yarısından fazlasını kaybeder. Ney o gece donmuş Dinyeper’i kuzeye doğru geçer, Platov’un Kazakları tarafından kovalanarak 20 Kasım’da [Orşa](@berezina-orsha) yakınında 800 ya da 900 kişiyle Eugène’e katılır.
 
 @image berezina-yvon-d1ff96
 
-İki Rus ordusu daha yaklaşır. Peter Wittgenstein 30.000 kişiyle Dvina’dan güneye iner, Osmanlılarla yapılan barış sayesinde ordusu serbest kalan Amiral Pavel Çiçagov da 35.000 kişiyle Minsk’ten ilerler ve 21 Kasım’da Berezina üzerindeki [Borisov](@berezina-borisov) kasabasını ve köprüsünü ele geçirir. Fransızların 23 Kasım’da Borisov’u geri alma girişimi başarısız olur ve Ruslar köprüyü yıkar.
+İki Rus ordusu daha yaklaşır. Pyotr Wittgenstein 30.000 kişiyle Dvina’dan güneye iner, Osmanlılarla yapılan barış sayesinde ordusu serbest kalan Amiral Pavel Çiçagov da 35.000 kişiyle Minsk’ten ilerler ve 21 Kasım’da Berezina üzerindeki [Borisov](@berezina-borisov) kasabasını ve köprüsünü ele geçirir. Fransızların 23 Kasım’da Borisov’u geri alma girişimi başarısız olur ve Ruslar köprüyü yıkar.
 
 [Bobr’da](@berezina-bobr) Victor’un ve Oudinot’nun kolorduları Napolyon’a katılır, böylece elinde yaklaşık 49.000 silahlı asker ve 40.000 başıboş asker olur. Bir Fransız süvari tugayı Borisov’un yaklaşık 13 km kuzeyindeki Studyanka’da bir sığ geçit bulur, General Eblé de köprü kurmak için gereken aletleri ve demirci ocaklarını, yok etme emrine rağmen saklamıştır. Oudinot’nun Borisov’un güneyindeki hareketleri Rusların geçişi aşağıda beklemesine yol açar ve Çiçagov ana kuvvetini güneye kaydırır.

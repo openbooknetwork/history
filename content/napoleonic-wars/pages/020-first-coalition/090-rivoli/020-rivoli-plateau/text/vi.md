@@ -1,0 +1,5 @@
+Cao nguyên [Rivoli](@rivoli-plat-rivoli) nằm phía trên hẻm núi sông Adige, phía bắc và phía tây là sườn núi Monte Baldo. Con đường từ Tirol men theo con sông và leo lên cao nguyên qua một hẻm núi dốc bên dưới Rivoli. Sáng ngày 14 tháng 1, [Alvinczi](@rivoli-plat-alvinczi) có ba cánh quân hợp lại giữa Caprino ở bên phải và nhà nguyện [San Marco](@rivoli-plat-san-marco) ở bên trái. Lữ đoàn của [Lusignan](@rivoli-plat-lusignan) hành quân vòng sang phía tây, còn các cánh quân của Quosdanovich và Vukassovich tiến xuống theo các con đường ở hai bờ sông Adige.
+
+@image rivoli-mccabe-81b3da
+
+Trước rạng đông, [Joubert](@rivoli-plat-joubert) tấn công và đánh bật quân Áo khỏi nhà nguyện San Marco. Lúc 9 giờ sáng, các lữ đoàn của Koblos và Lipthay phản công quân Pháp trên các điểm cao Trambasore, trong khi một cánh quân dưới quyền Hoàng thân Reuss tìm cách đánh vòng qua cánh phải quân Pháp qua hẻm núi. Ở bờ đông sông Adige, Vukassovich đặt các khẩu đội pháo đối diện làng [Osteria](@rivoli-plat-osteria), và hoả lực của họ cùng sức ép của Quosdanovich đánh bật quân Pháp khỏi Osteria, đẩy họ lên cao nguyên.

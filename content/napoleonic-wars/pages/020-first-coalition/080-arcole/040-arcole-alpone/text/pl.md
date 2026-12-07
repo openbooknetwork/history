@@ -1,0 +1,7 @@
+W nocy saperzy francuscy spławiają pontony do Alpone i stawiają most blisko ujścia. 17 listopada dywizja Augereau przechodzi na drugą stronę i walczy, idąc na północ wschodnią groblą. Później dołączają do niej batalion i trochę kawalerii z Legnago. Dwie półbrygady Massény pod wodzą generała Jeana Gillesa André [Roberta](@arcole-alp-robert) atakują wzdłuż zachodniej grobli, a Masséna wczesnym popołudniem znów pokonuje Proverę koło Belfiore.
+
+O 15.00 duża kolumna austriacka wyrywa się z [Arcole](@arcole-alp-arcole) i odrzuca oddziały Roberta. Widzą to żołnierze Augereau i także się cofają, a do 16.00 są z powrotem za Alpone. Wtedy Masséna nadchodzi z posiłkami od zachodu, urządza zasadzkę na Austriaków na zachodniej grobli i spycha ich w stronę Arcole. Augereau znów przechodzi strumień i około 17.00 obie dywizje wdzierają się do wsi. Pomaga im porucznik z [25 przewodnikami](@arcole-alp-guides), którzy wjeżdżają na tyły Austriaków, dmąc w trąbki.
+
+@image arcole-thevenin-e1bc6f
+
+Francuzi nacierają na północ w stronę głównej drogi, gdzie powstrzymuje ich brygada [Schübirza](@arcole-alp-schubirz), a dywizja Provery uchodzi na wschód. Francuzi tracą 3500 zabitych i rannych oraz 1300 wziętych do niewoli, a generał Robert zostaje śmiertelnie ranny. Austriacy tracą 2200 zabitych i rannych oraz 4000 ludzi i 11 dział wziętych do niewoli. Tego samego dnia Davidovich wypiera Vaubois spod Rivoli, ale Bonaparte zwraca się przeciw niemu i odpycha go w górę Adygi, a 23 listopada Alvinczi cofa się nad Brentę.

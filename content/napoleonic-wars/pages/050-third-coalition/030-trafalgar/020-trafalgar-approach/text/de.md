@@ -1,0 +1,7 @@
+Im Morgengrauen des 21. Oktober steht die britische Flotte etwa 34 km nordwestlich von Kap Trafalgar, die vereinigte Flotte zwischen ihr und dem Kap. Um 6 Uhr befiehlt [Nelson](@trafalgar-approach-nelson) seinen Schiffen, sich klar zum Gefecht zu machen. Sie bilden zwei Kolonnen, die Luvkolonne unter Nelson auf der HMS Victory im Norden und die Leekolonne unter [Collingwood](@trafalgar-approach-collingwood) auf der HMS Royal Sovereign im Süden. Mit dem Wind im Rücken setzen sie alle Segel, doch bei der leichten Brise dauert die Annäherung Stunden.
+
+@image trafalgar-approach-pocock-5e241a
+
+Um 8 Uhr befiehlt [Villeneuve](@trafalgar-approach-villeneuve) der Flotte, gemeinsam zu halsen und nach Cádiz zurückzukehren. Die Wende kehrt seine Linie um, sodass nun die Nachhutdivision [Dumanoirs](@trafalgar-approach-dumanoir) führt, und bei dem leichten, drehenden Wind brauchen die unerfahrenen Besatzungen dafür fast anderthalb Stunden. Die vereinigte Flotte liegt am Ende in einem unregelmäßigen, etwa 8 km langen Halbmond mit Kurs nach Norden, die langsameren Schiffe in Lee, näher an der Küste.
+
+Nelson hat 27 Linienschiffe mit etwa 17 000 Mann und 2 148 Kanonen. Villeneuve hat 33, 18 französische und 15 spanische, mit rund 30 000 Mann und etwa 2 600 Kanonen, darunter die Santísima Trinidad mit 130 Kanonen. Um 11:45 Uhr setzt die Victory Nelsons Signal „England expects that every man will do his duty“, England erwartet, dass jeder Mann seine Pflicht tut.

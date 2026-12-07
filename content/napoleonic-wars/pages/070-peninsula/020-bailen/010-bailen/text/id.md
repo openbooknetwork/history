@@ -1,0 +1,11 @@
+Pada Juni 1808 Napoleon mengirim kolone-kolone bergerak cepat untuk menghadapi pusat-pusat pemberontakan. Jenderal Divisi Pierre Dupont de l’Étang berbaris ke selatan dengan 13.000 orang, sebagian besar pasukan lapis kedua, ke arah Sevilla dan Cádiz, tempat sebuah skuadron Prancis di bawah Laksamana Rosily berlabuh. Pada awal Juni ia menerobos jembatan di Alcolea dan merebut [Córdoba](@bailen-cordoba), yang dijarah pasukannya selama empat hari. Dengan Andalusia bangkit di sekelilingnya, ia mundur ke hulu Sungai Guadalquivir ke Andújar pada 16 Juni dengan sekitar 500 gerobak barang jarahan dan 1.200 orang sakit.
+
+Jenderal Vedel menyusul dengan Divisi ke-2 Dupont, 6.000 orang, 700 kavaleri, dan 12 meriam, menyerbu celah [Puerta del Rey](@bailen-puerta-del-rey) di Sierra Morena pada 26 Juni, dan bergabung dengannya. Perintah dari Madrid menyuruh Dupont berhenti dan menunggu bala bantuan. Ia menahan dua divisi di Andújar, menempatkan Vedel di Bailén, dan menempatkan pos depan berkekuatan 1.500 orang di bawah Jenderal Liger-Belair di [Mengíbar](@bailen-mengibar). Bersama brigade Jenderal Gobert dan Lefranc, yang tiba pada 15 Juli, ia memiliki lebih dari 20.000 orang di sepanjang sungai.
+
+Jenderal Francisco Javier Castaños membentuk Tentara Andalusia, sekitar 30.000 orang, dalam empat divisi di bawah Theodor von Reding, Markis Coupigny, Félix Jones, dan Manuel Lapeña. Pada 15 Juli Castaños dengan 14.000 orang menembaki Andújar dari dataran tinggi Arjonilla. Keesokan harinya Reding mengarungi Sungai Guadalquivir di hulu Mengíbar dan mengusir Liger-Belair. Gobert datang dari Bailén untuk menutup celah itu dan tertembak di kepala, dan Jenderal Dufour membawa brigadenya kembali ke Bailén.
+
+@image bailen-castanos-011213
+
+Dupont memanggil divisi Vedel ke Andújar pada 15 Juli dan mengirimnya kembali ke Bailén keesokan harinya. Dufour, yang diperingatkan bahwa 10.000 tentara Spanyol sedang berbaris menuju celah-celah gunung, bergerak ke utara ke La Carolina, dan Vedel menyusulnya pada 17 Juli, sehingga Bailén kosong. Reding dan Coupigny menyeberang di Mengíbar dan menduduki kota yang kosong itu. Pada malam 18–19 Juli Dupont meninggalkan Andújar menuju Bailén bersama gerobak-gerobaknya, Reding berbaris ke barat melawannya, dan Vedel berbalik dari La Carolina.
+
+@image bailen-monument-23d648

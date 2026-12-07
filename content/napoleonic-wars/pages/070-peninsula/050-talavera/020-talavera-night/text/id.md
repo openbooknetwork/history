@@ -1,0 +1,5 @@
+Pada 27 Juli Wellesley mengirim Divisi ke-3 Mackenzie dan kavaleri Anson maju untuk melindungi gerakan mundur Cuesta ke dalam posisi. Pasukan Prancis menyeberangi Sungai Alberche pada pertengahan sore, dan ketika kavaleri Anson keliru mundur, mereka menyergap brigade Donkin dan menimbulkan lebih dari 400 korban. Pada sore hari dragon Prancis berkuda mendekati barisan Spanyol, yang melepaskan tembakan serentak ke arah mereka di luar jangkauan, dan empat [batalion Spanyol](@talavera-night-panic) membuang senjata dan melarikan diri, hampir 2.000 orang menurut kisah Wellesley.
+
+@image talavera-victor-06d671
+
+Malam itu Victor mengirim divisi Ruffin untuk merebut [Medellín](@talavera-night-medellin) secara mendadak. Dua dari tiga resimennya tersesat dalam gelap, tetapi [Infanteri Ringan ke-9](@talavera-night-ninth) mengalahkan brigade Löw dari King’s German Legion dan mencapai puncak. Jenderal [Hill](@talavera-night-hill) mengirim brigade Richard Stewart mendaki bukit itu dan mengusir pasukan Prancis. Pihak Britania kehilangan sekitar 800 orang pada 27 Juli.

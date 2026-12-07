@@ -1,0 +1,7 @@
+Zehn Minuten nach der Explosion eröffnet die Franklin wieder das Feuer, doch sie wird bald entmastet und ergibt sich Swiftsure und Defence. Die Tonnant kämpft bis 3 Uhr gegen die Majestic. Die französische Nachhut unter Konteradmiral Pierre de [Villeneuve](@nile-morning-villeneuve) liegt windabwärts vom Kampf und hat nur aus der Ferne gefeuert. Im Morgengrauen des 2. August tauscht sie Schüsse mit Alexander und Majestic, zu denen dann Goliath und Theseus stoßen, und die Besatzung der Fregatte [Artémise](@nile-morning-artemise) streicht die Flagge, setzt das Schiff in Brand und verlässt es.
+
+@image nile-tonnant-ffb0b5
+
+[Heureux und Mercure](@nile-morning-heureux) sind auf die Untiefe getrieben und ergeben sich binnen Minuten. Um 11 Uhr führt Villeneuve Guillaume Tell und Généreux mit den Fregatten Justice und Diane auf die offene See hinaus, und nur die [Zealous](@nile-morning-zealous) folgt ihnen. Die Tonnant wird auf Strand gesetzt und ergibt sich am 3. August, und die Besatzung der aufgelaufenen [Timoléon](@nile-morning-timoleon) setzt ihr Schiff in Brand und flieht an Land.
+
+Von den 13 französischen Linienschiffen werden 9 genommen und 2 zerstört. Die Briten haben 218 Tote und etwa 677 Verwundete. Die französischen Verluste werden auf 2 000 bis 5 000 Tote und Verwundete geschätzt, etwa die Hälfte der Toten auf der Orient, und 3 000 bis 3 900 Mann geraten in Gefangenschaft. Das Heer in Ägypten ist von Frankreich abgeschnitten.

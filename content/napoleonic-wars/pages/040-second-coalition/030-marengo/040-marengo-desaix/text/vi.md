@@ -1,0 +1,7 @@
+Không lâu trước 17 giờ, [Desaix](@marengo-desaix-desaix) đến gặp Bonaparte ở phía bắc Cascina Grossa cùng tin báo rằng sư đoàn của Boudet, 6.000 người và 9 khẩu pháo, đang ở ngay phía sau. Sư đoàn dàn quân trước [San Giuliano](@marengo-desaix-san-giuliano), với Trung đoàn bộ binh nhẹ 9 ở mép ruộng nho, trong khi Monnier và Lannes chỉnh đốn lại đội hình ở phía bắc. [Marmont](@marengo-desaix-marmont) tập trung số pháo còn lại của Pháp bắn vào đầu cánh quân Áo.
+
+Sư đoàn của Boudet đánh lui lữ đoàn đi đầu của Saint-Julien, và [Zach](@marengo-desaix-zach) đưa lính phóng lựu của Lattermann lên. Khi pháo của Marmont bắn đạn chùm ở cự li gần và một xe đạn dược của Áo phát nổ, [Kellermann](@marengo-desaix-kellermann) cùng khoảng 400 kị binh nặng đánh vào sườn đội lính phóng lựu, và họ tan vỡ. Desaix trúng đạn ngã ngựa trong đợt tấn công, còn Zach bị bắt làm tù binh cùng ít nhất 2.000 người.
+
+@image marengo-broc-cec6ca
+
+Kellermann và Murat đánh tan long kị binh Liechtenstein, và cơn hoảng loạn lan sang bộ binh Áo, khiến họ tràn về phía sông Bormida. O’Reilly và Frimont giữ làng Marengo cho đến khi trời tối, và Ott mở đường máu về đầu cầu. Quân Áo mất khoảng 6.500 người chết và bị thương và gần 8.000 tù binh, quân Pháp mất khoảng 4.700 người chết và bị thương và 900 người mất tích hoặc bị bắt. Ngày 15 tháng 6, trong Hiệp định Alessandria, Melas đồng ý rút khỏi phần nước Ý ở phía tây sông Ticino.

@@ -1,0 +1,7 @@
+[Moreau](@hohenlinden-forest-moreau) có khoảng 56.000 người, chống lại khoảng 64.000 quân Áo và Bayern. Quân Áo xuất phát lúc rạng đông, chia làm bốn cánh, đi trong tuyết qua khu rừng. Từ bắc xuống nam là Kienmayer với 16.000 người, Latour với 10.800 người, Kollowrat với 20.000 người trên con đường chính từ Haag, có [Đại công tước Johann](@hohenlinden-forest-john) đi cùng, và [Riesch](@hohenlinden-forest-riesch) với 13.300 người trên các lối mòn ở phía nam.
+
+Trên con đường lát đá, Kollowrat đi nhanh nhất, và lúc 7 giờ đội tiền quân của ông chạm trán Trung đoàn bộ binh tuyến 108 của [Grouchy](@hohenlinden-forest-grouchy) trong rừng. Khi quân Áo ra khỏi rừng cây, Grouchy phản công bằng bộ binh và kị binh, chiếm năm khẩu pháo và đánh lui họ, và Kollowrat dừng lại chờ các cánh quân hai bên sườn. Ở phía bắc, sư đoàn của Schwarzenberg thuộc cánh quân của Kienmayer tấn công Bastoul và Ney, và các xóm nhỏ từ Tading đến Kronacker đổi chủ nhiều lần.
+
+Latour và Riesch tụt lại rất xa trên các lối mòn trong rừng, và Riesch đến Albaching mãi lúc 9 giờ 30 phút. Trong khi đó sư đoàn của [Richepanse](@hohenlinden-forest-richepanse) hành quân về phía đông bắc từ Ebersberg, cắt ngang mặt trận của Riesch. Gần St. Christoph, hai tiểu đoàn lính phóng lựu do Kollowrat phái đi cắt cánh quân của ông làm đôi, và Richepanse để lại lữ đoàn của Drouet đánh nhau với họ còn mình tiếp tục lên phía bắc cùng lữ đoàn đi đầu.
+
+@image hohenlinden-richepanse-march-e603ab

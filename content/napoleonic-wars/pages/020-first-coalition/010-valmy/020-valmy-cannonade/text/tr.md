@@ -2,4 +2,4 @@
 
 @image valmy-windmill-627be4
 
-Prusyalılar ormandan çıkıp [La Lune hanının](@valmy-cannon-lalune) çevresindeki tepelere yerleşir, sırtları Paris’e dönüktür. [Brunswick’in](@valmy-cannon-brunswick) orada yaklaşık 34.000 askeri ve 54 topu, Kellermann’ın ise yaklaşık 36.000 askeri ve 40 topu vardır. Sis ve yağmur başta Fransız atışlarını bozar, ama La Lune hanının yakınındaki bir batarya Prusya süvarisini durdurur. Ardından uzak mesafeden bir topçu düellosu başlar ve Fransız bataryaları üstün gelir.
+Prusyalılar ormandan çıkıp La Lune hanının çevresindeki tepelere yerleşir, sırtları Paris’e dönüktür. [Brunswick’in](@valmy-cannon-brunswick) orada yaklaşık 34.000 askeri ve 54 topu, Kellermann’ın ise yaklaşık 36.000 askeri ve 40 topu vardır. Sis ve yağmur başta Fransız atışlarını bozar, ama La Lune hanının yakınındaki bir batarya Prusya süvarisini durdurur. Ardından uzak mesafeden bir topçu düellosu başlar ve Fransız bataryaları üstün gelir.

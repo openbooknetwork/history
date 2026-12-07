@@ -1,0 +1,5 @@
+[Napoléon](@friedland-ney-napoleon) voit que la gauche russe est resserrée sur une étroite langue de terre entre l’Alle et le ruisseau du moulin de Posthenen, avec la ville et ses ponts dans son dos. Il place le corps de [Ney](@friedland-ney-ney) entre Posthenen et le bois de [Sortlack](@friedland-ney-sortlack), Lannes à sa gauche au centre et Mortier à Heinrichsdorf à gauche, avec le Ier corps de Victor et la Garde impériale en réserve derrière Posthenen. L’après-midi passe à former les troupes qui arrivent, sous la protection des canons.
+
+@image friedland-ney-meissonier-b9f581
+
+À 17 h, après un violent bombardement, Ney enlève le bois de Sortlack et pousse vers la rivière. La division Marchand, sur sa droite, rejette une partie de la gauche russe dans l’Alle à Sortlack, tandis que la division Bisson avance sur sa gauche. Une charge de cavalerie russe dans l’intervalle qui les sépare est repoussée par les dragons de Latour-Maubourg, mais la cavalerie de réserve de Bennigsen rejette ensuite l’infanterie de Ney en désordre.

@@ -1,0 +1,7 @@
+Pada pagi 8 Februari kedua pasukan berhadapan di dua punggung bukit yang sejajar di tengah salju yang turun, 67.000 tentara Rusia dengan 400 meriam melawan 49.000 tentara Prancis dengan 300 meriam. Bennigsen membuka pertempuran dengan artilerinya, dan meriam-meriam Prancis membalas. Pasukan Rusia menyerang sayap kiri Prancis di bukit kecil berkincir angin di samping Eylau, sementara Korps III [Davout](@eylau-augereau-davout) mulai tiba dari selatan melawan sayap kiri Rusia.
+
+@image eylau-augereau-bennigsen-45bbee
+
+Untuk menahan bagian tengah Rusia dan membantu Davout, [Napoleon](@eylau-augereau-napoleon) mengirim Korps VII [Augereau](@eylau-augereau-augereau) dan divisi Saint-Hilaire dari korps Soult maju. Augereau sedang sakit dan harus dibantu naik ke kudanya. Badai salju bertiup saat mereka berangkat. Kolone-kolone Augereau tersesat dan bergeser ke kiri, dan mereka menghantam barisan Rusia tepat di depan sebuah baterai berisi [70 meriam](@eylau-augereau-battery), sambil ditembaki pula oleh artileri mereka sendiri. Korps itu kehilangan 929 orang tewas dan 4.271 orang terluka, dan Infanteri Lini ke-14, yang tidak dapat mundur, bertempur di tempatnya sampai hancur.
+
+Pasukan Rusia melancarkan serangan balik ke bagian tengah Prancis yang sudah porak-poranda. Sebuah kolone berisi sekitar 5.000 infanteri Rusia mencapai tepi Eylau, tempat Napoleon memimpin pertempuran dari menara gereja. Kolone itu dihentikan oleh batalion-batalion Garda dan kavaleri yang menyerang bagian belakangnya.

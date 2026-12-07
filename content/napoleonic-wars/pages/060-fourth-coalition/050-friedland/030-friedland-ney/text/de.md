@@ -1,0 +1,5 @@
+[Napoleon](@friedland-ney-napoleon) sieht, dass der russische linke Flügel auf einer schmalen Landzunge zwischen der Alle und dem Mühlenbach von Posthenen eingeengt ist, mit der Stadt und ihren Brücken im Rücken. Er stellt das Korps [Neys](@friedland-ney-ney) zwischen Posthenen und dem Gehölz von [Sortlack](@friedland-ney-sortlack) auf, Lannes links davon im Zentrum und Mortier bei Heinrichsdorf auf dem linken Flügel, mit Victors I. Korps und der Kaiserlichen Garde in Reserve hinter Posthenen. Der Nachmittag vergeht damit, die eintreffenden Truppen im Schutz der Geschütze aufzustellen.
+
+@image friedland-ney-meissonier-b9f581
+
+Um 17 Uhr nimmt Ney nach schwerer Beschießung das Sortlacker Gehölz und drängt weiter zum Fluss. Marchands Division auf seinem rechten Flügel treibt bei Sortlack einen Teil des russischen linken Flügels in die Alle, während Bissons Division auf seinem linken Flügel vorrückt. Ein russischer Reiterangriff in die Lücke zwischen ihnen wird von Latour-Maubourgs Dragonern abgewehrt, doch dann treibt Bennigsens Reservekavallerie Neys Infanterie in Unordnung zurück.

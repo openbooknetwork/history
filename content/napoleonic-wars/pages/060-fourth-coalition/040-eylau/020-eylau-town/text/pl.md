@@ -1,0 +1,5 @@
+IV Korpus [Soulta](@eylau-town-soult) i kawaleria Murata docierają na płaskowyż przed Iławą Pruską 7 lutego około 14.00. Straż tylna [Bagrationa](@eylau-town-bagration) zajmuje pozycję około 1,5 km przed miastem i odrzuca pierwszy atak francuski, zyskując czas, by ciężka artyleria Bennigsena przeszła przez Iławę Pruską. Gdy nadchodzą korpus Augereau i Gwardia Cesarska, a Napoleon ma już około 45 000 ludzi, Bagration w porządku cofa się do głównej armii.
+
+@image eylau-town-cemetery-cb391c
+
+Drugiej straży tylnej, pod wodzą [Barclaya de Tolly](@eylau-town-barclay), przypada obrona samego miasta. Francuzi atakują je wieczorem, według późniejszej relacji Napoleona na jego rozkaz, choć inne świadectwa wskazują na potyczkę, która wymknęła się spod kontroli. Walka na ulicach i wokół cmentarza przykościelnego trwa długo po zmroku i kosztuje każdą stronę około 4000 ludzi. Barclay zostaje postrzelony w ramię, a o 22.00 Bennigsen oddaje miasto i cofa swoją linię nieco do tyłu. Większość żołnierzy obu armii spędza mroźną noc pod gołym niebem bez jedzenia.

@@ -1,0 +1,7 @@
+Alle 18 Napoleone ordina un attacco contro il centro austriaco dietro il Russbach, per spezzare la linea prima che possa arrivare l’arciduca Giovanni. Dopo un bombardamento cominciato alle 19, [Oudinot](@wagram-eve-oudinot) manda parte del suo corpo oltre il torrente contro Baumersdorf, tenuta dalla brigata di Hardegg del II Corpo di Hohenzollern. Il 10º leggero e il 57º di linea salgono il pendio accanto al villaggio in fiamme, ma cedono quando Hohenzollern guida contro di loro 500 cavalieri dei cavalleggeri Vincent.
+
+Più a ovest [Macdonald](@wagram-eve-macdonald) guida le divisioni di Pierre-Louis Dupas e di Jean Maximilien Lamarque su per l’altopiano a Deutsch-Wagram, nascoste dal fumo. Parte del I Corpo di Bellegarde cede, ma nel fumo truppe francesi sparano sui loro alleati sassoni, e un contrattacco guidato da Carlo, ferito lievemente, ricaccia gli attaccanti oltre il Russbach. Verso le 21 i sassoni di [Bernadotte](@wagram-eve-bernadotte) entrano a Deutsch-Wagram da ovest, nel fumo si sparano a vicenda e cedono.
+
+[Davout](@wagram-eve-davout) attacca Markgrafneusiedl dalle 21, con Friant e Morand che attraversano il torrente a est e Gudin e Puthod che avanzano attraverso Großhofen, e alle 22 sospende l’attacco. Il combattimento si spegne verso le 23. Carlo ordina un attacco lungo tutta la linea per le 4, per avvolgere entrambe le estremità della linea francese, più corta.
+
+@image wagram-roehn-a7d60e

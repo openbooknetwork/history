@@ -41,7 +41,7 @@ writePlan(`${G}/010-talavera`, {
   routes: {
     'wellesley-porto-1809': { name: 'Wellesley marches from Lisbon by Coimbra to Porto, May 1809', color: 'britain',
       path: [[-9.14, 38.72], [-8.68, 39.24], [-8.81, 39.74], [-8.42, 40.2], [-8.58, 41.03], [-8.6, 41.13]] },
-    'soult-porto-1809': { name: 'Soult escapes from Porto to Ourense, May 1809', color: 'france', style: 'dashed',
+    'soult-porto-1809': { name: 'Soult escapes from Porto to Orense, May 1809', color: 'france', style: 'dashed',
       path: [[-8.61, 41.15], [-8.5, 41.19], [-8.29, 41.44], [-8.0, 41.6], [-7.79, 41.82], [-7.86, 42.34]] },
     'wellesley-tagus-1809': { name: 'Wellesley marches up the Tagus, June to July 1809', color: 'britain',
       path: [[-8.42, 40.2], [-8.2, 39.46], [-7.49, 39.82], [-6.7, 40.0], [-6.09, 40.03], [-5.67, 39.85], [-5.18, 39.92], [-4.83, 39.97]] },
@@ -52,7 +52,7 @@ writePlan(`${G}/010-talavera`, {
   },
   markers: {
     'talavera-porto': { lnglat: [-8.61, 41.15], icon: 'swords', color: 'britain', label: 'Porto', note: 'Wellesley crosses the Douro, 12 May' },
-    'talavera-ourense': { lnglat: [-7.86, 42.34], icon: 'flag', color: 'france', label: 'Ourense', note: 'Soult arrives without guns or baggage' },
+    'talavera-ourense': { lnglat: [-7.86, 42.34], icon: 'flag', color: 'france', label: 'Orense', note: 'Soult arrives without guns or baggage' },
     'talavera-madrid': { lnglat: [-3.7, 40.42], icon: 'crown', color: 'france', label: 'Madrid', note: 'King Joseph’s capital' },
   },
 });

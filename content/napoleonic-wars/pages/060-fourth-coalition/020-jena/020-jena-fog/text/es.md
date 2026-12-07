@@ -1,0 +1,5 @@
+Hacia las 6:00, en medio de una niebla espesa, el cuerpo de [Lannes](@jena-fog-lannes) avanza desde el Landgrafenberg con la división de Suchet a la derecha y la de Gazan a la izquierda. Expulsan a la vanguardia de [Tauentzien](@jena-fog-tauentzien) de Closewitz y Cospeda y la hacen retroceder por la meseta hacia Vierzehnheiligen. [Napoleón](@jena-fog-napoleon) mantiene la Guardia Imperial en la cima, detrás de ellos.
+
+@image jena-fog-meissonier-30522b
+
+Los flancos franceses llegan uno tras otro. A la derecha, la división de [Saint-Hilaire](@jena-fog-soult), del IV Cuerpo de Soult, sube desde el valle del Saale, ataca la izquierda prusiana y la aísla del resto del ejército de [Hohenlohe](@jena-fog-hohenlohe). A la izquierda, el VII Cuerpo de [Augereau](@jena-fog-augereau) sube por el Mühltal desde Jena hacia Isserstedt. Hohenlohe, que ha calculado mal la fuerza y la dirección del ataque, saca sus divisiones de los campamentos para formar una línea delante de Vierzehnheiligen, con los sajones a su derecha.

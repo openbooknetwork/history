@@ -1,0 +1,7 @@
+Per il quarto soccorso di [Mantova](@rivoli-mantua) Alvinczy raduna 28.000 uomini a nord, per scendere lungo l’Adige e attraverso le montagne a est del Lago di Garda in cinque colonne. Due forze minori avanzano da est: Bajalics con 6.200 uomini da Bassano verso [Verona](@rivoli-verona), e Provera con 9.000 uomini e un equipaggio da ponte da Padova, per attraversare l’Adige vicino a [Legnago](@rivoli-legnago) e marciare su Mantova.
+
+Bonaparte ha la divisione di Joubert, 10.300 uomini, vicino a Rivoli, quella di Massena, 9.000, a Verona, quella di Augereau, 9.000, dietro l’Adige vicino a Legnago, quella di Rey, 4.000, a ovest del Lago di Garda, e quella di Sérurier, 10.000, che blocca Mantova. La brigata di Victor, 2.000 uomini, e tre piccole brigate di cavalleria sono in riserva. Provera parte il 7 gennaio 1797 e Bajalics il giorno dopo, e il 10 gennaio minacciano Legnago e Verona.
+
+Alvinczy attacca Joubert il 12 gennaio, e Joubert lo respinge. Nel pomeriggio del 13 gennaio Bonaparte capisce che l’attacco principale viene da nord e ordina a Massena, Rey e Victor di marciare su Rivoli. Lui stesso raggiunge l’altopiano alle 2 di notte del 14 gennaio, dove Joubert, con Berthier al suo fianco, tiene una linea sulle alture di Trambasore a nord del villaggio. Quella notte Provera attraversa l’Adige ad [Angiari](@rivoli-angiari), a monte di Legnago, e marcia su Mantova.
+
+@image rivoli-versailles-6d5cdf

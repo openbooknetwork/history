@@ -1,0 +1,5 @@
+Il 27 luglio Wellesley manda avanti la 3ª divisione di Mackenzie e la cavalleria di Anson a coprire la ritirata di Cuesta nella posizione. I francesi attraversano l’Alberche a metà pomeriggio, e quando la cavalleria di Anson ripiega per errore sorprendono la brigata di Donkin e le infliggono più di 400 perdite. La sera dragoni francesi si avvicinano alla linea spagnola, che spara loro una scarica fuori tiro, e quattro [battaglioni spagnoli](@talavera-night-panic) gettano le armi e fuggono, quasi 2.000 uomini secondo il resoconto di Wellesley.
+
+@image talavera-victor-06d671
+
+Quella notte Victor manda la divisione di Ruffin a prendere di sorpresa il [Medellín](@talavera-night-medellin). Due dei suoi tre reggimenti perdono la strada nel buio, ma il [9º leggero](@talavera-night-ninth) mette in rotta la brigata di Löw della King’s German Legion e raggiunge la cima. Il generale [Hill](@talavera-night-hill) manda su per la collina la brigata di Richard Stewart e caccia i francesi. Il 27 luglio i britannici perdono circa 800 uomini.

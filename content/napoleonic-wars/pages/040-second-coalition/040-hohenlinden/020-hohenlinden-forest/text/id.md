@@ -1,0 +1,7 @@
+[Moreau](@hohenlinden-forest-moreau) memiliki sekitar 56.000 orang melawan sekitar 64.000 tentara Austria dan Bayern. Pasukan Austria berbaris saat fajar dalam empat kolone, di tengah salju, menembus hutan. Dari utara ke selatan ada Kienmayer dengan 16.000 orang, Latour dengan 10.800 orang, Kollowrat dengan 20.000 orang di jalan utama dari Haag, dengan [Adipati Agung Johann](@hohenlinden-forest-john) berkuda bersamanya, dan [Riesch](@hohenlinden-forest-riesch) dengan 13.300 orang di jalan-jalan setapak di selatan.
+
+Di jalan yang diperkeras, Kollowrat bergerak paling cepat, dan pukul 07.00 barisan depannya bertemu Infanteri Lini ke-108 [Grouchy](@hohenlinden-forest-grouchy) di hutan. Ketika pasukan Austria keluar dari pepohonan, Grouchy melancarkan serangan balik dengan infanteri dan kavaleri, merebut lima meriam, dan memukul mundur mereka. Kollowrat berhenti untuk menunggu kolone-kolone di sayapnya. Di utara, divisi Schwarzenberg dari kolone Kienmayer menyerang Bastoul dan Ney, dan dusun-dusun dari Tading hingga Kronacker berpindah tangan beberapa kali.
+
+Latour dan Riesch tertinggal jauh di jalan-jalan setapak hutan, dan Riesch baru tiba di Albaching pukul 09.30. Sementara itu divisi [Richepanse](@hohenlinden-forest-richepanse) berbaris ke timur laut dari Ebersberg melintasi depan pasukan Riesch. Dekat St. Christoph dua batalion grenadir yang dikirim Kollowrat memotong kolonenya menjadi dua. Richepanse meninggalkan brigade Drouet untuk melawan mereka dan terus ke utara dengan brigade terdepannya.
+
+@image hohenlinden-richepanse-march-e603ab

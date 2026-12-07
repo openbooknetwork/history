@@ -1,4 +1,4 @@
-On 14 July 1799 an Anglo-Ottoman fleet lands an Ottoman army under Mustafa Pasha at Abukir, which takes the castle and entrenches across the peninsula in two lines. Bonaparte gathers about 10,000 men at Damanhur and attacks on 25 July. Lanusse breaks the unfinished first line, and when the Ottomans leave the second to behead the French dead, Murat charges through a gap and captures Mustafa Pasha in his tent. Thousands of Ottoman soldiers drown trying to swim to the ships, and the garrison of the castle surrenders on 2 August.
+On 14 July 1799 an Anglo-Ottoman fleet lands an Ottoman army under Mustafa Pasha at Abukir, and the army takes the castle and entrenches across the peninsula in two lines. Bonaparte gathers about 10,000 men at Damanhur and attacks on 25 July. Lanusse breaks the unfinished first line, and when the Ottomans leave the second to behead the French dead, Murat charges through a gap and captures Mustafa Pasha in his tent. Thousands of Ottoman soldiers drown trying to swim to the ships, and the garrison of the castle surrenders on 2 August.
 
 @image egypt-end-aboukir-5d5d83
 

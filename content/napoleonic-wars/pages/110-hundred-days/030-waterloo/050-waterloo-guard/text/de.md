@@ -1,0 +1,9 @@
+[Napoleon](@waterloo-18-napoleon-leaves) schickt alle acht Bataillone der Jungen Garde Lobau zu Hilfe. Sie nehmen Plancenoit und verlieren es wieder, und zwei Bataillone der Alten Garde nehmen es mit dem Bajonett zurück. Auf dem verbündeten linken Flügel trifft gegen 18 Uhr Zietens preußisches I. Korps ein, und der preußische Verbindungsoffizier Müffling überredet ihn, direkt zu Wellingtons Unterstützung zu marschieren. Seine Truppen nehmen Papelotte und La Haie zurück und treiben Duruttes Division zurück, und Wellington kann Reiterei von seinem linken Flügel in sein geschwächtes Zentrum verlegen.
+
+@image waterloo-plancenoit-2e613c
+
+Gegen 19:30 Uhr setzt Napoleon seine letzte Reserve ein, fünf Bataillone der Mittleren Garde unter Führung [Neys](@waterloo-18-ney-guard), mit drei Bataillonen der Alten Garde dahinter. Die Grenadiere zersprengen Halketts Brigade, werden aber von niederländischer reitender Artillerie und einem Bajonettangriff von Chassés niederländischer Division aufgehalten. Weiter westlich kommen die Chasseurs über den Kamm in die Salven von 1 500 britischen Fußgardisten unter Peregrine Maitland auf kürzeste Entfernung, und Colbornes 52. leichtes Infanterieregiment schwenkt auf ihre Flanke ein und zerschlägt sie. Der Ruf „La Garde recule“ verbreitet sich, und Wellington gibt das Zeichen zum allgemeinen Vormarsch.
+
+Die Brigaden von Bülow und Pirch nehmen Plancenoit zum letzten Mal, und das französische Heer löst sich auf. Napoleon verlässt das Schlachtfeld aus einem Karree der Alten Garde bei [Belle-Alliance](@waterloo-18-belle-alliance), wo sich Wellington und Blücher gegen 21 Uhr treffen, und Gneisenau verfolgt die Fliehenden bis Genappe. Napoleons Heer verliert 24 000 bis 26 000 Tote und Verwundete, darunter 6 000 bis 7 000 Gefangene, Wellingtons Heer etwa 17 000 und Blüchers etwa 7 000.
+
+@image waterloo-maclise-7f9133

@@ -1,0 +1,7 @@
+Ngày 14 tháng 10, Murat hợp với Dupont ở Albeck và đẩy quân đoàn của [Werneck](@ulm-surrender-werneck) lên phía bắc về phía Heidenheim, và Đại công tước Ferdinand rời Ulm cùng kị binh. Đến đêm, hai quân đoàn Pháp đã đứng trước các doanh trại Áo trên đồi Michelsberg, dãy điểm cao ở phía bắc thành phố. Marmont và Cận vệ Đế chế ở phía nam con sông, và Soult từ Memmingen kéo lên chặn con đường đi Tirol.
+
+@image ulm-surrender-thevenin-74e3a7
+
+Ngày 15 tháng 10, quân của Ney đánh chiếm các doanh trại trên đồi Michelsberg, và ngày hôm sau quân Pháp nã pháo vào Ulm. Ngày 17 tháng 10, [Mack](@ulm-surrender-mack) kí với sứ giả Segur của [Napoleon](@ulm-surrender-napoleon) một hiệp định, theo đó sẽ đầu hàng ngày 25 tháng 10 nếu không có viện binh tới. Cuộc truy kích của Murat đuổi kịp Werneck, và Werneck đầu hàng ở Trochtelfingen ngày 18 tháng 10 cùng 8.000 người theo một tài liệu và 15.000 người theo một tài liệu khác. Chỉ có Ferdinand và vài đội kị binh về được Bohemia.
+
+Nghe tin Werneck đầu hàng, Mack đầu hàng ngày 20 tháng 10. Ngày hôm sau, quân đồn trú, 23.000 đến 25.000 người cùng 18 viên tướng và 60 đến 65 khẩu pháo, ra khỏi thành và hạ vũ khí trước Grande Armee dàn thành hình bán nguyệt. Trong khoảng ba tuần, chiến dịch khiến Áo mất chừng 60.000 tù binh, còn quân Pháp mất khoảng 500 người chết và 1.000 người bị thương ở Ulm. Về sau Mack bị đưa ra toà án binh và bị kết án hai năm tù.

@@ -1,0 +1,7 @@
+[Moreau](@hohenlinden-forest-moreau) hat etwa 56 000 Mann gegen rund 64 000 Österreicher und Bayern. Die Österreicher marschieren im Morgengrauen bei Schnee in vier Kolonnen durch den Wald. Von Norden nach Süden sind es Kienmayer mit 16 000 Mann, Latour mit 10 800, Kolowrat mit 20 000 auf der Hauptstraße von Haag, in dessen Begleitung [Erzherzog Johann](@hohenlinden-forest-john) reitet, und [Riesch](@hohenlinden-forest-riesch) mit 13 300 Mann auf Wegen im Süden.
+
+Auf der gepflasterten Straße kommt Kolowrat am schnellsten voran, und um 7 Uhr trifft seine Vorhut im Wald auf [Grouchys](@hohenlinden-forest-grouchy) 108. Linienhalbbrigade. Als die Österreicher aus dem Wald treten, geht Grouchy mit Infanterie und Reiterei zum Gegenangriff über, nimmt fünf Geschütze und wirft sie zurück, und Kolowrat hält an, um auf die Kolonnen an seinen Flanken zu warten. Im Norden greift Schwarzenbergs Division aus Kienmayers Kolonne Bastoul und Ney an, und die Weiler von Tading bis Kronacker wechseln mehrmals den Besitzer.
+
+Latour und Riesch bleiben auf den Waldwegen weit zurück, und Riesch erreicht Albaching erst um 9:30 Uhr. Unterdessen marschiert die Division [Richepanses](@hohenlinden-forest-richepanse) von Ebersberg nach Nordosten vor Rieschs Front vorbei. Nahe St. Christoph schneiden zwei Grenadierbataillone, die Kolowrat geschickt hat, seine Kolonne entzwei, und Richepanse lässt Drouets Brigade gegen sie kämpfen und zieht mit seiner vordersten Brigade weiter nach Norden.
+
+@image hohenlinden-richepanse-march-e603ab

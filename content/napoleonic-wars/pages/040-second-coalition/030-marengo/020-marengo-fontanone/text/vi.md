@@ -1,0 +1,7 @@
+[Melas](@marengo-fontanone-melas) có khoảng 30.000 người và 100 khẩu pháo, chống lại 22.000 quân Pháp với 15 khẩu pháo. Quân đội của ông vượt sông Bormida từ khoảng 6 giờ qua hai cây cầu ở một khúc quanh hẹp của con sông, và đến 9 giờ cuộc tấn công đã diễn ra toàn diện. Ở bên phải, đội tiền quân của Frimont và sư đoàn của O’Reilly, khoảng 4.500 người, đẩy xuống phía nam về phía La Stortiglione. Ở khu trung tâm, Melas dẫn khoảng 18.000 người đánh vào Marengo, trong khi [Ott](@marengo-fontanone-ott) với 7.500 người chờ cho con đường thông thoáng rồi hành quân về phía đông bắc, hướng tới [Castel Ceriolo](@marengo-fontanone-castel-ceriolo).
+
+@image marengo-melas-3b2b20
+
+Sư đoàn của Gardanne, bố trí trước con suối Fontanone, cầm chân việc dàn quân của Áo trong một thời gian dài trước khi lùi về sau con suối, nơi [Victor](@marengo-fontanone-victor) đưa sư đoàn của Chambarlhac lên. Cuộc tấn công qua suối của [Hadik](@marengo-fontanone-hadik) bị hoả lực từ hai phía đánh vào và thất bại, và Hadik bị trọng thương. Tiếp đó sư đoàn của Kaim tấn công và bị chặn lại trước 11 giờ, trong khi ở cánh trái quân Pháp, kị binh của Kellermann đánh lui long kị binh của Pilatti.
+
+Bonaparte, ở cách đó 5 km, vào khoảng 10 giờ nhận ra đây là cuộc tấn công chính của quân Áo. Ông cho gọi Desaix và đưa quân dự bị lên. [Lannes](@marengo-fontanone-lannes) dàn quân bên phải Victor, ở phía bắc Marengo, và vào khoảng 11 giờ 30 phút cánh quân của Ott chiếm Castel Ceriolo.

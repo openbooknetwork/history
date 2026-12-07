@@ -1,0 +1,41 @@
+# vi strings for the battle "fleurus".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n vi
+
+# French Republic
+battle.sides.0.name: "Cộng hoà Pháp"
+
+# 70,000 infantry, 12,000 cavalry, 100 guns, 1 balloon
+battle.sides.0.strength: "70.000 bộ binh, 12.000 kị binh, 100 khẩu pháo, 1 khí cầu"
+
+# About 5,000
+battle.sides.0.casualties: "Khoảng 5.000"
+
+# Habsburg monarchy and the Dutch Republic
+battle.sides.1.name: "Quân chủ Habsburg và Cộng hoà Hà Lan"
+
+# 45,000 infantry, 14,000 cavalry, 111 guns
+battle.sides.1.strength: "45.000 bộ binh, 14.000 kị binh, 111 khẩu pháo"
+
+# About 5,000 by traditional estimates, 1,586 by Digby Smith
+battle.sides.1.casualties: "Khoảng 5.000 theo ước tính truyền thống, 1.586 theo Digby Smith"
+
+# Battle of Fleurus
+battle.name: "Trận Fleurus"
+
+# 26 June 1794
+battle.date: "Ngày 26 tháng 6 năm 1794"
+
+# French victory
+battle.result: "Pháp chiến thắng"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Jean-Baptiste Kléber
+battle.sides.0.commanders.1: "Jean-Baptiste Kleber"
+
+# Prince Josias of Coburg
+battle.sides.1.commanders.0: "Thân vương Josias xứ Coburg"
+
+# William of Orange
+battle.sides.1.commanders.1: "Willem xứ Orange"

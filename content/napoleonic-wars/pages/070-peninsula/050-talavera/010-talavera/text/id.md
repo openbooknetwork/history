@@ -1,0 +1,11 @@
+Setelah Corunna, Marsekal Soult menyerbu Portugal utara pada Maret 1809 dengan sekitar 20.000 orang. Ia merebut Chaves dan Braga, dan pada 29 Maret menyerbu [Porto](@talavera-porto). Ribuan prajurit dan penduduk kota Portugal tewas di sana, banyak di antaranya ketika jembatan perahu di atas Sungai Douro patah. Ia berhenti di kota itu untuk memulihkan pasukannya sebelum berbaris ke Lisboa.
+
+@image talavera-porto-f25e59
+
+Wellesley kembali ke Portugal dan pada 22 April mengambil alih komando pasukan Britania, yang diperkuat resimen-resimen Portugal yang dilatih Jenderal Beresford, lalu berbaris ke utara lewat Coimbra. Pada 12 Mei, di seberang Porto, Kolonel Waters menemukan empat tongkang anggur yang ditambatkan tanpa penjagaan di tepi seberang di hulu kota. Satu kompi Resimen Infanteri ke-3 menyeberang dan menduduki seminari uskup yang kosong, yang bertahan dari serangan-serangan Jenderal Foy. Ketika Soult menarik para penjaga dari dermaga-dermaga, penduduk kota menyeberangkan lebih banyak tentara Britania ke dalam kota.
+
+Pihak Prancis kehilangan 600 orang tewas dan terluka serta 1.800 orang ditawan, pihak Britania 125 orang. Soult lolos melintasi pegunungan ke [Orense](@talavera-ourense) di Spanyol, meninggalkan seluruh 58 meriamnya, perbekalannya, dan 4.500 orang. Wellesley lalu berbaris menyusuri Sungai Tagus masuk ke Spanyol dengan 20.641 orang dan 30 meriam untuk bergabung dengan pasukan Spanyol berkekuatan 35.000 orang di bawah Jenderal Gregorio García de la Cuesta.
+
+Korps I Marsekal Victor mundur dari Talavera di depan mereka. Cuesta mengejarnya sendirian ke arah [Madrid](@talavera-madrid) dan dipukul mundur ketika Raja Joseph dan Marsekal Jourdan bergabung dengan Victor bersama Korps IV Sebastiani, kavaleri cadangan, dan garnisun Madrid, seluruhnya 46.000 orang dan 80 meriam. Pasukan sekutu mengambil posisi di utara kota Talavera di tepi Sungai Tagus, sekitar 120 km di barat daya Madrid. Pasukan Cuesta mempertahankan sayap kanan dari kota menyusuri Kali Portina hingga sebuah kubu di tengah. Pasukan Britania mempertahankan sayap kiri hingga bukit Medellín, dan di seberang sebuah lembah di utara divisi Spanyol di bawah Bassecourt berdiri di Sierra de Segurilla.
+
+@image talavera-heath-1c2916

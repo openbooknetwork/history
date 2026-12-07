@@ -1,0 +1,7 @@
+Clauzel memerintahkan [Ferey](@salamanca-ferey-ferey) menahan pasukan sekutu dengan cara apa pun. Ferey menyusun tujuh batalion dalam barisan tiga lapis di sepanjang lengkung lereng bukit, dengan satu batalion dalam formasi segi empat di masing-masing sayap dan meriam-meriamnya mendukung dari dekat, dan Divisi ke-6 Clinton menyerangnya saat senja. Lerengnya begitu curam sehingga lapisan ketiga Prancis menembak melewati kepala dua lapisan pertama, dan [brigade Hulse](@salamanca-ferey-hulse) menderita kerugian besar. Batalion ke-1 Resimen Infanteri ke-11 kehilangan 340 dari 516 orang dan Batalion ke-1 Resimen Infanteri ke-61 kehilangan 366 dari 546 orang.
+
+@image salamanca-monument-fb2231
+
+Ferey tewas terkena peluru meriam. Brigade Portugal di bawah Rezende menyerang berikutnya dan kehilangan 487 orang, dan ketika Divisi ke-5 mendesak sayap kiri Prancis, barisan Ferey runtuh ke dalam hutan setelah kehilangan lebih dari 1.100 orang. Divisi [Foy](@salamanca-ferey-foy) melindungi gerakan mundur ke jembatan di Alba de Tormes. Pasukan Prancis dapat menyeberanginya karena batalion Spanyol di kastelnya telah ditarik tanpa sepengetahuan Wellington.
+
+Pihak Prancis kehilangan 7.000 hingga 10.000 orang tewas dan terluka, 7.000 tawanan, dan dua panji Elang, sedangkan pihak sekutu kehilangan 3.129 orang Britania, 2.038 orang Portugal, dan 6 orang Spanyol tewas dan terluka. Keesokan harinya dragon King’s German Legion mematahkan dua formasi segi empat Prancis di García Hernández. Raja Joseph meninggalkan Madrid, dan Wellington memasukinya pada 12 Agustus.

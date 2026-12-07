@@ -1,0 +1,7 @@
+Trong đêm, công binh Pháp thả cầu phao xuống sông Alpone và bắc cầu gần cửa sông. Ngày 17 tháng 11, sư đoàn của Augereau vượt sông và đánh lên phía bắc dọc con đê phía đông, sau đó có thêm một tiểu đoàn và một ít kị binh từ Legnago đến hỗ trợ. Hai bán lữ đoàn của Massena dưới quyền tướng Jean Gilles Andre [Robert](@arcole-alp-robert) tấn công dọc con đê phía tây, trong khi Massena lại đánh bại Provera gần Belfiore vào đầu giờ chiều.
+
+Lúc 15 giờ, một cánh quân Áo lớn tràn ra khỏi [Arcole](@arcole-alp-arcole) và đẩy lùi quân của Robert. Quân của Augereau thấy vậy cũng lùi lại, và đến 16 giờ họ đã vượt sông Alpone trở lại. Sau đó Massena từ phía tây kéo lên cùng quân tiếp viện, phục kích quân Áo trên con đê phía tây và đẩy họ lùi về phía Arcole. Augereau lại vượt sông, và vào khoảng 17 giờ hai sư đoàn mở đường đánh vào làng, với sự giúp sức của một trung uý và [25 kị binh Guide](@arcole-alp-guides) phi vào phía sau quân Áo, thổi kèn hiệu.
+
+@image arcole-thevenin-e1bc6f
+
+Quân Pháp đẩy lên phía bắc về phía con đường chính, nơi lữ đoàn của [Schubirz](@arcole-alp-schubirz) cầm chân họ trong khi sư đoàn của Provera thoát về phía đông. Quân Pháp mất 3.500 người chết và bị thương và 1.300 người bị bắt, và tướng Robert bị trọng thương. Quân Áo mất 2.200 người chết và bị thương, 4.000 người và 11 khẩu pháo bị bắt. Cùng ngày, Davidovich đánh bật Vaubois khỏi Rivoli, nhưng Bonaparte quay sang đánh ông và buộc ông lùi ngược sông Adige, và ngày 23 tháng 11 Alvinczi rút về sông Brenta.

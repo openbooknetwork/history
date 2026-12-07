@@ -1,0 +1,5 @@
+Pada tengah hari kolone [Graham](@vitoria-arinez-graham) muncul di jalan Bilbao, dan Jourdan, yang melihat bahaya terkepung, memerintahkan Gazan mundur ke arah [Vitoria](@vitoria-arinez-town). Graham memukul mundur divisi Sarrut menyeberangi sungai tetapi tidak dapat memaksakan penyeberangan melawan pasukan Reille. Lebih ke timur, pasukan Spanyol di bawah [Longa](@vitoria-arinez-longa) mengalahkan Garda Kerajaan Spanyol milik Joseph dan memotong jalan ke Bayonne.
+
+@image vitoria-diorama-d38c36
+
+Divisi ke-3 [Picton](@vitoria-arinez-picton) dari kolone Dalhousie menyeberangi sungai dengan bantuan Kempt. Meriam-meriam Prancis, 40 hingga 50 buah menurut kisah Picton, dan serangan balik terhadap sayapnya yang terbuka membuat divisi itu kehilangan 1.800 orang, lebih dari sepertiga seluruh korban sekutu dalam pertempuran itu. Divisi ke-4 Cole menyeberang lebih jauh ke barat. Ketika Gazan dan d’Erlon mencoba bertahan di desa [Arinez](@vitoria-arinez-arinez), Divisi ke-4, Divisi Ringan, Divisi ke-3, dan Divisi ke-7 merebutnya dalam satu barisan.

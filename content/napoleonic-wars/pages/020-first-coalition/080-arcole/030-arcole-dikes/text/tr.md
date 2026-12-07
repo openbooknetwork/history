@@ -2,4 +2,4 @@
 
 @image arcole-ronco-96cdeb
 
-Mittrowsky Albay [Sticker’in](@arcole-dikes-sticker) dört taburunu Alpone’nin batı setine yerleştirir, doğu setini [Brigido’nun](@arcole-dikes-brigido) dört taburuyla doldurur ve kalan askerlerini Arcole’e yığar. Bonaparte’ın köye yaptığı saldırılar gün boyu başarısız olur. Artık iki Avusturya taburunun koruduğu [Albaredo’da](@arcole-dikes-albaredo) Adige’yi ve ağzına yakın bir yerde Alpone’yi geçme girişimleri de sonuçsuz kalır. Akşam Masséna ve Augereau köprübaşına doğru çekilir, ama güçlü birlikler Adige’nin Avusturya yakasında kalır.
+Mittrowsky Albay [Sticker’in](@arcole-dikes-sticker) dört taburunu Alpone’nin batı setine yerleştirir, doğu setini [Brigido’nun](@arcole-dikes-brigido) dört taburuyla doldurur ve kalan askerlerini Arcole’e yığar. Bonapart’ın köye yaptığı saldırılar gün boyu başarısız olur. Artık iki Avusturya taburunun koruduğu [Albaredo’da](@arcole-dikes-albaredo) Adige’yi ve ağzına yakın bir yerde Alpone’yi geçme girişimleri de sonuçsuz kalır. Akşam Masséna ve Augereau köprübaşına doğru çekilir, ama güçlü birlikler Adige’nin Avusturya yakasında kalır.

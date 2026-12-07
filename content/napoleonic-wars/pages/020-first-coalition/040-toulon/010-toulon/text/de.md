@@ -1,0 +1,11 @@
+Nach der Verhaftung der Girondisten am 2. Juni 1793 erheben sich Lyon, Avignon, Nîmes und [Marseille](@toulon-marseille) gegen den Konvent. In Toulon vertreiben die Föderalisten die Jakobiner und werden bald von Royalisten verdrängt. Als die Republik Marseille zurückerobert, bittet der royalistische Befehlshaber Xavier Lebret d’Imbert die Koalition um Hilfe. Am 28. August trifft eine englisch-spanische Flotte unter Admiral Samuel Hood und Admiral Juan de Lángara mit 13 000 britischen, spanischen, neapolitanischen und sardinischen Soldaten ein.
+
+D’Imbert übergibt den Hafen, sein Arsenal und die 26 dort stationierten Linienschiffe, etwa ein Drittel der französischen Marine, und ruft am 1. Oktober den achtjährigen Ludwig XVII. zum König aus. Die Alliierten halten die Küstenforts um die innere und die äußere Reede und die Höhen des Mont Faron nördlich der Stadt, und ihre Flotte beherrscht das Meer. Doch ihre Truppen sprechen verschiedene Sprachen, unterstehen getrennten Regierungen und sind für den langen Verteidigungsring zu wenige.
+
+@image toulon-fort-81490f
+
+Republikanische Truppen unter General Jean-François Carteaux erreichen Toulon am 8. September von Marseille aus und beziehen auf der Westseite Stellung um [Ollioules](@toulon-ollioules) und La Seyne. General Jean François Cornu de Lapoype hält mit 6 000 Mann der Italienarmee den Osten, dem Mont Faron gegenüber. Als der Befehlshaber der Artillerie bei Ollioules verwundet wird, setzen die Vertreter des Konvents, Augustin Robespierre und Antoine Christophe Saliceti, einen jungen Hauptmann auf seinen Posten: Napoleon Bonaparte, 24 Jahre alt, wie Saliceti ein Korse, dessen Familie im Juni von der Insel nach Toulon geflohen ist.
+
+@image toulon-detaille-c44e5a
+
+Bonaparte schlägt vor, die Forts l’Éguillette und Balaguier auf den Höhen von Le Caire zu nehmen. Von dort können Geschütze auf die enge Durchfahrt zwischen der inneren und der äußeren Reede feuern und die alliierte Flotte zum Abzug zwingen. Carteaux schickt nur eine schwache Abteilung unter General Henri François Delaborde, die am 22. September scheitert. Daraufhin befestigen die Alliierten den Gipfel des Hügels mit Fort Mulgrave, das die Franzosen „Klein-Gibraltar“ nennen.

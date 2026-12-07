@@ -1,0 +1,7 @@
+Um 14 Uhr ist das alliierte Heer gespalten, und [Napoleon](@austerlitz-ponds-napoleon) wendet sich nach Süden gegen dessen linken Flügel, der noch bei Sokolnitz und Telnitz kämpft. Saint-Hilaires Division steigt von der Pratzen herab, während die Männer [Davouts](@austerlitz-ponds-davout) vom Goldbach her angreifen, und die alliierten Truppen bei Sokolnitz brechen zusammen. Kienmayer und Langeron entkommen so schnell sie können, und auch [Buxhoeveden](@austerlitz-ponds-buxhoeveden) verlässt das Schlachtfeld. Przybyszewskis Männer, seit dem Morgen unter Kartätschenfeuer und ohne Patronen, weichen zurück.
+
+@image austerlitz-ponds-gerard-4c448e
+
+Ein Teil des geschlagenen linken Flügels, nun unter Dochturow, entkommt nach Süden über die zugefrorenen [Satschaner Teiche](@austerlitz-ponds-pond), gedeckt von Kienmayers leichter Reiterei vom Regiment O’Reilly. Napoleon lässt Geschütze auf die Höhen bei Augezd bringen, und nach seinem Bericht bricht ihr Feuer das Eis, und viele Männer und Geschütze versinken. Als die Teiche einige Tage später abgelassen werden, findet man nur zwei oder drei Leichen und rund 150 tote Pferde. Bis zum Einbruch der Nacht sammelt Dochturow die Überlebenden bei Neudorf.
+
+Die Alliierten verlieren 27 000 bis 36 000 Mann, davon 15 000 bis 16 000 Tote oder Verwundete und 12 000 bis 20 000 Gefangene, dazu 186 Geschütze und 45 Feldzeichen. Die Franzosen verlieren etwa 9 000 Mann, von denen 1 288 bis 1 537 sterben.

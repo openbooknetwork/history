@@ -1,0 +1,53 @@
+# it strings for the battle "austerlitz".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n it
+
+# French Empire
+battle.sides.0.name: "Impero francese"
+
+# 65,000 to 75,000
+battle.sides.0.strength: "Da 65.000 a 75.000"
+
+# 8,569 to 9,288: 1,288 to 1,537 dead, 6,708 to 6,991 wounded, 573 to 760 captured or missing
+battle.sides.0.casualties: "Da 8.569 a 9.288: da 1.288 a 1.537 morti, da 6.708 a 6.991 feriti, da 573 a 760 catturati o dispersi"
+
+# Russia and Austria
+battle.sides.1.name: "Russia e Austria"
+
+# 73,000 to 89,000
+battle.sides.1.strength: "Da 73.000 a 89.000"
+
+# 27,000 to 36,000: 15,000 to 16,000 killed or wounded, 12,000 to 20,000 captured, 186 guns and 45 standards
+battle.sides.1.casualties: "Da 27.000 a 36.000: da 15.000 a 16.000 tra morti e feriti, da 12.000 a 20.000 catturati, 186 cannoni e 45 stendardi"
+
+# Battle of Austerlitz
+battle.name: "Battaglia di Austerlitz"
+
+# 2 December 1805
+battle.date: "2 dicembre 1805"
+
+# French victory
+battle.result: "Vittoria francese"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Napoleon
+battle.sides.0.commanders.0: "Napoleone"
+
+# Joachim Murat
+battle.sides.0.commanders.5: "Gioacchino Murat"
+
+# Alexander I
+battle.sides.1.commanders.0: "Alessandro I"
+
+# Mikhail Kutuzov
+battle.sides.1.commanders.1: "Michail Kutuzov"
+
+# Francis II
+battle.sides.1.commanders.2: "Francesco II"
+
+# Pyotr Bagration
+battle.sides.1.commanders.5: "Pëtr Bagration"
+
+# Grand Duke Constantine
+battle.sides.1.commanders.6: "Granduca Konstantin"

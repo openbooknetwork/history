@@ -1,0 +1,44 @@
+# ko strings for the battle "corunna".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ko
+
+# United Kingdom
+battle.sides.0.name: "영국"
+
+# 15,000 infantry, 1,000 cavalry, 9 to 12 guns
+battle.sides.0.strength: "보병 15,000명, 기병 1,000명, 대포 9~12문"
+
+# 800 to 900 killed or wounded, 300 missing, 6 transports lost
+battle.sides.0.casualties: "전사·부상 800~900명, 실종 300명, 수송선 6척 잃음"
+
+# French Empire
+battle.sides.1.name: "프랑스 제국"
+
+# 12,000 infantry, 3,200 cavalry, 20 guns
+battle.sides.1.strength: "보병 12,000명, 기병 3,200명, 대포 20문"
+
+# 600 to 700 killed or wounded, 200 to 300 captured
+battle.sides.1.casualties: "전사·부상 600~700명, 포로 200~300명"
+
+# Battle of Corunna
+battle.name: "라코루냐 전투"
+
+# 16 January 1809
+battle.date: "1809년 1월 16일"
+
+# British repulse the attack and embark, French take Corunna
+battle.result: "영국군은 공격을 물리치고 배에 오르고, 프랑스군은 라코루냐를 점령"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# John Moore
+battle.sides.0.commanders.0: "존 무어"
+
+# David Baird
+battle.sides.0.commanders.1: "데이비드 베어드"
+
+# John Hope
+battle.sides.0.commanders.2: "존 호프"
+
+# Jean-de-Dieu Soult
+battle.sides.1.commanders.0: "장드디외 술트"

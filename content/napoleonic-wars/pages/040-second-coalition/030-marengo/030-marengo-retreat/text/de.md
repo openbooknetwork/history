@@ -1,0 +1,7 @@
+Gegen 12:30 Uhr schlagen die Österreicher eine kleine Brücke über den Fontanone, und Lattermanns Grenadiere greifen das Dorf [Marengo](@marengo-retreat-marengo) an. O’Reilly nimmt bis 14 Uhr La Stortiglione, und Ott schickt Schellenbergs Kolonne nach Süden gegen Lannes’ Flanke. Victor, dem die Munition ausgeht, weicht nach Südosten in den Hauptgürtel der Weinberge zurück, Lannes weicht mit ihm, und gegen 14:30 Uhr führt [Melas](@marengo-retreat-melas) zwei Schwadronen in das Gehöft von Marengo.
+
+@image marengo-lejeune-1101c2
+
+Monniers Division und die Infanterie der [Konsulargarde](@marengo-retreat-guard) verlängern den französischen rechten Flügel, doch Ott und Frimont treiben Monnier zurück. Gegen 16 Uhr wird die Garde, die gegen die Spitze von Schellenbergs Kolonne geschickt worden ist, nach kurzem Feuergefecht von Frimonts Reiterei erfasst und zusammengehauen. Die Franzosen weichen etwa 3 km in Richtung San Giuliano zurück.
+
+Melas, 71 Jahre alt und leicht verwundet, übergibt den Befehl seinem Stabschef Anton von [Zach](@marengo-retreat-zach) und Kaim, weil er überzeugt ist, dass die Schlacht gewonnen ist. Zach formt das österreichische Zentrum bei Spinetta zu einer Kolonne und folgt den Franzosen die Hauptstraße entlang. O’Reilly schwenkt nach Südosten hinter einer französischen Abteilung her, und Ott zögert im Norden, sodass das österreichische Heer in einem dünnen Halbmond vorrückt.

@@ -1,0 +1,38 @@
+# de strings for the battle "berezina".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n de
+
+# French Empire
+battle.sides.0.name: "Französisches Kaiserreich"
+
+# About 36,000 effectives, at least 40,000 stragglers, 250 to 300 guns
+battle.sides.0.strength: "Etwa 36 000 Kampffähige, mindestens 40 000 Versprengte, 250 bis 300 Geschütze"
+
+# 50,000 to 60,000, of them 20,000 to 30,000 combatants and 30,000 non-combatants
+battle.sides.0.casualties: "50 000 bis 60 000, davon 20 000 bis 30 000 Kämpfer und 30 000 Nichtkämpfer"
+
+# Russian Empire
+battle.sides.1.name: "Russisches Kaiserreich"
+
+# 61,500 to 64,000, with Chichagov 31,500 and Wittgenstein 30,000
+battle.sides.1.strength: "61 500 bis 64 000, davon Tschitschagow 31 500 und Wittgenstein 30 000"
+
+# 10,000 killed, 10,000 wounded
+battle.sides.1.casualties: "10 000 Tote, 10 000 Verwundete"
+
+# Battle of the Berezina
+battle.name: "Schlacht an der Beresina"
+
+# 26 – 29 November 1812
+battle.date: "26.–29. November 1812"
+
+# Inconclusive, the French escape across the river
+battle.result: "Unentschieden, die Franzosen entkommen über den Fluss"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Pavel Chichagov
+battle.sides.1.commanders.1: "Pawel Tschitschagow"
+
+# Yefim Chaplits
+battle.sides.1.commanders.2: "Jefim Tschaplitz"

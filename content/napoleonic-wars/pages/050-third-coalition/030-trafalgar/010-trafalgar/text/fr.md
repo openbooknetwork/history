@@ -1,0 +1,11 @@
+En mars 1805, Napoléon ordonne à ses flottes de forcer le blocus, de se réunir aux Antilles et de revenir couvrir la traversée vers l’Angleterre. Les 21 vaisseaux de ligne de Ganteaume, à [Brest](@trafalgar-brest), ne parviennent pas à franchir le blocus. Villeneuve appareille de [Toulon](@trafalgar-toulon) avec 11 vaisseaux de ligne le 30 mars, échappe à Nelson en passant à l’ouest des îles Baléares et franchit le détroit de Gibraltar le 8 avril. À Cadix, il recueille l’Aigle, un navire français, et six navires espagnols sous Federico Carlos Gravina le suivent jusqu’à la Martinique, où il arrive le 14 mai.
+
+@image trafalgar-villeneuve-7d528f
+
+Nelson le suit à travers l’Atlantique et mouille à la Barbade le 4 juin. Apprenant que Nelson est proche, Villeneuve repart vers l’Europe le 11 juin. Le 22 juillet, les 15 navires de Robert Calder interceptent ses 20 navires au large du [cap Finisterre](@trafalgar-finisterre), et dans le brouillard et la lumière déclinante les Britanniques prennent deux navires espagnols. Villeneuve relâche à Vigo et à Ferrol, reprend la mer le 10 août avec l’ordre de gagner Brest, puis vire au sud et entre à Cadix.
+
+Une flotte britannique se rassemble devant Cadix, d’abord sous Cuthbert Collingwood, et Nelson arrive pour en prendre le commandement le 28 septembre. Il garde le gros de ses forces à environ 80 km au large, hors de vue, et laisse des frégates surveiller le port. Au cours de dîners à bord du HMS Victory, il explique son plan à ses capitaines : la flotte attaquera en deux colonnes, coupera la ligne ennemie en deux endroits et provoquera une mêlée, navire contre navire.
+
+@image trafalgar-nelson-7778ce
+
+Le 16 septembre, Napoléon ordonne à la flotte combinée de passer en Méditerranée pour débarquer des troupes à Naples, et il envoie l’amiral Rosily remplacer Villeneuve. Apprenant le 18 octobre que Rosily est arrivé à Madrid, Villeneuve fait prendre la mer à la flotte. Par vent faible, il faut presque toute la journée du 20 octobre pour quitter le port. Les 33 vaisseaux de ligne font route vers le détroit en trois colonnes, et ce soir-là, averti que des navires britanniques le suivent, Villeneuve leur ordonne de former une seule ligne.

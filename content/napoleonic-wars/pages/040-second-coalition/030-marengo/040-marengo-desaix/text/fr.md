@@ -1,0 +1,7 @@
+Peu avant 17 h, [Desaix](@marengo-desaix-desaix) rejoint Bonaparte au nord de Cascina Grossa et lui annonce que la division Boudet, 6 000 hommes et 9 canons, le suit de près. Elle se déploie devant [San Giuliano](@marengo-desaix-san-giuliano), le 9e léger à la lisière des vignes, tandis que Monnier et Lannes se reforment au nord. [Marmont](@marengo-desaix-marmont) rassemble les canons français restants contre la tête de la colonne autrichienne.
+
+La division Boudet repousse la brigade de tête de Saint-Julien, et [Zach](@marengo-desaix-zach) fait avancer les grenadiers de Lattermann. Alors que les canons de Marmont tirent à mitraille à courte portée et qu’un caisson de munitions autrichien explose, [Kellermann](@marengo-desaix-kellermann) charge les grenadiers de flanc avec environ 400 cavaliers lourds, et ils cèdent. Pendant l’attaque, Desaix tombe de cheval, frappé d’une balle, et Zach est fait prisonnier avec au moins 2 000 hommes.
+
+@image marengo-broc-cec6ca
+
+Kellermann et Murat mettent en déroute les dragons de Liechtenstein, et la panique gagne l’infanterie autrichienne, qui reflue vers la Bormida. O’Reilly et Frimont tiennent le village de Marengo jusqu’à la nuit, et Ott se fraie un chemin jusqu’à la tête de pont. Les Autrichiens perdent environ 6 500 tués et blessés et près de 8 000 prisonniers, les Français environ 4 700 tués et blessés et 900 disparus ou prisonniers. Le 15 juin, par la convention d’Alexandrie, Melas accepte d’évacuer l’Italie à l’ouest du Tessin.

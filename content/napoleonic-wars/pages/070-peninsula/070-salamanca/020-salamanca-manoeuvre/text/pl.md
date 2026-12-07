@@ -1,0 +1,5 @@
+Rankiem 22 lipca dywizje [Marmonta](@salamanca-manoeuvre-marmont) nadchodzą na południowy wschód od Salamanki i zajmują [Wielki Arapil](@salamanca-manoeuvre-greater), strome wzgórze w narożniku grzbietu w kształcie litery L. Marmont widzi na grzbiecie na zachodzie 7. Dywizję Wellingtona, a za nią chmurę kurzu, i bierze to, co widzi, za straż tylną armii w odwrocie. Wysyła swoje dywizje na zachód wzdłuż grzbietu na południe od doliny, by obejść prawe skrzydło brytyjskie: na czele idzie Thomières z lekką kawalerią Curta, za nim Maucune, Brenier i Clauzel, a Foy i Ferey utrzymują krótsze ramię litery L, biegnące od Wielkiego Arapilu na północ.
+
+@image salamanca-arapiles-38e32b
+
+Większość armii Wellingtona stoi ukryta za grzbietami po północnej stronie doliny, a 3. Dywizja Pakenhama i portugalska kawaleria D’Urbana nadchodzą od Salamanki na jej zachodni kraniec. W miarę jak marsz Marmonta trwa, jego czołowa dywizja oddala się coraz bardziej od reszty armii. Wellington rozkazuje wtedy 3. Dywizji zaatakować czoło kolumny francuskiej, a 5. i 4. Dywizję wysyła przeciw dłuższemu ramieniu linii francuskiej, z 7. i 6. za nimi.

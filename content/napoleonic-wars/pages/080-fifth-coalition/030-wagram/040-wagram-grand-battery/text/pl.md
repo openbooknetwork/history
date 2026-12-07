@@ -1,0 +1,7 @@
+Aby stawić czoło Klenauowi, Napoleon wysyła korpus [Massény](@wagram-noon-massena) na południe wzdłuż frontu armii austriackiej, a lukę, którą ten zostawia, wypełnia wielką baterią pod dowództwem Jacques’a [Lauristona](@wagram-noon-lauriston). Masséna liczy 84 działa, 60 Gwardii i 24 Armii Włoch, a biuletyn mówi o 100. Od około 11.00 strzelają z odległości 350–550 m na froncie szerokim na około 2 km i zmuszają Kollowrata do odwrotu. Kolumny Massény maszerują około 8 km pod ogniem dział austriackich i około południa mają już Essling w zasięgu wzroku.
+
+@image wagram-drouot-b0a716
+
+Aby dać baterii czas na rozwinięcie się, [Bessières](@wagram-noon-bessieres) wysyła 2800 kirasjerów i karabinierów Nansouty’ego przeciw Austriakom koło Süssenbrunn. Rozbijają batalion graniczarów i zdobywają baterię, ale grenadierzy formują czworoboki, kawaleria austriacka ich odrzuca, a Bessières zostaje zrzucony z konia przez kulę armatnią.
+
+Na wschodzie Davout atakuje od około 9.30: Gudina i Puthoda wysyła na [Markgrafneusiedl](@wagram-noon-tower), a Friant i Morand z kawalerią Montbruna i Grouchy’ego wspinają się na płaskowyż od wschodu. [Nordmann](@wagram-noon-nordmann) zostaje śmiertelnie ranny w kontrataku, a około południa Friant zdobywa starą wieżę kościelną Markgrafneusiedl. Karol ściąga z centrum kawalerię i pięć batalionów, ale Francuzi wygrywają bitwę kawalerii na płaskowyżu, a około 13.00 Rosenberg zaczyna cofać się w stronę Bockfließ.

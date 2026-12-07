@@ -1,0 +1,11 @@
+Alarmée par les préparatifs français à Toulon, l’Amirauté ordonne à John Jervis, comte de Saint-Vincent, qui commande la Mediterranean Fleet devant le Tage, d’envoyer une escadre en Méditerranée. Le contre-amiral Sir Horatio Nelson appareille avec trois vaisseaux de ligne et trois frégates, mais le 21 mai une tempête au large de Toulon démâte son vaisseau amiral, le Vanguard, et disperse les frégates, qui ne reviennent pas. Le 7 juin, dix autres vaisseaux de ligne sous le capitaine Thomas Troubridge le rejoignent, avec l’ordre de trouver et de détruire la flotte française.
+
+@image nile-nelson-0c392d
+
+Sans frégates pour éclairer sa route, Nelson apprend à [Naples](@nile-naples) que les Français sont passés en direction de Malte, puis le 22 juin qu’ils en sont repartis vers l’est. Il en conclut qu’ils se dirigent vers l’Égypte et cingle droit vers [Alexandrie](@nile-alexandria), dépassant cette nuit-là dans l’obscurité le convoi français, plus lent. Il atteint Alexandrie le 28 juin, n’y trouve aucun navire français et repart au nord vers l’Anatolie, puis à l’ouest vers la Sicile. Les éclaireurs français arrivent devant Alexandrie le lendemain soir.
+
+Après s’être ravitaillé à [Syracuse](@nile-syracuse), Nelson reprend la mer le 24 juillet et apprend à [Coron](@nile-coron), en Morée, le 28 juillet, que les Français sont en Égypte. Brueys a entre-temps mouillé ses 13 vaisseaux de ligne dans la baie d’Aboukir, à 32 km au nord-est d’Alexandrie, car le chenal du port est trop peu profond pour les plus grands navires. Ses navires manquent de vivres et d’eau, et jusqu’à un tiers des marins sont à terre à tout moment, à creuser des puits et à ramasser des vivres sous escorte, contre les attaques des Bédouins.
+
+@image nile-brueys-61b9f1
+
+Brueys range ses navires en une ligne longue d’environ 2,6 km, vers le sud-est à partir de l’île d’Aboukir, où un petit fort et des canonnières couvrent la tête de la ligne. Les navires sont mouillés à environ 150 m les uns des autres le long du bord des hauts-fonds, avec quatre frégates du côté de la terre. L’après-midi du 1er août, les éclaireurs de Nelson trouvent les transports français à Alexandrie, et à 14 h les vigies du Zealous aperçoivent la flotte au mouillage. Nelson ordonne une attaque immédiate.

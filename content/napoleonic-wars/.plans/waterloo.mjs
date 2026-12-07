@@ -126,7 +126,7 @@ writePlan(`${G}/040-waterloo-cavalry`, {
       unit('prussia', 'infantry', 2650, -1400, 1000, 300, 260, 'bulow', 'Bülow’s IV Corps comes out of the Bois de Paris'),
     ],
     arrows: [
-      arrow('france', [[-700, -750], [-700, -350], [-700, 150]], 170, 'cavalry-charge', 'The cavalry charges between Hougoumont and La Haye Sainte'),
+      arrow('france', [[-700, -750], [-700, -350], [-700, 150]], 170, 'cavalry-charge', 'The cavalry charges pass between Hougoumont and La Haye Sainte'),
       arrow('france', [[50, -650], [30, -400], [10, -100]], 140, 'lhs-attack', 'The attack on La Haye Sainte'),
       arrow('prussia', [[2450, -1420], [2300, -1460], [2150, -1500]], 160, 'bulow-attack', 'Bülow attacks Lobau'),
       arrow('prussia', [[2550, -1050], [2350, -650], [2150, -300]], 140, 'frichermont-attack', 'The Prussian 15th Brigade takes Frichermont'),

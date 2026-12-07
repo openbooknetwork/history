@@ -1,0 +1,7 @@
+Untuk upaya keempat membebaskan [Mantova](@rivoli-mantua), Alvinczi menghimpun 28.000 orang di utara. Mereka akan turun menyusuri Sungai Adige dan melewati pegunungan di timur Danau Garda dalam lima kolone. Dua pasukan yang lebih kecil maju dari timur: Bajalics dengan 6.200 orang dari Bassano ke arah [Verona](@rivoli-verona), dan Provera dengan 9.000 orang dan perlengkapan jembatan dari Padova, untuk menyeberangi Sungai Adige dekat [Legnago](@rivoli-legnago) dan berbaris ke Mantova.
+
+Bonaparte memiliki divisi Joubert berkekuatan 10.300 orang dekat Rivoli, 9.000 orang Masséna di Verona, 9.000 orang Augereau di balik Sungai Adige dekat Legnago, 4.000 orang Rey di barat Danau Garda, dan 10.000 orang Sérurier yang memblokade Mantova. Brigade Victor yang berkekuatan 2.000 orang dan tiga brigade kavaleri kecil menjadi cadangan. Provera berangkat pada 7 Januari 1797 dan Bajalics keesokan harinya, dan pada 10 Januari mereka mengancam Legnago dan Verona.
+
+Alvinczi menyerang Joubert pada 12 Januari, dan Joubert berhasil menahannya. Pada sore 13 Januari Bonaparte melihat bahwa serangan utama datang dari utara dan memerintahkan Masséna, Rey, dan Victor berbaris ke Rivoli. Ia sendiri mencapai dataran tinggi pukul 02.00 pada 14 Januari. Di sana Joubert, yang didampingi Berthier, mempertahankan barisan di dataran tinggi Trambasore di utara desa. Malam itu Provera menyeberangi Sungai Adige di [Angiari](@rivoli-angiari), di hulu Legnago, dan berbaris menuju Mantova.
+
+@image rivoli-versailles-6d5cdf

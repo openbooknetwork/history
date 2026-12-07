@@ -4,4 +4,4 @@ Saat 15.00’te büyük bir Avusturya kolu [Arcole’den](@arcole-alp-arcole) ta
 
 @image arcole-thevenin-e1bc6f
 
-Fransızlar ana yola doğru kuzeye ilerler, orada [Schübirz’in](@arcole-alp-schubirz) tugayı onları durdururken Provera’nın tümeni doğuya kaçar. Fransızlar 3.500 ölü ve yaralı ile 1.300 esir kaybeder, General Robert ölümcül biçimde yaralanır. Avusturyalılar 2.200 ölü ve yaralı kaybeder, 4.000 askerleri esir düşer, 11 topları da ele geçirilir. Aynı gün Davidovich Vaubois’yı Rivoli’den atar, ama Bonaparte ona döner ve onu Adige boyunca geri sürer, 23 Kasım’da Alvinczi de Brenta’ya çekilir.
+Fransızlar ana yola doğru kuzeye ilerler, orada [Schübirz’in](@arcole-alp-schubirz) tugayı onları durdururken Provera’nın tümeni doğuya kaçar. Fransızlar 3.500 ölü ve yaralı ile 1.300 esir kaybeder, General Robert ölümcül biçimde yaralanır. Avusturyalılar 2.200 ölü ve yaralı kaybeder, 4.000 askerleri esir düşer, 11 topları da ele geçirilir. Aynı gün Davidovich Vaubois’yı Rivoli’den atar, ama Bonapart ona döner ve onu Adige boyunca geri sürer, 23 Kasım’da Alvinczi de Brenta’ya çekilir.

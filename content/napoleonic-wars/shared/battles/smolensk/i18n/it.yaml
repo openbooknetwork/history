@@ -1,0 +1,44 @@
+# it strings for the battle "smolensk".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n it
+
+# French Empire
+battle.sides.0.name: "Impero francese"
+
+# 180,000, about 45,000 engaged
+battle.sides.0.strength: "180.000, circa 45.000 impegnati"
+
+# 9,000 to 10,000 killed, wounded or captured
+battle.sides.0.casualties: "Da 9.000 a 10.000 tra morti, feriti e catturati"
+
+# Russian Empire
+battle.sides.1.name: "Impero russo"
+
+# 120,000, about 30,000 engaged
+battle.sides.1.strength: "120.000, circa 30.000 impegnati"
+
+# 6,000 to 14,000 killed, wounded or captured
+battle.sides.1.casualties: "Da 6.000 a 14.000 tra morti, feriti e catturati"
+
+# Battle of Smolensk
+battle.name: "Battaglia di Smolensk"
+
+# 16 – 18 August 1812
+battle.date: "16–18 agosto 1812"
+
+# French victory
+battle.result: "Vittoria francese"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Napoleon
+battle.sides.0.commanders.0: "Napoleone"
+
+# Pyotr Bagration
+battle.sides.1.commanders.1: "Pëtr Bagration"
+
+# Nikolay Raevsky
+battle.sides.1.commanders.2: "Nikolaj Raevskij"
+
+# Dmitry Dokhturov
+battle.sides.1.commanders.3: "Dmitrij Dochturov"

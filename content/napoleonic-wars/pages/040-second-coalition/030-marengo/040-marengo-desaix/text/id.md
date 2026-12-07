@@ -1,0 +1,7 @@
+Sesaat sebelum pukul 17.00 [Desaix](@marengo-desaix-desaix) menemui Bonaparte di utara Cascina Grossa dengan kabar bahwa divisi Boudet, 6.000 orang dan 9 meriam, sudah dekat di belakangnya. Divisi itu mengambil posisi di depan [San Giuliano](@marengo-desaix-san-giuliano), dengan Infanteri Ringan ke-9 di tepi kebun anggur, sementara Monnier dan Lannes menyusun ulang barisan di utara. [Marmont](@marengo-desaix-marmont) menghimpun sisa meriam Prancis untuk menghadapi ujung depan kolone Austria.
+
+Divisi Boudet memukul mundur brigade terdepan Saint-Julien, dan [Zach](@marengo-desaix-zach) memajukan grenadir Lattermann. Ketika meriam-meriam Marmont menembakkan peluru kartec dari jarak dekat dan sebuah gerobak amunisi Austria meledak, [Kellermann](@marengo-desaix-kellermann) menerjang sayap para grenadir dengan sekitar 400 kavaleri berat, dan mereka kocar-kacir. Desaix tertembak jatuh dari kudanya dalam serangan itu, dan Zach ditawan bersama sedikitnya 2.000 orang.
+
+@image marengo-broc-cec6ca
+
+Kellermann dan Murat menghancurkan dragon Liechtenstein, dan kepanikan menjalar ke infanteri Austria, yang berbondong-bondong lari kembali ke Sungai Bormida. O’Reilly dan Frimont mempertahankan desa Marengo hingga gelap, dan Ott bertempur sambil mundur ke kubu jembatan. Pasukan Austria kehilangan sekitar 6.500 orang tewas dan terluka serta hampir 8.000 tawanan, sedangkan pasukan Prancis sekitar 4.700 orang tewas dan terluka serta 900 orang hilang atau ditawan. Pada 15 Juni Melas menyetujui Konvensi Alessandria untuk mengosongkan Italia di sebelah barat Sungai Ticino.

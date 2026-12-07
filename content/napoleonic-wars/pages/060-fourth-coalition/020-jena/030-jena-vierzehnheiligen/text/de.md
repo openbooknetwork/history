@@ -1,0 +1,5 @@
+Gegen 10 Uhr trifft [Ney](@jena-vierzehnheiligen-ney) mit der Spitze seines VI. Korps ein, greift ohne Befehl in der Lücke zwischen [Lannes](@jena-vierzehnheiligen-lannes) und Augereau an und nimmt [Vierzehnheiligen](@jena-vierzehnheiligen-village). Sein Angriff stößt zu weit vor. Unter schwerem Feuer der preußischen Geschütze trifft ihn ein Gegenangriff, Reiterei umfasst ihn, und seine Bataillone bilden Karrees, um sich zu behaupten.
+
+@image jena-vierzehnheiligen-detaille-dcc49d
+
+[Napoleon](@jena-vierzehnheiligen-napoleon) schickt Lannes Ney zu Hilfe und hält die Kaiserliche Garde hinter dem Zentrum bereit. Die preußischen Befehlshaber nutzen ihren Vorteil nicht. Ihre Infanterie, darunter die Division [Grawerts](@jena-vierzehnheiligen-grawert), steht auf offenem Feld vor Vierzehnheiligen im Feuer französischer Geschütze und der Plänkler im Dorf und seinen Gärten. Ein preußischer General schreibt später, der Eingang des Dorfes sei „der Schauplatz des schrecklichsten Blutvergießens und Gemetzels“.

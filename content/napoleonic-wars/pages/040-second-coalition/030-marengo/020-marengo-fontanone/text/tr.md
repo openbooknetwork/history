@@ -2,6 +2,6 @@
 
 @image marengo-melas-3b2b20
 
-Fontanone’nin önünde mevzi almış olan Gardanne’ın tümeni Avusturyalıların açılmasını uzun süre engeller, sonra derenin gerisine çekilir. [Victor](@marengo-fontanone-victor) orada Chambarlhac’ın tümenini ileri sürer. [Hadik’in](@marengo-fontanone-hadik) dereyi geçme saldırısı iki yandan ateş altında kalır ve başarısız olur, Hadik ölümcül biçimde yaralanır. Ardından Kaim’in tümeni saldırır ve 11.00’e kadar durdurulur. Fransız sol kanadında ise Kellermann’ın süvarisi Pilatti’nin dragonlarını geri atar.
+Fontanone’nin önünde mevzi almış olan Gardanne’ın tümeni Avusturyalıların açılmasını uzun süre engeller, sonra derenin gerisine çekilir. [Victor](@marengo-fontanone-victor) orada Chambarlhac’ın tümenini ileri sürer. [Hadik’in](@marengo-fontanone-hadik) dereyi geçme saldırısı iki yandan ateş altında kalır ve başarısız olur, Hadik ölümcül biçimde yaralanır. Ardından Kaim’in tümeni saldırır ve 11.00’e kadar durdurulur. Fransız sol kanadında ise Kellermann’ın süvarisi Pilatti’nin ejderlerini geri atar.
 
-5 km uzakta bulunan Bonaparte saat 10.00 sularında bunun asıl Avusturya saldırısı olduğunu anlar. Desaix’ya haber gönderir ve yedeklerini ileri sürer. [Lannes](@marengo-fontanone-lannes), Marengo’nun kuzeyinde Victor’un sağında mevzi alır, Ott’un kolu da 11.30 sularında Castel Ceriolo’yu alır.
+5 km uzakta bulunan Bonapart saat 10.00 sularında bunun asıl Avusturya saldırısı olduğunu anlar. Desaix’ya haber gönderir ve yedeklerini ileri sürer. [Lannes](@marengo-fontanone-lannes), Marengo’nun kuzeyinde Victor’un sağında mevzi alır, Ott’un kolu da 11.30 sularında Castel Ceriolo’yu alır.

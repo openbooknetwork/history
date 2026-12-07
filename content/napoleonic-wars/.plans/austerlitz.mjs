@@ -71,7 +71,7 @@ writePlan(`${G}/020-austerlitz-deployment`, {
       unit(AL, 'infantry', at(PL.augezd, -200, 300), 450, 1300, 280, 'dokhturov', 'Kienmayer’s advance guard and Dokhturov’s first column, marching on Telnitz'),
       unit(AL, 'infantry', at(PL.sokolnitz, 2400, 500), 450, 1300, 265, 'langeron', 'Langeron’s second column, marching on Sokolnitz'),
       unit(AL, 'infantry', at(PL.pratzen, -700, -900), 450, 1100, 255, 'przybyszewski', 'Przybyszewski’s third column, marching on Sokolnitz castle'),
-      unit(AL, 'infantry', at(PL.pratzen, 800, 0), 500, 1500, 250, 'fourth-column', 'Fourth column under Kolowrat and Miloradovich, with Kutuzov, on the Pratzen'),
+      unit(AL, 'infantry', at(PL.pratzen, 800, 0), 500, 1500, 250, 'fourth-column', 'Fourth column under Kollowrat and Miloradovich, with Kutuzov, on the Pratzen'),
       unit(AL, 'cavalry', at(PL.pratzen, 1800, -1300), 800, 300, 270, 'liechtenstein', 'Liechtenstein’s fifth column of cavalry, behind the left'),
       unit(AL, 'infantry', [16.792, 49.181], 1600, 400, 260, 'bagration', 'Bagration’s advance guard on the road to Olmütz'),
     ],

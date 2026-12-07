@@ -1,0 +1,5 @@
+En la mañana del 21 de junio [Hill](@vitoria-puebla-hill) envía la división española de Morillo a los altos de La Puebla, mientras la 2.ª División de Stewart se despliega en la estrecha llanura al sur del río. Gazan envía la brigada de Maransin a expulsar a Morillo de los altos, Hill envía la brigada de [Cadogan](@vitoria-puebla-cadogan) en ayuda de Morillo, y Gazan lanza a los altos la división de reserva de Villatte. Cadogan muere, pero británicos y españoles mantienen la posición.
+
+@image vitoria-print-e6b245
+
+Gazan ve que la columna de [Wellington](@vitoria-puebla-wellington) avanza por la orilla norte del Zadorra para rodear su derecha y pide refuerzos, pero Jourdan, preocupado por su izquierda, envía en cambio parte de las tropas de d'Erlon a vigilar el camino de Logroño. La brigada de Kempt, de la División Ligera, cruza el río en la curva, y Stewart toma la aldea de [Subijana](@vitoria-puebla-subijana) y la defiende frente a dos divisiones de Gazan. Wellington detiene entonces sus ataques para dar tiempo a que llegue Graham.

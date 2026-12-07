@@ -1,0 +1,5 @@
+Ao meio-dia, Villeneuve sinaliza para o combate, e o Fougueux dispara o primeiro tiro contra o [Royal Sovereign](@trafalgar-breaking-sovereign). Mais rápida que os navios que a seguem, a capitânia de Collingwood fica sob o fogo de quatro navios antes de romper a linha pela popa do [Santa Ana](@trafalgar-breaking-santa-ana), do almirante Álava, e varrê-lo com uma bordada. O navio britânico seguinte, o Belleisle, perde os mastros sob o fogo de quatro navios franceses, mas mantém a bandeira hasteada por 45 minutos, até chegar ajuda.
+
+@image trafalgar-breaking-sovereign-36dab7
+
+Nelson leva sua coluna rumo à vanguarda aliada como se fosse atacá-la e depois vira para o centro. Por 40 minutos, o [Victory](@trafalgar-breaking-victory) fica sob um fogo ao qual não pode responder, e seu leme é destruído. Às 12h45, ele corta a linha entre a capitânia de Villeneuve, o [Bucentaure](@trafalgar-breaking-bucentaure), e o Redoutable, e uma bordada de carga tripla através da popa do Bucentaure derruba seus mastros e o tira do combate. O Victory então se engancha no Redoutable, enquanto o Temeraire, o Conqueror e o Neptune enfrentam o Bucentaure.

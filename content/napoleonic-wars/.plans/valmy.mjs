@@ -63,7 +63,7 @@ writePlan(`${G}/020-valmy-cannonade`, {
   },
 });
 
-// --- the attack: the Prussian infantry advances about 200 yards and halts, Kellermann brings up more guns ---
+// --- the attack: the Prussian infantry advances about 180 m and halts, Kellermann brings up more guns ---
 writePlan(`${G}/030-valmy-attack`, {
   bbox,
   emblem: {
@@ -73,8 +73,8 @@ writePlan(`${G}/030-valmy-attack`, {
       ...prussians(-2670, -3250),
     ],
     arrows: [
-      arrow('prussia', [[-1100, -3020], [-1100, -2570]], 150, 'prussian-advance', 'The Prussian infantry advances about 200 yards and halts'),
-      arrow('prussia', [[500, -3020], [500, -2570]], 150, 'prussian-advance', 'The Prussian infantry advances about 200 yards and halts'),
+      arrow('prussia', [[-1100, -3020], [-1100, -2570]], 150, 'prussian-advance', 'The Prussian infantry advances about 180 m and halts'),
+      arrow('prussia', [[500, -3020], [500, -2570]], 150, 'prussian-advance', 'The Prussian infantry advances about 180 m and halts'),
       arrow('france', [[1100, 1100], [1050, 450], [900, -100]], 110, 'guns-forward', 'Kellermann brings up more guns'),
     ],
   },

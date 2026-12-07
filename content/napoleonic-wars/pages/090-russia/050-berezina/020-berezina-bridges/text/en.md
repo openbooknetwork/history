@@ -1,4 +1,4 @@
-On 25 November [Eblé’s](@berezina-bridges-eble) pontonniers begin work at Studienka, where the river is 20 to 30 metres wide, full of drifting ice and bordered by swampy banks. On the morning of 26 November the French find that Yefim Chaplits’s Russian detachment has left its camp at Brili on the far bank. Forty cavalrymen cross the river and cover 400 men who follow in boats and secure the west bank.
+On 25 November [Eblé’s](@berezina-bridges-eble) pontonniers begin work at Studienka, where the river is 20 to 30 metres wide, full of drifting ice and bordered by swampy banks. On the morning of 26 November the French find that Yefim Chaplits’s Russian detachment has left its camp at Brili on the far bank. Forty cavalrymen cross the river to cover 400 men, who follow in boats and secure the west bank.
 
 @image berezina-studienka-882f7f
 

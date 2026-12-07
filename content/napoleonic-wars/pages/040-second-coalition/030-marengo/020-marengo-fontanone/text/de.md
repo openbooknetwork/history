@@ -1,0 +1,7 @@
+[Melas](@marengo-fontanone-melas) hat etwa 30 000 Mann und 100 Geschütze gegen 22 000 Franzosen mit 15 Geschützen. Sein Heer überquert ab etwa 6 Uhr auf zwei Brücken in einer engen Flussschleife die Bormida, und um 9 Uhr ist der Angriff voll im Gang. Auf dem rechten Flügel drängen Frimonts Vorhut und O’Reillys Division, etwa 4 500 Mann, nach Süden gegen La Stortiglione. Im Zentrum führt Melas etwa 18 000 Mann gegen Marengo, während [Ott](@marengo-fontanone-ott) mit 7 500 Mann wartet, bis die Straße frei ist, und dann nach Nordosten gegen [Castel Ceriolo](@marengo-fontanone-castel-ceriolo) marschiert.
+
+@image marengo-melas-3b2b20
+
+Gardannes Division, vor dem Fontanone aufgestellt, hält den österreichischen Aufmarsch lange auf, bevor sie hinter den Bach zurückweicht, wo [Victor](@marengo-fontanone-victor) Chambarlhacs Division heranführt. Der Angriff [Hadiks](@marengo-fontanone-hadik) über den Bach gerät von zwei Seiten unter Feuer und scheitert, und Hadik wird tödlich verwundet. Danach greift Kaims Division an und wird bis 11 Uhr aufgehalten, während auf dem französischen linken Flügel Kellermanns Reiterei Pilattis Dragoner zurückwirft.
+
+Bonaparte, 5 km entfernt, erkennt gegen 10 Uhr, dass dies der österreichische Hauptangriff ist. Er lässt Desaix rufen und führt seine Reserven heran. [Lannes](@marengo-fontanone-lannes) entfaltet sich auf Victors rechtem Flügel nördlich von Marengo, und gegen 11:30 Uhr nimmt Otts Kolonne Castel Ceriolo.

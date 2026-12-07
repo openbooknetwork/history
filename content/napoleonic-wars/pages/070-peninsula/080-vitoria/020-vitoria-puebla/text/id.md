@@ -1,0 +1,5 @@
+Pada pagi 21 Juni [Hill](@vitoria-puebla-hill) mengirim divisi Spanyol di bawah Morillo mendaki Dataran Tinggi La Puebla, sementara Divisi ke-2 Stewart mengambil posisi di dataran sempit di selatan sungai. Gazan mengirim brigade Maransin untuk mengusir Morillo dari dataran tinggi, Hill mengirim brigade [Cadogan](@vitoria-puebla-cadogan) untuk membantu Morillo, dan Gazan mengerahkan divisi cadangan Villatte di dataran tinggi. Cadogan tewas, tetapi pasukan Britania dan Spanyol tetap bertahan.
+
+@image vitoria-print-e6b245
+
+Gazan melihat kolone [Wellington](@vitoria-puebla-wellington) bergerak menyusuri tepi utara Sungai Zadorra untuk memutari sayap kanannya dan meminta bala bantuan. Namun Jourdan, yang mencemaskan sayap kirinya, malah mengirim sebagian pasukan d’Erlon untuk menjaga jalan ke Logroño. Brigade Kempt dari Divisi Ringan menyeberangi sungai di kelokan, dan Stewart merebut desa [Subijana](@vitoria-puebla-subijana) dan mempertahankannya dari dua divisi Gazan. Wellington lalu menghentikan serangannya untuk memberi Graham waktu tiba.

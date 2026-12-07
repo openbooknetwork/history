@@ -1,0 +1,7 @@
+Pukul 18.00 Napoleon memerintahkan serangan ke bagian tengah Austria di balik Kali Russbach untuk mematahkan barisan itu sebelum Adipati Agung Johann tiba. Setelah pemboman sejak pukul 19.00, [Oudinot](@wagram-eve-oudinot) mengirim sebagian korpsnya menyeberangi kali melawan Baumersdorf, yang dipertahankan brigade Hardegg dari Korps II Hohenzollern. Infanteri Ringan ke-10 dan Infanteri Lini ke-57 mendaki lereng di samping desa yang terbakar, tetapi kocar-kacir ketika Hohenzollern memimpin 500 penunggang kuda chevau-léger Vincent melawan mereka.
+
+Lebih ke barat, Étienne [Macdonald](@wagram-eve-macdonald) memimpin divisi Pierre Dupas dan Jean Maximilien Lamarque mendaki dataran tinggi di Deutsch-Wagram, tersembunyi oleh asap. Sebagian Korps I Bellegarde mundur, tetapi dalam asap itu pasukan Prancis menembaki sekutu Sachsen mereka. Serangan balik yang dipimpin Karl, yang terluka ringan, memukul mundur para penyerang menyeberangi Kali Russbach. Sekitar pukul 21.00 pasukan Sachsen di bawah [Bernadotte](@wagram-eve-bernadotte) memasuki Deutsch-Wagram dari barat, saling tembak dalam asap, dan kocar-kacir.
+
+[Davout](@wagram-eve-davout) menyerang Markgrafneusiedl sejak pukul 21.00, dengan Friant dan Morand menyeberangi kali di sebelah timur dan Gudin dan Puthod maju melalui Grosshofen, lalu menghentikan serangan pukul 22.00. Pertempuran mereda menjelang pukul 23.00. Karl memerintahkan serangan di sepanjang garis pada pukul 04.00 untuk mengepung kedua ujung barisan Prancis yang lebih pendek.
+
+@image wagram-roehn-a7d60e

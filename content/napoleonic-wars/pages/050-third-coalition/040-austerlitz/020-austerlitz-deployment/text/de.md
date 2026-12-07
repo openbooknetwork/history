@@ -1,0 +1,7 @@
+Vor dem Morgengrauen des 2. Dezember verlassen die alliierten Kolonnen die [Pratzen](@austerlitz-deployment-pratzen) in Richtung Goldbach. Kienmayers Vorhut und Dochturows erste Kolonne marschieren auf Telnitz, Langerons zweite Kolonne und Przybyszewskis dritte auf Sokolnitz. Die vierte Kolonne unter Kolowrat und Miloradowitsch, mit Kutusow, soll ihnen über die Höhen folgen. [Buxhoeveden](@austerlitz-deployment-buxhoeveden) befehligt diesen linken Flügel von etwa 43 000 Mann.
+
+@image austerlitz-deployment-cuirassiers-b52835
+
+[Napoleon](@austerlitz-deployment-napoleon) hält den Goldbach von Telnitz bis zum Schloss Sokolnitz mit Legrands Division aus Soults Korps, anfangs rund 5 000 Mann. Davouts III. Korps, das in 48 Stunden 110 km von Wien heranmarschiert, soll den rechten Flügel auf etwa 12 500 Mann bringen. Saint-Hilaires und Vandammes Divisionen aus Soults Korps, 16 000 Mann, warten im Nebel in der Niederung zwischen Puntowitz und Girzikowitz, gegenüber der Pratzen.
+
+Im Norden stehen Lannes’ V. Korps und Murats Reiterei quer über der Straße nach Olmütz, mit einem Regiment und 18 Geschützen auf dem [Santon](@austerlitz-deployment-santon), Bagration und Liechtensteins Reiterei gegenüber. Bernadottes I. Korps, die Grenadiere und die Kaiserliche Garde stehen in Reserve hinter dem Zentrum, nahe Napoleons Gefechtsstand auf dem Žuráň-Hügel. Insgesamt hat Napoleon etwa 72 000 Mann und 157 Geschütze, die Alliierten etwa 85 000 mit 318 Geschützen.

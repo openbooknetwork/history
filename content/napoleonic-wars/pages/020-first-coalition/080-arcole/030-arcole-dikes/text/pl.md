@@ -1,0 +1,5 @@
+16 listopada Alvinczi wysyła Proverę z sześcioma batalionami od Belfiore i [Mittrowsky’ego](@arcole-dikes-mittrowsky) z 14 batalionami na południe od Arcole, aby o świcie spotkali się przy francuskim przyczółku. Provera wpada na Massénę, generał [Brabeck](@arcole-dikes-brabeck) ginie, a Austriacy zostają odparci do Belfiore, tracąc pięć dział. Mittrowsky i Augereau walczą ze zmiennym szczęściem przez całe przedpołudnie, aż Austriacy cofają się do Arcole.
+
+@image arcole-ronco-96cdeb
+
+Mittrowsky ustawia cztery bataliony pod wodzą pułkownika [Stickera](@arcole-dikes-sticker) na zachodniej grobli Alpone, obsadza wschodnią groblę czterema batalionami pod wodzą [Brigida](@arcole-dikes-brigido), a resztę ludzi stłacza w Arcole. Powtarzane przez cały dzień ataki Bonapartego na wieś zawodzą. Zawodzą też próby przeprawy przez Adygę pod [Albaredo](@arcole-dikes-albaredo), którego strzegą teraz dwa bataliony austriackie, i przez Alpone blisko ujścia. O zmroku Masséna i Augereau cofają się w stronę przyczółka, ale silne oddziały pozostają po austriackiej stronie Adygi.

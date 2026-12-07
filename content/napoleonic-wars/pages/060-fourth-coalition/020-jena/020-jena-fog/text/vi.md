@@ -1,0 +1,5 @@
+Vào khoảng 6 giờ sáng, trong sương mù dày đặc, quân đoàn của [Lannes](@jena-fog-lannes) tiến xuống từ Landgrafenberg với sư đoàn của Suchet bên phải và sư đoàn của Gazan bên trái. Họ đánh bật đội tiền quân của [Tauentzien](@jena-fog-tauentzien) khỏi Closewitz và Cospeda và đẩy lùi qua cao nguyên về phía Vierzehnheiligen. [Napoleon](@jena-fog-napoleon) giữ Cận vệ Đế chế trên đỉnh phía sau họ.
+
+@image jena-fog-meissonier-30522b
+
+Các cánh quân Pháp lần lượt kéo lên. Bên phải, sư đoàn của [Saint-Hilaire](@jena-fog-soult) thuộc Quân đoàn IV của Soult leo lên từ thung lũng sông Saale, tấn công cánh trái quân Phổ và cắt nó khỏi phần còn lại của quân đội [Hohenlohe](@jena-fog-hohenlohe). Bên trái, Quân đoàn VII của [Augereau](@jena-fog-augereau) hành quân ngược thung lũng Muhltal từ Jena về phía Isserstedt. Hohenlohe, người đã đánh giá sai sức mạnh và hướng của cuộc tấn công, đưa các sư đoàn của mình từ doanh trại lên để lập một phòng tuyến trước Vierzehnheiligen, với quân Sachsen ở cánh phải.

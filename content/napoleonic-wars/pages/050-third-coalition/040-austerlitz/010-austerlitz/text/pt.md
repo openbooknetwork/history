@@ -1,0 +1,11 @@
+Depois de Ulm, a Grande Armée segue os russos de Kutuzov e os austríacos restantes Danúbio abaixo. Kutuzov trava um combate de retaguarda em [Amstetten](@austerlitz-amstetten) em 5 de novembro, atravessa para a margem norte e destrói as pontes e, em 11 de novembro, cai sobre a divisão de Gazan, do corpo de Mortier, em [Dürenstein](@austerlitz-durenstein), onde cada lado perde cerca de 4.000 homens. Em 13 de novembro, Murat e Lannes tomam intacta a ponte do Danúbio em [Viena](@austerlitz-vienna), alegando que um armistício foi assinado. Em Viena, os franceses encontram 100.000 mosquetes e 500 canhões.
+
+@image austerlitz-kutuzov-1c891e
+
+Kutuzov recua para o norte, até a Morávia, para se juntar ao exército de Buxhoeveden. Sua retaguarda sob Piotr Bagration, cerca de 7.000 homens, detém Murat e Lannes em [Schöngrabern](@austerlitz-schongrabern), perto de Hollabrunn. Murat a toma pelo exército russo inteiro e aceita uma proposta de armistício e, quando ataca em 16 de novembro, Bagration resiste por seis horas antes de se retirar em ordem. Os aliados se reúnem em [Olmütz](@austerlitz-olmutz) sob o czar Alexandre I e o imperador Francisco, de 73.000 a 89.000 homens segundo as diferentes contagens.
+
+Napoleão para em Brünn com cerca de 53.000 homens à mão. Suas linhas de comunicação são longas e as intenções da Prússia, desconhecidas, e ele precisa de uma batalha. Em 25 de novembro, envia Savary ao quartel-general aliado para falar de paz; em 27 de novembro, aceita uma proposta austríaca de armistício; e ordena a Soult que abandone Austerlitz e as colinas de Pratzen como se estivesse em desordem. Bernadotte é chamado de Iglau, e Davout de Viena.
+
+@image austerlitz-bivouac-df8e2e
+
+Os ajudantes do czar e o chefe de estado-maior austríaco, Franz von Weyrother, insistem num ataque, e o conselho de Kutuzov, de recuar rumo aos Cárpatos, é rejeitado. Os aliados marcham de Olmütz e, em 1º de dezembro, ocupam o Pratzen. Seu conselho adota o plano de Weyrother: quatro colunas devem descer das alturas contra a fraca direita francesa no riacho Goldbach e cortar a estrada de Viena, enquanto Bagration mantém a direita na estrada de Olmütz e a Guarda Russa fica na reserva. Napoleão leva a maior parte de seu exército para o terreno baixo atrás do riacho Bosenitz, fora de vista, e fortifica a colina do Santon, à sua esquerda, com 18 canhões.

@@ -1,0 +1,5 @@
+[Bonaparte](@toulon-bat-bonaparte) reúne canhões de Marselha, de Avinhão e do Exército da Itália, requisita animais de tração e suprimentos, chama de volta artilheiros experientes e treina soldados de infantaria para servir as peças. Em dezembro, os sitiantes têm mais de 100 canhões e cerca de 1.600 artilheiros. Promovido a chef de bataillon em 19 de outubro, ele constrói a bateria da Convenção nas alturas de Arènes, contra o Forte Malbousquet. Novas baterias surgem diante do [Forte Mulgrave](@toulon-bat-mulgrave): a bateria dos Jacobinos, na crista de l’Evescat, em 20 de novembro, e a bateria dos Homens sem Medo, em 28 de novembro.
+
+@image toulon-himely-86ee52
+
+Carteaux é destituído em 11 de novembro e substituído por François Amédée Doppet, um ex-médico, e Doppet, poucos dias depois, pelo experiente general Jacques François [Dugommier](@toulon-bat-dugommier), que adota o plano de Bonaparte. Em 30 de novembro, uma saída aliada sob o tenente-general Charles [O’Hara](@toulon-bat-ohara) toma a bateria da Convenção. Os atacantes perseguem longe demais e são repelidos por um contra-ataque liderado por Dugommier e Bonaparte. O’Hara é ferido e capturado.

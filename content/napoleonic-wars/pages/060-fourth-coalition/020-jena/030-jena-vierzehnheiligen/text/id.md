@@ -1,0 +1,5 @@
+Sekitar pukul 10.00 [Ney](@jena-vierzehnheiligen-ney) tiba dengan barisan depan Korps VI-nya dan, tanpa perintah, menyerang celah di antara [Lannes](@jena-vierzehnheiligen-lannes) dan Augereau dan merebut [Vierzehnheiligen](@jena-vierzehnheiligen-village). Serangannya terlalu jauh. Di bawah tembakan gencar meriam Prusia ia diserang balik dan dikepung kavaleri, dan batalion-batalionnya membentuk formasi segi empat untuk bertahan.
+
+@image jena-vierzehnheiligen-detaille-dcc49d
+
+[Napoleon](@jena-vierzehnheiligen-napoleon) mengirim Lannes untuk membantu Ney dan menyiagakan Garda Kekaisaran di belakang bagian tengah. Para komandan Prusia tidak memanfaatkan keunggulan mereka. Infanteri mereka, termasuk divisi [Grawert](@jena-vierzehnheiligen-grawert), berdiri di tempat terbuka di depan Vierzehnheiligen di bawah tembakan meriam Prancis dan penembak lepas di desa dan kebun-kebunnya. Seorang jenderal Prusia kemudian menulis bahwa pintu masuk desa itu adalah “tempat pertumpahan darah dan pembantaian yang paling mengerikan”.

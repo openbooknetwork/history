@@ -1,0 +1,7 @@
+Để đối phó với Klenau, Napoleon phái quân đoàn của [Massena](@wagram-noon-massena) xuống phía nam, đi ngang qua mặt trận của quân đội Áo, và lấp khoảng trống mà quân đoàn để lại bằng một đại khẩu đội dưới quyền Jacques [Lauriston](@wagram-noon-lauriston). Massena đếm được 84 khẩu pháo, 60 khẩu của Cận vệ và 24 khẩu của Tập đoàn quân Ý, còn bản tin nói đến 100 khẩu. Từ khoảng 11 giờ sáng, các khẩu pháo bắn ở cự li 350 đến 550 m trên một mặt trận rộng khoảng 2 km và đẩy lùi Kollowrat. Các cánh quân của Massena hành quân khoảng 8 km dưới làn đạn pháo Áo và vào khoảng giữa trưa đã thấy Essling.
+
+@image wagram-drouot-b0a716
+
+Để đại khẩu đội có thời gian triển khai, [Bessieres](@wagram-noon-bessieres) phái 2.800 kị binh thiết giáp và kị binh carabinier của Nansouty đánh vào quân Áo gần Sussenbrunn. Họ đánh tan một tiểu đoàn Grenz và chiếm một khẩu đội pháo, nhưng lính phóng lựu lập đội hình ô vuông, kị binh Áo đẩy họ lùi lại, và Bessieres bị một quả đạn pháo hất ngã khỏi ngựa.
+
+Ở phía đông, Davout tấn công từ khoảng 9 giờ 30 phút, phái Gudin và Puthod đánh vào [Markgrafneusiedl](@wagram-noon-tower) trong khi Friant và Morand, cùng kị binh của Montbrun và Grouchy, leo lên cao nguyên từ phía đông. [Nordmann](@wagram-noon-nordmann) bị trọng thương trong một đợt phản công, và gần trưa Friant chiếm ngọn tháp nhà thờ cổ của Markgrafneusiedl. Karl đưa kị binh và năm tiểu đoàn từ khu trung tâm sang, nhưng quân Pháp thắng trận kị binh trên cao nguyên, và vào khoảng 13 giờ Rosenberg bắt đầu lùi về phía Bockfließ.

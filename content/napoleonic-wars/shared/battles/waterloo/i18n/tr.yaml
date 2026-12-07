@@ -1,9 +1,9 @@
 # tr strings for the battle "waterloo".
 # Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
-# default language, and harita build --strict reports them. Regenerate with: harita i18n tr
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n tr
 
 # Britain and its allies, and Prussia
-battle.sides.0.name: "Britanya ve müttefikleri ile Prusya"
+battle.sides.0.name: "Büyük Britanya ve müttefikleri ile Prusya"
 
 # 118,000–120,000: Wellington’s army about 68,000 with 156 guns, Blücher’s about 50,000 with 126 guns
 battle.sides.0.strength: "118.000–120.000: Wellington’ın ordusu 156 topla yaklaşık 68.000, Blücher’inki 126 topla yaklaşık 50.000"
@@ -17,8 +17,8 @@ battle.sides.1.name: "Fransız İmparatorluğu"
 # 72,000–73,000, 246–252 guns
 battle.sides.1.strength: "72.000–73.000, 246–252 top"
 
-# 26,000–27,000: 25,000 killed or wounded, 8,000 captured, 220 guns, and 15,000 deserted after the battle
-battle.sides.1.casualties: "26.000–27.000: 25.000 ölü ya da yaralı, 8.000 esir, 220 top, savaştan sonra 15.000 kaçak"
+# 26,000–27,000: 25,000 killed or wounded, 8,000 captured (6,000–7,000 of them wounded), 220 guns, and 15,000 deserted after the battle
+battle.sides.1.casualties: "26.000–27.000: 25.000 ölü ya da yaralı, 8.000 esir (6.000–7.000’i yaralı), 220 top, savaştan sonra 15.000 kaçak"
 
 # Battle of Waterloo
 battle.name: "Waterloo Muharebesi"
@@ -38,7 +38,7 @@ battle.sides.0.commanders.0: "Wellington Dükü"
 battle.sides.0.commanders.1: "Uxbridge Kontu"
 
 # William, Prince of Orange
-battle.sides.0.commanders.4: "Orange Prensi Willem"
+battle.sides.0.commanders.4: "Orange Prensi"
 
 # Napoleon
 battle.sides.1.commanders.0: "Napolyon"

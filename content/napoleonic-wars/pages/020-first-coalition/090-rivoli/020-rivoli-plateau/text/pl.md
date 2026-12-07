@@ -1,0 +1,5 @@
+Płaskowyż [Rivoli](@rivoli-plat-rivoli) wznosi się nad wąwozem Adygi, a na północy i zachodzie ciągną się zbocza Monte Baldo. Droga z Tyrolu biegnie wzdłuż rzeki i wspina się na płaskowyż stromym przesmykiem poniżej Rivoli. Rankiem 14 stycznia [Alvinczi](@rivoli-plat-alvinczi) ma trzy kolumny połączone między Caprino na prawym skrzydle a kaplicą [San Marco](@rivoli-plat-san-marco) na lewym. Brygada [Lusignana](@rivoli-plat-lusignan) obchodzi Francuzów od zachodu, a kolumny Quosdanovicha i Vukassovicha schodzą drogami po obu brzegach Adygi.
+
+@image rivoli-mccabe-81b3da
+
+Przed świtem [Joubert](@rivoli-plat-joubert) atakuje i wypiera Austriaków spod kaplicy San Marco. O 9.00 brygady Koblosa i Lipthaya kontratakują Francuzów na wzgórzach Trambasore, a kolumna pod wodzą księcia Reussa próbuje obejść prawe skrzydło francuskie przez wąwóz. Na wschodnim brzegu Adygi Vukassovich ustawia baterie naprzeciw wsi [Osteria](@rivoli-plat-osteria). Ich ogień i nacisk Quosdanovicha wypierają Francuzów z Osterii na płaskowyż.

@@ -1,0 +1,7 @@
+Poco prima delle 17:00 [Desaix](@marengo-desaix-desaix) raggiunge Bonaparte a nord di Cascina Grossa con la notizia che la divisione di Boudet, 6.000 uomini e 9 cannoni, è poco più indietro. La divisione si schiera davanti a [San Giuliano](@marengo-desaix-san-giuliano), con il 9º reggimento di fanteria leggera al margine delle vigne, mentre Monnier e Lannes si riordinano a nord. [Marmont](@marengo-desaix-marmont) raccoglie i cannoni francesi rimasti contro la testa della colonna austriaca.
+
+La divisione di Boudet respinge la brigata di testa di Saint-Julien, e [Zach](@marengo-desaix-zach) fa avanzare i granatieri di Lattermann. Mentre i cannoni di Marmont sparano a mitraglia a distanza ravvicinata ed esplode un carro di munizioni austriaco, [Kellermann](@marengo-desaix-kellermann) carica i granatieri sul fianco con circa 400 cavalieri pesanti, e i granatieri cedono. Nell’attacco Desaix cade da cavallo colpito a morte, e Zach viene fatto prigioniero con almeno 2.000 uomini.
+
+@image marengo-broc-cec6ca
+
+Kellermann e Murat mettono in rotta i dragoni Liechtenstein, e il panico si estende alla fanteria austriaca, che rifluisce verso la Bormida. O’Reilly e Frimont tengono il villaggio di Marengo fino al buio, e Ott si apre la strada fino alla testa di ponte. Gli austriaci perdono circa 6.500 uomini tra morti e feriti e quasi 8.000 prigionieri, i francesi circa 4.700 tra morti e feriti e 900 dispersi o prigionieri. Il 15 giugno, con la convenzione di Alessandria, Melas accetta di sgomberare l’Italia a ovest del Ticino.

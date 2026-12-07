@@ -1,0 +1,9 @@
+[Napoléon](@waterloo-18-napoleon-leaves) envoie les huit bataillons de la Jeune Garde au secours de Lobau. Ils prennent Plancenoit et le reperdent, et deux bataillons de la Vieille Garde le reprennent à la baïonnette. Sur la gauche alliée, le Ier corps prussien de Zieten arrive vers 18 h, et l’officier de liaison prussien Müffling le persuade de marcher droit au secours de Wellington. Ses troupes reprennent Papelotte et La Haie et repoussent la division Durutte, et Wellington peut déplacer de la cavalerie de sa gauche vers son centre affaibli.
+
+@image waterloo-plancenoit-2e613c
+
+Vers 19 h 30, Napoléon engage sa dernière réserve, cinq bataillons de la Moyenne Garde menés par [Ney](@waterloo-18-ney-guard), avec trois bataillons de la Vieille Garde derrière eux. Les grenadiers enfoncent la brigade de Halkett, mais sont arrêtés par l’artillerie à cheval néerlandaise et par une charge à la baïonnette de la division néerlandaise de Chassé. Plus à l’ouest, les chasseurs franchissent la crête et reçoivent à bout portant les salves de 1 500 Foot Guards britanniques sous Peregrine Maitland, et le 52e d’infanterie légère de Colborne pivote sur leur flanc et les met en déroute. Le cri « La Garde recule » se répand, et Wellington donne le signal d’une avance générale.
+
+Les brigades de Bülow et de Pirch prennent Plancenoit pour la dernière fois, et l’armée française se disloque. Napoléon quitte le champ de bataille depuis un carré de la Vieille Garde près de la [Belle-Alliance](@waterloo-18-belle-alliance), où Wellington et Blücher se rencontrent vers 21 h, et Gneisenau poursuit les fuyards jusqu’à Genappe. L’armée de Napoléon perd de 24 000 à 26 000 tués et blessés, dont 6 000 à 7 000 prisonniers, celle de Wellington environ 17 000 hommes et celle de Blücher environ 7 000.
+
+@image waterloo-maclise-7f9133

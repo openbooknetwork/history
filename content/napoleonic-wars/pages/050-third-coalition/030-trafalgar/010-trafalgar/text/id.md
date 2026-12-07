@@ -1,0 +1,11 @@
+Pada Maret 1805 Napoleon memerintahkan armada-armadanya menerobos blokade, bersatu di Hindia Barat, dan kembali untuk melindungi penyeberangan ke Inggris. Ganteaume dengan 21 kapal garis di [Brest](@trafalgar-brest) tidak dapat menembus blokade. Villeneuve berlayar dari [Toulon](@trafalgar-toulon) dengan 11 kapal garis pada 30 Maret, menghindari Nelson dengan lewat di sebelah barat Kepulauan Balearik, dan melewati Selat Gibraltar pada 8 April. Di Cádiz ia menjemput kapal Prancis Aigle, dan enam kapal Spanyol di bawah Federico Gravina mengikutinya ke Martinik, tempat ia tiba pada 14 Mei.
+
+@image trafalgar-villeneuve-7d528f
+
+Nelson mengejarnya menyeberangi Samudra Atlantik dan berlabuh di Barbados pada 4 Juni. Mendengar bahwa Nelson sudah dekat, Villeneuve berlayar ke Eropa pada 11 Juni. Pada 22 Juli, 15 kapal Robert Calder mencegat 20 kapalnya di lepas [Tanjung Finisterre](@trafalgar-finisterre), dan di tengah kabut dan cahaya yang mulai redup pasukan Britania merebut dua kapal Spanyol. Villeneuve singgah di Vigo dan Ferrol, berlayar lagi pada 10 Agustus dengan perintah menuju Brest, lalu berbelok ke selatan dan memasuki Cádiz.
+
+Sebuah armada Britania berkumpul di lepas Cádiz, mula-mula di bawah Cuthbert Collingwood, dan Nelson tiba untuk mengambil alih komando pada 28 September. Ia menempatkan pasukan utamanya sekitar 80 km dari pantai, di luar jarak pandang, dan meninggalkan fregat-fregat untuk mengawasi pelabuhan. Dalam jamuan makan malam di atas HMS Victory ia menjelaskan rencananya kepada para kaptennya: armada akan menyerang dalam dua kolone, memotong barisan musuh di dua tempat, dan memaksa pertempuran jarak dekat, kapal lawan kapal.
+
+@image trafalgar-nelson-7778ce
+
+Pada 16 September Napoleon memerintahkan armada gabungan masuk ke Laut Tengah untuk mendaratkan pasukan di Napoli, dan ia mengirim Laksamana François Rosily untuk menggantikan Villeneuve. Ketika mendengar pada 18 Oktober bahwa Rosily telah tiba di Madrid, Villeneuve memerintahkan armada berlayar. Karena angin lemah, hampir sepanjang 20 Oktober habis untuk keluar dari pelabuhan. Ke-33 kapal garis itu mengarah ke Selat Gibraltar dalam tiga kolone. Malam itu, setelah diperingatkan bahwa kapal-kapal Britania mengikuti mereka, Villeneuve memerintahkan mereka membentuk satu barisan.

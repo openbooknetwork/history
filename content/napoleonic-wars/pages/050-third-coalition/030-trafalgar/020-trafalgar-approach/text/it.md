@@ -1,0 +1,7 @@
+All’alba del 21 ottobre la flotta britannica si trova a circa 34 km a nord-ovest di Capo Trafalgar, con la flotta franco-spagnola tra sé e il capo. Alle 6 [Nelson](@trafalgar-approach-nelson) ordina alle sue navi di prepararsi alla battaglia. Formano due colonne: la colonna sopravvento di Nelson, a bordo della HMS Victory, a nord, e la colonna sottovento di [Collingwood](@trafalgar-approach-collingwood), a bordo della HMS Royal Sovereign, a sud. Con il vento in poppa spiegano tutte le vele, ma con la brezza leggera l’avvicinamento richiede ore.
+
+@image trafalgar-approach-pocock-5e241a
+
+Alle 8 [Villeneuve](@trafalgar-approach-villeneuve) ordina alla flotta di virare insieme e di tornare verso Cadice. La virata inverte la sua linea, così che ora è in testa la divisione di retroguardia di [Dumanoir](@trafalgar-approach-dumanoir), e con il vento debole e incostante gli equipaggi inesperti impiegano quasi un’ora e mezza. La flotta franco-spagnola finisce disposta in una mezzaluna irregolare lunga circa 8 km, diretta a nord, con le navi più lente sottovento, più vicine alla costa.
+
+Nelson ha 27 vascelli con circa 17.000 uomini e 2.148 cannoni. Villeneuve ne ha 33, 18 francesi e 15 spagnoli, con circa 30.000 uomini e circa 2.600 cannoni, tra cui la Santísima Trinidad da 130 cannoni. Alle 11:45 la Victory issa il segnale di Nelson: «L’Inghilterra si aspetta che ognuno faccia il proprio dovere».

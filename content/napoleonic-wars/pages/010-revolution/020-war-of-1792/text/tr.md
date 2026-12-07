@@ -6,6 +6,6 @@ Dumouriez, halkın Avusturya yönetimine karşı ayaklanacağını umduğu Avust
 
 @image war-1792-brunswick-96afdd
 
-10 Ağustos’ta Paris Ulusal Muhafızı ile [Marsilya](@war-1792-marseille) ve Bretanya’dan gelen fédéré gönüllüleri, İsviçre Muhafızlarının savunduğu Tuileries Sarayı’na saldırır. Muhafızlardan yüzlercesi ve saldıranlardan yaklaşık 400 kişi ölür. Kraliyet ailesi Meclis’e sığınır, Meclis de kralı görevden uzaklaştırır ve bir Ulusal Konvansiyon için seçim çağrısı yapar.
+10 Ağustos’ta Paris’teki Ulusal Muhafızlar ile [Marsilya](@war-1792-marseille) ve Bretonya’dan gelen fédéré gönüllüleri, İsviçre Muhafızlarının savunduğu Tuileries Sarayı’na saldırır. Muhafızlardan yüzlercesi ve saldıranlardan yaklaşık 400 kişi ölür. Kraliyet ailesi Meclis’e sığınır, Meclis de kralı görevden uzaklaştırır ve bir Ulusal Konvansiyon için seçim çağrısı yapar.
 
 @image war-1792-tuileries-14b483

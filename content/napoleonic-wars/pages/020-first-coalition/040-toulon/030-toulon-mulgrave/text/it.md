@@ -1,0 +1,5 @@
+Nella notte tra il 17 e il 18 dicembre, sotto una pioggia battente, [Dugommier](@toulon-mul-dugommier) lancia l’assalto generale. La colonna principale attacca il forte Mulgrave, mentre [La Poype](@toulon-mul-lapoype) colpisce le difese orientali sul Mont Faron. La pioggia rende inservibili i moschetti, e gran parte dei combattimenti si svolge alla baionetta. Le prime truppe repubblicane che entrano nelle opere vengono respinte, poi i rinforzi sopraffanno la guarnigione, e [Bonaparte](@toulon-mul-bonaparte) è ferito alla coscia da una baionetta.
+
+@image toulon-reprise-14b696
+
+I francesi occupano poi l’Eguillette e Balaguier e fanno avanzare cannoni che possono sparare su entrambe le rade. Le truppe di La Poype prendono posizioni chiave sul Mont Faron. In un consiglio a bordo della [Victory](@toulon-mul-victory), la nave ammiraglia di Hood, il 18 dicembre i comandanti alleati decidono che la flotta non può più restare nel porto e che la guarnigione non può tenere la città senza di essa.

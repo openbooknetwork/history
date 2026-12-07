@@ -1,4 +1,4 @@
-After Vitoria the allies reach the Pyrenees in early July 1813 and lay siege to [San Sebastián](@toulouse-san-sebastian) and Pamplona. On 11 July Napoleon gives Marshal Soult command of all French troops in Spain. Soult attacks through the passes of Maya and Roncesvalles on 25 July and comes within ten miles of Pamplona, but is repulsed at [Sorauren](@toulouse-sorauren) on 28 and 30 July and falls back into France, having lost 1,313 killed, 8,582 wounded and 2,702 captured.
+After Vitoria the allies reach the Pyrenees in early July 1813 and lay siege to [San Sebastián](@toulouse-san-sebastian) and Pamplona. On 11 July Napoleon gives Marshal Soult command of all French troops in Spain. Soult attacks through the passes of Maya and Roncesvalles on 25 July and comes within 16 km of Pamplona, but is repulsed at [Sorauren](@toulouse-sorauren) on 28 and 30 July and falls back into France, having lost 1,313 killed, 8,582 wounded and 2,702 captured.
 
 @image toulouse-pyrenees-79773e
 

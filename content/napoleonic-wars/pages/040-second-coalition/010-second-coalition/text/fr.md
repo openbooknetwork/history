@@ -1,0 +1,11 @@
+L’expédition d’Égypte et la prise de Malte, dont les chevaliers avaient choisi le tsar Paul Ier pour protecteur, contribuent à former une nouvelle coalition. [Naples](@second-coalition-naples) s’allie à l’Autriche en mai 1798 et à la Russie en novembre, et la Russie s’allie à l’Empire ottoman et à la Grande-Bretagne en décembre. La Prusse reste neutre, et la Grande-Bretagne et l’Autriche combattent côte à côte sans traité formel. Le 29 novembre, une armée napolitaine commandée par le général autrichien Karl Mack occupe Rome, mais les Français la repoussent et, sous Jean-Étienne Championnet, prennent Naples en janvier 1799.
+
+La guerre avec l’Autriche reprend en mars 1799. L’archiduc Charles bat Jourdan à Ostrach le 21 mars, puis à Stockach le 25 mars, et l’oblige à se retirer. En Italie, le feld-maréchal russe Alexandre Souvorov, qui commande les armées autrichienne et russe, bat Moreau à Cassano le 27 avril et entre à Milan deux jours plus tard. Il bat Macdonald, qui remonte de Naples, à la [Trebbia](@second-coalition-trebbia) en juin, puis Joubert, qui est tué, à [Novi](@second-coalition-novi) le 15 août, et à la fin de l’année les Français ne tiennent plus grand-chose en Italie en dehors de Gênes.
+
+@image second-coalition-trebbia-604301
+
+En Suisse, Masséna perd la première bataille de Zurich en juin et tient une ligne derrière la Limmat et l’Aar. Quand l’archiduc Charles part pour l’Allemagne, Masséna attaque le corps russe d’Alexandre Korsakov à Zurich les 25 et 26 septembre et l’en chasse, tandis que Soult bat les Autrichiens de Friedrich von Hotze sur la Linth, où Hotze est tué. Souvorov, qui franchit le Saint-Gothard depuis l’Italie pour rejoindre Korsakov, arrive trop tard et met son armée à l’abri en la menant vers l’est à travers les montagnes.
+
+@image second-coalition-zurich-8cd351
+
+Le 27 août, une armée anglo-russe commandée par le duc d’York débarque en Hollande-Septentrionale, et la flotte batave se rend sans tirer un coup de feu. Après une défaite à [Castricum](@second-coalition-castricum), les alliés acceptent à Alkmaar, le 18 octobre, de se retirer, et ils sont partis le 19 novembre. Irrité contre l’Autriche et la Grande-Bretagne, Paul Ier retire la Russie de la coalition.

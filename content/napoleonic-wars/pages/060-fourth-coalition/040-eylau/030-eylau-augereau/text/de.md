@@ -1,0 +1,7 @@
+Am Morgen des 8. Februar stehen sich die Heere bei fallendem Schnee auf zwei parallelen Höhenrücken gegenüber, 67 000 Russen mit 400 Geschützen gegen 49 000 Franzosen mit 300. Bennigsen eröffnet mit seiner Artillerie, und die französischen Geschütze antworten. Die Russen greifen den französischen linken Flügel am Windmühlenhügel neben Eylau an, während [Davouts](@eylau-augereau-davout) III. Korps von Süden her gegen den russischen linken Flügel einzutreffen beginnt.
+
+@image eylau-augereau-bennigsen-45bbee
+
+Um das russische Zentrum zu binden und Davout zu helfen, schickt [Napoleon](@eylau-augereau-napoleon) das VII. Korps [Augereaus](@eylau-augereau-augereau) und Saint-Hilaires Division aus Soults Korps vor. Augereau ist krank und muss auf sein Pferd gehoben werden. Als sie abmarschieren, kommt ein Schneesturm auf, Augereaus Kolonnen verirren sich und geraten nach links ab und treffen vor einer Batterie von [70 Geschützen](@eylau-augereau-battery) auf die russische Linie, dabei auch unter dem Feuer ihrer eigenen Artillerie. Das Korps verliert 929 Tote und 4 271 Verwundete, und das 14. Linienregiment, dem der Rückzug abgeschnitten ist, kämpft, wo es steht, bis es vernichtet ist.
+
+Die Russen gehen zum Gegenangriff über und stoßen in das zerschlagene französische Zentrum vor. Eine Kolonne von etwa 5 000 russischen Infanteristen erreicht den Rand von Eylau, wo Napoleon die Schlacht vom Kirchturm aus leitet, und wird von Bataillonen der Garde und von Reiterei aufgehalten, die ihr in den Rücken fällt.

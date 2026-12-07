@@ -1,4 +1,4 @@
-Valmy’den sonra Fransız orduları taarruza geçer. Savoya’yı ve Nice’i işgal ederler, ekimde General Adam Philippe de Custine Ren üzerindeki Speyer, Worms ve [Mainz’ı](@jemappes-mainz) alır ve Frankfurt’a ulaşır. Dumouriez önce Avusturyalıların kuşattığı Lille’i kurtarır, 27 Ekim’de de Avusturya Hollandası’na girer. Ordusunun büyük bölümünü Valenciennes önünde toplar ve Mons ile [Brüksel](@jemappes-brussels) yolu üzerine yürür.
+Valmy’den sonra Fransız orduları taarruza geçer. Savoie’yı ve Nice’i işgal ederler, ekimde General Adam Philippe de Custine Ren üzerindeki Speyer, Worms ve [Mainz’ı](@jemappes-mainz) alır ve Frankfurt’a ulaşır. Dumouriez önce Avusturyalıların kuşattığı Lille’i kurtarır, 27 Ekim’de de Avusturya Hollandası’na girer. Ordusunun büyük bölümünü Valenciennes önünde toplar ve Mons ile [Brüksel](@jemappes-brussels) yolu üzerine yürür.
 
 @image jemappes-boussu-e51033
 

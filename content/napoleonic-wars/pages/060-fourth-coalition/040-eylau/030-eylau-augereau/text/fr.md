@@ -1,0 +1,7 @@
+Au matin du 8 février, les armées se font face sur deux crêtes parallèles sous la neige, 67 000 Russes avec 400 canons contre 49 000 Français avec 300. Bennigsen ouvre le feu avec son artillerie, et les canons français répondent. Les Russes attaquent la gauche française à la butte du moulin, près d’Eylau, tandis que le IIIe corps de [Davout](@eylau-augereau-davout) commence à arriver du sud contre la gauche russe.
+
+@image eylau-augereau-bennigsen-45bbee
+
+Pour fixer le centre russe et aider Davout, [Napoléon](@eylau-augereau-napoleon) fait avancer le VIIe corps d’[Augereau](@eylau-augereau-augereau) et la division Saint-Hilaire du corps de Soult. Augereau est malade et doit être aidé pour monter à cheval. Une tempête de neige se lève au moment où ils s’élancent, les colonnes d’Augereau perdent leur direction et dérivent vers la gauche, et elles viennent frapper la ligne russe devant une batterie de [70 canons](@eylau-augereau-battery), sous le feu de leur propre artillerie aussi. Le corps perd 929 tués et 4 271 blessés, et le 14e de ligne, incapable de reculer, combat sur place jusqu’à sa destruction.
+
+Les Russes contre-attaquent dans le centre français disloqué. Une colonne d’environ 5 000 fantassins russes atteint la lisière d’Eylau, où Napoléon dirige la bataille depuis le clocher de l’église, et elle est arrêtée par des bataillons de la Garde et par de la cavalerie qui tombent sur ses arrières.

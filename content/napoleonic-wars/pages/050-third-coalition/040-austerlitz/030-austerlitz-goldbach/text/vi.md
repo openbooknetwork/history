@@ -1,0 +1,7 @@
+Vào khoảng 8 giờ sáng, đội tiền quân Đồng minh tấn công [Telnitz](@austerlitz-goldbach-telnitz), do Trung đoàn bộ binh tuyến 3 của Pháp giữ. Các đợt xung phong liên tiếp đánh bật quân Pháp khỏi làng và đẩy họ qua con suối Goldbach. Những người đầu tiên của [Davout](@austerlitz-goldbach-davout) đến nơi, đánh bật quân Đồng minh khỏi Telnitz rồi lại để mất làng vào tay kị binh khinh kị, và pháo binh Pháp chặn đứng mọi đợt tấn công tiếp theo từ trong làng ra.
+
+@image austerlitz-goldbach-swebach-092e8b
+
+Cánh quân của [Langeron](@austerlitz-goldbach-langeron) tấn công Sokolnitz, do Trung đoàn khinh binh 26 và lính tán binh giữ. Các đợt tấn công đầu tiên thất bại, và Langeron nã pháo vào làng rồi chiếm được nó, trong khi cánh quân của Przybyszewski tấn công lâu đài. Quân Pháp chiếm lại làng rồi lại mất, cho đến khi sư đoàn của Friant thuộc quân đoàn của Davout giành lại được. Các cánh quân Đồng minh đến muộn: kị binh của Liechtenstein, trên đường chuyển sang cánh phải, đã đụng phải cánh quân của Langeron và làm nó chậm lại.
+
+Trên Pratzen, [Kutuzov](@austerlitz-goldbach-kutuzov) giữ cánh quân thứ tư trên các điểm cao, nhưng Sa hoàng ra lệnh cho nó tiến lên và nó bắt đầu xuống dốc. Vào khoảng 8 giờ 45 phút, sương mù bắt đầu tan, và [Napoleon](@austerlitz-goldbach-napoleon) thấy khu trung tâm của quân Đồng minh đang mỏng dần. Ông hỏi Soult quân của ông cần bao lâu để lên tới các điểm cao, và Soult trả lời: “Chưa đến hai mươi phút, thưa bệ hạ.”

@@ -1,0 +1,65 @@
+# ja strings for the battle "marengo".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ja
+
+# French Republic
+battle.sides.0.name: "フランス共和国"
+
+# 22,000 and 15 guns at first, 28,000 in all
+battle.sides.0.strength: "当初2万2000人と大砲15門、全体で2万8000人"
+
+# 5,600 to about 7,000
+battle.sides.0.casualties: "5,600～約7,000人"
+
+# Habsburg monarchy
+battle.sides.1.name: "ハプスブルク君主国"
+
+# 30,000 and 100 guns
+battle.sides.1.strength: "3万人と大砲100門"
+
+# 6,000 killed or wounded and 8,000 captured. Modern count: 963 killed, 5,518 wounded, 2,921 captured
+battle.sides.1.casualties: "死傷6,000人、捕虜8,000人。現代の集計では戦死963人、負傷5,518人、捕虜2,921人"
+
+# Battle of Marengo
+battle.name: "マレンゴの戦い"
+
+# 14 June 1800
+battle.date: "1800年6月14日"
+
+# French victory
+battle.result: "フランス軍の勝利"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Napoleon Bonaparte
+battle.sides.0.commanders.0: "ナポレオン・ボナパルト"
+
+# Louis Alexandre Berthier
+battle.sides.0.commanders.1: "ルイ・アレクサンドル・ベルティエ"
+
+# Louis Desaix
+battle.sides.0.commanders.2: "ルイ・ドゼー"
+
+# Jean Lannes
+battle.sides.0.commanders.3: "ジャン・ランヌ"
+
+# Claude Victor
+battle.sides.0.commanders.4: "クロード・ヴィクトル"
+
+# François Étienne de Kellermann
+battle.sides.0.commanders.5: "フランソワ・エティエンヌ・ド・ケレルマン"
+
+# Michael von Melas
+battle.sides.1.commanders.0: "ミヒャエル・フォン・メラス"
+
+# Anton von Zach
+battle.sides.1.commanders.1: "アントン・フォン・ザック"
+
+# Peter Karl Ott
+battle.sides.1.commanders.2: "ペーター・カール・オット"
+
+# Konrad Valentin von Kaim
+battle.sides.1.commanders.3: "コンラート・ヴァレンティン・フォン・カイム"
+
+# Karl Joseph Hadik
+battle.sides.1.commanders.4: "カール・ヨーゼフ・ハディク"

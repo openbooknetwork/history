@@ -1,0 +1,7 @@
+Para el cuarto socorro de [Mantua](@rivoli-mantua), Alvinczi reúne 28 000 hombres en el norte, que deben bajar en cinco columnas por el Adigio y por las montañas al este del lago de Garda. Dos fuerzas menores avanzan desde el este: Bajalics con 6200 hombres desde Bassano hacia [Verona](@rivoli-verona), y Provera con 9000 hombres y un tren de pontones desde Padua, para cruzar el Adigio cerca de [Legnago](@rivoli-legnago) y marchar sobre Mantua.
+
+Bonaparte tiene la división de Joubert, de 10 300 hombres, cerca de Rivoli; los 9000 de Masséna en Verona; los 9000 de Augereau tras el Adigio cerca de Legnago; los 4000 de Rey al oeste del lago de Garda, y los 10 000 de Sérurier bloqueando Mantua. La brigada de Victor, de 2000 hombres, y tres pequeñas brigadas de caballería están en reserva. Provera se pone en marcha el 7 de enero de 1797 y Bajalics al día siguiente, y el 10 de enero amenazan Legnago y Verona.
+
+Alvinczi ataca a Joubert el 12 de enero, y Joubert lo contiene. En la tarde del 13 de enero Bonaparte ve que el ataque principal viene del norte y ordena a Masséna, Rey y Victor que marchen a Rivoli. Él mismo llega a la meseta a las 2:00 del 14 de enero, donde Joubert, al que se ha unido Berthier, mantiene una línea en las alturas de Trambasore, al norte de la aldea. Esa noche Provera cruza el Adigio en [Angiari](@rivoli-angiari), aguas arriba de Legnago, y marcha hacia Mantua.
+
+@image rivoli-versailles-6d5cdf

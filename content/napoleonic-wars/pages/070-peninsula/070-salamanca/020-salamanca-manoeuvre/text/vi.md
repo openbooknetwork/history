@@ -1,0 +1,5 @@
+Sáng ngày 22 tháng 7, các sư đoàn của [Marmont](@salamanca-manoeuvre-marmont) kéo đến phía đông nam Salamanca và chiếm [Arapile Lớn](@salamanca-manoeuvre-greater), một ngọn đồi dốc đứng ở góc của một dải đồi hình chữ L. Marmont thấy Sư đoàn 7 của Wellington trên một dải đồi ở phía tây và một đám bụi phía sau nó, và tưởng đó là hậu quân của một đạo quân đang rút lui. Ông phái các sư đoàn của mình đi về phía tây dọc dải đồi phía nam thung lũng để vòng qua cánh phải quân Anh, Thomieres đi đầu cùng kị binh nhẹ của Curto, rồi đến Maucune, Brenier và Clauzel, trong khi Foy và Ferey giữ cạnh ngắn của chữ L, chạy lên phía bắc từ Arapile Lớn.
+
+@image salamanca-arapiles-38e32b
+
+Phần lớn quân đội của Wellington nằm ẩn sau các dải đồi ở phía bắc thung lũng, trong khi Sư đoàn 3 của Pakenham và kị binh Bồ Đào Nha của D’Urban từ Salamanca kéo đến đầu phía tây của thung lũng. Khi cuộc hành quân của Marmont tiếp diễn, sư đoàn đi đầu của ông ngày càng xa phần còn lại của quân đội. Sau đó Wellington ra lệnh cho Sư đoàn 3 tấn công đầu cánh quân Pháp và phái các Sư đoàn 5 và 4 đánh vào cạnh dài của phòng tuyến Pháp, với các Sư đoàn 7 và 6 phía sau.

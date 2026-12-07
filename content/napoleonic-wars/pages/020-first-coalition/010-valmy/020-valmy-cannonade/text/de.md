@@ -1,0 +1,5 @@
+Am Morgen des 20. September stellt [Kellermann](@valmy-cannon-kellermann) sein Heer in einem weiten Bogen auf den Höhen westlich von Valmy auf, den linken Flügel an der Straße nach Châlons, das Zentrum auf dem Hügel einer alten Windmühle und den rechten Flügel auf dem [Mont Yvron](@valmy-cannon-yvron). Er lässt die Windmühle abreißen, damit die feindlichen Kanoniere sie nicht zum Zielen nutzen können. Dumouriez’ Heer bleibt südöstlich von Sainte-Menehould, und die Truppen Beurnonvilles stehen hinter Kellermann.
+
+@image valmy-windmill-627be4
+
+Die Preußen kommen aus den Wäldern auf die Höhen um das Gasthaus La Lune, mit dem Rücken nach Paris. [Braunschweig](@valmy-cannon-brunswick) hat dort etwa 34 000 Mann und 54 Geschütze, Kellermann etwa 36 000 Mann und 40 Geschütze. Nebel und Regen verderben zunächst das französische Feuer, doch eine Batterie beim Gasthaus La Lune hält die preußische Reiterei auf. Es folgt ein Artillerieduell auf große Entfernung, in dem sich die französischen Batterien als überlegen erweisen.

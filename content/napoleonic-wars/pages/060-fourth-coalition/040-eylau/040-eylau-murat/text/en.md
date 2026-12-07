@@ -2,6 +2,6 @@ With his centre close to breaking, Napoleon orders [Murat](@eylau-murat-murat) t
 
 @image eylau-murat-charge-0205ad
 
-[D’Hautpoul’s](@eylau-murat-dhautpoul) cuirassiers break through the Russian guns and both lines of infantry and are stopped only about 2,500 yards on, in front of the Russian reserves. A second wave, the Guard cavalry and Grouchy’s dragoons, rides through the Russians as they try to form again, and the horsemen turn and charge back before retiring under cover of the Guard. Murat loses 1,000 to 1,500 troopers, but the Russian centre is held long enough for Davout to deploy.
+[D’Hautpoul’s](@eylau-murat-dhautpoul) cuirassiers break through the Russian guns and both lines of infantry and are stopped only about 2.3 km on, in front of the Russian reserves. A second wave, the Guard cavalry and Grouchy’s dragoons, rides through the Russians as they try to form again, and the horsemen turn and charge back before retiring under cover of the Guard. Murat loses 1,000 to 1,500 troopers, but the charge pins the Russian centre long enough for Davout to deploy.
 
 @image eylau-murat-woodville-f61861

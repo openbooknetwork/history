@@ -1,0 +1,7 @@
+Trước rạng đông ngày 2 tháng 12, các cánh quân Đồng minh rời [cao nguyên Pratzen](@austerlitz-deployment-pratzen) tiến về con suối Goldbach. Đội tiền quân của Kienmayer và cánh quân thứ nhất của Dokhturov tiến về Telnitz, cánh quân thứ hai của Langeron và cánh quân thứ ba của Przybyszewski tiến về Sokolnitz. Cánh quân thứ tư dưới quyền Kollowrat và Miloradovich, cùng Kutuzov, sẽ theo sau họ qua các điểm cao. [Buxhoeveden](@austerlitz-deployment-buxhoeveden) chỉ huy cánh trái này, khoảng 43.000 người.
+
+@image austerlitz-deployment-cuirassiers-b52835
+
+[Napoleon](@austerlitz-deployment-napoleon) giữ con suối Goldbach từ Telnitz đến lâu đài Sokolnitz bằng sư đoàn của Legrand thuộc quân đoàn của Soult, lúc đầu khoảng 5.000 người. Quân đoàn III của Davout, hành quân 110 km từ Viên trong 48 giờ, sẽ nâng cánh phải lên khoảng 12.500 người. Các sư đoàn của Saint-Hilaire và Vandamme thuộc quân đoàn của Soult, 16.000 người, chờ trong sương mù ở vùng đất trũng giữa Puntowitz và Girzikowitz, đối diện Pratzen.
+
+Ở phía bắc, Quân đoàn V của Lannes và kị binh của Murat đứng chắn ngang con đường đi Olmutz, với một trung đoàn và 18 khẩu pháo trên đồi [Santon](@austerlitz-deployment-santon), đối mặt với Bagration và kị binh của Liechtenstein. Quân đoàn I của Bernadotte, lính phóng lựu và Cận vệ Đế chế làm dự bị phía sau khu trung tâm, gần sở chỉ huy của Napoleon trên đồi Zuran. Tổng cộng Napoleon có khoảng 72.000 người và 157 khẩu pháo, quân Đồng minh có khoảng 85.000 người với 318 khẩu pháo.

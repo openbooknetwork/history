@@ -1,0 +1,11 @@
+En juin 1808, Napoléon envoie des colonnes mobiles contre les foyers de la révolte. Le général de division Pierre Dupont de l’Étang marche vers le sud avec 13 000 hommes, pour la plupart des troupes de second rang, vers Séville et Cadix, où une escadre française sous l’amiral Rosily est au port. Début juin, il force le pont d’Alcolea et prend [Cordoue](@bailen-cordoba), que ses troupes pillent pendant quatre jours. Avec l’Andalousie soulevée autour de lui, il se replie le 16 juin en remontant le Guadalquivir jusqu’à Andújar, avec quelque 500 chariots de butin et 1 200 malades.
+
+Le général Vedel le suit avec la 2e division de Dupont, 6 000 hommes, 700 cavaliers et 12 canons, enlève le 26 juin le col de la [Puerta del Rey](@bailen-puerta-del-rey), dans la sierra Morena, et le rejoint. Des ordres de Madrid enjoignent à Dupont de s’arrêter et d’attendre des renforts. Il garde deux divisions à Andújar, poste Vedel à Bailén et un poste avancé de 1 500 hommes sous le général Liger-Belair à [Mengíbar](@bailen-mengibar). Avec les brigades des généraux Gobert et Lefranc, qui arrivent le 15 juillet, il dispose de plus de 20 000 hommes le long du fleuve.
+
+Le général Francisco Javier Castaños forme l’armée d’Andalousie, environ 30 000 hommes, en quatre divisions sous Théodore de Reding de Biberegg, le marquis de Coupigny, Félix Jones et Manuel Lapeña. Le 15 juillet, Castaños, avec 14 000 hommes, ouvre le feu sur Andújar depuis les hauteurs d’Arjonilla. Le lendemain, Reding passe le Guadalquivir à gué en amont de Mengíbar et en chasse Liger-Belair. Gobert monte de Bailén pour combler la brèche et est atteint d’une balle à la tête, et le général Dufour ramène sa brigade à Bailén.
+
+@image bailen-castanos-011213
+
+Dupont appelle la division Vedel à Andújar le 15 juillet et la renvoie à Bailén le lendemain. Dufour, averti que 10 000 Espagnols marchent sur les cols, part au nord vers La Carolina, et Vedel le suit le 17 juillet, laissant Bailén vide. Reding et Coupigny passent à Mengíbar et occupent la ville vide. Dans la nuit du 18 au 19 juillet, Dupont quitte Andújar pour Bailén avec ses chariots, Reding marche vers l’ouest contre lui, et Vedel fait demi-tour depuis La Carolina.
+
+@image bailen-monument-23d648

@@ -1,0 +1,5 @@
+3. Dywizja uderza na czoło dywizji [Thomièresa](@salamanca-attack-thomieres) w linii po dwa szeregi. Kolumny francuskie z początku ją odpychają, ale zostają rozbite atakiem na bagnety, a Thomières ginie. Widząc w pobliżu kawalerię brytyjską, Maucune formuje dywizję w czworoboki, a 5. Dywizja Leitha w linii pokonuje ją w pojedynku ogniowym.
+
+@image salamanca-pakenham-107237
+
+Gdy ludzie Maucune’a się cofają, wpada na nich ciężka brygada [Le Marchanta](@salamanca-attack-le-marchant), 5. pułk gwardii dragonów oraz 3. i 4. pułk dragonów, i rozbija jeden po drugim osiem batalionów. Le Marchant ginie od kuli, prowadząc szwadron. [Marmont](@salamanca-attack-marmont), śpiesząc do konia, zostaje trafiony brytyjskim granatem, który łamie mu rękę i dwa żebra, wkrótce potem zostaje ranny jego zastępca Bonet, a armia francuska pozostaje bez dowódcy przez czas od 20 minut do ponad godziny. Dalej na wschodzie 4. Dywizja Cole’a atakuje dywizję Boneta, a Portugalczycy Packa wspinają się na [Wielki Arapil](@salamanca-attack-greater) i oba ataki zostają odparte z pomocą baterii 40 dział na wzgórzu.

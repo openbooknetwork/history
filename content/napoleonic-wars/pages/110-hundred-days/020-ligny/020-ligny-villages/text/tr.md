@@ -2,7 +2,7 @@
 
 @image ligny-ferme-en-haut-d4c993
 
-Saat 17.00 sularında Vandamme sol yanından 20.000 ile 30.000 kişilik bir kolun yaklaştığını bildirir. Bu, Napolyon’un Prusya sağ kanadına saldırmasını emrettiği d’Erlon’un I. Kolordusu’dur. Ama Ney onu Quatre Bras’ya geri çağırır, kolordu Ligny’ye birkaç kilometre kala geri döner ve iki muharebenin hiçbirinde savaşmaz. [Blücher](@ligny-16-blucher) bu duraklamadan yararlanıp Fransız sol kanadına saldırır, Genç Muhafızlar onun askerlerini geri atar.
+Saat 17.00 sularında Vandamme sol yanından 20.000 ile 30.000 kişilik bir kolun yaklaştığını bildirir. Bu, Napolyon’un Prusya sağ kanadına saldırmasını emrettiği d’Erlon’un I. Kolordusu’dur. Ama Ney onu Quatre Bras’ya geri çağırır, kolordu Ligny’ye birkaç kilometre kala geri döner ve iki muharebenin hiçbirinde savaşmaz. [Blücher](@ligny-16-blucher) bu duraklamadan yararlanıp Fransız sol kanadına saldırır, Genç Muhafız onun askerlerini geri atar.
 
 @image ligny-schmeling-f0c73c
 

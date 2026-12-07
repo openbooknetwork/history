@@ -1,0 +1,5 @@
+La mattina del 20 settembre [Kellermann](@valmy-cannon-kellermann) schiera il suo esercito in un ampio arco sulle alture a ovest di Valmy, con la sinistra lungo la strada di Châlons, il centro sulla collina di un vecchio mulino a vento e la destra sul [Mont Yvron](@valmy-cannon-yvron). Fa abbattere il mulino perché gli artiglieri nemici non possano usarlo per prendere la mira. L’esercito di Dumouriez resta a sud-est di Sainte-Menehould, e le truppe di Beurnonville si trovano dietro Kellermann.
+
+@image valmy-windmill-627be4
+
+I prussiani escono dai boschi sulle alture attorno alla locanda di La Lune, con le spalle rivolte verso Parigi. [Brunswick](@valmy-cannon-brunswick) ha lì circa 34.000 uomini e 54 cannoni, Kellermann circa 36.000 uomini e 40 cannoni. All’inizio la nebbia e la pioggia rendono poco efficace il fuoco francese, ma una batteria vicino alla locanda di La Lune ferma la cavalleria prussiana. Segue un duello di artiglieria a lunga distanza, in cui le batterie francesi si dimostrano superiori.

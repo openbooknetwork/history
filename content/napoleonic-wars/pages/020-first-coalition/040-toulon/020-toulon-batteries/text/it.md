@@ -1,0 +1,5 @@
+[Bonaparte](@toulon-bat-bonaparte) raccoglie cannoni da Marsiglia, da Avignone e dall’Armata d’Italia, requisisce animali da tiro e rifornimenti, richiama artiglieri esperti e addestra fanti a servire i pezzi. A dicembre gli assedianti hanno più di 100 cannoni e circa 1.600 artiglieri. Promosso capo di battaglione il 19 ottobre, costruisce la batteria della Convenzione sulle alture di Arènes contro il forte Malbousquet. Di fronte al [forte Mulgrave](@toulon-bat-mulgrave) sorgono nuove batterie: la batteria dei Giacobini sul crinale dell’Evescat il 20 novembre e la batteria degli Uomini senza paura il 28 novembre.
+
+@image toulon-himely-86ee52
+
+L’11 novembre Carteaux è destituito e sostituito da François Amédée Doppet, un ex medico, e pochi giorni dopo Doppet lascia il posto all’esperto generale Jacques François [Dugommier](@toulon-bat-dugommier), che adotta il piano di Bonaparte. Il 30 novembre una sortita alleata al comando del tenente generale Charles [O’Hara](@toulon-bat-ohara) travolge la batteria della Convenzione. Gli assalitori si spingono troppo avanti e vengono respinti da un contrattacco guidato da Dugommier e Bonaparte. O’Hara è ferito e catturato.

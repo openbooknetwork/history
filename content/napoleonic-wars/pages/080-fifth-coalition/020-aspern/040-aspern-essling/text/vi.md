@@ -1,0 +1,7 @@
+Vào khoảng 10 giờ sáng, khi được tin cây cầu đã gãy, Karl ra lệnh tấn công mới trên toàn tuyến. Các cánh quân của Hiller và Bellegarde lại xông vào Aspern, và ngay sau 13 giờ quân Pháp kiệt sức bỏ hẳn ngôi làng. Vào khoảng 14 giờ, Karl tập trung khoảng 150 khẩu pháo bắn vào khu trung tâm của quân Pháp, nơi một quả đạn pháo làm nát chân [Lannes](@aspern-day2-lannes-wounded). Chín ngày sau ông chết vì vết thương.
+
+@image aspern-lannes-aba50e
+
+Quân đoàn của Rosenberg và lính phóng lựu do Karl dẫn đầu đánh bật Boudet khỏi Essling, trừ một kho thóc bằng đá mà Boudet giữ với vài trăm người. Napoleon phái Tướng Georges Mouton cùng các tiểu đoàn Cận vệ Trẻ đi chiếm lại làng, và Tướng Jean Rapp theo sau với hai tiểu đoàn Cận vệ nữa. Theo lời khuyên của Rapp, thay vì chỉ yểm trợ cuộc rút lui, họ xung phong, dùng lưỡi lê quét sạch Essling, và Rosenberg lùi về phía Groß-Enzersdorf.
+
+Không có quân tiếp viện hay đạn dược, Napoleon bỏ đầu cầu, và quân đội rút về đảo Lobau trong đêm. Karl không truy kích, và những đơn vị Pháp cuối cùng rời tả ngạn trước ngày 23 tháng 5. Quân Pháp mất từ 20.000 đến 23.000 người chết và bị thương và 3.000 người bị bắt, trong đó có Lannes và các tướng Saint-Hilaire và Jean-Louis-Brigitte Espagne, còn quân Áo mất khoảng 19.000 người chết và bị thương và 700 người bị bắt. Đây là thất bại đầu tiên của Napoleon trong một trận đánh lớn dưới quyền chỉ huy của chính ông kể từ năm 1799, và bản tin của ông chỉ thừa nhận 4.100 người chết và bị thương.

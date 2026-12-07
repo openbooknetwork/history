@@ -1,0 +1,5 @@
+[Bennigsen](@friedland-lannes-bennigsen) chỉ định che chở cuộc hành quân lên phía bắc về Wehlau, nhưng sáng ngày 14 tháng 6 ông thấy quân đoàn của [Lannes](@friedland-lannes-lannes) dường như đứng một mình ở phía tây [Friedland](@friedland-lannes-town) và ra lệnh cho quân đội vượt sông Alle để tiêu diệt nó. Các cầu phao của ông đều ở tại hoặc gần thị trấn, con đường duy nhất để rút về. Đến 6 giờ sáng, gần 50.000 quân Nga đã qua sông, hai tuyến bộ binh giữa con đường Heinrichsdorf và các khúc quanh của con sông, với kị binh và quân Cossack bên phải về phía Heinrichsdorf và các khẩu đội pháo bên kia sông che chở cánh trái.
+
+@image friedland-lannes-vernet-83d2c2
+
+Lannes, chưa bao giờ có quá 26.000 người, phái các sĩ quan tuỳ tùng đi cầu viện và giữ vững vị trí, điều quân đến bất cứ nơi nào quân Nga dồn ép. Lính tán binh của ông chiến đấu trong rừng Sortlack và trước Posthenen. Kị binh của [Grouchy](@friedland-lannes-grouchy) và Nansouty thắng trong cuộc chạy đua tới Heinrichsdorf, và đội đi đầu của quân đoàn Pháp và Ba Lan của Mortier đến đó và đánh đuổi quân Cossack khỏi Schwonau. Đến giữa trưa, Napoleon đã có mặt trên chiến trường cùng 40.000 người nữa.

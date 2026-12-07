@@ -1,4 +1,4 @@
-Öğle vakti Villeneuve çarpışma işaretini verir ve Fougueux ilk atışı [Royal Sovereign’a](@trafalgar-breaking-sovereign) yapar. Arkasındaki gemilerden daha hızlı olan Collingwood’un amiral gemisi, Amiral Álava’nın [Santa Ana’sının](@trafalgar-breaking-santa-ana) kıç tarafından hattı yarmadan önce dört geminin ateşine maruz kalır. Hattı geçerken Santa Ana’ya kıçtan boylamasına bir borda ateşi açar. Arkadan gelen Britanya gemisi Belleisle dört Fransız gemisinin ateşiyle direklerini yitirir, ama yardım gelene kadar 45 dakika bayrağını indirmez.
+Öğle vakti Villeneuve çarpışma işaretini verir ve Fougueux ilk atışı [Royal Sovereign’a](@trafalgar-breaking-sovereign) yapar. Arkasındaki gemilerden daha hızlı olan Collingwood’un amiral gemisi, Amiral Álava’nın [Santa Ana’sının](@trafalgar-breaking-santa-ana) kıç tarafından hattı yarmadan önce dört geminin ateşine maruz kalır. Hattı geçerken Santa Ana’ya kıçtan boylamasına bir borda ateşi açar. Arkadan gelen İngiliz gemisi Belleisle dört Fransız gemisinin ateşiyle direklerini yitirir, ama yardım gelene kadar 45 dakika bayrağını indirmez.
 
 @image trafalgar-breaking-sovereign-36dab7
 

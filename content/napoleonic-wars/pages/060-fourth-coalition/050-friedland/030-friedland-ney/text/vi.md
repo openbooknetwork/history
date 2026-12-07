@@ -1,0 +1,5 @@
+[Napoleon](@friedland-ney-napoleon) thấy cánh trái quân Nga bị dồn vào một dải đất hẹp giữa sông Alle và con kênh cối xay Posthenen, với thị trấn và các cây cầu ở phía sau. Ông đặt quân đoàn của [Ney](@friedland-ney-ney) giữa Posthenen và rừng [Sortlack](@friedland-ney-sortlack), Lannes bên trái quân đoàn ấy ở khu trung tâm và Mortier ở Heinrichsdorf bên cánh trái, với Quân đoàn I của Victor và Cận vệ Đế chế làm dự bị phía sau Posthenen. Buổi chiều trôi qua trong việc dàn đội hình cho các đơn vị vừa đến dưới sự yểm trợ của pháo.
+
+@image friedland-ney-meissonier-b9f581
+
+Lúc 17 giờ, sau một trận pháo kích dữ dội, Ney chiếm rừng Sortlack và tiến tiếp về phía con sông. Sư đoàn của Marchand bên phải ông dồn một phần cánh trái quân Nga xuống sông Alle ở Sortlack trong khi sư đoàn của Bisson tiến lên bên trái ông. Một đợt xung phong của kị binh Nga vào khoảng trống giữa hai sư đoàn bị long kị binh của Latour-Maubourg đánh lui, nhưng sau đó kị binh dự bị của Bennigsen đẩy bộ binh của Ney lùi lại trong hỗn loạn.

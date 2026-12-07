@@ -113,7 +113,7 @@ writePlan(`${G}/040-berezina-burning`, {
       { side: 'france', path: [[28.297, 54.346], [28.303, 54.334]], width: 40, id: 'gaina-bridges', name: 'Three bridges over the Gaina swamp, destroyed behind the army' },
     ],
     units: [
-      unit('france', 'infantry', off(V.brili, -1700, 1200), 1500, 400, 290, 'army', 'The Grande Armée marching west to Zembin and Vilnius'),
+      unit('france', 'infantry', off(V.brili, -1700, 1200), 1500, 400, 290, 'army', 'The Grande Armée marching west to Zembin and Vilna'),
       unit('france', 'infantry', off(V.brili, -300, 300), 1000, 350, 120, 'victor', 'Victor’s corps, across at 10 pm on 28 November'),
       unit('other', 'light', off(V.studienka, 300, -150), 1400, 400, 270, 'stragglers', 'Tens of thousands of stragglers and civilians left on the east bank', { count: 7 }),
       unit('russia', 'cavalry', off(V.studienka, 1300, 900), 1000, 300, 250, 'cossacks', 'Cossacks taking prisoners'),

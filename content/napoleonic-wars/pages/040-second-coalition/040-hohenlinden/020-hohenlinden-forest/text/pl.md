@@ -1,0 +1,7 @@
+[Moreau](@hohenlinden-forest-moreau) ma około 56 000 ludzi przeciw około 64 000 Austriaków i Bawarczyków. Austriacy wyruszają o świcie w czterech kolumnach, w śniegu, przez las. Z północy na południe są to: Kienmayer z 16 000 ludzi, Latour z 10 800, Kollowrat z 20 000 na głównej drodze z Haag, z którym jedzie [arcyksiążę Jan](@hohenlinden-forest-john), i [Riesch](@hohenlinden-forest-riesch) z 13 300 na duktach na południu.
+
+Po brukowanej drodze najszybciej posuwa się Kollowrat i o 7.00 jego straż przednia natyka się w lesie na 108. pułk liniowy [Grouchy’ego](@hohenlinden-forest-grouchy). Gdy Austriacy wychodzą spomiędzy drzew, Grouchy kontratakuje piechotą i kawalerią, zdobywa pięć dział i odrzuca ich, a Kollowrat staje, by poczekać na kolumny na swoich skrzydłach. Na północy dywizja Schwarzenberga z kolumny Kienmayera atakuje Bastoula i Neya, a przysiółki od Tading do Kronacker kilka razy przechodzą z rąk do rąk.
+
+Latour i Riesch zostają daleko w tyle na leśnych duktach, a Riesch dociera do Albaching dopiero o 9.30. Dywizja [Richepanse’a](@hohenlinden-forest-richepanse) maszeruje tymczasem od Ebersbergu na północny wschód, przed frontem Riescha. Koło St. Christoph dwa bataliony grenadierów wysłane przez Kollowrata przecinają kolumnę Richepanse’a na dwoje, a ten zostawia brygadę Droueta do walki z nimi i z czołową brygadą idzie dalej na północ.
+
+@image hohenlinden-richepanse-march-e603ab

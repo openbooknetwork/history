@@ -1,0 +1,7 @@
+Pada 13 Oktober Mack mengirim korps Werneck ke utara ke arah Heidenheim dan korps [Riesch](@ulm-elchingen-riesch) menyusuri Sungai Donau untuk menghancurkan jembatan-jembatan. Di Elchingen Riesch mendapati pasukan Prancis sudah menguasai ujung selatan jembatan. Ia membiarkan jembatan itu, yang sebagian sudah dibongkar, di tangan mereka dan berkemah di dataran tinggi Ober-Elchingen dan Unter-Elchingen. Napoleon mendengar bahwa hanya Dupont yang bertahan di tepi utara dan memerintahkan [Ney](@ulm-elchingen-ney) menyeberang.
+
+@image ulm-elchingen-rugendas-884a3b
+
+Riesch mempertahankan dataran tinggi itu dengan sekitar 8.000 orang menurut satu kisah, hampir 15.000 menurut kisah lain. Pukul 08.00 pada 14 Oktober kompi-kompi elite brigade Villatte, dari divisi Loison, menyeberangi jembatan dan mengalahkan para penjaganya, dan para zeni memperbaiki bentangan jembatan di bawah tembakan. Dipimpin Ney sendiri, Infanteri Ringan ke-6 merebut [Biara Elchingen](@ulm-elchingen-abbey) di puncak bukit dan desa Ober-Elchingen.
+
+Kavaleri Austria memukul mundur Infanteri Lini ke-39, tetapi brigade Roguet datang dan Infanteri Lini ke-69 mendesak anak buah Riesch ke hutan di sebelah barat. Dengan Malher menyeberang lebih jauh ke timur dan Dupont datang dari timur laut, Riesch mundur ke arah [Ulm](@ulm-elchingen-ulm), dan Dragon ke-18 mematahkan satu formasi segi empat Austria. Pihak Prancis mengakui 793 orang tewas dan terluka dan menawan 4.000 orang. Ney kemudian diangkat menjadi Adipati Elchingen.

@@ -2,11 +2,11 @@ On 3 December Napoleon publishes the 29th Bulletin, the first admission to the o
 
 @image vilna-bivouac-dede18
 
-The remnants reach Vilnius, where more than 20,000 men are left behind in the hospitals, and then [Kaunas](@vilna-kaunas). On 14 December Ney’s rearguard crosses the Niemen with barely a thousand men fit for action. The same day Schwarzenberg’s Austrians cross the border further south, and about 36,000 French soldiers are taken prisoner by the Cossacks between 1 and 14 December.
+The remnants reach Vilna, where more than 20,000 men are left behind in the hospitals, and then [Kovno](@vilna-kaunas). On 14 December Ney’s rearguard crosses the Niemen with barely a thousand men fit for action. The same day Schwarzenberg’s Austrians cross the border further south, and about 36,000 French soldiers are taken prisoner by the Cossacks between 1 and 14 December.
 
 @image vilna-ney-de4381
 
-In the north Macdonald leaves Riga on 18 December and falls back towards Königsberg. His Prussian corps under Ludwig Yorck is cut off by the Russians, and on 30 December Yorck signs the Convention of [Tauroggen](@vilna-tauroggen) with the Russian general Hans Karl von Diebitsch, which takes his men out of the fighting on his own authority.
+In the north Macdonald leaves Riga on 18 December and falls back towards Königsberg. His Prussian corps under Ludwig Yorck is cut off by the Russians, and on 30 December Yorck signs the Convention of [Tauroggen](@vilna-tauroggen) with the Russian general Hans Karl von Diebitsch. With it Yorck takes his men out of the fighting, on his own authority.
 
 @image vilna-tauroggen-00f911
 

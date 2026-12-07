@@ -1,0 +1,41 @@
+# vi strings for the battle "austerlitz".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n vi
+
+# French Empire
+battle.sides.0.name: "Đế quốc Pháp"
+
+# 65,000 to 75,000
+battle.sides.0.strength: "65.000 đến 75.000"
+
+# 8,569 to 9,288: 1,288 to 1,537 dead, 6,708 to 6,991 wounded, 573 to 760 captured or missing
+battle.sides.0.casualties: "8.569 đến 9.288: 1.288 đến 1.537 người chết, 6.708 đến 6.991 người bị thương, 573 đến 760 người bị bắt hoặc mất tích"
+
+# Russia and Austria
+battle.sides.1.name: "Nga và Áo"
+
+# 73,000 to 89,000
+battle.sides.1.strength: "73.000 đến 89.000"
+
+# 27,000 to 36,000: 15,000 to 16,000 killed or wounded, 12,000 to 20,000 captured, 186 guns and 45 standards
+battle.sides.1.casualties: "27.000 đến 36.000: 15.000 đến 16.000 người chết hoặc bị thương, 12.000 đến 20.000 người bị bắt, 186 khẩu pháo và 45 lá cờ"
+
+# Battle of Austerlitz
+battle.name: "Trận Austerlitz"
+
+# 2 December 1805
+battle.date: "Ngày 2 tháng 12 năm 1805"
+
+# French victory
+battle.result: "Pháp chiến thắng"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Jean-Baptiste Bessières
+battle.sides.0.commanders.6: "Jean-Baptiste Bessieres"
+
+# Francis II
+battle.sides.1.commanders.2: "Franz II"
+
+# Grand Duke Constantine
+battle.sides.1.commanders.6: "Đại công tước Konstantin Pavlovich"

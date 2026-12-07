@@ -1,0 +1,5 @@
+Vers 10 h, [Ney](@jena-vierzehnheiligen-ney) arrive avec la tête de son VIe corps et, sans ordres, attaque dans l’intervalle entre [Lannes](@jena-vierzehnheiligen-lannes) et Augereau et prend [Vierzehnheiligen](@jena-vierzehnheiligen-village). Son attaque va trop loin. Sous le feu violent des canons prussiens, il est contre-attaqué et enveloppé par la cavalerie, et ses bataillons se forment en carrés pour tenir leur terrain.
+
+@image jena-vierzehnheiligen-detaille-dcc49d
+
+[Napoléon](@jena-vierzehnheiligen-napoleon) envoie Lannes au secours de Ney et tient la Garde impériale prête derrière le centre. Les chefs prussiens ne poussent pas leur avantage. Leur infanterie, dont la division de [Grawert](@jena-vierzehnheiligen-grawert), reste à découvert devant Vierzehnheiligen sous le feu des canons français et des tirailleurs postés dans le village et ses jardins. Un général prussien écrit plus tard que l’entrée du village est « le théâtre de la plus terrible saignée et du plus affreux carnage ».

@@ -1,0 +1,5 @@
+Verso le 10 [Ney](@jena-vierzehnheiligen-ney) arriva con la testa del suo VI Corpo e, senza ordini, attacca nel varco tra [Lannes](@jena-vierzehnheiligen-lannes) e Augereau e prende [Vierzehnheiligen](@jena-vierzehnheiligen-village). Il suo attacco si spinge troppo avanti. Sotto il fuoco pesante dei cannoni prussiani viene contrattaccato e avvolto dalla cavalleria, e i suoi battaglioni si formano in quadrato per tenere la posizione.
+
+@image jena-vierzehnheiligen-detaille-dcc49d
+
+[Napoleone](@jena-vierzehnheiligen-napoleon) manda Lannes in aiuto di Ney e tiene la Guardia imperiale pronta dietro il centro. I comandanti prussiani non sfruttano il loro vantaggio. La loro fanteria, tra cui la divisione di [Grawert](@jena-vierzehnheiligen-grawert), resta allo scoperto davanti a Vierzehnheiligen sotto il fuoco dei cannoni francesi e dei tiratori appostati nel villaggio e nei suoi giardini. Un generale prussiano scrive in seguito che l’ingresso del villaggio è «teatro del più terribile spargimento di sangue e della più terribile strage».

@@ -1,0 +1,9 @@
+Pada pagi 16 Oktober Tentara Bohemia menyerang desa-desa di selatan Leipzig. Pasukan Prusia di bawah Kleist dan satu divisi Rusia memperebutkan Markkleeberg dengan Poniatowski dan Augereau sampai grenadir Austria mengusir pasukan Polandia. Korps II Rusia di bawah Eugen dari Württemberg dan Brigade ke-9 Prusia memasuki Wachau dan diusir artileri Prancis. Korps IV Austria di bawah Klenau, 24.500 orang, merebut Liebertwolkwitz dari Macdonald dan Lauriston lalu kehilangannya lagi. Di sebelah barat Sungai Pleisse serangan [Merveldt](@leipzig-16-merveldt) di Connewitz dan Dölitz gagal, dan Merveldt terluka dan ditawan.
+
+@image leipzig-korennoy-1e4808
+
+[Napoleon](@leipzig-16-napoleon) menyuruh Drouot membentuk baterai berisi 150 meriam di Galgenberg, yang menghancurkan Korps II Rusia. Murat menyerbu ke celah itu dengan 10.000 kavaleri Prancis, Italia, dan Sachsen dalam kolone-kolone besar, tetapi skuadron-skuadron kavaleri Rusia, Prusia, dan Austria yang lebih kecil memukul mereka mundur ke arah meriam mereka sendiri. Garda Muda merebut kembali Wachau dan Liebertwolkwitz, dan Garda Rusia dan grenadir Austria, bersama kurasir Rusia, menghentikan gerak majunya di sana.
+
+@image leipzig-suchodolski-37b93b
+
+Di utara kota [Blücher](@leipzig-16-blucher) mengirim pasukan Prusia di bawah Yorck dan pasukan Rusia di bawah Langeron melawan Korps VI Marmont di Möckern, tempat pasukan Prancis telah melubangi tembok-tembok rumah bangsawan dan kebunnya untuk menembak. Pertempuran berlangsung hingga malam dan merenggut 9.000 orang di pihak sekutu dan 7.000 orang di pihak Prancis, ditambah 2.000 orang yang ditawan. Di barat, Korps III Austria di bawah Gyulay menyerang Lindenau dan menahan Korps IV Bertrand, yang dibutuhkan Napoleon di selatan. Saat malam tiba pihak sekutu telah kehilangan sekitar 30.000 orang dan pihak Prancis sekitar 25.000 orang.

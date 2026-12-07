@@ -1,0 +1,5 @@
+Gegen 6 Uhr rückt das Korps von [Lannes](@jena-fog-lannes) bei dichtem Nebel vom Landgrafenberg vor, Suchets Division rechts und Gazans links. Sie vertreiben die Vorhut [Tauentziens](@jena-fog-tauentzien) aus Closewitz und Cospeda und treiben sie über das Plateau in Richtung Vierzehnheiligen zurück. [Napoleon](@jena-fog-napoleon) hält die Kaiserliche Garde hinter ihnen auf dem Gipfel.
+
+@image jena-fog-meissonier-30522b
+
+Nacheinander kommen die französischen Flügel heran. Rechts steigt [Saint-Hilaires](@jena-fog-soult) Division aus Soults IV. Korps aus dem Saaletal herauf, greift den preußischen linken Flügel an und schneidet ihn vom übrigen Heer [Hohenlohes](@jena-fog-hohenlohe) ab. Links marschiert [Augereaus](@jena-fog-augereau) VII. Korps von Jena das Mühltal hinauf in Richtung Isserstedt. Hohenlohe, der Stärke und Richtung des Angriffs falsch eingeschätzt hat, holt seine Divisionen aus ihren Lagern nach vorn, um vor Vierzehnheiligen eine Linie zu bilden, die Sachsen auf seinem rechten Flügel.

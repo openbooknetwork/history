@@ -1,0 +1,5 @@
+Giữa trưa, Villeneuve ra tín hiệu giao chiến, và tàu Fougueux bắn phát đầu tiên vào tàu [Royal Sovereign](@trafalgar-breaking-sovereign). Đi nhanh hơn các tàu phía sau, kì hạm của Collingwood hứng hoả lực của bốn tàu trước khi chọc thủng hàng tàu ở phía sau tàu [Santa Ana](@trafalgar-breaking-santa-ana) của Đô đốc Alava và bắn một loạt đạn mạn dọc thân tàu này. Tàu Anh tiếp theo, Belleisle, bị bốn tàu Pháp bắn gãy cột buồm nhưng vẫn giữ cờ tung bay suốt 45 phút cho đến khi có cứu viện.
+
+@image trafalgar-breaking-sovereign-36dab7
+
+Nelson dẫn cánh quân của mình hướng về tiền quân Đồng minh như thể định tấn công nó, rồi quay sang trung quân. Trong 40 phút, tàu [Victory](@trafalgar-breaking-victory) hứng hoả lực mà không thể bắn trả, và bánh lái của tàu bị bắn tan. Lúc 12 giờ 45 phút, tàu cắt ngang hàng tàu giữa kì hạm [Bucentaure](@trafalgar-breaking-bucentaure) của Villeneuve và tàu Redoutable, và một loạt đạn mạn nạp ba lần đạn bắn xuyên qua đuôi tàu Bucentaure làm gãy cột buồm và loại tàu này khỏi trận đánh. Sau đó tàu Victory áp mạn với tàu Redoutable, trong khi các tàu Temeraire, Conqueror và Neptune đánh tàu Bucentaure.

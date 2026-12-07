@@ -1,0 +1,44 @@
+# fr strings for the battle "berezina".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n fr
+
+# French Empire
+battle.sides.0.name: "Empire français"
+
+# About 36,000 effectives, at least 40,000 stragglers, 250 to 300 guns
+battle.sides.0.strength: "Environ 36 000 combattants, au moins 40 000 traînards, 250 à 300 canons"
+
+# 50,000 to 60,000, of them 20,000 to 30,000 combatants and 30,000 non-combatants
+battle.sides.0.casualties: "50 000 à 60 000, dont 20 000 à 30 000 combattants et 30 000 non-combattants"
+
+# Russian Empire
+battle.sides.1.name: "Empire russe"
+
+# 61,500 to 64,000, with Chichagov 31,500 and Wittgenstein 30,000
+battle.sides.1.strength: "61 500 à 64 000 hommes, dont 31 500 avec Tchitchagov et 30 000 avec Wittgenstein"
+
+# 10,000 killed, 10,000 wounded
+battle.sides.1.casualties: "10 000 tués, 10 000 blessés"
+
+# Battle of the Berezina
+battle.name: "Bataille de la Bérézina"
+
+# 26 – 29 November 1812
+battle.date: "26–29 novembre 1812"
+
+# Inconclusive, the French escape across the river
+battle.result: "Indécise, les Français s’échappent de l’autre côté de la rivière"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Napoleon
+battle.sides.0.commanders.0: "Napoléon"
+
+# Peter Wittgenstein
+battle.sides.1.commanders.0: "Pierre Wittgenstein"
+
+# Pavel Chichagov
+battle.sides.1.commanders.1: "Pavel Tchitchagov"
+
+# Yefim Chaplits
+battle.sides.1.commanders.2: "Iefim Tchaplits"

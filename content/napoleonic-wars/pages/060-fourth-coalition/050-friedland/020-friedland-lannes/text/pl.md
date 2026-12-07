@@ -1,0 +1,5 @@
+[Bennigsen](@friedland-lannes-bennigsen) zamierza tylko osłonić swój marsz na północ do Welawy, ale rankiem 14 czerwca widzi korpus [Lannes’a](@friedland-lannes-lannes), który stoi, jak się wydaje, samotnie na zachód od [Frydlandu](@friedland-lannes-town), i rozkazuje armii przejść przez Łynę i go zniszczyć. Wszystkie jego mosty pontonowe są w mieście lub blisko niego i stanowią jedyną drogę powrotu. Do 6.00 na drugim brzegu jest już prawie 50 000 Rosjan, dwie linie piechoty między drogą do Heinrichsdorf a zakolami rzeki, z kawalerią i Kozakami na prawym skrzydle w stronę Heinrichsdorf i bateriami za rzeką, które osłaniają lewe skrzydło.
+
+@image friedland-lannes-vernet-83d2c2
+
+Lannes, który nigdy nie ma więcej niż 26 000 ludzi, wysyła adiutantów po pomoc i utrzymuje pozycję, przesuwając oddziały tam, gdzie Rosjanie naciskają. Jego tyralierzy walczą w lesie Sortlack i przed Posthenen. Kawaleria [Grouchy’ego](@friedland-lannes-grouchy) i Nansouty’ego wygrywa wyścig do Heinrichsdorf, a czoło francusko-polskiego korpusu Mortiera dociera tam i wypiera Kozaków ze Schwonau. Do południa Napoleon jest na polu bitwy z kolejnymi 40 000 ludzi.

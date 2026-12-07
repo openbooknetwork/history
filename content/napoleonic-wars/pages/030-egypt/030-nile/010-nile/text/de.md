@@ -1,0 +1,11 @@
+Von den französischen Vorbereitungen in Toulon beunruhigt, befiehlt die Admiralität John Jervis, Earl of St Vincent, der die Mittelmeerflotte vor dem Tajo befehligt, ein Geschwader ins Mittelmeer zu schicken. Konteradmiral Sir Horatio Nelson segelt mit drei Linienschiffen und drei Fregatten los, doch am 21. Mai entmastet ein Sturm vor Toulon sein Flaggschiff Vanguard und zerstreut die Fregatten, die nicht zurückkehren. Am 7. Juni stoßen zehn weitere Linienschiffe unter Kapitän Thomas Troubridge zu ihm, mit dem Befehl, die französische Flotte zu finden und zu vernichten.
+
+@image nile-nelson-0c392d
+
+Ohne Fregatten zur Aufklärung erfährt Nelson in [Neapel](@nile-naples), dass die Franzosen in Richtung Malta gezogen sind, und am 22. Juni, dass sie die Insel nach Osten verlassen haben. Er schließt daraus, dass sie nach Ägypten wollen, und segelt geradewegs nach [Alexandria](@nile-alexandria). In der folgenden Nacht überholt er dabei im Dunkeln den langsameren französischen Geleitzug. Er erreicht Alexandria am 28. Juni, findet keine französischen Schiffe und wendet sich nach Norden nach Kleinasien und zurück nach Westen nach Sizilien. Die französischen Späher treffen am nächsten Abend vor Alexandria ein.
+
+Nachdem er in [Syrakus](@nile-syracuse) Vorräte übernommen hat, segelt Nelson am 24. Juli wieder los und erfährt am 28. Juli in [Koron](@nile-coron) auf der Morea, dass die Franzosen in Ägypten sind. Brueys hat inzwischen seine 13 Linienschiffe in der Bucht von Abukir vor Anker gelegt, 32 km nordöstlich von Alexandria, weil die Hafeneinfahrt für die größeren Schiffe zu flach ist. Seinen Schiffen fehlt es an Verpflegung und Wasser, und bis zu ein Drittel der Matrosen ist ständig an Land, wo sie unter Bewachung gegen Angriffe der Beduinen Brunnen graben und Vorräte sammeln.
+
+@image nile-brueys-61b9f1
+
+Brueys legt seine Schiffe in einer etwa 2,6 km langen Linie nach Südosten von der Insel Abukir aus, wo ein kleines Fort und Kanonenboote die Spitze der Linie decken. Die Schiffe liegen etwa 150 m voneinander entfernt am Rand der Untiefen, mit vier Fregatten auf der Landseite. Am Nachmittag des 1. August finden Nelsons Späher die französischen Transportschiffe in Alexandria, und um 14 Uhr sichten die Ausguckposten der Zealous die vor Anker liegende Flotte. Nelson befiehlt den sofortigen Angriff.

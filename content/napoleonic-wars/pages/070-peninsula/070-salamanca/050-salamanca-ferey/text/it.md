@@ -1,0 +1,7 @@
+Clauzel ordina a [Ferey](@salamanca-ferey-ferey) di trattenere gli alleati a ogni costo. Ferey schiera sette battaglioni in una linea su tre ranghi lungo la curva di un pendio, con un battaglione in quadrato su ciascun fianco e i cannoni a stretto sostegno, e la 6ª divisione di Clinton lo attacca al crepuscolo. Il pendio è così ripido che il terzo rango francese spara sopra la testa dei primi due, e la [brigata di Hulse](@salamanca-ferey-hulse) subisce perdite pesanti, il 1º battaglione dell’11º fanteria 340 uomini su 516 e il 1º del 61º 366 su 546.
+
+@image salamanca-monument-fb2231
+
+Ferey viene ucciso da una palla di cannone. Attacca poi la brigata portoghese di Rezende, che perde 487 uomini, e quando la 5ª divisione preme sulla sinistra francese, la linea di Ferey cede e ripiega nella foresta, dopo aver perso più di 1.100 uomini. La divisione di [Foy](@salamanca-ferey-foy) copre la ritirata fino al ponte di Alba de Tormes, che i francesi attraversano perché il battaglione spagnolo del castello è stato ritirato all’insaputa di Wellington.
+
+I francesi perdono da 7.000 a 10.000 uomini tra morti e feriti, 7.000 prigionieri e due aquile, e gli alleati 3.129 britannici, 2.038 portoghesi e 6 spagnoli tra morti e feriti. Il giorno dopo i dragoni della King’s German Legion spezzano due quadrati francesi a Garcia Hernandez. Il re Giuseppe lascia Madrid, e Wellington vi entra il 12 agosto.

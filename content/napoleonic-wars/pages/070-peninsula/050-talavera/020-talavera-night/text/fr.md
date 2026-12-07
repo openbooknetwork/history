@@ -1,0 +1,5 @@
+Le 27 juillet, Wellesley envoie en avant la 3e division de Mackenzie et la cavalerie d’Anson pour couvrir la retraite de Cuesta dans la position. Les Français franchissent l’Alberche au milieu de l’après-midi, et quand la cavalerie d’Anson se retire par erreur, ils surprennent la brigade Donkin et lui infligent plus de 400 pertes. Le soir, des dragons français s’approchent de la ligne espagnole, qui leur tire une salve hors de portée, et quatre [bataillons espagnols](@talavera-night-panic) jettent leurs armes et s’enfuient, près de 2 000 hommes selon Wellesley.
+
+@image talavera-victor-06d671
+
+Cette nuit-là, Victor envoie la division Ruffin s’emparer par surprise du [Medellín](@talavera-night-medellin). Deux de ses trois régiments s’égarent dans l’obscurité, mais le [9e léger](@talavera-night-ninth) met en déroute la brigade Löw de la King’s German Legion et atteint le sommet. Le général [Hill](@talavera-night-hill) fait monter la brigade de Richard Stewart sur la colline et chasse les Français. Les Britanniques perdent quelque 800 hommes le 27 juillet.

@@ -1,0 +1,11 @@
+Im März 1805 befiehlt Napoleon seinen Flotten, die Blockade zu durchbrechen, sich in Westindien zu vereinigen und zurückzukehren, um die Überfahrt nach England zu decken. Ganteaumes 21 Linienschiffe in [Brest](@trafalgar-brest) kommen nicht an der Blockade vorbei. Villeneuve segelt am 30. März mit 11 Linienschiffen von [Toulon](@trafalgar-toulon) ab, weicht Nelson aus, indem er westlich der Balearen vorbeizieht, und passiert am 8. April die Straße von Gibraltar. In Cádiz nimmt er die französische Aigle auf, und sechs spanische Schiffe unter Federico Carlos Gravina folgen ihm nach Martinique, wo er am 14. Mai eintrifft.
+
+@image trafalgar-villeneuve-7d528f
+
+Nelson folgt ihm über den Atlantik und ankert am 4. Juni vor Barbados. Als Villeneuve hört, dass Nelson nahe ist, segelt er am 11. Juni nach Europa. Am 22. Juli fangen Robert Calders 15 Schiffe seine 20 Schiffe vor [Kap Finisterre](@trafalgar-finisterre) ab, und in Nebel und schwindendem Licht nehmen die Briten zwei spanische Schiffe. Villeneuve läuft Vigo und Ferrol an, segelt am 10. August mit dem Befehl, nach Brest zu fahren, wieder los, wendet sich dann nach Süden und läuft in Cádiz ein.
+
+Vor Cádiz sammelt sich eine britische Flotte, zunächst unter Cuthbert Collingwood, und Nelson trifft am 28. September ein, um den Befehl zu übernehmen. Er hält seine Hauptmacht etwa 80 km vor der Küste außer Sicht und lässt Fregatten den Hafen beobachten. Bei Abendessen an Bord der HMS Victory erklärt er seinen Kapitänen seinen Plan: Die Flotte soll in zwei Kolonnen angreifen, die feindliche Linie an zwei Stellen durchschneiden und ein Handgemenge erzwingen, Schiff gegen Schiff.
+
+@image trafalgar-nelson-7778ce
+
+Am 16. September befiehlt Napoleon die vereinigte Flotte ins Mittelmeer, um in Neapel Truppen zu landen, und schickt Admiral François Étienne de Rosily-Mesros, um Villeneuve abzulösen. Als Villeneuve am 18. Oktober erfährt, dass Rosily Madrid erreicht hat, befiehlt er der Flotte auszulaufen. Bei schwachem Wind braucht sie fast den ganzen 20. Oktober, um den Hafen zu verlassen. Die 33 Linienschiffe nehmen in drei Kolonnen Kurs auf die Meerenge, und am Abend befiehlt Villeneuve, gewarnt, dass britische Schiffe folgen, sie in eine einzige Linie.

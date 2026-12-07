@@ -1,0 +1,7 @@
+Clausel befiehlt [Ferey](@salamanca-ferey-ferey), die Verbündeten um jeden Preis aufzuhalten. Ferey stellt sieben Bataillone in einer drei Glieder tiefen Linie entlang der Rundung eines Hangs auf, an jeder Flanke ein Bataillon im Karree und seine Geschütze dicht dahinter, und Clintons 6. Division greift sie in der Dämmerung an. Der Hang ist so steil, dass das dritte französische Glied über die Köpfe der ersten beiden hinweg feuert, und [Hulses Brigade](@salamanca-ferey-hulse) verliert schwer, das 1/11. Regiment 340 von 516 Mann und das 1/61. 366 von 546.
+
+@image salamanca-monument-fb2231
+
+Ferey wird von einer Kanonenkugel getötet. Als Nächstes greift Rezendes portugiesische Brigade an und verliert 487 Mann, und als die 5. Division gegen den französischen linken Flügel drängt, weicht Fereys Linie in den Wald zurück, nachdem sie über 1 100 Mann verloren hat. Die Division [Foys](@salamanca-ferey-foy) deckt den Rückzug zur Brücke von Alba de Tormes, über die die Franzosen entkommen, weil das spanische Bataillon in ihrer Burg ohne Wellingtons Wissen abgezogen worden ist.
+
+Die Franzosen verlieren 7 000 bis 10 000 Tote und Verwundete, 7 000 Gefangene und zwei Adler, die Verbündeten 3 129 Briten, 2 038 Portugiesen und 6 Spanier an Toten und Verwundeten. Am nächsten Tag zersprengen die Dragoner der King’s German Legion bei Garcihernández zwei französische Karrees. König Joseph verlässt Madrid, und Wellington zieht am 12. August dort ein.

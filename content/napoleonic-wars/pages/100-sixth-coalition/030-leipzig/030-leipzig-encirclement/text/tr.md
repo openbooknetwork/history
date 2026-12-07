@@ -2,7 +2,7 @@
 
 @image leipzig-sauerweid-1844-81d7cc
 
-18 Ekim’de müttefikler her yönden saldırır. Barclay de Tolly yaklaşık 60.000 Rus ve Prusyalıyla Probstheida’ya yürür. Fransızlar köyün duvarlı bahçelerini, arkalarında topçu ve yedeklerle tutmaktadır. Sonuncusunu [Rayevski’nin](@leipzig-18-raevsky) yönettiği üç saldırı toplar ve İmparatorluk Muhafızları tarafından geri püskürtülür. Güneybatıda Hessen-Homburg’un Avusturyalıları Lössnig’i alır, ama Genç Muhafızlar onları Dölitz’ten çıkarır.
+18 Ekim’de müttefikler her yönden saldırır. Barclay de Tolly yaklaşık 60.000 Rus ve Prusyalıyla Probstheida’ya yürür. Fransızlar köyün duvarlı bahçelerini, arkalarında topçu ve yedeklerle tutmaktadır. Sonuncusunu [Rayevski’nin](@leipzig-18-raevsky) yönettiği üç saldırı toplar ve İmparatorluk Muhafızları tarafından geri püskürtülür. Güneybatıda Hessen-Homburg’un Avusturyalıları Lössnig’i alır, ama Genç Muhafız onları Dölitz’ten çıkarır.
 
 @image leipzig-hungarians-e5c63c
 

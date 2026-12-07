@@ -1,0 +1,9 @@
+[Napoleon](@waterloo-18-napoleon-leaves) mengirim kedelapan batalion Garda Muda untuk membantu Lobau. Mereka merebut Plancenoit lalu kehilangannya lagi, dan dua batalion Garda Lama merebutnya kembali dengan bayonet. Di sayap kiri sekutu, Korps I Prusia di bawah Zieten tiba menjelang pukul 18.00, dan perwira penghubung Prusia, Müffling, membujuknya untuk langsung berbaris membantu Wellington. Pasukannya merebut kembali Papelotte dan La Haie dan memukul mundur divisi Durutte, sehingga Wellington dapat memindahkan kavaleri dari sayap kirinya ke bagian tengahnya yang melemah.
+
+@image waterloo-plancenoit-2e613c
+
+Sekitar pukul 19.30 Napoleon mengerahkan cadangan terakhirnya, lima batalion Garda Tengah yang dipimpin [Ney](@waterloo-18-ney-guard), dengan tiga batalion Garda Lama di belakang mereka. Para grenadir mematahkan brigade Halkett tetapi dihentikan artileri berkuda Belanda dan serbuan bayonet divisi Belanda di bawah Chassé. Lebih ke barat, para chasseur melewati puncak dan disambut tembakan serentak dari jarak sangat dekat oleh 1.500 Garda Infanteri Britania di bawah Peregrine Maitland. Infanteri Ringan ke-52 di bawah Colborne berputar ke sisi mereka dan mematahkan mereka. Seruan “La Garde recule” (Garda mundur) menyebar, dan Wellington memberi isyarat untuk gerak maju umum.
+
+Brigade-brigade Bülow dan Pirch merebut Plancenoit untuk terakhir kalinya, dan pasukan Prancis tercerai-berai. Napoleon meninggalkan medan perang dari dalam formasi segi empat Garda Lama dekat [La Belle Alliance](@waterloo-18-belle-alliance), tempat Wellington dan Blücher bertemu sekitar pukul 21.00, dan Gneisenau mengejar para pelarian hingga Genappe. Pasukan Napoleon kehilangan 24.000 hingga 26.000 orang tewas dan terluka, termasuk 6.000 hingga 7.000 orang yang ditawan, pasukan Wellington sekitar 17.000 orang, dan pasukan Blücher sekitar 7.000 orang.
+
+@image waterloo-maclise-7f9133

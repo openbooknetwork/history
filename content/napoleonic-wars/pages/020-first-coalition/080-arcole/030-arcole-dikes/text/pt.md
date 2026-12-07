@@ -1,0 +1,5 @@
+Em 16 de novembro, Alvinczi envia Provera com seis batalhões a partir de Belfiore e [Mittrowsky](@arcole-dikes-mittrowsky) com 14 batalhões para o sul a partir de Arcole, para se encontrarem na cabeça de ponte francesa ao amanhecer. Provera esbarra em Masséna, o general [Brabeck](@arcole-dikes-brabeck) é morto, e os austríacos são perseguidos de volta a Belfiore, com a perda de cinco canhões. Mittrowsky e Augereau combatem para lá e para cá durante a manhã, até que os austríacos recuam para Arcole.
+
+@image arcole-ronco-96cdeb
+
+Mittrowsky põe quatro batalhões sob o coronel [Sticker](@arcole-dikes-sticker) no dique ocidental do Alpone, guarnece o dique oriental com quatro batalhões sob [Brigido](@arcole-dikes-brigido) e concentra o resto de seus homens em Arcole. Os repetidos ataques de Bonaparte à aldeia fracassam o dia todo, assim como suas tentativas de atravessar o Ádige em [Albaredo](@arcole-dikes-albaredo), agora guardada por dois batalhões austríacos, e o Alpone perto da foz. Ao cair da noite, Masséna e Augereau recuam rumo à cabeça de ponte, mas forças consideráveis permanecem no lado austríaco do Ádige.

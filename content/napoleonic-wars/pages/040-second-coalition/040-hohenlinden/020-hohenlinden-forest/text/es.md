@@ -1,0 +1,7 @@
+[Moreau](@hohenlinden-forest-moreau) tiene unos 56 000 hombres frente a unos 64 000 austríacos y bávaros. Los austríacos marchan al amanecer en cuatro columnas, bajo la nieve, a través del bosque. De norte a sur son Kienmayer con 16 000 hombres, Latour con 10 800, Kollowrat con 20 000 por la carretera principal de Haag, con el [archiduque Juan](@hohenlinden-forest-john) cabalgando junto a él, y [Riesch](@hohenlinden-forest-riesch) con 13 300 por pistas al sur.
+
+Por la carretera pavimentada Kollowrat avanza más deprisa, y a las 7:00 su vanguardia choca en el bosque con el 108.º de Línea de [Grouchy](@hohenlinden-forest-grouchy). Cuando los austríacos salen de entre los árboles, Grouchy contraataca con infantería y caballería, toma cinco cañones y los rechaza, y Kollowrat se detiene a esperar a las columnas de sus flancos. En el norte, la división de Schwarzenberg, de la columna de Kienmayer, ataca a Bastoul y a Ney, y las aldeas de Tading a Kronacker cambian de manos varias veces.
+
+Latour y Riesch se quedan muy atrás en las pistas del bosque, y Riesch no llega a Albaching hasta las 9:30. Entretanto, la división de [Richepanse](@hohenlinden-forest-richepanse) marcha al nordeste desde Ebersberg por delante del frente de Riesch. Cerca de St. Christoph dos batallones de granaderos enviados por Kollowrat cortan su columna en dos, y Richepanse deja la brigada de Drouet para combatirlos y sigue hacia el norte con su brigada de cabeza.
+
+@image hohenlinden-richepanse-march-e603ab

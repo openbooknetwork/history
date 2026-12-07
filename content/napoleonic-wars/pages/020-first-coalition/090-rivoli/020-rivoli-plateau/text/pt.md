@@ -1,0 +1,5 @@
+O planalto de [Rivoli](@rivoli-plat-rivoli) fica acima do desfiladeiro do Ádige, com as encostas do Monte Baldo ao norte e a oeste. A estrada do Tirol segue o rio e sobe ao planalto por um desfiladeiro íngreme abaixo de Rivoli. Na manhã de 14 de janeiro, [Alvinczi](@rivoli-plat-alvinczi) tem três colunas reunidas entre Caprino, à sua direita, e a capela de [San Marco](@rivoli-plat-san-marco), à sua esquerda. A brigada de [Lusignan](@rivoli-plat-lusignan) contorna pelo oeste, e as colunas de Quosdanovich e Vukassovich descem pelas estradas das duas margens do Ádige.
+
+@image rivoli-mccabe-81b3da
+
+Antes do amanhecer, [Joubert](@rivoli-plat-joubert) ataca e expulsa os austríacos da capela de San Marco. Às 9h, as brigadas de Koblos e Lipthay contra-atacam os franceses nas alturas de Trambasore, enquanto uma coluna sob o príncipe Reuss tenta contornar a direita francesa pelo desfiladeiro. Na margem leste do Ádige, Vukassovich instala baterias diante da aldeia de [Osteria](@rivoli-plat-osteria), e o fogo delas e a pressão de Quosdanovich expulsam os franceses de Osteria e os empurram para o planalto.

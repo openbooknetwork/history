@@ -1,0 +1,5 @@
+Pada pagi 20 September [Kellermann](@valmy-cannon-kellermann) menyusun pasukannya dalam lengkungan lebar di dataran tinggi di barat Valmy. Sayap kirinya berada di sepanjang jalan ke Châlons, bagian tengahnya di bukit sebuah kincir angin tua, dan sayap kanannya di [Mont Yvron](@valmy-cannon-yvron). Ia memerintahkan kincir angin itu dirobohkan agar para penembak meriam musuh tidak dapat memakainya untuk membidik. Pasukan Dumouriez tetap berada di tenggara Sainte-Menehould, dan pasukan Beurnonville berdiri di belakang Kellermann.
+
+@image valmy-windmill-627be4
+
+Pasukan Prusia keluar dari hutan ke dataran tinggi di sekitar penginapan La Lune, dengan punggung menghadap ke arah Paris. [Brunswick](@valmy-cannon-brunswick) memiliki sekitar 34.000 orang dan 54 meriam di sana, sedangkan Kellermann sekitar 36.000 orang dan 40 meriam. Kabut dan hujan mula-mula mengacaukan tembakan Prancis, tetapi sebuah baterai meriam dekat penginapan La Lune menghentikan kavaleri Prusia. Lalu terjadi adu tembak artileri jarak jauh, dan baterai-baterai Prancis terbukti lebih unggul.

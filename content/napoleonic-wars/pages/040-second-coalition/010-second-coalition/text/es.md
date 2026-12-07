@@ -1,0 +1,11 @@
+La expedición a Egipto y la toma de Malta, cuyos caballeros habían hecho su protector al zar Pablo I, ayudan a formar una nueva coalición. [Nápoles](@second-coalition-naples) se alía con Austria en mayo de 1798 y con Rusia en noviembre, y Rusia se alía con el Imperio otomano y Gran Bretaña en diciembre. Prusia permanece neutral, y Gran Bretaña y Austria combaten codo con codo sin un tratado formal. El 29 de noviembre un ejército napolitano al mando del general austríaco Karl Mack ocupa Roma, pero los franceses lo hacen retroceder y, al mando de Jean-Étienne Championnet, toman Nápoles en enero de 1799.
+
+La guerra con Austria se reanuda en marzo de 1799. El archiduque Carlos derrota a Jourdan en Ostrach el 21 de marzo y en Stockach el 25 de marzo, y lo obliga a retirarse. En Italia, el mariscal de campo ruso Aleksandr Suvórov, al mando de los ejércitos austríaco y ruso, derrota a Moreau en Cassano el 27 de abril y entra en Milán dos días después. Vence en junio en el [Trebbia](@second-coalition-trebbia) a MacDonald, que llega desde Nápoles, y el 15 de agosto en [Novi](@second-coalition-novi) a Joubert, que muere en la batalla. A finales de año los franceses apenas conservan en Italia nada más que Génova.
+
+@image second-coalition-trebbia-604301
+
+En Suiza, Masséna pierde en junio la primera batalla de Zúrich y mantiene una línea tras el Limmat y el Aar. Cuando el archiduque Carlos parte hacia Alemania, Masséna ataca en Zúrich al cuerpo ruso de Alexander Korsakov el 25 y el 26 de septiembre y lo expulsa, mientras Soult derrota en el Linth a los austríacos de Friedrich Freiherr von Hotze, que muere en el combate. Suvórov, que cruza el San Gotardo desde Italia para unirse a Korsakov, llega demasiado tarde y lleva a su ejército hacia el este por las montañas para ponerlo a salvo.
+
+@image second-coalition-zurich-8cd351
+
+El 27 de agosto un ejército anglorruso al mando del duque de York desembarca en Holanda Septentrional, y la flota bátava se rinde sin disparar un tiro. Tras una derrota en [Castricum](@second-coalition-castricum), los aliados acuerdan en Alkmaar, el 18 de octubre, retirarse, y el 19 de noviembre ya se han marchado. Irritado con Austria y Gran Bretaña, Pablo I retira a Rusia de la coalición.

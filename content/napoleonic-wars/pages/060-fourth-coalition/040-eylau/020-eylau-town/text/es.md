@@ -1,0 +1,5 @@
+El IV Cuerpo de [Soult](@eylau-town-soult) y la caballería de Murat llegan a la meseta ante Eylau hacia las 14:00 del 7 de febrero. La retaguardia de [Bagratión](@eylau-town-bagration) ocupa una posición a unos 1.5 km delante de la ciudad y rechaza el primer ataque francés, con lo que gana tiempo para que la artillería pesada de Bennigsen atraviese Eylau. Cuando llegan el cuerpo de Augereau y la Guardia Imperial, que dan a Napoleón unos 45 000 hombres, Bagratión se repliega en orden sobre el ejército principal.
+
+@image eylau-town-cemetery-cb391c
+
+Una segunda retaguardia al mando de [Barclay de Tolly](@eylau-town-barclay) defiende la propia ciudad. Los franceses la atacan por la tarde, por orden de Napoleón según su relato posterior, aunque otros testimonios apuntan a una escaramuza que se descontroló. El combate en las calles y en torno al cementerio continúa hasta mucho después de anochecer y cuesta a cada bando unos 4000 hombres. Barclay recibe un balazo en el brazo, y a las 22:00 Bennigsen abandona la ciudad y retrasa un poco su línea. La mayoría de los soldados de ambos ejércitos pasan la gélida noche a la intemperie y sin comida.

@@ -1,0 +1,7 @@
+Per affrontare Klenau, Napoleone manda il corpo di [Massena](@wagram-noon-massena) a sud attraverso il fronte dell’esercito austriaco e riempie il varco che lascia con una grande batteria al comando di Jacques Alexandre Law de [Lauriston](@wagram-noon-lauriston). Massena conta 84 cannoni, 60 della Guardia e 24 dell’Armata d’Italia, mentre il bollettino parla di 100. Dalle 11 circa sparano da 350–550 m di distanza su un fronte di circa 2 km e costringono Kollowrat a ripiegare. Le colonne di Massena marciano per circa 8 km sotto i cannoni austriaci e arrivano in vista di Essling verso mezzogiorno.
+
+@image wagram-drouot-b0a716
+
+Per dare alla batteria il tempo di schierarsi, [Bessières](@wagram-noon-bessieres) manda i 2.800 corazzieri e carabinieri di Nansouty contro gli austriaci vicino a Süssenbrunn. Spezzano un battaglione di confinari e catturano una batteria, ma i granatieri si formano in quadrato, la cavalleria austriaca li respinge, e Bessières viene disarcionato da una palla di cannone.
+
+A est Davout attacca dalle 9:30 circa, mandando Gudin e Puthod contro [Markgrafneusiedl](@wagram-noon-tower) mentre Friant e Morand, con la cavalleria di Montbrun e di Grouchy, salgono sull’altopiano da est. [Nordmann](@wagram-noon-nordmann) è ferito a morte in un contrattacco, e verso mezzogiorno Friant prende la vecchia torre campanaria di Markgrafneusiedl. Carlo porta cavalleria e cinque battaglioni dal centro, ma i francesi vincono la battaglia di cavalleria sull’altopiano, e verso le 13 Rosenberg comincia a ripiegare verso Bockfließ.

@@ -1,0 +1,7 @@
+[Richepanse](@hohenlinden-richepanse-richepanse) chiếm Maitenbeth và tới con đường chính ở phía sau [Kollowrat](@hohenlinden-richepanse-kollowrat). Ông để lại Trung đoàn bộ binh tuyến 8 và Trung đoàn kị binh chasseur 1 cầm chân kị binh của Liechtenstein và cho Trung đoàn bộ binh tuyến 48 quay sang phía tây dọc con đường, đánh vào phía sau quân Áo. Trung đoàn này tràn qua hai tiểu đoàn Bayern dưới quyền Wrede, và Weyrother bị thương. Lúc 11 giờ, [Decaen](@hohenlinden-richepanse-decaen) đến hỗ trợ Drouet, người sau đó đến hợp với Richepanse trên con đường, còn Decaen quay sang phía đông đánh Riesch và đẩy các cánh quân của ông lùi về các điểm cao Albaching.
+
+Khoảng giữa trưa, Moreau ra lệnh cho các sư đoàn của Grenier và Grouchy tấn công. [Ney](@hohenlinden-richepanse-ney) vòng xuống phía nam đánh Kollowrat, bắt 1.000 tù binh và mười khẩu pháo, còn Grouchy tấn công từ phía trước. Bị vây ba mặt, cánh quân của Kollowrat tan rã khi tháo chạy, và [Đại công tước Johann](@hohenlinden-richepanse-john) trốn thoát trên một con ngựa nhanh. Latour rút về Isen, còn Kienmayer lùi lại với Schwarzenberg yểm trợ cuộc rút lui.
+
+@image hohenlinden-schopin-246b8a
+
+Quân Áo và Bayern mất khoảng 4.600 người chết và bị thương và 8.950 người bị bắt, cùng 76 khẩu pháo. Phía Pháp thừa nhận 1.839 người thương vong, có lẽ ít nhất là 3.000. Moreau truy đuổi về phía Viên, và ngày 25 tháng 12 Đại công tước Karl, người đã thay Johann, đồng ý đình chiến ở Steyr khi quân Pháp chỉ còn cách Viên 80 km.

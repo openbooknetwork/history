@@ -1,0 +1,7 @@
+Pouco antes das 17h, [Desaix](@marengo-desaix-desaix) encontra Bonaparte ao norte de Cascina Grossa com a notícia de que a divisão de Boudet, 6.000 homens e 9 canhões, vem logo atrás. Ela se posiciona diante de [San Giuliano](@marengo-desaix-san-giuliano), com a 9ª Infantaria Ligeira na borda dos vinhedos, enquanto Monnier e Lannes se reorganizam ao norte. [Marmont](@marengo-desaix-marmont) reúne os canhões franceses que restam contra a cabeça da coluna austríaca.
+
+A divisão de Boudet repele a brigada de frente de Saint-Julien, e [Zach](@marengo-desaix-zach) traz os granadeiros de Lattermann. Enquanto os canhões de Marmont disparam metralha a curta distância e uma carroça de munição austríaca explode, [Kellermann](@marengo-desaix-kellermann) carrega contra o flanco dos granadeiros com cerca de 400 cavaleiros pesados, e eles debandam. Desaix é derrubado do cavalo por um tiro durante o ataque, e Zach é feito prisioneiro com pelo menos 2.000 homens.
+
+@image marengo-broc-cec6ca
+
+Kellermann e Murat desbaratam os dragões de Liechtenstein, e o pânico se espalha à infantaria austríaca, que reflui rumo ao Bormida. O’Reilly e Frimont mantêm a aldeia de Marengo até o anoitecer, e Ott abre caminho combatendo até a cabeça de ponte. Os austríacos perdem cerca de 6.500 mortos e feridos e quase 8.000 prisioneiros; os franceses, cerca de 4.700 mortos e feridos e 900 desaparecidos ou capturados. Em 15 de junho, pela Convenção de Alexandria, Melas aceita evacuar a Itália a oeste do Ticino.

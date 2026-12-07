@@ -1,0 +1,41 @@
+# pl strings for the battle "berezina".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n pl
+
+# French Empire
+battle.sides.0.name: "Cesarstwo Francuskie"
+
+# About 36,000 effectives, at least 40,000 stragglers, 250 to 300 guns
+battle.sides.0.strength: "Około 36 000 zdolnych do walki, co najmniej 40 000 maruderów, 250–300 dział"
+
+# 50,000 to 60,000, of them 20,000 to 30,000 combatants and 30,000 non-combatants
+battle.sides.0.casualties: "50 000–60 000, w tym 20 000–30 000 walczących i 30 000 niewalczących"
+
+# Russian Empire
+battle.sides.1.name: "Imperium Rosyjskie"
+
+# 61,500 to 64,000, with Chichagov 31,500 and Wittgenstein 30,000
+battle.sides.1.strength: "61 500–64 000, w tym 31 500 z Cziczagowem i 30 000 z Wittgensteinem"
+
+# 10,000 killed, 10,000 wounded
+battle.sides.1.casualties: "10 000 zabitych, 10 000 rannych"
+
+# Battle of the Berezina
+battle.name: "Bitwa nad Berezyną"
+
+# 26 – 29 November 1812
+battle.date: "26–29 listopada 1812 r."
+
+# Inconclusive, the French escape across the river
+battle.result: "Nierozstrzygnięta, Francuzi uchodzą za rzekę"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Peter Wittgenstein
+battle.sides.1.commanders.0: "Piotr Wittgenstein"
+
+# Pavel Chichagov
+battle.sides.1.commanders.1: "Pawieł Cziczagow"
+
+# Yefim Chaplits
+battle.sides.1.commanders.2: "Eufemiusz Czaplic"

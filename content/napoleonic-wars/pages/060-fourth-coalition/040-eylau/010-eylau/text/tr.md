@@ -1,10 +1,10 @@
-Kasım’da Büyük Ordu doğuya, Prusya’nın Polonya topraklarına yürür. Pek çok Polonyalı onu kurtarıcı olarak karşılar. Rus generali Levin von Bennigsen [Varşova’yı](@eylau-warsaw) bırakıp Vistül’ün öbür yakasına çekilir ve Murat 28 Kasım’da kente girer. 11 Aralık’ta Poznań Antlaşması’yla Saksonya krallık olur, Ren Konfederasyonu’na katılır ve koalisyondan ayrılır.
+Kasımda Grande Armée doğuya, Prusya’nın Polonya topraklarına yürür. Pek çok Polonyalı onu kurtarıcı olarak karşılar. Rus generali Levin von Bennigsen [Varşova’yı](@eylau-warsaw) bırakıp Vistül’ün öbür yakasına çekilir ve Murat 28 Kasım’da kente girer. 11 Aralık’ta Posen Antlaşması’yla Saksonya krallık olur, Ren Konfederasyonu’na katılır ve koalisyondan ayrılır.
 
 @image eylau-murat-portrait-d5eea3
 
-68 yaşındaki Mareşal Mihail Kamenski komutasındaki Rus ordusu Varşova’nın kuzeyinde Wkra hattını tutar. Davout 23 Aralık gecesi Czarnowo’da karşıya geçer. 26 Aralık’ta Lannes 25.000 ile 27.000 arası askerle Bennigsen’in 40.000 ile 45.000 arası askerine [Pułtusk’ta](@eylau-pultusk) saldırır, aynı gün Gołymin’de Golitsin’in Rusları Murat, Augereau ve Davout’yu durdurup çekilmeyi başarır. Ardından iki ordu da kışlaklara çekilir.
+68 yaşındaki Mareşal Mihail Kamenski komutasındaki Rus ordusu Varşova’nın kuzeyinde Wkra hattını tutar. Davout 23’ü 24 Aralık’a bağlayan gece Czarnowo’da karşıya geçer. 26 Aralık’ta Lannes 25.000 ile 27.000 arası askerle Bennigsen’in 40.000 ile 45.000 arası askerine [Pułtusk’ta](@eylau-pultusk) saldırır, aynı gün Gołymin’de Golitsin’in Rusları Murat, Augereau ve Davout’yu durdurup çekilmeyi başarır. Ardından iki ordu da kışlaklara çekilir.
 
-Ocak’ta artık komutayı almış olan Bennigsen ordusunun büyük kısmını kuzeye, Doğu Prusya’ya götürür, Anton von L’Estocq’un Prusya kolordusuyla birleşir ve batıda Fransız sol kanadına saldırır. Bernadotte’nin kolordusu 25 Ocak’ta [Mohrungen’de](@eylau-mohrungen) onun öncüsüyle çarpışır ve geri çekilir. Napolyon Rusların doğuyla bağını kesmek için ordusunun geri kalanını kuzeye yürütür, ancak Kazaklar Bernadotte’ye emir götüren bir ulağı yakalar ve Bennigsen zamanında çekilir.
+Ocakta artık komutayı almış olan Bennigsen ordusunun büyük kısmını kuzeye, Doğu Prusya’ya götürür, Anton von L’Estocq’un Prusya kolordusuyla birleşir ve batıda Fransız sol kanadına saldırır. Bernadotte’un kolordusu 25 Ocak’ta [Mohrungen’de](@eylau-mohrungen) onun öncüsüyle çarpışır ve geri çekilir. Napolyon Rusların doğuyla bağını kesmek için ordusunun geri kalanını kuzeye yürütür, ancak Kazaklar Bernadotte’a emir götüren bir ulağı yakalar ve Bennigsen zamanında çekilir.
 
 @image eylau-bennigsen-6127a5
 

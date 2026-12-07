@@ -193,3 +193,12 @@ def test_no_content(tmp_path):
 
 def test_real_story_without_digest():
     assert_same("real-expedition", REPO, ["expedition-of-the-thousand"])
+
+
+def test_a_turkish_name_stands_in_a_quote_that_prints_scholarly_marks():
+    from story.tools.quotes_check import plain, squash
+
+    # the names of Turkish take no circumflex and no ayn mark; a source's sentence may print them
+    assert plain("tr", "Şah İsmâil’in Ma‘noğulları ve Pîrî Reis") == "Şah İsmail’in Manoğulları ve Piri Reis"
+    assert squash("Ebu Bekir b. Ceyan") in squash(plain("tr", "Ebû Bekir b. Cey‘ân’dan bilgi alınmıştı"))
+    assert plain("fr", "château de la côte") == "château de la côte" and plain("tr", None) is None

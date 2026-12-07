@@ -31,7 +31,9 @@ Read these first:
 2. **Look up.** For each name, find the person, place or state in the files by who or what it is, and copy the
    sentence its name stands in, word for word. Where two sources write two forms, take the form of the
    encyclopedia and note the other. A place whose name changes with the year gets a form for each of its English
-   forms.
+   forms. A language may have a rule of this book on how a name is spelled, under the language's heading in
+   `agents/translator.md`: for Turkish, no circumflex and no ayn mark in a name. That rule comes before the
+   spelling of any source, the encyclopedia's too. The quote stays as its source prints it.
 3. **Write.** Add to `i18n/names/<lang>.yaml`, one entry per name, keyed by the name as `names.md` writes it:
    ```
    "Constantinople":

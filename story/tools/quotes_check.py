@@ -100,6 +100,19 @@ class Check:
         return 1 if n else 0
 
 
+# The marks of scholarly Turkish that this book's names leave out ("Turkish" in agents/translator.md): a source may
+# print İsmâil or Ma‘n where the name is İsmail or Man.
+SCHOLARLY = {"tr": str.maketrans({"â": "a", "î": "i", "û": "u", "Â": "A", "Î": "İ", "Û": "U",
+                                  "‘": "", "ʿ": "", "ʾ": ""})}
+
+
+def plain(lang, text):
+    """A text without the scholarly marks the names of the language leave out, to hold a name against a quote
+    that prints them. It is read before `squash`, which writes the ayn mark as a plain apostrophe. Any other
+    language's text, and a value that is no text, is as it was."""
+    return text.translate(SCHOLARLY[lang]) if lang in SCHOLARLY and isinstance(text, str) else text
+
+
 def check_names(lang):
     """The names of a language: each entry's quotes, their count for its status, and its name in one of them."""
     file = os.path.join("i18n", "names", f"{lang}.yaml")
@@ -126,8 +139,8 @@ def check_names(lang):
         forms = entry.get("forms") or []
         if not isinstance(forms, list):
             raise TypeError(f"the forms of {key} are no list")
-        forms = [squash(f) for f in [entry.get("name"), *forms] if f]
-        if count and not any(f in squash(s.get("quote") if isinstance(s, dict) else None)
+        forms = [squash(plain(lang, f)) for f in [entry.get("name"), *forms] if f]
+        if count and not any(f in squash(plain(lang, s.get("quote") if isinstance(s, dict) else None))
                              for s in sources for f in forms):
             check.problems.append(f'{key}: "{entry.get("name")}" is in none of its quotes, write the '
                                   "form a quote has under forms")

@@ -101,9 +101,11 @@ class Check:
 
 
 # The marks of scholarly Turkish that this book's names leave out ("Turkish" in agents/translator.md): a source may
-# print İsmâil or Ma‘n where the name is İsmail or Man.
+# print İsmâil or Ma‘n where the name is İsmail or Man. And the short vowel marks a Persian name leaves out ("Persian"
+# there): a source may print بایلِن where the name is بایلن.
 SCHOLARLY = {"tr": str.maketrans({"â": "a", "î": "i", "û": "u", "Â": "A", "Î": "İ", "Û": "U",
-                                  "‘": "", "ʿ": "", "ʾ": ""})}
+                                  "‘": "", "ʿ": "", "ʾ": ""}),
+             "fa": str.maketrans(dict.fromkeys([*map(chr, range(0x064B, 0x0653)), "\u0670"], ""))}
 
 
 def plain(lang, text):

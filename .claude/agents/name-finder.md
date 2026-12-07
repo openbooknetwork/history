@@ -34,6 +34,14 @@ Read these first:
    forms. A language may have a rule of this book on how a name is spelled, under the language's heading in
    `agents/translator.md`: for Turkish, no circumflex and no ayn mark in a name. That rule comes before the
    spelling of any source, the encyclopedia's too. The quote stays as its source prints it.
+
+   The title of an encyclopedia's article is often not the form the story needs. Before you write a form, hold it
+   against "Names of the story's years" in `agents/translator.md`: a place takes the name of the story's years
+   and not today's (Kovno, not Kaunas), in its short form and not its long official one, and a person takes the
+   name or title of those years and not a later one (Yorck, not Yorck von Wartenburg). Check too that the article
+   is about this person or place and not one of the same name. Where the source prints only the later form, write
+   the form of the story's years, keep the later one under `forms`, and say so in the `note`. Ruled on 7 December
+   2026.
 3. **Write.** Add to `i18n/names/<lang>.yaml`, one entry per name, keyed by the name as `names.md` writes it:
    ```
    "Constantinople":

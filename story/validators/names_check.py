@@ -31,6 +31,7 @@ import sys
 
 import regex
 
+from ..cleantext import read_clean
 from ..yamlread import load as load_yaml, read
 from .common import story_dir
 
@@ -497,7 +498,7 @@ def scan(name, sections=()):
     # the word that opens a sentence is taken for a name only when no text of the story writes it in lower case
     # and no sentence ends at the initial of a name of names.md: "Thomas J. Green" is read whole
     whole = [finder(f) for f in forms if INITIAL.search(f)]
-    texts = [(file, sentences(read(file), whole)) for file in pages]
+    texts = [(file, sentences(read_clean(file), whole)) for file in pages]
     common = {w for _, ss in texts for s in ss for w in words(s) if not capital(w)}
 
     def opener(w):
@@ -612,7 +613,7 @@ def scan(name, sections=()):
 
     page_text = {}
     for file in pages:
-        raw = read(file)
+        raw = read_clean(file)
         lines = plain_lines(raw)
         page_text[os.path.dirname(os.path.dirname(file))] = page = " ".join(line for _, line in lines)
         if not wanted(file):

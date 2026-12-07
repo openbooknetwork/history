@@ -19,6 +19,7 @@ import sys
 import regex
 import yaml
 
+from ..cleantext import clean
 from ..yamlread import YamlError, load as load_yaml, read
 from .common import number_text, story_dir
 from .view import crowded, merc, scale, OffMap
@@ -423,7 +424,7 @@ class Lint:
         # no text yet is not judged.
         text_file = page.get("text")
         has_text = isinstance(text_file, str) and os.path.exists(text_file)
-        written = read_text(text_file) if has_text else None
+        written = clean(read_text(text_file)) if has_text else None
 
         def linked(ident):
             return written is None or f"(@{text_of(ident)})" in written
@@ -490,7 +491,7 @@ class Lint:
 
         if not has_text:
             return
-        self.text(page, read_text(text_file))
+        self.text(page, clean(read_text(text_file)))
 
     def text(self, page, text):
         """The faults of a page's text: its length, its sentences and its notes."""

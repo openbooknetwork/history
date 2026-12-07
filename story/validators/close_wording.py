@@ -19,6 +19,7 @@ import regex
 
 from .common import story_dir
 from .passages import passages as write_passages
+from ..cleantext import read_clean
 from .names_check import LINK, SENTENCE_END, load_yaml, read, strip, write
 
 USAGE = ("usage: python -m story.validators.close_wording <story> <section number> [page id ...] [--min <share>], "
@@ -153,7 +154,7 @@ def close_wording(name, section, only=(), share=0.55):
             continue
         sources = [{**x, "claim": c, "w": words(x["text"])}
                    for c in (claims.get(id_, []) if isinstance(id_, str) else []) for x in passages.get(c, [])]
-        for sentence in sentences(read(text)):
+        for sentence in sentences(read_clean(text)):
             a = words(sentence)
             if len(a) < 8:
                 continue

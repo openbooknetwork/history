@@ -4,6 +4,8 @@ repository:
     python -m story.tools.quotes_check <story>                    the digest, content/<story>/.plan/research.md
     python -m story.tools.quotes_check <story> --digest <file>    a part file a researcher wrote, before it is merged
     python -m story.tools.quotes_check --names <lang>             the names of a language, i18n/names/<lang>.yaml
+    python -m story.tools.quotes_check --terms <lang>             the titles of the glossary's entries in a language,
+                                                                  i18n/terms/<lang>.yaml
 
 A digest line opens with its claim id and ends with "<quote>" (<file>, heading or page, <kind>), and the file is
 looked up in the story's .wikipedia/ and .references/. An id stands once in the digest, and each id a section plan
@@ -40,6 +42,7 @@ MARKUP = (
 CITE = re.compile(r'"([^"]+)"\s*\(((?:[^,()]|\([^(),]*\))+)[^)]*\)')
 CLAIM_ID = re.compile(r"- ([0-9]+\.[0-9]+) ")
 SECTION = re.compile(r"[0-9]+-")
+# as the recorded runs of the tests print it; --terms <lang> reads the glossary's titles the same way as --names
 USAGE = "usage: uv run python -m story.tools.quotes_check <story> | --names <lang>, from the repo root"
 
 
@@ -115,11 +118,13 @@ def plain(lang, text):
     return text.translate(SCHOLARLY[lang]) if lang in SCHOLARLY and isinstance(text, str) else text
 
 
-def check_names(lang):
-    """The names of a language: each entry's quotes, their count for its status, and its name in one of them."""
-    file = os.path.join("i18n", "names", f"{lang}.yaml")
+def check_names(lang, kind="names", writer="name-finder"):
+    """The names of a language: each entry's quotes, their count for its status, and its name in one of them. With
+    the kind `terms`, the titles of the glossary's entries in that language, i18n/terms/<lang>.yaml, in the same
+    layout."""
+    file = os.path.join("i18n", kind, f"{lang}.yaml")
     if not os.path.exists(file):
-        say("err", f"{file} is missing: the name-finder writes it")
+        say("err", f"{file} is missing: the {writer} writes it")
         return 2
     check = Check()
     names = load(read(file))
@@ -243,6 +248,8 @@ def main(argv):
     second = argv[1] if len(argv) > 1 else None
     if first == "--names" and second:
         return check_names(second)
+    if first == "--terms" and second:
+        return check_names(second, "terms", "glossary-name-finder")
     if first:
         if not CONTENT.is_dir():
             raise FileNotFoundError(f"no folder {CONTENT}")

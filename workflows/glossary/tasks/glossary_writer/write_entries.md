@@ -1,0 +1,13 @@
+# Write the entries and bind their words: this book's own
+
+The steps are sozluk's, in the file the context names under `instructions`. In this book:
+
+- **Read also** `agents/text.md`, for how this book writes, and `agents/evidence.md`, for which sources count.
+  Where the story has them, the claims of `content/<story>/.plan/research/` that tell of each term,
+  `content/<story>/.plan/names.yaml` for the form of each name an entry writes, and
+  `content/<story>/.plan/rules.md`, the standing rules of this story.
+- **Sources.** `uv run python -m story.tools.find_in_sources <story> "<term>"` searches the files of `.wikipedia/`
+  and `.references/`. A story with no such folders has the works its pages list under `sources` in their
+  `page.yaml`.
+- **The check** runs `harita check`.
+- **The review.** Answer it as "When your work is reviewed" in `agents/reviews.md` says.

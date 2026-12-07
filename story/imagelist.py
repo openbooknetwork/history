@@ -86,6 +86,11 @@ class SectionImages:
         self.maps = SectionMaps(story, page_list)
         self.file = story / ".plan" / "images" / f"{page_list.number}.yaml"
 
+    @property
+    def name(self):
+        """The list's file as a message names it, from the story's folder."""
+        return str(self.file.relative_to(self.story))
+
     def fingerprint(self):
         """The fingerprint of the finder's work: the list and each image folder it names."""
         data = load(self.file)
@@ -130,10 +135,10 @@ class SectionImages:
         """What the section's list of images lacks, a line each: nothing where every placeholder has its image or
         `none`, and each image folder its caption, credit and file."""
         if not self.file.is_file():
-            return [f".plan/images/{self.list.number}.yaml is not written"]
+            return [f"{self.name} is not written"]
         data, problem = read_json_yaml(self.file, copy=False)
         if problem or not isinstance(data, list):
-            return [f".plan/images/{self.list.number}.yaml as a list{f', not: {problem}' if problem else ''}"]
+            return [f"{self.name} as a list{f', not: {problem}' if problem else ''}"]
         entries = {str(e.get("placeholder")): e for e in data if isinstance(e, dict) and e.get("placeholder")}
         held = image_folders(self.story)
         lacks = [f"an entry for the placeholder `{name}`" for name in self.placeholders() if name not in entries]

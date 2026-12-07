@@ -28,6 +28,7 @@ from pathlib import Path
 
 import yaml
 
+from .cleantext import clean
 from .disk import ROOT
 from .parsecache import parsed
 
@@ -37,7 +38,9 @@ SNAPSHOTS = ROOT / ".winslow" / "local" / "snapshots"
 ALL = ("fact", "geometry", "layout", "wording")
 TEXT_TYPES = ("section-fact", "section-wording", "story-fact", "story-wording", "revise-fact", "revise-wording")
 DECLARED = {"write-texts": TEXT_TYPES, "find-images": ("fact", "wording"), "draw-maps": ALL,
-            "build-battle": ALL, "draw-zones": ("fact", "geometry")}
+            "build-battle": ALL, "draw-zones": ("fact", "geometry"),
+            # the glossary of a finished story: its entries with the words bound to them, and the entries' images
+            "write-entries": ("fact", "wording"), "find-entry-images": ("fact", "wording")}
 # The compartment of each reviewer that may change a text, by its task's name. A reviewer with no entry, such as
 # `check-images` or an auditor of maps or battles, names its changes plain.
 COMPARTMENT = {"check-texts": "section", "review-texts": "section", "edit-story": "story", "read-story": "story",
@@ -109,7 +112,8 @@ def _read(path):
         if not file.is_file():
             yield name, None
         elif file.suffix in TEXT:
-            yield name, file.read_text(errors="replace")
+            text = file.read_text(errors="replace")
+            yield name, clean(text) if file.suffix == ".md" else text
         else:
             yield name, "sha256:" + hashlib.sha256(file.read_bytes()).hexdigest()
 

@@ -7,6 +7,9 @@ rules of a task. This file adds what holds for this repository alone.
 ## Layout
 
 - One folder for each workflow, in the order a story runs them: `outline/`, `pre_plan/`, `plan/`, `build/`.
+  Then `glossary/`, which is run on a finished story and is no part of building one. Its tasks are the package
+  `sozluk`'s, which every book shares: each task here names sozluk's abstract task and this book's base, and keeps
+  beside it only what this book does its own way.
 - `workflow.py` holds the workflow and its options. A story is the option `story`, its folder name.
 - `tasks/` holds one folder for each role, named after it: `tasks/research_coordinator/`. Its `tasks.py` holds
   the role's tasks. Beside it, the markdown file that has a task's name says how to do its work:
@@ -19,6 +22,9 @@ rules of a task. This file adds what holds for this repository alone.
   `sourcemap.py`.
 - What two workflows share is in the package `story/` at the root of the repository, imported by its name:
   `from story.brief import Brief`. A workflow cannot import from another workflow.
+- A task two workflows do in the same way is an abstract class of `story/tasks/`: `FindImagesTask` of
+  `story/tasks/images.py`. Each workflow's own task inherits it, and sets its name, its agent, its group and what
+  it depends on. A new workflow that needs a task of another moves the shared part there first.
 
 ## Roles
 

@@ -1,0 +1,14 @@
+# Find the images of the entries: this book's own
+
+The steps are sozluk's, in the file the context names under `instructions`. In this book the finding itself is the
+work of a section's image finder: read `workflows/build/tasks/image_finder/find_images.md` in full and do its
+steps for finding, checking and adding an image, with these differences:
+
+- **Queries and candidates.** The queries file is `.cache/<story>-glossary-image-queries.yaml`, with an entry for
+  each page that binds a term, and the candidates go to `--out glossary`.
+- **Add to the book.** Run `./node_modules/.bin/harita image` without `--story`: an entry's image is the book's,
+  under `content/shared/images/`.
+- **The list** is the file the context names under `images`, `.plan/glossary/images.yaml`.
+- **The review.** Answer it as "When your work is reviewed" in `agents/reviews.md` says.
+
+Write the image folders, your queries file and your list.

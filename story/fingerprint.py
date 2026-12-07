@@ -5,6 +5,8 @@
     uv run python -m story.fingerprint <story> images <section>
     uv run python -m story.fingerprint <story> battle <section> <battle>
     uv run python -m story.fingerprint <story> zones
+    uv run python -m story.fingerprint <story> entries
+    uv run python -m story.fingerprint <story> entry-images
 
 A reviewer that changed the work adds `--since <fingerprint> --round <path>`: the fingerprint its context gave for
 the producer's file, and the path its context gives under `write`. The command then checks the change before it
@@ -18,7 +20,8 @@ prints (story.selfcheck):
   the change between the two, computed from their snapshots (story.changes.recorded). A change of a text is named
   with the compartment of the reviewer whose folder `--round` is in: `story-fact` for the editor's.
 
-The zones have no section, so their change is listed and not checked. `--since` without `--round` prints this text.
+The zones, and the entries of a glossary and their images, have no section, so their change is listed and not
+checked. `--since` without `--round` prints this text.
 """
 
 import sys
@@ -27,6 +30,7 @@ from pathlib import Path
 from . import changes, selfcheck
 from .battles import BattlePages
 from .disk import CONTENT
+from .glossary import Entries, EntryImages
 from .imagelist import SectionImages
 from .maps import SectionMaps
 from .pagelists import PageLists
@@ -44,14 +48,16 @@ KINDS = {
 
 def fingerprint(story_id, kind, section=None, battle=None):
     story = CONTENT / story_id
-    if kind == "zones":
-        return Zones(story).fingerprint()
+    if kind in WHOLE:
+        return WHOLE[kind](story).fingerprint()
     return KINDS[kind](story, PageLists(story).of(section), battle).fingerprint()
 
 
+# The kinds of work of the whole story, which have no section.
+WHOLE = {"zones": Zones, "entries": Entries, "entry-images": EntryImages}
 # The producer of each kind, by its task's name.
 PRODUCERS = {"texts": "write-texts", "maps": "draw-maps", "images": "find-images", "battle": "build-battle",
-             "zones": "draw-zones"}
+             "zones": "draw-zones", "entries": "write-entries", "entry-images": "find-entry-images"}
 UNKNOWN = "  not known: a snapshot is missing"
 NOT_CHECKED = "not checked: put these right and run again"
 
@@ -69,14 +75,14 @@ def since(before, after, declared, compartment=None):
 
 def parameters(kind, section=None, battle=None):
     """The parameters of the producer of a kind, which its identity key is made from."""
-    return {**({"section": section} if kind != "zones" else {}), **({"battle": battle} if kind == "battle" else {})}
+    return {**({"section": section} if kind not in WHOLE else {}), **({"battle": battle} if kind == "battle" else {})}
 
 
 def checked(before, now, round_path, story_id, kind, section=None, battle=None):
     """What the command prints for a change, as lines, and whether the change is checked: the reports of the
     names check and the linter alone where there are some, else the three lists."""
     differing = selfcheck.differing(before, now)
-    if kind != "zones":
+    if kind not in WHOLE:
         # with no snapshot of the version before, every file of the work as it stands is checked
         files = differing if differing is not None else changes.load(now) or {}
         found = selfcheck.reports(story_id, section, [name for name in files if name != "part"])
@@ -117,7 +123,7 @@ def main(args):
     round_path, args = option(args, "--round")
     if before == "" or round_path == "" or (before is None) != (round_path is None):
         sys.exit(__doc__)
-    if len(args) < 2 or args[1] not in {*KINDS, "zones"} or (args[1] != "zones" and len(args) < 3):
+    if len(args) < 2 or args[1] not in {*KINDS, *WHOLE} or (args[1] not in WHOLE and len(args) < 3):
         sys.exit(__doc__)
     now = fingerprint(*args)
     if not before:

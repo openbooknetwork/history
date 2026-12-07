@@ -159,8 +159,9 @@ def test_every_producer_declares_types():
     from winslow import Producer
 
     found = {}
-    for file in sorted((ROOT / "workflows" / "build" / "tasks").glob("*/tasks.py")):
-        module = importlib.import_module(f"workflows.build.tasks.{file.parent.name}.tasks")
+    # the workflows whose producers take typed changes
+    for file in sorted(f for name in ("build", "glossary") for f in (ROOT / "workflows" / name / "tasks").glob("*/tasks.py")):
+        module = importlib.import_module(f"workflows.{file.parents[2].name}.tasks.{file.parent.name}.tasks")
         found |= {v.get_name(): v.get_content_types() for v in vars(module).values()
                   if isinstance(v, type) and issubclass(v, Producer) and v.__module__ == module.__name__}
     assert found and all(found.values())

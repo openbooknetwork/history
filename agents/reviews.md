@@ -23,7 +23,7 @@ it right.
 
 ## Naming your change
 
-This holds in the build workflow, whose producers take typed changes.
+This holds in the build workflow and in the glossary workflow, whose producers take typed changes.
 
 When you change a producer's work, run the line for that producer after your last edit, with the fingerprint the
 context gives for its file, and after `--round` the path the context gives under `write`:
@@ -34,13 +34,15 @@ uv run python -m story.fingerprint <story> maps <section> --since <fingerprint> 
 uv run python -m story.fingerprint <story> images <section> --since <fingerprint> --round <write>
 uv run python -m story.fingerprint <story> battle <section> <battle> --since <fingerprint> --round <write>
 uv run python -m story.fingerprint <story> zones --since <fingerprint> --round <write>
+uv run python -m story.fingerprint <story> entries --since <fingerprint> --round <write>
+uv run python -m story.fingerprint <story> entry-images --since <fingerprint> --round <write>
 ```
 
 It checks your change before it prints. It runs the names check and the linter on the files you changed. Where
 they report, it prints their lines and "not checked", and no `after`: put them right and run it again. Where they
 report nothing, it prints three lists: each sentence that differs, old and new; every earlier `did`, of any
 reviewer, for a page of those sentences; and each new sentence of a text that follows a source's wording closely.
-The zones are listed and not checked.
+The zones, and a glossary's entries and their images, are listed and not checked.
 
 Then it prints two lines, such as `after: "b81f30aa"` and `changes: [fact, wording]`. Copy both into that producer's
 file as they are: the tool computes the types, and you never choose or change one. Where it prints "no change",

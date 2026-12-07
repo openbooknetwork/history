@@ -17,6 +17,7 @@ from winslow.review import ReviewFolder, ReviewState, producer_edges
 from winslow.util import identity_digest
 
 from . import changes, selfcheck
+from .cleantext import clean_paths
 
 # The producer whose reviewers are held to the check of their own change: the texts of a section.
 TEXTS = "write-texts"
@@ -38,7 +39,9 @@ def digest(parts=(), paths=()):
     """A fingerprint of a producer's work: the canonical JSON of the parts it owns in a file it shares with other
     producers, then the content of the files and folders that are its own alone."""
     text = json.dumps(parts, sort_keys=True, ensure_ascii=False, default=str)
-    files = fingerprint(*paths) if paths else ""
+    # a glossary link is no part of the work: the text is read as it stood before a word of it was bound
+    with clean_paths(paths) as read:
+        files = fingerprint(*read) if paths else ""
     value = hashlib.sha256(f"{text}\n{files}".encode()).hexdigest()
     # the snapshot of this version, which a typed change of the work is checked against (see story.changes)
     changes.save(value, parts, paths)

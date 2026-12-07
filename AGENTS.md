@@ -29,6 +29,8 @@ The notes are split by job. Read the file of each job you were given.
 | Write or edit a page's English text | `agents/text.md` |
 | Find, add or change images | `agents/images.md` |
 | Translate a story or update its translations | `node_modules/@openbooknetwork/kitap/agents/translating.md` |
+| Make or change the glossary of a finished story | `agents/glossary.md` |
+| Translate a story's glossary | `agents/glossary.md`, then `agents/glossary-translation.md` |
 
 The roles of `.claude/agents/`. Each role's file names its task files in `workflows/`:
 
@@ -50,3 +52,8 @@ The roles of `.claude/agents/`. Each role's file names its task files in `workfl
 | `story-auditor` | audits a finished story against its sources |
 | `name-finder` | looks up each name in sources of one language and keeps `i18n/names/<lang>.yaml` |
 | `translator`, `translation-reviewer` | a story's translations |
+| `glossary-picker` | picks the words of a finished story that get a glossary entry, and the page that binds each |
+| `glossary-writer`, `glossary-reviewer` | the entries and the words bound to them |
+| `glossary-image-finder` | the entries' images |
+| `glossary-name-finder` | looks up each entry's term in sources of one language and keeps `i18n/terms/<lang>.yaml` |
+| `glossary-translator`, `glossary-translation-reviewer` | a glossary's translations |

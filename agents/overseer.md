@@ -114,6 +114,8 @@ A step is known by its name in `decisions.md` and in these notes.
 | `story` | `build`, then you | the whole story audited, then checked | `story-auditor`, you |
 | `revise` | `build` | after the audit and before your check: each sentence they changed, read by the two seats | a fact checker, a section reviewer |
 | `name-forms`, `translation` | none | each language's names, then its texts | name finders, translators |
+| `glossary` | `glossary` | on a finished story: its terms, their entries and bindings, the entries' images, their review | the glossary's picker, writer, image finder and reviewer |
+| `glossary-name-forms`, `glossary-translation` | none | each language's terms, then its entries and bindings | the glossary's name finders and translators |
 
 ## Your tasks
 
@@ -302,10 +304,31 @@ dispatch" in `agents/report.md` as its whole prompt.
 - **`name-forms`.** For each language of `languages` in `site.yaml` after `en`, dispatch one `name-finder` with
   the story id and the language. They run at once, since each language has its own files. A name it leaves
   `unsourced` is the user's decision.
+- **`glossary-name-forms`, `glossary-translation`.** The same two steps for a story's glossary, once the workflow
+  `glossary` is done: see "The glossary" below.
 - **`translation`.** For each language, once its name finder reports, dispatch one `translator` with the story id
   and the language. When a translator reports, dispatch the `translation-reviewer` with the same story and
   language. A change to an English text after this step goes to the translator of each language again, with the
   page ids.
+
+### The glossary
+
+A glossary is made of a story that is finished, and is no step of building one: `/build-story` does not run it.
+It changes no file the build made but the texts, where it adds the link of each bound word, and a binding changes
+no fingerprint of the build and marks no translation as changed (story.cleantext). The tasks, their checks and the
+rules every book shares are the package `sozluk`'s (`sozluk.tasks`, and `uv run python -m sozluk agents` for the
+folder of its instructions). This book's own are `agents/glossary.md` and the files beside its tasks.
+
+1. **`glossary`.** Run the launcher for the workflow `glossary`, as for any workflow. Its agents are the
+   `glossary-picker`, the `glossary-writer`, the `glossary-image-finder` and the `glossary-reviewer`. The picker's
+   list, `content/<story>/.plan/glossary/terms.yaml`, is worth the user's eye before the writer starts.
+2. **`glossary-name-forms`.** For each language after `en`, dispatch one `glossary-name-finder` with the story id
+   and the language. A term it leaves `unsourced` is the user's decision.
+3. **`glossary-translation`.** For each language, once its name finder reports, dispatch one
+   `glossary-translator`, and when it reports the `glossary-translation-reviewer`.
+
+The English glossary is whole after step 1 and can go live then: a language without its entries shows the English
+entry, and its pages show no link until step 3.
 
 ## When a plan changes
 

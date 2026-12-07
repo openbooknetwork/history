@@ -5,6 +5,7 @@ description = "The Winslow workflows that build a story of this book."
 requires-python = ">=3.12"
 dependencies = [
     "winslow[mcp]>=0.11.0",
+    "sozluk",
     "pyyaml>=6",
     "requests>=2.34.2",
     "pypdf>=7.2.0",
@@ -14,6 +15,10 @@ dependencies = [
     "regex>=2026.11.25",
     "pillow>=13.0.0",
 ]
+
+[tool.uv.sources]
+# The glossary's tasks, which every book shares.
+sozluk = { git = "https://github.com/openbooknetwork/sozluk", tag = "v0.1.0" }
 
 [tool.uv]
 # cryptography 46 and later ship no build for Intel Macs, and a build from source needs OpenSSL's headers.

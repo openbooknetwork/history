@@ -2,7 +2,7 @@ Haziran 1511’de II. Bayezid yaşlı ve hastadır ve sarayını [Edirne’de](@
 
 1481’de babasının vekili olan Şehzade Korkut, Mart 1511’de izinsiz olarak Antalya’dan ayrılmış ve mücadeleye daha yakın olmak için [Manisa’daki](@manisa-1511) Saruhan sancağını almıştır.
 
-Selim yaklaşık yirmi dört yılını [Trabzon](@trebizond-1510) valisi olarak, Şah İsmâil’in ve Gürcülerin sınırını gözeterek geçirmiştir, 1508’de de Gürcü kralına karşı büyük başarıyla sefer yapmıştır. 1509’da tek oğlu Şehzade Süleyman’a, Ahmed’in itirazlarına rağmen, Kırım’daki [Feodosya (o zamanki adıyla Kefe)](@caffa-1510) verilmiştir. Babasının Ahmed’i sultan yapmak istediğinden emin olan Selim, 30 Eylül 1510’da izinsiz olarak Trabzon’dan ayrılmış ve 10 Ekim’de oğluna katılmıştır. Feodosya artık onun üssüdür.
+Selim yaklaşık yirmi dört yılını [Trabzon](@trebizond-1510) valisi olarak, Şah İsmail’in ve Gürcülerin sınırını gözeterek geçirmiştir, 1508’de de Gürcü kralına karşı büyük başarıyla sefer yapmıştır. 1509’da tek oğlu Şehzade Süleyman’a, Ahmed’in itirazlarına rağmen, Kırım’daki [Feodosya (o zamanki adıyla Kefe)](@caffa-1510) verilmiştir. Babasının Ahmed’i sultan yapmak istediğinden emin olan Selim, 30 Eylül 1510’da izinsiz olarak Trabzon’dan ayrılmış ve 10 Ekim’de oğluna katılmıştır. Feodosya artık onun üssüdür.
 
 @image caffa-walls
 

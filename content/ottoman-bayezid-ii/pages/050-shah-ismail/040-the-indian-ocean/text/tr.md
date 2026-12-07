@@ -1,6 +1,6 @@
 Çok güneyde Mısır denizde savaştadır. Portekizliler Vasco da Gama’nın önderliğinde Ümit Burnu’nu dolaşıp Hindistan’a gelmiştir ve 1502’den beri kıyılarına yerleşmektedir. Gemileri, Hindistan ile Mısır ve Arabistan limanları arasında mal ve hacı taşıyan gemilere saldırır ve Mısır gümrük gelirlerinin büyük bölümünü kaybeder.
 
-1501’den beri Memlük sultanı olan Kansu Gavri [Kahire’de](@cairo-1510) buna, [Cidde](@jeddah-husayn) valisi Hüseyin el-Kürdî komutasında elli gemilik bir donanmayla karşılık verir. Hüseyin önce Mekke ve Medine’nin limanı Cidde’yi surla çevirir, sonra Hindistan’a doğru yola çıkar. [Şaul](@chaul) açıklarında donanması Portekizlileri yener, kaptanları Lourenço de Almeida da öldürülür. Ertesi yıl Portekizliler karşılık verir: 3 Şubat 1509’da [Diû](@diu) açıklarında Memlük donanmasını Hintli müttefiklerinin gemileriyle birlikte yok ederler.
+1501’den beri Memlük sultanı olan Kansu Gavri [Kahire’de](@cairo-1510) buna, [Cidde](@jeddah-husayn) valisi Hüseyin el-Kürdi komutasında elli gemilik bir donanmayla karşılık verir. Hüseyin önce Mekke ve Medine’nin limanı Cidde’yi surla çevirir, sonra Hindistan’a doğru yola çıkar. [Şaul](@chaul) açıklarında donanması Portekizlileri yener, kaptanları Lourenço de Almeida da öldürülür. Ertesi yıl Portekizliler karşılık verir: 3 Şubat 1509’da [Diu](@diu) açıklarında Memlük donanmasını Hintli müttefiklerinin gemileriyle birlikte yok ederler.
 
 @image portuguese-carracks-india
 

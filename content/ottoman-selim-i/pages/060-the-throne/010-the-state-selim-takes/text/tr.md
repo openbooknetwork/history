@@ -2,7 +2,7 @@
 
 @image bayezid-ii-old-sultan
 
-Doğuda Şah İsmâil, 1501’de Akkoyunlulardan aldığı [Tebriz’den](@tabriz-1511) İran’ı yönetir. Anadolu’nun pek çok Türkmeni ona bağlıdır. Kırmızı börkleri nedeniyle onlara “kızıl başlar” anlamında Kızılbaş denir. Bu bahar Antalya çevresindeki yöre olan Teke’den Kızılbaş bir derviş, Şahkulu, ayaklanır. Adamları Antalya çarşısını yağmalar ve kuzeye yürür. [Kütahya’da](@kutahya-1511), bir anlatıma göre 22 Nisan’da, bir başkasına göre mayısta, Anadolu beylerbeyi Karagöz Ahmed Paşa’yı yenip kazığa oturturlar. Şahkulu Bursa’ya kadar yaklaşır, sonra geri döner.
+Doğuda Şah İsmail, 1501’de Akkoyunlulardan aldığı [Tebriz’den](@tabriz-1511) İran’ı yönetir. Anadolu’nun pek çok Türkmeni ona bağlıdır. Kırmızı börkleri nedeniyle onlara “kızıl başlar” anlamında Kızılbaş denir. Bu bahar Antalya çevresindeki yöre olan Teke’den Kızılbaş bir derviş, Şahkulu, ayaklanır. Adamları Antalya çarşısını yağmalar ve kuzeye yürür. [Kütahya’da](@kutahya-1511), bir anlatıma göre 22 Nisan’da, bir başkasına göre mayısta, Anadolu beylerbeyi Karagöz Ahmed Paşa’yı yenip kazığa oturturlar. Şahkulu Bursa’ya kadar yaklaşır, sonra geri döner.
 
 @image shah-ismail-portrait
 

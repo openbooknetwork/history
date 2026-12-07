@@ -11,6 +11,9 @@ Write the folder name into `stories` at its place:
 - A story of a series stands after the story it follows in time: `ottoman-selim-i` after `ottoman-bayezid-ii`.
 - Any other story goes last.
 
+Where `content/<story>/story.yaml` holds `draft: true`, from a build that found its images later, take that line
+out: the story now has its images and its cover.
+
 Change no other line of `site.yaml`, and keep the list's lines within 120 characters. The file is no producer's
 file, so this change opens no review. The story's card shows the cover the task `place-images` had you choose.
 

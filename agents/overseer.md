@@ -36,7 +36,7 @@ A review is a folder of round files beside the work it reviews, as `agents/revie
 
 `content/<story>/wikipedia.urls` and `references.urls` list the addresses the research read.
 `./node_modules/.bin/harita sources <story>` fetches them again into `.wikipedia/` and `.references/`, which git
-leaves out.
+leaves out. A pack carries the first of the two between machines, as "Packs" says.
 
 Each role reads `pages.yaml` and the one file of the plan that is its own, and one fact stands in one file.
 `scripts/plan-schemas/` holds the schema of each plan file. `uv run python -m story.validators.plan_check <story>`
@@ -48,20 +48,31 @@ The build runs as four Winslow workflows, in this order: `outline`, `pre-plan`, 
 `workflows/`. The order of the work is the `dependencies` of their tasks, and nothing else holds it. To change the
 order, change those `dependencies`.
 
-Start the Winslow server once, then run the launcher for each workflow in turn, from the repo root:
+The Winslow server must answer on port 8866. On your own machine you start it once, where it does not run
+already. In a cloud session it runs before you start, and you never start a second one: "The server" in
+`agents/cloud.md` says what keeps it up. Then run the launcher for each workflow in turn, from the repo root:
 
 ```
-uv run winslow serve --endpoints mcp ws --port 8866
+uv run winslow serve --endpoints mcp ws --port 8866    # your own machine only, and only where none answers
 uv run python launcher.py <workflow> <story> [--session <id>] [--note "<one line for every agent>"]
 ```
+
+`--images later` starts a `build` that finds no image, as "A build that finds its images later" below says. The
+other workflows take no such option, and the launcher leaves it out for them.
 
 The launcher checks every task of the session, runs the tasks Winslow does itself, and starts one agent for each
 agent name whose task asks for work. Each agent is a `claude -p` process of its own, with the tools and the model
 of its role's file, and it works as `agents/winslow.md` says. The launcher ends when no task asks for work and no
-agent is at work, and prints what is left. A workflow is done when every one of its tasks is completed.
+agent is at work, and prints what is left. A workflow is done when every one of its tasks is completed or
+skipped.
+
+Your own `mcp__winslow__*` tools come from `.mcp.json`, and a session has them only where the server answered
+when the session started. With them you check a task, read a roster and end a session. Without them you run no
+workflow.
 
 **Ending a session.** The launcher never ends a session: you do, once you are content with its work. When the
-launcher has ended, check every task of the session (`check_tasks` on all of them). Where every task is completed,
+launcher has ended, check every task of the session (`check_tasks` on all of them). Where every task is completed
+or skipped,
 read what the workflow made, and for `build` the last rounds of the reader, the story auditor and the two seats,
 `revise-facts` and `revise-wording`, which read last what the editor, the reader and the auditor changed. If you
 are content, end the session with `end_session` and its id, without `force`, and write `session <id>: ended` to
@@ -182,6 +193,95 @@ definitions of `.claude/agents/` and the hooks of `hooks/`. Check it with `claud
 a session with `claude --plugin-dir .`: Claude Code holds every file of a folder loaded as a plugin for sensitive,
 and refuses each write and edit an agent makes there. The plugin is for a copy of these parts in a folder of its
 own.
+
+## A build that finds its images later
+
+Where images cannot be fetched, as in a cloud session, start the build with `--images later`. It is the option
+`images` of the build workflow, `find` where it is not given.
+
+- Winslow skips four tasks: `find-images`, `check-images`, `place-images` and `list-story`. A skipped task is no
+  fault, and the workflow is done when every other task is completed.
+- The pages keep their placeholders, each a hatched box with its name. No file of `.plan/images/` is written: a
+  section with no list is a section nobody searched. `none` in a list still means searched, and nothing fits.
+- Every agent's dispatch says so, and "Image placeholders" in `agents/report.md` says what follows from it.
+- Before the launcher's first run of `build`, write `draft: true` into `content/<story>/story.yaml`. A build of
+  the book, and a dev server that names no story, then leave the story out. `--story <story>` still builds it.
+- It passes `story` where `./node_modules/.bin/harita build --story <story>`, without `--strict`, prints no
+  warning but those of images that wait. The rest of "When the build workflow is done" holds. Some checks run in
+  a strict build alone, such as a string with no translation: the second build makes them.
+
+To find the images afterwards, on a machine that reaches Wikimedia Commons, run the build again without the
+option: `uv run python launcher.py build <story> --alone image-finder`. The four tasks then belong to the run:
+the finders search, the fact checker checks, the reader and the story auditor look at the images, you choose the
+cover, and the story is listed, with `draft: true` taken out of `story.yaml`. The story then passes `story`
+by the strict build. Each image brings a caption to translate: run `translation` after this build, not before.
+
+The editor passed before any image stood and is not asked again, so its look at the images is yours here. Once
+`place-images` is completed, run `uv run python -m story.images.contact_sheet <story>`. Where it lists an image
+that shows in two places, give the finder of the later section a line in `content/<story>/.plan/rules.md` that
+names the image, and run the launcher again.
+
+That second build reads the review rounds of `.winslow/local/reviews/`, which git does not hold. On the machine
+of the first build they are there, and only the images are asked for. On another machine, unpack them first, as
+"Packs" below says: without them every reviewer asks for a first round of the whole story.
+
+## Packs: work that moves between machines
+
+Some of a story's work is in files git ignores. `uv run python -m story.tools.pack` carries them through a
+branch, as zip archives under GitHub's 50 MB a file, in the folder `packs/`. Each thing it carries is a kind:
+
+| Kind | What it carries |
+|---|---|
+| `reviews` | the rounds of every review of the story's sessions, from `.winslow/local/reviews/` |
+| `snapshots` | the work as it stood at each fingerprint those rounds name, from `.winslow/local/snapshots/` |
+| `wikipedia` | the Wikipedia articles the story's agents read and quote, from its `.wikipedia/` |
+| `images` | the originals of the story's images: its own, and those of `content/shared/images/` it names |
+| `agents` | the launcher's record of each agent it ran for the story, from `.winslow/local/agents/` |
+
+A task's check reads the rounds to say whether a review passed, and the snapshots to say what a reviewer's change
+was. Without the rounds every review is asked again. Without the snapshots every review that a change ended is.
+Without the Wikipedia files every task that reads or checks a quote of one fails. Without the originals the images of
+a section lack their files, and a passed review of images opens again. So they travel together: `all` in the place of
+a kind is every kind. A kind that has no file of the story makes no folder, and an unpack of `all` passes over it.
+
+A review goes on in rounds, and a round may change a file of an earlier one. Each pack adds the rounds that are
+new and the files that changed since the last pack, with the snapshots they name. The pack on the branch is the
+work as it stood at the last pack: pack again after the last launcher run, or the last rounds stay behind.
+
+- **Take a story over.** After pulling a branch that holds a folder `packs/<kind>/<story>/`, of any kind, and before
+  `harita sources` and the launcher's first run, run `uv run python -m story.tools.pack unpack all --story <story>`.
+  It checks every file by its sha256 and never deletes one. On the machine that made the pack, or that unpacked it
+  before, it is safe to run again: the tool knows its own last pack, and keeps what this machine changed since. It
+  ends with status 1, and has written nothing of any kind, in two cases:
+  - it lists files that were `changed on this machine`: a pack came from elsewhere, and this machine has work
+    of its own that the pack does not hold. With the user at the terminal, ask which is the later work:
+    `--keep` leaves this machine's files, `--force` takes the pack's. With nobody there, abort and report the
+    names;
+  - anything else, such as an archive that is missing or broken: the branch was not pulled whole. Abort and
+    report the line it printed.
+- **What a pack does not carry.** The references, `.references/`: they hold books and papers that may not be
+  published, and a pack on a pushed branch is published. Run `./node_modules/.bin/harita sources <story>` after the
+  unpack: it fetches what is missing. `costs.jsonl`, the launcher's cost lines of every story of a machine: each
+  agent's own record holds its cost. The session: the launcher starts a new one, and the tasks' checks read the work
+  and the rounds, so it asks for what the old one asked. An agent that was at work when the launcher stopped: its task
+  is asked again from the files it left.
+- **Hand a story on.** `uv run python -m story.tools.pack pack all --story <story>`, on a branch: on `main` it
+  refuses, with status 1. Pack when no launcher runs: an agent at work holds a fingerprint that no round names
+  yet. A file that is not on this machine stays packed. Never give `--prune` on a machine that has not unpacked:
+  it takes every file out that this machine lacks.
+  - A cloud run packs at the end of each step and saves with `--shared --also packs`, as "Commits" in `agents/cloud.md`
+    says.
+  - On the user's machine you pack only where the user asks. You make no commit there: give the user the
+    command, `uv run python -m story.tools.save <story> --shared --also packs --push`. On `main`, stop and say that a
+    pack needs a branch.
+- **See what a pack would add:** `uv run python -m story.tools.pack status all --story <story>`.
+- **Before the merge**, by the user or whoever reviews the pull request, never by you in a run:
+  `uv run python -m story.tools.pack drop` deletes `packs/` from disk and prints the save that commits it, with
+  `<story>` to fill in. It refuses while `packs/` holds a file that is not committed. `packs/` is for transport
+  alone: `scripts/no-packs.sh` fails the pull request's check `packs`, a build of `main` and a release while git
+  tracks a pack. The pull request is merged by squash after the drop.
+- What is packed and pushed is published: a drop takes nothing back. A kind is a line of `story/tools/pack.py`
+  that a person reviews. You pack nothing but a kind, and you add no kind yourself.
 
 ## When the build workflow is done
 

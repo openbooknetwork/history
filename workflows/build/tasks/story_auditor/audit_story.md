@@ -46,7 +46,8 @@ Leave the section plans unread. Where `rules.md` and `agents/text.md` disagree, 
 3. **Build.** Run `./node_modules/.bin/harita check <story>` and
    `./node_modules/.bin/harita build --strict --story <story>`. Where the strict build fails only on objects the
    store lacks, the story is not uploaded yet: build again with `--no-store`, and say so in your report. That is
-   no fault of a producer.
+   no fault of a producer. Where your dispatch says the images are found later, build without `--strict`, as
+   "Image placeholders" in `agents/report.md` says.
 
 ## The review
 

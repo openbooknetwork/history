@@ -61,7 +61,27 @@ class _ContentTypes:
     def __get__(self, task, kind):
         of_class = super(TypesByStory, kind).get_content_types
         plain = changes.plain(kind.get_name(), task.workflow_config.story) if task is not None else None
-        return of_class if plain is None else lambda: frozenset(plain)
+        named = of_class if plain is None else lambda: frozenset(plain)
+        if task is None or not isinstance(task, Reviewer):
+            return named
+        return lambda: _reviewed_types(task, named())
+
+
+def _reviewed_types(reviewer, named):
+    """The types a reviewer names, less those of a producer class that has no task in this run. Such a producer
+    takes its types with it: a story with no battle with phases has no `build-battle`, the one producer of the
+    editor that declares `fact`, and Winslow starts no workflow whose reviewer names a type that none of its
+    producers declares. A type that no producer class of the reviewer declares stays, so Winslow still refuses a
+    misspelt one."""
+    tasks = getattr(reviewer, "_dependent_tasks", None)
+    classes = getattr(reviewer, "_declared_dependency_classes", None)
+    if named is None or tasks is None or not classes:
+        return named
+    here = {name for dep in tasks if isinstance(dep, Producer) and reviewer.should_review(dep)
+            for name in dep.get_content_types()}
+    of_classes = {name for kind in classes if isinstance(kind, type) and issubclass(kind, Producer)
+                  for name in kind.get_content_types() or ()}
+    return frozenset(named) - (of_classes - here)
 
 
 class TypesByStory:

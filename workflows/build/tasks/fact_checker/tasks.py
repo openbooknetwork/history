@@ -9,6 +9,7 @@ from story.task import StoryTask, TypesByStory
 from winslow import Reviewer
 
 from ..base import SectionTask
+from ...constraints import ImagesFound
 from ..image_finder.tasks import FindImages
 from ..section_writer.tasks import WriteTexts
 
@@ -37,6 +38,7 @@ class CheckImages(Reviewer, SectionTask):
     groups = "fact-checker"
     agent_name = "fact-checker-{section}"
     dependencies = FindImages
+    eligibility_constraints = ImagesFound
     checkability_constraints = (BriefAgreed, BriefSliced)
     success_constraints = TypesComputed
 

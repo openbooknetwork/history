@@ -368,3 +368,26 @@ def test_a_start_the_system_refuses_leaves_a_line_and_the_launcher_goes_on(local
     local.refuses = False
     asyncio.run(one.round())
     assert set(one.agents) == {"fact-checker-040"} and one.tried["fact-checker-040"] == 2
+
+
+@pytest.mark.parametrize("workflow, images, values", [
+    ("build", "later", {"story": "a-story", "images": "later"}),
+    ("build", None, {"story": "a-story"}),
+    # an option of the build alone: Winslow refuses a value a workflow has no option for
+    ("plan", "later", {"story": "a-story"}),
+    ("pre_plan", "later", {"story": "a-story"}),
+])
+def test_only_a_build_is_started_with_its_images_later(workflow, images, values):
+    assert launcher.start_values(workflow, "a-story", images) == values
+
+
+def test_the_note_of_a_session_whose_images_are_found_later_is_read_from_its_manifest(local):
+    assert launcher.images_later("s-1") is False and launcher.images_later("no-such-session") is False
+    file = local.path / "state" / "open" / "s-1" / "manifest.json"
+    held = json.loads(file.read_text())
+    held["workflow_values"]["images"] = "later"
+    file.write_text(json.dumps(held))
+    assert launcher.images_later("s-1") is True
+    assert launcher.with_images(None, False) is None and launcher.with_images("a note", False) == "a note"
+    assert launcher.with_images(None, True) == launcher.IMAGES_LATER
+    assert launcher.with_images("a note", True) == "a note\n\n" + launcher.IMAGES_LATER

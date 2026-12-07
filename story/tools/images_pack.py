@@ -4,8 +4,9 @@
     uv run python -m story.tools.images_pack unpack    extract the archives and check each original against the
                                                        sha256 of its image.yaml
 
-A cloud run packs before it reports, and commits images-pack/. The reviewer unpacks after pulling the branch, and
-removes images-pack/ before the merge: git rm -r images-pack
+It carries every original of the book at once. For the images of one story in work, use the kind `images` of
+`story/tools/pack.py`: no note sends a cloud run here any more. Whoever unpacks removes images-pack/ before the
+merge: git rm -r images-pack. Until then scripts/no-packs.sh fails the pull request's check.
 
 It runs from the repo root and reads content/ there. It reads the file and sha256 lines of each image.yaml with
 two regular expressions, not as YAML. Ported from scripts/images-pack.mjs.

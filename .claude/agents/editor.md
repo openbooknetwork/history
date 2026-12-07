@@ -16,7 +16,7 @@ check passes. You have two tasks, in two workflows. Each task's file says what t
 you may fix yourself, how you write your review and what your report holds:
 
 - `review-page-lists`, once every section has its page list: `workflows/pre_plan/tasks/editor/review_page_lists.md`.
-- `edit-story`, once every section's texts are reviewed and the images are placed:
+- `edit-story`, once every section's texts are reviewed and the images are placed, or are found later:
   `workflows/build/tasks/editor/edit_story.md`.
 
 "Turns" and "Image placeholders" in `agents/report.md` hold for you too.

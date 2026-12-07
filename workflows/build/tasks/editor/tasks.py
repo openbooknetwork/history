@@ -38,8 +38,10 @@ class EditStory(TypesByStory, Reviewer, StoryTask):
         waiting = [t for t in self.dependent_tasks if isinstance(t, SECTION_REVIEWERS) and not reviewer_passed(t)]
         self.block_if(waiting, f"waits for {len(waiting)} reviews of the sections to pass",
                       context={"tasks": [t.identity_key for t in waiting]})
-        # placed: each placeholder that stands has an entry in the story's image index
-        self.block_if(standing(self.story, self.page_lists), "the images are not placed")
+        # placed: each placeholder that stands has an entry in the story's image index. A build that finds its
+        # images later places none, and its placeholders stand.
+        placed = self.workflow_config.images == "later" or not standing(self.story, self.page_lists)
+        self.block_if(not placed, "the images are not placed")
         return True
 
     def agent_context(self):

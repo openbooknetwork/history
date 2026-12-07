@@ -6,6 +6,7 @@ from story.disk import ROOT, first, tally
 from winslow import Producer
 
 from ..base import SectionTask
+from ...constraints import ImagesFound
 from ..section_writer.tasks import WriteTexts
 
 
@@ -17,6 +18,7 @@ class FindImages(Producer, SectionTask):
     agent_name = "image-finder-{section}"
     content_types = changes.DECLARED["find-images"]
     dependencies = WriteTexts
+    eligibility_constraints = ImagesFound
     checkability_constraints = (BriefAgreed, BriefSliced)
 
     def can_check(self):

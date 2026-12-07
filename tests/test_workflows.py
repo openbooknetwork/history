@@ -18,9 +18,11 @@ SELF_CHECKED = {"check-texts", "review-texts", "edit-story", "read-story", "audi
 SECTION, LATER = {"check-texts", "review-texts"}, ("story-fact", "story-wording", "revise-fact", "revise-wording")
 
 
-def load(name, story, monkeypatch):
-    """The workflow of that name for the story, with its tasks, as `winslow show --initialize` builds it."""
-    monkeypatch.setattr(sys, "argv", ["winslow", "show", "--workflow", name, "--initialize", "--story", story])
+def load(name, story, monkeypatch, *options):
+    """The workflow of that name for the story, with its tasks, as `winslow show --initialize` builds it. `options`
+    are more of the workflow's own, as the command line gives them."""
+    monkeypatch.setattr(sys, "argv", ["winslow", "show", "--workflow", name, "--initialize", "--story", story,
+                                      *options])
     base, unknown = Orchestrator.parse_args()
     orchestrator = Orchestrator(base, unknown_args=unknown)
     orchestrator.workflow_registry.collect_classes(orchestrator.directory)
@@ -205,3 +207,74 @@ def test_the_last_task_of_the_build_asks_the_overseer_to_list_the_story_on_the_m
     assert "the main page does not list the story" in str(asked.value)
     monkeypatch.setattr(overseer_tasks, "read_text_yaml", lambda file: ({"title": "no list"}, None))
     assert task.check() is True                                          # no list: every story is shown
+    # a build that found its images later left the story a draft: a build of the book would leave it out
+    monkeypatch.setattr(overseer_tasks, "load", lambda file: {"draft": True})
+    with pytest.raises(TaskActionRequired) as asked:
+        task.check()
+    assert "story.yaml holds `draft: true`" in str(asked.value)
+
+
+IMAGE_TASKS = {"find-images", "check-images", "place-images", "list-story"}
+
+
+def eligible(tasks):
+    return {t.get_name() for t in tasks if t._check_eligibility()}
+
+
+def test_a_build_that_finds_its_images_later_skips_their_tasks_and_no_other(monkeypatch):
+    found = eligible(load("build", STORY, monkeypatch).tasks)
+    assert IMAGE_TASKS <= found
+    later = load("build", STORY, monkeypatch, "--images", "later")
+    assert eligible(later.tasks) == found - IMAGE_TASKS
+    # the same folder of reviews: a later build that finds the images reads the rounds of this one
+    assert later.cache_namespace == load("build", STORY, monkeypatch).cache_namespace
+
+
+def test_no_task_of_such_a_build_waits_for_a_task_of_the_images(monkeypatch):
+    tasks = [t for t in load("build", STORY, monkeypatch, "--images", "later").tasks if t._check_eligibility()]
+    assert not [(t.get_name(), d.get_name()) for t in tasks for d in t.dependent_tasks if d.get_name() in IMAGE_TASKS]
+    # the reader and the story auditor keep their other producers
+    for name in ("read-story", "audit-story"):
+        task = next(t for t in tasks if t.get_name() == name)
+        assert {"draw-maps", "write-texts"} <= {d.get_name() for d in task.dependent_tasks}
+
+
+@pytest.mark.parametrize("images, blocked", [("find", True), ("later", False)])
+def test_the_editor_waits_for_the_images_only_where_the_build_finds_them(monkeypatch, images, blocked):
+    tasks = load("build", STORY, monkeypatch, "--images", images).tasks
+    task = next(t for t in tasks if t.get_name() == "edit-story")
+    module = sys.modules[type(task).__module__]                         # the module as Winslow loaded it
+    monkeypatch.setattr(module, "reviewer_passed", lambda reviewer: True)
+    monkeypatch.setattr(module, "standing", lambda story, page_lists: {"010": ["a-placeholder"]})
+    if blocked:
+        with pytest.raises(TaskBlock, match="the images are not placed"):
+            task.can_check()
+    else:
+        assert task.can_check() is True
+
+
+def test_a_story_with_no_battle_with_phases_still_starts_its_build(monkeypatch):
+    from story.pagelists import PageList
+
+    # a story of today's types with no battle: no `build-battle` stands, the one producer of the editor that
+    # declares `fact`. The editor then names the types of the texts alone, and the workflow loads.
+    monkeypatch.setattr(changes, "BEFORE_WALL", ())
+    monkeypatch.setattr(PageList, "battles", property(lambda self: []))
+    tasks = load("build", STORY, monkeypatch).tasks
+    assert not [t for t in tasks if t.get_name() == "build-battle"]
+    editor = next(t for t in tasks if t.get_name() == "edit-story")
+    assert editor.get_content_types() == {"section-fact", "story-fact"}
+
+
+def test_a_type_that_no_producer_class_declares_stays_for_winslow_to_refuse(monkeypatch):
+    from story.pagelists import PageList
+    from story.task import _reviewed_types
+
+    # only the types of a producer that is not in the run are dropped: a misspelt type is no such type, so it
+    # stays among the reviewer's, and Winslow's check of the types still stops the workflow
+    monkeypatch.setattr(changes, "BEFORE_WALL", ())
+    monkeypatch.setattr(PageList, "battles", property(lambda self: []))
+    tasks = load("build", STORY, monkeypatch).tasks
+    editor = next(t for t in tasks if t.get_name() == "edit-story")
+    assert _reviewed_types(editor, frozenset({"fact", "secton-fact", "story-fact"})) == {"secton-fact", "story-fact"}
+    assert _reviewed_types(editor, None) is None

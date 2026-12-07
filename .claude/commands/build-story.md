@@ -1,5 +1,5 @@
 ---
-description: Build a story with the pipeline, as its overseer. Local by default, with the user at the terminal; "away" runs on this machine with the overseer ruling; "cloud" runs unattended to a pull request
+description: Build a story with the pipeline, as its overseer. Local by default, with the user at the terminal; "away" runs on this machine with the overseer ruling, and needs the Winslow server running before Claude starts; "cloud" runs unattended to a pull request
 argument-hint: <story id> [local|away|cloud] [first workflow] [last workflow]
 arguments: [story, mode, first, last]
 disable-model-invocation: true
@@ -15,13 +15,30 @@ Build the story `$story` with this repo's pipeline. The arguments as typed: $ARG
 
 You are the overseer. Read agents/overseer.md whole, and follow it. In every mode:
 
-- **Winslow is reached in two ways only.** You run `launcher.py`, and the agents it starts use the
-  `mcp__winslow__*` tools. Write no client or script of your own that talks to the Winslow server, and start no
-  agent of a workflow by hand. A task is done when its Winslow check says so, and never because you judge it so:
-  where the launcher leaves a task, read its message and put right what stops it.
-- **Run.** Start the Winslow server in the background, then run the launcher for each workflow in turn, as "The
-  run" in agents/overseer.md says. Run the launcher in the background, with its output in a file, and read the
-  file's last lines when it ends.
+- **Winslow is reached in three ways only.** You run `launcher.py`, the agents it starts use the
+  `mcp__winslow__*` tools, and you use the same tools yourself where your session has them. `.mcp.json` names the
+  server, and a session has the tools only where the server answered when the session started. Write no client or
+  script of your own that talks to the Winslow server, and start no agent of a workflow by hand. A task is done
+  when its Winslow check says so, and never because you judge it so: where the launcher leaves a task, read its
+  message and put right what stops it.
+- **No tools, no run.** You run no workflow without your own `mcp__winslow__*` tools: without them you cannot
+  check a task, read a roster or end a session. Before anything else of the run, the sources and the first
+  build too, see that the server answers on port 8866, as your mode below says, and that your tools include
+  `mcp__winslow__check_tasks` and `mcp__winslow__end_session`. A tool your session lists by its name alone counts.
+  Where they do not, abort: start no launcher, build nothing, and report that the overseer has no Winslow tools,
+  with what `curl -s --max-time 5 -o /dev/null -w "%{http_code}" http://127.0.0.1:8866/mcp` prints.
+- **Tools that fail later.** Where a call of the tools fails during the run, call it again every 5 minutes, four
+  times. Where it still fails, abort: start no other launcher. Read the last lines of the output of the launcher
+  that runs: where they say the server `does not answer`, stop that launcher, since it waits without end. Where
+  they do not, let it end by itself. Leave the sessions open and report their ids.
+- **Packed work.** Where a folder `packs/<kind>/$story/` is there, of any kind, the story's work was packed, here
+  or on another machine. Before the launcher's first run, and before `harita sources`, run
+  `uv run python -m story.tools.pack unpack all --story $story`, as "Packs" in agents/overseer.md says. Where it
+  ends with status 1, run no launcher: ask the user in "Local", and abort with the lines it printed in "Away" and
+  "Cloud". After the unpack, in every mode, run `./node_modules/.bin/harita sources $story` where
+  `content/$story/wikipedia.urls` exists: a pack carries no reference.
+- **Run.** Then run the launcher for each workflow in turn, as "The run" in agents/overseer.md says. Run the
+  launcher in the background, with its output in a file, and read the file's last lines when it ends.
 - **Your own tasks.** The launcher starts an agent for the `overseer` tasks too. Give it the rulings with
   `--note`, such as `--note "The user is away: the overseer's rulings are yours, as agents/cloud.md says."`, or
   do those tasks yourself as "Your tasks" in agents/overseer.md says and run the launcher again.
@@ -32,9 +49,11 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   with the date, what it made and the cost so far, summed from `total_cost_usd` in `.winslow/local/agents/*.json`.
 - **After a compaction or a restart.** Read `decisions.md` and `rules.md` again, then run the launcher: its
   checks say what is done.
-- **"Passes `story`"** means: every task of `build` is completed, `harita check $story` prints no problem, the
-  strict build ends well, and `rules_lint` and `generated_check` print `ok`, as "When the build workflow is done"
-  in agents/overseer.md says. What `names_check` prints goes into your last report as it is.
+- **"Passes `story`"** means: every task of `build` is completed or skipped, `harita check $story` prints no
+  problem, the strict build ends well, or for a build that finds its images later the build without `--strict`
+  that "A build that finds its images later" in agents/overseer.md names, and `rules_lint` and `generated_check`
+  print `ok`, as "When the build workflow is done" in agents/overseer.md says. What `names_check` prints goes
+  into your last report as it is.
 - Do not run `name-forms` or `translation`.
 - Write each thing of the process itself that broke or had to be worked around to
   `content/$story/.plan/run/notes.md`, one line each, as it happens.
@@ -53,6 +72,10 @@ The user is at the terminal. Stop for the user at these points and no others:
 At a stop, say in a few lines what is decided, show what the user has to read, and wait. Between stops do not
 ask: run the workflows.
 
+The server is yours to start. Where `curl -s -o /dev/null http://127.0.0.1:8866/mcp` fails, run
+`uv run winslow serve --endpoints mcp ws --port 8866` in the background. Where you then have no `mcp__winslow__*`
+tools, ask the user once to type `/mcp` and connect `winslow`. Where you still have none after that, abort.
+
 Commits are the user's. At each stop, and as each workflow ends, give the user one commit command that names the
 paths of what changed. Do not push and open no pull request. When the story passes `story`, tell the user how to
 read the story with `npm run dev`.
@@ -63,6 +86,8 @@ This machine, and nobody at the terminal: the rulings are yours. Read "Rulings" 
 says, on the careful side, at every point where "Local" stops for the user. Stop for nothing but a task the
 launcher leaves that you cannot clear.
 
+- Start the server as "Local" says. Where you have no `mcp__winslow__*` tools, nobody can connect them: abort.
+  The server you started stays up, so a new session on this machine has the tools: say so in your report.
 - Give the launcher `--note "The user is away: the overseer's rulings are yours, as agents/cloud.md says."`.
 - Where `content/$story/.plan/brief.md` is missing, write the brief yourself as its task's file and
   agents/outline.md say, from the story's id and anything the user typed with it, and `story.yaml` with it.
@@ -79,8 +104,18 @@ Nobody is at the terminal. Read agents/cloud.md too and follow both.
 
 - Where `content/$story/.plan/brief.md` or `content/$story/story.yaml` is missing, stop and say so: write no
   brief yourself.
-- First, in every session: `./node_modules/.bin/harita sources $story` where `wikipedia.urls` exists, then one
-  build of the story, so no agent starts cold.
+- Never run `winslow serve` yourself, and never stop the server: a hook starts it as the session starts and a
+  loop keeps it up, as "The server" in agents/cloud.md says. `scripts/keep-server.sh start` is the one command of
+  yours that may start it.
+- Where you abort before the first launcher run, nothing was made: open no pull request, and add to your report
+  what `scripts/keep-server.sh status` prints and the last five lines of `.winslow/local/logs/keep-server.log`.
+- Where you abort later, save as "Commits" in agents/cloud.md says and open the pull request as a draft. Its
+  text says that the run was aborted because the overseer lost its Winslow tools, and names each session left open.
+- Give the launcher `--images later` for `build`, always: a cloud run finds no image, as "Images" in
+  agents/cloud.md says. Write `draft: true` into `content/$story/story.yaml` before the first run of `build`.
+- After the check of your tools and the unpack of "Packed work", in every session:
+  `./node_modules/.bin/harita sources $story` where `wikipedia.urls` exists, then one build of the story, so no
+  agent starts cold.
 - Rule on every point where the notes wait for the user, as agents/cloud.md says. Take the careful side.
 - As each step ends, save as "Commits" in agents/cloud.md says. Never commit on `main` or on the branch the
   session started from, and never push to either.

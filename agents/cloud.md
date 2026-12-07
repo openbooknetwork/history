@@ -15,7 +15,34 @@ An address the researcher cannot fetch is ruled the same way: the section goes o
 unread address goes into `decisions.md` as a `cloud ruling`.
 
 The read on a phone moves after the pull request: the user pulls the branch and reads the story with
-`npm run dev`.
+`npm run dev -- --story <story>`. The story is a draft, so a dev server that names no story leaves it out.
+
+## The server
+
+You do not run `winslow serve`. The SessionStart hook of `.claude/settings.json` runs
+`scripts/keep-server.sh start` as the session starts, in a cloud session alone. It starts a detached loop that
+looks for the server every 5 seconds and starts it again where it is gone, so a server the memory limit stops is
+back within seconds. The launcher waits for it and goes on by itself. In the run of 5 Dec 2026 a detached server
+ran seven hours, past the two-hour limit on background commands.
+
+Not yet shown in a cloud session: that the hook has the server up before the session looks for it. Where it has
+not, you have no tools and the run aborts. Test D of `session-tests/winslow-mcp/README.md` answers it.
+
+- The hook needs `uv` and the `.venv` that `uv sync` makes. The environment's setup script has to make both, since
+  `UV_NO_SYNC` is set here. Without them `start` fails after 60 seconds and prints the end of the log.
+- Never run `scripts/keep-server.sh stop` or `restart`: each stops the server while agents work with it.
+- Where a call of your `mcp__winslow__*` tools fails, or the launcher says the server does not answer for more
+  than a minute: run `scripts/keep-server.sh status`, then `scripts/keep-server.sh start`, and try again. `start`
+  does nothing where the loop runs already. This is also the first thing to do after a restart of the container,
+  which stops the loop with everything else.
+- The loop sees a server that is gone, not one that hangs. A server that runs and does not answer may be waiting
+  on a slow check, which can take 15 minutes. After 20 minutes without an answer, abort as "Tools that fail
+  later" in `/build-story` says, and write it to `run/notes.md`.
+- Claude Code's docs say the hook runs again each time the session resumes, so a container that was paused and
+  taken away should get its loop back. `start` does nothing where the loop runs already.
+- A cloud session loads `.mcp.json` and the project's hooks only where it holds this one repository and is not a
+  thread of a claude.ai project. Started any other way, you have no tools and the run aborts.
+- The log is `.winslow/local/logs/keep-server.log`.
 
 ## Builds
 
@@ -23,15 +50,19 @@ A background command stops after two hours, so a dev server does not last the ru
 agent builds the story once into an `--out` folder of its own and serves that static build, as "Checking a story"
 in `agents/pages.md` says.
 
-The store holds no upload of a new story before the maintainer's, and the strict build fails on that alone. At
-`story` run `./node_modules/.bin/harita build --strict --no-store --story <story>`, which runs every strict check
-and leaves the store unasked.
+No build of a cloud run is `--strict`: the story keeps its placeholders, as "Images" below says, and a strict
+build stops at the first of them. At `story` run `./node_modules/.bin/harita build --story <story>`.
 
 ## Commits
 
 You make the commits, on the session's branch and never on `main`. Make them with
-`uv run python -m story.tools.save <story> --message "<text>" --push [--also <path> ...]`, the one program that
-runs `git add`, `commit` and `push`. No other agent runs a `git` command that writes.
+`uv run python -m story.tools.save <story> --shared --message "<text>" --push [--also <path> ...]`, the one
+program that runs `git add`, `commit` and `push`. No other agent runs a `git` command that writes. Give `--shared`
+in every save: it takes what the story's agents change outside its folder, which is `site.yaml`, `content/shared/`
+and the files of another story whose zone or image moved there. Without it the branch lists no story, lacks the
+shared images' `image.yaml` and holds a moved zone twice. It takes all of `content/shared/` and `site.yaml`, so
+what another run left there unsaved goes into your commit too: a cloud session builds one story, so nothing
+should be there.
 
 At the end of each step:
 
@@ -39,34 +70,51 @@ At the end of each step:
    `content/<story>/.plan/run/`.
 2. Run `uv run python -m story.tools.transcripts_pack pack`. It adds what is new among the session's transcripts
    to `transcripts-pack/`. The transcripts end with the session, and they say why a step cost what it did.
-3. Save with the step's name in the message, `--also transcripts-pack`, and `--push`. The branch then reads as
-   the plan unfolded, and a container that is taken away loses one step at the most.
+3. Run `uv run python -m story.tools.pack pack all --story <story>`. It adds what is new among the story's review
+   rounds, the snapshots they name, its Wikipedia files, its image originals and its agents' records to
+   `packs/`, as "Packs" in `agents/overseer.md` says. Whoever goes on with the story on another machine needs
+   them: the build that finds the images runs there.
+4. Save with the step's name in the message, `--shared`, `--also transcripts-pack packs`, and `--push`. The branch then
+   reads as the plan unfolded, and a container that is taken away loses one step at the most.
 
-The reviewer runs `uv run python -m story.tools.transcripts_pack unpack` after pulling the branch, and removes
-the folder with `images-pack/` before the merge by squash.
+Where the session started on a branch that holds a folder `packs/<kind>/<story>/`, of any kind, unpack it before
+`harita sources` and the launcher's first run, as "Packs" says. Where the unpack ends with status 1, abort: nobody is
+there to ask.
+
+The reviewer runs `uv run python -m story.tools.transcripts_pack unpack` and
+`uv run python -m story.tools.pack unpack all --story <story>` after pulling the branch, and removes both
+folders before the merge by squash: `git rm -r transcripts-pack`, and `uv run python -m story.tools.pack drop`
+with the save it prints. The pull request's check `packs` is red until then: a pack is for
+transport, and `scripts/no-packs.sh` keeps it off `main` and out of a release.
 
 ## Images
 
-Add images with `harita image <url>` as `agents/images.md` says. The originals travel with the pull request:
-Wikimedia Commons throttles bulk downloads, so nobody fetches them again. When the story passes `story`, run
-`uv run python -m story.tools.images_pack pack`, which collects every original on disk into `images-pack/` as
-archives under GitHub's file size limit, and commit `images-pack/` on the branch.
+A cloud run finds no image. Wikimedia Commons refuses the address a cloud container leaves by, for hours at a
+time, so the build is started with `--images later`, as "A build that finds its images later" in
+`agents/overseer.md` says. You search no image, add none and write no `none` for a placeholder. Where the story
+came with images, step 3 of "Commits" packs their originals with the rest.
 
-The reviewer runs `uv run python -m story.tools.images_pack unpack` after pulling the branch. It restores each
-original into its folder and checks it against the `sha256` of its `image.yaml`. The reviewer then removes
-`images-pack/` in one more commit. The pull request is merged by squash after that, since a merge commit or a
-rebase copies the pack into the history of `main`.
+- Write `draft: true` into `content/<story>/story.yaml` before the launcher's first run of `build`, and save it.
+- The story passes `story` as that part says: by a build without `--strict`.
+- The user finds the images afterwards, on a machine that reaches Commons.
 
 ## The pull request
 
-Open the pull request when the story passes `story`, with `name-forms` and `translation` where translations were
-asked, or when the launcher ends with work left that you cannot clear.
+Open the pull request when the story passes `story`, or when the launcher ends with work left that you cannot
+clear, or when you abort after a launcher has run, as "Tools that fail later" in `/build-story` says.
 
-1. Pack the images as above, and push the branch.
+1. Push the branch.
 2. Open the pull request yourself, into the branch the session started from, with the built-in GitHub tools or
-   `gh api repos/{owner}/{repo}/pulls`: `gh pr create` is refused in a cloud session. Open it as a draft where the
-   story did not pass.
+   `gh api repos/{owner}/{repo}/pulls`: `gh pr create` is refused in a cloud session. Open it as a draft, always:
+   the story has no images yet.
 3. Its text lists every `cloud ruling` of `decisions.md`, what was left out, every task the launcher left with its
-   message, and the unpack commands. It says that it is merged by squash once the packs are removed. It names no
-   AI as an author.
+   message, and the two unpack commands, of the transcripts and of the story's packs. It also says:
+   - the images are still to be found, with the command of "A build that finds its images later" in
+     `agents/overseer.md`;
+   - `story.yaml` holds `draft: true` until then, and `npm run dev -- --story <story>` shows the story;
+   - the translations come after the images;
+   - it is merged by squash once `transcripts-pack/` and `packs/` are removed, and its check `packs` is red
+     until then.
+
+   It names no AI as an author.
 4. Report the story, its page count and the pull request's link.

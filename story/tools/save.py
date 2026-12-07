@@ -1,11 +1,12 @@
 """Saves a story's work: the only program of the pipeline that runs git add, commit and push. No agent ever does
 (hooks/commit.mjs refuses it), so two agents never fight over git's index, and no commit takes along the files of
 another. Run from the repo root:
-  uv run python -m story.tools.save <story> [--message <text>] [--push] [--also <path> ...] [--dry-run]
+  uv run python -m story.tools.save <story> [--shared] [--message <text>] [--push] [--also <path> ...] [--dry-run]
 Try: uv run python -m story.tools.save alexander-the-great --dry-run
 
 Ported from scripts/save.mjs, with the same arguments, output and exit codes. `improvements-spec.md`, part 5, is
-the design. It stages the story's folder and the `--also` paths and commits those paths alone, with the message
+the design. `--shared`, which the script did not have, adds what a story's agents change outside its folder: see
+`shared_paths`. It stages the story's folder and the `--also` paths and commits those paths alone, with the message
 given or `<story>: saved`: what somebody else staged stays staged and is not committed. Where nothing of the paths
 changed it prints `nothing to save`. `--dry-run` prints what it would stage and commit, and changes nothing.
 
@@ -65,7 +66,7 @@ def write(args):
 
 
 def parse(argv):
-    a = {"story": None, "message": None, "push": False, "dry": False, "also": []}
+    a = {"story": None, "message": None, "push": False, "dry": False, "also": [], "shared": False}
     i = 0
     while i < len(argv):
         w = argv[i]
@@ -73,6 +74,8 @@ def parse(argv):
             a["push"] = True
         elif w == "--dry-run":
             a["dry"] = True
+        elif w == "--shared":
+            a["shared"] = True
         elif w == "--message":
             if i + 1 >= len(argv):
                 return None
@@ -88,6 +91,35 @@ def parse(argv):
             a["story"] = w
         i += 1
     return a if a["story"] else None
+
+
+MOVED = re.compile(r"^(content/(?:.+/)?)shared/(zones|images)/(?:.+/)?([^/]+?)(?:\.geojson|/image\.yaml)$")
+# what a share of a zone or a move of an image changes in the story it is taken from
+TOUCHED = r"(?:shared/zones\.yaml|shared/zones/.+|shared/images/.+|i18n/[^/]+\.yaml)$"
+
+
+def shared_paths(folder):
+    """What a story's agents change outside its folder, for `--shared`: the main page's list, all of the book's
+    shared folder, and the files of another story that a zone or an image was moved out of. Such a story is
+    known by a zone file or an image.yaml that git misses while content/shared/ holds its id. Of that story the
+    changed zone and image files, `shared/zones.yaml` and `i18n/*.yaml` are taken, since a share rewrites them, and
+    nothing else. Without all this a clone of the branch lists no story, lacks the shared image.yaml files, and
+    holds a moved zone or image twice."""
+    paths = [p for p in ("site.yaml", "content/shared") if os.path.exists(p)]
+    # read whole: `git` above trims its output, which would cut the first line's status
+    r = subprocess.run(["git", "status", "--porcelain", "-z", "--untracked-files=no", "--", "content"],
+                       capture_output=True)
+    lines = [line for line in r.stdout.decode("utf-8", "replace").split("\0") if len(line) > 3]
+    outside = [line for line in lines if not line[3:].startswith((f"{folder}/", "content/shared/"))]
+    left = set()
+    for line in outside:
+        m = MOVED.match(line[3:])
+        if "D" in line[:2] and m and os.path.isdir(os.path.join("content/shared", m[2], m[3])):
+            left.add(m[1])
+    for line in outside:
+        if any(re.match(re.escape(root) + TOUCHED, line[3:]) for root in left):
+            paths.append(line[3:])
+    return paths
 
 
 def lock(folder):
@@ -187,7 +219,7 @@ def main(argv):
         err(f"save: left out, no such path: {p}")
         return False
 
-    paths = [str(folder), *[p for p in a["also"] if known(p)]]
+    paths = [str(folder), *(shared_paths(str(folder)) if a["shared"] else []), *[p for p in a["also"] if known(p)]]
     message = a["message"] if a["message"] is not None else f"{a['story']}: saved"
     if a["dry"]:
         return save(a, paths, message) or (push(True) if a["push"] else 0)

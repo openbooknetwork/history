@@ -11,3 +11,6 @@ from winslow import ConfigOption, Workflow
 
 class Build(Workflow):
     story = ConfigOption(identifier=True, help_text="The story's folder name.")
+    # No identifier: a later session of the story that finds the images reads the same folder of reviews.
+    images = ConfigOption(default="find", choices=["find", "later"],
+                          help_text="`later` builds the story with its placeholders: no image is searched or placed.")

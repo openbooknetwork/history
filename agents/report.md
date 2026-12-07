@@ -93,6 +93,14 @@ with a line that says so. Neither is a fault. Nobody takes a placeholder out or 
 checker writes no failure for one. A strict build stops on a placeholder, so build without `--strict` until the
 index is written.
 
+A build can be started to find its images later. Your dispatch then says "The images of this story are found
+later". In such a build no image is searched and no index is written, so every placeholder waits to its end:
+
+- Judge no page by an image it lacks, and report no image as missing.
+- Where your task's file names `build --strict`, build without `--strict`. The build is good where each warning
+  it prints is of an image that waits. Any other warning is a fault as before.
+- The story is not put on the main page, and it has no cover.
+
 Run `uv run python -m story.tools.placeholders <story> [page ids]` wherever your task names `harita check`: it
 runs the check and sets the waiting placeholders apart from the problems that are yours. A name that no plan
 gives, or that its plan gave and no longer gives, is a problem as before.

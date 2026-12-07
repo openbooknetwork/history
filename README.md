@@ -12,6 +12,25 @@ npm run dev                 # watch, rebuild, serve at http://localhost:8080/
 npm run build -- --strict   # the build the release runs: fails on a missing translation or a missing object in the store
 ```
 
+## Move a story between machines
+
+A story in work has files git ignores: its review rounds, the snapshots they name, its Wikipedia files, its image
+originals and its agents' records. `story/tools/pack.py` carries them through a branch, in the folder `packs/`, as
+zip archives under GitHub's 50 MB a file:
+
+```
+uv run python -m story.tools.pack pack all --story <story>     # on the branch, then commit packs/
+uv run python -m story.tools.pack unpack all --story <story>   # on the other machine, after pulling
+uv run python -m story.tools.pack drop                         # before the merge, then commit the removal
+```
+
+A pack carries no reference, since books and papers may not be published: after the unpack, run
+`./node_modules/.bin/harita sources <story>`, which fetches what is missing.
+
+`packs/` is for transport alone, and so are the older `transcripts-pack/` and `images-pack/`. The check `packs`
+of a pull request is red while git tracks one of them, and the build of `main` and the release fail on it. Merge
+by squash after the removal. What was pushed stays fetchable through its pull request, so pack nothing private.
+
 ## Release
 
 The site goes live from a release tag. GitHub Actions builds `dist/`, uploads it to the site bucket on

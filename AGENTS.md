@@ -22,6 +22,7 @@ The notes are split by job. Read the file of each job you were given.
 | Size a story: its pages and their count | `agents/outline.md` |
 | Gather, plan from or check the sources | `agents/evidence.md` |
 | Work on the tasks of a Winslow workflow | `agents/winslow.md` |
+| Take a story over from another machine, or hand it on | "Packs" in `agents/overseer.md` |
 | Keep your turns few, fix what you find, and report | `agents/report.md` |
 | Review another agent's work in Winslow, or answer such a review | `agents/reviews.md` |
 | Build or change pages: maps, battles and zones | `agents/pages.md` |

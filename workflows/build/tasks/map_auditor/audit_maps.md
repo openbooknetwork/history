@@ -38,7 +38,8 @@ Read these first:
   plan is a fault, however well it sits on the map.
 - **Markers.** Each marker stands where its article's coordinates put it: within a few kilometres on a map of a
   country, and within a few hundred metres on a map of one town. A marker's note tells the event of the page
-  that shows it: a page that shows another page's marker with a note about another date is a fault.
+  that shows it: a page that shows another page's marker with a note about another date is a fault. A marker
+  that pages of different `when` share has no note, and that is no fault.
   A label over 30 characters or a note over 60 is a fault, and so is a note that names a source, gives a
   second account or says how sure the place is: shorten it to the one event and its date.
 - **Routes.** Each route passes the places the source names, in the source's order, and stays on land or on

@@ -36,9 +36,11 @@ with phase pages" in `agents/text.md` says.
 1. **Sources.** For each page choose the source files its writer reads, with the headings that cover the page.
    Prefer the `scholarly` and `primary` files. Three or four files serve most pages. A file is named from the
    story's folder, as `.references/<file>`.
-2. **Map.** A page shows seven icons at most, its battle card counted as one: mark the places its event turns
-   on, and list a place the text only passes through under `unmarked`. The markers of a page in `map.yaml` are
-   the markers `pages.yaml` gives it. For each page fix its frame, and its zones, routes and markers. A zone is a
+2. **Map.** A page shows seven icons at most, its battle card counted as one: mark the places its event turns on, and
+   list a place the text only passes through under `unmarked`. The markers of a page in `map.yaml` are the markers
+   `pages.yaml` gives it. A marker id that pages of different `when` share gets no note on the map, as "Zones and
+   markers from page to page" in `agents/pages.md` says: where a page needs a note on such a place, give that page a
+   marker id of its own in `pages.yaml`. For each page fix its frame, and its zones, routes and markers. A zone is a
    zone of the map design that serves your section, and on the pages the design gives it where it gives pages. A
    route's family is a family of the design that serves your section. Give each route and marker its basis. A
    `reconstruction` says in `why` what it is inferred from, and what no source leads to stays off the map. Give each

@@ -2,7 +2,8 @@
 
 Read the whole story in order, as the reader does: every page of every section, its `page.yaml` and `text/en.md`,
 the phase pages of its battles among them. Each writer, reviewer and implementor saw one section or one battle. You
-see them all, once their own reviews have passed and the images are placed.
+see them all, once their own reviews have passed and the images are placed, or with their placeholders where
+your dispatch says the images are found later.
 
 Read these first:
 

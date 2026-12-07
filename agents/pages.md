@@ -79,7 +79,9 @@ These hold for a story whose pages each list their zones.
 - A capture of the opening view shows the leading icon alone, which is no missing marker. Capture a marker that
   waits with `SHOT_POINT=<marker id>` before `uv run python -m story.tools.screenshot`.
 - A marker's note tells the event of its own page. Markers live in one `shared/markers.yaml`, so one id has one
-  note, and a page that needs a place another page marks for another event takes a marker id of its own.
+  note, and a page that needs a place another page marks for another event takes a marker id of its own. A place
+  that pages of different `when` show under one id, such as the town a whole section turns on, has a label and no
+  note.
 - A page shows seven icons at most, its battle card counted as one, and `story/validators/rules_lint.py` reports an
   eighth. A reader cannot follow more at once. Mark the places the page's event turns on, and leave a place the
   text only passes through as a name in the text, with no link and no marker. A page that needs more is two
@@ -129,7 +131,8 @@ and start no server skips steps 2 and 3.
    caught a page while a dev server was rebuilding it.
 
 A story is done when the check prints ok and `./node_modules/.bin/harita build --strict --story <story>` builds
-it. `npm run build -- --strict` builds every story of the book and takes far longer.
+it. A story whose images are found later builds without `--strict`, as "Image placeholders" in
+`agents/report.md` says. `npm run build -- --strict` builds every story of the book and takes far longer.
 
 ## Agents working in parallel
 

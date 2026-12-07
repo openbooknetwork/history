@@ -176,3 +176,47 @@ def test_two_saves_at_once(tmp_path):
     assert git(cwd, "rev-list", "--count", "HEAD") in ("2", "3")
     assert git(cwd, "status", "--porcelain") == ""
     assert not (cwd / ".git" / "save.lock").exists()
+
+
+def test_shared_takes_what_a_story_changes_outside_its_folder(tmp_path):
+    """`--shared` is not in the script, so no recorded answer: the list of the main page, content/shared/, and of a
+    story that a zone or an image was moved out of, the files such a move changes. Other work is left."""
+    cwd = repo(tmp_path)
+    put(cwd, "site.yaml", "stories: []\n")
+    tracked = {"content/b-story/story.yaml": "title: B\n",
+               "content/b-story/shared/zones/front/moved.geojson": "{}\n",
+               "content/b-story/shared/zones/gone.geojson": "{}\n",
+               "content/b-story/shared/zones.yaml": "moved: {}\n",
+               "content/b-story/i18n/tr.yaml": "zones.moved: Yer\n",
+               "content/b-story/shared/images/pic-1a2b3c/image.yaml": "file: image.jpg\n",
+               "content/b-story/shared/images/pic-1a2b3c/i18n/tr.yaml": "caption: Resim\n",
+               "content/group/c-story/story.yaml": "title: C\n",
+               "content/group/c-story/shared/zones.yaml": "own: {}\n"}
+    for file, text in tracked.items():
+        put(cwd, file, text)
+    git(cwd, "add", "-A")
+    git(cwd, "commit", "-q", "-m", "second")
+    changed(cwd)
+    put(cwd, "site.yaml", f"stories: [{A}]\n")
+    for gone in ("zones/front/moved.geojson", "zones/gone.geojson", "images/pic-1a2b3c/image.yaml",
+                 "images/pic-1a2b3c/i18n/tr.yaml"):
+        (cwd / "content/b-story/shared" / gone).unlink()
+    put(cwd, "content/shared/zones/moved/zone.geojson", "{}\n")
+    put(cwd, "content/shared/images/pic-1a2b3c/image.yaml", "file: image.jpg\n")
+    put(cwd, "content/shared/images/pic-1a2b3c/i18n/tr.yaml", "caption: Resim\n")
+    put(cwd, "content/b-story/shared/zones.yaml", "moved: { zone: moved }\n")
+    put(cwd, "content/b-story/i18n/tr.yaml", "\n")
+    put(cwd, "content/b-story/story.yaml", "title: B, changed by its own run\n")
+    put(cwd, "content/group/c-story/shared/zones.yaml", "own: { changed: by its own run }\n")
+    r = run(cwd, [A, "--shared"], False)
+    assert r.returncode == 0, r.stderr
+    after = state(cwd)
+    # of b-story everything a move changes went into the commit, its gone zone too. Its own work and c-story's,
+    # which nothing was moved out of, stay
+    assert after["status"] == "M content/b-story/story.yaml\n M content/group/c-story/shared/zones.yaml"
+    assert "site.yaml" in after["files"] and "content/b-story/shared/zones.yaml" in after["files"]
+    # without the option, a save takes the story's folder alone, as before
+    put(cwd, "site.yaml", "stories: []\n")
+    (cwd / f"content/{A}/story.yaml").write_text("title: Changed again\n")
+    assert run(cwd, [A], False).returncode == 0
+    assert state(cwd)["files"] == [f"content/{A}/story.yaml"]

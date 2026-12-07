@@ -38,6 +38,10 @@ Read these in full first:
    `images` in `text.yaml` gives an image to a marker, write its name as the marker's `image`: it is a placeholder
    until the story's images are placed. The marker ids of `pages.yaml` are frozen: the section's writer links them,
    so write each as planned, in its order, and rename none. A marker that needs another id goes into your report.
+   Where the plan gives one id to pages whose `when` differs, write that marker with its label and no note: one
+   id has one note, a note would tell one page's event on the other, and the rules check reports it as "a marker
+   id of this page's own". Taking the note away clears that fault. The texts tell each page's event there. Do not
+   leave the task open over such a marker: no other agent renames a planned marker.
    Each label, note and legend name tells who it means by itself, as `names.yaml` writes the name. Write each
    marker's label in 30 characters at most and its note in 60: the plan's `what` is a description for you, and the
    note is one event in a few words with its date, without a source's name, a second account or a word on how sure

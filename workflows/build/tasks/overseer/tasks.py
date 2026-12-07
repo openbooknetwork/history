@@ -3,12 +3,14 @@
 
 from story.claims import Claims, read_from
 from story.constraints import BriefAgreed, BriefSliced
-from story.disk import ROOT, read_text_yaml
+from story.disk import ROOT, load, read_text_yaml
 from story.imagelist import SectionImages, cover_choices, cover_lack, index_file, index_text, standing
 from story.markdown import files
 from story.names import Names
 from story.reviews import reviewer_passed
 from story.task import StoryTask
+
+from ...constraints import ImagesFound
 
 
 class ExportPlan(StoryTask):
@@ -43,10 +45,12 @@ class PlaceImages(StoryTask):
     battles and images passed their reviews. kitap resolves a name through it, so no producer's file changes and no
     review opens again. Winslow writes it from the sections' lists; the check holds that it is what the lists give
     and that every placeholder that stands has an entry. The story then has every image it will have, so the check
-    also holds that `story.yaml` names a cover among them: the overseer chooses it."""
+    also holds that `story.yaml` names a cover among them: the overseer chooses it. A build that finds its images
+    later has no list to place and no image to choose a cover among."""
 
     groups = "overseer"
     agent_name = "overseer"
+    eligibility_constraints = ImagesFound
     checkability_constraints = (BriefAgreed, BriefSliced)
 
     # by name: the tasks of the sections import this module for ExportPlan
@@ -98,13 +102,21 @@ def unlisted(story):
     return isinstance(stories, list) and story.name not in stories
 
 
+def draft(story):
+    """True where `story.yaml` holds `draft: true`: a build of the book leaves the story out, so the main page
+    cannot name it. A build that finds its images later leaves that line."""
+    return str(load(story / "story.yaml").get("draft")).lower() == "true"
+
+
 class ListStory(StoryTask):
     """The terminal task of the build: the main page lists the story. `site.yaml` orders the stories of the main
     page, and a story it does not name is built and never shown. Once the story's audit and both revise seats
-    passed, the overseer writes the story's folder name into `stories` at its place."""
+    passed, the overseer writes the story's folder name into `stories` at its place. A story whose images are
+    found later is not listed: it has no cover, and its pages show placeholders."""
 
     groups = "overseer"
     agent_name = "overseer"
+    eligibility_constraints = ImagesFound
     # Winslow runs it last, whatever its priority, and lets no other task depend on it.
     is_terminal = True
     checkability_constraints = (BriefAgreed, BriefSliced)
@@ -120,11 +132,14 @@ class ListStory(StoryTask):
         return True
 
     def check(self):
+        # one signal for both, as the instructions put both right at once
+        asks, context = [], {"instructions": self.instructions, "story": self.story.name}
+        if draft(self.story):
+            asks.append("story.yaml holds `draft: true`")
         if unlisted(self.story):
             site, _ = read_text_yaml(SITE)
-            self.require_action(
-                "the main page does not list the story",
-                context={"instructions": self.instructions, "file": "site.yaml", "story": self.story.name,
-                         "stories": site["stories"]},
-            )
+            asks.append("the main page does not list the story")
+            context.update(file="site.yaml", stories=site["stories"])
+        if asks:
+            self.require_action("; ".join(asks), context=context)
         return True

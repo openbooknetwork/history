@@ -4,6 +4,7 @@ own, which ends when its work is done. Run from the root of the repository, with
 
     uv run winslow serve --endpoints mcp ws --port 8866
     uv run python launcher.py <workflow> <story> [--session <id>] [--every 20] [--most 8] [--dry-run]
+                              [--images later]
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
 agent name that has a task in ACTION_REQUIRED and no agent at work. A role's tools and model are those of its file
@@ -15,6 +16,9 @@ first task without asking Winslow. Each agent's result is a file of its own in .
 story, the agent and the time of its start. For each agent that ends, the launcher adds a line to costs.jsonl in
 that folder: its tasks, the review rounds written while it ran, its cost and its time. The rounds are those of the
 session's own workflow folder, which the launcher reads from the manifest Winslow keeps of the session.
+
+`--images later` starts a build that finds no image: its pages keep their placeholders, and a later build of the
+story without it finds them. It is an option of the `build` workflow alone, and every agent's dispatch says so.
 """
 
 import argparse
@@ -332,6 +336,34 @@ class Launcher:
         return True
 
 
+IMAGES_LATER = ("The images of this story are found later, in another build: no image is searched, placed or judged "
+                "in this one. A placeholder is no fault, and no build of yours is `--strict`, as \"Image "
+                "placeholders\" in `agents/report.md` says.")
+
+
+def start_values(workflow, story, images=None):
+    """The values a new session of a workflow starts with. `images` is an option of `build` alone: Winslow refuses
+    a value a workflow has no option for, so the other workflows are not given it."""
+    values = {"story": story}
+    if images and workflow.replace("_", "-") == "build":
+        values["images"] = images
+    return values
+
+
+def images_later(session):
+    """True where the session's manifest says its images are found later. A session with no manifest finds them."""
+    try:
+        manifest = json.loads((SESSIONS / session / "manifest.json").read_text())
+    except (OSError, ValueError):
+        return False
+    return (manifest.get("workflow_values") or {}).get("images") == "later"
+
+
+def with_images(note, later):
+    """The note every agent gets, with the line of a build that finds its images later where it is one."""
+    return "\n\n".join(part for part in (note, IMAGES_LATER if later else None) if part) or None
+
+
 async def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("workflow")
@@ -341,6 +373,8 @@ async def main():
     parser.add_argument("--dry-run", action="store_true", help="one round that says which agents it would start")
     parser.add_argument("--note", help="a line every agent gets in its dispatch, such as who gives the rulings")
     parser.add_argument("--most", type=int, help="the most agents at work at once; by default no limit")
+    parser.add_argument("--images", choices=["find", "later"],
+                        help="for a new session of `build`: `later` builds the story with its placeholders")
     parser.add_argument("--alone", action="append", default=[], metavar="ROLE",
                         help="a role of which one agent works at a time, such as image-finder; may be given again")
     args = parser.parse_args()
@@ -354,12 +388,20 @@ async def main():
                     await client.initialize()
                     call = lambda name, **values: client.call_tool(name, values)  # noqa: E731
                     if not session:
-                        started = json.loads(text(await call("start_session", workflow=args.workflow,
-                                                             values={"story": args.story})))
+                        values = start_values(args.workflow, args.story, args.images)
+                        started = json.loads(text(await call("start_session", workflow=args.workflow, values=values)))
                         session = started["session"]["session_id"]
                     if launcher is None:
                         print(f"session {session}", flush=True)
-                        launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, args.note, args.most, args.alone)
+                        # the manifest Winslow wrote at the start: a running session keeps the value it started
+                        # with, whatever `--images` says now
+                        later = images_later(session)
+                        if args.images and (args.images == "later") != later:
+                            print(f"--images {args.images} is left out: the session finds its images "
+                                  f"{'later' if later else 'now'}, as it was started", flush=True)
+                        note = with_images(args.note, later)
+                        launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, note, args.most,
+                                            args.alone)
                     launcher.call = call
                     while await launcher.round() and not args.dry_run:
                         await asyncio.sleep(args.every)

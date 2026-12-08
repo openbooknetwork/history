@@ -80,10 +80,11 @@ const pages = [
     zones: ['ottomans-1541', 'spain-1530', 'hafsids-1535', 'france-1520'],
     routes: ['charles-1541-voyage', 'charles-1541-retreat', 'charles-1541-bejaia'],
     routeFiles: {
-      // sourced stations (Lane-Poole, Hammer): out of the bay of Palma, south across the sea to the bay of Cape
-      // Matifu, and across the bay to the roads of Algiers
+      // sourced stations (Lane-Poole, Hammer, Nordman): out of the bay of Palma, south across the sea to the roads
+      // of Algiers (19 October), east across the bay to shelter at Cape Matifu (20 October), and back across the bay
+      // to the landing south of the town at Hamma (23 October)
       'charles-1541-voyage': route("Charles V's fleet sails from Palma to Algiers, October 1541", 'spain',
-        sea([P.palma, [2.68, 39.45], [3.3, 36.9], P.matifu, [3.15, 36.8], P.algiers])),
+        sea([P.palma, [2.68, 39.45], [3.1, 36.9], [3.075, 36.8], [3.15, 36.81], [3.225, 36.812], [3.15, 36.78], [3.09, 36.758], P.hamma])),
       // sourced stations (Lane-Poole, Katib Çelebi, Nordman): from the camp at Hamma east along the shore, over the
       // Wadi El Harrach near its mouth, to Cape Matifu; the router keeps it on land behind the beach
       'charles-1541-retreat': route("Charles V's army falls back along the shore to Cape Matifu, 26 – 29 October 1541", 'spain',

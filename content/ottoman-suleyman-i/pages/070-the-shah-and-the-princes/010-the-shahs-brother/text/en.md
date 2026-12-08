@@ -4,7 +4,7 @@ Alqas Mirza, Shah Ismail's second son, governs Shirvan for his brother Shah Tahm
 
 On 29 March 1548 the army leaves Istanbul for the east, with Alqas and Rüstem. It marches by Konya and reaches [Sivas](@sivas) on 25 May. There Prince Mustafa, the sultan's eldest son and governor of Amasya, meets his father, while Prince Selim is sent to guard Rumelia from Edirne and Prince Bayezid stays in Karaman.
 
-Tahmasp gives no battle. He empties [Tabriz](@tabriz-1548) and draws back to Qazvin, and in July Süleyman enters the city unopposed, as he has once before, in 1534. He refuses Alqas leave to sack it or carry off its people, keeps the army under strict order and leaves after a few days. Not one Kizilbash lord has come over, and he gives up the plan of making Alqas shah.
+Tahmasp gives no battle. He empties [Tabriz](@tabriz-1548) and draws back to Qazvin, and in July Süleyman enters the city unopposed, as he has twice before, in 1534 and 1535. He refuses Alqas leave to sack it or carry off its people, keeps the army under strict order and leaves after a few days. Not one Kizilbash lord has come over, and he gives up the plan of making Alqas shah.
 
 He turns instead on [Van](@van), which falls in August after nine or ten days of siege. All the while the shah lays the land waste before the army and raids behind it, round Adilcevaz, Muş and Ahlat. The army goes by Diyarbakır to [Aleppo](@aleppo), where Süleyman spends the winter.
 

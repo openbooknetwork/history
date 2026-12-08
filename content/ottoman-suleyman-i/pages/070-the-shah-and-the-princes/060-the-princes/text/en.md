@@ -10,4 +10,4 @@ His father refuses him pardon. On 7 July Bayezid leaves Amasya with four of his 
 
 Claiming a plot against him, the shah breaks up Bayezid's following and in April 1560 imprisons him and his sons. After long bargaining the shah gives them up to the sultan's men at Qazvin, who strangle the prince and his four sons there, on 25 September 1561 or on 23 July 1562. The shah's price is disputed: by one account he is promised 1,200,000 gold pieces and the fortress of Kars, and by others he gets far less. The prince's youngest son, a small child, is strangled at Bursa.
 
-Of Süleyman's sons, only Selim is left.
+Mehmed, Hürrem's eldest son, who marched beside his father in 1537, died young at Manisa in November 1543. Of Süleyman's sons, only Selim is left.

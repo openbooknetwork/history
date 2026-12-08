@@ -4,7 +4,7 @@ On the way west he raids the coasts of Italy. He burns [Reggio](@reggio) and anc
 
 The two fleets turn on [Nice](@nice), a town of the Duke of Savoy, Charles V's ally. The town surrenders on 20 or 22 August, but its castle holds. The French run short of powder and will not let the town be sacked, and an army is coming to relieve it. On 8 September the siege is given up.
 
-Francis gives the Ottoman fleet [Toulon](@toulon) for the winter, and by royal order its people leave the town; only the heads of households may stay. The fleet is there from September. From Toulon his captain Salih Reis raids the coasts of Spain, and Hayreddin wins the release of the corsair Turgut Reis, held at Genoa by Charles V's admiral Andrea Doria, for a ransom of 3,000 gold crowns.
+Francis gives the Ottoman fleet [Toulon](@toulon) for the winter, and by royal order its people leave the town; only the heads of households may stay. The fleet is there from September. From Toulon the admiral's captain Salih Reis raids the coasts of Spain, and Hayreddin wins the release of the corsair Turgut Reis, held at Genoa by Charles V's admiral Andrea Doria, for a ransom of 3,000 gold crowns.
 
 @image toulon-ottoman-fleet-1543
 

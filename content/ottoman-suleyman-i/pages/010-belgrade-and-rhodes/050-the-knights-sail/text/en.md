@@ -4,6 +4,8 @@ The town is given up on 20 or 21 December. The knights may leave within twelve d
 
 @image villiers-de-lisle-adam-portrait
 
-The sultan receives the old grand master and consoles him: it is the lot of every prince, he tells him, to lose towns and kingdoms. On 1 January 1523 the grand master sails with the last of his knights, about 180 of them, with some 1,500 soldiers and armed townsmen and many Rhodians who choose to follow. They stop in [Crete](@crete-1523), where the Venetian governor takes them in. On 1 March they land at [Messina](@messina-1523) in Sicily, an order with no home.
+The sultan receives the old grand master and consoles him: it is the lot of every prince, he tells him, to lose towns and kingdoms. Kos and the knights' castle of St Peter at [Bodrum](@bodrum-1523), on the mainland, surrender soon after the town, and the sultan puts garrisons in them.
 
-Kos and the knights' castle of St Peter at [Bodrum](@bodrum-1523), on the mainland, surrender soon after the town, and the sultan puts garrisons in them. On Friday, 2 January, he prays in the former church of St John, now a mosque, and early in January he sets out for [Istanbul](@istanbul-1523). Since Selim's conquests the sea road from Istanbul to Egypt and [Cairo](@cairo-1523) has been the empire's most important, and no enemy fortress stands across it any more.
+On 1 January 1523 the grand master sails with the last of his knights, about 180 of them, with some 1,500 soldiers and armed townsmen and many Rhodians who choose to follow. On Friday, 2 January, the sultan prays in the former church of St John, now a mosque, and early in January he sets out for [Istanbul](@istanbul-1523). Since Selim's conquests the sea road from Istanbul to Egypt and [Cairo](@cairo-1523) has been the empire's most important, and no enemy fortress stands across it any more.
+
+The knights stop in [Crete](@crete-1523), where the Venetian governor takes them in. On 1 March they land at [Messina](@messina-1523) in Sicily, an order with no home.

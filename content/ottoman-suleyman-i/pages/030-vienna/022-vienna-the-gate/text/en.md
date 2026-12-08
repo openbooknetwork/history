@@ -1,4 +1,4 @@
-From 3 October the Ottoman guns play mainly on the Carinthian tower, by the gate on the south wall, west of the Wien river. [İbrahim Pasha](@vienna-the-gate-ibrahim)'s camp and the guns stand before this wall. The Ottoman miners dig to right and left of the gate.
+Since 3 October the Ottoman guns have played mainly on the Carinthian tower, by the gate on the south wall, west of the Wien river. [İbrahim Pasha](@vienna-the-gate-ibrahim)'s camp and the guns stand before this wall. The Ottoman miners dig to right and left of the gate.
 
 At three in the afternoon of 9 October two mines go up on either side of the [Carinthian gate](@vienna-the-gate-carinthian-gate). On the left of the tower, by [Eck von Reischach](@vienna-the-gate-reischach)'s bastion, the wall falls wide enough for twenty-four men to run in abreast. The assaults on the breach that day and the days after are beaten off, with [Niklas Salm](@vienna-the-gate-salm), the count in chief command of the defence, and [Johann Katzianer](@vienna-the-gate-salm) in the front rank.
 

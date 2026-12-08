@@ -5,7 +5,9 @@ The generator also writes `.plan/ground.yaml`, the basis of each line it drew.""
 
 import hashlib
 import json
+import re
 import subprocess
+import tempfile
 
 from .disk import CONTENT, ROOT, read_json_yaml
 from .mapdesign import MapDesign
@@ -23,6 +25,27 @@ def properties(file):
     return (feature.get("properties") or {}) if isinstance(feature, dict) else {}
 
 
+# two zones are one outline where they are one drawing, or have this share of their land in common with borders
+# no further apart than this, in km
+WHOLE, CLOSE = 0.995, 5
+
+
+def pairs_of(story, report):
+    """The pairs of a report of `harita zones --json` that name a zone of the story, each with its two zones, its
+    overlap in percent, the widest gap of its borders in km, and whether the two are one outline."""
+    pairs = []
+    for pair in report["pairs"]:
+        zones = [str(z) for z in pair["zones"]]
+        if story not in (z.split("/")[0] for z in zones):
+            continue
+        # the gap is measured on the outer outlines alone, so two drawings with other holes are not one outline
+        whole = pair["overlap"] >= WHOLE and pair["gap_km"] <= CLOSE and pair["rings"][0] == pair["rings"][1]
+        same = bool(pair["same_drawing"]) or whole
+        pairs.append({"zones": zones, "overlap": round(pair["overlap"] * 100), "km": round(pair["gap_km"]),
+                      "same": same, "drawing": bool(pair["same_drawing"])})
+    return pairs
+
+
 class Zones:
     """The zones of one story. It holds no state: every answer is read from the story's folder."""
 
@@ -34,6 +57,10 @@ class Zones:
         self.ground = story / ".plan" / "ground.yaml"
         # the digest of the inputs of the last second run that changed nothing
         self.checked = story / ".plan" / "zones.checked"
+        # the pairs the last report of zones alike listed, with the digest of what it read
+        self.pairs = story / ".plan" / "zones.alike"
+        # what the task share-zones last did, with the digest of the zones it left
+        self.log = story / ".plan" / "zones.shared"
 
     def entries(self):
         """The entries of zones.yaml by id, and what stops the file from parsing."""
@@ -135,6 +162,216 @@ class Zones:
         if not changed:
             self.checked.write_text(self.inputs())
         return [f"a second run of the generator that changes no file, not {f}" for f in changed]
+
+    def alike_inputs(self):
+        """A digest of what the report of zones alike rests on for this story: its zones and their entries, the
+        book's zones, and the pairs kept apart."""
+        # every zone file of every story and of the book, by its size and the time it was written: a pair changes
+        # when either of its zones does, and reading them all on each check would cost what the report costs
+        book = sorted((str(f.relative_to(CONTENT)), f.stat().st_size, f.stat().st_mtime_ns)
+                      for f in CONTENT.rglob("*.geojson") if ".plan" not in f.parts and ".plans" not in f.parts)
+        apart = BOOK / "apart.yaml"
+        kept = hashlib.sha256(apart.read_bytes()).hexdigest() if apart.is_file() else ""
+        entries = hashlib.sha256(self.entries_file.read_bytes()).hexdigest() if self.entries_file.is_file() else ""
+        return hashlib.sha256(json.dumps([self.written(), entries, book, kept], sort_keys=True).encode()).hexdigest()
+
+    def harita(self, *args):
+        """A run of `harita zones` from the book's folder: what it printed, and what went wrong or None."""
+        try:
+            run = subprocess.run(["./node_modules/.bin/harita", "zones", *args], cwd=ROOT, capture_output=True,
+                                 text=True, timeout=1800)
+        except subprocess.TimeoutExpired:
+            return "", "it did not end within half an hour"
+        except FileNotFoundError:
+            return "", "./node_modules/.bin/harita is not there"
+        if run.returncode:
+            return run.stdout, " ".join((run.stderr.strip() or run.stdout.strip()).splitlines()[-3:])
+        return run.stdout, None
+
+    def standing_pairs(self, fresh=False):
+        """The pairs of zones of this story and of another that cover the same land and are neither one outline nor
+        kept apart, and what stopped the report. The report is the engine's and takes half a minute, so it runs
+        once for the same zones unless a fresh one is asked."""
+        inputs = self.alike_inputs()
+        try:
+            held = json.loads(self.pairs.read_text())
+        except (OSError, ValueError):
+            held = {}
+        if fresh or held.get("inputs") != inputs:
+            said, problem = self.harita("--json")
+            if problem:
+                return [], problem
+            try:
+                report = json.loads(said)
+                held = {"inputs": inputs, "pairs": pairs_of(self.story.name, report)}
+            except (ValueError, KeyError, TypeError, AttributeError) as error:
+                # a report this code cannot read is no report of no pairs
+                return [], f"its --json does not read, {type(error).__name__}: {error}"
+            self.pairs.write_text(json.dumps(held, indent=1) + "\n")
+        return held["pairs"], None
+
+    def alike(self, found=None):
+        """What stands between the story's zones and those of other stories, a line each: nothing where every pair
+        is one outline or kept apart. `found` is the pairs and the problem a caller already read."""
+        pairs, problem = found or self.standing_pairs()
+        if problem:
+            return [f"a report of `harita zones` that ends well, not: {problem}"]
+        return [f"a zone like a zone of another story, to share or to keep apart: {' ~ '.join(p['zones'])}"
+                for p in pairs]
+
+    def take(self, ident, book):
+        """The story's zone takes the outline of a zone of the book: an entry of zones.yaml with its own name and
+        family, in place of its file. What went wrong, or None."""
+        file = next(iter(sorted(self.folder.rglob(f"{ident}.geojson"))), None)
+        entries, problem = self.entries()
+        if problem or ident in entries or file is None:
+            return problem or f"{ident} has an entry in zones.yaml already, or no file in shared/zones/"
+        props = properties(file)
+        entry = {"zone": book, "name": props.get("name"), "family": props.get("family"),
+                 **({"clip": props["clip"]} if props.get("clip") else {})}
+        head = "# zones that take their outline from another zone, with their own name and family\n"
+        text = self.entries_file.read_text() if self.entries_file.is_file() else head
+        self.entries_file.write_text(text.rstrip("\n") + f"\n{ident}: {json.dumps(entry, ensure_ascii=False)}\n")
+        file.unlink()
+        return None
+
+    def settle(self):
+        """Settles each pair that stands, with no one's judgment: two zones that are one outline become one zone of
+        the book, which each story shows under its own name and family, and every other pair is kept apart with
+        what the report measured. Each round reads a fresh report, never a list
+        a check read before. Writes the log, and returns what it did and what it could not do, a line each."""
+        for ident in self.twice():  # a file of a zone that takes another's outline hides that outline
+            next(iter(sorted(self.folder.rglob(f"{ident}.geojson")))).unlink()
+        did, failed = self.settled()
+        if any("takes the outline" in line for line in did):
+            # the generator writes the ground of a zone that now reads another's outline from the book: one run
+            # brings ground.yaml up to date, and a second shows it stands, so draw-zones is not asked for nothing
+            self.rerun()
+            failed += [f"the zone generator after sharing: {line}" for line in self.rerun()]
+        self.log.write_text(json.dumps({"zones": self.alike_inputs(), "did": did, "failed": failed}, indent=1) + "\n")
+        return did, failed
+
+    def failed(self):
+        """What the last run of share-zones could not do, where the zones still stand as it left them: nothing
+        where it was never run, where it did all it tried, or where a zone changed since."""
+        try:
+            log = json.loads(self.log.read_text())
+        except (OSError, ValueError):
+            return []
+        return list(log.get("failed") or []) if log.get("zones") == self.alike_inputs() else []
+
+    def file_of(self, zone):
+        """The file of a zone named as a report names it, `<story>/<id>` or `shared/<id>`, or None."""
+        story, ident = zone.split("/", 1)
+        if story == "shared":
+            found = [f for f in BOOK.rglob("zone.geojson") if f.parent.name == ident]
+        else:
+            found = [f for f in CONTENT.rglob(f"{ident}.geojson") if story in f.relative_to(CONTENT).parts[:-1]
+                     and ".plan" not in f.parts and ".plans" not in f.parts]
+        return found[0] if len(found) == 1 else None
+
+    def builds(self):
+        """Whether the story builds with its zones as they stand: None where it does, the two zones the build finds
+        overlapping, or what else stopped it. The overlap of two zones is tested by the build alone."""
+        with tempfile.TemporaryDirectory() as out:
+            try:
+                run = subprocess.run(["./node_modules/.bin/harita", "build", "--story", self.story.name, "--out", out],
+                                     cwd=ROOT, capture_output=True, text=True, timeout=3600)
+            except subprocess.TimeoutExpired:
+                return "the build did not end within an hour"
+        if not run.returncode:
+            return None
+        said = run.stderr + run.stdout
+        clash = re.search(r'zones "([^"]+)" and "([^"]+)" overlap by [\d.]+ km2', said)
+        return clash.groups() if clash else " ".join(said.strip().splitlines()[-2:])[:300]
+
+    def tried(self, wanted):
+        """Tries the outlines the story's zones would take, before any zone moves: each zone's file gets the drawing
+        of the other zone, the story is built, and a zone the build finds overlapping another goes back to its own
+        drawing. Every file is as it was at the end. Returns the pairs that build, the zone each refused pair
+        overlapped, by the story's zone, and what stopped the test."""
+        name, own, refused = self.story.name, {}, {}
+        for pair in wanted:
+            mine = next(z for z in pair["zones"] if z.startswith(f"{name}/"))
+            file, other = self.file_of(mine), self.file_of(next(z for z in pair["zones"] if z != mine))
+            if not file or not other:
+                refused[mine] = "its file or the other zone's was not found"
+                continue
+            own[mine] = (file, file.read_text())
+            drawn = json.loads(file.read_text())
+            file.write_text(json.dumps({**drawn, "geometry": json.loads(other.read_text())["geometry"]}) + "\n")
+        problem = None
+        try:
+            while any(mine not in refused for mine in own):
+                found = self.builds()
+                if found is None:
+                    break
+                hit = [m for m in own if m not in refused and m.split("/")[1] in found] if isinstance(found, tuple) else []
+                if not hit:
+                    problem = (f"the story's own zones {found[0]} and {found[1]} overlap" if isinstance(found, tuple)
+                               else f"the story does not build: {found}")
+                    break
+                for mine in hit:
+                    refused[mine] = f"the build finds {found[0]} and {found[1]} overlapping"
+                    own[mine][0].write_text(own[mine][1])
+        finally:
+            for file, text in own.values():
+                file.write_text(text)
+        kept = [p for p in wanted if not any(z in refused for z in p["zones"])]
+        return ([] if problem else kept), refused, problem
+
+    def settled(self):
+        name, did, failed, pairs, refused = self.story.name, [], [], [], {}
+        for _ in range(20):
+            pairs, problem = self.standing_pairs(fresh=True)
+            if problem:
+                return did, [f"a report of `harita zones`: {problem}"]
+            same, used = [], set()
+            for pair in pairs:  # one outline for a zone in a round, and none for a zone the build refused one for
+                if pair["same"] and not used & set(pair["zones"]) and not any(z in refused for z in pair["zones"]):
+                    used |= set(pair["zones"])
+                    same.append(pair)
+            if not same:
+                break
+            # a copy of one drawing changes no map; any other outline is tried in a build before a zone moves
+            near = [p for p in same if not p["drawing"]]
+            builds, turned, problem = self.tried(near) if near else ([], {}, None)
+            if problem:
+                return did, [f"a build that tries the shared outlines: {problem}"]
+            refused.update(turned)
+            for pair in [p for p in same if p["drawing"] or p in builds]:
+                mine = next(z for z in pair["zones"] if z.startswith(f"{name}/"))
+                other = next(z for z in pair["zones"] if z != mine)
+                if other.startswith("shared/"):
+                    problem = self.take(mine.split("/")[1], other.split("/")[1])
+                else:
+                    _, problem = self.harita("--share", other, "--replace", mine)
+                    if problem:  # the other zone's id is taken in the book or by a third story: share mine
+                        _, second = self.harita("--share", mine, "--replace", other)
+                        problem = second and f"{problem}; and the other way: {second}"
+                (failed if problem else did).append(f"{mine} takes the outline of {other}"
+                                                    + (f": {problem}" if problem else ""))
+            if failed:
+                break
+        else:
+            pairs, problem = self.standing_pairs(fresh=True)
+            if problem:
+                return did, [f"a report of `harita zones`: {problem}"]
+        for pair in [] if failed else pairs:
+            turned = next((refused[z] for z in pair["zones"] if z in refused), None)
+            why = (f"measured by share-zones: {pair['overlap']}% of the land in common, borders up to {pair['km']} km "
+                   + (f"apart, and as one outline {turned}" if pair["same"] and turned else "apart, not one outline"))
+            _, problem = self.harita("--apart", *pair["zones"], "--why", why)
+            (failed if problem else did).append(f"{' ~ '.join(pair['zones'])} kept apart"
+                                                + (f": {problem}" if problem else ""))
+        return did, failed
+
+    def twice(self):
+        """The zones the story holds as a file and takes from another zone too, by an entry or by the book's zone
+        of the same id: the map would read the file and the shared outline would never show."""
+        entries, _ = self.entries()
+        book = {f.parent.name for f in BOOK.rglob("zone.geojson")} if BOOK.is_dir() else set()
+        return sorted(f.stem for f in self.folder.rglob("*.geojson") if f.stem in entries or f.stem in book)
 
     def rerun_wanted(self):
         """True unless a second run already changed nothing, with the same inputs and the same files."""

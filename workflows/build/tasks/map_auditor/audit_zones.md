@@ -34,7 +34,10 @@ Read these first:
 - **Families.** Each zone has the family the map design gives it.
 - **Shared zones.** A state's lands that `./node_modules/.bin/harita zones --like <file>` finds in
   `content/shared/zones/` are that zone, taken through `shared/zones.yaml` and not drawn again. A match in another
-  story goes into your report.
+  story is settled before your audit by the task `share-zones`, which Winslow runs by itself: you read the zones as
+  the maps will show them, with the outlines they share. `.plan/zones.shared` lists what it did. A zone that took
+  an outline its claims do not bear is a failure of the zone: the map keeper takes its entry out of `zones.yaml`,
+  draws it again and keeps the pair apart.
 - **Stages.** Each stage a page shows has its own `zones.yaml` entry, as "Zones and markers from page to page"
   says.
 

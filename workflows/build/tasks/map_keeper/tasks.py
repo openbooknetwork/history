@@ -8,7 +8,7 @@ from story.mapdesign import MapDesign
 from story.markdown import files
 from story.task import StoryTask
 from story.zones import Zones
-from winslow import Producer
+from winslow import Constraint, Producer, transient_property
 
 from ..overseer.tasks import ExportPlan
 
@@ -51,4 +51,65 @@ class DrawZones(Producer, StoryTask):
         if lacks:
             short = tally(lacks, (r" `[^`]*`|(?<=, not) .*$", ""))
             self.require_action(f"the zones lack: {short}", context={"lacks": first(lacks)})
+        return True
+
+
+class NoZoneTwice(Constraint):
+    """No zone of the story is a file and a shared outline at once: the map would read the file, and the outline the
+    story shares with another would never show."""
+
+    def apply(self, task):
+        twice = Zones(task.story).twice()
+        self.reject_if(twice, f"{len(twice)} zones are a file and a shared outline at once: {', '.join(twice[:5])}")
+        return True
+
+
+class ZonesShared(Constraint):
+    """No zone of the story stands beside a like zone of another story: the audit of the zones reads them as the
+    maps will show them, so it waits for share-zones, which is no producer of its review."""
+
+    def apply(self, task):
+        lacks = Zones(task.story).alike()
+        self.reject_if(lacks, f"{len(lacks)} zones wait for share-zones")
+        return True
+
+
+class ShareZones(StoryTask):
+    """No zone of the story stands beside a zone of another story that covers the same land: each such pair is one
+    outline of the book, `content/shared/zones/`, or is kept apart in `apart.yaml`. Winslow settles the pairs itself
+    from what the engine's report measures, and an agent is asked only where that fails. It comes after the zones
+    are drawn and before their audit, so the auditor reads the zones as the maps will show them."""
+
+    groups = "map-keeper"
+    agent_name = "map-keeper"
+    dependencies = DrawZones
+    checkability_constraints = (BriefAgreed, BriefSliced)
+    success_constraints = NoZoneTwice
+
+    def can_check(self):
+        self.block_if(Zones(self.story).lacks(), "the zones do not stand")
+        return True
+
+    def agent_context(self):
+        return {"instructions": self.instructions}
+
+    @transient_property
+    def pairs(self):
+        """The pairs that stand and what stopped the report, read once for a pass, so the task's checks agree, and
+        again after a run, so the check reads the zones as the run left them. The run reads its own fresh report."""
+        return Zones(self.story).standing_pairs()
+
+    def run(self):
+        Zones(self.story).settle()
+
+    def check(self):
+        zones = Zones(self.story)
+        lacks = zones.alike(self.pairs)
+        if not lacks:
+            return True
+        failed = zones.failed()
+        if not failed:
+            return False  # nothing was tried on the zones as they stand: Winslow runs the task
+        self.require_action(f"{len(lacks)} zones are like zones of other stories, and sharing them failed",
+                            context={"lacks": first(lacks), "failed": first(failed)})
         return True

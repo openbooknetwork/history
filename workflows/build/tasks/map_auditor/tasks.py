@@ -6,7 +6,7 @@ from story.task import StoryTask
 from winslow import Reviewer
 
 from ..base import SectionTask
-from ..map_keeper.tasks import DrawZones
+from ..map_keeper.tasks import DrawZones, ShareZones, ZonesShared
 
 
 class AuditZones(Reviewer, StoryTask):
@@ -15,8 +15,8 @@ class AuditZones(Reviewer, StoryTask):
 
     groups = "map-auditor"
     agent_name = "map-auditor"
-    dependencies = DrawZones
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    dependencies = (DrawZones, ShareZones)
+    checkability_constraints = (BriefAgreed, BriefSliced, ZonesShared)
     success_constraints = TypesComputed
 
     def agent_context(self):

@@ -63,6 +63,12 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
   const countries = topo.feature(countryAtlas, countryAtlas.objects.countries).features;
 
   const lines = [], zones = new Map(), features = new Set(), read = new Set(), used = new WeakMap();
+  // the zones that take their outline from another zone: an entry of the story's shared/zones.yaml, or a zone of the
+  // book of the same id. Only for the story's own folder, never for a run that writes elsewhere.
+  const entriesFile = path.join(dir, 'shared', 'zones.yaml'), bookZones = path.join(dir, '..', 'shared', 'zones');
+  const entries = !out && fs.existsSync(entriesFile) ? (yaml.load(fs.readFileSync(entriesFile, 'utf8')) ?? {}) : {};
+  const inBook = (id, at = bookZones) => fs.existsSync(at) && fs.readdirSync(at, { withFileTypes: true }).some(e => e.isDirectory() && (e.name === id ? fs.existsSync(path.join(at, e.name, 'zone.geojson')) : inBook(id, path.join(at, e.name))));
+  const taken = id => !out && (entries?.[id]?.zone !== undefined || inBook(id));
   const km = pts => pts.length > 1 ? Math.round(turf.length(turf.lineString(pts)) * 10) / 10 : 0;
   const isPoint = p => Array.isArray(p) && p.length === 2 && p.every(x => typeof x === 'number');
   const isLine = l => l && l.line === true && Array.isArray(l.points);
@@ -268,7 +274,8 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
       for (const [id, { props, shape, tests, lines: own }] of zones) {
         const g = turf.truncate(shape, { precision: 4 }).geometry;
         const { family, name, clip } = props;
-        fs.writeFileSync(path.join(zonesDir, `${id}.geojson`), JSON.stringify({ type: 'Feature', properties: { family, name, ...(clip ? { clip } : {}) }, geometry: { type: g.type, coordinates: g.coordinates } }) + '\n');
+        // a zone the task share-zones gave another zone's outline is the book's: its file is not written again
+        if (!taken(id)) fs.writeFileSync(path.join(zonesDir, `${id}.geojson`), JSON.stringify({ type: 'Feature', properties: { family, name, ...(clip ? { clip } : {}) }, geometry: { type: g.type, coordinates: g.coordinates } }) + '\n');
         const borders = turf.flatten(turf.polygonToLine(shape)).features.map(f => ({ f, box: turf.bbox(f) })), edge = Math.round(borders.reduce((t, b) => t + turf.length(b.f), 0));
         const grid = gridOf(borders), share = new Map(lines.filter(l => own.includes(l.n)).map(l => [l.n, onEdge(l, grid)]));
         const edging = [...share].filter(([, v]) => v >= 1).map(([n]) => n), sum = kind => Math.round(lines.filter(l => edging.includes(l.n) && l.kind === kind).reduce((t, l) => t + share.get(l.n), 0));
@@ -291,7 +298,9 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
       const drawn = kind => Math.round(lines.filter(l => l.kind === kind && onSome.has(l.n)).reduce((t, l) => t + km(l.points), 0));
       manifest.totals = { zones: zones.size, sourced_lines: src.length, estimated_lines: est.length, sourced_km: drawn('sourced'), estimated_km: drawn('estimate') };
       fs.writeFileSync(manifestFile ?? path.join(dir, '.plan', 'ground.yaml'), yaml.dump(manifest, { lineWidth: 160, flowLevel: 3 }));
-      console.log(`${zones.size} zones written to ${zonesDir}: ${src.length} sourced lines, ${est.length} estimated, ${idle.length} in no zone. The manifest is ${manifestFile ?? path.join(dir, '.plan', 'ground.yaml')}.`);
+      const left = [...zones.keys()].filter(taken);
+      if (left.length) console.log(`${left.length} zones drawn and not written, since each takes the outline of another zone (an entry of shared/zones.yaml, or the book's zone of its id): ${left.join(', ')}. To draw one again, take its entry out of shared/zones.yaml first.`);
+      console.log(`${zones.size - left.length} zones written to ${zonesDir}: ${src.length} sourced lines, ${est.length} estimated, ${idle.length} in no zone. The manifest is ${manifestFile ?? path.join(dir, '.plan', 'ground.yaml')}.`);
       if (failed) { console.error(`${failed} tests fail: a place on the wrong side of a zone, or a zone with no line on its edge`); process.exitCode = 1; }
       return manifest;
     },

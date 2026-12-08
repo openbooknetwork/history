@@ -167,6 +167,10 @@ One such step is a repair. The same kind of step a second time is a fault of the
 written, a check no script makes, or a job no role holds. Close it with a rule, a script or a role, and not with
 a third repair.
 
+Nothing a task can do is left for the owner. Zones that are like zones of other stories are settled by the task
+`share-zones`, which Winslow runs by itself: where a report lists such pairs as "the owner's step", run the build
+launcher again.
+
 ## Lean by default
 
 Every pass of the process runs: the map audit, the fact check, the review, the edit, the read and the story

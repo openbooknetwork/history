@@ -45,7 +45,7 @@ Read these in full first:
    is that zone of `content/shared/zones/`: give it an entry in `shared/zones.yaml` that takes its outline under
    the story's id. Before you draw a state's lands, run `./node_modules/.bin/harita zones --like <file>`: a zone
    of `content/shared/zones/` that covers the same land is taken as it is, through an entry in `zones.yaml`. A
-   zone of another story that covers it goes into your report: moving it into the book is not your work. A
+   zone of another story that covers it is settled by the task `share-zones`, which Winslow runs by itself. A
    zone of the design with `same_as` takes the outline of that zone through an entry in `shared/zones.yaml`. A
    zone that stands and that you do not draw is read with `standing(id)`. Where the map design gives a zone no
    basis, leave it undrawn and report it.
@@ -54,7 +54,11 @@ Read these in full first:
 3. **Run.** Run your generator, `node content/<story>/.plans/zones.mjs`, then check the task. The check runs the
    generator once more, and a second run must change no file: a generator that reads a zone file it writes
    grows that zone on every run, so read a base outline from `.plans/zones-base/` or draw from the world's own
-   shapes.
+   shapes. The generator writes no file for a zone that has an entry in `zones.yaml` or is a zone of the
+   book: `share-zones` gave it another zone's outline, and the run names each such zone. Where a review fails the
+   outline such a zone took, a change in the generator shows nowhere: take the zone's entry out of `zones.yaml`,
+   run the generator so the zone is yours again, and keep the pair apart with `./node_modules/.bin/harita zones
+   --apart <zone> <zone> --why <text>`, where the text names what the review found.
 
 Where the task says the zones lack something, the context lists under `lacks` each thing that is missing.
 

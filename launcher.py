@@ -200,9 +200,11 @@ class Launcher:
         agent = SimpleNamespace(log=log, began=time.monotonic(), keys=keys, tasks=[ask["key"] for ask in asks],
                                 rounds=round_folders(self.namespace(), keys))
         try:
-            with result:
+            # what the agent says of itself goes beside its result, never into it: a warning of Claude Code, such
+            # as one of a workspace that is not trusted, would leave the result no JSON
+            with result, log.with_suffix(".err").open("w") as said:
                 agent.process = subprocess.Popen(command(role, dispatch), stdin=subprocess.DEVNULL, stdout=result,
-                                                 stderr=subprocess.STDOUT)
+                                                 stderr=said)
         except OSError as err:
             # the system refused the command, as with an argument that is too long: the launcher goes on
             self.costs_line(name, agent, {}, None)

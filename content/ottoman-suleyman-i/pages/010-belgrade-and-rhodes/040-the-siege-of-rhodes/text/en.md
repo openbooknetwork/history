@@ -6,6 +6,6 @@ In [Rhodes](@rhodes-1522) the order's grand master, Philippe Villiers de L'Isle-
 
 @image rhodes-siege-miniature
 
-Guns and mines work against the posts of Italy, England and Aragon, but Martinengo's countermines ruin many of the mines. On 4 September a mine brings down much of the bastion of England, and the grand master himself drives out the attackers who break in. A general assault on 24 September fails, with 10,000 to 15,000 attackers dead. Mustafa Pasha is sent to govern Egypt, and Ahmed Pasha takes the command.
+Guns and mines work against the posts of Italy, England and Aragon, but Martinengo's countermines ruin many of the mines. On 4 September a mine brings down much of the bastion of England, and the grand master himself drives out the attackers who break in. A general assault on 24 September fails, with 10,000 to 15,000 attackers dead by the knights' count. Mustafa Pasha is sent to govern Egypt, and Ahmed Pasha takes the command.
 
 More assaults fail in October, and so, on the last day of November, does a great assault on Aragon and Italy in pouring rain, at a cost of more than 3,000 men. The attackers' dead are put at between 50,000 and more than 100,000, many of them taken by disease.

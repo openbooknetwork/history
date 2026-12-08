@@ -8,4 +8,4 @@ Ahmed asks for Egypt and is given it in August 1523. Ottoman rule there is still
 
 In the autumn of 1524 İbrahim sets out to put the order and the finances of Egypt right. His ships are driven back by the wind, so he goes overland through Syria and enters Cairo in the spring of 1525. In about three months he restores order and has the old laws and tax registers searched out. A law code for Egypt follows from his visit, drawn up in Cairo at once by one account and issued only in 1532 by another.
 
-Meanwhile the Janissaries in Istanbul, idle and restless, rise in March 1525 and plunder the houses of high officials, İbrahim's among them. Süleyman puts the revolt down with executions and gifts of money, and calls İbrahim home. İbrahim hands the province to Hadım Süleyman Pasha and sets out from Egypt on 14 June 1525.
+Meanwhile the Janissaries in Istanbul, idle and restless, rise in March 1525 and plunder the houses of high officials, İbrahim's among them. Süleyman puts the revolt down with executions and gifts of money, and calls İbrahim home. İbrahim hands the province to Hadım Süleyman Pasha, the governor-general of Syria, and sets out from Egypt on 14 June 1525.

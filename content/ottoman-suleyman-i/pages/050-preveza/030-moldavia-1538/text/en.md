@@ -4,8 +4,8 @@ The army marches by Edirne to the Danube. The Crimean khan Sahib Giray joins it 
 
 @image suceava-fortress
 
-[Suceava](@suceava), the well-armed capital, gives itself up without a fight as the sultan comes near. He enters it on 15 September, and Rareș's treasure falls to him: cellars of coin, rooms of furs, silver vessels and jewelled sabres. There he sets Ștefan Lăcustă on the throne, Rareș's brother by one account and a grandson of Stephen the Great by another, and leaves 500 Janissaries behind.
+The Moldavian capital, [Suceava](@suceava), has strong walls and plenty of guns, yet no one fights for it. Süleyman rides in on 15 September and takes the hoard of money, furs and silver that Rareș left behind. There he sets Ștefan Lăcustă on the throne, Rareș's brother by one account and a grandson of Stephen the Great by another, and leaves 500 Janissaries behind.
 
-Moldavia loses Tighina, the strong fortress and rich toll station on the Dniester, where the sultan has the castle of [Bender](@bender) built. Its dedication stone praises his campaign and the Moldavian prince "trampled by the hooves of the Ottoman horse". The land between the Dniester, the Danube and the Black Sea, the Budjak, becomes Ottoman land under the garrisons of [Kiliya](@kiliya) (then Kilia) and [Bilhorod-Dnistrovskyi](@bilhorod) (then Akkerman). On 4 October the army crosses back over the Danube.
+Moldavia must also give up Tighina, a stronghold on the Dniester whose tolls brought in a good deal of money. The sultan has the castle of [Bender](@bender) built there. Its dedication stone praises his campaign and the Moldavian prince "trampled by the hooves of the Ottoman horse". The land between the Dniester, the Danube and the Black Sea, the Budjak, becomes Ottoman land under the garrisons of [Kiliya](@kiliya) (then Kilia) and [Bilhorod-Dnistrovskyi](@bilhorod) (then Akkerman). On 4 October the army crosses back over the Danube.
 
 @image bender-fortress

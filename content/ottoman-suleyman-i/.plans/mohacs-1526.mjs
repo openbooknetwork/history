@@ -162,12 +162,14 @@ writePlan(page('043-mohacs-the-guns', 'Mohács: the guns and the rout', ['brodar
       arrow('ottomans', [[-3900, 300], [-3300, -1700], [-1350, -2950]], 110, 'ot-akinci-raid', 'The akıncı scatter Ráskay and fall on the Hungarian camp'),
       arrow('hungary', [[-1500, 1300], [-1650, 900], [-1600, 450]], 100, 'hu-right-flight', 'The Hungarian right wing begins to flee', 'dashed'),
       arrow('hungary', [[900, -800], [1800, -1500], [3100, -1300]], 120, 'hu-flight', 'The Hungarian army flees north and east, many into the marsh', 'dashed'),
-      arrow('hungary', [[-1500, 1700], [-700, 400], [-500, -1700], [-300, -3650]], 100, 'hu-king-flight', 'Louis II flees north toward the Csele', 'dashed'),
+      arrow('hungary', [[-1500, 1700], [-700, 400], [-500, -1700], [-650, -3000], [-550, -4400]], 100, 'hu-king-flight', 'Louis II flees north past Mohács toward the Csele stream, beyond the map', 'dashed'),
     ],
     clashes: [{ at: P(-1750, 1950), size: 220 }, { at: P(2900, 2100), size: 200 }, { at: P(-950, -2650), size: 200 }, { at: P(0, 3280), size: 160 }],
   },
   markers: {
-    'mohacs-the-guns-louis': mark(-850, -3450, 'Louis II', 'Drowns at the Csele in the flight', 'hungary', 'skull'),
+    // The Csele lies north of Mohács (020.46; names.yaml), off the top of the box: the marker stands at its north
+    // edge on the king's way there.
+    'mohacs-the-guns-louis': mark(-1000, -3550, 'Louis II', 'Flees north past Mohács, to drown at the Csele', 'hungary'),
     'mohacs-the-guns-tomori': mark(2900, 1550, 'Tomori', 'Falls on the field', 'hungary', 'skull'),
     'mohacs-the-guns-raskay': mark(-3500, -1700, 'Ráskay', 'Scattered by the akıncı', 'hungary'),
     'mohacs-the-guns-behram': mark(3600, 2750, 'Behram Pasha', 'The Anatolians hold', 'ottomans'),

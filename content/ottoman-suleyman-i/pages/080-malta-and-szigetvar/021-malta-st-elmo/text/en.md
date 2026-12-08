@@ -1,4 +1,4 @@
-On 24 May 1565 the Ottoman army marches from its camp at [Marsa](@malta-st-elmo-marsa), at the head of the Grand Harbour, up Mount Sciberras, the high tongue of land between the Grand Harbour and Marsamxett, and opens its trenches before [Fort St Elmo](@fort-st-elmo) on its tip. [Mustafa Pasha](@malta-st-elmo-mustafa), the serdar or commander in chief of the army, wants the fort so that the fleet can lie in Marsamxett. Between 24 and 27 May his batteries on the high ground above the fort open fire.
+On 24 May 1565 the army of [Mustafa Pasha](@malta-st-elmo-mustafa), the serdar or commander in chief, marches from its camp at [Marsa](@malta-st-elmo-marsa) up Mount Sciberras, the high tongue of land between the Grand Harbour and Marsamxett, and opens its trenches before [Fort St Elmo](@fort-st-elmo) on its tip. Between 24 and 27 May his batteries on the high ground above the fort open fire.
 
 Early in June [Turgut Reis](@malta-st-elmo-turgut), the corsair governor of Tripoli in Libya, comes in with his galleys. Guns are set on the point across Marsamxett, later called Tigné, and strike the fort on its flank while the batteries on the ridge strike its front.
 

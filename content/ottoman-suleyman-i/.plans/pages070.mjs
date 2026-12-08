@@ -103,7 +103,7 @@ const pages = [
   { dir: '030-hormuz', id: 'hormuz',
     title: 'Piri Reis before Hormuz', date: '1552 – 1553', when: '1552-04',
     bbox: [31.5, 12.0, 60.5, 31.5],
-    zones: ['ottomans-1551', 'safavids-1548', 'sharifate-1520', 'venice-1540'],
+    zones: ['ottomans-1551', 'safavids-1548', 'sharifate-1520'],
     routes: ['piri-reis-1552', 'piri-reis-1553-return'],
     routeFiles: {
       // down the Gulf of Suez and the Red Sea to Aden, along the coast of Arabia round Ras al-Hadd to Muscat, through
@@ -138,7 +138,7 @@ const pages = [
   { dir: '040-temesvar-and-eger', id: 'temesvar-and-eger',
     title: 'Temesvár Falls, Eger Holds', date: 'June – October 1552', when: '1552-06',
     bbox: [17.8, 44.9, 22.9, 48.6],
-    zones: ['ottomans-1552', 'royal-hungary-1552', 'habsburgs-1526', 'venice-1540'],
+    zones: ['ottomans-1552', 'royal-hungary-1552', 'habsburgs-1526'],
     routes: ['kara-ahmed-1552', 'ali-pasha-1552'],
     routeFiles: {
       // north across the plain from Temesvár, over the Maros and up the Tisza to Szolnok, then north to Eger; the

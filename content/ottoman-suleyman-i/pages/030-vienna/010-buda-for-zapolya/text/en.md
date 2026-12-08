@@ -1,4 +1,4 @@
-Since August 1527 Ferdinand, the brother of Charles V, has held Buda, the royal seat of Hungary, and John Zápolya, the rival king elected by the lesser nobles, has asked the sultan to put him back there. On 10 May 1529 Süleyman marches out of [Istanbul](@istanbul-1529) with a larger army than he led to Mohács. His grand vizier, İbrahim Pasha, goes as serasker, a commander with the power to give orders in the sultan's name.
+Since August 1527 Ferdinand, the brother of Charles V, has held Buda, the royal seat of Hungary. John Zápolya, the rival king elected by the lesser nobles, has asked the sultan to put him back there. On 10 May 1529 Süleyman marches out of [Istanbul](@istanbul-1529) with a larger army than he led to Mohács. His grand vizier, İbrahim Pasha, goes as serasker, a commander with the power to give orders in the sultan's name.
 
 The rain hardly stops all summer. Every river is in flood, each crossing costs days, and the march falls behind. On 17 July the sultan pitches his tent before [Belgrade](@belgrade-1529), Ottoman since 1521 and the base of his campaigns into Europe, and the army crosses the Sava there on a bridge built for it.
 

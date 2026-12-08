@@ -8,7 +8,7 @@ On 27 September Doria sails south. Hayreddin comes out after him, his galleys in
 
 @image preveza-1538-painting
 
-Why Doria holds back is disputed. The Venetians and the pope's men blame him, some suspecting his secret talks with Hayreddin's envoy. He may not want to risk the Genoese galleys he pays for himself for Venice's sake.
+The reason Doria holds back is disputed. The Venetians and the pope's men blame him, some suspecting his secret talks with Hayreddin's envoy. He may not want to risk his own Genoese galleys for Venice's sake.
 
 On 27 October the League takes [Herceg Novi](@herceg-novi) (then Castelnuovo) and leaves Spaniards to hold it, but Hayreddin takes it back in August 1539 after a siege of about three weeks. In October 1540 Venice makes peace. It gives up [Nafplio](@nafplio) (then Nauplia) and [Monemvasia](@monemvasia), its last places in the Morea, with Nadin and Vrana in Dalmatia and the islands Hayreddin has taken, and agrees to pay 300,000 ducats.
 

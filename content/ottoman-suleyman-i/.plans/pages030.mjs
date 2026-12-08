@@ -103,7 +103,7 @@ const pages = [
   { dir: '030-guns', id: 'guns',
     title: 'The Siege of Güns', date: '1530 – September 1532', when: '1530',
     bbox: [14.8, 45.2, 19.5, 48.5], battle: 'guns-1532',
-    zones: ['ottomans-1526', 'royal-hungary-1530', 'eastern-hungary-1530', 'habsburgs-1526', 'poland-1520', 'venice-1520'],
+    zones: ['ottomans-1526', 'royal-hungary-1530', 'eastern-hungary-1530', 'habsburgs-1526', 'venice-1520'],
     routes: ['ferdinand-1530-buda', 'suleyman-1532-guns'],
     routeFiles: {
       // down the Danube from Vienna by Hainburg, Bratislava, Győr and Komárom to Esztergom, and on by Visegrád and

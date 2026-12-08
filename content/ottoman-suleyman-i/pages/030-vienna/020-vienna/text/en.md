@@ -8,6 +8,6 @@ Ferdinand stays at [Prague](@prague-1529), the capital of his kingdom of Bohemia
 
 @image niklas-salm-tomb
 
-What Vienna means to the sultan is in doubt. On one reading he resolved in 1527 to strike at it and break Habsburg power in central Europe; on another he came to restore Zápolya, and Vienna was never his main target, which is why he brought no siege train.
+What Vienna means to the sultan is in doubt. On one reading he resolved in 1527 to strike at it and break Habsburg power in central Europe; on another the city is not the army's main target at all, and the army has marched without the means of a siege from the start.
 
 Winter is close. The city has food for two months, and the month lost to the rain may decide the siege.

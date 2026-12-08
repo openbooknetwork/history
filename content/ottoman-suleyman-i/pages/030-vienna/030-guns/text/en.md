@@ -1,6 +1,6 @@
 Once the sultan's army has gone home, Ferdinand strikes back. In 1530 he takes [Esztergom](@esztergom) (then Gran) and other forts on the Danube. At the end of the year, or in 1531 by one account, his army under Wilhelm von Roggendorf besieges John Zápolya in [Buda](@buda-zapolya) for some weeks, but fails.
 
-In April 1532 Süleyman marches again, with an army of 100,000 men or more, or 200,000 by one account. Its goal is in doubt. On 12 July he writes to Ferdinand from Osijek that the campaign is aimed at Charles V, the "king of Spain" to his court, whom he hopes to meet in battle. Others hold that it is meant to frighten the enemy and make Hungary safe, or that it is a second attempt on Vienna.
+In April 1532 Süleyman marches again, with an army of 100,000 men or more, or 200,000 by one account. Its goal is in doubt. On 12 July he writes to Ferdinand from Osijek that the campaign is aimed at Charles V, the "king of Spain" to his court, whom he hopes to meet in battle. On other readings it is meant to frighten the enemy and make Hungary safe, or it is a second attempt on Vienna.
 
 @image jurisic-portrait
 

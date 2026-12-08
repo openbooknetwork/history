@@ -4,7 +4,7 @@ Jean de La Forêt, the envoy of Francis I of France, has followed the sultan to 
 
 On the night of 14 to 15 March 1536, İbrahim is called to the [Topkapı Palace](@topkapi-palace-1536) to break the day's fast with the sultan. He dines with him as usual and stays the night in a room nearby. In the morning he is found strangled, and the marks on his body show that he fought for his life.
 
-Why he dies is not known. The reasons named are many: his power and wealth, the title he took, his harshness after Baghdad, disrespect for the holy book, his dealings with the French, and the enmity of Hürrem, the sultan's wife, who wants the throne for a son of her own while İbrahim stands by Prince Mustafa, the sultan's eldest son.
+The cause of his death is not known. The reasons named are many: his power and wealth, the title he took, his harshness after Baghdad, disrespect for the holy book, his dealings with the French, and the enmity of Hürrem, the sultan's wife, who wants the throne for a son of her own while İbrahim stands by Prince Mustafa, the sultan's eldest son.
 
 @image hurrem-portrait
 

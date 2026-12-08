@@ -115,7 +115,9 @@ writePlan(page(`021-${ring}`, 'Vienna: the ring closes', '27 September – early
       arrow('habsburgs', [[-640, -230], [-760, -330], [-860, -380]], 70, 'sortie-out', 'Some 2,500 men sally out of the Carinthian gate on 28 September'),
       arrow('ottomans', [[-980, -620], [-1450, -560], [-1950, -380]], 80, 'ibrahim-escape', 'İbrahim, riding round the walls, is nearly taken by the sortie and gets away', 'dashed'),
       arrow('habsburgs', [[-830, -300], [-700, -200], [-610, -170]], 60, 'sortie-back', 'The sortie falls back into the city', 'dashed'),
-      arrow('habsburgs', [[-560, -30], [-680, 60], [-790, 140]], 80, 'reischach-sortie', 'Reischach leads 8,000 men out against the mines and siege works before the Carinthian gate, first week of October'),
+      // Hammer (1834): out 'vom Salzthurme aus', the Salt Tower on the canal between the Werder and the Red Tower,
+      // to come on the enemy before the Burgtor and the Carinthian gate from the rear.
+      arrow('habsburgs', [[640, 30], [980, -200], [1050, -750], [600, -1120], [-150, -1080], [-620, -820], [-820, -600]], 80, 'reischach-sortie', 'Reischach leads 8,000 men out from the Salt Tower, round to take the enemy before the Burgtor and the Carinthian gate in the rear, against the mines and siege works; first week of October'),
     ],
     clashes: [{ at: P(-930, -520), size: 160 }],
   },

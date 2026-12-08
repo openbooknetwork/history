@@ -25,7 +25,7 @@ looks for the server every 5 seconds and starts it again where it is gone, so a 
 back within seconds. The launcher waits for it and goes on by itself. In the run of 5 Dec 2026 a detached server
 ran seven hours, past the two-hour limit on background commands.
 
-The session looks for the server before the hook has it up: in test D of `session-tests/winslow-mcp/README.md`, on
+The session looks for the server before the hook has it up: in a test in a cloud session on
 8 Dec 2026, the first connection was refused, and the tools came when the session searched for them. So where you
 have no `mcp__winslow__*` tools as the session starts and `scripts/keep-server.sh status` says the port answers,
 search your tools for `winslow` once, and look again. Abort only where they are still missing after that.

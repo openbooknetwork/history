@@ -1,0 +1,176 @@
+the-shahs-brother:
+  bbox: [27.5, 34.8, 49.5, 42.3]
+  zones: [ottomans-1546, safavids-1534, georgia-1520, ramazan-1520, venice-1540]
+  routes:
+    - id: suleyman-1548-tabriz
+      family: ottomans
+      stations: [Istanbul, Konya, Kayseri, Sivas, Erzurum, Adilcevaz, Khoy, Tabriz, Van, Diyarbakır, Aleppo]
+      passage: "Hammer, Geschichte des osmanischen Reiches II (1834), the campaign of 1548, lines 13260-13300; Wikipedia, 'Ottoman–Safavid War (1532–1555)', Second Ottoman campaign, lines 41-46; Aliev, 'Elkâs Mîrzâ', TDV İslâm Ansiklopedisi"
+      basis: reconstruction
+      why: Hammer gives Konya and Sivas, then from Amasya on to Erzurum and Adilcevaz, where the sultan turned for Tabriz instead of Van; the Wikipedia article on the war gives Konya, Niğde, Kayseri and Sivas, and the sultan at Khoy before Tabriz; Aliev gives Tabriz, Van, then Diyarbakır and Aleppo for the winter. Hammer's Amasya is passed by, as the Wikipedia article has Mustafa come from Amasya to meet his father at Sivas; the roads between the stations are drawn for the map.
+  markers:
+    istanbul-1548: { name: Istanbul, what: "Süleyman and Alqas set out east, 29 March 1548", basis: sourced }
+    sivas: { name: Sivas, what: "Prince Mustafa meets his father, May 1548", basis: sourced }
+    tabriz-1548: { name: Tabriz, what: "Entered without a fight, emptied by the shah, July 1548", basis: sourced }
+    van: { name: Van, what: "Taken after a siege of nine or ten days, August 1548", basis: sourced }
+    aleppo: { name: Aleppo, what: "The sultan winters here, 1548 to 1549", basis: sourced }
+  unmarked:
+    Konya: a station of the march, named in passing
+    Kayseri: a station of the march, named in passing
+    Diyarbakır: a station of the return, named in passing
+    Erzurum: a station of the march, shown by its route
+    Khoy: a station of the march, and Alqas's taking of it is one clause
+    Hamadan: Alqas's raid into Persian Iraq in 1549 is one clause, beyond the map's heart
+    Qazvin: where Tahmasp draws back, one clause
+    Derbent: where Alqas declared himself shah in 1547, before the page
+    Adilcevaz: a station of the march, and one of the places the shah's raiders lay waste, named in passing
+    Muş: one of the places the shah's raiders lay waste, named in passing
+    Ahlat: one of the places the shah's raiders lay waste, named in passing
+tripoli:
+  bbox: [9.5, 31.0, 19.5, 38.6]
+  zones: [ottomans-1548, knights-1530, spain-1530, hafsids-1535, papal-states-1520, venice-1540]
+  routes:
+    - id: sinan-1551-tripoli
+      family: ottomans
+      stations: [Malta, Gozo, Tripoli]
+      passage: "Bostan, 'Turgut Reis', TDV İslâm Ansiklopedisi; Lane-Poole, The Story of the Barbary Corsairs, ch. XII, pp. 136-137"
+      basis: sourced
+      why: Bostan and Lane-Poole give the raid on Malta, the sack of Gozo and the sailing for Tripoli in that order; the course from the east to Malta is left off, as no source read gives it.
+  markers:
+    tripoli-1551: { name: Tripoli, what: "Besieged from 8 August 1551, surrenders after six days", basis: sourced }
+    malta: { name: Malta, what: "The fleet raids the island, July 1551", basis: sourced }
+    gozo: { name: Gozo, what: "Sacked and its people carried off, July 1551", basis: sourced }
+  unmarked:
+    Tajura: the town of Murad Agha, the new governor, named in passing
+    Istanbul: where the garrison is taken in chains by one account, one clause
+hormuz:
+  bbox: [31.5, 12.0, 60.5, 31.5]
+  zones: [ottomans-1551, safavids-1548, sharifate-1520]
+  routes:
+    - id: piri-reis-1552
+      family: ottomans
+      stations: [Suez, Aden, Muscat, Hormuz, Qeshm, Basra]
+      passage: "Seydi Ali Reis, Travels, tr. Vambéry (1899), introduction, lines 788-820; Bostan, 'Pîrî Reis', TDV İslâm Ansiklopedisi"
+      basis: reconstruction
+      why: The stations and their order follow Floor and Özbaran by the Wikipedia article on Piri Reis, with Aden from Seydi Ali and Katib Çelebi; Bostan puts Ras al-Hadd before Muscat, which the route passes by. The sea lane along the coasts of Arabia is drawn for the map.
+    - id: piri-reis-1553-return
+      family: ottomans
+      stations: [Basra, Bahrain, Aden, Suez]
+      passage: "Seydi Ali Reis, Travels, tr. Vambéry (1899), introduction, lines 812-820; Katib Çelebi, History of the Maritime Wars, tr. Mitchell, line 3997"
+      basis: reconstruction
+      why: Seydi Ali and Katib Çelebi give three galleys from Basra, one lost near Bahrain and two reaching Egypt; the way back round Arabia by Aden is inferred, as no source read names a station after Bahrain.
+  markers:
+    suez-1552: { name: Suez, what: "Piri Reis sails with about thirty ships, 1552", basis: sourced }
+    aden-1552: { name: Aden, what: "The fleet calls on its way round Arabia, 1552", basis: sourced }
+    muscat: { name: Muscat, what: "Taken from the Portuguese, garrison made captive, 1552", basis: sourced }
+    hormuz: { name: Hormuz, what: "Town taken, the Portuguese fortress holds, autumn 1552", basis: sourced }
+    qeshm: { name: Qeshm, what: "Plundered as the fleet draws off, autumn 1552", basis: sourced }
+    basra: { name: Basra, what: "Piri Reis leaves the fleet here, late 1552", basis: sourced }
+    cairo: { name: Cairo, what: "Piri Reis put to death, late 1553", basis: sourced }
+  unmarked:
+    Ras al-Hadd: where Bostan has the fleet in October 1552, named once in the dispute
+    Bahrain: the wreck of one galley on the way back, shown by the route
+    Istanbul: the sultan's orders, named in passing
+temesvar-and-eger:
+  bbox: [17.8, 44.9, 22.9, 48.6]
+  zones: [ottomans-1552, royal-hungary-1552, habsburgs-1526]
+  routes:
+    - id: kara-ahmed-1552
+      family: ottomans
+      stations: [Timișoara, Szolnok, Eger]
+      passage: "Fodor, The Unbearable Weight of Empire (2016), lines 3660-3690; Dávid, 'Eğri', TDV İslâm Ansiklopedisi"
+      basis: sourced
+      why: Fodor and Dávid give Temesvár, then Szolnok, then the march on Eger of 9 to 11 September.
+    - id: ali-pasha-1552
+      family: ottomans
+      stations: [Buda, Szolnok]
+      passage: "Fodor, The Unbearable Weight of Empire (2016), line 3664; Iorga, Geschichte des osmanischen Reiches III, line 2778"
+      basis: reconstruction
+      why: Fodor has Kara Ahmed join the army of the pasha of Buda at Szolnok, and Iorga has Ali Pasha begin its siege; that he came from Buda is inferred from his seat.
+  markers:
+    temesvar: { name: Timișoara, what: "Surrenders to Kara Ahmed Pasha, end of July 1552", basis: sourced }
+    eger: { name: Eger, what: "Dobó's garrison holds for about forty days, autumn 1552", basis: sourced }
+    buda-1552: { name: Buda, what: "Seat of Hadım Ali Pasha, beylerbey of Buda, 1552", basis: sourced }
+    szolnok: { name: Szolnok, what: "Taken after Temesvár, summer 1552", basis: sourced }
+  unmarked:
+    Lipova: falls with the Banat, named in passing
+    Șoimoș: falls with the Banat, named in passing
+    Belgrade: where the army gathers, if the writer names it, one clause
+mustafa-and-amasya:
+  bbox: [31.0, 32.5, 49.5, 42.6]
+  zones: [ottomans-1552, safavids-1548, georgia-1520, ramazan-1520, venice-1540]
+  routes:
+    - id: suleyman-1553-eregli
+      family: ottomans
+      stations: [Istanbul, Ereğli]
+      passage: "Atçıl, 'Kanuni Sultan Süleyman Oğlu Şehzade Mustafa'yı 1553'te Neden Boğdurttu?', Osmanlı Araştırmaları 48 (2016), lines 780-861"
+      basis: reconstruction
+      why: Atçıl gives the start from Istanbul on 28 August 1553 and the camp at Ereğli in October; the road between is drawn by the way of the march of 1548, as no source read names its stations.
+    - id: suleyman-1554-nakhchivan
+      family: ottomans
+      stations: [Erzurum, Yerevan, Nakhchivan, Karabakh, Erzurum, Amasya]
+      passage: "Şahin and Emecen, 'Amasya Antlaşması', TDV İslâm Ansiklopedisi; Hammer, Geschichte des osmanischen Reiches II (1834), the campaign of 1554"
+      basis: reconstruction
+      why: Şahin and Emecen and the Wikipedia article name Nakhchivan, Yerevan and Karabagh, the truce at Erzurum and the winter at Amasya, but no source read gives the order of the three; the order is the plan's, by the lie of the land from Erzurum.
+  markers:
+    eregli: { name: Ereğli, what: "Prince Mustafa strangled in his father's tent, 6 October 1553", basis: sourced }
+    amasya-1555: { name: Amasya, what: "Peace granted to the shah's envoy, May to June 1555", basis: sourced }
+    erzurum: { name: Erzurum, what: "Truce granted to the shah's envoy, 26 September 1554", basis: sourced }
+    nakhchivan: { name: Nakhchivan, what: "Laid waste by the sultan's army, summer 1554", basis: sourced }
+    karabagh: { name: Karabakh, what: "The army's farthest point, no battle given, 1554", basis: sourced }
+    baghdad-1555: { name: Baghdad, what: "Left Ottoman by the peace, 1555", basis: sourced }
+    tabriz: { name: Tabriz, what: "Left to the shah by the peace, 1555", basis: sourced }
+  unmarked:
+    Konya: where Rüstem halts the army in 1552, one clause
+    Üsküdar: where Rüstem lives out of office, one clause
+    Yerevan: a station of 1554, named with Nakhchivan
+    Basra: one of the lands the peace names, named in a list
+    Şehrizor: one of the lands the peace names, named in a list
+    Bitlis: one of the lands the peace names, named in a list
+    Kars: the town the sources differ on, named once
+    Samtskhe: one of the lands the peace names, named in a list
+    Van: one of the lands the peace names, named in a list
+the-princes:
+  bbox: [26.5, 34.8, 51.0, 42.4]
+  zones: [ottomans-1552, safavids-1548, georgia-1520, ramazan-1520, venice-1540]
+  routes:
+    - id: selim-1558-konya
+      family: prince-selim
+      stations: [Manisa, Konya]
+      passage: "Turan, 'Bayezid, Şehzade', TDV İslâm Ansiklopedisi; Busbecq, Letters I, tr. Forster and Daniell (1881), lines 7942-9009"
+      basis: sourced
+      why: Turan and Busbecq give the move of Selim from Manisa to Konya in September 1558.
+    - id: bayezid-1558-amasya
+      family: prince-bayezid
+      stations: [Kütahya, Amasya]
+      passage: "Turan, 'Bayezid, Şehzade', TDV İslâm Ansiklopedisi"
+      basis: sourced
+      why: Turan gives the move from Kütahya, left on 28 October 1558, to Amasya, reached on 21 December.
+    - id: bayezid-1559-konya
+      family: prince-bayezid
+      stations: [Amasya, Ankara, Konya, Amasya]
+      passage: "Turan, 'Bayezid, Şehzade', TDV İslâm Ansiklopedisi; Emecen, 'Selim II', TDV İslâm Ansiklopedisi"
+      basis: sourced
+      why: Turan has Bayezid march from Amasya by Ankara to Konya and fall back to Amasya after the battle.
+    - id: bayezid-1559-flight
+      family: prince-bayezid
+      stations: [Amasya, Bayburt, Erzurum, Yerevan, Tabriz, Qazvin]
+      passage: "Wikipedia, 'Şehzade Bayezid', Refuge in the Safavid Empire; Gülten, 'Kanunî'nin Maktûl Bir Şehzadesi: Bayezid' (2012), line 274; Çiçekler, 'Şehzâde Bayezid ve Farsça Divançesi', lines 84-123"
+      basis: sourced
+      why: The Wikipedia article gives Amasya, Bayburt and Erzurum, Gülten Yerevan and Qazvin, and Çiçekler, from Tahmasp's memoir, Tabriz.
+  markers:
+    istanbul-1558: { name: Istanbul, what: "Hürrem dies, 15 April 1558", basis: sourced }
+    kutahya-1558: { name: Kütahya, what: "Bayezid's seat, which he is ordered to leave, 1558", basis: sourced }
+    amasya-1559: { name: Amasya, what: "Bayezid's seat, which he leaves for Iran, 7 July 1559", basis: sourced }
+    konya: { name: Konya, what: "Selim beats Bayezid before the walls, May 1559", basis: sourced }
+    qazvin: { name: Qazvin, what: "Bayezid and his sons handed over and strangled", basis: sourced }
+  unmarked:
+    Manisa: Selim's seat before Konya, shown by its route
+    Ankara: a station of Bayezid's march, shown by its route
+    Bayburt: a station of the flight, shown by its route
+    Erzurum: where the governors catch Bayezid, shown by its route
+    Yerevan: a station of the flight, shown by its route
+    Tabriz: a station of the flight, shown by its route
+    Hınıs: how far Selim follows by Emecen, named once
+    Bursa: where Bayezid's youngest son is killed, one clause
+    Sivas: where the princes are buried, one clause

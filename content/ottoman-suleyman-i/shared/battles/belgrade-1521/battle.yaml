@@ -1,0 +1,20 @@
+lnglat: [20.45, 44.823]
+name: "Siege of Belgrade"
+date: "July – August 1521"
+result: "Ottoman victory: the citadel surrenders and Belgrade passes to the sultan"
+source: https://en.wikipedia.org/wiki/Siege_of_Belgrade_(1521)
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  hungary: { color: "#3d7a2a", color_dark: "#7cc160" }
+images: [belgrade-fortress-confluence]
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Süleyman", "Piri Mehmed Pasha", "Ahmed Pasha"]
+    strength: "Hammer: about 300 guns and 40 river boats"
+  - name: "Kingdom of Hungary"
+    color: hungary
+    commanders: ["Blasius Oláh", "Mihály Móré"]
+    strength: "Ágoston: about 700; Hammer: some 400 fighting men at the end"
+    casualties: "Ágoston: about 70 of 700 survived"

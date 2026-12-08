@@ -1,0 +1,124 @@
+buda-province:
+  bbox: [17.0, 44.6, 25.0, 48.6]
+  zones: [ottomans-1538, royal-hungary-1530, eastern-hungary-1530, habsburgs-1526, poland-1520, moldavia-1538, wallachia-1520, venice-1520]
+  routes:
+    - id: suleyman-1541-buda
+      family: ottomans
+      stations: [Belgrade, Petrovaradin, Pest, Buda]
+      passage: "Hammer, GOR III, book 30 (Belgrade, the news at Petrovaradin, the entry into Buda on 2 September); Iorga, GOR III (the tent before Pest on 26 August)"
+      basis: reconstruction
+      why: Hammer and Iorga give Belgrade, Petrovaradin, the camp before Pest and the entry into Buda; the way along the Danube between them is inferred, as no source gives the stages.
+    - id: roggendorf-1541-crossing
+      family: habsburgs
+      stations: [Gellért Hill, Pest]
+      passage: "Hammer, GOR III, book 30 (the camp under the hill of St Gerhard); Iorga, GOR III (the crossing of the Danube to Pest); Merriman, Suleiman the Magnificent (the crossing)"
+      basis: sourced
+      why: The besiegers broke camp on Gellért Hill and were routed crossing the Danube to Pest.
+    - id: isabella-1541-lippa
+      family: eastern-hungary
+      stations: [Buda, Lipova]
+      passage: "Iorga, GOR III (Isabella leaves Buda on 5 September); Hammer, GOR III, book 30 (the crown taken to Lippa)"
+      basis: reconstruction
+      why: The sources give the start and the end, Buda and Lippa; the road between is drawn straight, as no source gives it.
+  markers:
+    szaszsebes: { name: Sebeș, what: "Zápolya dies here, July 1540", basis: sourced, why: "Iorga (Mühlbach) and the Wikipedia article (Szászsebes) name the town (060.1)." }
+    buda-1541: { name: Buda, what: "Janissaries take the town, 29 August or 1 September 1541", basis: sourced, why: "Hammer and the Wikipedia articles give 29 August, Iorga 1 September (060.12)." }
+    pest: { name: Pest, what: "Kasım's flotilla occupies Pest, August 1541", basis: sourced, why: "Hammer and Iorga (060.7)." }
+    lippa: { name: Lipova, what: "Isabella and her son go here, September 1541", basis: sourced, why: "Hammer, Iorga and the Wikipedia articles (060.17)." }
+  unmarked:
+    Gellért Hill: "the besiegers' camp, a hill on the Buda bank under the battle card; the route starts there"
+    Petrovaradin: "where the sultan hears of the relief; a station of his route"
+    Belgrade: "a station of the sultan's route, off the frame's centre"
+    Schütt: "the island Roggendorf flees to, by Hammer; a clause of the text"
+    Rákos: "the field of the election of 1540, beside Pest; a clause of the text"
+    Istanbul: "where Bálint Török dies a prisoner in the Seven Towers, off the frame"
+    Tisza: "the river named as the edge of the child's lands; the zones show it"
+    Timișoara: "the region given to Petrovics; a clause of the text"
+  bare:
+    ottomans-1541: "The page keeps the state of its `when`, 1540-07, as the map design gives it: Buda is drawn outside the sultan's land, and the markers of Buda and Lipova tell its fall and the child's going east. The province of Buda is first drawn on the frame of three-parts, by ottomans-1543."
+    eastern-hungary-1541: "As ottomans-1541: the child's realm east of the Tisza is first drawn on three-parts; this page keeps eastern-hungary-1530, the kingdom as Zápolya held it in 1540."
+algiers:
+  bbox: [1.0, 35.6, 6.4, 40.2]
+  zones: [ottomans-1541, spain-1530, hafsids-1535, france-1520]
+  routes:
+    - id: charles-1541-voyage
+      family: spain
+      stations: [Palma, Cape Matifu, Algiers]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, ch. XI (the bay of Palma; the roads of Algiers on 19 October); Hammer, GOR III, book 30 (the bay of Cape Matifu on 20 October)"
+      basis: sourced
+      why: The fleet gathered at Palma, came before Algiers on 19 October and sheltered at Cape Matifu before the landing.
+    - id: charles-1541-retreat
+      family: spain
+      stations: [Hamma, Wadi El Harrach, Cape Matifu]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, ch. XI (the retreat to Temendefust); Katib Çelebi, History of the Maritime Wars (Tementos); Nordman's chronology in the Wikipedia article (Hamma, Wadi El Harrach)"
+      basis: sourced
+      why: The camp at Hamma and the crossing of the Wadi El Harrach rest on Nordman's chronology alone (060.24, 060.29); Cape Matifu on three sources.
+    - id: charles-1541-bejaia
+      family: spain
+      stations: [Cape Matifu, Béjaïa]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, ch. XI (Doria at Bujeya); Katib Çelebi, History of the Maritime Wars (driven to Bajaiah)"
+      basis: sourced
+  markers:
+    mallorca: { name: Majorca, what: "Charles V's fleet gathers at Palma, October 1541", basis: sourced, why: "Lane-Poole, the bay of Palma (060.20)." }
+    algiers-1541: { name: Algiers, what: "Hasan Agha holds the town for the sultan", basis: sourced }
+    el-harrach: { name: Wadi El Harrach, what: "The army crosses the flooded river, 28 October 1541", basis: sourced, why: "Nordman's chronology in the Wikipedia article alone names the river and the days (060.29, single); the mouth of the river is marked." }
+    cape-matifu: { name: Cape Matifu, what: "The army goes back on board, to 2 November 1541", basis: sourced, why: "Lane-Poole, Hammer and Katib Çelebi (060.28)." }
+    bejaia: { name: Béjaïa, what: "A new storm drives the fleet here, November 1541", basis: sourced, why: "Lane-Poole, Katib Çelebi and the Wikipedia article (060.30)." }
+  unmarked:
+    Hamma: "the landing place and the first camp, south of the town under the card; a station of the retreat route"
+    Bab Azoun: "the gate the knights reach in the sally, inside the card's site"
+    Palma: "the harbour of Majorca, under its marker"
+nice-toulon:
+  bbox: [4.0, 37.4, 16.8, 44.6]
+  zones: [ottomans-1543, france-1520, savoy-1543, spain-1530, papal-states-1520, venice-1540, knights-1530, hafsids-1535]
+  routes:
+    - id: hayreddin-1543-west
+      family: ottomans
+      stations: [Istanbul, Messina, Reggio Calabria, Ostia, Marseille]
+      passage: "Bostan, 'Barbaros Hayreddin Paşa', TDV (Messina, Reggio, Ostia, Marseille on 20 July); Iorga, GOR III (Reggio, Ostia); Lane-Poole, The Story of the Barbary Corsairs, ch. X (Reggio)"
+      basis: sourced
+      why: The stations are the places the sources name in their order; the sea way between them is drawn by the coast.
+    - id: hayreddin-1543-nice
+      family: ottomans
+      stations: [Marseille, Nice, Toulon]
+      passage: "Iorga, GOR III (Nice on 22 August, the siege given up on 8 September, the winter at Toulon); Lane-Poole, The Story of the Barbary Corsairs, ch. X"
+      basis: sourced
+    - id: hayreddin-1544-home
+      family: ottomans
+      stations: [Toulon, Talamone, Lipari, Istanbul]
+      passage: "Iorga, GOR III (Talamone on 11 June, Lipari in July 1544, Istanbul in the autumn)"
+      basis: sourced
+  markers:
+    reggio: { name: Reggio Calabria, what: "Hayreddin burns the town on his way west, 1543", basis: sourced, why: "Lane-Poole, Iorga and the TDV entry (060.35)." }
+    marseille-1543: { name: Marseille, what: "Hayreddin meets the French galleys, July 1543", basis: sourced }
+    nice: { name: Nice, what: "The town falls, August 1543; its castle holds", basis: sourced }
+    toulon: { name: Toulon, what: "The Ottoman fleet winters here, 1543 to 1544", basis: sourced }
+  unmarked:
+    Messina: "a coast raided on the way west; a station of the route"
+    Ostia: "the mouth of the Tiber, a station of the route"
+    Talamone: "taken on the way home in June 1544; a station of the route"
+    Lipari: "its castle taken in July 1544; a station of the route"
+    Genoa: "where Turgut Reis was held and ransomed; a clause of the text"
+    Istanbul: "the start and the end of the voyage, off the frame"
+three-parts:
+  bbox: [16.0, 41.2, 27.5, 49.2]
+  zones: [ottomans-1543, royal-hungary-1543, eastern-hungary-1541, habsburgs-1526, poland-1520, moldavia-1538, wallachia-1520, venice-1540]
+  routes:
+    - id: suleyman-1543-hungary
+      family: ottomans
+      stations: [Edirne, Valpovo, Pécs, Siklós, Esztergom, Székesfehérvár, Buda]
+      passage: "Emecen, 'Süleyman I', TDV (Edirne on 23 April 1543; Esztergom on 10 August; Székesfehérvár on 3 September); Fodor, The Unbearable Weight of Empire (Valpó, Pécs, Siklós); the Wikipedia article on the siege of Székesfehérvár (back at Buda on 21 September)"
+      basis: reconstruction
+      why: The towns and their dates are sourced; the road from Edirne to the Drava, by Belgrade, is inferred, as no source read gives the stages.
+  markers:
+    esztergom-1543: { name: Esztergom, what: "The Spanish garrison gives up the town, 10 August 1543", basis: sourced }
+    szekesfehervar: { name: Székesfehérvár, what: "The town surrenders, 3 September 1543", basis: sourced }
+    buda-1547: { name: Buda, what: "Seat of the sultan's province in Hungary", basis: sourced }
+    gyulafehervar: { name: Alba Iulia, what: "Seat of John Sigismund and his mother from 1542", basis: sourced, why: "The Wikipedia articles on John Sigismund and Isabella (060.17); the month, June 1542, is the article's." }
+    edirne: { name: Edirne, what: "Süleyman sets out for Hungary, 23 April 1543", basis: sourced, why: "Emecen (060.44)." }
+  unmarked:
+    Pest: "besieged in vain by Ferdinand's army in 1542, beside Buda's marker; a clause of the text"
+    Valpovo: "taken on the march north; a station of the route"
+    Pécs: "taken on the march north; a station of the route"
+    Siklós: "taken on the march north; a station of the route"
+    Istanbul: "where the treaty of 1547 was concluded by Fodor, off the frame"

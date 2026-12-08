@@ -1,0 +1,166 @@
+the-only-son:
+  bbox: [18.5, 28.5, 39.5, 46.5]
+  zones: [ottomans-1520, hungary-1520, knights-1520, dulkadir-1520, ramazan-1520, sharifate-1520, safavids-1520, venice-1520, naxos-1520, chios-1520, wallachia-1520, moldavia-1520, crimea-1520, habsburgs-1520]
+  routes:
+    - id: suleyman-1520-accession
+      family: ottomans
+      stations: [Manisa, Üsküdar, Istanbul]
+      passage: "Emecen, TDV İslâm Ansiklopedisi, 'Süleyman I', the accession ('kara yoluyla İstanbul'a hareket ederek ... Üsküdar'a ulaştı'); Hammer, Geschichte des osmanischen Reiches III, book 25, the accession ('schiffte Suleiman mit drey Galeeren von Skutari nach dem Serail über')"
+      basis: reconstruction
+      why: >-
+        Emecen names Manisa, the road by land and Üsküdar, and Hammer the crossing from Üsküdar to the palace by
+        galley. No source gives the road between Manisa and Üsküdar; the line follows the old road of western
+        Anatolia by Balıkesir and Bursa, and crosses the Bosphorus to the palace.
+  markers:
+    manisa-1520: { name: Manisa, what: "Süleyman, its governor, hears of Selim's death, Sep 1520", basis: sourced }
+    istanbul-1520: { name: Istanbul, what: "Süleyman takes the throne, 30 September 1520", basis: sourced, rank: 2 }
+    cairo-1520: { name: Cairo, what: "Egypt, Selim's conquest of 1517", basis: sourced }
+    damascus-1520: { name: Damascus, what: "Syria, Selim's conquest of 1516", basis: sourced }
+    rhodes-1520: { name: Rhodes, what: "the knights' island, where Mehmed II failed in 1480", basis: sourced }
+    belgrade-1520: { name: Belgrade, what: "Hungary's fortress, where Mehmed II failed in 1456", basis: sourced }
+  unmarked:
+    Üsküdar: "a station of the route only, beside Istanbul"
+    the Hejaz: "shown by the zone of the Sharifate; no single place stands for it"
+
+janbirdi-at-damascus:
+  bbox: [33.8, 32.6, 39.2, 37.4]
+  zones: [ottomans-1520, dulkadir-1520, ramazan-1520, knights-1520, venice-1520, safavids-1520, sharifate-1520]
+  routes:
+    - id: janbirdi-1520-aleppo
+      family: janbirdi
+      stations: [Damascus, Aleppo]
+      passage: "Emecen, TDV İslâm Ansiklopedisi, 'Canbirdi Gazâlî' ('Halep üzerine yürüdü ve şehri kuşattı (1 Kasım 1520)'); Merriman, Suleiman the Magnificent, ch. III, the revolt of Ghazali"
+      basis: reconstruction
+      why: >-
+        The sources give the start and the goal of the march and nothing between. The line follows the inland road
+        of Syria, which passes Homs and Hama; the two towns are not stations, since no source puts the march through
+        them and their part in the rising is disputed (010.11).
+    - id: janbirdi-1520-back
+      family: janbirdi
+      stations: [Aleppo, Damascus]
+      passage: "Merriman, Suleiman the Magnificent, ch. III ('Ghazali retreated on Damascus'); Wikipedia, 'Janbirdi al-Ghazali', the rebellion"
+      basis: reconstruction
+      why: The retreat is given from Aleppo to Damascus; the line follows the same inland road back.
+    - id: ferhad-1521-damascus
+      family: ottomans
+      stations: [Aleppo, Damascus]
+      passage: "Merriman, Suleiman the Magnificent, ch. III ('till Ferhad Pasha ... arrived with an army to relieve it'); Hammer, Geschichte des osmanischen Reiches III, book 25, the battle at Mastaba"
+      basis: reconstruction
+      why: >-
+        Merriman brings Ferhad Pasha to Aleppo and Hammer has the battle fought before Damascus; no source names the
+        road between. It enters the frame at Aleppo, since the road from Istanbul is not given, and follows the
+        inland road south.
+  markers:
+    damascus-1521: { name: Damascus, what: "Janbirdi rises, autumn 1520, and is routed outside, early 1521", basis: sourced, rank: 2 }
+    aleppo-1520: { name: Aleppo, what: "holds against Janbirdi's siege from 1 November 1520", basis: sourced }
+    tripoli-syria-1520: { name: Tripoli, what: "taken by Janbirdi, late 1520", basis: sourced }
+    beirut-1520: { name: Beirut, what: "taken by Janbirdi, late 1520", basis: sourced }
+  unmarked:
+    Mastaba: "the field of the battle outside Damascus; no source places it, so it stays off the map"
+    Hama: "whether it joined Janbirdi or helped Aleppo against him is disputed; the text gives both"
+    Homs: "whether it joined Janbirdi or helped Aleppo against him is disputed; the text gives both"
+    Istanbul: "named as the place the army came from only"
+
+belgrade:
+  bbox: [18.5, 40.3, 30.0, 46.4]
+  zones: [ottomans-1520, hungary-1520, wallachia-1520, moldavia-1520, venice-1520, habsburgs-1520, crimea-1520, knights-1520, naxos-1520, chios-1520]
+  routes:
+    - id: suleyman-1521-nis
+      family: ottomans
+      stations: [Istanbul, Edirne, Plovdiv, Sofia, Niš]
+      passage: "Iorga, Geschichte des Osmanischen Reiches II, the campaign of 1521, from the sultan's campaign diary ('Am 9. Juni war er in Philippopolis, am 16. in Sofia'); Zinkeisen, Geschichte des osmanischen Reiches in Europa II, the campaign of 1521 (from Adrianople); Merriman, Suleiman the Magnificent, ch. III ('At Nish the army was divided')"
+      basis: reconstruction
+      why: >-
+        Merriman has the sultan leave Constantinople, Zinkeisen starts the march from Edirne, Iorga gives Plovdiv and Sofia, and Merriman the division at Niš. The
+        line between follows the old military road through Thrace and up the Morava; no source draws it.
+    - id: piri-1521-zemun
+      family: ottomans
+      stations: [Niš, Belgrade, Zemun]
+      passage: "Merriman, Suleiman the Magnificent, ch. III ('the Grand Vizir Piri Pasha with another force marched on Belgrade', 'had captured Semlin'); Iorga, Geschichte des Osmanischen Reiches II, the campaign of 1521 (Zemun, 12 July)"
+      basis: reconstruction
+      why: >-
+        The sources give Piri Pasha's goal, Belgrade, and Zemun, which he took across the Sava; the line follows the
+        Morava road down to Belgrade and crosses to Zemun.
+    - id: suleyman-1521-belgrade
+      family: ottomans
+      stations: [Niš, Šabac, Belgrade]
+      passage: "Merriman, Suleiman the Magnificent, ch. III, from 'One part, commanded by Ahmed Pasha' to the sultan before Belgrade, with the diary's entry of 19 July on the flooded bridge; Hammer, Geschichte des osmanischen Reiches III, book 25, the campaign of 1521"
+      basis: reconstruction
+      why: >-
+        Merriman sends Ahmed Pasha against Šabac with the sultan a few days behind, and has the army go on to
+        Belgrade after the Sava flooded the bridge (010.21). The line from Niš to Šabac and down the south bank of
+        the Sava to Belgrade is inferred from these places; no source draws it.
+  markers:
+    istanbul-1521: { name: Istanbul, what: "the army sets out for Hungary, 1521", basis: sourced }
+    sofia-1521: { name: Sofia, what: "the sultan's camp, 16 June 1521", basis: sourced }
+    nis-1521: { name: Niš, what: "the army divides for Šabac and Belgrade, June 1521", basis: sourced }
+    sabac-1521: { name: Šabac, what: "taken by Ahmed Pasha, early July 1521", basis: sourced }
+    zemun-1521: { name: Zemun, what: "taken for Piri Mehmed Pasha, July 1521", basis: sourced }
+    belgrade-1521: { name: Belgrade, what: "the citadel surrenders, late August 1521", basis: sourced }
+  unmarked:
+    Plovdiv: "a station of the march only"
+    Edirne: "a station of the march only"
+    Transylvania: "named as the aim of the akıncı raid only; no source gives its road"
+    Smederevo: "named as the sancak given with Belgrade to Bali Bey only"
+    the Belgrade Forest: "named for the townspeople settled near Istanbul only"
+    Sava: "the river shows on the map; the text names it"
+    Danube: "the river shows on the map; the text names it"
+
+the-siege-of-rhodes:
+  bbox: [25.6, 35.6, 31.4, 41.4]
+  zones: [ottomans-1521, hungary-1521, knights-1520, venice-1520, naxos-1520, chios-1520, dulkadir-1520]
+  routes:
+    - id: fleet-1522-rhodes
+      family: ottomans
+      stations: [Istanbul, Rhodes]
+      passage: "Setton, A History of the Crusades III, ch. IX, Rossi, 'The Hospitallers at Rhodes, 1421-1523' ('reached Rhodes on June 24, 1522'); Emecen, TDV İslâm Ansiklopedisi, 'Süleyman I', the campaign of Rhodes (the fleet sails, 4 June)"
+      basis: reconstruction
+      why: >-
+        The sources give the start and the landfall and nothing between. The line follows the only sea road out of
+        Istanbul, by the Dardanelles and down the coast of Anatolia among the islands, to the bay on the east shore
+        of the island.
+    - id: suleyman-1522-marmaris
+      family: ottomans
+      stations: [Üsküdar, İznik, Kütahya, Denizli, Çine, Muğla, Marmaris, Rhodes]
+      passage: "Emecen, TDV İslâm Ansiklopedisi, 'Süleyman I', the campaign of Rhodes ('İznik, Kütahya, Denizli, Çine, Muğla yolundan Marmaris'e ulaştı'); Merriman, Suleiman the Magnificent, ch. III ('Not till July 26 did he reach the port of Marmarice ... Two days later he landed')"
+      basis: reconstruction
+      why: >-
+        Emecen names every station from Üsküdar to Marmaris and Merriman the crossing to the island; the line between
+        the stations follows the old roads of western Anatolia, which no source draws.
+  markers:
+    istanbul-1522: { name: Istanbul, what: "the fleet sails and the sultan sets out, June 1522", basis: sourced }
+    marmaris-1522: { name: Marmaris, what: "the sultan reaches the coast, 26 July 1522", basis: sourced }
+    rhodes-1522: { name: Rhodes, what: "the siege begins, 28 July 1522", basis: sourced }
+  unmarked:
+    Üsküdar: "a station of the march only, beside Istanbul"
+    İznik: "a station of the march only"
+    Kütahya: "a station of the march only"
+    Denizli: "a station of the march only"
+    Çine: "a station of the march only"
+    Muğla: "a station of the march only"
+    Crete: "named as the place Martinengo came from only"
+    St Stephen's hill: "too close to the town for this frame; named in the text as the sultan's post"
+
+the-knights-sail:
+  bbox: [14.5, 29.3, 36.5, 41.8]
+  zones: [ottomans-1523, hungary-1521, venice-1520, naxos-1520, chios-1520, spain-1520, sharifate-1520, ramazan-1520]
+  routes:
+    - id: knights-1523-sicily
+      family: knights
+      stations: [Rhodes, Crete, Messina]
+      passage: "Setton, A History of the Crusades III, ch. IX, Rossi, 'The Hospitallers at Rhodes, 1421-1523' ('stopped in Crete, and arrived at Messina in Sicily on March 1'); Merriman, Suleiman the Magnificent, ch. III ('governor of Crete received them kindly')"
+      basis: reconstruction
+      why: >-
+        Setton names the stop in Crete and the arrival at Messina; the line between them is the open sea, drawn
+        along the north coast of Crete and across the Ionian Sea, which no source draws.
+  markers:
+    rhodes-1523: { name: Rhodes, what: "the knights sail away, 1 January 1523", basis: sourced, rank: 2 }
+    bodrum-1523: { name: Bodrum, what: "the knights' castle surrenders soon after Rhodes", basis: sourced }
+    crete-1523: { name: Crete, what: "the knights stop on their way west, early 1523", basis: sourced }
+    messina-1523: { name: Messina, what: "the knights land, 1 March 1523", basis: sourced }
+    istanbul-1523: { name: Istanbul, what: "one end of the sea road to Egypt, 1523", basis: sourced }
+    cairo-1523: { name: Cairo, what: "the other end of the sea road from Istanbul, 1523", basis: sourced }
+  unmarked:
+    Kos: "shown by the Ottoman zone; it surrendered with Bodrum"
+    Malta: "named as the knights' home from 1530 only"
+    Gozo: "named with Malta only"

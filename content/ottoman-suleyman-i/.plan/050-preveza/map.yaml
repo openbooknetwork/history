@@ -1,0 +1,118 @@
+corfu-1537:
+  bbox: [15.5, 36.0, 26.5, 46.0]
+  zones: [ottomans-1535, venice-1520, naxos-1520, chios-1520, papal-states-1520, spain-1530, royal-hungary-1530, eastern-hungary-1530, wallachia-1520]
+  routes:
+    - id: suleyman-1537
+      family: ottomans
+      stations: [Istanbul, Vlorë]
+      passage: "Emecen, TDV 'Süleyman I', on 943/1537: left Istanbul 17 May, reached Vlorë 13 July"
+      basis: reconstruction
+      why: Emecen gives the start and the end of the march overland and no station between; the line between them is drawn by land and follows no road a source names.
+    - id: fleet-1537
+      family: ottomans
+      stations: [Vlorë, Castro, Vlorë, Corfu]
+      passage: "Katib Çelebi, History of the Maritime Wars of the Turks, the campaign of 943 against Apulia and Corfu (lines 3268 to 3350 of the file); Setton in Siege_of_Corfu_(1537).wiki for Castro"
+      basis: sourced
+  markers:
+    vlore: { name: Vlorë, what: "the sultan's camp, reached on 13 July 1537, where the fleet lay", basis: sourced }
+    castro: { name: Castro, what: "where the fleet landed in Apulia at the end of July 1537 and raided the land round Otranto", basis: sourced }
+    corfu: { name: Corfu, what: "Venice's island, landed on from 25 August 1537; its castle held, and the siege was given up in September", basis: sourced }
+    aegina: { name: Aegina, what: "one of the Venetian islands Hayreddin took, plundered after Corfu by Zinkeisen and Lane-Poole, in 1538 by Turan", basis: sourced }
+    naxos: { name: Naxos, what: "the seat of the duchy of Naxos, put under the sultan's tribute in 1537 or 1538", basis: sourced }
+    gorjani: { name: Gorjani, what: "where Mehmed Bey destroyed Katzianer's army on its retreat from Osijek, at the end of November or the start of December 1537", basis: sourced }
+  unmarked:
+    Istanbul: "the march's start, a route station only"
+    Apulia: "the region; Castro marks the landing"
+    Otranto: "the land raided round it; Castro marks the landing a few kilometres away"
+    Osijek: "the Ottoman base Katzianer marched against; the page turns on the rout at Gorjani, close by"
+    Paros: "one name of the disputed lists of islands; Aegina and Naxos stand for them"
+    Syros: "in Lane-Poole's list of islands only"
+    Skyros: "in the lists of islands; not marked"
+    Tinos: "in Lane-Poole's list of islands only"
+    Andros: "in Turan's list of islands only"
+    Karpathos: "in Turan's list of islands only"
+    Kasos: "in Turan's list of islands only"
+aden-and-diu:
+  bbox: [31.0, 10.5, 74.0, 31.0]
+  zones: [ottomans-1535, sharifate-1520, safavids-1534]
+  routes:
+    - id: hadim-1538
+      family: ottomans
+      stations: [Suez, Jeddah, Kamaran, Aden, Socotra, Diu]
+      passage: "TDV 'Süleyman Paşa, Hadım', the campaign of 945/1538; Önalp, the voyage from Suez to Aden and on to India"
+      basis: sourced
+  markers:
+    suez: { name: Suez, what: "where Hadım Süleyman Pasha's fleet sailed from in June 1538", basis: sourced }
+    jeddah: { name: Jeddah, what: "a call of the fleet on its way to Aden", basis: sourced }
+    aden: { name: Aden, what: "taken on 3 August 1538 when its sheikh was lured aboard and hanged; left to Behram Bey with 500 men", basis: sourced }
+    zabid: { name: Zabid, what: "whose ruler was killed on 24 February 1539, when Zabid and Aden became the province of Yemen", basis: sourced }
+    socotra: { name: Socotra, what: "a call of the fleet on its way to India, after 19 August 1538", basis: sourced }
+    diu: { name: Diu, what: "the Portuguese fortress besieged by the Gujaratis from June and by the Ottomans from September to 5 November 1538", basis: sourced }
+  unmarked:
+    Kamaran: "a call of the fleet, a route station only"
+    Shihr: "made to submit on the way back on 27 November 1538; a clause of the text"
+    Egypt: "the governor's province, shown by the Ottoman zone"
+    Gujarat: "the sultanate, drawn as no zone; Diu marks its army's siege"
+    Red Sea: "the sea the fleet sails, named by the map"
+moldavia-1538:
+  bbox: [22.5, 44.5, 31.5, 48.6]
+  zones: [ottomans-1538, moldavia-1538, wallachia-1520, crimea-1520, poland-1520, eastern-hungary-1530, royal-hungary-1530]
+  routes:
+    - id: suleyman-1538
+      family: ottomans
+      stations: [Istanbul, Edirne, Babadag, Iași, Suceava]
+      passage: "Hammer, Geschichte des osmanischen Reiches, book 29 (lines 9423 to 9505 of the file)"
+      basis: reconstruction
+      why: Hammer names the stations; the crossing of the Danube between Babadag and Iași is named by no source read and is inferred from them.
+    - id: rares-1538
+      family: moldavia
+      stations: [Suceava, Ciceu]
+      passage: "Hammer book 29: Rareș fled through the forests to Transylvania; Iorga and Özcan (TDV 'Boğdan') for Ciceu"
+      basis: reconstruction
+      why: The sources give the flight and its end at Ciceu, and no way through the forests; the line is drawn straight across the Carpathians.
+  markers:
+    suceava: { name: Suceava, what: "the capital, which gave itself up; the sultan entered it on 15 September 1538 and set Ștefan Lăcustă on the throne", basis: sourced }
+    iasi: { name: Iași, what: "where the Crimean khan joined the sultan, and his Tatars sacked the town", basis: sourced }
+    bender: { name: Bender, what: "Tighina on the Dniester, taken from Moldavia in 1538, where the castle of Bender was built", basis: sourced }
+    bilhorod: { name: Bilhorod-Dnistrovskyi, what: "Akkerman, one of the two towns under which the Budjak became Ottoman land in 1538", basis: sourced }
+    kiliya: { name: Kiliya, what: "Kilia, one of the two towns under which the Budjak became Ottoman land in 1538", basis: sourced }
+    ciceu: { name: Ciceu, what: "Rareș's castle in Transylvania, where he hid", basis: sourced }
+  unmarked:
+    Istanbul: "the march's start, a route station only"
+    Edirne: "a route station only"
+    Babadag: "a route station only"
+    Budjak: "the land, shown by the Ottoman zone"
+    Dniester: "the river, named by the map"
+    Transylvania: "shown by the zone of the Eastern Hungarian Kingdom"
+    Crimea: "shown by the khanate's zone"
+    Khotyn: "Iorga's Poles shut it to Rareș; a clause at most"
+preveza-1538:
+  bbox: [17.8, 36.2, 23.8, 43.0]
+  zones: [ottomans-1538, venice-1520, papal-states-1520, spain-1530]
+  routes:
+    - id: league-1538
+      family: league
+      stations: [Corfu, Preveza, Lefkada, Corfu]
+      passage: "Katib Çelebi, History of the Maritime Wars of the Turks, 'The grand battle of Khair-ad-din Pasha' and 'Attack and flight of the infidels' (lines 3554 to 3690 of the file); Merriman ch. on the war with Venice"
+      basis: sourced
+    - id: hayreddin-1538
+      family: ottomans
+      stations: [Preveza, Lefkada, Preveza]
+      passage: "Katib Çelebi, 'Attack and flight of the infidels' (lines 3644 to 3694 of the file)"
+      basis: sourced
+  markers:
+    preveza: { name: Preveza, what: "the castle Hayreddin repaired, under whose guns his fleet lay in September 1538", basis: sourced, rank: 2 }
+    ambracian-gulf: { name: Ambracian Gulf, what: "the shallow gulf the League's heavy ships could not enter", basis: sourced }
+    lefkada: { name: Lefkada, what: "off which Hayreddin found the League's fleet at anchor on 28 September 1538", basis: sourced }
+    herceg-novi: { name: Herceg Novi, what: "Castelnuovo, taken by the League on 27 October 1538 and taken back by Hayreddin in August 1539", basis: sourced }
+    monemvasia: { name: Monemvasia, what: "one of Venice's last two places in the Morea, given up by the peace of October 1540", basis: sourced }
+    nafplio: { name: Nafplio, what: "Nauplia, one of Venice's last two places in the Morea, given up by the peace of October 1540", basis: sourced }
+  unmarked:
+    Corfu: "the League's base, a route station; marked on the page before for the siege of 1537"
+    Actium: "beside the mouth of the gulf, where the fleet lay; Preveza marks it"
+    Parga: "the talks of 20 September, Merriman alone; a clause"
+    Yambol: "where the sultan heard of the victory; a clause"
+    Bay of Kotor: "Herceg Novi marks its mouth"
+    Nadin: "given up in Dalmatia by the peace; a clause"
+    Vrana: "given up in Dalmatia by the peace; a clause"
+    the Morea: "the region, named by the text"

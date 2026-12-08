@@ -1,0 +1,47 @@
+step: story
+task: audit-story
+status: pass
+round: .winslow/local/reviews/build-ottoman-suleyman-i-90811a22/audit-story-f7209041/review-3
+faults:
+  fixed: {texts 010: 1, texts 080: 1, images 020: 1, images 050: 1}   # 4 in all, over three rounds; none in round 3
+  sent_back: {}                                                       # 0: every producer has failures: []
+fixed:
+  - "texts 010, the-only-son: 'Süleyman is 25' (no claim) now reads '25 or 26': Emecen has him born 6 Nov 1494, Merriman (line 1612) gives twenty-six."
+  - "texts 080, djerba: 'has been Ottoman, governed ... by Turgut Reis' since 1551 put Turgut in Tripoli five years early (070.20, 070.22); now 'and the corsair Turgut Reis now governs it'."
+  - "round 2, images 020, mohacs: the caption of louis-ii-portrait had no date; it now reads 'painted by Hans Krell about 1522' (Commons file, c.1522)."
+  - "round 2, images 050, corfu-1537: the caption of hayreddin-portrait had no date; it now reads 'a sixteenth-century miniature by the Ottoman painter Nigâri' (Commons gives no year). check-images-80055d34 took the century out again in its round 2, since the Commons entry has an empty date. Round 3 leaves it out, so the two reviews do not undo each other; see unresolved."
+plan_faults:
+  - file: content/ottoman-suleyman-i/.plan/040-baghdad/map.yaml (the-two-iraqs)
+    wrong: "zones: [ottomans-1526, safavids-1520, georgia-1520, ramazan-1520, hafsids-1520]. The text ends with Baghdad and its country made a province and a new province at Erzurum, but these zones draw Iraq Safavid. They should be ottomans-1534, safavids-1534 and hafsids-1534, as on the next page, charles-at-tunis. My round-1 fix in .plans/pages040.mjs was undone, because the maps check holds a page's zones to this file. In round 2 I put it back, and the check failed maps 040 with 'lacks: the zones of map.yaml'. So I undid it again, and maps 040 passes. The plan has to change first; then the generator can follow it."
+    against: "040.22, 040.23; map-design.yaml, ottomans-1534 ('Baghdad and Arab Iraq with Şehrizor, and Erzurum')."
+  - file: content/ottoman-suleyman-i/.plan/rules.md (and decisions.md, the cloud ruling 050-gorjani)
+    wrong: "'Gorjani, October 1537'."
+    against: "Claim 050.12: the rout came at the end of November or in the first days of December 1537 (Zinkeisen 'es war Ende November'; Hammer, the Saturday after St Andrew's day). No source read dates it to October. The page corfu-1537 rightly follows the claim."
+  - file: content/ottoman-suleyman-i/story.yaml families (from .plan/map-design.yaml)
+    wrong: "Four pairs of families look alike, and the build warns on each: georgia and hafsids on the-two-iraqs; eastern-hungary and papacy on corfu-1537; ottomans-of-1520 and poland, and crimea and france, on the-empire-of-1566. These are the only build warnings beyond images that wait and overlaps with other stories."
+    against: "harita build: 'change a colour'."
+  - file: content/ottoman-suleyman-i/.plan/map-design.yaml
+    wrong: "No Ottoman stage holds Tunis without Baghdad, so the-admiral-from-algiers (to September 1534) draws Tunis Hafsid at the end of a text in which Hayreddin takes it. hafsids-1535 also runs 'to 1566', while shared/zones.yaml adds hafsids-1551 for the years after 1551. No page uses hafsids-1551, and the result is the same outline."
+    against: "040.8 (Tunis taken in August or September 1534)."
+  - file: content/ottoman-suleyman-i/.plan/map-design.yaml
+    wrong: "The design has no Portuguese zone in the Gulf. On hormuz, Hormuz and Muscat, which the text tells are Portuguese, show only their markers."
+    against: "070 claims on Hormuz held by the Portuguese since 1515."
+  - file: content/ottoman-suleyman-i/.plan/research/030.yaml
+    wrong: "No claim gives the losses at Vienna in 1529, so the card and the page vienna-the-gate give none."
+    against: "The fetched Wikipedia article, Siege of Vienna (1529), gives casualty figures with notes. They are unread for the claims."
+  - file: content/ottoman-suleyman-i/.plan/research/020.yaml
+    wrong: "020.8, Ismail's death of a fever at Tabriz on 23 May 1524, rests on Wikipedia alone (single), and the page pavia-and-tabriz tells the day and the place plainly. The story does not turn on it."
+    against: "Tahmasp_I.wiki only."
+unresolved:
+  - "The caption of hayreddin-nigari-miniature-b70d4e (corfu-1537) gives no date. Commons gives none, and check-images takes out a century inferred from the painter. The overseer may rule whether the painter's lifetime is enough to give one."
+  - "the-empire-of-1566 ends on Fodor's reading (080.87, single): the old sultan wins 'a single border fortress' and leaves his heirs the unfinished march on Vienna. It is told plainly, as a single claim may be. It is a historian's verdict, and the overseer may want it softened."
+  - "The strict build fails only because the store holds no upload of this story (latest.json, HTTP 404). With --no-store it passes. harita check prints ok. Because of this, marker images show as broken in the captures, since they are served from the store."
+  - "The caption of belgrade-fortress-confluence (Belgrade print) says only 'an old German print'. Neither Commons nor the image finder gives a year."
+notes:
+  - "Round 3 checked the zones' one change: knights-1551, spain-1520, portugal-1520 and habsburgs-1520 now take the book's outlines malta-1792, spain-1504, portugal-1481 and austria-1400 via shared/zones.yaml. Spain, Portugal and the Habsburg lands are the same outline as before (over 99.9% of the land in common, borders within 0.003 degrees). malta-1792 is a larger patch of sea round Malta than the old one, but at the zoom of djerba, the-siege-of-malta and the-empire-of-1566 it draws the same. harita check is ok; the build warnings are as in round 2."
+  - "content/ottoman-suleyman-i/pages/030-vienna/030-guns/text/en.md and .plan/reports/all-reader.yaml changed in the working tree during this audit, by another agent. I did not touch them."
+changed_files:
+  - content/ottoman-suleyman-i/pages/010-belgrade-and-rhodes/010-the-only-son/text/en.md
+  - content/ottoman-suleyman-i/pages/080-malta-and-szigetvar/010-djerba/text/en.md
+  - content/ottoman-suleyman-i/shared/images/louis-ii-hans-krell-af47fc/image.yaml
+  - content/ottoman-suleyman-i/shared/images/hayreddin-nigari-miniature-b70d4e/image.yaml

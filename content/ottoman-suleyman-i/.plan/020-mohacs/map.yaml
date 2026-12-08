@@ -1,0 +1,103 @@
+# The map of section 020, by page id. The Ottoman, Hungarian and Habsburg stages follow the pages map of
+# map-design.yaml: ottomans-1523, hungary-1521 and habsburgs-1520 to the eve of Mohács, then ottomans-1526,
+# hungary-1526 and habsburgs-1526 on two-kings.
+ibrahim-and-egypt:
+  bbox: [24.0, 28.5, 37.0, 42.5]
+  zones: [ottomans-1523, venice-1520, sharifate-1520]
+  markers:
+    istanbul-1523b: { name: Istanbul, what: "İbrahim made grand vizier, June 1523", basis: sourced }
+    cairo-1524: { name: Cairo, what: "Ahmed Pasha takes the title of sultan, January 1524", basis: sourced }
+  unmarked:
+    Syria: "İbrahim went to Egypt overland through Syria; no source read names a station of his road, so no route is drawn."
+    Beni Bakr: "the tribe that took and beheaded Ahmed Pasha; no source places it."
+
+pavia-and-tabriz:
+  bbox: [-10.0, 33.0, 50.0, 50.5]
+  zones: [ottomans-1523, safavids-1520, hungary-1521, habsburgs-1520, venice-1520, papal-states-1520, france-1520, spain-1520, portugal-1520, poland-1520, moldavia-1520, wallachia-1520, georgia-1520, sharifate-1520]
+  markers:
+    tabriz-1524: { name: Tabriz, what: "Shah Ismail dies; Tahmasp, ten, succeeds, May 1524", basis: sourced }
+    pavia-1525: { name: Pavia, what: "Francis I taken by Charles V's army, February 1525", basis: sourced }
+    madrid-1525: { name: Madrid, what: "Francis I held prisoner, 1525 to March 1526", basis: sourced }
+    istanbul-1526: { name: Istanbul, what: "Süleyman answers Francis I, early 1526", basis: sourced }
+  unmarked:
+    Bosnia: "the first French mission was murdered in Bosnia; no place is given."
+    Georgia: "Ismail fell ill on a hunt in Georgia; the zone shows it, and no place is given."
+
+up-the-danube:
+  bbox: [17.5, 40.3, 30.0, 47.8]
+  zones: [ottomans-1523, hungary-1521, habsburgs-1520, venice-1520, wallachia-1520, moldavia-1520, poland-1520]
+  routes:
+    - id: suleyman-1526-march
+      family: ottomans
+      stations: [Istanbul, Edirne, Plovdiv, Kruševac, Belgrade, Petrovaradin, Ilok, Osijek]
+      passage: "Emecen, Mohaç Muharebesi, the march of 1526; Merriman, Suleiman the Magnificent, ch. IV, pp. 84-89; Kemalpaşazade, Histoire de la campagne de Mohacz, the vanguard"
+      basis: reconstruction
+      why: "Each station is sourced: Edirne, Plovdiv and the Kruševac road in place of Smederevo (Emecen, 020.16), Belgrade and its Sava bridge (Merriman), Petrovaradin, Ilok and Osijek (020.19 to 020.21). The line between Plovdiv and Kruševac is drawn by Sofia and Niš, the road those stations imply, which no source read names; from Belgrade it follows the right bank of the Danube."
+    - id: louis-1526-march
+      family: hungary
+      stations: [Buda, Paks, Tolna]
+      passage: "Brodarics, De conflictu, the king's march from Buda by Érd, Ercsi and Pentele (file lines 1236-1245), then by Paks to Tolna (file lines 1355-1370); Emecen, Mohaç Muharebesi, the paragraph on Louis II and Tomori (file line 85)"
+      basis: sourced
+      why: "Brodarics has the king go down the bank of the Danube to Paks, stay two days and reach Tolna."
+  markers:
+    istanbul-1526b: { name: Istanbul, what: "The sultan sets out for Hungary, 23 April 1526", basis: sourced }
+    belgrade-1526: { name: Belgrade, what: "The army crosses the Sava on a ready bridge, July 1526", basis: sourced }
+    petrovaradin-1526: { name: Petrovaradin, what: "Taken by İbrahim, citadel stormed 27 July 1526", basis: sourced }
+    ilok-1526: { name: Ilok, what: "Falls to the sultan, 8 August 1526", basis: sourced }
+    osijek-1526: { name: Osijek, what: "Drava bridged; army over by 21 August 1526", basis: sourced }
+    tolna-1526: { name: Tolna, what: "Louis II gathers his army, summer 1526", basis: sourced }
+  unmarked:
+    Edirne: "a station of the march, on the route."
+    Plovdiv: "a station of the march, where İbrahim's vanguard went ahead; on the route."
+    Kruševac: "the road the army took in place of Smederevo; on the route."
+    Paks: "a halt of the king's march; on the route."
+    Drava: "the river is on the map; Osijek marks the crossing."
+
+mohacs:
+  bbox: [18.25, 45.45, 19.25, 46.5]
+  zones: [ottomans-1523, hungary-1521]
+  routes:
+    - id: suleyman-1526-to-mohacs
+      family: ottomans
+      stations: [Osijek, the plain south of Mohács]
+      passage: "Emecen, Mohaç Muharebesi, the crossing of the Drava and the approach; Merriman, Suleiman the Magnificent, ch. IV, pp. 87-91"
+      basis: reconstruction
+      why: "The army crossed the Drava at Osijek by 21 August (020.21) and came onto the heights south of the plain on 29 August (020.39). Emecen names one halt, the camp at Baranyavár on 27 August (file line 86), which names.yaml does not hold and no other source places, so it is no station; the line runs north from Osijek along the right bank of the Danube to the hills at the south end of the plain, and stops there; it crosses the marsh that Kemalpaşazade puts between the plain and the Drava (Courteille, p. 86, file line 3734)."
+    - id: louis-1526-to-mohacs
+      family: hungary
+      stations: [Tolna, Mohács, the plain south of Mohács]
+      passage: "Brodarics, De conflictu, the move from Tolna to Mohács and the place of the camp (file lines 1410-1420 and 1570-1630); Emecen, Mohaç Muharebesi (file line 85)"
+      basis: sourced
+      why: "The king moved from Tolna to the plain of Mohács in mid-August (020.23) and drew up about a Hungarian mile south of the town and half a mile from the Danube (020.25)."
+  markers:
+    mohacs-1526: { name: Mohács, what: "Louis II's army camps south of the town, August 1526", basis: sourced }
+  unmarked:
+    Osijek: "the start of the Ottoman route; marked on up-the-danube."
+    Tolna: "the start of the Hungarian route; marked on up-the-danube."
+    Földvár: "the village by the Ottoman guns; its place is disputed and it belongs to the phase pages."
+    Csele: "the stream where Louis drowned; the flight belongs to the last phase page, and the card page shows nothing of how the battle ends."
+    Danube: "the river on the map bounds the plain on the east."
+
+two-kings:
+  bbox: [16.0, 36.5, 36.0, 50.0]
+  zones: [ottomans-1526, hungary-1526, habsburgs-1526, venice-1520, poland-1520, wallachia-1520, moldavia-1520, safavids-1520]
+  routes:
+    - id: suleyman-1526-return
+      family: ottomans
+      stations: [Mohács, Buda, Pest, Petrovaradin]
+      passage: "Merriman, Suleiman the Magnificent, ch. IV, pp. 93-96; Emecen, Mohaç Muharebesi; Wikipedia, Battle of Mohács, Aftermath"
+      basis: sourced
+      why: "From Mohács to Buda, entered on 10 or 11 September (020.51); over the bridge of boats to Pest; from Pest on 25 September down the left bank of the Danube to Petrovaradin, where the sultan recrossed (020.52; Merriman p. 96)."
+  markers:
+    buda-1526: { name: Buda, what: "Entered by the sultan, September 1526, then burned", basis: sourced }
+    szekesfehervar-1526: { name: Székesfehérvár, what: "Zápolya elected and crowned king, November 1526", basis: sourced }
+    pozsony-1526: { name: Pozsony, what: "Ferdinand elected king of Hungary, 17 December 1526", basis: sourced }
+    tokaj-1527: { name: Tokaj, what: "Zápolya beaten at Tarcal nearby, September 1527", basis: sourced }
+    karaman-1527: { name: Karaman, what: "Kalenderoğlu's rising crushed by İbrahim, June 1527", basis: reconstruction, why: "Hammer and Emecen give the rising in the province of Karaman, with no town; the marker stands on the town of Karaman, which named the province." }
+    istanbul-1528: { name: Istanbul, what: "Süleyman recognizes Zápolya as king, February 1528", basis: sourced }
+  unmarked:
+    Pest: "on the route; the bridge of boats from Buda."
+    Tarcal: "the field of September 1527, a few kilometres from Tokaj, told in Tokaj's note."
+    Seňa: "Zápolya's second defeat, March 1528, at Szina in the north-east; a line of the text."
+    Poland: "where Zápolya took refuge in 1528; no place in Poland is given, and the zone shows the kingdom."
+    Transylvania: "where Zápolya fled after Tarcal; inside the Hungarian zone."

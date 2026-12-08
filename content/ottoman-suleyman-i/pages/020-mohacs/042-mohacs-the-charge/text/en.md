@@ -1,0 +1,7 @@
+The Hungarian first line charges. The horse of [Batthyány and Tahy](@mohacs-the-charge-batthyany) on the right and of [Perényi](@mohacs-the-charge-perenyi) and [Tomori](@mohacs-the-charge-perenyi) on the left ride at the Ottoman front, and it gives way. By one account the Rumelian troops open their ranks before the heavy horse, as Bali Bey has advised, and re-form on both its flanks to take it from the side. Whether the Ottoman front yields to the weight of the charge or draws back on purpose, to lure the Hungarians onto the guns, is disputed.
+
+[András Báthory](@mohacs-the-charge-louis) rides up to the king crying that the enemy is in flight and the victory is theirs. The king's line moves forward over the ground of the first clash. By one account [Louis II](@mohacs-the-charge-louis) has formed his horse into three bodies: he sends the right against the akıncı to the west and leads the centre himself against the standard of [İbrahim Pasha](@mohacs-the-charge-ibrahim).
+
+Out on the Hungarian right, the akıncı of [Bali Bey and Hüsrev Bey](@mohacs-the-charge-bali-bey) still wait in the valley, and [Ráskay](@mohacs-the-charge-raskay) and his horse are riding toward them. The Hungarian infantry and its guns stay where they stood in the morning.
+
+The charge carries the Hungarian horse through the gap in the Rumelian front and on toward the foot of the hill. There the chained guns and, behind them, the Janissary musketeers stand like a wall in its path, while the Rumelians close in on either side.

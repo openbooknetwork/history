@@ -1,0 +1,133 @@
+id: malta-1565
+name: Siege of Malta
+date: "18 May – 12 September 1565"
+sources:
+  - file: .references/archive.org-download-historyofreiphil02presuoft-historyofreiphil02presuoft-djvu.txt.txt
+    gives: "Prescott, vol. II, Book IV ch. III-IV: the batteries on Mount Sciberras, the fleet in Marsamxett, the boat assault and Hasan's land attack on Senglea, the relief at Mellieħa and Mdina, the leaving by Marsamxett and St Paul's Bay"
+    claims: ["080.27", "080.28", "080.29", "080.30", "080.31", "080.32", "080.33", "080.34", "080.37", "080.38", "080.39", "080.40", "080.41", "080.42"]
+  - file: .references/islamansiklopedisi.org.tr-malta.txt
+    gives: "Tuncel and Bostan, TDV 'Malta': the landing at Marsaxlokk, the fleet into Marsamxett, Hasan's 25 galleys, the assaults of 7 and 20 August, the relief in the west, the raising of the siege and the last fight by St Paul's"
+    claims: ["080.24", "080.25", "080.27", "080.31", "080.33", "080.36", "080.38", "080.39", "080.40", "080.41", "080.42"]
+  - file: .references/um.edu.mt-library-oar-bitstream-123456789-25143-1-The-20Siege-20of-20Malta-2C-201565-2C-20Revisited.txt
+    gives: "Mallia-Milanes: the forces, the arrival, the fall of St Elmo, Fort St Michael and the post of Castile as the next targets, the relief of 7 September"
+    claims: ["080.25", "080.26", "080.27", "080.31", "080.33", "080.38"]
+  - file: .references/archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+    gives: "Merriman, ch. XII: the command, the forces, St Elmo on the tip of Mount Sciberras, the relief of 9,600 in the west, the breaking of camp and the losses"
+    claims: ["080.21", "080.24", "080.25", "080.26", "080.28", "080.37", "080.39", "080.41", "080.42"]
+  - file: .references/archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+    gives: "Lane-Poole: the fleet, the three columns against Fort St Michael on 15 July and their repulse"
+    claims: ["080.24", "080.34"]
+  - file: .references/archive.org-download-seawolvesofmedit00curruoft-seawolvesofmedit00curruoft-djvu.txt.txt
+    gives: "Currey: Turgut's four guns on the point across Marsamxett, firing on the flank of St Elmo; the losses"
+    claims: ["080.29", "080.42"]
+  - file: .references/archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+    gives: "Zinkeisen: Turgut's coming at the start of June, Hasan's 4,000 fresh troops from Algiers"
+    claims: ["080.30", "080.33"]
+  - file: .wikipedia/Great_Siege_of_Malta.wiki
+    gives: "the camp at Marsa, the resupply of St Elmo from across the harbour, the fleet's figures, Robles' small relief into Birgu, the assault of 7 August, the landing at St Paul's Bay, the retreat of 13 September"
+    claims: ["080.22", "080.24", "080.25", "080.27", "080.28", "080.29", "080.30", "080.32", "080.35", "080.36", "080.37", "080.38", "080.39", "080.41", "080.42"]
+  - file: .wikipedia/Fort_St._Elmo.wiki
+    gives: "the guns on Mount Sciberras above the fort and the batteries on the north arm of Marsamxett"
+    claims: ["080.29"]
+ground:
+  field: >-
+    The north-east coast of Malta about the Grand Harbour. Mount Sciberras, a high tongue of land, runs north-east
+    between the Grand Harbour and Marsamxett, and Fort St Elmo stands on its tip (080.28). Across Marsamxett lies
+    the point later called Tigné (080.29). On the far side of the Grand Harbour two walled peninsulas reach out into
+    it: Birgu with Fort St Angelo and the post of Castile on its land front, and Senglea with Fort St Michael at its
+    landward end (080.33). The Ottoman camp is at Marsa, at the head of the Grand Harbour, and the fleet first lies
+    in Marsaxlokk bay in the south-east, about 10 km off (080.27). Inland to the west stands Mdina, and on the
+    north-west coast St Paul's Bay and Mellieħa bay (080.38, 080.41). The ground tool finds no river or lake in a
+    box around the island (14.38-14.60 E, 35.82-35.97 N), only the island itself: the water drawn is the sea and its
+    harbours, which the map's coast gives.
+  facing: >-
+    A siege, not a line. Against St Elmo the Ottoman guns face north-east down Mount Sciberras and, from Tigné,
+    south-east across Marsamxett onto the fort's flank (080.29). Against Birgu and Senglea the Ottoman lines face
+    north-west onto their land fronts from the heights behind, and the boats attack Senglea across the harbour from
+    the Sciberras and Marsa shore (080.34). In September the relief faces east from Mdina against the Ottoman army
+    coming from the harbour (080.41).
+  front: unknown
+  basis: sourced
+sides:                         # the knights from St Elmo round to Senglea; the relief from Birgu to the north-west coast; the Ottomans from Tigné round to Marsaxlokk
+  - name: Knights of Malta
+    family: knights
+    units:
+      - { id: st-elmo-garrison, type: garrison, strength: "unknown; over 1,500 fell there (Wikipedia), 123 of them knights (Prescott)", claim: "080.32" }
+      - { id: birgu-garrison, type: garrison, commander: Jean de la Valette, strength: unknown, claim: "080.33" }
+      - { id: senglea-garrison, type: garrison, strength: unknown, claim: "080.33" }
+  - name: Relief from Sicily
+    family: spain
+    units:
+      - { id: robles-relief, type: infantry, commander: Melchor de Robles, strength: "about 600 (Wikipedia)", claim: "080.35" }
+      - { id: great-relief, type: infantry, commander: García de Toledo, strength: "8,000 (Bostan, Wikipedia), 9,600 (Merriman) or 11,000 on 28 galleys (Prescott)", claim: "080.39" }
+  - name: Ottoman Empire
+    family: ottomans
+    units:
+      - { id: tigne-battery, type: artillery, commander: Turgut Reis, strength: "four guns (Currey)", claim: "080.29" }
+      - { id: sciberras-batteries, type: artillery, strength: unknown, claim: "080.29" }
+      - { id: ottoman-fleet, type: fleet, commander: Piyale Pasha, strength: "about 240 ships (Bostan), 193 with 131 galleys (Bosio), nearly 200 (Merriman), 180 (Lane-Poole)", claim: "080.24" }
+      - { id: turgut-galleys, type: fleet, commander: Turgut Reis, strength: unknown, claim: "080.30" }
+      - { id: assault-boats, type: infantry in boats, strength: unknown, claim: "080.34" }
+      - { id: ottoman-army, type: infantry, commander: Mustafa Pasha, strength: "about 30,000 (Bosio, Prescott, Merriman), 6,000 of them Janissaries (Prescott); about 35,000 (Bostan); 23,000 to 25,000 landed (Mallia-Milanes)", claim: "080.25" }
+      - { id: algiers-force, type: infantry, commander: Hasan Pasha, strength: "25 galleys (Bostan); 4,000 fresh troops (Zinkeisen)", claim: "080.33" }
+phases:
+  - page: malta-st-elmo
+    title: "St Elmo"
+    opens: >-
+      24 May 1565. The Ottoman army has landed and camps at Marsa, at the head of the Grand Harbour, and the fleet
+      lies in Marsaxlokk bay (080.27). The council has chosen to begin with Fort St Elmo, on the tip of Mount
+      Sciberras, to win Marsamxett for the fleet (080.28). The knights hold St Elmo, Birgu with Fort St Angelo and
+      Senglea with Fort St Michael (080.22); La Valette is in Birgu, across the harbour from St Elmo (080.29).
+    moves:
+      - { unit: ottoman-army, does: "marches from the camp at Marsa up Mount Sciberras and opens its trenches before St Elmo, 24 May", basis: sourced, claim: "080.29" }
+      - { unit: sciberras-batteries, does: "fire on St Elmo from the high ground of Mount Sciberras above the fort, from 24-27 May", basis: sourced, claim: "080.29" }
+      - { unit: turgut-galleys, does: "come in to Malta early in June and join the fleet", basis: sourced, claim: "080.30" }
+      - { unit: tigne-battery, does: "is raised on the point across Marsamxett and fires on the flank of St Elmo", basis: sourced, claim: "080.29" }
+      - { unit: birgu-garrison, does: "sends men and supplies by boat across the Grand Harbour into St Elmo and takes off the wounded", basis: sourced, claim: "080.29" }
+      - { unit: ottoman-army, does: "storms St Elmo and takes it on 23 June; its defenders are killed but for a few", basis: sourced, claim: "080.31" }
+      - { unit: ottoman-fleet, does: "rounds the point of St Elmo from the open sea into Marsamxett", basis: sourced, claim: "080.31" }
+    decides: >-
+      St Elmo falls on 23 June after about a month, at a cost of 8,000 men by Prescott or at least 6,000 by
+      Wikipedia (080.32), and the fleet wins Marsamxett (080.31). Turgut Reis, struck by a stone splinter on 18 June,
+      dies the day the fort falls (080.30). The siege turns on Birgu and Senglea.
+  - page: malta-birgu-and-senglea
+    title: "Birgu and Senglea"
+    opens: >-
+      Late June 1565. The fleet lies in Marsamxett (080.31). The Ottoman army has turned from St Elmo onto the two
+      peninsulas across the harbour: Fort St Michael on Senglea and the post of Castile in Birgu are its targets
+      (080.33). The Ottoman lines stand on the heights behind the land fronts of Birgu and Senglea, with the guns
+      kept on Mount Sciberras (reconstruction, below). La Valette holds Birgu and Fort St Angelo, and Senglea holds
+      Fort St Michael (080.22, 080.33).
+    moves:
+      - { unit: ottoman-army, does: "takes up its lines on the heights behind the land fronts of Birgu and Senglea, from the head of the harbour round to the east of Birgu", basis: reconstruction, why: "the ground: 080.33 makes the land fronts of Birgu and Senglea the targets and 080.34 has Hasan attack by land, and the peninsulas can be reached by land only from the heights behind them; Prescott's trenches from Mount Coradin to Mount St Salvador have no claim" }
+      - { unit: robles-relief, does: "slips into Birgu early in July", basis: sourced, claim: "080.35" }
+      - { unit: algiers-force, does: "comes in with fresh troops and goes into the lines before Senglea", basis: sourced, claim: "080.33" }
+      - { unit: assault-boats, does: "put off from the opposite shore across the Grand Harbour against Senglea, 15 July, and are beaten off", basis: sourced, claim: "080.34" }
+      - { unit: algiers-force, does: "attacks Fort St Michael from the land side at the same hour, and is beaten off with heavy loss", basis: sourced, claim: "080.34" }
+      - { unit: ottoman-army, does: "assaults Birgu and Fort St Michael on 7 August and again about 20 August, and fails", basis: sourced, claim: "080.36" }
+    decides: >-
+      Birgu and Senglea hold through July and August: the great assaults of 15 July, 7 August and about 20 August
+      are beaten off (080.34, 080.36). Birgu is left all but razed (080.42).
+  - page: malta-the-relief
+    title: "The relief and the leaving"
+    opens: >-
+      6 September 1565. The Ottoman army is still in its lines before Birgu and Senglea (080.36, 080.40) and the
+      fleet lies in Marsamxett (080.31). The knights hold Birgu and Senglea. García de Toledo's relief is at sea off
+      the north-west of the island (080.37, 080.38).
+    moves:
+      - { unit: great-relief, does: "lands on the north-west coast on 6-7 September, in Mellieħa bay by Prescott or St Paul's Bay by Wikipedia, and marches inland to Mdina", basis: sourced, claim: "080.38" }
+      - { unit: ottoman-army, does: "raises the siege on 8 September: the guns are taken off by night, and the army embarks and moves round to Marsamxett", basis: sourced, claim: "080.40" }
+      - { unit: ottoman-army, does: "lands again and marches inland against the relief", basis: sourced, claim: "080.41" }
+      - { unit: great-relief, does: "routs the Ottoman army near Mdina and drives it north to St Paul's Bay", basis: sourced, claim: "080.41" }
+      - { unit: ottoman-fleet, does: "lies at anchor in St Paul's Bay, takes the routed army off under fire, and leaves Malta on 11-13 September", basis: sourced, claim: "080.41" }
+    decides: >-
+      The siege is raised on 8 September, the feast of the Nativity of the Virgin (080.40), and the Ottoman army,
+      routed near Mdina, leaves Malta by 13 September (080.41). The Ottoman dead are put at 20,000 to 35,000 by the
+      authors (080.42).
+card:
+  site: the Grand Harbour of Malta
+  sides:
+    - { name: Knights of Malta, family: knights, commanders: [Jean de la Valette], strength: "500 knights and some 8,000 men (Mallia-Milanes); 8,500 (Merriman); about 9,000 with 700 knights (Prescott)", casualties: "At St Elmo over 1,500 (Wikipedia), 123 of them knights (Prescott)" }
+    - { name: Relief from Sicily, family: spain, commanders: [García de Toledo, Melchor de Robles], strength: "About 600 in July (Wikipedia); in September 8,000 (Bostan, Wikipedia), 9,600 (Merriman) or 11,000 on 28 galleys (Prescott)" }
+    - { name: Ottoman Empire, family: ottomans, commanders: [Mustafa Pasha, Piyale Pasha, Turgut Reis, Hasan Pasha], strength: "Ships: about 240 (Bostan), 193 with 131 galleys (Bosio), nearly 200 (Merriman), 180 (Lane-Poole); men: about 30,000 (Bosio, Prescott, Merriman), 6,000 of them Janissaries (Prescott), about 35,000 (Bostan), 23,000 to 25,000 landed (Mallia-Milanes)", casualties: "About 20,000 (Bostan, Merriman), 25,000 (several in Wikipedia), 30,000 (Bosio, Prescott, Currey) or 35,000 (Balbi); at St Elmo 8,000 (Prescott) or at least 6,000 (Wikipedia)" }
+  outcome: "Victory of the knights and the relief; St Elmo falls on 23 June, Birgu and Senglea hold, and the Ottomans raise the siege on 8 September and leave by 13 September"

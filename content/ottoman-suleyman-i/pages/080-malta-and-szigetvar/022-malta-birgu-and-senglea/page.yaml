@@ -1,0 +1,45 @@
+# Written by content/ottoman-suleyman-i/.plans/malta-1565.mjs. Change it there and run it again.
+title: "Birgu and Senglea"
+date: "June – August 1565"
+when: 1565-07-15
+zones: []
+routes: []
+sources:
+  - "Mallia-Milanes, Victor. 'The Siege of Malta, 1565, Revisited.'"
+  - "Tuncel, Metin, and İdris Bostan. 'Malta.' TDV İslâm Ansiklopedisi."
+  - "Prescott, William H. History of the Reign of Philip the Second, King of Spain. Vol. II. Boston, 1856."
+  - "Lane-Poole, Stanley. The Story of the Barbary Corsairs. London, 1890."
+  - "Zinkeisen, Johann Wilhelm. Geschichte des osmanischen Reiches in Europa. Vol. 2. Gotha, 1854."
+  - "Merriman, Roger Bigelow. Suleiman the Magnificent, 1520–1566. Cambridge, Mass., 1944."
+  - "Wikipedia, 'Great Siege of Malta'."
+bbox: [14.47625, 35.86156, 14.54213, 35.91529]
+emblem:
+  kind: battle-plan
+  land:
+    - {area: [[14.5208, 35.90212], [14.51962, 35.90333], [14.51805, 35.90423], [14.51625, 35.90442], [14.51107, 35.90033], [14.51601, 35.8963], [14.52103, 35.90052]]}
+    - {area: [[14.51727, 35.90781], [14.51225, 35.91075], [14.50762, 35.90826], [14.50715, 35.90288], [14.51225, 35.90448]]}
+    - {area: [[14.52668, 35.90013], [14.53021, 35.89725], [14.52683, 35.8945], [14.52331, 35.89738]]}
+  water:
+    - {area: [[14.52182, 35.90205], [14.52076, 35.90074], [14.51609, 35.89687], [14.51154, 35.8929], [14.50574, 35.8874], [14.50017, 35.88171], [14.49554, 35.87653], [14.49453, 35.87455], [14.49641, 35.87391], [14.50182, 35.87781], [14.50833, 35.88273], [14.51366, 35.88734], [14.51429, 35.88734], [14.51711, 35.88516], [14.51813, 35.88574], [14.51621, 35.88776], [14.51476, 35.88913], [14.51499, 35.89009], [14.51621, 35.89044], [14.51797, 35.88919], [14.52068, 35.88718], [14.52158, 35.88772], [14.51938, 35.88971], [14.51758, 35.89143], [14.51766, 35.89239], [14.51891, 35.89329], [14.52013, 35.89287], [14.5226, 35.89105], [14.5244, 35.88983], [14.52527, 35.89041], [14.52252, 35.8929], [14.52182, 35.89412], [14.52378, 35.89572], [14.52629, 35.89751], [14.5273, 35.8986], [14.5277, 35.89969]], id: grand-harbour, name: The Grand Harbour}
+    - {area: [[14.51899, 35.90704], [14.51707, 35.90452], [14.51182, 35.90036], [14.50774, 35.89729], [14.50276, 35.89495], [14.49751, 35.89348], [14.49507, 35.89418], [14.49311, 35.89642], [14.49429, 35.89738], [14.49743, 35.89674], [14.50064, 35.89796], [14.50511, 35.90071], [14.50927, 35.90372], [14.51295, 35.90583], [14.51515, 35.90723], [14.5164, 35.90787], [14.51829, 35.90839]], id: marsamxett, name: Marsamxett}
+  units:
+    - {side: knights, type: fort, at: [14.5208, 35.89009], width: 260, depth: 260, facing: 135, id: birgu-garrison, name: 'Birgu and Fort St Angelo, held by La Valette; the post of Castile on the land front'}
+    - {side: knights, type: fort, at: [14.51754, 35.88808], width: 190, depth: 190, facing: 135, id: senglea-garrison, name: 'Senglea, with Fort St Michael at its landward end'}
+    - {side: spain, type: infantry, at: [14.51884, 35.89182], width: 160, depth: 140, facing: 135, id: robles-relief, name: 'Melchor de Robles with some 600 men from Sicily, in Birgu early in July'}
+    - {side: ottomans, type: infantry, at: [14.52723, 35.88651], width: 650, depth: 200, facing: 315, id: ottoman-army, name: 'The Ottoman army under Mustafa Pasha, before Birgu'}
+    - {side: ottomans, type: infantry, at: [14.52331, 35.88395], width: 230, depth: 180, facing: 315, id: ottoman-army, name: 'The Ottoman army under Mustafa Pasha, before Fort St Michael'}
+    - {side: ottomans, type: infantry, at: [14.51821, 35.88171], width: 420, depth: 180, facing: 295, id: algiers-force, name: 'Hasan Pasha of Algiers with 25 galleys (Bostan) and 4,000 fresh troops (Zinkeisen), before Senglea'}
+    - {side: ottomans, type: ships, at: [14.50895, 35.8867], width: 300, depth: 150, facing: 115, id: assault-boats, name: The boats full of troops that cross the harbour against Senglea on 15 July}
+    - {side: ottomans, type: artillery, at: [14.50919, 35.89354], width: 400, depth: 150, facing: 135, id: sciberras-batteries, name: The Ottoman guns on Mount Sciberras}
+    - {side: ottomans, type: ships, at: [14.50903, 35.90071], width: 650, depth: 140, facing: 45, id: ottoman-fleet, name: The Ottoman fleet under Piyale Pasha in Marsamxett, rows: 2}
+  arrows:
+    - {side: spain, path: [[14.53232, 35.88875], [14.52762, 35.88939], [14.52095, 35.89163], [14.51954, 35.89175]], width: 60, id: robles-in, name: Robles’ men slip into Birgu early in July}
+    - {side: ottomans, path: [[14.50566, 35.88619], [14.51076, 35.88715], [14.51476, 35.88824]], width: 80, id: boats-assault, name: 'The boats put off from the opposite shore against Senglea on 15 July, and are beaten off'}
+    - {side: ottomans, path: [[14.51766, 35.8828], [14.51758, 35.88478], [14.51766, 35.88664]], width: 90, id: hasan-assault, name: 'Hasan attacks Fort St Michael from the land side on 15 July, and is beaten off'}
+    - {side: ottomans, path: [[14.52629, 35.88728], [14.52401, 35.88836], [14.52221, 35.88919]], width: 90, id: august-assaults, name: The assaults of 7 August and about 20 August on Birgu fail}
+    - {side: ottomans, path: [[14.52244, 35.88465], [14.52033, 35.886], [14.51856, 35.88724]], width: 70, id: august-assaults, name: The assaults of 7 August and about 20 August on Fort St Michael fail}
+  clashes:
+    - {at: [14.51523, 35.88824], size: 110}
+    - {at: [14.51782, 35.88689], size: 110}
+    - {at: [14.52205, 35.88919], size: 110}
+markers: [malta-birgu-and-senglea-la-valette, malta-birgu-and-senglea-robles, malta-birgu-and-senglea-hasan, malta-birgu-and-senglea-mustafa, fort-st-elmo, birgu]

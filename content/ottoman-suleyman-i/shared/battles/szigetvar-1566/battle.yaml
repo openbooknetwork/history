@@ -1,0 +1,21 @@
+lnglat: [17.806, 46.050]
+name: "Siege of Szigetvár"
+date: "August – 7 September 1566"
+result: "Ottoman victory; the castle taken on 7 September (8 September by Istvánffy), hours after the sultan's death"
+source: https://en.wikipedia.org/wiki/Siege_of_Szigetvár
+images: [szigetvar-1566-siege-print]
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  royal-hungary: { color: "#2d6a1f", color_dark: "#6fb352" }
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Süleyman", "Sokollu Mehmed Pasha"]
+    strength: "50,000 (Varga, Vatin); probably not less than 200,000 (Merriman)"
+    casualties: "About 20,000 to 30,000 (Varga, Guldescu)"
+  - name: "Zrinski's garrison"
+    color: royal-hungary
+    commanders: ["Nikola Zrinski"]
+    strength: "About 2,300 soldiers with 2,000 civilians (Varga, Kelenik); 2,500 (Merriman)"
+    casualties: "Almost all killed (Wikipedia)"

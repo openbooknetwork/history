@@ -1,0 +1,20 @@
+lnglat: [3.06, 36.775]
+name: "Algiers expedition"
+date: "23 October – 2 November 1541"
+result: "Ottoman victory; Charles V's expedition wrecked by a storm and withdrawn, and Algiers kept for the sultan"
+source: https://en.wikipedia.org/wiki/Algiers_expedition_(1541)
+images: [algiers-1541-expedition]
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  spain: { color: "#b7950b", color_dark: "#e5c44a" }
+sides:
+  - name: "Ottoman Algiers"
+    color: ottomans
+    commanders: ["Hasan Agha"]
+    strength: "Lane-Poole: 800 Turks and perhaps 5,000 Arabs and Moors"
+  - name: "Charles V"
+    color: spain
+    commanders: ["Charles V", "Andrea Doria", "Duke of Alba"]
+    strength: "Lane-Poole: 24,000 soldiers on over 500 sail; Katib Çelebi: 50,000"
+    casualties: "Lane-Poole: 8,000 men, 300 officers and 150 ships"

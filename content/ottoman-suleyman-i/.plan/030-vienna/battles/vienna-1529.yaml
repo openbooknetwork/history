@@ -1,0 +1,153 @@
+id: vienna-1529
+name: Siege of Vienna
+date: "27 September – 15 October 1529"
+sources:
+  - file: .references/archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+    gives: >-
+      Hammer, Geschichte des osmanischen Reiches, vol. 2 (1834), book 26: the sultan's tent at Simmering, the seven
+      Ottoman camps round the city with the janissaries, Behram, the grand vizier, the guns, the begs of Bosnia and
+      Serbia, the Rumelians and the pasha of Mostar, Kasım's nassads, the seven posts on the wall facing them, the
+      garrison's count, the sorties of 28 September and of early October, the fire on the Carinthian tower, the
+      council of 12 October, the last assault and Salm's wound
+    claims: ["030.13", "030.14", "030.15", "030.19", "030.20", "030.21", "030.22", "030.23", "030.24", "030.25",
+      "030.26", "030.27", "030.50"]
+  - file: .references/archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+    gives: >-
+      Hammer, Wiens erste aufgehobene türkische Belagerung (1829), after Peter Stern, Peßel and the sultan's diary:
+      the ring of 26 September, Kasım with the martolos up to Nussdorf, the mines of 9 October to right and left of
+      the Carinthian gate, the breach by Reischach's bastion, Salm and Katzianer in the breach, the assault of 14
+      October on Reischach's post and Salm's, the burning of the camp, the sultan's leaving on the 16th
+    claims: ["030.9", "030.11", "030.13", "030.18", "030.21", "030.25", "030.27", "030.28", "030.50"]
+  - file: .references/archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+    gives: >-
+      Merriman, Suleiman the Magnificent, ch. on Vienna: the light guns only, the city between the Danube canal and
+      the Wiener-Bach, the Carinthian gate as the place of attack, mines and countermines, the council of 12
+      October, the last assault of 14 October and the retreat of the 15th, the figures of each side
+    claims: ["030.9", "030.10", "030.11", "030.13", "030.14", "030.15", "030.18", "030.24", "030.25", "030.26",
+      "030.27"]
+  - file: .references/archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+    gives: >-
+      Zinkeisen, Geschichte des osmanischen Reiches, vol. 2, who follows Hammer (1829) for Vienna: the tent at
+      Simmering, the prisoners' count of the garrison, the 300 guns, the reward of 1,000 aspers a man, the sultan's
+      leaving on 16 October
+    claims: ["030.9", "030.13", "030.14", "030.15", "030.18", "030.19", "030.27"]
+  - file: .references/islamansiklopedisi.org.tr-viyana.txt
+    gives: "Beydilli, TDV entry Viyana: the army before the city from 22 September, no siege train, the end by 18 October"
+    claims: ["030.9", "030.10", "030.18"]
+  - file: .wikipedia/Siege_of_Vienna_(1529).wiki
+    gives: "the dates of the siege, the commanders, the modern estimates of each side, the sortie of 6 October, the council of 12 October and the last assault"
+    claims: ["030.9", "030.11", "030.13", "030.14", "030.18", "030.19", "030.23", "030.26", "030.27", "030.28"]
+ground:
+  field: >-
+    The walled city of Vienna, not much more than the Ringstraße holds today, and the open ground round it. On the
+    north-east the city rests on the southern arm of the Danube, the Danube canal of today, and on the south-east
+    on the little Wien river (the Wiener-Bach); the Carinthian gate stands on the south side, west of the Wien
+    river (030.24). The Ottoman camps stand on the land side from Simmering and the Schwechat in the south-east,
+    by St Marx and the Landstraße, over to the Wienerberg in the south, before the Burgtor in the west and the
+    Schottentor in the north-west, and out towards Döbling (030.19, 030.20); the boats hold the Danube up to
+    Nussdorf in the north (030.21). The wall is split inside into seven posts from the Red Tower on the canal round
+    by the Stubentor, the Carinthian gate, the Augustinian monastery, the Burg, the Burgtor, the Schottentor and
+    the Werder back to the Red Tower (030.22). The second phase is drawn close, on the south wall between the
+    Stubentor and the Burg, with the Carinthian gate and the breach at its middle (030.24, 030.25). Water: the
+    ground tool on the box 16.30,48.15,16.47,48.26 finds the Danube alone in Natural Earth (9.6 km in the box), and
+    its shape is in battles/vienna-1529-ground.geojson; it is the main stream, and the canal arm that the city
+    rests on is not in it. The run with --osm, for the Wien river and the canal, got no answer from any Overpass
+    server (twice), so no shape of the Wien or the canal is written: the implementor draws them from the run of
+    the tool once it answers, or leaves them out.
+  facing: >-
+    The Ottoman camps face the city from the south-east, the south and the west, the grand vizier's camp turned
+    straight on the Stubentor with the sultan behind it (030.20, 030.22); the boats face the city from the river
+    (030.21). The defenders face outward from the wall, each post towards the camp before it (030.22). At the gate
+    the assaults come north against the south wall, the breach to left and right of the Carinthian gate (030.24,
+    030.25, 030.27).
+  front: >-
+    unknown for the ring: no source measures it. At the gate the breach before the last assault was 44 fathoms
+    long by Hammer (1829) and 45 by Hammer (1834), about 80 metres (030.50); on 9 October the breach by
+    Reischach's bastion took twenty-four men abreast (030.25).
+  basis: sourced
+sides:
+  # The Ottomans round the ring as Hammer (1834) gives it: from the river side in the north-east, by Simmering and
+  # the Schwechat in the south-east, along the south to the Wienerberg, then west and north to Döbling.
+  - name: Ottoman Empire
+    family: ottomans
+    units:
+      - { id: flotilla, type: river boats, commander: "Kasım Voivode", strength: "some 800 nassads manned by martolos (Hammer)", claim: "030.21" }
+      - { id: anatolians, type: cavalry, commander: "Behram Pasha", strength: unknown, claim: "030.20" }
+      - { id: janissaries, type: infantry, commander: "Süleyman", strength: "12,000 round the sultan's tent (Hammer)", claim: "030.20" }
+      - { id: grand-vizier, type: infantry and cavalry, commander: "İbrahim Pasha", strength: unknown, claim: "030.20" }
+      - { id: artillery-park, type: artillery, strength: "300 guns (Hammer, Merriman, Zinkeisen, after one account), almost all light pieces (Merriman)", claim: "030.15" }
+      - { id: bosnia-serbia, type: cavalry, commander: "the begs of Bosnia and Serbia", strength: unknown, claim: "030.20" }
+      - { id: rumelians, type: cavalry, commander: "the beylerbey of Rumelia", strength: unknown, claim: "030.20" }
+      - { id: mostar, type: cavalry, commander: "the pasha of Mostar", strength: unknown, claim: "030.20" }
+  # The defenders round the wall as Hammer (1834) gives the posts: from the Red Tower on the canal, by the
+  # Stubentor, along the south wall by the Carinthian gate to the Burg, then west and north back to the Red Tower;
+  # the sortie of 28 September and the commanders in the breach last.
+  - name: Ferdinand's garrison
+    family: habsburgs
+    units:
+      - { id: palatine, type: infantry and cavalry, commander: "Philipp, Count Palatine", strength: "100 horse and fourteen companies of Imperial troops (Hammer)", claim: "030.22" }
+      - { id: reischach, type: infantry, commander: "Eck von Reischach", strength: unknown, claim: "030.22" }
+      - { id: holneck, type: infantry, commander: "Abel von Holneck", strength: unknown, claim: "030.22" }
+      - { id: leisser, type: infantry, commander: "Ulrich Leisser", strength: unknown, claim: "030.22" }
+      - { id: fels, type: infantry, commander: "Leonhard von Fels", strength: unknown, claim: "030.22" }
+      - { id: ebersdorf, type: infantry, commander: "Rempercht von Ebersdorf", strength: unknown, claim: "030.22" }
+      - { id: landenstein, type: infantry, commander: "Ernst von Landenstein", strength: unknown, claim: "030.22" }
+      - { id: sortie, type: infantry, strength: "some 2,500 (Hammer)", claim: "030.23" }
+      - { id: salm-katzianer, type: infantry, commander: "Niklas Salm, with Johann Katzianer", strength: unknown, claim: "030.25" }
+phases:
+  - page: vienna-the-ring-closes
+    title: "Vienna: the ring closes"
+    opens: >-
+      On 27 September the sultan's tent stands at Simmering (030.19) with the 12,000 janissaries round it; behind
+      them the Anatolians under Behram reach down to the Schwechat; the grand vizier's camp runs from St Marx along
+      the Landstraße to the Stubentor and across to the Wienerberg, with the park of guns between St Marx and the
+      Wienerberg; the begs of Bosnia and Serbia stand on and before the Wienerberg; the Rumelians before the
+      Burgtor; the pasha of Mostar before the Schottentor and out towards Döbling (030.20). Kasım's boats are on the
+      Danube below the city (030.21). On the wall the seven posts face the camps: the Count Palatine at the
+      Stubentor, from the Red Tower to halfway to the Carinthian gate, facing the grand vizier; Reischach from there
+      by the Carinthian gate to the Augustinian monastery; Holneck to the Burg; Leisser in the Burg; Fels from the
+      Burgtor to the Schottentor; Ebersdorf from the Schottentor to the Werder; Landenstein from the Werder to the
+      Red Tower (030.22). The days the camps were pitched differ by author, 26, 27 or 22 September (030.9); all
+      are drawn as they stood on the 27th.
+    moves:
+      - { unit: flotilla, does: "comes up the Danube on 27 September and burns the Danube bridges", basis: sourced, claim: "030.21" }
+      - { unit: flotilla, does: "the crews camp along the river up to Nussdorf, closing the ring on the water side", basis: sourced, claim: "030.21" }
+      - { unit: sortie, does: "on 28 September some 2,500 men sally out of the Carinthian gate and nearly catch İbrahim riding round the walls", basis: sourced, claim: "030.23" }
+      - { unit: grand-vizier, does: "İbrahim, riding round the walls, is nearly taken by the sortie and gets away", basis: sourced, claim: "030.23" }
+      - { unit: sortie, does: "falls back in through the Carinthian gate", basis: reconstruction, why: "the garrison holds the same posts after it (030.22, 030.25); no source says by which way it came back" }
+      - { unit: reischach, does: "in the first week of October leads 8,000 men out against the mines and siege works before the Carinthian gate, and loses heavily on the way back; 6 October in Wikipedia, 7 October in Hammer's margin", basis: sourced, claim: "030.23" }
+    decides: >-
+      By the first week of October the city is shut in by land and water, its bridges burnt (030.21); the sorties
+      have not broken the ring nor stopped the mines at the Carinthian gate (030.23), and the siege turns on that
+      gate.
+  - page: vienna-the-gate
+    title: "Vienna: the gate"
+    opens: >-
+      A close map of the south wall. The grand vizier's camp and the park of guns stand between St Marx and the
+      Wienerberg, before the wall (030.20); the janissaries are round the sultan's tent at Simmering (030.20).
+      Reischach holds the wall by the Carinthian gate, from halfway between the Stubentor and the gate to the
+      Augustinian monastery, the Count Palatine the stretch towards the Stubentor, and Holneck the stretch from the
+      monastery to the Burg (030.22). The besiegers have chosen the Carinthian gate as the place of attack and dug
+      their mines to right and left of it (030.24).
+    moves:
+      - { unit: artillery-park, does: "from 3 October plays mainly on the Carinthian tower", basis: sourced, claim: "030.24" }
+      - { unit: grand-vizier, does: "on 9 October two mines go up to right and left of the Carinthian gate; the breach by Reischach's bastion takes twenty-four men abreast", basis: reconstruction, why: "the mines and the breach are sourced (030.25); which camp dug them no source says, and the grand vizier's is the one Hammer sets before this wall (030.20)" }
+      - { unit: grand-vizier, does: "the assaults on the breach that day and the days after are beaten off", basis: reconstruction, why: "the sources do not name which troops stormed on 9 to 12 October; the grand vizier's camp is the one Hammer sets before this wall (030.20)" }
+      - { unit: salm-katzianer, does: "Salm and Katzianer stand in the front rank in the breach and beat off the assaults", basis: sourced, claim: "030.25" }
+      - { unit: reischach, does: "holds his bastion on the left side of the Carinthian tower, where the breach is", basis: sourced, claim: "030.25" }
+      - { unit: janissaries, does: "after a council on 12 October resolves on one last assault, come up from the camp to the gate", basis: reconstruction, why: "030.26 gives the council and 030.27 the janissaries in the assault at the gate; their march there no source gives" }
+      - { unit: grand-vizier, does: "on 14 October two more mines widen the breach by the Carinthian gate", basis: reconstruction, why: "the mines are sourced (030.27) and the breach's length of 44 or 45 fathoms (030.50); which camp dug them no source says, and the grand vizier's is the one before this wall (030.20)" }
+      - { unit: janissaries, does: "on 14 October storm in three columns, for rewards of 1,000 aspers a man by Zinkeisen, at Reischach's post on the left of the gate and Salm's on the right", basis: sourced, claim: "030.27" }
+      - { unit: salm-katzianer, does: "Salm's post holds on the right of the gate; a flying stone shatters his leg", basis: sourced, claim: "030.27" }
+      - { unit: reischach, does: "Reischach's post holds on the left of the gate", basis: sourced, claim: "030.27" }
+      - { unit: janissaries, does: "are ordered to give up, and fall back from the breach; that night the camp is burnt", basis: sourced, claim: "030.27" }
+      - { unit: janissaries, does: "the army begins to withdraw on 15 October; the sultan himself leaves on the 16th by Hammer (1829) and Zinkeisen, and the army is gone by the 18th by Beydilli", basis: sourced, claim: "030.18" }
+    decides: >-
+      The breach at the Carinthian gate holds on 14 October; the siege is raised and the army leaves from the 15th
+      (030.18, 030.27). Salm lives through it, and dies of his wound on 4 May 1530 (030.28).
+card:
+  site: Vienna, with the assaults at the Carinthian gate on the south wall
+  sides:
+    - { name: Ottoman Empire, family: ottomans, commanders: ["Süleyman", "İbrahim Pasha"], strength: "Christian chroniclers: 250,000 to 300,000; Merriman: perhaps not more than 75,000 fighting men; Hammer (1834): about 120,000 men in the camps, 250,000 in his book of 1829; Wikipedia: a modern estimate of 75,000 to 100,000 at the walls; 300 guns, almost all light (Hammer, Merriman, Zinkeisen)" }
+    - { name: Ferdinand's garrison, family: habsburgs, commanders: ["Niklas Salm", "Wilhelm von Roggendorf", "Philipp, Count Palatine"], strength: "Merriman: about 12,000, raised to nearly 20,000 just before the sultan came; Hammer: no more than 16,000 fighting men (1834), barely 20,000 (1829); Zinkeisen: 20,000 foot and 2,000 horse by the first prisoners' word; Wikipedia: no more than 21,000" }
+  outcome: "The garrison holds: the last assault fails on 14 October, and the army raises the siege and leaves from 15 October"

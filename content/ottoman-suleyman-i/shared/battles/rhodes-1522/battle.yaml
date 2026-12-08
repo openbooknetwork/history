@@ -1,0 +1,21 @@
+lnglat: [28.227, 36.444]
+name: "Siege of Rhodes"
+date: "28 July – 20 or 21 December 1522"
+result: "Ottoman victory: the knights give up the town on terms and leave the island"
+source: https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  knights: { color: "#5d6d7e", color_dark: "#95a5b5" }
+images: [rhodes-walls-1522]
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Süleyman", "Çoban Mustafa Pasha", "Ahmed Pasha", "Piri Mehmed Pasha"]
+    strength: "Merriman: about 100,000; the contemporary accounts: 200,000. Fleet: about 300 sail (Merriman) or more than 400 (Setton)"
+    casualties: "50,000 to 60,000 dead of battle and sickness (Clodfelter); more than 100,000 by the knights' accounts"
+  - name: "Knights of St John"
+    color: knights
+    commanders: ["Philippe Villiers de L'Isle-Adam", "Gabriele Tadino"]
+    strength: "Setton: about 7,500, with 290 knights; Merriman: at least 700 knights and 4,000 to 5,000 men-at-arms"
+    casualties: "Merriman: only about 180 knights and 1,500 others left alive"

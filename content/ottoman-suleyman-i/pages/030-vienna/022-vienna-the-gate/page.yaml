@@ -1,0 +1,42 @@
+# Written by content/ottoman-suleyman-i/.plans/vienna-1529.mjs. Change it there and run it again.
+title: "Vienna: the gate"
+date: "3 – 15 October 1529"
+when: 1529-10-03
+zones: []
+routes: []
+sources:
+  - "Roger Bigelow Merriman, Suleiman the Magnificent 1520–1566 (1944)"
+  - "Joseph von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2 (1834)"
+  - "Joseph von Hammer-Purgstall, Wien's erste aufgehobene türkische Belagerung (1829)"
+  - "Johann Wilhelm Zinkeisen, Geschichte des osmanischen Reiches in Europa, vol. 2 (1854)"
+  - "Kemal Beydilli, \"Viyana\", TDV İslâm Ansiklopedisi"
+  - "Wikipedia, \"Siege of Vienna (1529)\""
+bbox: [16.35632, 48.19222, 16.38868, 48.21212]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[16.33745, 48.19312], [16.34958, 48.19493], [16.36201, 48.19824], [16.37001, 48.19995], [16.37549, 48.20096], [16.37999, 48.20247], [16.38199, 48.20599], [16.38458, 48.21121]], width: 30, id: wien, name: The Wien river}
+    - {path: [[16.369, 48.25628], [16.3655, 48.24521], [16.36401, 48.23214], [16.36602, 48.22308], [16.37001, 48.21805], [16.37358, 48.21574], [16.37924, 48.21257], [16.38458, 48.21121], [16.39501, 48.20497], [16.40499, 48.19692], [16.41995, 48.18986], [16.4399, 48.17982], [16.45607, 48.17593]], width: 70, id: danube-arm, name: 'The southern arm of the Danube, the Danube canal of today'}
+  works:
+    - {side: neutral, path: [[16.36281, 48.2088], [16.36501, 48.20649], [16.36751, 48.20447], [16.37051, 48.20267]], width: 30, id: city-wall, name: The wall of Vienna}
+    - {side: neutral, path: [[16.3715, 48.20294], [16.37762, 48.20461], [16.37999, 48.20719], [16.37699, 48.21182]], width: 30, id: city-wall, name: The wall of Vienna}
+    - {side: ottomans, path: [[16.36684, 48.20135], [16.37048, 48.20162], [16.37412, 48.2019]], width: 30, style: trench, id: mines, name: The Ottoman mines and siege works before the Carinthian gate}
+  units:
+    - {side: habsburgs, type: infantry, at: [16.37835, 48.20637], width: 300, depth: 70, facing: 148, id: palatine, name: 'Philipp, Count Palatine, with 100 horse and fourteen companies of the Empire’s troops, towards the Stubentor'}
+    - {side: habsburgs, type: infantry, at: [16.37305, 48.20395], width: 330, depth: 70, facing: 158, id: reischach, name: 'Eck von Reischach with the Lower Austrians, at his bastion on the left of the Carinthian tower'}
+    - {side: habsburgs, type: infantry, at: [16.36994, 48.20361], width: 200, depth: 70, facing: 228, id: salm-katzianer, name: 'Niklas Salm, with Johann Katzianer, in the breach; Salm’s post on the right of the gate'}
+    - {side: habsburgs, type: infantry, at: [16.36697, 48.20588], width: 250, depth: 70, facing: 230, id: holneck, name: 'Abel von Holneck with the Styrians, from the Augustinian monastery to the Burg'}
+    - {side: ottomans, type: infantry, at: [16.37857, 48.19719], width: 600, depth: 220, facing: 330, id: grand-vizier, name: 'The grand vizier İbrahim Pasha’s camp, before the wall'}
+    - {side: ottomans, type: artillery, at: [16.36226, 48.19538], width: 380, depth: 130, facing: 30, id: artillery-park, name: 'The Ottoman guns, almost all light pieces (Merriman), playing on the Carinthian tower from 3 October'}
+    - {side: ottomans, type: infantry, at: [16.36805, 48.19783], width: 420, depth: 180, facing: 5, id: janissaries, name: 'The janissaries, for the last assault of 14 October; 1,000 aspers a man offered (Zinkeisen)'}
+  arrows:
+    - {side: ottomans, path: [[16.3632, 48.19602], [16.36684, 48.19945], [16.37021, 48.20226]], width: 60, id: guns-fire, name: The guns play mainly on the Carinthian tower from 3 October, style: fire}
+    - {side: ottomans, path: [[16.37695, 48.19855], [16.37425, 48.20081], [16.37223, 48.20271]], width: 90, id: breach-assaults, name: The assaults on the breach of 9 October and the days after are beaten off}
+    - {side: ottomans, path: [[16.37007, 48.19864], [16.37196, 48.20081], [16.3729, 48.20316]], width: 80, id: janissary-assault, name: 'The janissaries storm in three columns on 14 October: at Reischach’s post on the left of the gate'}
+    - {side: ottomans, path: [[16.36846, 48.19855], [16.3694, 48.20081], [16.37048, 48.20253]], width: 80, id: janissary-assault, name: 'The janissaries storm in three columns on 14 October: at the gate'}
+    - {side: ottomans, path: [[16.36657, 48.19828], [16.36738, 48.20081], [16.36913, 48.20316]], width: 80, id: janissary-assault, name: 'The janissaries storm in three columns on 14 October: at Salm’s post on the right of the gate'}
+    - {side: ottomans, path: [[16.37048, 48.19674], [16.37654, 48.19538], [16.38463, 48.19421]], width: 90, id: janissary-retreat, name: 'Ordered to give up, the janissaries fall back from the breach; that night the camp is burnt', style: dashed}
+  clashes:
+    - {at: [16.37223, 48.20307], size: 120}
+    - {at: [16.3694, 48.20298], size: 110}
+markers: [vienna-the-gate-carinthian-gate, vienna-the-gate-reischach, vienna-the-gate-salm, vienna-the-gate-ibrahim, vienna-the-gate-janissaries]

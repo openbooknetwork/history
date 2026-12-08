@@ -1,0 +1,93 @@
+buda-for-zapolya:
+  bbox: [17.5, 40.2, 30.0, 48.3]
+  zones: [ottomans-1526, hungary-1526, habsburgs-1526, poland-1520, moldavia-1520, wallachia-1520, venice-1520]
+  routes:
+    - id: suleyman-1529-buda
+      family: ottomans
+      stations: [Istanbul, Belgrade, Mohács, Buda]
+      passage: "Zinkeisen, vol. 2, the campaign of 1529 (lines 36386-37140); the sultan's letter to Venice of 10 November 1529, printed in Hammer, Wien's erste Belagerung (1829) (lines 4884-4991); Merriman, ch. on Vienna (lines 4243-5479)"
+      basis: reconstruction
+      why: >-
+        The stations and their days are sourced: Istanbul on 10 May (030.1), the tent before Belgrade on 17 July and
+        the bridge over the Sava (030.51), Mohács on 18 August (030.3), Buda ringed on 26 to 27 August (030.4). No
+        claim names a town between Istanbul and Belgrade, so the way between them is drawn as the direct line of
+        the stations; from Belgrade it follows the Danube, up which the army marched (030.2).
+  markers:
+    istanbul-1529: { name: Istanbul, what: "Süleyman marches out on campaign, 10 May 1529", basis: sourced }
+    belgrade-1529: { name: Belgrade, what: "the army crosses the Sava on a new bridge, July 1529", basis: sourced }
+    mohacs-1529: { name: Mohács, what: "Zápolya kisses the sultan's hand, August 1529", basis: sourced }
+    buda-1529: { name: Buda, what: "taken from Ferdinand; Zápolya enthroned, 14 Sept 1529", basis: sourced, rank: 1 }
+  unmarked:
+    Sava: "the river crossed at Belgrade; the Belgrade marker tells the crossing"
+    Danube: "the river the march follows; drawn by the basemap"
+vienna:
+  bbox: [13.8, 46.8, 19.6, 50.6]
+  zones: [ottomans-1526, royal-hungary-1529, eastern-hungary-1529, habsburgs-1526, poland-1520, venice-1520]
+  routes:
+    - id: suleyman-1529-vienna
+      family: ottomans
+      stations: [Buda, Vienna]
+      passage: "Hammer, Geschichte des osmanischen Reiches, vol. 2 (1834), the siege of Vienna (lines 4267-4878); Merriman, ch. on Vienna (lines 4243-5479)"
+      basis: reconstruction
+      why: >-
+        The army left Buda after 14 September (030.6) and came before Vienna at the end of September (030.9), its
+        river boats coming up the Danube (030.21). No claim names a station between, so the route follows the
+        right bank of the Danube from Buda to Vienna. It ends at the city's edge: the camps and the ring are the
+        first phase page's.
+  markers:
+    vienna: { name: Vienna, basis: sourced }
+    buda-zapolya: { name: Buda, basis: sourced }
+    prague-1529: { name: Prague, what: "Ferdinand stays here through the siege, autumn 1529", basis: sourced }
+  unmarked:
+    Pavia: "Salm's earlier service, no event of the page"
+    Carinthian gate: "the place of the assaults, the second phase page's"
+    Simmering: "the sultan's tent, the first phase page's"
+guns:
+  bbox: [14.8, 45.2, 19.5, 48.5]
+  zones: [ottomans-1526, royal-hungary-1530, eastern-hungary-1530, habsburgs-1526, venice-1520]
+  routes:
+    - id: ferdinand-1530-buda
+      family: habsburgs
+      stations: [Vienna, Esztergom, Buda]
+      passage: "Zinkeisen, vol. 2, after the siege of Vienna (lines 37140 on); Iorga, vol. 2, Vienna (lines 55755-56437); Siege_of_Güns.wiki, Background"
+      basis: reconstruction
+      why: >-
+        Ferdinand took Esztergom and other forts along the Danube in 1530 (030.29) and his army under Roggendorf
+        besieged Buda at the end of 1530 (030.30). No source gives the order of the two: Wikipedia names the assault
+        on Buda first and Esztergom after it, and Zinkeisen and Iorga name Buda alone. Esztergom is set before Buda
+        as it lies upstream on the Danube; that the army set out from Vienna and went down the river is inferred
+        from the forts it took along it, and no claim gives its start.
+    - id: suleyman-1532-guns
+      family: ottomans
+      stations: [Osijek, Kőszeg, Graz]
+      passage: "Merriman, ch. on the campaign of 1532 (lines 4243-5479); Hammer, vol. 2 (1834), Güns (lines 5346-5718); Zinkeisen, vol. 2, Güns (lines 38922-39032)"
+      basis: reconstruction
+      why: >-
+        The stations are sourced: the sultan's letter from Osijek of 12 July (030.40), Güns from 5 August (030.34),
+        and the turn south through Styria with a run at Graz (030.41). The way between Osijek and Güns is no
+        claim's and is drawn as the direct line; the way home after Graz, to the Drava crossed on 21 September
+        (030.43), is told in the text and not drawn, as no claim gives where the army crossed.
+  markers:
+    esztergom: { name: Esztergom, what: "taken back by Ferdinand, 1530", basis: sourced }
+    buda-zapolya: { name: Buda, basis: sourced }
+    guns: { name: Kőszeg, what: "Jurišić holds the small fortress, August 1532", basis: sourced }
+    vienna-1532: { name: Vienna, what: "Charles V's army gathers here, August – September 1532", basis: sourced }
+    graz: { name: Graz, what: "the army turns south past here, September 1532", basis: sourced }
+  unmarked:
+    Regensburg: "where Charles V waited until 2 September; far off the frame to the west, and the text names it"
+    Osijek: "the sultan's letter of 12 July; a station of the route, no event of its own on the page"
+    Istanbul: "the start of the march of 1532; told in a clause"
+    Styria: "a region, crossed by the route to Graz"
+    Brigittenau: "the camp of the imperial army by Vienna; too close to the Vienna marker to stand apart"
+coron-and-the-peace:
+  bbox: [15.8, 36.3, 29.8, 48.6]
+  zones: [ottomans-1526, royal-hungary-1530, eastern-hungary-1530, habsburgs-1526, poland-1520, moldavia-1520, wallachia-1520, venice-1520]
+  markers:
+    coron: { name: Koroni, what: "Andrea Doria takes the town, September 1532", basis: sourced, rank: 1 }
+    istanbul-1533-peace: { name: Istanbul, what: "Ferdinand's envoys make peace with the sultan, 1533", basis: sourced }
+    buda-zapolya: { name: Buda, basis: sourced }
+    vienna: { name: Vienna, basis: sourced }
+  unmarked:
+    Chalcis: "where, by Wikipedia alone, the Ottoman fleet drew off; told as a clause, not marked"
+    the Morea: "a region; the Koroni marker stands in it"
+    Esztergom: "its keys sent and handed back in the talks; a detail of the text, marked on the page before"

@@ -1,0 +1,143 @@
+the-admiral-from-algiers:
+  bbox: [1.5, 33.5, 38.5, 43.0]
+  zones: [ottomans-1526, hafsids-1520, safavids-1520, spain-1530, france-1520, papal-states-1520, venice-1520, knights-1530, ramazan-1520]
+  routes:
+    - id: hayreddin-1533-to-istanbul
+      family: ottomans
+      stations: [Algiers, Strait of Messina, Preveza, Pylos, Cape Matapan, Istanbul]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, lines 2829-2860 of the file; Katib Çelebi, History of the Maritime Wars, tr. Mitchell, the departure of Khair-ad-din for the capital, lines 2867-2896 of the file"
+      basis: reconstruction
+      why: "The two passages differ in the west. Lane-Poole has him loot Elba, pass Malta at a respectful distance, coast the Morea touching Santa Maura and Navarino, and anchor in the Bay of Salonica; Katib Çelebi has him pass Sardinia and Sicily, raid a castle near Genoa, then go towards Messina, to Preveza, Navarino (Pylos), Coron and the Straits. The line draws what both give in substance: the passage by Sicily (Messina in Katib Çelebi, Malta in Lane-Poole), Preveza with Santa Maura across its strait, and Navarino, then round the Morea and up the Aegean to the Straits. The raids at Elba and near Genoa, which one account each gives, and Lane-Poole's anchorage at Salonica stay off the line and may be told in a clause as the two accounts."
+    - id: hayreddin-1533-to-aleppo
+      family: ottomans
+      stations: [Istanbul, Konya, Adana, Aleppo]
+      passage: "Merriman, Suleiman the Magnificent, lines 9086-9100 of the file ('had to journey overland, in December, into Syria'); TDV, Barbaros Hayreddin Paşa"
+      basis: reconstruction
+      why: The sources say he went overland to İbrahim at Aleppo in December 1533 and came back (040.3), and name no road. The line follows the army road by Konya and the Cilician plain at Adana, the road the sultan takes home from Aleppo in 1535 by Antioch, the Gülek pass and Konya in Emecen's TDV entry Irakeyn Seferi, which does not name Adana; the way back is not drawn again.
+    - id: hayreddin-1534-fleet
+      family: ottomans
+      stations: [Istanbul, Reggio Calabria, Sperlonga, Fondi, Bizerte, La Goletta, Tunis]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, lines 2909-2960 of the file; Katib Çelebi, History of the Maritime Wars, tr. Mitchell, lines 2969-3025 of the file; TDV, Barbaros Hayreddin Paşa"
+      basis: reconstruction
+      why: "The sources name Reggio, Sperlonga and Fondi on the way west (040.7), and the landing at Bizerte and La Goletta and the entry into Tunis (040.8). Fondi lies inland of Sperlonga, reached by a march overland; the legs between the named places keep to the sea. The line passes by the other places the passages name, S. Lucida and Cetraro between Reggio and Sperlonga (Lane-Poole), and the raid on Sardinia after Sperlonga (Katib Çelebi)."
+  markers:
+    algiers-1533: { name: Algiers, what: "Hayreddin sails for Istanbul with his galleys, August 1533", basis: sourced }
+    istanbul-1533: { name: Istanbul, what: "received by the sultan, 28 December 1533", basis: sourced }
+    aleppo-1533: { name: Aleppo, what: "made beylerbey of Algiers by İbrahim, winter 1533–1534", basis: sourced }
+    fondi-1534: { name: Fondi, what: "the raid that fails to seize Giulia Gonzaga, summer 1534", basis: sourced }
+    la-goletta-1534: { name: La Goletta, what: "Hayreddin lands at the mouth of the lake of Tunis, 1534", basis: sourced }
+    tunis-1534: { name: Tunis, what: "Hayreddin takes the city, August or September 1534", basis: sourced, rank: 1 }
+  unmarked:
+    Coron: "Doria's taking of it in 1532 is the cause, told in a clause; marked in section 030"
+    Reggio Calabria: "a raid on the way west; a station of the route only"
+    Sperlonga: "the raid where captives are taken, beside Fondi; a station of the route only, and Fondi carries the event"
+    Bizerte: "the first landing in Africa; a station of the route only"
+    Galata: "where the ships moor in Istanbul; the Istanbul marker carries it"
+
+the-two-iraqs:
+  bbox: [35.5, 29.5, 50.5, 41.5]
+  zones: [ottomans-1526, safavids-1520, georgia-1520, ramazan-1520, hafsids-1520]
+  routes:
+    - id: ibrahim-1534-to-tabriz
+      family: ottomans
+      stations: [Aleppo, Diyarbakır, Tabriz]
+      passage: "Emecen, TDV, Irakeyn Seferi, the paragraph on İbrahim's winter at Aleppo and his turn to Tabriz; Merriman, Suleiman the Magnificent, lines 10100-10115 of the file"
+      basis: reconstruction
+      why: Emecen has İbrahim winter at Aleppo (040.9), come to Diyarbakır in May 1534 and turn from there to Tabriz (040.10). The towns are given; the roads between them are not, and the line follows the valleys by the shortest way.
+    - id: suleyman-1534-to-tabriz
+      family: ottomans
+      stations: [Üsküdar, Erzurum, Tabriz]
+      passage: "Emecen, TDV, Irakeyn Seferi, the paragraph on the sultan's march from Üsküdar (14 June 1534) to Erzurum and Tabriz"
+      basis: reconstruction
+      why: Emecen names Üsküdar, Erzurum and Tabriz (040.11, 040.13); the road between them is the army road across Anatolia, which no source draws. The line leaves the frame to the west.
+    - id: suleyman-1534-to-baghdad
+      family: ottomans
+      stations: [Tabriz, Ujan, Soltaniyeh, Hamadan, Qasr-e Shirin, Baghdad]
+      passage: "Emecen, TDV, Irakeyn Seferi, from the march on Soltaniyeh to the entry into Baghdad; Kasapoğlu, Kanûnî Kerkük'te, on the way by Qasr-e Shirin in twenty-seven days"
+      basis: reconstruction
+      why: Every station is named (040.13, 040.15, 040.16); the legs over the Zagros follow the old high road from Hamadan by Qasr-e Shirin to Baghdad, which the sources name only by its towns.
+    - id: suleyman-1535-to-tabriz
+      family: ottomans
+      stations: [Baghdad, Şehrizor, Ujan, Tabriz, Dargazin, Tabriz]
+      passage: "Emecen, TDV, Irakeyn Seferi, from the march through Şehrizor to the return to Tabriz on 20 August 1535; Merriman, Suleiman the Magnificent, lines 10204-10220 of the file"
+      basis: reconstruction
+      why: Emecen has the army go through the region of Şehrizor and by Maragheh and Ujan to Tabriz (3 July), on as far as Dargazin and back to Tabriz (040.20). Şehrizor is a region, so its station is put at its centre near Kirkuk; the out-and-back to Dargazin is one line that turns.
+    - id: suleyman-1535-home
+      family: ottomans
+      stations: [Tabriz, Ahlat, Bitlis, Diyarbakır, Aleppo, Konya, Istanbul]
+      passage: "Emecen, TDV, Irakeyn Seferi, the last paragraph of the march, from Ahlat (23 September 1535) to Istanbul (8 January 1536); Merriman, Suleiman the Magnificent, lines 10220-10235 of the file"
+      basis: reconstruction
+      why: Emecen names each town, and Merriman the mauling of the rearguard in the mountains west of Bitlis (040.21). The legs follow the shortest way between the named towns; the line leaves the frame to the west after Aleppo.
+  markers:
+    erzurum-1534: { name: Erzurum, what: "seat of a new province on the eastern border, 1534–1535", basis: sourced }
+    tabriz-1534: { name: Tabriz, what: "İbrahim enters in summer 1534 and the sultan on 28 September", basis: sourced, rank: 2 }
+    hamadan-1534: { name: Hamadan, what: "the army comes over the mountains, 29 October 1534", basis: sourced }
+    baghdad-1534: { name: Baghdad, what: "entered without a fight, end of November or December 1534", basis: sourced, rank: 2 }
+    basra-1534: { name: Basra, what: "its ruler Rashid submits to the sultan", basis: sourced }
+    van-1534: { name: Van, what: "Ulama holds out against the shah's men, winter 1534–1535", basis: sourced }
+    bitlis-1535: { name: Bitlis, what: "the rearguard is mauled in the mountains, 13 October 1535", basis: reconstruction, why: "Merriman puts the mauling in the mountains west of Bitlis and gives no closer place; the marker stands on the town." }
+  unmarked:
+    Üsküdar: "where the sultan sets out, June 1534; off the frame, the start of a route"
+    Aleppo: "İbrahim's winter quarters, told in a clause; a station of the routes, marked on the page before"
+    Diyarbakır: "a station of İbrahim's route and of the march home"
+    Ujan: "where the two armies join; a station of the route, close under Tabriz"
+    Soltaniyeh: "where no trace of the shah is found; a station of the route"
+    Qasr-e Shirin: "the pass down to Baghdad; a station of the route"
+    Kızılca Dağ: "the passes where a force is cut up; no source read places them"
+    Şehrizor: "a region the army crosses in 1535; a station of the route"
+    Dargazin: "the farthest point of 1535; a station of the route"
+    Ahlat: "the halt of September 1535; a station of the route, and the eighth icon would break the limit"
+    Kemah: "a town of the new province of Erzurum; named in the text only"
+    Bayburt: "a town of the new province of Erzurum; named in the text only"
+    Konya: "on the road home; off the frame, a station of the route"
+    Istanbul: "the end of the march, 8 January 1536; off the frame"
+
+charles-at-tunis:
+  bbox: [0.5, 35.3, 12.5, 42.6]
+  zones: [ottomans-1534, hafsids-1534, safavids-1534, spain-1530, france-1520, papal-states-1520, venice-1520, knights-1530]
+  routes:
+    - id: charles-1535-armada
+      family: spain
+      stations: [Barcelona, Cagliari, Carthage]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, lines 3000-3060 of the file; Merriman, Suleiman the Magnificent, lines 9227-9262 of the file; Currey, Sea-Wolves of the Mediterranean, lines 6150-6240 of the file"
+      basis: reconstruction
+      why: The emperor sails from Barcelona at the end of May (040.26), the armada gathers at Cagliari and lands by the ruins of Carthage (040.27). The legs keep to the open sea between the named places.
+    - id: hayreddin-1535-escape
+      family: ottomans
+      stations: [Tunis, Annaba, Algiers]
+      passage: "Lane-Poole, The Story of the Barbary Corsairs, lines 3050-3060 of the file ('made his way to Bona'); Merriman, Suleiman the Magnificent, lines 9300-9340 of the file"
+      basis: reconstruction
+      why: Hayreddin goes from Tunis to Annaba (Bône), where his fifteen reserve ships lie, and sails from there to Algiers (040.29, 040.34). No source gives his road to Annaba; the line runs overland by the shortest way and then along the coast by sea.
+    - id: hayreddin-1535-mahon
+      family: ottomans
+      stations: [Algiers, Mahón]
+      passage: "Merriman, Suleiman the Magnificent, lines 9341-9360 of the file; Lane-Poole, The Story of the Barbary Corsairs, lines 3195-3210 of the file; Katib Çelebi, History of the Maritime Wars, tr. Mitchell, lines 3140-3190 of the file"
+      basis: reconstruction
+      why: He sails from Algiers and takes Mahón in September 1535 (040.35); the line crosses the open sea straight between the two.
+  markers:
+    cagliari-1535: { name: Cagliari, what: "the armada's last gathering place, June 1535", basis: sourced }
+    la-goletta-1535: { name: La Goletta, what: "the fortress is stormed after a month's siege, 14 July 1535", basis: sourced, rank: 1 }
+    tunis-1535: { name: Tunis, what: "Charles V enters the city, 21 July 1535", basis: sourced }
+    bone-1535: { name: Annaba, what: "Hayreddin reaches his reserve ships, July 1535", basis: sourced }
+    algiers-1535: { name: Algiers, what: "Hayreddin's refuge after Tunis, summer 1535", basis: sourced }
+    mahon-1535: { name: Mahón, what: "Hayreddin sacks the town, September 1535", basis: sourced }
+  unmarked:
+    Barcelona: "where the emperor sails from; the start of the route, and a seventh marker beside the card would break the limit"
+    Lisbon: "a port where ships of the armada gather; outside the frame, named in the text only"
+    Genoa: "a port where ships of the armada gather; named in the text only"
+    Málaga: "a port where ships of the armada gather; outside the frame, named in the text only"
+    Carthage: "the landing place by its ruins; the end of the armada's route, beside the card"
+    Lake of Tunis: "where Hayreddin's fleet is locked in; in the frame between the card and La Goletta"
+
+the-fall-of-ibrahim:
+  bbox: [0.0, 29.0, 49.0, 43.5]
+  zones: [ottomans-1535, safavids-1534, hafsids-1535, spain-1530, france-1520, papal-states-1520, venice-1520, knights-1530, georgia-1520, ramazan-1520]
+  markers:
+    istanbul-1536: { name: Istanbul, what: "İbrahim and La Forêt draw up terms for France, February 1536", basis: sourced, rank: 1 }
+    topkapi-palace-1536: { name: Topkapı Palace, what: "İbrahim is strangled, night of 14 to 15 March 1536", basis: sourced, rank: 2 }
+    algiers-1536: { name: Algiers, what: "the western end of the sultan's lands, under Hayreddin", basis: sourced }
+    baghdad-1536: { name: Baghdad, what: "the eastern end of the sultan's lands, a province since its conquest", basis: sourced }
+    erzurum-1536: { name: Erzurum, what: "seat of the new province on the border with Iran", basis: sourced }
+  unmarked:
+    Tunis: "lost in July 1535, told in a clause"
+    Tabriz: "taken twice and given up, told in a clause"

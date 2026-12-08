@@ -1,0 +1,13 @@
+step: build
+task: read-story
+round: 6
+status: pass
+fixed: {texts: 0, maps: 0, battle: 0, images: 0}
+sent_back: {texts: 0, maps: 0, battle: 0, images: 0}
+faults: []
+passed:
+  - "images 020, mohacs: the Louis II caption now dates the painting to about 1522. On a page set in 1526 that
+    calls him twenty, the date reads as the painting's own and names no later event."
+plan_faults: []
+notes:
+  - "Only that caption changed since round 5, so this round read the Mohacs card page alone and did no new build."

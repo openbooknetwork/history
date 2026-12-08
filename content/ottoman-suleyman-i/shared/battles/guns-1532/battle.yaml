@@ -1,0 +1,19 @@
+lnglat: [16.548, 47.389]
+name: "Siege of Güns"
+date: "5 – about 30 August 1532"
+result: "The army is held most of August; Jurišić yields the town in name alone, or by another account rejects an offer of terms, and the sultan turns south into Styria"
+source: https://en.wikipedia.org/wiki/Siege_of_Güns
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  royal-hungary: { color: "#2d6a1f", color_dark: "#6fb352" }
+images: [koszeg-castle]
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Süleyman", "İbrahim Pasha"]
+    strength: "The army of 1532: Merriman, possibly as many as 100,000 fighting men; Wikipedia, over 120,000; Hammer, 200,000 with 300 field guns"
+  - name: "Ferdinand's garrison"
+    color: royal-hungary
+    commanders: ["Nikola Jurišić"]
+    strength: "Hammer: 700 men; Merriman: no more than 700 townsmen and a few horse; Zinkeisen: barely 700, with 2,000 armed townsmen; Iorga: at most 1,000"

@@ -1,0 +1,30 @@
+# One story: a timeline shown on one map. The seventh story of the Ottoman series, after ottoman-selim-i.
+id: ottoman-suleyman-i
+title: "Süleyman I: Mohács, Vienna and the Sea"
+summary: "Süleyman I's forty-six years on the Ottoman throne, 1520 to 1566: Belgrade and Rhodes, Mohács and the three parts of Hungary, the siege of Vienna, Baghdad and the border with Iran, the fleet of Hayreddin Barbarossa, and Malta."
+span: "1520 – 1566"
+# No cover yet: a cloud run finds no image. The story is a draft until its images are found.
+draft: true
+languages: [en]               # widened to the site's languages at the translation step
+default_language: en
+# A first extent, for the survey, the one of ottoman-selim-i: Algiers and most of Spain in the west, Diu in the
+# east, Vienna and the Polish border in the north, Aden in the south. The map design settles it.
+extent: [-6.0, 11.0, 75.0, 51.0]
+land: [Turkey, Greece, Bulgaria, Macedonia, Albania, Serbia, Kosovo, Montenegro, Bosnia and Herz., Croatia, Slovenia, Hungary, Slovakia, Austria, Romania, Moldova, Ukraine, Russia, Poland, Belarus, Lithuania, Italy, San Marino, Vatican, Malta, France, Monaco, Spain, Portugal, Andorra, Algeria, Tunisia, Libya, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Saudi Arabia, Yemen, Kuwait, Iraq, Iran, Georgia, Armenia, Azerbaijan, India]
+# A first list of the countries drawn with borders, and a first set of families, the ones of ottoman-selim-i that
+# this reign still needs: the map design settles both. The build asks for the two fields.
+countries: [Portugal, Spain, Andorra, France, Monaco, Switzerland, Italy, San Marino, Vatican, Malta, Austria, Germany, Czechia, Slovakia, Poland, Lithuania, Belarus, Slovenia, Croatia, Bosnia and Herz., Montenegro, Albania, Serbia, Kosovo, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Russia, Hungary, Turkey, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Sudan, Libya, Tunisia, Algeria, Morocco, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Kuwait, Iraq, Iran, Georgia, Armenia, Azerbaijan, Turkmenistan, Uzbekistan, Afghanistan, Pakistan, India, Eritrea, Ethiopia, Djibouti, Somalia]
+families:
+  venice: {priority: 0, color: '#4da495', color_dark: '#92dacb', pattern: hatch, aliases: [venetians]}
+  knights: {priority: 0, color: '#5d6d7e', color_dark: '#95a5b5', pattern: cross, aliases: [hospitallers, knights-of-rhodes]}
+  ottomans: {priority: 1, color: '#b5352a', color_dark: '#e8695c', aliases: [ottoman, janissaries]}
+  safavids: {priority: 3, color: '#0f6f80', color_dark: '#55b9c9', aliases: [safavid, persia]}
+  crimea: {priority: 8, color: '#8e5fd6', color_dark: '#c3a3f2', aliases: [tatars]}
+  papacy: {priority: 12, color: '#e6b800', color_dark: '#ffd84d', pattern: dots, aliases: [papal-states]}
+  france: {priority: 14, color: '#2a52be', color_dark: '#6f8fe6', aliases: [french]}
+  spain: {priority: 15, color: '#b7950b', color_dark: '#e5c44a', aliases: [castile, aragon, spanish]}
+  portugal: {priority: 16, color: '#3a4fa0', color_dark: '#7f90dd', pattern: dots, aliases: [portuguese]}
+  hafsids: {priority: 17, color: '#c9a227', color_dark: '#ecd06a', pattern: cross}
+  water: {priority: 31, color: '#5b9bd5', color_dark: '#2c5d87'}
+smoothing: 4
+max_zoom: 14

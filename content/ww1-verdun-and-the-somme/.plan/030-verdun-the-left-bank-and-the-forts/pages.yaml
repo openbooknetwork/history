@@ -1,0 +1,63 @@
+- id: the-left-bank
+  title: "The Left Bank"
+  date: "6 March 1916"
+  when: 1916-03-06
+  tells: >-
+    Why the attack spreads to the left bank, west of the Meuse. On 6 March the Germans widen the battle across the
+    river to silence the French guns there: the ground of the left bank, the ridges of Le Mort-Homme and Côte 304 north-west of the
+    town, the French line in front of them, and the German corps that will attack. The page stops where the fighting
+    starts; the phase pages tell the battle from March to June.
+  markers: [verdun-town, bois-des-corbeaux, le-mort-homme, cote-304, avocourt, malancourt, fort-douaumont, fort-vaux, fort-souville, thiaumont, fleury]
+  battles:
+    - { id: verdun-left-bank-1916, phases: true }
+- id: verdun-le-mort-homme
+  title: "Verdun: Le Mort-Homme"
+  date: "6 – 19 March 1916"
+  when: 1916-03-06
+  tells: >-
+    Phase one. From 6 March the Germans attack on the left bank, through the Bois des Corbeaux towards Le
+    Mort-Homme, and the fighting runs on to the middle of March.
+  phase_of: verdun-left-bank-1916
+  markers: []
+  battles: []
+- id: avocourt-and-malancourt
+  title: "Verdun: Avocourt and Malancourt"
+  date: "20 March – April 1916"
+  when: 1916-03-20
+  tells: >-
+    Phase two. From 20 March the Germans attack further west, at Avocourt and Malancourt. Their attack on both banks
+    on 9 April fails everywhere except on Le Mort-Homme. The German command argues whether to stop the offensive or
+    go on, and goes on.
+  phase_of: verdun-left-bank-1916
+  markers: []
+  battles: []
+- id: cote-304-and-douaumont
+  title: "Verdun: Côte 304 and Douaumont"
+  date: "May 1916"
+  when: 1916-05-01
+  tells: >-
+    Phase three. Pétain goes up to command the army group and Nivelle takes the Second Army. The fight on the left
+    bank turns on Côte 304. On 22 May the French attack Fort Douaumont, and the attack fails.
+  phase_of: verdun-left-bank-1916
+  markers: []
+  battles: []
+- id: fort-vaux
+  title: "Verdun: Fort Vaux"
+  date: "1 – 7 June 1916"
+  when: 1916-06-01
+  tells: >-
+    Phase four. On 1 June the Germans attack Fort Vaux on the right bank and reach its top. Major Raynal's garrison
+    fights on in the passages underground, and gives the fort up on 7 June when its water is gone.
+  phase_of: verdun-left-bank-1916
+  markers: []
+  battles: []
+- id: fleury-and-thiaumont
+  title: "Verdun: Fleury and Thiaumont"
+  date: "22 – 25 June 1916"
+  when: 1916-06-22
+  tells: >-
+    Phase five. On 22 June the Germans fire gas shells on the French guns, and on the 23rd attack and take Thiaumont
+    and Fleury, the high point of the German advance. The attack is stopped on the 25th.
+  phase_of: verdun-left-bank-1916
+  markers: []
+  battles: []

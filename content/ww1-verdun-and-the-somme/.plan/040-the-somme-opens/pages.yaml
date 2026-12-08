@@ -1,0 +1,59 @@
+- id: the-plan-on-the-somme
+  title: "A British Battle"
+  date: "24 June 1916"
+  when: 1916-06-24
+  tells: >-
+    The plan for the Somme as it stands on 24 June. The joint offensive agreed at Chantilly was to be a French
+    battle, but Verdun has cut the French share to about a dozen divisions, so the British lead: Haig, with
+    Rawlinson's Fourth Army from Gommecourt to Maricourt, and Foch's army group, with Fayolle's Sixth Army astride
+    the Somme. Most of the British infantry are Kitchener's Army, volunteers of 1914 with little training, many
+    in Pals battalions raised from one town or one trade (both explained once). Facing them, the German 2nd Army
+    holds a first and a second position along the high ground from Serre to Montauban.
+  markers: [gommecourt, serre, thiepval, la-boisselle, fricourt, montauban, maricourt, albert, peronne]
+  battles: []
+- id: the-week-of-shelling
+  title: "A Week of Shelling"
+  date: "24 June – 1 July 1916"
+  when: 1916-06-24
+  tells: >-
+    From 24 June more than 1,500 British guns shell the German lines for a week; mines
+    are dug under the German line at Hawthorn Ridge and La Boisselle (Lochnagar). In many places the shells leave
+    the wire uncut and the deep German dugouts whole, and the garrisons wait below. The French guns, heavier for
+    their front, do better south of the river. The card of the opening battle stands here; its phase pages follow.
+  markers: [hawthorn-ridge, lochnagar, schwaben-redoubt, leipzig-salient]
+  battles:
+    - { id: somme-opening-1916, phases: true }
+- id: the-somme-the-north-on-1-july
+  title: "The Somme: the north on 1 July"
+  date: "1 July 1916"
+  when: 1916-07-01
+  tells: >-
+    At 7.30 in the morning the British attack in the north, from Gommecourt to the Albert–Bapaume road: at Serre,
+    Beaumont-Hamel, Thiepval and La Boisselle the machine-gunners come up from their dugouts, and the attack fails
+    against uncut wire and German guns. Here falls most of the day's British loss, about 57,000 men, of whom more
+    than 19,000 are dead, the British official history's count.
+  phase_of: somme-opening-1916
+  markers: []
+  battles: []
+- id: the-somme-the-south-on-1-july
+  title: "The Somme: the south on 1 July"
+  date: "1 July 1916"
+  when: 1916-07-01
+  tells: >-
+    In the south the British right takes Mametz and Montauban, and Fayolle's Sixth Army, attacking on both banks
+    of the Somme, takes all it was asked to, at a cost of about 1,600 men.
+  phase_of: somme-opening-1916
+  markers: []
+  battles: []
+- id: the-somme-to-the-second-line
+  title: "The Somme: to the second line"
+  date: "2 – 13 July 1916"
+  when: 1916-07-02
+  tells: >-
+    Haig gives up the attack in the north and presses on in the south. The French cross the Flaucourt plateau
+    towards Péronne, to Biaches and Barleux. The British take La Boisselle, Contalmaison and Mametz Wood and fight
+    at Ovillers and Trônes Wood, and come up to the German second line from Bazentin to Longueval, while the
+    Germans bring up divisions to hold it.
+  phase_of: somme-opening-1916
+  markers: []
+  battles: []

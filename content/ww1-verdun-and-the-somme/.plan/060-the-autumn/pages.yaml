@@ -1,0 +1,31 @@
+- id: mud-on-the-somme
+  title: "Mud on the Somme"
+  date: "October 1916"
+  when: 1916-10-01
+  tells: >-
+    Rain turns the Somme to mud. The Fourth Army fights at Le Transloy and takes Eaucourt and Le Sars, but not the
+    Butte de Warlencourt. Gough's Reserve Army fights on the heights above the Ancre for the Schwaben Redoubt and
+    Regina Trench, and Haig cuts his plans down. Behind the German front, work has begun on the Siegfried Line, which
+    the Allies will call the Hindenburg Line.
+  markers: [le-transloy, eaucourt, le-sars, butte-de-warlencourt, sailly-saillisel, schwaben-redoubt-october, regina-trench, siegfried-line]
+  battles: []
+- id: douaumont-retaken
+  title: "Douaumont Retaken"
+  date: "24 October – 2 November 1916"
+  when: 1916-10-24
+  tells: >-
+    At Verdun, after days of shelling, three French divisions under Mangin go forward behind a creeping barrage and
+    retake Fort Douaumont on 24 October. The Germans leave Fort Vaux on 2 November.
+  markers: [douaumont-october, vaux-november, thiaumont-october, fleury-october, haudromont, damloup]
+  battles:
+    - { id: douaumont-vaux-1916, phases: false }
+- id: the-ancre
+  title: "The Ancre"
+  date: "13 – 18 November 1916"
+  when: 1916-11-13
+  tells: >-
+    Gough's army attacks astride the Ancre. It takes Beaumont-Hamel, St Pierre Divion and Beaucourt, but not Serre,
+    and on 18 November the battle of the Somme ends in snow.
+  markers: [beaumont-hamel, beaucourt, st-pierre-divion, serre-november, redan-ridge, grandcourt]
+  battles:
+    - { id: ancre-1916, phases: false }

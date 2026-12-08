@@ -12,3 +12,5 @@
 - 8 Dec 2026. cloud ruling: the brief agreed as it stands after the rulings — 43 pages in 8 sections (3, 6, 6, 5, 7, 6, 4, 6).
 - 8 Dec 2026. step final-brief: done — coverage ruled for 010 and 020, 10 points settled (6 change-brief, 4 keep-brief), brief agreed at 43 pages, rules.md written, brief cut into 8 slices.
 - 8 Dec 2026. session outline-20261208T230152-c4bd3593: ended. step survey: done — the source map, 34 Wikipedia articles and 4 references read. step final-brief: done, as above. Cost so far: 2.26 usd.
+- 8 Dec 2026. cloud ruling: the page lists agreed as they stand — 43 pages in 8 sections (3, 6, 6, 5, 7, 6, 4, 6), each section's count the brief's; the editor read them together first.
+- 8 Dec 2026. session pre-plan-20261208T230857-495ebe3d: ended. step pre-plans: done — eight page lists, 43 pages. step pre-plan-check: done — the editor read them, the lists agreed. Cost so far: 7.88 usd.

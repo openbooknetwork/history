@@ -1,0 +1,85 @@
+- id: georgette
+  title: "Georgette: the Lys"
+  date: "9 April 1918"
+  when: 1918-04-09
+  tells: >-
+    With Michael halted before Amiens, the supreme command turns north to Flanders. "Georgette" is to break the
+    British First Army on the Lys, push the Second Army aside and drive for the Channel ports of Calais, Dunkirk
+    and Boulogne through which the British are supplied. The front from Armentières to Festubert, the Portuguese
+    2nd Division in its centre, and the railway town of Hazebrouck behind it; Foch's powers, widened at Beauvais
+    on 3 April, frame what the allies can send. The phase pages tell the fighting.
+  markers: [armentieres, festubert, estaires, hazebrouck, calais, dunkirk]
+  battles:
+    - id: lys-1918
+      phases: true
+- id: lys-the-break
+  title: "The Lys: backs to the wall"
+  date: "9–11 April 1918"
+  when: 1918-04-09
+  tells: >-
+    After a bombardment from the evening of 7 April, the German Sixth Army attacks on the morning of 9 April with
+    eight divisions in gas and fog and overruns the Portuguese 2nd Division on its front of about 11 km; the
+    Germans break 15 km of front and reach Estaires on the Lys, where British reserves halt them. On the 10th the
+    Sixth Army takes Armentières and the Fourth Army attacks north of it and takes Messines. On 11 April Haig
+    issues his order "with our backs to the wall".
+  phase_of: lys-1918
+  markers: []
+  battles: []
+- id: lys-hazebrouck-and-kemmel
+  title: "The Lys: Hazebrouck and the Kemmelberg"
+  date: "12–29 April 1918"
+  when: 1918-04-12
+  tells: >-
+    The Sixth Army drives on Hazebrouck, takes Merville and is stopped on 13 April by the 1st Australian Division
+    before Nieppe Forest; Bailleul falls on the 15th. Plumer gives up the ridge of Passchendaele, won in 1917, and
+    falls back to Ypres, and the Belgians hold at Merckem. Foch agrees on 14 April to send French reserves, and a
+    French division takes over the Kemmelberg. The Fourth Army takes it on 25 and 26 April and the Scherpenberg on
+    the 29th, and the offensive is called off without a new break.
+  phase_of: lys-1918
+  markers: []
+  battles: []
+- id: blucher-yorck
+  title: "Blücher-Yorck: the Aisne"
+  date: "27 May – 6 June 1918"
+  when: 1918-05-27
+  tells: >-
+    To draw French reserves from Flanders, the supreme command strikes the Chemin des Dames. On 27 May a
+    bombardment of over 4,000 guns and gas fall on Duchêne's French Sixth Army and four tired British divisions
+    massed in the front trenches against Pétain's orders; the Germans break a 40 km gap between Reims and
+    Soissons, cross the Aisne in under six hours and reach the Vesle by nightfall. By 30 May Ludendorff turns the
+    diversion into a drive to the Marne, which comes within about 56 km of Paris by 3 June in one source and 70 km
+    in another, and halts about 6 June, short of reserves and supplies.
+  markers: [chemin-des-dames, soissons, reims, vesle]
+  battles:
+    - id: aisne-1918
+      phases: false
+- id: the-americans-in-the-line
+  title: "Cantigny and Belleau Wood"
+  date: "28 May – June 1918"
+  when: 1918-05-28
+  tells: >-
+    On 28 May the American 1st Division takes Cantigny, the first American attack of the war, and holds it against
+    German counter-attacks. On 31 May machine-gunners of the 3rd Division help the French hold the Marne bridges at
+    Château-Thierry. From 6 June the Marines of the 2nd Division attack Hill 142 and then Belleau Wood and
+    Bouresches, and fight for three weeks and thousands of casualties before the wood is theirs.
+  markers: [cantigny, chateau-thierry, belleau-wood, hill-142, bouresches]
+  battles:
+    - id: cantigny-1918
+      phases: false
+    - id: belleau-wood-1918
+      phases: false
+- id: gneisenau
+  title: "Gneisenau: the Matz, and the balance of June"
+  date: "9 June – end of June 1918"
+  when: 1918-06-09
+  tells: >-
+    "Gneisenau" is to widen the salient westward along the Matz and link it with the salient at Amiens. The
+    French, warned by prisoners, meet the bombardment of 9 June in depth; 21 German divisions on a front of about
+    23 miles still advance 9 miles. On 11 June Mangin strikes back near Compiègne with four divisions and 150
+    tanks and no bombardment, and the attack is called off the next day. The balance at the end of June: heavy
+    German losses with no reserves to replace them, the best troops gone, a longer front to hold than in March,
+    and the Americans arriving in strength.
+  markers: [matz, compiegne]
+  battles:
+    - id: matz-1918
+      phases: false

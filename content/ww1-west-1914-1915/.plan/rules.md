@@ -50,3 +50,8 @@ The rules every agent of this story follows, beyond `agents/`.
   armies of the same number are kept apart by the country's name.
 - **Belgian towns** take the form the names step gives them for 1914 (Louvain or Leuven, Nieuport or
   Nieuwpoort, Dixmude or Diksmuide).
+
+## Claims not told
+- **Two loss figures are `thin` and are left out**, from every card and every text: the losses at Liège
+  (claim 010.24) and the German Sixth and Seventh Armies' losses of August in Lorraine (claim 010.44). Each rests
+  on a Wikipedia article alone. The Liège card and the Sarrebourg and Morhange card carry no figure for them.

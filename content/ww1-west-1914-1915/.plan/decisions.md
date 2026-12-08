@@ -9,3 +9,7 @@
 - step pre-plans: done, 2026-12-08 — each section's `pages.yaml`, 48 pages.
 - step pre-plan-check: done, 2026-12-08 — the editor's review passed and the page lists were agreed.
 - session pre-plan-20261208T230804-9af0dc40: ended. Workflow pre-plan done, 2026-12-08; cost so far 9.27 usd.
+- step research: done, 2026-12-08 — nine files of claims in `research/`, each reviewed.
+- cloud ruling: thin claim 010.24, the losses at Liège, is not told — it rests on Battle_of_Liège.wiki alone; no strong source carries a count. A rule in rules.md.
+- cloud ruling: thin claim 010.44, the German losses of August in Lorraine, is not told — it rests on Battle_of_Lorraine.wiki alone. A rule in rules.md.
+- 2026-12-08: the container restarted while `names` was at work in the plan workflow; the server restored session plan-20261208T231428-975d4382 and the launcher was run again with `--session`.

@@ -4,3 +4,4 @@
 - As the session started the Winslow tools were not connected (connection refused). One search of the tools for `winslow` brought them, as "The server" in agents/cloud.md says.
 - `harita sources`: 31 fetched, 32 failed. Every failure is an article of encyclopedia.1914-1918-online.net, which answers this container with a bot check. The 29 Wikipedia articles, Falkenhayn's memorandum (germanhistorydocs.org) and Jankowski's paper (history.org.uk) were fetched.
 - The first build "so no agent starts cold" ends with `no pages`: a story with a brief alone has nothing to build. Nothing was warmed.
+- The container was restarted in the middle of `plan`, while the map-architect worked: the launcher, its agents and the server stopped. The files stayed. The session plan-20261208T231641-22033275 died with the server and left no manifest to restore, so `plan` was started again in a new session, whose checks read the disk.

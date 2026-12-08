@@ -8,7 +8,7 @@
 // How the zones fit. The build cuts every zone by the zones of a lower priority number that share any of its pages,
 // once for the whole story. So a zone needs a true edge only against the families of a higher number:
 //   - the small states (priority 0) lie on top: the Knights, Venice, Naxos, Chios, Dulkadir, Ramazan, the Sharifate
-//     and Savoy. venice-1520 is the shared venice-1503 through shared/zones.yaml, and venice-1540 is it without the islands of Naxos;
+//     and Savoy. venice-1520 is the outline of the shared venice-1503 without the islands of Naxos, and venice-1540 is it after the peace;
 //   - the Ottoman state (2) is one zone a stage, each the stage before with what the sultan took;
 //   - a state that only loses land to a family of a lower number keeps one outline, and its stages are entries of
 //     shared/zones.yaml: hungary-1520, -1521 and -1526 are hungary-1451 cut by the Ottoman stages of their pages;
@@ -85,8 +85,9 @@ z.zone('naxos-1520', { family: 'naxos', name: 'Duchy of Naxos' }, NAXOS, { insid
 // Venice: the shared venice-1503; venice-1540 drops the islands of Naxos, which it holds as sea round the Cyclades
 const VEN03 = outlineOf('venice-1503', 'the lands of the Republic of Venice at the peace of 1503, its last places in the Morea and the islands Venetian until 1540 (050.48)', { tol: 0 });
 const V20 = z.diff(VEN03, NAXOS);
-// venice-1520 itself is the shared venice-1503, through its entry in shared/zones.yaml, as the design gives it (shared:
-// venice-1503), and the task's check holds it to that outline whole; V20 is only the base of venice-1540 here
+// venice-1520 is that outline without the duchy's islands: Venice and Naxos have one priority, so the build cuts
+// neither by the other, and the whole outline overlapped naxos-1520 by 1540 km2 on the pages that show both
+z.zone('venice-1520', { family: 'venice', name: 'Republic of Venice' }, V20, { inside: pick('Venice', 'Zara', 'Corfu', 'Candia', 'Nicosia', 'Cerigo', 'Tinos', 'Nauplia', 'Monemvasia'), outside: pick('Naxos') });
 // what Venice gave up by the peace of 1540 (050.48): Nauplia, Monemvasia, Nadin and Vrana, and the islands Hayreddin took
 // (050.10); Tinos, Cerigo and Crete stay Venetian, and so do the duchy's islands, which are Naxos's
 const NAUPLIA = z.inter(V20, z.mask([[22.55, 37.4], [23.05, 37.4], [23.05, 37.75], [22.55, 37.75]]));
@@ -111,12 +112,24 @@ z.zone('savoy-1543', { family: 'savoy', name: 'Duchy of Savoy' }, NICE, { inside
 // ---------------------------------------------------------------------------------------------------------------
 // The Ottoman state, stage by stage
 
+// A drawn edge pulled `km` across a neighbour's edge inside the box [west, south, east, north]. An outline taken
+// from another story lies on the shared outline of its neighbour within some metres, at other points (four
+// decimals against five), so the build's cut leaves the two edges side by side, crossing each other, and rounds
+// each apart: the rounded corners then overlap. Pulled across, the edge is made by the cut and both zones hold it.
+const across = (shape, km, [w, s, e, n]) => z.union(shape, z.inter(z.grow(z.inter(shape, z.mask([[w - 0.1, s - 0.1], [e + 0.1, s - 0.1], [e + 0.1, n + 0.1], [w - 0.1, n + 0.1]])), km), z.mask([[w, s], [e, s], [e, n], [w, n]])));
+
 // 1520: the state Selim left, the outline ottomans-1517 of ottoman-selim-i (010.5), with the Kurdish beys of Diyarbekir,
 // who came over in 1515 and 1516 and were in that story a zone of their own, and Algiers under Hayreddin (040.42)
-const O20 = z.union(
+const O20_OUTLINE = z.union(
   outlineOf('ottomans-1517', 'the Ottoman state at Selim I\'s death, the conquests of 1514 to 1517 that doubled it (010.5)', { tol: 0 }),
   outlineOf('kurdish-beys-1516', 'the lands of the Kurdish beys of Diyarbekir, who came over to Selim in 1515 and 1516, part of the eastern Anatolia he annexed (010.5)', { tol: 0 }),
   outlineOf('algiers-1519', 'Algiers and the Mitidja, Ottoman land under Hayreddin as beylerbey since 1519 and 1520 (040.42)', { tol: 0 }));
+// Two repairs of overlaps the build found, both where this outline ran on a neighbour's edge without its points:
+//   - round Dulkadir, from its west side by the south and the north to 37.93 E, the edge goes 1 km into the beylik.
+//     dulkadir-1520 lies on top and cuts it back to its own edge, so no border moves (the build counted 8.0 km2);
+//   - on the Danube below Smederevo the edge goes 300 m across the river into Hungary, which the Ottoman stages cut:
+//     a corner of 1.4 km2 there was rounded on the Hungarian side alone.
+const O20 = across(across(O20_OUTLINE, 1, [36.2, 37.0, 37.93, 39.8]), 0.3, [21.28, 44.775, 21.45, 44.84]);
 const oIn = pick('Istanbul', 'Cairo', 'Damascus', 'Algiers', 'Kilia', 'Akkerman', 'Amid', 'Bitlis', 'Erzincan');
 z.zone('ottomans-1520', { family: 'ottomans', name: 'Ottoman Empire' }, O20, { inside: oIn, outside: pick('Belgrade', 'Rhodes', 'Baghdad', 'Tunis', 'Elbistan', 'Erzurum', 'Van', 'Tighina') });
 
@@ -277,7 +290,10 @@ const BOHEMIA = 'the lands of the crown of Bohemia, Bohemia, Moravia, Silesia an
 z.zone('habsburgs-1526', { family: 'habsburgs', name: 'Habsburg lands' },
   z.union(outlineOf('austria-1400', AUSTRIA, { tol: 0 }), outlineOf('bohemia-1458', BOHEMIA, { tol: 0 }), outlineOf('moravia-1400', BOHEMIA, { tol: 0 }), outlineOf('silesia-1400', BOHEMIA, { tol: 0 }), outlineOf('lusatia-1400', BOHEMIA, { tol: 0 })),
   { inside: pick('Vienna', 'Graz', 'Innsbruck', 'Prague', 'Brno', 'Wroclaw'), outside: pick('Krakow', 'Pozsony', 'Venice') });
-z.zone('poland-1520', { family: 'poland', name: 'Kingdom of Poland' }, outlineOf('poland-1481', 'the Kingdom of Poland with the Grand Duchy of Lithuania, Zápolya\'s refuge in 1528 (020.60)', { tol: 0.005 }), { inside: pick('Krakow', 'Kiev'), outside: pick('Wroclaw', 'Kassa', 'Suceava') });
+// A repair of an overlap the build found: at the corner of the Moldavian border north of the Prut (25.21 E, 48.80 N) the
+// edge goes 500 m into Moldavia, which cuts Poland back to its own edge, so no border moves. The corner of 1.8 km2
+// was rounded on the Moldavian side alone.
+z.zone('poland-1520', { family: 'poland', name: 'Kingdom of Poland' }, across(outlineOf('poland-1481', 'the Kingdom of Poland with the Grand Duchy of Lithuania, Zápolya\'s refuge in 1528 (020.60)', { tol: 0.005 }), 0.5, [25.15, 48.76, 25.36, 48.85]), { inside: pick('Krakow', 'Kiev'), outside: pick('Wroclaw', 'Kassa', 'Suceava') });
 z.zone('portugal-1520', { family: 'portugal', name: 'Portugal' }, outlineOf('portugal-1481', 'the Kingdom of Portugal in Iberia, whose fleets the Ottomans met in the Indian Ocean (050.15)'), { inside: pick('Lisbon'), outside: pick('Madrid') });
 
 // Spain: the crowns of Charles V in the south, the outline spain-1504 of ottoman-selim-i, with Tripoli (070.15), Malta and

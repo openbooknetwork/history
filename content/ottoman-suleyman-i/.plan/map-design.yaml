@@ -23,7 +23,7 @@ families:
     sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
   - id: naxos
     state: "The Duchy of Naxos, the Cyclades of its dukes, under the sultan's tribute from 1537 or 1538."
-    priority: -1
+    priority: 0
     color: "#c2185b"
     color_dark: "#f06292"
     pattern: dots
@@ -597,12 +597,11 @@ zones:
     sections: ["070", "080"]
   - id: venice-1520
     family: venice
-    land: "The city and its mainland, Dalmatia, Corfu and the Ionian islands, Crete, Cyprus, its Aegean islands, and Nauplia and Monemvasia in the Morea."
+    land: "The city and its mainland, Dalmatia, Corfu and the Ionian islands, Crete, Cyprus, its Aegean islands without the Cyclades of the dukes of Naxos, and Nauplia and Monemvasia in the Morea."
     years: "1520 to October 1540"
-    basis: "The outline of the shared venice-1503, which ottoman-selim-i drew to 1520; its last places in the Morea and the islands are Venetian until the peace of 1540 (050.48)."
+    basis: "The outline of the shared venice-1503, which ottoman-selim-i drew to 1520, without the islands of naxos-1520, which that outline covers and this story draws as the duchy's; its last places in the Morea and the islands are Venetian until the peace of 1540 (050.48)."
     claims: ["050.48"]
     reconstruction: "true"
-    shared: venice-1503
     sections: ["010", "020", "030", "040", "050", "060"]
     pages: { "060": ["buda-province"] }
   - id: venice-1540

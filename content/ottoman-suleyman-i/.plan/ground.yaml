@@ -996,6 +996,14 @@ zones:
     other_km: 0
     inside: {Naxos: ok, Paros: ok, Santorini: ok, Milos: ok}
     outside: {Tinos: ok, Mykonos: ok, Chios: ok}
+  venice-1520:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    edge_km: 9696
+    sourced_km: 0
+    estimated_km: 9696
+    other_km: 0
+    inside: {Venice: ok, Zara: ok, Corfu: ok, Candia: ok, Nicosia: ok, Cerigo: ok, Tinos: ok, Nauplia: ok, Monemvasia: ok}
+    outside: {Naxos: ok}
   venice-1540:
     lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
     edge_km: 8603
@@ -1030,133 +1038,133 @@ zones:
     outside: {Toulon: ok, Genoa: ok}
   ottomans-1520:
     lines: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
-    edge_km: 22128
+    edge_km: 22113
     sourced_km: 0
-    estimated_km: 22130
-    other_km: 0
+    estimated_km: 21252
+    other_km: 861
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok}
     outside: {Belgrade: ok, Rhodes: ok, Baghdad: ok, Tunis: ok, Elbistan: ok, Erzurum: ok, Van: ok, Tighina: ok}
   ottomans-1521:
     lines: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
-    edge_km: 22278
+    edge_km: 22264
     sourced_km: 0
-    estimated_km: 22281
-    other_km: 0
+    estimated_km: 21402
+    other_km: 862
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Belgrade: ok, Zemun: ok, Sabac: ok}
     outside: {Rhodes: ok, Petrovaradin: ok, Baghdad: ok}
   ottomans-1523:
     lines: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
-    edge_km: 22815
+    edge_km: 22107
     sourced_km: 0
-    estimated_km: 22813
-    other_km: 2
+    estimated_km: 22081
+    other_km: 26
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Belgrade: ok, Rhodes: ok, Kos: ok, Bodrum: ok, Elbistan: ok}
     outside: {Osijek: ok, Petrovaradin: ok, Baghdad: ok}
   ottomans-1526:
     lines: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49]
     cut_by: [41]
-    edge_km: 22946
+    edge_km: 22238
     sourced_km: 222
-    estimated_km: 22690
-    other_km: 34
+    estimated_km: 21959
+    other_km: 57
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Belgrade: ok, Rhodes: ok, Osijek: ok, Ilok: ok, Petrovaradin: ok}
     outside: {Buda: ok, Baghdad: ok, Tunis: ok}
   ottomans-1534:
     lines: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 55, 56]
     cut_by: [36, 37, 41]
-    edge_km: 25021
+    edge_km: 24313
     sourced_km: 1117
-    estimated_km: 23997
+    estimated_km: 23265
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Belgrade: ok, Osijek: ok, Tunis: ok, Bizerte: ok, Baghdad: ok, Kirkuk: ok, Sulaymaniyah: ok, Erzurum: ok}
     outside: {Basra: ok, Tabriz: ok, Van: ok, Kairouan: ok, Kars: ok}
   ottomans-1535:
     lines: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53, 54, 55, 56]
     cut_by: [36, 37, 41]
-    edge_km: 24561
+    edge_km: 23853
     sourced_km: 1117
-    estimated_km: 23537
+    estimated_km: 22806
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Baghdad: ok, Erzurum: ok}
     outside: {Tunis: ok, Basra: ok, Tighina: ok}
   ottomans-1538:
     lines: [17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62]
     cut_by: [32, 36, 37, 41]
-    edge_km: 24779
+    edge_km: 24071
     sourced_km: 1240
-    estimated_km: 23656
+    estimated_km: 22924
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Baghdad: ok, Tighina: ok, Aden: ok}
     outside: {Suceava: ok, Tunis: ok, Buda: ok, Zabid: ok}
   ottomans-1541:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 66, 67, 68, 69, 70, 71, 72]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62]
-    edge_km: 27395
+    edge_km: 26687
     sourced_km: 1136
-    estimated_km: 28385
+    estimated_km: 27654
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Baghdad: ok, Tighina: ok, Buda: ok, Pest: ok, Nauplia: ok, Monemvasia: ok, Vrana: ok, Nadin: ok, Aegina: ok, Skyros: ok, Karpathos: ok, Kasos: ok, Zabid: ok, Aden: ok}
     outside: {Esztergom: ok, Szolnok: ok, Tinos: ok, Naxos: ok, Zara: ok, Debrecen: ok, Pecs: ok, Hatvan: ok}
   ottomans-1543:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62]
-    edge_km: 27478
+    edge_km: 26770
     sourced_km: 1115
-    estimated_km: 28494
+    estimated_km: 27763
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Buda: ok, Esztergom: ok, Szekesfehervar: ok, Pecs: ok, Siklos: ok, Valpo: ok, Nauplia: ok}
     outside: {Szigetvar: ok, Gyor: ok, Komarom: ok, Szolnok: ok, Eger: ok, Basra: ok}
   ottomans-1546:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62]
-    edge_km: 27984
+    edge_km: 27276
     sourced_km: 1624
-    estimated_km: 28494
+    estimated_km: 27763
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Baghdad: ok, Basra: ok, Buda: ok}
     outside: {Van: ok, Tabriz: ok, Kars: ok}
   ottomans-1548:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62]
-    edge_km: 28540
+    edge_km: 27832
     sourced_km: 2215
-    estimated_km: 28459
+    estimated_km: 27728
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Baghdad: ok, Basra: ok, Van: ok}
     outside: {Tabriz: ok, Kars: ok, Tripoli: ok}
   ottomans-1551:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62]
-    edge_km: 28873
+    edge_km: 28165
     sourced_km: 2215
-    estimated_km: 28792
+    estimated_km: 28060
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Van: ok, Tripoli: ok}
     outside: {Temesvar: ok, Szolnok: ok, Djerba: ok}
   ottomans-1552:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62, 83]
-    edge_km: 29063
-    sourced_km: 2379
-    estimated_km: 28833
+    edge_km: 28348
+    sourced_km: 2377
+    estimated_km: 28102
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Van: ok, Basra: ok, Baghdad: ok, Erzurum: ok, Tripoli: ok, Temesvar: ok, Lippa: ok, Szolnok: ok, Buda: ok}
     outside: {Eger: ok, Lugos: ok, Kars: ok, Tabriz: ok, Szigetvar: ok, Djerba: ok}
   ottomans-1560:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62, 83, 84]
-    edge_km: 29174
-    sourced_km: 2379
-    estimated_km: 28833
+    edge_km: 28459
+    sourced_km: 2377
+    estimated_km: 28102
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Temesvar: ok, Tripoli: ok, Djerba: ok}
     outside: {Chios: ok, Valletta: ok, Szigetvar: ok}
   ottomans-1566:
     lines: [1, 2, 5, 6, 7, 8, 9, 10, 11, 13, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 85]
     cut_by: [3, 4, 12, 32, 36, 37, 41, 62, 83, 84]
-    edge_km: 29318
-    sourced_km: 2379
-    estimated_km: 28955
+    edge_km: 28603
+    sourced_km: 2377
+    estimated_km: 28224
     other_km: 0
     inside: {Istanbul: ok, Cairo: ok, Damascus: ok, Algiers: ok, Kilia: ok, Akkerman: ok, Amid: ok, Bitlis: ok, Erzincan: ok, Temesvar: ok, Djerba: ok, Chios: ok, Buda: ok, Belgrade: ok, Rhodes: ok, Baghdad: ok, Tripoli: ok, Karpathos: ok, Kasos: ok}
     outside: {Szigetvar: ok, Eger: ok, Valletta: ok, Tabriz: ok, Kars: ok, Naxos: ok}
@@ -1249,10 +1257,10 @@ zones:
     outside: {Krakow: ok, Pozsony: ok, Venice: ok}
   poland-1520:
     lines: [103]
-    edge_km: 5002
+    edge_km: 5005
     sourced_km: 0
     estimated_km: 5002
-    other_km: 0
+    other_km: 3
     inside: {Krakow: ok, Kiev: ok}
     outside: {Wroclaw: ok, Kassa: ok, Suceava: ok}
   portugal-1520:
@@ -1281,7 +1289,7 @@ zones:
     inside: {Madrid: ok, Palermo: ok, Naples: ok, Oran: ok, Bejaia: ok}
     outside: {Valletta: ok, Gozo: ok, Tripoli: ok, Lisbon: ok}
 totals:
-  zones: 34
+  zones: 35
   sourced_lines: 11
   estimated_lines: 103
   sourced_km: 3585

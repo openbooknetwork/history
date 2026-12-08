@@ -86,7 +86,7 @@ const pages = [
         sea([P.palma, [2.68, 39.45], [3.3, 36.9], P.matifu, [3.15, 36.8], P.algiers])),
       // sourced stations (Lane-Poole, Katib Çelebi, Nordman): from the camp at Hamma east along the shore, over the
       // Wadi El Harrach near its mouth, to Cape Matifu; the router keeps it on land behind the beach
-      'charles-1541-retreat': route("Charles V's army falls back along the shore to Cape Matifu, 26 October – 1 November 1541", 'spain',
+      'charles-1541-retreat': route("Charles V's army falls back along the shore to Cape Matifu, 26 – 29 October 1541", 'spain',
         fix('land', [P.hamma, [3.11, 36.735], P.elHarrach, [3.17, 36.73], [3.2, 36.745], [3.225, 36.77], P.matifu])),
       // sourced ends (Lane-Poole, Katib Çelebi); the sea way between is drawn off the coast
       'charles-1541-bejaia': route("A storm drives Charles V's fleet from Cape Matifu to Béjaïa, November 1541", 'spain',

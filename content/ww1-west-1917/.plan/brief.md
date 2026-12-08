@@ -67,8 +67,9 @@ Size: 38 pages in 8 sections, phase pages counted. The owner's limit for a story
   Siegfried position, has been built in the winter from near Arras past Saint-Quentin to Laffaux near Soissons
 - Operation Alberich, from 9 February: villages, roads, bridges and wells in the ground to be given up are
   destroyed, and about 125,000 people are moved out; Crown Prince Rupprecht objects
-- 16 to 20 March: the armies fall back about 40 km to the new line, which is shorter and frees about thirteen
-  divisions; the British enter Bapaume on 17 March and Péronne on 18 March
+- From 22 February the Germans give up ground on the Ancre, a first step back before the main retreat
+- 16 to 20 March: the armies fall back to the new line, which shortens the front by about 40 km and frees about
+  thirteen divisions; the British enter Bapaume on 17 March and Péronne on 18 March
 - Early April: the French attack near Saint-Quentin, the British guns open at Arras on 4 April, and on 6 April
   the United States declares war on Germany
 
@@ -194,6 +195,8 @@ Size: 38 pages in 8 sections, phase pages counted. The owner's limit for a story
 - 21 to 27 November: the fight for Bourlon Wood and its ridge, which the British do not win
 - 30 November to 7 December: the German counter-attack, with a short bombardment and infantry that goes round
   strong points; the British give up most of what they took
+- The night of 1/2 December: a last British night attack on the Passchendaele ridge, by the 8th and 32nd
+  Divisions, fails
 - December 1917: Russia signs an armistice, and German divisions can come west; four American divisions are in
   France; the French army has recovered but waits; both sides look to the spring of 1918
 

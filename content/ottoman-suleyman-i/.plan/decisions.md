@@ -9,3 +9,7 @@
 - step brief: done, 2026-12-08 — the draft brief came with the branch, agreed by the owner for a cloud run.
 - step survey: done, 2026-12-08 — 114 Wikipedia articles and 101 references listed and fetched, sources.md and sources.yaml written; no section rests on wikipedia alone, so no coverage ruling was needed. Cost so far: $6.50.
 - session outline-20261208T014636-d2ed62e5: ended
+- cloud ruling: page lists agreed as they stand — each of the eight sections has the brief's count (5, 5, 4, 4, 4, 4, 6, 5 = 37), phases only at Mohács, Vienna and Malta as the brief has them, and the editor's second round passed every list.
+- step pre-plans: done, 2026-12-08 — the page lists of the eight sections, 37 pages.
+- step pre-plan-check: done, 2026-12-08 — the editor passed the lists in its second round (020 was asked once again), and the lists were agreed by a cloud ruling. Cost so far: $11.91.
+- session pre-plan-20261208T021447-7254b1af: ended

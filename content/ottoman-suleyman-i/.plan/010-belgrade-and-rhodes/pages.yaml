@@ -1,0 +1,52 @@
+- id: the-only-son
+  title: "The Only Son"
+  date: "September 1520"
+  when: 1520-09
+  tells: >-
+    Süleyman, Selim's only son, comes from Manisa and takes the throne in Istanbul unopposed in September 1520. In
+    short, the state he takes: about twice the size of 1512, with Syria, Egypt and the Hejaz, a full treasury and a
+    new fleet, and Rhodes and Belgrade, the two gates his great-grandfather Mehmed II failed at, still in other hands.
+  markers: [manisa-1520, istanbul-1520, cairo-1520, damascus-1520, rhodes-1520, belgrade-1520]
+  battles: []
+- id: janbirdi-at-damascus
+  title: "Janbirdi Rises at Damascus"
+  date: "Autumn 1520 – February 1521"
+  when: 1520-10
+  tells: >-
+    Janbirdi al-Ghazali, the former Mamluk emir Selim left to govern Damascus, rises at the news of Selim's death,
+    calls himself sultan, is joined by Tripoli, Hama and Homs and marches on Aleppo, which holds; the army sent from
+    Istanbul beats him outside Damascus early in 1521, he is put to death and the town is sacked.
+  markers: [damascus-1521, aleppo-1520, hama-1520, homs-1520, tripoli-syria-1520]
+  battles: []
+- id: belgrade
+  title: "Belgrade"
+  date: "May – August 1521"
+  when: 1521-05
+  tells: >-
+    The march on Hungary in 1521: the army leaves Istanbul in May and goes up by Sofia to the Sava; Šabac and Zemun
+    are taken in July, and Belgrade, besieged from the river and the land, falls in August, opening the road up the
+    Danube into Hungary.
+  markers: [istanbul-1521, sofia-1521, sabac-1521, zemun-1521, belgrade-1521]
+  battles:
+    - { id: belgrade-1521, phases: false }
+- id: the-siege-of-rhodes
+  title: "The Siege of Rhodes"
+  date: "June – December 1522"
+  when: 1522-06
+  tells: >-
+    The fleet crosses to Rhodes in June 1522 and the sultan follows overland with the army by Marmaris, landing in
+    July; through the autumn the guns, mines and assaults wear at the bastions of the knights under Grand Master
+    Villiers de L'Isle-Adam, with the walls held by the tongues of the order.
+  markers: [istanbul-1522, marmaris-1522, rhodes-1522]
+  battles:
+    - { id: rhodes-1522, phases: false }
+- id: the-knights-sail
+  title: "The Knights Sail Away"
+  date: "December 1522 – January 1523"
+  when: 1522-12
+  tells: >-
+    The knights give up the town in December on terms and sail away on 1 January 1523, by Crete, with those of the
+    townspeople who choose to go; Rhodes and its islands pass to the sultan, and the sea road from Istanbul to Egypt
+    is open.
+  markers: [rhodes-1523, crete-1523, alexandria-1523, istanbul-1523]
+  battles: []

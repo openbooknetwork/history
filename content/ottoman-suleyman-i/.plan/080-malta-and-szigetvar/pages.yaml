@@ -1,0 +1,38 @@
+- id: djerba
+  title: "Djerba"
+  date: "May 1560"
+  when: 1560-05
+  tells: Piyale Pasha's fleet falls on the galleys of a league under Spain, with Genoa, the pope, the knights and the Italian states, at anchor off Djerba, sinks or takes half of them and besieges the fort the league had built, and the sultan's galleys rule the middle sea.
+  markers: [djerba, djerba-fort, tripoli, istanbul, messina]
+  battles:
+    - { id: djerba-1560, phases: false }
+- id: the-siege-of-malta
+  title: "The Siege of Malta"
+  date: "May – September 1565"
+  when: 1565-05-18
+  tells: The sultan's fleet under Piyale Pasha, with Mustafa Pasha's army, sails from Istanbul and lands at Marsaxlokk in May 1565; the knights under Grand Master Valette hold the forts of the harbour, St Elmo, Birgu and Senglea, and wait for help from Sicily. How many each side is, given with the doubt of the authors, and what hangs on the island. The page stops as the siege starts; Turgut Reis's coming from Tripoli, St Elmo, Birgu and Senglea, and the relief are the phase pages'.
+  markers: [istanbul, marsaxlokk, fort-st-elmo, birgu, senglea, mdina, tripoli, messina]
+  battles:
+    - { id: malta-1565, phases: true }
+- id: sokollu-and-chios
+  title: "Sokollu and Chios"
+  date: "June 1565 – April 1566"
+  when: 1566-04
+  tells: Sokollu Mehmed Pasha is made grand vizier on the death of Semiz Ali Pasha in June 1565, and in April 1566 Piyale Pasha takes Chios, the last island of the Genoese maona in the Aegean.
+  markers: [istanbul, chios, chios-town]
+  battles: []
+- id: the-last-campaign
+  title: "The Last Campaign"
+  date: "May – September 1566"
+  when: 1566-05
+  tells: The sultan, old and ill, is carried with the army from Istanbul up the Danube road into Hungary; he turns on Szigetvár, which Nikola Zrinski holds, and the siege begins in August; he dies in his tent in the night of 6 to 7 September, a day before the fort falls in Zrinski's last sortie.
+  markers: [istanbul, belgrade, semlin, mohacs, szigetvar, siklos, gyula]
+  battles:
+    - { id: szigetvar-1566, phases: false }
+- id: the-empire-of-1566
+  title: "The Empire of 1566"
+  date: "September – October 1566"
+  when: 1566-09-08
+  tells: Sokollu keeps the sultan's death secret from the army until Selim II is on the throne and has come to Belgrade; the army marches home, and the state of 1566 stands beside the state of 1520 that Süleyman took over.
+  markers: [szigetvar, belgrade, kutahya, istanbul, buda, baghdad, algiers, tripoli, rhodes]
+  battles: []

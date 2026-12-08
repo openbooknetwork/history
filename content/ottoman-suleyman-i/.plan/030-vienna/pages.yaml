@@ -1,0 +1,43 @@
+- id: buda-for-zapolya
+  title: "A King Set Up at Buda"
+  date: "May – September 1529"
+  when: 1529-05
+  tells: >-
+    Süleyman marches out of Istanbul in May 1529 and up the Danube in the rain. On the field of Mohács, in August,
+    John Zápolya does homage to him. Buda is besieged from late August, its garrison of Ferdinand's men gives up
+    on 8 September, and Zápolya is set on the throne there as the sultan's vassal.
+  markers: [istanbul-1529, belgrade-1529, mohacs-1529, buda-1529]
+  battles: []
+- id: vienna
+  title: "Vienna"
+  date: "27 September – 15 October 1529"
+  when: 1529-09-27
+  tells: >-
+    The army reaches Vienna late, at the end of September, with the heavy guns left behind in the mud. Who holds
+    the city for Ferdinand, who leads the sultan's army, and what hangs on the siege before winter. The numbers on
+    each side are in doubt, and the page gives them with the authors who give them. The page stops as the siege
+    starts; the ring and the cut bridges, the mines, the assaults at the Carinthian gate and the end are the phase
+    pages'.
+  markers: [vienna, carinthian-gate, buda-1529]
+  battles: [{ id: vienna-1529, phases: true }]
+- id: guns
+  title: "Güns"
+  date: "1530 – August 1532"
+  when: 1530
+  tells: >-
+    In 1530 Ferdinand takes back Esztergom and other forts and besieges Zápolya in Buda, without success; this is
+    a line of the text, with no card. In 1532 the sultan marches again. The small fortress of Güns, held by
+    Nikola Jurišić, stops the army for most of August. Charles V gathers an army at Vienna, and the two never
+    meet. Whether Vienna or a battle in the field with Charles was the goal is in doubt, and the page says so.
+  markers: [esztergom, buda-1529, guns, vienna]
+  battles: [{ id: guns-1532, phases: false }]
+- id: coron-and-the-peace
+  title: "Coron and the Peace of 1533"
+  date: "September 1532 – 1533"
+  when: 1532-09
+  tells: >-
+    While the sultan is in Hungary, Andrea Doria, the emperor's admiral, sails into Greek waters and takes Coron
+    in the Morea in September 1532. The sultan has no fleet to answer him. In 1533 the sultan makes peace with
+    Ferdinand at Istanbul: each king of Hungary keeps what he holds.
+  markers: [coron, istanbul-1529, buda-1529, vienna]
+  battles: []

@@ -86,6 +86,7 @@ and the rout.
   and Zápolya is set on the throne there
 - Vienna, late September to mid October 1529: a late start, rain, and the heavy guns left behind; mines and
   assaults at the Carinthian gate; the siege is given up before winter
+- 1530: Ferdinand takes back Esztergom and other forts and besieges Zápolya in Buda, without success
 - The campaign of 1532: the small fortress of Güns holds the army for most of August; Charles V gathers an army
   at Vienna, and the two never meet
 - The same year Andrea Doria, the emperor's admiral, takes Coron in the Morea: the sultan has no answer at sea
@@ -120,6 +121,7 @@ positions in the accounts from inside the walls, in the sultan's campaign diary 
 **Tells:**
 - 1537: with France, a landing in Apulia and the siege of Corfu, given up in September; war with Venice, and
   Hayreddin takes its islands of the Aegean
+- The same year in Hungary: Ferdinand's army, sent against Osijek, is destroyed at Gorjani in October 1537
 - The pope, the emperor and Venice form a Holy League; Preveza, 28 September 1538: Hayreddin comes out of the
   gulf against a larger fleet under Andrea Doria, who draws off and loses ships
 - The same year in the east: Hadım Süleyman Pasha sails from Suez, takes Aden and fails before the Portuguese at
@@ -168,7 +170,8 @@ positions in the accounts from inside the walls, in the sultan's campaign diary 
 ### 080 malta-and-szigetvar, 1560 – 1566
 
 **Tells:**
-- Djerba, 1560: Piyale Pasha destroys a Spanish fleet, and the sultan's galleys rule the middle sea
+- Djerba, 1560: Piyale Pasha destroys the fleet of a league under Spain, with Genoa, the pope, the knights and
+  the Italian states, and the sultan's galleys rule the middle sea
 - Malta, May to September 1565: Fort St Elmo taken at great cost, Turgut Reis killed, the knights hold Birgu and
   Senglea, and a relief force from Sicily ends the siege
 - Sokollu Mehmed Pasha is made grand vizier in 1565; Chios is taken from the Genoese in 1566

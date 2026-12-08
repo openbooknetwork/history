@@ -1,0 +1,7 @@
+- cloud ruling: settle-brief, 14 points against the brief — 10 change-brief (Liège 16 Aug; Alsace to 26 Aug; Lorraine counter-offensive to 25 Aug; Grand Couronné; La Bassée, Armentières and Messines as a card in 050; Gheluvelt into November; Diksmuide falls 10 Nov; December 1914 attacks; Second Ypres phases by Edmonds' parts, still three pages; Hill 60), 4 keep-brief (date disputes the brief's "Dates" already names). Reasons in rulings.yaml. No page added: 48 pages.
+- cloud ruling: agree-brief — the brief as settled stands agreed: 48 pages in 9 sections (4, 4, 6, 7, 5, 6, 4, 6, 6), under the limit of 50.
+- step final-brief: done, 2026-12-08 — 14 points settled, brief agreed (48 pages, 9 sections), rules.md written, brief cut into 9 slices.
+- cloud ruling: the run's branch is `ww1-west-1914-1915-build`, made from `ww1-west-1914-1915-brief` — the session started on the brief's branch, which a cloud run never commits on; the pull request goes into it.
+- step brief: done, 2026-12-08 — the brief and `story.yaml` came with the branch.
+- step survey: done, 2026-12-08 — `sources.md`, `sources.yaml`; the articles and references were fetched before the run.
+- session outline-20261208T230039-73884e76: ended. Workflow outline done, 2026-12-08; cost so far 2.57 usd.

@@ -48,4 +48,4 @@
   - the-empire-of-1566 ends on Fodor's verdict (080.87, a single claim), told plainly.
   - `plan_check` lists 44 lines of land a page "leaves bare" in the sections' map.yaml; it printed ok before the zones were drawn, and the lines are the same with the zones as they stood before the repair. No task of the run asks for them.
 - session build-20261208T032508-25a1f653: ended
-- cost of the run, 2026-12-08: $303.27, summed from `total_cost_usd` of the 265-odd agent records of `.winslow/local/agents/`. The overseer's own session and its helper for the zone repair are not in those records.
+- cost of the run, 2026-12-08: $303.27, summed from `total_cost_usd` of the 222 agent records of `.winslow/local/agents/`. The overseer's own session and its helper for the zone repair are not in those records.

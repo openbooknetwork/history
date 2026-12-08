@@ -5,3 +5,7 @@
 - step brief: done, 2026-12-08 — the brief and `story.yaml` came with the branch.
 - step survey: done, 2026-12-08 — `sources.md`, `sources.yaml`; the articles and references were fetched before the run.
 - session outline-20261208T230039-73884e76: ended. Workflow outline done, 2026-12-08; cost so far 2.57 usd.
+- cloud ruling: agree-page-lists — the page lists stand agreed as the editor left them: 48 pages in 9 sections (4, 4, 6, 7, 5, 6, 4, 6, 6), each count the brief's own.
+- step pre-plans: done, 2026-12-08 — each section's `pages.yaml`, 48 pages.
+- step pre-plan-check: done, 2026-12-08 — the editor's review passed and the page lists were agreed.
+- session pre-plan-20261208T230804-9af0dc40: ended. Workflow pre-plan done, 2026-12-08; cost so far 9.27 usd.

@@ -1,0 +1,68 @@
+- id: the-plan-for-the-autumn
+  title: "The Plan for the Autumn"
+  date: "July – September 1915"
+  when: 1915-07
+  tells: >-
+    In the summer the Germans drive the Russians out of Poland and Galicia, and Joffre, meeting the allies at
+    Chantilly, plans a double blow for the autumn: the French in Champagne, and the French Tenth Army with the
+    British beside it in Artois, where the British agree to attack at Loos on ground they do not like.
+    Falkenhayn expects the blow in Champagne and must bring divisions back from the East to the West before it
+    falls; the Germans build a second position behind their front.
+  markers: [chantilly-conference, saint-omer, loos, butte-de-souain]
+  battles: []
+- id: champagne-1915
+  title: "Champagne"
+  date: "25 September – 6 November 1915"
+  when: 1915-09-25
+  tells: >-
+    After a long bombardment the French armies attack north of Souain and Perthes-lès-Hurlus on 25 September and take the
+    German front position in places, but are stopped at the second position behind it, where the wire is not
+    cut. The attack is renewed in October and ends in November with a few kilometres won and Tahure taken.
+  markers: [butte-de-souain, tahure, navarin-farm, main-de-massiges, butte-du-mesnil]
+  battles:
+    - { id: second-champagne-1915, phases: false }
+- id: artois-and-loos
+  title: "Artois: Vimy Ridge and Loos"
+  date: "25 September – 4 November 1915"
+  when: 1915-09-25
+  tells: >-
+    On the same day the French Tenth Army attacks Vimy Ridge again, takes Souchez and reaches the crest only in
+    places before the offensive is stopped. North of it the British First Army of Haig attacks between the La
+    Bassée canal and Lens, at Loos and Hulluch, with Sir John French holding the reserve far behind. The phase
+    pages tell Loos.
+  markers: [hill-145, givenchy-en-gohelle, loos, hulluch, hill-70]
+  battles:
+    - { id: third-artois-1915, phases: false }
+    - { id: loos-1915, phases: true }
+- id: loos-the-gas
+  title: "Loos: the gas"
+  date: "25 September 1915"
+  when: 1915-09-25
+  tells: >-
+    The British First Army attacks behind its own cloud of chlorine, the first British use of gas. In places the
+    wind blows the gas back onto the British trenches. By evening the troops have taken Loos and are inside the
+    German positions near Hulluch and on the Hohenzollern Redoubt, short of the German second position.
+  phase_of: loos-1915
+  markers: []
+  battles: []
+- id: loos-the-reserves
+  title: "Loos: the reserves"
+  date: "26 September – 13 October 1915"
+  when: 1915-09-26
+  tells: >-
+    The two new divisions of the reserve, the 21st and the 24th, come up after night marches and attack the
+    German second position on 26 September; they are thrown back. The fighting for the Hohenzollern Redoubt runs
+    on to 13 October, and the gains of the first day shrink to a narrow salient round Loos.
+  phase_of: loos-1915
+  markers: []
+  battles: []
+- id: the-end-of-1915
+  title: "The End of 1915"
+  date: "December 1915"
+  when: 1915-12
+  tells: >-
+    The quarrel over the reserves at Loos costs Sir John French his command; he gives it up and Haig takes it.
+    At Chantilly the allies agree to attack together on every front in 1916. What the year cost the armies of the
+    West, and how little the line moved for it.
+  markers: [second-chantilly-conference, saint-omer, loos, tahure]
+  battles: []

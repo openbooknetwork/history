@@ -1,0 +1,46 @@
+- id: namur
+  title: "The Forts of Namur"
+  date: "21 – 25 August 1914"
+  when: 1914-08-21
+  tells: >-
+    With Bülow's Second Army round Namur, from 21 August the siege guns brought on from Liège break the forts one
+    by one. At Andenne on the Meuse, as the Germans cross, their troops kill civilians of the
+    town. The Belgian 4th Division leaves on the 23rd to join the French Fifth Army, and the last fort gives up on
+    the 25th.
+  markers: [namur-citadel, andenne, fort-marchovelette, fort-maizeret, fort-andoy, saint-gerard]
+  battles:
+    - { id: namur-1914, phases: false }
+- id: the-ardennes
+  title: "Into the Ardennes"
+  date: "21 – 23 August 1914"
+  when: 1914-08-21
+  tells: >-
+    The French Third and Fourth Armies go north into the forest of the Ardennes and meet the German Fourth and
+    Fifth Armies coming the other way. The Colonial Corps is broken at Rossignol, and by the 23rd both French
+    armies are thrown back to where they began, with very heavy loss.
+  markers: [ardennes-forest, rossignol, neufchateau, virton, longwy, sedan]
+  battles:
+    - { id: the-ardennes-1914, phases: false }
+- id: charleroi
+  title: "Charleroi and the Sambre"
+  date: "21 – 23 August 1914"
+  when: 1914-08-21
+  tells: >-
+    Lanrezac's French Fifth Army, in the angle of the Sambre and the Meuse, is pushed off the Sambre by Bülow's
+    Second Army, while Hausen's Third Army crosses the Meuse at Dinant against its flank. German troops kill
+    civilians at Tamines on the Sambre and at Dinant on the Meuse. On the night of the 23rd Lanrezac orders the
+    retreat.
+  markers: [charleroi, tamines, dinant, givet, philippeville, auvelais]
+  battles:
+    - { id: charleroi-1914, phases: false }
+- id: mons
+  title: "Mons"
+  date: "23 August 1914"
+  when: 1914-08-23
+  tells: >-
+    The BEF, the British Expeditionary Force, holds the Mons–Condé canal in its first battle, against Kluck's
+    German First Army, and gives up the salient of Mons by evening. That night the British learn that the French
+    beside them are going back, and the BEF must go too.
+  markers: [mons, mons-conde-canal, nimy, obourg, saint-ghislain, conde]
+  battles:
+    - { id: mons-1914, phases: false }

@@ -1,0 +1,31 @@
+- id: the-armies-deploy
+  title: "The Armies Take Their Places"
+  date: "4 – 9 August 1914"
+  when: 1914-08-04
+  tells: Seven German armies, five French armies, the Belgian field army of six divisions and the BEF take their places in the West; on 4 August German cavalry cross the Belgian frontier and move on Visé, north of Liège, and on 9 August the BEF begins to cross to France.
+  markers: [vise, liege, aachen, brussels, metz, maubeuge, le-havre]
+  battles: []
+- id: liege-to-brussels
+  title: "Liège and the Road to Brussels"
+  date: "5 – 20 August 1914"
+  when: 1914-08-05
+  tells: The Germans enter Liège on 7 August but its ring of forts holds, until heavy siege howitzers break the forts one by one and the last fall on 16 August; from 18 to 20 August the Belgian army falls back into the fortress of Antwerp, and on the 20th the Germans enter Brussels and come within range of Namur.
+  markers: [liege, fort-loncin, fort-hollogne, antwerp, brussels, namur]
+  battles:
+    - { id: liege-1914, phases: false }
+- id: mulhouse
+  title: "Mulhouse"
+  date: "7 – 26 August 1914"
+  when: 1914-08-07
+  tells: The French go into Alsace and reach Mulhouse, are driven out, and come again on 14 August; they take Mulhouse a second time and give it up by 26 August, when their troops are wanted further west.
+  markers: [mulhouse, altkirch, belfort, colmar, thann]
+  battles:
+    - { id: mulhouse-1914, phases: false }
+- id: sarrebourg-and-morhange
+  title: "Sarrebourg and Morhange"
+  date: "14 – 25 August 1914"
+  when: 1914-08-14
+  tells: The French First and Second Armies advance into Lorraine and are beaten at Sarrebourg and Morhange on 20 August and fall back; the German armies follow, and by 25 August their counter-offensive is stopped before Nancy.
+  markers: [sarrebourg, morhange, nancy, luneville, metz, epinal]
+  battles:
+    - { id: sarrebourg-morhange-1914, phases: false }

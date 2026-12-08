@@ -160,9 +160,10 @@ Size: 35 pages in 7 sections, phase pages counted. The owner's limit for a story
   build a new line far behind the Somme
 - 3 to 12 September: Guillemont and Ginchy fall to the British; a second French army attacks south of the river,
   and Fayolle's army breaks into the German third line at Bouchavesnes
-- 15 September, phase one: Flers and Courcelette; the first tanks, 49 of them, of which 31 cross the German
-  lines; the Canadians and the New Zealanders in their first fight on the Somme
-- 25 September, phase two: Morval, Lesbœufs and Combles, and on the 26th Thiepval, which had held on 1 July
+- 15 September, phase one: Flers and Courcelette; the first tanks: 49 assembled, 36 reach the British front
+  line and 27 cross no man's land; the Canadians and the New Zealanders in their first fight on the Somme
+- 25 September, phase two: Morval, Lesbœufs and Combles; and from the 26th, in the Battle of Thiepval Ridge,
+  Gough's Reserve Army takes Thiepval, which had held on 1 July
 
 **Battles:** Fort Souville (card), the Somme: the ridge (card and phase pages, three phases), the Somme: the
 September offensive (card and phase pages, two phases)
@@ -187,8 +188,7 @@ September offensive (card and phase pages, two phases)
 
 **Tells:**
 - December 1916: Lloyd George becomes prime minister in the place of Asquith; Nivelle takes Joffre's command, and
-  Joffre is made a marshal with no army; Foch is sent away; on 12 December Germany and its allies offer to talk
-  peace, and name no terms
+  Joffre is made a marshal with no army; Germany offers to talk peace, and the Allies refuse
 - Verdun, 15 December: four French divisions take back Louvemont and Bezonvaux, with more than 11,000 prisoners
 - The two battlefields at the end: at Verdun the lines of the right bank are close to those of February; on the
   Somme the Allies have gone forward about six miles; the dead, wounded and missing of each army, with the doubt;

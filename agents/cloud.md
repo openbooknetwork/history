@@ -25,8 +25,10 @@ looks for the server every 5 seconds and starts it again where it is gone, so a 
 back within seconds. The launcher waits for it and goes on by itself. In the run of 5 Dec 2026 a detached server
 ran seven hours, past the two-hour limit on background commands.
 
-Not yet shown in a cloud session: that the hook has the server up before the session looks for it. Where it has
-not, you have no tools and the run aborts. Test D of `session-tests/winslow-mcp/README.md` answers it.
+The session looks for the server before the hook has it up: in test D of `session-tests/winslow-mcp/README.md`, on
+8 Dec 2026, the first connection was refused, and the tools came when the session searched for them. So where you
+have no `mcp__winslow__*` tools as the session starts and `scripts/keep-server.sh status` says the port answers,
+search your tools for `winslow` once, and look again. Abort only where they are still missing after that.
 
 - The hook needs `uv` and the `.venv` that `uv sync` makes. The environment's setup script has to make both, since
   `UV_NO_SYNC` is set here. Without them `start` fails after 60 seconds and prints the end of the log.

@@ -17,7 +17,8 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
 
 - **Winslow is reached in three ways only.** You run `launcher.py`, the agents it starts use the
   `mcp__winslow__*` tools, and you use the same tools yourself where your session has them. `.mcp.json` names the
-  server, and a session has the tools only where the server answered when the session started. Write no client or
+  server, and a session has the tools where the server answered when the session started, or when the session
+  next searched its tools. Write no client or
   script of your own that talks to the Winslow server, and start no agent of a workflow by hand. A task is done
   when its Winslow check says so, and never because you judge it so: where the launcher leaves a task, read its
   message and put right what stops it.
@@ -25,7 +26,8 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   check a task, read a roster or end a session. Before anything else of the run, the sources and the first
   build too, see that the server answers on port 8866, as your mode below says, and that your tools include
   `mcp__winslow__check_tasks` and `mcp__winslow__end_session`. A tool your session lists by its name alone counts.
-  Where they do not, abort: start no launcher, build nothing, and report that the overseer has no Winslow tools,
+  Where they do not and the server answers, search your tools for `winslow` once and look again: a session that
+  started before the server connects to it then. Where they are still missing, abort: start no launcher, build nothing, and report that the overseer has no Winslow tools,
   with what `curl -s --max-time 5 -o /dev/null -w "%{http_code}" http://127.0.0.1:8866/mcp` prints.
 - **Tools that fail later.** Where a call of the tools fails during the run, call it again every 5 minutes, four
   times. Where it still fails, abort: start no other launcher. Read the last lines of the output of the launcher

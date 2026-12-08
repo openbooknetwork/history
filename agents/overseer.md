@@ -66,8 +66,8 @@ of its role's file, and it works as `agents/winslow.md` says. The launcher ends 
 agent is at work, and prints what is left. A workflow is done when every one of its tasks is completed or
 skipped.
 
-Your own `mcp__winslow__*` tools come from `.mcp.json`, and a session has them only where the server answered
-when the session started. With them you check a task, read a roster and end a session. Without them you run no
+Your own `mcp__winslow__*` tools come from `.mcp.json`, and a session has them where the server answered when the
+session started, or when the session next searched its tools. With them you check a task, read a roster and end a session. Without them you run no
 workflow.
 
 **Ending a session.** The launcher never ends a session: you do, once you are content with its work. When the

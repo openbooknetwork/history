@@ -21,3 +21,4 @@
 - step map-design: done, 2026-12-08 — map-design.yaml, applied to story.yaml (extent, land, families).
 - step plans: done, 2026-12-08 — the full plans of the eight sections and the battle plans of Mohács, Vienna and Malta.
 - step plan-check: done, 2026-12-08 — every plan passed its fact check. Cost so far: $138.31.
+- session plan-20261208T021958-f48ece91: ended

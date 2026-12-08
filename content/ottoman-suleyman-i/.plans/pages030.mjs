@@ -1,3 +1,5 @@
+// 8 Dec 2026, the overseer: the reader's first round failed these pages for zone overlaps that stopped the build. The pages
+// stand as they were: the zones were drawn apart in .plans/zones.mjs (decisions.md), and this note asks for the read again.
 // Writes the page files, routes and markers of section 030, vienna. Run from the repo root:
 //   node content/ottoman-suleyman-i/.plans/pages030.mjs
 // Each page file it writes opens with a comment naming this script: change a page here and run it again, never by

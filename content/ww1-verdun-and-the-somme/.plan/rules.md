@@ -4,8 +4,9 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
 
 ## Shape
 
-- **35 pages in seven sections, phase pages counted.** 010: 4, 020: 6, 030: 5, 040: 5, 050: 8, 060: 3, 070: 4. A
-  section's plan holds exactly its count.
+- **36 pages in seven sections, phase pages counted.** 010: 4, 020: 6, 030: 6, 040: 5, 050: 8, 060: 3, 070: 4. A
+  section's plan holds exactly its count. 030 has one page more than the brief gives it: the page of the
+  battle's card, "The Left Bank", before its five phase pages.
 - **Sixteen phase pages, in five battles with phase pages:** Verdun: the right bank (three phases, 21–25
   February); Verdun: the left bank and the forts (five, March–June); the Somme: the opening (three, 1–13 July);
   the Somme: the ridge (three, from 14 July); the Somme: the September offensive (two, 15–28 September).

@@ -1,0 +1,6 @@
+# Run notes: ww1-verdun-and-the-somme, cloud run of 8 Dec 2026
+
+- The session started on `ww1-verdun-and-the-somme-brief`, the branch that holds the brief. The run saves on a new branch, `claude/ww1-verdun-and-the-somme`, since no commit goes onto the branch a session started from.
+- As the session started the Winslow tools were not connected (connection refused). One search of the tools for `winslow` brought them, as "The server" in agents/cloud.md says.
+- `harita sources`: 31 fetched, 32 failed. Every failure is an article of encyclopedia.1914-1918-online.net, which answers this container with a bot check. The 29 Wikipedia articles, Falkenhayn's memorandum (germanhistorydocs.org) and Jankowski's paper (history.org.uk) were fetched.
+- The first build "so no agent starts cold" ends with `no pages`: a story with a brief alone has nothing to build. Nothing was warmed.

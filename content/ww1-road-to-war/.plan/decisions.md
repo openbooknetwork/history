@@ -12,3 +12,8 @@
 - step survey: done, 2026-12-08 — sources.md and sources.yaml: 30 Wikipedia articles and 8 references read, 20 unread.
 - session outline-20261208T230016-a98a1283: ended
 - cost so far: 2.03 usd (outline)
+- cloud ruling: page lists agreed — every section's count is the brief's (4, 6, 5, 7, 4, 5, 7: 38 pages), the editor's review passed all seven with its fixes made, and no battle has phase pages, as the 040 ruling asks.
+- step pre-plans: done, 2026-12-08 — seven page lists, 38 pages.
+- step pre-plan-check: done, 2026-12-08 — the editor passed the lists and they are agreed.
+- session pre-plan-20261208T230801-8bd535d4: ended
+- cost so far: 6.49 usd (outline, pre-plan)

@@ -1,10 +1,10 @@
 In April 1833 a settlers' convention at [San Felipe](@san-felipe-1833) drafts a constitution for a Mexican state of Texas and sends the empresario Stephen F. Austin with it to Mexico City, where Antonio López de Santa Anna is president. Austin argues that Texas cannot stay quiet joined to Coahuila, and fails. He writes home that the towns should form a state government. The letter reaches the authorities, and on his way home he is arrested at [Saltillo](@saltillo-1834) in January 1834, on the order of the vice-president, Valentín Gómez Farías, and imprisoned in [Mexico City](@mexico-city-1834). He is let out on bail on 25 December 1834.
 
-Santa Anna has turned to the centralists. In April 1834 he overthrows Gómez Farías and rules as a dictator; by 1835 congress and the state legislatures are gone. [Zacatecas](@zacatecas-1835) refuses to disband its militia, and in May 1835 he marches on it with 3,000 to 4,000 men, defeats Governor Francisco García's militia outside the city, takes some 2,700 prisoners and lets his troops loot it.
+Santa Anna has turned to the [centralists](#centralist). In April 1834 he overthrows Gómez Farías and rules as a dictator; by 1835 congress and the state legislatures are gone. [Zacatecas](@zacatecas-1835) refuses to disband its militia, and in May 1835 he marches on it with 3,000 to 4,000 men, defeats Governor Francisco García's militia outside the city, takes some 2,700 prisoners and lets his troops loot it.
 
 @image santa-anna-1830s
 
-Fearing they are next, the legislators of Coahuila and Texas adjourn on 21 May. Governor Agustín Viesca is arrested on his way to Texas. At Béxar (today San Antonio) the Tejano political chief, Juan Seguín, raises a militia company to help Viesca, until the town council tells him not to interfere.
+Fearing they are next, the legislators of Coahuila and Texas adjourn on 21 May. Governor Agustín Viesca is arrested on his way to Texas. At Béxar (today San Antonio) the Tejano [political chief](#political-chief), Juan Seguín, raises a militia company to help Viesca, until the town council tells him not to interfere.
 
 @image juan-seguin-portrait
 

@@ -8,7 +8,7 @@ Against smuggling, Mier y Terán sets garrisons and customs posts on the coast: 
 
 @image mier-y-teran-portrait
 
-At Anahuac in 1832 the lawyer William B. Travis tries to win back two runaway slaves from Colonel Juan Davis Bradburn, who jails him and Patrick Jack. On 4 June settlers set out from [Brazoria](@brazoria-1832) for Anahuac to free them, some 160 men under Frank W. Johnson. They attack the post from 9 June, then camp to wait for cannon from Brazoria. At their camp on Turtle Bayou they declare for General Antonio López de Santa Anna, who is leading a revolt against President Anastasio Bustamante, and call themselves federalists.
+At Anahuac in 1832 the lawyer William B. Travis tries to win back two runaway slaves from Colonel Juan Davis Bradburn, who jails him and Patrick Jack. On 4 June settlers set out from [Brazoria](@brazoria-1832) for Anahuac to free them, some 160 men under Frank W. Johnson. They attack the post from 9 June, then camp to wait for cannon from Brazoria. At their camp on Turtle Bayou they declare for General Antonio López de Santa Anna, who is leading a revolt against President Anastasio Bustamante, and call themselves [federalists](#federalist).
 
 At Velasco Colonel Domingo de Ugartechea will not let the schooner with the cannon pass down the Brazos. On 26 June about 112 settlers attack his 125 men. Out of ammunition, the garrison gives up within days. Anahuac's garrison leaves on 13 July.
 

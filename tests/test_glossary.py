@@ -31,7 +31,7 @@ def story(tmp_path, monkeypatch):
     return folder
 
 
-def entry(story, text="A boarding bridge.\n"):
+def entry(story, text="A boarding bridge.\n\n@image corvus-model\n"):
     folder = shared.entries_dir(story) / "corvus"
     (folder / "text").mkdir(parents=True, exist_ok=True)
     (folder / "entry.yaml").write_text(yaml.safe_dump({"title": "Corvus", "sources": ["Polybius 1.22"]}))
@@ -69,12 +69,12 @@ def test_the_workflow_loads_its_five_tasks(monkeypatch):
 
 
 def test_a_reviewers_fix_of_an_entry_is_typed_from_its_two_versions(story):
-    entry(story, text="The bridge is 11 metres long.\n")
+    entry(story, text="The bridge is 11 metres long.\n\n@image corvus-model\n")
     first = Entries(story).fingerprint()
-    entry(story, text="The bridge measures 11 metres.\n")
+    entry(story, text="The bridge measures 11 metres.\n\n@image corvus-model\n")
     reworded = Entries(story).fingerprint()
     assert changes.computed(first, reworded) == ["wording"]
-    entry(story, text="The bridge measures 36 feet.\n")
+    entry(story, text="The bridge measures 36 feet.\n\n@image corvus-model\n")
     assert changes.computed(reworded, Entries(story).fingerprint()) == ["fact"]
 
 

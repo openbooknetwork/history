@@ -18,7 +18,7 @@ dependencies = [
 
 [tool.uv.sources]
 # The glossary's tasks, which every book shares.
-sozluk = { git = "https://github.com/openbooknetwork/sozluk", tag = "v0.1.0" }
+sozluk = { git = "https://github.com/openbooknetwork/sozluk", tag = "v0.1.1" }
 
 [tool.uv]
 # cryptography 46 and later ship no build for Intel Macs, and a build from source needs OpenSSL's headers.

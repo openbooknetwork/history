@@ -4,7 +4,7 @@ stockade into the church. The defenders have cut holes through the barrack's wal
 windows the defenders fire into the square. The rooms do not open onto each other, so each small group fights
 alone.
 
-In the rush the Texians have left their cannon unspiked. General [Juan Valentín Amador](@alamo-the-barracks-amador)
+In the rush the Texians have left their cannon [unspiked](#spiking). General [Juan Valentín Amador](@alamo-the-barracks-amador)
 and the officers with him turn the captured guns on the barrack. Cannon balls smash through the doors and walls,
 volleys of musket fire follow through every opening, and the soldiers go in with the bayonet. The defenders fight
 back with clubbed rifles and knives, and the rooms fall one after another.

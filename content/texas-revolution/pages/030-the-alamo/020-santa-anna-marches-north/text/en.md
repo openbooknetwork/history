@@ -4,7 +4,7 @@ Antonio López de Santa Anna, president of Mexico, leads the army that is to ret
 
 Santa Anna leaves the coast, where ships could bring him supplies, and takes the inland road that runs nearly straight to Béxar. Early in February he rides ahead of his brigades with his staff and fifty horsemen. He comes to the Rio Grande on 12 February, at the old frontier fort of [San Juan Bautista](@presidio-del-rio-grande). The same day General Joaquín Ramírez y Sesma crosses the river with the vanguard, over 1,600 men, and starts for Béxar.
 
-The march is cruel. From Monclova to the Rio Grande the road runs about eighty leagues through desert, with little food or water for men or animals, and the soldiers are soon on short rations. In February snow falls in flakes as large as a hand and buries the road. Columns break apart in the dark, and men and animals lose each other in the woods. Cold, sickness and Comanche raids kill soldiers and pack animals, and the gun carriages fill with men too weak to walk.
+The march is cruel. From Monclova to the Rio Grande the road runs about eighty [leagues](#league) through desert, with little food or water for men or animals, and the soldiers are soon on short rations. In February snow falls in flakes as large as a hand and buries the road. Columns break apart in the dark, and men and animals lose each other in the woods. Cold, sickness and Comanche raids kill soldiers and pack animals, and the gun carriages fill with men too weak to walk.
 
 @image mexican-soldado-1836
 

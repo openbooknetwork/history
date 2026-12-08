@@ -1,0 +1,48 @@
+- id: pilckem-ridge
+  title: "Third Ypres: the Armies on 31 July"
+  date: "31 July 1917"
+  when: 1917-07-31
+  tells: >-
+    Third Ypres opens on 31 July. Gough's Fifth Army attacks east and north-east of Ypres, with the French First
+    Army of Anthoine on its left along the Yser canal and a corps of Plumer's Second Army on its right. Facing
+    them, the German 4th Army holds a thin front with pillboxes and keeps its counter-attack divisions back
+    behind the Gheluvelt plateau. The card sets out the two sides and their objectives; the phase pages tell the
+    attacks of 31 July and 16 August.
+  markers: [ypres-aug-1917, pilckem, steenstraat, bixschoote, st-julien, langemarck, westhoek, gheluvelt]
+  battles: [{ id: pilckem-langemarck-1917, phases: true }]
+- id: pilckem-langemarck-the-ridge
+  title: "Pilckem Ridge: the first attack"
+  date: "31 July – 2 August 1917"
+  when: 1917-07-31
+  tells: >-
+    On 31 July the French and the British left take Pilckem ridge, Bixschoote and St Julien, while on the
+    Gheluvelt plateau the attack is held short of its objectives. In the afternoon German counter-attack divisions
+    drive the British back from the far side of the Steenbeek, and the rain that starts that afternoon goes on
+    for days.
+  phase_of: pilckem-langemarck-1917
+  markers: []
+  battles: []
+- id: pilckem-langemarck-langemarck
+  title: "Langemarck"
+  date: "16–18 August 1917"
+  when: 1917-08-16
+  tells: >-
+    After two weeks of rain, the second attack on 16 August takes Langemarck in the north, with the French beside
+    it, and fails again on the plateau, where the British are driven back to their start line. August 1917 is
+    the wettest for many years; whether the rain could have been foreseen is disputed, between Charteris and the
+    records Griffiths and Hussey found. The losses of both sides are given with their authors.
+  phase_of: pilckem-langemarck-1917
+  markers: []
+  battles: []
+- id: verdun-and-hill-70
+  title: "Verdun, Hill 70 and the Change to Plumer"
+  date: "20–25 August 1917"
+  when: 1917-08-20
+  tells: >-
+    On 20 August the French attack at Verdun on both banks of the Meuse and take Mort-Homme, Hill 304 and about
+    10,000 prisoners, and the German 5th Army cannot answer, for its counter-attack divisions have gone to
+    Flanders. Near Lens the Canadians hold Hill 70, taken on 15 August, against counter-attacks. At Ypres Gough's
+    attacks have stalled in rain and mud, and on 25 August Haig gives the main attack to Plumer and his Second
+    Army.
+  markers: [verdun, mort-homme, hill-304, lens, hill-70, ypres-aug-1917]
+  battles: [{ id: hill-70-1917, phases: false }, { id: verdun-1917, phases: false }]

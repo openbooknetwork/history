@@ -11,3 +11,8 @@
 - step survey: done, 2026-12-08 — sources.md and sources.yaml: 21 works beside 30 Wikipedia articles; no section rests on wikipedia alone; cost so far 1.85 usd
 - step final-brief: cost so far 1.85 usd
 - session outline-20261208T230111-e864415b: ended
+- cloud ruling: page lists agreed as they stand, 40 pages in 8 sections — 050 has 4 (brief 3): its own items need the card page of Pilckem/Langemarck, its two phases and the 20 August page with the cards of Hill 70 and Verdun; 080 has 5 (brief 4): the card and three phases of Cambrai fill 4, and December (night attack, armistice, Americans) needs its own page. Brief left as agreed; the count line of rules.md now gives 40 and the per-section counts of the lists. Under the limit of 50.
+- step pre-plan-check: done, 2026-12-08 — editor's review passed, page lists agreed (40 pages)
+- step pre-plans: done, 2026-12-08 — eight page lists, 40 pages; cost so far 8.38 usd
+- step pre-plan-check: cost so far 8.38 usd
+- session pre-plan-20261208T230702-3f44247e: ended

@@ -1,4 +1,4 @@
-On 21 or 22 September 1520 Sultan Selim I dies in his army's camp. The grand vizier, Piri Mehmed Pasha, keeps the death from the army and sends a rider to [Manisa](@manisa-1520), where Selim's son Süleyman has governed since 1513. Süleyman is 25 and Selim's only son. When Selim took the throne, he had every rival in the dynasty put out of the way, so no brother or uncle stands against the heir.
+On 21 or 22 September 1520 Sultan Selim I dies in his army's camp. The grand vizier, Piri Mehmed Pasha, keeps the death from the army and sends a rider to [Manisa](@manisa-1520), where Selim's son Süleyman has governed since 1513. Süleyman is 25 or 26 and Selim's only son. When Selim took the throne, he had every rival in the dynasty put out of the way, so no brother or uncle stands against the heir.
 
 Süleyman sets out at once by land with his men and reaches Üsküdar, across the strait from the capital. On 30 September he crosses by galley to the palace in [Istanbul](@istanbul-1520) and takes the throne. Europe remembers him as "the Magnificent", and the Ottomans as Kanuni, "the Lawgiver".
 

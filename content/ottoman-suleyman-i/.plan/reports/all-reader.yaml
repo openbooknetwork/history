@@ -1,19 +1,18 @@
 step: build
 task: read-story
-status: faults
-round: .winslow/local/reviews/build-ottoman-suleyman-i-90811a22/read-story-acf4e7a7/review-1
-fixed:            # wording fixes made in the producers' files, each typed story-wording
-  texts: 3        # the-knights-sail (time order), mohacs (lead page no longer steps past the lines page's sunrise), nice-toulon ("his captain" pointed at Francis)
-sent_back:
-  maps: 6         # 010, 020, 030, 050, 060, 080: the story does not build, zone overlaps over the 1 km2 limit
-  battle: 1       # vienna-1529, vienna-the-gate opens on 3 October after phase 1 ended on 6 or 7 October
-  texts: 1        # 070 the-princes: Prince Mehmed's death is never told before "only Selim is left"
-undone:
-  - "battle 030 vienna-1529: 'From 3 October ... play' to 'Since 3 October ... have played' printed [fact]; undone and sent back as a failure."
-build: "harita build --story ottoman-suleyman-i stops on 'zones \"naxos-1520\" and \"venice-1520\" overlap by 1540.2 km2', and with that let through, on smaller overlaps of dulkadir-1520, hungary-1520/1521/1526, moldavia-1520/1538 and poland-1520 with the ottomans zones. harita check prints ok. The reader read a private build, made with a copy of harita that logs the overlap instead of failing, under .cache/reader-suleyman/."
+status: pass
+round: .winslow/local/reviews/build-ottoman-suleyman-i-90811a22/read-story-acf4e7a7/review-2
+fixed: {}         # no wording fix this round; round 1 fixed 3 texts (the-knights-sail, mohacs, nice-toulon)
+sent_back: {}     # nothing this round; every producer passes
+read_again:
+  - "maps 010, 020, 030, 050, 060, 080: harita build --story ottoman-suleyman-i now builds after the overseer's zone repair; the captures of the pages failed in round 1 draw whole, and no page file changed."
+  - "battle vienna-1529, vienna-the-gate: now opens 'Since 3 October the Ottoman guns have played ...', so after the sortie of 6 or 7 October there is no step back. The Katzianer link to the marker vienna-the-gate-salm is meant: that marker is the unit 'Salm, Katzianer'."
+  - "texts 030 guns: 'turns down an offer of terms' reads well, and the card's result matches it."
+  - "texts 070 the-princes: Mehmed's death (1543) closes the page before 'only Selim is left'. It looks back in time, but it is dated and in the past tense, and it fills the gap round 1 found. Passed."
+  - "texts 080 the-last-campaign: 'and, from 1557 or 1561, captain of the fort' reads well."
+build: "Builds with no --strict. Its warnings are image placeholders, overlaps of zones with other stories' zones (only a note), and four pairs of families that look alike, below."
 plan_faults:
-  - "Sections run side by side, so several pages step back in time from the page before: the-two-iraqs opens in October 1533 after the-admiral-from-algiers reaches September 1534; preveza-1538 opens in February 1538 after moldavia-1538 (September 1538); temesvar-and-eger (June 1552) follows hormuz (to 1553); sokollu-and-chios opens on 29 June 1565 after the Malta relief of September. rules.md allows it; the reader sees each page's date, and no failure was written."
-  - "Titles mix Title Case ('The Only Son', 'A King Set Up at Buda') with sentence case ('A king in prison, a shah a child', 'Two kings'): a cohesion point for the editor."
+  - "Families look alike on a page, by the build's own warning (colours are the map design's, story.yaml): georgia ~ hafsids on the-two-iraqs; eastern-hungary ~ papacy on corfu-1537; ottomans-of-1520 ~ poland (both hatch, distance 21) and crimea ~ france on the-empire-of-1566, the closing map, where Poland may read as old Ottoman land. Proposed: the map architect changes one colour of each pair."
+  - "From round 1, still standing: sections run side by side, so the-two-iraqs, preveza-1538, temesvar-and-eger and sokollu-and-chios open earlier than the page before ends (rules.md allows this); and titles mix Title Case and sentence case."
 process:
-  - "The zone overlap that stops the build is not seen by harita check, which every producer and auditor runs; the build alone finds it. A check that ran the build's overlap test would catch it at the maps step."
-  - "texts 080: another reviewer rewrote the reader's fix on the-last-campaign ('and then its captain' to 'and, from 1557 or 1561, captain of the fort') while this round ran, so the round lists no fix there."
+  - "harita check does not find the zone overlaps that stop the build (round 1). They reached the cartographers, who draw no zones, and only a repair by the overseer cleared them. A check that ran the build's overlap test, sending its failures to the map keeper, would close this."

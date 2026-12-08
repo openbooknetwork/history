@@ -30,3 +30,22 @@
   - to free the six `draw-maps` tasks, held as "actioned, but the work is the version that failed": a note of two comment lines at the head of `.plans/pages010.mjs`, `pages020.mjs`, `pages030.mjs`, `pages050.mjs`, `pages060.mjs` and `pages080.mjs`. The generator is part of the cartographer's fingerprint, so the maps' reviewers read the six sections again, now with a build that works; no page file changed. The cartographers were right to leave their pages.
 - session plan-20261208T091358-a80363f1: the second run of `plan`, for the design's change: the fact checkers of 010, 030 and 050 read their plans again and passed them.
 - session plan-20261208T091358-a80363f1: ended
+- step maps: done, 2026-12-08 — 35 drawn zones and the entries of shared/zones.yaml, audited again after the repair; the maps of the eight sections, audited.
+- step texts: done, 2026-12-08 — the texts of 37 pages and of the 8 phase pages.
+- step phases: done, 2026-12-08 — Mohács in three phases, Vienna in two, Malta in three, each audited.
+- step images: left out, 2026-12-08 — `--images later`: 76 placeholders wait, `find-images`, `check-images`, `place-images` and `list-story` skipped.
+- step facts: done, 2026-12-08 — every section's fact check and review passed.
+- step edit: done, 2026-12-08 — the editor passed the story.
+- step read: done, 2026-12-08 — the reader passed the story in its second round, with the build working.
+- step story: done, 2026-12-08 — the story auditor passed the story in one round and fixed three faults itself (the sultan's age in the-only-son, Turgut Reis at Tripoli in djerba, the zones of the-two-iraqs). `harita check` prints ok, `harita build --story ottoman-suleyman-i` ends well, `rules_lint`, `names_check` and `generated_check` print ok. 45 pages.
+- step revise: done, 2026-12-08 — the two seats read what the editor, the reader and the auditor changed.
+- left for the owner, from the reader's and the auditor's reports:
+  - the build warns of four pairs of families that look alike on a page: georgia ~ hafsids on the-two-iraqs, eastern-hungary ~ papacy on corfu-1537, ottomans-of-1520 ~ poland and crimea ~ france on the-empire-of-1566. A colour is the map design's and most of these families carry theirs from the stories before; I changed none.
+  - the build warns of zones that are like zones of other stories (`harita zones --share` or `--apart`): the owner's step, as with the stories before.
+  - `rules.md`, the brief and the cloud ruling 050-gorjani say "Gorjani, October 1537"; claim 050.12 has the rout at the end of November or in the first days of December, and the page corfu-1537 follows the claim. `rules.md` does not change during a build, so the date stands wrong there and right in the story.
+  - the map design has no Ottoman stage with Tunis and without Baghdad (the-admiral-from-algiers draws Tunis Hafsid), and no Portuguese zone in the Gulf (hormuz shows markers alone).
+  - no claim gives the losses at Vienna in 1529, so the card gives none; 020.8, Ismail's death on 23 May 1524 at Tabriz, rests on Wikipedia alone and the page tells it, though the story does not turn on it.
+  - the-empire-of-1566 ends on Fodor's verdict (080.87, a single claim), told plainly.
+  - `plan_check` lists 44 lines of land a page "leaves bare" in the sections' map.yaml; it printed ok before the zones were drawn, and the lines are the same with the zones as they stood before the repair. No task of the run asks for them.
+- session build-20261208T032508-25a1f653: ended
+- cost of the run, 2026-12-08: $303.27, summed from `total_cost_usd` of the 265-odd agent records of `.winslow/local/agents/`. The overseer's own session and its helper for the zone repair are not in those records.

@@ -1,0 +1,25 @@
+lnglat: [14.515, 35.893]
+name: "Siege of Malta"
+date: "18 May – 12 September 1565"
+result: "Victory of the knights and the relief; St Elmo falls on 23 June, Birgu and Senglea hold, and the Ottomans raise the siege on 8 September and leave by 13 September"
+source: https://en.wikipedia.org/wiki/Great_Siege_of_Malta
+default_language: en
+families:
+  knights: { color: "#5d6d7e", color_dark: "#95a5b5" }
+  spain: { color: "#b7950b", color_dark: "#e5c44a" }
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+sides:
+  - name: "Knights of Malta"
+    color: knights
+    commanders: ["Jean de la Valette"]
+    strength: "500 knights and some 8,000 men (Mallia-Milanes); 8,500 (Merriman); about 9,000 with 700 knights (Prescott)"
+    casualties: "At St Elmo over 1,500 (Wikipedia), 123 of them knights (Prescott)"
+  - name: "Relief from Sicily"
+    color: spain
+    commanders: ["García de Toledo", "Melchor de Robles"]
+    strength: "About 600 in July (Wikipedia); in September 8,000 (Bostan, Wikipedia), 9,600 (Merriman) or 11,000 on 28 galleys (Prescott)"
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Mustafa Pasha", "Piyale Pasha", "Turgut Reis", "Hasan Pasha"]
+    strength: "Ships: about 240 (Bostan), 193 with 131 galleys (Bosio), nearly 200 (Merriman), 180 (Lane-Poole); men: about 30,000 (Bosio, Prescott, Merriman), 6,000 of them Janissaries (Prescott), about 35,000 (Bostan), 23,000 to 25,000 landed (Mallia-Milanes)"
+    casualties: "About 20,000 (Bostan, Merriman), 25,000 (several in Wikipedia), 30,000 (Bosio, Prescott, Currey) or 35,000 (Balbi); at St Elmo 8,000 (Prescott) or at least 6,000 (Wikipedia)"

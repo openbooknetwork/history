@@ -9,22 +9,42 @@ languages: [en]               # widened to the site's languages at the translati
 default_language: en
 # A first extent, for the survey, the one of ottoman-selim-i: Algiers and most of Spain in the west, Diu in the
 # east, Vienna and the Polish border in the north, Aden in the south. The map design settles it.
-extent: [-6.0, 11.0, 75.0, 51.0]
-land: [Turkey, Greece, Bulgaria, Macedonia, Albania, Serbia, Kosovo, Montenegro, Bosnia and Herz., Croatia, Slovenia, Hungary, Slovakia, Austria, Romania, Moldova, Ukraine, Russia, Poland, Belarus, Lithuania, Italy, San Marino, Vatican, Malta, France, Monaco, Spain, Portugal, Andorra, Algeria, Tunisia, Libya, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Saudi Arabia, Yemen, Kuwait, Iraq, Iran, Georgia, Armenia, Azerbaijan, India]
+extent: [-10.0, 11.0, 75.0, 51.5]
+land: [Turkey, Greece, Bulgaria, Macedonia, Albania, Serbia, Kosovo, Montenegro, Bosnia and Herz., Croatia, Slovenia, Hungary, Slovakia, Austria, Czechia, Romania, Moldova, Ukraine, Russia, Poland, Belarus, Lithuania, Italy, San Marino, Vatican, Malta, France, Monaco, Spain, Portugal, Andorra, Algeria, Tunisia, Libya, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Saudi Arabia, Yemen, Iraq, Iran, Georgia, Armenia, Azerbaijan]
 # A first list of the countries drawn with borders, and a first set of families, the ones of ottoman-selim-i that
 # this reign still needs: the map design settles both. The build asks for the two fields.
 countries: [Portugal, Spain, Andorra, France, Monaco, Switzerland, Italy, San Marino, Vatican, Malta, Austria, Germany, Czechia, Slovakia, Poland, Lithuania, Belarus, Slovenia, Croatia, Bosnia and Herz., Montenegro, Albania, Serbia, Kosovo, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Russia, Hungary, Turkey, Cyprus, N. Cyprus, Syria, Lebanon, Israel, Palestine, Jordan, Egypt, Sudan, Libya, Tunisia, Algeria, Morocco, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Kuwait, Iraq, Iran, Georgia, Armenia, Azerbaijan, Turkmenistan, Uzbekistan, Afghanistan, Pakistan, India, Eritrea, Ethiopia, Djibouti, Somalia]
 families:
   venice: {priority: 0, color: '#4da495', color_dark: '#92dacb', pattern: hatch, aliases: [venetians]}
-  knights: {priority: 0, color: '#5d6d7e', color_dark: '#95a5b5', pattern: cross, aliases: [hospitallers, knights-of-rhodes]}
-  ottomans: {priority: 1, color: '#b5352a', color_dark: '#e8695c', aliases: [ottoman, janissaries]}
-  safavids: {priority: 3, color: '#0f6f80', color_dark: '#55b9c9', aliases: [safavid, persia]}
+  knights: {priority: 0, color: '#5d6d7e', color_dark: '#95a5b5', pattern: cross, aliases: [hospitallers, knights-of-rhodes, knights-of-malta]}
+  ottomans: {priority: 2, color: '#b5352a', color_dark: '#e8695c', aliases: [ottoman, janissaries, hayreddin, barbarossa]}
+  safavids: {priority: 3, color: '#0f6f80', color_dark: '#55b9c9', aliases: [safavid, persia, kizilbash]}
   crimea: {priority: 8, color: '#8e5fd6', color_dark: '#c3a3f2', aliases: [tatars]}
   papacy: {priority: 12, color: '#e6b800', color_dark: '#ffd84d', pattern: dots, aliases: [papal-states]}
   france: {priority: 14, color: '#2a52be', color_dark: '#6f8fe6', aliases: [french]}
-  spain: {priority: 15, color: '#b7950b', color_dark: '#e5c44a', aliases: [castile, aragon, spanish]}
+  spain: {priority: 15, color: '#b7950b', color_dark: '#e5c44a', aliases: [castile, aragon, spanish, doria, naples, sicily]}
   portugal: {priority: 16, color: '#3a4fa0', color_dark: '#7f90dd', pattern: dots, aliases: [portuguese]}
   hafsids: {priority: 17, color: '#c9a227', color_dark: '#ecd06a', pattern: cross}
-  water: {priority: 31, color: '#5b9bd5', color_dark: '#2c5d87'}
+  naxos: {priority: 0, color: '#c2185b', color_dark: '#f06292', pattern: dots}
+  chios: {priority: 0, color: '#00ab73', color_dark: '#74e1ad', pattern: cross}
+  dulkadir: {priority: 0, color: '#b6425b', color_dark: '#f18f9e', pattern: cross}
+  ramazan: {priority: 0, color: '#c47a2c', color_dark: '#eaa864', pattern: dots}
+  sharifate: {priority: 0, color: '#3f8f4f', color_dark: '#82cf90', pattern: dots, aliases: [mecca]}
+  savoy: {priority: 0, color: '#9b2d5c', color_dark: '#d97aa3', pattern: cross}
+  ottomans-of-1520: {priority: 1, color: '#7b1f17', color_dark: '#f4a49b', pattern: hatch}
+  eastern-hungary: {priority: 4, color: '#8a9a2b', color_dark: '#c5d46a', pattern: dots, aliases: [zapolya, transylvania]}
+  hungary: {priority: 5, color: '#3d7a2a', color_dark: '#7cc160', aliases: [hungarians]}
+  moldavia: {priority: 6, color: '#7e5a2c', color_dark: '#bf9a68', pattern: cross, aliases: [moldavians]}
+  wallachia: {priority: 7, color: '#5b7a99', color_dark: '#9fbad6', pattern: dots, aliases: [wallachians]}
+  poland: {priority: 9, color: '#e07b39', color_dark: '#f5a978', pattern: hatch, aliases: [lithuania, poles]}
+  georgia: {priority: 10, color: '#7b9e3a', color_dark: '#b8d77a', pattern: cross, aliases: [georgians]}
+  royal-hungary: {priority: 11, color: '#2d6a1f', color_dark: '#6fb352', pattern: hatch, aliases: [croats, croatia]}
+  habsburgs: {priority: 13, color: '#b03a7a', color_dark: '#e07ab0', pattern: hatch, aliases: [ferdinand, austria, austrians, maximilian]}
+  janbirdi: {priority: 20, color: '#b67dba', color_dark: '#f5c5f8', aliases: [mamluks, mamluk]}
+  empire: {priority: 21, color: '#7a6a53', color_dark: '#b8a68a', aliases: [imperial, holy-roman-empire]}
+  league: {priority: 22, color: '#7d3c98', color_dark: '#c39bd3', aliases: [holy-league]}
+  gujarat: {priority: 23, color: '#16a085', color_dark: '#5fd3bc', aliases: [gujaratis]}
+  prince-selim: {priority: 24, color: '#1a5276', color_dark: '#5dade2'}
+  prince-bayezid: {priority: 25, color: '#d35400', color_dark: '#f39c5a'}
 smoothing: 4
-max_zoom: 14
+max_zoom: 16

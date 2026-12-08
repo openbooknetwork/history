@@ -1,0 +1,152 @@
+id: mohacs-1526
+name: Battle of Mohács
+date: "29 August 1526"
+sources:
+  - file: .references/mek.oszk.hu-20300-20372-20372.txt
+    gives: >-
+      Brodarics, De conflictu, an eyewitness in the king's line (file lines 2040-2420): the two lines and who led
+      each wing, the guns behind the front, the king's line a stone's throw behind with its thousand heavy horse, the
+      field a mile from Mohács and half a mile from the Danube, the marsh on the left, the curving hill with the
+      Ottoman camp behind it, the guns in a hollow by Földvár and the Janissaries beyond the village, the column in
+      the valley on the right and Ráskay sent against it, three in the afternoon, the charge, the advance over the
+      first fighting ground, the right wing's flight, the fight ten paces from the guns, the camp sacked, the flight
+      and no pursuit before night
+    claims: ["020.25", "020.30", "020.32", "020.34", "020.35", "020.36", "020.38", "020.39", "020.40", "020.41",
+      "020.42", "020.43", "020.44", "020.45", "020.47"]
+  - file: .references/archive.org-download-histoiredelacam00courgoog-histoiredelacam00courgoog-djvu.txt.txt
+    gives: >-
+      Kemalpaşazade, Histoire de la campagne de Mohacz (file lines 3880-3965, 4205-4235, 4315-4345, 4465-4490): Bali
+      Bey's plan to open the ranks and take the horse in the flank, the akıncı posted at one end of the plain, the
+      camp being pitched, the king's three bodies, his right sent against the akıncı and his centre against
+      İbrahim's standard, the charge up to the batteries and the musketeers, his left against the Anatolians
+    claims: ["020.28", "020.37", "020.38", "020.39", "020.40", "020.41", "020.42", "020.43"]
+  - file: .references/islamansiklopedisi.org.tr-mohac-muharebesi.txt
+    gives: >-
+      Emecen, Mohaç Muharebesi (file lines 86-92): the commanders, the wall of chained guns and Janissary musketeers
+      behind the Rumelians, the volleys by turns, the akıncı who scatter Ráskay and burn the camp, two hours of
+      fighting, the drowning at the Csele, the losses
+    claims: ["020.28", "020.30", "020.31", "020.34", "020.37", "020.39", "020.42", "020.44", "020.45", "020.46",
+      "020.49", "020.50"]
+  - file: .references/archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+    gives: "Merriman, Suleiman the Magnificent, ch. IV: the plain bounded on the east by the Danube with the town at its north end, the wooded hills, the fighting after three, the centre withdrawn on purpose, the sultan in danger, an hour and a half, the numbers and the losses"
+    claims: ["020.25", "020.30", "020.31", "020.32", "020.35", "020.39", "020.40", "020.43", "020.45", "020.46",
+      "020.47", "020.48", "020.49"]
+ground:
+  field: >-
+    A wide, open plain south of the town of Mohács, which stands at its north end on the western arm of the Danube;
+    the Danube bounds the plain on the east (020.25). The Hungarians drew up about a Hungarian mile south of the town
+    and half a mile from the river (020.25). Between their left and the Danube lay marshy water full of reeds
+    (020.35). Before them rose a long hill curving like a theatre, with the sultan's camp behind it; at its foot, in
+    a hollow, the village of Földvár, where the Ottoman guns stood, with the Janissaries along the ground beyond the
+    village (020.35, 020.36). On the Hungarian right a valley ran under the hills (020.38), and the low wooded hills
+    to the south and west screened the Ottoman approach (020.35). The Csele stream, where the king drowned, lies
+    north of Mohács (020.46; names.yaml). The place of Földvár is disputed (names.yaml): the guns and the Janissaries
+    are drawn at the foot of the hill straight before the Hungarian centre, a reconstruction from 020.35 and 020.42.
+    story.tools.ground in the box 18.55,45.85,18.85,46.05 finds the Danube alone in Natural Earth, written to
+    battles/mohacs-1526-ground.geojson; OpenStreetMap did not answer on two tries, so the western arm, the marsh,
+    the Csele and the Borza have no shape: the marsh is drawn, if at all, as a reconstruction between the Hungarian
+    left and the river, from 020.35.
+  facing: >-
+    The Hungarians face south toward the hill, with the marsh and the Danube on their left (east) and the valley on
+    their right (west); the Ottomans come over the hill from the south and face north. The facing is a
+    reconstruction from the ground: the town at the north end of the plain and the river on its east (020.25), the
+    marsh on the Hungarian left (020.35).
+  front: "unknown: Brodarics says only that the line was stretched as wide as it could be, so as not to be outflanked (020.34)"
+  basis: sourced
+sides:
+  # Each side from west to east: for the Hungarians, facing south, from their right to their left; for the
+  # Ottomans, facing north, from their left to their right. The second lines and the camp come last.
+  - name: Kingdom of Hungary
+    family: hungary
+    units:
+      - { id: hu-raskay, type: cavalry, commander: Gáspár Ráskay, strength: unknown, claim: "020.38" }
+      - { id: hu-right, type: knights, commander: "Ferenc Batthyány, ban of Croatia, and János Tahy", strength: unknown, claim: "020.34" }
+      - { id: hu-centre, type: infantry, strength: unknown, claim: "020.34" }
+      - { id: hu-guns, type: artillery, strength: "about 80 guns (Brodarics)", claim: "020.32" }
+      - { id: hu-left, type: knights, commander: "Péter Perényi, with Pál Tomori", strength: unknown, claim: "020.34" }
+      - { id: hu-king, type: knights, commander: Louis II, strength: "about 1,000 heavy horse round the king, in a line mostly of horse (Brodarics)", claim: "020.34" }
+      - { id: hu-camp, type: camp, strength: unknown, claim: "020.44" }
+  - name: Ottoman Empire
+    family: ottomans
+    units:
+      - { id: ot-akinci, type: cavalry, commander: "Bali Bey and Hüsrev Bey", strength: "Merriman: possibly 10,000-20,000 akıncı in the whole army", claim: "020.38" }
+      - { id: ot-rumelia, type: cavalry, commander: İbrahim Pasha, strength: unknown, claim: "020.37" }
+      - { id: ot-guns, type: artillery, strength: "unknown: said to have left Istanbul with about 300, which Merriman doubts reached the field", claim: "020.36" }
+      - { id: ot-janissaries, type: infantry, strength: unknown, claim: "020.36" }
+      - { id: ot-anatolia, type: cavalry, commander: Behram Pasha, strength: unknown, claim: "020.37" }
+      - { id: ot-sultan, type: cavalry, commander: Süleyman, strength: unknown, claim: "020.37" }
+phases:
+  - page: mohacs-the-lines
+    title: "Mohács: the lines"
+    opens: >-
+      Soon after sunrise the Hungarians stand in two lines across the plain (020.39, 020.34). In the first, from
+      right to left: Batthyány and Tahy's horse on the right, the infantry in the centre with the guns just behind
+      the front, Perényi's horse on the left, the wing kept for Zápolya; Tomori and the other captains have no fixed
+      place (020.34). A stone's throw behind stands the king's line, mostly horse, with Louis II among his household
+      and about 1,000 heavy cavalry (020.34). Their camp lies behind them, toward Mohács (reconstruction from 020.44:
+      the flight runs back through it). Opposite, the Ottoman army is still coming up behind the hill (020.39): the
+      Rumelians under İbrahim in front, the chained guns at the foot of the hill by Földvár and the Janissary
+      musketeers behind them, the Anatolians under Behram on the other wing, the sultan and his household behind
+      (020.36, 020.37). The akıncı are on the march to one end of the plain (020.38).
+    moves:
+      - { unit: ot-rumelia, does: "comes onto the heights in the afternoon and down toward the plain, its rear still on the march", basis: sourced, claim: "020.39" }
+      - { unit: ot-guns, does: "set up at the foot of the hill by Földvár, in a hollow, chained together", basis: sourced, claim: "020.36" }
+      - { unit: ot-janissaries, does: "take post along the hill beyond the village, behind the guns", basis: sourced, claim: "020.36" }
+      - { unit: ot-anatolia, does: "forms the Ottoman right, by the Danube side, facing the Hungarian left", basis: reconstruction, why: "the Hungarian left later attacks the Anatolians (020.43), and the akıncı are on the other side, in the valley on the Hungarian right (020.38)" }
+      - { unit: ot-sultan, does: "comes up behind the guns and the Janissaries while the camp is pitched", basis: sourced, claim: "020.39" }
+      - { unit: ot-akinci, does: "move quietly through the valley on the Hungarian right, toward the Hungarian rear", basis: sourced, claim: "020.38" }
+      - { unit: hu-raskay, does: "rides out from the king's line against the column in the valley", basis: sourced, claim: "020.38" }
+    decides: >-
+      At about three in the afternoon, with only part of the Ottoman army up and its camp being pitched, Tomori urges
+      the king to attack at once rather than meet the whole army the next day, and the king has the trumpets sound
+      (020.39).
+  - page: mohacs-the-charge
+    title: "Mohács: the charge"
+    opens: >-
+      The Hungarian lines as in the first phase, less Ráskay's horse, gone to the valley on the right (020.38). The
+      Rumelians stand in front of the Ottoman guns and Janissaries at the foot of the hill (020.37); the Anatolians on
+      the Ottoman right; the sultan behind; the akıncı in the valley to the west (020.38).
+    moves:
+      - { unit: hu-right, does: "charges with the first line against the Ottoman front; by Kemalpaşazade the king's right body is turned against the akıncı to the west", basis: sourced, claim: "020.41" }
+      - { unit: hu-left, does: "charges with the first line against the Ottoman front", basis: sourced, claim: "020.40" }
+      - { unit: ot-rumelia, does: "gives way: opens its ranks to let the horse through and re-forms on both its flanks, by Kemalpaşazade and Merriman as planned, by Brodarics perhaps under force", basis: sourced, claim: "020.40" }
+      - { unit: hu-king, does: "moves forward over the ground of the first clash when András Báthory cries that the enemy is in flight, the king leading the centre against İbrahim's standard", basis: sourced, claim: "020.41" }
+    decides: >-
+      The Hungarian horse is drawn past the Rumelians onto the chained guns and the Janissaries, the wall behind
+      them (020.37, 020.40); whether the Ottoman front yielded by plan or by force, the sources differ (020.40).
+  - page: mohacs-the-guns
+    title: "Mohács: the guns and the rout"
+    opens: >-
+      The Hungarian horse is through the Rumelian front and before the batteries at the foot of the hill (020.42);
+      the Rumelians have re-formed on its flanks (020.40); the Hungarian left faces the Anatolians (020.43); the king's
+      line is up behind the first (020.41); the akıncı are in the valley on the Hungarian right with Ráskay's horse
+      riding at them (020.38).
+    moves:
+      - { unit: ot-janissaries, does: "fire on the Hungarian horse in ranks by turns, with the guns, at ten paces, in smoke", basis: sourced, claim: "020.42" }
+      - { unit: hu-right, does: "begins to flee when the Ottoman guns open", basis: sourced, claim: "020.43" }
+      - { unit: hu-king, does: "driven from the guns, turns on the Ottoman cavalry of the left wing; some knights cut through to the sultan's guard", basis: sourced, claim: "020.42" }
+      - { unit: ot-rumelia, does: "the Ottoman cavalry of the left wing that the king's horse turns on", basis: reconstruction, why: "020.42 names the cavalry of the left wing; the Rumelians had re-formed on the flanks of the gap (020.40)" }
+      - { unit: hu-left, does: "attacks the Anatolians, who hold, and is broken by the Janissaries' fire at the sultan's order", basis: sourced, claim: "020.43" }
+      - { unit: ot-sultan, does: "stands as Hungarian knights reach his guard; Süleyman himself is in danger", basis: sourced, claim: "020.43" }
+      - { unit: ot-akinci, does: "scatter Ráskay's detachment and fall on the Hungarian camp, sacking and burning it", basis: sourced, claim: "020.44" }
+      - { unit: hu-raskay, does: "scattered by the akıncı", basis: sourced, claim: "020.44" }
+      - { unit: hu-centre, does: "flees north and east with the whole army, many into the marsh by the Danube", basis: sourced, claim: "020.45" }
+      - { unit: hu-king, does: "flees north; Louis II drowns at the Csele, his horse falling back on him at the bank", basis: sourced, claim: "020.46" }
+    decides: >-
+      Within an hour and a half to two hours the Hungarian army is broken and flees north and east past its sacked
+      camp; Tomori falls on the field and the king drowns at the Csele; night and heavy rain fall, and the Ottomans,
+      fearing a ruse or tired, do not pursue (020.45, 020.46, 020.44).
+card:
+  site: the plain south of Mohács, by the Danube
+  sides:
+    - name: Ottoman Empire
+      family: ottomans
+      commanders: [Süleyman, İbrahim Pasha, Behram Pasha, Bali Bey, Hüsrev Bey]
+      strength: "Merriman: about 45,000 fighting men besides possibly 10,000-20,000 akıncı; Emecen: about 80,000; Wikipedia's sources: perhaps 50,000; Nagy-L.: at least two and a half times the Hungarian army"
+      casualties: "Campaign diary: 50-60 dead, if not a copyist's error; Celalzade: 150; Emecen: clearly well above these"
+    - name: Kingdom of Hungary
+      family: hungary
+      commanders: [Louis II, Pál Tomori]
+      strength: "Brodarics: about 24,000-25,000, with about 80 guns; Merriman: perhaps 25,000-28,000; Emecen: 40,000-50,000"
+      casualties: "Sultan's diary: 20,000 foot and 4,000 horse buried; Brodarics: up to 25,000 dead; Overy, as Wikipedia gives him: over 14,000; Sultan's diary: 2,000 prisoners put to death after the battle"
+  outcome: "Ottoman victory; Tomori falls on the field and Louis II drowns in the flight"

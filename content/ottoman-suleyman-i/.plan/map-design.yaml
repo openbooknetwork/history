@@ -1,0 +1,749 @@
+extent: [-10, 11, 75, 51.5]        # Portugal and Madrid in the west, Diu and Goa in the east, Aden and Socotra in the south, Vienna, Pozsony and Kraków in the north
+land: ["Turkey", "Greece", "Bulgaria", "Macedonia", "Albania", "Serbia", "Kosovo", "Montenegro", "Bosnia and Herz.", "Croatia", "Slovenia", "Hungary", "Slovakia", "Austria", "Czechia", "Romania", "Moldova", "Ukraine", "Russia", "Poland", "Belarus", "Lithuania", "Italy", "San Marino", "Vatican", "Malta", "France", "Monaco", "Spain", "Portugal", "Andorra", "Algeria", "Tunisia", "Libya", "Cyprus", "N. Cyprus", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Egypt", "Saudi Arabia", "Yemen", "Iraq", "Iran", "Georgia", "Armenia", "Azerbaijan"]
+countries: ["Portugal", "Spain", "Andorra", "France", "Monaco", "Switzerland", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Germany", "Czechia", "Slovakia", "Poland", "Lithuania", "Belarus", "Slovenia", "Croatia", "Bosnia and Herz.", "Montenegro", "Albania", "Serbia", "Kosovo", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Russia", "Hungary", "Turkey", "Cyprus", "N. Cyprus", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Egypt", "Sudan", "Libya", "Tunisia", "Algeria", "Morocco", "Saudi Arabia", "Yemen", "Oman", "United Arab Emirates", "Qatar", "Bahrain", "Kuwait", "Iraq", "Iran", "Georgia", "Armenia", "Azerbaijan", "Turkmenistan", "Uzbekistan", "Afghanistan", "Pakistan", "India", "Eritrea", "Ethiopia", "Djibouti", "Somalia"]
+max_zoom: 16
+smoothing: 4
+families:
+  # On top: the small states and vassals drawn against a larger zone. None of them shares land with another.
+  - id: knights
+    state: "The Knights of St John: at Rhodes with Kos, the islands and Bodrum to 1522; from 1530 at Malta and Gozo, with Tripoli to 1551."
+    priority: 0
+    color: "#5d6d7e"
+    color_dark: "#95a5b5"
+    pattern: cross
+    aliases: ["hospitallers", "knights-of-rhodes", "knights-of-malta"]
+    sections: ["010", "040", "060", "070", "080"]
+  - id: venice
+    state: "The Republic of Venice: the city and its mainland, its towns in Dalmatia, Corfu and the Ionian islands, Crete, Cyprus, its Aegean islands, and Nauplia and Monemvasia to 1540."
+    priority: 0
+    color: "#4da495"
+    color_dark: "#92dacb"
+    pattern: hatch
+    aliases: ["venetians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: naxos
+    state: "The Duchy of Naxos, the Cyclades of its dukes, under the sultan's tribute from 1537 or 1538."
+    priority: 0
+    color: "#c2185b"
+    color_dark: "#f06292"
+    pattern: dots
+    sections: ["010", "050", "080"]
+  - id: chios
+    state: "Chios under the Genoese Maona of the Giustiniani, a tributary of the sultan, until April 1566."
+    priority: 0
+    color: "#00ab73"
+    color_dark: "#74e1ad"
+    pattern: cross
+    sections: ["010", "050", "080"]
+  - id: dulkadir
+    state: "The Turkmen beylik of Dulkadir at Elbistan and Maraş under Şehsuvaroğlu Ali Bey, the sultan's vassal, to 1522."
+    priority: 0
+    color: "#b6425b"
+    color_dark: "#f18f9e"
+    pattern: cross
+    sections: ["010"]
+  - id: ramazan
+    state: "The Turkmen lords of Ramazan at Adana, the sultan's vassals."
+    priority: 0
+    color: "#c47a2c"
+    color_dark: "#eaa864"
+    pattern: dots
+    sections: ["010", "040", "070", "080"]
+  - id: sharifate
+    state: "The Sharifate of Mecca, the Hejaz with Mecca and Medina, under the sultan's protection."
+    priority: 0
+    color: "#3f8f4f"
+    color_dark: "#82cf90"
+    pattern: dots
+    aliases: ["mecca"]
+    sections: ["010", "020", "050", "070", "080"]
+  - id: savoy
+    state: "The Duke of Savoy, Charles V's ally, in his county of Nice."
+    priority: 0
+    color: "#9b2d5c"
+    color_dark: "#d97aa3"
+    pattern: cross
+    sections: ["060"]
+  # The Ottoman state of 1520, drawn over the state of 1566 on the last page alone, so that the gains of the reign show in the full colour.
+  - id: ottomans-of-1520
+    state: "The Ottoman state as Süleyman took it in September 1520, set beside the state of 1566."
+    priority: 1
+    color: "#7b1f17"
+    color_dark: "#f4a49b"
+    pattern: hatch
+    sections: ["080"]
+  # The great states.
+  - id: ottomans
+    state: "The Ottoman state of Süleyman, with its vassal beylerbeys, its armies and its fleets."
+    priority: 2
+    color: "#b5352a"
+    color_dark: "#e8695c"
+    aliases: ["ottoman", "janissaries", "hayreddin", "barbarossa"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: safavids
+    state: "Safavid Iran of Shah Ismail and Shah Tahmasp, with the Kizilbash."
+    priority: 3
+    color: "#0f6f80"
+    color_dark: "#55b9c9"
+    aliases: ["safavid", "persia", "kizilbash"]
+    sections: ["010", "020", "040", "050", "070", "080"]
+  - id: eastern-hungary
+    state: "The Eastern Hungarian Kingdom: John Zápolya's realm under the sultan from 1529, and John Sigismund's in Transylvania and beyond the Tisza from 1541."
+    priority: 4
+    color: "#8a9a2b"
+    color_dark: "#c5d46a"
+    pattern: dots
+    aliases: ["zapolya", "transylvania"]
+    sections: ["030", "050", "060", "080"]
+  - id: hungary
+    state: "The Kingdom of Hungary of Louis II, with Croatia and Transylvania, to 1526, and then the kingdom claimed by two kings until 1529."
+    priority: 5
+    color: "#3d7a2a"
+    color_dark: "#7cc160"
+    aliases: ["hungarians"]
+    sections: ["010", "020", "030"]
+  - id: moldavia
+    state: "The principality of Moldavia, the sultan's vassal."
+    priority: 6
+    color: "#7e5a2c"
+    color_dark: "#bf9a68"
+    pattern: cross
+    aliases: ["moldavians"]
+    sections: ["010", "020", "030", "050", "060", "080"]
+  - id: wallachia
+    state: "The principality of Wallachia, the sultan's vassal."
+    priority: 7
+    color: "#5b7a99"
+    color_dark: "#9fbad6"
+    pattern: dots
+    aliases: ["wallachians"]
+    sections: ["010", "020", "030", "050", "060", "080"]
+  - id: crimea
+    state: "The Crimean Khanate, the sultan's vassal, with its Tatars."
+    priority: 8
+    color: "#8e5fd6"
+    color_dark: "#c3a3f2"
+    aliases: ["tatars"]
+    sections: ["010", "050", "080"]
+  - id: poland
+    state: "The Kingdom of Poland with the Grand Duchy of Lithuania, drawn as one."
+    priority: 9
+    color: "#e07b39"
+    color_dark: "#f5a978"
+    pattern: hatch
+    aliases: ["lithuania", "poles"]
+    sections: ["020", "030", "050", "060", "080"]
+  - id: georgia
+    state: "The Georgian kingdoms and princedoms, drawn as one."
+    priority: 10
+    color: "#7b9e3a"
+    color_dark: "#b8d77a"
+    pattern: cross
+    aliases: ["georgians"]
+    sections: ["020", "040", "070", "080"]
+  - id: royal-hungary
+    state: "Royal Hungary: Ferdinand's part of Hungary in the west and north from 1529, with Croatia, for which he pays the sultan from 1547."
+    priority: 11
+    color: "#2d6a1f"
+    color_dark: "#6fb352"
+    pattern: hatch
+    aliases: ["croats", "croatia"]
+    sections: ["030", "050", "060", "070", "080"]
+  - id: papacy
+    state: "The Papal States."
+    priority: 12
+    color: "#e6b800"
+    color_dark: "#ffd84d"
+    pattern: dots
+    aliases: ["papal-states"]
+    sections: ["020", "040", "050", "060", "070", "080"]
+  - id: habsburgs
+    state: "The lands of Ferdinand of Habsburg: the Austrian duchies, and from 1526 the crown of Bohemia; with his armies and those of Maximilian after him."
+    priority: 13
+    color: "#b03a7a"
+    color_dark: "#e07ab0"
+    pattern: hatch
+    aliases: ["ferdinand", "austria", "austrians", "maximilian"]
+    sections: ["010", "020", "030", "050", "060", "070", "080"]
+  - id: france
+    state: "The Kingdom of France of Francis I and Henry II."
+    priority: 14
+    color: "#2a52be"
+    color_dark: "#6f8fe6"
+    aliases: ["french"]
+    sections: ["020", "040", "050", "060", "080"]
+  - id: spain
+    state: "The crowns of Charles V and Philip II in the south: Spain, the Balearics, Sardinia, Sicily and Naples, with their outposts in Africa, and Malta and Tripoli to 1530; with their armies and Andrea Doria's fleets."
+    priority: 15
+    color: "#b7950b"
+    color_dark: "#e5c44a"
+    aliases: ["castile", "aragon", "spanish", "doria", "naples", "sicily"]
+    sections: ["010", "020", "040", "050", "060", "070", "080"]
+  - id: portugal
+    state: "The Kingdom of Portugal, with its fleets and forts in the Indian Ocean."
+    priority: 16
+    color: "#3a4fa0"
+    color_dark: "#7f90dd"
+    pattern: dots
+    aliases: ["portuguese"]
+    sections: ["020", "040", "050", "060", "070", "080"]
+  - id: hafsids
+    state: "The Hafsid kingdom of Tunis, from 1535 Charles V's vassal."
+    priority: 17
+    color: "#c9a227"
+    color_dark: "#ecd06a"
+    pattern: cross
+    sections: ["040", "050", "060", "070", "080"]
+  # Routes and battle cards alone, with no zone.
+  - id: janbirdi
+    state: "Janbirdi al-Ghazali's rising at Damascus to restore the Mamluk sultanate, 1520 to 1521."
+    priority: 20
+    color: "#b67dba"
+    color_dark: "#f5c5f8"
+    aliases: ["mamluks", "mamluk"]
+    sections: ["010"]
+  - id: empire
+    state: "The troops of the Holy Roman Empire, at Vienna in 1529 and with Charles V in 1532."
+    priority: 21
+    color: "#7a6a53"
+    color_dark: "#b8a68a"
+    aliases: ["imperial", "holy-roman-empire"]
+    sections: ["030", "060"]
+  - id: league
+    state: "The Christian fleets of a league: the Holy League of the pope, the emperor and Venice at Preveza in 1538, and the league under Spain at Djerba in 1560."
+    priority: 22
+    color: "#7d3c98"
+    color_dark: "#c39bd3"
+    aliases: ["holy-league"]
+    sections: ["050", "080"]
+  - id: gujarat
+    state: "The army of the Sultanate of Gujarat before Diu in 1538."
+    priority: 23
+    color: "#16a085"
+    color_dark: "#5fd3bc"
+    aliases: ["gujaratis"]
+    sections: ["050"]
+  - id: prince-selim
+    state: "Prince Selim's army at Konya in 1559, with the sultan's troops sent to him."
+    priority: 24
+    color: "#1a5276"
+    color_dark: "#5dade2"
+    sections: ["070"]
+  - id: prince-bayezid
+    state: "Prince Bayezid's army at Konya in 1559, and his flight to Iran."
+    priority: 25
+    color: "#d35400"
+    color_dark: "#f39c5a"
+    sections: ["070"]
+zones:
+  # ---- The Ottoman state, stage by stage ----
+  - id: ottomans-1520
+    family: ottomans
+    land: "The state Selim I left: Rumelia to the Danube and the Sava with Bosnia and Herzegovina, the Morea with Modon, Coron and Navarino, Anatolia with the east to Erzincan, Kemah and Diyarbekir, Syria, Egypt and Sinai; Kilia and Akkerman with the Budjak coast; and Algiers and its coast under Hayreddin."
+    years: "September 1520 to July 1521"
+    basis: "By provinces, with no line: the conquests of 1514 to 1517 that doubled the state (010.5), drawn on the outline of ottomans-1517 of ottoman-selim-i; Algiers as Ottoman land under Hayreddin from 1519 to 1520 (040.42). Janbirdi's rising of 1520 and 1521 is a route and the text, not a cut."
+    claims: ["010.5", "040.42"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-only-son", "janbirdi-at-damascus", "belgrade"] }
+  - id: ottomans-1521
+    family: ottomans
+    land: "As in 1520, with Šabac, Zemun and Belgrade on the Sava and the Danube."
+    years: "August 1521 to December 1522"
+    basis: "By towns: Šabac fell in July, Zemun on about 12 July and Belgrade in August 1521, and Belgrade stays Ottoman to 1566."
+    claims: ["010.19", "010.20", "030.52", "080.86"]
+    sections: ["010"]
+    pages: { "010": ["the-siege-of-rhodes"] }
+  - id: ottomans-1523
+    family: ottomans
+    land: "As in 1521, with Rhodes, Kos and the order's other islands, the castle of Bodrum, and Dulkadir."
+    years: "January 1523 to August 1526"
+    basis: "By islands and towns: the order's lands went with Rhodes (010.54). Dulkadir is drawn Ottoman from here, after Ali Bey's end in 1522, which no claim gives: an inference from the vassal of 1521 (010.13) and the Ottoman province of the later years."
+    claims: ["010.54", "010.13", "080.86"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "010": ["the-knights-sail"], "020": ["ibrahim-and-egypt", "pavia-and-tabriz", "up-the-danube", "mohacs"] }
+  - id: ottomans-1526
+    family: ottomans
+    land: "As in 1523, with Syrmia between the Danube and the Sava, Petrovaradin and Ilok, and Osijek on the Drava."
+    years: "September 1526 to late 1534"
+    basis: "By towns: Petrovaradin, Ilok and Osijek were taken in July and August 1526 (020.19 to 020.21), and Osijek is the Ottoman base of the raids by 1537 (050.11). No source read says when these towns were first garrisoned after the army left in September 1526: the edge is inferred from them. Jajce and the forts of Slavonia taken from 1527 to 1552 are in no claim and are not drawn."
+    claims: ["020.19", "020.20", "020.21", "050.11"]
+    reconstruction: "true"
+    sections: ["020", "030", "040"]
+    pages: { "020": ["two-kings"], "040": ["the-admiral-from-algiers", "the-two-iraqs"] }
+  - id: ottomans-1534
+    family: ottomans
+    land: "As in 1526, with Tunis and its coast, Baghdad and Arab Iraq with Şehrizor, and Erzurum."
+    years: "late 1534 to July 1535"
+    basis: "By towns and provinces: Hayreddin took Tunis in August 1534 (040.8); Baghdad and its country, entered at the end of 1534, stayed Ottoman as a province (040.22), with the beylerbeylik of Erzurum (040.23). Tabriz, held twice for weeks, is not drawn. Basra is not drawn before 1546 (040.24, disputed)."
+    claims: ["040.8", "040.22", "040.23", "040.42"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["charles-at-tunis"] }
+  - id: ottomans-1535
+    family: ottomans
+    land: "As in 1534, without Tunis: from Algiers to Baghdad."
+    years: "July 1535 to August 1538"
+    basis: "By towns: Tunis was lost to Charles V in July 1535 (040.33, 040.42)."
+    claims: ["040.33", "040.42"]
+    sections: ["040", "050"]
+    pages: { "040": ["the-fall-of-ibrahim"], "050": ["corfu-1537", "aden-and-diu"] }
+  - id: ottomans-1538
+    family: ottomans
+    land: "As in 1535, with the Budjak between the Dniester, the Danube and the sea, Tighina with Bender, and Aden."
+    years: "September 1538 to 1540"
+    basis: "By rivers and towns: the Budjak and Tighina were taken from Moldavia in 1538 (050.29); Aden was taken on 3 August 1538 (050.19). Castelnuovo, lost in October 1538 and taken back in August 1539, is told by its marker."
+    claims: ["050.29", "050.19", "050.45", "050.46"]
+    sections: ["050", "060"]
+    pages: { "050": ["moldavia-1538", "preveza-1538"], "060": ["buda-province"] }
+  - id: ottomans-1541
+    family: ottomans
+    land: "As in 1538, with Nauplia, Monemvasia, Nadin, Vrana and the Aegean islands taken from Venice, the province of Yemen with Zabid, and the province of Buda in the centre and south of Hungary."
+    years: "August 1541 to August 1543"
+    basis: "By towns and provinces: Venice gave up these places by the peace of 1540 (050.48); Yemen was set up with Zabid and Aden in 1539 (050.24); Buda became the seat of a province in 1541 (060.14), its edge against John Sigismund the Tisza (060.16) and against Ferdinand inferred."
+    claims: ["050.48", "050.24", "060.14", "060.16", "060.52"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["algiers"] }
+  - id: ottomans-1543
+    family: ottomans
+    land: "As in 1541, with Esztergom, Székesfehérvár, Pécs and Siklós."
+    years: "August 1543 to 1546"
+    basis: "By towns: Valpó, Pécs and Siklós were taken in 1543 on the march north (060.44), Esztergom on 10 August and Székesfehérvár on 3 September 1543, each the seat of a sanjak (060.45, 060.46); the truce of 1547 left the lines as they were (060.52)."
+    claims: ["060.44", "060.45", "060.46", "060.52"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["nice-toulon", "three-parts"] }
+  - id: ottomans-1546
+    family: ottomans
+    land: "As in 1543, with Basra."
+    years: "1546 to August 1548"
+    basis: "By towns: Basra is drawn Ottoman from 1546, the year of its fall by the Wikipedia article; Emecen (1534) and Hammer (1538) give an earlier submission of its ruler, which the text tells (040.24, disputed). By 1555 the shah recognises it as Ottoman (070.44)."
+    claims: ["040.24", "070.44"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["the-shahs-brother"] }
+  - id: ottomans-1548
+    family: ottomans
+    land: "As in 1546, with Van."
+    years: "August 1548 to August 1551"
+    basis: "By towns: Van was taken in August 1548 (070.7) and recognised Ottoman at Amasya (070.44)."
+    claims: ["070.7", "070.44"]
+    sections: ["070"]
+    pages: { "070": ["tripoli"] }
+  - id: ottomans-1551
+    family: ottomans
+    land: "As in 1548, with Tripoli on the African shore."
+    years: "August 1551 to July 1552"
+    basis: "By towns: Tripoli surrendered on 14 or 15 August 1551 and became an Ottoman province (070.17, 070.20)."
+    claims: ["070.17", "070.20"]
+    sections: ["070"]
+    pages: { "070": ["hormuz"] }
+  - id: ottomans-1552
+    family: ottomans
+    land: "As in 1551, with Temesvár and the Banat, Lippa, Solymos and Szolnok: the state the peace of Amasya confirmed in the east."
+    years: "July 1552 to July 1560"
+    basis: "By towns and provinces: Temesvár with the Banat, Lippa and Solymos became the province of Temeşvar in 1552 (070.30), and Szolnok was taken after it (070.32). In the east the edge is the one Amasya named in 1555, Basra, Baghdad, Şehrizor, Van, Bitlis, Erzurum and Samtskhe Ottoman and Tabriz Safavid (070.44); Kars is left outside both, as the sources differ (070.45). The temesvar-and-eger page shows the land as the campaign left it."
+    claims: ["070.30", "070.32", "070.44", "070.45"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["temesvar-and-eger", "mustafa-and-amasya", "the-princes"], "080": ["djerba"] }
+  - id: ottomans-1560
+    family: ottomans
+    land: "As in 1552, with Djerba under the beylerbey of Tripoli."
+    years: "July 1560 to April 1566"
+    basis: "By islands: the fort of Djerba surrendered on 30 or 31 July 1560 and the island was put under Tripoli (080.12, 080.85)."
+    claims: ["080.12", "080.85"]
+    sections: ["080"]
+    pages: { "080": ["the-siege-of-malta", "sokollu-and-chios"] }
+  - id: ottomans-1566
+    family: ottomans
+    land: "As in 1560, with Chios: the state at Süleyman's death."
+    years: "April to September 1566"
+    basis: "By islands: Chios became a sanjak in April 1566 (080.55). The sanjak of Szigetvár, set up after the fort fell on 8 September (080.85), is told by its marker and the text: no source gives its land."
+    claims: ["080.55", "080.85", "080.86"]
+    sections: ["080"]
+    pages: { "080": ["the-last-campaign", "the-empire-of-1566"] }
+  - id: ottomans-1520-core
+    family: ottomans-of-1520
+    land: "As ottomans-1520: the state Süleyman took in 1520, drawn over the state of 1566 so that the land won in the reign shows apart."
+    years: "1520, beside 1566"
+    basis: "The outline of ottomans-1520 again, for the page that sets 1520 beside 1566 (080.86, 010.5). Its legend name keeps the year 1520."
+    claims: ["080.86", "010.5"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["the-empire-of-1566"] }
+  # ---- Iran ----
+  - id: safavids-1520
+    family: safavids
+    land: "Safavid Iran after Chaldiran: Azerbaijan with Tabriz, Persian and Arab Iraq with Baghdad, Van, Shirvan, and the plateau east to Khorasan."
+    years: "1520 to late 1534"
+    basis: "The outline of the shared safavids-1508, as ottoman-selim-i cut it back by 1516; Baghdad and its country are Safavid until 1534 (040.16, 040.22)."
+    claims: ["040.22"]
+    reconstruction: "true"
+    sections: ["010", "020", "040"]
+    pages: { "040": ["the-admiral-from-algiers", "the-two-iraqs"] }
+  - id: safavids-1534
+    family: safavids
+    land: "As in 1520, without Baghdad, Arab Iraq, Şehrizor and Erzurum."
+    years: "late 1534 to August 1548"
+    basis: "By provinces: only Baghdad and its country stayed Ottoman of the conquests of 1534 and 1535, and Tabriz and the Iranian lands were given up (040.22), with Erzurum a new beylerbeylik (040.23). Van, held by Ulama in 1534 and 1535, is drawn Safavid until 1548 (040.18)."
+    claims: ["040.18", "040.22", "040.23"]
+    reconstruction: "true"
+    sections: ["040", "050", "070"]
+    pages: { "040": ["charles-at-tunis", "the-fall-of-ibrahim"], "070": ["the-shahs-brother"] }
+  - id: safavids-1548
+    family: safavids
+    land: "As in 1534, without Van: the land Iran kept by the peace of Amasya, with Tabriz, eastern Armenia and its lands in the Caucasus."
+    years: "August 1548 to 1566"
+    basis: "By towns: Van was taken in August 1548 (070.7); the peace of Amasya of 1555 left this edge, Tabriz, eastern Armenia and the Caucasus to Iran (070.44). Kars is left out of both states (070.45)."
+    claims: ["070.7", "070.44", "070.45"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["tripoli", "hormuz", "mustafa-and-amasya", "the-princes"] }
+  # ---- Hungary ----
+  - id: hungary-1520
+    family: hungary
+    land: "The Kingdom of Hungary with Croatia and Slavonia, Transylvania and the southern forts, Belgrade and Šabac among them."
+    years: "1520 to August 1521"
+    basis: "The outline of the shared hungary-1451, cut back to the Ottoman Bosnia of 1463; Belgrade, Šabac and Zemun held by Hungarian garrisons until 1521 (010.19, 010.20, 010.29)."
+    claims: ["010.19", "010.20", "010.29"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-only-son", "janbirdi-at-damascus", "belgrade"] }
+  - id: hungary-1521
+    family: hungary
+    land: "As in 1520, without Šabac, Zemun and Belgrade."
+    years: "August 1521 to August 1526"
+    basis: "By towns: the three fell in July and August 1521 (010.19, 010.20)."
+    claims: ["010.19", "010.20"]
+    sections: ["010", "020"]
+    pages: { "010": ["the-siege-of-rhodes", "the-knights-sail"], "020": ["ibrahim-and-egypt", "pavia-and-tabriz", "up-the-danube", "mohacs"] }
+  - id: hungary-1526
+    family: hungary
+    land: "As in 1521, without Syrmia and Osijek: the kingdom claimed by John Zápolya and by Ferdinand, with no line between their parts."
+    years: "September 1526 to August 1529"
+    basis: "By towns: Syrmia and Osijek as ottomans-1526. Zápolya was elected on 10 November and Ferdinand on 17 December 1526 (020.56, 020.57), and each held now more, now less until 1529 (020.60, 030.8): no source gives a line, so the kingdom is one zone and the text and the markers tell who held Buda."
+    claims: ["020.56", "020.57", "020.60", "030.8"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["two-kings"], "030": ["buda-for-zapolya"] }
+  - id: royal-hungary-1529
+    family: royal-hungary
+    land: "Ferdinand's part: the counties along the Austrian and Moravian border with Pozsony, and Croatia."
+    years: "September 1529 to 1530"
+    basis: "Inferred, with no line: the campaign of 1529 stripped Ferdinand of Buda and his other gains (030.8), and by the terms of 1533 he kept what he held (030.48, disputed: Iorga and Merriman have all Hungary go to Zápolya). Croatia is drawn here, as no claim gives it apart."
+    claims: ["030.8", "030.48"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["vienna"] }
+  - id: royal-hungary-1530
+    family: royal-hungary
+    land: "As in 1529, with Esztergom and the Danube forts Ferdinand took back in 1530."
+    years: "1530 to August 1543"
+    basis: "By towns: Ferdinand took Esztergom and other forts along the Danube in 1530 (030.29), and held Esztergom by the terms of 1533 (030.48). Its other edges are inferred as in 1529."
+    claims: ["030.29", "030.48", "060.52"]
+    reconstruction: "true"
+    sections: ["030", "050", "060"]
+    pages: { "030": ["guns", "coron-and-the-peace"], "060": ["buda-province", "algiers"] }
+  - id: royal-hungary-1543
+    family: royal-hungary
+    land: "As in 1530, without Esztergom and Székesfehérvár: Ferdinand's lands in the north and west."
+    years: "August 1543 to July 1552"
+    basis: "By towns: Esztergom and Székesfehérvár fell in August and September 1543 (060.45, 060.46), and the truce of 1547 left Ferdinand the north and west, for which he paid (060.52)."
+    claims: ["060.45", "060.46", "060.52"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["nice-toulon", "three-parts"] }
+  - id: royal-hungary-1552
+    family: royal-hungary
+    land: "As in 1543, without Szolnok; with Eger and Szigetvár still Ferdinand's."
+    years: "July 1552 to 1566"
+    basis: "By towns: Szolnok fell in 1552 (070.32), Eger held for Ferdinand under Dobó (070.33), and Szigetvár stood until September 1566 (080.85)."
+    claims: ["070.32", "070.33", "080.85"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["temesvar-and-eger"] }
+  - id: eastern-hungary-1529
+    family: eastern-hungary
+    land: "Zápolya's kingdom under the sultan: Hungary from Buda east to Transylvania, outside Ferdinand's part and the Ottoman south."
+    years: "September 1529 to 1530"
+    basis: "Inferred: the sultan set Zápolya on the throne at Buda in 1529 (030.8); its edge with Ferdinand's part as royal-hungary-1529."
+    claims: ["030.8", "030.48"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["vienna"] }
+  - id: eastern-hungary-1530
+    family: eastern-hungary
+    land: "As in 1529, without Esztergom and the Danube forts Ferdinand took back."
+    years: "1530 to August 1541"
+    basis: "By towns: as royal-hungary-1530 (030.29, 030.48)."
+    claims: ["030.29", "030.48"]
+    reconstruction: "true"
+    sections: ["030", "050", "060"]
+    pages: { "030": ["guns", "coron-and-the-peace"], "060": ["buda-province"] }
+  - id: eastern-hungary-1541
+    family: eastern-hungary
+    land: "John Sigismund's realm: Transylvania and the lands east of the Tisza, with the region of Temesvár."
+    years: "August 1541 to 1551"
+    basis: "By a river and regions: the child was left Transylvania and the lands east of the Tisza with the region of Temesvár (060.16), as the truce of 1547 left it (060.52)."
+    claims: ["060.16", "060.52"]
+    sections: ["060"]
+    pages: { "060": ["algiers", "nice-toulon", "three-parts"] }
+  - id: eastern-hungary-1566
+    family: eastern-hungary
+    land: "As in 1541, without the Banat of Temesvár: John Sigismund's Transylvania and the lands beyond the Tisza."
+    years: "1566"
+    basis: "By a river and regions: the Banat was Ottoman from 1552 (070.30), and John Sigismund was the sultan's vassal in Transylvania in 1566 (080.63), its edge with Ferdinand's part quarrelled over at Szatmár and Tokaj (080.52, 080.60). Who held Transylvania from 1551 to 1556 is in no claim, so no page of those years draws it."
+    claims: ["070.30", "080.52", "080.63"]
+    reconstruction: "true"
+    sections: ["080"]
+  # ---- Ferdinand's other lands, and the neighbours in the north ----
+  - id: habsburgs-1520
+    family: habsburgs
+    land: "The Austrian duchies of the house of Habsburg: Austria, Styria, Carinthia, Carniola and Tyrol."
+    years: "1520 to October 1526"
+    basis: "By provinces, with no line from the sources: the archduchy Ferdinand held (020.57)."
+    claims: ["020.57"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "020": ["ibrahim-and-egypt", "pavia-and-tabriz", "up-the-danube", "mohacs"] }
+  - id: habsburgs-1526
+    family: habsburgs
+    land: "As in 1520, with the crown of Bohemia: Bohemia, Moravia, Silesia and Lusatia."
+    years: "October 1526 to 1566"
+    basis: "By kingdoms: Ferdinand was elected king of Bohemia on 24 October 1526 (020.57)."
+    claims: ["020.57"]
+    reconstruction: "true"
+    sections: ["020", "030", "050", "060", "070", "080"]
+    pages: { "020": ["two-kings"] }
+  - id: poland-1520
+    family: poland
+    land: "The Kingdom of Poland and the Grand Duchy of Lithuania."
+    years: "1520 to 1566"
+    basis: "By kingdoms, with no line from the sources: Zápolya's refuge in 1528 (020.60)."
+    claims: ["020.60"]
+    reconstruction: "true"
+    sections: ["020", "030", "050", "060", "080"]
+  - id: moldavia-1520
+    family: moldavia
+    land: "Moldavia between the Carpathians, the Dniester and the Prut, without Kilia, Akkerman and the Budjak coast."
+    years: "1520 to August 1538"
+    basis: "The outline of the shared moldavia-1451 without the coast lost in 1484; Tighina and the Budjak are Moldavian until 1538 (050.29)."
+    claims: ["050.29"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "050"]
+    pages: { "050": ["corfu-1537", "aden-and-diu"] }
+  - id: moldavia-1538
+    family: moldavia
+    land: "As in 1520, without Tighina and the Budjak between the Dniester, the Danube and the sea."
+    years: "September 1538 to 1566"
+    basis: "By rivers and towns: the land lost in 1538 (050.29)."
+    claims: ["050.29"]
+    sections: ["050", "060", "080"]
+    pages: { "050": ["moldavia-1538", "preveza-1538"] }
+  - id: wallachia-1520
+    family: wallachia
+    land: "Wallachia between the Carpathians and the Danube."
+    years: "1520 to 1566"
+    basis: "The outline of the shared wallachia-1451; the sources give no change of its edges (050.26)."
+    claims: ["050.26"]
+    reconstruction: "true"
+    shared: wallachia-1451
+    sections: ["010", "020", "030", "050", "060", "080"]
+  - id: crimea-1520
+    family: crimea
+    land: "The Crimean Khanate: the peninsula and the steppe north of it, without the Ottoman towns of the southern shore."
+    years: "1520 to 1566"
+    basis: "The outline of the shared crimea-1481; the khan joins the sultan in 1538 (050.26)."
+    claims: ["050.26"]
+    reconstruction: "true"
+    shared: crimea-1481
+    sections: ["010", "050", "080"]
+  - id: georgia-1520
+    family: georgia
+    land: "The Georgian kingdoms and princedoms, with Samtskhe."
+    years: "1520 to 1566"
+    basis: "The outline of the shared georgia-1481. Amasya split Georgia between the two states' spheres in 1555, the west Ottoman and the east Safavid (070.44), but no source has either rule it, so it stays one zone and the text tells the split."
+    claims: ["020.8", "070.44"]
+    reconstruction: "true"
+    shared: georgia-1481
+    sections: ["020", "040", "070", "080"]
+  # ---- The sea and the west ----
+  - id: knights-1520
+    family: knights
+    land: "Rhodes, Kos, Leros and the order's other islands, and the castle of St Peter at Bodrum."
+    years: "1520 to December 1522"
+    basis: "By islands and castles: the order's lands that went with Rhodes (010.54)."
+    claims: ["010.54"]
+    shared: knights-1421
+    sections: ["010"]
+    pages: { "010": ["the-only-son", "janbirdi-at-damascus", "belgrade", "the-siege-of-rhodes"] }
+  - id: knights-1530
+    family: knights
+    land: "Malta and Gozo, and Tripoli on the African shore."
+    years: "1530 to August 1551"
+    basis: "By islands and towns: Charles V granted the knights Malta and Gozo with Tripoli in 1530 (010.57, 070.15; Kavas has them in Tripoli from 1523)."
+    claims: ["010.57", "070.15"]
+    sections: ["040", "060", "070"]
+    pages: { "070": ["tripoli"] }
+  - id: knights-1551
+    family: knights
+    land: "Malta and Gozo."
+    years: "August 1551 to 1566"
+    basis: "By islands: Tripoli fell in August 1551 (070.17, 070.20)."
+    claims: ["070.17", "070.20"]
+    sections: ["070", "080"]
+  - id: venice-1520
+    family: venice
+    land: "The city and its mainland, Dalmatia, Corfu and the Ionian islands, Crete, Cyprus, its Aegean islands, and Nauplia and Monemvasia in the Morea."
+    years: "1520 to October 1540"
+    basis: "The outline of the shared venice-1503, which ottoman-selim-i drew to 1520; its last places in the Morea and the islands are Venetian until the peace of 1540 (050.48)."
+    claims: ["050.48"]
+    reconstruction: "true"
+    shared: venice-1503
+    sections: ["010", "020", "030", "040", "050", "060"]
+    pages: { "060": ["buda-province"] }
+  - id: venice-1540
+    family: venice
+    land: "As in 1520, without Nauplia, Monemvasia, Nadin, Vrana and the Aegean islands Hayreddin took."
+    years: "October 1540 to 1566"
+    basis: "By towns and islands: what Venice gave up by the peace of 1540 (050.48); which islands Hayreddin took differs by source (050.10), and the design draws those the peace named as given up."
+    claims: ["050.48", "050.10"]
+    reconstruction: "true"
+    sections: ["060", "070", "080"]
+    pages: { "060": ["algiers", "nice-toulon", "three-parts"] }
+  - id: naxos-1520
+    family: naxos
+    land: "Naxos and the Cyclades of its dukes."
+    years: "1520 to 1566"
+    basis: "By islands, with no line: the duchy, put under tribute in 1537 or 1538 (050.10, disputed in its years)."
+    claims: ["050.10"]
+    reconstruction: "true"
+    sections: ["010", "050", "080"]
+  - id: chios-1520
+    family: chios
+    land: "Chios under the Maona."
+    years: "1520 to April 1566"
+    basis: "By islands: the Maona ruled Chios until April 1566 (080.55)."
+    claims: ["080.55"]
+    shared: chios-1481
+    sections: ["010", "050", "080"]
+    pages: { "080": ["the-siege-of-malta", "sokollu-and-chios"] }
+  - id: spain-1520
+    family: spain
+    land: "Spain with Navarre, the Balearics, Sardinia, Sicily and Naples, Malta and Gozo, Tripoli, and the outposts of Oran, Mers el-Kébir and Bougie in Africa."
+    years: "1520 to 1530"
+    basis: "By kingdoms and towns: Tripoli was Spain's from 1510 (070.15), Malta and Gozo Sicily's until Charles V gave them to the knights in 1530 (010.57), and Bougie a Spanish outpost (060.30). Naples and Sicily are Spanish viceroyalties and are drawn with Spain."
+    claims: ["070.15", "010.57", "060.30"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+  - id: spain-1530
+    family: spain
+    land: "As in 1520, without Malta, Gozo and Tripoli."
+    years: "1530 to 1566"
+    basis: "By islands and towns: the grant of 1530 (010.57). La Goletta, held from 1535 (040.33), is told by its marker; the outposts in Africa are drawn as in 1520."
+    claims: ["010.57", "040.33", "060.30"]
+    reconstruction: "true"
+    sections: ["040", "050", "060", "070", "080"]
+  - id: portugal-1520
+    family: portugal
+    land: "The Kingdom of Portugal in Iberia. Its forts at Diu, Goa, Hormuz and Muscat are markers."
+    years: "1520 to 1566"
+    basis: "By kingdoms, with no line from the sources (050.15)."
+    claims: ["050.15"]
+    reconstruction: "true"
+    sections: ["020", "040", "050", "060", "070", "080"]
+  - id: france-1520
+    family: france
+    land: "The Kingdom of France."
+    years: "1520 to 1566"
+    basis: "The outline of the shared france-1492. France's hold on Savoy and Piedmont from 1536 is in no claim and is not drawn."
+    claims: ["020.11"]
+    reconstruction: "true"
+    shared: france-1492
+    sections: ["020", "040", "050", "060", "080"]
+  - id: savoy-1543
+    family: savoy
+    land: "The county of Nice."
+    years: "1543"
+    basis: "By towns: Nice was the Duke of Savoy's town in 1543 (060.37). His other lands, which no claim places, are not drawn."
+    claims: ["060.37"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["nice-toulon"] }
+  - id: papal-states-1520
+    family: papacy
+    land: "The Papal States across central Italy."
+    years: "1520 to 1566"
+    basis: "The outline of the shared papal-states-1481; the sources give no change of its edges (050.32)."
+    claims: ["050.32"]
+    reconstruction: "true"
+    shared: papal-states-1481
+    sections: ["020", "040", "050", "060", "070", "080"]
+  - id: hafsids-1520
+    family: hafsids
+    land: "The Hafsid kingdom of Tunis, without Djerba, which its own sheikh held."
+    years: "1520 to August 1534"
+    basis: "The outline of the shared hafsids-1492; Djerba is left out, held by its Arab sheikh in 1560 (080.2)."
+    claims: ["040.8", "080.2"]
+    reconstruction: "true"
+    shared: hafsids-1492
+    sections: ["040"]
+    pages: { "040": ["the-admiral-from-algiers", "the-two-iraqs"] }
+  - id: hafsids-1534
+    family: hafsids
+    land: "As in 1520, without Tunis and the coast Hayreddin took."
+    years: "August 1534 to July 1535"
+    basis: "By towns: Hayreddin took Tunis, Bizerte and La Goletta (040.8); how far inland his hold reached no source gives, and the edge is inferred."
+    claims: ["040.8"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["charles-at-tunis"] }
+  - id: hafsids-1535
+    same_as: hafsids-1520
+    family: hafsids
+    years: "July 1535 to 1566"
+    claims: ["040.33"]
+    sections: ["040", "050", "060", "070", "080"]
+    pages: { "040": ["the-fall-of-ibrahim"] }
+  # ---- The vassals inside Anatolia and Arabia ----
+  - id: dulkadir-1520
+    family: dulkadir
+    land: "Elbistan, Maraş and the uplands between the Taurus and the Euphrates."
+    years: "1520 to 1522"
+    basis: "The shared outline of Dulkadir, as ottoman-selim-i drew it to 1520; Ali Bey is the sultan's vassal in 1521 (010.13)."
+    claims: ["010.13"]
+    reconstruction: "true"
+    shared: dulkadir-1451
+    sections: ["010"]
+    pages: { "010": ["the-only-son", "janbirdi-at-damascus", "belgrade", "the-siege-of-rhodes"] }
+  - id: ramazan-1520
+    family: ramazan
+    land: "Adana, Misis and the eastern Cilician plain."
+    years: "1520 to 1566"
+    basis: "The shared outline of Ramazan, as ottoman-selim-i drew it to 1520. No claim of this story speaks of it: kept so that the land does not change hands between the two stories with no event."
+    claims: []
+    reconstruction: "true"
+    shared: ramazan-1481
+    sections: ["010", "040", "070", "080"]
+  - id: sharifate-1520
+    family: sharifate
+    land: "The Hejaz with Mecca, Medina and Jeddah."
+    years: "1520 to 1566"
+    basis: "The shared outline of the Sharifate, under the sultan's protection since 1517 (010.5)."
+    claims: ["010.5"]
+    reconstruction: "true"
+    shared: sharifate-1481
+    sections: ["010", "020", "050", "070", "080"]
+notes: "The box holds every marker of the plans: Madrid and Barcelona in the west, with Portugal whole; Diu and Goa in the east; Aden and Socotra in the south; Vienna, Pozsony and Kraków in the north. max_zoom is 16 for the close maps of the south wall of Vienna and of the harbour of Malta. The Ottoman state is one zone a stage, fifteen stages, each the whole state, so no page shows two Ottoman zones; a page takes the stage of its own date, and the pages maps above say which. Where a page tells a change within its month, its stage is the one before, except temesvar-and-eger, moldavia-1538 and the-knights-sail, which show the land as the event they tell left it. Hungary is one family to 1526 and one zone claimed by two kings from 1526 to 1529, then two families, Ferdinand's part (hatched) and Zápolya's and John Sigismund's realm (dotted), in the greens of Hungary. Who held Transylvania from 1551 to 1556 is in no claim, so no page of those years draws it. Basra is no state's zone from 1534 to 1546, Tlemcen and Morocco none at all, and the Venetian outline is the shared one of 1503. On the last page the family ottomans-of-1520 lies over the state of 1566, so the gains of the reign show in the full Ottoman colour and the land of 1520 hatched. Crimea and France keep the colours of ottoman-bayezid-ii, which lie close: no page should show both; where one does, change the colour of crimea. Colours of every other family come from ottoman-selim-i, ottoman-bayezid-ii and, for the Habsburgs, the Austria of hussite-wars."
+read:
+  "010": "7b618625c37c15cdca796988dc9474ba6991182ae706572604d78d371eb46d62"
+  "020": "3baf3e3e55527a4c2540e3af89f1aefd60b2fed42e94d8cd6c9496aba7f7e82f"
+  "030": "836ddb658a9f832c1633c9daac9ee4fa96edc9daa4a0cceddcc5539a6c5c7ff1"
+  "040": "33636f55d03c46b87049f04c9c094dda936f9e1478e8a1eba889847e8a9ee053"
+  "050": "4acbacff11f5e83c7565117c08c170e4de16cca6b67df5ad7d5914e2fdcaffa0"
+  "060": "5c0258e4b43a7d8e1685390168345aae3ea7f29a704b0eb0bb889d6bc8939566"
+  "070": "4f004cd878bdf6ccccd02564ec54e6f14ac179c65eb467fdb55319ef668df044"
+  "080": "6140500664f8edd8f678c55dea0b1e3e537d39e5147c3bf607b06875474b6979"

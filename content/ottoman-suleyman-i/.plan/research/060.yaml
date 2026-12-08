@@ -1,0 +1,833 @@
+claims:
+  # buda-province: Zápolya's death, the siege and relief of Buda, the province, the child sent east
+  - id: "060.1"
+    type: Event
+    says: "John Zápolya died at Szászsebes (German Mühlbach) in Transylvania in July 1540, days after the birth of his son. The day is disputed: 20 July (Emecen), 21 July (Merriman), 22 July (Iorga, and the Wikipedia article)."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Macar Kralı Szapolyai’nin ölümü (20 Temmuz 1540)"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "the  sudden  death  of  Zapolya,  on  July  21,"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "zwang  ihn  Krankheit ,  sich  nach  Mühlbach  zu … Es  war  am  22.  Juli*)  1540."
+      - file: John_Zápolya.wiki
+        kind: wikipedia
+        quote: "King John died seven days later on 22 July 1540 in Szászsebes"
+
+  - id: "060.2"
+    type: Event
+    says: "His son John Sigismund was born in July 1540, a few days before the father died: on 7 July by the Wikipedia article on Isabella (after Duczmal), on 15 July by the article on Zápolya."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: Isabella_Jagiellon.wiki
+        kind: wikipedia
+        quote: "Their son John Sigismund Zápolya was born on 7 July 1540"
+      - file: John_Zápolya.wiki
+        kind: wikipedia
+        quote: "on 15 July 1540 they had a son"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Szapolyai’nin ölümünden birkaç gün önce doğan oğluna rağmen"
+
+  - id: "060.3"
+    type: Event
+    says: "Led by the treasurer George Martinuzzi, Zápolya's party had the infant elected king in September 1540, at an assembly on the field of Rákos by Iorga, on 13 September by the Wikipedia article. The Wikipedia article names four guardians, his mother Isabella, Martinuzzi, Péter Petrovics and Bálint Török; Iorga has Martinuzzi and Petrovics rule as his guardians."
+    standing: agreed
+    pages: [buda-province]
+    quotes:
+      - file: John_Sigismund_Zápolya.wiki
+        kind: wikipedia
+        quote: "elected John Sigismund king on 13 … The Diet proclaimed Queen Isabella and George Martinuzzi, along with two powerful lords, Péter Petrovics and Bálint Török, the guardians of the infant monarch"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Led  by  Martinuzzi,  they  proclaimed  the  infant king"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Nun  herrschten  in  dieser  östlichen  Mark  Ungarns  als  Vor- münder … der  einflufsreiche  Serbe  Peter  Petrovics … im  September  auf  dem  Räkosfelde  abgehaltene  Wähler- versammlung  den  unmündigen  König  an"
+
+  - id: "060.4"
+    type: Event
+    says: "Ferdinand's army under Wilhelm von Roggendorf laid siege to Buda in May 1541: from 3 May by Iorga, from 4 May by the Wikipedia article."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "einem  alten  Hauptmanne  Roggen- dorf den  Auftrag,  Ofen  anzugreifen.  Bereits  am  3.  Mai  befand"
+      - file: Siege_of_Buda_(1541).wiki
+        kind: wikipedia
+        quote: "siege of Buda (4 May – 21 August 1541)"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Ferdinand, Mayıs 1541’de Budin’i kuşatma altına alınca"
+
+  - id: "060.5"
+    type: Figure
+    says: "The strength of Ferdinand's besieging army is disputed: a bare 20,000 by Merriman, 50,000 by the Wikipedia article."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "able  to  muster  only  a  bare  20,000  troops"
+      - file: Siege_of_Buda_(1541).wiki
+        kind: wikipedia
+        quote: "sent an army of 50,000 composed of troops from Austria"
+
+  - id: "060.6"
+    type: Figure
+    says: "Buda was held for the queen by about 2,000 to 2,400 men: 2,000 Hungarians by Iorga, 2,400 by Merriman. Martinuzzi led the defence and beat off the assaults."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "die  von  2000  Ungarn  der Königin  verteidigt  wurde"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Its  garrison  was but  2,400  strong … Martinuzzi  donned  a  cuirass  over  his  priestly robes,  and  directed  the  defence"
+
+  - id: "060.7"
+    type: Battle
+    says: "The relief of Buda, 1541: the besiegers, Ferdinand's army under Roggendorf, camped on the hill of St Gerhard (Gellért Hill) above Buda, were routed by the Ottomans as they tried to withdraw across the Danube to Pest; the Ottoman flotilla under Kasım took Pest, and Roggendorf fled and died of his wounds. Ottoman victory."
+    standing: agreed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "angeführte Belagerungsheer aus feinem Lager unter dem Gerhards … Rogendorf nach der Inſel Schütt geflohen, wo er aber bald hernach"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "seine  Truppen  über  die  Donau nach  Pest  zurückzuführen … fielen  die  Türken  Mohammeds  über  die  Scharen  der Fliehenden  her … Der  türkische  Flottenhauptmann  Kasim  nahm  Pest in  Besitz,  und  der  flüchtige  Roggendorf  erlag"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "he  started  to  transport  his  forces  to  the other  side  of  the  river … falling  on  the  infantry,  they  nearly  exterminated  it … old  Rogendorf  himself died  of  his  wounds"
+
+  - id: "060.8"
+    type: Battle
+    says: "Who routed the besiegers is disputed. Hammer and Iorga give it to the Ottoman vanguard before the sultan came: Hammer names Yahyapaşaoğlu, governor of Semendire, and Ulama, governor of Bosnia, joined by Török's and the queen's troops; Iorga has the Turks of the vizier Mehmed fall on them before the sultan had reached the Danube. Both have the sultan hear of the relief at Petrovaradin. Merriman has the besiegers start their crossing only when the sultan reached the scene with the main army."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "zu Peterwardein erhaltene gute Nachricht … Statthalter von Semendra, und der von Bosnien, Ulama"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Dieser  hatte  die  Donau  noch  nicht  erreicht … als  er  in  Peterwardein  die  Nachricht  erhielt ,  dafs  seine Stadt  Ofen  entsetzt  sei"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "But  when  the  Sultan  reached  the  scene  with  the mass  of  the  Turkish  army"
+
+  - id: "060.9"
+    type: Event
+    says: "Hammer dates the battle in which Roggendorf was beaten to 21 August 1541. The Wikipedia article gives the same day in a sentence with no footnote of its own, so the day rests on Hammer; Iorga gives no day."
+    standing: single
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "durch Rogendorf am ein und zwanzigſten"
+      - file: Siege_of_Buda_(1541).wiki
+        kind: wikipedia
+        quote: "On 21 August, the Ottoman relief army reached Buda and engaged in battle with Roggendorf's army"
+
+  - id: "060.10"
+    type: Figure
+    says: "No count of the besiegers' losses is agreed: the Wikipedia article gives 20,000 slaughtered or drowned, in a sentence with no footnote; Iorga gives 3,000 Germans who had to surrender."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: Siege_of_Buda_(1541).wiki
+        kind: wikipedia
+        quote: "The Habsburg army was defeated and 20,000 men were slaughtered or drowned in the river"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "und  3000  Deutsche  mufsten sich  ergeben"
+
+  - id: "060.11"
+    type: Event
+    says: "Süleyman reached Buda on 26 August 1541, pitching his tent before Pest, then crossed to the Buda side; several hundred prisoners of the beaten army were put to death (six hundred by Hammer)."
+    standing: agreed
+    pages: [buda-province]
+    quotes:
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "4 Cemâziyelevvel 948’de (26 Ağustos 1541) Budin önlerine vardı"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Erst  am  26.  August  wurde  das  kaiserliche  Zelt  vor Pest  aufgeschlagen"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "On  August  26  Suleiman  entered  Pesth  and  ordered  that several  hundred  captives  be  executed"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Am folgenden Morgen wurden ſechshundert, in der"
+
+  - id: "060.12"
+    type: Event
+    says: "The infant king was brought to the sultan's camp with the leading lords, among them Martinuzzi, and while they were there janissaries slipped into Buda as if to see the town and took it. The day is disputed: 29 August 1541 by Hammer and the Wikipedia articles; Iorga has the child brought on 29 August and the janissaries entering on 1 September."
+    standing: disputed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "ſchon die Thore der Stadt durch die Janitſcharen, die ſich während des feyerlichen Aufzuges unvermerkt und friedlich eingeſchlichen hatten … Am ſelben Tage von Johannis Enthauptung, wo vor fünfzehn Jahren das Haupt des Reiches im Schlamme den Tod fand"
+      - file: John_Sigismund_Zápolya.wiki
+        kind: wikipedia
+        quote: "During the meeting, janissaries entered Buda, saying that they wanted to see the town"
+      - file: Budin_Eyalet.wiki
+        kind: wikipedia
+        quote: "on 29 August 1541 he took control of the city"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Auch  die  Senatoren  von  Ofen  be- teiligten sich  (29.  August) … am  I.  September  Tausende  von  Janitscharen"
+
+  - id: "060.13"
+    type: Event
+    says: "Süleyman rode into Buda on 2 September 1541 and prayed there; by Hammer he prayed in its church of Our Lady, made the first mosque of the town."
+    standing: agreed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Freytags am zweyten September ritt Sulei"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "dem  2.  September,  verrichtete  Soliman  mit  zwei  Söhnen  sein Gebet  in  Ofen"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "2 Eylül’de padişah Budin’e girdi"
+
+  - id: "060.14"
+    type: Border
+    says: "In 1541 Buda became the seat of a new Ottoman province (beylerbeyilik), the first in Hungary, ruled from Istanbul and no longer by a vassal king."
+    standing: agreed
+    pages: [buda-province]
+    quotes:
+      - file: islamansiklopedisi.org.tr-budin.txt
+        kind: scholarly
+        quote: "buraya hemen bir beylerbeyi tayin edip merkeze bağlı yeni bir eyalet kurdu (948/1541)"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "occupied Buda and established the first Ottoman province"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Budin ise doğrudan doğruya Osmanlı beylerbeyilik merkezi oldu"
+
+  - id: "060.15"
+    type: Person
+    says: "Buda was given to Süleyman Pasha, a Hungarian-born renegade, as its first Ottoman commander. Iorga follows Hammer here."
+    standing: single
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Suleimanpaſcha, einem gebornen Ungar"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "des  ungarischen  Renegaten  Soliman"
+
+  - id: "060.16"
+    type: Border
+    says: "The child was left Transylvania and the lands east of the Tisza, with the region of Temesvár under Petrovics, as the sultan's dependants under Martinuzzi's guardianship; Süleyman swore he would hold Buda only until the child came of age."
+    standing: agreed
+    pages: [buda-province]
+    quotes:
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "He nominally granted the region beyond the River Tisza"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "küçük krala Erdel taraflarının idaresi verildi"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Siebenbürgens unter der Vormundſchaft von Martinuzzi"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "would  only  continue  to  hold  Buda  durmg  the  minority  of"
+
+  - id: "060.17"
+    type: Event
+    says: "Isabella left Buda with her son on 5 September 1541 and went east, first to Lippa, the old Zápolya domain, and later to Gyulafehérvár in Transylvania, in June 1542 by the Wikipedia article."
+    standing: agreed
+    pages: [buda-province, three-parts]
+    quotes:
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "am  5.  September  verliefs  Isabella"
+      - file: John_Sigismund_Zápolya.wiki
+        kind: wikipedia
+        quote: "Isabella and Martinuzzi left Buda on 5 September 1541 … She and her son settled in Lippa … Isabella and John Sigismund moved to Gyulafehérvár in June"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Krone und den Reichs ⸗Inſignien aus der Hauptſtadt nach Lippa"
+      - file: Isabella_Jagiellon.wiki
+        kind: wikipedia
+        quote: "took up residence in Lippa, then in Gyál and Gyulafehérvár"
+
+  - id: "060.18"
+    type: Person
+    says: "Of the Hungarian lords held in the camp, Bálint Török alone was kept and taken to Istanbul, where he died a prisoner in the Seven Towers."
+    standing: agreed
+    pages: [buda-province]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "bis auf den einzigen Feldherrn Valentin Török"
+      - file: Siege_of_Buda_(1541).wiki
+        kind: wikipedia
+        quote: "He was taken into captivity and was transferred to Yedikule Fortress"
+
+  # algiers
+  - id: "060.19"
+    type: Person
+    says: "Algiers was held for the sultan by Hasan Agha, a eunuch and a Sardinian renegade, to whom Hayreddin had left the town."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "Sardinian  renegade,  Hasan  the  Eunuch"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "Khadem Hassan Agha, to whose care the pasha had confided Algiers"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Hasanbeg, welchem Chaireddin den Oberbefehl"
+
+  - id: "060.20"
+    type: Event
+    says: "Charles V's fleet, under Andrea Doria with the Duke of Alba commanding the troops, gathered in the bay of Palma in Majorca and sailed from there for Algiers in October 1541 (18 October by Nordman's chronology)."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "the  Duke  of  Alva,  of  sanguinary  memory, commanded  the  troops … In  the  bay  of  Palma,  at  Majorca,  the  fleet  was assembled"
+      - file: Algiers_expedition_(1541).wiki
+        kind: wikipedia
+        quote: "departure of the expedition from Mallorca"
+
+  - id: "060.21"
+    type: Event
+    says: "The fleet came before Algiers on 19 October 1541, by Lane-Poole and by Garnier, whom the Wikipedia article cites. On 20 October it took shelter at Cape Matifu, by Nordman's chronology in the same article, and Hammer too has Charles lying in the bay of Cape Matifu on 20 October."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "entered  the  roads  of  Algiers on  October  19"
+      - file: Algiers_expedition_(1541).wiki
+        kind: wikipedia
+        quote: "the fleet only arrived in front of Algiers on 19 October as a storm formed"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "war Carl am zwanzigſten October"
+
+  - id: "060.22"
+    type: Figure
+    says: "The size of Charles's force is disputed: over 500 sail with 12,000 seamen and 24,000 soldiers (Lane-Poole); 74 galleys and 200 other ships (Hammer); 50,000 troops, 4,000 of them horse, on a hundred galleys (Katib Çelebi)."
+    standing: disputed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "Over  five  hundred  sail,  manned  by  twelve thousand  men,  and  carrying  a  land  force  of  twenty- four  thousand  soldiers"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "und ſiebzig Galeeren, zweyhundert großen und kleinen Schiffen"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "troops to the number of fifty thousand … on board a hundred galleys"
+
+  - id: "060.23"
+    type: Figure
+    says: "Hasan Agha had few Turks: 800 Turks and perhaps 5,000 Arabs and Moors by Lane-Poole; 600 Turkish and 2,000 Arab horsemen in the night sally by Katib Çelebi, whom Hammer follows."
+    standing: disputed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "Hasan  Aga,  within,  with  only  eight hundred  Turks,  and  perhaps  five  thousand  Arabs  and Moors"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "Hassan Beg, with six hundred Turkish and two thousand Arab horsemen"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "ein Paar tauſend arabiſche Reiter"
+
+  - id: "060.24"
+    type: Battle
+    says: "Algiers 1541, the landing and the advance: the troops landed unopposed on the strand south of the town on 23 October and camped at Hamma (Nordman's chronology); the next days they marched on the town in three bodies, the Spaniards on the hills on the left, Charles and Alba with the Germans in the centre, the Italians and the knights of Malta on the right along the shore, until Algiers was invested on all sides but the north."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "but  on  the  23rd, in  beautiful  weather,  the  troops  disembarked … The  Spaniards  formed  the  left  wing on  the  hill  side  ;  the  Emperor  and  the  Duke  of  Alva with  the  German  troops  composed  the  centre  ;  the Italians  and  one  hundred  and  fifty  knights  of  Malta marched  on  the  right  by  the  seashore … till  Algiers  was  invested  on  all  sides save  the  north"
+      - file: Algiers_expedition_(1541).wiki
+        kind: wikipedia
+        quote: "23 October: return of the Spanish fleet, landing of Spanish, then Italian and German troops"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Die Spanier beſetzten die Berge"
+
+  - id: "060.25"
+    type: Event
+    says: "A storm of wind and rain broke over the army and the fleet before the siege guns were landed: in the night of 23 to 24 October by Hammer, about 9 p.m. on 24 October by Nordman's chronology, with the worst of it at sea on the morning of 25 October by Lane-Poole."
+    standing: disputed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "vom drey und zwanzigſten auf den vier und zwanzigſten October"
+      - file: Algiers_expedition_(1541).wiki
+        kind: wikipedia
+        quote: "The storm rises around 9 p.m."
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "morning  of  the  25th  such  a  storm  sprang"
+
+  - id: "060.26"
+    type: Battle
+    says: "Algiers 1541, the sally: in the storm the defenders sallied and threw back the Italians; the knights of Malta held and followed the enemy to the Bab Azoun gate, and Charles himself rallied his men and drove the Turks back into the town."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "a  daring  Knight  of  Malta  had barely  struck  his  dagger  in  the  gate … The  Italians  ran for  their  lives … the  Turks  were  driven  back  into  the  town"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Camillo Colonna's Italiener wurden von der Brücke, wo fie"
+
+  - id: "060.27"
+    type: Figure
+    says: "The ships lost in the storm are counted differently: 150 sunk in six hours, and fifteen galleys run ashore (Lane-Poole); fourteen galleys and 130 ships in all (Hammer); 106 ships driven ashore and four galleys driven into the harbour (Katib Çelebi)."
+    standing: disputed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "In  six  hours one  hundred  and  fifty  ships  sank … fifteen  of  the  vessels  ran  on  shore"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Vierzehn Galeeren waren … in Allem hundert dreyßig Schiffe verloren"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "a hundred and six of the infidels' ships were driven ashore, and four galleys into the harbour"
+
+  - id: "060.28"
+    type: Battle
+    says: "Algiers 1541, the retreat: the siege was given up, the horses eaten or killed, and the army fell back east along the shore to Cape Matifu, harried by Hasan's men, where the rest of the fleet lay; it went back on board from the end of October to 2 November."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "reached  the  Bay  of Temendefust  (Matifoux) … On  the  2nd  of  November  most  of  the  troops were  on  board"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "assembled at a cape called Tementos"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Der Rückmarſch wurde nach Tementus (Matafus)"
+
+  - id: "060.29"
+    type: Event
+    says: "On the retreat the army had to cross rivers swollen by the rain. Nordman's chronology, as the Wikipedia article gives it, names the Wadi El Harrach, reached on 27 October and crossed on 28 October; the name and the days rest on it alone."
+    standing: single
+    pages: [algiers]
+    quotes:
+      - file: Algiers_expedition_(1541).wiki
+        kind: wikipedia
+        quote: "retreat to Wadi El Harrach … crossing of the overflowing wadi"
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "mountain  torrents  swollen  breast"
+
+  - id: "060.30"
+    type: Event
+    says: "A new storm drove what was left of the fleet to Bougie (Béjaïa), then a Spanish outpost, where Charles landed on 4 November by Nordman's chronology; held there by the weather, the fleet could not sail for Spain until 23 November, by Lane-Poole."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "Doria  arrived  safely  at  Bujeya … not  till  November  23rd  could the  Imperial  fleet  set  sail"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "which drove them to Bajaiah"
+      - file: Algiers_expedition_(1541).wiki
+        kind: wikipedia
+        quote: "landing of Charles V at Bejaïa"
+
+  - id: "060.31"
+    type: Figure
+    says: "The men lost are given as 8,000 rank and file and 300 officers by Lane-Poole, and as 12,000 slain by a Turkish chronicler cited in the Wikipedia article."
+    standing: disputed
+    pages: [algiers]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "Besides  eight  thousand  rank  and  file,  three  hundred officers  of  birth  had  fallen"
+      - file: Algiers_expedition_(1541).wiki
+        kind: wikipedia
+        quote: "Berber tribes massacred 12,000 invaders"
+
+  - id: "060.32"
+    type: Battle
+    says: "Algiers 1541, the outcome: Charles V's expedition against Algiers ended in a heavy defeat, brought about by the storm more than by battle, and Algiers stayed the sultan's."
+    standing: agreed
+    pages: [algiers]
+    quotes:
+      - file: islamansiklopedisi.org.tr-cezayir.txt
+        kind: scholarly
+        quote: "İspanya donanmasının Cezayir seferi tam bir hezimetle sonuçlandı (1541)"
+      - file: islamansiklopedisi.org.tr-barbaros-hayreddin-pasa.txt
+        kind: scholarly
+        quote: "V. Karl’ın Cezayir’e karşı giriştiği 1541 seferi ise fırtına yüzünden hezimete dönüştü"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "ſondern durch der Ungewitter Tumult vor Algier"
+
+  # nice-toulon
+  - id: "060.33"
+    type: Event
+    says: "At the request of Francis I, Hayreddin sailed from Istanbul in the spring of 1543 with the French envoy Polin (Paulin): on 28 May by the TDV entry, in mid-May by the Wikipedia article (after Setton)."
+    standing: disputed
+    pages: [nice-toulon]
+    quotes:
+      - file: islamansiklopedisi.org.tr-barbaros-hayreddin-pasa.txt
+        kind: scholarly
+        quote: "Fransa elçisi Paulin’i de yanına alarak 28 Mayıs 1543’te İstanbul’dan hareket eden Barbaros"
+      - file: Siege_of_Nice.wiki
+        kind: wikipedia
+        quote: "left from the Sea of Marmara in mid-May 1543"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "In the year 949 Francis king of France sent an ambassador to the Sublime"
+
+  - id: "060.34"
+    type: Figure
+    says: "The size of Hayreddin's fleet is disputed: 110 ships (TDV), 110 galleys and 50 galliots (Wikipedia, after Setton), 150 ships (Lane-Poole). Iorga and the Wikipedia article give it 30,000 men."
+    standing: disputed
+    pages: [nice-toulon]
+    quotes:
+      - file: islamansiklopedisi.org.tr-barbaros-hayreddin-pasa.txt
+        kind: scholarly
+        quote: "hareket eden Barbaros 110 gemilik filosuyla"
+      - file: Siege_of_Nice.wiki
+        kind: wikipedia
+        quote: "a fleet of 110 galleys and 50 galiots under Hayreddin Barbarossa"
+      - file: Siege_of_Nice.wiki
+        kind: wikipedia
+        quote: "with its 110 galleys and 30,000 troops"
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "brought  his  fleet  of  one hundred  and  fifty  ships  to  Marseilles"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "der  türkische  Admiral  mit  30000  Mann"
+
+  - id: "060.35"
+    type: Event
+    says: "On the way west Hayreddin raided the coasts of Italy, Reggio among them, and came off the mouth of the Tiber before reaching France."
+    standing: agreed
+    pages: [nice-toulon]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "enjoyed  a  raid  in  quite  his  old  style  ;  burnt  Reggio"
+      - file: islamansiklopedisi.org.tr-barbaros-hayreddin-pasa.txt
+        kind: scholarly
+        quote: "Messina, Reggio ve Ostia gibi İtalyan sahillerini vurduktan sonra"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "griff  Reggio  an  und  wandte  sich  nach dem  erschrockenen  Ostia"
+
+  - id: "060.36"
+    type: Event
+    says: "Hayreddin was received at Marseille in July 1543 (20 July by the TDV entry, 21 July by Setton in the Wikipedia article) and joined the French galleys under François de Bourbon, Duke of Enghien."
+    standing: disputed
+    pages: [nice-toulon]
+    quotes:
+      - file: islamansiklopedisi.org.tr-barbaros-hayreddin-pasa.txt
+        kind: scholarly
+        quote: "20 Temmuz’da Marsilya’ya vardı"
+      - file: Siege_of_Nice.wiki
+        kind: wikipedia
+        quote: "received with honours at the harbour of Marseille on 21 July"
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "in  July  entered  the  Gulf  of  Lyons in  triumph.  Here  he  found  the  young  Duke  of Enghien,  Francois  de  Bourbon,  commander  of  the French  galleys"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "In  Marseille  vereinigte sich  der  Kapudan  mit  50  französischen  Schiffen"
+
+  - id: "060.37"
+    type: Event
+    says: "The joint fleets attacked Nice, a town of the Duke of Savoy, Charles V's ally, and the town surrendered in August 1543: on 22 August by Iorga and the Wikipedia article, on 20 August by the TDV entry."
+    standing: disputed
+    pages: [nice-toulon]
+    quotes:
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "22.  August  die  von  den  Kaiserlichen  besetzte  Stadt  Nizza  ein, die  dem  mit  Karl  V.  verbündeten  Herzog  von  Savoyen  gehörte"
+      - file: Siege_of_Nice.wiki
+        kind: wikipedia
+        quote: "but the city surrendered on 22 August"
+      - file: islamansiklopedisi.org.tr-barbaros-hayreddin-pasa.txt
+        kind: scholarly
+        quote: "Şehir 20 Ağustos’ta ele geçirildiği halde kalenin zaptı uzayınca"
+
+  - id: "060.38"
+    type: Event
+    says: "The castle of Nice held out, the French being short of powder; with a relief army coming, the siege was given up, on 8 September by Iorga."
+    standing: agreed
+    pages: [nice-toulon]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "The  city  soon surrendered,  but  the  fort  held  out"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "zumal  die  Fran- zosen von  den  Türken  Schiefsbedarf  erbitten  mufsten ,  und  am 8.  September  gab  Barbarossa  sein  Vorhaben  auf"
+      - file: Siege_of_Nice.wiki
+        kind: wikipedia
+        quote: "the force finally retreated upon learning that an Imperial army was on the move to meet them"
+
+  - id: "060.39"
+    type: Event
+    says: "Francis I gave the Ottoman fleet Toulon for the winter of 1543 to 1544, and the townspeople were sent out by royal order; the Turks were there from September."
+    standing: agreed
+    pages: [nice-toulon]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "The  beautiful  harbour  of  Provence  was allotted  to  the  Turkish  admiral  for  his  winter quarters"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Die  Türken  überwinterten  in  dem  auf  königlichen  Befehl von  den  Einwohnern  geräumten  Toulon,  und  zwar,  nach  ihrer Sitte,  schon  vom  September  an"
+      - file: Ottoman_wintering_in_Toulon.wiki
+        kind: wikipedia
+        quote: "Only the heads of households were allowed to remain in the city"
+
+  - id: "060.40"
+    type: Event
+    says: "From Toulon squadrons under Salih Reis raided the coasts of Spain; Hayreddin got Turgut Reis freed from Andrea Doria at Genoa for a ransom."
+    standing: agreed
+    pages: [nice-toulon]
+    quotes:
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "Doria  gave up  the  captive  Dragut  to  his  old  captain  for  a ransom  of  three  thousand  gold  crowns … Barbarossa  sent  forth  squadrons  under  Salih Rei's  and  other  commanders  to  lay  waste  the  coasts of  Spain"
+      - file: islamansiklopedisi.org.tr-barbaros-hayreddin-pasa.txt
+        kind: scholarly
+        quote: "Cenova’da esir bulunan Turgut Reis’i kurtardı"
+      - file: Ottoman_wintering_in_Toulon.wiki
+        kind: wikipedia
+        quote: "Ottoman forces under Admiral Salih Reis were able to carry out raids from Toulon"
+
+  - id: "060.41"
+    type: Event
+    says: "The fleet left Toulon in the spring of 1544, after Francis I had paid it and freed the Muslim galley slaves of his fleet: on 23 May 1544 by the Wikipedia article (after Knecht and Crowley), after St George's Day, 23 April, by Iorga."
+    standing: disputed
+    pages: [nice-toulon]
+    quotes:
+      - file: Ottoman_wintering_in_Toulon.wiki
+        kind: wikipedia
+        quote: "on 23 May 1544, after Francis I had paid 800,000 ecus to Barbarossa"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Nach  dem  St.  Georgstage  segelte  der  unwillkommene Gast  endlich  ab"
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "he  had  to  free  four hundred  Mohammedan  galley  slaves"
+
+  - id: "060.42"
+    type: Event
+    says: "On the way home Hayreddin raided the Italian coast again, taking Talamone and Lipari, in June and July 1544 by Iorga, who has him back in Istanbul in the autumn."
+    standing: agreed
+    pages: [nice-toulon]
+    quotes:
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "erst  am  11.  Juni  erschienen  die  Türken … vor  Talamone,  das  sich  ergab;  das  Schlofs Lipari  fiel  im  Juli  in  ihre  Hände"
+      - file: Ottoman_wintering_in_Toulon.wiki
+        kind: wikipedia
+        quote: "laid waste to the cities of Porto Ercole, Giglio, Talamona, Lipari"
+      - file: archive.org-download-storyofbarbaryco00lane-storyofbarbaryco00lane-djvu.txt.txt
+        kind: scholarly
+        quote: "voyage  was  one  long  harrying  of  the  Italian coasts"
+
+  # three-parts
+  - id: "060.43"
+    type: Event
+    says: "In 1542 an imperial army sent by Ferdinand besieged Pest, across the river from Buda, and failed."
+    standing: agreed
+    pages: [three-parts]
+    quotes:
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Peşte’yi kuşatan Habsburg ordusunun bozguna uğradığı haberini aldı (24 Kasım 1542)"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "In  August,  1542,  his  motley  army  of  50,000  men laid  siege  to  Pesth"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "the German imperial troops besieged Pest, but their efforts ended in complete failure"
+
+  - id: "060.44"
+    type: Event
+    says: "Süleyman set out from Edirne on 23 April 1543 (Emecen) on his campaign in Hungary and took Valpó, Pécs and Siklós on the way north."
+    standing: agreed
+    pages: [three-parts]
+    quotes:
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "18 Muharrem 950’de (23 Nisan 1543) onuncu büyük seferine çıktı"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "he conquered Valpó [Valpovo, Ottoman Valpova], Pécs [Peçuy], Siklós [Şikloş]"
+
+  - id: "060.45"
+    type: Event
+    says: "Esztergom, held by a Spanish garrison under Salamanca, surrendered on 10 August 1543 after about two and a half weeks of siege and became the seat of a sanjak of the province of Buda."
+    standing: agreed
+    pages: [three-parts]
+    quotes:
+      - file: islamansiklopedisi.org.tr-estergon.txt
+        kind: scholarly
+        quote: "iki buçuk hafta kadar dayanan muhafızlarının teslim olması ile 10 Ağustos 1543’te Osmanlı idaresi altına girdi ve Budin eyaletine bağlı bir sancak merkezi oldu"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "10 Ağustos’ta bu önemli kale alındı"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "mufste  Salamanca mit  dem  Wesir  unterhandeln,  und  am  10.  August  verliefsen  die Spanier  Gran"
+      - file: Siege_of_Esztergom_(1543).wiki
+        kind: wikipedia
+        quote: "occurred between 25 July and 10 August 1543"
+
+  - id: "060.46"
+    type: Event
+    says: "Székesfehérvár, the old coronation town, was besieged from about 20 August 1543; its commander György Varkocs was killed when the townspeople shut the gate on the defenders falling back from the outer town, and the town surrendered on 3 September 1543. It became a sanjak of the province of Buda."
+    standing: agreed
+    pages: [three-parts]
+    quotes:
+      - file: islamansiklopedisi.org.tr-istolni-belgrad.txt
+        kind: scholarly
+        quote: "dış kaleden iç kaleye dönmek isteyen müdafilere şehir halkı kapıyı açmadı ve bunun neticesinde Varkocs ve yanındakiler hendeklerde can verdiler. 3 Cemâziyelâhir 950’de (3 Eylül 1543)"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "İstolni Belgrad Kalesi (3 Eylül) zaptedildi"
+      - file: archive.org-download-geschichtedesosm03iorguoft-geschichtedesosm03iorguoft-djvu.txt.txt
+        kind: scholarly
+        quote: "Soliman  langte  am  20.  August  mit  seiner  ganzen  Macht  an. Der  Befehlshaber,  der  Ungar  Varköczy,  fiel  bei  der  Verteidigung"
+      - file: Siege_of_Székesfehérvár_(1543).wiki
+        kind: wikipedia
+        quote: "The city of Székesfehérvár and region was made into a sanjak belonging to the eyalet (province) of Budin (Buda)"
+      - file: islamansiklopedisi.org.tr-istolni-belgrad.txt
+        kind: scholarly
+        quote: "Osmanlı hâkimiyeti altında Budin’e bağlı bir sancak merkezi haline getirilen"
+
+  - id: "060.47"
+    type: Figure
+    says: "The Ottoman army before Székesfehérvár numbered 35,000 to 40,000 men by Dávid's TDV entry, the one source read that gives it."
+    standing: single
+    pages: [three-parts]
+    quotes:
+      - file: islamansiklopedisi.org.tr-istolni-belgrad.txt
+        kind: scholarly
+        quote: "başında Kanûnî Sultan Süleyman’ın bulunduğu 35-40.000 kişilik Osmanlı ordusu"
+
+  - id: "060.48"
+    type: Figure
+    says: "The garrison of Székesfehérvár numbered about 6,000 men of many nations by Dávid's estimate; the Wikipedia article's figure of 6,000 cites an unsigned web page."
+    standing: single
+    pages: [three-parts]
+    quotes:
+      - file: islamansiklopedisi.org.tr-istolni-belgrad.txt
+        kind: scholarly
+        quote: "tahminen 6000 kadar değişik milletlere mensup muhafız vardı"
+      - file: Siege_of_Székesfehérvár_(1543).wiki
+        kind: wikipedia
+        quote: "In 1543 the garrison numbered 6,000 troops"
+
+  - id: "060.49"
+    type: Event
+    says: "In November 1545 a truce of a year and a half was made with the envoys of Charles V and Ferdinand. Hammer alone places it, at Edirne (Adrianople)."
+    standing: agreed
+    pages: [three-parts]
+    quotes:
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "önce 1545 Kasımında mütarekeyle sonuçlandı"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "made a truce for one and a half years with Süleyman on November 10"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "ſchloſſen fie dann Anfangs November zu Adrianopel auf anderthalb"
+
+  - id: "060.50"
+    type: Event
+    says: "On 19 June 1547 Ferdinand made a peace, or rather a truce, of five years with the sultan, in which Charles V was included; Ferdinand was to pay 30,000 gold ducats a year, a tribute to the Ottomans and an 'honourable gift' to the Austrians."
+    standing: agreed
+    pages: [three-parts]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "am neunzehnten Junius mit Ferdinand auf fünf … gegen die Erlegung von jährlichen dreyßigtauſend Ducaten"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "treaty for five years on June 19, 1547 … the annual “tribute” of 30,000 gold coins (viewed as an “honourable gift”"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "on  June  19,  1547,  granted  Ferdinand  a  peace, or  rather  a  truce  for  five  years"
+
+  - id: "060.51"
+    type: Event
+    says: "Where the treaty of 1547 was made is disputed: the Wikipedia article names it the Truce of Adrianople, after Edirne; Fodor has it concluded in Istanbul, and Emecen has the envoys received in the sultan's council on 18 June 1547 after the sultan had gone back to Istanbul in March."
+    standing: disputed
+    pages: [three-parts]
+    quotes:
+      - file: Truce_of_Adrianople_(1547).wiki
+        kind: wikipedia
+        quote: "named after the Ottoman city of Adrianople (present-day Edirne), was signed between"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "treaty for five years on June 19, 1547 in Istanbul"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "elçilerin divana kabulü 29 Rebîülâhir 954 / 18 Haziran 1547"
+
+  - id: "060.52"
+    type: Border
+    says: "From 1541, and as the truce of 1547 left it, Hungary was in three parts: the sultan's province around Buda in the centre and south; Ferdinand's lands in the north and west, for which he paid; and John Sigismund's realm in the east, Transylvania and the lands beyond the Tisza, under the sultan, which the sultan left out of the treaty."
+    standing: agreed
+    pages: [three-parts]
+    quotes:
+      - file: Truce_of_Adrianople_(1547).wiki
+        kind: wikipedia
+        quote: "agreed to pay to the Ottomans a yearly tribute of 30,000 gold florins for his possessions in northern and western Hungary"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "de facto, he acknowledged the rule of Ferdinand I in the territories that were indeed in Habsburg hands"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Antlaşmayla Ferdinand elinde bulundurduğu Macar topraklarına karşılık haraç ödemeyi kabul etti"
+      - file: Ottoman_Hungary.wiki
+        kind: wikipedia
+        quote: "the southern and central areas of the kingdom were absorbed into the Ottoman Empire, therefore Hungary was divided into three parts"
+      - file: John_Sigismund_Zápolya.wiki
+        kind: wikipedia
+        quote: "The sultan refused to include John Sigismund's realm in the"

@@ -1,0 +1,199 @@
+djerba:
+  bbox: [8.0, 31.5, 23.0, 41.0]
+  zones: [ottomans-1552, knights-1551, spain-1530, papal-states-1520, venice-1540, hafsids-1535]
+  routes:
+    - id: league-1560-djerba
+      family: league
+      stations: [Messina, Malta, Djerba]
+      passage: "Lane-Poole, The Barbary Corsairs, 'The Panic at Jerba', on the muster at Messina; Prescott, Philip II, vol. II, Book IV ch. I, 'Fleet sent against Tripoli', 'Refits at Malta', 'Spaniards occupy Gelves'"
+      basis: reconstruction
+      why: >-
+        Lane-Poole gives the muster at Messina; Prescott has the fleet sail from Syracuse, put in at Malta and land
+        on Djerba, and gives no course between. The line runs across open sea between the three, inferred from the
+        stations.
+    - id: ottomans-1560-djerba
+      family: ottomans
+      stations: [Istanbul, Methoni, Gozo, Djerba]
+      passage: "Bostan, TDV 'Piyale Paşa', on the campaign of 1560; Önalp, 'Cerbe', on the fleet's voyage"
+      basis: reconstruction
+      why: >-
+        Bostan and Önalp give Istanbul, the call at Modon (Methoni), the raid on Gozo and the anchorage off
+        Djerba. The course between them, round the Morea and across to Malta, is inferred from the stations.
+  markers:
+    djerba-fort:
+      name: Djerba
+      what: "The league's fort, besieged; it gives up, 30 July 1560"
+      basis: reconstruction
+      why: >-
+        No claim places the fort. Wikipedia's Battle of Djerba sets the monument to its defenders at Borj El
+        Kebir in Houmt Souk, on the north shore of the island, and the icon stands there.
+    tripoli:
+      name: Tripoli
+      basis: sourced
+    messina:
+      name: Messina
+      basis: sourced
+  unmarked:
+    Istanbul: "east of the frame; the first station of the Ottoman route"
+    Methoni: "a call of the fleet on the way; a station of the route"
+    Gozo: "raided by the fleet on the way; a station of the route"
+    Malta: "the league's stay on the way; a station of its route, and the knights' zone"
+
+the-siege-of-malta:
+  bbox: [11.0, 32.0, 30.0, 42.0]
+  zones: [ottomans-1560, chios-1520, knights-1551, spain-1530, venice-1540, naxos-1520, papal-states-1520, hafsids-1535]
+  routes:
+    - id: ottomans-1565-malta
+      family: ottomans
+      stations: [Istanbul, Gallipoli, Chios, Athens, Koroni, Methoni, Pylos, Marsaxlokk]
+      passage: "Tuncel and Bostan, TDV 'Malta', on the campaign of 1565"
+      basis: reconstruction
+      why: >-
+        The TDV entry gives the calls at Gallipoli, Chios, Athens, Coron (Koroni) and Modon (Methoni), the
+        crossing from Navarino (Pylos) on the night of 15 May and the landing at Marsaxlokk. The course between the
+        calls, through the Aegean and round the Morea, is inferred from the stations.
+  markers:
+    istanbul:
+      name: Istanbul
+      basis: sourced
+    marsaxlokk:
+      name: Marsaxlokk
+      what: "The army lands, 19–21 May 1565"
+      basis: sourced
+    fort-st-elmo:
+      name: Fort St Elmo
+      what: "The pashas' first target, May 1565"
+      basis: sourced
+      rank: 2
+    birgu:
+      name: Birgu
+      what: "Valette holds the harbour from here, May 1565"
+      basis: sourced
+      rank: 1
+    tripoli:
+      name: Tripoli
+      basis: sourced
+  unmarked:
+    Gallipoli: "a call of the fleet; a station of the route"
+    Chios: "a call of the fleet; a station of the route, and the Maona's zone"
+    Athens: "a call of the fleet; a station of the route"
+    Koroni: "a call of the fleet; a station of the route"
+    Methoni: "a call of the fleet; a station of the route"
+    Pylos: "the fleet crosses from here; a station of the route"
+    Marsa: "the main camp at the head of the Grand Harbour, a kilometre from the markers; the phase pages show it"
+    Senglea: "held from the start, but its fight is the phase pages'"
+    Sicily: "a land, not a place: the help Valette waits for is told in the text"
+
+sokollu-and-chios:
+  bbox: [22.0, 36.0, 30.5, 41.8]
+  zones: [ottomans-1560, chios-1520, venice-1540, naxos-1520]
+  routes:
+    - id: ottomans-1566-chios
+      family: ottomans
+      stations: [Istanbul, Chios]
+      passage: "Bostan, TDV 'Piyale Paşa', on 1566; TDV 'Sakız Adası', on the taking of 14 April 1566"
+      basis: reconstruction
+      why: >-
+        The sources have Piyale take Chios on his way out with the fleet from Istanbul and give no course. The line
+        runs from the Dardanelles down the Aegean to the island, inferred from the ends.
+  markers:
+    istanbul:
+      name: Istanbul
+      basis: sourced
+    chios-town:
+      name: Chios
+      what: "Piyale takes the island without a fight, 14 April 1566"
+      basis: sourced
+  unmarked: {}
+
+the-last-campaign:
+  bbox: [16.0, 40.0, 30.0, 48.0]
+  zones: [ottomans-1566, royal-hungary-1552, eastern-hungary-1566, habsburgs-1526, wallachia-1520, moldavia-1538, venice-1540]
+  routes:
+    - id: ottomans-1566-szigetvar
+      family: ottomans
+      stations: [Istanbul, Edirne, Belgrade, Zemun, Osijek, Pécs, Siklós, Szigetvár]
+      passage: "Emecen, TDV 'Süleyman I', on the campaign of 1566; Kırca, on the bridge at Osijek and the road by Pécs and Siklós"
+      basis: reconstruction
+      why: >-
+        Emecen gives Istanbul, Edirne on 15 May, Belgrade on the fiftieth day out (27 June by Wikipedia) and the
+        audience at Zemun, as Hammer and Merriman do; Kırca, Hammer and Wikipedia the bridge over the Drava at Osijek and the road by Pécs and Siklós to
+        Szigetvár. The road between Edirne and Belgrade is in no source and follows the old road by Sofia and
+        Niš; the line between Belgrade and Osijek follows the Danube, inferred.
+  markers:
+    istanbul:
+      name: Istanbul
+      basis: sourced
+    belgrade:
+      name: Belgrade
+      basis: sourced
+      rank: 1
+    zemun-1566:
+      name: Zemun
+      what: "John Sigismund received with royal honours, 29 June 1566"
+      basis: sourced
+    osijek-1566:
+      name: Osijek
+      what: "The army crosses the Drava on a great bridge, July 1566"
+      basis: sourced
+    szigetvar:
+      name: Szigetvár
+      basis: sourced
+  unmarked:
+    Edirne: "a halt on the march; a station of the route"
+    Pécs: "passed on the road; a station of the route"
+    Siklós: "passed on the road, and the camp Zrinski fell on by Setton; a station of the route"
+    Eger: "the other goal, put off; told in the text"
+    Győr: "where the Habsburg army lay and did not move; told in the text"
+    Vukovar: "the road that failed when the Danube rose; told in the text"
+
+the-empire-of-1566:
+  bbox: [-1.5, 28.0, 49.0, 49.5]
+  zones: [ottomans-1566, ottomans-1520-core, safavids-1548, royal-hungary-1552, eastern-hungary-1566, habsburgs-1526, poland-1520, moldavia-1538, wallachia-1520, crimea-1520, georgia-1520, knights-1551, venice-1540, naxos-1520, spain-1530, france-1520, papal-states-1520, hafsids-1535, ramazan-1520, sharifate-1520]
+  routes:
+    - id: selim-1566-belgrade
+      family: ottomans
+      stations: [Kütahya, Istanbul, Belgrade]
+      passage: "Emecen, TDV 'Selim II', on his accession and the meeting at Belgrade; Afyoncu, TDV 'Sokullu Mehmed Paşa', on the letter to Kütahya"
+      basis: reconstruction
+      why: >-
+        Afyoncu has the news sent to Selim at Kütahya; Emecen has him hurry to Istanbul, take the throne and set
+        out to meet the army, most likely by Edirne, as far as Vukovar and back to Belgrade, and gives no road. The line follows the road by İznik and the old road by Edirne and Sofia,
+        inferred from the ends.
+    - id: ottomans-1566-home
+      family: ottomans
+      stations: [Szigetvár, Belgrade]
+      passage: "Emecen, TDV 'Süleyman I', on the death and the march back; Emecen, TDV 'Selim II', on the army's leaving Szigetvár"
+      basis: reconstruction
+      why: >-
+        Emecen has the army leave Szigetvár on 21 October (TDV 'Selim II') and the death made known on Selim's
+        coming to Belgrade (TDV 'Süleyman I'); the line runs by
+        the road the army came, by Osijek, inferred.
+  markers:
+    szigetvar:
+      name: Szigetvár
+      basis: sourced
+    belgrade:
+      name: Belgrade
+      basis: sourced
+    kutahya-1566:
+      name: Kütahya
+      what: "Prince Selim gets the news, September 1566"
+      basis: sourced
+    istanbul:
+      name: Istanbul
+      basis: sourced
+    buda:
+      name: Buda
+      basis: sourced
+    baghdad:
+      name: Baghdad
+      basis: sourced
+    rhodes:
+      name: Rhodes
+      basis: sourced
+  unmarked:
+    Algiers: "the gains of the reign show in the zones; a marker would be an eighth icon"
+    Tripoli: "taken in 1551; the zones show it, and a marker would be an eighth icon"
+    Djerba: "under Tripoli from 1560; the zones show it"
+    Chios: "a sanjak from 1566; the zones show it"

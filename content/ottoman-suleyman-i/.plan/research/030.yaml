@@ -1,0 +1,936 @@
+# Claims of section 030, vienna. Hammer is read in two works: his siege book of 1829 and vol. 2 of his history of
+# 1834. The later work gives smaller figures (about 120,000 men before Vienna and no more than 16,000 defenders, where
+# the book of 1829 gives 250,000 and barely 20,000) and a day later for the ring (27, not 26 September): the claims
+# give both works' figures side by side; the later does not withdraw the earlier. Merriman follows Hammer for the
+# sultan's diary (his notes cite "Hammer, V" and the Tagebuch), so where only the two give a point it is single.
+# Zinkeisen says he takes the siege of Vienna from Hammer's book of 1829, so for Vienna he is no second account of
+# Hammer. Emecen is read in two works, 'Süleyman I' and 'İbrâhim Paşa, Makbul': they agree, and neither withdraws the
+# other; both follow the Ottoman campaign diaries for 1529 and 1532.
+claims:
+  # buda-for-zapolya
+  - id: "030.1"
+    type: Event
+    says: "Süleyman marched out of Istanbul on 10 May 1529."
+    standing: agreed
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "On May lo, 1529, how- ever, he left Constantinople, at the head of a much larger army than that of 1526"
+      - file: islamansiklopedisi.org.tr-viyana.txt
+        kind: scholarly
+        quote: "10 Mayıs’ta İstanbul’dan hareket eden ordunun"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Am zehnten May, abermahls an einem Montage"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Padişah, 2 Ramazan 935’te (10 Mayıs 1529) dördüncü defa sefere çıkmadan bir süre önce"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "Suleiman launched his campaign on 10 May 1529"
+  - id: "030.2"
+    type: Event
+    says: "The rains of 1529 were heavy and constant: the rivers rose, the march up the Danube was slow, and the army reached Vienna about a month later than the sultan had planned."
+    standing: agreed
+    pages: [buda-for-zapolya, vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Suleiman did not reach Vienna till a month later than he expected"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Fortdauernde Regengüſſe erſchwerten den Marſch gar ſehr"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "sürekli yağan şiddetli yağmurlar yüzünden çok zaman kaybedildi"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "The spring rains that are characteristic of south-eastern Europe and the"
+  - id: "030.3"
+    type: Event
+    says: "On the field of Mohács, in August 1529, John Zápolya came to the sultan with a force of horsemen, kissed his hand and was received as king under him; the sultan's diary stresses that he was a vassal. He came on 18 August (Merriman; Wikipedia after Stavrianos), and the sultan received him in audience the next day, the 19th (Emecen after the campaign diary; Hammer, 1834, has the audience on the day after he came)."
+    standing: agreed
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "At Mohacs, on August 1 8, he had been joined by Zapolya, whose prospects had speedily revived"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Zu Mohacs kam Joannes Zapolya"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Der folgende Tag war zur feyerlichen Aus"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Mohaç sahrasına ulaşıldığında Macar Kralı Szapolyai ordugâha geldi, 19 Ağustos’ta padişah onu kabul etti"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "to be greeted by a substantial cavalry force led by John Zápolya"
+  - id: "030.4"
+    type: Event
+    says: "Buda, held for Ferdinand by German mercenaries, was ringed from 26–27 August 1529 and capitulated on a promise of free withdrawal; the janissaries killed the garrison as it marched out. The day differs: 8 September for the surrender in Veszprémy (Wikipedia) and in Emecen, 7 September for the Turks taking the gates in Hammer's book of 1829."
+    standing: disputed
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: Siege_of_Buda_(1529).wiki
+        kind: wikipedia
+        quote: "The German mercenaries surrendered and ceded the castle to the Ottomans on 8 September."
+      - file: Siege_of_Buda_(1529).wiki
+        kind: wikipedia
+        quote: "On 26–27 August Suleiman had Buda encircled and the siege began."
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Ferdinand’a bağlı Alman ve Macar kuvvetleri 8 Eylül’de teslim oldu"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "die Türken Ofen Thore, und drey Tage darnach mordeten die mur"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Feſtung capitulirte durch der deutſchen Hauptleute Chriſtoph Beſſerer"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "At Buda a feeble resistance was offered by a few hundred Austrian mercenaries"
+  - id: "030.5"
+    type: Event
+    says: "The sultan gave Buda, town and castle, to Zápolya, who was set on the throne there as his vassal, under Ottoman eyes: Lodovico Gritti stayed as the sultan's man."
+    standing: agreed
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: islamansiklopedisi.org.tr-budin.txt
+        kind: scholarly
+        quote: "kısa bir mücadeleden sonra burayı aldı, kale ile şehri Szapolyai’ye bıraktı"
+      - file: Siege_of_Buda_(1529).wiki
+        kind: wikipedia
+        quote: "was installed in Buda as a vassal of Suleiman"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "he was obviously dominated and controlled by the Turkish soldiers"
+  - id: "030.6"
+    type: Event
+    says: "Zápolya was enthroned at Buda on 14 September 1529, the seventh day after its fall, not by the sultan or a vizier but by a lieutenant-general of the janissaries with Gritti (Hammer, Merriman; Emecen: the janissaries and the sekbanbaşı). All three go back to the sultan's campaign diary."
+    standing: single
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Johann Zapolya, auf den Thron der Arpaden als König einge"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Zapolya was permitted to make a royal entrance there on September 14"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "yeniçeriler ve sekbanbaşı Szapolyai’ye refakat edip Budin’de sarayda ona krallık tacını giydirdi"
+  - id: "030.7"
+    type: Person
+    says: "Süleyman led the army of 1529 in person; his grand vizier İbrahim Pasha was serasker, commander with powers to give orders in the sultan's name, as he had been on the sultan's campaign before. Emecen dates the title of serasker to 28 March 1529."
+    standing: agreed
+    pages: [buda-for-zapolya, vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Ibrahim was again seraskier"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "seraskerlik unvanı: 28 Mart 1529"
+      - file: islamansiklopedisi.org.tr-ibrahim-pasa-makbul.txt
+        kind: scholarly
+        quote: "kendisine padişah tarafından oldukça geniş yetkiler tanındı ve serasker unvanı verildi"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "a commander with powers to give orders in the sultan's name"
+  - id: "030.8"
+    type: Border
+    says: "Ferdinand had taken Buda in August 1527; in 1529 the sultan's campaign stripped him of it and of his other gains in Hungary."
+    standing: agreed
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: islamansiklopedisi.org.tr-budin.txt
+        kind: scholarly
+        quote: "1527 Ağustosunda Buda’yı ele geçiren Ferdinand’a karşı János Szapolyai Sultan Süleyman’dan yardım istedi"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "only to relinquish his hold on it in 1529 when an Ottoman counter-attack stripped Ferdinand of all his territorial gains"
+  - id: "030.49"
+    type: Figure
+    says: "Zápolya came to Mohács with about 6,000 horsemen (Hammer, in both his works; Merriman, who follows him, gives 6,000 men)."
+    standing: single
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "nur mit ſechstauſend Reiſigen, dem Sultane die Hand zu küſſen"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Lasczky und ſechstauſend Reiſigen begleitet, auf der Ebene von Mohacz"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "He brought with him 6,000 men."
+  - id: "030.51"
+    type: Event
+    says: "On the outward march of 1529 the army came to Belgrade and crossed the Save there on a bridge built for it: Zinkeisen, after the sultan's diary, has the sultan pitch his tent before Belgrade on 17 July; the sultan's own letter to Venice, which Hammer prints in his book of 1829, tells of the bridge over the Save at Belgrade. On the way home the army reached Belgrade again on 10 November (Zinkeisen, Wikipedia), and the letter is dated there that day."
+    standing: agreed
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "ſchlug am 17. Juli fein Pfortenzelt vor Belgrad auf"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "venuti a Belgrado fesimo far un ponte sopra il fiume de la Save"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Data a Belgrado 10 Novembre 1529"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Erſt am 10. November erreichte das"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "Belgrade on 10 November and their destination"
+  - id: "030.52"
+    type: Border
+    says: "Belgrade, Ottoman since 1521, was the Ottomans' chief military base for their campaigns into Europe until Buda was taken in 1541."
+    standing: single
+    pages: [buda-for-zapolya]
+    quotes:
+      - file: islamansiklopedisi.org.tr-belgrad.txt
+        kind: scholarly
+        quote: "Belgrad 1541’de Budin’in alınışına kadar Osmanlılar’ın Avrupa içlerine doğru yapacakları fetihler için önemli bir askerî üs teşkil etmiştir"
+      - file: islamansiklopedisi.org.tr-belgrad.txt
+        kind: scholarly
+        quote: "Nihayet şehir Kanûnî’nin Macaristan’a yaptığı sefer sonunda fethedildi (1521)"
+
+  # vienna
+  - id: "030.9"
+    type: Event
+    says: "The army came before Vienna at the end of September 1529. Merriman, Hammer (1834), Emecen and Wikipedia give 27 September for the sultan's camp; Hammer's book of 1829 and Zinkeisen, who follows it, have the city ringed on 26 September and the sultan in his tent the day after; Beydilli has the army before the city on 22 September, with the weather keeping it from pressing the siege until 1 October."
+    standing: disputed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "the twenty-seventh the Sultan himself arrived before"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Am Vorabende vom Wenzeslaustage lagerte er ſelbſt vor Wien"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "September war Wien auf der Land- und Waſſerſeite von den Tür"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Tags darauf nahm Suleiman ſelbſt in ſeinem prächtigen Pfortenzelte"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "padişah 27 Eylül’de Viyana önlerine ulaştı ve şehri kuşatma altına aldırdı"
+      - file: islamansiklopedisi.org.tr-viyana.txt
+        kind: scholarly
+        quote: "22 Eylül’de şehrin önlerine gelinmekle beraber hava muhalefeti eylül sonuna kadar ciddi bir baskıda bulunulmasını engelledi"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "The siege ultimately lasted just over two weeks, from 27 September to 15 October 1529."
+  - id: "030.10"
+    type: Event
+    says: "The rains and the distance made the army leave most of its heavy guns behind; it came without the means of a siege, and with light guns only it could breach the walls by mines alone."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "the long distances and heavy rains had forced the Turks to leave behind them the bulk of their heavy artil"
+      - file: islamansiklopedisi.org.tr-viyana.txt
+        kind: scholarly
+        quote: "muhasara hazırlıklarıyla yola çıkılmamıştı"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "Many large-calibre cannons and artillery pieces became hopelessly mired or bogged down, leaving Suleiman no choice but to abandon them"
+  - id: "030.11"
+    type: Person
+    says: "Vienna was held for Ferdinand by Count Niklas Salm, a veteran of Pavia, in chief command in the field, with Wilhelm von Roggendorf, marshal and Hofmeister, in charge of the garrison and Philipp, Count Palatine and duke of Bavaria, with the troops of the Empire."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Count Nicholas von Salm, who had already fought the Turks"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Philipp Herzog von Bayern, Grafen Niklas Salm"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Wilhelm Freyherr zu Roggendorf"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "assumed charge of the defensive garrison, with operational command entrusted to a seventy-year-old German mercenary"
+  - id: "030.12"
+    type: Person
+    says: "Ferdinand was not in Vienna during the siege (Merriman has him at Prague), and the sultan later gave his absence as the reason to leave."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Fer- dinand was at Prague during the crucial weeks of the campaign"
+      - file: islamansiklopedisi.org.tr-viyana.txt
+        kind: scholarly
+        quote: "Arşidük Ferdinand’ın şehirde bulunmaması buna gerekçe gösterildi"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Ferdinand’ın şehirde bulunmadığının anlaşılması"
+  - id: "030.13"
+    type: Figure
+    says: "The size of the sultan's army before Vienna is in doubt. Christian chroniclers gave 250,000 to 300,000 (Merriman); Merriman doubts there were more than 75,000 fighting men, four-fifths of them horse; Hammer (1834) gives about 120,000 men and 20,000 camels in the camps, his book of 1829 having given 250,000, which Zinkeisen repeats as a report; Wikipedia gives a modern estimate of 75,000 to 100,000 fighting at the walls."
+    standing: disputed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "though it is doubtful if there were more than 75,000 fighting men"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "in allem bepläufig bundert zwan⸗ zigtauſend Mann und zwanzigtauſend Kamehle"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "die dritthalbhunderttauſend Mann des osmaniſchen Heeres in"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "welches 250,000 Mann gezählt haben ſoll"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "modern historical consensus estimates Suleiman's actual combat force at the walls of Vienna to have been between 75,000 and 100,000 men"
+  - id: "030.14"
+    type: Figure
+    says: "The garrison is given as about 12,000 raised to nearly 20,000 by reinforcements three days before the sultan came (Merriman), no more than 16,000 fighting men (Hammer 1834; barely 20,000 in his book of 1829), 20,000 foot and 2,000 horse by the word of the first prisoners brought to the sultan (Zinkeisen), and no more than 21,000 (Wikipedia)."
+    standing: disputed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "raise the numbers of the garrison from about 12,000 to nearly 20,000 men"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "In Allem nicht mehr als ſechzehntauſend wehrhafte Kriegsmänner"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "von 20,000 Mann Fußvolk und 2000 Reitern vertheidigt"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "numbered no more than 21,000"
+  - id: "030.15"
+    type: Figure
+    says: "The sultan's artillery is given at 300 guns (Hammer, Merriman, Zinkeisen, all after the same account); Merriman holds that the guns that reached Vienna were almost all light pieces."
+    standing: single
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "der ganze Artillerie = Park von dreyhundert"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "300 Stück Geſchütze bei ſich führte"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "the artillery is given, as before, at 300 guns"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "The lighter cannon, which was almost all that they succeeded in bringing with them"
+  - id: "030.16"
+    type: Event
+    says: "What Vienna was to the campaign is in doubt. Fodor holds that the sultan decided in autumn 1527 to lead his armies against Vienna, to strike a decisive blow at Habsburg power; Merriman calls Vienna the campaign's ultimate goal; Beydilli holds that Vienna was not the army's main target, so it set out without the means of a siege, and Emecen that the sultan, not aiming at the city directly, raised the siege at his own order; Wikipedia notes that historians read the Ottoman aims in conflicting ways."
+    standing: disputed
+    pages: [vienna]
+    quotes:
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "have decided in the autumn of 1527 to abandon the gradualist approach and lead his armies against Vienna"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "an enterprise whose ultimate goal, Vienna, was so remote"
+      - file: islamansiklopedisi.org.tr-viyana.txt
+        kind: scholarly
+        quote: "ordunun esas hedefini Viyana teşkil etmediğinden"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "burayı doğrudan hedeflemeyen padişahın emriyle kaldırıldı"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "Historians offer conflicting interpretations of the Ottomans' long-term goals"
+  - id: "030.17"
+    type: Event
+    says: "The lateness of the season hung over the siege: Merriman holds that the month lost to the rain may have made the difference between failure and success, and Beydilli that Vienna escaped lightly because the season was far gone, the city having food for two months."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "that month may well have made just the difference between failure and success"
+      - file: islamansiklopedisi.org.tr-viyana.txt
+        kind: scholarly
+        quote: "1529’daki ilk muhasara mevsimin ilerlemiş olmasından dolayı ucuz atlatılmıştı"
+  - id: "030.18"
+    type: Event
+    says: "The siege ended in mid-October 1529: the last assault failed on 14 October and the army began to withdraw on the 15th. The day of the decision to raise the siege differs: 14 October in Beydilli, the 15th in Wikipedia. Beydilli has the army wholly gone, with its baggage, by 18 October; Hammer (1829) and Zinkeisen have the sultan himself break camp on the 16th; Emecen gives the siege seventeen days."
+    standing: disputed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "on the fifteenth they began to retire"
+      - file: islamansiklopedisi.org.tr-viyana.txt
+        kind: scholarly
+        quote: "Böylece 18 Ekim’de ordu ağırlıklarıyla birlikte tamamen çekilmiş bulunuyordu"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Am ſechzehnten brach Suleiman ſelbſt auf"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "welcher erſt am 16. October ſein"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "On yedi gün süren kuşatma"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "The following day, with supplies running low and winter approaching, Suleiman called off the siege"
+  # vienna-1529, phase 1: the ring closes
+  - id: "030.19"
+    type: Battle
+    says: "The sultan's tent stood at Simmering, on the spot where the Neugebäude was later built."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "beym Dorfe Simmering ouf der Stelle, wo das ſogenannte Neuge"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Suleiman's prächtiges Zelt erhob ſich bey Simmering"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "bei dem Dorfe Simmering aufgeſchlagen worden war"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "on the spot where Suleiman is said to have pitched his tent during the siege"
+  - id: "030.20"
+    type: Battle
+    says: "The camps ringed the city: 12,000 janissaries round the sultan's tent; behind them the Anatolian troops under Behram down to the Schwechat; the grand vizier from St Marx along the Landstraße to the Stubentor and across to the Wienerberg, with the park of 300 guns between St Marx and the Wienerberg; the begs of Bosnia and Serbia on and before the Wienerberg; the Rumelian troops before the Burgtor; the pasha of Mostar before the Schottentor and out towards Döbling."
+    standing: single
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "zwölftaufend Janitſcharen, die präto- rianiſche Leibwache der Sultane, waren um dasſelbe gelagert"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Anatoli Behram mit den aſiatiſchen Truppen, und rechts von Sim"
+  - id: "030.21"
+    type: Battle
+    says: "On the Danube the voivode Kasım commanded some 800 river boats (nassads) manned by martolos; on 27 September they came up the river and burnt the Danube bridges, and their crews camped along the river up to Nussdorf, closing the ring on the water side."
+    standing: single
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Brücken der Donau verbrannt"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "den Befehl von achthundert Naſſaden, d. i. von Donauſchiffen"
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Kasim Woiwoda ') mit den Martolosen und Naßadiſten"
+  - id: "030.22"
+    type: Battle
+    says: "Inside, the wall was split into seven posts: Count Palatine Philipp with Imperial troops at the Stubentor facing the grand vizier; the Lower Austrians under Eck von Reischach from the Carinthian gate to the Augustinian monastery; Abel von Holneck with the Styrians from there to the Burg; Ulrich Leisser in the Burg; Leonhard von Fels with Austrians and the Viennese burghers from the Burgtor to the Schottentor; Rempercht von Ebersdorf with the Spaniards from the Schottentor to the Werder; Ernst von Landenstein with Bohemian foot from the Werder to the Red Tower."
+    standing: single
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Herzog Philipp der Pfalzgraf mit hundert Reitern"
+  - id: "030.23"
+    type: Battle
+    says: "The defenders sallied from the first day: on 28 September some 2,500 men out of the Carinthian gate nearly caught İbrahim riding round the walls; in the first week of October Eck von Reischach led 8,000 men against the mines and siege works and lost heavily on the way back. The day of the great sortie is 6 October in Wikipedia; Hammer's margin sets it on 7 October."
+    standing: disputed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "in welchem Herr Eck von Reiſchach mit achttauſend Knechten"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "On 6 October, 8,000 men were dispatched to attack the Ottoman mining operations."
+  # vienna-1529, phase 2: the gate
+  - id: "030.24"
+    type: Battle
+    says: "The besiegers chose the Carinthian gate (Kärntnertor), on the south side of the city west of the Wien river, as the place to attack: their guns played mainly on the Carinthian tower from 3 October and their mines were dug to right and left of the gate."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Carinthian Gate, on the south side of the city, to the west of the Wiener-Bach"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "gegen den Kärnthnerthurm gerichtet, unter unaufhörlich regnendem"
+  - id: "030.25"
+    type: Battle
+    says: "On 9 October two mines went up to right and left of the Carinthian gate, opening a breach wide enough for twenty-four men abreast by Eck von Reischach's bastion; assaults on it on that and the following days were beaten off, with Salm and Johann Katzianer in the front rank."
+    standing: single
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Am neunten October Nachmittags um drey Uhr flogen rechts"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "fen Niklas von Salm und Hanns Katzianer, die in den vorderſten"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Several times the be- siegers were encouraged to launch assaults"
+  - id: "030.26"
+    type: Battle
+    says: "On 12 October, with the season late, food short and the janissaries grumbling, a council in the camp resolved on one last assault before leaving."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "October 12 was the critical day of the siege"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Großweſire zum Kriegsrath verſammelt"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "The Sultan convened an official council on 12 October to deliberate the matter."
+  - id: "030.27"
+    type: Battle
+    says: "On 14 October, after two more mines at the Carinthian gate had widened the breach, the janissaries were driven to a last assault in three columns despite rich rewards offered (1,000 aspers a man in Zinkeisen); it broke on Reischach's post on the left and Salm's on the right, Salm's leg was shattered by a flying stone, and the janissaries were ordered to give up. That night the camp was burnt."
+    standing: agreed
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Poſten Hektors von Reiſchach"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "herfigen Grafen Niklas von Salm, ein abſpringender Stein den"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Sturmſold, 1000 Aspern für den Mann"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "One more last attack was launched on Oc- tober 14"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "The assault was launched on 14 October, but despite extra rewards being offered to the troops, it was beaten back"
+  - id: "030.28"
+    type: Person
+    says: "Salm survived the siege but died of the wound from the last assault on 4 May 1530."
+    standing: single
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "zwar nicht für jetzt, aber in der Folge tödtlich"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "had been injured during the last Ottoman assault and died on 4 May 1530"
+  - id: "030.50"
+    type: Figure
+    says: "Before the last assault of 14 October the breach by the Carinthian gate was some 44 to 45 fathoms long (Hammer: 44 in his book of 1829, 45 in that of 1834)."
+    standing: single
+    pages: [vienna]
+    quotes:
+      - file: archive.org-download-11097425bsb-11097425bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Vier und vierzig Klafter des Walles lagen in Breſche"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "fünf und vierzig Klaftern langen Breſche"
+
+  # guns
+  - id: "030.29"
+    type: Event
+    says: "In 1530 Ferdinand struck back in Hungary: he took Esztergom (Gran) and other forts along the Danube."
+    standing: agreed
+    pages: [guns]
+    quotes:
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "and other forts along the Danube river, a vital strategic frontier"
+      - file: islamansiklopedisi.org.tr-estergon.txt
+        kind: scholarly
+        quote: "Habsburglar’ın himayesi altına girdi"
+      - file: Little_War_in_Hungary.wiki
+        kind: wikipedia
+        quote: "launched a counter-attack in 1530 to regain the initiative"
+  - id: "030.30"
+    type: Event
+    says: "Ferdinand's army under Wilhelm von Roggendorf besieged Zápolya in Buda at the end of 1530 and had to withdraw without taking it: Iorga dates the attempt to November, Zinkeisen gives a six-week siege in December 1530, and Emecen sets the siege of Buda in 1531. Zinkeisen has a truce of a year between Ferdinand and Zápolya follow, each keeping what he held."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Ein im November unternommener Versuch, Ofen zu erobern"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Unternehmungen, wie die ſechswöchentliche Belagerung von"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "1531’de Budin’i kuşatması yeni bir yardım seferinin yapılmasını zaruri hale getirdi"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "An assault of Buda was driven off by"
+  - id: "030.31"
+    type: Event
+    says: "The sultan marched again from Istanbul in April 1532: on the 26th in Merriman, the 25th in Emecen."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "left Constantinople on April 26, 1532"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "(25 Nisan 1532) İstanbul’dan ayrılan"
+      - file: Conquest_of_Coron_(1532).wiki
+        kind: wikipedia
+        quote: "marching in April 1532 over"
+  - id: "030.32"
+    type: Figure
+    says: "The army of 1532 is given as possibly as many as 100,000 fighting men (Merriman), 100,000 to 120,000 or more (Wikipedia, after Turnbull and Wheatcroft), and 200,000 with 300 field guns (Hammer)."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "possibly as many as 100,000 fighting men"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Mahl aus, an der Spitze eines Heeres von zweymahl hunderttauſend"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "led a massive army of over 120,000 troops to besiege Vienna again"
+  - id: "030.33"
+    type: Person
+    says: "Güns (Kőszeg) was held for Ferdinand by Nikola Jurišić, a Croatian captain who had twice gone to Istanbul as Ferdinand's envoy."
+    standing: agreed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "The commander at Giins was Niklas Jurisic, the for- mer ambassador."
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Vertheidigung ſeinem Hauptmanne, Niklas Juriſchitz"
+      - file: Nikola_Jurišić.wiki
+        kind: wikipedia
+        quote: "Between 1529 and 1531, Jurišić was sent twice to"
+  - id: "030.34"
+    type: Battle
+    says: "The first Turks came before Güns on 5 August 1532, and the siege held the army for most of August, to about the 30th. The day of the sultan's own arrival differs: four days after the vanguard (Merriman), or İbrahim on 9 August and the sultan three days later (Hammer)."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-10011061bsb-10011061bsb-djvu.txt.txt
+        kind: primary
+        quote: "fünften Tag Augusti, der iſt am Tag"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "The Turkish vanguard, under the command of Ibrahim, had reached there on August 5."
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Am neunten Auguſt 2) lagerte der Großweſir, und drey Tage"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "Suleiman, having been delayed nearly four weeks, withdrew at the arrival of the August rains"
+      - file: archive.org-download-10011061bsb-10011061bsb-djvu.txt.txt
+        kind: primary
+        quote: "So iſt alſo den 31 Auguſt, und den erſten"
+  - id: "030.35"
+    type: Figure
+    says: "The defenders of Güns are given as about 700: no more than 700 townsmen and a handful of horse (Merriman), 700 men in all (Hammer), barely 700 poorly armed men helped by 2,000 townsmen able to bear arms (Zinkeisen), fewer than 50 soldiers and 700 villagers (Wikipedia, after Wheatcroft); Iorga gives at most a thousand. Merriman and Wikipedia say they had no cannon; Hammer has the powder for their guns run out at the end."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "not more than 700 of the inhabitants could be counted on to aid in the defence"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Von ſiebenhundert Tapferen, aus welchen beym An"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Für das Geſchütz war das Pulver ausgegangen"
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "hatte er doch höchstens tausend Mann zur Verfügung"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "kaum 700 Mann, nur ſchlecht bewaffnet"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "with fewer than 50 soldiers and only 700 Hungarian villagers, with no cannons and few guns"
+  - id: "030.36"
+    type: Battle
+    says: "The besiegers battered the walls, raised mounds higher than them, and blew breaches with mines, but every assault was beaten off; the strongest came on 27 and 28 August, and Zinkeisen has a last desperate assault on the 28th decide it. Jurišić's own report counts twelve assaults (Hammer); Wikipedia, after Wheatcroft, gives nineteen."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "me zählt Juriſchitz in feinem ftandpaften Berichte an den König"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Yet every one of the ensuing assaults was beaten off"
+      - file: archive.org-download-10011061bsb-10011061bsb-djvu.txt.txt
+        kind: primary
+        quote: "nach Mittag ain ſtarken Sturm"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Ein letzter verzweifelter Sturm gab am 28. Auguſt den"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "held out against nineteen full-scale assaults and an incessant bombardment by the Ottomans"
+  - id: "030.37"
+    type: Battle
+    says: "How Güns ended is told two ways: Merriman, Hammer, Iorga and Zinkeisen have Jurišić accept a nominal surrender from İbrahim, with only a handful of Turks (ten in Zinkeisen) set to guard the breach, and Emecen has the army take Güns; Wikipedia gives this and a second version in which he refused terms and the Turks withdrew."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "The surrender was to be but nominal"
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "bereit, einen Kapitulationsvertrag abzuschliefsen"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "nur zehn Türken ſollten"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Güns’ü alan Osmanlı ordusu"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Er nahm alſo den Antrag an, gegen geſchriebenes freyes Geleite"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "In the first version, Nikola Jurišić rejected the offer to surrender on favourable terms, and the Ottomans retreated."
+  - id: "030.38"
+    type: Event
+    says: "While Güns held, a large army of the Empire, of Ferdinand's lands and of Charles's Spanish and Italian veterans gathered at Vienna, Emecen placing it at Brigittenau; Charles himself stayed at Regensburg until 2 September and reached Vienna on 23 September, after the Turks had turned away. Sultan and emperor never met."
+    standing: single
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Charles, however, had elected to remain at Ratisbon"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "imparatorluk ordusu Viyana yakınlarında Brigittenau’da duruyordu"
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "aber zahlreiche deutsche und spanische Truppen lagen in der"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "Charles arrived with an imperial army at Vienna on 23 September, too late to fight the Ottomans because Suleiman had already withdrawn"
+  - id: "030.39"
+    type: Figure
+    says: "The size of the army at Vienna in 1532 is given as 80,000 (Wikipedia, after Tracy); Merriman holds that it cannot be estimated, many troops coming late, but that it was perhaps the largest Western Europe had raised."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "assembled 80,000 troops to confront the Ottoman force"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "It is impossible to estimate their total strength"
+  - id: "030.40"
+    type: Event
+    says: "The goal of 1532 is in doubt. The sultan's letter from Osijek of 12 July and İbrahim's words say the campaign was against Charles, the \"king of Spain\", to be met in the field, and Merriman, Iorga and Hammer read it so; Emecen has the sultan declare Charles his target but holds that the campaign meant to overawe the enemy and secure Hungary more than to take Vienna; Fodor counts it as the second Vienna campaign, launched to take Vienna, and Wikipedia has the army set out to besiege Vienna again."
+    standing: disputed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Suleiman must win a great battle in the field"
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "als Feind oder Freund, vor sich zu schen, war Solimans Absicht"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Wider Deutſchland alſo und Carl V. zog Suleiman das fünfte"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "aslında Viyana’yı doğrudan hedefleyen bir askerî seferden çok karşı tarafa gözdağı verme"
+      - file: tti.abtk.hu-tomans-in-central-europe-a-failed-attempt-at-universal-monarchy-1390-1566-viewdocument-52.txt
+        kind: scholarly
+        quote: "in 1529 and in 1532 to occupy Vienna proved that the sultan"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "According to the letter, Suleiman's fifth campaign was primarily directed against"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "led a massive army of over 120,000 troops to besiege Vienna again"
+  - id: "030.41"
+    type: Event
+    says: "After Güns the sultan did not march on Vienna but turned south through Styria, raiding, and went home; Zinkeisen has him run at Graz in vain."
+    standing: agreed
+    pages: [guns]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "the Sultan elected to turn southward and ravage the Austrian province of Styria"
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Denn Soliman verschmähte es, weiter über Güns hinaus gegen"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "ward Graz von Suleiman ſelbſt, aber ver"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Osmanlı ordusu Gratz’a yöneldi"
+      - file: Siege_of_Vienna_(1529).wiki
+        kind: wikipedia
+        quote: "Instead of going ahead with a second siege attempt, the Ottoman force turned back"
+
+  # coron-and-the-peace
+  - id: "030.42"
+    type: Person
+    says: "Andrea Doria, a Genoese, was admiral of Charles V, emperor and king of Spain."
+    standing: agreed
+    pages: [coron-and-the-peace]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "Andrea Doria, the Emperor’s Genoese admiral, had captured the town of Coron"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "resolved to send his fleet, under the command of Andrea"
+      - file: Conquest_of_Coron_(1532).wiki
+        kind: wikipedia
+        quote: "grand admiral of the King of Spain and Holy Roman Emperor"
+  - id: "030.43"
+    type: Event
+    says: "While the sultan was in Hungary, Doria sailed to the Morea and took Coron in September 1532, to draw the sultan away from the land war. The day differs: 12 September in Merriman, when Wikipedia has the bombardment begin; the citadel gave up on 21 September in Wikipedia, and Hammer has the town taken on the day the sultan stood at the Drava, which Merriman has the Turks cross on 21 September."
+    standing: disputed
+    pages: [coron-and-the-peace]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "he captured Coron, on the southwestern tip of Greece"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "die Stadt Koron in Morea"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "Andrea Doria’nın idaresindeki imparatorluk donanması Mora sahillerine gelerek Koron’u almış"
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "sailed towards the coast of the Morea, and attacked and took the fortress of Corone"
+      - file: Conquest_of_Coron_(1532).wiki
+        kind: wikipedia
+        quote: "who eventually surrendered on September 21"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "He finally reached Vienna on September 23, two days after the Turks had crossed the Drave"
+  - id: "030.44"
+    type: Event
+    says: "No Ottoman fleet saved Coron: Katib Çelebi has the kapudan Ahmed Pasha at sea with eighty vessels but arriving too late; Wikipedia has an Ottoman fleet of 70 to 80 galleys and fustas under Omer Ali draw off to Chalcis, struck by plague."
+    standing: agreed
+    pages: [coron-and-the-peace]
+    quotes:
+      - file: archive.org-download-historymaritime00elgoog-historymaritime00elgoog-djvu.txt.txt
+        kind: primary
+        quote: "Ahmed Pasha, who had this year gone to sea with eighty vessels, arriving too late"
+      - file: Conquest_of_Coron_(1532).wiki
+        kind: wikipedia
+        quote: "the Ottoman armada had already sailed around"
+  - id: "030.45"
+    type: Figure
+    says: "Doria's fleet is given as 44 galleys (Merriman, Wikipedia) or 48 galleys and 35 great ships (Hammer); the garrison he left in Coron as 2,000 Spaniards (Hammer) or 2,500 (Wikipedia)."
+    standing: disputed
+    pages: [coron-and-the-peace]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "with a fleet of forty-four galleys"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "beſtand aus fünf und dreyßig großen Schiffen und acht und vierzig"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Zweytauſend Spanier, unter dem Befehle Franz Mendoza's"
+      - file: Conquest_of_Coron_(1532).wiki
+        kind: wikipedia
+        quote: "Doria left Mendoza there with 2,500 Spaniards"
+  - id: "030.46"
+    type: Event
+    says: "In 1533 Ferdinand made peace with the sultan at Istanbul through his envoys Hieronymus of Zara and Cornelius Schepper: Zápolya kept the kingship under the sultan, Ferdinand kept the part of Hungary he held, and Gritti was sent to Hungary to fix the line between them. İbrahim led the talks."
+    standing: agreed
+    pages: [coron-and-the-peace]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "gary to supervise the territorial delimitations"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Gritti habe die Vollmacht erhalten, in"
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Hieronymus von Zara und Cornelius"
+      - file: islamansiklopedisi.org.tr-ibrahim-pasa-makbul.txt
+        kind: scholarly
+        quote: "Habsburg elçileriyle 1533’te İstanbul’da yapılan barış müzakerelerini yürütmüştü"
+      - file: Treaty_of_Constantinople_(1533).wiki
+        kind: wikipedia
+        quote: "but was willing to accept a partition with the Habsburgs"
+      - file: Siege_of_Güns.wiki
+        kind: wikipedia
+        quote: "but recognised Ferdinand's possession of that part of the country that enjoyed the status quo"
+  - id: "030.47"
+    type: Event
+    says: "The date of the peace differs: Wikipedia dates it to 22 July 1533; Merriman has a truce arranged by Hieronymus of Zara in January, the envoys' farewell audience on 14 July and their leaving Istanbul on 6 August; Zinkeisen has İbrahim give the envoys the terms as the Porte's ultimatum on 22 June; Emecen has the sultan tell Schepper in January 1533 that he consented to a truce. Ágoston (in Wikipedia) calls it a verbal promise rather than a treaty, and several historians a truce."
+    standing: disputed
+    pages: [coron-and-the-peace]
+    quotes:
+      - file: Treaty_of_Constantinople_(1533).wiki
+        kind: wikipedia
+        quote: "was signed on 22 July 1533 in"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "The envoys bade their formal farewells on July 14, 1533"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "truce which Hieronymus of Zara had arranged in the previous January"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Ibrahim den Geſandten endlich am 22. Juni, als"
+      - file: islamansiklopedisi.org.tr-suleyman-i.txt
+        kind: scholarly
+        quote: "ateşkese rıza gösterdiğini bildirdi"
+  - id: "030.48"
+    type: Border
+    says: "By the terms of 1533 Ferdinand was to keep what he held in Hungary, Esztergom (Gran) among it, and Zápolya the rest as king under the sultan; the two were to agree on the division, with Gritti sent to draw the line (Zinkeisen, Merriman, Wikipedia). Merriman sums up the sultan's policy over his whole reign as playing off Ferdinand in the north-west against Zápolya and his son in the north-east, to secure his own hold on the south-centre: a division of three parts in place by the end of the reign, not in 1533. What Ferdinand had won is read two ways: Iorga holds that Hungary stayed Zápolya's and the promises to Ferdinand were empty words, and Merriman has the sultan's own instructions to Gritti give the whole of Hungary to Zápolya. As a token of submission before the talks Ferdinand had to send the keys of Gran, which İbrahim handed back."
+    standing: disputed
+    pages: [coron-and-the-peace]
+    quotes:
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "play off the Hapsburg Ferdinand on the northwest against John Zapolya and his son on the northeast"
+      - file: archive.org-download-11007549bsb-11007549bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "Was König Ferdinand in Ungarn beſitze, das ſolle er behalten"
+      - file: archive.org-chen-reiches-v-1-2-Iorga-20Geschichte-20des-20Osmanischen-20Reiches-20-20v-201-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Über den Zäpolya verlichenen Besitz Ungarns waren die Akten geschlossen"
+      - file: archive.org-download-10786993bsb-10786993bsb-djvu.txt.txt
+        kind: scholarly
+        quote: "winkte dem Hieronymus zu, er möge die dargebrachten Schlüſſel behalten"
+      - file: archive.org-download-in.ernet.dli.2015.87496-2015.87496.Suleiman-The-Magnificent-1520-1566-djvu.txt.txt
+        kind: scholarly
+        quote: "The former spoke of the whole of Hungary as belonging to his protege Zapolya"
+      - file: Little_War_in_Hungary.wiki
+        kind: wikipedia
+        quote: "However, the Ottomans recognized the land under the Habsburgs' rule in Hungary."

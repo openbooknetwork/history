@@ -1,38 +1,67 @@
 - id: djerba
   title: "Djerba"
-  date: "May 1560"
+  date: "March – September 1560"
   when: 1560-05
-  tells: Piyale Pasha's fleet falls on the galleys of a league under Spain, with Genoa, the pope, the knights and the Italian states, at anchor off Djerba, sinks or takes half of them and besieges the fort the league had built, and the sultan's galleys rule the middle sea.
-  markers: [djerba, djerba-fort, tripoli, istanbul, messina]
+  tells: A league under Spain, with Genoa, the pope, the knights, Florence and the viceroys of Naples and Sicily, sails from Messina against Turgut Reis's Tripoli, turns aside and takes Djerba in March 1560, and builds a fort there. On 11 May Piyale Pasha's fleet falls on its ships as they put to sea in disorder and breaks them, taking or sinking a great part of its galleys. The fort under Álvaro de Sande is besieged by land and sea and surrenders at the end of July, and Piyale sails into Istanbul with his prisoners in September. Djerba is held the high point of the sultan's power at sea.
+  rests_on: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8", "080.9", "080.10", "080.11", "080.12", "080.13", "080.14", "080.15", "080.88", "080.89", "080.90", "080.91"]
+  markers: [djerba-fort, tripoli, messina]
   battles:
     - { id: djerba-1560, phases: false }
 - id: the-siege-of-malta
   title: "The Siege of Malta"
-  date: "May – September 1565"
+  date: "March – May 1565"
   when: 1565-05-18
-  tells: The sultan's fleet under Piyale Pasha, with Mustafa Pasha's army, sails from Istanbul and lands at Marsaxlokk in May 1565; the knights under Grand Master Valette hold the forts of the harbour, St Elmo, Birgu and Senglea, and wait for help from Sicily. How many each side is, given with the doubt of the authors, and what hangs on the island. The page stops as the siege starts; Turgut Reis's coming from Tripoli, St Elmo, Birgu and Senglea, and the relief are the phase pages'.
-  markers: [istanbul, marsaxlokk, fort-st-elmo, birgu, senglea, mdina, tripoli, messina]
+  tells: The sultan resolves to take Malta for the harm the knights do at sea, splits the command between Mustafa Pasha with the army and Piyale Pasha with the fleet, and bids them heed Turgut Reis of Tripoli. The fleet leaves Istanbul at the turn of March and April 1565 and comes before Malta on 18 May, and the army lands at Marsaxlokk. Grand Master Jean de la Valette holds the forts of the harbour and waits for help from Sicily. How many each side is, given with the doubt of the authors, and what hangs on the island. The council chooses to begin with Fort St Elmo, and the page stops as the siege starts; Turgut Reis's coming, St Elmo, Birgu and Senglea, and the relief are the phase pages'.
+  rests_on: ["080.20", "080.21", "080.22", "080.23", "080.24", "080.25", "080.26", "080.27", "080.28", "080.43"]
+  markers: [istanbul, marsaxlokk, fort-st-elmo, birgu, tripoli]
   battles:
     - { id: malta-1565, phases: true }
+- id: malta-st-elmo
+  phase_of: malta-1565
+  title: "St Elmo"
+  date: "24 May – 23 June 1565"
+  when: 1565-06-23
+  tells: From the camp at Marsa the Ottoman army climbs Mount Sciberras and opens its trenches and batteries before Fort St Elmo; Turgut Reis comes in early in June and sets guns on the point across Marsamxett to fire on the fort's flank. La Valette keeps the fort supplied by boat from Birgu across the Grand Harbour. Turgut is struck down on 18 June, and on 23 June the fort is stormed and its defenders killed but for a few; Turgut dies that day, and the fleet rounds the point into Marsamxett. What St Elmo cost each side, given with the doubt of the authors.
+  markers: [fort-st-elmo, birgu]
+  battles: []
+- id: malta-birgu-and-senglea
+  phase_of: malta-1565
+  title: "Birgu and Senglea"
+  date: "June – August 1565"
+  when: 1565-07-15
+  tells: The siege turns on the two walled peninsulas across the harbour, Senglea with Fort St Michael and Birgu with Fort St Angelo and the post of Castile. Melchor de Robles slips into Birgu with some 600 men early in July, and Hasan Pasha of Algiers comes in with fresh troops. On 15 July boats full of troops cross the harbour against Senglea while Hasan attacks Fort St Michael by land, and both are beaten off; the great assaults on Birgu and St Michael of 7 August and about 20 August fail too, and Birgu is left all but razed.
+  markers: [birgu, fort-st-elmo]
+  battles: []
+- id: malta-the-relief
+  phase_of: malta-1565
+  title: "The Relief and the Leaving"
+  date: "6 – 13 September 1565"
+  when: 1565-09-08
+  tells: García de Toledo's relief from Sicily, held back until Philip II gave leave, lands on the north-west coast on 6 and 7 September and marches to Mdina, its numbers given as the authors differ. On 8 September, the feast of the Nativity of the Virgin, Mustafa takes off his guns and raises the siege; told the relief is small, he lands again and marches on it, and his men are routed near Mdina and driven to St Paul's Bay, where the fleet takes them off. The fleet leaves Malta between 11 and 13 September, and the Ottoman dead are put at 20,000 to 35,000.
+  markers: [birgu, fort-st-elmo]
+  battles: []
 - id: sokollu-and-chios
   title: "Sokollu and Chios"
   date: "June 1565 – April 1566"
   when: 1566-04
-  tells: Sokollu Mehmed Pasha is made grand vizier on the death of Semiz Ali Pasha in June 1565, and in April 1566 Piyale Pasha takes Chios, the last island of the Genoese maona in the Aegean.
-  markers: [istanbul, chios, chios-town]
+  tells: Semiz Ali Pasha dies on 29 June 1565, while Malta is besieged, and Sokollu Mehmed Pasha, the second vizier, is made grand vizier; unlike his predecessor he is for war with Austria. On 14 April 1566 Piyale Pasha takes Chios without a fight and ends the rule of the Genoese Maona, which had held the island since 1346, and Chios becomes a sanjak.
+  rests_on: ["080.50", "080.51", "080.52", "080.53", "080.54", "080.55"]
+  markers: [istanbul, chios-town]
   battles: []
 - id: the-last-campaign
   title: "The Last Campaign"
   date: "May – September 1566"
   when: 1566-05
-  tells: The sultan, old and ill, is carried with the army from Istanbul up the Danube road into Hungary; he turns on Szigetvár, which Nikola Zrinski holds, and the siege begins in August; he dies in his tent in the night of 6 to 7 September, a day before the fort falls in Zrinski's last sortie.
-  markers: [istanbul, belgrade, semlin, mohacs, szigetvar, siklos, gyula]
+  tells: The sultan, old and ill with gout, leaves Istanbul with the army on 1 May 1566, receives John Sigismund at Zemun, crosses the Drava at Osijek and turns on Szigetvár, which Nikola Zrinski holds. The siege begins in August; the towns fall first and Zrinski falls back into the castle. Süleyman dies in his tent in the night of 6 to 7 September, hours before Zrinski leads his last men out of the inner castle on 7 September and the fort falls.
+  rests_on: ["080.60", "080.61", "080.62", "080.63", "080.64", "080.65", "080.66", "080.67", "080.68", "080.69", "080.70", "080.71", "080.72", "080.73", "080.74", "080.94", "080.95", "080.96"]
+  markers: [istanbul, belgrade, zemun-1566, osijek-1566, szigetvar]
   battles:
     - { id: szigetvar-1566, phases: false }
 - id: the-empire-of-1566
   title: "The Empire of 1566"
-  date: "September – October 1566"
+  date: "September – December 1566"
   when: 1566-09-08
-  tells: Sokollu keeps the sultan's death secret from the army until Selim II is on the throne and has come to Belgrade; the army marches home, and the state of 1566 stands beside the state of 1520 that Süleyman took over.
-  markers: [szigetvar, belgrade, kutahya, istanbul, buda, baghdad, algiers, tripoli, rhodes]
+  tells: Sokollu keeps the sultan's death secret and sends for Prince Selim at Kütahya, who takes the throne at Istanbul and meets his father's body and the army at Belgrade; the Janissaries make him pay their accession gift. Süleyman is buried by the Süleymaniye mosque after 46 years and thirteen campaigns, and the state of 1566 stands beside the state of 1520 that he took over.
+  rests_on: ["080.80", "080.81", "080.82", "080.83", "080.84", "080.85", "080.86", "080.87", "080.97", "080.98"]
+  markers: [szigetvar, belgrade, kutahya-1566, istanbul, buda, baghdad, rhodes]
   battles: []

@@ -1,0 +1,22 @@
+lnglat: [70.99, 20.71]
+name: "Siege of Diu"
+date: "September – November 1538"
+result: "Portuguese victory: the fort held, and the Ottoman fleet sailed away in the night of 5 to 6 November 1538, leaving heavy guns behind"
+source: https://en.wikipedia.org/wiki/Siege_of_Diu_(1538)
+default_language: en
+images: [diu-fortress]
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  gujarat: { color: "#16a085", color_dark: "#5fd3bc" }
+  portugal: { color: "#3a4fa0", color_dark: "#7f90dd" }
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Hadım Süleyman Pasha"]
+    strength: "TDV entry: 80 vessels, about 20,000 fighting men with 7,000 Janissaries; Önalp: 76 vessels, about 9,000 soldiers with 2,000 Janissaries, some 20,000 with the crews and gunners; Merriman: 70 ships, 1,500 Janissaries and 5,000 other soldiers; heavy siege guns"
+  - name: "Sultanate of Gujarat"
+    color: gujarat
+    commanders: ["Khoja Zufar"]
+  - name: "Portugal"
+    color: portugal
+    commanders: ["António da Silveira"]

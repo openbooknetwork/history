@@ -13,3 +13,11 @@
 - step pre-plans: done, 2026-12-08 — the page lists of the eight sections, 37 pages.
 - step pre-plan-check: done, 2026-12-08 — the editor passed the lists in its second round (020 was asked once again), and the lists were agreed by a cloud ruling. Cost so far: $11.91.
 - session pre-plan-20261208T021447-7254b1af: ended
+- cloud ruling: thin claim 010.16, the sack of Damascus with some 3,000 killed, is not told — it rests on Wikipedia (after Rogan) alone, and a death toll takes a scholarly source; the plan of 010 already leaves it out.
+- cloud ruling: thin claim 050.18, Hadım Süleyman Pasha's fleet as the largest Ottoman fleet ever sent into the Indian Ocean, is not told — only the Wikipedia article says so; the plan of 050 already leaves it out.
+- cloud ruling: the phase pages of Mohács, Vienna and Malta stay — their battle plans rest on sourced positions (20, 14 and 18 `sourced` against 2, 5 and 1 `reconstruction`, none a guess), and each passed its plan check.
+- step research: done, 2026-12-08 — 450 claims in eight sections, each section reviewed; two thin claims, both ruled out.
+- step names: done, 2026-12-08 — names.yaml.
+- step map-design: done, 2026-12-08 — map-design.yaml, applied to story.yaml (extent, land, families).
+- step plans: done, 2026-12-08 — the full plans of the eight sections and the battle plans of Mohács, Vienna and Malta.
+- step plan-check: done, 2026-12-08 — every plan passed its fact check. Cost so far: $138.31.

@@ -3,9 +3,12 @@
   date: "May – September 1529"
   when: 1529-05
   tells: >-
-    Süleyman marches out of Istanbul in May 1529 and up the Danube in the rain. On the field of Mohács, in August,
-    John Zápolya does homage to him. Buda is besieged from late August, its garrison of Ferdinand's men gives up
-    on 8 September, and Zápolya is set on the throne there as the sultan's vassal.
+    Süleyman marches out of Istanbul on 10 May 1529 and up the Danube in constant rain, crossing the Sava at
+    Belgrade in July. On the field of Mohács, in August, John Zápolya comes with his horsemen and kisses the
+    sultan's hand as his vassal. Buda, held for Ferdinand by German mercenaries, is ringed at the end of August
+    and gives up in early September; the Janissaries cut down the garrison as it marches out, and on 14 September
+    Zápolya is set on the throne there under Ottoman eyes, with Gritti left beside him.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.49", "030.51", "030.52"]
   markers: [istanbul-1529, belgrade-1529, mohacs-1529, buda-1529]
   battles: []
 - id: vienna
@@ -13,31 +16,64 @@
   date: "27 September – 15 October 1529"
   when: 1529-09-27
   tells: >-
-    The army reaches Vienna late, at the end of September, with the heavy guns left behind in the mud. Who holds
-    the city for Ferdinand, who leads the sultan's army, and what hangs on the siege before winter. The numbers on
-    each side are in doubt, and the page gives them with the authors who give them. The page stops as the siege
-    starts; the ring and the cut bridges, the mines, the assaults at the Carinthian gate and the end are the phase
-    pages'.
-  markers: [vienna, carinthian-gate, buda-1529]
+    The army reaches Vienna at the end of September, a month late, with most of its heavy guns left behind in
+    the mud. Who holds the city for Ferdinand, who is himself away at Prague, who leads the sultan's army, and
+    what hangs on the siege before winter. What Vienna was to the campaign, and the numbers on each side, are in
+    doubt, and the page gives them with the authors who give them. The page stops as the siege starts; the ring
+    and the cut bridges, the mines, the assaults at the Carinthian gate and the end are the phase pages'.
+  rests_on: ["030.2", "030.7", "030.9", "030.10", "030.11", "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18"]
+  markers: [vienna, buda-zapolya, prague-1529]
   battles: [{ id: vienna-1529, phases: true }]
+- id: vienna-the-ring-closes
+  title: "Vienna: the ring closes"
+  date: "27 September – early October 1529"
+  when: 1529-09-27
+  tells: >-
+    The camps ring the city: the sultan's tent at Simmering with 12,000 janissaries round it, Behram's Anatolians
+    down to the Schwechat, the grand vizier from St Marx to the Stubentor and the Wienerberg with the guns, the
+    Bosnian and Serbian begs on the Wienerberg, the Rumelians before the Burgtor and the pasha of Mostar out towards
+    Döbling. Kasım's boats come up the Danube, burn the bridges and close the river up to Nussdorf. On the wall
+    seven posts face the camps, from the Count Palatine at the Stubentor round to Landenstein at the Red Tower. A
+    sortie from the Carinthian gate nearly takes İbrahim on 28 September, and in the first week of October
+    Reischach leads 8,000 men against the mines and loses heavily coming back.
+  phase_of: vienna-1529
+  markers: []
+  battles: []
+- id: vienna-the-gate
+  title: "Vienna: the gate"
+  date: "3 – 15 October 1529"
+  when: 1529-10-03
+  tells: >-
+    On a close map of the south wall: the guns play on the Carinthian tower from 3 October, and on 9 October two
+    mines open a breach beside the gate; the assaults on it are beaten off, with Salm and Katzianer in the front
+    rank. On 12 October a council in the camp resolves on one last try. On 14 October, after two more mines, the
+    janissaries storm in three columns against Reischach's post and Salm's; they break, Salm's leg is shattered by a
+    stone, and that night the camp is burnt. The army leaves from the 15th, and Salm dies of his wound in May 1530.
+  phase_of: vienna-1529
+  markers: []
+  battles: []
 - id: guns
-  title: "Güns"
-  date: "1530 – August 1532"
+  title: "The Siege of Güns"
+  date: "1530 – September 1532"
   when: 1530
   tells: >-
-    In 1530 Ferdinand takes back Esztergom and other forts and besieges Zápolya in Buda, without success; this is
-    a line of the text, with no card. In 1532 the sultan marches again. The small fortress of Güns, held by
-    Nikola Jurišić, stops the army for most of August. Charles V gathers an army at Vienna, and the two never
-    meet. Whether Vienna or a battle in the field with Charles was the goal is in doubt, and the page says so.
-  markers: [esztergom, buda-1529, guns, vienna]
+    In 1530 Ferdinand takes back Esztergom and other forts on the Danube and besieges Zápolya in Buda, without
+    success; this is a line of the text, with no card. In April 1532 the sultan marches again. The small fortress
+    of Güns, held by Nikola Jurišić with a few hundred men, stops the army for most of August. Charles V gathers
+    an army at Vienna, and the two never meet: the sultan turns south through Styria and goes home. Whether
+    Vienna or a battle in the field with Charles was the goal is in doubt, and the page says so.
+  rests_on: ["030.29", "030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38", "030.39", "030.40", "030.41"]
+  markers: [esztergom, buda-zapolya, guns, vienna-1532, graz]
   battles: [{ id: guns-1532, phases: false }]
 - id: coron-and-the-peace
-  title: "Coron and the Peace of 1533"
+  title: "The Conquest of Coron and the Peace of 1533"
   date: "September 1532 – 1533"
   when: 1532-09
   tells: >-
-    While the sultan is in Hungary, Andrea Doria, the emperor's admiral, sails into Greek waters and takes Coron
-    in the Morea in September 1532. The sultan has no fleet to answer him. In 1533 the sultan makes peace with
-    Ferdinand at Istanbul: each king of Hungary keeps what he holds.
-  markers: [coron, istanbul-1529, buda-1529, vienna]
+    While the sultan is in Hungary, Andrea Doria, the emperor's Genoese admiral, sails into Greek waters and
+    takes Coron in the Morea in September 1532. No Ottoman fleet comes in time to save it. In 1533 Ferdinand's
+    envoys make peace with the sultan at Istanbul: Zápolya stays king under the sultan, Ferdinand keeps the part
+    of Hungary he holds, and Gritti is sent to draw the line between them.
+  rests_on: ["030.42", "030.43", "030.44", "030.45", "030.46", "030.47", "030.48"]
+  markers: [coron, istanbul-1533-peace, buda-zapolya, vienna]
   battles: []

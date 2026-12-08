@@ -1,0 +1,18 @@
+lnglat: [16.369, 48.205]
+name: "Siege of Vienna"
+date: "27 September – 15 October 1529"
+result: "The garrison holds: the last assault fails on 14 October, and the army raises the siege and leaves from 15 October"
+source: https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)
+default_language: en
+families:
+  ottomans: { color: "#b5352a", color_dark: "#e8695c" }
+  habsburgs: { color: "#b03a7a", color_dark: "#e07ab0" }
+sides:
+  - name: "Ottoman Empire"
+    color: ottomans
+    commanders: ["Süleyman", "İbrahim Pasha"]
+    strength: "Christian chroniclers: 250,000 to 300,000; Merriman: perhaps not more than 75,000 fighting men; Hammer (1834): about 120,000 men in the camps, 250,000 in his book of 1829; Wikipedia: a modern estimate of 75,000 to 100,000 at the walls; 300 guns, almost all light (Hammer, Merriman, Zinkeisen)"
+  - name: "Ferdinand's garrison"
+    color: habsburgs
+    commanders: ["Niklas Salm", "Wilhelm von Roggendorf", "Philipp, Count Palatine"]
+    strength: "Merriman: about 12,000, raised to nearly 20,000 just before the sultan came; Hammer: no more than 16,000 fighting men (1834), barely 20,000 (1829); Zinkeisen: 20,000 foot and 2,000 horse by the first prisoners' word; Wikipedia: no more than 21,000"

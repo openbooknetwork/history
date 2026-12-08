@@ -3,40 +3,53 @@
   date: "September 1520"
   when: 1520-09
   tells: >-
-    Süleyman, Selim's only son, comes from Manisa and takes the throne in Istanbul unopposed in September 1520. In
-    short, the state he takes: about twice the size of 1512, with Syria, Egypt and the Hejaz, a full treasury and a
-    new fleet, and Rhodes and Belgrade, the two gates his great-grandfather Mehmed II failed at, still in other hands.
+    Selim I dies on 21 or 22 September 1520. Süleyman, his only son and governor at Manisa since 1513, rides to
+    Üsküdar, crosses to Istanbul and takes the throne on 30 September with no brother to fight. In short, the state
+    he takes: Selim's conquests of eastern Anatolia, Syria, Egypt and the Hejaz had doubled its lands and its
+    revenues, and he left a new arsenal and a large fleet; Belgrade and Rhodes, the two places where his
+    great-grandfather Mehmed II failed, are still in other hands.
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7"]
   markers: [manisa-1520, istanbul-1520, cairo-1520, damascus-1520, rhodes-1520, belgrade-1520]
   battles: []
 - id: janbirdi-at-damascus
   title: "Janbirdi Rises at Damascus"
-  date: "Autumn 1520 – February 1521"
+  date: "Autumn 1520 – early 1521"
   when: 1520-10
   tells: >-
-    Janbirdi al-Ghazali, the former Mamluk emir Selim left to govern Damascus, rises at the news of Selim's death,
-    calls himself sultan, is joined by Tripoli, Hama and Homs and marches on Aleppo, which holds; the army sent from
-    Istanbul beats him outside Damascus early in 1521, he is put to death and the town is sacked.
-  markers: [damascus-1521, aleppo-1520, hama-1520, homs-1520, tripoli-syria-1520]
+    Janbirdi al-Ghazali, the former Mamluk emir Selim had made governor of Damascus, rises at the news of the new
+    reign: he drives out the Ottoman garrison, calls himself sultan, takes Beirut, Tripoli and the coast, and on 1
+    November 1520 lays siege to Aleppo, which holds. As Ferhad Pasha's army comes from Istanbul he falls back on
+    Damascus, and his army is routed outside the town at Mastaba, in late January or February 1521; he is killed
+    and his head sent to the sultan.
+  rests_on: ["010.8", "010.9", "010.10", "010.11", "010.12", "010.13", "010.14", "010.15"]
+  markers: [damascus-1521, aleppo-1520, tripoli-syria-1520, beirut-1520]
   battles: []
 - id: belgrade
   title: "Belgrade"
-  date: "May – August 1521"
-  when: 1521-05
+  date: "1521"
+  when: 1521-06
   tells: >-
-    The march on Hungary in 1521: the army leaves Istanbul in May and goes up by Sofia to the Sava; Šabac and Zemun
-    are taken in July, and Belgrade, besieged from the river and the land, falls in August, opening the road up the
-    Danube into Hungary.
-  markers: [istanbul-1521, sofia-1521, sabac-1521, zemun-1521, belgrade-1521]
+    The march on Hungary in 1521: the army goes up by Plovdiv and Sofia to Niš, where it divides. Ahmed Pasha, with
+    the sultan behind him, takes Šabac in early July, and Piri Mehmed Pasha takes Zemun across the Sava; the bridge
+    over the Sava floods, and the sultan comes down the river to Belgrade. Bombarded from the island at the mouth
+    of the Sava and closed off on the Danube, the town is given up and burnt, and the citadel surrenders late in
+    August after a mine brings down its great tower, opening the road up the Danube into Hungary.
+  rests_on: ["010.17", "010.18", "010.19", "010.20", "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28", "010.29"]
+  markers: [istanbul-1521, sofia-1521, nis-1521, sabac-1521, zemun-1521, belgrade-1521]
   battles:
     - { id: belgrade-1521, phases: false }
 - id: the-siege-of-rhodes
   title: "The Siege of Rhodes"
-  date: "June – December 1522"
+  date: "June – November 1522"
   when: 1522-06
   tells: >-
-    The fleet crosses to Rhodes in June 1522 and the sultan follows overland with the army by Marmaris, landing in
-    July; through the autumn the guns, mines and assaults wear at the bastions of the knights under Grand Master
-    Villiers de L'Isle-Adam, with the walls held by the tongues of the order.
+    Rhodes, the knights' outpost on the sea road from Istanbul to Egypt, is attacked in 1522. The fleet sails in
+    June and reaches the island on 24 June; the sultan leads the army overland by Kütahya and Denizli to Marmaris
+    and lands on 28 July. Through the autumn the guns, mines and assaults wear at the bastions held by the tongues
+    of the order under Grand Master Villiers de L'Isle-Adam, while Martinengo's countermines foil many mines; the
+    great assault of 24 September fails, Ahmed Pasha replaces Mustafa Pasha in command, and the assault of the
+    last day of November fails too.
+  rests_on: ["010.30", "010.31", "010.32", "010.33", "010.34", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43", "010.44", "010.45", "010.46"]
   markers: [istanbul-1522, marmaris-1522, rhodes-1522]
   battles:
     - { id: rhodes-1522, phases: false }
@@ -45,8 +58,11 @@
   date: "December 1522 – January 1523"
   when: 1522-12
   tells: >-
-    The knights give up the town in December on terms and sail away on 1 January 1523, by Crete, with those of the
-    townspeople who choose to go; Rhodes and its islands pass to the sultan, and the sea road from Istanbul to Egypt
-    is open.
-  markers: [rhodes-1523, crete-1523, alexandria-1523, istanbul-1523]
+    The sultan offers terms on 10 December; when the bastion of Spain falls the grand master asks for them, and the
+    town is given up on 20 or 21 December: the knights may leave with their arms and goods, and the townspeople who
+    stay keep their faith. The sultan receives the grand master; on 1 January 1523 the knights sail away, by Crete
+    to Messina, with those who choose to go. Rhodes, Kos and the castle of Bodrum pass to the sultan, and the sea
+    road from Istanbul to Egypt is his.
+  rests_on: ["010.46", "010.47", "010.48", "010.49", "010.50", "010.51", "010.52", "010.53", "010.54", "010.55", "010.56", "010.57"]
+  markers: [rhodes-1523, bodrum-1523, crete-1523, messina-1523, istanbul-1523, cairo-1523]
   battles: []

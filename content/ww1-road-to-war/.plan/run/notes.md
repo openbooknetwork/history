@@ -1,0 +1,6 @@
+# Run notes: ww1-road-to-war, cloud run of 8 Dec 2026
+
+- The session's first connection to Winslow was refused (ECONNREFUSED); the tools came after one search for `winslow`.
+- The session started on `ww1-road-to-war-brief`, which the harness also names as the branch to develop on; `/build-story` forbids commits there, so the run works on a new branch `ww1-road-to-war-build`.
+- `harita sources`: all 20 articles of encyclopedia.1914-1918-online.net fail with a bot check, in two tries. The Wikipedia files and the 8 other references were fetched.
+- The first build before `outline` ends with `error: content/ww1-road-to-war: no pages`: the story has a brief alone, so no agent could be warmed by it.

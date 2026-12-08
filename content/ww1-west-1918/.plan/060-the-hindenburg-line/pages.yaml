@@ -1,0 +1,62 @@
+- id: meuse-argonne
+  title: "Between the Meuse and the Argonne"
+  date: "26 September 1918"
+  when: 1918-09-26
+  tells: >-
+    The first of Foch's four attacks in four days. The American First Army, moved from Saint-Mihiel to take over
+    the French line in days, attacks between the Meuse and the Argonne, and Gouraud's French Fourth Army attacks
+    beside it in Champagne. The first two days go well and Montfaucon falls; then the advance slows.
+  markers: [montfaucon, argonne-forest, somme-py, exermont]
+  battles: [{ id: meuse-argonne-1918, phases: false }]
+- id: canal-du-nord
+  title: "Across the Canal du Nord"
+  date: "27 September 1918"
+  when: 1918-09-27
+  tells: >-
+    The British First and Third Armies strike towards Cambrai. The Canadians cross a dry part of the Canal du Nord
+    on a narrow front near Sains-lès-Marquion, fan out beyond it and take Bourlon Wood.
+  markers: [sains-les-marquion, marquion, bourlon-wood]
+  battles: [{ id: canal-du-nord-1918, phases: false }]
+- id: flanders
+  title: "Back over Passchendaele"
+  date: "28 September – 2 October 1918"
+  when: 1918-09-28
+  tells: >-
+    King Albert's army group of Belgians, British and French attacks from Ypres against the German Fourth Army and
+    in a day wins back the ground of Passchendaele, fought over for months in 1917. It stops on 2 October, short of
+    supplies, its roads torn up behind it.
+  markers: [ypres, passchendaele, houthulst-forest, moorslede, diksmuide, messines]
+  battles: [{ id: flanders-1918, phases: false }]
+- id: st-quentin-canal
+  title: "The Hindenburg Line, and Spa"
+  date: "28–29 September 1918"
+  when: 1918-09-28
+  tells: >-
+    Rawlinson's Fourth Army faces the main Hindenburg Line along the St Quentin Canal and the tunnel at Bellicourt,
+    with the Beaurevoir line behind it; the defences, the armies and the corps, and the American attack on the
+    outposts on 27 September. At Spa, with Bulgaria asking for an armistice, Ludendorff tells Hindenburg on the
+    evening of the 28th that Germany must ask for one too; on the 29th the Kaiser and the chancellor agree, and to a
+    government that rests on parliament. The phase pages tell the battle.
+  markers: [bellicourt, bellenglise, riqueval, beaurevoir]
+  battles: [{ id: st-quentin-canal-1918, phases: true }]
+- id: st-quentin-canal-the-tunnel-and-the-cutting
+  title: "St Quentin Canal: the tunnel and the cutting"
+  date: "29 September 1918"
+  when: 1918-09-29
+  tells: >-
+    The Fourth Army attacks the main line. Americans and Australians go over the tunnel at Bellicourt, and the
+    British 46th Division crosses the canal cutting at Bellenglise and takes the bridge at Riqueval whole.
+  phase_of: st-quentin-canal-1918
+  markers: [nauroy]
+  battles: []
+- id: st-quentin-canal-beaurevoir
+  title: "St Quentin Canal: Beaurevoir and Montbrehain"
+  date: "30 September – 5 October 1918"
+  when: 1918-09-30
+  tells: >-
+    The Beaurevoir line behind the canal is broken; the Australians fight their last action of the war at
+    Montbrehain on 5 October, and the whole depth of the Hindenburg Line is passed on a front of about 30
+    kilometres.
+  phase_of: st-quentin-canal-1918
+  markers: [montbrehain]
+  battles: []

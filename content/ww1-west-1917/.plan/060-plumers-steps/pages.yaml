@@ -1,0 +1,51 @@
+- id: plumers-steps
+  title: "Plumer's Steps"
+  date: "Early September 1917"
+  when: 1917-09-01
+  tells: >-
+    After the August attacks the fighting at Ypres pauses for three weeks. The ground dries, and the guns, roads
+    and supplies are brought forward. Plumer plans short steps, each stopping where the guns can still cover the
+    infantry and break the counter-attacks. Some German commanders think the battle is over.
+  markers: [ypres-steps, gheluvelt-plateau-steps, menin-road, polygon-wood, zonnebeke, broodseinde, poelcappelle, passchendaele-steps]
+  battles:
+    - { id: plumers-steps-1917, phases: true }
+- id: plumers-steps-menin-road
+  title: "Plumer's Steps: the Menin Road"
+  date: "20 September 1917"
+  when: 1917-09-20
+  tells: >-
+    The first step takes the near edge of the Gheluvelt plateau astride the Menin Road, and the new line is held
+    against the German counter-attacks.
+  phase_of: plumers-steps-1917
+  markers: []
+  battles: []
+- id: plumers-steps-polygon-wood
+  title: "Plumer's Steps: Polygon Wood"
+  date: "26 September 1917"
+  when: 1917-09-26
+  tells: >-
+    The second step takes Polygon Wood and the ground beside it, and again the counter-attacks break under the
+    guns.
+  phase_of: plumers-steps-1917
+  markers: []
+  battles: []
+- id: plumers-steps-broodseinde
+  title: "Plumer's Steps: Broodseinde"
+  date: "4 October 1917"
+  when: 1917-10-04
+  tells: >-
+    The third step takes the Broodseinde ridge and is a heavy blow to the German defence. The rain comes back the
+    same day, and the German command thinks of giving up ground.
+  phase_of: plumers-steps-1917
+  markers: []
+  battles: []
+- id: plumers-steps-the-mud
+  title: "Plumer's Steps: Poelcappelle and Passchendaele"
+  date: "9 – 12 October 1917"
+  when: 1917-10-09
+  tells: >-
+    In the mud the guns cannot be brought forward. The attacks at Poelcappelle on 9 October and the first attack on
+    Passchendaele on 12 October fail, and the New Zealand Division loses heavily on 12 October.
+  phase_of: plumers-steps-1917
+  markers: []
+  battles: []

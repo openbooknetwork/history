@@ -3,8 +3,9 @@
 The rules every agent of this story follows, beyond `agents/`.
 
 ## Shape
-- **38 pages in eight sections, phase pages counted.** A section's plan holds exactly the count the brief gives it
-  (010: 4, 020: 8, 030: 3, 040: 6, 050: 3, 060: 5, 070: 5, 080: 4).
+- **40 pages in eight sections, phase pages counted.** A section's plan holds exactly the count of its agreed page
+  list (010: 4, 020: 8, 030: 3, 040: 6, 050: 4, 060: 5, 070: 5, 080: 5). The brief and its slices say 38, with 3
+  for 050 and 4 for 080: the agreed page lists replace those two counts.
 - **Seventeen phase pages.** Arras 2, the Chemin des Dames 2, Messines 2, Third Ypres 8 (Pilckem Ridge and
   Langemarck 2, Plumer's steps 4, Passchendaele 2) and Cambrai 3. Hill 70, Verdun in August 1917 and La Malmaison
   have a card and no phase pages.

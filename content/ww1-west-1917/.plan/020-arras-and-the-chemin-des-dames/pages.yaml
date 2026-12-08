@@ -1,0 +1,87 @@
+- id: arras
+  title: "Arras"
+  date: "9 April 1917"
+  when: 1917-04-09
+  tells: >-
+    The British open the spring offensive at Arras, a week before the French attack on the Aisne, to draw German
+    reserves north: the First Army with the four Canadian divisions faces Vimy Ridge, the Third Army under Allenby
+    stands astride the Scarpe east of Arras, and the Fifth Army waits before Bullecourt on the Hindenburg Line. The
+    German 6th Army holds the line. The phase pages tell the fighting of 9 to 14 April.
+  markers: [vimy-ridge, scarpe, monchy-le-preux, douai]
+  battles:
+    - id: arras-1917
+      phases: true
+- id: arras-vimy-and-the-scarpe
+  title: "Arras: Vimy Ridge and the Scarpe"
+  date: "9 April 1917"
+  when: 1917-04-09
+  phase_of: arras-1917
+  tells: >-
+    In snow on 9 April the four Canadian divisions take most of Vimy Ridge, and the Third Army advances several
+    kilometres along the Scarpe, the longest British advance in one day since trench warfare began.
+  markers: []
+  battles: []
+- id: arras-monchy-and-bullecourt
+  title: "Arras: Monchy and Bullecourt"
+  date: "10–14 April 1917"
+  when: 1917-04-10
+  phase_of: arras-1917
+  tells: >-
+    The last knoll of Vimy Ridge falls on 12 April; the British fight for Monchy-le-Preux as German reserves
+    come up; the Australian attack at Bullecourt on 11 April, with tanks that fail, breaks on the wire of the
+    Hindenburg Line; Ludendorff sends Lossberg to the German 6th Army, and the advance stops.
+  markers: []
+  battles: []
+- id: the-chemin-des-dames
+  title: "The Chemin des Dames"
+  date: "April 1917"
+  when: 1917-04-15
+  tells: >-
+    On the eve of the French attack: the ridge of the Chemin des Dames between the Aisne and the Ailette, with its
+    quarries and caves; Nivelle's Fifth and Sixth Armies below it, and the Fourth Army east of Reims; a German
+    defence in depth that knows the plan and has been made stronger with the divisions freed in March.
+  markers: [chemin-des-dames, aisne, ailette, craonne, berry-au-bac, reims]
+  battles:
+    - id: chemin-des-dames-1917
+      phases: true
+- id: chemin-des-dames-16-april
+  title: "The Chemin des Dames: 16 April"
+  date: "16 April 1917"
+  when: 1917-04-16
+  phase_of: chemin-des-dames-1917
+  tells: >-
+    The Fifth and Sixth Armies gain the first German line on the ridge and little more, under machine guns the
+    bombardment missed and against German counter-attacks; the French tanks near Berry-au-Bac are shot to pieces.
+  markers: []
+  battles: []
+- id: chemin-des-dames-the-hills
+  title: "The Chemin des Dames: the hills of Champagne"
+  date: "17–20 April 1917"
+  when: 1917-04-17
+  phase_of: chemin-des-dames-1917
+  tells: >-
+    On 17 April the Fourth Army attacks the hills east of Reims and takes some of them, while the fighting on the
+    Aisne goes on; by 20 April it is clear that there is no breakthrough.
+  markers: []
+  battles: []
+- id: arras-goes-on
+  title: "Arras Goes On"
+  date: "23 April – 17 May 1917"
+  when: 1917-04-23
+  tells: >-
+    Haig keeps attacking at Arras to help the French: the Scarpe again on 23 April, Arleux on 28 April, the
+    Scarpe a third time on 3 May, and the Australian and British attacks at Bullecourt from 3 to 17 May, for
+    little ground and heavy losses.
+  markers: [scarpe, roeux, arleux, fresnoy, monchy-le-preux]
+  battles: []
+- id: nivelle-falls
+  title: "Nivelle Falls"
+  date: "4–16 May 1917"
+  when: 1917-05-04
+  tells: >-
+    On 4 and 5 May the French take Craonne, the edge of the Californie plateau and the mill of Laffaux; the
+    offensive is stopped on 9 May, and its losses are told as figures that differ, each with its author. On
+    15 May Pétain takes Nivelle's place, with Foch as chief of the general staff, and the Battle of Arras ends
+    on 16 May.
+  markers: [craonne, californie-plateau, laffaux-mill, paris]
+  battles: []

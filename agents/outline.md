@@ -12,6 +12,11 @@ written:
    page.
 2. Give each battle a card on the page of its campaign. Phase pages go only to battles whose sources give
    positions and movements, two or three phases each, and only to the battles that decided the war.
+   A battle of a world war that ran for months, or whose sources give many clear stages, such as Verdun, the
+   Somme or Leningrad, has up to eight phase pages. Eight is the most and not the aim: every other battle keeps
+   two or three, and the phase pages count in the story's pages. A battle's phase pages sit together, so a battle
+   that another one runs across in time is told as two battles, each with its card, and the pages stay in time
+   order. The section of a battle with more than six phases holds little else and runs to ten pages at most.
 3. Group the pages into chapters of three to eight pages.
 4. Weigh the count against the stories already built: Atatürk 54 pages, Maya 70, American Revolution 86, Punic
    Wars 117, Napoleonic Wars 150. About 70 to 80 is the usual size. A story runs longer when the subject has

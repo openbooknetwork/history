@@ -16,3 +16,5 @@
 - step pre-plans: done, 2026-12-08 — eight page lists, 40 pages; cost so far 8.38 usd
 - step pre-plan-check: cost so far 8.38 usd
 - session pre-plan-20261208T230702-3f44247e: ended
+- cloud ruling: section 050, two sources the researcher fetched get their rows in sources.md — the research reviewer failed the claims four rounds because the map lacked them, and the researcher may not write the map. Charteris, Field Marshal Earl Haig (1929), stands as `primary`, the account of a participant (Haig's chief of intelligence in 1917), as the reviewer's failure allows where the map says so; Veterans Affairs Canada, "Hill 70 and Lens", as `institution`. Only 050.44 rests on Charteris alone: it is marked `single` and says "Charteris writes".
+- overseer's change: I added the two rows to sources.md, and one comment line at the head of research/050.yaml that says so. No claim changed. The line changes the file's fingerprint, so the reviewer reads the claims again against the map as it now stands; the declined failure of round 4 is left as the reviewer wrote it.

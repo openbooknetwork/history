@@ -53,14 +53,18 @@ This story tells the same two wars as wars between states, on the map of the who
 those pages: it names the Ottoman volunteers in Libya in one line and does not tell Bulair.
 
 Phase pages: none. The story is diplomacy, and its battles are those of the First Balkan War and the Second. They
-get cards on the pages of their campaigns. The fetched sources give their dates, sides and results, and do not
-give positions and movements stage by stage.
+get cards on the pages of their campaigns. The fetched sources give their dates, sides and results. For Kumanovo
+and Lule Burgas the Wikipedia articles also give positions and movements by division and day, and no other source
+read does; for the Bregalnica no file does. Phase pages would rest on one encyclopedia alone, so there are none,
+and the cards carry what the sources agree on. Kirk Kilisse gets no card: no source read tells it as a battle, and
+`First_Balkan_War.wiki` says the Ottomans abandoned the town. The page tells it in a line, as the Ottoman army's
+fall back towards Lule Burgas and the town taken by the Bulgarian Third Army.
 
 Order: the pages run in time order, and so do the sections. A treaty, an army or a war plan made years before is
 shown as it stands at the page's own date: section 050 opens in December 1913 and shows the armies and the plans
 as they stood that winter, and does not go back to the years in which they were made.
 
-Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
+Size: 38 pages in 7 sections. The owner's limit for a story of this war is 50.
 
 ## Sections
 
@@ -69,7 +73,8 @@ Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
 **Tells:**
 - January 1871: the German Empire is proclaimed at Versailles on 18 January; by the Treaty of Frankfurt of May
   1871 France loses Alsace and part of Lorraine; Bismarck's aim from now on is to keep France alone
-- The Three Emperors' League of September 1873 between Germany, Russia and Austria-Hungary; the Congress of
+- The Three Emperors' League of 1873 between Germany, Russia and Austria-Hungary, complete when Germany adhered
+  on 22 October 1873, a year after the three emperors met in Berlin in September 1872; the Congress of
   Berlin, 13 June to 13 July 1878: Serbia, Romania and Montenegro independent, the large Bulgaria of San Stefano
   cut down, Austria-Hungary given the right to occupy Bosnia and Herzegovina
 - The Dual Alliance of Germany and Austria-Hungary, 7 October 1879; the Three Emperors' League again in 1881; the
@@ -123,8 +128,8 @@ Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
 **Tells:**
 - The Balkan League: the treaty of Bulgaria and Serbia of March 1912 under Russia's hand, then Greece and
   Montenegro; Montenegro opens the war on 8 October 1912
-- October 1912: the Serbs break the western Ottoman army at Kumanovo on 23 October; the Bulgarians win at Kirk
-  Kilisse and at Lule Burgas, and besiege Adrianople
+- October 1912: the Serbs break the western Ottoman army at Kumanovo on 23 October; the Ottoman army in Thrace falls back
+  from Kirk Kilisse, the Bulgarians win at Lule Burgas, and besiege Adrianople
 - November 1912: the Greeks enter Salonika on 8 November; the Bulgarian attack on the Chataldzha lines before
   Constantinople fails on 17 November; Albanian notables declare independence on 28 November; armistice on 3
   December, and the ambassadors meet in London
@@ -138,7 +143,7 @@ Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
 - October 1913: Vienna's ultimatum of seven days makes Serbia leave the land given to Albania, and Vienna learns
   that a threat of force works
 
-**Battles:** Kumanovo (card), Kirk Kilisse (card), Lule Burgas (card), the Bregalnica (card)
+**Battles:** Kumanovo (card), Lule Burgas (card), the Bregalnica (card)
 
 **Pages:** 7
 
@@ -150,18 +155,18 @@ Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
 - The armies as they stand in 1914: the growth of the German army since 1911, the French law of 1913 for three
   years of service, the larger Russian army and its French-paid railways, and the German fear of the Russia of
   1917
-- The German plan as it stands: Schlieffen's memorandum of December 1905 as Moltke changed it, through Belgium
-  and not the Netherlands, against France first, with no plan left for a war in the east alone
-- The other plans: France's Plan XVII under Joffre; the Russian timetable, made faster at France's wish;
-  Austria-Hungary's cases for war against Serbia and against Russia; the British army's talks with the French
-  staff, which bind no cabinet
+- The plans as they stand: Schlieffen's memorandum of December 1905 as Moltke changed it, through Belgium and
+  not the Netherlands, against France first, with no plan left for a war in the east alone; France's Plan XVII
+  under Joffre; the Russian timetable, made faster at France's wish. Austria-Hungary's cases for war against
+  Serbia and against Russia, and the British army's talks with the French staff, which bind no cabinet, are told
+  only as far as the sources read carry them, in a line or two each: no source read tells them at length
 - The spring of 1914: Britain and Germany on easier terms, with the naval race decided; talks begin between the
   British and Russian navies; in Serbia the army and the Black Hand bring down Pašić in May, and he returns; the
   two fleets meet at Kiel in June
 
 **Battles:** none
 
-**Pages:** 5
+**Pages:** 4
 
 ### 060 sarajevo, 28 June – 23 July 1914
 

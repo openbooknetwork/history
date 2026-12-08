@@ -1,0 +1,7 @@
+From 3 October the Ottoman guns play mainly on the Carinthian tower, by the gate on the south wall, west of the Wien river. [İbrahim Pasha](@vienna-the-gate-ibrahim)'s camp and the guns stand before this wall. The Ottoman miners dig to right and left of the gate.
+
+At three in the afternoon of 9 October two mines go up on either side of the [Carinthian gate](@vienna-the-gate-carinthian-gate). On the left of the tower, by [Eck von Reischach](@vienna-the-gate-reischach)'s bastion, the wall falls wide enough for twenty-four men to run in abreast. The assaults on the breach that day and the days after are beaten off, with [Niklas Salm](@vienna-the-gate-salm), the count in chief command of the defence, and [Johann Katzianer](@vienna-the-gate-salm) in the front rank.
+
+On 12 October, with the season late, food short and the janissaries grumbling, a council in the camp resolves on one last assault. On the 14th two more mines widen the breach to 44 or 45 fathoms, some 80 metres. The [janissaries](@vienna-the-gate-janissaries) are driven forward in three columns, with rich rewards offered, by one account 1,000 aspers a man, against Reischach's post on the left of the gate and Salm's on the right. Both posts hold. A flying stone shatters Salm's leg, and the janissaries are ordered to give up.
+
+That night the camp is burnt. The army begins to withdraw on 15 October; by one account the sultan himself leaves on the 16th, and by 18 October the whole army is gone with its baggage. Vienna has held. Salm lives through the siege, and dies of his wound on 4 May 1530.

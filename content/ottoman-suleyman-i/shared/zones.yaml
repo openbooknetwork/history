@@ -1,0 +1,33 @@
+# Zones that take the outline of a shared zone or of another zone of this story, under their own name. Written by
+# hand beside content/ottoman-suleyman-i/.plans/zones.mjs, which draws the zones of this story they name.
+#
+# The shared zones of the map design.
+wallachia-1520: { zone: wallachia-1451, name: "Principality of Wallachia", family: wallachia }
+crimea-1520: { zone: crimea-1481, name: "Crimean Khanate", family: crimea }
+georgia-1520: { zone: georgia-1481, name: "Georgian kingdoms", family: georgia }
+knights-1520: { zone: knights-1421, name: "Knights of Rhodes", family: knights }
+chios-1520: { zone: chios-1481, name: "Maona of Chios", family: chios }
+france-1520: { zone: france-1492, name: "Kingdom of France", family: france }
+papal-states-1520: { zone: papal-states-1481, name: "Papal States", family: papacy }
+dulkadir-1520: { zone: dulkadir-1451, name: "Beylik of Dulkadir", family: dulkadir }
+ramazan-1520: { zone: ramazan-1481, name: "Lords of Ramazan", family: ramazan }
+sharifate-1520: { zone: sharifate-1481, name: "Sharifate of Mecca", family: sharifate }
+hafsids-1520: { zone: hafsids-1492, name: "Hafsid kingdom of Tunis", family: hafsids }
+venice-1520: { zone: venice-1503, name: "Republic of Venice", family: venice }
+# The state of 1520 again, under the family drawn over the state of 1566 on the last page. Its name tells the moment
+# without a date, as a legend name carries none (agents/pages.md, Zones and markers from page to page).
+ottomans-1520-core: { zone: ottomans-1520, name: "Ottoman Empire at Süleyman's accession", family: ottomans-of-1520 }
+# Stages. A zone is cut once for the whole story by every zone of a lower priority number that shares any page with
+# it, so a state that only loses land to such a zone keeps one outline, and each stage is an entry that shares its
+# pages with the zone that takes the land:
+safavids-1520: { zone: safavids-1508, name: "Safavid Iran", family: safavids }               # with ottomans-1520 to -1526: Diyarbekir, Erzincan and Mosul gone
+hungary-1520: { zone: hungary-1451, name: "Kingdom of Hungary", family: hungary }            # with ottomans-1520: Kilia gone, Belgrade and Šabac Hungarian
+hungary-1521: { zone: hungary-1451, name: "Kingdom of Hungary", family: hungary }            # with ottomans-1521 and -1523: Belgrade, Zemun and Šabac gone
+hungary-1526: { zone: hungary-1451, name: "Kingdom of Hungary", family: hungary }            # with ottomans-1526: Syrmia and Osijek gone
+moldavia-1520: { zone: moldavia-1451, name: "Principality of Moldavia", family: moldavia }   # with ottomans-1520 to -1535: Akkerman and the Budjak coast gone
+moldavia-1538: { zone: moldavia-1451, name: "Principality of Moldavia", family: moldavia }   # with ottomans-1538 on: Tighina and the Budjak gone
+royal-hungary-1552: { zone: royal-hungary-1543, name: "Royal Hungary" }                     # with ottomans-1552 and -1566: Szolnok gone
+eastern-hungary-1566: { zone: eastern-hungary-1541, name: "Eastern Hungarian Kingdom" }     # with ottomans-1566: the Banat of Temesvár gone
+hafsids-1534: { zone: hafsids-1520, name: "Hafsid kingdom of Tunis" }                       # with ottomans-1534: Tunis, Bizerte and La Goletta gone
+hafsids-1535: { zone: hafsids-1520, name: "Hafsid kingdom of Tunis" }                       # with ottomans-1535 to -1548: Tunis Hafsid again, the Tripoli coast still Hafsid
+hafsids-1551: { zone: hafsids-1520, name: "Hafsid kingdom of Tunis" }                       # with ottomans-1551 on: Tripoli and Tajura gone

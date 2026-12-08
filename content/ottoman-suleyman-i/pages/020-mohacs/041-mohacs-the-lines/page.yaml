@@ -1,0 +1,38 @@
+# Written by content/ottoman-suleyman-i/.plans/mohacs-1526.mjs. Change it there and run it again.
+title: "Mohács: the lines"
+date: "29 August 1526"
+when: 1526-08-29
+zones: []
+routes: []
+sources:
+  - "S. Brodarics, De conflictu Hungarorum cum Solymano Turcarum imperatore ad Mohach historia verissima, ed. P. Kulcsár, Budapest 1985"
+  - "Kemalpaşazade, Histoire de la campagne de Mohacz, ed. and tr. A. Pavet de Courteille, Paris 1859"
+  - "F. Emecen, \"Mohaç Muharebesi\", TDV İslâm Ansiklopedisi"
+  - "R. B. Merriman, Suleiman the Magnificent 1520-1566, Harvard University Press 1944"
+bbox: [18.62541, 45.91062, 18.78302, 45.97847]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[18.70799, 46.05], [18.70037, 46.04479], [18.69166, 46.0185], [18.72161, 45.98493], [18.80616, 45.92361], [18.83147, 45.89554], [18.83245, 45.89106], [18.83058, 45.8795], [18.83147, 45.87507], [18.83522, 45.87348], [18.84132, 45.87397], [18.84742, 45.87315], [18.85, 45.87035]], width: 400, id: danube, name: The Danube}
+    - {area: [[18.72488, 45.93776], [18.74555, 45.93414], [18.76235, 45.94229], [18.75718, 45.95224], [18.74555, 45.96309], [18.73134, 45.96581], [18.72359, 45.95586], [18.7223, 45.945]], id: marsh, name: 'Marshy water full of reeds, between the Hungarian left and the Danube'}
+  works:
+    - {side: ottomans, path: [[18.68328, 45.92483], [18.69, 45.92501], [18.69672, 45.92483]], width: 30, style: chain, id: ot-guns, name: 'The Ottoman guns, chained together, in a hollow at the foot of the hill by Földvár'}
+  units:
+    - {side: hungary, type: camp, at: [18.69, 45.97214], width: 700, depth: 500, facing: 180, id: hu-camp, name: 'The Hungarian camp, toward Mohács'}
+    - {side: ottomans, type: artillery, at: [18.69, 45.92329], width: 1000, depth: 300, facing: 0, id: ot-guns, name: 'The Ottoman guns, chained together, in a hollow at the foot of the hill by Földvár'}
+    - {side: ottomans, type: infantry, at: [18.69, 45.91877], width: 1200, depth: 300, facing: 0, id: ot-janissaries, name: 'Janissary musketeers along the hill beyond Földvár, behind the guns'}
+    - {side: ottomans, type: cavalry, at: [18.69, 45.91379], width: 600, depth: 300, facing: 0, id: ot-sultan, name: Süleyman with his household troops}
+    - {side: ottomans, type: cavalry, at: [18.72876, 45.92419], width: 1000, depth: 300, facing: 0, id: ot-anatolia, name: 'Anatolian troops under Behram Pasha, beylerbey of Anatolia'}
+    - {side: hungary, type: knights, at: [18.67062, 45.945], width: 1200, depth: 300, facing: 180, id: hu-right, name: 'Hungarian right wing: horse under Ferenc Batthyány, ban of Croatia, and János Tahy'}
+    - {side: hungary, type: infantry, at: [18.69, 45.945], width: 1400, depth: 300, facing: 180, id: hu-centre, name: Hungarian infantry in the centre of the first line}
+    - {side: hungary, type: artillery, at: [18.69, 45.94817], width: 900, depth: 300, facing: 180, id: hu-guns, name: 'Hungarian guns just behind the front, about 80 (Brodarics)'}
+    - {side: hungary, type: knights, at: [18.70938, 45.945], width: 1200, depth: 300, facing: 180, id: hu-left, name: 'Hungarian left wing: horse under Péter Perényi, with Pál Tomori, in the place kept for John Zápolya'}
+    - {side: hungary, type: knights, at: [18.69, 45.95359], width: 1200, depth: 300, facing: 180, id: hu-king, name: 'The king’s line: Louis II among his household, with about 1,000 heavy horse round him (Brodarics), in a line mostly of horse'}
+    - {side: hungary, type: cavalry, at: [18.6577, 45.95088], width: 400, depth: 300, facing: 270, id: hu-raskay, name: 'Hungarian horse under Gáspár Ráskay, riding out against the column in the valley'}
+    - {side: ottomans, type: cavalry, at: [18.69, 45.92781], width: 2400, depth: 300, facing: 0, id: ot-rumelia, name: 'Rumelian troops under İbrahim Pasha, grand vizier and beylerbey of Rumelia, coming down from the heights'}
+    - {side: ottomans, type: cavalry, at: [18.64091, 45.93686], width: 400, depth: 900, facing: 0, id: ot-akinci, name: 'Akıncı raiders under Bali Bey and Hüsrev Bey, possibly 10,000 to 20,000 in the whole army (Merriman), moving quietly through the valley on the Hungarian right'}
+  arrows:
+    - {side: ottomans, path: [[18.68612, 45.91153], [18.68742, 45.91877], [18.69, 45.926]], width: 140, id: ot-rumelia-advance, name: The Rumelians come over the heights and down toward the plain}
+    - {side: ottomans, path: [[18.64737, 45.91153], [18.64091, 45.92238], [18.64026, 45.93188]], width: 110, id: ot-akinci-march, name: The akıncı move through the valley toward the Hungarian rear}
+    - {side: hungary, path: [[18.68096, 45.95405], [18.66933, 45.95224], [18.66093, 45.95097]], width: 90, id: hu-raskay-out, name: Ráskay rides out from the king’s line against the column in the valley}
+markers: [mohacs-the-lines-louis, mohacs-the-lines-batthyany, mohacs-the-lines-perenyi, mohacs-the-lines-raskay, mohacs-the-lines-ibrahim, mohacs-the-lines-bali-bey, mohacs-the-lines-suleyman]

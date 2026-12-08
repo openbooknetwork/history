@@ -1,0 +1,50 @@
+# Written by content/ottoman-suleyman-i/.plans/vienna-1529.mjs. Change it there and run it again.
+title: "Vienna: the ring closes"
+date: "27 September – early October 1529"
+when: 1529-09-27
+zones: []
+routes: []
+sources:
+  - "Joseph von Hammer-Purgstall, Geschichte des osmanischen Reiches, vol. 2 (1834)"
+  - "Joseph von Hammer-Purgstall, Wien's erste aufgehobene türkische Belagerung (1829)"
+  - "Johann Wilhelm Zinkeisen, Geschichte des osmanischen Reiches in Europa, vol. 2 (1854)"
+  - "Roger Bigelow Merriman, Suleiman the Magnificent 1520–1566 (1944)"
+  - "Kemal Beydilli, \"Viyana\", TDV İslâm Ansiklopedisi"
+  - "Wikipedia, \"Siege of Vienna (1529)\""
+bbox: [16.32937, 48.14337, 16.47629, 48.26368]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[16.38663, 48.26], [16.39332, 48.25076], [16.41871, 48.22732], [16.47, 48.1953]], width: 300, id: danube, name: The Danube}
+    - {path: [[16.369, 48.25628], [16.3655, 48.24521], [16.36401, 48.23214], [16.36602, 48.22308], [16.37001, 48.21805], [16.37358, 48.21574], [16.37924, 48.21257], [16.38458, 48.21121], [16.39501, 48.20497], [16.40499, 48.19692], [16.41995, 48.18986], [16.4399, 48.17982], [16.45607, 48.17593]], width: 70, id: danube-arm, name: 'The southern arm of the Danube, the Danube canal of today'}
+    - {path: [[16.33745, 48.19312], [16.34958, 48.19493], [16.36201, 48.19824], [16.37001, 48.19995], [16.37549, 48.20096], [16.37999, 48.20247], [16.38199, 48.20599], [16.38458, 48.21121]], width: 30, id: wien, name: The Wien river}
+  works:
+    - {side: neutral, path: [[16.37699, 48.21182], [16.37999, 48.20719], [16.37762, 48.20461], [16.37051, 48.20267], [16.36751, 48.20447], [16.36501, 48.20649], [16.36281, 48.2088], [16.36151, 48.21384], [16.36901, 48.21634], [16.37699, 48.21182]], width: 30, id: city-wall, name: The wall of Vienna}
+    - {side: ottomans, path: [[16.36684, 48.20135], [16.37048, 48.20162], [16.37412, 48.2019]], width: 30, style: trench, id: mines, name: The Ottoman mines and siege works before the Carinthian gate}
+  units:
+    - {side: ottomans, type: ships, at: [16.39757, 48.24695], width: 2000, depth: 320, facing: 234, id: flotilla, name: 'Kasım Voivode with some 800 nassads manned by martolos (Hammer), along the Danube up to Nussdorf'}
+    - {side: ottomans, type: cavalry, at: [16.46012, 48.15241], width: 1400, depth: 400, facing: 315, id: anatolians, name: 'The Anatolian troops under Behram Pasha, down to the Schwechat'}
+    - {side: ottomans, type: infantry, at: [16.44327, 48.16372], width: 900, depth: 400, facing: 315, id: janissaries, name: 'The janissaries, 12,000 (Hammer), round Süleyman’s tent at Simmering'}
+    - {side: ottomans, type: infantry, at: [16.38868, 48.19493], width: 1200, depth: 400, facing: 320, id: grand-vizier, name: 'The grand vizier İbrahim Pasha’s camp, from St Marx along the Landstraße to the Stubentor and across to the Wienerberg'}
+    - {side: ottomans, type: infantry, at: [16.36576, 48.1886], width: 1400, depth: 400, facing: 0, id: grand-vizier, name: 'The grand vizier İbrahim Pasha’s camp, from St Marx along the Landstraße to the Stubentor and across to the Wienerberg'}
+    - {side: ottomans, type: artillery, at: [16.38059, 48.18227], width: 700, depth: 330, facing: 345, id: artillery-park, name: 'The park of guns between St Marx and the Wienerberg: 300 guns (Hammer, Merriman, Zinkeisen), almost all light pieces (Merriman)'}
+    - {side: ottomans, type: cavalry, at: [16.35498, 48.17322], width: 1200, depth: 400, facing: 20, id: bosnia-serbia, name: 'The begs of Bosnia and Serbia, on and before the Wienerberg'}
+    - {side: ottomans, type: cavalry, at: [16.34284, 48.2094], width: 1300, depth: 400, facing: 90, id: rumelians, name: 'The Rumelian troops under the beylerbey of Rumelia, before the Burgtor'}
+    - {side: ottomans, type: cavalry, at: [16.34554, 48.22659], width: 1800, depth: 400, facing: 110, id: mostar, name: 'The pasha of Mostar, before the Schottentor and out towards Döbling'}
+    - {side: habsburgs, type: infantry, at: [16.37778, 48.20759], width: 450, depth: 320, facing: 105, id: palatine, name: 'Philipp, Count Palatine, with 100 horse and fourteen companies of the Empire’s troops, at the Stubentor'}
+    - {side: habsburgs, type: infantry, at: [16.37196, 48.20425], width: 400, depth: 320, facing: 165, id: reischach, name: 'Eck von Reischach with the Lower Austrians, from the Carinthian gate to the Augustinian monastery'}
+    - {side: habsburgs, type: infantry, at: [16.36805, 48.20579], width: 320, depth: 320, facing: 230, id: holneck, name: 'Abel von Holneck with the Styrians, from the Augustinian monastery to the Burg'}
+    - {side: habsburgs, type: infantry, at: [16.36616, 48.20886], width: 320, depth: 320, facing: 237, id: leisser, name: Ulrich Leisser in the Burg}
+    - {side: habsburgs, type: infantry, at: [16.36441, 48.21176], width: 380, depth: 320, facing: 260, id: fels, name: 'Leonhard von Fels with Austrians and the burghers of Vienna, from the Burgtor to the Schottentor'}
+    - {side: habsburgs, type: infantry, at: [16.36711, 48.21447], width: 400, depth: 320, facing: 333, id: ebersdorf, name: 'Rempercht von Ebersdorf with the Spaniards, from the Schottentor to the Werder'}
+    - {side: habsburgs, type: infantry, at: [16.37331, 48.2123], width: 440, depth: 320, facing: 40, id: landenstein, name: 'Ernst von Landenstein with Bohemian foot, from the Werder to the Red Tower'}
+    - {side: habsburgs, type: infantry, at: [16.36643, 48.20036], width: 320, depth: 320, facing: 200, id: sortie, name: 'The sortie of 28 September, some 2,500 men (Hammer), out of the Carinthian gate'}
+  arrows:
+    - {side: ottomans, path: [[16.46281, 48.19945], [16.43046, 48.21755], [16.40957, 48.23654]], width: 140, id: flotilla-up, name: Kasım’s boats come up the Danube on 27 September and burn the Danube bridges}
+    - {side: habsburgs, path: [[16.3694, 48.20271], [16.36805, 48.20162], [16.36738, 48.20072]], width: 70, id: sortie-out, name: 'Some 2,500 men sally out of the Carinthian gate on 28 September'}
+    - {side: ottomans, path: [[16.36414, 48.19963], [16.36495, 48.19538], [16.36738, 48.19086]], width: 80, id: ibrahim-escape, name: 'İbrahim, riding round the walls, is nearly taken by the sortie and gets away', style: dashed}
+    - {side: habsburgs, path: [[16.36846, 48.20099], [16.3698, 48.20217], [16.37021, 48.20298]], width: 60, id: sortie-back, name: The sortie falls back into the city, style: dashed}
+    - {side: habsburgs, path: [[16.3721, 48.20343], [16.37331, 48.20235], [16.37439, 48.20135]], width: 80, id: reischach-sortie, name: 'Reischach leads 8,000 men out against the mines and siege works before the Carinthian gate, first week of October'}
+  clashes:
+    - {at: [16.36549, 48.20009], size: 160}
+markers: [vienna-the-ring-closes-suleyman, vienna-the-ring-closes-ibrahim, vienna-the-ring-closes-behram, vienna-the-ring-closes-kasim, vienna-the-ring-closes-palatine, vienna-the-ring-closes-reischach]

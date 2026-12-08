@@ -1,0 +1,7 @@
+With St Elmo taken, the Ottomans turn on the two walled peninsulas across the Grand Harbour. On Senglea, Fort St Michael guards the landward end. On [Birgu](@birgu), where the grand master [La Valette](@malta-birgu-and-senglea-la-valette) commands, Fort St Angelo holds the point, and the knights of Castile hold the post on the land front. Fort St Michael and the post of Castile are the targets of the army of [Mustafa Pasha](@malta-birgu-and-senglea-mustafa), the serdar or commander in chief.
+
+Help comes to both sides. Early in July some 600 men from Sicily under [Melchor de Robles](@malta-birgu-and-senglea-robles) slip into Birgu. On 12 July [Hasan Pasha](@malta-birgu-and-senglea-hasan), governor of Algiers and a son of Hayreddin Barbarossa, joins the siege with 25 galleys and about 4,000 fresh troops, and goes into the lines before Senglea.
+
+On 15 July comes the first great assault on Senglea. A great number of boats full of troops put off from the opposite shore and cross the harbour against the peninsula, while Hasan leads the attack on Fort St Michael from the land side. By another account three columns advance by night on the fort. Every attack is beaten off with heavy loss.
+
+Mustafa tries again on 7 August, with a double assault on Birgu and Fort St Michael at once, and once more about 20 August. Both fail. Through July and August Birgu and Senglea hold, though Birgu is left all but razed.

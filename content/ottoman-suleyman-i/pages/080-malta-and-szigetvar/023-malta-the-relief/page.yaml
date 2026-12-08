@@ -1,0 +1,38 @@
+# Written by content/ottoman-suleyman-i/.plans/malta-1565.mjs. Change it there and run it again.
+title: "The Relief and the Leaving"
+date: "6 – 13 September 1565"
+when: 1565-09-08
+zones: []
+routes: []
+sources:
+  - "Prescott, William H. History of the Reign of Philip the Second, King of Spain. Vol. II. Boston, 1856."
+  - "Tuncel, Metin, and İdris Bostan. 'Malta.' TDV İslâm Ansiklopedisi."
+  - "Mallia-Milanes, Victor. 'The Siege of Malta, 1565, Revisited.'"
+  - "Merriman, Roger Bigelow. Suleiman the Magnificent, 1520–1566. Cambridge, Mass., 1944."
+  - "Currey, E. Hamilton. Sea-Wolves of the Mediterranean. London, 1910."
+  - "Wikipedia, 'Great Siege of Malta'."
+bbox: [14.33376, 35.86308, 14.53555, 35.98521]
+emblem:
+  kind: battle-plan
+  land:
+    - {area: [[14.5208, 35.90212], [14.51962, 35.90333], [14.51805, 35.90423], [14.51625, 35.90442], [14.51107, 35.90033], [14.51601, 35.8963], [14.52103, 35.90052]]}
+    - {area: [[14.51727, 35.90781], [14.51225, 35.91075], [14.50762, 35.90826], [14.50715, 35.90288], [14.51225, 35.90448]]}
+    - {area: [[14.52668, 35.90013], [14.53021, 35.89725], [14.52683, 35.8945], [14.52331, 35.89738]]}
+  water:
+    - {area: [[14.52182, 35.90205], [14.52076, 35.90074], [14.51609, 35.89687], [14.51154, 35.8929], [14.50574, 35.8874], [14.50017, 35.88171], [14.49554, 35.87653], [14.49453, 35.87455], [14.49641, 35.87391], [14.50182, 35.87781], [14.50833, 35.88273], [14.51366, 35.88734], [14.51429, 35.88734], [14.51711, 35.88516], [14.51813, 35.88574], [14.51621, 35.88776], [14.51476, 35.88913], [14.51499, 35.89009], [14.51621, 35.89044], [14.51797, 35.88919], [14.52068, 35.88718], [14.52158, 35.88772], [14.51938, 35.88971], [14.51758, 35.89143], [14.51766, 35.89239], [14.51891, 35.89329], [14.52013, 35.89287], [14.5226, 35.89105], [14.5244, 35.88983], [14.52527, 35.89041], [14.52252, 35.8929], [14.52182, 35.89412], [14.52378, 35.89572], [14.52629, 35.89751], [14.5273, 35.8986], [14.5277, 35.89969]], id: grand-harbour, name: The Grand Harbour}
+    - {area: [[14.51899, 35.90704], [14.51707, 35.90452], [14.51182, 35.90036], [14.50774, 35.89729], [14.50276, 35.89495], [14.49751, 35.89348], [14.49507, 35.89418], [14.49311, 35.89642], [14.49429, 35.89738], [14.49743, 35.89674], [14.50064, 35.89796], [14.50511, 35.90071], [14.50927, 35.90372], [14.51295, 35.90583], [14.51515, 35.90723], [14.5164, 35.90787], [14.51829, 35.90839]], id: marsamxett, name: Marsamxett}
+    - {area: [[14.42911, 35.96802], [14.42357, 35.95807], [14.41248, 35.95083], [14.4025, 35.94722], [14.38587, 35.94586], [14.38642, 35.95174], [14.39529, 35.95807], [14.39973, 35.9644], [14.4025, 35.97074], [14.41913, 35.97345]], id: st-pauls-bay, name: St Paul’s Bay}
+  units:
+    - {side: spain, type: infantry, at: [14.39585, 35.93184], width: 1000, depth: 420, facing: 0, id: great-relief, name: 'The relief from Sicily under García de Toledo: 8,000 (Bostan, Wikipedia), 9,600 (Merriman) or 11,000 on 28 galleys (Prescott)'}
+    - {side: ottomans, type: infantry, at: [14.40583, 35.94224], width: 1000, depth: 420, facing: 180, id: ottoman-army, name: 'The Ottoman army under Mustafa Pasha, routed and driven to St Paul’s Bay'}
+    - {side: ottomans, type: ships, at: [14.41248, 35.95717], width: 1500, depth: 450, facing: 225, id: ottoman-fleet, name: The Ottoman fleet under Piyale Pasha at anchor in St Paul’s Bay; it leaves Malta on 11–13 September, rows: 2}
+  arrows:
+    - {side: spain, path: [[14.35371, 35.97164], [14.36258, 35.94903], [14.38365, 35.91736], [14.39862, 35.89203]], width: 200, id: relief-landing, name: The relief lands on the north-west coast on 6–7 September and marches inland to Mdina}
+    - {side: ottomans, path: [[14.51892, 35.88118], [14.5289, 35.89746], [14.52114, 35.90741], [14.5034, 35.90017]], width: 200, id: army-embarks, name: 'The army raises the siege on 8 September and embarks, and moves round to Marsamxett'}
+    - {side: ottomans, path: [[14.49453, 35.90108], [14.46348, 35.91013], [14.43133, 35.90922]], width: 200, id: army-inland, name: The army lands again and marches inland against the relief}
+    - {side: ottomans, path: [[14.42135, 35.91193], [14.41691, 35.92189], [14.40804, 35.93907]], width: 200, id: army-rout, name: 'Routed near Mdina, the army is driven north to St Paul’s Bay', style: dashed}
+    - {side: spain, path: [[14.39252, 35.89565], [14.3903, 35.91103], [14.39363, 35.92912]], width: 200, id: relief-pursuit, name: The relief drives the Ottomans north to St Paul’s Bay}
+  clashes:
+    - {at: [14.41691, 35.90651], size: 450}
+    - {at: [14.40084, 35.93708], size: 450}
+markers: [malta-the-relief-mdina, malta-the-relief-mellieha, malta-the-relief-toledo, malta-the-relief-mustafa, malta-the-relief-piyale, fort-st-elmo, birgu]

@@ -1,0 +1,3 @@
+- 8 Dec 2026: the session started on `ww1-west-1918-brief`; the run works on a new branch `ww1-west-1918-build`, since a cloud run never commits on the branch it started from.
+- 8 Dec 2026: `harita sources` fetched 34 Wikipedia articles and 4 references; all 27 addresses of encyclopedia.1914-1918-online.net answered with a bot check, twice. No pack carried them.
+- 8 Dec 2026: the first build, before any workflow, ends with `error: content/ww1-west-1918: no pages`: a story with a brief alone cannot be built, so the agents of `outline` start cold.

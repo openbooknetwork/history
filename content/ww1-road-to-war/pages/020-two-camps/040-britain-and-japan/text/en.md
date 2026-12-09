@@ -4,7 +4,7 @@ The Boer War of 1899 to 1902 in South Africa shows Britain that it has no friend
 
 @image entente-cordiale-1904-cartoon
 
-Two months earlier, in February 1904, with the British allied to Japan and the French to Russia, Japan strikes at the Russian fleet in Lüshun (then Port Arthur) before its declaration of war has reached Russia. The settlement of April keeps the war from setting Britain and France against each other. In the battle of Mukden in 1905 Russia loses about 60,000 soldiers and Japan about 41,000. A Russian fleet sails from Europe round Africa, and on 27 May 1905, in the Tsushima Strait, half of it is destroyed. Nikolai Nebogatov's division surrenders.
+In February 1904 Japan, the British ally, strikes at the Russian fleet in Lüshun (then Port Arthur) before its declaration of war has reached Russia. France is Russia's ally, and the settlement of April keeps the war from setting Britain and France against each other. In the battle of Mukden in 1905 Russia loses about 60,000 soldiers and Japan about 41,000. A Russian fleet sails from Europe round Africa, and on 27 May 1905, in the Tsushima Strait, the Japanese destroy half of it. After the battle the Russian rear admiral Nikolai Nebogatov surrenders his division.
 
 @image tsushima-1905-battle
 

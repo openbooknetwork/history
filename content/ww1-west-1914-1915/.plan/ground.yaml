@@ -1,0 +1,659 @@
+story: ww1-west-1914-1915
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - bas-rhin
+  - dutch-south
+  - french-lorraine-vosges
+  - haut-rhin
+  - luxembourg
+  - moselle
+  - swiss-north
+standing: []
+lines:
+  - 'n': 1
+    kind: sourced
+    claim: '010.3'
+    feature: moselle
+    from: [6.3453, 49.4554]
+    to: [6.3453, 49.4554]
+    points: 308
+    km: 518.7
+  - 'n': 2
+    kind: sourced
+    claim: '010.3'
+    feature: bas-rhin
+    from: [7.6449, 49.0363]
+    to: [7.6449, 49.0363]
+    points: 232
+    km: 386.6
+  - 'n': 3
+    kind: sourced
+    claim: '010.3'
+    feature: haut-rhin
+    from: [7.582, 48.1214]
+    to: [7.582, 48.1214]
+    points: 162
+    km: 276
+  - 'n': 4
+    kind: estimate
+    why: 'metropolitan France without Corsica and the lands overseas: a box round the map, which only cuts'
+    from: [-6, 42]
+    to: [-6, 42]
+    points: 193
+    km: 4284.2
+  - 'n': 5
+    kind: sourced
+    claim: '010.3'
+    feature: french-lorraine-vosges
+    from: [5.5, 47.4]
+    to: [5.5, 47.4]
+    points: 376
+    km: 814
+  - 'n': 6
+    kind: sourced
+    claim: '010.3'
+    feature: haut-rhin
+    from: [7.582, 48.1214]
+    to: [7.582, 48.1214]
+    points: 162
+    km: 276
+  - 'n': 7
+    kind: sourced
+    claim: '010.3'
+    feature: bas-rhin
+    from: [7.6449, 49.0363]
+    to: [7.6449, 49.0363]
+    points: 232
+    km: 386.6
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the Belgian-Prussian frontier of 1839 to 1920, from the Vaalserberg to Luxembourg: Eupen and Malmedy Prussian (010.9 has the Germans assemble there),
+      Baelen, Francorchamps, Stavelot, Vielsalm and Gouvy Belgian; no source gives the line, drawn in few points
+    from: [6.021, 50.754]
+    to: [6.025, 50.165]
+    points: 10
+    km: 67.7
+  - 'n': 9
+    kind: estimate
+    why: 'a line in the Germany of today east of the old frontier: it only closes Eupen-Malmedy, and Belgium cuts it'
+    from: [6.025, 50.165]
+    to: [6.021, 50.754]
+    points: 5
+    km: 171.1
+  - 'n': 10
+    kind: estimate
+    why: 'Germany as far east as the Harz: a line east of anything a page shows, which only cuts'
+    from: [4, 46.5]
+    to: [4, 46.5]
+    points: 129
+    km: 3014.4
+  - 'n': 11
+    kind: sourced
+    claim: '030.10'
+    feature: luxembourg
+    from: [5.7149, 49.8819]
+    to: [5.7149, 49.8819]
+    points: 192
+    km: 262.9
+  - 'n': 12
+    kind: sourced
+    claim: '050.21'
+    feature: dutch-south
+    from: [3.3494, 51.3752]
+    to: [3.3494, 51.3752]
+    points: 63
+    km: 161.2
+  - 'n': 13
+    kind: sourced
+    claim: '050.21'
+    feature: dutch-south
+    from: [3.447, 51.546]
+    to: [3.447, 51.546]
+    points: 387
+    km: 803
+  - 'n': 14
+    kind: sourced
+    claim: '050.21'
+    feature: dutch-south
+    from: [3.6867, 51.6927]
+    to: [3.6867, 51.6927]
+    points: 37
+    km: 72.4
+  - 'n': 15
+    kind: sourced
+    claim: '070.1'
+    feature: swiss-north
+    from: [6.8666, 47.3542]
+    to: [6.8666, 47.3542]
+    points: 277
+    km: 356
+  - 'n': 16
+    kind: estimate
+    why: 'southern England, from which the BEF crossed (010.10): a box that cuts the island north of the Wash'
+    from: [-6.5, 49.8]
+    to: [-6.5, 49.8]
+    points: 97
+    km: 1918.2
+  - 'n': 17
+    kind: estimate
+    why: >-
+      the French line in Upper Alsace from 26 August 1914: Thann French (010.34), the line "near Altkirch" (010.35) drawn west of it, Mulhouse given up
+      (010.35); Cernay is left outside by no claim, and no source gives the line
+    from: [6.95, 47.92]
+    to: [7.15, 47.44]
+    points: 8
+    km: 61.5
+  - 'n': 18
+    kind: estimate
+    why: 'a line in France and Switzerland west of the frontier of 1871: it only closes the corner, and the Haut-Rhin cuts it'
+    from: [7.15, 47.44]
+    to: [6.95, 47.92]
+    points: 4
+    km: 97.3
+  - 'n': 19
+    kind: estimate
+    why: >-
+      the Yser, which 060.10 names as the dyke of the flood and 070.2 as the Belgian line: no file holds the river, drawn through the places on its banks: its
+      mouth at Nieuwpoort and the open sea, which the coast cuts
+    from: [2.68, 51.2]
+    to: [2.752, 51.128]
+    points: 3
+    km: 9.5
+  - 'n': 20
+    kind: estimate
+    why: >-
+      the Yser, which 060.10 names as the dyke of the flood and 070.2 as the Belgian line: no file holds the river, drawn through the places on its banks: from
+      Nieuwpoort by Sint-Joris, Schoorbakke and Tervate to Diksmuide
+    from: [2.752, 51.128]
+    to: [2.858, 51.038]
+    points: 5
+    km: 12.5
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the Yser, which 060.10 names as the dyke of the flood and 070.2 as the Belgian line: no file holds the river, drawn through the places on its banks: from
+      Diksmuide up to the Drie Grachten, where the Ypres canal meets it
+    from: [2.858, 51.038]
+    to: [2.84, 50.968]
+    points: 4
+    km: 8
+  - 'n': 22
+    kind: estimate
+    why: >-
+      the Nieuwpoort-Diksmuide railway embankment, the west edge of the flood (060.10), with Ramskapelle on it (060.12): drawn through Ramskapelle, Pervijze and
+      Kaaskerke
+    from: [2.752, 51.128]
+    to: [2.858, 51.038]
+    points: 5
+    km: 12.9
+  - 'n': 23
+    kind: estimate
+    why: 'the Ypres canal, the Ieperlee, the Belgian line from the Yser to Boezinge (070.2): no file holds it, drawn from the Drie Grachten to Steenstraat'
+    from: [2.84, 50.968]
+    to: [2.858, 50.92]
+    points: 3
+    km: 5.5
+  - 'n': 24
+    kind: estimate
+    why: >-
+      the Ypres canal from Steenstraat by Het Sas to Boezinge, where the Belgian line ended (070.2) and the line of May 1915 met the canal (the design, after
+      080.11 and 080.39)
+    from: [2.858, 50.92]
+    to: [2.866, 50.894]
+    points: 3
+    km: 3
+  - 'n': 25
+    kind: estimate
+    why: the entrenched camp of Maubeuge, held by its French garrison from 24 August to 7 September 1914 (030.16, 030.14) (a circle of 9 km)
+    from: [3.97, 50.3609]
+    to: [3.97, 50.3609]
+    points: 25
+    km: 56.4
+  - 'n': 26
+    kind: estimate
+    why: >-
+      the edge of the German advance on 20 August 1914 in the north: the Belgian army gone back into Antwerp (010.27), Brussels and Louvain entered (010.28),
+      Malines still Belgian (030.13); drawn through the Kempen south of the fortress, by no line a source gives
+    from: [5.24, 51.45]
+    to: [4.42, 50.97]
+    points: 6
+    km: 90.5
+  - 'n': 27
+    kind: estimate
+    why: 'the edge on 20 August west and south of Brussels, down to the Sambre east of Charleroi: Brussels German (010.28); no source gives the line'
+    from: [4.42, 50.97]
+    to: [4.62, 50.47]
+    points: 6
+    km: 78.7
+  - 'n': 28
+    kind: estimate
+    why: >-
+      the edge on 20 August round the north of the forts of Namur, which the Germans had reached (010.29), and along the Meuse and the south of the province of
+      Liège, taken (010.19, 010.22); the Ardennes still Belgian. No source gives the line
+    from: [4.62, 50.47]
+    to: [6.2, 50.1]
+    points: 11
+    km: 131.5
+  - 'n': 29
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [6.2, 50.1]
+    to: [5.24, 51.45]
+    points: 5
+    km: 507.2
+  - 'n': 30
+    kind: estimate
+    why: >-
+      the edge of the German-held land in Belgium from late August 1914, "east of the Antwerp fortress and of the Scheldt and the Dendre" (the design, after the
+      corps left to watch Antwerp, 030.14, and the sortie of 25-26 August from Malines, 030.13): south of Malines, by Dendermonde, Aalst, Ninove and
+      Geraardsbergen to Ath, and on to the French frontier at Condé; Ghent and Tournai unheld. No source gives the line
+    from: [4.42, 50.97]
+    to: [3.59, 50.45]
+    points: 9
+    km: 98.6
+  - 'n': 31
+    kind: estimate
+    why: >-
+      the edge in France on 26 August 1914: Valenciennes, Le Cateau (030.22, 030.23) and Landrecies German, Maubeuge besieged (030.16), the Fifth Army gone
+      south of Givet, Philippeville and Beaumont (020.26), Rocroi, the Meuse at Mézières and Sedan, Longwy fallen (020.18); no source gives the line
+    from: [3.59, 50.45]
+    to: [6.3, 49.4]
+    points: 16
+    km: 270.4
+  - 'n': 32
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [6.3, 49.4]
+    to: [5.24, 51.45]
+    points: 5
+    km: 579.4
+  - 'n': 33
+    kind: estimate
+    why: >-
+      the west edge of the German-held land early in September 1914 north of the Oise: by Cambrai, Péronne and Noyon (the design; Kluck over the Oise at
+      Compiègne and Noyon, 030.37); Lille, Douai and Amiens unheld. No source gives the line
+    from: [3.59, 50.45]
+    to: [2.82, 49.42]
+    points: 9
+    km: 137.3
+  - 'n': 34
+    kind: estimate
+    why: >-
+      the furthest German line on the eve of the Marne, 5 September 1914: from Compiègne (030.37) by Senlis to Saint-Soupplets north of Meaux, where the Sixth
+      Army met the flank guard (040.13), over the Marne (030.40) and beyond the Grand Morin (040.2), by Esternay and the marshes of Saint-Gond, where the Ninth
+      Army stood (040.3), to Vitry and Revigny; the allies south of it from Paris to Verdun (040.3). No source gives the line
+    from: [2.82, 49.42]
+    to: [4.98, 48.83]
+    points: 13
+    km: 241.9
+  - 'n': 35
+    kind: estimate
+    why: >-
+      the German line early in September 1914 from Revigny round the north and east of Verdun, through the Woëvre to the Grand Couronné, which the French Second
+      Army held (040.9), past Lunéville, German until 12 September (040.9), and Saint-Dié to the frontier on the Vosges; no source gives the line
+    from: [4.98, 48.83]
+    to: [7.1, 48.2]
+    points: 14
+    km: 234.8
+  - 'n': 36
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [7.1, 48.2]
+    to: [5.24, 51.45]
+    points: 5
+    km: 656.2
+  - 'n': 37
+    kind: estimate
+    why: >-
+      the German line from mid-September 1914: over the Oise at Ribécourt, by Carlepont, where the French were halted (050.22), along the heights north of the
+      Aisne above Soissons and on the Chemin des Dames to Craonne (040.36, 050.3, 050.8, 050.16), north of Reims (090.10), across Champagne by Souain, Perthes
+      and Massiges, through the Argonne by Vauquois, and north and east of Verdun to Les Éparges; the line "settled where it was to remain" (040.41). The places
+      are the front of 1914-1915; no source gives its course
+    from: [2.925, 49.505]
+    to: [5.59, 49.06]
+    points: 26
+    km: 223.4
+  - 'n': 38
+    kind: estimate
+    why: >-
+      the line in the Woëvre in September 1914, before the Saint-Mihiel salient, to the frontier north of Pont-à-Mousson, which the French took back on 13
+      September (040.9); the land behind it back to the frontier. No source gives the line
+    from: [5.59, 49.06]
+    to: [6.2, 49.05]
+    points: 4
+    km: 47.1
+  - 'n': 39
+    kind: estimate
+    why: >-
+      the open west edge of the German-held land in the second half of September 1914, up the Oise by Noyon and by Saint-Quentin and Cambrai to the Scheldt (the
+      design, after the open flank between the Oise and the Dutch frontier, 050.21); Picardy, Artois, Lille and Flanders unheld. No source gives the line
+    from: [3.59, 50.45]
+    to: [2.925, 49.505]
+    points: 8
+    km: 123.6
+  - 'n': 40
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [6.2, 49.05]
+    to: [5.24, 51.45]
+    points: 5
+    km: 626.4
+  - 'n': 41
+    kind: estimate
+    why: >-
+      the Saint-Mihiel salient on the Meuse, "except near St. Mihiel" the line settled (040.41): from Les Éparges to Chauvoncourt over the river, back by
+      Apremont, Seicheprey and the Bois-le-Prêtre north of Pont-à-Mousson to the frontier. The shape is the salient of 1914-1918; no source gives it
+    from: [5.59, 49.06]
+    to: [6.2, 49.05]
+    points: 10
+    km: 78
+  - 'n': 42
+    kind: sourced
+    claim: '050.45'
+    from: [2.745, 50.39]
+    to: [2.686, 50.053]
+    points: 7
+    km: 46.2
+  - 'n': 43
+    kind: sourced
+    claim: '050.25'
+    from: [2.686, 50.053]
+    to: [2.788, 49.98]
+    points: 3
+    km: 12.1
+  - 'n': 44
+    kind: estimate
+    why: >-
+      the line from the Somme to the Oise: over the river at Frise, west of Chaulnes and of Roye, where the Germans broke off on 9 October (050.45), by Lassigny
+      to the Oise at Ribécourt, above Carlepont (050.22); the places are the front of 1914-1915 and no source gives its course
+    from: [2.788, 49.98]
+    to: [2.925, 49.505]
+    points: 7
+    km: 58.1
+  - 'n': 45
+    kind: estimate
+    why: >-
+      the edge round Antwerp about 6 October 1914: the outer forts of the south-east fallen and the Belgians behind the Nethe, with bridgeheads at Lier and
+      Duffel (050.27, 050.31); the fortress and the land to the Dutch frontier still Belgian. No source gives the line
+    from: [4.6, 51.52]
+    to: [4.1, 51.02]
+    points: 10
+    km: 82.7
+  - 'n': 46
+    kind: estimate
+    why: 'the edge in Belgium about 6 October 1914 on the Dendre, as from late August: Ghent and Tournai unheld; no source gives the line'
+    from: [4.1, 51.02]
+    to: [3.59, 50.45]
+    points: 7
+    km: 75.2
+  - 'n': 47
+    kind: estimate
+    why: >-
+      the edge from the French frontier at Condé to Souchez about 6 October 1914: Douai behind the German line (050.44) and Lens behind its line by Vimy and
+      Souchez (050.45), though Edmonds has Lens still French about 2 October; Lille and the land north of Lens unheld; no source gives the line
+    from: [3.59, 50.45]
+    to: [2.745, 50.39]
+    points: 7
+    km: 65
+  - 'n': 48
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [6.2, 49.05]
+    to: [4.6, 51.52]
+    points: 5
+    km: 662.7
+  - 'n': 49
+    kind: estimate
+    why: from the Yser at the Drie Grachten to Bixschoote, the north end of the I Corps line of 21 October (060.24); no source gives the line
+    from: [2.84, 50.968]
+    to: [2.87, 50.925]
+    points: 2
+    km: 5.2
+  - 'n': 50
+    kind: sourced
+    claim: '060.24'
+    from: [2.87, 50.925]
+    to: [2.987, 50.872]
+    points: 3
+    km: 10.2
+  - 'n': 51
+    kind: sourced
+    claim: '060.24'
+    from: [2.987, 50.872]
+    to: [2.983, 50.812]
+    points: 3
+    km: 9.6
+  - 'n': 52
+    kind: estimate
+    why: >-
+      the allied line in the second half of October 1914 south of Zandvoorde: Wytschaete and Messines held (050.52), the BEF in Armentières and stopped on the
+      Pérenchies ridge west of Lille (050.51), Lille German (050.47), short of La Bassée (050.57), and the French line by Vermelles to Souchez (050.45); no
+      source gives the line
+    from: [2.983, 50.812]
+    to: [2.745, 50.39]
+    points: 13
+    km: 55
+  - 'n': 53
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [6.2, 49.05]
+    to: [2.68, 51.2]
+    points: 5
+    km: 830.4
+  - 'n': 54
+    kind: sourced
+    claim: '080.11'
+    from: [2.858, 50.92]
+    to: [2.95, 50.903]
+    points: 2
+    km: 6.7
+  - 'n': 55
+    kind: estimate
+    why: >-
+      the front of the Ypres salient as on 22 April 1915 (080.11), which the design takes for the winter (060.47): by Gravenstafel, Broodseinde and the east of
+      Polygon Wood, Gheluvelt German, to Hill 60; no source gives the line
+    from: [2.95, 50.903]
+    to: [2.93, 50.823]
+    points: 6
+    km: 14.7
+  - 'n': 56
+    kind: estimate
+    why: the line from Hill 60 by St Eloi to the point opposite Wytschaete where the BEF front began (060.47, 070.2); no source gives the line
+    from: [2.93, 50.823]
+    to: [2.865, 50.79]
+    points: 3
+    km: 5.9
+  - 'n': 57
+    kind: estimate
+    why: >-
+      the BEF front of 21 miles at the end of November 1914 "from Givenchy, near the La Bassee canal, to a point opposite Wytschaete" (070.2, 060.47): Messines
+      and Wytschaete German, west of Messines and round Ploegsteert, east of Armentières, by Bois-Grenier, Fromelles German, Neuve Chapelle German, Festubert;
+      the course is the front of that winter, which no source gives
+    from: [2.865, 50.79]
+    to: [2.762, 50.528]
+    points: 12
+    km: 36.3
+  - 'n': 58
+    kind: estimate
+    why: >-
+      the line from Givenchy over the La Bassée canal at Cuinchy (070.14), Auchy and Loos German, by Vermelles and the Lorette spur to Souchez (050.45); no
+      source gives the line
+    from: [2.762, 50.528]
+    to: [2.745, 50.39]
+    points: 6
+    km: 16.4
+  - 'n': 59
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [6.2, 49.05]
+    to: [2.68, 51.2]
+    points: 5
+    km: 830.4
+  - 'n': 60
+    kind: estimate
+    why: >-
+      the Frezenberg line of 4 May 1915, "a semicircle of three miles' radius round Ypres" (080.39), less the slice of about a thousand yards lost between Hooge
+      and Mouse Trap Farm from 8 May (080.41), about three miles nearer Ypres in all (080.45): from the canal at Boezinge by Mouse Trap Farm and Hooge to Hill
+      60; no source gives its course
+    from: [2.866, 50.894]
+    to: [2.93, 50.823]
+    points: 7
+    km: 11.7
+  - 'n': 61
+    kind: estimate
+    why: 'a line through Germany, the Netherlands and the sea: it only closes the stage, and France and Belgium of 1914 cut it'
+    from: [6.2, 49.05]
+    to: [2.68, 51.2]
+    points: 5
+    km: 830.4
+zones:
+  germany-1914:
+    lines: [1, 2, 3, 4, 5, 8, 9, 10]
+    edge_km: 3625
+    sourced_km: 736
+    estimated_km: 860
+    other_km: 2029
+    inside: {metz: ok, strasbourg: ok, mulhouse: ok, eupen: ok, malmedy: ok, aachen: ok}
+    outside: {nancy: ok, belfort: ok, liege: ok, stavelot: ok, luxembourg: ok}
+  france-1914:
+    lines: [1, 2, 3, 5]
+    cut_by: [4]
+    edge_km: 6378
+    sourced_km: 703
+    estimated_km: 0
+    other_km: 5675
+    inside: {paris: ok, nancy: ok, belfort: ok, lille: ok, bordeaux: ok}
+    outside: {metz: ok, strasbourg: ok, mulhouse: ok}
+  belgium-1914:
+    lines: [8, 9]
+    edge_km: 1095
+    sourced_km: 0
+    estimated_km: 68
+    other_km: 1027
+    inside: {brussels: ok, liege: ok, antwerp: ok, stavelot: ok}
+    outside: {eupen: ok, malmedy: ok}
+  netherlands-1914:
+    lines: [12, 13, 14]
+    edge_km: 1978
+    sourced_km: 882
+    estimated_km: 0
+    other_km: 1096
+    inside: {middelburg: ok, maastricht: ok}
+  switzerland-1914:
+    lines: [15]
+    edge_km: 1479
+    sourced_km: 146
+    estimated_km: 0
+    other_km: 1333
+    inside: {basel: ok, porrentruy: ok}
+  great-britain-1914:
+    lines: [16]
+    edge_km: 2983
+    sourced_km: 0
+    estimated_km: 149
+    other_km: 2834
+    inside: {southampton: ok, dover: ok}
+  alsace-french-1914:
+    lines: [3, 5, 6, 17, 18]
+    cut_by: [1, 2, 4, 7]
+    edge_km: 122
+    sourced_km: 200
+    estimated_km: 60
+    other_km: 0
+    inside: {thann: ok, dannemarie: ok}
+    outside: {mulhouse: ok, altkirch: ok, cernay: ok}
+  yser-inundation:
+    lines: [20, 22]
+    edge_km: 25
+    sourced_km: 0
+    estimated_km: 25
+    other_km: 0
+    inside: {between_pervijze_and_schoorbakke: ok}
+    outside: {diksmuide: ok, ramskapelle: ok}
+  occupied-1914-08-04:
+    lines: [11]
+    edge_km: 265
+    sourced_km: 263
+    estimated_km: 0
+    other_km: 2
+    inside: {luxembourg: ok}
+    outside: {liege: ok}
+  occupied-1914-08-20:
+    lines: [1, 5, 8, 9, 11, 26, 27, 28]
+    cut_by: [2, 3, 4, 29]
+    edge_km: 732
+    sourced_km: 315
+    estimated_km: 337
+    other_km: 80
+    inside: {liege: ok, brussels: ok, louvain: ok, hasselt: ok, luxembourg: ok}
+    outside: {antwerp: ok, malines: ok, namur: ok, charleroi: ok, mons: ok, dinant: ok}
+  occupied-1914-08-26:
+    lines: [1, 5, 8, 9, 11, 25, 26, 30, 31]
+    cut_by: [2, 3, 4, 32]
+    edge_km: 830
+    sourced_km: 201
+    estimated_km: 542
+    other_km: 87
+    inside: {mons: ok, namur: ok, valenciennes: ok, le_cateau: ok, longwy: ok, brussels: ok, luxembourg: ok}
+    outside: {maubeuge: ok, lille: ok, tournai: ok, ghent: ok, antwerp: ok, cambrai: ok, verdun: ok}
+  occupied-1914-09-05:
+    lines: [1, 2, 3, 5, 8, 9, 11, 25, 26, 30, 33, 34, 35, 36]
+    cut_by: [4]
+    edge_km: 1416
+    sourced_km: 634
+    estimated_km: 909
+    other_km: 0
+    inside: {reims: ok, laon: ok, chateau_thierry: ok, luneville: ok, saint_die: ok, cambrai: ok, luxembourg: ok}
+    outside: {paris: ok, meaux: ok, nancy: ok, verdun: ok, lille: ok, amiens: ok, maubeuge: ok, epinal: ok}
+  occupied-1914-09-14:
+    lines: [1, 5, 8, 9, 11, 26, 30, 37, 38, 39]
+    cut_by: [2, 3, 4, 40]
+    edge_km: 971
+    sourced_km: 320
+    estimated_km: 619
+    other_km: 32
+    inside: {laon: ok, noyon: ok, saint_quentin: ok, maubeuge: ok, montfaucon: ok, luxembourg: ok}
+    outside: {reims: ok, soissons: ok, compiegne: ok, verdun: ok, pont_a_mousson: ok, luneville: ok, amiens: ok, lille: ok}
+  occupied-1914-10-06:
+    lines: [1, 5, 8, 9, 11, 37, 41, 42, 43, 44, 45, 46, 47]
+    cut_by: [2, 3, 4, 48]
+    edge_km: 1132
+    sourced_km: 387
+    estimated_km: 631
+    other_km: 114
+    inside: {lens: ok, douai: ok, bapaume: ok, roye: ok, saint_mihiel: ok, fort_waelhem: ok, mons: ok, luxembourg: ok}
+    outside: {arras: ok, albert: ok, lille: ok, antwerp: ok, lier: ok, ghent: ok, pont_a_mousson: ok, soissons: ok}
+  occupied-1914-10-19:
+    lines: [1, 5, 8, 9, 11, 19, 20, 21, 37, 41, 42, 43, 44, 49, 50, 51, 52]
+    cut_by: [2, 3, 4, 53]
+    edge_km: 1240
+    sourced_km: 406
+    estimated_km: 504
+    other_km: 330
+    inside: {ghent: ok, ostend: ok, antwerp: ok, lille: ok, menin: ok, la_bassee: ok, roulers: ok}
+    outside: {ypres: ok, nieuwpoort: ok, furnes: ok, messines: ok, wytschaete: ok, armentieres: ok, arras: ok}
+  occupied-1914-11-22:
+    lines: [1, 5, 8, 9, 11, 19, 20, 21, 23, 37, 41, 42, 43, 44, 54, 55, 56, 57, 58]
+    cut_by: [2, 3, 4, 59]
+    edge_km: 1246
+    sourced_km: 393
+    estimated_km: 523
+    other_km: 330
+    inside: {diksmuide: ok, messines: ok, wytschaete: ok, gheluvelt: ok, lille: ok, noyon: ok, saint_mihiel: ok, brussels: ok, langemarck: ok}
+    outside: {ypres: ok, nieuwpoort: ok, furnes: ok, armentieres: ok, bethune: ok, arras: ok, soissons: ok, reims: ok, verdun: ok, zonnebeke: ok}
+  occupied-1915-05:
+    lines: [1, 5, 8, 9, 11, 19, 20, 21, 23, 24, 37, 41, 42, 43, 44, 56, 57, 58, 60]
+    cut_by: [2, 3, 4, 61]
+    edge_km: 1239
+    sourced_km: 387
+    estimated_km: 523
+    other_km: 329
+    inside: {diksmuide: ok, messines: ok, wytschaete: ok, gheluvelt: ok, lille: ok, noyon: ok, saint_mihiel: ok, brussels: ok, zonnebeke: ok, st_julien: ok, langemarck: ok, steenstraat_east: ok}
+    outside: {ypres: ok, nieuwpoort: ok, furnes: ok, armentieres: ok, bethune: ok, arras: ok, soissons: ok, reims: ok, verdun: ok}
+totals:
+  zones: 17
+  sourced_lines: 16
+  estimated_lines: 45
+  sourced_km: 4012
+  estimated_km: 12560

@@ -35,6 +35,10 @@ const SHARED = {
   'paris-1914': { lnglat: P.paris, icon: 'landmark', color: 'france', label: 'Paris', rank: 1 },
 };
 
+// A page's `bbox` stands for map.yaml's where the map auditor moved the frame. The zones are map.yaml's alone: the
+// maps check (story/maps.py) wants a page's zones as its plan gives them, so a zone a screen shows bare goes to the
+// plan's map.yaml, not here.
+
 const pages = [
   { dir: '010-serbia-answers', id: 'serbia-answers',
     markers: {
@@ -65,20 +69,21 @@ const pages = [
         note: 'Nicholas II orders general mobilisation, 30 July 1914' },
       'belgrade-1914': 'shared',
     } },
-  { dir: '040-ultimatums', id: 'ultimatums',
+  // The legend covered Paris at map.yaml's west edge of -2: the frame opens at -6.
+  { dir: '040-ultimatums', id: 'ultimatums', bbox: [-6.0, 45.0, 32.0, 61.0],
     markers: {
       'berlin-1914': 'shared',
       'st-petersburg-1914': 'shared',
       'paris-1914': 'shared',
       'toul-1914': { lnglat: P.toul, icon: 'shield', color: 'france', label: 'Toul',
-        note: 'Secret German demand to hold it as a pledge, 31 July 1914' },
+        note: "Germany's secret orders: demand it as a pledge, 31 July 1914" },
       'verdun-1914': { lnglat: P.verdun, icon: 'shield', color: 'france', label: 'Verdun',
         note: 'A pledge Germany meant to ask of France, 31 July 1914' },
     } },
   { dir: '050-luxembourg', id: 'luxembourg',
     markers: {
       'luxembourg-1914': { lnglat: P.luxembourg, icon: 'flag', color: 'luxembourg', label: 'Luxembourg', rank: 2,
-        note: 'German troops take the bridges and country, 2 August 1914' },
+        note: 'German troops take control of the country, 2 August 1914' },
       'brussels-demand-1914': { lnglat: P.brussels, icon: 'scroll-text', color: 'belgium', label: 'Brussels',
         image: 'belgian-note-1914', note: 'German note demands passage, 7 p.m., 2 August 1914' },
       'constantinople-1914': { lnglat: P.constantinople, icon: 'scroll-text', color: 'ottoman', label: 'Istanbul',
@@ -136,7 +141,7 @@ for (const p of pages) {
   const dir = path.join(SEC, p.dir);
   fs.mkdirSync(dir, { recursive: true });
   let y = HEAD + `title: ${q(plan.title)}\ndate: ${q(plan.date)}\nwhen: ${plan.when instanceof Date ? plan.when.toISOString().slice(0, 10) : plan.when}\n` +
-    `bbox: [${m.bbox.join(', ')}]\nzones: ${list(m.zones)}\nroutes: []\nmarkers: ${list(order)}\n`;
+    `bbox: [${(p.bbox ?? m.bbox).join(', ')}]\nzones: ${list(m.zones)}\nroutes: []\nmarkers: ${list(order)}\n`;
   // A reviewer may fill the sources in page.yaml: a rerun keeps the lines already there.
   const file = path.join(dir, 'page.yaml');
   const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';

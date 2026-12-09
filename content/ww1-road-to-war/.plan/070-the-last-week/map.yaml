@@ -7,7 +7,7 @@
 # "Zones and markers from page to page" in agents/pages.md says. Its `why` gives only where it stands and its colour.
 serbia-answers:
   bbox: [13.0, 41.5, 33.0, 61.0]
-  zones: [russia-1905, austria-hungary-1908, germany-1871, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
+  zones: [russia-1878, austria-hungary-1908, germany-1871, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
   markers:
     st-petersburg-1914: { name: St Petersburg, basis: sourced, why: "about 59.94 N 30.31 E; in the russia colour. Label only." }
     belgrade-1914: { name: Belgrade, basis: sourced, why: "about 44.82 N 20.46 E; in the serbia colour. Label only." }
@@ -17,11 +17,15 @@ serbia-answers:
   unmarked:
     Krasnoye Selo: "the camp where the ministers sat before the tsar on 25 July, some 25 km from St Petersburg: the capital's marker stands for the Russian government, and an eighth place would crowd it"
     Budapest: "Giesl telephones Tisza there; the text passes through"
-    Kyiv: "a military district named in the Russian resolution, not a place the page turns on; so too Odesa, Moscow and Kazan"
+    Kyiv: "a military district named in the Russian resolution, not a place the page turns on"
+    Odesa: "as Kyiv"
+    Moscow: "as Kyiv"
+    Kazan: "as Kyiv; it lies east of the box, so nothing draws it"
+    Black Sea: "its fleet is named in the Russian resolution; the base map draws the sea, and the text names it"
 
 war-on-serbia:
   bbox: [-6.0, 41.0, 27.0, 56.5]
-  zones: [britain-1878, france-1912, alsace-lorraine-1871, germany-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, russia-1905, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
+  zones: [britain-1878, france-1912, alsace-lorraine-1871, germany-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, russia-1878, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
   markers:
     london-1914: { name: London, basis: sourced, why: "about 51.51 N 0.13 W; in the britain colour. Label only." }
     berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
@@ -37,7 +41,7 @@ war-on-serbia:
 
 russia-mobilises:
   bbox: [11.0, 42.0, 34.0, 61.0]
-  zones: [russia-1905, germany-1871, austria-hungary-1908, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
+  zones: [russia-1878, germany-1871, austria-hungary-1908, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
   markers:
     berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
     vienna-1914: { name: Vienna, basis: sourced, why: "about 48.21 N 16.37 E; in the austria-hungary colour. Label only." }
@@ -50,7 +54,7 @@ russia-mobilises:
 
 ultimatums:
   bbox: [-2.0, 45.0, 32.0, 61.0]
-  zones: [france-1912, alsace-lorraine-1871, germany-1871, britain-1878, belgium-1839, netherlands-1839, luxembourg-1867, russia-1905, austria-hungary-1908, italy-1912, serbia-1913, romania-1913, other-states-1871]
+  zones: [france-1912, alsace-lorraine-1871, germany-1871, britain-1878, belgium-1839, netherlands-1839, luxembourg-1867, russia-1878, austria-hungary-1908, italy-1912, serbia-1913, romania-1913, other-states-1871]
   markers:
     berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
     st-petersburg-1914: { name: St Petersburg, basis: sourced, why: "about 59.94 N 30.31 E; in the russia colour. Label only." }
@@ -63,7 +67,7 @@ ultimatums:
 
 luxembourg:
   bbox: [0.0, 38.0, 31.0, 54.5]
-  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, italy-1912, russia-1905, ottoman-1913, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, other-states-1871]
+  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, italy-1912, russia-1878, ottoman-1913, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, other-states-1871]
   markers:
     luxembourg-1914: { name: Luxembourg, what: "German troops take the bridges and the country, 2 August 1914", basis: sourced, rank: 2, why: "about 49.61 N 6.13 E, the city; in the luxembourg colour (070.22). It leads over Brussels where the two stand on each other." }
     brussels-demand-1914: { name: Brussels, what: "German note demands passage, 7 p.m., 2 August 1914", basis: sourced, why: "about 50.85 N 4.35 E; in the belgium colour (070.23)." }
@@ -86,6 +90,8 @@ war-on-france:
   unmarked:
     Vosges: "where Germany's declaration alleged French troops had crossed; the text reports the claim and Fay's judgement of it"
     Wesel: "with Karlsruhe and Nuremberg, the towns French airmen were alleged to have flown over; the text names them once"
+    Karlsruhe: "as Wesel"
+    Nuremberg: "as Wesel"
 
 britain-at-war:
   bbox: [-4.0, 47.5, 16.0, 55.5]
@@ -98,3 +104,4 @@ britain-at-war:
   unmarked:
     Brussels: "Belgium's appeal is a clause; Brussels is marked on the two pages before"
     Vienna: "Austria-Hungary's later declarations of 6 and 12 August are a clause"
+    Versailles: "the treaty of 1919 is named for the war-guilt article, not a place the page turns on"

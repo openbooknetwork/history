@@ -13,6 +13,19 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
   in which the armies and the plans were made.
 - **No chapter on how people lived.** The story tells how a war was made, by governments and armies.
 
+## The map
+
+- **The map's box is `extent: [-11, 29, 46, 62]`,** the brief's first one: Europe, the Mediterranean with the coast of
+  North Africa from Morocco to Egypt, Anatolia, the Levant and the Caucasus. The map design keeps to it, and so does
+  every plan. `land` and `countries` name only countries with land inside it.
+- **A place outside the box is told in the text and drawn by nothing.** Fashoda and the upper Nile, the Congo and
+  Kamerun, Persia, Afghanistan, Tibet and India, Manchuria, Port Arthur, Tsushima and Japan, South Africa, and the
+  Americas get no zone, no route and no marker. Each stands under `unmarked` in its page's plan with this reason, and
+  the page's frame stays on the capitals and the powers the page turns on. No zone reaches beyond the box: a colony
+  or a sphere of influence outside it is not drawn.
+- **A zone keeps to the detail its neighbours have.** Russia is drawn as far as the box goes, and no zone is made of
+  a coast or a land that lies outside it.
+
 ## Battles
 
 - **No phase pages.** The battles are those of the two Balkan Wars: Kumanovo, Lule Burgas and the Bregalnica, each

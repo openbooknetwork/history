@@ -25,9 +25,10 @@ the-plot:
     Doboj: "Where Jovanović handed the weapons to Ilić on 15 June; a passing station of the weapons, told in a clause."
     Drina: "A river, shown by the base map and the border; named in the text."
     Sava: "A river, shown by the base map; named in the text."
+    Vienna: "Outside the frame, which holds the way of the weapons; named as the capital of the empire the plot aims at."
 the-ultimatum:
   bbox: [14.5, 43.5, 32.0, 61.0]
-  zones: [russia-1905, austria-hungary-1908, germany-1871, serbia-1913, romania-1913, bulgaria-1913, montenegro-1913, albania-1913, other-states-1871, italy-1912]
+  zones: [russia-1878, austria-hungary-1908, germany-1871, serbia-1913, romania-1913, bulgaria-1913, montenegro-1913, albania-1913, other-states-1871, italy-1912]
   markers:
     st-petersburg-july-1914: { name: St Petersburg, what: "Poincaré visits the tsar, 20–23 July 1914", basis: sourced }
     kronstadt-july-1914: { name: Kronstadt, what: "Poincaré lands, 20 July, and sails, 23 July 1914", basis: sourced }
@@ -66,7 +67,7 @@ sarajevo-28-june:
     Miljacka: "The river, shown by the base map; named where Čabrinović jumps into it."
 the-blank-cheque:
   bbox: [11.8, 47.6, 17.8, 53.2]
-  zones: [germany-1871, austria-hungary-1908, other-states-1871, russia-1905]
+  zones: [germany-1871, austria-hungary-1908, other-states-1871, russia-1878]
   routes:
     - id: hoyos-july-1914
       family: austria-hungary
@@ -80,6 +81,8 @@ the-blank-cheque:
     potsdam: { name: Potsdam, what: "The Kaiser promises full support after lunch, 5 July 1914", basis: sourced }
   unmarked:
     Kiel: "Where the Kaiser went on 6 July to start his cruise, outside the frame; named in a clause."
+    North Sea: "The sea of the Kaiser's cruise, outside the frame; named in a clause."
+    New Palace: "The Kaiser's palace at Potsdam, where the lunch was held; the Potsdam marker stands for it."
 vienna-decides:
   bbox: [12.8, 46.9, 19.8, 48.7]
   zones: [austria-hungary-1908, germany-1871, italy-1912]
@@ -88,4 +91,5 @@ vienna-decides:
     budapest: { name: Budapest, what: "Tisza goes back after the council and holds out, July 1914", basis: sourced }
     bad-ischl: { name: Bad Ischl, what: "Franz Joseph at his summer rest, from 7 July 1914", basis: sourced }
   unmarked:
+    Berlin: "Outside the frame; marked on the page before, where the promise was given, and named here in a clause."
     Sarajevo: "Wiesner reported from there on 13 July; the place is marked on the two pages before, and this page turns on Vienna."

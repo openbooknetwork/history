@@ -1,0 +1,16 @@
+step: build
+task: read-story
+round: 1
+status: faults
+fixed:
+  texts: 3   # 030 bosnia-annexed, 040 kumanovo-and-lule-burgas, 070 britain-at-war
+  maps: 0
+sent_back:
+  texts: 2   # 060 the-blank-cheque ('Austria' outside a quotation), 070 war-on-serbia (Kragujevac then Niš)
+  maps: 0
+plan_faults:
+  - "Pages that go back in time: britain-and-japan runs to September 1905 and tangier-and-algeciras then opens in March 1905. italy-in-libya runs to October 1912 and the-balkan-league opens in March 1912. russia-gives-way ends in September 1910 and navy-scare opens with the law of March 1908. Each page is told well, but the plan's date ranges overlap, so the reader steps back at each of these turns."
+  - "the-panther-at-agadir holds the founding of the Black Hand in Belgrade, an event unconnected to Morocco, as a paragraph between Fez and Agadir. It reads as a jump. The Black Hand is needed later (spring-1914, the-plot), but a page of its own section, or the start of 040, would carry it better."
+notes:
+  - "Section 070's titles are in sentence case ('Serbia answers', 'Russia mobilises', 'Two ultimatums', 'Britain at war'); every other section uses title case. Left for the editor."
+  - "The build warns of look-alike family colours on the 010 pages (austria-hungary and italy; britain and ottoman; bulgaria and russia). These are the map design's and not a reader fault, but on a phone the 1878 Balkans are hard to tell apart."

@@ -1,0 +1,21 @@
+lnglat: [2.579, 49.896]
+name: "Battle of Hamel"
+date: "4 July 1918"
+result: "Australian and American victory; Hamel, Vaire Wood and Hamel Wood taken, and the German counter-attack of 5 July thrown out"
+source: https://en.wikipedia.org/wiki/Battle_of_Hamel
+images: [monash-1918]
+default_language: en
+families:
+  australian: { color: "#2a7f62", color_dark: "#5fbf9a" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "Australian Corps, with American companies and British tanks"
+    color: australian
+    commanders: ["John Monash"]
+    strength: "About 7,000 (Wikipedia, after Laffin) or 8,000 (Anzac Portal), with 60 British tanks"
+    casualties: "About 1,400 killed or wounded (Wikipedia, after Richardson) or about 1,380 (Anzac Portal), 176 of them American"
+  - name: "German Empire"
+    color: german
+    commanders: ["Georg von der Marwitz"]
+    strength: "About 5,600 (Wikipedia, after Laffin) or about 5,000 (Anzac Portal)"
+    casualties: "About 1,600 captured; about 2,000 killed (Wikipedia) or over 2,000 lost (Anzac Portal)"

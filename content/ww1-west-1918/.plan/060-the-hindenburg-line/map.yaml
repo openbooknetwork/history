@@ -1,0 +1,124 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. The phase pages of the St Quentin Canal are
+# drawn by the battle's own plan, battles/st-quentin-canal-1918.yaml, and their zones are the map design's.
+meuse-argonne:
+  bbox: [4.3, 48.8, 5.75, 49.55]
+  zones: [german-1918-09-28]
+  routes:
+    - id: first-army-to-the-argonne-1918
+      family: american
+      stations: [Saint-Mihiel, Verdun, the American line between the Meuse and the Argonne]
+      passage: "Battle_of_Saint-Mihiel.wiki, Battle (Pershing halts on 13 September to withdraw units); Meuse–Argonne_offensive.wiki, Prelude (Marshall moves the units after Saint-Mihiel)"
+      basis: reconstruction
+      why: "The sources give the two ends, Saint-Mihiel and the new front, and no road or day of the move; the line runs behind Verdun only to join them."
+    - id: first-army-advance-1918-09
+      family: american
+      stations: [the American line between the Meuse and the Argonne, Épinonville, Montfaucon, Charpentry]
+      passage: "Meuse–Argonne_offensive.wiki, First phase (September 26 – October 4, 1918)"
+      basis: reconstruction
+      why: "The places are the article's for 26 and 27 September: Épinonville reached and given up, Montfaucon taken on the 27th, Charpentry taken by the 35th Division. The start line is the edge of the zone german-1918-09-16; the depth, 3 to 8 km, is the article's."
+    - id: french-fourth-army-1918-09
+      family: french
+      stations: [the French line in Champagne, Somme-Py]
+      passage: "Meuse–Argonne_offensive.wiki, First phase (September 26 – October 4, 1918)"
+      basis: reconstruction
+      why: "The article gives Somme-Py and about 15 km for the French advance; the start line is the edge of the zone german-1918-09-16."
+  markers:
+    montfaucon: { name: Montfaucon, what: "Taken by the US 79th Division, 27 September 1918", basis: sourced }
+    argonne-forest: { name: Argonne Forest, what: "Western edge of the American attack, 26 Sept 1918", basis: sourced }
+    somme-py: { name: Somme-Py, what: "French attack breaks in deep, late Sept 1918", basis: sourced }
+    charpentry: { name: Charpentry, what: "Taken by the US 35th Division, 27 September 1918", basis: sourced }
+  unmarked:
+    Saint-Mihiel: "The start of the route of the move; marked in 050 as saint-mihiel, and the text only passes through it."
+    Verdun: "A station of the move's route only, marked in 050."
+    Épinonville: "A station of the advance; the text names it once in passing."
+    Baulny: "Taken with Charpentry a few km away; Charpentry marks the 35th Division's gain."
+    Hill 218: "Taken with Charpentry; no point to mark apart from it."
+    Reims: "Named only to place the French advance north-west of it."
+canal-du-nord:
+  bbox: [2.85, 50.02, 3.35, 50.32]
+  zones: [german-1918-09-28]
+  routes:
+    - id: canadian-corps-canal-du-nord-1918
+      family: canadian
+      stations: [Mœuvres, Sains-lès-Marquion, Marquion, Bourlon Wood, Fontaine-Notre-Dame]
+      passage: "Battle_of_the_Canal_du_Nord.wiki, Tactical plan and preparations and Battle"
+      basis: reconstruction
+      why: "The crossing between Mœuvres and Sains-lès-Marquion, the objectives Marquion, Bourlon Wood and the line Fontaine-Notre-Dame to Sauchy-Lestrée, and nearly 8 km on the first day are the article's; the fan beyond the crossing is drawn as one route through them."
+  markers:
+    sains-les-marquion: { name: Sains-lès-Marquion, what: "Canadians cross the dry canal south of it, 27 Sept 1918", basis: sourced }
+    marquion: { name: Marquion, what: "Canadian objective beyond the canal, 27 Sept 1918", basis: sourced }
+    bourlon-wood: { name: Bourlon Wood, what: "High ground taken by the Canadians, 27 September 1918", basis: sourced }
+  unmarked:
+    Mœuvres: "The southern end of the crossing, a station of the Canadian route."
+    Cambrai: "The goal the attack points to; it falls on 9 October, in 070, which marks it as cambrai-1918-10."
+    Fontaine-Notre-Dame: "A station of the route, the end of the objective line."
+    Sauchy-Lestrée: "Named with the objective line and the feints of XXII Corps only."
+    Palluel: "Named with the feints only."
+flanders:
+  bbox: [2.6, 50.68, 3.35, 51.1]
+  zones: [german-1918-10-02]
+  routes:
+    - id: belgian-army-flanders-1918
+      family: belgian
+      stations: [Ypres, Zonnebeke, Passchendaele, Moorslede]
+      passage: "Fifth_Battle_of_Ypres.wiki, Battle"
+      basis: reconstruction
+      why: "The article has the Belgians attack north of the Ypres-Zonnebeke road, take Zonnebeke on the 28th and stand east of Moorslede by 1 October; the ridge of Passchendaele lies between, and the line through it is inferred."
+    - id: belgian-army-houthulst-1918
+      family: belgian
+      stations: [Ypres, Poelcappelle, Houthulst Forest, Staden]
+      passage: "Fifth_Battle_of_Ypres.wiki, Battle"
+      basis: reconstruction
+      why: "Poelcappelle and Houthulst Forest on the 28th and the line through Staden by 1 October are the article's; the start at the old front north-east of Ypres is inferred."
+    - id: second-army-flanders-1918
+      family: british
+      stations: [Ypres, Zandvoorde, Becelaere, Dadizeele, Comines]
+      passage: "Fifth_Battle_of_Ypres.wiki, Battle"
+      basis: reconstruction
+      why: "Zandvoorde and Becelaere on the 28th, Dadizeele on the 29th and the Lys up to Comines by 1 October are the article's; the line between them is inferred."
+  markers:
+    ypres: { name: Ypres, what: "King Albert's army group attacks from here, 28 Sept 1918", basis: sourced }
+    passchendaele: { name: Passchendaele, what: "Ground west of it won back, 28 September 1918", basis: sourced }
+    houthulst-forest: { name: Houthulst Forest, what: "Taken by the Belgians, 28 September 1918", basis: sourced }
+    moorslede: { name: Moorslede, what: "Belgians stand east of it by 1 October 1918", basis: sourced }
+    diksmuide: { name: Diksmuide, what: "Northern end of the Belgian attack, 28 Sept 1918", basis: sourced }
+    messines: { name: Messines, what: "Retaken by the British, 28–29 September 1918", basis: sourced }
+  unmarked:
+    Zonnebeke: "A station of the Belgian route; the attack's dividing road runs to it."
+    Poelcappelle: "A station of the Belgian route."
+    Staden: "A station of the Belgian route, on the line of 1 October."
+    Zandvoorde: "A station of the British route."
+    Kortewilde: "Named among the villages of the 28th; beside Zandvoorde."
+    Kruiseecke: "Named among the villages of the 28th; beside Zandvoorde."
+    Becelaere: "A station of the British route."
+    Schaap Baillie: "Named among the Belgian gains of the 28th; beside Houthulst Forest."
+    St Yves: "Named with the southern flank only; beside Messines."
+    Wytschaete: "Named with the ridge to Hollebeke only; beside Messines."
+    Hollebeke: "Named with the ridge only."
+    Terhand: "Named among the villages of the 29th only."
+    Dadizeele: "A station of the British route."
+    Comines: "The end of the British route, on the Lys."
+st-quentin-canal:
+  bbox: [3.05, 49.82, 3.5, 50.08]
+  zones: [german-1918-09-28]
+  routes:
+    - id: us-27th-division-outposts-1918-09-27
+      family: american
+      stations: [The Knoll, Gillemont Farm, Quennemont Farm]
+      passage: "Battle_of_St_Quentin_Canal.wiki, Preliminary operation of 27 September"
+      basis: reconstruction
+      why: "The article names the three outposts the US 27th Division attacked and failed to take; the line runs along them from north to south, as the farms lie, to show the attack of 27 September and nothing beyond it."
+  markers:
+    bellicourt: { name: Bellicourt, what: "Village over the canal tunnel, in the Hindenburg Line", basis: sourced, rank: 2 }
+    riqueval: { name: Riqueval, what: "Bridge over the deep canal cutting, September 1918", basis: sourced }
+    bellenglise: { name: Bellenglise, what: "Village on the canal cutting, held by the Germans", basis: sourced }
+    beaurevoir: { name: Beaurevoir, what: "The Beaurevoir line, last line behind the canal", basis: sourced }
+  unmarked:
+    Spa: "The seat of the supreme command, about 200 km east of the canal; the frame stays on the battle's ground, and the text names Spa. Section 050 marks it as spa-1918-08 and 070 as spa-1918-10."
+    Vendhuile: "Named only to say where the tunnel starts."
+    Le Catelet: "Named only in the name of the Le Catelet-Nauroy Line."
+    Nauroy: "Marked on the first phase page, where the fighting reaches it."
+    The Knoll: "A station of the route of 27 September."
+    Gillemont Farm: "A station of the route of 27 September."
+    Quennemont Farm: "A station of the route of 27 September."
+    Salonica: "Named with the Bulgarian armistice only, far off the frame."

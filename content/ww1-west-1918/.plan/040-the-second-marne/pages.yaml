@@ -4,9 +4,11 @@
   when: 1918-07-04
   tells: >-
     East of Amiens, Monash's Australian Corps takes Hamel, Vaire Wood and Hamel Wood on a front of about 6 km, with
-    American companies beside the Australian brigades, 60 tanks, the guns and aircraft working to one plan. It was
-    planned for 90 minutes and done in 93, and the German 2nd Army's counter-attack is beaten off.
-  markers: [hamel, vaire-wood, hamel-wood, corbie, villers-bretonneux]
+    American companies beside the Australian brigades, 60 British tanks, the guns and aircraft working to one plan,
+    while a feint takes the German front line at Ville-sur-Ancre north of the Somme. It was planned for 90 minutes
+    and done in 93, and the German 2nd Army's counter-attack of the next night is thrown out.
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.18", "040.19", "040.20", "040.21"]
+  markers: [hamel, vaire-wood, hamel-wood, ville-sur-ancre, villers-bretonneux]
   battles:
     - { id: hamel-1918, phases: false }
 - id: the-eve-of-the-marne
@@ -14,11 +16,15 @@
   date: "Early July – 14 July 1918"
   when: 1918-07-05
   tells: >-
-    The supreme command means to strike again on both sides of Reims, from the salient won on the Aisne in May, and
-    then in Flanders. The German First and Third Armies face Gouraud's French Fourth Army east of Reims, the Seventh
-    Army faces the Marne west of it. The French learn the day and the hour from prisoners, and Gouraud empties his
-    front line and holds his main line kilometres behind it, beyond the reach of the German field guns.
-  markers: [reims-1918-07, marne-salient, dormans, chateau-thierry-1918-07, flanders]
+    The supreme command means to strike on both sides of Reims, from the salient won on the Aisne in May, to draw the
+    allied reserves south, and then to attack the British in Flanders. The army group of the German Crown Prince
+    attacks on a front from Château-Thierry almost to the Argonne: east of Reims, Einem's Third Army among others
+    against Gouraud's French Fourth Army, with the American 42nd Division in it; west of Reims, Boehn's Seventh Army
+    is to cross the Marne against Degoutte's French Sixth Army. Pétain moves divisions east of Château-Thierry. On
+    the evening of 14 July a French raid brings in prisoners who give the hour, and Gouraud has emptied his front
+    line and holds his main line several kilometres behind it, beyond the reach of the German field guns.
+  rests_on: ["040.22", "040.23", "040.24", "040.25", "040.26", "040.27", "040.28", "040.29", "040.31", "040.34", "040.54"]
+  markers: [reims-1918-07, dormans, chateau-thierry-1918-07, flanders]
   battles:
     - { id: second-marne-1918, phases: true }
 - id: second-marne-the-german-attack
@@ -28,8 +34,9 @@
   tells: >-
     East of Reims the German bombardment falls on an almost empty French front line, and the attack breaks on the
     main line of Gouraud's Fourth Army, with the American 42nd Division in it. West of Reims storm troops cross the
-    Marne near Dormans in boats and on bridges; the American 3rd Division, with the 38th Infantry, holds its bank.
-    British and American reinforcements come up, and the German advance stalls on 17 July.
+    Marne near Dormans in boats and on bridges; the American 3rd Division, with the 38th Infantry, holds its bank,
+    and by evening the Germans hold a bridgehead either side of Dormans. A last German effort south of the river
+    fails on 17 July, and the supreme command ends the attack.
   phase_of: second-marne-1918
   markers: []
   battles: []
@@ -38,9 +45,9 @@
   date: "18–19 July 1918"
   when: 1918-07-18
   tells: >-
-    Pétain would call the counter-attack off, and Foch overrules him. On 18 July Mangin's Tenth Army, with the Sixth
-    beside it, French and American divisions and some 350 tanks, strikes the west side of the salient towards
-    Soissons with no bombardment before it. On the 19th the attack goes on, and the Germans' road and railway into
+    On 15 July Pétain would have suspended Mangin's preparations, and Foch overruled him. On 18 July Mangin's Tenth Army, with the Sixth
+    beside it, French and American divisions and over 200 tanks on the first day, strikes the west side of the
+    salient towards Soissons with no bombardment before it, and the Germans order their troops back over the Marne. On the 19th the attack goes on, and the Germans' road and railway into
     the salient lie under the allied guns.
   phase_of: second-marne-1918
   markers: []
@@ -50,10 +57,11 @@
   date: "20 July – 6 August 1918"
   when: 1918-07-20
   tells: >-
-    The Germans order the retreat on 20 July and fall back through Fère-en-Tardenois, keeping Soissons; British and
-    Italian troops press them along the Ardre. Mangin's army attacks again on 1 August, and by 6 August the Germans
-    are on the Aisne and the Vesle, on a front some 45 km shorter. The attack in Flanders is put off and never made,
-    and on 6 August Foch is made Marshal of France.
+    The Germans begin to withdraw in the night of 19 to 20 July and fall back by stages to the Ourcq near
+    Fère-en-Tardenois, keeping Soissons; British and Italian troops press them along the Ardre. Mangin's army attacks
+    again on 1 August, Soissons falls on the 2nd, and by 6 August the Germans are on the Aisne and the Vesle, on a
+    front some 45 km shorter. The attack in Flanders is put off and never made, and on 5 August Foch is made Marshal
+    of France.
   phase_of: second-marne-1918
   markers: []
   battles: []

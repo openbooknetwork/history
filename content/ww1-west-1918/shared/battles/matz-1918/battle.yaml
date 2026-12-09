@@ -1,0 +1,21 @@
+lnglat: [2.775, 49.505]
+name: "Battle of the Matz"
+date: "9–12 June 1918"
+result: "French success: the German advance halted on 11 June and called off on 12 June"
+source: https://en.wikipedia.org/wiki/German_spring_offensive#Gneisenau
+default_language: en
+families:
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+images: [french-tanks-june-1918]
+sides:
+  - name: "Germany"
+    color: german
+    commanders: ["Erich Ludendorff"]
+    strength: "Hart: 21 divisions on a front of about 23 miles"
+    casualties: "German spring offensive (Wikipedia), no author given: about 30,000"
+  - name: "France"
+    color: french
+    commanders: ["Charles Mangin"]
+    strength: "Hart: four divisions and 150 tanks in the counter-attack of 11 June"
+    casualties: "German spring offensive (Wikipedia), no author given: about 35,000 allied"

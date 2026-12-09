@@ -1,0 +1,139 @@
+section:
+  years: "January – 20 March 1918"
+  opens: >-
+    The first section of the story. The story before it, on the Western Front in 1917, ended in December 1917 with
+    the battle of Cambrai. The Germans hold Belgium, Luxembourg and the north-east of France behind a front that has
+    held for years, from the sea at Nieuport by Ypres, Arras, Saint-Quentin and the Chemin des Dames to Verdun and
+    the Swiss border. The British hold the north of the allied line and the French the rest; the Americans have
+    begun to arrive. In the east Russia is going out of the war.
+  introduces:
+    - Erich Ludendorff
+    - the supreme command (OHL)
+    - Georg Bruchmüller
+    - Otto von Below, Georg von der Marwitz and Oskar von Hutier, and their 17th, 2nd and 18th Armies
+    - Hubert Gough and the British Fifth Army
+    - Julian Byng and the British Third Army
+    - David Lloyd George
+    - John J. Pershing and the American Expeditionary Forces (AEF)
+    - the British Expeditionary Force (BEF)
+    - storm troops
+    - the creeping barrage
+    - Brest-Litovsk
+    - Riga
+    - Arras
+    - Saint-Quentin
+    - La Fère
+    - the Flesquières salient
+    - Barisis
+    - Boulogne-sur-Mer
+  hands_on: >-
+    By 20 March three German armies stand between Arras, Saint-Quentin and La Fère, trained in a new way of
+    attacking, against the British Third and Fifth Armies; the Fifth Army's defences are unfinished. The British
+    expect the blow there, but the allies still have no single commander, and most of the Americans are training.
+    Whether the front that has held for years will break is left open: section 020 opens with Michael on 21 March.
+  left_out:
+    - event: "The allied total of 178 divisions in the West in March 1918 (010.6)"
+      why: "Herwig alone gives it, and rules.md lists 178 allied divisions among the figures the story does not tell; the page says the Germans outnumbered the allies, which Edmonds and Herwig both give (010.5)."
+    - event: "The allies had no common or general reserve in March 1918"
+      why: "No source read says so (not_found of the claims), so the page tells the lack of a single commander alone."
+    - event: "Pershing relents and sends part of his army to help the French, May 1918 (the second half of 010.21)"
+      why: "It falls in May, after this section; the page tells only his will to keep the Americans under American command."
+    - event: "Four weeks of training for the assault divisions, as the brief has it"
+      why: "No source read gives four weeks; Kitchen has the divisions withdrawn around the new year to train, and the page says so."
+pages:
+  germanys-chance:
+    account: >-
+      Why Germany attacks in the spring of 1918. Erich Ludendorff, the First Quartermaster General of the supreme
+      army headquarters, the supreme command (give OHL once here), is in fact the head of the supreme command; the
+      words "in fact" rest on the Bundestag alone (010.22). When he decided is told two ways (010.1): Edmonds has the
+      supreme command talk of a spring offensive on 11 November 1917 and Ludendorff take the decision on 21 January
+      1918; Blaxland has him decide at the meeting of 11 November 1917. Russia leaves the war by the treaty of
+      Brest-Litovsk, signed on 3 March 1918; Brest-Litovsk is named only as it moves the German command, as the brief
+      says. Divisions come west: give the three counts with their authors, since none is agreed (010.4), and never
+      48. By 21 March the Germans have about 192 divisions and three brigades in the West, of 241 in their army, and
+      outnumber the allies (010.5); give no allied total. The Americans are coming: 318,000 expected in France by May
+      and a million more by August (Edmonds alone, 010.7), but most of those who have arrived are still training,
+      with six complete divisions in the line (Baldwin alone, 010.8). So the Germans see their only chance in beating
+      the allies before the Americans arrive in strength. The east gave the army more than divisions: its
+      open-warfare tactics had proved themselves at Riga in 1917 (010.12), told in a clause here and in full on the
+      next page. The plan: strike the British around Saint-Quentin, split them from the French, then turn north-west
+      against the BEF in Flanders (010.9); the 18th Army comes from the Eastern Front for it. The map line from
+      Brest-Litovsk to Saint-Quentin is a reconstruction of that move, the railways unknown: no text speaks of it.
+    files:
+      - { file: .wikipedia/Operation_Michael.wiki, read: "Background: Strategic developments; Prelude: German plan of attack" }
+      - { file: ".wikipedia/Western_Front_(World_War_I).wiki", read: "1918 (the opening paragraphs, before German spring offensives)" }
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "German preparations: Strategy" }
+      - { file: .references/bundestag.de-dokumente-textarchiv-2018-kw43-revolutionskalender-24-261018-572638.txt, read: "26. Oktober 1918" }
+    passages: ["Edmonds, Military Operations France and Belgium 1918, vol. I, as quoted in Operation_Michael.wiki", "Herwig 1997, pp. 393–397, 400–401, as quoted in Western_Front_(World_War_I).wiki", "Blaxland, Amiens 1918, p. 25, as quoted in German_spring_offensive.wiki"]
+    disputes:
+      - { claim: "010.1", how: "the body gives both days with their authors: the decision of 21 January 1918 (Edmonds) and the meeting of 11 November 1917 (Blaxland)" }
+      - { claim: "010.4", how: "the body gives the counts with their authors: nearly 50 by mid-February (Edmonds), 33 (Herwig), 42 (Evans), or 'from 33 to nearly 50, as the accounts differ'" }
+    sources:
+      - "J. E. Edmonds, C. B. Davies and R. G. B. Maxwell-Hyslop, Military Operations France and Belgium, 1918, vol. I: The German March Offensive and its Preliminaries (1935, repr. 1995)."
+      - "Holger H. Herwig, The First World War: Germany and Austria-Hungary, 1914–1918 (1997), pp. 393–401."
+      - "Hanson Baldwin, World War I: An Outline History (1962), pp. 139–140."
+      - "Gregory Blaxland, Amiens 1918 (1968, repr. 1981), p. 25."
+      - "Deutscher Bundestag, Revolutionskalender, 26 October 1918."
+    images:
+      - { name: hindenburg-ludendorff-1918, shows: "a photograph of Hindenburg and Ludendorff together in 1918" }
+      - { name: brest-litovsk-signing, shows: "the signing of the treaty of Brest-Litovsk, March 1918", "on": marker brest-litovsk }
+  the-new-attack:
+    account: >-
+      How the supreme command means to break a front that has held for years. Storm troops, explained once here:
+      elite infantry in small groups, trained in infiltration, who pass the strong points, leave them to the infantry
+      behind, and strike at headquarters, guns and supply depots in the rear; each division gives its best and
+      fittest men to the storm units (010.11). The open-warfare tactics had proved themselves in the East, at Riga in
+      1917 (010.12). The bombardment is short and heavy, a "hurricane" in three phases: command and communications,
+      then the enemy guns, then the front-line infantry; it lasts only a few hours to keep the surprise, and the
+      infantry goes in behind a creeping barrage, explained once here (010.13, Kitchen in Operation_Michael.wiki; the
+      same three phases in German_spring_offensive.wiki stand in sentences with no footnote and are no source). The
+      method is linked to the gunner Georg Bruchmüller, who planned the bombardment at Riga; tell it as disputed
+      (010.14). The mobile divisions, 44 in Kitchen's count, are brought to full strength and withdrawn around the new
+      year to train (010.15). The plan of the ground (010.9, 010.10): the 17th Army of Otto von Below and the 2nd Army
+      of Georg von der Marwitz, of the army group of Crown Prince Rupprecht, attack either side of the Flesquières
+      salient, left by the battle of Cambrai of 1917; the 18th Army of Oskar von Hutier, of the army group of the
+      German Crown Prince, either side of Saint-Quentin, to divide the British from the French. Kitchen gives about 74
+      divisions, 6,600 guns, 3,500 mortars and 326 fighter aircraft: each figure is his alone and is "about". Stop
+      before the attack: its day, its hour and its code name "Michael" are section 020's, which gives the name once.
+    files:
+      - { file: .wikipedia/Operation_Michael.wiki, read: "Background: Tactical developments; Prelude: German plan of attack" }
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "German preparations: Changes in tactics" }
+      - { file: ".wikipedia/Western_Front_(World_War_I).wiki", read: "1918" }
+    passages: ["Kitchen, The German Offensives of 1918, as quoted in Operation_Michael.wiki", "Samuels, Command or Control?, in the note of Operation_Michael.wiki", "Zabecki, The German 1918 Offensives, as quoted in German_spring_offensive.wiki"]
+    disputes:
+      - { claim: "010.14", how: "Bruchmüller is the gunner the method is linked to, not its sole inventor: one clause says Samuels holds the tactics the work of years and his fame owed to his gift for self-publicity after the war" }
+    sources:
+      - "M. Kitchen, The German Offensives of 1918 (2001)."
+      - "M. Samuels, Command or Control? Command, Training and Tactics in the British and German Armies 1888–1918 (1995)."
+      - "David T. Zabecki, The German 1918 Offensives: A Case Study in the Operational Level of War (2006)."
+      - "Holger H. Herwig, The First World War: Germany and Austria-Hungary, 1914–1918 (1997), pp. 393–401."
+    images:
+      - { name: storm-troops-1918, shows: "German storm troops training or advancing in the spring of 1918" }
+      - { name: bruchmuller-portrait, shows: "a portrait of Georg Bruchmüller" }
+  the-allies-wait:
+    account: >-
+      The other side of the wire. The allies have no single commander and suffer from morale and manpower problems
+      (010.16; Baldwin alone). The British Third Army of Julian Byng holds from Arras to the Flesquières salient; the
+      Fifth Army of Hubert Gough holds the longest front of the BEF, down to the French at Barisis (010.17). At the
+      Boulogne Conference David Lloyd George agreed, against military advice, that the BEF take over more front from
+      the French; the line taken over barely existed, and over the winter a new British line was made in an arc
+      around Saint-Quentin (010.18). The defence in depth, forward, battle and rear zones, is unfinished in the Fifth
+      Army's sector: the rear zone exists only as markings, and the battle zone is a set of battalion redoubts that do
+      not support one another (010.19). In its weekly summary of 10 March British intelligence, from air photographs
+      and deserters, expects the German offensive in the Arras-Saint-Quentin area, and repeats it on 17 March
+      (010.20). Most of the Americans are still training, with six complete divisions in the line (010.8); General
+      John J. Pershing, commander of the AEF, is determined to keep American troops under American command (010.21).
+      The page ends on the eve of 21 March, with nothing of the attack.
+    files:
+      - { file: .wikipedia/Operation_Michael.wiki, read: "Background: Strategic developments; Prelude: British defensive preparations" }
+      - { file: ".wikipedia/Western_Front_(World_War_I).wiki", read: "1918" }
+      - { file: .wikipedia/German_spring_offensive.wiki, read: "Allied preparations: Defensive tactics" }
+      - { file: ".wikipedia/Battle_of_Château-Thierry_(1918).wiki", read: "Background" }
+    passages: ["Edmonds, Military Operations France and Belgium 1918, vol. I, as quoted in Operation_Michael.wiki", "Baldwin 1962, pp. 139–140, as quoted in Western_Front_(World_War_I).wiki", "Bonk, Château Thierry & Belleau Wood 1918, as quoted in Battle_of_Château-Thierry_(1918).wiki"]
+    sources:
+      - "J. E. Edmonds, C. B. Davies and R. G. B. Maxwell-Hyslop, Military Operations France and Belgium, 1918, vol. I: The German March Offensive and its Preliminaries (1935, repr. 1995)."
+      - "Hanson Baldwin, World War I: An Outline History (1962), pp. 139–140."
+      - "David Bonk, Château Thierry & Belleau Wood 1918: America's Baptism of Fire on the Marne (2007)."
+    images:
+      - { name: fifth-army-trench-1918, shows: "British soldiers in a trench or redoubt of the Fifth Army front, early 1918" }
+      - { name: pershing-1918, shows: "a photograph of General John J. Pershing in France, 1917 or 1918" }

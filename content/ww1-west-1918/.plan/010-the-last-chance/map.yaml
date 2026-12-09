@@ -1,0 +1,43 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+# st-quentin, arras and flesquieres-salient stand on pages of different `when`, so they take a label and no note.
+germanys-chance:
+  bbox: [-1.5, 47.0, 25.5, 57.5]
+  zones: [german-1918-03]
+  routes:
+    - id: german-divisions-east-to-west-1918
+      family: german
+      stations: [Brest-Litovsk, Saint-Quentin]
+      passage: "Edmonds in Operation_Michael.wiki, Background, Strategic developments, and Edmonds in Operation_Michael.wiki, Prelude, German plan of attack"
+      basis: reconstruction
+      why: >-
+        Edmonds has nearly 50 divisions moved from the east by mid-February, and has the 18th Army
+        transferred from the Eastern Front to attack either side of Saint-Quentin. No source names the railways or
+        the stations between, so the route joins the two ends alone, as one arrow from the Eastern Front to the
+        front chosen for the attack.
+  markers:
+    brest-litovsk: { name: Brest-Litovsk, what: "Russia leaves the war by treaty, 3 March 1918", basis: sourced }
+    riga: { name: Riga, what: "The new tactics are proved in battle here, 1917", basis: sourced }
+    st-quentin: { name: Saint-Quentin, basis: sourced }
+  unmarked:
+    Arras: "the next page marks the attack front; here Saint-Quentin stands for it"
+    Flanders: "named in the plan of the turn north-west, a region and no place"
+the-new-attack:
+  bbox: [2.3, 49.4, 3.9, 50.55]
+  zones: [german-1918-03]
+  markers:
+    arras: { name: Arras, basis: sourced }
+    st-quentin: { name: Saint-Quentin, basis: sourced }
+    la-fere: { name: La Fère, what: "South end of the front chosen for the attack", basis: sourced }
+    flesquieres-salient: { name: Flesquières salient, basis: sourced }
+  unmarked:
+    Cambrai: "named only as the battle of 1917 that left the Flesquières salient; the event of the page does not turn on the town"
+    Riga: "marked on the page before; far outside this frame"
+the-allies-wait:
+  bbox: [1.4, 49.3, 3.9, 50.9]
+  zones: [german-1918-03]
+  markers:
+    arras: { name: Arras, basis: sourced }
+    st-quentin: { name: Saint-Quentin, basis: sourced }
+    barisis: { name: Barisis, what: "Fifth Army's line meets the French here", basis: sourced }
+    flesquieres-salient: { name: Flesquières salient, basis: sourced }
+    boulogne: { name: Boulogne-sur-Mer, what: "Britain agrees to take over more French front", basis: sourced }

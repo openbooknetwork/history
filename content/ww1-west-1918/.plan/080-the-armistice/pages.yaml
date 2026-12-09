@@ -2,41 +2,71 @@
   title: "Ludendorff Goes"
   date: "26 October 1918"
   when: 1918-10-26
-  tells: Ludendorff is made to resign and Groener takes his place at the supreme command in Spa; the chancellor in Berlin now answers to parliament.
-  markers: [reichstag]
+  tells: >-
+    After Wilson's third note Ludendorff asks to go, and on the morning of 26 October the Kaiser lets him go;
+    Hindenburg stays, and General Groener takes Ludendorff's place at the supreme command on the 27th. In
+    Berlin the Reichstag makes the chancellor answer to parliament, on the 26th in one source and the 28th in
+    another.
+  rests_on: ["080.1", "080.2", "080.3", "080.4"]
+  markers: [spa-1918-10-26, reichstag-1918-10]
   battles: []
 - id: the-fleet-refuses
   title: "The Fleet Refuses"
-  date: "29 October – 6 November 1918"
+  date: "29 October – 7 November 1918"
   when: 1918-10-29
-  tells: The fleet is ordered out for a last battle and crews off Wilhelmshaven refuse, so the plan is dropped; at Kiel troops fire on a march of sailors on 3 November and at least nine die; by the 4th the port is the sailors', on the 5th red flags fly on the ships, and on the 6th Hamburg follows.
+  tells: >-
+    The admirals order the High Seas Fleet out for a last battle, and crews at anchor in the Schillig Roads off
+    Wilhelmshaven refuse to sail, so the plan is dropped and III Squadron is sent back to Kiel. At Kiel on 3 November
+    a patrol fires into a march of sailors and workers, killing seven or eight; by the evening of the 4th the port
+    is in the hands of a workers' and soldiers' council, on the 5th red flags fly on the ships, and by the 7th
+    Hamburg, Bremen and Lübeck have followed.
+  rests_on: ["080.5", "080.6", "080.7", "080.8", "080.9", "080.10", "080.11"]
   markers: [schillig-roads, wilhelmshaven, kiel, hamburg]
   battles: []
 - id: over-the-meuse
   title: "Over the Meuse"
-  date: "1 – 6 November 1918"
+  date: "1 – 7 November 1918"
   when: 1918-11-01
-  tells: The American First Army under Liggett breaks the German line in the Meuse-Argonne and drives it back over the Meuse; the French take Sedan on the 6th, and in the north the Canadians take Valenciennes.
-  markers: [buzancy, le-chesne, sedan, mont-houy]
+  tells: >-
+    On 1 November the American First Army under Liggett breaks the German line between the Meuse and the Argonne by
+    noon; Buzancy falls on the 2nd, and by the 4th the Americans hold the heights over the Meuse. The French take
+    Sedan on the 6th or 7th, and in the north the Canadians take Mont Houy and, on the 2nd, Valenciennes.
+  rests_on: ["080.12", "080.13", "080.14", "080.15", "080.16", "080.17", "080.18"]
+  markers: [buzancy, sedan, mont-houy, valenciennes-1918-11]
   battles: []
 - id: the-sambre
   title: "Across the Sambre"
   date: "4 November 1918"
   when: 1918-11-04
-  tells: British and French armies force the Sambre and its canal on a wide front toward Maubeuge and Mons, one of the last allied attacks; the New Zealanders take Le Quesnoy and the French take Guise.
-  markers: [foret-de-mormal, le-quesnoy, guise, origny-en-thierache, maubeuge]
+  tells: >-
+    The British First, Third and Fourth Armies attack on a front of about thirty miles from Le Quesnoy to the
+    Sambre: the Fourth Army forces the Sambre-Oise canal, the First Army with the Canadians pushes towards Mons, the
+    New Zealanders take the walled town of Le Quesnoy with ladders, and most of the Forest of Mormal is cleared.
+  rests_on: ["080.19", "080.20", "080.21"]
+  markers: [le-quesnoy, foret-de-mormal]
   battles: [{ id: sambre-1918, phases: false }]
 - id: the-carriage-at-compiegne
   title: "The Carriage at Compiègne"
-  date: "7 – 10 November 1918"
-  when: 1918-11-07
-  tells: Erzberger's delegation crosses the lines and on the 8th is given Foch's terms and 72 hours in a railway carriage in the forest of Compiègne; on the 9th Prince Max announces that the Kaiser has gone and hands his office to Ebert, Scheidemann proclaims a republic in Berlin, and the next day the Kaiser leaves Spa for Holland.
-  markers: [compiegne-forest, reichstag, berlin-palace, netherlands]
+  date: "6 – 10 November 1918"
+  when: 1918-11-06
+  tells: >-
+    Erzberger's delegation leaves on 6 November, crosses the lines and on the morning of the 8th reaches Foch's
+    train in the forest of Compiègne, where it is given the allied terms and 72 hours. On the 9th Prince Max
+    announces that the Kaiser has given up the throne and hands his office to Ebert, Scheidemann proclaims a
+    republic at the Reichstag and Liebknecht a socialist one at the palace; the Kaiser leaves Spa for the
+    Netherlands, on the 10th in two sources and the 11th in one, and Ebert tells Erzberger to sign.
+  rests_on: ["080.3", "080.22", "080.23", "080.24", "080.25", "080.26", "080.27", "080.28", "080.29", "080.30"]
+  markers: [compiegne-forest, spa-1918-11, reichstag-1918-11, berlin-palace]
   battles: []
 - id: the-guns-stop
   title: "The Guns Stop"
   date: "11 November 1918"
   when: 1918-11-11
-  tells: The armistice is signed at about five in the morning, the occupied lands and the left bank of the Rhine to be left and guns, aircraft and warships handed over; the guns stop at eleven, with the Canadians in Mons and American divisions across the Meuse.
-  markers: [compiegne-forest, mons, sedan, rhine]
+  tells: >-
+    The armistice is signed in the forest of Compiègne at five in the morning: Belgium, France, Luxembourg and
+    Alsace-Lorraine to be left in 15 days and the left bank of the Rhine in 31, with allied bridgeheads at Cologne, Coblenz and Mainz, and guns,
+    machine guns, aircraft and submarines handed over. The guns stop at eleven, with the Canadians through Mons and
+    American units across the Meuse since the 8th; men die up to the last hour.
+  rests_on: ["080.15", "080.23", "080.31", "080.32", "080.33", "080.34", "080.35"]
+  markers: [compiegne-1918-11-11, mons, cologne-bridgehead, coblenz-bridgehead, mainz-bridgehead]
   battles: []

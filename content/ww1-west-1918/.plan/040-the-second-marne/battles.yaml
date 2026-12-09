@@ -1,0 +1,22 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it.
+- id: hamel-1918
+  page: hamel
+  phases: false
+  name: Battle of Hamel
+  date: "4 July 1918"
+  site: Le Hamel, east of Amiens
+  sides:
+    - name: Australian Corps, with American companies and British tanks
+      family: australian
+      commanders: [John Monash]
+      strength: "Wikipedia (after Laffin): about 7,000; Anzac Portal: 8,000, with 60 tanks of the British 5th Tank Brigade"
+      casualties: "Wikipedia (after Richardson): about 1,400 killed or wounded; Anzac Portal: about 1,380, 176 of them American"
+    - name: German Empire
+      family: german
+      commanders: [Georg von der Marwitz]
+      strength: "Wikipedia (after Laffin): about 5,600; Anzac Portal: about 5,000"
+      casualties: "About 1,600 captured; Wikipedia: about 2,000 killed; Anzac Portal: over 2,000 lost"
+  outcome: Australian and American victory; Hamel, Vaire Wood and Hamel Wood taken
+- id: second-marne-1918
+  page: the-eve-of-the-marne
+  phases: true

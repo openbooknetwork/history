@@ -1,0 +1,26 @@
+lnglat: [3.29, 49.85]
+name: "Operation Michael"
+date: "21 March – 5 April 1918"
+result: "German gains of about 3,100 km² and over 75,000 British prisoners, but neither Amiens nor Arras taken and the allied armies not split"
+source: https://en.wikipedia.org/wiki/Operation_Michael
+default_language: en
+families:
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+sides:
+  - name: "German Empire"
+    color: german
+    commanders: ["Erich Ludendorff", "Otto von Below", "Georg von der Marwitz", "Oskar von Hutier"]
+    strength: "74 divisions assembled, 44 of them for Michael, with 6,600 guns and 3,500 mortars (Kitchen); 63 divisions attacking (AWM)"
+    casualties: "About 250,000 (Middlebrook), 239,800 (Zabecki) or 239,000 (Marix Evans)"
+  - name: "British Empire"
+    color: british
+    commanders: ["Douglas Haig", "Julian Byng", "Hubert Gough", "Henry Rawlinson"]
+    strength: "26 divisions (AWM); the Fifth Army 12 divisions and 3 cavalry divisions"
+    casualties: "About 177,739 (British official history; Zabecki) or about 160,000 to 5 April (Middlebrook), with over 75,000 taken prisoner"
+  - name: "France"
+    color: french
+    commanders: ["Philippe Pétain", "Ferdinand Foch"]
+    strength: "Three divisions on 22 March, twelve on 23 March and thirteen on 25/26 March (Greenhalgh)"
+    casualties: "About 80,000 (Middlebrook) or 77,000 (Zabecki)"

@@ -3,18 +3,22 @@
   date: "26 September 1918"
   when: 1918-09-26
   tells: >-
-    The first of Foch's four attacks in four days. The American First Army, moved from Saint-Mihiel to take over
-    the French line in days, attacks between the Meuse and the Argonne, and Gouraud's French Fourth Army attacks
-    beside it in Champagne. The first two days go well and Montfaucon falls; then the advance slows.
-  markers: [montfaucon, argonne-forest, somme-py, exermont]
+    The first of Foch's four attacks on four days. The American First Army, brought from Saint-Mihiel, where
+    Pershing had halted his advance on 13 September, attacks between the Meuse and the Argonne, and French armies
+    under Gouraud and Berthelot attack beside it. Montfaucon falls on the second day; then the advance slows,
+    short of supplies, and Pershing halts it on 1 October to start again on the 4th.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11", "060.12"]
+  markers: [montfaucon, argonne-forest, somme-py, charpentry]
   battles: [{ id: meuse-argonne-1918, phases: false }]
 - id: canal-du-nord
   title: "Across the Canal du Nord"
   date: "27 September 1918"
   when: 1918-09-27
   tells: >-
-    The British First and Third Armies strike towards Cambrai. The Canadians cross a dry part of the Canal du Nord
-    on a narrow front near Sains-lès-Marquion, fan out beyond it and take Bourlon Wood.
+    The British First and Third Armies strike towards Cambrai. The Canadians cross a dry stretch of the Canal du
+    Nord on a narrow front between Sains-lès-Marquion and Mœuvres, fan out beyond it and take Bourlon Wood; by
+    1 October the main defences round Cambrai are overrun.
+  rests_on: ["060.1", "060.13", "060.14", "060.15", "060.16", "060.17", "060.18", "060.19", "060.20", "060.21", "060.22", "060.55"]
   markers: [sains-les-marquion, marquion, bourlon-wood]
   battles: [{ id: canal-du-nord-1918, phases: false }]
 - id: flanders
@@ -23,20 +27,23 @@
   when: 1918-09-28
   tells: >-
     King Albert's army group of Belgians, British and French attacks from Ypres against the German Fourth Army and
-    in a day wins back the ground of Passchendaele, fought over for months in 1917. It stops on 2 October, short of
-    supplies, its roads torn up behind it.
+    in a day wins back most of the ground west of Passchendaele, given up in early 1918. It stops on 2 October,
+    short of supplies, the ground it took turned to mud, with food dropped to its men from the air.
+  rests_on: ["060.1", "060.11", "060.23", "060.24", "060.25", "060.26", "060.27", "060.28"]
   markers: [ypres, passchendaele, houthulst-forest, moorslede, diksmuide, messines]
   battles: [{ id: flanders-1918, phases: false }]
 - id: st-quentin-canal
   title: "The Hindenburg Line, and Spa"
-  date: "28–29 September 1918"
+  date: "27–29 September 1918"
   when: 1918-09-28
   tells: >-
     Rawlinson's Fourth Army faces the main Hindenburg Line along the St Quentin Canal and the tunnel at Bellicourt,
-    with the Beaurevoir line behind it; the defences, the armies and the corps, and the American attack on the
-    outposts on 27 September. At Spa, with Bulgaria asking for an armistice, Ludendorff tells Hindenburg on the
-    evening of the 28th that Germany must ask for one too; on the 29th the Kaiser and the chancellor agree, and to a
-    government that rests on parliament. The phase pages tell the battle.
+    with the Beaurevoir line behind it; the defences, the corps and the plan, the bombardment, and the failed
+    American attack on the outposts on 27 September. At Spa, with Bulgaria asking for an armistice, the supreme
+    command has spoken of a parliamentary government since the 28th; on the 29th Hindenburg and Ludendorff tell the
+    Kaiser and the chancellor that the war is lost and demand an armistice, and the leaders agree to a government
+    that rests on the Reichstag. The phase pages tell the battle.
+  rests_on: ["060.1", "060.21", "060.29", "060.30", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36", "060.37", "060.38", "060.39", "060.40", "060.52", "060.53"]
   markers: [bellicourt, bellenglise, riqueval, beaurevoir]
   battles: [{ id: st-quentin-canal-1918, phases: true }]
 - id: st-quentin-canal-the-tunnel-and-the-cutting

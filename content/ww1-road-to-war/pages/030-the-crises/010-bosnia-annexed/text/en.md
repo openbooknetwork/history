@@ -6,6 +6,6 @@ Alexander Izvolsky, the Russian foreign minister, sees his own chance. On 2 July
 
 @image buchlov-castle
 
-On 5 October Prince Ferdinand proclaims [Bulgaria](@sofia-1908) independent of the Ottoman Empire. Emperor Franz Joseph's letters to the other rulers have named 7 October for the annexation, but Aehrenthal does not wait. On 6 October he informs the Ottoman government, and in [Sarajevo](@sarajevo-1908), the Bosnian capital, the people of Bosnia and Herzegovina learn that Franz Joseph is now their sovereign. Bosnia and Herzegovina are no longer occupied land but Austria-Hungary's own. The next day Vienna announces that it is leaving the Sanjak, which stays Ottoman.
+On 5 October the ruler of [Bulgaria](@sofia-1908), Prince Ferdinand, proclaims its independence of the Ottoman Empire. Emperor Franz Joseph's letters to the other rulers have named 7 October for the annexation, but Aehrenthal does not wait. On 6 October he informs the Ottoman government, and in [Sarajevo](@sarajevo-1908), the Bosnian capital, the people of Bosnia and Herzegovina learn that Franz Joseph is now their sovereign. Bosnia and Herzegovina are no longer occupied land but Austria-Hungary's own. The next day Vienna announces that it is leaving the Sanjak, which stays Ottoman.
 
 @image annexation-1908-cover

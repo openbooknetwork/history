@@ -6,7 +6,7 @@ In [London](@london-1914) the British foreign secretary, Sir Edward Grey, has ur
 
 How honestly Berlin answers Grey is disputed. Sidney Fay holds that Germany accepts mediation by the four powers in principle, and that Russia and France hold back more than it does. For Fritz Fischer, Jagow's interest in mediation is a pretence, meant to keep Britain neutral. Vernon Bogdanor holds that the refusals weigh heavily against Berlin and Vienna.
 
-Austria-Hungary's armies will not be ready for about two weeks, yet its foreign minister, Count Leopold Berchtold, will not wait: a war declared leaves nothing to mediate. He wins Emperor Franz Joseph's consent with two arguments, that the Serbian reply is worthless and that Serbs have fired on Austro-Hungarian troops at Kovin (then Temes-Kubin) on the Danube. Late in the morning of 28 July the declaration of war goes as an uncoded telegram in French to [Niš](@nis-1914), where the Serbian government now sits.
+Austria-Hungary's armies will not be ready for about two weeks, yet its foreign minister, Count Leopold Berchtold, will not wait: a war declared leaves nothing to mediate. He wins Emperor Franz Joseph's consent with two arguments, that the Serbian reply is worthless and that Serbs have fired on Austro-Hungarian troops at Kovin (then Temes-Kubin) on the Danube. Late in the morning of 28 July the declaration of war goes as an uncoded telegram in French to [Niš](@nis-1914), a town south-east of Belgrade. Baron Giesl, the Austro-Hungarian minister who has left Belgrade, first reported the Serbian government leaving for Kragujevac, but by 26 July London has word that it is at Niš.
 
 @image declaration-on-serbia-1914
 

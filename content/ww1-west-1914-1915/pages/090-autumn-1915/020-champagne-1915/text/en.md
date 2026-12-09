@@ -1,0 +1,9 @@
+The German Third Army under Karl von Einem holds Champagne from north of Reims to [Massiges](@massiges). Six German divisions wait in two positions, a front position and a second one behind it, and most of their guns have been drawn back behind the second, where they mean to make their main stand. On 22 September the French bombardment begins.
+
+On 25 September the French Second Army under Philippe Pétain and the Fourth Army under Fernand de Langle de Cary attack on a front of about 30 km, with about twenty divisions in the first line. On and east of the road from [Souain](@souain) to [Somme-Py](@somme-py) they break through the German front position in four places, over a stretch at least 12 km wide, and take some 14,000 prisoners. Two of the breaches reach the second position. Its wire is still uncut, and there the French are stopped.
+
+@image champagne-1915-german-trench
+
+The staff of the German Third Army think of pulling the whole army back, but the decision waits for Erich von Falkenhayn, the chief of the German General Staff. He arrives at noon and will hear of no withdrawal. He sends in reserves, among them the X Corps just arrived from the East, and makes Fritz von Lossberg the army's chief of staff. From 26 to 29 September the French throw themselves at the second position and make only small breaches in it. With heavy losses and little ammunition left, Joseph Joffre, the French commander-in-chief, orders a halt at the end of the month.
+
+On 6 October the French attack once more. The centre of the Second Army takes [Tahure](@tahure), but the rest of the attack is checked. The fighting dies away during October, and by early November the offensive is over. The French have gained about 4 km and have not broken the second position. They have lost about 145,000 men, the Germans about 80,000.

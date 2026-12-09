@@ -1,0 +1,9 @@
+[Mulhouse](@mulhouse) lies in the south of Alsace, German since 1871, between [Belfort](@belfort) in France and the Rhine. Here the French make their first offensive of the war. On 6 or 7 August Louis Bonneau's VII Corps and the 8th Cavalry Division cross the frontier from Belfort and take [Altkirch](@altkirch) with the bayonet. On 8 August they march into Mulhouse unopposed, the German garrison having already withdrawn. Then Josias von Heeringen's German Seventh Army strikes back. Troops of its XIV and XV Corps come down from Strasbourg, and early on the 9th they fall on the French at [Cernay](@cernay). On 10 August the Germans retake Mulhouse, and Bonneau falls back towards Belfort.
+
+Joseph Joffre, the French Commander-in-Chief, dismisses Bonneau. The VII Corps, joined now by the 44th Division and reserve divisions, becomes a new Army of Alsace under General Paul Pau. On the German side most of the Seventh Army goes north to Lorraine, and four brigades of second-line reservists are left to face Pau.
+
+@image paul-pau
+
+Pau attacks on 14 August, the day the French offensive into Lorraine begins. [Thann](@thann) falls that evening. The Germans give up the heights west of Mulhouse and fall back into its suburbs, where the French take Dornach street by street and house by house. By the evening of 19 August, or the next morning, Mulhouse is French again, and the Germans retreat over the Rhine.
+
+Joffre orders the advance to go on, but the news from elsewhere is bad. French armies have been beaten in Lorraine and further north, and by 23 August the preparations for a new push stop. Troops are needed elsewhere, and the VII Corps leaves for the Somme. On 26 August the French give up Mulhouse a second time and fall back to a line near Altkirch, and the Army of Alsace is broken up. Twice taken and twice abandoned, the city stays German.

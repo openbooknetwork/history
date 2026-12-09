@@ -1,0 +1,1262 @@
+story: ww1-west-1917
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features: []
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: >-
+      the Allied bridgehead beyond the Yser at Nieuport: a narrow foothold in the dunes and a deeper one in the meadows to the outskirts of Lombartzyde
+      (040.42); the line between those places is inferred
+    from: [2.7, 51.19]
+    to: [2.785, 51.115]
+    points: 6
+    km: 10.3
+  - 'n': 2
+    kind: estimate
+    why: >-
+      the Yser from Nieuport past Dixmude (German) to Steenstraat, the Belgian front behind the floods (belgian-1917 basis, after 040.42); the front of winter
+      1916-17 as the standard maps draw it; no claim gives the line, and no file draws the river
+    from: [2.785, 51.115]
+    to: [2.862, 50.922]
+    points: 9
+    km: 23.5
+  - 'n': 3
+    kind: estimate
+    why: >-
+      the Ypres salient: Steenstraat, Boesinghe and the canal, Wieltje, Hooge, Sanctuary Wood and Mount Sorrel, Hill 60 and St Eloi (belgian-1917); the front of
+      winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [2.862, 50.922]
+    to: [2.892, 50.808]
+    points: 11
+    km: 18
+  - 'n': 4
+    kind: estimate
+    why: >-
+      the British front under the Messines ridge, from St Eloi past Wytschaete and Messines (German) to St Yves (040.11 gives the front of attack from St Yves
+      to Mount Sorrel); the front of winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [2.892, 50.808]
+    to: [2.925, 50.716]
+    points: 9
+    km: 12.7
+  - 'n': 5
+    kind: estimate
+    why: >-
+      the front from the Lys past Armentières (British), Fromelles, Neuve Chapelle, Givenchy and Loos to Lens (German); the front of winter 1916-17 as the
+      standard maps draw it; no claim gives the line
+    from: [2.925, 50.716]
+    to: [2.748, 50.41]
+    points: 15
+    km: 41.7
+  - 'n': 6
+    kind: estimate
+    why: >-
+      the front along the western foot of Vimy Ridge (German, 020.16) and east of Arras: Souchez, Neuville-Saint-Vaast and Roclincourt Allied; the front of
+      winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [2.748, 50.41]
+    to: [2.7, 50.21]
+    points: 12
+    km: 26.6
+  - 'n': 7
+    kind: estimate
+    why: >-
+      the front of the Somme battlefield after the battles of 1916: Monchy-au-Bois, Gommecourt and Serre German, Beaumont-Hamel, Le Sars and Gueudecourt
+      British, Le Transloy and Péronne German, Bouchavesnes French (010.17 has Serre, Miraumont and Warlencourt German until February); the front of winter
+      1916-17 as the standard maps draw it; no claim gives the line
+    from: [2.7, 50.21]
+    to: [2.905, 49.912]
+    points: 15
+    km: 48
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the front round the Noyon salient: Barleux, Chaulnes, Roye and Lassigny German, Lihons and Ribécourt French, across the Oise to the plateau north of
+      Soissons (010.23 has the retreat deepest near Roye, 010.28 Nesle 9.5 miles behind the old line); the front of winter 1916-17 as the standard maps draw it;
+      no claim gives the line
+    from: [2.905, 49.912]
+    to: [3.41, 49.405]
+    points: 18
+    km: 90.8
+  - 'n': 9
+    kind: estimate
+    why: >-
+      the front on the Aisne: the plateau north of Soissons German with the heights at Crouy (010.29), Missy French and Condé German, then the French bridgehead
+      on the north bank from Fort Condé to Berry-au-Bac (020.27) under the Chemin des Dames, Craonne German; the front of winter 1916-17 as the standard maps
+      draw it; no claim gives the line
+    from: [3.41, 49.405]
+    to: [3.905, 49.405]
+    points: 16
+    km: 38.5
+  - 'n': 10
+    kind: estimate
+    why: >-
+      the front round Reims: Sapigneul and Loivre French, Courcy and Brimont German (020.27, 020.33), Fort de la Pompelle French, Nogent-l'Abbesse German; the
+      front of winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [3.905, 49.405]
+    to: [4.115, 49.222]
+    points: 8
+    km: 26.6
+  - 'n': 11
+    kind: estimate
+    why: >-
+      the front in Champagne: south of the Moronvilliers hills (German, 020.40) and Aubérive, north of Souain, by Tahure and the Main de Massiges to the
+      Argonne; the front of winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [4.115, 49.222]
+    to: [4.95, 49.205]
+    points: 13
+    km: 62
+  - 'n': 12
+    kind: estimate
+    why: >-
+      the front from the Argonne by Vauquois and Avocourt round Verdun: Hill 304 and Mort-Homme German on the left bank (050.25), Champneuville, the Côte du
+      Talou and Samogneux German on the right bank (050.25), Louvemont and Bezonvaux French after December 1916, Vaux French and Damloup German; the front of
+      winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [4.95, 49.205]
+    to: [5.5, 49.18]
+    points: 14
+    km: 47.3
+  - 'n': 13
+    kind: estimate
+    why: >-
+      the front round the Saint-Mihiel salient: Les Éparges, the Calonne trench, Saint-Mihiel and Chauvoncourt German, Apremont German, Seicheprey and Flirey
+      French, to the Moselle at Pont-à-Mousson (French); the front of winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [5.5, 49.18]
+    to: [6.07, 48.925]
+    points: 14
+    km: 77.3
+  - 'n': 14
+    kind: estimate
+    why: >-
+      the front in Lorraine and the Vosges, near the frontier of 1871: Nomeny, the Seille, Arracourt, Badonviller and the Ban-de-Sapt, then the crest of the
+      Vosges, the Linge and the Hartmannswillerkopf; Thann and Masevaux French (the corner of Upper Alsace that France held, map-design.yaml), Cernay and
+      Altkirch German, to the Swiss frontier by Pfetterhouse; the front of winter 1916-17 as the standard maps draw it; no claim gives the line
+    from: [6.07, 48.925]
+    to: [7.165, 47.497]
+    points: 21
+    km: 201.6
+  - 'n': 15
+    kind: estimate
+    why: 'a line through Switzerland, Austria and Bohemia, which are no land of this zone: the countries'' outlines give the Empire''s frontier there'
+    from: [7.165, 47.497]
+    to: [18.33, 49.93]
+    points: 8
+    km: 1038.2
+  - 'n': 16
+    kind: estimate
+    why: >-
+      the frontier of 1914 between Prussian Upper Silesia and Austria, along the Olza and the Vistula to the Three Emperors' Corner at Myslowitz (the German
+      Empire in its borders of 1914, map-design.yaml); no claim gives it, drawn from the frontier as the standard maps draw it
+    from: [18.33, 49.93]
+    to: [19.18, 50.24]
+    points: 5
+    km: 80.3
+  - 'n': 17
+    kind: estimate
+    why: >-
+      the frontier of 1914 with the Russian Empire, from the Three Emperors' Corner to the Baltic at Nimmersatt: Kalisz, Mława, Grajewo and Tauroggen Russian,
+      Ostrowo, Thorn, Soldau, Lyck and Memel German (map-design.yaml); no claim gives it, drawn from the frontier as the standard maps draw it
+    from: [19.18, 50.24]
+    to: [21.07, 55.87]
+    points: 49
+    km: 947.4
+  - 'n': 18
+    kind: estimate
+    why: 'the open sea round the Empire''s coasts and the North Sea to Nieuport: the coast cuts it'
+    from: [21.07, 55.87]
+    to: [2.7, 51.19]
+    points: 9
+    km: 1510.2
+  - 'n': 19
+    kind: estimate
+    why: >-
+      the frontier of 1914 with Denmark along the Königsau, Ribe and Kolding Danish (the German Empire in its borders of 1914, map-design.yaml); no claim gives
+      it, drawn from the frontier as the standard maps draw it
+    from: [8.05, 55.33]
+    to: [9.7, 55.45]
+    points: 7
+    km: 111
+  - 'n': 20
+    kind: estimate
+    why: 'the Little Belt and the sea south of Fyn, then the frontier of today: it only closes North Schleswig'
+    from: [9.7, 55.45]
+    to: [8.05, 55.33]
+    points: 7
+    km: 296.5
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the R.I line from Essarts to Le Transloy (010.16), with Serre, Miraumont and Warlencourt given up (010.17) and Loupart Wood still held until 11 March
+      (010.18, not drawn: map-design.yaml); the line between those places is inferred
+    from: [2.63, 50.14]
+    to: [2.875, 50.038]
+    points: 9
+    km: 23.5
+  - 'n': 22
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.875, 50.038]
+    to: [2.63, 50.14]
+    points: 5
+    km: 26.6
+  - 'n': 23
+    kind: estimate
+    why: >-
+      the German outposts in front of the Siegfried position on 20 March: Croisilles, Ecoust, Noreuil, Épehy and Savy still German (010.31), the positions west
+      of Saint-Quentin too (010.33); Bapaume, Péronne, Nesle, Ham, Noyon and Lassigny behind the Allied line (010.28); the Siegfried position from
+      Neuville-Vitasse past Saint-Quentin and La Fère to the Aisne east of Soissons (010.8) and the heights at Crouy given up (010.29); the line between the
+      outposts is inferred
+    from: [2.785, 50.268]
+    to: [3.335, 49.665]
+    points: 22
+    km: 82.6
+  - 'n': 24
+    kind: estimate
+    why: >-
+      the Siegfried position from La Fère by the forest of Saint-Gobain, Coucy and Vauxaillon to Laffaux and down to the Aisne east of Soissons (010.8; 010.36
+      has the French at the outskirts of Laffaux on 1 April); the line between those places is inferred
+    from: [3.335, 49.665]
+    to: [3.44, 49.385]
+    points: 9
+    km: 34.8
+  - 'n': 25
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.44, 49.385]
+    to: [2.785, 50.268]
+    points: 13
+    km: 150.4
+  - 'n': 26
+    kind: estimate
+    why: >-
+      the front just in front of the Siegfried position (010.8) once the outposts were taken: Croisilles, Ecoust and Noreuil on 2 April, Épehy by 1 April, Savy
+      in early April (010.31), the German positions west of Saint-Quentin by 4 April (010.33); Neuville-Vitasse, Bullecourt, Quéant, Havrincourt, Bellicourt and
+      Saint-Quentin German; the line is inferred
+    from: [2.8, 50.245]
+    to: [3.3, 49.66]
+    points: 35
+    km: 87.9
+  - 'n': 27
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.3, 49.66]
+    to: [2.8, 50.245]
+    points: 6
+    km: 76.6
+  - 'n': 28
+    kind: estimate
+    why: >-
+      the front on the evening of 9 April: most of Vimy Ridge Canadian without the Pimple and Hill 145 (020.16), the Third Army some kilometres forward astride
+      the Scarpe (020.14, 020.15), with Fampoux and Neuville-Vitasse, which no claim names, drawn behind it; no claim gives the line, which is inferred from the
+      depth
+    from: [2.74, 50.388]
+    to: [2.815, 50.225]
+    points: 15
+    km: 24.9
+  - 'n': 29
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.815, 50.225]
+    to: [2.74, 50.388]
+    points: 4
+    km: 20.4
+  - 'n': 30
+    kind: estimate
+    why: >-
+      the front from 14 April: all of Vimy Ridge with Thélus, Hill 145 and the Pimple (020.16, 020.17), Monchy-le-Preux a marker of the section, Héninel,
+      Wancourt and 2,000 yards of the Hindenburg Line south of the Cojeul (020.25), Bullecourt German; the break-in about 6 km deep (020.15); the line between
+      those places is inferred
+    from: [2.735, 50.398]
+    to: [2.87, 50.2]
+    points: 15
+    km: 30.9
+  - 'n': 31
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.87, 50.2]
+    to: [2.735, 50.398]
+    points: 5
+    km: 28.8
+  - 'n': 32
+    kind: estimate
+    why: >-
+      the front from 17 May: Arleux (020.47, 020.48) and Gavrelle (020.45) British, Fresnoy German (020.49: no claim says how long it was held), Roeux German
+      (020.45, 020.48), the line through Guémappe (020.45), Bullecourt village and the foothold in the Hindenburg Line towards Riencourt British (020.50,
+      020.51); the line between those places is inferred
+    from: [2.8, 50.38]
+    to: [2.93, 50.172]
+    points: 15
+    km: 33.5
+  - 'n': 33
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.93, 50.172]
+    to: [2.8, 50.38]
+    points: 4
+    km: 27.7
+  - 'n': 34
+    kind: estimate
+    why: >-
+      the front on the evening of 16 April: the foremost German line taken along the slope of the Chemin des Dames (020.32), half a mile by the Sixth Army
+      (020.34; the few hundred yards near Laffaux are too little to draw, and Condé stays German until 17 April, 020.38), the 153rd Division to the Chemin des
+      Dames south of Courtecon (020.34), stopped near Braye, Vauclerc and Craonne (020.32), and north of Berry-au-Bac the second position between the Aisne and
+      the Miette (020.33); the line is inferred from those depths
+    from: [3.485, 49.395]
+    to: [3.945, 49.368]
+    points: 17
+    km: 44.7
+  - 'n': 35
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.945, 49.368]
+    to: [3.485, 49.395]
+    points: 5
+    km: 34.2
+  - 'n': 36
+    kind: estimate
+    why: Courcy, taken by the Russian 1st Brigade on 16 April (020.33); the line round it is inferred
+    from: [3.982, 49.33]
+    to: [4.002, 49.304]
+    points: 4
+    km: 4.6
+  - 'n': 37
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [4.002, 49.304]
+    to: [3.982, 49.33]
+    points: 3
+    km: 4.1
+  - 'n': 38
+    kind: estimate
+    why: the front west of Laffaux on the German withdrawal of 17 April, from the old line to Laffaux; inferred
+    from: [3.41, 49.442]
+    to: [3.44, 49.452]
+    points: 2
+    km: 2.4
+  - 'n': 39
+    kind: sourced
+    claim: '020.38'
+    from: [3.44, 49.452]
+    to: [3.613, 49.452]
+    points: 2
+    km: 12.5
+  - 'n': 40
+    kind: estimate
+    why: the front east of Courtecon, from the Siegfried position back to the line of 16 April; inferred
+    from: [3.613, 49.452]
+    to: [3.64, 49.437]
+    points: 2
+    km: 2.6
+  - 'n': 41
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.64, 49.437]
+    to: [3.41, 49.442]
+    points: 7
+    km: 27.8
+  - 'n': 42
+    kind: estimate
+    why: 'the Moronvilliers hills taken on 17 April: Mont Cornillet, Mont Blond and Mont sans Nom (020.40); the line beyond their crests is inferred'
+    from: [4.29, 49.185]
+    to: [4.41, 49.185]
+    points: 7
+    km: 14.2
+  - 'n': 43
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [4.41, 49.185]
+    to: [4.29, 49.185]
+    points: 3
+    km: 9.3
+  - 'n': 44
+    kind: estimate
+    why: Laffaux Mill and Moisy Farm, taken on 5 May (020.54); the line round them is inferred
+    from: [3.405, 49.448]
+    to: [3.47, 49.448]
+    points: 5
+    km: 7.3
+  - 'n': 45
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.47, 49.448]
+    to: [3.405, 49.448]
+    points: 3
+    km: 5.5
+  - 'n': 46
+    kind: estimate
+    why: >-
+      Craonne, the edge of the Californie plateau and Vauclair, taken on 4 and 5 May (020.54); the Germans keep the middle of the ridge and the Ailette; the
+      line is inferred
+    from: [3.7, 49.44]
+    to: [3.82, 49.435]
+    points: 6
+    km: 10.7
+  - 'n': 47
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.82, 49.435]
+    to: [3.7, 49.44]
+    points: 3
+    km: 9.1
+  - 'n': 48
+    kind: estimate
+    why: >-
+      the crest of the Messines ridge from Mount Sorrel to St Yves (040.11), with Messines and Wytschaete (040.19), taken by 5 a.m. on 7 June, posts on the
+      eastern slope (040.22); the line on the slope is inferred
+    from: [2.945, 50.831]
+    to: [2.903, 50.734]
+    points: 10
+    km: 13.1
+  - 'n': 49
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.903, 50.734]
+    to: [2.945, 50.831]
+    points: 4
+    km: 18
+  - 'n': 50
+    kind: estimate
+    why: >-
+      the front of 14 June from Mount Sorrel to the German line at Klein Zillebeke, the Oosttaverne line and the Blauwepoortbeek in British hands (040.25,
+      040.27, 040.29); inferred, west of Klein Zillebeke, which stays German (040.28), and west of Hollebeke, which IX and X Corps take only on 31 July (050.12)
+    from: [2.945, 50.831]
+    to: [2.936, 50.803]
+    points: 3
+    km: 3.3
+  - 'n': 51
+    kind: sourced
+    claim: '040.28'
+    from: [2.936, 50.803]
+    to: [2.962, 50.757]
+    points: 3
+    km: 5.8
+  - 'n': 52
+    kind: estimate
+    why: >-
+      from Bas Warneton round La Basse Ville to Deulemont: La Basse Ville, a southern outlier of Warneton, stays German until the New Zealanders take it on 31
+      July, their attacks of June having failed (050.12; Bean, RCDIG1069507); the line round it is inferred
+    from: [2.962, 50.757]
+    to: [2.951, 50.733]
+    points: 4
+    km: 5.6
+  - 'n': 53
+    kind: estimate
+    why: 'from Deulemont along the Lys to the old front at Le Touquet: the French bank of the Lys stays as it was (map-design.yaml); inferred'
+    from: [2.951, 50.733]
+    to: [2.912, 50.726]
+    points: 4
+    km: 3.6
+  - 'n': 54
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.912, 50.726]
+    to: [2.945, 50.831]
+    points: 4
+    km: 19.5
+  - 'n': 55
+    kind: estimate
+    why: >-
+      the bridgehead in the dunes beyond the Yser at Nieuport, taken by the German 3rd Marine Division on 10 July between Lombartzyde and the sea (040.42,
+      040.43); the meadows towards Lombartzyde stay Allied; the line along the river is inferred
+    from: [2.69, 51.18]
+    to: [2.758, 51.149]
+    points: 5
+    km: 6.9
+  - 'n': 56
+    kind: estimate
+    why: 'a line on the German side of the front: it only closes the ground the Germans took'
+    from: [2.758, 51.149]
+    to: [2.69, 51.18]
+    points: 4
+    km: 9.9
+  - 'n': 57
+    kind: estimate
+    why: >-
+      the front of 2 August in the north: Bixschoote taken by the French (050.9), Pilckem ridge and the Steenbeek reached (050.9), St Julien retaken by the
+      Germans and the British dug in along the Steenbeek (050.10), Westhoek reached and the plateau held, Bellewaarde ridge and Stirling Castle taken (050.11,
+      050.38); no file draws the Steenbeek, so the line is inferred
+    from: [2.85, 50.925]
+    to: [2.945, 50.83]
+    points: 12
+    km: 18.2
+  - 'n': 58
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.945, 50.83]
+    to: [2.85, 50.925]
+    points: 4
+    km: 12.7
+  - 'n': 59
+    kind: estimate
+    why: 'the front of 2 August in the south: Klein Zillebeke, Hollebeke and La Basse Ville taken and posts near Gapaard (050.12); the line is inferred'
+    from: [2.945, 50.831]
+    to: [2.94, 50.73]
+    points: 7
+    km: 12.1
+  - 'n': 60
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.94, 50.73]
+    to: [2.945, 50.831]
+    points: 4
+    km: 15
+  - 'n': 61
+    kind: estimate
+    why: >-
+      the front of 16 August in the north: the French past Drie Grachten to the south bank of the Broombeek, Langemarck and the Wilhelmstellung north of the
+      Ypres-Staden railway taken (050.17, 050.40), the north end of St Julien held (050.18); no file draws the Broombeek, so the line is inferred
+    from: [2.825, 50.96]
+    to: [2.945, 50.868]
+    points: 9
+    km: 15.8
+  - 'n': 62
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.945, 50.868]
+    to: [2.825, 50.96]
+    points: 4
+    km: 13.9
+  - 'n': 63
+    kind: estimate
+    why: Hill 70 on the north side of Lens, taken by the Canadians on 15 August, Lens itself German (050.27, 050.31); the line is inferred
+    from: [2.795, 50.458]
+    to: [2.8, 50.435]
+    points: 5
+    km: 6.6
+  - 'n': 64
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.8, 50.435]
+    to: [2.795, 50.458]
+    points: 3
+    km: 3.6
+  - 'n': 65
+    kind: estimate
+    why: >-
+      the front of 26 August at Verdun: Mort-Homme and Hill 304 on the left bank, Bois Talou, Champneuville, Côte 344 and Samogneux on the right bank, to the
+      outskirts of Beaumont (050.25), on a front of about 18 km (050.42); the line is inferred
+    from: [5.12, 49.2]
+    to: [5.4, 49.252]
+    points: 11
+    km: 25.5
+  - 'n': 66
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [5.4, 49.252]
+    to: [5.12, 49.2]
+    points: 3
+    km: 22.4
+  - 'n': 67
+    kind: estimate
+    why: >-
+      the front of 20 September: the near edge of the Gheluvelt plateau astride the Menin Road, without part of Tower Hamlets spur (060.7), the main ridge to
+      the west edge of Polygon Wood and the Anzac spur to Garter Point, the Zonnebeke spur, the Gravenstafel and Poelcappelle spurs (060.8), steps of no more
+      than about 1,500 yards (060.4); the line is inferred
+    from: [2.955, 50.81]
+    to: [2.925, 50.915]
+    points: 10
+    km: 14.8
+  - 'n': 68
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.925, 50.915]
+    to: [2.955, 50.81]
+    points: 4
+    km: 11.9
+  - 'n': 69
+    kind: estimate
+    why: >-
+      the front of 26 September: Tower Hamlets passed, the rest of Polygon Wood, the Butte and part of Flandern I, the Tokio spur to the edge of Zonnebeke, the
+      western slope of Hill 40 (060.13); the line is inferred
+    from: [2.97, 50.82]
+    to: [2.965, 50.878]
+    points: 8
+    km: 9.9
+  - 'n': 70
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.965, 50.878]
+    to: [2.97, 50.82]
+    points: 3
+    km: 6.5
+  - 'n': 71
+    kind: estimate
+    why: >-
+      the front of 4 October: the whole Gheluvelt plateau and the Broodseinde ridge taken but a dent at Daisy Wood, Passchendaele and the Bellevue spur German,
+      Poelcappelle entered (060.17); the line is inferred
+    from: [2.99, 50.82]
+    to: [2.93, 50.918]
+    points: 11
+    km: 17.2
+  - 'n': 72
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.93, 50.918]
+    to: [2.99, 50.82]
+    points: 4
+    km: 11.8
+  - 'n': 73
+    kind: estimate
+    why: >-
+      the front of 9 October in the north: the British left and the French gain ground towards Houthulst Forest (060.27); the main attacks are thrown back to
+      their start (060.25, 060.29); the line is inferred
+    from: [2.86, 50.955]
+    to: [2.935, 50.915]
+    points: 6
+    km: 10
+  - 'n': 74
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.935, 50.915]
+    to: [2.86, 50.955]
+    points: 3
+    km: 6.9
+  - 'n': 75
+    kind: estimate
+    why: >-
+      the front of 30 October: the Bellevue spur and Wolf Copse (070.23), Decline Copse by the Roulers railway (070.23), Crest Farm, Source, Vapour and Furst
+      Farms and the Meetcheele crossroads (070.24), the village German; the line is inferred
+    from: [3.02, 50.875]
+    to: [2.975, 50.895]
+    points: 10
+    km: 9
+  - 'n': 76
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.975, 50.895]
+    to: [3.02, 50.875]
+    points: 3
+    km: 3.9
+  - 'n': 77
+    kind: estimate
+    why: >-
+      the front of 10 November: Passchendaele, Mosselmarkt and Goudberg (070.26), the crossroads and Venture Farm on the Westrozebeke road without Hill 52
+      (070.27), short of Westrozebeke (070.32); the line is inferred
+    from: [3.025, 50.885]
+    to: [2.98, 50.91]
+    points: 8
+    km: 8.1
+  - 'n': 78
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [2.98, 50.91]
+    to: [3.025, 50.885]
+    points: 3
+    km: 4.2
+  - 'n': 79
+    kind: estimate
+    why: >-
+      the Ailette, to whose north bank the Germans left the Chemin des Dames in the night of 1/2 November (070.10), after losing Fort de la Malmaison (070.7),
+      Allemant, Vaudesson, Chavignon and Pinon (070.8); no file draws the river, so the line is inferred
+    from: [3.395, 49.46]
+    to: [3.8, 49.44]
+    points: 13
+    km: 35.6
+  - 'n': 80
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.8, 49.44]
+    to: [3.395, 49.46]
+    points: 4
+    km: 30.7
+  - 'n': 81
+    kind: estimate
+    why: >-
+      the front on the evening of 20 November in the west: Havrincourt, Graincourt and the Bapaume-Cambrai road before Bourlon Wood (080.46), Flesquières held
+      at the first objective (080.11), Ribécourt taken (080.47), between the Canal du Nord and the St Quentin canal (080.1); the line is inferred, the break-in
+      several kilometres deep (080.10)
+    from: [3.045, 50.12]
+    to: [3.17, 50.13]
+    points: 12
+    km: 18.9
+  - 'n': 82
+    kind: estimate
+    why: >-
+      the front on the evening of 20 November in the east: Marcoing (080.47), Masnières entered at midday (080.47), Lateau Wood (080.46), to the St Quentin
+      canal at Banteux (080.1); the line is inferred
+    from: [3.17, 50.13]
+    to: [3.168, 50.064]
+    points: 7
+    km: 12.9
+  - 'n': 83
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.168, 50.064]
+    to: [3.045, 50.12]
+    points: 3
+    km: 11.1
+  - 'n': 84
+    kind: estimate
+    why: >-
+      the front of 28 November: Flesquières left by the Germans in the night of 20/21 November (080.16), the salient into Bourlon Wood to the crest of the ridge
+      with Bourlon village and the northern tip of the wood German (080.20), Fontaine retaken by the Germans (080.18), Moeuvres German; a salient some nine
+      miles wide and four deep (080.49); the line is inferred
+    from: [3.045, 50.12]
+    to: [3.17, 50.13]
+    points: 10
+    km: 14.9
+  - 'n': 85
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.17, 50.13]
+    to: [3.045, 50.12]
+    points: 4
+    km: 12
+  - 'n': 86
+    kind: estimate
+    why: >-
+      the front of 7 December in the north: the strip of the Hindenburg Line round Havrincourt, Ribécourt and Flesquières kept by the British (080.31, as
+      Wikipedia, Fasse, the NAM and LoCicero give it; the AWM, that all was retaken, is not drawn: map-design.yaml); the line is inferred
+    from: [3.045, 50.12]
+    to: [3.13, 50.075]
+    points: 8
+    km: 14.1
+  - 'n': 87
+    kind: estimate
+    why: 'a line on the Allied side of the old front: it only closes the ground taken'
+    from: [3.13, 50.075]
+    to: [3.045, 50.12]
+    points: 4
+    km: 9.3
+  - 'n': 88
+    kind: estimate
+    why: >-
+      the front of 7 December in the south: the sector the Germans took south of Welsh Ridge (080.31) with La Vacquerie (080.29), Gonnelieu and
+      Villers-Guislain, Gouzeaucourt retaken by the British (080.26); the line is inferred
+    from: [3.13, 50.075]
+    to: [3.205, 50]
+    points: 6
+    km: 11.4
+  - 'n': 89
+    kind: estimate
+    why: 'a line on the German side of the front: it only closes the ground the Germans took'
+    from: [3.205, 50]
+    to: [3.13, 50.075]
+    points: 4
+    km: 14.4
+  - 'n': 90
+    kind: estimate
+    why: 'the map''s own edge in Scotland: the box of the story stops at 56 degrees north, so the island is drawn to some way beyond it'
+    from: [-5.3, 56.5]
+    to: [2.5, 56.5]
+    points: 2
+    km: 478.4
+  - 'n': 91
+    kind: estimate
+    why: 'the open sea round Great Britain, leaving out Ireland: the coast cuts it'
+    from: [2.5, 56.5]
+    to: [-5.3, 56.5]
+    points: 4
+    km: 2049.6
+  - 'n': 92
+    kind: estimate
+    why: >-
+      the frontier of the Netherlands with Germany and Belgium, the same in 1917 as today near enough for the scale (map-design.yaml); no claim names the
+      Netherlands, so it is Natural Earth's line of today
+    from: [7.1947, 53.2448]
+    to: [4.257, 51.3721]
+    points: 371
+    km: 748.7
+  - 'n': 93
+    kind: estimate
+    why: 'the open sea off the Netherlands: the coast cuts it'
+    from: [4.257, 51.3721]
+    to: [7.1947, 53.2448]
+    points: 5
+    km: 753.2
+  - 'n': 94
+    kind: estimate
+    why: 'the frontier of Switzerland, which 040.39 names, the same in 1917 as today near enough for the scale (map-design.yaml): Natural Earth''s line of today'
+    from: [10.4527, 46.8636]
+    to: [10.4527, 46.8636]
+    points: 740
+    km: 1478.5
+zones:
+  german-feb-1917:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    edge_km: 9014
+    sourced_km: 0
+    estimated_km: 1852
+    other_km: 7162
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, serre: ok, miraumont: ok, warlencourt: ok, bapaume: ok, peronne: ok, nesle: ok, noyon: ok, lassigny: ok, roye: ok, crouy: ok, morthomme: ok, hill304: ok, champneuville: ok, samogneux: ok, messines: ok, courcy: ok, brimont: ok, craonne: ok, cornillet: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, dunes: ok, meadows: ok}
+  german-ancre-1917:
+    lines: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    cut_by: [22]
+    edge_km: 9012
+    sourced_km: 0
+    estimated_km: 1855
+    other_km: 7157
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, loupart: ok, bapaume: ok, peronne: ok, noyon: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, serre: ok, miraumont: ok, warlencourt: ok}
+  german-march-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24]
+    cut_by: [7, 8, 21, 22, 25]
+    edge_km: 8979
+    sourced_km: 0
+    estimated_km: 1821
+    other_km: 7158
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, croisilles: ok, ecoust: ok, noreuil: ok, epehy: ok, savy: ok, bullecourt: ok, queant: ok, neuvillevitasse: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, bapaume: ok, peronne: ok, nesle: ok, ham: ok, noyon: ok, lassigny: ok, crouy: ok}
+  german-siegfried-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26]
+    cut_by: [7, 8, 21, 22, 25, 27]
+    edge_km: 8984
+    sourced_km: 0
+    estimated_km: 1830
+    other_km: 7154
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, bullecourt: ok, queant: ok, havrincourt: ok, neuvillevitasse: ok, conde: ok, braye: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, croisilles: ok, ecoust: ok, noreuil: ok, epehy: ok, savy: ok, crouy: ok}
+  german-vimy-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 28]
+    cut_by: [7, 8, 21, 22, 25, 27, 29]
+    edge_km: 8987
+    sourced_km: 0
+    estimated_km: 1836
+    other_km: 7151
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, pimple: ok, hill145: ok, monchy: ok, wancourt: ok, heninel: ok, bullecourt: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, neuvillevitasse: ok, fampoux: ok}
+  german-arras-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31]
+    edge_km: 8988
+    sourced_km: 0
+    estimated_km: 1834
+    other_km: 7154
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, bullecourt: ok, roeux: ok, gavrelle: ok, arleux: ok, craonne: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, thelus: ok, pimple: ok, hill145: ok, monchy: ok, heninel: ok, wancourt: ok}
+  german-aisne-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 34, 35, 36, 37]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31]
+    edge_km: 8996
+    sourced_km: 0
+    estimated_km: 1857
+    other_km: 7139
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, craonne: ok, braye: ok, conde: ok, malmaison: ok, laffauxmill: ok, cornillet: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, courcy: ok}
+  german-april-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 34, 35, 36, 37, 38, 39, 40, 42]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 41, 43]
+    edge_km: 8994
+    sourced_km: 13
+    estimated_km: 1839
+    other_km: 7142
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, laffauxmill: ok, malmaison: ok, craonne: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, braye: ok, conde: ok, cornillet: ok, montblond: ok, sansnom: ok}
+  german-may-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47]
+    edge_km: 8999
+    sourced_km: 11
+    estimated_km: 1858
+    other_km: 7130
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, roeux: ok, fresnoy: ok, malmaison: ok, chavignon: ok, messines: ok, lombartzyde: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, gavrelle: ok, arleux: ok, guemappe: ok, bullecourt: ok, craonne: ok, vauclair: ok, laffauxmill: ok, dunes: ok, meadows: ok}
+  german-messines-ridge-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 48]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 49]
+    edge_km: 8996
+    sourced_km: 11
+    estimated_km: 1858
+    other_km: 7127
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, oosttaverne: ok, houthem: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, messines: ok, wytschaete: ok}
+  german-messines-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 48, 50, 51, 52, 53]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 49, 54]
+    edge_km: 9000
+    sourced_km: 17
+    estimated_km: 1859
+    other_km: 7124
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, houthem: ok, lombartzyde: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, messines: ok, oosttaverne: ok, dunes: ok}
+  german-nieuport-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 48, 50, 51, 52, 53, 55, 56]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 49, 54]
+    edge_km: 9007
+    sourced_km: 17
+    estimated_km: 1871
+    other_km: 7119
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, dunes: ok, lombartzyde: ok, bixschoote: ok, pilckem: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, meadows: ok, oosttaverne: ok}
+  german-pilckem-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 48, 51, 52, 53, 55, 56, 57, 59]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 49, 50, 54, 58, 60]
+    edge_km: 9007
+    sourced_km: 15
+    estimated_km: 1881
+    other_km: 7111
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, stjulien: ok, langemarck: ok, gheluvelt: ok, dunes: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, bixschoote: ok, pilckem: ok, westhoek: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+  german-langemarck-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 48, 51, 52, 53, 55, 56, 57, 59, 61, 63, 64]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 49, 50, 54, 58, 60, 62]
+    edge_km: 9010
+    sourced_km: 15
+    estimated_km: 1890
+    other_km: 7105
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, gheluvelt: ok, morthomme: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, langemarck: ok, stjulien: ok, hill70: ok}
+  german-verdun-1917:
+    lines: [1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 48, 51, 52, 53, 55, 56, 57, 59, 61, 63, 64, 65]
+    cut_by: [7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 49, 50, 54, 58, 60, 62, 66]
+    edge_km: 9012
+    sourced_km: 15
+    estimated_km: 1895
+    other_km: 7102
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, beaumont: ok, polygonwood: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, morthomme: ok, hill304: ok, samogneux: ok, champneuville: ok, hill70: ok}
+  german-menin-road-1917:
+    lines: [1, 2, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67]
+    cut_by: [3, 7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68]
+    edge_km: 9012
+    sourced_km: 15
+    estimated_km: 1894
+    other_km: 7103
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, polygonwood: ok, zonnebeke: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok}
+  german-polygon-wood-1917:
+    lines: [1, 2, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69]
+    cut_by: [3, 7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70]
+    edge_km: 9014
+    sourced_km: 15
+    estimated_km: 1900
+    other_km: 7099
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, broodseinde: ok, passchendaele: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, polygonwood: ok}
+  german-broodseinde-1917:
+    lines: [1, 2, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72]
+    cut_by: [3, 7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70]
+    edge_km: 9018
+    sourced_km: 15
+    estimated_km: 1904
+    other_km: 7099
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, passchendaele: ok, bellevue: ok, houthulst: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, broodseinde: ok, polygonwood: ok}
+  german-poelcappelle-1917:
+    lines: [1, 2, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72, 73]
+    cut_by: [3, 7, 8, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70, 74]
+    edge_km: 9019
+    sourced_km: 15
+    estimated_km: 1906
+    other_km: 7098
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, passchendaele: ok, bellevue: ok, houthulst: ok, malmaison: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, broodseinde: ok}
+  german-ailette-1917:
+    lines: [1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72, 73, 79]
+    cut_by: [3, 7, 8, 9, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70, 74, 80]
+    edge_km: 9020
+    sourced_km: 4
+    estimated_km: 1913
+    other_km: 7103
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, passchendaele: ok, bellevue: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, malmaison: ok, chavignon: ok, pinon: ok, allemant: ok, craonne: ok}
+  german-passchendaele-oct-1917:
+    lines: [1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72, 73, 75, 79]
+    cut_by: [3, 7, 8, 9, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70, 74, 76, 80]
+    edge_km: 9022
+    sourced_km: 4
+    estimated_km: 1917
+    other_km: 7101
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, passchendaele: ok, westrozebeke: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, bellevue: ok, crestfarm: ok, malmaison: ok}
+  german-passchendaele-1917:
+    lines: [1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72, 73, 75, 77, 78, 79]
+    cut_by: [3, 7, 8, 9, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70, 74, 76, 80]
+    edge_km: 9025
+    sourced_km: 4
+    estimated_km: 1923
+    other_km: 7098
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, westrozebeke: ok, havrincourt: ok, flesquieres: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, passchendaele: ok, mosselmarkt: ok}
+  german-cambrai-1917:
+    lines: [1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72, 73, 75, 77, 78, 79, 81, 82]
+    cut_by: [3, 7, 8, 9, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70, 74, 76, 80, 83]
+    edge_km: 9044
+    sourced_km: 4
+    estimated_km: 1945
+    other_km: 7095
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, flesquieres: ok, bourlon: ok, fontaine: ok, moeuvres: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, havrincourt: ok, graincourt: ok, ribecourt: ok, marcoing: ok, masnieres: ok, passchendaele: ok}
+  german-bourlon-1917:
+    lines: [1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72, 73, 75, 77, 78, 79, 81, 82, 84]
+    cut_by: [3, 7, 8, 9, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70, 74, 76, 80, 83, 85]
+    edge_km: 9040
+    sourced_km: 4
+    estimated_km: 1946
+    other_km: 7090
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, bourlon: ok, fontaine: ok, moeuvres: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, flesquieres: ok, havrincourt: ok, graincourt: ok, ribecourt: ok, marcoing: ok}
+  german-december-1917:
+    lines: [1, 2, 4, 5, 6, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 51, 52, 53, 55, 56, 59, 61, 63, 64, 65, 67, 69, 71, 72, 73, 75, 77, 78, 79, 86, 87, 88, 89]
+    cut_by: [3, 7, 8, 9, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 54, 57, 58, 60, 62, 66, 68, 70, 74, 76, 80]
+    edge_km: 9031
+    sourced_km: 4
+    estimated_km: 1937
+    other_km: 7090
+    inside: {berlin: ok, strasbourg: ok, metz: ok, luxembourg: ok, brussels: ok, lille: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, haderslev: ok, cernay: ok, altkirch: ok, dixmude: ok, ostend: ok, roulers: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, lavacquerie: ok, gonnelieu: ok, villersguislain: ok, marcoing: ok, bourlon: ok}
+    outside: {warsaw: ok, kalisz: ok, krakow: ok, ribe: ok, kolding: ok, basel: ok, amsterdam: ok, paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, armentieres: ok, pontamousson: ok, havrincourt: ok, ribecourt: ok, flesquieres: ok, gouzeaucourt: ok, passchendaele: ok}
+  french-feb-1917:
+    lines: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    cut_by: [1, 2, 3, 16, 17, 18, 19, 20]
+    edge_km: 6331
+    sourced_km: 0
+    estimated_km: 672
+    other_km: 5659
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, serre: ok, miraumont: ok, warlencourt: ok, bapaume: ok, peronne: ok, nesle: ok, noyon: ok, lassigny: ok, roye: ok, crouy: ok, morthomme: ok, hill304: ok, champneuville: ok, samogneux: ok, courcy: ok, brimont: ok, craonne: ok, cornillet: ok}
+  french-ancre-1917:
+    lines: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 21]
+    cut_by: [1, 2, 3, 16, 17, 18, 19, 20, 22]
+    edge_km: 6329
+    sourced_km: 0
+    estimated_km: 675
+    other_km: 5654
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, serre: ok, miraumont: ok, warlencourt: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, loupart: ok, bapaume: ok, peronne: ok, noyon: ok}
+  french-march-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25]
+    edge_km: 6296
+    sourced_km: 0
+    estimated_km: 641
+    other_km: 5655
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, bapaume: ok, peronne: ok, nesle: ok, ham: ok, noyon: ok, lassigny: ok, crouy: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, croisilles: ok, ecoust: ok, noreuil: ok, epehy: ok, savy: ok, bullecourt: ok, queant: ok, neuvillevitasse: ok}
+  french-siegfried-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27]
+    edge_km: 6302
+    sourced_km: 0
+    estimated_km: 651
+    other_km: 5651
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, croisilles: ok, ecoust: ok, noreuil: ok, epehy: ok, savy: ok, crouy: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, bullecourt: ok, queant: ok, havrincourt: ok, neuvillevitasse: ok, conde: ok, braye: ok}
+  french-vimy-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 28]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 29]
+    edge_km: 6304
+    sourced_km: 0
+    estimated_km: 656
+    other_km: 5648
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, neuvillevitasse: ok, fampoux: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, pimple: ok, hill145: ok, monchy: ok, wancourt: ok, heninel: ok, bullecourt: ok}
+  french-arras-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31]
+    edge_km: 6305
+    sourced_km: 0
+    estimated_km: 655
+    other_km: 5650
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, thelus: ok, pimple: ok, hill145: ok, monchy: ok, heninel: ok, wancourt: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, bullecourt: ok, roeux: ok, gavrelle: ok, arleux: ok, craonne: ok}
+  french-aisne-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 34, 35, 36, 37]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31]
+    edge_km: 6314
+    sourced_km: 0
+    estimated_km: 677
+    other_km: 5637
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, courcy: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, craonne: ok, braye: ok, conde: ok, malmaison: ok, laffauxmill: ok, cornillet: ok}
+  french-april-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 34, 35, 36, 37, 38, 39, 40, 42]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 41, 43]
+    edge_km: 6311
+    sourced_km: 13
+    estimated_km: 660
+    other_km: 5638
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, braye: ok, conde: ok, cornillet: ok, montblond: ok, sansnom: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, laffauxmill: ok, malmaison: ok, craonne: ok}
+  french-may-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47]
+    edge_km: 6317
+    sourced_km: 11
+    estimated_km: 679
+    other_km: 5627
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, gavrelle: ok, arleux: ok, guemappe: ok, bullecourt: ok, craonne: ok, vauclair: ok, laffauxmill: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, roeux: ok, fresnoy: ok, malmaison: ok, chavignon: ok}
+  french-hill-70-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 52, 53, 59, 60, 63, 64]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 61, 62]
+    edge_km: 6330
+    sourced_km: 11
+    estimated_km: 698
+    other_km: 5621
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, hill70: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, morthomme: ok}
+  french-verdun-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 52, 53, 59, 60, 63, 64, 65]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 61, 62, 66]
+    edge_km: 6331
+    sourced_km: 11
+    estimated_km: 704
+    other_km: 5616
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, morthomme: ok, hill304: ok, samogneux: ok, champneuville: ok, hill70: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, beaumont: ok}
+  french-ailette-1917:
+    lines: [4, 5, 6, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 52, 53, 59, 60, 63, 64, 65, 79]
+    cut_by: [1, 2, 3, 7, 8, 9, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 61, 62, 66, 67, 68, 69, 70, 71, 72, 73, 74, 80]
+    edge_km: 6332
+    sourced_km: 0
+    estimated_km: 711
+    other_km: 5621
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, malmaison: ok, chavignon: ok, pinon: ok, allemant: ok, craonne: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok}
+  french-cambrai-1917:
+    lines: [4, 5, 6, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 52, 53, 59, 60, 63, 64, 65, 79, 81, 82]
+    cut_by: [1, 2, 3, 7, 8, 9, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 61, 62, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80, 83]
+    edge_km: 6351
+    sourced_km: 0
+    estimated_km: 733
+    other_km: 5618
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, havrincourt: ok, graincourt: ok, ribecourt: ok, marcoing: ok, masnieres: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, flesquieres: ok, bourlon: ok, fontaine: ok, moeuvres: ok}
+  french-bourlon-1917:
+    lines: [4, 5, 6, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 52, 53, 59, 60, 63, 64, 65, 79, 81, 82, 84]
+    cut_by: [1, 2, 3, 7, 8, 9, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 61, 62, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80, 83, 85]
+    edge_km: 6347
+    sourced_km: 0
+    estimated_km: 734
+    other_km: 5613
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, flesquieres: ok, havrincourt: ok, graincourt: ok, ribecourt: ok, marcoing: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, bourlon: ok, fontaine: ok, moeuvres: ok}
+  french-december-1917:
+    lines: [4, 5, 6, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 42, 46, 52, 53, 59, 60, 63, 64, 65, 79, 86, 87, 88, 89]
+    cut_by: [1, 2, 3, 7, 8, 9, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 39, 40, 41, 43, 44, 45, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 61, 62, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80]
+    edge_km: 6339
+    sourced_km: 0
+    estimated_km: 725
+    other_km: 5614
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, havrincourt: ok, ribecourt: ok, flesquieres: ok, gouzeaucourt: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, lavacquerie: ok, gonnelieu: ok, villersguislain: ok, marcoing: ok, bourlon: ok}
+  belgian-1917:
+    lines: [1, 2, 3, 4]
+    cut_by: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    edge_km: 141
+    sourced_km: 0
+    estimated_km: 62
+    other_km: 79
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, dunes: ok, meadows: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, messines: ok}
+  belgian-messines-ridge-1917:
+    lines: [1, 2, 3, 4, 48]
+    cut_by: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49]
+    edge_km: 138
+    sourced_km: 0
+    estimated_km: 62
+    other_km: 76
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, messines: ok, wytschaete: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, oosttaverne: ok, houthem: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+  belgian-messines-1917:
+    lines: [1, 2, 3, 4, 48, 50, 51, 52]
+    cut_by: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 53, 54]
+    edge_km: 140
+    sourced_km: 6
+    estimated_km: 58
+    other_km: 76
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, messines: ok, oosttaverne: ok, dunes: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, houthem: ok, lombartzyde: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+  belgian-nieuport-1917:
+    lines: [1, 2, 3, 4, 48, 50, 51, 52, 55]
+    cut_by: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 53, 54, 56]
+    edge_km: 139
+    sourced_km: 6
+    estimated_km: 61
+    other_km: 72
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, meadows: ok, oosttaverne: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, dunes: ok, lombartzyde: ok, bixschoote: ok, pilckem: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+  belgian-pilckem-1917:
+    lines: [1, 2, 3, 4, 48, 51, 52, 55, 57, 59, 60]
+    cut_by: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 53, 54, 56, 58]
+    edge_km: 141
+    sourced_km: 4
+    estimated_km: 72
+    other_km: 65
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, bixschoote: ok, pilckem: ok, westhoek: ok, kleinzillebeke: ok, hollebeke: ok, labasseville: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, stjulien: ok, langemarck: ok, gheluvelt: ok, dunes: ok}
+  belgian-langemarck-1917:
+    lines: [1, 2, 3, 4, 48, 51, 52, 55, 57, 59, 60, 61]
+    cut_by: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 53, 54, 56, 58, 62, 63, 64]
+    edge_km: 140
+    sourced_km: 4
+    estimated_km: 73
+    other_km: 63
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, langemarck: ok, stjulien: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, gheluvelt: ok}
+  belgian-menin-road-1917:
+    lines: [1, 2, 4, 51, 52, 55, 59, 60, 61, 67]
+    cut_by: [3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 56, 57, 58, 62, 63, 64, 65, 66, 68]
+    edge_km: 139
+    sourced_km: 4
+    estimated_km: 71
+    other_km: 64
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, polygonwood: ok, zonnebeke: ok}
+  belgian-polygon-wood-1917:
+    lines: [1, 2, 4, 51, 52, 55, 59, 60, 61, 67, 69]
+    cut_by: [3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 56, 57, 58, 62, 63, 64, 65, 66, 68, 70]
+    edge_km: 142
+    sourced_km: 4
+    estimated_km: 77
+    other_km: 61
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, polygonwood: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, broodseinde: ok, passchendaele: ok}
+  belgian-broodseinde-1917:
+    lines: [1, 2, 4, 51, 52, 55, 59, 60, 61, 67, 69, 71, 72]
+    cut_by: [3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 56, 57, 58, 62, 63, 64, 65, 66, 68, 70]
+    edge_km: 145
+    sourced_km: 4
+    estimated_km: 81
+    other_km: 60
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, broodseinde: ok, polygonwood: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, passchendaele: ok, bellevue: ok, houthulst: ok}
+  belgian-poelcappelle-1917:
+    lines: [1, 2, 4, 51, 52, 55, 59, 60, 61, 67, 69, 71, 72, 73]
+    cut_by: [3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 56, 57, 58, 62, 63, 64, 65, 66, 68, 70, 74]
+    edge_km: 147
+    sourced_km: 4
+    estimated_km: 83
+    other_km: 60
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, broodseinde: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, passchendaele: ok, bellevue: ok, houthulst: ok}
+  belgian-passchendaele-oct-1917:
+    lines: [1, 2, 4, 51, 52, 55, 59, 60, 61, 67, 69, 71, 72, 73, 75]
+    cut_by: [3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 56, 57, 58, 62, 63, 64, 65, 66, 68, 70, 74, 76, 79, 80]
+    edge_km: 149
+    sourced_km: 4
+    estimated_km: 87
+    other_km: 58
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, bellevue: ok, crestfarm: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, passchendaele: ok, westrozebeke: ok}
+  belgian-passchendaele-1917:
+    lines: [1, 2, 4, 51, 52, 55, 59, 60, 61, 67, 69, 71, 72, 73, 75, 77, 78]
+    cut_by: [3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 56, 57, 58, 62, 63, 64, 65, 66, 68, 70, 74, 76, 79, 80]
+    edge_km: 152
+    sourced_km: 4
+    estimated_km: 93
+    other_km: 55
+    inside: {ypres: ok, poperinge: ok, furnes: ok, nieuport: ok, passchendaele: ok, mosselmarkt: ok}
+    outside: {brussels: ok, dixmude: ok, ostend: ok, roulers: ok, westrozebeke: ok}
+  britain-1917:
+    lines: [90, 91]
+    edge_km: 5555
+    sourced_km: 0
+    estimated_km: 143
+    other_km: 5412
+    inside: {london: ok, dover: ok}
+    outside: {calais: ok, belfast: ok}
+  neutral-1917:
+    lines: [92, 93, 94]
+    edge_km: 3289
+    sourced_km: 0
+    estimated_km: 2283
+    other_km: 1006
+    inside: {amsterdam: ok, bern: ok, maastricht: ok}
+    outside: {aachen: ok, basel_de: ok}
+totals:
+  zones: 54
+  sourced_lines: 2
+  estimated_lines: 92
+  sourced_km: 18
+  estimated_km: 11016

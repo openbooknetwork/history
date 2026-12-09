@@ -37,6 +37,16 @@ The rules every agent of this story follows, beyond `agents/`.
   wetter than usual.
 - **Whether Third Ypres was worth its cost is in doubt.** Both views are told.
 - **Tanks at Cambrai: "more than 400".** Cambrai is not called the first use of tanks, or of many tanks.
+- **Thin claims: what rests on Wikipedia alone and is a figure of losses, a "first" or a "worst" is not told.**
+  - No page gives the casualty figures of claims 050.14 (31 July to 3 August), 060.15 (Polygon Wood), 060.23
+    (German losses of 1 to 10 October), 060.28 (9 October), 080.14 (20 November) and 080.48 (Bourlon Wood). A
+    page may say that losses were heavy. A figure of losses that another claim carries from a scholarly, primary
+    or institution source is told as that claim's standing allows.
+  - 12 October is not called New Zealand's worst day (060.33). The New Zealand Division's losses of that day are
+    told from the claims that rest on Bean.
+  - No page names the first Allied troops into Péronne (010.26): the British entered Péronne on 18 March.
+  - No page says that the British advanced farther on 20 November than in the months of Third Ypres (080.14),
+    unless a claim with a scholarly or institution source says it.
 
 ## Names
 - **"Hindenburg Line"** is the Allies' name for the German Siegfried position, said once.

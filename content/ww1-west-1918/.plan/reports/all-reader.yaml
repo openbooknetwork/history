@@ -1,15 +1,22 @@
 step: build
-task: read-story-acf4e7a7
-round: 1
-build: "harita build stops on four battle cards with more than three sides (lys-1918, amiens-1918, st-quentin-canal-1918, flanders-1918). To read the pages, I built and captured a scratch copy in /tmp/reader-ww1 with those cards cut to three sides; the repo was not touched. The cards' contents were not judged in that build."
-fixed:
-  texts: 1      # texts 080 the-guns-stop: cut a sentence about the text
-sent_back:
-  battle: 6     # 030 lys: card sides, no zone on both phase pages; 050 amiens: card sides; 060 st-quentin-canal: card sides, 'does not return ... before the armistice'
-  maps: 1       # 060 flanders card sides
-  texts: 5      # 020 eve-of-michael goes back; 030 georgette Foch's title left hanging; 040 eve-of-the-marne tells the counter-attack; 060 'German Fifth Army'; 070 'at 5.20'
-undone: "Three fixes the fingerprint tool typed as fact or story-fact ('5th Army', '05:20', the Beaurevoir cut) were undone and sent back as failures."
+task: read-story (read-story-acf4e7a7), round 2
+status: faults
+changed_files:
+  - .winslow/local/reviews/build-ww1-west-1918-e3694c7f/read-story-acf4e7a7/review-2/
+  - content/ww1-west-1918/.plan/reports/all-reader.yaml
+unresolved: []
+stale: []
+fixed: {texts: 0, maps: 0, battle: 0, images: 0}
+sent_back: {texts: 1, maps: 0, battle: 0, images: 0}
+round_1_failures_now_fixed:
+  - "lys-1918 and st-quentin-canal-1918 cards cut to three sides: the story builds"
+  - "lys-the-break and lys-hazebrouck-and-kemmel now draw the German zone"
+  - "st-quentin-canal-beaurevoir: the 'never returns before the armistice' clause is cut"
+  - "the-eve-of-michael: no longer repeats the earlier pages, one clause each"
+  - "the-eve-of-the-marne: stops at the eve; the doubt over the days is now on second-marne-the-retreat"
+  - "the-selle: 05:20; meuse-argonne: the German 5th Army"
+sent_back_detail:
+  - "texts 030, georgette: the fix for round 1 tells 14 April (Foch's title) on the 9 April card page, past the start of the fighting; it belongs on lys-hazebrouck-and-kemmel, where 14 April already sits"
 plan_faults:
-  - "The set-up of Michael is told on four pages: germanys-chance, the-new-attack and the-allies-wait plan the German armies, the British armies and the warning of 10 March, and the-eve-of-michael, the card page that must hold who leads and how many, tells them all again. The 010 pages and the eve page share one event."
-  - "The time order of first days makes the reader step back three times: the-americans-in-the-line (from 28 May) after blucher-yorck has told the story to 6 June; st-quentin-canal (27 September) after flanders has run to 2 October; cambrai (8 October) after the-argonne-in-october has run to 28 October."
-  - "second-marne-the-retreat makes Foch Marshal on 5 August; rules.md and names.md make him Marshal from 6 August. This is for the story auditor."
+  - "shared/battles/lys-1918/battle.yaml, Germany's strength: 'the Sixth Army' and 'the Fourth Army' break the names rule (German armies take figures: the 6th Army, the 4th Army). The card is in no producer's fingerprint, so it is the battle coordinator's to change. I made the fix and undid it."
+  - "second-marne-the-retreat makes Foch Marshal on 5 August; rules.md says 'General' until 6 August and 'Marshal' from that day. This is for the story auditor to decide against the sources."

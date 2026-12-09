@@ -1,21 +1,17 @@
-step: build
-task: read-story
-status: faults
-round: ".winslow/local/reviews/build-ww1-west-1914-1915-6cdcfd08/read-story-acf4e7a7/review-1"
+story: ww1-west-1914-1915
+task: read-story-acf4e7a7
+round: 2
+reread: [mulhouse, behind-the-german-right, first-ypres, second-ypres, second-ypres-frezenberg]
 fixed:
-  battle 060 first-ypres-1914: 1   # first-ypres-nonne-bosschen: "The last great German attack at Ypres" -> "This great German attack at Ypres" (wording)
+  round-1: {battle 060: 1}
+  round-2: {}
 sent_back:
-  texts 010: 1   # mulhouse: names the defeats in Lorraine and further north before their pages
-  texts 030: 1   # behind-the-german-right: "pursuit towards the Marne" before the reader knows the armies reach it
-  texts 080: 1   # second-ypres: the card page runs to 5-7 May (Hill 60 retaken with gas) before the gas phase page
-  maps 060: 1    # first-ypres: the Mesen marker note names Fabeck's attack of 30 October, which is phase 2's
-undone:
-  - "mulhouse and behind-the-german-right: I cut the spoiler, the fingerprint tool named it story-fact because each cut drops a name, so I undid both and failed them."
+  round-1: {maps 060: 1, texts 010: 1, texts 030: 1, texts 080: 1}
+  round-2: {battle 080: 1}
+round-2:
+  - "mulhouse, behind-the-german-right, first-ypres (Mesen note), second-ypres: the round-1 failures are put right; pass."
+  - "second-ypres-frezenberg: the Hill 60 loss of 5 May now opens the page, but its date band still says 8–25 May and Hill 60 has no marker or link; sent back to the battle implementor."
 plan_faults:
-  - "070: the-trench-line (11 December 1914 to 6 February 1915) comes before attacks-and-a-truce (14 to 25 December), so the reader reads February and then goes back to December. The trench-line page also names the German attack of 20 December at Givenchy, which the next page tells. Proposed: the trench-line page after the truce, or its winter fighting cut at 25 December."
-  - "060/070: the-flank-closed and sea-to-switzerland both tell the line closed from the sea to Switzerland, how the Belgians, French and BEF share it, and German troops leaving the West for Russia. Into Flanders already says on 19 October that one line runs from Switzerland to the sea. Four tellings in five pages."
-  - "040: the Eve of the Marne, the card page, ends with the Grand Couronné to 13 September and the French back in Lunéville (rules.md puts it there), so the page that should stop where the fighting starts runs past the whole battle. It also tells again Gallieni's warning to Maunoury and Kluck's ignorance of the Sixth Army, both from the Paris and Kluck pages."
-  - "040: what-the-marne-settled tells again the retreat to the Aisne and the loss counts from marne-to-the-aisne, and the Schlieffen Plan dispute from the-armies-deploy."
-  - "090: artois-and-loos, the Loos card page, tells the French Third Artois to mid-October, including the Guard Corps sent to Vimy, before the two Loos phase pages go back to 25 September."
-  - "090: the-end-of-1915 gives again the losses of Champagne, Artois and Loos from their own pages."
-  - "030: behind-the-german-right runs to Maubeuge's fall on 7 September, ahead of Le Cateau (26 August), Guise and Paris, which come after it."
+  - "sarrebourg-and-morhange opens on 14 August after mulhouse has run to 26 August: the two pages overlap in time by plan. Round 1 passed it."
+process:
+  - "Twice in round 1 a cut of a spoiling clause that drops a place name (Lorraine, the Marne) was typed story-fact by the fingerprint tool, so the reader could not fix it as wording and had to send it back. A reader's cut of a spoiler may be worth its own type."

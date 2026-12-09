@@ -1,0 +1,9 @@
+Sunday 28 June 1914 is St Vitus's Day. About ten in the morning Archduke Franz Ferdinand, heir to the throne of Austria-Hungary, and his wife Sophie arrive in Sarajevo by train from Ilidža. After a stop at a barracks they drive in an open car along the [Appel Quay](@appel-quay), beside the river Miljacka, towards the Town Hall. Facing them sit General Oskar Potiorek, the military governor of Bosnia, and Count Franz von Harrach.
+
+Danilo Ilić has posted six armed men along the quay. Mehmedbašić, Vaso Čubrilović and Nedeljko Čabrinović wait near the [Ćumurija Bridge](@cumurija-bridge). The first two do nothing. At ten past ten, by one account, Čabrinović throws his bomb. It bounces off the folded hood and explodes under the next car, wounding Lieutenant Colonel Merizzi of Potiorek's staff and bystanders, perhaps 16 to 20 people. Čabrinović swallows his poison, leaps into the nearly dry riverbed and is caught.
+
+At the [Town Hall](@town-hall) the archduke cuts short the mayor, Fehim Čurčić: he has come on a visit, he says, and is greeted with bombs. He insists on seeing the wounded in hospital. The cars are now to drive fast straight along the quay, avoiding the narrow Franz Josef Street of the programme, but Potiorek does not tell the drivers.
+
+@image franz-ferdinand-sophie-town-hall
+
+At the [Latin Bridge](@latin-bridge) the leading car turns right into Franz Josef Street, as the old programme had it, and the archduke's driver follows. Potiorek shouts that this is the wrong way. The car halts at the corner, its driver braking to back up or stalling the engine, right where Gavrilo Princip stands. Princip steps forward and fires twice at point-blank range. One bullet strikes Franz Ferdinand in the neck, the other Sophie in the abdomen. The car races to the Konak, the governor's residence. Sophie is dead when it arrives, and the archduke dies minutes later, at about half past eleven. Princip swallows his poison, vomits it up, and is seized.

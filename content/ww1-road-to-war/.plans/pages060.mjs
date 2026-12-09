@@ -87,7 +87,7 @@ const pages = [
     routes: ['hoyos-july-1914'],
     routeFiles: {
       // straight, as no source gives Hoyos's way
-      'hoyos-july-1914': route('Hoyos takes the letter from Vienna to Berlin, 4–5 July 1914', 'austria-hungary',
+      'hoyos-july-1914': route('Hoyos takes the letter from Vienna to Berlin, 5 July 1914', 'austria-hungary',
         [P.vienna, P.berlin]),
     },
     markers: {

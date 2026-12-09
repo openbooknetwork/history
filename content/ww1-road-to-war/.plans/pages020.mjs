@@ -52,8 +52,7 @@ const pages = [
     title: "Tirpitz's Fleet", date: '1898 – 1900', when: '1898-03',
     bbox: [-8, 48.5, 16, 58.5],
     zones: ['germany-1871', 'alsace-lorraine-1871', 'britain-1878', 'france-1881', 'netherlands-1839', 'belgium-1839',
-      'luxembourg-1867', 'other-states-1871', 'russia-1878', 'austria-hungary-1867', 'italy-1871',
-      'bosnia-occupied-1878', 'montenegro-1878', 'ottoman-1881'],
+      'luxembourg-1867', 'other-states-1871', 'russia-1878', 'austria-hungary-1867'],
     markers: {
       // Tirpitz's battleship war "between Heligoland and the Thames" (020.10)
       'heligoland': { lnglat: P.heligoland, icon: 'anchor', color: 'germany', label: 'Heligoland',
@@ -74,15 +73,13 @@ const pages = [
     zones: ['britain-1878', 'france-1881', 'alsace-lorraine-1871', 'germany-1871', 'russia-1878', 'austria-hungary-1867',
       'bosnia-occupied-1878', 'italy-1871', 'ottoman-1881', 'serbia-1878', 'montenegro-1878', 'romania-1878',
       'bulgaria-1885', 'greece-1881', 'belgium-1839', 'netherlands-1839', 'luxembourg-1867', 'other-states-1871',
-      'egypt-1882', 'morocco-1905'],
+      'egypt-1882'],
     markers: { 'london-1907': {}, 'paris-1907': {}, 'st-petersburg-1907': {} } },
   { dir: '050-tangier-and-algeciras', id: 'tangier-and-algeciras',
     title: 'Tangier and Algeciras', date: 'March 1905 – April 1906', when: '1905-03',
     bbox: [-11, 33, 16, 55],
     zones: ['morocco-1905', 'france-1881', 'alsace-lorraine-1871', 'germany-1871', 'britain-1878', 'other-states-1871',
-      'italy-1871', 'belgium-1839', 'netherlands-1839', 'luxembourg-1867', 'austria-hungary-1867', 'russia-1878',
-      'ottoman-1881', 'bosnia-occupied-1878', 'serbia-1878', 'montenegro-1878', 'greece-1881', 'bulgaria-1885',
-      'romania-1878'],
+      'italy-1871', 'belgium-1839', 'netherlands-1839', 'luxembourg-1867', 'austria-hungary-1867', 'russia-1878'],
     markers: {
       // Fay vol. I p. 168; First_Moroccan_Crisis.wiki, Kaiser's visit (020.28)
       'tangier': { lnglat: P.tangier, icon: 'flag', color: 'morocco', label: 'Tangier', rank: 2,
@@ -95,11 +92,10 @@ const pages = [
     } },
   { dir: '060-two-camps', id: 'two-camps',
     title: 'Two Camps', date: 'February 1906 – August 1907', when: '1906-02',
-    bbox: [-11, 34, 40, 62],
+    bbox: [-11, 29, 40, 62],
     zones: ['britain-1878', 'france-1881', 'alsace-lorraine-1871', 'germany-1871', 'russia-1878', 'austria-hungary-1867',
       'bosnia-occupied-1878', 'italy-1871', 'ottoman-1881', 'serbia-1878', 'montenegro-1878', 'romania-1878',
-      'bulgaria-1885', 'greece-1881', 'belgium-1839', 'netherlands-1839', 'luxembourg-1867', 'other-states-1871',
-      'morocco-1905'],
+      'bulgaria-1885', 'greece-1881', 'belgium-1839', 'netherlands-1839', 'luxembourg-1867', 'other-states-1871'],
     markers: {
       // Naval Historical Center, HMS Dreadnought: built at Portsmouth Dockyard (020.36)
       'portsmouth': { lnglat: P.portsmouth, icon: 'ship', color: 'britain', label: 'Portsmouth',

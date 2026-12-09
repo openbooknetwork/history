@@ -1,0 +1,9 @@
+On 7 July the joint council of ministers meets in [Vienna](@vienna-council-july-1914). The foreign minister, Leopold Berchtold, reports that Germany has promised its support without conditions. All the ministers but one want demands on Serbia so sweeping that their rejection is certain: an ultimatum made to be refused. The one is István Tisza, prime minister of Hungary. A war with Serbia, he warns, will bring in Russia and a general war. He wins a single point, that there is to be no mobilisation until the demands have been made and rejected, and returns to [Budapest](@budapest).
+
+@image istvan-tisza
+
+That day Emperor Franz Joseph goes back to his summer rest at [Ischl](@bad-ischl), and Berchtold follows him there with the council's views. On 13 July Friedrich von Wiesner, Vienna's investigator, reports from Sarajevo that the evidence gives no support for the charge that the Serbian government is behind it.
+
+On 14 July Tisza gives way. He accepts an ultimatum with a short time limit, on condition that Austria-Hungary takes no Serbian land beyond small frontier changes. Why he yields is told two ways. In one, he fears that Germany will drop the alliance of 1879 if Vienna keeps the peace. In the other, he is now convinced, in his own words, that war is necessary, and he accepts the argument of the chief of staff, Franz Conrad von Hötzendorf, that any delay gives Serbia time to arm. That day Vienna assures Berlin that the ultimatum is being written so that its acceptance is practically excluded.
+
+Still the ultimatum is held back. Berchtold would rather wait until the harvest is gathered, and Conrad names 25 July as the first day on which war can be declared. Nor is the note to be handed over while the French president, Raymond Poincaré, is visiting Russia. Meanwhile both allies act as if all were calm. Conrad and the minister of war leave Vienna as though on holiday, the Kaiser is at sea, and Berlin pretends to know nothing of Vienna's plans.

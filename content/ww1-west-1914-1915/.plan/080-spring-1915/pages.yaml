@@ -4,9 +4,11 @@
   when: 1915-03-10
   tells: >-
     After a bombardment of thirty-five minutes the British First Army of Haig breaks into the German line and
-    takes the village of Neuve Chapelle on 10 March. Orders come slowly, the Germans bring up reserves and close
-    the gap, and their counter-attack of 12 March fails; by 13 March the attack has stopped short of Aubers Ridge.
-  markers: [neuve-chapelle, aubers-ridge, bois-du-biez, la-bassee-1915, armentieres-1915]
+    takes the village of Neuve Chapelle on the morning of 10 March. Orders come slowly, the telephones fail, and
+    the Germans bring up reserves and dig a new line behind the breach; their counter-attack of 12 March fails.
+    A last attack on 13 March fails too, short of Aubers Ridge, and the offensive is given up for want of shells.
+  rests_on: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8", "080.9", "080.10", "080.62", "080.63"]
+  markers: [neuve-chapelle, port-arthur, aubers-ridge, la-bassee-1915, lille-1915]
   battles:
     - id: neuve-chapelle-1915
       phases: false
@@ -15,11 +17,13 @@
   date: "17 April – 25 May 1915"
   when: 1915-04-17
   tells: >-
-    The salient around Ypres, held by the British and the Canadians in the south and east and by the French in
-    the north, as it stands in mid-April. South-east of Ypres the British blow mines under Hill 60 and take it on
-    17 April; they lose it again in the first days of May, while the battle is fought to the north. The card
-    tells the armies, their leaders and what hangs on the battle; the phase pages tell the fighting.
-  markers: [ypres-1915, hill-60, st-julien, langemarck-1915, gravenstafel, frezenberg]
+    The salient around Ypres as it stands in mid-April: the British V Corps of Plumer, with the Canadian Division,
+    holds its southern two-thirds, two French divisions the northern third up to the canal at Steenstrate, and the
+    Belgians the canal beyond. South-east of Ypres the British blow mines under Hill 60 and take it on 17 April;
+    the Germans take it back with gas on 5 May, while the battle is fought to the north. The card tells the
+    armies, their leaders and what hangs on the battle; the phase pages tell the fighting.
+  rests_on: ["080.11", "080.12", "080.13", "080.14", "080.15", "080.16", "080.17", "080.18", "080.19", "080.20", "080.21", "080.22", "080.23"]
+  markers: [ypres-1915, hill-60, steenstrate, langemarck-1915, st-julien, gravenstafel]
   battles:
     - id: second-ypres-1915
       phases: true
@@ -37,13 +41,13 @@
   battles: []
 - id: second-ypres-st-julien
   title: "Second Ypres: St Julien and the withdrawal"
-  date: "24 April – 4 May 1915"
+  date: "24 April – 6 May 1915"
   when: 1915-04-24
   tells: >-
-    On 24 April a second gas cloud falls on the Canadians near St Julien, and the village is lost. On 28 April the
-    troops around Ypres are put under Plumer and a withdrawal is prepared, against Foch's protest, and
-    Smith-Dorrien leaves the Second Army. From 1 to 3 May the line is drawn back nearer Ypres, to the Frezenberg
-    line.
+    On 24 April a second gas cloud falls on the Canadians near St Julien, and the village is lost. On 27 April the
+    troops around Ypres are put under Plumer, on 28 April he is told to prepare a withdrawal, and Foch protests
+    against it. From 1 to 3 May the line is drawn back nearer Ypres, to the Frezenberg line; on 6 May
+    Smith-Dorrien is sent home and Plumer takes the Second Army.
   phase_of: second-ypres-1915
   markers: []
   battles: []
@@ -63,10 +67,12 @@
   date: "9 May – 18 June 1915"
   when: 1915-05-09
   tells: >-
-    On 9 May the French Tenth Army attacks in Artois: Pétain's corps breaks through towards Vimy Ridge, but the
-    reserves are too far back to feed it in time, and the fighting goes on around Souchez and Neuville-Saint-Vaast
-    into June. Beside the French, the British attack Aubers Ridge on 9 May and fail in a day, and attack again at
-    Festubert from 15 May for little ground. At home the want of shells becomes a quarrel of politics.
+    On 9 May the French Tenth Army attacks in Artois: Pétain's corps breaks through and reaches the crest of Vimy
+    Ridge within two hours, but the reserves are too far back to feed it in time, and the fighting goes on around
+    Souchez and Neuville-Saint-Vaast until 18 June. Beside the French, the British attack Aubers Ridge on 9 May
+    and fail in a day, and attack again at Festubert from 15 May for about 3 km of ground. At home the want of
+    shells becomes a quarrel of politics, and on 25 May Asquith forms a coalition.
+  rests_on: ["080.10", "080.43", "080.46", "080.47", "080.48", "080.49", "080.50", "080.51", "080.52", "080.53", "080.54", "080.55", "080.56", "080.57", "080.58", "080.59", "080.60", "080.61", "080.64", "080.65", "080.66", "080.67", "080.68"]
   markers: [vimy-ridge, souchez-1915, neuville-saint-vaast, aubers-ridge-1915, festubert]
   battles:
     - id: second-artois-1915

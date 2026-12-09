@@ -1,0 +1,44 @@
+# map.yaml of 040 the-marne: the cartographer and the map auditor read it. By page id.
+# The five phase pages of marne-1914 are drawn by the battle's own plan, battles/marne-1914.yaml, and have no entry here.
+the-eve-of-the-marne:
+  bbox: [1.6, 47.9, 6.9, 50.0]
+  zones: [germany-1914-08-26, occupied-1914-09-05, france-1914-09-05, belgium-1914-09-05, alsace-french-1914, switzerland-1914]
+  routes:
+    - id: kluck-1914-09-over-the-marne
+      family: german
+      stations: [Château-Thierry, La Ferté-sous-Jouarre, Grand Morin]
+      passage: "Edmonds 1914 vol. I, ch. XIII, Note I, Operations of the German First and Second Armies, 2nd–5th September; Kluck, ch. III, crossing the Marne"
+      basis: reconstruction
+      why: >-
+        The crossings at Château-Thierry and La Ferté-sous-Jouarre are the First Army's of 3–4 September (030.40); Edmonds
+        puts four of its corps beyond the Grand Morin on 5 September (040.2). The line between them is inferred: the
+        route shows the army coming south over the Marne, and it ends at the Grand Morin, before any fighting.
+  markers:
+    paris-marne-eve: { name: Paris, basis: sourced, why: "Gallieni holds Paris and Maunoury's Sixth Army gathers east of it (040.3, 040.8). A label alone: the id is the page's own, but its place is the whole section's." }
+    luxembourg: { name: Luxembourg, what: "Moltke's headquarters, far from his armies, Sept 1914", basis: sourced, why: "040.6." }
+    verdun-marne-eve: { name: Verdun, what: "The east end of the line from Paris, 5 September 1914", basis: sourced, why: "Joffre's order names the Germans between Verdun and Paris (040.1, 040.3)." }
+    grand-couronne: { name: Grand Couronné, what: "Castelnau holds the heights before Nancy, 4–13 Sept 1914", basis: sourced, why: "040.9. The point is the heights east of Nancy, as names.yaml gives them." }
+    meaux-marne-eve: { name: Meaux, what: "Kluck's flank guard stands alone north of here, 5 Sept 1914", basis: sourced, why: "Edmonds places the IV Reserve Corps north of the Marne and west of the Ourcq, and the clash 7 miles NNW of Meaux (040.2, 040.13)." }
+    saint-gond-marne-eve: { name: Marshes of Saint-Gond, what: "Foch's new Ninth Army stands here, 5 September 1914", basis: sourced, why: "040.3." }
+  unmarked:
+    Grand Morin: "Drawn as the end of the route; the text passes through it."
+    Montmirail: "Bülow's short march of 5 September, a name in the text."
+    Vertus: "Bülow's short march of 5 September, a name in the text."
+    Sézanne: "The Fifth Army's line Sézanne–Provins, a name in the text."
+    Provins: "The Fifth Army's line Sézanne–Provins, a name in the text."
+    Nancy: "The Grand Couronné marker stands before it."
+    Marne: "The river is on the base map."
+    Ourcq: "The river is on the base map; its fighting is the first phase page's."
+what-the-marne-settled:
+  bbox: [0.8, 48.2, 6.6, 51.4]
+  zones: [germany-1914-08-26, occupied-1914-09-14, france-1914-09-14, belgium-1914-09-14, netherlands-1914, great-britain-1914]
+  markers:
+    paris-after-marne: { name: Paris, basis: sourced, why: "The Germans have fallen back from before it to the Aisne (040.36, 040.41). A label alone: the place is the whole section's." }
+    soissons: { name: Soissons, what: "Germans hold the heights north of here, 12 Sept 1914", basis: sourced, why: "Hentsch gives the First Army Soissons as its direction (040.33); Kluck's army takes the heights north of the Aisne on 12 September (040.36)." }
+    reims: { name: Reims, what: "The German line runs north of the town, September 1914", basis: reconstruction, why: "No claim of 040 names Reims: the line north of it is the zone occupied-1914-09-14, from 090.10 and 040.36." }
+    noyon-after-marne: { name: Noyon, basis: reconstruction, why: "The west edge of the occupied land runs up the Oise by Noyon, as the zone occupied-1914-09-14 draws it, inferred. A label alone." }
+    verdun-after-marne: { name: Verdun, basis: sourced, why: "The line runs on to north of Verdun and settles where it stays for most of the war, except near Saint-Mihiel (040.41). A label alone." }
+  unmarked:
+    Luxembourg: "Inside the occupied zone; Moltke's letter is told in the text."
+    Saint-Mihiel: "The exception Edmonds names; the salient is drawn in 050."
+    Aisne: "The river is on the base map."

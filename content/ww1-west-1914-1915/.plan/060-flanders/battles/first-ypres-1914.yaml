@@ -1,0 +1,165 @@
+id: first-ypres-1914
+name: First Battle of Ypres
+date: "19 October – 22 November 1914"
+sources:
+  - file: .references/archive.org-download-3edmilitaryopera02edmouoft-3edmilitaryopera02edmouoft-djvu.txt.txt
+    gives: "Edmonds, the British official history: the dates and fronts of the battles, the German orders of 24 October and 11 November, the line of 30 October, Gheluvelt and the Worcestershire, Messines and Wytschaete, the Nonne Bosschen, the strengths and the losses"
+    claims: ["060.18", "060.19", "060.23", "060.25", "060.26", "060.27", "060.29", "060.30", "060.33", "060.35", "060.36", "060.37", "060.38", "060.39", "060.41", "060.42", "060.43", "060.44", "060.45", "060.51", "060.52"]
+  - file: .references/archive.org-download-ypres1914officia00schwuoft-ypres1914officia00schwuoft-djvu.txt.txt
+    gives: "Ypres 1914, the German official account, with the notes of its English edition: the reserve corps, the attack on the Kortebeek and Bixschoote, Fabeck's army group, the fall of Gheluvelt, Messines and Wytschaete, the Guard on 11 November"
+    claims: ["060.2", "060.19", "060.20", "060.21", "060.27", "060.29", "060.31", "060.32", "060.34", "060.36", "060.38", "060.39", "060.42", "060.43", "060.45"]
+  - file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt
+    gives: "Sir John French, 1914: I Corps' line of 21 October, the break at Gheluvelt and its closing, the attack up the Menin road on 11 November and the French at the canal"
+    claims: ["060.22", "060.24", "060.34", "060.35", "060.36", "060.42", "060.44"]
+  - file: .references/archive.org-download-warof1914militar01belg-warof1914militar01belg-djvu.txt.txt
+    gives: "the Belgian report: the 7th Division's line Zandvoorde–Gheluvelt–Zonnebeke and I Corps coming in on its left"
+    claims: ["060.24"]
+  - file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt
+    gives: "Falkenhayn: the new Fourth Army, the Sixth Army's attack group, and what hung on Flanders"
+    claims: ["060.2", "060.18", "060.21", "060.25", "060.28"]
+ground:
+  field: >-
+    The low ridge that runs in a half-circle east and south-east of Ypres, from Bixschoote and Langemarck by
+    Passchendaele, Zonnebeke, Polygon Wood and Gheluvelt on the Menin road to Zandvoorde, Hollebeke, Wytschaete and
+    Messines. The Ypres–Yser canal (the Ieperleekanaal) closes the field on the north-west, with the Kortebeek stream
+    before Bixschoote and Langemarck; the Ypres–Comines canal (Kanaal Ieper-Komen) cuts the southern face between
+    Hollebeke and Zwarteleen; the Lys near Armentières bounds it on the south (060.25). Houthulst Forest lies before
+    the northern end, and woods (Polygon Wood, the Nonne Bosschen, Herenthage Wood) crowd the Menin road east of
+    Hooge. The water is in battles/first-ypres-1914-ground.geojson, from OpenStreetMap; the Kortebeek is not there
+    and is drawn as an estimate, from Bixschoote east past the Kortekeer Cabaret to the north of Langemarck.
+  facing: >-
+    The British and French face east and north-east from the ridge, with Ypres and the canal at their backs; the
+    Germans face west and south-west against them. On the southern face, from Hollebeke to Messines, the British
+    face south-east and Fabeck's army group north and north-west.
+  front: >-
+    Phase 1, 21 October: about 13 miles from Bixschoote to Zandvoorde, from I Corps' line Zonnebeke–Langemarck–
+    Bixschoote and the 7th Division's Zandvoorde–Gheluvelt–Zonnebeke (060.24); the width in miles is drawn from
+    these places, not given. Phase 2, 30 October: from
+    Bixschoote round to Messines, about 20 miles, from Fabeck's front Gheluvelt–Messines (060.33) and the line
+    north of it; the width in miles is drawn from these places, not given. Phase 3, 11 November: nine miles from
+    Messines to Reutel opposite Polygon Wood (060.44).
+  basis: sourced
+sides:
+  - name: British Expeditionary Force
+    family: british
+    units:   # north to south
+      - { id: 1st-division, type: infantry, commander: Sir Douglas Haig, strength: unknown, claim: "060.24" }
+      - { id: 2nd-division, type: infantry, commander: Sir Douglas Haig, strength: unknown, claim: "060.24" }
+      - { id: 2nd-worcestershire, type: infantry, strength: "Edmonds: three companies, 7 officers and 350 other ranks, on 31 October", claim: "060.37" }
+      - { id: 2nd-oxfordshire-and-buckinghamshire, type: infantry, strength: "under 400, on 11 November", claim: "060.43" }
+      - { id: 3rd-division, type: infantry, strength: unknown, claim: "060.42" }
+      - { id: 7th-division, type: infantry, strength: unknown, claim: "060.24" }
+      - { id: 3rd-cavalry-division, type: cavalry, strength: unknown, claim: "060.33" }
+      - { id: cavalry-corps, type: cavalry, commander: Edmund Allenby, strength: unknown, claim: "060.33" }
+  - name: France
+    family: french
+    units:   # north to south
+      - { id: mitry-cavalry-corps, type: cavalry, strength: unknown, claim: "060.24" }
+      - { id: ix-corps, type: infantry, strength: unknown, claim: "060.23" }
+      - { id: french-canal-troops, type: infantry, strength: unknown, claim: "060.42" }
+      - { id: xvi-corps, type: infantry, strength: unknown, claim: "060.39" }
+  - name: German Empire
+    family: german
+    units:   # north to south
+      - { id: xxiii-reserve-corps, type: infantry, commander: Duke Albrecht of Württemberg, strength: unknown, claim: "060.29" }
+      - { id: xxvi-reserve-corps, type: infantry, commander: Duke Albrecht of Württemberg, strength: unknown, claim: "060.29" }
+      - { id: xxvii-reserve-corps, type: infantry, commander: Duke Albrecht of Württemberg, strength: unknown, claim: "060.29" }
+      - { id: guard-division, type: infantry, commander: General von Winckler, strength: unknown, claim: "060.42" }
+      - { id: 4th-division, type: infantry, commander: Karl von Plettenberg, strength: unknown, claim: "060.45" }
+      - { id: v-cavalry-corps, type: cavalry, strength: unknown, claim: "060.29" }
+      - { id: xv-corps, type: infantry, commander: Max von Fabeck, strength: unknown, claim: "060.32" }
+      - { id: ii-bavarian-corps, type: infantry, commander: Max von Fabeck, strength: unknown, claim: "060.32" }
+      - { id: fabeck-heavy-artillery, type: artillery, commander: Max von Fabeck, strength: unknown, claim: "060.32" }
+      - { id: 6th-bavarian-reserve-division, type: infantry, commander: Max von Fabeck, strength: unknown, claim: "060.39" }
+      - { id: 26th-division, type: infantry, commander: Max von Fabeck, strength: unknown, claim: "060.38" }
+phases:
+  - page: first-ypres-langemarck
+    title: "Langemarck"
+    opens: >-
+      21 October. North to south, the Allies: de Mitry's French cavalry before Houthulst Forest and Bixschoote,
+      giving way west of the canal that day (060.24); the British 1st Division from the Yser canal at Steenstraat
+      along the Kortebeek to north and north-east of Langemarck, and the 2nd Division from Langemarck south-east
+      to Zonnebeke along the Zonnebeke–Langemarck road, I Corps' line Zonnebeke–Langemarck–Bixschoote (060.24);
+      the 7th Division from Zonnebeke by Gheluvelt to Zandvoorde (060.24); the 3rd Cavalry Division beside it at
+      Zandvoorde (060.33) and the Cavalry Corps on south to Messines (060.33). Facing them, west from Houthulst
+      Forest and the Passchendaele ridge, the XXIII Reserve Corps on the north before Bixschoote and Langemarck,
+      the XXVI Reserve Corps before Langemarck and Zonnebeke, the XXVII Reserve Corps before Gheluvelt down to the
+      Menin road (060.29), and the V Cavalry Corps against the southern face (060.29).
+    moves:
+      - { unit: mitry-cavalry-corps, does: "falls back west of the Yser canal, uncovering I Corps' left at Bixschoote", basis: sourced, claim: "060.24" }
+      - { unit: 1st-division, does: "comes into line on the left on 21 October and holds from Bixschoote and the canal to Langemarck", basis: sourced, claim: "060.24" }
+      - { unit: 2nd-division, does: "comes into line on 21 October from Langemarck to Zonnebeke, joining the 7th Division", basis: sourced, claim: "060.24" }
+      - { unit: xxiii-reserve-corps, does: "its 46th Reserve Division attacks south-west against Bixschoote–Langemarck on 22 and 23 October, breaks through on the Kortebeek and is thrown back to the line of the Langemarck–Bixschoote road", basis: sourced, claim: "060.29" }
+      - { unit: xxvi-reserve-corps, does: "attacks Langemarck and the line to Zonnebeke from 21 to 24 October and is stopped before it", basis: sourced, claim: "060.29" }
+      - { unit: xxvii-reserve-corps, does: "attacks the 7th Division between Zonnebeke and Gheluvelt and is stopped before it", basis: sourced, claim: "060.29" }
+      - { unit: v-cavalry-corps, does: "presses the southern face of the salient towards Zandvoorde", basis: sourced, claim: "060.29" }
+      - { unit: ix-corps, does: "comes into the line round Zonnebeke from 24 October, on I Corps' right", basis: reconstruction, why: "Dubois' IX Corps stands beside I Corps by 11 November (060.23); the note of the English edition of the German account that it was in action at Zonnebeke from 24 October is in no claim" }
+    decides: >-
+      The new reserve corps are stopped with heavy losses round Langemarck, and the German account itself says the
+      failure of the 46th Reserve Division settled the fate of the XXVI and XXVII Reserve Corps; on the evening of
+      the 24th Duke Albrecht orders the corps from the Menin road to Bixschoote to hold their ground (060.29). The
+      singing volunteers are told as in doubt (060.31).
+  - page: first-ypres-gheluvelt
+    title: "Gheluvelt"
+    opens: >-
+      29 October. The British hold the Menin road front: the 1st Division at Gheluvelt, the 2nd Division north of it
+      by Polygon Wood and Reutel, with the 2nd Worcestershire in its reserve in Polygon Wood (060.35, 060.37); the
+      7th Division south of the road towards Zandvoorde, the 3rd Cavalry Division at Zandvoorde, and the Cavalry
+      Corps from Hollebeke on the Ypres–Comines canal to Messines (060.33). Opposite, the XXVII Reserve Corps on
+      the Menin road east of Gheluvelt (060.34), and Fabeck's army group, assembled from 27 October, from the Menin
+      road south to Messines: the XV Corps, the II Bavarian Corps, the 6th Bavarian Reserve Division and the 26th
+      Division, with the Sixth Army's heavy guns (060.32), the 26th Division against Messines (060.38) and the
+      6th Bavarian Reserve Division against Wytschaete (060.39). The French IX Corps holds on north of I Corps
+      (060.23).
+    moves:
+      - { unit: xxvii-reserve-corps, does: "takes the Gheluvelt crossroads on the Menin road on 29 October", basis: reconstruction, why: "060.33 gives the crossroads taken by the Germans on 29 October without the corps; the XXVII Reserve Corps stands on the Menin road before Gheluvelt and storms the village two days later (060.34)" }
+      - { unit: fabeck-heavy-artillery, does: "bombards the British line from Gheluvelt to Messines from 30 October", basis: sourced, claim: "060.32" }
+      - { unit: xv-corps, does: "attacks south of the Menin road on 30 October and drives the British from Zandvoorde", basis: reconstruction, why: "060.33 gives Zandvoorde lost to Fabeck's attack; that it fell to the XV Corps, the northern corps of the army group, rests on its order of battle (060.32)" }
+      - { unit: ii-bavarian-corps, does: "takes Hollebeke and Hollebeke Château on 30 October", basis: reconstruction, why: "060.33 gives the loss of Hollebeke to Fabeck's attack; that it fell to the II Bavarian Corps, next south of the XV Corps, rests on the corps' order in the army group (060.32)" }
+      - { unit: 3rd-cavalry-division, does: "is driven from Zandvoorde; infantry take over its front on a line from the canal near Hollebeke to 1,200 yards short of Zandvoorde", basis: sourced, claim: "060.33" }
+      - { unit: cavalry-corps, does: "falls back on 30 October from its first to its second line, on the crest of the Messines ridge", basis: sourced, claim: "060.33" }
+      - { unit: xxvii-reserve-corps, does: "on 31 October breaks the line of the 1st Division and takes Gheluvelt about midday or early afternoon", basis: sourced, claim: "060.34" }
+      - { unit: 1st-division, does: "falls back along the Menin road towards the woods south-east of the bend of the road", basis: sourced, claim: "060.34" }
+      - { unit: 2nd-worcestershire, does: "sent by FitzClarence, counter-attacks south-east from Polygon Wood past Polderhoek Château to Gheluvelt château, beside the South Wales Borderers, and stops the German advance", basis: sourced, claim: "060.35" }
+      - { unit: 7th-division, does: "its left comes forward again almost to its old line and joins the 1st Division", basis: sourced, claim: "060.36" }
+      - { unit: 26th-division, does: "fights into Messines on 31 October and holds a line through its centre by evening", basis: sourced, claim: "060.38" }
+      - { unit: cavalry-corps, does: "gives up Messines on 1 November", basis: sourced, claim: "060.38" }
+      - { unit: 6th-bavarian-reserve-division, does: "enters Wytschaete in the night of 31 October – 1 November", basis: sourced, claim: "060.39" }
+      - { unit: xvi-corps, does: "just arrived, retakes Wytschaete by counter-attack on 1 November", basis: sourced, claim: "060.39" }
+      - { unit: 6th-bavarian-reserve-division, does: "takes Wytschaete from the French on 2 November", basis: sourced, claim: "060.39" }
+    decides: >-
+      The break at Gheluvelt is closed and the Germans stop trying to push on there (060.35); whether the village
+      itself was retaken is in doubt (060.36). The British lose Zandvoorde, Hollebeke, Messines and Wytschaete, and
+      the line holds a mile or more back on the southern face (060.33, 060.38, 060.39). Edmonds carries the fighting
+      on to 5 November as the offensives die down (060.41).
+  - page: first-ypres-nonne-bosschen
+    title: "Nonne Bosschen"
+    opens: >-
+      11 November. North to south on the nine miles from Reutel to Messines (060.44): the French IX Corps north of
+      the salient (060.23); the British 2nd Division at Polygon Wood, the 1st (Guards) Brigade of the 1st Division
+      north of the Menin road, and south of it the 3rd Division's three groups, mainly the 7th, 15th and 9th
+      Brigades, from Herenthage up to the road (060.42; Edmonds, lines 25995–25996 and 27888–27925), with the 2nd Oxfordshire
+      and Buckinghamshire in reserve at Westhoek (060.43); French troops on the Ypres–Comines canal (060.42).
+      Opposite, the XXVII Reserve Corps' 54th Reserve Division against Polygon Wood (060.44); Plettenberg's Corps,
+      Winckler's Guard Division astride the Menin road and north of it to Polygon Wood and the 4th Division south of it, and the XV
+      Corps south to the canal, together Army Group Linsingen; Fabeck's army group west of the canal, holding and
+      firing in support (060.45).
+    moves:
+      - { unit: fabeck-heavy-artillery, does: "fires from west of the canal in support of Army Group Linsingen, in the heaviest bombardment the British have yet met", basis: sourced, claim: "060.45" }
+      - { unit: guard-division, does: "two regiments break through the 1st Brigade's line between Polygon Wood and the Menin road and press about a thousand yards in, into the Nonne Bosschen; a third takes a short length of the Royal Fusiliers' front trench", basis: sourced, claim: "060.42" }
+      - { unit: 4th-division, does: "attacks south of the Menin road into Herenthage Wood and makes little ground", basis: sourced, claim: "060.43" }
+      - { unit: xxvii-reserve-corps, does: "attacks the southern edge of Polygon Wood beside the Guard and is held", basis: sourced, claim: "060.44" }
+      - { unit: french-canal-troops, does: "are driven out of their trenches at the canal about noon and fall back on Verbranden Molen", basis: sourced, claim: "060.42" }
+      - { unit: xv-corps, does: "attacks the French at the canal", basis: reconstruction, why: "the French at the canal are driven back about noon (060.42) where the XV Corps stands in Army Group Linsingen on the left of Plettenberg's Corps (060.45)" }
+      - { unit: 2nd-oxfordshire-and-buckinghamshire, does: "counter-attacks from Westhoek through the Nonne Bosschen in the afternoon, with the Northamptonshire and the 5th Field Company, and drives the Guard out", basis: sourced, claim: "060.43" }
+    decides: >-
+      The last great German attack fails: by night every German who crossed the line is accounted for (060.43).
+      Whether the Guard attacked alone is told as in doubt: the orders gave the attack to twelve and a half
+      divisions (060.44).
+card:
+  site: the ridges east and south-east of Ypres, from Bixschoote to Messines
+  sides:
+    - { name: British Expeditionary Force, family: british, commanders: [Sir John French, Sir Douglas Haig], strength: "with the French, German official account: 40 Allied divisions by 14 November; Edmonds: 13 Allied divisions and 8 cavalry divisions on 11 November, between the Lys and Bixschoote", casualties: "Adjutant-General in France, given by Edmonds: 54,105, 14 October – 30 November; Edmonds, worked out later: 58,155" }
+    - { name: France, family: french, commanders: [Ferdinand Foch] }
+    - { name: German Empire, family: german, commanders: [Duke Albrecht of Württemberg, Crown Prince Rupprecht of Bavaria, Max von Fabeck], strength: "German official account: 25 divisions by 14 November; Edmonds: more than 22 divisions and 8 cavalry divisions on 11 November, between the Lys and Bixschoote", casualties: "Reichsarchiv, given by Edmonds: 134,315, 15 October – 24 November, with the Battles of Lille and the Yser" }
+  outcome: "The German break-through fails and the front is closed from the sea to Switzerland; Edmonds judges the result in the Allies' favour, the German official account claims a German victory"

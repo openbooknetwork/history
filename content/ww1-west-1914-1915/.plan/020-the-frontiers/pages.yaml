@@ -3,11 +3,13 @@
   date: "21 – 25 August 1914"
   when: 1914-08-21
   tells: >-
-    With Bülow's Second Army round Namur, from 21 August the siege guns brought on from Liège break the forts one
-    by one. At Andenne on the Meuse, as the Germans cross, their troops kill civilians of the
-    town. The Belgian 4th Division leaves on the 23rd to join the French Fifth Army, and the last fort gives up on
-    the 25th.
-  markers: [namur-citadel, andenne, fort-marchovelette, fort-maizeret, fort-andoy, saint-gerard]
+    With Bülow's Second Army and Hausen's Third round Namur, from 21 August the heavy siege guns, Austrian mortars
+    and a battery of Krupp 42 cm howitzers among them, break the forts one by one. At Andenne on the Meuse, where a German division
+    crosses on its way round the fortress, German troops kill civilians of the town. On the night of the 23rd the
+    Belgian 4th Division slips out south behind the French Fifth Army, losing its rearguard, and the last forts give
+    up on the 25th.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12", "020.13", "020.39"]
+  markers: [namur-citadel, andenne, fort-marchovelette, fort-maizeret, fort-suarlee, ermeton-sur-biert]
   battles:
     - { id: namur-1914, phases: false }
 - id: the-ardennes
@@ -15,9 +17,11 @@
   date: "21 – 23 August 1914"
   when: 1914-08-21
   tells: >-
-    The French Third and Fourth Armies go north into the forest of the Ardennes and meet the German Fourth and
-    Fifth Armies coming the other way. The Colonial Corps is broken at Rossignol, and by the 23rd both French
-    armies are thrown back to where they began, with very heavy loss.
+    The French Third and Fourth Armies go north into the forest of the Ardennes, towards Arlon and Neufchâteau, and
+    run head-on into the German Fourth and Fifth Armies crossing their front. On the 22nd, in fog, their corps are
+    thrown back at Longwy, Virton and Rossignol, where the Colonial Corps is broken, and by the end of the 23rd both
+    French armies are back where they began, with very heavy loss.
+  rests_on: ["020.14", "020.15", "020.16", "020.17", "020.18", "020.19", "020.20", "020.21"]
   markers: [ardennes-forest, rossignol, neufchateau, virton, longwy, sedan]
   battles:
     - { id: the-ardennes-1914, phases: false }
@@ -27,10 +31,11 @@
   when: 1914-08-21
   tells: >-
     Lanrezac's French Fifth Army, in the angle of the Sambre and the Meuse, is pushed off the Sambre by Bülow's
-    Second Army, while Hausen's Third Army crosses the Meuse at Dinant against its flank. German troops kill
-    civilians at Tamines on the Sambre and at Dinant on the Meuse. On the night of the 23rd Lanrezac orders the
-    retreat.
-  markers: [charleroi, tamines, dinant, givet, philippeville, auvelais]
+    Second Army, which forces the crossings on the 21st, while Hausen's Third Army crosses the Meuse near Dinant
+    against its flank. German troops kill civilians at Tamines on the Sambre and at Dinant on the Meuse. On the night
+    of the 23rd, with Namur lost and the Ardennes armies going back, Lanrezac orders the retreat.
+  rests_on: ["020.1", "020.21", "020.22", "020.23", "020.24", "020.25", "020.26", "020.27", "020.28", "020.40"]
+  markers: [charleroi, tamines, roselies, dinant, givet, philippeville]
   battles:
     - { id: charleroi-1914, phases: false }
 - id: mons
@@ -41,6 +46,7 @@
     The BEF, the British Expeditionary Force, holds the Mons–Condé canal in its first battle, against Kluck's
     German First Army, and gives up the salient of Mons by evening. That night the British learn that the French
     beside them are going back, and the BEF must go too.
-  markers: [mons, mons-conde-canal, nimy, obourg, saint-ghislain, conde]
+  rests_on: ["020.29", "020.30", "020.31", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38"]
+  markers: [mons, mons-conde-canal, nimy, obourg, jemappes, conde]
   battles:
     - { id: mons-1914, phases: false }

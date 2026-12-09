@@ -1,0 +1,57 @@
+# battles.yaml of 050: the battle agents and the fact checker read it. Each battle has a card alone.
+- id: aisne-1914
+  page: the-aisne
+  phases: false
+  name: First Battle of the Aisne
+  date: "13 – 28 September 1914"
+  site: The heights north of the Aisne, from Soissons to Craonne
+  sides:
+    - name: British Expeditionary Force
+      family: british
+      commanders: [Sir John French, Sir Douglas Haig]
+      strength: "Edmonds: 78 battalions, with the 6th Division"
+      casualties: "Edmonds: about 3,500 in the I Corps and nearly 1,000 in the 3rd Division on 14 September; nearly 2,200 on 20 September"
+    - name: French Fifth and Sixth Armies
+      family: french
+      commanders: [Louis Franchet d'Espèrey, Michel-Joseph Maunoury]
+    - name: German First, Seventh and Second Armies
+      family: german
+      commanders: [Karl von Bülow, Alexander von Kluck, Josias von Heeringen]
+      strength: "Edmonds: at least 100 battalions facing the BEF"
+  outcome: "Deadlock: the Germans hold the heights, the allies hold a footing north of the river, and both sides dig in"
+- id: antwerp-1914
+  page: antwerp
+  phases: false
+  name: Siege of Antwerp
+  date: "28 September – 10 October 1914"
+  site: Antwerp
+  sides:
+    - name: German Empire
+      family: german
+      commanders: [Hans von Beseler]
+      strength: "Edmonds: about six divisions and 173 heavy and super-heavy guns"
+    - name: Belgium
+      family: belgian
+      commanders: [Albert I, Victor Deguise]
+      strength: "De Broqueville, in Edmonds: a field army of about 65,000 and a garrison of about 80,000"
+      casualties: "Disputed: few prisoners by the German account in Edmonds; about 30,000 taken and 33,000 interned by Dumoulin"
+    - name: Royal Naval Division
+      family: british
+      commanders: [Archibald Paris]
+      casualties: "Edmonds: 57 killed, 138 wounded, 936 prisoners, 1,479 interned in the Netherlands"
+  outcome: "German victory: the fortress gives up on 9 and 10 October, but the Belgian field army escapes west to the Yser"
+- id: la-bassee-armentieres-messines-1914
+  page: into-flanders
+  phases: false
+  name: Battles of La Bassée, Armentières and Messines
+  date: "10 October – 2 November 1914"
+  site: From the La Bassée canal north by Armentières to Mesen
+  sides:
+    - name: British Expeditionary Force, with French cavalry
+      family: british
+      commanders: [Sir Horace Smith-Dorrien, Sir William Pulteney, Edmund Allenby]
+      casualties: "Edmonds: II Corps nearly 1,000 on 13 October; III Corps 708 on 13 October and 207 officers and 5,572 men from 15 to 31 October, a figure a footnote gives for its 4th Division alone"
+    - name: German Sixth Army
+      family: german
+      commanders: [Crown Prince Rupprecht of Bavaria]
+  outcome: "The British advance is stopped short of La Bassée and Lille; the line holds, and the fighting runs into the battle for Ypres"

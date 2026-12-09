@@ -3,6 +3,7 @@
   date: "4 – 9 August 1914"
   when: 1914-08-04
   tells: Seven German armies, five French armies, the Belgian field army of six divisions and the BEF take their places in the West; on 4 August German cavalry cross the Belgian frontier and move on Visé, north of Liège, and on 9 August the BEF begins to cross to France.
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10", "010.11", "010.12"]
   markers: [vise, liege, aachen, brussels, metz, maubeuge, le-havre]
   battles: []
 - id: liege-to-brussels
@@ -10,6 +11,7 @@
   date: "5 – 20 August 1914"
   when: 1914-08-05
   tells: The Germans enter Liège on 7 August but its ring of forts holds, until heavy siege howitzers break the forts one by one and the last fall on 16 August; from 18 to 20 August the Belgian army falls back into the fortress of Antwerp, and on the 20th the Germans enter Brussels and come within range of Namur.
+  rests_on: ["010.8", "010.13", "010.14", "010.15", "010.16", "010.17", "010.18", "010.19", "010.20", "010.21", "010.22", "010.23", "010.25", "010.26", "010.27", "010.28", "010.29"]
   markers: [liege, fort-loncin, fort-hollogne, antwerp, brussels, namur]
   battles:
     - { id: liege-1914, phases: false }
@@ -18,7 +20,8 @@
   date: "7 – 26 August 1914"
   when: 1914-08-07
   tells: The French go into Alsace and reach Mulhouse, are driven out, and come again on 14 August; they take Mulhouse a second time and give it up by 26 August, when their troops are wanted further west.
-  markers: [mulhouse, altkirch, belfort, colmar, thann]
+  rests_on: ["010.30", "010.31", "010.32", "010.33", "010.34", "010.35", "010.37"]
+  markers: [mulhouse, altkirch, belfort, cernay, thann]
   battles:
     - { id: mulhouse-1914, phases: false }
 - id: sarrebourg-and-morhange
@@ -26,6 +29,7 @@
   date: "14 – 25 August 1914"
   when: 1914-08-14
   tells: The French First and Second Armies advance into Lorraine and are beaten at Sarrebourg and Morhange on 20 August and fall back; the German armies follow, and by 25 August their counter-offensive is stopped before Nancy.
-  markers: [sarrebourg, morhange, nancy, luneville, metz, epinal]
+  rests_on: ["010.33", "010.38", "010.39", "010.40", "010.41", "010.42", "010.43", "010.45"]
+  markers: [sarrebourg, morhange, nancy, luneville, metz, charmes]
   battles:
     - { id: sarrebourg-morhange-1914, phases: false }

@@ -1,0 +1,20 @@
+lnglat: [2.745, 50.368]
+name: "Second Battle of Artois"
+date: "9 May – 18 June 1915"
+result: "German defence holds: the French take Notre-Dame-de-Lorette, Carency, Ablain and Neuville-Saint-Vaast, not Vimy Ridge"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Artois
+images: [artois-1915-french-trench]
+default_language: en
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "French Tenth Army"
+    color: french
+    commanders: ["Ferdinand Foch", "Victor d'Urbal", "Philippe Pétain"]
+    casualties: "French official account: 102,533 (2,260 officers and 100,273 other ranks); Krause: 100,000–121,000"
+  - name: "German Sixth Army"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria"]
+    strength: "French official account, in Edmonds: 4 divisions on 9 May, 6 that evening, 13 by 15 May"
+    casualties: "German casualty lists, in Edmonds: 49,446; Reichsarchiv (Haeften): 73,072; Krause: 50,000–80,000"

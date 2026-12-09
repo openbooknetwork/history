@@ -1,0 +1,21 @@
+lnglat: [4.867, 50.462]
+name: "Siege of Namur"
+date: "21 – 25 August 1914"
+result: "German victory: the forts taken by 25 August; the Belgian 4th Division escapes south behind the French"
+source: https://en.wikipedia.org/wiki/Siege_of_Namur_(1914)
+images: [skoda-305-mortar]
+default_language: en
+families:
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  belgian: { color: "#c99a06", color_dark: "#f2c94c" }
+sides:
+  - name: "German Empire"
+    color: german
+    commanders: ["Max von Gallwitz", "Karl von Bülow"]
+    strength: "about 107,000 (Tyng)"
+    casualties: "about 900, some 300 of them killed (German official history)"
+  - name: "Belgium, with three French battalions"
+    color: belgian
+    commanders: ["Augustin Michel"]
+    strength: "about 37,000 (Tyng)"
+    casualties: "counted differently: the 4th Division lost 5,500 in its escape (Edmonds); about 15,000 Belgian casualties (Tyng); 5,700 Belgian and French prisoners (German official history)"

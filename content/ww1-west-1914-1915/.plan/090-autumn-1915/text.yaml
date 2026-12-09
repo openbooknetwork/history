@@ -1,0 +1,232 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "July – December 1915"
+  opens: >-
+    The line runs from the sea to Switzerland and has hardly moved since the winter. In the spring the reader has
+    seen the Germans use gas at Ypres and draw the British back to a salient about three miles round the town, and
+    the French and British attacks in Artois in May, at Aubers Ridge, Festubert and Vimy Ridge, fail at a heavy
+    cost. Joffre commands the French armies, Sir John French the BEF, Haig its First Army, and Falkenhayn is chief
+    of the German General Staff, with his main effort in the East.
+  introduces:
+    - Lord Kitchener
+    - Henry Rawlinson
+    - Hubert Gough
+    - Émile Fayolle
+    - Lord Esher
+    - Sir William Robertson
+    - Chantilly
+    - Souain
+    - Somme-Py
+    - Tahure
+    - Massiges
+    - Ville-sur-Tourbe
+    - Prosnes
+    - Point 140
+    - Loos-en-Gohelle
+    - Hill 70
+    - Hulluch
+    - Lillers
+    - Nœux-les-Mines
+    - Italy and Serbia as allies at Chantilly
+  hands_on: >-
+    Haig commands the BEF and Robertson is Chief of the Imperial General Staff in London. The allies have agreed
+    at Chantilly to attack together on every front in 1916, and a joint Anglo-French battle on the Somme has been
+    agreed. The line stands almost where it stood a year before: a few kilometres gained in Champagne and on Vimy
+    Ridge, a pocket at Loos. The next story opens with the plans for 1916.
+  left_out:
+    - event: "The British subsidiary attacks of 25 September at Pietre, Bois Grenier and Bellewaarde"
+      why: "Diversions north of the battle; no claim gives their course, and they appear only in Edmonds' count of losses (090.48), which the phase pages give."
+    - event: "The departure of the Indian Corps for Mesopotamia, the Salonika expedition and the evacuation of Gallipoli, which open Edmonds' chapter on the close of 1915"
+      why: "Other fronts, for other stories; no claim of the section carries them, and they move no divisions to the West."
+pages:
+  the-plan-for-the-autumn:
+    account: >-
+      The page sets up the autumn from both sides. In the East the Austro-German offensive from Gorlice and Tarnów,
+      begun on 1 or 2 May (Edmonds and Falkenhayn differ by a day), drives the Russians out of Galicia and Poland
+      over the summer; Krause calls it the largest sustained advance of the war. In the West Joffre wants to strike
+      while the Germans are busy there. At the first inter-allied military conference, at Chantilly on 7 July, he
+      urges the allies to attack at the same time; Sir John French pledges his support, but nothing definite is
+      settled. Joffre's plan is a double blow at the great German bulge in the line round Noyon: from Champagne
+      northwards and from Artois eastwards across the plain of Douai. Champagne becomes the main effort, under de
+      Castelnau's Group of Armies of the Centre; Artois the second, under Foch's Northern Group, with the French
+      Tenth Army and the British First Army beside it. Sir John French and Haig judge the ground south of the La
+      Bassée canal, at Loos, bad for an attack and want to attack elsewhere; Joffre and
+      Foch insist, and on 21 August Kitchener, under the weight of the Russian defeats, orders French to attack. On
+      22 August French tells Joffre that the First Army will attack south of the canal. At Chantilly on 14
+      September Joffre gives his last account of the plan: the French staff reckon about 800,000 German rifles in
+      the West against 1,185,000 allied, a staff estimate as Edmonds gives it, to be given as such or left out.
+      On the German side: von Einem's Third Army holds Champagne from north of Reims to Massiges, and Crown Prince
+      Rupprecht's Sixth Army holds Artois and Flanders. From July the Germans build a second position two to four
+      miles behind the first along the whole front, on reverse slopes where they can and wired, so that an attacker
+      who breaks the first must stop and bring up his guns before he can attack the second. Whether Falkenhayn saw
+      the blow coming is disputed: he wrote that he expected a French attack in Champagne by September at the
+      latest, and from early September a British attack near Lille with it; the German official history, as
+      Humphries and Maker translate it, says he thought an offensive unlikely and kept his reserve spread along the
+      whole front. Either way, OHL brings the Guard Corps and the X Corps back from the East: they entrain at
+      Warsaw and Modlin on 15 September and at Białystok on 17 September, dates Edmonds alone gives, and arrive
+      as the blow falls. The page ends on the eve of 25 September. The map marks Chantilly, the ground at Loos and
+      the two ends of the planned Champagne front; the East is off the map, and the text names its places without
+      links.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt, read: "ch. V, The first Inter-Allied Military Conference; ch. VI, The Origin of the Franco-British Offensive in Artois and in Champagne, The Enemy Defence System, The Effect of the Russian Situation; ch. VII, The Plan of Operations; ch. XV, the note on the German reserves" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. V, The Break-through at Gorlice-Tarnow; ch. VI, the direction of attack changed from east to west; ch. VII, The Great Relief Offensives in the West, End of September" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-champagne-offensives.txt, read: "Second Battle of Champagne (25 September 1915 – 14 October 1915)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-western-front.txt, read: "1915: The Early Trench Battles" }
+    passages: ["Edmonds 1915 II, ch. VI–VII", "Falkenhayn, ch. VII, on the expected offensive and the X Corps"]
+    disputes:
+      - { claim: "090.1", how: "the offensive began in May; give no day, or give both, Falkenhayn's 2 May and Edmonds' 1 May" }
+      - { claim: "090.6", how: "give both accounts with their authors: Falkenhayn's own, and the German official history's as Humphries and Maker translate it" }
+      - { claim: "090.8", how: "the rifle counts are a French staff estimate, as Edmonds gives it: say so, or leave them out" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II, Macmillan 1928"
+      - "E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson 1919"
+      - "Sebastian Lukasik, Champagne Offensives, 1914-1918-online"
+      - "Jonathan Krause, Western Front, 1914-1918-online"
+    images:
+      - { name: joffre-1915, shows: "Joseph Joffre in 1915, a photograph" }
+      - { name: chantilly-conference-1915-07, shows: "the inter-allied conference at Chantilly in July 1915, or Joffre's headquarters there", "on": marker chantilly-conference }
+
+  champagne-1915:
+    account: >-
+      The whole battle, from the start to the end. The German side first: six German divisions hold the line in two
+      positions, the front position and the second position (R-Stellung) behind it; most of the German guns have
+      been pulled back behind the second position, where the main defence is to be (Edmonds). The bombardment
+      begins on 22 September. On 25 September the French Second Army under Pétain and Fourth Army under de Langle
+      de Cary attack on a front of about 30 km: Edmonds gives 20 divisions in the first line and 7 in the second,
+      Falkenhayn 17 divisions; give both or say "about twenty". The hour, 9.15 a.m., and the rain of the night
+      until midday are Edmonds' alone. The French break through the German front position in four places, on and
+      east of the Souain – Somme-Py road, over about 12 km (Lukasik); two breaches reach the second position, where
+      the wire is intact, and stop there. Edmonds, after the French official account, gives 14,000 prisoners on the
+      first day. The staff of the German Third Army think of withdrawing the whole front; Falkenhayn, arriving at
+      noon on the 25th, forbids it, sends in reserves with the X Corps and makes Lossberg the Third Army's chief of
+      staff (Falkenhayn alone). From 26 to 29 September the French attack the second position and make only small
+      breaches; Lukasik says false reports of a break-through on the night of 28/29 September feed more troops in
+      for nothing. With heavy losses and little ammunition left, Joffre orders a halt; Edmonds ends this first
+      offensive on 30 September. A supporting attack of the French Third Army on the Aisne takes no ground. On 6
+      October the French attack again; the centre of the Second Army takes Tahure, and the rest is checked
+      (Edmonds, from the French official account). The end is dated differently: Doughty, through Wikipedia, has
+      Joffre give up the break-through on 3 October and end the offensive on 6 November; Lukasik has it end on 14
+      October; Falkenhayn says the fighting did not die down until 20 October. The French gain about 4 km
+      (Doughty) and do not break the second position. Losses as the card gives them, each with its author; the
+      text gives "about 145,000 French" and "about 80,000 German", or the ranges. Lukasik's 62,000 is too far from
+      the rest to stand without a word: leave it out of the text or give it as his. The German second position is
+      not drawn: no source read gives its line.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-champagne-offensives.txt, read: "Second Battle of Champagne (25 September 1915 – 14 October 1915); Aftermath" }
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt, read: "ch. XIV, Note II, The Champagne Battle of the French Second and Fourth Armies; ch. XVIII, Note II, the Champagne battle, 26th–29th September; ch. XXII, the closing operations and the German casualties" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. VII, The Great Relief Offensives in the West, End of September" }
+      - { file: .wikipedia/Second_Battle_of_Champagne.wiki, read: "Battle; Aftermath" }
+    passages: ["Falkenhayn, ch. VII, on the 25th September in Champagne", "Edmonds 1915 II, ch. XIV Note II and ch. XVIII Note II"]
+    disputes:
+      - { claim: "090.11", how: "the divisions: Edmonds' 20 and 7, Falkenhayn's 17; the hour and the rain are Edmonds' alone" }
+      - { claim: "090.12", how: "the width taken: about 12 km (Lukasik) or 15 miles (Falkenhayn); give 'about 12 km' with Lukasik or both" }
+      - { claim: "090.16", how: "the end: give the dates of Doughty, Lukasik and Falkenhayn, or say the fighting died down in October and the offensive was ended by early November" }
+      - { claim: "090.18", how: "the strength: each count with its author; the guns, nearly half a million men and over 2,000 guns (Lukasik)" }
+      - { claim: "090.20", how: "losses as figures with their authors, or about 145,000 French and about 80,000 German" }
+    sources:
+      - "Sebastian Lukasik, Champagne Offensives, 1914-1918-online"
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II, Macmillan 1928"
+      - "E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson 1919"
+      - "Wikipedia, Second Battle of Champagne"
+    images:
+      - { name: champagne-1915-german-trench, shows: "a German trench near Souain taken in the Champagne offensive of 1915, a press photograph" }
+      - { name: second-champagne-1915-card, shows: "French infantry in the Champagne offensive of September 1915", "on": card second-champagne-1915 }
+
+  artois-and-loos:
+    account: >-
+      Two parts. First the whole of the Third Battle of Artois, told from the start to the end. The French Tenth Army
+      under d'Urbal, in Foch's group, attacks on 25 September after midday, some six hours after the British: at
+      12.25 p.m. by the time given to the British liaison officer and by Greenhalgh, 12.45 p.m. by the French
+      official account; say "shortly after midday". Its strength: Edmonds gives 17 divisions with 2 territorial,
+      Greenhalgh 2 cavalry divisions; 420 heavy guns and 670 field guns (Edmonds) or 630 (Greenhalgh); about 13
+      German divisions in the Sixth Army (Greenhalgh). The first day wins little, except on the left, towards
+      Souchez. On 26 September the XXI and XXXIII Corps take Souchez; the same morning Joffre tells Foch to stop the
+      Tenth Army's attacks and save men and shells for Champagne, without letting the British think they are left
+      alone. On 28 September part of the French 6th Division reaches Point 140, the highest point of Vimy Ridge;
+      the alarm draws most of the German Guard Corps to Vimy instead of against the British (Edmonds alone). The
+      French hold the crest only in places: Greenhalgh has German counter-attacks retake the summit, Edmonds leaves
+      the Tenth Army a bound short of it. The end is dated differently: Edmonds closes the battle on 11 October
+      after a last attack that costs 2,200 men, Greenhalgh on 13 October, and Wikipedia runs it to 4 November in
+      its dates; say it died down in mid-October. The French gain 2–3 km and do not break the second position,
+      which Fayolle put down to uncut wire and the German machine-guns and guns. Losses as the card gives them; the
+      German 51,100 is the whole Sixth Army's, Loos included. Vimy Ridge stays German until April 1917.
+      Then the lead into Loos, which stops where the fighting starts: the first phase page tells the gas and the
+      attack. Haig's First Army is to attack on 25 September between the La Bassée canal and Lens with six
+      divisions: Rawlinson's IV Corps (47th, 15th, 1st) on the right towards Loos and Hill 70, Gough's I Corps
+      (7th, 9th, 2nd) on the left towards Hulluch and Haisnes, through the German second position to the Haute
+      Deûle canal. Opposite are four regiments of two German divisions, each with one battalion in the front line;
+      the German command expects only partial attacks, and its reserves are hours away. Sir John French keeps the
+      general reserve, the XI Corps with the Guards, 21st and 24th Divisions, and the Cavalry Corps, under his own
+      hand round Lillers, more than sixteen miles behind the front. Haig, backed by Foch, wants two divisions close
+      behind the attack; French moves the 21st and 24th up to Nœux-les-Mines and Beuvry, about five miles behind,
+      by dawn, but gives them to Haig only from 9.30 a.m. on the 25th. The page ends there: what hangs on the day
+      is whether the reserve comes up in time. The route on the map is the reserve's move from Lillers to
+      Nœux-les-Mines, which Edmonds gives. Claims 090.33 to 090.50 and 090.60, the gas, the two days and the end
+      of Loos, belong to the phase pages and are not told here.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt, read: "ch. VII, The Plan of Operations, Sir John French's Orders; ch. VIII, The Ground, The First Army Plan; ch. IX, Note III, The German Forces at the Beginning of the Battle; ch. XIV, Note I, The Attack of the French Tenth Army; ch. XV, the general reserve; ch. XVIII, Note I, and ch. XIX, Note, the French Tenth Army on the 26th and 27th September; ch. XXII, the closing operations" }
+      - { file: .wikipedia/Third_Battle_of_Artois.wiki, read: "Prelude; Battle; Aftermath" }
+      - { file: .wikipedia/Battle_of_Loos.wiki, read: "Background; Prelude" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-french-john-denton-pinkstone-earl-of-ypres.txt, read: "World War I" }
+    passages: ["Edmonds 1915 II, ch. VII and ch. XV, on the general reserve", "Edmonds 1915 II, ch. XIX, the French Tenth Army at Point 140"]
+    disputes:
+      - { claim: "090.22", how: "the strength: each count with its author" }
+      - { claim: "090.23", how: "the hour: 'shortly after midday', or both times with their sources" }
+      - { claim: "090.27", how: "the end: say the battle died down in mid-October, or give Edmonds' 11 October and Greenhalgh's 13 October" }
+      - { claim: "090.25", how: "Point 140 and the Guard Corps rest on Edmonds alone: tell it as his" }
+      - { claim: "090.29", how: "the French losses all go back to the French official account: give 48,230 as 'about 48,000'" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II, Macmillan 1928"
+      - "Wikipedia, Third Battle of Artois"
+      - "Wikipedia, Battle of Loos"
+      - "Nicholas Lloyd, French, John Denton Pinkstone, Earl of Ypres, 1914-1918-online"
+    images:
+      - { name: souchez-1915-ruins, shows: "the ruins of Souchez or the slopes of Vimy Ridge in 1915", "on": marker souchez-1915-09 }
+      - { name: third-artois-1915-card, shows: "French troops in Artois in September 1915", "on": card third-artois-1915 }
+      - { name: sir-john-french-1915, shows: "Sir John French in 1915, a photograph" }
+
+  the-end-of-1915:
+    account: >-
+      The close of the year. Sir John French loses his command: on 15 December Lord Esher brings the Prime
+      Minister's decision to GHQ, and French lays down his command a few days later; Edmonds' scanned text has noon
+      on Sunday the 17th, Lloyd the 18th, Wikipedia the 15th; say "in mid-December". Haig succeeds him, and
+      Robertson goes to London as Chief of the Imperial General Staff. Why French went is weighed differently:
+      Lloyd puts it down to the reserves at Loos, his despatch of 2 November that erred on their timing, and Haig
+      working against him in London; the National Army Museum to the failures of the battle; Edmonds to the
+      failures of the whole year, the heavy losses and his failing health; Holmes, through Wikipedia, to the
+      failure and his handling of the reserves. Give the reserves as the cause most of them name, and the others
+      beside it. At the second Chantilly conference, 6–8 December by Edmonds and 8–12 December by Greenhalgh
+      through Wikipedia ("early December"), France, Britain, Russia, Italy and Serbia agree with Joffre to attack
+      together in 1916, at once or close enough in time that the Central Powers cannot move reserves from one front
+      to another, and in December a joint Anglo-French battle on the Somme is agreed. Then what the year cost:
+      the autumn offensive cost the French in Champagne about 143,500 (25 September – 7 October), the Tenth Army
+      about 48,000 and the British at Loos about 61,700 (Edmonds), against German losses Edmonds gives as 141,000
+      on the whole front of the autumn battles; Der Weltkrieg counts about 250,000 allied against about 150,000
+      German. The BEF's losses for all of 1915 are 285,107 (Edmonds). For this the line moved about 4 km in
+      Champagne and 2–3 km in Artois, and the British kept a pocket at Loos. Falkenhayn drew from the autumn that a
+      mass break-through held no prospect against a well-armed enemy, since the defender closed the gaps; this is
+      his own reading, and the page ends with it, as the next story opens with the plans for 1916. The map marks
+      Chantilly, GHQ at Saint-Omer (where it had stood since October 1914; a reconstruction, which the text does
+      not speak of) and the three places where the line moved.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt, read: "ch. XXII, The British Casualties at Loos and in 1915, Retrospect; ch. XXIII, The Close of 1915, The Retirement of Field-Marshal Sir John French; ch. V, the note on the Chantilly conference of December" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-french-john-denton-pinkstone-earl-of-ypres.txt, read: "World War I; Conclusion" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-haig-douglas.txt, read: "World War One" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. VII, the end of the autumn attacks; ch. VIII, the position at the end of 1915" }
+      - { file: .wikipedia/Chantilly_Conferences.wiki, read: "Second Chantilly Conference" }
+    passages: ["Edmonds 1915 II, ch. XXIII, Retirement of Sir J. French, p. 409", "Edmonds 1915 II, ch. XXII, The British Casualties at Loos and in 1915"]
+    disputes:
+      - { claim: "090.52", how: "the causes with their authors; the reserves at Loos first, as most name them" }
+      - { claim: "090.53", how: "'in mid-December', with Esher's visit on 15 December" }
+      - { claim: "090.54", how: "'early December', or both datings" }
+      - { claim: "090.56", how: "each figure with Edmonds or Der Weltkrieg, or as 'about'" }
+      - { claim: "090.59", how: "Falkenhayn's own conclusion, told as his" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II, Macmillan 1928"
+      - "Nicholas Lloyd, French, John Denton Pinkstone, Earl of Ypres, 1914-1918-online"
+      - "Gary Sheffield, Haig, Douglas, 1914-1918-online"
+      - "E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson 1919"
+      - "Wikipedia, Chantilly Conferences"
+    images:
+      - { name: haig-1915, shows: "Sir Douglas Haig in late 1915 or early 1916, a photograph" }
+      - { name: chantilly-conference-1915-12, shows: "the allied commanders at the second Chantilly conference, December 1915", "on": marker second-chantilly-conference }

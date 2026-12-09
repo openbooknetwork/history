@@ -1,0 +1,17 @@
+lnglat: [7.338, 47.750]
+name: "Battle of Mulhouse"
+date: "7 – 26 August 1914"
+result: "German victory: the French took Mulhouse on 8 and 19 August and gave it up on 10 and 26 August, keeping Thann and the corner by Belfort"
+source: https://en.wikipedia.org/wiki/Battle_of_Mulhouse
+default_language: en
+images: [french-in-mulhouse-1914]
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Louis Bonneau", "Paul Pau"]
+  - name: "Germany"
+    color: german
+    commanders: ["Josias von Heeringen"]

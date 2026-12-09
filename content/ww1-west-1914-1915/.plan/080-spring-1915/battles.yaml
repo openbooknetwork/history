@@ -1,0 +1,56 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: neuve-chapelle-1915
+  page: neuve-chapelle
+  phases: false
+  name: Battle of Neuve Chapelle
+  date: "10–13 March 1915"
+  site: Neuve-Chapelle
+  sides:
+    - name: British First Army
+      family: british
+      commanders: [Sir Douglas Haig, Sir John French]
+      strength: "Edmonds: six divisions, British and Indian"
+      casualties: "Edmonds: 12,897 (588 officers and 12,309 other ranks); Boff: 12,592"
+    - name: German Sixth Army
+      family: german
+      commanders: [Crown Prince Rupprecht of Bavaria, General von Claer]
+      strength: "Edmonds: the VII Corps of two divisions at first; some 16,000 men gathered for the counter-attack of 12 March"
+      casualties: "Edmonds: probably about 12,000; German official history: almost 10,000 (9–20 March); Boff: closer to 8,500"
+  outcome: "British gain: Neuve Chapelle taken, the attack stopped short of Aubers Ridge"
+- id: second-ypres-1915
+  page: second-ypres
+  phases: true
+- id: second-artois-1915
+  page: artois-and-aubers
+  phases: false
+  name: Second Battle of Artois
+  date: "9 May – 18 June 1915"
+  site: Vimy Ridge, between La Targette and Carency
+  sides:
+    - name: French Tenth Army
+      family: french
+      commanders: [Ferdinand Foch, Victor d'Urbal, Philippe Pétain]
+      casualties: "French official account: 102,533 (2,260 officers and 100,273 other ranks); Krause: 100,000–121,000"
+    - name: German Sixth Army
+      family: german
+      commanders: [Crown Prince Rupprecht of Bavaria]
+      strength: "French official account, in Edmonds: 4 divisions on 9 May, 6 that evening, 13 by 15 May"
+      casualties: "German casualty lists, in Edmonds: 49,446; Reichsarchiv (Haeften): 73,072; Krause: 50,000–80,000"
+  outcome: "German defence holds: the French take Notre-Dame-de-Lorette, Carency, Ablain and Neuville-Saint-Vaast, not Vimy Ridge"
+- id: aubers-festubert-1915
+  page: artois-and-aubers
+  phases: false
+  name: Battles of Aubers Ridge and Festubert
+  date: "9 May and 15–25 May 1915"
+  site: between Festubert and Fromelles
+  sides:
+    - name: British First Army
+      family: british
+      commanders: [Sir Douglas Haig, Sir John French]
+      strength: "Edmonds: three divisions of the I, Indian and IV Corps at Aubers Ridge; the 2nd, Meerut and 7th Divisions at the start of Festubert"
+      casualties: "Edmonds: Aubers Ridge 11,619 (458 officers and 11,161 other ranks); Festubert to 25 May 16,698 (710 officers and 15,988 other ranks)"
+    - name: German Sixth Army
+      family: german
+      commanders: [Crown Prince Rupprecht of Bavaria]
+      strength: "Edmonds: the VII Corps (13th and 14th Divisions) and the 6th Bavarian Reserve Division"
+  outcome: "German defence holds: Aubers Ridge fails in a day; at Festubert the British gain about 3 km"

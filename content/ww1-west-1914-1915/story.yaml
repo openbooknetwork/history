@@ -7,8 +7,18 @@ draft: true   # a brief alone so far: a build leaves the story out until --story
 languages: [en]
 default_language: en
 # A first extent and first lists, for the survey. The map design settles them, and the families.
-extent: [-2.5, 46.5, 9.5, 52.5]
+extent: [-2.0, 44.3, 9.0, 52.2]
 land: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
 countries: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-families: {}
+families:
+  flood: {priority: 0, color: '#5b9bd5', color_dark: '#2c5d87', opacity: 0.6, aliases: [inundation, water]}
+  occupied: {priority: 1, color: '#6f7c8f', color_dark: '#a7b3c6', pattern: hatch, aliases: [german-occupied, occupation]}
+  french-alsace: {priority: 1, color: '#3f6fb8', color_dark: '#8fb4ec', pattern: cross}
+  german: {priority: 2, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [germany, germans, german-empire, prussian, bavarian, saxon, wurttemberg]}
+  french: {priority: 3, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [france, allies-french, algerian, moroccan, senegalese, fusiliers-marins]}
+  belgian: {priority: 3, color: '#c99a06', color_dark: '#f2c94c', aliases: [belgium, belgians]}
+  british: {priority: 4, color: '#c0392b', color_dark: '#ef6b5b', aliases: [britain, bef, canadian, indian, royal-naval-division]}
+  netherlands: {priority: 5, color: '#e8650a', color_dark: '#ff8f40', pattern: hatch, aliases: [dutch, holland]}
+  swiss: {priority: 5, color: '#d32f2f', color_dark: '#f26b6b', pattern: dots, aliases: [switzerland]}
 smoothing: 4
+max_zoom: 16

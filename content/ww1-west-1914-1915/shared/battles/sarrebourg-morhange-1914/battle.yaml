@@ -1,0 +1,19 @@
+lnglat: [6.85, 48.83]
+name: "Battles of Sarrebourg and Morhange"
+date: "14 – 25 August 1914"
+result: "German victory on 20 August; the German counter-offensive checked before Nancy and at the Trouée de Charmes by 25 August (Edmonds; Wikipedia: 24–26 August)"
+source: https://en.wikipedia.org/wiki/Battle_of_Lorraine
+default_language: en
+images: [castelnau-1914]
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Auguste Dubail", "Noël de Castelnau", "Ferdinand Foch"]
+    strength: "Edmonds: about 456,000 in Lorraine and Upper Alsace"
+  - name: "Germany"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria", "Josias von Heeringen"]
+    strength: "Edmonds: about 345,000 in Lorraine and Upper Alsace"

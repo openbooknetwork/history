@@ -1,0 +1,27 @@
+lnglat: [2.81, 51.08]
+name: "Battle of the Yser"
+date: "16–31 October 1914; Diksmuide taken 10 November"
+result: "Allied defensive victory: the flood stops the German advance and the Belgians keep the last corner of Belgium; the Germans take Diksmuide on 10 November"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Yser
+front: [[2.752, 51.130], [2.790, 51.105], [2.825, 51.073], [2.850, 51.050], [2.864, 51.033]]
+default_language: en
+families:
+  belgian: { color: "#c99a06", color_dark: "#f2c94c" }
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [yser-flooded-plain]
+sides:
+  - name: "Belgium"
+    color: belgian
+    commanders: ["Albert I"]
+    strength: "Belgian report: about 82,000 men, of whom 48,000 rifles"
+    casualties: "Belgian report: 14,000 killed and wounded to 30 October; Sheldon: 20,000, 18–30 October"
+  - name: "France"
+    color: french
+    commanders: ["Admiral Ronarc'h", "Paul Grossetti"]
+    strength: "the marine fusiliers brigade, and from 23 October the 42nd Division"
+  - name: "German Empire"
+    color: german
+    commanders: ["Duke Albrecht of Württemberg", "Hans von Beseler"]
+    strength: "Belgian report: seven divisions on 20–21 October"
+    casualties: "Reichsarchiv, given by Edmonds: 76,250, for 18 October – 30 November on the front from Gheluvelt to the coast"

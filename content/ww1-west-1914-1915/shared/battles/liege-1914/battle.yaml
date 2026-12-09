@@ -1,0 +1,19 @@
+lnglat: [5.567, 50.633]
+name: "Battle of Liège"
+date: "5 – 16 August 1914"
+result: "German victory: the city taken on 7 August and the last forts on 16 August; how long Liège held the German right wing back is disputed"
+source: https://en.wikipedia.org/wiki/Battle_of_Li%C3%A8ge
+default_language: en
+images: [liege-howitzer-42cm]
+families:
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  belgian: { color: "#c99a06", color_dark: "#f2c94c" }
+sides:
+  - name: "Germany"
+    color: german
+    commanders: ["Otto von Emmich", "Karl von Einem", "Erich Ludendorff"]
+    strength: "Strachan (in Wikipedia): the Army of the Meuse, 59,800 men with 100 guns and howitzers; Zuber 2010, pp. 18–19, 41–42, 44, 83 (cited in the infobox of Battle_of_Liège.wiki): 28,900–31,200 men with 140 guns"
+  - name: "Belgium"
+    color: belgian
+    commanders: ["Gérard Leman"]
+    strength: "Vermeulen (in Wikipedia): the 3rd Division with the 15th Brigade and other troops, 32,000 men and 280 guns; the Belgian report: an enemy four times their number"

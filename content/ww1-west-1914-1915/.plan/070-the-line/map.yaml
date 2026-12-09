@@ -1,0 +1,137 @@
+sea-to-switzerland:
+  bbox: [0.8, 47.2, 8.4, 51.6]
+  zones: [occupied-1914-11-22, france-1914-11-22, belgium-1914-11-22, yser-inundation, germany-1914-08-26,
+    alsace-french-1914, netherlands-1914, switzerland-1914, great-britain-1914]
+  routes: []
+  markers:
+    nieuwpoort-line-end:
+      name: Nieuwpoort
+      what: "where the line meets the North Sea, end of 1914"
+      basis: sourced
+      why: "Falkenhayn and the Christmas_truce article: the front ran from the coast at Nieuport to the Swiss frontier (070.1)."
+    noyon-salient:
+      name: Noyon
+      what: "the tip of the German salient, 55 miles from Paris"
+      basis: sourced
+      why: "The British official history: at Noyon the salient's apex was within fifty-five miles of the capital (070.6)."
+    briey-basin:
+      name: Briey
+      what: "the iron basin lost behind the German line"
+      basis: sourced
+      why: "The British official history names the loss of the Briey basin as the cause of the French lack of iron and coal (070.4). The marker stands on the town of Briey."
+    swiss-frontier:
+      name: Swiss frontier
+      what: "where the line ends, at the Swiss border"
+      basis: reconstruction
+      why: "The sources say the line ran to the Swiss frontier (070.1) and name no point; the marker stands where the French corner of Alsace (zone alsace-french-1914) meets Switzerland, near Pfetterhouse."
+  unmarked:
+    Paris: "named for the distance from Noyon; the base map shows it."
+    Givenchy: "the British right end, told in a clause; marked on the next page."
+    Wytschaete: "the British left end, told in a clause; marked on the page of the December attacks."
+    Boezinge: "the Belgian right end, told in a clause; the zones show the Yser line."
+    Ypres: "the salient held by the French, told in a clause; the zones show it."
+
+the-trench-line:
+  bbox: [2.45, 50.42, 3.05, 50.82]
+  zones: [occupied-1914-11-22, france-1914-11-22, belgium-1914-11-22, yser-inundation, germany-1914-08-26,
+    netherlands-1914, great-britain-1914]
+  routes: []
+  markers:
+    givenchy-keeps:
+      name: Givenchy
+      what: "keeps stop the German attack, 25 January 1915"
+      basis: sourced
+      why: "The British official history: at Givenchy the Germans got through to the keeps behind the support line and were stopped there (070.11)."
+      rank: 2
+    cuinchy-brickstacks:
+      name: Cuinchy
+      what: "posts at the Brickstacks lost and retaken, Jan–Feb 1915"
+      basis: sourced
+      why: "The British official history: posts near Cuinchy and the Brickstacks lost on 1 January, retaken on the 10th, lost on the 12th (070.17). The marker stands on the village; the Brickstacks lay just east of it, south of the railway."
+      rank: 1
+  unmarked:
+    La Bassée: "names the stretch of front and the canal; it stays a name in the text."
+    La Bassée canal: "the base map shows it."
+    Festubert: "the ground lost on 20 December is told on the page of the December attacks."
+    Kemmel: "only the end of the British front in the account of the ground (070.12)."
+    Wytschaete: "only the end of the British front in the account of the ground (070.12)."
+    Lys: "the river of the wet plain; the base map shows it."
+
+attacks-and-a-truce:
+  bbox: [2.5, 50.32, 3.1, 50.86]
+  zones: [occupied-1914-11-22, france-1914-11-22, belgium-1914-11-22, yser-inundation, germany-1914-08-26,
+    netherlands-1914, great-britain-1914]
+  routes: []
+  markers:
+    wytschaete-1914-12:
+      name: Wytschaete
+      what: "British and French attack, 14 December 1914"
+      basis: sourced
+      why: "The British official history and French: the 3rd Division and the French XVI Corps attack Wytschaete and the wood west of it (070.19)."
+      rank: 2
+    petit-bois:
+      name: Petit Bois
+      what: "Royal Scots reach the wood's German trench, 14 Dec 1914"
+      basis: reconstruction
+      why: "The official history and French place 'the small wood west of' Wytschaete (070.19, 070.20) and name it no further; the marker stands on the wood just west of the village, the Petit Bois of the British maps."
+      rank: 1
+    neuve-chapelle-1914-12:
+      name: Neuve Chapelle
+      what: "German trenches taken and given up, 18–19 December 1914"
+      basis: sourced
+      why: "French: the 8th Division captured some trenches at Neuve Chapelle; the official history: ground gained was given up within hours (070.23)."
+    givenchy-mines:
+      name: Givenchy
+      what: "German mines and attack, 20 December 1914"
+      basis: sourced
+      why: "The official history: ten small mines under the British trenches in front of Givenchy, then infantry attacks; the village lost and retaken (070.15)."
+    lorette-1914-12:
+      name: Notre-Dame-de-Lorette
+      what: "French Tenth Army gains a little ground, 17 December 1914"
+      basis: sourced
+      why: "French: de Maud'huy's infantry attack of the 17th gained a little ground near Notre Dame de Lorette (070.26). The marker stands on the chapel on the spur."
+    ploegsteert-wood:
+      name: Ploegsteert Wood
+      what: "attack on the wood's edge, 18–19 December 1914"
+      basis: sourced
+      why: "French: a concerted attack on the morning of the 19th on the edge of Ploegsteert Wood (070.23); the truce is remembered there too (070.32)."
+      rank: 1
+    frelinghien:
+      name: Frelinghien
+      what: "a truce on Christmas Day 1914"
+      basis: sourced
+      why: "The Christmas_truce article: the memorial at Frelinghien marks where men of the Royal Welch Fusiliers came out of their trenches on Christmas Day 1914 (070.32)."
+  unmarked:
+    Warneton: "named as an aim of the British attack that was never made in strength (070.19)."
+    Messines: "named as an aim with Warneton (070.19)."
+    Hollebeke: "the north end of d'Urbal's attack, told in a clause (070.19)."
+    Rouges Bancs: "one of six small attacks of 18–19 December, told in a clause; Neuve Chapelle stands for them."
+    Festubert: "the ground lost on 20 December lies beside Givenchy, whose marker carries the attack."
+    Carency: "the French gain of 27 December, named in the dispute over the end of the Artois attacks (070.27)."
+    Arras: "names the stretch of the French attack; it stays a name in the text."
+    Comines: "the French and German truce in the Comines sector, told in a clause (070.30)."
+    Kemmel: "only the end of the British front (070.12)."
+
+first-champagne:
+  bbox: [3.6, 48.9, 5.3, 49.85]
+  zones: [occupied-1914-11-22, france-1914-11-22, belgium-1914-11-22, germany-1914-08-26]
+  routes: []
+  markers:
+    perthes-1914:
+      name: Perthes
+      what: "the centre of the French attacks, December 1914–March 1915"
+      basis: sourced
+      why: "Doughty, through the First_Battle_of_Champagne article: de Langle moved the main effort to the centre near Perthes; the German official account names the four battles of Perthes (070.37, 070.38). The marker stands on the destroyed village of Perthes-lès-Hurlus."
+    suippes-1914:
+      name: Suippes
+      what: "where the French Fourth Army attacks from, December 1914"
+      basis: sourced
+      why: "The First_Battle_of_Champagne article: the Fourth Army attacked from Suippes towards Rethel and Mézières (070.33)."
+    rethel-objective:
+      name: Rethel
+      what: "the French objective of the winter battle, never reached"
+      basis: sourced
+      why: "The First_Battle_of_Champagne article: the attack was aimed from Suippes towards Rethel and Mézières (070.33)."
+  unmarked:
+    Reims: "the front lies east of it; the base map shows it."
+    Mézières: "the further objective, beyond the frame's north edge on a capture; named in the text with Rethel."

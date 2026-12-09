@@ -1,4 +1,4 @@
-On 8 or 9 November 1912 [Thessaloniki](@salonika-1912) (then Salonica), Macedonia's great port, surrenders to the Greek army of Crown Prince Constantine, only three weeks after it crossed the border. A Bulgarian brigade marches in the same day, and the two allies share the city uneasily.
+On 8 or 9 November 1912 [Thessaloniki](@salonika-1912) (then Salonica), Macedonia's great port, surrenders to the Greek army of Crown Prince Constantine, only three weeks after it crossed the border. The Greeks march in on 10 November and a Bulgarian brigade that evening, and the two allies share the city uneasily.
 
 Before [Istanbul](@constantinople-1912) (then Constantinople) the Bulgarians come up against the [Çatalca](@chataldzha) lines, the last Ottoman defences of the capital. Russia has warned that it will attack the Bulgarians if they occupy the city. In mid-November they attack the lines all the same, and the Ottomans throw them back.
 
@@ -8,4 +8,4 @@ On 28 November, at [Vlorë](@valona) (then Valona), an assembly of Albanian chie
 
 Albania now threatens a war between the powers. Russia leans towards the Serbs, whose troops hold northern Albania, while Vienna makes ready for war against Serbia. On 7 December Franz Conrad von Hötzendorf, who presses for that war, is made chief of the Austro-Hungarian General Staff again. On 16 December the ambassadors of the powers, meeting in London, accept the compromise of the British Foreign Secretary, Sir Edward Grey: Albania is to be independent, with borders fixed later. Britain and Germany do most to keep the powers from war.
 
-On 8 December the Kaiser, Wilhelm II, has met his army and navy chiefs in Berlin. What it means is an open question: Fritz Fischer and John Röhl read it as a decision for war in the summer of 1914, while Annika Mombauer finds no direct evidence that the soldiers took it so.
+On 8 December the Kaiser, Wilhelm II, has met his army and navy chiefs in Berlin. What it means is an open question: John Röhl reads it as a decision for war in the summer of 1914, while Fritz Fischer, who first pointed to the meeting, denies having claimed that war was decided there, and Annika Mombauer finds no direct evidence that the soldiers took it so.

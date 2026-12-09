@@ -18,5 +18,5 @@
 - step map-design: done, 2026-12-09 — `map-design.yaml`, applied to `story.yaml`.
 - step plans: done, 2026-12-09 — nine section plans, and battle plans for the Marne, First Ypres, Second Ypres and Loos.
 - step plan-check: done, 2026-12-09 — each plan passed its fact checker; 080 by the ruling above.
-- session plan-20261208T231428-975d4382: ended. Workflow plan done, 2026-12-09; cost so far  usd.
+- session plan-20261208T231428-975d4382: ended. Workflow plan done, 2026-12-09; cost so far 138.63 usd, without the names agent the restart cut off, whose record is empty.
 - 2026-12-09: `story.yaml` holds `draft: true` from the brief; the build starts with `--images later`. rules.md does not change from here.

@@ -8,4 +8,4 @@ Towards noon on 3 August the news of the German demand and its refusal reaches G
 
 @image grey-commons-1914
 
-About six that evening Germany declares war on France. Its ambassador, Wilhelm von Schoen, hands the declaration over in [Paris](@paris-1914). It charges France with acts of war: troops across the frontier in the Vosges, and airmen over Wesel, Karlsruhe and Nuremberg. Sidney Fay calls these false reports that [Berlin](@berlin-1914) has not taken the trouble to check. Later that evening the British cabinet decides to demand that Germany withdraw its demand on Belgium.
+About six that evening Germany declares war on France. Its ambassador, Wilhelm von Schoen, hands the declaration over in [Paris](@paris-1914). It charges France with acts of war: troops across the frontier in the Vosges, and airmen over Wesel, Karlsruhe and Nuremberg. By one account these are false reports that [Berlin](@berlin-1914) has not taken the trouble to check. Later that evening the British cabinet decides to demand that Germany withdraw its demand on Belgium.

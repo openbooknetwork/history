@@ -1,0 +1,20 @@
+lnglat: [2.79, 50.575]
+name: "Battles of Aubers Ridge and Festubert"
+date: "9 May and 15–25 May 1915"
+result: "German defence holds: Aubers Ridge fails in a day; at Festubert the British gain about 3 km"
+source: https://en.wikipedia.org/wiki/Battle_of_Festubert
+images: [festubert-1915-british]
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British First Army"
+    color: british
+    commanders: ["Sir Douglas Haig", "Sir John French"]
+    strength: "Edmonds: three divisions of the I, Indian and IV Corps at Aubers Ridge; the 2nd, Meerut and 7th Divisions at the start of Festubert"
+    casualties: "Edmonds: Aubers Ridge 11,619 (458 officers and 11,161 other ranks); Festubert to 25 May 16,698 (710 officers and 15,988 other ranks)"
+  - name: "German Sixth Army"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria"]
+    strength: "Edmonds: the VII Corps (13th and 14th Divisions) and the 6th Bavarian Reserve Division"

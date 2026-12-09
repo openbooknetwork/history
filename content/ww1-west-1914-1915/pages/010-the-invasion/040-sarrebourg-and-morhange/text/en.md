@@ -1,0 +1,9 @@
+On 14 August, the day the second French push into Alsace begins, the French First and Second Armies advance into Lorraine, German since 1871. Auguste Dubail splits his First Army: half of its four corps climb into the Vosges towards the Donon, and the other half head north-east for [Sarrebourg](@sarrebourg). On its left Noël de Castelnau's Second Army moves on [Morhange](@morhange), with a corps and reserve divisions guarding its flank against the fortress of [Metz](@metz). Ferdinand Foch commands the XX Corps on the Second Army's left.
+
+Facing them stand the German Sixth and Seventh Armies under Crown Prince Rupprecht of Bavaria, heir to the Bavarian throne. His task is to guard the left flank of the German armies wheeling through Belgium. In Lorraine and the south of Alsace about 345,000 Germans hold down about 456,000 French.
+
+@image rupprecht-of-bavaria
+
+At first the Germans give ground. By the morning of 20 August both French armies are on German soil, their front running from close to Sarrebourg to Delme, ahead of [Lunéville](@luneville) and [Nancy](@nancy). That morning the Sixth and Seventh Armies counter-attack. At Morhange the Second Army is struck in front and on its left flank and gives way, and at Sarrebourg the First Army has to fall back with it. Both retreat in disorder. Six days after they set out, they are back where they started.
+
+The Germans follow slowly, and that gives Castelnau time to hold a line east of Nancy, while the First Army, beaten as it is, turns and strikes the pursuers in the flank. At the Trouée de Charmes, the gap by [Charmes](@charmes), the two armies halt the German advance between 24 and 26 August, or on the 25th by another account. The front settles just inside the French frontier. In twelve days the French have been beaten in Lorraine, and the Germans checked in their turn.

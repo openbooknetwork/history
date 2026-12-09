@@ -46,8 +46,9 @@ form the names step gives them for 1914; the sources write both "Louvain" and "L
 
 Phase pages: the Marne has five, because the story turns on it and the sources give each army's place day by
 day: the British official history has a chapter for each day from 6 to 9 September with notes on the French and
-on the German right wing, and Kluck's book gives the First Army's orders day by day. First Ypres has three and
-Second Ypres has three, by the parts the British official history divides them into, and Loos has two. A
+on the German right wing, and Kluck's book gives the First Army's orders day by day. First Ypres has three, by the
+parts the British official history divides it into. Second Ypres has three: the official history divides it into
+four, and the third phase joins its last two, Frezenberg and Bellewaarde. Loos has two. A
 battle's phase pages sit together with no other page between them.
 
 Order: the pages run in time order by their first day, and so do the sections. Battles fought at the same time
@@ -66,9 +67,11 @@ Size: 48 pages in 9 sections, phase pages counted. The owner's limit for a story
   six divisions, and the BEF, which begins to cross to France on 9 August
 - 4 August: German cavalry cross the Belgian frontier and move on Visé, north of Liège
 - Liège: the ring of forts holds after the city is entered on 7 August; heavy siege howitzers break the forts
-  one by one, and the last fall on 16 and 17 August
-- The French go into Alsace and reach Mulhouse, are driven out, and come again on 14 August; in Lorraine the
-  French First and Second Armies are beaten at Sarrebourg and Morhange on 20 August
+  one by one, and the last fall on 16 August
+- The French go into Alsace and reach Mulhouse, are driven out, and come again on 14 August; they take
+  Mulhouse a second time and give it up by 26 August, when their troops are wanted further west
+- In Lorraine the French First and Second Armies are beaten at Sarrebourg and Morhange on 20 August and fall
+  back; the German armies follow, and by 25 August their counter-offensive is stopped before Nancy
 - 18 to 20 August: the Belgian army falls back into the fortress of Antwerp; on the 20th the Germans enter
   Brussels and come within range of Namur
 
@@ -116,7 +119,8 @@ Size: 48 pages in 9 sections, phase pages counted. The owner's limit for a story
 
 **Tells:**
 - The two sides on the eve, from Paris to Verdun, and what each commander knows; Moltke is in Luxembourg, far
-  from his armies
+  from his armies; in Lorraine, from 4 to 13 September, the French hold the heights of the Grand Couronné
+  before Nancy against the German attacks
 - Phase 1, 5 September: the French Sixth Army, moving east towards the Ourcq, meets the German IV Reserve Corps
   a day before the attack is due
 - Phase 2, 6 and 7 September: the attack along the whole line; Kluck pulls his corps back over the Marne and
@@ -146,8 +150,10 @@ where a library has him, and names what it looked for if a phase cannot be drawn
   for the coast, and the city gives up on 10 October
 - The BEF moves from the Aisne to Flanders, and the Belgian army reaches the Yser; by about 19 October the
   last open ground, from Diksmuide to the sea, is held
+- La Bassée, Armentières and Messines: from 10 to 12 October the British corps come into the line south of
+  Ypres and attack east; they are stopped, and hold on there into the first days of November
 
-**Battles:** the Aisne (card), Antwerp (card)
+**Battles:** the Aisne (card), Antwerp (card), La Bassée, Armentières and Messines (card)
 
 **Pages:** 5
 
@@ -156,11 +162,12 @@ where a library has him, and names what it looked for if a phase cannot be drawn
 **Tells:**
 - The Yser, 16 to 31 October: the Belgian army and French marines hold the river from Nieuwpoort to Diksmuide;
   the Belgians open the sluices at Nieuwpoort at high tide on the nights from 26 to 30 October, the plain floods,
-  and the Germans go back over the river
+  and the Germans go back over the river; Diksmuide itself holds until 10 November, when the Germans take it
 - First Ypres, 19 October to 22 November: the BEF and the French meet the new German reserve corps east of Ypres
 - Phase 1, Langemarck, 21 to 24 October: the attacks of the new corps are stopped
-- Phase 2, Gheluvelt, 29 to 31 October: a new German army group attacks south-east of Ypres; on the 31st the
-  line breaks at Gheluvelt and is closed again by a counter-attack
+- Phase 2, Gheluvelt, from 29 October into the first days of November: a new German army group attacks
+  south-east of Ypres; on the 31st the line breaks at Gheluvelt and is closed again by a counter-attack; to
+  the south Messines is lost on 31 October and 1 November, and Wytschaete on 2 November
 - Phase 3, Nonne Bosschen, 11 November: the last great attack, with a division of the Prussian Guard, fails
 - The fighting in Flanders dies down by 22 November, and with it the last chance to pass the enemy's flank
 
@@ -175,8 +182,9 @@ where a library has him, and names what it looked for if a phase cannot be drawn
   northern France and its coal and iron behind the German side
 - What a trench line is: the front trench, the lines behind it, the wire and the guns
 - Christmas 1914: on parts of the front men stop firing for the day, bury their dead, and meet between the lines
-- The first attacks on the line: in Champagne the French Fourth Army attacks from 20 December 1914 to 17 March
-  1915 and takes the German front line and little more
+- The first attacks on the line: the British attack in Flanders from 14 to 24 December and the French in
+  Artois from 17 December; in Champagne the French Fourth Army attacks from 20 December 1914 to 17 March 1915
+  and takes the German front line and little more
 
 **Battles:** First Champagne (card)
 
@@ -187,13 +195,15 @@ where a library has him, and names what it looked for if a phase cannot be drawn
 **Tells:**
 - Neuve Chapelle, 10 to 13 March: after a bombardment of thirty-five minutes the British First Army of Haig takes
   the village, and then cannot go on
-- Second Ypres, 22 April to 25 May, phase 1, 22 April: the Germans let chlorine out of cylinders north of
-  Ypres; the French line gives way, and the Canadians hold the flank
-- Phase 2, from 24 April: a second gas cloud falls on the Canadians near St Julien; on 28 April the troops
-  around Ypres are put under Plumer and a withdrawal is prepared, against Foch's protest; Smith-Dorrien leaves
-  the Second Army in early May
-- Phase 3, May: the line is drawn back nearer Ypres, and is attacked again on Frezenberg ridge from 8 May and
-  on Bellewaarde ridge on 24 May
+- Second Ypres, 22 April to 25 May: south-east of Ypres the British take Hill 60 in April and lose it in the
+  first days of May; the card tells it as the state before and during the battle
+- Phase 1, Gravenstafel, 22 and 23 April: the Germans let chlorine out of cylinders north of Ypres; the French
+  line gives way, and the Canadians hold the flank
+- Phase 2, St Julien, 24 April to 4 May: a second gas cloud falls on the Canadians near St Julien; on 28 April
+  the troops around Ypres are put under Plumer and a withdrawal is prepared, against Foch's protest;
+  Smith-Dorrien leaves the Second Army; from 1 to 3 May the line is drawn back nearer Ypres
+- Phase 3, May: the new line is attacked on Frezenberg ridge from 8 to 13 May and on Bellewaarde ridge on 24
+  and 25 May
 - Artois, from 9 May: Pétain's corps of the French Tenth Army breaks through towards Vimy Ridge and cannot be
   fed in time; the fighting goes on into June
 - Aubers Ridge, 9 May, and Festubert, from 15 May: the British attacks beside the French fail; at home the want

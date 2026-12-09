@@ -1,0 +1,79 @@
+- id: the-yser
+  title: "The Yser"
+  date: "16 October – 10 November 1914"
+  when: 1914-10-16
+  tells: >-
+    The Belgian army, with the French marines at Diksmuide and British warships off the coast, holds the Yser from
+    Nieuwpoort to Diksmuide against the German Fourth Army. On 18 October the Germans drive in the outposts east of
+    the river, and in the night of 21 to 22 October they cross it at the bend of Tervate. The French 42nd Division
+    comes up, and the Belgians fall back to the Nieuwpoort–Diksmuide railway embankment. At the end of October they
+    open the sluices at Nieuwpoort at high tide and the plain between the river and the railway floods. On
+    30 October the Germans take Ramskapelle and lose it again, and in the night of 30 to 31 October they go back
+    over the Yser. Diksmuide holds until 10 November, when the Germans take it.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11",
+    "060.12", "060.13", "060.14", "060.15", "060.16", "060.17"]
+  markers: [nieuwpoort-yser, tervate, ramskapelle, diksmuide-yser]
+  battles:
+    - id: yser-1914
+      phases: false
+- id: first-ypres
+  title: "First Ypres"
+  date: "19 October – 22 November 1914"
+  when: 1914-10-19
+  tells: >-
+    East of Ypres the BEF and the French meet the German Fourth Army of Duke Albrecht of Württemberg, with its
+    reserve corps newly raised since August, and later Fabeck's army group of the Sixth Army from the south: the armies,
+    their leaders, where the British stand on 21 October, and what hangs on the last open flank. The phase pages
+    tell the fighting.
+  rests_on: ["060.2", "060.18", "060.19", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26",
+    "060.27", "060.28", "060.29", "060.30", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36", "060.37",
+    "060.38", "060.39", "060.40", "060.41", "060.42", "060.43", "060.44", "060.45"]
+  markers: [ypres-first-ypres, langemarck, zonnebeke, gheluvelt, messines-first-ypres]
+  battles:
+    - id: first-ypres-1914
+      phases: true
+- id: first-ypres-langemarck
+  title: "First Ypres: Langemarck"
+  date: "21–24 October 1914"
+  when: 1914-10-21
+  tells: >-
+    The new German reserve corps attack the British and French line round Langemarck and are stopped with heavy
+    losses. The story that student volunteers attacked singing is told with the authors who doubt it.
+  phase_of: first-ypres-1914
+  markers: []
+  battles: []
+- id: first-ypres-gheluvelt
+  title: "First Ypres: Gheluvelt"
+  date: "29 October – 5 November 1914"
+  when: 1914-10-29
+  tells: >-
+    Fabeck's new army group attacks south-east of Ypres. On 31 October the British line breaks at Gheluvelt and
+    is closed again by a counter-attack. To the south Messines is lost on 31 October and 1 November, and
+    Wytschaete on 2 November.
+  phase_of: first-ypres-1914
+  markers: []
+  battles: []
+- id: first-ypres-nonne-bosschen
+  title: "First Ypres: Nonne Bosschen"
+  date: "11 November 1914"
+  when: 1914-11-11
+  tells: >-
+    The last great German attack, with a division of the Prussian Guard, breaks into the British line along the
+    Menin road and is thrown back from the Nonne Bosschen wood. The story that the Guard attacked alone that day
+    is told with the authors who doubt it.
+  phase_of: first-ypres-1914
+  markers: []
+  battles: []
+- id: the-flank-closed
+  title: "The Flank Closed"
+  date: "12–22 November 1914"
+  when: 1914-11-12
+  tells: >-
+    The German attacks round Ypres die down in snow and flooded trenches, and on 17 November the Fourth Army gives
+    up its offensive. From 15 November French corps take over the line of the British I Corps in the salient, and
+    the BEF holds one front from Givenchy to opposite Wytschaete. German troops leave Flanders for the East. With
+    the fighting in Flanders the last chance to pass round the enemy's flank is gone; the authors judge the result
+    differently, and each army counts its losses in its own way.
+  rests_on: ["060.26", "060.28", "060.46", "060.47", "060.48", "060.49", "060.50", "060.51", "060.52", "060.53"]
+  markers: [ypres-flank-closed, givenchy-flank-closed, wytschaete-flank-closed]
+  battles: []

@@ -1,0 +1,162 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it. The phase pages of
+# second-ypres-1915 are planned in battles/second-ypres-1915.yaml by the battle coordinator.
+section:
+  years: "March – June 1915"
+  opens: >-
+    One line of trenches runs from the sea at Nieuwpoort to Switzerland, through the first winter. The BEF has
+    been split into two armies since 26 December 1914, the First under Sir Douglas Haig and the Second under Sir
+    Horace Smith-Dorrien, with Sir John French over both; the French have attacked in Artois and Champagne through
+    the winter for little ground. The Germans hold almost all of Belgium, Lille and the north-east of France. The reader knows the salient at Ypres from the
+    autumn of 1914 and the first winter's trenches.
+  introduces:
+    - Sir Herbert Plumer
+    - Henri Putz
+    - Philippe Pétain
+    - General von Claer
+    - Konrad Krafft von Dellmensingen
+    - Brigadier-General Turner
+    - Colonel Geddes
+    - Charles à Court Repington
+    - H. H. Asquith
+    - the Canadian Division
+    - the 45th (Algerian) Division
+    - Port Arthur
+    - Hill 60
+    - Steenstrate
+    - Gravenstafel
+    - Sint-Juliaan (then St Julien)
+    - Kitchener's Wood
+    - Frezenberg
+    - Bellewaarde
+    - Mouse Trap Farm
+    - Fromelles
+    - Neuville-Saint-Vaast
+    - chlorine gas from cylinders
+  hands_on: >-
+    By the end of June 1915 the line has hardly moved. The salient at Ypres is drawn back to a semicircle of about
+    three miles round the town, under German guns on three sides, and Plumer holds the Second Army. In Artois the
+    French hold Notre-Dame-de-Lorette, Carency, Ablain and Neuville-Saint-Vaast, but Vimy Ridge and Souchez stay
+    German. The British have learned at Neuve Chapelle, Aubers Ridge and Festubert that a short bombardment does
+    not break a defended line, and they lack shells; in London Asquith governs in coalition and Lloyd George makes
+    munitions. Gas is now a weapon of the Western Front. Left open: where and how the allies will attack next.
+  left_out:
+    - { event: "The Second Action of Givenchy (15–16 June) and the First Attack on Bellewaarde (16 June 1915)", why: "No claim of the section gives them, and the brief does not list them; the British side of June gets no page." }
+    - { event: "The munitions and recruiting of 1915 in Britain (Edmonds 1915 vol. I, ch. III)", why: "No claim gives them beyond the shell scandal of May, which artois-and-aubers tells in a clause." }
+pages:
+  neuve-chapelle:
+    account: >-
+      The British First Army of Sir Douglas Haig attacks at Neuve-Chapelle,
+      where six of its divisions, British and Indian, face the two divisions of the German VII Corps of General von
+      Claer, part of the Sixth Army of Crown Prince Rupprecht of Bavaria. Haig's plan: take the village, widen the
+      gap, then push on to Herlies and Illies on Aubers Ridge and threaten the German link between La Bassée and
+      Lille. At 7.30 a.m. on 10 March the guns open; after thirty-five minutes they lift onto the village and the
+      infantry go in. The Indian and British troops break in, and the whole village is in British hands that
+      morning, though 200 yards of German trench in front of Port Arthur hold out. Then the attack slows: orders
+      come late, the telephones fail, and the Germans bring up reserves and dig a new line behind the breach. The
+      Sixth Army gives the VII Corps the 6th Bavarian Reserve Division from its rest near Roubaix and Tourcoing,
+      with Saxon battalions, some 16,000 men by Edmonds' count, for a counter-attack before dawn on 12 March; it
+      fails within an hour and leaves several hundred German dead and wounded before the British line. The battle
+      ends that night; a last attack of the 7th Division on 13 March fails, the guns are short of shells, and on
+      15 March Sir John French gives the offensive up. The village is kept, Aubers Ridge is not reached. The losses
+      on both sides are given with their authors, as the disputes say. The map's route of the Bavarian division
+      follows Edmonds: by train from Tourcoing and Roubaix to Wavrin and Don, then on foot to Halpegarbe.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210675-2015.210675.Military-Operations-djvu.txt.txt, read: "ch. V–VII, The Battle of Neuve Chapelle, with Note II, The Opposing German Forces, and the Retrospect" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "ch. XVIII, Ammunition" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. IV, the period from the beginning of trench warfare" }
+      - { file: .wikipedia/Battle_of_Neuve-Chapelle.wiki, read: "Battle; Aftermath: Analysis, Casualties" }
+    passages: ["Edmonds 1915 vol. I, pp. 74–153", "French, 1914, ch. XVIII"]
+    disputes:
+      - { claim: "080.8", how: "the card and the text give both British figures: 12,897 in Edmonds and 12,592 in Boff" }
+      - { claim: "080.9", how: "the card gives the three German figures with their authors; the text says about 8,500 to 12,000" }
+      - { claim: "080.3", how: "the time the village fell, about 10 a.m., is Wikipedia's after Edmonds; the text says 'that morning'" }
+    sources:
+      - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I (Macmillan, 1927), ch. V–VII"
+      - "J. French, 1914 (Constable, 1919), ch. XVIII"
+      - "Wikipedia, Battle of Neuve Chapelle"
+    images:
+      - { name: neuve-chapelle-ruins-1915, shows: "the ruined village of Neuve-Chapelle, or British or Indian troops in it, March 1915", "on": card neuve-chapelle-1915 }
+      - { name: haig-1915, shows: "a photograph of Sir Douglas Haig as commander of the First Army, 1915" }
+  second-ypres:
+    account: >-
+      In the first weeks of April the British take over nearly five miles of the French front, so that they cover
+      Ypres again; the Canadian Division comes into the line between 15 and 17 April. On 22 April Plumer's V Corps,
+      the 27th, 28th and Canadian Divisions of the Second Army of Smith-Dorrien, holds the southern two-thirds of
+      the salient; two French divisions of General Putz, the 45th (Algerian) and the 87th Territorial, hold the
+      northern third from the Poelcappelle road to the canal at Steenstrate, under Foch's Northern Group; the
+      Belgians hold the canal beyond. South-east of Ypres, at 7.05 p.m. on 17 April, the British fire five mines
+      under Hill 60, a spoil heap; the 13th Brigade takes it within minutes and holds it through 18–21 April. Across
+      the line stands the German Fourth Army of Duke Albrecht of Württemberg. Why it attacks is told as a question:
+      to try out the new weapon, gas, by the German account in Edmonds; to cloak the move of troops to Galicia, in
+      Falkenhayn's own words, an attack that grew serious because of the gas; to draw eyes from the East, in
+      Wikipedia after Sheldon. The Supreme Command gives the Fourth Army no reserves for it. The battle that follows,
+      from 22 April to 25 May, takes four names: Gravenstafel Ridge, St Julien, Frezenberg Ridge and Bellewaarde
+      Ridge. While it is fought to the north, the Germans take Hill 60 back on 5 May with gas let out along the
+      trenches, and British counter-attacks that night and on 7 May fail; the fight for the hill costs the 5th
+      Division over 100 officers and 3,000 men. The page stops there: the gas of 22 April and all that follows it
+      in the north are the phase pages'. The card carries the battle's losses. The Gravenstafel marker is a
+      reconstruction, placed from the battle's name and the Canadians' place beside the French.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210675-2015.210675.Military-Operations-djvu.txt.txt, read: "ch. VIII, The Extension of the British Front, Hill 60, The Warnings of a Gas Attack; ch. IX, General Situation on the 22nd April, Note I on the German plan; ch. XVI for the loss of Hill 60; the losses at the end of ch. XVIII" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. V, The Break-through at Gorlice-Tarnow: the attacks in the West of spring 1915" }
+      - { file: .references/veterans.gc.ca-eng-remembrance-battles-and-stages-battle-of-ypres.txt, read: "the Canadians move to the salient" }
+      - { file: .wikipedia/Second_Battle_of_Ypres.wiki, read: "Background; Battle; Aftermath: Casualties" }
+    passages: ["Edmonds 1915 vol. I, ch. VIII–IX", "Falkenhayn, General Headquarters, ch. V"]
+    disputes:
+      - { claim: "080.19", how: "the text gives the three reasons for the attack with their authors and takes none" }
+    sources:
+      - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I (Macmillan, 1927), ch. VIII–XVIII"
+      - "E. von Falkenhayn, General Headquarters 1914–1916 and its Critical Decisions (Hutchinson, 1919), ch. V"
+      - "Veterans Affairs Canada, 2nd Battle of Ypres"
+      - "Wikipedia, Second Battle of Ypres"
+    images:
+      - { name: hill-60-craters, shows: "the mine craters or the trenches of Hill 60 in 1915", "on": marker hill-60 }
+      - { name: plumer-1915, shows: "a photograph of Sir Herbert Plumer in 1915" }
+  artois-and-aubers:
+    account: >-
+      On 9 May, after six days of shelling, the French Tenth Army of Victor d'Urbal, under Foch, attacks north of
+      Arras at 10 a.m., aiming at the crest of Vimy Ridge and then the plain of Lens and Douai. Opposite it the
+      German Sixth Army of Crown Prince Rupprecht of Bavaria holds the front with four divisions. In the centre the
+      XXXIII Corps of Philippe Pétain breaks through between La Targette and Carency and within two hours is on the
+      crest between La Folie farm and Souchez; Foch writes that no one expected its Moroccan Division to advance
+      4 km in an hour. But the French reserves are too far back to come up in time, and German counter-attacks
+      force the corps off the ridge. Falkenhayn writes that for one day the German position hung in the balance;
+      the Germans throw in their few reserves, two more divisions that evening, the 58th from Roubaix and the 115th
+      from Tournai, taken from in front of the British, and thirteen by 15 May. The fighting goes on at close
+      quarters: Carency and Ablain are taken house by house and the chapel of Notre-Dame-de-Lorette in May, the
+      sugar refinery at Souchez on 31 May – 1 June, Neuville-Saint-Vaast and most of the Labyrinthe by about 9–10
+      June. A last general attack on Vimy Ridge from 16 to 18 June fails, and the battle ends on 18 June with
+      Souchez and the ridge still German. Beside the French, on 9 May, Haig's First Army attacks Aubers Ridge from
+      the Rue du Bois and opposite Fromelles, against the VII Corps and the 6th Bavarian Reserve Division; German
+      machine-guns behind intact defences stop both assaults, a second fails, and the attack is broken off the same
+      day. It tries again at Festubert, in the first British night attack of the war, at 11.30 p.m. on 15 May,
+      with the 7th Division at dawn on 16 May; the German first line is taken and the Germans fall back to a new
+      line on the night of 16/17 May, against which the attacks of 17–25 May gain little: about 3 km in all.
+      After Aubers Ridge Sir John French has the evidence of the shortage of high-explosive shell given to Colonel
+      Repington of The Times, whose report runs on 14 May; the shell scandal and Fisher's resignation bring down the
+      Liberal government, and on 25 May Asquith forms a coalition with Lloyd George as Minister of Munitions. The
+      Fourth Army at Ypres sends its shells and some troops to the Sixth Army from 9 May. The routes of the two
+      German divisions follow Edmonds' lines of rail: the 58th by Lille, Seclin and Hénin-Liétard to south of Lens,
+      the 115th by Orchies to Vimy.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt, read: "ch. I–II, The Battle of Aubers Ridge, with Notes I (The French Offensive of the 9th May) and II (The Germans on the 9th May); ch. III–IV, The Battle of Festubert, with Notes I (The French Tenth Army, 15th May – 18th June) and II (The German Withdrawal)" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "ch. XVIII, Ammunition: Aubers Ridge and the Times article" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. V, The Break-through at Gorlice-Tarnow: the French and English attacks in Artois" }
+      - { file: .wikipedia/Second_Battle_of_Artois.wiki, read: "Prelude; Battle: First, second and third phase, German 6th Army; Aftermath: Casualties" }
+      - { file: .wikipedia/Battle_of_Festubert.wiki, read: "Battle; Aftermath: Casualties" }
+      - { file: .wikipedia/Battle_of_Aubers.wiki, read: "Battle; Aftermath" }
+    passages: ["Edmonds 1915 vol. II, pp. 1–82", "Falkenhayn, General Headquarters, ch. V", "French, 1914, ch. XVIII"]
+    disputes:
+      - { claim: "080.52", how: "the card gives the French official figure and Krause's range; the text says about 100,000" }
+      - { claim: "080.53", how: "the card gives the three German figures with their authors; the text says about 50,000 to 80,000" }
+      - { claim: "080.56", how: "the text says the two divisions leave that evening by Edmonds; Sheffield has the reserves move on 12 May" }
+      - { claim: "080.58", how: "the text ends Festubert on 25 May and says Edmonds has Sir John French close it on 27 May; the card gives 15–25 May" }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II (Macmillan, 1928), ch. I–IV"
+      - "J. French, 1914 (Constable, 1919), ch. XVIII"
+      - "E. von Falkenhayn, General Headquarters 1914–1916 and its Critical Decisions (Hutchinson, 1919), ch. V"
+      - "Wikipedia, Second Battle of Artois; Battle of Aubers; Battle of Festubert"
+    images:
+      - { name: artois-1915-french-trench, shows: "French troops in the trenches of Artois near Vimy Ridge or Notre-Dame-de-Lorette, May–June 1915", "on": card second-artois-1915 }
+      - { name: festubert-1915-british, shows: "British or Indian troops near Festubert or Aubers Ridge, May 1915", "on": card aubers-festubert-1915 }
+      - { name: times-shell-scandal-1915, shows: "Repington's report on the shortage of shells in The Times of 14 May 1915" }

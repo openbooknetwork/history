@@ -1,0 +1,9 @@
+In early December the allies meet again at [Chantilly](@second-chantilly-conference). France, Britain, Russia, Italy and Serbia agree with Joffre, the French commander-in-chief, to attack together in 1916, at once or so close in time that Germany and its allies cannot shift reserves from one front to another. Before the month is out the British and French agree to fight a joint battle on the Somme.
+
+In mid-December Sir John French loses the command of the BEF. On the 15th Lord Esher brings him the Prime Minister's decision at his headquarters at [Saint-Omer](@saint-omer-1915-12). Sir Douglas Haig, until now at the head of the First Army, takes his place, while Sir William Robertson, chief of staff of the BEF, leaves for London to become Chief of the Imperial General Staff. The causes of Sir John French's fall are weighed in different ways. Most accounts name the reserves at Loos, kept too far back on the first day. By one, his despatch of 2 November gets their timing wrong and angers Haig, who is already working against him. Others add the failures of the whole year, its heavy losses, and his failing health.
+
+@image haig-1915
+
+In the autumn offensive the French have lost about 145,000 men in Champagne and about 48,000 in Artois, and the British about 61,700 at Loos. German losses on the whole front of the autumn battles come to about 141,000 by one count; another sets about 150,000 German against about 250,000 allied. In all of 1915 the BEF has lost some 285,000 men in battle. For this the line has moved about 4 km near [Tahure](@tahure-line-1915) and 2–3 km near [Souchez](@souchez-line-1915), and the British hold a small pocket at [Loos](@loos-pocket-1915).
+
+Falkenhayn, the chief of the German General Staff, draws his own lesson from the autumn. An attempt to break through in mass, however many men and guns are gathered for it, holds no prospect of success against a well-armed enemy, because the defender can usually close the gaps.

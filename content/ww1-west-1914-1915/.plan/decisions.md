@@ -1,0 +1,34 @@
+- cloud ruling: settle-brief, 14 points against the brief — 10 change-brief (Liège 16 Aug; Alsace to 26 Aug; Lorraine counter-offensive to 25 Aug; Grand Couronné; La Bassée, Armentières and Messines as a card in 050; Gheluvelt into November; Diksmuide falls 10 Nov; December 1914 attacks; Second Ypres phases by Edmonds' parts, still three pages; Hill 60), 4 keep-brief (date disputes the brief's "Dates" already names). Reasons in rulings.yaml. No page added: 48 pages.
+- cloud ruling: agree-brief — the brief as settled stands agreed: 48 pages in 9 sections (4, 4, 6, 7, 5, 6, 4, 6, 6), under the limit of 50.
+- step final-brief: done, 2026-12-08 — 14 points settled, brief agreed (48 pages, 9 sections), rules.md written, brief cut into 9 slices.
+- cloud ruling: the run's branch is `ww1-west-1914-1915-build`, made from `ww1-west-1914-1915-brief` — the session started on the brief's branch, which a cloud run never commits on; the pull request goes into it.
+- step brief: done, 2026-12-08 — the brief and `story.yaml` came with the branch.
+- step survey: done, 2026-12-08 — `sources.md`, `sources.yaml`; the articles and references were fetched before the run.
+- session outline-20261208T230039-73884e76: ended. Workflow outline done, 2026-12-08; cost so far 2.57 usd.
+- cloud ruling: agree-page-lists — the page lists stand agreed as the editor left them: 48 pages in 9 sections (4, 4, 6, 7, 5, 6, 4, 6, 6), each count the brief's own.
+- step pre-plans: done, 2026-12-08 — each section's `pages.yaml`, 48 pages.
+- step pre-plan-check: done, 2026-12-08 — the editor's review passed and the page lists were agreed.
+- session pre-plan-20261208T230804-9af0dc40: ended. Workflow pre-plan done, 2026-12-08; cost so far 9.27 usd.
+- step research: done, 2026-12-08 — nine files of claims in `research/`, each reviewed.
+- cloud ruling: thin claim 010.24, the losses at Liège, is not told — it rests on Battle_of_Liège.wiki alone; no strong source carries a count. A rule in rules.md.
+- cloud ruling: thin claim 010.44, the German losses of August in Lorraine, is not told — it rests on Battle_of_Lorraine.wiki alone. A rule in rules.md.
+- 2026-12-08: the container restarted while `names` was at work in the plan workflow; the server restored session plan-20261208T231428-975d4382 and the launcher was run again with `--session`.
+- cloud ruling: section 080's plan stands as its coordinator left it, and the fact checker's two failures of round 2 are closed — both asked for six places in `names.yaml` (Wavrin, Don, Halpegarbe, Seclin, Hénin-Liétard, Orchies), a file the coordinator may not write; the routes themselves had passed against Edmonds. I added the six places to `names.yaml` myself, each with `section: "080"` and the place of today from the coordinator's reply, and took the two failures out of the review file, as a person decides a declined review. One repair; a second of the kind needs a rule for a reviewer's fault in another role's file.
+- step names: done, 2026-12-09 — `names.yaml`.
+- step map-design: done, 2026-12-09 — `map-design.yaml`, applied to `story.yaml`.
+- step plans: done, 2026-12-09 — nine section plans, and battle plans for the Marne, First Ypres, Second Ypres and Loos.
+- step plan-check: done, 2026-12-09 — each plan passed its fact checker; 080 by the ruling above.
+- session plan-20261208T231428-975d4382: ended. Workflow plan done, 2026-12-09; cost so far 138.63 usd, without the names agent the restart cut off, whose record is empty.
+- 2026-12-09: `story.yaml` holds `draft: true` from the brief; the build starts with `--images later`. rules.md does not change from here.
+- step maps: done, 2026-12-09 — the shared zones, drawn and audited, and each section's page files, routes and markers, audited.
+- step texts: done, 2026-12-09 — the texts of 48 pages, each section fact-checked and reviewed.
+- step phases: done, 2026-12-09 — the phase pages of the Marne (5), First Ypres (3), Second Ypres (3) and Loos (2), each audited.
+- step facts: done, 2026-12-09 — every section's texts passed its fact checker.
+- step edit: done, 2026-12-09 — the editor passed the texts after four rounds.
+- step read: done, 2026-12-09 — the reader passed the story in round 4, on phone captures.
+- cloud ruling: the story auditor's plan fault on `artois-and-loos` stands as a note for the user, and the page is not replanned — the Loos card page tells Third Artois to mid-October and the Loos phase pages then start again at 25 September; the auditor, the editor and the reader all passed the page, and to mend it takes a change of the 090 plan, which a finished build does not reopen unattended.
+- cloud ruling: the two overlaps in time the reader noted (mulhouse to 26 August before sarrebourg-and-morhange opens on 14 August; second-ypres-st-julien to 6 May before second-ypres-frezenberg opens on 5 May) stand — both are in the plan, and the reader did not fail them.
+- step story: done, 2026-12-09 — the story audit passed in round 2; `harita check` prints ok, the build prints no warning but the images that wait, `rules_lint`, `generated_check` and `names_check` print ok.
+- step revise: done, 2026-12-09 — `revise-facts` and `revise-wording` completed after the audit's rewordings.
+- images: later. The nine sections' image tasks were skipped; every image is a placeholder that waits.
+- session build-20261209T001341-8dd6b192: ended. Workflow build done, 2026-12-09: 62 tasks completed, 20 image tasks skipped; 48 pages; cost so far 308.57 usd, without the names agent the restart cut off.

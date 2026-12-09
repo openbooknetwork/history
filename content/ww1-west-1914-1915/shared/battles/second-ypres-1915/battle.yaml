@@ -1,0 +1,25 @@
+lnglat: [2.93, 50.875]
+name: "Second Battle of Ypres"
+date: "22 April – 25 May 1915"
+result: "German gain: the salient cut back to about three miles round Ypres; Ypres held"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Ypres
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Second Army"
+    color: british
+    commanders: ["Sir Horace Smith-Dorrien", "Sir Herbert Plumer"]
+    strength: "Edmonds: the V Corps of Plumer, the 27th, 28th and Canadian Divisions on 22 April, with the 4th and Lahore Divisions sent in"
+    casualties: "British official history: 59,275, and the German official history the same; Canadian 5,975 from 22 April to 3 May (Rawling), or 6,035 in 22–24 April (Veterans Affairs Canada)"
+  - name: "French troops north of Ypres"
+    color: french
+    commanders: ["Ferdinand Foch", "Henri Putz"]
+    strength: "Edmonds: the 45th (Algerian) and 87th Territorial Divisions on 22 April"
+  - name: "German Fourth Army"
+    color: german
+    commanders: ["Duke Albrecht of Württemberg"]
+    strength: "Reichsarchiv, in Edmonds: the XXIII and XXVI Reserve Corps on 22 April, with no reserves from the Supreme Command; most of three corps at Frezenberg"
+    casualties: "Reichsarchiv, in Edmonds: 34,933 (860 officers and 34,073 other ranks), 21 April – 30 May"

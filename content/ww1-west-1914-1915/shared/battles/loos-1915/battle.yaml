@@ -1,0 +1,20 @@
+lnglat: [2.792, 50.458]
+name: "Battle of Loos"
+date: "25 September – 13 October 1915"
+result: "German defensive success; the British break in on the first day but keep only a narrow salient round Loos"
+source: https://en.wikipedia.org/wiki/Battle_of_Loos
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British First Army"
+    color: british
+    commanders: ["Sir Douglas Haig", "Sir John French", "Henry Rawlinson", "Hubert Gough"]
+    strength: "Edmonds: six divisions in the assault, with the XI Corps (Guards, 21st and 24th Divisions) and the Cavalry Corps in general reserve"
+    casualties: "Edmonds: 61,713 (2,466 officers and 59,247 other ranks) with the subsidiary attacks, 2,013 officers and 48,367 other ranks without them, 25 September – 16 October; NAM: over 50,000"
+  - name: "German Sixth Army"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria", "Friedrich Sixt von Armin"]
+    strength: "Edmonds: four regiments of the 117th and 14th Divisions in the line at the start, reinforced by the Guard Corps"
+    casualties: "Edmonds: about 26,000 opposite the British"

@@ -1,0 +1,25 @@
+lnglat: [4.40, 51.22]
+name: "Siege of Antwerp"
+date: "28 September – 10 October 1914"
+result: "German victory: the fortress gives up on 9 and 10 October, but the Belgian field army escapes west to the Yser"
+source: https://en.wikipedia.org/wiki/Siege_of_Antwerp_(1914)
+images: [antwerp-fort-wrecked-1914]
+default_language: en
+families:
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  belgian: { color: "#c99a06", color_dark: "#f2c94c" }
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+sides:
+  - name: "German Empire"
+    color: german
+    commanders: ["Hans von Beseler"]
+    strength: "Edmonds: about six divisions and 173 heavy and super-heavy guns"
+  - name: "Belgium"
+    color: belgian
+    commanders: ["Albert I", "Victor Deguise"]
+    strength: "De Broqueville, in Edmonds: a field army of about 65,000 and a garrison of about 80,000"
+    casualties: "Disputed: few prisoners by the German account in Edmonds; about 30,000 taken and 33,000 interned by Dumoulin"
+  - name: "Royal Naval Division"
+    color: british
+    commanders: ["Archibald Paris"]
+    casualties: "Edmonds: 57 killed, 138 wounded, 936 prisoners, 1,479 interned in the Netherlands"

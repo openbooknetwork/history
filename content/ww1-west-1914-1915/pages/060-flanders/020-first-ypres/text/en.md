@@ -1,0 +1,9 @@
+East of [Ypres](@ypres-first-ypres) a low ridge curves round the town, and here the armies fight over the last stretch of the front where a flank might still be turned. German orders make Calais the goal of the whole campaign of the year. For Erich von Falkenhayn, chief of the German General Staff, failure could cut his armies off from the Belgian coast. By one account, had the Allies given way here, the rest of Belgium would have been lost and the Germans would have reached Calais.
+
+Duke Albrecht of Württemberg's German Fourth Army is new, formed in mid-October from Hans von Beseler's III Reserve Corps, freed by the fall of Antwerp, and four reserve corps newly raised in Germany. It is to force a way through the line of the Allies anywhere between Menen (then Menin) and the coast. Raised since August, the new corps mix volunteers with older reservists. Hastily trained, they are short of guns, and many of their officers come from the reserve or the retired list. The share of volunteers among the men is disputed: three in four by one count, no more than three in ten by another. To the south the German Sixth Army of Crown Prince Rupprecht holds the front from Arras to east of Armentières.
+
+@image german-reserve-volunteers-1914
+
+The French general Ferdinand Foch, with no formal command over the British or the Belgians, coordinates the armies of the Allies in Flanders. Sir John French commands the BEF. Its 7th Division holds the ridge from Zandvoorde through [Geluveld](@gheluvelt) (then Gheluvelt) to [Zonnebeke](@zonnebeke). On 21 October Sir Douglas Haig's I Corps takes the line on its left, from Zonnebeke by [Langemark](@langemarck) (then Langemarck) to Bikschote (then Bixschoote). South of Ypres the rest of the BEF holds the line through [Mesen](@messines-first-ypres) (then Messines) towards La Bassée.
+
+The strength of each side is disputed too, and each counts the other as the stronger.

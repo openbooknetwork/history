@@ -1,0 +1,21 @@
+lnglat: [4.59, 49.21]
+name: "Second Battle of Champagne"
+date: "25 September – October 1915"
+result: "German defensive success; the French break the German front position and take Tahure, but are stopped at the second position, about 4 km on (Doughty)"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Champagne
+default_language: en
+images: [second-champagne-1915-card]
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Joseph Joffre", "Noël de Castelnau", "Philippe Pétain", "Fernand de Langle de Cary"]
+    strength: "Edmonds: 20 divisions in the first line, 7 in the second; Falkenhayn: 35 divisions in all"
+    casualties: "Edmonds: 143,567 (25 September – 7 October); Foley: 145,000"
+  - name: "German Empire"
+    color: german
+    commanders: ["Karl von Einem", "Fritz von Lossberg"]
+    strength: "Edmonds: 6 divisions in line at the start; Doughty: the equivalent of 16 divisions in all"
+    casualties: "Edmonds: 85,000; Der Weltkrieg: 81,000 (22 September – 14 October)"

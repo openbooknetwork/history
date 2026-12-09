@@ -1,0 +1,80 @@
+- id: the-plan-for-the-autumn
+  title: "The Plan for the Autumn"
+  date: "July – September 1915"
+  when: 1915-07
+  tells: >-
+    In the summer the Germans drive the Russians out of Galicia and Poland. Joffre meets the allies at Chantilly on
+    7 July and plans a double blow for the autumn: the main one in Champagne, the second in Artois, made by the
+    French Tenth Army with the British beside it. Sir John French and Haig do not like the ground at Loos, but on
+    21 August Kitchener orders them to attack, and they agree to attack there. Falkenhayn wrote that he expected
+    the blow in Champagne, but the German official history says he did not think an offensive likely. Either way he
+    has to bring the Guard Corps and the X Corps back from the East just before it falls. From July the Germans
+    build a second position behind their whole front.
+  rests_on: ["090.1", "090.2", "090.3", "090.4", "090.5", "090.6", "090.7", "090.8", "090.9", "090.10"]
+  markers: [chantilly-conference, loos-ground-1915, prosnes, ville-sur-tourbe]
+  battles: []
+- id: champagne-1915
+  title: "Champagne"
+  date: "25 September – October 1915"
+  when: 1915-09-25
+  tells: >-
+    After three days of bombardment the French Second and Fourth Armies attack in Champagne on 25 September, on and
+    east of the Souain – Somme-Py road. They break through the German front position in four places but are
+    stopped at the second position behind it, where the wire is not cut. Falkenhayn forbids a German withdrawal
+    and sends in the X Corps. Attacks on the second position up to 29 September make only small breaches. The
+    French attack again on 6 October and take Tahure. The authors end the battle on different dates, from 14
+    October to 6 November, with a few kilometres won.
+  rests_on: ["090.5", "090.9", "090.10", "090.11", "090.12", "090.13", "090.14", "090.15", "090.16", "090.17", "090.18", "090.19", "090.20", "090.21"]
+  markers: [souain, somme-py, tahure, massiges]
+  battles:
+    - { id: second-champagne-1915, phases: false }
+- id: artois-and-loos
+  title: "Artois: Vimy Ridge and Loos"
+  date: "25 September – 13 October 1915"
+  when: 1915-09-25
+  tells: >-
+    On the same day the French Tenth Army attacks Vimy Ridge again. It takes Souchez on 26 September and reaches
+    Point 140, the highest point of the ridge, on the 28th, but it holds the crest only in places and stops in
+    October. North of it Haig's British First Army is to attack between the La Bassée canal and Lens, at Loos and
+    Hulluch. Sir John French keeps the reserve under his own hand, far behind the front. The phase pages tell
+    Loos.
+  rests_on: ["090.9", "090.10", "090.22", "090.23", "090.24", "090.25", "090.26", "090.27", "090.28", "090.29", "090.30", "090.31", "090.32"]
+  markers: [point-140, souchez-1915-09, loos, hulluch, lillers]
+  battles:
+    - { id: third-artois-1915, phases: false }
+    - { id: loos-1915, phases: true }
+- id: loos-the-gas
+  title: "Loos: the gas"
+  date: "25 September 1915"
+  when: 1915-09-25
+  tells: >-
+    The British First Army attacks behind its own cloud of chlorine, the first British use of gas. In places the
+    wind blows the gas back onto the British trenches. By evening the troops have taken Loos and are inside the
+    German positions near Hulluch and on the Hohenzollern Redoubt, short of the German second position.
+  phase_of: loos-1915
+  markers: []
+  battles: []
+- id: loos-the-reserves
+  title: "Loos: the reserves"
+  date: "26 September – 13 October 1915"
+  when: 1915-09-26
+  tells: >-
+    The two new divisions of the reserve, the 21st and the 24th, come up after night marches and attack the
+    German second position on 26 September; they are thrown back. The fighting for the Hohenzollern Redoubt runs
+    on to 13 October, and the gains of the first day shrink to a narrow salient round Loos.
+  phase_of: loos-1915
+  markers: []
+  battles: []
+- id: the-end-of-1915
+  title: "The End of 1915"
+  date: "December 1915"
+  when: 1915-12
+  tells: >-
+    In December Sir John French gives up his command and Haig takes it. The authors weigh the causes differently:
+    the quarrel over the reserves at Loos, the losses of the whole year, his health. At Chantilly the allies agree
+    to attack together on every front in 1916. The page ends with what the year cost the armies of the West, how
+    little the line moved for it, and what Falkenhayn drew from the autumn: that a mass break-through had no
+    prospect of success.
+  rests_on: ["090.31", "090.51", "090.52", "090.53", "090.54", "090.55", "090.56", "090.57", "090.58", "090.59"]
+  markers: [second-chantilly-conference, saint-omer-1915-12, loos-pocket-1915, tahure-line-1915, souchez-line-1915]
+  battles: []

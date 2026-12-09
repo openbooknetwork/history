@@ -38,3 +38,4 @@
 - step edit, read, story, revise: not run — they wait for the battle
 - the story does not pass `story`: 7 of 81 build tasks are blocked. `harita check`, `rules_lint`, `generated_check` and `names_check` print ok; cost so far 248.05 usd (the agents the container restart cut off are not counted)
 - session build-20261209T001210-8f841b05: left open, it has work left
+- pull request: https://github.com/openbooknetwork/history/pull/6, a draft into ww1-west-1917-brief

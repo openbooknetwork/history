@@ -1,0 +1,29 @@
+--- /tmp/claude-0/s/740180558077/scratchpad/engine.orig.mjs	2026-12-09 08:29:21.644575918 +0000
++++ node_modules/@openbooknetwork/harita/src/engine.mjs	2026-12-09 08:29:21.662808729 +0000
+@@ -377,7 +377,7 @@
+   // the cleaned shapes follow from these inputs alone, so a build that leaves them as they were reads the cache
+   const zoneKey = hash({ code: GEOMETRY_CODE, extent: M.extent, land: M.land, smoothing: M.smoothing, pages: pageZones,
+     prio: Object.fromEntries(Object.keys(M.families).map(f => [f, prio(f)])), zones: ordered.map(z => [z.id, z.family, z.clipNames, z.geometry]) });
+-  return { together, prio, ordered, zoneKey, zoneFile: path.join(cache, 'stories', path.basename(where), 'zones.json') };
++  return { together, prio, ordered, zoneKey, zoneFile: path.join(cache, 'stories', path.basename(where), `zones-${String(zoneKey).slice(0, 20)}.json`), zoneLast: path.join(cache, 'stories', path.basename(where), 'zones.json') };
+ }
+ 
+ function bundle(content, ctx) {
+@@ -437,7 +437,7 @@
+   // --- clean zones: trim by family priority, round the shared boundaries once, clip to land, validate ---
+   // zones only trim and overlap check against zones that share a page with them, so a 1915 beachhead
+   // never cuts a hole in a 1919 occupation zone
+-  const { together, prio, ordered, zoneKey, zoneFile } = zoneInputs(E, M, pages, ctx);
++  const { together, prio, ordered, zoneKey, zoneFile, zoneLast } = zoneInputs(E, M, pages, ctx);
+   const cached = readCache(zoneFile);
+   let shapes, zoneLines;
+   if (cached?.key === zoneKey) {
+@@ -447,7 +447,7 @@
+     // ctx.overlaps is the list a check hands in: each overlap goes on it, and the shapes are kept only where there is none
+     const clashes = ctx.overlaps ?? null;
+     ({ shapes, lines: zoneLines } = cleanZones({ ordered, prio, together, smoothing: M.smoothing, where, log, fail, clash: clashes && (line => clashes.push(line)) }));
+-    if (!clashes?.length) writeCache(zoneFile, { key: zoneKey, shapes, lines: zoneLines });
++    if (!clashes?.length) { writeCache(zoneFile, { key: zoneKey, shapes, lines: zoneLines }); writeCache(zoneLast, { key: zoneKey, shapes, lines: zoneLines }); }
+   }
+   // a check reads the zones as the build cleans them and goes no further
+   if (ctx.overlaps) return null;

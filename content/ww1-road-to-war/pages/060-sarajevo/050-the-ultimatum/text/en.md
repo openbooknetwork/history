@@ -2,7 +2,7 @@ The French president, Raymond Poincaré, and his prime minister, René Viviani, 
 
 @image poincare-in-russia-1914
 
-[Vienna](@vienna-july-1914) times its note by his ship. The ultimatum must not reach St Petersburg while he is still there, so it is set for five in the afternoon of 23 July. At the last moment, on the advice of Gottlieb von Jagow, the German foreign secretary, it is put back an hour, to make sure that Poincaré is well out on the Baltic before the news can reach Russia.
+[Vienna](@vienna-july-1914) times its note by his ship. The ultimatum must not reach St Petersburg while he is still there, so it is set for five in the afternoon of 23 July. At the last moment, on the advice of Gottlieb von Jagow, the German foreign secretary, it is put back an hour, to make sure that Poincaré is well out at sea before the news can reach Russia.
 
 @image giesl-von-gieslingen
 

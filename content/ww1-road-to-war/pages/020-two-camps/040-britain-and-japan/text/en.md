@@ -8,4 +8,4 @@ Two months earlier, in February 1904, with the British allied to Japan and the F
 
 @image tsushima-1905-battle
 
-In September 1905 the two sides make peace at Portsmouth, New Hampshire, brokered by the American president Theodore Roosevelt. Japan holds on to Korea and to South Manchuria with Lüshun, and Russia cedes it the south of Sakhalin. At home a revolution shakes the throne of Tsar Nicholas II and brings Russia a parliament, the Duma. [St Petersburg](@st-petersburg-1907) comes out of the war beaten and weak.
+In September 1905 the two sides make peace at Portsmouth, New Hampshire, with the American president Theodore Roosevelt helping to broker it. Japan holds on to Korea and to South Manchuria with Lüshun, and Russia cedes it the south of Sakhalin. At home a revolution shakes the throne of Tsar Nicholas II and brings Russia a parliament, the Duma. [St Petersburg](@st-petersburg-1907) comes out of the war beaten and weak.

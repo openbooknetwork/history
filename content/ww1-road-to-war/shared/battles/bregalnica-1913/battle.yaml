@@ -1,0 +1,20 @@
+lnglat: [22.25, 41.80]
+name: "Battle of the Bregalnica"
+date: "30 June – 8 July 1913"
+result: "Serbian victory; the Bulgarian Fourth Army is thrown back towards its starting line"
+source: https://en.wikipedia.org/wiki/Battle_of_Bregalnica
+default_language: en
+families:
+  serbia: { color: "#7b3f9e", color_dark: "#b886d6" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+sides:
+  - name: "Serbia"
+    color: serbia
+    commanders: ["Radomir Putnik", "Crown Prince Alexander"]
+    strength: "Wikipedia: the First Army 105,000 and the Third 70,000, with a Montenegrin division"
+    casualties: "Wikipedia: 16,620, of whom 3,000 killed. The Serbian staff, in the Carnegie report: 3,200 in the night attack alone"
+  - name: "Bulgaria"
+    color: bulgaria
+    commanders: ["Stiliyan Kovachev"]
+    strength: "Wikipedia: the Fourth Army, about 100,000 to 116,000"
+    casualties: "Wikipedia: more than 20,000"

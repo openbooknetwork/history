@@ -1,0 +1,9 @@
+A German general, Otto Liman von Sanders, signs a contract with the Ottoman government in November 1913. He is to lead forty-two German officers and rebuild the Ottoman army, and he is also to command the First Army Corps, the troops stationed in [Istanbul](@constantinople-early-1914) (then Constantinople). On 14 December 1913 Liman arrives in the city.
+
+The instructors do not trouble Russia. The command does. Sergei Sazonov, the Russian foreign minister, sees a German general at the head of the troops in the Ottoman capital as a threat to Russia's hopes for [the Straits](@the-straits), the Bosporus and the Dardanelles. France backs [St Petersburg](@st-petersburg-early-1914) at once, and Britain later: a German in that post, the French warn, would hand Germany "the key to the Straits".
+
+The Russian premier, Vladimir Kokovtsov, stops in [Berlin](@berlin-early-1914) on his way home from France. He asks the chancellor, Theobald von Bethmann Hollweg, and Kaiser Wilhelm II to let Liman only inspect troops, or to move the corps away from the capital.
+
+On 13 January 1914 Kokovtsov chairs a conference of Russian ministers. They weigh seizing Trabzon (then Trebizond) to force the Ottomans' hand, and the war minister and the chief of staff declare Russia ready for war with Germany. The conference resolves to use force only if France and Britain join in.
+
+Germany gives way. On 14 January the Kaiser promotes Liman to general of cavalry. His contract sets his Ottoman rank a step above his German one, which makes him a marshal, too senior to keep the corps. He stays as head of the mission and Inspector General of the Ottoman army, and Russia accepts it. Soon after, Kokovtsov is out of office. By one reading the affair is settled because Germany is willing to yield and France and Britain hold Russia back. Berlin, by that reading, takes a lesson from it: Britain may not stand behind a Russian bluff.

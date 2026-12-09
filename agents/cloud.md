@@ -74,7 +74,8 @@ At the end of each step:
    to `transcripts-pack/`. The transcripts end with the session, and they say why a step cost what it did.
 3. Run `uv run python -m story.tools.pack pack all --story <story>`. It adds what is new among the story's review
    rounds, the snapshots they name, its Wikipedia files, its image originals and its agents' records to
-   `packs/`, as "Packs" in `agents/overseer.md` says. Whoever goes on with the story on another machine needs
+   `packs/`, as "Packs" in `agents/overseer.md` says. It adds the references too, sealed, where the environment
+   holds their key in `STORY_PACK_KEY`, and passes over them where it does not: make no key in a cloud session. Whoever goes on with the story on another machine needs
    them: the build that finds the images runs there.
 4. Save with the step's name in the message, `--shared`, `--also transcripts-pack packs`, and `--push`. The branch then
    reads as the plan unfolded, and a container that is taken away loses one step at the most.

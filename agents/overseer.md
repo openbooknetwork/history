@@ -241,6 +241,7 @@ branch, as zip archives under GitHub's 50 MB a file, in the folder `packs/`. Eac
 | `reviews` | the rounds of every review of the story's sessions, from `.winslow/local/reviews/` |
 | `snapshots` | the work as it stood at each fingerprint those rounds name, from `.winslow/local/snapshots/` |
 | `wikipedia` | the Wikipedia articles the story's agents read and quote, from its `.wikipedia/` |
+| `references` | the books, papers and pages they read and quote, from its `.references/`, sealed |
 | `images` | the originals of the story's images: its own, and those of `content/shared/images/` it names |
 | `agents` | the launcher's record of each agent it ran for the story, from `.winslow/local/agents/` |
 
@@ -265,9 +266,17 @@ work as it stood at the last pack: pack again after the last launcher run, or th
     names;
   - anything else, such as an archive that is missing or broken: the branch was not pulled whole. Abort and
     report the line it printed.
-- **What a pack does not carry.** The references, `.references/`: they hold books and papers that may not be
-  published, and a pack on a pushed branch is published. Run `./node_modules/.bin/harita sources <story>` after the
-  unpack: it fetches what is missing. `costs.jsonl`, the launcher's cost lines of every story of a machine: each
+- **The references are sealed.** They hold books and papers that may not be published, and a pack on a pushed
+  branch is published. So the kind `references` is encrypted with a key that is on the machine and never in the
+  repo: the text of the environment variable `STORY_PACK_KEY`, or of the file `~/.config/story-pack/key`.
+  `uv run python -m story.tools.pack key` makes that file where there is none; its owner copies it to each
+  machine that packs or unpacks, by a way that is not this repo. Never print a key, write one into a file of the
+  repo or put one in a commit, and never make a new key to get past a pack that does not open. On a machine
+  without the key, `pack all` and `unpack all` pass over the references and say so, with status 0: run
+  `./node_modules/.bin/harita sources <story>` after the unpack, which fetches what is missing. A pack that does
+  not open with this machine's key was sealed with another: the unpack ends with status 1 and has written
+  nothing of any kind. Report its line.
+- **What a pack does not carry.** `costs.jsonl`, the launcher's cost lines of every story of a machine: each
   agent's own record holds its cost. The session: the launcher starts a new one, and the tasks' checks read the work
   and the rounds, so it asks for what the old one asked. An agent that was at work when the launcher stopped: its task
   is asked again from the files it left.

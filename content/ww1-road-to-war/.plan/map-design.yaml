@@ -1,0 +1,576 @@
+extent: [-11, 29, 46, 62]        # west, south, east, north
+land: ["Portugal", "Spain", "Andorra", "France", "Monaco", "United Kingdom", "Ireland", "Belgium", "Netherlands", "Luxembourg", "Germany", "Switzerland", "Liechtenstein", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Belarus", "Poland", "Lithuania", "Latvia", "Estonia", "Russia", "Denmark", "Norway", "Sweden", "Finland", "Turkey", "Cyprus", "N. Cyprus", "Georgia", "Armenia", "Azerbaijan", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Iraq", "Saudi Arabia", "Egypt", "Libya", "Tunisia", "Algeria", "Morocco"]
+countries: ["Portugal", "Spain", "Andorra", "France", "Monaco", "United Kingdom", "Ireland", "Belgium", "Netherlands", "Luxembourg", "Germany", "Switzerland", "Liechtenstein", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Belarus", "Poland", "Lithuania", "Latvia", "Estonia", "Russia", "Denmark", "Norway", "Sweden", "Finland", "Turkey", "Cyprus", "N. Cyprus", "Georgia", "Armenia", "Azerbaijan", "Iran", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Iraq", "Saudi Arabia", "Egypt", "Libya", "Tunisia", "Algeria", "Morocco"]
+max_zoom: 16
+smoothing: 4
+families:
+  # --- the great powers ---
+  - id: alsace-lorraine
+    state: "Alsace-Lorraine, the land France ceded to the German Empire in 1871, drawn in the German colour with a hatch."
+    priority: 0
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    pattern: hatch
+    aliases: ["reichsland"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: germany
+    state: "The German Empire, proclaimed on 18 January 1871. Its colonies lie outside the box and are not drawn."
+    priority: 4
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "prussia"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: france
+    state: "France, with Algeria, Tunisia from 1881 and Morocco from 1912, as far south as the box goes."
+    priority: 5
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french"]
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: britain
+    state: "Britain: Great Britain and Ireland, Gibraltar, Malta, and Cyprus from 1878."
+    priority: 6
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british"]
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: austria-hungary
+    state: "Austria-Hungary, with Bosnia and Herzegovina from the annexation of October 1908."
+    priority: 7
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["austro-hungarian", "austria"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: bosnia-occupied
+    state: "Bosnia and Herzegovina under Austro-Hungarian occupation, 1878 to 1908, still under the sultan in name."
+    priority: 1
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    pattern: hatch
+    sections: ["010", "020", "030"]
+  - id: russia
+    state: "The Russian Empire, as far as the box goes: Finland, the Baltic provinces, Russian Poland, European Russia and the Caucasus."
+    priority: 3
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["russian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: italy
+    state: "The Kingdom of Italy, with the Libyan coast and the Dodecanese from 1911 and 1912, and Libya after the peace of Ouchy."
+    priority: 2
+    color: "#72a31f"
+    color_dark: "#b2e160"
+    aliases: ["italian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: ottoman
+    state: "The Ottoman Empire, without the lands it held in name only: Egypt, Tunis, Eastern Rumelia, Bosnia and Herzegovina."
+    priority: 17
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    aliases: ["ottomans"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: eastern-rumelia
+    state: "Eastern Rumelia, the autonomous Ottoman province of 1878 to 1885, drawn in the Ottoman colour with a hatch."
+    priority: 1
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    pattern: hatch
+    sections: ["010"]
+  - id: egypt
+    state: "Egypt, the khedive's land under British occupation from 1882, drawn in the British colour with dots."
+    priority: 16
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    pattern: dots
+    sections: ["020", "030", "040", "050", "060", "070"]
+  # --- the Balkan states ---
+  - id: serbia
+    state: "Serbia, independent from the Treaty of Berlin of 1878."
+    priority: 8
+    color: "#7b3f9e"
+    color_dark: "#b886d6"
+    aliases: ["serbian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: bulgaria
+    state: "Bulgaria: the principality of 1878, with Eastern Rumelia from 1885, independent from 5 October 1908."
+    priority: 9
+    color: "#24bcbc"
+    color_dark: "#7ae6e6"
+    aliases: ["bulgarian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: romania
+    state: "Romania, independent from the Treaty of Berlin of 1878."
+    priority: 10
+    color: "#5e4226"
+    color_dark: "#b7824e"
+    aliases: ["romanian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: montenegro
+    state: "Montenegro, independent from the Treaty of Berlin of 1878."
+    priority: 11
+    color: "#6d4c41"
+    color_dark: "#a88a7f"
+    pattern: dots
+    aliases: ["montenegrin"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: greece
+    state: "The Kingdom of Greece."
+    priority: 12
+    color: "#1f35a3"
+    color_dark: "#6076e1"
+    pattern: hatch
+    aliases: ["greek"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: albania
+    state: "Albania, proclaimed at Valona on 28 November 1912, in the borders the powers gave it."
+    priority: 13
+    color: "#c0ca33"
+    color_dark: "#dce775"
+    pattern: dots
+    aliases: ["albanian"]
+    sections: ["040", "050", "060", "070"]
+  - id: balkan-league
+    state: "The Ottoman lands in Europe the armies of the Balkan League held, 1912 to 1913, drawn as one."
+    priority: 1
+    color: "#9e9ac8"
+    color_dark: "#c5c2e8"
+    pattern: cross
+    aliases: ["league", "allies"]
+    sections: ["040"]
+  # --- the smaller states of the west ---
+  - id: belgium
+    state: "Belgium, neutral by the treaty of 1839."
+    priority: 14
+    color: "#a69e59"
+    color_dark: "#d2cfac"
+    aliases: ["belgian"]
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: netherlands
+    state: "The Netherlands."
+    priority: 14
+    color: "#e8650a"
+    color_dark: "#ff8f40"
+    pattern: hatch
+    aliases: ["dutch"]
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: luxembourg
+    state: "The Grand Duchy of Luxembourg, neutral by the treaty of 1867."
+    priority: 14
+    color: "#16a085"
+    color_dark: "#5fd3bc"
+    pattern: dots
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: other-states
+    state: "The other states of Europe, whose borders no page needs, drawn as one: Spain, Portugal, Switzerland, Denmark, Sweden and Norway."
+    priority: 19
+    color: "#a36a1f"
+    color_dark: "#e1a960"
+    pattern: dots
+    aliases: ["spain", "neutrals"]
+    sections: ["010", "020", "030", "050", "060", "070"]
+  # --- Africa ---
+  - id: morocco
+    state: "The Sultanate of Morocco before the French protectorate of 1912."
+    priority: 16
+    color: "#b03a7a"
+    color_dark: "#e07ab0"
+    pattern: cross
+    aliases: ["moroccan"]
+    sections: ["020", "030"]
+zones:
+  # ===== the great powers =====
+  - id: germany-1871
+    family: germany
+    land: "The German Empire of 1871 without Alsace-Lorraine: Prussia with its Polish provinces, East Prussia and Schleswig, and the south German states."
+    years: "1871 to 1914"
+    basis: "By states, with no line in the sources: the Prussian-led confederation and the south German states of 010.2. The outer border is drawn as it stood in 1871 to 1914, a reconstruction."
+    claims: ["010.2"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: alsace-lorraine-1871
+    family: alsace-lorraine
+    land: "Alsace (Bas-Rhin and Haut-Rhin) without Belfort and its district, and north-eastern Lorraine with Metz."
+    years: "1871 to 1914"
+    basis: "The line of Article 1 of the preliminaries of 26 February 1871 as the Treaty of Frankfurt changed it round Belfort and Thionville, along the south-west edge of the arrondissement of Metz."
+    claims: ["010.5", "010.6"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+    pages: { "030": ["bosnia-annexed", "russia-gives-way", "navy-scare", "the-panther-at-agadir", "italy-in-libya"] }
+  - id: france-1871
+    family: france
+    land: "France without Alsace-Lorraine, with Corsica, and Algeria as far south as the box goes."
+    years: "1871 to 1881"
+    basis: "France as Frankfurt left it, by the line of the German zone; Algeria in its coastal provinces, a reconstruction, since no claim gives it."
+    claims: ["010.5", "010.6"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-new-empire", "three-emperors-and-berlin"] }
+  - id: france-1881
+    family: france
+    land: "France without Alsace-Lorraine, with Corsica, and Algeria and Tunisia as far south as the box goes."
+    years: "1881 to 1912"
+    basis: "France of 1871 and Tunis, which it took in 1881, by the beylik's border with no line in the sources."
+    claims: ["010.28"]
+    reconstruction: "true"
+    sections: ["010", "020", "030"]
+    pages: { "010": ["the-alliances", "reinsurance-and-the-fall"] }
+  - id: france-1912
+    family: france
+    land: "France without Alsace-Lorraine, with Corsica, Algeria, Tunisia and the French protectorate of Morocco, less Spain's zone in the north, as far south as the box goes."
+    years: "1912 to 1914"
+    basis: "France of 1881 and Morocco by the Treaty of Fez, by the sultanate's borders; the Spanish zone round Larache is left out with no line in the sources."
+    claims: ["010.28", "030.37", "030.41", "030.43"]
+    reconstruction: "true"
+    sections: ["050", "060", "070"]
+  - id: britain-1871
+    family: britain
+    land: "Great Britain and Ireland, with Gibraltar and Malta."
+    years: "1871 to 1878"
+    basis: "The kingdom's own islands, whose coast is its border; Gibraltar and Malta by their coasts. No claim speaks of them."
+    claims: []
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-new-empire"] }
+  - id: britain-1878
+    family: britain
+    land: "Great Britain and Ireland, with Gibraltar, Malta and Cyprus, which Britain ran from 1878."
+    years: "1878 to 1914"
+    basis: "By coasts; Cyprus under British rule from 1878 rests on no claim, a reconstruction."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "050", "060", "070"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"] }
+  - id: egypt-1882
+    family: egypt
+    land: "Egypt as far south as the box goes: the Delta, Cairo, the Suez Canal and Sinai north of the 29th parallel."
+    years: "1882 to 1914"
+    basis: "Egypt by its western frontier and Sinai, with no line in the sources, cut at the box's southern edge; Britain's hold on Egypt is 020.21."
+    claims: ["020.21"]
+    reconstruction: "true"
+    sections: ["020", "030", "040", "050", "060", "070"]
+    pages: { "020": ["fashoda", "britain-and-japan"], "030": ["italy-in-libya"] }
+  - id: austria-hungary-1867
+    family: austria-hungary
+    land: "Austria-Hungary as the Compromise of 1867 left it, with Galicia, Bohemia, Transylvania, Croatia and Dalmatia, without Bosnia and Herzegovina."
+    years: "1871 to 1908"
+    basis: "The monarchy's border of 1867 to 1914, which no claim gives: a reconstruction."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030"]
+    pages: { "030": ["bosnia-annexed"] }
+  - id: bosnia-occupied-1878
+    family: bosnia-occupied
+    land: "Bosnia and Herzegovina, without the Sanjak of Novi Pazar."
+    years: "1878 to 1908"
+    basis: "The two Ottoman provinces given to Austria-Hungary to occupy at Berlin, by their old borders, with no line in the sources; the Sanjak stays Ottoman."
+    claims: ["010.18"]
+    reconstruction: "true"
+    sections: ["010", "020", "030"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"], "030": ["bosnia-annexed"] }
+  - id: austria-hungary-1908
+    family: austria-hungary
+    land: "Austria-Hungary of 1867 with Bosnia and Herzegovina, without the Sanjak of Novi Pazar."
+    years: "1908 to 1914"
+    basis: "The monarchy of 1867 and the annexation of 6 October 1908, by the provinces' borders; the garrisons left the Sanjak. No line in the sources."
+    claims: ["030.6", "030.9", "030.24"]
+    reconstruction: "true"
+    sections: ["030", "040", "050", "060", "070"]
+    pages: { "030": ["russia-gives-way", "navy-scare", "the-panther-at-agadir", "italy-in-libya"] }
+  - id: russia-1871
+    family: russia
+    land: "The Russian Empire before the Congress of Berlin, as far as the box goes: Finland, the Baltic provinces, Russian Poland, European Russia and the Caucasus, without southern Bessarabia, Kars and Batum."
+    years: "1871 to 1878"
+    basis: "The empire's border before Berlin, which no claim gives: a reconstruction, by what 010.18 says Russia regained."
+    claims: ["010.18"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-new-empire"] }
+  - id: russia-1878
+    family: russia
+    land: "The Russian Empire as far as the box goes, with southern Bessarabia, and Kars and Batum between the Black and the Caspian Seas."
+    years: "1878 to 1914"
+    basis: "The gains of the Treaty of Berlin by districts, with no line; the rest of the border as in 1878 to 1914, a reconstruction. Port Arthur and Sakhalin, which changed hands in 1898 and 1905, lie outside the box, so the land inside it is the same to 1914."
+    claims: ["010.18"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"] }
+  - id: italy-1871
+    family: italy
+    land: "The Kingdom of Italy, with Rome, Sicily and Sardinia."
+    years: "1871 to 1911"
+    basis: "The kingdom's border of 1870 to 1914, which no claim gives: a reconstruction."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030"]
+    pages: { "030": ["bosnia-annexed", "russia-gives-way", "navy-scare", "the-panther-at-agadir"] }
+  - id: italy-1911
+    family: italy
+    land: "The Kingdom of Italy, with small enclaves round Tripoli, Homs, Benghazi, Derna and Tobruk, and the twelve islands of the Dodecanese."
+    years: "1911 to 1912"
+    basis: "The ports Italy took in October 1911 and held as enclaves on the coast, and the islands of 1912. No source gives an enclave's extent: each is a small reconstructed ring round its town."
+    claims: ["030.49", "030.51", "030.53"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["italy-in-libya"] }
+  - id: italy-1912
+    family: italy
+    land: "The Kingdom of Italy, with Tripolitania and Cyrenaica as far south as the box goes, and the Dodecanese."
+    years: "1912 to 1914"
+    basis: "Libya by the peace of Ouchy and the islands Italy kept; Libya's border inland and with Egypt is drawn as on later maps, a reconstruction, and Italy held no more than the coast in fact."
+    claims: ["030.51", "030.54", "030.55"]
+    reconstruction: "true"
+    sections: ["040", "050", "060", "070"]
+  # ===== the Ottoman Empire, stage by stage =====
+  - id: ottoman-1878
+    family: ottoman
+    land: "The Ottoman Empire after the Congress of Berlin: Thrace, Macedonia, Albania, Epirus, Thessaly, Kosovo and the Sanjak of Novi Pazar in Europe; Anatolia, the Arab provinces, Crete, Tripolitania and Cyrenaica."
+    years: "1878 to 1881"
+    basis: "Berlin's settlement by states and provinces: Macedonia handed back, Bulgaria, Eastern Rumelia and Bosnia taken out. No line in the sources."
+    claims: ["010.16", "010.17", "010.18"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances"] }
+  - id: ottoman-1881
+    family: ottoman
+    land: "The Ottoman Empire of 1878 without Thessaly and Arta, and without Cyprus."
+    years: "1881 to 1912"
+    basis: "The empire of 1878 less the Greek gain of 1881 and Cyprus, neither of which a claim gives: a reconstruction. Crete is drawn Ottoman to 1912, though autonomous from 1898."
+    claims: ["010.16", "010.17", "010.18"]
+    reconstruction: "true"
+    sections: ["010", "020", "030"]
+    pages: { "010": ["reinsurance-and-the-fall"], "030": ["bosnia-annexed", "russia-gives-way", "navy-scare", "the-panther-at-agadir"] }
+  - id: ottoman-1911
+    same_as: ottoman-1881
+    family: ottoman
+    years: "1911 to 1912"
+    claims: ["030.49", "030.51"]
+    sections: ["030"]
+    pages: { "030": ["italy-in-libya"] }
+  - id: ottoman-1912
+    family: ottoman
+    land: "The Ottoman Empire of 1881 without Tripolitania, Cyrenaica and the Dodecanese: in Europe, Thrace, Macedonia, Albania, Epirus, Kosovo and the Sanjak."
+    years: "October 1912"
+    basis: "The empire of 1881 less what the peace of Ouchy and the Italian hold took; Ottoman Europe as before, by provinces with no line."
+    claims: ["030.54", "030.55", "040.3"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["the-balkan-league", "kumanovo-and-lule-burgas"] }
+  - id: ottoman-1912-armistice
+    family: ottoman
+    land: "What the Ottomans still held in Europe at the armistice: eastern Thrace behind the Chataldzha lines, the Gallipoli peninsula, besieged Adrianople, Janina and Scutari with their ground, and central Albania round Valona."
+    years: "November 1912 to January 1913"
+    basis: "No source gives the line at the armistice: a reconstruction from the fortresses that held out, the Chataldzha line and the retreat from Lule Burgas."
+    claims: ["040.13", "040.15", "040.17", "040.18", "040.19"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["salonika-and-chataldzha"] }
+  - id: ottoman-1913-london
+    family: ottoman
+    land: "The Ottoman Empire east of the line from Enos to Midia: Constantinople and a strip of eastern Thrace, Anatolia and the Arab provinces."
+    years: "1913"
+    basis: "The Enos–Midia line of the Treaty of London, drawn straight between the two towns."
+    claims: ["040.29"]
+    sections: ["040"]
+    pages: { "040": ["adrianople-janina-scutari", "the-second-balkan-war"] }
+  - id: ottoman-1913
+    family: ottoman
+    land: "The Ottoman Empire of the Treaty of Constantinople: eastern Thrace to the Maritsa with Adrianople, Kirk Kilisse and Lule Burgas, Anatolia and the Arab provinces."
+    years: "1913 to 1914"
+    basis: "The border from Enos up the Maritsa and round beyond Adrianople to the Black Sea, as 040.42 gives it; its course beyond Adrianople is drawn as on later maps."
+    claims: ["040.37", "040.42"]
+    reconstruction: "true"
+    sections: ["040", "050", "060", "070"]
+    pages: { "040": ["the-treaty-of-bucharest", "vienna-s-ultimatum"] }
+  # ===== the Balkan states =====
+  - id: eastern-rumelia-1878
+    family: eastern-rumelia
+    land: "Eastern Rumelia, between the Balkan range and the Rhodope, with Plovdiv."
+    years: "1878 to 1885"
+    basis: "The province Berlin cut from San Stefano's Bulgaria, by its old borders, with no line in the sources."
+    claims: ["010.16"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"] }
+  - id: bulgaria-1878
+    family: bulgaria
+    land: "The Principality of Bulgaria between the Danube and the Balkan range, with Sofia."
+    years: "1878 to 1885"
+    basis: "The principality Berlin made, by its borders as later maps draw them; no line in the sources."
+    claims: ["010.16"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"] }
+  - id: bulgaria-1885
+    family: bulgaria
+    land: "Bulgaria with Eastern Rumelia."
+    years: "1885 to 1913"
+    basis: "The principality and the province joined in September 1885, by their borders of 1878; independent from 1908 on the same land."
+    claims: ["010.16", "010.29", "030.8"]
+    reconstruction: "true"
+    sections: ["020", "030", "040"]
+    pages: { "040": ["the-balkan-league", "kumanovo-and-lule-burgas", "salonika-and-chataldzha", "adrianople-janina-scutari", "the-second-balkan-war"] }
+  - id: bulgaria-1913
+    family: bulgaria
+    land: "Bulgaria of 1885 without southern Dobruja, with Pirin Macedonia and the Aegean strip of Western Thrace from the Mesta to the Ottoman border, with Dedeagatch."
+    years: "1913 to 1914"
+    basis: "The lines of Bucharest and Constantinople: the Tutrakan–Balchik line, the Mesta, and the Maritsa border."
+    claims: ["040.39", "040.40", "040.41", "040.42"]
+    sections: ["040", "050", "060", "070"]
+    pages: { "040": ["the-treaty-of-bucharest", "vienna-s-ultimatum"] }
+  - id: serbia-1878
+    family: serbia
+    land: "Serbia of the Treaty of Berlin, with Niš and Pirot, north of Kosovo and the Sanjak."
+    years: "1878 to 1913"
+    basis: "Independent by the treaty of 1878, whose borders no source read gives: a reconstruction."
+    claims: ["010.17"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"], "040": ["the-balkan-league", "kumanovo-and-lule-burgas", "salonika-and-chataldzha", "adrianople-janina-scutari", "the-second-balkan-war"] }
+  - id: serbia-1913
+    family: serbia
+    land: "Serbia with Kosovo, the eastern half of the Sanjak of Novi Pazar and Vardar Macedonia to the Doiran–Štip–Kočani line and Lake Ohrid."
+    years: "1913 to 1914"
+    basis: "The division of Macedonia at Bucharest by the line 040.39 names; Kosovo and the Sanjak by provinces, the border with Albania as the commissions fixed it, drawn as on later maps."
+    claims: ["040.39", "040.43", "040.47"]
+    reconstruction: "true"
+    sections: ["040", "050", "060", "070"]
+    pages: { "040": ["the-treaty-of-bucharest", "vienna-s-ultimatum"] }
+  - id: montenegro-1878
+    family: montenegro
+    land: "Montenegro of the Treaty of Berlin, with Cetinje and the coast at Antivari."
+    years: "1878 to 1913"
+    basis: "Independent by the treaty of 1878, whose borders no source read gives: a reconstruction."
+    claims: ["010.17"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"], "040": ["the-balkan-league", "kumanovo-and-lule-burgas", "salonika-and-chataldzha", "adrianople-janina-scutari", "the-second-balkan-war"] }
+  - id: montenegro-1913
+    family: montenegro
+    land: "Montenegro with the western half of the Sanjak of Novi Pazar and Peja, without Scutari."
+    years: "1913 to 1914"
+    basis: "No claim gives Montenegro's gains: a reconstruction from Scutari left to Albania (040.28) and the Sanjak divided with Serbia."
+    claims: ["040.28"]
+    reconstruction: "true"
+    sections: ["040", "050", "060", "070"]
+    pages: { "040": ["the-treaty-of-bucharest", "vienna-s-ultimatum"] }
+  - id: romania-1878
+    family: romania
+    land: "Romania of the Treaty of Berlin: Wallachia, Moldavia west of the Prut, and northern Dobruja."
+    years: "1878 to 1913"
+    basis: "Independent by the treaty of 1878; Russia's southern Bessarabia (010.18) sets the Prut, the rest has no line in the sources."
+    claims: ["010.17", "010.18"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"], "040": ["the-balkan-league", "kumanovo-and-lule-burgas", "salonika-and-chataldzha", "adrianople-janina-scutari", "the-second-balkan-war"] }
+  - id: romania-1913
+    family: romania
+    land: "Romania of 1878 with southern Dobruja and Silistra."
+    years: "1913 to 1914"
+    basis: "The line from the Danube just above Tutrakan to the Black Sea south of Balchik."
+    claims: ["040.40"]
+    sections: ["040", "050", "060", "070"]
+    pages: { "040": ["the-treaty-of-bucharest", "vienna-s-ultimatum"] }
+  - id: greece-1864
+    family: greece
+    land: "The Kingdom of Greece south of Thessaly, with the Ionian Islands and the Cyclades."
+    years: "1864 to 1881"
+    basis: "The kingdom's border before 1881, which no claim gives: a reconstruction."
+    claims: []
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances"] }
+  - id: greece-1881
+    family: greece
+    land: "The Kingdom of Greece with Thessaly and Arta."
+    years: "1881 to 1913"
+    basis: "The gain of 1881, which no claim gives: a reconstruction by the border of 1881 to 1912."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040"]
+    pages: { "010": ["reinsurance-and-the-fall"], "040": ["the-balkan-league", "kumanovo-and-lule-burgas", "salonika-and-chataldzha", "adrianople-janina-scutari", "the-second-balkan-war"] }
+  - id: greece-1913
+    family: greece
+    land: "Greece of 1881 with southern Epirus and Janina, Aegean Macedonia with Salonika and Kavala to the Mesta, Crete and the Aegean islands."
+    years: "1913 to 1914"
+    basis: "Macedonia by the line of Bucharest to the mouth of the Mesta; Epirus by Janina's fall and the Albanian border as later maps draw it; Crete with no claim."
+    claims: ["040.25", "040.39"]
+    reconstruction: "true"
+    sections: ["040", "050", "060", "070"]
+    pages: { "040": ["the-treaty-of-bucharest", "vienna-s-ultimatum"] }
+  - id: albania-1913
+    family: albania
+    land: "Albania from Scutari to the border of Epirus, without Dibra and Djakova."
+    years: "1913 to 1914"
+    basis: "The state the London conference made, with Scutari (040.28) and without Dibra and Djakova (040.47); the commissions' line is drawn as on later maps, a reconstruction."
+    claims: ["040.18", "040.20", "040.28", "040.47"]
+    reconstruction: "true"
+    sections: ["040", "050", "060", "070"]
+    pages: { "040": ["adrianople-janina-scutari", "the-second-balkan-war", "the-treaty-of-bucharest", "vienna-s-ultimatum"] }
+  - id: balkan-league-1912
+    family: balkan-league
+    land: "The Ottoman Europe the allies held at the armistice: Kosovo, the Sanjak, Macedonia, northern Albania, southern Epirus but Janina, and Thrace to the Chataldzha lines but Adrianople."
+    years: "November 1912 to January 1913"
+    basis: "No source gives where each army's ground ended, so the allies' land is one zone; its edge against the Ottomans is the reconstruction of ottoman-1912-armistice."
+    claims: ["040.9", "040.11", "040.13", "040.15", "040.16", "040.17", "040.19"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["salonika-and-chataldzha"] }
+  - id: balkan-league-1913
+    family: balkan-league
+    land: "All Ottoman Europe west of the Enos–Midia line, except Albania."
+    years: "1913"
+    basis: "The Treaty of London's cession, west of the straight line from Enos to Midia, less Albania; how the allies held it among themselves no source gives."
+    claims: ["040.25", "040.26", "040.28", "040.29"]
+    sections: ["040"]
+    pages: { "040": ["adrianople-janina-scutari", "the-second-balkan-war"] }
+  # ===== the smaller states of the west =====
+  - id: belgium-1839
+    family: belgium
+    land: "Belgium."
+    years: "1871 to 1914"
+    basis: "The kingdom's border of 1839, the same as today's but for Eupen and Malmedy, which were German: no claim gives it."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: netherlands-1839
+    family: netherlands
+    land: "The Netherlands."
+    years: "1871 to 1914"
+    basis: "The kingdom's border, the same as today's: no claim gives it."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: luxembourg-1867
+    family: luxembourg
+    land: "Luxembourg."
+    years: "1871 to 1914"
+    basis: "The grand duchy's border, the same as today's: no claim gives it."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "050", "060", "070"]
+  - id: other-states-1871
+    family: other-states
+    land: "Spain, Portugal, Switzerland, Denmark without Schleswig, and Sweden with Norway."
+    years: "1871 to 1914"
+    basis: "The states' borders of the years, the same as today's but for Denmark's south, which was German: no claim gives them."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "050", "060", "070"]
+  # ===== Africa =====
+  - id: morocco-1905
+    family: morocco
+    land: "The Sultanate of Morocco, with Fez, Tangier and Agadir, as far south as the box goes."
+    years: "1905 to 1912"
+    basis: "The sultanate by its borders with Algeria and the Sahara as later maps draw them; no line in the sources."
+    claims: ["020.21", "020.28", "030.37"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["tangier-and-algeciras"], "030": ["the-panther-at-agadir"] }
+notes: "The box is [-11, 29, 46, 62], the rule of rules.md: Europe from Ireland to the 46th meridian east, the Mediterranean with North Africa from Morocco to Egypt, Anatolia, the Levant, Mesopotamia and the Caucasus. land and countries name only countries with land inside it; Iran is drawn with its border and no zone, since its sliver inside the box lay outside every state the story colours. Nothing outside the box is drawn: Fashoda and the Congo, Kamerun, Persia and its zones of 1907, Afghanistan, India, China, Korea, Japan, Port Arthur and Sakhalin have no family and no zone, and their pages tell them in the text with the frame on the capitals and the powers the page turns on. So the zones that differed only outside the box are gone: France's Congo of 1898 and 1911 and Germany's Kamerun of 1911 are france-1881 and germany-1871, Britain with India is britain-1878, and Russia with Port Arthur or without southern Sakhalin is russia-1878 to 1914. Zones that run south of the 29th parallel (Algeria, Libya, Egypt, Morocco) are cut at the box's edge, and Russia is drawn as far as the box goes. No folder of content/shared/zones covers these states in 1871 to 1914, so no zone is shared; ataturk-turkish-republic draws its own rumelia-lost, the Ottoman Europe lost in 1912 to 1913, which a map keeper can compare with harita zones --like. Each state changes its zone id at each change of land inside the box: a page takes the stage of its own date, and 010's three-emperors-and-berlin shows the Berlin settlement of 1878 that it tells. The zones of one family never share a page. alsace-lorraine lies on the German Empire, so a page that draws germany-1871 draws alsace-lorraine-1871 too, or the land shows bare. In Libya a zone of a lower priority number lies on a larger one: ottoman-1911 is a copy of ottoman-1881 for the Libyan page alone, so that the Italian enclaves cut it there and nowhere else. The sections whose maps may show a family at its frame's edge (germany, russia and egypt in 040) list it, and plan_check decides whether a page needs it. In the Balkan Wars the allies' gains are one zone, balkan-league, until Bucharest, since no source read gives each army's ground. States whose borders no page needs (Spain, Portugal, Switzerland, Denmark, Sweden and Norway) are one zone, other-states. Not drawn: the Spanish zone of Morocco, which no page turns on. Colours follow napoleonic-wars for France, Britain, Prussia (here Germany), Austria, Russia and the Ottomans, expedition-of-the-thousand's Piedmont-Sardinia for Italy, and ataturk-turkish-republic for Greece, hatched here to set it apart from France."
+read:
+  "010": "eaabd02028c88cd7ab24252564702a2dde1bac8451b6fe2601452670400f177e"
+  "020": "a565db70a5d2b33f7d36324991ee6da97881e6b6b869bd7aa58b93e614c8bc9b"
+  "030": "54f7cc553f19f128ca40e909e2bf08245a2bd5868acd4ce023076b072a6ee0f1"
+  "040": "d75369f8f38755cec390b975acb55294ef2f4599c8b5a61909ae4ee30c0b8651"
+  "050": "dcf5a6e35372c63c38df8dad676f24df485683d59e3dfb3babd0f5d56b0a3396"
+  "060": "18ad8f64e2d131165e15fd212ef528ea91234c0c221b71f73cd620569081cda1"
+  "070": "0931ed0fbdcd85122665e6dfd1d6227e11d64762eb4a9a5da8cfd8a550c872aa"

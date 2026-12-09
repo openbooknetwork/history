@@ -97,8 +97,8 @@ const MATZ = z.est('the front after the Matz, 9 to 12 June: about 9 miles deep o
 const OISE_TN = z.est('the Oise from Thourotte up to Noyon, the edge between the Matz and the salient of the Aisne; no claim names it, and Natural Earth gives the river only as part of a line it calls the Aire', [P.thourotte, [2.92, 49.505], [2.96, 49.535], P.noyon]);
 const W6A = z.est('the west face of the salient of the Aisne from Noyon to the Aisne at Fontenoy, the salient running from west of Reims to Noyon (040.23), Soissons inside it; no source gives the line', [P.noyon, [3.02, 49.51], [3.08, 49.485], [3.13, 49.44], P.fontenoy]);
 const W6B = z.est('the west face of the salient from the Aisne to the woods north of Château-Thierry, Soissons inside it (040.23), a 40 km break between Reims and Soissons (030.27); no source gives the line', [P.fontenoy, [3.13, 49.36], [3.12, 49.30], [3.15, 49.25], [3.18, 49.20], [3.17, 49.14], [3.22, 49.10], [3.287, 49.091]]);
-const BELLEAU = z.src('030.37', [[3.287, 49.091], [3.315, 49.062], [3.345, 49.032]]);   // the German line from Vaux to Bouresches and Belleau, 2 June
-const VAUX_CT = z.est('the front from Vaux to the Marne at Château-Thierry, which fell on 1 June (030.37, 030.50); no source gives the line', [end(BELLEAU), P.chthierry]);
+const BELLEAU = z.src('030.37', [[3.287, 49.091], [3.281, 49.076], [3.287, 49.062], [3.315, 49.062], [3.345, 49.036]]);   // the German line from Vaux to Bouresches and Belleau, Belleau Wood German from 1 June: west of the wood
+const VAUX_CT = z.est('the front from south of Vaux, which fell on 1 June (030.37), to the Marne at Château-Thierry, which fell the same day (030.37, 030.50); no source gives the line', [end(BELLEAU), [3.348, 49.025], [3.365, 49.026], P.chthierry]);
 const W6B_JUL4 = z.est('the west face after Belleau Wood and Vaux were lost: Belleau Wood cleared by the Marines on 26 June (030.39), Vaux taken on 1 July (040.53); no source gives the line', [end(W6B), [3.29, 49.085], [3.315, 49.07], [3.355, 49.04], P.chthierry]);
 const MARNE1 = z.src('030.30', z.feature('marne'), P.chthierry, P.jaulgonne);   // halted at the Marne, Château-Thierry on it (040.23)
 const MARNE2 = z.src('030.30', z.feature('marne'), P.jaulgonne, P.verneuil);
@@ -126,8 +126,7 @@ const H2 = z.est('the Hindenburg Line along the Canal du Nord from Arleux to Mœ
 const H3A = z.est('the outposts of the Hindenburg Line from Gouzeaucourt by Épehy to Vendhuile, above the Bellicourt Tunnel (060.30); no source gives the line', [P.gouzeaucourt, [3.14, 49.99], P.vendhuile]);
 const H3B = z.est('the outposts of the Hindenburg Line west of the St Quentin Canal from Vendhuile to St Quentin, the main trenches west of the canal at the tunnel and east of it at the cutting (060.30); no source gives the line', [P.vendhuile, [3.215, 49.96], [3.225, 49.92], [3.21, 49.87], P.stquentin]);
 const H4 = z.est('the Hindenburg Line from St Quentin to La Fère (050.45 has the retreat from the Scarpe to the Vesle; the line of 21 March ran by St Quentin and La Fère, 010.9); no source gives the line', [P.stquentin, [3.28, 49.78], [3.33, 49.72], P.lafere]);
-const H5 = z.est('the front from La Fère by Coucy and Laffaux to the Aisne at Vailly, on the heights of the Aisne after the retreat to the Hindenburg Line (050.45); no source gives the line', [P.lafere, [3.33, 49.60], [3.32, 49.52], [3.43, 49.45], P.vailly]);
-const AISNE_SEP = z.src('050.45', z.feature('aisne'), P.vailly, P.berry);   // the front from the Scarpe to the Vesle drawn back: on the Aisne heights to Berry-au-Bac
+const H5 = z.est('the front from La Fère by Coucy and Laffaux to the Aisne at the mouth of the Vesle, after the retreat to the Hindenburg Line ordered from the Scarpe to the Vesle (050.45), the Vesle front east of it still held, the salient reduced to a sliver between the Chemin des Dames and the Vesle; no source gives the line', [P.lafere, [3.33, 49.60], [3.32, 49.52], [3.43, 49.45], end(AISNE_AUG)]);
 const CDN = z.est('the front after the Canal du Nord, 27 September: across the canal between Sains-lès-Marquion and Mœuvres (060.15), Bourlon Wood taken (060.19), nearly 8 km on the first day (060.20); no source gives the line', [P.arleux, [3.12, 50.25], [3.15, 50.22], [3.165, 50.18], [3.15, 50.13], [3.14, 50.09], P.gouzeaucourt]);
 const H3B_SEP29 = z.est('the front after 29 September on the St Quentin Canal: the main Hindenburg Line broken at Bellicourt and Nauroy (060.43), Riqueval and Bellenglise (060.45), the 27th Division short of its objectives to the north (060.42); no source gives the line', [P.vendhuile, [3.23, 49.985], [3.27, 49.965], [3.285, 49.95], [3.275, 49.91], [3.245, 49.875], P.stquentin]);
 const CAMBRAI = z.est('the front round Cambrai by 1 October, the main defences round the town overrun (060.20); no source gives the line', [P.arleux, [3.16, 50.265], [3.21, 50.235], [3.245, 50.205], [3.21, 50.185], [3.205, 50.16], [3.18, 50.12], [3.21, 50.105], P.crevecoeur]);
@@ -185,7 +184,7 @@ const SAL_JUL4 = [W6A, W6B, W6B_JUL4, MARNE1, MARNE2, E6];
 const SAL_JUL16 = [W6A, W6B, W6B_JUL4, MARNE1, BRIDGEHEAD, E6];
 const SAL_JUL19 = [W6A, W_JUL19A, W_JUL19, W_JUL19B, MARNE1, MARNE2, E6];
 const SAL_AUG6 = [W6A, AISNE_AUG, VESLE, REIMS_N];
-const HINDENBURG = [H1, H2, H3A, H3B, H4, H5, AISNE_SEP, AIL2];
+const HINDENBURG = [H1, H2, H3A, H3B, H4, H5, VESLE, REIMS_N];
 
 const FRONT = {
   'german-1918-03': [...NORTH_MAR, SCARPE_MONCHY, C_MAR, C_MAR2, ...AISNE_MAR, ...EAST_MAR],
@@ -207,11 +206,11 @@ const FRONT = {
   'german-1918-09-03': [...NORTH_APR29, SEP3, HAM_NOYON, ...SAL_AUG6, ...EAST_MAR],
   'german-1918-09-08': [...NORTH_SEP8, ...HINDENBURG, ...EAST_MAR],
   'german-1918-09-16': [...NORTH_SEP8, ...HINDENBURG, ...EAST_SEP16],
-  'german-1918-09-28': [...NORTH_SEP8, H1, CDN, H3A, H3B, H4, H5, AISNE_SEP, AIL2, ...EAST_SEP28],
-  'german-1918-09-29': [...NORTH_SEP29, H1, CDN, H3A, H3B_SEP29, H4, H5, AISNE_SEP, AIL2, ...EAST_SEP28],
-  'german-1918-10-02': [...NORTH_OCT2, H1, CAMBRAI, BR2, STQ_LAFERE, H5, AISNE_SEP, AIL2, ...EAST_SEP28],
-  'german-1918-10-05': [...NORTH_OCT2, H1, CAMBRAI, BR5, STQ_LAFERE, H5, AISNE_SEP, AIL2, ...EAST_SEP28],
-  'german-1918-10-10': [...NORTH_OCT2, H1, OCT10A, SELLE, OCT10B, H5, AISNE_SEP, AIL2, ...EAST_SEP28],
+  'german-1918-09-28': [...NORTH_SEP8, H1, CDN, H3A, H3B, H4, H5, VESLE, REIMS_N, ...EAST_SEP28],
+  'german-1918-09-29': [...NORTH_SEP29, H1, CDN, H3A, H3B_SEP29, H4, H5, VESLE, REIMS_N, ...EAST_SEP28],
+  'german-1918-10-02': [...NORTH_OCT2, H1, CAMBRAI, BR2, STQ_LAFERE, H5, VESLE, REIMS_N, ...EAST_SEP28],
+  'german-1918-10-05': [...NORTH_OCT2, H1, CAMBRAI, BR5, STQ_LAFERE, H5, VESLE, REIMS_N, ...EAST_SEP28],
+  'german-1918-10-10': [...NORTH_OCT2, H1, OCT10A, SELLE, OCT10B, H5, VESLE, REIMS_N, ...EAST_SEP28],
   'german-1918-10-25': [OCT25A1, OCT25A2, OCT25B, AISNE_OCT, OCT25C, ...SOUTH_SEP16],
   'german-1918-11-06': [OCT25A1, NOV6A, NOV6B, MEUSE_SB, ...SOUTH_SEP16],
   'german-1918-11-11': [NOV11A, NOV11B, E2A, E2_SEP16, LORRAINE],
@@ -271,8 +270,8 @@ zone('german-1918-03-27', ['albert', 'bray', 'roye', 'montdidier', 'noyon'], ['c
 zone('german-1918-04-05', ['hamel', 'hangard_wood', 'moreuil', 'montdidier', 'albert'], ['villers_bretonneux', 'amiens', 'arras', 'barisis', 'armentieres']);
 zone('german-1918-04-11', ['estaires', 'armentieres', 'messines', 'hamel'], ['bailleul', 'merville', 'hazebrouck', 'ypres', 'kemmel']);
 zone('german-1918-04-29', ['bailleul', 'merville', 'kemmel', 'scherpenberg', 'passchendaele', 'armentieres'], ['ypres', 'hazebrouck', 'merckem', 'amiens', 'soissons']);
-zone('german-1918-06-06', ['soissons', 'fere_en_tardenois', 'noyon', 'laon', 'barisis'], ['reims', 'compiegne', 'villers_cotterets', 'epernay', 'ressons', 'dormans_south']);
-zone('german-1918-06-12', ['ressons', 'soissons', 'montdidier'], ['compiegne', 'reims', 'villers_cotterets']);
+zone('german-1918-06-06', ['belleau_wood', 'vaux', 'soissons', 'fere_en_tardenois', 'noyon', 'laon', 'barisis'], ['reims', 'compiegne', 'villers_cotterets', 'epernay', 'ressons', 'dormans_south']);
+zone('german-1918-06-12', ['belleau_wood', 'vaux', 'ressons', 'soissons', 'montdidier'], ['compiegne', 'reims', 'villers_cotterets']);
 zone('german-1918-07-04', ['soissons', 'montdidier', 'ressons'], ['hamel', 'vaux', 'belleau_wood', 'villers_bretonneux', 'dormans_south']);
 zone('german-1918-07-16', ['dormans_south', 'soissons'], ['hamel', 'vaux', 'reims', 'epernay']);
 zone('german-1918-07-19', ['soissons', 'fere_en_tardenois'], ['dormans_south', 'vierzy', 'villers_cotterets', 'reims']);

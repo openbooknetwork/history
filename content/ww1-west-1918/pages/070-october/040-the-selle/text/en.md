@@ -1,0 +1,9 @@
+The Germans now hold the east bank of the [Selle](@selle-river). General Rawlinson's Fourth Army must cross the river, then a railway embankment and the ridge above it. The river is narrow, so the infantry are to cross in single file on planks. Once over the river in strength, the British can push on to the [Sambre-Oise Canal](@sambre-oise-canal), which lies 5 miles (8 km) beyond it.
+
+@image selle-le-cateau-1918
+
+The guns pound the German side for six days. On the morning of 17 October, at 5.20, Rawlinson's infantry go forward. In their centre two divisions of the American II Corps under General George W. Read, the 27th and the 30th, wade the river south of [Le Cateau](@le-cateau) behind a creeping barrage. The attackers meet stiff resistance and uncut wire, but by nightfall the German lines are broken and Le Cateau is taken. By the 19th, helped by the French First Army on its right, the Fourth Army has pushed more than 5 miles (8 km) on towards the canal. In the north the Canadians cross the Sensée canal on the 18th, and on the 19th they free nearly 40 towns and villages, among them [Denain](@denain). No other day of the war carries the Canadians so far: almost 11 km.
+
+Before dawn on 20 October the Third Army storms the heights beyond the Selle, while farther north the Canadians swing past [Valenciennes](@valenciennes). That day Field Marshal Sir Douglas Haig, the British commander-in-chief, praises the two American divisions, which have shown "an energy, courage, and determination in attack that proved irresistible". After two days to bring up the heavy guns, the Fourth, Third and First Armies attack together on 23 October and gain more ground into the next day.
+
+The Germans give ground because they must, but in good order. As they near the railway from Metz to Bruges they leave behind more and more of their heavy equipment and stores.

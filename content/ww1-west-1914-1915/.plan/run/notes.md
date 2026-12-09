@@ -11,4 +11,4 @@
 - The build launcher ended four times in all: each run after the first was `--session` on the same session, and the fourth ended with every task completed.
 - The story auditor found the same fault five times, a historian or an official history named in a text's body, two of them put in by reviewers citing the rule on losses in rules.md; `rules_lint` lets the forms pass.
 - The fingerprint tool typed a reader's cut of a repeated word or a spoiling clause as story-fact three times, so the reader could not make the cut as wording.
-- A check of all 62 tasks of the finished build takes more than ten minutes.
+- A check of all 62 tasks of the finished build takes nine minutes.

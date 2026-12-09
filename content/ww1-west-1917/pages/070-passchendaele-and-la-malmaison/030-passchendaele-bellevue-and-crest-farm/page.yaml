@@ -1,0 +1,41 @@
+# Written by content/ww1-west-1917/.plans/passchendaele-1917.mjs. Change it there and run it again.
+title: "Passchendaele: Bellevue and Crest Farm"
+date: "26 and 30 October 1917"
+when: 1917-10-26
+zones: []
+routes: []
+sources:
+  - "C. E. W. Bean, The Official History of Australia in the War of 1914–1918, vol. IV, The A.I.F. in France: 1917 (1933), chapter XXII"
+  - "Michael S. LoCicero, A Moonlight Massacre: The Night Operation on the Passchendaele Ridge, 2nd December 1917, PhD thesis, University of Birmingham (2011)"
+  - "Wikipedia, \"Second Battle of Passchendaele\""
+  - "Wikipedia, \"Battle of Passchendaele\""
+bbox: [2.94978, 50.87377, 3.06373, 50.93166]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[3.01565, 50.89685], [3.01086, 50.89591], [3.00583, 50.8963], [3.00419, 50.89689], [2.99656, 50.89401], [2.9939, 50.89411], [2.99154, 50.89516], [2.99048, 50.89493], [2.98674, 50.89733], [2.98236, 50.89773], [2.98061, 50.89835], &ref_0 [2.9768, 50.89835]], width: 120, id: ravebeek, name: 'The Ravebeek, shelled into a swamp between the Bellevue spur and the ridge of Passchendaele'}
+    - {path: [*ref_0, [2.96643, 50.90074], [2.9593, 50.9014], [2.95453, 50.90122], [2.95408, 50.90163], [2.95448, 50.90205], [2.95027, 50.90471], [2.94784, 50.90708], [2.94786, 50.90814], [2.94716, 50.90849]], width: 60, id: stroombeek, name: 'The Stroombeek, below the Gravenstafel ridge'}
+    - {path: [[2.97941, 50.91368], [2.97709, 50.91303], [2.97471, 50.91385], [2.97035, 50.91316], [2.96712, 50.91229], [2.96679, 50.91166], [2.9651, 50.91103], [2.9581, 50.90957], [2.95345, 50.90963], [2.94716, 50.90849], [2.94526, 50.90867]], width: 60, id: lekkerboterbeek, name: 'The Lekkerboterbeek, flooded, on the Fifth Army’s front'}
+    - {path: [[3.00252, 50.91921], [2.99555, 50.9181], [2.99087, 50.9167], [2.98943, 50.91568], [2.9848, 50.91407], [2.97953, 50.9137]], width: 60, id: lekkerboterbeek, name: 'The Lekkerboterbeek, flooded, on the Fifth Army’s front'}
+  units:
+    - {side: british, type: infantry, at: [2.961, 50.9135], width: 700, depth: 300, facing: 50, id: div-58, name: '58th Division, XVIII Corps (Fifth Army): 30 October, makes only slight progress in the mud'}
+    - {side: british, type: infantry, at: [2.976, 50.906], width: 800, depth: 300, facing: 55, id: rnd-63, name: '63rd (Royal Naval) Division, XVIII Corps (Fifth Army): caught at its jumping-off line on 30 October, held up in the Lekkerboterbeek'}
+    - {side: british, type: infantry, at: [2.9955, 50.9035], width: 1300, depth: 300, facing: 50, id: cdn-3, name: '3rd Canadian Division, Canadian Corps under Arthur Currie: the Bellevue spur on 26 October, Meetcheele and Source and Vapour Farms on 30 October'}
+    - {side: british, type: infantry, at: [3.018, 50.8915], width: 1300, depth: 300, facing: 45, id: cdn-4, name: '4th Canadian Division, Canadian Corps under Arthur Currie: Decline Copse on 26 and 27 October, Crest Farm on 30 October'}
+    - {side: british, type: infantry, at: [3.033, 50.879], width: 900, depth: 300, facing: 60, id: aus-1, name: '1st Australian Division, I Anzac Corps: takes its objectives beside the Canadians at Decline Copse'}
+    - {side: british, type: camp, at: [2.962, 50.884], width: 300, depth: 300, facing: 50, id: canadian-corps, name: 'Headquarters of the Canadian Corps under Arthur Currie: four divisions'}
+    - {side: german, type: infantry, at: [3.004, 50.9105], width: 1000, depth: 300, facing: 225, id: bellevue-line, name: 'The German main line of Bellevue, behind its lightly held forward zone: broken on the spur'}
+    - {side: german, type: infantry, at: [3.03, 50.8985], width: 1100, depth: 300, facing: 230, id: div-39, name: '39th Division, between the Roulers railway and the Mosselmarkt road: seen leaving the village on 30 October; Passchendaele stays German'}
+    - {side: german, type: infantry, at: [3.042, 50.8885], width: 800, depth: 300, facing: 265, id: div-238, name: '238th Division: the night after 27 October, briefly retakes Decline Copse and is thrown out'}
+    - {side: german, type: camp, at: [3.052, 50.913], width: 300, depth: 300, facing: 230, id: gruppe-ypern, name: 'Headquarters of Group Ypres under Alfred zu Dohna-Schlobitten, which holds the ridge'}
+  arrows:
+    - {side: british, path: [[2.982, 50.8955], [2.991, 50.8985], [2.994, 50.902]], width: 300, id: cdn-3-advance, name: '3rd Canadian Division: Wolf Copse and the Bellevue spur on 26 October, Meetcheele and Source and Vapour Farms on 30 October'}
+    - {side: british, path: [[2.966, 50.9025], [2.97, 50.9045], [2.972, 50.9055]], width: 250, id: fifth-army-advance, name: '30 October: the 63rd (Royal Naval) and 58th Divisions make only slight progress in the mud of the Lekkerboterbeek'}
+    - {side: british, path: [[3.007, 50.8835], [3.016, 50.8865], [3.023, 50.8875]], width: 280, id: cdn-4-decline-copse, name: '26 October: the 10th Canadian Brigade takes its objectives and reaches Decline Copse on the railway'}
+    - {side: british, path: [[3.025, 50.8885], [3.019, 50.887], [3.014, 50.8865]], width: 200, id: cdn-4-falls-back, name: '26 October: the 4th Canadian Division falls back from Decline Copse, and retakes it on the night of 27 October', style: dashed}
+    - {side: british, path: [[3.006, 50.89], [3.01, 50.893], [3.012, 50.8955]], width: 220, id: cdn-4-crest-farm, name: '30 October, 5.50 a.m.: the 4th Canadian Division takes Crest Farm; its patrols go into Passchendaele'}
+    - {side: british, path: [[3.02, 50.8745], [3.026, 50.8765], [3.03, 50.8775]], width: 250, id: aus-1-advance, name: '26 October: the 1st Australian Division takes its objectives beside the Canadians'}
+    - {side: german, path: [[3.047, 50.8885], [3.038, 50.8885], [3.029, 50.8885]], width: 220, id: div-238-counter-attack, name: 'The night after 27 October, the 238th Division briefly retakes Decline Copse and is thrown out again'}
+  clashes:
+    - {at: [3.0265, 50.8885], size: 220}
+markers: [passchendaele-bellevue-and-crest-farm-currie, passchendaele-bellevue-and-crest-farm-dohna-schlobitten, passchendaele-bellevue-and-crest-farm-passchendaele, passchendaele-bellevue-and-crest-farm-bellevue, passchendaele-bellevue-and-crest-farm-crest-farm, passchendaele-bellevue-and-crest-farm-decline-copse, passchendaele-bellevue-and-crest-farm-meetcheele]

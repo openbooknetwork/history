@@ -1,0 +1,52 @@
+# Written by content/ww1-west-1917/.plans/cambrai-1917.mjs. Change it there and run it again.
+title: "Cambrai: the break-in"
+date: "20 November 1917"
+when: 1917-11-20
+zones: []
+routes: []
+sources:
+  - "Alexander Fasse, Im Zeichen des \"Tankdrachen\". Die Kriegführung an der Westfront 1916-1918 (dissertation, Humboldt-Universität zu Berlin)."
+  - "Wikipedia, \"Battle of Cambrai (1917)\"."
+  - "Australian War Memorial, \"Battle of Cambrai\"."
+  - "National Army Museum, \"1917: Year of stalemate\"."
+  - "Michael S. LoCicero, A Moonlight Massacre: The Night Operation on the Passchendaele Ridge, 2nd December 1917, PhD thesis, University of Birmingham (2011)."
+bbox: [3.01892, 50.02811, 3.24871, 50.19094]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[3.20675, 50.03], [3.20289, 50.04568], [3.21917, 50.07465], [3.22918, 50.08328], [3.23894, 50.08955], [3.24439, 50.09654], [3.24138, 50.10724], [3.23463, 50.10981], [3.19744, 50.11799], [3.18133, 50.13117], [3.19142, 50.15237], [3.21209, 50.1732], [3.24606, 50.2]], width: 60, id: saint-quentin-canal, name: 'The Saint-Quentin Canal, the canalised Escaut, by Banteux, Masnières and Marcoing'}
+  works:
+    - {side: neutral, path: [[3.052, 50.05], [3.068, 50.08], [3.08, 50.1], [3.083, 50.115], [3.078, 50.135], [3.071, 50.155], [3.068, 50.172], [3.066, 50.192]], width: 50, id: canal-du-nord, name: 'The Canal du Nord, unfinished and dry'}
+    - {side: neutral, path: [[3.025, 50.136], [3.06, 50.141], [3.1, 50.15], [3.13, 50.158], [3.159, 50.166], [3.2, 50.172], [3.232, 50.176]], width: 30, id: bapaume-cambrai-road, name: The Roman road from Bapaume to Cambrai}
+    - {side: german, path: [[3.071, 50.15], [3.079, 50.125], [3.088, 50.103], [3.11, 50.093], [3.135, 50.085], [3.152, 50.074], [3.172, 50.064], [3.196, 50.058]], width: 40, style: trench, id: hindenburg-line, name: 'The front line of the Hindenburg Line, the German Siegfried position, before 20 November'}
+  units:
+    - {side: british, type: infantry, at: [3.04, 50.128], width: 1000, depth: 450, facing: 60, id: 56th-division, name: '56th Division, IV Corps under Charles Woollcombe: the northern flank guard'}
+    - {side: british, type: infantry, at: [3.08, 50.142], width: 1100, depth: 450, facing: 15, id: 36th-division, name: '36th Division, IV Corps under Charles Woollcombe: breaks through to the Bapaume–Cambrai road'}
+    - {side: british, type: infantry, at: [3.111, 50.146], width: 1100, depth: 450, facing: 20, id: 62nd-division, name: '62nd Division, IV Corps under Charles Woollcombe: through Havrincourt and Graincourt to within reach of Bourlon Wood'}
+    - {side: british, type: infantry, at: [3.105, 50.112], width: 1100, depth: 450, facing: 30, id: 51st-division, name: '51st Division, IV Corps under Charles Woollcombe: held at Flesquières, its first objective'}
+    - {side: british, type: infantry, at: [3.163, 50.114], width: 1200, depth: 450, facing: 40, id: 6th-division, name: '6th Division, III Corps under William Pulteney: takes Ribécourt and Marcoing'}
+    - {side: british, type: infantry, at: [3.197, 50.106], width: 1100, depth: 450, facing: 45, id: 20th-division, name: '20th Division, III Corps under William Pulteney: through La Vacquerie to the canal at Masnières'}
+    - {side: british, type: infantry, at: [3.17, 50.078], width: 1100, depth: 450, facing: 80, id: 12th-division, name: '12th Division, III Corps under William Pulteney: takes the German guns at Lateau Wood'}
+    - {side: british, type: infantry, at: [3.118, 50.068], width: 1000, depth: 450, facing: 45, id: 29th-division, name: '29th Division, in reserve behind III Corps under William Pulteney'}
+    - {side: british, type: armour, at: [3.09, 50.124], width: 700, depth: 450, facing: 30, id: tank-corps, name: 'The Tank Corps, more than 400 tanks, going forward with the leading infantry'}
+    - {side: british, type: armour, at: [3.15, 50.098], width: 700, depth: 450, facing: 40, id: tank-corps, name: 'The Tank Corps, more than 400 tanks, going forward with the leading infantry'}
+    - {side: british, type: artillery, at: [3.083, 50.083], width: 2200, depth: 450, facing: 45, id: british-guns, name: 'British guns, about 1,000, opening fire by the map at the hour of attack'}
+    - {side: british, type: cavalry, at: [3.181, 50.093], width: 1000, depth: 450, facing: 40, id: cavalry-corps, name: 'Cavalry Corps under Charles Kavanagh: comes up late and does not break through'}
+    - {side: german, type: infantry, at: [3.09, 50.161], width: 1200, depth: 450, facing: 200, id: 20th-landwehr, name: '20th Landwehr Division, Group Caudry under Theodor von Watter: its remnants pushed back across the Bapaume–Cambrai road'}
+    - {side: german, type: infantry, at: [3.123, 50.128], width: 1000, depth: 450, facing: 210, id: 54th-division, name: '54th Division, Group Caudry under Theodor von Watter: holds Flesquières, its field guns on the rise'}
+    - {side: german, type: infantry, at: [3.213, 50.087], width: 1100, depth: 450, facing: 240, id: 9th-reserve, name: '9th Reserve Division, Group Caudry under Theodor von Watter: loses its guns at Lateau Wood and falls back toward the canal'}
+    - {side: german, type: infantry, at: [3.224, 50.043], width: 1100, depth: 450, facing: 260, id: 183rd-division, name: '183rd Division, Group Caudry under Theodor von Watter: next to Group Quentin'}
+    - {side: german, type: infantry, at: [3.176, 50.142], width: 1400, depth: 450, facing: 215, id: 107th-division, name: '107th Division, newly come from the Eastern Front to relieve the 20th Landwehr'}
+  arrows:
+    - {side: british, path: [[3.08, 50.098], [3.091, 50.118], [3.104, 50.139]], width: 400, id: iv-corps-advance, name: IV Corps breaks through Havrincourt and Graincourt toward Bourlon Wood}
+    - {side: british, path: [[3.12, 50.086], [3.14, 50.103], [3.157, 50.111]], width: 300, id: 6th-division-advance, name: The 6th Division takes Ribécourt and Marcoing}
+    - {side: british, path: [[3.13, 50.074], [3.15, 50.086], [3.189, 50.102]], width: 300, id: 20th-division-advance, name: The 20th Division forces its way through La Vacquerie to Masnières}
+    - {side: british, path: [[3.148, 50.061], [3.161, 50.072]], width: 280, id: 12th-division-advance, name: The 12th Division advances to Lateau Wood}
+    - {side: british, path: [[3.15, 50.081], [3.163, 50.108], [3.17, 50.127]], width: 220, id: cavalry-attack, name: The cavalry comes up late and is repulsed from Noyelles}
+    - {side: german, path: [[3.098, 50.133], [3.093, 50.146], [3.09, 50.155]], width: 250, id: 20th-landwehr-retreat, name: The 20th Landwehr gives way north across the Bapaume–Cambrai road, style: dashed}
+    - {side: german, path: [[3.226, 50.17], [3.203, 50.158], [3.185, 50.147]], width: 280, id: 107th-division-up, name: The 107th Division comes up from Cambrai}
+  clashes:
+    - {at: [3.114, 50.12], size: 260}
+    - {at: [3.206, 50.116], size: 220}
+    - {at: [3.171, 50.131], size: 220}
+markers: [cambrai-the-break-in-byng, cambrai-the-break-in-woollcombe, cambrai-the-break-in-pulteney, cambrai-the-break-in-kavanagh, cambrai-the-break-in-watter, cambrai-the-break-in-flesquieres, cambrai-the-break-in-masnieres]

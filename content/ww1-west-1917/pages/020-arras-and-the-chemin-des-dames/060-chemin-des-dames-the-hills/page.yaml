@@ -1,0 +1,47 @@
+# Written by content/ww1-west-1917/.plans/chemin-des-dames-1917.mjs. Change it there and run it again.
+title: "The Chemin des Dames: the hills of Champagne"
+date: "17–20 April 1917"
+when: 1917-04-17
+zones: []
+routes: []
+sources:
+  - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. XI."
+  - "Wikipedia, \"Second Battle of the Aisne\"."
+  - "Wikipedia, \"Battle of the Hills\"."
+  - "Wikipedia, \"Nivelle offensive\"."
+  - "Alexander Fasse, Im Zeichen des „Tankdrachen“, doctoral thesis, Humboldt-Universität zu Berlin (2007), ch. 6.5."
+bbox: [3.36, 49.14, 4.47, 49.53]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[4.55, 49.49842], [4.52418, 49.50397], [4.49106, 49.50406], [4.4227, 49.50023], [4.39471, 49.50357], [4.36158, 49.51553], [4.32651, 49.51911], [4.27752, 49.53156], [4.24879, 49.53417], [4.22592, 49.5314], [4.20436, 49.51732], [4.16863, 49.50715], [4.14234, 49.49604], [4.11785, 49.48168], [4.08611, 49.45873], [4.05104, 49.45205], [4.02296, 49.43431], [4.0088, 49.42927], [3.99334, 49.42992], [3.9769, 49.43456], [3.95965, 49.4361], [3.91334, 49.41983], [3.82895, 49.41071], [3.80689, 49.40274], [3.79558, 49.39419], [3.78093, 49.38841], [3.7422, 49.38955], [3.59978, 49.40624], [3.52735, 49.41055], [3.50831, 49.41332], [3.48732, 49.41079], [3.45753, 49.39859], [3.42262, 49.38862], [3.38966, 49.39159], [3.35157, 49.39887], [3.3, 49.39885]], width: 120, id: aisne, name: The Aisne}
+    - {path: [[3.38, 49.52], [3.45, 49.505], [3.52, 49.5], [3.6, 49.495], [3.68, 49.488], [3.75, 49.481], [3.81, 49.477]], width: 60, id: ailette, name: 'The Ailette, behind the ridge'}
+    - {path: [[3.8, 49.46], [3.83, 49.445], [3.86, 49.425], [3.885, 49.408]], width: 40, id: miette, name: The Miette}
+    - {path: [[4.47, 49.25], [4.44, 49.216], [4.42, 49.2], [4.39, 49.176], [4.36, 49.156]], width: 50, id: suippe, name: The Suippe at Aubérive}
+  units:
+    - {side: french, type: infantry, at: [3.56, 49.448], width: 22000, depth: 2000, facing: 10, id: sixth-army, name: 'French Sixth Army under Mangin: closed up to the Siegfried position from Laffaux Mill to Courtecon'}
+    - {side: french, type: infantry, at: [3.81, 49.435], width: 11500, depth: 2000, facing: 0, id: fifth-army, name: 'French Fifth Army under Mazel, from Oulches to Craonne and north of Berry-au-Bac: little gained'}
+    - {side: french, type: infantry, at: [3.966, 49.38], width: 7500, depth: 2000, facing: 70, id: fifth-army, name: 'French Fifth Army under Mazel, from the Aisne towards Courcy'}
+    - {side: russian, type: infantry, at: [3.998, 49.322], width: 2500, depth: 1800, facing: 70, id: russian-1st-brigade, name: 'Russian 1st Brigade with Mazel’s Fifth Army: Courcy taken'}
+    - {side: french, type: infantry, at: [3.7, 49.33], width: 14000, depth: 3000, facing: 0, id: tenth-army, name: 'French Tenth Army under Duchêne, waiting to pass through the gap'}
+    - {side: french, type: infantry, at: [4.295, 49.18], width: 3300, depth: 1800, facing: 0, id: 34th-division, name: 'French 34th Division, Fourth Army: the top of Mont Blond and a foothold on Mont Cornillet'}
+    - {side: french, type: infantry, at: [4.35, 49.18], width: 4200, depth: 1800, facing: 0, id: xvii-corps, name: 'French XVII Corps, Fourth Army: the summit of Le Téton and a hold on Mont Haut'}
+    - {side: french, type: infantry, at: [4.401, 49.18], width: 2600, depth: 1800, facing: 340, id: moroccan-division, name: 'Moroccan Division, Fourth Army: Mont sans Nom taken on 17 April'}
+    - {side: german, type: infantry, at: [3.55, 49.478], width: 18000, depth: 2000, facing: 190, id: german-7th-army, name: 'German 7th Army under Max von Boehn, on the Siegfried position from Laffaux Mill to Courtecon'}
+    - {side: german, type: infantry, at: [3.82, 49.459], width: 19000, depth: 2000, facing: 185, id: german-7th-army, name: 'German 7th Army under Max von Boehn, from Courtecon to the Aisne'}
+    - {side: german, type: infantry, at: [4.012, 49.385], width: 6000, depth: 2000, facing: 250, id: german-7th-army, name: 'German 7th Army under Max von Boehn, from the Aisne to Berméricourt'}
+    - {side: german, type: infantry, at: [4.045, 49.32], width: 6000, depth: 2000, facing: 250, id: german-1st-army, name: 'German 1st Army under Fritz von Below, north of Reims'}
+    - {side: german, type: infantry, at: [4.31, 49.27], width: 6000, depth: 2000, facing: 180, id: group-prosnes, name: 'German Group Prosnes, 3rd Army: 14th Reserve, 29th, 214th and 58th Divisions, the 32nd in reserve'}
+    - {side: german, type: infantry, at: [4.398, 49.262], width: 5000, depth: 2000, facing: 190, id: group-py, name: 'German Group Py, 3rd Army: 30th, 239th and 54th Reserve Divisions, the 23rd in reserve'}
+    - {side: german, type: infantry, at: [4.31, 49.3], width: 6000, depth: 2000, facing: 180, id: german-5th-6th-divisions, name: 'German 5th and 6th Divisions, brought up to counter-attack'}
+  arrows:
+    - {side: french, path: [[3.56, 49.395], [3.56, 49.42], [3.565, 49.455]], width: 900, id: sixth-army-advance, name: The Sixth Army goes forward about 4 miles to the Siegfried position}
+    - {side: german, path: [[3.45, 49.44], [3.452, 49.455], [3.455, 49.47]], width: 700, id: german-7th-army-withdrawal, name: 'The Germans fall back in a rush from Braye, Condé and Laffaux, leaving guns behind', style: dashed}
+    - {side: french, path: [[4.295, 49.165], [4.297, 49.185], [4.3, 49.205]], width: 600, id: 34th-division-attack, name: The 34th Division takes Mont Cornillet and Mont Blond}
+    - {side: french, path: [[4.355, 49.165], [4.357, 49.185], [4.36, 49.205]], width: 600, id: xvii-corps-attack, name: XVII Corps climbs Mont Haut and Le Téton}
+    - {side: french, path: [[4.405, 49.165], [4.402, 49.185], [4.398, 49.205]], width: 600, id: moroccan-division-attack, name: The Moroccan Division takes Mont sans Nom}
+    - {side: german, path: [[4.31, 49.29], [4.31, 49.275], [4.305, 49.255]], width: 600, id: german-5th-6th-divisions-counter-attack, name: The counter-attack of 19 April between Nauroy and Moronvilliers}
+  clashes:
+    - {at: [3.6, 49.465], size: 1800}
+    - {at: [3.83, 49.448], size: 1800}
+markers: [chemin-des-dames-the-hills-mangin, chemin-des-dames-the-hills-mazel, chemin-des-dames-the-hills-boehn, chemin-des-dames-the-hills-petain, chemin-des-dames-the-hills-mont-cornillet, chemin-des-dames-the-hills-mont-sans-nom]

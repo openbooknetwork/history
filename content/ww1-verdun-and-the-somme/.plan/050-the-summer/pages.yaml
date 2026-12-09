@@ -4,10 +4,11 @@
   when: 1916-07-11
   tells: >-
     On 11 and 12 July the Fifth Army attacks again on the right bank of the Meuse, and the attack stops
-    on the slopes before Fort Souville, the last fort between the Germans and the town.
-    With the Somme now pressing him, Falkenhayn orders the Fifth Army to the defensive and sends men and guns
-    north. On the Somme the British stand before the German second line from Bazentin to Longueval, where the
+    on the slopes before Fort Souville, on the crest that overlooks the town; a few men reach the fort's roof and are
+    thrown back. With the Somme now pressing him, Falkenhayn orders the Fifth Army to the defensive and sends guns
+    and men north. On the Somme the British stand before the German second line from Bazentin to Longueval, where the
     July battle ended. The card of the fight for the ridge stands here; its phase pages follow.
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6"]
   markers: [fort-souville-july, longueval, bazentin-le-petit, pozieres]
   battles:
     - { id: fort-souville-1916, phases: false }
@@ -20,8 +21,8 @@
     In the night British divisions form up in no man's land, and before dawn on 14 July they attack behind a
     creeping barrage, a curtain of shells that moves forward just ahead of the infantry
     (explained once). They take the German second line on Bazentin Ridge, from Bazentin-le-Petit to Longueval.
-    The cavalry are sent towards High Wood and reach it too late, while the Germans bring up
-    reserves to hold it.
+    High Wood lies open in the morning, but the infantry are held back to wait for the cavalry, who charge
+    towards it only in the evening, when the Germans hold its north end.
   phase_of: somme-ridge-1916
   markers: []
   battles: []
@@ -31,9 +32,9 @@
   when: 1916-07-15
   tells: >-
     From 15 July the 1st South African Brigade takes Delville Wood beside Longueval and holds it for five days
-    under shelling and counter-attacks, until it is relieved on the 20th. High Wood and
-    the wood beside Longueval change hands in seven weeks of small attacks and counter-attacks, as the German 2nd
-    Army, and then the 1st, feeds in fresh divisions.
+    under shelling and counter-attacks, until it is relieved on the 20th. The wood beside
+    Longueval changes hands in seven weeks of small attacks and counter-attacks, and High Wood stays German, as the
+    German 2nd Army, and then the 1st, feeds in fresh divisions.
   phase_of: somme-ridge-1916
   markers: []
   battles: []
@@ -54,9 +55,10 @@
   date: "29 August 1916"
   when: 1916-08-29
   tells: >-
-    Romania enters the war on the Allied side on 27 August, and on the 29th Falkenhayn is dismissed.
+    Romania enters the war on the Allied side at the end of August, and on the 29th Falkenhayn is dismissed.
     Hindenburg takes the German high command, with Ludendorff beside him. They end the offensive at
-    Verdun, where the French have already retaken the ruins of Fleury, and in September they decide to build a new defensive line far behind the Somme.
+    Verdun, where the French have already retaken Fleury, and in September they decide to build a new defensive line far behind the Somme.
+  rests_on: ["050.25", "050.26", "050.27", "050.28", "050.29", "050.30"]
   markers: [ohl-headquarters, fleury-august]
   battles: []
 - id: guillemont-ginchy-and-bouchavesnes
@@ -66,10 +68,11 @@
   tells: >-
     On 3 September the British take Guillemont, after weeks of failed attacks, and on the 9th Ginchy. From the 4th
     a second French army, the Tenth, attacks south of the Somme beside Fayolle's Sixth Army, and on 12 September
-    the Sixth Army breaks into the German third line at Bouchavesnes, north of Péronne. The British now face the
-    German third line from Courcelette to Flers. The card of the September offensive stands here; its phase pages
+    the Sixth Army takes Bouchavesnes, on the Péronne–Bapaume road, and breaks through the German defences beside
+    it. The British now stand where they can see the German third line, before Flers and Courcelette. The card of the September offensive stands here; its phase pages
     follow.
-  markers: [guillemont, ginchy, bouchavesnes, tenth-army-front, flers, courcelette]
+  rests_on: ["050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37"]
+  markers: [guillemont, ginchy, bouchavesnes, chilly, flers, courcelette]
   battles:
     - { id: somme-september-1916, phases: true }
 - id: the-somme-flers-courcelette
@@ -77,10 +80,11 @@
   date: "15 September 1916"
   when: 1916-09-15
   tells: >-
-    On 15 September the Fourth Army and the Reserve Army attack from Courcelette to Combles, and tanks go into
-    battle for the first time: 49 assembled, 36 reached the British front line and 27 crossed no man's land. The
-    New Zealanders take Flers and the Canadians take Courcelette, both in their first fight on the
-    Somme, and the British break into the German third line, but not through it.
+    On 15 September the Fourth Army and the Reserve Army attack from Courcelette to beyond Ginchy, and tanks go into
+    battle for the first time: by Philpott's count, 49 assembled, 36 reached the British front line and 27 crossed no man's land. The
+    British 41st Division takes Flers behind a tank, with the New Zealanders beside it, and the Canadians take
+    Courcelette, the Canadians and the New Zealanders both in their first fight on the Somme. The British break
+    into the German third line, but not through it.
   phase_of: somme-september-1916
   markers: []
   battles: []

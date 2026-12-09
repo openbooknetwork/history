@@ -3,19 +3,23 @@
   date: "October 1916"
   when: 1916-10-01
   tells: >-
-    Rain turns the Somme to mud. The Fourth Army fights at Le Transloy and takes Eaucourt and Le Sars, but not the
-    Butte de Warlencourt. Gough's Reserve Army fights on the heights above the Ancre for the Schwaben Redoubt and
-    Regina Trench, and Haig cuts his plans down. Behind the German front, work has begun on the Siegfried Line, which
-    the Allies will call the Hindenburg Line.
-  markers: [le-transloy, eaucourt, le-sars, butte-de-warlencourt, sailly-saillisel, schwaben-redoubt-october, regina-trench, siegfried-line]
+    Rain turns the Somme to mud. The Fourth Army fights at Le Transloy and takes Eaucourt-l'Abbaye and Le Sars, but
+    not the Butte de Warlencourt, while the French Sixth Army fights for Sailly-Saillisel. Gough's Reserve Army
+    fights on the heights above the Ancre for the Schwaben Redoubt and Regina Trench, and Haig cuts his plans down.
+    The Germans hold with fresh divisions and a looser defence, and behind their front work has begun on the
+    Siegfried Line, which the Allies will call the Hindenburg Line.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11", "060.12", "060.13", "060.14", "060.15", "060.16", "060.17", "060.18"]
+  markers: [le-transloy, eaucourt, le-sars, butte-de-warlencourt, sailly-saillisel, schwaben-redoubt-october, regina-trench]
   battles: []
 - id: douaumont-retaken
   title: "Douaumont Retaken"
   date: "24 October – 2 November 1916"
   when: 1916-10-24
   tells: >-
-    At Verdun, after days of shelling, three French divisions under Mangin go forward behind a creeping barrage and
-    retake Fort Douaumont on 24 October. The Germans leave Fort Vaux on 2 November.
+    At Verdun, after six days of shelling, three divisions of Nivelle's Second Army go forward behind a creeping
+    barrage and retake Fort Douaumont on 24 October, with Thiaumont, Douaumont village and the Haudromont quarries. The
+    Germans leave Fort Vaux on 2 November, and by 5 November the French stand on their line of 24 February.
+  rests_on: ["060.19", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27", "060.28", "060.29", "060.30", "060.31", "060.32", "060.33", "060.34"]
   markers: [douaumont-october, vaux-november, thiaumont-october, fleury-october, haudromont, damloup]
   battles:
     - { id: douaumont-vaux-1916, phases: false }
@@ -24,8 +28,10 @@
   date: "13 – 18 November 1916"
   when: 1916-11-13
   tells: >-
-    Gough's army attacks astride the Ancre. It takes Beaumont-Hamel, St Pierre Divion and Beaucourt, but not Serre,
-    and on 18 November the battle of the Somme ends in snow.
+    Gough's army, now the Fifth Army, attacks astride the Ancre. It takes Beaumont-Hamel and Saint-Pierre-Divion on
+    13 November and Beaucourt on the 14th, but not Serre, and on 18 November, in the first snow, the battle of the
+    Somme ends.
+  rests_on: ["060.11", "060.35", "060.36", "060.37", "060.38", "060.39", "060.40", "060.41", "060.42", "060.43", "060.44", "060.45", "060.46"]
   markers: [beaumont-hamel, beaucourt, st-pierre-divion, serre-november, redan-ridge, grandcourt]
   battles:
     - { id: ancre-1916, phases: false }

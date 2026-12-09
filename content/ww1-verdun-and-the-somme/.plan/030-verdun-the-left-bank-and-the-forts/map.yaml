@@ -1,0 +1,54 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id.
+# The five phase pages of verdun-left-bank-1916 are drawn by the battle plan, not here.
+the-left-bank:
+  # Both banks round Verdun: Avocourt in the west, Fort Douaumont and the edge of the Woëvre in the east, the
+  # German line north of Malancourt and Brabant in the north, the town in the south.
+  bbox: [5.08, 49.12, 5.52, 49.30]
+  zones: [german-1916-02-25, france-1916-02-25]
+  routes: []
+  markers:
+    verdun-town:
+      name: Verdun
+      what: "the town the guns of the left bank cover, March 1916"
+      basis: sourced
+      why: "The town itself (030.8 gives Le Mort-Homme about 10 km north-west of it)."
+    le-mort-homme:
+      name: Le Mort-Homme
+      what: "French guns sheltered behind its two summits, March 1916"
+      basis: sourced
+      why: "030.8 places the hill north of Chattancourt, between Béthincourt, the Bois des Corbeaux, Cumières and Esnes; its summits are Côte 265 and Côte 295. The icon stands between them."
+      rank: 2
+    cote-304:
+      name: Côte 304
+      what: "the hill that commands the way to Le Mort-Homme"
+      basis: sourced
+      why: "030.5 puts it north of Esnes; 030.9 gives its command of the approach to Le Mort-Homme."
+      rank: 1
+    avocourt:
+      name: Avocourt
+      what: "west end of the French line on the left bank"
+      basis: sourced
+      why: "030.7: the French line ran from Cumières to Le Mort-Homme, Côte 304 and Avocourt."
+    cumieres:
+      name: Cumières
+      what: "east end of the French line, on the Meuse"
+      basis: sourced
+      why: "030.7, the same line. The village is Cumières-le-Mort-Homme today; the label is the name of 1916."
+    bois-bourrus:
+      name: Bois Bourrus
+      what: "French batteries firing across the Meuse"
+      basis: reconstruction
+      why: "030.14 places French guns behind the Côte de Marre and the Bois Bourrus a week into the attack, still firing on the east bank; 030.1 and 030.2 give the guns of the left bank firing across the river from before 6 March. That they stood there before the attack is inferred from the two."
+  unmarked:
+    Meuse: "the river is drawn by the base map; the text names it to divide the two banks"
+    Côte 265: "a summit of Le Mort-Homme, under its marker"
+    Côte 295: "a summit of Le Mort-Homme, under its marker"
+    Côte de Marre: "named beside the Bois Bourrus as a place of the French guns; one marker serves both"
+    Esnes-en-Argonne: "named only to place Côte 304 and as a point of the German objective line"
+    Bois des Cumières: "a point of the German objective line; the place is the first phase's"
+    Côte 205: "a point of the German objective line, passed through"
+    Bois des Corbeaux: "the first place the attack of 6 March strikes: it is marked on the first phase page"
+    Béthincourt: "named only to place Le Mort-Homme; its fighting is the first and second phases'"
+    Chattancourt: "named only to place Le Mort-Homme"
+    Malancourt: "the attack on it is the second phase's"
+    Fort Douaumont: "named to say the Germans hold the right bank up to it; the zone shows that ground"

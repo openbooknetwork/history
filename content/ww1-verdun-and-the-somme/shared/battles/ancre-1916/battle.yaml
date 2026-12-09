@@ -1,0 +1,21 @@
+lnglat: [2.6517, 50.0833]
+name: "Battle of the Ancre"
+date: "13 – 18 November 1916"
+result: "British gain: Beaumont-Hamel, Saint-Pierre-Divion and Beaucourt taken; Serre held by the Germans"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Ancre
+default_language: en
+images: [beaumont-hamel-november-1916]
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Empire"
+    color: british
+    commanders: ["Hubert Gough"]
+    strength: "Battle of the Ancre article: five divisions of II and V Corps in the attack of 13 November"
+    casualties: "IWM: about 22,000; the Fifth Army's count for 11–24 November: 23,274"
+  - name: "German Empire"
+    color: german
+    commanders: ["Fritz von Below"]
+    strength: "Battle of the Ancre article: the 38th, 12th and 52nd divisions in the line, and part of the 223rd"
+    casualties: "Battle of the Ancre article: about 45,000 from 1 to 18 November, among them 7,183 prisoners"

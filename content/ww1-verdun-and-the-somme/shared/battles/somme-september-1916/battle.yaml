@@ -1,0 +1,23 @@
+lnglat: [2.826, 50.047]
+name: "The Somme: the September offensive"
+date: "15–28 September 1916"
+result: "Anglo-French gains without a breakthrough: Courcelette, Martinpuich, Flers, Morval, Lesbœufs, Gueudecourt, Combles and Thiepval taken; the redoubts on the crest behind Thiepval still German"
+source: https://en.wikipedia.org/wiki/Battle_of_Flers–Courcelette
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Empire"
+    color: british
+    commanders: ["Douglas Haig", "Henry Rawlinson", "Hubert Gough"]
+    strength: "Flers–Courcelette article: the Fourth Army and the Reserve Army; of the fifty tanks in France 49 were assembled for 15 September, 36 reached the British front line and 27 crossed no man's land (Philpott)"
+  - name: "France"
+    color: french
+    commanders: ["Émile Fayolle"]
+    strength: "Battle of Morval article: the Sixth Army attacked with seven divisions on 25 September"
+  - name: "German Empire"
+    color: german
+    commanders: ["Max von Gallwitz", "Fritz von Below"]
+    strength: "Flers–Courcelette article: about five divisions opposite the Fourth Army on 15 September"

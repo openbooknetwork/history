@@ -1,0 +1,20 @@
+lnglat: [5.41, 49.24]
+name: "Battle of Verdun: the right bank"
+date: "21 – 25 February 1916"
+result: "German gain: the French first and second lines from Brabant to Ornes and Fort Douaumont taken; the right bank still held"
+source: https://en.wikipedia.org/wiki/Battle_of_Verdun
+default_language: en
+families:
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "German Empire"
+    color: german
+    commanders: ["Crown Prince Wilhelm", "Erich von Falkenhayn"]
+    strength: "Jankowski: eight divisions in the attack and some 1,200 guns; Foley (Battle of Verdun article): 1,201 guns, two thirds heavy and super-heavy"
+    casualties: "Foley (Battle of Verdun article): about 25,000 by 26 February; Jankowski: some 25,000 dead, wounded and missing in the first week"
+  - name: "France"
+    color: french
+    commanders: ["Frédéric-Georges Herr", "Noël de Castelnau"]
+    strength: "Doughty (Battle of Verdun article): 8½ divisions in the line and 2½ in close reserve; Foley: 388 field guns and 244 heavy guns"
+    casualties: "Foley (Battle of Verdun article): about 24,000 by 26 February"

@@ -3,11 +3,13 @@
   date: "6 March 1916"
   when: 1916-03-06
   tells: >-
-    Why the attack spreads to the left bank, west of the Meuse. On 6 March the Germans widen the battle across the
-    river to silence the French guns there: the ground of the left bank, the ridges of Le Mort-Homme and Côte 304 north-west of the
-    town, the French line in front of them, and the German corps that will attack. The page stops where the fighting
-    starts; the phase pages tell the battle from March to June.
-  markers: [verdun-town, bois-des-corbeaux, le-mort-homme, cote-304, avocourt, malancourt, fort-douaumont, fort-vaux, fort-souville, thiaumont, fleury]
+    Why the attack spreads to the left bank, west of the Meuse. The French guns there fire across the river into the
+    Germans on the right bank, and on 29 February Knobelsdorf wins two divisions to take the heights that hide them:
+    the ground of the left bank, the ridges of Le Mort-Homme and Côte 304 north-west of the town, the French line
+    from Cumières to Avocourt under Bazelaire, and Gossler's two reserve corps with their plan for 6 and 9 March.
+    The page stops where the fighting starts; the phase pages tell the battle from March to June.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9"]
+  markers: [verdun-town, le-mort-homme, cote-304, avocourt, cumieres, bois-bourrus]
   battles:
     - { id: verdun-left-bank-1916, phases: true }
 - id: verdun-le-mort-homme
@@ -26,8 +28,8 @@
   when: 1916-03-20
   tells: >-
     Phase two. From 20 March the Germans attack further west, at Avocourt and Malancourt. Their attack on both banks
-    on 9 April fails everywhere except on Le Mort-Homme. The German command argues whether to stop the offensive or
-    go on, and goes on.
+    on 9 April fails; one account has it gain ground on Le Mort-Homme alone, the other has the French hold both
+    hills. The German command argues whether to stop the offensive or go on, and goes on.
   phase_of: verdun-left-bank-1916
   markers: []
   battles: []
@@ -57,7 +59,8 @@
   when: 1916-06-22
   tells: >-
     Phase five. On 22 June the Germans fire gas shells on the French guns, and on the 23rd attack and take Thiaumont
-    and Fleury, the high point of the German advance. The attack is stopped on the 25th.
+    and Fleury, coming close to Fort Souville. The French halt the advance, and by the 25th Knobelsdorf suspends
+    the attack.
   phase_of: verdun-left-bank-1916
   markers: []
   battles: []

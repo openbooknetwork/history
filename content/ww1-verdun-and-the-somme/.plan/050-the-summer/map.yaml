@@ -1,0 +1,108 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. The phase pages of somme-ridge-1916 and
+# somme-september-1916 are planned by their battle coordinators and have no entry here.
+the-last-attack-at-verdun:
+  # Both fronts at once: the Somme north-west, Verdun south-east, about 250 km apart.
+  bbox: [2.3, 48.9, 5.8, 50.35]
+  zones: [german-1916-07-13, france-1916-07-13]
+  markers:
+    fort-souville-july:
+      name: Fort Souville
+      what: "German attack stopped at the fort, 11–12 July 1916"
+      basis: sourced
+      why: "The fort on the crest about 1 km south-east of Fleury (Battle of Verdun article, '9–15 July'; claims 050.1, 050.2). The card fort-souville-1916 stands on it and leads; this marker waits under it."
+      rank: 1
+    longueval:
+      name: Longueval
+      what: "British face the German second line, 13 July 1916"
+      basis: sourced
+      why: "The village beside Delville Wood, an objective of the attack on the second position (claim 050.6)."
+      rank: 3
+    bazentin-le-petit:
+      name: Bazentin-le-Petit
+      what: "In the German second line, 13 July 1916"
+      basis: sourced
+      why: "The village at the west of the objectives on the second position (claim 050.6)."
+      rank: 2
+    pozieres:
+      name: Pozières
+      what: "German-held on the Albert–Bapaume road, July 1916"
+      basis: sourced
+      why: "Where the second position met the Albert–Bapaume road (claim 050.6)."
+      rank: 1
+  unmarked:
+    Verdun: "the town the fort overlooks; the account names it, and the frame shows it under the zones"
+    Fleury: "the account places the fort beside it; marked on hindenburg-and-ludendorff for its own event"
+    Bazentin-le-Grand: "between the two marked villages, a few hundred metres off: a third icon in a cluster that stacks already"
+    Delville Wood: "named as the wood beside Longueval; its fight is a phase page's"
+    the Somme: "the river shows on the base map"
+hindenburg-and-ludendorff:
+  # Verdun, the Somme and Mézières, where OHL stood, in one frame.
+  bbox: [1.9, 48.9, 5.9, 50.5]
+  zones: [german-1916-08-29, france-1916-08-29]
+  markers:
+    ohl-headquarters:
+      name: Mézières
+      what: "German supreme command, OHL, August 1916"
+      basis: sourced
+      why: "OHL was 'the supreme headquarters in Mézières' when Hindenburg and Ludendorff took over (claim 010.11, after the Hindenburg Programme article)."
+    fleury-august:
+      name: Fleury
+      what: "Retaken by the French, August 1916"
+      basis: sourced
+      why: "Fleury-devant-Douaumont, retaken in mid-August (claim 050.29); the village was marked in 030 under the id fleury, so this page takes an id of its own."
+  unmarked:
+    Romania: "off the map; it enters the story only as the cause of the change of command"
+    Verdun: "shown under the zones; the page's event there is Fleury"
+    Arras: "the Hindenburg Line is decided here and not yet built: its course is a route of mud-on-the-somme, as the map design says"
+    St Quentin: "as Arras"
+    Laon: "as Arras"
+    Cambrai: "the meeting of 8 September, a detail of the decision the text may leave out"
+    the Somme: "the river shows on the base map; the front is the zone's edge"
+guillemont-ginchy-and-bouchavesnes:
+  # The Somme front from Courcelette and Flers in the north to Chilly south of the river.
+  bbox: [2.55, 49.74, 3.05, 50.13]
+  zones: [german-1916-09-12, france-1916-09-12]
+  markers:
+    guillemont:
+      name: Guillemont
+      what: "Taken by the British, 3 September 1916"
+      basis: sourced
+      why: "Claim 050.32."
+      rank: 2
+    ginchy:
+      name: Ginchy
+      what: "Taken by the 16th (Irish) Division, 9 September 1916"
+      basis: sourced
+      why: "North-east of Guillemont, at a junction of six roads on a rise over Combles (claim 050.33)."
+      rank: 1
+    bouchavesnes:
+      name: Bouchavesnes
+      what: "Taken by the French Sixth Army, 12 September 1916"
+      basis: sourced
+      why: "Claim 050.36: VII Corps took the village on 12 September, and the Sixth Army crossed the Péronne–Bapaume road around it (Battle of Le Transloy article)."
+      rank: 2
+    chilly:
+      name: Chilly
+      what: "French Tenth Army attacks south of the Somme, 4 Sept 1916"
+      basis: sourced
+      why: "The south end of the Tenth Army's front of 4 September, from Chilly to Barleux, and a village it took (claim 050.34). The pre-plan's id tenth-army-front is renamed to the place it marks."
+    flers:
+      name: Flers
+      what: "Behind the German third line, mid-September 1916"
+      basis: sourced
+      why: "The German third position covered Flers (claim 050.37)."
+      rank: 1
+    courcelette:
+      name: Courcelette
+      what: "German-held by the Albert–Bapaume road, September 1916"
+      basis: sourced
+      why: "On the right of the Reserve Army's front by the Albert–Bapaume road (claims 050.42, 050.47)."
+      rank: 1
+  unmarked:
+    Cléry: "taken by the French on 3 September, a clause of the text; Bouchavesnes stands for the French north of the river"
+    Soyécourt: "taken with Chilly; one marker stands for the Tenth Army"
+    Barleux: "the north end of the Tenth Army's front, a name in the text"
+    Marrières Wood: "beside Bouchavesnes, where I Corps broke through; one marker stands for the attack"
+    Péronne: "a name in the road's name; the town stays German"
+    Combles: "the rise over it is named for Ginchy; its fall is a phase page's"
+    Leuze Wood: "a name in the claims the text need not give"

@@ -1,0 +1,30 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-left-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Fleury and Thiaumont"
+date: "22 – 25 June 1916"
+when: 1916-06-22
+zones: [german-1916-06-25, france-1916-06-25]
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Verdun\""
+  - "Wikipedia, \"Western Front (World War I)\""
+  - "Wikipedia, \"Robert Nivelle\""
+  - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+bbox: [5.37, 49.166, 5.48, 49.236]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.41266, 49.12], [5.41057, 49.1326], [5.40309, 49.14016], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.2772, 49.3]], width: 70, id: meuse, name: The Meuse}
+  units:
+    - {side: german, type: artillery, at: [5.4305, 49.2265], width: 1500, depth: 400, facing: 200, id: right-bank-guns, name: 'German guns of the right bank: over 116,000 diphosgene shells on 22 June'}
+    - {side: german, type: infantry, at: [5.4145, 49.1965], width: 1500, depth: 450, facing: 190, id: fleury-assault, name: 'German troops of the attack of 23 June, on a front of about 5 km'}
+    - {side: french, type: infantry, at: [5.4045, 49.1845], width: 1500, depth: 400, facing: 15, id: fleury-ridge-defenders, name: 'French troops of Fleury Ridge, of the Second Army under General Robert Nivelle'}
+    - {side: french, type: artillery, at: [5.4175, 49.1735], width: 1500, depth: 400, facing: 15, id: french-right-bank-guns, name: 'French guns of the right bank: over 1,600 casualties to the gas'}
+  arrows:
+    - {side: german, path: [[5.422, 49.2225], [5.416, 49.2], [5.418, 49.1765]], width: 90, id: gas-bombardment, name: 'Diphosgene shells on the French gun positions, 22 June', style: fire}
+    - {side: german, path: [[5.408, 49.2165], [5.403, 49.2085], [5.399, 49.2005]], width: 120, id: thiaumont-attack, name: The attack of 23 June takes the Ouvrage de Thiaumont and the Ouvrage de Froideterre}
+    - {side: german, path: [[5.4325, 49.2135], [5.433, 49.203], [5.424, 49.1895]], width: 120, id: fleury-attack, name: 'The attack of 23 June overruns Fleury and Chapelle Sainte-Fine, close to Fort Souville'}
+    - {side: french, path: [[5.4115, 49.1835], [5.416, 49.1855], [5.4195, 49.1885]], width: 100, id: sainte-fine-retaken, name: The French retake Chapelle Sainte-Fine and halt the advance}
+    - {side: french, path: [[5.42, 49.1755], [5.413, 49.187], [5.4125, 49.1955]], width: 90, id: salient-fire, name: 'French guns fire into the salient from three sides and cut its front line off, 24 June', style: fire}
+  clashes:
+    - {at: [5.4215, 49.1905], size: 200}
+markers: [fleury-and-thiaumont-thiaumont, fleury-and-thiaumont-froideterre, fleury-and-thiaumont-fleury, fleury-and-thiaumont-chapelle-sainte-fine, fleury-and-thiaumont-fort-souville, fleury-and-thiaumont-nivelle, fleury-and-thiaumont-knobelsdorf]

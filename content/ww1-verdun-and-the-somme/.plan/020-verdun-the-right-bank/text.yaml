@@ -1,0 +1,148 @@
+# text.yaml of section 020: the writer, the fact checker, the reviewer and the image finder read it.
+# The three phase pages of verdun-right-bank-1916 are planned by its battle coordinator, not here.
+section:
+  years: "21 – 29 February 1916"
+  opens: >-
+    As the section opens the front has stood still since the autumn of 1914, and Verdun sits in a salient with the
+    Germans on three sides. The reader has been told Falkenhayn's plan to attack at Verdun and the doubt over what
+    he meant by it; that the forts were stripped of most of their guns in 1915 and that only a light railway and
+    one road from Bar-le-Duc are left to the town; that Driant warned of the weak defences and Castelnau was sent
+    to look; and that the German 5th Army of Crown Prince Wilhelm has massed its guns and corps north of Verdun,
+    with the attack held back by the weather from 12 to 21 February.
+  introduces: [Frédéric-Georges Herr, Fernand de Langle de Cary, Maurice Balfourier, Philippe Pétain, Aristide Briand,
+    Maurice de Barescut, Bernard Serrigny, Adolphe Guillaumat, Denis Duchêne, Georges de Bazelaire,
+    the Région Fortifiée de Verdun, XXX Corps, II Corps, VII Corps, I Corps, XX Corps, the Second Army,
+    the 33rd Infantry Regiment, VII Reserve Corps, XVIII Corps, III Corps, XV Corps, V Corps,
+    the 56th and 59th battalions of chasseurs, Brabant-sur-Meuse, Samogneux, Ornes, Bois de l'Herbebois, Flabas,
+    Souilly, Bras-sur-Meuse, Vaux-devant-Damloup, Eix, Moulainville, Fort Souville, Ouvrage de Thiaumont,
+    Douaumont, the Voie Sacrée, the Meusien]
+  hands_on: >-
+    By 29 February the German attack on the right bank has stopped: the Germans hold the woods and villages north
+    of Verdun to a line from the Meuse below the Côte du Poivre by Louvemont to Fort Douaumont, which they took on
+    25 February, and the edge of Douaumont village. Pétain commands the defence from Souilly, the forts are manned
+    again, and men and shells come up the one road from Bar-le-Duc. Left unsettled: the French guns on the left
+    bank still fire into the German flank, so the Germans must widen the battle across the river, which section
+    030 tells from 6 March.
+  left_out:
+    - { event: "the French divisions at Verdun brought to 20½ by 6 March (020.27)", why: "it falls after the section's end; 030's lead page may give it with the corps that came." }
+    - { event: "the Voie Sacrée article's counts for 21 February to 22 March: 600 lorries a day, 48,000 tons of ammunition and 263,000 men", why: "no claim carries them and they run past the section's end; the page gives the 90,000 men and 23,000 tons of 020.40 instead." }
+pages:
+  verdun-21-february:
+    account: >-
+      The page sets the field on the morning of 21 February and stops as the guns open: the bombardment, the
+      infantry's advance, the Bois des Caures, the second line and Fort Douaumont are the three phase pages', and
+      so are the losses (020.12, 020.13, 020.15, 020.17 to 020.20, 020.28, 020.35 to 020.38). It opens with the
+      date: the attack was set for 12 February and the weather put it off nine days, which 010 has told, so one
+      clause (020.1). The Meuse cuts the field in two; the right bank, the east, is explained once, and the
+      attack falls there alone, north and north-east of the town, while the French guns on the left bank stand
+      untouched within range of the right (020.2). Round the town stand a double ring of 28 forts and smaller
+      works on the high ground, 2.5 to 8 km out by Holstein's count as the Wikipedia article gives it, Douaumont
+      the largest (020.3, 020.4); in 1915 237 guns and 647 tons of ammunition were taken out of them, leaving the
+      heavy turret guns, and the forts were left with small maintenance crews: Jankowski lays it to Joffre, who
+      had never taken much interest in Verdun (020.21, 020.39, 020.3). The French front and second lines run in an
+      arc about 10 km out, from Brabant on the Meuse to Ornes (Jankowski), through the Bois des Caures, held by
+      Driant's 56th and 59th chasseurs with Samogneux behind it, and the Bois de l'Herbebois (the Wikipedia
+      article, after Mason) (020.5). Driant, the deputy who warned Joffre in December, is named here with his two
+      battalions; his death is phase one's (020.14). Herr commands the Région Fortifiée de Verdun: XXX Corps holds
+      the salient north and north-east of the town on the right bank, II Corps the eastern face of the Meuse
+      Heights, VII Corps the north face of the left bank; 8½ divisions in the line and 2½ in close reserve, and I
+      and XX Corps in reserve with De Langle de Cary's army group (020.6). Facing them, the German 5th Army of
+      Crown Prince Wilhelm (020.8): VII Reserve Corps by the Meuse, XVIII Corps and III Corps north of the town,
+      XV Corps on the Woëvre plain, V Corps behind (020.7). Falkenhayn gave it eight divisions and refused his
+      generals more (020.9). The guns are 010's; here one sentence gives about 1,200 German guns massed against
+      388 French field and 244 heavy guns (020.10). The map shows the front as it stood before the attack, the
+      zones german-1915 and france-1915: a reconstruction, since no source traces the line, drawn by the villages
+      and woods the sources name; the text says so once in the chapter.
+    files:
+      - { file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt, read: "the columns on Verdun before the attack, the forts and Driant's warning, the eight divisions, and the opening of 21 February; read column by column against the PDF beside it" }
+      - { file: .wikipedia/Battle_of_Verdun.wiki, read: "'Région Fortifiée de Verdun', 'German preparations', 'French preparations', and the first paragraph of '21–26 February'" }
+      - { file: .wikipedia/Émile_Driant.wiki, read: "World War I" }
+      - { file: .wikipedia/Fort_Douaumont.wiki, read: "History, the first paragraphs, for the fort's size and its crew before the attack" }
+    disputes:
+      - { claim: "020.10", how: "the text gives about 1,200 German guns massed, which Jankowski and Foley share; the 808 guns of Mason's opening bombardment are phase one's, if that page gives them." }
+      - { claim: "020.4", how: "the count of 28 forts and works is Holstein's, as the article gives it: the text says 'some 28', or names him." }
+    sources:
+      - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+      - "Wikipedia, \"Battle of Verdun\""
+      - "Wikipedia, \"Émile Driant\""
+      - "Wikipedia, \"Fort Douaumont\""
+    images:
+      - { name: verdun-forts-map-1916, shows: "a map or plan of the forts round Verdun as they stood in 1916, both banks of the Meuse" }
+      - { name: crown-prince-wilhelm-1916, shows: "Crown Prince Wilhelm of Germany in uniform, in or near 1916" }
+      - { name: bois-des-caures-chasseurs, shows: "the Bois des Caures, or a photograph of French chasseurs of 1915 or 1916", "on": marker caures-line }
+  petain-takes-command:
+    account: >-
+      The French command decides to hold the right bank and hands it to Pétain. On the evening of 24 February
+      Castelnau advises Joffre to send Pétain's Second Army to Verdun (020.16). When the attack came, Joffre's
+      headquarters at Chantilly drew up plans to pull men and guns back to new lines some miles behind, but the
+      politicians would not have it: the prime minister, Aristide Briand, went to Chantilly and insisted that
+      Verdun be held, and Joffre, a man of keen political sense, quickly agreed (Jankowski); the Joffre article
+      adds, after Doughty, that Joffre gave no written order to abandon Verdun and only sent Castelnau to judge
+      (020.23). On 25 February Castelnau, at Verdun, overrules De Langle de Cary, who doubts the right bank can be
+      held, and orders Herr to hold it at all costs; Herr orders XXX Corps to hold a line from Bras by Douaumont
+      and Vaux to Eix (020.22). Pétain takes over the defence at 11 p.m. that night, with Barescut as his chief of
+      staff and Serrigny for operations, only to hear that Fort Douaumont has fallen (020.24); a French divisional
+      commander said its loss would cost 100,000 lives (Horne, as the Fort Douaumont article gives it; 020.34). His
+      mission, he says, is to stop the enemy's effort at any cost (020.24). A French counter-attack on the fort
+      fails, and Pétain forbids more; the other forts are garrisoned again, rearmed and supplied to stand a siege
+      (020.25). From Souilly, south of Verdun, he makes a system of what resistance is already taking shape: local
+      obstacles, long-range guns and local counter-attacks (Jankowski; 020.26). He sets four groups, Guillaumat,
+      Balfourier and Duchêne on the right bank and Bazelaire on the left, and a line of resistance on the right
+      bank from Souville by Thiaumont, round Fort Douaumont, to Fort Vaux, Moulainville and the ridge above the
+      Woëvre; I and XX Corps arrive from 24 to 26 February (020.27). The losses of these first days, about even,
+      are told on the last phase page and not repeated (020.28). The map shows the front as the phase pages end
+      it, german-1916-02-25, a reconstruction by places, with Souilly and the lost fort.
+    files:
+      - { file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt, read: "the columns on the plans to withdraw, Briand at Chantilly, and Pétain's arrival and his system from Souilly" }
+      - { file: .wikipedia/Battle_of_Verdun.wiki, read: "'21–26 February', from the evening of 24 February to the end of the section" }
+      - { file: .wikipedia/Joseph_Joffre.wiki, read: "1916: Verdun" }
+      - { file: .wikipedia/Philippe_Pétain.wiki, read: "First World War: Battle of Verdun" }
+      - { file: .wikipedia/Fort_Douaumont.wiki, read: "Capture, its last paragraph" }
+    disputes:
+      - { claim: "020.24", how: "the page's date is the night of 25–26 February: the Battle of Verdun article has Pétain take command at 11 p.m. on the 25th. The text gives that hour and calls the 26th his first day." }
+      - { claim: "020.23", how: "Jankowski's plans to withdraw and Doughty's 'no written order' stand side by side: the text gives both and does not make the plans an order." }
+    sources:
+      - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+      - "Wikipedia, \"Battle of Verdun\""
+      - "Wikipedia, \"Joseph Joffre\""
+      - "Wikipedia, \"Philippe Pétain\""
+      - "Wikipedia, \"Fort Douaumont\""
+    images:
+      - { name: petain-1916, shows: "General Philippe Pétain in 1916" }
+      - { name: souilly-town-hall, shows: "the town hall of Souilly, Pétain's headquarters", "on": marker souilly-headquarters }
+  the-sacred-way:
+    account: >-
+      From 27 February the German advance gains little: a thaw turns the ground to swamp, guns stick in the mud or
+      cannot be brought forward, the infantry are worn out, and French reinforcements stiffen the line; on 29
+      February heavy snow and the French 33rd Infantry Regiment hold the Germans at Douaumont (020.29). Moving south,
+      the Germans come within range of the French guns on the left bank, untouched since the 21st, whose fire
+      into their flank costs them more than the earlier fighting; infantry promised a "promenade" by their
+      gunners meet French riflemen and machine-gunners still alive (Jankowski; 020.30, 020.2). The French supply
+      the town from the railhead at Bar-le-Duc: with Verdun's railways cut or under fire, the small road from there
+      is the one road left, with the narrow-gauge Meusien beside it carrying a small part of the load; the text
+      says the one road, never the one link (020.41). The Voie Sacrée, the Sacred Way, is named here once with its
+      meaning. Up it come the troops in a ceaseless column of lorries, day and night (Jankowski; 020.31), and the
+      delay of the German advance gives the French time to bring up 90,000 men and 23,000 tons of ammunition
+      (the Wikipedia article; 020.40). Jankowski gives a lorry every 14 seconds, 24 hours a day; the Voie Sacrée
+      article puts that pace after March, so the text gives it as the road at its height (020.32). Pétain turns
+      his divisions in and out of the line, the Pétain article says after about two weeks, while the Germans keep
+      theirs in longer and feed them (020.33); Souilly, his headquarters, stands on the road (020.26). The map
+      shows the front of 25 February, german-1916-02-25, and the road from Bar-le-Duc by Souilly to Verdun, a
+      reconstruction from its three stations.
+    files:
+      - { file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt, read: "the columns on the 'promenade' and the flanking fire, the voie sacrée, and Pétain's system of rotation" }
+      - { file: .wikipedia/Battle_of_Verdun.wiki, read: "'27–29 February'; and 'Région Fortifiée de Verdun' for the railways closed in 1915" }
+      - { file: .wikipedia/Voie_Sacrée.wiki, read: "Use during WWI" }
+      - { file: .references/actualites.musee-armee.fr-tions-en-lhyperbataille-de-verdun-huitieme-episode-la-voie-sacree-2-lang-en.txt, read: "the whole page, on the road as the one route and the Meusien" }
+      - { file: .wikipedia/Philippe_Pétain.wiki, read: "First World War: Battle of Verdun" }
+    disputes:
+      - { claim: "020.32", how: "a lorry every 14 seconds is Jankowski's; the Voie Sacrée article gives the same pace after March 1916, so the text gives it as the road at its height and not as the pace of 27 February." }
+    sources:
+      - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+      - "Wikipedia, \"Battle of Verdun\""
+      - "Wikipedia, \"Voie Sacrée\""
+      - "Musée de l'Armée, \"The hyperbattle of Verdun, eighth episode: the Voie sacrée\""
+      - "Wikipedia, \"Philippe Pétain\""
+    images:
+      - { name: voie-sacree-lorries, shows: "a column of French lorries on the road from Bar-le-Duc to Verdun in 1916" }
+      - { name: bar-le-duc-railhead-1916, shows: "the railway station or the lorry park at Bar-le-Duc in 1916", "on": marker bar-le-duc-railhead }

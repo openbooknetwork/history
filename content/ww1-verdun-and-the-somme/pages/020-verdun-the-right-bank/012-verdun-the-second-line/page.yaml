@@ -1,0 +1,35 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-right-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: the second line"
+date: "24 February 1916"
+when: 1916-02-24
+zones: []
+routes: []
+sources:
+  - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+  - "Wikipedia, \"Battle of Verdun\""
+bbox: [5.26, 49.13, 5.64, 49.33]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.38149, 49.15], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.28, 49.29722]], width: 120, id: meuse, name: The Meuse}
+  units:
+    - {side: french, type: artillery, at: [5.296, 49.252], width: 2000, depth: 700, facing: 60, id: left-bank-guns, name: 'French guns on the left bank of the Meuse, in range of the right bank'}
+    - {side: french, type: infantry, at: [5.272, 49.287], width: 2400, depth: 700, facing: 0, id: vii-corps, name: 'French VII Corps, holding the north face of the left bank'}
+    - {side: french, type: infantry, at: [5.545, 49.205], width: 4000, depth: 700, facing: 70, id: ii-corps, name: French II Corps on the eastern face of the Meuse Heights}
+    - {side: french, type: fort, at: [5.438, 49.217], width: 650, depth: 650, facing: 0, id: douaumont-garrison, name: 'Fort Douaumont, held by Warrant Officer Chenot’s small maintenance crew'}
+    - {side: german, type: artillery, at: [5.4, 49.307], width: 4000, depth: 700, facing: 195, id: german-artillery, name: 'German artillery: some 1,200 guns massed against Verdun'}
+    - {side: german, type: infantry, at: [5.362, 49.281], width: 2600, depth: 700, facing: 190, id: vii-reserve-corps, name: 'German VII Reserve Corps, by the Meuse, in Haumont'}
+    - {side: german, type: infantry, at: [5.607, 49.215], width: 4000, depth: 700, facing: 250, id: xv-corps, name: German XV Corps on the Woëvre plain}
+    - {side: german, type: infantry, at: [5.47, 49.316], width: 2500, depth: 700, facing: 200, id: v-corps, name: 'German V Corps, behind the front line'}
+    - {side: french, type: infantry, at: [5.332, 49.265], width: 2600, depth: 700, facing: 58, id: xxx-corps-west, name: 'French XXX Corps: Brabant and Samogneux'}
+    - {side: german, type: infantry, at: [5.4, 49.259], width: 2000, depth: 700, facing: 185, id: xviii-corps, name: 'German XVIII Corps, in Beaumont'}
+    - {side: german, type: infantry, at: [5.447, 49.238], width: 2800, depth: 700, facing: 200, id: iii-corps, name: 'German III Corps, in the woods south of the Bois de l’Herbebois'}
+    - {side: french, type: infantry, at: [5.415, 49.195], width: 2200, depth: 700, facing: 15, id: xx-corps, name: 'French XX Corps under Balfourier, two divisions'}
+    - {side: french, type: infantry, at: [5.485, 49.222], width: 2500, depth: 700, facing: 20, id: xxx-corps-east, name: 'French XXX Corps, forced out of its second line'}
+  arrows:
+    - {side: german, path: [[5.476, 49.276], [5.47, 49.258], [5.457, 49.2435]], width: 300, id: iii-corps-herbebois, name: III Corps outflanks the Bois de l’Herbebois and takes the woods south of it}
+    - {side: german, path: [[5.405, 49.2725], [5.402, 49.262]], width: 300, id: xviii-corps-beaumont, name: XVIII Corps takes Beaumont}
+    - {side: french, path: [[5.468, 49.254], [5.479, 49.24], [5.484, 49.2255]], width: 250, id: xxx-corps-east-retreat, name: XXX Corps falls back from Ornes and the Bois de l’Herbebois, style: dashed}
+    - {side: french, path: [[5.372, 49.166], [5.392, 49.18], [5.41, 49.1915]], width: 300, id: xx-corps-arrives, name: XX Corps arrives at the last minute and is rushed forward}
+    - {side: german, path: [[5.44, 49.2335], [5.439, 49.2265], [5.4385, 49.2215]], width: 250, id: iii-corps-hassoule, name: The Germans move up the ravine that leads to Fort Douaumont}
+markers: [verdun-the-second-line-samogneux, verdun-the-second-line-beaumont, verdun-the-second-line-herbebois, verdun-the-second-line-ornes, verdun-the-second-line-balfourier, verdun-the-second-line-verdun]

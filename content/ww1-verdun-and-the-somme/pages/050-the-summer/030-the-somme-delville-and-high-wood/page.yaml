@@ -1,0 +1,40 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-ridge-1916.mjs. Change it there and run it again.
+title: "The Somme: Delville Wood and High Wood"
+date: "15 July – early September 1916"
+when: 1916-07-15
+zones: []
+routes: []
+sources:
+  - "Wikipedia, “Battle of Delville Wood”"
+  - "Wikipedia, “Battle of Bazentin Ridge”"
+  - "Wikipedia, “Battle of the Somme”"
+bbox: [2.762, 50.004, 2.84, 50.064]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: german, style: trench, width: 40, id: switch-line, name: The Switch Line, path: [[2.802, 50.036], [2.794, 50.045], [2.786, 50.0515], [2.776, 50.0545], [2.762, 50.0555], [2.748, 50.053]]}
+  units:
+    - {side: british, type: infantry, at: [2.805, 50.01], width: 500, depth: 220, facing: 20, id: south-african-brigade, name: '1st South African Brigade under Henry Lukin, relieved on 20 July'}
+    - {side: british, type: infantry, at: [2.811, 50.03], width: 600, depth: 250, facing: 0, id: fourth-army-reliefs, name: 'Fresh British divisions in Delville Wood: 32 British divisions engaged, 15 July – 12 September'}
+    - {side: german, type: infantry, at: [2.769, 50.0595], width: 600, depth: 220, facing: 180, id: 7th-division-german, name: 'German 7th Division, behind the Switch Line'}
+    - {side: german, type: infantry, at: [2.788, 50.058], width: 500, depth: 220, facing: 190, id: 8th-division-high-wood, name: 'Battalions of the German 8th Division, in High Wood again'}
+    - {side: german, type: infantry, at: [2.799, 50.0405], width: 500, depth: 220, facing: 150, id: 8th-division, name: 'German 8th Division, north of Longueval'}
+    - {side: german, type: infantry, at: [2.813, 50.0475], width: 600, depth: 220, facing: 180, id: 3rd-guards-division, name: 'German 3rd Guards Division, north of Delville Wood'}
+    - {side: german, type: infantry, at: [2.8275, 50.042], width: 500, depth: 220, facing: 225, id: 5th-division, name: 'Part of the German 5th Division, north-east of Delville Wood'}
+    - {side: german, type: infantry, at: [2.832, 50.03], width: 600, depth: 220, facing: 270, id: 10th-bavarian-division, name: '10th Bavarian Division, east of Delville Wood'}
+    - {side: german, type: infantry, at: [2.831, 50.0175], width: 700, depth: 220, facing: 300, id: 24th-reserve-division, name: '24th Reserve Division, by the Ginchy–Flers road'}
+    - {side: german, type: infantry, at: [2.832, 50.0565], width: 700, depth: 250, facing: 180, id: german-reliefs, name: 'Fresh German divisions under Below’s 1st Army: 28 German divisions engaged, 15 July – 12 September'}
+  arrows:
+    - {side: british, path: [[2.8012, 50.0208], [2.8037, 50.0236], [2.8062, 50.0265]], width: 90, id: south-african-attack, name: The South Africans attack Delville Wood from its south-west corner at dawn on 15 July}
+    - {side: british, path: [[2.8075, 50.0235], [2.807, 50.0185], [2.8062, 50.0125]], width: 80, id: south-african-relief, name: The South Africans are relieved on 20 July, style: dashed}
+    - {side: british, path: [[2.8115, 50.016], [2.8113, 50.022], [2.811, 50.0282]], width: 80, id: fourth-army-reliefs-advance, name: 'Fresh British divisions take the last German foothold in the wood, 27 August'}
+    - {side: british, path: [[2.783, 50.0465], [2.7805, 50.0425], [2.7785, 50.0385]], width: 70, id: 91st-brigade-withdrawal, name: The 91st Brigade is withdrawn from High Wood in the night of 15 July, style: dashed}
+    - {side: german, path: [[2.7875, 50.056], [2.7862, 50.0525], [2.785, 50.0495]], width: 80, id: 8th-division-high-wood-attack, name: Battalions of the German 7th and 8th divisions counter-attack High Wood on 15 July}
+    - {side: german, path: [[2.827, 50.018], [2.825, 50.0198], [2.823, 50.0215]], width: 80, id: 24th-reserve-division-attack, name: The 24th Reserve Division counter-attacks from the south-east}
+    - {side: german, path: [[2.827, 50.03], [2.823, 50.03], [2.819, 50.03]], width: 80, id: 10th-bavarian-division-attack, name: The 10th Bavarian Division attacks from the east}
+    - {side: german, path: [[2.813, 50.0455], [2.8125, 50.042], [2.812, 50.0385]], width: 80, id: 3rd-guards-division-attack, name: The 3rd Guards Division advances at night behind a creeping barrage}
+    - {side: german, path: [[2.8025, 50.0395], [2.8055, 50.038], [2.8085, 50.0365]], width: 90, id: 8th-division-attack, name: 'The 8th Division and part of the 5th attack from the north and north-east on 18 July, about 6,000 men'}
+  clashes:
+    - {at: [2.811, 50.0355], size: 200}
+    - {at: [2.7845, 50.048], size: 180}
+markers: [the-somme-delville-and-high-wood-lukin, the-somme-delville-and-high-wood-below, the-somme-delville-and-high-wood-delville-wood, the-somme-delville-and-high-wood-high-wood, the-somme-delville-and-high-wood-longueval]

@@ -1,0 +1,55 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# The three phase pages of verdun-right-bank-1916 are drawn from the battle coordinator's plan, not from here.
+verdun-21-february:
+  bbox: [5.20, 49.10, 5.62, 49.34]
+  zones: [german-1915, france-1915]
+  markers:
+    verdun: { name: Verdun, what: "the town; about 49.16 N 5.38 E. In the french colour. Pages of other dates show it under this id, so it has a label and no note", basis: sourced }
+    brabant: { name: Brabant, what: "the west end of the French lines on the right bank, on the Meuse, morning of 21 February 1916; Brabant-sur-Meuse, about 49.27 N 5.33 E. In the french colour", basis: sourced, why: "Jankowski gives the arc of the French lines from Brabant to Ornes (020.5)." }
+    samogneux: { name: Samogneux, what: "village on the Meuse in the French lines behind the Bois des Caures, 21 February 1916; about 49.25 N 5.35 E. In the french colour", basis: sourced, why: "020.5, 020.36: the chasseurs fall back to it, so it stood behind the front line." }
+    caures-line: { name: Bois des Caures, what: "the wood held by Driant's 56th and 59th battalions of chasseurs, 21 February 1916; south-east of Flabas, about 49.27 N 5.40 E. In the french colour", basis: sourced, why: "020.5, 020.13, 020.14. The point is the wood's middle, taken from the map of today.", rank: 2 }
+    bois-de-l-herbebois: { name: Bois de l'Herbebois, what: "wood in the French front line west of Ornes, 21 February 1916; about 49.26 N 5.45 E. In the french colour", basis: sourced, why: "020.5, from the Wikipedia article (Mason). The point is the wood's middle, taken from the map of today." }
+    ornes: { name: Ornes, what: "the east end of the French lines on the right bank, morning of 21 February 1916; about 49.25 N 5.48 E. In the french colour", basis: sourced, why: "Jankowski's arc from Brabant to Ornes (020.5)." }
+  unmarked:
+    the Meuse: "the river the page turns on; the base map draws it, and the text explains the right bank (east) and the left bank (west) once."
+    the forts: "the double ring of 28 forts and works (020.4) is told in the text; seven icons cannot hold it, and Fort Douaumont is marked on the pages after its fall."
+    Flabas: "named only to place the Bois des Caures (020.14)."
+    the Woëvre plain: "where the German XV Corps stood (020.7); the zone german-1915 runs along it, and a name in the text is enough."
+    Spincourt: "the forest of the German super-heavy gun that opened fire (020.11); the shot is phase one's, and the page leaves it to that page."
+    Chantilly: "Joffre's headquarters, told in 010; named only."
+  bare:
+    german-1916-02-23: "the page is the morning before the attack: it shows the front as it stood on 20 February, which german-1915 holds."
+petain-takes-command:
+  bbox: [5.12, 48.98, 5.62, 49.30]
+  zones: [german-1916-02-25, france-1916-02-25]
+  markers:
+    verdun: { name: Verdun, what: "the town; about 49.16 N 5.38 E. In the french colour. A label with no note, as on every page of this section", basis: sourced }
+    souilly-headquarters: { name: Souilly, what: "Pétain's headquarters of the Second Army, in the town hall, from the night of 25–26 February 1916; about 49.03 N 5.28 E. In the french colour", basis: sourced, why: "Jankowski (020.26); the Voie Sacrée article names the town hall.", rank: 2 }
+    douaumont-lost: { name: Fort Douaumont, what: "the fort taken on 25 February; Pétain hears of it as he takes command and forbids more attacks on it; about 49.217 N 5.438 E. In the german colour", basis: sourced, why: "020.17, 020.24, 020.25." }
+  unmarked:
+    Bras, Vaux and Eix: "the ends of the line Herr ordered XXX Corps to hold on 25 February (020.22); the zone german-1916-02-25 shows where the front stood, and the text names them."
+    Fort Souville, Thiaumont, Fort Vaux and Moulainville: "the stations of Pétain's line of resistance (020.27); marked on the left-bank pages of 030, where they are fought for. Here the text names them."
+    Chantilly: "where Briand went to insist that Verdun be held (020.23); off the frame, named only."
+the-sacred-way:
+  bbox: [5.00, 48.70, 5.66, 49.32]
+  zones: [german-1916-02-25, france-1916-02-25]
+  routes:
+    - id: voie-sacree-1916
+      family: french
+      stations: [Bar-le-Duc, Souilly, Verdun]
+      passage: "Wikipedia, 'Voie Sacrée', 'Use during WWI' for Bar-le-Duc, Verdun and the 72 km, and 'Present day' for Souilly on the road; Musée de l'Armée, 'The hyperbattle of Verdun, eighth episode: the Voie sacrée'; Jankowski, 'Verdun: the endless battle', the column on Pétain and the voie sacrée"
+      basis: reconstruction
+      why: >-
+        The ends are sourced, the railhead at Bar-le-Duc and Verdun (020.31, 020.41), and so is Souilly, which the
+        Voie Sacrée article puts on the road (020.26). No source traces the road between them: the line follows the
+        road from Bar-le-Duc by Souilly to Verdun of today, 72 km by the Voie Sacrée article. The Meusien railway
+        beside it is told in the text and not drawn.
+  markers:
+    verdun: { name: Verdun, what: "the town; about 49.16 N 5.38 E. In the french colour. A label with no note, as on every page of this section", basis: sourced }
+    bar-le-duc-railhead: { name: Bar-le-Duc, what: "the railhead where the road to Verdun begins; men and shells go up it by lorry from 27 February 1916; about 48.77 N 5.16 E. In the french colour", basis: sourced, why: "020.31, 020.40." }
+    souilly-rotation: { name: Souilly, what: "Pétain's headquarters on the road, where he turns his divisions in and out of the line, from 27 February 1916; about 49.03 N 5.28 E. In the french colour", basis: sourced, why: "020.26, 020.33. An id of its own: petain-takes-command marks Souilly for the night Pétain takes command." }
+    douaumont-29-february: { name: Douaumont, what: "the village where snow and the French 33rd Infantry Regiment hold the Germans, 29 February 1916; about 49.21 N 5.43 E, west of the fort. In the french colour", basis: reconstruction, why: "The Battle of Verdun article says the advance was contained 'at Douaumont' (020.29). The fort had been German since the 25th, and the article puts the German losses of those days round Douaumont village, so the marker stands on the village." }
+  unmarked:
+    the left bank guns: "the French artillery west of the Meuse that fired into the German flank (020.30); no source gives its batteries' places, so it stays a phrase in the text."
+    the Meusien: "the narrow-gauge railway beside the road (020.41); told in the text, not drawn."
+    the Forest of Argonne: "where the main railway was closed in 1915 (020.41); a clause in the text."

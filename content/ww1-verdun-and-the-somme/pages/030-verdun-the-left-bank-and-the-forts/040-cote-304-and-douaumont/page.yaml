@@ -1,0 +1,35 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-left-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Côte 304 and Douaumont"
+date: "May 1916"
+when: 1916-05-01
+zones: [german-1916-05-31, france-1916-05-31]
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Verdun\""
+  - "Wikipedia, \"Le Mort Homme\""
+  - "Wikipedia, \"Fort Douaumont\""
+  - "Wikipedia, \"Western Front (World War I)\""
+  - "Wikipedia, \"Robert Nivelle\""
+bbox: [5.13, 49.15, 5.5, 49.27]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.41266, 49.12], [5.41057, 49.1326], [5.40309, 49.14016], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.2772, 49.3]], width: 70, id: meuse, name: The Meuse}
+  units:
+    - {side: german, type: infantry, at: [5.212, 49.242], width: 3000, depth: 1300, facing: 165, id: attack-group-west, name: German Attack Group West under General Max von Gallwitz}
+    - {side: french, type: infantry, at: [5.2, 49.2], width: 4800, depth: 1300, facing: 345, id: bazelaire-group, name: French troops of the left bank}
+    - {side: german, type: fort, at: [5.4389, 49.2167], width: 1200, depth: 1200, facing: 180, id: douaumont-garrison, name: 'German garrison of Fort Douaumont: 679 killed in the explosion of 8 May'}
+    - {side: german, type: infantry, at: [5.448, 49.236], width: 1800, depth: 1200, facing: 210, id: fifth-division, name: 'German 5th Division: Infantry Regiment 52, Grenadier Regiment 12 and Leib-Grenadier Regiment 8; about 4,500 casualties'}
+    - {side: french, type: infantry, at: [5.43, 49.196], width: 2000, depth: 1200, facing: 10, id: french-129th-regiment, name: 'French 129th Infantry Regiment of Mangin’s 5th Division, back on its start line'}
+    - {side: french, type: infantry, at: [5.418, 49.178], width: 2400, depth: 1200, facing: 15, id: french-34th-division, name: 'French 34th Division, sent in on 23 May'}
+    - {side: french, type: artillery, at: [5.462, 49.178], width: 2000, depth: 1200, facing: 345, id: french-right-bank-guns, name: 'French guns of the right bank: four 370 mm mortars and 300 heavy guns bombard the fort'}
+  arrows:
+    - {side: german, path: [[5.213, 49.246], [5.205, 49.238], [5.201, 49.2285]], width: 120, id: cote-304-taken, name: 'The Germans take Côte 304, 4–7 May'}
+    - {side: french, path: [[5.192, 49.2055], [5.195, 49.215], [5.198, 49.2215]], width: 100, id: cote-304-counter-attack, name: 'French counter-attacks on Côte 304, 5 and 6 May, thrown back'}
+    - {side: german, path: [[5.263, 49.25], [5.271, 49.241], [5.283, 49.2315]], width: 120, id: cumieres-taken, name: 'The Germans take Côte 295, Cumières and the Caurettes, 24 May'}
+    - {side: french, path: [[5.458, 49.184], [5.452, 49.199], [5.443, 49.211]], width: 100, id: douaumont-bombardment, name: French guns bombard Fort Douaumont from 17 May, style: fire}
+    - {side: french, path: [[5.431, 49.2015], [5.433, 49.206], [5.436, 49.211]], width: 120, id: douaumont-attack, name: 'The 129th Regiment gets into the fort by its west and south sides, 22 May'}
+    - {side: french, path: [[5.418, 49.1835], [5.421, 49.192], [5.424, 49.2005]], width: 110, id: french-34th-attempt, name: 'The 34th Division fails to get through to the fort, 23 May'}
+  clashes:
+    - {at: [5.435, 49.208], size: 260}
+markers: [cote-304-and-douaumont-gallwitz, cote-304-and-douaumont-cote-304, cote-304-and-douaumont-le-mort-homme, cote-304-and-douaumont-cumieres, cote-304-and-douaumont-fort-douaumont, cote-304-and-douaumont-mangin, cote-304-and-douaumont-nivelle]

@@ -1,0 +1,74 @@
+mud-on-the-somme:
+  bbox: [2.45, 49.35, 3.85, 50.35]
+  zones: [german-1916-10, france-1916-10]
+  routes:
+    - id: siegfried-line-1916
+      family: german
+      stations: [Neuville-Vitasse, Saint-Quentin, Laon, Condé-sur-Aisne, Cerny-en-Laonnois]
+      passage: "Hindenburg_Line.wiki, Background, Defensive fortification: the Siegfriedstellung from Neuville Vitasse near Arras through St Quentin and Laon, the Aisne east of Soissons to Cerny en Laonnois (060.15)"
+      basis: sourced
+      why: "A line under construction from 27 September, drawn as a line and not as a zone: no German-held land moved behind it until February 1917. The stations are the article's: Neuville-Vitasse, Saint-Quentin, Laon, the Aisne east of Soissons, drawn at Condé-sur-Aisne, and Cerny-en-Laonnois; the line between them is drawn straight."
+  markers:
+    le-transloy: { name: Le Transloy, what: "Fourth Army attacks on the ridge stall, October 1916", basis: sourced, rank: 2 }
+    eaucourt: { name: "Eaucourt-l'Abbaye", what: "London battalions sweep through, 1 October 1916", basis: sourced, rank: 1 }
+    le-sars: { name: Le Sars, what: "Taken on 7 October 1916, the day's one gain", basis: sourced, rank: 2 }
+    butte-de-warlencourt: { name: Butte de Warlencourt, what: "German lookout mound, attacked in vain in October", basis: sourced, rank: 3 }
+    sailly-saillisel: { name: Sailly-Saillisel, what: "French Sixth Army's hardest fight, October 1916", basis: sourced, rank: 2 }
+    schwaben-redoubt-october: { name: Schwaben Redoubt, what: "Reserve Army fights for it through October 1916", basis: sourced, rank: 2 }
+    regina-trench: { name: Regina Trench, what: "Held by the British but its east end, 21 October", basis: reconstruction, why: "A trench line north of Courcelette (060.9): the marker stands at its middle, where the sources name no point.", rank: 1 }
+  unmarked:
+    Stuff Redoubt: "Named beside the Schwaben Redoubt; one marker of the two serves the heights."
+    Courcelette: "Named only to place Regina Trench."
+    Bapaume–Péronne road: "The French advance along it is told by the Sailly-Saillisel marker."
+    Desire Trench: "Named with Regina Trench for the 4th Canadian Division; it falls next to the Regina marker."
+    Arras: "Named only to place the line's north end."
+    Soissons: "Named only to place the line's crossing of the Aisne, east of it; the line ends at Cerny-en-Laonnois."
+    Verdun: "The guns and divisions taken from Verdun are told in the text alone."
+douaumont-retaken:
+  bbox: [5.34, 49.15, 5.53, 49.25]
+  zones: [german-1916-11-02, france-1916-11-02]
+  markers:
+    douaumont-october: { name: Fort Douaumont, what: "Retaken by the French, 24 October 1916", basis: sourced, rank: 3 }
+    vaux-november: { name: Fort Vaux, what: "Found empty by the French, 2 November 1916", basis: sourced, rank: 2 }
+    thiaumont-october: { name: Ouvrage de Thiaumont, what: "Retaken by the French, 24 October 1916", basis: sourced, rank: 1 }
+    fleury-october: { name: Fleury-devant-Douaumont, what: "French hold the ruins, 24 October 1916", basis: sourced, rank: 1 }
+    haudromont: { name: Haudromont quarries, what: "Taken on the French left, 24 October 1916", basis: sourced, rank: 1 }
+    damloup: { name: Damloup battery, what: "Taken on the French right, 24 October 1916", basis: sourced, rank: 1 }
+  unmarked:
+    Baleycourt: "The railway guns stood there; the text names it, off the frame's centre of action."
+    Douaumont village: "Beside the fort, whose marker covers it."
+    Thiaumont Farm: "Beside the Ouvrage de Thiaumont, whose marker covers it."
+    Bois de la Caillette: "A wood the line crossed; named in the text alone."
+    Bois Fumin: "A wood the line crossed; named in the text alone."
+    Vaux pond: "Beside Fort Vaux, whose marker covers it."
+    Verdun: "The town lies at the frame's south-west corner; the page tells the forts."
+the-ancre:
+  bbox: [2.6, 50.04, 2.77, 50.125]
+  zones: [german-1916-11-18, france-1916-11-18]
+  routes:
+    - id: ancre-v-corps-1916
+      family: british
+      stations: [Hawthorn Crater, Beaumont-Hamel, "Beaucourt-sur-l'Ancre"]
+      passage: "Battle_of_the_Ancre.wiki, Battle, Fifth Army, 13–15 November: the 51st (Highland) Division at Beaumont Hamel and the 63rd (Royal Naval) Division into Beaucourt (060.45, 060.46)"
+      basis: reconstruction
+      why: "V Corps went forward north of the river from the line by Hawthorn Crater (060.37, 060.46) to Beaumont-Hamel on the 13th and Beaucourt on the 14th (060.38, 060.45); the article gives the places and not one path between them, so the route joins them in that order."
+    - id: ancre-ii-corps-1916
+      family: british
+      stations: [Schwaben Redoubt, Saint-Pierre-Divion]
+      passage: "Battle_of_the_Ancre.wiki, Prelude, British plan: II Corps to advance from Stuff Trench and the Schwaben Redoubt through Schwaben Redoubt–St Pierre Divion (060.44)"
+      basis: reconstruction
+      why: "II Corps started from the Schwaben Redoubt (060.44) and took Saint-Pierre-Divion on 13 November (060.45); the route joins the two."
+  markers:
+    beaumont-hamel: { name: Beaumont-Hamel, what: "Taken by the 51st (Highland) Division, 13 November 1916", basis: sourced, rank: 2 }
+    beaucourt: { name: "Beaucourt-sur-l'Ancre", what: "Taken by the Royal Naval Division, 14 November 1916", basis: sourced, rank: 2 }
+    st-pierre-divion: { name: Saint-Pierre-Divion, what: "Falls with 1,380 prisoners, 13 November 1916", basis: sourced, rank: 2 }
+    serre-november: { name: Serre, what: "Attack fails in waist-deep mud, 13 November 1916", basis: sourced, rank: 3 }
+    redan-ridge: { name: Redan Ridge, what: "2nd Division gains part of its objective, 13 November", basis: reconstruction, why: "A ridge between Beaumont-Hamel and Serre (060.40): the marker stands at its middle.", rank: 1 }
+    grandcourt: { name: Grandcourt, what: "Allied troops reach its edge after the first snow, 18 November 1916", basis: sourced, rank: 1 }
+  unmarked:
+    Hawthorn Crater: "The mine blown at the start; it lies at the start of the V Corps route."
+    Desire Support Trench: "Taken by the 4th Canadian Division on 18 November; it lies by Grandcourt, whose marker covers it."
+    Courcelette: "Named only to place Regina and Desire Support trenches."
+    Thiepval: "Named only to place the German salient."
+    Stuff Trench: "The start line of II Corps, beside the Schwaben Redoubt."
+    Hansa Line: "A line of the plan that the account need not place."

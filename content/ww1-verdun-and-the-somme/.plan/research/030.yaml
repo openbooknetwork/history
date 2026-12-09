@@ -1,0 +1,683 @@
+# Claims of section 030, Verdun: the left bank and the forts (6 March – 25 June 1916).
+# The only non-phase page is the-left-bank, so every claim names it; the claims of the five phases (6–19 March,
+# 20 March – April, May, 1–7 June, 22–25 June) are marked in `says` with their stage, for the battle plan.
+# Where this file says "the article's phase", it means the phases of Battle_of_Verdun.wiki, as rules.md asks.
+claims:
+  # --- The card: why the battle spreads to the left bank, the ground, the two sides ---
+  - id: "030.1"
+    type: Event
+    says: "The Germans widened the offensive to the left (west) bank of the Meuse because French artillery there, firing across the river, was causing heavy casualties among the German troops on the right bank, and the German counter-battery fire had failed to silence it."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "Curtain … and flanking fire from French artillery … on the left bank wrought havoc among … German units. Two weeks into the … offensive Falkenhayn resolved to redeem … his oversight and attack the French … heights on the left bank"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Before the offensive, Falkenhayn had expected that French artillery on the west bank would be suppressed by counter-battery fire but this had failed."
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "The French artillery caused so many casualties that the Germans decided to attack southwards along the left bank of the river simultaneously to capture Le Mort Homme and its neighbouring hills."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "The Germans turned their focus to Le Mort Homme on the west bank of the Meuse which blocked the route to French artillery emplacements, from which the French fired across the river."
+      - file: Erich_von_Falkenhayn.wiki
+        kind: wikipedia
+        quote: "French artillery on the west back of the Meuse began to inflict many casualties on the 5th Army."
+
+  - id: "030.2"
+    type: Event
+    says: "The German attack of 21 February was made on the right bank alone: the French artillery on the left bank stood intact, its heavier guns covering the right bank, and as the Germans pushed south they came into its range."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "not attacked at all on the left bank of the … river, where French artillery stood intact, … its heavier pieces covering the right bank"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The German advance southwards brought it into range of French artillery west of the Meuse, whose fire caused more German infantry casualties than in the earlier fighting"
+
+  - id: "030.3"
+    type: Event
+    says: "The 5th Army asked for more troops in late February and Falkenhayn refused; on 29 February Knobelsdorf, the 5th Army's chief of staff, obtained two divisions from the OHL reserve on the promise that once the heights of the west bank were taken the east-bank offensive could be completed. (Foley, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 29 February, Knobelsdorf, the 5th Army Chief of Staff, prised two divisions from the OHL reserve, with the assurance that once the heights on the west bank had been occupied, the offensive on the east bank could be completed."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The 5th Army asked for more troops in late February but Falkenhayn refused"
+
+  - id: "030.4"
+    type: Person
+    says: "The German 5th Army was commanded by Crown Prince Wilhelm, with Konstantin Schmidt von Knobelsdorf as his chief of staff."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "Crown Prince Wilhelm, the commander of the 5th Army"
+      - file: Erich_von_Falkenhayn.wiki
+        kind: wikipedia
+        quote: "the Crown Prince and his chief of staff, Konstantin Schmidt von Knobelsdorf disobeyed the order and tried to seize the city"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Knobelsdorf, the 5th Army Chief of Staff"
+
+  - id: "030.5"
+    type: Battle
+    says: "The German force for the left bank: the VI Reserve Corps, reinforced with the X Reserve Corps, a two-corps assault group whose artillery was reinforced by 25 heavy batteries, under General Heinrich von Gossler. Its objective was a line from south of Avocourt to Côte 304 north of Esnes, Le Mort-Homme, the Bois des Cumières and Côte 205, from which the French guns of the west bank could be destroyed."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The VI Reserve Corps was reinforced with the X Reserve Corps, to capture a line from the south of Avocourt to Côte 304 north of Esnes, Le Mort Homme, Bois des Cumières and Côte 205, from which the French artillery on the west bank could be destroyed."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The artillery of the two-corps assault group on the west bank was reinforced by 25 heavy artillery batteries"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The attack was planned by General Heinrich von Gossler"
+
+  - id: "030.6"
+    type: Event
+    says: "Gossler planned the attack in two parts: on Le Mort-Homme and Côte 265 on 6 March, then on Avocourt and Côte 304 on 9 March. The date of 6 March is given by Battle_of_Verdun.wiki alone; Jankowski puts the decision 'two weeks into the offensive', which fits it but gives no day."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The attack was planned by General Heinrich von Gossler in two parts, on Mort-Homme and Côte 265 on 6 March, followed by attacks on Avocourt and Côte 304 on 9 March."
+
+  - id: "030.7"
+    type: Battle
+    says: "The French line on the left bank ran from Cumières to Le Mort-Homme, Côte 304 and Avocourt, held by a group under General Georges de Bazelaire, one of the four groups Pétain set up (three on the right bank). By 6 March there were 20½ French divisions in the fortified region of Verdun. (Mason and Doughty, as the article cites them; the 20½ stands in a fraction template of the wiki text.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Four groups were established, under the command of Generals Adolphe Guillaumat, Balfourier and Denis Duchêne on the right bank and Georges de Bazelaire on the left bank. … On the west bank, the line ran from Cumières to Mort Homme, Côte 304 and Avocourt."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "By 6 March, the arrival of the XIII, XXI, XIV and XXXIII corps had increased the total to"
+
+  - id: "030.8"
+    type: Event
+    says: "Le Mort-Homme (Dead Man's Hill) lies about 10 km north-west of Verdun; it has two summits, Côte 265 to the north and Côte 295 to the south, and overlooks Béthincourt to the north-west, the Bois des Corbeaux (Crow Wood) and Cumières to the east and Esnes to the south; it rises 1.55 km north of Chattancourt. (The distances stand in conversion templates of the wiki text.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "lie within the French municipality of Cumières-le-Mort-Homme around … north-west of the city of Verdun"
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "The hill has two summits which are named after their height in metres: the northern crest is Côte 265 and the southern one is Côte 295. … It overlooks the villages of Béthincourt to the north-west, Crow Wood and Cumières to the east and Esnes to the south."
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "north of the village of Chattancourt"
+
+  - id: "030.9"
+    type: Event
+    says: "The two hills commanded the left bank: Le Mort-Homme sheltered French field batteries that hindered the German advance on the right bank and was a great vantage point, and Côte 304 dominated the approach to Le Mort-Homme and could fire on Germans attacking it, so that the Germans saw in March that Côte 304 was the key to taking Le Mort-Homme. Each half rests on one article: Mort-Homme's batteries on Battle_of_Verdun.wiki (Foley), Côte 304 as the key on Le_Mort_Homme.wiki (Klekowski)."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Mort-Homme sheltered batteries of French field guns, which hindered German progress towards Verdun on the right bank; the hills also provided commanding views of the left bank."
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "the Germans had identified in March that the key to taking Le Mort Homme was Côte 304, which dominated the approach to Le Mort Homme and was able to fire on the Germans attacking the hill"
+
+  - id: "030.10"
+    type: Event
+    says: "The German bombardment wore the top of Côte 304 down from 304 m to 300 m. (Foley, as the article cites him; the heights stand in a conversion template of the wiki text.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The German bombardment reduced the top of Côte 304 from a height of"
+
+  - id: "030.11"
+    type: Event
+    says: "The hilltops of the left bank, Le Mort-Homme and Côte 304 among them, kept changing hands in some of the most savage fighting of the war: the Germans would take the French trenches, French artillery would pound them, and French counter-attacks would drive them out again."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "The hilltops on the left bank – Le … Mort-Homme and the Côte 304, … among others – kept changing hands, … in some of the most savage fighting of"
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "Over the next few months, the Germans made repeated attacks, pounding the French lines, rushing their positions and ejecting the French from their wrecked trenches. French artillery would then pulverise the Germans and counter-attacks would drive them out again"
+
+  # --- Stage one, 6–19 March: Le Mort-Homme ---
+  - id: "030.12"
+    type: Battle
+    says: "Stage one (6–19 March; the article's phase two, '6–11 March'). The Germans stormed the Bois des Corbeaux and lost it to a French counter-attack; on 9 March they attacked Le Mort-Homme again from the direction of Béthincourt to the north-west, took the Bois des Corbeaux again at great cost, and on 14 March took parts of Le Mort-Homme, Côte 304, Cumières and Chattancourt. (Foley, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "After storming the Bois des Corbeaux and then losing it to a French counter-attack, the Germans launched another assault on Mort-Homme on 9 March, from the direction of Béthincourt to the north-west. Bois des Corbeaux was captured again at great cost in casualties, before the Germans took parts of Mort-Homme, Côte 304, Cumières and Chattancourt on 14 March."
+
+  - id: "030.13"
+    type: Battle
+    says: "Stage one. On 14 March a German attack took Côte 265 at the west end of Le Mort-Homme, but the French 75th Infantry Brigade held Côte 295 at the east end. (Michelin 1919, as the article cites it.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 14 March a German attack captured Côte 265 at the west end of Mort-Homme but the French 75th Infantry Brigade managed to hold Côte 295 at the east end."
+
+  - id: "030.14"
+    type: Battle
+    says: "Stage one. After a week the Germans held their first-day objectives but found the French guns behind the Côte de Marre and the Bois Bourrus still firing; German artillery moved up to Côte 265 came under systematic French fire, and the Germans changed from broad-front attacks to narrow-front attacks with limited objectives. (Doughty, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "After a week, the German attack had reached the first-day objectives, to find that French guns behind Côte de Marre and Bois Bourrus were still operational and inflicting many casualties among the Germans on the east bank."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "German artillery moved to Côte 265 and was subjected to systematic artillery-fire by the French"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "German attacks changed from large operations on broad fronts, to narrow-front attacks with limited objectives."
+
+  # --- Stage two, 20 March – April: Avocourt and Malancourt, the argument in the German command ---
+  - id: "030.15"
+    type: Battle
+    says: "Stage two (20 March – April; the article's phase two, '11 March – 9 April'). On 20 March, after a bombardment of 13,000 trench-mortar rounds, the 11th Bavarian and 11th Reserve divisions attacked the Bois d'Avocourt and the Bois de Malancourt and reached their first objectives easily; Gossler paused to consolidate. (Foley, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 20 March, after a bombardment by 13,000 trench mortar rounds, the 11th Bavarian and 11th Reserve divisions attacked Bois d'Avocourt and Bois de Malancourt and reached their initial objectives easily."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Gossler ordered a pause in the attack, to consolidate the captured ground"
+
+  - id: "030.16"
+    type: Event
+    says: "Stage two. The day the Germans first attacked towards Côte 304 differs: Battle_of_Verdun.wiki (after Foley) has two divisions attack 'Termite Hill' near Côte 304 on 22 March, stopped by massed French artillery fire; Le_Mort_Homme.wiki (after Klekowski) has the German attacks on Côte 304 begin on 23 March."
+    standing: disputed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 22 March, two divisions attacked \"Termite Hill\" near Côte 304 but were met by a mass of artillery fire, which also fell on assembly points and the German lines of communication, ending the German advance."
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "German attacks on Côte 304 had begun on 23 March but the French defended it stubbornly, fighting off many attacks."
+
+  - id: "030.17"
+    type: Figure
+    says: "Stage two. By 30 March Gossler had taken the Bois de Malancourt at a cost of about 20,000 casualties, and the Germans were still short of Côte 304. (Foley, as the article cites him; casualties, not dead.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "By 30 March, Gossler had captured Bois de Malancourt at a cost of 20,000 casualties and the Germans were still short of Côte 304."
+
+  - id: "030.18"
+    type: Battle
+    says: "Stage two. On 30 March the XXII Reserve Corps arrived and General Max von Gallwitz took command of a new Attack Group West (Angriffsgruppe West); Malancourt village fell on 31 March, Haucourt on 5 April and Béthincourt on 8 April. (Michelin 1919, as the article cites it.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 30 March, the XXII Reserve Corps arrived as reinforcements and General Max von Gallwitz took command of a new Attack Group West (Angriffsgruppe West). Malancourt village was captured on 31 March, Haucourt fell on 5 April and Béthincourt on 8 April."
+
+  - id: "030.19"
+    type: Battle
+    says: "Stage two. On 9 April the Germans attacked on both banks, with five divisions on the left bank, and the attack failed: the French held."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "An attack was made on a wider front along both banks by the Germans at noon on 9 April, with five divisions on the left bank but this was repulsed except at Mort-Homme"
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "On 9 April, the Germans launched a second assault on both hills, once again the French held and the attack failed."
+
+  - id: "030.20"
+    type: Battle
+    says: "Stage two. Whether the attack of 9 April gained ground on Le Mort-Homme differs: Battle_of_Verdun.wiki (after Michelin 1919) has it repulsed everywhere except on Le Mort-Homme, where the French 42nd Division was forced back from the north-east face, and an attack on the Côte du Poivre on the right bank fail; Le_Mort_Homme.wiki (after Klekowski) has the French hold both hills and the attack fail."
+    standing: disputed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "this was repulsed except at Mort-Homme, where the French 42nd Division was forced back from the north-east face. On the right bank an attack on Côte-du-Poivre failed."
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "once again the French held and the attack failed"
+
+  - id: "030.21"
+    type: Figure
+    says: "Stage two. By the end of March the offensive had cost the Germans 81,607 casualties, and Falkenhayn began to think of ending it. (Foley, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "By the end of March the offensive had cost the Germans 81,607 casualties and Falkenhayn began to think of ending the offensive"
+
+  - id: "030.22"
+    type: Event
+    says: "Stage two, the argument in the German command. On 31 March the 5th Army staff asked Falkenhayn for more troops, claiming the French were close to exhaustion, and wanted to push on the east bank to the line Thiaumont–Fleury–Fort Souville–Fort de Tavannes; on 4 April Falkenhayn replied that the French kept a large reserve and German means were limited, and that if the renewed east-bank attack failed to reach the Meuse Heights he would accept that the offensive had failed and end it. (Foley, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The 5th Army staff requested more reinforcements from Falkenhayn on 31 March with an optimistic report claiming that the French were close to exhaustion and incapable of a big offensive. … On 4 April, Falkenhayn replied that the French had retained a considerable reserve and that German resources were limited and not sufficient to replace continuously men and munitions. If the resumed offensive on the east bank failed to reach the Meuse Heights, Falkenhayn was willing to accept that the offensive had failed and end it."
+
+  - id: "030.23"
+    type: Event
+    says: "Stage two, the decision. Knobelsdorf sounded the 5th Army's corps commanders, who unanimously wanted to go on, and on 20 April told Falkenhayn that if the Germans did not go forward they must go back to the start line of 21 February; Falkenhayn was persuaded, and by the end of April 21 divisions, most of the OHL reserve, had been sent to Verdun. Mudra and other commanders who disagreed were sacked. (Foley, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "led Knobelsdorf to take soundings from the 5th Army corps commanders, who unanimously wanted to continue. … Knobelsdorf reported these findings to Falkenhayn on 20 April, adding that if the Germans did not go forward, they must go back to the start line of 21 February."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Falkenhayn was persuaded to agree to the change and by the end of April, 21 divisions, most of the OHL reserve, had been sent to Verdun"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Mudra and other commanders who disagreed were sacked."
+
+  - id: "030.24"
+    type: Event
+    says: "The Germans went on with the offensive in the spring: Falkenhayn did not call it off."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "Falkenhayn … could not call off his offensive in the … spring"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Falkenhayn was persuaded to agree to the change"
+
+  # --- Stage three, May: the change of command, Côte 304, Douaumont ---
+  - id: "030.25"
+    type: Person
+    says: "Stage three. At the start of May Pétain was promoted to command the Army Group Centre (Groupe d'armées du centre) and General Robert Nivelle took over the Second Army at Verdun; the Nivelle article dates his direct command of the army to 1 May 1916."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "At the beginning of May, General Pétain was promoted to the command of Groupe d'armées du centre (GAC) and General Robert Nivelle took over the Second Army at Verdun."
+      - file: Robert_Nivelle.wiki
+        kind: wikipedia
+        quote: "When Pétain was promoted to the command of the French Central Army Group, Nivelle was promoted to Pétain's previous command of the French Second Army, which was fighting against the Germans at Verdun, and he took direct control of the army on 1 May 1916."
+      - file: Philippe_Pétain.wiki
+        kind: wikipedia
+        quote: "During the battle, he was promoted to Commander of Army Group Centre, which contained a total of 52 divisions."
+
+  - id: "030.26"
+    type: Battle
+    says: "Stage three. When Côte 304 fell differs: Battle_of_Verdun.wiki (after Michelin 1919) has the Germans take its north slope on 4 May, beat off French counter-attacks on 5–6 May and force the French off the crest on 7 May, yet fail to occupy the ridge under French artillery fire; Le_Mort_Homme.wiki (after Klekowski) has Côte 304 fall on 6 May, after a 36-hour bombardment begun on 3 May and hand-to-hand fighting."
+    standing: disputed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "on 4 May, the north slope of Côte 304 was captured; French counter-attacks from 5 to 6 May were repulsed. The French defenders on the crest of Côte 304 were forced back on 7 May but German infantry were unable to occupy the ridge, because of the intensity of French artillery fire."
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "It was not until 6 May that Côte 304 fell, following a 36 hour bombardment that had begun on 3 May and bitter hand-to-hand fighting."
+
+  - id: "030.27"
+    type: Battle
+    says: "Stage three. By late May Le Mort-Homme was in German hands (Western_Front_(World_War_I).wiki and Le_Mort_Homme.wiki). The day is in one source each: Le_Mort_Homme.wiki (Klekowski) has the Germans take its second summit, Côte 295, on 24 May, and Battle_of_Verdun.wiki (Michelin 1919) has Cumières and the Caurettes fall the same day."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Le_Mort_Homme.wiki
+        kind: wikipedia
+        quote: "On 24 May, the Germans took the second summit, Côte 295."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "After some of the most intense fighting of the campaign, the hill was taken by the Germans in late May."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Cumieres and Caurettes fell on 24 May as a French counter-attack began at Fort Douaumont."
+
+  - id: "030.28"
+    type: Event
+    says: "Stage three. Nivelle ordered General Charles Mangin, commander of the 5th Division, to plan a counter-attack on Fort Douaumont; more divisions were refused, to keep troops for the coming Somme offensive, and Mangin had one division to attack with and one in reserve. French prisoners taken on 13 May gave the plan away. (Holstein 2010, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "In May, General Nivelle, who had taken over the Second Army, ordered General Charles Mangin, commander of the 5th Division to plan a counter-attack on Fort Douaumont."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "More divisions were necessary but these were refused to preserve the troops needed for the forthcoming offensive on the Somme; Mangin was limited to one division for the attack with one in reserve."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "French troops captured on 13 May, disclosed the plan to the Germans"
+
+  - id: "030.29"
+    type: Event
+    says: "Stage three. On 8 May an explosion and fire inside Fort Douaumont, set off by an unattended cooking fire, killed 679 German soldiers. (Mosier, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Fort_Douaumont.wiki
+        kind: wikipedia
+        quote: "On 8 May 1916, an unattended cooking fire had detonated grenades and flamethrower fuel, which detonated an ammunition cache."
+      - file: Fort_Douaumont.wiki
+        kind: wikipedia
+        quote: "679 German soldiers perished in this fire"
+
+  - id: "030.30"
+    type: Battle
+    says: "Stage three. The French bombarded Fort Douaumont from 17 May with four 370 mm mortars and 300 heavy guns, and attacked on 22 May at 11:50 a.m.; the 129th Infantry Regiment reached the fort within minutes and got in through its west and south sides. (Holstein 2010, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The French preliminary bombardment by four 370 mm mortars and 300 heavy guns, began on 17 May"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The assault began at 11:50 a.m. on 22 May"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Despite German small-arms fire, the 129th Infantry Regiment reached the fort in a few minutes and managed to get in through the west and south sides."
+
+  - id: "030.31"
+    type: Battle
+    says: "Stage three. The French attack on Fort Douaumont of 22 May failed: German reserves cut off the French inside the fort and drove them out."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The attempt to reinforce the fort failed and German reserves managed to cut off the French troops inside and force them to surrender"
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "the French attempted to re-capture Fort Douaumont on 22 May but were easily repulsed"
+      - file: Fort_Douaumont.wiki
+        kind: wikipedia
+        quote: "The French Second Army made a first attempt to recapture the fort in late May 1916. They occupied the western end of the fort for 36 hours but were dislodged after suffering heavy losses"
+
+  - id: "030.32"
+    type: Battle
+    says: "Stage three. How far the French got into Fort Douaumont differs: Battle_of_Verdun.wiki (after Holstein 2010) has about half the fort retaken by nightfall on 22 May, with the 34th Division sent in the next day; Fort_Douaumont.wiki has the French hold its western end for 36 hours; Western_Front_(World_War_I).wiki (after Jones and Hook) has them 'easily repulsed'."
+    standing: disputed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "By nightfall, about half of the fort had been recaptured and next day, the 34th Division was sent to reinforce the French troops in the fort."
+      - file: Fort_Douaumont.wiki
+        kind: wikipedia
+        quote: "They occupied the western end of the fort for 36 hours"
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "on 22 May but were easily repulsed"
+
+  - id: "030.33"
+    type: Figure
+    says: "Stage three. In the Douaumont attack the Germans took about 1,000 French prisoners; after three days the French had lost about 5,640 casualties of the 12,000 men in the attack, and the German 5th Division's three regiments about 4,500. (Holstein 2010, as the article cites him; casualties, not dead.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "1,000 French prisoners being taken. After three days, the French had suffered 5,640 casualties from the 12,000 men in the attack and the Germans suffered 4,500 casualties in Infantry Regiment 52, Grenadier Regiment 12 and Leib-Grenadier Regiment 8 of the 5th Division."
+
+  # --- Stage four, 1–7 June: Fort Vaux ---
+  - id: "030.34"
+    type: Battle
+    says: "Stage four (1–7 June; the article's phase three, '30 May – 7 June'). Late in May the German attacks shifted from the left bank to the right bank, south of Fort Douaumont, aiming at Fleury Ridge, the last French defensive line: the attack was meant to take the Ouvrage de Thiaumont, Fleury, Fort Souville and Fort Vaux, at the north-east end of the French line."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Later in May 1916, the German attacks shifted from the left bank at Mort-Homme and Côte 304 to the right bank, south of Fort Douaumont. A German attack to reach Fleury Ridge, the last French defensive line began. The attack was intended to capture Ouvrage de Thiaumont, Fleury, Fort Souville and Fort Vaux at the north-east extremity of the French line"
+
+  - id: "030.35"
+    type: Battle
+    says: "Stage four. After a final assault on 1 June by about 10,000 German troops, the Germans occupied the top of Fort Vaux on 2 June; on 2–3 June German troops led by Kurt Rackow attacked with flame-throwers and got into the fort through the counterscarp galleries. The fort had no artillery left. Both articles rest here on Holstein 2011 (the Verdun article on Schwencke too), so the two are one account."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "After a final assault on 1 June by about 10,000 German troops, the top of Fort Vaux was occupied on 2 June."
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "2 and 3 June 1916, German troops led by Kurt Rackow attack the fort with flame throwers and force French troops outside to retreat into the fort. The Germans penetrate the fort through the coffers of the counterscarp"
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "They cannot be stopped due to the fort having no artillery."
+
+  - id: "030.36"
+    type: Person
+    says: "Major (Commandant) Sylvain-Eugène Raynal took command of Fort Vaux on 14 May 1916; under him the garrison fought the Germans underground from barricades in the corridors, and he sent messages by homing pigeon asking for relief, the last of them 'This is my last pigeon'. After the surrender Crown Prince Wilhelm presented him with a French officer's sword. (Holstein 2011, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "14 May 1916, Commandant Raynal takes command of the fort, which has no artillery."
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "Under his command, the French garrison repulsed German assaults, including fighting underground from barricades inside the corridors, during the first big engagement inside a fort during the First World War."
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "Raynal sent several messages by homing pigeon (including Le Vaillant), requesting relief for his soldiers."
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "In his last message, Raynal wrote \"This is my last pigeon\"."
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "presented Major Raynal with a French officer's sword as a sign of respect."
+
+  - id: "030.37"
+    type: Event
+    says: "Stage four. The garrison of Fort Vaux fought on underground until its water ran out, and surrendered on 7 June. The date has a second account in the Western Front article (after Jones and Hook); the water rests on Holstein 2011 and Schwencke, as the two fort articles cite them."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Fighting went on underground until the garrison ran out of water, the 574 survivors surrendering on 7 June."
+      - file: Fort_Vaux.wiki
+        kind: wikipedia
+        quote: "The last men of the French garrison gave up after running out of water (some of which was poisoned), ammunition, medical supplies and food."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "The Germans captured Fort Vaux on 7 June"
+
+  - id: "030.38"
+    type: Figure
+    says: "Stage four. About 574 of the garrison of Fort Vaux survived to surrender; the German 5th Army lost about 2,742 casualties near Fort Vaux from 1 to 10 June (381 killed, 2,170 wounded, 191 missing), and French counter-attacks on 8 and 9 June failed at a high cost. (Schwencke and Holstein 2011, as the article cites them.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "the 574 survivors surrendering on 7 June"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The 5th Army suffered 2,742 casualties in the vicinity of Fort Vaux from 1 to 10 June, 381 men being killed, 2,170 wounded and 191 missing; French counter-attacks on 8 and 9 June were costly failures."
+
+  - id: "030.39"
+    type: Battle
+    says: "Stage four. When the loss of Fort Vaux was known, the French occupied the Line of Panic and dug trenches on the edge of Verdun; on the left bank the Germans pushed on from the line Côte 304–Le Mort-Homme–Cumières and threatened Chattancourt and Avocourt. (Mason, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "When news of the loss of Fort Vaux reached Verdun, the Line of Panic was occupied and trenches were dug on the edge of the city. On the left bank, the Germans advanced from the line Côte 304, Mort-Homme and Cumières and threatened the French hold on Chattancourt and Avocourt."
+
+  # --- Stage five, 22–25 June: Fleury and Thiaumont ---
+  - id: "030.40"
+    type: Event
+    says: "Stage five (22–25 June). On 22 June the German artillery fired diphosgene (Green Cross) gas shells at the French artillery positions, silencing many French guns before the attack. The day and the silenced guns are in Battle_of_Verdun.wiki (Ousby) alone; the Western Front article (Jones and Hook) says only that the June advance had the aid of diphosgene."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 22 June, German artillery fired over 116,000 Diphosgene (Green Cross) gas shells at French artillery positions, which caused over 1,600 casualties and silenced many of the French guns."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "with the aid of diphosgene gas"
+
+  - id: "030.41"
+    type: Figure
+    says: "Stage five. The gas shelling of 22 June: over 116,000 shells and over 1,600 French casualties. (Ousby, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "fired over 116,000 Diphosgene (Green Cross) gas shells at French artillery positions, which caused over 1,600 casualties"
+
+  - id: "030.42"
+    type: Battle
+    says: "Stage five. On 23 June at 5:00 a.m. the Germans attacked on a front of about 5 km and drove a salient of about 3 by 2 km into the French defences; they took the Ouvrage de Thiaumont and the Ouvrage de Froidterre and overran the villages of Fleury and Chapelle Sainte-Fine, coming close to Fort Souville. (Ousby, as the article cites him; the distances stand in conversion templates of the wiki text.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Next day at 5:00 a.m., the Germans attacked on a"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The Ouvrage (shelter) de Thiaumont and the Ouvrage de Froidterre at the south end of the plateau were captured and the villages of Fleury and Chapelle Sainte-Fine were overrun. The attack came close to Fort Souville"
+
+  - id: "030.43"
+    type: Event
+    says: "Stage five. The Germans took Fleury on 23 June."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "the villages of Fleury and Chapelle Sainte-Fine were overrun"
+      - file: Robert_Nivelle.wiki
+        kind: wikipedia
+        quote: "After the Germans captured Fleury on 23 June"
+
+  - id: "030.44"
+    type: Person
+    says: "Stage five. On 23 June Nivelle issued an order of the day ending 'Ils ne passeront pas' (They shall not pass); the Battle_of_Verdun article (after Denizot) gives the order of 23 June as 'Vous ne les laisserez pas passer, mes camarades' (You will not let them pass, my comrades). The order is agreed; its wording differs."
+    standing: disputed
+    pages: [the-left-bank]
+    quotes:
+      - file: Robert_Nivelle.wiki
+        kind: wikipedia
+        quote: "Nivelle issued an Order of the Day which ended with the now-famous line: Ils ne passeront pas! (They shall not pass!)."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 23 June 1916, Nivelle ordered,"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Vous ne les laisserez pas passer, mes camarades"
+
+  - id: "030.45"
+    type: Event
+    says: "Stage five, the high point. Chapelle Sainte-Fine became the furthest point the Germans reached in the Verdun offensive, bringing them within about 5 km of the Verdun citadel (Ousby, as the article cites him); the Western Front article (after Jones and Hook) puts them within 1 km of the last ridge before Verdun. (The distances stand in conversion templates of the wiki text.) A 'furthest point' rests on Wikipedia alone: thin."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Chapelle Sainte-Fine became the furthest point reached by the Germans during the Verdun offensive."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The attack came close to Fort Souville (which had been hit by"
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "bringing the Germans within"
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "came within … of the last ridge before Verdun"
+
+  - id: "030.46"
+    type: Event
+    says: "Stage five. In June the German attack reached as far as Fort Souville, and the forts held."
+    standing: agreed
+    pages: [the-left-bank]
+    quotes:
+      - file: history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+        kind: scholarly
+        quote: "in June Bavarian … corpses lay strewn on the rooftops of … Fort Souville; the forts had resisted."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The attack came close to Fort Souville"
+
+  - id: "030.47"
+    type: Battle
+    says: "Stage five, the halt. Battle_of_Verdun.wiki (after Ousby and Mason): the French quickly retook Chapelle Sainte-Fine and halted the advance; the German infantry's water supply broke down, the salient was under fire from three sides and the attack could not go on without more diphosgene; by 24 June the French artillery had cut the German front line off from the rear, and by 25 June both sides were exhausted and Knobelsdorf suspended the attack. The Western Front article (after Jones and Hook) has the Germans contained on 23 June: the day the attack was stopped differs."
+    standing: disputed
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Chapelle Sainte-Fine was quickly recaptured by the French and the German advance was halted. The supply of water to the German infantry broke down, the salient was vulnerable to fire from three sides and the attack could not continue without more Diphosgene ammunition."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "By 25 June, both sides were exhausted and Knobelsdorf suspended the attack."
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "The French artillery recovered sufficiently on 24 June to cut off the German front line from the rear."
+      - file: Western_Front_(World_War_I).wiki
+        kind: wikipedia
+        quote: "before being contained on 23 June"
+
+  - id: "030.48"
+    type: Event
+    says: "Stage five. Fleury changed hands sixteen times between 23 June and 17 August. (Mason, as the article cites him.)"
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "Fleury changed hands sixteen times from 23 June to 17 August"
+
+  - id: "030.49"
+    type: Event
+    says: "Stage five. On 24 June the Anglo-French preparatory bombardment began on the Somme; that day the Crown Prince was ordered to conserve troops, ammunition and equipment at Verdun. The bombardment's day is in two articles; the order to the Crown Prince is in First_day_on_the_Somme.wiki (Edmonds) alone."
+    standing: single
+    pages: [the-left-bank]
+    quotes:
+      - file: Battle_of_Verdun.wiki
+        kind: wikipedia
+        quote: "On 24 June the preliminary Anglo-French bombardment began on the Somme."
+      - file: Battle_of_the_Somme.wiki
+        kind: wikipedia
+        quote: "The Allied preparatory artillery bombardment began on 24 June"
+      - file: First_day_on_the_Somme.wiki
+        kind: wikipedia
+        quote: "At Verdun, on 24 June, Crown Prince Wilhelm was ordered to conserve troops, ammunition and equipment"

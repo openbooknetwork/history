@@ -1,0 +1,31 @@
+# Decisions: ww1-verdun-and-the-somme
+
+- cloud ruling: section 040 goes on on Wikipedia alone — the corps-by-corps articles rest on the official histories and named historians; the scholarly articles could not be fetched (1914-1918-online bot check). Counts given as "about", the official history named.
+- cloud ruling: 050-tanks, change-brief — the source gives 49 / 36 / 27, not 31.
+- cloud ruling: 050-fromelles, keep-brief — a diversion off the Somme front, which moved no commander.
+- cloud ruling: 050-thiepval-ridge, change-brief — stays in phase two of the September offensive, named as its own battle, by the Reserve Army.
+- cloud ruling: 060-ancre-heights, keep-brief — the brief tells the heights above the Ancre already; no article for a card.
+- cloud ruling: 030-verdun-phases, keep-brief — the story's own stages; a rule says a plan names which phases it means.
+- cloud ruling: 070-foch-peace-offer, change-brief — Foch dropped (no source); the December peace offer kept without its date and terms, as "Hindenburg Line" tells it.
+- cloud ruling: the brief agreed as it stands, 35 pages in 7 sections — each change-brief is in it; the historians' readings it names that no source read carries are held back by a rule in rules.md, not cut from the brief.
+- step final-brief: done, 2026-12-08 — coverage ruled, six points settled (three change-brief), brief agreed at 35 pages, slices cut, rules.md written.
+- cloud ruling: the 30 articles of encyclopedia.1914-1918-online.net in references.urls stay unread — the site answers a cloud container with a bot check; every section goes on with the 29 Wikipedia articles, Falkenhayn's memorandum and Jankowski's paper, and a historian's reading is told only where one of those carries it.
+- step survey: done, 2026-12-08 — sources.md and sources.yaml: 29 Wikipedia articles, one primary text and one scholarly paper read.
+- session outline-20261208T230104-b7fed03b: ended
+- step outline: done, 2026-12-08 — the source map, the rulings, the agreed brief with its slices, rules.md. Cost so far: 2.2 usd.
+- cloud ruling: the page lists agreed as they stand, 36 pages in 7 sections — 030 has 6 pages to the brief's 5 because the brief left out the battle's card page: the card and its five phases, as 020 and 040 are counted; the five phases are the brief's own and none can go without losing a stage on the map, and 36 is well under the limit of 50.
+- rules.md: the page count is 36 and 030 holds 6, after the page lists were agreed — the rule gave the brief's 35 and "exactly its count", which the agreed list of 030 would break.
+- session pre-plan-20261208T230829-1f4e4087: ended
+- step pre-plan: done, 2026-12-08 — the seven page lists, the editor's review passed, the lists agreed at 36 pages. Cost so far: 7.85 usd.
+- cloud ruling: thin claim 030.45, the "furthest point" the Germans reached at Verdun (Chapelle Sainte-Fine, 23 June) — dropped as a superlative: it rests on Wikipedia alone (Ousby as the article cites him). The page tells what fell on 23 June and where the attack stopped. A rule in rules.md.
+- cloud ruling: thin claim 070.5, Joffre "the first marshal of the Third Republic" — dropped: Wikipedia alone. The page tells that he was made a marshal on 26 December 1916. A rule in rules.md.
+- session plan-20261208T231641-22033275: lost when the container restarted; no manifest was left to restore or end.
+- session plan-20261208T234752-ae6e1384: ended
+- step plan: done, 2026-12-09 — the claims of seven sections, reviewed; names.yaml; map-design.yaml; the seven section plans, five battle plans with phases and four cards, each fact-checked. Cost so far: 81.35 usd, without the map-architect's first session, which the restart cut before it wrote its cost.
+- cloud ruling: the editor's failure on `fleury-and-thiaumont` (one day, 24 June, for the start of the Somme bombardment, where 040 gives "24 or 25 June") moved from its round file of write-texts (030) to its round file of build-battle (verdun-left-bank-1916) — the page is a phase page, so its text is the battle implementor's; the section writer could not clear it and set `actioned`, which leaves the decision to a person. The failure's words are unchanged.
+- session build-20261209T000652-3ccec246: lost when the container restarted a second time; nothing was left to end.
+- session build-20261209T030616-743955a8: ended
+- sessions build-20261209T000652-3ccec246 and plan-20261208T231641-22033275: the server brought both back after the second restart; ended.
+- step build: done, 2026-12-09 — 36 pages in 7 sections with their maps, texts and 16 phase pages; the editor, the reader (round 2), the story auditor and the two seats pass. Images wait: `--images later`.
+- step story: done, 2026-12-09 — `harita check` ok but for the images that wait; `harita build --story` without `--strict` ends well, every warning an image that waits; rules_lint ok, names_check ok, generated_check ok. Cost of the run: 199.4 usd, without the one agent the first restart cut.
+- left for the user, from the story auditor's report (reports/all-story-auditor.yaml): (1) the page "Fort Souville" (050, the-last-attack-at-verdun) carries the card of the Somme ridge battle, since a page shows one battle, so no page shows the card fort-souville-1916 that rules.md asks for — a page of its own for the ridge's card (37 pages) or no card for Fort Souville is a change of the story's shape, which starts in the page list of 050 and runs pre-plan, plan and build again, so it is not ruled in a cloud run; (2) rules.md leaves Foch's removal out for want of a source, and claim 070.10 now carries it (15 December 1916); (3) claim 060.26 has Fleury taken on 24 October against 050.29's mid-August; the texts follow 050.29.

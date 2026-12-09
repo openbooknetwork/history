@@ -1,0 +1,42 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-right-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Fort Douaumont"
+date: "25 February 1916"
+when: 1916-02-25
+zones: []
+routes: []
+sources:
+  - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+  - "Wikipedia, \"Battle of Verdun\""
+  - "Wikipedia, \"Fort Douaumont\""
+bbox: [5.26, 49.13, 5.64, 49.33]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.38149, 49.15], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.28, 49.29722]], width: 120, id: meuse, name: The Meuse}
+  units:
+    - {side: french, type: artillery, at: [5.296, 49.252], width: 2000, depth: 700, facing: 60, id: left-bank-guns, name: 'French guns on the left bank of the Meuse, in range of the right bank'}
+    - {side: french, type: infantry, at: [5.272, 49.287], width: 2400, depth: 700, facing: 0, id: vii-corps, name: 'French VII Corps, holding the north face of the left bank'}
+    - {side: french, type: infantry, at: [5.545, 49.205], width: 4000, depth: 700, facing: 70, id: ii-corps, name: French II Corps on the eastern face of the Meuse Heights}
+    - {side: german, type: artillery, at: [5.4, 49.307], width: 4000, depth: 700, facing: 195, id: german-artillery, name: 'German artillery: some 1,200 guns massed against Verdun'}
+    - {side: german, type: infantry, at: [5.362, 49.281], width: 2600, depth: 700, facing: 190, id: vii-reserve-corps, name: 'German VII Reserve Corps, by the Meuse, in Haumont'}
+    - {side: german, type: infantry, at: [5.607, 49.215], width: 4000, depth: 700, facing: 250, id: xv-corps, name: German XV Corps on the Woëvre plain}
+    - {side: german, type: infantry, at: [5.47, 49.316], width: 2500, depth: 700, facing: 200, id: v-corps, name: 'German V Corps, behind the front line'}
+    - {side: german, type: infantry, at: [5.4, 49.259], width: 2000, depth: 700, facing: 185, id: xviii-corps, name: 'German XVIII Corps, in Beaumont'}
+    - {side: french, type: infantry, at: [5.415, 49.195], width: 2200, depth: 700, facing: 15, id: xx-corps, name: 'French XX Corps under Balfourier, two divisions'}
+    - {side: german, type: fort, at: [5.438, 49.217], width: 650, depth: 650, facing: 0, id: douaumont-garrison, name: 'Fort Douaumont, taken by Brandenburg Regiment 24 without a shot; Chenot’s crew taken in it'}
+    - {side: german, type: infantry, at: [5.452, 49.24], width: 2500, depth: 700, facing: 200, id: iii-corps, name: German III Corps}
+    - {side: german, type: infantry, at: [5.425, 49.226], width: 1200, depth: 650, facing: 190, id: ir-24, name: 'Brandenburg Infantry Regiment 24 of III Corps, its II and III battalions, on Côte 347'}
+    - {side: french, type: infantry, at: [5.438, 49.205], width: 900, depth: 650, facing: 10, id: cote-347-defenders, name: 'The French driven off Côte 347, in Douaumont village'}
+    - {side: french, type: infantry, at: [5.385, 49.217], width: 1600, depth: 650, facing: 20, id: xxx-corps-west, name: 'French XXX Corps at Bras, on the line Herr orders held'}
+    - {side: french, type: infantry, at: [5.483, 49.1896], width: 2000, depth: 700, facing: 58, id: xxx-corps-east, name: French XXX Corps on the line from Vaux to Eix}
+    - {side: french, type: infantry, at: [5.405, 49.15], width: 2000, depth: 700, facing: 20, id: i-corps, name: 'French I Corps, two divisions, arriving behind Verdun'}
+  arrows:
+    - {side: german, path: [[5.428, 49.2385], [5.426, 49.232], [5.425, 49.2285]], width: 300, id: ir-24-cote-347, name: IR 24 attacks at 3 p.m. and takes the woods and Côte 347}
+    - {side: german, path: [[5.431, 49.2245], [5.436, 49.222], [5.4375, 49.2195]], width: 200, id: ir-24-fort, name: Two parties of IR 24 make for the fort in the twilight and snow and get in by its empty ditch}
+    - {side: french, path: [[5.428, 49.2205], [5.433, 49.214], [5.437, 49.2075]], width: 200, id: cote-347-defenders-retreat, name: 'The French on Côte 347, outflanked, fall back to Douaumont village', style: dashed}
+    - {side: french, path: [[5.345, 49.256], [5.358, 49.238], [5.372, 49.226], [5.381, 49.2195]], width: 300, id: xxx-corps-west-retreat, name: XXX Corps falls back from Samogneux and Brabant to Bras, style: dashed}
+    - {side: french, path: [[5.487, 49.2195], [5.488, 49.205], [5.485, 49.1935]], width: 300, id: xxx-corps-east-vaux, name: XXX Corps takes post on the line from Vaux to Eix}
+    - {side: french, path: [[5.33, 49.138], [5.36, 49.145], [5.39, 49.149]], width: 300, id: i-corps-arrives, name: I Corps arrives behind Verdun}
+  clashes:
+    - {at: [5.425, 49.2295], size: 400}
+markers: [verdun-fort-douaumont-cote-347, verdun-fort-douaumont-douaumont, verdun-fort-douaumont-chenot, verdun-fort-douaumont-herr, verdun-fort-douaumont-bras, verdun-fort-douaumont-vaux, verdun-fort-douaumont-eix]

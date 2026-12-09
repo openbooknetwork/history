@@ -1,0 +1,35 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-left-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Avocourt and Malancourt"
+date: "20 March – April 1916"
+when: 1916-03-20
+zones: [german-1916-04-09, france-1916-04-09]
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Verdun\""
+  - "Wikipedia, \"Le Mort Homme\""
+bbox: [5.125, 49.192, 5.35, 49.275]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.41266, 49.12], [5.41057, 49.1326], [5.40309, 49.14016], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.2772, 49.3]], width: 70, id: meuse, name: The Meuse}
+  units:
+    - {side: german, type: infantry, at: [5.1495, 49.2215], width: 1700, depth: 400, facing: 165, id: bavarian-11th-division, name: 'German 11th Bavarian Division, in the Bois d’Avocourt'}
+    - {side: german, type: infantry, at: [5.1765, 49.2305], width: 1700, depth: 400, facing: 165, id: reserve-11th-division, name: 'German 11th Reserve Division, in the Bois de Malancourt'}
+    - {side: german, type: infantry, at: [5.2195, 49.2395], width: 2300, depth: 400, facing: 172, id: attack-group-west, name: 'German Attack Group West under General Max von Gallwitz, with the XXII Reserve Corps added: five divisions on the left bank on 9 April'}
+    - {side: german, type: infantry, at: [5.243, 49.2465], width: 1300, depth: 400, facing: 180, id: gossler-corps, name: German VI and X Reserve Corps under General Heinrich von Gossler}
+    - {side: german, type: infantry, at: [5.2745, 49.2495], width: 1300, depth: 400, facing: 195, id: gossler-corps, name: German VI and X Reserve Corps under General Heinrich von Gossler}
+    - {side: french, type: infantry, at: [5.172, 49.2135], width: 4800, depth: 500, facing: 331, id: bazelaire-group, name: 'French troops of the left bank under General Georges de Bazelaire, one of Pétain’s four groups'}
+    - {side: french, type: infantry, at: [5.2455, 49.2325], width: 900, depth: 420, facing: 345, id: french-75th-brigade, name: French 75th Infantry Brigade on Côte 295}
+    - {side: french, type: infantry, at: [5.2615, 49.2335], width: 1100, depth: 420, facing: 20, id: french-42nd-division, name: 'French 42nd Division, forced back from the north-east face of Le Mort-Homme on 9 April'}
+    - {side: french, type: artillery, at: [5.303, 49.207], width: 1600, depth: 420, facing: 30, id: left-bank-batteries, name: 'French batteries of the left bank, behind the Côte de Marre and the Bois Bourrus'}
+  arrows:
+    - {side: german, path: [[5.146, 49.24], [5.148, 49.232], [5.15, 49.2245]], width: 110, id: avocourt-wood-attack, name: 'The 11th Bavarian Division attacks the Bois d’Avocourt, 20 March'}
+    - {side: german, path: [[5.174, 49.25], [5.175, 49.242], [5.1765, 49.2335]], width: 110, id: malancourt-wood-attack, name: 'The 11th Reserve Division attacks the Bois de Malancourt, 20–30 March'}
+    - {side: german, path: [[5.188, 49.256], [5.207, 49.252], [5.229, 49.258]], width: 100, id: villages-taken, name: 'Attack Group West takes Malancourt, 31 March, Haucourt, 5 April, and Béthincourt, 8 April'}
+    - {side: german, path: [[5.214, 49.2375], [5.207, 49.234], [5.203, 49.23]], width: 110, id: cote-304-attacks, name: 'German attacks on Côte 304, 22 or 23 March and 9 April, stopped by French guns and infantry'}
+    - {side: german, path: [[5.268, 49.2475], [5.265, 49.242], [5.262, 49.2375]], width: 110, id: mort-homme-april, name: The attack of 9 April on the north-east face of Le Mort-Homme}
+    - {side: french, path: [[5.262, 49.2385], [5.2617, 49.2365], [5.2615, 49.2355]], width: 70, id: french-42nd-back, name: The French 42nd Division falls back, style: dashed}
+  clashes:
+    - {at: [5.2035, 49.2285], size: 240}
+    - {at: [5.2475, 49.2395], size: 220}
+markers: [avocourt-and-malancourt-gossler, avocourt-and-malancourt-gallwitz, avocourt-and-malancourt-bazelaire, avocourt-and-malancourt-bois-d-avocourt, avocourt-and-malancourt-bois-de-malancourt, avocourt-and-malancourt-cote-304, avocourt-and-malancourt-le-mort-homme]

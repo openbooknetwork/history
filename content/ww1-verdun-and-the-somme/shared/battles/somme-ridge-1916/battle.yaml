@@ -1,0 +1,20 @@
+lnglat: [2.770, 50.025]
+name: "The Somme: the fight for the ridge"
+date: "14 July – September 1916"
+result: "British gain: the German second position on the ridge taken from Bazentin-le-Petit to Longueval on 14 July and Pozières on 23 July; Delville Wood held after seven weeks, and High Wood German until 15 September"
+source: https://en.wikipedia.org/wiki/Battle_of_Bazentin_Ridge
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Empire"
+    color: british
+    commanders: ["Henry Rawlinson", "Hubert Gough"]
+    strength: "Bazentin Ridge article: six brigades, 22,000 infantry, in the attack of 14 July; Prior and Wilson: 32 British divisions, 15 July – 12 September"
+    casualties: "Miles: 9,194 in the Fourth Army at Bazentin Ridge, and 2,536 in the 1st South African Brigade, 1–20 July; Bean: about 23,000 in the three Australian divisions at Pozières"
+  - name: "German Empire"
+    color: german
+    commanders: ["Fritz von Below", "Max von Gallwitz"]
+    strength: "Prior and Wilson: 28 German divisions, 15 July – 12 September"
+    casualties: "Bazentin Ridge article: about 2,300 in Bavarian Infantry Regiment 16 on 14 July"

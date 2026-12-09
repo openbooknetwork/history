@@ -1,0 +1,160 @@
+# The plan of the battle verdun-right-bank-1916: the battle implementor lays the phase pages out from it, and the
+# battle auditor judges them by it. Each place and movement cites its claim of research/020.yaml, or says what its
+# reconstruction rests on. Sides run west to east, from the Meuse to the Woëvre.
+id: verdun-right-bank-1916
+name: "Battle of Verdun: the right bank"
+date: "21 – 25 February 1916"
+sources:
+  - file: .wikipedia/Battle_of_Verdun.wiki
+    gives: >-
+      the order of battle of both sides ('French preparations', 'German preparations'), and the movements of
+      21–25 February ('21–26 February': Mason for 21–24 February, Holstein for Douaumont on the 25th)
+    claims: ["020.2", "020.6", "020.7", "020.10", "020.12", "020.13", "020.15", "020.17", "020.18", "020.19", "020.22", "020.27", "020.28", "020.35", "020.36", "020.37", "020.38"]
+  - file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+    gives: "the arc of the French lines from Brabant to Ornes, the eight divisions, the guns, the Bois des Caures, the lines overrun by the 24th, and the fall of Fort Douaumont"
+    claims: ["020.2", "020.5", "020.9", "020.10", "020.11", "020.12", "020.13", "020.15", "020.17", "020.20", "020.28"]
+  - file: .wikipedia/Fort_Douaumont.wiki
+    gives: "the regiment's division and corps, the party that took the fort, and the fort's crew"
+    claims: ["020.18", "020.19", "020.38"]
+  - file: .wikipedia/Émile_Driant.wiki
+    gives: "Driant's two battalions and his death at Flabas"
+    claims: ["020.14"]
+ground:
+  field: >-
+    The right (east) bank of the Meuse north and north-east of Verdun (020.2): the wooded heights between the river
+    and the Woëvre plain. The French first and second lines run in an arc about 10 km out from the town, from
+    Brabant on the Meuse through the Bois des Caures, with Samogneux behind it, and the Bois de l'Herbebois to
+    Ornes (020.5); the eastern face of the Meuse Heights looks down on the Woëvre (020.6, 020.7). Behind the arc
+    stand the forts on the high ground round the town, Fort Douaumont the largest and highest, about 49.217 N
+    5.438 E (020.3, 020.17). The French guns of the left bank stand west of the river, within range of the right
+    bank (020.2). Water: the Meuse, written by `story.tools.ground` from Natural Earth (its name there is Maas) to
+    battles/verdun-right-bank-1916-ground.geojson; the OpenStreetMap query got no answer, and the Natural Earth
+    course is enough for a field of 15–20 km.
+  facing: >-
+    The French face north and north-east from the arc, and east from the Meuse Heights; the Germans face south
+    and south-west towards Verdun, and west from the Woëvre (020.5, 020.6, 020.7).
+  front: >-
+    About 11 km in a straight line from Brabant (about 49.27 N 5.33 E) to Ornes (about 49.25 N 5.48 E), the two
+    ends Jankowski gives (020.5), measured from the places of today; along the arc it is longer. Reconstruction
+    from those two sourced places. Mason's bombardment front of about 30 km in the Battle of Verdun article
+    has no claim and is not used.
+  basis: sourced
+sides:
+  - name: France
+    family: french
+    units:
+      - { id: left-bank-guns, type: artillery, strength: unknown, claim: "020.2" }
+      - { id: vii-corps, type: infantry, strength: unknown, claim: "020.6" }
+      - { id: xxx-corps-west, type: infantry, strength: unknown, claim: "020.5" }
+      - { id: driant-chasseurs, type: infantry, commander: "Émile Driant", strength: "two battalions, the 56th and 59th chasseurs", claim: "020.14" }
+      - { id: xxx-corps-east, type: infantry, strength: unknown, claim: "020.5" }
+      - { id: cote-347-defenders, type: infantry, strength: unknown, claim: "020.38" }
+      - { id: douaumont-garrison, type: fort, commander: "Chenot", strength: "68 technicians (Holstein) or 56 troops and a few gunners (Fort Douaumont article)", claim: "020.18" }
+      - { id: ii-corps, type: infantry, strength: unknown, claim: "020.6" }
+      - { id: xx-corps, type: infantry, commander: "Maurice Balfourier", strength: "two divisions", claim: "020.6" }
+      - { id: i-corps, type: infantry, strength: "two divisions", claim: "020.6" }
+  - name: German Empire
+    family: german
+    units:
+      - { id: german-artillery, type: artillery, strength: "some 1,200 guns (Jankowski); 1,201 (Foley); 808 in the opening bombardment (Mason)", claim: "020.10" }
+      - { id: vii-reserve-corps, type: infantry, strength: unknown, claim: "020.7" }
+      - { id: xviii-corps, type: infantry, strength: unknown, claim: "020.7" }
+      - { id: iii-corps, type: infantry, strength: unknown, claim: "020.7" }
+      - { id: ir-24, type: infantry, strength: "the II and III battalions; the party into the fort about 100 (Holstein) or 19 officers and 79 men (Fort Douaumont article)", claim: "020.38" }
+      - { id: xv-corps, type: infantry, strength: unknown, claim: "020.7" }
+      - { id: v-corps, type: infantry, strength: unknown, claim: "020.7" }
+# Where each unit stands at the start, for every phase that does not move it:
+#   left-bank-guns: west of the Meuse opposite Brabant and Samogneux. Reconstruction: 020.2 puts them on the left bank
+#     in range of the right; no source gives their batteries' places.
+#   vii-corps: the north face of the left bank, west of the Meuse (020.6), facing north. It does not move in the battle.
+#   xxx-corps-west: the west end of the arc, Brabant on the Meuse to Haumont, with Samogneux behind (020.5, 020.36).
+#   driant-chasseurs: the Bois des Caures, south-east of Flabas, about 49.27 N 5.40 E (020.5, 020.13, 020.14).
+#   xxx-corps-east: the Bois de l'Herbebois to Ornes, the east end of the arc (020.5, 020.36). The split of XXX Corps
+#     into west, Driant and east is for the drawing: 020.6 gives the corps the whole salient north and north-east.
+#   douaumont-garrison: in Fort Douaumont (020.18). Drawn as a fort from phase one.
+#   ii-corps: the eastern face of the Meuse Heights, south of Ornes, facing east to the Woëvre (020.6).
+#   xx-corps, i-corps: off the field in the army group's reserve (020.6) until they arrive.
+#   german-artillery: behind the German infantry, north of the arc. Reconstruction: no source gives the batteries'
+#     places; the Langer Max of 020.11 stood in Spincourt forest, off the field to the north-east.
+#   vii-reserve-corps: area A, by the Meuse, facing Brabant and Haumont (020.7).
+#   xviii-corps: area B, facing the Bois des Caures. Reconstruction: 020.7 gives the areas A by the Meuse to D on the
+#     Woëvre; B and C lie between, in the order of their letters.
+#   iii-corps: area C, facing the Bois de l'Herbebois and Ornes. Reconstruction from the order of the letters, and
+#     from 020.38, which puts its Regiment 24 before Douaumont on the 25th.
+#   xv-corps: area D, on the Woëvre plain east of the Meuse Heights, facing west (020.7). It does not move in the battle.
+#   v-corps: behind the German front line (020.7), north of areas B and C. It does not move in the battle.
+phases:
+  - page: verdun-the-bois-des-caures
+    title: "The Bois des Caures"
+    opens: >-
+      The morning of 21 February. The French hold the arc from Brabant to Ornes: xxx-corps-west from Brabant to
+      Haumont with Samogneux behind, driant-chasseurs in the Bois des Caures, xxx-corps-east in the Bois de
+      l'Herbebois and at Ornes (020.5); ii-corps on the eastern face of the Meuse Heights and vii-corps on the
+      left bank (020.6); the left-bank-guns west of the river (020.2). Facing them from west to east,
+      vii-reserve-corps, xviii-corps and iii-corps, with xv-corps on the Woëvre and v-corps behind (020.7), and
+      the german-artillery behind them. The front is that of german-1915.
+    moves:
+      - { unit: german-artillery, does: "shells the French lines and the town from the morning (8:12 German time by Jankowski, 7:15 by Mason) to the late afternoon, with a pause at midday; drawn as fire on the arc from Brabant to Ornes", basis: sourced, claim: "020.12" }
+      - { unit: vii-reserve-corps, does: "goes forward at about 4 p.m. in small groups with flame-throwers and grenades, with xviii-corps and iii-corps beside it (the article names III, VII and XVIII Corps as the attackers)", basis: sourced, claim: "020.12" }
+      - { unit: vii-reserve-corps, does: "takes Haumont", basis: reconstruction, why: "020.36 has the Germans take Haumont and names no corps; Haumont lies in area A by the Meuse (020.7)" }
+      - { unit: xviii-corps, does: "takes the Bois des Caures by the 22nd and moves south through it and the woods beside it", basis: reconstruction, why: "020.13 gives the Germans in the wood and names no corps; the wood lies before area B, from the order of the areas (020.7)" }
+      - { unit: driant-chasseurs, does: "hold the Bois des Caures for two days, then fall back to Samogneux, Beaumont and Ornes; Driant is killed on the 22nd and only 118 chasseurs get away; drawn as a dashed retreat south out of the wood", basis: sourced, claim: "020.36" }
+      - { unit: iii-corps, does: "attacks the Bois de l'Herbebois and is thrown back", basis: reconstruction, why: "020.36 gives the attack repulsed and names no corps; the wood lies before area C, from the order of the areas (020.7)" }
+      - { unit: xxx-corps-east, does: "holds the Bois de l'Herbebois", basis: sourced, claim: "020.36" }
+      - { unit: xxx-corps-west, does: "counter-attacks at the Bois des Caures on 23 February and is beaten; drawn as a short arrow north from Samogneux and Beaumont that ends in a clash", basis: reconstruction, why: "020.36 gives the French counter-attack and names no unit; XXX Corps held the salient (020.6)" }
+    decides: >-
+      The French front line breaks in the centre: the Bois des Caures and Haumont are lost and Driant is dead,
+      while Samogneux, Beaumont, the Bois de l'Herbebois and Ornes still hold (020.36). The Germans lose only
+      about 600 men on the 21st (020.35).
+  - page: verdun-the-second-line
+    title: "The second line"
+    opens: >-
+      24 February. The Germans hold the Bois des Caures and Haumont; the French hold Samogneux, Beaumont, the Bois
+      de l'Herbebois and Ornes on their second line (020.36). The remnant of driant-chasseurs is merged into
+      xxx-corps-west and xxx-corps-east and is not drawn again. xx-corps is coming up from the south.
+    moves:
+      - { unit: iii-corps, does: "outflanks the Bois de l'Herbebois from the Bois de Wavrille, and loses many men attacking the Bois des Fosses, which it takes with the Bois des Caurières", basis: reconstruction, why: "020.37 gives these attacks and names no corps; the woods lie before area C (020.7)" }
+      - { unit: xviii-corps, does: "takes Beaumont", basis: reconstruction, why: "020.37 gives Beaumont taken and names no corps; it lies south of the Bois des Caures, before area B" }
+      - { unit: xxx-corps-west, does: "holds Samogneux", basis: sourced, claim: "020.37" }
+      - { unit: xxx-corps-east, does: "is forced out of the second line and falls back south from Ornes and the Bois de l'Herbebois; drawn as a dashed retreat", basis: sourced, claim: "020.15" }
+      - { unit: xx-corps, does: "arrives at the last minute and is rushed forward north of Verdun, behind xxx-corps", basis: sourced, claim: "020.15" }
+      - { unit: iii-corps, does: "moves up the ravin Hassoule, which leads to Fort Douaumont; drawn as an arrow south towards the fort", basis: reconstruction, why: "020.37 gives the Germans in the ravine and names no unit; 020.38 puts III Corps' Regiment 24 before the fort on the 25th" }
+    decides: >-
+      The Germans overrun almost all the French first and second lines between Brabant and Ornes (020.15) and
+      stand in the ravine that leads to Fort Douaumont (020.37). That evening Castelnau advises sending Pétain's
+      Second Army (020.16), which is the page after the battle's.
+  - page: verdun-fort-douaumont
+    title: "Fort Douaumont"
+    opens: >-
+      25 February. The French hold the woods and Côte 347 north of Douaumont village, the cote-347-defenders
+      (020.38), with xx-corps behind (020.15); douaumont-garrison, Chenot's maintenance crew, in the fort, its
+      ditch bunkers unmanned (020.17, 020.18). ir-24 of iii-corps stands north of Côte 347, its II and III
+      battalions side by side (020.38). xxx-corps-west still at Samogneux.
+    moves:
+      - { unit: ir-24, does: "attacks at 3 p.m. with the II and III battalions side by side and takes the French positions in the woods and on Côte 347", basis: sourced, claim: "020.38" }
+      - { unit: cote-347-defenders, does: "outflanked, withdraw to Douaumont village; drawn as a dashed retreat", basis: sourced, claim: "020.38" }
+      - { unit: ir-24, does: "two parties make for the fort on their own, unseen in the twilight and falling snow, climb into its unmanned ditch, get in through an unoccupied ditch bunker and take the fort with no shot fired", basis: sourced, claim: "020.19" }
+      - { unit: douaumont-garrison, does: "is taken in the fort, about 25 men by Holstein; the fort is drawn in the german colour at the phase's end", basis: sourced, claim: "020.18" }
+      - { unit: xxx-corps-west, does: "is ordered by Herr to hold a line from Bras to Douaumont, Vaux and Eix", basis: sourced, claim: "020.22" }
+      - { unit: xxx-corps-west, does: "falls back from Samogneux and Brabant to that line at Bras; drawn as a dashed retreat south along the Meuse", basis: reconstruction, why: "the line Herr ordered on the 25th begins at Bras (020.22), south of Samogneux, and Brabant and Ornes were overrun by the 24th (020.15)" }
+      - { unit: xxx-corps-east, does: "takes post on the line from Vaux to Eix", basis: reconstruction, why: "the line Herr ordered on the 25th runs by Vaux to Eix (020.22); the unit there is not named" }
+      - { unit: i-corps, does: "arrives behind Verdun", basis: sourced, claim: "020.27" }
+    decides: >-
+      Fort Douaumont, the largest and highest fort of Verdun, falls to Brandenburg Regiment 24 (020.17); why, the
+      text tells as Jankowski gives it (020.20). Castelnau orders the right bank held at all costs, and the French
+      stand on the line from Bras by Douaumont and Vaux to Eix (020.22). The losses by 26 February are about even,
+      some 24,000 French and 25,000 Germans (020.28). The page ends on the zone german-1916-02-25.
+card:
+  site: "the right bank of the Meuse, north and north-east of Verdun"
+  sides:
+    - name: German Empire
+      family: german
+      commanders: ["Crown Prince Wilhelm", "Erich von Falkenhayn"]
+      strength: "Jankowski: eight divisions in the attack and some 1,200 guns; Foley (Battle of Verdun article): 1,201 guns, two thirds heavy and super-heavy"
+      casualties: "Foley (Battle of Verdun article): about 25,000 by 26 February; Jankowski: some 25,000 dead, wounded and missing in the first week"
+    - name: France
+      family: french
+      commanders: ["Frédéric-Georges Herr", "Noël de Castelnau"]
+      strength: "Doughty (Battle of Verdun article): 8½ divisions in the line and 2½ in close reserve; Foley: 388 field guns and 244 heavy guns"
+      casualties: "Foley (Battle of Verdun article): about 24,000 by 26 February"
+  outcome: "German gain: the French first and second lines from Brabant to Ornes and Fort Douaumont taken; the right bank still held"

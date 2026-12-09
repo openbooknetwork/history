@@ -1,0 +1,20 @@
+lnglat: [5.415, 49.235]
+name: "Second Offensive Battle of Verdun"
+date: "15–17 December 1916"
+result: "French victory: a new French line from Bezonvaux to the Côte du Poivre, 2–3 km beyond Fort Douaumont; Lochow and Zwehl sacked on 16 December"
+source: https://en.wikipedia.org/wiki/Battle_of_Verdun
+default_language: en
+images: [verdun-15-december-1916-map]
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Charles Mangin", "Robert Nivelle", "Philippe Pétain"]
+    strength: "Pétain, as the Verdun article cites him: four divisions in the attack and four in reserve, with 740 heavy guns"
+  - name: "German Empire"
+    color: german
+    commanders: ["Ewald von Lochow", "Hans von Zwehl"]
+    strength: "Wynne, as the Verdun article cites him: five divisions, 21,000 men in the front divisions, with 533 guns"
+    casualties: "Wynne: 13,500 of the 21,000 men of the front divisions lost, most taken prisoner. Doughty: 11,387 prisoners and 115 guns taken by the French"

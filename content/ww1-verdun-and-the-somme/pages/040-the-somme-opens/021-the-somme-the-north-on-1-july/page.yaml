@@ -1,0 +1,39 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-opening-1916.mjs. Change it there and run it again.
+title: "The Somme: the north on 1 July"
+date: "1 July 1916"
+when: 1916-07-01
+zones: []
+routes: []
+sources:
+  - "Wikipedia, 'First day on the Somme'."
+  - "Wikipedia, 'Battle of Albert (1916)'."
+  - "Wikipedia, 'Battle of the Somme'."
+bbox: [2.585, 49.995, 2.765, 50.16]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.93045, 49.85], [2.92644, 49.8618], [2.92652, 49.88353], [2.93116, 49.90314], [2.92986, 49.91991], [2.91529, 49.93496], [2.89869, 49.94672], [2.89243, 49.95563], [2.88217, 49.96019], [2.82716, 49.96304], [2.8108, 49.96833], [2.79591, 49.968], [2.74399, 49.94331], [2.71697, 49.94058], [2.70134, 49.92674], [2.68043, 49.9287], [2.65805, 49.91275], [2.64649, 49.91372], [2.63331, 49.91812], [2.59588, 49.9182], [2.55, 49.92549]], width: 150, id: somme, name: The Somme}
+    - {path: [[2.62, 49.975], [2.648, 49.996], [2.651, 50.012], [2.656, 50.028], [2.668, 50.044], [2.666, 50.058], [2.676, 50.07], [2.692, 50.083], [2.712, 50.088], [2.735, 50.094]], width: 80, id: ancre, name: The Ancre}
+  units:
+    - {side: british, type: infantry, at: [2.628, 50.138], width: 3400, depth: 600, facing: 90, id: vii-corps, name: 'VII Corps of the Third Army under Allenby: the 46th and 56th Divisions'}
+    - {side: british, type: infantry, at: [2.633, 50.095], width: 3600, depth: 600, facing: 80, id: viii-corps, name: 'VIII Corps of the Fourth Army under Rawlinson: the 31st, 4th and 29th Divisions, with the Newfoundland Regiment'}
+    - {side: british, type: infantry, at: [2.668, 50.064], width: 1500, depth: 500, facing: 90, id: ulster-division, name: 'The 36th (Ulster) Division of X Corps, Fourth Army under Rawlinson: forced out of the Schwaben Redoubt at about 10 p.m.'}
+    - {side: british, type: infantry, at: [2.663, 50.046], width: 1500, depth: 500, facing: 90, id: thirty-second-division, name: 'The 32nd Division of X Corps, Fourth Army under Rawlinson: holds the Leipzig Redoubt'}
+    - {side: british, type: infantry, at: [2.674, 50.023], width: 2400, depth: 600, facing: 75, id: iii-corps, name: 'III Corps of the Fourth Army under Rawlinson: the 8th Division before Ovillers, the 34th before La Boisselle'}
+    - {side: german, type: infantry, at: [2.664, 50.14], width: 2600, depth: 500, facing: 270, id: gommecourt-garrison, name: 'Guard Corps under Plettenberg at Gommecourt: Infantry Regiment 170 and Reserve Infantry Regiments 15, 55 and 91'}
+    - {side: german, type: infantry, at: [2.672, 50.095], width: 3400, depth: 500, facing: 260, id: serre-beaumont-line, name: 'Reserve Infantry Regiments 119 and 121 and Infantry Regiment 169, from Beaumont-Hamel to Serre'}
+    - {side: german, type: infantry, at: [2.7, 50.056], width: 2600, depth: 500, facing: 270, id: thiepval-line, name: 'XIV Reserve Corps under Stein at Thiepval and the Schwaben Redoubt: Reserve Infantry Regiment 99 and Bavarian Reserve Infantry Regiment 8'}
+    - {side: german, type: infantry, at: [2.706, 50.025], width: 2400, depth: 500, facing: 255, id: la-boisselle-line, name: 'XIV Reserve Corps under Stein at Ovillers and La Boisselle: Reserve Infantry Regiment 110 and Infantry Regiment 180'}
+  arrows:
+    - {side: british, path: [[2.637, 50.128], [2.646, 50.13], [2.654, 50.134]], width: 140, id: vii-corps-attack, name: The 56th Division reaches the third German trench south of Gommecourt; the foothold is lost by night}
+    - {side: german, path: [[2.662, 50.151], [2.656, 50.143], [2.654, 50.137]], width: 120, id: gommecourt-counter-attack, name: Infantry Regiment 170 and Reserve Infantry Regiments 15 and 55 close on the 56th Division}
+    - {side: british, path: [[2.643, 50.095], [2.651, 50.096], [2.657, 50.097]], width: 160, id: viii-corps-attack, name: VIII Corps is shot down in no man’s land from Serre to Beaumont-Hamel}
+    - {side: british, path: [[2.675, 50.062], [2.683, 50.064], [2.692, 50.068]], width: 140, id: ulster-attack, name: The Ulster Division takes the Schwaben Redoubt and pushes on beyond it}
+    - {side: british, path: [[2.67, 50.044], [2.676, 50.044], [2.682, 50.044]], width: 120, id: leipzig-attack, name: The 32nd Division rushes the Leipzig Redoubt; it fails before Thiepval}
+    - {side: british, path: [[2.681, 50.021], [2.689, 50.022], [2.696, 50.024]], width: 140, id: iii-corps-attack, name: III Corps attacks astride the Albert–Bapaume road and is cut down}
+  clashes:
+    - {at: [2.656, 50.135], size: 450}
+    - {at: [2.66, 50.096], size: 500}
+    - {at: [2.69, 50.066], size: 450}
+    - {at: [2.697, 50.024], size: 450}
+markers: [the-somme-the-north-on-1-july-allenby, the-somme-the-north-on-1-july-rawlinson, the-somme-the-north-on-1-july-plettenberg, the-somme-the-north-on-1-july-stein, the-somme-the-north-on-1-july-hawthorn-ridge, the-somme-the-north-on-1-july-schwaben-redoubt, the-somme-the-north-on-1-july-leipzig-redoubt]

@@ -1,0 +1,71 @@
+# text.yaml of section 030: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "March to June 1916"
+  opens: >-
+    The German attack of 21 February has taken the right bank north of Verdun to Fort Douaumont and the edge of
+    Douaumont village, and has stopped. Pétain and the Second Army hold the town, fed by the Voie Sacrée and the
+    turn of divisions; he has set up four groups, three on the right bank and Bazelaire's on the left. The reader has
+    been told the right and left banks (the right bank is the east), that the Germans did not attack on the left
+    bank, and that its French guns fired into the German flank from 27 February (020, the-sacred-way). The reader
+    has been told the readings of Falkenhayn's aims, which this section does not reopen.
+  introduces:
+    - Le Mort-Homme, its two summits Côte 265 and Côte 295, and Côte 304
+    - Avocourt, Cumières, the Bois Bourrus and the Côte de Marre
+    - Heinrich von Gossler, and the VI and X Reserve Corps
+    - Georges de Bazelaire, if 020 named him only in passing
+    - on the phase pages, the Bois des Corbeaux, Béthincourt, Malancourt, Haucourt, Esnes and Chattancourt
+    - on the phase pages, Max von Gallwitz and Attack Group West, and Mudra
+    - on the phase pages, Robert Nivelle, Charles Mangin, Sylvain-Eugène Raynal and Kurt Rackow
+    - on the phase pages, Fort Vaux, Fort Souville, the Ouvrage de Thiaumont, the Ouvrage de Froideterre, Fleury and Chapelle Sainte-Fine
+  hands_on: >-
+    By 25 June the Germans hold the heights of the left bank, Le Mort-Homme and Côte 304, and on the right bank
+    Fort Vaux, Thiaumont and Fleury; Fort Souville and the last ridge before the town are French, and Knobelsdorf has
+    suspended the attack. Nivelle commands the Second Army and Pétain the army group. On 24 June the Anglo-French
+    bombardment has begun on the Somme and the Crown Prince is told to spare men and shells at Verdun. Left
+    unsettled: whether the Germans try once more for Fort Souville, which 050 tells (11 July); Fleury, which changes
+    hands sixteen times to 17 August, is 050's to settle.
+  left_out:
+    - event: "Fleury changes hands sixteen times from 23 June to 17 August (030.48)"
+      why: "It runs past the section's end; 050 marks Fleury retaken in August (fleury-august), and the last phase page may give it as a clause only."
+    - event: "The top of Côte 304 worn down from 304 m to 300 m by the shelling (030.10)"
+      why: "A detail of the fighting, not an event; the battle plan may give it on the third phase page."
+pages:
+  the-left-bank:
+    account: >-
+      The lead page of the battle, ending where the fighting of 6 March begins. Why the left bank: the attack of
+      21 February was made on the right bank alone, and the French artillery west of the Meuse stood intact, its
+      heavier guns covering the right bank; as the Germans pushed south they came into its range, and its fire caused
+      more of their casualties than the first fighting had (030.2, 030.1). Falkenhayn had counted on counter-battery
+      fire to silence those guns, and it had failed (030.1). The 5th Army, under Crown Prince Wilhelm with Knobelsdorf
+      as chief of staff (030.4), asked for more troops in late February and Falkenhayn refused; on 29 February
+      Knobelsdorf won two divisions from the OHL reserve on the promise that once the heights of the left bank were
+      taken the attack on the right bank could be finished (030.3, after Foley as the Verdun article cites him).
+      Jankowski puts it that two weeks in Falkenhayn resolved to redeem his oversight and attack the left-bank
+      heights, "but it was too late" (030.1): the writer may give his judgement in his name. The ground: Le
+      Mort-Homme, about 10 km north-west of the town, with its two summits, Côte 265 to the north and Côte 295 to the
+      south (030.8); it sheltered French field batteries and gave a view over the left bank, and Côte 304, to its
+      west, commanded the way to it (030.9). The French guns themselves stood behind these heights, in the Bois
+      Bourrus and on the Côte de Marre (030.14 names the places; the map's marker for them is a reconstruction,
+      which the text does not discuss). The French: a line from Cumières on the Meuse by Le Mort-Homme and Côte 304
+      to Avocourt, held by Bazelaire's group, one of Pétain's four; by 6 March 20½ French divisions were in the
+      fortified region (030.7). The Germans: the VI Reserve Corps with the X Reserve Corps added, their guns
+      reinforced by 25 heavy batteries, under Heinrich von Gossler (030.5). Their objective was a line from south of
+      Avocourt by Côte 304, Le Mort-Homme, the Bois des Cumières and Côte 205, from which the French guns could be
+      destroyed (030.5), and Gossler's plan came in two parts: Le Mort-Homme and Côte 265 on 6 March, Avocourt and
+      Côte 304 on 9 March (030.6). Stop there: the Bois des Corbeaux, the counter-attack and everything after are
+      the first phase page's. The map shows the ground of 25 February to 5 March, before the attack.
+    files:
+      - { file: .wikipedia/Battle_of_Verdun.wiki, read: "French preparations; Second phase, 6 March – 15 April: 6–11 March (its opening paragraphs only)" }
+      - { file: .wikipedia/Le_Mort_Homme.wiki, read: "Location; History (its first paragraph)" }
+      - { file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt, read: "A stalemate in the making (the columns from 'Curtain and flanking fire' to 'but it was too late')" }
+      - { file: .wikipedia/Erich_von_Falkenhayn.wiki, read: "1916" }
+    passages: []
+    disputes: []
+    sources:
+      - "Paul Jankowski, \"Verdun: the endless battle\", The Historian (Historical Association), Summer 2016"
+      - "Wikipedia, \"Battle of Verdun\""
+      - "Wikipedia, \"Le Mort Homme\""
+      - "Wikipedia, \"Erich von Falkenhayn\""
+    images:
+      - { name: le-mort-homme-1916, shows: "the bare, shell-torn slopes of Le Mort-Homme in 1916, or its memorial today", "on": marker le-mort-homme }
+      - { name: french-heavy-gun-verdun, shows: "a French heavy gun or battery firing at Verdun in 1916" }

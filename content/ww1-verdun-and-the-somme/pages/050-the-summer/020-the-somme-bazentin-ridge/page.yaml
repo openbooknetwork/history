@@ -1,0 +1,41 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-ridge-1916.mjs. Change it there and run it again.
+title: "The Somme: Bazentin Ridge"
+date: "14 July 1916"
+when: 1916-07-14
+zones: []
+routes: []
+sources:
+  - "Wikipedia, “Battle of Bazentin Ridge”"
+  - "Wikipedia, “Battle of Delville Wood”"
+  - "Wikipedia, “Battle of the Somme”"
+bbox: [2.73, 50.003, 2.822, 50.062]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: german, style: trench, width: 40, id: second-position, name: The German second position on the ridge, path: [[2.806, 50.0225], [2.797, 50.0245], [2.786, 50.027], [2.775, 50.0285], [2.763, 50.0325], [2.75, 50.0335], [2.736, 50.0365]]}
+    - {side: german, style: trench, width: 40, id: switch-line, name: The Switch Line, path: [[2.802, 50.036], [2.794, 50.045], [2.786, 50.0515], [2.776, 50.0545], [2.762, 50.0555], [2.748, 50.053]]}
+  units:
+    - {side: british, type: infantry, at: [2.8125, 50.0125], width: 700, depth: 250, facing: 80, id: 18th-division, name: '18th (Eastern) Division under Ivor Maxse, a flank on Trônes Wood'}
+    - {side: british, type: infantry, at: [2.797, 50.0205], width: 700, depth: 300, facing: 10, id: 9th-division, name: '9th (Scottish) Division under William Furse, in the south of Longueval'}
+    - {side: british, type: infantry, at: [2.781, 50.03], width: 800, depth: 300, facing: 0, id: 3rd-division, name: '3rd Division under Aylmer Haldane, at Bazentin-le-Grand'}
+    - {side: british, type: infantry, at: [2.7665, 50.0365], width: 800, depth: 300, facing: 10, id: 7th-division, name: '7th Division under Herbert Watts, at Bazentin-le-Petit'}
+    - {side: british, type: infantry, at: [2.7515, 50.0365], width: 700, depth: 300, facing: 345, id: 21st-division, name: '21st Division under David Campbell, in Bazentin-le-Petit Wood'}
+    - {side: british, type: infantry, at: [2.7385, 50.032], width: 600, depth: 250, facing: 330, id: 1st-division, name: '1st Division, a flank on the left'}
+    - {side: british, type: infantry, at: [2.7835, 50.048], width: 450, depth: 180, facing: 0, id: 91st-brigade, name: '91st Brigade of the 7th Division, two battalions dug in across High Wood'}
+    - {side: british, type: cavalry, at: [2.793, 50.0405], width: 450, depth: 180, facing: 20, id: indian-cavalry, name: 2nd Indian Cavalry Division}
+    - {side: german, type: infantry, at: [2.81, 50.03], width: 1100, depth: 300, facing: 210, id: 10th-bavarian-division, name: '10th Bavarian Division, in the north of Longueval and Delville Wood'}
+    - {side: german, type: infantry, at: [2.765, 50.0535], width: 1100, depth: 250, facing: 180, id: 7th-division-german, name: 'German 7th Division, back behind the Switch Line'}
+    - {side: german, type: infantry, at: [2.786, 50.0555], width: 500, depth: 200, facing: 180, id: 8th-division, name: 'German 8th Division, up from reserve at the north end of High Wood'}
+  arrows:
+    - {side: british, path: [[2.7965, 50.012], [2.7968, 50.017], [2.797, 50.022]], width: 90, id: 9th-division-attack, name: The 9th (Scottish) Division attacks Longueval at 3:25 a.m.}
+    - {side: british, path: [[2.779, 50.022], [2.78, 50.026], [2.781, 50.031]], width: 90, id: 3rd-division-attack, name: The 3rd Division takes Bazentin-le-Grand}
+    - {side: british, path: [[2.768, 50.0235], [2.767, 50.03], [2.7665, 50.0375]], width: 90, id: 7th-division-attack, name: The 7th Division takes Bazentin-le-Grand Wood and Bazentin-le-Petit}
+    - {side: british, path: [[2.752, 50.029], [2.7515, 50.033], [2.7515, 50.0375]], width: 90, id: 21st-division-attack, name: The 21st Division takes Bazentin-le-Petit Wood}
+    - {side: british, path: [[2.788, 50.013], [2.7895, 50.023], [2.79, 50.031], [2.7925, 50.039]], width: 90, id: cavalry-charge, name: The cavalry charges between Longueval and High Wood in the evening}
+    - {side: british, path: [[2.77, 50.04], [2.776, 50.044], [2.783, 50.0485]], width: 70, id: 91st-brigade-advance, name: Two battalions of the 91st Brigade enter High Wood in the evening}
+    - {side: german, path: [[2.765, 50.043], [2.765, 50.0475], [2.765, 50.0525]], width: 80, id: 7th-division-german-withdrawal, name: The German 7th Division is gone from before Bazentin-le-Petit by 10 a.m., style: dashed}
+    - {side: german, path: [[2.805, 50.061], [2.796, 50.059], [2.787, 50.0565]], width: 80, id: 8th-division-up, name: Battalions of the German 8th Division come up from reserve}
+  clashes:
+    - {at: [2.804, 50.027], size: 220}
+    - {at: [2.784, 50.0515], size: 200}
+markers: [the-somme-bazentin-ridge-maxse, the-somme-bazentin-ridge-furse, the-somme-bazentin-ridge-haldane, the-somme-bazentin-ridge-watts, the-somme-bazentin-ridge-campbell, the-somme-bazentin-ridge-high-wood, the-somme-bazentin-ridge-longueval]

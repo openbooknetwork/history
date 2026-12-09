@@ -7,8 +7,12 @@ draft: true   # a brief alone so far: a build leaves the story out until --story
 languages: [en]
 default_language: en
 # A first extent and first lists, for the survey. The map design settles them, and the families.
-extent: [-1.5, 47.0, 8.5, 51.8]
-land: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-countries: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-families: {}
-smoothing: 4
+extent: [-2.0, 47.2, 15.0, 54.0]
+land: [France, Belgium, Luxembourg, Germany, Poland, United Kingdom]
+countries: [France, Belgium, Luxembourg, Germany, Poland, United Kingdom, Netherlands, Switzerland, Czechia, Austria, Denmark]
+families:
+  german: {priority: 0, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [germany, germans, bavarian, bavarians]}
+  british: {priority: 1, color: '#c0392b', color_dark: '#ef6b5b', aliases: [britain, bef, australian, australians, anzac, canadian, canadians, new-zealand, new-zealanders, south-african, south-africans, newfoundland, indian]}
+  belgian: {priority: 1, color: '#c9a227', color_dark: '#f0d060', pattern: hatch}
+  french: {priority: 2, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [france, colonial, moroccan]}
+max_zoom: 16

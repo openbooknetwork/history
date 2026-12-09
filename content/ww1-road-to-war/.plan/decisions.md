@@ -35,3 +35,6 @@
 - overseer's change, 2026-12-09: map-design.yaml — the line `extent` taken out, so that the task `design-map` asks the map architect for the design again under the new rule; the plans and their checks follow from the design. The old design is in the commit `plan, the claims, names, map design and section plans`.
 - left to do: `plan` again from the map design, then `build` from its start. The zones and page files of the first build are on the branch and are redrawn; the texts of 050 and 070 that two writers wrote stand until their plans change.
 - overseer's change, 2026-12-09: the first build's files removed — `pages/`, `shared/zones/`, `shared/zones.yaml`, `.plans/zones.mjs` and `.plan/ground*` — so the second build starts from the new design and no zone of the old box stays on disk. They are in the commits `build, ...` of this branch.
+- step map-design: done again, 2026-12-09 — the design on the box [-11, 29, 46, 62]; the plans of 020 to 070 brought to it and checked.
+- session plan-20261209T072211-7c80ed91: ended
+- cost so far: 108.91 usd in the agents' records (11 agents were stopped and left no record)

@@ -2,7 +2,7 @@ On 24 July, the day after Vienna's ultimatum to Serbia, the Russian ministers me
 
 The next day they meet before the tsar at Krasnoye Selo, outside [St Petersburg](@st-petersburg-1914). Nicholas II approves a secret "Period Preparatory to War" for the whole empire from 26 July. The American historian Sidney Fay holds that it prepares a general mobilisation against Germany too.
 
-Serbia has ordered mobilisation already, on 24 July or at three in the afternoon of the 25th. A few minutes before six on 25 July the prime minister, Nikola Pašić, hands the reply to Baron Wladimir Giesl, the Austro-Hungarian minister in [Belgrade](@belgrade-1914). Giesl rejects it, breaks off relations and leaves on the 6:30 train. Ten minutes later he crosses the river to [Zemun](@semlin-1914) (then Semlin), and the news goes by telephone to Budapest and on to [Vienna](@vienna-1914). The Serbian government moves to [Kragujevac](@kragujevac-1914).
+Serbia has ordered mobilisation already, on 24 July or at three in the afternoon of the 25th. A few minutes before six on 25 July the prime minister, Nikola Pašić, hands the reply to Baron Wladimir Giesl, the Austro-Hungarian minister in [Belgrade](@belgrade-1914). Giesl rejects it, breaks off relations and leaves on the 6:30 train. Ten minutes later he crosses the river to [Zemun](@semlin-1914) (then Semlin), and the news goes by telephone to Budapest and on to [Vienna](@vienna-1914). Giesl's message adds that the Serbian government has left for [Kragujevac](@kragujevac-1914).
 
 @image giesl-1914
 

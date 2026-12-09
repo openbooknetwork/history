@@ -18,3 +18,15 @@
 - session pre-plan-20261208T230801-8bd535d4: ended
 - cost so far: 6.49 usd (outline, pre-plan)
 - overseer's repair, 2026-12-09: map-design.yaml — `greece-1881` and `ottoman-1881` now list section 010 and the page `reinsurance-and-the-fall`, and `greece-1864` and `ottoman-1878` no longer list that page. The page is dated 1884, and the fact checker of 010 showed from Congress_of_Berlin.wiki that Thessaly and Arta went to Greece in 1881; the section's coordinator could not take the 1881 zones while the design kept them from 010, and no task sends a plan's failure to the map architect.
+- overseer's repair, 2026-12-09: 010-bismarcks-europe/map.yaml — the page `reinsurance-and-the-fall` takes `greece-1881` and `ottoman-1881` in place of `greece-1864` and `ottoman-1878`, and the Thessaly note is gone: the second half of the repair above, which the coordinator and the fact checker both asked for. The launcher started no agent for it, since the task stood BLOCKED on an answered failure.
+- cloud ruling: thin claim 010.17, dropped — that the Congress of Berlin made Serbia, Romania and Montenegro independent rests on two unfootnoted passages of Wikipedia; Fay and the Carnegie report do not say it. The text names the three as states and the map draws them; 010's pages.yaml and text.yaml changed by the overseer, and rules.md holds it. The user may restore the clause from the treaty's text.
+- cloud ruling: thin claims 040.14 and 040.33, the superlatives dropped — "the largest battle in Europe between 1871 and 1914" and "the largest battle of the war" rest on Wikipedia alone; the plans already leave them out. The Bregalnica's days stay on its card: a battle's days are no claim the story turns on.
+- cloud ruling: thin claim 040.23, kept as an open question — the readings of the meeting of 8 December 1912 rest on Wikipedia's account of the historians; the brief asks for the dispute, so it is told in one or two sentences, each reading with its historian and none as the page's own.
+- cloud ruling: no name of names.yaml is `unsourced`.
+- step research: done, 2026-12-09 — 319 claims in seven files, reviewed; the thin claims ruled on above.
+- step names: done, 2026-12-09 — names.yaml.
+- step map-design: done, 2026-12-09 — map-design.yaml, with the overseer's repair for section 010.
+- step plans: done, 2026-12-09 — seven section plans; no battle has phase pages.
+- step plan-check: done, 2026-12-09 — every plan passed its fact checker.
+- session plan-20261208T231257-a74b215e: ended
+- cost so far: 88.22 usd (outline, pre-plan, plan)

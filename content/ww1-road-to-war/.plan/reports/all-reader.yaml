@@ -1,6 +1,6 @@
 step: build
 task: read-story
-round: 2
+round: 3
 status: passed
 fixed:
   texts: 3   # 030 bosnia-annexed, 040 kumanovo-and-lule-burgas, 070 britain-at-war
@@ -13,9 +13,15 @@ round_2:
   fixed: {texts: 0, maps: 0}
   sent_back: {texts: 0, maps: 0}
   note: "Both failures of round 1 are put right: the-blank-cheque now writes 'Vienna'; serbia-answers gives Kragujevac as what Giesl's message says, and war-on-serbia places Niš and says London has known since 26 July that the government is there. The britain-at-war rewording of Goschen's orders reads well after war-on-serbia's introduction of him. Every producer passes."
+round_3:
+  read_again: [france-and-russia, the-balkan-league, kumanovo-and-lule-burgas, the-treaty-of-bucharest, vienna-s-ultimatum, the-blank-cheque, serbia-answers, russia-mobilises, ultimatums, war-on-france, the-second-balkan-war, two-camps, luxembourg]
+  fixed: {texts: 0, maps: 0}
+  sent_back: {texts: 0, maps: 0}
+  note: "The audit's and the edit's changes read well. Fay is now first named, and described, on the-blank-cheque. The 070 readings ('By one reading', 'In one reading', 'By one account') read clean. vienna-s-ultimatum now ends on Vienna's view of the affair with no pointer ahead. Germany is added to the-treaty-of-bucharest map, and the new family colours tell Austria-Hungary, Italy, Romania, Bulgaria and the Ottomans apart on a phone. Every producer passes."
 plan_faults:
   - "Pages that go back in time: britain-and-japan runs to September 1905 and tangier-and-algeciras then opens in March 1905. italy-in-libya runs to October 1912 and the-balkan-league opens in March 1912. russia-gives-way ends in September 1910 and navy-scare opens with the law of March 1908. Each page is told well, but the plan's date ranges overlap, so the reader steps back at each of these turns."
   - "the-panther-at-agadir holds the founding of the Black Hand in Belgrade, an event unconnected to Morocco, as a paragraph between Fez and Agadir. It reads as a jump. The Black Hand is needed later (spring-1914, the-plot), but a page of its own section, or the start of 040, would carry it better."
 notes:
   - "Section 070's titles are in sentence case ('Serbia answers', 'Russia mobilises', 'Two ultimatums', 'Britain at war'); every other section uses title case. Left for the editor."
-  - "The build warns of look-alike family colours on the 010 pages (austria-hungary and italy; britain and ottoman; bulgaria and russia). These are the map design's and not a reader fault, but on a phone the 1878 Balkans are hard to tell apart."
+  - "Round 2 noted look-alike family colours. The new colours of story.yaml put right what it named. Austria-Hungary and Italy, and Bulgaria, Romania and the Ottomans, are told apart in the round 3 captures."
+  - "'The American historian Sidney Fay' is written out in full four times (the-blank-cheque, serbia-answers, russia-mobilises, britain-at-war). This is a choice of taste for a reader who opens any page first, and it is left as it stands."

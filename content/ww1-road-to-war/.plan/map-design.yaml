@@ -1,6 +1,6 @@
-extent: [-72, -6, 142, 62]        # west, south, east, north
-land: ["Portugal", "Spain", "Andorra", "France", "Monaco", "United Kingdom", "Ireland", "Belgium", "Netherlands", "Luxembourg", "Germany", "Switzerland", "Liechtenstein", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Belarus", "Poland", "Lithuania", "Latvia", "Estonia", "Russia", "Denmark", "Norway", "Sweden", "Finland", "Turkey", "Cyprus", "N. Cyprus", "Georgia", "Armenia", "Azerbaijan", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Iraq", "Saudi Arabia", "Kuwait", "Yemen", "Egypt", "Libya", "Tunisia", "Algeria", "Morocco", "W. Sahara", "Sudan", "S. Sudan", "Chad", "Niger", "Cameroon", "Central African Rep.", "Congo", "Dem. Rep. Congo", "Gabon", "Eq. Guinea", "Iran", "Afghanistan", "Pakistan", "India", "Nepal", "Bhutan", "Bangladesh", "Myanmar", "Sri Lanka", "Kazakhstan", "Uzbekistan", "Turkmenistan", "Tajikistan", "Kyrgyzstan", "Mongolia", "China", "Taiwan", "North Korea", "South Korea", "Japan"]
-countries: ["Portugal", "Spain", "Andorra", "France", "Monaco", "United Kingdom", "Ireland", "Belgium", "Netherlands", "Luxembourg", "Germany", "Switzerland", "Liechtenstein", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Belarus", "Poland", "Lithuania", "Latvia", "Estonia", "Russia", "Denmark", "Norway", "Sweden", "Finland", "Iceland", "Turkey", "Cyprus", "N. Cyprus", "Georgia", "Armenia", "Azerbaijan", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Iraq", "Saudi Arabia", "Kuwait", "Qatar", "Bahrain", "United Arab Emirates", "Oman", "Yemen", "Egypt", "Libya", "Tunisia", "Algeria", "Morocco", "W. Sahara", "Mauritania", "Mali", "Nigeria", "Sudan", "S. Sudan", "Eritrea", "Ethiopia", "Djibouti", "Uganda", "Kenya", "Chad", "Niger", "Cameroon", "Central African Rep.", "Congo", "Dem. Rep. Congo", "Gabon", "Eq. Guinea", "Iran", "Afghanistan", "Pakistan", "India", "Nepal", "Bhutan", "Bangladesh", "Myanmar", "Sri Lanka", "Kazakhstan", "Uzbekistan", "Turkmenistan", "Tajikistan", "Kyrgyzstan", "Mongolia", "China", "Taiwan", "North Korea", "South Korea", "Japan", "United States of America", "Canada"]
+extent: [-11, 29, 46, 62]        # west, south, east, north
+land: ["Portugal", "Spain", "Andorra", "France", "Monaco", "United Kingdom", "Ireland", "Belgium", "Netherlands", "Luxembourg", "Germany", "Switzerland", "Liechtenstein", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Belarus", "Poland", "Lithuania", "Latvia", "Estonia", "Russia", "Denmark", "Norway", "Sweden", "Finland", "Turkey", "Cyprus", "N. Cyprus", "Georgia", "Armenia", "Azerbaijan", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Iraq", "Saudi Arabia", "Egypt", "Libya", "Tunisia", "Algeria", "Morocco"]
+countries: ["Portugal", "Spain", "Andorra", "France", "Monaco", "United Kingdom", "Ireland", "Belgium", "Netherlands", "Luxembourg", "Germany", "Switzerland", "Liechtenstein", "Italy", "San Marino", "Vatican", "Malta", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Belarus", "Poland", "Lithuania", "Latvia", "Estonia", "Russia", "Denmark", "Norway", "Sweden", "Finland", "Turkey", "Cyprus", "N. Cyprus", "Georgia", "Armenia", "Azerbaijan", "Iran", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Iraq", "Saudi Arabia", "Egypt", "Libya", "Tunisia", "Algeria", "Morocco"]
 max_zoom: 16
 smoothing: 4
 families:
@@ -14,21 +14,21 @@ families:
     aliases: ["reichsland"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
   - id: germany
-    state: "The German Empire, proclaimed on 18 January 1871, with its colony Kamerun on the page of 1911."
+    state: "The German Empire, proclaimed on 18 January 1871. Its colonies lie outside the box and are not drawn."
     priority: 4
     color: "#3d4a5c"
     color_dark: "#9aa8bd"
     aliases: ["german", "prussia"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
   - id: france
-    state: "France, with Algeria, Tunisia from 1881, its Congo where a page shows Africa, and Morocco from 1912."
+    state: "France, with Algeria, Tunisia from 1881 and Morocco from 1912, as far south as the box goes."
     priority: 5
     color: "#1f4e9c"
     color_dark: "#5b8ee0"
     aliases: ["french"]
     sections: ["010", "020", "030", "050", "060", "070"]
   - id: britain
-    state: "Britain: Great Britain and Ireland, Gibraltar, Malta, Cyprus from 1878, and British India on the page of 1907."
+    state: "Britain: Great Britain and Ireland, Gibraltar, Malta, and Cyprus from 1878."
     priority: 6
     color: "#c0392b"
     color_dark: "#ef6b5b"
@@ -49,19 +49,12 @@ families:
     pattern: hatch
     sections: ["010", "020", "030"]
   - id: russia
-    state: "The Russian Empire, in Europe and in Asia."
+    state: "The Russian Empire, as far as the box goes: Finland, the Baltic provinces, Russian Poland, European Russia and the Caucasus."
     priority: 3
     color: "#2e8b57"
     color_dark: "#5fcf8f"
     aliases: ["russian"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
-  - id: russian-sphere
-    state: "The Russian zone of northern Persia, by the agreement of 31 August 1907."
-    priority: 1
-    color: "#2e8b57"
-    color_dark: "#5fcf8f"
-    pattern: hatch
-    sections: ["020"]
   - id: italy
     state: "The Kingdom of Italy, with the Libyan coast and the Dodecanese from 1911 and 1912, and Libya after the peace of Ouchy."
     priority: 2
@@ -83,13 +76,6 @@ families:
     color_dark: "#d9707f"
     pattern: hatch
     sections: ["010"]
-  - id: british-sphere
-    state: "The British zone of south-eastern Persia, by the agreement of 31 August 1907."
-    priority: 1
-    color: "#c0392b"
-    color_dark: "#ef6b5b"
-    pattern: hatch
-    sections: ["020"]
   - id: egypt
     state: "Egypt, the khedive's land under British occupation from 1882, drawn in the British colour with dots."
     priority: 16
@@ -182,7 +168,7 @@ families:
     pattern: dots
     aliases: ["spain", "neutrals"]
     sections: ["010", "020", "030", "050", "060", "070"]
-  # --- Africa and Asia ---
+  # --- Africa ---
   - id: morocco
     state: "The Sultanate of Morocco before the French protectorate of 1912."
     priority: 16
@@ -191,43 +177,6 @@ families:
     pattern: cross
     aliases: ["moroccan"]
     sections: ["020", "030"]
-  - id: japan
-    state: "The Empire of Japan."
-    priority: 15
-    color: "#c2185b"
-    color_dark: "#f06292"
-    pattern: hatch
-    aliases: ["japanese"]
-    sections: ["020"]
-  - id: korea
-    state: "Korea, independent until Japan took it after 1905."
-    priority: 15
-    color: "#5f7d95"
-    color_dark: "#9fbad6"
-    pattern: dots
-    sections: ["020"]
-  - id: china
-    state: "The Qing empire of China, with Manchuria, Mongolia and Tibet."
-    priority: 18
-    color: "#b07aa1"
-    color_dark: "#d4a6c8"
-    aliases: ["chinese", "tibet"]
-    sections: ["020"]
-  - id: persia
-    state: "Persia: on its page, the neutral zone between the Russian and the British ones."
-    priority: 18
-    color: "#c8a165"
-    color_dark: "#e6c690"
-    aliases: ["persian"]
-    sections: ["020"]
-  - id: afghanistan
-    state: "Afghanistan, outside Russia's sphere and dealing with Russia only through Britain from 1907."
-    priority: 18
-    color: "#7f8c8d"
-    color_dark: "#b2bec3"
-    pattern: dots
-    aliases: ["afghan"]
-    sections: ["020"]
 zones:
   # ===== the great powers =====
   - id: germany-1871
@@ -238,16 +187,6 @@ zones:
     claims: ["010.2"]
     reconstruction: "true"
     sections: ["010", "020", "030", "040", "050", "060", "070"]
-    pages: { "030": ["bosnia-annexed", "russia-gives-way", "navy-scare", "italy-in-libya"] }
-  - id: germany-1911
-    family: germany
-    land: "The German Empire of 1871 without Alsace-Lorraine, and Kamerun with the Neukamerun France ceded on 4 November 1911, less the strip near Lake Chad given to France."
-    years: "1911 to 1914"
-    basis: "Kamerun's gain by the agreement of 4 November 1911, which the sources give by its outlets on the Congo and the Ubangi and its area, not by a line; the old colony's border is a reconstruction."
-    claims: ["030.41", "030.42"]
-    reconstruction: "true"
-    sections: ["030"]
-    pages: { "030": ["the-panther-at-agadir"] }
   - id: alsace-lorraine-1871
     family: alsace-lorraine
     land: "Alsace (Bas-Rhin and Haut-Rhin) without Belfort and its district, and north-eastern Lorraine with Metz."
@@ -258,7 +197,7 @@ zones:
     pages: { "030": ["bosnia-annexed", "russia-gives-way", "navy-scare", "the-panther-at-agadir", "italy-in-libya"] }
   - id: france-1871
     family: france
-    land: "France without Alsace-Lorraine, with Corsica and Algeria."
+    land: "France without Alsace-Lorraine, with Corsica, and Algeria as far south as the box goes."
     years: "1871 to 1881"
     basis: "France as Frankfurt left it, by the line of the German zone; Algeria in its coastal provinces, a reconstruction, since no claim gives it."
     claims: ["010.5", "010.6"]
@@ -267,34 +206,16 @@ zones:
     pages: { "010": ["the-new-empire", "three-emperors-and-berlin"] }
   - id: france-1881
     family: france
-    land: "France without Alsace-Lorraine, with Corsica, Algeria and Tunisia."
+    land: "France without Alsace-Lorraine, with Corsica, and Algeria and Tunisia as far south as the box goes."
     years: "1881 to 1912"
     basis: "France of 1871 and Tunis, which it took in 1881, by the beylik's border with no line in the sources."
     claims: ["010.28"]
     reconstruction: "true"
     sections: ["010", "020", "030"]
-    pages: { "010": ["the-alliances", "reinsurance-and-the-fall"], "020": ["france-and-russia", "tirpitz-fleet", "britain-and-japan", "tangier-and-algeciras", "two-camps"], "030": ["bosnia-annexed", "russia-gives-way", "navy-scare", "italy-in-libya"] }
-  - id: france-africa-1898
-    family: france
-    land: "France, Algeria and Tunisia, with the French Congo from Brazzaville up the Ubangi."
-    years: "1898"
-    basis: "The French Congo by Marchand's road from Brazzaville up the Ubangi, with no line in the sources: a reconstruction from the column's route."
-    claims: ["010.28", "020.12"]
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["fashoda"] }
-  - id: france-1911
-    family: france
-    land: "France, Algeria and Tunisia, and the French Congo less the Neukamerun it ceded on 4 November 1911, with the strip near Lake Chad it gained."
-    years: "1911 to 1912"
-    basis: "The cession of 4 November 1911 by its area and its outlets, with no line in the sources: a reconstruction from 030.41 and 030.42."
-    claims: ["010.28", "030.41", "030.42"]
-    reconstruction: "true"
-    sections: ["030"]
-    pages: { "030": ["the-panther-at-agadir"] }
+    pages: { "010": ["the-alliances", "reinsurance-and-the-fall"] }
   - id: france-1912
     family: france
-    land: "France without Alsace-Lorraine, with Corsica, Algeria, Tunisia and the French protectorate of Morocco, less Spain's zone in the north."
+    land: "France without Alsace-Lorraine, with Corsica, Algeria, Tunisia and the French protectorate of Morocco, less Spain's zone in the north, as far south as the box goes."
     years: "1912 to 1914"
     basis: "France of 1881 and Morocco by the Treaty of Fez, by the sultanate's borders; the Spanish zone round Larache is left out with no line in the sources."
     claims: ["010.28", "030.37", "030.41", "030.43"]
@@ -317,21 +238,12 @@ zones:
     claims: []
     reconstruction: "true"
     sections: ["010", "020", "030", "050", "060", "070"]
-    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"], "020": ["france-and-russia", "tirpitz-fleet", "fashoda", "britain-and-japan", "tangier-and-algeciras"] }
-  - id: britain-india-1907
-    family: britain
-    land: "Great Britain and Ireland, Gibraltar, Malta and Cyprus, and British India with Burma, to the frontiers of Persia, Afghanistan and Tibet."
-    years: "1907"
-    basis: "India's frontiers with Persia, Afghanistan and Tibet, as the agreement of 1907 settles them by the states beyond, with no line of India's own in the sources: a reconstruction."
-    claims: ["020.40", "020.41"]
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["two-camps"] }
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"] }
   - id: egypt-1882
     family: egypt
-    land: "Egypt to the Wadi Halfa frontier, without the Sudan."
+    land: "Egypt as far south as the box goes: the Delta, Cairo, the Suez Canal and Sinai north of the 29th parallel."
     years: "1882 to 1914"
-    basis: "Egypt by its frontier with the Sudan, with no line in the sources; Britain's hold on Egypt is 020.21."
+    basis: "Egypt by its western frontier and Sinai, with no line in the sources, cut at the box's southern edge; Britain's hold on Egypt is 020.21."
     claims: ["020.21"]
     reconstruction: "true"
     sections: ["020", "030", "040", "050", "060", "070"]
@@ -365,7 +277,7 @@ zones:
     pages: { "030": ["russia-gives-way", "navy-scare", "the-panther-at-agadir", "italy-in-libya"] }
   - id: russia-1871
     family: russia
-    land: "The Russian Empire before the Congress of Berlin: Finland, the Baltic provinces, Russian Poland, the Caucasus, Siberia and Central Asia, without southern Bessarabia, Kars and Batum."
+    land: "The Russian Empire before the Congress of Berlin, as far as the box goes: Finland, the Baltic provinces, Russian Poland, European Russia and the Caucasus, without southern Bessarabia, Kars and Batum."
     years: "1871 to 1878"
     basis: "The empire's border before Berlin, which no claim gives: a reconstruction, by what 010.18 says Russia regained."
     claims: ["010.18"]
@@ -374,31 +286,13 @@ zones:
     pages: { "010": ["the-new-empire"] }
   - id: russia-1878
     family: russia
-    land: "The Russian Empire with southern Bessarabia, and Kars and Batum between the Black and the Caspian Seas."
-    years: "1878 to 1905"
-    basis: "The gains of the Treaty of Berlin by districts, with no line; the rest of the border as in 1878 to 1905, a reconstruction."
+    land: "The Russian Empire as far as the box goes, with southern Bessarabia, and Kars and Batum between the Black and the Caspian Seas."
+    years: "1878 to 1914"
+    basis: "The gains of the Treaty of Berlin by districts, with no line; the rest of the border as in 1878 to 1914, a reconstruction. Port Arthur and Sakhalin, which changed hands in 1898 and 1905, lie outside the box, so the land inside it is the same to 1914."
     claims: ["010.18"]
     reconstruction: "true"
-    sections: ["010", "020"]
-    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"], "020": ["france-and-russia", "tirpitz-fleet", "fashoda", "tangier-and-algeciras"] }
-  - id: russia-1902
-    family: russia
-    land: "The Russian Empire of 1878, with the leased Kwantung peninsula and Port Arthur."
-    years: "1898 to 1905"
-    basis: "Russia of 1878 and the lease round Port Arthur, which the sources give by the port alone: a reconstruction."
-    claims: ["010.18", "020.23"]
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["britain-and-japan"] }
-  - id: russia-1905
-    family: russia
-    land: "The Russian Empire of 1878, without southern Sakhalin, which Japan took in 1905."
-    years: "1905 to 1914"
-    basis: "Russia of 1878 less southern Sakhalin, by the 50th parallel; Portsmouth's terms are 020.26, the line a reconstruction."
-    claims: ["010.18", "020.26"]
-    reconstruction: "true"
-    sections: ["020", "030", "040", "050", "060", "070"]
-    pages: { "020": ["two-camps"] }
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+    pages: { "010": ["three-emperors-and-berlin", "the-alliances", "reinsurance-and-the-fall"] }
   - id: italy-1871
     family: italy
     land: "The Kingdom of Italy, with Rome, Sicily and Sardinia."
@@ -419,7 +313,7 @@ zones:
     pages: { "030": ["italy-in-libya"] }
   - id: italy-1912
     family: italy
-    land: "The Kingdom of Italy, with Tripolitania and Cyrenaica and the Dodecanese."
+    land: "The Kingdom of Italy, with Tripolitania and Cyrenaica as far south as the box goes, and the Dodecanese."
     years: "1912 to 1914"
     basis: "Libya by the peace of Ouchy and the islands Italy kept; Libya's border inland and with Egypt is drawn as on later maps, a reconstruction, and Italy held no more than the coast in fact."
     claims: ["030.51", "030.54", "030.55"]
@@ -661,78 +555,17 @@ zones:
     claims: []
     reconstruction: "true"
     sections: ["010", "020", "030", "050", "060", "070"]
-  # ===== Africa and Asia =====
+  # ===== Africa =====
   - id: morocco-1905
     family: morocco
-    land: "The Sultanate of Morocco, with Fez, Tangier and Agadir."
+    land: "The Sultanate of Morocco, with Fez, Tangier and Agadir, as far south as the box goes."
     years: "1905 to 1912"
     basis: "The sultanate by its borders with Algeria and the Sahara as later maps draw them; no line in the sources."
     claims: ["020.21", "020.28", "030.37"]
     reconstruction: "true"
     sections: ["020", "030"]
     pages: { "020": ["tangier-and-algeciras"], "030": ["the-panther-at-agadir"] }
-  - id: japan-1895
-    family: japan
-    land: "Japan, with Taiwan."
-    years: "1895 to 1905"
-    basis: "The islands by their coasts; Taiwan rests on no claim, a reconstruction."
-    claims: []
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["britain-and-japan"] }
-  - id: korea-1902
-    family: korea
-    land: "Korea."
-    years: "1902 to 1905"
-    basis: "The peninsula to the Yalu and the Tumen, with no line in the sources."
-    claims: ["020.26"]
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["britain-and-japan"] }
-  - id: china-1902
-    family: china
-    land: "The Qing empire: China proper, Manchuria, Mongolia, Xinjiang and Tibet."
-    years: "1902 to 1907"
-    basis: "The empire's border as later maps draw it, with Tibet under China's suzerainty as the agreement of 1907 recognised it; Manchuria held by Russia is not drawn apart."
-    claims: ["020.41"]
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["britain-and-japan", "two-camps"] }
-  - id: persia-1907
-    family: persia
-    land: "Persia, the whole of it; the Russian and British zones lie on it, so it shows as the neutral middle zone."
-    years: "1907"
-    basis: "Persia by its border as later maps draw it; the two zones on it take its edges from 020.40."
-    claims: ["020.40"]
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["two-camps"] }
-  - id: russian-sphere-1907
-    family: russian-sphere
-    land: "Northern Persia beyond the line from Kasr-i-Shirin through Isfahan and Yezd to where the Russian and Afghan frontiers meet."
-    years: "1907"
-    basis: "The line of the agreement of 31 August 1907, drawn straight from town to town."
-    claims: ["020.40"]
-    sections: ["020"]
-    pages: { "020": ["two-camps"] }
-  - id: british-sphere-1907
-    family: british-sphere
-    land: "South-eastern Persia beyond the line from the Afghan frontier through Birjand and Kerman to Bandar Abbas."
-    years: "1907"
-    basis: "The line of the agreement of 31 August 1907, drawn straight from town to town."
-    claims: ["020.40"]
-    sections: ["020"]
-    pages: { "020": ["two-camps"] }
-  - id: afghanistan-1907
-    family: afghanistan
-    land: "Afghanistan."
-    years: "1907"
-    basis: "The emirate by the border of the Durand line and the Russian frontier as later maps draw them; no line in the sources."
-    claims: ["020.41"]
-    reconstruction: "true"
-    sections: ["020"]
-    pages: { "020": ["two-camps"] }
-notes: "The box runs from Portsmouth, New Hampshire to Tokyo and from Brazzaville to Kronstadt, since the extent holds every marker of the plans; the pages of 020 that mark Asia, Africa and America set its width, and every other page lies in Europe and the Mediterranean. No folder of content/shared/zones covers these states in 1871 to 1914, so no zone is shared; ataturk-turkish-republic draws its own rumelia-lost, the Ottoman Europe lost in 1912 to 1913, which a map keeper can compare with harita zones --like. Each state changes its zone id at each change of land: a page takes the stage of its own date, and 010's three-emperors-and-berlin shows the Berlin settlement of 1878 that it tells. The zones of one family never share a page. alsace-lorraine lies on the German Empire, so a page that draws germany-1871 or germany-1911 draws alsace-lorraine-1871 too, or the land shows bare. In Libya, Persia and the Kwantung lease a zone of a lower priority number lies on a larger one: ottoman-1911 is a copy of ottoman-1881 for the Libyan page alone, so that the Italian enclaves cut it there and nowhere else. The sections whose maps may show a family at its frame's edge (germany, russia and egypt in 040) list it, and plan_check decides whether a page needs it. In the Balkan Wars the allies' gains are one zone, balkan-league, until Bucharest, since no source read gives each army's ground. States whose borders no page needs (Spain, Portugal, Switzerland, Denmark, Sweden and Norway) are one zone, other-states. Not drawn: the Congo Free State, Italy's Eritrea and Somalia, the Mahdist Sudan, and the Spanish zone of Morocco, which no page turns on. Colours follow napoleonic-wars for France, Britain, Prussia (here Germany), Austria, Russia and the Ottomans, expedition-of-the-thousand's Piedmont-Sardinia for Italy, and ataturk-turkish-republic for Greece, hatched here to set it apart from France."
+notes: "The box is [-11, 29, 46, 62], the rule of rules.md: Europe from Ireland to the 46th meridian east, the Mediterranean with North Africa from Morocco to Egypt, Anatolia, the Levant, Mesopotamia and the Caucasus. land and countries name only countries with land inside it; Iran is drawn with its border and no zone, since its sliver inside the box lay outside every state the story colours. Nothing outside the box is drawn: Fashoda and the Congo, Kamerun, Persia and its zones of 1907, Afghanistan, India, China, Korea, Japan, Port Arthur and Sakhalin have no family and no zone, and their pages tell them in the text with the frame on the capitals and the powers the page turns on. So the zones that differed only outside the box are gone: France's Congo of 1898 and 1911 and Germany's Kamerun of 1911 are france-1881 and germany-1871, Britain with India is britain-1878, and Russia with Port Arthur or without southern Sakhalin is russia-1878 to 1914. Zones that run south of the 29th parallel (Algeria, Libya, Egypt, Morocco) are cut at the box's edge, and Russia is drawn as far as the box goes. No folder of content/shared/zones covers these states in 1871 to 1914, so no zone is shared; ataturk-turkish-republic draws its own rumelia-lost, the Ottoman Europe lost in 1912 to 1913, which a map keeper can compare with harita zones --like. Each state changes its zone id at each change of land inside the box: a page takes the stage of its own date, and 010's three-emperors-and-berlin shows the Berlin settlement of 1878 that it tells. The zones of one family never share a page. alsace-lorraine lies on the German Empire, so a page that draws germany-1871 draws alsace-lorraine-1871 too, or the land shows bare. In Libya a zone of a lower priority number lies on a larger one: ottoman-1911 is a copy of ottoman-1881 for the Libyan page alone, so that the Italian enclaves cut it there and nowhere else. The sections whose maps may show a family at its frame's edge (germany, russia and egypt in 040) list it, and plan_check decides whether a page needs it. In the Balkan Wars the allies' gains are one zone, balkan-league, until Bucharest, since no source read gives each army's ground. States whose borders no page needs (Spain, Portugal, Switzerland, Denmark, Sweden and Norway) are one zone, other-states. Not drawn: the Spanish zone of Morocco, which no page turns on. Colours follow napoleonic-wars for France, Britain, Prussia (here Germany), Austria, Russia and the Ottomans, expedition-of-the-thousand's Piedmont-Sardinia for Italy, and ataturk-turkish-republic for Greece, hatched here to set it apart from France."
 read:
   "010": "eaabd02028c88cd7ab24252564702a2dde1bac8451b6fe2601452670400f177e"
   "020": "a565db70a5d2b33f7d36324991ee6da97881e6b6b869bd7aa58b93e614c8bc9b"

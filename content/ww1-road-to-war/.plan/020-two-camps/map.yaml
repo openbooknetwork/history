@@ -23,53 +23,38 @@ tirpitz-fleet:
     Africa: "the German mail steamers stopped off Africa in January 1900 lie far outside the frame; the text tells them in a clause."
 
 fashoda:
-  bbox: [10, -6, 46, 24]
-  zones: [france-africa-1898, egypt-1882, ottoman-1881, britain-1878, italy-1871, greece-1881]
-  routes:
-    - id: marchand-1898
-      family: france
-      stations: [Brazzaville, Ubangi River, Fashoda]
-      passage: "Fashoda_Incident.wiki, Marchand expedition: from Brazzaville by steamer up the Ubangi to its head of navigation, then overland to Fashoda on the White Nile"
-      basis: reconstruction
-      why: The article gives the start, the river and the end. The river leg follows the Ubangi to its head of navigation, near Bangui; the overland leg to the White Nile, which no source traces, is drawn straight.
-    - id: kitchener-1898
-      family: britain
-      stations: [Omdurman, Fashoda]
-      passage: "Fashoda_Incident.wiki, Kitchener's Advance and Standoff at Fashoda: after Omdurman five gunboats go up the White Nile to Fashoda"
-      basis: sourced
-      why: The flotilla went by the White Nile; the route follows the river.
-    - id: marchand-1898-withdrawal
-      family: france
-      stations: [Fashoda, Djibouti]
-      passage: "Fashoda_Incident.wiki, French withdrawal: Marchand withdrew by way of Abyssinia and Djibouti"
-      basis: reconstruction
-      why: The article names Abyssinia and Djibouti and no way stations. The route is drawn straight across Abyssinia to Djibouti.
+  bbox: [-11, 29, 34, 58]
+  zones: [france-1881, britain-1878, egypt-1882, alsace-lorraine-1871, germany-1871, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, italy-1871, austria-hungary-1867, bosnia-occupied-1878, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, ottoman-1881, russia-1878]
   markers:
-    fashoda: { name: Fashoda, what: "Marchand arrives 10 July 1898; Kitchener 19 September", basis: sourced, why: "Fashoda_Incident.wiki, the lead: Fashoda, now Kodok, on the White Nile." }
-    brazzaville: { name: Brazzaville, what: "Marchand's column sets out up the Ubangi", basis: sourced, why: "Fashoda_Incident.wiki, Marchand expedition." }
-    omdurman: { name: Omdurman, what: "Kitchener beats the Mahdists, 2 September 1898", basis: sourced, why: "Fashoda_Incident.wiki, Kitchener's Advance." }
+    paris-1907: { name: Paris, basis: sourced }
+    london-1907: { name: London, basis: sourced }
   unmarked:
-    Ubangi River: "a station of Marchand's route; the route shows it."
-    Djibouti: "the end of Marchand's way out; the route ends there, and the text names it."
-    Paris: "Delcassé gives way in Paris; the frame holds Africa, and the text names the city."
-    London: "the Royal Navy mobilises its reserves; the frame holds Africa, and the text names the city."
+    Fashoda: "outside the map's box (rules.md, The map): told in the text and drawn by nothing."
+    White Nile: "outside the map's box (rules.md, The map): Kitchener's gunboats go up it, told in the text."
+    Brazzaville: "outside the map's box (rules.md, The map): Marchand's start, told in the text; his route is not drawn."
+    Ubangi River: "outside the map's box (rules.md, The map): a stage of Marchand's way, told in the text."
+    Omdurman: "outside the map's box (rules.md, The map): Kitchener's victory, told in the text."
+    Abyssinia: "outside the map's box (rules.md, The map): Marchand's way out, told in the text."
+    Djibouti: "outside the map's box (rules.md, The map): the end of Marchand's way out, told in the text."
 
 britain-and-japan:
-  bbox: [-11, 22, 142, 62]
-  zones: [britain-1878, france-1881, alsace-lorraine-1871, germany-1871, russia-1902, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, egypt-1882, japan-1895, korea-1902, china-1902]
+  bbox: [-11, 29, 40, 62]
+  zones: [britain-1878, france-1881, alsace-lorraine-1871, germany-1871, russia-1878, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, egypt-1882]
   markers:
     london-1907: { name: London, basis: sourced }
     paris-1907: { name: Paris, basis: sourced }
     st-petersburg-1907: { name: St Petersburg, basis: sourced }
-    port-arthur: { name: Port Arthur, what: "Japan strikes the Russian fleet, February 1904", basis: sourced, why: "Office of the Historian, The Treaty of Portsmouth; Fay vol. I p. 167 dates the outbreak February 1904." }
-    mukden: { name: Mukden, what: "Russia's army beaten on land, 1905", basis: sourced, why: "Office of the Historian, The Treaty of Portsmouth: the battle over Mukden." }
-    tsushima: { name: Tsushima Strait, what: "Russia's Baltic fleet beaten, 27 May 1905", basis: sourced, why: "JACAR, The Naval Battle of Tsushima: the fleet reported going through the Tsushima Strait." }
   unmarked:
-    Portsmouth (New Hampshire): "the peace is signed there; it lies far west of the frame, and the text names it."
-    Baltic Sea: "the Russian fleet's voyage round Africa and India runs south of the story's extent, so no route is drawn; the text tells it."
-    Korea: "a zone of the page."
-    Manchuria: "inside the zone of China; the text names it."
-    Sakhalin: "Japan takes its south at Portsmouth; that change is drawn on the next page of Asia, two-camps, by russia-1905."
+    Japan: "outside the map's box (rules.md, The map): told in the text and drawn by nothing."
+    Korea: "outside the map's box (rules.md, The map): told in the text and drawn by nothing."
+    China: "outside the map's box (rules.md, The map): named in the alliance of 1902, told in the text."
+    Manchuria: "outside the map's box (rules.md, The map): told in the text and drawn by nothing."
+    Port Arthur: "outside the map's box (rules.md, The map): Japan's attack of February 1904, told in the text."
+    Mukden: "outside the map's box (rules.md, The map): the battle of 1905 and its losses, told in the text."
+    Tsushima Strait: "outside the map's box (rules.md, The map): the battle of 27 May 1905, told in the text."
+    Sakhalin: "outside the map's box (rules.md, The map): Japan takes its south at Portsmouth, told in the text."
+    Portsmouth (New Hampshire): "outside the map's box (rules.md, The map): the peace is signed there, told in the text."
+    Baltic Sea: "the Russian fleet's voyage round Africa and India runs outside the box, so no route is drawn; the text tells it."
     Egypt: "a zone of the page."
     Morocco: "named in the Entente's bargain; the map design gives morocco-1905 to tangier-and-algeciras alone."
     Newfoundland: "one of the old quarrels the Entente settles, told in a list."
@@ -89,22 +74,25 @@ tangier-and-algeciras:
     Northumberland: "Grey meets Haldane at an election meeting there; the text names it, and no event of the map turns on it."
 
 two-camps:
-  bbox: [-11, 22, 95, 62]
-  zones: [britain-india-1907, france-1881, alsace-lorraine-1871, germany-1871, russia-1905, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, persia-1907, russian-sphere-1907, british-sphere-1907, afghanistan-1907, china-1902]
+  bbox: [-11, 34, 40, 62]
+  zones: [britain-1878, france-1881, alsace-lorraine-1871, germany-1871, russia-1878, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
   markers:
     portsmouth: { name: Portsmouth, what: "HMS Dreadnought launched, 10 February 1906", basis: sourced, why: "Naval Historical Center, HMS Dreadnought (1906-1922): built at Portsmouth Dockyard." }
     london-1907: { name: London, basis: sourced }
+    paris-1907: { name: Paris, basis: sourced }
     st-petersburg-1907: { name: St Petersburg, basis: sourced }
     berlin-1907: { name: Berlin, basis: sourced }
-    isfahan: { name: Isfahan, what: "On the line of Russia's zone, 31 August 1907", basis: sourced, why: "The convention of 1907, Avalon: the line from Kasr-i-Shirin through Isfahan and Yezd." }
-    kerman: { name: Kerman, what: "On the line of Britain's zone, 31 August 1907", basis: sourced, why: "The convention of 1907, Avalon: the line from the Afghan frontier through Birjand and Kerman to Bandar Abbas." }
-    herat: { name: Herat, what: "Russia withdraws its agents from Herat, 1907", basis: sourced, why: "Fay vol. I p. 219." }
+    vienna-1907: { name: Vienna, basis: sourced }
   unmarked:
-    Paris: "France's zone shows the third power of the Entente."
-    Vienna: "Austria-Hungary's zone shows it in the Triple Alliance."
     Rome: "Italy's zone shows it in the Triple Alliance."
-    Qasr-e Shirin: "a station of the line of Russia's zone, which the zone's edge draws."
-    Yazd: "a station of the line of Russia's zone, which the zone's edge draws."
-    Birjand: "a station of the line of Britain's zone, which the zone's edge draws."
-    Bandar Abbas: "the end of the line of Britain's zone, which the zone's edge draws."
-    Tibet: "inside the zone of China, under its suzerainty as the convention says; the text names it."
+    Algeciras: "named for Italy's vote of 1906, told on tangier-and-algeciras; no event of this page's map turns on it."
+    Persia: "outside the map's box (rules.md, The map): its zones of 1907 are told in the text and drawn by nothing."
+    Isfahan: "outside the map's box (rules.md, The map): a station of the line of Russia's zone, told in the text."
+    Kerman: "outside the map's box (rules.md, The map): a station of the line of Britain's zone, told in the text."
+    Qasr-e Shirin: "outside the map's box (rules.md, The map): a station of the line of Russia's zone, told in the text."
+    Yazd: "outside the map's box (rules.md, The map): a station of the line of Russia's zone, told in the text."
+    Birjand: "outside the map's box (rules.md, The map): a station of the line of Britain's zone, told in the text."
+    Bandar Abbas: "outside the map's box (rules.md, The map): the end of the line of Britain's zone, told in the text."
+    Afghanistan: "outside the map's box (rules.md, The map): told in the text and drawn by nothing."
+    Herat: "outside the map's box (rules.md, The map): Russia withdraws its agents, told in the text."
+    Tibet: "outside the map's box (rules.md, The map): told in the text and drawn by nothing."

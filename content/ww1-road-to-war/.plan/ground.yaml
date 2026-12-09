@@ -1,0 +1,1155 @@
+story: ww1-road-to-war
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - bas-rhin
+  - haute-rhin
+  - mesta
+  - moselle
+standing: []
+lines:
+  - 'n': 1
+    kind: sourced
+    claim: '010.5'
+    feature: bas-rhin
+    from: [7.6449, 49.0363]
+    to: [7.6449, 49.0363]
+    points: 232
+    km: 386.6
+  - 'n': 2
+    kind: sourced
+    claim: '010.5'
+    feature: haute-rhin
+    from: [7.582, 48.1214]
+    to: [7.582, 48.1214]
+    points: 162
+    km: 276
+  - 'n': 3
+    kind: sourced
+    claim: '010.6'
+    feature: moselle
+    from: [6.3453, 49.4554]
+    to: [6.3453, 49.4554]
+    points: 308
+    km: 518.7
+  - 'n': 4
+    kind: estimate
+    why: >-
+      the south edge of French Algeria in 1871, at the edge of the Sahara with Laghouat and Biskra inside: the map design keeps Algeria to its coastal
+      provinces, and no claim gives a line
+    from: [-2, 32.6]
+    to: [8.5, 33.4]
+    points: 6
+    km: 987.9
+  - 'n': 5
+    kind: estimate
+    why: 'closes the north of Algeria through Tunisia, the sea and Morocco: the borders of today cut it'
+    from: [8.5, 33.4]
+    to: [-2, 32.6]
+    points: 5
+    km: 1846.4
+  - 'n': 6
+    kind: estimate
+    why: >-
+      the sultanate's border with Algeria from the Mediterranean past Oujda and Figuig to the box's south edge, as later maps draw it: no claim gives Morocco a
+      line, and the map design draws its borders as later maps do
+    from: [-2.2194, 35.0504]
+    to: [-8.1811, 29.0356]
+    points: 147
+    km: 1368.2
+  - 'n': 7
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [-8.1811, 29.0356]
+    to: [-2.2194, 35.0504]
+    points: 3
+    km: 882.7
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the edge of the Spanish zone of 1912 in the north, from south of Larache to the mouth of the Moulouya, left out of the French protectorate (the map
+      design; 030.37 has Spain land at Larache in 1911); no claim gives it a line
+    from: [-6.4, 34.95]
+    to: [-2.2, 35.12]
+    points: 7
+    km: 389.4
+  - 'n': 9
+    kind: estimate
+    why: closes the Spanish zone through the Mediterranean and the Atlantic
+    from: [-2.2, 35.12]
+    to: [-6.4, 34.95]
+    points: 4
+    km: 645.2
+  - 'n': 10
+    kind: estimate
+    why: 'the edge of Eupen and Malmedy, German until 1920 (the map design): Eupen, Malmedy and Sankt Vith inside, Verviers and Spa outside; no claim gives it'
+    from: [5.93, 50.76]
+    to: [6.03, 50.13]
+    points: 6
+    km: 71.1
+  - 'n': 11
+    kind: estimate
+    why: closes Eupen and Malmedy through Germany, whose border of today with Belgium cuts it
+    from: [6.03, 50.13]
+    to: [5.93, 50.76]
+    points: 4
+    km: 139.1
+  - 'n': 12
+    kind: estimate
+    why: the kingdom's border with Germany, the same as today's (the map design); no claim gives it
+    from: [6.8995, 53.3512]
+    to: [5.6251, 51.1965]
+    points: 194
+    km: 605.6
+  - 'n': 13
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [5.6251, 51.1965]
+    to: [6.8995, 53.3512]
+    points: 3
+    km: 273
+  - 'n': 14
+    kind: estimate
+    why: the grand duchy's border of 1839, the same as today's (the map design); no claim gives it
+    from: [5.9779, 49.4455]
+    to: [5.9995, 50.1749]
+    points: 52
+    km: 115.3
+  - 'n': 15
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [5.9995, 50.1749]
+    to: [5.9779, 49.4455]
+    points: 3
+    km: 82.9
+  - 'n': 16
+    kind: estimate
+    why: >-
+      the Danish border of 1864 south round Ribe and along the Kongeå to the coast south of Kolding, Ribe and Kolding Danish, Haderslev and Als German; the map
+      design draws Denmark's south as German, and no claim gives the line
+    from: [8.62, 55.27]
+    to: [9.75, 55.45]
+    points: 7
+    km: 79.7
+  - 'n': 17
+    kind: estimate
+    why: closes North Schleswig through the Little Belt, between Als and Ærø, through Germany and the North Sea south of Mandø
+    from: [9.75, 55.45]
+    to: [8.62, 55.27]
+    points: 8
+    km: 322.9
+  - 'n': 18
+    kind: estimate
+    why: 'Gibraltar, British since 1713, by its outline of today: no claim speaks of it (the map design)'
+    from: [-5.3587, 36.1412]
+    to: [-5.3371, 36.1412]
+    points: 2
+    km: 1.9
+  - 'n': 19
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [-5.3371, 36.1412]
+    to: [-5.3587, 36.1412]
+    points: 3
+    km: 5.1
+  - 'n': 20
+    kind: estimate
+    why: >-
+      Libya's border with Egypt as later maps draw it, as far south as the box goes: 030.54 leaves Tripolitania and Cyrenaica to Italy and gives no line, and
+      Italy held no more than the coast in fact
+    from: [24.8636, 31.989]
+    to: [24.9824, 29.0576]
+    points: 49
+    km: 368.9
+  - 'n': 21
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [24.9824, 29.0576]
+    to: [24.8636, 31.989]
+    points: 3
+    km: 997.9
+  - 'n': 22
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [24.9824, 29.0576]
+    to: [24.8636, 31.989]
+    points: 3
+    km: 854.6
+  - 'n': 23
+    kind: estimate
+    why: >-
+      the Austro-Italian border of 1866 round the south of Trentino, Riva and Rovereto Austrian, Lake Idro, Limone and Primolano Italian, and round Ampezzo,
+      Cortina Austrian: the map design draws the kingdom's border as a reconstruction, and no claim gives it
+    from: [10.45, 46.53]
+    to: [12.45, 46.68]
+    points: 16
+    km: 291.9
+  - 'n': 24
+    kind: estimate
+    why: 'runs north into Austria and back to Pontebba, so the Italian land under the Carnic Alps stays out: it is no border'
+    from: [12.45, 46.68]
+    to: [13.3, 46.52]
+    points: 4
+    km: 106.1
+  - 'n': 25
+    kind: estimate
+    why: >-
+      the Austro-Italian border of 1866 from Pontebba to the sea west of Grado, Tarvisio, Cormons, Cervignano and Grado Austrian, Cividale and Palmanova
+      Italian; no claim gives it
+    from: [13.3, 46.52]
+    to: [13.22, 45.7]
+    points: 8
+    km: 104
+  - 'n': 26
+    kind: estimate
+    why: closes the Austrian side through the Adriatic, Austria and Switzerland
+    from: [13.22, 45.7]
+    to: [10.45, 46.53]
+    points: 7
+    km: 994.8
+  - 'n': 27
+    kind: estimate
+    why: 'Tripoli, taken in October 1911 (030.49) and held by the Italians, shut in on the coast (030.51): no source gives the enclave''s extent (a circle of 15 km)'
+    from: [13.18, 33.0249]
+    to: [13.18, 33.0249]
+    points: 25
+    km: 94
+  - 'n': 28
+    kind: estimate
+    why: 'Homs, taken in October 1911 (030.49), an enclave on the coast (030.51): no source gives its extent (a circle of 10 km)'
+    from: [14.26, 32.7399]
+    to: [14.26, 32.7399]
+    points: 25
+    km: 62.7
+  - 'n': 29
+    kind: estimate
+    why: 'Benghazi, taken in October 1911 (030.49), an enclave on the coast (030.51): no source gives its extent (a circle of 12 km)'
+    from: [20.07, 32.2279]
+    to: [20.07, 32.2279]
+    points: 25
+    km: 75.2
+  - 'n': 30
+    kind: estimate
+    why: 'Derna, taken in October 1911 (030.49), an enclave on the coast (030.51): no source gives its extent (a circle of 10 km)'
+    from: [22.64, 32.8599]
+    to: [22.64, 32.8599]
+    points: 25
+    km: 62.7
+  - 'n': 31
+    kind: estimate
+    why: 'Tobruk, taken in October 1911 (030.49), an enclave on the coast (030.51): no source gives its extent (a circle of 10 km)'
+    from: [23.96, 32.1699]
+    to: [23.96, 32.1699]
+    points: 25
+    km: 62.7
+  - 'n': 32
+    kind: estimate
+    why: >-
+      the border of Prussia with Russia, 1815 to 1914: Memel, Tilsit, Lyck, Soldau, Thorn and Ostrowo Prussian, Tauroggen, Suwałki, Mława, Kalisz and
+      Częstochowa Russian, down the Drwęca and the Prosna to the corner of the three empires at Myslowitz; the map design draws the German border as a
+      reconstruction, and no claim gives it
+    from: [21.07, 55.87]
+    to: [19.17, 50.24]
+    points: 46
+    km: 934.6
+  - 'n': 33
+    kind: estimate
+    why: >-
+      the border of Prussian with Austrian Silesia, down the Przemsza and the Vistula and across to the Oder at Oderberg, Pless Prussian, Auschwitz and Bielitz
+      Austrian; no claim gives it
+    from: [19.17, 50.24]
+    to: [18.33, 49.92]
+    points: 6
+    km: 86.7
+  - 'n': 34
+    kind: estimate
+    why: >-
+      the border of Russia with Galicia and Bukovina, 1846 to 1914: north of Cracow, down the Vistula to the San, along the Tanew to the Bug by Sokal, past
+      Brody to the Zbruch, and down it to the Dniester and across to the Prut, Sandomierz, Tomaszów, Radziwiłłów and Chotin Russian, Cracow, Sokal, Brody and
+      Czernowitz Austrian; the map design draws the empires' borders as a reconstruction, and no claim gives it
+    from: [19.17, 50.24]
+    to: [26.27, 48.24]
+    points: 31
+    km: 721
+  - 'n': 35
+    kind: estimate
+    why: >-
+      the border of Bukovina and Transylvania with Moldavia and Wallachia, on the crest of the Carpathians to the Danube at Orsova: Suceava, Câmpulung, Borsec,
+      Brețcu, Brașov, Petroșani and Orsova Austro-Hungarian, Herța, Fălticeni, Bicaz, Sinaia and Târgu Jiu Romanian; no claim gives it
+    from: [26.27, 48.24]
+    to: [22.47, 44.68]
+    points: 30
+    km: 714.3
+  - 'n': 36
+    kind: estimate
+    why: 'closes the Prussian side through Moravia, Saxony and the Baltic: the borders of today cut it'
+    from: [18.33, 49.92]
+    to: [21.07, 55.87]
+    points: 7
+    km: 1374.9
+  - 'n': 37
+    kind: estimate
+    why: 'closes the Austro-Hungarian side through Serbia, Hungary and Moravia: the borders of today cut it'
+    from: [22.47, 44.68]
+    to: [18.33, 49.92]
+    points: 6
+    km: 932.7
+  - 'n': 38
+    kind: estimate
+    why: >-
+      the edge of southern Bessarabia, Moldavian from 1856 and Russian again in 1878 (010.18): from the Prut by Cahul to the sea below Akkerman, Bolgrad and
+      Ismail inside; no source gives the line
+    from: [28.17, 46.47]
+    to: [29.75, 45.75]
+    points: 7
+    km: 152.4
+  - 'n': 39
+    kind: estimate
+    why: 'closes southern Bessarabia through the Black Sea and the Danube delta: the borders of today cut it'
+    from: [29.75, 45.75]
+    to: [28.17, 46.47]
+    points: 5
+    km: 350
+  - 'n': 40
+    kind: estimate
+    why: >-
+      the Russo-Ottoman border of 1878, round the Batum, Artvin, Ardahan and Kars districts that Russia gained (010.18), Hopa and Erzurum Ottoman, Olti,
+      Sarıkamış and Kağızman Russian; no source gives the line
+    from: [41.55, 41.52]
+    to: [43.45, 39.95]
+    points: 10
+    km: 277.8
+  - 'n': 41
+    kind: estimate
+    why: the border of the Surmali district round Iğdır, Russian since 1828, with the Ottoman Bayazit to Mount Ararat and Persia; no claim gives it
+    from: [43.45, 39.95]
+    to: [44.8, 39.64]
+    points: 6
+    km: 124.2
+  - 'n': 42
+    kind: estimate
+    why: 'closes the Russian side through Persia, Armenia, Georgia and the Black Sea: the borders of today cut it'
+    from: [44.8, 39.64]
+    to: [41.55, 41.52]
+    points: 5
+    km: 558.7
+  - 'n': 43
+    kind: estimate
+    why: 'runs from the Aras down to the corner of Kars and Bayazit: the Surmali district''s edge before 1878, a reconstruction'
+    from: [43.38, 40.12]
+    to: [43.45, 39.95]
+    points: 2
+    km: 19.8
+  - 'n': 44
+    kind: estimate
+    why: closes the Surmali district through Persia and Armenia
+    from: [44.8, 39.64]
+    to: [43.38, 40.12]
+    points: 5
+    km: 250.3
+  - 'n': 45
+    kind: estimate
+    why: >-
+      the edge of Ajaria round Batum, Ottoman until 1878 (010.18 gives the land between the seas to Russia), at the Choloki and over the Goderdzi pass; no
+      source gives the line
+    from: [41.75, 41.9]
+    to: [42.58, 41.52]
+    points: 5
+    km: 85.2
+  - 'n': 46
+    kind: estimate
+    why: closes Ajaria through Turkey and the Black Sea
+    from: [42.58, 41.52]
+    to: [41.75, 41.9]
+    points: 5
+    km: 230.6
+  - 'n': 47
+    kind: estimate
+    why: >-
+      the Sava and the Danube from the mouth of the Drina to Bazias, Serbia's border with Hungary: Šabac, Belgrade and Smederevo Serbian, Zemun and Pančevo
+      Hungarian; no claim gives it
+    from: [19.33, 44.92]
+    to: [21.38, 44.81]
+    points: 12
+    km: 188.8
+  - 'n': 48
+    kind: estimate
+    why: closes the Hungarian side through Romania, Hungary and Croatia
+    from: [21.38, 44.81]
+    to: [19.33, 44.92]
+    points: 6
+    km: 511.1
+  - 'n': 49
+    kind: estimate
+    why: >-
+      Serbia's border of 1878 with the Sanjak of Novi Pazar and the vilayet of Kosovo, which stayed Ottoman (010.17, 010.18): Ivanjica, Raška, Kuršumlija and
+      Vranje Serbian, Nova Varoš, Sjenica, Novi Pazar, Podujevo, Preševo and Kriva Palanka Ottoman; no source read gives the line
+    from: [19.5, 43.8]
+    to: [22.36, 42.32]
+    points: 12
+    km: 295.2
+  - 'n': 50
+    kind: estimate
+    why: 'closes Serbia through Romania and Bulgaria: the borders of today cut it'
+    from: [21.38, 44.81]
+    to: [22.36, 42.32]
+    points: 5
+    km: 399.4
+  - 'n': 51
+    kind: estimate
+    why: closes Serbia through Bosnia to the mouth of the Drina
+    from: [19.5, 43.8]
+    to: [19.33, 44.92]
+    points: 3
+    km: 150.3
+  - 'n': 52
+    kind: estimate
+    why: the Serbo-Bulgarian border of 1878 west of Tsaribrod, which was Bulgarian until 1919; no claim gives it
+    from: [22.75, 43.2]
+    to: [22.8, 42.88]
+    points: 5
+    km: 54.1
+  - 'n': 53
+    kind: estimate
+    why: the Serbo-Bulgarian border of 1878 west of Bosilegrad, which was Bulgarian until 1919; no claim gives it
+    from: [22.55, 42.62]
+    to: [22.4, 42.32]
+    points: 4
+    km: 41.4
+  - 'n': 54
+    kind: estimate
+    why: closes Tsaribrod through Bulgaria
+    from: [22.8, 42.88]
+    to: [22.75, 43.2]
+    points: 4
+    km: 75.3
+  - 'n': 55
+    kind: estimate
+    why: closes Bosilegrad through Bulgaria
+    from: [22.4, 42.32]
+    to: [22.55, 42.62]
+    points: 4
+    km: 92.6
+  - 'n': 56
+    kind: estimate
+    why: >-
+      the border of Austrian Dalmatia with Montenegro, the Bocche di Cattaro, Budva and Spizza Austrian, Cetinje, Njeguši and Antivari Montenegrin: the map
+      design draws Austria-Hungary as a reconstruction, and no claim gives it
+    from: [18.5, 42.57]
+    to: [19, 42.05]
+    points: 9
+    km: 80.7
+  - 'n': 57
+    kind: estimate
+    why: closes the Austrian coast through the Adriatic
+    from: [19, 42.05]
+    to: [18.5, 42.57]
+    points: 4
+    km: 114.2
+  - 'n': 58
+    kind: estimate
+    why: >-
+      Montenegro's border of 1878 with the Sanjak and Kosovo, down the Tara and past Andrijevica, Žabljak, Kolašin and Andrijevica Montenegrin, Pljevlja, Bijelo
+      Polje, Berane, Plav and Gusinje Ottoman (010.17 makes Montenegro a state; no source read gives the line)
+    from: [18.84, 43.35]
+    to: [19.7, 42.5]
+    points: 8
+    km: 135.3
+  - 'n': 59
+    kind: estimate
+    why: closes Montenegro through Albania, the Adriatic and Herzegovina
+    from: [19.7, 42.5]
+    to: [18.84, 43.35]
+    points: 7
+    km: 366.8
+  - 'n': 60
+    kind: estimate
+    why: >-
+      the Serbo-Montenegrin line of 1913 in the Metohija: Ipek and Djakova went to the Serb states (040.28), Istok and Dečani with them, Klina, Orahovac and
+      Prizren Serbian; drawn along the east edge of the four districts of today, since no source gives it
+    from: [20.4, 42.84]
+    to: [20.4, 42.24]
+    points: 11
+    km: 112
+  - 'n': 61
+    kind: estimate
+    why: closes the Montenegrin Metohija through Albania and Montenegro
+    from: [20.4, 42.24]
+    to: [20.4, 42.84]
+    points: 5
+    km: 166.9
+  - 'n': 62
+    kind: estimate
+    why: >-
+      the districts of Peć and Đakovica of today, Montenegrin in 1913: 040.28 leaves Ipek and Djakova out of Albania, and no source read says that Montenegro
+      took them
+    from: [20.0248, 42.7234]
+    to: [20.0248, 42.7234]
+    points: 95
+    km: 243.3
+  - 'n': 63
+    kind: sourced
+    claim: '040.40'
+    from: [26.55, 44.07]
+    to: [28.12, 43.37]
+    points: 2
+    km: 148.2
+  - 'n': 64
+    kind: estimate
+    why: closes southern Dobruja through the Black Sea and Romania
+    from: [28.12, 43.37]
+    to: [26.55, 44.07]
+    points: 5
+    km: 358.9
+  - 'n': 65
+    kind: estimate
+    why: >-
+      the principality's border of 1878 with Ottoman Macedonia, Kyustendil, Dupnitsa and the Rila monastery Bulgarian, Kriva Palanka and Gorna Dzhumaya Ottoman
+      (010.16 hands Macedonia back; no source gives the line)
+    from: [22.36, 42.32]
+    to: [23.65, 42.15]
+    points: 6
+    km: 114.7
+  - 'n': 66
+    kind: estimate
+    why: >-
+      the border of the principality and Eastern Rumelia (010.16), from Rila to the crest of the Balkan range and along it to Cape Emine, Sofia, Pirdop and
+      Tarnovo Bulgarian, Pazardzhik, Karlovo, Kazanlak, Sliven and Aytos Rumelian; no source gives the line
+    from: [23.65, 42.15]
+    to: [27.9, 42.71]
+    points: 14
+    km: 380.3
+  - 'n': 67
+    kind: estimate
+    why: >-
+      the border of Eastern Rumelia with the Ottoman lands, through the Rhodope and the Strandzha, Batak, Asenovgrad, Haskovo, Harmanli and Sozopol Rumelian,
+      Chepelare, Kardzhali, Adrianople and Malko Tarnovo Ottoman (010.16; no source gives the line)
+    from: [23.65, 42.15]
+    to: [27.78, 42.3]
+    points: 15
+    km: 371.2
+  - 'n': 68
+    kind: estimate
+    why: closes Eastern Rumelia through the Black Sea from Cape Emine to the mouth of the Ropotamo
+    from: [27.9, 42.71]
+    to: [27.78, 42.3]
+    points: 3
+    km: 74.9
+  - 'n': 69
+    kind: estimate
+    why: closes the land south of the principality through the Black Sea, Thrace and Macedonia
+    from: [27.9, 42.71]
+    to: [22.36, 42.32]
+    points: 6
+    km: 1137
+  - 'n': 70
+    kind: estimate
+    why: >-
+      the Serbo-Bulgarian line of 1913 round the Strumica salient, which Bulgaria kept beyond the Doiran–Štip–Kočani line (040.39;
+      Treaty_of_Bucharest_(1913).wiki: "the upper valley of the Strumica remained in the possession of Bulgaria"): drawn round the four districts of today,
+      Strumica, Vasilevo, Bosilovo and Novo Selo, since no source gives it
+    from: [22.47, 41.3]
+    to: [22.96, 41.5]
+    points: 7
+    km: 72
+  - 'n': 71
+    kind: estimate
+    why: closes the Strumica salient through Bulgaria and Greece
+    from: [22.96, 41.5]
+    to: [22.47, 41.3]
+    points: 5
+    km: 147.9
+  - 'n': 72
+    kind: sourced
+    claim: '040.39'
+    feature: mesta
+    from: [23.8755, 41.5278]
+    to: [24.7865, 40.866]
+    points: 35
+    km: 126.6
+  - 'n': 73
+    kind: estimate
+    why: >-
+      the Aegean coast from the Mesta past Dedeagatch to Enos, north of Samothrace, and on into Turkey: the coast and the Maritsa, Turkey's border of today, cut
+      it
+    from: [24.7865, 40.866]
+    to: [26.7, 41.8]
+    points: 6
+    km: 269.6
+  - 'n': 74
+    kind: estimate
+    why: closes Western Thrace through Bulgaria
+    from: [26.7, 41.8]
+    to: [23.87, 41.52]
+    points: 3
+    km: 279
+  - 'n': 75
+    kind: estimate
+    why: >-
+      the Greek border of 1832 to 1881, from the Gulf of Arta along the Othrys to the Gulf of Volos, Lamia Greek, Arta, Larissa and Volos Ottoman: the map
+      design draws Greece before 1881 as a reconstruction, and no claim gives it
+    from: [21.12, 38.98]
+    to: [22.85, 39]
+    points: 6
+    km: 151.9
+  - 'n': 76
+    kind: estimate
+    why: >-
+      closes old Greece through the Trikeri strait, round Skiathos and the Sporades, the Aegean, the Ionian Sea and the strait of Preveza, Corfu and Paxoi
+      inside; the islands of the north and east Aegean, Crete and the Dodecanese are taken out by their coasts
+    from: [22.85, 39]
+    to: [21.12, 38.98]
+    points: 17
+    km: 2433.1
+  - 'n': 77
+    kind: estimate
+    why: >-
+      the Greek border of 1881 to 1912 with Epirus and Macedonia, up the Arachthos, past the Meluna pass and along the Olympus range to the sea north of Tempe,
+      Arta, Trikala and Larissa Greek, Preveza, Janina, Metsovo and Elassona Ottoman: the map design draws it as a reconstruction, and no claim gives it
+    from: [20.95, 39.04]
+    to: [22.68, 39.92]
+    points: 12
+    km: 210.3
+  - 'n': 78
+    kind: estimate
+    why: closes Thessaly through the Aegean east of Pelion to the Gulf of Volos
+    from: [22.68, 39.92]
+    to: [22.85, 39]
+    points: 5
+    km: 176.4
+  - 'n': 79
+    kind: estimate
+    why: crosses the water of the Gulf of Arta
+    from: [21.12, 38.98]
+    to: [20.95, 39.04]
+    points: 2
+    km: 16.1
+  - 'n': 80
+    kind: estimate
+    why: >-
+      the edge of Bosnia and Herzegovina with the Sanjak of Novi Pazar, which stayed Ottoman (010.18): drawn as today's border with Montenegro and Serbia, which
+      follows the old line
+    from: [19.46, 43.7617]
+    to: [18.6392, 43.0204]
+    points: 62
+    km: 189.9
+  - 'n': 81
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [18.6392, 43.0204]
+    to: [19.46, 43.7617]
+    points: 3
+    km: 240.5
+  - 'n': 82
+    kind: estimate
+    why: 'the edge of the Ottoman Hejaz inland as far south as the box goes, the Nejd outside: the map design names the Arab provinces, and no claim gives a line'
+    from: [37.5, 30.5]
+    to: [38.1, 28.85]
+    points: 2
+    km: 192.4
+  - 'n': 83
+    kind: estimate
+    why: closes the northern Hejaz below the box's edge, through the Red Sea and Sinai
+    from: [38.1, 28.85]
+    to: [37.5, 30.5]
+    points: 4
+    km: 779.8
+  - 'n': 84
+    kind: estimate
+    why: >-
+      a box round the Balkans, the Aegean and Crete, east of Italy and north of Libya: every neighbour of the Ottomans is taken out of it, and the coast cuts
+      it, so none of its edge is a border
+    from: [14, 45.4]
+    to: [14, 45.4]
+    points: 11
+    km: 4730.1
+  - 'n': 85
+    kind: estimate
+    why: 'the Chataldzha lines from Büyükçekmece to the Black Sea by Lake Terkos, behind which the Ottomans held (040.13, 040.17): no source gives their course'
+    from: [28.55, 41]
+    to: [28.6, 41.36]
+    points: 4
+    km: 40.4
+  - 'n': 86
+    kind: estimate
+    why: closes the land behind the lines through the Black Sea, the Bosphorus and the Marmara
+    from: [28.6, 41.36]
+    to: [28.55, 41]
+    points: 5
+    km: 233.1
+  - 'n': 87
+    kind: estimate
+    why: 'the neck of the Gallipoli peninsula at Bulair, which the Ottomans held: no source gives a line, and the peninsula is drawn whole'
+    from: [26.68, 40.5]
+    to: [26.84, 40.6]
+    points: 3
+    km: 17.5
+  - 'n': 88
+    kind: estimate
+    why: closes the Gallipoli peninsula through the Marmara, the Dardanelles and the Aegean
+    from: [26.84, 40.6]
+    to: [26.68, 40.5]
+    points: 5
+    km: 254.8
+  - 'n': 89
+    kind: estimate
+    why: 'the ground round Adrianople, besieged and holding until March 1913 (040.15, 040.26): a circle, since no source gives the lines (a circle of 15 km)'
+    from: [26.56, 41.8149]
+    to: [26.56, 41.8149]
+    points: 25
+    km: 94
+  - 'n': 90
+    kind: estimate
+    why: 'the ground round Janina, besieged and holding until March 1913 (040.15, 040.25): a circle, since no source gives the lines (a circle of 15 km)'
+    from: [20.85, 39.8049]
+    to: [20.85, 39.8049]
+    points: 25
+    km: 94
+  - 'n': 91
+    kind: estimate
+    why: 'the ground round Scutari, besieged and holding at the armistice (040.15, 040.28): a circle, since no source gives the lines (a circle of 12 km)'
+    from: [19.51, 42.1779]
+    to: [19.51, 42.1779]
+    points: 25
+    km: 75.2
+  - 'n': 92
+    kind: estimate
+    why: >-
+      central Albania round Valona and Berat, which no allied army reached by the armistice (the map design, after 040.13 to 040.19): Durazzo, Elbasan and Korçë
+      left to the allies; no source gives a line, or says which army held each town
+    from: [19.42, 41.05]
+    to: [19.4, 40.05]
+    points: 7
+    km: 220.5
+  - 'n': 93
+    kind: estimate
+    why: closes central Albania through the Adriatic
+    from: [19.4, 40.05]
+    to: [19.42, 41.05]
+    points: 4
+    km: 154.6
+  - 'n': 94
+    kind: sourced
+    claim: '040.29'
+    from: [26.08, 40.72]
+    to: [28.08, 41.62]
+    points: 2
+    km: 195
+  - 'n': 95
+    kind: estimate
+    why: closes the land east of the Enos–Midia line through the Black Sea, the Bosphorus, the Marmara and the Aegean
+    from: [28.08, 41.62]
+    to: [26.08, 40.72]
+    points: 8
+    km: 759.3
+  - 'n': 96
+    kind: estimate
+    why: >-
+      Albania's border with Montenegro, Serbia and Greece as the commissions of 1913 fixed it, Scutari inside (040.28), Dibra and Djakova outside (040.28,
+      040.47): drawn as today's, as later maps do
+    from: [19.6004, 42.5713]
+    to: [20.6624, 41.0583]
+    points: 75
+    km: 273.4
+  - 'n': 97
+    kind: estimate
+    why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
+    from: [20.6624, 41.0583]
+    to: [19.6004, 42.5713]
+    points: 3
+    km: 233.8
+  - 'n': 98
+    kind: estimate
+    why: >-
+      the Maritsa from Enos up past Adrianople, Turkey's border of today, as later maps draw it: 040.42 gives Adrianople back to the Ottomans and 040.41 the
+      coast to Bulgaria, but no source read names the river as the border
+    from: [26.044, 40.7385]
+    to: [26.3619, 41.7145]
+    points: 80
+    km: 173.8
+  - 'n': 99
+    kind: estimate
+    why: round beyond Adrianople to the Black Sea (040.42), drawn north of the line so that Turkey's border of today, as later maps draw it, cuts it
+    from: [26.3619, 41.7145]
+    to: [28.05, 42.1]
+    points: 5
+    km: 165.7
+  - 'n': 100
+    kind: estimate
+    why: closes eastern Thrace through the Black Sea, the Bosphorus, the Marmara and the Aegean
+    from: [28.05, 42.1]
+    to: [26.04, 40.74]
+    points: 8
+    km: 764
+zones:
+  germany-1871:
+    lines: [1, 2, 3, 10, 11, 16, 17, 32, 33, 36]
+    edge_km: 8459
+    sourced_km: 373
+    estimated_km: 1222
+    other_km: 6864
+    inside: {berlin: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, kattowitz: ok, haderslev: ok, eupen: ok, malmedy: ok, thorn: ok}
+    outside: {strasbourg: ok, metz: ok, warsaw: ok, cracow: ok, kalisz: ok, sosnowiec: ok, kolding: ok, ribe: ok}
+  alsace-lorraine-1871:
+    lines: [1, 2, 3]
+    edge_km: 787
+    sourced_km: 789
+    estimated_km: 0
+    other_km: 0
+    inside: {strasbourg: ok, metz: ok, colmar: ok, mulhouse: ok, thionville: ok}
+    outside: {belfort: ok, nancy: ok}
+  france-1871:
+    lines: [1, 2, 3, 4, 5]
+    edge_km: 9851
+    sourced_km: 321
+    estimated_km: 829
+    other_km: 8701
+    inside: {paris: ok, belfort: ok, nancy: ok, algiers: ok, oran: ok, corte: ok}
+    outside: {metz: ok, strasbourg: ok, tunis: ok}
+  france-1881:
+    lines: [1, 2, 3]
+    edge_km: 13380
+    sourced_km: 321
+    estimated_km: 0
+    other_km: 13059
+    inside: {paris: ok, belfort: ok, algiers: ok, tunis: ok}
+    outside: {metz: ok, strasbourg: ok, fez: ok}
+  france-1912:
+    lines: [1, 2, 3, 8]
+    cut_by: [6, 7, 9]
+    edge_km: 13476
+    sourced_km: 321
+    estimated_km: 373
+    other_km: 12782
+    inside: {paris: ok, algiers: ok, tunis: ok, fez: ok, agadir: ok, marrakesh: ok}
+    outside: {metz: ok, strasbourg: ok, tetuan: ok, larache: ok}
+  britain-1871:
+    lines: [18, 19]
+    edge_km: 15664
+    sourced_km: 0
+    estimated_km: 7
+    other_km: 15657
+    inside: {london: ok, dublin: ok, valletta: ok, gibraltar: ok}
+    outside: {nicosia: ok, paris: ok}
+  britain-1878:
+    lines: [18, 19]
+    edge_km: 16286
+    sourced_km: 0
+    estimated_km: 7
+    other_km: 16279
+    inside: {london: ok, dublin: ok, valletta: ok, gibraltar: ok, nicosia: ok}
+    outside: {paris: ok, cairo: ok}
+  egypt-1882:
+    lines: [20, 22]
+    edge_km: 3587
+    sourced_km: 0
+    estimated_km: 319
+    other_km: 3268
+    inside: {cairo: ok, alexandria: ok}
+    outside: {benghazi: ok, gaza: ok}
+  austria-hungary-1867:
+    lines: [23, 24, 25, 26, 33, 34, 35, 37, 47, 48, 56, 57]
+    edge_km: 8329
+    sourced_km: 0
+    estimated_km: 2237
+    other_km: 6092
+    inside: {vienna: ok, budapest: ok, prague: ok, cracow: ok, lemberg: ok, czernowitz: ok, trieste: ok, trento: ok, bolzano: ok, riva: ok, cortina: ok, tarvisio: ok, gorizia: ok, zagreb: ok, kotor: ok, budva: ok, brasov: ok, timisoara: ok, novisad: ok, cluj: ok, suceava: ok}
+    outside: {sarajevo: ok, venice: ok, udine: ok, belgrade: ok, warsaw: ok, bucharest: ok, iasi: ok, cetinje: ok, kattowitz: ok, sosnowiec: ok}
+  bosnia-occupied-1878:
+    lines: [80, 81]
+    edge_km: 1316
+    sourced_km: 0
+    estimated_km: 194
+    other_km: 1122
+    inside: {sarajevo: ok, mostar: ok}
+    outside: {novipazar: ok, pljevlja: ok, belgrade: ok}
+  austria-hungary-1908:
+    lines: [23, 24, 25, 26, 33, 34, 35, 37, 47, 48, 56, 57, 80, 81]
+    edge_km: 8035
+    sourced_km: 0
+    estimated_km: 2425
+    other_km: 5610
+    inside: {vienna: ok, budapest: ok, cracow: ok, lemberg: ok, trieste: ok, trento: ok, sarajevo: ok, mostar: ok, kotor: ok}
+    outside: {novipazar: ok, pljevlja: ok, belgrade: ok, venice: ok, cetinje: ok}
+  russia-1871:
+    lines: [32, 34, 35, 36, 38, 39, 41, 43, 44, 45]
+    cut_by: [33, 37, 46]
+    edge_km: 16798
+    sourced_km: 0
+    estimated_km: 2109
+    other_km: 14689
+    inside: {stpetersburg: ok, moscow: ok, warsaw: ok, helsinki: ok, tiflis: ok, kishinev: ok, vilna: ok, igdir: ok}
+    outside: {batum: ok, kars: ok, izmail: ok, konigsberg: ok, memel: ok, lemberg: ok, cracow: ok, iasi: ok}
+  russia-1878:
+    lines: [32, 34, 35, 36, 40, 41, 42]
+    cut_by: [33, 37]
+    edge_km: 17039
+    sourced_km: 0
+    estimated_km: 2067
+    other_km: 14972
+    inside: {stpetersburg: ok, warsaw: ok, tiflis: ok, kishinev: ok, igdir: ok, batum: ok, kars: ok, ardahan: ok, izmail: ok}
+    outside: {erzurum: ok, hopa: ok, konigsberg: ok, lemberg: ok, iasi: ok}
+  italy-1871:
+    lines: [23, 24, 25, 26]
+    edge_km: 7411
+    sourced_km: 0
+    estimated_km: 371
+    other_km: 7040
+    inside: {rome: ok, venice: ok, udine: ok, palermo: ok}
+    outside: {trento: ok, trieste: ok, gorizia: ok, bolzano: ok, riva: ok, cortina: ok, tarvisio: ok}
+  italy-1911:
+    lines: [23, 24, 25, 26, 27, 28, 29, 30, 31]
+    edge_km: 8600
+    sourced_km: 0
+    estimated_km: 728
+    other_km: 7872
+    inside: {rome: ok, venice: ok, tripoli: ok, benghazi: ok, homs: ok, derna: ok, tobruk: ok, rhodes: ok, chalki: ok}
+    outside: {trento: ok, trieste: ok, bodrum: ok}
+  italy-1912:
+    lines: [20, 23, 24, 25, 26]
+    cut_by: [21]
+    edge_km: 12431
+    sourced_km: 0
+    estimated_km: 740
+    other_km: 11691
+    inside: {rome: ok, venice: ok, tripoli: ok, benghazi: ok, rhodes: ok, chalki: ok}
+    outside: {trento: ok, trieste: ok, bodrum: ok, cairo: ok, tunis: ok}
+  ottoman-1878:
+    lines: [20, 35, 40, 41, 48, 49, 50, 51, 58, 59, 65, 67, 69, 75, 76, 80, 81, 82, 83]
+    cut_by: [21, 23, 24, 25, 26, 32, 33, 34, 36, 37, 42, 47, 52, 53, 54, 55, 56, 57, 66, 68, 84]
+    edge_km: 20809
+    sourced_km: 0
+    estimated_km: 2219
+    other_km: 18590
+    inside: {constantinople: ok, salonika: ok, adrianople: ok, skopje: ok, janina: ok, larissa: ok, novipazar: ok, pljevlja: ok, pristina: ok, scutari: ok, baghdad: ok, damascus: ok, tripoli: ok, gaza: ok, heraklion: ok, mytilene: ok, rhodes: ok, kardzhali: ok}
+    outside: {nicosia: ok, sofia: ok, plovdiv: ok, sarajevo: ok, kars: ok, batum: ok, athens: ok, cairo: ok, tunis: ok, belgrade: ok, nis: ok, bucharest: ok, cetinje: ok, kotor: ok}
+  ottoman-1881:
+    lines: [20, 35, 40, 41, 48, 49, 50, 51, 58, 59, 65, 67, 69, 76, 77, 78, 79, 80, 81, 82, 83]
+    cut_by: [21, 23, 24, 25, 26, 32, 33, 34, 36, 37, 42, 47, 52, 53, 54, 55, 56, 57, 66, 68, 75, 84]
+    edge_km: 20610
+    sourced_km: 0
+    estimated_km: 2286
+    other_km: 18324
+    inside: {constantinople: ok, salonika: ok, janina: ok, preveza: ok, elassona: ok, metsovo: ok, tripoli: ok, heraklion: ok, rhodes: ok}
+    outside: {larissa: ok, arta: ok, trikala: ok, nicosia: ok, sofia: ok, plovdiv: ok, kars: ok}
+  ottoman-1912:
+    lines: [35, 40, 41, 48, 49, 50, 51, 58, 59, 65, 67, 69, 76, 77, 78, 79, 80, 81, 82, 83]
+    cut_by: [20, 21, 23, 24, 25, 26, 32, 33, 34, 36, 37, 42, 47, 52, 53, 54, 55, 56, 57, 66, 68, 75, 84]
+    edge_km: 15590
+    sourced_km: 0
+    estimated_km: 1917
+    other_km: 13673
+    inside: {constantinople: ok, salonika: ok, skopje: ok, janina: ok, heraklion: ok, mytilene: ok, baghdad: ok}
+    outside: {tripoli: ok, benghazi: ok, rhodes: ok, chalki: ok, larissa: ok, plovdiv: ok}
+  ottoman-1912-armistice:
+    lines: [40, 41, 59, 69, 76, 82, 83, 85, 86, 87, 88, 89, 90, 91, 92]
+    cut_by: [20, 21, 23, 24, 25, 26, 32, 33, 34, 35, 36, 37, 42, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 65, 66, 67, 68, 75, 77, 78, 79, 80, 81, 84, 93]
+    edge_km: 11408
+    sourced_km: 0
+    estimated_km: 1116
+    other_km: 10292
+    inside: {constantinople: ok, adrianople: ok, janina: ok, scutari: ok, gallipoli: ok, valona: ok, heraklion: ok, baghdad: ok}
+    outside: {salonika: ok, skopje: ok, kirkkilisse: ok, luleburgas: ok, durazzo: ok, catalca: ok, korce: ok, mytilene: ok}
+  ottoman-1913-london:
+    lines: [40, 41, 69, 76, 82, 83, 94, 95]
+    cut_by: [20, 21, 23, 24, 25, 26, 32, 33, 34, 35, 36, 37, 42, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 65, 66, 67, 68, 75, 77, 78, 79, 80, 81, 84]
+    edge_km: 10493
+    sourced_km: 195
+    estimated_km: 564
+    other_km: 9734
+    inside: {constantinople: ok, gallipoli: ok, baghdad: ok}
+    outside: {adrianople: ok, kirkkilisse: ok, salonika: ok, heraklion: ok}
+  ottoman-1913:
+    lines: [40, 41, 67, 69, 76, 82, 83, 98, 99, 100]
+    cut_by: [20, 21, 23, 24, 25, 26, 32, 33, 34, 35, 36, 37, 42, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 65, 66, 68, 75, 77, 78, 79, 80, 81, 84]
+    edge_km: 10717
+    sourced_km: 0
+    estimated_km: 755
+    other_km: 9962
+    inside: {constantinople: ok, adrianople: ok, kirkkilisse: ok, luleburgas: ok, corlu: ok, gallipoli: ok}
+    outside: {dedeagatch: ok, salonika: ok, kavala: ok, heraklion: ok}
+  eastern-rumelia-1878:
+    lines: [66, 67]
+    cut_by: [68]
+    edge_km: 876
+    sourced_km: 0
+    estimated_km: 738
+    other_km: 138
+    inside: {plovdiv: ok, starazagora: ok, burgas: ok, sliven: ok}
+    outside: {sofia: ok, kardzhali: ok, adrianople: ok, tarnovo: ok, malkotarnovo: ok}
+  bulgaria-1878:
+    lines: [52, 53, 54, 65, 66]
+    cut_by: [55, 69]
+    edge_km: 1554
+    sourced_km: 0
+    estimated_km: 587
+    other_km: 967
+    inside: {sofia: ok, tarnovo: ok, varna: ok, vidin: ok, ruse: ok, tsaribrod: ok, bosilegrad: ok, kyustendil: ok, silistra: ok}
+    outside: {plovdiv: ok, burgas: ok, constanta: ok, nis: ok, blagoevgrad: ok, pirot: ok}
+  bulgaria-1885:
+    lines: [52, 53, 54, 65, 66, 67]
+    cut_by: [55, 68, 69]
+    edge_km: 1671
+    sourced_km: 0
+    estimated_km: 566
+    other_km: 1105
+    inside: {sofia: ok, plovdiv: ok, burgas: ok, varna: ok, tsaribrod: ok, silistra: ok}
+    outside: {kardzhali: ok, blagoevgrad: ok, malkotarnovo: ok, adrianople: ok, constanta: ok}
+  bulgaria-1913:
+    lines: [52, 53, 54, 63, 64, 70, 71, 72, 73, 74]
+    cut_by: [55]
+    edge_km: 2198
+    sourced_km: 259
+    estimated_km: 218
+    other_km: 1721
+    inside: {sofia: ok, plovdiv: ok, dedeagatch: ok, xanthi: ok, strumica: ok, kardzhali: ok, blagoevgrad: ok, malkotarnovo: ok, tsaribrod: ok}
+    outside: {silistra: ok, balchik: ok, dobrich: ok, tutrakan: ok, kavala: ok, adrianople: ok, stip: ok, kocani: ok}
+  serbia-1878:
+    lines: [47, 49, 50, 51, 52, 53, 54]
+    cut_by: [55]
+    edge_km: 1220
+    sourced_km: 0
+    estimated_km: 623
+    other_km: 597
+    inside: {belgrade: ok, nis: ok, kragujevac: ok, vranje: ok, pirot: ok, kursumlija: ok}
+    outside: {novisad: ok, novipazar: ok, pristina: ok, skopje: ok, tsaribrod: ok, bosilegrad: ok, sarajevo: ok}
+  serbia-1913:
+    lines: [47, 48, 52, 53, 54, 60, 61, 62, 70, 71]
+    cut_by: [55]
+    edge_km: 1988
+    sourced_km: 0
+    estimated_km: 575
+    other_km: 1413
+    inside: {belgrade: ok, nis: ok, skopje: ok, novipazar: ok, pristina: ok, prizren: ok, bitola: ok, ohrid: ok, stip: ok, kocani: ok, debar: ok}
+    outside: {strumica: ok, pec: ok, djakova: ok, pljevlja: ok, novisad: ok, scutari: ok, tsaribrod: ok}
+  montenegro-1878:
+    lines: [56, 57, 58, 59]
+    edge_km: 462
+    sourced_km: 0
+    estimated_km: 208
+    other_km: 254
+    inside: {cetinje: ok, podgorica: ok, niksic: ok, antivari: ok}
+    outside: {kotor: ok, budva: ok, pljevlja: ok, bijelopolje: ok, scutari: ok, plav: ok}
+  montenegro-1913:
+    lines: [56, 57, 60, 61, 62]
+    edge_km: 785
+    sourced_km: 0
+    estimated_km: 253
+    other_km: 532
+    inside: {cetinje: ok, podgorica: ok, pljevlja: ok, bijelopolje: ok, plav: ok, pec: ok, djakova: ok}
+    outside: {scutari: ok, kotor: ok, prizren: ok, novipazar: ok}
+  romania-1878:
+    lines: [35]
+    cut_by: [33, 34, 37]
+    edge_km: 2479
+    sourced_km: 0
+    estimated_km: 678
+    other_km: 1801
+    inside: {bucharest: ok, iasi: ok, constanta: ok, galati: ok, craiova: ok}
+    outside: {brasov: ok, cluj: ok, czernowitz: ok, suceava: ok, kishinev: ok, izmail: ok, silistra: ok, timisoara: ok}
+  romania-1913:
+    lines: [35, 63, 64]
+    cut_by: [33, 34, 37]
+    edge_km: 2514
+    sourced_km: 148
+    estimated_km: 708
+    other_km: 1658
+    inside: {bucharest: ok, constanta: ok, silistra: ok, balchik: ok, dobrich: ok, tutrakan: ok}
+    outside: {varna: ok, ruse: ok, brasov: ok, izmail: ok}
+  greece-1864:
+    lines: [75, 76]
+    edge_km: 5523
+    sourced_km: 0
+    estimated_km: 168
+    other_km: 5355
+    inside: {athens: ok, patras: ok, corfu: ok, lamia: ok, syros: ok, skiathos: ok}
+    outside: {larissa: ok, volos: ok, arta: ok, preveza: ok, heraklion: ok, mytilene: ok, rhodes: ok}
+  greece-1881:
+    lines: [75, 76, 77, 78, 79]
+    edge_km: 5877
+    sourced_km: 0
+    estimated_km: 247
+    other_km: 5630
+    inside: {athens: ok, corfu: ok, larissa: ok, volos: ok, arta: ok, trikala: ok}
+    outside: {preveza: ok, elassona: ok, janina: ok, salonika: ok, heraklion: ok, metsovo: ok, mytilene: ok}
+  greece-1913:
+    lines: [72, 73]
+    cut_by: [74]
+    edge_km: 9174
+    sourced_km: 111
+    estimated_km: 4
+    other_km: 9059
+    inside: {athens: ok, salonika: ok, janina: ok, kavala: ok, heraklion: ok, mytilene: ok, chios: ok, samos: ok}
+    outside: {dedeagatch: ok, xanthi: ok, rhodes: ok, chalki: ok, korce: ok, gjirokaster: ok, bitola: ok}
+  albania-1913:
+    lines: [96, 97]
+    edge_km: 1092
+    sourced_km: 0
+    estimated_km: 275
+    other_km: 817
+    inside: {scutari: ok, durazzo: ok, valona: ok, tirana: ok, korce: ok, gjirokaster: ok}
+    outside: {debar: ok, djakova: ok, pec: ok, prizren: ok, janina: ok, ohrid: ok}
+  balkan-league-1912:
+    lines: [35, 48, 49, 50, 51, 58, 59, 65, 67, 69, 76, 77, 78, 79, 80, 81, 85, 86, 87, 88, 89, 90, 91, 92]
+    cut_by: [20, 21, 23, 24, 25, 26, 32, 33, 34, 36, 37, 40, 41, 42, 47, 52, 53, 54, 55, 56, 57, 66, 68, 75, 82, 83, 84, 93]
+    edge_km: 5324
+    sourced_km: 0
+    estimated_km: 1937
+    other_km: 3387
+    inside: {salonika: ok, skopje: ok, bitola: ok, pristina: ok, novipazar: ok, kirkkilisse: ok, luleburgas: ok, durazzo: ok, kavala: ok, mytilene: ok}
+    outside: {adrianople: ok, janina: ok, scutari: ok, constantinople: ok, valona: ok, gallipoli: ok, heraklion: ok}
+  balkan-league-1913:
+    lines: [35, 48, 49, 50, 51, 58, 59, 65, 67, 69, 76, 77, 78, 79, 80, 81, 94, 95, 96]
+    cut_by: [20, 21, 23, 24, 25, 26, 32, 33, 34, 36, 37, 40, 41, 42, 47, 52, 53, 54, 55, 56, 57, 66, 68, 75, 82, 83, 84, 97]
+    edge_km: 5455
+    sourced_km: 195
+    estimated_km: 1631
+    other_km: 3629
+    inside: {adrianople: ok, janina: ok, salonika: ok, skopje: ok, kirkkilisse: ok, heraklion: ok, mytilene: ok}
+    outside: {scutari: ok, durazzo: ok, constantinople: ok, gallipoli: ok, valona: ok}
+  belgium-1839:
+    lines: [10, 11]
+    edge_km: 1091
+    sourced_km: 0
+    estimated_km: 73
+    other_km: 1018
+    inside: {brussels: ok, liege: ok}
+    outside: {eupen: ok, malmedy: ok, luxembourg: ok}
+  netherlands-1839:
+    lines: [12]
+    cut_by: [13]
+    edge_km: 1852
+    sourced_km: 0
+    estimated_km: 606
+    other_km: 1246
+    inside: {amsterdam: ok, maastricht: ok}
+    outside: {brussels: ok}
+  luxembourg-1867:
+    lines: [14, 15]
+    edge_km: 265
+    sourced_km: 0
+    estimated_km: 117
+    other_km: 148
+    inside: {luxembourg: ok}
+    outside: {metz: ok}
+  other-states-1871:
+    lines: [16, 17]
+    edge_km: 22327
+    sourced_km: 0
+    estimated_km: 116
+    other_km: 22211
+    inside: {madrid: ok, lisbon: ok, bern: ok, copenhagen: ok, stockholm: ok, oslo: ok, ribe: ok, kolding: ok}
+    outside: {haderslev: ok, gibraltar: ok, flensburg: ok}
+  morocco-1905:
+    lines: [6, 7]
+    edge_km: 3080
+    sourced_km: 0
+    estimated_km: 1370
+    other_km: 1710
+    inside: {fez: ok, tangier: ok, agadir: ok, marrakesh: ok, tetuan: ok, larache: ok}
+    outside: {oran: ok, algiers: ok}
+totals:
+  zones: 43
+  sourced_lines: 6
+  estimated_lines: 94
+  sourced_km: 1651
+  estimated_km: 30414

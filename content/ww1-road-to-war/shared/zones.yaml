@@ -1,0 +1,4 @@
+# Zones that show the outline of another zone under their own id.
+# The Ottoman Empire of 1881 for the Libyan page alone, so that the Italian enclaves of 1911 cut it there and nowhere
+# else (the map design's same_as): the build cuts a zone by every zone of a lower priority number that shares any page with it.
+ottoman-1911: { zone: ottoman-1881, name: Ottoman Empire }

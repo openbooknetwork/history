@@ -13,6 +13,8 @@
 // - where the 33rd Division fights beside the Australians (030.15), where the British defenders of the Kemmelberg
 //   go once relieved (030.20), and where the French division stands after losing the Kemmelberg (the plan's
 //   reconstruction); the German force that takes Bailleul, which no source names (030.16).
+// Each phase draws the German-held land of the day it ends on, from shared/zones (zones.mjs): german-1918-04-11
+// and german-1918-04-29 of the map design.
 // The widths of all units are unknown: chosen to read on the map, kept out of every text.
 // Water from battles/lys-1918-ground.geojson (OpenStreetMap, today's courses): the Lys, the Ypres-Yser canal and
 // Lake Blankaart.
@@ -63,12 +65,12 @@ const SOURCES = [
   'Wikipedia, "German spring offensive".',
 ];
 const q = s => JSON.stringify(s);
-function page(dir, title, date, when) {
+function page(dir, title, date, when, zone) {
   const file = path.join(STORY, SECTION, dir, 'page.yaml');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, [
     '# Written by content/ww1-west-1918/.plans/lys-1918.mjs. Change it there and run it again.',
-    `title: ${q(title)}`, `date: ${q(date)}`, `when: ${when}`, 'zones: []', 'routes: []', 'sources:',
+    `title: ${q(title)}`, `date: ${q(date)}`, `when: ${when}`, `zones: [${zone}]`, 'routes: []', 'sources:',
     ...SOURCES.map(s => `  - ${q(s)}`), '',
   ].join('\n'));
   return `${SECTION}/${dir}`;
@@ -76,7 +78,7 @@ function page(dir, title, date, when) {
 
 // --- 1. the break, 9-11 April: the 6th Army breaks the Portuguese front to Estaires, the 4th takes Mesen ---
 const P1 = 'lys-the-break';
-writePlan(page(`011-${P1}`, 'The Lys: backs to the wall', '9–11 April 1918', '1918-04-09'), {
+writePlan(page(`011-${P1}`, 'The Lys: backs to the wall', '9–11 April 1918', '1918-04-09', 'german-1918-04-11'), {
   bbox,
   emblem: {
     ...base,
@@ -100,7 +102,7 @@ writePlan(page(`011-${P1}`, 'The Lys: backs to the wall', '9–11 April 1918', '
         'Portuguese 2nd Division, under the British First Army: overrun, it falls back towards Estaires'),
       unit('british', 'cavalry', [2.665, 50.600], 2600, 1000, 70, 'first-army-reserves',
         'King Edward’s Horse and the 11th Cyclist Battalion, sent into the gap by Horne and beaten'),
-      unit('british', 'infantry', [2.705, 50.548], 4200, 1400, 60, 'br-55th',
+      unit('british', 'infantry', [2.688, 50.548], 4200, 1400, 60, 'br-55th',
         'British 55th Division, First Army: it pulls back its northern brigade and holds'),
     ],
     arrows: [
@@ -124,7 +126,7 @@ writePlan(page(`011-${P1}`, 'The Lys: backs to the wall', '9–11 April 1918', '
     [`${P1}-sixt-von-armin`]: mark([2.985, 50.735], 'Sixt von Armin', 'The 4th Army takes Mesen', 'german'),
     [`${P1}-horne`]: mark([2.560, 50.600], 'Horne', 'The British First Army', 'british'),
     [`${P1}-plumer`]: mark([2.760, 50.790], 'Plumer', 'The British Second Army', 'british'),
-    [`${P1}-estaires`]: mark([2.723, 50.646], 'Estaires', 'The Germans halted on the Lys', 'british', 'map-pin'),
+    [`${P1}-estaires`]: mark([2.723, 50.646], 'Estaires', 'The Germans halted on the Lys', 'german', 'map-pin'),
     [`${P1}-armentieres`]: mark([2.881, 50.688], 'Armentières', 'Taken by the 6th Army, 10 April', 'german', 'map-pin'),
   },
 });
@@ -132,7 +134,7 @@ writePlan(page(`011-${P1}`, 'The Lys: backs to the wall', '9–11 April 1918', '
 // --- 2. Hazebrouck and the Kemmelberg, 12-29 April: stopped before Hazebrouck, Passendale given up, the
 // Kemmelberg and the Scherpenberg taken ---
 const P2 = 'lys-hazebrouck-and-kemmel';
-writePlan(page(`012-${P2}`, 'The Lys: Hazebrouck and the Kemmelberg', '12–29 April 1918', '1918-04-12'), {
+writePlan(page(`012-${P2}`, 'The Lys: Hazebrouck and the Kemmelberg', '12–29 April 1918', '1918-04-12', 'german-1918-04-29'), {
   bbox,
   emblem: {
     ...base,
@@ -152,7 +154,7 @@ writePlan(page(`012-${P2}`, 'The Lys: Hazebrouck and the Kemmelberg', '12–29 A
         'British defenders of the Kemmelberg, Second Army: they hold it on 17–19 April, until a French division relieves them'),
       unit('french', 'infantry', [2.748, 50.806], 3200, 1200, 110, 'french-division',
         'French division sent by Foch: it relieves the British on the Kemmelberg and loses it on 25–26 April'),
-      unit('british', 'infantry', [2.688, 50.738], 3000, 1100, 110, 'br-33rd',
+      unit('british', 'infantry', [2.668, 50.738], 3000, 1100, 110, 'br-33rd',
         'British 33rd Division, fighting beside the Australians'),
       unit('australian', 'infantry', [2.630, 50.705], 3200, 1200, 110, 'aus-1st',
         '1st Australian Division: it stops the Germans before Hazebrouck on 13 April'),

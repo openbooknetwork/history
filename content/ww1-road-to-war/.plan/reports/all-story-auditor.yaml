@@ -1,6 +1,6 @@
 step: build
 task: audit-story
-round: 1
+round: 2
 status: passed
 fixed:
   texts: 5   # 040 vienna-s-ultimatum; 070 serbia-answers, russia-mobilises, ultimatums, war-on-france
@@ -23,6 +23,7 @@ plan_faults:
   - file: ".plan/map-design.yaml (families)"
     says: "The build warns of look-alike colours on the 1871 and 1878 pages: austria-hungary and italy, britain and ottoman, britain and romania, bulgaria and russia, montenegro and other-states, belgium and ottoman, alsace-lorraine and greece. On a phone the Balkans of 1878 are hard to tell apart."
 notes:
+  - "Round 2 read the four sentences changed since round 1 and passed them, with no fix and no failure. the-balkan-league: the Ottomans' weakness and the war from September 1911 match italy-in-libya (war declared 29 September 1911). kumanovo-and-lule-burgas: 'the Ottoman commander in the field, Kölemen Abdullah Pasha' holds for First_Balkan_War.wiki lines 187, 235 and 242 and Battle_of_Lule_Burgas.wiki line 43. vienna-s-ultimatum: Vienna's lesson stays a reading (040.50). the-blank-cheque: Fay is now first named there as 'the American historian' (names.yaml); 070 names him later. harita check prints ok, with 76 placeholders waiting."
   - "A fix I did not keep: I first changed the-plans-for-war's sentence on Conrad's four corps striking at Belgrade from the north, from Fay's line 51691 ('her main attack on Serbia should come from Bosnia … and not directly upon Belgrade from the north'). Fay's lines 43662-43686 describe the alternative group of four corps rolling toward the Danube to attack Belgrade from the north, and the fact checker's earlier fix rests on them, so I undid my change. The page is right as it stands."
   - "Doubts the texts tell: Pašić's knowledge (the-plot), the Potsdam council and the meaning of the promise (the-blank-cheque), Savov's order (the-second-balkan-war), the 8 December 1912 meeting (salonika-and-chataldzha), the Schlieffen Plan (the-plans-for-war), the Russian steps (serbia-answers, russia-mobilises), the Ottoman treaty's day (luxembourg), the midnight of 4 August (britain-at-war) and the blame (britain-at-war). Each is told open or with both accounts."
 unresolved:

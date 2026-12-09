@@ -54,7 +54,7 @@ const pages = [
         image: 'nicholas-montenegro-1912', note: 'Montenegro declares war, 8 October 1912' },
       'constantinople-1912': 'shared',
       'skopje': { lnglat: P.skopje, icon: 'map-pin', color: 'ottoman', label: 'Skopje',
-        note: 'In the disputed zone the tsar was to settle, March 1912' },
+        note: 'In the disputed zone left to Nicholas II, March 1912' },
     } },
   { dir: '020-kumanovo-and-lule-burgas', id: 'kumanovo-and-lule-burgas',
     // battles.yaml gives this page two cards, and a page shows one: the check takes the last, Lule Burgas
@@ -115,7 +115,7 @@ const pages = [
       'greek-army-1913': route('The Greek army takes Kilkis and marches on past Dojran, July 1913', 'greece',
         [P.kilkis, P.dojran]),
       // the stations of 040.37, by the road from Çatalca by Çorlu, Lüleburgaz and Babaeski to Edirne
-      'ottoman-army-1913': route('The Ottoman army marches out of the Çatalca lines by Lüleburgaz to Edirne, 12–23 July 1913', 'ottoman',
+      'ottoman-army-1913': route('The Ottoman army marches out of the Çatalca lines by Lüleburgaz to Edirne, July 1913', 'ottoman',
         [P.catalca, P.silivriRoad, P.corlu, [27.58, 41.28], P.luleBurgas, P.babaeski, P.adrianople]),
     },
     markers: {
@@ -153,7 +153,7 @@ const pages = [
       'vienna-1913': { lnglat: P.vienna, icon: 'landmark', color: 'austria-hungary', label: 'Vienna',
         image: 'berchtold-portrait', note: "Leopold Berchtold's note sent to Belgrade, 18 October 1913" },
       'belgrade-1913': { lnglat: P.belgrade, icon: 'landmark', color: 'serbia', label: 'Belgrade',
-        image: 'pasic-1913', note: 'Serbia yields and orders its troops out of Albania' },
+        image: 'pasic-1913', note: 'Serbia yields and orders its troops out, October 1913' },
       'dibra': { lnglat: P.debar, icon: 'flag', color: 'serbia', label: 'Debar',
         note: 'Serbs cross the border beyond it into Albania, autumn 1913' },
       'djakova': { lnglat: P.djakova, icon: 'map-pin', color: 'montenegro', label: 'Gjakova',

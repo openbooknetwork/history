@@ -6,3 +6,4 @@
 - The first build before `outline` ends with `error: content/ww1-road-to-war: no pages`: the story has a brief alone, so no agent could be warmed by it.
 - plan: a failure of section 010's plan check lay in map-design.yaml, which its producer does not own; no task sends it to the map architect, so the overseer changed the design by hand and ran the launcher again.
 - plan: a producer's task that is BLOCKED with 'actioned, but the work is the version that failed' starts no agent on a new launcher run, even after the file it waited for changed; the overseer made the producer's change itself.
+- build: the container was restarted minutes into the build's first launcher run; the map keeper's session was lost. The server's loop came back by itself, the Winslow session was still live, and the launcher was run again with --session, detached this time so a background command's two-hour limit does not stop it.

@@ -4,4 +4,4 @@ In [Vienna](@vienna-1913) the councils of October are divided. Franz Conrad von 
 
 Every great power warns Serbia to respect what the London conference decided, and Russia makes no move to help it. Serbia gives way at once and orders its troops out. "I do it not under pressure of Austria," Pašić says, "but out of regard for the friendly advice of Russia."
 
-Vienna takes a lesson from the affair. The London conference has brought it little but disappointment, while a short ultimatum of its own has made Serbia yield in days, with no move from Russia. The American historian Sidney Fay, writing in 1928, holds that this lesson helps to explain Vienna's course in July 1914.
+By one reading, Vienna takes a lesson from the affair. In Vienna's view, the London conference has brought it little but disappointment, while its own short ultimatum has made Serbia yield in days, with no move from Russia.

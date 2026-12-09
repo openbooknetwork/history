@@ -1,13 +1,18 @@
 step: build
 task: read-story
-round: 1
-status: faults
+round: 2
+status: passed
 fixed:
   texts: 3   # 030 bosnia-annexed, 040 kumanovo-and-lule-burgas, 070 britain-at-war
   maps: 0
 sent_back:
   texts: 2   # 060 the-blank-cheque ('Austria' outside a quotation), 070 war-on-serbia (Kragujevac then Niš)
   maps: 0
+round_2:
+  read_again: [the-blank-cheque, serbia-answers, war-on-serbia, britain-at-war]
+  fixed: {texts: 0, maps: 0}
+  sent_back: {texts: 0, maps: 0}
+  note: "Both failures of round 1 are put right: the-blank-cheque now writes 'Vienna'; serbia-answers gives Kragujevac as what Giesl's message says, and war-on-serbia places Niš and says London has known since 26 July that the government is there. The britain-at-war rewording of Goschen's orders reads well after war-on-serbia's introduction of him. Every producer passes."
 plan_faults:
   - "Pages that go back in time: britain-and-japan runs to September 1905 and tangier-and-algeciras then opens in March 1905. italy-in-libya runs to October 1912 and the-balkan-league opens in March 1912. russia-gives-way ends in September 1910 and navy-scare opens with the law of March 1908. Each page is told well, but the plan's date ranges overlap, so the reader steps back at each of these turns."
   - "the-panther-at-agadir holds the founding of the Black Hand in Belgrade, an event unconnected to Morocco, as a paragraph between Fez and Agadir. It reads as a jump. The Black Hand is needed later (spring-1914, the-plot), but a page of its own section, or the start of 040, would carry it better."

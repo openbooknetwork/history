@@ -8,4 +8,4 @@ South-east of Ypres rises [Hill 60](@hill-60), a heap of spoil. At 7.05 p.m. on 
 
 Facing the salient stands the German Fourth Army of Duke Albrecht of Württemberg. Its reason for attacking is disputed: to try a new weapon, gas, at the front; or to hide the move of German troops to Galicia and turn eyes away from the offensive in the East, with an attack that grows serious only because of the gas. The German high command gives the Fourth Army no reserves for it.
 
-The battle opens on 22 April and lasts until 25 May, in four actions: [Gravenstafel](@gravenstafel) Ridge, St Julien, Frezenberg Ridge and Bellewaarde Ridge. While it is fought to the north, the Germans retake Hill 60 on 5 May with gas let out along their trenches, and British counter-attacks that night and on 7 May fail. For the British 5th Division the hill has meant losses of over 100 officers and 3,000 men.
+With the British still holding Hill 60, the battle opens on 22 April north of the town. Its first action is named after the ridge of [Gravenstafel](@gravenstafel), though the fighting lies well to the west of it.

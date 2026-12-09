@@ -2,6 +2,6 @@ On 11 November, in pouring rain and after the heaviest bombardment the British h
 
 Two Guard regiments break through the line of the 1st (Guards) Brigade between Polygon Wood and the road and press about a thousand yards in, into the [Nonnebossen](@first-ypres-nonne-bosschen-nonnebossen) (then Nonne Bosschen) wood. A third takes a short stretch of British front trench. South of the road the 4th Division makes little ground in the woods, and at Polygon Wood the XXVII Reserve Corps is held. About noon the French at the canal are driven out of their trenches and fall back.
 
-In the afternoon a battalion of the divisional reserve, under 400 strong, counter-attacks through the Nonnebossen with help from another battalion and a field company of engineers, and drives the Guard out. By night every German who crossed the British line is killed, taken or driven back. The last great German attack at Ypres has failed.
+In the afternoon a battalion of the divisional reserve, under 400 strong, counter-attacks through the Nonnebossen with help from another battalion and a field company of engineers, and drives the Guard out. By night every German who crossed the British line is killed, taken or driven back. This great German attack at Ypres has failed.
 
 That the Prussian Guard alone is given the task of breaking the line is disputed. The orders of Crown Prince Rupprecht give the attack to twelve and a half divisions from Mesen to Polygon Wood, and the Guard attacks beside the 4th Division.

@@ -1,4 +1,4 @@
-By late November one line of trenches runs from the North Sea at [Nieuwpoort](@nieuwpoort-line-end) (then Nieuport) to the [Swiss frontier](@swiss-frontier). The Belgian army holds its northern end, behind the flooded Yser from Nieuwpoort to Boezinge (then Boesinghe), on a strip of West Flanders that is almost all it has left of Belgium. French troops hold the salient of Ypres. South of them the BEF holds about twenty-one miles, from Givenchy-lès-la-Bassée on the La Bassée canal to a point opposite Wijtschate (then Wytschaete). From there to Switzerland the line is French.
+By late November one line of trenches runs from the North Sea at [Nieuwpoort](@nieuwpoort-line-end) (then Nieuport) to the [Swiss frontier](@swiss-frontier). The Belgian army holds its northern end, behind the flooded Yser from Nieuwpoort to Boezinge (then Boesinghe), on a strip of West Flanders that is almost all it has left of Belgium. Next come the French round Ypres, then the BEF south of them, and then the French again, all the way to Switzerland.
 
 @image western-front-line-1915
 

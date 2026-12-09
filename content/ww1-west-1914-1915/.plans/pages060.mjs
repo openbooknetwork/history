@@ -50,7 +50,7 @@ const pages = [
       'gheluvelt': { lnglat: P.geluveld, icon: 'flag', color: 'british', label: 'Geluveld',
         note: 'The 7th Division holds the Menin road, 19 October 1914' },
       'messines-first-ypres': { lnglat: P.mesen, icon: 'flag', color: 'british', label: 'Mesen',
-        note: "Southern end of Max von Fabeck's attack, 30 October 1914" },
+        note: "On the BEF's line south of Ypres, October 1914" },
     } },
   { dir: '030-the-flank-closed', id: 'the-flank-closed',
     title: 'The Flank Closed', date: '12–22 November 1914', when: '1914-11-12',

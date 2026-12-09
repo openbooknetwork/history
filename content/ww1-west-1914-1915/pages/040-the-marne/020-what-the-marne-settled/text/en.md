@@ -6,7 +6,7 @@ Yet the German First Army is shaken, not beaten, and by mid-September the German
 
 @image marne-german-prisoners
 
-One count puts the losses of 5 to 12 September at about 250,000 for the French, 298,000 for the Germans and 12,733 for the British. Another count gives about 85,000 French and 67,700 Germans for the battle alone, and doubts that the battle can be counted apart from the fighting around it. A tally of 6 to 10 September only puts the British at 1,701. On the way to the Aisne the French take about 11,700 prisoners, and the British 3,500.
+The counts of the battle's losses differ widely. On the way to the Aisne the French take about 11,700 prisoners, and the British 3,500.
 
 @image marne-battlefield-graves
 

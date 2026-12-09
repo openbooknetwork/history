@@ -121,7 +121,7 @@ writePlan(page(`030-${P2}`, 'The Somme: Delville Wood and High Wood', '15 July �
     works: [switchLine],
     units: [
       unit('british', 'infantry', [2.8050, 50.0100], 500, 220, 20, 'south-african-brigade', '1st South African Brigade under Henry Lukin, relieved on 20 July'),
-      unit('british', 'infantry', [2.8110, 50.0300], 600, 250, 0, 'fourth-army-reliefs', 'Fresh British divisions in Delville Wood: 32 British divisions engaged, 15 July – 12 September (Prior and Wilson)'),
+      unit('british', 'infantry', [2.8110, 50.0300], 600, 250, 0, 'fourth-army-reliefs', 'Fresh British divisions in Delville Wood: 32 British divisions engaged, 15 July – 12 September'),
       // Germans, from High Wood to the south-east of Delville Wood
       unit('german', 'infantry', [2.7690, 50.0595], 600, 220, 180, '7th-division-german', 'German 7th Division, behind the Switch Line'),
       unit('german', 'infantry', [2.7880, 50.0580], 500, 220, 190, '8th-division-high-wood', 'Battalions of the German 8th Division, in High Wood again'),
@@ -130,7 +130,7 @@ writePlan(page(`030-${P2}`, 'The Somme: Delville Wood and High Wood', '15 July �
       unit('german', 'infantry', [2.8275, 50.0420], 500, 220, 225, '5th-division', 'Part of the German 5th Division, north-east of Delville Wood'),
       unit('german', 'infantry', [2.8320, 50.0300], 600, 220, 270, '10th-bavarian-division', '10th Bavarian Division, east of Delville Wood'),
       unit('german', 'infantry', [2.8310, 50.0175], 700, 220, 300, '24th-reserve-division', '24th Reserve Division, by the Ginchy–Flers road'),
-      unit('german', 'infantry', [2.8320, 50.0565], 700, 250, 180, 'german-reliefs', 'Fresh German divisions under Below’s 1st Army: 28 German divisions engaged, 15 July – 12 September (Prior and Wilson)'),
+      unit('german', 'infantry', [2.8320, 50.0565], 700, 250, 180, 'german-reliefs', 'Fresh German divisions under Below’s 1st Army: 28 German divisions engaged, 15 July – 12 September'),
     ],
     arrows: [
       arrow('british', [[2.8012, 50.0208], [2.8037, 50.0236], [2.8062, 50.0265]], 90, 'south-african-attack', 'The South Africans attack Delville Wood from its south-west corner at dawn on 15 July'),

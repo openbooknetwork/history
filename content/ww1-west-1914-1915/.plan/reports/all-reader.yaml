@@ -1,22 +1,28 @@
 story: ww1-west-1914-1915
 task: read-story-acf4e7a7
-round: 3
-reread: [second-ypres-frezenberg]
+round: 4
+reread: [the-armies-deploy, marne-to-the-aisne, the-yser, the-flank-closed, second-ypres-gravenstafel, second-ypres-frezenberg]
 fixed:
   round-1: {battle 060: 1}
   round-2: {}
   round-3: {}
+  round-4: {}
 sent_back:
   round-1: {maps 060: 1, texts 010: 1, texts 030: 1, texts 080: 1}
   round-2: {battle 080: 1}
   round-3: {}
+  round-4: {}
 round-2:
   - "mulhouse, behind-the-german-right, first-ypres (Mesen note), second-ypres: the round-1 failures are put right; pass."
   - "second-ypres-frezenberg: the Hill 60 loss of 5 May now opens the page, but its date band still says 8–25 May and Hill 60 has no marker or link; sent back to the battle implementor."
 round-3:
   - "second-ypres-frezenberg: the date band now reads 5–25 May 1915, and Hill 60 has a marker and a link. Checked on phone captures. Every producer passes."
+round-4:
+  - "The story auditor's rewordings (the-armies-deploy, marne-to-the-aisne, the-flank-closed, second-ypres-gravenstafel, second-ypres-frezenberg) and the Yser page's tighter map frame read well on phone captures; every producer passes."
+  - "the-flank-closed: 'To the Germans the battle is a German victory' says German twice. Cutting the second one was typed story-fact, so it was undone. It is taste only, and not failed."
 plan_faults:
   - "sarrebourg-and-morhange opens on 14 August after mulhouse has run to 26 August: the two pages overlap in time by plan. Round 1 passed it."
   - "second-ypres-st-julien (24 April – 6 May) ends on Smith-Dorrien recalled on 6 May; second-ypres-frezenberg (5–25 May) then opens on 5 May. The two pages overlap by two days by plan. It is minor, and not failed."
 process:
   - "Twice in round 1 a cut of a spoiling clause that drops a place name (Lorraine, the Marne) was typed story-fact by the fingerprint tool, so the reader could not fix it as wording and had to send it back. A reader's cut of a spoiler may be worth its own type."
+  - "The fingerprint tool types the cut of a repeated side word (German) as story-fact, as it did the cuts of round 1. This is the same fault of the process a second time."

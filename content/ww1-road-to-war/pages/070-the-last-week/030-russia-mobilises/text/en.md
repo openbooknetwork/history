@@ -2,7 +2,7 @@ In [Berlin](@berlin-1914) the chancellor, Theobald von Bethmann Hollweg, starts 
 
 @image bethmann-hollweg-1914
 
-In [St Petersburg](@st-petersburg-1914) the news of the declaration of war on Serbia has brought a partial mobilisation against Austria-Hungary, ordered on 28 July or in the night of the 29th. On 29 July Tsar Nicholas II signs the decree for general mobilisation. That night, after a telegram from the Kaiser, he cancels it on his own and keeps to the partial one, against his war minister, Vladimir Sukhomlinov, and his chief of staff, Nikolai Yanushkevich. On 30 July the foreign minister, Sergei Sazonov, and the generals press him again, and that afternoon at [Peterhof](@peterhof-1914) he gives way. The order goes out about six in the evening. No great power has mobilised in full before.
+In [St Petersburg](@st-petersburg-1914) the news of the declaration of war on Serbia has brought a partial mobilisation against Austria-Hungary, ordered on 28 July or in the night of the 29th. On 29 July Tsar Nicholas II signs the decree for general mobilisation. That night, after a telegram from the Kaiser, he cancels it on his own and keeps to the partial one, against his war minister, Vladimir Sukhomlinov, and his chief of staff, Nikolai Yanushkevich. On 30 July the foreign minister, Sergei Sazonov, and the generals press him again, and that afternoon at [Peterhof](@peterhof-1914) he gives way. The order goes out about six in the evening. No other great power has yet mobilised in full.
 
 @image nicholas-ii-1914
 

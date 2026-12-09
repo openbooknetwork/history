@@ -2,7 +2,7 @@ The talks in London stall over Edirne (then Adrianople). The Ottomans will not g
 
 The three Ottoman fortresses now fall one by one. In Epirus the Greek army under Constantine breaks through the Ottoman positions at Bizani, and on 6 March [Ioannina](@janina) (then Janina) gives in. On 26 March the Bulgarian Second Army, helped by Serbian troops and siege guns, takes [Edirne](@adrianople-1913) by storm.
 
-In the north Nicholas I of Montenegro keeps up his siege of [Shkodër](@scutari) (then Scutari), although the London conference has given the town to Albania, and although the powers have sent an international fleet to the coast. In late April the town surrenders to him. Austria-Hungary insists that it belongs to Albania, and it stays Albanian. Russia, for its part, wins Peja, Gjakova, Debar and Prizren, Albanian towns, for Serbia and Montenegro.
+In the north Nicholas I of Montenegro keeps up his siege of [Shkodër](@scutari) (then Scutari), although the ambassadors in London have given the town to Albania, and although the powers have sent an international fleet to the coast. In late April the town surrenders to him. Austria-Hungary insists that it belongs to Albania, and it stays Albanian. Russia, for its part, wins Peja, Gjakova, Debar and Prizren, Albanian towns, for Serbia and Montenegro.
 
 @image treaty-of-london-1913
 

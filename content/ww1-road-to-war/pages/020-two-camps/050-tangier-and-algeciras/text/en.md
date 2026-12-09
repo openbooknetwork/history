@@ -2,7 +2,7 @@ Germany has not been consulted on the Anglo-French bargain over Morocco, though 
 
 Germany demands a conference of the powers on Morocco, and Bülow threatens war, though it is a bluff. The prime minister, Maurice Rouvier, will not risk a war for Morocco. Delcassé resigns on 6 June, and on 1 July France accepts the conference.
 
-In January 1906, during a British general election, the new Foreign Secretary, Sir Edward Grey, and the War Secretary, Richard Haldane, allow the British and French general staffs to talk directly. General James Grierson meets Victor Huguet, the French military attaché. The two navies' staffs are already talking. The talks are to bind neither government, and neither they nor Grey's word to the French ambassador, Paul Cambon, go before the cabinet. Parliament first hears of them on 3 August 1914.
+In January 1906, during a British general election, the new Foreign Secretary, Sir Edward Grey, and the War Secretary, Richard Haldane, allow the British and French general staffs to talk directly. General James Grierson meets Victor Huguet, the French military attaché. The two navies' staffs are already talking. The talks are to bind neither government, and neither they nor Grey's word to the French ambassador, Paul Cambon, go before the cabinet.
 
 The conference meets at [Algeciras](@algeciras), in southern Spain, from January to April 1906. Of the thirteen states there, only Austria-Hungary stands by Germany, and Germany's ally Italy votes with France and Britain. Germany wins its point in principle, but France gets what it wanted in practice. The German challenge has not split Britain from France. It has bound London and Paris closer together.
 

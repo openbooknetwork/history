@@ -4,7 +4,7 @@ Izvolsky wants his half of the bargain. In Paris the French will not commit them
 
 @image izvolsky-portrait
 
-In [Istanbul](@constantinople-1909) the Ottomans boycott Austro-Hungarian goods, but on 26 February 1909 they take a payment from Vienna for the state's lands in the provinces and give up their claim.
+In [Istanbul](@constantinople-1909) (then Constantinople) the Ottomans boycott Austro-Hungarian goods, but on 26 February 1909 they take a payment from Vienna for the crown lands in the two provinces and give up their claim.
 
 Germany stands by its ally. The chancellor, Bernhard von Bülow, tells Vienna that it can count on [Berlin](@berlin-1909). On 17 March a council of ministers in [St Petersburg](@st-petersburg-1909) finds Russia in no state to back Serbia by arms. On 21 March Bülow instructs his ambassador there, Friedrich von Pourtalès, to ask for a plain yes or no: will Russia sanction the annexation by an exchange of notes? If not, Germany will draw back and let things take their course. On 23 March Tsar Nicholas II says yes. Whether Berlin's step is mediation or a threat of war is disputed; in Russia it is soon called an ultimatum.
 

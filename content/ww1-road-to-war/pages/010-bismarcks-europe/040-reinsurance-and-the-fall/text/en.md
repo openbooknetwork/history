@@ -2,7 +2,7 @@ Bismarck, the German chancellor, encourages France to take land overseas, first 
 
 @image berlin-conference-1884
 
-In September 1885 Bulgaria and Eastern Rumelia join into one state, and Austria-Hungary stands behind the Serbs in their quarrel with the Bulgarians. For Tsar Alexander III this is enough: when the Three Emperors' Alliance expires in 1887, he refuses to renew it. On 18 June 1887 Bismarck signs the secret Reinsurance Treaty with [St Petersburg](@st-petersburg) alone, for three years. If either is at war with a third great power, the other stays benevolently neutral, but not in a war against France or Austria-Hungary that one of the two partners begins by attacking. Berlin also accepts that Bulgaria and Eastern Rumelia fall under Russia's sway, and pledges its backing at the mouth of the Black Sea. The alliance with [Vienna](@vienna) stands untouched.
+In September 1885 Bulgaria and Eastern Rumelia unite, and Austria-Hungary stands behind the Serbs in their quarrel with the Bulgarians. For Tsar Alexander III this is enough: when the Three Emperors' Alliance expires in 1887, he refuses to renew it. On 18 June 1887 Bismarck signs the secret Reinsurance Treaty with [St Petersburg](@st-petersburg) alone, for three years. If either is at war with a third great power, the other stays benevolently neutral, but not in a war against France or Austria-Hungary that one of the two partners begins by attacking. Berlin also accepts that Bulgaria and Eastern Rumelia fall under Russia's sway, and pledges its backing at the mouth of the Black Sea. The alliance with [Vienna](@vienna) stands untouched.
 
 @image dropping-the-pilot
 

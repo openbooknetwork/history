@@ -4,6 +4,6 @@ In mid-December Sir John French loses the command of the BEF. On the 15th Lord E
 
 @image haig-1915
 
-In the autumn offensive the French have lost about 143,500 men in Champagne and about 48,000 in Artois, and the British about 61,700 at Loos. German losses on the whole front of the autumn battles come to about 141,000 by one count; another sets about 150,000 German against about 250,000 allied. In all of 1915 the BEF has lost some 285,000 men in battle. For this the line has moved about 4 km near [Tahure](@tahure-line-1915) and 2–3 km near [Souchez](@souchez-line-1915), and the British hold a small pocket at [Loos](@loos-pocket-1915).
+In the autumn offensive the French have lost about 145,000 men in Champagne and about 48,000 in Artois, and the British about 61,700 at Loos. German losses on the whole front of the autumn battles come to about 141,000 by one count; another sets about 150,000 German against about 250,000 allied. In all of 1915 the BEF has lost some 285,000 men in battle. For this the line has moved about 4 km near [Tahure](@tahure-line-1915) and 2–3 km near [Souchez](@souchez-line-1915), and the British hold a small pocket at [Loos](@loos-pocket-1915).
 
 Falkenhayn, the chief of the German General Staff, draws his own lesson from the autumn. An attempt to break through in mass, however many men and guns are gathered for it, holds no prospect of success against a well-armed enemy, because the defender can usually close the gaps.

@@ -4,6 +4,8 @@
 // hand. The plan is content/ww1-west-1917/.plan/010-the-withdrawal/{pages,map,text}.yaml. The zones are the map
 // keeper's (content/ww1-west-1917/shared/zones/); this script draws none. No page has a route: map.yaml gives none,
 // since no claim gives the stations of a march in the retreat, and the change of the zones shows the front moving.
+// A marker that two pages of the section list is written once, to shared/markers.yaml (agents/pages.md, Zones and
+// markers from page to page); that file is merged, so the markers of other sections stay as they are.
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -26,7 +28,7 @@ const P = {
 
 // A marker's color: the family of the army whose event the note tells, or of the state that holds the place.
 // A marker that pages of different `when` share (arras, bapaume, noyon, saint-quentin) has a label, no note and
-// no color, and is defined once, in the markers.yaml of the first page that lists it: the engine reads one id once.
+// no color, and is defined once, in shared/markers.yaml: ids are global in a story, and the engine reads one id once.
 const M = {
   chantilly: { lnglat: P.chantilly, icon: 'handshake', color: 'french', label: 'Chantilly',
     note: 'Allies agree to attack again in 1917, 15–16 Nov 1916' },
@@ -85,9 +87,14 @@ const pages = [
     bbox: [1.9, 48.95, 4.0, 50.55],
     zones: ['german-feb-1917', 'french-feb-1917', 'belgian-1917', 'britain-1917', 'neutral-1917'],
     markers: ['chantilly', 'arras', 'bapaume', 'noyon', 'saint-quentin', 'soissons'],
-    sources: [`${BEAN}, ch. I and III.`, LEMO, W('Hindenburg Line'), W('Operation Alberich'), W('Robert Nivelle')] },
+    sources: [`${BEAN}, ch. I and III.`, LEMO, W('Hindenburg Line'), W('Operation Alberich'), W('Robert Nivelle'),
+      W('Western Front (World War I)')] },
   { dir: '020-alberich-and-the-ancre', title: 'Alberich and the Ancre', date: '9 February – 15 March 1917',
-    when: '1917-02-09', bbox: [2.3, 49.45, 3.5, 50.3],
+    when: '1917-02-09',
+    // Framed close on the Ancre from Serre to Bapaume, with Ham and Noyon still in the laptop frame, so the labels of
+    // Miraumont and Loupart Wood stand apart (map auditor, review 1). Warlencourt, 1.2 km from Loupart Wood, waits under
+    // it in any frame that keeps Noyon: the text links it.
+    bbox: [2.62, 49.565, 3.1, 50.115],
     zones: ['german-ancre-1917', 'french-ancre-1917', 'belgian-1917', 'britain-1917', 'neutral-1917'],
     markers: ['serre', 'miraumont', 'warlencourt', 'loupart-wood', 'bapaume', 'ham', 'noyon-spared'],
     sources: [`${BEAN}, ch. III to V.`, LEMO, W('Operation Alberich'), W('Hindenburg Line')] },
@@ -96,7 +103,8 @@ const pages = [
     zones: ['german-march-1917', 'french-march-1917', 'belgian-1917', 'britain-1917', 'neutral-1917'],
     markers: ['bapaume-entered', 'peronne', 'lassigny', 'nesle', 'noyon', 'crouy', 'saint-quentin'],
     sources: [`${BEAN}, ch. III, V and VIII.`, LEMO, NAM, W('Hindenburg Line'), W('Operation Alberich'),
-      W('Second Battle of the Aisne')] },
+      W('Second Battle of the Aisne'), W('Western Front (World War I)'),
+      W('Operations on the Ancre, January–March 1917')] },
   { dir: '040-on-the-eve-of-arras', title: 'On the Eve of Arras', date: 'Late March – 6 April 1917',
     when: '1917-04-01', bbox: [2.5, 49.7, 3.5, 50.4],
     zones: ['german-siegfried-1917', 'french-siegfried-1917', 'belgian-1917', 'britain-1917', 'neutral-1917'],
@@ -119,7 +127,9 @@ const markerYaml = (id, m) => {
 
 fs.mkdirSync(SEC, { recursive: true });
 fs.writeFileSync(`${SEC}/group.yaml`, `${HEAD}title: "The Withdrawal"\n`);
-const defined = new Set();
+const count = new Map();
+for (const p of pages) for (const id of p.markers) count.set(id, (count.get(id) || 0) + 1);
+const shared = [...count].filter(([, n]) => n > 1).map(([id]) => id);
 for (const p of pages) {
   const dir = path.join(SEC, p.dir);
   fs.mkdirSync(dir, { recursive: true });
@@ -127,6 +137,25 @@ for (const p of pages) {
   y += `zones: ${list(p.zones)}\nroutes: []\nmarkers: ${list(p.markers)}\nsources:\n`;
   y += p.sources.map(s => `  - ${q(s)}\n`).join('');
   fs.writeFileSync(path.join(dir, 'page.yaml'), y);
-  fs.writeFileSync(path.join(dir, 'markers.yaml'), HEAD + p.markers.filter(id => !defined.has(id) && defined.add(id)).map(id => markerYaml(id, M[id])).join(''));
+  fs.writeFileSync(path.join(dir, 'markers.yaml'), HEAD + p.markers.filter(id => !shared.includes(id)).map(id => markerYaml(id, M[id])).join(''));
 }
+const sfile = `${STORY}/shared/markers.yaml`;
+const text = fs.existsSync(sfile) ? fs.readFileSync(sfile, 'utf8') : '';
+// Each entry keeps the comment lines above it (its lead), so the notes of other sections stay where they stand.
+const merged = new Map();
+let lead = '', cur = null;
+for (const line of text.split('\n')) {
+  const m = line.match(/^([^\s#][^:]*):\s*$/);
+  if (m) { cur = { lead, body: line + '\n' }; merged.set(m[1].trim(), cur); lead = ''; }
+  else if (line.startsWith('#') || (!cur && line.trim())) lead += line + '\n';
+  else if (line.trim() && cur) cur.body += line + '\n';
+}
+const tail = lead;
+for (const id of shared) {
+  const e = merged.get(id);
+  merged.set(id, { lead: e ? e.lead : '', body: markerYaml(id, M[id]) });
+}
+fs.mkdirSync(path.dirname(sfile), { recursive: true });
+const out = [...merged.values()].map(e => e.lead + e.body).join('') + tail;
+fs.writeFileSync(sfile, (text.trim() ? '' : '# Markers that more than one page shows.\n') + out);
 console.log(`wrote ${pages.length} pages in ${SEC}`);

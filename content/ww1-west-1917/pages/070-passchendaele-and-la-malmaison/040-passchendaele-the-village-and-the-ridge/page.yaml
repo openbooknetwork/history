@@ -1,0 +1,38 @@
+# Written by content/ww1-west-1917/.plans/passchendaele-1917.mjs. Change it there and run it again.
+title: "Passchendaele: the Village and the Ridge"
+date: "6 and 10 November 1917"
+when: 1917-11-06
+zones: []
+routes: []
+sources:
+  - "C. E. W. Bean, The Official History of Australia in the War of 1914–1918, vol. IV, The A.I.F. in France: 1917 (1933), chapter XXII"
+  - "Michael S. LoCicero, A Moonlight Massacre: The Night Operation on the Passchendaele Ridge, 2nd December 1917, PhD thesis, University of Birmingham (2011)"
+  - "Wikipedia, \"Second Battle of Passchendaele\""
+  - "Wikipedia, \"Battle of Passchendaele\""
+bbox: [2.94978, 50.87377, 3.06373, 50.93166]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[3.01565, 50.89685], [3.01086, 50.89591], [3.00583, 50.8963], [3.00419, 50.89689], [2.99656, 50.89401], [2.9939, 50.89411], [2.99154, 50.89516], [2.99048, 50.89493], [2.98674, 50.89733], [2.98236, 50.89773], [2.98061, 50.89835], &ref_0 [2.9768, 50.89835]], width: 120, id: ravebeek, name: 'The Ravebeek, shelled into a swamp between the Bellevue spur and the ridge of Passchendaele'}
+    - {path: [*ref_0, [2.96643, 50.90074], [2.9593, 50.9014], [2.95453, 50.90122], [2.95408, 50.90163], [2.95448, 50.90205], [2.95027, 50.90471], [2.94784, 50.90708], [2.94786, 50.90814], [2.94716, 50.90849]], width: 60, id: stroombeek, name: 'The Stroombeek, below the Gravenstafel ridge'}
+    - {path: [[2.97941, 50.91368], [2.97709, 50.91303], [2.97471, 50.91385], [2.97035, 50.91316], [2.96712, 50.91229], [2.96679, 50.91166], [2.9651, 50.91103], [2.9581, 50.90957], [2.95345, 50.90963], [2.94716, 50.90849], [2.94526, 50.90867]], width: 60, id: lekkerboterbeek, name: 'The Lekkerboterbeek, flooded, on the Fifth Army’s front'}
+    - {path: [[3.00252, 50.91921], [2.99555, 50.9181], [2.99087, 50.9167], [2.98943, 50.91568], [2.9848, 50.91407], [2.97953, 50.9137]], width: 60, id: lekkerboterbeek, name: 'The Lekkerboterbeek, flooded, on the Fifth Army’s front'}
+  units:
+    - {side: british, type: infantry, at: [2.983, 50.9155], width: 900, depth: 300, facing: 40, id: brit-1st, name: '1st Division, II Corps (Second Army): 10 November, a German counter-attack breaks into the gap between two of its battalions'}
+    - {side: british, type: infantry, at: [3.0045, 50.9155], width: 1300, depth: 300, facing: 15, id: cdn-1, name: '1st Canadian Division, Canadian Corps under Arthur Currie: Mosselmarkt and Goudberg on 6 November, the crossroads and Venture Farm on 10 November'}
+    - {side: british, type: infantry, at: [3.0245, 50.9055], width: 900, depth: 300, facing: 25, id: cdn-2, name: '2nd Canadian Division, Canadian Corps under Arthur Currie: takes Passchendaele on 6 November in under three hours'}
+    - {side: british, type: camp, at: [2.962, 50.884], width: 300, depth: 300, facing: 50, id: canadian-corps, name: 'Headquarters of the Canadian Corps under Arthur Currie: four divisions'}
+    - {side: german, type: infantry, at: [3.009, 50.9225], width: 1300, depth: 300, facing: 195, id: div-4-44r, name: 'Regiments of the 4th and 44th Reserve Divisions, in the line from 9 November: hold Hill 52 and Westroosebeke'}
+    - {side: german, type: infantry, at: [3.04, 50.9225], width: 900, depth: 300, facing: 225, id: div-11, name: '11th Division, in place of the 39th from 3 November: loses the village, Mosselmarkt and Goudberg on 6 November; relieved on 9 November'}
+    - {side: german, type: camp, at: [3.052, 50.913], width: 300, depth: 300, facing: 230, id: gruppe-ypern, name: 'Headquarters of Group Ypres under Alfred zu Dohna-Schlobitten, which holds the ridge'}
+  arrows:
+    - {side: british, path: [[3.01, 50.8955], [3.017, 50.8995], [3.022, 50.9035]], width: 300, id: cdn-2-village, name: '6 November: the 2nd Canadian Division takes Passchendaele, against pillboxes at its north end'}
+    - {side: british, path: [[2.992, 50.9055], [2.996, 50.9085], [2.999, 50.9125]], width: 280, id: cdn-1-green-line, name: '6 November: the 1st Canadian Brigade advances past Vine Cottages to the Green Line by Mosselmarkt and Goudberg by 8 a.m.'}
+    - {side: german, path: [[3.025, 50.9085], [3.031, 50.9145], [3.036, 50.92]], width: 220, id: div-11-falls-back, name: '6 November: the 11th Division loses the village, Mosselmarkt and Goudberg', style: dashed}
+    - {side: british, path: [[3.008, 50.9105], [3.01, 50.9135], [3.012, 50.9165]], width: 220, id: cdn-1-crossroads, name: '10 November, in a rainstorm: the 2nd Canadian Brigade takes the crossroads and Venture Farm, short of the summit of Hill 52'}
+    - {side: german, path: [[2.999, 50.9255], [2.994, 50.9225], [2.989, 50.919]], width: 220, id: div-4-44r-counter-attack, name: '10 November: the German counter-attack into the gap in the British 1st Division'}
+    - {side: british, path: [[2.987, 50.92], [2.985, 50.9185], [2.983, 50.9175]], width: 180, id: brit-1st-driven-back, name: '10 November: the Munster Fusiliers are cut off and the South Wales Borderers driven back', style: dashed}
+    - {side: british, path: [[2.999, 50.913], [2.995, 50.9145], [2.992, 50.9155]], width: 160, id: cdn-1-flank, name: '10 November: the 2nd Canadian Brigade fills the gap and throws back a flank along the corps boundary'}
+  clashes:
+    - {at: [2.9895, 50.9195], size: 220}
+markers: [passchendaele-the-village-and-the-ridge-currie, passchendaele-the-village-and-the-ridge-dohna-schlobitten, passchendaele-the-village-and-the-ridge-passchendaele, passchendaele-the-village-and-the-ridge-mosselmarkt, passchendaele-the-village-and-the-ridge-hill-52, passchendaele-the-village-and-the-ridge-westroosebeke]

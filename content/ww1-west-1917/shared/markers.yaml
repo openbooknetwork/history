@@ -1,0 +1,29 @@
+# Markers that pages of more than one `when` switch on by id. lnglat is [longitude, latitude].
+# icon: a Lucide icon name. color: a family, or leave out for the accent colour.
+# One id has one note, so a marker here has a label and no note.
+# --- 050 Ypres in the rain ---
+# Shown on pilckem-ridge (31 July) and verdun-and-hill-70 (20 August).
+ypres-aug-1917:
+  lnglat: [2.885, 50.851]
+  icon: landmark
+  color: belgian
+  label: "Ypres"
+bapaume:
+  lnglat: [2.85, 50.103]
+  icon: landmark
+  label: "Bapaume"
+noyon:
+  lnglat: [2.999, 49.581]
+  icon: landmark
+  label: "Noyon"
+saint-quentin:
+  lnglat: [3.287, 49.847]
+  icon: landmark
+  label: "Saint-Quentin"
+# --- 040 Messines and the Americans ---
+# Shown on haigs-flanders-plan (6 June) and before-ypres (mid July). Written by .plans/pages040.mjs.
+ypres:
+  lnglat: [2.885, 50.851]
+  icon: castle
+  color: british
+  label: "Ypres"

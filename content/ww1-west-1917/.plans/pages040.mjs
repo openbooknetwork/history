@@ -43,8 +43,9 @@ const route = (name, color, coords, extra = {}) => ({ type: 'Feature',
   properties: { name, style: 'solid', arrows: true, color, ...extra },
   geometry: { type: 'LineString', coordinates: coords } });
 
-// Ypres is marked on two pages of different dates under one id: a label and no note, the same on both.
-const ypres = { lnglat: P.ypres, icon: 'castle', color: 'british', label: 'Ypres' };
+// Ypres is marked on two pages of different dates under one id: a label and no note. Markers are one set for the
+// whole story, so it is defined once, in the story's shared/markers.yaml, and both pages list the id alone.
+const ypres = { lnglat: P.ypres, icon: 'castle', color: 'british', label: 'Ypres', shared: true };
 
 const pages = [
   { dir: '010-haigs-flanders-plan',
@@ -154,7 +155,7 @@ for (const p of pages) {
   lines.push('sources:', ...p.sources.map(s => `  - ${q(s)}`));
   fs.writeFileSync(path.join(dir, 'page.yaml'), lines.join('\n') + '\n');
   fs.writeFileSync(path.join(dir, 'markers.yaml'),
-    HEAD + Object.entries(p.markers).map(([id, m]) => yamlMarker(id, m)).join('\n') + '\n');
+    HEAD + Object.entries(p.markers).filter(([, m]) => !m.shared).map(([id, m]) => yamlMarker(id, m)).join('\n') + '\n');
   const rdir = path.join(dir, 'routes');
   fs.rmSync(rdir, { recursive: true, force: true });
   if (p.routeFiles) {
@@ -163,4 +164,30 @@ for (const p of pages) {
       fs.writeFileSync(path.join(rdir, `${id}.geojson`), JSON.stringify(f) + '\n');
   }
 }
+// The shared markers of this section, in content/ww1-west-1917/shared/markers.yaml: the block of section 040 is
+// written again where it stands (at the end where it is not there yet), and every other line is kept byte for byte,
+// in its place, so that this generator and the other sections' generators can run in any order.
+const SHARED = 'content/ww1-west-1917/shared/markers.yaml';
+const OURS = ['# --- 040 Messines and the Americans ---',
+  '# Shown on haigs-flanders-plan (6 June) and before-ypres (mid July). Written by .plans/pages040.mjs.'];
+const shared = {};
+for (const p of pages) for (const [id, m] of Object.entries(p.markers)) if (m.shared) shared[id] = m;
+const ownBlock = [...OURS, ...Object.entries(shared).map(([id, m]) => yamlMarker(id, m).trimEnd())].join('\n');
+const text = fs.existsSync(SHARED) ? fs.readFileSync(SHARED, 'utf8') : '';
+const lines = text.split('\n');
+if (lines.length && lines[lines.length - 1] === '') lines.pop();
+// drop our comment lines and our markers' entries (the id line and its indented lines), wherever they are
+const out = [];
+let at = -1;
+for (let i = 0; i < lines.length; i++) {
+  const id = (lines[i].match(/^([^\s#][^:]*):\s*$/) || [])[1];
+  if (OURS.includes(lines[i]) || (id && id in shared)) {
+    if (at < 0) at = out.length;
+    if (id) while (i + 1 < lines.length && /^\s+\S/.test(lines[i + 1])) i++;
+    continue;
+  }
+  out.push(lines[i]);
+}
+out.splice(at < 0 ? out.length : at, 0, ownBlock);
+fs.writeFileSync(SHARED, out.join('\n') + '\n');
 console.log(`wrote ${pages.length} pages to ${SEC}`);

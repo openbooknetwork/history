@@ -1,0 +1,43 @@
+# Written by content/ww1-west-1917/.plans/cambrai-1917.mjs. Change it there and run it again.
+title: "Cambrai: the German counter-attack"
+date: "30 November – 7 December 1917"
+when: 1917-11-30
+zones: []
+routes: []
+sources:
+  - "Alexander Fasse, Im Zeichen des \"Tankdrachen\". Die Kriegführung an der Westfront 1916-1918 (dissertation, Humboldt-Universität zu Berlin)."
+  - "Wikipedia, \"Battle of Cambrai (1917)\"."
+  - "Australian War Memorial, \"Battle of Cambrai\"."
+  - "National Army Museum, \"1917: Year of stalemate\"."
+  - "Michael S. LoCicero, A Moonlight Massacre: The Night Operation on the Passchendaele Ridge, 2nd December 1917, PhD thesis, University of Birmingham (2011)."
+  - "Eric B. Setzekorn, Joining the Great War, April 1917–April 1918, US Army Center of Military History (2017)."
+bbox: [3.01892, 50.02811, 3.24871, 50.19094]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[3.20675, 50.03], [3.20289, 50.04568], [3.21917, 50.07465], [3.22918, 50.08328], [3.23894, 50.08955], [3.24439, 50.09654], [3.24138, 50.10724], [3.23463, 50.10981], [3.19744, 50.11799], [3.18133, 50.13117], [3.19142, 50.15237], [3.21209, 50.1732], [3.24606, 50.2]], width: 60, id: saint-quentin-canal, name: 'The Saint-Quentin Canal, the canalised Escaut, by Banteux, Masnières and Marcoing'}
+  works:
+    - {side: neutral, path: [[3.052, 50.05], [3.068, 50.08], [3.08, 50.1], [3.083, 50.115], [3.078, 50.135], [3.071, 50.155], [3.068, 50.172], [3.066, 50.192]], width: 50, id: canal-du-nord, name: 'The Canal du Nord, unfinished and dry'}
+    - {side: neutral, path: [[3.025, 50.136], [3.06, 50.141], [3.1, 50.15], [3.13, 50.158], [3.159, 50.166], [3.2, 50.172], [3.232, 50.176]], width: 30, id: bapaume-cambrai-road, name: The Roman road from Bapaume to Cambrai}
+  units:
+    - {side: british, type: infantry, at: [3.11, 50.123], width: 3000, depth: 450, facing: 30, id: british-north, name: 'British divisions of the northern part of the salient: hold at Bourlon, then fall back to the Hindenburg Line round Havrincourt, Ribécourt and Flesquières'}
+    - {side: british, type: infantry, at: [3.124, 50.08], width: 2400, depth: 450, facing: 75, id: british-south, name: 'British divisions of the southern face: broken on 30 November, then out of La Vacquerie and back from the canal'}
+    - {side: british, type: infantry, at: [3.11, 50.055], width: 1200, depth: 450, facing: 90, id: guards-division, name: 'Guards Division: retakes Gouzeaucourt on 30 November'}
+    - {side: british, type: cavalry, at: [3.095, 50.041], width: 1000, depth: 450, facing: 70, id: cavalry-corps, name: 'Cavalry Corps under Charles Kavanagh: opens the counter-attack toward Gouzeaucourt'}
+    - {side: german, type: infantry, at: [3.1, 50.163], width: 2500, depth: 450, facing: 200, id: group-arras, name: 'Group Arras under Otto von Moser: attacks west of Bourlon Wood and reaches the Bapaume–Cambrai road'}
+    - {side: german, type: infantry, at: [3.17, 50.1], width: 3000, depth: 450, facing: 250, id: group-caudry, name: 'Group Caudry under Theodor von Watter: attacks the centre of the salient'}
+    - {side: german, type: infantry, at: [3.174, 50.056], width: 2400, depth: 450, facing: 270, id: group-busigny, name: 'Group Busigny under Hugo von Kathen: strikes west at the southern face'}
+    - {side: german, type: infantry, at: [3.137, 50.058], width: 1000, depth: 450, facing: 270, id: 34th-division, name: '34th Division, on the right of Group Busigny: drives on to Gouzeaucourt'}
+    - {side: german, type: artillery, at: [3.208, 50.072], width: 2000, depth: 450, facing: 270, id: german-guns, name: 'German guns, about 1,200: a bombardment of about fifty minutes, with gas'}
+  arrows:
+    - {side: german, path: [[3.2, 50.068], [3.16, 50.066]], width: 300, id: german-bombardment, name: The German bombardment of 30 November, style: fire}
+    - {side: german, path: [[3.192, 50.048], [3.165, 50.045], [3.14, 50.048]], width: 400, id: group-busigny-attack, name: Group Busigny strikes west toward Gouzeaucourt and Fins}
+    - {side: german, path: [[3.165, 50.068], [3.145, 50.063], [3.122, 50.057]], width: 300, id: 34th-division-attack, name: The 34th Division drives into the British rear at Gouzeaucourt}
+    - {side: british, path: [[3.082, 50.06], [3.095, 50.058], [3.108, 50.056]], width: 260, id: guards-counter-attack, name: 'The Guards, cavalry and tanks counter-attack and retake Gouzeaucourt'}
+    - {side: german, path: [[3.108, 50.186], [3.103, 50.176], [3.098, 50.165]], width: 300, id: group-arras-attack, name: Group Arras attacks west of Bourlon Wood from noon}
+    - {side: british, path: [[3.135, 50.163], [3.126, 50.146], [3.117, 50.133]], width: 260, id: british-north-withdrawal, name: 'The British give up the northern part of the salient, 4 to 7 December', style: dashed}
+    - {side: british, path: [[3.205, 50.112], [3.185, 50.112], [3.15, 50.092], [3.132, 50.084]], width: 240, id: british-south-withdrawal, name: 'The British leave La Vacquerie and the east bank of the canal, 3 December', style: dashed}
+  clashes:
+    - {at: [3.122, 50.057], size: 240}
+    - {at: [3.1, 50.152], size: 220}
+markers: [cambrai-the-counter-attack-byng, cambrai-the-counter-attack-kathen, cambrai-the-counter-attack-watter, cambrai-the-counter-attack-moser, cambrai-the-counter-attack-gouzeaucourt, cambrai-the-counter-attack-la-vacquerie]

@@ -1,0 +1,35 @@
+step: build
+task: audit-story
+status: pass
+round: 2
+round_2: "Read the two changed sentences of edit-story-1ca49c0a round 6: Hindenburg now introduced in full on amiens-the-black-day ('his superior, Field Marshal Paul von Hindenburg', names.md 010.2; Ludendorff his deputy per 050.28) and shortened on albert-and-bapaume, the next page. No page before amiens-the-black-day names him as a person; both accounts of 050.19/050.20 kept. harita check prints ok. Nothing fixed, nothing sent back: every producer passes."
+fixed:            # by producer; nothing sent back
+  texts-040: 1    # hamel: "first time American soldiers fight under a foreign commander" cut
+  battle-050-amiens-1918: 1   # amiens-the-black-day: black day given to Ludendorff alone (050.20 disputed)
+  texts-070: 1    # the-note-to-wilson: Max of Baden made chancellor "on 3 October" (060.39 disputed)
+  maps-070: 1     # the-note-to-wilson: Berlin marker note and page date, in .plans/pages070.mjs, rerun
+failed: {}        # no failures sent back to any producer
+changed_files:
+  - content/ww1-west-1918/pages/040-the-second-marne/010-hamel/text/en.md
+  - content/ww1-west-1918/pages/050-amiens/011-amiens-the-black-day/text/en.md
+  - content/ww1-west-1918/pages/070-october/010-the-note-to-wilson/text/en.md
+  - content/ww1-west-1918/.plans/pages070.mjs
+  - content/ww1-west-1918/pages/070-october/010-the-note-to-wilson/page.yaml
+  - content/ww1-west-1918/pages/070-october/010-the-note-to-wilson/markers.yaml
+plan_faults:      # for the overseer to rule on; no fix made in these files
+  - file: content/ww1-west-1918/.plan/rules.md
+    wrong: "\"Foch is 'General' until 6 August 1918 and 'Marshal' from that day.\""
+    against: "The US Army Center of Military History (McGeorge and Watson, claim 040.51) gives 5 August 1918; no source read gives 6 August (040 not_found). The second-marne-the-retreat page follows the source and says 5 August. Proposed: the rule moves to 5 August."
+  - file: content/ww1-west-1918/.plan/rules.md
+    wrong: "Doubts lists the hour of the bombardment of 21 March (04:35 / 04:40) as a doubt to be told with both accounts."
+    against: "Claim 020 (Operation_Michael.wiki, Edmonds 1935 p. 162) gives both hours as two events of one account: 04:35 south-west of St Quentin, 04:40 along the whole front. The second hour is from historyofwar.org, which does not count. The page tells both as events, as the digest says. Proposed: drop it from Doubts."
+  - file: content/ww1-west-1918/.plan/research/040.yaml
+    wrong: "040.6 is 'agreed' for 'the first time American soldiers fought under a foreign commander' at Hamel."
+    against: "Only the Anzac Portal gives the 'first'; Battle_of_Hamel.wiki gives only Pershing's withdrawal of six companies. It is a 'first' the story turns on with one institution source, so 'single' at most, and claim 030.37 (Battle_of_Belleau_Wood.wiki) has the American 2nd Division under Degoutte's French XXI Corps in June. The clause is cut from the hamel page."
+unresolved:
+  - page: amiens-the-black-day
+    question: "Who called 8 August the black day of the German army: Ludendorff (050.19, four sources) or Hindenburg (050.20, Griffiths in Western_Front_(World_War_I).wiki). Told as 'Ludendorff, or by one account his superior, Field Marshal Paul von Hindenburg'."
+  - page: the-note-to-wilson
+    question: "The day Prince Max became chancellor: the day after 29 September (Spa_Conference_(29_September_1918).wiki) or 3 October (Armistice_of_11_November_1918.wiki), 060.39. Told as '30 September or 3 October 1918 by different accounts'; the page's date is now 'October 1918'."
+build: "harita check prints ok; the build without --strict, as the images are found later, warns only of images that wait. No --no-store build was needed."
+process: "Two of the three fixes are a disputed claim of the digest that a text settled in one wording (050.20, 060.39): the fact seats passed them because each claim's page list names another page (foch-plan, st-quentin-canal) than the page that tells it. A check that a text naming the subject of a disputed claim tells both accounts, on any page, would close this at its cause."

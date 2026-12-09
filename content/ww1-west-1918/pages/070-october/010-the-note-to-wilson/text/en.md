@@ -1,4 +1,4 @@
-Prince Max of Baden becomes chancellor of Germany on 3 October 1918, named by Kaiser Wilhelm II to head the government in the capital, [Berlin](@berlin). He follows Count Hertling, who has resigned rather than bring in a government answerable to parliament. A liberal by repute but a prince of a ruling house, he takes two Social Democrats into his cabinet. His first task is the armistice request that the supreme command at [Spa](@spa-1918-10) has insisted on.
+Kaiser Wilhelm II names Prince Max of Baden chancellor of Germany, to head the government in the capital, [Berlin](@berlin). By one account Prince Max takes office on 30 September 1918, by another on 3 October. He follows Count Hertling, who has resigned rather than bring in a government answerable to parliament. A liberal by repute but a prince of a ruling house, he takes two Social Democrats into his cabinet. His first task is the armistice request that the supreme command at [Spa](@spa-1918-10) has insisted on.
 
 @image max-of-baden
 

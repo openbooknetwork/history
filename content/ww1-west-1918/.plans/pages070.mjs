@@ -35,13 +35,13 @@ const route = (name, color, coords, extra = {}) => ({ type: 'Feature',
 
 const pages = [
   { dir: '010-the-note-to-wilson', id: 'the-note-to-wilson',
-    title: 'A Note to Wilson', date: '3 – 23 October 1918', when: '1918-10-03',
+    title: 'A Note to Wilson', date: 'October 1918', when: '1918-10-03',
     bbox: [0.5, 47.2, 14.5, 54.0],
     zones: ['german-1918-10-05'],
     routes: [], routeFiles: {},
     markers: {
       'berlin': { lnglat: P.berlin, icon: 'landmark', color: 'german', label: 'Berlin',
-        note: 'Prince Max of Baden made chancellor, 3 October 1918' },
+        note: 'Prince Max of Baden heads the government, October 1918' },
       'spa-1918-10': { lnglat: P.spa, icon: 'flag', color: 'german', label: 'Spa',
         note: 'The supreme command, which demanded the truce, October 1918' },
     },

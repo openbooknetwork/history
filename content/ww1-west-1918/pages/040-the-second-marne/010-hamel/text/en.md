@@ -4,7 +4,7 @@ A month into his command of the Australian Corps, Lieutenant General John Monash
 
 @image hamel-mark-v-tank
 
-Three Australian brigades make the attack. With them go four companies of the American 33rd Division, a platoon in each Australian company: the first time American soldiers fight under a foreign commander. On 3 July Pershing, the American commander, holds back six more.
+Three Australian brigades make the attack. With them go four companies of the American 33rd Division, a platoon in each Australian company. On 3 July Pershing, the American commander, holds back six more.
 
 In the night the tanks come up while aircraft bomb Hamel to drown the noise of their engines. At 03:10 on 4 July the creeping barrage opens, and the infantry follow close behind it against two divisions of Marwitz's German 2nd Army. They take Pear Trench, [Vaire Wood](@vaire-wood), [Hamel Wood](@hamel-wood) and the village, on a front of about 6 km. Monash has timed the battle at 90 minutes; it takes 93. Across the Somme, at [Ville-sur-Ancre](@ville-sur-ancre), Australians stage a feint and seize the German trenches east of the village.
 

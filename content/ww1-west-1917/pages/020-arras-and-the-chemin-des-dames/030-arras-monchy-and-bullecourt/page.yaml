@@ -1,0 +1,51 @@
+# Written by content/ww1-west-1917/.plans/arras-1917.mjs. Change it there and run it again.
+title: "Arras: Monchy and Bullecourt"
+date: "10–14 April 1917"
+when: 1917-04-10
+zones: []
+routes: []
+sources:
+  - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. IX."
+  - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. XI."
+  - "Wikipedia, \"Battle of Arras (1917)\"."
+  - "Wikipedia, \"Battle of Vimy Ridge\"."
+  - "Wikipedia, \"Nivelle offensive\"."
+  - "Wikipedia, \"First Battle of Bullecourt\"."
+bbox: [2.7, 50.155, 3.1, 50.415]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.7, 50.299], [2.74, 50.298], [2.77, 50.297], [2.79, 50.298], [2.81, 50.3], [2.83, 50.3], [2.848, 50.299], [2.873, 50.297], [2.89, 50.296], [2.91, 50.298], [2.935, 50.309], [2.965, 50.322], [2.995, 50.331], [3.035, 50.346], [3.09, 50.368]], width: 50, id: scarpe, name: The Scarpe}
+    - {path: [[2.72, 50.212], [2.76, 50.218], [2.8, 50.228], [2.835, 50.235], [2.858, 50.241], [2.869, 50.249], [2.886, 50.255], [2.905, 50.261], [2.935, 50.268], [2.965, 50.272]], width: 25, id: cojeul, name: The Cojeul}
+  works:
+    - {side: german, style: trench, width: 60, id: hindenburg-line, name: 'The Hindenburg Line, from Wancourt to the re-entrant between Bullecourt and Quéant', path: [[2.866, 50.253], [2.882, 50.236], [2.9, 50.219], [2.915, 50.205], [2.93, 50.199], [2.95, 50.205], [2.968, 50.197], [2.982, 50.184], [2.995, 50.17]]}
+  units:
+    - {side: british, type: infantry, at: [2.773, 50.39], width: 1700, depth: 750, facing: 75, id: can-4, name: '4th Canadian Division, Byng’s Canadian Corps: the crest of Hill 145, then the Pimple, taken by its 10th Brigade on 12 April'}
+    - {side: british, type: infantry, at: [2.793, 50.369], width: 1300, depth: 750, facing: 85, id: can-3, name: '3rd Canadian Division, Canadian Corps: on the ridge'}
+    - {side: british, type: infantry, at: [2.809, 50.355], width: 1300, depth: 750, facing: 90, id: can-2, name: '2nd Canadian Division, Canadian Corps: Thélus and the Brown Line taken on 10 April'}
+    - {side: british, type: infantry, at: [2.815, 50.341], width: 1300, depth: 750, facing: 95, id: can-1, name: '1st Canadian Division, Canadian Corps: the Brown Line taken on 10 April'}
+    - {side: british, type: infantry, at: [2.872, 50.31], width: 1500, depth: 750, facing: 90, id: div-4, name: '4th Division, Allenby’s Third Army: holding Fampoux'}
+    - {side: british, type: infantry, at: [2.862, 50.29], width: 2000, depth: 750, facing: 95, id: vi-corps, name: 'VI Corps, Third Army: Feuchy taken by 10 April, thrown back in the attack of 14 April'}
+    - {side: british, type: infantry, at: [2.88, 50.272], width: 1300, depth: 700, facing: 95, id: div-37, name: '37th Division, Third Army: pushed on to Monchy-le-Preux, with heavy losses near the village'}
+    - {side: british, type: infantry, at: [2.871, 50.247], width: 1800, depth: 750, facing: 95, id: third-army-south, name: 'The right of the Third Army: Héninel, Wancourt and 2,000 yards of the Hindenburg Line taken on 12 April'}
+    - {side: british, type: armour, at: [2.941, 50.188], width: 800, depth: 700, facing: 20, id: tanks-bullecourt, name: 'Eleven tanks at Bullecourt, 11 April: four at the start line in time, and all fail'}
+    - {side: british, type: infantry, at: [2.927, 50.18], width: 1100, depth: 700, facing: 20, id: aus-12-bde, name: '12th Australian Brigade, Gough’s Fifth Army: into the Hindenburg Line on the left, driven out by noon on 11 April'}
+    - {side: british, type: infantry, at: [2.955, 50.177], width: 1100, depth: 700, facing: 20, id: aus-4-bde, name: '4th Australian Brigade, some 3,000 men: into the Hindenburg Line in the re-entrant, driven out by noon on 11 April'}
+    - {side: german, type: infantry, at: [2.845, 50.374], width: 2000, depth: 750, facing: 265, id: res-79, name: 'German 79th Reserve Division, Falkenhausen’s 6th Army: off the ridge from Hill 145 on 10 April'}
+    - {side: german, type: infantry, at: [2.805, 50.403], width: 1400, depth: 750, facing: 250, id: gd-4, name: 'German 4th Guards Division: relieves the 16th Bavarian on the Pimple on 11 April, off the ridge on 13 April'}
+    - {side: german, type: infantry, at: [2.882, 50.38], width: 2600, depth: 750, facing: 265, id: div-111, name: German 111th Division in the third line near Acheville and Arleux}
+    - {side: german, type: infantry, at: [2.905, 50.318], width: 2200, depth: 750, facing: 260, id: relief-douai, name: 'German relief divisions from Douai, closing the gaps east of Arras from 10 April'}
+    - {side: german, type: infantry, at: [2.906, 50.266], width: 3000, depth: 750, facing: 265, id: relief-douai, name: 'German relief divisions from Douai, closing the gaps east of Arras from 10 April'}
+    - {side: german, type: infantry, at: [2.954, 50.203], width: 2200, depth: 700, facing: 200, id: wurt-27, name: 'German 27th (Württemberg) Division, with the guns of the 2nd Guard Reserve and 220th Divisions: the Australians driven out by noon'}
+  arrows:
+    - {side: british, path: [[2.792, 50.333], [2.8, 50.344], [2.805, 50.35]], width: 160, id: canadian-brown-line, name: The 1st and 2nd Canadian Divisions take Thélus and the Brown Line on 10 April}
+    - {side: german, path: [[2.782, 50.378], [2.805, 50.377], [2.828, 50.375]], width: 130, id: res-79-withdrawal, name: The Germans pull back off the ridge from Hill 145 on 10 April, style: dashed}
+    - {side: german, path: [[2.762, 50.402], [2.778, 50.404], [2.792, 50.404]], width: 120, id: gd-4-withdrawal, name: The 4th Guards Division gives up the Pimple on 12 April and the last positions on the ridge on 13 April, style: dashed}
+    - {side: british, path: [[2.845, 50.282], [2.858, 50.276], [2.87, 50.273]], width: 160, id: monchy-advance, name: The British push on to Monchy-le-Preux}
+    - {side: british, path: [[2.828, 50.25], [2.848, 50.247], [2.871, 50.25]], width: 150, id: wancourt-advance, name: Héninel and Wancourt taken on 12 April}
+    - {side: british, path: [[2.94, 50.181], [2.948, 50.192], [2.952, 50.199]], width: 140, id: australian-attack, name: The Australians attack at 4.45 a.m. on 11 April with no creeping barrage and break into the line}
+    - {side: german, path: [[2.975, 50.212], [2.962, 50.203], [2.952, 50.19]], width: 140, id: wurt-27-counter-attack, name: The 27th Division counter-attacks and drives the Australians out by about noon}
+  clashes:
+    - {at: [2.894, 50.27], size: 420}
+    - {at: [2.945, 50.196], size: 380}
+markers: [arras-monchy-and-bullecourt-byng, arras-monchy-and-bullecourt-allenby, arras-monchy-and-bullecourt-gough, arras-monchy-and-bullecourt-falkenhausen, arras-monchy-and-bullecourt-pimple, arras-monchy-and-bullecourt-monchy, arras-monchy-and-bullecourt-bullecourt]

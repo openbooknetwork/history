@@ -1,0 +1,52 @@
+# Written by content/ww1-west-1917/.plans/arras-1917.mjs. Change it there and run it again.
+title: "Arras: Vimy Ridge and the Scarpe"
+date: "9 April 1917"
+when: 1917-04-09
+zones: []
+routes: []
+sources:
+  - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. VIII."
+  - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. XI."
+  - "National Army Museum, \"1917: Year of stalemate\"."
+  - "Wikipedia, \"Battle of Arras (1917)\"."
+  - "Wikipedia, \"Battle of Vimy Ridge\"."
+  - "Wikipedia, \"Nivelle offensive\"."
+bbox: [2.7, 50.155, 3.1, 50.415]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.7, 50.299], [2.74, 50.298], [2.77, 50.297], [2.79, 50.298], [2.81, 50.3], [2.83, 50.3], [2.848, 50.299], [2.873, 50.297], [2.89, 50.296], [2.91, 50.298], [2.935, 50.309], [2.965, 50.322], [2.995, 50.331], [3.035, 50.346], [3.09, 50.368]], width: 50, id: scarpe, name: The Scarpe}
+    - {path: [[2.72, 50.212], [2.76, 50.218], [2.8, 50.228], [2.835, 50.235], [2.858, 50.241], [2.869, 50.249], [2.886, 50.255], [2.905, 50.261], [2.935, 50.268], [2.965, 50.272]], width: 25, id: cojeul, name: The Cojeul}
+  works:
+    - {side: german, style: trench, width: 60, id: hindenburg-line, name: 'The Hindenburg Line, from Wancourt to the re-entrant between Bullecourt and Quéant', path: [[2.866, 50.253], [2.882, 50.236], [2.9, 50.219], [2.915, 50.205], [2.93, 50.199], [2.95, 50.205], [2.968, 50.197], [2.982, 50.184], [2.995, 50.17]]}
+  units:
+    - {side: british, type: infantry, at: [2.757, 50.382], width: 1300, depth: 750, facing: 80, id: can-4, name: '4th Canadian Division, Byng’s Canadian Corps: held up before Hill 145'}
+    - {side: british, type: infantry, at: [2.783, 50.368], width: 1300, depth: 750, facing: 80, id: can-3, name: '3rd Canadian Division, Canadian Corps: on the Black Line'}
+    - {side: british, type: infantry, at: [2.788, 50.354], width: 1300, depth: 750, facing: 85, id: can-2, name: '2nd Canadian Division, Canadian Corps: on the Black Line'}
+    - {side: british, type: infantry, at: [2.794, 50.34], width: 1300, depth: 750, facing: 90, id: can-1, name: '1st Canadian Division, Canadian Corps: on the Black Line'}
+    - {side: british, type: infantry, at: [2.838, 50.313], width: 1500, depth: 750, facing: 90, id: div-9, name: '9th (Scottish) Division, Allenby’s Third Army: through the second German line at Athies'}
+    - {side: british, type: infantry, at: [2.864, 50.316], width: 1500, depth: 750, facing: 90, id: div-4, name: '4th Division, Third Army: through the 9th, the third line at Fampoux taken'}
+    - {side: british, type: infantry, at: [2.826, 50.285], width: 2600, depth: 750, facing: 95, id: vi-corps, name: 'VI Corps, Third Army: the 12th and 15th (Scottish) Divisions, Observation Ridge and The Triangle carried in the afternoon'}
+    - {side: british, type: infantry, at: [2.856, 50.283], width: 1600, depth: 700, facing: 95, id: div-37, name: '37th Division, Third Army: two brigades, stopped at the uncut wire of the third line about 7 p.m.'}
+    - {side: british, type: infantry, at: [2.822, 50.258], width: 2400, depth: 750, facing: 100, id: third-army-south, name: 'The right of the Third Army, south of the Cambrai road towards the Cojeul'}
+    - {side: british, type: infantry, at: [2.927, 50.176], width: 1100, depth: 700, facing: 20, id: aus-12-bde, name: '12th Australian Brigade, 4th Australian Division, Gough’s Fifth Army: waiting before Bullecourt'}
+    - {side: british, type: infantry, at: [2.95, 50.172], width: 1100, depth: 700, facing: 20, id: aus-4-bde, name: '4th Australian Brigade, 4th Australian Division: waiting, the attack put off because the wire is not cut'}
+    - {side: german, type: infantry, at: [2.772, 50.399], width: 1200, depth: 750, facing: 260, id: bav-16, name: 'German 16th Bavarian Division, Falkenhausen’s 6th Army: holding the Pimple'}
+    - {side: german, type: infantry, at: [2.815, 50.358], width: 2000, depth: 750, facing: 265, id: res-79, name: 'German 79th Reserve Division: holding the centre of the ridge, Vimy cleared at about 6 p.m.'}
+    - {side: german, type: infantry, at: [2.783, 50.381], width: 1000, depth: 700, facing: 260, id: res-79, name: 'German 79th Reserve Division: holding Hill 145, the highest point of the ridge'}
+    - {side: german, type: infantry, at: [2.88, 50.376], width: 2600, depth: 750, facing: 265, id: div-111, name: 'German 111th Division: up by late evening, in the third line near Acheville and Arleux'}
+    - {side: german, type: infantry, at: [2.9, 50.315], width: 2200, depth: 750, facing: 260, id: arras-front, name: 'The 6th Army’s front divisions east of Arras: their first two lines lost, many men taken in their dugouts'}
+    - {side: german, type: infantry, at: [2.874, 50.272], width: 3200, depth: 750, facing: 265, id: arras-front, name: 'The 6th Army’s front divisions east of Arras: their first two lines lost, many men taken in their dugouts'}
+    - {side: german, type: infantry, at: [2.946, 50.322], width: 3200, depth: 800, facing: 250, id: relief-douai, name: 'Five German relief divisions from behind Douai, beginning to reach the field in the evening'}
+    - {side: german, type: infantry, at: [2.952, 50.2], width: 2200, depth: 700, facing: 200, id: wurt-27, name: German 27th (Württemberg) Division in the Hindenburg Line before Bullecourt}
+  arrows:
+    - {side: british, path: [[2.735, 50.352], [2.755, 50.356], [2.772, 50.358]], width: 220, id: canadian-advance, name: The Canadians go up the ridge in the snow at 5.30 a.m. and take the Black Line}
+    - {side: german, path: [[2.842, 50.366], [2.828, 50.369], [2.815, 50.371]], width: 140, id: res-79-counter-attack, name: The 79th Reserve Division counter-attacks at about 6 p.m. and clears the Canadians out of Vimy}
+    - {side: german, path: [[2.95, 50.385], [2.925, 50.38], [2.9, 50.377]], width: 160, id: div-111-up, name: The 111th Division comes up to the third line by late evening}
+    - {side: british, path: [[2.79, 50.31], [2.815, 50.313], [2.835, 50.308], [2.86, 50.307]], width: 200, id: scarpe-north-advance, name: 'The 9th Division breaks the second line at Athies, and the 4th passes through to Fampoux'}
+    - {side: british, path: [[2.79, 50.287], [2.812, 50.287], [2.838, 50.283], [2.85, 50.283]], width: 200, id: scarpe-south-advance, name: 'VI Corps carries Observation Ridge in the afternoon, and the 37th Division passes through'}
+    - {side: german, path: [[3.025, 50.346], [2.99, 50.334], [2.954, 50.324]], width: 180, id: relief-douai-up, name: The German reserves begin to arrive in the evening}
+  clashes:
+    - {at: [2.766, 50.381], size: 450}
+    - {at: [2.865, 50.279], size: 450}
+markers: [arras-vimy-and-the-scarpe-byng, arras-vimy-and-the-scarpe-allenby, arras-vimy-and-the-scarpe-gough, arras-vimy-and-the-scarpe-falkenhausen, arras-vimy-and-the-scarpe-hill-145, arras-vimy-and-the-scarpe-vimy, arras-vimy-and-the-scarpe-fampoux]

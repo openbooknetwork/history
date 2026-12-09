@@ -7,8 +7,22 @@ draft: true   # a brief alone so far: a build leaves the story out until --story
 languages: [en]
 default_language: en
 # A first extent and first lists, for the survey. The map design settles them, and the families.
-extent: [-1.5, 47.0, 8.5, 51.8]
-land: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-countries: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-families: {}
-smoothing: 4
+extent: [-1.5, 46.8, 25.0, 57.5]
+land: [France, Belgium, Luxembourg, Germany, Denmark, Poland, Russia, Lithuania]
+countries: [France, Belgium, Luxembourg, Netherlands, Germany, United Kingdom, Switzerland, Denmark, Sweden, Poland, Russia, Lithuania, Latvia, Belarus, Ukraine, Czechia, Austria, Slovakia, Hungary]
+families:
+  entente: {priority: 0, color: '#8a6d1f', color_dark: '#c9a24a', pattern: hatch, aliases: [allies]}
+  german: {priority: 1, color: '#5c6370', color_dark: '#a3acb9', aliases: [germany, german-empire]}
+  british: {priority: 2, color: '#a06b1f', color_dark: '#d19b4a', aliases: [britain, bef, uk]}
+  french: {priority: 3, color: '#6a4f8f', color_dark: '#a68bd0', pattern: hatch, aliases: [france]}
+  american: {priority: 4, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [usa, aef, us]}
+  belgian: {priority: 5, color: '#e0b100', color_dark: '#ffd84d', pattern: dots, aliases: [belgium]}
+  australian: {priority: 6, color: '#2a7f62', color_dark: '#5fbf9a', pattern: hatch, aliases: [australia, aif]}
+  canadian: {priority: 7, color: '#b22222', color_dark: '#e8615f', aliases: [canada]}
+  new-zealand: {priority: 8, color: '#1f5f7a', color_dark: '#5ea3c4', pattern: dots, aliases: [nz]}
+  portuguese: {priority: 9, color: '#8d6e63', color_dark: '#c4a69a', pattern: hatch, aliases: [portugal]}
+  italian: {priority: 10, color: '#4e7a3f', color_dark: '#83b06f', aliases: [italy]}
+  netherlands: {priority: 11, color: '#e8650a', color_dark: '#ff8f40', pattern: hatch, aliases: [dutch]}
+  russian: {priority: 12, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [russia]}
+  sailors: {priority: 13, color: '#c8102e', color_dark: '#e63946', pattern: cross, aliases: [councils, revolution]}
+max_zoom: 14

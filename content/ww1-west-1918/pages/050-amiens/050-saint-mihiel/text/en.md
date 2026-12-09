@@ -1,0 +1,9 @@
+South of [Verdun](@verdun) the Germans hold a wedge pushed into the allied front, roughly a triangle 32 km from base to point and 56 km across. At the point, on the Meuse, lies the town of [Saint-Mihiel](@saint-mihiel). The salient blocks the ways between Nancy and Verdun and threatens the railway from Paris to Nancy.
+
+So far the American divisions have been spread out among French and British forces. On 10 August General John J. Pershing at last gets an army of his own, the American First Army, with three American corps and a French one, and its first task is this salient. For the attack the Americans mass over half a million men, the French 110,000, and the guns number some 3,000. No single operation has yet had as many aircraft: 1,481. Pershing hopes to break through and take the fortress of [Metz](@metz) beyond.
+
+Facing them, Lieutenant General Georg Fuchs's Army Detachment C holds the front of the salient with eight divisions and two brigades. But with the allies attacking in the north, the German command no longer means to keep the salient, and on 8 September orders it given up. The allies learn of this from the written order to Army Group Gallwitz. The withdrawal begins the day before the attack.
+
+On 12 September Hunter Liggett's I Corps and Joseph T. Dickman's IV Corps attack from the south, between Pont-à-Mousson and Xivray-et-Marvoisin. The French hold the tip, while on the west side George H. Cameron's V Corps goes in from Mouilly. On 13 September the American 1st Division from the south and the 26th from the west meet at [Vigneulles](@vigneulles) and cut the salient off. German losses come to about 16,000 men and 443 guns.
+
+Metz is not attacked. Marshal Foch sends the Americans north instead, towards Sedan and Mézières, today part of Charleville-Mézières: the road to the Meuse and the Argonne.

@@ -1,0 +1,101 @@
+- id: georgette
+  title: "Georgette: the Lys"
+  date: "9 April 1918"
+  when: 1918-04-09
+  tells: >-
+    With Michael halted before Amiens on 5 April, the supreme command turns north to Flanders. "Georgette" is to
+    break the British First Army on the Lys, push the Second Army aside to the north and drive west to the Channel,
+    cutting the British off from the ports of Calais, Dunkirk and Boulogne through which they are supplied. The
+    front from east of Ypres to east of Béthune: the Belgians in the far north, Plumer's Second Army in the north and
+    centre, Horne's weak First Army in the south, with the worn Portuguese 2nd Division left alone in its centre;
+    against them Quast's 6th Army and Sixt von Armin's 4th Army, with many storm troops; the supply centre of
+    Hazebrouck behind the front. Foch's powers, widened at Beauvais on 3 April, frame what the allies can send. The
+    page stops where the bombardment of 7 April starts; the phase pages tell the fighting.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9"]
+  markers: [armentieres, festubert, estaires, hazebrouck, calais, dunkirk]
+  battles:
+    - id: lys-1918
+      phases: true
+- id: lys-the-break
+  title: "The Lys: backs to the wall"
+  date: "9–11 April 1918"
+  when: 1918-04-09
+  tells: >-
+    After a bombardment from the evening of 7 April to dawn on 9 April between Armentières and Festubert, the German
+    6th Army attacks with eight divisions and overruns the Portuguese 2nd Division on its front of about 11 km; the
+    British 40th Division to its north gives way and the 55th to its south holds. The Germans break 15 km of front
+    and reach Estaires on the Lys, where British reserves halt them. On the 10th the 6th Army takes Armentières and
+    the 4th Army attacks north of it and takes Mesen (then Messines). On 11 April Haig issues his order "with our
+    backs to the wall".
+  phase_of: lys-1918
+  markers: []
+  battles: []
+- id: lys-hazebrouck-and-kemmel
+  title: "The Lys: Hazebrouck and the Kemmelberg"
+  date: "12–29 April 1918"
+  when: 1918-04-12
+  tells: >-
+    The 6th Army drives on Hazebrouck, takes Merville and is stopped on 13 April by the 1st Australian Division,
+    with British divisions on Hinges Ridge and in Nieppe Forest; Bailleul is taken in the fighting of 13 to 15 April.
+    Plumer gives up the ground of Passendale (then Passchendaele), won in 1917, and falls back to Ypres and the Yser
+    canal in the night of 15 to 16 April, and the Belgians beat off an attack at Merkem (then Merckem) on the 17th.
+    Foch agrees on 14 April to send French reserves, and a French division takes over the Kemmelberg. The 4th Army
+    takes it on 25 and 26 April and the Scherpenberg on the 29th, and the offensive is called off that day without
+    a new break.
+  phase_of: lys-1918
+  markers: []
+  battles: []
+- id: blucher-yorck
+  title: "Blücher-Yorck: the Aisne"
+  date: "27 May – 6 June 1918"
+  when: 1918-05-27
+  tells: >-
+    To draw allied reserves from Flanders, where the supreme command still means to strike, Ludendorff turns on the
+    Chemin des Dames. Duchêne's French Sixth Army holds it, with four worn British divisions of the IX Corps sent
+    there to rest, massed in the front trenches against Pétain's instructions and with no reserves behind. On
+    27 May a bombardment of over 4,000 guns and then gas fall on them; 17 storm divisions break a 40 km gap between
+    Reims and Soissons, reach the Aisne in under six hours and the Vesle by nightfall. By 30 May, with over 50,000
+    prisoners taken, Ludendorff turns the diversion into a drive to the Marne, which comes within about 56 km of
+    Paris on 3 June in one source; another gives 70 km for the spring offensives as a whole. Short of reserves and
+    supplies, the Germans are halted on the Marne on 6 June.
+  rests_on: ["030.23", "030.24", "030.25", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31", "030.49"]
+  markers: [chemin-des-dames, soissons, reims, vesle]
+  battles:
+    - id: aisne-1918
+      phases: false
+- id: the-americans-in-the-line
+  title: "Cantigny and Belleau Wood"
+  date: "28 May – 26 June 1918"
+  when: 1918-05-28
+  tells: >-
+    On 28 May the American 1st Division takes Cantigny, the first American attack of the war, and holds it against
+    German counter-attacks for two days. On 31 May and 1 June machine-gunners of the 3rd Division help the French
+    hold the main bridge over the Marne at Château-Thierry until it is blown. The 2nd Division, with its brigade of
+    Marines, comes up the Paris-Metz highway and on 3 June stops a German attack before its line. On 6 June the
+    Marines take Hill 142 and win a foothold in Belleau Wood at the highest cost in their history so far; after
+    three weeks and six attacks the wood is theirs on 26 June, for about 9,777 American casualties.
+  rests_on: ["030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38", "030.39", "030.40", "030.41", "030.50"]
+  markers: [cantigny, chateau-thierry, belleau-wood, hill-142]
+  battles:
+    - id: cantigny-1918
+      phases: false
+    - id: belleau-wood-1918
+      phases: false
+- id: gneisenau
+  title: "Gneisenau: the Matz, and the balance of June"
+  date: "9 June – end of June 1918"
+  when: 1918-06-09
+  tells: >-
+    Ludendorff has fed reserves from Flanders into the Aisne, while Foch and Haig did not overcommit theirs.
+    "Gneisenau" is to widen the salient westward along the Matz and link it with the salient at Amiens. The French,
+    warned by prisoners, meet the bombardment of 9 June in depth; 21 German divisions on a front of about 23 miles
+    still advance about 9 miles. On 11 June Mangin strikes back at Compiègne with four divisions and 150 tanks and no
+    bombardment, and the attack is called off the next day. The balance at the end of June: the German army down from
+    5.1 to 4.2 million fighting men in six months, with too few men to make good its losses; its best-trained storm
+    troops gone; salients that lengthen the line it must hold; its lead in the west down to 207 divisions against 203;
+    and 250,000 to 300,000 Americans arriving each month.
+  rests_on: ["030.42", "030.43", "030.44", "030.45", "030.46", "030.47", "030.48", "030.51"]
+  markers: [matz, compiegne]
+  battles:
+    - id: matz-1918
+      phases: false

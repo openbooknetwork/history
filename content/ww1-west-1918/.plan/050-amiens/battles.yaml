@@ -1,0 +1,73 @@
+# battles.yaml of section 050: the battle agents and the fact checker read it.
+- id: amiens-1918
+  page: foch-plan
+  phases: true
+- id: albert-1918
+  page: albert-and-bapaume
+  phases: false
+  name: Battle of Albert
+  date: "From 21 August 1918"
+  site: Albert
+  sides:
+    - name: British Third Army
+      family: british
+      commanders: [Julian Byng]
+    - name: German 2nd Army
+      family: german
+      commanders: [Georg von der Marwitz]
+  outcome: "British victory: Albert taken on 22 August, and the German 2nd Army pushed back"
+- id: mont-saint-quentin-1918
+  page: mont-saint-quentin
+  phases: false
+  name: Battle of Mont Saint-Quentin
+  date: "31 August – 3 September 1918"
+  site: Mont Saint-Quentin, north of Péronne
+  sides:
+    - name: Australian Corps
+      family: australian
+      commanders: [John Monash]
+      strength: "The Australian 2nd Division in the first attack"
+      casualties: "AWM and the article: about 3,000"
+    - name: German LI Corps
+      family: german
+      commanders: []
+      strength: "Bean: the 5th Bavarian, 1st Reserve and 119th Divisions; AWM: five divisions"
+  outcome: "Australian victory: Péronne taken by 2 September (the article) or the night of 3 September (AWM), and the Germans fall back towards the Hindenburg Line"
+- id: drocourt-queant-1918
+  page: the-drocourt-queant-line
+  phases: false
+  name: Battle of the Drocourt-Quéant Line
+  date: "2 September 1918"
+  site: The Drocourt-Quéant line, by Dury south-east of Arras
+  sides:
+    - name: Canadian Corps, with a British division
+      family: canadian
+      commanders: [Arthur Currie]
+      strength: "Craig: the Canadian 1st and 4th Divisions and the British 4th Division; another account: the Canadian 1st and 4th and the British 52nd Division"
+      casualties: "Canadian War Museum: more than 11,000 Canadians in the week of fighting from 26 August"
+    - name: German army
+      family: german
+      commanders: []
+      casualties: "Veterans Affairs Canada: about 6,000 taken prisoner by the Canadian Corps"
+  outcome: "Canadian victory: the line broken, and the supreme command orders the retreat to the Hindenburg Line"
+- id: saint-mihiel-1918
+  page: saint-mihiel
+  phases: false
+  name: Battle of Saint-Mihiel
+  date: "12–16 September 1918"
+  site: The Saint-Mihiel salient, south of Verdun
+  sides:
+    - name: American First Army
+      family: american
+      commanders: [John J. Pershing, Hunter Liggett, Joseph T. Dickman, George H. Cameron]
+      strength: "Carter: over half a million Americans in the buildup, some 3,000 guns and 1,481 aircraft; ABMC: nearly 1,500 aircraft"
+    - name: French troops under Pershing
+      family: french
+      commanders: []
+      strength: "Carter and the article: 110,000"
+    - name: Army Detachment C
+      family: german
+      commanders: [Georg Fuchs]
+      strength: "Carter: eight full divisions and two separate brigades on the forward face, with the Metz Group and two divisions in reserve behind it"
+      casualties: "ABMC: about 16,000 men and 443 guns"
+  outcome: "American and French victory: the salient cut off at Vigneulles on 13 September, as the Germans had begun to leave it"

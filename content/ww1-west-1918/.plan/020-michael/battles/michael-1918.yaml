@@ -1,0 +1,205 @@
+# Battle plan of Operation Michael, 21 March - 5 April 1918: its ground, order of battle and five phases.
+# The battle implementor lays the phase pages out from it and the battle auditor judges them by it.
+# Each place and movement cites its claim of research/020.yaml; a reconstruction says what it rests on.
+# The water of the field: battles/michael-1918-ground.geojson holds the Somme and the Oise (Natural Earth). The
+# Ancre, the Avre and the Crozat canal are not in it: OpenStreetMap did not answer, so they are drawn as estimates
+# from their course of today (names.yaml), and the plan says so under ground.
+id: michael-1918
+name: Operation Michael
+date: "21 March – 5 April 1918"
+sources:
+  - file: .wikipedia/Operation_Michael.wiki
+    gives: "the armies and the attack front, the British line, the days of the retreat from St Quentin to the Ancre, Colincamps, Rosières and Montdidier, Mars at Arras, the line before Villers-Bretonneux, the strengths and the losses"
+    claims: ["020.2", "020.3", "020.4", "020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.19", "020.20", "020.21", "020.23", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44"]
+  - file: .wikipedia/First_Battle_of_Villers-Bretonneux.wiki
+    gives: "the 9th Australian Brigade sent to Villers-Bretonneux, Le Hamel and Hangard Wood on 30 March, the line and the German divisions of 4 April, and the counter-attack"
+    claims: ["020.33", "020.35", "020.37", "020.38", "020.39", "020.40", "020.45"]
+  - file: .wikipedia/German_spring_offensive.wiki
+    gives: "the French divisions sent, the waste of the Somme battlefield, Mars called off, and the guns, tanks and German losses"
+    claims: ["020.15", "020.21", "020.31", "020.41", "020.44"]
+  - file: .references/awm.gov.au-exhibitions-1918-battles-michael.txt
+    gives: "the German and British divisions, the two British armies forced back, and the 3rd and 4th Australian Divisions on their way"
+    claims: ["020.3", "020.4", "020.45"]
+ground:
+  field: >-
+    A front from Arras in the north by St Quentin to La Fère on the Oise (020.2), with the Flesquières salient left
+    by Cambrai in the British line (020.2) and the junction of the British and French at Barisis at its southern end
+    (020.3). Behind the British line lie the Somme and the Crozat canal, the first lines the Fifth Army falls back to
+    (020.13, 020.14, 020.16), then the Somme battlefield of 1916 and the waste of the German retreat of 1917, which
+    slows the German guns (020.21), and the Ancre, the Third Army's line from 25 March (020.23). In the north Vimy
+    Ridge is the anchor of the British line by Arras (020.32). In the west the ground rises to Villers-Bretonneux
+    east of Amiens, from which guns could ruin Amiens (020.36), with the Avre to its south (020.36) and Montdidier
+    at the southern end of the salient (020.29, 020.33). The water drawn from michael-1918-ground.geojson is the
+    Somme and the Oise; the Ancre, the Avre and the Crozat canal are not in it, as the ground command found no
+    OpenStreetMap server, and are drawn as estimates on their course of today.
+  facing: >-
+    The front runs north to south. The German armies stand east of it and face west and south-west, towards Arras,
+    Amiens and the French (020.2, 020.17); the British Third and Fifth Armies and the French on their right face
+    east (020.3).
+  front: >-
+    About 70 km from Arras to La Fère (43 miles in Operation_Michael.wiki, 020.2); the AWM gives 60 miles (020.4),
+    and the barrage of 21 March fell along about 40 miles (020.10). The drawing follows the places, Arras, the
+    Flesquières salient, St Quentin, La Fère and Barisis.
+  basis: sourced
+sides:
+  # From north to south.
+  - name: German Empire
+    family: german
+    units:
+      - { id: army-17, type: army, commander: Otto von Below, strength: unknown, claim: "020.2" }
+      - { id: army-2, type: army, commander: Georg von der Marwitz, strength: unknown, claim: "020.2" }
+      - { id: army-18, type: army, commander: Oskar von Hutier, strength: unknown, claim: "020.2" }
+      - { id: div-228, type: infantry division, strength: unknown, claim: "020.37" }
+      - { id: div-9-bavarian-reserve, type: infantry division, strength: unknown, claim: "020.37" }
+      - { id: div-guards-ersatz, type: infantry division, strength: unknown, claim: "020.37" }
+      - { id: div-19, type: infantry division, strength: unknown, claim: "020.37" }
+  - name: British Empire
+    family: british
+    units:
+      - { id: third-army, type: army, commander: Julian Byng, strength: unknown, claim: "020.3" }
+      - { id: xvii-corps, type: corps, strength: unknown, claim: "020.19" }
+      - { id: vi-corps, type: corps, strength: unknown, claim: "020.19" }
+      - { id: v-corps, type: corps, strength: unknown, claim: "020.19" }
+      - { id: whippets, type: tanks, commander: "unknown, 3rd Tank Battalion", strength: "twelve Whippets", claim: "020.28" }
+      - { id: fifth-army, type: army, commander: "Hubert Gough, then Henry Rawlinson", strength: "twelve divisions and three cavalry divisions", claim: "020.3" }
+      - { id: xix-corps, type: corps, strength: unknown, claim: "020.30" }
+      - { id: iii-corps, type: corps, strength: unknown, claim: "020.13" }
+      - { id: div-36, type: infantry division, strength: unknown, claim: "020.14" }
+      - { id: div-14, type: infantry division, strength: unknown, claim: "020.16" }
+      - { id: div-18, type: infantry division, strength: unknown, claim: "020.37" }
+      - { id: british-cavalry, type: cavalry, strength: unknown, claim: "020.38" }
+  - name: New Zealand
+    family: new-zealand
+    units:
+      - { id: nz-division, type: infantry division, strength: unknown, claim: "020.28" }
+  - name: Australia
+    family: australian
+    units:
+      - { id: aus-divisions-3-4, type: infantry divisions, strength: "two divisions", claim: "020.45" }
+      - { id: aus-9-brigade, type: infantry brigade, commander: Henry Goddard, strength: "four battalions", claim: "020.45" }
+      - { id: aus-counter-attack, type: infantry, commander: Henry Goddard, strength: "the 36th Battalion, a company of the 35th and the British 6th London", claim: "020.38" }
+      - { id: aus-flanks, type: infantry, strength: "the 33rd and 34th Battalions", claim: "020.38" }
+  - name: France
+    family: french
+    units:
+      - { id: french, type: army, commander: Philippe Pétain, strength: "three divisions on 22 March, twelve more on 23 March and thirteen on 25/26 March (Greenhalgh)", claim: "020.15" }
+phases:
+  - page: michael-st-quentin
+    title: "Michael: Saint-Quentin"
+    opens: >-
+      21 March before the bombardment. North to south: the 17th Army (Below) and the 2nd Army (Marwitz) either side of
+      the Flesquières salient, the 18th Army (Hutier) either side of St Quentin down to La Fère (020.2). Facing them
+      the Third Army (Byng) from Arras south to the salient, and the Fifth Army (Gough) from the salient down to
+      Barisis (020.3), with III Corps on its right by the Oise (020.13).
+    moves:
+      - { unit: army-17, does: "takes the Forward Zone north of the salient in the fog of the morning and is held in the Battle Zone on 21 March", basis: sourced, claim: "020.12" }
+      - { unit: army-2, does: "takes the Forward Zone south of the salient and is held in the Battle Zone; the Flesquières salient holds", basis: sourced, claim: "020.13" }
+      - { unit: army-18, does: "breaks through south-west of St Quentin about midday on 21 March and by night is through the Battle Zone from Tergnier on the Oise to Seraucourt-le-Grand", basis: sourced, claim: "020.13" }
+      - { unit: iii-corps, does: "falls back behind the Crozat canal on Gough's order, 21 March", basis: sourced, claim: "020.13" }
+      - { unit: fifth-army, does: "falls back on 22 March and loses its last footholds on the old front line", basis: sourced, claim: "020.14" }
+      - { unit: div-36, does: "falls back behind the Canal de Saint-Quentin at Sommette-Eaucourt, 22 March", basis: sourced, claim: "020.14" }
+      - { unit: third-army, does: "keeps touch with the Fifth Army on Haig's order, its right drawn back, 22 March", basis: sourced, claim: "020.14" }
+      - { unit: french, does: "the first French divisions come into the battle on the southern flank, 22 March", basis: sourced, claim: "020.14" }
+      - { unit: army-18, does: "crosses the Somme on 22 March, breaks the 14th Division at Jussy early on 23 March and crosses the Crozat canal at many points; Aubigny, Brouchy, Cugny and Eaucourt fall", basis: reconstruction, why: "020.14 and 020.16 give German troops across the Somme and the canal at Jussy; that they are the 18th Army rests on its sector, either side of St Quentin and south of it (020.2)" }
+      - { unit: div-14, does: "is broken at Jussy on the canal, 23 March", basis: sourced, claim: "020.16" }
+    decides: >-
+      The Fifth Army's front is broken south of St Quentin and the Germans are over the Somme and the Crozat canal,
+      while the Flesquières salient and the Third Army's front hold (020.13, 020.16). On 23 March Ludendorff sends
+      the three armies on diverging lines: the 17th north-west on Arras, the 2nd west along the Somme on Amiens, the
+      18th south-west on Chaulnes and Noyon (020.17). Draw the three lines as orders, not as moves of the phase.
+  - page: michael-the-somme
+    title: "Michael: the Somme and Bapaume"
+    opens: >-
+      24 March. The Germans over the Somme south of Péronne and over the Crozat canal (020.16); the Fifth Army on the
+      Somme, the French coming in on its right (020.14); the Third Army from Arras south, its XVII, VI and V Corps
+      north to south, still near its line of 21 March (020.19).
+    moves:
+      - { unit: army-2, does: "presses the right of the Third Army without pause", basis: sourced, claim: "020.19" }
+      - { unit: fifth-army, does: "loses the line of the Somme by nightfall on 24 March but for the stretch between the Omignon and the Tortille", basis: sourced, claim: "020.19" }
+      - { unit: v-corps, does: "the right of the Third Army swings back about 27 km to the line Curlu on the Somme, the Bazentins and High Wood, to keep touch with the Fifth Army", basis: sourced, claim: "020.19" }
+      - { unit: vi-corps, does: "stays little behind its line of 21 March, the hinge of the swing", basis: sourced, claim: "020.19" }
+      - { unit: xvii-corps, does: "holds near its line of 21 March by Arras", basis: sourced, claim: "020.19" }
+      - { unit: v-corps, does: "gives up Bapaume in the late evening of 24 March", basis: sourced, claim: "020.20" }
+      - { unit: army-17, does: "occupies Bapaume on 25 March", basis: reconstruction, why: "020.20 gives German troops in Bapaume on the 25th; that they are the 17th Army rests on the order of the three armies on the line Bapaume-Péronne-Ham (020.17)" }
+      - { unit: third-army, does: "falls back beyond the Ancre on Byng's order of 18:00 on 25 March; in the night a gap of over 4 miles opens between V and VI Corps", basis: sourced, claim: "020.23" }
+      - { unit: french, does: "more French divisions come in on the southern flank, twelve on 23 March and thirteen on 25/26 March (Greenhalgh)", basis: sourced, claim: "020.15" }
+      - { unit: aus-divisions-3-4, does: "on their way to the Amiens front from 25 March; a short arrow from the north", basis: reconstruction, why: "020.45 gives them on their way to plug the gap on 25 March; their road and place are not given" }
+    decides: >-
+      The British line of the Somme is gone and Bapaume is lost; the Third Army stands beyond the Ancre with a gap
+      between two of its corps (020.19, 020.20, 020.23). The German infantry tires and its guns lag on the old Somme
+      battlefield (020.21).
+  - page: michael-rosieres
+    title: "Michael: Doullens and Rosières"
+    opens: >-
+      26 March. The Third Army beyond the Ancre, a gap between V and VI Corps (020.23); XIX Corps of the Fifth Army
+      south of the Somme east of Amiens (020.30); the French on the right towards the Oise (020.14, 020.26). The 17th
+      and 2nd Armies head west, the 18th fans out to the south-west (020.27).
+    moves:
+      - { unit: nz-division, does: "closes the gap near Colincamps on the line Hamel-Serre, 26 March", basis: sourced, claim: "020.28" }
+      - { unit: whippets, does: "come out of Colincamps about 13:00 on 26 March beside the New Zealanders, in their first action", basis: sourced, claim: "020.28" }
+      - { unit: third-army, does: "gives up Bray and the Somme crossings westwards on the afternoon of 26 March, and Albert in the night of 26 to 27 March", basis: sourced, claim: "020.30" }
+      - { unit: army-18, does: "takes Roye early on 26 March and pushes on to the line Bouchoir-Guerbigny", basis: reconstruction, why: "020.29 gives German troops at Roye; that they are the 18th Army rests on its south-west line of advance (020.17, 020.27)" }
+      - { unit: army-18, does: "takes Montdidier from the French on 27 March", basis: reconstruction, why: "020.29 gives Montdidier lost by the French; the 18th Army is set on Montdidier by Ludendorff's orders of 26 March (020.27)" }
+      - { unit: french, does: "lose Montdidier on 27 March and take over more of the front south of Amiens", basis: sourced, claim: "020.26" }
+      - { unit: xix-corps, does: "fights all day on 27 March round Rosières, attacked from the north, east and north-west", basis: sourced, claim: "020.30" }
+      - { unit: army-2, does: "attacks XIX Corps round Rosières from the north, east and north-west", basis: reconstruction, why: "020.30 gives the German attacks round Rosières; that they are the 2nd Army rests on its line west along the Somme on Amiens (020.17)" }
+    decides: >-
+      At Doullens the allies give General Foch the co-ordination of their armies and agree to hold the Germans east
+      of Amiens, the French taking the front south of it (020.25, 020.26). The gap at Colincamps is closed and XIX
+      Corps holds round Rosières, while the south of the salient reaches Montdidier (020.28, 020.29, 020.30).
+  - page: michael-arras
+    title: "Michael: Mars at Arras"
+    opens: >-
+      28 March. The 17th Army east of Arras, the Third Army in front of it with Vimy Ridge as its northern anchor
+      (020.31, 020.32); in the south the Germans at Montdidier, some 60 km from their start at St Quentin (020.33).
+    moves:
+      - { unit: army-17, does: "attacks the Third Army at Arras in Operation Mars and is thrown back in a day with heavy losses and minor gains; Mars is called off", basis: sourced, claim: "020.31" }
+      - { unit: third-army, does: "holds at Arras on Vimy Ridge; the 17th Army gains only about 2 miles in the whole offensive", basis: sourced, claim: "020.32" }
+      - { unit: army-18, does: "stands at Montdidier, the southern point of the salient", basis: reconstruction, why: "020.33 gives the Germans at Montdidier, about 60 km from St Quentin; the 18th Army took it (phase 3, 020.27, 020.29)" }
+      - { unit: fifth-army, does: "passes from Gough to Rawlinson, told under 28 March; no source gives the day", basis: sourced, claim: "020.34" }
+    decides: >-
+      The attack is turned north and fails: Arras and Vimy Ridge stay British, and the offensive's gains lie in the
+      south, towards Amiens and Montdidier (020.31, 020.32, 020.33).
+  - page: michael-villers-bretonneux
+    title: "Michael: Villers-Bretonneux"
+    opens: >-
+      30 March. The 9th Australian Brigade (Goddard), sent south by Monash on 29 March, stands at Villers-Bretonneux
+      (020.45). The line before the town runs north-west to south-east: the British 14th (Light) Division by Le
+      Hamel, the 9th Australian Brigade with its 35th Battalion in the line, the British 18th (Eastern) Division
+      (020.37). Facing them, north to south, the German 228th, 9th Bavarian Reserve, Guards Ersatz and 19th Divisions
+      (020.37). South of the salient the 18th Army faces the French, by the Avre (020.35, 020.36).
+    moves:
+      - { unit: army-18, does: "renews its attack on the French south of the salient, 30 March", basis: sourced, claim: "020.35" }
+      - { unit: army-2, does: "attacks towards Amiens on 30 March: turned back near Le Hamel, it gains ground at Hangard Wood", basis: sourced, claim: "020.35" }
+      - { unit: div-228, does: "drives the 14th Division back near Le Hamel, 4 April", basis: sourced, claim: "020.37" }
+      - { unit: div-14, does: "falls back near Le Hamel, 4 April", basis: sourced, claim: "020.37" }
+      - { unit: div-9-bavarian-reserve, does: "attacks the Australians and is thrown back, 4 April", basis: sourced, claim: "020.37" }
+      - { unit: div-guards-ersatz, does: "with the 19th Division forces the 18th Division back in the afternoon of 4 April", basis: sourced, claim: "020.37" }
+      - { unit: div-18, does: "holds the Guards Ersatz and 19th Divisions, then is forced back in the afternoon of 4 April", basis: sourced, claim: "020.37" }
+      - { unit: aus-counter-attack, does: "counter-attacks late on 4 April, its hour given as late afternoon and as night (020.39), and retakes the ground before Villers-Bretonneux; Edmonds names the British 54th Brigade among the troops", basis: sourced, claim: "020.38" }
+      - { unit: aus-flanks, does: "move round the flanks of the counter-attack", basis: sourced, claim: "020.38" }
+      - { unit: british-cavalry, does: "move round the flanks of the counter-attack", basis: sourced, claim: "020.38" }
+    decides: >-
+      Fifteen German divisions against seven allied east of Amiens fail to take Villers-Bretonneux and the high ground
+      above Amiens (020.36, 020.38); a last attempt on 5 April fails and Ludendorff ends the offensive (020.40). Tanks
+      fought on both sides (020.36), but no source places them: draw none. The Germans hold a salient of about
+      3,100 km² but neither Amiens nor Arras, and the allied armies are not split (020.41, 020.42).
+card:
+  site: the front from Arras by St Quentin to La Fère, and the salient won west to Villers-Bretonneux and Montdidier
+  sides:
+    - name: German Empire
+      family: german
+      commanders: [Erich Ludendorff, Otto von Below, Georg von der Marwitz, Oskar von Hutier]
+      strength: "74 divisions assembled, 44 of them for Michael, with 6,600 guns and 3,500 mortars (Kitchen); 63 divisions attacking (AWM)"
+      casualties: "About 250,000 (Middlebrook), 239,800 (Zabecki) or 239,000 (Marix Evans)"
+    - name: British Empire
+      family: british
+      commanders: [Douglas Haig, Julian Byng, Hubert Gough, Henry Rawlinson]
+      strength: "26 divisions (AWM); the Fifth Army 12 divisions and 3 cavalry divisions"
+      casualties: "About 177,739 (British official history; Zabecki) or about 160,000 to 5 April (Middlebrook), with over 75,000 taken prisoner"
+    - name: France
+      family: french
+      commanders: [Philippe Pétain, Ferdinand Foch]
+      strength: "Three divisions on 22 March, twelve on 23 March and thirteen on 25/26 March (Greenhalgh)"
+      casualties: "About 80,000 (Middlebrook) or 77,000 (Zabecki)"
+  outcome: "German gains of about 3,100 km² and over 75,000 British prisoners, but neither Amiens nor Arras taken and the allied armies not split"

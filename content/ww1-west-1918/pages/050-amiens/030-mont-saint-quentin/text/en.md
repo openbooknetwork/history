@@ -1,0 +1,7 @@
+At the end of August 1918 the Germans hold the line of the Somme. Its key is [Mont Saint-Quentin](@mont-saint-quentin), a low hill that rises only about 100 metres, some 1.5 km north of [Péronne](@peronne). It overlooks the river, guards the ways into the town from the north and west, and is the last German stronghold on the line. Facing Lieutenant General John Monash's Australian Corps here is the German LI Corps of the 2nd Army: three divisions by one count, five by another.
+
+In the night the Australian 2nd Division crosses the Somme. At 05:00 on 31 August it attacks Mont Saint-Quentin from the north-west, where the Germans do not expect it, uphill and over open ground, with the Germans on the heights above. Working forward in small groups, by 07:00 the Australians hold the village and the summit.
+
+German reserves counter-attack and win the crest back, but the Australians cling on just below it. On 1 September, with fresh battalions, they retake the hill, and other Australians break into Péronne and take most of the town. It is wholly in their hands on 2 September by one account, by the night of 3 September by another. Taking the hill and the town costs the Australians about 3,000 casualties in three days.
+
+Driven out of Péronne and off the line of the Somme, the Germans fall back towards the Hindenburg Line. General Sir Henry Rawlinson, whose British Fourth Army the Australians belong to, calls their feat the greatest of the war.

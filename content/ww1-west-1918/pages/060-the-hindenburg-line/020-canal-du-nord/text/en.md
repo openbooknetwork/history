@@ -1,0 +1,9 @@
+The second of Marshal Foch's four blows falls on 27 September, west of Cambrai, the hub of communications and supplies behind this part of the German front. The British First Army under General Sir Henry Horne and the Third Army under General Sir Julian Byng attack where their fronts meet, and Sir Arthur Currie's Canadian Corps leads the First Army.
+
+In their way lies the Canal du Nord, left unfinished when the war came. North of [Sains-lès-Marquion](@sains-les-marquion) the Germans have wrecked the bridges and turned the land beside the canal into a swamp. South of the village, as far as Mœuvres, the canal is largely dry, but it is still a ditch about 40 yards wide, with banks up to 15 feet high. Just behind it runs the Canal du Nord Line, a mile further east the Marquion Line, and before Cambrai the Marcoing Line.
+
+Currie means to push his corps over on a front of only about 2.5 kilometres, then fan it out towards [Marquion](@marquion), Bourlon and [Bourlon Wood](@bourlon-wood). Horne thinks the plan far too risky, but Haig, the British commander-in-chief, will not overrule Currie. To the north, the British XXII Corps makes feints along the canal to hide where the real blow will fall.
+
+At 05:20 four Canadian battalions, about 2,100 men, go over in the dark. The two German divisions holding the crossing know an attack is near, but it still catches them off guard. Through the gap they open pour three Canadian divisions and a British one, and once across they spread out. By evening the Canadians hold Bourlon Wood, the high ground where the German guns stood, and are nearly 8 kilometres beyond their start.
+
+The Germans bring troops of six more divisions against them, and the advance slows. Even so, by 1 October every objective Currie set is taken and the main defences round Cambrai are overrun, though the town is still German. About 7,000 Germans are taken prisoner, and the 1st Canadian Division by itself counts more than 1,000 casualties.

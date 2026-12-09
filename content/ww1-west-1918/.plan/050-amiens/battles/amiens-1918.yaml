@@ -1,0 +1,147 @@
+id: amiens-1918
+name: Battle of Amiens
+date: "8–11 August 1918"
+sources:
+  - file: .wikipedia/Battle_of_Amiens_(1918).wiki
+    gives: "the corps from the Somme southwards, the German 2nd Army and its reserve, the tanks of each corps, the guns, the hour, the depths of 8 August, Moreuil, Mézières, Fresnoy and the Avre, the Chipilly spur and the 33rd Division, the tanks worn out"
+    claims: ["050.3", "050.4", "050.5", "050.6", "050.7", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15", "050.16", "050.17", "050.18", "050.19", "050.22", "050.24", "050.26"]
+  - file: .references/anzacportal.dva.gov.au-ww1-where-australians-served-western-front-hundred-days-battle-of-amiens-1918.txt
+    gives: "the Canadians on the southern half of the old Australian front, the Australians between them and the Somme, the British north of it; the hours of the first objective and of the second advance; the Light Horse"
+    claims: ["050.12"]
+  - file: .wikipedia/Hundred_Days_Offensive.wiki
+    gives: "the Battle of Montdidier in the south, German reinforcements, the withdrawal of 10 August, the gain of the three days, the losses"
+    claims: ["050.15", "050.18", "050.22", "050.23", "050.25", "050.27"]
+  - file: .references/warmuseum.ca-firstworldwar-history-battles-and-fighting-land-battles-amiens.txt
+    gives: "the Canadian advance of 13 km, the creeping barrage and the arms with it, 420 tanks, the halt by the night of 11 August, Canadian losses"
+    claims: ["050.14", "050.15", "050.16", "050.18", "050.23"]
+  - file: .references/veterans.gc.ca-en-remembrance-military-history-first-world-war-last-hundred-days.txt
+    gives: "the Canadian move south unseen, the 20 km of the first three days"
+    claims: ["050.5", "050.27"]
+ground:
+  field: >-
+    The rolling open plateau east of Amiens, astride the Somme, which runs from east to west through Corbie to
+    Amiens; the III Corps' line rests on the Somme's north bank and runs up over the higher ground in its bends,
+    where the Chipilly spur stands in an oxbow bend by Chipilly (050.12, 050.24); the Australian line rests on the
+    south bank (050.10, 050.12). The French right lies by the Avre, which runs north past Moreuil to join the Somme
+    at Amiens (050.17). Water: amiens-1918-ground.geojson holds the Somme and the Avre from OpenStreetMap; the
+    Luce, which runs between them, no claim names, and it is not drawn.
+  facing: "The allied armies face east, the German 2nd Army and the divisions south of it west."
+  front: >-
+    unknown for the front of the attack; by the end of 8 August the gap in the German line south of the Somme was
+    about 24 km (050.16), and the implementor sizes the line of 8 August from it, astride the Somme and to Moreuil
+  basis: sourced
+sides:                         # each side from north to south
+  - name: British Fourth Army
+    family: british
+    units:
+      - { id: iii-corps, type: infantry, commander: Richard Butler, strength: "unknown; one battalion of Mark V tanks", claim: "050.3" }
+      - { id: cavalry-corps, type: cavalry, strength: "unknown; two battalions of 48 Whippet tanks each", claim: "050.7" }
+      - { id: british-32nd-division, type: infantry, strength: unknown, claim: "050.24" }
+  - name: American 33rd Division
+    family: american
+    units:
+      - { id: us-33rd-division, type: infantry, strength: "three battalions", claim: "050.24" }
+  - name: Australian Corps
+    family: australian
+    units:
+      - { id: australian-corps, type: infantry, commander: John Monash, strength: unknown, claim: "050.10" }
+      - { id: australian-tanks, type: armour, strength: "a brigade of four battalions: 108 Mark V, 36 Mark V Star, 24 supply tanks", claim: "050.7" }
+  - name: Canadian Corps
+    family: canadian
+    units:
+      - { id: canadian-corps, type: infantry, commander: Arthur Currie, strength: "four infantry divisions", claim: "050.5" }
+      - { id: canadian-tanks, type: armour, strength: "a brigade of four battalions: 108 Mark V, 36 Mark V Star, 24 supply tanks", claim: "050.7" }
+  - name: French First Army
+    family: french
+    units:
+      - { id: french-xxxi-corps, type: infantry, strength: unknown, claim: "050.17" }
+      - { id: french-ix-corps, type: infantry, strength: unknown, claim: "050.17" }
+  - name: German 2nd Army and the divisions south of it
+    family: german
+    units:
+      - { id: german-2nd-army-north, type: infantry, commander: Georg von der Marwitz, strength: "part of six divisions in line; the split unknown", claim: "050.11" }
+      - { id: german-2nd-army-south, type: infantry, commander: Georg von der Marwitz, strength: "part of six divisions in line; the split unknown", claim: "050.11" }
+      - { id: german-facing-french, type: infantry, strength: "two divisions", claim: "050.11" }
+      - { id: german-reserve, type: infantry, strength: "two divisions in immediate reserve", claim: "050.11" }
+      - { id: german-reinforcements, type: infantry, strength: unknown, claim: "050.23" }
+phases:
+  - page: amiens-the-black-day
+    title: "Amiens: the black day"
+    opens: >-
+      Before 04:20 on 8 August, the zone german-1918-08-06. North to south, facing east: the III Corps north of the
+      Somme (050.10, 050.12) with its one tank battalion (050.7); the Australian Corps between the Canadians and the
+      Somme, south of the river (050.12), on the front before Villers-Bretonneux (reconstruction: the Anzac Portal
+      puts the Australian divisions near that village, in a line no claim quotes); the Canadian Corps on the
+      southern half of the old Australian front (050.12); each of these two corps with its tank brigade
+      behind it (050.7: placed close behind the infantry, a reconstruction from the attack they go in with); the
+      Cavalry Corps behind the junction of the Canadian and Australian Corps (reconstruction: 050.7 and 050.14
+      give the corps and its part in the attack, no claim its place); the French First Army on the right
+      (050.10), its XXXI Corps on its left before Moreuil and Mézières and its IX Corps to the south on the Avre
+      (reconstruction from where 050.17 has them end the day). Facing them, west: the German 2nd Army with six
+      divisions in line, drawn as two blocks either side of the Somme, the northern one on the Chipilly spur
+      (050.11, 050.12; the split is a reconstruction from the river), two divisions facing the French (050.11),
+      and two in immediate reserve behind the line (050.11; their place behind its centre is a reconstruction).
+      The lines are close; no claim gives the distance.
+    moves:
+      - { unit: canadian-corps, does: "attacks at 04:20 in dense fog behind a creeping barrage, with no long bombardment before it, and goes about 13 km by evening, the deepest advance of the day", basis: sourced, claim: "050.16" }
+      - { unit: canadian-tanks, does: goes forward with the Canadian infantry, basis: reconstruction, why: "050.7 gives the brigade to the corps and 050.15 puts more than 400 tanks in the attack; their path is the corps' own" }
+      - { unit: australian-corps, does: "attacks beside the Canadians, takes the first objective by 07:30, sends fresh troops on at 08:20 as the fog thins, and goes about 11 km; the Light Horse exploits gaps in the German line", basis: sourced, claim: "050.12" }
+      - { unit: australian-tanks, does: goes forward with the Australian infantry, basis: reconstruction, why: "050.7 gives the brigade to the corps and 050.15 puts more than 400 tanks in the attack; their path is the corps' own" }
+      - { unit: cavalry-corps, does: goes through the breach behind the Canadian and Australian infantry, basis: reconstruction, why: "050.14 has cavalry and armoured cars support the attack; where the corps went no claim gives, and the breach of 050.16 is where it could pass" }
+      - { unit: iii-corps, does: "takes its first objectives north of the Somme, about 3.2 km, and is held up short of the Chipilly spur", basis: sourced, claim: "050.12" }
+      - { unit: german-2nd-army-north, does: holds the Chipilly spur, basis: sourced, claim: "050.12" }
+      - { unit: german-2nd-army-south, does: "is broken and falls back east, dashed: five divisions engulfed and a gap of about 24 km torn south of the Somme", basis: sourced, claim: "050.16" }
+      - { unit: french-xxxi-corps, does: "advances 45 minutes after the British, after its bombardment, takes Mézières and occupies Fresnoy; the French go about 8 km", basis: sourced, claim: "050.17" }
+      - { unit: french-xxxi-corps, does: takes Moreuil by 09:30, basis: reconstruction, why: "050.17 gives Moreuil to the French by 09:30 and names no corps; Moreuil lies on the XXXI Corps' way to Mézières, while the IX Corps was stopped on the Avre" }
+      - { unit: french-ix-corps, does: begins to advance and is stopped on the Avre, basis: sourced, claim: "050.17" }
+      - { unit: german-facing-french, does: "falls back east before the XXXI Corps, dashed", basis: reconstruction, why: "follows from the French taking Moreuil, Mézières and Fresnoy (050.17)" }
+    decides: >-
+      The German front south of the Somme is broken on about 24 km, with an average advance of about 11 km (050.16);
+      the German losses are about 30,000 (050.18), and Ludendorff calls it the black day of the German army
+      (050.19). North of the river the Chipilly spur stays German. The phase ends on the zone german-1918-08-08.
+  - page: amiens-the-battle-closes
+    title: "Amiens: the battle closes"
+    opens: >-
+      The line of the evening of 8 August, the zone german-1918-08-08: the Canadians about 13 km forward, the
+      Australians 11, the French 8 with Moreuil, Mézières and Fresnoy, the III Corps about 3.2 km short of the
+      Chipilly spur (050.16, 050.17); the German 2nd Army's northern block on the spur, its fire pinning the
+      Australians across the river (050.24); the broken southern block and the divisions before the French facing
+      them on the new line; the two reserve divisions taken into the line (reconstruction: no claim places them
+      after 8 August). The three American battalions stand with the III Corps north of the Somme, before the spur
+      (reconstruction from their attack on it, 050.24); the British 32nd Division behind the Canadians
+      (050.24). The tank brigades with their corps.
+    moves:
+      - { unit: us-33rd-division, does: "attacks the Chipilly spur at 17:30, takes its northern half and the southern end of Gressaire Wood, and the rest of the wood the next day; no claim gives the day", basis: sourced, claim: "050.24" }
+      - { unit: german-2nd-army-north, does: "loses the Chipilly spur and Gressaire Wood and falls back east, dashed", basis: sourced, claim: "050.24" }
+      - { unit: german-reinforcements, does: "arrive before the Canadian and Australian Corps and slow the advance", basis: sourced, claim: "050.23" }
+      - { unit: canadian-corps, does: "goes on, without the first day's results and beyond the reach of its guns: about 20 km in the three days from 8 August (Veterans Affairs Canada)", basis: sourced, claim: "050.27" }
+      - { unit: british-32nd-division, does: "is pushed forward on the Canadian front too slowly, on congested roads", basis: sourced, claim: "050.24" }
+      - { unit: australian-corps, does: "goes on east south of the Somme, held by the fire from the Chipilly spur until it falls", basis: sourced, claim: "050.24" }
+      - { unit: canadian-tanks, does: "wear out: of more than 500 tanks six are fit within four days", basis: sourced, claim: "050.22" }
+      - { unit: australian-tanks, does: "wear out with the rest", basis: sourced, claim: "050.22" }
+      - { unit: french-xxxi-corps, does: "goes on in the south, the Battle of Montdidier", basis: reconstruction, why: "050.22 names the French part of the battle; no claim gives a line or a place of the French after 8 August" }
+      - { unit: german-2nd-army-south, does: "from 10 August begins to pull out of the salient won in March, east towards the Hindenburg Line, dashed", basis: sourced, claim: "050.25" }
+      - { unit: german-facing-french, does: "pulls back with the rest from 10 August, dashed", basis: sourced, claim: "050.25" }
+    decides: >-
+      By the night of 11 August most attacks have stopped (050.23), about 12 miles gained in the three days after
+      8 August, most of it on the first (050.27), and the Germans have begun to leave the salient won in March
+      (050.25). Haig refuses Marshal Foch's wish to go on and turns to a fresh attack by Byng's Third Army (050.26).
+      The battle ends with the halt of the night of 11 August (050.23); the phase ends on the zone german-1918-08-12,
+      the line where that halt left the front, which the map design gives for 9 to 20 August.
+card:
+  site: East of Amiens, astride the Somme
+  sides:
+    - name: "British Fourth Army, with the Australian Corps, the Canadian Corps and the American 33rd Division"
+      family: british
+      commanders: ["Henry Rawlinson", "Richard Butler", "John Monash", "Arthur Currie"]
+      strength: "Hart: 1,386 field guns and howitzers and 684 heavy guns; tanks on 8 August: about 420 (Canadian War Museum), more than 500 (Bean), almost 600 (Blaxland). The Canadian Corps: four infantry divisions (Blaxland). The American 33rd Division: three battalions at the Chipilly spur (Omanson)"
+      casualties: "The Allies on 8 August: about 12,000 (Clodfelter) or about 6,500 (Hundred Days article). The Canadian Corps: nearly 4,000 on 8 August and more than 11,800 in all (Canadian War Museum)"
+    - name: "French First Army"
+      family: french
+      commanders: ["General Debeney"]
+    - name: "German 2nd Army"
+      family: german
+      commanders: ["Georg von der Marwitz"]
+      strength: "The Amiens article: six divisions in line, two more facing the French First Army, two in immediate reserve"
+      casualties: "About 30,000 on 8 August (Gray); over 15,000 taken prisoner (Clodfelter) or 17,000 with 339 guns (Hundred Days article)"
+  outcome: "Allied victory: a gap of about 24 km in the German front south of the Somme on 8 August, the black day of the German army, and from 10 August the Germans leave the salient won in March"

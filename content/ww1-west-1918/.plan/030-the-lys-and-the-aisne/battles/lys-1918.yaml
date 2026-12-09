@@ -1,0 +1,144 @@
+id: lys-1918
+name: Battle of the Lys
+date: "9–29 April 1918"
+sources:
+  - file: .wikipedia/Battle_of_the_Lys_(1918).wiki
+    gives: "the attack zone and the armies holding it, the bombardment and the break of 9 April, the divisions on each side of the Portuguese, Messines, Hazebrouck, Bailleul, the retirement from Passchendaele, Merckem, the Kemmelberg and the Scherpenberg, and the losses, all after Edmonds"
+    claims: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.8", "030.9", "030.10", "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19", "030.20", "030.21", "030.22"]
+  - file: .wikipedia/German_spring_offensive.wiki
+    gives: "the Portuguese 2nd Division alone in its sector, its losses, Haig's order, and Ludendorff ending Georgette on 29 April"
+    claims: ["030.4", "030.5", "030.8", "030.9", "030.11", "030.14", "030.16", "030.22"]
+ground:
+  field: >-
+    The flat plain of Flanders from about 10 km east of Ypres to about 10 km east of Béthune, about 40 km from north
+    to south, with the Lys crossing the front near Armentières in the middle (030.2). The attack of 9 April falls on
+    the southern part, between Armentières and Festubert (030.10), with Estaires on the Lys behind it (030.10,
+    030.12). Behind the line of 12 April lie Merville, Nieppe Forest and Hinges Ridge, and Hazebrouck, the supply
+    centre, another 10 km west (030.15); Bailleul 12 km west of Armentières (030.16). In the north the Kemmelberg, the
+    height commanding the ground between Armentières and Ypres, with the Scherpenberg north-west of it (030.19,
+    030.21); the ground of Passendale (then Passchendaele) east of Ypres, with Ypres and the Yser Canal behind it
+    (030.16); and the Belgian line from Langemarck to Lake Blankaart facing Houthulst Forest, with Kippe in it
+    (030.18). No water shape could be drawn: Natural Earth holds no river in the box 2.4,50.5,3.1,51.0, and no
+    OpenStreetMap server answered for the Lys, the Leie, the Yser, the Ieperlee or Lake Blankaart, so
+    battles/lys-1918-ground.geojson is not written; the Lys from Estaires to Armentières and the Yser Canal north
+    of Ypres are drawn as an estimate from the map of today.
+  facing: >-
+    The Germans east of the front, facing west, as their plan is to drive west to the Channel (030.1); the British,
+    Portuguese and Belgians west of it, facing east. The facing is a reconstruction from the plan and the place of
+    the attack zone in Flanders (030.2).
+  front: "about 40 km, from east of Ypres to east of Béthune (030.2); the attack of 9 April on the Portuguese front of about 11 km (030.10), the break 15 km wide (030.12)"
+  basis: sourced
+sides:                         # each side from the northern flank to the southern
+  - name: Germany
+    family: german
+    units:
+      - { id: german-houthulst, type: infantry, commander: "unknown, the 58th, 2nd Naval and 6th Bavarian divisions", strength: "three divisions", claim: "030.18" }
+      - { id: fourth-army, type: infantry, commander: Friedrich Sixt von Armin, strength: "four divisions in the attack of 10 April; three in the attack on the Kemmelberg", claim: "030.13" }
+      - { id: german-centre, type: infantry, commander: "unknown: the source names no army for the drive on Bailleul", strength: unknown, claim: "030.16" }
+      - { id: sixth-army, type: infantry, commander: Ferdinand von Quast, strength: "eight divisions in the attack of 9 April", claim: "030.10" }
+  - name: Belgium
+    family: belgian
+    units:
+      - { id: belgian-divisions, type: infantry, commander: "unknown, the 10th and 3rd Belgian divisions", strength: "two divisions", claim: "030.18" }
+  - name: Britain
+    family: british
+    units:
+      - { id: second-army-north, type: infantry, commander: Herbert Plumer, strength: unknown, claim: "030.16" }
+      - { id: kemmel-defenders, type: infantry, commander: "unknown, British defenders of the Kemmelberg, Second Army", strength: unknown, claim: "030.19" }
+      - { id: br-19th, type: infantry, commander: "unknown, British 19th Division, Second Army", strength: unknown, claim: "030.13" }
+      - { id: br-25th, type: infantry, commander: "unknown, British 25th Division, Second Army", strength: unknown, claim: "030.13" }
+      - { id: br-40th, type: infantry, commander: "unknown, British 40th Division, First Army", strength: unknown, claim: "030.10" }
+      - { id: first-army-reserves, type: cavalry, commander: "unknown, King Edward's Horse and the 11th Cyclist Battalion, sent by Horne", strength: unknown, claim: "030.12" }
+      - { id: br-reserve-divisions, type: infantry, commander: "unknown, British reserve divisions, unnamed", strength: unknown, claim: "030.12" }
+      - { id: br-5th, type: infantry, commander: "unknown, British 5th Division, in Nieppe Forest", strength: unknown, claim: "030.15" }
+      - { id: br-33rd, type: infantry, commander: "unknown, British 33rd Division", strength: unknown, claim: "030.15" }
+      - { id: br-4th, type: infantry, commander: "unknown, British 4th Division, on Hinges Ridge", strength: unknown, claim: "030.15" }
+      - { id: br-55th, type: infantry, commander: "unknown, British 55th Division, First Army", strength: unknown, claim: "030.10" }
+  - name: Portugal
+    family: portuguese
+    units:
+      - { id: portuguese-2nd, type: infantry, commander: "unknown, Portuguese 2nd Division, under the British First Army", strength: unknown, claim: "030.10" }
+  - name: Australia
+    family: australian
+    units:
+      - { id: aus-1st, type: infantry, commander: "unknown, 1st Australian Division", strength: unknown, claim: "030.15" }
+  - name: France
+    family: french
+    units:
+      - { id: french-division, type: infantry, commander: "unknown, a French division sent by Foch", strength: "one division", claim: "030.20" }
+phases:
+  - page: lys-the-break
+    title: "The break, 9–11 April"
+    opens: >-
+      The Belgians hold the far north, Plumer's Second Army the north and centre and Horne's First Army the south
+      (030.2). North of Armentières stands the British 19th Division, with the 25th south of it (030.13); between
+      Armentières and Festubert the British 40th Division, then the Portuguese 2nd Division alone on about 11 km, then
+      the British 55th Division in the south (030.4, 030.10). The Sixth Army under Quast faces the line from
+      Armentières to Festubert, and the Fourth Army under Sixt von Armin the line north of it (030.3, 030.10). The
+      German bombardment has run from the evening of 7 April and goes on to dawn on 9 April (030.10). That the 25th
+      stands between the 19th and Armentières is a reconstruction from its being south of the 19th and flanked on
+      both sides by the break (030.13).
+    moves:
+      - { unit: sixth-army, does: "bombards the line from Armentières to Festubert from the evening of 7 April to dawn on 9 April", basis: sourced, claim: "030.10" }
+      - { unit: sixth-army, does: "attacks on 9 April with eight divisions and strikes the Portuguese 2nd Division", basis: sourced, claim: "030.10" }
+      - { unit: portuguese-2nd, does: "is overrun after hours of fighting and falls back towards Estaires; dashed", basis: sourced, claim: "030.10" }
+      - { unit: br-40th, does: "collapses and falls back to the north; dashed", basis: sourced, claim: "030.10" }
+      - { unit: br-55th, does: "pulls back its northern brigade and holds its ground", basis: sourced, claim: "030.10" }
+      - { unit: first-army-reserves, does: "are sent into the gap by Horne and are beaten too", basis: sourced, claim: "030.12" }
+      - { unit: sixth-army, does: "breaks 15 km of front, advances up to 8 km and reaches Estaires on the Lys", basis: sourced, claim: "030.12" }
+      - { unit: br-reserve-divisions, does: "halt the Germans at Estaires, and contain for a day the push west from it on 10 April", basis: sourced, claim: "030.12" }
+      - { unit: sixth-army, does: "turns north against the Second Army's flank on 10 April and takes Armentières", basis: sourced, claim: "030.12" }
+      - { unit: fourth-army, does: "attacks north of Armentières on 10 April with four divisions against the British 19th Division, advances up to 3 km on 6 km and takes Mesen (then Messines)", basis: sourced, claim: "030.13" }
+      - { unit: br-19th, does: "is broken through and gives up Mesen; dashed", basis: reconstruction, why: "the Fourth Army's break through it and the taking of Messines (030.13)" }
+      - { unit: br-25th, does: "flanked on both sides, falls back about 4 km; dashed", basis: sourced, claim: "030.13" }
+    decides: >-
+      The front from Armentières to Festubert is broken on 15 km and up to 8 km deep to Estaires on the Lys, and
+      Armentières and Mesen are lost (030.12, 030.13); the Second Army has sent its reserves south (030.13). On
+      11 April, with the British position desperate, Haig issues his order "with our backs to the wall" (030.14).
+  - page: lys-hazebrouck-and-kemmel
+    title: "Hazebrouck and the Kemmelberg, 12–29 April"
+    opens: >-
+      The Germans hold the ground won to Estaires, Armentières and Mesen (030.12, 030.13). Hazebrouck lies another
+      10 km west (030.15). In the north Plumer's flank still holds the ground of Passendale, the Belgians beyond it
+      from Langemarck to Lake Blankaart (030.16, 030.18), and British troops hold the Kemmelberg (030.19). The
+      British 4th Division stands on Hinges Ridge and the 5th in Nieppe Forest (030.15).
+    moves:
+      - { unit: sixth-army, does: "renews the attack towards Hazebrouck on 12 April, advances 2–4 km and takes Merville", basis: sourced, claim: "030.15" }
+      - { unit: aus-1st, does: "comes up from elsewhere and stops the Germans on 13 April before Hazebrouck", basis: sourced, claim: "030.15" }
+      - { unit: br-4th, does: "holds Hinges Ridge", basis: sourced, claim: "030.15" }
+      - { unit: br-5th, does: "holds Nieppe Forest", basis: sourced, claim: "030.15" }
+      - { unit: br-33rd, does: "fights beside them", basis: sourced, claim: "030.15" }
+      - { unit: german-centre, does: "drives forward in the centre from 13 to 15 April and takes Bailleul, 12 km west of Armentières", basis: sourced, claim: "030.16" }
+      - { unit: second-army-north, does: "falls back from Passendale to Ypres and the Yser Canal, its outposts coming in in the night of 15 to 16 April; dashed", basis: sourced, claim: "030.17" }
+      - { unit: belgian-divisions, does: "conform to the British retirement", basis: sourced, claim: "030.16" }
+      - { unit: fourth-army, does: "closes up to the new British line only in the late afternoon of 16 April", basis: sourced, claim: "030.17" }
+      - { unit: german-houthulst, does: "attacks from Houthulst Forest at Merkem (then Merckem) on 17 April and takes Kippe", basis: sourced, claim: "030.18" }
+      - { unit: belgian-divisions, does: "counter-attack, retake Kippe and restore the line by nightfall", basis: sourced, claim: "030.18" }
+      - { unit: fourth-army, does: "attacks the Kemmelberg from 17 to 19 April and is thrown back", basis: sourced, claim: "030.19" }
+      - { unit: kemmel-defenders, does: "hold the Kemmelberg", basis: sourced, claim: "030.19" }
+      - { unit: sixth-army, does: "attacks south towards Béthune on 18 April and is thrown back", basis: sourced, claim: "030.19" }
+      - { unit: french-division, does: "relieves the British on the Kemmelberg, after Foch agrees on 14 April to send French reserves", basis: sourced, claim: "030.20" }
+      - { unit: fourth-army, does: "takes the Kemmelberg on 25 and 26 April by a sudden attack with three divisions", basis: sourced, claim: "030.21" }
+      - { unit: french-division, does: "loses the Kemmelberg; dashed", basis: reconstruction, why: "the French division held the Kemmelberg (030.20) when the Fourth Army took it (030.21)" }
+      - { unit: fourth-army, does: "takes the Scherpenberg, north-west of the Kemmelberg, on 29 April", basis: sourced, claim: "030.21" }
+    decides: >-
+      The Germans win ground up to 15 km deep but make no new break: Hazebrouck stays in allied hands and the British
+      are not forced out of the Ypres salient (030.8, 030.21). By 29 April the German command sees it can no longer
+      reach its objectives, and Ludendorff calls Georgette off that day (030.22).
+card:
+  site: "the Lys, in Flanders between Ypres and Béthune"
+  sides:
+    - name: "Germany"
+      family: german
+      commanders: ["Erich Ludendorff", "Ferdinand von Quast", "Friedrich Sixt von Armin"]
+      strength: "Edmonds: eight divisions of the 6th Army in the attack of 9 April, four of the 4th Army on 10 April"
+      casualties: "British official history: about as many as the British, 9–30 April. Marix Evans: about 109,300. Zabecki: about 86,000"
+    - name: "Britain, with Portugal and Belgium"
+      family: british
+      commanders: ["Douglas Haig", "Herbert Plumer", "Henry Horne"]
+      casualties: "Britain: British official history: about 82,000, 9–30 April. Marix Evans: about 76,300. Zabecki: about 82,040. Portugal: German spring offensive (Wikipedia), no author given: more than 7,000 in the 2nd Division on 9 April"
+    - name: "France"
+      family: french
+      commanders: ["Ferdinand Foch"]
+      casualties: "Marix Evans: about 35,000. Zabecki: about 30,000"
+  outcome: "German advance of up to 15 km, halted before Hazebrouck; the offensive called off on 29 April"

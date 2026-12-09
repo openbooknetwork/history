@@ -1,0 +1,19 @@
+lnglat: [3.60, 49.20]
+name: "Second Battle of the Marne"
+date: "15 July – 6 August 1918"
+result: "Allied victory: the German attack is stopped by 17 July, and the counter-attack from 18 July drives the Germans out of the Marne salient to the Vesle by 6 August"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Marne
+default_language: en
+families:
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+sides:
+  - name: "German Empire"
+    color: german
+    commanders: ["Erich Ludendorff", "Crown Prince Wilhelm", "Max von Boehn", "Karl von Einem", "Johannes von Eben"]
+    strength: "McGeorge and Watson (CMH): the army group of the German Crown Prince, about 650,000 men in 48 divisions with 6,353 guns, on 15 July"
+    casualties: "Hart: about 168,000; 29,367 prisoners, 793 guns and 3,000 machine guns taken"
+  - name: "France, with American, British and Italian divisions"
+    color: french
+    commanders: ["Ferdinand Foch", "Philippe Pétain", "Henri Gouraud", "Jean Degoutte", "Charles Mangin", "Henri Berthelot"]
+    strength: "McGeorge and Watson (CMH): the Tenth Army 22 infantry and 3 cavalry divisions; 478 tanks with the Tenth and Sixth Armies"

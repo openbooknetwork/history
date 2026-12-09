@@ -1,0 +1,17 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id. The five phase pages of
+# michael-1918 are drawn from the battle plan, battles/michael-1918.yaml; the map design gives each its zone.
+the-eve-of-michael:
+  bbox: [1.9, 49.25, 4.1, 50.55]
+  zones: [german-1918-03]
+  routes: []
+  markers:
+    arras-front-1918-03: { name: Arras, what: "the northern end of the attack front and of the Third Army's line, which Byng held south to the Flesquières salient; about 50.29 N 2.78 E. In the british colour. Note: Third Army's line from here south, 20 March 1918", basis: sourced }
+    flesquieres-1918-03: { name: Flesquières, what: "the salient left by the battle of Cambrai, which the 17th and 2nd Armies were to attack from either side; about 50.12 N 3.12 E. In the british colour. Note: the 17th and 2nd Armies stand either side, 20 March", basis: sourced }
+    st-quentin-1918-03: { name: Saint-Quentin, what: "the town in the German line either side of which the 18th Army was to attack, to divide the British and French armies; about 49.85 N 3.29 E. In the german colour. Note: Hutier's 18th Army stands either side, 20 March 1918", basis: sourced, rank: 2 }
+    la-fere-1918-03: { name: La Fère, what: "the southern end of the attack front; about 49.66 N 3.37 E. In the german colour. Note: the southern end of the attack front, 20 March 1918", basis: sourced, rank: 1 }
+    barisis-1918-03: { name: Barisis, what: "Barisis-aux-Bois, where the Fifth Army's line met the French; about 49.58 N 3.33 E. In the british colour. Note: the Fifth Army meets the French here, 20 March 1918", basis: sourced }
+  unmarked:
+    Flanders: "where the plan of the Edmonds account would trap the BEF after the wheel north-west (020.6); a region beyond the frame, named in the doubt only."
+    Amiens: "the AWM's aim of the offensive (020.6); named in the doubt only, and marked on the phase pages that fight for it."
+    Cambrai: "named only as the battle of 1917 that left the Flesquières salient (020.2)."
+# 9 Dec 2026, overseer: the plan check of 020 failed two zones of map-design.yaml, german-1918-03-23 and german-1918-03-25; both are put right there, and this plan is to be read again.

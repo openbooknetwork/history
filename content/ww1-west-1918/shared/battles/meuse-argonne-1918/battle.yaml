@@ -1,0 +1,27 @@
+lnglat: [5.08, 49.25]
+name: "Meuse-Argonne Offensive"
+date: "26 September – 11 November 1918"
+result: "Allied victory; Montfaucon falls on 27 September, and the advance slows until Pershing halts it on 1 October; it runs on to the armistice"
+source: https://en.wikipedia.org/wiki/Meuse%E2%80%93Argonne_offensive
+default_language: en
+families:
+  american: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+images: [meuse-argonne-1918-americans]
+sides:
+  - name: "United States: First Army"
+    color: american
+    commanders: ["John J. Pershing"]
+    strength: "15 divisions at first; about 1.2 million Americans over the whole offensive"
+    casualties: "About 26,277 killed over the whole offensive; over 300,000 casualties on all sides together"
+  - name: "France: Fourth and Fifth Armies"
+    color: french
+    commanders: ["Henri Gouraud", "Henri Berthelot"]
+    strength: "31 divisions; about 800,000 French over the whole offensive"
+    casualties: "The number of French dead is not known"
+  - name: "German Empire: Fifth Army, Group Gallwitz"
+    color: german
+    commanders: ["Max von Gallwitz", "Georg von der Marwitz"]
+    strength: "About 200,000–450,000 as resistance grew; parts of 44 divisions over the whole offensive, by the American count"
+    casualties: "About 28,000 killed over the whole offensive"

@@ -1,0 +1,67 @@
+# battles.yaml: the battle agents and the fact checker read it. Each figure names its source; the cards stand in
+# content/ww1-west-1918/shared/battles/<id>/battle.yaml and follow these entries.
+- id: meuse-argonne-1918
+  page: meuse-argonne
+  phases: false
+  name: Meuse-Argonne Offensive
+  date: "26 September – 11 November 1918"
+  site: between the Meuse and the Argonne forest, north-west of Verdun
+  sides:
+    - name: "United States: First Army"
+      family: american
+      commanders: [John J. Pershing]
+      strength: "Meuse–Argonne_offensive.wiki: 15 divisions at first (060.4); 1.2 million Americans over the whole offensive (060.12)"
+      casualties: "Meuse–Argonne_offensive.wiki: about 26,277 killed over the whole offensive; over 300,000 casualties on all sides together (060.12)"
+    - name: "France: Fourth and Fifth Armies"
+      family: french
+      commanders: [Henri Gouraud, Henri Berthelot]
+      strength: "Meuse–Argonne_offensive.wiki: 31 divisions (060.4); 800,000 French over the whole offensive (060.12)"
+      casualties: "Meuse–Argonne_offensive.wiki: the number of French dead is not known (060.12)"
+    - name: "German Empire: Fifth Army, Group Gallwitz"
+      family: german
+      commanders: [Max von Gallwitz, Georg von der Marwitz]
+      strength: "Meuse–Argonne_offensive.wiki: about 200,000–450,000 as resistance grew; parts of 44 divisions overall by the American count (060.7)"
+      casualties: "Meuse–Argonne_offensive.wiki: about 28,000 killed over the whole offensive (060.12)"
+  outcome: "Allied victory; Montfaucon taken on 27 September, the advance slowed and halted on 1 October, and the offensive ran on to the armistice"
+- id: canal-du-nord-1918
+  page: canal-du-nord
+  phases: false
+  name: Battle of the Canal du Nord
+  date: "27 September – 1 October 1918"
+  site: the dry stretch of the Canal du Nord between Sains-lès-Marquion and Mœuvres, west of Cambrai
+  sides:
+    - name: Canadian Corps
+      family: canadian
+      commanders: [Arthur Currie]
+      strength: "Battle_of_the_Canal_du_Nord.wiki: four battalions, about 2,100 men, in the first wave, then three Canadian divisions and a British division (060.18)"
+      casualties: "Veterans Affairs Canada: more than 1,000 in the 1st Canadian Division alone; Canadian War Museum: over 30,000 Canadian for Arras and the Canal du Nord together, from 26 August (060.22)"
+    - name: British First and Third Armies
+      family: british
+      commanders: [Henry Horne, Julian Byng]
+    - name: "German Empire: 17th and 2nd Armies"
+      family: german
+      commanders: [Otto von Below, Georg von der Marwitz]
+      strength: "Battle_of_the_Canal_du_Nord.wiki: four divisions facing the Canadians at first, reinforced by troops of six more (060.20)"
+      casualties: "Veterans Affairs Canada: about 7,000 taken prisoner by the Canadians (060.22)"
+  outcome: "Allied victory; Bourlon Wood taken on the first day, and by 1 October the main defences round Cambrai overrun"
+- id: flanders-1918
+  page: flanders
+  phases: false
+  name: Fifth Battle of Ypres
+  date: "28 September – 2 October 1918"
+  site: the ridges east of Ypres, from Messines to Houthulst Forest
+  sides:
+    - name: "Allies: the Flanders Army Group, of Belgian, British and French armies"
+      family: belgian
+      commanders: ["Albert I", "Herbert Plumer"]
+      strength: "Belgian army: Fifth_Battle_of_Ypres.wiki: 12 Belgian divisions (060.23). British Second Army: Fifth_Battle_of_Ypres.wiki: 10 divisions (060.23). French Sixth Army: Fifth_Battle_of_Ypres.wiki: 6 divisions (060.23)"
+      casualties: "Belgian army: Fifth_Battle_of_Ypres.wiki, after Edmonds: about 2,000 killed and 10,000 ill or wounded (060.28). British Second Army: Fifth_Battle_of_Ypres.wiki: about 4,695; the infobox has 4,685 (060.28)"
+    - name: "German Empire: Fourth Army"
+      family: german
+      commanders: ["Crown Prince Rupprecht", "Friedrich Sixt von Armin"]
+      strength: "Fifth_Battle_of_Ypres.wiki: fewer than five divisions in the area (060.25)"
+      casualties: "Fifth_Battle_of_Ypres.wiki, after Marix Evans: about 10,000 taken prisoner, with 300 guns and 600 machine-guns (060.28)"
+  outcome: "Allied victory; the ground of Passchendaele won back on the first day, and the advance stopped on 2 October, short of supplies"
+- id: st-quentin-canal-1918
+  page: st-quentin-canal
+  phases: true

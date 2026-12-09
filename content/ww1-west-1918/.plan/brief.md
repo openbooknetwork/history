@@ -13,28 +13,20 @@ the allied armies of the summer fought, with guns, tanks, aircraft and infantry 
 of September and 11 November, the German command asked for an armistice, the German state fell, and the fighting
 stopped.
 
-What is in doubt is told as doubt, with the historians who give it:
+What is in doubt is told as doubt, and only where a source read carries it. The signed scholarly articles the brief
+was first drawn from could not be read (`decisions.md`, 8 Dec 2026), so a doubt that rests on them alone is left out:
 
-- What Ludendorff wanted beyond the first break. Alexander Watson writes that he refused to set final objectives and
-  missed the railway towns of Amiens and Hazebrouck. Jonathan Krause writes that he hoped to drive the British to
-  the sea and then make a good peace. Roger Chickering writes that he believed one break would bring the whole
-  allied front down.
-- Strengths and losses. German losses in the first offensive are about 239,000 in Graydon Tunstall, and 303,450 in
-  the figure of John Keegan that Robert Whalen gives. Watson counts nearly one million German casualties for all the
-  offensives. For the last campaign Nicholas Lloyd writes that exact figures do not exist: about 700,000 allied and
-  about 760,000 German. A page gives such a figure as "about", with its author.
-- How far the German army was beaten in the field. Wilhelm Deist wrote of a "hidden military strike" of about a
-  million soldiers who left the army in 1918. Steffen Bruendel calls this too extreme: he follows Watson and
-  Benjamin Ziemann, for whom most of the missing were prisoners, and the army held together until the peace note of
-  October. Tunstall writes of up to 1,500,000 missing or gone. Boris Barth tells how the story of an army "stabbed in
-  the back" began in these weeks; the story of the peace tells what became of it.
-- What the influenza did. Howard Phillips holds that it struck the German army earlier and harder than its enemies
-  in June and July.
-- Smaller points where the sources differ, each told with its source: the hour of the bombardment of 21 March; what
-  Pétain said to Haig on 24 March, where the old account of the British official history is doubted by Elizabeth
-  Greenhalgh and others; who gave way first on the Lys on 9 April, which Filipe Ribeiro de Meneses leaves open
-  between the British and the Portuguese accounts; how near to Paris the Germans came; the days of the Second Marne;
-  and whether the first German note left on 3 or 4 October.
+- What Ludendorff wanted beyond the first break: that he set no final objective and missed the railway towns of
+  Amiens and Hazebrouck, and what else the historians cited by the articles read say of his aims.
+- Strengths and losses. The sources give different figures for the losses of each offensive and of the last
+  campaign. A page gives such a figure as "about", with its source, and gives two where two sources differ.
+- How far the German army was beaten in the field, and how the story of an army "stabbed in the back" began in
+  these weeks, told only as far as the articles read tell it; the story of the peace tells what became of it.
+- Smaller points where the sources differ, each told with its source: the hour of the bombardment of 21 March
+  (04:35 south-west of St Quentin, 04:40 along the whole front); what Pétain said to Haig on 24 March, where the
+  old account of the British official history is doubted by Elizabeth Greenhalgh and others; how near to Paris the
+  Germans came (56 or 70 kilometres); and the days of the Second Marne, a German attack of 15 to 17 July and an
+  allied counter-attack that runs to 6 August.
 
 Words and names: each German offensive is named once by its code name ("Michael", "Georgette", "Blücher-Yorck",
 "Gneisenau") and then by its place. "Storm troops" and the "creeping barrage" are explained once. The "Hundred Days"
@@ -42,31 +34,30 @@ is the name for the campaign from 8 August to 11 November, said once. The German
 its German short name OHL is given once. Foch is "General" until 6 August and "Marshal" after it.
 
 Phase pages: Operation Michael has five, as the owner expects, because the sources give its stages day by day:
-21 to 23 March, 24 and 25 March, 26 and 27 March, 28 March, and 30 March to 5 April. The Lys has two, the Aisne two,
-the Second Marne three, Amiens two and the St Quentin Canal two. For the Aisne the fetched sources give the stages
-only in outline: the research confirms its two phases or takes them out. No other battle has phase pages.
+21 to 23 March, 24 and 25 March, 26 and 27 March, 28 March, and 30 March to 5 April. The Lys has two, the Second
+Marne three, Amiens two and the St Quentin Canal two. The Aisne has a card alone: the sources read give its course
+only in outline, with no German army or corps lines after 27 May. No other battle has phase pages.
 
 Order: the pages run in time order by their first day, and so do the sections. A battle's phase pages sit together.
 From 26 September four allied attacks begin on four days and run side by side, so each has one page on its own first
 day, and only the St Quentin Canal, the last of the four, has phase pages. The Meuse-Argonne lasts 47 days: it has its
 card on 26 September, and two later pages tell its state at their own dates, in October and on 1 November.
 
-Size: 45 pages in 8 sections, phase pages counted. The owner's limit for a story of this war is 50.
+Size: 43 pages in 8 sections, phase pages counted. The owner's limit for a story of this war is 50.
 
 ## Sections
 
 ### 010 the-last-chance, January – 20 March 1918
 
 **Tells:**
-- Germany's chance: Russia's collapse frees German units in the east; forty-eight divisions can move west, about 191
-  German divisions against 178 allied by the spring; the Americans are training a great army; Ludendorff, in fact
-  the commander of the German army, plans a last offensive in the West
+- Germany's chance: Russia's collapse frees German divisions in the east to move west, and for the spring the
+  Germans have more divisions in the West than the allies; the Americans are training a great army that is not yet
+  ready; Ludendorff, in fact the commander of the German army, plans a last offensive in the West
 - The new attack: storm troops in small groups who pass the strong points and leave them to the infantry behind; a
   short, heavy bombardment for surprise, the work of the gunner Georg Bruchmüller; four weeks of training for the
   assault divisions
-- The allies: the Supreme War Council, made at Rapallo on 7 November 1917, sits at Versailles but cannot form a
-  common reserve; the British Fifth Army holds a long line with unfinished defences; Pershing keeps the Americans as
-  an army of their own, with four divisions near ready by March
+- The allies: no single commander and no common reserve; the British Fifth Army holds a long line with unfinished
+  defences in depth; Pershing keeps the Americans as an army of their own, with few divisions ready in March
 
 **Battles:** none
 
@@ -103,23 +94,21 @@ Size: 45 pages in 8 sections, phase pages counted. The owner's limit for a story
 - Second, 12 to 29 April: the drive on the railway town of Hazebrouck is held; Plumer gives up the ground won at
   Passchendaele in 1917; Foch sends French reserves; the Kemmelberg is taken on 25 and 26 April, and the offensive
   is called off on the 29th
-- The Aisne ("Blücher-Yorck"), in two phases. First, 27 May: the Chemin des Dames, held by Duchêne's French Sixth
-  Army and four tired British divisions massed in the front trenches, is lost and the Aisne crossed in a day
-- Second, 28 May to 6 June: an attack meant to draw French reserves from Flanders grows into a drive to the Marne,
-  to within 90 kilometres of Paris or nearer; it stops on 6 June
+- The Aisne ("Blücher-Yorck"), told on one page with its card: on 27 May the Chemin des Dames, held by Duchêne's
+  French Sixth Army and four tired British divisions massed in the front trenches, is lost and the Aisne crossed in
+  a day; an attack meant to draw French reserves from Flanders then grows into a drive to the Marne, to within
+  about 56 kilometres of Paris by 3 June, as one source has it, or 70 in another; it stops about 6 June
 - The Americans in the line: the 1st Division takes Cantigny on 28 May, the first American attack of the war; on
   31 May machine-gunners of the 3rd Division help hold the Marne at Château-Thierry
 - Belleau Wood, from 6 June: the Marines of the 2nd Division, three weeks and thousands of casualties
 - The Matz ("Gneisenau"), from 9 June: the French are warned, Mangin strikes back with tanks on the 11th, and the
   attack is called off the next day
-- The balance at the end of June: nearly a million German casualties and no reserves to replace them, the best
-  troops lost, a front 120 kilometres longer than in March; a million Americans in France by July; influenza in the
-  German lines
+- The balance at the end of June: heavy German losses and no reserves to replace them, the best troops lost, a
+  longer front to hold than in March; the Americans arriving in strength
 
-**Battles:** the Lys (card and phase pages), the Aisne (card and phase pages), Cantigny (card), Belleau Wood (card),
-the Matz (card)
+**Battles:** the Lys (card and phase pages), the Aisne (card), Cantigny (card), Belleau Wood (card), the Matz (card)
 
-**Pages:** 8
+**Pages:** 6
 
 ### 040 the-second-marne, 4 July – 6 August 1918
 
@@ -127,7 +116,7 @@ the Matz (card)
 - Hamel, 4 July: Monash's Australian Corps, with American companies, 60 tanks, guns and aircraft to one plan; planned
   for 90 minutes, done in 93
 - The eve of 15 July: Ludendorff means to attack on both sides of Reims and then in Flanders; the French know the
-  day and the hour from prisoners; influenza thins the German battalions and the attack starts late
+  day and the hour from prisoners
 - The Second Marne, in three phases. First, 15 to 17 July: east of Reims the attack breaks on the deep defence of
   Gouraud's French Fourth Army; west of Reims the Germans cross the Marne near Dormans, and the American 3rd
   Division holds its ground
@@ -169,8 +158,8 @@ the Matz (card)
 
 **Tells:**
 - 26 September: the first of Foch's four attacks in four days. The American First Army and Gouraud's French Fourth
-  Army attack between the Meuse and the Argonne and in Champagne; 600,000 Americans have taken the place of 220,000
-  French in ten days; a good first two days, Montfaucon, and then the advance slows
+  Army attack between the Meuse and the Argonne and in Champagne; the Americans have moved there from Saint-Mihiel
+  and taken over the French line in days; a good first two days, Montfaucon, and then the advance slows
 - 27 September: the British First and Third Armies strike towards Cambrai; the Canadians cross a dry part of the
   Canal du Nord on a narrow front and take Bourlon Wood
 - 28 September: King Albert's army group of Belgians, British and French attacks from Ypres and wins back the ground
@@ -193,8 +182,8 @@ phase pages)
 ### 070 october, 3 – 25 October 1918
 
 **Tells:**
-- 3 October: Prince Max of Baden is made chancellor, and his first note asks President Wilson for an armistice on
-  the Fourteen Points; the shock in Germany, where the public had been told of victories; Wilson's answers of 8, 14
+- 3 October: Prince Max of Baden is made chancellor, and in the first days of October, by 5 October as the
+  source has it, the German government asks President Wilson for an armistice on the Fourteen Points; the shock in Germany, where the public had been told of victories; Wilson's answers of 8, 14
   and 23 October ask more each time: the occupied lands left, the submarine war ended, a government answerable to
   parliament
 - The Argonne from 4 October: slow and costly fighting; in the middle of the month Pershing hands the First Army to
@@ -202,7 +191,7 @@ phase pages)
 - 8 and 9 October: the British armies break through at Cambrai, the Canadians enter the town, and the Germans fall
   back to the river Selle
 - 17 to 25 October: the Fourth Army crosses the Selle near Le Cateau; the German army goes back fighting and still
-  in some order, and loses guns and stores it cannot carry; allied leaders begin to think the war can end in 1918
+  in some order, and loses guns and stores it cannot carry
 
 **Battles:** Cambrai (card), the Selle (card). The Meuse-Argonne has its card in section 060.
 

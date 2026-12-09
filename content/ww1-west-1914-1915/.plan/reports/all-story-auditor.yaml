@@ -1,6 +1,7 @@
 step: build
 task: audit-story
-status: faults
+status: pass
+round: 2    # the-yser now frames the flood so it reads at phone size, in both themes; every producer passes
 build: "harita check prints ok, and harita build --story ww1-west-1914-1915 builds. No --strict: the images of this story are found later, and every warning the build printed is a placeholder that waits. No --no-store build was needed."
 fixed:
   "texts 010": 1    # the-armies-deploy: historians named in the body
@@ -8,7 +9,7 @@ fixed:
   "battle 040 marne-1914": 1    # marne-to-the-aisne: historians named with the losses
   "battle 080 second-ypres-1915": 2    # gravenstafel and frezenberg: sources named with figures
 sent_back:
-  "maps 060": 1     # the-yser: the flood cannot be seen at phone size
+  "maps 060": 1     # round 1: the-yser, the flood could not be seen at phone size; put right in round 2
 plan_faults:
   - file: "content/ww1-west-1914-1915/.plan (the 090 section plan: the third-artois-1915 card on the Loos card page artois-and-loos)"
     wrong: "The page that holds the Loos card tells the Third Battle of Artois through to mid-October, including the French at Point 140 on 28 September and the Guard Corps sent to Vimy. The Loos phase pages that follow start again at 25 and 26 September, and loos-the-reserves says the Guard Corps comes in piecemeal. So the card page runs past where the fighting starts, and the story goes back in time."

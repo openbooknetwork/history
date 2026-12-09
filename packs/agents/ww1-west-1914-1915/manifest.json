@@ -16,6 +16,10 @@
    "sha256": "1163380bea76d447faee05bf9d6efddf1b15b81d881a9efed7776dfae0ca6d36",
    "size": 18101
   },
+  "pack-3e43454a32d28f7d.zip": {
+   "sha256": "3e43454a32d28f7d6ccccd23c4e9b5f9a248590dc4afb15dddd583f4104e250d",
+   "size": 23430
+  },
   "pack-67b31fff54d90eac.zip": {
    "sha256": "67b31fff54d90eac42340bd35e31705151a786e2431f50dfe0fff59958c0fe9f",
    "size": 6866
@@ -74,13 +78,15 @@
    "exec": false,
    "parts": [
     [
-     "pack-1163380bea76d447.zip",
+     "pack-3e43454a32d28f7d.zip",
      "ww1-west-1914-1915-battle-auditor-040-marne-1914-20261209T083912Z.json"
     ]
    ],
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "size": 0,
-   "was": []
+   "sha256": "4dc468128a546f6ce0b5d787a99a41813c0f4e7b226127773a1a62086d93423c",
+   "size": 6008,
+   "was": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
   },
   "ww1-west-1914-1915-battle-auditor-060-first-ypres-1914-20261209T021954Z.json": {
    "exec": false,
@@ -542,13 +548,15 @@
    "exec": false,
    "parts": [
     [
-     "pack-1163380bea76d447.zip",
+     "pack-3e43454a32d28f7d.zip",
      "ww1-west-1914-1915-cartographer-060-20261209T083912Z.json"
     ]
    ],
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "size": 0,
-   "was": []
+   "sha256": "b76decd7d348664465a2f7d3d66194e5fea3d20a77913a9a33d8c164132c6b09",
+   "size": 4565,
+   "was": [
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   ]
   },
   "ww1-west-1914-1915-cartographer-070-20261209T014648Z.json": {
    "exec": false,
@@ -668,6 +676,18 @@
    ],
    "sha256": "0eda807835760dda5c4e530dedd08e2698f2ed47e3d81a89ef1ffffa9a40f9d4",
    "size": 5929,
+   "was": []
+  },
+  "ww1-west-1914-1915-editor-20261209T090926Z.json": {
+   "exec": false,
+   "parts": [
+    [
+     "pack-3e43454a32d28f7d.zip",
+     "ww1-west-1914-1915-editor-20261209T090926Z.json"
+    ]
+   ],
+   "sha256": "269d275b54508f23ed2fc0f7983df2432e1cba26b3361ad7b3644b6fc36c71fd",
+   "size": 6030,
    "was": []
   },
   "ww1-west-1914-1915-fact-checker-010-20261209T000031Z.json": {
@@ -1186,6 +1206,18 @@
    "size": 6663,
    "was": []
   },
+  "ww1-west-1914-1915-fact-checker-20261209T100327Z.json": {
+   "exec": false,
+   "parts": [
+    [
+     "pack-3e43454a32d28f7d.zip",
+     "ww1-west-1914-1915-fact-checker-20261209T100327Z.json"
+    ]
+   ],
+   "sha256": "67869847f81dff21337dbdece81f902217d168efa97980db4a130096e58caf85",
+   "size": 7242,
+   "was": []
+  },
   "ww1-west-1914-1915-map-architect-20261208T234902Z.json": {
    "exec": false,
    "parts": [
@@ -1304,6 +1336,18 @@
    ],
    "sha256": "eef7ed4010338415706b06a0a664f9982dd7e81d89b89ed750b34161693df959",
    "size": 5997,
+   "was": []
+  },
+  "ww1-west-1914-1915-map-auditor-060-20261209T085034Z.json": {
+   "exec": false,
+   "parts": [
+    [
+     "pack-3e43454a32d28f7d.zip",
+     "ww1-west-1914-1915-map-auditor-060-20261209T085034Z.json"
+    ]
+   ],
+   "sha256": "80c45927a407d452825d7f46a8d2d47b87b2b8c34818b8be333c19592e90acee",
+   "size": 7132,
    "was": []
   },
   "ww1-west-1914-1915-map-auditor-070-20261209T015352Z.json": {
@@ -1496,6 +1540,18 @@
    ],
    "sha256": "cf6f706d743fb81ebe52138b362a62ae5d4145d30f9d5eecebd0f6cddabeb066",
    "size": 6348,
+   "was": []
+  },
+  "ww1-west-1914-1915-reader-20261209T092709Z.json": {
+   "exec": false,
+   "parts": [
+    [
+     "pack-3e43454a32d28f7d.zip",
+     "ww1-west-1914-1915-reader-20261209T092709Z.json"
+    ]
+   ],
+   "sha256": "45a2a5a31b6c500aba9516312d3eedf89e503887761a9594b6298251b43ea1bb",
+   "size": 6466,
    "was": []
   },
   "ww1-west-1914-1915-research-coordinator-20261208T230042Z.json": {
@@ -2398,6 +2454,18 @@
    "size": 6042,
    "was": []
   },
+  "ww1-west-1914-1915-section-reviewer-20261209T100954Z.json": {
+   "exec": false,
+   "parts": [
+    [
+     "pack-3e43454a32d28f7d.zip",
+     "ww1-west-1914-1915-section-reviewer-20261209T100954Z.json"
+    ]
+   ],
+   "sha256": "d9cf3a194aba870983c0d062233b3df192f8d073858c84032fe5a1347cf1416f",
+   "size": 6497,
+   "was": []
+  },
   "ww1-west-1914-1915-section-writer-010-20261209T015437Z.json": {
    "exec": false,
    "parts": [
@@ -2744,6 +2812,18 @@
    ],
    "sha256": "1b90d56baf99dba969a69e414c8b34d68cb89accd0d178a978610cbeca3cee49",
    "size": 7976,
+   "was": []
+  },
+  "ww1-west-1914-1915-story-auditor-20261209T094459Z.json": {
+   "exec": false,
+   "parts": [
+    [
+     "pack-3e43454a32d28f7d.zip",
+     "ww1-west-1914-1915-story-auditor-20261209T094459Z.json"
+    ]
+   ],
+   "sha256": "96656f3f40122402bc8ca58a03c9a53e28c4d5dc00785f21ed7c2c665c9d3146",
+   "size": 7401,
    "was": []
   }
  },

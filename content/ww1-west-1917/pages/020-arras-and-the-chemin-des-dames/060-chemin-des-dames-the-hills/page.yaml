@@ -24,24 +24,26 @@ emblem:
     - {side: french, type: infantry, at: [3.966, 49.38], width: 7500, depth: 2000, facing: 70, id: fifth-army, name: 'French Fifth Army under Mazel, from the Aisne towards Courcy'}
     - {side: russian, type: infantry, at: [3.998, 49.322], width: 2500, depth: 1800, facing: 70, id: russian-1st-brigade, name: 'Russian 1st Brigade with Mazel’s Fifth Army: Courcy taken'}
     - {side: french, type: infantry, at: [3.7, 49.33], width: 14000, depth: 3000, facing: 0, id: tenth-army, name: 'French Tenth Army under Duchêne, waiting to pass through the gap'}
-    - {side: french, type: infantry, at: [4.295, 49.18], width: 3300, depth: 1800, facing: 0, id: 34th-division, name: 'French 34th Division, Fourth Army: the top of Mont Blond and a foothold on Mont Cornillet'}
-    - {side: french, type: infantry, at: [4.35, 49.18], width: 4200, depth: 1800, facing: 0, id: xvii-corps, name: 'French XVII Corps, Fourth Army: the summit of Le Téton and a hold on Mont Haut'}
-    - {side: french, type: infantry, at: [4.401, 49.18], width: 2600, depth: 1800, facing: 340, id: moroccan-division, name: 'Moroccan Division, Fourth Army: Mont sans Nom taken on 17 April'}
+    - {side: french, type: infantry, at: [4.295, 49.213], width: 3300, depth: 1800, facing: 0, id: 34th-division, name: 'French 34th Division, Fourth Army: the top of Mont Blond and a foothold on Mont Cornillet'}
+    - {side: french, type: infantry, at: [4.35, 49.213], width: 4200, depth: 1800, facing: 0, id: xvii-corps, name: 'French XVII Corps, Fourth Army: the summit of Le Téton and a hold on Mont Haut'}
+    - {side: french, type: infantry, at: [4.401, 49.203], width: 2600, depth: 1800, facing: 340, id: moroccan-division, name: 'Moroccan Division, Fourth Army: Mont sans Nom taken on 17 April'}
     - {side: german, type: infantry, at: [3.55, 49.478], width: 18000, depth: 2000, facing: 190, id: german-7th-army, name: 'German 7th Army under Max von Boehn, on the Siegfried position from Laffaux Mill to Courtecon'}
     - {side: german, type: infantry, at: [3.82, 49.459], width: 19000, depth: 2000, facing: 185, id: german-7th-army, name: 'German 7th Army under Max von Boehn, from Courtecon to the Aisne'}
     - {side: german, type: infantry, at: [4.012, 49.385], width: 6000, depth: 2000, facing: 250, id: german-7th-army, name: 'German 7th Army under Max von Boehn, from the Aisne to Berméricourt'}
     - {side: german, type: infantry, at: [4.045, 49.32], width: 6000, depth: 2000, facing: 250, id: german-1st-army, name: 'German 1st Army under Fritz von Below, north of Reims'}
-    - {side: german, type: infantry, at: [4.31, 49.27], width: 6000, depth: 2000, facing: 180, id: group-prosnes, name: 'German Group Prosnes, 3rd Army: 14th Reserve, 29th, 214th and 58th Divisions, the 32nd in reserve'}
-    - {side: german, type: infantry, at: [4.398, 49.262], width: 5000, depth: 2000, facing: 190, id: group-py, name: 'German Group Py, 3rd Army: 30th, 239th and 54th Reserve Divisions, the 23rd in reserve'}
-    - {side: german, type: infantry, at: [4.31, 49.3], width: 6000, depth: 2000, facing: 180, id: german-5th-6th-divisions, name: 'German 5th and 6th Divisions, brought up to counter-attack'}
+    - {side: german, type: infantry, at: [4.31, 49.239], width: 6000, depth: 2000, facing: 180, id: group-prosnes, name: 'German Group Prosnes, 3rd Army: 14th Reserve, 29th, 214th and 58th Divisions, the 32nd in reserve'}
+    - {side: german, type: infantry, at: [4.398, 49.232], width: 5000, depth: 2000, facing: 190, id: group-py, name: 'German Group Py, 3rd Army: 30th, 239th and 54th Reserve Divisions, the 23rd in reserve'}
+    - {side: german, type: infantry, at: [4.31, 49.268], width: 6000, depth: 2000, facing: 180, id: german-5th-6th-divisions, name: 'German 5th and 6th Divisions, brought up to counter-attack'}
   arrows:
     - {side: french, path: [[3.56, 49.395], [3.56, 49.42], [3.565, 49.455]], width: 900, id: sixth-army-advance, name: The Sixth Army goes forward about 4 miles to the Siegfried position}
     - {side: german, path: [[3.45, 49.44], [3.452, 49.455], [3.455, 49.47]], width: 700, id: german-7th-army-withdrawal, name: 'The Germans fall back in a rush from Braye, Condé and Laffaux, leaving guns behind', style: dashed}
-    - {side: french, path: [[4.295, 49.165], [4.297, 49.185], [4.3, 49.205]], width: 600, id: 34th-division-attack, name: The 34th Division takes Mont Cornillet and Mont Blond}
-    - {side: french, path: [[4.355, 49.165], [4.357, 49.185], [4.36, 49.205]], width: 600, id: xvii-corps-attack, name: XVII Corps climbs Mont Haut and Le Téton}
-    - {side: french, path: [[4.405, 49.165], [4.402, 49.185], [4.398, 49.205]], width: 600, id: moroccan-division-attack, name: The Moroccan Division takes Mont sans Nom}
-    - {side: german, path: [[4.31, 49.29], [4.31, 49.275], [4.305, 49.255]], width: 600, id: german-5th-6th-divisions-counter-attack, name: The counter-attack of 19 April between Nauroy and Moronvilliers}
+    - {side: french, path: [[4.295, 49.196], [4.297, 49.21], [4.3, 49.228]], width: 600, id: 34th-division-attack, name: The 34th Division takes Mont Cornillet and Mont Blond}
+    - {side: french, path: [[4.355, 49.196], [4.358, 49.21], [4.362, 49.226]], width: 600, id: xvii-corps-attack, name: XVII Corps climbs Mont Haut and Le Téton}
+    - {side: french, path: [[4.405, 49.188], [4.402, 49.2], [4.395, 49.218]], width: 600, id: moroccan-division-attack, name: The Moroccan Division takes Mont sans Nom}
+    - {side: german, path: [[4.31, 49.258], [4.31, 49.245], [4.305, 49.226]], width: 600, id: german-5th-6th-divisions-counter-attack, name: The counter-attack of 19 April between Nauroy and Moronvilliers}
   clashes:
     - {at: [3.6, 49.465], size: 1800}
     - {at: [3.83, 49.448], size: 1800}
+    - {at: [4.3, 49.227], size: 1500}
+    - {at: [4.37, 49.224], size: 1500}
 markers: [chemin-des-dames-the-hills-mangin, chemin-des-dames-the-hills-mazel, chemin-des-dames-the-hills-boehn, chemin-des-dames-the-hills-petain, chemin-des-dames-the-hills-mont-cornillet, chemin-des-dames-the-hills-mont-sans-nom]

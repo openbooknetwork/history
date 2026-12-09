@@ -7,9 +7,9 @@
 // woods and hills the plan names. A block stands where the unit is at the end of its phase; the arrows give the
 // moves of the phase. Facing is in compass degrees: the French face north, north-east on the Fifth Army's right
 // and east on the Sixth Army's flank at Laffaux; the Germans face them. On a phone an icon covers some 7 km of this
-// field, so the blocks leave room for the icons that stand on the line: a gap in the German line and the French
-// corps at Craonne, and on the hills the Fourth Army's divisions at the foot, where the plan opens them, with their
-// arrows reaching the hill markers and the German groups north of the hills.
+// field, so an icon on the line covers the blocks under it there: the blocks stand where the plan puts them, the
+// German line closed through Craonne and the groups on the hills' north slopes, and no block moves for an icon
+// (the battle auditor's rounds 3 to 5).
 //
 // Reconstructions, which no text speaks of: the place of the Tenth Army behind the Fifth and Sixth, south of the
 // Aisne; the sector of the German 1st Army north of Reims, from Brimont to opposite Courcy; the north-east facing of
@@ -80,33 +80,33 @@ writePlan(page(`050-${P1}`, 'The Chemin des Dames: 16 April', '16 April 1917', '
     water,
     units: [
       unit('french', 'infantry', [3.392, 49.445], 5000, 2000, 75, 'i-colonial-corps', 'French I Colonial Corps, Mangin’s Sixth Army: a few hundred yards gained near Laffaux'),
-      unit('french', 'infantry', [3.58, 49.436], 5500, 2000, 0, 'xx-corps', 'French XX Corps, Mangin’s Sixth Army: its 153rd Division on the Chemin des Dames south of Courtecon'),
-      unit('french', 'infantry', [3.66, 49.424], 4200, 2000, 0, 'ii-colonial-corps', 'French II Colonial Corps, Mangin’s Sixth Army: stopped after half a mile, west of Oulches'),
-      unit('french', 'infantry', [3.72, 49.43], 3800, 2000, 0, 'i-corps', 'French I Corps, Mazel’s Fifth Army: on the German support line below Craonne'),
-      unit('french', 'armour', [3.85, 49.412], 2500, 1800, 30, 'french-tanks', 'French tanks with Mazel’s Fifth Army, 132 (Bean): shot to pieces south of the Miette'),
+      unit('french', 'infantry', [3.585, 49.436], 6000, 2000, 0, 'xx-corps', 'French XX Corps, Mangin’s Sixth Army: its 153rd Division on the Chemin des Dames south of Courtecon'),
+      unit('french', 'infantry', [3.69, 49.424], 5500, 2000, 0, 'ii-colonial-corps', 'French II Colonial Corps, Mangin’s Sixth Army: stopped after half a mile, west of Oulches'),
+      unit('french', 'infantry', [3.77, 49.43], 4500, 2000, 0, 'i-corps', 'French I Corps, Mazel’s Fifth Army: on the German support line below Craonne'),
+      unit('french', 'armour', [3.835, 49.421], 2500, 1800, 30, 'french-tanks', 'French tanks with Mazel’s Fifth Army, 132 (Bean): shot to pieces south of the Miette'),
       unit('french', 'infantry', [3.895, 49.433], 4000, 2000, 10, 'fifth-army-42nd-69th', 'French 42nd and 69th Divisions, Mazel’s Fifth Army: on the German second position north of Berry-au-Bac'),
       unit('french', 'infantry', [3.962, 49.385], 6000, 2000, 70, 'fifth-army-bermericourt', 'Divisions of Mazel’s Fifth Army between the Aisne and Berméricourt: thrown back to their start line'),
       russians,
       tenthArmy,
       unit('french', 'infantry', [4.345, 49.193], 11000, 2000, 0, 'fourth-army', 'French Fourth Army, Pétain’s army group: VIII, XVII and XII Corps, waiting to attack the hills'),
       unit('german', 'infantry', [3.437, 49.46], 5000, 2000, 255, 'german-7th-army', 'German 7th Army under Max von Boehn, at Laffaux'),
-      unit('german', 'infantry', [3.6, 49.462], 19000, 2000, 180, 'german-7th-army', 'German 7th Army under Max von Boehn, on the Chemin des Dames'),
-      unit('german', 'infantry', [3.905, 49.458], 8000, 2000, 190, 'german-7th-army', 'German 7th Army under Max von Boehn, from Craonne to the Aisne'),
+      unit('german', 'infantry', [3.63, 49.462], 23000, 2000, 180, 'german-7th-army', 'German 7th Army under Max von Boehn, on the Chemin des Dames'),
+      unit('german', 'infantry', [3.88, 49.458], 11500, 2000, 190, 'german-7th-army', 'German 7th Army under Max von Boehn, from Craonne to the Aisne'),
       seventhSouth,
       firstArmy,
       unit('german', 'infantry', [4.35, 49.229], 12000, 2000, 180, 'german-3rd-army', 'German 3rd Army in the Moronvilliers hills: seven divisions in line and two in reserve'),
     ],
     arrows: [
       arrow('french', [[3.6, 49.415], [3.615, 49.432], [3.635, 49.45]], 700, 'xx-corps-advance', 'The 153rd Division reaches the Chemin des Dames south of Courtecon'),
-      arrow('french', [[3.85, 49.42], [3.865, 49.433], [3.875, 49.447]], 600, 'french-tanks-attack', 'The French tanks attack from the Bois de Beau Marais and few reach the German line'),
+      arrow('french', [[3.83, 49.43], [3.85, 49.44], [3.862, 49.448]], 600, 'french-tanks-attack', 'The French tanks attack from the Bois de Beau Marais and few reach the German line'),
       arrow('french', [[3.9, 49.405], [3.9, 49.425], [3.9, 49.446]], 700, 'fifth-army-42nd-69th-advance', 'The 42nd and 69th Divisions reach the German second position'),
       arrow('german', [[4.025, 49.395], [4.0, 49.38], [3.98, 49.372]], 700, 'german-7th-army-counter-attack', 'German counter-attacks take back Berméricourt'),
     ],
-    clashes: [{ at: [3.418, 49.452], size: 1800 }, { at: [3.73, 49.447], size: 1800 }, { at: [3.9, 49.447], size: 1800 }, { at: [3.988, 49.378], size: 1800 }],
+    clashes: [{ at: [3.418, 49.452], size: 1800 }, { at: [3.785, 49.448], size: 1800 }, { at: [3.9, 49.447], size: 1800 }, { at: [3.988, 49.378], size: 1800 }],
   },
   markers: {
     [`${P1}-mangin`]: mark([3.5, 49.405], 'Mangin', 'Sixth Army: little gained', 'french'),
-    [`${P1}-mazel`]: mark([3.865, 49.368], 'Mazel', 'Fifth Army: 7,000 prisoners', 'french'),
+    [`${P1}-mazel`]: mark([3.86, 49.395], 'Mazel', 'Fifth Army: 7,000 prisoners', 'french'),
     [`${P1}-duchene`]: mark([3.7, 49.3], 'Duchêne', 'Tenth Army waits for the gap', 'french'),
     [`${P1}-boehn`]: mark([3.63, 49.545], 'Boehn', 'German 7th Army holds the ridge', 'german'),
     [`${P1}-below`]: mark([4.09, 49.33], 'Fritz von Below', 'German 1st Army', 'german'),
@@ -127,32 +127,32 @@ writePlan(page(`060-${P2}`, 'The Chemin des Dames: the hills of Champagne', '17�
       unit('french', 'infantry', [3.966, 49.38], 7500, 2000, 70, 'fifth-army', 'French Fifth Army under Mazel, from the Aisne towards Courcy'),
       russians,
       tenthArmy,
-      unit('french', 'infantry', [4.295, 49.18], 3300, 1800, 0, '34th-division', 'French 34th Division, Fourth Army: the top of Mont Blond and a foothold on Mont Cornillet'),
-      unit('french', 'infantry', [4.35, 49.18], 4200, 1800, 0, 'xvii-corps', 'French XVII Corps, Fourth Army: the summit of Le Téton and a hold on Mont Haut'),
-      unit('french', 'infantry', [4.401, 49.18], 2600, 1800, 340, 'moroccan-division', 'Moroccan Division, Fourth Army: Mont sans Nom taken on 17 April'),
+      unit('french', 'infantry', [4.295, 49.213], 3300, 1800, 0, '34th-division', 'French 34th Division, Fourth Army: the top of Mont Blond and a foothold on Mont Cornillet'),
+      unit('french', 'infantry', [4.35, 49.213], 4200, 1800, 0, 'xvii-corps', 'French XVII Corps, Fourth Army: the summit of Le Téton and a hold on Mont Haut'),
+      unit('french', 'infantry', [4.401, 49.203], 2600, 1800, 340, 'moroccan-division', 'Moroccan Division, Fourth Army: Mont sans Nom taken on 17 April'),
       unit('german', 'infantry', [3.55, 49.478], 18000, 2000, 190, 'german-7th-army', 'German 7th Army under Max von Boehn, on the Siegfried position from Laffaux Mill to Courtecon'),
       unit('german', 'infantry', [3.82, 49.459], 19000, 2000, 185, 'german-7th-army', 'German 7th Army under Max von Boehn, from Courtecon to the Aisne'),
       seventhSouth,
       firstArmy,
-      unit('german', 'infantry', [4.31, 49.27], 6000, 2000, 180, 'group-prosnes', 'German Group Prosnes, 3rd Army: 14th Reserve, 29th, 214th and 58th Divisions, the 32nd in reserve'),
-      unit('german', 'infantry', [4.398, 49.262], 5000, 2000, 190, 'group-py', 'German Group Py, 3rd Army: 30th, 239th and 54th Reserve Divisions, the 23rd in reserve'),
-      unit('german', 'infantry', [4.31, 49.3], 6000, 2000, 180, 'german-5th-6th-divisions', 'German 5th and 6th Divisions, brought up to counter-attack'),
+      unit('german', 'infantry', [4.31, 49.239], 6000, 2000, 180, 'group-prosnes', 'German Group Prosnes, 3rd Army: 14th Reserve, 29th, 214th and 58th Divisions, the 32nd in reserve'),
+      unit('german', 'infantry', [4.398, 49.232], 5000, 2000, 190, 'group-py', 'German Group Py, 3rd Army: 30th, 239th and 54th Reserve Divisions, the 23rd in reserve'),
+      unit('german', 'infantry', [4.31, 49.268], 6000, 2000, 180, 'german-5th-6th-divisions', 'German 5th and 6th Divisions, brought up to counter-attack'),
     ],
     arrows: [
       arrow('french', [[3.56, 49.395], [3.56, 49.42], [3.565, 49.455]], 900, 'sixth-army-advance', 'The Sixth Army goes forward about 4 miles to the Siegfried position'),
       arrow('german', [[3.45, 49.44], [3.452, 49.455], [3.455, 49.47]], 700, 'german-7th-army-withdrawal', 'The Germans fall back in a rush from Braye, Condé and Laffaux, leaving guns behind', 'dashed'),
-      arrow('french', [[4.295, 49.165], [4.297, 49.185], [4.3, 49.205]], 600, '34th-division-attack', 'The 34th Division takes Mont Cornillet and Mont Blond'),
-      arrow('french', [[4.355, 49.165], [4.357, 49.185], [4.36, 49.205]], 600, 'xvii-corps-attack', 'XVII Corps climbs Mont Haut and Le Téton'),
-      arrow('french', [[4.405, 49.165], [4.402, 49.185], [4.398, 49.205]], 600, 'moroccan-division-attack', 'The Moroccan Division takes Mont sans Nom'),
-      arrow('german', [[4.31, 49.29], [4.31, 49.275], [4.305, 49.255]], 600, 'german-5th-6th-divisions-counter-attack', 'The counter-attack of 19 April between Nauroy and Moronvilliers'),
+      arrow('french', [[4.295, 49.196], [4.297, 49.21], [4.3, 49.228]], 600, '34th-division-attack', 'The 34th Division takes Mont Cornillet and Mont Blond'),
+      arrow('french', [[4.355, 49.196], [4.358, 49.21], [4.362, 49.226]], 600, 'xvii-corps-attack', 'XVII Corps climbs Mont Haut and Le Téton'),
+      arrow('french', [[4.405, 49.188], [4.402, 49.2], [4.395, 49.218]], 600, 'moroccan-division-attack', 'The Moroccan Division takes Mont sans Nom'),
+      arrow('german', [[4.31, 49.258], [4.31, 49.245], [4.305, 49.226]], 600, 'german-5th-6th-divisions-counter-attack', 'The counter-attack of 19 April between Nauroy and Moronvilliers'),
     ],
-    clashes: [{ at: [3.6, 49.465], size: 1800 }, { at: [3.83, 49.448], size: 1800 }],
+    clashes: [{ at: [3.6, 49.465], size: 1800 }, { at: [3.83, 49.448], size: 1800 }, { at: [4.3, 49.227], size: 1500 }, { at: [4.37, 49.224], size: 1500 }],
   },
   markers: {
-    [`${P2}-mangin`]: mark([3.47, 49.395], 'Mangin', 'Sixth Army: about 4 miles gained', 'french'),
-    [`${P2}-mazel`]: mark([3.84, 49.39], 'Mazel', 'Fifth Army gains little', 'french'),
+    [`${P2}-mangin`]: mark([3.47, 49.41], 'Mangin', 'Sixth Army: about 4 miles gained', 'french'),
+    [`${P2}-mazel`]: mark([3.84, 49.405], 'Mazel', 'Fifth Army gains little', 'french'),
     [`${P2}-boehn`]: mark([3.6, 49.545], 'Boehn', 'German 7th Army falls back', 'german'),
-    [`${P2}-petain`]: mark([4.17, 49.16], 'Pétain', 'Fourth Army takes some hills', 'french'),
+    [`${P2}-petain`]: mark([4.345, 49.158], 'Pétain', 'Fourth Army takes some hills', 'french'),
     [`${P2}-mont-cornillet`]: mark([4.3, 49.226], 'Mont Cornillet', 'A foothold taken', 'french', 'mountain'),
     [`${P2}-mont-sans-nom`]: mark([4.395, 49.217], 'Mont sans Nom', 'Taken on 17 April', 'french', 'mountain'),
   },

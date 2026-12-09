@@ -24,8 +24,17 @@ uv run python -m story.tools.pack unpack all --story <story>   # on the other ma
 uv run python -m story.tools.pack drop                         # before the merge, then commit the removal
 ```
 
-A pack carries no reference, since books and papers may not be published: after the unpack, run
-`./node_modules/.bin/harita sources <story>`, which fetches what is missing.
+Books and papers may not be published, and a pushed pack is. So the references travel sealed, encrypted with a key
+that is on your machine and never in the repo:
+
+```
+uv run python -m story.tools.pack key   # once: writes a new key to ~/.config/story-pack/key
+```
+
+Copy that file to each machine that packs or unpacks, or set its text as `STORY_PACK_KEY` there. A machine without
+the key carries everything else and passes over the references: there, run
+`./node_modules/.bin/harita sources <story>` after the unpack, which fetches what is missing. A lost key opens no
+pack again, and a key that gets out opens every pack that was ever pushed.
 
 `packs/` is for transport alone, and so are the older `transcripts-pack/` and `images-pack/`. The check `packs`
 of a pull request is red while git tracks one of them, and the build of `main` and the release fail on it. Merge

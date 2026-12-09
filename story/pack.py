@@ -11,9 +11,15 @@ file its sha256, its size and the members of the archives it is made of. The sam
 A file larger than a chunk is cut into pieces, each a member of its own, and joined again on unpack. Nothing a
 manifest says is trusted: `unpack` checks its whole shape, takes the folder to write into from its caller, and
 reads no more of a member than the manifest's size for it.
+
+A pack made with a `key` is sealed: each archive is encrypted whole with AES-256-GCM and named pack-<16 hex>.sealed,
+and the manifest says `"sealed": true`. The manifest stays readable: it names the files, their sizes and their
+sha256, and nothing of what they hold. Without the key a sealed pack can be checked and listed, and not unpacked.
+Sealing alone needs the package `cryptography`.
 """
 
 import hashlib
+import io
 import json
 import os
 import re
@@ -26,7 +32,11 @@ VERSION = 1
 MANIFEST = "manifest.json"
 PIECES = "__pieces__"
 BLOCK = 1024 * 1024
-ARCHIVE_RE = re.compile(r"pack-[0-9a-f]{16}\.zip")
+ARCHIVE_RE = re.compile(r"pack-[0-9a-f]{16}\.(zip|sealed)")
+# what a sealed archive begins with, and what its encryption binds it to: then 12 bytes of nonce, then the zip
+# archive as AES-256-GCM made it, with its tag
+SEAL = b"story-pack-sealed-1\n"
+NONCE = 12
 SHA_RE = re.compile(r"[0-9a-f]{64}")
 # zip keeps no date before 1980: every member carries this one, so the same files give the same bytes
 DATE = (1980, 1, 1, 0, 0, 0)
@@ -34,6 +44,29 @@ DATE = (1980, 1, 1, 0, 0, 0)
 
 class PackError(Exception):
     """A check that failed: the command prints it and ends with status 1."""
+
+
+def seal(data, key):
+    """The bytes of an archive, encrypted with a key of 32 bytes. Each call takes a new nonce."""
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    nonce = os.urandom(NONCE)
+    return SEAL + nonce + AESGCM(key).encrypt(nonce, data, SEAL)
+
+
+def unseal(path, key):
+    """The zip archive a sealed archive holds. Stops where the key is another one, or the bytes were changed."""
+    from cryptography.exceptions import InvalidTag
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    with open(path, "rb") as f:
+        data = f.read()
+    head = len(SEAL) + NONCE
+    if not data.startswith(SEAL) or len(data) < head + 16:
+        raise PackError(f"{path} is no sealed archive of this tool")
+    try:
+        return AESGCM(key).decrypt(data[len(SEAL):head], data[head:], SEAL)
+    except InvalidTag:
+        raise PackError(f"{path} does not open with this machine's key: the pack was sealed with another "
+                        f"key") from None
 
 
 def sha_of(path):
@@ -103,8 +136,9 @@ def empty(kind, story):
     return {"version": VERSION, "kind": kind, "story": story, "archives": {}, "files": {}}
 
 
-def check_manifest(m, kind, story, pattern):
-    """Stops on a manifest that is not what `pack` writes for this kind and story."""
+def check_manifest(m, kind, story, pattern, sealed=False):
+    """Stops on a manifest that is not what `pack` writes for this kind and story, sealed or not as the caller
+    says: a kind that is sealed never takes a plain pack, and a plain kind never a sealed one."""
     def bad(why):
         return PackError(f"the manifest is not one this tool wrote: {why}")
 
@@ -117,10 +151,13 @@ def check_manifest(m, kind, story, pattern):
     archives, files = m.get("archives"), m.get("files")
     if not isinstance(archives, dict) or not isinstance(files, dict):
         raise bad("it has no archives or no files")
+    if m.get("sealed", False) is not sealed:
+        raise bad("it is of a sealed pack, and this kind is not sealed" if m.get("sealed", False) else
+                  "it is of a plain pack, and this kind is sealed")
     size_ok = lambda v: isinstance(v, int) and not isinstance(v, bool) and v >= 0
     sha_ok = lambda v: isinstance(v, str) and SHA_RE.fullmatch(v)
     for name, a in archives.items():
-        if not ARCHIVE_RE.fullmatch(name):
+        if not ARCHIVE_RE.fullmatch(name) or name.endswith(".sealed") is not sealed:
             raise bad(f"an archive is named {name!r}")
         if not isinstance(a, dict) or not sha_ok(a.get("sha256")) or not size_ok(a.get("size")):
             raise bad(f"the archive {name} has no sha256 or no size")
@@ -149,7 +186,7 @@ def check_manifest(m, kind, story, pattern):
             raise bad(f"the parts of {path} have other names than its pieces take")
 
 
-def read_manifest(folder, kind, story, pattern):
+def read_manifest(folder, kind, story, pattern, sealed=False):
     """The manifest of a pack folder, checked. None where the folder has none. One that cannot be read stops the
     run: it never counts as empty, since a pack would then delete every archive."""
     path = os.path.join(folder, MANIFEST)
@@ -160,7 +197,7 @@ def read_manifest(folder, kind, story, pattern):
             m = json.load(f)
     except (OSError, ValueError, RecursionError) as e:
         raise PackError(f"{path} cannot be read as JSON ({e}): repair it, or remove the pack folder") from None
-    check_manifest(m, kind, story, pattern)
+    check_manifest(m, kind, story, pattern, sealed)
     return m
 
 
@@ -248,11 +285,13 @@ def sweep(folder, archives):
 
 
 def pack(root, pattern, folder, kind, story=None, prune=False, fresh=False, chunk=CHUNK, hard=HARD, say=print,
-         only=None):
+         only=None, key=None):
     """Adds what is new or changed under root to the pack folder. Files that are gone from root stay packed,
     unless `prune`. `fresh` packs everything anew. Returns the status code. The order of its steps leaves a pack
-    that still unpacks where it is stopped halfway: archives first, the manifest in one step, deletions last."""
-    old = read_manifest(folder, kind, story, pattern) or empty(kind, story)
+    that still unpacks where it is stopped halfway: archives first, the manifest in one step, deletions last.
+    With a `key` of 32 bytes the pack is sealed: every archive is encrypted with it."""
+    sealed = key is not None
+    old = read_manifest(folder, kind, story, pattern, sealed) or empty(kind, story)
     shas, new, changed, same, gone, skipped = compare(root, pattern, old, only)
     if skipped:
         say(f"{skipped} links or other things that are no file were skipped")
@@ -278,10 +317,15 @@ def pack(root, pattern, folder, kind, story=None, prune=False, fresh=False, chun
             tmp = os.path.join(folder, f".pack-{os.getpid()}-{n}.tmp")
             temps.append(tmp)
             write_archive(root, tmp, group, digests)
+            if sealed:
+                with open(tmp, "rb") as f:
+                    data = seal(f.read(), key)
+                with open(tmp, "wb") as f:
+                    f.write(data)
             size = os.stat(tmp).st_size
             if size > hard:
                 raise PackError(f"an archive came to {size} bytes, over the limit of {hard}: nothing was changed")
-            name = f"pack-{sha_of(tmp)[:16]}.zip"
+            name = f"pack-{sha_of(tmp)[:16]}.{'sealed' if sealed else 'zip'}"
             written[name] = (tmp, sha_of(tmp), size, group)
         modes = {}
         for path in todo:
@@ -315,6 +359,8 @@ def pack(root, pattern, folder, kind, story=None, prune=False, fresh=False, chun
         archives[name] = {"sha256": sha, "size": size}
         say(f"{os.path.join(folder, name)}: {len({g[0] for g in group})} files, {size / 1024 / 1024:.1f} MB")
     m = {"version": VERSION, "kind": kind, "story": story, "archives": archives, "files": files}
+    if sealed:
+        m["sealed"] = True
     tmp = os.path.join(folder, f".manifest-{os.getpid()}.tmp")
     with open(tmp, "w", encoding="utf-8") as f:
         f.write(json.dumps(m, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
@@ -338,11 +384,13 @@ def check_archives(folder, archives):
             raise PackError(f"{path} is not the archive the manifest names: it is broken or half fetched")
 
 
-def unpack(folder, target, pattern, kind, story=None, conflicts=None, say=print, dry=False):
+def unpack(folder, target, pattern, kind, story=None, conflicts=None, say=print, dry=False, key=None):
     """Writes the packed files under target. A file that this machine changed is a conflict: with `conflicts` None
     nothing is written, "force" overwrites it and "keep" leaves it. Never deletes. Returns the status code. `dry`
-    makes every check and writes nothing: the command asks it of each kind before it writes any."""
-    m = read_manifest(folder, kind, story, pattern)
+    makes every check and writes nothing: the command asks it of each kind before it writes any. A sealed pack
+    takes the `key` it was sealed with, and `dry` checks that the key opens it."""
+    sealed = key is not None
+    m = read_manifest(folder, kind, story, pattern, sealed)
     if m is None:
         raise PackError(f"{folder} holds no pack: pull the branch that carries it")
     check_archives(folder, m["archives"])
@@ -366,6 +414,8 @@ def unpack(folder, target, pattern, kind, story=None, conflicts=None, say=print,
             f"written. --force overwrites them, --keep leaves them.")
         return 1
     if dry:
+        if sealed and m["archives"]:
+            unseal(os.path.join(folder, sorted(m["archives"])[0]), key)
         return 0
     todo = sorted(plan["write"] + plan["old"] + (plan["conflict"] if conflicts == "force" else []))
     opened = {}
@@ -381,7 +431,11 @@ def unpack(folder, target, pattern, kind, story=None, conflicts=None, say=print,
             try:
                 with open(tmp, "wb") as out:
                     for name, member in f["parts"]:
-                        z = opened.get(name) or opened.setdefault(name, zipfile.ZipFile(os.path.join(folder, name)))
+                        z = opened.get(name)
+                        if z is None:
+                            archive = os.path.join(folder, name)
+                            z = opened[name] = zipfile.ZipFile(io.BytesIO(unseal(archive, key)) if sealed
+                                                               else archive)
                         with z.open(member) as src:
                             # one byte more than is left: a member that holds more than its size is caught, not
                             # written
@@ -414,9 +468,9 @@ def unpack(folder, target, pattern, kind, story=None, conflicts=None, say=print,
     return 0
 
 
-def status(root, pattern, folder, kind, story=None, say=print, only=None):
-    """Prints what a pack would add and what the pack folder holds. Changes nothing."""
-    m = read_manifest(folder, kind, story, pattern)
+def status(root, pattern, folder, kind, story=None, say=print, only=None, sealed=False):
+    """Prints what a pack would add and what the pack folder holds. Changes nothing, and needs no key."""
+    m = read_manifest(folder, kind, story, pattern, sealed)
     shas, new, changed, same, gone, skipped = compare(root, pattern, m or empty(kind, story), only)
     for label, paths in (("new", new), ("changed", changed), (absent(only), gone)):
         for path in sorted(paths):

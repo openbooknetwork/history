@@ -1,0 +1,12 @@
+step: build
+task: read-story
+round: 2
+status: pass
+read_again: [chantilly, verdun-21-february, the-plan-on-the-somme, hindenburg-and-ludendorff, guillemont-ginchy-and-bouchavesnes, mud-on-the-somme]
+fixed: {texts: 0, maps: 0, battle: 0, images: 0}
+sent_back: {texts: 0, maps: 0, battle: 0, images: 0}
+undone:
+  - "verdun-21-february: \"V Corps stands behind them\" -> \"The German V Corps ...\" was printed as story-fact, so it was undone; 'them' already points to the German corps, so no failure."
+plan_faults:
+  - "the-plan-on-the-somme opens by retelling the Chantilly plan and the February agreement of the chantilly page; the editor (edit-story-1ca49c0a) asked for it to be kept as one short passage, so it stands."
+changed_files: []

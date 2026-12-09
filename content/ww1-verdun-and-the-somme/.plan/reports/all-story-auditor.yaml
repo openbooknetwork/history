@@ -1,0 +1,32 @@
+step: story
+task: audit-story
+status: pass
+changed_files:
+  - content/ww1-verdun-and-the-somme/pages/010-the-plans/010-chantilly/text/en.md
+  - content/ww1-verdun-and-the-somme/pages/050-the-summer/050-hindenburg-and-ludendorff/text/en.md
+  - content/ww1-verdun-and-the-somme/pages/050-the-summer/060-guillemont-ginchy-and-bouchavesnes/text/en.md
+  - content/ww1-verdun-and-the-somme/pages/060-the-autumn/010-mud-on-the-somme/text/en.md
+fixed:
+  texts 010: 1   # chantilly: Haig's reasons for Flanders cut back to what the Haig article gives
+  texts 050: 3   # hindenburg-and-ludendorff: Romania's declaration "27 or 28 August" (disputed 050.25); "not a yard dug" (no source) replaced; guillemont: Tenth Army's shortage, as Philpott gives it
+  texts 060: 1   # mud-on-the-somme: unsourced "hardest battle" for Sailly-Saillisel
+sent_back: {}    # no failures: every producer passes
+plan_faults:
+  - file: content/ww1-verdun-and-the-somme/.plan/050-the-summer (section plan) and .plans/pages050.mjs
+    wrong: "The page the-last-attack-at-verdun, titled 'Fort Souville', holds `battle: somme-ridge-1916`, and harita allows one battle per page (docs/battles.md). So no page shows the card shared/battles/fort-souville-1916, which rules.md asks for ('A card and one page each ... Fort Souville'). On a phone the page titled 'Fort Souville' opens the Bazentin Ridge card at Verdun."
+    against: "rules.md 'Shape'; harita docs/battles.md line 49"
+    proposal: "Rule whether Fort Souville gets a page of its own (37 pages) or loses its card, and whether the lead page of somme-ridge-1916 can be a Somme page of its own."
+  - file: content/ww1-verdun-and-the-somme/.plan/rules.md
+    wrong: "'Foch is not sent away in December 1916: no source read carries it.' Claim 070.10 now carries his removal on 15 December 1916 from command of the Northern Army Group."
+    against: "claim 070.10"
+    proposal: "Overseer rules whether new-commanders gives it in one clause."
+  - file: content/ww1-verdun-and-the-somme/.plan/research/060.yaml
+    wrong: "Claim 060.26 has the French take Fleury on 24 October; claim 050.29 has them retake it in mid-August (and 030.48 has it change hands up to 17 August). The texts follow 050.29 ('Fleury, French since August')."
+    against: "Battle_of_Verdun.wiki, the passages behind 050.29 and 060.26"
+unresolved:
+  - "The losses at Verdun and on the Somme, above all the German Somme figure (what-the-year-left), stay told as ranges and as disputed."
+  - "Whether the Somme wore the German army down, and whether Verdun left one side weaker (what-the-year-left): told as argued."
+  - "Why Fort Douaumont fell (verdun-fort-douaumont): told with both readings."
+  - "Falkenhayn's aim and the date of the Christmas memorandum (falkenhayns-plan): told as disputed."
+  - "The build ran without --strict, as the images are found later: every warning it printed is an image that waits. No store problem."
+stale: []

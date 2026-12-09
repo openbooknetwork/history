@@ -2,7 +2,7 @@ In October 1916 it rains on 21 days out of 31. The Somme turns into a yellow-gre
 
 @image somme-mud-october-1916
 
-General Henry Rawlinson's Fourth Army makes its last big attack towards [Le Transloy](@le-transloy). [Eaucourt-l'Abbaye](@eaucourt) falls on 1 October and [Le Sars](@le-sars) on the 7th. Beyond it the British stall before the [Butte de Warlencourt](@butte-de-warlencourt), a mound that gives German observers a view on every side, and elsewhere on the front machine-guns stop the attacks of 7, 12, 18 and 23 October. To the south, General Émile Fayolle's French Sixth Army fights its hardest battle of the Somme for [Sailly-Saillisel](@sailly-saillisel), which it enters in mid-October but does not hold entirely until 12 November.
+General Henry Rawlinson's Fourth Army makes its last big attack towards [Le Transloy](@le-transloy). [Eaucourt-l'Abbaye](@eaucourt) falls on 1 October and [Le Sars](@le-sars) on the 7th. Beyond it the British stall before the [Butte de Warlencourt](@butte-de-warlencourt), a mound that gives German observers a view on every side, and elsewhere on the front machine-guns stop the attacks of 7, 12, 18 and 23 October. To the south, General Émile Fayolle's French Sixth Army fights up the Péronne–Bapaume road for [Sailly-Saillisel](@sailly-saillisel) and gains little: it enters the village in mid-October but does not hold all of it until 12 November.
 
 To the north, General Hubert Gough's Reserve Army fights through counter-attacks on the heights above the Ancre. By mid-October it holds most of the [Schwaben Redoubt](@schwaben-redoubt-october), and by 21 October all of [Regina Trench](@regina-trench) but its east end, where the 4th Canadian Division fights its first battle.
 

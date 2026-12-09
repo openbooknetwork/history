@@ -4,7 +4,7 @@ On 3 October Italian ships shell [Tripoli](@tripoli), and 1,500 sailors take the
 
 @image tripoli-1911
 
-In 1912 Italy carries the war into the Aegean Sea. Its forces take Rhodes and the other islands of the Ottoman province around it, twelve in all, soon known as the Dodecanese. The Ottoman garrison of [Rhodes](@rhodes) surrenders on 16 May.
+In 1912 Italy carries the war into the Aegean Sea, off the Ottoman coast. Its forces take Rhodes and the other islands of the Ottoman province around it, twelve in all, soon known as the Dodecanese. The Ottoman garrison of [Rhodes](@rhodes) surrenders on 16 May.
 
 @image rhodes-1912
 

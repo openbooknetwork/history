@@ -10,4 +10,4 @@ How much the reply gives is still argued. Eyre Crowe of the British Foreign Offi
 
 @image serbian-reply-1914
 
-Mobilisation is ordered the same day. Eight army corps are called up against Serbia, with 28 July as their first day, and Emperor Franz Joseph signs the order.
+Vienna orders mobilisation the same day. Eight army corps are called up against Serbia, with 28 July as their first day, and Emperor Franz Joseph signs the order.

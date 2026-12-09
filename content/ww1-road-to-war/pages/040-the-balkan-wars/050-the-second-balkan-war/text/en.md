@@ -2,7 +2,7 @@ Shut out of Albania and the Adriatic by the powers, Serbia wants a larger share 
 
 On the evening of 28 June General Mihail Savov, Tsar Ferdinand's deputy in command of the Bulgarian army, orders the Fourth Army to attack the Serbs the next evening "most vigorously along the whole front". On the night of 29 to 30 June the Bulgarians attack the Serbs and the Greeks in Macedonia. The government of the prime minister, Stoyan Danev, has not authorised it, and on 1 July orders it stopped. Savov is dismissed. Whether he acts alone or on Tsar Ferdinand's word is not known. No document proves the charge that Vienna pushed Bulgaria into it, though Vienna welcomes the League's break-up.
 
-On the [Bregalnica](@bregalnica) the Serbian First and Third armies stand ready with a Montenegrin division. The Bulgarian Fourth Army of General Stiliyan Kovachev, about 100,000 men, cannot hold its ground behind the Bregalnica and the rivers that run into it. After several days of fighting the Serbs throw it back towards where it started.
+On the [Bregalnica](@bregalnica) the Serbian First and Third armies stand ready with a Montenegrin division. The Bulgarian Fourth Army of General Stiliyan Kovachev, some 100,000 to 116,000 men, cannot hold its ground behind the Bregalnica and two neighbouring rivers. After several days of fighting the Serbs throw it back towards where it started.
 
 @image second-balkan-war-serbian-troops
 

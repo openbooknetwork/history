@@ -1,0 +1,110 @@
+france-and-russia:
+  bbox: [-8, 40, 34, 61]
+  zones: [france-1881, alsace-lorraine-1871, germany-1871, russia-1878, austria-hungary-1867, bosnia-occupied-1878, italy-1871, britain-1878, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    kronstadt-1891: { name: Kronstadt, what: "French squadron visits at the Tsar's call, July 1891", basis: sourced, rank: 2, why: "Fay vol. I p. 111 and Franco-Russian_Alliance.wiki, The agreements, name Kronstadt." }
+    st-petersburg-1907: { name: St Petersburg, basis: sourced, rank: 1, why: "The Tsar's capital, party to the letters of August 1891; Fay vol. I pp. 112-114." }
+    paris-1907: { name: Paris, basis: sourced }
+    berlin-1907: { name: Berlin, basis: sourced }
+    vienna-1907: { name: Vienna, basis: sourced }
+  unmarked:
+    Rome: "Rudini's speech that made the renewal of the Triple Alliance public is told in a clause; Italy's zone shows the third power of the alliance."
+
+tirpitz-fleet:
+  bbox: [-8, 48.5, 16, 58.5]
+  zones: [germany-1871, alsace-lorraine-1871, britain-1878, france-1881, netherlands-1839, belgium-1839, luxembourg-1867, other-states-1871, russia-1878, austria-hungary-1867]
+  markers:
+    heligoland: { name: Heligoland, what: "Tirpitz's North Sea battle line, 1898–1900", basis: sourced, why: "Tirpitz, quoted in Anglo-German_naval_arms_race.wiki, The German Fleet Acts: a battleship war 'between Heligoland and the Thames'." }
+    berlin-1907: { name: Berlin, basis: sourced }
+    london-1907: { name: London, basis: sourced }
+  unmarked:
+    Thames: "the British end of Tirpitz's line; London stands for it."
+    North Sea: "a sea, named in the text; the frame shows it."
+    Africa: "the German mail steamers stopped off Africa in January 1900 lie far outside the frame; the text tells them in a clause."
+
+fashoda:
+  bbox: [10, -6, 46, 24]
+  zones: [france-africa-1898, egypt-1882, ottoman-1881, britain-1878, italy-1871, greece-1881]
+  routes:
+    - id: marchand-1898
+      family: france
+      stations: [Brazzaville, Ubangi River, Fashoda]
+      passage: "Fashoda_Incident.wiki, Marchand expedition: from Brazzaville by steamer up the Ubangi to its head of navigation, then overland to Fashoda on the White Nile"
+      basis: reconstruction
+      why: The article gives the start, the river and the end. The river leg follows the Ubangi to its head of navigation, near Bangui; the overland leg to the White Nile, which no source traces, is drawn straight.
+    - id: kitchener-1898
+      family: britain
+      stations: [Omdurman, Fashoda]
+      passage: "Fashoda_Incident.wiki, Kitchener's Advance and Standoff at Fashoda: after Omdurman five gunboats go up the White Nile to Fashoda"
+      basis: sourced
+      why: The flotilla went by the White Nile; the route follows the river.
+    - id: marchand-1898-withdrawal
+      family: france
+      stations: [Fashoda, Djibouti]
+      passage: "Fashoda_Incident.wiki, French withdrawal: Marchand withdrew by way of Abyssinia and Djibouti"
+      basis: reconstruction
+      why: The article names Abyssinia and Djibouti and no way stations. The route is drawn straight across Abyssinia to Djibouti.
+  markers:
+    fashoda: { name: Fashoda, what: "Marchand arrives 10 July 1898; Kitchener 19 September", basis: sourced, why: "Fashoda_Incident.wiki, the lead: Fashoda, now Kodok, on the White Nile." }
+    brazzaville: { name: Brazzaville, what: "Marchand's column sets out up the Ubangi", basis: sourced, why: "Fashoda_Incident.wiki, Marchand expedition." }
+    omdurman: { name: Omdurman, what: "Kitchener beats the Mahdists, 2 September 1898", basis: sourced, why: "Fashoda_Incident.wiki, Kitchener's Advance." }
+  unmarked:
+    Ubangi River: "a station of Marchand's route; the route shows it."
+    Djibouti: "the end of Marchand's way out; the route ends there, and the text names it."
+    Paris: "Delcassé gives way in Paris; the frame holds Africa, and the text names the city."
+    London: "the Royal Navy mobilises its reserves; the frame holds Africa, and the text names the city."
+
+britain-and-japan:
+  bbox: [-11, 22, 142, 62]
+  zones: [britain-1878, france-1881, alsace-lorraine-1871, germany-1871, russia-1902, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, egypt-1882, japan-1895, korea-1902, china-1902]
+  markers:
+    london-1907: { name: London, basis: sourced }
+    paris-1907: { name: Paris, basis: sourced }
+    st-petersburg-1907: { name: St Petersburg, basis: sourced }
+    port-arthur: { name: Port Arthur, what: "Japan strikes the Russian fleet, February 1904", basis: sourced, why: "Office of the Historian, The Treaty of Portsmouth; Fay vol. I p. 167 dates the outbreak February 1904." }
+    mukden: { name: Mukden, what: "Russia's army beaten on land, 1905", basis: sourced, why: "Office of the Historian, The Treaty of Portsmouth: the battle over Mukden." }
+    tsushima: { name: Tsushima Strait, what: "Russia's Baltic fleet beaten, 27 May 1905", basis: sourced, why: "JACAR, The Naval Battle of Tsushima: the fleet reported going through the Tsushima Strait." }
+  unmarked:
+    Portsmouth (New Hampshire): "the peace is signed there; it lies far west of the frame, and the text names it."
+    Baltic Sea: "the Russian fleet's voyage round Africa and India runs south of the story's extent, so no route is drawn; the text tells it."
+    Korea: "a zone of the page."
+    Manchuria: "inside the zone of China; the text names it."
+    Sakhalin: "Japan takes its south at Portsmouth; that change is drawn on the next page of Asia, two-camps, by russia-1905."
+    Egypt: "a zone of the page."
+    Morocco: "named in the Entente's bargain; the map design gives morocco-1905 to tangier-and-algeciras alone."
+    Newfoundland: "one of the old quarrels the Entente settles, told in a list."
+    Madagascar: "one of the old quarrels the Entente settles, told in a list."
+    New Hebrides: "one of the old quarrels the Entente settles, told in a list."
+
+tangier-and-algeciras:
+  bbox: [-11, 33, 16, 55]
+  zones: [morocco-1905, france-1881, alsace-lorraine-1871, germany-1871, britain-1878, other-states-1871, italy-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1867, russia-1878]
+  markers:
+    tangier: { name: Tangier, what: "The Kaiser lands for the Sultan, 31 March 1905", basis: sourced, rank: 2, why: "Fay vol. I p. 168 and First_Moroccan_Crisis.wiki, Kaiser's visit." }
+    algeciras: { name: Algeciras, what: "The powers meet on Morocco, January 1906", basis: sourced, rank: 1, why: "Fay vol. I p. 169 and First_Moroccan_Crisis.wiki, Algeciras Conference." }
+    paris-1907: { name: Paris, basis: sourced }
+    london-1907: { name: London, basis: sourced }
+    berlin-1907: { name: Berlin, basis: sourced }
+  unmarked:
+    Northumberland: "Grey meets Haldane at an election meeting there; the text names it, and no event of the map turns on it."
+
+two-camps:
+  bbox: [-11, 22, 95, 62]
+  zones: [britain-india-1907, france-1881, alsace-lorraine-1871, germany-1871, russia-1905, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, persia-1907, russian-sphere-1907, british-sphere-1907, afghanistan-1907, china-1902]
+  markers:
+    portsmouth: { name: Portsmouth, what: "HMS Dreadnought launched, 10 February 1906", basis: sourced, why: "Naval Historical Center, HMS Dreadnought (1906-1922): built at Portsmouth Dockyard." }
+    london-1907: { name: London, basis: sourced }
+    st-petersburg-1907: { name: St Petersburg, basis: sourced }
+    berlin-1907: { name: Berlin, basis: sourced }
+    isfahan: { name: Isfahan, what: "On the line of Russia's zone, 31 August 1907", basis: sourced, why: "The convention of 1907, Avalon: the line from Kasr-i-Shirin through Isfahan and Yezd." }
+    kerman: { name: Kerman, what: "On the line of Britain's zone, 31 August 1907", basis: sourced, why: "The convention of 1907, Avalon: the line from the Afghan frontier through Birjand and Kerman to Bandar Abbas." }
+    herat: { name: Herat, what: "Russia withdraws its agents from Herat, 1907", basis: sourced, why: "Fay vol. I p. 219." }
+  unmarked:
+    Paris: "France's zone shows the third power of the Entente."
+    Vienna: "Austria-Hungary's zone shows it in the Triple Alliance."
+    Rome: "Italy's zone shows it in the Triple Alliance."
+    Qasr-e Shirin: "a station of the line of Russia's zone, which the zone's edge draws."
+    Yazd: "a station of the line of Russia's zone, which the zone's edge draws."
+    Birjand: "a station of the line of Britain's zone, which the zone's edge draws."
+    Bandar Abbas: "the end of the line of Britain's zone, which the zone's edge draws."
+    Tibet: "inside the zone of China, under its suzerainty as the convention says; the text names it."

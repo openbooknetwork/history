@@ -1,0 +1,21 @@
+lnglat: [27.35, 41.40]
+name: "Battle of Lule Burgas"
+date: "28 October – 2 November 1912"
+result: "Bulgarian victory; the Ottomans fall back to the Çatalca lines"
+source: https://en.wikipedia.org/wiki/Battle_of_Lule_Burgas
+default_language: en
+families:
+  bulgaria: { color: "#2a9d8f", color_dark: "#6fd1c4" }
+  ottoman: { color: "#8e3b46", color_dark: "#d9707f" }
+images: [lule-burgas-1912-bulgarian-artillery]
+sides:
+  - name: "Bulgaria"
+    color: bulgaria
+    commanders: ["Radko Dimitriev", "Vasil Kutinchev"]
+    strength: "Wikipedia, after Stoyanov and Erickson: about 108,000"
+    casualties: "Wikipedia: 20,162, 2,534 of them killed"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Kölemen Abdullah Pasha", "Mahmud Muhtar Pasha"]
+    strength: "Wikipedia: about 126,000 to 130,000"
+    casualties: "Wikipedia: about 22,000 killed and wounded, and 2,000 to 2,800 taken"

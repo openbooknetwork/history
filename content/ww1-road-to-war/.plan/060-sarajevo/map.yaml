@@ -1,0 +1,91 @@
+the-plot:
+  bbox: [17.9, 43.6, 21.0, 45.1]
+  zones: [austria-hungary-1908, serbia-1913, montenegro-1913]
+  routes:
+    - id: assassins-may-1914
+      family: serbia
+      stations: [Belgrade, Šabac, Loznica, Isaković's Island, Tuzla, Sarajevo]
+      passage: "Fay, Origins of the World War, vol. II ch. II, 'The Journey of the Assassins', pp. 117-120; Assassination_of_Archduke_Franz_Ferdinand.wiki, 'The secret route'"
+      basis: sourced
+      why: >-
+        The way Princip and Grabež went with the weapons. The line runs by the Sava from Belgrade to Šabac and by the
+        railway to Loznica, as both sources say; from the island to Tuzla and on to Sarajevo it is drawn straight
+        between the stations, since no source gives the paths and villages between them on the map. The colour is
+        Serbia's because Serbian officers and Narodna Odbrana men passed the three on; the three were Bosnian
+        subjects of Austria-Hungary.
+  markers:
+    belgrade-may-1914: { name: Belgrade, what: "Black Hand men arm and train the three, May 1914", basis: sourced }
+    sabac: { name: Šabac, what: "Major Popović passes the three on, end of May 1914", basis: sourced }
+    loznica: { name: Loznica, what: "The three reach the Drina frontier, 29 May 1914", basis: sourced }
+    isakovic-island: { name: "Isaković's Island", what: "Princip and Grabež cross into Bosnia, 1 June 1914", basis: reconstruction, why: "No source places the island; Wikipedia puts it in the Drina, which separated Serbia from Bosnia, on the way from Loznica. It stands in the river near Loznica, where later maps put it." }
+    tuzla: { name: Tuzla, what: "The weapons are left with Miško Jovanović, 3 June 1914", basis: sourced }
+    sarajevo-june-1914: { name: Sarajevo, what: "Ilić hides the weapons fetched from Tuzla, June 1914", basis: sourced }
+  unmarked:
+    Zvornik: "Čabrinović crossed there alone with a false pass; the page marks the way of the weapons, and a seventh icon so near Loznica adds nothing."
+    Doboj: "Where Jovanović handed the weapons to Ilić on 15 June; a passing station of the weapons, told in a clause."
+    Drina: "A river, shown by the base map and the border; named in the text."
+    Sava: "A river, shown by the base map; named in the text."
+the-ultimatum:
+  bbox: [14.5, 43.5, 32.0, 61.0]
+  zones: [russia-1905, austria-hungary-1908, germany-1871, serbia-1913, romania-1913, bulgaria-1913, montenegro-1913, albania-1913, other-states-1871, italy-1912]
+  markers:
+    st-petersburg-july-1914: { name: St Petersburg, what: "Poincaré visits the tsar, 20–23 July 1914", basis: sourced }
+    kronstadt-july-1914: { name: Kronstadt, what: "Poincaré lands, 20 July, and sails, 23 July 1914", basis: sourced }
+    belgrade-july-1914: { name: Belgrade, what: "Giesl hands in the ultimatum, 6 p.m., 23 July 1914", basis: sourced }
+    vienna-july-1914: { name: Vienna, basis: sourced }
+sarajevo-28-june:
+  bbox: [18.405, 43.853, 18.438, 43.862]
+  zones: [austria-hungary-1908]
+  routes:
+    - id: motorcade-to-town-hall
+      family: austria-hungary
+      stations: [the barracks, Ćumurija Bridge, Town Hall]
+      passage: "Fay, Origins of the World War, vol. II ch. II, 'The Assassination, June 28, 1914', pp. 121-124; Assassination_of_Archduke_Franz_Ferdinand.wiki, 'Motorcade' and 'Bombing'"
+      basis: reconstruction
+      why: >-
+        Both sources send the cars from the barracks along the Appel Quay to the Town Hall, past the Ćumurija
+        Bridge where the bomb was thrown. No source places the barracks on the map: the route starts at the west
+        end of the frame, on the quay, and runs along the north bank of the Miljacka.
+    - id: motorcade-from-town-hall
+      family: austria-hungary
+      stations: [Town Hall, Latin Bridge]
+      passage: "Fay, Origins of the World War, vol. II ch. II, 'The Assassination, June 28, 1914', pp. 124-126; Assassination_of_Archduke_Franz_Ferdinand.wiki, 'Fatal shooting'"
+      basis: sourced
+      why: >-
+        Back west along the Appel Quay from the Town Hall to the Latin Bridge, where the car turned right into Franz
+        Josef Street and stopped at the corner. The route ends at the corner and draws nothing after the shots.
+  markers:
+    appel-quay: { name: Appel Quay, what: "Ilić posts the assassins along the route, 28 June 1914", basis: sourced }
+    cumurija-bridge: { name: Ćumurija Bridge, what: "Čabrinović's bomb misses the archduke's car, 28 June 1914", basis: sourced }
+    town-hall: { name: Town Hall, what: "The archduke breaks into the mayor's speech, 28 June 1914", basis: sourced }
+    latin-bridge: { name: Latin Bridge, what: "Princip fires twice at the stopped car, 28 June 1914", basis: sourced }
+  unmarked:
+    Ilidža: "The spa the party came from by train, outside the frame; named in a clause."
+    the Konak: "The governor's residence where both died; the text names it, and the page turns on the corner of the shots."
+    Franz Josef Street: "The street of the wrong turn, which begins at the Latin Bridge marker."
+    Miljacka: "The river, shown by the base map; named where Čabrinović jumps into it."
+the-blank-cheque:
+  bbox: [11.8, 47.6, 17.8, 53.2]
+  zones: [germany-1871, austria-hungary-1908, other-states-1871, russia-1905]
+  routes:
+    - id: hoyos-july-1914
+      family: austria-hungary
+      stations: [Vienna, Berlin]
+      passage: "Fay, Origins of the World War, vol. II ch. V, 'The Potsdam Conversations, July 5 and 6', p. 199 ff.; July_Crisis.wiki, 'Hoyos visits Berlin (5–6 July)'"
+      basis: sourced
+      why: Hoyos carried the letter from Vienna and reached Berlin on the morning of 5 July. The line is drawn straight, since no source gives his way.
+  markers:
+    vienna-july-1914: { name: Vienna, basis: sourced }
+    berlin-july-1914: { name: Berlin, what: "Bethmann Hollweg repeats the promise, 6 July 1914", basis: sourced }
+    potsdam: { name: Potsdam, what: "The Kaiser promises full support after lunch, 5 July 1914", basis: sourced }
+  unmarked:
+    Kiel: "Where the Kaiser went on 6 July to start his cruise, outside the frame; named in a clause."
+vienna-decides:
+  bbox: [12.8, 46.9, 19.8, 48.7]
+  zones: [austria-hungary-1908, germany-1871, italy-1912]
+  markers:
+    vienna-council-july-1914: { name: Vienna, what: "Ministers want an ultimatum made to be refused, 7 July 1914", basis: sourced }
+    budapest: { name: Budapest, what: "Tisza goes back after the council and holds out, July 1914", basis: sourced }
+    bad-ischl: { name: Bad Ischl, what: "Franz Joseph at his summer rest, from 7 July 1914", basis: sourced }
+  unmarked:
+    Sarajevo: "Wiesner reported from there on 13 July; the place is marked on the two pages before, and this page turns on Vienna."

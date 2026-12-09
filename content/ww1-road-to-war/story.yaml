@@ -7,8 +7,39 @@ draft: true   # a brief alone so far: a build leaves the story out until --story
 languages: [en]
 default_language: en
 # A first extent and first lists, for the survey. The map design settles them, and the families.
-extent: [-11, 29, 46, 62]
-land: [Portugal, Spain, Andorra, France, Monaco, United Kingdom, Ireland, Belgium, Netherlands, Luxembourg, Germany, Switzerland, Liechtenstein, Italy, San Marino, Vatican, Malta, Austria, Czechia, Slovakia, Hungary, Slovenia, Croatia, Bosnia and Herz., Serbia, Montenegro, Kosovo, Albania, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Belarus, Poland, Lithuania, Latvia, Estonia, Russia, Denmark, Norway, Sweden, Finland, Turkey, Cyprus, N. Cyprus, Georgia, Armenia, Azerbaijan, Syria, Lebanon, Israel, Palestine, Jordan, Iraq, Egypt, Libya, Tunisia, Algeria, Morocco]
-countries: [Portugal, Spain, Andorra, France, Monaco, United Kingdom, Ireland, Belgium, Netherlands, Luxembourg, Germany, Switzerland, Liechtenstein, Italy, San Marino, Vatican, Malta, Austria, Czechia, Slovakia, Hungary, Slovenia, Croatia, Bosnia and Herz., Serbia, Montenegro, Kosovo, Albania, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Belarus, Poland, Lithuania, Latvia, Estonia, Russia, Denmark, Norway, Sweden, Finland, Turkey, Cyprus, N. Cyprus, Georgia, Armenia, Azerbaijan, Syria, Lebanon, Israel, Palestine, Jordan, Iraq, Egypt, Libya, Tunisia, Algeria, Morocco]
-families: {}
+extent: [-72.0, -6.0, 142.0, 62.0]
+land: [Portugal, Spain, Andorra, France, Monaco, United Kingdom, Ireland, Belgium, Netherlands, Luxembourg, Germany, Switzerland, Liechtenstein, Italy, San Marino, Vatican, Malta, Austria, Czechia, Slovakia, Hungary, Slovenia, Croatia, Bosnia and Herz., Serbia, Montenegro, Kosovo, Albania, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Belarus, Poland, Lithuania, Latvia, Estonia, Russia, Denmark, Norway, Sweden, Finland, Turkey, Cyprus, N. Cyprus, Georgia, Armenia, Azerbaijan, Syria, Lebanon, Israel, Palestine, Jordan, Iraq, Saudi Arabia, Kuwait, Yemen, Egypt, Libya, Tunisia, Algeria, Morocco, W. Sahara, Sudan, S. Sudan, Chad, Niger, Cameroon, Central African Rep., Congo, Dem. Rep. Congo, Gabon, Eq. Guinea, Iran, Afghanistan, Pakistan, India, Nepal, Bhutan, Bangladesh, Myanmar, Sri Lanka, Kazakhstan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan, Mongolia, China, Taiwan, North Korea, South Korea, Japan]
+countries: [Portugal, Spain, Andorra, France, Monaco, United Kingdom, Ireland, Belgium, Netherlands, Luxembourg, Germany, Switzerland, Liechtenstein, Italy, San Marino, Vatican, Malta, Austria, Czechia, Slovakia, Hungary, Slovenia, Croatia, Bosnia and Herz., Serbia, Montenegro, Kosovo, Albania, Macedonia, Greece, Bulgaria, Romania, Moldova, Ukraine, Belarus, Poland, Lithuania, Latvia, Estonia, Russia, Denmark, Norway, Sweden, Finland, Iceland, Turkey, Cyprus, N. Cyprus, Georgia, Armenia, Azerbaijan, Syria, Lebanon, Israel, Palestine, Jordan, Iraq, Saudi Arabia, Kuwait, Qatar, Bahrain, United Arab Emirates, Oman, Yemen, Egypt, Libya, Tunisia, Algeria, Morocco, W. Sahara, Mauritania, Mali, Nigeria, Sudan, S. Sudan, Eritrea, Ethiopia, Djibouti, Uganda, Kenya, Chad, Niger, Cameroon, Central African Rep., Congo, Dem. Rep. Congo, Gabon, Eq. Guinea, Iran, Afghanistan, Pakistan, India, Nepal, Bhutan, Bangladesh, Myanmar, Sri Lanka, Kazakhstan, Uzbekistan, Turkmenistan, Tajikistan, Kyrgyzstan, Mongolia, China, Taiwan, North Korea, South Korea, Japan, United States of America, Canada]
+families:
+  alsace-lorraine: {priority: 0, color: '#3d4a5c', color_dark: '#9aa8bd', pattern: hatch, aliases: [reichsland]}
+  germany: {priority: 4, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [german, prussia]}
+  france: {priority: 5, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [french]}
+  britain: {priority: 6, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british]}
+  austria-hungary: {priority: 7, color: '#d4a017', color_dark: '#f2c94c', aliases: [austro-hungarian, austria]}
+  bosnia-occupied: {priority: 1, color: '#d4a017', color_dark: '#f2c94c', pattern: hatch}
+  russia: {priority: 3, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [russian]}
+  russian-sphere: {priority: 1, color: '#2e8b57', color_dark: '#5fcf8f', pattern: hatch}
+  italy: {priority: 2, color: '#7d8a2e', color_dark: '#b3c25a', aliases: [italian]}
+  ottoman: {priority: 17, color: '#8e3b46', color_dark: '#d9707f', aliases: [ottomans]}
+  eastern-rumelia: {priority: 1, color: '#8e3b46', color_dark: '#d9707f', pattern: hatch}
+  british-sphere: {priority: 1, color: '#c0392b', color_dark: '#ef6b5b', pattern: hatch}
+  egypt: {priority: 16, color: '#c0392b', color_dark: '#ef6b5b', pattern: dots}
+  serbia: {priority: 8, color: '#7b3f9e', color_dark: '#b886d6', aliases: [serbian]}
+  bulgaria: {priority: 9, color: '#2a9d8f', color_dark: '#6fd1c4', aliases: [bulgarian]}
+  romania: {priority: 10, color: '#e07b39', color_dark: '#f5a978', aliases: [romanian]}
+  montenegro: {priority: 11, color: '#6d4c41', color_dark: '#a88a7f', aliases: [montenegrin], pattern: dots}
+  greece: {priority: 12, color: '#2f6a9f', color_dark: '#6fa3d6', pattern: hatch, aliases: [greek]}
+  albania: {priority: 13, color: '#c0ca33', color_dark: '#dce775', pattern: dots, aliases: [albanian]}
+  balkan-league: {priority: 1, color: '#9e9ac8', color_dark: '#c5c2e8', pattern: cross, aliases: [league, allies]}
+  belgium: {priority: 14, color: '#e84393', color_dark: '#fd79a8', aliases: [belgian]}
+  netherlands: {priority: 14, color: '#e8650a', color_dark: '#ff8f40', pattern: hatch, aliases: [dutch]}
+  luxembourg: {priority: 14, color: '#16a085', color_dark: '#5fd3bc', pattern: dots}
+  other-states: {priority: 19, color: '#a39171', color_dark: '#cbbb93', pattern: dots, aliases: [spain, neutrals]}
+  morocco: {priority: 16, color: '#b03a7a', color_dark: '#e07ab0', aliases: [moroccan], pattern: cross}
+  japan: {priority: 15, color: '#c2185b', color_dark: '#f06292', aliases: [japanese], pattern: hatch}
+  korea: {priority: 15, color: '#5f7d95', color_dark: '#9fbad6', pattern: dots}
+  china: {priority: 18, color: '#b07aa1', color_dark: '#d4a6c8', aliases: [chinese, tibet]}
+  persia: {priority: 18, color: '#c8a165', color_dark: '#e6c690', aliases: [persian]}
+  afghanistan: {priority: 18, color: '#7f8c8d', color_dark: '#b2bec3', pattern: dots, aliases: [afghan]}
 smoothing: 4
+max_zoom: 16

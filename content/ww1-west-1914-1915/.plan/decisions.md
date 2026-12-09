@@ -14,3 +14,9 @@
 - cloud ruling: thin claim 010.44, the German losses of August in Lorraine, is not told — it rests on Battle_of_Lorraine.wiki alone. A rule in rules.md.
 - 2026-12-08: the container restarted while `names` was at work in the plan workflow; the server restored session plan-20261208T231428-975d4382 and the launcher was run again with `--session`.
 - cloud ruling: section 080's plan stands as its coordinator left it, and the fact checker's two failures of round 2 are closed — both asked for six places in `names.yaml` (Wavrin, Don, Halpegarbe, Seclin, Hénin-Liétard, Orchies), a file the coordinator may not write; the routes themselves had passed against Edmonds. I added the six places to `names.yaml` myself, each with `section: "080"` and the place of today from the coordinator's reply, and took the two failures out of the review file, as a person decides a declined review. One repair; a second of the kind needs a rule for a reviewer's fault in another role's file.
+- step names: done, 2026-12-09 — `names.yaml`.
+- step map-design: done, 2026-12-09 — `map-design.yaml`, applied to `story.yaml`.
+- step plans: done, 2026-12-09 — nine section plans, and battle plans for the Marne, First Ypres, Second Ypres and Loos.
+- step plan-check: done, 2026-12-09 — each plan passed its fact checker; 080 by the ruling above.
+- session plan-20261208T231428-975d4382: ended. Workflow plan done, 2026-12-09; cost so far  usd.
+- 2026-12-09: `story.yaml` holds `draft: true` from the brief; the build starts with `--images later`. rules.md does not change from here.

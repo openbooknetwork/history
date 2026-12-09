@@ -1,0 +1,209 @@
+id: verdun-left-bank-1916
+name: "Verdun: the left bank and the forts"
+date: "6 March – 25 June 1916"
+sources:
+  - file: .wikipedia/Battle_of_Verdun.wiki
+    gives: >-
+      French preparations (Bazelaire's group and the line Cumières–Le Mort-Homme–Côte 304–Avocourt), the article's
+      second phase (Gossler's two corps, the Bois des Corbeaux, Côte 265 and Côte 295, the woods of Avocourt and
+      Malancourt, Gallwitz's Attack Group West, the villages, the attack of 9 April) and its third phase (Côte 304
+      in May, Cumières, Mangin's attack on Fort Douaumont, Fort Vaux, the gas and the attack of 23 June on Thiaumont
+      and Fleury)
+    claims: ["030.5", "030.6", "030.7", "030.9", "030.12", "030.13", "030.14", "030.15", "030.16", "030.17",
+      "030.18", "030.19", "030.20", "030.25", "030.26", "030.27", "030.28", "030.30", "030.31", "030.32", "030.33",
+      "030.34", "030.35", "030.37", "030.38", "030.39", "030.40", "030.41", "030.42", "030.45", "030.47"]
+  - file: .wikipedia/Le_Mort_Homme.wiki
+    gives: >-
+      the hill and its two summits, Côte 304 as the key to it, the attacks on Côte 304 from 23 March, 9 April, the
+      fall of Côte 304 on 6 May and of Côte 295 on 24 May (after Klekowski)
+    claims: ["030.8", "030.9", "030.11", "030.16", "030.19", "030.20", "030.26", "030.27"]
+  - file: .wikipedia/Fort_Vaux.wiki
+    gives: "Raynal's command, Rackow's flame-thrower attack through the counterscarp, the fight underground and the surrender"
+    claims: ["030.35", "030.36", "030.37"]
+  - file: .wikipedia/Fort_Douaumont.wiki
+    gives: "the explosion of 8 May and the French hold on the western end of the fort for 36 hours"
+    claims: ["030.29", "030.31", "030.32"]
+  - file: .wikipedia/Western_Front_(World_War_I).wiki
+    gives: "Le Mort-Homme taken in late May, the Douaumont attack repulsed, Fort Vaux taken on 7 June, the Germans contained on 23 June"
+    claims: ["030.27", "030.31", "030.32", "030.37", "030.47"]
+  - file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+    gives: "the guns of the left bank, the hilltops changing hands, the June attack reaching Fort Souville"
+    claims: ["030.1", "030.2", "030.11", "030.46"]
+ground:
+  field: >-
+    Both banks of the Meuse north and north-east of Verdun, which flows north through the field from the town past
+    Cumières (the water of the field, drawn from battles/verdun-left-bank-1916-ground.geojson: `story.tools.ground
+    5.08,49.12,5.52,49.30` found the Meuse, Maas in Natural Earth, 30 km in the box, and no lake; OpenStreetMap did
+    not answer and was not needed for a river of this size). West of the river the French line runs from Cumières on
+    the Meuse by Le Mort-Homme and Côte 304 to Avocourt (030.7). Le Mort-Homme lies about 10 km north-west of the
+    town, 1.55 km north of Chattancourt, with Côte 265 its northern summit and Côte 295 its southern; Béthincourt
+    lies to its north-west, the Bois des Corbeaux and Cumières to its east, Esnes to its south (030.8). Côte 304
+    stands north of Esnes (030.5), west of Le Mort-Homme, and commands the way to it (030.9). The woods of Avocourt
+    and Malancourt and the villages of Malancourt, Haucourt and Béthincourt lie in front of the French line, north
+    of Côte 304 (030.15, 030.18). The French guns stand behind the heights, behind the Côte de Marre and the Bois
+    Bourrus (030.14), and fire across the Meuse into the Germans on the right bank (030.1, 030.2). East of the river
+    the Germans hold Fort Douaumont (030.31); south of it lie the Ouvrage de Thiaumont, Fleury, the Ouvrage de
+    Froidterre at the south end of the plateau, Chapelle Sainte-Fine and Fort Souville on Fleury Ridge, the last
+    French line, and Fort Vaux at the north-east end of the French line (030.34, 030.42).
+  facing: >-
+    The Germans face south throughout: on the left bank from the north towards Le Mort-Homme and Côte 304 (030.5,
+    030.12, 030.15), on the right bank from Fort Douaumont south and south-west towards Fleury Ridge and the town,
+    and south-west towards Fort Vaux (030.34). The French face north on the left bank and north and north-east on
+    the right bank. The facings on the right bank are a reconstruction from the places the Germans attack and the
+    French hold.
+  front: >-
+    On the left bank about 11 km, from Avocourt to Cumières (reconstruction: no source measures it; the two sourced
+    ends of the French line, 030.7, fix it). The attack of 23 June on the right bank went in on a front of about
+    5 km (030.42). The front of the right bank in March to May no source gives: unknown.
+  basis: sourced
+sides:
+  # The Germans from west to east: the left bank from Avocourt to the Meuse, then the right bank from Douaumont to
+  # Fort Vaux.
+  - name: German Empire
+    family: german
+    units:
+      - { id: bavarian-11th-division, type: infantry, commander: "none named", strength: unknown, claim: "030.15" }
+      - { id: reserve-11th-division, type: infantry, commander: "none named", strength: unknown, claim: "030.15" }
+      - { id: attack-group-west, type: corps, commander: "Max von Gallwitz", strength: "unknown: the XXII Reserve Corps added on 30 March; five divisions on the left bank on 9 April", claim: "030.18" }
+      - { id: gossler-corps, type: corps, commander: "Heinrich von Gossler", strength: "unknown: two corps, the VI Reserve and the X Reserve, their artillery reinforced by 25 heavy batteries", claim: "030.5" }
+      - { id: left-bank-guns, type: artillery, commander: "none named", strength: "unknown: 25 heavy batteries added to the two corps' artillery", claim: "030.14" }
+      - { id: right-bank-guns, type: artillery, commander: "none named", strength: unknown, claim: "030.40" }
+      - { id: fifth-division, type: infantry, commander: "none named", strength: "unknown: Infantry Regiment 52, Grenadier Regiment 12 and Leib-Grenadier Regiment 8", claim: "030.33" }
+      - { id: douaumont-garrison, type: garrison, commander: "none named", strength: unknown, claim: "030.29" }
+      - { id: fleury-assault, type: infantry, commander: "none named; Knobelsdorf suspends the attack", strength: unknown, claim: "030.42" }
+      - { id: vaux-assault, type: infantry, commander: "none named; Kurt Rackow leads the party into the fort", strength: "about 10,000 in the final assault of 1 June", claim: "030.35" }
+  # The French from west to east: Bazelaire's group on the left bank from Avocourt to Cumières, its guns behind it,
+  # then the right bank from the Douaumont attack to Fort Vaux.
+  - name: France
+    family: french
+    units:
+      - { id: bazelaire-group, type: infantry, commander: "Georges de Bazelaire", strength: "unknown: one of four groups; 20½ French divisions in the whole fortified region by 6 March", claim: "030.7" }
+      - { id: french-42nd-division, type: infantry, commander: "none named", strength: unknown, claim: "030.20" }
+      - { id: french-75th-brigade, type: infantry, commander: "none named", strength: unknown, claim: "030.13" }
+      - { id: left-bank-batteries, type: artillery, commander: "none named", strength: unknown, claim: "030.14" }
+      - { id: french-right-bank-guns, type: artillery, commander: "none named", strength: "unknown; four 370 mm mortars and 300 heavy guns for the Douaumont bombardment", claim: "030.30" }
+      - { id: french-129th-regiment, type: infantry, commander: "Charles Mangin, commanding the 5th Division", strength: "unknown: 12,000 men in the whole attack", claim: "030.30" }
+      - { id: french-34th-division, type: infantry, commander: "none named", strength: unknown, claim: "030.32" }
+      - { id: fleury-ridge-defenders, type: infantry, commander: "Robert Nivelle, commanding the Second Army", strength: unknown, claim: "030.42" }
+      - { id: vaux-garrison, type: garrison, commander: "Sylvain-Eugène Raynal", strength: "unknown: 574 survived to surrender", claim: "030.36" }
+phases:
+  - page: verdun-le-mort-homme
+    title: "Verdun: Le Mort-Homme"
+    opens: >-
+      On 6 March the French line on the left bank runs from Cumières on the Meuse by Le Mort-Homme and Côte 304 to
+      Avocourt, held by Bazelaire's group (030.7), drawn as bazelaire-group from Avocourt to Côte 304 and the
+      75th Brigade on Le Mort-Homme (the brigade's place on Côte 295 is sourced for 14 March, 030.13; that it stood
+      there from 6 March is a reconstruction from that). The French batteries stand behind the Côte de Marre and the
+      Bois Bourrus, firing across the Meuse (030.14, 030.1). Gossler's two corps face them from the north, from
+      Béthincourt to the Meuse opposite the Bois des Corbeaux (the line is a reconstruction from the places they
+      attack, 030.6, 030.12, and the zone german-1916-02-25), with their heavy guns behind (030.5). The 11th Bavarian
+      and 11th Reserve divisions and Attack Group West are not drawn: no source places them before 20 March.
+    moves:
+      - { unit: left-bank-guns, does: "bombard Le Mort-Homme and Côte 265 for the first part of Gossler's plan", basis: sourced, claim: "030.6" }
+      - { unit: gossler-corps, does: "storm the Bois des Corbeaux, east of Le Mort-Homme by the Meuse", basis: sourced, claim: "030.12" }
+      - { unit: bazelaire-group, does: "counter-attacks and retakes the Bois des Corbeaux", basis: sourced, claim: "030.12" }
+      - { unit: gossler-corps, does: "on 9 March attacks Le Mort-Homme again from Béthincourt in the north-west and retakes the Bois des Corbeaux at great cost", basis: sourced, claim: "030.12" }
+      - { unit: gossler-corps, does: "on 14 March takes Côte 265, the west end of Le Mort-Homme", basis: sourced, claim: "030.13" }
+      - { unit: french-75th-brigade, does: "holds Côte 295 at the east end of Le Mort-Homme", basis: sourced, claim: "030.13" }
+      - { unit: left-bank-guns, does: "German guns move up to Côte 265 and come under systematic French fire", basis: sourced, claim: "030.14" }
+      - { unit: left-bank-batteries, does: "still fire from behind the Côte de Marre and the Bois Bourrus into the Germans on the right bank", basis: sourced, claim: "030.14" }
+    decides: >-
+      By the middle of March the Germans hold their first-day objectives, the Bois des Corbeaux and Côte 265, but
+      the French hold Côte 295 and their guns behind the heights still fire; the Germans turn from broad attacks to
+      narrow ones with limited aims (030.13, 030.14). The parts of Le Mort-Homme, Côte 304, Cumières and Chattancourt
+      that 030.12 has taken on 14 March are drawn as the summit of Côte 265 alone, as the zone german-1916-03-19
+      draws them.
+  - page: avocourt-and-malancourt
+    title: "Verdun: Avocourt and Malancourt"
+    opens: >-
+      The Germans hold Côte 265 and the Bois des Corbeaux (030.13, 030.12); Gossler's corps stands from there west
+      to Béthincourt. The 11th Bavarian and 11th Reserve divisions face the Bois d'Avocourt and the Bois de
+      Malancourt on the west flank (030.15; their places before the attack are a reconstruction from what they
+      attack). The French hold Côte 295 with the 75th Brigade (030.13), Côte 304 and the line west to Avocourt with
+      Bazelaire's group (030.7, 030.17), and their batteries stand behind the Côte de Marre and the Bois Bourrus
+      (030.14).
+    moves:
+      - { unit: bavarian-11th-division, does: "on 20 March, after 13,000 trench-mortar rounds, attacks the Bois d'Avocourt and reaches its first objectives", basis: sourced, claim: "030.15" }
+      - { unit: reserve-11th-division, does: "on 20 March attacks the Bois de Malancourt and reaches its first objectives", basis: sourced, claim: "030.15" }
+      - { unit: gossler-corps, does: "attacks towards Côte 304 on 22 or 23 March (the two articles differ) and is stopped by massed French artillery fire", basis: sourced, claim: "030.16" }
+      - { unit: reserve-11th-division, does: "by 30 March has taken the Bois de Malancourt, about 20,000 German casualties in all, still short of Côte 304", basis: sourced, claim: "030.17" }
+      - { unit: attack-group-west, does: "from 30 March Gallwitz takes command on the left bank with the XXII Reserve Corps added, and takes Malancourt on 31 March, Haucourt on 5 April and Béthincourt on 8 April", basis: sourced, claim: "030.18" }
+      - { unit: attack-group-west, does: "at noon on 9 April attacks with five divisions on the left bank, as the Germans attack on both banks", basis: sourced, claim: "030.19" }
+      - { unit: bazelaire-group, does: "holds Côte 304 and the line to Avocourt against the attack of 9 April", basis: sourced, claim: "030.19" }
+      - { unit: french-42nd-division, does: "is forced back from the north-east face of Le Mort-Homme on 9 April (the Verdun article; the Le Mort-Homme article has the French hold both hills)", basis: sourced, claim: "030.20" }
+    decides: >-
+      By 9 April the Germans hold the woods and the villages in front of the French line, from the edge of Avocourt
+      to Béthincourt, and the attack of 9 April has failed but for the north-east face of Le Mort-Homme, which the
+      sources give two ways; Côte 304 and Côte 295 stay French (030.18, 030.19, 030.20). The German command argues
+      whether to go on, and by 20 April goes on (030.22, 030.23), which the text tells and the drawing does not.
+      The 42nd Division takes the place of the 75th Brigade on the north-east face (reconstruction: no source says
+      how the two stood to each other; each is drawn where its claim puts it on its day).
+  - page: cote-304-and-douaumont
+    title: "Verdun: Côte 304 and Douaumont"
+    opens: >-
+      Pétain commands the army group and Nivelle the Second Army from the start of May (030.25). On the left bank
+      the Germans stand in front of Côte 304 from Avocourt to Béthincourt and on Côte 265 (the line of April,
+      030.18, 030.20); Attack Group West is drawn as the force that attacks there in May (reconstruction: it took
+      command on the left bank on 30 March, 030.18, and no source names who attacked in May). The French hold Côte
+      304 and Côte 295 with Bazelaire's group (reconstruction: no source names the French troops of May; the line
+      is 030.7's, less what April took). On the right bank the Germans hold Fort Douaumont (030.31), the 5th
+      Division's three regiments in front of it (030.33) and a garrison inside (030.29). Mangin's 129th Regiment
+      waits south of the fort, the 34th Division behind it (the start line south of the fort is a reconstruction
+      from 030.30, which has the 129th get in by the west and south sides).
+    moves:
+      - { unit: douaumont-garrison, does: "on 8 May an explosion and fire inside Fort Douaumont kill 679 German soldiers", basis: sourced, claim: "030.29" }
+      - { unit: attack-group-west, does: "takes the north slope of Côte 304 on 4 May and forces the French off the crest on 7 May; the Le Mort-Homme article has Côte 304 fall on 6 May", basis: sourced, claim: "030.26" }
+      - { unit: bazelaire-group, does: "counter-attacks on Côte 304 on 5 and 6 May and is thrown back; French guns keep the Germans off the ridge", basis: sourced, claim: "030.26" }
+      - { unit: attack-group-west, does: "takes Côte 295, the second summit of Le Mort-Homme, and Cumières and the Caurettes on 24 May", basis: sourced, claim: "030.27" }
+      - { unit: french-right-bank-guns, does: "bombard Fort Douaumont from 17 May", basis: sourced, claim: "030.30" }
+      - { unit: french-129th-regiment, does: "at 11:50 a.m. on 22 May reaches the fort in minutes and gets in by its west and south sides", basis: sourced, claim: "030.30" }
+      - { unit: french-34th-division, does: "is sent on 23 May to reinforce the French in the fort, and fails to get through", basis: sourced, claim: "030.32" }
+      - { unit: fifth-division, does: "German reserves cut off the French inside the fort and drive them out; about 1,000 French are taken prisoner", basis: sourced, claim: "030.33" }
+    decides: >-
+      By the end of May the Germans hold Côte 304 and the whole of Le Mort-Homme, with Cumières, and the French
+      attempt on Fort Douaumont has failed, half the fort held for a night in one account and its western end for
+      36 hours in another (030.26, 030.27, 030.31, 030.32).
+  - page: fort-vaux
+    title: "Verdun: Fort Vaux"
+    opens: >-
+      Late in May the German attacks shift from the left bank to the right bank, south of Fort Douaumont, aiming at
+      Fleury Ridge and at Fort Vaux at the north-east end of the French line (030.34). Raynal's garrison holds Fort
+      Vaux, which has no guns left (030.36, 030.35). The Germans stand north and east of the fort (reconstruction:
+      the zone german-1916-05-31, and the fort at the north-east end of the French line, 030.34). The French hold
+      Fleury Ridge west of the fort (030.34). On the left bank the Germans hold the line Côte 304–Le Mort-Homme–
+      Cumières (030.39), drawn as Attack Group West (reconstruction, as in May).
+    moves:
+      - { unit: vaux-assault, does: "makes the final assault on 1 June with about 10,000 men and occupies the top of the fort on 2 June", basis: sourced, claim: "030.35" }
+      - { unit: vaux-assault, does: "on 2–3 June Rackow's party attacks with flame-throwers, drives the French outside back into the fort and gets in through the counterscarp galleries", basis: sourced, claim: "030.35" }
+      - { unit: vaux-garrison, does: "fights on underground from barricades in the corridors and sends pigeons asking for relief", basis: sourced, claim: "030.36" }
+      - { unit: vaux-garrison, does: "gives the fort up on 7 June when its water is gone; 574 survive to surrender", basis: sourced, claim: "030.37" }
+      - { unit: attack-group-west, does: "on the left bank pushes on from the line Côte 304–Le Mort-Homme–Cumières and threatens Chattancourt and Avocourt", basis: sourced, claim: "030.39" }
+    decides: >-
+      Fort Vaux is German from 7 June; the French man the Line of Panic and dig trenches on the edge of the town
+      (030.37, 030.39). French counter-attacks on 8 and 9 June fail (030.38), after the page's last day: the text
+      may name them, the drawing does not.
+  - page: fleury-and-thiaumont
+    title: "Verdun: Fleury and Thiaumont"
+    opens: >-
+      The Germans hold Fort Douaumont and Fort Vaux and the ground between (030.31, 030.37), and face Fleury Ridge
+      to the south (030.34). The French hold the Ouvrage de Thiaumont, the Ouvrage de Froidterre, Fleury and
+      Chapelle Sainte-Fine in front of Fort Souville (030.42), with their guns behind the ridge (030.40; the place
+      of the guns is a reconstruction behind the line the attack strikes). The German guns stand behind their line
+      north of the ridge (reconstruction).
+    moves:
+      - { unit: right-bank-guns, does: "on 22 June fire over 116,000 diphosgene shells at the French gun positions and silence many of them", basis: sourced, claim: "030.40" }
+      - { unit: fleury-assault, does: "at 5 a.m. on 23 June attacks on a front of about 5 km and drives a salient of about 3 by 2 km into the French line, taking Thiaumont, Froidterre, Fleury and Chapelle Sainte-Fine, close to Fort Souville", basis: sourced, claim: "030.42" }
+      - { unit: fleury-ridge-defenders, does: "lose Thiaumont, Froidterre, Fleury and Chapelle Sainte-Fine", basis: sourced, claim: "030.42" }
+      - { unit: fleury-ridge-defenders, does: "retake Chapelle Sainte-Fine and halt the advance", basis: sourced, claim: "030.47" }
+      - { unit: french-right-bank-guns, does: "recover by 24 June and cut the German front line off from the rear, firing on the salient from three sides", basis: sourced, claim: "030.47" }
+      - { unit: fleury-assault, does: "short of water, stops; by 25 June Knobelsdorf suspends the attack (the Western Front article has the Germans contained on 23 June)", basis: sourced, claim: "030.47" }
+    decides: >-
+      The Germans hold a salient of about 3 by 2 km with Thiaumont, Froidterre and Fleury; the French retake
+      Chapelle Sainte-Fine, and Fort Souville and the last ridge before the town stay French (030.42, 030.46,
+      030.47). On 24 June the bombardment begins on the Somme (030.49).
+card:
+  site: Both banks of the Meuse north of Verdun, from Avocourt and Le Mort-Homme on the left bank to Fort Vaux and Fleury on the right
+  sides:
+    - { name: German Empire, family: german, commanders: ["Crown Prince Wilhelm", "Konstantin Schmidt von Knobelsdorf", "Heinrich von Gossler", "Max von Gallwitz"], strength: "The VI and X Reserve Corps, their guns reinforced by 25 heavy batteries, and from 30 March the XXII Reserve Corps; five divisions on the left bank on 9 April (Foley, Michelin, as the Verdun article cites them)", casualties: "About 20,000 casualties at the Bois de Malancourt by 30 March (Michelin, as the Verdun article cites it), and 81,607 for the whole offensive by the end of March (Foley); about 4,500 in three regiments at Douaumont, 22–24 May (Holstein); about 2,742 near Fort Vaux, 1–10 June, 381 of them killed (Schwencke). Casualties: dead, wounded and missing" }
+    - { name: France, family: french, commanders: ["Philippe Pétain", "Robert Nivelle", "Georges de Bazelaire", "Charles Mangin"], strength: "20½ divisions in the fortified region of Verdun by 6 March (Doughty, as the Verdun article cites him)", casualties: "About 5,640 casualties of 12,000 men in the Douaumont attack, 22–24 May, about 1,000 taken prisoner (Holstein); over 1,600 casualties to the gas of 22 June (Ousby); 574 of the garrison of Fort Vaux surrendered on 7 June (Schwencke, Holstein). Casualties: dead, wounded and missing" }
+  outcome: "The Germans take Le Mort-Homme, Côte 304, Fort Vaux, Thiaumont and Fleury, and are held short of Fort Souville; the attack is suspended on 25 June"

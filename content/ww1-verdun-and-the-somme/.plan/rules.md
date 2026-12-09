@@ -42,6 +42,10 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
 - **Losses are given as "about", with what each figure counts** (dead; or dead, wounded and missing). The
   counts of 1 July (about 57,000 British, more than 19,000 dead; about 1,600 French) are the British official
   history's. The legend of a million dead at Verdun is not used as a figure.
+- **Two superlatives are not told,** since each rests on Wikipedia alone (claims 030.45 and 070.5): no text calls
+  Chapelle Sainte-Fine or the line of 23 June the furthest or the nearest point the Germans reached at Verdun, and
+  none calls Joffre the first marshal of the Third Republic. The events themselves are told: what fell on 23 June,
+  and that Joffre was made a marshal on 26 December.
 - **The tanks of 15 September:** 49 assembled, 36 reached the British front line, 27 crossed no man's land.
 
 ## Words and names

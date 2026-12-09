@@ -1,0 +1,149 @@
+# map.yaml of section 070, the winter: the cartographer and the map auditor read it. By page id.
+new-commanders:
+  # The whole front with the two capitals: London in the west, Berlin in the east.
+  bbox: [-1.0, 47.8, 14.5, 53.6]
+  zones: [german-1916-11-18, france-1916-11-18, britain, free-belgium]
+  markers:
+    london-december:
+      name: London
+      what: "Lloyd George forms a coalition government, 7 December 1916"
+      basis: reconstruction
+      why: "070.1 and 070.2 tell the fall of Asquith and the new ministry and name no place; the British government sat in London."
+    paris-december:
+      name: Paris
+      what: "The Allies' refusal, sent 29 December 1916, to be handed over by Briand"
+      basis: sourced
+      why: "070.9: the American ambassador in Paris is to receive the answer from Briand at the Foreign Office."
+    chantilly-december:
+      name: Chantilly
+      what: "Joffre's headquarters; Nivelle takes his command, December 1916"
+      basis: sourced
+      why: "070.13: Joffre's headquarters, the GQG, at Chantilly; 070.12: the Chantilly conference of 15–16 November."
+    berlin-december:
+      name: Berlin
+      what: "The German peace note, dated 12 December 1916"
+      basis: sourced
+      why: "070.8: the note is dated Berlin, 12 December 1916, and signed by Bethmann Hollweg."
+  unmarked:
+    Salonika front: "070.6 names it only as a limit of Nivelle's authority, far off this map."
+verdun-december:
+  # The right bank north of Verdun, from the Meuse at Vacherauville to Bezonvaux.
+  bbox: [5.30, 49.17, 5.53, 49.29]
+  zones: [german-1916-12-18, france-1916-12-18]
+  markers:
+    vacherauville:
+      name: Vacherauville
+      what: "Retaken by the French, 15 December 1916"
+      basis: sourced
+      why: "070.18: Vacherauville, lost in February, among the objectives reached."
+    louvemont:
+      name: Louvemont-Côte-du-Poivre
+      what: "Village retaken by the French, 15 December 1916"
+      basis: sourced
+      why: "070.18: Louvemont, lost in February, among the objectives reached."
+    cote-du-poivre:
+      name: Côte du Poivre
+      what: "West end of the new French line, 16–17 December 1916"
+      basis: sourced
+      why: "070.18: the new line from Bezonvaux to the Côte du Poivre by the night of 16/17 December."
+      rank: 1
+    hardaumont:
+      name: Hardaumont
+      what: "Retaken by the French, 15 December 1916"
+      basis: sourced
+      why: "070.18: Hardaumont among the objectives reached."
+    bezonvaux:
+      name: Bezonvaux
+      what: "East end of the new French line, 16–17 December 1916"
+      basis: sourced
+      why: "070.18: the new line from Bezonvaux to the Côte du Poivre."
+      rank: 1
+    douaumont-december:
+      name: Fort Douaumont
+      what: "Its repaired 155 mm turret fires for the French, 15 December"
+      basis: sourced
+      why: "070.18: the repaired 155 mm turret of Fort Douaumont fired in support; the new line 2–3 km beyond it."
+  unmarked:
+    Verdun: "the town the attack pushed the Germans back from (7.5 km, 070.18); it lies at the south edge of the frame and the zones show it French."
+    Fort Vaux: "named only as a measure: the new line ran 1 km north of it (070.18)."
+the-two-battlefields:
+  # Both battlefields: the Somme between Albert and Péronne, and Verdun with both banks of the Meuse.
+  bbox: [2.2, 48.9, 5.8, 50.4]
+  zones: [german-1916-12-18, france-1916-12-18]
+  markers:
+    verdun-year-end:
+      name: Verdun
+      what: "The town held; the right bank lines near those of February"
+      basis: sourced
+      why: "070.22: by December the lines on the right bank ran more or less as in February."
+    douaumont-year-end:
+      name: Fort Douaumont
+      what: "French again at the year's end, 1916"
+      basis: sourced
+      why: "070.17: the French line pushed 2 km or more beyond Fort Douaumont by December."
+      rank: 1
+    le-mort-homme-year-end:
+      name: Le Mort-Homme
+      what: "Still German at the year's end, with Côte 304"
+      basis: sourced
+      why: "070.23: Le Mort-Homme and Côte 304 retaken only in August 1917."
+    albert-year-end:
+      name: Albert
+      what: "Behind the British line of 1 July 1916"
+      basis: reconstruction
+      why: "No claim of 070 names Albert: the town behind the British start line of 1 July (040.10), from which the advance of about six miles (070.27) is measured."
+    bapaume-year-end:
+      name: Bapaume
+      what: "The British objective, still German at the year's end"
+      basis: reconstruction
+      why: "070.27: the battle failed to reach its original objectives; Bapaume as an objective is a claim of 040 (040.11), and the zone german-1916-12-18 leaves it German."
+    peronne-year-end:
+      name: Péronne
+      what: "Still German at the year's end, 1916"
+      basis: reconstruction
+      why: "070.27: the objectives not reached; Péronne is named in 040.2, and the zone german-1916-12-18 leaves it German."
+  unmarked:
+    Côte 304: "named with Le Mort-Homme, a few kilometres from it: one marker serves both (070.23)."
+    Flers–Courcelette: "named only as the place of the tank's first battle (070.32), which section 050 marks."
+the-turnip-winter:
+  # Germany and the front: Berlin in the east, the new line from Arras to Laon in the west.
+  bbox: [1.5, 48.8, 14.0, 53.5]
+  zones: [german-1916-12-18, france-1916-12-18, britain, free-belgium]
+  routes:
+    - id: siegfried-line-january
+      family: german
+      stations: [Neuville-Vitasse, Saint-Quentin, Laon]
+      passage: "Hindenburg Line article, 'Defensive fortification'; Western Front article, 'Hindenburg line'"
+      basis: sourced
+      why: "070.38: the line across the base of the Noyon salient, from Neuville-Vitasse near Arras through Saint-Quentin and Laon. Drawn as a line under construction, not a zone: no land changed hands behind it until 1917."
+  markers:
+    berlin-january:
+      name: Berlin
+      what: "Hunger in the turnip winter; Holtzendorff writes, 22 Dec."
+      basis: sourced
+      why: "070.43: Holtzendorff's memorandum is dated Berlin, 22 December 1916; 070.35 to 070.37: the turnip winter in Germany, which no source places in one city."
+    hindenburg-line-building:
+      name: Hindenburg Line
+      what: "Being built behind the Somme front, winter 1916–1917"
+      basis: reconstruction
+      why: "070.38 gives the line's course through three places; the marker stands on the route between Arras and Saint-Quentin, where no source places it."
+    arras-january:
+      name: Arras
+      what: "North end of the new line, at Neuville-Vitasse"
+      basis: sourced
+      why: "070.38: from Neuville-Vitasse near Arras."
+    saint-quentin-january:
+      name: Saint-Quentin
+      what: "The new line runs through the town, winter 1916–1917"
+      basis: sourced
+      why: "070.38: through Saint-Quentin."
+    laon-january:
+      name: Laon
+      what: "The new line runs on to Laon, winter 1916–1917"
+      basis: sourced
+      why: "070.38: through Saint-Quentin and Laon."
+  unmarked:
+    Pless: "no source read names the place of the decision of 9 January (not_found of 070)."
+    Wilhelmshaven: "no source read names a U-boat base or links one to the decision (not_found of 070)."
+    Cambrai: "named only for the conference of September 1916 (070.41), a disputed day of an earlier section's weeks."
+    the United States: "off the map."

@@ -1,0 +1,70 @@
+chantilly:
+  bbox: [-1.5, 47.3, 8.6, 52.2]
+  zones: [german-1915, france-1915, britain, free-belgium]
+  markers:
+    chantilly: { name: Chantilly, what: "Joffre's GQG; the Allies agree their plans, December 1915", basis: sourced }
+    saint-omer: { name: Saint-Omer, what: "British GHQ; Haig takes command, 19 December 1915", basis: sourced }
+    the-somme-junction:
+      name: Somme
+      what: "Where the two armies meet, chosen in February 1916"
+      basis: reconstruction
+      why: "010.4 gives the offensive astride the Somme where the French and British armies met; the point stands on the river at Maricourt, the sector boundary that 040.6 gives for 1916."
+  unmarked:
+    Flanders: "named as Haig's first choice, which was given up; a region, not a place the page turns on"
+    Montreuil-sur-Mer: "GHQ moves there only in March 1916; named in passing, if at all"
+    Switzerland: "the end of the front, shown by the zones"
+    North Sea: "the end of the front, shown by the zones"
+falkenhayns-plan:
+  bbox: [-1.5, 47.3, 9.0, 52.2]
+  zones: [german-1915, france-1915, britain, free-belgium]
+  markers:
+    mezieres:
+      name: Mézières
+      what: "OHL, Falkenhayn's headquarters, December 1915"
+      basis: reconstruction
+      why: "010.11: Falkenhayn moved OHL to Mézières in the autumn of 1914, and it was there in the late summer of 1916; no source names where it stood in December 1915 itself."
+      rank: 1
+    verdun-target: { name: Verdun, what: "Falkenhayn's choice of target, December 1915", basis: sourced, rank: 2 }
+    belfort: { name: Belfort, what: "The other target the memorandum names, December 1915", basis: sourced }
+  unmarked:
+    Moscow: "the memorandum rules it out; off the map"
+    Meuse: "the right bank is told in words; the river runs by the Verdun marker"
+    Meuse Heights: "the objective of the plan, too near Verdun to mark apart in this frame"
+the-verdun-salient:
+  bbox: [4.9, 48.65, 5.9, 49.45]
+  zones: [german-1915, france-1915]
+  routes:
+    - id: bar-le-duc-road-1916
+      family: french
+      stations: [Bar-le-Duc, Verdun]
+      passage: "Voie Sacrée article, opening paragraph; Jankowski, 'Verdun: the endless battle', on the voie sacrée from Bar-le-Duc"
+      basis: reconstruction
+      why: "The sources give the road's two ends alone (010.27); the line between them follows the road from Bar-le-Duc to Verdun that the Voie Sacrée article is about."
+  markers:
+    verdun-salient: { name: Verdun, what: "The salient, Germans on three sides, January 1916", basis: sourced, rank: 2 }
+    douaumont-fort: { name: Fort Douaumont, what: "Stripped of guns, readied for demolition, 1915", basis: sourced, rank: 1 }
+    aubreville: { name: Aubréville, what: "Railway to Paris cut here, July 1915", basis: sourced }
+    saint-mihiel: { name: Saint-Mihiel, what: "Lost in 1914, cutting the railway from the south", basis: sourced }
+    bar-le-duc: { name: Bar-le-Duc, what: "Start of the one road left to Verdun, 1916", basis: sourced }
+  unmarked:
+    Fort Vaux: "readied for demolition with Douaumont; named in passing beside it"
+    Paris: "the end of the cut railway line; off the frame"
+    Chantilly: "where Joffre receives the warnings; marked on the page chantilly"
+the-guns-of-the-fifth-army:
+  bbox: [5.0, 48.95, 5.85, 49.4]
+  zones: [german-1915, france-1915]
+  markers:
+    fifth-army-front:
+      name: Areas A to C
+      what: "Three corps of the 5th Army north of Verdun, February 1916"
+      basis: reconstruction
+      why: "010.32 puts areas A to C north of Verdun and gives no line; the point stands behind the German front between Brabant and Ornes, the arc that 020.5 gives."
+      rank: 2
+    verdun-february: { name: Verdun, what: "The 5th Army's attack set for 12 February 1916", basis: sourced, rank: 1 }
+    woevre:
+      name: Woëvre
+      what: "Area D, XV Corps, on the plain east of Verdun, February 1916"
+      basis: reconstruction
+      why: "010.32 gives area D on the Woëvre plain and no line; the point stands on the plain behind the German front east of the Meuse Heights."
+  unmarked:
+    Meuse: "the river runs through the frame; no event of the page turns on it"

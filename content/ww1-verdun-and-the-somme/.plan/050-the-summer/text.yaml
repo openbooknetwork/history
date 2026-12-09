@@ -1,0 +1,147 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it. The phase pages of
+# somme-ridge-1916 and somme-september-1916 are planned in battles/<battle id>.yaml by their battle coordinators.
+section:
+  years: "July – September 1916"
+  opens: >-
+    At Verdun the Germans hold the salient they took on 23 June, with Thiaumont and Fleury, short of Fort Souville;
+    the French hold the fort and the crest behind it. On the Somme the British have fought forward from the ground
+    taken on 1 July to the German second line from Bazentin-le-Petit to Longueval, and the French stand on both
+    banks of the river as far as the loop facing Péronne. Falkenhayn still leads the German army; Rawlinson's
+    Fourth Army, Gough's Reserve Army and Fayolle's Sixth Army hold the Allied front on the Somme. The reader knows
+    the creeping barrage only by name: it is explained once, on the phase page of 14 July.
+  introduces:
+    - Fort Souville (marked before; its fight is told first here)
+    - Infantry Regiment 140
+    - Bazentin-le-Petit, Bazentin-le-Grand, Longueval, Delville Wood, High Wood
+    - Gruppe Sixt von Armin
+    - the 1st South African Brigade, Henry Lukin, Edward Thackeray
+    - Pozières, the O.G. Lines, Mouquet Farm, I Anzac Corps
+    - Romania, Aleksei Brusilov
+    - the Third OHL; Hindenburg and Ludendorff as its heads
+    - the Siegfriedstellung, the Hindenburg Line (both names once, then "Hindenburg Line")
+    - Guillemont, Ginchy, Cléry, Bouchavesnes
+    - the French Tenth Army, Joseph Alfred Micheler, Chilly, Soyécourt
+    - Flers, Courcelette, Martinpuich, the tank
+    - the Canadian Corps, the New Zealand Division
+    - Morval, Lesbœufs, Gueudecourt, Combles, the Schwaben Redoubt, Stuff Redoubt
+  hands_on: >-
+    By the end of September the Germans have stopped attacking at Verdun, where the French have retaken Fleury and
+    much of the ground lost in the summer. On the Somme the British hold the ridge from Thiepval to Morval and
+    Lesbœufs, with Combles taken with the French, and the French Sixth Army stands across the Péronne–Bapaume road
+    by Bouchavesnes; the crest behind Thiepval, with Stuff Redoubt and the Schwaben Redoubt, is still German.
+    Hindenburg and Ludendorff command in Falkenhayn's place and have decided to build the Hindenburg Line far behind
+    the front, though no German has yet gone back to it. Unsettled: whether the Allies can go on before winter, and
+    whether the French will strike back at Verdun.
+  left_out:
+    - event: "The Battle of Fromelles, 19–20 July"
+      why: "rules.md: a diversion off the Somme front, which moved no commander; no claim of the section carries it."
+    - event: "The day-by-day steps of the Hindenburg Line in September: the meeting at Cambrai on 8 September, Rupprecht's order of 15 September, the course decided on the 19th and work begun on the 23rd or the 27th (050.30)"
+      why: "The page tells the decision as made in September; the steps are dated two ways in one article, and the line's building is told in 060."
+    - event: "Falkenhayn's reorganisation of the Somme front in July, the 1st Army under Below north of the river and Gallwitz over both armies (050.17)"
+      why: "Not left out: it falls on 17 or 19 July and goes to the phase page of Delville Wood and High Wood, which the battle coordinator plans. Listed so the writer of hindenburg-and-ludendorff does not tell it again."
+pages:
+  the-last-attack-at-verdun:
+    account: >-
+      Verdun first. Fort Souville stood on a crest about a kilometre south-east of Fleury; it had been one of the
+      objectives of the February offensive, and with it the Germans would hold the heights over Verdun. From 9 July
+      a bombardment threw more than 60,000 gas shells at the French guns, to little effect. On 11 July three
+      German divisions attacked; their infantry bunched on the path to the fort and were caught by the French
+      guns, and then by machine-gunners who had come out onto the fort's roof. On 12 July about thirty men of
+      Infantry Regiment 140 reached the top of the fort and saw the roofs of Verdun and the cathedral's spire; a
+      small French counter-attack drove them back or took them. The fort held. Falkenhayn then ordered the Crown
+      Prince's 5th Army onto a strict defensive, with only small local attacks, and sent artillery to the Somme:
+      the Germans gave up trying to take more ground on the right bank and shifted forces north to meet the
+      British attack (Jankowski). Tell the whole of this fight: it has a card alone. Then the Somme, as the lead of
+      the fight for the ridge: since the advances after 1 July the British line has stood before the German second
+      position, from Bazentin-le-Petit and Bazentin-le-Grand to Longueval beside Delville Wood, and north-west
+      along the crest to Pozières on the Albert–Bapaume road. Rawlinson's Fourth Army means to take it. Stop there:
+      the night assembly, the attack and the creeping barrage are the first phase page's. The map's lines are a
+      reconstruction: the zone german-1916-07-13 is drawn by villages and woods, with no traced line; no text
+      speaks of it.
+    files:
+      - { file: .wikipedia/Battle_of_Verdun.wiki, read: "Fourth phase 1 July – 17 December: 9–15 July" }
+      - { file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt, read: "the paragraphs on June and the summer: the forts resisted, the Germans shift forces to the Somme" }
+      - { file: .wikipedia/Battle_of_Bazentin_Ridge.wiki, read: "Background; Prelude" }
+      - { file: .wikipedia/Battle_of_the_Somme.wiki, read: "Battle of Bazentin Ridge, 14–17 July (its first sentences, the objectives)" }
+    disputes:
+      - { claim: "050.3", how: "the Verdun article puts German soldiers on the fort's top on 12 July, Jankowski Bavarian dead on its roofs in June: tell the men of 12 July as the Verdun article gives them, and give no month for the dead on the roof" }
+      - { claim: "050.4", how: "Falkenhayn's order is dated the evening of 11 July and 12 July: write that he gave it as the attack failed, with no day" }
+    sources:
+      - "Paul Jankowski, “Verdun: the endless battle”, Historical Association, 2016"
+      - "Wikipedia, “Battle of Verdun”"
+      - "Wikipedia, “Battle of Bazentin Ridge”"
+      - "Wikipedia, “Battle of the Somme”"
+    images:
+      - { name: fort-souville-fort, shows: "Fort Souville, a photograph of the fort or its ruins from 1916 or soon after", "on": card fort-souville-1916 }
+      - { name: verdun-souville-1916, shows: "French or German infantry on the right bank at Verdun in the summer of 1916" }
+  hindenburg-and-ludendorff:
+    account: >-
+      Romania entered the war on the Allied side at the end of August: Falkenhayn heard on 27 August that it had
+      declared war on Austria-Hungary. On 29 August he was dismissed as Chief of the General Staff. He fell after
+      the failure at Verdun, the British and French offensive on the Somme, the reverses in the east, Brusilov's
+      offensive and now Romania, and the intrigues of Hindenburg and Ludendorff, who had demanded men from him for
+      a decisive campaign against Russia. Field Marshal Paul von Hindenburg took his place, with General Erich
+      Ludendorff beside him as First Quartermaster-General, at OHL in Mézières. At Verdun the Germans had made a
+      last surprise attack on 1 August and gained some 800 to 900 metres towards Fort Souville; French
+      counter-attacks retook Fleury in mid-August, a village that had changed hands sixteen times since 23 June,
+      and by September much of the ground lost in the summer. The new command ended the attacks at Verdun, allowed
+      only an active defence there, and sent troops from Verdun to Romania and to the Somme. In September
+      Hindenburg and Ludendorff decided to build a new, shorter line far behind the Somme front, across the base of
+      the great German bulge in France, from near Arras through St Quentin to Laon: the Germans called it the
+      Siegfriedstellung, the Siegfried Line, and the British the Hindenburg Line. Give both names once, then
+      "Hindenburg Line". Nothing is built yet, and the map draws no line: the decision is the event. The map's
+      zone german-1916-08-29 is a reconstruction drawn by villages; no text speaks of it.
+    files:
+      - { file: .wikipedia/Hindenburg_Line.wiki, read: "Background" }
+      - { file: .wikipedia/Erich_von_Falkenhayn.wiki, read: "Military career (its last paragraphs, 1916)" }
+      - { file: .wikipedia/Hindenburg_Programme.wiki, read: "Background; Prelude" }
+      - { file: .wikipedia/Battle_of_Verdun.wiki, read: "1 August – 17 September" }
+      - { file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt, read: "the paragraph on Hindenburg and Ludendorff and the defensive at Verdun" }
+    disputes:
+      - { claim: "050.25", how: "Romania's declaration is dated 27 and 28 August: write 'at the end of August'" }
+      - { claim: "050.29", how: "Fleury is retaken on 18 August in the article's account and changes hands to 17 August in its summary: write 'in mid-August'" }
+      - { claim: "050.30", how: "the steps of the decision are dated from 5 to 27 September two ways: write that they decided in September, with no day" }
+    sources:
+      - "Paul Jankowski, “Verdun: the endless battle”, Historical Association, 2016"
+      - "Wikipedia, “Hindenburg Line”"
+      - "Wikipedia, “Erich von Falkenhayn”"
+      - "Wikipedia, “Hindenburg Programme”"
+      - "Wikipedia, “Battle of Verdun”"
+    images:
+      - { name: hindenburg-ludendorff-1916, shows: "Hindenburg and Ludendorff together, a photograph of 1916 or 1917" }
+      - { name: falkenhayn-portrait, shows: "Erich von Falkenhayn, a photograph from the war years" }
+  guillemont-ginchy-and-bouchavesnes:
+    account: >-
+      Through late July and August the British attacked Guillemont, on their right beside the French, again and
+      again and failed, while Joffre, Haig, Foch, Rawlinson and Fayolle met again and again to bring the four armies
+      into joint attacks, all of which broke down; some observers judged the defence of Guillemont the best German
+      performance of the war on the Western Front. On 3 September the Fourth Army took it: the 20th Division, with a
+      brigade of the 16th (Irish) Division, attacked at noon and held the village by the afternoon, and the French
+      took Cléry to the south the same day. Ginchy, north-east of Guillemont on a rise over Combles, was taken by
+      the 7th Division that day and lost to a counter-attack; on 9 September the 16th (Irish) Division took it. The
+      French now had a second army on the Somme: Micheler's Tenth Army had taken over the south bank in August,
+      and on 4 September it attacked south of the river, on the right of Fayolle's Sixth Army, with ten divisions on
+      a front of about 17 miles from Chilly to Barleux. It took Chilly and Soyécourt and about 4,000 prisoners and
+      stopped on 7 September after heavy German counter-attacks; Greenhalgh writes that it lacked the shells to go
+      on, for so many had gone to Verdun. On 12 September the Sixth Army attacked north of the river: its VII Corps
+      took Bouchavesnes, on the Péronne–Bapaume road, and dug in facing Cléry and Feuillaucourt, and its I Corps
+      broke through the German defences near Marrières Wood; Greenhalgh writes that the effort left the army too
+      worn to give the British much help on their right. By mid-September the British had reached ground that
+      looked over the German third position covering Flers, ready for a general attack. This page leads into the
+      September offensive: who attacks (Rawlinson's Fourth Army and Gough's Reserve Army, against the German 1st
+      Army), and what hangs on it, a break through the last German position. Stop there: the tanks, the attack of
+      15 September and its results are the first phase page's. The map's zone german-1916-09-12 is a
+      reconstruction by villages; no text speaks of it.
+    files:
+      - { file: .wikipedia/Battle_of_Guillemont.wiki, read: "Background; Battle; Aftermath" }
+      - { file: .references/journals.gold.ac.uk-index.php-bjmh-article-download-667-789-880.txt, read: "Prosecution: the paragraphs on the Tenth Army in September and Bouchavesnes" }
+      - { file: .wikipedia/Battle_of_Flers–Courcelette.wiki, read: "Background (the French attacks of 4–12 September)" }
+      - { file: .wikipedia/Battle_of_the_Somme.wiki, read: "Battle of Guillemont, 3–6 September; Battle of Ginchy, 9 September" }
+    sources:
+      - "Elizabeth Greenhalgh, “General Ferdinand Foch and the French Contribution to the Battle of the Somme”, British Journal of Military History"
+      - "Wikipedia, “Battle of Guillemont”"
+      - "Wikipedia, “Battle of Flers–Courcelette”"
+      - "Wikipedia, “Battle of the Somme”"
+    images:
+      - { name: guillemont-ruins-1916, shows: "the ruins of Guillemont or Ginchy, September 1916" }
+      - { name: french-sixth-army-somme, shows: "French infantry or guns on the Somme, summer 1916" }

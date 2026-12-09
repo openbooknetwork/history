@@ -1,0 +1,9 @@
+On Joffre's advice the French government leaves Paris for [Bordeaux](@bordeaux) on 2 September. Joseph Gallieni, the new Military Governor, stays to hold [Paris](@paris-holds). Since 25 August Joffre has been under orders from the Minister of War to send at least three corps to protect the capital if the armies must retreat. Since 1 September Maunoury's Sixth Army has been under the governor, with the IV Corps to follow. With these troops Gallieni counts on about 150,000 men for the Army of Paris. On 3 September Lanrezac loses his command, and Joffre puts Franchet d'Espèrey, until now the commander of its I Corps, at the head of the Fifth Army.
+
+Kluck's march east of Paris has laid his flank open, and he does not know that the Sixth Army is there. At 9 a.m. on 4 September Gallieni warns Maunoury that he means to send him east against the German flank, towards the [Ourcq](@ourcq). That afternoon Gallieni and Maunoury go to the BEF's headquarters at [Melun](@melun). On the same day Franchet d'Espèrey and the British general Henry Wilson draw up a plan for a joint attack.
+
+@image gallieni-portrait
+
+At his headquarters in [Bar-sur-Aube](@bar-sur-aube), Joffre weighs the choice through the hot afternoon under an ash tree in a school yard. Towards 8 p.m. Gallieni calls him on the telephone and presses to attack north of the Marne, and Joffre makes up his mind. That night he orders the attack for 6 September, though only Gallieni has his orders before morning. Who deserves the credit is disputed: some give it to Gallieni, others hold that the decision was Joffre's, and by one account the plan is Franchet d'Espèrey's.
+
+The retreat ends the next day, 5 September. By one count the BEF has by then marched for thirteen days with a single halt, about 220 km in a straight line and at least 320 km by road. The Battle of the Marne is about to begin.

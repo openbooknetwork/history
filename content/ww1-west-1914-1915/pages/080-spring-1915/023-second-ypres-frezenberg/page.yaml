@@ -1,0 +1,36 @@
+# Written by content/ww1-west-1914-1915/.plans/second-ypres-1915.mjs. Change it there and run it again.
+title: "Second Ypres: Frezenberg and Bellewaarde"
+date: "8–25 May 1915"
+when: 1915-05-08
+zones: []
+routes: []
+sources:
+  - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I (Macmillan, 1927), ch. XVI–XVIII"
+  - "Wikipedia, Second Battle of Ypres"
+bbox: [2.815, 50.815, 3.03, 50.942]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.886, 50.857], [2.879, 50.868], [2.872, 50.88], [2.867, 50.892], [2.862, 50.905], [2.855, 50.917], [2.848, 50.93], [2.843, 50.942]], width: 60, id: ypres-canal, name: The canal from Ypres to the Yser}
+    - {area: [[2.9515, 50.8502], [2.9558, 50.85], [2.957, 50.8515], [2.9542, 50.8527], [2.9512, 50.8517]], id: bellewaarde-lake, name: Bellewaarde Lake}
+  works:
+    - {side: french, style: trench, width: 40, id: french-line-may, name: The French line from Turco Farm to the canal, path: [[2.899, 50.881], [2.887, 50.882], [2.875, 50.883]]}
+  units:
+    - {side: neutral, type: irregular, at: [2.926, 50.887], width: 650, depth: 380, facing: 0, id: kitcheners-wood, name: 'Kitchener''s Wood, an oak plantation west of Sint-Juliaan'}
+    - {side: british, type: infantry, at: [2.941, 50.837], width: 2600, depth: 400, facing: 115, id: 27th-division, name: 'British 27th Division under Major-General T. D’O. Snow, from near Hill 60 through the woods to Hooge'}
+    - {side: british, type: infantry, at: [2.935, 50.862], width: 2600, depth: 400, facing: 50, id: 28th-division, name: 'British 28th Division under Major-General E. S. Bulfin, pushed back from Frezenberg ridge, 8–13 May'}
+    - {side: british, type: infantry, at: [2.908, 50.877], width: 1300, depth: 350, facing: 350, id: 4th-division, name: 'British 4th Division, from Wieltje to Mouse Trap Farm and on to Turco Farm'}
+    - {side: german, type: infantry, at: [2.963, 50.838], width: 2600, depth: 400, facing: 290, id: xv-corps, name: 'German XV Corps, from Zillebeke to Bellewaarde Lake'}
+    - {side: german, type: infantry, at: [2.959, 50.869], width: 2200, depth: 400, facing: 235, id: xxvii-reserve-corps, name: 'German XXVII Reserve Corps, on Frezenberg ridge'}
+    - {side: german, type: infantry, at: [2.944, 50.882], width: 1500, depth: 350, facing: 210, id: 51st-reserve-division, name: 'German 51st Reserve Division of the XXVI Reserve Corps, between Frezenberg and Mouse Trap Farm'}
+    - {side: german, type: infantry, at: [2.918, 50.89], width: 1200, depth: 350, facing: 180, id: 52nd-reserve-division, name: 'German 52nd Reserve Division of the XXVI Reserve Corps, facing Mouse Trap Farm'}
+  arrows:
+    - {side: german, path: [[2.978, 50.876], [2.968, 50.872], [2.952, 50.866]], width: 150, id: xxvii-reserve-corps, name: The XXVII Reserve Corps takes Frezenberg ridge on 8 May}
+    - {side: british, path: [[2.952, 50.868], [2.945, 50.866], [2.94, 50.864]], width: 110, id: 28th-division, name: 'The 28th Division is pushed back a little over 1,000 yards by 13 May', style: dashed}
+    - {side: german, path: [[2.978, 50.842], [2.965, 50.847], [2.951, 50.846]], width: 150, id: xv-corps, name: The XV Corps attacks astride the Menin road and breaks in at Bellewaarde on 24 May}
+    - {side: german, path: [[2.918, 50.897], [2.919, 50.889], [2.921, 50.881]], width: 130, id: 52nd-reserve-division, name: The Germans break in at Mouse Trap Farm behind the gas on 24 May}
+  clashes:
+    - {at: [2.947, 50.867], size: 250}
+    - {at: [2.951, 50.846], size: 250}
+    - {at: [2.921, 50.8805], size: 220}
+markers: [second-ypres-frezenberg-ypres, second-ypres-frezenberg-frezenberg, second-ypres-frezenberg-hooge, second-ypres-frezenberg-bellewaarde, second-ypres-frezenberg-mouse-trap-farm, second-ypres-frezenberg-albrecht]

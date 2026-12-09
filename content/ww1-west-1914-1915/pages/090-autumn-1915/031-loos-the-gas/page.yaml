@@ -1,0 +1,51 @@
+# Written by content/ww1-west-1914-1915/.plans/loos-1915.mjs. Change it there and run it again.
+title: "Loos: the gas"
+date: "25 September 1915"
+when: 1915-09-25
+zones: []
+routes: []
+sources:
+  - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II, Macmillan 1928"
+  - "National Army Museum, Battle of Loos"
+  - "Wikipedia, Battle of Loos"
+  - "E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson 1919"
+bbox: [2.728, 50.433, 2.862, 50.54]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.7, 50.53387], [2.73976, 50.52338], [2.75229, 50.52245], [2.7772, 50.52136], [2.82643, 50.52548], [2.86244, 50.52985], [2.8828, 50.52515]], width: 40, id: la-bassee-canal, name: 'The La Bassée canal, the north flank of the attack'}
+    - {path: [[2.92, 50.46803], [2.88908, 50.47031], [2.88491, 50.47187], [2.88341, 50.47342], [2.88133, 50.478], [2.87974, 50.49684], [2.88283, 50.51379], [2.88601, 50.52074]], width: 40, id: haute-deule-canal, name: 'The Haute Deûle canal, the objective of the First Army'}
+  works:
+    - {side: british, style: trench, width: 30, id: british-front-line, name: The British front line of 25 September, path: [[2.7795, 50.4425], [2.7725, 50.4515], [2.768, 50.462], [2.774, 50.475], [2.78, 50.486], [2.7725, 50.497], [2.77, 50.506], [2.7665, 50.515], [2.765, 50.5215]]}
+    - {side: german, style: trench, width: 30, id: german-front-line, name: 'The German front position, the 117th and 14th Divisions', path: [[2.784, 50.4425], [2.777, 50.4515], [2.7725, 50.462], [2.7785, 50.475], [2.7845, 50.486], [2.777, 50.497], [2.7745, 50.506], [2.771, 50.515], [2.7695, 50.5215]]}
+    - {side: german, style: trench, width: 30, id: german-second-position, name: 'The German second position, from Cité Saint-Laurent past Bois Hugo and Hulluch to Haisnes', path: [[2.815, 50.441], [2.82, 50.452], [2.8215, 50.46], [2.818, 50.472], [2.815, 50.483], [2.809, 50.495], [2.804, 50.506], [2.801, 50.515]]}
+    - {side: neutral, width: 20, id: lens-la-bassee-road, name: The Lens – La Bassée road, path: [[2.83, 50.434], [2.8195, 50.447], [2.815, 50.46], [2.812, 50.472], [2.809, 50.484], [2.8045, 50.496], [2.7995, 50.508], [2.7985, 50.524]]}
+  units:
+    - {side: british, type: light, at: [2.7655, 50.456], width: 1300, depth: 290, facing: 90, id: special-companies, name: 'Royal Engineers Special Companies, releasing chlorine from cylinders in the front line at 5.50 a.m.'}
+    - {side: british, type: light, at: [2.7715, 50.479], width: 1300, depth: 290, facing: 90, id: special-companies, name: 'Royal Engineers Special Companies, releasing chlorine from cylinders in the front line at 5.50 a.m.'}
+    - {side: british, type: light, at: [2.765, 50.504], width: 1000, depth: 290, facing: 90, id: special-companies, name: 'Royal Engineers Special Companies, releasing chlorine from cylinders in the front line at 5.50 a.m.'}
+    - {side: british, type: infantry, at: [2.7895, 50.4465], width: 1300, depth: 300, facing: 150, id: 47th-division, name: '47th Division (IV Corps, Rawlinson): the flank facing Lens by the Double Crassier'}
+    - {side: british, type: infantry, at: [2.804, 50.456], width: 1200, depth: 400, facing: 90, id: 15th-division, name: '15th Division (IV Corps, Rawlinson): through Loos and over Hill 70, held below the Hill 70 redoubt'}
+    - {side: british, type: infantry, at: [2.8085, 50.469], width: 900, depth: 350, facing: 90, id: 1st-division, name: '1st Division (IV Corps, Rawlinson): up to the Lens – La Bassée road north of Loos'}
+    - {side: british, type: infantry, at: [2.7975, 50.491], width: 1000, depth: 350, facing: 90, id: 7th-division, name: '7th Division (I Corps, Gough): reached the road at the Quarries, lost them in the night'}
+    - {side: british, type: infantry, at: [2.7855, 50.504], width: 1300, depth: 400, facing: 90, id: 9th-division, name: '9th Division (I Corps, Gough) under George Thesiger: the Hohenzollern Redoubt, Fosse 8 and the Dump'}
+    - {side: british, type: infantry, at: [2.7605, 50.515], width: 1100, depth: 300, facing: 90, id: 2nd-division, name: '2nd Division (I Corps, Gough): back in its own trenches by the canal'}
+    - {side: british, type: infantry, at: [2.7925, 50.472], width: 1000, depth: 400, facing: 90, id: 21st-division, name: '21st Division (XI Corps, New Army): up into the Loos valley in the night, wet and tired'}
+    - {side: british, type: infantry, at: [2.7905, 50.4815], width: 900, depth: 400, facing: 90, id: 24th-division, name: '24th Division (XI Corps, New Army): up beside the 21st in the night'}
+    - {side: german, type: infantry, at: [2.8265, 50.447], width: 1200, depth: 300, facing: 290, id: 117th-division, name: '117th Division (IV Corps, Sixt von Armin): three regiments, driven from the front between the Double Crassier and Loos'}
+    - {side: german, type: infantry, at: [2.8235, 50.4655], width: 1300, depth: 300, facing: 270, id: local-reserves, name: 'Local reserve battalions manning the second position: the Hill 70 redoubt retaken in the afternoon'}
+    - {side: german, type: infantry, at: [2.8165, 50.4885], width: 1300, depth: 300, facing: 270, id: local-reserves, name: Local reserve battalions manning the second position at Hulluch and before Cité Saint-Élie}
+    - {side: german, type: infantry, at: [2.7985, 50.5055], width: 900, depth: 300, facing: 270, id: 14th-division, name: '14th Division (VII Corps): its 16th Regiment and 11th Jäger Battalion, from the Vermelles – Hulluch road to the canal'}
+    - {side: german, type: infantry, at: [2.779, 50.5185], width: 800, depth: 300, facing: 270, id: 14th-division, name: '14th Division (VII Corps): its 16th Regiment and 11th Jäger Battalion, from the Vermelles – Hulluch road to the canal'}
+    - {side: german, type: infantry, at: [2.85, 50.5335], width: 700, depth: 300, facing: 270, id: 2nd-guard-reserve-division, name: '2nd Guard Reserve Division, the near reserve, from about Allennes north of the canal'}
+  arrows:
+    - {side: '#9aa83a', path: [[2.772, 50.453], [2.779, 50.456], [2.787, 50.458]], width: 300, id: gas-cloud, name: Chlorine carries over the German trenches before Loos}
+    - {side: '#9aa83a', path: [[2.786, 50.481], [2.781, 50.4805], [2.772, 50.48]], width: 260, id: gas-blowback, name: In the centre the gas floats back onto the British trenches, style: dashed}
+    - {side: british, path: [[2.776, 50.46], [2.793, 50.459], [2.809, 50.452], [2.814, 50.445]], width: 140, id: 15th-division-attack, name: 'The 15th Division takes Loos and crosses Hill 70, drifting south-east towards Cité Saint-Laurent'}
+    - {side: british, path: [[2.73, 50.479], [2.755, 50.477], [2.782, 50.476]], width: 140, id: xi-corps-march, name: The 21st and 24th Divisions come up from Nœux-les-Mines and Beuvry}
+    - {side: german, path: [[2.816, 50.493], [2.808, 50.493], [2.801, 50.4915]], width: 120, id: quarries-counter-attack, name: In the night a German counter-attack takes the Quarries back}
+  clashes:
+    - {at: [2.815, 50.457], size: 250}
+    - {at: [2.803, 50.4915], size: 220}
+    - {at: [2.792, 50.505], size: 220}
+markers: [loos-the-gas-rawlinson, loos-the-gas-gough, loos-the-gas-sixt-von-armin, loos-the-gas-loos, loos-the-gas-hill-70, loos-the-gas-hohenzollern]

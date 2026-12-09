@@ -92,7 +92,12 @@ z.zone('alsace-french-1914', { family: 'french-alsace', name: 'French-held Alsac
 const YSER_WHY = 'the Yser, which 060.10 names as the dyke of the flood and 070.2 as the Belgian line: no file holds the river, drawn through the places on its banks';
 const MOUTH = z.est(YSER_WHY + ': its mouth at Nieuwpoort and the open sea, which the coast cuts', [[2.68, 51.20], [2.727, 51.152], [2.752, 51.128]]);
 const YSER = z.est(YSER_WHY + ': from Nieuwpoort by Sint-Joris, Schoorbakke and Tervate to Diksmuide', [end(MOUTH), [2.778, 51.112], [2.808, 51.088], [2.835, 51.060], [2.858, 51.038]]);
-const YSER_S = z.est(YSER_WHY + ': from Diksmuide up to the Drie Grachten, where the Ypres canal meets it', [end(YSER), [2.862, 51.020], [2.855, 50.995], [2.840, 50.968]]);
+const YSER_S1 = z.est(YSER_WHY + ': past Diksmuide on its west bank', [end(YSER), [2.862, 51.020]]);
+const YSER_S = z.est(YSER_WHY + ': from below Diksmuide up to the Drie Grachten, where the Ypres canal meets it', [end(YSER_S1), [2.855, 50.995], [2.840, 50.968]]);
+// The Dixmude bridgehead east of the Yser, held by French marines, Belgian and Senegalese battalions until they were
+// driven over the river on 10 November 1914 (060.16; Edmonds ii, "the garrison of the Dixmude salient ... in the
+// bridgehead east of the river")
+const DIXMUDE_BH = z.est('the Dixmude bridgehead east of the Yser, held until 10 November 1914 (060.16; Edmonds ii has its garrison "in the bridgehead east of the river"): drawn round the town on its east side; no source gives its trenches', [end(YSER), [2.868, 51.046], [2.882, 51.041], [2.885, 51.027], [2.873, 51.016], end(YSER_S1)]);
 const RAIL = z.est('the Nieuwpoort-Diksmuide railway embankment, the west edge of the flood (060.10), with Ramskapelle on it (060.12): drawn through Ramskapelle, Pervijze and Kaaskerke', [end(MOUTH), [2.766, 51.106], [2.796, 51.074], [2.832, 51.043], end(YSER)]);
 z.zone('yser-inundation', { family: 'flood', name: 'The Yser flood' }, z.region(YSER, z.back(RAIL)), {
   inside: { between_pervijze_and_schoorbakke: [2.812, 51.075] },
@@ -134,12 +139,12 @@ occupied('occupied-1914-08-26', [N20, DENDRE, F26], N20.points[0], {
 }, MAUBEUGE);
 
 // 5 September: the furthest line
-const N05 = z.est('the west edge of the German-held land early in September 1914 north of the Oise: by Cambrai, Péronne and Noyon (the design; Kluck over the Oise at Compiègne and Noyon, 030.37); Lille, Douai and Amiens unheld. No source gives the line', [end(DENDRE), [3.48, 50.38], [3.30, 50.30], [3.15, 50.17], [2.95, 50.02], [2.87, 49.93], [2.92, 49.75], [2.95, 49.60], [2.82, 49.42]]);
-const S05 = z.est('the furthest German line on the eve of the Marne, 5 September 1914: from Compiègne (030.37) by Senlis to Saint-Soupplets north of Meaux, where the Sixth Army met the flank guard (040.13), over the Marne (030.40) and beyond the Grand Morin (040.2), by Esternay and the marshes of Saint-Gond, where the Ninth Army stood (040.3), to Vitry and Revigny; the allies south of it from Paris to Verdun (040.3). No source gives the line', [end(N05), [2.58, 49.20], [2.81, 49.04], [2.95, 48.96], [3.05, 48.82], [3.05, 48.75], [3.40, 48.68], [3.60, 48.70], [3.80, 48.79], [4.00, 48.78], [4.30, 48.75], [4.58, 48.72], [4.98, 48.83]]);
+const N05 = z.est('the west edge of the German-held land early in September 1914 north of the Oise: Cambrai German, Lille and Douai unheld; west of Albert and of Amiens, which the IV Reserve Corps marched through on 31 August (Kluck, The March on Paris: it "in its march through Amiens had captured an enormous quantity of supplies"), and of its road south by Quinquempoix (Kluck), to the Oise west of Compiègne, which Kluck crossed (030.37). No source says when Amiens was left, nor gives the line', [end(DENDRE), [3.48, 50.38], [3.30, 50.30], [3.05, 50.15], [2.60, 50.06], [2.18, 49.93], [2.20, 49.78], [2.35, 49.60], [2.48, 49.42]]);
+const S05 = z.est('the furthest German line on the eve of the Marne, 5 September 1914: from the Oise west of Compiègne (030.37), west of Creil, which the IV Reserve Corps was ordered to reach early on 3 September (Kluck, The March on Paris), by Senlis to Saint-Soupplets north of Meaux, where the Sixth Army met the flank guard (040.13), over the Marne (030.40) and beyond the Grand Morin (040.2), by Esternay and the marshes of Saint-Gond, where the Ninth Army stood (040.3), to Vitry and Revigny; the allies south of it from Paris to Verdun (040.3). No source gives the line', [end(N05), [2.42, 49.27], [2.58, 49.20], [2.81, 49.04], [2.95, 48.96], [3.05, 48.82], [3.05, 48.75], [3.40, 48.68], [3.60, 48.70], [3.80, 48.79], [4.00, 48.78], [4.30, 48.75], [4.58, 48.72], [4.98, 48.83]]);
 const E05 = z.est('the German line early in September 1914 from Revigny round the north and east of Verdun, through the Woëvre to the Grand Couronné, which the French Second Army held (040.9), past Lunéville, German until 12 September (040.9), and Saint-Dié to the frontier on the Vosges; no source gives the line', [end(S05), [5.10, 48.97], [5.22, 49.12], [5.30, 49.24], [5.46, 49.25], [5.58, 49.12], [5.75, 48.98], [5.98, 48.86], [6.18, 48.78], [6.30, 48.70], [6.42, 48.60], [6.60, 48.42], [6.85, 48.25], [7.10, 48.20]]);
 occupied('occupied-1914-09-05', [N20, DENDRE, N05, S05, E05], N20.points[0], {
-  inside: { reims: [4.03, 49.255], laon: [3.62, 49.56], chateau_thierry: [3.40, 49.05], luneville: [6.49, 48.59], saint_die: [6.95, 48.285], cambrai: [3.24, 50.17], luxembourg: [6.13, 49.61] },
-  outside: { paris: [2.35, 48.86], meaux: [2.88, 48.96], nancy: [6.18, 48.69], verdun: [5.38, 49.16], lille: [3.06, 50.63], amiens: [2.30, 49.89], maubeuge: [3.97, 50.28], epinal: [6.45, 48.17] },
+  inside: { reims: [4.03, 49.255], laon: [3.62, 49.56], chateau_thierry: [3.40, 49.05], luneville: [6.49, 48.59], saint_die: [6.95, 48.285], cambrai: [3.24, 50.17], amiens: [2.30, 49.89], quinquempoix: [2.43, 49.62], creil: [2.475, 49.26], luxembourg: [6.13, 49.61] },
+  outside: { paris: [2.35, 48.86], meaux: [2.88, 48.96], nancy: [6.18, 48.69], verdun: [5.38, 49.16], lille: [3.06, 50.63], douai: [3.08, 50.37], maubeuge: [3.97, 50.28], epinal: [6.45, 48.17] },
 }, MAUBEUGE);
 
 // 14 September and after: the line of the Aisne, from the Oise to the frontier north of Pont-à-Mousson
@@ -169,9 +174,9 @@ const ZONNEBEKE = z.est('from the Yser at the Drie Grachten to Bixschoote, the n
 const I_CORPS = z.src('060.24', [end(ZONNEBEKE), [2.917, 50.912], [2.987, 50.872]]);   // Bixschoote, Langemarck, Zonnebeke
 const SEVENTH = z.src('060.24', [end(I_CORPS), [3.033, 50.836], [2.983, 50.812]]);    // Zonnebeke, Gheluvelt, Zandvoorde
 const LYS19 = z.est('the allied line in the second half of October 1914 south of Zandvoorde: Wytschaete and Messines held (050.52), the BEF in Armentières and stopped on the Pérenchies ridge west of Lille (050.51), Lille German (050.47), short of La Bassée (050.57), and the French line by Vermelles to Souchez (050.45); no source gives the line', [end(SEVENTH), [2.935, 50.800], [2.910, 50.785], [2.912, 50.762], [2.935, 50.735], [2.925, 50.700], [2.935, 50.665], [2.880, 50.625], [2.830, 50.600], [2.790, 50.540], [2.750, 50.490], [2.755, 50.450], ARTOIS.points[0]]);
-occupied('occupied-1914-10-19', [MOUTH, YSER, YSER_S, ZONNEBEKE, I_CORPS, SEVENTH, LYS19, ARTOIS, SOMME, ROYE, AISNE, ST_MIHIEL], MOUTH.points[0], {
+occupied('occupied-1914-10-19', [MOUTH, YSER, DIXMUDE_BH, YSER_S, ZONNEBEKE, I_CORPS, SEVENTH, LYS19, ARTOIS, SOMME, ROYE, AISNE, ST_MIHIEL], MOUTH.points[0], {
   inside: { ghent: [3.72, 51.05], ostend: [2.92, 51.23], antwerp: [4.40, 51.22], lille: [3.06, 50.63], menin: [3.12, 50.80], la_bassee: [2.807, 50.535], roulers: [3.12, 50.95] },
-  outside: { ypres: [2.885, 50.851], nieuwpoort: [2.745, 51.13], furnes: [2.66, 51.07], messines: [2.896, 50.766], wytschaete: [2.882, 50.785], armentieres: [2.88, 50.69], arras: [2.765, 50.292] },
+  outside: { diksmuide: [2.866, 51.033], ypres: [2.885, 50.851], nieuwpoort: [2.745, 51.13], furnes: [2.66, 51.07], messines: [2.896, 50.766], wytschaete: [2.882, 50.785], armentieres: [2.88, 50.69], arras: [2.765, 50.292] },
 });
 
 // 22 November 1914 to 7 May 1915: the line of trenches from the sea at Nieuwpoort to Switzerland (070.1)
@@ -184,14 +189,14 @@ const TESTS_22 = {
   inside: { diksmuide: [2.870, 51.033], messines: [2.896, 50.766], wytschaete: [2.882, 50.785], gheluvelt: [3.033, 50.836], lille: [3.06, 50.63], noyon: [3.00, 49.58], saint_mihiel: [5.543, 48.894], brussels: [4.35, 50.85] },
   outside: { ypres: [2.885, 50.851], nieuwpoort: [2.745, 51.13], furnes: [2.66, 51.07], armentieres: [2.88, 50.69], bethune: [2.64, 50.53], arras: [2.765, 50.292], soissons: [3.32, 49.38], reims: [4.03, 49.255], verdun: [5.38, 49.16] },
 };
-occupied('occupied-1914-11-22', [MOUTH, YSER, YSER_S, CANAL_A, POELCAPPELLE, SALIENT_A, SALIENT_B, BEF, CUINCHY, ARTOIS, SOMME, ROYE, AISNE, ST_MIHIEL], MOUTH.points[0], {
+occupied('occupied-1914-11-22', [MOUTH, YSER, YSER_S1, YSER_S, CANAL_A, POELCAPPELLE, SALIENT_A, SALIENT_B, BEF, CUINCHY, ARTOIS, SOMME, ROYE, AISNE, ST_MIHIEL], MOUTH.points[0], {
   inside: { ...TESTS_22.inside, langemarck: [2.917, 50.912] },
   outside: { ...TESTS_22.outside, zonnebeke: [2.987, 50.872] },
 });
 
 // From 8 May 1915: the salient drawn back to the Frezenberg line
 const FREZENBERG = z.est('the Frezenberg line of 4 May 1915, "a semicircle of three miles\' radius round Ypres" (080.39), less the slice of about a thousand yards lost between Hooge and Mouse Trap Farm from 8 May (080.41), about three miles nearer Ypres in all (080.45): from the canal at Boezinge by Mouse Trap Farm and Hooge to Hill 60; no source gives its course', [end(CANAL_B), [2.895, 50.888], [2.925, 50.880], [2.945, 50.862], [2.950, 50.845], [2.940, 50.830], end(SALIENT_A)]);
-occupied('occupied-1915-05', [MOUTH, YSER, YSER_S, CANAL_A, CANAL_B, FREZENBERG, SALIENT_B, BEF, CUINCHY, ARTOIS, SOMME, ROYE, AISNE, ST_MIHIEL], MOUTH.points[0], {
+occupied('occupied-1915-05', [MOUTH, YSER, YSER_S1, YSER_S, CANAL_A, CANAL_B, FREZENBERG, SALIENT_B, BEF, CUINCHY, ARTOIS, SOMME, ROYE, AISNE, ST_MIHIEL], MOUTH.points[0], {
   inside: { ...TESTS_22.inside, zonnebeke: [2.987, 50.872], st_julien: [2.94, 50.89], langemarck: [2.917, 50.912], steenstraat_east: [2.875, 50.915] },
   outside: TESTS_22.outside,
 });

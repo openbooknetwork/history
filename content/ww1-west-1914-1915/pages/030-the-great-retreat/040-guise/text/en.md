@@ -1,0 +1,9 @@
+From 27 August Joffre presses Lanrezac to turn his Fifth Army on the Germans who are following the BEF. On the 28th Joffre goes to [Marle](@marle) himself and hands Lanrezac a written order to attack. The Fifth Army spends most of the day turning from north to west, towards [Saint-Quentin](@st-quentin). The Germans are said to get hold of a copy of the French orders, so that Karl von Bülow, at the head of the German Second Army, has time to get ready.
+
+On 29 August two battles are fought, one on each side of the Oise. West of the river the French XVIII Corps and General Valabrègue's two reserve divisions attack towards Saint-Quentin, against Bülow's X Reserve and VII Corps, and they fail. To the east, near [Guise](@guise), the German Guard and X Corps climb from the river and run into the French X Corps. Louis Franchet d'Espèrey brings up his I Corps and rallies the X and III Corps, and by nightfall they have pushed the Germans back towards the Oise. The Germans call this battle Saint-Quentin.
+
+@image guise-1914-oise
+
+At 10 p.m. that night French headquarters orders Lanrezac to break off, but the message goes astray and reaches him only on the morning of the 30th. His renewed attacks are thrown back, and German counter-attacks begin before noon. In the afternoon the Fifth Army draws off almost unhindered and falls back past [La Fère](@la-fere), on south towards the Marne.
+
+Bülow reports a victory. Yet he pursues only with guns and small parties, takes about 1,700 prisoners, and rests his army on 31 August. One judgement holds that his army has taken too hard a blow to follow. Either way, the French stroke checks Bülow without stopping the German advance. The BEF takes no part and keeps marching south. It has been argued that the Second Army might have suffered a heavy defeat if Sir John French had let Haig's I Corps join in.

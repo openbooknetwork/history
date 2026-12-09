@@ -31,3 +31,4 @@
 - step story: done, 2026-12-09 — the story audit passed in round 2; `harita check` prints ok, the build prints no warning but the images that wait, `rules_lint`, `generated_check` and `names_check` print ok.
 - step revise: done, 2026-12-09 — `revise-facts` and `revise-wording` completed after the audit's rewordings.
 - images: later. The nine sections' image tasks were skipped; every image is a placeholder that waits.
+- session build-20261209T001341-8dd6b192: ended. Workflow build done, 2026-12-09: 62 tasks completed, 20 image tasks skipped; 48 pages; cost so far 308.57 usd, without the names agent the restart cut off.

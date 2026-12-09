@@ -1,0 +1,66 @@
+# Markers berlin, paris, vienna and st-petersburg are shared by pages of different dates: a label, no note.
+# The coordinates in each `what` are for placing the icon and are no part of the note.
+the-new-empire:
+  bbox: [-2.5, 45.5, 16.5, 55.0]
+  zones: [germany-1871, alsace-lorraine-1871, france-1871, britain-1871, austria-hungary-1867, russia-1871, italy-1871,
+    belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    versailles: { name: Versailles, what: "Wilhelm I proclaimed German Emperor, 18 January 1871. At about 48.80 N 2.12 E", basis: sourced, rank: 2 }
+    frankfurt: { name: Frankfurt, what: "France signs the final peace, 10 May 1871. At about 50.11 N 8.68 E", basis: sourced }
+    metz: { name: Metz, what: "Goes to Germany with north-east Lorraine, May 1871. At about 49.12 N 6.18 E", basis: sourced }
+    belfort: { name: Belfort, what: "Kept by France, the one part of Alsace it keeps, 1871. At about 47.64 N 6.86 E", basis: sourced }
+    berlin: { name: Berlin, what: "At about 52.52 N 13.40 E", basis: sourced }
+    paris: { name: Paris, what: "At about 48.86 N 2.35 E", basis: sourced, rank: 1 }
+  unmarked:
+    Strasbourg: "No claim names it; Alsace is shown by the zone alsace-lorraine-1871."
+    Thionville: "Named by the treaty's change of line round Cattenom and Thionville; the zone draws the line, and the text need not name it."
+
+three-emperors-and-berlin:
+  bbox: [8.0, 37.5, 36.0, 61.0]
+  zones: [germany-1871, alsace-lorraine-1871, france-1871, britain-1878, austria-hungary-1867, bosnia-occupied-1878,
+    russia-1878, italy-1871, ottoman-1878, eastern-rumelia-1878, bulgaria-1878, serbia-1878, montenegro-1878,
+    romania-1878, greece-1864, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    berlin: { name: Berlin, what: "At about 52.52 N 13.40 E", basis: sourced }
+    vienna: { name: Vienna, what: "At about 48.21 N 16.37 E", basis: sourced }
+    st-petersburg: { name: St Petersburg, what: "At about 59.94 N 30.31 E", basis: sourced }
+    san-stefano: { name: Yeşilköy, what: "Russia imposes a large Bulgaria, 3 March 1878. At about 40.96 N 28.82 E", basis: sourced }
+    novi-pazar-1878: { name: Sanjak of Novi Pazar, what: "Austria-Hungary may garrison it, July 1878. At Novi Pazar, about 43.14 N 20.51 E", basis: reconstruction, why: "010.18 names the sanjak, not a point; the icon stands on its town, Novi Pazar." }
+  unmarked:
+    Istanbul: "The Ottoman capital, named in the text as Istanbul (then Constantinople); its icon would stand on Yeşilköy, 12 km away."
+    Sofia: "Bulgaria is shown by its zone; no claim of the section names the town."
+    Belgrade: "Serbia is shown by its zone; no claim of the section names the town."
+    Bucharest: "Romania is shown by its zone; no claim of the section names the town."
+    Cetinje: "Montenegro is shown by its zone; no claim of the section names the town."
+    Sarajevo: "Bosnia and Herzegovina is shown by its zone; no claim of the section names the town."
+    Bessarabia: "Southern Bessarabia is drawn in russia-1878 and named in the text."
+
+the-alliances:
+  bbox: [-5.0, 34.5, 34.0, 61.0]
+  zones: [germany-1871, alsace-lorraine-1871, france-1881, britain-1878, austria-hungary-1867, bosnia-occupied-1878,
+    russia-1878, italy-1871, ottoman-1878, eastern-rumelia-1878, bulgaria-1878, serbia-1878, montenegro-1878,
+    romania-1878, greece-1864, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    berlin: { name: Berlin, what: "At about 52.52 N 13.40 E", basis: sourced }
+    vienna: { name: Vienna, what: "At about 48.21 N 16.37 E", basis: sourced }
+    st-petersburg: { name: St Petersburg, what: "At about 59.94 N 30.31 E", basis: sourced }
+    paris: { name: Paris, what: "At about 48.86 N 2.35 E", basis: sourced }
+    tunis: { name: Tunis, what: "Taken by France in 1881, to Italy's anger. At about 36.81 N 10.18 E", basis: sourced }
+  unmarked:
+    Rome: "Italy is shown by its zone; the Triple Alliance was signed at Vienna, and no claim names Rome."
+    Bucharest: "Romania is shown by its zone; no claim says where the treaty of 1883 was signed."
+
+reinsurance-and-the-fall:
+  bbox: [-5.0, 36.0, 34.0, 61.0]
+  zones: [germany-1871, alsace-lorraine-1871, france-1881, britain-1878, austria-hungary-1867, bosnia-occupied-1878,
+    russia-1878, italy-1871, ottoman-1878, eastern-rumelia-1878, bulgaria-1878, serbia-1878, montenegro-1878,
+    romania-1878, greece-1864, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    berlin: { name: Berlin, what: "At about 52.52 N 13.40 E", basis: sourced }
+    st-petersburg: { name: St Petersburg, what: "At about 59.94 N 30.31 E", basis: sourced }
+    paris: { name: Paris, what: "At about 48.86 N 2.35 E", basis: sourced }
+    vienna: { name: Vienna, what: "At about 48.21 N 16.37 E", basis: sourced }
+  unmarked:
+    Congo basin: "The General Act's subject, 4,000 km south of a frame set on the European treaties the page turns on; named in the text, and drawn by no zone of the design."
+    Eastern Rumelia: "Its union with Bulgaria of September 1885 is told in a clause; the zone eastern-rumelia-1878 stays, as the page's date is 1884."
+    Thessaly: "Ceded with Arta by the Ottomans to Greece in 1881, which no claim of the section gives. The page shows greece-1864 and ottoman-1878, the borders of 1878, because the map design gives section 010 no zone of 1881; the map architect is asked to add 010 to greece-1881 and ottoman-1881, and the page then takes those two."

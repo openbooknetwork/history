@@ -1,0 +1,134 @@
+the-balkan-league:
+  bbox: [18.0, 37.0, 30.0, 45.5]
+  zones: [ottoman-1912, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1905]
+  markers:
+    sofia-1912: { name: Sofia, basis: sourced, why: "Bulgaria's capital, where Neklyudov steered the talks (040.2). A label with no note: the second war page shows it too." }
+    belgrade-1912: { name: Belgrade, what: "Hartwig steers the Serbo-Bulgarian talks, winter 1911–12", basis: sourced, why: "040.2" }
+    athens: { name: Athens, what: "Greece allies with Bulgaria, May 1912", basis: sourced, why: "040.4, Schurman alone" }
+    cetinje-1912: { name: Cetinje, what: "Montenegro declares war, 8 October 1912", basis: sourced, why: "040.5, as the rules settle the day" }
+    constantinople-1912: { name: Istanbul, basis: sourced, why: "The Porte, which the League's ultimatum of 13 October went to (040.7). A label with no note: the Çatalca page shows it too." }
+    skopje: { name: Skopje, what: "In the disputed zone the tsar was to settle, March 1912", basis: reconstruction, why: "040.3 gives the zone as the land between the Kriva Palanka–Ohrid line and the Shar mountains, and Skopje lies between the two. No source names Skopje in the treaty." }
+  unmarked:
+    Kriva Palanka: "One end of the treaty's line (040.3). The text names the line, and the map does not draw it: the design has no zone for the disputed land."
+    Lake Ohrid: "The other end of the treaty's line (040.3)."
+    Shar Mountains: "Serbia's share lay north of them (040.3), a name in the text."
+    St Petersburg: "Off the frame. Russia's hand is told in the text."
+    Ouchy: "Off the frame. The peace with Italy is a clause (040.8)."
+kumanovo-and-lule-burgas:
+  bbox: [20.5, 40.3, 29.5, 43.5]
+  zones: [ottoman-1912, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1905]
+  routes:
+    - id: serbian-first-army-1912
+      family: serbia
+      stations: [Kumanovo, Skopje]
+      passage: "Battle_of_Kumanovo.wiki, Battle, 24 October, and Aftermath and legacy"
+      basis: sourced
+      why: "The First Army takes Kumanovo on 24 October and enters Skopje on 26 October (040.11). The line between the two towns is drawn straight."
+    - id: ottoman-eastern-army-1912
+      family: ottoman
+      stations: [Kırklareli, Lüleburgaz, Çatalca]
+      passage: "First_Balkan_War.wiki, Thracian theatre; Battle_of_Lule_Burgas.wiki, Prelude and Aftermath; Schurman, The Balkan Wars, I"
+      basis: sourced
+      why: "The Eastern Army gives up Kirk Kilisse, forms its new line at Lule Burgas–Bunarhisar (040.9), and falls back from there to the Çatalca line (040.13). The stations are the sources'; the path between them is drawn by the road east of Edirne."
+  markers:
+    kirk-kilisse: { name: Kırklareli, what: "Bulgarian Third Army takes the abandoned town, Oct 1912", basis: sourced, why: "040.9 gives the town and who took it, and no source gives the day: the note gives the month." }
+    kumanovo: { name: Kumanovo, what: "Serbs break the Vardar Army, 23–24 October 1912", basis: sourced, rank: 1 }
+    lule-burgas: { name: Lüleburgaz, what: "Bulgarians win, 28 October – 2 November 1912", basis: sourced, rank: 1 }
+    adrianople-1912: { name: Edirne, what: "Besieged by the Bulgarian Second Army, autumn 1912", basis: sourced, why: "040.15 gives the siege and the army, and no day or month: Wikipedia tells it with Kirk Kilisse, before Lule Burgas, so the note gives the season." }
+    skopje-1912: { name: Skopje, what: "Serbian First Army enters, 26 October 1912", basis: sourced, why: "040.11, from Wikipedia alone." }
+  unmarked:
+    Pınarhisar: "The north end of the Ottoman line at Lule Burgas, named with the battle; the card stands there."
+    Zebrnjak: "The height the Serbs took at Kumanovo; the positions by division come from Wikipedia alone, and the rules keep them off the map."
+    Štip: "Where part of the Vardar Army fled (040.11), a name in the text."
+    Vardar: "The valley Kumanovo opened (040.10), a name in the text."
+    Çatalca: "The end of the Ottoman route; the next page marks the lines."
+    Istanbul: "Named as the city behind the Çatalca lines; the next page marks it."
+salonika-and-chataldzha:
+  bbox: [18.8, 38.8, 29.6, 43.6]
+  zones: [ottoman-1912-armistice, balkan-league-1912, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1905]
+  markers:
+    salonika-1912: { name: Thessaloniki, what: "Surrenders to the Greek army, 8–9 November 1912", basis: sourced }
+    chataldzha: { name: Çatalca, what: "Bulgarian attack on the lines thrown back, 17 November 1912", basis: sourced, why: "The town on the lines; Wikipedia alone gives the day (040.17)." }
+    constantinople-1912: { name: Istanbul, basis: sourced, why: "The city the Bulgarians did not reach (040.17). A label with no note, as on the League page." }
+    valona: { name: Vlorë, what: "Albania proclaimed independent, 28 November 1912", basis: sourced }
+  unmarked:
+    London: "Off the frame: the armistice talks and the ambassadors' conference are told in the text."
+    Berlin: "Off the frame: the meeting of 8 December 1912 is a line of the text."
+    Vienna: "Off the frame: Conrad's return and the Austro-Hungarian preparations are told in the text."
+    Epirus: "Where Greece fought on (040.19); the besieged Janina is in the Ottoman zone."
+    Adriatic Sea: "Named as what Albania was to keep Serbia from (040.20)."
+adrianople-janina-scutari:
+  bbox: [18.8, 38.8, 29.6, 43.6]
+  zones: [ottoman-1913-london, balkan-league-1913, albania-1913, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1905]
+  markers:
+    constantinople-1913: { name: Istanbul, what: "Young Turk coup overthrows Kâmil Pasha, 23 January 1913", basis: sourced, why: "Wikipedia gives the day in its date template (040.24); Schurman gives January." }
+    janina: { name: Ioannina, what: "Falls to the Greeks after Bizani, 6 March 1913", basis: sourced }
+    adrianople-1913: { name: Edirne, what: "Taken by storm by Bulgarians and Serbs, 26 March 1913", basis: sourced }
+    scutari: { name: Shkodër, what: "Surrenders to Montenegro, April 1913; left to Albania", basis: sourced, why: "040.27 gives 22 or 23 April, so the note gives the month." }
+    enos: { name: Enez, what: "Aegean end of the Enos–Midia line, 30 May 1913", basis: sourced }
+    midia: { name: Kıyıköy, what: "Black Sea end of the Enos–Midia line, 30 May 1913", basis: sourced }
+  unmarked:
+    London: "Off the frame: the treaty of 30 May is told in the text."
+    Bizani: "The Ottoman positions before Janina, named with its fall (040.25)."
+    Peja: "One of the towns left to Serbia and Montenegro (040.28), a name in the text."
+    Gjakova: "As Peja; the last page marks it."
+    Debar: "As Peja; the last page marks it."
+    Prizren: "As Peja."
+the-second-balkan-war:
+  bbox: [20.5, 40.0, 29.8, 44.8]
+  zones: [ottoman-1913-london, balkan-league-1913, albania-1913, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1905]
+  routes:
+    - id: greek-army-1913
+      family: greece
+      stations: [Kilkis, Dojran]
+      passage: "Carnegie report, Chapter II, 3. The Bulgarian Peasant and the Greek Army; Second_Balkan_War.wiki, Serbian front, Serbian Counter-offensive; Schurman, The Balkan Wars, II"
+      basis: sourced
+      why: "The Greeks take Kilkis and go on past Doiran towards the Bulgarian border (040.35)."
+    - id: ottoman-army-1913
+      family: ottoman
+      stations: [Çatalca, Lüleburgaz, Edirne]
+      passage: "Carnegie report, Chapter I, 4. The Conflict between the Allies; Schurman, The Balkan Wars, II"
+      basis: sourced
+      why: "Out of the Çatalca lines on 12 July, at Lule Burgas and Kirk Kilisse on 21 July, in Adrianople on 22 or 23 July (040.37)."
+  markers:
+    bregalnica: { name: Bregalnica, what: "Serbs throw back the Bulgarian Fourth Army, July 1913", basis: reconstruction, why: "A river and no town: the icon stands on its middle course between Kočani and Štip, where 040.33 puts the line of the Zletovska, the Bregalnica and the Kriva Lakavica. The card stands on the same ground and leads." }
+    kilkis: { name: Kilkis, what: "Greeks take the town after three days, 4 July 1913", basis: sourced }
+    sofia-1912: { name: Sofia, basis: sourced, why: "The capital the Romanians came near (040.36). A label with no note, as on the League page." }
+    silistra-1913: { name: Silistra, what: "Romania seizes the fortress, night of 10 July 1913", basis: sourced, why: "Schurman (040.36). Carnegie has the army cross on 11 July, and the text gives 10–11 July." }
+    adrianople-retaken: { name: Edirne, what: "Ottomans retake the town the Bulgarians left, July 1913", basis: sourced, why: "040.37 gives 22 or 23 July, so the note gives the month." }
+  unmarked:
+    Dojran: "The Greek route's last station, a name in the text."
+    Štip: "Named with the Bregalnica; the card stands near it."
+    Kočani: "As Štip."
+    Dobruja: "The land the Romanians entered (040.36), a name in the text."
+the-treaty-of-bucharest:
+  bbox: [18.5, 38.5, 30.0, 45.6]
+  zones: [ottoman-1913, bulgaria-1913, serbia-1913, montenegro-1913, greece-1913, romania-1913, albania-1913, austria-hungary-1908, italy-1912, russia-1905]
+  markers:
+    bucharest-1913: { name: Bucharest, what: "Treaty of Bucharest signed, 10 August 1913", basis: sourced }
+    adrianople-returned: { name: Edirne, what: "Left to the Ottomans by Bulgaria, September 1913", basis: sourced, why: "The Treaty of Constantinople (040.42), of 29 or 30 September, so the note gives the month." }
+    kavala: { name: Kavala, what: "Kept by Greece at Bucharest, August 1913", basis: sourced }
+    silistra: { name: Silistra, what: "Goes to Romania with southern Dobruja, August 1913", basis: sourced }
+    dedeagatch: { name: Alexandroupoli, what: "Bulgaria's one port on the Aegean, August 1913", basis: sourced }
+    kilkis-burned: { name: Kilkis, what: "Burned by the Greek army, July 1913", basis: sourced, why: "040.45: the Carnegie commission; Wikipedia gives 4 July (040.35)." }
+    doxato: { name: Doxato, what: "Burned, and a massacre, in a Bulgarian attack, 1913", basis: sourced }
+  unmarked:
+    Istanbul: "Where the Treaty of Constantinople was signed; Edirne carries that treaty's note, for the page's seventh icon is taken."
+    Serres: "Burned in a Bulgarian attack (040.45). Doxato carries the Bulgarian crimes, for the page has seven icons."
+    Bitola: "Where the British relief fund counted the burned Muslim villages (040.46), a name in the text."
+    Tutrakan: "The Danube end of the Dobruja line (040.40); the zone draws it."
+    Balchik: "The Black Sea end of the Dobruja line (040.40); the zone draws it."
+    Mesta: "Greece's eastern border at the sea (040.39); the zone draws it."
+    Thessaloniki: "A refugee town of the first war (040.46), a name in the text."
+    Skopje: "As Thessaloniki."
+vienna-s-ultimatum:
+  bbox: [14.5, 40.5, 23.5, 48.8]
+  zones: [austria-hungary-1908, serbia-1913, montenegro-1913, albania-1913, greece-1913, bulgaria-1913, romania-1913, ottoman-1913, italy-1912, germany-1871, alsace-lorraine-1871, russia-1905]
+  markers:
+    vienna-1913: { name: Vienna, what: "Berchtold's note sent to Belgrade, 18 October 1913", basis: sourced }
+    belgrade-1913: { name: Belgrade, what: "Serbia yields and orders its troops out of Albania", basis: sourced }
+    dibra: { name: Debar, what: "Serbs cross the border beyond it into Albania, autumn 1913", basis: reconstruction, why: "040.47 puts the fighting around Dibra and the land held across the provisional border; Dibra itself stayed Serbian. The marker stands on the town, the nearest place a source names." }
+    djakova: { name: Gjakova, what: "Left to the Serb states on Albania's border, 1913", basis: sourced, why: "040.28 and 040.47." }
+  unmarked:
+    Berlin: "Off the frame: Berlin's backing is told in the text."
+    St Petersburg: "Off the frame: Russia's advice to Pašić is told in the text."

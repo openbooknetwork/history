@@ -2,7 +2,7 @@ In the spring of 1914 three young Bosnian Serbs in [Belgrade](@belgrade-may-1914
 
 @image princip-cabrinovic-grabez
 
-The Black Hand, the secret society "Union or Death", arms them. Its leader is Colonel Dragutin Dimitrijević, called Apis, head of intelligence on the Serbian General Staff. Milan Ciganović, acting for Major Vojislav Tankosić, drills the three with revolvers, then gives them six bombs, four pistols, cyanide to swallow after the deed, and a map. The last of the weapons arrive on 26 May.
+The Black Hand, the secret society of Serbian officers, arms them. Its leader is Colonel Dragutin Dimitrijević, called Apis, head of intelligence on the Serbian General Staff. Milan Ciganović, acting for Major Vojislav Tankosić, drills the three with revolvers, then gives them six bombs, four pistols, cyanide to swallow after the deed, and a map. The last of the weapons arrive on 26 May.
 
 On 28 May they go up the Sava by boat to [Šabac](@sabac), where a frontier officer, Major Popović, sends them on by train to [Loznica](@loznica) on the Drina, the frontier river. Čabrinović crosses alone at Zvornik with a false pass. A Serbian exciseman leads the other two and the weapons to [Isaković's Island](@isakovic-island), and on the evening of 1 June they cross into Bosnia. Men of the Narodna Odbrana, "National Defence", pass them on to [Tuzla](@tuzla). There they leave the weapons with Miško Jovanović, and on 4 June all three reach [Sarajevo](@sarajevo-june-1914). Princip's friend Danilo Ilić has found three more in Sarajevo: Vaso Čubrilović, Cvjetko Popović and Muhamed Mehmedbašić. On 15 June Ilić collects the weapons from Jovanović at Doboj.
 

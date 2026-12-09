@@ -1,0 +1,38 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-opening-1916.mjs. Change it there and run it again.
+title: "The Somme: the south on 1 July"
+date: "1 July 1916"
+when: 1916-07-01
+zones: []
+routes: []
+sources:
+  - "Wikipedia, 'First day on the Somme'."
+  - "Wikipedia, 'Battle of Albert (1916)'."
+  - "Elizabeth Greenhalgh, 'General Ferdinand Foch and the French Contribution to the Battle of the Somme', British Journal for Military History 2, no. 3 (2016)."
+  - "Wikipedia, 'Battle of the Somme'."
+bbox: [2.69, 49.86, 2.95, 50.035]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.93045, 49.85], [2.92644, 49.8618], [2.92652, 49.88353], [2.93116, 49.90314], [2.92986, 49.91991], [2.91529, 49.93496], [2.89869, 49.94672], [2.89243, 49.95563], [2.88217, 49.96019], [2.82716, 49.96304], [2.8108, 49.96833], [2.79591, 49.968], [2.74399, 49.94331], [2.71697, 49.94058], [2.70134, 49.92674], [2.68043, 49.9287], [2.65805, 49.91275], [2.64649, 49.91372], [2.63331, 49.91812], [2.59588, 49.9182], [2.55, 49.92549]], width: 150, id: somme, name: The Somme}
+    - {path: [[2.62, 49.975], [2.648, 49.996], [2.651, 50.012], [2.656, 50.028], [2.668, 50.044], [2.666, 50.058], [2.676, 50.07], [2.692, 50.083], [2.712, 50.088], [2.735, 50.094]], width: 80, id: ancre, name: The Ancre}
+  units:
+    - {side: british, type: infantry, at: [2.74, 50], width: 1800, depth: 500, facing: 0, id: xv-corps, name: 'XV Corps of the Fourth Army under Rawlinson: the 7th Division in Mametz'}
+    - {side: british, type: infantry, at: [2.708, 50.006], width: 1200, depth: 500, facing: 110, id: xv-corps, name: 'XV Corps of the Fourth Army under Rawlinson: the 21st Division north of Fricourt'}
+    - {side: british, type: infantry, at: [2.78, 50.012], width: 2800, depth: 500, facing: 0, id: xiii-corps, name: 'XIII Corps of the Fourth Army under Rawlinson: the 18th and 30th Divisions, in Montauban'}
+    - {side: french, type: infantry, at: [2.824, 49.98], width: 2400, depth: 500, facing: 90, id: xx-corps, name: 'XX Corps of the Sixth Army under Fayolle: the 11th and 39th Divisions, in Curlu'}
+    - {side: french, type: infantry, at: [2.831, 49.926], width: 2600, depth: 500, facing: 90, id: i-colonial-corps, name: 'I Colonial Corps of the Sixth Army under Fayolle: the 2nd and 3rd Colonial Divisions, in Frise and Dompierre'}
+    - {side: french, type: infantry, at: [2.818, 49.888], width: 2400, depth: 500, facing: 90, id: xxxv-corps, name: 'XXXV Corps of the Sixth Army under Fayolle: the 51st, 61st and 121st Divisions'}
+    - {side: german, type: infantry, at: [2.765, 50.026], width: 3600, depth: 500, facing: 190, id: montauban-line, name: 'XIV Reserve Corps under Stein, its line south of the road broken'}
+    - {side: german, type: infantry, at: [2.716, 49.999], width: 700, depth: 500, facing: 200, id: montauban-line, name: 'The garrison of Fricourt, cut off; it leaves the village in the night'}
+    - {side: german, type: infantry, at: [2.849, 49.976], width: 1600, depth: 500, facing: 270, id: curlu-garrison, name: 'Bavarian Reserve Infantry Regiment 6, driven out of Curlu'}
+    - {side: german, type: infantry, at: [2.872, 49.912], width: 4000, depth: 500, facing: 270, id: xvii-corps, name: 'XVII Corps: three divisions, the 121st in the first line'}
+  arrows:
+    - {side: british, path: [[2.78, 49.993], [2.781, 50], [2.782, 50.007]], width: 160, id: xiii-corps-attack, name: XIII Corps takes Montauban and all its objectives}
+    - {side: british, path: [[2.736, 49.985], [2.738, 49.991], [2.739, 49.997]], width: 140, id: xv-corps-attack, name: The 7th Division takes Mametz}
+    - {side: french, path: [[2.8, 49.976], [2.808, 49.973], [2.818, 49.973]], width: 140, id: xx-corps-attack, name: 'XX Corps takes Bois Y and, after a second bombardment, Curlu'}
+    - {side: french, path: [[2.808, 49.926], [2.83, 49.92], [2.849, 49.92]], width: 140, id: herbecourt-attack, name: I Colonial Corps takes Herbécourt at 5.30 p.m. and loses it to a counter-attack}
+    - {side: french, path: [[2.798, 49.89], [2.808, 49.889], [2.816, 49.888]], width: 140, id: xxxv-corps-attack, name: XXXV Corps attacks two hours after the north bank}
+    - {side: german, path: [[2.88, 49.92], [2.9, 49.926], [2.918, 49.93]], width: 140, id: xvii-corps-retreat, name: XVII Corps begins to fall back from the Flaucourt plateau towards Péronne, style: dashed}
+  clashes:
+    - {at: [2.846, 49.92], size: 450}
+markers: [the-somme-the-south-on-1-july-rawlinson, the-somme-the-south-on-1-july-fayolle, the-somme-the-south-on-1-july-stein, the-somme-the-south-on-1-july-montauban, the-somme-the-south-on-1-july-fricourt, the-somme-the-south-on-1-july-curlu, the-somme-the-south-on-1-july-herbecourt]

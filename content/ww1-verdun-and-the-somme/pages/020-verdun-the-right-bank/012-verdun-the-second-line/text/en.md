@@ -1,0 +1,5 @@
+On 24 February the Germans press on against the French second line. In the east they work round the [Bois de l'Herbebois](@verdun-the-second-line-herbebois) from the wood beyond it and drive the French out. The woods to the south cost them many men, but they take them too. In the centre they take the village of [Beaumont-en-Verdunois](@verdun-the-second-line-beaumont). Only at [Samogneux](@verdun-the-second-line-samogneux), by the Meuse, do the French hold their ground.
+
+By evening the Germans have overrun almost all the French first and second lines in the arc from the Meuse to [Ornes](@verdun-the-second-line-ornes). The French XXX Corps is forced out of its second line and falls back south, towards the town. German infantry are already moving up a ravine that leads to Fort Douaumont.
+
+Help comes at the last minute. XX Corps, two divisions under General [Maurice Balfourier](@verdun-the-second-line-balfourier), reaches the battle and is rushed forward north of [Verdun](@verdun-the-second-line-verdun), behind what is left of XXX Corps.

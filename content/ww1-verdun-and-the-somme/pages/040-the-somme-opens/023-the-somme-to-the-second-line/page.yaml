@@ -1,0 +1,43 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-opening-1916.mjs. Change it there and run it again.
+title: "The Somme: to the second line"
+date: "2 – 13 July 1916"
+when: 1916-07-02
+zones: []
+routes: []
+sources:
+  - "Wikipedia, 'Battle of Albert (1916)'."
+  - "Wikipedia, 'First day on the Somme'."
+  - "Wikipedia, 'Battle of the Somme'."
+  - "Elizabeth Greenhalgh, 'General Ferdinand Foch and the French Contribution to the Battle of the Somme', British Journal for Military History 2, no. 3 (2016)."
+bbox: [2.66, 49.87, 2.95, 50.06]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.93045, 49.85], [2.92644, 49.8618], [2.92652, 49.88353], [2.93116, 49.90314], [2.92986, 49.91991], [2.91529, 49.93496], [2.89869, 49.94672], [2.89243, 49.95563], [2.88217, 49.96019], [2.82716, 49.96304], [2.8108, 49.96833], [2.79591, 49.968], [2.74399, 49.94331], [2.71697, 49.94058], [2.70134, 49.92674], [2.68043, 49.9287], [2.65805, 49.91275], [2.64649, 49.91372], [2.63331, 49.91812], [2.59588, 49.9182], [2.55, 49.92549]], width: 150, id: somme, name: The Somme}
+    - {path: [[2.62, 49.975], [2.648, 49.996], [2.651, 50.012], [2.656, 50.028], [2.668, 50.044], [2.666, 50.058], [2.676, 50.07], [2.692, 50.083], [2.712, 50.088], [2.735, 50.094]], width: 80, id: ancre, name: The Ancre}
+  works:
+    - {side: german, path: [[2.77, 50.035], [2.787, 50.032], [2.8, 50.031], [2.814, 50.028], [2.828, 50.026]], width: 60, style: trench, id: second-position, name: 'The German second position, from Ginchy by Longueval to Bazentin-le-Grand'}
+  units:
+    - {side: british, type: infantry, at: [2.68, 50.031], width: 1200, depth: 560, facing: 80, id: iii-corps, name: 'III Corps of the Fourth Army under Rawlinson, before Ovillers, still German'}
+    - {side: british, type: infantry, at: [2.703, 50.022], width: 1100, depth: 560, facing: 45, id: nineteenth-division, name: 'The 19th Division of the Fourth Army under Rawlinson, in La Boisselle'}
+    - {side: british, type: infantry, at: [2.727, 50.023], width: 1100, depth: 560, facing: 20, id: twenty-third-division, name: 'The 23rd Division of the Fourth Army under Rawlinson, in Contalmaison'}
+    - {side: british, type: infantry, at: [2.75, 50.023], width: 1200, depth: 560, facing: 0, id: welsh-division, name: 'The 38th (Welsh) Division of the Fourth Army under Rawlinson: Mametz Wood cleared by 12 July'}
+    - {side: british, type: infantry, at: [2.776, 50.02], width: 1600, depth: 560, facing: 0, id: xv-corps, name: 'XV Corps of the Fourth Army under Rawlinson: occupies Fricourt on 2 July'}
+    - {side: british, type: infantry, at: [2.8, 50.004], width: 1500, depth: 560, facing: 90, id: xiii-corps, name: 'XIII Corps of the Fourth Army under Rawlinson: the 30th Division in Bernafay Wood, fighting for Trônes Wood'}
+    - {side: french, type: infantry, at: [2.826, 49.978], width: 2600, depth: 560, facing: 90, id: xx-corps, name: 'XX Corps of the Sixth Army under Fayolle: Hem and Hardecourt taken, waiting for the British'}
+    - {side: french, type: infantry, at: [2.893, 49.918], width: 2600, depth: 560, facing: 120, id: i-colonial-corps, name: 'I Colonial Corps of the Sixth Army under Fayolle, with the 16th Colonial Division: across the Flaucourt plateau to Biaches and La Maisonnette'}
+    - {side: german, type: infantry, at: [2.888, 49.88], width: 2600, depth: 560, facing: 340, id: xvii-corps, name: 'XVII Corps: Biaches and La Maisonnette lost; holds Barleux'}
+    - {side: german, type: infantry, at: [2.795, 50.045], width: 4000, depth: 500, facing: 200, id: german-reinforcements, name: 'German reinforcements of the 2nd Army, Lossberg its chief of staff from 2 July: fourteen fresh divisions by 9 July'}
+  arrows:
+    - {side: british, path: [[2.69, 50.01], [2.696, 50.016], [2.701, 50.02]], width: 120, id: la-boisselle-attack, name: The 19th Division takes La Boisselle on 3–4 July}
+    - {side: british, path: [[2.725, 50.012], [2.73, 50.019], [2.735, 50.024]], width: 120, id: contalmaison-attack, name: The 23rd Division takes Contalmaison on 10 July}
+    - {side: british, path: [[2.744, 50.006], [2.746, 50.013], [2.748, 50.019]], width: 120, id: mametz-wood-attack, name: The 38th (Welsh) Division attacks Mametz Wood from 10 July}
+    - {side: british, path: [[2.803, 50.01], [2.808, 50.008], [2.813, 50.006]], width: 120, id: trones-wood-attack, name: XIII Corps attacks Trônes Wood from 8 July and keeps only its south-eastern part}
+    - {side: french, path: [[2.818, 49.968], [2.828, 49.965], [2.836, 49.962]], width: 120, id: hem-attack, name: XX Corps takes Hem on 5 July and Hardecourt on 8 July}
+    - {side: french, path: [[2.87, 49.925], [2.89, 49.928], [2.908, 49.925]], width: 140, id: biaches-attack, name: The colonials take Biaches and La Maisonnette on 9 July}
+    - {side: french, path: [[2.88, 49.912], [2.883, 49.902], [2.884, 49.894]], width: 120, id: barleux-attack, name: Attacks on Barleux on 5 and 9 July fail}
+  clashes:
+    - {at: [2.814, 50.006], size: 400}
+    - {at: [2.693, 50.031], size: 400}
+    - {at: [2.884, 49.892], size: 400}
+markers: [the-somme-to-the-second-line-rawlinson, the-somme-to-the-second-line-fayolle, the-somme-to-the-second-line-lossberg, the-somme-to-the-second-line-mametz-wood, the-somme-to-the-second-line-trones-wood, the-somme-to-the-second-line-biaches, the-somme-to-the-second-line-barleux]

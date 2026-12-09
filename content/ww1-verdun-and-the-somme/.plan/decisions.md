@@ -19,3 +19,6 @@
 - step pre-plan: done, 2026-12-08 — the seven page lists, the editor's review passed, the lists agreed at 36 pages. Cost so far: 7.85 usd.
 - cloud ruling: thin claim 030.45, the "furthest point" the Germans reached at Verdun (Chapelle Sainte-Fine, 23 June) — dropped as a superlative: it rests on Wikipedia alone (Ousby as the article cites him). The page tells what fell on 23 June and where the attack stopped. A rule in rules.md.
 - cloud ruling: thin claim 070.5, Joffre "the first marshal of the Third Republic" — dropped: Wikipedia alone. The page tells that he was made a marshal on 26 December 1916. A rule in rules.md.
+- session plan-20261208T231641-22033275: lost when the container restarted; no manifest was left to restore or end.
+- session plan-20261208T234752-ae6e1384: ended
+- step plan: done, 2026-12-09 — the claims of seven sections, reviewed; names.yaml; map-design.yaml; the seven section plans, five battle plans with phases and four cards, each fact-checked. Cost so far: 81.35 usd, without the map-architect's first session, which the restart cut before it wrote its cost.

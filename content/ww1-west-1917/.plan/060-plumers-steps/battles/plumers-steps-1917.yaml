@@ -1,0 +1,259 @@
+# battles/plumers-steps-1917.yaml: the battle implementor and the battle auditor read it. Units run from the
+# British right (south, at the Menin Road and below it) to the British left (north, towards Poelcappelle); the
+# German units run the same way, from Gheluvelt to Poelcappelle. Water: plumers-steps-1917-ground.geojson
+# beside this file holds the streams of the field by their names of today (OpenStreetMap).
+id: plumers-steps-1917
+name: "Plumer's Steps"
+date: "20 September – 12 October 1917"
+sources:
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069508-document-5519005.txt
+    gives: "Bean, vol. IV, the pause and the Menin Road: the method, the I Anzac and X Corps divisions, the German lines, the losses"
+    claims: ["060.1", "060.2", "060.4", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069636-document-5519128.txt
+    gives: "Bean, vol. IV, Polygon Wood: the German attack of 25 September, the Australian objectives, the German divisions"
+    claims: ["060.12", "060.13", "060.14"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069637-document-5519129.txt
+    gives: "Bean, vol. IV, Broodseinde: the two Anzac Corps from south to north, the German divisions on the ridge, the losses"
+    claims: ["060.16", "060.17", "060.18", "060.19", "060.22", "060.36"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069638-document-5519130.txt
+    gives: "Bean, vol. IV, the rain and Poelcappelle: the 66th and 49th Divisions, the 2nd Australian flank, the German divisions"
+    claims: ["060.3", "060.20", "060.21", "060.25", "060.26"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069639-document-5519131.txt
+    gives: "Bean, vol. IV, the guns in the mud and the first attack on Passchendaele: the 3rd Australian, New Zealand and 4th Australian Divisions, the Ravebeek, the losses"
+    claims: ["060.24", "060.27", "060.29", "060.30", "060.31", "060.32", "060.34", "060.35"]
+  - file: .wikipedia/Battle_of_the_Menin_Road_Ridge.wiki
+    gives: "the corps and divisions of 20 September from the 39th Division to the 51st, the counter-attack divisions and their villages"
+    claims: ["060.5", "060.8", "060.9", "060.10", "060.11", "060.36"]
+  - file: .wikipedia/Battle_of_Polygon_Wood.wiki
+    gives: "the corps and divisions of 26 September, the counter-attack divisions, Perry's losses"
+    claims: ["060.3", "060.13", "060.14", "060.15"]
+  - file: .wikipedia/Battle_of_Broodseinde.wiki
+    gives: "the divisions of 4 October from X Corps to the 11th Division, the German divisions overrun, the German losses"
+    claims: ["060.1", "060.17", "060.18", "060.19", "060.23"]
+  - file: .wikipedia/Battle_of_Poelcappelle.wiki
+    gives: "the attack of 9 October, the guns stuck west of the Steenbeek, the 233rd and 220th Divisions, Perry's losses"
+    claims: ["060.20", "060.24", "060.25", "060.26", "060.27", "060.28", "060.36"]
+  - file: .wikipedia/First_Battle_of_Passchendaele.wiki
+    gives: "the attack of 12 October, the Keiberg, the Fifth Army's flank, the German 18th Division, the New Zealand losses"
+    claims: ["060.29", "060.30", "060.31", "060.32", "060.33"]
+  - file: .wikipedia/Battle_of_Passchendaele.wiki
+    gives: "the guns opposite the plateau, the Second Army as the main attacking army, the results of each step"
+    claims: ["060.2", "060.3", "060.7", "060.12", "060.16", "060.17", "060.21", "060.29", "060.34"]
+ground:
+  field: >-
+    The Gheluvelt plateau and the main ridge that runs north from it past Broodseinde to Passchendaele, east of
+    Ypres (060.5, 060.17, 060.25). The first step is fought on the near edge of the plateau astride the Menin Road,
+    from Tower Hamlets spur over the Bassevillebeek valley to Veldhoek and the west edge of Polygon Wood, and north
+    of it on the Anzac spur, the Zonnebeke spur (Hills 35 and 37) and the Gravenstafel and Poelcappelle spurs
+    (060.7, 060.8). The second step takes Polygon Wood and the Butte, the Tokio spur and Zonnebeke to the western
+    slope of Hill 40 (060.13). The third takes the Broodseinde ridge and its junction with the Gravenstafel spur,
+    and Poelcappelle on the lowland to the north (060.17). The last two attacks go up the main ridge towards
+    Passchendaele, the Keiberg on its right and the Bellevue spur on its left, beyond the bog of the Ravebeek
+    (060.25, 060.29, 060.30). The streams of the ground file: Bassevillebeek (060.8), Steenbeek (060.24), Hanebeek,
+    Zonnebeek and Reutelbeek on the plateau, Lekkerboterbeek at Poelcappelle, and Stroombeek and Passendalebeek in
+    the valleys below Bellevue and Passchendaele; which of these two carries the Ravebeek of 1917 is a
+    reconstruction from the ground, and no stream of today is named Ravebeek.
+  facing: >-
+    The British face east up the plateau and then north-east along the ridge towards Passchendaele; the Germans face
+    west and south-west from the ridge, with their counter-attack divisions behind it to the east (060.9, 060.14).
+  front: >-
+    unknown: no claim gives the width of the front. It is drawn from the sourced places at its two ends, Tower
+    Hamlets on the right (060.8) and Poelcappelle on the left (060.8, 060.17, 060.25).
+  basis: sourced
+sides:
+  - name: British
+    family: british
+    units:
+      # X Corps, Second Army: the right flank on and below the Menin Road.
+      - { id: 39th-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "060.8" }
+      - { id: 41st-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "060.8" }
+      - { id: 33rd-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "060.13" }
+      - { id: 5th-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "060.17" }
+      - { id: 23rd-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "060.8" }
+      # I Anzac Corps, Second Army: the main ridge.
+      - { id: 1st-australian-division, type: infantry division, commander: "William Birdwood (I Anzac Corps)", strength: unknown, claim: "060.8" }
+      - { id: 5th-australian-division, type: infantry division, commander: "William Birdwood (I Anzac Corps)", strength: unknown, claim: "060.13" }
+      - { id: 2nd-australian-division, type: infantry division, commander: "William Birdwood (I Anzac Corps)", strength: unknown, claim: "060.8" }
+      - { id: 4th-australian-division, type: infantry division, commander: "William Birdwood (I Anzac Corps)", strength: unknown, claim: "060.13" }
+      # II Anzac Corps, Second Army: from 4 October, the junction with the Gravenstafel spur and the Bellevue spur.
+      - { id: 66th-division, type: infantry division, commander: "unknown (II Anzac Corps)", strength: unknown, claim: "060.25" }
+      - { id: 3rd-australian-division, type: infantry division, commander: "unknown (II Anzac Corps)", strength: unknown, claim: "060.17" }
+      - { id: new-zealand-division, type: infantry division, commander: "unknown (II Anzac Corps)", strength: unknown, claim: "060.17" }
+      - { id: 49th-division, type: infantry division, commander: "unknown (II Anzac Corps)", strength: unknown, claim: "060.25" }
+      # V Corps, Fifth Army: the Zonnebeke spur, 20 and 26 September.
+      - { id: 9th-division, type: infantry division, commander: "unknown (V Corps; XVIII Corps on 12 October)", strength: unknown, claim: "060.8" }
+      - { id: 3rd-division, type: infantry division, commander: "unknown (V Corps)", strength: unknown, claim: "060.13" }
+      - { id: 55th-division, type: infantry division, commander: "unknown (V Corps)", strength: unknown, claim: "060.8" }
+      - { id: 59th-division, type: infantry division, commander: "unknown (V Corps)", strength: unknown, claim: "060.13" }
+      # XVIII Corps, Fifth Army: the Gravenstafel and Poelcappelle spurs.
+      - { id: 58th-division, type: infantry division, commander: "unknown (XVIII Corps)", strength: unknown, claim: "060.8" }
+      - { id: 48th-division, type: infantry division, commander: "unknown (XVIII Corps)", strength: unknown, claim: "060.17" }
+      - { id: 18th-division, type: infantry division, commander: "unknown (XVIII Corps)", strength: unknown, claim: "060.29" }
+      - { id: 51st-division, type: infantry division, commander: "unknown (XVIII Corps)", strength: unknown, claim: "060.8" }
+      - { id: 11th-division, type: infantry division, commander: "unknown (XVIII Corps)", strength: unknown, claim: "060.17" }
+      # The northern flank on 9 October.
+      - { id: xiv-corps, type: corps, commander: "Hubert Gough (Fifth Army)", strength: unknown, claim: "060.27" }
+  - name: French
+    family: french
+    units:
+      - { id: french-first-army, type: army, strength: unknown, claim: "060.27" }
+  - name: German
+    family: german
+    units:
+      # Ground-holding divisions, from the Menin Road northwards.
+      - { id: german-front-garrison, type: outpost and main line, commander: "Friedrich Sixt von Armin (4th Army)", strength: unknown, claim: "060.9" }
+      - { id: 50th-reserve-division, type: infantry division, commander: "unknown (Group Wytschaete)", strength: unknown, claim: "060.12" }
+      - { id: 3rd-reserve-division, type: infantry division, strength: unknown, claim: "060.14" }
+      - { id: 45th-reserve-division, type: infantry division, strength: unknown, claim: "060.18" }
+      - { id: 4th-guard-division, type: infantry division, strength: unknown, claim: "060.18" }
+      - { id: 233rd-division, type: infantry division, strength: unknown, claim: "060.26" }
+      - { id: 195th-division, type: infantry division, strength: unknown, claim: "060.26" }
+      - { id: 16th-division, type: infantry division, strength: unknown, claim: "060.26" }
+      - { id: german-18th-division, type: infantry division, strength: unknown, claim: "060.31" }
+      # Counter-attack (Eingreif) divisions behind the ridge.
+      - { id: 16th-bavarian-division, type: counter-attack division, strength: unknown, claim: "060.9" }
+      - { id: 17th-division, type: counter-attack division, strength: unknown, claim: "060.14" }
+      - { id: 236th-division, type: counter-attack division, strength: unknown, claim: "060.9" }
+      - { id: 4th-bavarian-division, type: counter-attack division, strength: unknown, claim: "060.14" }
+      - { id: 234th-division, type: counter-attack division, strength: unknown, claim: "060.9" }
+      - { id: 220th-division, type: counter-attack division, strength: unknown, claim: "060.26" }
+      - { id: 20th-division, type: counter-attack division, strength: unknown, claim: "060.26" }
+phases:
+  - page: plumers-steps-menin-road
+    title: "The Menin Road"
+    opens: >-
+      20 September. The British stand on the line the August attacks left: Westhoek held, the woods of the plateau
+      (Glencorse Wood, Inverness Copse) and Polygon Wood German, Langemarck and the north end of St Julien British
+      (reconstruction: the line after 050.16, 050.17 and 050.18; no claim of 060 gives the start line). From right
+      to left: X Corps with the 39th Division south of the Menin Road and over the Bassevillebeek facing Tower
+      Hamlets, the 41st astride the valley and the 23rd on the road facing Veldhoek; I Anzac with the 1st Australian
+      Division facing the main ridge and Polygon Wood's west edge, the 2nd Australian facing the Anzac spur; the
+      Fifth Army's V Corps (9th and 55th Divisions) facing the Zonnebeke spur and XVIII Corps (58th and 51st)
+      facing the Gravenstafel and Poelcappelle spurs (060.8). The German front garrison holds a thin outpost line of
+      shell-holes and pillboxes before its main line on the Wilhelm line at the west edge of Polygon Wood and on the
+      Anzac spur, with the Flandern I line beyond Zonnebeke; the counter-attack divisions wait in the rear, the
+      16th Bavarian at Gheluwe, the 236th at Moorslede and the 234th at Oostnieuwkerke (060.9).
+    moves:
+      - { unit: 39th-division, does: "holds the defensive flank south of the Menin Road", basis: sourced, claim: "060.8" }
+      - { unit: 41st-division, does: "crosses the Bassevillebeek and fails to take part of Tower Hamlets spur", basis: sourced, claim: "060.8" }
+      - { unit: 23rd-division, does: "fights through the pillboxes of Veldhoek along the Menin Road", basis: sourced, claim: "060.8" }
+      - { unit: 1st-australian-division, does: "takes the main ridge up to the west edge of Polygon Wood", basis: sourced, claim: "060.8" }
+      - { unit: 2nd-australian-division, does: "takes the Anzac spur up to its final objective at Garter Point", basis: sourced, claim: "060.8" }
+      - { unit: 9th-division, does: "advances up the Zonnebeke spur and takes Hills 35 and 37 with the 55th", basis: sourced, claim: "060.8" }
+      - { unit: 55th-division, does: "advances up the Zonnebeke spur beside the 9th", basis: sourced, claim: "060.8" }
+      - { unit: 58th-division, does: "advances onto the Gravenstafel spur", basis: sourced, claim: "060.8" }
+      - { unit: 51st-division, does: "advances onto the Poelcappelle spur and ends in sight of Poelcappelle", basis: sourced, claim: "060.8" }
+      - { unit: german-front-garrison, does: "loses the outpost line and the Wilhelm line on the near edge of the plateau", basis: sourced, claim: "060.7" }
+      - { unit: 16th-bavarian-division, does: "comes forward from Gheluwe against the new line and is broken by the barrage", basis: sourced, claim: "060.10" }
+      - { unit: 236th-division, does: "comes forward from Moorslede and is broken by the barrage", basis: sourced, claim: "060.10" }
+      - { unit: 234th-division, does: "comes forward from Oostnieuwkerke and is broken by the barrage", basis: sourced, claim: "060.10" }
+    decides: >-
+      The first step takes its objectives on the near edge of the Gheluvelt plateau astride the Menin Road, all but
+      part of Tower Hamlets spur, and holds them: the counter-attacks never reach the new line (060.7, 060.10).
+  - page: plumers-steps-polygon-wood
+    title: "Polygon Wood"
+    opens: >-
+      26 September. The British stand on the line won on 20 September (060.7). On 25 September the German 50th
+      Reserve Division has attacked between the Menin Road and Polygon Wood and retaken the pillboxes at the wood's
+      south-west corner near Black Watch Corner (060.12). From right to left: X Corps with the 39th Division facing
+      Tower Hamlets and the 33rd between the Menin Road and the wood; I Anzac with the 5th Australian Division
+      (which has relieved the 1st) facing Polygon Wood and the 4th Australian (which has relieved the 2nd) facing the
+      Tokio spur; V Corps with the 3rd Division facing Zonnebeke and the 59th on its left (060.13). Before the
+      Australians the 50th Reserve and 3rd Reserve Divisions hold the line; the counter-attack divisions stand
+      behind, the 17th south of Polygon Wood, the 236th south of the Ypres–Roulers railway and the 4th Bavarian
+      across the Broodseinde ridge (060.14).
+    moves:
+      - { unit: 39th-division, does: "passes through Tower Hamlets to its final objective", basis: sourced, claim: "060.13" }
+      - { unit: 33rd-division, does: "retakes the ground lost on 25 September", basis: sourced, claim: "060.13" }
+      - { unit: 5th-australian-division, does: "takes the rest of Polygon Wood, the Butte and part of the Flandern I line", basis: sourced, claim: "060.13" }
+      - { unit: 4th-australian-division, does: "takes the Tokio spur objective up to the edge of Zonnebeke", basis: sourced, claim: "060.13" }
+      - { unit: 3rd-division, does: "enters Zonnebeke and stops on the western slope of Hill 40", basis: sourced, claim: "060.13" }
+      - { unit: 59th-division, does: "attacks on the left of the 3rd Division", basis: sourced, claim: "060.13" }
+      - { unit: 50th-reserve-division, does: "gives up Polygon Wood and falls back before the 5th Australian Division", basis: sourced, claim: "060.14" }
+      - { unit: 3rd-reserve-division, does: "falls back before the Australians north of the wood", basis: sourced, claim: "060.14" }
+      - { unit: 17th-division, does: "counter-attacks south of Polygon Wood in the afternoon and is broken by the guns", basis: sourced, claim: "060.14" }
+      - { unit: 236th-division, does: "counter-attacks south of the Ypres–Roulers railway and is broken by the guns", basis: sourced, claim: "060.14" }
+      - { unit: 4th-bavarian-division, does: "counter-attacks across the Broodseinde ridge and is broken by the guns", basis: sourced, claim: "060.14" }
+    decides: >-
+      The second step takes Polygon Wood and the ground beside it, and no ground is lost to the counter-attacks
+      (060.13); the German command sees that its counter-attack method has failed and moves its troops forward into
+      the front line (060.16).
+  - page: plumers-steps-broodseinde
+    title: "Broodseinde"
+    opens: >-
+      4 October. The British stand on the line won on 26 September (060.13). The two Anzac Corps now make the main
+      attack, II Anzac having taken over V Corps' front on the left of I Anzac (060.17). From right to left: X Corps
+      with the 5th Division on the right flank; I Anzac with the 1st and 2nd Australian Divisions facing the
+      Broodseinde ridge; II Anzac with the 3rd Australian and the New Zealand Divisions facing the junction of the
+      ridge with the Gravenstafel spur; the Fifth Army's XVIII Corps with the 48th and 11th Divisions facing
+      Poelcappelle (060.17). The German front is packed with troops on the ridge after the change of 29 September
+      (060.16), and the 45th Reserve and 4th Guard Divisions are massed on the ridge for their own attack at
+      Zonnebeke that same morning (060.18).
+    moves:
+      - { unit: 5th-division, does: "advances on the right flank", basis: sourced, claim: "060.17" }
+      - { unit: 1st-australian-division, does: "takes the Broodseinde ridge", basis: sourced, claim: "060.17" }
+      - { unit: 2nd-australian-division, does: "takes the ridge on the left of the 1st Australian Division", basis: sourced, claim: "060.17" }
+      - { unit: 3rd-australian-division, does: "advances up the Gravenstafel spur", basis: sourced, claim: "060.17" }
+      - { unit: new-zealand-division, does: "takes its objectives at the junction of the ridge and the Gravenstafel spur, all but a dent at Daisy Wood", basis: sourced, claim: "060.17" }
+      - { unit: 48th-division, does: "attacks towards Poelcappelle", basis: sourced, claim: "060.17" }
+      - { unit: 11th-division, does: "enters Poelcappelle", basis: sourced, claim: "060.17" }
+      - { unit: 45th-reserve-division, does: "is caught by the barrage while massed for its attack and overrun by the Australians", basis: sourced, claim: "060.18" }
+      - { unit: 4th-guard-division, does: "is caught by the barrage while massed for its attack and overrun by the Australians", basis: sourced, claim: "060.18" }
+    decides: >-
+      The third step takes the Broodseinde ridge and is a heavy blow to the German defence, "the black day of
+      October 4" of the German official history (060.19). The rain comes back from half past noon the same day
+      (060.20), and the German command thinks of giving up ground (060.21).
+  - page: plumers-steps-the-mud
+    title: "Poelcappelle and Passchendaele"
+    opens: >-
+      9 October. The British stand on the line won on 4 October (060.17), and most batteries are still stuck in the
+      mud west of the Steenbeek, short of their new positions (060.24). From right to left: I Anzac's 2nd Australian
+      Division making the flank south of the railway; II Anzac with the 66th Division on the main ridge towards
+      Passchendaele and the 49th facing the Bellevue spur; XVIII Corps with the 48th and 11th Divisions at
+      Poelcappelle (060.25); XIV Corps and the French First Army on the lowland towards Houthulst Forest (060.27).
+      The 233rd Division holds before I Anzac with the 220th as its counter-attack division behind it; the 16th and
+      195th hold before II Anzac, with the 20th and 45th Reserve in support (060.26). On 12 October the same German
+      divisions hold the front, the 233rd before the Keiberg, the 195th at Passchendaele and the 18th opposite
+      Poelcappelle (060.31); II Anzac faces them with the 3rd Australian Division on the ridge and the New Zealand
+      Division before the Bellevue spur, I Anzac's 4th Australian Division on the right at the Keiberg and the Fifth
+      Army's 9th and 18th Divisions on the left (060.29).
+    moves:
+      - { unit: 2nd-australian-division, does: "9 October: makes the flank for the 66th Division south of the railway", basis: sourced, claim: "060.25" }
+      - { unit: 66th-division, does: "9 October: its right brigade gets far up the ridge towards Passchendaele, then falls back with the whole line to the first objective", basis: sourced, claim: "060.25" }
+      - { unit: 49th-division, does: "9 October: is stopped by the uncut wire and the pillboxes of Bellevue", basis: sourced, claim: "060.25" }
+      - { unit: 48th-division, does: "9 October: is stopped near Poelcappelle and falls back to its jumping-off trenches", basis: sourced, claim: "060.25" }
+      - { unit: 11th-division, does: "9 October: is stopped at the Brewery near Poelcappelle and falls back to its jumping-off trenches", basis: sourced, claim: "060.25" }
+      - { unit: xiv-corps, does: "9 October: gains ground towards Houthulst Forest", basis: sourced, claim: "060.27" }
+      - { unit: french-first-army, does: "9 October: gains ground towards Houthulst Forest beside XIV Corps", basis: sourced, claim: "060.27" }
+      - { unit: 4th-australian-division, does: "12 October: gets small groups across the Keiberg spur on the right and is driven back", basis: sourced, claim: "060.29" }
+      - { unit: 3rd-australian-division, does: "12 October: attacks the Passchendaele ridge and village and is driven back almost to its start", basis: sourced, claim: "060.29" }
+      - { unit: new-zealand-division, does: "12 October: is stopped on the Bellevue spur by the Ravebeek mud, the wire and the pillboxes", basis: sourced, claim: "060.30" }
+      - { unit: 9th-division, does: "12 October: guards the northern flank with the 18th Division and gains little ground", basis: sourced, claim: "060.29" }
+      - { unit: 220th-division, does: "12 October: its battalions retake the ground the Australians entered", basis: sourced, claim: "060.31" }
+      - { unit: german-18th-division, does: "12 October: holds most of its ground opposite Poelcappelle", basis: sourced, claim: "060.31" }
+    decides: >-
+      In the mud the guns cannot come forward and the barrage is thin (060.24): the attacks of 9 October at
+      Poelcappelle and of 12 October on Passchendaele fail, the German official history calling 9 October a costly
+      defensive success (060.25, 060.29), and the New Zealand Division loses about 2,700 to 3,000 men on 12 October
+      (060.32).
+card:
+  site: "The Gheluvelt plateau and the Broodseinde ridge, east of Ypres"
+  sides:
+    - name: British
+      family: british
+      commanders: ["Herbert Plumer", "Hubert Gough"]
+      casualties: >-
+        Menin Road: Edmonds 20,255 from 20 to 25 September, Bean probably 20,000 to 25,000; Polygon Wood: Perry
+        15,375, 1,215 of them killed; Broodseinde: Bean about 6,400 in the three Australian divisions; 9 October:
+        Perry 1,253 in the 2nd Australian Division and about 5,700 in II Anzac Corps; 12 October: Liddle 13,000
+        Allied, 2,735 of them New Zealanders (so too Edmonds; Bean: nearly 3,000), and Bean some 3,000 in the 3rd Australian
+        Division
+    - name: German
+      family: german
+      commanders: ["Crown Prince Rupprecht of Bavaria", "Friedrich Sixt von Armin"]
+      casualties: >-
+        Menin Road: about as many as the British (Bean, Harris), and about 3,500 taken prisoner (Bean); the German
+        official history: 35,000 from 1 to 10 October; Bean: 3,325 in the 195th Division on 9 and 12 October
+  outcome: >-
+    British success in the first three steps, 20 September, 26 September and 4 October; the attacks of 9 and 12
+    October fail in the mud

@@ -1,0 +1,161 @@
+# The battle plan of the Chemin des Dames, 16–20 April 1917: the French attack on the Aisne and in the hills of
+# Champagne. Both phases share one view, from Laffaux in the west to Aubérive in the east, since the second phase
+# shows the hills east of Reims and the Aisne front at once. Units are armies, corps and divisions: the sources
+# give no order of battle finer than that, and none of the German 7th Army's.
+id: chemin-des-dames-1917
+name: The Chemin des Dames
+date: "16–20 April 1917"
+sources:
+  - file: .wikipedia/Second_Battle_of_the_Aisne.wiki
+    gives: "the ground, the corps and divisions of the Fifth and Sixth Armies and their places on 16 April, the tanks, the German counter-attacks and the withdrawal of 17 April (Battle: Fifth and Sixth armies)"
+    claims: ["020.27", "020.28", "020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38", "020.42"]
+  - file: .wikipedia/Battle_of_the_Hills.wiki
+    gives: "the Fourth Army's corps and divisions, the German 3rd Army's groups and divisions from west to east, the hills and the line of 20 April (French plan, German preparations, 17–20 April)"
+    claims: ["020.40", "020.41", "020.43"]
+  - file: .wikipedia/Nivelle_offensive.wiki
+    gives: "the armies and their commanders, the French strength, the hills taken on 17 April and the German counter-attack of 19 April"
+    claims: ["020.26", "020.29", "020.30", "020.40", "020.41", "020.43", "020.57"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069501-document-5518998.txt
+    gives: "Bean, vol. IV, ch. XI: the German knowledge of the plan and the reinforcement of the 7th Army, 16 April, the tanks, the Tenth Army waiting, the new orders of 17 April and the losses"
+    claims: ["020.29", "020.31", "020.32", "020.35", "020.36", "020.37", "020.39", "020.42", "020.57"]
+  - file: .references/edoc.hu-berlin.de-bitstreams-ad178382-a955-471a-beb4-a39d9d41222f-download.txt
+    gives: "Fasse: the German losses to the end of June after the Reichsarchiv; the Fourth Army's losses to 25 April after the French official history (n. 904)"
+    claims: ["020.43", "020.58"]
+ground:
+  field: >-
+    The ridge of the Chemin des Dames, a plateau about 180 m high running from Fort Malmaison east to Craonne, with
+    the Ailette valley behind it to the north and the Aisne below it to the south; from Craonne the ground falls
+    east to Brimont and the plain north of Reims (020.27). Tunnels and caves under the ridge shelter the Germans
+    (020.28). The French hold a bridgehead on the north bank of the Aisne from Fort Condé to Berry-au-Bac (020.27).
+    The Sixth Army's line runs west to east from near Laffaux past Missy-sur-Aisne to Oulches; the Fifth Army's
+    from Oulches along the Chemin des Dames, across the Miette and the Aisne north of Berry-au-Bac, to Berméricourt
+    and Courcy north of Reims, its right on the Aisne–Marne canal (020.33, 020.34). East of Reims the Moronvilliers
+    hills, from Mont Cornillet in the west by Mont Blond, Mont Haut and Le Téton to Mont sans Nom above Aubérive,
+    with tunnels under Mont Cornillet and Mont Perthois (020.40, 020.41). The water the implementor draws is the
+    Aisne, in battles/chemin-des-dames-1917-ground.geojson (Natural Earth). The Ailette, the Miette and the Suippe
+    were found by no source of shapes (OpenStreetMap did not answer): each is drawn as an estimate, the Ailette
+    north of the ridge parallel to it, the Miette from below Craonne south-east to the Aisne near Berry-au-Bac,
+    the Suippe through Aubérive from north-east to south-west.
+  facing: >-
+    The Sixth Army faces north between Oulches and Missy-sur-Aisne, its I Colonial Corps east on the flank near
+    Laffaux (020.34); the Fifth Army faces north on the ridge and north-east across the Aisne, its right east at
+    Courcy (020.33; reconstruction from the ground). The Fourth Army faces north towards the hills (020.40). The
+    German 7th, 1st and 3rd Armies face south and west, against them.
+  front: >-
+    The bridgehead about 20 km wide from Fort Condé to Berry-au-Bac (020.27); the Fourth Army's front 11 km from
+    Aubérive westwards (020.40). The whole front from Laffaux to Aubérive is unknown in the sources: about 75 km on
+    the map, by the places that fix its ends.
+  basis: sourced
+sides:
+  # West to east: the Aisne front from Laffaux to Courcy, then the Fourth Army from the west end of the hills to
+  # Aubérive. sixth-army, fifth-army and fourth-army are the whole army, drawn on the page where its corps and
+  # divisions are not: each phase names which stand.
+  - name: France
+    family: french
+    units:
+      - { id: i-colonial-corps, type: infantry corps, commander: Mangin, strength: unknown, claim: "020.34" }
+      - { id: xx-corps, type: infantry corps, commander: Mangin, strength: unknown, claim: "020.34" }
+      - { id: ii-colonial-corps, type: infantry corps, commander: Mangin, strength: unknown, claim: "020.34" }
+      - { id: sixth-army, type: army, commander: Mangin, strength: unknown, claim: "020.29" }
+      - { id: i-corps, type: infantry corps, commander: Mazel, strength: unknown, claim: "020.33" }
+      - { id: french-tanks, type: tanks, commander: Mazel, strength: "Bean: 132", claim: "020.36" }
+      - { id: fifth-army-42nd-69th, type: infantry, commander: Mazel, strength: "two divisions, the 42nd and 69th", claim: "020.33" }
+      - { id: fifth-army-bermericourt, type: infantry, commander: Mazel, strength: unknown, claim: "020.33" }
+      - { id: fifth-army, type: army, commander: Mazel, strength: unknown, claim: "020.29" }
+      - { id: tenth-army, type: army, commander: Duchêne, strength: unknown, claim: "020.29" }
+      - { id: fourth-army, type: army, strength: "three corps, the VIII, XVII and XII", claim: "020.40" }
+      - { id: 34th-division, type: infantry division, strength: unknown, claim: "020.40" }
+      - { id: xvii-corps, type: infantry corps, strength: unknown, claim: "020.40" }
+      - { id: moroccan-division, type: infantry division, strength: unknown, claim: "020.40" }
+  - name: Russia
+    family: russian
+    units:
+      - { id: russian-1st-brigade, type: infantry brigade, commander: Mazel, strength: unknown, claim: "020.33" }
+  - name: Germany
+    family: german
+    units:
+      - { id: german-7th-army, type: army, commander: Max von Boehn, strength: unknown, claim: "020.31" }
+      - { id: german-1st-army, type: army, commander: Fritz von Below, strength: unknown, claim: "020.31" }
+      - { id: german-3rd-army, type: army, strength: "two groups: seven divisions in line and two in reserve", claim: "020.40" }
+      - { id: group-prosnes, type: infantry corps, strength: "the 14th Reserve, 29th, 214th and 58th Divisions in line, the 32nd in reserve", claim: "020.40" }
+      - { id: group-py, type: infantry corps, strength: "the 30th, 239th and 54th Reserve Divisions in line, the 23rd in reserve", claim: "020.40" }
+      - { id: german-5th-6th-divisions, type: infantry, strength: "two divisions, the 5th and 6th", claim: "020.41" }
+phases:
+  - page: chemin-des-dames-16-april
+    title: "16 April"
+    opens: >-
+      The French stand in their line of 14 April. On the Aisne, west to east: i-colonial-corps near Laffaux facing
+      east (020.34); xx-corps facing north from the Oise–Aisne canal to Vendresse, below the ridge south of
+      Courtecon, and ii-colonial-corps from Soupir to Oulches (020.34; their bounds are the passage of 020.34); i-corps
+      on the slopes of the Chemin des Dames below Craonne (020.33); french-tanks behind the line at the Bois de Beau
+      Marais, south of the Miette (020.35); fifth-army-42nd-69th north of the Aisne between the river and the Miette,
+      north of Berry-au-Bac (020.33); fifth-army-bermericourt south of the Aisne, from the river to Berméricourt
+      (020.33); russian-1st-brigade before Courcy, the right of the Fifth Army (020.33). tenth-army behind the Fifth
+      and Sixth, south of the Aisne (020.29; its place behind them is a reconstruction, from its task to pass
+      through the gap). The Fourth Army stands as fourth-army on its 11 km front from Aubérive westwards, facing the
+      hills, and does not attack until the next day (020.40). The Germans: german-7th-army on the ridge and along
+      the Ailette from Laffaux to the Aisne, opposite the Sixth and Fifth Armies (020.31); german-1st-army north of
+      Reims, opposite the Fifth Army's right (020.31; its sector is a reconstruction, from the passage of 020.40,
+      where the group of the 7th Army at Reims comes under the 1st Army's staff); german-3rd-army in the hills
+      opposite fourth-army (020.40).
+    moves:
+      - { unit: i-colonial-corps, does: "goes forward a few hundred yards near Laffaux and is stopped", basis: sourced, claim: "020.34" }
+      - { unit: i-colonial-corps, does: "takes Mont des Singes at the north end of the Sixth Army and loses it to a counter-attack", basis: reconstruction, why: "020.34 gives Mont des Singes to the Sixth Army and names no corps; I Colonial Corps holds that end of the line" }
+      - { unit: xx-corps, does: "its 153rd Division reaches the Chemin des Dames south of Courtecon", basis: sourced, claim: "020.34" }
+      - { unit: ii-colonial-corps, does: "goes forward about half a mile and is stopped", basis: sourced, claim: "020.34" }
+      - { unit: i-corps, does: "reaches the German support line on the Chemin des Dames and no further", basis: sourced, claim: "020.33" }
+      - { unit: i-corps, does: "is stopped by German machine guns on the heights near Braye, Vauclair and Craonne", basis: sourced, claim: "020.32" }
+      - { unit: french-tanks, does: "attack from the Bois de Beau Marais south of the Miette and are shot to pieces by guns directed from Craonne, few reaching the German line", basis: sourced, claim: "020.35" }
+      - { unit: fifth-army-42nd-69th, does: "reach the German second position between the Aisne and the Miette, about 2.5 miles north of Berry-au-Bac", basis: sourced, claim: "020.33" }
+      - { unit: fifth-army-bermericourt, does: "is thrown back between Berméricourt and the Aisne", basis: sourced, claim: "020.33" }
+      - { unit: russian-1st-brigade, does: "takes Courcy", basis: sourced, claim: "020.33" }
+      - { unit: german-7th-army, does: "counter-attacks along the front and takes back Berméricourt", basis: sourced, claim: "020.37" }
+    decides: >-
+      The Fifth and Sixth Armies take the foremost German line and little more (020.32): about 7,000 prisoners in
+      the Fifth Army and 3,500 in the Sixth, the German second position reached at a few points only (020.33,
+      020.34). The tanks are lost (020.35, 020.36), the timetable breaks down, and the Tenth Army waits for a gap
+      that does not open (020.29, 020.32).
+  - page: chemin-des-dames-the-hills
+    title: "The hills of Champagne"
+    opens: >-
+      On the Aisne the armies stand as whole armies, in the line they reached on 16 April: sixth-army from near
+      Laffaux to Oulches, fifth-army from Oulches to Courcy, with russian-1st-brigade at Courcy, and tenth-army
+      behind them (020.29, 020.32); german-7th-army and german-1st-army facing them (020.31). East of Reims the
+      Fourth Army stands as its divisions, west to east on the 11 km front to Aubérive, facing north: 34th-division
+      below Mont Cornillet and Mont Blond, xvii-corps in the centre below Mont Haut and Le Téton, moroccan-division
+      below Mont sans Nom above Aubérive (020.40; the place of xvii-corps is the passage of 020.40 and 020.41, where
+      its divisions attack Mont Haut, Le Casque and Le Téton). Facing them, west to east: group-prosnes from Mont
+      Cornillet to Mont Haut and group-py from Le Téton to Aubérive (020.40, the order of battle west to east in its
+      passage), with german-5th-6th-divisions further back to the north (020.41).
+    moves:
+      - { unit: sixth-army, does: "on 17 April forces a hurried German withdrawal from Braye, Condé and Laffaux and goes forward about 4 miles to the Siegfried position from Laffaux Mill to Courtecon", basis: sourced, claim: "020.38" }
+      - { unit: german-7th-army, does: "falls back in a rush to the Siegfried position from Laffaux Mill to Courtecon, leaving guns behind", basis: sourced, claim: "020.38" }
+      - { unit: german-7th-army, does: "counter-attacks and throws the Fifth Army back from some of the ground won on 16 April", basis: sourced, claim: "020.37" }
+      - { unit: fifth-army, does: "is ordered on 17 April to attack north-westwards and gains little", basis: sourced, claim: "020.39" }
+      - { unit: 34th-division, does: "on 17 April takes Mont Cornillet and Mont Blond; by 20 April it holds the top of Mont Blond and a foothold on Mont Cornillet", basis: sourced, claim: "020.40" }
+      - { unit: xvii-corps, does: "climbs Mont Haut and Le Téton; by 20 April it holds the summit of Le Téton and a hold on Mont Haut", basis: sourced, claim: "020.41" }
+      - { unit: moroccan-division, does: "takes Mont sans Nom on 17 April", basis: sourced, claim: "020.40" }
+      - { unit: group-prosnes, does: "counter-attacks from the tunnels under Mont Cornillet and Mont Perthois", basis: sourced, claim: "020.41" }
+      - { unit: german-5th-6th-divisions, does: "counter-attack on 19 April between Nauroy and Moronvilliers, with the 23rd Division of group-py", basis: sourced, claim: "020.41" }
+    decides: >-
+      The Fourth Army takes some of the hills and holds them against the counter-attacks of 19 April, a
+      considerable success far short of its aims, with prisoners that the sources count differently (020.40,
+      020.41, 020.43). The Sixth Army closes up to the Siegfried position (020.38). Nivelle has cancelled the
+      breakthrough for nearer objectives (020.39), and by 20 April it is clear that there is no breakthrough
+      (020.42).
+card:
+  site: the ridge of the Chemin des Dames north of the Aisne, and the hills of Moronvilliers east of Reims
+  sides:
+    - name: French
+      family: french
+      commanders: [Robert Nivelle, Joseph Alfred Micheler, Philippe Pétain, Olivier Mazel, Charles Mangin, Denis Duchêne]
+      strength: "Clayton: 49 infantry and 5 cavalry divisions and 5,300 guns on the Aisne; Doughty: about 1.2 million men and 7,000 guns between Reims and Roye for the whole offensive"
+      casualties: "Pierrefeu: 118,000 from 16 to 25 April; Doughty: 134,000 from 16 to 25 April; Wynne: 117,000; Painlevé, in Bean: about 122,000; Nicholson: about 187,000 for the whole offensive; the Fourth Army: 21,697 (Logier), about 17,000 to 25 April (the French official history, in Fasse)"
+    - name: Russian 1st Brigade
+      family: russian
+      commanders: []
+    - name: German
+      family: german
+      commanders: [Crown Prince Wilhelm, Max von Boehn, Fritz von Below]
+      casualties: "The German official history: about 163,000 on the Aisne and in Champagne to the end of June. Prisoners taken by the Fourth Army: 3,550 (Falls), 6,120 by the end of the battle in May (The Times history)"
+  outcome: "No French breakthrough: the Fifth and Sixth Armies take the first German line and the Sixth closes up to the Siegfried position, and the Fourth Army takes part of the Moronvilliers hills"

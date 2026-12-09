@@ -1,0 +1,23 @@
+lnglat: [3.6, 49.4]
+name: "The Chemin des Dames"
+date: "16–20 April 1917"
+result: "No French breakthrough: the Fifth and Sixth Armies take the first German line and the Sixth closes up to the Siegfried position, and the Fourth Army takes part of the Moronvilliers hills"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Aisne
+default_language: en
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  russian: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "French"
+    color: french
+    commanders: ["Robert Nivelle", "Joseph Alfred Micheler", "Philippe Pétain", "Olivier Mazel", "Charles Mangin", "Denis Duchêne"]
+    strength: "Clayton: 49 infantry and 5 cavalry divisions and 5,300 guns on the Aisne; Doughty: about 1.2 million men and 7,000 guns between Reims and Roye for the whole offensive"
+    casualties: "Pierrefeu: 118,000 from 16 to 25 April; Doughty: 134,000 from 16 to 25 April; Wynne: 117,000; Painlevé, in Bean: about 122,000; Nicholson: about 187,000 for the whole offensive; the Fourth Army: 21,697 (Logier), about 17,000 to 25 April (the French official history, in Fasse)"
+  - name: "Russian 1st Brigade"
+    color: russian
+    commanders: []
+  - name: "German"
+    color: german
+    commanders: ["Crown Prince Wilhelm", "Max von Boehn", "Fritz von Below"]
+    casualties: "The German official history: about 163,000 on the Aisne and in Champagne to the end of June. Prisoners taken by the Fourth Army: 3,550 (Falls), 6,120 by the end of the battle in May (The Times history)"

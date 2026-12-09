@@ -1,0 +1,102 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it. The two phase pages of
+# pilckem-langemarck-1917 are planned by the battle's own plan, battles/pilckem-langemarck-1917.yaml: the claims
+# of their fighting (050.9 to 050.22, 050.37 to 050.41, 050.44) are theirs, not the card page's.
+section:
+  years: "31 July – August 1917"
+  opens: >-
+    The British hold the Messines ridge since June, and the Germans took the dunes of the Nieuport bridgehead on
+    10 July. Haig has given the main attack in Flanders to Gough and his Fifth Army, beside Plumer's Second Army
+    and Anthoine's French First Army, and a two-week bombardment has been falling on the German lines before
+    Ypres. The French army, under Pétain since May, has made no great attack since the Aisne. The reader knows
+    Haig's aim in Flanders from section 040.
+  introduces: [Third Ypres, the Eingreif (counter-attack) divisions, Pilckem, Bixschoote, St Julien, Langemarck,
+    Gheluvelt, the Wilhelmstellung, John Charteris, Philip Griffiths, John Hussey, Ernest Gold, Hill 70,
+    Arthur Currie, the Canadian Corps, Mort-Homme, Hill 304]
+  hands_on: >-
+    At the end of August the British hold Pilckem ridge, St Julien and Langemarck, but the Gheluvelt plateau is
+    still German, and Haig has halted the attacks until the weather improves and given the main attack to Plumer.
+    The Canadians hold Hill 70, and Lens stays German. At Verdun the French hold Mort-Homme and Hill 304 again. Left
+    unsettled: whether the plateau can be taken at all, how the losses of each side compare, and whether the rain
+    could have been foreseen.
+  left_out:
+    - { event: "The guns of each side counted gun by gun (050.8): Bean's 3,091 British guns and Wikipedia's count by army", why: "the card page gives the bombardment and its length; the two counts are of different things and the page needs no figure to lead into the battle" }
+    - { event: "The Hill 70 attack's hours, blue line in twenty minutes and red line at about 6 a.m. (050.43)", why: "the page tells Hill 70 in a few sentences beside Verdun and the change of command; the hill taken that morning is enough" }
+pages:
+  pilckem-ridge:
+    account: >-
+      Lead page of a battle with phase pages: it leads into the battle and stops where the fighting starts, at
+      3:50 a.m. on 31 July, in the dark under low cloud, after a two-week bombardment (050.1). Third Ypres is named
+      once here, as the brief and rules.md ask; from then on the battle goes under the names of its stages. Who
+      attacks: Haig's plan gives the main blow to Gough's Fifth Army in the centre, with part of Plumer's Second
+      Army on the right and Anthoine's French First Army on the left across the Yser canal; Bean gives the Fifth
+      Army 16 divisions with 10 attacking, the Second Army 13 with 5, the French 6 with 2 (050.2, 050.3). Who
+      defends: the German 4th Army of Sixt von Armin, in Crown Prince Rupprecht's army group, with Lossberg as its
+      new chief of staff (050.4). How it defends: a front zone of pillboxes and machine-gun nests held thinly, and
+      behind it the Eingreif divisions waiting to strike an attacker worn down by the forward garrisons (050.5);
+      the strongest guns and divisions stand behind the Gheluvelt plateau, the highest ground east of Ypres, which
+      faces II Corps (050.6). What hangs on the day: three objective lines, blue, black and green, at about 1,000,
+      2,000 and 3,500 yards, the green taking in the Wilhelmstellung, the third German position, and a red line
+      towards Broodseinde to be reached only if the defence broke (050.7). The page ends before any line is
+      taken: the course, the rain of the afternoon, the second attack, the losses and the dispute about the
+      weather belong to the two phase pages. The map shows the line before the battle; no route is drawn, for the
+      armies stand in their places and no source gives a march to them.
+    files:
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069507-document-5519004.txt, read: "Bean, vol. IV, chapter XVII: Haig's plan, the armies and their divisions, the objective lines and the German defence in depth (from about line 560 to line 800)" }
+      - { file: .references/archive.org-download-in.ernet.dli.2015.526597-2015.526597.Field-Marshal-djvu.txt.txt, read: "Charteris, Field Marshal Earl Haig, the chapter on 1917 in Flanders: the main blow given to Gough" }
+      - { file: .references/nam.ac.uk-explore-1917-year-stalemate.txt, read: "Passchendaele: the opening of 31 July and the pillboxes" }
+      - { file: .wikipedia/Battle_of_Pilckem_Ridge.wiki, read: "Prelude: the plan, the British and French preparations and the German defences" }
+    passages: ["Bean, The A.I.F. in France 1917, chapter XVII, the plan of the offensive"]
+    sources:
+      - "C. E. W. Bean, The Official History of Australia in the War of 1914–1918, vol. IV, The A.I.F. in France: 1917 (1933), chapter XVII"
+      - "John Charteris, Field Marshal Earl Haig (1929)"
+      - "National Army Museum, 1917: the year of stalemate"
+      - "Wikipedia, Battle of Pilckem Ridge"
+    images:
+      - { name: ypres-pillbox-1917, shows: "a German concrete pillbox in the Ypres salient, 1917" }
+      - { name: gough-portrait, shows: "General Hubert Gough, commander of the British Fifth Army, about 1917" }
+  verdun-and-hill-70:
+    account: >-
+      Three things in the days round 20 August, told in this order. Hill 70 first, as it then stood (the brief:
+      it opens on 15 August, one day before Langemarck, and is told on this page): Currie, newly in command of the
+      Canadian Corps, chose the hill north of Lens over a direct attack on the town (050.30); on 15 August, as a
+      diversion to keep German divisions from Flanders, the 1st and 2nd Canadian Divisions took the hill, with the
+      4th making a feint at Lens, against the 7th Division of the German 6th Army (050.27, 050.31); over three
+      days they broke 21 counter-attacks with machine-guns and artillery directed from the hill while the Germans
+      fired mustard gas on a large scale (050.28); the attacks into Lens of 21 and 23 August failed, the Germans
+      kept the town, and the battle ended on 25 August with the hill Canadian (050.29). Divisions meant for Flanders
+      had to stay at Lens, and the German reliefs at Ypres broke down (050.34). Canadian losses about 9,200; German
+      losses disputed, from about 10,000 to as many as 25,000, each with its author (050.32, 050.33). Then Verdun:
+      on 20 August, after an eight-day bombardment on a front of about 18 km, the French Second Army, committed by
+      Pétain in support of Flanders and held back from mid-July partly by the mutinies, took Mort-Homme on the left
+      bank and Hill 304 the next day, and on the right bank Bois Talou, Champneuville, Côte 344 and Samogneux, to
+      the outskirts of Beaumont by 26 August; the German 5th Army could not counter-attack, for its Eingreif
+      divisions had gone to Flanders (050.24, 050.25, 050.42); about 10,000 prisoners (050.26); Ludendorff wrote
+      that the French army had overcome its depression (050.24). This is the first great French attack since the
+      Aisne, and the reader of section 030 should feel it. Last, Ypres: in rain and mud the Fifth Army's attacks
+      of 22 to 27 August on the plateau gained almost nothing; Gough told Haig the heights could not be taken
+      without more help from the Second Army, and on 27 August Haig halted the attacks until the weather improved
+      (050.13, 050.21, 050.35). Haig gave the main attack to Plumer, with the front facing the Gheluvelt plateau,
+      Gough's army to work on the left (050.36). No route is drawn: no source gives the way of the Eingreif
+      divisions to Flanders. Verdun, Mort-Homme and Hill 304 stand within a few pixels at the opening view, and two
+      of them wait under Mort-Homme: the text links all three.
+    files:
+      - { file: .wikipedia/Battle_of_Hill_70.wiki, read: "Background, Prelude, Battle and Aftermath" }
+      - { file: .references/veterans.gc.ca-sites-default-files-Hill-70-EN.txt, read: "the whole leaflet: Currie, the attack, the 21 counter-attacks, the losses" }
+      - { file: .wikipedia/Nivelle_offensive.wiki, read: "Aftermath: the Second Offensive Battle of Verdun, 20 to 26 August" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069507-document-5519004.txt, read: "Bean, vol. IV, chapter XVII: the attacks of late August, Lens and the German reliefs, Verdun, and the handing of the attack to Plumer (from about line 2140 to line 2260)" }
+      - { file: .wikipedia/Battle_of_Langemarck_(1917).wiki, read: "Aftermath: Verdun, the 5th Army without its Eingreif divisions, and the change to Plumer" }
+    passages: ["Bean, The A.I.F. in France 1917, chapter XVII, the end of August"]
+    disputes:
+      - { claim: "050.33", how: "the German losses at Hill 70 are given as a range with their authors: about 10,000 (Foley), 12,000 to 15,000 (First Army intelligence), about 20,000 (Cook), as many as 25,000 (Veterans Affairs Canada); the German official history says complete records do not exist" }
+      - { claim: "050.36", how: "the day Haig gave the attack to Plumer is told as 25 August, with Bean's 26 August in a clause" }
+      - { claim: "050.25", how: "single, after Michelin and Doughty through Wikipedia: the places taken are told plainly, each day as the article gives it" }
+    sources:
+      - "Wikipedia, Battle of Hill 70"
+      - "Veterans Affairs Canada, Hill 70 and Lens"
+      - "Wikipedia, Nivelle offensive"
+      - "C. E. W. Bean, The Official History of Australia in the War of 1914–1918, vol. IV, The A.I.F. in France: 1917 (1933), chapter XVII"
+      - "Wikipedia, Battle of Langemarck (1917)"
+    images:
+      - { name: hill-70-canadians-trench, shows: "Canadian soldiers in a captured German trench on Hill 70, August 1917", "on": card hill-70-1917 }
+      - { name: mort-homme-1917, shows: "the ground of Mort-Homme or Hill 304 near Verdun, 1916 or 1917", "on": card verdun-1917 }
+      - { name: currie-portrait, shows: "Lieutenant-General Arthur Currie, commander of the Canadian Corps, 1917" }

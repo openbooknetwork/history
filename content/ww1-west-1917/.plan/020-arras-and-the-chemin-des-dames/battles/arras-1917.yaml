@@ -1,0 +1,154 @@
+id: arras-1917
+name: Battle of Arras
+date: "9 April – 16 May 1917"
+sources:
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069498-document-5518995.txt
+    gives: "Bean on 9 April: the three failures (Hill 145, VII Corps, Observation Ridge), the leapfrog at Athies and Fampoux, the 37th Division at the uncut wire, the Fifth Army's wire, the 48 tanks"
+    claims: ["020.2", "020.4", "020.5", "020.9", "020.11", "020.12", "020.13", "020.14"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069499-document-5518996.txt
+    gives: "Bean on the first Bullecourt, 11 April: the two brigades, the tanks, the 27th Division's counter-attack, the losses"
+    claims: ["020.22", "020.23", "020.24"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069501-document-5518998.txt
+    gives: "Bean on 12 to 14 April: Héninel, Wancourt and the Hindenburg Line south of the Cojeul, the German withdrawal from Vimy Ridge on 13 April, the attack of 14 April; the 6th Army's dispositions; the front of 9 April"
+    claims: ["020.1", "020.6", "020.7", "020.8", "020.15", "020.17", "020.25"]
+  - file: .wikipedia/Battle_of_Vimy_Ridge.wiki
+    gives: "the Canadian divisions from north to south, the German divisions on the ridge, the Black and Brown Lines, Thélus, Hill 145, the Pimple, the 79th Reserve and 111th Divisions, the 4th Guards Division"
+    claims: ["020.3", "020.12", "020.16"]
+  - file: .wikipedia/Battle_of_Arras_(1917).wiki
+    gives: "the three armies and their commanders, Observation Ridge, Feuchy, Monchy-le-Preux, the relief divisions behind Douai, Lossberg, the losses of the whole battle"
+    claims: ["020.2", "020.4", "020.6", "020.13", "020.18", "020.19", "020.20", "020.52", "020.53", "020.62"]
+  - file: .wikipedia/First_Battle_of_Bullecourt.wiki
+    gives: "the re-entrant between Bullecourt and Quéant, the eleven tanks, the counter-attack by noon, the losses"
+    claims: ["020.22", "020.23"]
+  - file: .wikipedia/Nivelle_offensive.wiki
+    gives: "the advance on Monchy-le-Preux and the German reserves reaching the field on the evening of 9 April"
+    claims: ["020.18", "020.19"]
+  - file: .references/nam.ac.uk-explore-1917-year-stalemate.txt
+    gives: "the snow of 9 April, the depth of the first advance, the losses and the end of the battle on 16 May"
+    claims: ["020.11", "020.15", "020.52", "020.53", "020.62"]
+  - file: .references/dhm.de-lemo-kapitel-erster-weltkrieg-kriegsverlauf-fruehjahrsoffensiven-1917.txt
+    gives: "33 divisions with 60 tanks, a front of 25 km"
+    claims: ["020.8", "020.9"]
+ground:
+  field: >-
+    The front runs north to south east of Arras, about 25 km from Vimy Ridge to Bullecourt. In the north the
+    Canadian Corps faces Vimy Ridge, a ridge north-east of Arras whose highest point is Hill 145, with the Pimple,
+    a knoll at its north end by Givenchy-en-Gohelle, and Thélus and the village of Vimy on and below its eastern
+    side (020.3, 020.12, 020.16); beyond it lies the Douai plain, with the German third line near Acheville and
+    Arleux (020.12) and Douai behind it (020.6). In the centre the Third Army stands astride the Scarpe, which
+    flows east past Arras: north of it Athies and Fampoux (020.13), south of it Observation Ridge north of the
+    Arras–Cambrai road, The Triangle and Feuchy (020.4, 020.13), and Monchy-le-Preux on its height beyond
+    (020.18). South of Monchy runs the Cojeul past Héninel and Wancourt, where the Hindenburg Line reaches the old
+    front (020.25). In the south the Fifth Army faces the Hindenburg Line, which forms a re-entrant between
+    Bullecourt and Quéant (020.5, 020.22). The ground tool found no river in the box in Natural Earth, and the
+    OpenStreetMap servers did not answer twice for the Scarpe, the Cojeul and the Souchez: no ground file is
+    written, and the battle implementor draws the Scarpe (east from Arras past Athies and Fampoux) and the Cojeul
+    (past Héninel and Wancourt) as estimates from the places, with no claim of a course.
+  facing: >-
+    The British face east: the Canadians up the western slope of Vimy Ridge, the Third Army east from Arras along
+    the Scarpe and the Cambrai road; the Australians at Bullecourt face north-east into the re-entrant. The German
+    6th Army faces west and south-west. Reconstruction from the places the claims give: each attack goes from
+    Arras towards Fampoux, Feuchy, Monchy and Douai, which lie east of it.
+  front: >-
+    Bean: about 14½ miles for the 14 divisions attacking on 9 April; DHM: 25 km (020.8). Ludendorff, quoted by
+    Bean, gives the break-in as 12 to 15 km wide and 6 km or more deep; the NAM gives an advance of up to 8 km in
+    the first two days (020.15).
+  basis: sourced
+sides:                         # each side from north to south
+  - name: British
+    family: british
+    units:
+      - { id: can-4, type: infantry, commander: "Julian Byng (Canadian Corps)", strength: unknown, claim: "020.3" }
+      - { id: can-3, type: infantry, commander: "Julian Byng (Canadian Corps)", strength: unknown, claim: "020.3" }
+      - { id: can-2, type: infantry, commander: "Julian Byng (Canadian Corps)", strength: unknown, claim: "020.3" }
+      - { id: can-1, type: infantry, commander: "Julian Byng (Canadian Corps)", strength: unknown, claim: "020.3" }
+      - { id: div-9, type: infantry, commander: "Edmund Allenby (Third Army)", strength: unknown, claim: "020.4" }
+      - { id: div-4, type: infantry, commander: "Edmund Allenby (Third Army)", strength: unknown, claim: "020.13" }
+      - { id: vi-corps, type: infantry, commander: "Edmund Allenby (Third Army)", strength: "12th and 15th (Scottish) Divisions", claim: "020.4" }
+      - { id: div-37, type: infantry, commander: "Edmund Allenby (Third Army)", strength: "two brigades", claim: "020.13" }
+      - { id: third-army-south, type: infantry, commander: "Edmund Allenby (Third Army)", strength: unknown, claim: "020.25" }
+      - { id: tanks-bullecourt, type: tanks, commander: "Hubert Gough (Fifth Army)", strength: "eleven tanks, four of them at the start line in time", claim: "020.22" }
+      - { id: aus-12-bde, type: infantry, commander: "Hubert Gough (Fifth Army)", strength: unknown, claim: "020.22" }
+      - { id: aus-4-bde, type: infantry, commander: "Hubert Gough (Fifth Army)", strength: "some 3,000 in the attack (Bean; Falls)", claim: "020.23" }
+  - name: German
+    family: german
+    units:
+      - { id: bav-16, type: infantry, commander: "Ludwig von Falkenhausen (6th Army)", strength: unknown, claim: "020.16" }
+      - { id: gd-4, type: infantry, commander: "Ludwig von Falkenhausen (6th Army)", strength: unknown, claim: "020.16" }
+      - { id: res-79, type: infantry, commander: "Ludwig von Falkenhausen (6th Army)", strength: unknown, claim: "020.12" }
+      - { id: div-111, type: infantry, commander: "Ludwig von Falkenhausen (6th Army)", strength: unknown, claim: "020.12" }
+      - { id: arras-front, type: infantry, commander: "Ludwig von Falkenhausen (6th Army)", strength: unknown, claim: "020.6" }
+      - { id: relief-douai, type: infantry, commander: "Ludwig von Falkenhausen (6th Army)", strength: "five relief divisions", claim: "020.6" }
+      - { id: wurt-27, type: infantry, commander: "Ludwig von Falkenhausen (6th Army)", strength: "27th (Württemberg) Division, with the guns of the 2nd Guard Reserve and 220th Divisions", claim: "020.22" }
+phases:
+  - page: arras-vimy-and-the-scarpe
+    title: "Vimy Ridge and the Scarpe"
+    opens: >-
+      9 April, 5.30 a.m., in snow and sleet blown into the Germans' faces (020.11). On Vimy Ridge, from north to
+      south, the 4th, 3rd, 2nd and 1st Canadian Divisions face the German line on the western slope, the 4th
+      opposite Hill 145 and the Pimple (020.3); the 16th Bavarian Division holds the Pimple at the north end
+      (020.16) and the 79th Reserve Division the centre of the ridge round Vimy (020.12). Astride the Scarpe the
+      Third Army stands east of Arras: the 9th (Scottish) Division north of the river, with the 4th Division behind
+      it, and VI Corps' 12th and 15th (Scottish) Divisions south of it, facing Observation Ridge north of the
+      Arras–Cambrai road (020.4, 020.13), with the 37th Division behind them (020.13). The Third Army's right
+      stands south of the Cambrai road towards the Cojeul (reconstruction from the phase after, 020.25). Opposite
+      them the 6th Army's front divisions hold the first lines (020.6), with five relief divisions behind Douai
+      (020.6). In the south the Fifth Army's 4th Australian Division faces the Hindenburg Line before Bullecourt
+      and Quéant (020.5), with the 27th (Württemberg) Division in the line (020.22).
+    moves:
+      - { unit: can-1, does: "reaches the Black Line, the German forward position, early in the morning", basis: sourced, claim: "020.12" }
+      - { unit: can-2, does: "reaches the Black Line early in the morning", basis: sourced, claim: "020.12" }
+      - { unit: can-3, does: "reaches the Black Line early in the morning", basis: sourced, claim: "020.12" }
+      - { unit: can-4, does: "is held up before Hill 145, the highest point of the ridge", basis: sourced, claim: "020.12" }
+      - { unit: res-79, does: "counter-attacks at about 6 p.m. and clears the Canadians out of the ruined village of Vimy", basis: sourced, claim: "020.12" }
+      - { unit: div-111, does: "comes up by late evening and holds the third line near Acheville and Arleux", basis: sourced, claim: "020.12" }
+      - { unit: arras-front, does: "loses its first two lines; many of its men are taken in their dugouts", basis: sourced, claim: "020.11" }
+      - { unit: div-9, does: "breaks through the second German line at Athies, north of the Scarpe", basis: sourced, claim: "020.13" }
+      - { unit: div-4, does: "passes through the 9th Division and takes the third line at Fampoux", basis: sourced, claim: "020.13" }
+      - { unit: vi-corps, does: "is held by machine guns on Observation Ridge and at The Triangle until early afternoon, then carries them", basis: sourced, claim: "020.13" }
+      - { unit: div-37, does: "passes through the 12th and 15th Divisions and is stopped at the uncut wire of the third line about 7 p.m.", basis: sourced, claim: "020.13" }
+      - { unit: relief-douai, does: "begins to reach the battlefield in the evening", basis: sourced, claim: "020.19" }
+      - { unit: aus-4-bde, does: "waits before Bullecourt: the Fifth Army's attack is put off because the wire is not cut", basis: sourced, claim: "020.5" }
+    decides: >-
+      The deepest advance on the Western Front since trench warfare began (020.14): the Canadians hold most of
+      Vimy Ridge but not Hill 145 or the Pimple, and north of the Scarpe the British are through the German third
+      line at Fampoux; south of the river the third line holds behind its uncut wire, and the German reserves are
+      only now coming up (020.7, 020.19).
+  - page: arras-monchy-and-bullecourt
+    title: "Monchy and Bullecourt"
+    opens: >-
+      10 April. The Canadians stand on Vimy Ridge short of Hill 145, Thélus and the Brown Line (020.12, 020.16),
+      with the 79th Reserve Division on the crest at Hill 145 and the 16th Bavarian Division on the Pimple
+      (020.16), and the 111th Division in the third line near Acheville and Arleux (020.12). The 4th Division
+      holds Fampoux north of the Scarpe, and south of it VI Corps and the 37th Division stand before the German
+      third line (020.13). The relief divisions from Douai are reaching the field (020.19). Before Bullecourt the
+      4th Australian Division's 12th Brigade (left) and 4th Brigade (right) face the re-entrant of the Hindenburg
+      Line between Bullecourt and Quéant, held by the 27th (Württemberg) Division (020.22).
+    moves:
+      - { unit: can-1, does: "takes the Brown Line on 10 April", basis: sourced, claim: "020.16" }
+      - { unit: can-2, does: "takes Thélus and the Brown Line on 10 April", basis: sourced, claim: "020.16" }
+      - { unit: res-79, does: "pulls back off the ridge from Hill 145 on 10 April", basis: reconstruction, why: "020.16 has the Germans pull back off the ridge from Hill 145 without naming the division; the 79th Reserve Division held the centre with Hill 145 (Battle_of_Vimy_Ridge.wiki, Belligerents, after Hopkins)" }
+      - { unit: can-4, does: "takes the crest of Hill 145 as the Germans leave it", basis: reconstruction, why: "020.16 gives the German withdrawal from Hill 145 and the Pimple as the only objective left; the 4th Division held the sector of Hill 145 (020.3)" }
+      - { unit: gd-4, does: "reinforces and then relieves the 16th Bavarian Division on the Pimple on 11 April", basis: sourced, claim: "020.16" }
+      - { unit: can-4, does: "its 10th Brigade takes the Pimple on 12 April", basis: sourced, claim: "020.16" }
+      - { unit: gd-4, does: "gives up the last German positions on Vimy Ridge on 13 April (Bean)", basis: sourced, claim: "020.17" }
+      - { unit: relief-douai, does: "closes the gaps in the German line from 10 April", basis: sourced, claim: "020.19" }
+      - { unit: vi-corps, does: "takes the remaining objectives south of the Scarpe, Feuchy among them, by the evening of 10 April", basis: reconstruction, why: "020.13 gives Feuchy taken without naming the division; the passage of 020.4 sends the 12th Division on towards Feuchy after Observation Ridge" }
+      - { unit: div-37, does: "pushes on to Monchy-le-Preux, with heavy losses near the village", basis: reconstruction, why: "020.18 gives the advance on Monchy without naming divisions; the 37th stood before the third line south of the Scarpe at the end of 9 April (020.13)" }
+      - { unit: tanks-bullecourt, does: "move off at 4.30 a.m. on 11 April; four of eleven reach the start in time and all fail", basis: sourced, claim: "020.22" }
+      - { unit: aus-4-bde, does: "advances at 4.45 a.m. with no creeping barrage and breaks into the Hindenburg Line in the re-entrant", basis: sourced, claim: "020.22" }
+      - { unit: aus-12-bde, does: "breaks into the Hindenburg Line on the left, towards Bullecourt", basis: sourced, claim: "020.22" }
+      - { unit: wurt-27, does: "counter-attacks and drives the Australians out by about noon on 11 April", basis: sourced, claim: "020.22" }
+      - { unit: third-army-south, does: "takes Héninel, Wancourt and 2,000 yards of the Hindenburg Line south of the Cojeul on 12 April", basis: sourced, claim: "020.25" }
+      - { unit: vi-corps, does: "attacks with the whole Third Army on 14 April and is thrown back", basis: sourced, claim: "020.25" }
+    decides: >-
+      Vimy Ridge is British by 13 April (020.16, 020.17), but the German reserves have closed the gap east of
+      Arras (020.19), Lossberg reorders the 6th Army's defence from 11 April (020.20), the Australians are thrown
+      out of the Hindenburg Line at Bullecourt (020.22), and the attack of 14 April fails; the order to go on is
+      cancelled on 15 April, the eve of Nivelle's attack (020.25).
+card:
+  site: east of Arras, from Vimy Ridge to Bullecourt
+  sides:
+    - { name: British, family: british, commanders: ["Douglas Haig", "Edmund Allenby", "Henry Horne", "Hubert Gough"], strength: "Bean: 14 divisions attacking on 9 April on about 14½ miles, with 48 tanks; DHM: 33 divisions with 60 tanks gathered at Arras", casualties: "More than 150,000 (NAM; Fasse after Falls: about 150,000 in April and May); the Adjutant-General's returns endorsed by Falls: 158,660, of them 11,004 Canadians at Vimy" }
+    - { name: German 6th Army, family: german, commanders: ["Ludwig von Falkenhausen", "Otto von Below"], casualties: "Differ: 85,000 (Foerster, the German official history), 100,000 (NAM), 120,000 (Nicholls), 130,000 (Keegan); Falls: probably about equal to the British" }
+  outcome: "No breakthrough: the Canadians take Vimy Ridge and the British advance several kilometres east of Arras; the battle ends officially on 16 May"

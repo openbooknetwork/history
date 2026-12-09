@@ -1,12 +1,16 @@
 - id: plumers-steps
   title: "Plumer's Steps"
-  date: "Early September 1917"
+  date: "1 – 19 September 1917"
   when: 1917-09-01
   tells: >-
-    After the August attacks the fighting at Ypres pauses for three weeks. The ground dries, and the guns, roads
-    and supplies are brought forward. Plumer plans short steps, each stopping where the guns can still cover the
-    infantry and break the counter-attacks. Some German commanders think the battle is over.
-  markers: [ypres-steps, gheluvelt-plateau-steps, menin-road, polygon-wood, zonnebeke, broodseinde, poelcappelle, passchendaele-steps]
+    After the August attacks the fighting at Ypres pauses for about three weeks. The weather is fine and the
+    ground dries, and more heavy guns, new tracks, roads and light railways are brought up opposite the Gheluvelt
+    plateau. Plumer's Second Army now makes the main attack, with Gough's Fifth Army on its left. Plumer plans to
+    take the plateau in four short steps about six days apart, each stopping where the guns can still cover the
+    infantry and break the counter-attacks. On 12 September Crown Prince Rupprecht notes that the Flanders battle
+    seems to have ended.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.36"]
+  markers: [ypres-steps, gheluvelt-plateau-steps, menin-road, polygon-wood, broodseinde, passchendaele-steps]
   battles:
     - { id: plumers-steps-1917, phases: true }
 - id: plumers-steps-menin-road

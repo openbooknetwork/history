@@ -1,0 +1,72 @@
+# map.yaml of 010: the cartographer and the map auditor read it. By page id.
+# Each page draws five zones, one of each of german, french, belgian, british and neutral, as notes of
+# map-design.yaml say. No page has a route: no claim gives the stations of an army's march in the retreat, and
+# the move of the front shows by the change of the german and french zones from page to page.
+# A marker id that pages of different `when` share (arras, bapaume, noyon, saint-quentin) has a label and no note:
+# its `what` says where it is and is not a note.
+the-plans-for-1917:
+  bbox: [1.9, 48.95, 4.0, 50.55]
+  zones: [german-feb-1917, french-feb-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    chantilly: { name: Chantilly, what: "Allies agree to attack again in 1917, 15–16 Nov 1916. About 49.19 N 2.47 E", basis: sourced }
+    arras: { name: Arras, what: "The new line begins just south-east of here. About 50.29 N 2.78 E; the line's end is at Neuville-Vitasse", basis: sourced }
+    bapaume: { name: Bapaume, what: "label only, no note: shared with alberich-and-the-ancre. The town, about 50.10 N 2.85 E, behind the German front on the Somme battlefield", basis: sourced }
+    noyon: { name: Noyon, what: "label only, no note: shared with the-retreat-to-the-siegfried-position. The town at the tip of the salient, about 49.58 N 3.00 E", basis: sourced }
+    saint-quentin: { name: Saint-Quentin, what: "label only, no note: shared with the-retreat-to-the-siegfried-position. The town on the new line, about 49.85 N 3.29 E", basis: sourced }
+    soissons: { name: Soissons, what: "The new line runs towards the Aisne here. About 49.38 N 3.32 E", basis: sourced }
+  unmarked:
+    Neuville-Vitasse: "the northern end of the new line in the Hindenburg Line article, a few kilometres from the Arras marker."
+    Laon: "named by the Hindenburg Line article on the course of the line; the page needs only its two ends and Saint-Quentin."
+    Cerny: "the end of the line on the Chemin des Dames in the Hindenburg Line article, taken up only in April; the text need not name it."
+
+alberich-and-the-ancre:
+  bbox: [2.3, 49.45, 3.5, 50.3]
+  zones: [german-ancre-1917, french-ancre-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    serre: { name: Serre, what: "Found abandoned, 24 Feb 1917. Serre-lès-Puisieux, about 50.10 N 2.66 E", basis: sourced }
+    miraumont: { name: Miraumont, what: "Given up on the Ancre, 22–24 Feb 1917. About 50.09 N 2.73 E", basis: sourced }
+    warlencourt: { name: Warlencourt, what: "Given up on the Ancre, 22–24 Feb 1917. Warlencourt-Eaucourt, about 50.08 N 2.79 E", basis: sourced }
+    loupart-wood: { name: Loupart Wood, what: "Germans slip away from it, 11 March 1917. Bois Loupart near Grévillers, about 50.09 N 2.79 E", basis: sourced, rank: 1 }
+    bapaume: { name: Bapaume, what: "label only, no note: shared with the-plans-for-1917. About 50.10 N 2.85 E", basis: sourced }
+    ham: { name: Ham, what: "Left standing by Alberich, March 1917. About 49.75 N 3.07 E", basis: sourced }
+    noyon-spared: { name: Noyon, what: "Left standing by Alberich, March 1917. About 49.58 N 3.00 E", basis: sourced }
+  unmarked:
+    Nesle: "left standing with Ham and Noyon (010.19); two of the three towns are marked, and Nesle is marked on the next page."
+    Essarts: "one end of the R.I line, which the german-ancre-1917 zone draws."
+    Le Transloy: "the other end of the R.I line, which the zone draws."
+    Achiet-le-Petit: "named only to place Loupart Wood."
+    Bapaume salient villages: "no other village of the withdrawals is marked: the zone shows the ground given up."
+
+the-retreat-to-the-siegfried-position:
+  bbox: [2.4, 49.25, 3.7, 50.35]
+  zones: [german-march-1917, french-march-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    bapaume-entered: { name: Bapaume, what: "Australians enter the burning town, 17 March 1917. About 50.10 N 2.85 E", basis: sourced, rank: 1 }
+    peronne: { name: Péronne, what: "British troops reach it, 17–18 March 1917. About 49.93 N 2.93 E", basis: sourced }
+    lassigny: { name: Lassigny, what: "French troops enter it, March 1917. About 49.59 N 2.85 E", basis: sourced }
+    nesle: { name: Nesle, what: "British and French patrols meet, by 18 March 1917. About 49.76 N 2.91 E", basis: sourced }
+    noyon: { name: Noyon, what: "label only, no note: shared with the-plans-for-1917. About 49.58 N 3.00 E", basis: sourced }
+    crouy: { name: Crouy, what: "French find the German trenches empty, 17 March 1917. About 49.40 N 3.36 E, north-east of Soissons", basis: sourced }
+    saint-quentin: { name: Saint-Quentin, what: "label only, no note: shared with the-plans-for-1917. About 49.85 N 3.29 E", basis: sourced }
+  unmarked:
+    Roye: "where the French had meant to attack on 17 March; a clause of the text."
+    Soissons: "the Germans draw back only a little near it; Crouy is marked for that."
+    the Somme: "the river the British cross at Péronne; the base map shows it."
+
+on-the-eve-of-arras:
+  bbox: [2.5, 49.7, 3.5, 50.4]
+  zones: [german-siegfried-1917, french-siegfried-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    saint-quentin-april: { name: Saint-Quentin, what: "French Third Army attacks west of it, 1–4 April 1917. About 49.85 N 3.29 E", basis: sourced }
+    savy: { name: Savy, what: "British take it house by house, early April 1917. About 49.83 N 3.18 E", basis: sourced }
+    epehy: { name: Épehy, what: "British take it, 28 March – 1 April 1917. About 50.00 N 3.13 E", basis: sourced }
+    croisilles: { name: Croisilles, what: "British take it, 2 April 1917. About 50.20 N 2.88 E", basis: sourced }
+    bullecourt: { name: Bullecourt, what: "Village of the new line, shelled from 20 March 1917. About 50.19 N 2.93 E", basis: sourced, rank: 1 }
+    arras-guns: { name: Arras, what: "British bombardment opens, 4 April 1917. About 50.29 N 2.78 E", basis: sourced }
+  unmarked:
+    Noreuil: "taken with Ecoust and Croisilles on 2 April; Croisilles marks the three."
+    Ecoust: "taken with Noreuil and Croisilles on 2 April; Croisilles marks the three."
+    Vimy Ridge: "its bombardment from 20 March is a clause; the ridge is 020's."
+    Laffaux: "the French reach its outskirts on 1 April (010.36), south of the frame; a clause of the text."
+    Vauxaillon: "named with Laffaux, south of the frame."
+    Washington: "the declaration of war is told, not mapped."

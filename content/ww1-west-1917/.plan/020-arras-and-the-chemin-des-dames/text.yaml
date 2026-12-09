@@ -1,0 +1,201 @@
+# text.yaml of 020: the writer, the fact checker, the reviewer and the image finder read it.
+# Bean is C. E. W. Bean, The A.I.F. in France: 1917 (Official History of Australia in the War of 1914-1918,
+# vol. IV, 1933). His chapters are separate files:
+#   ch. VIII  .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069498-document-5518995.txt
+#   ch. XI    .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069501-document-5518998.txt
+#   ch. XII   .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069502-document-5518999.txt
+#   ch. XIV   .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069504-document-5519001.txt
+#   front matter, "Chronology for 1917"
+#             .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069644-document-5519136.txt
+# Fasse is Alexander Fasse's thesis on tanks and the defence against them (Humboldt University, 2007), in German:
+#   .references/edoc.hu-berlin.de-bitstreams-ad178382-a955-471a-beb4-a39d9d41222f-download.txt
+# The DHM page is in German. A figure is given with its author, and a figure no source gives is left out.
+section:
+  years: "9 April – 17 May 1917"
+  opens: >-
+    The Germans stand on the Siegfried position, which the Allies call the Hindenburg Line, since the March
+    retreat, and the British and French have closed up to it and taken its outpost villages. The reader has been
+    told Nivelle's plan for 1917, that the British guns opened at Arras on 4 April, and that the United States
+    declared war on 6 April. Nivelle commands the French armies; Haig the British; the German 6th Army holds Arras
+    and Vimy, the 7th the Aisne.
+  introduces: [Henry Horne, Edmund Allenby, Hubert Gough, Julian Byng, Ludwig von Falkenhausen, Fritz von Lossberg,
+    Otto von Below, Joseph Alfred Micheler, Olivier Mazel, Charles Mangin, Denis Duchêne, Max von Boehn,
+    Philippe Pétain, Ferdinand Foch, Paul Painlevé, Vimy Ridge, the Scarpe, Douai, Monchy-le-Preux,
+    the Chemin des Dames, the Ailette, Craonne, Berry-au-Bac, Reims, the Moronvilliers hills, Gavrelle, Roeux,
+    Guémappe, Arleux, Fresnoy, the Californie plateau, Laffaux Mill]
+  hands_on: >-
+    The British hold Vimy Ridge and a few kilometres of ground east of Arras, and a foothold in the Hindenburg Line
+    at Bullecourt; the French hold the slopes of the Chemin des Dames from Laffaux Mill to Craonne and some of the
+    hills east of Reims, while the Germans keep the middle of the ridge and the Ailette valley. Pétain commands the
+    French armies, Foch is chief of the general staff, and both governments have given up the breakthrough for
+    attacks with limited aims. Left unsettled: the French losses, and the French army's will to attack again, which
+    the next section takes up with the first refusals of May.
+  left_out:
+    - event: "the opening of the French offensive on 6 April and a bombardment of nine days, as the DHM gives them (020.26)"
+      why: "Bean and the Wikipedia articles give 16 April; the DHM's date stands alone and is not told."
+    - event: "the quarrying of the ridge for stone over the centuries (020.28)"
+      why: "the sentence in the lead of Second_Battle_of_the_Aisne.wiki has no footnote; the page tells the tunnels and caves, which Wynne gives."
+pages:
+  arras:
+    account: >-
+      Why the British attack at Arras: by the Allies' plan, a diversion a week before the French attack on the
+      Aisne, to draw German reserves away from Nivelle's front (020.1). Haig's three armies, north to south: the
+      First under Horne, with Byng's Canadian Corps of four divisions in line and one in reserve before Vimy Ridge,
+      the 4th Canadian Division facing Hill 145 and the Pimple (020.2, 020.3); the Third under Allenby, whose plan
+      it is, astride the Scarpe east of Arras, with the 9th (Scottish) Division north of the river and the 12th and
+      15th south of it before Observation Ridge (020.4); the Fifth under Gough before Bullecourt and Quéant, whose
+      attack is put off because the wire of the Hindenburg Line is not cut (020.5). The First and Third Armies are
+      to open on Easter Monday, 9 April. The guns: the bombardment of Vimy Ridge since 20 March, of the rest of the
+      front since 4 April (the reader knows that day from the page before), with counter-battery work that silenced
+      most German guns (020.10). The figures of the attack, each with its author: Bean, 14 divisions on about 14½
+      miles; the DHM, 33 divisions and 60 tanks gathered, on 25 km (020.8); the tanks, Bean 48, the DHM 60, Falls
+      40 on the Third Army's front (020.9). The German side: the 6th Army under Falkenhausen, its relief divisions
+      behind Douai, and the two accounts of how it stood, rigid front-line defence (Falls) or the new doctrine of
+      reserves held back (Bean) (020.6). The page stops at the hour of the attack: the snow, the advance and the
+      reason the defence broke (020.7) are the phase pages'. The map shows the line of 8 April, as the map design
+      draws it; no line of the map is drawn from this page's claims, and the point of the Scarpe marker is the
+      plan's choice.
+    files:
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069498-document-5518995.txt, read: "Bean ch. VIII: the plan of Arras and of the Fifth Army, the wire, Easter Monday" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069501-document-5518998.txt, read: "Bean ch. XI, opening: the diversion and the German Sixth Army's dispositions" }
+      - { file: .wikipedia/Battle_of_Arras_(1917).wiki, read: "Background (Strategy; Tactics: German army, German 6th Army); Prelude (British preparations, Artillery, Tanks)" }
+      - { file: .wikipedia/Battle_of_Vimy_Ridge.wiki, read: "Prelude (Strategy); Battle (Belligerents)" }
+      - { file: .references/nam.ac.uk-explore-1917-year-stalemate.txt, read: "Arras" }
+      - { file: .references/dhm.de-lemo-kapitel-erster-weltkrieg-kriegsverlauf-fruehjahrsoffensiven-1917.txt }
+    passages: ["Bean, vol. IV, ch. VIII", "Bean, vol. IV, ch. XI, the opening pages to 9 April"]
+    disputes:
+      - { claim: "020.6", how: "the body gives both accounts of how the 6th Army stood, Falls's and Bean's, each named" }
+      - { claim: "020.8", how: "the counts of divisions and of the front are given each with its author, Bean and the DHM" }
+      - { claim: "020.9", how: "the three counts of tanks are given each with its author, or as \"some 40 to 60\"" }
+    sources:
+      - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. VIII and XI."
+      - "National Army Museum, \"1917: Year of stalemate\"."
+      - "Deutsches Historisches Museum, LeMO, \"Frühjahrsoffensiven der Entente 1917\"."
+      - "Wikipedia, \"Battle of Arras (1917)\" and \"Battle of Vimy Ridge\"."
+    images:
+      - { name: allenby-1917, shows: "a photograph of General Edmund Allenby, commander of the British Third Army, around 1917" }
+      - { name: tank-arras-1917, shows: "a British tank of the type used at Arras, April 1917" }
+
+  the-chemin-des-dames:
+    account: >-
+      What Nivelle promised: a massive bombardment and a breakthrough within 48 hours (020.26). The ground: from
+      Brimont the land rises west to Craonne, and a plateau about 180 m high runs west to Fort Malmaison; the Ailette
+      valley lies behind it, out of French sight; the French hold a bridgehead about 20 km wide on the north bank of
+      the Aisne, below the ridge, from Berry-au-Bac to Fort Condé (020.27). Under the ridge, tunnels and caves that
+      will shelter the Germans from the French guns (020.28, Wynne through Wikipedia; not the quarrying of
+      centuries). The French: Micheler's Reserve Army Group, the Fifth Army (Mazel) and the Sixth (Mangin) to
+      attack, the Tenth (Duchêne) behind them to pass through the gap, and from Pétain's Centre Army Group the Fourth
+      Army east of Reims (020.29); the strength, each with its author: Clayton, 49 infantry and 5 cavalry divisions
+      and 5,300 guns on the Aisne; Doughty, about 1.2 million men and 7,000 guns between Reims and Roye (020.30).
+      The Germans: they learnt of a great French attack about 15 March, captured orders, and on 13 April found the
+      Fifth Army's order for Brimont on a dead despatch rider; Boehn's 7th Army was reinforced with troops and guns,
+      among them divisions the March retreat had freed; Fritz von Below's 1st Army staff took over part of the front,
+      all of it under the Crown Prince's army group; their defence in depth rests on a reserve of 40 divisions won
+      partly by shortening the front (020.31). The page stops before the attack of 16 April; how it went is the phase
+      pages'. The map shows the line of 14 April, as the map design draws it; the bridgehead is its edge.
+    files:
+      - { file: .wikipedia/Nivelle_offensive.wiki, read: "Background; Prelude (Franco-British preparations, German preparations)" }
+      - { file: .wikipedia/Second_Battle_of_the_Aisne.wiki, read: "Background; Prelude (German defensive preparations)" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069501-document-5518998.txt, read: "Bean ch. XI: the German knowledge of the French plan and the reinforcement of the Seventh Army" }
+      - { file: .references/dhm.de-lemo-kapitel-erster-weltkrieg-kriegsverlauf-fruehjahrsoffensiven-1917.txt }
+    passages: ["Bean, vol. IV, ch. XI, on the German preparations against Nivelle"]
+    disputes:
+      - { claim: "020.26", how: "the page gives 16 April; the DHM's 6 April and nine-day bombardment are not told" }
+      - { claim: "020.28", how: "the tunnels and caves are told; the quarrying of centuries, unfootnoted, is left out" }
+      - { claim: "020.30", how: "both counts of strength are given with their authors, Clayton for the Aisne and Doughty for the whole offensive" }
+    sources:
+      - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. XI."
+      - "Deutsches Historisches Museum, LeMO, \"Frühjahrsoffensiven der Entente 1917\"."
+      - "Wikipedia, \"Nivelle offensive\" and \"Second Battle of the Aisne\"."
+    images:
+      - { name: chemin-des-dames-caves, shows: "one of the quarry caves under the Chemin des Dames, such as the Caverne du Dragon", "on": marker chemin-des-dames }
+      - { name: nivelle-1917, shows: "a photograph of General Robert Nivelle, French commander-in-chief, 1917" }
+
+  arras-goes-on:
+    account: >-
+      Why Arras goes on after mid-April: Haig keeps attacking to wear down the German reserves and help the French,
+      with few fresh troops for Allenby (020.44). On 23 April, the day Otto von Below takes over the 6th Army from
+      Falkenhausen (020.21, Bean's date), nine divisions attack on nine miles from Croisilles to Gavrelle astride the
+      Scarpe: the First Army takes Gavrelle, the Third Guémappe, Roeux is fought for without result, and German
+      counter-attacks with fresh troops take back much (020.45); Bean gives about 2,250 prisoners for 16,000 British
+      casualties (020.46). On 28 April, at Arleux, seven divisions of the First and Third Armies attack near their
+      junction: the Canadians take Arleux with ease, the British hold Gavrelle with the 63rd (Royal Naval) Division
+      against stiffer resistance, Roeux is taken and lost again (Bean), and the attacks of 29 April gain nothing; the
+      flank of the Canadians on Vimy Ridge is secured for little ground and heavy losses (020.47, 020.48). On 3 May,
+      the day before the French attack again, fourteen divisions attack at 3.45 a.m. on sixteen miles from Vimy to
+      near Quéant; by the next morning only the Canadians at Fresnoy, the 6th Australian Brigade at Bullecourt and one
+      small gain south of the Scarpe hold their ground, and the attack is called off (020.49). At Bullecourt the 2nd
+      Australian Division holds a foothold in the Hindenburg Line between Bullecourt and Riencourt against the 27th
+      (Württemberg) Division, the 62nd Division's attacks on the village fail, and the 7th Division takes it later;
+      the fighting there ends on 17 May with few of its objectives taken and Hendecourt never reached (020.50,
+      020.51). The cost of Arras: the British losses pass 150,000, 158,660 by the returns Falls endorsed, with 11,004
+      Canadians at Vimy (020.52); the German losses differ: the NAM 100,000, Foerster and Fasse 85,000, Nicholls
+      120,000, Keegan 130,000, and Falls held them about equal to the British (020.53). The map shows the line of
+      late May, as the map design draws it: Fresnoy is left German, since no source read says how long it was held.
+    files:
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069501-document-5518998.txt, read: "Bean ch. XI: Arras after 15 April, 23 and 28 April, the plan of 3 May" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069502-document-5518999.txt, read: "Bean ch. XII, The Second Battle of Bullecourt" }
+      - { file: .wikipedia/Battle_of_Arras_(1917).wiki, read: "Second phase (Second Battle of the Scarpe, Battle of Arleux, Third Battle of the Scarpe); Battle of Bullecourt; Aftermath (Casualties)" }
+      - { file: .references/nam.ac.uk-explore-1917-year-stalemate.txt, read: "Arras: Attack slows, Heavy losses" }
+      - { file: .references/edoc.hu-berlin.de-bitstreams-ad178382-a955-471a-beb4-a39d9d41222f-download.txt, read: "5.6, note 663 on the losses at Arras" }
+    passages: ["Bean, vol. IV, ch. XI, from 23 April to 3 May", "Bean, vol. IV, ch. XII"]
+    disputes:
+      - { claim: "020.21", how: "23 April is Bean's date for Below; the body names it as his" }
+      - { claim: "020.48", how: "that Roeux was taken and lost on 28 April is Bean's alone; the body says so or gives Roeux as fought for" }
+      - { claim: "020.52", how: "the body says more than 150,000, and may give the 158,660 of the returns Falls endorsed with his name" }
+      - { claim: "020.53", how: "the German losses are given as figures that differ, each with its author, and no single one as fact" }
+    sources:
+      - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. XI and XII."
+      - "National Army Museum, \"1917: Year of stalemate\"."
+      - "Alexander Fasse, Im Zeichen des „Tankdrachen“, doctoral thesis, Humboldt-Universität zu Berlin (2007), ch. 5.6."
+      - "Wikipedia, \"Battle of Arras (1917)\"."
+    images:
+      - { name: bullecourt-1917, shows: "the ruins of Bullecourt or the wire of the Hindenburg Line before it, spring 1917", "on": marker bullecourt-may }
+
+  nivelle-falls:
+    account: >-
+      How the French command changes and the offensive ends. At the end of April Pétain is called to Paris as chief
+      of the general staff, a step towards Nivelle's removal: Bean gives 28 April, Wikipedia 29 April (020.59). At
+      the conference of 4 May in Paris the British urge the French government to keep attacking, and both governments
+      agree that attempts to break through at once are out of the question and that blows with limited aims are to be
+      prepared, the method Pétain favoured (020.63). Pétain objects to the attack on Brimont in Nivelle's orders for 4
+      May, and the government has it put off; it never takes place (020.55). On 4 and 5 May two regiments take Craonne
+      and the edge of the Californie plateau but cannot cross the Ailette; the Tenth Army takes Vauclair, and the I
+      Colonial Corps of the Sixth Army takes the ruins of Laffaux Mill and Moisy Farm on 5 May and holds them (020.54).
+      The day the offensive stops differs: 9 May (Strachan, Terraine, Jukes), 8 May, 20 May with the last operations
+      in Champagne (The Times history), the end of May (DHM) (020.56). Its losses, each with its author: Painlevé's
+      corrected figures, through Bean, about 122,000 (33,000 to 34,000 killed, about 85,000 wounded, 4,000 prisoners),
+      Bean calling the rumoured figure twice the true one; Pierrefeu 118,000 and Doughty 134,000 for 16 to 25 April;
+      Wynne 117,000; Nicholson about 187,000 for the whole offensive; the German official history claimed 250,000 to
+      300,000 (020.57). The German losses: about 163,000 to the end of June in the German official history, with no
+      detailed count published (020.58). In mid-May Pétain takes Nivelle's place, 15 May in Bean and Jukes, 16 May in
+      Doughty, with Foch as chief of the general staff; they give up the decisive battle for recovery and defence
+      (020.60, 020.61). The Battle of Arras ends officially on 16 May with no breakthrough (020.62). The mutinies are
+      the next section's: this page names none of them. The map shows the line of late May, as the map design draws
+      it.
+    files:
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069504-document-5519001.txt, read: "Bean ch. XIV, opening: Pétain's appointment and the conference of 4 May" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069501-document-5518998.txt, read: "Bean ch. XI: the failure of the offensive and Painlevé's figures of the French losses" }
+      - { file: .wikipedia/Nivelle_offensive.wiki, read: "Battle (Chemin des Dames); Aftermath (Analysis, Casualties)" }
+      - { file: .wikipedia/Second_Battle_of_the_Aisne.wiki, read: "Aftermath (Casualties, Subsequent operations)" }
+      - { file: .wikipedia/Robert_Nivelle.wiki, read: "Nivelle Offensive; Dismissal" }
+      - { file: .references/edoc.hu-berlin.de-bitstreams-ad178382-a955-471a-beb4-a39d9d41222f-download.txt, read: "6.5, notes 904 and 992 on the losses on the Aisne" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069644-document-5519136.txt, read: "Chronology for 1917, May" }
+      - { file: .references/nam.ac.uk-explore-1917-year-stalemate.txt, read: "Arras: Heavy losses" }
+      - { file: .references/dhm.de-lemo-kapitel-erster-weltkrieg-kriegsverlauf-fruehjahrsoffensiven-1917.txt }
+    passages: ["Bean, vol. IV, ch. XIV, the opening pages", "Bean, vol. IV, ch. XI, on the French losses"]
+    disputes:
+      - { claim: "020.56", how: "the body says the offensive stopped in May and gives the days the sources give, with their authors" }
+      - { claim: "020.57", how: "the French losses are figures that differ, each with its author; no single one is told as fact" }
+      - { claim: "020.58", how: "about 163,000, named as the German official history's, with no detailed count published" }
+      - { claim: "020.59", how: "\"at the end of April\", or 28 April (Bean) and 29 April (Wikipedia)" }
+      - { claim: "020.60", how: "\"in mid-May\", or 15 May (Bean, Jukes) and 16 May (Doughty)" }
+    sources:
+      - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. XI and XIV, and the Chronology for 1917."
+      - "Alexander Fasse, Im Zeichen des „Tankdrachen“, doctoral thesis, Humboldt-Universität zu Berlin (2007), ch. 6.5."
+      - "National Army Museum, \"1917: Year of stalemate\"."
+      - "Deutsches Historisches Museum, LeMO, \"Frühjahrsoffensiven der Entente 1917\"."
+      - "Wikipedia, \"Nivelle offensive\", \"Second Battle of the Aisne\" and \"Robert Nivelle\"."
+    images:
+      - { name: petain-1917, shows: "a photograph of General Philippe Pétain, 1917" }
+      - { name: craonne-ruins-1917, shows: "the ruins of Craonne or the slope of the Californie plateau, 1917", "on": marker craonne-may }

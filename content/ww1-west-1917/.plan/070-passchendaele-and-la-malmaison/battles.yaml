@@ -1,0 +1,24 @@
+# battles.yaml of section 070: the battle agents and the fact checker read it.
+# La Malmaison has a card alone, written from this entry to content/ww1-west-1917/shared/battles/la-malmaison-1917/.
+# Passchendaele has phase pages: its battle coordinator writes battles/passchendaele-1917.yaml and its card.
+- id: la-malmaison-1917
+  page: la-malmaison-and-the-americans
+  phases: false
+  name: Battle of La Malmaison
+  date: "23–26 October 1917"
+  site: Fort de la Malmaison, on the Chemin des Dames
+  sides:
+    - name: France
+      family: french
+      commanders: [Paul Maistre]
+      strength: "Sixth Army: seven attacking divisions (Fasse); Foerster: about 1,790 guns in the main bombardment; Fasse: 67 tanks engaged"
+      casualties: "Doughty: 2,241 killed, 8,162 wounded, 1,460 missing; Philpott and Fasse: about 14,000"
+    - name: German Empire
+      family: german
+      commanders: [Max von Boehn]
+      strength: "Seventh Army"
+      casualties: "Reichsarchiv: 18,000, of them 10,000 missing; Fasse: about 28,000; Philpott: 38,000 killed or missing and 12,000 prisoners"
+  outcome: "French victory: the fort, Allemant, Vaudesson, Chavignon and Pinon taken, with about 11,000 prisoners and about 200 guns; on the night of 1/2 November the Germans leave the Chemin des Dames for the north bank of the Ailette"
+- id: passchendaele-1917
+  page: the-canadians-at-passchendaele
+  phases: true

@@ -2,8 +2,7 @@
 //   node content/ww1-road-to-war/.plans/pages030.mjs
 // Each page file it writes opens with a comment naming this script: change a page here and run it again, never by
 // hand. The plan is content/ww1-road-to-war/.plan/030-the-crises/{pages,map}.yaml. The section has no routes: the
-// plan gives none. The zones are the map keeper's; each page lists those map.yaml gives it, and the map auditor added
-// the zones a screen shows bare that the pages around it colour (plan_check), which map.yaml lacks. The markers stand in each
+// plan gives none. The zones are the map keeper's; each page lists those map.yaml gives it. The markers stand in each
 // page's own markers.yaml, at the coordinates of their plan, in the plan's order; each id is this section's alone.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -27,7 +26,7 @@ const pages = [
   { dir: '010-bosnia-annexed', id: 'bosnia-annexed',
     zones: ['austria-hungary-1867', 'bosnia-occupied-1878', 'ottoman-1881', 'serbia-1878', 'montenegro-1878',
       'bulgaria-1885', 'romania-1878', 'greece-1881', 'italy-1871', 'germany-1871', 'alsace-lorraine-1871',
-      'france-1881', 'russia-1878', 'other-states-1871'],
+      'france-1881', 'russia-1878'],
     markers: {
       'constantinople-1908': { lnglat: P.istanbul, icon: 'landmark', color: 'ottoman', label: 'Istanbul',
         note: 'The Porte is told of the annexation, 6 October 1908' },
@@ -43,7 +42,7 @@ const pages = [
   { dir: '020-russia-gives-way', id: 'russia-gives-way',
     zones: ['austria-hungary-1908', 'ottoman-1881', 'serbia-1878', 'montenegro-1878', 'bulgaria-1885', 'romania-1878',
       'greece-1881', 'italy-1871', 'germany-1871', 'alsace-lorraine-1871', 'france-1881', 'russia-1878',
-      'other-states-1871', 'britain-1878', 'belgium-1839', 'netherlands-1839'],
+      'other-states-1871'],
     markers: {
       'belgrade-1909': { lnglat: P.belgrade, icon: 'landmark', color: 'serbia', label: 'Belgrade',
         note: 'Serbia calls for war and prepares to mobilise, October 1908' },
@@ -71,7 +70,7 @@ const pages = [
     zones: ['germany-1871', 'alsace-lorraine-1871', 'france-1881', 'morocco-1905', 'britain-1878',
       'austria-hungary-1908', 'italy-1871', 'ottoman-1881', 'other-states-1871', 'belgium-1839', 'netherlands-1839',
       'luxembourg-1867', 'serbia-1878', 'montenegro-1878', 'greece-1881', 'bulgaria-1885', 'romania-1878',
-      'russia-1878', 'egypt-1882'],
+      'russia-1878'],
     markers: {
       // the city is Moroccan; the colour is of the French column that holds it from this page on
       'fez-1911': { lnglat: P.fez, icon: 'flag', color: 'france', label: 'Fez',
@@ -88,7 +87,7 @@ const pages = [
   { dir: '050-italy-in-libya', id: 'italy-in-libya',
     zones: ['italy-1911', 'ottoman-1911', 'egypt-1882', 'france-1881', 'austria-hungary-1908', 'germany-1871',
       'alsace-lorraine-1871', 'other-states-1871', 'britain-1878', 'greece-1881', 'serbia-1878', 'montenegro-1878',
-      'bulgaria-1885', 'romania-1878', 'russia-1878', 'belgium-1839', 'netherlands-1839'],
+      'bulgaria-1885', 'romania-1878'],
     markers: {
       'tripoli': { lnglat: P.tripoli, icon: 'anchor', color: 'italy', label: 'Tripoli', image: 'tripoli-1911',
         note: 'Italian ships shell it and sailors land, 3 October 1911' },

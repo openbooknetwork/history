@@ -38,6 +38,8 @@ const SHARED = {
 
 const pages = [
   { dir: '010-liman-von-sanders', id: 'liman-von-sanders',
+    // south edge lowered from map.yaml's 38.5: on a laptop the Istanbul note ran under the credit box (audit, review 1)
+    bbox: [11, 37, 32, 60.5],
     markers: {
       'constantinople-early-1914': { lnglat: P.constantinople, icon: 'landmark', color: 'ottoman', label: 'Istanbul',
         image: 'liman-von-sanders-portrait', note: 'Liman arrives to command the First Army Corps, 14 Dec 1913',
@@ -58,7 +60,7 @@ const pages = [
   { dir: '030-the-plans-for-war', id: 'the-plans-for-war',
     markers: {
       'liege': { lnglat: P.liege, icon: 'castle', color: 'belgium', label: 'Liège',
-        note: 'German plan: take its forts by surprise on the 5th day', rank: 2 },
+        note: 'German plan: take it by surprise, 5th day of mobilisation', rank: 2 },
       // Metz was German from 1871: the marker takes the family of the state that holds it
       'metz-early-1914': { lnglat: P.metz, icon: 'map-pin', color: 'germany', label: 'Metz',
         image: 'plan-xvii-map', note: 'Plan XVII: attack either side of Metz–Thionville, 1914' },
@@ -68,6 +70,8 @@ const pages = [
       'belgrade-early-1914': 'shared',
     } },
   { dir: '040-spring-1914', id: 'spring-1914',
+    // west edge moved from map.yaml's -3: on a laptop London stood under the legend (audit, review 1)
+    bbox: [-9, 43, 32, 61],
     markers: {
       'london': { lnglat: P.london, icon: 'landmark', color: 'britain', label: 'London',
         note: 'Naval talks with Russia; Grey denies them, spring 1914' },
@@ -107,7 +111,7 @@ for (const p of pages) {
   fs.mkdirSync(dir, { recursive: true });
   const when = plan.when instanceof Date ? plan.when.toISOString().slice(0, 7) : plan.when;
   let y = HEAD + `title: ${q(plan.title)}\ndate: ${q(plan.date)}\nwhen: ${when}\n` +
-    `bbox: [${m.bbox.join(', ')}]\nzones: ${list(m.zones)}\nroutes: []\nmarkers: ${list(order)}\n`;
+    `bbox: [${(p.bbox ?? m.bbox).join(', ')}]\nzones: ${list(m.zones)}\nroutes: []\nmarkers: ${list(order)}\n`;
   // A reviewer may fill the sources in page.yaml: a rerun keeps the lines already there.
   const file = path.join(dir, 'page.yaml');
   const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';

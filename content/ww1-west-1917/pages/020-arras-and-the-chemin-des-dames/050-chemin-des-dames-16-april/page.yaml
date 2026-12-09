@@ -1,0 +1,46 @@
+# Written by content/ww1-west-1917/.plans/chemin-des-dames-1917.mjs. Change it there and run it again.
+title: "The Chemin des Dames: 16 April"
+date: "16 April 1917"
+when: 1917-04-16
+zones: []
+routes: []
+sources:
+  - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, vol. IV (1933), ch. XI."
+  - "Wikipedia, \"Second Battle of the Aisne\"."
+  - "Wikipedia, \"Nivelle offensive\"."
+bbox: [3.36, 49.14, 4.47, 49.53]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[4.55, 49.49842], [4.52418, 49.50397], [4.49106, 49.50406], [4.4227, 49.50023], [4.39471, 49.50357], [4.36158, 49.51553], [4.32651, 49.51911], [4.27752, 49.53156], [4.24879, 49.53417], [4.22592, 49.5314], [4.20436, 49.51732], [4.16863, 49.50715], [4.14234, 49.49604], [4.11785, 49.48168], [4.08611, 49.45873], [4.05104, 49.45205], [4.02296, 49.43431], [4.0088, 49.42927], [3.99334, 49.42992], [3.9769, 49.43456], [3.95965, 49.4361], [3.91334, 49.41983], [3.82895, 49.41071], [3.80689, 49.40274], [3.79558, 49.39419], [3.78093, 49.38841], [3.7422, 49.38955], [3.59978, 49.40624], [3.52735, 49.41055], [3.50831, 49.41332], [3.48732, 49.41079], [3.45753, 49.39859], [3.42262, 49.38862], [3.38966, 49.39159], [3.35157, 49.39887], [3.3, 49.39885]], width: 120, id: aisne, name: The Aisne}
+    - {path: [[3.38, 49.52], [3.45, 49.505], [3.52, 49.5], [3.6, 49.495], [3.68, 49.488], [3.75, 49.481], [3.81, 49.477]], width: 60, id: ailette, name: 'The Ailette, behind the ridge'}
+    - {path: [[3.8, 49.46], [3.83, 49.445], [3.86, 49.425], [3.885, 49.408]], width: 40, id: miette, name: The Miette}
+    - {path: [[4.47, 49.25], [4.44, 49.216], [4.42, 49.2], [4.39, 49.176], [4.36, 49.156]], width: 50, id: suippe, name: The Suippe at Aubérive}
+  units:
+    - {side: french, type: infantry, at: [3.392, 49.445], width: 5000, depth: 2000, facing: 75, id: i-colonial-corps, name: 'French I Colonial Corps, Mangin’s Sixth Army: a few hundred yards gained near Laffaux'}
+    - {side: french, type: infantry, at: [3.585, 49.436], width: 6000, depth: 2000, facing: 0, id: xx-corps, name: 'French XX Corps, Mangin’s Sixth Army: its 153rd Division on the Chemin des Dames south of Courtecon'}
+    - {side: french, type: infantry, at: [3.69, 49.424], width: 5500, depth: 2000, facing: 0, id: ii-colonial-corps, name: 'French II Colonial Corps, Mangin’s Sixth Army: stopped after half a mile, west of Oulches'}
+    - {side: french, type: infantry, at: [3.77, 49.43], width: 4500, depth: 2000, facing: 0, id: i-corps, name: 'French I Corps, Mazel’s Fifth Army: on the German support line below Craonne'}
+    - {side: french, type: armour, at: [3.835, 49.421], width: 2500, depth: 1800, facing: 30, id: french-tanks, name: 'French tanks with Mazel’s Fifth Army, 132 (Bean): shot to pieces south of the Miette'}
+    - {side: french, type: infantry, at: [3.895, 49.433], width: 4000, depth: 2000, facing: 10, id: fifth-army-42nd-69th, name: 'French 42nd and 69th Divisions, Mazel’s Fifth Army: on the German second position north of Berry-au-Bac'}
+    - {side: french, type: infantry, at: [3.962, 49.385], width: 6000, depth: 2000, facing: 70, id: fifth-army-bermericourt, name: 'Divisions of Mazel’s Fifth Army between the Aisne and Berméricourt: thrown back to their start line'}
+    - {side: russian, type: infantry, at: [3.998, 49.322], width: 2500, depth: 1800, facing: 70, id: russian-1st-brigade, name: 'Russian 1st Brigade with Mazel’s Fifth Army: Courcy taken'}
+    - {side: french, type: infantry, at: [3.7, 49.33], width: 14000, depth: 3000, facing: 0, id: tenth-army, name: 'French Tenth Army under Duchêne, waiting to pass through the gap'}
+    - {side: french, type: infantry, at: [4.345, 49.193], width: 11000, depth: 2000, facing: 0, id: fourth-army, name: 'French Fourth Army, Pétain’s army group: VIII, XVII and XII Corps, waiting to attack the hills'}
+    - {side: german, type: infantry, at: [3.437, 49.46], width: 5000, depth: 2000, facing: 255, id: german-7th-army, name: 'German 7th Army under Max von Boehn, at Laffaux'}
+    - {side: german, type: infantry, at: [3.63, 49.462], width: 23000, depth: 2000, facing: 180, id: german-7th-army, name: 'German 7th Army under Max von Boehn, on the Chemin des Dames'}
+    - {side: german, type: infantry, at: [3.88, 49.458], width: 11500, depth: 2000, facing: 190, id: german-7th-army, name: 'German 7th Army under Max von Boehn, from Craonne to the Aisne'}
+    - {side: german, type: infantry, at: [4.012, 49.385], width: 6000, depth: 2000, facing: 250, id: german-7th-army, name: 'German 7th Army under Max von Boehn, from the Aisne to Berméricourt'}
+    - {side: german, type: infantry, at: [4.045, 49.32], width: 6000, depth: 2000, facing: 250, id: german-1st-army, name: 'German 1st Army under Fritz von Below, north of Reims'}
+    - {side: german, type: infantry, at: [4.35, 49.229], width: 12000, depth: 2000, facing: 180, id: german-3rd-army, name: 'German 3rd Army in the Moronvilliers hills: seven divisions in line and two in reserve'}
+  arrows:
+    - {side: french, path: [[3.6, 49.415], [3.615, 49.432], [3.635, 49.45]], width: 700, id: xx-corps-advance, name: The 153rd Division reaches the Chemin des Dames south of Courtecon}
+    - {side: french, path: [[3.83, 49.43], [3.85, 49.44], [3.862, 49.448]], width: 600, id: french-tanks-attack, name: The French tanks attack from the Bois de Beau Marais and few reach the German line}
+    - {side: french, path: [[3.9, 49.405], [3.9, 49.425], [3.9, 49.446]], width: 700, id: fifth-army-42nd-69th-advance, name: The 42nd and 69th Divisions reach the German second position}
+    - {side: german, path: [[4.025, 49.395], [4, 49.38], [3.98, 49.372]], width: 700, id: german-7th-army-counter-attack, name: German counter-attacks take back Berméricourt}
+  clashes:
+    - {at: [3.418, 49.452], size: 1800}
+    - {at: [3.785, 49.448], size: 1800}
+    - {at: [3.9, 49.447], size: 1800}
+    - {at: [3.988, 49.378], size: 1800}
+markers: [chemin-des-dames-16-april-mangin, chemin-des-dames-16-april-mazel, chemin-des-dames-16-april-duchene, chemin-des-dames-16-april-boehn, chemin-des-dames-16-april-below, chemin-des-dames-16-april-craonne]

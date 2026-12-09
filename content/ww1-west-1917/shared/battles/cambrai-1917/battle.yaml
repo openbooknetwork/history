@@ -1,0 +1,20 @@
+lnglat: [3.12, 50.12]
+name: "Battle of Cambrai"
+date: "20 November – 7 December 1917"
+result: "Stalemate: the British keep part of the Hindenburg Line round Flesquières, and the Germans take ground to the south of it"
+source: https://en.wikipedia.org/wiki/Battle_of_Cambrai_(1917)
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Empire"
+    color: british
+    commanders: ["Julian Byng", "William Pulteney", "Charles Woollcombe", "Charles Kavanagh"]
+    strength: "AWM: six infantry divisions, two cavalry divisions, over 1,000 guns; NAM: more than 400 tanks"
+    casualties: "Miles: 44,207 (20 November – 8 December); Fasse: just under 45,000, 9,000 of them prisoners; AWM: about 45,000; NAM: 44,000"
+  - name: "German Empire"
+    color: german
+    commanders: ["Georg von der Marwitz", "Theodor von Watter", "Otto von Moser", "Hugo von Kathen"]
+    strength: "Fasse: four divisions in line on 20 November; 18 divisions with about 1,200 guns on 30 November (AWM: twenty)"
+    casualties: "German official history (in Fasse): about 41,000, 11,000 of them prisoners; NAM: about 45,000; AWM: 50,000; German medical report of 1934: 54,720"

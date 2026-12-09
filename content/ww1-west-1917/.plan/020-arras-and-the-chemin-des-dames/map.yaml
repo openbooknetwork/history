@@ -1,0 +1,161 @@
+# map.yaml of 020: the cartographer and the map auditor read it. By page id. The phase pages of arras-1917 and
+# chemin-des-dames-1917 are planned by the battle coordinator and have no entry here.
+# Zones as the map design gives them: a card page shows the line before its battle, the other pages the stage of
+# their date. No page of this section draws a route: no source gives the stations of a march, and the armies'
+# moves on the battlefield are the battle plans'.
+arras:
+  bbox: [2.55, 50.10, 3.20, 50.48]
+  zones: [german-siegfried-1917, french-siegfried-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    arras-offensive:
+      name: Arras
+      what: "the Third Army attacks east of the town, 9 April 1917; about 50.29 N 2.78 E"
+      basis: sourced
+      why: "020.4: the Third Army advanced astride the Scarpe east of Arras."
+    vimy-ridge:
+      name: Vimy Ridge
+      what: "the Canadian Corps faces the ridge, April 1917; Hill 145 at about 50.38 N 2.77 E"
+      basis: sourced
+      why: "020.3: the four Canadian divisions attack Vimy Ridge, the 4th with Hill 145 and the Pimple."
+    scarpe:
+      name: the Scarpe
+      what: "the river east of Arras, near Athies and Fampoux; about 50.30 N 2.88 E"
+      basis: reconstruction
+      why: "020.4 has the Third Army astride the Scarpe; the point on the river where its front crossed it, between Athies and Fampoux (020.13), is chosen by the plan."
+    bullecourt-april:
+      name: Bullecourt
+      what: "the Fifth Army waits before the Hindenburg Line, April 1917; about 50.19 N 2.93 E"
+      basis: sourced
+      why: "020.5: the Fifth Army had come up against the Hindenburg Line before Bullecourt and Quéant."
+    douai:
+      name: Douai
+      what: "German relief divisions wait behind the town, April 1917; about 50.37 N 3.08 E"
+      basis: sourced
+      why: "020.6: five Ablösungsdivisionen were placed behind Douai (Falls, through Wikipedia)."
+  unmarked:
+    Quéant: "named beside Bullecourt as the Fifth Army's front; the marker at Bullecourt stands for that front."
+    Hindenburg Line: "drawn by the edge of the german zone south of Arras, not by a marker."
+    Hill 145: "the summit of Vimy Ridge, where the marker vimy-ridge stands."
+    the Pimple: "the northern knoll of the ridge; its fall is told on the phase pages."
+    Aisne: "named for the French attack a week later; it lies far south of this frame and has its own page."
+    Observation Ridge: "a feature of the Third Army's front, beside the marker scarpe; the phase pages draw it."
+
+the-chemin-des-dames:
+  bbox: [3.25, 49.15, 4.50, 49.62]
+  zones: [german-arras-1917, french-arras-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    chemin-des-dames:
+      name: Chemin des Dames
+      what: "the ridge Nivelle's armies are to storm, April 1917; about 49.44 N 3.66 E, near Cerny"
+      basis: sourced
+      why: "020.27: the plateau runs west from Craonne to Fort Malmaison; the marker stands on its middle."
+      rank: 2
+    aisne:
+      name: the Aisne
+      what: "the river below the ridge, French bridgehead to its north; about 49.40 N 3.52 E, near Vailly"
+      basis: sourced
+      why: "020.27: the French bridgehead on the north bank of the Aisne from Berry-au-Bac to Fort Condé."
+    ailette:
+      name: the Ailette
+      what: "the valley behind the ridge, April 1917; about 49.52 N 3.56 E, near Monampteuil"
+      basis: sourced
+      why: "020.27: the Ailette valley north of the ridge, which the French could not observe."
+    craonne:
+      name: Craonne
+      what: "the east end of the ridge, April 1917; about 49.44 N 3.79 E"
+      basis: sourced
+      why: "020.27: from Brimont the ground rises west to Craonne."
+    berry-au-bac:
+      name: Berry-au-Bac
+      what: "the east end of the French bridgehead, April 1917; about 49.40 N 3.90 E"
+      basis: sourced
+      why: "020.27: the bridgehead from Berry-au-Bac to Fort Condé."
+    reims:
+      name: Reims
+      what: "the Fourth Army stands east of the city, April 1917; about 49.26 N 4.03 E"
+      basis: sourced
+      why: "020.29: Pétain's Centre Army Group gave the Fourth Army for the attack east of Reims (020.40)."
+  unmarked:
+    Fort Condé: "the west end of the bridgehead; the zone's edge shows the bridgehead whole."
+    Brimont: "named for the order found on 13 April; a clause of the text."
+    Fort Malmaison: "the west of the plateau; La Malmaison has its own page in 070."
+    Moronvilliers hills: "the Fourth Army's ground, marked on the phase page of 17 to 20 April."
+    Laon: "behind the German front; no event of the page is there."
+
+arras-goes-on:
+  bbox: [2.68, 50.12, 3.08, 50.45]
+  zones: [german-may-1917, french-may-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    gavrelle:
+      name: Gavrelle
+      what: "taken by the First Army, 23 April 1917; about 50.33 N 2.89 E"
+      basis: sourced
+      why: "020.45 (Bean); held by the 63rd (Royal Naval) Division on 28 April (020.48)."
+    roeux:
+      name: Roeux
+      what: "taken and lost again, 28 April 1917; about 50.30 N 2.90 E"
+      basis: sourced
+      why: "020.48 (Bean); the fighting there on 23 April was indecisive (020.45)."
+    guemappe:
+      name: Guémappe
+      what: "taken by the Third Army, 23 April 1917; about 50.25 N 2.88 E"
+      basis: sourced
+      why: "020.45 (Bean; Battle_of_Arras_(1917).wiki)."
+    arleux:
+      name: Arleux
+      what: "taken by the Canadians, 28 April 1917; about 50.37 N 2.87 E"
+      basis: sourced
+      why: "020.48: the village was captured by Canadian troops with relative ease."
+      rank: 2
+    fresnoy:
+      name: Fresnoy
+      what: "taken by the Canadians, 3 May 1917; about 50.36 N 2.90 E"
+      basis: sourced
+      why: "020.49: the Canadians at Fresnoy held their ground on 3 May. No source read says how long; the zone leaves it German."
+    bullecourt-may:
+      name: Bullecourt
+      what: "Australians hold a foothold beside it from 3 May 1917; about 50.19 N 2.93 E"
+      basis: sourced
+      why: "020.50: the 6th Australian Brigade between Bullecourt and Riencourt; the village taken later by the 7th Division."
+  unmarked:
+    Scarpe: "the river runs past Roeux, which is marked; the page has no event on the river itself."
+    Croisilles: "one end of the front of 23 April, a clause of the text."
+    Riencourt: "beside Bullecourt, too close to mark apart; the marker bullecourt-may tells the foothold."
+    Hendecourt: "never reached, a clause of the text."
+    Quéant: "the south end of the front of 3 May, a clause of the text."
+    Vimy Ridge: "named for the flank the attack of 28 April secured; marked on the page arras."
+    Hindenburg Line: "drawn by the edge of the german zone, not by a marker."
+    Aisne: "named for the French attack the British help; it has its own pages."
+
+nivelle-falls:
+  bbox: [2.10, 48.70, 4.20, 49.70]
+  zones: [german-may-1917, french-may-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    craonne-may:
+      name: Craonne
+      what: "taken by the French, 4 May 1917; about 49.44 N 3.79 E"
+      basis: sourced
+      why: "020.54: two regiments took Craonne on 4 and 5 May."
+      rank: 2
+    californie-plateau:
+      name: Californie plateau
+      what: "its edge taken, 4 and 5 May 1917; about 49.45 N 3.77 E, above Craonne"
+      basis: sourced
+      why: "020.54: the attack took the edge of the Californie plateau but could not cross the Ailette."
+    laffaux-mill:
+      name: Laffaux Mill
+      what: "taken by the I Colonial Corps, 5 May 1917; about 49.46 N 3.43 E"
+      basis: sourced
+      why: "020.54: the ruins of Laffaux Mill and Moisy Farm taken on 5 May and held."
+    paris:
+      name: Paris
+      what: "Pétain made chief of the general staff, end of April 1917; about 48.86 N 2.35 E"
+      basis: sourced
+      why: "020.59: Pétain was called to Paris to become chief of the general staff; the conference of 4 May was held there (020.63)."
+  unmarked:
+    Brimont: "the attack that never took place; a clause of the text."
+    Vauclair: "beside the Californie plateau, too close to mark apart."
+    Moisy Farm: "beside Laffaux Mill, too close to mark apart."
+    Ailette: "the stream the French could not cross, a clause of the text; the-chemin-des-dames marks it."
+    Arras: "the end of Arras on 16 May is one clause; its fighting is on the page arras-goes-on."
+    Champagne: "the last operations there are a clause of the dispute on the end of the offensive."

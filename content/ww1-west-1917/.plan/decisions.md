@@ -1,0 +1,41 @@
+# Decisions
+
+- cloud ruling: 010-depth, change-brief — the sources give about 40 km as the shortening of the front, not the depth of the retreat (about 15 km on average)
+- cloud ruling: 010-february-retirements, change-brief — the Germans gave up ground on the Ancre from 22 February (Bean; Operations on the Ancre)
+- cloud ruling: 040-lens-feint, keep-brief — a two-day diversion near Lens that changes nothing the reader has to know; a page may name it in a clause
+- cloud ruling: 080-night-attack, change-brief — LoCicero and Battle_of_Passchendaele tell the night attack of 1/2 December; one line added to 080
+- cloud ruling: 030-no-front-change, keep-brief — 030's second item already says the refusals were behind the line and the trenches stayed held
+- cloud ruling: brief agreed as it stands, 38 pages in 8 sections — every point against it settled, each change-brief in brief.md
+- step final-brief: done, 2026-12-08 — brief settled (3 change-brief, 2 keep-brief) and agreed, rules.md written, 8 slices cut
+- step brief: done, 2026-12-08 — the brief came with the branch (b76fd6e2); nothing written
+- step survey: done, 2026-12-08 — sources.md and sources.yaml: 21 works beside 30 Wikipedia articles; no section rests on wikipedia alone; cost so far 1.85 usd
+- step final-brief: cost so far 1.85 usd
+- session outline-20261208T230111-e864415b: ended
+- cloud ruling: page lists agreed as they stand, 40 pages in 8 sections — 050 has 4 (brief 3): its own items need the card page of Pilckem/Langemarck, its two phases and the 20 August page with the cards of Hill 70 and Verdun; 080 has 5 (brief 4): the card and three phases of Cambrai fill 4, and December (night attack, armistice, Americans) needs its own page. Brief left as agreed; the count line of rules.md now gives 40 and the per-section counts of the lists. Under the limit of 50.
+- step pre-plan-check: done, 2026-12-08 — editor's review passed, page lists agreed (40 pages)
+- step pre-plans: done, 2026-12-08 — eight page lists, 40 pages; cost so far 8.38 usd
+- step pre-plan-check: cost so far 8.38 usd
+- session pre-plan-20261208T230702-3f44247e: ended
+- cloud ruling: section 050, two sources the researcher fetched get their rows in sources.md — the research reviewer failed the claims four rounds because the map lacked them, and the researcher may not write the map. Charteris, Field Marshal Earl Haig (1929), stands as `primary`, the account of a participant (Haig's chief of intelligence in 1917), as the reviewer's failure allows where the map says so; Veterans Affairs Canada, "Hill 70 and Lens", as `institution`. Only 050.44 rests on Charteris alone: it is marked `single` and says "Charteris writes".
+- overseer's change: I added the two rows to sources.md, and one comment line at the head of research/050.yaml that says so. No claim changed. The line changes the file's fingerprint, so the reviewer reads the claims again against the map as it now stands; the declined failure of round 4 is left as the reviewer wrote it.
+- cloud ruling: battle pilckem-langemarck-1917, the coordinator's reply to check-plan round 2 stands — the plan ends 31 July with St Julien lost, as 050.10 says; the fault was in the zone. Of the fact checker's two ways I took the one that needs no new claim: the zone german-pilckem-1917 (2 to 15 August) draws St Julien German, and german-langemarck-1917 draws it British from 16 August with claim 050.18 in its basis. The re-occupation of about 2 August (McCarthy, through Wikipedia) is in no claim and no page tells it: a new claim would ask for the names and the map design of the whole story again.
+- overseer's change: map-design.yaml, the `land` and `basis` of german-pilckem-1917 and the `land`, `basis` and `claims` of german-langemarck-1917, as the ruling says; and one comment line at the head of 050's battle plan, so that the fact checker reads the plan again against the zone. The declined failure is left as the fact checker wrote it.
+- overseer's change: the `commander` fields of the battle plans messines-1917, plumers-steps-1917 and cambrai-1917 — 19 of them held a corps, an army or a group where a person stands, so `name-battle-people` could not pass and the names agent rightly would not enter a formation as a person. A formation with no commander in the claims is now `unknown (<formation>)`; where the plan named the man after the formation he now stands first: Laffert (Group Wytschaete, 040.8), Birdwood (I Anzac Corps, 060.8), Gough (Fifth Army), Sixt von Armin (4th Army). Morland and Godley were not written in: no claim names them at the head of X Corps and II Anzac Corps. Group Wytschaete in September is `unknown`: Laffert was dismissed in June.
+- cloud ruling: the thin claims — 59 claims rest on Wikipedia alone; most give the order of events, which Wikipedia may carry. Those a story turns on by agents/evidence.md, a figure of losses, a "first" or a "worst", are dropped from the telling, on the careful side: the casualty figures of 050.14, 060.15, 060.23, 060.28, 080.14 and 080.48, New Zealand's "worst day" (060.33), the "first Allied troops into Péronne" (010.26) and "farther in six hours than in the months of Third Ypres" (080.14). The claims stay in the digest; rules.md, under Telling, keeps them out of the pages. The reason for a rule and not a change of the claims: a claim that goes asks for the names and the map design of the whole story again.
+- no name of names.yaml is unsourced: nothing to rule.
+- step research: done, 2026-12-09 — 345 claims in eight files (201 agreed, 96 single, 48 disputed), each section's review passed
+- step names: done, 2026-12-09 — names.yaml
+- step map-design: done, 2026-12-09 — map-design.yaml, applied to story.yaml
+- step plans: done, 2026-12-09 — eight section plans and seven battle plans (seventeen phase pages)
+- step plan-check: done, 2026-12-09 — each plan's check passed; cost so far 117.34 usd
+- session plan-20261208T231309-0c4e8da5: ended
+- cloud ruling: battle chemin-des-dames-1917, the battle auditor's failures of rounds 4 and 5 stand and the limit of five rounds is not lifted — the implementor went on moving blocks off the icons, which the auditor's round 3 had withdrawn, and so opened the German line at Craonne and took both sides off the hills. Winslow keeps a review at its limit for a person, and I neither edit the auditor's rounds nor raise the limit: the owner decides.
+- overseer's change: `.plans/chemin-des-dames-1917.mjs` — every block, arrow, clash and marker is back where the auditor's round 3 saw it (the snapshot of fingerprint 53a404e4), with the Craonne marker at the village, [3.792, 49.444], which was that round's one failure. The two generated pages differ from that snapshot in this marker's line alone. No auditor has read this version: the task stays at its limit.
+- left to do: the owner decides on `build-battle-5177cef4` (chemin-des-dames-1917), then `audit-battle-a3b8b9c1`, `edit-story`, `read-story`, `audit-story`, `revise-facts` and `revise-wording` run with `uv run python launcher.py build ww1-west-1917 --images later --session <id>` or a new session after `uv run python -m story.tools.pack unpack all --story ww1-west-1917`.
+- step maps: done, 2026-12-09 — shared zones drawn and audited; eight sections' page files drawn and audited
+- step texts: done, 2026-12-09 — eight sections written, fact-checked and reviewed; 40 pages
+- step phases: not done, 2026-12-09 — six of seven battles built and audited; chemin-des-dames-1917 stands at the auditor's limit
+- step edit, read, story, revise: not run — they wait for the battle
+- the story does not pass `story`: 7 of 81 build tasks are blocked. `harita check`, `rules_lint`, `generated_check` and `names_check` print ok; cost so far 248.05 usd (the agents the container restart cut off are not counted)
+- session build-20261209T001210-8f841b05: left open, it has work left
+- pull request: https://github.com/openbooknetwork/history/pull/6, a draft into ww1-west-1917-brief

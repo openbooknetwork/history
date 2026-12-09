@@ -1,0 +1,58 @@
+# map.yaml of section 070: the cartographer and the map auditor read it. By page id.
+# The phase pages of passchendaele-1917 are drawn from its battle plan, battles/passchendaele-1917.yaml.
+# Zones follow map-design.yaml: french-ailette-1917 on every page of 070, the Aisne at the Ailette from La Malmaison on.
+# No page of the section has a route: the French gain and the German withdrawal show by the change of zones, the
+# Canadians' move from Lens and the divisions sent to Italy leave the frames, and no source gives their stations.
+la-malmaison-and-the-americans:
+  bbox: [3.25, 49.36, 3.80, 49.62]
+  zones: [german-ailette-1917, french-ailette-1917, belgian-poelcappelle-1917, britain-1917, neutral-1917]
+  markers:
+    fort-de-la-malmaison: { name: Fort de la Malmaison, what: "4th Zouaves take the fort, dawn of 23 October 1917", basis: sourced, rank: 3 }
+    allemant: { name: Allemant, what: "Taken by the French, 23 October 1917", basis: sourced, rank: 1 }
+    vaudesson: { name: Vaudesson, what: "Taken by the French, 23 October 1917", basis: sourced, rank: 1 }
+    chavignon: { name: Chavignon, what: "Taken by the French, 23 October 1917", basis: sourced, rank: 2 }
+    pinon: { name: Pinon, what: "Taken by the French, 25 October 1917", basis: sourced, rank: 2 }
+    laon: { name: Laon, what: "German-held, in sight of the fort, October 1917", basis: sourced }
+  unmarked:
+    Lorraine: "The American 1st Division's sector: the pamphlet names Lorraine and no sector or village, about 250 km east of the Aisne, so no place can be marked, and a frame holding both would fold the battle's places into one icon."
+    the Ailette: "The river is the edge of german-ailette-1917, so the zones show it."
+    the Chemin des Dames: "The ridge; the zones show who holds it."
+    Laffaux: "The salient at the west end of the ridge that the attack aimed to better; named only."
+    Bois de Saint-Guillain: "A wood where tanks cleared machine-gun nests; a detail of the text."
+    the Ardon valley: "Named only for the view to Laon, which is marked."
+    Flanders: "The British offensive the attack was to help, named only."
+the-canadians-at-passchendaele:
+  bbox: [2.90, 50.855, 3.10, 50.935]
+  zones: [german-ailette-1917, french-ailette-1917, belgian-poelcappelle-1917, britain-1917, neutral-1917]
+  markers:
+    bellevue-spur: { name: Bellevue, what: "3rd Canadian Division's first aim, October 1917", basis: sourced, rank: 2 }
+    crest-farm: { name: Crest Farm, what: "German strongpoint below the village, October 1917", basis: sourced }
+    decline-copse: { name: Decline Copse, what: "4th Canadian Division's aim by the railway, Oct 1917", basis: sourced }
+    ravebeek: { name: Ravebeek, what: "Flooded stream splitting the Canadian front, Oct 1917", basis: sourced, rank: 1 }
+    gravenstafel: { name: Gravenstafel, what: "Canadians relieve II Anzac Corps here, 18 October 1917", basis: sourced }
+  unmarked:
+    Passchendaele: "The card of passchendaele-1917 stands on the village."
+    Lens: "Where the Canadian Corps came from; off the frame, and no source gives the road."
+    Caporetto: "In Italy, far off the map; named only."
+    Ypres: "Named only; the zones show the salient."
+    the Roulers railway: "Decline Copse, which is marked, stands on it."
+    the Keiberg: "One of the places the German main line was drawn back to; a detail of the text."
+    Vienna Cottages: "As the Keiberg."
+    Mosselmarkt: "An aim of the third step; its phase page shows it."
+    Goudberg: "As Mosselmarkt."
+the-end-of-third-ypres:
+  bbox: [2.85, 50.845, 3.20, 50.98]
+  zones: [german-passchendaele-1917, french-ailette-1917, belgian-passchendaele-1917, britain-1917, neutral-1917]
+  markers:
+    passchendaele-salient: { name: Passchendaele, what: "Canadians relieved on the ridge from 14 November 1917", basis: sourced, rank: 2 }
+    westroosebeke: { name: Westroosebeke, what: "Still German when the offensive ends, November 1917", basis: sourced, rank: 2 }
+    hill-52: { name: Hill 52, what: "Summit still German, November 1917", basis: sourced, rank: 1 }
+    roulers: { name: Roulers, what: "Railway centre, the first aim, not reached in 1917", basis: sourced }
+  unmarked:
+    Italy: "Where five British divisions went; off the map, and no source gives their road."
+    the Somme: "The French line the British were to take over lies south of it, off the frame; named only."
+    Thourout: "A railway centre named with Roulers as a first aim; Roulers alone is marked."
+    the Belgian coast: "The naval bases of the coast, the first aim; off the frame, named only."
+    Lens: "Where Currie took command again; off the frame."
+    Vimy: "As Lens."
+    Cambrai: "The next section's battle, opening on 20 November; named only."

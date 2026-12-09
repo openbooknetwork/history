@@ -1,0 +1,99 @@
+# text.yaml of section 080: the writer, the fact checker, the reviewer and the image finder read it.
+# The three phase pages of cambrai-1917 are planned in battles/cambrai-1917.yaml by the battle coordinator.
+section:
+  years: "20 November – December 1917"
+  opens: >-
+    Haig has ended the Flanders offensive on 20 November with the line on the Passchendaele ridge short of
+    Westrozebeke, and British and French divisions have gone to Italy. The reader knows the Hindenburg Line from
+    the retreat of March, and Byng from Vimy Ridge in April. On the Aisne the French stand on the Ailette since
+    La Malmaison; the first Americans have been in the line in Lorraine. Russia's Bolsheviks have taken power.
+  introduces:
+    - Group Caudry and its commander Theodor von Watter
+    - Georg von der Marwitz and the German 2nd Army
+    - William Pulteney, Charles Woollcombe and Charles Kavanagh
+    - the Canal du Nord, the Saint-Quentin Canal, Havrincourt, Banteux, Flesquières, Masnières and Bourlon Wood
+    - William Heneker, Cameron Shute and Venison Trench
+    - Brest-Litovsk
+  hands_on: >-
+    At Cambrai the British keep a strip of the Hindenburg Line round Havrincourt, Ribécourt and Flesquières and
+    have lost ground to the south of it. On the Passchendaele ridge the line stands where it stood on 10 November.
+    Russia has signed an armistice, and German divisions are coming west. The Americans in France are still few,
+    and the French wait. Both sides expect a German offensive in the spring of 1918, and what it will strike is
+    left open for ww1-west-1918.
+  left_out:
+    - { event: "Whether Cambrai was the first massed use of tanks (080.34)", why: "rules.md: Cambrai is not called the first use of tanks, or of many tanks. The page says neither." }
+    - { event: "The Treaty of Brest-Litovsk of 3 March 1918 (080.40)", why: "It falls in 1918 and belongs to ww1-west-1918; Setzekorn's 'Treaty ... signed on 16 December' is the armistice, and the page tells the armistice alone." }
+pages:
+  cambrai:
+    account: >-
+      Leads into the battle and stops where the fighting starts. After Flanders, Byng's Third Army looks for a blow
+      on a front that is quiet, so that surprise is possible (080.2): south-west of Cambrai, between the Canal du
+      Nord at Havrincourt and the Saint-Quentin Canal at Banteux (080.1). The Germans hold the Hindenburg Line
+      there, the Allies' name for their Siegfried position, said once, in depth (080.2), and the ground behind is
+      unspoilt by shellfire and good for tanks, framed by the dry bed of the Canal du Nord to the north and the
+      Saint-Quentin Canal to the east and south (080.3: Fasse alone). The new method is the point of the page:
+      more than 400 tanks to crush the wire in place of a long bombardment, and about a thousand guns moved up in
+      secret that fire by the map and open only as the tanks and infantry go forward, with no ranging shots to
+      warn the Germans (080.6, 080.7, 080.8). Two corps attack, III Corps under Pulteney on the right and IV Corps
+      under Woollcombe on the left, with Kavanagh's Cavalry Corps behind them, under Byng and Haig (080.4).
+      Against them stands Group Caudry under Watter, of Marwitz's 2nd Army, four divisions in line, all worn by
+      Flanders, with a fresh division from the Eastern Front due to relieve one of them on 20 November itself
+      (080.5: Fasse alone). The account ends at dawn on 20 November, before the barrage opens: no gain, loss or
+      check of the battle is told here. Do not call the ground chalk: no source read says so. Do not call Cambrai
+      the first use of tanks, or of many tanks (rules.md, 080.34). The map shows the line of 19 November and the
+      places the battle will turn on; nothing on it is a reconstruction.
+    files:
+      - { file: .references/edoc.hu-berlin.de-bitstreams-ad178382-a955-471a-beb4-a39d9d41222f-download.txt, read: "Fasse, the British plan, the tanks and the German defenders of Cambrai, lines 13980-14320" }
+      - { file: .references/awm.gov.au-collection-E84316.txt, read: "the whole page" }
+      - { file: .references/nam.ac.uk-explore-1917-year-stalemate.txt, read: "Cambrai" }
+      - { file: .wikipedia/Battle_of_Cambrai_(1917).wiki, read: "Prelude: British plan" }
+      - { file: .wikipedia/Hindenburg_Line.wiki, read: "the paragraph on Cambrai and predicted fire" }
+    disputes:
+      - { claim: "080.6", how: "The body says more than 400 tanks, as rules.md asks. It gives no single count: the sources give 476 (AWM, Fasse), about 437 (Wikipedia) and 324 fighting tanks allotted to the corps." }
+      - { claim: "080.34", how: "Not told at all: the page calls Cambrai neither the first use of tanks nor the first use of many." }
+    sources:
+      - "Alexander Fasse, Im Zeichen des „Tankdrachen“: Die Kriegführung an der Westfront 1916–1918, dissertation, Humboldt-Universität zu Berlin"
+      - "Australian War Memorial, Battle of Cambrai"
+      - "National Army Museum, 1917: Year of stalemate"
+      - "Wikipedia, Battle of Cambrai (1917)"
+    images:
+      - { name: cambrai-mark-iv-tank, shows: "a British Mark IV tank of November 1917 carrying a fascine to cross the wide trenches" }
+  the-year-ends:
+    account: >-
+      Three strands, in this order. First, Flanders once more: Haig had ended Third Ypres officially on 20 November
+      (080.39), but on the night of 1/2 December, while the Germans struck back at Cambrai, VIII and II Corps
+      attacked from the Passchendaele salient (080.36): the 8th Division under Heneker with one brigade toward
+      Venison Trench and the Northern and Southern Redoubts, a short advance of 100 to 300 yards, and the 32nd
+      under Shute on its left (080.50). In bright moonlight over snow the Germans saw them; the barrage caught
+      them, a counter-attack drove the 32nd back to its start line, the 8th kept 100 to 200 yards, and GHQ stopped
+      the attack within ten hours of Zero (080.37). LoCicero's losses: about 552 for the 8th Division, about
+      1,137 for the 32nd, and about 800 German by his best estimate (080.38, LoCicero alone). It was the only
+      large night operation of the campaign in Flanders, and the German official history called it the last major
+      English attack there (080.39). Second, the East: the Bolsheviks opened armistice talks with Germany on
+      3 December and signed an armistice at Brest-Litovsk in mid-December (080.40); with the East quiet, Germany
+      could move dozens of divisions west (080.41), and on 3 December Haig told his army commanders to prepare
+      for a strong and sustained German offensive (080.41). Third, the Allies' waiting: four American divisions
+      were in France, fewer than 120,000 men, and apart from the 1st Division in Lorraine and about 2,500 railway
+      engineers who came under fire at Gouzeaucourt and Fins on 30 November and lost a few dozen men, they had not
+      yet fought (080.42, 080.45: Setzekorn alone); Pétain, after limited successes in late 1917, held the French
+      army back from great offensives to wait for the Americans and the tanks (080.43). The page ends on the
+      spring: Ludendorff and Hindenburg resolved on a decisive attack in the West before American numbers told,
+      while Haig and the Allied leaders expected it and prepared to stand on the defensive (080.44). The map
+      draws the front of 7 December from the North Sea to Switzerland; the marker of Venison Trench is a
+      reconstruction from LoCicero's description of the front, north and north-west of Passchendaele.
+    files:
+      - { file: .references/etheses.bham.ac.uk-id-eprint-3188-2-LoCicero11PhD1.txt, read: "LoCicero, A Moonlight Massacre: abstract (lines 30-60), Chapter Two on the orders (from line 960), Chapter Five on the losses (about line 20640) and Haig's letter of 3 December (about line 17350)" }
+      - { file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo79429-pdf-GOVPUB-D114-PURL-gpo79429.txt, read: "Setzekorn, Joining the Great War: the engineers at Cambrai and the AEF at the end of 1917 (lines 2125-2160), Brest-Litovsk and the spring of 1918 (lines 2370-2400)" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069644-document-5519136.txt, read: "Bean, volume IV, chronology of 1917, December (about line 320)" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069639-document-5519131.txt, read: "Bean, volume IV, chapter XXII, on Pétain (about line 1980)" }
+      - { file: .wikipedia/Western_Front_(World_War_I).wiki, read: "1917 and 1918" }
+    disputes:
+      - { claim: "080.40", how: "The body says the armistice was signed at Brest-Litovsk in mid-December; the marker's note dates it 15 December after Bean's chronology. Setzekorn's 16 December 'treaty' is not followed: the treaty was signed on 3 March 1918, outside the story." }
+    sources:
+      - "Michael LoCicero, A Moonlight Massacre: The Night Operation on the Passchendaele Ridge, 2nd December 1917, PhD thesis, University of Birmingham, 2011"
+      - "Eric B. Setzekorn, Joining the Great War, April 1917–April 1918, US Army Center of Military History"
+      - "C. E. W. Bean, The A.I.F. in France: 1917, Official History of Australia in the War of 1914–1918, volume IV"
+      - "Wikipedia, Western Front (World War I)"
+    images:
+      - { name: brest-litovsk-armistice-1917, shows: "the German and Russian delegations at Brest-Litovsk in December 1917", "on": marker brest-litovsk }
+      - { name: passchendaele-winter-1917, shows: "the ground of the Passchendaele ridge in the winter of 1917" }

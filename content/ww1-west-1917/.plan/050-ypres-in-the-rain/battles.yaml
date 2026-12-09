@@ -1,0 +1,37 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: pilckem-langemarck-1917
+  page: pilckem-ridge
+  phases: true
+- id: hill-70-1917
+  page: verdun-and-hill-70
+  phases: false
+  name: Battle of Hill 70
+  date: "15–25 August 1917"
+  site: "Hill 70, on the north side of Lens"
+  sides:
+    - name: Canadian Corps
+      family: canadian
+      commanders: [Arthur Currie]
+      strength: "the 1st and 2nd Canadian Divisions on the hill, the 4th at Lens, the 3rd in reserve (Wikipedia); a corps of 100,000 (Veterans Affairs Canada)"
+      casualties: "about 9,200, 15–25 August (Nicholson, Rawling and Cook: 9,198; Veterans Affairs Canada: some 9,200)"
+    - name: German 6th Army
+      family: german
+      commanders: [Otto von Below]
+      strength: "the 7th Division on the hill and the 11th Reserve Division in Lens, with the 4th Guard and 220th Divisions to counter-attack (Wikipedia)"
+      casualties: "disputed: about 10,000 (Foley), 12,000–15,000 (First Army intelligence), about 20,000 (Cook), up to 25,000 (Veterans Affairs Canada)"
+  outcome: "Canadian victory: Hill 70 held against 21 counter-attacks; Lens stays German"
+- id: verdun-1917
+  page: verdun-and-hill-70
+  phases: false
+  name: Second Offensive Battle of Verdun
+  date: "20–26 August 1917"
+  site: "Mort-Homme and Hill 304 on the left bank of the Meuse, Samogneux on the right, north of Verdun"
+  sides:
+    - name: French Second Army
+      family: french
+      commanders: [Philippe Pétain]
+    - name: German 5th Army
+      family: german
+      commanders: []
+      casualties: "prisoners: 9,500 by 26 August (Michelin); 10,000 by 9 September (Doughty)"
+  outcome: "French victory: Mort-Homme, Hill 304 and Samogneux retaken; the German 5th Army cannot counter-attack"

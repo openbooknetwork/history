@@ -259,7 +259,9 @@ const TURKEY_1878 = z.diff(C('Turkey'), CAUC_REG);
 
 // Ottoman Europe: a box round the Balkans and the Aegean, less every neighbour
 const BOX = z.region(z.est('a box round the Balkans, the Aegean and Crete, east of Italy and north of Libya: every neighbour of the Ottomans is taken out of it, and the coast cuts it, so none of its edge is a border', [[14.0, 45.4], [29.6, 45.2], [29.6, 34.5], [22.0, 34.5], [17.5, 37.0], [19.0, 39.0], [19.0, 40.3], [18.6, 40.45], [17.0, 42.0], [14.2, 44.0], [14.0, 45.4]]));
-const OTTOMAN_1878 = z.diff(U(BOX, TURKEY_1878, ARAB, HASA, LIBYA), AH_1867, BOSNIA, SERBIA_1878, MONTENEGRO_1878, BULGARIA_1878, ER, ROMANIA_1878, GREECE_1864, RUSSIA_1878, CYPRUS);
+// the box cut to the land of the countries it covers, so no sea of it lies along a neighbour's coast
+const BOX_LAND = z.inter(BOX, U(C('Croatia'), C('Bosnia and Herz.'), C('Serbia'), C('Montenegro'), C('Kosovo'), C('Albania'), C('Macedonia'), C('Greece'), C('Bulgaria'), C('Romania'), C('Turkey'), C('Ukraine')));
+const OTTOMAN_1878 = z.diff(U(BOX_LAND, TURKEY_1878, ARAB, HASA, LIBYA), AH_1867, BOSNIA, SERBIA_1878, MONTENEGRO_1878, BULGARIA_1878, ER, ROMANIA_1878, GREECE_1864, RUSSIA_1878, CYPRUS);
 const OTTOMAN_1881 = z.diff(OTTOMAN_1878, THESSALY);
 const OTTOMAN_1912 = z.diff(OTTOMAN_1881, LIBYA, DODEC);
 
@@ -306,6 +308,11 @@ const KOREA = U(edge(C('North Korea'), KOREA_E, [127.0, 40.0]), C('South Korea')
 const CHINA = U(C('China'), C('Mongolia'), TUVA);
 const PERSIA_E = trace('Iran', [43.9, 29.0, 48.6, 39.5], 'Persia\'s border with the Ottoman Empire, drawn as today\'s, as later maps do: no claim gives it (020.40 gives the zones inside it)');
 const PERSIA = edge(C('Iran'), PERSIA_E, [53.0, 32.0]);
+// Persia's narrow north-western corner by Mount Ararat, as Natural Earth draws it, breaks harita's comparison of zones
+// once the land is simplified, so the zone takes a box over it. On its one page, two-camps, the Ottoman and Russian
+// zones, of lower priority numbers, cut the box back to the border; the zones of the spheres keep Persia's own outline.
+const ARARAT_BOX = z.region(z.est('a helper over the Ottoman and Russian borders round Maku and Mount Ararat, which the Ottoman and Russian zones cut back on the page: it is no border', [[44.0, 39.3], [45.0, 39.3], [45.0, 39.85], [44.0, 39.85], [44.0, 39.3]]));
+const PERSIA_ZONE = U(PERSIA, ARARAT_BOX);
 const RUS_LINE = z.src('020.40', [[45.58, 34.52], [51.67, 32.65], [54.37, 31.90], [58.65, 34.15], [61.27, 35.62]]);   // Kasr-i-Shirin, Isfahan, Yezd, Kakhk, the meeting of the Russian and Afghan frontiers
 const RUS_SPHERE = z.inter(PERSIA, z.region(RUS_LINE, z.est('closes the Russian zone through Russia, the Caspian and the Ottoman Empire', [end(RUS_LINE), [62.0, 37.5], [48.0, 40.5], [44.0, 39.5], [43.5, 37.0], [45.0, 34.4], [45.58, 34.52]])));
 const BRIT_LINE = z.src('020.40', [[60.65, 33.10], [60.23, 33.03], [59.22, 32.87], [57.08, 30.28], [56.27, 27.18]]);   // the Afghan frontier, Gazik, Birjand, Kerman, Bandar Abbas
@@ -332,8 +339,24 @@ const P = {
   brussels: [4.35, 50.85], liege: [5.57, 50.63], amsterdam: [4.90, 52.37], maastricht: [5.69, 50.85], luxembourg: [6.13, 49.61], madrid: [-3.70, 40.42], lisbon: [-9.14, 38.72], bern: [7.45, 46.95], copenhagen: [12.45, 55.68], stockholm: [18.07, 59.33], oslo: [10.75, 59.91], flensburg: [9.44, 54.79],
   tokyo: [139.69, 35.69], taipei: [121.56, 25.04], seoul: [126.98, 37.57], vladivostok: [131.89, 43.12], beijing: [116.40, 39.90], lhasa: [91.10, 29.65], urga: [106.92, 47.92], tehran: [51.39, 35.69], isfahan: [51.67, 32.65], tabriz: [46.29, 38.08], mashhad: [59.60, 36.30], shiraz: [52.53, 29.60], zahedan: [60.86, 29.50], kabul: [69.17, 34.53], herat: [62.20, 34.35],
 };
+// The slivers two outlines of one border leave between them, such as the departments of Alsace-Lorraine and the
+// France of Natural Earth, or the districts of the Metohija and Kosovo: each part or hole of a zone thinner than some
+// 30 m, or under 2 hectares, is dropped before the zone is written. It takes land away and never adds any, and a
+// sliver that the rounding of the written coordinates collapses would break the build's and harita zones' cuts.
+// A zone that harita zones compares with a zone of another story of about its size is also simplified, by the
+// tolerance given in degrees: the slivers its outline of 1:10m leaves against the countries of 1:50m that harita
+// cuts it with would break that comparison. The outline moves by less than the tolerance, which no page shows.
+function tidy(shape, tolerance = 0) {
+  if (tolerance) shape.geometry = T.simplify(T.feature(shape.geometry), { tolerance, highQuality: true }).geometry;
+  const g = shape.geometry, polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+  const ok = r => { if (new Set(r.map(c => `${c[0].toFixed(4)},${c[1].toFixed(4)}`)).size < 4) return false; const a = T.area(T.polygon([r])), per = T.length(T.lineString(r), { units: 'meters' }); return a > 20000 && 2 * a / per > 30; };
+  const kept = polys.filter(p => ok(p[0])).map(p => [p[0], ...p.slice(1).filter(ok)]);
+  shape.geometry = kept.length === 1 ? { type: 'Polygon', coordinates: kept[0] } : { type: 'MultiPolygon', coordinates: kept };
+  return shape;
+}
 const pick = (...ks) => Object.fromEntries(ks.map(k => { if (!P[k]) throw new Error(`no place ${k}`); return [k, P[k]]; }));
-const Z = (id, family, name, shape, inside, outside) => z.zone(id, { family, name }, shape, { inside: pick(...inside), outside: pick(...outside) });
+const SIMPLIFY = { 'france-1871': 0.004, 'balkan-league-1913': 0.002 };
+const Z = (id, family, name, shape, inside, outside) => z.zone(id, { family, name }, tidy(shape, SIMPLIFY[id]), { inside: pick(...inside), outside: pick(...outside) });
 
 // the great powers
 Z('germany-1871', 'germany', 'German Empire', GERMANY_1871, ['berlin', 'posen', 'konigsberg', 'memel', 'breslau', 'kattowitz', 'haderslev', 'eupen', 'malmedy', 'thorn'], ['strasbourg', 'metz', 'warsaw', 'cracow', 'kalisz', 'sosnowiec', 'kolding', 'ribe']);
@@ -392,7 +415,7 @@ Z('morocco-1905', 'morocco', 'Morocco', MOROCCO, ['fez', 'tangier', 'agadir', 'm
 Z('japan-1895', 'japan', 'Japan', JAPAN, ['tokyo', 'taipei'], ['seoul', 'toyohara']);
 Z('korea-1902', 'korea', 'Korea', KOREA, ['seoul'], ['portarthur', 'vladivostok']);
 Z('china-1902', 'china', 'China', CHINA, ['beijing', 'lhasa', 'urga', 'kyzyl'], ['seoul', 'taipei', 'vladivostok']);
-Z('persia-1907', 'persia', 'Persia', PERSIA, ['tehran', 'isfahan', 'shiraz'], ['herat', 'baghdad']);
+Z('persia-1907', 'persia', 'Persia', PERSIA_ZONE, ['tehran', 'isfahan', 'shiraz'], ['herat', 'baghdad']);
 Z('russian-sphere-1907', 'russian-sphere', 'Russian zone', RUS_SPHERE, ['tehran', 'tabriz', 'mashhad'], ['shiraz', 'zahedan', 'baghdad']);
 Z('british-sphere-1907', 'british-sphere', 'British zone', BRIT_SPHERE, ['zahedan'], ['tehran', 'shiraz', 'mashhad', 'herat']);
 Z('afghanistan-1907', 'afghanistan', 'Afghanistan', AFGHANISTAN, ['kabul', 'herat'], ['tehran', 'quetta']);

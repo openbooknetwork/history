@@ -930,41 +930,48 @@ lines:
     points: 3
     km: 1618.9
   - 'n': 121
+    kind: estimate
+    why: 'a helper over the Ottoman and Russian borders round Maku and Mount Ararat, which the Ottoman and Russian zones cut back on the page: it is no border'
+    from: [44, 39.3]
+    to: [44, 39.3]
+    points: 5
+    km: 293.7
+  - 'n': 122
     kind: sourced
     claim: '020.40'
     from: [45.58, 34.52]
     to: [61.27, 35.62]
     points: 5
     km: 1628.7
-  - 'n': 122
+  - 'n': 123
     kind: estimate
     why: closes the Russian zone through Russia, the Caspian and the Ottoman Empire
     from: [61.27, 35.62]
     to: [45.58, 34.52]
     points: 7
     km: 2486.2
-  - 'n': 123
+  - 'n': 124
     kind: sourced
     claim: '020.40'
     from: [60.65, 33.1]
     to: [56.27, 27.18]
     points: 5
     km: 841.6
-  - 'n': 124
+  - 'n': 125
     kind: estimate
     why: closes the British zone through the Gulf of Oman, Baluchistan and Afghanistan
     from: [56.27, 27.18]
     to: [60.65, 33.1]
     points: 5
     km: 1860.9
-  - 'n': 125
+  - 'n': 126
     kind: estimate
     why: 'the emirate''s border, the Durand line and the Russian frontier, as later maps draw it: no claim gives it (020.41 puts Afghanistan outside Russia''s sphere)'
     from: [61.1088, 35.0183]
     to: [71.5057, 35.0014]
     points: 617
     km: 2722.5
-  - 'n': 126
+  - 'n': 127
     kind: estimate
     why: 'a helper that closes the line just drawn through a point inside its land, so the line is bound to its zone: it is no border'
     from: [71.5057, 35.0014]
@@ -974,18 +981,18 @@ lines:
 zones:
   germany-1871:
     lines: [1, 2, 3, 12, 13, 18, 19, 37, 38, 41]
-    edge_km: 8462
+    edge_km: 8458
     sourced_km: 373
     estimated_km: 1222
-    other_km: 6867
+    other_km: 6863
     inside: {berlin: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, kattowitz: ok, haderslev: ok, eupen: ok, malmedy: ok, thorn: ok}
     outside: {strasbourg: ok, metz: ok, warsaw: ok, cracow: ok, kalisz: ok, sosnowiec: ok, kolding: ok, ribe: ok}
   germany-1911:
     lines: [1, 2, 3, 6, 7, 12, 13, 18, 19, 37, 38, 41]
-    edge_km: 14994
+    edge_km: 14991
     sourced_km: 373
     estimated_km: 3620
-    other_km: 11001
+    other_km: 10998
     inside: {berlin: ok, konigsberg: ok, duala: ok, ouesso: ok}
     outside: {strasbourg: ok, metz: ok, brazzaville: ok, bangui: ok, ndjamena: ok}
   alsace-lorraine-1871:
@@ -998,43 +1005,43 @@ zones:
     outside: {belfort: ok, nancy: ok}
   france-1871:
     lines: [1, 2, 3, 4, 5]
-    edge_km: 10465
-    sourced_km: 681
-    estimated_km: 826
-    other_km: 8958
+    edge_km: 10092
+    sourced_km: 458
+    estimated_km: 829
+    other_km: 8805
     inside: {paris: ok, belfort: ok, nancy: ok, algiers: ok, oran: ok, corte: ok}
     outside: {metz: ok, strasbourg: ok, tunis: ok}
   france-1881:
     lines: [1, 2, 3]
-    edge_km: 15871
-    sourced_km: 681
+    edge_km: 15800
+    sourced_km: 613
     estimated_km: 0
-    other_km: 15190
+    other_km: 15187
     inside: {paris: ok, belfort: ok, algiers: ok, tunis: ok}
     outside: {metz: ok, strasbourg: ok, fez: ok}
   france-africa-1898:
     lines: [1, 2, 3]
-    edge_km: 25155
-    sourced_km: 681
+    edge_km: 25082
+    sourced_km: 613
     estimated_km: 0
-    other_km: 24474
+    other_km: 24469
     inside: {paris: ok, algiers: ok, tunis: ok, brazzaville: ok, bangui: ok}
     outside: {metz: ok, duala: ok, khartoum: ok}
   france-1911:
     lines: [1, 2, 3, 6, 7]
-    edge_km: 29809
-    sourced_km: 681
+    edge_km: 29736
+    sourced_km: 613
     estimated_km: 2284
-    other_km: 26844
+    other_km: 26839
     inside: {paris: ok, algiers: ok, tunis: ok, brazzaville: ok, bangui: ok, ndjamena: ok}
     outside: {metz: ok, ouesso: ok, duala: ok, fez: ok}
   france-1912:
     lines: [1, 2, 3, 8, 10]
     cut_by: [9, 11]
-    edge_km: 16327
-    sourced_km: 681
+    edge_km: 16256
+    sourced_km: 613
     estimated_km: 817
-    other_km: 14829
+    other_km: 14826
     inside: {paris: ok, algiers: ok, tunis: ok, fez: ok, agadir: ok, marrakesh: ok}
     outside: {metz: ok, strasbourg: ok, tetuan: ok}
   britain-1871:
@@ -1055,10 +1062,10 @@ zones:
     outside: {paris: ok, cairo: ok}
   britain-india-1907:
     lines: [20, 21, 22, 23]
-    edge_km: 51855
+    edge_km: 51854
     sourced_km: 0
     estimated_km: 1947
-    other_km: 49908
+    other_km: 49907
     inside: {london: ok, dublin: ok, valletta: ok, nicosia: ok, delhi: ok, rangoon: ok, quetta: ok}
     outside: {kabul: ok, lhasa: ok, tehran: ok}
   egypt-1882:
@@ -1072,10 +1079,10 @@ zones:
     outside: {khartoum: ok, benghazi: ok}
   austria-hungary-1867:
     lines: [26, 27, 28, 29, 38, 39, 40, 42, 59, 60, 68, 69]
-    edge_km: 8330
+    edge_km: 8329
     sourced_km: 0
     estimated_km: 2237
-    other_km: 6093
+    other_km: 6092
     inside: {vienna: ok, budapest: ok, prague: ok, cracow: ok, lemberg: ok, czernowitz: ok, trieste: ok, trento: ok, bolzano: ok, riva: ok, cortina: ok, tarvisio: ok, gorizia: ok, zagreb: ok, kotor: ok, budva: ok, brasov: ok, timisoara: ok, novisad: ok, cluj: ok, suceava: ok}
     outside: {sarajevo: ok, venice: ok, udine: ok, belgrade: ok, warsaw: ok, bucharest: ok, iasi: ok, cetinje: ok, kattowitz: ok, sosnowiec: ok}
   bosnia-occupied-1878:
@@ -1088,46 +1095,46 @@ zones:
     outside: {novipazar: ok, pljevlja: ok, belgrade: ok}
   austria-hungary-1908:
     lines: [26, 27, 28, 29, 38, 39, 40, 42, 59, 60, 68, 69, 92, 93]
-    edge_km: 8037
+    edge_km: 8035
     sourced_km: 0
     estimated_km: 2425
-    other_km: 5612
+    other_km: 5610
     inside: {vienna: ok, budapest: ok, cracow: ok, lemberg: ok, trieste: ok, trento: ok, sarajevo: ok, mostar: ok, kotor: ok}
     outside: {novipazar: ok, pljevlja: ok, belgrade: ok, venice: ok, cetinje: ok}
   russia-1871:
-    lines: [37, 38, 39, 40, 41, 43, 44, 46, 48, 49, 50, 52, 53, 54]
-    cut_by: [42, 51]
-    edge_km: 112430
+    lines: [37, 39, 40, 41, 43, 44, 46, 48, 49, 50, 52, 53, 54]
+    cut_by: [38, 42, 51]
+    edge_km: 112385
     sourced_km: 0
-    estimated_km: 3082
-    other_km: 109348
+    estimated_km: 3072
+    other_km: 109313
     inside: {stpetersburg: ok, moscow: ok, warsaw: ok, helsinki: ok, tiflis: ok, kishinev: ok, vilna: ok, igdir: ok}
     outside: {batum: ok, kars: ok, izmail: ok, konigsberg: ok, memel: ok, lemberg: ok, cracow: ok, iasi: ok}
   russia-1878:
-    lines: [37, 38, 39, 40, 41, 45, 46, 47, 52, 53, 54]
-    cut_by: [42]
-    edge_km: 114274
+    lines: [37, 39, 40, 41, 45, 46, 47, 52, 53, 54]
+    cut_by: [38, 42]
+    edge_km: 114229
     sourced_km: 0
-    estimated_km: 3041
-    other_km: 111233
+    estimated_km: 3031
+    other_km: 111198
     inside: {stpetersburg: ok, warsaw: ok, tiflis: ok, kishinev: ok, igdir: ok, batum: ok, kars: ok, ardahan: ok, izmail: ok, alexandrovsk: ok, toyohara: ok}
     outside: {erzurum: ok, hopa: ok, konigsberg: ok, lemberg: ok, iasi: ok, kyzyl: ok, portarthur: ok}
   russia-1902:
-    lines: [37, 38, 39, 40, 41, 45, 46, 47, 52, 53, 54, 57, 58]
-    cut_by: [42]
-    edge_km: 114908
+    lines: [37, 39, 40, 41, 45, 46, 47, 52, 53, 54, 57, 58]
+    cut_by: [38, 42]
+    edge_km: 114863
     sourced_km: 0
-    estimated_km: 3148
-    other_km: 111760
+    estimated_km: 3138
+    other_km: 111725
     inside: {stpetersburg: ok, warsaw: ok, kars: ok, portarthur: ok, toyohara: ok}
     outside: {erzurum: ok, konigsberg: ok, seoul: ok, beijing: ok}
   russia-1905:
-    lines: [37, 38, 39, 40, 41, 45, 46, 47, 52, 53, 54, 55, 56]
-    cut_by: [42]
-    edge_km: 112862
+    lines: [37, 39, 40, 41, 45, 46, 47, 52, 53, 54, 55, 56]
+    cut_by: [38, 42]
+    edge_km: 112817
     sourced_km: 0
-    estimated_km: 3056
-    other_km: 109806
+    estimated_km: 3046
+    other_km: 109771
     inside: {stpetersburg: ok, warsaw: ok, kars: ok, izmail: ok, alexandrovsk: ok}
     outside: {toyohara: ok, portarthur: ok, konigsberg: ok, lemberg: ok, kyzyl: ok}
   italy-1871:
@@ -1156,57 +1163,57 @@ zones:
     inside: {rome: ok, venice: ok, tripoli: ok, benghazi: ok, kufra: ok, rhodes: ok}
     outside: {trento: ok, trieste: ok, bodrum: ok, cairo: ok, tunis: ok}
   ottoman-1878:
-    lines: [35, 40, 45, 46, 47, 60, 61, 62, 63, 65, 66, 68, 69, 70, 71, 77, 78, 79, 81, 87, 88, 92, 93, 94, 96, 97, 98]
-    cut_by: [26, 27, 28, 29, 36, 37, 38, 39, 41, 42, 52, 53, 54, 59, 64, 67, 80, 95]
-    edge_km: 33953
+    lines: [35, 40, 45, 46, 60, 61, 62, 63, 70, 71, 77, 79, 81, 87, 88, 92, 93, 94, 96, 97]
+    cut_by: [26, 27, 28, 29, 36, 37, 38, 39, 41, 42, 47, 52, 53, 54, 59, 64, 65, 66, 67, 68, 69, 78, 80, 95, 98]
+    edge_km: 30373
     sourced_km: 0
-    estimated_km: 9121
-    other_km: 24832
+    estimated_km: 6096
+    other_km: 24277
     inside: {constantinople: ok, salonika: ok, adrianople: ok, skopje: ok, janina: ok, larissa: ok, novipazar: ok, pljevlja: ok, pristina: ok, scutari: ok, baghdad: ok, damascus: ok, tripoli: ok, medina: ok, sanaa: ok, heraklion: ok, mytilene: ok, rhodes: ok, hofuf: ok, kardzhali: ok}
     outside: {nicosia: ok, sofia: ok, plovdiv: ok, sarajevo: ok, kars: ok, batum: ok, athens: ok, cairo: ok, tunis: ok, belgrade: ok, nis: ok, bucharest: ok, aden: ok, kuwait: ok, cetinje: ok, kotor: ok}
   ottoman-1881:
-    lines: [35, 40, 45, 46, 47, 60, 61, 62, 63, 65, 66, 68, 69, 70, 71, 77, 78, 79, 81, 87, 88, 89, 90, 91, 92, 93, 94, 96, 97, 98]
-    cut_by: [26, 27, 28, 29, 36, 37, 38, 39, 41, 42, 52, 53, 54, 59, 64, 67, 80, 95]
-    edge_km: 34307
+    lines: [35, 40, 45, 46, 60, 61, 62, 63, 70, 71, 77, 79, 81, 88, 89, 90, 91, 92, 93, 94, 96, 97]
+    cut_by: [26, 27, 28, 29, 36, 37, 38, 39, 41, 42, 47, 52, 53, 54, 59, 64, 65, 66, 67, 68, 69, 78, 80, 87, 95, 98]
+    edge_km: 30175
     sourced_km: 0
-    estimated_km: 9200
-    other_km: 25107
+    estimated_km: 6163
+    other_km: 24012
     inside: {constantinople: ok, salonika: ok, janina: ok, preveza: ok, elassona: ok, metsovo: ok, tripoli: ok, heraklion: ok, rhodes: ok}
     outside: {larissa: ok, arta: ok, trikala: ok, nicosia: ok, sofia: ok, plovdiv: ok, kars: ok}
   ottoman-1912:
-    lines: [40, 45, 46, 47, 60, 61, 62, 63, 65, 66, 68, 69, 70, 71, 77, 78, 79, 81, 87, 88, 89, 90, 91, 92, 93, 94, 96, 97, 98]
-    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 41, 42, 52, 53, 54, 59, 64, 67, 80, 95]
-    edge_km: 29039
+    lines: [40, 45, 46, 60, 61, 62, 63, 70, 71, 77, 79, 81, 88, 89, 90, 91, 92, 93, 94, 96, 97]
+    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 41, 42, 47, 52, 53, 54, 59, 64, 65, 66, 67, 68, 69, 78, 80, 87, 95, 98]
+    edge_km: 23288
     sourced_km: 0
-    estimated_km: 7784
-    other_km: 21255
+    estimated_km: 4747
+    other_km: 18541
     inside: {constantinople: ok, salonika: ok, skopje: ok, janina: ok, heraklion: ok, mytilene: ok, baghdad: ok}
     outside: {tripoli: ok, benghazi: ok, rhodes: ok, larissa: ok, plovdiv: ok}
   ottoman-1912-armistice:
-    lines: [45, 46, 47, 71, 81, 88, 94, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
-    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 40, 41, 42, 52, 53, 54, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 77, 78, 79, 80, 87, 89, 90, 91, 92, 93, 95]
-    edge_km: 19085
+    lines: [45, 46, 71, 81, 88, 94, 96, 97, 99, 100, 101, 102, 103, 104, 105, 106]
+    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 40, 41, 42, 47, 52, 53, 54, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 77, 78, 79, 80, 87, 89, 90, 91, 92, 93, 95, 98, 107]
+    edge_km: 19106
     sourced_km: 0
-    estimated_km: 4589
-    other_km: 14496
+    estimated_km: 3946
+    other_km: 15160
     inside: {constantinople: ok, adrianople: ok, janina: ok, scutari: ok, gallipoli: ok, valona: ok, heraklion: ok, baghdad: ok}
     outside: {salonika: ok, skopje: ok, kirkkilisse: ok, luleburgas: ok, durazzo: ok, catalca: ok, korce: ok, mytilene: ok}
   ottoman-1913-london:
-    lines: [45, 46, 47, 81, 88, 94, 98, 108, 109]
-    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 40, 41, 42, 52, 53, 54, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 77, 78, 79, 80, 87, 89, 90, 91, 92, 93, 95, 96, 97]
-    edge_km: 16024
+    lines: [45, 46, 81, 88, 94, 108, 109]
+    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 40, 41, 42, 47, 52, 53, 54, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 77, 78, 79, 80, 87, 89, 90, 91, 92, 93, 95, 96, 97, 98]
+    edge_km: 16522
     sourced_km: 195
-    estimated_km: 3259
-    other_km: 12570
+    estimated_km: 2733
+    other_km: 13594
     inside: {constantinople: ok, gallipoli: ok, baghdad: ok}
     outside: {adrianople: ok, kirkkilisse: ok, salonika: ok, heraklion: ok, hofuf: ok}
   ottoman-1913:
-    lines: [45, 46, 47, 79, 81, 88, 94, 98, 112, 113, 114]
-    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 40, 41, 42, 52, 53, 54, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 77, 78, 80, 87, 89, 90, 91, 92, 93, 95, 96, 97]
-    edge_km: 16989
+    lines: [45, 46, 79, 81, 88, 94, 112, 113, 114]
+    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 40, 41, 42, 47, 52, 53, 54, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 77, 78, 80, 87, 89, 90, 91, 92, 93, 95, 96, 97, 98]
+    edge_km: 16745
     sourced_km: 174
-    estimated_km: 3000
-    other_km: 13815
+    estimated_km: 2751
+    other_km: 13820
     inside: {constantinople: ok, adrianople: ok, kirkkilisse: ok, luleburgas: ok, gallipoli: ok}
     outside: {dedeagatch: ok, salonika: ok, kavala: ok, heraklion: ok, hofuf: ok}
   eastern-rumelia-1878:
@@ -1221,45 +1228,45 @@ zones:
   bulgaria-1878:
     lines: [64, 65, 66, 77, 78]
     cut_by: [67, 81]
-    edge_km: 1560
+    edge_km: 1554
     sourced_km: 0
-    estimated_km: 591
-    other_km: 969
+    estimated_km: 587
+    other_km: 967
     inside: {sofia: ok, tarnovo: ok, varna: ok, vidin: ok, ruse: ok, tsaribrod: ok, bosilegrad: ok, kyustendil: ok, silistra: ok}
     outside: {plovdiv: ok, burgas: ok, constanta: ok, nis: ok, blagoevgrad: ok, pirot: ok}
   bulgaria-1885:
     lines: [64, 65, 66, 77, 78, 79]
     cut_by: [67, 80, 81]
-    edge_km: 1676
+    edge_km: 1671
     sourced_km: 0
-    estimated_km: 570
-    other_km: 1106
+    estimated_km: 566
+    other_km: 1105
     inside: {sofia: ok, plovdiv: ok, burgas: ok, varna: ok, tsaribrod: ok, silistra: ok}
     outside: {kardzhali: ok, blagoevgrad: ok, malkotarnovo: ok, adrianople: ok, constanta: ok}
   bulgaria-1913:
     lines: [64, 65, 66, 75, 76, 82, 83, 84, 85, 86]
     cut_by: [67]
-    edge_km: 2203
+    edge_km: 2198
     sourced_km: 259
-    estimated_km: 222
-    other_km: 1722
+    estimated_km: 218
+    other_km: 1721
     inside: {sofia: ok, plovdiv: ok, dedeagatch: ok, xanthi: ok, strumica: ok, kardzhali: ok, blagoevgrad: ok, malkotarnovo: ok, tsaribrod: ok}
     outside: {silistra: ok, balchik: ok, dobrich: ok, tutrakan: ok, kavala: ok, adrianople: ok, stip: ok, kocani: ok}
   serbia-1878:
     lines: [59, 61, 62, 63, 64, 65, 66]
     cut_by: [67]
-    edge_km: 1221
+    edge_km: 1220
     sourced_km: 0
-    estimated_km: 625
-    other_km: 596
+    estimated_km: 623
+    other_km: 597
     inside: {belgrade: ok, nis: ok, kragujevac: ok, vranje: ok, pirot: ok, kursumlija: ok}
     outside: {novisad: ok, novipazar: ok, pristina: ok, skopje: ok, tsaribrod: ok, bosilegrad: ok, sarajevo: ok}
   serbia-1913:
     lines: [59, 60, 64, 65, 66, 72, 73, 74, 82, 83]
     cut_by: [67]
-    edge_km: 2010
-    sourced_km: 56
-    estimated_km: 541
+    edge_km: 1988
+    sourced_km: 36
+    estimated_km: 539
     other_km: 1413
     inside: {belgrade: ok, nis: ok, skopje: ok, novipazar: ok, pristina: ok, prizren: ok, bitola: ok, ohrid: ok, stip: ok, kocani: ok, debar: ok}
     outside: {strumica: ok, pec: ok, djakova: ok, pljevlja: ok, novisad: ok, scutari: ok, tsaribrod: ok}
@@ -1273,10 +1280,10 @@ zones:
     outside: {kotor: ok, budva: ok, pljevlja: ok, bijelopolje: ok, scutari: ok, plav: ok}
   montenegro-1913:
     lines: [68, 69, 72, 73, 74]
-    edge_km: 797
-    sourced_km: 90
+    edge_km: 785
+    sourced_km: 80
     estimated_km: 173
-    other_km: 534
+    other_km: 532
     inside: {cetinje: ok, podgorica: ok, pljevlja: ok, bijelopolje: ok, plav: ok, pec: ok, djakova: ok}
     outside: {scutari: ok, kotor: ok, prizren: ok, novipazar: ok}
   romania-1878:
@@ -1299,27 +1306,27 @@ zones:
     outside: {varna: ok, ruse: ok, brasov: ok, izmail: ok}
   greece-1864:
     lines: [87, 88]
-    edge_km: 5526
+    edge_km: 5523
     sourced_km: 0
     estimated_km: 168
-    other_km: 5358
+    other_km: 5355
     inside: {athens: ok, patras: ok, corfu: ok, lamia: ok, syros: ok, skiathos: ok}
     outside: {larissa: ok, volos: ok, arta: ok, preveza: ok, heraklion: ok, mytilene: ok, rhodes: ok}
   greece-1881:
     lines: [87, 88, 89, 90, 91]
-    edge_km: 5880
+    edge_km: 5877
     sourced_km: 0
     estimated_km: 247
-    other_km: 5633
+    other_km: 5630
     inside: {athens: ok, corfu: ok, larissa: ok, volos: ok, arta: ok, trikala: ok}
     outside: {preveza: ok, elassona: ok, janina: ok, salonika: ok, heraklion: ok, metsovo: ok, mytilene: ok}
   greece-1913:
     lines: [84, 85]
     cut_by: [86]
-    edge_km: 9200
+    edge_km: 9197
     sourced_km: 111
     estimated_km: 4
-    other_km: 9085
+    other_km: 9082
     inside: {athens: ok, salonika: ok, janina: ok, kavala: ok, heraklion: ok, mytilene: ok, chios: ok, samos: ok}
     outside: {dedeagatch: ok, xanthi: ok, rhodes: ok, korce: ok, gjirokaster: ok, bitola: ok}
   albania-1913:
@@ -1331,21 +1338,21 @@ zones:
     inside: {scutari: ok, durazzo: ok, valona: ok, tirana: ok, korce: ok, gjirokaster: ok}
     outside: {debar: ok, djakova: ok, prizren: ok, janina: ok, ohrid: ok}
   balkan-league-1912:
-    lines: [40, 60, 61, 62, 63, 65, 66, 68, 69, 70, 71, 77, 78, 79, 81, 87, 88, 89, 90, 91, 92, 93, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107]
-    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 41, 42, 45, 46, 47, 52, 53, 54, 59, 64, 67, 80, 94, 95, 96, 97]
-    edge_km: 16376
+    lines: [40, 60, 61, 62, 63, 70, 71, 77, 79, 81, 88, 89, 90, 91, 92, 93, 99, 100, 101, 102, 103, 104, 105, 106]
+    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 41, 42, 45, 46, 47, 52, 53, 54, 59, 64, 65, 66, 67, 68, 69, 78, 80, 87, 94, 95, 96, 97, 98, 107]
+    edge_km: 5324
     sourced_km: 0
-    estimated_km: 4558
-    other_km: 11818
+    estimated_km: 1937
+    other_km: 3387
     inside: {salonika: ok, skopje: ok, bitola: ok, pristina: ok, novipazar: ok, kirkkilisse: ok, luleburgas: ok, durazzo: ok, kavala: ok, mytilene: ok}
     outside: {adrianople: ok, janina: ok, scutari: ok, constantinople: ok, valona: ok, gallipoli: ok, heraklion: ok}
   balkan-league-1913:
-    lines: [40, 60, 61, 62, 63, 65, 66, 68, 69, 70, 71, 77, 78, 79, 81, 87, 88, 89, 90, 91, 92, 93, 98, 108, 109, 110]
-    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 41, 42, 45, 46, 47, 52, 53, 54, 59, 64, 67, 80, 94, 95, 96, 97, 111]
-    edge_km: 15816
+    lines: [40, 60, 61, 62, 63, 70, 71, 77, 79, 81, 88, 89, 90, 91, 92, 93, 108, 109, 110]
+    cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 41, 42, 45, 46, 47, 52, 53, 54, 59, 64, 65, 66, 67, 68, 69, 78, 80, 87, 94, 95, 96, 97, 98, 111]
+    edge_km: 5455
     sourced_km: 195
-    estimated_km: 4150
-    other_km: 11471
+    estimated_km: 1631
+    other_km: 3629
     inside: {adrianople: ok, janina: ok, salonika: ok, skopje: ok, kirkkilisse: ok, heraklion: ok, mytilene: ok}
     outside: {scutari: ok, durazzo: ok, constantinople: ok, gallipoli: ok, valona: ok}
   belgium-1839:
@@ -1375,10 +1382,10 @@ zones:
     outside: {metz: ok}
   other-states-1871:
     lines: [18, 19]
-    edge_km: 48572
+    edge_km: 48569
     sourced_km: 0
     estimated_km: 116
-    other_km: 48456
+    other_km: 48453
     inside: {madrid: ok, lisbon: ok, bern: ok, copenhagen: ok, stockholm: ok, oslo: ok, ribe: ok, kolding: ok}
     outside: {haderslev: ok, gibraltar: ok, flensburg: ok}
   morocco-1905:
@@ -1393,39 +1400,39 @@ zones:
   japan-1895:
     lines: [52, 115]
     cut_by: [116]
-    edge_km: 18830
+    edge_km: 18814
     sourced_km: 0
     estimated_km: 337
-    other_km: 18493
+    other_km: 18477
     inside: {tokyo: ok, taipei: ok}
     outside: {seoul: ok, toyohara: ok}
   korea-1902:
     lines: [117, 118]
-    edge_km: 8062
+    edge_km: 8061
     sourced_km: 0
     estimated_km: 1685
-    other_km: 6377
+    other_km: 6376
     inside: {seoul: ok}
     outside: {portarthur: ok, vladivostok: ok}
   china-1902:
     lines: [53, 54]
-    edge_km: 33946
+    edge_km: 33944
     sourced_km: 0
     estimated_km: 919
-    other_km: 33027
+    other_km: 33025
     inside: {beijing: ok, lhasa: ok, urga: ok, kyzyl: ok}
     outside: {seoul: ok, taipei: ok, vladivostok: ok}
   persia-1907:
-    lines: [119]
+    lines: [119, 121]
     cut_by: [120]
-    edge_km: 8420
+    edge_km: 8469
     sourced_km: 0
-    estimated_km: 1689
-    other_km: 6731
+    estimated_km: 1836
+    other_km: 6633
     inside: {tehran: ok, isfahan: ok, shiraz: ok}
     outside: {herat: ok, baghdad: ok}
   russian-sphere-1907:
-    lines: [119, 120, 121, 122]
+    lines: [119, 120, 122, 123]
     edge_km: 4914
     sourced_km: 1629
     estimated_km: 927
@@ -1433,7 +1440,7 @@ zones:
     inside: {tehran: ok, tabriz: ok, mashhad: ok}
     outside: {shiraz: ok, zahedan: ok, baghdad: ok}
   british-sphere-1907:
-    lines: [123, 124]
+    lines: [124, 125]
     cut_by: [119, 120]
     edge_km: 2791
     sourced_km: 831
@@ -1442,7 +1449,7 @@ zones:
     inside: {zahedan: ok}
     outside: {tehran: ok, shiraz: ok, mashhad: ok, herat: ok}
   afghanistan-1907:
-    lines: [125, 126]
+    lines: [126, 127]
     edge_km: 5228
     sourced_km: 0
     estimated_km: 2725
@@ -1452,6 +1459,6 @@ zones:
 totals:
   zones: 56
   sourced_lines: 10
-  estimated_lines: 116
+  estimated_lines: 117
   sourced_km: 4539
-  estimated_km: 63756
+  estimated_km: 59165

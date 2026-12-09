@@ -1,0 +1,29 @@
+step: build
+task: audit-story
+status: faults
+build: "harita check prints ok, and harita build --story ww1-west-1914-1915 builds. No --strict: the images of this story are found later, and every warning the build printed is a placeholder that waits. No --no-store build was needed."
+fixed:
+  "texts 010": 1    # the-armies-deploy: historians named in the body
+  "texts 060": 1    # the-flank-closed: official accounts reported in the body
+  "battle 040 marne-1914": 1    # marne-to-the-aisne: historians named with the losses
+  "battle 080 second-ypres-1915": 2    # gravenstafel and frezenberg: sources named with figures
+sent_back:
+  "maps 060": 1     # the-yser: the flood cannot be seen at phone size
+plan_faults:
+  - file: "content/ww1-west-1914-1915/.plan (the 090 section plan: the third-artois-1915 card on the Loos card page artois-and-loos)"
+    wrong: "The page that holds the Loos card tells the Third Battle of Artois through to mid-October, including the French at Point 140 on 28 September and the Guard Corps sent to Vimy. The Loos phase pages that follow start again at 25 and 26 September, and loos-the-reserves says the Guard Corps comes in piecemeal. So the card page runs past where the fighting starts, and the story goes back in time."
+    against: "agents/text.md, 'A battle with phase pages' and 'No page goes back'; claims 090.22-090.29 for Artois."
+    proposal: "Tell Third Artois on its own page, or keep it on the card page only to 25 September and tell its end on loos-the-reserves or the-end-of-1915."
+  - file: "content/ww1-west-1914-1915/.plan/rules.md, Telling: Losses"
+    wrong: "Five texts named a historian or an official history in the body ('the historian Holger Herwig counts', 'the British official account judges', 'by a Canadian count'). Two of these were put in by earlier reviewers to give a figure 'its standing', citing this rule. rules_lint lets all of them pass."
+    against: "agents/text.md, 'Who says it': no historian in the body."
+    proposal: "Have the rule say that a figure's standing is told as 'by one count' or as a range, never with its author. Teach story/validators/rules_lint.py the forms 'the historian X', 'official account/history' and 'by a <nationality> count'. Since the same kind of fault turned up five times, this is a fault of the process."
+unresolved:
+  - "German plan of 1914 (Schlieffen dispute): told as disputed on the-armies-deploy and what-the-marne-settled (010.5, 040.40)."
+  - "The day Liège city fell, 6 or 7 August: told as either on liege-to-brussels and on the card (010.19)."
+  - "Who decided the German retreat of 9 September: told as in doubt on marne-the-retreat-ordered (040.34)."
+  - "The weight of the taxis of the Marne: told as disputed on marne-the-gap (040.19)."
+  - "What the Marne settled: told as argued on what-the-marne-settled."
+  - "Le Cateau, the quarrel between Sir John French and Smith-Dorrien, and its losses: told as in doubt on le-cateau (030.24)."
+  - "The singing volunteers at Langemarck, and the Prussian Guard attacking alone on 11 November: told as disputed on first-ypres-langemarck and first-ypres-nonne-bosschen (060.44)."
+  - "Whether Falkenhayn foresaw the autumn offensive of 1915: told both ways on the-plan-for-the-autumn (090.6)."

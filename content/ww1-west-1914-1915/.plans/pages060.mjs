@@ -21,7 +21,7 @@ const P = {
 const pages = [
   { dir: '010-the-yser', id: 'the-yser',
     title: 'The Yser', date: '16 October – 10 November 1914', when: '1914-10-16',
-    bbox: [2.55, 50.90, 3.05, 51.22], battle: 'yser-1914',
+    bbox: [2.70, 50.99, 2.92, 51.16], battle: 'yser-1914',
     zones: ['occupied-1914-10-19', 'belgium-1914-10-31', 'france-1914-10-19', 'yser-inundation'],
     markers: {
       'nieuwpoort-yser': { lnglat: P.nieuwpoortSluices, icon: 'waves', color: 'belgian', label: 'Nieuwpoort', rank: 2,

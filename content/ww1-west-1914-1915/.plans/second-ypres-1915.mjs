@@ -158,8 +158,8 @@ writePlan(page('022-second-ypres-st-julien', 'Second Ypres: St Julien and the wi
   },
 });
 
-// --- 3. Frezenberg, 8–13 May, and Bellewaarde, 24–25 May ---
-writePlan(page('023-second-ypres-frezenberg', 'Second Ypres: Frezenberg and Bellewaarde', '8–25 May 1915', '1915-05-08',
+// --- 3. Hill 60, 5 May, Frezenberg, 8–13 May, and Bellewaarde, 24–25 May ---
+writePlan(page('023-second-ypres-frezenberg', 'Second Ypres: Frezenberg and Bellewaarde', '5–25 May 1915', '1915-05-05',
   [['edmonds', 'ch. XVI–XVIII'], ['wiki']]), {
   bbox,
   emblem: {
@@ -184,6 +184,7 @@ writePlan(page('023-second-ypres-frezenberg', 'Second Ypres: Frezenberg and Bell
     clashes: [{ at: [2.947, 50.867], size: 250 }, { at: [2.951, 50.846], size: 250 }, { at: [2.921, 50.8805], size: 220 }],
   },
   markers: {
+    'second-ypres-frezenberg-hill-60': mark([2.9285, 50.8245], 'Hill 60', 'Retaken with gas, 5 May', 'german', 'map-pin'),
     'second-ypres-frezenberg-ypres': mark(PL.ypres, 'Ypres', 'Held, under fire from three sides', 'british', 'map-pin'),
     'second-ypres-frezenberg-frezenberg': mark([2.958, 50.861], 'Frezenberg', 'Ridge lost on 8 May', 'german', 'map-pin'),
     'second-ypres-frezenberg-hooge': mark([2.937, 50.849], 'Hooge', 'Gas front starts south of it', 'british', 'map-pin'),

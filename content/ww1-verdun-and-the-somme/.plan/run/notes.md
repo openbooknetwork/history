@@ -6,3 +6,4 @@
 - The first build "so no agent starts cold" ends with `no pages`: a story with a brief alone has nothing to build. Nothing was warmed.
 - The container was restarted in the middle of `plan`, while the map-architect worked: the launcher, its agents and the server stopped. The files stayed. The session plan-20261208T231641-22033275 died with the server and left no manifest to restore, so `plan` was started again in a new session, whose checks read the disk.
 - The restart left an empty record of the agent it cut (.winslow/local/agents/): the cost sum passes over it, so that session's cost is not counted.
+- The `build` launcher was stopped after two hours, the limit on a background command, with agents at work (battle implementors and auditors of 030 and 050). The session build-20261209T000652-3ccec246 stayed, and the launcher was run again with `--session`.

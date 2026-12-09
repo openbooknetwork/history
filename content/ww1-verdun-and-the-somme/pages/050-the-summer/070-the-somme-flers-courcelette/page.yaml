@@ -1,0 +1,36 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-september-1916.mjs. Change it there and run it again.
+title: "The Somme: Flers and Courcelette"
+date: "15 September 1916"
+when: 1916-09-15
+zones: []
+routes: []
+sources:
+  - "Wikipedia, “Battle of Flers–Courcelette”"
+  - "Wikipedia, “Battle of the Somme”"
+bbox: [2.645, 49.972, 2.94, 50.095]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.735, 50.09], [2.705, 50.087], [2.686, 50.08], [2.673, 50.071], [2.667, 50.056], [2.664, 50.04], [2.659, 50.02], [2.652, 50], [2.648, 49.985]], width: 60, id: ancre, name: The Ancre}
+  units:
+    - {side: british, type: infantry, at: [2.744, 50.061], width: 1700, depth: 600, facing: 25, id: canadian-corps, name: 'Canadian Corps, the right of Gough’s Reserve Army: takes Courcelette'}
+    - {side: british, type: infantry, at: [2.772, 50.0575], width: 2300, depth: 600, facing: 25, id: iii-corps, name: 'III Corps of Rawlinson’s Fourth Army, the 15th (Scottish), 50th and 47th divisions: takes Martinpuich and High Wood'}
+    - {side: british, type: infantry, at: [2.811, 50.0505], width: 2300, depth: 600, facing: 25, id: xv-corps, name: 'XV Corps of the Fourth Army, the New Zealand, 41st and 14th (Light) divisions: takes Flers'}
+    - {side: british, type: armour, at: [2.807, 50.0435], width: 900, depth: 480, facing: 25, id: tanks, name: 'The tanks: 49 assembled, 36 reached the British front line, 27 crossed no man’s land, six reached the third objective'}
+    - {side: british, type: infantry, at: [2.838, 50.0255], width: 2200, depth: 600, facing: 50, id: xiv-corps, name: 'XIV Corps of the Fourth Army, the Guards, 6th and 56th divisions: held at the Quadrilateral east of Ginchy'}
+    - {side: french, type: infantry, at: [2.893, 49.997], width: 4200, depth: 600, facing: 35, id: french-sixth-army, name: 'French Sixth Army under Fayolle, pausing after its attack of 12 September'}
+    - {side: german, type: infantry, at: [2.742, 50.0745], width: 1700, depth: 600, facing: 205, id: res-45-division, name: '45th Reserve Division of Below’s 1st Army, Reserve Infantry Regiments 211 and 210: driven out of Courcelette'}
+    - {side: german, type: infantry, at: [2.774, 50.0705], width: 1700, depth: 600, facing: 205, id: bav-3-division, name: '3rd Bavarian Division of the 1st Army: loses Martinpuich and High Wood'}
+    - {side: german, type: infantry, at: [2.805, 50.069], width: 1500, depth: 600, facing: 205, id: bav-4-division, name: '4th Bavarian Division of the 1st Army: loses Flers and counter-attacks at 2:30 p.m.'}
+    - {side: german, type: infantry, at: [2.836, 50.068], width: 1500, depth: 600, facing: 205, id: bav-6-division, name: '6th Bavarian Division of the 1st Army, up from Le Transloy: holds Gird Trench beyond Flers'}
+    - {side: german, type: infantry, at: [2.857, 50.037], width: 1700, depth: 600, facing: 230, id: bav-5-division, name: '5th Bavarian Division of the 1st Army: holds before Ginchy'}
+  arrows:
+    - {side: british, path: [[2.748, 50.049], [2.746, 50.054], [2.745, 50.0585]], width: 260, id: canadian-advance, name: 'The Canadians take the sugar factory, then Courcelette at about 6 p.m.'}
+    - {side: british, path: [[2.772, 50.045], [2.771, 50.05], [2.771, 50.0545]], width: 260, id: iii-corps-advance, name: 'III Corps takes High Wood by 1 p.m., and Martinpuich'}
+    - {side: british, path: [[2.809, 50.0465], [2.816, 50.051], [2.82, 50.0545]], width: 200, id: d16, name: 'Tank D16 enters Flers at 8:20 a.m., the 122nd Brigade behind it'}
+    - {side: german, path: [[2.884, 50.068], [2.862, 50.07], [2.846, 50.069]], width: 220, id: bav-6-up, name: The 6th Bavarian Division comes up from Le Transloy from 1 p.m.}
+    - {side: german, path: [[2.742, 50.064], [2.742, 50.068], [2.742, 50.0715]], width: 200, id: res-45-retreat, name: The 45th Reserve Division is driven from Courcelette, style: dashed}
+  clashes:
+    - {at: [2.809, 50.0635], size: 450}
+    - {at: [2.849, 50.032], size: 450}
+markers: [the-somme-flers-courcelette-gough, the-somme-flers-courcelette-rawlinson, the-somme-flers-courcelette-russell, the-somme-flers-courcelette-flers, the-somme-flers-courcelette-below, the-somme-flers-courcelette-fayolle]

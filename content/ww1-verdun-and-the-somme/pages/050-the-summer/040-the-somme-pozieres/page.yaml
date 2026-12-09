@@ -1,0 +1,35 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-ridge-1916.mjs. Change it there and run it again.
+title: "The Somme: Pozières"
+date: "23 July – September 1916"
+when: 1916-07-23
+zones: []
+routes: []
+sources:
+  - "Wikipedia, “Battle of Pozières”"
+  - "Wikipedia, “Battle of the Somme”"
+  - "Wikipedia, “Battle of Bazentin Ridge”"
+  - "Wikipedia, “Battle of Delville Wood”"
+bbox: [2.684, 50.026, 2.77, 50.064]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, width: 25, id: albert-bapaume-road, name: The Albert–Bapaume road, path: [[2.69, 50.0205], [2.708, 50.03], [2.725, 50.04], [2.742, 50.051], [2.758, 50.061], [2.768, 50.067]]}
+    - {side: neutral, style: trench, width: 40, id: og-lines, name: 'The O.G. Lines, the old German second line', path: [[2.7325, 50.033], [2.7345, 50.04], [2.7375, 50.048], [2.74, 50.0545]]}
+  units:
+    - {side: british, type: infantry, at: [2.7135, 50.04], width: 500, depth: 250, facing: 0, id: 1st-australian-division, name: '1st Australian Division, in Pozières'}
+    - {side: british, type: infantry, at: [2.7342, 50.0395], width: 600, depth: 250, facing: 90, id: 2nd-australian-division, name: '2nd Australian Division, on the O.G. Lines'}
+    - {side: british, type: infantry, at: [2.713, 50.049], width: 700, depth: 250, facing: 320, id: 4th-australian-division, name: '4th Australian Division, north towards Mouquet Farm'}
+    - {side: british, type: infantry, at: [2.6995, 50.0455], width: 700, depth: 250, facing: 20, id: canadian-corps, name: 'Canadian Corps, taking over from the Australians on the ridge in September'}
+    - {side: german, type: infantry, at: [2.725, 50.053], width: 500, depth: 220, facing: 200, id: 117th-division, name: 'German 117th Division, out of Pozières'}
+    - {side: german, type: infantry, at: [2.752, 50.0395], width: 800, depth: 280, facing: 270, id: ix-corps, name: 'German IX Corps, before the O.G. Lines'}
+    - {side: german, type: artillery, at: [2.762, 50.056], width: 600, depth: 200, facing: 230, id: iv-corps-guns, name: Guns of the German IV Corps}
+  arrows:
+    - {side: british, path: [[2.715, 50.0325], [2.7147, 50.0355], [2.7143, 50.0383]], width: 100, id: 1st-australian-division-attack, name: 'The 1st Australian Division attacks Pozières from the south just after midnight, 23 July'}
+    - {side: german, path: [[2.725, 50.045], [2.725, 50.048], [2.725, 50.0515]], width: 80, id: 117th-division-retreat, name: The German 117th Division loses Pozières, style: dashed}
+    - {side: german, path: [[2.758, 50.0545], [2.744, 50.05], [2.733, 50.0455]], width: 80, id: iv-corps-fire, name: The IV Corps shells the village and its approaches, style: fire}
+    - {side: british, path: [[2.7336, 50.03], [2.734, 50.033], [2.7343, 50.036]], width: 90, id: 2nd-australian-division-attack, name: 'The 2nd Australian Division attacks the O.G. Lines, 29 July and 4 August'}
+    - {side: german, path: [[2.7475, 50.0395], [2.7448, 50.0395], [2.742, 50.0395]], width: 80, id: ix-corps-attack, name: 'The last German counter-attack, at dawn on 7 August'}
+    - {side: british, path: [[2.7138, 50.0425], [2.7136, 50.0445], [2.7133, 50.0465]], width: 90, id: 4th-australian-division-advance, name: The Australians push north along the ridge towards Mouquet Farm}
+  clashes:
+    - {at: [2.74, 50.0395], size: 180}
+markers: [the-somme-pozieres-gough, the-somme-pozieres-mouquet-farm, the-somme-pozieres-thiepval, the-somme-pozieres-pozieres]

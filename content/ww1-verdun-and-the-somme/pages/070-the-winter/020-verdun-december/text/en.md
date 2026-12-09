@@ -1,0 +1,9 @@
+Since 24 October [Fort Douaumont](@douaumont-december) has been French again, but north of it, on the right bank of the Meuse, the Germans still hold a belt of villages and hills. The French generals Philippe Pétain and Robert Nivelle plan an attack to take them, and General Charles Mangin commands it.
+
+@image mangin-portrait
+
+For six days 827 French guns fire 1,169,000 shells. Five German divisions with 533 guns hold the line, two of them down to about 3,000 infantry each instead of about 7,000. At 10 a.m. on 15 December four French divisions go forward, with four more in reserve and 740 heavy guns behind them. Two creeping barrages walk ahead of the infantry, shrapnel close in front and high explosive beyond, and both close on a fixed barrage along the German second line, so the defenders can neither retreat nor be reinforced. Fort Douaumont's 155 mm gun turret, now repaired, joins the French fire.
+
+In very bad weather the German defence collapses. Many defenders are still under cover when the French infantry reach them, and are taken prisoner. The French take back [Vacherauville](@vacherauville) and [Louvemont](@louvemont), both in German hands since February, and take [Hardaumont](@hardaumont) and the [Côte du Poivre](@cote-du-poivre) as well. German reserves arrive only in the evening. By nightfall on 16 December the French have dug in on a new line two or three kilometres north of the fort, from [Bezonvaux](@bezonvaux) to the Côte du Poivre. Every height that looks down on Verdun is French again.
+
+By one count the French take 11,387 prisoners and 115 guns; by another, the five German front divisions lose 13,500 of their 21,000 men, most of them as prisoners. When captured German officers complain of their poor comfort, Mangin answers: "We do regret it, gentlemen, but then we did not expect so many of you." On 16 December the Germans dismiss Ewald von Lochow, commander of their 5th Army, and Hans von Zwehl, of the XIV Reserve Corps.

@@ -6,6 +6,6 @@ Round the town, on high ground 2.5 to 8 km out, stand some 28 forts and smaller 
 
 The first two French lines curve round the north of the town some 10 km away, from [Brabant](@brabant) on the Meuse to [Ornes](@ornes). In the [Bois des Caures](@caures-line), with [Samogneux](@samogneux) behind it, stand the 56th and 59th battalions of chasseurs under Émile Driant, the deputy who warned at the end of 1915 that the defences were weak. East of it lies the [Bois de l'Herbebois](@bois-de-l-herbebois). General Frédéric-Georges Herr commands the fortified region of Verdun. On the right bank XXX Corps faces north and north-east and II Corps guards the eastern slopes of the Meuse Heights; across the river VII Corps faces north. Herr has 8½ divisions in the line and 2½ close behind. I and XX Corps wait in reserve with General Fernand de Langle de Cary's army group.
 
-Facing the French, the corps of Crown Prince Wilhelm's German 5th Army stand ready from the Meuse to the Woëvre plain, with V Corps behind and about 1,200 guns.
+Facing the French from the Meuse to the Woëvre plain stand the corps of Crown Prince Wilhelm's German 5th Army, with about 1,200 guns. V Corps stands behind them.
 
 @image crown-prince-wilhelm-1916

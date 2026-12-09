@@ -8,4 +8,4 @@ In the same weeks the British army in France changes its commander. On 10 Decemb
 
 @image haig-1915
 
-Where the French and British are to strike is not settled at Chantilly. Haig would rather fight in Flanders, close to his own supply lines, where clearing the Belgian coast would also end the danger of German submarines operating from it. In January Joffre accepts a British main effort there. In February the plan changes: on 14 February 1916 the two commanders agree on a joint offensive astride the river [Somme](@the-somme-junction), where the British and French armies meet.
+Where the French and British are to strike is not settled at Chantilly. Haig would rather fight in Flanders, to win back the Belgian coast and the German naval bases on it. In January Joffre accepts a British main effort there. In February the plan changes: on 14 February 1916 the two commanders agree on a joint offensive astride the river [Somme](@the-somme-junction), where the British and French armies meet.

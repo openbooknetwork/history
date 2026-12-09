@@ -10,4 +10,4 @@ In the north the shelling fails. In places the German wire still stands. The Ger
 
 South of them, on the French front astride the river, the guns do far better. Émile Fayolle's Sixth Army has about ten heavy batteries to each kilometre of front, much more high-explosive shell than the British, and gunners with far more experience. Its shelling all but wrecks the German defences in front of it, and kills many German soldiers in their shelters.
 
-At 7.30 on 1 July the guns are to lift and the infantry to go over, in what the British call the Battle of Albert.
+At 7:30 a.m. on 1 July the guns are to lift and the infantry to go over, in what the British call the Battle of Albert.

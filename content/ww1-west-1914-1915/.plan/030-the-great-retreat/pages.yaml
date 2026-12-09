@@ -4,19 +4,21 @@
   when: 1914-08-24
   tells: >-
     The BEF and the French Fifth Army of Lanrezac fall back south from Mons and the Sambre on foot, the two British
-    corps parted by the Forest of Mormal; on 25 August Joffre gives up his plan of attack and begins to gather a new
-    army, the Sixth, on his left.
-  markers: [bavay, forest-of-mormal, landrecies, le-cateau, aulnoye, avesnes, amiens]
+    corps parted by the Forest of Mormal and I Corps attacked at Landrecies on the night of the 25th; on 25 August
+    Joffre puts off any new attack and begins to gather a new army, the Sixth, on his left near Amiens.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9"]
+  markers: [forest-of-mormal, landrecies, le-cateau-halt, avesnes, amiens]
   battles: []
 - id: behind-the-german-right
-  title: "Louvain and the Rear of the German Right"
+  title: "Leuven and the Rear of the German Right"
   date: "25 August – 7 September 1914"
   when: 1914-08-25
   tells: >-
-    Louvain and its university library are burned from 25 August as the Belgians sortie from Antwerp; German corps
-    are left to watch Antwerp and to besiege Maubeuge, which holds out until 7 September, and Moltke sends two corps
-    from the right wing to the East.
-  markers: [louvain-library, malines, hofstade, vilvorde, fort-de-leveau, hautmont]
+    Leuven and its university library are burned from 25 August as the Belgians sortie from Antwerp towards
+    Mechelen and Hofstade; two German reserve corps are left to watch Antwerp and another besieges Maubeuge, which
+    holds out until 7 September, and Moltke sends two corps of the Second and Third Armies to the East.
+  rests_on: ["030.11", "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19"]
+  markers: [leuven-library, mechelen, hofstade, antwerp-1914-08, fort-de-leveau, aachen-1914-08]
   battles:
     - { id: maubeuge-1914, phases: false }
 - id: le-cateau
@@ -24,9 +26,10 @@
   date: "26 August 1914"
   when: 1914-08-26
   tells: >-
-    Smith-Dorrien's II Corps turns and fights Kluck's First Army at Le Cateau, then gets away south; Sir John French
-    and Smith-Dorrien argued for years over the stand.
-  markers: [le-cateau, caudry, landrecies, solesmes, st-quentin]
+    Smith-Dorrien's II Corps turns and fights Kluck's First Army at Le Cateau, then gets away south towards
+    St Quentin; Sir John French and Smith-Dorrien argued for years over the stand.
+  rests_on: ["030.9", "030.10", "030.20", "030.21", "030.22", "030.23", "030.24", "030.25", "030.26", "030.27", "030.28"]
+  markers: [le-cateau, caudry, inchy, st-quentin-retreat]
   battles:
     - { id: le-cateau-1914, phases: false }
 - id: guise
@@ -34,9 +37,10 @@
   date: "29 – 30 August 1914"
   when: 1914-08-29
   tells: >-
-    On Joffre's order the French Fifth Army turns west and north against Bülow's Second Army at Guise and
-    St Quentin, checks it, and then goes on south; the BEF keeps marching.
-  markers: [guise, st-quentin, ribemont, la-fere, noyon]
+    On Joffre's order the French Fifth Army turns west towards St Quentin and north at Guise against Bülow's Second
+    Army, checks it, and then goes on south; the BEF keeps marching.
+  rests_on: ["030.3", "030.8", "030.10", "030.29", "030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36"]
+  markers: [guise, st-quentin, marle, la-fere]
   battles:
     - { id: guise-1914, phases: false }
 - id: the-inward-wheel
@@ -44,9 +48,11 @@
   date: "31 August – 3 September 1914"
   when: 1914-08-31
   tells: >-
-    Kluck wheels his First Army inward to pursue the Fifth Army, passes east of Paris instead of west of it, and
-    crosses the Marne on 3 September, his men worn out and far beyond their railheads.
-  markers: [compiegne, nery, villers-cotterets, chateau-thierry, meaux, la-ferte-sous-jouarre, paris]
+    Kluck wheels his First Army inward to pursue the Fifth Army, crosses the Oise by Compiègne and Noyon, misses the
+    British rearguards at Néry and Villers-Cotterêts, passes east of Paris instead of west of it, and crosses the
+    Marne on 3 September, his men worn out and far beyond their railheads.
+  rests_on: ["030.10", "030.37", "030.38", "030.39", "030.40", "030.41", "030.42", "030.43"]
+  markers: [noyon-1914-08, compiegne, nery, villers-cotterets, chateau-thierry, la-ferte-sous-jouarre, paris-inward-wheel]
   battles: []
 - id: paris
   title: "Paris Holds"
@@ -54,6 +60,8 @@
   when: 1914-09-02
   tells: >-
     The French government leaves for Bordeaux on 2 September and Gallieni holds Paris with Maunoury's Sixth Army;
-    Joffre replaces Lanrezac with Franchet d'Espèrey on 3 September, and on the 4th orders the attack for the 6th.
-  markers: [paris, bordeaux, chantilly, bar-sur-aube, melun, ourcq]
+    Joffre replaces Lanrezac with Franchet d'Espèrey on 3 September, and on the 4th, at Bar-sur-Aube, orders the
+    attack for the 6th.
+  rests_on: ["030.5", "030.7", "030.8", "030.43", "030.44", "030.45", "030.46", "030.47", "030.48", "030.49"]
+  markers: [paris-holds, bordeaux, melun, bar-sur-aube, ourcq]
   battles: []

@@ -1,0 +1,93 @@
+# map.yaml of section 020, the frontiers. All four pages fall in the stage of 20 to 25 August 1914.
+namur:
+  bbox: [4.55, 50.22, 5.20, 50.58]
+  zones: [germany-1914, occupied-1914-08-20, belgium-1914-08-20, france-1914-08-20, netherlands-1914]
+  routes:
+    - id: belgian-4th-division-namur-1914
+      family: belgian
+      stations: [Namur, Bioul, Arbre, Ermeton-sur-Biert, Mariembourg]
+      passage: "Belgian General Staff, The War of 1914: Military Operations of Belgium, IV, '23rd August: Retreat of the Namur Division', and Plate 6"
+      basis: sourced
+  markers:
+    namur-citadel: { name: Namur, what: "Fortress besieged, 21–25 August 1914", basis: sourced }
+    andenne: { name: Andenne, what: "German troops kill 211 civilians, August 1914", basis: sourced, why: "The count is Horne and Kramer's (claim 020.13); no source gives the day, so the note gives the month." }
+    fort-marchovelette: { name: Fort de Marchovelette, what: "Shelled from 21 August; gives up on 23 August 1914", basis: sourced }
+    fort-maizeret: { name: Fort de Maizeret, what: "Shelled from 21 August; ruined by 22–23 August 1914", basis: sourced }
+    fort-suarlee: { name: Fort de Suarlée, what: "One of the last forts; gives up on 25 August 1914", basis: sourced }
+    ermeton-sur-biert: { name: Ermeton-sur-Biert, what: "Belgian rearguard cut off, night of 23–24 August 1914", basis: sourced, why: "The Belgian report and its Plate 6 put the rearguard's encirclement here, on the retreat that began on the night of 23 August (Edmonds: about midnight); no source gives the hour." }
+  unmarked:
+    Bioul: "a station of the Belgian route, named in the text only"
+    Arbre: "a station of the Belgian route, named in the text only"
+    Mariembourg: "the end of the Belgian route in the frame's south, named in the text only"
+    Fort de Cognelée: "the fourth fort shelled first; the page marks two of the four, and the text names it"
+    Fort d'Andoy: "taken on 24 August by one source alone (claim 020.39); named in the text only"
+    Saint-Gérard: "no source read places the Belgian division's junction with the French there (not_found of the claims); the agreed marker saint-gerard is dropped"
+  bare:
+    great-britain-1914: "outside every frame of this page"
+the-ardennes:
+  bbox: [4.75, 49.40, 6.05, 50.05]
+  zones: [germany-1914, occupied-1914-08-20, belgium-1914-08-20, france-1914-08-20, netherlands-1914]
+  routes:
+    - id: french-fourth-army-ardennes-1914
+      family: french
+      stations: [Sedan, Bertrix, Neufchâteau]
+      passage: "Edmonds, Military Operations: France and Belgium 1914, vol. I, ch. I, p. 42 (Joffre to de Langle, 20 August)"
+      basis: reconstruction
+      why: "Edmonds gives the Fourth Army's general direction, Neufchâteau, and the line Bertrix–Tintigny for its advanced guards. The start at Sedan is inferred from the line Montmédy–Sedan–Mézières the army went back to on the 24th, which Doughty (through Wikipedia) calls where it began."
+    - id: french-third-army-ardennes-1914
+      family: french
+      stations: [Longwy, Arlon]
+      passage: "Edmonds, Military Operations: France and Belgium 1914, vol. I, ch. I, p. 42 (Joffre to Ruffey, 20 August: 'the general direction of Arlon')"
+      basis: reconstruction
+      why: "Edmonds gives Arlon as the Third Army's direction, and Longwy as the ground of its V Corps on the 22nd (claim 020.18). The start near Longwy is inferred; the route is drawn short, as a direction, and stops where it met the Germans."
+  markers:
+    ardennes-forest: { name: Ardennes, what: "French armies advance into the forest, 21 August 1914", basis: reconstruction, why: "The forest is an area; the point stands in it between Bertrix and the Semois, on the Fourth Army's line of advance (Edmonds p. 42)." }
+    rossignol: { name: Rossignol, what: "French Colonial Corps broken, 22 August 1914", basis: sourced }
+    neufchateau: { name: Neufchâteau, what: "French colonial brigade thrown back, 22 August 1914", basis: sourced }
+    virton: { name: Virton, what: "French IV Corps thrown back, 22 August 1914", basis: sourced }
+    longwy: { name: Longwy, what: "French V Corps thrown back, 22 August 1914", basis: sourced }
+    sedan: { name: Sedan, what: "Fourth Army ordered back to the Meuse, 24 August 1914", basis: sourced }
+  unmarked:
+    Arlon: "the Third Army's direction, end of a route; named in the text only"
+    Bertrix: "a station of the Fourth Army's route"
+    Semois: "the river the Fourth Army crossed; named in the text only"
+    Montmédy: "on the line of the Fourth Army's retreat; named in the text only"
+    Mézières: "on the line of the Fourth Army's retreat; named in the text only"
+  bare:
+    great-britain-1914: "outside every frame of this page"
+charleroi:
+  bbox: [4.25, 50.05, 5.05, 50.52]
+  zones: [germany-1914, occupied-1914-08-20, belgium-1914-08-20, france-1914-08-20, netherlands-1914]
+  markers:
+    charleroi: { name: Charleroi, what: "French X and III Corps on the Sambre, 21–22 August 1914", basis: sourced }
+    tamines: { name: Tamines, what: "Sambre crossing forced; 383 civilians killed, August 1914", basis: sourced, why: "The crossing on 21 August is Edmonds's (claim 020.24); the count is Horne and Kramer's, and no source gives its day." }
+    roselies: { name: Roselies, what: "Sambre crossing forced by the Germans, 21 August 1914", basis: sourced }
+    dinant: { name: Dinant, what: "German Third Army crosses; 674 civilians killed, 23 Aug 1914", basis: sourced }
+    givet: { name: Givet, what: "Right end of the French line on the Meuse, 21 August 1914", basis: sourced }
+    philippeville: { name: Philippeville, what: "French Fifth Army ordered back past it, night of 23 August", basis: sourced }
+  unmarked:
+    Aiseau: "a third crossing the Germans forced; named in the text only"
+    Saint-Gérard: "the left end of the X Corps' line of 22 August (Edmonds); named in the text only"
+    Biesme: "on the X Corps' line of 22 August; named in the text only"
+    Gerpinnes: "on the X Corps' line of 22 August; named in the text only"
+    Beaumont: "on the line Lanrezac ordered his army back behind; named in the text only"
+    Maubeuge: "on the line Lanrezac ordered his army back behind; outside the frame"
+  bare:
+    great-britain-1914: "outside every frame of this page"
+mons:
+  bbox: [3.50, 50.33, 4.12, 50.55]
+  zones: [germany-1914, occupied-1914-08-20, belgium-1914-08-20, france-1914-08-20, netherlands-1914]
+  markers:
+    mons: { name: Mons, what: "Taken by the Germans, evening of 23 August 1914", basis: sourced }
+    mons-conde-canal: { name: Mons–Condé canal, what: "Line of the British II Corps, 23 August 1914", basis: sourced, why: "The point stands on the canal between Jemappes and Mariette, in the 5th Division's sector (claim 020.31)." }
+    nimy: { name: Nimy, what: "Royal Fusiliers leave the bridge, 2 p.m. 23 August 1914", basis: sourced }
+    obourg: { name: Obourg, what: "German IX Corps attacks from 9 a.m., 23 August 1914", basis: sourced }
+    jemappes: { name: Jemappes, what: "German III Corps attacks from 11 a.m., 23 August 1914", basis: sourced }
+    conde: { name: Condé, what: "Western end of the British line, 23 August 1914", basis: sourced }
+  unmarked:
+    Mariette: "where the 5th and 3rd Divisions met on the canal; named in the text only"
+    Bois la Haut: "where the Middlesex and Royal Irish fell back; named in the text only"
+    Valenciennes: "on the line the BEF was ordered back to on the 24th; outside the frame"
+    Maubeuge: "on the line the BEF was ordered back to on the 24th; outside the frame"
+  bare:
+    great-britain-1914: "outside every frame of this page"

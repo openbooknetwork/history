@@ -1,0 +1,25 @@
+lnglat: [2.95, 50.85]
+name: "First Battle of Ypres"
+date: "19 October – 22 November 1914"
+result: "The German break-through fails and the front is closed from the sea to Switzerland; Edmonds judges the result in the Allies' favour, the German official account claims a German victory"
+source: https://en.wikipedia.org/wiki/First_Battle_of_Ypres
+front: [[2.856, 50.926], [2.918, 50.913], [2.987, 50.872], [2.993, 50.834], [2.981, 50.812], [2.935, 50.807], [2.880, 50.785], [2.898, 50.765]]
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Expeditionary Force"
+    color: british
+    commanders: ["Sir John French", "Sir Douglas Haig"]
+    strength: "with the French, German official account: 40 Allied divisions by 14 November; Edmonds: 13 Allied divisions and 8 cavalry divisions on 11 November, between the Lys and Bixschoote"
+    casualties: "Adjutant-General in France, given by Edmonds: 54,105, 14 October – 30 November; Edmonds, worked out later: 58,155"
+  - name: "France"
+    color: french
+    commanders: ["Ferdinand Foch"]
+  - name: "German Empire"
+    color: german
+    commanders: ["Duke Albrecht of Württemberg", "Crown Prince Rupprecht of Bavaria", "Max von Fabeck"]
+    strength: "German official account: 25 divisions by 14 November; Edmonds: more than 22 divisions and 8 cavalry divisions on 11 November, between the Lys and Bixschoote"
+    casualties: "Reichsarchiv, given by Edmonds: 134,315, 15 October – 24 November, with the Battles of Lille and the Yser"

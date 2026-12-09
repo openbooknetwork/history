@@ -1,0 +1,114 @@
+# text.yaml of 040 the-marne: the writer, the fact checker, the reviewer and the image finder read it.
+# The five phase pages of marne-1914 are planned in battles/marne-1914.yaml by the battle coordinator: claims
+# 040.13 to 040.38 and 040.50 are theirs, though the research files them under the-eve-of-the-marne.
+section:
+  years: "4 – 14 September 1914"
+  opens: >-
+    The German First, Second and Third Armies have marched from Belgium deep into France and crossed the Marne
+    east of Paris. The French armies and the BEF have retreated since Charleroi and Mons and stand south of them
+    from Paris to Verdun. The reader has been told (030, "Paris Holds") that the government left for Bordeaux,
+    that Gallieni holds Paris with Maunoury's Sixth Army, that Franchet d'Espèrey replaced Lanrezac on 3 September,
+    and that on the 4th Joffre ordered the attack for the 6th. In Lorraine the French still hold before Nancy.
+  introduces: [Marshes of Saint-Gond, Grand Couronné, Max von Hausen, Ferdinand Foch, Maurice Sarrail, Fernand de Langle de Cary, Hans von Gronau, Richard Hentsch, Hermann von Kuhl, Ferdinand von Quast, John Terraine, Barbara Tuchman, Robert Doughty, Ian Sumner, OHL]
+  hands_on: >-
+    The German armies stand on the heights north of the Aisne, from the Oise to north of Reims and on to Verdun,
+    and still hold most of Belgium and a large part of northern France. The British and French have come up to the
+    Aisne by 13 September and are crossing it. Germany's quick victory in the West is gone. Unsettled: whether the
+    Germans on the Aisne can be driven further, who will lead the German army (Falkenhayn takes over on 14 September,
+    told in 050), and the open flank north of the Oise.
+  left_out:
+    - { event: "Castelnau's proposal of 5 September to give up Nancy, and Joffre's orders of 6 and 7 September to hold the Grand Couronné (040.10)", why: "The Grand Couronné is told in a line on the eve page, as rules.md says; the claim rests on one Wikipedia article." }
+    - { event: "The losses of the German Sixth and Seventh Armies in September, after Herwig (040.11)", why: "The Grand Couronné is told in a line with no figure; the count comes only through a Wikipedia article." }
+    - { event: "Falkenhayn replaces Moltke on the evening of 14 September, the change kept quiet at Moltke's wish (040.43)", why: "The page falkenhayn-and-the-flank of 050 tells it; what-the-marne-settled may say that Moltke's command was ending, and no more." }
+pages:
+  the-eve-of-the-marne:
+    account: >-
+      The page leads into the battle and stops where the fighting starts, on 5 September: the clash near
+      Saint-Soupplets and every move after it are the phase pages'. Recall in a clause that Joffre had ordered on the
+      night of 4 September that the armies attack on the morning of the 6th: the Sixth Army, the BEF and the Fifth Army
+      on the left and the Third Army on the right were to strike the flanks of the Germans between Verdun and Paris,
+      while the Fourth and Ninth Armies in the centre held on (040.1). Do not number the order: Edmonds and the
+      Wikipedia article give it different numbers. The lines on the night of 5–6 September: four corps of Kluck's
+      First Army beyond the Grand Morin, with only the IV Reserve Corps and a cavalry division as a flank guard north
+      of the Marne and west of the Ourcq; Bülow's Second Army on Kluck's left, after a short march towards Montmirail
+      and Vertus; Hausen's Third Army beyond it (040.2, 040.5). South of them the Sixth Army east of Paris north of the
+      Marne; the BEF south of the Grand Morin, by Edmonds 10 to 20 miles behind where Joffre expected it after marching
+      south on the 5th; the Fifth Army of Franchet d'Espèrey on the line Sézanne–Provins; Foch's new Ninth Army at the
+      marshes of Saint-Gond; de Langle de Cary's Fourth and Sarrail's Third Armies to the east (040.3, 040.4). How many
+      they were (040.12): Herwig's count, as about 980,000 French and 100,000 British against about 750,000 Germans,
+      with about 3,000 guns against 3,300, given with his name and "about"; Edmonds counts 49 Allied divisions against
+      46 German. What each side knew: the German high command saw only on the afternoon of 4 September that the
+      Allies were not beaten; Kluck took it on the 5th that they would go on retreating, knew nothing of the strength
+      of the Sixth Army and discounted the BEF (040.7). Gallieni had seen by 3–4 September that Kluck's march past Paris
+      laid his flank open, and warned Maunoury to be ready to strike east; Sir John French writes that he did not know
+      the Germans had given up their advance (040.8). Moltke stayed with the high command (OHL, explained once) at
+      Luxembourg, reaching his three right-hand armies by wireless alone and with long delays (040.6). One line for
+      Lorraine: from 4 to 13 September Castelnau's French Second Army held the heights of the Grand Couronné before
+      Nancy against Crown Prince Rupprecht's German Sixth Army; the Germans gave up the attack from 8 September and
+      began to withdraw on the 10th, and on the 13th the French were back in Pont-à-Mousson and Lunéville (040.9). The
+      line has no card and no losses. The map's route of the First Army over the Marne is a reconstruction.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "ch. XIII, The Last Stages of the Retreat, 2nd–5th September, with Note I, Operations of the German First and Second Armies, and Note II, The Genesis of the Battle of the Marne; ch. XIV, the opening, to the night of 5/6 September" }
+      - { file: .references/archive.org-download-marchonparisbatt00klucuoft-marchonparisbatt00klucuoft-djvu.txt.txt, read: "ch. III, the end: crossing the Marne and the IV Reserve Corps towards Dammartin; communication with the Supreme Command" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "ch. VI, the opening, to 6 September" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. I, the distance from Luxembourg to the front" }
+      - { file: .wikipedia/First_Battle_of_the_Marne.wiki, read: "Background: The combatants; The eve of battle" }
+      - { file: .wikipedia/Battle_of_Grand_Couronné.wiki, read: "Background; Battle" }
+    passages: ["Edmonds 1914 vol. I, ch. XIII and its Notes I and II", "Kluck, ch. III, the end", "French, 1914, ch. VI, the opening"]
+    disputes:
+      - { claim: "040.12", how: "Herwig's strengths come only through the Wikipedia article: given as about, with his name, beside Edmonds' count of divisions." }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I, ch. XIII–XIV (British official history)"
+      - "A. von Kluck, The March on Paris and the Battle of the Marne, 1914, ch. III"
+      - "J. French, 1914, ch. VI"
+      - "E. von Falkenhayn, General Headquarters 1914–1916, ch. I"
+      - "Wikipedia: First Battle of the Marne; Battle of Grand Couronné"
+    images:
+      - { name: marne-joffre-1914, shows: "Joseph Joffre, French commander-in-chief, in 1914" }
+      - { name: marne-moltke-portrait, shows: "Helmuth von Moltke the Younger, chief of the German General Staff, before or in 1914", "on": marker luxembourg }
+      - { name: marne-gallieni, shows: "Joseph Gallieni, military governor of Paris, in 1914" }
+  what-the-marne-settled:
+    account: >-
+      The battle is over: the phase pages have told the fighting and the retreat to the Aisne. This page weighs it.
+      The Marne ended Germany's hope of a quick knock-out in the West, and with it, as Richard Brooks adds, Germany
+      had to fight the two-front war its planners had feared (040.39). On the night of 9 September Moltke wrote to his
+      wife that things were going badly; whether he told the Kaiser "Majesty, we have lost the war" is not known, and
+      the text says so (040.44). What Germany's plan had been is still argued (040.40): German generals said at the
+      time that Schlieffen's plan had been carried out, and Falkenhayn wrote in his diary on 10 September that
+      Schlieffen's notes and Moltke's wits had come to an end; Terence Zuber holds that there was no Schlieffen Plan of
+      the kind the books describe, and Gerhard Gross, Annika Mombauer, Robert Foley and Terence Holmes answer him. No
+      side is taken. Yet the Germans were shaken, not beaten, in Edmonds' words, and Falkenhayn writes that by the
+      middle of September their army faced the enemy again (040.42). They still held most of Belgium and a large part
+      of northern France, with most of France's iron and steel and half its coal, and except near Saint-Mihiel the line
+      settled where it would stay for most of the war (040.41). The losses, each with its author and for its dates
+      (040.45, 040.46): Ian Sumner and Micheal Clodfelter, for 5 to 12 September, about 250,000 French, 12,733 British
+      and 298,000 German; Herwig's new count, about 85,000 French and 67,700 German for the battle itself, about
+      300,000 on all sides, and his doubt that the battle can be cut out of the month around it; Sergey Nelipovich's
+      count of the Germans and of about 268,500 for the Entente; for the British, the official history's 1,701 from
+      6 to 10 September beside Sumner's 12,733. Sewell Tyng counts about 11,700 German prisoners taken by the French and
+      3,500 by the British before the Aisne (040.47). What the Marne settled, told as in doubt (040.48, 040.49): John
+      Terraine called it the decisive battle of the war though it never had the look of victory, and Edmonds one of the
+      decisive battles of the world, not fought to a finish; Sir John French and Edmonds, writing from the same British
+      records, give the BEF's advance into the gap the deciding weight; Barbara Tuchman calls it an incomplete victory,
+      Robert Doughty says Joffre let a decisive victory slip, Ian Sumner calls it a flawed victory, and G. J. Meyer says
+      it was settled by one side's decision not to fight. The page ends on the line of the Aisne, which 050 opens on.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera01edmouoft-3edmilitaryopera01edmouoft-djvu.txt.txt, read: "ch. XVII, 9th September: The Passage of the Marne and the Retreat of the Germans, the closing pages; ch. XVIII, The Pursuit to the Aisne, with the casualties and the Note: The German Retirement from the Battle of the Marne" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "ch. I, the situation in mid-September 1914" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "ch. VI, the closing pages on the result of the battle" }
+      - { file: .wikipedia/First_Battle_of_the_Marne.wiki, read: "Aftermath: Analysis; Casualties" }
+      - { file: .wikipedia/Schlieffen_Plan.wiki, read: "Aftermath" }
+    passages: ["Edmonds 1914 vol. I, ch. XVII, the end, and ch. XVIII with its Note", "Falkenhayn, ch. I", "French, 1914, ch. VI, the end"]
+    disputes:
+      - { claim: "040.40", how: "The plan is told as argued over: the generals and Falkenhayn of 1914, then Zuber and those who answer him, with no side taken." }
+      - { claim: "040.45", how: "Each count of losses with its author and its dates, French and German alike; no total of the page's own." }
+      - { claim: "040.46", how: "The British losses as the official history's 1,701 for 6 to 10 September beside Sumner's 12,733." }
+      - { claim: "040.48", how: "Terraine and Edmonds on one side, Tuchman, Doughty, Sumner and Meyer on the other, with no verdict of the page's own." }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. I, ch. XVII–XVIII (British official history)"
+      - "E. von Falkenhayn, General Headquarters 1914–1916, ch. I"
+      - "J. French, 1914, ch. VI"
+      - "Wikipedia: First Battle of the Marne; Schlieffen Plan"
+    images:
+      - { name: marne-german-prisoners, shows: "German prisoners taken on the Marne or in the pursuit to the Aisne, September 1914" }
+      - { name: marne-battlefield-graves, shows: "Soldiers' graves on the battlefield of the Marne, autumn 1914" }

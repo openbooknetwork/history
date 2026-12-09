@@ -1,0 +1,18 @@
+lnglat: [2.86, 50.64]
+name: "Battles of La Bassée, Armentières and Messines"
+date: "10 October – 2 November 1914"
+result: "The British advance is stopped short of La Bassée and Lille; the line holds, and the fighting runs into the battle for Ypres"
+source: https://en.wikipedia.org/wiki/Race_to_the_Sea
+images: [smith-dorrien-portrait]
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Expeditionary Force, with French cavalry"
+    color: british
+    commanders: ["Sir Horace Smith-Dorrien", "Sir William Pulteney", "Edmund Allenby"]
+    casualties: "Edmonds: II Corps nearly 1,000 on 13 October; III Corps 708 on 13 October and 207 officers and 5,572 men from 15 to 31 October, a figure a footnote gives for its 4th Division alone"
+  - name: "German Sixth Army"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria"]

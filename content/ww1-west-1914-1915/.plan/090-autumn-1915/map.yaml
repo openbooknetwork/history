@@ -1,0 +1,143 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+# The line is the stage occupied-1915-05 on every page: the design draws the gains of 1915 at Champagne, in Artois
+# and at Loos on the battle cards, not as zones.
+the-plan-for-the-autumn:
+  bbox: [1.6, 48.7, 5.4, 51.0]
+  zones: [occupied-1915-05, france-1915-05, belgium-1915-05, germany-1914-08-26, netherlands-1914, great-britain-1914, yser-inundation]
+  markers:
+    chantilly-conference:
+      name: Chantilly
+      what: "Joffre meets the allies, 7 July and 14 September 1915"
+      basis: sourced
+      why: "090.2 and 090.8: the conferences of 7 July and 14 September at Chantilly, Joffre's headquarters."
+    loos-ground-1915:
+      name: Loos
+      what: "The British agree to attack here, 22 August 1915"
+      basis: sourced
+      why: "090.4: the ground south of the La Bassée canal, at Loos."
+    prosnes:
+      name: Prosnes
+      what: "West end of the planned Champagne front"
+      basis: sourced
+      why: "Edmonds 1915 II, ch. VII: the main assault in Champagne was planned between Ville-sur-Tourbe and Prosnes."
+    ville-sur-tourbe:
+      name: Ville-sur-Tourbe
+      what: "East end of the planned Champagne front"
+      basis: sourced
+      why: "Edmonds 1915 II, ch. VII, as for Prosnes."
+  unmarked:
+    Gorlice: "in Galicia, far east of the map; the text names it for the summer in the East"
+    Tarnów: "as Gorlice"
+    Warsaw: "where the Guard Corps entrained, far east of the map"
+    Modlin: "as Warsaw"
+    Białystok: "where the X Corps entrained, far east of the map"
+    Liévin: "in the plan's line of the Artois blow; the Loos marker stands for the Artois ground"
+    Douai: "the plain of Douai is the direction of the Artois blow, not a place of the page's event"
+    Noyon: "the salient the double blow was to cut off is a shape of the line, not a place to mark"
+
+champagne-1915:
+  bbox: [4.15, 49.05, 4.95, 49.38]
+  zones: [occupied-1915-05, france-1915-05]
+  markers:
+    souain:
+      name: Souain
+      what: "French break the German front position, 25 September 1915"
+      basis: sourced
+      why: "090.12: the breaches on and east of the Souain – Somme-Py road."
+    somme-py:
+      name: Somme-Py
+      what: "North end of the road the French attack astride"
+      basis: sourced
+      why: "090.12, as for Souain. No source read gives the line of the German second position, so it is not drawn."
+    tahure:
+      name: Tahure
+      what: "French take the village, 6 October 1915"
+      basis: sourced
+      why: "090.15."
+    massiges:
+      name: Massiges
+      what: "East end of the German Third Army's front"
+      basis: sourced
+      why: "090.10, after Falkenhayn: the Third Army held from north of Reims to Massiges."
+  unmarked:
+    Reims: "the west end of the Third Army's line; the frame shows the attack east of it"
+    Argonne: "the Fifth Army's right wing beside the Third Army; off the attack front"
+
+artois-and-loos:
+  bbox: [2.35, 50.3, 2.98, 50.62]
+  zones: [occupied-1915-05, france-1915-05]
+  routes:
+    - id: xi-corps-reserve-1915-09-25
+      family: british
+      stations: [Lillers, Nœux-les-Mines]
+      passage: "Edmonds 1915 II, ch. VII, Sir John French's orders; ch. IX, the eve of the assault; ch. XV, his final instructions to the general reserve"
+      basis: sourced
+      why: "090.31: the XI Corps lay around Lillers and moved the 21st and 24th Divisions up to Nœux-les-Mines and Beuvry by dawn on 25 September. The route is drawn to Nœux-les-Mines alone; Beuvry lies a few kilometres north of it."
+  markers:
+    point-140:
+      name: Point 140
+      what: "French reach the top of Vimy Ridge, 28 September 1915"
+      basis: sourced
+      why: "090.25."
+    souchez-1915-09:
+      name: Souchez
+      what: "French take the village, 26 September 1915"
+      basis: sourced
+      why: "090.24."
+    loos:
+      name: Loos
+      what: "Centre of the British attack, 25 September 1915"
+      basis: sourced
+      why: "090.30."
+    hulluch:
+      name: Hulluch
+      what: "Objective of the British I Corps, 25 September 1915"
+      basis: sourced
+      why: "090.30."
+    lillers:
+      name: Lillers
+      what: "Sir John French's reserve, more than 16 miles back by road"
+      basis: sourced
+      why: "090.31."
+  unmarked:
+    Hill 70: "the phase pages mark it; the lead page names it as an objective of the IV Corps"
+    Haisnes: "an objective of the I Corps, a few kilometres beyond Hulluch; the phase pages mark it"
+    Nœux-les-Mines: "the end of the reserve's route, named by the route"
+    Beuvry: "where the 24th Division's head stood; it lies by the route's end"
+    Lens: "the south end of the British front and the town the 47th Division faced; a name in the text"
+    Haute Deûle canal: "the far objective of the First Army; it was never reached"
+    Allennes-les-Marais: "a German reserve's billets, behind the frame"
+    Douai: "a German reserve's billets, behind the frame"
+
+the-end-of-1915:
+  bbox: [1.6, 48.7, 5.4, 51.0]
+  zones: [occupied-1915-05, france-1915-05, belgium-1915-05, germany-1914-08-26, netherlands-1914, great-britain-1914, yser-inundation]
+  markers:
+    second-chantilly-conference:
+      name: Chantilly
+      what: "Allies agree to attack together in 1916, December 1915"
+      basis: sourced
+      why: "090.54 and 090.55."
+    saint-omer-1915-12:
+      name: Saint-Omer
+      what: "French gives up his command to Haig, December 1915"
+      basis: reconstruction
+      why: "Edmonds 1915 II, ch. XXIII, has Esher bring the decision to GHQ (090.53). No claim of 090 places GHQ; it moved to Saint-Omer on 13 October 1914 (050.49), Edmonds 1915 II, ch. XV, still has it at St. Omer on 24 September 1915 (Sir John French's headquarters staff \"nearly twenty miles away at St. Omer\"), and no source read moves it before December 1915."
+    loos-pocket-1915:
+      name: Loos
+      what: "The British keep only a small pocket here"
+      basis: sourced
+      why: "090.44 and 090.58: the pocket from Loos and Hill 70 to the Quarries and the Hohenzollern Redoubt, by Edmonds."
+    tahure-line-1915:
+      name: Tahure
+      what: "The French line moved about 4 km here"
+      basis: sourced
+      why: "090.17 and 090.58."
+    souchez-line-1915:
+      name: Souchez
+      what: "The French line moved 2–3 km here"
+      basis: sourced
+      why: "090.28 and 090.58."
+  unmarked:
+    London: "where Robertson goes as Chief of the Imperial General Staff; off the frame"
+    Somme: "the river of the joint battle agreed for 1916; the next story's"

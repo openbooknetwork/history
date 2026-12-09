@@ -1,0 +1,197 @@
+# map.yaml of 050, the Aisne and the race: the cartographer and the map auditor read it. By page id.
+# Edmonds 1914 vol. I is .references/archive.org-download-3edmilitaryopera01edmouoft-...; vol. II is
+# .references/archive.org-download-3edmilitaryopera02edmouoft-...; the Belgian report is
+# .references/archive.org-download-warof1914militar01belg-...
+the-aisne:
+  bbox: [3.1, 49.25, 4.1, 49.65]
+  zones: [occupied-1914-09-14, france-1914-09-14, belgium-1914-09-14]
+  routes:
+    - id: vii-reserve-corps-1914-chemin-des-dames
+      family: german
+      stations: [Laon, Chemin des Dames]
+      passage: "Edmonds 1914 vol. I, ch. XIX, Note: The 13th September on the German Side; Kluck, ch. IV, the march back to the Aisne"
+      basis: sourced
+      why: "Zwehl's VII Reserve Corps came by forced marches by Laon and was on the Chemin des Dames by 2 p.m. on 13 September (050.8). It came from Maubeuge, off the frame, so the route starts at Laon."
+    - id: bef-i-corps-1914-chemin-des-dames
+      family: british
+      stations: [Bourg-et-Comin, Chemin des Dames]
+      passage: "Edmonds 1914 vol. I, ch. XIX, The Passage of the Aisne, and ch. XX, 14th September: The Fight for the Chemin des Dames"
+      basis: sourced
+      why: "Haig's I Corps crossed at Bourg and pushed on to the Chemin des Dames on 14 September (050.4, 050.5)."
+  markers:
+    vailly: { name: Vailly-sur-Aisne, what: "The 3rd Division crosses the Aisne, 13 Sept 1914", basis: sourced }
+    bourg: { name: Bourg-et-Comin, what: "I Corps guns cross by the canal aqueduct, 13 Sept 1914", basis: sourced }
+    chemin-des-dames: { name: Chemin des Dames, what: "Germans hold the ridge; the fight of 14 Sept 1914", basis: sourced, rank: 2 }
+    craonne: { name: Craonne, what: "French XVIII Corps fights for the village, 14 Sept 1914", basis: sourced }
+    berry-au-bac: { name: Berry-au-Bac, what: "French Fifth Army crosses the Aisne, 13 Sept 1914", basis: sourced }
+  unmarked:
+    Venizel: "the 11th Brigade's first crossing, a few kilometres from Missy; named in the text only"
+    Missy-sur-Aisne: "the 5th Division's bridge, named in the text only"
+    Pont-Arcy: "a crossing of the I Corps beside Bourg-et-Comin"
+    Soissons: "the west end of the ridge, a landmark in the text"
+    Laon: "where the VII Reserve Corps came through; the route shows it"
+    Attichy: "the west end of the First Army's line, named once"
+    Condé-sur-Aisne: "on the First Army's line, named once"
+    Ailette: "the valley north of the ridge, named once"
+falkenhayn-and-the-flank:
+  bbox: [2.2, 49.3, 3.6, 50.25]
+  zones: [occupied-1914-09-14, france-1914-09-14, belgium-1914-09-14]
+  routes:
+    - id: french-second-army-1914-picardy
+      family: french
+      stations: [Ribécourt-Dreslincourt, Lassigny, Roye]
+      passage: "Edmonds 1914 vol. I, ch. XXI, General Situation; Race_to_the_Sea.wiki, Battle of Picardy, 22–26 September"
+      basis: reconstruction
+      why: "050.24 gives Lassigny, Roye and Chaulnes as the Second Army's aims from 22 September and the road Ribécourt–Lassigny–Roye as reached on the 23rd. No source gives its start line: the route draws its advance north along that road."
+    - id: german-flank-corps-1914-albert
+      family: german
+      stations: [Bapaume, Thiepval]
+      passage: "Edmonds 1914 vol. I, ch. XXI, General Situation; Race_to_the_Sea.wiki, Battle of Albert, 25–29 September"
+      basis: sourced
+      why: "The II Bavarian and XIV Reserve Corps drove the French from Bapaume and pushed towards Albert from 25 September, and were stopped on the line Maricourt–Fricourt–Thiepval on the 28th (050.25)."
+  markers:
+    ribecourt: { name: Ribécourt-Dreslincourt, what: "French Second Army reaches the road, 23 Sept 1914", basis: sourced }
+    lassigny: { name: Lassigny, what: "French front settles here, 26 Sept 1914", basis: sourced }
+    roye: { name: Roye, what: "French hold the line through Roye, 26 Sept 1914", basis: sourced }
+    peronne: { name: Péronne, what: "French bridgehead lost over the Somme, Sept 1914", basis: sourced }
+    bapaume: { name: Bapaume, what: "Germans drive out French Territorials, 26 Sept 1914", basis: sourced }
+    albert: { name: Albert, what: "German push stopped before the town, 28 Sept 1914", basis: sourced }
+    thiepval: { name: Thiepval, what: "North end of the French line, 28 Sept 1914", basis: sourced }
+  unmarked:
+    Oise: "the river the flank turned on, a name on the base map"
+    Noyon: "the Sixth Army's aim on 17 September, named once"
+    Carlepont: "where the Sixth Army's attack stopped on 18 September, named once"
+    Chaulnes: "one of the Second Army's aims, named once"
+    Ham: "a German railway town the French threatened, named once"
+    Saint-Quentin: "a German railway town the French threatened, named once"
+    Bray-sur-Somme: "on the French line of 26 September, named once"
+    Maricourt: "on the line of 28 September, beside Albert"
+    Fricourt: "on the line of 28 September, beside Albert"
+    Amiens: "where Falkenhayn and Bülow meant to mass the Sixth Army, named once"
+    Lorraine: "where the German Sixth and the French Second Armies came from, off the frame"
+antwerp:
+  bbox: [2.7, 50.85, 4.8, 51.45]
+  zones: [occupied-1914-10-06, france-1914-10-06, belgium-1914-10-06, netherlands-1914]
+  routes:
+    - id: german-siege-1914-antwerp
+      family: german
+      stations: [Fort Walem, Nete, Antwerp]
+      passage: "Edmonds 1914 vol. II, ch. I, The Germans break through the Outer Forts, The Withdrawal to the Nethe, The Retirement from the Nethe; Belgian report, VI, Defence of Antwerp"
+      basis: reconstruction
+      why: "Beseler's attack broke the outer forts of the south-eastern sector, Fort Walem among them, on 1–2 October (050.31), crossed the Nete on the 6th (050.32) and came up to the inner line (050.36). The line between these places is inferred."
+    - id: belgian-field-army-1914-antwerp
+      family: belgian
+      stations: [Antwerp, Ghent]
+      passage: "Belgian report, VI, Defence of Antwerp, and VII, operations 6th to 15th October; Edmonds 1914 vol. II, ch. I, The Withdrawal of the Belgian Field Army from Antwerp"
+      basis: reconstruction
+      why: "The field army crossed to the west bank of the Scheldt on the night of 6/7 October and went west towards Ghent and the coast (050.35), while Ghent was held for it (050.41). No source read gives its roads: the route runs straight from the crossing to Ghent."
+  markers:
+    antwerp-inner-line: { name: Antwerp, what: "Naval brigades hold the inner line, 7–8 Oct 1914", basis: sourced, rank: 2 }
+    fort-waelhem: { name: Fort Walem, what: "Outer fort lost, 1–2 Oct 1914", basis: sourced }
+    lier: { name: Lier, what: "Royal Marines go into the line, 4 Oct 1914", basis: sourced }
+    nete-river: { name: Nete, what: "Belgians hold the flooded river, 2–6 Oct 1914", basis: reconstruction, why: "A point on the Nete between Duffel and Lier, where 050.31 puts the line; the river is long, so the marker stands at that stretch." }
+    ghent: { name: Ghent, what: "Allied troops cover the field army's march, Oct 1914", basis: sourced }
+    ostend: { name: Ostend, what: "The field army's goal on the coast, Oct 1914", basis: sourced }
+  unmarked:
+    Scheldt: "the river the field army crossed, on the base map"
+    Duffel: "a bridgehead on the Nete beside Lier, named once"
+    Kontich: "where the city signed the capitulation, named once"
+    Zeebrugge: "lost without a fight with Ostend, named once"
+    Netherlands: "where men of the garrison and of the Royal Naval Division were interned; its zone shows it"
+arras-and-artois:
+  bbox: [1.5, 49.35, 3.4, 50.95]
+  zones: [occupied-1914-10-06, france-1914-10-06, belgium-1914-10-06, great-britain-1914]
+  routes:
+    - id: german-sixth-army-1914-arras
+      family: german
+      stations: [Douai, Arras]
+      passage: "Edmonds 1914 vol. I, ch. XXII, The \"Race to the Sea\"; Race_to_the_Sea.wiki, First Battle of Arras, 1–4 October"
+      basis: sourced
+      why: "The IV, Guard and I Bavarian Reserve Corps came into action on 1 October on the front Arras–Douai (050.44)."
+    - id: german-iv-cavalry-corps-1914-hazebrouck
+      family: german
+      stations: [Ypres, Hazebrouck, Bailleul (Nord)]
+      passage: "Edmonds 1914 vol. I, ch. XXII, Transfer of the B.E.F. to Flanders; Edmonds 1914 vol. II, ch. III, The Arrival of the B.E.F. in Flanders"
+      basis: sourced
+      why: "The IV Cavalry Corps passed through Ypres, was turned back near Hazebrouck and fell back on Bailleul (050.46). It came from the east, off the frame, so the route starts at Ypres."
+    - id: bef-1914-aisne-to-abbeville
+      family: british
+      stations: [Compiègne, Abbeville]
+      passage: "Edmonds 1914 vol. I, ch. XXII, the transfer of the B.E.F. to Flanders; French, 1914, ch. IX, The Northern Move"
+      basis: sourced
+      why: "The BEF marched by night to the railway near Compiègne from 1/2 October, and the II Corps detrained at Abbeville on 8–9 October (050.49). It went by rail; the route is drawn straight."
+  markers:
+    arras: { name: Arras, what: "French Tenth Army holds the town, 1–6 Oct 1914", basis: sourced, rank: 2 }
+    douai: { name: Douai, what: "German corps attack from here, 1 Oct 1914", basis: sourced }
+    lens: { name: Lens, what: "German cavalry stopped near the town, early Oct 1914", basis: sourced }
+    vimy: { name: Vimy Ridge, what: "On the line the front settles on, 6 Oct 1914", basis: sourced }
+    souchez: { name: Souchez, what: "North end of the settled front, 6 Oct 1914", basis: sourced }
+    lille: { name: Lille, what: "Held by French Territorials, early Oct 1914", basis: sourced }
+    abbeville: { name: Abbeville, what: "BEF's II Corps detrains, 8–9 Oct 1914", basis: sourced }
+  unmarked:
+    Compiègne: "where the BEF took the train; the route shows it"
+    Ypres: "where the German cavalry rode through; the route shows it, and the next page marks it"
+    Hazebrouck: "where the German cavalry were turned back; the route shows it"
+    Bailleul (Nord): "where the German cavalry fell back; the route shows it"
+    Béthune: "where the French XXI Corps came up from, named once"
+    Notre-Dame-de-Lorette: "the heights the German cavalry fell back behind, beside Souchez"
+    Thiepval: "the south end of the line of 6 October, marked on the page before"
+    Gommecourt: "on the line of 6 October, named once"
+    Blairville: "on the line of 6 October, named once"
+    Bailleul-Sir-Berthoult: "on the line of 6 October, beside Arras and Vimy"
+    Roye: "where the Germans broke off their attempt on 9 October, marked on the page before"
+    Saint-Omer: "where GHQ moved on 13 October, after the page's end"
+into-flanders:
+  bbox: [2.3, 50.4, 3.8, 51.25]
+  zones: [occupied-1914-10-19, france-1914-10-19, belgium-1914-10-19, netherlands-1914]
+  routes:
+    - id: belgian-army-1914-yser
+      family: belgian
+      stations: [Ghent, Diksmuide]
+      passage: "Belgian report, VII, operations 6th to 15th October; Edmonds 1914 vol. II, ch. II, The Withdrawal to the Yser and to Ypres"
+      basis: reconstruction
+      why: "The army passed west while Ghent was held, and from 14 October prepared its defence on the Yser (050.41), which it held from Boezinge by Diksmuide to Nieuwpoort by the 18th (050.55). No source read gives its roads: the route runs from Ghent to the middle of its line."
+    - id: bef-iv-corps-1914-ypres
+      family: british
+      stations: [Ghent, Ypres]
+      passage: "Edmonds 1914 vol. II, ch. II, The Operations round Ghent, The Withdrawal to the Yser and to Ypres"
+      basis: reconstruction
+      why: "The 7th Division was at Ghent while the Belgians passed (050.41), and the IV Corps, the 7th Division and the 3rd Cavalry Division, reached Ypres on 14 October (050.52). No station between is given."
+    - id: bef-iii-corps-1914-armentieres
+      family: british
+      stations: [Hazebrouck, Meteren, Bailleul (Nord), Armentières]
+      passage: "Edmonds 1914 vol. II, ch. IV, 13th October: The Capture of Meteren, 14th October: The Occupation of Bailleul, 17th October: The Occupation of Armentières"
+      basis: sourced
+      why: "The III Corps detrained at Hazebrouck and St Omer from 11 October (050.49), took Meteren on the 13th, entered Bailleul on the 14th and occupied Armentières on the 17th (050.51)."
+    - id: bef-ii-corps-1914-la-bassee
+      family: british
+      stations: [Béthune, La Bassée canal, Aubers]
+      passage: "Edmonds 1914 vol. II, ch. III, 11th-20th October: The Attempt of the II. Corps to turn the German Flank"
+      basis: sourced
+      why: "The II Corps advanced from Béthune, attacked east along the La Bassée canal from 12 October, and took Aubers on the 17th (050.50)."
+  markers:
+    la-bassee: { name: La Bassée, what: "II Corps stopped short of the town, Oct 1914", basis: sourced }
+    armentieres: { name: Armentières, what: "III Corps occupies the town, 17 Oct 1914", basis: sourced }
+    messines: { name: Mesen, what: "Cavalry Corps reaches the ridge, 14 Oct 1914", basis: sourced }
+    ypres: { name: Ypres, what: "IV Corps arrives, 14 Oct 1914", basis: sourced, rank: 2 }
+    diksmuide: { name: Diksmuide, what: "French marines hold the bridgehead, 18 Oct 1914", basis: sourced }
+    nieuwpoort: { name: Nieuwpoort, what: "Belgian line reaches the sea, 18 Oct 1914", basis: sourced }
+  unmarked:
+    Béthune: "where the II Corps set out; the route shows it"
+    La Bassée canal: "the II Corps' line of attack; the route shows it"
+    Aubers: "taken on 17 October; the route shows it"
+    Herlies: "taken with Aubers on 17 October, named once"
+    Meteren: "taken on 13 October; the route shows it"
+    Bailleul (Nord): "entered on 14 October; the route shows it"
+    Hazebrouck: "where the III and I Corps detrained; the route shows it"
+    Saint-Omer: "where the III Corps detrained and GHQ moved, named once"
+    Pérenchies: "the ridge where the III Corps was stopped on 18 October, named once"
+    Kemmel: "taken by the Cavalry Corps on 14 October, beside Mesen"
+    Wijtschate: "reached by the Cavalry Corps on 14 October, beside Mesen"
+    Lille: "occupied on 12 October, marked on the page before"
+    Menen: "the end of the German Sixth Army's line, named once"
+    Ghent: "given up on 11 October; the routes start there"
+    Ostend: "lost without a fight, marked on the page before"
+    Zeebrugge: "lost without a fight, named once"
+    Boezinge: "the south end of the Belgian line, named once"
+    Yser: "the river the Belgians held, on the base map"

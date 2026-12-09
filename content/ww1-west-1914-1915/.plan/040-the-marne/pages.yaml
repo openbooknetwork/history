@@ -5,11 +5,13 @@
   tells: >-
     The two sides stand from Paris to Verdun. Kluck's First Army stands south of the Marne, east of Paris, with
     Bülow's Second Army on its left. The BEF and the French Fifth, Ninth, Fourth and Third Armies stand south
-    of them, and Maunoury's new Sixth Army is around Paris. The page gives what each commander knows of the
-    other side. Moltke is in Luxembourg, far from his armies. In
+    of them, and Maunoury's new Sixth Army is around Paris; Kluck's flank guard, the IV Reserve Corps, stands
+    alone north of the Marne near Meaux. Joffre has ordered the attack for the morning of 6 September. The page
+    gives what each commander knows of the other side. Moltke is in Luxembourg, far from his armies. In
     Lorraine, from 4 to 13 September, the French hold the heights of the Grand Couronné before Nancy against the
     German attacks; that fight is told here in a line and has no card.
-  markers: [paris-marne-eve, luxembourg, verdun-marne-eve, grand-couronne, meaux-marne-eve, chateau-thierry-marne-eve]
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.12"]
+  markers: [paris-marne-eve, luxembourg, verdun-marne-eve, grand-couronne, meaux-marne-eve, saint-gond-marne-eve]
   battles:
     - id: marne-1914
       phases: true
@@ -79,5 +81,6 @@
     still argued over. Yet the German armies still stand deep in France and hold most of Belgium. The page gives
     the losses with the author of each figure, or as "about". It sets Terraine, who called the Marne the battle
     that decided the war, beside Tuchman, Doughty and Sumner, who call it a victory that was not complete.
+  rests_on: ["040.39", "040.40", "040.41", "040.42", "040.44", "040.45", "040.46", "040.47", "040.48", "040.49"]
   markers: [paris-after-marne, reims, soissons, verdun-after-marne, noyon-after-marne]
   battles: []

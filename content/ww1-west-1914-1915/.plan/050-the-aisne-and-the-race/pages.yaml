@@ -2,34 +2,60 @@
   title: "Dug In on the Aisne"
   date: "13 – 28 September 1914"
   when: 1914-09-13
-  tells: The German armies stop on the heights north of the Aisne and dig in along the Chemin des Dames; the BEF and the French Fifth and Sixth Armies cross the river and cannot climb further, and both sides entrench.
+  tells: >-
+    The German retreat ends on the night of 12/13 September. The Germans stand on the heights north of the Aisne,
+    and a fresh corps closes the gap on the Chemin des Dames just before the British reach it. The BEF and the
+    French Fifth and Sixth Armies cross the river and win a footing on the slopes, but they cannot drive the
+    Germans off the ridge. From 14 September neither side can move the other, both dig in, and the German
+    counter-attacks to 27 September gain nothing.
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15", "050.16", "050.17", "050.18", "050.59"]
   markers: [vailly, bourg, chemin-des-dames, craonne, berry-au-bac]
   battles: [{ id: aisne-1914, phases: false }]
 - id: falkenhayn-and-the-flank
   title: "A New Chief and an Open Flank"
-  date: "14 – 29 September 1914"
+  date: "14 – 28 September 1914"
   when: 1914-09-14
-  tells: Falkenhayn takes Moltke's place on 14 September; both sides shift corps west of the Oise to pass the other's open flank, and in Picardy and at Albert the French and German attacks meet head on and the line runs north to the Somme.
+  tells: >-
+    Falkenhayn takes Moltke's place on the evening of 14 September. He holds the front and shifts troops behind
+    it to the open flank west of the Oise, as Joffre does from his side. In Picardy the French Second Army
+    reaches the road from Ribécourt to Roye and is thrown back from Péronne. North of the Somme the Germans take
+    Bapaume and are stopped before Albert on 28 September, and the line runs on north past Thiepval.
+  rests_on: ["050.12", "050.19", "050.20", "050.21", "050.22", "050.23", "050.24", "050.25", "050.26"]
   markers: [ribecourt, lassigny, roye, peronne, bapaume, albert, thiepval]
   battles: []
 - id: antwerp
   title: "The Fall of Antwerp"
   date: "28 September – 10 October 1914"
   when: 1914-09-28
-  tells: The German heavy guns open on the forts of Antwerp on 28 September; British naval troops arrive to help hold the inner line; the Belgian field army slips out west towards the coast, and the city gives up on 10 October.
+  tells: >-
+    The German heavy guns open on the outer forts of Antwerp on 28 September, the forts fall, and the Belgians
+    draw back behind the Nete. British marines and naval brigades come to help hold the Nete and then the inner
+    line. On the night of 6/7 October the Belgian field army crosses the Scheldt and slips away west towards
+    Ghent and the coast. The city is shelled, and it gives up on 9 and 10 October.
+  rests_on: ["050.27", "050.28", "050.29", "050.30", "050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41", "050.42"]
   markers: [antwerp-inner-line, fort-waelhem, lier, nete-river, ghent, ostend]
   battles: [{ id: antwerp-1914, phases: false }]
 - id: arras-and-artois
   title: "Arras and Artois"
   date: "1 – 9 October 1914"
   when: 1914-10-01
-  tells: The flanking moves reach Artois; the German Sixth Army attacks towards Arras and the new French Tenth Army holds it, German cavalry ride for Lille, and the BEF begins to leave the Aisne by rail for Flanders.
+  tells: >-
+    The flanking moves reach Artois. Three corps of the German Sixth Army attack towards Arras on 1 October, and
+    Maud'huy's new French Tenth Army gives ground but holds the town. By 6 October the front has settled from
+    Thiepval to Vimy and Souchez. German cavalry ride for the coast and are stopped between Lens and Lille. The
+    BEF begins to leave the Aisne by night for the railway, and its II Corps detrains at Abbeville.
+  rests_on: ["050.26", "050.43", "050.44", "050.45", "050.46", "050.47", "050.48", "050.49"]
   markers: [arras, douai, lens, vimy, souchez, lille, abbeville]
   battles: []
 - id: into-flanders
   title: "Into Flanders"
   date: "10 – 19 October 1914"
   when: 1914-10-10
-  tells: The British corps come into the line south of Ypres and attack east at La Bassée, Armentières and Messines, are stopped and hold on into November, while the Belgian army reaches the Yser and the last open ground from Diksmuide to the sea is held by about 19 October.
+  tells: >-
+    The British corps come into the line between La Bassée and Ypres and attack east. The II Corps at La Bassée,
+    the III Corps at Armentières and the Cavalry Corps at Messines are stopped short of La Bassée and Lille, and
+    they hold on until the fighting runs into the battle for Ypres. Lille falls on 12 October. The Belgian army
+    reaches the Yser, and by about 19 October the last open ground, from Diksmuide to the sea, is held.
+  rests_on: ["050.41", "050.47", "050.49", "050.50", "050.51", "050.52", "050.53", "050.54", "050.55", "050.56", "050.57", "050.58"]
   markers: [la-bassee, armentieres, messines, ypres, diksmuide, nieuwpoort]
   battles: [{ id: la-bassee-armentieres-messines-1914, phases: false }]

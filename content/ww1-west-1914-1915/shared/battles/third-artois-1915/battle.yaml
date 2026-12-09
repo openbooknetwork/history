@@ -1,0 +1,21 @@
+lnglat: [2.755, 50.385]
+name: "Third Battle of Artois"
+date: "25 September – October 1915"
+result: "German defensive success; the French take Souchez and reach the crest of Vimy Ridge in places, 2–3 km on, but do not break the German second position"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_Artois
+default_language: en
+images: [third-artois-1915-card]
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Ferdinand Foch", "Victor d'Urbal"]
+    strength: "Edmonds: 17 divisions and 2 territorial divisions, 420 heavy and 670 field guns"
+    casualties: "Edmonds: 48,230 (25 September – 15 October)"
+  - name: "German Empire"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria"]
+    strength: "Greenhalgh: about 13 divisions"
+    casualties: "Der Weltkrieg: 51,100 in the Sixth Army to the end of October"

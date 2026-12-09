@@ -29,3 +29,12 @@
 - step plans: done, 2026-12-09 — eight section plans and seven battle plans (seventeen phase pages)
 - step plan-check: done, 2026-12-09 — each plan's check passed; cost so far 117.34 usd
 - session plan-20261208T231309-0c4e8da5: ended
+- cloud ruling: battle chemin-des-dames-1917, the battle auditor's failures of rounds 4 and 5 stand and the limit of five rounds is not lifted — the implementor went on moving blocks off the icons, which the auditor's round 3 had withdrawn, and so opened the German line at Craonne and took both sides off the hills. Winslow keeps a review at its limit for a person, and I neither edit the auditor's rounds nor raise the limit: the owner decides.
+- overseer's change: `.plans/chemin-des-dames-1917.mjs` — every block, arrow, clash and marker is back where the auditor's round 3 saw it (the snapshot of fingerprint 53a404e4), with the Craonne marker at the village, [3.792, 49.444], which was that round's one failure. The two generated pages differ from that snapshot in this marker's line alone. No auditor has read this version: the task stays at its limit.
+- left to do: the owner decides on `build-battle-5177cef4` (chemin-des-dames-1917), then `audit-battle-a3b8b9c1`, `edit-story`, `read-story`, `audit-story`, `revise-facts` and `revise-wording` run with `uv run python launcher.py build ww1-west-1917 --images later --session <id>` or a new session after `uv run python -m story.tools.pack unpack all --story ww1-west-1917`.
+- step maps: done, 2026-12-09 — shared zones drawn and audited; eight sections' page files drawn and audited
+- step texts: done, 2026-12-09 — eight sections written, fact-checked and reviewed; 40 pages
+- step phases: not done, 2026-12-09 — six of seven battles built and audited; chemin-des-dames-1917 stands at the auditor's limit
+- step edit, read, story, revise: not run — they wait for the battle
+- the story does not pass `story`: 7 of 81 build tasks are blocked. `harita check`, `rules_lint`, `generated_check` and `names_check` print ok; cost so far 248.05 usd (the agents the container restart cut off are not counted)
+- session build-20261209T001210-8f841b05: left open, it has work left

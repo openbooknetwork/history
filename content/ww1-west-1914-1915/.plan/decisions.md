@@ -20,3 +20,14 @@
 - step plan-check: done, 2026-12-09 — each plan passed its fact checker; 080 by the ruling above.
 - session plan-20261208T231428-975d4382: ended. Workflow plan done, 2026-12-09; cost so far 138.63 usd, without the names agent the restart cut off, whose record is empty.
 - 2026-12-09: `story.yaml` holds `draft: true` from the brief; the build starts with `--images later`. rules.md does not change from here.
+- step maps: done, 2026-12-09 — the shared zones, drawn and audited, and each section's page files, routes and markers, audited.
+- step texts: done, 2026-12-09 — the texts of 48 pages, each section fact-checked and reviewed.
+- step phases: done, 2026-12-09 — the phase pages of the Marne (5), First Ypres (3), Second Ypres (3) and Loos (2), each audited.
+- step facts: done, 2026-12-09 — every section's texts passed its fact checker.
+- step edit: done, 2026-12-09 — the editor passed the texts after four rounds.
+- step read: done, 2026-12-09 — the reader passed the story in round 4, on phone captures.
+- cloud ruling: the story auditor's plan fault on `artois-and-loos` stands as a note for the user, and the page is not replanned — the Loos card page tells Third Artois to mid-October and the Loos phase pages then start again at 25 September; the auditor, the editor and the reader all passed the page, and to mend it takes a change of the 090 plan, which a finished build does not reopen unattended.
+- cloud ruling: the two overlaps in time the reader noted (mulhouse to 26 August before sarrebourg-and-morhange opens on 14 August; second-ypres-st-julien to 6 May before second-ypres-frezenberg opens on 5 May) stand — both are in the plan, and the reader did not fail them.
+- step story: done, 2026-12-09 — the story audit passed in round 2; `harita check` prints ok, the build prints no warning but the images that wait, `rules_lint`, `generated_check` and `names_check` print ok.
+- step revise: done, 2026-12-09 — `revise-facts` and `revise-wording` completed after the audit's rewordings.
+- images: later. The nine sections' image tasks were skipped; every image is a placeholder that waits.

@@ -10,4 +10,4 @@ Joffre, the French commander-in-chief, presses Sir Douglas Haig, the British com
 
 The Germans have recovered, with fresh divisions and guns from Verdun and other fronts, and a thin front of machine-guns in shell holes with a deep zone behind. By a German reckoning, October costs the British about 57,700 casualties, the French about 37,600 and the Germans about 78,500.
 
-Far behind the German front, work has been under way since 27 September on the Siegfriedstellung, the Siegfried Line, which the Allies call the Hindenburg Line. Planned to run from near Arras through Saint-Quentin and Laon to the Aisne within five months, it is dug by 12,000 German and 3,000 Belgian labourers and 50,000 prisoners of war, most of them Russian.
+Far behind the German front, work has been under way since 27 September on the Hindenburg Line. Planned to run from near Arras through Saint-Quentin and Laon to the Aisne within five months, it is dug by 12,000 German and 3,000 Belgian labourers and 50,000 prisoners of war, most of them Russian.

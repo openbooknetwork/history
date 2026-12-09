@@ -1,6 +1,6 @@
 After four days of retreat the French must decide whether to hold the right bank of the Meuse at [Verdun](@verdun). At Chantilly the staff of Joffre, the French commander-in-chief, have drawn up plans to pull men and guns back some miles, though Joffre gives no written order to abandon the town. For the government, giving up Verdun is out of the question: after the failures of 1915, such a retreat might bring it down. The prime minister, Aristide Briand, travels to Chantilly to demand that the town be defended, and it does not take Joffre long to agree.
 
-On the evening of 24 February Castelnau, Joffre's second in command, advises sending General Philippe Pétain and his Second Army. On the 25th De Langle de Cary, the army group's commander, doubts the right bank can be kept, but Castelnau, now at Verdun, overrules him and tells General Herr, who commands there, to keep it whatever the price. XXX Corps is to stand between Bras and Eix, by Douaumont and the village of Vaux.
+On the evening of 24 February Castelnau, Joffre's second in command, advises sending General Philippe Pétain and his Second Army. On the 25th De Langle de Cary, the army group's commander, doubts the right bank can be kept, but Castelnau, now at Verdun, overrules him and tells General Herr, who commands there, to keep it whatever the price.
 
 @image petain-1916
 

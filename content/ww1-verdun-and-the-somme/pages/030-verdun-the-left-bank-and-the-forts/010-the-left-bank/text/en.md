@@ -1,4 +1,4 @@
-Since 21 February the Germans have attacked only on the right bank of the Meuse, its east side. On the left bank the French guns stand untouched, and the heavier ones reach across the water. Pushing south towards [Verdun](@verdun-town), the Germans come under that fire, and it costs them more men than the first days' fighting. Falkenhayn, chief of the German General Staff, has counted on his batteries to silence these guns, but they have failed.
+Since 21 February the Germans have attacked only on the right bank of the Meuse, north of [Verdun](@verdun-town), and the untouched French guns on the left bank have fired across the water into their flank. Falkenhayn, chief of the German General Staff, has counted on his batteries to silence these guns, but they have failed.
 
 Late in February Crown Prince Wilhelm's 5th Army asks for more men, and Falkenhayn refuses. The army's chief of staff, Knobelsdorf, then offers the high command a pledge: take the heights west of the river, and the right-bank attack can be carried through. On 29 February that pledge gets the army two divisions from the high command's reserve.
 

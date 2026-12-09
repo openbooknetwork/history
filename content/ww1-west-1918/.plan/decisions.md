@@ -27,3 +27,5 @@
 - cloud ruling: "the first time American soldiers fight under a foreign commander" stays cut from hamel — one institution gives the "first" and claim 030.37 speaks against it; claim 040.6 in research/040.yaml is left marked `agreed` for the user to correct.
 - cloud ruling: names.yaml still gives Prince Max "from 3 October 1918" while the-note-to-wilson tells both days (30 September or 3 October) — the page follows the sources; names.yaml is left for the user.
 - 9 Dec 2026: the overseer put the Lys card's German armies in figures ("6th Army", "4th Army") in the plan card and in shared/battles/lys-1918/battle.yaml, the reader's open plan fault.
+- 9 Dec 2026: session build-20261209T000916-d0883ceb: ended; 59 tasks completed and 18 skipped of 77 (the image tasks, and the battles without phase pages).
+- 9 Dec 2026. step build: done; 43 pages in 8 sections, read by the reader and audited; harita check ok, the build warns of waiting images alone, rules_lint, generated_check and names_check ok Cost so far: 255.96 usd.

@@ -1,0 +1,182 @@
+# 9 Dec 2026, the overseer: the zone german-pilckem-1917 of map-design.yaml now draws St Julien German from 2 to 15 August (050.10), and german-langemarck-1917 British from 16 August (050.18). See decisions.md.
+# The plan of the battles of Pilckem Ridge and Langemarck, 31 July and 16 August 1917: the battle implementor lays
+# the two phase pages out from it, and the battle auditor judges them by it. Each place and move cites the claim
+# whose quote marks its passage; the places within a passage are read from that passage.
+# The water of the field is in pilckem-langemarck-1917-ground.geojson beside this file (OpenStreetMap): the Yser
+# canal (Ieperleekanaal / Kanaal Ieper-IJzer), the Yperlee (Ieperlee), the Steenbeek, the Broombeek (Broenbeek),
+# the Sint-Jansbeek, the Hanebeek, the Lekkerboterbeek, the Bassevillebeek, the Zonnebeek and the Lys (Leie).
+# The Kortebeek and the Martjewaart reach were not found and are not drawn.
+id: pilckem-langemarck-1917
+name: "Battles of Pilckem Ridge and Langemarck"
+date: "31 July – 18 August 1917"
+sources:
+  - file: .wikipedia/Battle_of_Pilckem_Ridge.wiki
+    gives: "the order of battle of 31 July, corps by corps and division by division, the French crossing, the German counter-attack in the centre and the losses (Edmonds, Prior and Wilson, the French official history)"
+    claims: ["050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15", "050.37", "050.38"]
+  - file: .wikipedia/Battle_of_Langemarck_(1917).wiki
+    gives: "the order of battle of 16 August, the attack corps by corps, the German counter-attack divisions, the French at Drie Grachten and the Broombeek, and the losses"
+    claims: ["050.16", "050.17", "050.18", "050.19", "050.20", "050.39", "050.40"]
+  - file: .wikipedia/Battle_of_Passchendaele.wiki
+    gives: "the success of the northern flank on 31 July and the three brigades driven back to the black line (Prior and Wilson)"
+    claims: ["050.9", "050.10", "050.16"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069507-document-5519004.txt
+    gives: "Bean: the armies and their divisions, the guns, the objective lines, the failure on the plateau on 31 July and on 10 and 16 August, and the British losses of August"
+    claims: ["050.2", "050.5", "050.6", "050.7", "050.8", "050.11", "050.12", "050.16", "050.17", "050.18", "050.19", "050.20"]
+  - file: .references/archive.org-download-in.ernet.dli.2015.526597-2015.526597.Field-Marshal-djvu.txt.txt
+    gives: "Charteris: the main blow given to Gough on seven and a half miles, the rain from the afternoon of 31 July, the prisoners, and the counter-attacks of 16 August"
+    claims: ["050.2", "050.9", "050.13", "050.15", "050.18", "050.44"]
+ground:
+  field: >-
+    The Ypres salient. In the north the Yser canal runs from Boesinghe to Steenstraat, and beyond it the floods
+    of 1914 cover the land towards Dixmude, with the German bridgehead at Drie Grachten on the Yperlee
+    (050.2, 050.17). East of the canal the ground rises to Pilckem ridge and falls to the Steenbeek, which
+    runs north past St Julien and Langemarck to the Broombeek (050.9, 050.10, 050.17). In the centre the
+    ground climbs from the Steenbeek to Frezenberg ridge, the black line, and the Zonnebeke spur beyond
+    (050.10). East of Ypres the Gheluvelt plateau, the highest ground, carries Westhoek, Château Wood, Glencorse
+    Wood, Nonne Bosschen and Inverness Copse, with the Hanebeek below its northern slope; the Ypres–Roulers
+    railway marks the edge between the plateau and the centre (050.11, 050.16, 050.18). South of the plateau
+    the line runs across the Ypres–Comines canal, past Hollebeke and east of Messines to the Lys at La Basse
+    Ville (050.12). The German positions stand in depth: the front system, the Albrechtstellung about the black
+    line, and the Wilhelmstellung about the green line (050.5, 050.7).
+  facing: >-
+    The Allies face east and north-east, from below the ridges; the German 4th Army faces west and south-west
+    and looks down on them from the ridges and the plateau (050.1, 050.6).
+  front: >-
+    The Fifth Army's front is about 7 miles (Bean) or 7½ miles (Charteris) (050.2); the whole front, French and
+    Second Army included, is unknown in the claims.
+  basis: sourced
+sides:   # each side from the north flank to the south
+  - name: French First Army
+    family: french
+    units:
+      - { id: fr-51st-div, type: infantry division, commander: "Lacapelle, I Corps", strength: unknown, claim: "050.2" }
+      - { id: fr-1st-div, type: infantry division, commander: "Lacapelle, I Corps", strength: unknown, claim: "050.2" }
+      - { id: fr-i-corps, type: corps, commander: Lacapelle, strength: unknown, claim: "050.17" }
+  - name: British Fifth and Second Armies
+    family: british
+    units:
+      # 31 July, Fifth Army
+      - { id: guards-div, type: infantry division, commander: "Gough, Fifth Army (XIV Corps)", strength: unknown, claim: "050.9" }
+      - { id: 38th-div, type: infantry division, commander: "Gough, Fifth Army (XIV Corps)", strength: unknown, claim: "050.9" }
+      - { id: 51st-div, type: infantry division, commander: "Gough, Fifth Army (XVIII Corps)", strength: unknown, claim: "050.10" }
+      - { id: 39th-div, type: infantry division, commander: "Gough, Fifth Army (XVIII Corps)", strength: unknown, claim: "050.10" }
+      - { id: 55th-div, type: infantry division, commander: "Gough, Fifth Army (XIX Corps)", strength: unknown, claim: "050.10" }
+      - { id: 15th-div, type: infantry division, commander: "Gough, Fifth Army (XIX Corps)", strength: unknown, claim: "050.10" }
+      - { id: 8th-div, type: infantry division, commander: "Gough, Fifth Army (II Corps)", strength: unknown, claim: "050.11" }
+      - { id: 30th-div, type: infantry division, commander: "Gough, Fifth Army (II Corps)", strength: unknown, claim: "050.11" }
+      - { id: 18th-div, type: infantry division, commander: "Gough, Fifth Army (II Corps)", strength: unknown, claim: "050.11" }
+      - { id: 24th-div, type: infantry division, commander: "Gough, Fifth Army (II Corps)", strength: unknown, claim: "050.11" }
+      # 31 July, Second Army
+      - { id: x-corps, type: corps, commander: "Plumer, Second Army", strength: unknown, claim: "050.12" }
+      - { id: ix-corps, type: corps, commander: "Plumer, Second Army", strength: unknown, claim: "050.12" }
+      - { id: 3rd-aus-div, type: infantry division, commander: "Plumer, Second Army (II Anzac Corps)", strength: unknown, claim: "050.12" }
+      - { id: nz-div, type: infantry division, commander: "Plumer, Second Army (II Anzac Corps)", strength: unknown, claim: "050.12" }
+      # 16 August, Fifth Army
+      - { id: 29th-div, type: infantry division, commander: "Gough, Fifth Army (XIV Corps)", strength: unknown, claim: "050.17" }
+      - { id: 20th-div, type: infantry division, commander: "Gough, Fifth Army (XIV Corps)", strength: unknown, claim: "050.17" }
+      - { id: xviii-corps, type: corps, commander: "Gough, Fifth Army", strength: unknown, claim: "050.18" }
+      - { id: 36th-div, type: infantry division, commander: "Gough, Fifth Army (XIX Corps)", strength: unknown, claim: "050.18" }
+      - { id: 16th-div, type: infantry division, commander: "Gough, Fifth Army (XIX Corps)", strength: unknown, claim: "050.18" }
+      - { id: 56th-div, type: infantry division, commander: "Gough, Fifth Army (II Corps)", strength: unknown, claim: "050.18" }
+  - name: German 4th Army
+    family: german
+    units:
+      - { id: de-front-north, type: ground-holding divisions, commander: Sixt von Armin, strength: unknown, claim: "050.5" }
+      - { id: de-221st-50th-res, type: counter-attack (Eingreif) regiments, commander: "Sixt von Armin (Group Ypres)", strength: unknown, claim: "050.10" }
+      - { id: de-plateau, type: ground-holding and counter-attack divisions, commander: Sixt von Armin, strength: unknown, claim: "050.6" }
+      - { id: de-front-south, type: ground-holding divisions, commander: Sixt von Armin, strength: unknown, claim: "050.12" }
+      - { id: de-5th-bav-12th-res, type: counter-attack (Eingreif) regiments, commander: Sixt von Armin, strength: "the reserve regiment of the 5th Bavarian Division and part of the 12th Reserve Division", claim: "050.18" }
+      - { id: de-3rd-res-54th, type: counter-attack (Eingreif) regiments, commander: Sixt von Armin, strength: "a regiment of the 3rd Reserve Division and a regiment of the 54th Division", claim: "050.18" }
+      - { id: de-34th-div, type: infantry division, commander: Sixt von Armin, strength: unknown, claim: "050.18" }
+phases:
+  - page: pilckem-langemarck-the-ridge
+    title: "Pilckem Ridge: the first attack"
+    opens: >-
+      3:50 a.m., 31 July, dark under low cloud (050.1). From north to south: the French 51st and 1st Divisions
+      on the Yser canal north of Boesinghe, with outposts on the east bank, the 51st on the left (050.2); the
+      Guards already 500 to 700 yards east of the canal, on the empty German front position, and the 38th
+      (Welsh) Division east of the canal opposite Pilckem (050.9); the 51st (Highland) and 39th Divisions of
+      XVIII Corps facing St Julien and the Steenbeek beyond it, the 39th on the right (050.10); the 55th and
+      15th Divisions of XIX Corps between St Julien and the Ypres–Roulers railway, facing Frezenberg ridge, the
+      15th on the right (050.10); II Corps facing the Gheluvelt plateau, the 8th Division towards Westhoek,
+      the 30th with brigades of the 18th from Sanctuary Wood towards Glencorse Wood, and the 24th towards Klein
+      Zillebeke (050.11); then the Second Army: X Corps on both sides of the Ypres–Comines canal, IX Corps
+      east of Messines, the 3rd Australian Division facing Gapaard and the New Zealand Division facing La
+      Basse Ville on the Lys (050.12). The Germans hold the front system and the Albrechtstellung in front of
+      the whole line, with their main strength behind the plateau (050.5, 050.6); the regiments of the 221st
+      and 50th Reserve Divisions of Group Ypres wait near Passchendaele (050.10).
+    moves:
+      - { unit: fr-51st-div, does: "crosses the canal, takes the German first and second lines towards Steenstraat and enters Bixschoote at about 10:30 a.m.; holds it against a counter-attack at 5 p.m.", basis: sourced, claim: "050.9" }
+      - { unit: fr-1st-div, does: "crosses the canal on the right and comes level with the 51st by 1:30 p.m., on a line to Kortekeer Cabaret, beside the Guards", basis: sourced, claim: "050.2" }
+      - { unit: guards-div, does: "advances north of the Ypres–Staden railway over Pilckem ridge to the Steenbeek and holds there", basis: sourced, claim: "050.9" }
+      - { unit: 38th-div, does: "takes Pilckem ridge and reaches the Steenbeek opposite Langemarck; its small bridgehead east of the stream is pushed back in the afternoon", basis: sourced, claim: "050.9" }
+      - { unit: 51st-div, does: "reaches the Steenbeek north of St Julien and digs in along it as far as the Pilckem–Langemarck road", basis: sourced, claim: "050.10" }
+      - { unit: 39th-div, does: "takes St Julien and digs in east of the Steenbeek by 8 a.m.; in the afternoon it is pushed back and St Julien is lost", basis: sourced, claim: "050.10" }
+      - { unit: 55th-div, does: "crosses Frezenberg ridge, the black line, takes Hill 35 and crosses the Wilhelmstellung to the green line beyond the Steenbeek; in the afternoon its forward brigade is rolled up and falls back to the black line", basis: sourced, claim: "050.10" }
+      - { unit: 15th-div, does: "reaches the green line north of the Ypres–Roulers railway; in the afternoon falls back to the black line", basis: sourced, claim: "050.10" }
+      - { unit: 8th-div, does: "takes Westhoek on the north edge of the plateau and holds the crest", basis: sourced, claim: "050.11" }
+      - { unit: 30th-div, does: "takes Stirling Castle; a battalion loses its way into Château Wood and the division is stopped by pillboxes short of Glencorse Wood", basis: sourced, claim: "050.11" }
+      - { unit: 18th-div, does: "its attached brigade crosses the Menin road and spends the day fighting for the ground short of Glencorse Wood", basis: sourced, claim: "050.11" }
+      - { unit: 24th-div, does: "reaches its objective 1,000 yards east of Klein Zillebeke on its right; its centre is stopped by pillboxes, and its left reaches the Bassevillebeek and falls back short of the first objective", basis: sourced, claim: "050.11" }
+      - { unit: x-corps, does: "takes Hollebeke and Klein Zillebeke and holds them against a counter-attack at 7 p.m.", basis: sourced, claim: "050.12" }
+      - { unit: ix-corps, does: "advances about 500 yards past Oosttaverne, east of Messines, and holds its gains, except Rifle Farm", basis: sourced, claim: "050.12" }
+      - { unit: 3rd-aus-div, does: "takes German posts near Gapaard", basis: sourced, claim: "050.12" }
+      - { unit: nz-div, does: "takes La Basse Ville and repulses a counter-attack at 3:30 p.m.", basis: sourced, claim: "050.12" }
+      - { unit: de-front-north, does: "loses its front and second positions from Steenstraat to St Julien; its counter-attacks at St Janshoek and Bixschoote fail", basis: sourced, claim: "050.9" }
+      - { unit: de-221st-50th-res, does: "comes forward from near Passchendaele from 11 a.m.; from 2 p.m., in the rain, it drives the three foremost British brigades back from the green line along the Zonnebeke–Langemarck road, retakes St Julien and is stopped about 300 yards short of the black line by 6 p.m.", basis: sourced, claim: "050.37" }
+      - { unit: de-plateau, does: "holds the plateau; its afternoon counter-attack from Glencorse Wood towards Westhoek is driven back", basis: sourced, claim: "050.9" }
+      - { unit: de-front-south, does: "gives up La Basse Ville, Hollebeke and Klein Zillebeke; retakes Rifle Farm", basis: sourced, claim: "050.12" }
+    decides: >-
+      The Allied left takes Pilckem ridge, Bixschoote and the line of the Steenbeek; the centre keeps the black
+      line but loses the green line and St Julien to the German counter-attack; the Gheluvelt plateau, the main
+      objective, is not taken (050.9, 050.10, 050.11). The rain that starts in the afternoon goes on for four
+      days (050.13, 050.44). Losses and prisoners as 050.14 and 050.15 give them, with their authors.
+  - page: pilckem-langemarck-langemarck
+    title: "Langemarck"
+    opens: >-
+      4:45 a.m., 16 August, after two weeks of rain and the failed attack of 10 August on the plateau (050.16,
+      050.39). From north to south: the French I Corps from the edge of the floods north of Bixschoote to the
+      Steenbeek near St Janshoek, facing Drie Grachten (050.17); the 29th and 20th (Light) Divisions of XIV
+      Corps on and across the Steenbeek facing Langemarck, the 29th on the left (050.17); XVIII Corps from the
+      north end of St Julien (050.18); the 36th (Ulster) and 16th (Irish) Divisions of XIX Corps from just south
+      of St Julien to the Ypres–Roulers railway, in the Steenbeek and Hanebeek valleys, the 16th on the right
+      (050.18); the 8th Division between Westhoek and the railway, the 56th facing Glencorse Wood and Nonne
+      Bosschen, and a brigade of the 18th at Stirling Castle facing Inverness Copse (050.18). The Germans hold
+      Langemarck, the Wilhelmstellung and the Drie Grachten bridgehead in the north (050.17), and the plateau
+      and the spurs east of the Hanebeek in the south, with counter-attack regiments behind (050.18).
+    moves:
+      - { unit: fr-i-corps, does: "wades the floods and takes the Drie Grachten bridgehead, crosses the Steenbeek on the right and reaches the south bank of the Broombeek; Les Lilas and Mondovi blockhouses fall on 17 August", basis: sourced, claim: "050.40" }
+      - { unit: 29th-div, does: "takes the Wilhelmstellung north of the Ypres–Staden railway and reaches its final objective by 10 a.m., with patrols towards the Broombeek; a counter-attack at 4 p.m. is stopped", basis: sourced, claim: "050.17" }
+      - { unit: 20th-div, does: "crosses the Steenbeek, takes Langemarck and its final objective beyond the village by 7:45 a.m.", basis: sourced, claim: "050.40" }
+      - { unit: xviii-corps, does: "completes the capture of St Julien and takes ground south-east of Langemarck, ending short of the White House", basis: sourced, claim: "050.18" }
+      - { unit: 36th-div, does: "is held in the swamp of the Steenbeek and gets about 400 yards, to Fortuin; overrun at about 9 a.m., it ends on its start line", basis: sourced, claim: "050.18" }
+      - { unit: 16th-div, does: "is held at Potsdam, Vampire and Borry farms; overrun at about 9 a.m., it ends on its start line", basis: sourced, claim: "050.18" }
+      - { unit: 8th-div, does: "crosses the Hanebeek and takes the green line on the spur beyond; driven back by counter-attacks from 9:30 a.m., it ends just in front of its start line", basis: sourced, claim: "050.18" }
+      - { unit: 56th-div, does: "takes Glencorse Wood and reaches the edge of Polygon Wood; driven back to its start line by the afternoon", basis: sourced, claim: "050.18" }
+      - { unit: 18th-div, does: "its brigade is stopped in front of Inverness Copse and forms a flank along the south edge of Glencorse Wood", basis: sourced, claim: "050.18" }
+      - { unit: de-front-north, does: "loses Langemarck and Drie Grachten and withdraws to a wood behind the White House; holds Mondovi blockhouse on 16 August", basis: sourced, claim: "050.40" }
+      - { unit: de-5th-bav-12th-res, does: "counter-attacks over the Zonnebeke–St Julien spur at about 9 a.m. against the 16th and 36th Divisions", basis: sourced, claim: "050.18" }
+      - { unit: de-3rd-res-54th, does: "counter-attacks over Anzac Farm spur from 9:30 a.m. against the 8th Division, and from the south and east against the 56th in the afternoon", basis: sourced, claim: "050.18" }
+      - { unit: de-34th-div, does: "counter-attacks at the edge of Polygon Wood at about 7 a.m. against the 56th Division", basis: sourced, claim: "050.18" }
+    decides: >-
+      Langemarck and the north are taken, with the French beside the British to the Broombeek; in the centre and
+      on the plateau the attack is driven back, mostly to its start line, and the Gheluvelt plateau stays German
+      (050.17, 050.18). Losses as 050.19 and 050.20 give them, with their authors.
+card:
+  site: "The Ypres salient, from Drie Grachten on the Yser floods to La Basse Ville on the Lys"
+  sides:
+    - name: British Fifth and Second Armies
+      family: british
+      commanders: [Douglas Haig, Hubert Gough, Herbert Plumer]
+      strength: "31 July: Fifth Army 16 divisions, 10 attacking; Second Army 13, 5 attacking; 3,091 guns (Bean)"
+      casualties: "31 July – 2/3 August: 31,850 (Haig to the Cabinet); Fifth Army 27,001 and Second Army 4,819 (Edmonds). 31 July – 28 August: 68,010, 10,266 of them killed (Edmonds)"
+    - name: French First Army
+      family: french
+      commanders: [François Anthoine]
+      strength: "31 July: 6 divisions, 2 attacking (Bean); 893 guns and mortars (Greenhalgh, in Wikipedia)"
+      casualties: "About 1,300 on 31 July, 180 of them killed (French official history)"
+    - name: German 4th Army
+      family: german
+      commanders: [Crown Prince Rupprecht of Bavaria, Friedrich Sixt von Armin]
+      casualties: "21–31 July: about 30,000 (4th Army records); 11–21 August: 24,000, with 5,000 missing and 2,100 prisoners (German official history). Prisoners of 31 July: 5,626 (Gough) or more than 6,000 (Haig's report)"
+  outcome: "Allied gains in the north: Pilckem ridge, Bixschoote and Langemarck taken; the Gheluvelt plateau stays German"

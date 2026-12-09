@@ -1,0 +1,41 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. The four phase pages are drawn by the
+# battle plan of plumers-steps-1917.
+plumers-steps:
+  bbox: [2.70, 50.76, 3.15, 50.97]
+  zones: [german-verdun-1917, french-verdun-1917, belgian-langemarck-1917, britain-1917, neutral-1917]
+  markers:
+    ypres-steps:
+      name: Ypres
+      what: "Plumer's army gathers east of the town, September 1917"
+      basis: sourced
+      why: "060.2, 060.3: the guns, roads and the Second Army's attack opposite the Gheluvelt plateau, east of Ypres."
+    gheluvelt-plateau-steps:
+      name: Gheluvelt plateau
+      what: "Plumer plans to take it in four steps, September 1917"
+      basis: sourced
+      why: "060.5. Drawn on the plateau's crest west of Gheluvelt village, between the Menin Road and Polygon Wood."
+    menin-road:
+      name: Menin Road
+      what: "Aim of the first step, set for 20 September 1917"
+      basis: reconstruction
+      why: "The step's objective astride the road on the near edge of the plateau (060.7, 060.8); the claims of the pause name no objective by place. Drawn on the road at Veldhoek."
+    polygon-wood:
+      name: Polygon Wood
+      what: "On the German line before the steps, September 1917"
+      basis: sourced
+      why: "060.8, 060.9: the German main line on the Wilhelm line at the wood's west edge."
+    broodseinde:
+      name: Broodseinde
+      what: "Crossroads on the ridge beyond the plateau, 1917"
+      basis: sourced
+      why: "060.17: the Broodseinde ridge, east of Zonnebeke where the Zonnebeke road meets the ridge road."
+    passchendaele-steps:
+      name: Passchendaele
+      what: "Village on the ridge at the end of the plateau, 1917"
+      basis: sourced
+      why: "060.25: the main ridge runs north from the plateau towards Passchendaele."
+  unmarked:
+    Gheluvelt: "the plateau takes the village's name; the village itself is no aim of the pause and stays German throughout."
+    Zonnebeke: "named on the phase pages, where the battle plan marks it; the pause does not turn on it."
+    Poelcappelle: "named on the phase pages, where the battle plan marks it; the pause does not turn on it."
+    Flanders: "a region, named in Rupprecht's note."

@@ -1,0 +1,20 @@
+lnglat: [3.021, 50.900]
+name: "Second Battle of Passchendaele"
+date: "26 October – 10 November 1917"
+result: "Canadian victory: Passchendaele and the ridge north of it to the crossroads on the Westroosebeke road taken; Hill 52 and Westroosebeke stay German"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Passchendaele
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Canadian Corps"
+    color: british
+    commanders: ["Arthur Currie"]
+    strength: "Four Canadian divisions, the 3rd and 4th in October and the 1st and 2nd in November, with the Fifth Army and I Anzac Corps on the flanks"
+    casualties: "Nicholson and Edmonds: 15,654, 26 October – 10 November; LoCicero: 12,924, 26 October – 11 November"
+  - name: "Gruppe Ypern"
+    color: german
+    commanders: ["Alfred zu Dohna-Schlobitten"]
+    strength: "Divisions that changed through the battle, among them the 238th, 39th, 11th, 4th and 44th Reserve"
+    casualties: "German official history: 20,500, 21–31 October, and 9,500, 1–10 November"

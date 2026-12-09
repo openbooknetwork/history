@@ -1,0 +1,89 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. The two phase pages of
+# pilckem-langemarck-1917 are drawn by the battle's own plan; their zones are in map-design.yaml
+# (german-pilckem-1917 and belgian-pilckem-1917 on the first, german-langemarck-1917, belgian-langemarck-1917 and
+# french-hill-70-1917 on the second, with french-may-1917 on the first).
+pilckem-ridge:
+  # The front of attack from the Yser canal at Bixschoote down to La Basse-Ville on the Lys, where the Second Army
+  # made its feint (050.12), with the Gheluvelt plateau in the east. The card stands on Pilckem ridge.
+  bbox: [2.74, 50.73, 3.10, 50.95]
+  zones: [german-nieuport-1917, belgian-nieuport-1917, french-may-1917, britain-1917, neutral-1917]
+  markers:
+    ypres-aug-1917:
+      name: Ypres
+      what: "no note: a label alone, since the page of 20 August shows Ypres under this id too; about 50.851 N 2.885 E"
+      basis: sourced
+      why: "Ypres, the town the attack starts from (050.1); its place today."
+    pilckem:
+      name: Pilckem
+      what: "Ridge before XIV Corps and the Guards, 31 July 1917; about 50.889 N 2.886 E"
+      basis: sourced
+      why: "XIV Corps attacks Pilckem ridge (050.9); the village of Pilkem today stands on it."
+    bixschoote:
+      name: Bixschoote
+      what: "Village before the French I Corps, 31 July 1917; about 50.906 N 2.850 E"
+      basis: sourced
+      why: "The French I Corps crosses the Yser canal towards Bixschoote (050.2, 050.9); Bikschote today."
+    st-julien:
+      name: St Julien
+      what: "Village before XVIII Corps, 31 July 1917; about 50.889 N 2.937 E"
+      basis: sourced
+      why: "XVIII Corps attacks St Julien (050.10); Sint-Juliaan today."
+    langemarck:
+      name: Langemarck
+      what: "Village behind the third German position, July 1917; about 50.913 N 2.916 E"
+      basis: sourced
+      why: "Langemarck stands behind the Wilhelmstellung, the green line of 31 July and the objective of 16 August (050.7, 050.17); Langemark today."
+    gheluvelt:
+      name: Gheluvelt
+      what: "Village on the plateau the Germans hold strongest, 1917; about 50.836 N 2.993 E"
+      basis: sourced
+      why: "The Gheluvelt plateau is the German point of main effort, facing II Corps (050.6); Geluveld today."
+  unmarked:
+    the Yser canal: "the French cross it on the left; the zones' edge shows the front along it, and Bixschoote marks the French sector"
+    the Gheluvelt plateau: "a stretch of high ground with no point of its own; the marker Gheluvelt stands on it"
+    Broodseinde: "the red line of exploitation towards it is a clause of the account; the page marks what the attack turns on"
+    Lille: "the Second Army's feint points towards it; it lies outside the frame"
+    Westhoek: "reached only by the 8th Division in the fighting: the phase page's"
+    Steenstraat: "the northern end of the front of attack in Bean; no claim names it, and it would make an eighth icon"
+verdun-and-hill-70:
+  # Three fronts on one page: Ypres in the north, Lens and Hill 70, and Verdun on the Meuse in the south-east.
+  # The cards of hill-70-1917 and verdun-1917 count as two of the seven icons.
+  bbox: [2.30, 48.95, 5.75, 51.10]
+  zones: [german-verdun-1917, belgian-langemarck-1917, french-verdun-1917, britain-1917, neutral-1917]
+  markers:
+    verdun:
+      name: Verdun
+      what: "Fortress city behind the French attack, August 1917; about 49.160 N 5.384 E"
+      basis: sourced
+      why: "The French attack at Verdun on 20 August (050.24); the city's place today."
+    mort-homme:
+      name: Mort-Homme
+      what: "Hill taken by the French, 20 August 1917; about 49.224 N 5.257 E"
+      basis: sourced
+      why: "Taken on the left bank on the first day (050.25, 050.42); Le Mort-Homme near Cumières today."
+      rank: 1
+    hill-304:
+      name: Hill 304
+      what: "Hill taken by the French, 21 August 1917; about 49.219 N 5.211 E"
+      basis: sourced
+      why: "Côte 304 fell the day after the attack opened (050.25); its place near Esnes-en-Argonne today."
+    lens:
+      name: Lens
+      what: "Mining town the Germans keep, August 1917; about 50.432 N 2.832 E"
+      basis: sourced
+      why: "The Canadian attacks into Lens of 21 and 23 August fail and the Germans keep it (050.29); Hill 70 is on its north side (050.27), under the card."
+    ypres-aug-1917:
+      name: Ypres
+      what: "no note: a label alone, since the card page of 31 July shows Ypres under this id too; about 50.851 N 2.885 E"
+      basis: sourced
+      why: "Gough's attacks before Ypres stall in late August (050.35, 050.36)."
+  unmarked:
+    Hill 70: "the card of hill-70-1917 stands on the hill (50.456 N 2.819 E), and the zone shows it Canadian"
+    the Meuse: "a river of the base map; the two hills mark the left bank"
+    Samogneux: "taken on the right bank on the second day; a clause of the account"
+    Beaumont: "the French reach its outskirts on 26 August; a clause of the account"
+    Bois Talou: "taken on the right bank; a clause of the account"
+    Champneuville: "taken on the right bank; a clause of the account"
+    Côte 344: "taken on the right bank; a clause of the account"
+    the Gheluvelt plateau: "the height Gough cannot take; the card page of 31 July marks Gheluvelt on it, and this frame is too wide for it"
+    Flanders: "a region, not a place"

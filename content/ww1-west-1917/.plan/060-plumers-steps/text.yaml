@@ -1,0 +1,56 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "September – 12 October 1917"
+  opens: >-
+    Third Ypres has run since 31 July. Gough's Fifth Army took Pilckem ridge, St Julien and Langemarck in the
+    north, but twice failed on the Gheluvelt plateau, in a wet August, and the attacks of late August gained almost
+    nothing. On 25 August Haig gave the main attack to Plumer's Second Army, the victor of Messines. The German 4th
+    Army of Sixt von Armin, in Rupprecht's army group, holds the plateau with a thin front of pillboxes and
+    counter-attack divisions behind it. At Verdun the French have taken back Mort-Homme and Hill 304. The reader
+    has met Haig, Gough, Plumer, Rupprecht, Sixt von Armin and Lossberg.
+  introduces: [Broodseinde, Zonnebeke, Poelcappelle, Tower Hamlets, the Butte, Bellevue spur, the Ravebeek, Keiberg, Houthulst Forest, I Anzac Corps, II Anzac Corps, the New Zealand Division]
+  hands_on: >-
+    By 12 October Plumer's three steps of 20 September, 26 September and 4 October have taken the Gheluvelt plateau
+    and the Broodseinde ridge, and the German command has thought of giving ground. The rain came back on
+    4 October, and the attacks of 9 and 12 October towards Passchendaele failed in the mud; the village and the
+    end of the ridge stay German, and the New Zealand Division has had its worst day. Whether to go on, and how,
+    is left open for the Canadians of the next section.
+  left_out: []
+pages:
+  plumers-steps:
+    account: >-
+      The lead page of plumers-steps-1917, which has four phase pages; it stops on the eve of 20 September, and the
+      course, the results and the losses of the steps are the phase pages'. After the August attacks, about three
+      weeks of pause: the month bright and warm as August had been wet, and the ground dried (060.1). More heavy
+      guns came from the armies further south and stood opposite the Gheluvelt plateau, and the engineers built
+      forward tracks, roads and light railways for the guns and their shells; I Anzac's engineers worked on them
+      from 7 to 19 September (060.2). Why there: the plateau was where both August attacks had failed, and Haig
+      had made Plumer's Second Army the main attacking army, with Gough's Fifth Army on its left (060.3). Plumer's
+      method: short steps of no more than about 1,500 yards a day, each stopping on ground the guns still covered,
+      where the infantry dug in and the guns broke the counter-attacks (060.4); the plateau to be taken in four
+      steps about six days apart, so the guns and supplies could come forward between them (060.5, one account).
+      Facing them: the German 4th Army of Sixt von Armin, with Lossberg as chief of staff, in the army group of
+      Crown Prince Rupprecht (060.36); Lossberg's office rests on Wikipedia alone, so the text names him only in
+      passing or not at all. What hangs on it: the lull misled the Germans, and on 12 September Rupprecht noted
+      that the Flanders fight seemed to have ended and divisions could be taken out (060.6). The German lines
+      and their counter-attack divisions on 20 September are the first phase page's (060.9). The map shows the
+      line as it stood before 20 September; the markers of the Menin Road, Polygon Wood and Broodseinde are where
+      the steps will go, and the Menin Road marker on the near edge of the plateau is a reconstruction from the
+      ground the first step took. No source of the claims gives the strength of either side for the pause, so the
+      page gives none.
+    files:
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069508-document-5519005.txt, read: "Chapter XVIII, Step by Step (1) The Menin Road: from the opening to the eve of 20 September, and the German side, Rupprecht's note of the 12th" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069636-document-5519128.txt, read: "Chapter XIX, opening: road and railway making" }
+      - { file: .wikipedia/Battle_of_the_Menin_Road_Ridge.wiki, read: "Background; Prelude" }
+      - { file: .wikipedia/Battle_of_Passchendaele.wiki, read: "September–October; German tactical changes" }
+    passages: ["Bean, Official History, vol. IV, chapter XVIII, to the night of 19 September"]
+    disputes:
+      - { claim: "060.5", how: "one account only: the four steps six days apart are told as Plumer's plan, with no figure beyond 'about six days'" }
+      - { claim: "060.36", how: "Lossberg's office as 4th Army chief of staff rests on Wikipedia alone: named in passing at most" }
+    sources:
+      - "C. E. W. Bean, The Official History of Australia in the War of 1914–1918, vol. IV: The A.I.F. in France, 1917 (1933), chapters XVIII and XIX"
+      - "Wikipedia: Battle of the Menin Road Ridge"
+      - "Wikipedia: Battle of Passchendaele"
+    images:
+      - { name: plumer-portrait, shows: "a portrait photograph of General Sir Herbert Plumer, about 1917" }
+      - { name: ypres-plank-road-1917, shows: "a photograph of a plank road, light railway or guns being brought forward east of Ypres in September 1917" }

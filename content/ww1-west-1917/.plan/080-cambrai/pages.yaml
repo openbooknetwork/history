@@ -3,12 +3,15 @@
   date: "20 November 1917"
   when: 1917-11-20
   tells: >-
-    South-west of Cambrai, on dry chalk between the Canal du Nord and the St Quentin canal, Byng's Third Army
-    readies a surprise blow at the Hindenburg Line. More than 400 tanks are to lead the infantry, and about a
-    thousand guns are to open fire at the hour of attack without firing beforehand to find their range, so no
-    long bombardment gives the attack away. The card sets out Byng's corps and the German defenders before the
-    attack; the phase pages tell the battle.
-  markers: [cambrai, havrincourt, flesquieres, bourlon-wood, marcoing, masnieres, canal-du-nord, st-quentin-canal]
+    South-west of Cambrai, on a quiet front between the Canal du Nord at Havrincourt and the Saint-Quentin Canal at
+    Banteux, on ground the shells had not torn up, Byng's Third Army readies a surprise blow at the Hindenburg
+    Line, the Germans' Siegfried position, built there in depth. More than 400 tanks are to lead the infantry and
+    crush the wire, and about a thousand guns, moved up in secret, are to open fire only at the hour of attack,
+    by the map and without firing beforehand to find their range, so no long bombardment gives the attack away.
+    The card sets out Byng's corps and the German defenders of Group Caudry before the attack; the phase pages
+    tell the battle.
+  rests_on: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8", "080.34"]
+  markers: [cambrai, havrincourt, banteux, flesquieres, bourlon-wood, masnieres]
   battles:
     - id: cambrai-1917
       phases: true
@@ -18,21 +21,24 @@
   when: 1917-11-20
   tells: >-
     At dawn the tanks and the infantry go forward behind the sudden barrage and break the Hindenburg Line to a
-    depth of several kilometres on a wide front, through Havrincourt, Ribécourt and Marcoing. At Flesquières the
-    German guns on the ridge stop the advance in the centre, and at Masnières the bridge over the St Quentin
-    canal breaks under a tank, so the cavalry cannot go through.
+    depth of several kilometres on a wide front, through Havrincourt, Graincourt, Ribécourt and Marcoing to the
+    Bapaume–Cambrai road and the canal at Masnières. At Flesquières the German guns on the ridge knock out the
+    tanks and stop the advance in the centre, and at Masnières the bridge over the Saint-Quentin Canal breaks
+    under a tank; the cavalry does not break through.
   phase_of: cambrai-1917
   markers: []
   battles: []
 - id: cambrai-bourlon-wood
   title: "Cambrai: Bourlon Wood"
-  date: "21–27 November 1917"
+  date: "21–28 November 1917"
   when: 1917-11-21
   tells: >-
-    The Germans leave Flesquières in the night, and the British push north toward Bourlon Wood and the ridge
-    that looks over the ground to Cambrai. German counter-attacks retake Moeuvres on 21 November and Fontaine on
-    22 November; the British fight into the wood, but neither the wood and its ridge nor Fontaine is won by 27
-    November, and the tanks and the infantry are worn out.
+    The Germans leave Flesquières in the night, and their reserves come up fast. The British turn north toward
+    Bourlon Wood and the ridge that looks over the ground to Cambrai. German counter-attacks retake Moeuvres on
+    21 November and Fontaine on 22 November. From 23 November the British fight into the wood and reach the crest,
+    but the last attack, on 27 November, is thrown back: they keep most of the wood and the crest, while Bourlon
+    village and Fontaine stay German. The tanks are worn out, and on 28 November the offensive is stopped in a
+    salient about nine miles wide and four deep.
   phase_of: cambrai-1917
   markers: []
   battles: []
@@ -42,10 +48,12 @@
   when: 1917-11-30
   tells: >-
     On 30 November the Germans strike back after a short bombardment, with infantry that goes round the strong
-    points, and break in on the southern flank at Gonnelieu, Villers-Guislain and Gouzeaucourt, while the attack
-    on Bourlon is held. On 3 December they take La Vacquerie, and Haig orders the salient given up. By 7 December
-    the British keep only a strip of the Hindenburg Line round Havrincourt, Ribécourt and Flesquières, and the
-    Germans have taken ground to the south of it. Each side's losses are given with their authors, or as "about".
+    points, and break into the southern face of the salient, aimed through Gonnelieu and Villers-Guislain, as far
+    as Gouzeaucourt, where British counter-attacks retake the village; the attack at Bourlon is held with heavy
+    losses. By 1 December the German drive has spent itself. On 3 December they take La Vacquerie, and Haig
+    orders the northern part of the salient given up; it is cleared between 4 and 7 December. The British keep a
+    strip of the Hindenburg Line round Havrincourt, Ribécourt and Flesquières, and the Germans have taken ground to
+    the south of it. Each side's losses are given with their authors, or as "about".
   phase_of: cambrai-1917
   markers: []
   battles: []
@@ -55,10 +63,13 @@
   when: 1917-12-01
   tells: >-
     On the night of 1/2 December, while the fighting at Cambrai goes on, the 8th and 32nd Divisions make a last
-    British night attack on the Passchendaele ridge, toward Venison Trench and the Southern Redoubt, and it
-    fails. Russia stops fighting and signs an armistice at Brest-Litovsk on 15 December, so German divisions can
-    come west from the Eastern Front. Four American
-    divisions are in France, and few of their men are in the line. The French army has recovered but waits. Both
-    sides look to the spring of 1918.
-  markers: [venison-trench, southern-redoubt, brest-litovsk]
+    British night attack on the Passchendaele ridge, toward Venison Trench and the redoubts north of the village,
+    and in bright moonlight over snow it fails. Russia stops fighting and signs an armistice at Brest-Litovsk in
+    mid-December, so German divisions can come west from the Eastern Front, and Haig tells his army commanders to
+    prepare for a strong German offensive. Four American divisions, fewer than 120,000 men, are in France, and
+    apart from the 1st Division in Lorraine and the railway engineers caught in the fighting at Cambrai they have
+    not yet fought. The French army has recovered, and Pétain waits for the Americans and the tanks. Both sides
+    look to the spring of 1918.
+  rests_on: ["080.36", "080.37", "080.38", "080.39", "080.40", "080.41", "080.42", "080.43", "080.44", "080.45", "080.50"]
+  markers: [venison-trench, brest-litovsk]
   battles: []

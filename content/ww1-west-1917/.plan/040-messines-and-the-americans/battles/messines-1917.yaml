@@ -1,0 +1,179 @@
+# battles/messines-1917.yaml: the battle implementor and the battle auditor read it. Units run from the British left
+# (north, at Mount Sorrel and the Ypres–Comines canal) to the British right (south, at St Yves and the Douve); the
+# German units run the same way, from the canal to the Douve, with their two counter-attack divisions last. Water:
+# messines-1917-ground.geojson beside this file holds the Douve (as Douve and Douvebeek), the Blauwepoortbeek and
+# the Ypres–Comines canal (Kanaal Ieper-Komen) by their names of today (OpenStreetMap).
+id: messines-1917
+name: "Battle of Messines"
+date: "7–14 June 1917"
+sources:
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069504-document-5519001.txt
+    gives: "Bean, vol. IV, ch. XIV: the corps and their directions of attack, the front of 17,000 yards, the German divisions and guns"
+    claims: ["040.9", "040.10", "040.11", "040.12", "040.13", "040.18"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069505-document-5519002.txt
+    gives: "Bean, vol. IV, ch. XV: the German corps north and south of the Douve, the mines, the morning of 7 June, the German counter-attack of the early afternoon, the postponement to 3.10 p.m."
+    claims: ["040.12", "040.16", "040.17", "040.19", "040.21", "040.22", "040.24", "040.25", "040.26"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069506-document-5519003.txt
+    gives: "Bean, vol. IV, ch. XVI: the evening of 7 June between the Blauwepoortbeek and the Douve, the German withdrawal of 10/11 June, the losses"
+    claims: ["040.27", "040.28", "040.29", "040.30", "040.31"]
+  - file: ".wikipedia/Battle_of_Messines_(1917).wiki"
+    gives: "the divisions of each corps and the tanks, the German divisions and their frontages, the three objectives, the afternoon on the Oosttaverne line, the counter-attack divisions"
+    claims: ["040.9", "040.10", "040.11", "040.12", "040.19", "040.21", "040.22", "040.23", "040.24", "040.25", "040.26", "040.27", "040.28", "040.29"]
+  - file: ".wikipedia/Mines_in_the_Battle_of_Messines_(1917).wiki"
+    gives: "the mines from Hill 60 to Ploegsteert Wood, the ones not fired, the prisoners"
+    claims: ["040.16", "040.17", "040.20", "040.32"]
+  - file: .references/nam.ac.uk-explore-1917-year-stalemate.txt
+    gives: "nine divisions and 72 tanks, the counter-attacks to 14 June"
+    claims: ["040.9", "040.18", "040.29"]
+ground:
+  field: >-
+    The Messines–Wytschaete ridge south of Ypres, a salient of the German front that could be attacked from three
+    sides (040.14). The British line ran along the foot of its western slope from Mount Sorrel in the north to St
+    Yves in the south (040.11), with Hill 63 and Ploegsteert behind its southern end (040.10). The Ypres–Comines
+    canal crosses the northern flank, X Corps standing astride it (040.10); Wytschaete stands on the crest in the
+    centre and Messines on its southern end (040.10). The Douve runs east past the southern end of the ridge: it
+    divided the German XIX Corps (Group Wytschaete) north of it from the II Bavarian Corps (Lille Group) south of it
+    (040.12), and the 3rd Australian Division attacked between St Yves and the Douve (040.19). Behind the crest the
+    German lines ran in depth: the Höhenstellung on the ridge and the Oosttaverne (Sehnen) line on the eastern
+    slope, the final objective (040.11, 040.21). Below the eastern slope the Blauwepoortbeek runs east from the
+    ridge north of the Messines–Warneton road (040.25, 040.27). The line the Germans withdrew to on 10/11 June ran
+    Klein Zillebeke–Houthem–Bas-Warneton–Deulemont (040.28). The ground file holds the water by its names of today
+    (OpenStreetMap): Douve and Douvebeek, which of the two pieces carries the Douve of 1917 at each point being a
+    reconstruction from the ground; Blauwepoortbeek; and Kanaal Ieper-Komen for the Ypres–Comines canal. The Lys
+    is not in it: no unit of the plan rests on it.
+  facing: >-
+    The British face east: the northern corps strikes south-eastwards astride the canal, the central corps due east
+    through and past Wytschaete, the southern corps east and north-east from Hill 63 and Ploegsteert through
+    Messines (040.10). The Germans face west, north-west and south-west out of the salient (040.14), their
+    counter-attack divisions behind the ridge to the east, near Zandvoorde and Warneton (040.23).
+  front: >-
+    About 17,000 yards (some 15.5 km) from St Yves to Mount Sorrel (040.11, Bean and Wikipedia agree), to a depth of
+    at most 3,000 yards to the Oosttaverne line (the sentence of 040.11's Wikipedia quote).
+  basis: sourced
+sides:
+  - name: British
+    family: british
+    units:
+      # X Corps, Second Army: the northern flank, astride the Ypres–Comines canal.
+      - { id: 23rd-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "040.9" }
+      - { id: 47th-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "040.9" }
+      - { id: 41st-division, type: infantry division, commander: "unknown (X Corps)", strength: unknown, claim: "040.9" }
+      - { id: 24th-division, type: infantry division, commander: "unknown (X Corps, in reserve)", strength: unknown, claim: "040.25" }
+      # IX Corps, Second Army: the centre, facing Wytschaete.
+      - { id: 19th-division, type: infantry division, commander: "unknown (IX Corps)", strength: unknown, claim: "040.19" }
+      - { id: 16th-irish-division, type: infantry division, commander: "unknown (IX Corps)", strength: unknown, claim: "040.19" }
+      - { id: 36th-ulster-division, type: infantry division, commander: "unknown (IX Corps)", strength: unknown, claim: "040.19" }
+      - { id: 11th-division, type: infantry division, commander: "unknown (IX Corps, in reserve)", strength: unknown, claim: "040.25" }
+      # II Anzac Corps, Second Army: the south, from Hill 63 and Ploegsteert towards Messines.
+      - { id: 25th-division, type: infantry division, commander: "unknown (II Anzac Corps)", strength: unknown, claim: "040.9" }
+      - { id: new-zealand-division, type: infantry division, commander: "unknown (II Anzac Corps)", strength: unknown, claim: "040.19" }
+      - { id: 3rd-australian-division, type: infantry division, commander: "unknown (II Anzac Corps)", strength: unknown, claim: "040.19" }
+      - { id: 4th-australian-division, type: infantry division, commander: "unknown (II Anzac Corps, in reserve)", strength: unknown, claim: "040.25" }
+      # The tanks: 20 with II Anzac, 16 with IX Corps, 12 with X Corps and 24 in reserve, mainly on the flanks at the
+      # Dammstrasse and Messines (the note of 040.9's Wikipedia quote). Drawn as one marker behind the centre.
+      - { id: tanks, type: tanks, commander: "unknown (II Brigade, Heavy Branch Machine-Gun Corps)", strength: "72 Mark IV (NAM, Wikipedia)", claim: "040.9" }
+  - name: German
+    family: german
+    units:
+      # Group Wytschaete (XIX Corps) north of the Douve, from the canal southwards, as on 7 June after the reliefs
+      # at the end of May (040.12: the 35th in place of the 24th, the 3rd Bavarian in place of the 40th).
+      - { id: 204th-division, type: infantry division, commander: "Maximilian von Laffert (Group Wytschaete)", strength: unknown, claim: "040.12" }
+      - { id: 35th-division, type: infantry division, commander: "Maximilian von Laffert (Group Wytschaete)", strength: unknown, claim: "040.12" }
+      - { id: 2nd-division, type: infantry division, commander: "Maximilian von Laffert (Group Wytschaete)", strength: unknown, claim: "040.12" }
+      - { id: 3rd-bavarian-division, type: infantry division, commander: "Maximilian von Laffert (Group Wytschaete)", strength: unknown, claim: "040.12" }
+      # The Lille Group (II Bavarian Corps) south of the Douve: the northern part of its 4th Bavarian Division.
+      - { id: 4th-bavarian-division, type: infantry division, commander: "unknown (II Bavarian Corps, Lille Group)", strength: unknown, claim: "040.12" }
+      # The counter-attack (Eingreif) divisions behind the ridge.
+      - { id: 7th-division, type: counter-attack division, commander: "Maximilian von Laffert (Group Wytschaete)", strength: unknown, claim: "040.23" }
+      - { id: 1st-guard-reserve-division, type: counter-attack division, commander: "Maximilian von Laffert (Group Wytschaete)", strength: unknown, claim: "040.23" }
+phases:
+  - page: messines-the-mines
+    title: "The mines"
+    opens: >-
+      3.10 a.m., 7 June. The British assault divisions stand in their assembly lines at the foot of the ridge from
+      Mount Sorrel to St Yves (040.11), north to south: X Corps with the 23rd Division south of Mount Sorrel, the
+      47th astride the canal and the 41st facing St Eloi; IX Corps with the 19th north of the Vierstraat–Wytschaete
+      road, the 16th (Irish) facing Wytschaete and the 36th (Ulster) facing Spanbroekmolen; II Anzac with the 25th,
+      the New Zealand Division in front of Hill 63, and the 3rd Australian between St Yves and the Douve (040.10,
+      040.19; the order inside each corps is a reconstruction from the Wikipedia battle narrative, which no claim
+      quotes for X Corps). The reserve divisions, the 24th, 11th and 4th Australian, stand behind their corps
+      (040.9). The German front divisions, from the canal south, are the 204th, the 35th, the 2nd at Wytschaete and
+      the 3rd Bavarian astride the Douve, with part of the 4th Bavarian south of it (040.12); each front regiment has
+      one battalion in the firing line, one in the Höhenstellung on the ridge and one in and behind the Oosttaverne
+      line (040.21). The 7th Division waits near Zandvoorde and the 1st Guard Reserve Division towards Warneton
+      (040.23). Nineteen mines go up under the German front within about twenty seconds, from Hill 60 in the north
+      to east of Ploegsteert Wood in the south (040.16, 040.17); the four at the Birdcage south of the front are not
+      fired (040.17). The phase runs to the long pause on the crest after 8.40 a.m.
+    moves:
+      - { unit: 23rd-division, does: "goes up either side of the soft valley south of Mount Sorrel to the near crest and holds the northern defensive flank", basis: reconstruction, why: "the Wikipedia battle narrative of X Corps, which no claim quotes; X Corps' place astride the canal is 040.10" }
+      - { unit: 47th-division, does: "advances astride the canal past the Hill 60 and Caterpillar mines and is held at the spoil bank north of the canal", basis: sourced, claim: "040.25" }
+      - { unit: 41st-division, does: "advances past the St Eloi mine, takes the Dammstrasse and crosses the summit to the rear slope", basis: reconstruction, why: "the Wikipedia battle narrative of X Corps, which no claim quotes; X Corps' place is 040.10 and the 24th Division's start from the Dammstrasse in the afternoon (040.25) follows from it" }
+      - { unit: 19th-division, does: "attacks north of the Vierstraat–Wytschaete road through Grand Bois; its reserve brigade takes the ground from Wytschaete village to Oosttaverne Wood", basis: sourced, claim: "040.19" }
+      - { unit: 16th-irish-division, does: "attacks past the Maedelstede and Petit Bois mines and overruns the survivors in Wytschaete", basis: sourced, claim: "040.19" }
+      - { unit: 36th-ulster-division, does: "attacks past the Kruisstraat and Spanbroekmolen mines and advances to the right of Wytschaete village", basis: sourced, claim: "040.19" }
+      - { unit: 25th-division, does: "takes the Messines–Wytschaete road on the crest north of Messines; its reserve brigade goes on north to Lumm Farm", basis: sourced, claim: "040.19" }
+      - { unit: new-zealand-division, does: "crosses from Hill 63 and takes Messines village; fresh battalions go on either side of it", basis: sourced, claim: "040.19" }
+      - { unit: 3rd-australian-division, does: "attacks between St Yves and the Douve and digs in astride the Douve as the southern flank by about 5.15", basis: sourced, claim: "040.22" }
+      - { unit: tanks, does: "follow the infantry towards the Dammstrasse in the north and Messines in the south; most are outstripped", basis: sourced, claim: "040.9" }
+      - { unit: 36th-ulster-division, does: "with the other divisions of the centre, sends posts down the eastern slope to the observation line at 8.40; a long pause follows to meet the counter-attack", basis: sourced, claim: "040.22" }
+      - { unit: 2nd-division, does: "its front is overrun; parts hold out in Wytschaete, the survivors fall back to the Oosttaverne line", basis: sourced, claim: "040.21" }
+      - { unit: 3rd-bavarian-division, does: "the defence collapses first in the south round Messines, uncovering each unit's flank to the north in turn; the survivors fall back to the Oosttaverne line", basis: sourced, claim: "040.21" }
+      - { unit: 35th-division, does: "its flank uncovered from the south, falls back to the Oosttaverne line", basis: sourced, claim: "040.21" }
+      - { unit: 204th-division, does: "its garrison of the spoil bank (the Kofferberg) by the canal holds on for 36 hours; the rest of its front falls back", basis: reconstruction, why: "040.21's Wikipedia passage gives the Kofferberg garrison holding; that it was of the 204th, the division at the northern end (040.12), is inferred" }
+      - { unit: 7th-division, does: "is ordered from Zandvoorde to Hollebeke to attack across the canal towards Wytschaete, and is delayed under British shellfire", basis: sourced, claim: "040.23" }
+      - { unit: 1st-guard-reserve-division, does: "is ordered to the Warneton line east of Messines, and is delayed", basis: sourced, claim: "040.23" }
+    decides: >-
+      By soon after 5 a.m. the crest of the ridge is British, with Messines and Wytschaete (040.19, 040.22); by 8.40
+      the observation line is out on the eastern slope (040.22). Only the spoil bank by the canal still holds out
+      (040.25). The German front divisions are broken and their counter-attack divisions have not arrived (040.21,
+      040.23).
+  - page: messines-the-far-slope
+    title: "The far slope"
+    opens: >-
+      Midday, 7 June. The British hold the crest and the observation line from south of Messines past Oosttaverne
+      Wood, the 47th Division still short of the spoil bank by the canal (040.22, 040.25). Plumer puts the
+      afternoon attack back two hours, to 3.10 p.m. (040.24). The German survivors hold the Oosttaverne line on the
+      eastern slope (040.21); the 1st Guard Reserve Division comes up east of Messines, the 7th Division towards the
+      canal at Hollebeke (040.23, 040.26). The reserve divisions, the 4th Australian, the 11th and the 24th, come
+      forward behind the crest (040.25).
+    moves:
+      - { unit: 3rd-bavarian-division, does: "German troops counter-attack from the Oosttaverne line either side of Messines in the early afternoon; the attack is spent by 2.30", basis: reconstruction, why: "040.26 gives the counter-attack from the Oosttaverne line; that it was the remnant of the division that held at Messines (040.12) is inferred" }
+      - { unit: 1st-guard-reserve-division, does: "reaches the ground east of Messines about 3 p.m. and is thrown back to the Oosttaverne line by the renewed British barrage", basis: sourced, claim: "040.26" }
+      - { unit: 4th-australian-division, does: "at 3.10 p.m. goes down the slope from the Douve north to the Blauwepoortbeek and takes the Oosttaverne line, except north of the Messines–Warneton road up to the Blauwepoortbeek; its left reaches the line 1,000 yards too far north", basis: sourced, claim: "040.25" }
+      - { unit: 11th-division, does: "its 33rd Brigade arrives late, about 4.30, and meets the Australians at Polka Estaminet", basis: sourced, claim: "040.25" }
+      - { unit: 19th-division, does: "its 57th Brigade takes the Oosttaverne line from Van Hove Farm through Oosttaverne to Bug Wood", basis: sourced, claim: "040.25" }
+      - { unit: 24th-division, does: "goes forward through X Corps from the Dammstrasse down the Roozebeek valley to Bug Wood, Rose Wood and Ravine Wood", basis: sourced, claim: "040.25" }
+      - { unit: 47th-division, does: "attacks the spoil bank again at 7 p.m. and fails; the spoil bank stays German", basis: sourced, claim: "040.25" }
+      - { unit: 7th-division, does: "reaches the Oosttaverne line at 4 p.m. to find it taken; part reinforces the front remnants round Hollebeke", basis: sourced, claim: "040.23" }
+      - { unit: 4th-australian-division, does: "in the evening, under German counter-attack and short-falling British barrages, falls back to the ridge, leaving the Oosttaverne line between the Blauwepoortbeek and the Douve open by 9 p.m.", basis: sourced, claim: "040.27" }
+      - { unit: 1st-guard-reserve-division, does: "a battalion takes over the Oosttaverne line in the Blauwepoortbeek valley that night", basis: sourced, claim: "040.27" }
+      - { unit: 4th-australian-division, does: "retakes the objectives of 7 June from 3 a.m. on 8 June", basis: sourced, claim: "040.27" }
+      - { unit: 1st-guard-reserve-division, does: "in the night of 10/11 June gives up the Blauwepoortbeek positions and falls back with the rest of the line to Klein Zillebeke–Houthem–Bas-Warneton–Deulemont", basis: sourced, claim: "040.28" }
+      - { unit: 7th-division, does: "falls back in the same withdrawal of 10/11 June", basis: sourced, claim: "040.28" }
+      - { unit: 11th-division, does: "takes over the line north of the Blauwepoortbeek on 11 June; by 14 June advanced posts are out without resistance", basis: sourced, claim: "040.29" }
+    decides: >-
+      The Oosttaverne line is British on 7 June but for the spoil bank and about 1,000 yards at the Blauwepoortbeek
+      (040.25). After the German withdrawal of 10/11 June the whole salient is in British hands by 14 June (040.28,
+      040.29). Bean has the battle practically end with the withdrawal, the NAM and Wikipedia on 14 June (040.29).
+card:
+  site: "The Messines–Wytschaete ridge, south of Ypres"
+  sides:
+    - name: British
+      family: british
+      commanders: ["Herbert Plumer"]
+      strength: >-
+        Three corps of four divisions each, with a fourth corps of four in reserve (Bean); nine divisions in the
+        assault with 72 Mark IV tanks (NAM); more than 2,000 guns (Bean, a British estimate)
+      casualties: "Disputed: about 26,000, more than half in II Anzac Corps (Bean); 24,562 from 1 to 12 June (Edmonds)"
+    - name: German
+      family: german
+      commanders: ["Friedrich Sixt von Armin", "Maximilian von Laffert"]
+      strength: >-
+        About four and a half divisions in the line and perhaps 500 guns (Bean, a British estimate); two
+        counter-attack divisions behind the ridge (Wikipedia)
+      casualties: >-
+        Disputed: 39,000 (British GHQ estimate); about 23,000 from 1 to 14 June (Bean); 21,886 from 21 May to 10 June
+        (Edmonds); 26,087 from 7 to 14 June (the German medical history); 7,344 taken prisoner (Simon Jones)
+  outcome: >-
+    British victory: the Messines–Wytschaete ridge is taken on 7 June, and on 10/11 June the Germans withdraw from
+    the salient

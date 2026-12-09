@@ -1,0 +1,21 @@
+lnglat: [2.885, 50.775]
+name: "Battle of Messines"
+date: "7–14 June 1917"
+result: "British victory: the Messines–Wytschaete ridge is taken on 7 June, and on 10/11 June the Germans withdraw from the salient"
+source: https://en.wikipedia.org/wiki/Battle_of_Messines_(1917)
+images: [plumer-portrait]
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British"
+    color: british
+    commanders: ["Herbert Plumer"]
+    strength: "Three corps of four divisions each, with a fourth corps of four in reserve (Bean); nine divisions in the assault with 72 Mark IV tanks (NAM); more than 2,000 guns (Bean, a British estimate)"
+    casualties: "Disputed: about 26,000, more than half in II Anzac Corps (Bean); 24,562 from 1 to 12 June (Edmonds)"
+  - name: "German"
+    color: german
+    commanders: ["Friedrich Sixt von Armin", "Maximilian von Laffert"]
+    strength: "About four and a half divisions in the line and perhaps 500 guns (Bean, a British estimate); two counter-attack divisions behind the ridge (Wikipedia)"
+    casualties: "Disputed: 39,000 (British GHQ estimate); about 23,000 from 1 to 14 June (Bean); 21,886 from 21 May to 10 June (Edmonds); 26,087 from 7 to 14 June (the German medical history); 7,344 taken prisoner (Simon Jones)"

@@ -1,0 +1,19 @@
+lnglat: [2.85, 50.3]
+name: "Battle of Arras"
+date: "9 April – 16 May 1917"
+result: "No breakthrough: the Canadians take Vimy Ridge and the British advance several kilometres east of Arras; the battle ends officially on 16 May"
+source: https://en.wikipedia.org/wiki/Battle_of_Arras_(1917)
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British"
+    color: british
+    commanders: ["Douglas Haig", "Edmund Allenby", "Henry Horne", "Hubert Gough"]
+    strength: "Bean: 14 divisions attacking on 9 April on about 14½ miles, with 48 tanks; DHM: 33 divisions with 60 tanks gathered at Arras"
+    casualties: "More than 150,000 (NAM; Fasse after Falls: about 150,000 in April and May); the Adjutant-General's returns endorsed by Falls: 158,660, of them 11,004 Canadians at Vimy"
+  - name: "German 6th Army"
+    color: german
+    commanders: ["Ludwig von Falkenhausen", "Otto von Below"]
+    casualties: "Differ: 85,000 (Foerster, the German official history), 100,000 (NAM), 120,000 (Nicholls), 130,000 (Keegan); Falls: probably about equal to the British"

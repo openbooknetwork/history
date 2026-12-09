@@ -7,8 +7,16 @@ draft: true   # a brief alone so far: a build leaves the story out until --story
 languages: [en]
 default_language: en
 # A first extent and first lists, for the survey. The map design settles them, and the families.
-extent: [-1.5, 47.0, 8.5, 51.8]
-land: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-countries: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-families: {}
+extent: [-2.6, 45.8, 24.2, 56.0]
+land: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland, Poland, Russia, Lithuania, Denmark, Czechia]
+countries: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland, Liechtenstein, Austria, Italy, Czechia, Slovakia, Hungary, Slovenia, Croatia, Romania, Poland, Denmark, Sweden, Lithuania, Latvia, Russia, Belarus, Ukraine]
+families:
+  german: {priority: 0, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [germany, germans, bavarian, saxon, wurttemberg]}
+  french: {priority: 1, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [france, moroccan]}
+  british: {priority: 1, color: '#c0392b', color_dark: '#ef6b5b', aliases: [britain, canadian, australian, new-zealand, anzac]}
+  belgian: {priority: 1, color: '#d4a017', color_dark: '#f2c94c', aliases: [belgium]}
+  neutral: {priority: 2, color: '#a39171', color_dark: '#cbbb93', pattern: dots}
+  american: {priority: 3, color: '#6b8e23', color_dark: '#a5c75a', pattern: hatch, aliases: [united-states, americans]}
+  russian: {priority: 3, color: '#2e8b57', color_dark: '#5fcf8f', pattern: cross, aliases: [russia]}
 smoothing: 4
+max_zoom: 16

@@ -1,0 +1,91 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id.
+# The two phase pages of Messines are drawn by the battle agents from battles/messines-1917.yaml, and have no
+# entry here. Each page draws the five zones of its date, one of each of german, french, belgian, british and
+# neutral, as the notes of map-design.yaml say.
+haigs-flanders-plan:
+  bbox: [2.3, 50.6, 3.6, 51.45]
+  zones: [german-may-1917, french-may-1917, belgian-1917, britain-1917, neutral-1917]
+  routes:
+    - id: haig-1917-flanders-plan
+      family: british
+      stations: [Ypres, Passchendaele, Roulers, Thourout, Ostend]
+      passage: "Bean, Official History vol. IV, ch. XIV, lines 380-530"
+      basis: reconstruction
+      why: >-
+        A plan, not a march: the line shows the advance Haig planned after Messines, and the text calls it
+        planned. Bean gives the stages (040.1, 040.3): from Ypres over the ridges east of it (Broodseinde,
+        Passchendaele, Westroosebeke), then down the eastern slope towards Roulers and Thourout, and on to the
+        coast and its ports, Ostend and Zeebrugge (040.2). The roads between are not given; the line runs straight
+        from station to station and stops at Ostend, the nearer of the two ports. The coastal attack and the
+        landing from the sea, which Bean calls subsidiary, are a clause of the text and no line.
+  markers:
+    ypres: { name: Ypres, what: "label only, no note: the town two pages of different dates mark (6 June and mid July); about 50.85 N 2.88 E. In the british colour", basis: sourced }
+    messines: { name: Messines, what: "the village on the southern crest of the ridge, the goal of II Anzac Corps; about 50.77 N 2.90 E. In the german colour", basis: sourced, rank: 2 }
+    wytschaete: { name: Wytschaete, what: "the village on the northern crest of the ridge, faced by IX Corps; about 50.79 N 2.88 E. In the german colour", basis: sourced, rank: 1 }
+    ostend: { name: Ostend, what: "a U-boat base on the Belgian coast, a goal of Haig's plan, 1917; about 51.23 N 2.92 E. In the german colour", basis: sourced }
+    zeebrugge: { name: Zeebrugge, what: "a U-boat base on the Belgian coast, a goal of Haig's plan, 1917; about 51.33 N 3.20 E. In the german colour", basis: sourced }
+  unmarked:
+    Hill 60: "the northern end of the mined front; the phase page of the mines marks the mines."
+    Ploegsteert Wood: "the southern end of the mined front; a name in the text."
+    St Yves: "the southern end of the front of attack (040.11); the card stands on the ridge between its two ends."
+    Mount Sorrel: "the northern end of the front of attack (040.11); a name in the text."
+    Hill 63: "where II Anzac Corps attacks from (040.10); a name in the text."
+    Oosttaverne: "the final objective, a line on the far slope; the phase pages draw it."
+    the Douve: "the stream that parts the two German groups (040.12); a name in the text."
+    Roulers: "a station of the planned route; the route names it and a marker would crowd the coast."
+    Thourout: "a station of the planned route, as Roulers."
+    Passchendaele: "a station of the planned route; marked on the page of mid July."
+    Broodseinde: "one of the ridges of the plan; a name in the text."
+    Westroosebeke: "one of the ridges of the plan; a name in the text."
+    the Gheluvelt plateau: "the ground the Northern Operation needs observation over (040.1); marked on the page of mid July."
+    the Ypres–Comines canal: "where X Corps stands (040.10); a name in the text."
+    Lille: "the seat of the Lille group, II Bavarian Corps (040.12); a name in the text."
+    the Aisne: "where the French armies were beaten in April; a clause of the opening."
+the-americans-arrive:
+  bbox: [-2.6, 45.8, 8.5, 51.6]
+  zones: [german-messines-1917, french-may-1917, belgian-messines-1917, britain-1917, neutral-1917]
+  markers:
+    saint-nazaire: { name: Saint-Nazaire, what: "the first American troops land, late June 1917; about 47.27 N 2.21 W. In the american colour", basis: sourced }
+    paris-4-july-1917: { name: Paris, what: "the 1st Division marches through Paris, 4 July 1917; about 48.86 N 2.35 E. In the american colour", basis: sourced }
+    lorraine: { name: Lorraine, what: "chosen as the American sector, summer 1917; about 48.70 N 6.20 E. In the american colour", basis: reconstruction, why: "Setzekorn names the region, between Verdun and the Swiss border, and no point: the marker stands near Nancy, in its middle." }
+  unmarked:
+    England: "where Pershing stopped four days on his way (040.34); a clause."
+    Verdun: "the north-western end of the Lorraine sector (040.39); a name in the text, and a marker of section 050."
+    Flanders: "the British front, named to say why Lorraine was chosen (040.39); a name in the text."
+    Lafayette's tomb: "the ceremony of 4 July in Paris; the Paris marker carries it."
+nieuport:
+  bbox: [2.5, 50.98, 3.0, 51.26]
+  zones: [german-nieuport-1917, french-may-1917, belgian-nieuport-1917, britain-1917, neutral-1917]
+  routes:
+    - id: german-1917-strandfest
+      family: german
+      stations: [Westende, Lombartzyde dunes, Yser mouth]
+      passage: "Bean, Official History vol. IV, Appendix No. 2, lines 250-293; Wikipedia, Operation Strandfest, Unternehmen Strandfest"
+      basis: reconstruction
+      why: >-
+        The attack fell between Lombartzyde and the sea, with an outflanking attack along the shore (040.42), and
+        took the bridgehead in the dunes to the Yser (040.43). Neither source gives the start lines: the line
+        starts in the German line before Westende, on the coast north-east of Lombartzyde, and ends at the river
+        mouth. Its length is the depth of the bridgehead, which Bean calls very narrow on the dunes.
+  markers:
+    nieuport: { name: Nieuport, what: "the British take over the coast from the French, 20 June 1917; about 51.13 N 2.75 E. In the british colour", basis: sourced, rank: 2 }
+    yser: { name: Yser, what: "the bridgehead in the dunes is lost, 10 July 1917; about 51.15 N 2.73 E. In the german colour", basis: reconstruction, why: "A point on the river at its mouth, where the dune bridgehead lay (040.42, 040.43); no source gives coordinates." }
+    lombartzyde: { name: Lombartzyde, what: "the meadow bridgehead holds on its outskirts, 10 July 1917; about 51.16 N 2.76 E. In the german colour", basis: sourced, rank: 1 }
+  unmarked:
+    Nieuport Bains: "the resort on the dunes south-west of the river mouth (Bean); a name at most."
+    Dixmude: "the Belgian line along the Yser runs to it; a name in the text."
+    Ostend: "the coastal goal of the plan; marked on the page of 6 June."
+    Westende: "the start of the German attack route, a station of the route only."
+before-ypres:
+  bbox: [2.65, 50.72, 3.2, 51.0]
+  zones: [german-nieuport-1917, french-may-1917, belgian-nieuport-1917, britain-1917, neutral-1917]
+  markers:
+    ypres: { name: Ypres, what: "label only, no note: the town two pages of different dates mark (6 June and mid July); about 50.85 N 2.88 E. In the british colour", basis: sourced }
+    gheluvelt-plateau: { name: Gheluvelt plateau, what: "the high ground the German defence holds deepest, July 1917; about 50.84 N 2.99 E. In the german colour", basis: reconstruction, why: "A plateau, not a point: the marker stands near Gheluvelt, at its top; the counter-attack divisions stood behind the Menin and Passchendaele ridges (040.50)." }
+    pilckem-ridge: { name: Pilckem Ridge, what: "the German-held low ridge north of Ypres, under the guns, July 1917; about 50.89 N 2.89 E. In the german colour", basis: reconstruction, why: "The ridge round Pilkem village; the bombardment fell on the German lines east and north of Ypres (040.47)." }
+    passchendaele: { name: Passchendaele, what: "the village on the far ridge, behind the German lines, July 1917; about 50.90 N 3.02 E. In the german colour", basis: sourced }
+  unmarked:
+    Lens: "the feint of 26 and 28 June (040.52) is a clause, as rules.md says; Lens lies far outside the frame."
+    Lille: "the goal the feint at Lens was to suggest; a clause."
+    the Menin ridge: "where the counter-attack divisions waited (040.50); the plateau marker stands for it."
+    Messines: "the ridge taken in June, one clause; it lies at the frame's southern edge."

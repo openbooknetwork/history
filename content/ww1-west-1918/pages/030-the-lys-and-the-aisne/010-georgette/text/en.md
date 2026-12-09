@@ -8,4 +8,4 @@ Horne's army is weak. Several of its divisions are worn out and have been posted
 
 Facing them stand two German armies, Ferdinand von Quast's 6th Army in the south and Friedrich Sixt von Armin's 4th Army in the north, both with many storm troops.
 
-On the allied side, General Ferdinand Foch has co-ordinated the British and French armies since 26 March. At Beauvais on 3 April the allies widen his powers, and the American General Tasker Bliss gives his country's assent. On 5 April Foch asks Georges Clemenceau, the French prime minister, what title he is to take.
+On the allied side, General Ferdinand Foch has co-ordinated the British and French armies since 26 March. At Beauvais on 3 April the allies widen his powers, and the American General Tasker Bliss gives his country's assent. On 14 April Foch asks Georges Clemenceau, the French prime minister, for the title of Commander-in-Chief of the Allied Armies, and both governments grant it at once.

@@ -8,4 +8,4 @@ The French see the blow coming. On 30 June a prisoner is taken near [Dormans](@d
 
 At 20:00 on 14 July a French raid brings back 27 prisoners, and they name the time: the German infantry are to go in between three and five the next morning. Gouraud is ready. His front line holds only a thin screen of men, with two lines of strong points behind it, and his main line waits several kilometres back, on a reverse slope beyond the reach of the German field guns.
 
-The Second Battle of the Marne is about to open. Its days are counted in two ways: the German attack alone, from 15 July to the 17th or the 18th, or on to 6 August with the allied counter-attack, of which the fighting at Soissons, 18 to 22 July, is one part.
+The Second Battle of the Marne is about to open.

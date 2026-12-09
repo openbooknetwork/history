@@ -17,6 +17,9 @@
 // Balkans less every neighbour, so no Ottoman edge is drawn twice.
 import { draw } from '../../../scripts/zones-lib.mjs';
 const z = draw('ww1-road-to-war');
+// A scratch run, never written: it only takes the course of a fetched feature, for an est line that follows it where
+// no claim names that feature as a border (the Maritsa of 1913, the districts of Peć and Đakovica).
+const scratch = draw('ww1-road-to-war', { out: '/dev/null/never-written', manifest: '/dev/null/never-written' });
 const T = z.turf;
 const end = l => l.points.at(-1);
 const C = n => z.country(n);
@@ -73,7 +76,7 @@ const FR_CONGO = U(C('Gabon'), C('Congo'), C('Central African Rep.'));
 // Morocco: the sultanate to the Draa, as later maps draw it (no claim gives a line); the Spanish zone of 1912 left out
 const DRAA = z.est('the sultanate\'s south edge on the 27.7th parallel, as later maps draw it: no claim gives Morocco a line, and the map design draws its borders with Algeria and the Sahara as later maps do', [[-13.3, 27.67], [-8.67, 27.67]]);
 const MOROCCO = z.inter(C('Morocco'), z.region(DRAA, z.est('closes the sultanate through Algeria and the Atlantic: the borders of today cut it', [end(DRAA), [-0.5, 29.0], [-0.5, 36.5], [-6.0, 36.5], [-14.0, 28.5], [-13.3, 27.67]])));
-const SPAIN_ZONE_E = z.est('the edge of the Spanish zone of 1912 in the north, from south of Larache to the mouth of the Moulouya, left out of the French protectorate (030.43); the map design gives it no line', [[-6.40, 34.95], [-5.60, 34.90], [-4.80, 34.95], [-4.00, 34.85], [-3.20, 34.85], [-2.50, 35.00], [-2.20, 35.12]]);
+const SPAIN_ZONE_E = z.est('the edge of the Spanish zone of 1912 in the north, from south of Larache to the mouth of the Moulouya, left out of the French protectorate (the map design; 030.37 has Spain land at Larache in 1911); no claim gives it a line', [[-6.40, 34.95], [-5.60, 34.90], [-4.80, 34.95], [-4.00, 34.85], [-3.20, 34.85], [-2.50, 35.00], [-2.20, 35.12]]);
 const SPAIN_ZONE = z.region(SPAIN_ZONE_E, z.est('closes the Spanish zone through the Mediterranean and the Atlantic', [end(SPAIN_ZONE_E), [-2.2, 36.2], [-6.5, 36.2], [-6.40, 34.95]]));
 const MOROCCO_FR = z.diff(MOROCCO, SPAIN_ZONE);
 
@@ -197,7 +200,12 @@ const MONTENEGRO_1878 = z.diff(z.inter(C('Montenegro'), MNE_REG), AUS_COAST_REG)
 // Montenegro's share of the Metohija in 1913: Ipek and Djakova (040.28), and Istok and Dečani between them
 const MNE_KOS_E = z.est('the Serbo-Montenegrin line of 1913 in the Metohija: Ipek and Djakova went to the Serb states (040.28), Istok and Dečani with them, Klina, Orahovac and Prizren Serbian; drawn along the east edge of the four districts of today, since no source gives it', [[20.40, 42.84], [20.49, 42.89], [20.59, 42.87], [20.65, 42.79], [20.62, 42.70], [20.47, 42.65], [20.53, 42.50], [20.51, 42.38], [20.60, 42.32], [20.47, 42.24], [20.40, 42.24]]);
 const MNE_KOS_REG = z.region(MNE_KOS_E, z.est('closes the Montenegrin Metohija through Albania and Montenegro', [end(MNE_KOS_E), [19.9, 42.3], [19.9, 42.95], [20.40, 42.95], [20.40, 42.84]]));
-const MNE_KOS = U(z.inter(C('Kosovo'), MNE_KOS_REG), z.area('040.28', only(z.feature('akovica'), 'Peć', 'Đakovica')));
+// Peć and Đakovica of today: 040.28 leaves Ipek and Djakova out of Albania, and no source read says which Serb state took them
+const PEC_DJAK_WHY = 'the districts of Peć and Đakovica of today, Montenegrin in 1913: 040.28 leaves Ipek and Djakova out of Albania, and no source read says that Montenegro took them';
+const PEC_DJAK_SCR = scratch.area('040.28', only(scratch.feature('akovica'), 'Peć', 'Đakovica'));
+const PEC_DJAK_G = PEC_DJAK_SCR.geometry, PEC_DJAK_RINGS = PEC_DJAK_G.type === 'Polygon' ? [PEC_DJAK_G.coordinates[0]] : PEC_DJAK_G.coordinates.map(p => p[0]);
+const PEC_DJAK = U(...PEC_DJAK_RINGS.map(r => z.region(z.est(PEC_DJAK_WHY, r))));
+const MNE_KOS = U(z.inter(C('Kosovo'), MNE_KOS_REG), PEC_DJAK);
 
 // Romania: the Carpathian line, and southern Dobruja of 1913 (040.40)
 const ROMANIA_1878 = z.diff(C('Romania'), AHREG);
@@ -216,7 +224,7 @@ const BULGARIA_1878 = z.diff(BG_ALL, SOUTH_OF_PRINC);
 const BULGARIA_1885 = U(BULGARIA_1878, ER);
 
 // Bulgaria's gains of 1913: the Strumica salient, and Western Thrace from the Mesta (040.39, 040.41) to the Maritsa
-const STRUM_E = z.est('the Serbo-Bulgarian line of 1913 round the Strumica salient, which Bulgaria kept beyond the Doiran–Štip–Kočani line (040.39): drawn round the four districts of today, Strumica, Vasilevo, Bosilovo and Novo Selo, since no source gives it', [[22.47, 41.30], [22.44, 41.42], [22.50, 41.53], [22.62, 41.61], [22.78, 41.59], [22.88, 41.56], [22.96, 41.50]]);
+const STRUM_E = z.est('the Serbo-Bulgarian line of 1913 round the Strumica salient, which Bulgaria kept beyond the Doiran–Štip–Kočani line (040.39; Treaty_of_Bucharest_(1913).wiki: "the upper valley of the Strumica remained in the possession of Bulgaria"): drawn round the four districts of today, Strumica, Vasilevo, Bosilovo and Novo Selo, since no source gives it', [[22.47, 41.30], [22.44, 41.42], [22.50, 41.53], [22.62, 41.61], [22.78, 41.59], [22.88, 41.56], [22.96, 41.50]]);
 const STRUM = z.inter(C('Macedonia'), z.region(STRUM_E, z.est('closes the Strumica salient through Bulgaria and Greece', [end(STRUM_E), [23.2, 41.5], [23.2, 41.1], [22.47, 41.1], [22.47, 41.30]])));
 const MESTA = z.src('040.39', z.feature('mesta'), [23.87, 41.52], [24.82, 40.86]);   // Greece to the mouth of the Mesta; Bulgaria from the Mesta (040.41)
 const WTHR_REG = z.region(MESTA, z.est('the Aegean coast from the Mesta past Dedeagatch to Enos, north of Samothrace, and on into Turkey: the coast and the Maritsa, Turkey\'s border of today, cut it', [end(MESTA), [25.3, 40.80], [25.8, 40.72], [26.1, 40.60], [26.6, 40.90], [26.7, 41.8]]), z.est('closes Western Thrace through Bulgaria', [[26.7, 41.8], [24.0, 42.0], [23.87, 41.52]]));
@@ -275,14 +283,14 @@ const ASIA_1912 = z.diff(z.diff(OTTOMAN_1912, EMASK), U(NAEG, CRETE));
 const ASIA_1913 = z.diff(ASIA_1912, HASA);
 
 // What held out at the armistice of 3 December 1912 (040.13 to 040.19): no source gives a line
-const CHATALDZHA = z.est('the Chataldzha lines from Büyükçekmece to the Black Sea by Lake Terkos, behind which the Ottomans held (040.15): no source gives their course', [[28.55, 41.00], [28.55, 41.15], [28.58, 41.28], [28.60, 41.36]]);
+const CHATALDZHA = z.est('the Chataldzha lines from Büyükçekmece to the Black Sea by Lake Terkos, behind which the Ottomans held (040.13, 040.17): no source gives their course', [[28.55, 41.00], [28.55, 41.15], [28.58, 41.28], [28.60, 41.36]]);
 const ETHR = z.inter(EUR, z.region(CHATALDZHA, z.est('closes the land behind the lines through the Black Sea, the Bosphorus and the Marmara', [end(CHATALDZHA), [29.3, 41.6], [29.3, 40.8], [28.55, 40.85], [28.55, 41.00]])));
 const BULAIR = z.est('the neck of the Gallipoli peninsula at Bulair, which the Ottomans held: no source gives a line, and the peninsula is drawn whole', [[26.68, 40.50], [26.77, 40.55], [26.84, 40.60]]);
 const GALL = z.inter(EUR, z.region(BULAIR, z.est('closes the Gallipoli peninsula through the Marmara, the Dardanelles and the Aegean', [end(BULAIR), [27.0, 40.3], [26.2, 39.8], [25.9, 40.3], [26.68, 40.50]])));
-const ADR = z.inter(EUR, z.town('the ground round Adrianople, besieged and holding until March 1913 (040.17, 040.19): a circle, since no source gives the lines', [26.56, 41.68], 15));
-const JAN = z.inter(EUR, z.town('the ground round Janina, besieged and holding until March 1913 (040.18, 040.19): a circle, since no source gives the lines', [20.85, 39.67], 15));
-const SCU = z.inter(EUR, z.town('the ground round Scutari, besieged and holding (040.18, 040.19): a circle, since no source gives the lines', [19.51, 42.07], 12));
-const VALONA_E = z.est('central Albania round Valona and Berat, which no allied army reached by the armistice (the map design, after 040.13 to 040.19): Durazzo and Elbasan outside, taken by the Serbs, Korçë outside, taken by the Greeks; no source gives a line', [[19.42, 41.05], [19.95, 41.10], [20.20, 40.90], [20.30, 40.55], [20.10, 40.25], [19.80, 40.05], [19.40, 40.05]]);
+const ADR = z.inter(EUR, z.town('the ground round Adrianople, besieged and holding until March 1913 (040.15, 040.26): a circle, since no source gives the lines', [26.56, 41.68], 15));
+const JAN = z.inter(EUR, z.town('the ground round Janina, besieged and holding until March 1913 (040.15, 040.25): a circle, since no source gives the lines', [20.85, 39.67], 15));
+const SCU = z.inter(EUR, z.town('the ground round Scutari, besieged and holding at the armistice (040.15, 040.28): a circle, since no source gives the lines', [19.51, 42.07], 12));
+const VALONA_E = z.est('central Albania round Valona and Berat, which no allied army reached by the armistice (the map design, after 040.13 to 040.19): Durazzo, Elbasan and Korçë left to the allies; no source gives a line, or says which army held each town', [[19.42, 41.05], [19.95, 41.10], [20.20, 40.90], [20.30, 40.55], [20.10, 40.25], [19.80, 40.05], [19.40, 40.05]]);
 const VALONA = z.inter(EUR, z.region(VALONA_E, z.est('closes central Albania through the Adriatic', [end(VALONA_E), [19.0, 40.3], [19.1, 41.05], [19.42, 41.05]])));
 const ARM_EUR = U(ETHR, GALL, ADR, JAN, SCU, VALONA);
 const OTTOMAN_ARMISTICE = U(ASIA_1912, ARM_EUR, CRETE_1912);
@@ -295,7 +303,7 @@ const ALB_E = trace('Albania', [19.6, 41.0, 20.8, 42.7], 'Albania\'s border with
 const ALBANIA = edge(C('Albania'), ALB_E, [20.0, 41.0]);
 const OTTOMAN_LONDON = U(ASIA_1913, z.inter(EUR, EM_REG));
 const LEAGUE_1913 = U(z.diff(EUR, EM_REG, ALBANIA), ISL_1912);
-const MARITSA = z.src('040.42', z.feature('maritsa'), [26.04, 40.74], [26.36, 41.71]);   // from Enos up the Maritsa
+const MARITSA = z.est('the Maritsa from Enos up past Adrianople, Turkey\'s border of today, as later maps draw it: 040.42 gives Adrianople back to the Ottomans and 040.41 the coast to Bulgaria, but no source read names the river as the border', scratch.src('040.42', scratch.feature('maritsa'), [26.04, 40.74], [26.36, 41.71]).points);   // from Enos up the Maritsa
 const MAR_REG = z.region(MARITSA, z.est('round beyond Adrianople to the Black Sea (040.42), drawn north of the line so that Turkey\'s border of today, as later maps draw it, cuts it', [end(MARITSA), [26.45, 41.95], [26.9, 42.15], [27.5, 42.15], [28.05, 42.10]]), z.est('closes eastern Thrace through the Black Sea, the Bosphorus, the Marmara and the Aegean', [[28.05, 42.10], [29.5, 41.8], [29.5, 40.0], [26.0, 39.8], [25.6, 39.95], [25.6, 40.35], [25.95, 40.62], [26.04, 40.74]]));
 const OTTOMAN_1913 = U(ASIA_1913, z.inter(C('Turkey'), MAR_REG));
 
@@ -329,7 +337,7 @@ const P = {
   london: [-0.13, 51.51], dublin: [-6.26, 53.35], valletta: [14.51, 35.90], gibraltar: [-5.35, 36.14], nicosia: [33.36, 35.17], delhi: [77.20, 28.60], rangoon: [96.16, 16.80], quetta: [67.00, 30.18], cairo: [31.24, 30.04], alexandria: [29.92, 31.20], khartoum: [32.53, 15.60],
   vienna: [16.37, 48.21], budapest: [19.04, 47.50], prague: [14.42, 50.09], lemberg: [24.03, 49.84], czernowitz: [25.94, 48.29], trieste: [13.77, 45.65], trento: [11.12, 46.07], bolzano: [11.35, 46.50], riva: [10.84, 45.89], cortina: [12.14, 46.54], tarvisio: [13.58, 46.50], gorizia: [13.62, 45.94], zagreb: [15.98, 45.81], kotor: [18.77, 42.42], budva: [18.84, 42.29], brasov: [25.60, 45.65], timisoara: [21.23, 45.75], novisad: [19.84, 45.25], sarajevo: [18.41, 43.86], mostar: [17.81, 43.34], venice: [12.33, 45.44], udine: [13.24, 46.06], rome: [12.50, 41.90], palermo: [13.36, 38.12],
   stpetersburg: [30.31, 59.94], moscow: [37.62, 55.75], helsinki: [24.94, 60.17], tiflis: [44.80, 41.72], kishinev: [28.86, 47.01], vilna: [25.28, 54.69], igdir: [44.04, 39.92], batum: [41.64, 41.64], kars: [43.10, 40.60], ardahan: [42.70, 41.11], izmail: [28.83, 45.35], erzurum: [41.27, 39.90], hopa: [41.43, 41.39], iasi: [27.59, 47.16], portarthur: [121.25, 38.81], toyohara: [142.74, 46.96], alexandrovsk: [142.16, 50.90], kyzyl: [94.45, 51.72],
-  tripoli: [13.18, 32.89], benghazi: [20.07, 32.12], rhodes: [28.22, 36.44], bodrum: [27.43, 37.03], kufra: [23.30, 24.20],
+  tripoli: [13.18, 32.89], benghazi: [20.07, 32.12], homs: [14.26, 32.65], derna: [22.64, 32.77], tobruk: [23.96, 32.08], thionville: [6.17, 49.36], corlu: [27.80, 41.16], rhodes: [28.22, 36.44], bodrum: [27.43, 37.03], kufra: [23.30, 24.20],
   constantinople: [28.97, 41.01], salonika: [22.94, 40.64], adrianople: [26.56, 41.68], skopje: [21.43, 42.00], janina: [20.85, 39.67], larissa: [22.42, 39.64], novipazar: [20.51, 43.14], pljevlja: [19.36, 43.36], pristina: [21.17, 42.67], scutari: [19.51, 42.07], baghdad: [44.37, 33.31], damascus: [36.29, 33.51], medina: [39.61, 24.47], sanaa: [44.20, 15.35], heraklion: [25.14, 35.34], mytilene: [26.55, 39.11], aden: [45.03, 12.80], hofuf: [49.58, 25.38], kuwait: [47.98, 29.37],
   sofia: [23.32, 42.70], plovdiv: [24.75, 42.15], athens: [23.73, 37.98], belgrade: [20.46, 44.82], nis: [21.90, 43.32], bucharest: [26.10, 44.43], arta: [20.98, 39.16], preveza: [20.73, 39.02], elassona: [22.19, 39.89], gallipoli: [26.45, 40.30], valona: [19.49, 40.47], kirkkilisse: [27.22, 41.73], luleburgas: [27.35, 41.40], durazzo: [19.45, 41.32], catalca: [28.46, 41.14], dedeagatch: [25.87, 40.85], kavala: [24.40, 40.98], xanthi: [24.88, 41.14],
   starazagora: [25.63, 42.43], burgas: [27.47, 42.50], sliven: [26.32, 42.68], kardzhali: [25.37, 41.65], tarnovo: [25.63, 43.08], malkotarnovo: [27.53, 41.98], varna: [27.91, 43.21], vidin: [22.88, 43.99], ruse: [25.97, 43.85], tsaribrod: [22.78, 43.02], bosilegrad: [22.47, 42.50], kyustendil: [22.69, 42.28], constanta: [28.63, 44.17], blagoevgrad: [23.10, 42.02], silistra: [27.26, 44.10], balchik: [28.16, 43.41], dobrich: [27.83, 43.57], tutrakan: [26.61, 44.05], strumica: [22.64, 41.44], stip: [22.20, 41.74], kocani: [22.41, 41.92],
@@ -361,7 +369,7 @@ const Z = (id, family, name, shape, inside, outside) => z.zone(id, { family, nam
 // the great powers
 Z('germany-1871', 'germany', 'German Empire', GERMANY_1871, ['berlin', 'posen', 'konigsberg', 'memel', 'breslau', 'kattowitz', 'haderslev', 'eupen', 'malmedy', 'thorn'], ['strasbourg', 'metz', 'warsaw', 'cracow', 'kalisz', 'sosnowiec', 'kolding', 'ribe']);
 Z('germany-1911', 'germany', 'German Empire', GERMANY_1911, ['berlin', 'konigsberg', 'duala', 'ouesso'], ['strasbourg', 'metz', 'brazzaville', 'bangui', 'ndjamena']);
-Z('alsace-lorraine-1871', 'alsace-lorraine', 'Alsace-Lorraine', AL, ['strasbourg', 'metz', 'colmar', 'mulhouse'], ['belfort', 'nancy']);
+Z('alsace-lorraine-1871', 'alsace-lorraine', 'Alsace-Lorraine', AL, ['strasbourg', 'metz', 'colmar', 'mulhouse', 'thionville'], ['belfort', 'nancy']);
 Z('france-1871', 'france', 'France', U(FRANCE_EU, ALGERIA_1871), ['paris', 'belfort', 'nancy', 'algiers', 'oran', 'corte'], ['metz', 'strasbourg', 'tunis']);
 Z('france-1881', 'france', 'France', U(FRANCE_EU, ALGERIA, TUNISIA), ['paris', 'belfort', 'algiers', 'tunis'], ['metz', 'strasbourg', 'fez']);
 Z('france-africa-1898', 'france', 'France', U(FRANCE_EU, ALGERIA, TUNISIA, FR_CONGO), ['paris', 'algiers', 'tunis', 'brazzaville', 'bangui'], ['metz', 'duala', 'khartoum']);
@@ -379,7 +387,7 @@ Z('russia-1878', 'russia', 'Russian Empire', RUSSIA_1878, ['stpetersburg', 'wars
 Z('russia-1902', 'russia', 'Russian Empire', RUSSIA_1902, ['stpetersburg', 'warsaw', 'kars', 'portarthur', 'toyohara'], ['erzurum', 'konigsberg', 'seoul', 'beijing']);
 Z('russia-1905', 'russia', 'Russian Empire', RUSSIA_1905, ['stpetersburg', 'warsaw', 'kars', 'izmail', 'alexandrovsk'], ['toyohara', 'portarthur', 'konigsberg', 'lemberg', 'kyzyl']);
 Z('italy-1871', 'italy', 'Italy', ITALY_1871, ['rome', 'venice', 'udine', 'palermo'], ['trento', 'trieste', 'gorizia', 'bolzano', 'riva', 'cortina', 'tarvisio']);
-Z('italy-1911', 'italy', 'Italy', U(ITALY_1871, ENCLAVES, DODEC), ['rome', 'venice', 'tripoli', 'benghazi', 'rhodes'], ['trento', 'trieste', 'bodrum', 'kufra']);
+Z('italy-1911', 'italy', 'Italy', U(ITALY_1871, ENCLAVES, DODEC), ['rome', 'venice', 'tripoli', 'benghazi', 'homs', 'derna', 'tobruk', 'rhodes'], ['trento', 'trieste', 'bodrum', 'kufra']);
 Z('italy-1912', 'italy', 'Italy', U(ITALY_1871, LIBYA, DODEC), ['rome', 'venice', 'tripoli', 'benghazi', 'kufra', 'rhodes'], ['trento', 'trieste', 'bodrum', 'cairo', 'tunis']);
 // the Ottoman Empire
 Z('ottoman-1878', 'ottoman', 'Ottoman Empire', OTTOMAN_1878, ['constantinople', 'salonika', 'adrianople', 'skopje', 'janina', 'larissa', 'novipazar', 'pljevlja', 'pristina', 'scutari', 'baghdad', 'damascus', 'tripoli', 'medina', 'sanaa', 'heraklion', 'mytilene', 'rhodes', 'hofuf', 'kardzhali'], ['nicosia', 'sofia', 'plovdiv', 'sarajevo', 'kars', 'batum', 'athens', 'cairo', 'tunis', 'belgrade', 'nis', 'bucharest', 'aden', 'kuwait', 'cetinje', 'kotor']);
@@ -387,7 +395,7 @@ Z('ottoman-1881', 'ottoman', 'Ottoman Empire', OTTOMAN_1881, ['constantinople', 
 Z('ottoman-1912', 'ottoman', 'Ottoman Empire', OTTOMAN_1912, ['constantinople', 'salonika', 'skopje', 'janina', 'heraklion', 'mytilene', 'baghdad'], ['tripoli', 'benghazi', 'rhodes', 'larissa', 'plovdiv']);
 Z('ottoman-1912-armistice', 'ottoman', 'Ottoman Empire', OTTOMAN_ARMISTICE, ['constantinople', 'adrianople', 'janina', 'scutari', 'gallipoli', 'valona', 'heraklion', 'baghdad'], ['salonika', 'skopje', 'kirkkilisse', 'luleburgas', 'durazzo', 'catalca', 'korce', 'mytilene']);
 Z('ottoman-1913-london', 'ottoman', 'Ottoman Empire', OTTOMAN_LONDON, ['constantinople', 'gallipoli', 'baghdad'], ['adrianople', 'kirkkilisse', 'salonika', 'heraklion', 'hofuf']);
-Z('ottoman-1913', 'ottoman', 'Ottoman Empire', OTTOMAN_1913, ['constantinople', 'adrianople', 'kirkkilisse', 'luleburgas', 'gallipoli'], ['dedeagatch', 'salonika', 'kavala', 'heraklion', 'hofuf']);
+Z('ottoman-1913', 'ottoman', 'Ottoman Empire', OTTOMAN_1913, ['constantinople', 'adrianople', 'kirkkilisse', 'luleburgas', 'corlu', 'gallipoli'], ['dedeagatch', 'salonika', 'kavala', 'heraklion', 'hofuf']);
 // the Balkan states
 Z('eastern-rumelia-1878', 'eastern-rumelia', 'Eastern Rumelia', ER, ['plovdiv', 'starazagora', 'burgas', 'sliven'], ['sofia', 'kardzhali', 'adrianople', 'tarnovo', 'malkotarnovo']);
 Z('bulgaria-1878', 'bulgaria', 'Principality of Bulgaria', BULGARIA_1878, ['sofia', 'tarnovo', 'varna', 'vidin', 'ruse', 'tsaribrod', 'bosilegrad', 'kyustendil', 'silistra'], ['plovdiv', 'burgas', 'constanta', 'nis', 'blagoevgrad', 'pirot']);
@@ -402,7 +410,7 @@ Z('romania-1913', 'romania', 'Romania', ROMANIA_1913, ['bucharest', 'constanta',
 Z('greece-1864', 'greece', 'Greece', GREECE_1864, ['athens', 'patras', 'corfu', 'lamia', 'syros', 'skiathos'], ['larissa', 'volos', 'arta', 'preveza', 'heraklion', 'mytilene', 'rhodes']);
 Z('greece-1881', 'greece', 'Greece', GREECE_1881, ['athens', 'corfu', 'larissa', 'volos', 'arta', 'trikala'], ['preveza', 'elassona', 'janina', 'salonika', 'heraklion', 'metsovo', 'mytilene']);
 Z('greece-1913', 'greece', 'Greece', GREECE_1913, ['athens', 'salonika', 'janina', 'kavala', 'heraklion', 'mytilene', 'chios', 'samos'], ['dedeagatch', 'xanthi', 'rhodes', 'korce', 'gjirokaster', 'bitola']);
-Z('albania-1913', 'albania', 'Albania', ALBANIA, ['scutari', 'durazzo', 'valona', 'tirana', 'korce', 'gjirokaster'], ['debar', 'djakova', 'prizren', 'janina', 'ohrid']);
+Z('albania-1913', 'albania', 'Albania', ALBANIA, ['scutari', 'durazzo', 'valona', 'tirana', 'korce', 'gjirokaster'], ['debar', 'djakova', 'pec', 'prizren', 'janina', 'ohrid']);
 Z('balkan-league-1912', 'balkan-league', 'Held by the Balkan League', LEAGUE_1912, ['salonika', 'skopje', 'bitola', 'pristina', 'novipazar', 'kirkkilisse', 'luleburgas', 'durazzo', 'kavala', 'mytilene'], ['adrianople', 'janina', 'scutari', 'constantinople', 'valona', 'gallipoli', 'heraklion']);
 Z('balkan-league-1913', 'balkan-league', 'Held by the Balkan League', LEAGUE_1913, ['adrianople', 'janina', 'salonika', 'skopje', 'kirkkilisse', 'heraklion', 'mytilene'], ['scutari', 'durazzo', 'constantinople', 'gallipoli', 'valona']);
 // the smaller states of the west

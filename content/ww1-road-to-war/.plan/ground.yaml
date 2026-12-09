@@ -1,10 +1,8 @@
 story: ww1-road-to-war
 made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
 features:
-  - akovica
   - bas-rhin
   - haute-rhin
-  - maritsa
   - mesta
   - moselle
 standing: []
@@ -84,8 +82,8 @@ lines:
   - 'n': 10
     kind: estimate
     why: >-
-      the edge of the Spanish zone of 1912 in the north, from south of Larache to the mouth of the Moulouya, left out of the French protectorate (030.43); the
-      map design gives it no line
+      the edge of the Spanish zone of 1912 in the north, from south of Larache to the mouth of the Moulouya, left out of the French protectorate (the map
+      design; 030.37 has Spain land at Larache in 1911); no claim gives it a line
     from: [-6.4, 34.95]
     to: [-2.2, 35.12]
     points: 7
@@ -572,9 +570,10 @@ lines:
     points: 5
     km: 166.9
   - 'n': 74
-    kind: sourced
-    claim: '040.28'
-    feature: akovica
+    kind: estimate
+    why: >-
+      the districts of Peć and Đakovica of today, Montenegrin in 1913: 040.28 leaves Ipek and Djakova out of Albania, and no source read says that Montenegro
+      took them
     from: [20.0248, 42.7234]
     to: [20.0248, 42.7234]
     points: 95
@@ -637,8 +636,9 @@ lines:
   - 'n': 82
     kind: estimate
     why: >-
-      the Serbo-Bulgarian line of 1913 round the Strumica salient, which Bulgaria kept beyond the Doiran–Štip–Kočani line (040.39): drawn round the four
-      districts of today, Strumica, Vasilevo, Bosilovo and Novo Selo, since no source gives it
+      the Serbo-Bulgarian line of 1913 round the Strumica salient, which Bulgaria kept beyond the Doiran–Štip–Kočani line (040.39;
+      Treaty_of_Bucharest_(1913).wiki: "the upper valley of the Strumica remained in the possession of Bulgaria"): drawn round the four districts of today,
+      Strumica, Vasilevo, Bosilovo and Novo Selo, since no source gives it
     from: [22.47, 41.3]
     to: [22.96, 41.5]
     points: 7
@@ -772,7 +772,7 @@ lines:
     km: 4730.1
   - 'n': 99
     kind: estimate
-    why: 'the Chataldzha lines from Büyükçekmece to the Black Sea by Lake Terkos, behind which the Ottomans held (040.15): no source gives their course'
+    why: 'the Chataldzha lines from Büyükçekmece to the Black Sea by Lake Terkos, behind which the Ottomans held (040.13, 040.17): no source gives their course'
     from: [28.55, 41]
     to: [28.6, 41.36]
     points: 4
@@ -800,21 +800,21 @@ lines:
     km: 254.8
   - 'n': 103
     kind: estimate
-    why: 'the ground round Adrianople, besieged and holding until March 1913 (040.17, 040.19): a circle, since no source gives the lines (a circle of 15 km)'
+    why: 'the ground round Adrianople, besieged and holding until March 1913 (040.15, 040.26): a circle, since no source gives the lines (a circle of 15 km)'
     from: [26.56, 41.8149]
     to: [26.56, 41.8149]
     points: 25
     km: 94
   - 'n': 104
     kind: estimate
-    why: 'the ground round Janina, besieged and holding until March 1913 (040.18, 040.19): a circle, since no source gives the lines (a circle of 15 km)'
+    why: 'the ground round Janina, besieged and holding until March 1913 (040.15, 040.25): a circle, since no source gives the lines (a circle of 15 km)'
     from: [20.85, 39.8049]
     to: [20.85, 39.8049]
     points: 25
     km: 94
   - 'n': 105
     kind: estimate
-    why: 'the ground round Scutari, besieged and holding (040.18, 040.19): a circle, since no source gives the lines (a circle of 12 km)'
+    why: 'the ground round Scutari, besieged and holding at the armistice (040.15, 040.28): a circle, since no source gives the lines (a circle of 12 km)'
     from: [19.51, 42.1779]
     to: [19.51, 42.1779]
     points: 25
@@ -822,8 +822,8 @@ lines:
   - 'n': 106
     kind: estimate
     why: >-
-      central Albania round Valona and Berat, which no allied army reached by the armistice (the map design, after 040.13 to 040.19): Durazzo and Elbasan
-      outside, taken by the Serbs, Korçë outside, taken by the Greeks; no source gives a line
+      central Albania round Valona and Berat, which no allied army reached by the armistice (the map design, after 040.13 to 040.19): Durazzo, Elbasan and Korçë
+      left to the allies; no source gives a line, or says which army held each town
     from: [19.42, 41.05]
     to: [19.4, 40.05]
     points: 7
@@ -866,9 +866,10 @@ lines:
     points: 3
     km: 233.8
   - 'n': 112
-    kind: sourced
-    claim: '040.42'
-    feature: maritsa
+    kind: estimate
+    why: >-
+      the Maritsa from Enos up past Adrianople, Turkey's border of today, as later maps draw it: 040.42 gives Adrianople back to the Ottomans and 040.41 the
+      coast to Bulgaria, but no source read names the river as the border
     from: [26.044, 40.7385]
     to: [26.3619, 41.7145]
     points: 80
@@ -1001,7 +1002,7 @@ zones:
     sourced_km: 789
     estimated_km: 0
     other_km: 0
-    inside: {strasbourg: ok, metz: ok, colmar: ok, mulhouse: ok}
+    inside: {strasbourg: ok, metz: ok, colmar: ok, mulhouse: ok, thionville: ok}
     outside: {belfort: ok, nancy: ok}
   france-1871:
     lines: [1, 2, 3, 4, 5]
@@ -1151,7 +1152,7 @@ zones:
     sourced_km: 0
     estimated_km: 728
     other_km: 7849
-    inside: {rome: ok, venice: ok, tripoli: ok, benghazi: ok, rhodes: ok}
+    inside: {rome: ok, venice: ok, tripoli: ok, benghazi: ok, homs: ok, derna: ok, tobruk: ok, rhodes: ok}
     outside: {trento: ok, trieste: ok, bodrum: ok, kufra: ok}
   italy-1912:
     lines: [26, 27, 28, 29, 35]
@@ -1211,10 +1212,10 @@ zones:
     lines: [45, 46, 79, 81, 88, 94, 112, 113, 114]
     cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 40, 41, 42, 47, 52, 53, 54, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 77, 78, 80, 87, 89, 90, 91, 92, 93, 95, 96, 97, 98]
     edge_km: 16745
-    sourced_km: 174
-    estimated_km: 2751
+    sourced_km: 0
+    estimated_km: 2925
     other_km: 13820
-    inside: {constantinople: ok, adrianople: ok, kirkkilisse: ok, luleburgas: ok, gallipoli: ok}
+    inside: {constantinople: ok, adrianople: ok, kirkkilisse: ok, luleburgas: ok, corlu: ok, gallipoli: ok}
     outside: {dedeagatch: ok, salonika: ok, kavala: ok, heraklion: ok, hofuf: ok}
   eastern-rumelia-1878:
     lines: [78, 79]
@@ -1265,8 +1266,8 @@ zones:
     lines: [59, 60, 64, 65, 66, 72, 73, 74, 82, 83]
     cut_by: [67]
     edge_km: 1988
-    sourced_km: 36
-    estimated_km: 539
+    sourced_km: 0
+    estimated_km: 575
     other_km: 1413
     inside: {belgrade: ok, nis: ok, skopje: ok, novipazar: ok, pristina: ok, prizren: ok, bitola: ok, ohrid: ok, stip: ok, kocani: ok, debar: ok}
     outside: {strumica: ok, pec: ok, djakova: ok, pljevlja: ok, novisad: ok, scutari: ok, tsaribrod: ok}
@@ -1281,8 +1282,8 @@ zones:
   montenegro-1913:
     lines: [68, 69, 72, 73, 74]
     edge_km: 785
-    sourced_km: 80
-    estimated_km: 173
+    sourced_km: 0
+    estimated_km: 253
     other_km: 532
     inside: {cetinje: ok, podgorica: ok, pljevlja: ok, bijelopolje: ok, plav: ok, pec: ok, djakova: ok}
     outside: {scutari: ok, kotor: ok, prizren: ok, novipazar: ok}
@@ -1336,7 +1337,7 @@ zones:
     estimated_km: 275
     other_km: 817
     inside: {scutari: ok, durazzo: ok, valona: ok, tirana: ok, korce: ok, gjirokaster: ok}
-    outside: {debar: ok, djakova: ok, prizren: ok, janina: ok, ohrid: ok}
+    outside: {debar: ok, djakova: ok, pec: ok, prizren: ok, janina: ok, ohrid: ok}
   balkan-league-1912:
     lines: [40, 60, 61, 62, 63, 70, 71, 77, 79, 81, 88, 89, 90, 91, 92, 93, 99, 100, 101, 102, 103, 104, 105, 106]
     cut_by: [26, 27, 28, 29, 35, 36, 37, 38, 39, 41, 42, 45, 46, 47, 52, 53, 54, 59, 64, 65, 66, 67, 68, 69, 78, 80, 87, 94, 95, 96, 97, 98, 107]
@@ -1458,7 +1459,7 @@ zones:
     outside: {tehran: ok, quetta: ok}
 totals:
   zones: 56
-  sourced_lines: 10
-  estimated_lines: 117
-  sourced_km: 4539
-  estimated_km: 59165
+  sourced_lines: 8
+  estimated_lines: 119
+  sourced_km: 4121
+  estimated_km: 59582

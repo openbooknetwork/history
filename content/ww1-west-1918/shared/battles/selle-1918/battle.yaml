@@ -1,0 +1,21 @@
+lnglat: [3.545, 50.095]
+name: "Battle of the Selle"
+date: "17–25 October 1918"
+result: "Allied victory"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Selle
+images: [selle-le-cateau-1918]
+families:
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  american: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "British Empire"
+    color: british
+    commanders: ["Henry Rawlinson", "Julian Byng", "Henry Horne"]
+    strength: "Fourth, Third and First Armies"
+  - name: "United States"
+    color: american
+    commanders: ["George W. Read"]
+    strength: "II Corps: 27th and 30th Divisions"
+  - name: "German Empire"
+    color: german

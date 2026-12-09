@@ -1,0 +1,93 @@
+ludendorff-goes:
+  bbox: [3.0, 48.6, 14.2, 54.2]
+  zones: [german-1918-10-25]
+  markers:
+    spa-1918-10-26: { name: Spa, what: "the supreme command, where Groener takes Ludendorff's place, 27 October 1918", basis: reconstruction, why: "No source read names the place of the change of command; the supreme command sat at Spa on 29 September (060.35) and in November (080.3), so it is placed there in between." }
+    reichstag-1918-10: { name: Reichstag, what: "the chancellor made answerable to it, October 1918", basis: sourced }
+  unmarked:
+    Berlin: "the city of the Reichstag, which the Reichstag marker stands in"
+
+the-fleet-refuses:
+  bbox: [6.8, 52.8, 11.6, 55.0]
+  zones: [german-1918-11-06]
+  routes:
+    - id: german-1918-10-third-squadron
+      family: german
+      stations: [Schillig Roads, Kiel]
+      passage: "Bundesarchiv, Aufstand der Matrosen in Kiel, the paragraph \"In der Nacht zum 1. November 1918\"; Kiel_mutiny.wiki, \"Wilhelmshaven mutiny\""
+      basis: reconstruction
+      why: "The sources give the start, the fleet off Wilhelmshaven, and the end, Kiel, and no way between: the route joins the two and claims no course."
+  markers:
+    schillig-roads: { name: Schillig Roads, what: "crews refuse to weigh anchor, end of October 1918", basis: sourced }
+    wilhelmshaven: { name: Wilhelmshaven, what: "the fleet gathers for a last battle, October 1918", basis: sourced }
+    kiel: { name: Kiel, what: "sailors and workers take the port, 3 to 5 November 1918", basis: sourced }
+    hamburg: { name: Hamburg, what: "in the hands of the revolution by 7 November 1918", basis: sourced }
+  unmarked:
+    Bremen: "named with Hamburg and Lübeck as held by 7 November; one marker stands for the three"
+    Lübeck: "as Bremen"
+    Braunschweig: "named in a list of cities the revolution reached; off this frame's event"
+    Cologne: "as Braunschweig, and outside the frame"
+    Munich: "as Braunschweig, and outside the frame"
+
+over-the-meuse:
+  bbox: [2.8, 49.0, 5.9, 50.8]
+  zones: [german-1918-11-06]
+  routes:
+    - id: american-1918-11-first-army
+      family: american
+      stations: [Freya Stellung (Grandpré to Buzancy), Buzancy, heights over the Meuse]
+      passage: "Faulkner, The Meuse-Argonne Campaign (CMH Pub 77-8), \"Exploitation and Pursuit: 2–11 November 1918\", pp. 62-64; army.mil article 212491 (Neumann)"
+      basis: reconstruction
+      why: "Faulkner gives the Freya line and Buzancy on 2 November and the turn north-north-east towards the Meuse; Neumann the heights over the Meuse by 4 November. The point reached on the heights is not given and is placed on the Meuse north-east of Buzancy."
+  markers:
+    buzancy: { name: Buzancy, what: "the American 80th Division takes the town, 2 November 1918", basis: sourced }
+    sedan: { name: Sedan, what: "French troops take the town, early November 1918", basis: sourced }
+    mont-houy: { name: Mont Houy, what: "the Canadians take the height, beginning of November 1918", basis: sourced, rank: 1 }
+    valenciennes-1918-11: { name: Valenciennes, what: "the Canadians take the city, 2 November 1918", basis: sourced, rank: 2 }
+  unmarked:
+    Grandpré: "one end of the Freya line, a station of the route"
+    the Meuse: "the river is on the base map; the route ends on its heights"
+    Argonne: "the forest is cleared in October, on the page before"
+
+the-sambre:
+  bbox: [3.1, 49.8, 4.3, 50.55]
+  zones: [german-1918-11-06]
+  markers:
+    le-quesnoy: { name: Le Quesnoy, what: "New Zealanders scale the walls, 4 November 1918", basis: sourced }
+    foret-de-mormal: { name: Forest of Mormal, what: "mostly cleared on 4 November 1918", basis: sourced }
+  unmarked:
+    Mons: "the First Army's direction only; it is marked on the last page, where the Canadians reach it"
+    Sambre-Oise canal: "no source read gives the point where the Fourth Army crossed it; the canal is on the base map and the card stands between it and Le Quesnoy"
+
+the-carriage-at-compiegne:
+  bbox: [1.8, 48.6, 14.2, 53.6]
+  zones: [german-1918-11-06]
+  markers:
+    compiegne-forest: { name: Forest of Compiègne, what: "the Germans get Foch's terms, 8 November 1918", basis: sourced }
+    spa-1918-11: { name: Spa, what: "the Kaiser leaves for the Netherlands, November 1918", basis: sourced }
+    reichstag-1918-11: { name: Reichstag, what: "Scheidemann proclaims a republic, 9 November 1918", basis: sourced, rank: 2 }
+    berlin-palace: { name: Berlin Palace, what: "Liebknecht proclaims a socialist republic, 9 November", basis: sourced, rank: 1 }
+  unmarked:
+    the Netherlands: "no source read gives where the Kaiser crossed the border; the country is named in the text and the Spa marker carries his going"
+    Paris: "the newspapers shown to the delegates came from there; passed through"
+
+the-guns-stop:
+  bbox: [1.8, 48.3, 9.2, 51.6]
+  zones: [german-1918-11-11, rhineland-1918]
+  routes:
+    - id: canadian-1918-11-mons
+      family: canadian
+      stations: [Valenciennes, Mons, about 8 km north-east of Mons]
+      passage: "Department of National Defence, battle honour \"Sambre\", the sentence on Valenciennes; Veterans Affairs Canada, \"The last hundred days\", the paragraphs on Valenciennes and on 11 November 1918"
+      basis: reconstruction
+      why: "The Department of National Defence gives Valenciennes taken on 2 November, and Veterans Affairs Canada the Canadians through Mons and about eight kilometres north-east of it on 11 November; the line between them is drawn straight."
+  markers:
+    compiegne-1918-11-11: { name: Forest of Compiègne, what: "the armistice is signed at 5 a.m., 11 November 1918", basis: sourced }
+    mons: { name: Mons, what: "the Canadians march through on the morning of 11 November", basis: sourced }
+    cologne-bridgehead: { name: Cologne, what: "an allied bridgehead of 30 km radius on the right bank of the Rhine, by the armistice", basis: sourced }
+    coblenz-bridgehead: { name: Coblenz, what: "an allied bridgehead of 30 km radius on the right bank of the Rhine, by the armistice", basis: sourced }
+    mainz-bridgehead: { name: Mainz, what: "an allied bridgehead of 30 km radius on the right bank of the Rhine, by the armistice", basis: sourced }
+  unmarked:
+    the Meuse: "American units are across it since 8 November at no place a source gives"
+    Sedan: "taken on the page before; the text only recalls it"
+    Alsace-Lorraine: "inside the rhineland-1918 zone, which shows it"

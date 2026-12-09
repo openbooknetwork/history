@@ -1,0 +1,24 @@
+lnglat: [3.290, 49.075]
+name: "Battle of Belleau Wood"
+date: "6–26 June 1918"
+result: "American victory: the wood cleared on 26 June"
+source: https://en.wikipedia.org/wiki/Battle_of_Belleau_Wood
+default_language: en
+families:
+  american: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+images: [belleau-wood-1918]
+sides:
+  - name: "United States"
+    color: american
+    commanders: ["Omar Bundy", "James Harbord"]
+    casualties: "Stewart: about 9,777, 1,811 of them killed"
+  - name: "France"
+    color: french
+    commanders: ["Jean Degoutte"]
+  - name: "Germany"
+    color: german
+    commanders: []
+    strength: "Curtis and McBreen: parts of five divisions"
+    casualties: "Stewart: estimated at over 10,000"

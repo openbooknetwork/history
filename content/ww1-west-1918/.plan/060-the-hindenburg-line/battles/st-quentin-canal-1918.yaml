@@ -1,0 +1,134 @@
+id: st-quentin-canal-1918
+name: Battle of St Quentin Canal
+date: "29 September – 10 October 1918"
+sources:
+  - file: .wikipedia/Battle_of_St_Quentin_Canal.wiki
+    gives: "the defences, the corps and their places, the attack of 29 September over the tunnel and across the cutting, and the fighting of 30 September to 5 October"
+    claims: ["060.29", "060.30", "060.31", "060.32", "060.41", "060.42", "060.43", "060.44", "060.45", "060.46", "060.47", "060.48", "060.49", "060.52"]
+  - file: .wikipedia/Battle_of_St_Quentin_Canal.infobox.txt
+    gives: "the commanders, the strength in divisions and the losses of the whole battle"
+    claims: ["060.52", "060.53", "060.54"]
+  - file: .wikipedia/Hundred_Days_Offensive.wiki
+    gives: "the French First Army attacking outside St Quentin on 29 September, and the breach of about 30 km by 5 October"
+    claims: ["060.29", "060.50"]
+  - file: .wikipedia/Battle_of_the_Canal_du_Nord.wiki
+    gives: "the German 2nd Army ordered back to the Hindenburg Line on the night of 3 September"
+    claims: ["060.52"]
+ground:
+  field: >-
+    The St Quentin Canal from Vendhuile in the north to Bellenglise and the Le Tronquoy tunnel in the south, with
+    St Quentin beyond the southern end (060.29, 060.30, 060.45, 060.47). From south of Vendhuile to Riqueval the canal
+    runs underground for about 5,500 m through the Bellicourt Tunnel, the only place tanks could cross, and there the
+    main Hindenburg Line trenches lie west of the canal, over the tunnel mound. South of the tunnel the canal runs in
+    a cutting over 15 m deep near Riqueval, walled in brick, with the main trenches on its east bank; the bridge at
+    Riqueval crosses it. East of the canal lie the Le Catelet-Nauroy Line, through Nauroy and Cabaret Wood Farm, and
+    then the Beaurevoir Line before Beaurevoir and Montbrehain (060.30, 060.44, 060.48, 060.49). The water is drawn
+    from battles/st-quentin-canal-1918-ground.geojson: the canal, and the Souterrain de Riqueval, today's name of the
+    Bellicourt Tunnel, which is drawn as a tunnel and not as open water.
+  facing: >-
+    The Fourth Army faces east across the canal; the Germans face west from the three lines. The French First Army
+    faces east at St Quentin, south of IX Corps.
+  front: >-
+    About 19 km for the Fourth Army on 29 September, with about 9.5 km for the French First Army to the south
+    (060.29). The breach was 17 km wide on 2 October (060.48) and about 30 km by 5 October (060.50).
+  basis: sourced
+sides:
+  - name: "Britain: Fourth Army, with the Australian Corps and the American II Corps"   # north to south
+    family: british
+    units:
+      - { id: us-27th-division, type: infantry, strength: unknown, claim: "060.32" }
+      - { id: aus-3rd-division, type: infantry, strength: unknown, claim: "060.41" }
+      - { id: us-30th-division, type: infantry, strength: unknown, claim: "060.43" }
+      - { id: aus-5th-division, type: infantry, strength: unknown, claim: "060.41" }
+      - { id: tank-brigades-4th-5th, type: tanks, strength: "about 150 tanks", claim: "060.41" }
+      - { id: aus-2nd-division, type: infantry, strength: unknown, claim: "060.41" }
+      - { id: br-46th-division, type: infantry, commander: Gerald Boyd, strength: unknown, claim: "060.45" }
+      - { id: br-32nd-division, type: infantry, strength: unknown, claim: "060.47" }
+      - { id: br-1st-division, type: infantry, strength: unknown, claim: "060.47" }
+      - { id: br-25th-division, type: infantry, strength: unknown, claim: "060.49" }
+  - name: "France: First Army"
+    family: french
+    units:
+      - { id: french-first-army, type: army, strength: unknown, claim: "060.29" }
+  - name: "German Empire: 2nd Army"   # from the front line back
+    family: german
+    units:
+      - { id: hindenburg-line, type: entrenched infantry, commander: Adolph von Carlowitz, strength: unknown, claim: "060.30" }
+      - { id: le-catelet-nauroy-line, type: entrenched infantry, strength: unknown, claim: "060.30" }
+      - { id: beaurevoir-line, type: entrenched infantry, strength: unknown, claim: "060.48" }
+phases:
+  - page: st-quentin-canal-the-tunnel-and-the-cutting
+    title: "The tunnel and the cutting"
+    opens: >-
+      29 September, in thick fog. North to south: the US 27th Division faces the tunnel near Vendhuile, still short
+      of the outposts of The Knoll, Gillemont Farm and Quennemont Farm that it failed to take on the 27th, its barrage
+      falling about 900 m ahead of it (060.32); the Australian 3rd Division stands behind it (060.41). The US 30th
+      Division faces Bellicourt from the outpost line the Australians had taken, with the Australian 5th Division
+      behind it (060.41, 060.43); about 150 tanks go with the four divisions, and the Australian 2nd Division waits in
+      reserve (060.41). IX Corps' 46th Division faces the cutting between Riqueval and Bellenglise, the 32nd
+      Division behind it (060.45, 060.47), and the 1st Division stands west of the canal on its right, by Pontruet
+      (060.47). The French First Army faces St Quentin to the south (060.29). The Germans hold the Hindenburg Line
+      west of the canal over the tunnel and east of it along the cutting, with the Le Catelet-Nauroy Line behind
+      (060.30).
+    moves:
+      - { unit: us-27th-division, does: "attacks over the northern part of the tunnel without close barrage, meets none of its objectives and loses heavily", basis: sourced, claim: "060.42" }
+      - { unit: aus-3rd-division, does: "instead of passing through, fights for the ground the 27th should have taken, and stays west of the Le Catelet-Nauroy Line", basis: sourced, claim: "060.42" }
+      - { unit: us-30th-division, does: "breaks through the Hindenburg Line, takes Bellicourt and the southern entrance of the tunnel, and reaches Nauroy", basis: sourced, claim: "060.43" }
+      - { unit: aus-5th-division, does: "follows the 30th and joins it at Nauroy to carry the attack on", basis: sourced, claim: "060.43" }
+      - { unit: aus-5th-division, does: "its 32nd Battalion, on the right of the tunnel front, meets the 46th Division's 1/4th Leicestershire east of the Hindenburg Line", basis: reconstruction, why: "the meeting is sourced (060.47); the battalion is put with the 5th Division because the article places it on the right of the tunnel front, the 5th Division's sector behind the US 30th (060.41)" }
+      - { unit: tank-brigades-4th-5th, does: "go forward with the infantry; eight are lost in an old British minefield and nine to field guns before the Le Catelet-Nauroy Line at Cabaret Wood Farm", basis: sourced, claim: "060.44" }
+      - { unit: br-46th-division, does: "crosses the cutting between Riqueval and Bellenglise with lifebelts, piers and ladders, takes the Riqueval bridge whole and Bellenglise, and reaches its objectives on time", basis: sourced, claim: "060.45" }
+      - { unit: br-32nd-division, does: "crosses the canal behind the 46th and passes through it; the whole division is east of the canal by nightfall", basis: sourced, claim: "060.47" }
+      - { unit: br-1st-division, does: "clears the ground east of Pontruet west of the canal, under fire from the south", basis: sourced, claim: "060.47" }
+      - { unit: french-first-army, does: "attacks the fortifications outside St Quentin", basis: sourced, claim: "060.29" }
+      - { unit: hindenburg-line, does: "is broken from Bellicourt to Bellenglise and holds in the north, opposite the 27th Division", basis: sourced, claim: "060.43" }
+      - { unit: le-catelet-nauroy-line, does: "holds; the Americans do not take it, and its fire drives back the infantry at Cabaret Wood Farm", basis: sourced, claim: "060.44" }
+    decides: >-
+      The main Hindenburg Line is broken in the south, over the southern end of the tunnel and across the cutting,
+      and held in the north; the 46th Division takes 4,200 of the army's 5,100 prisoners (060.46). The Le
+      Catelet-Nauroy Line still stands before the Americans and Australians (060.43).
+  - page: st-quentin-canal-beaurevoir
+    title: "Beaurevoir and Montbrehain"
+    opens: >-
+      30 September. The 32nd and 46th Divisions stand east of the canal beyond Bellenglise (060.47); the Australians
+      and Americans hold the ground they won on the 29th, from the northern part of the tunnel to Nauroy (060.43). The
+      1st Division stands west of the canal before the Le Tronquoy tunnel (060.47). The Germans hold the Beaurevoir
+      Line and the high ground beyond it, before Beaurevoir and Montbrehain (060.48, 060.49).
+    moves:
+      - { unit: br-1st-division, does: "advances on 30 September and meets the 32nd Division's 14th Brigade on top of the Le Tronquoy tunnel", basis: sourced, claim: "060.47" }
+      - { unit: br-32nd-division, does: "its 14th Brigade fights south along the German side of the canal to the Le Tronquoy tunnel on 30 September", basis: sourced, claim: "060.47" }
+      - { unit: br-32nd-division, does: "attacks the Beaurevoir Line on 2 October", basis: sourced, claim: "060.48" }
+      - { unit: br-46th-division, does: "attacks the Beaurevoir Line on 2 October beside the 32nd, widening the breach without taking the high ground", basis: sourced, claim: "060.48" }
+      - { unit: aus-2nd-division, does: "comes up from reserve to support the attack of 2 October", basis: sourced, claim: "060.48" }
+      - { unit: aus-2nd-division, does: "takes Montbrehain on 5 October", basis: sourced, claim: "060.49" }
+      - { unit: br-25th-division, does: "takes Beaurevoir on 5/6 October", basis: sourced, claim: "060.49" }
+      - { unit: br-25th-division, does: "enters the line north of the Australian 2nd Division before Beaurevoir", basis: reconstruction, why: "Beaurevoir lies north of Montbrehain, and the article gives the division no other place" }
+      - { unit: aus-3rd-division, does: "goes out of the line with the Australian Corps after 5 October", basis: sourced, claim: "060.49" }
+      - { unit: aus-5th-division, does: "goes out of the line with the Australian Corps after 5 October", basis: sourced, claim: "060.49" }
+      - { unit: beaurevoir-line, does: "is breached on 2 October and lost with the villages behind it by 5/6 October", basis: sourced, claim: "060.49" }
+    decides: >-
+      The breach is 17 km wide on 2 October (060.48), and by 5 October the whole depth of the Hindenburg defences is
+      passed on a front of about 30 km (060.50); Montbrehain is the Australians' last action of the war (060.49).
+card:
+  site: the St Quentin Canal and the Bellicourt Tunnel, north of St Quentin
+  sides:
+    - name: "Britain: Fourth Army"
+      family: british
+      commanders: [Henry Rawlinson, Walter Braithwaite]
+      strength: "Battle_of_St_Quentin_Canal.infobox, after Boraston: 32 allied divisions over the whole battle, 30 of the British Empire and 2 American (060.53)"
+      casualties: "Battle_of_St_Quentin_Canal.infobox, after Nichols and Scott: about 8,802 British, a partial figure (060.54)"
+    - name: Australian Corps
+      family: australian
+      commanders: [John Monash]
+      casualties: "Battle_of_St_Quentin_Canal.infobox, after the Australian War Memorial: about 2,577 (060.54)"
+    - name: American II Corps
+      family: american
+      commanders: [George W. Read]
+      strength: "Battle_of_St_Quentin_Canal.wiki: two divisions, the 27th and the 30th (060.31)"
+      casualties: "Battle_of_St_Quentin_Canal.infobox, after Clodfelter: about 13,182 (060.54)"
+    - name: "German Empire: 2nd Army"
+      family: german
+      commanders: [Adolph von Carlowitz]
+      strength: "Battle_of_St_Quentin_Canal.infobox: 39 divisions; its note names some of the divisions facing the attack, after Bean, in a list it calls incomplete (060.53)"
+      casualties: "Battle_of_St_Quentin_Canal.infobox, after Boraston: about 36,000 taken prisoner (060.54)"
+  outcome: "Allied victory; the main Hindenburg Line is broken on 29 September, and by 5 October its whole depth is passed on a front of about 30 km"

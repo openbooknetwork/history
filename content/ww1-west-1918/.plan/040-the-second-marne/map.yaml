@@ -1,0 +1,40 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id. The three phase pages of the
+# Second Marne are drawn from the battle plan, battles/second-marne-1918.yaml, and have no entry here.
+hamel:
+  bbox: [2.40, 49.83, 2.72, 49.98]
+  zones: [german-1918-07-04]
+  routes:
+    - id: australian-1918-07-04-hamel
+      family: australian
+      stations: [Australian line west of Hamel, Pear Trench, Vaire Wood, Hamel Wood, Hamel, high ground east of Hamel]
+      passage: "Battle_of_Hamel.wiki, \"Battle\": \"Pear Trench\", \"Vaire and Hamel Woods\", \"Hamel village\""
+      basis: reconstruction
+      why: >-
+        The article names the three strong points the brigades met, Pear Trench, the woods and the village, and the
+        Anzac Portal gives the high ground beyond Hamel as the objective and an advance of about 2 km. The start line
+        and the order of the stations from west to east are inferred from them: no source gives the line itself.
+  markers:
+    hamel: { name: Le Hamel, what: "Taken by Australians and Americans, 4 July 1918", basis: sourced, why: "The village of Le Hamel, east of Amiens (040.1, 040.3)." }
+    vaire-wood: { name: Vaire Wood, what: "German strong point, cleared on 4 July 1918", basis: sourced, why: "The wood by Vaire-sous-Corbie (040.3); its outline as on the modern map." }
+    hamel-wood: { name: Hamel Wood, what: "German strong point, cleared on 4 July 1918", basis: sourced, why: "North of Vaire Wood, joined to it by a strip of trees, south of the village (040.3)." }
+    ville-sur-ancre: { name: Ville-sur-Ancre, what: "Feint north of the Somme takes the German line, 4 July", basis: sourced, why: "The 15th Brigade's feint east of Ville-sur-Ancre (040.17)." }
+    villers-bretonneux: { name: Villers-Bretonneux, what: "Hamel's heights overlook it from 3 km, July 1918", basis: sourced, why: "Hamel about 3 km north-east of Villers-Bretonneux (040.18)." }
+  unmarked:
+    Amiens: "named for why Hamel mattered; it lies off the frame to the west, and the text names it without a link"
+    Fouilloy: "where the tanks set out on the night of 3 July: a name in the text"
+    Hamelet: "where the tanks set out on the night of 3 July: a name in the text"
+    Corbie: "no source counted places anything of the battle there: a photograph's caption alone names it (040.18)"
+    the Somme: "a river the map shows; the text names it"
+the-eve-of-the-marne:
+  bbox: [1.9, 48.6, 5.4, 51.1]
+  zones: [german-1918-07-04]
+  markers:
+    reims-1918-07: { name: Reims, what: "The Germans mean to strike on both sides, July 1918", basis: sourced, why: "The city between the two attacks (040.22, 040.25)." }
+    dormans: { name: Dormans, what: "Where Boehn's Seventh Army is to cross the Marne", basis: sourced, why: "The bridgehead of 15 July lay either side of Dormans (040.33); the town as on the map." }
+    chateau-thierry-1918-07: { name: Château-Thierry, what: "West end of the front of the coming attack", basis: sourced, why: "The front of 119 km ran from Château-Thierry almost to the Argonne (040.25)." }
+    flanders: { name: Flanders, what: "Where Hagen is to fall on the British, July 1918", basis: reconstruction, why: "The CMH pamphlet puts Hagen against the British south of Ypres (040.22); the marker stands south of Ypres, on the British front of July 1918, and no source gives its point." }
+  unmarked:
+    the Argonne: "the east end of the front of attack, a name in the text"
+    the Marne: "a river the map shows; Dormans marks the crossing"
+    Soissons: "the railway junction of the allied plan belongs to the counter-attack's phase page"
+    Ypres: "named only to place Hagen; the flanders marker stands for it"

@@ -1,0 +1,20 @@
+lnglat: [2.985, 50.245]
+name: "Battle of the Drocourt-Quéant Line"
+date: "2 September 1918"
+result: "Canadian victory: the line broken, and the supreme command orders the retreat to the Hindenburg Line"
+source: https://www.warmuseum.ca/firstworldwar/history/battles-and-fighting/land-battles/arras-and-canal-du-nord-1918/
+default_language: en
+images: [arras-cambrai-road-canadians-1918]
+families:
+  canadian: { color: "#b22222", color_dark: "#e8615f" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "Canadian Corps, with a British division"
+    color: canadian
+    commanders: ["Arthur Currie"]
+    strength: "Craig: the Canadian 1st and 4th Divisions and the British 4th Division; another account: the Canadian 1st and 4th and the British 52nd Division"
+    casualties: "Canadian War Museum: more than 11,000 Canadians in the week of fighting from 26 August"
+  - name: "German army"
+    color: german
+    commanders: []
+    casualties: "Veterans Affairs Canada: about 6,000 taken prisoner by the Canadian Corps"

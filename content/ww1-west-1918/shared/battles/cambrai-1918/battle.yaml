@@ -1,0 +1,19 @@
+lnglat: [3.2356, 50.1767]
+name: "Battle of Cambrai"
+date: "8–10 October 1918"
+result: "Allied victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Cambrai_(1918)
+images: [canadians-arras-cambrai-road]
+families:
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "British Empire"
+    color: british
+    commanders: ["Henry Horne", "Julian Byng", "Arthur Currie"]
+    strength: "21 British divisions, 3 Canadian divisions, the New Zealand Division, 324 tanks"
+    casualties: "About 12,000"
+  - name: "German Empire"
+    color: german
+    commanders: ["Otto von Below"]
+    casualties: "About 10,000 prisoners"

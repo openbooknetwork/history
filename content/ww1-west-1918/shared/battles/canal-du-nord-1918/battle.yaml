@@ -1,0 +1,25 @@
+lnglat: [3.07, 50.17]
+name: "Battle of the Canal du Nord"
+date: "27 September – 1 October 1918"
+result: "Allied victory; the Canadians cross the dry canal, take Bourlon Wood on the first day, and by 1 October overrun the main defences round Cambrai"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Canal_du_Nord
+default_language: en
+families:
+  canadian: { color: "#b22222", color_dark: "#e8615f" }
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+images: [canal-du-nord-dry-bed]
+sides:
+  - name: "Canadian Corps"
+    color: canadian
+    commanders: ["Arthur Currie"]
+    strength: "Four battalions, about 2,100 men, in the first wave; then three Canadian divisions and a British division"
+    casualties: "More than 1,000 in the 1st Canadian Division alone (Veterans Affairs Canada); over 30,000 Canadian for Arras and the Canal du Nord together, from 26 August (Canadian War Museum)"
+  - name: "British First and Third Armies"
+    color: british
+    commanders: ["Henry Horne", "Julian Byng"]
+  - name: "German Empire: 17th and 2nd Armies"
+    color: german
+    commanders: ["Otto von Below", "Georg von der Marwitz"]
+    strength: "Four divisions facing the Canadians at first, reinforced by troops of six more"
+    casualties: "About 7,000 taken prisoner by the Canadians (Veterans Affairs Canada)"

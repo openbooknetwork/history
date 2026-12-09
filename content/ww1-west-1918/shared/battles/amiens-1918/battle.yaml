@@ -1,0 +1,39 @@
+lnglat: [2.6, 49.85]
+name: "Battle of Amiens"
+date: "8–11 August 1918"
+result: "Allied victory: a gap of about 24 km in the German front south of the Somme on 8 August, the black day of the German army, and from 10 August the Germans leave the salient won in March"
+source: https://en.wikipedia.org/wiki/Battle_of_Amiens_(1918)
+default_language: en
+families:
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  australian: { color: "#2a7f62", color_dark: "#5fbf9a" }
+  canadian: { color: "#b22222", color_dark: "#e8615f" }
+  french: { color: "#6a4f8f", color_dark: "#a68bd0" }
+  american: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "British Fourth Army"
+    color: british
+    commanders: ["Henry Rawlinson", "Richard Butler"]
+    strength: "Hart: 1,386 field guns and howitzers and 684 heavy guns; tanks on 8 August: about 420 (Canadian War Museum), more than 500 (Bean), almost 600 (Blaxland)"
+    casualties: "The Allies on 8 August: about 12,000 (Clodfelter) or about 6,500 (Hundred Days article)"
+  - name: "Australian Corps"
+    color: australian
+    commanders: ["John Monash"]
+  - name: "Canadian Corps"
+    color: canadian
+    commanders: ["Arthur Currie"]
+    strength: "Blaxland: four infantry divisions"
+    casualties: "Canadian War Museum: nearly 4,000 on 8 August and more than 11,800 in all"
+  - name: "French First Army"
+    color: french
+    commanders: ["General Debeney"]
+  - name: "American 33rd Division"
+    color: american
+    commanders: []
+    strength: "Omanson: three battalions at the Chipilly spur"
+  - name: "German 2nd Army"
+    color: german
+    commanders: ["Georg von der Marwitz"]
+    strength: "The Amiens article: six divisions in line, two more facing the French First Army, two in immediate reserve"
+    casualties: "About 30,000 on 8 August (Gray); over 15,000 taken prisoner (Clodfelter) or 17,000 with 339 guns (Hundred Days article)"

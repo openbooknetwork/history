@@ -1,0 +1,173 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id.
+# The two phase pages of Amiens (amiens-the-black-day, amiens-the-battle-closes) are planned by the battle's own
+# task, battles/amiens-1918.yaml, and take their frames and zones there: german-1918-08-08 and german-1918-08-12.
+foch-plan:
+  bbox: [1.95, 49.5, 3.2, 50.1]
+  zones: [german-1918-08-06]
+  routes: []
+  markers:
+    amiens:
+      name: Amiens
+      what: "Railway town Foch's plan frees, July 1918"
+      basis: sourced
+      why: "050.1, 050.2: the railway lines through Amiens and the Amiens-Paris railway."
+    moreuil:
+      name: Moreuil
+      what: "French First Army's front, August 1918"
+      basis: reconstruction
+      why: "The town is sourced; that the French front of 7 August lay before it is inferred from the French taking it by 09:30 on 8 August (050.17)."
+    montdidier-1918-08:
+      name: Montdidier
+      what: "Names the French part of the battle, August 1918"
+      basis: sourced
+      why: "050.22: the French attack on the southern flank is called the Battle of Montdidier."
+  unmarked:
+    Ypres: "The Canadian detachment's feint goes there; it is far outside the frame and the page turns on Amiens."
+    Soissons: "Named only as the victory before Foch's plan, told on the pages of 040."
+    Saint-Mihiel: "Named only as the other aim of Foch's plan; it has its own page at the end of the section."
+    the Somme: "A river, drawn by the base map."
+
+albert-and-bapaume:
+  bbox: [2.2, 49.6, 6.1, 50.75]
+  zones: [german-1918-08-29]
+  routes:
+    - id: nz-division-1918-08-bapaume
+      family: new-zealand
+      stations: [Puisieux, Loupart Wood, Grévillers, Bapaume]
+      passage: "Stewart, The New Zealand Division 1916-1919, chapter XI, 'The Battle of Bapaume', pp. 415-449"
+      basis: sourced
+      why: "Stewart gives Puisieux taken on the first morning, Loupart Wood and Grévillers next, and the entry into Bapaume on 29 August (050.32)."
+  markers:
+    spa-1918-08:
+      name: Spa
+      what: "Hindenburg and Ludendorff before the Kaiser, 14 August 1918"
+      basis: sourced
+      why: "050.28: the German headquarters in the Belgian town of Spa."
+    albert-1918-08:
+      name: Albert
+      what: "Taken on 22 August 1918"
+      basis: sourced
+      why: "050.29. The card of albert-1918 stands on the town; the town marker waits under it."
+    bapaume-1918-08:
+      name: Bapaume
+      what: "New Zealanders enter, 29 August 1918"
+      basis: sourced
+      why: "050.32, Stewart pp. 448-449."
+    arras-1918-08:
+      name: Arras
+      what: "First Army attacks east of it, 26 August 1918"
+      basis: sourced
+      why: "050.31: the Second Battle of Arras and the Canadian attack astride the Arras-Cambrai road."
+  unmarked:
+    the Ancre: "A river, named only as the edge of Byng's attack; drawn by the base map."
+    the Scarpe: "A river, named only as the edge of Byng's attack; drawn by the base map."
+    Monchy-le-Preux: "Taken on 26 August; marked on the-drocourt-queant-line, whose week of fighting it opens."
+    Wancourt: "Taken on 26 August, a village the text only names."
+
+mont-saint-quentin:
+  bbox: [2.6, 49.8, 3.25, 50.08]
+  zones: [german-1918-09-03]
+  routes:
+    - id: australian-2nd-division-1918-08-mont-saint-quentin
+      family: australian
+      stations: [Feuillaucourt, Mont Saint-Quentin, Péronne]
+      passage: "AWM, 'Mont St Quentin', paragraphs on the attack of 31 August; Battle_of_Mont_Saint-Quentin.wiki, 'Battle'"
+      basis: reconstruction
+      why: "The AWM gives the attack from the north-west with a foothold at Feuillaucourt, and the article the break into Péronne on 1 September; the line between them is inferred."
+  markers:
+    mont-saint-quentin:
+      name: Mont Saint-Quentin
+      what: "Stormed by Australians, 31 August 1918"
+      basis: sourced
+      why: "050.35, 050.36: a hill of about 100 m, about 1.5 km north of Péronne. The card stands on it; the marker waits under it."
+    peronne:
+      name: Péronne
+      what: "Australians break in, 1 September 1918"
+      basis: sourced
+      why: "050.38."
+  unmarked:
+    the Somme: "A river, drawn by the base map."
+    Feuillaucourt: "A station of the route, which the text need not name."
+
+the-drocourt-queant-line:
+  bbox: [2.3, 49.25, 4.15, 50.55]
+  zones: [german-1918-09-08]
+  routes:
+    - id: canadian-corps-1918-08-arras-cambrai-road
+      family: canadian
+      stations: [Arras, Monchy-le-Preux, Dury (Pas-de-Calais)]
+      passage: "Veterans Affairs Canada, 'Canada's Hundred Days: Arras'; Battle_of_Drocourt-Quéant_Line.wiki, 'Capture' (Craig)"
+      basis: reconstruction
+      why: "The sources give the attack astride the Arras-Cambrai road, Monchy-le-Preux taken on 26 August and the Canadian 4th Division attacking between Dury and the road on 2 September; the course along the road between them is inferred."
+  markers:
+    drocourt:
+      name: Drocourt
+      what: "Northern end of the Drocourt-Quéant line, 1918"
+      basis: sourced
+      why: "050.41."
+    queant:
+      name: Quéant
+      what: "Southern end of the Drocourt-Quéant line, 1918"
+      basis: sourced
+      why: "050.41."
+    monchy-le-preux-1918-08:
+      name: Monchy-le-Preux
+      what: "Taken by the Canadians, 26 August 1918"
+      basis: sourced
+      why: "050.31, Veterans Affairs Canada."
+    dury-1918-09:
+      name: Dury
+      what: "Canadians break the line by it, 2 September 1918"
+      basis: reconstruction
+      why: "Craig in the article puts the Canadian 4th Division between Dury and the Arras-Cambrai road (050.43); that the break was made there is inferred. The card stands here; the marker waits under it."
+  unmarked:
+    Arras: "A station of the route; marked on albert-and-bapaume."
+    the Scarpe: "A river, drawn by the base map; the end of the retreat in the north."
+    the Vesle: "A river, drawn by the base map; the end of the retreat in the south."
+    the Sensée: "A river the text need not name."
+  bare: {}
+
+saint-mihiel:
+  bbox: [5.15, 48.75, 6.35, 49.25]
+  zones: [german-1918-09-16]
+  routes:
+    - id: aef-1st-division-1918-09-vigneulles
+      family: american
+      stations: [Xivray-et-Marvoisin, Vigneulles]
+      passage: "Carter, St. Mihiel (Center of Military History), 'Planning the Attack'; ABMC, 'St. Mihiel', the 1st Division monument"
+      basis: reconstruction
+      why: "Carter gives the 1st Division at the western end of the IV Corps front, by Xivray-et-Marvoisin, and the ABMC its meeting with the 26th at Vigneulles on 13 September; the line between them is inferred."
+    - id: aef-26th-division-1918-09-vigneulles
+      family: american
+      stations: [Mouilly, Vigneulles]
+      passage: "Carter, St. Mihiel (Center of Military History), 'Planning the Attack'; ABMC, 'St. Mihiel', the 1st Division monument"
+      basis: reconstruction
+      why: "Carter gives the V Corps front on the western face from Mouilly and the 26th Division's drive towards Vigneulles; its start near Mouilly and its line are inferred."
+  markers:
+    saint-mihiel:
+      name: Saint-Mihiel
+      what: "Town at the salient's tip on the Meuse, 1918"
+      basis: sourced
+      why: "050.49, ABMC."
+    verdun:
+      name: Verdun
+      what: "French fortress the salient cut off from Nancy"
+      basis: sourced
+      why: "050.49."
+    metz:
+      name: Metz
+      what: "Fortress city Pershing hoped to take, 1918"
+      basis: sourced
+      why: "050.49, 050.55."
+    vigneulles:
+      name: Vigneulles
+      what: "1st and 26th Divisions meet, 13 September 1918"
+      basis: sourced
+      why: "050.54, ABMC."
+  unmarked:
+    Pont-à-Mousson: "The eastern end of the I Corps front; the zone's new edge runs to it."
+    Nancy: "Named only for the communications the salient blocked; outside the frame."
+    Sedan: "Foch's new aim, outside the frame; the Meuse-Argonne page of 060 shows it."
+    Charleville-Mézières: "Foch's new aim, outside the frame."
+    the Meuse: "A river, drawn by the base map."
+    the Moselle: "A river, drawn by the base map."

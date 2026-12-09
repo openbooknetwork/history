@@ -1,0 +1,16 @@
+lnglat: [2.65, 50.0]
+name: "Battle of Albert"
+date: "From 21 August 1918"
+result: "British victory: Albert taken on 22 August, and the German 2nd Army pushed back"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Somme
+default_language: en
+families:
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "British Third Army"
+    color: british
+    commanders: ["Julian Byng"]
+  - name: "German 2nd Army"
+    color: german
+    commanders: ["Georg von der Marwitz"]

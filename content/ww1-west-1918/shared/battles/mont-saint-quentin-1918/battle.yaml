@@ -1,0 +1,20 @@
+lnglat: [2.935, 49.945]
+name: "Battle of Mont Saint-Quentin"
+date: "31 August – 3 September 1918"
+result: "Australian victory: Péronne taken by 2 September (the article) or the night of 3 September (AWM), and the Germans fall back towards the Hindenburg Line"
+source: https://www.awm.gov.au/visit/exhibitions/1918/battles/mtstquentin
+default_language: en
+images: [leist-capture-of-mont-saint-quentin]
+families:
+  australian: { color: "#2a7f62", color_dark: "#5fbf9a" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "Australian Corps"
+    color: australian
+    commanders: ["John Monash"]
+    strength: "The Australian 2nd Division in the first attack"
+    casualties: "AWM and the article: about 3,000"
+  - name: "German LI Corps"
+    color: german
+    commanders: []
+    strength: "Bean: the 5th Bavarian, 1st Reserve and 119th Divisions; AWM: five divisions"

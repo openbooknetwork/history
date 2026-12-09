@@ -1,0 +1,31 @@
+lnglat: [3.24, 49.95]
+name: "Battle of St Quentin Canal"
+date: "29 September – 10 October 1918"
+result: "Allied victory; the main Hindenburg Line is broken on 29 September, and by 5 October its whole depth is passed on a front of about 30 km"
+source: https://en.wikipedia.org/wiki/Battle_of_St_Quentin_Canal
+default_language: en
+families:
+  british: { color: "#a06b1f", color_dark: "#d19b4a" }
+  australian: { color: "#2a7f62", color_dark: "#5fbf9a" }
+  american: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  german: { color: "#5c6370", color_dark: "#a3acb9" }
+sides:
+  - name: "Britain: Fourth Army"
+    color: british
+    commanders: ["Henry Rawlinson", "Walter Braithwaite"]
+    strength: "32 allied divisions over the whole battle, 30 of the British Empire and 2 American (infobox, after Boraston)"
+    casualties: "About 8,802 British, a partial figure (infobox, after Nichols and Scott)"
+  - name: "Australian Corps"
+    color: australian
+    commanders: ["John Monash"]
+    casualties: "About 2,577 (infobox, after the Australian War Memorial)"
+  - name: "American II Corps"
+    color: american
+    commanders: ["George W. Read"]
+    strength: "Two divisions, the 27th and the 30th (Wikipedia)"
+    casualties: "About 13,182 (infobox, after Clodfelter)"
+  - name: "German Empire: 2nd Army"
+    color: german
+    commanders: ["Adolph von Carlowitz"]
+    strength: "39 divisions (infobox); its note names some of those facing the attack, after Bean, in a list it calls incomplete"
+    casualties: "About 36,000 taken prisoner (infobox, after Boraston)"

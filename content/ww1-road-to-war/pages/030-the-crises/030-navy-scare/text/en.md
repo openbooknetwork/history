@@ -1,4 +1,4 @@
-In March 1908 the German parliament in [Berlin](@reichstag-1908) passes a new naval law for Admiral Alfred von Tirpitz. German battleships are now to be replaced after 20 years instead of 25, and the old ones by dreadnoughts, the all-big-gun battleships of the new type. Germany is to lay down four a year from 1908 to 1911. By one count Britain has authorised 12 dreadnoughts by 1908 and Germany 9, though in older battleships Britain leads by 63 to 26.
+In March 1908 the German parliament in [Berlin](@reichstag-1908) passes a new naval law for Admiral Alfred von Tirpitz. German battleships are now to be replaced after 20 years instead of 25, and their replacements are to be dreadnoughts, the new all-big-gun battleships. Germany is to lay down four a year from 1908 to 1911. By one count Britain has authorised 12 dreadnoughts by 1908 and Germany 9, though in older battleships Britain leads by 63 to 26.
 
 @image british-dreadnought-1909
 

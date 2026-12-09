@@ -1,4 +1,4 @@
-A week after Sarajevo, Vienna asks its ally where it stands. Count Alexander Hoyos, of Leopold Berchtold's foreign office, carries two papers from [Vienna](@vienna-july-1914) to [Berlin](@berlin-july-1914): Berchtold's memorandum on the Balkans, and a letter from Emperor Franz Joseph to Wilhelm II that ends by calling for Serbia's end as a power. Hoyos arrives about half past nine on Sunday 5 July and takes both to the ambassador, László Szögyény.
+A week after Sarajevo, Vienna asks its ally where it stands. Count Alexander Hoyos, of the foreign ministry under Leopold Berchtold, carries two papers from [Vienna](@vienna-july-1914) to [Berlin](@berlin-july-1914): Berchtold's memorandum on the Balkans, and a letter from Emperor Franz Joseph to Wilhelm II that closes by calling for Serbia's end as a power. Hoyos arrives at about half past nine on the morning of Sunday 5 July and takes both to the ambassador, László Szögyény.
 
 @image alexander-hoyos
 

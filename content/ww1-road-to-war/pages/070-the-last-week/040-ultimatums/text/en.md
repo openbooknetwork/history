@@ -4,11 +4,9 @@ The second asks France whether it will stay neutral in a war between Russia and 
 
 Since 30 July France has kept its covering troops short of the border, to avoid any incident and to win British support. Its own documents speak of ten kilometres, though in places the line set by the war minister, Adolphe Messimy, runs only four or five kilometres from the frontier.
 
-On 1 August France orders general mobilisation, the order handed over about 3:45 in the afternoon.
+On 1 August France orders general mobilisation, the order handed over about 3:45 in the afternoon. Germany follows at five, a quarter of an hour after France by the same clock. No great power mobilises in full after it.
 
 @image french-mobilisation-1914
-
-Germany follows at five, a quarter of an hour after France by the same clock. It is the last of the great powers to take this step.
 
 @image german-mobilisation-1914
 

@@ -10,4 +10,4 @@ Austria-Hungary's armies will not be ready for about two weeks, yet its foreign 
 
 @image declaration-on-serbia-1914
 
-By 29 July Austro-Hungarian guns across the river are shelling [Belgrade](@belgrade-shelled-1914). The Russian foreign minister, Sergei Sazonov, hears of it by telephone while talking with the Austro-Hungarian ambassador, Friedrich Szapáry. "You only wish to gain time by negotiations," he says, "but you go ahead and bombard an unprotected city!"
+By 29 July Austro-Hungarian guns are shelling [Belgrade](@belgrade-shelled-1914). The Russian foreign minister, Sergei Sazonov, hears of it by telephone while talking with the Austro-Hungarian ambassador, Friedrich Szapáry. "You only wish to gain time by negotiations," he says, "but you go ahead and bombard an unprotected city!"

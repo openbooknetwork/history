@@ -12,3 +12,13 @@
 - The story auditor found the same fault five times, a historian or an official history named in a text's body, two of them put in by reviewers citing the rule on losses in rules.md; `rules_lint` lets the forms pass.
 - The fingerprint tool typed a reader's cut of a repeated word or a spoiling clause as story-fact three times, so the reader could not make the cut as wording.
 - A check of all 62 tasks of the finished build takes nine minutes.
+
+## Left open in the story
+
+- `artois-and-loos` (090): the Loos card page tells Third Artois through to mid-October, and the Loos phase pages then start again at 25 September, so the story goes back in time. The story auditor's proposal: tell Third Artois on its own page, or keep it on the card page only to 25 September and tell its end on `loos-the-reserves` or `the-end-of-1915`. It takes a change of the 090 plan.
+- `mulhouse` runs to 26 August and `sarrebourg-and-morhange` then opens on 14 August: an overlap in time by plan, which the reader passed.
+- `second-ypres-st-julien` (24 April – 6 May) ends on 6 May and `second-ypres-frezenberg` (5–25 May) opens on 5 May: an overlap of two days by plan, which the reader did not fail.
+- `the-flank-closed`: "To the Germans the battle is a German victory" says German twice; the reader's cut was undone because the fingerprint tool typed it as a change of fact.
+- rules.md, "Telling: Losses": the story auditor proposes that a figure's standing be told as "by one count" or as a range, never with its author, and that `rules_lint` learn the forms "the historian X", "official account/history" and "by a <nationality> count".
+- The losses at Liège (claim 010.24) and the German losses of August in Lorraine (010.44) are not told: each rests on one Wikipedia article alone.
+- Every image is a placeholder that waits; `name-forms` and `translation` were not run.

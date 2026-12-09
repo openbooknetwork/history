@@ -1,0 +1,25 @@
+lnglat: [2.917, 50.917]
+name: "Battles of Pilckem Ridge and Langemarck"
+date: "31 July – 18 August 1917"
+result: "Allied gains in the north: Pilckem ridge, Bixschoote and Langemarck taken; the Gheluvelt plateau stays German"
+source: https://en.wikipedia.org/wiki/Battle_of_Pilckem_Ridge
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Fifth and Second Armies"
+    color: british
+    commanders: ["Douglas Haig", "Hubert Gough", "Herbert Plumer"]
+    strength: "31 July: Fifth Army 16 divisions, 10 attacking; Second Army 13, 5 attacking; 3,091 guns (Bean)"
+    casualties: "31 July – 2/3 August: 31,850 (Haig to the Cabinet); Fifth Army 27,001 and Second Army 4,819 (Edmonds). 31 July – 28 August: 68,010, 10,266 of them killed (Edmonds)"
+  - name: "French First Army"
+    color: french
+    commanders: ["François Anthoine"]
+    strength: "31 July: 6 divisions, 2 attacking (Bean); 893 guns and mortars (Greenhalgh, in Wikipedia)"
+    casualties: "About 1,300 on 31 July, 180 of them killed (French official history)"
+  - name: "German 4th Army"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria", "Friedrich Sixt von Armin"]
+    casualties: "21–31 July: about 30,000 (4th Army records); 11–21 August: 24,000, with 5,000 missing and 2,100 prisoners (German official history). Prisoners of 31 July: 5,626 (Gough) or more than 6,000 (Haig's report)"

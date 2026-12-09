@@ -1,0 +1,18 @@
+lnglat: [2.99, 50.857]
+name: "Plumer's Steps"
+date: "20 September – 12 October 1917"
+result: "British success in the first three steps, 20 September, 26 September and 4 October; the attacks of 9 and 12 October fail in the mud"
+source: https://en.wikipedia.org/wiki/Battle_of_Passchendaele
+default_language: en
+families:
+  british: { color: "#c0392b", color_dark: "#ef6b5b" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British"
+    color: british
+    commanders: ["Herbert Plumer", "Hubert Gough"]
+    casualties: "Menin Road: Edmonds 20,255 from 20 to 25 September, Bean probably 20,000 to 25,000; Polygon Wood: Perry 15,375, 1,215 of them killed; Broodseinde: Bean about 6,400 in the three Australian divisions; 9 October: Perry 1,253 in the 2nd Australian Division and about 5,700 in II Anzac Corps; 12 October: Liddle 13,000 Allied, 2,735 of them New Zealanders (so too Edmonds; Bean: nearly 3,000), and Bean some 3,000 in the 3rd Australian Division"
+  - name: "German"
+    color: german
+    commanders: ["Crown Prince Rupprecht of Bavaria", "Friedrich Sixt von Armin"]
+    casualties: "Menin Road: about as many as the British (Bean, Harris), and about 3,500 taken prisoner (Bean); the German official history: 35,000 from 1 to 10 October; Bean: 3,325 in the 195th Division on 9 and 12 October"

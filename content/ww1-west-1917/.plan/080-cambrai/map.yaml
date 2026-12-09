@@ -1,0 +1,31 @@
+# map.yaml of section 080: the cartographer and the map auditor read it. By page id. The three phase pages of
+# cambrai-1917 are drawn from the battle's own plan, battles/cambrai-1917.yaml, and have no entry here.
+cambrai:
+  bbox: [2.95, 50.0, 3.35, 50.24]
+  zones: [german-passchendaele-1917, french-ailette-1917, belgian-passchendaele-1917, britain-1917, neutral-1917]
+  markers:
+    cambrai: { name: Cambrai, what: "the town behind the German line, 20 November 1917", basis: sourced, why: "080.1: the attack is made south-west of Cambrai." }
+    havrincourt: { name: Havrincourt, what: "Third Army's left, by the Canal du Nord, 20 Nov 1917", basis: sourced, why: "080.1 (Fasse): the front of attack runs from the Canal du Nord at Havrincourt." }
+    banteux: { name: Banteux, what: "Third Army's right, on the canal, 20 November 1917", basis: sourced, why: "080.1 (Fasse): the front of attack runs to the Saint-Quentin Canal at Banteux." }
+    flesquieres: { name: Flesquières, what: "German-held village on its ridge, 20 November 1917", basis: sourced, why: "080.11: the village and the rise before it, in the German line, the 51st Division's first objective." }
+    bourlon-wood: { name: Bourlon Wood, what: "wood on the ridge before Cambrai, 20 November 1917", basis: sourced, why: "080.5: Group Arras joins Group Caudry north of Bourlon; 080.46: the British aim toward the wood." }
+    masnieres: { name: Masnières, what: "bridge over the Saint-Quentin Canal, 20 November 1917", basis: sourced, why: "080.47, 080.12: the canal crossing in the German rear." }
+  unmarked:
+    the Canal du Nord: "a canal, a line on the base map; Havrincourt marks the left end of the front on it"
+    the Saint-Quentin Canal: "a canal, a line on the base map; Banteux and Masnières mark it"
+    Marcoing: "taken on the first day: the break-in page marks it"
+    Bapaume: "named only for the Bapaume–Cambrai road"
+the-year-ends:
+  bbox: [2.0, 47.0, 24.2, 55.5]
+  zones: [german-december-1917, french-december-1917, belgian-passchendaele-1917, britain-1917, neutral-1917]
+  markers:
+    venison-trench: { name: Venison Trench, what: "the night attack fails, 2 December 1917", basis: reconstruction, why: "LoCicero (080.50) puts Venison Trench and the Northern and Southern Redoubts on a front of 2,870 yards north and north-west of Passchendaele, 100 to 300 yards beyond the British line; no source gives coordinates. The marker stands about 1 km north of Passchendaele church, on the British front of 10 November (zone german-passchendaele-1917)." }
+    brest-litovsk: { name: Brest-Litovsk, what: "Russia signs an armistice, 15 December 1917", basis: sourced, why: "080.40: the armistice is signed at Brest-Litovsk; the date is Bean's chronology." }
+  unmarked:
+    the Southern Redoubt: "beside Venison Trench, too close to show apart in this frame"
+    the Northern Redoubt: "beside Venison Trench, too close to show apart in this frame"
+    Passchendaele: "the village the attack starts from; Venison Trench stands by it"
+    Lorraine: "a region, where the American 1st Division was; the text names it"
+    Cambrai: "the battle of the section's other pages, named in passing"
+    Fins: "where the American engineers came under fire; named in passing at most"
+    Gouzeaucourt: "where the American engineers came under fire; named in passing at most"

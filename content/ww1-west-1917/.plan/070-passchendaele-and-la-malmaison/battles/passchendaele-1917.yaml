@@ -1,0 +1,154 @@
+id: passchendaele-1917
+name: Second Battle of Passchendaele
+date: "26 October – 10 November 1917"
+sources:
+  - file: .wikipedia/Second_Battle_of_Passchendaele.wiki
+    gives: >-
+      Nicholson through the article: the relief of 18 October, the plan of three steps, the Ravebeek swamp between the
+      3rd and 4th Canadian Divisions, the flanking corps, Gruppe Ypern; 26 October: Wolf Copse and the flank to the
+      63rd (Royal Naval) Division, the Bellevue pillboxes, Decline Copse lost and retaken against the 238th Division;
+      30 October: Crest Farm, Source and Vapour Farms, Furst Farm, Meetcheele, the Naval and 58th Divisions held up
+      in the Lekkerboterbeek; the reliefs of early November and the 11th Division; 6 November: the village, the
+      Green Line by Mosselmarkt and Goudberg past Vine Cottages, the salient at Graf House; 10 November: the
+      crossroads, Venture Farm, the counter-attack into the British 1st Division, the 4th and 44th Reserve Divisions
+    claims: ["070.16", "070.17", "070.18", "070.19", "070.22", "070.23", "070.24", "070.25", "070.26", "070.27",
+      "070.32", "070.34"]
+  - file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069639-document-5519131.txt
+    gives: >-
+      Bean, vol. IV, ch. XXII: the German main line drawn back to the Keiberg, Vienna Cottages and Bellevue; 26
+      October: the 3rd Canadian Division mostly held on the New Zealanders' line until two pillboxes north of the
+      spur are taken, the 4th Canadian beside the 1st Australian at Decline Copse and falling back; the 4th Canadian
+      guarding its own flank on 30 October; the 2nd and 1st Canadian Divisions taking over from the 4th and 3rd; the
+      rainstorm of 10 November; the line short of Westroosebeke
+    claims: ["070.16", "070.18", "070.22", "070.23", "070.24", "070.25", "070.27", "070.32"]
+  - file: .references/etheses.bham.ac.uk-id-eprint-3188-2-LoCicero11PhD1.txt
+    gives: >-
+      LoCicero, ch. 1: the advances of about 500 yards; the Fifth Army's little headway below Westroosebeke, 26 to 30
+      October; 10 November: 500 yards along the ridge without the summit of Hill 52, the Munsters cut off; the
+      Canadian losses to 11 November
+    claims: ["070.18", "070.24", "070.27", "070.34"]
+  - file: .wikipedia/Battle_of_Passchendaele.wiki
+    gives: "the front of April 1915, Vapour and Furst Farms and Meetcheele, the three dry days and the village taken in under three hours"
+    claims: ["070.17", "070.24", "070.26"]
+ground:
+  field: >-
+    The last of the Passchendaele ridge, east of Ypres. Passchendaele village stands on the crest, about
+    [3.021, 50.900] (places of today, reconstruction). Two spurs run south-west from it like fingers: the main
+    ridge with Crest Farm just below the village on the south-west, and the Bellevue spur to the north-west, rising
+    sharply from the valley (070.19). Between them the Ravebeek runs west from below the village; shelling has
+    blocked it into an impassable swamp on the boundary of the 3rd and 4th Canadian Divisions, so every attack of
+    October goes in two prongs (070.19). The Canadians start in the valley between the Gravenstafel ridge, about
+    [2.973, 50.888], and the high ground of Passchendaele (070.16). South of the Ravebeek the Ypres–Roulers railway
+    climbs the ridge past Decline Copse, about [3.028, 50.890], below the Keiberg (070.19, 070.22). North of the
+    Bellevue spur the road runs up through Meetcheele, about [2.999, 50.906], to Mosselmarkt, about [3.011, 50.911],
+    with Goudberg, about [2.997, 50.915], and Source and Vapour Farms on the corps boundary to the west of it
+    (070.24, 070.26); beyond, the flooded Lekkerboterbeek on the Fifth Army's front (070.24). North of the village
+    the Westroosebeke road follows the crest past the crossroads to Hill 52, the highest point of the northern
+    ridge, about [3.017, 50.917], and Westroosebeke, about [3.000, 50.928] (070.27, 070.32). The water:
+    story.tools.ground on 2.93,50.87,3.07,50.94 found no river in Natural Earth, and Overpass did not answer for
+    Ravebeek, Lekkerboterbeek and Stroombeek; battles/passchendaele-1917-ground.geojson holds the Stroombeek and
+    the Lekkerboterbeek from OpenStreetMap, cut from the committed file of 060
+    (plumers-steps-1917-ground.geojson). OpenStreetMap names no Ravebeek: its Stroombeek rises just south-west of
+    the village, about [3.016, 50.897], and runs west between the two spurs, so its upper course is drawn as the
+    Ravebeek, reconstruction from 070.19 and the ground.
+  facing: >-
+    The Canadians face north-east and east, up the two spurs towards the village and then north along the crest
+    towards Westroosebeke; Gruppe Ypern faces south-west and west, down off the ridge (070.16, 070.19, 070.27). The
+    compass facings are read from the places of today.
+  front: >-
+    unknown in the sources. For drawing, reconstruction: the Canadian front of 26 October runs from Wolf Copse and
+    the corps boundary north of the Bellevue spur (070.23) to the Ypres–Roulers railway at Decline Copse (070.19),
+    about 3 km on the map of today; Bean has the November attacks on much narrower fronts (passage of 070.25), and
+    the attack of 10 November gains about 500 yards on a front astride the Westroosebeke road (070.27).
+  basis: sourced
+sides:                         # the British Empire from the north flank to the south; Gruppe Ypern from north to south
+  - name: British Empire
+    family: british
+    units:
+      - { id: brit-1st, type: infantry division, commander: unknown, strength: "unknown; II Corps, Second Army, from 2 November", claim: "070.27" }
+      - { id: rnd-63, type: infantry division, commander: unknown, strength: "unknown; 63rd (Royal Naval) Division, XVIII Corps, Fifth Army", claim: "070.23" }
+      - { id: div-58, type: infantry division, commander: unknown, strength: "unknown; 58th Division, XVIII Corps, Fifth Army", claim: "070.24" }
+      - { id: cdn-3, type: infantry division, commander: unknown, strength: "unknown; 3rd Canadian Division: 8th, 9th and later 7th Brigades in the attack", claim: "070.19" }
+      - { id: cdn-1, type: infantry division, commander: unknown, strength: "unknown; 1st Canadian Division, in the line before 6 November", claim: "070.25" }
+      - { id: cdn-4, type: infantry division, commander: unknown, strength: "unknown; 4th Canadian Division: 10th Brigade on 26 October", claim: "070.19" }
+      - { id: cdn-2, type: infantry division, commander: unknown, strength: "unknown; 2nd Canadian Division, in the line before 6 November", claim: "070.25" }
+      - { id: aus-1, type: infantry division, commander: unknown, strength: "unknown; 1st Australian Division, I Anzac Corps", claim: "070.23" }
+      - { id: canadian-corps, type: headquarters, commander: Arthur Currie, strength: "four divisions", claim: "070.16" }
+  - name: German Empire
+    family: german
+    units:
+      - { id: gruppe-ypern, type: headquarters, commander: Alfred zu Dohna-Schlobitten, strength: "unknown; its divisions changed through the battle", claim: "070.22" }
+      - { id: bellevue-line, type: infantry, commander: unknown, strength: "unknown; the main line at Bellevue, behind a lightly held forward zone", claim: "070.22" }
+      - { id: div-39, type: infantry division, commander: unknown, strength: "unknown; between the Roulers railway and the Mosselmarkt road to 3 November", claim: "070.25" }
+      - { id: div-11, type: infantry division, commander: unknown, strength: "unknown; in place of the 39th from 3 November", claim: "070.25" }
+      - { id: div-4-44r, type: infantry, commander: unknown, strength: "unknown; regiments of the 4th and 44th Reserve Divisions, in place of the 11th from 9 November", claim: "070.27" }
+      - { id: div-238, type: infantry division, commander: unknown, strength: unknown, claim: "070.23" }
+phases:
+  - page: passchendaele-bellevue-and-crest-farm
+    title: "Passchendaele: Bellevue and Crest Farm"
+    opens: >-
+      26 October, 5.40 a.m., in rain. The Canadian Corps, in the line since 18 October in the valley between the
+      Gravenstafel ridge and the high ground of Passchendaele (070.16), attacks in two prongs either side of the
+      Ravebeek swamp (070.19). North of it the 3rd Canadian Division faces the Bellevue spur, on about the line the
+      New Zealanders reached on 12 October (070.23), with the 8th Brigade on its left towards Wolf Copse and the
+      9th facing the Bellevue pillboxes (070.23). South of it the 4th Canadian Division stands in advanced posts in no
+      man's land facing Decline Copse on the railway (070.19). On the Canadians' left is the 63rd (Royal Naval)
+      Division of the Fifth Army, with the 58th north of it (070.23, 070.24); on their right, across the railway, the
+      1st Australian Division (070.23). Gruppe Ypern holds its main line on the Keiberg, at Vienna Cottages and at
+      Bellevue behind a lightly held forward zone (070.22). The 39th Division is drawn in the centre, between the
+      railway and the Mosselmarkt road, reconstruction: 070.25 places it there when it is relieved on 3 November.
+      The 238th Division is drawn behind the line by Decline Copse, reconstruction from its counter-attack on the
+      copse (070.23).
+    moves:
+      - { unit: cdn-3, does: "on the left, the 8th Brigade takes Wolf Copse and its objective, then drops a flank 300 yards back to the 63rd (Royal Naval) Division", basis: sourced, claim: "070.23" }
+      - { unit: cdn-3, does: "in the centre, the 9th Brigade climbs the Bellevue spur: Nicholson has it take the pillboxes within an hour and its right fall back by 9 a.m.; Bean has it held on the New Zealanders' line until two pillboxes north of the spur fall and the defences are rolled up from there. Both end with the spur in Canadian hands", basis: sourced, claim: "070.23" }
+      - { unit: cdn-4, does: "south of the Ravebeek, the 10th Brigade takes its objectives and reaches Decline Copse on the railway", basis: sourced, claim: "070.23" }
+      - { unit: aus-1, does: "takes its objectives beside the Canadians at Decline Copse", basis: sourced, claim: "070.23" }
+      - { unit: cdn-4, does: "falls back from Decline Copse through the day (dashed), then retakes it on the night of 27 October", basis: sourced, claim: "070.23" }
+      - { unit: div-238, does: "attacks Decline Copse the night after and is thrown out again", basis: sourced, claim: "070.23" }
+      - { unit: cdn-4, does: "30 October, 5.50 a.m.: takes Crest Farm below the village on the south; patrols go into Passchendaele and find the Germans leaving it", basis: sourced, claim: "070.24" }
+      - { unit: div-39, does: "is seen leaving Passchendaele on 30 October, but the village stays German until 6 November", basis: reconstruction, why: "070.24 has the patrols find the Germans leaving the village and names no division; the 39th is drawn there because 070.25 places it between the railway and the Mosselmarkt road until 3 November" }
+      - { unit: cdn-3, does: "30 October: takes Source Farm and Vapour Farm on the corps boundary, Furst Farm west of Meetcheele and the Meetcheele crossroads, and stops short of its objective", basis: sourced, claim: "070.24" }
+      - { unit: rnd-63, does: "30 October: caught at its jumping-off line, makes only slight progress in the mud of the Lekkerboterbeek, leaving the Canadian flank open", basis: sourced, claim: "070.24" }
+      - { unit: div-58, does: "30 October: makes only slight progress in the mud beside the Naval Division", basis: sourced, claim: "070.24" }
+    decides: >-
+      The Canadians stand on the Blue Line, a few hundred yards on (500 to 600 yards in the sources): on the Bellevue
+      spur, at Crest Farm under the village, at Meetcheele, and at Source and Vapour Farms with their left flank in
+      the air (070.23, 070.24). The village is still German. The two days cost the Canadian Corps 2,481 casualties
+      to 28 October and 2,321 on 30 October (070.23, 070.24).
+  - page: passchendaele-the-village-and-the-ridge
+    title: "Passchendaele: the Village and the Ridge"
+    opens: >-
+      6 November, after three dry days. The 1st Canadian Division has taken over the north from the 3rd, and the 2nd
+      Canadian the south from the 4th, before 6 November (070.25). They stand on the Blue Line of 30 October, from Crest
+      Farm by Meetcheele to Vapour Farm (070.24), with a German salient at Graf House on the Ravebeek between them
+      (070.26). II Corps of the Second Army has relieved XVIII Corps on their left on 2 November (070.25); the British
+      1st Division is drawn there, reconstruction from its place beside the Canadians on 10 November (070.27). The
+      German 11th Division has relieved the 39th between the Roulers railway and the Mosselmarkt road on 3 November
+      (070.25), and holds the village.
+    moves:
+      - { unit: cdn-2, does: "takes Passchendaele village in under three hours, against pillboxes at its north end", basis: sourced, claim: "070.26" }
+      - { unit: cdn-1, does: "on the left, advances past Vine Cottages to the Green Line by Mosselmarkt and Goudberg by 8 a.m.", basis: sourced, claim: "070.26" }
+      - { unit: div-11, does: "loses the village, Mosselmarkt and Goudberg and falls back north along the ridge (dashed)", basis: sourced, claim: "070.26" }
+      - { unit: div-4-44r, does: "regiments of the 4th and 44th Reserve Divisions take over from the 11th Division on 9 November", basis: sourced, claim: "070.27" }
+      - { unit: cdn-1, does: "10 November, in a rainstorm: the 2nd Brigade attacks from the Green Line astride the Westroosebeke road, takes the crossroads and Venture Farm and gains about 500 yards, short of the summit of Hill 52", basis: sourced, claim: "070.27" }
+      - { unit: brit-1st, does: "10 November: attacks beside the Canadians; a German counter-attack gets into the gap between the South Wales Borderers and the Munster Fusiliers, the Munsters are cut off and the Borderers driven back (dashed)", basis: sourced, claim: "070.27" }
+      - { unit: div-4-44r, does: "counter-attacks into the gap in the British 1st Division", basis: reconstruction, why: "070.27 tells the counter-attack and the regiments brought in on 9 November, but not which German unit made it; the arrow is given to the fresh regiments" }
+      - { unit: cdn-1, does: "the 2nd Brigade fills the gap and throws back a flank along the corps boundary; the line holds", basis: sourced, claim: "070.27" }
+    decides: >-
+      The Canadians hold Passchendaele and the ridge north of it to the crossroads on the Westroosebeke road (070.26,
+      070.27). Hill 52 and Westroosebeke stay German, and the line stops short of Westroosebeke (070.27, 070.32).
+card:
+  site: Passchendaele and the ridge north of it, east of Ypres
+  sides:
+    - name: Canadian Corps
+      family: british
+      commanders: [Arthur Currie]
+      strength: "Four Canadian divisions, the 3rd and 4th in October and the 1st and 2nd in November, with the Fifth Army and I Anzac Corps on the flanks"
+      casualties: "Nicholson and Edmonds: 15,654, 26 October – 10 November; LoCicero: 12,924, 26 October – 11 November"
+    - name: Gruppe Ypern
+      family: german
+      commanders: [Alfred zu Dohna-Schlobitten]
+      strength: "Divisions that changed through the battle, among them the 238th, 39th, 11th, 4th and 44th Reserve"
+      casualties: "German official history: 20,500, 21–31 October, and 9,500, 1–10 November"
+  outcome: "Canadian victory: Passchendaele and the ridge north of it to the crossroads on the Westroosebeke road taken; Hill 52 and Westroosebeke stay German"

@@ -1,0 +1,575 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+# How to read the zones: every page draws one zone of each of german, french, belgian, british and neutral, the
+# stage its date gives. The german zone of each stage is the whole of the land the Germans held: the German Empire,
+# Luxembourg and the occupied land of Belgium and France. The french and belgian zones are the land of each country
+# the Germans did not hold, and change only where the front moves in that country. See notes.
+extent: [-2.6, 45.8, 24.2, 56.0]
+land: ["France", "Belgium", "Luxembourg", "Germany", "Netherlands", "United Kingdom", "Switzerland", "Poland",
+  "Russia", "Lithuania", "Denmark", "Czechia"]
+countries: ["France", "Belgium", "Luxembourg", "Germany", "Netherlands", "United Kingdom", "Switzerland",
+  "Liechtenstein", "Austria", "Italy", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Romania",
+  "Poland", "Denmark", "Sweden", "Lithuania", "Latvia", "Russia", "Belarus", "Ukraine"]
+max_zoom: 16
+smoothing: 4
+families:
+  - id: german
+    state: "The German Empire and the land its armies held in Belgium, Luxembourg and France in 1917, with the armies of Bavaria, Saxony and Württemberg."
+    priority: 0
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["germany", "germans", "bavarian", "saxon", "wurttemberg"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: french
+    state: "France, the land of France the Germans did not hold, and the French armies, with their colonial and Moroccan troops."
+    priority: 1
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["france", "moroccan"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: british
+    state: "Britain and the British Expeditionary Force, with the Canadian, Australian and New Zealand divisions that served in it."
+    priority: 1
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["britain", "canadian", "australian", "new-zealand", "anzac"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: belgian
+    state: "Belgium, the corner of Belgium behind the Yser and round Ypres that the Germans did not hold, and the Belgian army."
+    priority: 1
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["belgium"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: neutral
+    state: "The neutral states beside the front, the Netherlands and Switzerland, drawn as one zone."
+    priority: 2
+    color: "#a39171"
+    color_dark: "#cbbb93"
+    pattern: dots
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: american
+    state: "The American Expeditionary Forces in France, on markers and routes only."
+    priority: 3
+    color: "#6b8e23"
+    color_dark: "#a5c75a"
+    pattern: hatch
+    aliases: ["united-states", "americans"]
+    sections: ["040", "070", "080"]
+  - id: russian
+    state: "The Russian 1st Brigade in the French Fifth Army on the Aisne, on routes and battle plans only."
+    priority: 3
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    pattern: cross
+    aliases: ["russia"]
+    sections: ["020"]
+zones:
+  # ---- The fixed zones of the whole story.
+  - id: britain-1917
+    family: british
+    land: "Great Britain, as far as the box reaches: the south-east of England across the Channel."
+    years: "1917"
+    basis: "By states: the island of Great Britain, no line to draw; no claim is about the island itself."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: neutral-1917
+    family: neutral
+    land: "The Netherlands and Switzerland, in their borders of today, which are those of 1917 near enough for the scale."
+    years: "1917"
+    basis: "By states: their frontiers. No claim names the Netherlands; Switzerland is named in 040.39."
+    claims: ["040.39"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+
+  # ---- 010: the winter line, the Ancre and the retreat.
+  - id: german-feb-1917
+    family: german
+    land: "The German Empire in its borders of 1914, with Alsace-Lorraine but without the corner of Upper Alsace round Thann and Masevaux that France held; Luxembourg; Belgium east of the Yser and round the Ypres salient; and the north and east of France behind the front of winter 1916-17: from the Yser past Ypres (held by the Allies), Armentières and Lens (German), along Vimy Ridge (German), east of Arras, past Serre, Le Transloy and Péronne (German), Roye and Lassigny to the Noyon salient, across the Oise, north of Soissons to the heights over the Aisne, round the French bridgehead from Fort Condé to Berry-au-Bac, Brimont (German), east of Reims over the Moronvilliers hills, through Champagne and the Argonne, north of Verdun with Mort-Homme and Hill 304 German, round the Saint-Mihiel salient, and along the Lorraine border and the Vosges to the Swiss frontier."
+    years: "January to 21 February 1917"
+    basis: "By places, with no line: the claims give the Siegfried position behind this front (010.8), the villages first given up on the Ancre (010.17), the depth of the retreat (010.23) and Nesle 9.5 miles behind the old line (010.28), the French bridgehead on the Aisne (020.27), Vimy Ridge (020.16), the Nieuport bridgehead (040.42), the Messines ridge (040.11), Mort-Homme and Hill 304 (050.25). The rest of the trace follows the front of winter 1916-17 as the standard maps draw it; no claim gives the whole line."
+    claims: ["010.8", "010.17", "010.23", "010.28", "020.16", "020.27", "040.11", "040.42", "050.25"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-plans-for-1917"] }
+  - id: german-ancre-1917
+    family: german
+    land: "As german-feb-1917, but on the Ancre the front stands back on the R.I line from Essarts to Le Transloy: Serre, Miraumont and Warlencourt are given up."
+    years: "22 February to 15 March 1917"
+    basis: "By places: the R.I line from Essarts to Le Transloy and the villages given up (010.16, 010.17). The withdrawal of 11 March from Loupart Wood (010.18) falls after the page's dates and is not drawn."
+    claims: ["010.16", "010.17"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["alberich-and-the-ancre"] }
+  - id: german-march-1917
+    family: german
+    land: "As german-ancre-1917, but between Arras and the Aisne the front stands on the Siegfried position, from Neuville-Vitasse near Arras past Quéant, west of Cambrai, round Saint-Quentin and La Fère to Laffaux and the Aisne east of Soissons, with the outpost villages in front of it still German: Croisilles, Ecoust, Noreuil, Épehy, Savy and the positions west of Saint-Quentin. Bapaume, Péronne, Nesle, Ham, Noyon and Lassigny are behind the Allied line, and the Germans have left the heights at Crouy north of Soissons."
+    years: "20 March to late March 1917"
+    basis: "By places, with no line for most of it: the Siegfried position from Neuville-Vitasse through Saint-Quentin and Laon to the Aisne east of Soissons (010.8), Bapaume, Péronne, Lassigny and Nesle entered (010.28), Crouy found empty (010.29), the outpost villages held into April (010.21, 010.31, 010.33). The edge between the outposts is inferred."
+    claims: ["010.8", "010.21", "010.28", "010.29", "010.31", "010.33"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-retreat-to-the-siegfried-position"] }
+  - id: german-siegfried-1917
+    family: german
+    land: "As german-march-1917, but the Allies have closed up to the Siegfried position: Croisilles, Ecoust, Noreuil, Épehy and Savy are taken, and the French have the German positions west of the line near Saint-Quentin."
+    years: "early April to 8 April 1917"
+    basis: "By places: the outpost villages taken by 2 April and early April (010.31), the French attack of 1 to 4 April near Saint-Quentin (010.33). The line runs just in front of the Siegfried position of 010.8."
+    claims: ["010.8", "010.31", "010.33"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "010": ["on-the-eve-of-arras"], "020": ["arras"] }
+  - id: french-feb-1917
+    family: french
+    land: "France west and south of the front of german-feb-1917, with the corner of Upper Alsace round Thann and Masevaux."
+    years: "January to 21 February 1917"
+    basis: "The land of France outside german-feb-1917; its edge is that zone's edge."
+    claims: ["010.8", "020.27"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-plans-for-1917"] }
+  - id: french-ancre-1917
+    family: french
+    land: "France outside german-ancre-1917: french-feb-1917 with the ground given up on the Ancre."
+    years: "22 February to 15 March 1917"
+    basis: "The land of France outside german-ancre-1917."
+    claims: ["010.16", "010.17"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["alberich-and-the-ancre"] }
+  - id: french-march-1917
+    family: french
+    land: "France outside german-march-1917: the ground of the retreat between the old front and the outposts of the Siegfried position is French land again."
+    years: "20 March to late March 1917"
+    basis: "The land of France outside german-march-1917."
+    claims: ["010.28", "010.29"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["the-retreat-to-the-siegfried-position"] }
+  - id: french-siegfried-1917
+    family: french
+    land: "France outside german-siegfried-1917, up to the Siegfried position."
+    years: "early April to 8 April 1917"
+    basis: "The land of France outside german-siegfried-1917."
+    claims: ["010.31", "010.33"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "010": ["on-the-eve-of-arras"], "020": ["arras"] }
+  - id: belgian-1917
+    family: belgian
+    land: "The corner of Belgium the Germans did not hold: west of the Yser from the Nieuport bridgehead past Dixmude (German) to Steenstraat, and the Ypres salient with Ypres, east to the foot of the ridges and south to the French border at Ploegsteert, the Messines ridge German."
+    years: "January to 6 June 1917"
+    basis: "By places, with no line for most of it: the Nieuport bridgehead to the outskirts of Lombartzyde (040.42), the Messines ridge from St Yves to Mount Sorrel in German hands (040.11). The rest follows the front of winter 1916-17 as the standard maps draw it."
+    claims: ["040.11", "040.42"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040"]
+    pages: { "040": ["haigs-flanders-plan"] }
+
+  # ---- 020: Arras and the Chemin des Dames.
+  - id: german-vimy-1917
+    family: german
+    land: "As german-siegfried-1917, but east of Arras the front stands where the advance of 9 April stopped: most of Vimy Ridge in Canadian hands without its northern knoll, and the Third Army some kilometres forward astride the Scarpe."
+    years: "evening of 9 April 1917"
+    basis: "By places and depth: most of Vimy Ridge (020.16, which has the rest fall on 10 and 12 April), the advance along the Scarpe up to several kilometres (020.14, 020.15). No claim gives the line of the evening; the edge is inferred from the depth."
+    claims: ["020.14", "020.15", "020.16"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["arras-vimy-and-the-scarpe"] }
+  - id: german-arras-1917
+    family: german
+    land: "As german-vimy-1917, but all of Vimy Ridge, Thélus and the Pimple are taken, and on the Scarpe the front runs past Monchy-le-Preux, Héninel and Wancourt to the Hindenburg Line south of the Cojeul; Bullecourt stays German."
+    years: "14 April to 22 April 1917"
+    basis: "By places: Thélus, Hill 145 and the Pimple (020.16, 020.17), Héninel, Wancourt and 2,000 yards of the Hindenburg Line south of the Cojeul (020.25), the break-in about 6 km deep (020.15), Bullecourt held (020.23). Monchy-le-Preux is a marker of the section; the edge between the villages is inferred."
+    claims: ["020.15", "020.16", "020.17", "020.25"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["arras-monchy-and-bullecourt", "the-chemin-des-dames"] }
+  - id: german-aisne-1917
+    family: german
+    land: "As german-arras-1917, but on the Aisne the French hold the first German line along the slope of the Chemin des Dames, from Laffaux past Braye and Vauclerc to Craonne, with a deeper bite north of Berry-au-Bac between the Aisne and the Miette, and Courcy north of Reims."
+    years: "evening of 16 April 1917"
+    basis: "By places and depth: the foremost German line taken (020.32), the right of the Fifth Army 1.5 to 2.5 miles north of Berry, Courcy and the second position between the Aisne and the Miette (020.32, 020.33), the Sixth Army's half mile and few hundred yards (020.34). The edge is inferred from those depths."
+    claims: ["020.32", "020.33", "020.34"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["chemin-des-dames-16-april"] }
+  - id: german-april-1917
+    family: german
+    land: "As german-aisne-1917, but the Germans have left Braye, Condé and Laffaux for the Siegfried position from Laffaux Mill to Courtecon, and east of Reims the French hold Mont Cornillet, Mont Blond and Mont sans Nom on the Moronvilliers hills."
+    years: "20 April to 3 May 1917"
+    basis: "By places: the withdrawal of 17 April to the line Laffaux Mill to Courtecon, about 4 miles (020.38), the hills taken on 17 April (020.40)."
+    claims: ["020.38", "020.40"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["chemin-des-dames-the-hills"] }
+  - id: german-may-1917
+    family: german
+    land: "As german-april-1917, but at Arras the front runs east of Arleux and Gavrelle and through Guémappe, Roeux left German, with the Hindenburg Line held between Bullecourt and Riencourt and Bullecourt village British; on the Aisne the French hold Craonne, the edge of the Californie plateau, Vauclair, Laffaux Mill and Moisy Farm, and the Germans keep the middle of the ridge round Fort de la Malmaison and the Ailette valley."
+    years: "17 May to 6 June 1917"
+    basis: "By places: Gavrelle and Guémappe (020.45), Arleux (020.47, 020.48), the foothold between Bullecourt and Riencourt and the village taken (020.50, 020.51), Craonne, the Californie plateau, Vauclair and Laffaux Mill (020.54). Fresnoy, taken on 3 May (020.49), is left German: no claim says how long it was held. The edge between the villages is inferred."
+    claims: ["020.45", "020.47", "020.48", "020.49", "020.50", "020.51", "020.54"]
+    reconstruction: "true"
+    sections: ["020", "030", "040"]
+    pages: { "020": ["arras-goes-on", "nivelle-falls"], "040": ["haigs-flanders-plan"] }
+  - id: french-vimy-1917
+    family: french
+    land: "France outside german-vimy-1917."
+    years: "evening of 9 April 1917"
+    basis: "The land of France outside german-vimy-1917."
+    claims: ["020.14", "020.16"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["arras-vimy-and-the-scarpe"] }
+  - id: french-arras-1917
+    family: french
+    land: "France outside german-arras-1917."
+    years: "14 April to 22 April 1917"
+    basis: "The land of France outside german-arras-1917."
+    claims: ["020.16", "020.25"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["arras-monchy-and-bullecourt", "the-chemin-des-dames"] }
+  - id: french-aisne-1917
+    family: french
+    land: "France outside german-aisne-1917."
+    years: "evening of 16 April 1917"
+    basis: "The land of France outside german-aisne-1917."
+    claims: ["020.32", "020.33"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["chemin-des-dames-16-april"] }
+  - id: french-april-1917
+    family: french
+    land: "France outside german-april-1917."
+    years: "20 April to 3 May 1917"
+    basis: "The land of France outside german-april-1917."
+    claims: ["020.38", "020.40"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["chemin-des-dames-the-hills"] }
+  - id: french-may-1917
+    family: french
+    land: "France outside german-may-1917. Unchanged through the mutinies, Messines and Nieuport, which are in Belgium, and the first attacks at Ypres."
+    years: "17 May to 14 August 1917"
+    basis: "The land of France outside german-may-1917; rules.md: the mutinies move no front."
+    claims: ["020.54", "020.51"]
+    reconstruction: "true"
+    sections: ["020", "030", "040", "050"]
+    pages: { "020": ["arras-goes-on", "nivelle-falls"], "050": ["pilckem-ridge", "pilckem-langemarck-the-ridge"] }
+
+  # ---- 040: Messines and Nieuport.
+  - id: german-messines-ridge-1917
+    family: german
+    land: "As german-may-1917, but the crest of the Messines ridge from Mount Sorrel to St Yves, with Messines and Wytschaete, is British, and posts stand on the eastern slope."
+    years: "morning of 7 June 1917"
+    basis: "By places: the front of attack from St Yves to Mount Sorrel (040.11), Messines and Wytschaete and the crest taken (040.19, 040.22). The edge on the slope is inferred."
+    claims: ["040.11", "040.19", "040.22"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["messines-the-mines"] }
+  - id: german-messines-1917
+    family: german
+    land: "As german-messines-ridge-1917, but the British hold the Oosttaverne line on the far slope and the Blauwepoortbeek salient, and the Germans stand on the line Klein Zillebeke, Houthem, Bas Warneton, Deulemont."
+    years: "14 June to 9 July 1917"
+    basis: "By places: the Oosttaverne line (040.25, 040.27), the German line of 10/11 June from Klein Zillebeke to Deulemont (040.28), the whole salient in British hands by 14 June (040.29)."
+    claims: ["040.25", "040.27", "040.28", "040.29"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["messines-the-far-slope", "the-americans-arrive"] }
+  - id: german-nieuport-1917
+    family: german
+    land: "As german-messines-1917, but at Nieuport the Germans have taken the bridgehead in the dunes beyond the Yser between Lombartzyde and the sea; the meadows towards Lombartzyde stay Allied."
+    years: "10 July to 30 July 1917"
+    basis: "By places: the bridgehead and where the attack fell (040.42, 040.43)."
+    claims: ["040.42", "040.43"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["nieuport", "before-ypres"], "050": ["pilckem-ridge"] }
+  - id: belgian-messines-ridge-1917
+    family: belgian
+    land: "Belgium outside german-messines-ridge-1917: belgian-1917 with the crest of the Messines ridge."
+    years: "morning of 7 June 1917"
+    basis: "The land of Belgium outside german-messines-ridge-1917."
+    claims: ["040.19", "040.22"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["messines-the-mines"] }
+  - id: belgian-messines-1917
+    family: belgian
+    land: "Belgium outside german-messines-1917."
+    years: "14 June to 9 July 1917"
+    basis: "The land of Belgium outside german-messines-1917."
+    claims: ["040.28", "040.29"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["messines-the-far-slope", "the-americans-arrive"] }
+  - id: belgian-nieuport-1917
+    family: belgian
+    land: "Belgium outside german-nieuport-1917: the dunes beyond the Yser lost."
+    years: "10 July to 30 July 1917"
+    basis: "The land of Belgium outside german-nieuport-1917."
+    claims: ["040.43"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["nieuport", "before-ypres"], "050": ["pilckem-ridge"] }
+
+  # ---- 050: Pilckem Ridge, Langemarck, Hill 70 and Verdun.
+  - id: german-pilckem-1917
+    family: german
+    land: "As german-nieuport-1917, but east of Ypres the front stands on the Steenbeek: Bixschoote and Pilckem ridge taken, St Julien German again since the counter-attack of 31 July, Westhoek reached on the plateau's edge, and in the south La Basse Ville, Hollebeke and Klein Zillebeke British; the far bank of the Steenbeek and the Gheluvelt plateau stay German."
+    years: "2 August to 15 August 1917"
+    basis: "By places: Bixschoote, Pilckem ridge and the Steenbeek (050.9), St Julien retaken by the Germans on 31 July, and the Steenbeek (050.10), Westhoek and the plateau held (050.11, 050.38), La Basse Ville, Hollebeke and Klein Zillebeke (050.12)."
+    claims: ["050.9", "050.10", "050.11", "050.12", "050.38"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["pilckem-langemarck-the-ridge"] }
+  - id: german-langemarck-1917
+    family: german
+    land: "As german-pilckem-1917, but in the north Langemarck, St Julien and the Wilhelmstellung north of the Ypres-Staden railway are British and the French stand on the south bank of the Broombeek past Drie Grachten; the plateau is still German; and at Lens Hill 70 is Canadian, Lens itself German."
+    years: "16 August to 19 August 1917"
+    basis: "By places: Langemarck, the Wilhelmstellung and the Broombeek (050.17, 050.40), St Julien (050.18), Hill 70 on the north side of Lens (050.27, 050.31)."
+    claims: ["050.17", "050.18", "050.27", "050.31", "050.40"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["pilckem-langemarck-langemarck"] }
+  - id: german-verdun-1917
+    family: german
+    land: "As german-langemarck-1917, but at Verdun the French hold Mort-Homme and Hill 304 on the left bank of the Meuse and Bois Talou, Champneuville, Côte 344 and Samogneux on the right bank, to the outskirts of Beaumont."
+    years: "26 August to 19 September 1917"
+    basis: "By places: the ground taken from 20 to 26 August (050.25), the front of about 18 km (050.42)."
+    claims: ["050.25", "050.42"]
+    reconstruction: "true"
+    sections: ["050", "060"]
+    pages: { "050": ["verdun-and-hill-70"], "060": ["plumers-steps"] }
+  - id: french-hill-70-1917
+    family: french
+    land: "France outside german-langemarck-1917: french-may-1917 with Hill 70."
+    years: "16 August to 19 August 1917"
+    basis: "The land of France outside german-langemarck-1917."
+    claims: ["050.27"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["pilckem-langemarck-langemarck"] }
+  - id: french-verdun-1917
+    family: french
+    land: "France outside german-verdun-1917. Unchanged through Plumer's steps, which are in Belgium."
+    years: "26 August to 16 October 1917"
+    basis: "The land of France outside german-verdun-1917."
+    claims: ["050.25"]
+    reconstruction: "true"
+    sections: ["050", "060"]
+    pages: { "050": ["verdun-and-hill-70"] }
+  - id: belgian-pilckem-1917
+    family: belgian
+    land: "Belgium outside german-pilckem-1917."
+    years: "2 August to 15 August 1917"
+    basis: "The land of Belgium outside german-pilckem-1917."
+    claims: ["050.9", "050.10", "050.12"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["pilckem-langemarck-the-ridge"] }
+  - id: belgian-langemarck-1917
+    family: belgian
+    land: "Belgium outside german-langemarck-1917."
+    years: "16 August to 19 September 1917"
+    basis: "The land of Belgium outside german-langemarck-1917; the attacks of late August gained almost nothing (050.35)."
+    claims: ["050.17", "050.35"]
+    reconstruction: "true"
+    sections: ["050", "060"]
+    pages: { "050": ["pilckem-langemarck-langemarck", "verdun-and-hill-70"], "060": ["plumers-steps"] }
+
+  # ---- 060: Plumer's steps.
+  - id: german-menin-road-1917
+    family: german
+    land: "As german-verdun-1917, but the British hold the near edge of the Gheluvelt plateau astride the Menin Road, to the west edge of Polygon Wood and the Anzac spur, without part of Tower Hamlets spur."
+    years: "20 September to 25 September 1917"
+    basis: "By places: the near edge of the plateau and Tower Hamlets (060.7), Polygon Wood's west edge and Garter Point (060.8), steps of no more than about 1,500 yards (060.4)."
+    claims: ["060.4", "060.7", "060.8"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["plumers-steps-menin-road"] }
+  - id: german-polygon-wood-1917
+    family: german
+    land: "As german-menin-road-1917, but Polygon Wood, the Butte and part of the Flandern I line are taken, and the front reaches the edge of Zonnebeke on the Tokio spur."
+    years: "26 September to 3 October 1917"
+    basis: "By places: the wood, the Butte, Flandern I and Zonnebeke (060.13)."
+    claims: ["060.13"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["plumers-steps-polygon-wood"] }
+  - id: german-broodseinde-1917
+    family: german
+    land: "As german-polygon-wood-1917, but the whole Gheluvelt plateau and the Broodseinde ridge are British; Passchendaele and the Bellevue spur stay German."
+    years: "4 October to 8 October 1917"
+    basis: "By places: the plateau completed and the Broodseinde ridge taken (060.17)."
+    claims: ["060.17"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["plumers-steps-broodseinde"] }
+  - id: german-poelcappelle-1917
+    family: german
+    land: "As german-broodseinde-1917, but on the northern flank the British left and the French have gained ground towards Houthulst Forest; before Passchendaele and at Bellevue the front is where it stood on 4 October."
+    years: "9 October to 25 October 1917"
+    basis: "By places: the gains towards Houthulst Forest (060.27), the main attacks thrown back to their start on 9 and 12 October (060.25, 060.29)."
+    claims: ["060.25", "060.27", "060.29"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["plumers-steps-the-mud"] }
+  - id: belgian-menin-road-1917
+    family: belgian
+    land: "Belgium outside german-menin-road-1917."
+    years: "20 September to 25 September 1917"
+    basis: "The land of Belgium outside german-menin-road-1917."
+    claims: ["060.7", "060.8"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["plumers-steps-menin-road"] }
+  - id: belgian-polygon-wood-1917
+    family: belgian
+    land: "Belgium outside german-polygon-wood-1917."
+    years: "26 September to 3 October 1917"
+    basis: "The land of Belgium outside german-polygon-wood-1917."
+    claims: ["060.13"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["plumers-steps-polygon-wood"] }
+  - id: belgian-broodseinde-1917
+    family: belgian
+    land: "Belgium outside german-broodseinde-1917."
+    years: "4 October to 8 October 1917"
+    basis: "The land of Belgium outside german-broodseinde-1917."
+    claims: ["060.17"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["plumers-steps-broodseinde"] }
+  - id: belgian-poelcappelle-1917
+    family: belgian
+    land: "Belgium outside german-poelcappelle-1917."
+    years: "9 October to 25 October 1917"
+    basis: "The land of Belgium outside german-poelcappelle-1917."
+    claims: ["060.27"]
+    reconstruction: "true"
+    sections: ["060", "070"]
+    pages: { "060": ["plumers-steps-the-mud"], "070": ["la-malmaison-and-the-americans", "the-canadians-at-passchendaele"] }
+
+  # ---- 070: La Malmaison and Passchendaele.
+  - id: german-ailette-1917
+    family: german
+    land: "As german-poelcappelle-1917, but on the Aisne the Germans have lost Fort de la Malmaison, Allemant, Vaudesson, Chavignon and Pinon, and since the night of 1/2 November have left the whole Chemin des Dames for the north bank of the Ailette."
+    years: "2 November 1917 (the Aisne); 12 to 25 October 1917 (Ypres)"
+    basis: "By places and a river: the fort and villages taken (070.7, 070.8), the withdrawal to the north bank of the Ailette (070.10). The Ailette is the edge."
+    claims: ["070.7", "070.8", "070.10"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["la-malmaison-and-the-americans", "the-canadians-at-passchendaele"] }
+  - id: german-passchendaele-oct-1917
+    family: german
+    land: "As german-ailette-1917, but before Passchendaele the Canadians hold the Bellevue spur, Wolf Copse, Decline Copse by the Roulers railway, Crest Farm, and in the north Source, Vapour and Furst Farms and the Meetcheele crossroads; the village is still German."
+    years: "30 October to 5 November 1917"
+    basis: "By places: Bellevue, Wolf Copse and Decline Copse (070.23, where the sources differ on the hours of Bellevue, not on its end), Crest Farm, Source and Vapour Farms, Meetcheele, about 500 to 600 yards (070.24)."
+    claims: ["070.23", "070.24"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["passchendaele-bellevue-and-crest-farm"] }
+  - id: german-passchendaele-1917
+    family: german
+    land: "As german-passchendaele-oct-1917, but Passchendaele, Mosselmarkt, Goudberg and the crossroads on the Westrozebeke road are taken; Hill 52 and Westrozebeke stay German."
+    years: "10 November to 19 November 1917"
+    basis: "By places: the village, Mosselmarkt and Goudberg (070.26), the crossroads and Venture Farm without Hill 52 (070.27), the line short of Westrozebeke (070.32)."
+    claims: ["070.26", "070.27", "070.32"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["passchendaele-the-village-and-the-ridge", "the-end-of-third-ypres"], "080": ["cambrai"] }
+  - id: french-ailette-1917
+    family: french
+    land: "France outside german-ailette-1917: french-verdun-1917 with the Chemin des Dames to the Ailette."
+    years: "2 November to 19 November 1917"
+    basis: "The land of France outside german-ailette-1917."
+    claims: ["070.7", "070.10"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "080": ["cambrai"] }
+  - id: belgian-passchendaele-oct-1917
+    family: belgian
+    land: "Belgium outside german-passchendaele-oct-1917."
+    years: "30 October to 5 November 1917"
+    basis: "The land of Belgium outside german-passchendaele-oct-1917."
+    claims: ["070.23", "070.24"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["passchendaele-bellevue-and-crest-farm"] }
+  - id: belgian-passchendaele-1917
+    family: belgian
+    land: "Belgium outside german-passchendaele-1917. Unchanged to the end of the story: the night attack of 1/2 December kept 100 to 200 yards at most, too little to draw."
+    years: "10 November to 31 December 1917"
+    basis: "The land of Belgium outside german-passchendaele-1917; the night attack failed (080.37)."
+    claims: ["070.32", "080.37"]
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["passchendaele-the-village-and-the-ridge", "the-end-of-third-ypres"] }
+
+  # ---- 080: Cambrai.
+  - id: german-cambrai-1917
+    family: german
+    land: "As german-passchendaele-1917, but south-west of Cambrai the British have broken the Hindenburg Line between the Canal du Nord at Havrincourt and the St Quentin canal: Havrincourt, Graincourt, Ribécourt, Marcoing, Masnières and Lateau Wood are taken, to the Bapaume-Cambrai road before Bourlon Wood; Flesquières and its ridge stay German."
+    years: "evening of 20 November 1917"
+    basis: "By places and depth: the front between Havrincourt and Banteux (080.1), Havrincourt, Graincourt, the Bapaume-Cambrai road and Lateau Wood (080.46), Ribécourt, Marcoing and Masnières (080.47), a break-in told at 6 to 8 km deep (080.10), Flesquières held at the first objective (080.11)."
+    claims: ["080.1", "080.10", "080.11", "080.46", "080.47"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["cambrai-the-break-in"] }
+  - id: german-bourlon-1917
+    family: german
+    land: "As german-cambrai-1917, but Flesquières is British and the salient reaches into Bourlon Wood to the crest of the ridge; Bourlon village, the northern tip of the wood, Fontaine and Moeuvres are German. A salient about nine miles wide and four miles deep."
+    years: "28 November to 29 November 1917"
+    basis: "By places and size: Flesquières left in the night of 20/21 November (080.16), Fontaine retaken (080.18), the wood and Bourlon village (080.20), the salient of nine by four miles (080.49)."
+    claims: ["080.16", "080.18", "080.20", "080.49"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["cambrai-bourlon-wood"] }
+  - id: german-december-1917
+    family: german
+    land: "As german-bourlon-1917, but the British keep only a strip of the Hindenburg Line round Havrincourt, Ribécourt and Flesquières, and the Germans have taken a sector south of it, with Gonnelieu, Villers-Guislain and La Vacquerie, east of Gouzeaucourt, which stays British."
+    years: "7 December to 31 December 1917"
+    basis: "By places: the strip kept and the sector lost, drawn as Wikipedia, Fasse, the NAM and LoCicero give it (080.31; the AWM, that all was retaken, is not drawn), Gouzeaucourt retaken (080.26), La Vacquerie lost (080.29)."
+    claims: ["080.26", "080.29", "080.31"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["cambrai-the-counter-attack", "the-year-ends"] }
+  - id: french-cambrai-1917
+    family: french
+    land: "France outside german-cambrai-1917."
+    years: "evening of 20 November 1917"
+    basis: "The land of France outside german-cambrai-1917."
+    claims: ["080.46", "080.47"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["cambrai-the-break-in"] }
+  - id: french-bourlon-1917
+    family: french
+    land: "France outside german-bourlon-1917."
+    years: "28 November to 29 November 1917"
+    basis: "The land of France outside german-bourlon-1917."
+    claims: ["080.20", "080.49"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["cambrai-bourlon-wood"] }
+  - id: french-december-1917
+    family: french
+    land: "France outside german-december-1917."
+    years: "7 December to 31 December 1917"
+    basis: "The land of France outside german-december-1917."
+    claims: ["080.31"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["cambrai-the-counter-attack", "the-year-ends"] }
+notes: "Each page draws five zones, one of each of german, french, belgian, british (britain-1917) and neutral (neutral-1917): the stage of its date, as each zone's pages list it; a section whose zone has no pages list draws it on all its pages, the french and belgian zones of 030 being french-may-1917 and belgian-1917, of 060 french-verdun-1917, of 070 french-ailette-1917. A zone is cut once for the whole story, so each german stage pairs with a french and a belgian zone cut by it alone: a french zone changes only where the front moves in France, a belgian one where it moves in Belgium, and a page never pairs a french or belgian zone with a german stage whose edge in that country differs. A card page shows the line before its battle; each phase page shows the line at the end of its phase, the last one what the battle won (agents/pages.md). The german zone of each stage is the whole of what the Germans held, the Empire, Luxembourg and occupied Belgium and France, since a page shows one zone of a family; Luxembourg, occupied since 1914, is drawn into it. The French corner of Upper Alsace is drawn into the french zones. The British, Dominion and American sectors of the front are not zones: they lie on French and Belgian land, and the armies show by their routes, markers and cards. Two simplifications: the outposts in front of the Siegfried position show German on 20 March and Allied from early April, and the Aisne shows at the Ailette on every page of 070 from La Malmaison on, the Passchendaele pages framing only Flanders. The box reaches east to Brest-Litovsk, which the page the-year-ends marks, and north over the whole German Empire, so that page can show the Empire whole; without that marker the box would stop near 9.0 east and 52.0 north. No shared zone of content/shared/zones covers this land in 1917, and no other story yet shows these states in 1917: the colours of France, Britain and Germany (as Prussia) are those of napoleonic-wars."
+read:
+  "010": "39ee80c2140d54894568c474f3ce44ed9fa56188bd8d3f00bfeb6b7b0cd04690"
+  "020": "14a1597b72189af049807592596038ba5308564e685d54bd06e7aac6092341ef"
+  "030": "c834cc35fc5168cc7983f6652fdf3e6e7959d20ce469cf8c937795bebb454829"
+  "040": "921e3f7c7ae104e2a70ce8b1510c5f246510cfce05c9c15828e1ab8acc1e4fc8"
+  "050": "10c7ed42ec6efca6a033e362be0f4d1997d8eb004ee45c6389de2425d67ba9f4"
+  "060": "234ae764f56db019d67b08d5ab5bd2b35d44b7af24dc9423b2bba47eb6de2319"
+  "070": "c661193469828b3a6c80f115a36f7e9191b6bbe2850e0bd352cc70b3838b4aed"
+  "080": "0a836cfc4b1d2b605b7292bb3889e37cd7ef575848bc9763a763deecf34be6ab"

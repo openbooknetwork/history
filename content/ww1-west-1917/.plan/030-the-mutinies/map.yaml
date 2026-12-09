@@ -1,0 +1,75 @@
+# The mutinies move no front (rules.md): every page draws the line of 17 May as it stands, and no route.
+refusals-behind-the-aisne:
+  bbox: [2.9, 49.0, 4.1, 49.65]
+  zones: [german-may-1917, french-may-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    chemin-des-dames-mutinies:
+      name: Chemin des Dames
+      what: "the front the men refuse to go back to, May 1917"
+      basis: reconstruction
+      why: >-
+        Bean (vol. IV ch. XVII, pp. 685-6) has the 2nd Colonial Division brought out of the line after the Aisne
+        battle and battalions ordered back into the line; that line is the front of the Nivelle offensive on the
+        Chemin des Dames (030.1). No source places a refusal on the ridge itself: the marker stands on the ridge
+        as the front, not as a site of mutiny.
+    fere-en-tardenois:
+      name: Fère-en-Tardenois
+      what: "troops refuse orders or refuse to go to the front, spring 1917"
+      basis: sourced
+      why: "030.7: 1917_French_Army_mutinies.wiki, Mutinies, after Martin Gilbert; the source gives no day and no month, so the note gives the season, as text.yaml's 'in these weeks'."
+  unmarked:
+    Craonne: "the plan's craonne-mutinies is dropped: no source has men refuse there (not_found of research/030.yaml)."
+    the Aisne: "the river and the battle are named for the failure; the front marker carries the place."
+    Paris: "named in the men's grievances and the strikes at home only; marked on petains-answer."
+    Stockholm: "the socialist conference is a hope of peace, not a place of the page's event, and lies far outside the frame."
+the-height-of-the-mutinies:
+  bbox: [2.8, 49.1, 3.9, 49.6]
+  zones: [german-may-1917, french-may-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    soissons-mutinies:
+      name: Soissons
+      what: "troops refuse orders to go to the front, June 1917"
+      basis: sourced
+      why: "030.7: 1917_French_Army_mutinies.wiki, Mutinies, after Martin Gilbert. The month follows Loez's height of 30 May to 7 June (030.8); the source gives no day."
+      rank: 2
+    villers-cotterets:
+      name: Villers-Cotterêts
+      what: "troops refuse orders to go to the front, June 1917"
+      basis: sourced
+      why: "030.7, as soissons-mutinies."
+    missy-aux-bois:
+      name: Missy-aux-Bois
+      what: "a regiment takes over the town, 1 June 1917"
+      basis: sourced
+      why: "030.9: 1917_French_Army_mutinies.wiki, Mutinies, after Martin Gilbert."
+      rank: 1
+    coeuvres-et-valsery:
+      name: Cœuvres-et-Valsery
+      what: "troops refuse orders to go to the front, June 1917"
+      basis: sourced
+      why: "030.7, as soissons-mutinies. Missy-aux-Bois and Cœuvres lie a few kilometres apart; Missy leads."
+  unmarked:
+    Paris: "the company of 2 June marches from the front towards Paris and is stopped; Bean gives no place of setting out or stopping, so no route is drawn. Paris is marked on petains-answer."
+    the 74th Infantry Regiment: "a unit with no place in the sources."
+petains-answer:
+  bbox: [1.8, 48.6, 4.3, 49.75]
+  zones: [german-may-1917, french-may-1917, belgian-1917, britain-1917, neutral-1917]
+  markers:
+    paris-mutinies:
+      name: Paris
+      what: "the premier rejects a compromise peace, 1 June 1917"
+      basis: reconstruction
+      why: "030.26: Ducoulombier, Le rôle de Pétain, has the speech of the président du Conseil of 1 June and the passports for Stockholm refused; the government sits in Paris (Bean ch. XVII p. 685, 'the General Staff in Paris')."
+    aisne-attack-cancelled:
+      name: Chemin des Dames
+      what: "the French attack set for 10 June is called off"
+      basis: reconstruction
+      why: >-
+        Bean (vol. IV ch. XVII, pp. 688-9) has the first French supporting attack to be made on the Aisne
+        battlefield during the British offensive at Messines, and the infantry attack of 10 June cancelled
+        (030.24). He gives no site: the marker stands on the Chemin des Dames ridge, the Aisne battlefield of
+        the spring.
+  unmarked:
+    Haig's headquarters: "Debeney goes to Haig; no claim places the meeting."
+    Flanders: "the British summer at Ypres is one clause that hands on to the next section, which marks Ypres."
+    Stockholm: "far outside the frame; named in the clause on the passports."

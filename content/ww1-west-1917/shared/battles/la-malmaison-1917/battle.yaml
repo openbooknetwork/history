@@ -1,0 +1,21 @@
+lnglat: [3.486, 49.471]
+name: "Battle of La Malmaison"
+date: "23–26 October 1917"
+result: "French victory: the fort, Allemant, Vaudesson, Chavignon and Pinon taken, with about 11,000 prisoners and about 200 guns. On the night of 1/2 November the Germans leave the Chemin des Dames for the north bank of the Ailette"
+source: https://en.wikipedia.org/wiki/Battle_of_La_Malmaison
+images: [malmaison-schneider-tanks]
+default_language: en
+families:
+  french: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  german: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: french
+    commanders: ["Paul Maistre"]
+    strength: "Sixth Army: seven attacking divisions (Fasse); Foerster: about 1,790 guns in the main bombardment; Fasse: 67 tanks engaged"
+    casualties: "Doughty: 2,241 killed, 8,162 wounded, 1,460 missing; Philpott and Fasse: about 14,000"
+  - name: "German Empire"
+    color: german
+    commanders: ["Max von Boehn"]
+    strength: "Seventh Army"
+    casualties: "Reichsarchiv: 18,000, of them 10,000 missing; Fasse: about 28,000; Philpott: 38,000 killed or missing and 12,000 prisoners"

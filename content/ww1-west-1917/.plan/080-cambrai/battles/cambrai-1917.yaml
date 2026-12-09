@@ -1,0 +1,205 @@
+id: cambrai-1917
+name: Battle of Cambrai
+date: "20 November – 7 December 1917"
+sources:
+  - file: .references/edoc.hu-berlin.de-bitstreams-ad178382-a955-471a-beb4-a39d9d41222f-download.txt
+    gives: >-
+      Fasse, Im Zeichen des Tankdrachen, ch. 9 (lines 13650-17000): the front of attack, the British corps and
+      divisions from the Bapaume–Cambrai road to south of Gonnelieu, Group Caudry's divisions in line from the
+      junction with Group Arras north of Bourlon to Group Quentin, the first day division by division, Flesquières,
+      Masnières, Bourlon Wood, the German counter-attack of 30 November with Gouzeaucourt, and the losses
+    claims: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8", "080.9", "080.10", "080.11", "080.12", "080.13", "080.15", "080.16", "080.17", "080.18", "080.20", "080.21", "080.22", "080.23", "080.24", "080.25", "080.26", "080.27", "080.28", "080.30", "080.31", "080.32", "080.33", "080.35", "080.46", "080.47", "080.49"]
+  - file: .wikipedia/Battle_of_Cambrai_(1917).wiki
+    gives: >-
+      the article on the battle, after Miles: the corps and their commanders, the places each division reached on
+      20 November, Moeuvres and Fontaine, the 40th Division at Bourlon Wood, the attack of 27 November, the stop of
+      28 November, La Vacquerie and the withdrawal of 3–7 December, and the losses
+    claims: ["080.1", "080.2", "080.4", "080.6", "080.7", "080.9", "080.10", "080.11", "080.12", "080.13", "080.14", "080.15", "080.16", "080.17", "080.18", "080.19", "080.20", "080.21", "080.23", "080.24", "080.25", "080.26", "080.27", "080.28", "080.29", "080.30", "080.31", "080.32", "080.33", "080.46", "080.47", "080.48", "080.49"]
+  - file: .references/awm.gov.au-collection-E84316.txt
+    gives: "the Australian War Memorial: the strength of the attack, the size of the break-in, the twenty German divisions of 30 November, the end state and the losses"
+    claims: ["080.6", "080.7", "080.10", "080.23", "080.31", "080.32", "080.33"]
+  - file: .references/nam.ac.uk-explore-1917-year-stalemate.txt
+    gives: "the National Army Museum: more than 400 tanks, the three lines broken, the width and depth of the break-in, the German tactics of 30 November, the end state and the losses"
+    claims: ["080.6", "080.9", "080.10", "080.25", "080.31", "080.32", "080.33", "080.35"]
+  - file: .references/etheses.bham.ac.uk-id-eprint-3188-2-LoCicero11PhD1.txt
+    gives: "LoCicero: the six-mile front of the break and the end state"
+    claims: ["080.1", "080.10", "080.31"]
+  - file: .references/govinfo.gov-content-pkg-GOVPUB-D114-PURL-gpo79429-pdf-GOVPUB-D114-PURL-gpo79429.txt
+    gives: "Setzekorn: the counter-attack on the southern face of the salient"
+    claims: ["080.26"]
+ground:
+  field: >-
+    Open, rolling farmland south-west of Cambrai, untouched by shellfire and good going for tanks (080.3), between
+    two canals: the unflooded, dry bed of the Canal du Nord on the north-west, which the British left rests on at
+    Havrincourt, and the Saint-Quentin Canal (the canalised Escaut) on the east and south, which the British right
+    rests on at Banteux and which runs north past Banteux, Masnières and Marcoing toward Cambrai (080.1, 080.3).
+    The Hindenburg Line runs across the field in depth: its front line, an intermediate position on the rise
+    before Flesquières and by Lateau Wood, and lines behind (080.9, 080.11, 080.46). The Roman road from Bapaume
+    to Cambrai crosses the north of the field south-west to north-east, by Graincourt and Anneux; beyond it
+    Bourlon Ridge and Bourlon Wood look over the ground to Cambrai, with Bourlon village on its north-west and
+    Fontaine-Notre-Dame on its east (080.4, 080.17, 080.20, 080.46). The water is in cambrai-1917-ground.geojson:
+    Natural Earth's Schelde (Escaut), whose course here the Saint-Quentin Canal follows. OpenStreetMap's servers
+    did not answer for the Canal de Saint-Quentin or the Canal du Nord, and Natural Earth has neither, so the
+    implementor draws the Canal du Nord as an estimate through Moeuvres and Havrincourt (both on it), and the
+    Saint-Quentin Canal along the Escaut line of the file through Banteux, Masnières and Marcoing.
+    The places are drawn where they are today, at about these points (the implementor checks each on the base map): Cambrai [3.235, 50.175], Havrincourt [3.088, 50.110],
+    Banteux [3.198, 50.062], Flesquières [3.117, 50.124], Graincourt [3.100, 50.143], Anneux [3.123, 50.150],
+    Bourlon [3.112, 50.177], Bourlon Wood [3.132, 50.168], Fontaine-Notre-Dame [3.159, 50.168], Cantaing
+    [3.168, 50.148], Moeuvres [3.068, 50.162], Ribécourt [3.121, 50.105], Marcoing [3.180, 50.120], Masnières
+    [3.207, 50.115], Noyelles [3.177, 50.133], La Vacquerie [3.141, 50.082], Lateau Wood [3.180, 50.075],
+    Gonnelieu [3.145, 50.060], Villers-Guislain [3.155, 50.043], Gouzeaucourt [3.120, 50.055], Fins [3.045, 50.040].
+  facing: >-
+    Byng's Third Army faces north-east, toward Cambrai, from the Canal du Nord at Havrincourt to the canal at
+    Banteux (080.1); Group Caudry faces south-west in the Hindenburg Line (080.5). From 21 November the British
+    face north, at Bourlon Ridge (080.17). On 30 November Group Busigny faces west against the southern face of
+    the salient and Group Arras south-east against its northern face (080.24).
+  front: >-
+    The sources differ: a six-mile front (LoCicero), a 10-mile front (NAM), a break almost 10 km wide (AWM)
+    (080.1, 080.10). Havrincourt and Banteux, the two ends Fasse gives (080.1), stand about 9 km apart; the
+    implementor draws that width. On 28 November the salient is some nine miles wide and four deep (Miles, in
+    Fasse and Wikipedia, 080.49).
+  basis: sourced
+sides:                         # each side from north to south: the British from left to right, the Germans from right to left
+  - name: British Empire
+    family: british
+    units:
+      - { id: 56th-division, type: infantry, commander: "unknown (in IV Corps, Charles Woollcombe)", strength: unknown, claim: "080.4" }
+      - { id: 36th-division, type: infantry, commander: "unknown (in IV Corps, Charles Woollcombe)", strength: unknown, claim: "080.4" }
+      - { id: 62nd-division, type: infantry, commander: "unknown (in IV Corps, Charles Woollcombe)", strength: unknown, claim: "080.4" }
+      - { id: 51st-division, type: infantry, commander: "unknown (in IV Corps, Charles Woollcombe)", strength: unknown, claim: "080.4" }
+      - { id: 6th-division, type: infantry, commander: "unknown (in III Corps, William Pulteney)", strength: unknown, claim: "080.4" }
+      - { id: 20th-division, type: infantry, commander: "unknown (in III Corps, William Pulteney)", strength: unknown, claim: "080.4" }
+      - { id: 12th-division, type: infantry, commander: "unknown (in III Corps, William Pulteney)", strength: unknown, claim: "080.4" }
+      - { id: 29th-division, type: infantry, commander: "unknown (III Corps' reserve, William Pulteney)", strength: unknown, claim: "080.4" }
+      - { id: tank-corps, type: tanks, commander: unknown, strength: "more than 400 tanks (NAM; rules.md); 476 (AWM, Fasse), about 437 (Wikipedia)", claim: "080.6" }
+      - { id: british-guns, type: artillery, commander: unknown, strength: "about 1,000 guns (AWM: over 1,000; Fasse: 1,000; Wikipedia: 1,003)", claim: "080.7" }
+      - { id: cavalry-corps, type: cavalry, commander: "Charles Kavanagh", strength: unknown, claim: "080.4" }
+      - { id: 40th-division, type: infantry, commander: unknown, strength: unknown, claim: "080.20" }
+      - { id: guards-division, type: infantry, commander: unknown, strength: unknown, claim: "080.21" }
+      - { id: british-north, type: infantry, commander: unknown, strength: unknown, claim: "080.30" }
+      - { id: british-south, type: infantry, commander: unknown, strength: unknown, claim: "080.26" }
+  - name: German Empire
+    family: german
+    units:
+      - { id: group-arras, type: corps, commander: "Otto von Moser", strength: "two divisions on Bourlon Ridge and two in reserve on 23 November (Wikipedia after Miles)", claim: "080.5" }
+      - { id: 20th-landwehr, type: infantry, commander: "unknown (in Group Caudry, Theodor von Watter)", strength: unknown, claim: "080.5" }
+      - { id: 54th-division, type: infantry, commander: "unknown (in Group Caudry, Theodor von Watter)", strength: unknown, claim: "080.5" }
+      - { id: 9th-reserve, type: infantry, commander: "unknown (in Group Caudry, Theodor von Watter)", strength: unknown, claim: "080.5" }
+      - { id: 183rd-division, type: infantry, commander: "unknown (in Group Caudry, Theodor von Watter)", strength: unknown, claim: "080.5" }
+      - { id: 107th-division, type: infantry, commander: unknown, strength: unknown, claim: "080.5" }
+      - { id: german-reserves, type: infantry, commander: "Georg von der Marwitz (2nd Army)", strength: "the 3rd and 5th Guard, 34th and 119th Divisions and much artillery", claim: "080.17" }
+      - { id: 3rd-guard, type: infantry, commander: unknown, strength: unknown, claim: "080.20" }
+      - { id: group-caudry, type: corps, commander: "Theodor von Watter", strength: unknown, claim: "080.24" }
+      - { id: group-busigny, type: corps, commander: "Hugo von Kathen", strength: unknown, claim: "080.24" }
+      - { id: 34th-division, type: infantry, commander: unknown, strength: unknown, claim: "080.26" }
+      - { id: german-guns, type: artillery, commander: unknown, strength: "about 1,200 guns on 30 November (Fasse)", claim: "080.23" }
+phases:
+  - page: cambrai-the-break-in
+    title: "Cambrai: the break-in"
+    opens: >-
+      Dawn, 20 November. The British stand on the front from the Canal du Nord at Havrincourt to the canal at
+      Banteux (080.1). IV Corps holds the north, from the Bapaume–Cambrai road to Beauchamp: the 56th Division
+      on the left as the northern flank guard, then the 36th, the 62nd before Havrincourt and the 51st before
+      Flesquières; III Corps holds on to south of Gonnelieu: the 6th, the 20th and the 12th Divisions in front,
+      north to south, with the 29th behind them (080.4, Fasse's order; the places each faces are those it took,
+      080.46, 080.47). The tanks stand with the leading infantry (080.6, 080.9), the guns behind them, silent
+      (080.7, 080.8), and the Cavalry Corps in reserve behind the middle (080.4). Group Caudry holds the
+      Hindenburg Line with four divisions, north to south: the 20th Landwehr next to Group Arras, which joins it
+      north of Bourlon, then the 54th at Flesquières, the 9th Reserve by Lateau Wood and Banteux, and the 183rd
+      next to Group Quentin (080.5; the 54th's place from its field artillery at Flesquières, 080.11, the 9th
+      Reserve's from its guns at Lateau Wood, 080.46). The 183rd stands south of the front of attack: Fasse lists
+      it last, next to Group Quentin, and the 9th Reserve held Banteux (reconstruction). The 107th Division is on
+      the way from the Eastern Front, east of Cambrai, to relieve the 20th Landwehr (080.5; its place is a
+      reconstruction).
+    moves:
+      - { unit: british-guns, does: "open fire at about 06:30 by the map, with no ranging beforehand, as the tanks and infantry go forward, with smoke", basis: sourced, claim: "080.8" }
+      - { unit: tank-corps, does: "go forward with the infantry along the whole front at dawn, under the smoke, with low-flying aircraft overhead", basis: sourced, claim: "080.9" }
+      - { unit: 36th-division, does: "breaks through the 20th Landwehr on the left and reaches the Bapaume–Cambrai road", basis: sourced, claim: "080.46" }
+      - { unit: 62nd-division, does: "goes through Havrincourt and Graincourt to within reach of Bourlon Wood, and halts there in the afternoon", basis: sourced, claim: "080.46" }
+      - { unit: 20th-landwehr, does: "cannot stand against the 36th and 62nd Divisions; its remnants give way north across the Bapaume–Cambrai road and toward Moeuvres and Cantaing, leaving the way to Bourlon Wood open", basis: sourced, claim: "080.46" }
+      - { unit: 51st-division, does: "takes the front line, then is held at Flesquières, its first objective, as its tanks cross the rise before the village; its infantry, left almost without tanks, makes no real progress for the rest of the day", basis: sourced, claim: "080.11" }
+      - { unit: 54th-division, does: "holds Flesquières; the batteries of field artillery regiments 108 and 213 fire on the tanks over open sights as they top the rise and knock out up to 28", basis: sourced, claim: "080.11" }
+      - { unit: 6th-division, does: "takes Ribécourt and Marcoing, reaching the canal bridges at Marcoing at midday", basis: sourced, claim: "080.47" }
+      - { unit: 20th-division, does: "forces its way through La Vacquerie and reaches the canal at Masnières at midday; the partly blown bridge collapses under the first tank at about 13.40, so no tanks cross", basis: sourced, claim: "080.12" }
+      - { unit: 12th-division, does: "advances to Lateau Wood on the right and takes the German guns at the intermediate position there at 10.50", basis: sourced, claim: "080.46" }
+      - { unit: 9th-reserve, does: "loses its guns at Lateau Wood and falls back toward the canal", basis: sourced, claim: "080.46" }
+      - { unit: cavalry-corps, does: "comes up late and is repulsed from Noyelles; at Masnières one Canadian squadron crosses the canal and is beaten back, and the 2nd Cavalry Division keeps the rest on the west bank", basis: sourced, claim: "080.13" }
+      - { unit: 107th-division, does: "comes up from Cambrai in the afternoon and holds the German line at Cantaing and Noyelles", basis: reconstruction, why: "080.5 has it due from 20 November; 080.16 has a German line at Cantaing that night, and 080.13 the cavalry repulsed at Noyelles" }
+    decides: >-
+      The Hindenburg Line is broken through all three lines on a wide front and to a depth of several kilometres
+      (080.9, 080.10), for about 4,000 British losses (080.14); the Germans lose about 100 guns and some 4,200 to
+      5,000 prisoners (080.15). But Flesquières holds in the centre, leaving the divisions on each side under fire
+      from the flank (080.11), there is no crossing of the canal at Masnières for tanks (080.12), and the cavalry
+      does not break through (080.13).
+  - page: cambrai-bourlon-wood
+    title: "Cambrai: Bourlon Wood"
+    opens: >-
+      21 November. The British stand where the first day left them: the 36th on the Bapaume–Cambrai road and
+      the 62nd at Graincourt facing Bourlon Wood (080.46), the 51st before Flesquières (080.11), the 6th at
+      Ribécourt and Marcoing, the 20th at Masnières and the 12th at Lateau Wood (080.46, 080.47); about half the
+      tanks are still fit (080.17). The German defenders still hold Flesquières (080.16), the 107th the line at
+      Cantaing (reconstruction, as in the phase before), and Group Arras the ground north of Bourlon (080.5).
+      German reserves are on their way to Cambrai (080.17).
+    moves:
+      - { unit: 54th-division, does: "leaves Flesquières in the night of 20/21 November; its nearly 600 defenders fall back to the line at Cantaing and then to Cambrai", basis: sourced, claim: "080.16" }
+      - { unit: 51st-division, does: "moves up into Flesquières, left empty", basis: reconstruction, why: "follows from 080.16: the Germans give the village up, and the British hold it at the end (080.31)" }
+      - { unit: german-reserves, does: "come in to the Cambrai front from the morning of 21 November: the 3rd and 5th Guard, the 34th and the 119th Divisions and much artillery", basis: sourced, claim: "080.17" }
+      - { unit: 20th-division, does: "III Corps' attacks are stopped on 21 November; the division holds at Masnières", basis: sourced, claim: "080.17" }
+      - { unit: 6th-division, does: "III Corps' attacks are stopped; the division holds at Marcoing", basis: sourced, claim: "080.17" }
+      - { unit: 36th-division, does: "is pushed out of Moeuvres by a German counter-attack on 21 November", basis: reconstruction, claim: "080.19", why: "080.19 gives the place and the day; no claim names the British unit, and the 36th held that flank (080.46)" }
+      - { unit: german-reserves, does: "a local German attack takes Fontaine back from the British on 22 November", basis: reconstruction, claim: "080.18", why: "080.18 gives the place and the day; no claim names the German unit, and the reserves of 080.17 had come in" }
+      - { unit: 40th-division, does: "attacks into Bourlon Wood on 23 November with almost 100 tanks and 430 guns behind it, and reaches the crest of the ridge, where it is held; by evening the Germans keep only the northern tip of the wood", basis: sourced, claim: "080.20" }
+      - { unit: group-arras, does: "holds Bourlon Ridge with two divisions and two more in reserve", basis: sourced, claim: "080.48" }
+      - { unit: 3rd-guard, does: "counter-attacks in the wood in the night of 23/24 November, and on 24 November the Germans take Bourlon village back", basis: sourced, claim: "080.20" }
+      - { unit: tank-corps, does: "is worn out: from midday on 24 November the tanks not in action are pulled out to refit, and on 27 November all are ordered away", basis: sourced, claim: "080.22" }
+      - { unit: guards-division, does: "attacks Fontaine on 27 November with one brigade and probably 12 tanks; a German counter-attack throws it back, and Fontaine stays German", basis: sourced, claim: "080.21" }
+      - { unit: 62nd-division, does: "attacks Bourlon village and wood on 27 November with 30 tanks; the early gains are lost to a German counter-attack, and Bourlon village stays German while most of the wood and the crest stay British", basis: sourced, claim: "080.21" }
+    decides: >-
+      On 28 November the offensive is stopped and the British dig in (080.49) in a salient some nine miles wide
+      and four deep, its front along the crest of Bourlon Ridge, with most of Bourlon Wood British and Bourlon
+      village and Fontaine German (080.21, 080.49). The 40th Division has lost more than 4,000 men in three days
+      (080.48).
+  - page: cambrai-the-counter-attack
+    title: "Cambrai: the German counter-attack"
+    opens: >-
+      30 November, morning. The British hold the salient of 28 November (080.49): the northern divisions on the
+      crest of Bourlon Ridge and in most of the wood (080.21), the southern face running from the canal back
+      toward Gonnelieu and Villers-Guislain (080.24, 080.26), thirteen infantry and four cavalry divisions with
+      1,150 guns by Fasse's count (080.23). Opposite them stand, south to north, Group Busigny facing west
+      against the southern face before Gonnelieu and Villers-Guislain, with the 34th Division on its right; Group
+      Caudry facing the centre, the ground it lost since 20 November; and Group Arras west of Bourlon Wood
+      (080.24, 080.26): 18 divisions with about 1,200 guns by Fasse's count, twenty by the AWM's and Wikipedia's
+      (080.23). Which British divisions held each face no claim gives: the plan draws them as two groups, the
+      north and the south of the salient.
+    moves:
+      - { unit: german-guns, does: "fire a short, intense bombardment of about fifty minutes with gas and trench mortars; ground-attack aircraft come in low", basis: sourced, claim: "080.25" }
+      - { unit: group-busigny, does: "strikes west at the southern face, aimed through Gonnelieu and Villers-Guislain toward Gouzeaucourt and Fins; its infantry goes round the strong points and takes them from the flanks and rear", basis: sourced, claim: "080.24" }
+      - { unit: british-south, does: "is broken on the southern face, its posts enveloped from the flanks and rear", basis: sourced, claim: "080.25" }
+      - { unit: 34th-division, does: "drives on alone into the British rear and by early afternoon stands at Gouzeaucourt, 5 km west of the morning's German line", basis: sourced, claim: "080.26" }
+      - { unit: guards-division, does: "counter-attacks after 14:00 with cavalry and tanks and retakes Gouzeaucourt", basis: sourced, claim: "080.26" }
+      - { unit: cavalry-corps, does: "opens the British counter-attack toward Gouzeaucourt", basis: sourced, claim: "080.26" }
+      - { unit: group-caudry, does: "attacks into the centre of the salient to take back the Hindenburg Line lost since 20 November", basis: sourced, claim: "080.24" }
+      - { unit: group-arras, does: "attacks west of Bourlon Wood from noon and is held with heavy losses, reaching no farther than the Bapaume–Cambrai road", basis: sourced, claim: "080.27" }
+      - { unit: british-north, does: "holds at Bourlon", basis: sourced, claim: "080.27" }
+      - { unit: british-south, does: "gives up La Vacquerie on 3 December under German pressure and withdraws from the east bank of the Saint-Quentin Canal", basis: sourced, claim: "080.29" }
+      - { unit: british-north, does: "on Haig's order of 3 December, gives up the northern part of the salient between 4 and 7 December, back to the Hindenburg Line round Havrincourt, Ribécourt and Flesquières", basis: sourced, claim: "080.30" }
+    decides: >-
+      The counter-stroke drives the British back in the south and fails in the north (080.27), and by 1 December
+      it has spent itself (080.28). By 7 December the British keep a strip of the Hindenburg Line round
+      Havrincourt, Ribécourt and Flesquières, and the Germans have taken a slightly smaller sector to the south,
+      so gains and losses roughly balance (Wikipedia, Fasse, NAM); the AWM says the Germans retook all the ground
+      lost since 20 November (080.31). The battle ends in a stalemate (Fasse, 080.35).
+card:
+  site: south-west of Cambrai, between the Canal du Nord at Havrincourt and the Saint-Quentin Canal at Banteux
+  sides:
+    - name: British Empire
+      family: british
+      commanders: [Julian Byng, William Pulteney, Charles Woollcombe, Charles Kavanagh]
+      strength: "AWM: six infantry divisions, two cavalry divisions, over 1,000 guns; NAM: more than 400 tanks"
+      casualties: "Miles: 44,207 (20 November – 8 December); Fasse: just under 45,000, 9,000 of them prisoners; AWM: about 45,000; NAM: 44,000"
+    - name: German Empire
+      family: german
+      commanders: [Georg von der Marwitz, Theodor von Watter, Otto von Moser, Hugo von Kathen]
+      strength: "Fasse: four divisions in line on 20 November; 18 divisions with about 1,200 guns on 30 November (AWM: twenty)"
+      casualties: "German official history (in Fasse): about 41,000, 11,000 of them prisoners; NAM: about 45,000; AWM: 50,000; German medical report of 1934: 54,720"
+  outcome: "Stalemate: the British keep part of the Hindenburg Line round Flesquières, and the Germans take ground to the south of it"

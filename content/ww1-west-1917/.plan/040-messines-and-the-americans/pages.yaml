@@ -8,6 +8,7 @@
     the U-boat bases of Ostend and Zeebrugge. For more than a year British, Canadian and Australian tunnellers
     have dug under the German front on the Messines ridge. The card sets out Plumer's Second Army and the German
     defenders before the attack; the phase pages tell the battle.
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.15", "040.54"]
   markers: [ypres, messines, wytschaete, ostend, zeebrugge]
   battles:
     - id: messines-1917
@@ -30,7 +31,7 @@
   tells: >-
     In the afternoon of 7 June fresh divisions go down the eastern slope of the ridge to the Oosttaverne line.
     The German counter-attacks of that evening and the days after fail; early on 11 June the Germans give up the
-    Blauwepoortbeek salient below the ridge, and the battle ends on 14 June.
+    Blauwepoortbeek salient below the ridge, and by 14 June the whole salient is British.
   phase_of: messines-1917
   markers: []
   battles: []
@@ -42,7 +43,8 @@
     Pershing reaches France on 10 June. In late June the first American division lands at Saint-Nazaire, and
     American troops parade in Paris on 4 July. Lorraine is chosen as the Americans' sector. The army is still to
     be raised, shipped and trained.
-  markers: [saint-nazaire, lorraine]
+  rests_on: ["040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39", "040.40"]
+  markers: [saint-nazaire, paris-4-july-1917, lorraine]
   battles: []
 - id: nieuport
   title: "Nieuport and Mustard Gas"
@@ -52,16 +54,18 @@
     On 10 July the Germans attack at Nieuport, where the British have taken over the coastal sector from the
     French for the planned advance along the coast, and take part of the bridgehead over the Yser. Their shells
     carry a new gas, mustard gas.
+  rests_on: ["040.3", "040.41", "040.42", "040.43", "040.44", "040.45", "040.46"]
   markers: [nieuport, yser, lombartzyde]
   battles: []
 - id: before-ypres
   title: "The Guns Open at Ypres"
   date: "Mid – late July 1917"
-  when: 1917-07-16
+  when: 1917-07-15
   tells: >-
     From mid July the British guns open on the German lines east of Ypres. The low ground with its drains broken
     by the shelling, and the German defence in depth: concrete pillboxes, a thin front and counter-attack
     divisions held back out of range. Rupprecht knows the attack is coming, the feint near Lens of late June
     having drawn little, and the attack is put off to 31 July.
+  rests_on: ["040.7", "040.47", "040.48", "040.49", "040.50", "040.51", "040.52", "040.53"]
   markers: [ypres, gheluvelt-plateau, pilckem-ridge, passchendaele]
   battles: []

@@ -3,18 +3,23 @@
   date: "May 1917"
   when: 1917-05-20
   tells: >-
-    From 20 May, units resting behind the front on the Aisne refuse to go back up to the trenches, after the first
-    refusals of early May; the men ask for leave, rest and an end to attacks of this kind, and some of them for
-    peace.
-  markers: [chemin-des-dames-mutinies, craonne-mutinies, fere-en-tardenois]
+    After the failure on the Aisne, a first division refuses on 3 May to go back up to the line; from 19 and
+    20 May battalions and regiments resting behind the front refuse orders to return to the trenches. The men
+    ask for leave, better food, care for their families and an end to the offensive, and some of them for peace.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7"]
+  markers: [chemin-des-dames-mutinies, fere-en-tardenois]
   battles: []
 - id: the-height-of-the-mutinies
   title: "The Height of the Mutinies"
   date: "30 May – 7 June 1917"
   when: 1917-05-30
   tells: >-
-    The refusals reach their height around Soissons and Villers-Cotterêts, yet they stay behind the line: the
-    trenches are held and few men turn on their officers; how many units took part is told as counts that differ.
+    The refusals reach their height around Soissons and Villers-Cotterêts: a regiment takes over Missy-aux-Bois,
+    a company sets out to march on Paris and is stopped, and on 7 June Pétain tells Haig that two divisions have refused to relieve the line.
+    Yet the refusals stay behind the line: the trenches are held and few men turn on their officers. How many
+    units took part is told as counts that differ.
+  rests_on: ["030.6", "030.7", "030.8", "030.9", "030.10", "030.11", "030.12", "030.13", "030.14", "030.15",
+    "030.16"]
   markers: [soissons-mutinies, villers-cotterets, missy-aux-bois, coeuvres-et-valsery]
   battles: []
 - id: petains-answer
@@ -23,6 +28,10 @@
   when: 1917-06-01
   tells: >-
     From the first days of June, Pétain answers with courts martial and executions whose number the sources give
-    differently, with more leave and rest, and with no great attack until the tanks and the Americans have come.
-  markers: [compiegne, paris-mutinies]
+    differently, with more leave and rest, and with no great attack until the tanks and the Americans have come;
+    the French attack set for 10 June is called off, the mutinies are kept secret, and the British take up the
+    weight of the summer.
+  rests_on: ["030.16", "030.17", "030.18", "030.19", "030.20", "030.21", "030.22", "030.23", "030.24", "030.25",
+    "030.26", "030.27"]
+  markers: [paris-mutinies, aisne-attack-cancelled]
   battles: []

@@ -1,0 +1,16 @@
+# The markers of this page alone. berlin, vienna and st-petersburg, shared by the section's pages, are in
+# shared/markers.yaml. lnglat is [longitude, latitude], from the plan's map.yaml.
+# san-stefano: the plan's 40.96 N stands 0.2 km off the coast; 40.965 N is inside Yeşilköy, on the land of ottoman-1878.
+san-stefano:
+  lnglat: [28.82, 40.965]
+  icon: scroll
+  color: ottoman
+  label: "Yeşilköy"
+  note: "Russia imposes a large Bulgaria, 3 March 1878"
+# reconstruction: 010.18 names the sanjak, not a point; the icon stands on its town, Novi Pazar.
+novi-pazar-1878:
+  lnglat: [20.51, 43.14]
+  icon: shield
+  color: ottoman
+  label: "Sanjak of Novi Pazar"
+  note: "Austria-Hungary may garrison it, July 1878"

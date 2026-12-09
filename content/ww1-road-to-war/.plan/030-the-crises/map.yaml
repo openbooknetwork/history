@@ -1,0 +1,69 @@
+bosnia-annexed:
+  bbox: [13.0, 39.5, 30.5, 50.5]
+  zones: [austria-hungary-1867, bosnia-occupied-1878, ottoman-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878, greece-1881, italy-1871, germany-1871, alsace-lorraine-1871, france-1881, russia-1905]
+  markers:
+    buchlau: { name: Buchlov Castle, what: "Izvolsky and Aehrenthal strike their bargain, September 1908, about 49.10 N 17.31 E", basis: sourced }
+    constantinople-1908: { name: Istanbul, what: "the Porte is told of the annexation, 6 October 1908, about 41.01 N 28.98 E", basis: reconstruction, why: "Fay has Aehrenthal notify 'Turkey' on 6 October (030.9); the capital stands for the Ottoman government." }
+    sarajevo-1908: { name: Sarajevo, what: "Bosnia and Herzegovina annexed, 6 October 1908, about 43.86 N 18.41 E", basis: reconstruction, why: "030.9 gives the provinces, not a town; their capital stands for them." }
+    novi-pazar: { name: Novi Pazar, what: "Austria-Hungary says it is leaving the Sanjak, 7 October 1908, about 43.14 N 20.51 E", basis: reconstruction, why: "030.6 and 030.10 give the Sanjak of Novi Pazar as a whole; its chief town stands for it." }
+    sofia-1908: { name: Sofia, what: "Bulgaria independent, 5 October 1908, about 42.70 N 23.32 E", basis: reconstruction, why: "030.8 gives the proclamation without its place; the capital stands for the state, and the note does not say the proclamation was made there." }
+  unmarked:
+    Moravia: "the region of Buchlau, named with the castle"
+    Herzegovina: "lies with Bosnia in the zone the page changes"
+    the Straits: "the bargain's price, not a place the event happens; Istanbul stands beside them"
+    Vienna: "the seat of the government the text names, with no event of its own on this page"
+    St Petersburg: "the seat of the government the text names, with no event of its own on this page"
+russia-gives-way:
+  bbox: [12.0, 39.5, 31.5, 61.0]
+  zones: [austria-hungary-1908, ottoman-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878, greece-1881, italy-1871, germany-1871, alsace-lorraine-1871, france-1881, russia-1905, other-states-1871]
+  markers:
+    belgrade-1909: { name: Belgrade, what: "Serbia calls for war and prepares to mobilise, October 1908, about 44.82 N 20.46 E", basis: reconstruction, why: "030.11 gives the Serbian ministers, the Skupština and the Crown Council, not a town; the capital stands for them." }
+    cetinje-1909: { name: Cetinje, what: "Montenegro protests the annexation, October 1908, about 42.39 N 18.92 E", basis: reconstruction, why: "030.12 gives Montenegro's protest, not a town; the capital stands for the state." }
+    constantinople-1909: { name: Istanbul, what: "the Porte takes money for Bosnia, 26 February 1909, about 41.01 N 28.98 E", basis: reconstruction, why: "030.15 gives the Ottoman government's acceptance, not a town; the capital stands for it." }
+    vienna-1909: { name: Vienna, what: "Serbia accepts the annexation, 31 March 1909, about 48.21 N 16.37 E", basis: sourced }
+    berlin-1909: { name: Berlin, what: "Bülow asks Russia for a plain yes or no, 21 March 1909, about 52.52 N 13.40 E", basis: reconstruction, why: "030.19 and 030.20 give Bülow's instructions to his ambassador, not the town they were sent from; the capital of his government stands for it." }
+    st-petersburg-1909: { name: St Petersburg, what: "Russia gives way, 23 March 1909, about 59.94 N 30.31 E", basis: sourced, why: "030.20 has the demand put to the Tsar and the yes given to the German ambassador at St Petersburg." }
+  unmarked:
+    Paris: "where Izvolsky found no backing; a step in a sentence"
+    London: "Britain's refusal on the Straits; a step in a sentence"
+    the Straits: "named as what Russia failed to get"
+navy-scare:
+  bbox: [-8.0, 48.0, 16.0, 57.5]
+  zones: [britain-1878, germany-1871, alsace-lorraine-1871, france-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, austria-hungary-1908, russia-1905, italy-1871]
+  markers:
+    reichstag-1908: { name: Berlin, what: "the Reichstag passes the fourth naval law, March 1908, about 52.52 N 13.38 E", basis: sourced, why: "030.28 gives the Reichstag and the law approved on 27 March 1908." }
+    london-1909: { name: London, what: "Asquith's compromise: eight dreadnoughts, four at once and four if Germany builds on, February 1909, about 51.50 N 0.12 W", basis: reconstruction, why: "030.29 and 030.30 give the cabinet's compromise and the vote, not the town; Westminster stands for them." }
+  unmarked:
+    North Sea: "the sea the two fleets were built for, in the frame, with no event on it"
+the-panther-at-agadir:
+  bbox: [-14.0, -6.0, 24.0, 55.0]
+  zones: [germany-1911, alsace-lorraine-1871, france-1911, morocco-1905, britain-1878, austria-hungary-1908, italy-1871, ottoman-1881, other-states-1871, belgium-1839, netherlands-1839, luxembourg-1867, serbia-1878, montenegro-1878, greece-1881, bulgaria-1885, romania-1878, russia-1905]
+  markers:
+    fez-1911: { name: Fez, what: "a French column sent at the end of April 1911 occupies the city, about 34.06 N 5.00 W", basis: sourced }
+    belgrade-1911: { name: Belgrade, what: "Serbian officers found the Black Hand, 9 May 1911, about 44.82 N 20.46 E", basis: sourced, why: "the statutes are dated Belgrade, 9 May 1911 (030.35)." }
+    agadir: { name: Agadir, what: "the gunboat Panther anchors, 1 July 1911, about 30.42 N 9.60 W", basis: sourced }
+    berlin-1911: { name: Berlin, what: "Kiderlen asks for the whole French Congo, 15 July 1911, about 52.52 N 13.40 E", basis: reconstruction, why: "030.39 has Cambon come to see Kiderlen, the foreign secretary; names.yaml gives Jules Cambon as ambassador at Berlin, so the talk was at Berlin." }
+    london-1911: { name: London, what: "Lloyd George warns Germany at the Mansion House, 21 July 1911, about 51.51 N 0.09 W", basis: sourced }
+    french-congo: { name: Neukamerun, what: "French Congo land ceded to Kamerun, 4 November 1911, about 1.5 N 16.0 E", basis: reconstruction, why: "030.41 and 030.42 give the cession by its area and its outlets on the Congo River, not a point; the icon stands in the ceded land near the Congo, as zone germany-1911 draws it." }
+  unmarked:
+    Paris: "the French government, a step in a sentence"
+    Larache: "Spain's landing of 8 June, one clause, which the page does not turn on"
+    Lake Chad: "the small strip France gained, named in a clause"
+    Congo River: "the outlets of the ceded land, named with it"
+italy-in-libya:
+  bbox: [5.0, 29.5, 30.0, 47.5]
+  zones: [italy-1911, ottoman-1911, egypt-1882, france-1881, austria-hungary-1908, germany-1871, alsace-lorraine-1871, other-states-1871, britain-1878, greece-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878]
+  markers:
+    tripoli: { name: Tripoli, what: "Italian ships shell the city and sailors take it, 3 October 1911, about 32.89 N 13.19 E", basis: sourced }
+    homs: { name: Khoms, what: "taken by the Italians, October 1911, about 32.65 N 14.26 E", basis: sourced }
+    benghazi: { name: Benghazi, what: "taken by the Italians, October 1911, about 32.12 N 20.07 E", basis: sourced }
+    derna: { name: Derna, what: "taken by the Italians, October 1911, about 32.77 N 22.64 E", basis: sourced }
+    tobruk: { name: Tobruk, what: "taken by the Italians, October 1911, about 32.08 N 23.96 E", basis: sourced }
+    rhodes: { name: Rhodes, what: "the Ottoman garrison surrenders, 16 May 1912, about 36.43 N 28.22 E", basis: sourced, why: "the day is the picture caption of Italo-Turkish_War.wiki (030.53)." }
+    ouchy: { name: Ouchy, what: "Italy and the Ottomans make peace, 18 October 1912, about 46.51 N 6.63 E", basis: sourced }
+  unmarked:
+    Racconigi: "the Russo-Italian bargain of 1909, background in a clause"
+    Lausanne: "named with Ouchy"
+    Tripolitania: "a region the zones show"
+    Cyrenaica: "a region the zones show"
+    Dodecanese: "the twelve islands the zone italy-1911 draws; Rhodes marks them"

@@ -1,0 +1,100 @@
+# map.yaml of section 070: the cartographer and the map auditor read it. By page id.
+# No border moves in this section: every page shows the states as the treaties of 1913 left them (map-design.yaml,
+# the zones dated "1913 to 1914", "1912 to 1914" and "1871 to 1914"). No route is drawn: no source read gives the
+# stations of a march, only the places where troops were (Wasserbillig and Remich, Gemmenich), and the armies'
+# roads into Luxembourg and Belgium are ww1-west-1914-1915's.
+# A marker without `what` is a place whose id stands on pages of other dates: it takes a label and no note, as
+# "Zones and markers from page to page" in agents/pages.md says. Its `why` gives only where it stands and its colour.
+serbia-answers:
+  bbox: [13.0, 41.5, 33.0, 61.0]
+  zones: [russia-1905, austria-hungary-1908, germany-1871, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
+  markers:
+    st-petersburg-1914: { name: St Petersburg, basis: sourced, why: "about 59.94 N 30.31 E; in the russia colour. Label only." }
+    belgrade-1914: { name: Belgrade, basis: sourced, why: "about 44.82 N 20.46 E; in the serbia colour. Label only." }
+    semlin-1914: { name: Zemun, what: "Giesl crosses here from Belgrade, 6:40 p.m., 25 July 1914", basis: sourced, rank: 2, why: "about 44.84 N 20.41 E, across the Sava from Belgrade, on the Austro-Hungarian side; in the austria-hungary colour. Fay gives the train's hours (070.3). It leads over Belgrade where the two stand on each other." }
+    kragujevac-1914: { name: Kragujevac, what: "Serbian government moves here from Belgrade, 25 July 1914", basis: sourced, why: "about 44.01 N 20.91 E; in the serbia colour (070.3, 070.4)." }
+    vienna-1914: { name: Vienna, basis: sourced, why: "about 48.21 N 16.37 E; in the austria-hungary colour. Label only." }
+  unmarked:
+    Krasnoye Selo: "the camp where the ministers sat before the tsar on 25 July, some 25 km from St Petersburg: the capital's marker stands for the Russian government, and an eighth place would crowd it"
+    Budapest: "Giesl telephones Tisza there; the text passes through"
+    Kyiv: "a military district named in the Russian resolution, not a place the page turns on; so too Odesa, Moscow and Kazan"
+
+war-on-serbia:
+  bbox: [-6.0, 41.0, 27.0, 56.5]
+  zones: [britain-1878, france-1912, alsace-lorraine-1871, germany-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, russia-1905, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
+  markers:
+    london-1914: { name: London, basis: sourced, why: "about 51.51 N 0.13 W; in the britain colour. Label only." }
+    berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
+    vienna-1914: { name: Vienna, basis: sourced, why: "about 48.21 N 16.37 E; in the austria-hungary colour. Label only." }
+    belgrade-shelled-1914: { name: Belgrade, what: "Shelled from across the river by 29 July 1914", basis: sourced, why: "about 44.82 N 20.46 E; in the serbia colour. Fay has the news reach Sazonov on 29 July (070.11); no source that counts gives the hour or the guns' site, so the note gives the day alone." }
+    nis-1914: { name: Niš, what: "Vienna's declaration of war arrives, 28 July 1914", basis: sourced, why: "about 43.32 N 21.90 E; in the serbia colour (070.10)." }
+  unmarked:
+    Kovin: "Temes-Kubin, where Berchtold told Franz Joseph the Serbs had fired on his troops: a claim the text reports, not an event the map turns on"
+    Danube: "the river Belgrade was shelled across; the base map draws it, and the text names it"
+    Sava: "as the Danube"
+    Rome: "Italy welcomes Grey's conference in a clause; Paris likewise, where France is slow to answer"
+    St Petersburg: "Russia puts the conference aside for direct talks in a clause; the capital is marked on the pages before and after"
+
+russia-mobilises:
+  bbox: [11.0, 42.0, 34.0, 61.0]
+  zones: [russia-1905, germany-1871, austria-hungary-1908, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, ottoman-1913, italy-1912, other-states-1871]
+  markers:
+    berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
+    vienna-1914: { name: Vienna, basis: sourced, why: "about 48.21 N 16.37 E; in the austria-hungary colour. Label only." }
+    st-petersburg-1914: { name: St Petersburg, basis: sourced, why: "about 59.94 N 30.31 E; in the russia colour. Label only." }
+    peterhof-1914: { name: Peterhof, what: "Nicholas II orders general mobilisation, 30 July 1914", basis: sourced, rank: 2, why: "about 59.88 N 29.91 E, on the gulf west of St Petersburg; in the russia colour (070.14). It leads over St Petersburg where the two stand on each other." }
+    belgrade-1914: { name: Belgrade, basis: sourced, why: "about 44.82 N 20.46 E; in the serbia colour. Label only: the city Bethmann Hollweg's 'pledge plan' would have Austria-Hungary hold." }
+  unmarked:
+    London: "Lichnowsky's report that Britain would not stay out reaches Berlin; the text passes through"
+    Budapest: "Tisza is to be consulted on 31 July; the text passes through"
+
+ultimatums:
+  bbox: [-2.0, 45.0, 32.0, 61.0]
+  zones: [france-1912, alsace-lorraine-1871, germany-1871, britain-1878, belgium-1839, netherlands-1839, luxembourg-1867, russia-1905, austria-hungary-1908, italy-1912, serbia-1913, romania-1913, other-states-1871]
+  markers:
+    berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
+    st-petersburg-1914: { name: St Petersburg, basis: sourced, why: "about 59.94 N 30.31 E; in the russia colour. Label only." }
+    paris-1914: { name: Paris, basis: sourced, why: "about 48.86 N 2.35 E; in the france colour. Label only." }
+    toul-1914: { name: Toul, what: "Secret German demand to hold it as a pledge, 31 July 1914", basis: sourced, why: "about 48.68 N 5.89 E; in the france colour (070.18)." }
+    verdun-1914: { name: Verdun, what: "A pledge Germany meant to ask of France, 31 July 1914", basis: sourced, why: "about 49.16 N 5.38 E; in the france colour (070.18)." }
+  unmarked:
+    the French frontier: "France's covering troops are held back from it (070.19). The sources differ on the distance and give no line the map could draw, so the text tells it and the map does not"
+    Dunkirk: "Poincaré and Viviani land there on 29 July; the text passes through"
+
+luxembourg:
+  bbox: [0.0, 38.0, 31.0, 54.5]
+  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, italy-1912, russia-1905, ottoman-1913, serbia-1913, montenegro-1913, albania-1913, bulgaria-1913, romania-1913, greece-1913, other-states-1871]
+  markers:
+    luxembourg-1914: { name: Luxembourg, what: "German troops take the bridges and the country, 2 August 1914", basis: sourced, rank: 2, why: "about 49.61 N 6.13 E, the city; in the luxembourg colour (070.22). It leads over Brussels where the two stand on each other." }
+    brussels-demand-1914: { name: Brussels, what: "German note demands passage, 7 p.m., 2 August 1914", basis: sourced, why: "about 50.85 N 4.35 E; in the belgium colour (070.23)." }
+    constantinople-1914: { name: Istanbul, what: "Secret German–Ottoman alliance, dated 2 August 1914", basis: sourced, why: "about 41.01 N 28.98 E; in the ottoman colour. The treaty bears the place and the date (070.24); the July Crisis article dates the signing to 30 July, and the text says so." }
+    rome-1914: { name: Rome, what: "Italy tells Berlin it will stay neutral, 1 August 1914", basis: sourced, why: "about 41.90 N 12.50 E; in the italy colour. By 1 August San Giuliano had answered Germany (070.25)." }
+    berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
+  unmarked:
+    Wasserbillig: "a bridge German troops held early on 2 August; the Luxembourg marker stands for the country, and the two bridges would stand on it"
+    Remich: "as Wasserbillig"
+    London: "the Kaiser's brief halt on Lichnowsky's false report from London is a clause"
+
+war-on-france:
+  bbox: [-4.0, 46.0, 16.0, 55.5]
+  zones: [britain-1878, france-1912, alsace-lorraine-1871, germany-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, italy-1912, other-states-1871]
+  markers:
+    berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
+    paris-1914: { name: Paris, basis: sourced, why: "about 48.86 N 2.35 E; in the france colour. Label only." }
+    brussels-refusal-1914: { name: Brussels, what: "Belgium refuses passage, 7 a.m., 3 August 1914", basis: sourced, why: "about 50.85 N 4.35 E; in the belgium colour (070.26)." }
+    london-1914: { name: London, basis: sourced, why: "about 51.51 N 0.13 W; in the britain colour. Label only." }
+  unmarked:
+    Vosges: "where Germany's declaration alleged French troops had crossed; the text reports the claim and Fay's judgement of it"
+    Wesel: "with Karlsruhe and Nuremberg, the towns French airmen were alleged to have flown over; the text names them once"
+
+britain-at-war:
+  bbox: [-4.0, 47.5, 16.0, 55.5]
+  zones: [britain-1878, france-1912, alsace-lorraine-1871, germany-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1908, other-states-1871]
+  markers:
+    london-1914: { name: London, basis: sourced, why: "about 51.51 N 0.13 W; in the britain colour. Label only." }
+    berlin-1914: { name: Berlin, basis: sourced, why: "about 52.52 N 13.40 E; in the germany colour. Label only." }
+    gemmenich-1914: { name: Gemmenich, what: "First report of German troops in Belgium, 4 August 1914", basis: sourced, rank: 2, why: "about 50.74 N 5.99 E, on the Belgian frontier east of Liège; in the belgium colour (070.30). It leads over Liège where the two stand on each other." }
+    liege-1914: { name: Liège, what: "Fortress Germany must seize early, August 1914", basis: sourced, why: "about 50.63 N 5.57 E; in the belgium colour (070.31). The note tells the plan, not a fight: the attack on Liège is ww1-west-1914-1915's." }
+  unmarked:
+    Brussels: "Belgium's appeal is a clause; Brussels is marked on the two pages before"
+    Vienna: "Austria-Hungary's later declarations of 6 and 12 August are a clause"

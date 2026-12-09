@@ -17,3 +17,4 @@
 - step pre-plan-check: done, 2026-12-08 — the editor passed the lists and they are agreed.
 - session pre-plan-20261208T230801-8bd535d4: ended
 - cost so far: 6.49 usd (outline, pre-plan)
+- overseer's repair, 2026-12-09: map-design.yaml — `greece-1881` and `ottoman-1881` now list section 010 and the page `reinsurance-and-the-fall`, and `greece-1864` and `ottoman-1878` no longer list that page. The page is dated 1884, and the fact checker of 010 showed from Congress_of_Berlin.wiki that Thessaly and Arta went to Greece in 1881; the section's coordinator could not take the 1881 zones while the design kept them from 010, and no task sends a plan's failure to the map architect.

@@ -1,0 +1,479 @@
+# Claims of section 060, sarajevo. Researcher: researcher-060.
+# Fay = S. B. Fay, The Origins of the World War, 2 vols, second edition revised (first 1928), the archive.org OCR
+# file; vol. II ch. I-V and the opening of ch. VI were read, with his "Supplementary Notes" of the second edition.
+# Fay is the one scholarly source of the section, as the source map says; Newman, Foster and Mombauer are unread.
+# Fay is used with one work only, but his supplementary notes revise his own account of what Hoyos told the
+# Germans on 5 July: claim 060.25 gives the revision.
+# Independence: Fay follows the Sarajevo trial record (Pharos) for the plot and the journey; Wikipedia follows
+# Owings (the same trial record) and Dedijer, who also drew on survivors and on Serbian documents captured later.
+# The route and the arms are made agreed on Fay and Dedijer as two readings; the days of the journey rest on
+# Dedijer and Owings alone (Wikipedia), and stand single.
+# Where Fay's quotes stand (vol. II, by Fay's running heads and pages): the-plot, ch. II "Recent Revelations"
+# (pp. 68-70: the Black Hand, Ljuba Jovanovic), "The Revolutionary Movement in Bosnia" (pp. 96-97: Mlada Bosna),
+# "Preparation of the Plot in Belgrade" and "Journey of the Assassins" (pp. 114-120), ch. III "Mr. Pashitch and the
+# Black Hand" and "The Serbian Neglect to Arrest the Accomplices" (pp. 145-147), and vol. II Supplementary Notes
+# (pp. 566-567: 060.10, 060.20, 060.25), which this file prints after vol. I; sarajevo-28-june, ch. II "The
+# Assassination, June 28, 1914" (pp. 121-127); the-blank-cheque, ch. IV "The Legend of the Potsdam Council" and "The
+# Persons Alleged to Be Present" (pp. 167-177, with Kiel on p. 173), ch. V "The Potsdam Conversations, July 5 and 6" and "Conclusions as
+# to Germany's Attitude" (pp. 209-223); vienna-decides, ch. IV "The Real Reasons for Delay" (p. 177, the harvest),
+# ch. V "Emperor Francis Joseph" (p. 188), "Berchtold's Efforts to Convert Tisza" (pp. 225-233), "Wiesner's Report of
+# July 13" (p. 236), "The Conversion of Tisza" and "Austrian Efforts to Deceive Europe" (pp. 239-244);
+# the-ultimatum, ch. V "The Ultimatum" (pp. 266-273), ch. VI "Poincare's Visit to Russia" (pp. 277-278), ch. VII
+# "Framing the Serbian Reply" (p. 336).
+claims:
+  # --- the-plot ---
+  - id: "060.1"
+    type: Person
+    says: "Gavrilo Princip, Nedeljko Čabrinović and Trifko Grabež, young Bosnian Serbs of the movement called Young Bosnia (Mlada Bosna), were in Belgrade in the spring of 1914 and planned to kill Franz Ferdinand on his visit to Bosnia."
+    standing: agreed
+    pages: [the-plot]
+    quotes:
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "by his friend and fellow Young Bosnia member [[Nedeljko Čabrinović]] … At the time the two young Bosnian Serbs were in Belgrade eager to return to … Princip asked another friend [[Trifko Grabež]] to join the plot"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "It was known as Mlada Bosna (Young Bosnia). It was impatient with the politicians … the three assassins finally left Belgrade for Sarajevo"
+  - id: "060.2"
+    type: Person
+    says: "The Black Hand, 'Union or Death', was led in 1914 by Colonel Dragutin Dimitrijević, chief of the intelligence department of the Serbian General Staff. Wikipedia gives his byname, Apis."
+    standing: agreed
+    pages: [the-plot]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "revolutionary society, Ujedinjenje Hi Smrt (Union or Death), commonly known as the … Its organizer, and its leader and moving spirit in 1914, was no less a person than the Chief of the Intelligence Department"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Chief of Serbian Military Intelligence Colonel [[Dragutin Dimitrijević]], known more commonly as Apis"
+  - id: "060.3"
+    type: Event
+    says: "In Belgrade, Black Hand men armed and trained the three: Milan Ciganović, acting for Major Vojislav Tankosić, gave them revolver practice in a park near Belgrade, and gave them six bombs, four Browning pistols, cyanide and a map; Fay has the money for the pistols come from Tankosić and Dimitrijević. The day of the delivery is in claim 060.6."
+    standing: agreed
+    pages: [the-plot]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "who got from Dimitrijevitch the money with which to … Ciganovitch also gave the students revolver practice in a shooting park near Belgrade … Ciganovitch provided them with six bombs from his room, four Browning pistols"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "They practised shooting a few rounds of scarce and expensive … in a park near Belgrade. … The rest of the weapons were finally delivered on 26 May. … not only provided six [[hand grenade]]s and four new [[John Browning|Browning]] FN Model 1910 automatic pistols"
+  - id: "060.4"
+    type: Event
+    says: "At the end of May the three left Belgrade by boat up the Sava to Šabac, where the frontier officer Major (Wikipedia: Captain) Popović helped them on, and went by train to Loznica on the Drina frontier. The days are in claim 060.6."
+    standing: agreed
+    pages: [the-plot]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "From Belgrade to Shabats, the three assassins went up the Save by boat … went by train to Lozhnica and delivered to the frontier captain the card from Major Popovitch … At the end of May, when they were ready to start"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Princip, Grabež, and Čabrinović left Belgrade by boat on 28 May and traveled along the [[Sava]] river to [[Šabac]] … When Princip, Grabež, and Čabrinović reached [[Loznica]] on 29 May"
+  - id: "060.5"
+    type: Event
+    says: "From Loznica, Čabrinović crossed alone at Zvornik with a false pass, while a Serbian exciseman took Princip and Grabež with the weapons over the Drina by the river islands: Isaković's Island in Wikipedia, 'the Bosnian Islands' in Fay."
+    standing: agreed
+    pages: [the-plot]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "that Chabrinovitch should take the false pass and go on to … Serbian exciseman who smuggled them over the Drin by way of the Bosnian Islands"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Princip told Čabrinović to go alone to [[Zvornik]] … led Princip and Grabež by foot to Isaković's Island, a small island in the middle of the [[Drina]] river that separated Serbia from Bosnia"
+  - id: "060.6"
+    type: Event
+    says: "The days of the journey, as Wikipedia gives them after Owings and Dedijer: the rest of the weapons were delivered in Belgrade on 26 May; the three left Belgrade by boat on 28 May and reached Loznica on 29 May; Princip and Grabež reached Isaković's Island on 31 May, crossed into Austria-Hungary on the evening of 1 June and reached Tuzla on 3 June; the three reached Sarajevo on 4 June; Ilić went to Tuzla for the weapons on 14 June and took them from Jovanović at Doboj on 15 June. Fay gives no days; he quotes Jevtić that they came into Bosnia three weeks before 28 June."
+    standing: single
+    pages: [the-plot]
+    quotes:
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "The rest of the weapons were finally delivered on 26 May. … Princip, Grabež, and Čabrinović left Belgrade by boat on 28 May … When Princip, Grabež, and Čabrinović reached [[Loznica]] on 29 May … They and their weapons reached the island on 31 May. … Princip and Grabež crossed into Austria-Hungary on the evening of 1 June. … until on 3 June they arrived in Tuzla … On arriving in Sarajevo on 4 June, Princip, Grabež, and Čabrinović went their separate ways. … On 14 June, Ilić went to Tuzla to bring the weapons to Sarajevo. … On 15 June, the two went separately by train to [[Doboj]]"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Three weeks before Vidov-Dan [June 28th] these young people came through 'tunnels' to Bosnia"
+  - id: "060.7"
+    type: Event
+    says: "In Bosnia, men of the Narodna Odbrana passed Princip and Grabež and the weapons on to Tuzla, where they left the weapons with Miško Jovanović and went on by train to Sarajevo; some days later Danilo Ilić fetched the weapons by way of Doboj (the days are in claim 060.6) and hid them in his mother's house in Sarajevo."
+    standing: agreed
+    pages: [the-plot]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "They therefore begged Jovanovitch to hide the weapons in his house until some safer person should come … The three youths then went on safely by train from Tuzla to Sarajevo … Ilitch turned up, took charge of the precious package"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "They left the weapons in the hands of the Narodna Odbrana agent [[Miško Jovanović]] and rejoined Čabrinović. … On 14 June, Ilić went to Tuzla to bring the weapons to Sarajevo. … On 15 June, the two went separately by train to [[Doboj]]"
+  - id: "060.8"
+    type: Person
+    says: "Danilo Ilić, a Bosnian Serb in Sarajevo in touch with Princip, recruited local men for the attempt: Vaso Čubrilović, Cvjetko Popović and Muhamed Mehmedbašić."
+    standing: agreed
+    pages: [the-plot, sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Meanwhile at Sarajevo, Danilo Hitch, who had been in correspondence with Princip, soon recruited a number of local men"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "For the assassination Ilić recruited seventeen-year-old Sarajevo high-school student [[Vaso Čubrilović]], eighteen-year-old student [[Cvjetko Popović]], as well as Mehmed Mehmedbašić"
+  - id: "060.9"
+    type: Event
+    says: "What Pašić knew is disputed. Pašić denied in July 1914 any knowledge of the plot. Ljuba Jovanović, his minister of education, wrote in 1924 that at the end of May or beginning of June Pašić told the cabinet that persons were going to Sarajevo to kill Franz Ferdinand, and that orders to stop them at the Drina came too late. Fay accepts this and holds that Pašić knew of the plot only when it was nearly ready, had no part in making it, and that when and how he learned of it is not revealed. Dedijer dates to about 5 June a Narodna Odbrana report whose notes in Pašić's hand name Grabež and Tankosić. Albertini thought Ciganović his informant."
+    standing: disputed
+    pages: [the-plot]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "I do not remember whether it was at the end if May or the beginning of June … the instructions had reached them too late, because the … They probably had no knowledge of it until the preparations were nearly complete … Precisely when and how Mr. Pashitch learned of the plot has not been revealed from Serbian sources"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Pašić's handwritten notes from the briefing (estimated by Dedijer to have taken place on 5 June) included the nickname of one of the assassins … Prime Minister Pašić himself made these denials to ''[[Az Est]]'' on 7 July … in late May or early June, Prime Minister Pašić reviewed the plot of the impending assassination with members of his cabinet … Albertini concluded that the source of the information was most likely Milan Ciganović"
+  - id: "060.10"
+    type: Event
+    says: "On 21 June by Wikipedia, after Albertini, the Serbian minister in Vienna, Jovan Jovanović, gave the Austro-Hungarian finance minister Biliński a vague warning about the archduke's journey, which Biliński did not act on. Fay holds that Pašić sent the hint; Jovanović said in 1924 that he spoke on his own initiative."
+    standing: disputed
+    pages: [the-plot]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Pashitch conveyed some hint about it to Jovan Jovanovitch in Vienna, who thereupon gave the vague warning in general terms to Bilinski"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "On 21 June, Ambassador Jovanović met with Austro-Hungarian Finance Minister [[Leon Biliński]] … The Austro-Hungarian Finance Minister took no action based on Jovanović's remarks … In 1924, J. Jovanović went public stating that his warning had been made on his own initiative"
+  # --- sarajevo-28-june ---
+  - id: "060.11"
+    type: Person
+    says: "Archduke Franz Ferdinand was the heir to the throne of Austria-Hungary; General Oskar Potiorek was the military governor of Bosnia, and rode in the archduke's car."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "Archduke Franz Ferdinand, heir presumptive to the Austro-Hungarian throne"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "to the Throne was in full uniform, wearing all his decora- … On the seat facing them was General Potiorek, the … military Governor of Bosnia, who pointed out the"
+  - id: "060.12"
+    type: Event
+    says: "On Sunday 28 June 1914, St Vitus's Day (Vidovdan), Franz Ferdinand and his wife Sophie came by train from Ilidža to Sarajevo and, after a stop at the barracks, drove in an open car along the Appel Quay towards the Town Hall, with Potiorek and Count Harrach in their car."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "On Vidov-Dan, Sunday, June 28, 1914, the day opened … Franz Ferdinand and his party reached Sarajevo from Ilidze about 10 A. M."
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Franz Ferdinand and his party proceeded by train from [[Ilidža]] Spa to Sarajevo. … open sports car with its top folded down. Franz Ferdinand, Sophie, Governor Potiorek, and Lieutenant Colonel Count Franz von Harrach rode in this third car. … the motorcade was to leave the barracks for the town hall by way of the Appel Quay"
+  - id: "060.13"
+    type: Event
+    says: "Ilić posted the assassins along the Appel Quay, the route of the cars: Mehmedbašić and Vaso Čubrilović first, with Čabrinović on the river side, and Princip further along by the Latin Bridge (in Fay from the first, in Wikipedia after Owings only after the bomb). The places of the first three are in claim 060.37."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Along the Appel Quay, which was the route the … Vaso Chubrilovitch and Chabrinovitch were on the river side near the Cumurja Bridge … Further along the Quay Princip at first stood near the Latin Bridge"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Ilić positioned the six assassins along the motorcade route … Ilić had placed Vaso Čubrilović next to Mehmedbašić … Ilić had placed Nedeljko Čabrinović on the opposite side of the street near the [[Miljacka]] river … decided to move to a position near the Latin Bridge"
+  - id: "060.14"
+    type: Event
+    says: "Čabrinović threw his bomb at the archduke's car; it bounced off the folded hood (or, in one account Fay gives, the archduke threw it off) and exploded under the next car. Čabrinović took his poison, jumped into the nearly dry river and was seized."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Just as they were approaching the Cumurja Bridge … fell onto the folded hood of the uncovered car and bounced off … partly wrecking the fol- … Chabrinovitch sprang over the wall into the river-bed"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Franz Ferdinand's car approached and Čabrinović threw his bomb. The bomb bounced off the folded back convertible cover into the street. … The bomb's timed detonator caused it to explode under the next car … Čabrinović swallowed his [[cyanide pill]] and jumped into the Miljacka river."
+  - id: "060.15"
+    type: Figure
+    says: "The bomb wounded 16 to 20 people by Dedijer; Fay names Lieutenant-Colonel Merizzi of Potiorek's staff and 'several bystanders'."
+    standing: single
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "and wounding 16–20 people"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "seriously wounding Lieut.-Col. Merizzi and several bystanders"
+  - id: "060.16"
+    type: Event
+    says: "At the Town Hall the archduke broke into the mayor's speech in anger; afterwards it was decided that he would visit the wounded at the hospital, and that the cars would drive fast straight along the Appel Quay rather than by the narrow Franz Josef Street of the programme. Potiorek did not tell the drivers."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "roughly interrupted the Mayor … The Archduke insisted that he wanted to visit the hospital … should reach the hospital and Museum by driving rapidly straight along the Appel Quay"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "interrupting a prepared speech of welcome by Mayor [[Fehim Čurčić]] … Franz Ferdinand and Sophie gave up their planned program in favour of visiting the wounded from the bombing, at the hospital. … However, Potiorek failed to communicate his decision to the drivers."
+  - id: "060.17"
+    type: Event
+    says: "At the Latin Bridge the leading car turned right into Franz Josef Street by the old programme, and the archduke's driver (Leopold Lojka, in Wikipedia) followed; Potiorek called out that it was the wrong way, and the car stopped at the corner where Princip stood. Fay has the driver brake to back up; Wikipedia, after Simpson, has him stall the engine."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "The Archduke's chauffeur started to follow it, but Potiorek called out. … The chauffeur put on the brakes in order to back up."
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "took a right turn at the [[Latin Bridge]] just as the two drivers ahead of him had done … he accidentally stalled the engine close to where Princip was standing"
+  - id: "060.18"
+    type: Event
+    says: "Princip stepped up and fired two shots at point-blank range: the first hit Franz Ferdinand in the neck, the second Sophie in the abdomen. Both were dead by about 11:30 a.m.: Sophie on reaching the governor's residence (the Konak), Franz Ferdinand minutes later."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "He stepped forward and fired two shots point blank. One pierced the Archduke’s neck … entered the abdomen of Sophie Chotek … about 11:30 A. M., St. Vitus’s Day, Sunday, June 28, 1914"
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "the first bullet wounded the Archduke in the [[jugular vein]], the second inflicted an abdominal wound on the Duchess … Sophie was dead on arrival at the Governor's residence, and Franz Ferdinand died 10 minutes later."
+  - id: "060.19"
+    type: Event
+    says: "Princip took his poison, which he threw up, and was seized and arrested on the spot; Čabrinović too was arrested."
+    standing: agreed
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Princip swallowed the poison, but threw it up immediately in great pain"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "Čabrinović and Princip took cyanide, but it only sickened them. Both were arrested."
+  # --- the-blank-cheque ---
+  - id: "060.20"
+    type: Event
+    says: "Count Alexander Hoyos, of Berchtold's foreign office, took Berchtold's memorandum on the Balkans and Franz Joseph's own letter to Wilhelm II from Vienna to Berlin, arriving on the morning of Sunday 5 July. The letter closed by calling for the end of Serbia as a power factor."
+    standing: agreed
+    pages: [the-blank-cheque]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Hoyos arrived in Berlin about 9:30 a.m. … This royal letter, together with Berchtold’s completed memorandum and postscript, were dispatched to Berlin"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "In order to ensure Germany's full support, Hoyos visited Berlin on 5 July. … Finally, Emperor Franz Joseph added his own letter to Emperor Wilhelm II which closed with advocating the end of Serbia as a political power factor."
+  - id: "060.21"
+    type: Event
+    says: "On 5 July, at lunch at Potsdam (in the New Palace, by Szögyény's report as Fay prints it), Wilhelm II told the Austro-Hungarian ambassador Szögyény that Austria-Hungary could reckon on Germany's full support even if it came to war with Russia, that action against Serbia should not be delayed, and that he would consult Chancellor Bethmann Hollweg, whom he was sure would agree."
+    standing: agreed
+    pages: [the-blank-cheque]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "invitation to lunch today at noon in the New Palace … His Majesty authorized me to report that in this case also we could reckon on Germany’s full support … he thought such action ought not to be delayed"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "After meeting with Szögyény on 5 July, the German Emperor informed him that his state could … Even if Russia were to act in defence of Serbia, Wilhelm promised that Germany would do everything in its power, including war, to support Austria-Hungary."
+  - id: "060.22"
+    type: Event
+    says: "On 6 July Bethmann Hollweg, with Zimmermann and in the presence of Hoyos, repeated the promise to Szögyény: Austria must judge what to do about Serbia, and whatever it decided, Germany would stand behind it as ally and friend. The Kaiser left on his North Sea cruise, by way of Kiel."
+    standing: agreed
+    pages: [the-blank-cheque]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "but saw the Kaiser at Kiel on the latter’s way to his Northern cruise … after an interview with Bethmann on thie morning of July 6, at which Hoyos and Zimmermann were present … Austria must judge what is to be done to clear up her relation with Serbia"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "On 6 July, Bethmann Hollweg and Zimmermann further repeated the promise of Wilhelm's … the Kaiser left on his annual North Sea cruise"
+  - id: "060.23"
+    type: Event
+    says: "Whether Berlin urged Vienna to strike at once is disputed. Szögyény reported on 6 July that Bethmann Hollweg, like the Kaiser, held immediate action against Serbia the best solution, and Fischer (in Wikipedia) has Bethmann strongly advise war. Fay finds no trace of this in Bethmann's own telegrams or Falkenhayn's letter."
+    standing: disputed
+    pages: [the-blank-cheque]
+    quotes:
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "Although Bethmann Hollweg stated that the decision for war or peace was in Austria's hands, he strongly advised that Austria-Hungary choose the former."
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Szogyeny then went on to make other assertions of which there is no trace in Falkenhayn’s letter or in Beth- … regards an imme- diate action by Austria against Serbia as the most radical and best solution"
+  - id: "060.24"
+    type: Event
+    says: "Whether a council at Potsdam on 5 July decided on war is disputed. Wikipedia, after Fischer, has Bethmann Hollweg, Zimmermann, Falkenhayn and the heads of the military and naval cabinets endorse the Kaiser's promise at the New Palace that day; Fay calls the 'Potsdam Council' a wartime legend, cited for Article 231, and shows that men said to have attended were elsewhere."
+    standing: disputed
+    pages: [the-blank-cheque]
+    quotes:
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "At another meeting held on 5 July, this one at the [[New Palace, Potsdam]], Bethmann Hollweg"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "it may seem superfluous again to refute the legend that … If there had really been an important Conference, such as the Potsdam Council myth describes"
+  - id: "060.25"
+    type: Event
+    says: "What the promise was meant to allow is disputed. Fay: Berlin gave Vienna a free hand and lost control of events, its leaders 'not criminals plotting the World War' but 'simpletons' who put events into Berchtold's hands; in his second edition he grants that Hoyos left the Germans a somewhat clearer idea of Vienna's aims than he first said. Fischer: the German leaders deliberately risked a continental war, and the 'blank cheque' decided Austria-Hungary's course. Albertini held it decisive; Hillgruber saw a calculated risk to break the Entente; Clark: Berlin and Vienna sought a local war to punish Serbia and knowingly risked war with Russia. In July Wilhelm expected the war to stay local."
+    standing: disputed
+    pages: [the-blank-cheque]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "I am inclined to think that the impression which the three Germans received directly or indirectly from Hoyos … They gave Austria a free hand and made the grave mistake … were not criminals plotting the World War; they were simpletons"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "of German support up to and including war was to be the main determining factor in Austro-Hungarian policy in July 1914 … whereas Wilhelm believed that an armed conflict between Austria-Hungary and Serbia would be purely local"
+      - file: Historiography_of_the_causes_of_World_War_I.wiki
+        kind: wikipedia
+        quote: "argued that in 1914, a \"calculated risk\" on the part of Berlin had gone awry … Clark argues that the Germanic powers sought a localised war to punish Serbia, but in doing so knowingly risked war with Russia. … Treated the German \"blank check\" as decisive without exculpating St Petersburg or Belgrade. … Argued that the German leadership deliberately risked a continental war in July 1914"
+  # --- vienna-decides ---
+  - id: "060.26"
+    type: Event
+    says: "At the joint council of ministers in Vienna on 7 July, Berchtold reported Germany's unconditional support; all but Tisza wanted demands on Serbia so far-reaching that their rejection was certain, an ultimatum made to be refused. Tisza won only that there would be no mobilisation before the demands were presented and rejected."
+    standing: agreed
+    pages: [vienna-decides]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "At the Ministerial Council of July 7, Berchtold … the demands presented to Serbia must be so far-reaching that … their rejection would be a foregone conclusion … there should be no mobilization until after specific demands"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "Except for Tisza, the Council intended to make such harsh demands that their rejection would be very probable. … All present, except Tisza, finally agreed that Austria-Hungary should present an ultimatum designed to be rejected."
+  - id: "060.27"
+    type: Person
+    says: "István Tisza, prime minister of Hungary, alone held out against a war with Serbia, warning that it would bring in Russia and a general war; he went back to Budapest after the council."
+    standing: agreed
+    pages: [vienna-decides]
+    quotes:
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "At that meeting of the Crown Council, all involved were in full favour of war except Tisza, the Hungarian Prime Minister. … Tisza warned that any attack on Serbia"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Tisza, however, who had to return to Budapest, feared that his own views against deliberately forcing war upon"
+  - id: "060.28"
+    type: Event
+    says: "On 14 July Tisza gave up his opposition and agreed to an ultimatum with a short time limit, on condition that Austria-Hungary seek no Serbian land beyond small frontier changes; that day Vienna assured Berlin that the ultimatum was written so that its acceptance was practically excluded."
+    standing: agreed
+    pages: [vienna-decides]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "On July 14 Berchtold finally succeeded in persuading Tisza to give up his opposition to an ultimatum with a short time-limit"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "By 14 July, Tisza agreed to support war … is being composed so that the possibility of its acceptance is ''practically excluded''"
+  - id: "060.29"
+    type: Event
+    says: "Why Tisza gave way is told differently: Fischer (in Wikipedia) has him fear that a policy of peace would lead Germany to give up the alliance of 1879; Fay gives Tisza's own words that he was now convinced war was needed, and Conrad's argument, put by Berchtold, that delay would give Serbia time to arm."
+    standing: disputed
+    pages: [vienna-decides]
+    quotes:
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "Tisza agreed to support war out of fear that a policy of peace would lead to Germany renouncing the [[Dual Alliance (1879)|Dual Alliance of 1879]]"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "I have found it hard to decide to advise in favor of war … Another decisive factor with Tisza was Berchtold’s re-"
+  - id: "060.30"
+    type: Event
+    says: "The ultimatum was held back until Poincaré had left Russia, and for the harvest: Fay names Berchtold's wish to wait until the harvest was in; Wikipedia, after Fromkin, has Conrad say that because of the harvest the earliest Austria could declare war was 25 July."
+    standing: agreed
+    pages: [vienna-decides]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "told’s desire to wait till die harvest had been gathered … matum should not be presented until it was certain that Poincare had left Russia"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "told Berchtold that due to his desire to get the summer harvest in, the earliest that Austria could declare war was 25 July. … it was considered undesirable to present the ultimatum until the visit was over"
+  - id: "060.31"
+    type: Event
+    says: "Vienna and Berlin acted as if all were calm: Franz Joseph went back to Ischl (on 7 July, by Fay), where Berchtold went to him; Berchtold had the chief of staff and the minister of war leave Vienna as if on holiday; the Kaiser was on his North Sea cruise, and Germany feigned ignorance of Vienna's intentions."
+    standing: agreed
+    pages: [vienna-decides]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "On July 7 the sad old man returned to his summer rest and repose at Ischl … would present its results to Francis Joseph at Ischl next … Berchtold arranged that the Austrian Chief of Staff and Minister of War should leave Vienna as if on"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "the Kaiser left on his annual North Sea cruise … Berchtold suggested that Austro-Hungarian leaders go on vacation … Germany wished to give the impression of its ignorance of Austro-Hungarian intentions"
+  - id: "060.32"
+    type: Event
+    says: "On 13 July Vienna's investigator, Wiesner, reported from Sarajevo that the evidence gave no support for the charge that the Serbian government had promoted the propaganda or the crime."
+    standing: agreed
+    pages: [vienna-decides]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Wiesner telegraphed from Sarajevo on July 13 that it"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "On 13 July, Austro-Hungarian investigators into the assassination of Franz Ferdinand reported to Berchtold that there was little evidence that the Serbian government had abetted the murders."
+  # --- the-ultimatum ---
+  - id: "060.33"
+    type: Event
+    says: "The French president Poincaré and prime minister Viviani visited Russia from 20 to 23 July 1914: Fay has Poincaré arrive at Kronstadt at 2 p.m. on 20 July and leave at 11 p.m. on 23 July."
+    standing: agreed
+    pages: [the-ultimatum]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "arranged that he should arrive at Kronstadt at 2 P. M. on July 20, and leave at 11 P. M. on July 23"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "French President Poincaré and Prime Minister [[René Viviani]] departed for Saint Petersburg on 15 July … arrived on 20 July … and departed on 23 July"
+  - id: "060.34"
+    type: Event
+    says: "The hour of the ultimatum was set so that the news would not reach St Petersburg before Poincaré was at sea: it was put back from 5 to 6 p.m. at Jagow's suggestion."
+    standing: agreed
+    pages: [the-ultimatum]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "last moment the hour was changed, at Jagow’s suggestion, from 5 to 6"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "Jagow ordered Berchtold to delay the ultimatum by an hour to make sure that the French President and Premier were at sea after their summit in St. Petersburg"
+  - id: "060.35"
+    type: Event
+    says: "At 6 p.m. on 23 July the Austro-Hungarian minister in Belgrade, Baron Giesl, handed the ultimatum to the Serbian ministers, Pašić being away; the reply was due by 6 p.m. on Saturday 25 July, forty-eight hours."
+    standing: agreed
+    pages: [the-ultimatum]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Finally at 6 o’clock Giesl arrived, handed in the Note, and said, … by 6 o’clock on Saturday, the day after tomorrow"
+      - file: July_Crisis.wiki
+        kind: wikipedia
+        quote: "On 23 July, the Austro-Hungarian Minister in Belgrade, Baron [[Wladimir Giesl von Gieslingen]], presented the ultimatum to the Serbian government. … In the absence of Nikola Pašić … Serbia was only given 48 hours to comply. … at the latest by 6 o'clock on Saturday evening, 25 July 1914"
+  # --- sarajevo-28-june, added in review ---
+  - id: "060.36"
+    type: Event
+    says: "The hours of the morning of 28 June: Fay has the party reach Sarajevo from Ilidža about 10 a.m.; Wikipedia, after Dedijer, gives 10:00 in the programme for the cars to leave the barracks, and 10:10 for Čabrinović's bomb."
+    standing: single
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Franz Ferdinand and his party reached Sarajevo from Ilidze about 10 A. M."
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "According to the program, at 10:00&nbsp;am, the motorcade was to leave the barracks … At 10:10&nbsp;am, … Franz Ferdinand's car approached and Čabrinović threw his bomb."
+  - id: "060.37"
+    type: Event
+    says: "Where the first three stood: Fay puts Mehmedbašić, Vaso Čubrilović and Čabrinović on the river side near the Ćumurija Bridge, with Ilić and Popović across the street near the Austro-Hungarian Bank; Wikipedia, after Dedijer, puts Mehmedbašić before the garden of the Mostar Café, Čubrilović beside him and Čabrinović further on, on the opposite side near the Miljacka."
+    standing: single
+    pages: [sarajevo-28-june]
+    quotes:
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "Vaso Chubrilovitch and Chabrinovitch were on the river side near the Cumurja Bridge. Ilitch and Po- povitch were across the street, near the Austro-Hungarian Bank."
+      - file: Assassination_of_Archduke_Franz_Ferdinand.wiki
+        kind: wikipedia
+        quote: "Danilo Ilić had placed him in front of the garden of the Mostar Café and armed him with a bomb. … Ilić had placed Vaso Čubrilović next to Mehmedbašić … Further along the route, Ilić had placed Nedeljko Čabrinović on the opposite side of the street near the [[Miljacka]] river"
+not_found:
+  - page: vienna-decides
+    says: "No source read says the Austro-Hungarian soldiers were on harvest leave. Fay and July_Crisis.wiki give the harvest only as a reason for the delay (claim 060.30). Searched Fay vol. II ch. IV-V for harvest, leave, furlough and vacation, and every Wikipedia file for harvest and on leave."

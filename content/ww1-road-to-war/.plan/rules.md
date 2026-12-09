@@ -47,6 +47,12 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
 - **The neighbour `ataturk-turkish-republic` tells the Libyan war and the Balkan Wars from Mustafa Kemal's place.**
   This story tells them as wars between states on the map of the region. It names the Ottoman volunteers in Libya
   in one line and does not tell Bulair.
+- **Thin claims, ruled on 9 December 2026.** A claim the story turns on that rests on Wikipedia alone is not told as
+  fact. No text says that the Congress of Berlin made Serbia, Romania and Montenegro independent (010.17): the three
+  are named as states, and their borders of 1878 are drawn. No text calls Lule Burgas the largest battle in Europe
+  between 1871 and 1914 (040.14), or the Bregalnica the largest battle of its war (040.33); the Bregalnica's days,
+  30 June to 8 July 1913, stay on its card. What the German meeting of 8 December 1912 meant (040.23) is told as an
+  open question in one or two sentences, each reading with the historian who holds it, and none as the page's own.
 - **Dates are in the new calendar,** with no Julian date.
 
 ## Words and names

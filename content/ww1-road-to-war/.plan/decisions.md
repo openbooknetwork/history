@@ -38,3 +38,5 @@
 - step map-design: done again, 2026-12-09 — the design on the box [-11, 29, 46, 62]; the plans of 020 to 070 brought to it and checked.
 - session plan-20261209T072211-7c80ed91: ended
 - cost so far: 108.91 usd in the agents' records (11 agents were stopped and left no record)
+- overseer's repair, 2026-12-09: map-design.yaml — new colours for italy, belgium, ottoman (and eastern-rumelia, its hatch), romania, bulgaria, greece and other-states. The finished build printed seven warnings of two families that look alike on a page (colour distance under 30 with one pattern), and the story passes only with no warning but those of images. The colours were searched with the engine's own measure, each near its family's old hue, against every family of the same pattern on a shared page. No check of the plan workflow asks the map architect for this.
+- session plan-20261209T145234-d58cfa27: ended — the colours applied to story.yaml; 040's plan checked again.

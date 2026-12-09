@@ -58,22 +58,22 @@ families:
   - id: italy
     state: "The Kingdom of Italy, with the Libyan coast and the Dodecanese from 1911 and 1912, and Libya after the peace of Ouchy."
     priority: 2
-    color: "#7d8a2e"
-    color_dark: "#b3c25a"
+    color: "#72a31f"
+    color_dark: "#b2e160"
     aliases: ["italian"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
   - id: ottoman
     state: "The Ottoman Empire, without the lands it held in name only: Egypt, Tunis, Eastern Rumelia, Bosnia and Herzegovina."
     priority: 17
-    color: "#8e3b46"
-    color_dark: "#d9707f"
+    color: "#6f153f"
+    color_dark: "#d72d7c"
     aliases: ["ottomans"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
   - id: eastern-rumelia
     state: "Eastern Rumelia, the autonomous Ottoman province of 1878 to 1885, drawn in the Ottoman colour with a hatch."
     priority: 1
-    color: "#8e3b46"
-    color_dark: "#d9707f"
+    color: "#6f153f"
+    color_dark: "#d72d7c"
     pattern: hatch
     sections: ["010"]
   - id: egypt
@@ -94,15 +94,15 @@ families:
   - id: bulgaria
     state: "Bulgaria: the principality of 1878, with Eastern Rumelia from 1885, independent from 5 October 1908."
     priority: 9
-    color: "#2a9d8f"
-    color_dark: "#6fd1c4"
+    color: "#24bcbc"
+    color_dark: "#7ae6e6"
     aliases: ["bulgarian"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
   - id: romania
     state: "Romania, independent from the Treaty of Berlin of 1878."
     priority: 10
-    color: "#e07b39"
-    color_dark: "#f5a978"
+    color: "#5e4226"
+    color_dark: "#b7824e"
     aliases: ["romanian"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
   - id: montenegro
@@ -116,8 +116,8 @@ families:
   - id: greece
     state: "The Kingdom of Greece."
     priority: 12
-    color: "#2f6a9f"
-    color_dark: "#6fa3d6"
+    color: "#1f35a3"
+    color_dark: "#6076e1"
     pattern: hatch
     aliases: ["greek"]
     sections: ["010", "020", "030", "040", "050", "060", "070"]
@@ -141,8 +141,8 @@ families:
   - id: belgium
     state: "Belgium, neutral by the treaty of 1839."
     priority: 14
-    color: "#e84393"
-    color_dark: "#fd79a8"
+    color: "#a69e59"
+    color_dark: "#d2cfac"
     aliases: ["belgian"]
     sections: ["010", "020", "030", "050", "060", "070"]
   - id: netherlands
@@ -163,8 +163,8 @@ families:
   - id: other-states
     state: "The other states of Europe, whose borders no page needs, drawn as one: Spain, Portugal, Switzerland, Denmark, Sweden and Norway."
     priority: 19
-    color: "#a39171"
-    color_dark: "#cbbb93"
+    color: "#a36a1f"
+    color_dark: "#e1a960"
     pattern: dots
     aliases: ["spain", "neutrals"]
     sections: ["010", "020", "030", "050", "060", "070"]

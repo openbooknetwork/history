@@ -40,3 +40,15 @@
 - cost so far: 108.91 usd in the agents' records (11 agents were stopped and left no record)
 - overseer's repair, 2026-12-09: map-design.yaml — new colours for italy, belgium, ottoman (and eastern-rumelia, its hatch), romania, bulgaria, greece and other-states. The finished build printed seven warnings of two families that look alike on a page (colour distance under 30 with one pattern), and the story passes only with no warning but those of images. The colours were searched with the engine's own measure, each near its family's old hue, against every family of the same pattern on a shared page. No check of the plan workflow asks the map architect for this.
 - session plan-20261209T145234-d58cfa27: ended — the colours applied to story.yaml; 040's plan checked again.
+- step maps: done, 2026-12-09 — 43 shared zones on the brief's box, audited; the maps of seven sections, audited.
+- step texts: done, 2026-12-09 — 38 texts.
+- step phases: none — no battle has phase pages.
+- step images: left for a machine that reaches Wikimedia Commons — the build ran with `--images later`, and 76 placeholders wait.
+- step facts: done, 2026-12-09 — every section fact-checked and reviewed.
+- step edit: done, 2026-12-09 — the editor passed, five rounds.
+- step read: done, 2026-12-09 — the reader passed in its third round; its report names two faults of the plan it left: pages that step back in time (britain-and-japan to tangier-and-algeciras, italy-in-libya to the-balkan-league) and the Black Hand's founding inside the-panther-at-agadir. Its note that section 070's titles are in sentence case is left too.
+- step story: done, 2026-12-09 — the story auditor passed in its third round; `harita check` prints ok; `harita build --story ww1-road-to-war` ends well with no warning but 76 of images that wait; rules_lint, names_check and generated_check print ok.
+- step revise: done, 2026-12-09 — revise-facts and revise-wording passed, two rounds each.
+- session build-20261209T072839-78d41055: ended
+- cost: 225.72 usd in the agents' records (10 agents were stopped and left no record)
+- left to do: the images (`uv run python launcher.py build ww1-road-to-war --alone image-finder` on a machine that reaches Commons), then `draft: true` out of story.yaml, then the translations.

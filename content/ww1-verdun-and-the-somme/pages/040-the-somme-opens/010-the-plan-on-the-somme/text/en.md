@@ -1,4 +1,4 @@
-At Chantilly in December 1915 the Allies agree to attack on every front at once in 1916. In February Joffre and Haig settle their part: a joint attack around 1 July astride the river Somme, where the French and British lines meet. The French are to do most of it.
+Since February Joffre, the French commander-in-chief, and Haig have planned a joint attack around 1 July astride the river Somme, part of the Allies' plan to strike on every front at once in 1916. The French are to do most of it.
 
 Verdun changes that. From 21 February the divisions meant for the Somme go to the Meuse. Ferdinand Foch, who commands the French Northern Army Group, is first promised 39 divisions. By 28 May the promise has fallen to 20, and by another count the French share comes in the end to 13 divisions against 20 British. In place of a crossing of the Somme above [Péronne](@peronne), the French are now to support a British attack.
 

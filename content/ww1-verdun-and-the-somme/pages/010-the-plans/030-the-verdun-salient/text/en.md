@@ -4,7 +4,7 @@ Its forts have been partly disarmed. The swift fall of the Belgian forts in 1914
 
 @image fort-douaumont-before-1916
 
-The main railways are cut. The Germans have held [Saint-Mihiel](@saint-mihiel) since 1914, and with it the track from the south, and since mid-July 1915 the line to Paris has been cut at [Aubréville](@aubreville). Only a light railway is left for bulk supplies, and one road from [Bar-le-Duc](@bar-le-duc), the road the French will call the Voie Sacrée.
+The main railways are cut. The Germans have held [Saint-Mihiel](@saint-mihiel) since 1914, and with it the track from the south, and since mid-July 1915 the line to Paris has been cut at [Aubréville](@aubreville). Only a light railway is left for bulk supplies, and one road from [Bar-le-Duc](@bar-le-duc).
 
 At the end of 1915 Émile Driant, a colonel of chasseurs and a nationalist deputy, warns of the weak defences, to Joffre by one account, to the war minister Joseph Gallieni by another. In December Gallieni takes it up with Joffre in a letter, and Joffre, furious, holds that the minister has no business to judge.
 

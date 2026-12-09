@@ -22,3 +22,4 @@
 - session plan-20261208T231641-22033275: lost when the container restarted; no manifest was left to restore or end.
 - session plan-20261208T234752-ae6e1384: ended
 - step plan: done, 2026-12-09 — the claims of seven sections, reviewed; names.yaml; map-design.yaml; the seven section plans, five battle plans with phases and four cards, each fact-checked. Cost so far: 81.35 usd, without the map-architect's first session, which the restart cut before it wrote its cost.
+- cloud ruling: the editor's failure on `fleury-and-thiaumont` (one day, 24 June, for the start of the Somme bombardment, where 040 gives "24 or 25 June") moved from its round file of write-texts (030) to its round file of build-battle (verdun-left-bank-1916) — the page is a phase page, so its text is the battle implementor's; the section writer could not clear it and set `actioned`, which leaves the decision to a person. The failure's words are unchanged.

@@ -1,0 +1,7 @@
+Since 26 August 1918 the Canadian Corps under Lieutenant-General Sir Arthur Currie has fought its way east of Arras along the road to Cambrai, taking [Monchy-le-Preux](@monchy-le-preux-1918-08) on the first day. The week costs the Canadians more than 11,000 casualties; the 2nd and 3rd Divisions alone lose over 5,500 in the first three days.
+
+Ahead of them lies the Drocourt-Quéant line, a German switch line that branches north from inside the Hindenburg Line and runs between [Quéant](@queant) and [Drocourt](@drocourt). It is built in depth: two systems, one behind the other, each with a pair of trench lines, strengthened by concrete bunkers, machine-gun posts and dense wire.
+
+At 05:00 on 2 September the Canadians attack, with British troops beside them and tanks and aircraft in support. South of the road from Arras to Cambrai the Canadian 1st Division leads the right wing, while the Canadian 4th pushes through the middle by the village of [Dury](@dury-1918-09) in the Pas-de-Calais. The British division is the 4th by one account and the 52nd by another. They break through the line. The Germans throw seven divisions against the Canadians and the British Third Army and fail to stop them, and the Canadian Corps takes about 6,000 prisoners.
+
+Now the German supreme command calls its armies back to the Hindenburg Line. Ludendorff pulls back the whole front from the Scarpe to the Vesle, and the salient won in the spring offensives is given up without a fight.

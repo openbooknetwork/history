@@ -1,0 +1,56 @@
+# Written by content/ww1-west-1918/.plans/st-quentin-canal-1918.mjs. Change it there and run it again.
+title: "St Quentin Canal: the tunnel and the cutting"
+date: "29 September 1918"
+when: 1918-09-29
+zones: [german-1918-09-29]
+routes: []
+sources:
+  - "Wikipedia: Battle of St Quentin Canal"
+  - "Wikipedia: Hundred Days Offensive"
+bbox: [3.1596, 49.83497, 3.38022, 50.02494]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[3.30049, 49.90651], [3.31065, 49.90343], [3.31656, 49.89918], [3.31828, 49.89598], [3.31621, 49.89229], [3.31668, 49.8818], [3.31569, 49.87312], [3.31038, 49.86996], [3.30994, 49.86927], [3.3104, 49.86409], [3.31159, 49.85994], [3.31068, 49.85144], [3.30292, 49.84655], [3.29553, 49.84078], [3.28725, 49.83865], [3.28052, 49.83607], [3.27366, 49.83571], [3.26679, 49.83437], [3.26169, 49.82934], [3.25517, 49.82646], [3.25297, 49.82381], [3.24701, 49.82273], [3.24423, 49.82104], [3.24261, 49.81767], [3.23751, 49.81522], [3.23536, 49.81276], [3.23079, 49.8097], [3.22942, 49.80782], [3.22508, 49.80541], [3.22259, 49.80281], [3.22158, 49.80091], [3.2199, 49.8]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.28675, 49.91357], [3.2811, 49.91602], [3.26827, 49.91466], [3.25876, 49.91615], [3.25223, 49.91514], [3.24408, 49.91863], [3.24106, 49.92184], [3.24083, 49.92287], [3.2458, 49.9297], [3.24608, 49.93131], [3.24282, 49.93928], [3.2398, 49.94199], [3.23889, 49.94625], [3.23589, 49.95068]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.20047, 50.01932], [3.19618, 50.03215], [3.20287, 50.03761], [3.20262, 50.03867], [3.19862, 50.04098], [3.19834, 50.04195], [3.1998, 50.04427], [3.20185, 50.04528], [3.2026, 50.04634], [3.20198, 50.04742], [3.19796, 50.05]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.22644, 50.00142], [3.226, 50.00394], [3.22498, 50.00507], [3.20689, 50.01397]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.30452, 49.84748], [3.30204, 49.84586]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31668, 49.8818], [3.31647, 49.87981]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31632, 49.8926], [3.31639, 49.89085]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31821, 49.89551], [3.31722, 49.89404]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.19654, 50.03269], [3.19796, 50.03374]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.22942, 49.80782], [3.22864, 49.80721]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.2006, 50.03987], [3.19917, 50.04063]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.19756, 50.02761], [3.19715, 50.02879]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31055, 49.86452], [3.31053, 49.86378]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+  works:
+    - {side: neutral, path: [[3.23589, 49.95068], [3.22644, 50.00142]], width: 70, id: bellicourt-tunnel, name: 'The Bellicourt Tunnel: the canal runs underground for about 5.5 km, the one place tanks can cross'}
+    - {side: german, style: trench, path: [[3.21406, 50.01228], [3.22034, 49.99147], [3.22523, 49.96705], [3.23011, 49.94986], [3.24687, 49.939], [3.24966, 49.92905], [3.24896, 49.9191], [3.25525, 49.91729], [3.26712, 49.91774]], width: 60, id: hindenburg-line-trenches, name: The main Hindenburg Line}
+    - {side: german, style: trench, path: [[3.24408, 50.00233], [3.25245, 49.977], [3.26083, 49.95348], [3.26851, 49.93448]], width: 60, id: le-catelet-nauroy-line-trenches, name: The Le Catelet-Nauroy Line}
+    - {side: german, style: trench, path: [[3.29783, 50.01409], [3.30202, 49.99871], [3.30551, 49.97157], [3.309, 49.94443], [3.31878, 49.92543]], width: 60, id: beaurevoir-line-trenches, name: 'The Beaurevoir Line, the last fortified line'}
+  units:
+    - {side: american, type: infantry, at: [3.18473, 49.9969], width: 2400, depth: 700, facing: 70, id: us-27th-division, name: 'US 27th Division: none of its objectives taken, heavy losses'}
+    - {side: australian, type: infantry, at: [3.20428, 49.98152], width: 2000, depth: 600, facing: 80, id: aus-3rd-division, name: 'Australian 3rd Division, fighting for the ground the 27th should have taken'}
+    - {side: australian, type: infantry, at: [3.17915, 49.96071], width: 2000, depth: 600, facing: 80, id: aus-2nd-division, name: 'Australian 2nd Division, in reserve'}
+    - {side: australian, type: infantry, at: [3.24477, 49.96433], width: 2000, depth: 600, facing: 80, id: aus-5th-division, name: 'Australian 5th Division, carrying the attack on from Nauroy'}
+    - {side: american, type: infantry, at: [3.25036, 49.94533], width: 1800, depth: 600, facing: 80, id: us-30th-division, name: 'US 30th Division: Bellicourt, the tunnel’s southern entrance and Nauroy taken'}
+    - {side: british, type: armour, at: [3.24268, 49.98243], width: 900, depth: 500, facing: 80, id: tank-brigades-4th-5th, name: 'About 150 tanks of the 4th and 5th Tank Brigades; nine lost to field guns by Cabaret Wood Farm, eight in a minefield'}
+    - {side: british, type: infantry, at: [3.26293, 49.92815], width: 2400, depth: 600, facing: 80, id: br-46th-division, name: '46th Division under Gerald Boyd: the cutting crossed, the Riqueval bridge and Bellenglise taken'}
+    - {side: british, type: infantry, at: [3.27689, 49.92815], width: 2400, depth: 600, facing: 80, id: br-32nd-division, name: '32nd Division, across the canal by nightfall'}
+    - {side: british, type: infantry, at: [3.23919, 49.89196], width: 2000, depth: 600, facing: 80, id: br-1st-division, name: '1st Division, clearing the ground east of Pontruet'}
+    - {side: french, type: infantry, at: [3.235, 49.85849], width: 4000, depth: 800, facing: 90, id: french-first-army, name: 'French First Army, attacking the fortifications outside St Quentin'}
+    - {side: german, type: infantry, at: [3.22034, 49.99147], width: 3800, depth: 500, facing: 263, id: hindenburg-line, name: 'German 2nd Army under Adolph von Carlowitz: the Hindenburg Line holds in the north'}
+    - {side: german, type: infantry, at: [3.25525, 49.977], width: 5000, depth: 500, facing: 258, id: le-catelet-nauroy-line, name: 'German 2nd Army in the Le Catelet-Nauroy Line, which holds'}
+  arrows:
+    - {side: american, path: [[3.19032, 49.9969], [3.20288, 49.99509], [3.21685, 49.99328]], width: 160, id: us-27th-division-attack, name: The US 27th Division attacks over the northern part of the tunnel}
+    - {side: american, path: [[3.20428, 49.95348], [3.22523, 49.95529], [3.24547, 49.94895]], width: 180, id: us-30th-division-attack, name: The US 30th Division breaks through at Bellicourt and reaches Nauroy}
+    - {side: british, path: [[3.22104, 49.92634], [3.24059, 49.92724], [3.25804, 49.92815]], width: 180, id: br-46th-division-attack, name: The 46th Division crosses the cutting between Riqueval and Bellenglise}
+    - {side: australian, path: [[3.24896, 49.95529], [3.25804, 49.95167], [3.26153, 49.94081]], width: 120, id: aus-32nd-battalion-contact, name: The Australian 32nd Battalion meets a battalion of the 46th Division east of the main line}
+    - {side: british, path: [[3.22383, 49.91096], [3.25594, 49.91277], [3.272, 49.92272]], width: 140, id: br-32nd-division-crossing, name: The 32nd Division crosses behind the 46th and passes through it}
+    - {side: british, path: [[3.22104, 49.88925], [3.22941, 49.89106], [3.2343, 49.89196]], width: 140, id: br-1st-division-attack, name: The 1st Division clears the ground east of Pontruet}
+    - {side: french, path: [[3.24128, 49.85577], [3.25734, 49.85216], [3.2727, 49.84854]], width: 160, id: french-first-army-attack, name: The French First Army attacks towards St Quentin}
+  clashes:
+    - {at: [3.21336, 49.98152], size: 400}
+    - {at: [3.24757, 49.98243], size: 350}
+markers: [st-quentin-canal-the-tunnel-and-the-cutting-nauroy, st-quentin-canal-the-tunnel-and-the-cutting-monash, st-quentin-canal-the-tunnel-and-the-cutting-boyd, st-quentin-canal-the-tunnel-and-the-cutting-bellicourt, st-quentin-canal-the-tunnel-and-the-cutting-riqueval, st-quentin-canal-the-tunnel-and-the-cutting-bellenglise, st-quentin-canal-the-tunnel-and-the-cutting-carlowitz]

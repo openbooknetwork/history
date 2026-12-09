@@ -1,0 +1,54 @@
+# Written by content/ww1-west-1918/.plans/st-quentin-canal-1918.mjs. Change it there and run it again.
+title: "St Quentin Canal: Beaurevoir and Montbrehain"
+date: "30 September – 5 October 1918"
+when: 1918-09-30
+zones: [german-1918-10-05]
+routes: []
+sources:
+  - "Wikipedia: Battle of St Quentin Canal"
+  - "Wikipedia: Hundred Days Offensive"
+bbox: [3.1596, 49.83497, 3.38022, 50.02494]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[3.30049, 49.90651], [3.31065, 49.90343], [3.31656, 49.89918], [3.31828, 49.89598], [3.31621, 49.89229], [3.31668, 49.8818], [3.31569, 49.87312], [3.31038, 49.86996], [3.30994, 49.86927], [3.3104, 49.86409], [3.31159, 49.85994], [3.31068, 49.85144], [3.30292, 49.84655], [3.29553, 49.84078], [3.28725, 49.83865], [3.28052, 49.83607], [3.27366, 49.83571], [3.26679, 49.83437], [3.26169, 49.82934], [3.25517, 49.82646], [3.25297, 49.82381], [3.24701, 49.82273], [3.24423, 49.82104], [3.24261, 49.81767], [3.23751, 49.81522], [3.23536, 49.81276], [3.23079, 49.8097], [3.22942, 49.80782], [3.22508, 49.80541], [3.22259, 49.80281], [3.22158, 49.80091], [3.2199, 49.8]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.28675, 49.91357], [3.2811, 49.91602], [3.26827, 49.91466], [3.25876, 49.91615], [3.25223, 49.91514], [3.24408, 49.91863], [3.24106, 49.92184], [3.24083, 49.92287], [3.2458, 49.9297], [3.24608, 49.93131], [3.24282, 49.93928], [3.2398, 49.94199], [3.23889, 49.94625], [3.23589, 49.95068]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.20047, 50.01932], [3.19618, 50.03215], [3.20287, 50.03761], [3.20262, 50.03867], [3.19862, 50.04098], [3.19834, 50.04195], [3.1998, 50.04427], [3.20185, 50.04528], [3.2026, 50.04634], [3.20198, 50.04742], [3.19796, 50.05]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.22644, 50.00142], [3.226, 50.00394], [3.22498, 50.00507], [3.20689, 50.01397]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.30452, 49.84748], [3.30204, 49.84586]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31668, 49.8818], [3.31647, 49.87981]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31632, 49.8926], [3.31639, 49.89085]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31821, 49.89551], [3.31722, 49.89404]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.19654, 50.03269], [3.19796, 50.03374]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.22942, 49.80782], [3.22864, 49.80721]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.2006, 50.03987], [3.19917, 50.04063]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.19756, 50.02761], [3.19715, 50.02879]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+    - {path: [[3.31055, 49.86452], [3.31053, 49.86378]], width: 60, id: st-quentin-canal, name: The St Quentin Canal}
+  works:
+    - {side: neutral, path: [[3.23589, 49.95068], [3.22644, 50.00142]], width: 70, id: bellicourt-tunnel, name: 'The Bellicourt Tunnel: the canal runs underground for about 5.5 km, the one place tanks can cross'}
+    - {side: german, style: trench, path: [[3.21406, 50.01228], [3.22034, 49.99147], [3.22523, 49.96705], [3.23011, 49.94986], [3.24687, 49.939], [3.24966, 49.92905], [3.24896, 49.9191], [3.25525, 49.91729], [3.26712, 49.91774]], width: 60, id: hindenburg-line-trenches, name: The main Hindenburg Line}
+    - {side: german, style: trench, path: [[3.24408, 50.00233], [3.25245, 49.977], [3.26083, 49.95348], [3.26851, 49.93448]], width: 60, id: le-catelet-nauroy-line-trenches, name: The Le Catelet-Nauroy Line}
+    - {side: german, style: trench, path: [[3.29783, 50.01409], [3.30202, 49.99871], [3.30551, 49.97157], [3.309, 49.94443], [3.31878, 49.92543]], width: 60, id: beaurevoir-line-trenches, name: 'The Beaurevoir Line, the last fortified line'}
+  units:
+    - {side: australian, type: infantry, at: [3.22383, 49.98966], width: 2400, depth: 600, facing: 80, id: aus-3rd-division, name: 'Australian 3rd Division, out of the line with the Australian Corps after 5 October'}
+    - {side: australian, type: infantry, at: [3.25036, 49.96071], width: 2000, depth: 600, facing: 80, id: aus-5th-division, name: 'Australian 5th Division, out of the line with the Australian Corps after 5 October'}
+    - {side: american, type: infantry, at: [3.18473, 49.9969], width: 2400, depth: 700, facing: 70, id: us-27th-division, name: 'US 27th Division, still west of the main line in the north'}
+    - {side: american, type: infantry, at: [3.24896, 49.94262], width: 1600, depth: 600, facing: 80, id: us-30th-division, name: 'US 30th Division, holding the ground it won by Bellicourt and Nauroy'}
+    - {side: british, type: infantry, at: [3.28946, 49.96976], width: 2000, depth: 600, facing: 80, id: br-46th-division, name: '46th Division under Gerald Boyd, attacking the Beaurevoir Line on 2 October'}
+    - {side: british, type: infantry, at: [3.28946, 49.94895], width: 2000, depth: 600, facing: 80, id: br-32nd-division, name: '32nd Division, attacking the Beaurevoir Line on 2 October'}
+    - {side: british, type: infantry, at: [3.28527, 49.90372], width: 1600, depth: 600, facing: 45, id: br-1st-division, name: '1st Division, meeting the 32nd on top of the Le Tronquoy tunnel on 30 September'}
+    - {side: australian, type: infantry, at: [3.34531, 49.96614], width: 2000, depth: 600, facing: 80, id: aus-2nd-division, name: 'Australian 2nd Division: Montbrehain taken on 5 October'}
+    - {side: british, type: infantry, at: [3.32157, 49.99961], width: 2000, depth: 600, facing: 80, id: br-25th-division, name: '25th Division: Beaurevoir taken on 5/6 October'}
+    - {side: german, type: infantry, at: [3.30482, 49.97247], width: 7000, depth: 500, facing: 265, id: beaurevoir-line, name: 'German 2nd Army in the Beaurevoir Line, breached on 2 October'}
+  arrows:
+    - {side: british, path: [[3.27829, 49.92905], [3.28666, 49.9191], [3.29364, 49.91096]], width: 140, id: br-32nd-division-14th-brigade, name: 'The 32nd Division’s 14th Brigade fights south along the canal to the Le Tronquoy tunnel, 30 September'}
+    - {side: british, path: [[3.25734, 49.88744], [3.2713, 49.89467], [3.28108, 49.90101]], width: 140, id: br-1st-division-advance, name: 'The 1st Division advances to the Le Tronquoy tunnel, 30 September'}
+    - {side: british, path: [[3.29504, 49.96976], [3.30342, 49.97067], [3.3118, 49.97157]], width: 180, id: br-46th-32nd-divisions-attack, name: 'The 46th and 32nd Divisions attack the Beaurevoir Line, 2 October'}
+    - {side: australian, path: [[3.18473, 49.96071], [3.26293, 49.96162], [3.30482, 49.96343], [3.33972, 49.96569]], width: 180, id: aus-2nd-division-advance, name: 'The Australian 2nd Division comes up from reserve and takes Montbrehain, 5 October'}
+    - {side: british, path: [[3.25594, 50.00776], [3.28387, 50.00504], [3.31599, 50.00142]], width: 160, id: br-25th-division-advance, name: 'The 25th Division enters the line and takes Beaurevoir, 5/6 October'}
+    - {side: german, path: [[3.3118, 49.98062], [3.33274, 49.98243], [3.36486, 49.98514]], width: 160, id: beaurevoir-line-retreat, name: The Germans lose the Beaurevoir Line and the villages behind it, style: dashed}
+  clashes:
+    - {at: [3.29714, 49.97067], size: 400}
+    - {at: [3.31249, 49.99961], size: 350}
+    - {at: [3.29714, 49.94895], size: 350}
+markers: [st-quentin-canal-beaurevoir-montbrehain, st-quentin-canal-beaurevoir-monash, st-quentin-canal-beaurevoir-braithwaite, st-quentin-canal-beaurevoir-beaurevoir]

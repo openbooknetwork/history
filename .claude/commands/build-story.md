@@ -38,7 +38,8 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   `uv run python -m story.tools.pack unpack all --story $story`, as "Packs" in agents/overseer.md says. Where it
   ends with status 1, run no launcher: ask the user in "Local", and abort with the lines it printed in "Away" and
   "Cloud". After the unpack, in every mode, run `./node_modules/.bin/harita sources $story` where
-  `content/$story/wikipedia.urls` exists: a pack carries no reference.
+  `content/$story/wikipedia.urls` exists: a pack carries the references sealed, and a machine without their key
+  passes over them.
 - **Run.** Then run the launcher for each workflow in turn, as "The run" in agents/overseer.md says. Run the
   launcher in the background, with its output in a file, and read the file's last lines when it ends.
 - **Your own tasks.** The launcher starts an agent for the `overseer` tasks too. Give it the rulings with

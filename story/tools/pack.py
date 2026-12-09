@@ -4,6 +4,7 @@
     uv run python -m story.tools.pack unpack <kind> [--story <story>] [--to <folder>] [--force | --keep]
     uv run python -m story.tools.pack status <kind> [--story <story>]
     uv run python -m story.tools.pack drop [<kind>] [--story <story>] [--force]
+    uv run python -m story.tools.pack key
 
 `all` in the place of a kind is every kind of a story, one after the other: `pack all --story <story>`. An
 unpack of `all` checks every kind before it writes any.
@@ -26,12 +27,21 @@ files, `--keep` leaves them. It never deletes a file.
 tracks a pack. `drop` deletes a pack's folder from disk, or all of `packs/`, and prints the save that commits it.
 What was pushed stays fetchable through its pull request, so a drop takes nothing back.
 
+A sealed kind is encrypted with a key that is on the machine and never in the repo: the kind `references`, whose
+books and papers may not be published. The key is the text of the environment variable STORY_PACK_KEY, or of the
+file ~/.config/story-pack/key, or of the file STORY_PACK_KEY_FILE names. `key` makes that file with a new key
+where there is none, and says where it is: copy it to each machine that packs or unpacks, by a way that is not
+this repo. Without a key, `pack all` and `unpack all` pass over a sealed kind and say so, and `status` and `drop`
+work as ever. A key that is lost opens no pack again, and a key that gets out opens every pack that was pushed.
+
 A kind is declared here and nowhere else: a folder and a regular expression. No option names a folder to pack,
 and a manifest cannot say where to write. `story/pack.py` is the engine.
 """
 
+import hashlib
 import os
 import re
+import secrets
 import shutil
 import subprocess
 import sys
@@ -47,7 +57,10 @@ FRESH = 10.0
 FINGERPRINT_RE = re.compile(r"(?<![0-9a-f])[0-9a-f]{64}(?![0-9a-f])")
 USAGE = ("usage: uv run python -m story.tools.pack pack <kind> [--story <story>] [--prune] [--fresh] | "
          "unpack <kind> [--story <story>] [--to <folder>] [--force | --keep] | status <kind> [--story <story>] | "
-         "drop [<kind>] [--story <story>] [--force], from the repo root")
+         "drop [<kind>] [--story <story>] [--force] | key, from the repo root")
+KEY_ENV, KEY_FILE_ENV = "STORY_PACK_KEY", "STORY_PACK_KEY_FILE"
+KEY_FILE = os.path.join("~", ".config", "story-pack", "key")
+KEY_MIN = 32
 
 
 @dataclass(frozen=True)
@@ -60,6 +73,8 @@ class Kind:
     story: bool = False
     # for a kind whose files are picked by what other files name: the paths to pack, of a story
     only: Callable[[str], set] | None = None
+    # the kind's archives are encrypted with the machine's key: what it carries may not be published
+    sealed: bool = False
 
 
 SESSION = r"^(outline|pre[-_]plan|plan|build)-{story}-[0-9a-f]{8}/"
@@ -127,9 +142,11 @@ KINDS = {
     # fingerprint
     "snapshots": Kind(root=".winslow/local/snapshots", story=True, match=r"^[0-9a-f]{64}\.json$",
                       only=named_snapshots),
-    # the Wikipedia articles the story's agents read and quote. `.references/` is not carried: it holds books and
-    # papers that may not be published, and a pack on a pushed branch is published. `harita sources` fetches both
+    # the Wikipedia articles the story's agents read and quote
     "wikipedia": Kind(root="{folder}", story=True, match=r"^\.wikipedia/"),
+    # the books, papers and pages the story's agents read and quote. They may not be published, and a pack on a
+    # pushed branch is published, so this kind is sealed: its archives are encrypted with the machine's key
+    "references": Kind(root="{folder}", story=True, match=r"^\.references/", sealed=True),
     # the originals of the story's images, which the fingerprint of a section's images reads: without them a
     # passed review of images opens again. They are files of Wikimedia Commons, published with the book
     "images": Kind(root=str(CONTENT), story=True, match=ORIGINAL, only=story_images),
@@ -148,6 +165,74 @@ def out(line):
 def err(line):
     sys.stdout.flush()
     print(line, file=sys.stderr, flush=True)
+
+
+def key_file():
+    return os.path.abspath(os.path.expanduser(os.environ.get(KEY_FILE_ENV) or KEY_FILE))
+
+
+def in_repo(path):
+    """Whether a path is inside this checkout, where a key could be committed."""
+    root = os.path.realpath(".")
+    return os.path.commonpath([root, os.path.realpath(path)]) == root
+
+
+def key_text():
+    """The machine's key as it was given, or None where there is none."""
+    text = os.environ.get(KEY_ENV, "").strip()
+    if text:
+        return text
+    path = key_file()
+    if in_repo(path):
+        raise engine.PackError(f"the key file {path} is inside the repo, where it could be committed: keep it "
+                               f"elsewhere")
+    try:
+        with open(path, encoding="utf-8") as f:
+            return f.read().strip() or None
+    except FileNotFoundError:
+        return None
+    except (OSError, UnicodeDecodeError) as e:
+        raise engine.PackError(f"the key file {path} cannot be read: {e}") from None
+
+
+def read_key():
+    """The 32 bytes that seal and open a sealed kind, made from the machine's key, or None where it has none."""
+    text = key_text()
+    if text is None:
+        return None
+    if len(text) < KEY_MIN:
+        raise engine.PackError(f"the key is {len(text)} characters, and a key has {KEY_MIN} or more: "
+                               f"`uv run python -m story.tools.pack key` makes one")
+    return hashlib.scrypt(text.encode("utf-8"), salt=b"story-pack-key-1", n=2 ** 15, r=8, p=1, maxmem=2 ** 26,
+                          dklen=32)
+
+
+NO_KEY = (f"this machine has no key: set {KEY_ENV}, or copy the key file of the machine that packed to "
+          f"{KEY_FILE}, or make a new key with `uv run python -m story.tools.pack key`")
+
+
+def make_key():
+    """Writes a new key to the key file, where the machine has none. Never prints a key."""
+    try:
+        if os.environ.get(KEY_ENV, "").strip():
+            out(f"this machine has a key, in {KEY_ENV}: none was made")
+            return 0
+        path = key_file()
+        if key_text() is not None:
+            out(f"this machine has a key, in {path}: none was made")
+            return 0
+        os.makedirs(os.path.dirname(path), mode=0o700, exist_ok=True)
+        with open(os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w", encoding="utf-8") as f:
+            f.write(secrets.token_urlsafe(32) + "\n")
+    except engine.PackError as e:
+        err(str(e))
+        return 1
+    except OSError as e:
+        err(f"the key file could not be written: {e}")
+        return 1
+    out(f"a new key is in {path}. Copy that file, or its text as {KEY_ENV}, to each machine that packs or "
+        f"unpacks a sealed kind, and never into this repo. Keep a copy: a lost key opens no pack again.")
+    return 0
 
 
 def branch():
@@ -221,7 +306,7 @@ def parse(argv):
     """(mode, kind or None, options), or None for wrong arguments."""
     flags = {"--prune": "prune", "--fresh": "fresh", "--force": "force", "--keep": "keep"}
     allowed = {"pack": {"story", "prune", "fresh"}, "unpack": {"story", "to", "force", "keep"},
-               "status": {"story"}, "drop": {"story", "force"}}
+               "status": {"story"}, "drop": {"story", "force"}, "key": set()}
     a, words, i = {}, [], 0
     while i < len(argv):
         w = argv[i]
@@ -240,6 +325,8 @@ def parse(argv):
     mode = words[0] if words else None
     if mode not in allowed or set(a) - allowed[mode] or len(words) > 2 or ("force" in a and "keep" in a):
         return None
+    if mode == "key":
+        return (mode, None, a) if len(words) == 1 else None
     if len(words) < 2 and mode != "drop":
         return None
     return mode, (words[1] if len(words) == 2 else None), a
@@ -252,6 +339,8 @@ def main(argv=None):
         return 2
     mode, name, a = parsed
     story = a.get("story")
+    if mode == "key":
+        return make_key()
     if name is None:
         if story:
             err(USAGE)
@@ -277,6 +366,16 @@ def main(argv=None):
                 if each not in packed:
                     out(f"{each}: no pack of it here")
             kinds = packed
+        if mode in ("pack", "unpack") and any(KINDS[k].sealed for k in kinds):
+            # a machine without the key carries the rest: the sealed kinds are fetched again, or stay packed
+            try:
+                keyed = read_key() is not None
+            except engine.PackError as e:
+                err(str(e))
+                return 1
+            for each in [] if keyed else [k for k in kinds if KINDS[k].sealed]:
+                out(f"{each}: passed over, {'not packed' if mode == 'pack' else 'not unpacked'}: {NO_KEY}")
+            kinds = [k for k in kinds if keyed or not KINDS[k].sealed]
         for dry in ([True, False] if mode == "unpack" else [False]):
             for each in kinds:
                 if not dry:
@@ -335,7 +434,11 @@ def one(mode, name, a, dry=False):
             return drop(folder, a, story or "<story>")
         if mode == "status":
             return engine.status(root, pattern, folder, name, story, say=out,
-                                 only=kind.only(story) if kind.only else None)
+                                 only=kind.only(story) if kind.only else None, sealed=kind.sealed)
+        key = read_key() if kind.sealed else None
+        if kind.sealed and key is None:
+            err(f"the kind {name} is sealed, and {NO_KEY}")
+            return 1
         with Lock(f"{name}-{story}" if story else name):
             if mode == "pack":
                 if branch() in ("main", "master"):
@@ -343,7 +446,7 @@ def one(mode, name, a, dry=False):
                     return 1
                 code = engine.pack(root, pattern, folder, name, story, prune=a.get("prune", False),
                                    fresh=a.get("fresh", False), say=out,
-                                   only=kind.only(story) if kind.only else None)
+                                   only=kind.only(story) if kind.only else None, key=key)
                 if code == 0:
                     remember(name, story, folder)
                 return code
@@ -352,7 +455,8 @@ def one(mode, name, a, dry=False):
                 # no new pack came: what differs on disk is this machine's own later work
                 conflicts = "keep"
             code = engine.unpack(folder, a.get("to", root), pattern, name, story, conflicts=conflicts,
-                                 say=(lambda line: None) if dry and conflicts is not None else out, dry=dry)
+                                 say=(lambda line: None) if dry and conflicts is not None else out, dry=dry,
+                                 key=key)
             if code == 0 and not dry and "to" not in a:
                 remember(name, story, folder)
             return code

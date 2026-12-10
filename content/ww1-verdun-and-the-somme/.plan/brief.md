@@ -193,8 +193,8 @@ September offensive (card and phase pages, two phases)
 - The two battlefields at the end: at Verdun the lines of the right bank are close to those of February; on the
   Somme the Allies have gone forward about six miles; the dead, wounded and missing of each army, with the doubt;
   and what the armies learned: the creeping barrage, the tank, and the German defence in depth
-- Germany in January 1917: the turnip winter at home; the new line being built; and on 9 January the decision for
-  unrestricted submarine war from 1 February, which the command knows may bring in the United States
+- Germany in January 1917: the turnip winter at home; the new line being built; and the decision for unrestricted
+  submarine war, which begins on 1 February, though the command knows it may bring in the United States
 
 **Battles:** Verdun: 15 December (card)
 

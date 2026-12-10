@@ -1,0 +1,94 @@
+- id: fort-souville
+  title: "Fort Souville"
+  date: "9–15 July 1916"
+  when: 1916-07-09
+  tells: >-
+    At Verdun the last German attack goes in. After a bombardment that opens on 9 July with gas shells, three
+    German divisions attack on 11 July towards Fort Souville, the crest above Fleury that looks down on the town.
+    French guns and machine-gunners on the fort stop them, and the few who reach its top on 12 July fall back or
+    surrender. On the evening of the 11th Falkenhayn orders the Fifth Army onto the defensive, and men and guns go
+    from Verdun to the Somme.
+  markers: [fleury]
+  battles:
+    - id: fort-souville-1916
+      phases: false
+- id: the-ridge
+  title: "The Ridge"
+  date: "14 July – September 1916"
+  when: 1916-07-14
+  tells: >-
+    On the Somme the British have come up to the German second line on the ridge from Bazentin to Longueval.
+    Rawlinson's Fourth Army plans to attack it before dawn after a short bombardment, with the men brought up in
+    the dark across no man's land, and Gough's Reserve Army holds the line to the north towards Thiepval. The
+    armies, their leaders and what the attack is to take; the phase pages tell the fight for the ridge from 14 July
+    into September.
+  markers: [bazentin-le-petit, longueval, high-wood, delville-wood, pozieres]
+  battles:
+    - id: somme-ridge-1916
+      phases: true
+- id: the-ridge-bazentin
+  title: "The Ridge: Bazentin"
+  date: "14 July 1916"
+  when: 1916-07-14
+  tells: >-
+    The British attack before dawn behind a creeping barrage, a line of shells that moves forward just ahead of
+    the infantry, and take the German second line on Bazentin Ridge. The cavalry reach High Wood in the evening, too
+    late to hold it.
+  phase_of: somme-ridge-1916
+  markers: []
+  battles: []
+- id: the-ridge-the-woods
+  title: "The Ridge: the Woods"
+  date: "15 July – August 1916"
+  when: 1916-07-15
+  tells: >-
+    The South African brigade enters Delville Wood on 15 July and holds it for five days against German
+    counter-attacks; High Wood is fought over from the same days. Seven weeks of small attacks follow on both woods.
+  phase_of: somme-ridge-1916
+  markers: []
+  battles: []
+- id: the-ridge-pozieres
+  title: "The Ridge: Pozières"
+  date: "23 July – September 1916"
+  when: 1916-07-23
+  tells: >-
+    The Australians take Pozières on the road from Albert to Bapaume and hold it, and Gough's Reserve Army fights on
+    for the heights behind Thiepval into September.
+  phase_of: somme-ridge-1916
+  markers: []
+  battles: []
+- id: the-september-offensive
+  title: "The September Offensive"
+  date: "29 August – 14 September 1916"
+  when: 1916-08-29
+  tells: >-
+    After Romania enters the war, Falkenhayn is dismissed on 29 August, and Hindenburg and Ludendorff take the
+    German command. They end the offensive at Verdun, where the French have retaken Fleury on 18 August, and in
+    September decide to build a new line far behind the Somme. From 3 to 12 September the British take Guillemont
+    and Ginchy, a second French army attacks south of the river, and Fayolle's Sixth Army breaks into the German
+    third line at Bouchavesnes. The armies and their leaders for a new offensive, with the first tanks; the phase
+    pages tell it.
+  markers: [guillemont, ginchy, bouchavesnes, flers, courcelette, combles]
+  battles:
+    - id: somme-september-1916
+      phases: true
+- id: the-september-offensive-flers
+  title: "The September Offensive: Flers and Courcelette"
+  date: "15–22 September 1916"
+  when: 1916-09-15
+  tells: >-
+    The British attack at Flers and Courcelette with the first tanks: of 49, 31 cross the German lines. The
+    Canadians take Courcelette and the New Zealanders fight their first battle on the Somme.
+  phase_of: somme-september-1916
+  markers: []
+  battles: []
+- id: the-september-offensive-thiepval
+  title: "The September Offensive: Morval and Thiepval"
+  date: "25–30 September 1916"
+  when: 1916-09-25
+  tells: >-
+    On 25 September the British take Morval and Lesbœufs, and Combles falls between them and the French. On the
+    26th the Reserve Army takes Thiepval, which had held on 1 July.
+  phase_of: somme-september-1916
+  markers: []
+  battles: []

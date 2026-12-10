@@ -10,3 +10,10 @@
 - step final-brief: done, 10 Dec 2026 — rulings.yaml, rules.md, the brief agreed and cut into 7 slices.
 - session outline-20261210T054427-74706f65: ended on 2026-12-10, a run from scratch. Cost 2.03 usd.
 - away ruling: the run goes on without three addresses that the brief's own list leaves out as refused at the fetch (Prost and Krumeich on Chemins de mémoire, two pages of the Imperial War Museums) — the brief was written without them on 9 Dec and names the way to add them; the source map gives what stands in for each. Adding them later means a new start from the brief.
+- 2026-12-10, the user's ruling: 63 of the 66 sources are enough. The run goes on without the three addresses the brief's list leaves out (Prost and Krumeich on Chemins de mémoire, two pages of the Imperial War Museums).
+- cloud ruling: page lists agreed as they stand, 36 pages — 030 has 6 against the brief's 5: its card page plus
+  the five phases the brief asks for, the pattern of every other battle (020, 040, 050); the brief's 5 left the
+  card out, and its 35 is a miscount (15 pages, 5 cards, 16 phases). 36 is under the limit of 50, so the brief
+  stands and no page is cut.
+- step pre-plan-check: done, 10 Dec 2026 — the editor's review passed, the page lists agreed in rulings.yaml.
+- session pre-plan-20261210T055109-8a845c0e: ended on 2026-12-10. 36 pages in 7 sections, the page lists agreed. Cost 5.25 usd.

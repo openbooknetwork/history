@@ -57,19 +57,27 @@ const pages = [
       'st-petersburg-early-1914': 'shared',
       'warsaw': 'shared',
     } },
-  { dir: '030-the-plans-for-war', id: 'the-plans-for-war',
+  { dir: '030-the-german-plan', id: 'the-german-plan',
     markers: {
-      'liege': { lnglat: P.liege, icon: 'castle', color: 'belgium', label: 'Liège',
-        note: 'German plan: take it by surprise, 5th day of mobilisation', rank: 2 },
+      'berlin-early-1914': 'shared',
+      'liege': { lnglat: P.liege, icon: 'castle', color: 'belgium', label: 'Liège', image: 'liege-forts-1914',
+        note: 'German plan, 1914: take its forts in the first days', rank: 2 },
+    } },
+  { dir: '040-the-other-plans', id: 'the-other-plans',
+    // west edge moved from map.yaml's 1: on a laptop Metz stood at the legend's edge, its label over Bavaria
+    // (audit, review 3)
+    bbox: [-3, 42.5, 32, 60.5],
+    markers: {
       // Metz was German from 1871: the marker takes the family of the state that holds it
       'metz-early-1914': { lnglat: P.metz, icon: 'map-pin', color: 'germany', label: 'Metz',
-        image: 'plan-xvii-map', note: 'Plan XVII: attack either side of Metz–Thionville, 1914' },
+        image: 'plan-xvii-map', note: 'Plan XVII: attack either side of Metz–Thionville, 1914', rank: 2 },
+      'st-petersburg-early-1914': 'shared',
       'warsaw': 'shared',
       'galicia': { lnglat: P.galicia, icon: 'map-pin', color: 'austria-hungary', label: 'Galicia',
         note: "Russia's planned attack on Austria-Hungary, 1914" },
       'belgrade-early-1914': 'shared',
     } },
-  { dir: '040-spring-1914', id: 'spring-1914',
+  { dir: '050-spring-1914', id: 'spring-1914',
     // west edge moved from map.yaml's -3: on a laptop London stood under the legend (audit, review 1)
     bbox: [-9, 43, 32, 61],
     markers: {

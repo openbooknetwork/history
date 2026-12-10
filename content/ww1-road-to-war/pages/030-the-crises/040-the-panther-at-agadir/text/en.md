@@ -12,4 +12,4 @@ On 21 July David Lloyd George, the British Chancellor of the Exchequer, speaks a
 
 @image lloyd-george-1911
 
-The bargaining drags on for four months. On 4 November Kiderlen and Cambon sign. Germany accepts that France may make Morocco its protectorate. In return France cedes more than 100,000 square miles of the French Congo to the German colony of Kamerun, with outlets on the Congo River, and receives a small strip of Kamerun near Lake Chad. On 30 March 1912, by the Treaty of Fez, Morocco becomes a French protectorate.
+The bargaining drags on for four months. On 4 November Kiderlen and Cambon sign. Germany accepts that France may make Morocco its protectorate. In return France cedes more than 100,000 square miles of the French Congo to the German colony of Kamerun, with outlets on the Congo River, and receives a small strip of Kamerun near Lake Chad.

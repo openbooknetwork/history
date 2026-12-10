@@ -19,6 +19,16 @@
 # "1898-1907: The Triple Entente", "First Moroccan Crisis", "Arms race"; German_Naval_Laws.wiki "British response" for
 # Fisher (020.37). The Avalon, JACAR, Royal Museums Greenwich, Office of the Historian and ibiblio files are one
 # page each.
+# 1914-1918-online (signed articles, one page each): Williamson, "The Way to War", 2 "Imperialism Realigns European
+# Politics, 1898-1907"; Kronenbitter, "Alliance System 1914", 3 "Franco-Russian Alliance and Triple Entente"; Barth,
+# "Imperialism", 4 "Imperialism, diplomacy, and the Concert of Europe"; Delaunay, "Moroccan Crises 1905-1911", 1 "First
+# Moroccan Crisis"; Bönker, "Naval Race between Germany and Great Britain", 1 "The Making of a Naval Race"; Brose,
+# "Arms Race prior to 1914", 3.1 "Alliances and Neutrals", 3.2 "The Wider Focus", 4 "The Diplomatic Revolution,
+# 1904-1907", 5 "The Great Naval Race, 1906-1914"; Strachan, "Pre-war Military Planning (Great Britain)", 3.2
+# "Anglo-French Staff Talks".
+# 1914-1918-online, by the numbered headings of each article: Williamson, the-way-to-war, 2 "Imperialism realigns
+# European politics, 1898-1907" (020.28); Delaunay, moroccan-crises-1905-1911, 1 "First Moroccan Crisis" (020.28);
+# imperialism, 4 "Imperialism, diplomacy, and the Concert of Europe", the paragraph on the Entente Cordiale (020.22).
 claims:
   # france-and-russia
   - id: "020.1"
@@ -33,6 +43,9 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "published to the world by the Italian Premier, Rudini, in a speech on June 29, 1891 … A few weeks later the French fleet under Admiral Ger- vais accepted the Tsar’s invitation to visit Kronstadt"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "The visit of a French naval squadron to the Russian harbor of Kronstadt 1891 and a Russian return visit to Toulon in 1893 made the realignment public"
   - id: "020.2"
     type: Event
     says: "The Kronstadt visit was greeted in France as the end of its long isolation; the two foreign ministers then agreed by an exchange of letters (August 1891) to consult on any threat to peace and to agree on measures if one were threatened. The agreement was vague and bound neither to fight."
@@ -69,6 +82,9 @@ claims:
       - file: Franco-Russian_Alliance.wiki
         kind: wikipedia
         quote: "the representatives of the Russian and French general staffs signed a military convention on August 17"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "In August 1892, the two general staffs signed a military convention that would be endorsed by an exchange of diplomatic notes"
   - id: "020.4"
     type: Event
     says: "Under the convention, if Germany attacked France (or Italy backed by Germany), Russia would attack Germany with all her available forces, and if Germany attacked Russia (or Austria backed by Germany), France would do the same. If any power of the Triple Alliance mobilised, both would mobilise at once with no need to agree first. It was to be kept absolutely secret."
@@ -84,9 +100,12 @@ claims:
       - file: avalon.law.yale.edu-19th-century-frrumil.asp.txt
         kind: primary
         quote: "All the clauses enumerated above shall be kept absolutely secret"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "Russia promised support with all her forces available in case of an attack on France by Germany or by Italy with German assistance"
   - id: "020.5"
     type: Figure
-    says: "The convention set the forces to be used against Germany at 1,300,000 men for France and 700,000 or 800,000 for Russia. These are the convention's own figures (Fay quotes the same text)."
+    says: "The convention set the forces to be used against Germany at 1,300,000 men for France and 700,000 or 800,000 for Russia, to engage so fast that Germany would have to fight in the east and the west at once. These are the convention's own figures (Fay and Kronenbitter quote the same text)."
     standing: single
     pages: [france-and-russia]
     quotes:
@@ -96,10 +115,13 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "The forces available which must be employed against Germany shall be for France, 1,300,000 men; for Russia, from 700,000 to 800,000 men"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "These forces shall engage to the full with such speed that Germany will have to fight simultaneously on the East and on the West"
   - id: "020.6"
     type: Event
     says: "An exchange of diplomatic notes completed on 4 January 1894 gave the military convention binding force, and the alliance was in force from then."
-    standing: single
+    standing: agreed
     pages: [france-and-russia]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
@@ -108,11 +130,14 @@ claims:
       - file: Franco-Russian_Alliance.wiki
         kind: wikipedia
         quote: "By an exchange of letters between December 27 (December 15), 1893, and January 4, 1894 (December 23, 1893), both governments announced their ratification of the military convention"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "Thus, on 4 January 1894, the agreement between the general staffs gained the status of an alliance treaty"
 
   # tirpitz-fleet
   - id: "020.7"
     type: Event
-    says: "The German Reichstag passed the first navy law in March 1898 and the second in June 1900. Both were the work of Tirpitz, State Secretary of the Navy from 1897, and the Kaiser."
+    says: "The German Reichstag passed the first navy law in March 1898 and the second in 1900 (in June by the Wikipedia articles alone, 020.8). Both were the work of Tirpitz, State Secretary of the Navy from 1897, and the Kaiser."
     standing: agreed
     pages: [tirpitz-fleet]
     quotes:
@@ -125,10 +150,13 @@ claims:
       - file: Anglo-German_naval_arms_race.wiki
         kind: wikipedia
         quote: "the Reichstag passed the Second Navy Law in June 1900"
+      - file: encyclopedia.1914-1918-online.net-article-naval-race-between-germany-and-great-britain-1898-1912.txt
+        kind: scholarly
+        quote: "the Navy Bills of 1898 and 1900 laid out the course for a massive naval expansion under anti-British auspices"
   - id: "020.8"
     type: Event
-    says: "The exact days: the first law passed the Reichstag on 26 March 1898 (signed into law 10 April), and the second passed on 14 June 1900, after British cruisers stopped German mail steamers off Africa in January 1900 during the Boer War."
-    standing: single
+    says: "The day the first law passed is disputed. German_Naval_Laws.wiki has it pass the Reichstag on 26 March 1898 (signed into law 10 April); Williamson ('The Way to War') has the Reichstag pass it on 3 March 1898. The second passed on 14 June 1900, after British cruisers stopped German mail steamers off Africa in January 1900 during the Boer War: that day and its cause rest on the Wikipedia article alone."
+    standing: disputed
     pages: [tirpitz-fleet]
     quotes:
       - file: German_Naval_Laws.wiki
@@ -140,6 +168,9 @@ claims:
       - file: German_Naval_Laws.wiki
         kind: wikipedia
         quote: "In January 1900, British cruisers on patrol detained three German mail steamers off the coast of Africa to search them, suspecting them of carrying [[materiel]] to the Boers. Although the British quickly apologized, the Germans were outraged, and Admiral von Tirpitz took advantage of the anger to introduce a new naval bill, which passed through the Reichstag with very little opposition on 14 June of that year"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "On 3 March 1898 the German Reichstag passed the first of Admiral Alfred von Tirpitz’s (1849-1930) naval bills, calling for a sharp increase in naval spending"
   - id: "020.9"
     type: Figure
     says: "The sources differ on what the first law built. One article says it called for seven new battleships, making a fleet of 19, and elsewhere speaks of 16 battleships in three years. The other says eleven battleships in seven years. The second law doubled the battle fleet from 19 to 38 battleships, to be built from 1901 to 1917."
@@ -179,9 +210,15 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "of attacking England in any near future. That would be folly for many years to come"
+      - file: encyclopedia.1914-1918-online.net-article-naval-race-between-germany-and-great-britain-1898-1912.txt
+        kind: scholarly
+        quote: "The completed navy was to have a real fighting chance in a defensive war against the Royal Navy in the North Sea … this fleet would serve as a geopolitical lever to coerce Britain into accepting the German bid for equality as a global empire"
+      - file: encyclopedia.1914-1918-online.net-article-imperialism.txt
+        kind: scholarly
+        quote: "The strategic idea behind this navy has been described by the term “risk fleet”, i.e. the fleet should be able to deter Britain from attacking Germany"
   - id: "020.11"
     type: Person
-    says: "Alfred von Tirpitz was Germany's State Secretary of the Navy (head of the Imperial Naval Office) from 1897 to 1916."
+    says: "Alfred von Tirpitz was Germany's State Secretary of the Navy (head of the Imperial Naval Office) from 1897 to 1916. The end, 1916, is Fay's alone."
     standing: agreed
     pages: [tirpitz-fleet]
     quotes:
@@ -191,6 +228,9 @@ claims:
       - file: Anglo-German_naval_arms_race.wiki
         kind: wikipedia
         quote: "Wilhelm recalled von Tirpitz from his duties in the Far East to be the Secretary of State of the German Imperial Naval Office in 1897"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "Imperial Naval Office Chief Alfred von Tirpitz (1849-1930)"
 
   # fashoda
   - id: "020.12"
@@ -214,6 +254,9 @@ claims:
       - file: Fashoda_Incident.wiki
         kind: wikipedia
         quote: "A French expedition to [[Kodok|Fashoda]] on the [[White Nile]]"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "who had crossed much of Africa in a desperate attempt to gain leverage against the British in Egypt and Sudan"
   - id: "020.13"
     type: Event
     says: "Kitchener had beaten the Mahdist army at Omdurman on 2 September 1898. He came up the Nile with five gunboats and about 1,500 British, Egyptian and Sudanese soldiers and met Marchand at Fashoda on 19 September. (The article dates the flotilla's arrival to 18 September and the meeting to 19 September.) Both sides agreed to wait for orders from home."
@@ -273,7 +316,7 @@ claims:
         quote: "Marchand withdrew his small force by way of Abyssinia and Djibouti"
   - id: "020.17"
     type: Person
-    says: "Théophile Delcassé became French foreign minister in June 1898 and held the office until 1905. After Fashoda he set out to end the old hostility with Britain."
+    says: "Théophile Delcassé became French foreign minister in June 1898 and held the office until 1905. After Fashoda he turned France's aim from Egypt to Morocco and had Paul Cambon, the new ambassador in London, set out to end the old hostility with Britain."
     standing: agreed
     pages: [fashoda, britain-and-japan, tangier-and-algeciras]
     quotes:
@@ -283,6 +326,9 @@ claims:
       - file: Entente_Cordiale.wiki
         kind: wikipedia
         quote: "France's foreign minister from 1898 to 1905"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Rather than fight, the new French foreign minister, Théophile Delcassé (1852-1923), abruptly shifted his strategy. Morocco, not Egypt, became his intended conquest. … Delcassé instructed the new French ambassador in London, Paul Cambon (1843-1924), to improve Anglo-French relations"
 
   # britain-and-japan
   - id: "020.18"
@@ -303,6 +349,9 @@ claims:
       - file: German_Naval_Laws.wiki
         kind: wikipedia
         quote: "During the [[Second Boer War]] (1899–1902)"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "On the Continent there was loose talk about intervention in the Boer War. Suddenly Britain’s imperial possessions appeared vulnerable; their splendid isolation had become lonely and also dangerous"
   - id: "020.19"
     type: Event
     says: "On 30 January 1902 Britain and Japan signed an alliance on the Far East. If either went to war with one power over its interests in China or Korea, the other would stay neutral. If a second power joined in, the other would come to its aid."
@@ -321,6 +370,12 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "In 1902 they signed with J apan the well-known alliance which protected their mutual interests in the Far East"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "Britain had abandoned her previous policy of “splendid isolation” and signed an alliance treaty with Japan in January 1902"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "negotiating a defensive alliance with Japan in January 1902"
   - id: "020.20"
     type: Event
     says: "On 8 April 1904 in London, Lord Lansdowne and Paul Cambon signed the Anglo-French agreements (the Entente Cordiale). They settled old disputes over Newfoundland, West Africa, Siam, Madagascar and the New Hebrides."
@@ -339,6 +394,9 @@ claims:
       - file: avalon.law.yale.edu-20th-century-entecord.asp.txt
         kind: primary
         quote: "Done at London, in duplicate, the 8th day of April, 1904. (L.S.) LANSDOWNE (L.S.) PAUL CAMBON"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "On 8 April 1904, Foreign Secretary Lord Lansdowne (1845-1927) and the French ambassador to London signed a declaration"
   - id: "020.21"
     type: Border
     says: "The chief bargain was Egypt for Morocco. France would not obstruct Britain in Egypt, and Britain recognised France's right to keep order in Morocco and would not obstruct it there."
@@ -351,6 +409,9 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "France at last gave the English a free hand in Egypt in return for a free hand in Morocco"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "France conceded Egypt to Britain and the British pledged to support French efforts to control Morocco"
   - id: "020.22"
     type: Event
     says: "The Entente was no alliance. It bound neither power to fight and was not formally aimed at Germany."
@@ -363,6 +424,12 @@ claims:
       - file: Causes_of_World_War_I.wiki
         kind: wikipedia
         quote: "Britain concluded agreements, limited to colonial affairs, with its two major colonial rivals"
+      - file: encyclopedia.1914-1918-online.net-article-imperialism.txt
+        kind: scholarly
+        quote: "in 1904 Britain and France reconciled and signed the Entente Cordiale. This treaty was an indirect effect of the Fashoda Crisis and was not a military alliance"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "It was no formal alliance and therefore neither a casus foederis nor a military commitment were part of the agreement"
   - id: "020.23"
     type: Event
     says: "War between Russia and Japan broke out in February 1904, opening with a Japanese attack on the Russian fleet at Port Arthur before Russia received the declaration of war. Britain was allied to Japan and France to Russia, and settling with France kept the war from setting the two against each other."
@@ -375,6 +442,9 @@ claims:
       - file: history.state.gov-milestones-1899-1913-portsmouth-treaty.txt
         kind: institution
         quote: "In 1904, the Japanese attacked the Russian fleet at Port Arthur before the formal declaration of war was received in Moscow"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "In February 1904, the Japanese attacked the Russian naval installation at Port Arthur in southern Manchuria"
   - id: "020.24"
     type: Figure
     says: "At Mukden (1905) Russia lost about 60,000 soldiers and Japan about 41,000, according to the US Office of the Historian. No second source read gives figures."
@@ -402,9 +472,12 @@ claims:
       - file: jacar.go.jp-english-exhibition-nichiro-japan-sea.txt
         kind: institution
         quote: "the 3rd Russian Battleship Division under the command of Rear Admiral Nebogatov who surrendered after the Battle of Tsushima"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "The humiliating defeat of Russia’s Baltic Fleet at the Battle of Tsushima in late May ended the war"
   - id: "020.26"
     type: Event
-    says: "The Treaty of Portsmouth (New Hampshire), signed in September 1905 with Theodore Roosevelt as broker, ended the war. Japan kept Korea and South Manchuria with Port Arthur and the southern half of Sakhalin."
+    says: "The Treaty of Portsmouth (New Hampshire), signed in September 1905 with Theodore Roosevelt as broker, ended the war. Japan kept Korea and South Manchuria with Port Arthur and the southern half of Sakhalin: these terms are the Office of the Historian's alone."
     standing: agreed
     pages: [britain-and-japan]
     quotes:
@@ -438,12 +511,15 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "With the Russian Revolution of 1905, the establishment of the Duma"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "In Russia virtual revolutionary conditions erupted. Nicholas II, Emperor of Russia’s (1868-1918) very reign was in doubt. Under pressure he agreed to the creation of a parliamentary body, the Duma"
 
   # tangier-and-algeciras
   - id: "020.28"
     type: Event
-    says: "Kaiser Wilhelm II landed at Tangier on 31 March 1905 and declared for the Sultan's sovereignty, a challenge to France in Morocco. The sources read give 31 March, and none gives 30 March. The Kaiser went against his will, pressed by Chancellor Bülow."
-    standing: agreed
+    says: "Kaiser Wilhelm II landed at Tangier at the end of March 1905 and declared for the Sultan's sovereignty, a challenge to France in Morocco. The day is disputed: Fay, Williamson ('The Way to War', 1914-1918-online) and Wikipedia give 31 March, and Delaunay ('Moroccan Crises 1905-1911', 1914-1918-online) gives 30 March. The Kaiser went against his will, pressed by Chancellor Bülow."
+    standing: disputed
     pages: [tangier-and-algeciras]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
@@ -458,6 +534,12 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "you persuaded me personally, against my will, to go to Tangier"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "the Wilhelmstrasse (the German Foreign Office) convinced the reluctant Kaiser to land at the Moroccan port of Tangier. There he would assure the sultan of German support. The 31 March visit marked the start of the first Moroccan crisis."
+      - file: encyclopedia.1914-1918-online.net-article-moroccan-crises-1905-1911.txt
+        kind: scholarly
+        quote: "The Imperial Yacht made a brief stop in Tangier on 30 March 1905 and read a statement from the Kaiser to Moroccan authorities, underlining Germany’s “altruistic” attachment to Moroccan sovereignty and to free commerce."
   - id: "020.29"
     type: Event
     says: "Bülow forced the visit to serve notice on Delcassé, who had ignored Germany over Morocco for nearly a year. The Kaiser found it repugnant. It is commonly read in France and Britain as a test of the new Entente, a reading Fay holds is not altogether correct."
@@ -488,9 +570,12 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "followed by Delcasse’s fall on June 6"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "When the new French premier, Maurice Rouvier (1842-1911), saw no chance of victory, he ousted Delcassé and accepted an international conference"
   - id: "020.31"
     type: Event
-    says: "The conference met at Algeciras in January 1906 (16 January to 7 April, by the Wikipedia account). It went against Germany: of 13 states, only Austria-Hungary backed it, and Italy voted with France and Britain. Fay sums up that Germany won in principle and France in practice."
+    says: "The conference met at Algeciras in January 1906. It went against Germany: of 13 states, only Austria-Hungary backed it, and Italy voted with France and Britain; Delaunay has France, Spain and Britain prevail with the quiet support of Russia and Italy. France got certain police powers in Morocco but not full control (Williamson). Fay sums up that Germany won in principle and France in practice."
     standing: agreed
     pages: [tangier-and-algeciras]
     quotes:
@@ -503,15 +588,24 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "At the Algeciras Conference, by voting with France and England against Germany"
+      - file: encyclopedia.1914-1918-online.net-article-moroccan-crises-1905-1911.txt
+        kind: scholarly
+        quote: "With the quiet support of Saint Petersburg and Rome, the Paris-Madrid-London trio prevailed over the Berlin-Vienna-Morocco trio"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "The Conference at Algeciras in early 1906 ended the standoff, giving the French certain police functions in Morocco, though not complete control"
   - id: "020.32"
     type: Event
-    says: "The Wikipedia article dates the end of the conference two ways: Germany accepted a compromise 'signed on 31 March 1906', and the conference ran from 16 January to 7 April 1906."
-    standing: single
+    says: "The day the conference ended is disputed. Delaunay dates its final act to 6 April 1906: it gave two of Morocco's neighbours the right to police and military training in eight strongholds. The Wikipedia article dates it two ways: a compromise 'signed on 31 March 1906', and a conference from 16 January to 7 April 1906."
+    standing: disputed
     pages: [tangier-and-algeciras]
     quotes:
       - file: First_Moroccan_Crisis.wiki
         kind: wikipedia
         quote: "The Algeciras Conference, lasting from 16 January to 7 April 1906, was called to settle the dispute. … The Germans decided to accept a face-saving compromise agreement that was signed on 31 March 1906"
+      - file: encyclopedia.1914-1918-online.net-article-moroccan-crises-1905-1911.txt
+        kind: scholarly
+        quote: "the Algeciras conference’s final act on 6 April 1906 gave two of Morocco’s neighbours the right to police and military training in eight strongholds"
   - id: "020.33"
     type: Event
     says: "In January 1906, during the British election, Grey and the War Secretary Haldane authorised direct talks between the British and French general staffs (Grierson and the French attaché Huguet). The naval staffs were already talking. The talks were not to commit either government and were not put before the Cabinet."
@@ -554,6 +648,9 @@ claims:
       - file: Causes_of_World_War_I.wiki
         kind: wikipedia
         quote: "The Anglo-French Entente was strengthened rather than weakened by the German challenge to France in Morocco"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-great-britain.txt
+        kind: scholarly
+        quote: "but rather than fracture the entente hardened and acquired a European focus"
 
   # two-camps
   - id: "020.36"
@@ -579,7 +676,7 @@ claims:
         quote: "which was launched in 1906 and gave Britain a battleship that far outclassed any other in Europe"
   - id: "020.37"
     type: Event
-    says: "Fisher, First Sea Lord from 1904 (the year rests on one footnoted Wikipedia sentence), urged and built the dreadnoughts, and the naval race between Britain and Germany came to turn on the new ships. Tirpitz decided in 1905 to match the British. By 1908 Britain had authorised 12 dreadnoughts and Germany 9."
+    says: "Fisher was First Sea Lord from 1904 to 1910 (German_Naval_Laws.wiki; Brose has him First Sea Lord in 1904 and beginning the design of Dreadnought in late 1904). He urged and built the dreadnoughts, and the naval race between Britain and Germany came to turn on the new ships. Tirpitz decided in 1905 to match the British, and the German navy law of 1906 took the new types in at three large ships a year (Bönker). By 1908 Britain had authorised 12 dreadnoughts and Germany 9."
     standing: single
     pages: [two-camps]
     quotes:
@@ -598,6 +695,12 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "England had authorized the laying down by 1908 of 12, and Germany of 9 Dreadnoughts"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "First Sea Lord John “Jacky” Fisher (1841-1920) began to shift Mediterranean and Far Eastern battleships to home waters … In late 1904, finally, Fisher began to design the HMS Dreadnought"
+      - file: encyclopedia.1914-1918-online.net-article-naval-race-between-germany-and-great-britain-1898-1912.txt
+        kind: scholarly
+        quote: "the Germans first incorporated the construction of these new ship types into their existing program in the Navy Bill of 1906, with its annual building rate of three large ships"
   - id: "020.38"
     type: Event
     says: "Germany's third navy law, for larger ships, passed in 1906 after Algeciras. One article says May 1906 and the other June 1906."
@@ -622,6 +725,9 @@ claims:
       - file: Anglo-Russian_Convention.wiki
         kind: wikipedia
         quote: "was a treaty signed between United Kingdom and the Russian Empire on 31 August 1907 in Saint Petersburg"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "The Anglo-Russian Convention of 31 August 1907 dealt with spheres of influence in Persia, Afghanistan, and Tibet"
   - id: "020.40"
     type: Border
     says: "Persia was divided into three zones. The north was Russian, beyond a line from Kasr-i-Shirin through Isfahan and Yezd to where the Russian and Afghan frontiers meet. The south-east was British, beyond a line from the Afghan frontier through Birjand and Kerman to Bandar Abbas. The land between was neutral."
@@ -640,6 +746,9 @@ claims:
       - file: avalon.law.yale.edu-20th-century-angrusen.asp.txt
         kind: primary
         quote: "beyond a line going from the Afghan frontier by way of Gazik, Birjand, Kerman, and ending at Bunder Abbas"
+      - file: encyclopedia.1914-1918-online.net-article-imperialism.txt
+        kind: scholarly
+        quote: "Persia was divided into a British, a Russian, and a neutral zone of interest"
   - id: "020.41"
     type: Border
     says: "Russia recognised Afghanistan as outside its sphere and agreed to deal with the Amir only through Britain, which promised not to occupy or annex it. Both recognised China's suzerainty over Tibet and agreed to keep out of it."
@@ -670,6 +779,9 @@ claims:
       - file: Causes_of_World_War_I.wiki
         kind: wikipedia
         quote: "With the formation of the informal [[Triple Entente]], Germany began to feel encircled"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "The convention was the capstone of a new pattern of cooperation between France, Britain, and Russia, which was called the Triple Entente by contemporaries"
   - id: "020.43"
     type: Event
     says: "Unlike the Triple Alliance and the Franco-Russian alliance, the Triple Entente was no alliance of mutual defence. Britain was bound to fight for no one and stayed free to decide in 1914."
@@ -682,16 +794,25 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "these communications did not commit either Government"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "It was not a formal alliance between all three countries, but a significant development nonetheless"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "And it was quite unclear how Britain would act in case of a European war"
   - id: "020.44"
     type: Event
-    says: "Italy was a doubtful member of the Triple Alliance: at Algeciras it voted with France and Britain against Germany."
-    standing: single
+    says: "Italy was a doubtful member of the Triple Alliance: at Algeciras it voted with France and Britain against Germany (Fay), or quietly supported them (Delaunay)."
+    standing: agreed
     pages: [two-camps, tangier-and-algeciras]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "At the Algeciras Conference, by voting with France and England against Germany, Italy gave another rude shock"
 
+      - file: encyclopedia.1914-1918-online.net-article-moroccan-crises-1905-1911.txt
+        kind: scholarly
+        quote: "With the quiet support of Saint Petersburg and Rome, the Paris-Madrid-London trio prevailed over the Berlin-Vienna-Morocco trio"
   - id: "020.45"
     type: Event
     says: "Fay names Kiel as the German fleet's base in July 1914, when the Kaiser ordered the fleet back to it. He gives no year in which Kiel became its base, and nothing ties it to the navy laws of 1898-1900."
@@ -701,8 +822,149 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "had ordered the German fleet to return to its base at Kiel"
+  - id: "020.46"
+    type: Event
+    says: "The Fashoda crisis of 1898 nearly led to war between France and Britain. Talk of war came and then faded, and Paris gave way to London."
+    standing: agreed
+    pages: [fashoda]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-imperialism.txt
+        kind: scholarly
+        quote: "such as the Fashoda Crisis of 1898, which nearly led to war between France and Britain"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Talk of war came and then faded. British naval supremacy, as well as French political chaos after the Dreyfus Affair, led Paris to yield to London"
+  - id: "020.47"
+    type: Event
+    says: "Williamson gives the reasons Paris gave way at Fashoda: British naval supremacy, and the political chaos in France after the Dreyfus Affair."
+    standing: single
+    pages: [fashoda]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "British naval supremacy, as well as French political chaos after the Dreyfus Affair, led Paris to yield to London"
+  - id: "020.48"
+    type: Event
+    says: "Barth calls the Anglo-Japanese alliance of 1902 the only military alliance Britain made before the First World War. It was aimed at Russia in China and Korea and gave Japan a free hand to prepare its war with Russia."
+    standing: single
+    pages: [britain-and-japan]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-imperialism.txt
+        kind: scholarly
+        quote: "The first Anglo-Japanese Alliance, signed in 1902, was the only British military alliance before the First World War"
+      - file: encyclopedia.1914-1918-online.net-article-imperialism.txt
+        kind: scholarly
+        quote: "Furthermore, it gave Japan a free hand to prepare for war against Russia, which came two years later"
+  - id: "020.49"
+    type: Event
+    says: "King Edward VII's visit to Paris in May 1903 and its warm reception helped open the talks that led to the Entente."
+    standing: single
+    pages: [britain-and-japan]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "The enthusiastic reception given Edward VII, King of Great Britain (1841-1910) on his Paris visit in May 1903 helped. Negotiations followed"
+  - id: "020.50"
+    type: Figure
+    says: "Russia lost fifteen battleships in the war with Japan, according to Brose. No second source read gives a count."
+    standing: single
+    pages: [britain-and-japan]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "By 1905 Russia had committed the bulk of its military resources to a costly war it would not win. Fifteen battleships were lost"
+  - id: "020.51"
+    type: Event
+    says: "Staff talks between the British and French armies began in the winter of 1905-1906 and went on until May 1906 (the end is Strachan's alone). Grey backed them but held that they must not bind Britain, and they committed neither government. Williamson dates their start to late December 1905; Fay has Haldane let them proceed directly and officially between 10 and 15 January 1906."
+    standing: agreed
+    pages: [tangier-and-algeciras]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-great-britain.txt
+        kind: scholarly
+        quote: "In the winter of 1905-1906 Britain and France initiated staff talks which continued until May 1906. Although Grey fully supported them, he insisted they must not compromise British neutrality"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Then, in late December 1905, secret military conversations between the British and French armies started"
+      - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
+        kind: scholarly
+        quote: "these communications did not commit either Government"
+  - id: "020.52"
+    type: Event
+    says: "The staff talks were kept from the Cabinet: only Grey, the prime minister Campbell-Bannerman and Haldane knew of them (Williamson). When the whole Cabinet learned of them is disputed: Williamson says the autumn of 1911, Kronenbitter 1912."
+    standing: disputed
+    pages: [tangier-and-algeciras]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "These secret conversations were kept from the Cabinet; only Grey, Prime Minister Sir Henry Campbell-Bannerman (1836-1908), and Richard Burdon Haldane (1856-1928), secretary of state for war, knew of them. Indeed, it took until fall 1911 for the entire British Cabinet to learn of them"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "Revealed to the British cabinet only in 1912, the military plans still did not have the same binding character as the Franco-Russian Alliance"
+  - id: "020.53"
+    type: Event
+    says: "Dreadnought was launched in February 1906. With steam turbines for 21 knots and ten 12-inch guns, she made every earlier battleship obsolete and drove Germany above all into a race to catch up."
+    standing: agreed
+    pages: [two-camps]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "In February 1906, while Europe’s diplomatic sands shifted alarmingly against Germany and the Triple Alliance, the Royal Navy launched the Dreadnought, commissioning it in December … was driven by steam turbines, not reciprocating engines; was capable of twenty-one knots, not eighteen; bristled with ten 12-inch rifles, not four"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "The Dreadnought made all competing vessels obsolete and forced other nations, especially Germany, into a desperate race to catch up"
+      - file: ibiblio.org-hyperwar-OnlineLibrary-photos-sh-fornv-uk-uksh-d-drednt9.txt
+        kind: institution
+        quote: "Her \"all-big-gun\" main battery of ten twelve-inch guns, steam turbine powerplant and 21-knot maximum speed so thoroughly eclipsed earlier types"
+  - id: "020.54"
+    type: Event
+    says: "For Grey, the British ambassador Nicolson negotiated the convention with the Russian foreign minister Izvolsky (Williamson). It grew out of imperial interests, above all the safety of India against Russia, and like the agreement with France it held no military terms."
+    standing: agreed
+    pages: [two-camps]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Sir Arthur Nicolson (1849-1928), the British ambassador to Russia, opened negotiations with Alexander Izvolsky (1856-1919), the new Russian foreign minister, on a range of issues including Persia and the Indian frontier … it really grew out of imperial interests. Like the French accord, it had no military component"
+      - file: encyclopedia.1914-1918-online.net-article-imperialism.txt
+        kind: scholarly
+        quote: "Although neither the Entente Cordiale nor the Anglo-Russian Entente contained any military regulations"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "the goal was to insure the empire’s jewel, India, against Russian attack"
+  - id: "020.55"
+    type: Event
+    says: "A Russian squadron returned the Kronstadt visit at Toulon in 1893, and the two visits made the new alignment public."
+    standing: single
+    pages: [france-and-russia]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "The visit of a French naval squadron to the Russian harbor of Kronstadt 1891 and a Russian return visit to Toulon in 1893 made the realignment public"
+  - id: "020.56"
+    type: Event
+    says: "After Bismarck fell in 1890, Germany let its Reinsurance Treaty with Russia lapse, and French politicians saw an opening. France had loans and a large army to offer, and it was the French who insisted on a written agreement."
+    standing: single
+    pages: [france-and-russia]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "After Bismarck’s fall in 1890, the German decision to let the Reinsurance Treaty expire"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "Financial support was something the French Republic had to offer, but it also had sizable military capabilities"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "It was the French who insisted on a written agreement"
+  - id: "020.57"
+    type: Figure
+    says: "Tirpitz planned a German fleet that would stand to the British in capital ships at a ratio of 2:3, enough for a real chance in a defensive war in the North Sea (Bönker)."
+    standing: single
+    pages: [tirpitz-fleet]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-naval-race-between-germany-and-great-britain-1898-1912.txt
+        kind: scholarly
+        quote: "with a projected German-British force ratio in capital ships of 2:3"
 not_found:
   - page: tirpitz-fleet
-    says: "No source read names Wilhelmshaven, and none gives the base of the new fleet in the years of the navy laws, 1898-1900. The articles say only that the battleships were to be concentrated near Britain, in the North Sea (Heligoland to the Thames). Fay names Kiel as the fleet's base only for July 1914 (020.45, vol. II p. 500), and as where the fleet lay in Fisher's advice to King Edward of 1908 (vol. I p. 198). Searched German_Naval_Laws.wiki, Anglo-German_naval_arms_race.wiki and all of Fay for Kiel and Wilhelmshaven."
+    says: "No source read names Wilhelmshaven, and none gives the base of the new fleet in the years of the navy laws, 1898-1900. The sources say only that the battleships were to stand near Britain, in the North Sea (Heligoland to the Thames; Bönker: a defensive war in the North Sea). Fay names Kiel as the fleet's base only for July 1914 (020.45, vol. II p. 500), and as where the fleet lay in Fisher's advice to King Edward of 1908 (vol. I p. 198). Searched German_Naval_Laws.wiki, Anglo-German_naval_arms_race.wiki, all of Fay, and the 1914-1918-online articles of Williamson, Barth, Bönker and Brose for Kiel and Wilhelmshaven."
   - page: britain-and-japan
-    says: "No source read gives the date Port Arthur fell, or the date and place of the battle of Mukden beyond the year 1905 and its losses. The Office of the Historian page has the attack of 1904 and the losses at Mukden, Fay has the outbreak in February 1904, and the JACAR pages give the name Tsushima, the date 27 May 1905, the Russian fleet's way through the Tsushima Strait and Nebogatov's surrender after the battle (020.25), but not its course. Searched Fay, the Office of the Historian page, the three JACAR pages, Entente_Cordiale.wiki and Anglo-Russian_Convention.wiki."
+    says: "No source read gives the date Port Arthur fell, or the date and place of the battle of Mukden beyond the year 1905 and its losses. The Office of the Historian page has the attack of 1904 and the losses at Mukden, Fay and Brose the outbreak in February 1904, Williamson a costly land war in Manchuria, and the JACAR pages the name Tsushima, the date 27 May 1905, the Russian fleet's way through the Tsushima Strait and Nebogatov's surrender after the battle (020.25), but not its course. Searched Fay, the Office of the Historian page, the three JACAR pages, Entente_Cordiale.wiki, Anglo-Russian_Convention.wiki and the 1914-1918-online articles of Williamson, Kronenbitter, Barth and Brose for Port Arthur, Mukden and Liaoyang."

@@ -2,7 +2,7 @@ claims:
   # --- liman-von-sanders ---
   - id: "050.1"
     type: Event
-    says: "In November 1913 the Ottoman government and the German general Otto Liman von Sanders concluded the contract of a German military mission of forty-two officers, with Liman at its head, to reorganise the Ottoman army."
+    says: "In November 1913 the Ottoman government and the German general Otto Liman von Sanders concluded the contract of a German military mission of forty-two officers, with Liman at its head, to reorganise the Ottoman army. Gerhards dates William II's appointment of Liman as head of the mission to December 1913."
     standing: agreed
     pages: [liman-von-sanders]
     quotes:
@@ -12,6 +12,9 @@ claims:
       - file: archive.org-download-in.ernet.dli.2015.24341-2015.24341.Five-Years-In-Turkey-djvu.txt.txt
         kind: primary
         quote: "In November 1913 the contract was closed … The contract called for forty-two officers"
+      - file: encyclopedia.1914-1918-online.net-article-liman-von-sanders-otto-viktor-karl.txt
+        kind: scholarly
+        quote: "Liman rose to international prominence in December 1913, when, upon the request of the Ottoman Empire, William II appointed him head of the German military mission in Constantinople in order to reorganize the Ottoman army after the Balkan Wars"
   - id: "050.2"
     type: Event
     says: "The contract also gave Liman the command of the Ottoman army corps stationed at Constantinople, the First Army Corps; this command, and not the teaching mission, was what Russia objected to."
@@ -24,6 +27,9 @@ claims:
       - file: archive.org-download-in.ernet.dli.2015.24341-2015.24341.Five-Years-In-Turkey-djvu.txt.txt
         kind: primary
         quote: "The transfer of the command of the First Army Corps was one of the stipulations of the contract of the military mission"
+      - file: encyclopedia.1914-1918-online.net-article-liman-von-sanders-otto-viktor-karl.txt
+        kind: scholarly
+        quote: "Liman von Sanders was placed in command of the First Army Corps of the Ottoman army, which resulted in considerable Russian protests"
   - id: "050.3"
     type: Event
     says: "Liman arrived in Constantinople on 14 December 1913. Fay takes the date from Liman's own book, so the two accounts are one source."
@@ -104,7 +110,7 @@ claims:
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
-        quote: "finally met under the chairmanship of the Premier … it does not seem possible to adopt measures of compulsion which might lead to a war with Germany"
+        quote: "On January 13, 1914, just as the Liman von Sanders Affair was about to be given a satisfactory solution, the … finally met under the chairmanship of the Premier … it does not seem possible to adopt measures of compulsion which might lead to a war with Germany"
   - id: "050.11"
     type: Event
     says: "Germany gave way. Liman was promoted on 14 January 1914 to general of cavalry. His contract ranked him one grade higher in the Ottoman army, so he became an Ottoman marshal and had to give up the First Army Corps. He stayed as inspector (Inspector General) of the Ottoman army and head of the mission. Fay dates the public announcement to 15 January 1914; Russia accepted the solution."
@@ -120,6 +126,12 @@ claims:
       - file: Causes_of_World_War_I.wiki
         kind: wikipedia
         quote: "A compromise arrangement was agreed for Sanders to be appointed to the rather less senior and less influential position of Inspector General in January 1914"
+      - file: encyclopedia.1914-1918-online.net-article-liman-von-sanders-otto-viktor-karl.txt
+        kind: scholarly
+        quote: "William II finally gave in and Liman von Sanders was appointed general inspector of the Ottoman army without being in charge of any army command"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "he had just forced Berlin to capitulate and accept changes to the appointment status of General Otto Liman von Sanders"
   - id: "050.12"
     type: Event
     says: "Kokovtsov, who had held the conference back from force, left office a few days after it, in early 1914."
@@ -143,12 +155,15 @@ claims:
   - id: "050.14"
     type: Event
     says: "Germany enlarged its army considerably in 1912, alongside the naval law of that year, and an Army Law of 1913 provided a much larger increase over the following years."
-    standing: single
+    standing: agreed
     pages: [the-armies-of-1914]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "Germany passed the Naval Bill of 1912 die made a considerable increase in her army. In 1913 a new Army Law provided for a much larger"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "As a result, the army laws of 1912 and 1913 significantly increased the size of the German army"
   - id: "050.15"
     type: Event
     says: "Russian military expansion led Germany, from 1912, to put its spending into the army rather than the navy."
@@ -173,6 +188,9 @@ claims:
       - file: Causes_of_World_War_I.wiki
         kind: wikipedia
         quote: "conscription-law changes in France in 1913, for example, boosted numbers in the French military on the eve of conflict"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-france.txt
+        kind: scholarly
+        quote: "from five years (1872) to three years (1889) to two years (1905) and back to three years (1913)"
   - id: "050.17"
     type: Figure
     says: "Fay gives no strengths for 1914, holding that bare numbers mislead. He cites Colonel Buat of the French General Staff: in the first weeks of a war in 1914 France would have a slightly larger army than Germany."
@@ -196,18 +214,24 @@ claims:
         quote: "The Russian reforms cut mobilisation time by half compared with 1906 and French loans were spent on railway building"
   - id: "050.19"
     type: Event
-    says: "After 1910 Russian reforms and railway building in Russian Poland cut the time Russia needed to mobilise by half compared with 1906. German military intelligence expected a programme begun in 1912 to add about 10,000 km of track by 1922."
-    standing: single
-    pages: [the-armies-of-1914, the-plans-for-war]
+    says: "After 1910 Russian reforms and railway building in Russian Poland cut the time Russia needed to mobilise by about half compared with 1906 (the days are in 050.54). From about 1910 German intelligence saw that Russia could mobilise faster, which undid a basic assumption of the Schlieffen Plan and alarmed the German General Staff."
+    standing: agreed
+    pages: [the-armies-of-1914, the-german-plan, the-other-plans]
     quotes:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
         quote: "Railway building in Congress Poland reduced the time needed for mobilisation … The Russian reforms cut mobilisation time by half compared with 1906 … German military intelligence thought that a programme due to begin in 1912 would lead to … of new track by 1922"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "From about 1910 onwards, according to the German intelligence services, it was evident that the Russians were able to increase the speed of their mobilization … This thwarted one of the basic and essential assumptions of the Schlieffen Plan and greatly alarmed the German General Staff"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "While German intelligence estimated that it would take thirty days for the Russian forces to mobilize in 1906 … in 1913 – only thirteen to fifteen days"
   - id: "050.20"
     type: Event
-    says: "France pressed Russia for speed against Germany: in 1912 Poincaré urged strategic railways to the west for a rapid concentration of Russian forces against Germany, and French strategy needed the Russian army in action as quickly as possible."
+    says: "France pressed Russia for speed against Germany: in 1912 Poincaré urged strategic railways to the west for a rapid concentration of Russian forces against Germany, French strategy needed the Russian army in action as quickly as possible, and from 1911 to 1913 the French government and General Staff pressed a massive and simultaneous Franco-Russian offensive on Germany. Sergeev adds that no Russian plan provided the drive from the Polish salient towards Berlin in the first weeks that the French kept asking for."
     standing: agreed
-    pages: [the-armies-of-1914, the-plans-for-war]
+    pages: [the-armies-of-1914, the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
@@ -215,6 +239,12 @@ claims:
       - file: Plan_XVII.wiki
         kind: wikipedia
         quote: "French strategy required the Russians to be brought into action as quickly as possible"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-france.txt
+        kind: scholarly
+        quote: "the imposition on the Russian ally of a maximalist interpretation of the mutual support alliance of 1892 was at stake: a massive and simultaneous Franco-Russian offensive toward the German Empire"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "no plan mentioned organising an attack by Russian forces from the Polish Salient towards Berlin during the first weeks of the war, which the French had constantly been requesting"
   - id: "050.21"
     type: Event
     says: "Russia's 'Great Programme' of military reorganisation was due for completion in 1916 or 1917; Fromkin, in Wikipedia, gives 1917."
@@ -229,8 +259,8 @@ claims:
         quote: "Russia was anxious to avoid a war because the Great Military Programme was not to be completed until 1917"
   - id: "050.22"
     type: Event
-    says: "German leaders feared the Russia to come: Jagow held that in a few years Russia would be ready and would crush Germany by numbers, and the General Staff expected the Russian revival begun in 1910 to make the Tsarist army unbeatable by 1922."
-    standing: single
+    says: "German leaders feared the Russia to come. The German General Staff reckoned that by 1917 at the latest Russia would reach a strength that ended any prospect of a German victory, and Moltke told the Kaiser in 1914 that the Russian army would be fully equipped from 1917; Bethmann Hollweg spoke of Russia's armaments as in a few years no longer possible to fend off, and Jagow held that Russia would then crush Germany by numbers. Schlieffen_Plan.wiki puts the date at 1922."
+    standing: agreed
     pages: [the-armies-of-1914]
     quotes:
       - file: July_Crisis.wiki
@@ -239,9 +269,18 @@ claims:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
         quote: "The substantial revival in Russian military power that began in 1910 would certainly have matured by 1922, making the Tsarist army unbeatable"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "the Russians would, by 1917 at the latest, reach a strength that would dwindle any prospects for a German victory"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "a Russian army which will, from 1917 onwards, probably already be fully outfitted and equipped in everything in a modern way … Russia’s increasing [armaments] demands and amazing potential—in a few years no longer possible to fend off"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Increasingly, leaders indiscreetly talked of preventive war before Russia’s rearmament would be complete in 1917"
   - id: "050.23"
     type: Event
-    says: "How far that fear drove Germany to war is disputed. Fischer, followed in Wikipedia, holds that the belief that summer 1914 was the best time for war was widely shared in the German government. Fay judges that preventive war was no decisive cause of the war and weighed heavily only in Austria-Hungary."
+    says: "How far that fear drove Germany to war is disputed. Fischer, followed in Wikipedia, holds that the belief that summer 1914 was the best time for war was widely shared in the German government, and Brose, after Mombauer, Stevenson and Herrmann, that from the side of armaments Germany's share of the guilt increases. Fay judges that preventive war was no decisive cause of the war and weighed heavily only in Austria-Hungary, and Williamson that the German talk of preventive war seems to have had little influence on the July crisis."
     standing: disputed
     pages: [the-armies-of-1914]
     quotes:
@@ -251,6 +290,12 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "the present writer does not think that the militarist doctrine of preventive war was a decisive factor in causing the World War"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "Looking at the question of responsibility for the outbreak of war in 1914 from an armaments perspective, Germany’s share of the guilt definitely increases"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "These talks appear to have had little influence on the July crisis, but that has not always been the prevailing analysis"
   - id: "050.24"
     type: Event
     says: "Early in 1914 the Russian war minister, Sukhomlinov, published a newspaper article under the words 'Russia is ready; France must be also'."
@@ -274,20 +319,23 @@ claims:
         quote: "A self-reinforcing cycle of heightened military preparedness... was an essential element in the conjuncture that led to disaster"
   - id: "050.26"
     type: Event
-    says: "In February 1914 a Russian special conference under Sazonov studied a landing to seize the Straits in a European war. The generals would spare no troops from the front against Germany and Austria. The Tsar approved its measures on 5 April 1914, and the Duma voted 110 million roubles to strengthen the Black Sea Fleet over 1914-1917."
+    says: "In February 1914 a Russian special conference under Sazonov studied a landing to seize the Straits in a European war. The generals would spare no troops from the front against Germany and Austria. The Tsar approved its measures on 5 April 1914, and the Duma voted 110 million roubles to strengthen the Black Sea Fleet over 1914-1917. Sergeev adds that a landing of 200,000 men on the upper Bosphorus and near Trebizond was weighed from late 1913 to early 1914 in answer to Liman, and ruled out for its cost and the Entente's reserve."
     standing: single
-    pages: [the-armies-of-1914]
+    pages: [the-armies-of-1914, liman-von-sanders]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "The Duma also voted 110 million rubles to carry out the naval program for strengthening the Black Sea Fleet during the years 1914-1917"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "the plan to land a contingent of 200,000 Russian troops on the Upper Bosphorus and the Black Sea coast of Asia Minor in the region of the port of Trabzon, which was being seriously considered by Tsarist strategists from late 1913 to early 1914 … the huge cost of landing expeditionary forces in Turkey along with the reserved attitude of the other members of the Entente to such projects compelled Petersburg to rule out"
 
-  # --- the-plans-for-war ---
+  # --- the-german-plan and the-other-plans ---
   - id: "050.27"
     type: Event
-    says: "Germany's plan for war, which Fay calls the Schlieffen-Moltke plan, was to attack France first through Belgium."
+    says: "Germany's plan for war, which Fay and Seligmann call the Schlieffen-Moltke plan, was to attack France first through Belgium."
     standing: agreed
-    pages: [the-plans-for-war]
+    pages: [the-german-plan]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
@@ -295,20 +343,26 @@ claims:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
         quote: "An offensive in the north through Belgium and the Netherlands would lead to an invasion of France and a decisive victory"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "the German military campaign plan – now really ‘the Schlieffen-Moltke Plan’ rather than merely the ‘Schlieffen Plan’"
   - id: "050.28"
     type: Event
-    says: "Schlieffen's memorandum 'War against France' of 1905 put most of the German army in the west, with the main force on the right wing advancing through Belgium and the Netherlands. His successor Moltke took it up as the concept of the main German deployment plan from 1906 to 1914."
-    standing: single
-    pages: [the-plans-for-war]
+    says: "Schlieffen wrote his memorandum 'War against France' in December 1905 as a legacy for his successor. It put most of the German army in the west, with the main force on the right wing attacking France through Belgium and the Netherlands round the French fortresses, to destroy the French army about forty days after mobilisation and then turn east; the eastern part was never worked out. Moltke took it up as the concept of the main German deployment plan from 1906 to 1914."
+    standing: agreed
+    pages: [the-german-plan]
     quotes:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
         quote: "which was taken up by his successor, Moltke the Younger and became the concept of the main German deployment plan … Most of the German army would assemble in the west and the main force would be on the right (northern) wing"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "Schlieffen himself wrote the memorandum, later known as the Schlieffen Plan, the result of many years of deliberation, in December 1905 as a legacy for his successor … he planned an attack on France via Belgium and the Netherlands … around forty days after mobilising … The second part of the Schlieffen Plan, war on the Eastern Front, was never elaborated"
   - id: "050.29"
     type: Person
     says: "Helmuth von Moltke the Younger was Chief of the German General Staff from 1 January 1906 to 1914."
     standing: agreed
-    pages: [the-plans-for-war]
+    pages: [the-german-plan]
     quotes:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
@@ -318,27 +372,36 @@ claims:
         quote: "General von Moltke, German Chief of Staff, 1906-1914"
   - id: "050.30"
     type: Event
-    says: "Moltke changed the plan: the right wing was to avoid the Netherlands, keeping it open for German trade, and go through Belgium alone, so the fortress and rail junction of Liège had to be taken by surprise. Later changes set the attack on Liège for the fifth day of mobilisation, hours after the order."
-    standing: single
-    pages: [the-plans-for-war]
+    says: "Moltke changed the plan: the right wing was to avoid the Netherlands, so that a neutral Netherlands would stay open to Germany's trade as a 'windpipe' in a long war, and go through Belgium alone; the narrow corridor meant the fortress of Liège had to be taken by an early coup. The day of the attack on Liège is in 050.57."
+    standing: agreed
+    pages: [the-german-plan]
     quotes:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
         quote: "Moltke also altered the course of an advance by the armies on the right (northern) wing, to avoid the Netherlands … the General Staff devised a plan to take the fortified position of Liège and its railway junction by coup de main … Later changes reduced the time allowed to the fifth day, which meant that the attacking forces would need to get moving only hours after the mobilisation order had been given"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "Moltke also removed the Netherlands from the deployment plans so that it could be used as an economic windpipe for a blockaded Germany … given the narrowed deployment corridor in Belgium, he had to plan an early coup on the Lüttich (Liège) fortress"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "Whereas Schlieffen had proposed to march German armies through both Belgium and the adjacent Maastricht region of the Netherlands, it had long been known that Moltke restricted the German advance to Belgium only"
   - id: "050.31"
     type: Event
-    says: "Of the German deployment plans, the plan for a war with Russia alone (Aufmarsch II Ost) had become secondary, since such a war was judged impossible. Herwig, in Wikipedia: if the quick victory in the west failed there was no 'Plan B'."
+    says: "Germany kept no plan for a war with Russia alone. Stein: Moltke cancelled the Great Eastern Deployment (Großer Ostaufmarsch) in 1913, so that Germany could not fight Russia without first fighting France. Schlieffen_Plan.wiki says the plan for a Russo-German war alone (Aufmarsch II Ost) had become secondary, and gives Herwig: if the quick victory in the west failed there was no 'Plan B'. The year 1913 is Stein's alone."
     standing: single
-    pages: [the-plans-for-war]
+    pages: [the-german-plan]
     quotes:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
         quote: "became a secondary deployment plan when the international situation made an isolated Russo–German war impossible … if that did not happen there was no 'Plan B'"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "cancelled the Great Eastern Deployment (Großer Ostaufmarsch) in 1913, in effect preventing Germany from waging war against Russia without waging war against France first"
   - id: "050.32"
     type: Event
     says: "The General Staffs made their plans in secret. The German deployment plans were not shared with the Navy, the Foreign Office or the Chancellor, and Fay holds that Bethmann Hollweg never grasped what the attack through Belgium implied."
     standing: agreed
-    pages: [the-plans-for-war]
+    pages: [the-german-plan]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
@@ -348,9 +411,9 @@ claims:
         quote: "Army deployment plans were not shared with the Imperial German Navy, Foreign Office, the Chancellor"
   - id: "050.33"
     type: Event
-    says: "Whether a fixed 'Schlieffen Plan' existed is disputed. Zuber holds that the 1905 memorandum was a rough draft for a war against France alone, and that the real plan for a two-front war was defensive. Mombauer, Foley and Gross, among others, answered him: Gross that his sources were inadequate for his conclusions, Foley that he took too little account of Schlieffen's staff rides. Later scholarship did not uphold Zuber's thesis, though his research showed Schlieffen far less dogmatic than had been presumed. Fay, writing in 1928, takes a Schlieffen-Moltke plan through Belgium as given (050.27)."
+    says: "Whether a fixed 'Schlieffen Plan' existed is disputed. Zuber holds that there never was a Schlieffen Plan: for him the 1905 memorandum asked for 96 divisions in the west when only 72 existed, so it was a means to press the War Ministry for more troops, or in Wikipedia's words a rough draft for a war against France alone, and the real plan was defensive. Seligmann and Stein write that his conclusions met opposition and have not found wide acceptance, though his work showed German planning to be more complex than was thought; Mombauer, Foley and Gross answered him. Fay, writing in 1928, takes a Schlieffen-Moltke plan through Belgium as given (050.27)."
     standing: disputed
-    pages: [the-plans-for-war]
+    pages: [the-german-plan]
     quotes:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
@@ -358,29 +421,44 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "while Moltke was allowed to build his whole plan of campaign upon this violation of a treaty"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "It called for an army of 96 divisions in the west, 82 of which would be deployed on the right wing. However, at that time, a total of only 72 were available … Zuber provocatively concluded in his initial ground-breaking article that ‘there never was a “Schlieffen Plan”.’ … Zuber’s scholarship was pioneering and original, but his major conclusions have not found widespread acceptance"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "Zuber’s interpretation of Schlieffen’s operation plans as completely flexible (“there never was a ‘Schlieffen Plan’”) and basically defensive met with opposition in large parts of historical research community"
   - id: "050.34"
     type: Event
-    says: "Joffre's Plan XVII: its concept was accepted on 18 April 1913, copies went to the army commanders on 7 February 1914, and the final draft was ready on 1 May 1914. It was a plan for mobilisation and concentration, not a campaign plan, with the armies concentrated to attack on either side of Metz-Thionville or north into Belgium."
+    says: "Joffre's Plan XVII: its concept was accepted on 18 April 1913, copies went to the army commanders on 7 February 1914, and the final draft was ready on 1 May 1914 (these dates are Wikipedia's). It was foremost a plan for mobilisation and concentration, not a campaign plan, that left the commander-in-chief wide freedom, with the armies concentrated to attack on either side of Metz-Thionville or north into Belgium."
     standing: single
-    pages: [the-plans-for-war]
+    pages: [the-other-plans]
     quotes:
       - file: Plan_XVII.wiki
         kind: wikipedia
-        quote: "the concept of which was accepted on 18 April 1913. Copies of Plan XVII were issued to army commanders on 7 February 1914 and the final draft was ready on 1 May"
+        quote: "the concept of which was accepted on 18 April 1913. Copies of Plan XVII were issued to army commanders on 7 February 1914 and the final draft was ready on 1 May … The document was not a campaign plan … the French armies were to concentrate, ready to attack either side of Metz–Thionville or north into Belgium"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-france.txt
+        kind: scholarly
+        quote: "Plan XVII (1913-1914) brought sensible changes. Foremost a concentration plan (Joffre excelled in logistics), it gave the commander-in-chief considerable latitude and freedom in case of war"
   - id: "050.35"
     type: Person
-    says: "Joseph Joffre headed the French army as Chief of the General Staff, with the post of vice-president of the Conseil supérieur de la guerre, from 1911."
-    standing: single
-    pages: [the-plans-for-war]
+    says: "After the Agadir crisis of 1911 General Michel was dismissed for his defensive strategy, and Joseph Joffre became Chief of the General Staff, now also responsible for the war plans, with the post of vice-president of the Conseil supérieur de la guerre."
+    standing: agreed
+    pages: [the-other-plans]
     quotes:
       - file: Plan_XVII.wiki
         kind: wikipedia
         quote: "Joseph Joffre was eventually appointed and the functions of Vice-President of the Council and Chief of Staff of the army were combined"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Henceforth the chief of general staff was also responsible for drafting the war plans, thus consolidating power in the hands of one general. The new chief, General Joseph Joffre (1852-1931), took charge"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-france.txt
+        kind: scholarly
+        quote: "In the aftermath of the Agadir Crisis, in 1911, this distinguished, cold-blooded (and politically moderate) engineer was suddenly entrusted with extended power over the army command and the military planning"
   - id: "050.36"
     type: Event
     says: "Joffre wanted to advance through Belgium. In January 1912 the Conseil supérieur de la guerre agreed that the French army could enter Belgium only after news that the Germans had done so, and Poincaré vetoed Joffre's view for fear of the effect in Britain."
     standing: agreed
-    pages: [the-plans-for-war]
+    pages: [the-other-plans]
     quotes:
       - file: Plan_XVII.wiki
         kind: wikipedia
@@ -388,11 +466,14 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "M. Poincare was strong enough and shrewd enough to veto General Joffre’s views"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-france.txt
+        kind: scholarly
+        quote: "the non-negotiable respect of Belgian neutrality, guaranteed by the (uncertain) British partner, implied leaving the initiative to the Germans or attacking on the difficult ground of Lorraine"
   - id: "050.37"
     type: Event
     says: "The Franco-Russian military convention of 1892 stood in 1914. Each was bound to attack Germany with all its available forces if the other was attacked by Germany, or by Germany's ally with German support. Both would mobilise at once at the first news of a mobilisation by the Triple Alliance. France was to put 1,300,000 men against Germany and Russia 700,000 or 800,000. Fay's text of the convention is the same document."
     standing: single
-    pages: [the-plans-for-war]
+    pages: [the-other-plans]
     quotes:
       - file: avalon.law.yale.edu-19th-century-frrumil.asp.txt
         kind: primary
@@ -403,11 +484,14 @@ claims:
       - file: Franco-Russian_Alliance.wiki
         kind: wikipedia
         quote: "Russia and France entered the war united by the treaty of alliance"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "In the event of mobilization commencing in the countries of the Triple Alliance, St. Petersburg and Paris were also to begin a rapid concentration of armed forces, with Russia providing not less than 700,000 to 800,000 men, and France 1,300,000"
   - id: "050.38"
     type: Event
     says: "The French and Russian staffs held annual conferences from 1900. The convention's rule that Germany was the principal enemy was reaffirmed in 1910 and in later staff talks."
     standing: single
-    pages: [the-plans-for-war]
+    pages: [the-other-plans]
     quotes:
       - file: Plan_XVII.wiki
         kind: wikipedia
@@ -419,34 +503,43 @@ claims:
     type: Event
     says: "At the Franco-Russian staff conference of August 1911, General Dubail promised that the French army would concentrate as fast as the German, and could take the offensive against Germany from the twelfth day with the British army on its left."
     standing: single
-    pages: [the-plans-for-war]
+    pages: [the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
-        quote: "from the twelfth day it would be in a position to take the"
+        quote: "In August, 1911, at Krasnoe Selo, General Dubail was able to assure his Russian … that the French army would concentrate as quickly as the German army, and that from the twelfth day it would be in a position to take the"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "French representatives at inter-ally military meetings from 1911 to 1913 came to the conclusion that the period, which their ally required to organize an attack, had gradually shortened"
   - id: "050.40"
     type: Event
-    says: "Russia planned to concentrate for an attack on Austria-Hungary in Galicia. In 1914, helped by the secret preparatory measures ordered on 26 July, it surprised the world by the speed with which it poured its troops into East Prussia and Galicia."
-    standing: single
-    pages: [the-plans-for-war]
+    says: "Russia planned to concentrate for an attack on Austria-Hungary in Galicia: under variant A of schedule 19, for a Germany that threw its main force at France, Austria-Hungary was the main opponent (050.62). In 1914, helped by the secret preparatory measures ordered on 26 July, Russia surprised the world by the speed with which it poured its troops into East Prussia and Galicia."
+    standing: agreed
+    pages: [the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "enabled Russia, when war came, to surprise the world by the rapidity with which she poured her troops into East Prussia and Galicia … be impossible to concentrate for an attack on Austria in Galicia as planned"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "Austria-Hungary would be the main opponent, against whom the 3rd, 4th, 5th and 8th armies would be concentrated on the South-Western Front"
   - id: "050.41"
     type: Event
-    says: "Conrad's mobilisation plans split the Austro-Hungarian army into a minimum group for the Balkans, a group of eight corps for Russia, a group of four corps that could go against either Serbia or Russia, and a reserve. The arrangement let Austria-Hungary mobilise half its army, eight corps, against Serbia without mobilising any troops near the Russian frontier, and these eight corps were the ones Conrad mobilised on 25 July 1914."
-    standing: single
-    pages: [the-plans-for-war]
+    says: "Conrad's plans split the Austro-Hungarian army into groups. Fay counts four: a minimum group for the Balkans, eight corps for Russia, four corps that could go against either Serbia or Russia, and a reserve. Kronenbitter counts three: Minimal Group Balkan of eight divisions, B-Group of four corps that could go against Serbia or Russia, and A-Group of at least twenty-eight divisions against Russia or Italy, out of 48.5 divisions in 1914. Both say the swing group let Austria-Hungary mobilise against Serbia without mobilising on the Russian frontier; in 1914 eight of sixteen corps went against Serbia."
+    standing: disputed
+    pages: [the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "plans which divided the Austrian forces into four groups … which could be used either against Serbia or Russia … to be held as a reserve … made it possible to mobilize half the Austrian army without mobilizing any troops near the Russian frontier"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-austria-hungary.txt
+        kind: scholarly
+        quote: "There would be 48.5 infantry divisions available for the field army according to mobilization plans for 1914, eight of which were meant to form Minimal Group Balkan … B-Group (Second Army) would include two Hungarian corps (IV and VII) and two Bohemian corps (VIII and IX) and it could be deployed against Serbia or against Russia … at least twenty-eight infantry divisions of A-Group … would be deployed either against Russia or Italy"
   - id: "050.42"
     type: Event
-    says: "From January 1909 Moltke and Conrad corresponded on how the two armies would fight, each wanting the other to send more troops against Russia. They made no military convention and no unified operational plan."
+    says: "From January 1909 Moltke and Conrad corresponded on how the two armies would fight. Conrad accepted the role the German plan gave Austria-Hungary: an offensive to hold the Russians while most of the German army beat France. They made no military convention and no unified operational plan; Seligmann finds no meaningful coordination, each side wanting the other to send more troops against Russia."
     standing: agreed
-    pages: [the-plans-for-war]
+    pages: [the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
@@ -454,39 +547,63 @@ claims:
       - file: Schlieffen_Plan.wiki
         kind: wikipedia
         quote: "despite the alliance and relationship between the German and Austrian general staffs, there was no unified operational plan"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-austria-hungary.txt
+        kind: scholarly
+        quote: "When Conrad reinvigorated military cooperation with the Germans in 1908-1909 … he accepted the Habsburg army’s role implicit in the German plan"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "As a result, there was no meaningful coordination between the two powers"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "only very general strategic and operational concepts had been shared by the general staffs in Vienna and Berlin"
   - id: "050.43"
     type: Person
-    says: "Franz Conrad von Hötzendorf was Chief of the General Staff of the Austro-Hungarian army from 1906 to 1917."
-    standing: agreed
-    pages: [the-plans-for-war]
+    says: "Franz Conrad von Hötzendorf became Chief of the General Staff of the Austro-Hungarian army in 1906. He was dismissed late in 1911, reinstated late in 1912 after Blasius Schemua's year, and held the post in 1914; he shaped how the army was mobilised and deployed that year."
+    standing: single
+    pages: [the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
-        quote: "General Conrad von Hotzendorf, Austro-Hungarian Chief of Staff"
+        quote: "General Conrad von Hotzendorf, Austro-Hungarian Chief of Staff, 1906-1917"
       - file: July_Crisis.wiki
         kind: wikipedia
         quote: "Conrad, the Chief of the General Staff of the Austro-Hungarian Army, told Berchtold"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-austria-hungary.txt
+        kind: scholarly
+        quote: "was sacked in late 1911 for overstepping his competences. After only one year, as a major war seemed imminent in late 1912, Blasius Schemua (1856-1920), his replacement was ousted and Conrad reinstated"
   - id: "050.44"
     type: Event
-    says: "The British and French staffs had talked since 1906. From 1910 General Henry Wilson arranged the rapid transport of 160,000 British troops to the French left wing."
-    standing: single
-    pages: [the-plans-for-war]
+    says: "The British and French staffs had talked since the winter of 1905-1906. Henry Wilson, Director of Military Operations from August 1910, planned the transport of the British Expeditionary Force to France and its deployment on the French army's left, facing the Belgian frontier, and after Agadir arranged detailed plans with the French staff. Fay puts the force at 160,000 men, Strachan at six divisions."
+    standing: agreed
+    pages: [the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "arranged with Belgium and France for the rapid transport of 160,000 British, who were to take a position on the French left wing"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-great-britain.txt
+        kind: scholarly
+        quote: "In the winter of 1905-1906 Britain and France initiated staff talks … It required the appointment as DMO of Henry Wilson (1864-1922), a Francophile with good personal contacts to the French army, in August 1910 … Wilson conveniently calculated that the BEF’s six divisions would swing the balance in a Franco-German conflict. He set about planning their transport to France and their deployment on the French army’s left flank, facing the frontier with neutral Belgium"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Indeed, Wilson arranged detailed plans for possible British intervention"
   - id: "050.45"
     type: Event
-    says: "The talks bound no cabinet. Grey's letter to Cambon of 22 November 1912 says consultation between experts is no engagement to act, and the naval agreements with France were never approved by the British cabinet."
+    says: "The talks bound no cabinet. Grey supported them but insisted they must not compromise British neutrality; after the meeting of 23 August 1911 the ministers agreed that the cabinet kept the final say. Grey's letter to Cambon of 22 November 1912 says consultation between experts is no engagement to act, the naval agreements with France were never approved by the cabinet, and the continental commitment became British policy only after the war broke out."
     standing: agreed
-    pages: [the-plans-for-war]
+    pages: [the-other-plans]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
-        quote: "We have agreed that consultation between experts is not, and ought not to be regarded as, an engagement that commits either Government to action"
+        quote: "November 22, 1912 … We have agreed that consultation between experts is not, and ought not to be regarded as, an engagement that commits either Government to action"
       - file: July_Crisis.wiki
         kind: wikipedia
         quote: "Grey argued that the naval agreements with France (although they had not been approved by the Cabinet) created a moral obligation"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-great-britain.txt
+        kind: scholarly
+        quote: "Although Grey fully supported them, he insisted they must not compromise British neutrality … “the continental commitment” as understood by the general staff only became British policy after the war’s outbreak"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "While no formal decision was reached, the civilian ministers accepted the prospect of a British army on the Continent. Still, they also agreed that the Cabinet retained the final say"
 
   # --- spring-1914 ---
   - id: "050.46"
@@ -501,6 +618,9 @@ claims:
       - file: Causes_of_World_War_I.wiki
         kind: wikipedia
         quote: "The end of the naval arms race, the relaxation of colonial rivalries, and the increased diplomatic co-operation in the Balkans all resulted in an improvement in Germany's image in Britain by the eve of the war"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Somewhat unexpectedly, Anglo-German relations had entered a period sometimes described as one of détente. Because Britain had clearly won the Naval Race between Germany and Great Britain, naval competition eased"
   - id: "050.47"
     type: Event
     says: "The Haldane mission of February 1912 failed: Germany offered to accept British naval superiority in exchange for British neutrality, and Britain refused."
@@ -513,37 +633,230 @@ claims:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "on February 7, the day of Lord Haldane's arrival in Berlin … when Grey informed Mettemich that the English Cabinet had finally decided definitely against Bethmann's original neutrality formula"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "they offered to slow the construction program if Britain pledged benevolent neutrality in a European war … Clearly the talks had failed"
   - id: "050.48"
     type: Event
-    says: "In the spring of 1914 Sazonov, with Izvolsky and Poincaré, sought an Anglo-Russian naval convention and naval talks began. News of them leaked and caused alarm in Germany. Grey denied them in Parliament and would not go on in secret, so they were interrupted."
-    standing: single
+    says: "In the spring of 1914 Sazonov, with Izvolsky and Poincaré, sought an Anglo-Russian naval convention; when Grey visited Paris in April the French pressed for naval talks, and Grey agreed with the cabinet's assent. News of them leaked and caused alarm in Germany. Grey denied them in Parliament and would not go on in secret, so they were interrupted."
+    standing: agreed
     pages: [spring-1914]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "to tighten the bonds with England by negotiations for an Anglo-Russian Naval Convention … owing to the rumors of it which had leaked out, and to Sir Edward Grey's unwillingness to continue negotiations in secret which he had publicly denied in parliament"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "In April, when Grey visited Paris, the French pressed for Anglo-Russian naval talks. The foreign minister agreed and got Cabinet assent as well, though he soon publicly denied any such talks were underway. German intelligence quickly learned"
   - id: "050.49"
     type: Event
-    says: "In Serbia, army officers backed by the Black Hand quarrelled with Pašić's Radical government over the rule of the territories won in 1912-1913 and the 'priority' of civil over military authority. At the beginning of June 1914 Pašić resigned when King Peter would not dissolve the Skupština. On 11 June the king had to restore him, and soon after left his son Alexander as regent."
+    says: "In Serbia the quarrel came to a head (050.66). Fay: at the beginning of June 1914 Pašić resigned when King Peter would not dissolve the Skupština; on 11 June the king had to restore him, and soon after left his son Alexander as regent. Williamson has Pašić's government essentially fallen by late May and restored by Hartwig's intervention. The days and the regency are Fay's alone."
     standing: single
     pages: [spring-1914]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "priority of authority decreed by the civilians … Pashiteh thereupon actually did resign … On June 11, King Peter had to restore Pashiteh to power"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "By late May Pašić and his government had essentially fallen, thanks to the efforts of the army and its hidden supporters in the conspiratorial Black Hand. The crafty Serbian leader only regained power thanks to Hartwig’s intervention"
   - id: "050.50"
     type: Event
     says: "A British fleet visited Kiel in June 1914, a great success by the British naval attaché's report, until the news from Sarajevo broke in on it."
-    standing: single
+    standing: agreed
     pages: [spring-1914]
     quotes:
       - file: archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt
         kind: scholarly
         quote: "Kiel visit, according to the British Naval Attache, was a great success"
-not_found:
-  - page: the-armies-of-1914
-    says: "No source read gives the peacetime or war strength of the German, French, Russian or Austro-Hungarian army in 1914. Fay refuses figures (050.17), Causes_of_World_War_I.wiki stops at 1897, and the 1914-1918-online article on the arms race is a bot-check page; its Wayback copies of 2024 could not be fetched through the proxy. Searched Fay, Causes_of_World_War_I.wiki, Schlieffen_Plan.wiki and July_Crisis.wiki for army law, army increase, three-year, Great Program and strength figures."
-  - page: the-plans-for-war
-    says: "No source read says Germany dropped its plan for a war in the east alone in 1913: Schlieffen_Plan.wiki says only that Aufmarsch II Ost became secondary (050.31). Searched Schlieffen_Plan.wiki, Plan_XVII.wiki and Fay for Ostaufmarsch, Aufmarsch II Ost, east alone and 1913."
-  - page: the-plans-for-war
-    says: "No source read names the Russian deployment plan (Plan 19 or its variants) or the day by which Russia promised France to attack Germany. Plan_XVII.wiki has no Prelude passage on Plan 19, though the source map names one. Fay gives only Poincaré's push for railways (050.20), Dubail's twelfth day for France (050.39) and the planned attack in Galicia (050.40). Searched Plan 19, fifteenth day, sixteenth day, 800,000, Danilov and Zhilinski in Fay, Plan_XVII.wiki and Schlieffen_Plan.wiki."
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "on the eve of the assassination, ships from both navies gathered at the German port of Kiel in a festive celebration of maritime activity"
+
+  # --- added in the second run, from the 1914-1918-online articles ---
+  - id: "050.51"
+    type: Figure
+    says: "The sizes of the armies in 1914 differ by author. Brose: France raised its peacetime army by nearly 40 percent to 850,000 in 1914, mainly by the three-year service of 1913, and passed Germany at 811,000. Williamson: the German army had grown to 890,000 men on active duty by 1914, and France and Russia had added a further million men between them."
+    standing: disputed
+    pages: [the-armies-of-1914]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "France raised army strength nearly 40 percent to 850,000 in 1914 – passing Germany at 811,000 – mainly by extending tours of duty from two to three years in 1913"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "by 1914 the strength of German forces had increased to 890,000 men on active duty. The German gains, in turn, necessitated French and Russian efforts, so that the two allies had added an additional million men by 1914"
+  - id: "050.52"
+    type: Event
+    says: "Russia's Great Programme for Strengthening the Army was approved by Nicholas II in October 1913, but the agreements between ministries took more than half a year: it was finally approved on 7 July 1914 (24 June in the old calendar), to run four years, and came too late to count in the plans. Brose calls it the Great Program of June 1914. Fay and Wikipedia give its completion as 1916 or 1917 (050.21)."
+    standing: single
+    pages: [the-armies-of-1914]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "Although this was approved by Nicholas II in October 1913, it took more than half a year to complete all interdepartmental agreements. Finally approved on the very eve of the war, on 24 June (7 July) 1914, and calculated to take four years"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "The Russian “Great Program” of June 1914 proved more worrisome in Berlin"
+  - id: "050.53"
+    type: Figure
+    says: "Brose: under the Great Program the Russian peacetime army would grow by 45 percent to 1,885,000 by 1917, with 8,358 quick-firing field guns against Germany's 6,004 in 1914."
+    standing: single
+    pages: [the-armies-of-1914]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "peacetime army size would rise 45 percent to 1,885,000 by 1917. Russian forces would also improve qualitatively by expanding rapid-firing field guns to 8,358, dwarfing Germany’s total of 6,004 in 1914"
+  - id: "050.54"
+    type: Figure
+    says: "Sergeev: German intelligence reckoned in 1906 that Russia needed thirty days to mobilise; the Russian General Staff's own reckoning was sixteen to eighteen days in 1911 and thirteen to fifteen in 1913, though troops from the Caucasus and Turkestan needed forty days. Germany could mobilise against Russia in twelve days and Austria-Hungary in sixteen."
+    standing: single
+    pages: [the-armies-of-1914, the-other-plans]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "While German intelligence estimated that it would take thirty days for the Russian forces to mobilize in 1906 … According to the Tsarist General Staff’s calculations in 1911, the mobilization period was sixteen to eighteen days, and in 1913 – only thirteen to fifteen days. At the same time, however, the time taken for additional contingents from the Caucasian Army and Turkestan to arrive at the theatre of military action had increased to forty days, while the Germans were ready to mobilize their forces against Russia within twelve days, and the Austrians within sixteen days"
+  - id: "050.55"
+    type: Event
+    says: "In the spring of 1914 the Liman affair left new hostility between Germany and Russia: in March the military press of both countries attacked each other, and the Prussian General Staff and the Kaiser spoke with almost frantic concern of the growth of the Russian army. In May 1914 it was clear that the Reichstag would grant no further increase of the German army, and Moltke pleaded with the Kaiser."
+    standing: single
+    pages: [the-armies-of-1914]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "Russian behavior over the Liman von Sanders’ appointment affair engendered new animosity toward St. Petersburg. Indeed, in March the military press of both countries launched newspaper salvoes at each other. Still more troubling, the Prussian General Staff and the Kaiser expressed almost frantic concerns over the growth of the Russian army"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "It became clear in May 1914 that no further increase could be squeezed out of a stingy parliament … In response, Moltke pleaded with the Kaiser"
+  - id: "050.56"
+    type: Figure
+    says: "Strachan: the British army counted 735,000 men on 1 August 1914, fewer than 248,000 of them regulars and almost half of those overseas, mostly in India; only 145,000 were in the army reserve. The British Expeditionary Force was six divisions, built for imperial defence, and in 1914 went to France with four of them, fewer than 100,000 men. The continental armies grew on mobilisation to almost 3 million men each."
+    standing: single
+    pages: [the-armies-of-1914, the-other-plans]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-great-britain.txt
+        kind: scholarly
+        quote: "mass armies of almost 3 million men. The total strength of the British army on 1 August 1914 was 735,000 men. Barely a third of them, fewer than 248,000, were regulars, of whom almost half were then serving overseas, predominantly in India … only 145,000 were in the army reserve … The BEF itself was designed for imperial defence, not European war … A force of six divisions, neither its structure nor its size matched the standards for continental war … When it went to France in 1914 it initially took only four of its six divisions and so mustered less than 100,000 men"
+  - id: "050.57"
+    type: Event
+    says: "Schlieffen_Plan.wiki alone: later changes set the coup on Liège for the fifth day of mobilisation, so the attacking troops had to move hours after the order. Stein says only an early coup (050.30)."
+    standing: single
+    pages: [the-german-plan]
+    quotes:
+      - file: Schlieffen_Plan.wiki
+        kind: wikipedia
+        quote: "Later changes reduced the time allowed to the fifth day, which meant that the attacking forces would need to get moving only hours after the mobilisation order had been given"
+  - id: "050.58"
+    type: Event
+    says: "Moltke's other changes: unlike Schlieffen he would give up no German land, so he strengthened the defence of Alsace-Lorraine, with eight new divisions by Stein's count, and the defences of East Prussia, where an army corps was to stem the Russian advance."
+    standing: agreed
+    pages: [the-german-plan]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "Moltke strengthened the troops intended for the defense of Alsace-Lorraine by eight newly established divisions and also expanded the fortifications in East Prussia. Unlike Schlieffen, he was not ready to surrender German territory"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "protecting Alsace and more especially the Lorraine iron ore fields from French re-conquest; and placing an army corps in East Prussia to stem the anticipated Russian advance"
+  - id: "050.59"
+    type: Event
+    says: "Moltke and most German commanders did not expect a short war. They wanted a quick victory and kept a plan that might give one, but Moltke reckoned on a long war; keeping the Netherlands neutral as a 'windpipe' made sense only in a long war."
+    standing: agreed
+    pages: [the-german-plan]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt
+        kind: scholarly
+        quote: "Schlieffen’s successor, Moltke, also had doubts and was ultimately convinced of a long war regardless of the Schlieffen Plan’s implementation"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "It is also now generally accepted that there was no ‘short war illusion’ among German military leaders. The army hierarchy certainly desired a quick victory and they adopted a plan that might perhaps deliver one, but they did not expect it"
+  - id: "050.60"
+    type: Person
+    says: "Alfred von Schlieffen was Chief of the German Great General Staff from February 1891 until the end of 1905, when Moltke followed him (050.29)."
+    standing: agreed
+    pages: [the-german-plan]
+    quotes:
+      - file: Schlieffen_Plan.wiki
+        kind: wikipedia
+        quote: "In February 1891, Schlieffen was appointed to the post of Chief of the"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "when Schlieffen took over in 1891, he reoriented Germany’s war plans away from an attack on Russia"
+  - id: "050.62"
+    type: Event
+    says: "Russia's mobilisation schedule 19 of 1912 was a compromise between Alekseev, who wanted to strike Austria-Hungary first, and Danilov, who wanted to strike the Germans in East Prussia. It sent the armies to the western frontier to attack in two directions, against Germany and against Austria-Hungary, without waiting for mobilisation to end. In variant A, for a Germany that threw its main force at France, Austria-Hungary was the main enemy: the 3rd, 4th, 5th and 8th Armies were to concentrate on the line Ivangorod-Lublin-Kholm-Dubno-Proskurov and the 1st and 2nd Armies against Germany. Variant G, for a Germany that turned on Russia, sent the 4th Army against Germany too. Schedule 20 of 1913 repeated it, and the staff followed schedule 19 in August 1914."
+    standing: single
+    pages: [the-other-plans]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "While Alekseev claimed that the main aim of a Russian attack had to be the capture of Budapest, followed by Vienna, Danilov argued the necessity of a concentrated strike against German forces in East Prussia … a compromise that was approved as mobilization schedule 19. This plan entailed advancing military units to the western borders for the onset of offensive operations in two different directions, to the northwest against Germany and to the southwest against Austria-Hungary, without waiting for the completion of general mobilization … though it did have two scenarios – A and G … mobilization schedule 20, which was ratified in 1913, and effectively repeated the main proposals of its predecessor … achieved in 1912 with the formulation of mobilization schedule 19, which the Staff actually followed in August 1914"
+  - id: "050.63"
+    type: Event
+    says: "Austria-Hungary's General Staff, under Conrad, kept separate plans for war against Italy (Case I), Russia (Case R), Serbia (Case B), and Russia and Serbia together (Case R+B), with plans against Montenegro and Romania drawn up in 1913-1914. Vienna would rather have turned south against Serbia, while Berlin wanted Galicia to be the main Austro-Hungarian front."
+    standing: single
+    pages: [the-other-plans]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-austria-hungary.txt
+        kind: scholarly
+        quote: "Conrad and his team had not only to develop separate plans for war against Italy (Case I), Russia (Case R), Serbia (Case B) or Russia and Serbia (Case R+B) – not to mention those for fighting Montenegro or Romania that were drafted in 1913-1914"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "the Imperial and Royal General Staff devised contingency arrangements for all the most likely scenarios … the Habsburg authorities would have preferred to deploy principally to the south against Serbia … Thus, the desire in Berlin was that Vienna would make Galicia rather than the Balkans the key Austrian front"
+  - id: "050.64"
+    type: Event
+    says: "For Case B Conrad planned an offensive into north-western Serbia, which would also shield Bosnia-Herzegovina. Against Russia the Austro-Hungarian army was to open with an offensive that pinned down the Russians while most of the German army fought France, the German troops in East Prussia attacking the Russians further south in return."
+    standing: single
+    pages: [the-other-plans]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-austria-hungary.txt
+        kind: scholarly
+        quote: "With regard to War Case B, Conrad approved of an offensive against the northwestern parts of Serbia … by amassing troops there, Serbian attacks on Bosnia-Herzegovina could be thwarted … Austro-Hungarian forces would have to counter the Russian advance into Central Europe in the first weeks of war by an offensive that would pin down the enemy’s troops … In return for the Habsburg army’s efforts, the German troops in East Prussia were supposed to attack the Russians operating further south"
+      - file: encyclopedia.1914-1918-online.net-article-alliance-system-1914.txt
+        kind: scholarly
+        quote: "The Austrian general staff had promised to launch a major offensive against Russia, while the bulk of the German army would fight against France in the early stages of war"
+  - id: "050.65"
+    type: Event
+    says: "Once Germany was seen as the likely enemy, the British General Staff planned to send an army to France, the 'continental commitment'; Gooch and Spiers date the start of planning for war against Germany to 1910. The government did not approve the BEF's deployment plan, which put its campaign under France's, until after the war began, and its policy still rested chiefly on the navy."
+    standing: agreed
+    pages: [the-other-plans]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-great-britain.txt
+        kind: scholarly
+        quote: "It had planned the mobilisation of the British Expeditionary Force (BEF), but it did not approve the BEF’s deployment plan, which subordinated the BEF’s campaign plan to that of France, until after the war began … more recent scholars, principally John Gooch and Edward Spiers, have selected 1910 as the point when the British army began planning for war against Germany"
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt
+        kind: scholarly
+        quote: "when Germany was identified as the most likely future enemy, the General Staff proposed to dispatch soldiers to France where they could assist in stemming the anticipated German advance"
+  - id: "050.66"
+    type: Event
+    says: "After the Balkan Wars the government of Pašić and the leaders of the Black Hand, allied with the parliamentary opposition, quarrelled over whether the newly won lands should be under military or civil rule."
+    standing: agreed
+    pages: [spring-1914]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-black-hand.txt
+        kind: scholarly
+        quote: "an acrimonious dispute between the ruling government of Nikola Pašić (1845-1926) and the leaders of the Black Hand (who had joined forces with the parliamentary opposition to Pašić), involving the question of whether the newly won territories should be under military or civilian control"
+      - file: encyclopedia.1914-1918-online.net-article-the-way-to-war.txt
+        kind: scholarly
+        quote: "the civilian and military authorities were in total disagreement over which group should administer the new gains"
+  - id: "050.67"
+    type: Event
+    says: "Austria-Hungary built up its army only after 1912, when the Balkan Wars brought the elites of Vienna and Budapest to agree that more men and modern arms were needed; by 1914 its resources still looked inadequate."
+    standing: agreed
+    pages: [the-armies-of-1914]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-austria-hungary.txt
+        kind: scholarly
+        quote: "The complexities of the Dual Monarchy’s political system had impeded a military build-up until 1912-1913, when the Balkan Wars led to a consensus among elites in Vienna and Budapest that more men and more modern arms would be needed to keep Austria-Hungary safe. Some progress would be made by 1914, but since most the other major and lesser powers of Europe also took part in this armaments race, military resources still looked inadequate when the July Crisis began"
+      - file: encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt
+        kind: scholarly
+        quote: "Austria-Hungary, the land of the double-headed eagle, which rapidly built up its armaments after 1912"
+  - id: "050.68"
+    type: Event
+    says: "Sukhomlinov's reforms as war minister moved 128 battalions from the border regions into the interior, sped up railway building, with seven main lines to the western frontier by 1914, and modernised the forts on the line Kovno-Grodno-Belostok-Brest."
+    standing: single
+    pages: [the-armies-of-1914]
+    quotes:
+      - file: encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt
+        kind: scholarly
+        quote: "128 infantry battalions were redeployed from border regions to the interior governorates of the Empire, railway construction was accelerated (by 1914 seven mainlines to the western borders had been constructed), and fortifications on the western border along the line of Kovno – Grodno – Belostok – Brest were modernized"

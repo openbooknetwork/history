@@ -6,4 +6,4 @@ In the north Nicholas I of Montenegro keeps up his siege of [Shkodër](@scutari)
 
 @image treaty-of-london-1913
 
-On 30 May 1913 the Treaty of London ends the first war. The Ottomans give up to the allies everything west of a line from [Enez](@enos) (then Enos) on the Aegean to [Kıyıköy](@midia) (then Midia) on the Black Sea, except Albania, whose borders the powers are to fix. All the Ottoman Empire keeps in Europe is Istanbul and a narrow strip of eastern Thrace to protect it. In eight months it has lost Macedonia, Albania, Epirus and nearly all of Thrace.
+On 30 May 1913 the Treaty of London ends the first war. The Ottomans give up to the allies everything west of a line from [Enez](@enos) (then Enos) on the Aegean to [Kıyıköy](@midia) (then Midia) on the Black Sea, except Albania, whose borders the powers are to fix. Of its lands in Europe the Ottoman Empire keeps only Istanbul and, to cover it, a narrow strip of eastern Thrace. In eight months it has lost Macedonia, Albania, Epirus and nearly all of Thrace.

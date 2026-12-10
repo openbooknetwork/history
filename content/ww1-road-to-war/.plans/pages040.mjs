@@ -120,7 +120,7 @@ const pages = [
     },
     markers: {
       'bregalnica': { lnglat: P.bregalnica, icon: 'swords', color: 'serbia', label: 'Bregalnica',
-        image: 'second-balkan-war-serbian-troops', note: 'Serbs throw back the Bulgarian Fourth Army, July 1913' },
+        note: 'Serbs throw back the Bulgarian Fourth Army, July 1913' },
       'kilkis': { lnglat: P.kilkis, icon: 'flag', color: 'greece', label: 'Kilkis',
         image: 'kilkis-1913', note: 'Greeks take the town after three days, 4 July 1913' },
       'sofia-1912': 'shared',

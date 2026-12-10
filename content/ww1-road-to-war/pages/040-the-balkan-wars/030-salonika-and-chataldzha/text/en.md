@@ -1,4 +1,4 @@
-On 8 or 9 November 1912 [Thessaloniki](@salonika-1912) (then Salonica), Macedonia's great port, surrenders to the Greek army of Crown Prince Constantine, only three weeks after it crossed the border. The Greeks march in on 10 November and a Bulgarian brigade that evening, and the two allies share the city.
+On 8 or 9 November 1912 [Thessaloniki](@salonika-1912) (then Salonica), Macedonia's great port, surrenders to the Greek army of Crown Prince Constantine, only three weeks after it crossed the border. The Greek army marches in, a Bulgarian brigade follows on the evening of 10 November, and the two allies share the city.
 
 Before [Istanbul](@constantinople-1912) (then Constantinople) the Bulgarians come up against the [Çatalca](@chataldzha) lines, the last Ottoman defences of the capital. Russia has warned that it will attack the Bulgarians if they occupy the city. In mid-November they attack the lines all the same, and the Ottomans throw them back.
 

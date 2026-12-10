@@ -2,6 +2,8 @@
 # Fay's book is one OCR file of both volumes: line numbers below are of that file, and Fay's own page numbers are
 # the ones to cite. Names take the forms of .plan/names.yaml: Istanbul (then Constantinople) once per page, the
 # Ottoman Empire and never Turkey, Austria-Hungary and Vienna, Pašić and never Fay's "Pashitch".
+# In the second run the articles of 1914-1918-online were read and the claims took them in: 050.51 to 050.68 are
+# from them, and older claims name them where they agree. The body keeps to the claims.
 section:
   years: "November 1913 – June 1914"
   opens: >-
@@ -16,7 +18,8 @@ section:
     Vladimir Sukhomlinov, Edmond Buat, Alfred von Schlieffen, Joseph Joffre, Augustin Dubail, Henry Wilson,
     King Peter, David Fromkin, Holger Herwig, Terence Zuber, Robert Foley, Gerhard Gross, Five Years in Turkey,
     the German military mission, the First Army Corps, the Great Programme, Plan XVII, Aufmarsch II Ost, the Straits,
-    Russian Poland, Galicia, Liège, Kiel]
+    Russian Poland, Galicia, Liège, Kiel, Mikhail Alekseev, Yuri Danilov, mobilisation schedule 19, East Prussia,
+    the British Expeditionary Force]
   hands_on: >-
     By the end of June 1914 the Liman affair is settled and Britain and Germany are on easier terms than for years,
     but the plans stand as they were: Germany's against France first through Belgium, with Liège to be taken in the
@@ -26,10 +29,11 @@ section:
     shooting. Left unsettled: whether the powers' plans, made in secret and binding the cabinets in different ways,
     will turn a crisis into a war.
   left_out:
-    - { event: "the strengths of the German, French, Russian and Austro-Hungarian armies in 1914", why: "no source read gives them (not_found of the-armies-of-1914): Fay refuses figures and cites only Buat's judgement (050.17). No figure stands on the page." }
-    - { event: "the Russian deployment plan (Plan 19) and the day by which Russia promised France to attack Germany", why: "no source read names them (not_found of the-plans-for-war); the page tells France's pressure for speed (050.20), Dubail's twelfth day (050.39) and the planned attack in Galicia (050.40) only." }
-    - { event: "a German decision of 1913 to drop the plan for a war in the east alone", why: "no source read says it (not_found of the-plans-for-war); the page says only that the plan had become secondary (050.31)." }
-    - { event: "the speed of the Russian advance into East Prussia and Galicia in August 1914, and the secret measures of 26 July", why: "the second half of 050.40 tells July and August 1914, after this section: 070 tells the Russian steps, and the fighting is the next story's." }
+    - { event: "the strength of the Austro-Hungarian army in men in 1914", why: "no claim gives it: Kronenbitter's 48.5 divisions (050.41) is told on the-other-plans, and the-armies-of-1914 tells only that Austria-Hungary armed late (050.67)." }
+    - { event: "the day by which Russia promised France to attack Germany", why: "no claim gives a Russian day: the-other-plans tells France's pressure for speed and Sergeev's note that no Russian plan gave the drive on Berlin the French asked for (050.20), and Dubail's twelfth day for France (050.39)." }
+    - { event: "the speed of the Russian advance into East Prussia and Galicia in August 1914, the secret measures of 26 July, and the staff's use of schedule 19 that August", why: "the second half of 050.40 and the last clause of 050.62 tell July and August 1914, after this section: 070 tells the Russian steps, and the fighting is the next story's." }
+    - { event: "the BEF going to France in August 1914 with four of its six divisions, fewer than 100,000 men", why: "the last part of 050.56 is August 1914, the next story's; the-other-plans gives the force as planned, six divisions." }
+    - { event: "the final approval of the Great Programme on 7 July 1914", why: "after this section's end, and inside 070's weeks: the-armies-of-1914 gives it in one forward clause only, to say the programme came too late to count in the plans (050.52); 070 tells nothing of it." }
     - { event: "Conrad's mobilisation of eight corps against Serbia on 25 July 1914", why: "the last clause of 050.41 is July 1914, section 070's; this section gives Conrad's groups as they stood." }
 pages:
   liman-von-sanders:
@@ -49,7 +53,9 @@ pages:
       capital (050.8). Grey drafted a joint note of warning to the Porte and then changed his mind before it went
       in (050.9). On 13 January 1914 a Russian conference under Kokovtsov weighed seizing Trabzon (then Trebizond)
       or Bayazid; the war minister and the chief of staff said Russia was ready for war with Germany, and the
-      conference resolved to use force only if France and Britain took part (050.10). Germany gave way. On
+      conference resolved to use force only if France and Britain took part (050.10). Sergeev, a clause: a landing of
+      200,000 men on the upper Bosporus and near Trabzon was weighed in answer to Liman and ruled out for its cost
+      and the Entente's reserve (050.26). Germany gave way. On
       14 January Liman was promoted general of cavalry, which by his contract made him an Ottoman marshal, too high
       for a corps; he gave up the First Army Corps and stayed as Inspector General of the Ottoman army and head of
       the mission, and Russia accepted it (050.11). Kokovtsov left office a few days after the conference (050.12),
@@ -61,6 +67,8 @@ pages:
       - { file: .references/archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt, read: "vol. I, The Liman von Sanders affair, lines 23772-25000" }
       - { file: .references/archive.org-download-in.ernet.dli.2015.24341-2015.24341.Five-Years-In-Turkey-djvu.txt.txt, read: "ch. 1, lines 313-914" }
       - { file: .wikipedia/Causes_of_World_War_I.wiki, read: "Liman von Sanders Affair: 1913-14" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-liman-von-sanders-otto-viktor-karl.txt, read: "1 Military Career to 1914" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-the-way-to-war.txt, read: "6 The Final Months of Peace" }
     passages: ["Fay, The Origins of the World War, vol. I, The Liman von Sanders affair", "Liman von Sanders, Five Years in Turkey, ch. 1"]
     disputes:
       - { claim: "050.11", how: "the body dates the promotion 14 January, Liman's own date; Fay's public announcement of 15 January may stand in a clause." }
@@ -69,90 +77,174 @@ pages:
       - "S. B. Fay, The Origins of the World War, vol. 1, Macmillan 1928, The Liman von Sanders affair."
       - "O. Liman von Sanders, Five Years in Turkey, US Naval Institute 1927, ch. 1."
       - "Wikipedia, \"Causes of World War I\", Liman von Sanders Affair."
+      - "T. Gerhards, \"Liman von Sanders, Otto Viktor Karl\", 1914-1918-online."
+      - "S. R. Williamson Jr., \"The Way to War\", 1914-1918-online, The final months of peace."
     images:
       - { name: liman-von-sanders-portrait, shows: "Otto Liman von Sanders in uniform, about 1913 to 1914", "on": marker constantinople-early-1914 }
   the-armies-of-1914:
     account: >-
-      The armies as they stood in the winter of 1913 to 1914, with no figure of their strength, since no source read
-      gives one: Fay refuses figures as misleading and cites Colonel Buat of the French General Staff, that France
-      would have a slightly larger army than Germany in the first weeks of a war in 1914 (050.17). The Balkan Wars
+      The armies as they stood in the winter of 1913 to 1914. The Balkan Wars
       had sharpened the race in armaments among the continental powers (050.25). Germany enlarged its army in 1912,
       with the naval law of that year, and an Army Law of 1913 provided a much larger increase; Russia's growth had
       turned German spending from the navy to the army (050.14, 050.15). France answered in 1913 with a law for three
-      years of active service instead of two, and a longer liability in the reserve (050.16). France urged Russia to
+      years of active service instead of two, and a longer liability in the reserve (050.16). How large the armies
+      were is told only as a dispute, each figure with its author, and the page takes none (050.51): Brose has the
+      French peacetime army raised by nearly 40 percent to 850,000 in 1914, mainly by the three years, passing
+      Germany at 811,000; Williamson has the German army at 890,000 men on active duty by 1914, and France and
+      Russia adding a further million between them. Fay gives no figure, holding that numbers mislead, and cites
+      Colonel Buat of the French General Staff, that France would have a slightly larger army than Germany in the
+      first weeks of a war in 1914 (050.17). Strachan, a clause: on mobilisation each continental army grew to almost
+      3 million men (050.56). Austria-Hungary had armed only since 1912, when the Balkan Wars brought Vienna and
+      Budapest to agree on more men and modern arms, and its forces still looked too small by 1914 (050.67).
+      France urged Russia to
       enlarge its army and build strategic railways against Germany, and lent the money on that condition;
-      Kokovtsov arranged a loan of 500 million francs for them in November 1913 (050.18, 050.20). Railway building in
-      Russian Poland and the reforms after 1910 had halved the time Russia needed to mobilise since 1906 (050.19).
-      Russia's Great Programme was to be complete in 1916 or 1917 (050.21). Early in 1914 the war minister
+      Kokovtsov arranged a loan of 500 million francs for them in November 1913 (050.18, 050.20). Sukhomlinov's
+      reforms as war minister moved 128 battalions from the border into the interior, sped up the railways, seven
+      main lines to the western frontier by 1914, and modernised the forts of the western border (050.68); railway
+      building in Russian Poland and the reforms after 1910 had halved the time Russia needed to mobilise since 1906
+      (050.19). Sergeev gives the days: thirty by German reckoning in 1906, and by the Russian General Staff's own
+      sixteen to eighteen in 1911 and thirteen to fifteen in 1913, though troops from the Caucasus and Turkestan
+      needed forty; Germany could mobilise against Russia in twelve days and Austria-Hungary in sixteen (050.54).
+      Russia's Great Programme was approved by the Tsar in October 1913, but the ministries took more than half a
+      year to agree it; it was finally approved only on 7 July 1914, to run four years, too late to count in the
+      plans, and the page gives that date in one forward clause (050.52). Fay puts its completion in 1916 or 1917
+      (050.21); Brose has it raise the peacetime army by 45 percent to 1,885,000 by 1917, with 8,358 quick-firing
+      field guns against Germany's 6,004 in 1914 (050.53). Early in 1914 the war minister
       Sukhomlinov published "Russia is ready; France must be also" (050.24), and in February a Russian conference
       studied seizing the Straits in a European war, for which the generals would spare no troops; the Duma voted
       110 million roubles for the Black Sea Fleet (050.26), a clause. German leaders feared the Russia to come:
-      Jagow, that in a few years Russia would crush Germany by numbers, and the General Staff, that the Russian army
-      would be unbeatable by 1922 (050.22). How far that fear drove Germany is disputed, and the page ends on the two
+      Jagow, that in a few years Russia would crush Germany by numbers, and the General Staff, that by 1917 at the latest
+      Russia would be too strong for any German victory (050.22). The Liman affair left new hostility: in March 1914 the military press of
+      Germany and Russia attacked each other, the Prussian General Staff and the Kaiser spoke with almost frantic
+      concern of the Russian army's growth, and in May it was clear the Reichstag would grant no further increase,
+      and Moltke pleaded with the Kaiser (050.55). How far that fear drove Germany is disputed, and the page ends on the two
       readings (050.23). The map shows Europe after the treaties of 1913 with the capitals of the three armies, and
-      Warsaw for Russian Poland, a stand-in, since no source names a town of the railway programme.
+      Warsaw for Russian Poland, a stand-in, since no source names a town of the railway programme. Sergeev's forts
+      on the line Kaunas–Hrodna–Białystok–Brest stand in the text and are not marked.
     files:
       - { file: .references/archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt, read: "vol. I, ch. I, The underlying causes of the war, Militarism, lines 2600-2830; The effects of the Balkan Wars, lines 16600-16800; M. Sazonov's plans for preparedness, lines 25000-25850" }
       - { file: .wikipedia/Schlieffen_Plan.wiki, read: "Prelude: Moltke the Younger; Aftermath: Analysis" }
       - { file: .wikipedia/July_Crisis.wiki, read: "German thinking" }
       - { file: .wikipedia/Causes_of_World_War_I.wiki, read: "Arms race" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-arms-race-prior-to-1914-armament-policy.txt, read: "7 Army Weapons and Troop Expansion, 1904–1914; 8.1 German Fears about Russia" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pre-war-military-planning-france.txt, read: "4.2 Surveying the Present Wars (the three years of 1913)" }
     passages: ["Fay, vol. I, The underlying causes of the war: Militarism", "Fay, vol. I, The effects of the Balkan Wars", "Fay, vol. I, M. Sazonov's plans for preparedness"]
     disputes:
-      - { claim: "050.21", how: "the body gives 1916 or 1917, Fay's range; Fromkin's 1917 may stand beside it." }
+      - { claim: "050.21", how: "the body gives 1916 or 1917, Fay's range; Fromkin's 1917 may stand beside it. Sergeev's four years from July 1914 (050.52) and Brose's 1917 (050.53) are told each with its author." }
+      - { claim: "050.51", how: "the strengths stand only as this dispute: Brose's 850,000 for France and 811,000 for Germany, and Williamson's 890,000 for Germany and a further million for France and Russia, each with its author, and Fay's refusal of figures with Buat's judgement (050.17). The page takes no figure as its own." }
       - { claim: "050.23", how: "the body gives both readings, each with its author: Fischer's, that German leaders widely held summer 1914 the best time for war, and Fay's, that preventive war was no decisive cause and weighed heavily only in Vienna. It takes neither." }
     sources:
       - "S. B. Fay, The Origins of the World War, vol. 1, Macmillan 1928, ch. I (Militarism), The effects of the Balkan Wars, and M. Sazonov's plans for preparedness."
       - "Wikipedia, \"Schlieffen Plan\", Prelude."
       - "Wikipedia, \"July Crisis\", German thinking."
       - "Wikipedia, \"Causes of World War I\", Arms race."
+      - "E. Brose, \"Arms Race prior to 1914, Armament Policy\", 1914-1918-online."
+      - "O. Cosson, \"Pre-war Military Planning (France)\", 1914-1918-online."
     images:
       - { name: french-three-year-law-1913, shows: "a French poster, cartoon or photograph of 1913 on the law for three years of military service", "on": marker paris-early-1914 }
       - { name: sukhomlinov-portrait, shows: "Vladimir Sukhomlinov, Russian war minister, about 1914" }
-  the-plans-for-war:
+  the-german-plan:
     account: >-
-      The plans as they stood in early 1914, made in secret by the general staffs: in Germany they were not shared
+      The German plan as it stood in early 1914, made in secret: the General Staff did not share its deployment plans
       with the navy, the Foreign Office or the chancellor, and Fay holds that Bethmann Hollweg never grasped what the
       march through Belgium meant (050.32). Germany's plan, which Fay calls the Schlieffen-Moltke plan, was to attack
-      France first through Belgium (050.27). Schlieffen's memorandum of 1905 put most of the army in the west with
-      the main force on the right wing; Moltke the Younger, Chief of the General Staff since 1906, took it up and
-      changed it, sending the right wing through Belgium alone to keep the Netherlands open for trade, so the
-      fortress and railway junction of Liège had to be taken by surprise, by later changes on the fifth day of
-      mobilisation (050.28, 050.29, 050.30). The plan for a war with Russia alone had become secondary, since such a
-      war was judged impossible; Herwig: if the quick victory in the west failed there was no "Plan B" (050.31).
-      Whether a fixed "Schlieffen Plan" existed is disputed, and a short paragraph says so (050.33). France: Joffre,
-      head of the army since 1911 (050.35), had Plan XVII, accepted in April 1913, issued to the army commanders on
-      7 February 1914 and final on 1 May, a plan of concentration and not of campaign, to attack either side of
-      Metz–Thionville or north into Belgium (050.34); Joffre had wanted to go through Belgium first, and Poincaré
-      had vetoed it for fear of the effect in Britain (050.36). Russia: the convention of 1892 still bound France and
-      Russia to attack Germany with all their forces and to mobilise at once at a mobilisation of the Triple
-      Alliance, and the staffs met each year and kept Germany the principal enemy (050.37, 050.38). France pressed
-      for speed: Poincaré urged railways to the west, and at the staff talks of 1911 Dubail promised a French
-      offensive from the twelfth day (050.20, 050.39); Russia's railways had halved its time to mobilise (050.19),
-      and it planned to concentrate against Austria-Hungary in Galicia (050.40). Then a line each, as the brief
-      asks: Conrad, Austro-Hungarian chief of staff, had split his army into groups, one of which could go against
-      Serbia or Russia, so half the army could mobilise against Serbia alone; he and Moltke had corresponded since
-      1909 but made no joint plan (050.41, 050.42, 050.43). The British and French staffs had talked since 1906 and
-      from 1910 Henry Wilson arranged to carry 160,000 men to the French left, but Grey's letter to Cambon of
-      November 1912 said the talks bound neither government, and the cabinet never approved the naval agreements
-      (050.44, 050.45). The map marks Liège and Metz, the two ends of the western plans, Warsaw for Russian Poland,
-      Galicia, and Belgrade for Conrad's case against Serbia. It draws no arrow: the plans are not a movement the
+      France first through Belgium (050.27). Schlieffen's memorandum "War against France" of 1905 put most of the army
+      in the west with the main force on the right wing; Schlieffen had been Chief of the General Staff since
+      February 1891 (050.60). Moltke the Younger, Chief of the General Staff from
+      1 January 1906 (050.29), took it up as the concept of the main deployment plan and changed it, sending the right
+      wing through Belgium alone to keep the Netherlands open for German trade, so the fortress and railway junction
+      of Liège had to be taken by an early coup (050.28, 050.30); Wikipedia alone sets it, by later changes, on the
+      fifth day of mobilisation, hours after the order (050.57). Germany kept no plan for a war with Russia alone: Stein has Moltke cancel the Great Eastern
+      Deployment in 1913, so that Germany could not fight Russia without first fighting France, and the year is his
+      alone; Herwig: if the quick victory in the west failed there was no "Plan B" (050.31). Unlike Schlieffen,
+      Moltke would give up no German land: he strengthened the defence of Alsace-Lorraine, with eight new divisions by
+      Stein's count, and of East Prussia, where an army corps was to stem the Russian advance (050.58). From about
+      1910 German intelligence saw that Russia could mobilise faster, which undid an assumption the plan rested on
+      (050.19). Nor did Moltke and most German commanders expect a short war: they wanted a quick victory and kept a
+      plan that might give one, but Moltke reckoned on a long war, the war in which a neutral Netherlands made sense
+      (050.59). Whether a fixed
+      "Schlieffen Plan" existed is disputed, and the page ends on it, each view with its historian (050.33). The map
+      shows the west after the treaties of 1913, with Berlin and Liège, and the Netherlands, Belgium and Alsace-Lorraine
+      as zones; it
+      draws no arrow, since the plan is not a movement the sources trace, and the invasion is the next story's.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pre-war-military-planning-germany.txt, read: "5 Army Operational Planning; 1 Armaments and War Planning in Their Political Dimensions" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pre-war-military-planning.txt, read: "2 German War Planning" }
+      - { file: .wikipedia/Schlieffen_Plan.wiki, read: "Prelude: Moltke the Younger; Deployment plans, 1906–1907 to 1914–1915; History: 1990s–present and Holmes–Zuber debate" }
+      - { file: .references/archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt, read: "vol. I, ch. I, The underlying causes of the war, Militarism, lines 2730-2830" }
+    passages: ["Fay, vol. I, The underlying causes of the war: Militarism"]
+    disputes:
+      - { claim: "050.33", how: "a short paragraph at the end: Zuber's view that the memorandum of 1905 was a rough draft for a war with France alone, the answers of Mombauer, Foley and Gross, and that later scholarship did not uphold him, though it found Schlieffen less dogmatic; told as the open question the rules name, with the body keeping to what Moltke's plan held." }
+    sources:
+      - "O. Stein, \"Pre-war Military Planning (Germany)\", 1914-1918-online."
+      - "M. S. Seligmann, \"Pre-war Military Planning\", 1914-1918-online."
+      - "Wikipedia, \"Schlieffen Plan\", Prelude and History."
+      - "S. B. Fay, The Origins of the World War, vol. 1, Macmillan 1928, ch. I (Militarism)."
+    images:
+      - { name: moltke-the-younger-portrait, shows: "Helmuth von Moltke the Younger, Chief of the German General Staff, about 1906 to 1914" }
+      - { name: liege-forts-1914, shows: "one of the forts of Liège before 1914, a photograph or a plan of the ring of forts", "on": marker liege }
+  the-other-plans:
+    account: >-
+      The plans of France, Russia, Austria-Hungary and Britain as they stood in early 1914. France: Joffre, head of the
+      army as Chief of the General Staff since 1911 (050.35), had Plan XVII, its concept accepted on 18 April 1913,
+      copies issued to the army commanders on 7 February 1914 and the final draft ready on 1 May, a plan of
+      mobilisation and concentration and not of campaign, to attack either side of Metz–Thionville or north into
+      Belgium (050.34); Joffre had wanted to go through Belgium first, and Poincaré vetoed it for fear of the effect in
+      Britain (050.36). Russia: the convention of 1892 still bound France and Russia to attack Germany with all their
+      forces and to mobilise at once at a mobilisation of the Triple Alliance, and the staffs met each year and kept
+      Germany the principal enemy (050.37, 050.38). France pressed for speed: it lent money for strategic railways,
+      and at the staff talks of 1911 Dubail promised a French offensive from the twelfth day (050.20, 050.39); Russia's
+      reforms and railways had halved its time to mobilise since 1906 (050.19), to thirteen to fifteen days by its
+      staff's reckoning of 1913, against Germany's twelve and Austria-Hungary's sixteen (050.54). Russia's
+      mobilisation schedule 19 of 1912, repeated by schedule 20 in 1913, was a compromise between two generals:
+      Alekseev wanted to strike Austria-Hungary first, Danilov the Germans in East Prussia. It sent the armies to the
+      western frontier to attack Germany and Austria-Hungary at once, without waiting for mobilisation to end. In
+      variant A, for a Germany that threw its main force at France, Austria-Hungary was the main enemy: the 3rd, 4th,
+      5th and 8th Armies were to gather against Galicia and the 1st and 2nd against Germany; variant G, for a Germany
+      that turned on Russia, sent the 4th Army against Germany too (050.62, 050.40). France had wanted a drive on
+      Berlin, and Sergeev notes no Russian plan gave it (050.20). Austria-Hungary: Conrad, chief of the General Staff
+      (050.43), kept separate cases for war against Italy, Russia, Serbia, and Russia and Serbia together, with plans
+      against Montenegro and Romania drawn in 1913 and 1914; Vienna would rather have turned south, Berlin wanted
+      Galicia to be the main front (050.63). Against Serbia he planned an offensive into north-western Serbia that
+      would also shield Bosnia-Herzegovina; against Russia an offensive to pin the Russians down while most of the
+      German army fought France (050.64). He had split
+      the army into groups, four by Fay's count and three by Kronenbitter's, among them a group of four corps that
+      could go against Serbia or Russia, so Austria-Hungary could mobilise against Serbia without mobilising on the
+      Russian frontier; he and Moltke had corresponded since 1909 but made no joint plan (050.41, 050.42). Britain:
+      once Germany was the likely enemy the General Staff planned to send an army to France, from 1910 by Gooch and
+      Spiers (050.65); the staffs had talked since 1906 and from 1910 Henry Wilson arranged to carry 160,000 men by
+      Fay's count, six divisions by Strachan's, to the French left (050.44). Strachan, a clause: the whole British
+      army counted 735,000 men in August 1914, fewer than 248,000 of them regulars and almost half of those overseas,
+      against continental armies of almost 3 million each, and the expeditionary force was built for the empire
+      (050.56). Grey's letter to Cambon of 22 November 1912 said the talks bound neither government, the cabinet
+      never approved the naval agreements, and the government approved the force's deployment plan only after the
+      war began; its policy still rested on the navy (050.45, 050.65). The map marks Metz for Plan XVII, St Petersburg, Warsaw for Russian Poland,
+      Galicia for the main front of variant A and Russia's planned attack, and Belgrade for Conrad's case against
+      Serbia. It draws no arrow: the plans are not a movement the
       sources trace.
     files:
-      - { file: .wikipedia/Schlieffen_Plan.wiki, read: "Prelude: Moltke the Younger; Deployment plans, 1906–1907 to 1914–1915; Plan XVII; History: 1990s–present and Holmes–Zuber debate" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pre-war-military-planning-france.txt, read: "3.3 The French Army Strategy" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pre-war-military-planning-russian-empire.txt, read: "4 The Main Factors of Military Planning in Russia; 5 Key factors of Mobilization Schedules 18 and 19" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pre-war-military-planning-austria-hungary.txt, read: "2 Strategic Situation and Deployment Plans; 3 War Plans and Germany’s Role" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pre-war-military-planning-great-britain.txt, read: "3.1 The British Expeditionary Force; 3.2 Anglo-French Staff Talks" }
       - { file: .wikipedia/Plan_XVII.wiki, read: "Prelude: Concentration plans, 1911–1914; Plan XVII" }
-      - { file: .references/archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt, read: "vol. I, ch. I, Militarism, lines 2730-2830; The Anglo-Russian Entente of 1907 (the Franco-Russian staff talks of 1911), lines 10380-10560; The tightening of the Triple Entente, 1912 (Grey's letter to Cambon), lines 15370-15500; the supplementary note on the British staff talks, lines 26400-26430; vol. II, Conrad's mobilisation groups, lines 43660-43680" }
+      - { file: .references/archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt, read: "vol. I, The Anglo-Russian Entente of 1907 (the Franco-Russian staff talks of 1911), lines 10380-10560; The tightening of the Triple Entente, 1912 (Grey's letter to Cambon), lines 15370-15500; the supplementary note on the British staff talks, lines 26400-26430; vol. II, Conrad's mobilisation groups, lines 43660-43680" }
       - { file: .references/avalon.law.yale.edu-19th-century-frrumil.asp.txt, read: "the whole convention" }
-    passages: ["Fay, vol. I, The underlying causes of the war: Militarism", "the Franco-Russian military convention of 1892, articles 1 to 3"]
+    passages: ["the Franco-Russian military convention of 1892, articles 1 to 3", "Grey to Cambon, 22 November 1912, in Fay, vol. I, The tightening of the Triple Entente"]
     disputes:
-      - { claim: "050.33", how: "a short paragraph: Zuber's view that the memorandum of 1905 was a rough draft for a war with France alone, the answers of Mombauer, Foley and Gross, and that later scholarship did not uphold him, though it found Schlieffen less dogmatic; told as the open question the rules name, with the page's body keeping to what Moltke's plan held." }
+      - { claim: "050.41", how: "Fay counts four groups and Kronenbitter three: the body gives both counts, each with its author, and tells plainly only what both say, the swing group of four corps that let Austria-Hungary mobilise against Serbia without mobilising on the Russian frontier." }
     sources:
-      - "Wikipedia, \"Schlieffen Plan\", Prelude and History."
+      - "O. Cosson, \"Pre-war Military Planning (France)\", 1914-1918-online."
+      - "E. I. Sergeev, \"Pre-war Military Planning (Russian Empire)\", 1914-1918-online."
+      - "G. Kronenbitter, \"Pre-war Military Planning (Austria-Hungary)\", 1914-1918-online."
+      - "H. Strachan, \"Pre-war Military Planning (Great Britain)\", 1914-1918-online."
       - "Wikipedia, \"Plan XVII\", Prelude and Plan XVII."
-      - "S. B. Fay, The Origins of the World War, vols. 1 and 2, Macmillan 1928, ch. I (Militarism), The Anglo-Russian Entente of 1907, and The tightening of the Triple Entente, 1912."
+      - "S. B. Fay, The Origins of the World War, vols. 1 and 2, Macmillan 1928, The Anglo-Russian Entente of 1907, and The tightening of the Triple Entente, 1912."
       - "The Franco-Russian military convention, August 1892, Avalon Project, Yale Law School."
     images:
       - { name: plan-xvii-map, shows: "a map of the French concentration of Plan XVII on the German border, 1914", "on": marker metz-early-1914 }
-      - { name: moltke-the-younger-portrait, shows: "Helmuth von Moltke the Younger, Chief of the German General Staff, about 1906 to 1914" }
+      - { name: joffre-portrait, shows: "Joseph Joffre, Chief of the French General Staff, about 1911 to 1914" }
+      - { name: conrad-portrait, shows: "Franz Conrad von Hötzendorf, Austro-Hungarian chief of the General Staff, about 1910 to 1914" }
   spring-1914:
     account: >-
       By the spring of 1914 Britain and Germany were on better terms than for a long time: the naval race was over,
@@ -162,8 +254,9 @@ pages:
       spring Sazonov, with Izvolsky and Poincaré, sought a naval convention with Britain, and naval talks began; news
       of them leaked and alarmed Germany, Grey denied them in Parliament and would not go on in secret, and they
       stalled (050.48). In Serbia army officers backed by the Black Hand quarrelled with Pašić's government over the
-      rule of the lands won in 1912 and 1913 and the priority of civil over military authority. Early in June Pašić
-      resigned when King Peter would not dissolve the Skupština; on 11 June the king had to restore him, and soon
+      rule of the lands won in 1912 and 1913, military or civil; the Black Hand had joined the parliamentary
+      opposition to Pašić (050.66). Early in June, by Fay's
+      account, Pašić resigned when King Peter would not dissolve the Skupština; on 11 June the king had to restore him, and soon
       after left his son Alexander as regent (050.49). The Black Hand was explained in section 030: here it is
       named, and its work in the plot is left to 060. In
       late June a British fleet visited Kiel, a great success by the British naval attaché's report (050.50); the
@@ -173,11 +266,17 @@ pages:
       - { file: .references/archive.org-ownload-in.ernet.dli.2015.149904-2015.149904.The-Origins-Of-The-World-War-Vol1-2-djvu.txt.txt, read: "vol. I, M. Sazonov's plans for preparedness (the Anglo-Russian naval talks), lines 25540-26010; vol. II, Mr. Pashitch and the Black Hand, lines 33800-33960; England's key position (relations in spring 1914 and Kiel), lines 43920-43960" }
       - { file: .wikipedia/Causes_of_World_War_I.wiki, read: "Anglo-German détente, 1912–14" }
       - { file: .wikipedia/Anglo-German_naval_arms_race.wiki, read: "Arms race ends (1912–1914)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-the-way-to-war.txt, read: "6 The Final Months of Peace" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-black-hand.txt, read: "2 The Balkan Wars and the Civil-Military Dispute of 1913-1914" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-naval-race-between-germany-and-great-britain-1898-1912.txt, read: "3 Legacies" }
     passages: ["Fay, vol. I, M. Sazonov's plans for preparedness", "Fay, vol. II, Mr. Pashitch and the Black Hand", "Fay, vol. II, England's key position"]
     sources:
       - "S. B. Fay, The Origins of the World War, vols. 1 and 2, Macmillan 1928, M. Sazonov's plans for preparedness, Mr. Pashitch and the \"Black Hand\", and England's key position."
       - "Wikipedia, \"Causes of World War I\", Anglo-German détente, 1912–14."
       - "Wikipedia, \"Anglo-German naval arms race\", Arms race ends (1912–1914)."
+      - "S. R. Williamson Jr., \"The Way to War\", 1914-1918-online, The final months of peace."
+      - "J. P. Newman, \"Black Hand\", 1914-1918-online."
+      - "D. Bönker, \"Naval Race between Germany and Great Britain, 1898–1912\", 1914-1918-online."
     images:
       - { name: kiel-1914-british-fleet, shows: "British battleships at Kiel in June 1914", "on": marker kiel }
       - { name: pasic-portrait, shows: "Nikola Pašić, Serbian prime minister, about 1914" }

@@ -27,22 +27,43 @@ the-armies-of-1914:
   unmarked:
     Russian Poland: "the land of the new railways (050.19): the Warsaw marker stands for it, and the russia-1878 zone draws it."
     the Straits: "a Russian conference only studied seizing them, Feb 1914 (050.26): a clause, marked on liman-von-sanders."
+    Vienna: "with Budapest, the two capitals whose elites agreed to arm after 1912 (050.67): a clause, and no event at either."
+    Budapest: "named with Vienna for Austria-Hungary's late arming (050.67): a clause."
+    Kaunas: "Kaunas (then Kovno), Hrodna (then Grodno), Białystok (then Belostok) and Brest: the line of forts Sukhomlinov modernised (050.68), named in the text only."
     Black Sea: "the fleet the Duma voted money for (050.26), a clause: the sea shows on the map without a marker."
-the-plans-for-war:
-  bbox: [1.0, 42.5, 27.5, 55.0]
+the-german-plan:
+  bbox: [-1.0, 46.0, 16.0, 55.5]
+  zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, austria-hungary-1908, italy-1912, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  markers:
+    liege: { name: Liège, what: "the German plan: take its forts by surprise in the first days", basis: sourced, rank: 2 }
+    berlin-early-1914: { name: Berlin, basis: sourced }
+  unmarked:
+    the Netherlands: "a zone on the map, which Moltke's right wing was to leave alone (050.30)."
+    Belgium: "the zone belgium-1839, which the right wing was to cross (050.27, 050.30): no source gives the line of march, so no arrow."
+    Alsace-Lorraine: "the zone alsace-lorraine-1871, whose defence Moltke strengthened (050.58): no place in it turns the page, so no marker."
+    East Prussia: "Moltke's army corps to stem the Russians there (050.58) is a clause; the frame stays on the west."
+    Russia: "the plan for a war with Russia alone, cancelled in 1913 by Stein's account (050.31), turns on no place: the frame stays on the west, where the plan points."
+  # The frame holds the west alone: the page tells a plan against France through Belgium. It draws no arrow: the
+  # plan is not a movement the sources trace before August 1914, and the invasion is the next story's.
+the-other-plans:
+  bbox: [1.0, 42.5, 32.0, 60.5]
   zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, austria-hungary-1908, russia-1878, italy-1912, ottoman-1913, bulgaria-1913, serbia-1913, montenegro-1913, romania-1913, greece-1913, albania-1913, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
   markers:
-    liege: { name: Liège, what: "the German plan: take its forts by surprise, 5th day", basis: sourced, rank: 2 }
-    metz-early-1914: { name: Metz, what: "Plan XVII: attack either side of Metz–Thionville, 1914", basis: sourced }
+    metz-early-1914: { name: Metz, what: "Plan XVII: attack either side of Metz–Thionville, 1914", basis: sourced, rank: 2 }
+    st-petersburg-early-1914: { name: St Petersburg, basis: sourced }
     warsaw: { name: Warsaw, basis: reconstruction, why: "Stands for Russian Poland and its new railways (050.19), as on the-armies-of-1914; no source names the town." }
     galicia: { name: Galicia, what: "Russia's planned attack on Austria-Hungary", basis: sourced, why: "A region (050.40): the icon stands near Lviv (then Lemberg), its chief town, which no claim names." }
     belgrade-early-1914: { name: Belgrade, basis: sourced }
   unmarked:
     Russian Poland: "its new railways (050.19) are carried by the Warsaw marker, and the russia-1878 zone draws it."
     Thionville: "Plan XVII names Metz and Thionville together (050.34); the Metz marker carries both."
-    East Prussia: "Fay names it only for the Russian advance of August 1914 (050.40), after this story; the plan page marks the attack Russia planned, in Galicia."
-    the Netherlands: "a zone on the map, which the German plan avoided (050.30)."
-    London: "the British staff talks are a line (050.44, 050.45) and turn on no place."
+    East Prussia: "Danilov's aim and the front of the 1st and 2nd Armies under variant A (050.62): the page turns on the main front, Galicia, which is marked; the advance of August 1914 (050.40) is after this section."
+    Dęblin: "Dęblin (then Ivangorod), Lublin, Chełm (then Kholm), Dubno and Khmelnytskyi (then Proskurov) are the line of concentration of variant A (050.62); the account names none of them, and the Galicia marker carries the front."
+    Paris: "Joffre's staff and the convention of 1892 (050.34, 050.37) turn on no event at Paris; marked on the-armies-of-1914."
+    London: "the British staff talks (050.44, 050.45) turn on no place; marked on spring-1914."
+    Berlin: "France's wish for a drive on Berlin (050.20) is a clause: no plan of this page acts at Berlin."
+    Vienna: "Conrad's groups (050.41) are a plan and not an event at Vienna: Belgrade and Galicia mark the two cases."
+  # No arrow: the plans are not a movement the sources trace before August 1914.
 spring-1914:
   bbox: [-3.0, 43.0, 32.0, 61.0]
   zones: [germany-1871, alsace-lorraine-1871, france-1912, britain-1878, austria-hungary-1908, russia-1878, italy-1912, ottoman-1913, bulgaria-1913, serbia-1913, montenegro-1913, romania-1913, greece-1913, albania-1913, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]

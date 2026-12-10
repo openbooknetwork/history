@@ -56,15 +56,15 @@ Phase pages: none. The story is diplomacy, and its battles are those of the Firs
 get cards on the pages of their campaigns. The fetched sources give their dates, sides and results. For Kumanovo
 and Lule Burgas the Wikipedia articles also give positions and movements by division and day, and no other source
 read does; for the Bregalnica no file does. Phase pages would rest on one encyclopedia alone, so there are none,
-and the cards carry what the sources agree on. Kirk Kilisse gets no card: no source read tells it as a battle, and
-`First_Balkan_War.wiki` says the Ottomans abandoned the town. The page tells it in a line, as the Ottoman army's
-fall back towards Lule Burgas and the town taken by the Bulgarian Third Army.
+and the cards carry what the sources agree on. Kirk Kilisse gets no card: two sources call it a Bulgarian victory,
+and none but Wikipedia gives its days or its course. The page tells it in a line, as a Bulgarian victory after
+which the Ottoman army fell back towards Lule Burgas and the Bulgarian Third Army took the town.
 
 Order: the pages run in time order, and so do the sections. A treaty, an army or a war plan made years before is
 shown as it stands at the page's own date: section 050 opens in December 1913 and shows the armies and the plans
 as they stood that winter, and does not go back to the years in which they were made.
 
-Size: 38 pages in 7 sections. The owner's limit for a story of this war is 50.
+Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
 
 ## Sections
 
@@ -155,18 +155,18 @@ Size: 38 pages in 7 sections. The owner's limit for a story of this war is 50.
 - The armies as they stand in 1914: the growth of the German army since 1911, the French law of 1913 for three
   years of service, the larger Russian army and its French-paid railways, and the German fear of the Russia of
   1917
-- The plans as they stand: Schlieffen's memorandum of December 1905 as Moltke changed it, through Belgium and
-  not the Netherlands, against France first, with no plan left for a war in the east alone; France's Plan XVII
-  under Joffre; the Russian timetable, made faster at France's wish. Austria-Hungary's cases for war against
-  Serbia and against Russia, and the British army's talks with the French staff, which bind no cabinet, are told
-  only as far as the sources read carry them, in a line or two each: no source read tells them at length
+- The German plan as it stands: Schlieffen's memorandum of December 1905 as Moltke changed it, through Belgium
+  and not the Netherlands, against France first, with no plan left for a war in the east alone
+- The other plans: France's Plan XVII under Joffre; the Russian timetable, made faster at France's wish;
+  Austria-Hungary's cases for war against Serbia and against Russia; the British army's talks with the French
+  staff, which bind no cabinet
 - The spring of 1914: Britain and Germany on easier terms, with the naval race decided; talks begin between the
   British and Russian navies; in Serbia the army and the Black Hand bring down Pašić in May, and he returns; the
   two fleets meet at Kiel in June
 
 **Battles:** none
 
-**Pages:** 4
+**Pages:** 5
 
 ### 060 sarajevo, 28 June – 23 July 1914
 

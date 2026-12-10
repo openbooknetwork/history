@@ -1,11 +1,11 @@
 bosnia-annexed:
   bbox: [13.0, 39.5, 30.5, 50.5]
-  zones: [austria-hungary-1867, bosnia-occupied-1878, ottoman-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878, greece-1881, italy-1871, germany-1871, alsace-lorraine-1871, france-1881, russia-1878]
+  zones: [austria-hungary-1867, bosnia-occupied-1878, ottoman-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878, greece-1881, italy-1871, germany-1871, alsace-lorraine-1871, france-1881, russia-1878, other-states-1871]
   markers:
     buchlau: { name: Buchlov Castle, what: "Izvolsky and Aehrenthal strike their bargain, September 1908, about 49.10 N 17.31 E", basis: sourced }
     constantinople-1908: { name: Istanbul, what: "the Porte is told of the annexation, 6 October 1908, about 41.01 N 28.98 E", basis: reconstruction, why: "Fay has Aehrenthal notify 'Turkey' on 6 October (030.9); the capital stands for the Ottoman government." }
     sarajevo-1908: { name: Sarajevo, what: "Bosnia and Herzegovina annexed, 6 October 1908, about 43.86 N 18.41 E", basis: reconstruction, why: "030.9 gives the provinces, not a town; their capital stands for them." }
-    novi-pazar: { name: Novi Pazar, what: "Austria-Hungary says it is leaving the Sanjak, 7 October 1908, about 43.14 N 20.51 E", basis: reconstruction, why: "030.6 and 030.10 give the Sanjak of Novi Pazar as a whole; its chief town stands for it." }
+    novi-pazar: { name: Novi Pazar, what: "Austria-Hungary gives up the Sanjak, October 1908, about 43.14 N 20.51 E", basis: reconstruction, why: "030.6 and 030.10 give the Sanjak of Novi Pazar as a whole; its chief town stands for it. The day is disputed (030.10): 7 October in the Wikipedia article, the note of 6 October in Peters, so the note gives the month." }
     sofia-1908: { name: Sofia, what: "Bulgaria independent, 5 October 1908, about 42.70 N 23.32 E", basis: reconstruction, why: "030.8 gives the proclamation without its place; the capital stands for the state, and the note does not say the proclamation was made there." }
   unmarked:
     Moravia: "the region of Buchlau, named with the castle"
@@ -17,7 +17,7 @@ bosnia-annexed:
     St Petersburg: "the seat of the government the text names, with no event of its own on this page"
 russia-gives-way:
   bbox: [12.0, 39.5, 31.5, 61.0]
-  zones: [austria-hungary-1908, ottoman-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878, greece-1881, italy-1871, germany-1871, alsace-lorraine-1871, france-1881, russia-1878, other-states-1871]
+  zones: [austria-hungary-1908, ottoman-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878, greece-1881, italy-1871, germany-1871, alsace-lorraine-1871, france-1881, russia-1878, other-states-1871, belgium-1839, netherlands-1839, britain-1878]
   markers:
     belgrade-1909: { name: Belgrade, what: "Serbia calls for war and prepares to mobilise, October 1908, about 44.82 N 20.46 E", basis: reconstruction, why: "030.11 gives the Serbian ministers, the Skupština and the Crown Council, not a town; the capital stands for them." }
     cetinje-1909: { name: Cetinje, what: "Montenegro protests the annexation, October 1908, about 42.39 N 18.92 E", basis: reconstruction, why: "030.12 gives Montenegro's protest, not a town; the capital stands for the state." }
@@ -33,13 +33,14 @@ navy-scare:
   bbox: [-8.0, 48.0, 16.0, 57.5]
   zones: [britain-1878, germany-1871, alsace-lorraine-1871, france-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, austria-hungary-1908, russia-1878, italy-1871]
   markers:
-    reichstag-1908: { name: Berlin, what: "the Reichstag passes the fourth naval law, March 1908, about 52.52 N 13.38 E", basis: sourced, why: "030.28 gives the Reichstag and the law approved on 27 March 1908." }
+    reichstag-1908: { name: Berlin, what: "the Reichstag passes the naval law of 1908, about 52.52 N 13.38 E", basis: sourced, why: "030.27 and 030.28 give the Reichstag and the law of 1908; its month is in the Wikipedia articles alone (030.28), so the note gives the year." }
     london-1909: { name: London, what: "Asquith's compromise: eight dreadnoughts, four at once and four if Germany builds on, February 1909, about 51.50 N 0.12 W", basis: reconstruction, why: "030.29 and 030.30 give the cabinet's compromise and the vote, not the town; Westminster stands for them." }
   unmarked:
     North Sea: "the sea the two fleets were built for, in the frame, with no event on it"
 the-panther-at-agadir:
   bbox: [-11.0, 29.0, 24.0, 55.0]
   zones: [germany-1871, alsace-lorraine-1871, france-1881, morocco-1905, britain-1878, austria-hungary-1908, italy-1871, ottoman-1881, other-states-1871, belgium-1839, netherlands-1839, luxembourg-1867, serbia-1878, montenegro-1878, greece-1881, bulgaria-1885, romania-1878, russia-1878]
+  bare: { egypt-1882: "the map design gives Egypt to the Libyan page alone; a sliver at the frame's south-east corner, with no part in the Agadir crisis" }
   markers:
     fez-1911: { name: Fez, what: "a French column sent at the end of April 1911 occupies the city, about 34.06 N 5.00 W", basis: sourced }
     belgrade-1911: { name: Belgrade, what: "Serbian officers found the Black Hand, 9 May 1911, about 44.82 N 20.46 E", basis: sourced, why: "the statutes are dated Belgrade, 9 May 1911 (030.35)." }
@@ -56,14 +57,14 @@ the-panther-at-agadir:
     Kamerun: "outside the map's box (rules.md, The map): told in the text, drawn by nothing"
 italy-in-libya:
   bbox: [5.0, 29.5, 30.0, 47.5]
-  zones: [italy-1911, ottoman-1911, egypt-1882, france-1881, austria-hungary-1908, germany-1871, alsace-lorraine-1871, other-states-1871, britain-1878, greece-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878]
+  zones: [italy-1911, ottoman-1911, egypt-1882, france-1881, austria-hungary-1908, germany-1871, alsace-lorraine-1871, other-states-1871, britain-1878, greece-1881, serbia-1878, montenegro-1878, bulgaria-1885, romania-1878, russia-1878, belgium-1839, netherlands-1839]
   markers:
-    tripoli: { name: Tripoli, what: "Italian ships shell the city and sailors take it, 3 October 1911, about 32.89 N 13.19 E", basis: sourced }
-    homs: { name: Khoms, what: "taken by the Italians, October 1911, about 32.65 N 14.26 E", basis: sourced }
-    benghazi: { name: Benghazi, what: "taken by the Italians, October 1911, about 32.12 N 20.07 E", basis: sourced }
-    derna: { name: Derna, what: "taken by the Italians, October 1911, about 32.77 N 22.64 E", basis: sourced }
-    tobruk: { name: Tobruk, what: "taken by the Italians, October 1911, about 32.08 N 23.96 E", basis: sourced }
-    rhodes: { name: Rhodes, what: "the Ottoman garrison surrenders, 16 May 1912, about 36.43 N 28.22 E", basis: sourced, why: "the day is the picture caption of Italo-Turkish_War.wiki (030.53)." }
+    tripoli: { name: Tripoli, what: "Italian ships shell the city on 3 October 1911 and the Italians land unopposed the next day, about 32.89 N 13.19 E", basis: sourced, why: "Simon dates the shelling to 3 October and the landing to 4 October (030.48); the Wikipedia article gives 4 October too, and Williamson 3 October." }
+    homs: { name: Khoms, what: "taken by the Italians, October 1911, about 32.65 N 14.26 E", basis: sourced, why: "the town and the month are the Wikipedia article's alone (030.49); Simon says other coastal towns followed Tripoli." }
+    benghazi: { name: Benghazi, what: "taken by the Italians, October 1911, about 32.12 N 20.07 E", basis: sourced, why: "the town and the month are the Wikipedia article's alone (030.49); Simon says other coastal towns followed Tripoli." }
+    derna: { name: Derna, what: "taken by the Italians, October 1911, about 32.77 N 22.64 E", basis: sourced, why: "the town and the month are the Wikipedia article's alone (030.49); Simon says other coastal towns followed Tripoli." }
+    tobruk: { name: Tobruk, what: "taken by the Italians, October 1911, about 32.08 N 23.96 E", basis: sourced, why: "the town and the month are the Wikipedia article's alone (030.49); Simon says other coastal towns followed Tripoli." }
+    rhodes: { name: Rhodes, what: "Italy takes Rhodes and the Dodecanese, May 1912, about 36.43 N 28.22 E", basis: sourced, why: "May 1912 is Simon's (030.53); the Wikipedia article's text says the summer of 1912, and its caption 16 May." }
     ouchy: { name: Ouchy, what: "Italy and the Ottomans make peace, 18 October 1912, about 46.51 N 6.63 E", basis: sourced }
   unmarked:
     Racconigi: "the Russo-Italian bargain of 1909, background in a clause"

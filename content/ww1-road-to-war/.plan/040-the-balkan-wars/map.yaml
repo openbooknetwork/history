@@ -34,7 +34,7 @@ kumanovo-and-lule-burgas:
       basis: sourced
       why: "The Eastern Army gives up Kirk Kilisse, forms its new line at Lule Burgas–Bunarhisar (040.9), and falls back from there to the Çatalca line (040.13). The stations are the sources'; the path between them is drawn by the road east of Edirne."
   markers:
-    kirk-kilisse: { name: Kırklareli, what: "Bulgarian Third Army takes the abandoned town, Oct 1912", basis: sourced, why: "040.9 gives the town and who took it, and no source gives the day: the note gives the month." }
+    kirk-kilisse: { name: Kırklareli, what: "Bulgarian victory; the Third Army takes the town, Oct 1912", basis: sourced, why: "040.9: Hall and Schurman give the victory, Wikipedia the town and who took it; no source gives the day, so the note gives the month." }
     kumanovo: { name: Kumanovo, what: "Serbs break the Vardar Army, 23–24 October 1912", basis: sourced, rank: 1 }
     lule-burgas: { name: Lüleburgaz, what: "Bulgarians win, 28 October – 2 November 1912", basis: sourced, rank: 1 }
     adrianople-1912: { name: Edirne, what: "Besieged by the Bulgarian Second Army, autumn 1912", basis: sourced, why: "040.15 gives the siege and the army, and no day or month: Wikipedia tells it with Kirk Kilisse, before Lule Burgas, so the note gives the season." }
@@ -54,7 +54,7 @@ salonika-and-chataldzha:
   zones: [ottoman-1912-armistice, balkan-league-1912, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1878]
   markers:
     salonika-1912: { name: Thessaloniki, what: "Surrenders to the Greek army, 8–9 November 1912", basis: sourced }
-    chataldzha: { name: Çatalca, what: "Bulgarian attack on the lines thrown back, 17 November 1912", basis: sourced, why: "The town on the lines; Wikipedia alone gives the day (040.17)." }
+    chataldzha: { name: Çatalca, what: "Bulgarian attack on the lines thrown back, 17 November 1912", basis: sourced, why: "The town on the lines; Hall and Wikipedia give the day (040.17)." }
     constantinople-1912: { name: Istanbul, basis: sourced, why: "The city the Bulgarians did not reach (040.17). A label with no note, as on the League page." }
     valona: { name: Vlorë, what: "Albania proclaimed independent, 28 November 1912", basis: sourced }
   unmarked:
@@ -68,10 +68,10 @@ adrianople-janina-scutari:
   bbox: [18.8, 38.8, 29.6, 43.6]
   zones: [ottoman-1913-london, balkan-league-1913, albania-1913, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1878]
   markers:
-    constantinople-1913: { name: Istanbul, what: "Young Turk coup overthrows Kâmil Pasha, 23 January 1913", basis: sourced, why: "Wikipedia gives the day in its date template (040.24); Schurman gives January." }
+    constantinople-1913: { name: Istanbul, what: "Young Turk coup overthrows Kâmil Pasha, 23 January 1913", basis: sourced, why: "Hall and Wikipedia give the day (040.24); Schurman gives January." }
     janina: { name: Ioannina, what: "Falls to the Greeks after Bizani, 6 March 1913", basis: sourced }
     adrianople-1913: { name: Edirne, what: "Taken by storm by Bulgarians and Serbs, 26 March 1913", basis: sourced }
-    scutari: { name: Shkodër, what: "Surrenders to Montenegro, April 1913; left to Albania", basis: sourced, why: "040.27 gives 22 or 23 April, so the note gives the month." }
+    scutari: { name: Shkodër, what: "Taken by Montenegro, April 1913; given up, 5 May", basis: sourced, why: "040.27 gives 22 or 23 April, so the note gives the month; Hall gives 5 May (040.56)." }
     enos: { name: Enez, what: "Aegean end of the Enos–Midia line, 30 May 1913", basis: sourced }
     midia: { name: Kıyıköy, what: "Black Sea end of the Enos–Midia line, 30 May 1913", basis: sourced }
   unmarked:

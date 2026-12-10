@@ -8,34 +8,49 @@
     and Britain back it, and a Russian conference of 13 January 1914 resolves to use force only with them. Germany
     gives way: promoted on 14 January, Liman ranks as an Ottoman marshal, gives up the corps and stays as Inspector
     General of the Ottoman army.
-  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13"]
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.26"]
   markers: [constantinople-early-1914, the-straits, st-petersburg-early-1914, berlin-early-1914]
   battles: []
 - id: the-armies-of-1914
   title: "The Armies of 1914"
-  date: "Winter 1913 – 1914"
+  date: "Winter – Spring 1914"
   when: 1914-01
   tells: >-
     The armies as they stand that winter: the German army enlarged in 1912 and by the Army Law of 1913; France's law
-    of 1913 for three years of service; Russia's Great Programme, due in 1916 or 1917, and its reforms and its railways
-    in Russian Poland, paid with French loans, which have halved the time it needs to mobilise; Sukhomlinov's "Russia is ready";
-    and the German fear of the Russia to come.
-  rests_on: ["050.14", "050.15", "050.16", "050.17", "050.18", "050.19", "050.20", "050.21", "050.22", "050.23", "050.24", "050.25", "050.26"]
+    of 1913 for three years of service; their peacetime strengths in 1914 as the authors give them, which differ;
+    Austria-Hungary arming only since 1912; Russia's Great Programme, approved by the Tsar in October 1913 but not yet
+    in force, and Sukhomlinov's reforms and railways in Russian Poland, paid with French loans, which have cut the
+    days it needs to mobilise; Sukhomlinov's "Russia is ready"; and the German fear of the Russia to come, sharper
+    that spring, when the Reichstag will grant no more men.
+  rests_on: ["050.14", "050.15", "050.16", "050.17", "050.18", "050.19", "050.20", "050.21", "050.22", "050.23", "050.24", "050.25", "050.26", "050.51", "050.52", "050.53", "050.54", "050.55", "050.56", "050.67", "050.68"]
   markers: [berlin-early-1914, paris-early-1914, st-petersburg-early-1914, warsaw]
   battles: []
-- id: the-plans-for-war
-  title: "The Plans for War"
+- id: the-german-plan
+  title: "The German Plan"
   date: "Early 1914"
   when: 1914-02
   tells: >-
-    The plans as they stand: Schlieffen's memorandum of 1905 as Moltke changed it, against France first and through
-    Belgium but not the Netherlands, with Liège taken in the first days, and the plan for a war with Russia alone
-    become secondary; Joffre's Plan XVII, issued to the army commanders in February 1914; the Franco-Russian
-    convention of 1892 and France's pressure on Russia for speed, with Russia's planned attack on Austria-Hungary in
-    Galicia; and in a line each, Conrad's groups for war against Serbia and Russia and the British staff talks with
-    the French, which bind no cabinet.
-  rests_on: ["050.19", "050.20", "050.27", "050.28", "050.29", "050.30", "050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41", "050.42", "050.43", "050.44", "050.45"]
-  markers: [liege, metz-early-1914, warsaw, galicia, belgrade-early-1914]
+    The German plan as it stands, made in secret by the General Staff: Schlieffen's memorandum of 1905 as Moltke
+    changed it, against France first and through Belgium but not the Netherlands, with Liège taken in the first days,
+    Alsace-Lorraine and East Prussia held, a Russia that mobilises faster than the plan assumed, no short war
+    expected, and no plan kept for a war with Russia alone, which Stein has Moltke cancel in 1913; whether a fixed
+    "Schlieffen Plan" existed at all is told as a dispute, Zuber against most historians.
+  rests_on: ["050.19", "050.27", "050.28", "050.29", "050.30", "050.31", "050.32", "050.33", "050.57", "050.58", "050.59", "050.60"]
+  markers: [berlin-early-1914, liege]
+  battles: []
+- id: the-other-plans
+  title: "The Other Plans"
+  date: "February – Spring 1914"
+  when: 1914-02
+  tells: >-
+    The plans of the others: Joffre's Plan XVII, issued to the army commanders in February 1914; the Franco-Russian
+    convention of 1892 and the Russian timetable, made faster at France's wish; Russia's mobilisation schedule 19,
+    with its variants A and G, which attacks Germany and Austria-Hungary at once and makes Galicia the main front if
+    Germany turns on France; Conrad's cases and groups, which let Austria-Hungary go to war against Serbia or against
+    Russia; and the British army's small expeditionary force and its talks with the French staff, which bind no
+    cabinet.
+  rests_on: ["050.19", "050.20", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41", "050.42", "050.43", "050.44", "050.45", "050.54", "050.56", "050.62", "050.63", "050.64", "050.65"]
+  markers: [metz-early-1914, st-petersburg-early-1914, warsaw, galicia, belgrade-early-1914]
   battles: []
 - id: spring-1914
   title: "The Spring of 1914"
@@ -46,6 +61,6 @@
     Portuguese colonies initialled; talks begin between the British and Russian navies and stall when news of them
     leaks; in Serbia the army and the Black Hand quarrel with Pašić, who resigns early in June and is restored on
     11 June, and King Peter leaves his son Alexander as regent; a British fleet visits Kiel in June.
-  rests_on: ["050.15", "050.46", "050.47", "050.48", "050.49", "050.50"]
+  rests_on: ["050.15", "050.46", "050.47", "050.48", "050.49", "050.50", "050.66"]
   markers: [london, berlin-early-1914, st-petersburg-early-1914, belgrade-early-1914, kiel]
   battles: []

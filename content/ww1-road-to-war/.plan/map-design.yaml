@@ -217,7 +217,7 @@ zones:
     family: france
     land: "France without Alsace-Lorraine, with Corsica, Algeria, Tunisia and the French protectorate of Morocco, less Spain's zone in the north, as far south as the box goes."
     years: "1912 to 1914"
-    basis: "France of 1881 and Morocco by the Treaty of Fez, by the sultanate's borders; the Spanish zone round Larache is left out with no line in the sources."
+    basis: "France of 1881 and Morocco by the Treaty of Fez, by the sultanate's borders; the Spanish zone round Larache, which the treaty of Madrid of 27 November 1912 gave Spain (030.43, after Delaunay), is left out with no line in the sources."
     claims: ["010.28", "030.37", "030.41", "030.43"]
     reconstruction: "true"
     sections: ["050", "060", "070"]
@@ -271,7 +271,7 @@ zones:
     land: "Austria-Hungary of 1867 with Bosnia and Herzegovina, without the Sanjak of Novi Pazar."
     years: "1908 to 1914"
     basis: "The monarchy of 1867 and the annexation of 6 October 1908, by the provinces' borders; the garrisons left the Sanjak. No line in the sources."
-    claims: ["030.6", "030.9", "030.24"]
+    claims: ["030.6", "030.9", "030.10", "030.24"]
     reconstruction: "true"
     sections: ["030", "040", "050", "060", "070"]
     pages: { "030": ["russia-gives-way", "navy-scare", "the-panther-at-agadir", "italy-in-libya"] }
@@ -567,10 +567,10 @@ zones:
     pages: { "020": ["tangier-and-algeciras"], "030": ["the-panther-at-agadir"] }
 notes: "The box is [-11, 29, 46, 62], the rule of rules.md: Europe from Ireland to the 46th meridian east, the Mediterranean with North Africa from Morocco to Egypt, Anatolia, the Levant, Mesopotamia and the Caucasus. land and countries name only countries with land inside it; Iran is drawn with its border and no zone, since its sliver inside the box lay outside every state the story colours. Nothing outside the box is drawn: Fashoda and the Congo, Kamerun, Persia and its zones of 1907, Afghanistan, India, China, Korea, Japan, Port Arthur and Sakhalin have no family and no zone, and their pages tell them in the text with the frame on the capitals and the powers the page turns on. So the zones that differed only outside the box are gone: France's Congo of 1898 and 1911 and Germany's Kamerun of 1911 are france-1881 and germany-1871, Britain with India is britain-1878, and Russia with Port Arthur or without southern Sakhalin is russia-1878 to 1914. Zones that run south of the 29th parallel (Algeria, Libya, Egypt, Morocco) are cut at the box's edge, and Russia is drawn as far as the box goes. No folder of content/shared/zones covers these states in 1871 to 1914, so no zone is shared; ataturk-turkish-republic draws its own rumelia-lost, the Ottoman Europe lost in 1912 to 1913, which a map keeper can compare with harita zones --like. Each state changes its zone id at each change of land inside the box: a page takes the stage of its own date, and 010's three-emperors-and-berlin shows the Berlin settlement of 1878 that it tells. The zones of one family never share a page. alsace-lorraine lies on the German Empire, so a page that draws germany-1871 draws alsace-lorraine-1871 too, or the land shows bare. In Libya a zone of a lower priority number lies on a larger one: ottoman-1911 is a copy of ottoman-1881 for the Libyan page alone, so that the Italian enclaves cut it there and nowhere else. The sections whose maps may show a family at its frame's edge (germany, russia and egypt in 040) list it, and plan_check decides whether a page needs it. In the Balkan Wars the allies' gains are one zone, balkan-league, until Bucharest, since no source read gives each army's ground. States whose borders no page needs (Spain, Portugal, Switzerland, Denmark, Sweden and Norway) are one zone, other-states. Not drawn: the Spanish zone of Morocco, which no page turns on. Colours follow napoleonic-wars for France, Britain, Prussia (here Germany), Austria, Russia and the Ottomans, expedition-of-the-thousand's Piedmont-Sardinia for Italy, and ataturk-turkish-republic for Greece, hatched here to set it apart from France."
 read:
-  "010": "eaabd02028c88cd7ab24252564702a2dde1bac8451b6fe2601452670400f177e"
-  "020": "a565db70a5d2b33f7d36324991ee6da97881e6b6b869bd7aa58b93e614c8bc9b"
-  "030": "54f7cc553f19f128ca40e909e2bf08245a2bd5868acd4ce023076b072a6ee0f1"
-  "040": "d75369f8f38755cec390b975acb55294ef2f4599c8b5a61909ae4ee30c0b8651"
-  "050": "dcf5a6e35372c63c38df8dad676f24df485683d59e3dfb3babd0f5d56b0a3396"
-  "060": "18ad8f64e2d131165e15fd212ef528ea91234c0c221b71f73cd620569081cda1"
-  "070": "0931ed0fbdcd85122665e6dfd1d6227e11d64762eb4a9a5da8cfd8a550c872aa"
+  "010": "2ee732114b99e6dbc099ef4ec0c02d83ec37ea7a39e3aeae3f6158224eb95ad4"
+  "020": "704c69877fd6701248d8210ce214f6c8c92acea5c1d670a25d72a5d42a3117cb"
+  "030": "2dd8df2603adae30818f761e6a1064430afb82cd75387659c018a895ef60beca"
+  "040": "14a7699fc64dbdbd2535230765b09ac8d72607413d47559350971665cd68caa9"
+  "050": "0d3b8c5368a4de81fd4f7bc1b8b33c0a608e009be2d14b7d6587510f4e0c317c"
+  "060": "9d29dbb1de839dadf4749b93bf485f79727aca724decdca0bc2841282e8b55dc"
+  "070": "5dfe88c0bbcf049772ad0bb189d81f3d05de7cabb633e34da77821adceb20b60"

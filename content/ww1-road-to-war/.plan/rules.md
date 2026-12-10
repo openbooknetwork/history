@@ -4,7 +4,7 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
 
 ## Shape
 
-- **38 pages in seven sections**: 010 has 4, 020 has 6, 030 has 5, 040 has 7, 050 has 4, 060 has 5, 070 has 7. A
+- **39 pages in seven sections**: 010 has 4, 020 has 6, 030 has 5, 040 has 7, 050 has 5, 060 has 5, 070 has 7. A
   section's plan holds exactly its count.
 - **From the proclamation of 18 January 1871 to 4 August 1914.** The last page ends with Britain at war with
   Germany. No fighting in the west is told: `ww1-west-1914-1915` opens with the invasion of Belgium.
@@ -51,10 +51,11 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
   1911), and the days the Balkan states and the Ottomans declared war in October 1912.
 - **The Three Emperors' League dates from 1873,** complete when Germany adhered on 22 October 1873. The emperors met
   in Berlin in September 1872. It was renewed by the treaty of 18 June 1881.
-- **The plans of Austria-Hungary and Britain get a line or two each.** No source read tells them at length, so a
-  page tells only what the sources carry: Austria-Hungary's cases for war against Serbia and against Russia, and
-  the British army's staff talks with the French, which bound no cabinet. The German, French and Russian plans
-  share one page.
+- **The plans take two pages of section 050.** The German plan has one. The French and Russian plans,
+  Austria-Hungary's cases for war against Serbia and against Russia, and the British army's staff talks with the
+  French, which bound no cabinet, share the other.
+- **Kirk Kilisse is a Bulgarian victory told in a line, with no card.** No source but Wikipedia gives its days or
+  its course.
 - **Britain signed no alliance.** "The Triple Alliance" and "the Triple Entente" are each explained once, the second
   with the note that Britain was bound by no alliance.
 - **The neighbour `ataturk-turkish-republic` tells the Libyan war and the Balkan Wars from Mustafa Kemal's place.**
@@ -62,8 +63,7 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
   in one line and does not tell Bulair.
 - **Thin claims, ruled on 9 December 2026.** A claim the story turns on that rests on Wikipedia alone is not told as
   fact. No text says that the Congress of Berlin made Serbia, Romania and Montenegro independent (010.17): the three
-  are named as states, and their borders of 1878 are drawn. No text calls Lule Burgas the largest battle in Europe
-  between 1871 and 1914 (040.14), or the Bregalnica the largest battle of its war (040.33); the Bregalnica's days,
+  are named as states, and their borders of 1878 are drawn. No text calls the Bregalnica the largest battle of its war (040.33); the Bregalnica's days,
   30 June to 8 July 1913, stay on its card. What the German meeting of 8 December 1912 meant (040.23) is told as an
   open question in one or two sentences, each reading with the historian who holds it, and none as the page's own.
 - **Dates are in the new calendar,** with no Julian date.

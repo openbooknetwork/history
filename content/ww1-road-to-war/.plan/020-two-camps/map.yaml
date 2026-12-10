@@ -3,6 +3,7 @@ france-and-russia:
   zones: [france-1881, alsace-lorraine-1871, germany-1871, russia-1878, austria-hungary-1867, bosnia-occupied-1878, italy-1871, britain-1878, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
   markers:
     kronstadt-1891: { name: Kronstadt, what: "French squadron visits at the Tsar's call, July 1891", basis: sourced, rank: 2, why: "Fay vol. I p. 111 and Franco-Russian_Alliance.wiki, The agreements, name Kronstadt." }
+    toulon-1893: { name: Toulon, what: "Russian squadron returns the visit, 1893", basis: sourced, rank: 2, why: "Kronenbitter, Alliance System 1914, 3: a Russian return visit to Toulon in 1893." }
     st-petersburg-1907: { name: St Petersburg, basis: sourced, rank: 1, why: "The Tsar's capital, party to the letters of August 1891; Fay vol. I pp. 112-114." }
     paris-1907: { name: Paris, basis: sourced }
     berlin-1907: { name: Berlin, basis: sourced }
@@ -12,7 +13,7 @@ france-and-russia:
 
 tirpitz-fleet:
   bbox: [-8, 48.5, 16, 58.5]
-  zones: [germany-1871, alsace-lorraine-1871, britain-1878, france-1881, netherlands-1839, belgium-1839, luxembourg-1867, other-states-1871, russia-1878, austria-hungary-1867]
+  zones: [germany-1871, alsace-lorraine-1871, britain-1878, france-1881, netherlands-1839, belgium-1839, luxembourg-1867, other-states-1871, russia-1878, austria-hungary-1867, bosnia-occupied-1878, italy-1871]
   markers:
     heligoland: { name: Heligoland, what: "Tirpitz's North Sea battle line, 1898–1900", basis: sourced, why: "Tirpitz, quoted in Anglo-German_naval_arms_race.wiki, The German Fleet Acts: a battleship war 'between Heligoland and the Thames'." }
     berlin-1907: { name: Berlin, basis: sourced }
@@ -40,6 +41,8 @@ fashoda:
 britain-and-japan:
   bbox: [-11, 29, 40, 62]
   zones: [britain-1878, france-1881, alsace-lorraine-1871, germany-1871, russia-1878, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871, egypt-1882]
+  bare:
+    morocco-1905: "the map design gives morocco-1905 to tangier-and-algeciras alone; Morocco's land stands bare here, and the text names it."
   markers:
     london-1907: { name: London, basis: sourced }
     paris-1907: { name: Paris, basis: sourced }
@@ -63,9 +66,9 @@ britain-and-japan:
 
 tangier-and-algeciras:
   bbox: [-11, 33, 16, 55]
-  zones: [morocco-1905, france-1881, alsace-lorraine-1871, germany-1871, britain-1878, other-states-1871, italy-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1867, russia-1878]
+  zones: [morocco-1905, france-1881, alsace-lorraine-1871, germany-1871, britain-1878, other-states-1871, italy-1871, belgium-1839, netherlands-1839, luxembourg-1867, austria-hungary-1867, russia-1878, bosnia-occupied-1878, serbia-1878, greece-1881, ottoman-1881]
   markers:
-    tangier: { name: Tangier, what: "The Kaiser lands for the Sultan, 31 March 1905", basis: sourced, rank: 2, why: "Fay vol. I p. 168 and First_Moroccan_Crisis.wiki, Kaiser's visit." }
+    tangier: { name: Tangier, what: "The Kaiser lands for the Sultan, March 1905", basis: sourced, rank: 2, why: "Fay vol. I p. 168, First_Moroccan_Crisis.wiki, Kaiser's visit, Williamson, The Way to War, 2, and Delaunay, Moroccan Crises, 1, who differ on the day (31 or 30 March)." }
     algeciras: { name: Algeciras, what: "The powers meet on Morocco, January 1906", basis: sourced, rank: 1, why: "Fay vol. I p. 169 and First_Moroccan_Crisis.wiki, Algeciras Conference." }
     paris-1907: { name: Paris, basis: sourced }
     london-1907: { name: London, basis: sourced }
@@ -76,6 +79,8 @@ tangier-and-algeciras:
 two-camps:
   bbox: [-11, 34, 40, 62]
   zones: [britain-1878, france-1881, alsace-lorraine-1871, germany-1871, russia-1878, austria-hungary-1867, bosnia-occupied-1878, italy-1871, ottoman-1881, serbia-1878, montenegro-1878, romania-1878, bulgaria-1885, greece-1881, belgium-1839, netherlands-1839, luxembourg-1867, other-states-1871]
+  bare:
+    morocco-1905: "the map design gives morocco-1905 to tangier-and-algeciras alone; Morocco's land stands bare here, and the text names it."
   markers:
     portsmouth: { name: Portsmouth, what: "HMS Dreadnought launched, 10 February 1906", basis: sourced, why: "Naval Historical Center, HMS Dreadnought (1906-1922): built at Portsmouth Dockyard." }
     london-1907: { name: London, basis: sourced }

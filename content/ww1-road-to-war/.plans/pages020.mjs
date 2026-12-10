@@ -19,7 +19,7 @@ const q = s => JSON.stringify(s);
 const P = {
   kronstadt: [29.77, 59.99], stPetersburg: [30.32, 59.94], paris: [2.35, 48.86], berlin: [13.40, 52.52],
   vienna: [16.37, 48.21], london: [-0.12, 51.51], heligoland: [7.89, 54.18], tangier: [-5.81, 35.78],
-  algeciras: [-5.45, 36.13], portsmouth: [-1.09, 50.80],
+  algeciras: [-5.45, 36.13], portsmouth: [-1.09, 50.80], toulon: [5.93, 43.12],
 };
 
 const capital = (lnglat, color, label) => ({ lnglat, icon: 'landmark', color, label });
@@ -45,6 +45,9 @@ const pages = [
       'kronstadt-1891': { lnglat: P.kronstadt, icon: 'anchor', color: 'russia', label: 'Kronstadt', rank: 2,
         image: 'kronstadt-french-squadron-1891',
         note: "A French squadron visits at Alexander III's call, July 1891" },
+      // Kronenbitter, Alliance System 1914, 3: the Russian return visit to Toulon in 1893 (020.55)
+      'toulon-1893': { lnglat: P.toulon, icon: 'anchor', color: 'russia', label: 'Toulon', rank: 2,
+        note: 'A Russian squadron returns the visit, 1893' },
       'st-petersburg-1907': {},
       'paris-1907': {}, 'berlin-1907': {}, 'vienna-1907': {},
     } },
@@ -52,7 +55,8 @@ const pages = [
     title: "Tirpitz's Fleet", date: '1898 – 1900', when: '1898-03',
     bbox: [-8, 48.5, 16, 58.5],
     zones: ['germany-1871', 'alsace-lorraine-1871', 'britain-1878', 'france-1881', 'netherlands-1839', 'belgium-1839',
-      'luxembourg-1867', 'other-states-1871', 'russia-1878', 'austria-hungary-1867'],
+      'luxembourg-1867', 'other-states-1871', 'russia-1878', 'austria-hungary-1867', 'bosnia-occupied-1878',
+      'italy-1871'],
     markers: {
       // Tirpitz's battleship war "between Heligoland and the Thames" (020.10)
       'heligoland': { lnglat: P.heligoland, icon: 'anchor', color: 'germany', label: 'Heligoland',
@@ -79,7 +83,8 @@ const pages = [
     title: 'Tangier and Algeciras', date: 'March 1905 – April 1906', when: '1905-03',
     bbox: [-11, 33, 16, 55],
     zones: ['morocco-1905', 'france-1881', 'alsace-lorraine-1871', 'germany-1871', 'britain-1878', 'other-states-1871',
-      'italy-1871', 'belgium-1839', 'netherlands-1839', 'luxembourg-1867', 'austria-hungary-1867', 'russia-1878'],
+      'italy-1871', 'belgium-1839', 'netherlands-1839', 'luxembourg-1867', 'austria-hungary-1867', 'russia-1878',
+      'bosnia-occupied-1878', 'serbia-1878', 'greece-1881', 'ottoman-1881'],
     markers: {
       // Fay vol. I p. 168; First_Moroccan_Crisis.wiki, Kaiser's visit (020.28)
       'tangier': { lnglat: P.tangier, icon: 'flag', color: 'morocco', label: 'Tangier', rank: 2,

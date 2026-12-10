@@ -1,6 +1,6 @@
 the-plot:
   bbox: [17.9, 43.6, 21.0, 45.1]
-  zones: [austria-hungary-1908, serbia-1913, montenegro-1913]
+  zones: [austria-hungary-1908, serbia-1913, montenegro-1913, albania-1913]
   routes:
     - id: assassins-may-1914
       family: serbia
@@ -21,6 +21,7 @@ the-plot:
     tuzla: { name: Tuzla, what: "The weapons are left with Miško Jovanović, 3 June 1914", basis: sourced }
     sarajevo-june-1914: { name: Sarajevo, what: "Ilić hides the weapons fetched from Tuzla, June 1914", basis: sourced }
   unmarked:
+    Kragujevac: "Where the weapons came from by Mombauer; named in a clause, and no step of the journey."
     Zvornik: "Čabrinović crossed there alone with a false pass; the page marks the way of the weapons, and a seventh icon so near Loznica adds nothing."
     Doboj: "Where Jovanović handed the weapons to Ilić on 15 June; a passing station of the weapons, told in a clause."
     Drina: "A river, shown by the base map and the border; named in the text."
@@ -28,7 +29,7 @@ the-plot:
     Vienna: "Outside the frame, which holds the way of the weapons; named as the capital of the empire the plot aims at."
 the-ultimatum:
   bbox: [14.5, 43.5, 32.0, 61.0]
-  zones: [russia-1878, austria-hungary-1908, germany-1871, serbia-1913, romania-1913, bulgaria-1913, montenegro-1913, albania-1913, other-states-1871, italy-1912]
+  zones: [russia-1878, austria-hungary-1908, germany-1871, serbia-1913, romania-1913, bulgaria-1913, montenegro-1913, albania-1913, other-states-1871, italy-1912, greece-1913, ottoman-1913]
   markers:
     st-petersburg-july-1914: { name: St Petersburg, what: "Poincaré visits the tsar, 20–23 July 1914", basis: sourced }
     kronstadt-july-1914: { name: Kronstadt, what: "Poincaré lands, 20 July, and sails, 23 July 1914", basis: sourced }
@@ -61,13 +62,14 @@ sarajevo-28-june:
     town-hall: { name: Town Hall, what: "The archduke breaks into the mayor's speech, 28 June 1914", basis: sourced }
     latin-bridge: { name: Latin Bridge, what: "Princip fires twice at the stopped car, 28 June 1914", basis: sourced }
   unmarked:
+    Sarajevo: "The town the frame shows street by street; the page marks the places on the quay."
     Ilidža: "The spa the party came from by train, outside the frame; named in a clause."
-    the Konak: "The governor's residence where both died; the text names it, and the page turns on the corner of the shots."
+    the Konak: "The governor's residence the car was driven to after the shots; the text names it, and the page turns on the corner of the shots."
     Franz Josef Street: "The street of the wrong turn, which begins at the Latin Bridge marker."
     Miljacka: "The river, shown by the base map; named where Čabrinović jumps into it."
 the-blank-cheque:
   bbox: [11.8, 47.6, 17.8, 53.2]
-  zones: [germany-1871, austria-hungary-1908, other-states-1871, russia-1878]
+  zones: [germany-1871, austria-hungary-1908, other-states-1871, russia-1878, italy-1912, serbia-1913]
   routes:
     - id: hoyos-july-1914
       family: austria-hungary
@@ -85,7 +87,7 @@ the-blank-cheque:
     New Palace: "The Kaiser's palace at Potsdam, where the lunch was held; the Potsdam marker stands for it."
 vienna-decides:
   bbox: [12.8, 46.9, 19.8, 48.7]
-  zones: [austria-hungary-1908, germany-1871, italy-1912]
+  zones: [austria-hungary-1908, germany-1871, italy-1912, russia-1878, montenegro-1913, serbia-1913]
   markers:
     vienna-council-july-1914: { name: Vienna, what: "Ministers want an ultimatum made to be refused, 7 July 1914", basis: sourced }
     budapest: { name: Budapest, what: "Tisza goes back after the council and holds out, July 1914", basis: sourced }

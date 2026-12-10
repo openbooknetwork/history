@@ -1,0 +1,39 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-september-1916.mjs. Change it there and run it again.
+title: "The September Offensive: Morval and Thiepval"
+date: "25–28 September 1916"
+when: 1916-09-25
+zones: []
+routes: []
+sources:
+  - "Battle of Morval, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Morval"
+  - "Battle of Thiepval Ridge, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Thiepval_Ridge"
+  - "William Philpott, Somme, Battles of, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/somme-battles-of/"
+  - "Battle of Flers–Courcelette, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Flers%E2%80%93Courcelette"
+  - "Warfare 1914-1918, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-1-1/"
+bbox: [2.66871, 49.98688, 2.92612, 50.07825]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: france, type: infantry, at: [2.88835, 49.99412], width: 700, depth: 420, facing: 315, id: french-2nd-division, name: 'French 2nd Division: enters Combles from the south-east'}
+    - {side: britain, type: infantry, at: [2.84638, 50.02035], width: 700, depth: 420, facing: 135, id: 56th-division, name: 'British 56th Division, XIV Corps: closes on Combles from the north-west'}
+    - {side: germany, type: infantry, at: [2.88975, 50.01764], width: 550, depth: 420, facing: 225, id: german-combles-garrison, name: 'The German garrison of Combles: part of it is caught'}
+    - {side: britain, type: infantry, at: [2.89674, 50.02849], width: 650, depth: 450, facing: 45, id: 5th-division, name: '5th Division, XIV Corps: takes Morval'}
+    - {side: britain, type: infantry, at: [2.87716, 50.05201], width: 650, depth: 450, facing: 45, id: 6th-division, name: '6th Division, XIV Corps: takes Lesbœufs with the Guards'}
+    - {side: britain, type: infantry, at: [2.85198, 50.05473], width: 650, depth: 450, facing: 45, id: guards-division, name: 'Guards Division, XIV Corps: takes Lesbœufs with the 6th'}
+    - {side: britain, type: infantry, at: [2.83519, 50.0683], width: 900, depth: 450, facing: 45, id: xv-corps, name: 'XV Corps under John Du Cane: before Gueudecourt, taken on 26 September'}
+    - {side: germany, type: infantry, at: [2.89674, 50.06016], width: 1600, depth: 450, facing: 225, id: german-1st-army-east, name: 'German 1st Army: loses Morval, Lesbœufs and Gueudecourt'}
+    - {side: britain, type: infantry, at: [2.74006, 50.06377], width: 2000, depth: 450, facing: 0, id: canadian-corps, name: 'Canadian Corps under Julian Byng: the 2nd and 1st Canadian Divisions'}
+    - {side: britain, type: infantry, at: [2.6925, 50.06197], width: 2400, depth: 450, facing: 0, id: ii-corps, name: 'II Corps: the 11th and 18th Divisions take Thiepval'}
+    - {side: germany, type: infantry, at: [2.73866, 50.07237], width: 2400, depth: 450, facing: 180, id: german-7th-8th-divisions, name: 'German 7th and 8th Divisions, north of Courcelette'}
+    - {side: germany, type: infantry, at: [2.6897, 50.07011], width: 2200, depth: 450, facing: 180, id: 26th-reserve-division, name: German 26th Reserve Division; Württemberg Infantry Regiment 180 loses Thiepval}
+  arrows:
+    - {side: britain, path: [[2.86597, 50.02487], [2.87576, 50.03121], [2.89185, 50.02895]], width: 120, id: 5th-division, name: The 5th Division takes Morval}
+    - {side: britain, path: [[2.84778, 50.03573], [2.85757, 50.04297], [2.86737, 50.0502]], width: 120, id: guards-division, name: The 6th and Guards Divisions take Lesbœufs}
+    - {side: france, path: [[2.88485, 49.99638], [2.87436, 50.00316], [2.86667, 50.00814]], width: 110, id: french-2nd-division, name: French patrols get into Combles overnight}
+    - {side: germany, path: [[2.86807, 50.0113], [2.87856, 50.01402], [2.88695, 50.01673]], width: 110, id: german-combles-garrison, name: The garrison leaves Combles, style: dashed}
+    - {side: britain, path: [[2.6897, 50.04794], [2.6897, 50.05382], [2.6911, 50.06016]], width: 120, id: ii-corps, name: 'II Corps attacks north into Thiepval, 26 September'}
+    - {side: germany, path: [[2.6841, 50.05925], [2.6848, 50.06377], [2.6869, 50.0683]], width: 100, id: 26th-reserve-division, name: The Germans lose Thiepval; its last corner falls on 27 September, style: dashed}
+  clashes:
+    - {at: [2.6911, 50.06604], size: 260}
+    - {at: [2.73936, 50.0683], size: 260}
+markers: [the-september-offensive-thiepval-combles, the-september-offensive-thiepval-morval, the-september-offensive-thiepval-lesboeufs, the-september-offensive-thiepval-thiepval, the-september-offensive-thiepval-cavan, the-september-offensive-thiepval-byng]

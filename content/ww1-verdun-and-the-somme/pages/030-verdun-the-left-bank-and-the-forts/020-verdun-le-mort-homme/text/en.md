@@ -1,0 +1,5 @@
+On 6 March the Germans of [Gossler](@verdun-le-mort-homme-gossler)'s VI Reserve Corps attack on the left bank. They storm the [Bois des Corbeaux](@verdun-le-mort-homme-corbeaux), east of Le Mort-Homme, and lose it again to a French counter-attack. On 9 March they attack Le Mort-Homme once more, from Béthincourt to the north-west, and take the wood a second time at great cost.
+
+On 14 March they take [Côte 265](@verdun-le-mort-homme-cote-265), the west summit of Le Mort-Homme, and parts of [Côte 304](@verdun-le-mort-homme-cote-304), Cumières and Chattancourt. A French brigade, the 75th, holds [Côte 295](@verdun-le-mort-homme-cote-295), the east summit.
+
+The German guns moved up to Côte 265 come under steady fire from the French batteries behind the [Côte de Marre](@verdun-le-mort-homme-marre). French counter-attacks under massed guns often throw the German infantry back, and each point the Germans take turns out to be overlooked by another, which they must take in turn to hold the first. The Germans now have to hold what they have won, and their attacks change from broad fronts to narrow attacks with limited goals.

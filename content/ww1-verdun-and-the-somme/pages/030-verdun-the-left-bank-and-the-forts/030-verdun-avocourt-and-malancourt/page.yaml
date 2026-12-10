@@ -1,0 +1,36 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-left-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Avocourt and Malancourt"
+date: "20 March – April 1916"
+when: 1916-03-20
+zones: []
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Verdun\"."
+  - "Wikipedia, \"Le Mort Homme\"."
+  - "William Philpott, \"Warfare 1914-1918\", 1914-1918-online."
+bbox: [5.115, 49.175, 5.495, 49.27]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.411, 49.13], [5.41057, 49.1326], [5.40309, 49.14016], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.30129, 49.28]], width: 90, id: meuse, name: The Meuse}
+  units:
+    - {side: germany, type: infantry, at: [5.151, 49.2225], width: 2400, depth: 700, facing: 150, id: bavarian-and-reserve-divisions, name: 'German 11th Bavarian and 11th Reserve divisions, in the Bois d''Avocourt and the Bois de Malancourt'}
+    - {side: germany, type: infantry, at: [5.207, 49.2445], width: 4000, depth: 700, facing: 170, id: attack-group-west, name: 'German Attack Group West under Gallwitz, with the XXII Reserve Corps: five divisions on 9 April'}
+    - {side: germany, type: infantry, at: [5.26462, 49.24809], width: 2800, depth: 700, facing: 180, id: vi-reserve-corps, name: German VI Reserve Corps on Côte 265 and the north faces of Le Mort-Homme}
+    - {side: france, type: infantry, at: [5.205, 49.2211], width: 2200, depth: 700, facing: 0, id: french-cote-304, name: French troops on Côte 304}
+    - {side: france, type: infantry, at: [5.23651, 49.23665], width: 1800, depth: 700, facing: 0, id: french-42nd-division, name: French 42nd Division on Le Mort-Homme}
+    - {side: france, type: infantry, at: [5.2645, 49.2375], width: 1400, depth: 700, facing: 0, id: french-75th-brigade, name: 'French 75th Infantry Brigade on Côte 295, the east summit of Le Mort-Homme'}
+    - {side: france, type: artillery, at: [5.30036, 49.20301], width: 1800, depth: 700, facing: 30, id: french-guns-marre-bourrus, name: 'French guns behind the Côte de Marre and the Bois Bourrus, firing across the Meuse'}
+    - {side: germany, type: infantry, at: [5.452, 49.2155], width: 2400, depth: 700, facing: 200, id: german-vaux-attack, name: German troops attacking near Vaux}
+    - {side: france, type: infantry, at: [5.452, 49.2005], width: 2400, depth: 700, facing: 20, id: french-5th-division, name: French 5th Division before Vaux}
+  arrows:
+    - {side: germany, path: [[5.128, 49.238], [5.14, 49.233], [5.14963, 49.2261]], width: 160, id: bavarians-woods, name: '20 March: the 11th Bavarian and 11th Reserve divisions take the two woods'}
+    - {side: germany, path: [[5.166, 49.226], [5.178, 49.2245], [5.188, 49.2235]], width: 140, id: bavarians-termite-hill, name: '22 March: the attack on Termite Hill near Côte 304 stops under French guns'}
+    - {side: germany, path: [[5.205, 49.262], [5.203, 49.254], [5.205, 49.248]], width: 160, id: gallwitz-villages, name: 'From 30 March: Attack Group West takes Malancourt, Haucourt and Béthincourt'}
+    - {side: germany, path: [[5.448, 49.2205], [5.446, 49.2125], [5.443, 49.2065]], width: 130, id: vaux-attack, name: German attacks reach the Bois de la Caillette and the Vaux–Fleury railway}
+    - {side: germany, path: [[5.4575, 49.207], [5.459, 49.2115], [5.458, 49.2135]], width: 120, id: vaux-attack-back, name: The French 5th Division drives them back, style: dashed}
+  clashes:
+    - {at: [5.191, 49.2235], size: 240}
+    - {at: [5.205, 49.23099], size: 260}
+    - {at: [5.24612, 49.24115], size: 260}
+markers: [verdun-avocourt-and-malancourt-malancourt, verdun-avocourt-and-malancourt-bethincourt, verdun-avocourt-and-malancourt-cote-304, verdun-avocourt-and-malancourt-gallwitz, verdun-avocourt-and-malancourt-vaux]

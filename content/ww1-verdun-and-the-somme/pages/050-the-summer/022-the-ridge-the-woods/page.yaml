@@ -1,0 +1,39 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-ridge-1916.mjs. Change it there and run it again.
+title: "The Ridge: the Woods"
+date: "15 July – September 1916"
+when: 1916-07-15
+zones: []
+routes: []
+sources:
+  - "Battle of Delville Wood, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Delville_Wood"
+  - "Battle of Bazentin Ridge, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Bazentin_Ridge"
+  - "Battle of the Somme, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_the_Somme"
+  - "William Philpott, Somme, Battles of, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/somme-battles-of/"
+bbox: [2.71451, 50.00087, 2.84595, 50.05424]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: germany, style: trench, width: 40, id: second-position, path: [[2.81658, 50.02484], [2.80819, 50.02349], [2.79002, 50.02394], [2.77044, 50.02756], [2.75786, 50.03027], [2.74248, 50.03072]], name: 'The German second position, from Delville Wood west to Bazentin-le-Petit Wood'}
+    - {side: germany, style: trench, width: 40, id: switch-line, path: [[2.75366, 50.04701], [2.77184, 50.04475], [2.78512, 50.04248], [2.79981, 50.04203], [2.81379, 50.04384]], name: 'The Switch Line, through the north of High Wood'}
+  units:
+    - {side: britain, type: infantry, at: [2.79911, 50.02303], width: 800, depth: 220, facing: 0, id: 9th-division, name: '9th (Scottish) Division, in the south of Longueval'}
+    - {side: britain, type: infantry, at: [2.81029, 50.02756], width: 550, depth: 350, facing: 45, id: south-african-brigade, name: 'The South African brigade of the 9th (Scottish) Division, in Delville Wood from 15 to 20 July'}
+    - {side: britain, type: infantry, at: [2.81658, 50.03163], width: 320, depth: 240, facing: 45, id: 43rd-brigade, name: 'A battalion of the 43rd brigade, which takes the last German foothold in the wood at the end of August'}
+    - {side: britain, type: infantry, at: [2.82288, 50.03525], width: 500, depth: 240, facing: 45, id: 55th-division, name: '55th Division, dug in beyond the north-east edge of the wood on 5 September'}
+    - {side: britain, type: infantry, at: [2.78372, 50.03253], width: 700, depth: 220, facing: 0, id: gb-7th-division, name: '7th Division, back from High Wood on the night of 15 July'}
+    - {side: germany, type: infantry, at: [2.82777, 50.01806], width: 700, depth: 220, facing: 315, id: 24th-reserve-division, name: '24th Reserve Division, counter-attacking from the south-east from 15 July'}
+    - {side: germany, type: infantry, at: [2.83476, 50.02846], width: 700, depth: 220, facing: 270, id: 10th-bavarian-division, name: '10th Bavarian Division, counter-attacking the wood from 15 July'}
+    - {side: germany, type: infantry, at: [2.83197, 50.03977], width: 600, depth: 220, facing: 225, id: 12th-reserve-division, name: '12th Reserve Division, counter-attacking the wood from 15 July'}
+    - {side: germany, type: infantry, at: [2.81239, 50.04701], width: 900, depth: 220, facing: 180, id: de-8th-division, name: '8th Division with part of the 5th, the main attack of 18 July from the north and north-east'}
+    - {side: germany, type: infantry, at: [2.79701, 50.03751], width: 600, depth: 220, facing: 180, id: 3rd-guard-division, name: '3rd Guard Division, attacking the wood in the night of 17/18 July'}
+    - {side: germany, type: infantry, at: [2.78372, 50.04113], width: 500, depth: 240, facing: 180, id: de-7th-division, name: 'German 7th Division with a battalion of the 8th, taking High Wood back'}
+  arrows:
+    - {side: britain, path: [[2.8012, 50.0253], [2.8054, 50.0262], [2.8075, 50.0271]], width: 100, id: south-african-entry, name: The South African brigade enters Delville Wood on 15 July}
+    - {side: germany, path: [[2.82428, 50.02032], [2.81938, 50.02303], [2.81547, 50.02548]], width: 110, id: 24th-reserve-attack, name: The 24th Reserve Division counter-attacks from the south-east}
+    - {side: germany, path: [[2.81239, 50.0452], [2.81239, 50.03796], [2.81127, 50.03027]], width: 120, id: de-8th-attack, name: 'The main German attack of 18 July, from the north'}
+    - {side: britain, path: [[2.78233, 50.03389], [2.78233, 50.03706], [2.78372, 50.04022]], width: 100, id: gb-7th-high-wood, name: A brigade of the 7th Division attacks High Wood on 15 July and is stopped by the Switch Line}
+    - {side: germany, path: [[2.78582, 50.04791], [2.78512, 50.0452], [2.78442, 50.04248]], width: 100, id: de-7th-retake, name: German battalions follow up and take High Wood back}
+  clashes:
+    - {at: [2.81099, 50.03], size: 240}
+    - {at: [2.78372, 50.03959], size: 200}
+markers: [the-ridge-the-woods-longueval, the-ridge-the-woods-delville-wood, the-ridge-the-woods-high-wood, the-ridge-the-woods-thackeray]

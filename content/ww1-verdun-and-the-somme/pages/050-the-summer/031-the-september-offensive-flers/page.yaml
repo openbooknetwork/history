@@ -1,0 +1,37 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-september-1916.mjs. Change it there and run it again.
+title: "The September Offensive: Flers and Courcelette"
+date: "15–22 September 1916"
+when: 1916-09-15
+zones: []
+routes: []
+sources:
+  - "Battle of Flers–Courcelette, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Flers%E2%80%93Courcelette"
+  - "Michael David Kennedy, Tanks and Tank Warfare, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/tanks-and-tank-warfare/"
+  - "William Philpott, Somme, Battles of, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/somme-battles-of/"
+  - "Warfare 1914-1918, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-1-1/"
+bbox: [2.72187, 49.99502, 2.89535, 50.08368]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: france, type: infantry, at: [2.87716, 50.00226], width: 1800, depth: 450, facing: 30, id: sixth-army, name: 'French Sixth Army under Émile Fayolle, south of Combles'}
+    - {side: britain, type: infantry, at: [2.84918, 50.02397], width: 2200, depth: 450, facing: 30, id: xiv-corps, name: 'XIV Corps under the Earl of Cavan: the 56th, 6th and Guards Divisions'}
+    - {side: britain, type: infantry, at: [2.84778, 50.04297], width: 800, depth: 450, facing: 30, id: 14th-division, name: '14th Division, XV Corps under John Du Cane'}
+    - {side: britain, type: armour, at: [2.84219, 50.0502], width: 400, depth: 400, facing: 30, id: tanks, name: 'The tanks: 49, of which 31 crossed the German lines (Kennedy); D16 drives into Flers'}
+    - {side: britain, type: infantry, at: [2.83099, 50.05925], width: 850, depth: 450, facing: 30, id: 41st-division, name: '41st Division, XV Corps under John Du Cane: takes Flers'}
+    - {side: britain, type: infantry, at: [2.80441, 50.04659], width: 900, depth: 450, facing: 30, id: new-zealand-division, name: 'New Zealand Division under Andrew Russell, XV Corps: takes the Switch Line'}
+    - {side: britain, type: infantry, at: [2.78483, 50.04659], width: 850, depth: 450, facing: 30, id: 47th-division, name: '47th Division, III Corps: takes High Wood'}
+    - {side: britain, type: infantry, at: [2.75965, 50.05563], width: 1300, depth: 450, facing: 30, id: iii-corps, name: 'III Corps under William Pulteney: the 50th and 15th Divisions take Martinpuich'}
+    - {side: britain, type: infantry, at: [2.74846, 50.07011], width: 950, depth: 450, facing: 30, id: 2nd-canadian-division, name: '2nd Canadian Division under Richard Turner, Canadian Corps: takes Courcelette'}
+    - {side: germany, type: infantry, at: [2.84358, 50.0692], width: 1400, depth: 450, facing: 210, id: 4th-bavarian-division, name: 'German 4th Bavarian Division: overrun opposite Delville Wood, loses Flers'}
+    - {side: germany, type: infantry, at: [2.77643, 50.06287], width: 1600, depth: 450, facing: 210, id: 3rd-bavarian-division, name: 'German 3rd Bavarian Division: loses High Wood and Martinpuich'}
+    - {side: germany, type: infantry, at: [2.75335, 50.0778], width: 1200, depth: 450, facing: 210, id: 45th-reserve-division, name: 'German 45th Reserve Division, Reserve Infantry Regiments 211 and 210: loses Courcelette'}
+  arrows:
+    - {side: britain, path: [[2.83799, 50.01673], [2.84358, 50.0199], [2.84848, 50.02216]], width: 120, id: xiv-corps, name: XIV Corps attacks from Ginchy towards Morval and Lesbœufs}
+    - {side: britain, path: [[2.81351, 50.02849], [2.8177, 50.03799], [2.8247, 50.05201]], width: 120, id: tanks, name: Tank D16 drives into Flers ahead of the 122nd Brigade}
+    - {side: britain, path: [[2.79882, 50.02849], [2.80092, 50.03483], [2.80371, 50.04432]], width: 120, id: new-zealand-division, name: The New Zealanders attack between Delville Wood and High Wood}
+    - {side: britain, path: [[2.75965, 50.03121], [2.76105, 50.03754], [2.76035, 50.05337]], width: 120, id: iii-corps, name: III Corps attacks Martinpuich}
+    - {side: britain, path: [[2.74146, 50.04749], [2.74426, 50.05382], [2.74776, 50.06785]], width: 120, id: 2nd-canadian-division, name: The Canadians attack up the Albert–Bapaume road into Courcelette}
+  clashes:
+    - {at: [2.75055, 50.07418], size: 260}
+    - {at: [2.85338, 50.02804], size: 260}
+markers: [the-september-offensive-flers-flers, the-september-offensive-flers-courcelette, the-september-offensive-flers-martinpuich, the-september-offensive-flers-du-cane, the-september-offensive-flers-russell, the-september-offensive-flers-turner]

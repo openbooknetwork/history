@@ -19,3 +19,4 @@
 - session pre-plan-20261210T055109-8a845c0e: ended on 2026-12-10. 36 pages in 7 sections, the page lists agreed. Cost 5.25 usd.
 - away ruling: four `commander` texts of the battle plan verdun-left-bank-1916 named units, not people, so `name-battle-people` could not pass and the names agent may not write the plan — the overseer rewrote them from the plan's own words: Gossler for the Bavarian and reserve divisions, a comma for the colon after Gossler and Gallwitz, `unknown` for the German 5th Division. No fact was added.
 - session plan-20261210T055707-66419818: ended on 2026-12-10. 306 claims in 7 sections, the names, the map design, the section and battle plans, all reviewed. Cost 63.55 usd.
+- away ruling: the placeholder `crown-prince-wilhelm-1916` stood in the plans of 010 and 020, so each section's image finder undid the other's list and neither could pass — 020's is renamed `crown-prince-wilhelm-at-verdun` in its plan and its image list. No text changed.

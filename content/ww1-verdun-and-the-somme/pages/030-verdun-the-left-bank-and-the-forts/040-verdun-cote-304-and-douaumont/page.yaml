@@ -1,0 +1,41 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-left-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Côte 304 and Douaumont"
+date: "May 1916"
+when: 1916-05
+zones: []
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Verdun\"."
+  - "Wikipedia, \"Le Mort Homme\"."
+  - "Olivier Cosson, \"Pétain, Philippe\", 1914-1918-online."
+  - "Denis Rolland, \"Nivelle, Robert Georges\", 1914-1918-online."
+  - "Julie d'Andurain, \"Mangin, Charles\", 1914-1918-online."
+  - "William Philpott, \"Warfare 1914-1918\", 1914-1918-online."
+bbox: [5.165, 49.175, 5.48, 49.27]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.411, 49.13], [5.41057, 49.1326], [5.40309, 49.14016], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.30129, 49.28]], width: 90, id: meuse, name: The Meuse}
+  units:
+    - {side: germany, type: infantry, at: [5.205, 49.23054], width: 2400, depth: 700, facing: 180, id: attack-group-west, name: 'German Attack Group West under Gallwitz, on the north slope of Côte 304'}
+    - {side: germany, type: infantry, at: [5.25912, 49.24045], width: 3400, depth: 700, facing: 180, id: attack-group-west, name: 'German Attack Group West under Gallwitz, on Le Mort-Homme and at Cumières'}
+    - {side: france, type: infantry, at: [5.205, 49.21481], width: 2200, depth: 700, facing: 0, id: french-cote-304, name: French troops forced off the crest of Côte 304}
+    - {side: france, type: infantry, at: [5.2645, 49.22626], width: 1500, depth: 700, facing: 0, id: french-75th-brigade, name: 'French 75th Infantry Brigade, south of Le Mort-Homme'}
+    - {side: france, type: artillery, at: [5.30036, 49.20301], width: 1800, depth: 700, facing: 30, id: french-guns-marre-bourrus, name: 'French guns behind the Côte de Marre and the Bois Bourrus, firing across the Meuse'}
+    - {side: france, type: camp, at: [5.335, 49.183], width: 700, depth: 700, facing: 0, id: second-army-command, name: 'French Second Army under Nivelle from early May, after Pétain'}
+    - {side: germany, type: infantry, at: [5.4388, 49.22175], width: 3200, depth: 700, facing: 190, id: german-5th-division, name: 'German 5th Division: Infantry Regiment 52, Grenadier Regiment 12, Leib-Grenadier Regiment 8'}
+    - {side: france, type: infantry, at: [5.41133, 49.20781], width: 1500, depth: 700, facing: 20, id: french-36th-ri, name: 'French 36th Infantry Regiment, at Morchée Trench and Bonnet-d''Evèque'}
+    - {side: france, type: infantry, at: [5.4388, 49.20691], width: 1500, depth: 700, facing: 0, id: french-129th-ri, name: 'French 129th Infantry Regiment, two battalions'}
+    - {side: france, type: infantry, at: [5.46627, 49.20781], width: 1500, depth: 700, facing: 340, id: french-74th-ri, name: 'French 74th Infantry Regiment, two battalions'}
+    - {side: france, type: infantry, at: [5.4388, 49.19432], width: 2800, depth: 700, facing: 0, id: french-34th-division, name: 'French 34th Division, sent up on 23 May'}
+    - {side: france, type: fort, at: [5.4701, 49.2005], width: 600, depth: 600, facing: 45, id: raynal-garrison, name: 'Fort Vaux: Major Raynal''s garrison, in command from 14 May'}
+  arrows:
+    - {side: germany, path: [[5.20088, 49.24538], [5.20363, 49.23819], [5.205, 49.23369]], width: 150, id: gallwitz-cote-304, name: '4 May: the Germans take the north slope of Côte 304'}
+    - {side: france, path: [[5.20912, 49.2229], [5.20981, 49.21975]], width: 120, id: french-cote-304-back, name: '7 May: the French are forced off the crest of Côte 304', style: dashed}
+    - {side: germany, path: [[5.28586, 49.25709], [5.28312, 49.249], [5.27274, 49.2411]], width: 150, id: gallwitz-cote-295, name: '24 May: the Germans take Cumières, the Caurettes wood and Côte 295'}
+    - {side: france, path: [[5.43605, 49.21051], [5.43399, 49.21365], [5.43674, 49.2159]], width: 120, id: french-129th-attack, name: '22 May: the 129th gets into Fort Douaumont from the west and south'}
+    - {side: france, path: [[5.39896, 49.19881], [5.40171, 49.20241], [5.40652, 49.20421]], width: 120, id: french-36th-attack, name: The 36th takes Morchée Trench and Bonnet-d'Evèque}
+    - {side: france, path: [[5.46627, 49.2114], [5.4649, 49.215], [5.46215, 49.2177]], width: 120, id: french-74th-attack, name: The 74th advances along the east side of the fort}
+  clashes:
+    - {at: [5.4388, 49.2168], size: 260}
+markers: [verdun-cote-304-and-douaumont-cote-304, verdun-cote-304-and-douaumont-cote-295, verdun-cote-304-and-douaumont-douaumont, verdun-cote-304-and-douaumont-mangin, verdun-cote-304-and-douaumont-nivelle, verdun-cote-304-and-douaumont-gallwitz]

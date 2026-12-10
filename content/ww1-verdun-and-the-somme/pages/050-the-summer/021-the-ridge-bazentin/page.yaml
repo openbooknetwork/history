@@ -1,0 +1,37 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-ridge-1916.mjs. Change it there and run it again.
+title: "The Ridge: Bazentin"
+date: "14 July 1916"
+when: 1916-07-14
+zones: []
+routes: []
+sources:
+  - "Battle of Bazentin Ridge, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Bazentin_Ridge"
+  - "Battle of the Somme, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_the_Somme"
+  - "William Philpott, Somme, Battles of, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/somme-battles-of/"
+  - "Warfare 1914-1918, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-1-1/"
+bbox: [2.71451, 50.00087, 2.84595, 50.05424]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: germany, style: trench, width: 40, id: second-position, path: [[2.81658, 50.02484], [2.80819, 50.02349], [2.79002, 50.02394], [2.77044, 50.02756], [2.75786, 50.03027], [2.74248, 50.03072]], name: 'The German second position, from Delville Wood west to Bazentin-le-Petit Wood'}
+    - {side: germany, style: trench, width: 40, id: switch-line, path: [[2.75366, 50.04701], [2.77184, 50.04475], [2.78512, 50.04248], [2.79981, 50.04203], [2.81379, 50.04384]], name: 'The Switch Line, through the north of High Wood'}
+  units:
+    - {side: britain, type: infantry, at: [2.80819, 50.01037], width: 800, depth: 220, facing: 90, id: 18th-division, name: '18th (Eastern) Division under Ivor Maxse, the right flank on the east face of Trônes Wood'}
+    - {side: britain, type: infantry, at: [2.79981, 50.02475], width: 800, depth: 220, facing: 0, id: 9th-division, name: '9th (Scottish) Division under William Furse, in the south end of Longueval'}
+    - {side: britain, type: infantry, at: [2.77953, 50.02484], width: 1200, depth: 250, facing: 0, id: 3rd-division, name: '3rd Division under Aylmer Haldane, on the second position towards Bazentin-le-Grand'}
+    - {side: britain, type: infantry, at: [2.76205, 50.03344], width: 1000, depth: 250, facing: 0, id: gb-7th-division, name: '7th Division under Herbert Watts, in Bazentin-le-Petit'}
+    - {side: britain, type: infantry, at: [2.78372, 50.03877], width: 450, depth: 240, facing: 0, id: gb-7th-division, name: 'Infantry of the 7th Division, dug in across the middle of High Wood'}
+    - {side: britain, type: infantry, at: [2.74597, 50.03389], width: 900, depth: 250, facing: 0, id: 21st-division, name: '21st Division under David Campbell, at Bazentin-le-Petit Wood'}
+    - {side: britain, type: infantry, at: [2.72989, 50.02891], width: 800, depth: 250, facing: 315, id: 1st-division, name: '1st Division, the left flank'}
+    - {side: britain, type: cavalry, at: [2.79491, 50.0366], width: 600, depth: 240, facing: 0, id: 2nd-indian-cavalry-division, name: '2nd Indian Cavalry Division under Henry Macandrew, come up to High Wood late in the day'}
+    - {side: germany, type: infantry, at: [2.8047, 50.03072], width: 500, depth: 240, facing: 180, id: bir-16, name: 'A Bavarian infantry regiment, the 16th, holding the north of Longueval'}
+  arrows:
+    - {side: britain, path: [[2.79841, 50.01263], [2.79911, 50.01806], [2.79981, 50.02331]], width: 120, id: 9th-division-attack, name: The 9th (Scottish) Division attacks into Longueval behind the creeping barrage}
+    - {side: britain, path: [[2.77673, 50.0158], [2.77813, 50.02032], [2.77953, 50.02331]], width: 120, id: 3rd-division-attack, name: The 3rd Division attacks up the slope onto the second position}
+    - {side: britain, path: [[2.75786, 50.02394], [2.75995, 50.02846], [2.76205, 50.0319]], width: 120, id: gb-7th-division-attack, name: The 7th Division takes the second position and Bazentin-le-Petit}
+    - {side: britain, path: [[2.78303, 50.0063], [2.78862, 50.01806], [2.79351, 50.02982], [2.79491, 50.03525]], width: 110, id: cavalry-advance, name: The 2nd Indian Cavalry Division comes up to High Wood in the evening}
+    - {side: germany, path: [[2.76205, 50.0366], [2.76345, 50.04158], [2.76625, 50.04565]], width: 100, id: bir-16-retreat, name: The Bavarian 16th regiment is driven off the second position and out of Bazentin-le-Petit, style: dashed}
+  clashes:
+    - {at: [2.8033, 50.02846], size: 220}
+    - {at: [2.78372, 50.0414], size: 200}
+markers: [the-ridge-bazentin-longueval, the-ridge-bazentin-high-wood, the-ridge-bazentin-bazentin-le-petit, the-ridge-bazentin-furse, the-ridge-bazentin-haldane, the-ridge-bazentin-watts, the-ridge-bazentin-macandrew]

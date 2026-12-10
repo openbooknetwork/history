@@ -1,0 +1,44 @@
+# Markers that stand on several pages, by id. lnglat is [longitude, latitude]. Each section's block is
+# written by its generator in .plans/ and is changed there.
+# --- 010 the-plans: written by content/ww1-verdun-and-the-somme/.plans/pages010.mjs ---
+verdun-1915:
+  lnglat: [5.384, 49.16]
+  icon: castle
+  color: france
+  label: "Verdun"
+  rank: 1
+meuse-heights:
+  lnglat: [5.45, 49.2]
+  icon: mountain
+  color: france
+  label: "Meuse Heights"
+  rank: 2
+# --- end 010 ---
+# --- 020 verdun-the-right-bank: written by content/ww1-verdun-and-the-somme/.plans/pages020.mjs ---
+meuse:
+  lnglat: [5.3694, 49.1956]
+  icon: waves
+  label: "Meuse"
+verdun-1916:
+  lnglat: [5.3876, 49.162]
+  icon: landmark
+  color: france
+  label: "Verdun"
+  rank: 2
+fort-douaumont-1916:
+  lnglat: [5.4383, 49.2169]
+  icon: castle
+  label: "Fort Douaumont"
+  rank: 1
+fort-vaux:
+  lnglat: [5.47, 49.1999]
+  icon: castle
+  color: france
+  label: "Fort Vaux"
+souilly:
+  lnglat: [5.2872, 49.0286]
+  icon: flag
+  color: france
+  image: souilly-town-hall
+  label: "Souilly"
+# --- end 020 ---

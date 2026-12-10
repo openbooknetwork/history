@@ -1,0 +1,33 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/somme-ridge-1916.mjs. Change it there and run it again.
+title: "The Ridge: Pozières"
+date: "23 July – September 1916"
+when: 1916-07-23
+zones: []
+routes: []
+sources:
+  - "Battle of Pozières, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Pozi%C3%A8res"
+  - "Battle of the Somme, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_the_Somme"
+  - "William Philpott, Somme, Battles of, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/somme-battles-of/"
+bbox: [2.67445, 50.01919, 2.76816, 50.06262]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: neutral, width: 30, id: albert-bapaume-road, path: [[2.69173, 50.02329], [2.75787, 50.05671]], name: The Albert–Bapaume road}
+    - {side: germany, style: trench, width: 40, id: og-lines, path: [[2.73389, 50.03367], [2.73459, 50.04], [2.73347, 50.04724]], name: 'The O.G. Lines, east of Pozières'}
+    - {side: germany, style: trench, width: 40, id: og-lines, path: [[2.73809, 50.03412], [2.73879, 50.04], [2.73739, 50.04769]], name: 'The O.G. Lines, east of Pozières'}
+  units:
+    - {side: britain, type: infantry, at: [2.7269, 50.03729], width: 900, depth: 250, facing: 322, id: 1st-australian-division, name: '1st Australian Division, in Pozières up to the road'}
+    - {side: britain, type: infantry, at: [2.70592, 50.03548], width: 800, depth: 250, facing: 70, id: 48th-division, name: 'British 48th Division of X Corps, north of the road west of the village'}
+    - {side: britain, type: infantry, at: [2.73669, 50.04226], width: 300, depth: 900, facing: 70, id: 2nd-australian-division, name: '2nd Australian Division, on the O.G. Lines from 4 August'}
+    - {side: britain, type: infantry, at: [2.71361, 50.04905], width: 800, depth: 220, facing: 315, id: canadian-corps, name: 'The Canadian Corps, relieving the Australians in September'}
+    - {side: germany, type: infantry, at: [2.7213, 50.04588], width: 600, depth: 200, facing: 142, id: 117th-division, name: 'Parts of the German 117th Division, driven to the north edge of the village'}
+    - {side: germany, type: infantry, at: [2.74928, 50.04407], width: 400, depth: 1000, facing: 250, id: ix-corps, name: 'German IX Corps, east of the O.G. Lines'}
+  arrows:
+    - {side: britain, path: [[2.729, 50.02643], [2.7276, 50.03095], [2.7269, 50.03575]], width: 130, id: 1st-australian-attack, name: The 1st Australian Division attacks north in the night of 22/23 July}
+    - {side: britain, path: [[2.69822, 50.03186], [2.70242, 50.03367], [2.70732, 50.03412]], width: 100, id: 48th-attack, name: The 48th Division attacks the German trenches west of the village}
+    - {side: germany, path: [[2.7262, 50.04181], [2.73109, 50.04317], [2.73599, 50.04452]], width: 90, id: 117th-retreat, name: The Germans fall back into the O.G. Lines, style: dashed}
+    - {side: germany, path: [[2.74648, 50.04045], [2.74298, 50.0409], [2.73949, 50.04136]], width: 100, id: ix-corps-counter-attack, name: 'The last German counter-attack, on 7 August, is beaten off'}
+    - {side: britain, path: [[2.73319, 50.04633], [2.7248, 50.0504], [2.71361, 50.05221], [2.70732, 50.05221]], width: 110, id: 2nd-australian-push, name: The Australians push north along the ridge towards Mouquet Farm}
+  clashes:
+    - {at: [2.74228, 50.04181], size: 200}
+markers: [the-ridge-pozieres-pozieres, the-ridge-pozieres-mouquet-farm, the-ridge-pozieres-gough]

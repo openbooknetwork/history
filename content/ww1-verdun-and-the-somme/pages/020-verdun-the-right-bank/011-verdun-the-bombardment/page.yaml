@@ -1,0 +1,40 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-the-right-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: the Bombardment"
+date: "21–22 February 1916"
+when: 1916-02-21
+zones: []
+routes: []
+sources:
+  - "Paul Jankowski, “Verdun”, Teaching History (Historical Association), 2016"
+  - "William Philpott, “Warfare 1914-1918”, 1914-1918-online"
+  - "Wikipedia, “Battle of Verdun”; “Émile Driant”"
+bbox: [5.3, 49.17, 5.54, 49.335]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.38149, 49.15], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.26384, 49.31326], [5.26319, 49.32917], [5.25, 49.33385]], width: 110, id: meuse, name: The Meuse}
+  units:
+    - {side: germany, type: artillery, at: [5.4, 49.322], width: 8000, depth: 750, facing: 180, id: german-artillery, name: 'German guns under Schmidt von Knobelsdorf, about 1,200, two thirds of them heavy'}
+    - {side: germany, type: artillery, at: [5.535, 49.268], width: 3500, depth: 750, facing: 240, id: german-artillery, name: 'German guns under Schmidt von Knobelsdorf, about 1,200, two thirds of them heavy'}
+    - {side: germany, type: infantry, at: [5.527, 49.228], width: 3000, depth: 800, facing: 270, id: xv-corps, name: 'German XV Corps, two divisions, on the Woëvre plain (area D)'}
+    - {side: germany, type: infantry, at: [5.505, 49.318], width: 2200, depth: 750, facing: 180, id: v-corps, name: 'German V Corps, behind the front'}
+    - {side: germany, type: infantry, at: [5.352, 49.3], width: 2600, depth: 750, facing: 180, id: vii-reserve-corps, name: 'German VII Reserve Corps (area A), in Haumont'}
+    - {side: germany, type: infantry, at: [5.397, 49.3], width: 2600, depth: 750, facing: 180, id: xviii-corps, name: 'German XVIII Corps (area B), through the Bois des Caures'}
+    - {side: germany, type: infantry, at: [5.457, 49.3], width: 2600, depth: 750, facing: 180, id: iii-corps, name: 'German III Corps (area C), held off at the Bois de l’Herbebois'}
+    - {side: france, type: infantry, at: [5.352, 49.248], width: 2400, depth: 750, facing: 0, id: xxx-corps, name: 'French XXX Corps under Chrétien, holding Samogneux'}
+    - {side: france, type: infantry, at: [5.43, 49.24], width: 1800, depth: 750, facing: 0, id: xxx-corps, name: 'French XXX Corps under Chrétien, holding the Herbebois toward Ornes'}
+    - {side: france, type: light, at: [5.373, 49.2685], width: 800, depth: 750, facing: 0, id: driant-chasseurs, name: 'Driant’s two battalions of chasseurs, about 1,200: about 118 get away'}
+    - {side: france, type: infantry, at: [5.313, 49.232], width: 1800, depth: 750, facing: 45, id: vii-corps, name: 'French VII Corps, holding the left bank'}
+    - {side: france, type: artillery, at: [5.33, 49.2], width: 1800, depth: 750, facing: 30, id: french-guns-left-bank, name: 'French guns on the left bank, out of the attack'}
+    - {side: france, type: infantry, at: [5.33, 49.18], width: 2200, depth: 750, facing: 0, id: i-corps, name: 'French I Corps, two divisions, in reserve far behind the front'}
+    - {side: france, type: infantry, at: [5.45, 49.18], width: 2200, depth: 750, facing: 0, id: xx-corps, name: 'French XX Corps under Balfourier, two divisions, in reserve far behind the front'}
+    - {side: france, type: infantry, at: [5.497, 49.215], width: 2000, depth: 800, facing: 90, id: ii-corps, name: 'French II Corps, holding the eastern face of the heights'}
+  arrows:
+    - {side: germany, path: [[5.42, 49.318], [5.423, 49.275]], width: 400, id: german-bombardment, name: About ten hours of shelling on the French lines north of Verdun, style: fire}
+    - {side: germany, path: [[5.352, 49.296], [5.352, 49.279]], width: 250, id: vii-reserve-corps-attack, name: The attack on Haumont}
+    - {side: germany, path: [[5.397, 49.296], [5.397, 49.278]], width: 250, id: xviii-corps-attack, name: 'The attack through the Bois des Caures, from 4 p.m. on 21 February'}
+    - {side: germany, path: [[5.457, 49.296], [5.457, 49.284]], width: 250, id: iii-corps-attack, name: 'The attack on the Bois de l’Herbebois, thrown back'}
+    - {side: france, path: [[5.377, 49.266], [5.392, 49.261]], width: 150, id: driant-chasseurs-retreat, name: 'Driant’s survivors fall back, afternoon of 22 February', style: dashed}
+  clashes:
+    - {at: [5.457, 49.281], size: 450}
+markers: [verdun-the-bombardment-bois-des-caures, verdun-the-bombardment-haumont, verdun-the-bombardment-herbebois, verdun-the-bombardment-driant, ornes-1916, verdun-1916]

@@ -1,0 +1,9 @@
+By the evening of 24 February the Germans have driven the French out of their second line north of [Verdun](@verdun-1916). That evening General Édouard de Castelnau, chief of staff to the French commander-in-chief, Joseph Joffre, advises Joffre to send the French Second Army under General Philippe Pétain. Joffre orders Pétain to defend the fortified region.
+
+@image petain-1916
+
+On 25 February Castelnau meets General de Langle de Cary, who heads the army group and doubts the right bank can be held. Castelnau overrules him and orders General Herr to hold it at all costs. Joffre's staff at Chantilly has drawn up plans to pull men and guns back to new lines some miles to the rear. The politicians refuse: after the costly failures of 1915, giving up Verdun without a fight could bring down the government. The prime minister, Aristide Briand, has come to Chantilly and insisted that Verdun be defended, and Joffre has agreed.
+
+Pétain takes command late on 25 February or on the 26th. By one account, he takes over as news comes that [Fort Douaumont](@fort-douaumont-1916) has fallen. He sets up his headquarters in the town hall of [Souilly](@souilly), south of Verdun. He orders the remaining forts manned again, rearmed and stocked for a siege. After one French counter-attack on Douaumont fails, he allows no more. The line he will hold on the right bank starts at [Fort Souville](@fort-souville), passes Thiaumont and curves round Douaumont. Beyond [Fort Vaux](@fort-vaux) and Moulainville it keeps to the heights over the Woëvre plain.
+
+"The mission of the 2nd army," Pétain says as he arrives, "is to frustrate at any cost the effort the enemy is making." He means to hold with what the ground offers, with long-range guns and small counter-attacks wherever the Germans move. His soldiers trust him, and he steadies the front.

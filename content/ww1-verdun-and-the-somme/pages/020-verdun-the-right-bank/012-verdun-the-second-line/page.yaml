@@ -1,0 +1,31 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-the-right-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: the Second Line"
+date: "23–24 February 1916"
+when: 1916-02-23
+zones: []
+routes: []
+sources:
+  - "Paul Jankowski, “Verdun”, Teaching History (Historical Association), 2016"
+  - "Wikipedia, “Battle of Verdun”"
+bbox: [5.32, 49.2, 5.51, 49.3]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.38149, 49.15], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.26384, 49.31326], [5.26319, 49.32917], [5.25, 49.33385]], width: 110, id: meuse, name: The Meuse}
+  units:
+    - {side: germany, type: artillery, at: [5.4, 49.3], width: 6000, depth: 750, facing: 180, id: german-artillery, name: 'German guns under Schmidt von Knobelsdorf, about 1,200, two thirds of them heavy'}
+    - {side: germany, type: infantry, at: [5.35, 49.282], width: 2000, depth: 750, facing: 180, id: vii-reserve-corps, name: German VII Reserve Corps (area A)}
+    - {side: germany, type: infantry, at: [5.4, 49.285], width: 2000, depth: 750, facing: 180, id: xviii-corps, name: 'German XVIII Corps (area B), in Beaumont'}
+    - {side: germany, type: infantry, at: [5.465, 49.243], width: 1800, depth: 750, facing: 200, id: iii-corps, name: 'German III Corps (area C), through the woods and up the Hassoule ravine'}
+    - {side: france, type: infantry, at: [5.36, 49.243], width: 3000, depth: 750, facing: 0, id: xxx-corps, name: 'French XXX Corps under Chrétien, forced out of its second line'}
+    - {side: france, type: infantry, at: [5.41, 49.232], width: 2400, depth: 750, facing: 0, id: xx-corps, name: 'French XX Corps under Balfourier, two divisions, rushed forward'}
+    - {side: france, type: infantry, at: [5.497, 49.215], width: 2000, depth: 800, facing: 90, id: ii-corps, name: 'French II Corps, holding the eastern face of the heights'}
+  arrows:
+    - {side: france, path: [[5.378, 49.249], [5.385, 49.262]], width: 200, id: xxx-corps-counter-attack, name: 'The French counter-attack at the Bois des Caures, 23 February, beaten'}
+    - {side: france, path: [[5.358, 49.258], [5.359, 49.248]], width: 200, id: xxx-corps-retreat, name: 'XXX Corps falls back from its second line, 24 February', style: dashed}
+    - {side: germany, path: [[5.405, 49.281], [5.406, 49.264]], width: 220, id: xviii-corps-beaumont, name: 'The Germans take Beaumont, 24 February'}
+    - {side: germany, path: [[5.462, 49.285], [5.437, 49.262], [5.447, 49.248]], width: 220, id: iii-corps-ravine, name: 'Round the Herbebois, through the Bois des Fosses and the Bois des Caurières into the Hassoule ravine'}
+    - {side: france, path: [[5.4, 49.195], [5.406, 49.212], [5.41, 49.228]], width: 220, id: xx-corps-forward, name: XX Corps arrives at the last minute and is rushed forward}
+  clashes:
+    - {at: [5.384, 49.265], size: 400}
+markers: [verdun-the-second-line-bois-des-caures, verdun-the-second-line-herbebois, verdun-the-second-line-beaumont, verdun-the-second-line-hassoule, verdun-the-second-line-chretien, verdun-the-second-line-balfourier, fort-douaumont-1916]

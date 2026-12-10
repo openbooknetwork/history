@@ -1,0 +1,31 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-left-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Fort Vaux"
+date: "1–9 June 1916"
+when: 1916-06-01
+zones: []
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Verdun\"."
+  - "Wikipedia, \"Fort Vaux\"."
+  - "Paul Jankowski, \"Verdun: the endless battle\", The Historian, Historical Association (2016)."
+bbox: [5.17, 49.15, 5.495, 49.255]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.411, 49.13], [5.41057, 49.1326], [5.40309, 49.14016], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.30129, 49.28]], width: 90, id: meuse, name: The Meuse}
+  works:
+    - {side: france, path: [[5.3661, 49.17059], [5.37983, 49.17329], [5.39494, 49.17284], [5.40868, 49.16879]], width: 60, style: trench, id: line-of-panic, name: The Line of Panic at the edge of Verdun}
+  units:
+    - {side: germany, type: infantry, at: [5.2425, 49.231], width: 5600, depth: 700, facing: 168, id: attack-group-west, name: German Attack Group West on the line Côte 304–Le Mort-Homme–Cumières}
+    - {side: france, type: infantry, at: [5.235, 49.2125], width: 6000, depth: 600, facing: 348, id: french-cote-304, name: 'French troops on the left bank, before Avocourt and Chattancourt'}
+    - {side: germany, type: infantry, at: [5.4388, 49.21905], width: 1500, depth: 600, facing: 190, id: german-5th-division, name: German 5th Division at Fort Douaumont}
+    - {side: germany, type: infantry, at: [5.4543, 49.2023], width: 1200, depth: 700, facing: 110, id: rackow-assault, name: 'German assault under Kurt Rackow, about 10,000 on 1 June'}
+    - {side: france, type: infantry, at: [5.45224, 49.18791], width: 1400, depth: 700, facing: 30, id: french-vaux-relief, name: French troops whose counter-attacks of 8 and 9 June fail}
+  arrows:
+    - {side: germany, path: [[5.43714, 49.2109], [5.45362, 49.2041], [5.46804, 49.20095]], width: 130, id: rackow-attack, name: '1–2 June: the Germans attack from the Bois de la Caillette and stand on top of the fort'}
+    - {side: france, path: [[5.45774, 49.19106], [5.46255, 49.1951], [5.46735, 49.19825]], width: 110, id: vaux-relief-attack, name: '8–9 June: French counter-attacks towards the fort'}
+    - {side: france, path: [[5.46873, 49.196], [5.46255, 49.19151], [5.45842, 49.18926]], width: 100, id: vaux-relief-back, name: The counter-attacks fail, style: dashed}
+    - {side: germany, path: [[5.26676, 49.2285], [5.27215, 49.22399], [5.2694, 49.22085]], width: 140, id: gallwitz-chattancourt, name: The Germans advance on the left bank towards Chattancourt and Avocourt}
+  clashes:
+    - {at: [5.4701, 49.2005], size: 200}
+markers: [verdun-fort-vaux-fort-vaux, verdun-fort-vaux-raynal, verdun-fort-vaux-rackow, verdun-fort-vaux-douaumont, verdun-fort-vaux-verdun, verdun-fort-vaux-chattancourt]

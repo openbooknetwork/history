@@ -1,0 +1,7 @@
+On the morning of 21 February 1916, after the weather has held the attack back since the 12th, the German guns open fire. For about ten hours they shell the French positions north and north-east of Verdun and the town itself, along a front of about 30 km: 808 guns by one count, some 1,200 by another. German gunners have learned this kind of shelling on the Eastern Front.
+
+At 4 p.m. the guns lengthen their range and the infantry of the XVIII, III and VII Reserve Corps goes forward. It comes not in waves but in small groups, with flamethrowers and storm troops, feeling for weak points. The Germans lose only about 600 men that day.
+
+In the [Bois des Caures](@verdun-the-bombardment-bois-des-caures), by the village of Flabas, Lieutenant Colonel [Émile Driant](@verdun-the-bombardment-driant) holds the wood with two battalions of chasseurs, about 1,200 men. Driant is a deputy in parliament, who warned in December that Verdun was weakly held. His men hold until the afternoon of the 22nd. Then the Germans are through the wood, the survivors fall back toward Samogneux, Beaumont-en-Verdunois and [Ornes](@ornes-1916), and Driant is killed. Only about 118 of the chasseurs get away.
+
+Toward the Meuse the Germans take the village of [Haumont](@verdun-the-bombardment-haumont). Toward Ornes the French throw back an attack on the [Bois de l'Herbebois](@verdun-the-bombardment-herbebois), and they still hold Samogneux. The shells and the small groups together have overwhelmed the French front line north of [Verdun](@verdun-1916).

@@ -1,0 +1,7 @@
+On 25 February, under General Castelnau's order to hold the right bank of the Meuse at all costs, General Herr gives XXX Corps a line to hold from [Bras](@verdun-fort-douaumont-bras) by [Douaumont](@verdun-fort-douaumont-douaumont-village) and [Vaux](@verdun-fort-douaumont-vaux) to [Eix](@verdun-fort-douaumont-eix).
+
+At 3 p.m. the second and third battalions of the [24th Brandenburg infantry regiment](@verdun-fort-douaumont-regiment-24) attack side by side. In under twenty minutes they take the French positions in the woods and on Côte 347, a hill near the village of Douaumont, and they chase the French back to the village. German shells fall short among the attackers, and some parties push forward to find cover from their own guns. Two of them make for the fort on their own.
+
+Fort Douaumont holds only a maintenance crew under Warrant Officer [Chenot](@verdun-fort-douaumont-chenot): 56 men and a few gunners by one account, 68 technicians by another. In the twilight and the falling snow nobody sees the Germans come. They cut through the wire, climb into the empty ditch and get inside, and they take Chenot and his men prisoner without a fight. Troops were meant to man the fort, but the orders went astray in the snow and confusion of those days, and a few infantry with machine guns would have been enough to hold it.
+
+By 26 February the Germans have gone forward about 3 km on a front of 10 km. In these first days each side has lost about 25,000 men, dead, wounded or missing; one count gives the French about 24,000.

@@ -1,0 +1,27 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-left-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Fleury and Thiaumont"
+date: "22–25 June 1916"
+when: 1916-06-22
+zones: []
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Verdun\"."
+  - "Denis Rolland, \"Nivelle, Robert Georges\", 1914-1918-online."
+  - "Paul Jankowski, \"Verdun: the endless battle\", The Historian, Historical Association (2016)."
+bbox: [5.375, 49.17, 5.495, 49.235]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.411, 49.13], [5.41057, 49.1326], [5.40309, 49.14016], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.30129, 49.28]], width: 90, id: meuse, name: The Meuse}
+  units:
+    - {side: germany, type: artillery, at: [5.432, 49.2265], width: 2400, depth: 600, facing: 200, id: german-gas-guns, name: 'German guns firing more than 116,000 gas shells (diphosgene, Green Cross)'}
+    - {side: germany, type: infantry, at: [5.4155, 49.201], width: 2600, depth: 1000, facing: 180, id: german-june-attack, name: 'German attack of 23 June, a salient about 3 by 2 km, stopped by Knobelsdorf on 25 June', bow: 300}
+    - {side: france, type: infantry, at: [5.428, 49.188], width: 2800, depth: 500, facing: 0, id: french-souville-line, name: 'French troops before Fort Souville, who retake Chapelle Sainte-Fine'}
+  arrows:
+    - {side: germany, path: [[5.428, 49.2225], [5.405, 49.2], [5.415, 49.18]], width: 110, id: gas-shells, name: '22 June: gas shells on the French batteries', style: fire}
+    - {side: germany, path: [[5.41, 49.2185], [5.408, 49.21], [5.41, 49.2035]], width: 150, id: june-attack-thiaumont, name: '23 June: the Germans take the Ouvrage de Thiaumont and Froideterre'}
+    - {side: germany, path: [[5.4345, 49.2155], [5.437, 49.205], [5.4381, 49.1922]], width: 150, id: june-attack-sainte-fine, name: '23 June: the Germans overrun Fleury and reach Chapelle Sainte-Fine'}
+    - {side: france, path: [[5.45046, 49.18411], [5.44634, 49.18905], [5.44016, 49.19175]], width: 120, id: french-sainte-fine, name: The French retake Chapelle Sainte-Fine}
+  clashes:
+    - {at: [5.4381, 49.19355], size: 200}
+markers: [verdun-fleury-and-thiaumont-thiaumont, verdun-fleury-and-thiaumont-fleury, verdun-fleury-and-thiaumont-sainte-fine, verdun-fleury-and-thiaumont-souville, verdun-fleury-and-thiaumont-knobelsdorf, verdun-fleury-and-thiaumont-nivelle]

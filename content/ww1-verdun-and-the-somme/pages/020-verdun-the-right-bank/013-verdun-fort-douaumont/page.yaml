@@ -1,0 +1,34 @@
+# Written by content/ww1-verdun-and-the-somme/.plans/verdun-the-right-bank-1916.mjs. Change it there and run it again.
+title: "Verdun: Fort Douaumont"
+date: "25 February 1916"
+when: 1916-02-25
+zones: []
+routes: []
+sources:
+  - "Paul Jankowski, “Verdun”, Teaching History (Historical Association), 2016"
+  - "William Philpott, “Warfare 1914-1918”, 1914-1918-online"
+  - "Mathieu Panoryia, “Joffre, Joseph Jacques Césaire”, 1914-1918-online"
+  - "Wikipedia, “Battle of Verdun”; “Fort Douaumont”"
+bbox: [5.36, 49.172, 5.51, 49.262]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[5.38149, 49.15], [5.37932, 49.15099], [5.38673, 49.16694], [5.37818, 49.17426], [5.365, 49.17752], [5.35816, 49.18142], [5.36004, 49.19098], [5.37249, 49.21931], [5.31886, 49.22126], [5.30413, 49.22545], [5.29737, 49.23615], [5.3086, 49.24352], [5.33758, 49.25344], [5.28631, 49.29096], [5.26384, 49.31326], [5.26319, 49.32917], [5.25, 49.33385]], width: 110, id: meuse, name: The Meuse}
+  works:
+    - {side: france, path: [[5.3756, 49.2096], [5.405, 49.218], [5.4304, 49.2221], [5.452, 49.214], [5.4649, 49.2054], [5.482, 49.192], [5.4961, 49.1789]], width: 90, style: trench, id: bras-eix-line, name: 'The line XXX Corps is ordered to hold: Bras, Douaumont, Vaux, Eix'}
+  units:
+    - {side: germany, type: artillery, at: [5.395, 49.257], width: 2500, depth: 750, facing: 180, id: german-artillery, name: 'German guns under Schmidt von Knobelsdorf: shells fall short among their own infantry'}
+    - {side: germany, type: infantry, at: [5.378, 49.243], width: 1800, depth: 750, facing: 180, id: xviii-corps, name: German XVIII Corps (area B)}
+    - {side: germany, type: infantry, at: [5.462, 49.24], width: 1600, depth: 750, facing: 200, id: iii-corps, name: 'German III Corps (area C), in the Hassoule ravine'}
+    - {side: germany, type: infantry, at: [5.422, 49.236], width: 1000, depth: 750, facing: 180, id: infantry-regiment-24, name: 'Brandenburg Regiment 24, II and III Battalions, on Côte 347'}
+    - {side: france, type: infantry, at: [5.39, 49.225], width: 1800, depth: 750, facing: 0, id: xxx-corps, name: 'French XXX Corps under Chrétien, holding the line from Bras'}
+    - {side: france, type: infantry, at: [5.418, 49.2115], width: 600, depth: 750, facing: 0, id: xxx-corps, name: 'French XXX Corps under Chrétien: the men from Côte 347, back in Douaumont village'}
+    - {side: france, type: infantry, at: [5.472, 49.226], width: 1600, depth: 750, facing: 0, id: xx-corps, name: 'French XX Corps under Balfourier, on the right bank'}
+    - {side: france, type: fort, at: [5.4383, 49.2169], width: 800, depth: 800, facing: 0, id: douaumont-crew, name: 'Fort Douaumont: Chenot’s maintenance crew, 56 men and a few gunners or 68 technicians'}
+    - {side: france, type: infantry, at: [5.497, 49.215], width: 2000, depth: 800, facing: 90, id: ii-corps, name: 'French II Corps, holding the eastern face of the heights'}
+  arrows:
+    - {side: germany, path: [[5.422, 49.248], [5.422, 49.2395]], width: 200, id: infantry-regiment-24-attack, name: Regiment 24 attacks at 3 p.m. and takes Côte 347 in under twenty minutes}
+    - {side: germany, path: [[5.4, 49.254], [5.412, 49.2445]], width: 300, id: german-short-shells, name: German shells fall short among their own infantry, style: fire}
+    - {side: france, path: [[5.42, 49.2315], [5.418, 49.215]], width: 120, id: xxx-corps-fall-back, name: The French on Côte 347 fall back to Douaumont village, style: dashed}
+    - {side: germany, path: [[5.427, 49.2325], [5.434, 49.2265], [5.4375, 49.2226]], width: 120, id: infantry-regiment-24-fort, name: 'Two German parties make for the fort, cut the wire and get inside'}
+markers: [verdun-fort-douaumont-chenot, verdun-fort-douaumont-regiment-24, verdun-fort-douaumont-douaumont-village, verdun-fort-douaumont-bras, verdun-fort-douaumont-vaux, verdun-fort-douaumont-eix]

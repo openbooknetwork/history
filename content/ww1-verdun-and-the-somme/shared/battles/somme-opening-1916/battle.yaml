@@ -1,0 +1,26 @@
+lnglat: [2.75, 50.0]
+name: "The Somme: the Opening"
+date: 24 June – 13 July 1916
+result: "British failure in the north, Allied gain in the south; by 13 July the Allies reach the German second position"
+source: https://en.wikipedia.org/wiki/Battle_of_Albert_(1916)
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: British Empire
+    color: britain
+    commanders: [Douglas Haig, Henry Rawlinson]
+    strength: "13 divisions on 1 July: 11 of the Fourth Army and 2 of the Third (Wikipedia)"
+    casualties: "about 57,000 on 1 July, 19,240 dead (57,470, Edmonds through Wikipedia; 56,882, Krause); about 25,000 more on 2–13 July (Wikipedia)"
+  - name: France
+    color: france
+    commanders: [Ferdinand Foch, Émile Fayolle]
+    strength: "12 divisions (Krause); 13 in the Sixth Army (Wikipedia)"
+    casualties: "1,590 on 1 July (Philpott, Krause)"
+  - name: German Empire
+    color: germany
+    commanders: [Fritz von Below]
+    strength: "the 2nd Army: XVII Corps with 3 divisions, XIV Reserve Corps with 2, the Guard Corps with 3 (Wikipedia)"
+    casualties: "10,000–12,000 on 1 July; 40,187 more on 1–10 July (Wikipedia)"

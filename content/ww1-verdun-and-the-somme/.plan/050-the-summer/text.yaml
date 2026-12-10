@@ -1,0 +1,116 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "July – September 1916"
+  opens: >-
+    At Verdun the Germans hold Fort Vaux, Thiaumont and Fleury, taken in June, and stand before Fort Souville, the
+    last crest above the town; the French Second Army holds it. On the Somme the British and French attack of 1 July
+    has taken the German first line in the south: the British are up to the German second line from Bazentin to
+    Longueval, and the French are on the Flaucourt plateau facing Péronne. Falkenhayn still leads the German army.
+    The reader knows the first day of the Somme, Kitchener's Army and the Pals battalions, Haig, Rawlinson, Foch
+    and Fayolle, and Falkenhayn's disputed aim at Verdun.
+  introduces: [Fort Souville as a battle, Hubert Gough and the Reserve Army, Fritz von Below, High Wood, Delville
+    Wood, Pozières, the creeping barrage, the South African brigade, the Australians, Hindenburg and Ludendorff as
+    the German command, Crown Prince Rupprecht, Alfred Micheler and the Tenth Army, the tank, the Canadians and the
+    New Zealanders, the Hindenburg Line as a plan]
+  hands_on: >-
+    By the end of September the British hold the ridge, Flers, Courcelette, Morval, Lesbœufs and Thiepval, and the
+    French and British Combles; a new German line stands on the high ground beyond, and no breakthrough has come.
+    Hindenburg and Ludendorff lead the German army, keep Verdun on the defensive, and have ordered a line far behind
+    the Somme, the Siegfried or Hindenburg Line. At Verdun the French have retaken Fleury and much of the summer's
+    ground, but Douaumont and Vaux are still German. The autumn is left: the mud on the Somme, the forts retaken.
+  left_out:
+    - event: "Fromelles, 19–20 July"
+      why: "No claim of this section gives it, and the story's rules leave it out: it lies off the Somme map."
+    - event: "The German reorganisation of 17 July: Below to the 1st Army north of the river, Gallwitz over both"
+      why: "Part of 050.9; the lead page names Below's 2nd Army only. The ridge's battle plan may tell it on a phase."
+pages:
+  fort-souville:
+    account: >-
+      The last German attack at Verdun. Fort Souville held a crest south-east of Fleury; taking it would give the
+      Germans the heights over the town. On 9 July the bombardment opened with gas shells, which did little because
+      the French had a better gas mask. Three German divisions attacked on 11 July; caught on the path to the fort
+      by the French guns and then by sixty machine-gunners on top of it, they were stopped. Thirty men of Infantry
+      Regiment 140 reached the top on 12 July and saw the roofs of Verdun; after a small counter-attack they fell
+      back or surrendered. A larger French counter-attack on 15 July took no ground. On the evening of 11 July
+      (Doughty) or on 12 July (the Bazentin Ridge article) Falkenhayn ordered the Fifth Army onto the defensive and
+      sent guns to the Somme. The German offensive at Verdun was over (Jankowski; the warfare article): the forts
+      had held. The map does not change at Verdun: the zones are those of the July stage, and nothing on the map is
+      a reconstruction but the zones the map design draws.
+    files:
+      - { file: .wikipedia/Battle_of_Verdun.wiki, read: "Fourth phase 1 July – 17 December: 9–15 July" }
+      - { file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt, read: "the forts had resisted; the summer shift to the Somme" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-warfare-1914-1918-1-1.txt, read: "4.1 Verdun" }
+      - { file: .wikipedia/Battle_of_Bazentin_Ridge.wiki, read: "Background: Strategic developments (the order of 12 July)" }
+    disputes:
+      - { claim: "050.3", how: "the order to the defensive is dated 'on 11 or 12 July', or the two accounts are given" }
+    sources:
+      - "Battle of Verdun, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Verdun"
+      - "Paul Jankowski, Verdun, The Historical Association: https://www.history.org.uk/files/download/17827/1469716279/Paul_Jankowski.pdf"
+      - "Warfare 1914-1918, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-1-1/"
+      - "Battle of Bazentin Ridge, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Bazentin_Ridge"
+    images:
+      - { name: fort-souville-1916, shows: "Fort Souville or its shelled superstructure, 1916 or soon after", "on": card fort-souville-1916 }
+      - { name: verdun-gas-masks-1916, shows: "French soldiers at Verdun in gas masks, 1916" }
+  the-ridge:
+    account: >-
+      The lead into the fight for the ridge; it stops before the attack of 14 July. The British are up to the
+      German second line, the Brown Position, on the ridge from Delville Wood west to Bazentin-le-Petit Wood, held
+      by Fritz von Below's German 2nd Army; on 13 July its IV Corps group held from Hardecourt to Pozières.
+      Rawlinson's Fourth Army, under Haig, plans a dawn attack: XIII Corps (9th Scottish and 3rd Divisions) and XV
+      Corps (7th and 21st Divisions) are to cross up to 1,200 yards of no man's land in the dark and form up close to
+      the German line, behind a five-minute bombardment, not the usual thirty, and a creeping barrage. Haig doubted
+      that the men could manage a night move and gave way on 12 July. The objectives are Bazentin-le-Petit,
+      Bazentin-le-Grand and Longueval beside Delville Wood, with High Wood on the ridge beyond, which the 2nd Indian
+      Cavalry Division is to take. To the north Gough's Reserve Army holds the line from the Albert–Bapaume road
+      towards Thiepval and is given Pozières. The phase pages tell the rest. The creeping barrage is explained on the
+      first phase page, where it fires; this page may name it. The map shows the armies' ground of mid-July only.
+    files:
+      - { file: .wikipedia/Battle_of_Bazentin_Ridge.wiki, read: "Prelude: German preparations, British plan, Night assembly" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-somme-battles-of.txt, read: "The 1916 Battle of the Somme" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-western-front.txt, read: "5 The Somme" }
+      - { file: .wikipedia/Battle_of_Pozières.wiki, read: "Prelude" }
+    sources:
+      - "Battle of Bazentin Ridge, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Bazentin_Ridge"
+      - "William Philpott, Somme, Battles of, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/somme-battles-of/"
+      - "Jonathan Krause, Western Front, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/western-front/"
+      - "Battle of Pozières, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Pozi%C3%A8res"
+    images:
+      - { name: henry-rawlinson-portrait, shows: "General Sir Henry Rawlinson, a wartime photograph" }
+      - { name: hubert-gough-portrait, shows: "General Sir Hubert Gough, a wartime photograph" }
+  the-september-offensive:
+    account: >-
+      The state at the end of August and the lead into the September offensive; it stops before 15 September.
+      Romania declared war at the end of August, and Falkenhayn fell on 29 August; Field Marshal Hindenburg took his
+      place as Chief of the General Staff, with Ludendorff as First Quartermaster-General. They ended the attacks at
+      Verdun and sent troops from there to Romania and the Somme. At Verdun a German attack of 1 August had gained
+      800–900 metres towards Fort Souville; the French retook Fleury on 18 August and by September much of the
+      summer's ground. In September the new command began to plan a shorter line far behind the front: the western
+      chiefs of staff met them at Cambrai on 8 September, and Crown Prince Rupprecht, field marshal since August and
+      head of the northern group of armies, was ordered to prepare it. It is named here once as the Siegfried Line,
+      which the Allies called the Hindenburg Line, and the story keeps the second. On the Somme Foch, coordinating
+      for Joffre, planned blows by four armies in turn. On 3 September the British took Guillemont (20th Division
+      with a brigade of the 16th Irish), and the 7th Division got into Ginchy and was thrown out; on 9 September the
+      16th (Irish) Division took Ginchy. Micheler's Tenth Army attacked south of the river on 4 September and took
+      Chilly and Soyécourt before it stopped on the 7th. On 12 September Fayolle's Sixth Army broke through the
+      German third line at Bouchavesnes. The French Sixth and the British Fourth and Reserve Armies now face the
+      German 1st Army for a new blow, with the first tanks; the phase pages tell it, its losses and its end.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-somme-battles-of.txt, read: "The 1916 Battle of the Somme" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-oberste-heeresleitung-ohl.txt, read: "Operations and Politics" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-operation-alberich.txt, read: "Planning and Construction: The Great Reconfiguration" }
+      - { file: .wikipedia/Battle_of_Flers–Courcelette.wiki, read: "Prelude: Early-September attacks (Tenth Army, Sixth Army)" }
+    passages: ["Battle_of_Verdun.wiki, 1 August – 17 September", "Hindenburg_Line.wiki, Battle of the Somme, 1916",
+      "Battle_of_Guillemont.wiki, September, Capture of Guillemont", "Battle_of_the_Somme.wiki, Battle of Ginchy"]
+    disputes:
+      - { claim: "050.32", how: "Romania is said to declare war 'at the end of August'; no day for its entry" }
+      - { claim: "050.37", how: "if the start of the work is told, it is 'in late September or October'" }
+    sources:
+      - "William Philpott, Somme, Battles of, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/somme-battles-of/"
+      - "Markus Pöhlmann, Oberste Heeresleitung (OHL), 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/oberste-heeresleitung-ohl/"
+      - "Dennis Showalter, Operation Alberich, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/operation-alberich/"
+      - "Holger Afflerbach, Falkenhayn, Erich von, 1914-1918-online: https://encyclopedia.1914-1918-online.net/article/falkenhayn-erich-von/"
+      - "Battle of Flers–Courcelette, Wikipedia: https://en.wikipedia.org/wiki/Battle_of_Flers%E2%80%93Courcelette"
+      - "Hindenburg Line, Wikipedia: https://en.wikipedia.org/wiki/Hindenburg_Line"
+    images:
+      - { name: hindenburg-and-ludendorff-1916, shows: "Hindenburg and Ludendorff together, 1916 or 1917" }
+      - { name: falkenhayn-portrait-1916, shows: "Erich von Falkenhayn in uniform, a wartime photograph" }

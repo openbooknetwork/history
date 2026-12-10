@@ -1,0 +1,61 @@
+# The map of section 020. Phase pages carry no zones here: the battle plan draws them.
+verdun-the-right-bank:
+  bbox: [5.15, 49.08, 5.75, 49.33]
+  zones: [france-1915, germany-1915]
+  markers:
+    meuse: { name: Meuse, basis: sourced }
+    verdun-1916: { name: Verdun, basis: sourced, rank: 2 }
+    fort-douaumont-1916: { name: Fort Douaumont, basis: sourced, rank: 1 }
+    fort-vaux: { name: Fort Vaux, basis: sourced }
+    brabant:
+      name: Brabant
+      what: "West end of the French lines, February 1916"
+      basis: sourced
+      why: "Jankowski puts the French first and second lines on an arc about 10 km out between Brabant and Ornes."
+    ornes-1916: { name: Ornes, basis: sourced }
+  unmarked:
+    Woëvre: "XV Corps stood on the plain east of the heights; the text names it in passing."
+    Bois des Caures: "The first phase page draws it; the lead page stops before the fighting."
+    Samogneux: "A place of the phase pages, not of the lead page's account."
+    Bois de l'Herbebois: "A place of the phase pages, not of the lead page's account."
+petain-takes-command:
+  bbox: [5.15, 48.98, 5.65, 49.27]
+  zones: [france-1916-03, germany-1916-03]
+  markers:
+    verdun-1916: { name: Verdun, basis: sourced, rank: 2 }
+    souilly: { name: Souilly, basis: sourced }
+    fort-souville:
+      name: Fort Souville
+      what: "Pétain's line of resistance begins here, Feb 1916"
+      basis: sourced
+      why: "Battle_of_Verdun.wiki: a line of resistance on the east bank from Souville to Thiaumont, round Douaumont to Fort Vaux."
+    fort-vaux: { name: Fort Vaux, basis: sourced }
+    fort-douaumont-1916: { name: Fort Douaumont, basis: sourced, rank: 1 }
+  unmarked:
+    Chantilly: "Briand went to Joffre's headquarters there; it lies far off the frame."
+    Bras: "Named once in Castelnau's order; the line is drawn by the zones."
+    Eix: "Named once in Castelnau's order; the line is drawn by the zones."
+    Thiaumont: "A point of Pétain's line, named in passing."
+    Moulainville: "A point of Pétain's line, named in passing."
+the-sacred-way:
+  bbox: [4.95, 48.72, 5.7, 49.3]
+  zones: [france-1916-03, germany-1916-03]
+  routes:
+    - id: voie-sacree-1916
+      family: france
+      stations: [Bar-le-Duc, Souilly, Verdun]
+      passage: "Voie_Sacrée.wiki, lead, 'Use during WWI' and 'Present day'"
+      basis: sourced
+      why: "The lead has the road connect Bar-le-Duc to Verdun, 'Use during WWI' gives its 72 km, and 'Present day' puts Souilly on it and gives its number today, RD1916."
+  markers:
+    bar-le-duc-1916: { name: Bar-le-Duc, basis: sourced }
+    souilly: { name: Souilly, basis: sourced }
+    verdun-1916: { name: Verdun, basis: sourced, rank: 2 }
+    meuse: { name: Meuse, basis: sourced }
+    douaumont-29-february:
+      name: Douaumont
+      what: "Snow and the French 33rd stop the Germans, 29 Feb 1916"
+      basis: sourced
+      why: "Battle_of_Verdun.wiki: on 29 February the advance was contained at Douaumont. The marker stands on the village."
+  unmarked:
+    Left-bank guns: "No source places the French batteries west of the Meuse; the text says they fired from the left bank."

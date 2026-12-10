@@ -1,0 +1,23 @@
+lnglat: [2.7478, 50.0589]
+name: "The Somme: the September offensive"
+date: "3–27 September 1916"
+result: "Allied gains: Flers, Courcelette, Morval, Combles and Thiepval taken, no breakthrough"
+source: https://en.wikipedia.org/wiki/Battle_of_Flers%E2%80%93Courcelette
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Ferdinand Foch", "Émile Fayolle", "Alfred Micheler"]
+  - name: "British Empire"
+    color: britain
+    commanders: ["Douglas Haig", "Henry Rawlinson", "Hubert Gough"]
+    strength: "Fourth and Reserve Armies, with 49 tanks (Kennedy)"
+  - name: "German Empire"
+    color: germany
+    commanders: ["Crown Prince Rupprecht of Bavaria", "Fritz von Below", "Max von Gallwitz"]
+    strength: "1st Army"
+    casualties: "about 130,000 in September (Wikipedia, Flers–Courcelette) or about 135,000 for the 1st and 2nd Armies (Wikipedia, Morval)"

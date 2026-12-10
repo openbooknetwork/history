@@ -3,19 +3,23 @@
   date: "December 1916"
   when: 1916-12-01
   tells: >-
-    Lloyd George becomes prime minister in the place of Asquith; Nivelle takes Joffre's command, and Joffre is made
-    a marshal with no army; Foch is sent away; on 12 December Germany and its allies offer to talk peace, and name
-    no terms.
+    Asquith resigns and Lloyd George becomes prime minister with the Conservatives and Labour behind him; Nivelle,
+    who made his name at Verdun, takes Joffre's command, and Joffre is moved to a post with no real power and made
+    a marshal; Foch is sent away after the Somme; on 12 December Germany and its allies offer to talk peace, and
+    name no terms.
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6"]
   markers: [london, paris, berlin]
   battles: []
 - id: verdun-15-december
   title: "Verdun, 15 December"
-  date: "15 – 18 December 1916"
+  date: "15 – 17 December 1916"
   when: 1916-12-15
   tells: >-
     After six days of shelling, four French divisions under Mangin go forward behind a double creeping barrage,
-    take back Vacherauville, Louvemont, Hardaumont and Bezonvaux, which were lost in February, and take more than
-    11,000 prisoners.
+    take back Vacherauville and Louvemont, lost in February, with Hardaumont and the Côte du Poivre, hold a new
+    line from Bezonvaux to the Côte du Poivre by the night of 16 December, and take more than 11,000 prisoners;
+    the Germans sack the commander of their Fifth Army.
+  rests_on: ["070.7", "070.8", "070.9", "070.10", "070.11", "070.12"]
   markers: [vacherauville, louvemont, cote-du-poivre, hardaumont, bezonvaux]
   battles:
     - { id: verdun-december-1916, phases: false }
@@ -25,18 +29,20 @@
   when: 1916-12-19
   tells: >-
     At Verdun the lines of the right bank are close to those of February; on the Somme the Allies have gone
-    forward about six miles; the dead, wounded and missing of each army are given as "about" and as a range, with
-    what each figure counts and why they differ; the armies have learned the creeping barrage, the tank and the
-    German defence in depth.
-  markers: []
+    forward about six or seven miles; the dead, wounded and missing of each army are given as "about" and as a
+    range, with what each figure counts and why they differ; the armies have learned the creeping barrage, the
+    tank and the German defence in depth.
+  rests_on: ["070.13", "070.14", "070.15", "070.16", "070.17", "070.18", "070.20"]
+  markers: [verdun-at-years-end, somme-at-years-end]
   battles: []
 - id: the-turnip-winter
   title: "The Turnip Winter"
   date: "January 1917"
   when: 1917-01
   tells: >-
-    Germany goes hungry in the turnip winter; behind the front the new line from Arras to Saint-Quentin and
-    Soissons is being built; and the command decides for unrestricted submarine war, to begin on 1 February,
-    though it knows the war may bring in the United States.
-  markers: [arras, cambrai, saint-quentin, laon, soissons]
+    Germany goes hungry in the turnip winter; behind the front the new line from Arras by Saint-Quentin and Laon
+    to the Aisne near Soissons, begun in the autumn, is being built; and the command decides for unrestricted
+    submarine war, to begin on 1 February, though it knows the war may bring in the United States.
+  rests_on: ["070.21", "070.22", "070.23", "070.24", "070.25", "070.26", "070.27"]
+  markers: [arras, saint-quentin, laon, soissons, hindenburg-line-building]
   battles: []

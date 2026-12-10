@@ -1,0 +1,84 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. Phase pages carry no entry: the battle
+# plan draws them.
+the-plan-for-the-somme:
+  bbox: [2.35, 49.78, 3.15, 50.2]
+  zones: [france-1916-06, germany-1916-06]
+  routes: []
+  markers:
+    albert:
+      name: Albert
+      what: "the town behind the British front, on the road to Bapaume; about 50.00 N 2.65 E"
+      basis: sourced
+      why: "040.23 and 040.26 name the Albert–Bapaume road as the line between the British north and south."
+    bapaume:
+      name: Bapaume
+      what: "the town behind the German lines, an aim of the first phase; about 50.10 N 2.85 E"
+      basis: sourced
+      why: "040.8: Philpott gives Bapaume as an objective of the first phase of July 1916."
+    peronne:
+      name: Péronne
+      what: "the town on the Somme behind the German lines; about 49.93 N 2.93 E"
+      basis: sourced
+      why: "040.33 names Péronne across the river from the Flaucourt plateau."
+    the-somme-river:
+      name: Somme
+      what: "the river the two armies meet astride; label on the river between Bray and Péronne, about 49.94 N 2.75 E"
+      basis: sourced
+      why: "040.1 and 040.7: the attack is set astride the Somme, the French on both banks."
+    maricourt:
+      name: Maricourt
+      what: "where the British and French fronts meet, north of the river; about 49.98 N 2.79 E"
+      basis: sourced
+      why: "040.7 (Wikipedia alone) and 040.29 give Maricourt as the army boundary."
+    foucaucourt:
+      name: Foucaucourt-en-Santerre
+      what: "the southern end of the French attack front; about 49.87 N 2.78 E"
+      basis: sourced
+      why: "040.7 and 040.19: the front of attack runs south of the river to Foucaucourt."
+  unmarked:
+    Verdun: "named only as the battle that drew the French divisions away; it lies far off this frame"
+    Chantilly: "named only as where the plan was first set in December 1915; section 010 marks it"
+    Picardy: "a region, named once; the frame shows it"
+    Arras: "Falkenhayn's guess at where the British would attack; it is the next page's, and named there only"
+the-week-of-shelling:
+  bbox: [2.45, 49.84, 3.0, 50.2]
+  zones: [france-1916-06, germany-1916-06]
+  routes: []
+  markers:
+    gommecourt:
+      name: Gommecourt
+      what: "the German salient at the north end of the front of attack; about 50.14 N 2.65 E"
+      basis: sourced
+      why: "040.19 and 040.27: the Guard Corps opposite Gommecourt, the Third Army's diversion there."
+    beaumont-hamel:
+      name: Beaumont-Hamel
+      what: "a German-held village in the line north of the Ancre; about 50.08 N 2.65 E"
+      basis: sourced
+      why: "040.24 names Beaumont-Hamel in VIII Corps' front."
+    thiepval:
+      name: Thiepval
+      what: "the German-held village on the ridge above the Ancre; about 50.05 N 2.69 E"
+      basis: sourced
+      why: "040.25 names Thiepval in X Corps' front."
+    la-boisselle:
+      name: La Boisselle
+      what: "the German-held village on the Albert–Bapaume road; about 50.02 N 2.69 E"
+      basis: sourced
+      why: "040.26 names La Boisselle in III Corps' front."
+    fricourt:
+      name: Fricourt
+      what: "the German-held village at the bend of the line; about 49.99 N 2.71 E"
+      basis: sourced
+      why: "040.29 names Fricourt in XV Corps' front."
+    montauban:
+      name: Montauban
+      what: "the German-held village before the British right, by the French; about 49.99 N 2.78 E"
+      basis: sourced
+      why: "040.29 names Montauban in XIII Corps' front."
+  unmarked:
+    Albert: "the British town behind the line, which the page before marks; named here for the road only"
+    Somme: "the river shows on the base map and the page before marks it"
+    Ancre: "a river on the base map; named only to place the German corps"
+    Serre: "a village of the first phase; the page has no icon left under its limit of seven"
+    Arras: "only where Falkenhayn expected the British; off the frame"
+    Verdun: "named only for what hangs on the attack; far off the frame"

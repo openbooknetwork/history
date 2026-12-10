@@ -1,0 +1,148 @@
+id: verdun-the-right-bank-1916
+name: "Verdun: the Right Bank"
+date: "21–26 February 1916"
+sources:
+  - file: .wikipedia/Battle_of_Verdun.wiki
+    gives: >-
+      The German corps and their attack areas A to D, the French corps and their sectors, the guns of both sides,
+      the bombardment of 21 February and the attack at 4 p.m., the Bois des Caures, Haumont, the Herbebois and
+      Wavrille, Samogneux, the second line on 24 February, Beaumont, the Bois des Fosses and Caurières and the
+      Hassoule ravine, Brandenburg Regiment 24 on Côte 347 and at the fort on 25 February, Castelnau's order, and
+      the losses to 26 February
+    claims: ["020.2", "020.5", "020.7", "020.8", "020.9", "020.10", "020.11", "020.14", "020.15", "020.16",
+      "020.17", "020.18", "020.20", "020.21", "020.22", "020.24", "020.25"]
+  - file: .references/history.org.uk-files-download-17827-1469716279-Paul-Jankowski.txt
+    gives: >-
+      The left bank not attacked, the guns, the hour of the bombardment, the small groups of infantry, Driant's
+      death in the Bois des Caures, the first and second lines overrun on the arc from Brabant to Ornes by the
+      24th, the fall of Douaumont on the 25th and why it fell, and the losses
+    claims: ["010.41", "020.2", "020.8", "020.9", "020.10", "020.11", "020.12", "020.14", "020.17", "020.19",
+      "020.21", "020.23", "020.24"]
+  - file: .wikipedia/Fort_Douaumont.wiki
+    gives: "The fort on the two rings, and its crew of 56 and a few gunners"
+    claims: ["020.3", "020.22"]
+  - file: .wikipedia/Émile_Driant.wiki
+    gives: "Driant's two battalions of chasseurs, 1,200 men, holding until the afternoon of 22 February"
+    claims: ["020.13", "020.14", "020.15"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-warfare-1914-1918-1-1.txt
+    gives: "The French front line overwhelmed by the opening blow, and Douaumont taken by surprise within a week"
+    claims: ["020.12", "020.19"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-wilhelm-crown-prince-of-germany.txt
+    gives: "The Crown Prince as pro forma commander of the 5th Army, Knobelsdorf carrying the real responsibility"
+    claims: ["020.6"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-joffre-joseph-jacques-cesaire.txt
+    gives: "The forts emptied in 1915, and the fort taken by a handful of Brandenburg soldiers"
+    claims: ["020.4", "020.21"]
+ground:
+  field: >-
+    The heights on the right (east) bank of the Meuse north of Verdun, wooded and cut by ravines (020.2, 020.18).
+    The Meuse runs north-west past Verdun and bounds the field on the west: the attack falls on the right bank
+    alone, and the French guns on the left bank, not attacked, fire across it (020.2). The French first and second
+    lines run in an arc about 10 km out from the town, from Brabant on the Meuse to Ornes in the east (010.41,
+    020.17); the Bois des Caures stands in that arc by Flabas (010.30, 020.14), Haumont and Samogneux toward the
+    river, the Bois de l'Herbebois and the Bois de Wavrille toward Ornes (020.16). Behind them lie Beaumont, the
+    Bois des Fosses and the Bois des Caurières, and the Hassoule ravine that leads up to Fort Douaumont (020.18),
+    Côte 347 and Douaumont village before the fort (020.20). The forts ring the town on two rings, Douaumont the
+    largest and highest (020.3); east of the heights is the Woëvre plain (010.47). The water is the Meuse, drawn
+    from battles/verdun-the-right-bank-1916-ground.geojson (Natural Earth, "Maas", box 5.25,49.15,5.65,49.38);
+    no other river or lake was found there.
+  facing: >-
+    The Germans face south toward Verdun from the north, and from the east on the Woëvre (010.47, 020.1); the
+    French face north and north-east from the arc Brabant–Ornes (020.7, 010.41).
+  front: >-
+    The bombardment falls along about 30 km (Wikipedia, 020.10); the infantry attack is on the arc of about 10 km
+    radius from Brabant to Ornes (010.41, 020.17); by 26 February the gain is about 3 km deep on a front of
+    10 km (020.24).
+  basis: sourced
+sides:                         # each side from its west flank on the Meuse to its east flank
+  - name: German Fifth Army
+    family: germany
+    units:
+      - { id: vii-reserve-corps, type: infantry, strength: "unknown: reinforced by 2,400 experienced troops and 2,000 recruits", claim: "010.47" }
+      - { id: xviii-corps, type: infantry, strength: "unknown: reinforced by 2,400 experienced troops and 2,000 recruits", claim: "010.47" }
+      - { id: iii-corps, type: infantry, strength: "unknown: reinforced by 2,400 experienced troops and 2,000 recruits", claim: "010.47" }
+      - { id: infantry-regiment-24, type: infantry, strength: "unknown: its II and III Battalions", claim: "020.20" }
+      - { id: xv-corps, type: infantry, strength: "unknown: two divisions", claim: "010.47" }
+      - { id: v-corps, type: infantry, strength: unknown, claim: "020.5" }
+      - { id: german-artillery, type: artillery, commander: Konstantin Schmidt von Knobelsdorf, strength: "about 1,200 guns, two thirds heavy and super-heavy (Wikipedia, Jankowski)", claim: "020.8" }
+  - name: France
+    family: france
+    units:
+      - { id: vii-corps, type: infantry, strength: unknown, claim: "020.7" }
+      - { id: french-guns-left-bank, type: artillery, strength: "unknown: of 388 field and 244 heavy guns at Verdun (Wikipedia)", claim: "020.2" }
+      - { id: xxx-corps, type: infantry, commander: Paul Chrétien, strength: unknown, claim: "020.7" }
+      - { id: driant-chasseurs, type: light, commander: Émile Driant, strength: "about 1,200 (the Driant article)", claim: "020.15" }
+      - { id: douaumont-crew, type: garrison, commander: Chenot, strength: "68 technicians (the Verdun article) or 56 men and a few gunners (the fort's article)", claim: "020.22" }
+      - { id: ii-corps, type: infantry, strength: unknown, claim: "020.7" }
+      - { id: xx-corps, type: infantry, commander: Maurice Balfourier, strength: "two divisions", claim: "020.17" }
+      - { id: i-corps, type: infantry, strength: "two divisions", claim: "020.7" }
+phases:
+  - page: verdun-the-bombardment
+    title: "The bombardment"
+    opens: >-
+      21 February, morning. On the heights north of Verdun the VII Reserve, XVIII and III Corps stand in areas A,
+      B and C, from the Meuse eastward, and the XV Corps in area D on the Woëvre plain (010.47); the V Corps stands
+      behind the front (020.5); the guns ring the salient (020.8). Opposite, the XXX Corps holds the salient
+      north and north-east of Verdun in its first and second lines on the arc from Brabant to Ornes (020.7,
+      010.41), with Driant's chasseurs in the Bois des Caures by Flabas (010.30); the II Corps holds the eastern
+      face of the heights, and the VII Corps the north face of the left bank (020.7). The I and XX Corps are in
+      reserve far behind (020.7). Fort Douaumont holds only its small crew (020.4, 020.22).
+    moves:
+      - { unit: german-artillery, does: "fires from the morning for about ten hours on the French positions north and north-east of Verdun and on the town", basis: sourced, claim: "020.9" }
+      - { unit: xviii-corps, does: "goes forward at 4 p.m. with the III and VII Reserve Corps, in small groups probing for weak points", basis: sourced, claim: "020.11" }
+      - { unit: xxx-corps, does: "has its front line overwhelmed", basis: sourced, claim: "020.12" }
+      - { unit: driant-chasseurs, does: "hold the Bois des Caures until the afternoon of 22 February, then fall back toward Samogneux, Beaumont and Ornes; Driant is killed and about 118 get away", basis: sourced, claim: "020.14" }
+      - { unit: xviii-corps, does: "takes the Bois des Caures by 22 February", basis: reconstruction, why: "020.14 gives the wood taken without naming the corps; area B is the middle of the three areas (010.47), and the wood the middle of the arc Brabant–Ornes" }
+      - { unit: vii-reserve-corps, does: "takes Haumont on 22 February", basis: reconstruction, why: "020.16 gives Haumont taken without naming the corps; Haumont lies toward the Meuse, in area A, the western one (010.47)" }
+      - { unit: iii-corps, does: "is held off at the Bois de l'Herbebois", basis: reconstruction, why: "020.16 gives the attack repulsed without naming the corps; the Herbebois lies toward Ornes, in area C (010.47). The Verdun article, in a passage no claim quotes, has the III Corps' 6th Division ordered to take it" }
+    decides: >-
+      The French front line is overrun (020.12) and the Bois des Caures and Haumont are lost (020.14, 020.16);
+      the French still hold the Herbebois and Samogneux (020.16).
+  - page: verdun-the-second-line
+    title: "The second line"
+    opens: >-
+      23 February. The Germans are through the Bois des Caures and hold Haumont (020.14, 020.16); the XXX Corps
+      holds the Bois de l'Herbebois, Samogneux and its second line (020.16, 020.17); the XX Corps is on its way
+      (020.17).
+    moves:
+      - { unit: xxx-corps, does: "counter-attacks at the Bois des Caures on 23 February and is beaten", basis: sourced, claim: "020.16" }
+      - { unit: iii-corps, does: "outflanks the French in the Bois de l'Herbebois from the Bois de Wavrille", basis: reconstruction, why: "020.16 gives the move without naming the corps; both woods lie toward Ornes, in area C (010.47). The Verdun article, in a passage no claim quotes, has the III Corps' 5th Division attack Wavrille" }
+      - { unit: xxx-corps, does: "is forced out of its second line on 24 February, back from the arc Brabant–Ornes toward the forts", basis: sourced, claim: "020.17" }
+      - { unit: xx-corps, does: "arrives at the last minute on 24 February and is rushed forward", basis: sourced, claim: "020.17" }
+      - { unit: xviii-corps, does: "takes Beaumont by the evening of 24 February", basis: reconstruction, why: "020.18 gives Beaumont taken without naming the corps; it lies south of the Bois des Caures, ahead of area B (010.47)" }
+      - { unit: iii-corps, does: "takes the Bois des Fosses and the Bois des Caurières and moves up the Hassoule ravine toward Fort Douaumont", basis: reconstruction, why: "020.18 gives the move without naming the corps; the woods and the ravine lie east of Beaumont, ahead of area C (010.47)" }
+    decides: >-
+      By the 24th the Germans have overrun almost all of the French first and second lines (020.17), and they stand
+      in the ravine that leads to Fort Douaumont (020.18).
+  - page: verdun-fort-douaumont
+    title: "Fort Douaumont"
+    opens: >-
+      25 February. The Germans hold Beaumont and the woods behind it and stand in the Hassoule ravine (020.18); the
+      French hold the woods and Côte 347 before Douaumont village (020.20), the XX Corps among them on the right
+      bank (020.17, 020.30); the fort holds only its crew under Chenot (020.21, 020.22).
+    moves:
+      - { unit: xxx-corps, does: "is ordered by Herr, on Castelnau's order, to hold the line from Bras to Douaumont, Vaux and Eix", basis: sourced, claim: "020.25" }
+      - { unit: infantry-regiment-24, does: "attacks at 3 p.m. with its II and III Battalions side by side, takes the woods and Côte 347 in under twenty minutes and pursues toward Douaumont village", basis: sourced, claim: "020.20" }
+      - { unit: xxx-corps, does: "its men on Côte 347 fall back to Douaumont village", basis: reconstruction, why: "020.20 gives the French on Côte 347 falling back without naming their unit; 020.25 puts the XXX Corps on the line through Douaumont that day" }
+      - { unit: german-artillery, does: "drops shells short among its own infantry, driving parties forward toward the fort", basis: sourced, claim: "020.20" }
+      - { unit: infantry-regiment-24, does: "two parties make for the fort, cut through the wire in twilight and snow, climb into the empty ditch and get inside", basis: sourced, claim: "020.21" }
+      - { unit: douaumont-crew, does: "is taken prisoner with Chenot without a fight", basis: sourced, claim: "020.19" }
+    decides: >-
+      Fort Douaumont falls, because the orders to man it went astray (020.23). By 26 February the Germans have gone
+      forward about 3 km on a front of 10 km, and each side has lost about 25,000 men (020.24).
+card:
+  site: the right bank of the Meuse north of Verdun
+  sides:
+    - name: German Fifth Army
+      family: germany
+      commanders: [Crown Prince Wilhelm, Konstantin Schmidt von Knobelsdorf]
+      strength: "Wikipedia: 1,201 guns, two thirds heavy and super-heavy; Jankowski: some 1,200 guns"
+      casualties: "To 26 February: about 25,000 (Wikipedia; Jankowski, dead, wounded or missing)"
+    - name: France
+      family: france
+      commanders: [Frédéric-Georges Herr, Paul Chrétien, Maurice Balfourier]
+      strength: "Wikipedia: 388 field guns and 244 heavy guns"
+      casualties: "To 26 February: about 24,000 (Wikipedia); as many as the Germans' (Jankowski)"
+  outcome: >-
+    German gain: the French first and second lines and Fort Douaumont taken, about 3 km on 10 km; the French
+    line held by early March

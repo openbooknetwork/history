@@ -1,0 +1,152 @@
+id: somme-ridge-1916
+name: "The Somme: the Ridge"
+date: "14 July – September 1916"
+sources:
+  - file: .wikipedia/Battle_of_Bazentin_Ridge.wiki
+    gives: "the plan, the start line of each division on 14 July, the German defenders, the day's course, High Wood on 15 July"
+    claims: ["050.7", "050.9", "050.11", "050.12", "050.13", "050.14", "050.15", "050.16", "050.17", "050.18", "050.22"]
+  - file: .wikipedia/Battle_of_Delville_Wood.wiki
+    gives: "the South African brigade in Delville Wood, the German counter-attacks, the end of the fight for the wood"
+    claims: ["050.19", "050.20", "050.21", "050.23", "050.24", "050.31"]
+  - file: .wikipedia/Battle_of_Pozières.wiki
+    gives: "the attack on Pozières, the units on both sides there, the O.G. Lines, the push towards Mouquet Farm"
+    claims: ["050.10", "050.26", "050.27", "050.28", "050.29", "050.30"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-somme-battles-of.txt
+    gives: "Philpott: the night attack on the second position, the attritional phase, the Reserve Army's fight for the Pozières heights"
+    claims: ["050.7", "050.8", "050.10", "050.23", "050.29", "050.31"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-warfare-1914-1918-1-1.txt
+    gives: "the late cavalry and High Wood"
+    claims: ["050.17"]
+  - file: .wikipedia/Battle_of_the_Somme.wiki
+    gives: "the hurricane bombardment, the objectives, the South African brigade's days in the wood, Pozières"
+    claims: ["050.12", "050.13", "050.19", "050.26"]
+ground:
+  field: >-
+    The Bazentin Ridge, the southern edge of the plateau of the Thiepval Ridge (050.7), with the German second
+    position on it from Delville Wood beside Longueval west to Bazentin-le-Petit Wood (050.7), High Wood on the
+    crest beyond with the Switch Line through it (050.13, 050.17), and Pozières further west on the same ridge,
+    astride the Albert–Bapaume road (050.26). No river, stream or lake runs through the field, so no ground file
+    was made: the Somme and the Ancre lie outside it.
+  facing: >-
+    The British face north, up the slope to the ridge, from the line Trônes Wood – Bernafay Wood – Marlboro' Wood –
+    Mametz Wood (050.14); the Germans face south from the second position. At Pozières the Australians attack north
+    over the road and the Germans hold the village and the O.G. Lines east of it (050.26, 050.27).
+  front: >-
+    About 5 km on 14 July, fixed by Delville Wood and Bazentin-le-Petit Wood, the two ends of the line taken (050.7).
+    From Hardecourt to Pozières for the German IV Corps group (050.15).
+  basis: sourced
+sides:
+  # British from the right (east) flank to the left (west)
+  - name: British Empire
+    family: britain
+    units:
+      - { id: 18th-division, type: infantry, commander: Ivor Maxse, strength: unknown, claim: "050.14" }
+      - { id: 9th-division, type: infantry, commander: William Furse, strength: unknown, claim: "050.14" }
+      - { id: south-african-brigade, type: infantry, strength: unknown, claim: "050.19" }
+      - { id: 3rd-division, type: infantry, commander: Aylmer Haldane, strength: unknown, claim: "050.14" }
+      - { id: gb-7th-division, type: infantry, commander: Herbert Watts, strength: unknown, claim: "050.14" }
+      - { id: 21st-division, type: infantry, commander: David Campbell, strength: unknown, claim: "050.14" }
+      - { id: 1st-division, type: infantry, strength: unknown, claim: "050.14" }
+      - { id: 2nd-indian-cavalry-division, type: cavalry, commander: Henry Macandrew, strength: unknown, claim: "050.13" }
+      - { id: 43rd-brigade, type: infantry, strength: unknown, claim: "050.24" }
+      - { id: 55th-division, type: infantry, strength: unknown, claim: "050.24" }
+      - { id: 1st-australian-division, type: infantry, strength: unknown, claim: "050.26" }
+      - { id: 2nd-australian-division, type: infantry, strength: unknown, claim: "050.28" }
+      - { id: 48th-division, type: infantry, strength: unknown, claim: "050.27" }
+      - { id: canadian-corps, type: infantry, strength: unknown, claim: "050.29" }
+  # Germans from their left (east) flank to their right (west)
+  - name: German Empire
+    family: germany
+    units:
+      - { id: 24th-reserve-division, type: infantry, strength: unknown, claim: "050.20" }
+      - { id: 10th-bavarian-division, type: infantry, strength: unknown, claim: "050.20" }
+      - { id: 12th-reserve-division, type: infantry, strength: unknown, claim: "050.20" }
+      - { id: de-8th-division, type: infantry, strength: unknown, claim: "050.20" }
+      - { id: 3rd-guard-division, type: infantry, strength: unknown, claim: "050.20" }
+      - { id: bir-16, type: infantry, strength: unknown, claim: "050.15" }
+      - { id: de-7th-division, type: infantry, strength: unknown, claim: "050.22" }
+      - { id: 117th-division, type: infantry, strength: unknown, claim: "050.27" }
+      - { id: ix-corps, type: infantry, strength: unknown, claim: "050.27" }
+phases:
+  - page: the-ridge-bazentin
+    title: "The Ridge: Bazentin"
+    opens: >-
+      Before dawn on 14 July. XIII Corps has crossed no man's land in the dark and formed up close to the German
+      line (050.11): the 9th (Scottish) Division on the right from the north-west corner of Bernafay Wood, facing
+      Longueval and Delville Wood, and the 3rd Division on its left up to Marlboro' Wood, facing Bazentin-le-Grand
+      (050.14). XV Corps holds from Marlboro' Wood to the north side of Mametz Wood: the 7th Division facing
+      Bazentin-le-Grand Wood and the 21st Division facing Bazentin-le-Petit Wood (050.14). The 18th (Eastern)
+      Division holds the east face of Trônes Wood as the right flank and the 1st Division the left flank (050.14).
+      The 2nd Indian Cavalry Division waits behind the line (reconstruction: 050.13 has it ready to exploit, and
+      050.17 has it come up late in the day; where it waited is not given). Facing them on the second position,
+      Bavarian Infantry Regiment 16 holds Longueval and Bazentin-le-Petit, in the IV Corps group of Sixt von Armin
+      that holds from Hardecourt to Pozières (050.15).
+    moves:
+      - { unit: 9th-division, does: "attacks north into Longueval behind the creeping barrage and holds only its south end by night", basis: sourced, claim: "050.16" }
+      - { unit: 3rd-division, does: "attacks north up the slope onto the second position towards Bazentin-le-Grand", basis: sourced, claim: "050.13" }
+      - { unit: gb-7th-division, does: "takes the second position and Bazentin-le-Petit and holds the village against counter-attacks", basis: sourced, claim: "050.16" }
+      - { unit: 21st-division, does: "takes the second position up to Bazentin-le-Petit Wood, the west end of the line taken", basis: sourced, claim: "050.7" }
+      - { unit: 18th-division, does: "holds the right flank at Trônes Wood", basis: sourced, claim: "050.14" }
+      - { unit: 1st-division, does: "holds the left flank", basis: sourced, claim: "050.14" }
+      - { unit: bir-16, does: "is driven off the second position and Bazentin-le-Petit, and holds on in the north of Longueval", basis: sourced, claim: "050.16" }
+      - { unit: 2nd-indian-cavalry-division, does: "comes up to High Wood late in the day and cannot take it all", basis: sourced, claim: "050.17" }
+      - { unit: gb-7th-division, does: "sends infantry up to High Wood with the cavalry; they dig in across the middle of the wood, short of the Switch Line", basis: sourced, claim: "050.17" }
+    decides: >-
+      The Fourth Army stands on the ridge from Delville Wood to Bazentin-le-Petit Wood with 1,442 prisoners
+      (050.7, 050.16), but the north of Longueval and the north end of High Wood stay German, and High Wood, open in
+      the morning, is lost by lateness (050.17).
+  - page: the-ridge-the-woods
+    title: "The Ridge: the Woods"
+    opens: >-
+      15 July. The British hold the south end of Longueval and the ridge west to Bazentin-le-Petit (050.16), with men
+      dug in across the middle of High Wood (050.17). The Germans hold the north of Longueval, Delville Wood and the
+      Switch Line through High Wood (050.16, 050.22). The 1st South African Brigade of the 9th (Scottish) Division
+      stands ready in Longueval (050.19).
+    moves:
+      - { unit: south-african-brigade, does: "enters Delville Wood on 15 July and takes it", basis: sourced, claim: "050.19" }
+      - { unit: 24th-reserve-division, does: "counter-attacks Delville Wood from the south-east from 15 July", basis: sourced, claim: "050.20" }
+      - { unit: 10th-bavarian-division, does: "counter-attacks Delville Wood from 15 July", basis: sourced, claim: "050.20" }
+      - { unit: 12th-reserve-division, does: "counter-attacks Delville Wood from 15 July", basis: sourced, claim: "050.20" }
+      - { unit: 3rd-guard-division, does: "attacks the wood in the night of 17/18 July", basis: sourced, claim: "050.20" }
+      - { unit: de-8th-division, does: "makes the main attack of 18 July from the north and north-east, with part of the 5th Division", basis: sourced, claim: "050.20" }
+      - { unit: south-african-brigade, does: "holds the wood until it is relieved on 20 July; the last of it marches out", basis: sourced, claim: "050.19" }
+      - { unit: gb-7th-division, does: "attacks High Wood on 15 July with its 91st Brigade, is stopped by the Switch Line and withdraws that night", basis: sourced, claim: "050.22" }
+      - { unit: de-7th-division, does: "with a battalion of the 8th Division, follows up and takes High Wood back", basis: sourced, claim: "050.22" }
+      - { unit: 43rd-brigade, does: "at the end of August takes the last German foothold in Delville Wood", basis: sourced, claim: "050.24" }
+      - { unit: 55th-division, does: "digs in beyond the wood's north-east edge in the night of 5 September", basis: sourced, claim: "050.24" }
+    decides: >-
+      After seven weeks of small attacks and counter-attacks that wear down both sides (050.23), the British hold
+      Longueval and Delville Wood by early September (050.24, 050.31); High Wood stays German until 15 September
+      (050.25).
+  - page: the-ridge-pozieres
+    title: "The Ridge: Pozières"
+    opens: >-
+      The night of 22/23 July, on the Albert–Bapaume road west of the ground of 14 July. The 1st Australian Division of
+      I Anzac Corps, under Gough's Reserve Army, stands south of Pozières with its 1st and 3rd Brigades in front
+      (050.26; the passage of that claim in Battle_of_Pozières.wiki has it attack from the south). The 48th (South
+      Midland) Division of X Corps stands north of the road, facing the German trenches west of the village (050.27).
+      Elements of the German 117th Division hold the village (050.27).
+    moves:
+      - { unit: 1st-australian-division, does: "attacks north in the night of 22/23 July and takes Pozières up to the road", basis: sourced, claim: "050.26" }
+      - { unit: 48th-division, does: "attacks the German trenches west of the village, north of the road", basis: sourced, claim: "050.27" }
+      - { unit: 117th-division, does: "falls back from the village to its north edge and into the O.G. Lines to the east", basis: reconstruction, why: "the passage after the quote of 050.26 in Battle_of_Pozières.wiki; no claim gives it" }
+      - { unit: ix-corps, does: "relieves IV Corps opposite and holds the O.G. Lines east of the village", basis: sourced, claim: "050.27" }
+      - { unit: 2nd-australian-division, does: "fails against the O.G. Lines on 29 July and takes both lines on 4 August", basis: sourced, claim: "050.28" }
+      - { unit: ix-corps, does: "makes the last counter-attack on 7 August and is beaten off", basis: reconstruction, why: "050.28 gives the last German counter-attack of 7 August without its unit; 050.27 puts IX Corps opposite" }
+      - { unit: 2nd-australian-division, does: "the Australians push north along the ridge towards Mouquet Farm, behind Thiepval", basis: reconstruction, why: "050.29 gives the Reserve Army's push towards Mouquet Farm and the Australians in it, not which division" }
+      - { unit: canadian-corps, does: "relieves the Australians in September", basis: sourced, claim: "050.29" }
+    decides: >-
+      The Reserve Army holds Pozières and the O.G. Lines and stands on the heights east of Thiepval (050.28, 050.29),
+      at a cost to the three Australian divisions of about 23,000 men in six weeks (050.30).
+card:
+  site: "The ridge from Delville Wood and Longueval west to Pozières"
+  sides:
+    - name: British Empire
+      family: britain
+      commanders: [Henry Rawlinson, Hubert Gough]
+      casualties: "Bazentin Ridge article (Wikipedia): Fourth Army about 9,200, 14–17 July; Delville Wood article: South African brigade about 2,500; Pozières article: Australians about 23,000"
+    - name: German Empire
+      family: germany
+      commanders: [Fritz von Below, Friedrich Sixt von Armin]
+      casualties: "Bazentin Ridge article (Wikipedia): 1,442 taken prisoner on 14 July; Bavarian Infantry Regiment 16 about 2,300 on 14 July"
+  outcome: "British gain: the ridge from Delville Wood to Pozières taken; High Wood holds until 15 September"

@@ -1,0 +1,21 @@
+lnglat: [5.2475, 49.2275]
+name: "Battle of Verdun: the left bank and the forts"
+date: 6 March – 25 June 1916
+result: "German gains: Le Mort-Homme and Fort Vaux taken; the attack stopped before Fort Souville on 25 June"
+source: https://en.wikipedia.org/wiki/Battle_of_Verdun
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: France
+    color: france
+    commanders: [Philippe Pétain, Robert Nivelle, Charles Mangin]
+    casualties: "Holstein: 5,640 of the 12,000 men at Douaumont, 22–24 May, about 1,000 of them prisoners;
+      Schwencke and Holstein: 574 of the Fort Vaux garrison taken on 7 June"
+  - name: German Empire
+    color: germany
+    commanders: [Crown Prince Wilhelm, Konstantin Schmidt von Knobelsdorf, Heinrich von Gossler, Max von Gallwitz]
+    strength: "Michelin guide: five divisions on the left bank on 9 April"
+    casualties: "Michelin guide: about 20,000 for the Bois de Malancourt to 30 March; Schwencke: 2,742 round
+      Fort Vaux, 1–10 June"

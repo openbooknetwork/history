@@ -1,0 +1,20 @@
+lnglat: [5.44, 49.235]
+name: "Verdun: the attack of 15 December"
+date: "15 – 17 December 1916"
+result: "French victory: a new French line from Bezonvaux to the Côte du Poivre"
+source: https://en.wikipedia.org/wiki/Battle_of_Verdun
+default_language: en
+images: [verdun-december-1916-map]
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Charles Mangin", "Robert Nivelle", "Philippe Pétain"]
+    strength: "4 divisions in the attack and 4 in reserve, 740 heavy guns (Pétain)"
+  - name: "Germany"
+    color: germany
+    commanders: ["Ewald von Lochow", "Hans von Zwehl"]
+    strength: "5 divisions, about 21,000 men in the front divisions, 533 guns (Wynne)"
+    casualties: "13,500 of the 21,000, most taken prisoner (Wynne); 11,387 prisoners and 115 guns (Doughty)"

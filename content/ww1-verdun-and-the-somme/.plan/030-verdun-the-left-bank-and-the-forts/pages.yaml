@@ -4,11 +4,12 @@
   when: 1916-03-06
   tells: >-
     The French guns on the left bank of the Meuse, behind Côte de Marre and the Bois Bourrus, still fire into the
-    flank of the German advance on the right bank. Falkenhayn gives the Fifth Army two more divisions, and
-    Gossler's VI Reserve Corps, joined by the X Reserve Corps, is to take the line from Avocourt to Côte 304, Le
-    Mort-Homme and Cumières, from which those guns could be destroyed. The phase pages tell the four months that
-    follow, on both banks.
-  markers: [le-mort-homme, cote-304, bois-des-corbeaux, avocourt, malancourt, cumieres]
+    flank of the German advance on the right bank. On 29 February Knobelsdorf gets two more divisions from
+    Falkenhayn, and Gossler's VI Reserve Corps, joined by the X Reserve Corps, is to take the line from Avocourt to
+    Côte 304, Le Mort-Homme and Cumières, from which those guns could be destroyed. The phase pages tell the four
+    months that follow, on both banks.
+  markers: [le-mort-homme, cote-304, avocourt, cumieres, cote-de-marre, bois-bourrus-guns]
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.27", "030.46", "030.47", "030.48"]
   battles:
     - id: verdun-left-bank-1916
       phases: true
@@ -20,20 +21,21 @@
     On 6 March the Germans attack towards Le Mort-Homme and storm the Bois des Corbeaux, lose it to a French
     counter-attack and take it again at great cost. By 14 March they hold Côte 265 at the west end of Le
     Mort-Homme and parts of Côte 304, Cumières and Chattancourt, but the French keep Côte 295 at its east end and
-    their guns behind the hills still fire.
+    their guns behind the hills still fire. The Germans turn from broad attacks to narrow ones on single points.
   phase_of: verdun-left-bank-1916
   markers: []
   battles: []
 - id: verdun-avocourt-and-malancourt
   title: "Verdun: Avocourt and Malancourt"
-  date: "20 March – 20 April 1916"
+  date: "20 March – April 1916"
   when: 1916-03-20
   tells: >-
     On 20 March two German divisions take the Bois d'Avocourt and the Bois de Malancourt, and French guns stop
     them short of Côte 304. Gallwitz takes over the attack on the left bank; Malancourt, Haucourt and Béthincourt
-    fall by 8 April. On 9 April the Germans attack on both banks, and fail everywhere except on Le Mort-Homme.
-    Falkenhayn weighs stopping the offensive; the Fifth Army's corps commanders want to go on, and in late April
-    he sends them most of his reserve.
+    fall by 8 April, and on the right bank the French 5th Division throws back attacks near Vaux. On 9 April the
+    Germans attack again; the sources differ on whether they gain ground on Le Mort-Homme or fail everywhere.
+    Falkenhayn weighs stopping the offensive; the Fifth Army's corps commanders want to go on, and by the end of
+    April he has sent them most of his reserve.
   phase_of: verdun-left-bank-1916
   markers: []
   battles: []
@@ -43,21 +45,22 @@
   when: 1916-05
   tells: >-
     Pétain goes up to command the army group and Nivelle takes the Second Army. From 4 May the Germans take the
-    north slope of Côte 304 and drive the French off its crest, but cannot hold the ridge under French fire;
-    Cumières falls on 24 May. On 22 May Mangin's 5th Division attacks Fort Douaumont and gets into half of it,
-    but German reserves cut off the men inside, and about 1,000 are taken prisoner.
+    north slope of Côte 304; the sources differ on whether they then hold its crest or cannot stay on it under
+    French fire. Cumières and Côte 295, the east summit of Le Mort-Homme, fall on 24 May. On 22 May Mangin's 5th
+    Division attacks Fort Douaumont and gets into half of it, but German reserves cut off the men inside, and
+    about 1,000 are taken prisoner.
   phase_of: verdun-left-bank-1916
   markers: []
   battles: []
 - id: verdun-fort-vaux
   title: "Verdun: Fort Vaux"
-  date: "1–7 June 1916"
+  date: "1–9 June 1916"
   when: 1916-06-01
   tells: >-
     The Germans turn back to the right bank, towards Fleury ridge, the last French line. About 10,000 men attack
     Fort Vaux on 1 June and stand on its top on the 2nd. Major Raynal's garrison fights on underground, from
     barricades in the corridors, until the water is gone, and its 574 survivors give up on 7 June. French
-    counter-attacks on 8 and 9 June fail.
+    counter-attacks on 8 and 9 June fail, and the French man a last line at the edge of Verdun.
   phase_of: verdun-left-bank-1916
   markers: []
   battles: []
@@ -68,8 +71,9 @@
   tells: >-
     On 22 June German guns fire more than 116,000 gas shells at the French batteries and silence many of them.
     On the 23rd the Germans take the Ouvrage de Thiaumont and Froideterre and overrun Fleury, coming within about
-    5 km of the citadel of Verdun; Nivelle orders "They shall not pass". The French retake Chapelle Sainte-Fine,
-    the farthest point of the German advance, and on the 25th Knobelsdorf stops the attack.
+    5 km of the citadel of Verdun; Nivelle's order of the day tells his men not to let them pass, in words the
+    sources give differently. The French retake Chapelle Sainte-Fine, the farthest point of the German advance,
+    and on the 25th Knobelsdorf stops the attack.
   phase_of: verdun-left-bank-1916
   markers: []
   battles: []

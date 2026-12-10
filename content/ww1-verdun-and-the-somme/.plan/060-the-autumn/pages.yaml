@@ -3,9 +3,12 @@
   date: "October 1916"
   when: 1916-10-01
   tells: >-
-    Rain turns the Somme to mud; the British attack towards Le Transloy and the Butte de Warlencourt and on the
-    heights above the Ancre at Schwaben Redoubt and Regina Trench, gain little, and Haig cuts the plans down, while
-    behind the German front work begins on the Siegfried Line, which the Allies will call the Hindenburg Line.
+    Rain turns the Somme to mud; the British take Le Sars and attack towards Le Transloy and the Butte de
+    Warlencourt and on the heights above the Ancre at Schwaben Redoubt and Regina Trench, gain little, and on 17
+    October Haig cuts the plans down, while behind the German front work begins on the Siegfried Line, which the
+    Allies will call the Hindenburg Line.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11",
+    "060.12", "060.13", "060.14", "060.15", "060.16", "060.29"]
   markers: [le-transloy, le-sars, butte-de-warlencourt, schwaben-redoubt, regina-trench, bapaume-in-october,
     hindenburg-line]
   battles: []
@@ -14,8 +17,11 @@
   date: "20 October – 2 November 1916"
   when: 1916-10-20
   tells: >-
-    At Verdun, after six days of shelling, three French divisions under Mangin go forward on 24 October behind a
-    creeping barrage and retake Fort Douaumont; the Germans leave Fort Vaux on 2 November.
+    At Verdun, after six days of shelling, three French divisions go forward on 24 October behind a creeping
+    barrage, and Mangin's corps retakes Fort Douaumont; the Germans leave Fort Vaux on 2 November, and by 5 November the
+    French stand on the front line of 24 February.
+  rests_on: ["060.18", "060.19", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27",
+    "060.28", "060.29", "060.30"]
   markers: [fort-douaumont-retaken, fort-vaux-left, douaumont, thiaumont, verdun-in-october]
   battles:
     - { id: douaumont-vaux-1916, phases: false }
@@ -24,8 +30,10 @@
   date: "13 – 18 November 1916"
   when: 1916-11-13
   tells: >-
-    Gough's Reserve Army, now named the Fifth Army, attacks astride the Ancre and takes Beaumont-Hamel and
-    Beaucourt, but not Serre, and with the snow of 18 November the battle of the Somme ends.
+    Gough's Reserve Army, now named the Fifth Army, attacks astride the Ancre and takes St Pierre Divion,
+    Beaumont-Hamel and Beaucourt, but not Serre, and with the snow of 18 November the battle of the Somme ends.
+  rests_on: ["060.6", "060.9", "060.17", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36", "060.37",
+    "060.38", "060.39", "060.40", "060.41", "060.42", "060.43", "060.44"]
   markers: [beaumont-hamel-taken, beaucourt-sur-l-ancre, serre-in-november, st-pierre-divion, grandcourt, ancre]
   battles:
     - { id: ancre-1916, phases: false }

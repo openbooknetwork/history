@@ -17,3 +17,5 @@
   stands and no page is cut.
 - step pre-plan-check: done, 10 Dec 2026 — the editor's review passed, the page lists agreed in rulings.yaml.
 - session pre-plan-20261210T055109-8a845c0e: ended on 2026-12-10. 36 pages in 7 sections, the page lists agreed. Cost 5.25 usd.
+- away ruling: four `commander` texts of the battle plan verdun-left-bank-1916 named units, not people, so `name-battle-people` could not pass and the names agent may not write the plan — the overseer rewrote them from the plan's own words: Gossler for the Bavarian and reserve divisions, a comma for the colon after Gossler and Gallwitz, `unknown` for the German 5th Division. No fact was added.
+- session plan-20261210T055707-66419818: ended on 2026-12-10. 306 claims in 7 sections, the names, the map design, the section and battle plans, all reviewed. Cost 63.55 usd.

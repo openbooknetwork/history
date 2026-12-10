@@ -1,0 +1,20 @@
+lnglat: [5.41, 49.24]
+name: "Verdun: the Right Bank"
+date: "21–26 February 1916"
+result: "German gain: the French first and second lines and Fort Douaumont taken, about 3 km on 10 km; the French line held by early March"
+source: https://en.wikipedia.org/wiki/Battle_of_Verdun
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "German Fifth Army"
+    color: germany
+    commanders: ["Crown Prince Wilhelm", "Konstantin Schmidt von Knobelsdorf"]
+    strength: "Wikipedia: 1,201 guns, two thirds heavy and super-heavy; Jankowski: some 1,200 guns"
+    casualties: "To 26 February: about 25,000 (Wikipedia; Jankowski, dead, wounded or missing)"
+  - name: "France"
+    color: france
+    commanders: ["Frédéric-Georges Herr", "Paul Chrétien", "Maurice Balfourier"]
+    strength: "Wikipedia: 388 field guns and 244 heavy guns"
+    casualties: "To 26 February: about 24,000 (Wikipedia); as many as the Germans' (Jankowski)"

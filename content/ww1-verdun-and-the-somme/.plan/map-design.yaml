@@ -1,0 +1,198 @@
+# The map of the story: the box, the families of colour and the zones each section draws.
+extent: [-1.0, 47.2, 14.0, 53.0]
+land: ["France", "Belgium", "Luxembourg", "Germany", "United Kingdom"]
+countries: ["France", "Belgium", "Luxembourg", "Germany", "Netherlands", "United Kingdom", "Switzerland", "Austria",
+  "Czechia"]
+max_zoom: 15
+smoothing: 4
+families:
+  - id: belgium
+    state: "The kingdom of Belgium, in the corner west of the Yser that the Germans never took."
+    priority: 0
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    pattern: hatch
+    aliases: ["belgian"]
+    sections: ["010", "070"]
+  - id: germany
+    state: "The German Empire, its armies on the Western Front, and the land they held in Belgium, Luxembourg and France."
+    priority: 1
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "german-empire", "central-powers"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: france
+    state: "The French Republic, its armies, and the land of France that the Germans did not hold."
+    priority: 2
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french"]
+    sections: ["010", "020", "030", "040", "050", "060", "070"]
+  - id: britain
+    state: "The United Kingdom and the armies of the British Empire in France, with the Australians, Canadians, New Zealanders, South Africans and Newfoundlanders."
+    priority: 2
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british", "bef", "australian", "anzac", "canadian", "new-zealand", "south-african", "newfoundland"]
+    sections: ["010", "040", "050", "060", "070"]
+zones:
+  # The states that do not move in the story's year.
+  - id: belgium-free-1915
+    family: belgium
+    land: "The corner of Belgium behind the Yser, from Nieuport to the Ypres salient, that stayed out of German hands."
+    years: "December 1915 to January 1917"
+    basis: "No claim of this story gives it: the line of the Yser and of the Ypres salient, which did not move in 1916."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "070"]
+    pages: { "010": ["chantilly"], "070": ["new-men-in-command", "the-turnip-winter"] }
+  - id: britain-1916
+    family: britain
+    land: "Great Britain, the part of the United Kingdom inside the box."
+    years: "December 1915 to January 1917"
+    basis: "By states: the island's coasts. No claim draws it; the pages that name London and Haig's command need it."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "070"]
+    pages: { "010": ["chantilly"], "070": ["new-men-in-command"] }
+  - id: france-1915
+    family: france
+    land: "France in its frontiers of 1914, without Alsace-Lorraine; the German zone of each page cuts away what the Germans hold."
+    years: "December 1915 to 20 February 1916"
+    basis: "By states: the frontier of 1914. Its eastern edge on each page is the front line of the German zone that shares the page."
+    claims: ["010.21", "010.22"]
+    reconstruction: "false"
+    sections: ["010", "020"]
+    pages: { "010": ["chantilly", "falkenhayns-plan", "the-verdun-salient", "the-guns-gather"], "020": ["verdun-the-right-bank"] }
+  - id: france-1916-03
+    same_as: france-1915
+    family: france
+    years: "26 February to mid-March 1916"
+    claims: ["020.25", "020.30"]
+    sections: ["020", "030"]
+    pages: { "020": ["petain-takes-command", "the-sacred-way"], "030": ["verdun-the-left-bank"] }
+  - id: france-1916-06
+    same_as: france-1915
+    family: france
+    years: "24 June to 30 June 1916"
+    claims: ["030.39", "030.45"]
+    sections: ["040"]
+    pages: { "040": ["the-plan-for-the-somme", "the-week-of-shelling"] }
+  - id: france-1916-07
+    same_as: france-1915
+    family: france
+    years: "9 to 15 July 1916"
+    claims: ["040.33", "040.34", "050.6"]
+    sections: ["050"]
+    pages: { "050": ["fort-souville", "the-ridge"] }
+  - id: france-1916-09
+    same_as: france-1915
+    family: france
+    years: "Early to mid-September 1916"
+    claims: ["050.35", "050.41", "050.42"]
+    sections: ["050"]
+    pages: { "050": ["the-september-offensive"] }
+  - id: france-1916-10
+    same_as: france-1915
+    family: france
+    years: "October 1916"
+    claims: ["050.54", "060.3"]
+    sections: ["060"]
+    pages: { "060": ["mud-on-the-somme"] }
+  - id: france-1916-11
+    same_as: france-1915
+    family: france
+    years: "2 to 12 November 1916"
+    claims: ["060.27", "060.28"]
+    sections: ["060"]
+    pages: { "060": ["douaumont-retaken", "the-ancre"] }
+  - id: france-1916-12
+    same_as: france-1915
+    family: france
+    years: "18 December 1916 to January 1917"
+    claims: ["070.10", "070.13"]
+    sections: ["070"]
+    pages: { "070": ["new-men-in-command", "verdun-15-december", "the-two-battlefields", "the-turnip-winter"] }
+  # The German-held land, one zone for each stage of the front. Each is the whole of it, right at its date on both
+  # fronts, so the France zone of the same pages, cut by it alone, leaves no land bare.
+  - id: germany-1915
+    family: germany
+    land: "The German Empire with Alsace-Lorraine, Luxembourg, Belgium east of the Yser, and northern France up to the front of December 1915: on the Somme from Gommecourt by Serre, Beaumont-Hamel, Thiepval, La Boisselle, Fricourt and Montauban to Maricourt and south of the river to Foucaucourt; Saint-Mihiel; round Verdun on three sides, in an arc about 10 km out between Brabant and Ornes, and on the Woëvre plain."
+    years: "December 1915 to 20 February 1916"
+    basis: "No source gives the line. Its course is set by the places the claims put on each side: the arc of the French lines between Brabant and Ornes, the Germans on three sides of Verdun, Saint-Mihiel lost in 1914, and the British and French jump-off line of 1 July, unchanged since 1915; elsewhere it follows the front of 1915 from the Yser to the Swiss frontier."
+    claims: ["010.21", "010.22", "010.27", "010.41", "010.47", "020.7", "040.7", "040.22", "040.27", "040.39", "040.40"]
+    reconstruction: "true"
+    sections: ["010", "020"]
+    pages: { "010": ["chantilly", "falkenhayns-plan", "the-verdun-salient", "the-guns-gather"], "020": ["verdun-the-right-bank"] }
+  - id: germany-1916-03
+    family: germany
+    land: "As germany-1915, with the right bank north of Verdun taken in February: the woods of Caures, Haumont and Herbebois, Samogneux, Beaumont, Ornes and Fort Douaumont, to a front from Bras and the Côte du Poivre by Douaumont village to before Fort Vaux, Eix and the Woëvre ridge."
+    years: "26 February to mid-March 1916"
+    basis: "By places and the French line of resistance, with no drawn line: the Germans about 3 km forward on 10 km, Douaumont theirs, and the French holding from Bras to Douaumont, Vaux and Eix, and from Thiaumont round the fort to Vaux and Moulainville."
+    claims: ["020.14", "020.16", "020.17", "020.18", "020.19", "020.24", "020.25", "020.30", "020.34", "020.41"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["petain-takes-command", "the-sacred-way"], "030": ["verdun-the-left-bank"] }
+  - id: germany-1916-06
+    family: germany
+    land: "As germany-1916-03, with the left bank north of the line Avocourt wood, Côte 304, Le Mort-Homme and Cumières, with Malancourt, Haucourt and Béthincourt; and on the right bank Fort Vaux, the Ouvrage de Thiaumont, Froideterre and Fleury, up to before Fort Souville and short of Chapelle Sainte-Fine."
+    years: "25 June to 30 June 1916"
+    basis: "By places, with no drawn line: the villages and hills the claims give as taken from March to June, the German start line Côte 304–Le Mort-Homme–Cumières, and the high point of 23 June less Chapelle Sainte-Fine, retaken at once. The claims differ on whether the Germans held the crest of Côte 304 (030.25); 030.39 puts it on their side by June, and the zone follows it."
+    claims: ["030.9", "030.11", "030.14", "030.24", "030.25", "030.26", "030.35", "030.39", "030.42", "030.45"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["the-plan-for-the-somme", "the-week-of-shelling"] }
+  - id: germany-1916-07
+    family: germany
+    land: "As germany-1916-06 at Verdun; on the Somme, back behind Mametz, Montauban, Fricourt, La Boisselle, Contalmaison and Mametz Wood to the German second line from Bazentin to Longueval, and south of the river behind Hem, Hardecourt, the Flaucourt plateau, Biaches and La Maisonnette, with Barleux still German."
+    years: "9 to 15 July 1916"
+    basis: "By places, with no drawn line: the villages and woods the claims give as taken from 1 to 13 July, the British come up to the German second position, and the French on the Flaucourt plateau facing Péronne. At Verdun the French took no ground back on 15 July."
+    claims: ["040.25", "040.29", "040.30", "040.33", "040.34", "040.35", "040.36", "050.6"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["fort-souville", "the-ridge"] }
+  - id: germany-1916-09
+    family: germany
+    land: "As germany-1916-07, less on the Somme the ridge from Pozières and the O.G. Lines by Bazentin and Longueval to Delville Wood, Guillemont and Ginchy, with High Wood still German; Bouchavesnes north of the river and Chilly and Soyécourt south of it; and at Verdun less Fleury, retaken on 18 August."
+    years: "Early to mid-September 1916"
+    basis: "By places, with no drawn line: what the claims give as taken from 14 July to 12 September, the Reserve Army pushing north from Pozières towards Mouquet Farm. At Verdun the claims give Fleury and 'much of the ground lost in July and August', not a line, so the zone gives back Fleury alone."
+    claims: ["050.16", "050.17", "050.24", "050.28", "050.29", "050.35", "050.39", "050.40", "050.41", "050.42"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["the-september-offensive"] }
+  - id: germany-1916-10
+    family: germany
+    land: "As germany-1916-09, less on the Somme High Wood, Martinpuich, Flers, Courcelette, Le Sars, Gueudecourt, Lesbœufs, Morval, Combles and Saillisel, and Thiepval with the Schwaben Redoubt; the front before Le Transloy and the Butte de Warlencourt and below Regina Trench."
+    years: "October 1916"
+    basis: "By places, with no drawn line: what the claims give as taken from 15 September to the end of October, when the attacks gained little. When the last of the Schwaben Redoubt fell differs (060.6); by the page's end of October it is British either way."
+    claims: ["050.25", "050.47", "050.48", "050.49", "050.53", "050.54", "050.55", "060.2", "060.3", "060.4", "060.5", "060.6"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["mud-on-the-somme"] }
+  - id: germany-1916-11
+    family: germany
+    land: "As germany-1916-10 on the Somme; at Verdun the right bank back to the front of 24 February, less Fort Douaumont, Douaumont village, the Haudromont quarries, Thiaumont and Fort Vaux; the left bank as before."
+    years: "2 to 12 November 1916"
+    basis: "By places and one stated line: the French reached the front line of 24 February on 5 November, with the forts and works the claims name; on the left bank no claim gives ground retaken."
+    claims: ["060.23", "060.26", "060.27", "060.28", "070.13"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["douaumont-retaken", "the-ancre"] }
+  - id: germany-1916-12
+    family: germany
+    land: "As germany-1916-11, less on the Ancre Beaumont-Hamel, Beaucourt and St Pierre Divion, with Serre still German; and at Verdun less Vacherauville, Louvemont, the Côte du Poivre, Hardaumont and Bezonvaux, to the French line from Bezonvaux to the Côte du Poivre."
+    years: "18 December 1916 to January 1917"
+    basis: "By places and one stated line: the French line of 16/17 December from Bezonvaux to the Côte du Poivre, and the villages the claims give as taken on the Ancre. The Somme gain as a whole, about 6 to 7 miles on 16, is disputed (070.14) and is no edge."
+    claims: ["060.35", "060.36", "060.37", "060.38", "070.10", "070.13", "070.14"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["new-men-in-command", "verdun-15-december", "the-two-battlefields", "the-turnip-winter"] }
+notes: "The box runs from London to Berlin, the three capitals of new-men-in-command, and south to the Swiss frontier, so chantilly can show the whole front. No story yet draws this war, so no shared zone covers it: france, britain and germany take the colours of France, Britain and Prussia in napoleonic-wars and expedition-of-the-thousand; belgium is new. The front moves, so each zone cut back in stages has an id for each stage: one German zone a stage, whole and right at its date on both fronts, and France as one outline (france-1915) under a new id a stage, so each is cut only by the German zone of its own pages. Germany (1) lies on France (2); the Belgian corner (0) cuts the German zone. Phase pages carry no zones: the battle plans draw them. The British army in France holds no zone of its own, because no claim draws its sector; it is a family of routes, markers and battle cards, with the Dominion troops as its aliases. The Hindenburg Line is a line marker on mud-on-the-somme and the-turnip-winter, not a zone: it lay behind the German front all year. A page whose phone frame shows Belgium or Britain takes belgium-free-1915 or britain-1916 too, as plan_check names it."
+read:
+  "010": 6a886efbc7819e4e9d4695620eacf732ee09227380005da7ecd44ba16c631a6a
+  "020": 30fe38013dfd851a8b1670b7ec5b36f7a505bb8d14757105ecc571e80d56d16a
+  "030": aee41708822e4f5169abbb2f95d32ab8a80242a967066cac7bff3b8cdafb18e3
+  "040": a76501e22d44a5e8a6cbdda19f51ac7615cd5e938d7c7e2a87f939326ad5cbe2
+  "050": ea3250d20b22662ab786995d34af43943b2f0f187c4b9fcdb9e093c76d782dae
+  "060": 0b29b2bf9aca1f9fc70ea6f6043fae212628eb0b1917aef64e15fbb26d11134a
+  "070": e6702f51f2a818372a01d405c0ad0d8413524d467a2cd61ebbb1a150eee340c8

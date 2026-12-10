@@ -3,36 +3,44 @@
   date: "December 1915"
   when: 1915-12
   tells: >-
-    The Western Front as 1915 ends; the Allied commanders meet at Chantilly and agree to attack on every front at
-    about the same time in 1916, the French and the British together on the Somme; Haig takes command of the
-    British army in France.
-  markers: [chantilly, somme, verdun]
+    The Western Front as 1915 ends, a deadlock bought at a heavy price; the Allied commanders meet at Joffre's
+    headquarters at Chantilly and agree to attack on their fronts at about the same time in 1916, the French and
+    the British together on the Somme; Haig takes command of the British army in France from Sir John French.
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.42", "010.43"]
+  markers: [chantilly, somme, verdun-1915]
   battles: []
 - id: falkenhayns-plan
   title: "Falkenhayn's Plan"
-  date: "Late December 1915"
+  date: "Late 1915"
   when: 1915-12
   tells: >-
-    Falkenhayn looks for no breakthrough but an attack on Verdun to force France to the table, and submarines
-    against Britain; what his "Christmas memorandum" says, and why historians doubt it was ever written.
-  markers: [verdun, meuse-heights]
+    Falkenhayn looks for no breakthrough but for a way to force France and Britain to the table: an attack on
+    Verdun, on the right bank only, and submarines against Britain, which the Chancellor and the Kaiser veto; what
+    his "Christmas memorandum" says, why historians doubt it was ever written, and the views of what he wanted.
+  rests_on: ["010.7", "010.8", "010.9", "010.10", "010.11", "010.12", "010.13", "010.14", "010.15", "010.16",
+    "010.17", "010.18", "010.19", "010.20", "010.40"]
+  markers: [verdun-1915, meuse-heights]
   battles: []
 - id: the-verdun-salient
   title: "The Verdun Salient"
   date: "January 1916"
   when: 1916-01
   tells: >-
-    Verdun is a salient with the Germans on three sides; its forts have lost most of their guns since 1915; the
-    main railways are cut, leaving a light railway and one road from Bar-le-Duc; Driant warns, and Castelnau is
-    sent to look at the defences.
-  markers: [verdun, fort-douaumont, bar-le-duc, bois-des-caures, les-islettes]
+    Verdun is a salient with the Germans on three sides; its forts were stripped of many of their guns in 1915;
+    the main railways are cut, leaving a light railway and one road from Bar-le-Duc; Driant warns, Castelnau is
+    sent to look at the defences, and Joffre still expects the main blow elsewhere.
+  rests_on: ["010.5", "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28", "010.29",
+    "010.30", "010.31", "010.32", "010.33", "010.44", "010.45", "010.46"]
+  markers: [verdun-1915, fort-douaumont, bar-le-duc, bois-des-caures, les-islettes]
   battles: []
 - id: the-guns-gather
   title: "The Guns Gather"
   date: "February 1916"
   when: 1916-02
   tells: >-
-    The Crown Prince's Fifth Army brings up about 1,200 guns around the salient; the attack is set for 12 February,
-    and fog, rain and wind hold it back to the 21st.
-  markers: [verdun, meuse-heights, flabas, ornes, woevre]
+    The Crown Prince's Fifth Army brings up about 1,200 guns around the salient, in secret, against a French arc
+    from Brabant to Ornes; the attack is set for 12 February, and fog, rain and wind hold it back to the 21st.
+  rests_on: ["010.15", "010.30", "010.34", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.41",
+    "010.47"]
+  markers: [verdun-1915, meuse-heights, flabas, brabant-arc, ornes, woevre]
   battles: []

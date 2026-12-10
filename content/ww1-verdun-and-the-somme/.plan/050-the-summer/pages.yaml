@@ -4,11 +4,12 @@
   when: 1916-07-09
   tells: >-
     At Verdun the last German attack goes in. After a bombardment that opens on 9 July with gas shells, three
-    German divisions attack on 11 July towards Fort Souville, the crest above Fleury that looks down on the town.
+    German divisions attack on 11 July towards Fort Souville, on a crest south-east of Fleury that looks down on the town.
     French guns and machine-gunners on the fort stop them, and the few who reach its top on 12 July fall back or
-    surrender. On the evening of the 11th Falkenhayn orders the Fifth Army onto the defensive, and men and guns go
-    from Verdun to the Somme.
-  markers: [fleury]
+    surrender; a French counter-attack on 15 July gains no ground. On the 11th or the 12th Falkenhayn orders the
+    Fifth Army onto the defensive, and guns and men go from Verdun to the Somme.
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6"]
+  markers: [fleury, verdun-in-july]
   battles:
     - id: fort-souville-1916
       phases: false
@@ -17,11 +18,13 @@
   date: "14 July – September 1916"
   when: 1916-07-14
   tells: >-
-    On the Somme the British have come up to the German second line on the ridge from Bazentin to Longueval.
-    Rawlinson's Fourth Army plans to attack it before dawn after a short bombardment, with the men brought up in
-    the dark across no man's land, and Gough's Reserve Army holds the line to the north towards Thiepval. The
+    On the Somme the British have come up to the German second line on the ridge from Bazentin to Longueval,
+    held by Below's German 2nd Army. Rawlinson's Fourth Army plans to attack it at dawn after a five-minute
+    bombardment, with the men brought up in the dark across no man's land, a plan Haig doubts and then allows;
+    cavalry wait to take High Wood beyond. Gough's Reserve Army holds the line to the north towards Thiepval. The
     armies, their leaders and what the attack is to take; the phase pages tell the fight for the ridge from 14 July
     into September.
+  rests_on: ["050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15"]
   markers: [bazentin-le-petit, longueval, high-wood, delville-wood, pozieres]
   battles:
     - id: somme-ridge-1916
@@ -32,8 +35,8 @@
   when: 1916-07-14
   tells: >-
     The British attack before dawn behind a creeping barrage, a line of shells that moves forward just ahead of
-    the infantry, and take the German second line on Bazentin Ridge. The cavalry reach High Wood in the evening, too
-    late to hold it.
+    the infantry, and take the German second line on Bazentin Ridge. The cavalry reach High Wood late in the day, too
+    late to take it.
   phase_of: somme-ridge-1916
   markers: []
   battles: []
@@ -64,10 +67,12 @@
   tells: >-
     After Romania enters the war, Falkenhayn is dismissed on 29 August, and Hindenburg and Ludendorff take the
     German command. They end the offensive at Verdun, where the French have retaken Fleury on 18 August, and in
-    September decide to build a new line far behind the Somme. From 3 to 12 September the British take Guillemont
-    and Ginchy, a second French army attacks south of the river, and Fayolle's Sixth Army breaks into the German
-    third line at Bouchavesnes. The armies and their leaders for a new offensive, with the first tanks; the phase
-    pages tell it.
+    September decide to build a new line far behind the Somme. Foch plans blows by four armies in turn. From 3 to
+    12 September the British take Guillemont and Ginchy, Micheler's Tenth Army attacks south of the river, and
+    Fayolle's Sixth Army breaks into the German third line at Bouchavesnes. The armies and their leaders for a new
+    offensive, with the first tanks; the phase pages tell it.
+  rests_on: ["050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41",
+    "050.42", "050.43", "050.44", "050.45", "050.58"]
   markers: [guillemont, ginchy, bouchavesnes, flers, courcelette, combles]
   battles:
     - id: somme-september-1916
@@ -77,7 +82,7 @@
   date: "15–22 September 1916"
   when: 1916-09-15
   tells: >-
-    The British attack at Flers and Courcelette with the first tanks: of 49, 31 cross the German lines. The
+    The British attack at Flers and Courcelette with the first tanks: by one count 31 of 49 cross the German lines, by others fewer. The
     Canadians take Courcelette and the New Zealanders fight their first battle on the Somme.
   phase_of: somme-september-1916
   markers: []

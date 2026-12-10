@@ -1,0 +1,114 @@
+# map.yaml of 010 the-plans: the cartographer and the map auditor read it. By page id.
+# "verdun-1915" stands on all four pages and "meuse-heights" on two, at different dates: each has a label and no note.
+chantilly:
+  bbox: [0.5, 47.3, 8.3, 51.6]
+  zones: [belgium-free-1915, britain-1916, france-1915, germany-1915]
+  markers:
+    chantilly:
+      name: Chantilly
+      what: "Joffre's headquarters, where the Allied commanders met in December 1915. About 49.19 N 2.47 E"
+      basis: sourced
+    somme:
+      name: Somme
+      what: "the river where the French and the British were to attack together. About 49.95 N 2.82 E"
+      basis: reconstruction
+      why: >-
+        Panoryia and Krause name the Somme and no place on it. The marker stands where the front of 1915, as
+        germany-1915 draws it, crosses the river near Frise.
+    verdun-1915:
+      name: Verdun
+      what: "label only, no note. About 49.16 N 5.38 E"
+      basis: sourced
+      rank: 1
+  unmarked:
+    Loos: "named only as the failure of 1915 after which Haig replaced Sir John French; it belongs to the story before"
+    Salonika: "named only for the reach of Joffre's command of 2 December 1915; off the map"
+falkenhayns-plan:
+  bbox: [4.3, 48.6, 6.5, 49.7]
+  zones: [france-1915, germany-1915]
+  markers:
+    verdun-1915:
+      name: Verdun
+      what: "label only, no note. About 49.16 N 5.38 E"
+      basis: sourced
+      rank: 1
+    meuse-heights:
+      name: Meuse Heights
+      what: "label only, no note. The heights east of the town, about 49.20 N 5.45 E"
+      basis: sourced
+      why: "Battle_of_Verdun.wiki gives them, from Froideterre to Forts Souville and Tavannes; the point is their middle"
+  unmarked:
+    Belfort: "the memorandum names it only as the target Falkenhayn set aside for Verdun; it lies off the frame"
+    Meuse: "the river runs through the frame; the text names the right bank once to say the attack was there alone"
+the-verdun-salient:
+  bbox: [4.8, 48.65, 5.85, 49.42]
+  zones: [france-1915, germany-1915]
+  markers:
+    verdun-1915:
+      name: Verdun
+      what: "label only, no note. About 49.16 N 5.38 E"
+      basis: sourced
+      rank: 1
+    fort-douaumont:
+      name: Fort Douaumont
+      what: "the largest fort, held by a crew of 68 in early 1916. About 49.22 N 5.44 E"
+      basis: sourced
+    bar-le-duc:
+      name: Bar-le-Duc
+      what: "the start of the one reliable road into Verdun. About 48.77 N 5.16 E"
+      basis: sourced
+    bois-des-caures:
+      name: Bois des Caures
+      what: "the wood Driant's chasseurs held, by Flabas. About 49.28 N 5.40 E"
+      basis: sourced
+    les-islettes:
+      name: Les Islettes
+      what: "where the railway from Paris was cut in July 1915. About 49.12 N 5.04 E"
+      basis: sourced
+      why: "Battle_of_Verdun.wiki names Les Islettes and Aubréville on the cut line; the two lie 7 km apart"
+  unmarked:
+    Aubréville: "on the same cut line as Les Islettes, which stands for both"
+    Saint-Mihiel: "named only for the southern line lost in 1914; at the edge of the frame"
+    Fort Vaux: "named only as a fort planned for demolition; 020 marks it"
+    Toul: "named only in Driant's warning; off the frame"
+    Nancy: "named only in Driant's warning; off the frame"
+    Paris: "named only as the far end of the cut railway; off the frame"
+    Flabas: "named only to place the Bois des Caures; the-guns-gather marks it"
+the-guns-gather:
+  bbox: [5.0, 48.95, 5.9, 49.45]
+  zones: [france-1915, germany-1915]
+  markers:
+    verdun-1915:
+      name: Verdun
+      what: "label only, no note. About 49.16 N 5.38 E"
+      basis: sourced
+      rank: 1
+    meuse-heights:
+      name: Meuse Heights
+      what: "label only, no note. The heights east of the town, about 49.20 N 5.45 E"
+      basis: sourced
+      why: "Battle_of_Verdun.wiki gives them, from Froideterre to Forts Souville and Tavannes; the point is their middle"
+    flabas:
+      name: Flabas
+      what: "the village at the edge of the Bois des Caures, Driant's post. About 49.30 N 5.38 E"
+      basis: sourced
+    brabant-arc:
+      name: Brabant
+      what: "the west end of the French lines' arc, February 1916. About 49.27 N 5.33 E"
+      basis: sourced
+      why: "Jankowski alone gives the arc between Brabant and Ornes"
+    ornes:
+      name: Ornes
+      what: "the east end of the French lines' arc, February 1916. About 49.25 N 5.48 E"
+      basis: sourced
+      why: "Jankowski alone gives the arc between Brabant and Ornes"
+    woevre:
+      name: Woëvre
+      what: "the plain east of the heights, area D of the attack. About 49.15 N 5.65 E"
+      basis: sourced
+  unmarked:
+    Bois des Caures: "the-verdun-salient marks it; Flabas stands beside it here"
+    Froideterre: "named only as one end of the first objective on the heights, which the Meuse Heights marker shows"
+    Fort Souville: "named only as one end of the first objective; 020 marks it"
+    Fort Tavannes: "named only as one end of the first objective"
+    Meuse: "the river runs through the frame; the text names the right bank as the attack's ground"

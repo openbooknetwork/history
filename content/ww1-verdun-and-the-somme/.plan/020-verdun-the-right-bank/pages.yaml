@@ -4,10 +4,12 @@
   when: 1916-02-21
   tells: >-
     The battlefield on the morning of 21 February: the Meuse cuts it in two, the right bank to the east and the
-    left bank to the west; the rings of forts around the town; the French lines north of Verdun; and the German
-    III, VII and XVIII Corps of the Crown Prince's Fifth Army facing them on the right bank. The phase pages tell
-    the first five days.
-  markers: [meuse, fort-vaux, brabant, samogneux, bois-de-lherbebois]
+    left bank to the west; the rings of forts around the town, emptied of most of their guns and held by small
+    crews; the French lines north of Verdun under General Herr; and the German III, VII Reserve and XVIII Corps of
+    the Crown Prince's Fifth Army facing them on the right bank, with about 1,200 guns. The phase pages tell the
+    first five days.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8"]
+  markers: [meuse, verdun-1916, fort-douaumont-1916, fort-vaux, brabant, ornes-1916]
   battles:
     - id: verdun-the-right-bank-1916
       phases: true
@@ -16,19 +18,22 @@
   date: "21–22 February 1916"
   when: 1916-02-21
   tells: >-
-    From 7.15 in the morning the German guns fire for about ten hours along the front north of Verdun; at four in
-    the afternoon small groups of infantry go forward behind them. Driant's two battalions of chasseurs hold the
-    Bois des Caures until the 22nd, when the wood falls, the survivors fall back, and Driant is killed.
+    From the morning of 21 February the German guns fire for about ten hours along the front north of Verdun; in
+    the late afternoon small groups of infantry go forward behind them. Driant's two battalions of chasseurs hold
+    the Bois des Caures until the afternoon of the 22nd, when the wood falls, the survivors fall back, and Driant
+    is killed. The Germans take Haumont.
   phase_of: verdun-the-right-bank-1916
   markers: []
   battles: []
 - id: verdun-the-second-line
   title: "Verdun: the Second Line"
-  date: "24 February 1916"
-  when: 1916-02-24
+  date: "23–24 February 1916"
+  when: 1916-02-23
   tells: >-
-    The Germans keep up their attacks, and on 24 February the French XXX Corps is forced out of its second line of
-    defence between Brabant and Ornes, back toward the line of the forts.
+    On 23 February a French counter-attack at the Bois des Caures fails, and the Germans outflank the Bois de
+    l'Herbebois. On 24 February the French XXX Corps is forced out of its second line of defence between Brabant
+    and Ornes, back toward the line of the forts, as XX Corps arrives; by the evening the Germans hold Beaumont and
+    are moving up the ravine toward Fort Douaumont.
   phase_of: verdun-the-right-bank-1916
   markers: []
   battles: []
@@ -39,7 +44,8 @@
   tells: >-
     On the afternoon of 25 February Brandenburg Regiment 24 attacks toward Douaumont. A small German party
     reaches the fort in falling snow, cuts through the wire, gets inside and takes the few men of its skeleton
-    crew prisoner; the fort is lost because the orders to man it went astray.
+    crew prisoner; the fort is lost because the orders to man it went astray. By the 26th the Germans have gone
+    forward about 3 km on a front of 10 km, and each side has lost about 25,000 men.
   phase_of: verdun-the-right-bank-1916
   markers: []
   battles: []
@@ -48,9 +54,12 @@
   date: "25–26 February 1916"
   when: 1916-02-26
   tells: >-
-    Castelnau has ordered the right bank held, and the prime minister, Briand, will not hear of giving Verdun up.
-    On 26 February Pétain and the Second Army take over the defence, and the forts are manned again.
-  markers: [fort-vaux, fort-souville]
+    On Castelnau's advice Joffre sends Pétain's Second Army to Verdun; Castelnau orders the right bank held, and
+    the prime minister, Briand, will not hear of giving Verdun up. Late on 25 February or on the 26th Pétain takes over the defence
+    from his headquarters at Souilly; the forts that are left are manned again, and a line of resistance runs from
+    Souville round Douaumont to Fort Vaux.
+  rests_on: ["020.25", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31"]
+  markers: [verdun-1916, souilly, fort-souville, fort-vaux, fort-douaumont-1916]
   battles: []
 - id: the-sacred-way
   title: "The Sacred Way"
@@ -58,8 +67,10 @@
   when: 1916-02-27
   tells: >-
     From 27 February a thaw turns the ground to mud, German guns stick fast, and French guns on the left bank fire
-    into the flank of the German advance, which stops. The one road from Bar-le-Duc, the Voie Sacrée or Sacred Way,
-    carries the army's supplies, later a lorry every 14 seconds, and Pétain turns his divisions in and out of the
-    line so that none stays long.
-  markers: [voie-sacree, souilly, meuse, bois-bourrus]
+    into the flank of the German advance; on the 29th snow and the French 33rd Infantry Regiment hold it at
+    Douaumont. The one road from Bar-le-Duc, later named the Voie Sacrée or Sacred Way, carries the army's men and
+    supplies, later a lorry every 14 seconds, and Pétain turns his divisions in and out of the line so that none
+    stays long. The French line holds.
+  rests_on: ["020.32", "020.33", "020.34", "020.35", "020.36", "020.37", "020.38", "020.39", "020.40", "020.41"]
+  markers: [bar-le-duc-1916, souilly, verdun-1916, meuse, douaumont-29-february]
   battles: []

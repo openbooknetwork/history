@@ -3,20 +3,27 @@
   date: "24 June 1916"
   when: 1916-06-24
   tells: >-
-    The plan as it stands on 24 June: Verdun has cut the French share of the offensive on the Somme to about a
-    dozen divisions, so the British lead it. Haig and Rawlinson's Fourth Army attack north of the river, Foch and
-    Fayolle's Sixth Army beside them astride it. Many of the British attackers are Kitchener's Army and its Pals
-    battalions, volunteers of 1914 with little training.
-  markers: [albert, amiens, the-somme-river, peronne, bapaume]
+    The plan as it stands on 24 June. The Allies set a joint attack astride the Somme, where their armies meet,
+    and the French were to give most of it. Verdun has cut the French share to about a dozen divisions, so the
+    British lead it. Haig and Rawlinson's Fourth Army attack north of the river, from Maricourt; Foch and
+    Fayolle's Sixth Army beside them, astride it, south to Foucaucourt. Haig wants a breakthrough towards Bapaume,
+    Rawlinson one line at a time. Many of the British attackers are Kitchener's Army and its Pals battalions,
+    volunteers raised since 1914, eager but only partly trained.
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11",
+    "040.12"]
+  markers: [albert, bapaume, peronne, the-somme-river, maricourt, foucaucourt]
   battles: []
 - id: the-week-of-shelling
   title: "A Week of Shelling"
   date: "24 June – 1 July 1916"
   when: 1916-06-24
   tells: >-
-    From 24 June more than 1,500 British guns shell the German lines for a week. In many places the wire is
-    left uncut and the deep German dugouts come through whole. The armies, their leaders and what hangs on the
-    attack; the phase pages tell 1 July and the days after it.
+    From 24 June more than 1,500 British guns shell the German lines for a week, to cut the wire and break the
+    trenches. The guns are spread thin, many shells are duds or shrapnel, and in many places the wire stands; the
+    Germans wait in dugouts dug deep. The French guns south of them are heavier and better served. Facing them is
+    Below's German 2nd Army, which Falkenhayn has sent only four more divisions. The armies, their leaders and
+    what hangs on the attack, for Verdun and for Haig; the phase pages tell 1 July and the days after it.
+  rests_on: ["040.14", "040.15", "040.16", "040.17", "040.18", "040.19", "040.20", "040.21", "040.39", "040.40"]
   markers: [gommecourt, beaumont-hamel, thiepval, la-boisselle, fricourt, montauban]
   battles:
     - id: somme-opening-1916

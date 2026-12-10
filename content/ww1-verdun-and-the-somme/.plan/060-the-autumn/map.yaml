@@ -1,0 +1,76 @@
+mud-on-the-somme:
+  bbox: [2.4, 49.75, 3.5, 50.35]
+  zones: [france-1916-10, germany-1916-10]
+  markers:
+    le-transloy: { name: Le Transloy, what: "the village the Fourth Army attacked on 7, 12 and 18 October",
+      basis: sourced, why: "Battle of Le Transloy, Wikipedia (060.2); placed at the village." }
+    le-sars: { name: Le Sars, what: "taken by the British on 7 October", basis: sourced,
+      why: "Battle of the Somme, Wikipedia (060.3); placed at the village." }
+    butte-de-warlencourt: { name: Butte de Warlencourt, what: "the mound from which German observers saw all round",
+      basis: sourced, why: "Battle of Le Transloy, Wikipedia (060.4); the mound by the Albert–Bapaume road." }
+    schwaben-redoubt: { name: Schwaben Redoubt, what: "fought for in the rain through October", basis: sourced,
+      why: "060.5 and 060.6; placed at the site north of Thiepval. When its last part fell is disputed, so the
+        note gives no day." }
+    regina-trench: { name: Regina Trench, what: "all but its east end British by 21 October", basis: reconstruction,
+      why: "060.5 gives the trench north of Courcelette and no course; one point at its middle, north of
+        Courcelette, stands for it." }
+    bapaume-in-october: { name: Bapaume, what: "the town Joffre still wanted taken", basis: sourced,
+      why: "060.8: Joffre wanted an offensive towards Bertincourt, Bapaume and Achiet-le-Grand; placed at the town." }
+    hindenburg-line: { name: Hindenburg Line, what: "the new German line begun in autumn 1916, far behind the front",
+      basis: reconstruction, why: "Showalter (060.14) gives its length, over eighty miles, and no course. The line
+        runs from Neuville-Vitasse near Arras through Saint-Quentin towards Laon, as Hindenburg_Line.wiki
+        (Defensive fortification, after Wynne) gives its course; the frame shows its stretch from Arras to
+        Saint-Quentin. Its start is disputed
+        (060.12), so the note gives the season alone." }
+  unmarked:
+    Courcelette: "the text places Regina Trench north of it; the trench marker stands there."
+    Saillisel: "the French gain beside the British, named in a clause."
+    Warlencourt: "the dip overlooked from it is told; the Butte stands beside it."
+    Bertincourt: "named only as Joffre's objective beside Bapaume."
+    Achiet-le-Grand: "named only as Joffre's objective beside Bapaume."
+    Thiepval: "the Schwaben Redoubt is placed by it; the redoubt is marked."
+    Stuff Redoubt: "a clause beside the Schwaben Redoubt."
+douaumont-retaken:
+  bbox: [5.3, 49.13, 5.52, 49.26]
+  zones: [france-1916-11, germany-1916-11]
+  markers:
+    fort-douaumont-retaken: { name: Fort Douaumont, what: "retaken by the French, 24 October 1916", basis: sourced,
+      why: "060.19, 060.23; the fort." , rank: 2 }
+    fort-vaux-left: { name: Fort Vaux, what: "left by the Germans, entered by the French, 2 November 1916",
+      basis: sourced, why: "060.27; the fort. Two accounts give 2 November and one 3 November; the note follows
+        the two." }
+    douaumont: { name: Douaumont village, what: "retaken by the French, 24 October 1916", basis: sourced,
+      why: "060.26; the site of the destroyed village." }
+    thiaumont: { name: Thiaumont, what: "the Ouvrage and farm retaken, 24 October 1916", basis: sourced,
+      why: "060.26; placed at the Ouvrage de Thiaumont." }
+    verdun-in-october: { name: Verdun, what: "the town the French front now covers again", basis: sourced,
+      why: "the town; 060.28 gives the front line of 24 February reached on 5 November." }
+  unmarked:
+    Baleycourt: "where the two 400 mm railway guns stood, 13 km south-west of Verdun; named in the text, off the
+      event's ground."
+    Haudromont quarries: "one of the works retaken, named in a list."
+    Vaux pond: "named in the list of what was retaken."
+    Damloup battery: "named in the list of what was retaken."
+    Caillette Wood: "named in the list of what was retaken."
+the-ancre:
+  bbox: [2.58, 50.03, 2.78, 50.13]
+  zones: [france-1916-11, germany-1916-11]
+  markers:
+    beaumont-hamel-taken: { name: Beaumont-Hamel, what: "taken on 13 November 1916, after holding out on 1 July",
+      basis: sourced, why: "060.35; the village." , rank: 2 }
+    beaucourt-sur-l-ancre: { name: Beaucourt-sur-l'Ancre, what: "taken by the Royal Naval Division, 14 November",
+      basis: sourced, why: "060.37; the village." }
+    serre-in-november: { name: Serre, what: "the attack fails in deep mud, 13 November 1916", basis: sourced,
+      why: "060.38; the village." }
+    st-pierre-divion: { name: St Pierre Divion, what: "taken by the 39th Division, morning of 13 November",
+      basis: sourced, why: "060.36; the village." }
+    grandcourt: { name: Grandcourt, what: "its edge reached in the snow, 18 November 1916", basis: sourced,
+      why: "060.39; the village." }
+    ancre: { name: Ancre, what: "the river the Fifth Army attacked astride", basis: sourced,
+      why: "060.32; a label on the river between Beaucourt and St Pierre Divion." }
+  unmarked:
+    Thiepval: "named as the southern end of the attack front."
+    Hawthorn Ridge: "where the mine was blown; beside the Beaumont-Hamel marker, named in the text."
+    Desire Support Trench: "taken by the Canadians on 18 November; no source places it closer than Grandcourt."
+    Chantilly: "where the conference of 15 November met; off this map."
+    Bapaume: "named only for Philpott's view of the real end, March 1917."

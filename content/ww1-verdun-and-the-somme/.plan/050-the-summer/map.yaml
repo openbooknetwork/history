@@ -1,0 +1,101 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. Phase pages are the battle plans'.
+fort-souville:
+  bbox: [5.28, 49.12, 5.55, 49.26]
+  zones: [france-1916-07, germany-1916-07]
+  routes: []
+  markers:
+    fleury:
+      name: Fleury
+      what: "German since June; Fort Souville lies south-east, July 1916"
+      basis: sourced
+      why: "Battle_of_Verdun.wiki, 9–15 July: the fort's crest lies south-east of Fleury; Fleury taken on 23 June (030)."
+    verdun-in-july:
+      name: Verdun
+      what: "The town the attackers saw from the fort, 12 July 1916"
+      basis: sourced
+      why: "Battle_of_Verdun.wiki, 9–15 July: from the top of the fort the Germans saw the roofs of Verdun (050.2)."
+  unmarked:
+    Fort Souville: "the battle card stands on the fort"
+    Somme: "where the guns and men go; it lies far off this frame"
+the-ridge:
+  bbox: [2.62, 49.97, 2.88, 50.09]
+  zones: [france-1916-07, germany-1916-07]
+  routes: []
+  markers:
+    bazentin-le-petit:
+      name: Bazentin-le-Petit
+      what: "On the German second line, objective of 14 July 1916"
+      basis: sourced
+      why: "Battle_of_the_Somme.wiki, Battle of Bazentin Ridge: an objective of the attack (050.13)."
+      rank: 2
+    longueval:
+      name: Longueval
+      what: "Village beside Delville Wood, objective of 14 July 1916"
+      basis: sourced
+      why: "Battle_of_the_Somme.wiki, Battle of Bazentin Ridge: an objective, adjacent to Delville Wood (050.13)."
+      rank: 2
+    high-wood:
+      name: High Wood
+      what: "Wood on the ridge beyond, the cavalry's goal, July 1916"
+      basis: sourced
+      why: "Battle_of_Bazentin_Ridge.wiki, British plan: the 2nd Indian Cavalry Division to take High Wood (050.13)."
+      rank: 1
+    delville-wood:
+      name: Delville Wood
+      what: "East end of the German line under attack, July 1916"
+      basis: sourced
+      why: "Battle_of_Bazentin_Ridge.wiki: the Brown Position from Delville Wood westwards (050.7)."
+      rank: 1
+    pozieres:
+      name: Pozières
+      what: "German-held village on the Albert–Bapaume road, July 1916"
+      basis: sourced
+      why: "Battle_of_Pozières.wiki, Prelude: the village on the road, given to Gough's Reserve Army (050.10, 050.26)."
+  unmarked:
+    Thiepval: "named for where Gough's line runs; marked on the 1 July pages and again on the last phase"
+    Bazentin-le-Grand: "an objective beside Bazentin-le-Petit; the text passes through it"
+    Albert: "named for the road alone"
+    Bapaume: "named for the road alone"
+the-september-offensive:
+  bbox: [2.66, 49.84, 3.00, 50.09]
+  zones: [france-1916-09, germany-1916-09]
+  routes: []
+  markers:
+    guillemont:
+      name: Guillemont
+      what: "Taken by the British, 3 September 1916"
+      basis: sourced
+      why: "Battle_of_Guillemont.wiki, September, Capture of Guillemont (050.39)."
+      rank: 1
+    ginchy:
+      name: Ginchy
+      what: "Taken by the 16th (Irish) Division, 9 September 1916"
+      basis: sourced
+      why: "Battle_of_the_Somme.wiki, Battle of Ginchy: north-east of Guillemont, on a rise over Combles (050.40)."
+      rank: 2
+    bouchavesnes:
+      name: Bouchavesnes
+      what: "French break into the German third line, 12 Sept 1916"
+      basis: sourced
+      why: "Philpott, Somme, Battles of; Battle_of_Flers–Courcelette.wiki, Sixth Army (050.42)."
+    flers:
+      name: Flers
+      what: "German-held village, goal of the next blow, September 1916"
+      basis: sourced
+      why: "Battle_of_Flers–Courcelette.wiki, British plan and 41st Division (050.48)."
+    courcelette:
+      name: Courcelette
+      what: "German-held village by the Albert–Bapaume road, Sept 1916"
+      basis: sourced
+      why: "Battle_of_Flers–Courcelette.wiki, Reserve Army (050.49, 050.51)."
+    combles:
+      name: Combles
+      what: "German-held town between British and French, Sept 1916"
+      basis: sourced
+      why: "Battle_of_Morval.wiki: Combles between the British and the French (050.54); Ginchy overlooks it (050.40)."
+  unmarked:
+    Fleury: "at Verdun, far off this frame; told as the state of late August"
+    Verdun: "far off this frame"
+    Cambrai: "the meeting of 8 September; off the frame and no part of the fighting"
+    Chilly: "taken by the Tenth Army; one of two villages the text passes through south of the river"
+    Soyécourt: "taken by the Tenth Army; one of two villages the text passes through south of the river"

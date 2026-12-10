@@ -1,0 +1,20 @@
+lnglat: [2.675, 50.077]
+name: Battle of the Ancre
+date: 13–18 November 1916
+result: "British gain: Beaumont-Hamel and Beaucourt taken, Serre held"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Ancre
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [beaumont-hamel-november-1916]
+sides:
+  - name: British Empire
+    color: britain
+    commanders: [Hubert Gough]
+    strength: 5 divisions on 13 November
+    casualties: about 22,000 to 23,274
+  - name: German Empire
+    color: germany
+    commanders: [Fritz von Below]
+    casualties: about 7,200 prisoners

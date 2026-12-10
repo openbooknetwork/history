@@ -1,0 +1,176 @@
+id: somme-september-1916
+name: "The Somme: the September offensive"
+date: "3–27 September 1916"
+sources:
+  - file: .wikipedia/Battle_of_Flers–Courcelette.wiki
+    gives: "the corps and divisions of 15 September from flank to flank, the German divisions opposite, Flers, the
+      Switch Line, Martinpuich, High Wood and Courcelette taken, the tanks; the French Tenth and Sixth Armies"
+    claims: ["050.41", "050.42", "050.46", "050.47", "050.48", "050.49", "050.50", "050.51", "050.52", "050.57",
+      "050.58"]
+  - file: .wikipedia/Battle_of_Morval.wiki
+    gives: "Morval, Lesbœufs and Gueudecourt taken by the Fourth Army, Combles taken by the French 2nd Division and
+      the British 56th Division, 25–26 September"
+    claims: ["050.53", "050.54", "050.57"]
+  - file: .wikipedia/Battle_of_Thiepval_Ridge.wiki
+    gives: "the Reserve Army's front of 26 September from Courcelette west to the Schwaben Redoubt, its corps and the
+      German divisions opposite, the fall of Thiepval"
+    claims: ["050.55", "050.56"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-somme-battles-of.txt
+    gives: "Philpott: Foch's four armies in turn, Micheler's Tenth Army, Bouchavesnes, the Fourth Army over the
+      ridge, Morval, Thiepval taken on 26 September"
+    claims: ["050.41", "050.42", "050.44", "050.47", "050.53", "050.55"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-tanks-and-tank-warfare.txt
+    gives: "Kennedy: tanks first used on 15 September, 31 of 49 crossing the German lines"
+    claims: ["050.45", "050.46"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-warfare-1914-1918-1-1.txt
+    gives: "the breaks at Bouchavesnes and Flers of local weight only; Foch coordinating for Joffre"
+    claims: ["050.44", "050.58"]
+ground:
+  field: >-
+    The rear slope of the Thiepval (Bazentin) Ridge north of the Somme, which the Fourth Army crosses on 15 September
+    (050.47): from Thiepval and the high ground of the Thiepval Ridge in the west (050.56), by Courcelette astride the
+    Albert–Bapaume road (050.51), Martinpuich, High Wood, Flers and Delville Wood (050.48, 050.52), to Ginchy on its
+    rise over Combles and the valley between the British and the French in the east (050.40, 050.54). No river or
+    lake carries a line: the Somme lies south of Combles and the Ancre north-west of Thiepval, both off the lines the
+    phases draw, so the ground tool was not run.
+  facing: >-
+    The British and the French face north-east, towards Martinpuich, Flers, Gueudecourt, Lesbœufs and Morval; the
+    Germans face south-west. Reconstruction: the claims put the Allied lines at High Wood, Delville Wood, Ginchy and
+    Courcelette's south side and give the villages beyond as the objectives (050.48, 050.49, 050.53).
+  front: >-
+    About 10 km on 15 September, from the Combles valley to Courcelette, and about 15 km on 25–26 September, from
+    Combles to Thiepval: measured between the sourced places (050.49, 050.54, 050.56), no source gives a width.
+  basis: sourced
+sides:   # each side from the right flank, by the Somme, to the left, by Thiepval
+  - name: France
+    family: france
+    units:
+      - { id: sixth-army, type: infantry, commander: Émile Fayolle, strength: unknown, claim: "050.43" }
+      - { id: french-2nd-division, type: infantry, strength: unknown, claim: "050.54" }
+  - name: British Empire
+    family: britain
+    units:
+      - { id: xiv-corps, type: infantry, commander: the Earl of Cavan, strength: "56th, 6th and Guards Divisions",
+          claim: "050.51" }
+      - { id: 56th-division, type: infantry, strength: unknown, claim: "050.54" }
+      - { id: 5th-division, type: infantry, strength: unknown, claim: "050.53" }
+      - { id: 6th-division, type: infantry, strength: unknown, claim: "050.53" }
+      - { id: guards-division, type: infantry, strength: unknown, claim: "050.53" }
+      - { id: 14th-division, type: infantry, strength: unknown, claim: "050.51" }
+      - { id: 41st-division, type: infantry, strength: unknown, claim: "050.48" }
+      - { id: xv-corps, type: infantry, commander: John Du Cane, strength: "14th, 41st and New Zealand Divisions",
+          claim: "050.51" }
+      - { id: tanks, type: armour, strength: "49 (Kennedy); 31 crossed the German lines", claim: "050.46" }
+      - { id: new-zealand-division, type: infantry, commander: Andrew Russell, strength: unknown, claim: "050.48" }
+      - { id: 47th-division, type: infantry, strength: unknown, claim: "050.25" }
+      - { id: iii-corps, type: infantry, commander: William Pulteney, strength: "50th and 15th Divisions",
+          claim: "050.51" }
+      - { id: 2nd-canadian-division, type: infantry, commander: Richard Turner, strength: unknown, claim: "050.51" }
+      - { id: canadian-corps, type: infantry, commander: Julian Byng, strength: "2nd and 1st Canadian Divisions",
+          claim: "050.56" }
+      - { id: ii-corps, type: infantry, strength: "11th and 18th Divisions",
+          claim: "050.56" }
+  - name: German Empire
+    family: germany
+    units:
+      - { id: german-combles-garrison, type: infantry, strength: unknown, claim: "050.54" }
+      - { id: german-1st-army-east, type: infantry, strength: unknown, claim: "050.53" }
+      - { id: 4th-bavarian-division, type: infantry, strength: unknown, claim: "050.52" }
+      - { id: 3rd-bavarian-division, type: infantry, strength: unknown, claim: "050.52" }
+      - { id: 45th-reserve-division, type: infantry,
+          strength: "Reserve Infantry Regiments 211 and 210", claim: "050.52" }
+      - { id: german-7th-8th-divisions, type: infantry, strength: "7th and 8th Divisions", claim: "050.56" }
+      - { id: 26th-reserve-division, type: infantry, strength: "Württemberg Infantry Regiment 180 in Thiepval",
+          claim: "050.56" }
+phases:
+  - page: the-september-offensive-flers
+    title: "Flers and Courcelette"
+    opens: >-
+      15 September, before the attack. On the right the French Sixth Army stands south of Combles, beside the
+      valley (reconstruction: the French 2nd Division attacks Combles with the British on 25 September, 050.54;
+      Bouchavesnes, its gain of 12 September, 050.42, lies off the field to the south-east). The Fourth Army stands
+      on the ridge from Ginchy to High Wood, from right to left (050.51): XIV Corps (56th, 6th and Guards
+      Divisions) by Ginchy, XV Corps with the 14th, 41st and New Zealand Divisions from Delville Wood towards High
+      Wood, with the tanks among them, and III Corps with the 47th Division at High Wood and the 50th and 15th
+      Divisions to its left before Martinpuich. On the Reserve Army's right the 2nd Canadian Division stands astride
+      the Albert–Bapaume road before Courcelette (050.51). The German 1st Army faces them (050.58): the 4th Bavarian
+      Division opposite Delville Wood and before Flers, the 3rd Bavarian Division at High Wood and Martinpuich, the
+      45th Reserve Division at Courcelette (050.52).
+    moves:
+      - { unit: xiv-corps, does: "attacks north-east from Ginchy towards Morval and Lesbœufs and gains little:
+          both are still German until 25 September", basis: reconstruction,
+          why: "the phase after it: Morval and Lesbœufs fall to the 5th, 6th and Guards Divisions on 25 September
+          (050.53)" }
+      - { unit: tanks, does: "go forward with the infantry, the first tanks in battle; of 49, 31 cross the German
+          lines by Kennedy's count, fewer by others; D16 drives into Flers ahead of the 122nd Brigade", basis: sourced, claim: "050.46" }
+      - { unit: 41st-division, does: "takes Flers behind tank D16", basis: sourced, claim: "050.48" }
+      - { unit: 14th-division, does: "attacks on the 41st Division's right, from beside Delville Wood towards the
+          Gueudecourt road", basis: reconstruction,
+          why: "its place in XV Corps (050.51) beside the 41st Division's goal, Flers (050.48)" }
+      - { unit: new-zealand-division, does: "takes the Switch Line and the Flers trenches beside it, between
+          Delville Wood and High Wood", basis: sourced, claim: "050.48" }
+      - { unit: 47th-division, does: "takes High Wood, where several hundred Germans surrender", basis: sourced,
+          claim: "050.25" }
+      - { unit: iii-corps, does: "overruns Bavarian Infantry Regiment 17 and takes Martinpuich", basis: sourced,
+          claim: "050.52" }
+      - { unit: 2nd-canadian-division, does: "takes the sugar factory in the morning; in the evening the 22nd and
+          25th Battalions take Courcelette and hold it for three days and nights", basis: sourced, claim: "050.49" }
+      - { unit: 4th-bavarian-division, does: "is overrun opposite Delville Wood and loses Flers", basis: sourced,
+          claim: "050.52" }
+      - { unit: 3rd-bavarian-division, does: "loses High Wood and Martinpuich", basis: sourced, claim: "050.52" }
+      - { unit: 45th-reserve-division, does: "loses Courcelette and counter-attacks it", basis: sourced,
+          claim: "050.49" }
+    decides: >-
+      The Fourth Army crosses the ridge and goes about 2,500 yards forward, about 3,500 in the centre beyond Flers
+      and Courcelette, and takes High Wood, but meets a new German line on the high ground beyond: no breakthrough
+      (050.47, 050.58). The Canadian Corps and the New Zealand Division fight their first battle on the Somme
+      (050.50).
+  - page: the-september-offensive-thiepval
+    title: "Morval and Thiepval"
+    opens: >-
+      25 September. The Fourth Army stands on the line it won from 15 September, before Morval, Lesbœufs and
+      Gueudecourt (reconstruction: the line of 15 September, 050.47, and the villages it takes now, 050.53). From
+      right to left: the French 2nd Division south of Combles and the British 56th Division north-west of it, the
+      German garrison in Combles between them (050.54); the 5th Division before Morval, the 6th and Guards
+      Divisions before Lesbœufs (050.53); XV Corps before Gueudecourt (reconstruction: its place in the centre at
+      Flers, 050.48, 050.51, with Gueudecourt the village beyond). The German 1st Army holds Morval, Lesbœufs and
+      Gueudecourt (050.53). In the west the Reserve Army stands from Courcelette to below the Schwaben Redoubt: the
+      Canadian Corps (2nd and 1st Canadian Divisions) on the right and II Corps (11th and 18th Divisions) on the
+      left, facing the German 7th and 8th Divisions and the 26th Reserve Division, with Württemberg Infantry
+      Regiment 180 in Thiepval (050.56).
+    moves:
+      - { unit: 5th-division, does: "takes Morval, 25 September", basis: sourced, claim: "050.53" }
+      - { unit: 6th-division, does: "takes Lesbœufs with the Guards Division, 25 September", basis: sourced,
+          claim: "050.53" }
+      - { unit: guards-division, does: "takes Lesbœufs with the 6th Division, 25 September", basis: sourced,
+          claim: "050.53" }
+      - { unit: xv-corps, does: "takes Gueudecourt, 26 September", basis: reconstruction,
+          why: "050.53 gives Gueudecourt to the Fourth Army on 26 September and no division; XV Corps stands before
+          it (050.51)" }
+      - { unit: french-2nd-division, does: "enters Combles from the south-east in the night of 25/26 September",
+          basis: sourced, claim: "050.54" }
+      - { unit: 56th-division, does: "closes on Combles from the north-west with the French", basis: sourced,
+          claim: "050.54" }
+      - { unit: german-combles-garrison, does: "leaves Combles; part of it is caught before it gets away",
+          basis: sourced, claim: "050.54" }
+      - { unit: ii-corps, does: "attacks north on 26 September and takes Thiepval; its last corner falls on the
+          morning of the 27th", basis: sourced, claim: "050.55" }
+      - { unit: canadian-corps, does: "attacks north from Courcelette on II Corps' right, 26 September",
+          basis: sourced, claim: "050.56" }
+      - { unit: 26th-reserve-division, does: "loses Thiepval, held since 1914", basis: sourced, claim: "050.55" }
+    decides: >-
+      The Fourth Army's advance of 25 September is its deepest since 14 July, and Combles falls between the British
+      and the French (050.53, 050.54). Thiepval, which beat off every attack on 1 July, is taken on 26–27 September
+      (050.55). The ground taken in September is large by Somme standards, but no decisive victory is won (050.58).
+card:
+  site: "The ridge from Thiepval to Combles, north of the Somme"
+  sides:
+    - { name: France, family: france, commanders: [Ferdinand Foch, Émile Fayolle, Alfred Micheler] }
+    - { name: British Empire, family: britain, commanders: [Douglas Haig, Henry Rawlinson, Hubert Gough],
+        strength: "Fourth and Reserve Armies, with 49 tanks (Kennedy)" }
+    - { name: German Empire, family: germany,
+        commanders: [Crown Prince Rupprecht of Bavaria, Fritz von Below, Max von Gallwitz],
+        strength: "1st Army",
+        casualties: "about 130,000 in September (Wikipedia, Flers–Courcelette) or about 135,000 for the 1st and
+          2nd Armies (Wikipedia, Morval)" }
+  outcome: "Allied gains: Flers, Courcelette, Morval, Combles and Thiepval taken, no breakthrough"

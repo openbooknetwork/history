@@ -1,0 +1,22 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: fort-souville-1916
+  page: fort-souville
+  phases: false
+  name: Fort Souville
+  date: "11–12 July 1916"
+  site: Fort Souville
+  sides:
+    - name: German Fifth Army
+      family: germany
+      commanders: [Crown Prince Wilhelm]
+      strength: "Holstein (in the Wikipedia article): three divisions"
+    - name: French Second Army
+      family: france
+      commanders: [Robert Nivelle]
+  outcome: "The German attack fails and the fort holds"
+- id: somme-ridge-1916
+  page: the-ridge
+  phases: true
+- id: somme-september-1916
+  page: the-september-offensive
+  phases: true

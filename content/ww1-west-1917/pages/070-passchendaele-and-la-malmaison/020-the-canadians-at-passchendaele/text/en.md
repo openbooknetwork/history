@@ -4,7 +4,7 @@ After the failures of 9 and 12 October, Douglas Haig gives up his larger design 
 
 For it he brings up the Canadian Corps of Arthur Currie from Lens. On 18 October they take over from II Anzac Corps in the low ground below Passchendaele, east of [Gravenstafel](@gravenstafel). In April 1915 the 1st Canadian Division stood on almost this same ground.
 
-Currie insists that the guns come forward and the roads be made good first, asking to wait until 29 October. Haig wants to help the French, who are to attack at La Malmaison on 23 October, and will not wait so long. The opening attack is to go in on 26 October, the second and third on 30 October and 6 November. In the wet each is to go only a short way, after long preparation.
+Currie insists that the guns come forward and the roads be made good first, asking to wait until 29 October. Haig wants to help the French, who are to attack at La Malmaison on 23 October, and will not wait so long. So there are to be three attacks: on 26 October, on 30 October and on 6 November. In the wet each is to go only a short way, after long preparation.
 
 @image passchendaele-mud-guns
 

@@ -4,4 +4,4 @@ At 3.10 fresh troops go down the eastern slope: the 4th Australian Division from
 
 On 10 June Crown Prince Rupprecht decides to give up the ground below the ridge. In the night of 10/11 June the Germans fall back from the Blauwepoortbeek to a line from [Klein Zillebeke](@messines-the-far-slope-klein-zillebeke) to [Deulemont](@messines-the-far-slope-deulemont). With the withdrawal the battle all but ends; whether German counter-attacks go on after it is disputed. By 14 June British posts are out without resistance, and the whole salient is British.
 
-The losses are disputed. The Australian official historian, Charles Bean, puts the British losses at about 26,000, more than half of them in II Anzac Corps; the British official history gives 24,562 from 1 to 12 June. Bean puts the German losses at about 23,000 from their own records; British headquarters estimated 39,000.
+The losses are disputed. By one count the British lose about 26,000 men, more than half of them in II Anzac Corps; by another 24,562 from 1 to 12 June. The Germans lose about 23,000 by their own records; British headquarters estimates 39,000.

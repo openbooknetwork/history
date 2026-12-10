@@ -1,6 +1,6 @@
 After the August attacks the fighting at [Ypres](@ypres-steps) stops for about three weeks. Day after day of warm sun slowly dries the mud of the crater field. Douglas Haig, the British commander-in-chief, has given the main attack to Herbert Plumer, whose Second Army took the Messines ridge in June, with Hubert Gough's Fifth Army on its left. Their aim is the [Gheluvelt plateau](@gheluvelt-plateau-steps), the high ground east of the city where Gough failed twice in August.
 
-@image plumer-portrait
+@image plumer-portrait-1917
 
 More heavy guns, taken from the British armies further south, now stand facing the plateau. No gun can cross the crater field until a way is laid for it, so from 7 to 19 September almost all the engineers of the Australian I Anzac Corps build tracks, plank roads and light railways for guns and shells.
 

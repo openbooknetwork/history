@@ -6,7 +6,7 @@ By the end of March 1917 the British and French have come up to the Siegfried po
 
 Farther south, between 1 and 4 April, the French Third Army takes some of the German defences that still stand before the line near [Saint-Quentin](@saint-quentin-april). Near Soissons a French attack on 1 April reaches the edge of Laffaux and Vauxaillon.
 
-At [Arras](@arras-guns) British guns have shelled Vimy Ridge since 20 March, and on 4 April the bombardment of the rest of the front opens. The British attack there is meant to draw German reserves away from the Aisne before Nivelle strikes.
+At [Arras](@arras-guns) British guns have shelled Vimy Ridge since 20 March, and on 4 April the bombardment of the rest of the front opens.
 
 On 6 April the United States declares war on Germany. The American army is far from ready for a war overseas and has no troops in France.
 

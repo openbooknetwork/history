@@ -1,6 +1,6 @@
 The French government has lost faith in Robert Nivelle, but to dismiss him at once would tell the world that the battle on the Aisne was a disaster. At the end of April it calls Philippe Pétain to [Paris](@paris) as chief of the general staff, a step towards Nivelle's removal. The two clash at once: Pétain objects to the attack on Brimont in Nivelle's orders for 4 May, and the government has it put off.
 
-@image petain-1917
+@image petain-may-1917
 
 At a conference in Paris on 4 May the British urge the French to keep attacking, and both governments agree that attempts to break straight through are out of the question. Instead, attacks with limited aims are to be prepared, the method Pétain favours.
 

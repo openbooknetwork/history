@@ -6,8 +6,8 @@ From mid July the British guns pound the German lines east of Ypres. By one acco
 
 The ground under the shells is low. A ridge runs from Messines north-east past the [Gheluvelt plateau](@gheluvelt-plateau) to [Passchendaele](@passchendaele). The Germans hold all of it but the Messines end, taken in June, and [Pilckem Ridge](@pilckem-ridge) besides. The flat land below stays dry only while its streams, canals and ditches are kept clear. A great part of that drainage has been wrecked since 1914, and the shelling is tearing up the ground.
 
-The Germans wait in depth. Each regiment in the front line has its three battalions one behind another. A thinly held forward zone is to slow and wear down the attackers before they reach the main battle zone behind it, where the real fight is to be. Concrete pillboxes dot the positions, placed to cover one another with their fire. Behind the Menin and Passchendaele ridges wait the divisions kept for counter-attack, with most of each held further back still.
+The Germans wait in depth. Each regiment in the front line has its three battalions one behind another. A thinly held forward zone is to slow and wear down the attackers before they reach the main battle zone behind it, where the real fight is to be. Pillboxes built of concrete dot the positions, placed to cover one another with their fire. Behind the Menin and Passchendaele ridges wait the divisions kept for counter-attack, with most of each held further back still.
 
-@image ypres-pillbox-1917
+@image ypres-pillbox-july-1917
 
 Field Marshal Sir Douglas Haig, the British commander-in-chief, would rather not wait, but haze hampers the gunners, and the army commanders ask for more time, above all General François Anthoine of the French First Army on the British left. Haig delays the attack to 28 July. When Anthoine begs for three more days, Haig moves it to 31 July, and the bombardment goes on.

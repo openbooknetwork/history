@@ -1,4 +1,4 @@
-On 16 March 1917, the first marching day of Alberich, the main German retreat begins, and the last demolitions with it. On 17 March the salient from Arras to the Aisne is given up. On 18 March the main body reaches the Siegfried position, while outpost villages in front of it stay in German hands.
+On 16 March 1917, the first marching day of Alberich, the main German retreat begins, and the last demolitions with it. On 17 March the salient from Arras to the Aisne is given up. Between 18 and 20 March the main body reaches the Siegfried position, while outpost villages in front of it stay in German hands into April.
 
 At dawn on 17 March an Australian battalion, the 30th, finds the German trenches before [Bapaume](@bapaume-entered) empty. Its men are in the streets of the old town soon after seven in the morning. Many houses have just been blown down, and smoke from burning ones fills the streets. British troops reach [Péronne](@peronne) on 17–18 March.
 

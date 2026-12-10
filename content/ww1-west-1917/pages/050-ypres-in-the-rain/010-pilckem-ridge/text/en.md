@@ -2,7 +2,7 @@ For two weeks the British guns have pounded the German lines east of [Ypres](@yp
 
 @image gough-portrait
 
-Against them stands the German 4th Army of General Friedrich Sixt von Armin, in the army group of Crown Prince Rupprecht of Bavaria. Its new chief of staff, Fritz von Lossberg, wants the front held, and what is lost won back by counter-attack. The front zone is held thinly, from concrete pillboxes and machine-gun nests that cover one another. Behind it wait the counter-attack divisions, ready to fall on the attackers once the forward garrisons have slowed and thinned them. The strongest guns and divisions stand behind the Gheluvelt plateau, the highest ground east of Ypres, round the village of [Gheluvelt](@gheluvelt), where the British II Corps must attack.
+Against them stands the German 4th Army of General Friedrich Sixt von Armin, in the army group of Crown Prince Rupprecht of Bavaria. Its new chief of staff, Fritz von Lossberg, wants the front held: what is lost is to be won back by the counter-attack divisions waiting behind the thin forward zone of pillboxes. The strongest guns and divisions stand behind the Gheluvelt plateau, the highest ground east of Ypres, round the village of [Gheluvelt](@gheluvelt), where the British II Corps must attack.
 
 @image ypres-pillbox-1917
 

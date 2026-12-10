@@ -1,0 +1,40 @@
+round: 1
+fixed: {texts: 3, maps: 0, zones: 0, battle: 0, images: 0}
+sent_back: {texts: 0, maps: 0, zones: 0, battle: 0, images: 0}
+fixes:
+  - "the-retreat-to-the-siegfried-position: the end of the retreat, disputed (010.21), is now 'By 18 to 20 March',
+    with the outposts held into April."
+  - "petains-answer: 'since 15 May' is now 'since mid-May' (030.17, disputed: 15 or 16 May)."
+  - "the-end-of-third-ypres: the claim that the 245,000 to 275,000 left out the Dominion troops is gone; the NAM's
+    near 300,000 is now told as Commonwealth and French losses together (070.33)."
+plan_faults:
+  - file: content/ww1-west-1917/.plan/050-ypres-in-the-rain/battles/pilckem-langemarck-1917.yaml (the card,
+      shared/battles/pilckem-langemarck-1917/battle.yaml)
+    wrong: "The card gives the loss figures of claim 050.14: 31,850 (Haig to the Cabinet), Fifth Army 27,001 and
+      Second Army 4,819, the French 1,300 on 31 July and the German 30,000 for 21 to 31 July."
+    against: "rules.md, Telling, and the ruling on thin claims in decisions.md: no page gives the losses of 050.14,
+      which rests on Wikipedia alone. Proposed: drop them and keep 68,010 (050.19), 24,000 (050.20) and the
+      prisoners (050.15)."
+  - file: content/ww1-west-1917/.plan/060-plumers-steps/battles/plumers-steps-1917.yaml (the card,
+      shared/battles/plumers-steps-1917/battle.yaml)
+    wrong: "The card gives the thin figures of 060.15 (Polygon Wood, Perry 15,375), 060.28 (9 October, Perry 1,253
+      and about 5,700) and 060.23 (German 35,000 for 1 to 10 October)."
+    against: "rules.md, Telling, and decisions.md: these figures are not told. Proposed: drop the three."
+  - file: content/ww1-west-1917/shared/battles/verdun-1917/battle.yaml (a card alone, written by the plan of 050)
+    wrong: "The side 'French Second Army' names Pétain as its commander. Pétain was commander-in-chief. 050.25 has
+      him commit the Second Army, not command it."
+    against: "050.25, Battle_of_Passchendaele.wiki: 'Petain had committed the French Second Army to an attack'.
+      Proposed: name the side 'French' or leave the Second Army with no commander, since no source gives one."
+unresolved:
+  - "Strict build: passed only with --no-store. The store holds no upload of ww1-west-1917 yet (HTTP 404 for
+    latest.json), so the image markers show as broken pictures in the captures. That is no fault of a producer."
+  - "petains-answer: the number of men shot is open, 23 (Bean), 26 (Pedroncini), 57 (Loez) or 40 to 62 (Doughty);
+    the page gives 'from 23 to 62'."
+  - "refusals-behind-the-aisne, the-height-of-the-mutinies, petains-answer: what the mutinies were, their count
+    and Pétain's part stay open, told as open (030.6, 030.13, 030.18, 030.19)."
+  - "the-end-of-third-ypres: whether Third Ypres was worth its cost and the losses of each side are open, told with
+    both views (070.33, 070.35)."
+  - "pilckem-langemarck-langemarck: whether the August rain could have been foreseen is open, told both ways
+    (050.22)."
+  - "cambrai-the-counter-attack: what the British kept by 7 December is open (080.31); the text gives both
+    accounts, and the map draws the strip kept."

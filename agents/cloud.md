@@ -11,8 +11,10 @@ Every point where the overseer waits for the user is yours to rule: a section th
 the positions would be a guess. Write each ruling where its task's file says, and also into `decisions.md` as
 `cloud ruling: <what> — <reason>`, so the review reads them in one place.
 
-An address the researcher cannot fetch is ruled the same way: the section goes on with what was read, and the
-unread address goes into `decisions.md` as a `cloud ruling`.
+A source of the story's lists that `harita sources` cannot fetch is no ruling of yours: the run is aborted before
+its first launcher, as "Every source, or no run" in `/build-story` says. An address a researcher finds during the
+research and cannot fetch is ruled as above: the section goes on with what was read, and the unread address
+goes into `decisions.md` as a `cloud ruling`.
 
 The read on a phone moves after the pull request: the user pulls the branch and reads the story with
 `npm run dev -- --story <story>`. The story is a draft, so a dev server that names no story leaves it out.

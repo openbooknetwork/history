@@ -56,6 +56,12 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   ends with status 1, run no launcher: ask the user in "Local", and abort with the lines it printed in "Away" and
   "Cloud". After the unpack, in every mode, run `./node_modules/.bin/harita sources $story` where
   `content/$story/wikipedia.urls` exists: a pack carries no reference.
+- **Every source, or no run.** `harita sources` ends with a line such as `31 fetched, 0 kept, 32 failed`. Where
+  it names a source that failed, run no launcher: the claims would be written without it, and no later check
+  sees that. In "Local", show the user the failed addresses and the file names the command prints for them, to
+  save from a browser into `.references/`, and wait. In "Away" and "Cloud", abort with those lines: open no pull
+  request where nothing was made. A source the user rules out is taken off `references.urls` by the user, never
+  by you. The run goes on only when `harita sources` reports `0 failed`.
 - **Run.** Then run the launcher for each workflow in turn, as "The run" in agents/overseer.md says. Run the
   launcher in the background, with its output in a file, and read the file's last lines when it ends.
 - **Your own tasks.** The launcher starts an agent for the `overseer` tasks too. Give it the rulings with

@@ -8,7 +8,7 @@
 ## Left open in the story
 
 - 070: `new-men-in-command` tells mid- and late December (Nivelle named on 12 or 13 December, Joffre a marshal on 26 December) and `verdun-15-december` then goes back to 15 December. The reader and the story auditor both name it as a fault of the page list; the auditor proposes to swap the two pages.
-- 050: the card `somme-september-1916` runs 3–27 September and its lead page tells the fighting of 3–12 September, against "the lead page stops where the fighting starts". The auditor proposes to date the card 15–27 September. The lead-page check of the branch `lead-page-check` would have caught it at plan time; this branch does not hold it.
+- 050: the card `somme-september-1916` runs 3–27 September and its lead page tells the fighting of 3–12 September, against "the lead page stops where the fighting starts". The auditor proposes to date the card 15–27 September. The lead-page check of the branch `lead-page-check` would not have caught it: it tests dates after the first phase opens, and this fighting stands before it. The cause is in the battle plan: the battle is dated 3–27 September and its first phase opens on 15 September, so twelve days of fighting have no phase page and only the lead page can tell them. Missing: a check that the first phase opens where the battle's dates open.
 - 070 `map.yaml`: `the-two-battlefields` leaves out `belgium-free-1915`, so free Belgium is bare on one page.
 - names.yaml has no row for "Pals", so the text writes "pals battalions" where rules.md writes "a Pals battalion".
 - The image `souilly-town-hall` shows on two pages, `petain-takes-command` and `the-sacred-way`: it is the image of the marker `souilly`, which stands on both.

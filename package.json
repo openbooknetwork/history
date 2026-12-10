@@ -6,7 +6,8 @@
     "build": "harita build",
     "dev": "harita dev",
     "postinstall": "node scripts/patches.mjs",
-    "test": "node --test scripts/"
+    "test": "node --test scripts/",
+    "worktree": "node scripts/worktree.mjs"
   },
   "dependencies": {
     "@openbooknetwork/harita": "^0.15.2",

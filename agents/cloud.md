@@ -57,7 +57,8 @@ build stops at the first of them. At `story` run `./node_modules/.bin/harita bui
 
 ## Commits
 
-You make the commits, on the session's branch and never on `main`. Make them with
+You make the commits, on the story's branch, which is named by the story's id, and never on `main`. Where the
+session started on another branch, `/build-story` switched to the story's before the first run. Make them with
 `uv run python -m story.tools.save <story> --shared --message "<text>" --push [--also <path> ...]`, the one
 program that runs `git add`, `commit` and `push`. No other agent runs a `git` command that writes. Give `--shared`
 in every save: it takes what the story's agents change outside its folder, which is `site.yaml`, `content/shared/`
@@ -79,7 +80,7 @@ At the end of each step:
 4. Save with the step's name in the message, `--shared`, `--also transcripts-pack packs`, and `--push`. The branch then
    reads as the plan unfolded, and a container that is taken away loses one step at the most.
 
-Where the session started on a branch that holds a folder `packs/<kind>/<story>/`, of any kind, unpack it before
+Where the story's branch holds a folder `packs/<kind>/<story>/`, of any kind, unpack it before
 `harita sources` and the launcher's first run, as "Packs" says. Where the unpack ends with status 1, abort: nobody is
 there to ask.
 
@@ -106,7 +107,7 @@ Open the pull request when the story passes `story`, or when the launcher ends w
 clear, or when you abort after a launcher has run, as "Tools that fail later" in `/build-story` says.
 
 1. Push the branch.
-2. Open the pull request yourself, into the branch the session started from, with the built-in GitHub tools or
+2. Open the pull request yourself, into `main`, with the built-in GitHub tools or
    `gh api repos/{owner}/{repo}/pulls`: `gh pr create` is refused in a cloud session. Open it as a draft, always:
    the story has no images yet.
 3. Its text lists every `cloud ruling` of `decisions.md`, what was left out, every task the launcher left with its

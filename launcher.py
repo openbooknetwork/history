@@ -2,7 +2,7 @@
 model call of its own: it reads the statuses from Winslow and starts each agent as a `claude -p` process of its
 own, which ends when its work is done. Run from the root of the repository, with the Winslow server running:
 
-    uv run winslow serve --endpoints mcp ws --port 8866
+    uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"
     uv run python launcher.py <workflow> <story> [--session <id>] [--every 20] [--most 8] [--dry-run]
                               [--images later]
 
@@ -24,6 +24,7 @@ story without it finds them. It is an option of the `build` workflow alone, and 
 import argparse
 import asyncio
 import json
+import os
 import re
 import subprocess
 import time
@@ -36,7 +37,17 @@ from types import SimpleNamespace
 from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 
-URL = "http://127.0.0.1:8866/mcp"
+def port():
+    """The port of this checkout's Winslow server: `WINSLOW_PORT`, else the number in the file `.winslow/port`
+    that `scripts/worktree.mjs` writes into a worktree, else 8866, the main checkout's. `scripts/winslow-port.sh`
+    prints the same, and `.mcp.json` names the server by `WINSLOW_PORT`."""
+    named = os.environ.get("WINSLOW_PORT") or (PORT_FILE.read_text().strip() if PORT_FILE.is_file() else "")
+    return int(named) if named.isdigit() else 8866
+
+
+PORT_FILE = Path(".winslow/port")
+PORT = port()
+URL = f"http://127.0.0.1:{PORT}/mcp"
 ROLES = Path(".claude/agents")
 LOGS = Path(".winslow/local/agents")
 REVIEWS = Path(".winslow/local/reviews")
@@ -203,8 +214,9 @@ class Launcher:
             # what the agent says of itself goes beside its result, never into it: a warning of Claude Code, such
             # as one of a workspace that is not trusted, would leave the result no JSON
             with result, log.with_suffix(".err").open("w") as said:
+                # the agent is given the server in its command; the port goes with it too, for what it starts itself
                 agent.process = subprocess.Popen(command(role, dispatch), stdin=subprocess.DEVNULL, stdout=result,
-                                                 stderr=said)
+                                                 stderr=said, env={**os.environ, "WINSLOW_PORT": str(PORT)})
         except OSError as err:
             # the system refused the command, as with an argument that is too long: the launcher goes on
             self.costs_line(name, agent, {}, None)

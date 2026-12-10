@@ -42,18 +42,40 @@ Each role reads `pages.yaml` and the one file of the plan that is its own, and o
 `scripts/plan-schemas/` holds the schema of each plan file. `uv run python -m story.validators.plan_check <story>`
 checks the plan folder against the schemas, and the files against each other.
 
+## The story's branch
+
+A story is made on the git branch named by its id, `ww1-west-1917` for the story `ww1-west-1917`, from its brief
+to its last page. The branch starts from `main` and is merged into `main`. It has no other name: no `-brief`, no
+`-build`, and no name an agent makes up.
+
+- **On the user's machine** the branch has its own worktree, the folder `../<book>-<story>` beside the main
+  checkout, and the main checkout stays on `main`. `./node_modules/.bin/harita worktree <story>` makes it, from
+  any checkout: the branch where there is none, the folder, the story's files that git ignores, the install, and
+  this book's own setup, `scripts/worktree.mjs`. A second run goes on where the first stopped. The story is
+  built by a Claude session that was started in that folder, and by no other.
+- **Each worktree has its own Winslow server and port.** A server serves the checkout it was started in and no
+  other: its code, its `content/` and its `.winslow/`. The setup writes the worktree's port into `.winslow/port`.
+  `scripts/winslow-port.sh` prints the port of the checkout you are in, 8866 in the main checkout. The user
+  starts the session with `scripts/claude.sh`, which starts the server where none answers and gives Claude Code
+  the port: a bare `claude` in a worktree reaches the main checkout's server.
+- **Before a worktree is removed**, its files that git ignores are saved: `git worktree remove` deletes them, and
+  the sources and the image originals found there are on no other disk. Upload the story, or pack it as "Packs"
+  below says, and only then remove the folder. Never remove one in a run: it is the user's to do.
+- **In a cloud session** there is no worktree: the session works on the branch itself, as `agents/cloud.md` says.
+
 ## The run
 
 The build runs as four Winslow workflows, in this order: `outline`, `pre-plan`, `plan`, `build`. Their code is in
 `workflows/`. The order of the work is the `dependencies` of their tasks, and nothing else holds it. To change the
 order, change those `dependencies`.
 
-The Winslow server must answer on port 8866. On your own machine you start it once, where it does not run
-already. In a cloud session it runs before you start, and you never start a second one: "The server" in
+The Winslow server of this checkout must answer on its port, the one `scripts/winslow-port.sh` prints: 8866 in
+the main checkout and in the cloud. On your own machine you start it once, in the story's folder, where it does
+not run already. In a cloud session it runs before you start, and you never start a second one: "The server" in
 `agents/cloud.md` says what keeps it up. Then run the launcher for each workflow in turn, from the repo root:
 
 ```
-uv run winslow serve --endpoints mcp ws --port 8866    # your own machine only, and only where none answers
+uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"    # your own machine only, and only where none answers
 uv run python launcher.py <workflow> <story> [--session <id>] [--note "<one line for every agent>"]
 ```
 
@@ -271,7 +293,7 @@ work as it stood at the last pack: pack again after the last launcher run, or th
   agent's own record holds its cost. The session: the launcher starts a new one, and the tasks' checks read the work
   and the rounds, so it asks for what the old one asked. An agent that was at work when the launcher stopped: its task
   is asked again from the files it left.
-- **Hand a story on.** `uv run python -m story.tools.pack pack all --story <story>`, on a branch: on `main` it
+- **Hand a story on.** `uv run python -m story.tools.pack pack all --story <story>`, on the story's branch: on `main` it
   refuses, with status 1. Pack when no launcher runs: an agent at work holds a fingerprint that no round names
   yet. A file that is not on this machine stays packed. Never give `--prune` on a machine that has not unpacked:
   it takes every file out that this machine lacks.

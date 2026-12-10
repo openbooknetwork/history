@@ -6,11 +6,11 @@
 #   keep-server.sh stop     stops the loop and the server
 #   keep-server.sh restart  stops the server alone: the loop starts it again within 5 seconds
 #   keep-server.sh status   says whether the loop and the server run, and whether the port answers
-# PORT is 8866 where it is not set. It works from the repo root, whatever folder it is called from. The log is
+# PORT is what scripts/winslow-port.sh prints where it is not set: 8866 in the main checkout. It works from the repo root, whatever folder it is called from. The log is
 # .winslow/local/logs/keep-server.log.
 cd "$(dirname "$0")/.." || exit 2
 SELF="scripts/keep-server.sh"
-PORT="${PORT:-8866}"
+PORT="${PORT:-$(scripts/winslow-port.sh)}"
 LOG=".winslow/local/logs/keep-server.log"
 SERVE="winslow serve --endpoints mcp ws --port $PORT"
 LOOP="keep-server.sh loop $PORT"

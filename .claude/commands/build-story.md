@@ -15,6 +15,23 @@ Build the story `$story` with this repo's pipeline. The arguments as typed: $ARG
 
 You are the overseer. Read agents/overseer.md whole, and follow it. In every mode:
 
+- **The story's branch, first.** The story is built on the branch `$story`, as "The story's branch" in
+  agents/overseer.md says. Before anything else, run `git branch --show-current`.
+  - **Local and Away.** Where it prints `$story`, go on. Where it prints anything else, build nothing here: run
+    `./node_modules/.bin/harita worktree $story`, and stop with the folder it prints and these two lines for the
+    user to type: `cd <folder> && scripts/claude.sh`, then `/build-story` with the arguments as typed. A session
+    cannot move to another folder: its hooks and its Winslow tools are those of the folder it started in. Where
+    the command fails, stop with what it printed. In "Away" this stop comes in the first minute, while the user
+    is still there.
+  - **Cloud.** No worktree. Where it does not print `$story`:
+    `git fetch origin "+refs/heads/$story:refs/remotes/origin/$story"`, then
+    `git switch -c $story --track origin/$story`. Where the fetch found no such branch, and there alone:
+    `git switch -c $story`.
+- **The port.** The Winslow server of this folder answers on the port `scripts/winslow-port.sh` prints, called
+  "the port" below: 8866 in the cloud, and a port of its own in a worktree. `.mcp.json` names the server by
+  `WINSLOW_PORT`, which `scripts/claude.sh` sets as it starts the session: never edit `.mcp.json` for a port.
+  In a worktree, where `echo "$WINSLOW_PORT"` does not print the port, this session reaches another folder's
+  server: stop, and tell the user to start it with `scripts/claude.sh`.
 - **Winslow is reached in three ways only.** You run `launcher.py`, the agents it starts use the
   `mcp__winslow__*` tools, and you use the same tools yourself where your session has them. `.mcp.json` names the
   server, and a session has the tools where the server answered when the session started, or when the session
@@ -24,11 +41,11 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   message and put right what stops it.
 - **No tools, no run.** You run no workflow without your own `mcp__winslow__*` tools: without them you cannot
   check a task, read a roster or end a session. Before anything else of the run, the sources and the first
-  build too, see that the server answers on port 8866, as your mode below says, and that your tools include
+  build too, see that the server answers on the port, as your mode below says, and that your tools include
   `mcp__winslow__check_tasks` and `mcp__winslow__end_session`. A tool your session lists by its name alone counts.
   Where they do not and the server answers, search your tools for `winslow` once and look again: a session that
   started before the server connects to it then. Where they are still missing, abort: start no launcher, build nothing, and report that the overseer has no Winslow tools,
-  with what `curl -s --max-time 5 -o /dev/null -w "%{http_code}" http://127.0.0.1:8866/mcp` prints.
+  with what `curl -s --max-time 5 -o /dev/null -w "%{http_code}" http://127.0.0.1:<port>/mcp` prints.
 - **Tools that fail later.** Where a call of the tools fails during the run, call it again every 5 minutes, four
   times. Where it still fails, abort: start no other launcher. Read the last lines of the output of the launcher
   that runs: where they say the server `does not answer`, stop that launcher, since it waits without end. Where
@@ -74,8 +91,8 @@ The user is at the terminal. Stop for the user at these points and no others:
 At a stop, say in a few lines what is decided, show what the user has to read, and wait. Between stops do not
 ask: run the workflows.
 
-The server is yours to start. Where `curl -s -o /dev/null http://127.0.0.1:8866/mcp` fails, run
-`uv run winslow serve --endpoints mcp ws --port 8866` in the background. Where you then have no `mcp__winslow__*`
+The server is yours to start. Where `curl -s -o /dev/null http://127.0.0.1:<port>/mcp` fails, run
+`uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"` in the background. Where you then have no `mcp__winslow__*`
 tools, ask the user once to type `/mcp` and connect `winslow`. Where you still have none after that, abort.
 
 Commits are the user's. At each stop, and as each workflow ends, give the user one commit command that names the
@@ -95,7 +112,7 @@ launcher leaves that you cannot clear.
   agents/outline.md say, from the story's id and anything the user typed with it, and `story.yaml` with it.
 - Write each ruling where its task's file says, and into `decisions.md` as `away ruling: <what> — <reason>`, so
   the user reads them in one place.
-- The rest of agents/cloud.md does not apply: no branch, no commit, no push and no pull request. Commits are the
+- The rest of agents/cloud.md does not apply: no commit, no push and no pull request. Commits are the
   user's. Leave the work in the working folder.
 - End with the report of every mode, then the `away ruling` lines, and one commit command that names the paths of
   what changed.
@@ -119,7 +136,7 @@ Nobody is at the terminal. Read agents/cloud.md too and follow both.
   `./node_modules/.bin/harita sources $story` where `wikipedia.urls` exists, then one build of the story, so no
   agent starts cold.
 - Rule on every point where the notes wait for the user, as agents/cloud.md says. Take the careful side.
-- As each step ends, save as "Commits" in agents/cloud.md says. Never commit on `main` or on the branch the
-  session started from, and never push to either.
+- As each step ends, save as "Commits" in agents/cloud.md says. Commit on the branch `$story` alone, and never
+  commit on `main` or push to it.
 - When the story passes `story`, or the launcher ends with work you cannot clear: open the pull request as "The
   pull request" in agents/cloud.md says, and give its link in your last lines.

@@ -6,4 +6,4 @@ At [Thiepval](@the-somme-opening-the-north-thiepval) X Corps fails. The 36th Div
 
 At [Gommecourt](@the-somme-opening-the-north-gommecourt), where the Guard Corps of [Karl von Plettenberg](@the-somme-opening-the-north-plettenberg) holds the line, VII Corps attacks to draw German strength away from the main attack. The 56th Division reaches the third German trench and is driven out by evening, and the 46th finds the wire uncut.
 
-From the road to Gommecourt the British take almost nothing: only the Leipzig Redoubt, near Thiepval, stays in their hands. Most of the day's British losses fall here: about 57,000 men, more than 19,000 of them dead, the worst day in the history of the British army.
+From the road to Gommecourt the British take almost nothing: only the Leipzig Redoubt, near Thiepval, stays in their hands. Most of the day's British losses fall here, of about 57,000 men in all, more than 19,000 of them dead, on the worst day in the history of the British army.

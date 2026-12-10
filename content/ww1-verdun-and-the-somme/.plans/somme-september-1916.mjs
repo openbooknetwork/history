@@ -71,7 +71,7 @@ writePlan(page('031-the-september-offensive-flers', 'The September Offensive: Fl
       unit('france', 'infantry', [-5200, 3900], 1800, 450, A1, 'sixth-army', 'French Sixth Army under Émile Fayolle, south of Combles'),
       unit('britain', 'infantry', [-2800, 1900], 2200, 450, A1, 'xiv-corps', 'XIV Corps under the Earl of Cavan: the 56th, 6th and Guards Divisions'),
       unit('britain', 'infantry', [-700, 1800], 800, 450, A1, '14th-division', '14th Division, XV Corps under John Du Cane'),
-      unit('britain', 'armour', [100, 1400], 400, 400, A1, 'tanks', 'The tanks: 49, of which 31 crossed the German lines (Kennedy); D16 drives into Flers'),
+      unit('britain', 'armour', [100, 1400], 400, 400, A1, 'tanks', 'The tanks: 49, of which 31 cross the German lines by one count; D16 drives into Flers'),
       unit('britain', 'infantry', [1100, 600], 850, 450, A1, '41st-division', '41st Division, XV Corps under John Du Cane: takes Flers'),
       unit('britain', 'infantry', [-300, -1300], 900, 450, A1, 'new-zealand-division', 'New Zealand Division under Andrew Russell, XV Corps: takes the Switch Line'),
       unit('britain', 'infantry', [-300, -2700], 850, 450, A1, '47th-division', '47th Division, III Corps: takes High Wood'),

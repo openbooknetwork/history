@@ -162,7 +162,7 @@ function page(dir, title, date, when, sources) {
       water,
       works: [
         { side: 'france', path: [PL.bras, [5.405, 49.218], PL.douaumontVillage, [5.452, 49.214], PL.vaux, [5.482, 49.192], PL.eix],
-          width: 90, style: 'trench', id: 'bras-eix-line', name: 'The line XXX Corps is ordered to hold: Bras, Douaumont, Vaux, Eix' },
+          width: 90, style: 'trench', id: 'bras-eix-line', name: 'The line XXX Corps is ordered to hold: Bras, the villages of Douaumont and Vaux, Eix' },
       ],
       units: [
         unit('germany', 'artillery', [5.395, 49.257], 2500, 750, S, 'german-artillery', 'German guns under Schmidt von Knobelsdorf: shells fall short among their own infantry'),
@@ -185,9 +185,9 @@ function page(dir, title, date, when, sources) {
     markers: {
       [`${id}-chenot`]: mark(PL.fortDouaumont, 'Chenot', 'His crew taken with the fort', 'france', 'user'),
       [`${id}-regiment-24`]: mark([5.43, 49.247], 'Brandenburgers', '24th regiment: Côte 347 taken', 'germany', 'swords'),
-      [`${id}-douaumont-village`]: mark([5.4262, 49.2236], 'Douaumont', 'Still French', 'france'),
+      [`${id}-douaumont-village`]: mark([5.4262, 49.2236], 'Douaumont village', 'Still French', 'france'),
       [`${id}-bras`]: mark(PL.bras, 'Bras', 'West end of the line', 'france'),
-      [`${id}-vaux`]: mark(PL.vaux, 'Vaux', 'On the line', 'france'),
+      [`${id}-vaux`]: mark(PL.vaux, 'Vaux village', 'On the line', 'france'),
       [`${id}-eix`]: mark(PL.eix, 'Eix', 'East end of the line', 'france'),
     },
   });

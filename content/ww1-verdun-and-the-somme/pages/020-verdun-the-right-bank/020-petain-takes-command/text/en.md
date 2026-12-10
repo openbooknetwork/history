@@ -1,4 +1,4 @@
-By the evening of 24 February the Germans have driven the French out of their second line north of [Verdun](@verdun-1916). That evening General Édouard de Castelnau, chief of staff to the French commander-in-chief, Joseph Joffre, advises Joffre to send the French Second Army under General Philippe Pétain. Joffre orders Pétain to defend the fortified region.
+By the evening of 24 February the Germans have driven the French out of their second line north of [Verdun](@verdun-1916). That evening Castelnau, chief of staff to Joffre, the French commander-in-chief, advises him to send the French Second Army under General Philippe Pétain. Joffre orders Pétain to defend the fortified region.
 
 @image petain-1916
 

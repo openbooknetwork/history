@@ -6,8 +6,8 @@ flank of the German advance and cost it heavy losses.
 About two weeks into the offensive, Erich von Falkenhayn, the German Chief of the General Staff, decides to put
 right his mistake and take these heights. On 29 February Konstantin Schmidt von Knobelsdorf, chief of staff of the
 Fifth Army, gets two more divisions from the reserve of the high command. He promises to finish the attack on the
-right bank once the heights are taken. Crown Prince Wilhelm, heir to the German throne, commands the Fifth Army in
-name, but the real command is Knobelsdorf's.
+right bank once the heights are taken. Crown Prince Wilhelm commands the Fifth Army in name,
+but the real command is Knobelsdorf's.
 
 Two reserve corps, the VI and the X, are given the goal. From the heights they are to take, the French guns can
 be destroyed: their line runs over [Côte 304](@cote-304) and [Le Mort-Homme](@le-mort-homme), with one end south

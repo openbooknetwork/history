@@ -145,8 +145,8 @@ const FLEURY = [5.375, 49.170, 5.495, 49.235];
         unit('france', 'infantry', off(T.cote265, -400, -650), 1800, 700, N, 'french-42nd-division', 'French 42nd Division on Le Mort-Homme'),
         brigadeOnCote295,
         guns,
-        unit('germany', 'infantry', [5.452, 49.2155], 2400, 700, 200, 'german-vaux-attack', 'German troops attacking near Vaux'),
-        unit('france', 'infantry', [5.452, 49.2005], 2400, 700, 20, 'french-5th-division', 'French 5th Division before Vaux'),
+        unit('germany', 'infantry', [5.452, 49.2155], 2400, 700, 200, 'german-vaux-attack', 'German troops attacking near the village of Vaux'),
+        unit('france', 'infantry', [5.452, 49.2005], 2400, 700, 20, 'french-5th-division', 'French 5th Division before the village of Vaux'),
       ],
       arrows: [
         arrow('germany', [[5.128, 49.238], [5.140, 49.233], off([5.151, 49.2225], -100, 400)], 160, 'bavarians-woods', '20 March: the 11th Bavarian and 11th Reserve divisions take the two woods'),
@@ -162,7 +162,7 @@ const FLEURY = [5.375, 49.170, 5.495, 49.235];
       [`${id}-bethincourt`]: mark(off(T.bethincourt, 1400, 600), 'Béthincourt', 'Taken 8 April', 'germany', 'house'),
       [`${id}-cote-304`]: mark(off(T.cote304, 0, -1400), 'Côte 304', 'Still French', 'france', 'mountain'),
       [`${id}-gallwitz`]: mark([5.180, 49.2600], 'Gallwitz', 'Attack Group West', 'germany'),
-      [`${id}-vaux`]: mark([5.476, 49.2085], 'Vaux', 'Attacks thrown back', 'france', 'house'),
+      [`${id}-vaux`]: mark([5.476, 49.2085], 'Vaux village', 'Attacks thrown back', 'france', 'house'),
     },
   });
 }

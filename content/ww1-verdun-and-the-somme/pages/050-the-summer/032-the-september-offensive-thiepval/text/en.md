@@ -14,6 +14,6 @@ heavy, close bombardment and new infantry tactics bring II Corps into the villag
 morning of the 27th.
 
 September is the costliest month of the battle for the German armies on the Somme: about 130,000 casualties by one
-count, or about 135,000 for the 1st and 2nd Armies by another. The British and the French have taken Flers,
-Courcelette, Morval, Combles and Thiepval, much ground by the measure of the Somme. But the breaks at Bouchavesnes
-and Flers stay local, a new German line stands on the high ground beyond, and no decisive victory is won.
+count, or about 135,000 for the German First and Second Armies by another. The British and the French have
+taken Flers, Courcelette, Morval, Combles and Thiepval, much ground by the measure of the Somme. But the breaks at
+Bouchavesnes and Flers stay local, a new German line stands on the high ground beyond, and no decisive victory is won.

@@ -1,0 +1,31 @@
+round: 1
+fixed: {texts: 1, maps: 0, battle: 3, zones: 0, images: 0}
+sent_back: {texts: 0, maps: 0, battle: 0, zones: 0, images: 0}
+fixes:
+  - "texts 070, verdun-15-december: 'Before Nivelle leaves Verdun for his new command' rests on no source; reworded (070.2)."
+  - "battle 020 verdun-the-right-bank-1916: the line Bras–Eix runs through the villages of Douaumont and Vaux; text, two marker labels and the work's name now say so (names.yaml rule)."
+  - "battle 030 verdun-left-bank-1916: 'Vaux' alone made 'the village of Vaux' in text, marker and unit names."
+  - "battle 050 somme-september-1916: the tanks' unit named Kennedy in the past tense; now 'by one count'."
+plan_faults:
+  - file: content/ww1-verdun-and-the-somme/.plan/070-the-winter/pages.yaml
+    wrong: "new-men-in-command (Nivelle named 12 or 13 December, Joffre Marshal 26 December) stands before verdun-15-december (15–17 December), so the dates run back."
+    against: "Battle_of_Verdun.wiki line 217 (070.7); Joseph_Joffre.wiki line 195 (070.3, 070.4)"
+    propose: "Put verdun-15-december before new-men-in-command."
+  - file: content/ww1-verdun-and-the-somme/.plan/070-the-winter/map.yaml
+    wrong: "the-two-battlefields leaves out belgium-free-1915, so free Belgium is bare between new-men-in-command and the-turnip-winter; plan_check fails on it. The maps check holds the page to map.yaml, so the page follows the plan and the cartographer passes."
+    against: "story/validators/plan_check.py"
+    propose: "Add belgium-free-1915 to the page's zones in map.yaml."
+  - file: content/ww1-verdun-and-the-somme/.plan/names.yaml
+    wrong: "rules.md writes 'a Pals battalion', but names.yaml has no row for Pals, so the names check refuses the capital. The text keeps 'pals battalions'."
+    against: "Pals_battalions article (040.11) writes 'Pals'"
+    propose: "Add a row for Pals battalion."
+  - file: content/ww1-verdun-and-the-somme/.plan/050-the-summer/battles.yaml
+    wrong: "The card somme-september-1916 runs 3–27 September, but its lead page tells the fighting of 3–12 September (Guillemont, Ginchy, Chilly, Bouchavesnes). The lead page should stop where the fighting starts."
+    against: "agents/text.md, 'A battle with phase pages'"
+    propose: "Date the card 15–27 September, so that early September is the lead-in."
+unresolved:
+  - "Strict build passed only with --no-store: the story is not uploaded yet."
+  - "falkenhayns-plan: Falkenhayn's aim and the Christmas memorandum are told as open (010.12, 010.18, 010.19)."
+  - "verdun-cote-304-and-douaumont: Côte 304 falls on 6 May or the Germans cannot hold the crest (030.25); both accounts are told."
+  - "the-ancre: 'the battle of the Somme is over' on 18 November follows the British reckoning (060.40); Philpott puts the real end at 17 March 1917 (060.41, single). Left as told."
+  - "the-two-battlefields: whether the Somme wore the German army down is told as still argued (rules.md)."

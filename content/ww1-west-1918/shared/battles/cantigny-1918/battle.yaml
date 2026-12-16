@@ -1,0 +1,19 @@
+lnglat: [2.491, 49.664]
+name: "Battle of Cantigny"
+date: "28 May 1918"
+result: "American victory: Cantigny taken and held"
+source: https://en.wikipedia.org/wiki/Battle_of_Cantigny
+images: [cantigny-attack-1918]
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Robert Bullard"]
+    strength: "About 3,600 men of the 28th Infantry with support"
+  - name: "Germany"
+    color: germany
+    commanders: ["Oskar von Hutier"]
+    casualties: "About 250 taken prisoner (Zabecki)"

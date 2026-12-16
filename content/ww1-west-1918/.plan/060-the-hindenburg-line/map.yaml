@@ -1,0 +1,103 @@
+# The map of section 060, by page id. The German-held stages follow the pages of map-design.yaml:
+# german-held-1918-09-25 on meuse-argonne, german-held-1918-09-27 on the next three pages, and germany-1918 on
+# spa-and-the-line, whose frame reaches the German border by Spa. The two phase pages of st-quentin-canal-1918 are
+# planned by the battle coordinator and have no entry here. No source gives a line of march for any attack of the
+# section, so the only route is the Canadian crossing, from the canal to the wood the sources name.
+meuse-argonne:
+  bbox: [3.9, 48.95, 5.6, 49.6]
+  zones: [german-held-1918-09-25]
+  markers:
+    montfaucon:
+      name: Montfaucon-d'Argonne
+      what: "the height the 79th Division failed to take on 26 September and took on the 27th (Wikipedia) or in the last days of September (Faulkner)"
+      basis: sourced
+    argonne-forest:
+      name: the Argonne
+      what: "the forest on the left of the American attack of 26 September; the Americans attacked between it and the Meuse"
+      basis: reconstruction
+      why: "The sources name the forest and no point in it; the marker stands at the middle of the forest, on its eastern part where the American left attacked (060.11)."
+    somme-py:
+      name: Sommepy-Tahure
+      what: "where the French Fourth Army went deepest, about 15 km, on 26 September and after"
+      basis: sourced
+  unmarked:
+    Verdun: "the east end of the front of the two armies between Reims and Verdun; a name in the text."
+    Reims: "the west end of that front; a name in the text."
+    the Meuse: "the river is on the map and bounds the American attack on the east."
+    Exermont: "the 35th Division held it briefly; a detail of the text, close to Montfaucon at this frame."
+    Charpentry: "taken by the 35th Division; a detail of the text."
+    the Bois de Montrebeau: "where the 35th Division was pushed back; a detail of the text."
+    Saint-Mihiel: "where the Americans came from, told in 050; no route is drawn, since no source gives one."
+
+canal-du-nord:
+  bbox: [2.75, 49.95, 3.45, 50.35]
+  zones: [german-held-1918-09-27]
+  routes:
+    - id: canadians-1918-canal-du-nord
+      family: canada
+      stations: [the Canal du Nord between Sains-lès-Marquion and Mœuvres, Bourlon Wood]
+      passage: "Battle_of_the_Canal_du_Nord.wiki, \"Tactical plan and preparations\" and \"Battle\"; Veterans Affairs Canada, The Last Hundred Days, \"Key Battles\", Canal du Nord"
+      basis: reconstruction
+      why: "The crossing between Sains-lès-Marquion and Mœuvres (060.21) and the capture of Bourlon Wood (060.24) are sourced; the line between them is drawn straight east from the middle of the dry stretch to the wood, which no source traces."
+  markers:
+    canal-du-nord-crossing:
+      name: Canal du Nord
+      what: "the dry stretch of the canal the Canadian Corps crossed in darkness at 5:20 a.m., 27 September"
+      basis: reconstruction
+      why: "The stretch is sourced as lying between Sains-lès-Marquion and Mœuvres (060.21); the marker stands on the canal midway between the two villages."
+    bourlon-wood:
+      name: Bourlon Wood
+      what: "high ground the Germans used for their guns, taken by the Canadians, 27 September"
+      basis: sourced
+  unmarked:
+    Cambrai: "the aim of the attack, east of the frame's middle; the city is taken in 070, which marks it."
+    Sains-lès-Marquion: "one end of the dry stretch; named in the route and in the text."
+    Mœuvres: "the other end of the dry stretch; named in the route and in the text."
+    Arras: "the Arras battles of 050 share the Canadian loss figure; a name in the text at most."
+
+flanders:
+  bbox: [2.4, 50.6, 3.5, 51.15]
+  zones: [german-held-1918-09-27]
+  markers:
+    ypres-1918:
+      name: Ypres
+      what: "where King Albert's army group attacked after a three-hour bombardment, 28 September"
+      basis: sourced
+    passchendaele-1918:
+      name: Passendale
+      what: "the ground of 1917, given up in the spring, won back from 28 September"
+      basis: reconstruction
+      why: "The sources say much of the ground west of Passchendaele was won back (060.30) and give no point; the marker stands on the village, which names the ground."
+    houthulst-forest-1918:
+      name: Houthulst Forest
+      what: "taken by the Belgians, 28 September onwards"
+      basis: sourced
+  unmarked:
+    Zonnebeke: "taken by the Belgians; a name in the text, close to Ypres and Passendale at this frame."
+    Poelkapelle: "taken by the Belgians; a name in the text, between Ypres and Houthulst Forest."
+    Schaap Baillie: "taken by the Belgians; no other source places it, and the text may leave it out."
+
+spa-and-the-line:
+  bbox: [2.6, 49.4, 6.4, 50.9]
+  zones: [german-held-1918-09-27, germany-1918]
+  markers:
+    spa-1918-09:
+      name: Spa
+      what: "seat of the supreme command: Ludendorff tells Hindenburg on 28 September, and the Kaiser and chancellor agree on the 29th, to ask for an armistice"
+      basis: sourced
+    bellicourt-tunnel:
+      name: Bellicourt Tunnel
+      what: "where the St Quentin Canal runs underground for about 5.5 km south of Vendhuile, part of the Hindenburg Line, the one place tanks could cross"
+      basis: reconstruction
+      why: "The tunnel is sourced between Vendhuile and Bellicourt (060.44); the marker stands on its southern entrance at Bellicourt, which the sources name (060.51)."
+  unmarked:
+    Bulgaria: "far outside the frame; the text names it as the reason, and no map can show it with Spa."
+    the Macedonian front: "far outside the frame, as Bulgaria."
+    Vendhuile: "the north end of the tunnel; a name in the text."
+    Riqueval: "the canal cutting between Riqueval and Bellenglise; marked on the first phase page."
+    Bellenglise: "marked on the first phase page; the card page names it for the plan alone."
+    Nauroy: "the Le Catelet-Nauroy line takes its name; marked by no page, a name in the text."
+    Beaurevoir: "the Beaurevoir line takes its name; marked on the second phase page."
+    Cerny: "the south end of the Hindenburg Line on the Aisne; a name in the text, and the zone shows the line."
+    Arras: "the north end of the Hindenburg Line; a name in the text, and the zone shows the line."
+    the Aisne: "the river is on the map."

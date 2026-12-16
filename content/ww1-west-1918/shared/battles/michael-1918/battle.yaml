@@ -1,0 +1,24 @@
+lnglat: [3.0, 49.85]
+name: "Operation Michael"
+date: "21 March – 5 April 1918"
+result: "German tactical success, operational failure: about 3,100 km² taken, but not Amiens or Arras"
+source: https://en.wikipedia.org/wiki/Operation_Michael
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Erich Ludendorff", "Otto von Below", "Georg von der Marwitz", "Oskar von Hutier"]
+    strength: "Tunstall and Wikipedia: 74 divisions; Watson: 6,473 guns and 3,532 mortars"
+    casualties: "Tunstall: about 239,000; Keegan: 303,450 (21 March to 4 April)"
+  - name: "British Empire"
+    color: britain
+    commanders: ["Douglas Haig", "Julian Byng", "Hubert Gough", "Henry Rawlinson"]
+    strength: "Tunstall: 34 infantry and 3 cavalry divisions attacked"
+    casualties: "British official history, in Wikipedia: over 75,000 taken prisoner"
+  - name: "France"
+    color: france
+    commanders: ["Philippe Pétain", "Émile Fayolle"]

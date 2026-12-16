@@ -1,0 +1,42 @@
+# Written by content/ww1-west-1918/.plans/amiens-1918.mjs. Change it there and run it again.
+title: "Amiens: the Black Day"
+date: "8 August 1918"
+when: 1918-08-08
+zones: []
+routes: []
+sources:
+  - "Stephen Badsey, \"Amiens, Battle of\", 1914-1918-online"
+  - "Nicholas Lloyd, \"Hundred Days Offensive\", 1914-1918-online"
+  - "Aaron Pegram, \"Monash, John\", 1914-1918-online"
+  - "Graydon A. Tunstall, \"The Military Collapse of the Central Powers\", 1914-1918-online"
+  - "Wikipedia, \"Battle of Amiens (1918)\""
+  - "Wikipedia, \"Hundred Days Offensive\""
+bbox: [2.29242, 49.57122, 3.00946, 49.99188]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.95, 49.82924], [2.93247, 49.84406], [2.92644, 49.8618], [2.92652, 49.88353], [2.93116, 49.90314], [2.92986, 49.91991], [2.91529, 49.93496], [2.89869, 49.94672], [2.89243, 49.95563], [2.88217, 49.96019], [2.82716, 49.96304], [2.8108, 49.96833], [2.79591, 49.968], [2.74399, 49.94331], [2.71697, 49.94058], [2.70134, 49.92674], [2.68043, 49.9287], [2.65805, 49.91275], [2.64649, 49.91372], [2.63331, 49.91812], [2.59588, 49.9182], [2.54054, 49.92699], [2.51433, 49.91844], [2.46876, 49.91437], [2.43474, 49.89834], [2.39527, 49.89354], [2.34506, 49.89737], [2.3, 49.90919]], width: 250, id: somme, name: The Somme}
+    - {path: [[2.35, 49.888], [2.39, 49.846], [2.412, 49.822], [2.455, 49.807], [2.472, 49.79], [2.484, 49.775], [2.515, 49.745], [2.545, 49.715], [2.598, 49.716], [2.66, 49.7], [2.79, 49.7]], width: 180, id: avre, name: The Avre; its course is approximate}
+  units:
+    - {side: britain, type: infantry, at: [2.61683, 49.94665], width: 5000, depth: 1400, facing: 90, id: iii-corps, name: 'British III Corps under Butler, short of the Chipilly spur'}
+    - {side: usa, type: infantry, at: [2.52912, 49.94665], width: 2500, depth: 1300, facing: 90, id: us-33rd-division, name: 'US 33rd Division, behind III Corps'}
+    - {side: australia, type: infantry, at: [2.71429, 49.88966], width: 5400, depth: 1400, facing: 90, id: australian-corps, name: 'Australian Corps under Monash, almost 12 km east of its start'}
+    - {side: canada, type: infantry, at: [2.66835, 49.82], width: 8000, depth: 1400, facing: 90, id: canadian-corps, name: 'Canadian Corps under Currie, four divisions, almost 12 km east of its start'}
+    - {side: britain, type: armour, at: [2.69202, 49.82], width: 6000, depth: 1300, facing: 90, id: tank-corps, name: 'Tank Corps: 342 Mark V tanks and 72 Whippets (Badsey); almost 600 tanks in all (Wikipedia)'}
+    - {side: britain, type: cavalry, at: [2.72543, 49.84714], width: 3000, depth: 1300, facing: 90, id: cavalry-corps, name: 'Cavalry Corps under Kavanagh, with Whippets and armoured cars'}
+    - {side: france, type: infantry, at: [2.53608, 49.75215], width: 6000, depth: 1400, facing: 90, id: french-first-army, name: 'French First Army under Debeney: XXXI Corps and IX Corps'}
+    - {side: germany, type: infantry, at: [2.65582, 49.94213], width: 4500, depth: 1200, facing: 270, id: german-north, name: 'German Second Army north of the Somme, holding the Chipilly spur'}
+    - {side: germany, type: infantry, at: [2.77277, 49.85619], width: 13000, depth: 1200, facing: 270, id: german-centre, name: 'German Second Army under Marwitz, falling back east; ten weak divisions in line on the whole front (Badsey), six facing the British (Wikipedia)'}
+    - {side: germany, type: infantry, at: [2.56671, 49.75215], width: 6000, depth: 1200, facing: 270, id: german-south, name: German Second Army facing the French; two divisions (Wikipedia)}
+    - {side: germany, type: infantry, at: [2.86327, 49.84714], width: 6000, depth: 1200, facing: 270, id: german-reserve, name: 'German reserve: four divisions (Badsey), two in immediate reserve (Wikipedia)'}
+  arrows:
+    - {side: australia, path: [[2.56392, 49.88966], [2.63354, 49.89147], [2.70176, 49.88966]], width: 700, id: australian-corps-advance, name: The Australian Corps attacks at 4:20 and goes almost 12 km east}
+    - {side: canada, path: [[2.52215, 49.83357], [2.59177, 49.83086], [2.65582, 49.82724]], width: 700, id: canadian-corps-advance, name: The Canadian Corps attacks at 4:20 beside the Australians}
+    - {side: britain, path: [[2.57785, 49.84714], [2.64746, 49.85076], [2.71569, 49.84714]], width: 450, id: cavalry-corps-advance, name: 'Cavalry, Whippets and armoured cars push through the centre once the first lines fall'}
+    - {side: britain, path: [[2.56392, 49.94665], [2.58759, 49.94665], [2.60569, 49.94665]], width: 450, id: iii-corps-advance, name: III Corps takes its first objectives north of the Somme}
+    - {side: france, path: [[2.46925, 49.76572], [2.49709, 49.76391], [2.52494, 49.76029]], width: 500, id: french-first-army-advance, name: The French attack at 5:05 and take Moreuil by 9:30}
+    - {side: germany, path: [[2.68227, 49.85619], [2.72404, 49.858], [2.76302, 49.85619]], width: 500, id: german-centre-retreat, name: The German first lines fall by 7:30; the rest fall back east, style: dashed}
+  clashes:
+    - {at: [2.63772, 49.9376], size: 1200}
+    - {at: [2.55139, 49.75215], size: 1200}
+markers: [amiens-the-black-day-butler, amiens-the-black-day-chipilly, amiens-the-black-day-monash, amiens-the-black-day-currie, amiens-the-black-day-kavanagh, amiens-the-black-day-debeney, amiens-the-black-day-marwitz]

@@ -1,0 +1,6 @@
+failures:
+  - page: the-eve-of-the-marne
+    says: "The card gives the battle's date as \"15 July – 6 August 1918\", one count told as fact. rules.md puts the days of the Second Marne in doubt, never as fact, and the-eve-of-the-marne gives four counts: 15 to 18 July, 18 July to mid-August, 15 July to 6 August, 15 July to 18 August. Give the card a date true for every count, such as \"15 or 18 July to 18 July, 6 August or mid-August 1918\", or one count marked as such: \"15 July – 6 August 1918, by one count\"."
+    reply: "The fault is real, but it is in the card, shared/battles/second-marne-1918/battle.yaml, which is the battle coordinator's: the battle implementor writes only the generator and the phase pages, and the generator does not write the card. The card is left unchanged; the date fault goes to the battle coordinator in my report."
+actioned: true
+fingerprint: "2c362ad82cad699fd353c6e36027e9b30a84a04152a9f9f9d647d7f41bde7405"

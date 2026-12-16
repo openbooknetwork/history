@@ -1,0 +1,22 @@
+# battles.yaml of section 080: the battle agents and the fact checker read it.
+# The Sambre has its card alone (brief, rules.md). The Meuse-Argonne has its card in section 060: no card here.
+- id: sambre-1918
+  page: the-sambre
+  phases: false
+  name: Battle of the Sambre
+  date: "4 November 1918"
+  site: the Sambre and Oise canal and the forest of Mormal, between Guise and Valenciennes
+  sides:
+    - name: British armies
+      family: britain
+      commanders: [Henry Rawlinson, Julian Byng]
+      strength: "Wikipedia: 17 British divisions, the 3rd and 4th Canadian among them, with 37 tanks"
+    - name: French First Army
+      family: france
+      commanders: []
+      strength: "Wikipedia: 11 divisions"
+    - name: German Empire
+      family: germany
+      commanders: []
+      casualties: "British official history: over 4,000 taken prisoner by the Fourth Army, and 711 at Le Quesnoy"
+  outcome: "Allied victory; the German Second Army ordered back that evening"

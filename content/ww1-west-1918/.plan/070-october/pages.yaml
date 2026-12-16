@@ -1,0 +1,54 @@
+- id: the-peace-note
+  title: "A Note to Wilson"
+  date: "3 – 4 October 1918"
+  when: 1918-10-03
+  tells: >-
+    At the end of September the supreme command at Spa, pressed by Ludendorff, demands that the government seek an
+    armistice at once. Prince Max of Baden is made chancellor on 3 October, and his first note, sent on the 3rd or
+    the 4th as the sources differ, asks President Wilson for an armistice on the Fourteen Points; the German public,
+    told of victories, is shocked, and Ludendorff already lays the blame on the parties of the Reichstag; the map
+    shows the front as it stands in early October, from Flanders to the Meuse.
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6", "070.7", "070.8", "070.13", "070.14", "070.15"]
+  markers: [berlin, spa]
+  battles: []
+- id: the-argonne-in-october
+  title: "The Argonne in October"
+  date: "4 – 16 October 1918"
+  when: 1918-10-04
+  tells: >-
+    From 4 October the Americans attack again between the Meuse and the Argonne, in slow and costly fighting: the
+    Germans leave the Argonne Forest after 7 October, the attack east of the Meuse stalls, and the main German line
+    by Romagne is broken between 14 and 17 October. In the middle of the month Pershing hands the First Army to
+    Liggett and forms a Second Army under Bullard, and Liggett halts to prepare a new attack for 1 November. The
+    Meuse-Argonne keeps its card in section 060: this page tells its state at its own date.
+  rests_on: ["070.16", "070.17", "070.18", "070.19", "070.20", "070.21", "070.22", "070.23", "070.24", "070.25",
+    "070.26", "070.42"]
+  markers: [argonne-forest-october-1918, romagne, grandpre, meuse-heights]
+  battles: []
+- id: cambrai
+  title: "Cambrai"
+  date: "8 – 14 October 1918"
+  when: 1918-10-08
+  tells: >-
+    On 8 October the British armies break through at Cambrai, the Canadians enter the town on the 8th or the 9th as
+    the sources differ, and the Germans fall back to the river Selle by Le Cateau; the war turns from trenches to
+    movement. Wilson's answers of 8 and 14 October ask that the occupied lands be left and the submarine war ended.
+  rests_on: ["070.7", "070.8", "070.9", "070.10", "070.28", "070.29", "070.30", "070.31", "070.32", "070.41"]
+  markers: [cambrai, le-cateau, selle]
+  battles:
+    - { id: cambrai-1918, phases: false }
+- id: the-selle
+  title: "Across the Selle"
+  date: "17 – 25 October 1918"
+  when: 1918-10-17
+  tells: >-
+    From 17 October the Fourth Army crosses the Selle near Le Cateau, and to the north the Canadians take Denain and
+    pass round Valenciennes; the German army goes back fighting and still in some order, leaving guns and stores it
+    cannot carry; how far it is beaten in the field is told as doubt, with Deist, Bruendel and Tunstall. Germany
+    agrees on 20 and 21 October to leave the occupied lands, and Wilson's answer of 23 October (24 October in one
+    account) asks for a government answerable to the people; allied leaders begin to think the war can end in 1918.
+  rests_on: ["070.7", "070.8", "070.11", "070.12", "070.15", "070.31", "070.33", "070.34", "070.35", "070.36",
+    "070.37", "070.38", "070.39", "070.40", "070.41"]
+  markers: [le-cateau-taken, selle, denain, valenciennes]
+  battles:
+    - { id: selle-1918, phases: false }

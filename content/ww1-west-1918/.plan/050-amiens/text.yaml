@@ -1,0 +1,183 @@
+# text.yaml of section 050: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "24 July – 16 September 1918"
+  opens: >-
+    The German attack on the Marne has failed and the Germans have fallen back to the Aisne and the Vesle by 6 August;
+    Foch is made Marshal on 6 August, an earlier page's event, so the first page of this section calls him General
+    and the pages from 8 August call him Marshal. The Germans still hold the salient they won in the spring east of Amiens, from Albert past
+    Villers-Bretonneux to Montdidier and Noyon. The reader knows Rawlinson, Monash and Hamel from earlier pages; the
+    Canadian Corps has not yet been in the story.
+  introduces: [Marie-Eugène Debeney, Arthur Currie, Richard Butler, Charles Kavanagh, Georg von Hertling,
+    the Canadian Corps, the French First Army, the American First Army, the Chipilly spur, Moreuil,
+    Mont Saint-Quentin, Péronne, Monchy-le-Preux, Wancourt, the Drocourt-Quéant line, Drocourt, Quéant,
+    "Dury (Pas-de-Calais)", Saint-Mihiel, Vigneulles, the Argonne, Spa, the Hundred Days]
+  hands_on: >-
+    By 16 September the Germans are back on the Hindenburg Line, the ground of the spring offensives is gone, and the
+    supreme command has told the Kaiser the war cannot be won but has asked for no peace. The American First Army has
+    cleared Saint-Mihiel and is moving north to the front between the Meuse and the Argonne. What is unsettled: whether
+    the Hindenburg Line will hold, and whether the war ends in 1918 or, as the allied leaders expected in July, in 1919.
+  left_out:
+    - event: "The US II Corps fought beside the British Third Army at Albert (050.27)"
+      why: "One unfootnoted Wikipedia clause gives it, and no other source; the Americans' own battle of the section is
+        Saint-Mihiel."
+pages:
+  foch-plan-and-amiens:
+    account: >-
+      The section opens with Foch's plan of 24 July (050.1, 050.2): a general offensive of repeated, fairly shallow
+      attacks on different parts of the line, giving the Germans no time to recover, to free the railways of Amiens
+      and of Paris. The day is disputed: Nicholas Lloyd puts the proposal at the meeting of 24 July, the Wikipedia
+      article has Foch disclose it on the 23rd; write that the commanders met on 24 July and leave the 23rd out, or
+      give both. Foch and most allied leaders still expected the war to go on into 1919: say so, as their hope of the
+      moment. Foch accepted the Amiens plan of Rawlinson and Monash, but had the French First Army join it, and the
+      day was brought forward from 10 to 8 August (050.3, a single Wikipedia source: tell it plainly but without
+      figures beyond the dates). The plan used on a large scale the methods the Australians had tried at Hamel on
+      4 July (050.9): one clause, since an earlier page tells Hamel. Then the secret build-up (050.4): the Fourth Army
+      almost doubled, to fourteen infantry divisions, III Corps, the Canadian Corps and the Australian Corps, an
+      American division in reserve, most of the Tank Corps and the Cavalry Corps; the Canadians moved down unseen
+      after a feint north towards Ypres. Name the commanders once (050.5): Haig over the British armies, Rawlinson's
+      Fourth Army, Debeney's French First Army put under Haig, Monash, Currie and Butler. Facing them, Marwitz's German
+      Second Army (050.6) in an overstretched salient. The strengths are given as the sources give them, with their
+      authors (050.7, 050.8): Badsey's ten weak divisions in line and four in reserve, at most 530 guns and 365
+      aircraft, against over 2,000 guns, 342 Mark V heavy tanks, 72 Whippets and 120 supply tanks, and over 1,900
+      aircraft. Where the tanks are one number, write "more than 400 fighting tanks" (Badsey) and say other counts
+      run to about 600. The page stops on the eve of 8 August: the lines, the fog, the hour and the first moves are the
+      first phase page's. It may say the battle is the start of what was later called the Hundred Days (050.10) only
+      if it says nothing of its result; better leave the name to the phase pages. The map is a reconstruction in one
+      point: Villers-Bretonneux marks the Fourth Army's front from the line of the spring, which no claim of 050 gives.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-amiens-battle-of.txt, read: "Preliminaries" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-hundred-days-offensive.txt, read: "Introduction" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-foch-ferdinand.txt, read: "First World War Career" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-monash-john.txt, read: "Monash as Military Commander" }
+      - { file: .wikipedia/Battle_of_Amiens_(1918).wiki, read: "Prelude: Plan, Preliminaries" }
+    passages: ["Badsey, \"Amiens, Battle of\", Preliminaries", "Lloyd, \"Hundred Days Offensive\", Introduction"]
+    disputes:
+      - { claim: "050.1", how: "the meeting of 24 July is told; the Wikipedia date of the 23rd for Foch's first word is given as another account or left out" }
+      - { claim: "050.7", how: "the German strength is Badsey's count, with his name; the Wikipedia count of six and two divisions may follow as another" }
+      - { claim: "050.8", how: "the tanks as Badsey gives them, and the other counts as up to about 600" }
+    sources:
+      - "Stephen Badsey, \"Amiens, Battle of\", 1914-1918-online"
+      - "Nicholas Lloyd, \"Hundred Days Offensive\", 1914-1918-online"
+      - "Elizabeth Greenhalgh, \"Foch, Ferdinand\", 1914-1918-online"
+      - "Aaron Pegram, \"Monash, John\", 1914-1918-online"
+      - "Wikipedia, \"Battle of Amiens (1918)\""
+    images:
+      - { name: amiens-mark-v-tanks, shows: "British Mark V tanks of the Tank Corps in the summer of 1918" }
+      - { name: foch-1918, shows: "a photograph of Ferdinand Foch in 1918" }
+      - { name: amiens-cathedral-1918, shows: "Amiens and its cathedral in 1918, the city behind the front", "on": marker amiens-july-1918 }
+  spa-and-albert:
+    account: >-
+      Two things in one page, in time order. First Spa (050.25): on 13 and 14 August Hindenburg and Ludendorff tell
+      the Kaiser and Chancellor Hertling that Germany cannot win the war; Badsey says the high command accepted soon
+      after Amiens that the war in the west was lost. A clause may give the planned last offensive in Flanders,
+      called Hagen: when Ludendorff gave it up is disputed (050.26), on 20 July in Tunstall, not until late August
+      in Nicholas Lloyd; so write that he had given it up by late August, or give both. Then the British attack moves
+      north, as Haig wanted: from 21 August Byng's Third Army attacks at Albert and takes the town on the 22nd
+      (050.27, single: Wikipedia alone; tell it plainly, it is not a turning claim); on 26 August the First Army
+      widens the attack north at Arras, the Canadian Corps in the lead, taking Monchy-le-Preux and Wancourt that day
+      (050.28); Bapaume falls on the 29th (050.29, single, Wikipedia). The Albert card holds the battle's sides; no
+      source of the story gives its strengths or losses, so the text gives none. The route from Albert to Bapaume is a
+      reconstruction: the articles give the towns and their days, and no road.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-the-military-collapse-of-the-central-powers.txt, read: "Allied Fall Campaign" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-amiens-battle-of.txt, read: "Aftermath" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-hundred-days-offensive.txt, read: "Campaign" }
+      - { file: .references/warmuseum.ca-firstworldwar-history-battles-and-fighting-land-battles-arras-and-canal-du-nord-1918.txt }
+      - { file: .wikipedia/Second_Battle_of_the_Somme.wiki, read: "Battle" }
+    disputes:
+      - { claim: "050.26", how: "the day Ludendorff gave up the Flanders attack is told as 20 July in Tunstall and late August in Lloyd, or as given up by late August" }
+    sources:
+      - "Graydon A. Tunstall, \"The Military Collapse of the Central Powers\", 1914-1918-online"
+      - "Stephen Badsey, \"Amiens, Battle of\", 1914-1918-online"
+      - "Nicholas Lloyd, \"Hundred Days Offensive\", 1914-1918-online"
+      - "Canadian War Museum, \"Arras and Canal du Nord, 1918\""
+      - "Wikipedia, \"Second Battle of the Somme\""
+    images:
+      - { name: hindenburg-kaiser-ludendorff, shows: "Hindenburg, Wilhelm II and Ludendorff together at the supreme command, 1917 or 1918" }
+      - { name: spa-1918, shows: "the town of Spa or the hotel of the supreme command there in 1918", "on": marker spa-august-1918 }
+      - { name: byng-1918, shows: "a photograph of General Julian Byng", "on": card albert-1918 }
+  mont-saint-quentin:
+    account: >-
+      The whole battle, start to end. The hill first (050.32): only about 100 metres high but the key to the German
+      line of the Somme, about 1.5 km north of Péronne. Monash's Australian Corps presses hard (050.31): Pegram tells
+      that he told a divisional commander casualties no longer mattered; give it as Pegram's, without quoting words
+      the claim does not hold. The course (050.30, single, Wikipedia): the 2nd Division crosses the Somme on 30 and
+      31 August, and at 5 a.m. on 31 August two weak battalions charge the hill; German reserves retake the crest;
+      the Australians take it again on 1 September and break into Péronne, which is wholly theirs on the 2nd. Facing
+      them is the German LI Corps of the Second Army. The losses are Wikipedia's alone (050.33): about 3,000
+      Australian casualties and about 2,600 prisoners, each as "about".
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-monash-john.txt, read: "Monash as Military Commander" }
+      - { file: .wikipedia/Battle_of_Mont_Saint-Quentin.wiki, read: "Background, Battle, Aftermath" }
+      - { file: .wikipedia/Second_Battle_of_the_Somme.wiki, read: "Battle" }
+    sources:
+      - "Aaron Pegram, \"Monash, John\", 1914-1918-online"
+      - "Wikipedia, \"Battle of Mont Saint-Quentin\""
+      - "Wikipedia, \"Second Battle of the Somme\""
+    images:
+      - { name: monash-1918, shows: "a photograph of John Monash in 1918", "on": card mont-saint-quentin-1918 }
+      - { name: mont-saint-quentin-hill, shows: "the slope of Mont Saint-Quentin above the Somme, in 1918 or as it is" }
+  drocourt-queant-line:
+    account: >-
+      The whole battle, start to end, then the order of 7 September. The line first (050.35, single): a deep German
+      system between Drocourt and Quéant, the northern end of the Hindenburg Line, two trench lines in front and two
+      in support, with concrete bunkers, machine-gun posts and heavy wire. Currie's Canadian Corps (050.39), more than
+      100,000 strong, has fought a week from 26 August for it, at a cost of more than 11,000 casualties in the Canadian
+      War Museum's count (050.34). On 2 September at 5 a.m., with tanks and aircraft, the Canadian 1st Division on the
+      right, the 4th in the centre between Dury and the Arras-Cambrai road, and the British 4th Division south of the
+      Sensée (050.36, single), break the line; the Germans fall back to the Hindenburg Line the next day. Figures for
+      2 September (050.37, single): more than 6,000 prisoners and about 5,600 Canadian losses, from Wikipedia; keep
+      them apart from the museum's week of 11,000. Write "Dury (Pas-de-Calais)" or "Dury, east of Arras": another
+      Dury is in the story. Then 7 September (050.38): the supreme command orders the army back to the Hindenburg
+      Line, giving up without a fight the ground won in the spring. The day is Nicholas Lloyd's alone; give it as
+      his or as "in early September".
+    files:
+      - { file: .references/warmuseum.ca-firstworldwar-history-battles-and-fighting-land-battles-arras-and-canal-du-nord-1918.txt }
+      - { file: .references/veterans.gc.ca-en-remembrance-military-history-first-world-war-last-hundred-days.txt, read: "Battle of the Scarpe" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-hundred-days-offensive.txt, read: "Campaign" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-warfare-1914-1918-canada.txt, read: "Currie and the Politics of War" }
+      - { file: .wikipedia/Battle_of_Drocourt-Quéant_Line.wiki, read: "Description, Prelude, Capture" }
+    disputes:
+      - { claim: "050.37", how: "the two counts are of different spans: the day of 2 September (Wikipedia) and the week from 26 August (Canadian War Museum); each is given with its span" }
+    sources:
+      - "Canadian War Museum, \"Arras and Canal du Nord, 1918\""
+      - "Veterans Affairs Canada, \"The Last Hundred Days\""
+      - "Nicholas Lloyd, \"Hundred Days Offensive\", 1914-1918-online"
+      - "Dean F. Oliver, \"Warfare 1914-1918 (Canada)\", 1914-1918-online"
+      - "Wikipedia, \"Battle of Drocourt-Quéant Line\""
+    images:
+      - { name: currie-1918, shows: "a photograph of Arthur Currie", "on": card drocourt-queant-1918 }
+      - { name: canadians-arras-1918, shows: "Canadian soldiers or tanks on the Arras front in late August or September 1918" }
+  saint-mihiel:
+    account: >-
+      The whole battle, start to end. The army first (050.40): Pershing took command of the new American First Army
+      in August, on the 10th in Grotelueschen and the 11th in Skinner; write "in August" or give both. He meant
+      Saint-Mihiel as a first step towards Metz; two weeks before the attack Foch asked him to cut it back, and after
+      hard argument they agreed the Americans would clear the salient and then move the army about 43 miles
+      (Grotelueschen) north-west to the front between the Argonne and the Meuse (050.41). The strength is
+      Grotelueschen's (050.42, single): 550,000 Americans and 110,000 French in four corps, over 1,400 aircraft, the
+      largest air force of the war; each as "about". The attack (050.43, 050.44): on 12 September I and IV Corps
+      strike the south face, V Corps the west face along the heights of the Meuse, and the French II Colonial Corps
+      holds the point; the Germans, Army Detachment C with eight divisions and a brigade in line, had been ordered to
+      leave the salient on 8 September and are caught on the move. On the morning of the 13th the 1st Division from
+      the east meets the 26th from the west; the salient is cleared in two days. Grotelueschen counts over 15,000
+      prisoners and 450 guns, for about 7,000 American casualties (050.45, single). Pershing then halts, so that his
+      units can go north for the attack of 26 September (050.46): say it as the next task, without telling that
+      attack. The route north is a reconstruction: the source gives the distance and the end, not the roads. The
+      marker at Vigneulles rests on the Wikipedia article alone, where the arms were to meet: the text may name it as
+      the place the arms aimed at, and should not say they met there.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-warfare-1917-1918-usa.txt, read: "The Meuse-Argonne Offensive" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-american-expeditionary-forces.txt, read: "The Growing AEF" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-pershing-john-j.txt }
+      - { file: .wikipedia/Battle_of_Saint-Mihiel.wiki, read: "Background: The Saint-Mihiel salient, Prelude, Battle, Aftermath" }
+    disputes:
+      - { claim: "050.40", how: "the day Pershing took command is given as August, or as 10 August in Grotelueschen and 11 August in Skinner" }
+    sources:
+      - "Mark E. Grotelueschen, \"Warfare 1917-1918 (USA)\", 1914-1918-online"
+      - "Harold Allen Skinner Jr., \"American Expeditionary Forces\", 1914-1918-online"
+      - "Andrew J. Forney, \"Pershing, John J.\", 1914-1918-online"
+      - "Wikipedia, \"Battle of Saint-Mihiel\""
+    images:
+      - { name: pershing-saint-mihiel-1918, shows: "a photograph of John J. Pershing in 1918", "on": card saint-mihiel-1918 }
+      - { name: saint-mihiel-renault-tank, shows: "a Renault FT tank going forward near Saint-Mihiel, September 1918" }

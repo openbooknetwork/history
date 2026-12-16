@@ -1,0 +1,70 @@
+# Section 030, the Lys and the Aisne. The-kemmelberg is a phase page of lys-1918: its map is the battle plan's.
+# A marker id shared by pages of different dates (hazebrouck, lys-river, marne-river, chateau-thierry,
+# paris-aisne-1918) carries a label and no note: its "what" gives the point alone.
+georgette-breaks-in:
+  bbox: [2.3, 50.45, 3.2, 50.95]
+  zones: [german-held-1918-04-11]
+  markers:
+    lys-river: { name: the Lys, what: "No note. Label on the river by Comines, about 50.76 N 3.02 E", basis: sourced, why: "The river the attack was to cross (030.2)." }
+    armentieres: { name: Armentières, what: "Taken by the German Sixth Army, 10 April 1918; about 50.69 N 2.88 E", basis: sourced, rank: 2 }
+    messines: { name: Mesen, what: "Taken by the German Fourth Army, 10 April 1918; about 50.76 N 2.90 E", basis: sourced, rank: 1 }
+    estaires: { name: Estaires, what: "Germans reach the Lys here, 9 April 1918; about 50.65 N 2.72 E", basis: sourced, rank: 1 }
+    hazebrouck: { name: Hazebrouck, what: "No note. Point about 50.72 N 2.54 E", basis: sourced, why: "The rail hub the offensive aimed at (030.1)." }
+  unmarked:
+    Festubert: "the south end of the front attacked; the zone's edge shows it"
+    the Lawe: "a river the attack was to cross, a few kilometres from the Lys; named in the text only"
+    Flanders: "a region, named in the text only"
+blucher-yorck:
+  bbox: [2.1, 48.7, 4.3, 49.65]
+  zones: [german-held-1918-06-06]
+  routes:
+    - id: german-1918-aisne-drive
+      family: germany
+      stations: [Chemin des Dames, the Aisne, the Vesle, the Marne at Château-Thierry]
+      passage: "Third Battle of the Aisne, Wikipedia, sections Battle and Aftermath"
+      basis: reconstruction
+      why: "The article gives the rivers reached in order (the Aisne in under six hours and the Vesle by nightfall on 27 May, then the Marne); the line between them is drawn straight. No file gives the movements day by day after 27 May (030.33). Château-Thierry, where the Germans met the Marne on 31 May and 1 June, is from 030.38."
+  markers:
+    chemin-des-dames: { name: Chemin des Dames, what: "The ridge lost on 27 May 1918; about 49.45 N 3.65 E", basis: sourced, rank: 2 }
+    aisne-river: { name: the Aisne, what: "Crossed by the Germans on 27 May 1918; about 49.39 N 3.55 E", basis: sourced, rank: 1 }
+    marne-river: { name: the Marne, what: "No note. Label on the river by Dormans, about 49.07 N 3.64 E", basis: sourced }
+    chateau-thierry: { name: Château-Thierry, what: "No note. Point about 49.05 N 3.40 E", basis: sourced }
+    paris-aisne-1918: { name: Paris, what: "No note. Point about 48.86 N 2.35 E", basis: sourced }
+  unmarked:
+    Soissons: "named with Reims to place the front; the zone's edge shows it"
+    Reims: "named to place the front; the zone's edge shows it"
+    the Vesle: "a station of the route; named in the text only"
+    Flanders: "named for the reserves the attack was to draw; outside the frame"
+cantigny:
+  bbox: [2.1, 48.8, 3.8, 49.8]
+  zones: [german-held-1918-06-06]
+  markers:
+    cantigny: { name: Cantigny, what: "Taken by the American 1st Division, 28 May 1918; about 49.66 N 2.49 E", basis: sourced }
+    chateau-thierry-bridges: { name: Château-Thierry, what: "American machine-gunners help hold the bridges, 31 May 1918; about 49.05 N 3.40 E", basis: sourced }
+    marne-river: { name: the Marne, what: "No note. Label on the river by Dormans, about 49.07 N 3.64 E", basis: sourced }
+belleau-wood:
+  bbox: [3.0, 48.9, 3.6, 49.2]
+  zones: [german-held-1918-06-06]
+  markers:
+    belleau-wood: { name: Belleau Wood, what: "The wood the Marines attack from 6 June 1918; about 49.07 N 3.29 E", basis: sourced }
+    chateau-thierry: { name: Château-Thierry, what: "No note. Point about 49.05 N 3.40 E", basis: sourced }
+    marne-river: { name: the Marne, what: "No note. Label on the river by Dormans, about 49.07 N 3.64 E", basis: sourced }
+  unmarked:
+    Hill 142: "a hill just west of the wood, attacked the same morning; named in the text only"
+    Paris: "the road the division was sent to block leads there; outside the frame"
+gneisenau:
+  bbox: [2.3, 49.2, 3.3, 49.8]
+  zones: [german-held-1918-06-12]
+  markers:
+    matz-river: { name: the Matz, what: "The German attack of 9 June 1918; about 49.54 N 2.74 E", basis: reconstruction, why: "The label stands on the river by Ressons-sur-Matz; the sources give the river and the width of the front (23 miles), not a point." }
+    compiegne: { name: Compiègne, what: "Mangin strikes back with tanks, 11 June 1918; about 49.42 N 2.83 E", basis: sourced, why: "German spring offensive, Wikipedia, section Gneisenau (Hart 2008, p. 298), places the counter-attack at Compiègne; the claims do not." }
+  unmarked:
+    Amiens: "named for the salient Gneisenau was to link with; the zone shows it"
+the-balance-in-june:
+  bbox: [1.6, 48.6, 4.6, 51.1]
+  zones: [german-held-1918-06-12]
+  markers:
+    amiens-june-1918: { name: Amiens, what: "Rail hub still in allied hands, June 1918; about 49.89 N 2.30 E", basis: sourced }
+    hazebrouck: { name: Hazebrouck, what: "No note. Point about 50.72 N 2.54 E", basis: sourced }
+    chateau-thierry: { name: Château-Thierry, what: "No note. Point about 49.05 N 3.40 E", basis: sourced }
+    paris-aisne-1918: { name: Paris, what: "No note. Point about 48.86 N 2.35 E", basis: sourced }

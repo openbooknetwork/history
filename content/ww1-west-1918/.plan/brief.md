@@ -42,16 +42,16 @@ is the name for the campaign from 8 August to 11 November, said once. The German
 its German short name OHL is given once. Foch is "General" until 6 August and "Marshal" after it.
 
 Phase pages: Operation Michael has five, as the owner expects, because the sources give its stages day by day:
-21 to 23 March, 24 and 25 March, 26 and 27 March, 28 March, and 30 March to 5 April. The Lys has two, the Aisne two,
-the Second Marne three, Amiens two and the St Quentin Canal two. For the Aisne the fetched sources give the stages
-only in outline: the research confirms its two phases or takes them out. No other battle has phase pages.
+21 to 23 March, 24 and 25 March, 26 and 27 March, 28 and 29 March, and 30 March to 5 April. The Lys has two, the
+Second Marne three, Amiens two and the St Quentin Canal two. The Aisne has its card alone: the fetched sources give
+its stages only in outline, and its positions day by day would be a guess. No other battle has phase pages.
 
 Order: the pages run in time order by their first day, and so do the sections. A battle's phase pages sit together.
 From 26 September four allied attacks begin on four days and run side by side, so each has one page on its own first
 day, and only the St Quentin Canal, the last of the four, has phase pages. The Meuse-Argonne lasts 47 days: it has its
 card on 26 September, and two later pages tell its state at their own dates, in October and on 1 November.
 
-Size: 45 pages in 8 sections, phase pages counted. The owner's limit for a story of this war is 50.
+Size: 44 pages in 8 sections, phase pages counted. The owner's limit for a story of this war is 50.
 
 ## Sections
 
@@ -85,7 +85,8 @@ Size: 45 pages in 8 sections, phase pages counted. The owner's limit for a story
   night of the 24th
 - Third, 26 and 27 March: at Doullens on the 26th Foch is given the task of co-ordinating the allied armies; Albert
   is left, Montdidier falls on the 27th, and the fight goes on round Rosières
-- Fourth, 28 March: the attack "Mars" on the Third Army at Arras fails in a day; Gough is replaced by Rawlinson
+- Fourth, 28 and 29 March: the attack "Mars" on the Third Army at Arras fails in a day and is called off; Gough is
+  replaced by Rawlinson
 - Fifth, 30 March to 5 April: the last attacks towards Amiens are stopped at Villers-Bretonneux and on the Avre, and
   Ludendorff ends the offensive on 5 April; about 3,100 square kilometres and 90,000 prisoners taken, but not Amiens
   or Arras, and the two armies not split
@@ -103,10 +104,10 @@ Size: 45 pages in 8 sections, phase pages counted. The owner's limit for a story
 - Second, 12 to 29 April: the drive on the railway town of Hazebrouck is held; Plumer gives up the ground won at
   Passchendaele in 1917; Foch sends French reserves; the Kemmelberg is taken on 25 and 26 April, and the offensive
   is called off on the 29th
-- The Aisne ("Blücher-Yorck"), in two phases. First, 27 May: the Chemin des Dames, held by Duchêne's French Sixth
-  Army and four tired British divisions massed in the front trenches, is lost and the Aisne crossed in a day
-- Second, 28 May to 6 June: an attack meant to draw French reserves from Flanders grows into a drive to the Marne,
-  to within 90 kilometres of Paris or nearer; it stops on 6 June
+- The Aisne ("Blücher-Yorck"), 27 May to 6 June: the Chemin des Dames, held by Duchêne's French Sixth Army and
+  four tired British divisions massed in the front trenches, is lost and the Aisne crossed in a day; an attack meant
+  to draw French reserves from Flanders grows into a drive to the Marne, to within about 56 kilometres of Paris on
+  3 June in one source and 70 in another; it stops on 6 June
 - The Americans in the line: the 1st Division takes Cantigny on 28 May, the first American attack of the war; on
   31 May machine-gunners of the 3rd Division help hold the Marne at Château-Thierry
 - Belleau Wood, from 6 June: the Marines of the 2nd Division, three weeks and thousands of casualties
@@ -116,10 +117,10 @@ Size: 45 pages in 8 sections, phase pages counted. The owner's limit for a story
   troops lost, a front 120 kilometres longer than in March; a million Americans in France by July; influenza in the
   German lines
 
-**Battles:** the Lys (card and phase pages), the Aisne (card and phase pages), Cantigny (card), Belleau Wood (card),
-the Matz (card)
+**Battles:** the Lys (card and phase pages), the Aisne (card), Cantigny (card), Belleau Wood (card), the Matz
+(card)
 
-**Pages:** 8
+**Pages:** 7
 
 ### 040 the-second-marne, 4 July – 6 August 1918
 

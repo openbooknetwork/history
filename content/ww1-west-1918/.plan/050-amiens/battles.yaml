@@ -1,0 +1,72 @@
+# battles.yaml of section 050: the battle agents and the fact checker read it.
+- id: amiens-1918
+  page: foch-plan-and-amiens
+  phases: true
+- id: albert-1918
+  page: spa-and-albert
+  phases: false
+  name: Battle of Albert
+  date: "21 – 29 August 1918"
+  site: Albert
+  sides:
+    - name: British Third Army
+      family: britain
+      commanders: [Julian Byng]
+    - name: German Second Army
+      family: germany
+      commanders: [Georg von der Marwitz]
+  outcome: "British victory: Albert taken on 22 August, Bapaume on 29 August"
+- id: mont-saint-quentin-1918
+  page: mont-saint-quentin
+  phases: false
+  name: Battle of Mont Saint-Quentin
+  date: "31 August – 3 September 1918"
+  site: Mont Saint-Quentin
+  sides:
+    - name: Australian Corps
+      family: australia
+      commanders: [John Monash]
+    - name: German LI Corps
+      family: germany
+      commanders: []
+      casualties: "Wikipedia: about 2,600 taken prisoner"
+  outcome: "Australian victory: Mont Saint-Quentin and Péronne taken"
+- id: drocourt-queant-1918
+  page: drocourt-queant-line
+  phases: false
+  name: Battle of the Drocourt-Quéant Line
+  date: "2 September 1918"
+  site: "Dury (Pas-de-Calais)"
+  sides:
+    - name: Canadian Corps and British 4th Division
+      family: canada
+      commanders: [Arthur Currie]
+      strength: "Oliver: the Canadian Corps more than 100,000 in the Hundred Days"
+      casualties: "Canadian War Museum: more than 11,000 from 26 August"
+    - name: German army
+      family: germany
+      commanders: []
+      casualties: "Wikipedia: more than 6,000 taken prisoner"
+  outcome: "Canadian victory: the line broken, the Germans back to the Hindenburg Line"
+- id: saint-mihiel-1918
+  page: saint-mihiel
+  phases: false
+  name: Battle of Saint-Mihiel
+  date: "12 – 16 September 1918"
+  site: Saint-Mihiel
+  sides:
+    - name: American First Army
+      family: usa
+      commanders: [John J. Pershing]
+      strength: "Grotelueschen: about 550,000, with over 1,400 allied aircraft"
+      casualties: "Grotelueschen: about 7,000"
+    - name: French II Colonial Corps
+      family: france
+      commanders: []
+      strength: "Grotelueschen: about 110,000 French in the First Army"
+    - name: German Army Detachment C
+      family: germany
+      commanders: []
+      strength: "Wikipedia: eight divisions and a brigade in line, about two in reserve"
+      casualties: "Grotelueschen: over 15,000 taken prisoner and 450 guns"
+  outcome: "American victory: the salient cleared in two days"

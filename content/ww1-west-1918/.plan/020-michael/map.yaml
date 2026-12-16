@@ -1,0 +1,27 @@
+# map.yaml: the cartographer and the map auditor read it. By page id. The five phase pages of michael-1918 are
+# planned in battles/michael-1918.yaml by the battle coordinator, and have no entry here.
+michael:
+  bbox: [1.9, 49.3, 3.9, 50.8]
+  zones: [german-held-1918-03]
+  routes: []
+  markers:
+    arras:
+      name: Arras
+      what: "about 50.29 N 2.78 E; the north end of the front of the attack, held by Byng's Third Army"
+      basis: sourced
+      rank: 2
+    st-quentin:
+      name: St Quentin
+      what: "about 49.85 N 3.29 E; the 18th Army gathers on both sides of it, facing Gough's Fifth Army"
+      basis: sourced
+      rank: 2
+    la-fere:
+      name: La Fère
+      what: "about 49.66 N 3.37 E; the south end of the front of the attack, on the Oise"
+      basis: sourced
+      rank: 1
+  unmarked:
+    Amiens: "named only as a railway town that Watson says Ludendorff missed; marked on michael-before-amiens"
+    Hazebrouck: "named only as a railway town that Watson says Ludendorff missed; marked in section 030"
+    Barisis: "where the Fifth Army met the French; marked on the-allies-wait in section 010"
+    Flesquières: "the salient between the Third and Fifth Armies; marked on the-new-attack in section 010"

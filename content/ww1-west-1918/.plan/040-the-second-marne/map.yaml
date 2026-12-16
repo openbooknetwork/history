@@ -1,0 +1,80 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id. The three phase pages of the
+# Second Marne (across-the-marne, mangin-strikes, back-to-the-vesle) are drawn from battles/second-marne-1918.yaml,
+# which the battle coordinator writes; the zones the map design gives them are german-held-1918-07-17,
+# german-held-1918-07-19 and german-held-1918-08-06.
+hamel:
+  bbox: [2.49, 49.86, 2.61, 49.92]
+  zones: [german-held-1918-06-12]
+  routes:
+    - id: tanks-hamel-1918
+      family: britain
+      stations: [Fouilloy, Le Hamel]
+      passage: "Battle of Hamel (Wikipedia), \"Initial barrage\", after Bean 1942, p. 280"
+      basis: reconstruction
+      why: >-
+        The source gives the start, Fouilloy and Hamelet, and the end, assembly areas half a mile behind the
+        Australian front before Le Hamel; the line between is drawn straight, by the road east from Fouilloy.
+  markers:
+    le-hamel:
+      name: Le Hamel
+      what: "the village the 11th Brigade takes, 4 July 1918; about 49.899 N 2.581 E"
+      basis: sourced
+      rank: 3
+    pear-trench:
+      name: Pear Trench
+      what: "German strongpoint taken by the 4th Brigade, 4 July 1918; about 49.893 N 2.574 E"
+      basis: reconstruction
+      why: >-
+        Wikipedia (after Richardson) puts it south-west of Le Hamel on a spur, the village about 800 m north-east of
+        it; the point is set 800 m south-west of the village.
+      rank: 2
+    hamel-wood:
+      name: Hamel Wood
+      what: "wood cleared by the 4th Brigade, 4 July 1918; about 49.889 N 2.584 E"
+      basis: reconstruction
+      why: >-
+        Wikipedia (after Laffin) puts Hamel Wood south of the village and of Pear Trench, the northern of two woods
+        joined by a strip of trees, in low ground; the point is set south of the village, to be matched to the wood
+        on the base map.
+    vaire-wood:
+      name: Vaire Wood
+      what: "wood cleared by the 4th Brigade, 4 July 1918; about 49.882 N 2.588 E"
+      basis: reconstruction
+      why: >-
+        Wikipedia (after Laffin) puts Vaire Wood south of Hamel Wood, on the hill the low ground rises to; the point
+        is set south of Hamel Wood, to be matched to the wood on the base map.
+    villers-bretonneux-hamel:
+      name: Villers-Bretonneux
+      what: "the Australian front south of the Somme, July 1918; about 49.868 N 2.519 E"
+      basis: sourced
+    corbie:
+      name: Corbie
+      what: "behind the Australian line, seen from Hamel, July 1918; about 49.909 N 2.509 E"
+      basis: sourced
+  unmarked:
+    Fouilloy: "a station of the tank route; the text names it once"
+    Hamelet: "where some tanks start; the text names it once, and the route starts at Fouilloy beside it"
+    Ville-sur-Ancre: "the feint north of the Somme; the text names it once and the page turns on Le Hamel"
+    Amiens: "named for its distance; marked in section 050"
+    the Somme: "the river shows on the base map"
+the-eve-of-the-marne:
+  bbox: [2.95, 48.85, 4.75, 49.55]
+  zones: [german-held-1918-06-12]
+  markers:
+    reims:
+      name: Reims
+      what: "label only, no note: pages of three dates show it; about 49.258 N 4.032 E"
+      basis: sourced
+      rank: 2
+    dormans:
+      name: Dormans
+      what: "label only, no note: two pages of different dates show it; about 49.074 N 3.638 E"
+      basis: sourced
+    soissons:
+      name: Soissons
+      what: "label only, no note: pages of three dates show it; about 49.381 N 3.323 E"
+      basis: sourced
+  unmarked:
+    Flanders: "where the next attack was meant to fall, far off the frame; named only"
+    Château-Thierry: "the tip of the salient, marked in section 030; the zone shows the salient"
+    the Marne: "the river shows on the base map"

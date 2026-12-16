@@ -1,0 +1,88 @@
+# map.yaml of section 080: the cartographer and the map auditor read it. By page id.
+ludendorff-goes:
+  bbox: [1.5, 48.3, 14.0, 53.5]
+  zones: [germany-1918, german-held-1918-10-25]
+  markers:
+    spa-groener: { name: Spa, what: "the seat of the supreme command, where Groener takes Ludendorff's place on 26 October 1918; about 50.49 N 5.86 E. In the germany colour", basis: sourced, why: "080.2 gives the day, 080.3 Spa as Supreme Headquarters." }
+    reichstag-reforms: { name: Reichstag, what: "Berlin, where the reforms that make the government answer to the Reichstag come into force on 28 October 1918; about 52.52 N 13.38 E. In the germany colour", basis: sourced, why: "080.4 (Gallus gives the day)." }
+    meuse: { name: Meuse, what: "the river at the east end of the front the Americans face; a label with no note, as the pages of 26 October and 11 November share it; placed on the river by Stenay, about 49.49 N 5.19 E", basis: sourced, why: "The river is named in 080.20 and 080.44; the point on it is the cartographer's, by the American front of 080.22." }
+  unmarked:
+    Flanders: "the north end of the line, carried by the zone german-held-1918-10-25"
+    Wilhelmshaven: "the fleet's page that follows marks it"
+
+the-fleet-refuses:
+  bbox: [7.4, 53.0, 11.2, 54.8]
+  zones: [germany-1918, german-held-1918-10-25]
+  markers:
+    schillig-roads: { name: Schillig Roads, what: "the anchorage where the fleet gathers for its last battle and crews refuse to sail, 29-31 October 1918; about 53.70 N 8.05 E. In the germany colour", basis: sourced, why: "080.11 and 080.12.", rank: 2 }
+    wilhelmshaven: { name: Wilhelmshaven, what: "the naval base off which the mutiny begins, 29 October 1918; about 53.52 N 8.13 E. In the germany colour", basis: sourced, why: "080.12 (Bruendel: a mutiny on 29 October in Wilhelmshaven)." }
+    kiel: { name: Kiel, what: "the port where troops fire on the sailors' march on 3 November and which the sailors hold by the evening of the 4th; about 54.32 N 10.13 E. In the germany colour", basis: sourced, why: "080.14, 080.15, 080.17.", rank: 2 }
+    hamburg: { name: Hamburg, what: "the city that falls to the revolutionaries on 6 November 1918; about 53.55 N 9.99 E. In the germany colour", basis: sourced, why: "080.18." }
+  unmarked:
+    Lübeck: "named by Wikipedia alone among the coastal cities; left out of the text (left_out)"
+    Bremen: "as Lübeck"
+
+over-the-meuse:
+  bbox: [3.0, 49.1, 5.6, 50.6]
+  zones: [german-held-1918-11-06]
+  markers:
+    barricourt-heights: { name: Barricourt Heights, what: "the heights the American First Army takes on 1 November, breaking the Freya line; about 49.45 N 5.03 E. In the usa colour", basis: sourced, why: "080.20 (CMH).", rank: 2 }
+    buzancy: { name: Buzancy, what: "the town the 80th Division takes on 2 November, which lets the French cross the Aisne; about 49.43 N 4.95 E. In the usa colour", basis: sourced, why: "080.21." }
+    meuse-crossing: { name: Meuse, what: "where the Americans cross the Meuse, from the night of 4 November; placed at Dun-sur-Meuse, about 49.38 N 5.18 E. In the usa colour", basis: reconstruction, why: "080.22 has the 5th Division cross on 4-5 November without a place and the 90th bridge the river at Sassey-sur-Meuse and Dun-sur-Meuse on 9 November; the marker stands at Dun, the place the claims name." }
+    sedan: { name: Sedan, what: "the town and railway junction the French take in the last days, on 6 or 9 November; about 49.70 N 4.94 E. In the france colour", basis: sourced, why: "080.23; the note gives no day, as the day is disputed." }
+    valenciennes-1918-11: { name: Valenciennes, what: "the town the Canadian Corps helps take at the beginning of November 1918; about 50.36 N 3.52 E. In the canada colour", basis: sourced, why: "080.24; a marker id of its own, as section 070 marks Valenciennes on another day.", rank: 2 }
+    mont-houy: { name: Mont Houy, what: "the height south of Valenciennes the Canadians help take, 1 November 1918; about 50.34 N 3.54 E. In the canada colour", basis: sourced, why: "080.24 (Veterans Affairs Canada)." }
+  unmarked:
+    Sassey-sur-Meuse: "the text names it with Dun for the bridging of 9 November; the meuse-crossing marker stands at Dun"
+    Grandpré: "the west end of the Freya line; passed through"
+
+the-sambre:
+  bbox: [3.3, 49.8, 4.1, 50.45]
+  zones: [german-held-1918-11-06]
+  markers:
+    ors: { name: Ors, what: "the village on the Sambre and Oise canal north of which the 2nd Manchesters fail to cross and Wilfred Owen is killed, 4 November 1918; about 50.10 N 3.63 E. In the britain colour", basis: sourced, why: "080.28 (the official history and Clayton name the canal north of Ors)." }
+    landrecies: { name: Landrecies, what: "the canal town the 25th Division crosses at and takes, 4 November 1918; about 50.13 N 3.69 E. In the britain colour; it waits under the card's swords", basis: sourced, why: "080.49." }
+    foret-de-mormal: { name: Forest of Mormal, what: "the forest the Third Army pushes into, 4 November 1918; about 50.20 N 3.75 E. In the britain colour", basis: sourced, why: "080.29 (Clayton, V Corps)." }
+    le-quesnoy: { name: Le Quesnoy, what: "the walled town whose ramparts the New Zealanders climb by ladder, 4 November 1918; about 50.25 N 3.64 E. In the new-zealand colour", basis: sourced, why: "080.29.", rank: 2 }
+    guise: { name: Guise, what: "the town the French First Army enters on 5 November 1918; about 49.90 N 3.63 E. In the france colour", basis: sourced, why: "080.30 (the official history, after the French account)." }
+  unmarked:
+    Mons: "the direction of the First Army; the last page marks it"
+    Avesnes-sur-Helpe: "named only as a direction of the attack"
+    Maubeuge: "as Avesnes"
+    La Capelle: "the direction of the French attack; passed through"
+    Catillon-sur-Sambre: "a point on the German army boundary; passed through"
+
+the-carriage:
+  bbox: [2.0, 48.8, 14.0, 53.2]
+  zones: [germany-1918, german-held-1918-11-06]
+  routes:
+    - id: wilhelm-ii-1918-exile
+      family: germany
+      stations: [Spa, the Dutch border]
+      passage: "Gallus, Revolutions (Germany), 1914-1918-online, the caption of the image of the Kaiser at the Dutch border (line 121 of the file), and section 3, Different Phases of Transition (line 43); Tunstall, The Military Collapse of the Central Powers, section 15 (lines 148-149)"
+      basis: reconstruction
+      why: >-
+        The two ends are sourced (080.3, 080.39): Gallus's caption has the Kaiser leave Supreme Headquarters at Spa
+        for the Dutch border and be received at the frontier near Eysden on 10 November; section 3 has him flee to
+        Holland that day. No source gives his road, so the line runs straight from Spa to the border by Eysden
+        (Eijsden), and ends at the netherlands marker.
+  markers:
+    compiegne-terms: { name: Forest of Compiègne, what: "where the German delegation is given the allied terms in Foch's train, 8 November 1918; placed by Rethondes, about 49.43 N 2.91 E. In the france colour", basis: reconstruction, why: "080.32 and 080.33 give the forest and the siding, not its place in the forest; the point is the cartographer's in the forest's east." }
+    spa-kaiser: { name: Spa, what: "the supreme command's seat, which the Kaiser leaves for the Netherlands on 10 November 1918; about 50.49 N 5.86 E. In the germany colour", basis: sourced, why: "080.3, 080.39; a marker id of its own, as other pages mark Spa on other days.", rank: 2 }
+    netherlands: { name: the Netherlands, what: "neutral land where the Kaiser goes into exile, 10 November 1918; placed just over the border north of Spa, about 50.77 N 5.70 E. In the netherlands colour", basis: reconstruction, why: "080.39 gives Holland and 080.3 the Dutch border; the point is the frontier near Eysden (Eijsden), where Gallus's image caption, the file of 080.3 at line 121, has the Kaiser received." }
+    reichstag-republic: { name: Reichstag, what: "Berlin, where Scheidemann proclaims a republic from a balcony, about 2 p.m. on 9 November 1918; about 52.52 N 13.38 E. In the germany colour", basis: sourced, why: "080.37, 080.38." }
+  unmarked:
+    Berlin: "the city the revolution reaches; the reichstag-republic marker stands in it"
+
+eleven-oclock:
+  bbox: [1.8, 48.6, 8.6, 51.4]
+  zones: [germany-1918, german-held-1918-11-11]
+  markers:
+    compiegne-signing: { name: Forest of Compiègne, what: "where the armistice is signed in Foch's train at about 5 a.m. on 11 November 1918; by Rethondes, about 49.43 N 2.91 E. In the france colour", basis: reconstruction, why: "080.33 and 080.40 give the train in the forest; the point is the same as compiegne-terms." }
+    mons: { name: Mons, what: "the town the Canadians are in at eleven on 11 November 1918; about 50.45 N 3.95 E. In the canada colour", basis: sourced, why: "080.43." }
+    meuse: { name: Meuse, what: "a label with no note, shared with ludendorff-goes; the river by Stenay, about 49.49 N 5.19 E", basis: sourced, why: "080.44: seven American divisions across the Meuse." }
+    rhine: { name: Rhine, what: "the river whose left bank the armistice has the Germans leave, with bridgeheads at Mainz, Koblenz and Cologne; placed at Koblenz, about 50.36 N 7.60 E", basis: sourced, why: "080.41 (the armistice text); the zone design draws no zone for the left bank (map-design notes)." }
+  unmarked:
+    Mainz: "a bridgehead of the terms, named in the text; the rhine marker stands for the three"
+    Koblenz: "as Mainz; the rhine marker stands at it"
+    Cologne: "as Mainz"

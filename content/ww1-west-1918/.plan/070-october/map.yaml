@@ -1,0 +1,111 @@
+# map.yaml of section 070: the cartographer and the map auditor read it. By page id.
+the-peace-note:
+  bbox: [1.8, 48.6, 14.0, 53.0]
+  zones: [germany-1918, german-held-1918-10-05]
+  markers:
+    spa:
+      name: Spa
+      what: "about 50.49 N 5.86 E; the seat of the supreme command and of the Kaiser, where the demand for an armistice was made; note: Ludendorff asks for an armistice, end of September 1918"
+      basis: sourced
+    berlin:
+      name: Berlin
+      what: "about 52.52 N 13.40 E; the seat of the government and the Reichstag; note: Prince Max made chancellor, 3 October 1918"
+      basis: sourced
+      why: "No source places the note in a building; the marker stands on the city, the seat of the government (not_found of the claims)."
+  unmarked:
+    Flanders: "the front's northern end, shown by the zone's edge"
+    the Meuse: "the front's southern end in the text, shown by the zone's edge"
+    Cambrai: "only passed through in the account of the front; marked on its own page"
+  bare: {}
+
+the-argonne-in-october:
+  bbox: [4.55, 49.1, 5.5, 49.5]
+  zones: [german-held-1918-10-11]
+  markers:
+    argonne-forest-october-1918:
+      name: Argonne Forest
+      what: "about 49.25 N 4.92 E; the forest where the Lost Battalion was freed; note: the Lost Battalion freed, 7 October 1918"
+      basis: reconstruction
+      why: "The source gives the forest and Hills 223 and 244 on its east edge, not the battalion's spot; the marker stands in the east of the forest, near those hills."
+    romagne:
+      name: Romagne-sous-Montfaucon
+      what: "about 49.33 N 5.08 E; a village on the main German line; note: taken by the 32nd Division, 14 October 1918"
+      basis: sourced
+    grandpre:
+      name: Grandpré
+      what: "about 49.34 N 4.87 E; the western end of the main German line; note: the I Corps at its edge by 11 October 1918"
+      basis: sourced
+    meuse-heights:
+      name: Heights of the Meuse
+      what: "about 49.31 N 5.32 E; the hills east of the river, by Sivry-sur-Meuse; note: the attack east of the Meuse stalls, 16 October 1918"
+      basis: reconstruction
+      why: "Faulkner names the heights and Sivry-sur-Meuse as the goal; the marker stands on the hills east of Sivry."
+  unmarked:
+    Sommerance: "one end of the I Corps' line of 11 October, which the zone shows"
+    Hill 223: "near the forest marker; named in the text alone"
+    Hill 244: "near the forest marker; named in the text alone"
+    the Côte Dame Marie: "a height by Romagne, whose marker stands for it"
+    the Côte de Châtillon: "a height of the same line; named in the text alone"
+    Cunel: "a village of the main German line, named in the text alone"
+    Brieulles-sur-Meuse: "the eastern end of the main German line, named in the text alone"
+    Sivry-sur-Meuse: "stands under the heights marker"
+    Saint-Mihiel: "where the Second Army was formed, off this frame"
+  bare: {}
+
+cambrai:
+  bbox: [2.85, 49.95, 3.8, 50.45]
+  zones: [german-held-1918-10-11]
+  markers:
+    cambrai:
+      name: Cambrai
+      what: "about 50.18 N 3.24 E; the town under the battle card; note: the Canadians enter Cambrai, 8 or 9 October 1918"
+      basis: sourced
+    le-cateau:
+      name: Le Cateau
+      what: "about 50.10 N 3.54 E; the town the Fourth Army closed up to; note: the Fourth Army closes up to the Selle, by 11 October 1918"
+      basis: sourced
+    selle:
+      name: the Selle
+      what: "about 50.17 N 3.51 E, on the river north of Le Cateau; the river line the Germans fell back to. A label alone: the-selle marks it too."
+      basis: sourced
+  unmarked:
+    the Hindenburg Line: "broken on 8 October; the change of zone shows it"
+  bare: {}
+
+the-selle:
+  bbox: [3.05, 49.95, 3.95, 50.5]
+  zones: [german-held-1918-10-25]
+  routes:
+    - id: fourth-army-selle-1918
+      family: britain
+      stations: [Le Cateau, east towards the Sambre-Oise Canal]
+      passage: "Wikipedia, Battle of the Selle, section Battle"
+      basis: reconstruction
+      why: "The source gives the crossing south of Le Cateau and an advance of over five miles towards the Sambre-Oise Canal by 19 October, with no towns; the line runs east from the crossing and stops about 8 km on, short of the canal."
+    - id: canadian-corps-denain-1918
+      family: canada
+      stations: [Canal de la Sensée, Denain, round Valenciennes]
+      passage: "Wikipedia, Battle of the Selle, section Battle"
+      basis: sourced
+  markers:
+    le-cateau-taken:
+      name: Le Cateau
+      what: "about 50.10 N 3.54 E; the town under the battle card; note: taken by the Fourth Army, 17 October 1918"
+      basis: sourced
+    selle:
+      name: the Selle
+      what: "about 50.17 N 3.51 E, on the river north of Le Cateau; the river crossed on 17 October. A label alone: cambrai marks it too."
+      basis: sourced
+    denain:
+      name: Denain
+      what: "about 50.33 N 3.40 E; the industrial town the Canadians freed; note: taken by the Canadians, 19 October 1918"
+      basis: sourced
+    valenciennes:
+      name: Valenciennes
+      what: "about 50.36 N 3.52 E; the city the Canadians passed round, still German; note: the Canadians sweep round the city, 20 October 1918"
+      basis: sourced
+  unmarked:
+    the Sambre-Oise Canal: "the goal of the advance; section 080 marks it"
+    Metz: "the railway from Metz to Bruges is far off this frame"
+    Bruges: "the railway from Metz to Bruges is far off this frame"
+  bare: {}

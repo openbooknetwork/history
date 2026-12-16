@@ -1,0 +1,26 @@
+lnglat: [5.05, 49.25]
+name: "Meuse-Argonne offensive"
+date: "26 September – 11 November 1918"
+result: "Allied victory: by 11 November the Americans had advanced nearly 40 miles and crossed the Meuse"
+source: https://en.wikipedia.org/wiki/Meuse%E2%80%93Argonne_offensive
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [meuse-argonne-americans-1918]
+sides:
+  - name: "American First Army"
+    color: usa
+    commanders: ["John J. Pershing", "Hunter Liggett"]
+    strength: "Grotelueschen: about 600,000 at the start, more than a million in all; Wikipedia: 1.2 million"
+    casualties: "Grotelueschen: about 117,000"
+  - name: "French Fourth Army"
+    color: france
+    commanders: ["Henri Gouraud"]
+    strength: "Grotelueschen: more than 100,000 French in the First Army; Wikipedia: 31 divisions beside it"
+  - name: "German Fifth Army"
+    color: germany
+    commanders: ["Max von Gallwitz", "Georg von der Marwitz"]
+    strength: "Wikipedia: about 200,000 to 450,000; Faulkner: 46 divisions committed in all"
+    casualties: "Grotelueschen: about 100,000, and 26,000 taken"

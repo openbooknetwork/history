@@ -1,0 +1,20 @@
+lnglat: [2.98, 50.87]
+name: "Fifth Battle of Ypres"
+date: "28 September – 2 October 1918"
+result: "Allied victory: the high ground round Ypres won back; the advance stopped on 2 October, short of supplies"
+source: https://en.wikipedia.org/wiki/Fifth_Battle_of_Ypres
+default_language: en
+families:
+  belgium: { color: "#c8a000", color_dark: "#f0c93a" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [belgian-army-flanders-1918]
+sides:
+  - name: "Flanders Army Group"
+    color: belgium
+    commanders: ["Albert I", "Jean Degoutte"]
+    strength: "Wikipedia: 12 Belgian, 10 British and 6 French divisions"
+  - name: "German Fourth Army"
+    color: germany
+    commanders: ["Crown Prince Rupprecht"]
+    strength: "Wikipedia: fewer than five divisions in the area"
+    casualties: "Wikipedia: about 10,000 taken prisoner, with 300 guns"

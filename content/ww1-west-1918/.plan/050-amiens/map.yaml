@@ -1,0 +1,148 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id. The phase pages of
+# amiens-1918 are drawn by the battle agents and have no entry here. A marker's point is the "about N E" of its
+# `what`.
+foch-plan-and-amiens:
+  bbox: [1.95, 49.5, 3.15, 50.1]
+  zones: [german-held-1918-08-06]
+  markers:
+    amiens-july-1918:
+      name: Amiens
+      what: "the railway junction Foch's plan is to free; about 49.894 N 2.296 E"
+      basis: sourced
+      why: "050.1 and 050.2 name the Amiens railway junction."
+    villers-bretonneux-july-1918:
+      name: Villers-Bretonneux
+      what: "where the Fourth Army's front stands east of Amiens; about 49.868 N 2.519 E"
+      basis: reconstruction
+      why: "No claim of 050 names the town: the front before Villers-Bretonneux is the line of zone
+        german-held-1918-04-05 (020.26, 020.27), unchanged in the north until 8 August save Le Hamel. It marks where
+        the Fourth Army gathers."
+    moreuil-july-1918:
+      name: Moreuil
+      what: "the French First Army's front on the Avre; about 49.775 N 2.484 E"
+      basis: sourced
+      why: "050.15: the French First Army takes Moreuil on 8 August, so it stands on the French front before it."
+    montdidier-july-1918:
+      name: Montdidier
+      what: "German since March, the south end of the salient; about 49.648 N 2.570 E"
+      basis: sourced
+      why: "020.23 and 050.21: German since 27 March, taken by the French on 10 August."
+  unmarked:
+    Paris: "the other railway Foch's plan is to free; far off the frame, named only"
+    Château-Thierry: "where the Paris railway runs; told in the plan's aim, not on this front"
+    Ypres: "the Canadians' feint; named only"
+    Hamel: "where the methods were tried on 4 July; a page of section 040 marks it"
+    the Somme: "the river the map shows; no marker"
+spa-and-albert:
+  bbox: [2.2, 49.7, 6.3, 50.75]
+  zones: [german-held-1918-08-29, germany-1918]
+  routes:
+    - id: third-army-1918-albert-bapaume
+      family: britain
+      stations: [Albert, Bapaume]
+      passage: "Wikipedia, Second Battle of the Somme, \"Battle\"; Hundred Days Offensive, \"Somme\""
+      basis: reconstruction
+      why: "The articles give Albert taken on 22 August and Bapaume on 29 August, and no road between them: the line
+        joins the two towns."
+  markers:
+    spa-august-1918:
+      name: Spa
+      what: "the seat of the supreme command, where the Kaiser is told; about 50.492 N 5.865 E"
+      basis: sourced
+      why: "050.25: the meeting at Spa on 13-14 August."
+    albert-august-1918:
+      name: Albert
+      what: "taken by the Third Army on 22 August; about 50.001 N 2.652 E"
+      basis: sourced
+      why: "050.27"
+    arras-august-1918:
+      name: Arras
+      what: "where the First Army joins the attack on 26 August; about 50.291 N 2.778 E"
+      basis: sourced
+      why: "050.28: the Canadians lead the First Army's attack on the Arras front."
+    bapaume-august-1918:
+      name: Bapaume
+      what: "falls on 29 August; about 50.103 N 2.850 E"
+      basis: sourced
+      why: "050.29"
+  unmarked:
+    Monchy-le-Preux: "taken by the Canadians on 26 August; a few km from Arras, which carries the event"
+    Wancourt: "taken on 26 August; as Monchy-le-Preux"
+    Flanders: "where the planned offensive Hagen would have been; named only"
+mont-saint-quentin:
+  bbox: [2.65, 49.8, 3.2, 50.05]
+  zones: [german-held-1918-09-03]
+  markers:
+    mont-saint-quentin-1918:
+      name: Mont Saint-Quentin
+      what: "the hill the Australians storm on 31 August; about 49.950 N 2.930 E"
+      basis: sourced
+      why: "050.32: about 1.5 km north of Péronne."
+      rank: 2
+    peronne-september-1918:
+      name: Péronne
+      what: "the town, wholly Australian on 2 September; about 49.932 N 2.936 E"
+      basis: sourced
+      why: "050.30"
+      rank: 1
+  unmarked:
+    the Somme: "the river the map shows; no marker"
+drocourt-queant-line:
+  bbox: [2.6, 50.05, 3.3, 50.5]
+  zones: [german-held-1918-09-03]
+  markers:
+    dury-september-1918:
+      name: Dury
+      what: "where the Canadian 4th Division breaks through, 2 September; about 50.247 N 2.988 E"
+      basis: sourced
+      why: "050.36: the 4th Division attacks between Dury and the Arras-Cambrai road."
+      rank: 2
+    drocourt-september-1918:
+      name: Drocourt
+      what: "the north end of the line; about 50.390 N 2.926 E"
+      basis: sourced
+      why: "050.35"
+    queant-september-1918:
+      name: Quéant
+      what: "the south end of the line; about 50.178 N 3.034 E"
+      basis: sourced
+      why: "050.35"
+  unmarked:
+    Arras: "the page's ground lies east of it; a name for the reader, marked on the page before"
+    the Sensée: "the British 4th Division attacks south of it; a detail of the card's battle"
+    the Hindenburg Line: "a line of defences; zone german-held-1918-09-25 draws it on the page after"
+saint-mihiel:
+  bbox: [5.0, 48.7, 6.4, 49.45]
+  zones: [german-held-1918-09-25, germany-1918]
+  routes:
+    - id: first-army-1918-to-the-argonne
+      family: usa
+      stations: [Saint-Mihiel, Verdun, the Argonne]
+      passage: "Grotelueschen, \"Warfare 1917-1918 (USA)\", \"The St. Mihiel Offensive\""
+      basis: reconstruction
+      why: "Grotelueschen gives a move of about 43 miles north-west to the front between the Argonne and the Meuse,
+        and no road: the line runs by Verdun, the way north between the two."
+  markers:
+    saint-mihiel-1918:
+      name: Saint-Mihiel
+      what: "the town at the point of the salient; about 48.888 N 5.541 E"
+      basis: sourced
+      why: "050.44: the French II Colonial Corps holds the apex."
+    vigneulles-1918:
+      name: Vigneulles
+      what: "where the two arms of the attack were to meet, 13 September; about 49.026 N 5.708 E"
+      basis: sourced
+      why: "Battle_of_Saint-Mihiel.wiki, \"Battle\": the pincers were to link at Vigneulles. No claim of 050 names
+        it: see the report."
+    verdun-september-1918:
+      name: Verdun
+      what: "north of the salient, on the way to the Argonne; about 49.160 N 5.384 E"
+      basis: sourced
+    metz-september-1918:
+      name: Metz
+      what: "the German fortress Pershing hoped to reach; about 49.120 N 6.176 E"
+      basis: sourced
+      why: "050.41"
+  unmarked:
+    the Argonne: "where the army goes after the battle; the route ends there"
+    the Meuse: "the river the map shows; no marker"

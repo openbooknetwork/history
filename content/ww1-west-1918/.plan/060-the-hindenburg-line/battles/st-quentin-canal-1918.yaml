@@ -1,0 +1,120 @@
+# The Battle of the St Quentin Canal, its two phase pages. Each place and each movement cites its claim of
+# research/060.yaml; a reconstruction says what it rests on. The water is in st-quentin-canal-1918-ground.geojson,
+# from OpenStreetMap: the open canal (Canal de Saint-Quentin) and its two tunnels, the Souterrain de Riqueval
+# (the Bellicourt Tunnel, 5.7 km, between Vendhuile and Riqueval) and the Souterrain de Lehaucourt (Le Tronquoy).
+id: st-quentin-canal-1918
+name: Battle of the St Quentin Canal
+date: "29 September – 5 October 1918"
+sources:
+  - file: content/ww1-west-1918/.wikipedia/Battle_of_St_Quentin_Canal.wiki
+    gives: "the ground, the plan, the order of battle, both days of the phases and the figures"
+    claims: ["060.41", "060.42", "060.43", "060.44", "060.45", "060.46", "060.47", "060.48", "060.49", "060.51",
+      "060.52", "060.53", "060.54", "060.55", "060.56", "060.57", "060.58", "060.60"]
+  - file: content/ww1-west-1918/.references/encyclopedia.1914-1918-online.net-article-hundred-days-offensive.txt
+    gives: "the attack as the fourth of Foch's four, by the British Fourth and French First Armies"
+    claims: ["060.1", "060.41"]
+  - file: content/ww1-west-1918/.references/encyclopedia.1914-1918-online.net-article-monash-john.txt
+    gives: "Monash in command, Bellenglise, and Montbrehain as the last Australian attack"
+    claims: ["060.42", "060.53", "060.57"]
+  - file: content/ww1-west-1918/.wikipedia/Hundred_Days_Offensive.wiki
+    gives: "the width and the day of the full break, which differ from the battle's own article"
+    claims: ["060.58"]
+ground:
+  field: >-
+    The main Hindenburg Line on the St Quentin Canal, north of St Quentin. In the north, from south of Vendhuile to
+    Riqueval, the canal runs underground for about 5,500 m through the Bellicourt Tunnel; there the main trench
+    system lay west of the canal, and the tunnel's mound was the one place tanks could cross (060.44). South of it,
+    between Riqueval and Bellenglise, the canal runs in a cutting over 15 m deep in places, with steep banks and
+    machine-gun posts, and the main trench system on its east bank (060.45). Behind the main line, to the east, lay
+    the Le Catelet-Nauroy Line through Nauroy, and behind that the Beaurevoir Line, the last fortified line, by
+    Beaurevoir and Montbrehain (060.46, 060.57).
+  facing: The Allies face east, across the canal; the Germans face west.
+  front: "19 km for the British Fourth Army, and 9.5 km for the French First Army to its south (060.43)"
+  basis: sourced
+sides:                         # each side from north to south, and from front to rear
+  - name: American II Corps
+    family: usa
+    units:
+      - { id: us-27th, type: infantry division, commander: John Monash, strength: unknown, claim: "060.51" }
+      - { id: us-30th, type: infantry division, commander: John Monash, strength: unknown, claim: "060.51" }
+  - name: Australian Corps
+    family: australia
+    units:
+      - { id: aus-3rd, type: infantry division, commander: John Monash, strength: unknown, claim: "060.52" }
+      - { id: aus-5th, type: infantry division, commander: John Monash, strength: unknown, claim: "060.47" }
+      - { id: aus-2nd, type: infantry division, commander: John Monash, strength: unknown, claim: "060.47" }
+  - name: British Fourth Army
+    family: britain
+    units:
+      - { id: tanks, type: tanks, strength: "about 150 tanks of the 4th and 5th Tank Brigades", claim: "060.47" }
+      - { id: br-46th, type: infantry division, commander: Walter Braithwaite, strength: unknown, claim: "060.53" }
+      - { id: br-32nd, type: infantry division, commander: Walter Braithwaite, strength: unknown, claim: "060.55" }
+      - { id: br-25th, type: infantry division, strength: unknown, claim: "060.57" }
+      - { id: artillery, type: artillery, strength: "about 1,600 guns: 1,044 field, 593 heavy", claim: "060.49" }
+  - name: French First Army
+    family: france
+    units:
+      - { id: fr-first-army, type: army, strength: unknown, claim: "060.43" }
+  - name: German army
+    family: germany
+    units:
+      - { id: de-main-line, type: fortified line, strength: unknown, claim: "060.44" }
+      - { id: de-catelet-nauroy-line, type: fortified line, strength: unknown, claim: "060.46" }
+      - { id: de-beaurevoir-line, type: fortified line, strength: unknown, claim: "060.46" }
+phases:
+  - page: st-quentin-canal-29-september
+    title: "St Quentin Canal: 29 September"
+    opens: >-
+      After the greatest British bombardment of the war, about 1,600 guns and almost a million shells (060.49), the
+      Fourth Army stands west of the canal on a front of 19 km (060.43). Over the tunnel, the US 27th Division on the
+      left (060.51), its barrage starting about 900 m ahead of it after its failed attack of 27 September on the
+      outposts (060.48), and the US 30th Division on its right (060.51); behind them the Australian 3rd and 5th
+      Divisions, with the Australian 2nd in reserve and about 150 tanks (060.47). South of the tunnel, the British
+      46th Division of IX Corps faces the canal cutting between Riqueval and Bellenglise (060.45, 060.53), the 32nd
+      Division behind it (060.55). The French First Army attacks on 9.5 km to the south (060.43). The Germans hold
+      the main line west of the canal over the tunnel and east of it along the cutting, with the Le Catelet-Nauroy
+      Line behind (060.44, 060.45, 060.46).
+    moves:
+      - { unit: artillery, does: "fires the bombardment, over 30,000 mustard gas shells among it", basis: sourced, claim: "060.49" }
+      - { unit: us-27th, does: "attacks over the northern part of the tunnel in fog and meets none of its objectives, with heavy losses", basis: sourced, claim: "060.51" }
+      - { unit: us-30th, does: "breaks through the main line, takes Bellicourt and the southern tunnel entrance and reaches Nauroy", basis: sourced, claim: "060.51" }
+      - { unit: aus-3rd, does: "instead of leapfrogging, fights for the ground on the left that the Americans should have taken", basis: sourced, claim: "060.52" }
+      - { unit: aus-5th, does: "joins the Americans at Nauroy and goes on with the attack", basis: sourced, claim: "060.51" }
+      - { unit: tanks, does: "cross on the tunnel mound with the four divisions, the one place tanks could cross", basis: reconstruction, why: "the plan of 060.47 and the ground of 060.44; no claim tells where the tanks went" }
+      - { unit: br-46th, does: "crosses the canal cutting between Riqueval and Bellenglise in fog behind a creeping barrage, with lifebelts, floating piers and ladders, and takes Bellenglise", basis: sourced, claim: "060.53" }
+      - { unit: br-46th, does: "men of the 1/6th North Staffordshire under Captain A. H. Charlton seize the Riqueval Bridge whole", basis: sourced, claim: "060.54" }
+      - { unit: br-32nd, does: "passes through the 46th Division and is east of the canal by nightfall", basis: sourced, claim: "060.55" }
+      - { unit: de-main-line, does: "is broken from Bellicourt south to Bellenglise; about 5,100 Germans are taken, 4,200 of them by the 46th Division, with 70 guns", basis: sourced, claim: "060.55" }
+      - { unit: de-catelet-nauroy-line, does: "is not taken by the Americans; it holds in the north", basis: sourced, claim: "060.51" }
+    decides: >-
+      The canal is crossed south of the tunnel and the main line broken from Bellicourt to Bellenglise, though not on
+      Monash's timetable: by ten o'clock his plan has "gone to the winds" (060.52), and the Le Catelet-Nauroy Line
+      still holds in the north (060.51). The 46th Division meets all its objectives on time for under 800 casualties
+      (060.55).
+  - page: st-quentin-canal-beaurevoir
+    title: "St Quentin Canal: through the Beaurevoir line"
+    opens: >-
+      The 46th and 32nd Divisions stand east of the canal beyond Bellenglise (060.55); Americans and Australians
+      hold Bellicourt and the ground to Nauroy (060.51). The Germans hold the Beaurevoir Line, the last fortified
+      line, and the heights beyond it (060.46, 060.56).
+    moves:
+      - { unit: aus-2nd, does: "comes up from reserve to the front before the Beaurevoir Line", basis: reconstruction, why: "the phase after it: 060.56 has it attack there on 2 October" }
+      - { unit: br-46th, does: "attacks the Beaurevoir Line on 2 October", basis: sourced, claim: "060.56" }
+      - { unit: br-32nd, does: "attacks the Beaurevoir Line beside the 46th on 2 October", basis: sourced, claim: "060.56" }
+      - { unit: aus-2nd, does: "supports the attack on the Beaurevoir Line on 2 October", basis: sourced, claim: "060.56" }
+      - { unit: de-beaurevoir-line, does: "is breached on 2 October but keeps the heights beyond it", basis: sourced, claim: "060.56" }
+      - { unit: aus-2nd, does: "takes Montbrehain on 5 October, the last Australian attack of the war", basis: sourced, claim: "060.57" }
+      - { unit: br-25th, does: "takes Beaurevoir on 5 and 6 October", basis: sourced, claim: "060.57" }
+      - { unit: aus-2nd, does: "leaves the line with the Australian Corps after 5 October, for good", basis: sourced, claim: "060.57" }
+    decides: >-
+      The Beaurevoir Line is broken and the Hindenburg Line passed. How wide and when is in doubt: a 17 km breach by
+      2 October in one account, the whole depth on about 30 km (19 miles) by 5 October in another, and not broken
+      until 17 October in a third, of the whole offensive (060.56, 060.58). With the other attacks of late September
+      it convinces the German command there is little hope of victory (060.60).
+card:
+  site: the St Quentin Canal and the Bellicourt Tunnel, between Vendhuile and Bellenglise, north of St Quentin
+  sides:
+    - { name: Allies, family: britain, commanders: [Henry Rawlinson, John Monash, Walter Braithwaite],
+        strength: "Wikipedia: the British Fourth Army, with the Australian Corps and the American II Corps, about 1,600 guns and about 150 tanks; the French First Army to its south" }
+    - { name: German army, family: germany, commanders: [], casualties: "Wikipedia: about 5,100 taken prisoner by the Fourth Army on 29 September" }
+  outcome: "Allied victory: the canal crossed on 29 September and the Beaurevoir Line broken by 5 October"

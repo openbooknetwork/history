@@ -1,0 +1,69 @@
+- id: meuse-argonne
+  title: "Between the Meuse and the Argonne"
+  date: "26 September 1918"
+  when: 1918-09-26
+  tells: >-
+    The first of Foch's four attacks in four days. In ten days 600,000 Americans have taken the place of 220,000
+    French between the Meuse and the Argonne forest; on 26 September Pershing's American First Army attacks there and
+    Gouraud's French Fourth Army beside it in Champagne. The first two days go well and Montfaucon falls, then the
+    advance slows, and on 1 October Pershing halts it to bring in fresh divisions. Later pages tell its state at their
+    own dates.
+  rests_on: ["060.1", "060.2", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11", "060.12", "060.13", "060.14",
+    "060.15", "060.16", "060.17", "060.18", "060.19", "060.61", "060.62"]
+  markers: [montfaucon, argonne-forest, somme-py]
+  battles: [{ id: meuse-argonne-1918, phases: false }]
+- id: canal-du-nord
+  title: "Across the Canal du Nord"
+  date: "27 September – 1 October 1918"
+  when: 1918-09-27
+  tells: >-
+    The British First and Third Armies strike towards Cambrai. The Canadian Corps crosses a dry part of the Canal du
+    Nord on a narrow front and takes Bourlon Wood; by 1 October its objectives are taken and the defences before
+    Cambrai overrun.
+  rests_on: ["060.1", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27"]
+  markers: [canal-du-nord-crossing, bourlon-wood]
+  battles: [{ id: canal-du-nord-1918, phases: false }]
+- id: flanders
+  title: "Back over Passchendaele"
+  date: "28 September – 2 October 1918"
+  when: 1918-09-28
+  tells: >-
+    King Albert's army group of Belgians, British and French attacks from Ypres and wins back the ground of
+    Passchendaele; the Belgians take Houthulst Forest. It stops on 2 October, short of supplies.
+  rests_on: ["060.1", "060.28", "060.29", "060.30", "060.31", "060.32"]
+  markers: [ypres-1918, passchendaele-1918, houthulst-forest-1918]
+  battles: [{ id: flanders-1918, phases: false }]
+- id: spa-and-the-line
+  title: "Spa, and the last line"
+  date: "28–29 September 1918"
+  when: 1918-09-28
+  tells: >-
+    Bulgaria asks for an armistice. At Spa on the evening of the 28th Ludendorff tells Hindenburg that Germany must
+    ask for one too; on the 29th the Kaiser and the chancellor agree, and to a government that rests on parliament.
+    Across the front, Rawlinson's Fourth Army stands before the main Hindenburg Line on the St Quentin Canal: the
+    canal cutting, the tunnel at Bellicourt, the lines behind, the forces of both sides. The page stops as the attack
+    starts; the attack is the phase pages'.
+  rests_on: ["060.1", "060.3", "060.4", "060.5", "060.33", "060.34", "060.35", "060.36", "060.37", "060.39", "060.40",
+    "060.41", "060.42", "060.43", "060.44", "060.45", "060.46", "060.47", "060.48", "060.49", "060.50", "060.60"]
+  markers: [spa-1918-09, bellicourt-tunnel]
+  battles: [{ id: st-quentin-canal-1918, phases: true }]
+- id: st-quentin-canal-29-september
+  title: "St Quentin Canal: 29 September"
+  date: "29 September 1918"
+  when: 1918-09-29
+  tells: >-
+    Rawlinson's Fourth Army attacks the main line. Americans and Australians go over the tunnel at Bellicourt, and
+    the British 46th Division crosses the canal cutting at Bellenglise and takes the bridge at Riqueval whole.
+  phase_of: st-quentin-canal-1918
+  markers: [bellenglise, riqueval-bridge]
+  battles: []
+- id: st-quentin-canal-beaurevoir
+  title: "St Quentin Canal: through the Beaurevoir line"
+  date: "30 September – 5 October 1918"
+  when: 1918-09-30
+  tells: >-
+    The Beaurevoir line behind the canal is broken; the Australians fight their last action at Montbrehain on
+    5 October, and the whole depth of the Hindenburg Line is passed on a front of about 30 kilometres.
+  phase_of: st-quentin-canal-1918
+  markers: [beaurevoir-line, montbrehain]
+  battles: []

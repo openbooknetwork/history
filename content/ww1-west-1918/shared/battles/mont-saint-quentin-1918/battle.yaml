@@ -1,0 +1,18 @@
+lnglat: [2.930, 49.950]
+name: "Battle of Mont Saint-Quentin"
+date: "31 August – 3 September 1918"
+result: "Australian victory: Mont Saint-Quentin and Péronne taken"
+source: https://en.wikipedia.org/wiki/Battle_of_Mont_Saint-Quentin
+images: [monash-1918]
+default_language: en
+families:
+  australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Australian Corps"
+    color: australia
+    commanders: ["John Monash"]
+  - name: "German LI Corps"
+    color: germany
+    commanders: []
+    casualties: "Wikipedia: about 2,600 taken prisoner"

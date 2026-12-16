@@ -2,13 +2,24 @@
 id: ww1-west-1918
 title: "The Western Front, 1918: The Last Offensives and the Armistice"
 summary: "The Western Front from January to 11 November 1918: the German offensives of the spring, the turn on the Marne in July, the allied advance from Amiens through the Hindenburg Line, the German request for an armistice, and the morning the guns stopped."
+cover: mark-v-tanks-cornfield-albert-a3956f   # Mark V tanks of the Tank Corps near Albert in the Battle of Amiens, 9 August 1918; shown on the main page
 span: "1918"
-draft: true   # a brief alone so far: a build leaves the story out until --story names it
 languages: [en]
 default_language: en
 # A first extent and first lists, for the survey. The map design settles them, and the families.
-extent: [-1.5, 47.0, 8.5, 51.8]
-land: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-countries: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland]
-families: {}
-smoothing: 4
+extent: [0.5, 47.3, 14.5, 55.0]
+land: [France, Belgium, Luxembourg, Germany, Netherlands]
+countries: [France, Belgium, Luxembourg, Germany, Netherlands, United Kingdom, Switzerland, Denmark, Poland, Czechia, Austria, Italy]
+families:
+  german-held: {priority: 0, color: '#3d4a5c', color_dark: '#9aa8bd', pattern: hatch}
+  germany: {priority: 1, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [german, germans, ohl]}
+  france: {priority: 2, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [french, moroccan]}
+  britain: {priority: 2, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british, bef]}
+  usa: {priority: 2, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [american, americans, aef]}
+  australia: {priority: 2, color: '#2e7d32', color_dark: '#66bb6a', aliases: [australian, australians]}
+  canada: {priority: 2, color: '#8e44ad', color_dark: '#c39bd3', aliases: [canadian, canadians]}
+  new-zealand: {priority: 2, color: '#00796b', color_dark: '#4db6ac', aliases: [new-zealander, new-zealanders]}
+  belgium: {priority: 3, color: '#c8a000', color_dark: '#f0c93a', pattern: dots, aliases: [belgian, belgians]}
+  portugal: {priority: 3, color: '#8d6e63', color_dark: '#c4a69a', pattern: hatch, aliases: [portuguese]}
+  netherlands: {priority: 3, color: '#e8650a', color_dark: '#ff8f40', pattern: hatch, aliases: [dutch, holland]}
+max_zoom: 14

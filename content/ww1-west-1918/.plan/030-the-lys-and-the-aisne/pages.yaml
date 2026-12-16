@@ -1,0 +1,77 @@
+- id: georgette-breaks-in
+  title: "Georgette: The Break on the Lys"
+  date: "9–11 April 1918"
+  when: 1918-04-09
+  tells: >-
+    The German Sixth Army breaks the Portuguese 2nd Division in a morning of gas and fog; who gave way first is in
+    doubt. Armentières and Messines are lost on the 10th, and on the 11th Haig orders his men to fight "with our
+    backs to the wall".
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11",
+    "030.12", "030.13", "030.14", "030.15", "030.53"]
+  markers: [lys-river, armentieres, messines, estaires, hazebrouck]
+  battles: [{ id: lys-1918, phases: true }]
+- id: the-kemmelberg
+  title: "Hazebrouck Holds, the Kemmelberg Falls"
+  date: "12–29 April 1918"
+  when: 1918-04-12
+  tells: >-
+    The drive on the railway town of Hazebrouck is held. Plumer gives up the Passchendaele ground fought for in
+    1917,
+    Foch sends French reserves, the Kemmelberg is taken on 25 and 26 April, and the offensive is called off on the
+    29th.
+  markers: [hazebrouck, kemmelberg, ypres, passchendaele, lys-river]
+  battles: []
+  phase_of: lys-1918
+- id: blucher-yorck
+  title: "Blücher-Yorck: From the Aisne to the Marne"
+  date: "27 May – 6 June 1918"
+  when: 1918-05-27
+  tells: >-
+    The Chemin des Dames, held by Duchêne's French Sixth Army and four tired British divisions massed in the front
+    trenches, is lost and the Aisne crossed in a day. An attack meant to draw French reserves from Flanders grows
+    into a drive to the Marne, to within about 56 kilometres of Paris on 3 June in one source and 70 in another,
+    and is stopped by 6 June.
+  rests_on: ["030.24", "030.25", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31", "030.32", "030.33"]
+  markers: [chemin-des-dames, aisne-river, marne-river, chateau-thierry, paris-aisne-1918]
+  battles: [{ id: aisne-1918, phases: false }]
+- id: cantigny
+  title: "The Americans at Cantigny and Château-Thierry"
+  date: "28 May – 1 June 1918"
+  when: 1918-05-28
+  tells: >-
+    The American 1st Division takes Cantigny on 28 May, the first American attack of the war, and holds it. On 31
+    May machine-gunners of the 3rd Division help hold the Marne at Château-Thierry.
+  rests_on: ["030.34", "030.35", "030.36", "030.37", "030.38"]
+  markers: [cantigny, chateau-thierry-bridges, marne-river]
+  battles: [{ id: cantigny-1918, phases: false }]
+- id: belleau-wood
+  title: "Belleau Wood"
+  date: "6–26 June 1918"
+  when: 1918-06-06
+  tells: >-
+    The Marines of the American 2nd Division fight for Belleau Wood for three weeks, at a cost of thousands of
+    casualties, and clear it on 26 June.
+  rests_on: ["030.39", "030.40", "030.41", "030.42"]
+  markers: [belleau-wood, chateau-thierry, marne-river]
+  battles: [{ id: belleau-wood-1918, phases: false }]
+- id: gneisenau
+  title: "Gneisenau: The Matz"
+  date: "9–12 June 1918"
+  when: 1918-06-09
+  tells: >-
+    The Germans attack on the Matz, but the French are warned. Mangin strikes back with tanks on the 11th, and the
+    attack is called off the next day.
+  rests_on: ["030.43", "030.44", "030.45", "030.46"]
+  markers: [matz-river, compiegne]
+  battles: [{ id: matz-1918, phases: false }]
+- id: the-balance-in-june
+  title: "The Balance at the End of June"
+  date: "End of June 1918"
+  when: 1918-06-30
+  tells: >-
+    The offensives have cost the German army nearly a million casualties, in one count, with no reserves to replace
+    them and its best troops lost, and left it a front 120 kilometres longer than in March. A million Americans are
+    in France by July, and influenza is in the German lines; how much it did is in doubt.
+  rests_on: ["030.17", "030.47", "030.48", "030.49", "030.50", "030.51", "030.52", "030.53"]
+  markers: [amiens-june-1918, hazebrouck, chateau-thierry, paris-aisne-1918]
+  battles: []

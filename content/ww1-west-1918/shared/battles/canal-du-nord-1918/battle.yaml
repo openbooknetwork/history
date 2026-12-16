@@ -1,0 +1,25 @@
+lnglat: [3.08, 50.17]
+name: "Battle of the Canal du Nord"
+date: "27 September – 1 October 1918"
+result: "Allied victory: the canal crossed, Bourlon Wood taken and the main defences of Cambrai overrun by 1 October"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Canal_du_Nord
+default_language: en
+families:
+  canada: { color: "#8e44ad", color_dark: "#c39bd3" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [canal-du-nord-crossing-1918]
+sides:
+  - name: "Canadian Corps"
+    color: canada
+    commanders: ["Arthur Currie"]
+    strength: "Wikipedia: four battalions, about 2,100 men, in the first assault"
+    casualties: "Veterans Affairs Canada: more than 1,000 in the 1st Canadian Division alone"
+  - name: "British First and Third Armies"
+    color: britain
+    commanders: ["Henry Horne"]
+  - name: "German army"
+    color: germany
+    commanders: []
+    strength: "Wikipedia: four divisions, reinforced by six more against the Canadians and three against the British"
+    casualties: "Veterans Affairs Canada: about 7,000 taken prisoner"

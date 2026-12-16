@@ -1,0 +1,24 @@
+lnglat: [3.291, 49.073]
+name: "Battle of Belleau Wood"
+date: "6–26 June 1918"
+result: "American victory: the wood cleared on 26 June"
+source: https://en.wikipedia.org/wiki/Battle_of_Belleau_Wood
+images: [belleau-wood-marines-1918]
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "United States"
+    color: usa
+    commanders: ["Omar Bundy", "James Harbord"]
+    strength: "The 2nd Division, one brigade of Marines and one of soldiers"
+  - name: "France"
+    color: france
+    commanders: []
+    strength: "The 167th Division"
+  - name: "Germany"
+    color: germany
+    commanders: []
+    strength: "Elements of five divisions"

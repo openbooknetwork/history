@@ -1,0 +1,9 @@
+While Germany and President Wilson exchange notes on an armistice, the German naval command under Admiral Reinhard Scheer makes a secret plan. The High Seas Fleet is to sail out against the Royal Navy for a last battle. Its admirals fear that the ships will be handed to Britain under an armistice, and that the officers will lose their honour if the war ends with the fleet unused. Admiral Franz von Hipper, who commands the fleet, issues the order on 24 October, Scheer approves it on the 27th, and the ships gather in the [Schillig Roads](@schillig-roads) off [Wilhelmshaven](@wilhelmshaven).
+
+@image high-seas-fleet-1918
+
+The sailors and stokers know nothing of the plan, but the preparations alarm them. At the end of October, in the night of 29 to 30 October or of 30 to 31 October, crews on a handful of ships refuse their orders. Some leave their ships, and others damage them so that they cannot sail. The command no longer trusts its men, so it gives the attack up and orders the squadron with the most rebellious ships home to [Kiel](@kiel). By the time it docks, several hundred sailors are under arrest.
+
+In Kiel their comrades protest for their release. On 3 November the crowd grows to thousands of sailors, joined by townspeople, and they set off for the prison where the men are held. Soldiers bar the road and shoot, killing seven or at least nine and wounding many more.
+
+The next day thousands more sailors join, and the workers of Kiel strike. Troops sent in from outside go over to the rebels. Admiral Wilhelm Souchon, the naval commander, agrees to free the prisoners and to meet the sailors' delegates. By nightfall the city belongs to the rebels, about 40,000 of them. On the morning of 5 November the red flag flies over the warships in the harbour, and on the 6th [Hamburg](@hamburg) falls to the revolutionaries.

@@ -1,0 +1,20 @@
+lnglat: [2.988, 50.247]
+name: "Battle of the Drocourt-Quéant Line"
+date: "2 September 1918"
+result: "Canadian victory: the line broken, the Germans back to the Hindenburg Line"
+source: https://en.wikipedia.org/wiki/Battle_of_Drocourt-Quéant_Line
+images: [currie-1918]
+default_language: en
+families:
+  canada: { color: "#8e44ad", color_dark: "#c39bd3" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Canadian Corps and British 4th Division"
+    color: canada
+    commanders: ["Arthur Currie"]
+    strength: "Oliver: the Canadian Corps more than 100,000 in the Hundred Days"
+    casualties: "Canadian War Museum: more than 11,000 from 26 August"
+  - name: "German army"
+    color: germany
+    commanders: []
+    casualties: "Wikipedia: more than 6,000 taken prisoner"

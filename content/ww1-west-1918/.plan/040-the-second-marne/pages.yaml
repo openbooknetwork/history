@@ -1,0 +1,57 @@
+- id: hamel
+  title: "Hamel: Ninety-Three Minutes"
+  date: "4 July 1918"
+  when: 1918-07-04
+  tells: >-
+    Monash's Australian Corps, with four American companies, 60 tanks, guns and aircraft working to one plan, takes Le
+    Hamel and the woods beside it; planned for 90 minutes, the attack is done in 93, and its methods return at
+    Amiens.
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11",
+    "040.12", "040.13", "040.14", "040.15", "040.16", "040.17"]
+  markers: [le-hamel, vaire-wood, hamel-wood, pear-trench, villers-bretonneux-hamel, corbie]
+  battles:
+    - { id: hamel-1918, phases: false }
+- id: the-eve-of-the-marne
+  title: "The Last German Attack"
+  date: "Eve of 15 July 1918"
+  when: 1918-07-14
+  tells: >-
+    Ludendorff means to attack on both sides of Reims and after it in Flanders; the French learn the hour from
+    prisoners and empty their front trenches; influenza thins the German battalions and the attack starts five days
+    late.
+  rests_on: ["040.19", "040.20", "040.21", "040.22", "040.23", "040.24", "040.25", "040.27"]
+  markers: [reims, dormans, soissons]
+  battles:
+    - { id: second-marne-1918, phases: true }
+- id: across-the-marne
+  title: "Across the Marne"
+  date: "15–17 July 1918"
+  when: 1918-07-15
+  tells: >-
+    East of Reims the attack breaks on the deep defence of Gouraud's French Fourth Army; west of Reims the Germans
+    cross the Marne near Dormans, and the American 3rd Division holds its ground.
+  markers: [reims, dormans]
+  battles: []
+  phase_of: second-marne-1918
+- id: mangin-strikes
+  title: "Mangin Strikes towards Soissons"
+  date: "18–19 July 1918"
+  when: 1918-07-18
+  tells: >-
+    Pétain would call the counter-attack off and Foch overrules him; Mangin's Tenth Army, with the Sixth beside it,
+    French and American divisions and tanks, strikes the west side of the salient towards Soissons with no
+    bombardment before it.
+  markers: [soissons, missy-aux-bois, vierzy]
+  battles: []
+  phase_of: second-marne-1918
+- id: back-to-the-vesle
+  title: "Back to the Vesle"
+  date: "20 July – 6 August 1918"
+  when: 1918-07-20
+  tells: >-
+    The Germans order the retreat on the 20th, hold a line behind Fère-en-Tardenois on the 27th, give up Soissons on
+    2 August and stand on the Aisne and the Vesle by the 6th; the attack in Flanders is put off and never made; Foch
+    is made Marshal of France on 6 August.
+  markers: [fere-en-tardenois, soissons, vesle, reims]
+  battles: []
+  phase_of: second-marne-1918

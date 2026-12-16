@@ -1,0 +1,18 @@
+lnglat: [3.52, 49.2]
+name: "Second Battle of the Marne"
+date: "15 July – 6 August 1918, by one count"
+result: "Allied victory"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Marne
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "French armies, with American, British and Italian troops"
+    color: france
+    commanders: ["Ferdinand Foch", "Charles Mangin", "Jean Degoutte", "Henri Gouraud", "Henri Berthelot"]
+    strength: "about 300,000 Americans among them (Grotelueschen); about 350 tanks in the counter-attack (Wikipedia)"
+  - name: "German armies"
+    color: germany
+    commanders: ["Erich Ludendorff", "Max von Boehn", "Johannes von Eben", "Bruno von Mudra", "Karl von Einem"]
+    strength: "about 40 divisions in the attack of 15 July (Wikipedia)"
+    casualties: "about 29,367 taken prisoner and 793 guns lost (Hart)"

@@ -1,0 +1,56 @@
+# Markers that pages of several sections or dates switch on by id. lnglat is [longitude, latitude].
+# One id has one note: a marker here that pages of different dates show has a label and no note.
+# --- 010 the-last-chance ---
+arras-early-1918:
+  lnglat: [2.781, 50.290]
+  icon: map-pin
+  color: britain
+  label: "Arras"
+st-quentin-early-1918:
+  lnglat: [3.286, 49.849]
+  icon: map-pin
+  color: germany
+  label: "Saint-Quentin"
+la-fere-early-1918:
+  lnglat: [3.366, 49.665]
+  icon: map-pin
+  color: germany
+  label: "La Fère"
+# --- end 010 ---
+# --- 070 october ---
+selle:
+  lnglat: [3.51, 50.17]
+  icon: waves
+  label: "the Selle"
+# --- end 070 ---
+# --- 030 the-lys-and-the-aisne ---
+lys-river:
+  lnglat: [3.02, 50.76]
+  icon: waves
+  label: "the Lys"
+hazebrouck:
+  lnglat: [2.54, 50.72]
+  icon: train-front
+  color: britain
+  label: "Hazebrouck"
+marne-river:
+  lnglat: [3.64, 49.07]
+  icon: waves
+  label: "the Marne"
+chateau-thierry:
+  lnglat: [3.4, 49.05]
+  icon: shield
+  color: france
+  label: "Château-Thierry"
+paris-aisne-1918:
+  lnglat: [2.35, 48.86]
+  icon: landmark
+  color: france
+  label: "Paris"
+# --- end 030 ---
+# --- 080 the-armistice ---
+meuse:
+  lnglat: [5.19, 49.49]
+  icon: waves
+  label: "Meuse"
+# --- end 080 ---

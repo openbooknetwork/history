@@ -1,0 +1,154 @@
+id: amiens-1918
+name: Battle of Amiens
+date: "8 – 12 August 1918"
+sources:
+  - file: .references/encyclopedia.1914-1918-online.net-article-amiens-battle-of.txt
+    gives: "Badsey: the Fourth Army's corps and means, the French corps beside the Canadians, the German strength and
+      front, the hours of 8 August, the advance in the centre, the flanks held up, the Canadians on 9 August, the
+      German reinforcements, Montdidier, the tanks worn out, the new line and the losses"
+    claims: ["050.4", "050.5", "050.6", "050.7", "050.8", "050.11", "050.12", "050.13", "050.15", "050.19",
+      "050.21", "050.22", "050.23", "050.24"]
+  - file: .wikipedia/Battle_of_Amiens_(1918).wiki
+    gives: "the order of the corps from north to south, the German divisions in line and in reserve, Moreuil and
+      the Avre, the Chipilly spur taken by the US 33rd Division, the Battle of Montdidier, Haig's refusal to go on"
+    claims: ["050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.11", "050.12", "050.15", "050.16",
+      "050.17", "050.20", "050.21", "050.22", "050.23"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-monash-john.txt
+    gives: "Pegram: the Australians twelve kilometres in one day"
+    claims: ["050.9", "050.13"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-the-military-collapse-of-the-central-powers.txt
+    gives: "Tunstall: the depth of the first day, the Germans who surrendered"
+    claims: ["050.14", "050.16"]
+  - file: .wikipedia/Hundred_Days_Offensive.wiki
+    gives: "the first day's prisoners, guns and losses; the German reinforcements slowing the advance"
+    claims: ["050.8", "050.17", "050.19"]
+ground:
+  field: >-
+    The salient east of Amiens that the German Second Army held from the spring (050.6). The Somme runs west to east
+    through it and splits the attack: III Corps north of the river, the Australian and Canadian Corps south of it
+    (050.11). North of the river the Chipilly spur stands in a bend of the Somme and stops III Corps (050.15). The
+    French First Army's front runs south to the Avre, where its IX Corps is stopped, with Moreuil on its front
+    (050.15) and Montdidier, German-held, at the south end of the salient (050.21). Beyond the first day's line lies
+    the wasteland of the 1916 Somme battlefield (050.19). By 12 August the Germans hold a new line before Péronne
+    and Noyon (050.23). The ground tool finds the Somme in Natural Earth (amiens-1918-ground.geojson); the Avre and
+    the Luce are too small for it, and OpenStreetMap did not answer, so the Avre is drawn as an estimate.
+  facing: >-
+    The allies face east, attacking out of the Amiens front into the salient; the Germans face west towards Amiens
+    (050.6, 050.11).
+  front: >-
+    About 30 km for the whole German front facing the British and French (Badsey, 050.7); the Canadian and
+    Australian Corps attack on about 22 km of it in the centre (050.13).
+  basis: sourced
+sides:                         # each side from the north flank to the south
+  - name: British Fourth Army
+    family: britain
+    units:
+      - { id: iii-corps, type: infantry, commander: Richard Butler, strength: unknown, claim: "050.11" }
+      - { id: cavalry-corps, type: cavalry, commander: Charles Kavanagh,
+          strength: "unknown; with the Whippets, 72 by Badsey's count", claim: "050.13" }
+      - { id: tank-corps, type: tanks, strength: "Badsey: 342 Mark V heavy tanks, 72 Whippets, 120 supply tanks;
+          Wikipedia: almost 600 tanks in all", claim: "050.8" }
+  - name: US 33rd Division
+    family: usa
+    units:
+      - { id: us-33rd-division, type: infantry, strength: "three battalions at the Chipilly spur", claim: "050.20" }
+  - name: Australian Corps
+    family: australia
+    units:
+      - { id: australian-corps, type: infantry, commander: John Monash, strength: unknown, claim: "050.11" }
+  - name: Canadian Corps
+    family: canada
+    units:
+      - { id: canadian-corps, type: infantry, commander: Arthur Currie, strength: "four infantry divisions",
+          claim: "050.4" }
+  - name: French First Army
+    family: france
+    units:
+      - { id: french-first-army, type: infantry, commander: Marie-Eugène Debeney,
+          strength: "unknown; XXXI Corps and IX Corps attack", claim: "050.11" }
+  - name: German Second Army
+    family: germany
+    units:
+      - { id: german-north, type: infantry, strength: unknown, claim: "050.15" }
+      - { id: german-centre, type: infantry, commander: Georg von der Marwitz,
+          strength: "Badsey: ten weak divisions in line on the whole front; Wikipedia: six facing the British",
+          claim: "050.7" }
+      - { id: german-south, type: infantry, strength: "Wikipedia: two divisions facing the French First Army",
+          claim: "050.7" }
+      - { id: german-reserve, type: infantry, strength: "Badsey: four divisions; Wikipedia: two in immediate reserve",
+          claim: "050.7" }
+      - { id: german-reinforcements, type: infantry, strength: "eight divisions", claim: "050.19" }
+phases:
+  - page: amiens-the-black-day
+    title: "Amiens: the Black Day"
+    opens: >-
+      Dawn of 8 August, in fog. From north to south: III Corps north of the Somme, facing german-north, whose attack
+      of 6 August has upset its plans (050.15); the Australian Corps south of the river in the centre of the Fourth
+      Army and the Canadian Corps south of it (050.11), the tank-corps among them and the cavalry-corps behind them,
+      facing german-centre; the French First Army on the right beside the Canadians, its line running south to the
+      Avre at Moreuil, facing german-south (050.11, 050.15). german-reserve stands behind the German line (050.7).
+      The US 33rd Division waits north of the Somme behind III Corps.
+    moves:
+      - { unit: australian-corps, does: "attacks at 4:20 behind a creeping barrage, with no bombardment before it,
+          and goes almost 12 km east by mid-afternoon", basis: sourced, claim: "050.13" }
+      - { unit: canadian-corps, does: "attacks at 4:20 beside the Australians and goes almost 12 km east by
+          mid-afternoon, on a front of about 22 km for the two corps", basis: sourced, claim: "050.13" }
+      - { unit: tank-corps, does: "goes forward with the infantry of the centre; the German first lines fall by
+          7:30", basis: sourced, claim: "050.13" }
+      - { unit: cavalry-corps, does: "pushes through the centre with the Whippets and armoured cars once the first
+          lines fall", basis: sourced, claim: "050.13" }
+      - { unit: iii-corps, does: "takes its first objectives north of the Somme and is stopped short of the
+          Chipilly spur", basis: sourced, claim: "050.15" }
+      - { unit: french-first-army, does: "attacks at 5:05 after a short bombardment, takes Moreuil by 9:30 and its
+          first objectives; its IX Corps is stopped on the Avre, and it then moves little", basis: sourced,
+          claim: "050.15" }
+      - { unit: german-centre, does: "loses its first lines by 7:30 and falls back east; many of its men give
+          themselves up", basis: sourced, claim: "050.16" }
+      - { unit: german-north, does: "holds the Chipilly spur", basis: sourced, claim: "050.15" }
+      - { unit: us-33rd-division, does: "stays north of the Somme behind III Corps", basis: reconstruction,
+          why: "the phase after it: the division attacks the Chipilly spur from there (050.20)" }
+    decides: >-
+      A gap almost 12 km deep is broken south of the Somme, while both flanks lag; thousands of Germans surrender,
+      and the loss is of morale more than of ground (050.13, 050.15, 050.16). The depth of the whole day is told
+      in different figures (050.14).
+  - page: amiens-the-new-line
+    title: "Amiens: the New Line"
+    opens: >-
+      9 August. The Australian and Canadian Corps stand on the first day's line, almost 12 km east of their start
+      (050.13); III Corps is short of the Chipilly spur, which german-north still holds (050.15, 050.20); the French
+      First Army is past Moreuil, with Montdidier still German at the south end (050.15, 050.21). german-centre and
+      german-south hold a broken line before them, german-reserve with them.
+    moves:
+      - { unit: canadian-corps, does: "gains another 5 km on 9 August", basis: sourced, claim: "050.19" }
+      - { unit: australian-corps, does: "goes forward with the Fourth Army onto the wasteland of the 1916
+          battlefield, and slows as German reinforcements arrive", basis: sourced, claim: "050.19" }
+      - { unit: german-reinforcements, does: "come up from the east into the line before the Fourth Army",
+          basis: sourced, claim: "050.19" }
+      - { unit: us-33rd-division, does: "three battalions take the Chipilly spur", basis: sourced, claim: "050.20" }
+      - { unit: french-first-army, does: "widens the battle south and takes Montdidier on 10 August",
+          basis: sourced, claim: "050.21" }
+      - { unit: tank-corps, does: "worn down by losses and breakdowns to six working tanks by 12 August",
+          basis: sourced, claim: "050.22" }
+      - { unit: german-south, does: "gives up Montdidier and falls back east", basis: sourced, claim: "050.21" }
+      - { unit: german-centre, does: "with the reinforcements, holds a new line before Péronne and Noyon by
+          12 August", basis: sourced, claim: "050.23" }
+    decides: >-
+      The advance slows to little gain on the old battlefield; by 12 August the Germans hold a new line before
+      Noyon and Péronne, and Haig closes the battle against Foch's wish, to strike next with Byng's Third Army
+      farther north (050.19, 050.22, 050.23).
+card:
+  site: east of Amiens, between the Somme and the Avre
+  sides:
+    - { name: "British Fourth Army, with the Australian and Canadian Corps", family: britain,
+        commanders: [Douglas Haig, Henry Rawlinson, Richard Butler, John Monash, Arthur Currie],
+        strength: "Badsey: about fourteen infantry divisions in the whole army, the Canadian Corps four of them
+          (Wikipedia), over 2,000 guns, 342 Mark V tanks and 72 Whippets; Wikipedia: almost 600 tanks",
+        casualties: "Badsey: about 20,000 British for the battle" }
+    - { name: French First Army, family: france, commanders: [Marie-Eugène Debeney],
+        casualties: "Badsey: about 24,000" }
+    - { name: German Second Army, family: germany, commanders: [Georg von der Marwitz],
+        strength: "Badsey: about ten weak divisions in line and four in reserve, at most 530 guns; Wikipedia: six
+          facing the British, two facing the French, two in reserve",
+        casualties: "Badsey: about 30,000 surrendered, total losses estimated as high as 75,000" }
+  outcome: "Allied victory: almost 12 km gained in the centre on 8 August, a new German line before Noyon and
+    Péronne by 12 August"

@@ -1,0 +1,842 @@
+story: ww1-west-1918
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - aisne
+  - bas-rhin
+  - haut-rhin
+  - marne
+  - meuse
+  - moselle
+  - vesle
+standing: []
+lines:
+  - 'n': 1
+    kind: sourced
+    claim: '080.41'
+    feature: moselle
+    from: [6.3453, 49.4554]
+    to: [6.3453, 49.4554]
+    points: 308
+    km: 518.7
+  - 'n': 2
+    kind: sourced
+    claim: '080.41'
+    feature: bas-rhin
+    from: [7.6449, 49.0363]
+    to: [7.6449, 49.0363]
+    points: 232
+    km: 386.6
+  - 'n': 3
+    kind: sourced
+    claim: '080.41'
+    feature: haut-rhin
+    from: [7.582, 48.1214]
+    to: [7.582, 48.1214]
+    points: 162
+    km: 276
+  - 'n': 4
+    kind: estimate
+    why: 'a line through the German Empire and over the North Sea: Germany is taken out of the stage and the coast cuts it, so it only closes the stage'
+    from: [7.18, 47.44]
+    to: [3.5, 51.9]
+    points: 4
+    km: 946
+  - 'n': 5
+    kind: estimate
+    why: 'the North Sea off the Belgian coast: the coast cuts it'
+    from: [3.5, 51.9]
+    to: [2.7, 51.2]
+    points: 3
+    km: 115.4
+  - 'n': 6
+    kind: estimate
+    why: >-
+      the front of the end of 1917 in Champagne and the Argonne, which no source of the story draws (map-design: "through Champagne to Verdun"): Reims French,
+      the Argonne crossed by Vienne-le-Château, Somme-Py and Montfaucon German (060.14, 060.15)
+    from: [4.12, 49.24]
+    to: [5.33, 49.25]
+    points: 10
+    km: 91.2
+  - 'n': 7
+    kind: estimate
+    why: 'the French gain of 26-28 September in Champagne, about 15 km deep round Somme-Py (060.15): Somme-Py French, the line drawn from the depth alone'
+    from: [4.12, 49.24]
+    to: [4.87, 49.28]
+    points: 7
+    km: 62.6
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the American gain of 26-28 September between the Argonne and the Meuse, 3 to 8 km (060.15), with Montfaucon taken (060.61): the line drawn from the depth
+      and the hill alone
+    from: [4.87, 49.28]
+    to: [5.19, 49.34]
+    points: 5
+    km: 25.3
+  - 'n': 9
+    kind: estimate
+    why: >-
+      down the Meuse from Brieulles to the old line by Samogneux, the east bank German: no source draws the river here, so it is drawn through the towns on its
+      banks
+    from: [5.19, 49.34]
+    to: [5.33, 49.25]
+    points: 4
+    km: 14.4
+  - 'n': 10
+    kind: estimate
+    why: 'Champagne in October as after the French attack of September: no source of the story gives a later line here'
+    from: [4.12, 49.24]
+    to: [4.87, 49.335]
+    points: 7
+    km: 62.1
+  - 'n': 11
+    kind: sourced
+    claim: '070.20'
+    from: [4.87, 49.335]
+    to: [5.04, 49.33]
+    points: 3
+    km: 12.3
+  - 'n': 12
+    kind: estimate
+    why: 'from Sommerance to the Meuse at Brieulles, between Romagne and Cunel, still fought for on 11 October: no source gives the line'
+    from: [5.04, 49.33]
+    to: [5.19, 49.34]
+    points: 3
+    km: 10.9
+  - 'n': 13
+    kind: estimate
+    why: >-
+      the front of the end of 1917 east of the Meuse and round the salient of Saint-Mihiel (map-design: "to Verdun, with the salient of Saint-Mihiel"): Verdun
+      French, Saint-Mihiel German until 12 September (050.46); no source of the story draws it
+    from: [5.33, 49.25]
+    to: [6.05, 48.93]
+    points: 11
+    km: 95.4
+  - 'n': 14
+    kind: estimate
+    why: >-
+      the front after the salient of Saint-Mihiel was cleared in two days (050.46, map-design): across the foot of the old salient from the heights of the Meuse
+      to the Moselle; no source of the story draws it
+    from: [5.33, 49.25]
+    to: [6.05, 48.93]
+    points: 9
+    km: 67.7
+  - 'n': 15
+    kind: estimate
+    why: >-
+      the Lorraine front to the Swiss border, which no source of the story draws (map-design: "along the Lorraine front to Alsace"): Pont-à-Mousson, Lunéville
+      and Saint-Dié French; it runs into the German Empire in the Vosges, and the empire is taken out of the stage
+    from: [6.05, 48.93]
+    to: [7.18, 47.44]
+    points: 13
+    km: 202.5
+  - 'n': 16
+    kind: estimate
+    why: >-
+      the front of the end of 1917 below the Chemin des Dames, from the Oise by Noyon to the Ailette: the German edge of the Michael salient by the Oise, Chauny
+      German; no source gives the line
+    from: [3.05, 49.47]
+    to: [3.45, 49.5]
+    points: 4
+    km: 31.3
+  - 'n': 17
+    kind: estimate
+    why: >-
+      the front of the end of 1917 from the Ailette by Cerny to Reims: the Hindenburg Line ran from Cerny (060.5), the front north of the Chemin des Dames as
+      the map design gives it, Brimont German, Reims French; no source gives the line
+    from: [3.45, 49.5]
+    to: [4.12, 49.24]
+    points: 7
+    km: 59.4
+  - 'n': 18
+    kind: estimate
+    why: >-
+      the west face of the salient of the Aisne, from the Oise to the Marne: Soissons German (030.24), the line before Belleau Wood drawn from the towns alone,
+      as the map design says; no source gives it
+    from: [3.05, 49.47]
+    to: [3.395, 49.045]
+    points: 10
+    km: 63.2
+  - 'n': 19
+    kind: sourced
+    claim: '040.40'
+    from: [3.12, 49.42]
+    to: [3.28, 49.29]
+    points: 6
+    km: 25.3
+  - 'n': 20
+    kind: estimate
+    why: 'the west face of the salient north of the Aisne, which the attack of 18 July did not move: no source gives the line'
+    from: [3.05, 49.47]
+    to: [3.12, 49.42]
+    points: 2
+    km: 7.5
+  - 'n': 21
+    kind: estimate
+    why: 'south of Vierzy along the Ourcq to Château-Thierry, the French Sixth Army attacking south of the Ourcq (040.35): no source gives the line'
+    from: [3.28, 49.29]
+    to: [3.395, 49.045]
+    points: 5
+    km: 29.5
+  - 'n': 22
+    kind: sourced
+    claim: '030.38'
+    feature: marne
+    from: [3.3981, 49.0424]
+    to: [3.5295, 49.0856]
+    points: 4
+    km: 10.9
+  - 'n': 23
+    kind: sourced
+    claim: '030.30'
+    feature: marne
+    from: [3.5295, 49.0856]
+    to: [3.7499, 49.0902]
+    points: 3
+    km: 16.1
+  - 'n': 24
+    kind: estimate
+    why: 'the bridgehead of 15 July on either side of Dormans, about 4 miles deep and 9 wide (040.31): drawn from its size alone'
+    from: [3.5295, 49.0856]
+    to: [3.7499, 49.0902]
+    points: 5
+    km: 30.7
+  - 'n': 25
+    kind: estimate
+    why: 'the east face of the salient of the Aisne, from the Marne to Reims, which stayed French (030.24): no source gives the line'
+    from: [3.7499, 49.0902]
+    to: [3.9801, 49.2638]
+    points: 4
+    km: 26.6
+  - 'n': 26
+    kind: estimate
+    why: 'round the north of Reims, which stayed French all year, to the old front east of it: no source gives the line'
+    from: [3.9801, 49.2638]
+    to: [4.12, 49.24]
+    points: 4
+    km: 16.1
+  - 'n': 27
+    kind: sourced
+    claim: '040.45'
+    feature: aisne
+    from: [3.1205, 49.4098]
+    to: [3.4674, 49.4026]
+    points: 6
+    km: 25.7
+  - 'n': 28
+    kind: sourced
+    claim: '040.45'
+    feature: vesle
+    from: [3.4677, 49.3937]
+    to: [3.9801, 49.2638]
+    points: 59
+    km: 51.7
+  - 'n': 29
+    kind: estimate
+    why: 'from La Fère to Cerny on the Chemin des Dames, the south end of the Hindenburg Line (060.5): no source gives the line'
+    from: [3.38, 49.66]
+    to: [3.67, 49.45]
+    points: 4
+    km: 35.4
+  - 'n': 30
+    kind: estimate
+    why: >-
+      from Cerny down to the Vesle, on which the front stood to Reims on 6 August (040.45) and which no source of the story moves before October: no source
+      gives the line
+    from: [3.67, 49.45]
+    to: [3.82, 49.29]
+    points: 3
+    km: 21.6
+  - 'n': 31
+    kind: sourced
+    claim: '040.45'
+    feature: vesle
+    from: [3.8219, 49.2906]
+    to: [3.9801, 49.2638]
+    points: 13
+    km: 13.2
+  - 'n': 32
+    kind: estimate
+    why: >-
+      the front of the end of 1917 in Flanders, which no source of the story draws: the Belgians behind the Yser, the British on the ridge of Passchendaele
+      (030.18) and at Messines, Armentières British (030.10); Diksmuide, Houthulst Forest and Lille German
+    from: [2.7, 51.2]
+    to: [2.78, 50.53]
+    points: 13
+    km: 89
+  - 'n': 33
+    kind: estimate
+    why: >-
+      the front of the end of 1917 from the sea to Passchendaele and down to Hollebeke, which the first days on the Lys did not move: no source of the story
+      draws it
+    from: [2.7, 51.2]
+    to: [2.97, 50.8]
+    points: 8
+    km: 55.4
+  - 'n': 34
+    kind: estimate
+    why: >-
+      the bulge of 9-11 April on the Lys: Armentières and Messines taken (030.10), Estaires reached (030.9), about 15 km of front broken and up to 8 km deep
+      (030.9); Givenchy held; no source gives the line
+    from: [2.97, 50.8]
+    to: [2.78, 50.53]
+    points: 9
+    km: 44
+  - 'n': 35
+    kind: estimate
+    why: >-
+      the line of Plumer's withdrawal from Passchendaele to Ypres and the Yser Canal (030.18), the Belgians conforming and Merckem Belgian (030.16): Ypres
+      British; no file draws the canal
+    from: [2.7, 51.2]
+    to: [2.86, 50.81]
+    points: 8
+    km: 50.8
+  - 'n': 36
+    kind: estimate
+    why: >-
+      the Lys bulge at its end, 29 April: the Kemmelberg and the Scherpenberg taken (030.20, 030.21), Bailleul and Merville taken, Nieppe Forest and Hinges
+      Ridge held, Hazebrouck not taken (030.16, 030.17); no source gives the line
+    from: [2.86, 50.81]
+    to: [2.78, 50.53]
+    points: 10
+    km: 47.3
+  - 'n': 37
+    kind: estimate
+    why: >-
+      the front after the attack of 28 September in Flanders: the ground of Passchendaele won back, Zonnebeke, Poelcappelle and Houthulst Forest taken, all the
+      high ground round Ypres in Allied hands, up to about 10 km gained (060.30); no source gives the line
+    from: [2.7, 51.2]
+    to: [2.69, 50.745]
+    points: 12
+    km: 84.4
+  - 'n': 38
+    kind: estimate
+    why: the Lys bulge south of Bailleul as the map design keeps it, "Flanders as in May", which no source of the story moves before the end of September
+    from: [2.69, 50.745]
+    to: [2.78, 50.53]
+    points: 7
+    km: 32.5
+  - 'n': 39
+    kind: estimate
+    why: 'the front of the end of 1917 in Artois: La Bassée and Lens German, Vimy Ridge British (020.24), east of Arras to the Scarpe; no source gives the line'
+    from: [2.78, 50.53]
+    to: [2.88, 50.33]
+    points: 7
+    km: 25.4
+  - 'n': 40
+    kind: estimate
+    why: >-
+      the British front before 21 March: the Third Army from Arras to the Flesquières salient, the Fifth Army on to Barisis (010.21, 020.5); Monchy-le-Preux and
+      Flesquières British, St Quentin and La Fère German (020.1); no source gives the line
+    from: [2.88, 50.33]
+    to: [3.45, 49.5]
+    points: 18
+    km: 115.7
+  - 'n': 41
+    kind: estimate
+    why: >-
+      the front on 23 March: the old front line lost (020.14), the Flesquières salient given up, the Somme crossed and the Crozat canal crossed at Jussy and
+      many points (020.15); Péronne British, Ham and Jussy German; no source gives the line
+    from: [2.88, 50.33]
+    to: [3.45, 49.5]
+    points: 16
+    km: 115.6
+  - 'n': 42
+    kind: estimate
+    why: >-
+      the Third Army back on the Ancre on 25 March (020.20), Bapaume German (020.17): from Arras by Boyelles to Miraumont and down the Ancre to the Somme,
+      Albert British; no file draws the Ancre
+    from: [2.88, 50.33]
+    to: [2.71, 49.94]
+    points: 7
+    km: 46.6
+  - 'n': 43
+    kind: estimate
+    why: >-
+      south of the Somme on 25 March: the line of the Somme lost (020.17), Nesle taken, the Canal du Nord crossed (020.20); no source gives the line to the
+      Noyon-Roye road
+    from: [2.71, 49.94]
+    to: [2.8, 49.71]
+    points: 5
+    km: 28.5
+  - 'n': 44
+    kind: sourced
+    claim: '020.20'
+    from: [2.8, 49.71]
+    to: [3, 49.585]
+    points: 3
+    km: 20
+  - 'n': 45
+    kind: estimate
+    why: 'from Noyon on the Oise to the Aisne front: no source gives the line'
+    from: [3, 49.585]
+    to: [3.05, 49.47]
+    points: 3
+    km: 13.8
+  - 'n': 46
+    kind: estimate
+    why: >-
+      the front of 27 March: Albert given up in the night of 26/27 March and Montdidier lost (020.23), the fight round Rosières, Mars at Arras gaining little
+      (020.24); no source gives the line
+    from: [2.88, 50.33]
+    to: [3.05, 49.47]
+    points: 14
+    km: 141.4
+  - 'n': 47
+    kind: estimate
+    why: 'the north of the salient Michael won, from Arras to the Somme: Arras not taken (020.31), Albert German; no source gives the line'
+    from: [2.88, 50.33]
+    to: [2.585, 49.925]
+    points: 6
+    km: 52.1
+  - 'n': 48
+    kind: estimate
+    why: >-
+      before Villers-Bretonneux, which held on 4 April (020.27): ground lost round Hangard Wood on 30 March (020.26) and Le Hamel on 4 April, where the 14th
+      Division fell back (020.27); no source gives the line
+    from: [2.585, 49.925]
+    to: [2.5, 49.82]
+    points: 5
+    km: 13.3
+  - 'n': 49
+    kind: estimate
+    why: >-
+      the line after Hamel was taken on 4 July (040.1), east of the village on the high ground (040.14), Corbie in view of the old German trenches (040.15): no
+      source gives the new line
+    from: [2.585, 49.925]
+    to: [2.5, 49.82]
+    points: 5
+    km: 15.3
+  - 'n': 50
+    kind: estimate
+    why: 'down the Avre to Montdidier, the line held on the Avre (020.27): no file draws the Avre, so it is drawn through Castel and Moreuil, on its French bank'
+    from: [2.5, 49.82]
+    to: [2.55, 49.655]
+    points: 5
+    km: 20.2
+  - 'n': 51
+    kind: estimate
+    why: 'from Montdidier back to Noyon, the south face of the salient Michael won (map-design): no source gives the line'
+    from: [2.55, 49.655]
+    to: [3.05, 49.47]
+    points: 6
+    km: 46
+  - 'n': 52
+    kind: estimate
+    why: >-
+      the gain on the Matz, about six to nine miles on a front of 23 miles between Montdidier and Noyon, halted on 11 June (030.44, 030.46): the line drawn from
+      the width and depth alone
+    from: [2.55, 49.655]
+    to: [3.05, 49.47]
+    points: 7
+    km: 49.9
+  - 'n': 53
+    kind: estimate
+    why: >-
+      the front at the end of 8 August: III Corps short of the Chipilly spur north of the Somme, up to eight miles and about 11 km on average south of it, the
+      French First Army on its first objectives with Moreuil (050.11, 050.14, 050.15); no source gives the line
+    from: [2.62, 49.93]
+    to: [2.55, 49.655]
+    points: 9
+    km: 37.1
+  - 'n': 54
+    kind: estimate
+    why: 'north of the Somme on 8 August, III Corps on its first objectives (050.15): a little east of the old line; no source gives it'
+    from: [2.88, 50.33]
+    to: [2.62, 49.93]
+    points: 6
+    km: 51.3
+  - 'n': 55
+    kind: estimate
+    why: >-
+      the new German line before Péronne and Noyon by 12 August (050.23), Montdidier (050.21) and the Chipilly spur (050.20) taken: Bray and Roye German; no
+      source gives the line
+    from: [2.88, 50.33]
+    to: [3.05, 49.47]
+    points: 13
+    km: 115.6
+  - 'n': 56
+    kind: estimate
+    why: >-
+      the front of 29 August: Albert (050.27), Monchy-le-Preux and Wancourt (050.28) and Bapaume (050.29) taken, Péronne still German behind the Somme; no
+      source gives the line
+    from: [2.88, 50.33]
+    to: [3.05, 49.47]
+    points: 12
+    km: 100.9
+  - 'n': 57
+    kind: estimate
+    why: >-
+      the front of early September: the Drocourt-Quéant line broken by Dury (050.36), the Somme crossed and Mont Saint-Quentin and Péronne taken (050.30,
+      050.32); no source gives the line
+    from: [2.88, 50.33]
+    to: [3.05, 49.47]
+    points: 11
+    km: 105.2
+  - 'n': 58
+    kind: estimate
+    why: >-
+      the Hindenburg Line north of Gouzeaucourt after the retreat of September (050.38, 060.4): behind the Sensée and the Canal du Nord, Bourlon Wood German; no
+      file draws the canal
+    from: [2.88, 50.33]
+    to: [3.13, 50.05]
+    points: 7
+    km: 44.4
+  - 'n': 59
+    kind: estimate
+    why: 'the Hindenburg Line from Gouzeaucourt by the St Quentin Canal to La Fère (060.5): Bellicourt and St Quentin German; no file draws the canal'
+    from: [3.13, 50.05]
+    to: [3.38, 49.66]
+    points: 6
+    km: 48.2
+  - 'n': 60
+    kind: estimate
+    why: 'the Canal du Nord crossed and Bourlon Wood taken (060.24), nearly 8 km gained on the first day: no source gives the line'
+    from: [2.88, 50.33]
+    to: [3.13, 50.05]
+    points: 7
+    km: 44.6
+  - 'n': 61
+    kind: estimate
+    why: >-
+      the front before Cambrai and the breach of the Hindenburg Line through its whole depth by Bellicourt (070.14), the Beaurevoir line broken, Beaurevoir and
+      Montbrehain taken (060.56, 060.57): no source gives the line
+    from: [3.17, 50.16]
+    to: [3.38, 49.66]
+    points: 8
+    km: 63.8
+  - 'n': 62
+    kind: estimate
+    why: 'the Canal du Nord crossed and Bourlon Wood taken (060.24), up to the front before Cambrai: no source gives the line'
+    from: [2.88, 50.33]
+    to: [3.17, 50.16]
+    points: 5
+    km: 31.9
+  - 'n': 63
+    kind: estimate
+    why: >-
+      the front of 11 October: Cambrai taken (070.29), the Germans in a new position just east of the Selle by Le Cateau (070.31); no file draws the Selle, so
+      it is drawn through Solesmes and Le Cateau
+    from: [2.88, 50.33]
+    to: [3.38, 49.66]
+    points: 11
+    km: 108.7
+  - 'n': 64
+    kind: estimate
+    why: 'the North Sea off the coast east of Ostend: the coast cuts it'
+    from: [3.5, 51.9]
+    to: [3.1, 51.4]
+    points: 2
+    km: 62.1
+  - 'n': 65
+    kind: estimate
+    why: >-
+      the fall back in Flanders and Artois towards the lateral railway from Metz to Bruges (070.38, 080.6), drawn short of the railway and from it alone, as the
+      map design says, so that Lille and Courtrai fall behind the Allies and Bruges and the line itself stay German: no source names these towns
+    from: [3.1, 51.4]
+    to: [3.42, 50.45]
+    points: 6
+    km: 110.7
+  - 'n': 66
+    kind: estimate
+    why: >-
+      the front of late October: the Selle crossed and Le Cateau taken (070.34), Denain taken and Valenciennes outflanked on the north (070.35, 070.36), about
+      five miles gained towards the Sambre-Oise canal (070.35); no source gives the line
+    from: [3.42, 50.45]
+    to: [3.38, 49.66]
+    points: 8
+    km: 94.2
+  - 'n': 67
+    kind: estimate
+    why: >-
+      the front of early November in the north: Valenciennes and Mont Houy taken (080.24), the forest of Mormal entered and Le Quesnoy taken (080.29),
+      Landrecies on the Sambre canal taken (080.49), Guise entered by the French (080.30); no source gives the line
+    from: [3.42, 50.45]
+    to: [3.7, 49.88]
+    points: 7
+    km: 78.8
+  - 'n': 68
+    kind: estimate
+    why: >-
+      from Guise to the Meuse at Sedan, a front no source of the story draws: the French crossed the Aisne after Buzancy fell (080.21) and reached Sedan
+      (080.23); drawn straight between the two
+    from: [3.7, 49.88]
+    to: [4.94, 49.7]
+    points: 4
+    km: 92.4
+  - 'n': 69
+    kind: sourced
+    claim: '080.22'
+    feature: meuse
+    from: [4.9403, 49.6984]
+    to: [5.1849, 49.3809]
+    points: 77
+    km: 66.6
+  - 'n': 70
+    kind: estimate
+    why: 'east of the Meuse from Dun to the old line, the 5th Division on the high ground beyond the river (080.22): no source gives the line'
+    from: [5.1849, 49.3809]
+    to: [5.33, 49.25]
+    points: 4
+    km: 20.4
+  - 'n': 71
+    kind: estimate
+    why: 'the Scheldt estuary and the Dutch land north of Ghent: the cut to Belgium takes them off'
+    from: [3.5, 51.9]
+    to: [3.8, 51.3]
+    points: 2
+    km: 69.9
+  - 'n': 72
+    kind: estimate
+    why: >-
+      the front at eleven on 11 November in Belgium: most of Belgium east of Mons German, the Canadians in Mons and about 8 km past it (080.43); no source gives
+      the line north of Mons
+    from: [3.8, 51.3]
+    to: [4.72, 49.78]
+    points: 9
+    km: 197.4
+  - 'n': 73
+    kind: estimate
+    why: 'the Meuse from Mézières to Sedan, the land east of it German at eleven on 11 November (map-design, after 080.6): no source gives the line'
+    from: [4.72, 49.78]
+    to: [4.97, 49.71]
+    points: 3
+    km: 19.8
+  - 'n': 74
+    kind: estimate
+    why: >-
+      south of Sedan, seven American divisions across the Meuse (080.44), the 90th Division over at Stenay (080.22): the line drawn a few km east of the river;
+      no source gives it
+    from: [4.97, 49.71]
+    to: [5.33, 49.25]
+    points: 6
+    km: 61.3
+  - 'n': 75
+    kind: estimate
+    why: 'the west face north of the Aisne, from the Oise by Noyon to the Aisne, which no source moves in July: no source gives the line'
+    from: [3.05, 49.47]
+    to: [3.12, 49.42]
+    points: 2
+    km: 7.5
+zones:
+  germany-1918:
+    lines: [1, 2, 3]
+    edge_km: 6179
+    sourced_km: 711
+    estimated_km: 0
+    other_km: 5468
+    inside: {berlin: ok, cologne: ok, metz: ok, strasbourg: ok, mulhouse: ok, kiel: ok}
+    outside: {luxembourg: ok, nancy: ok, belfort: ok, verdun: ok, spa: ok}
+  german-held-1918-03:
+    lines: [1, 2, 3, 6, 13, 15, 17, 32, 39, 40]
+    cut_by: [4, 5]
+    edge_km: 1497
+    sourced_km: 259
+    estimated_km: 593
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, saint-quentin: ok, cambrai: ok, saint-mihiel: ok, la-fere: ok, somme-py: ok, montfaucon: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, flesquieres: ok, barisis: ok, monchy-le-preux: ok, armentieres: ok, peronne: ok}
+  german-held-1918-03-23:
+    lines: [1, 2, 3, 6, 13, 15, 17, 32, 39, 41]
+    cut_by: [4, 5]
+    edge_km: 1497
+    sourced_km: 259
+    estimated_km: 593
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, flesquieres: ok, jussy: ok, ham: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, peronne: ok, noyon: ok}
+  german-held-1918-03-25:
+    lines: [1, 2, 3, 6, 13, 15, 16, 17, 32, 39, 42, 43, 44, 45]
+    cut_by: [4, 5]
+    edge_km: 1522
+    sourced_km: 279
+    estimated_km: 598
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, bapaume: ok, nesle: ok, peronne: ok, curlu: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, albert: ok, montdidier: ok}
+  german-held-1918-03-27:
+    lines: [1, 2, 3, 6, 13, 15, 16, 17, 32, 39, 46]
+    cut_by: [4, 5]
+    edge_km: 1554
+    sourced_km: 259
+    estimated_km: 650
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, albert: ok, montdidier: ok, noyon: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, rosieres: ok}
+  german-held-1918-04-05:
+    lines: [1, 2, 3, 6, 13, 15, 16, 17, 32, 39, 47, 48, 50, 51]
+    cut_by: [4, 5]
+    edge_km: 1544
+    sourced_km: 259
+    estimated_km: 640
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, albert: ok, montdidier: ok, le-hamel: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, villers-bretonneux: ok, armentieres: ok}
+  german-held-1918-04-11:
+    lines: [1, 2, 3, 6, 13, 15, 16, 17, 33, 34, 39, 47, 48, 50, 51]
+    cut_by: [4, 5]
+    edge_km: 1555
+    sourced_km: 259
+    estimated_km: 651
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, armentieres: ok, messines: ok, estaires: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, givenchy: ok, bailleul: ok}
+  german-held-1918-04-29:
+    lines: [1, 2, 3, 6, 13, 15, 16, 17, 35, 36, 39, 47, 48, 50, 51]
+    cut_by: [4, 5]
+    edge_km: 1553
+    sourced_km: 259
+    estimated_km: 650
+    other_km: 644
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, merville: ok, kemmelberg: ok, bailleul: ok, passchendaele: ok, scherpenberg: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, nieppe-forest: ok, merckem: ok}
+  german-held-1918-06-06:
+    lines: [1, 2, 3, 6, 13, 15, 18, 22, 23, 25, 26, 35, 36, 39, 47, 48, 50, 51]
+    cut_by: [4, 5]
+    edge_km: 1596
+    sourced_km: 286
+    estimated_km: 665
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, soissons: ok, chateau-thierry: ok, fere-en-tardenois: ok, fismes: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, compiegne: ok}
+  german-held-1918-06-12:
+    lines: [1, 2, 3, 6, 13, 15, 18, 22, 23, 25, 26, 35, 36, 39, 47, 48, 50, 52]
+    cut_by: [4, 5]
+    edge_km: 1600
+    sourced_km: 286
+    estimated_km: 669
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, le-hamel: ok, soissons: ok, lassigny: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, compiegne: ok, dormans: ok}
+  german-held-1918-07-17:
+    lines: [1, 2, 3, 6, 13, 15, 18, 24, 25, 26, 35, 36, 39, 47, 48, 50, 52]
+    cut_by: [4, 5]
+    edge_km: 1614
+    sourced_km: 259
+    estimated_km: 699
+    other_km: 656
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, dormans: ok, soissons: ok, somme-py: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, suippes: ok}
+  german-held-1918-07-19:
+    lines: [1, 2, 3, 6, 13, 15, 19, 20, 21, 24, 25, 26, 35, 36, 39, 47, 48, 50, 52]
+    cut_by: [4, 5]
+    edge_km: 1613
+    sourced_km: 285
+    estimated_km: 673
+    other_km: 655
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, soissons: ok, dormans: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, missy-aux-bois-west: ok}
+  german-held-1918-08-06:
+    lines: [1, 2, 3, 6, 13, 15, 26, 27, 28, 35, 36, 39, 47, 49, 50, 52, 75]
+    cut_by: [4, 5]
+    edge_km: 1571
+    sourced_km: 337
+    estimated_km: 588
+    other_km: 646
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, montdidier: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, soissons: ok, le-hamel: ok, chateau-thierry: ok, fismes: ok}
+  german-held-1918-08-08:
+    lines: [1, 2, 3, 6, 13, 15, 26, 27, 28, 35, 36, 39, 52, 53, 54, 75]
+    cut_by: [4, 5]
+    edge_km: 1572
+    sourced_km: 337
+    estimated_km: 589
+    other_km: 646
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, chipilly: ok, montdidier: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, moreuil: ok, le-hamel: ok}
+  german-held-1918-08-12:
+    lines: [1, 2, 3, 6, 13, 15, 26, 27, 28, 35, 36, 39, 55, 75]
+    cut_by: [4, 5]
+    edge_km: 1549
+    sourced_km: 337
+    estimated_km: 566
+    other_km: 646
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, bray: ok, albert: ok, noyon: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, montdidier: ok, chipilly: ok}
+  german-held-1918-08-29:
+    lines: [1, 2, 3, 6, 13, 15, 26, 27, 28, 35, 36, 39, 56, 75]
+    cut_by: [4, 5]
+    edge_km: 1535
+    sourced_km: 337
+    estimated_km: 552
+    other_km: 646
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, peronne: ok, noyon: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, albert: ok, bapaume: ok, monchy-le-preux: ok, wancourt: ok}
+  german-held-1918-09-03:
+    lines: [1, 2, 3, 6, 13, 15, 26, 27, 28, 35, 36, 39, 57, 75]
+    cut_by: [4, 5]
+    edge_km: 1539
+    sourced_km: 337
+    estimated_km: 556
+    other_km: 646
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, saint-mihiel: ok, cambrai: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, peronne: ok, mont-saint-quentin: ok, dury: ok}
+  german-held-1918-09-25:
+    lines: [1, 2, 3, 6, 14, 15, 26, 29, 30, 31, 35, 36, 39, 58, 59]
+    cut_by: [4, 5]
+    edge_km: 1482
+    sourced_km: 272
+    estimated_km: 565
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, bourlon-wood: ok, bellicourt: ok, saint-quentin: ok, montfaucon: ok, somme-py: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, saint-mihiel: ok, peronne: ok}
+  german-held-1918-09-27:
+    lines: [1, 2, 3, 7, 8, 9, 14, 15, 26, 29, 30, 31, 35, 36, 39, 59, 60]
+    cut_by: [4, 5]
+    edge_km: 1494
+    sourced_km: 272
+    estimated_km: 576
+    other_km: 646
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, cambrai: ok, saint-quentin: ok, passchendaele: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, bourlon-wood: ok, montfaucon: ok, somme-py: ok}
+  german-held-1918-10-05:
+    lines: [1, 2, 3, 7, 8, 9, 14, 15, 26, 29, 30, 31, 37, 38, 39, 61, 62]
+    cut_by: [4, 5]
+    edge_km: 1515
+    sourced_km: 272
+    estimated_km: 598
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, cambrai: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, zonnebeke: ok, poelcappelle: ok, houthulst-forest: ok, montbrehain: ok, beaurevoir: ok, bellicourt: ok}
+  german-held-1918-10-11:
+    lines: [1, 2, 3, 9, 10, 11, 12, 14, 15, 26, 29, 30, 31, 37, 38, 39, 63]
+    cut_by: [4, 5]
+    edge_km: 1526
+    sourced_km: 285
+    estimated_km: 596
+    other_km: 645
+    inside: {lille: ok, brussels: ok, luxembourg: ok, laon: ok, sedan: ok, lens: ok, grandpre: ok, le-cateau: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, cambrai: ok, sommerance: ok, le-cateau-west: ok}
+  german-held-1918-10-25:
+    lines: [1, 2, 3, 9, 10, 11, 12, 14, 15, 26, 29, 30, 31, 65, 66]
+    cut_by: [4, 64]
+    edge_km: 1442
+    sourced_km: 285
+    estimated_km: 544
+    other_km: 613
+    inside: {brussels: ok, luxembourg: ok, laon: ok, sedan: ok, valenciennes: ok, bruges: ok, guise: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, denain: ok, le-cateau: ok, lille: ok, lens: ok, courtrai: ok}
+  german-held-1918-11-06:
+    lines: [1, 2, 3, 14, 15, 65, 67, 68, 69, 70]
+    cut_by: [4, 64]
+    edge_km: 1419
+    sourced_km: 326
+    estimated_km: 481
+    other_km: 612
+    inside: {brussels: ok, luxembourg: ok, mons: ok, stenay-east: ok}
+    outside: {paris: ok, amiens: ok, arras: ok, ypres: ok, reims: ok, verdun: ok, nancy: ok, hazebrouck: ok, strasbourg: ok, metz: ok, valenciennes: ok, le-quesnoy: ok, landrecies: ok, guise: ok, buzancy: ok, laon: ok, lille: ok}
+  german-held-1918-11-11:
+    lines: [1, 2, 3, 14, 15, 72, 73, 74]
+    cut_by: [4, 71]
+    edge_km: 1258
+    sourced_km: 259
+    estimated_km: 455
+    other_km: 544
+    inside: {brussels: ok, luxembourg: ok, namur: ok, charleroi: ok}
+    outside: {mons: ok, ghent: ok, sedan: ok, lille: ok, verdun: ok, nancy: ok, metz: ok}
+totals:
+  zones: 24
+  sourced_lines: 12
+  estimated_lines: 63
+  sourced_km: 1423
+  estimated_km: 3475

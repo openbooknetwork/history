@@ -1,0 +1,78 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+# The markers arras-early-1918, st-quentin-early-1918 and la-fere-early-1918 stand on pages of different dates,
+# so they carry a label and no note.
+germanys-chance:
+  bbox: [1.2, 48.9, 5.0, 51.2]
+  zones: [german-held-1918-03]
+  markers:
+    arras-early-1918:
+      name: Arras
+      basis: sourced
+      why: "Watson: the attack front runs from La Fère to Arras."
+    st-quentin-early-1918:
+      name: Saint-Quentin
+      basis: sourced
+      why: "Operation_Michael.wiki: the sector around St. Quentin taken over by the British."
+    la-fere-early-1918:
+      name: La Fère
+      basis: sourced
+      why: "Watson: the attack front runs from La Fère to Arras."
+  unmarked:
+    Amiens: "Named only in Watson's view that Ludendorff missed the railway towns; the page's event is the decision, not the town."
+    Hazebrouck: "As Amiens: a clause of the doubt over Ludendorff's aims."
+    the Channel ports: "A clause of the doubt over Ludendorff's aims; no port is named."
+    Brest-Litovsk: "Named once as the peace with Russia; far off the frame."
+the-new-attack:
+  bbox: [2.2, 49.3, 4.2, 50.6]
+  zones: [german-held-1918-03]
+  markers:
+    arras-early-1918:
+      name: Arras
+      basis: sourced
+      why: "Watson: the attack front runs from La Fère to Arras."
+    flesquieres:
+      name: Flesquières
+      what: "Two German armies mass either side, March 1918"
+      basis: sourced
+      why: "Operation_Michael.wiki: two German armies would attack either side of the Flesquières salient."
+    st-quentin-early-1918:
+      name: Saint-Quentin
+      basis: sourced
+      why: "Operation_Michael.wiki: the 18th Army planned its attack either side of St. Quentin."
+    la-fere-early-1918:
+      name: La Fère
+      basis: sourced
+      why: "Watson: the attack front runs from La Fère to Arras."
+  unmarked:
+    Cambrai: "Named only as the battle of 1917 that left the salient."
+the-allies-wait:
+  bbox: [1.6, 48.4, 6.8, 50.6]
+  zones: [german-held-1918-03, germany-1918]
+  markers:
+    versailles:
+      name: Versailles
+      what: "The Supreme War Council meets here from December 1917"
+      basis: sourced
+      why: "Greenhalgh: the council was to meet monthly in Versailles, where its military representatives sat; it met there in December and January."
+    arras-early-1918:
+      name: Arras
+      basis: sourced
+      why: "Operation_Michael.wiki: the Third Army held from Arras south; the intelligence summary names Arras."
+    st-quentin-early-1918:
+      name: Saint-Quentin
+      basis: sourced
+      why: "Operation_Michael.wiki: the summaries of 10 and 17 March name the Arras-St. Quentin area."
+    barisis:
+      name: Barisis
+      what: "The Fifth Army's line meets the French, March 1918"
+      basis: sourced
+      why: "Operation_Michael.wiki: the Fifth Army held the line down to the junction with the French at Barisis."
+    metz:
+      name: Metz
+      what: "The goal Pershing sets the American army in Lorraine"
+      basis: sourced
+      why: "Skinner: Pershing based the AEF in Lorraine for nearness to the major objective of Metz."
+  unmarked:
+    Rapallo: "Where the council was made; in Italy, far off the frame."
+    Boulogne: "Named at most for the conference that lengthened the British line; not the page's event."
+    Lorraine: "A region, told in the text; Metz stands for it on the map."

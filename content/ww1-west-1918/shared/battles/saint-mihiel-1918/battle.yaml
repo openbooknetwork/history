@@ -1,0 +1,26 @@
+lnglat: [5.544, 48.889]
+name: "Battle of Saint-Mihiel"
+date: "12–16 September 1918"
+result: "American victory: the salient cleared in two days"
+source: https://en.wikipedia.org/wiki/Battle_of_Saint-Mihiel
+images: [pershing-saint-mihiel-1918]
+default_language: en
+families:
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "American First Army"
+    color: usa
+    commanders: ["John J. Pershing"]
+    strength: "Grotelueschen: about 550,000, with over 1,400 allied aircraft"
+    casualties: "Grotelueschen: about 7,000"
+  - name: "French II Colonial Corps"
+    color: france
+    commanders: []
+    strength: "Grotelueschen: about 110,000 French in the First Army"
+  - name: "German Army Detachment C"
+    color: germany
+    commanders: []
+    strength: "Wikipedia: eight divisions and a brigade in line, about two in reserve"
+    casualties: "Grotelueschen: over 15,000 taken prisoner and 450 guns"

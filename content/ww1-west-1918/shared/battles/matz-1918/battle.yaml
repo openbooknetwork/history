@@ -1,0 +1,19 @@
+lnglat: [2.74, 49.54]
+name: "Battle of the Matz"
+date: "9–12 June 1918"
+result: "Inconclusive: a German advance of six to nine miles, halted on 11 June and called off on the 12th"
+source: https://en.wikipedia.org/wiki/German_spring_offensive
+images: [french-tanks-matz-1918]
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: []
+    strength: "21 divisions on a front of about 23 miles (Hart)"
+  - name: "France"
+    color: france
+    commanders: ["Charles Mangin"]
+    strength: "In the counter-attack of 11 June, four divisions and 150 tanks (Hart)"

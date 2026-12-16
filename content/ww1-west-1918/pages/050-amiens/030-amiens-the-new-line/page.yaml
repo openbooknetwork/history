@@ -1,0 +1,40 @@
+# Written by content/ww1-west-1918/.plans/amiens-1918.mjs. Change it there and run it again.
+title: "Amiens: the New Line"
+date: "9 – 12 August 1918"
+when: 1918-08-09
+zones: []
+routes: []
+sources:
+  - "Stephen Badsey, \"Amiens, Battle of\", 1914-1918-online"
+  - "Mark E. Grotelueschen, \"Warfare 1917-1918 (USA)\", 1914-1918-online"
+  - "Wikipedia, \"Battle of Amiens (1918)\""
+  - "Wikipedia, \"Hundred Days Offensive\""
+bbox: [2.29242, 49.57122, 3.00946, 49.99188]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.95, 49.82924], [2.93247, 49.84406], [2.92644, 49.8618], [2.92652, 49.88353], [2.93116, 49.90314], [2.92986, 49.91991], [2.91529, 49.93496], [2.89869, 49.94672], [2.89243, 49.95563], [2.88217, 49.96019], [2.82716, 49.96304], [2.8108, 49.96833], [2.79591, 49.968], [2.74399, 49.94331], [2.71697, 49.94058], [2.70134, 49.92674], [2.68043, 49.9287], [2.65805, 49.91275], [2.64649, 49.91372], [2.63331, 49.91812], [2.59588, 49.9182], [2.54054, 49.92699], [2.51433, 49.91844], [2.46876, 49.91437], [2.43474, 49.89834], [2.39527, 49.89354], [2.34506, 49.89737], [2.3, 49.90919]], width: 250, id: somme, name: The Somme}
+    - {path: [[2.35, 49.888], [2.39, 49.846], [2.412, 49.822], [2.455, 49.807], [2.472, 49.79], [2.484, 49.775], [2.515, 49.745], [2.545, 49.715], [2.598, 49.716], [2.66, 49.7], [2.79, 49.7]], width: 180, id: avre, name: The Avre; its course is approximate}
+  units:
+    - {side: britain, type: infantry, at: [2.6405, 49.96022], width: 4000, depth: 1400, facing: 90, id: iii-corps, name: 'British III Corps under Butler, north of the Somme'}
+    - {side: usa, type: infantry, at: [2.66139, 49.92675], width: 2000, depth: 1300, facing: 90, id: us-33rd-division, name: 'US 33rd Division: three battalions take the Chipilly spur'}
+    - {side: australia, type: infantry, at: [2.76581, 49.88966], width: 5400, depth: 1400, facing: 90, id: australian-corps, name: 'Australian Corps under Monash, on the old 1916 battlefield'}
+    - {side: canada, type: infantry, at: [2.74492, 49.80643], width: 8000, depth: 1400, facing: 90, id: canadian-corps, name: 'Canadian Corps under Currie, 5 km more on 9 August'}
+    - {side: britain, type: armour, at: [2.71708, 49.85438], width: 2000, depth: 1300, facing: 90, id: tank-corps, name: 'Tank Corps: six working tanks by 12 August'}
+    - {side: france, type: infantry, at: [2.61265, 49.69787], width: 13000, depth: 1400, facing: 90, id: french-first-army, name: 'French First Army under Debeney: Montdidier taken on 10 August'}
+    - {side: germany, type: infantry, at: [2.71012, 49.96474], width: 4000, depth: 1200, facing: 270, id: german-north, name: 'German Second Army north of the Somme, off the Chipilly spur'}
+    - {side: germany, type: infantry, at: [2.80758, 49.86071], width: 11000, depth: 1200, facing: 270, id: german-centre, name: 'German Second Army under Marwitz, on a new line before Péronne'}
+    - {side: germany, type: infantry, at: [2.80062, 49.77929], width: 5000, depth: 1200, facing: 270, id: german-reinforcements, name: 'German reinforcements: eight divisions'}
+    - {side: germany, type: infantry, at: [2.66835, 49.69335], width: 11000, depth: 1200, facing: 270, id: german-south, name: 'German Second Army facing the French, out of Montdidier'}
+    - {side: germany, type: infantry, at: [2.87719, 49.86071], width: 5000, depth: 1200, facing: 270, id: german-reserve, name: German reserve behind the new line}
+  arrows:
+    - {side: canada, path: [[2.68227, 49.81548], [2.71012, 49.81095], [2.73239, 49.80824]], width: 700, id: canadian-corps-advance, name: The Canadian Corps gains another 5 km on 9 August}
+    - {side: australia, path: [[2.72404, 49.88966], [2.74075, 49.89056], [2.75328, 49.88966]], width: 600, id: australian-corps-advance, name: 'The Australian Corps goes on, slowly, over the old battlefield'}
+    - {side: usa, path: [[2.52912, 49.94665], [2.59873, 49.9376], [2.65303, 49.92856]], width: 450, id: us-33rd-division-attack, name: Three battalions of the US 33rd Division attack the Chipilly spur}
+    - {side: france, path: [[2.53608, 49.69787], [2.57088, 49.69516], [2.60012, 49.69606]], width: 600, id: french-first-army-advance, name: The French widen the battle south and take Montdidier}
+    - {side: germany, path: [[2.57785, 49.69335], [2.61962, 49.69154], [2.65721, 49.69335]], width: 500, id: german-south-retreat, name: The Germans give up Montdidier and fall back east, style: dashed}
+    - {side: germany, path: [[2.9677, 49.77929], [2.88416, 49.7811], [2.81176, 49.77929]], width: 600, id: german-reinforcements-arrive, name: Eight German divisions come up from the east}
+  clashes:
+    - {at: [2.78669, 49.88966], size: 1200}
+    - {at: [2.77695, 49.80643], size: 1200}
+markers: [amiens-the-new-line-us-33rd, amiens-the-new-line-monash, amiens-the-new-line-currie, amiens-the-new-line-debeney, amiens-the-new-line-marwitz, amiens-the-new-line-peronne, amiens-the-new-line-noyon]

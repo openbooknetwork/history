@@ -1,0 +1,70 @@
+- id: michael
+  title: "Michael"
+  date: "21 March 1918"
+  when: 1918-03-21
+  tells: >-
+    Ludendorff picks the front from Arras to La Fère, held by the British, and sets no final objective; what he
+    wanted beyond the first break is told as doubt, with Watson, Krause and Chickering, and with the railway towns
+    of Amiens and Hazebrouck that Watson says he missed. Three German armies, the
+    17th under Below, the 2nd under Marwitz and the 18th under Hutier, face the British Third Army under Byng and
+    Fifth Army under Gough, which holds down to the French at Barisis. The phase pages tell the offensive,
+    "Michael", from 21 March to 5 April.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6"]
+  markers: [arras, la-fere, st-quentin]
+  battles:
+    - id: michael-1918
+      phases: true
+- id: michael-the-break
+  title: "Michael: the break"
+  date: "21–23 March 1918"
+  when: 1918-03-21
+  tells: >-
+    Before dawn on 21 March more than 6,000 guns and 3,500 mortars open fire, the hour told with its source; in
+    the fog the storm troops and the 18th Army break through the Fifth Army's front south-west of St Quentin, and
+    the British right falls back behind the Crozat canal, which the Germans cross on the 23rd. From 23 March
+    long-range guns shell Paris.
+  phase_of: michael-1918
+  markers: [crozat-canal, paris]
+  battles: []
+- id: michael-the-somme-lost
+  title: "Michael: the Somme lost"
+  date: "24–25 March 1918"
+  when: 1918-03-24
+  tells: >-
+    The line of the Somme is lost and Bapaume given up. In the night of the 24th Haig and Pétain meet at Dury;
+    what Pétain said is told as doubt, with the British official history and Greenhalgh.
+  phase_of: michael-1918
+  markers: [somme, bapaume, dury]
+  battles: []
+- id: michael-doullens
+  title: "Michael: Doullens"
+  date: "26–27 March 1918"
+  when: 1918-03-26
+  tells: >-
+    At Doullens on the 26th General Foch is given the task of co-ordinating the allied armies. Albert is left,
+    Montdidier falls on the 27th, and the fight goes on round Rosières.
+  phase_of: michael-1918
+  markers: [doullens, albert, montdidier, rosieres]
+  battles: []
+- id: michael-mars
+  title: "Michael: Mars at Arras"
+  date: "28–29 March 1918"
+  when: 1918-03-28
+  tells: >-
+    On 28 March the attack "Mars" on the Third Army at Arras fails in a day and is called off. Gough is replaced
+    by Rawlinson at the head of the Fifth Army.
+  phase_of: michael-1918
+  markers: []
+  battles: []
+- id: michael-before-amiens
+  title: "Michael: before Amiens"
+  date: "30 March – 5 April 1918"
+  when: 1918-03-30
+  tells: >-
+    The last German attacks towards Amiens are stopped at Villers-Bretonneux and on the Avre, and Ludendorff ends
+    the offensive on 5 April. About 3,100 square kilometres and 90,000 prisoners are taken, but not Amiens or
+    Arras, and the two allied armies are not split; German losses are given as "about", with Tunstall's and
+    Keegan's figures.
+  phase_of: michael-1918
+  markers: [amiens, villers-bretonneux, avre]
+  battles: []

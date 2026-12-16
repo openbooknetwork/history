@@ -1,0 +1,67 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it. The five phase pages of
+# michael-1918 are planned in battles/michael-1918.yaml by the battle coordinator, and have no entry here.
+section:
+  years: "21 March – 5 April 1918"
+  opens: >-
+    Ludendorff has decided to attack in the West before the Americans arrive in strength. The assault divisions
+    are trained in the new way to attack, storm troops and the creeping barrage are explained, and three German
+    armies have gathered on both sides of the Flesquières salient and round St Quentin. Gough's Fifth Army holds
+    the longest British line, down to the French at Barisis, with its defences unfinished; the allies have no
+    common reserve and no common commander.
+  introduces: [Philippe Pétain, Émile Fayolle, Henry Rawlinson, Ferdinand Foch, Doullens, Dury, the Crozat Canal,
+    Bapaume, Albert, Montdidier, Rosières-en-Santerre, Villers-Bretonneux, the Avre, the Paris guns]
+  hands_on: >-
+    The offensive is over on 5 April. The Germans hold a deep salient from Arras by Albert to before
+    Villers-Bretonneux and down the Avre to Montdidier and Noyon, but not Amiens or Arras, and the British and
+    French armies are not split. General Foch co-ordinates the allied armies. The German army has lost many of its
+    best troops and holds a longer line; what Ludendorff does next is left open.
+  left_out:
+    - event: "The shell that fell on the church of Saint-Gervais in Paris on 29 March and killed seventy-five
+        (020.16)."
+      why: "The Paris guns get their clause on the first phase page, from 23 March; one shell in Paris is no step
+        of the battle on the Somme."
+    - event: "The quiet day of 29 March on the front of the Hertfordshires (020.24)."
+      why: "A battalion's diary of a quiet day, no event of the battle."
+pages:
+  michael:
+    account: >-
+      The lead page of the battle, the morning before the guns open: it stops where the fighting starts. Ludendorff
+      picks the front from Arras to La Fère, held by the British, about 70 to 80 kilometres wide by the sources
+      (020.2: Watson about 80 km, Tunstall fifty miles, Wikipedia after Falls 43 miles), on the old battlefield of
+      the Somme of 1916. What he wanted beyond the first break is told as doubt, with each historian: Watson writes
+      that he refused to set final objectives and missed the railway towns of Amiens and Hazebrouck, and hoped to
+      break through where the British and French armies met and then turn north; Krause that he hoped to drive the
+      British north into the sea and then make a good peace; Chickering that he believed one break at a pivotal
+      point would bring the whole allied front down. The plan as Wikipedia gives it: the 18th Army to split the
+      British from the French either side of St Quentin, the two northern armies then to roll up the British round
+      Arras. The sides: three German armies, the 17th under Otto von Below and the 2nd under Georg von der Marwitz
+      of Crown Prince Rupprecht's army group, and the 18th under Oskar von Hutier of the German Crown Prince's;
+      74 divisions in all (Tunstall, Wikipedia). Against them Byng's Third Army from Arras to the Flesquières
+      salient and Gough's Fifth Army from there to the French at Barisis; Wikipedia alone gives the Fifth Army
+      twelve infantry and three cavalry divisions. What hangs on it: whether Germany can win before the Americans
+      come. The storm troops and their training were told in the section before: one clause at most. The
+      bombardment, its guns and its hour are the first phase page's, and the course, the result and the losses
+      belong to the phase pages. The map shows the front of early 1918 and the three places of the attack front;
+      the zone is a reconstruction, drawn by towns, as the map design says.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-german-spring-offensives-1918.txt,
+          read: "Planning the Offensives" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-ludendorff-erich.txt, read: "During the War" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-western-front.txt,
+          read: "1918: The Year of Decision" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-the-military-collapse-of-the-central-powers.txt,
+          read: "The German Spring Offensives" }
+      - { file: .wikipedia/Operation_Michael.wiki, read: "Prelude: German plan of attack; British defensive preparations" }
+    disputes:
+      - { claim: "020.2", how: "the width of the front as about 70 to 80 km, or no width at all" }
+      - { claim: "020.3", how: "the three readings of Ludendorff's aim, each with its historian, and none as fact" }
+    sources:
+      - "Alexander Watson, “German Spring Offensives 1918”, 1914-1918-online"
+      - "Roger Chickering, “Ludendorff, Erich”, 1914-1918-online"
+      - "Jonathan Krause, “Western Front”, 1914-1918-online"
+      - "Graydon A. Tunstall, “The Military Collapse of the Central Powers”, 1914-1918-online"
+      - "“Operation Michael”, Wikipedia"
+    images:
+      - { name: michael-ludendorff, shows: "Erich Ludendorff, First Quartermaster General, in 1917 or 1918" }
+      - { name: michael-gough, shows: "General Hubert Gough, commander of the British Fifth Army, 1918",
+          "on": marker st-quentin }

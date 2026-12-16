@@ -115,8 +115,9 @@ class Shape:
 
 
 def state(ident):
-    """A zone's state: its id without the year it ends with. A state at another stage is the same state."""
-    return re.sub(r"-[0-9]+[a-z]?\Z", "", str(ident), count=1)
+    """A zone's state: its id without the year or the date it ends with, such as `-1918` or `-1918-10-25`. A state
+    at another stage is the same state."""
+    return re.sub(r"-[0-9]+(-[0-9]{2}){0,2}[a-z]?\Z", "", str(ident), count=1)
 
 
 def bare_land(story, pages, before, after, cache=os.path.join(".cache", "kitap")):

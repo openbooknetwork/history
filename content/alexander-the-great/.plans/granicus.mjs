@@ -30,8 +30,8 @@ const N = {
   p1: 'Persian left: the best of the horse, with Memnon of Rhodes and Arsames',
   p2: 'Paphlagonian horse under Arsites and Hyrcanian horse under Spithridates',
   p3: 'Persian centre: horse of other peoples',
-  p4: 'Persian right wing: Medes, Bactrians and other horse, 5,000 (Diodorus)',
-  p5: 'Greek mercenaries in Persian pay, a little under 20,000 (Arrian)',
+  p4: 'Persian right wing: Medes, Bactrians and other horse, 5,000',
+  p5: 'Greek mercenaries in Persian pay, a little under 20,000',
 };
 
 // The Persian line, as it stands at the opening (phase 1); P1 comes down to the water during the phase.
@@ -97,7 +97,7 @@ writePlan(`${G}/030-granicus-bank`, {
     arrows: [
       arrow('macedon', [[-250, 20], [-250, 330]], 150, 'companions-push', 'Alexander’s horse drive the Persians off the bank'),
       arrow('macedon', [[1050, -350], [1050, 0], [1050, 340]], 220, 'phalanx-crossing', 'The phalanx crosses the river'),
-      arrow('macedon', [[2420, -360], [2420, 0], [2420, 330]], 140, 'left-crossing', 'Parmenion’s cavalry cross on the left (from Diodorus’s account)'),
+      arrow('macedon', [[2420, -360], [2420, 0], [2420, 330]], 140, 'left-crossing', 'Parmenion’s cavalry cross on the left (by one account)'),
       arrow('persia', [[-150, 660], [150, 1250], [280, 2150]], 140, 'persian-flight', 'The Persian left and centre break and flee', 'dashed'),
       arrow('persia', [[2650, 650], [2750, 1300], [2950, 2150]], 120, 'persian-flight-right', 'The Persian right wing flees', 'dashed'),
     ],
@@ -138,7 +138,7 @@ writePlan(`${G}/040-granicus-mercenaries`, {
   markers: {
     'granicus-mercenaries-alexander': mark(300, 1950, 'Alexander', 'Charges first, loses his horse', 'macedon'),
     'granicus-mercenaries-parmenion': mark(2500, 1950, 'Parmenion', 'Cavalry of the left wing', 'macedon'),
-    'granicus-mercenaries-mercenaries': mark(1350, 1850, 'Greek mercenaries', 'Cut down; about 2,000 taken (Arrian)', 'persia', 'skull'),
+    'granicus-mercenaries-mercenaries': mark(1350, 1850, 'Greek mercenaries', 'Cut down; about 2,000 taken', 'persia', 'skull'),
   },
 });
 

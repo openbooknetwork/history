@@ -6,10 +6,14 @@ At Opis\* Alexander announces that he will send home the Macedonians too old or 
 
 @image castaigne-opis-mutiny-ad84e9
 
-At a feast of reconciliation, the Macedonians seated nearest him and the Persians next, he prays above all for harmony and partnership in rule between the two peoples. The common account, Arrian says, put the guests at 9,000.
+At a feast of reconciliation, the Macedonians seated nearest him and the Persians next, he prays above all for harmony and partnership in rule between the two peoples. By the common account the guests number 9,000.\*\*
 
-About 10,000 veterans now go home under Craterus, each with a talent beyond his pay. Craterus is to take over Macedon from Antipater, who must bring fresh troops to Asia. Bosworth writes that Craterus went first to Cilicia to oversee arms for a Mediterranean war, and was still there when Alexander died.
+About 10,000 veterans now go home under Craterus, each with a talent beyond his pay. Craterus is to take over Macedon from Antipater, who must bring fresh troops to Asia. By one account Craterus went first to Cilicia to oversee arms for a Mediterranean war, and was still there when Alexander died.\*\*\*
 
 ### Notes
 
 \* The place is Arrian's. Diodorus tells the same mutiny without naming Opis and places it before the king leaves Susa.
+
+\*\* Arrian reports the common account.
+
+\*\*\* Bosworth.

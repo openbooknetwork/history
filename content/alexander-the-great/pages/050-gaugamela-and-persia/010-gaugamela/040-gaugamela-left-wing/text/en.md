@@ -6,7 +6,7 @@ On the left, [Mazaeus's](@gaugamela-left-mazaeus) horsemen ride round [Parmenion
 
 Alexander rides on after Darius until he crosses the river [Lycus](@gaugamela-left-lycus), about 32 km away, while Parmenion takes the Persian camp with its baggage, elephants and camels. Both sides' losses are disputed.\*\*\*
 
-The sources do not give the places of the fights in this phase or where the units stood at its end.
+The places of the fights in this phase and where the units stood at its end are not recorded.
 
 ### Notes
 

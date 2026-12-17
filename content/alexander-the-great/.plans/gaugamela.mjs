@@ -139,9 +139,9 @@ writePlan(`${G}/040-gaugamela-left-wing`, {
       unit('persia', 'cavalry', 1900, -600, 1600, 450, 'persian-right', 'Mazaeus’s wing, thrown back by the Thessalians', { facing: f.face(180) }),
     ],
     arrows: [
-      arrow('persia', [[-1100, 900], [-1000, -300], [-500, -2500], [50, -4700]], 110, 'break-in', 'Persian and Indian horse break through the gap to the baggage (Arrian)'),
+      arrow('persia', [[-1100, 900], [-1000, -300], [-500, -2500], [50, -4700]], 110, 'break-in', 'Persian and Indian horse break through the gap to the baggage (by one account)'),
       arrow('macedon', [[-1200, -1500], [-600, -3200], [100, -4350]], 120, 'reserve-turns', 'The reserve phalanx turns back and falls on them'),
-      arrow('persia', [[2300, 700], [2700, -800], [2200, -2600], [800, -4750]], 120, 'mazaeus-round', 'Mazaeus’s horse ride round Parmenion’s flank; a detachment rides on to the camp (Diodorus)'),
+      arrow('persia', [[2300, 700], [2700, -800], [2200, -2600], [800, -4750]], 120, 'mazaeus-round', 'Mazaeus’s horse ride round Parmenion’s flank; a detachment rides on to the camp (by one account)'),
       arrow('macedon', [[-4600, 2400], [-3400, 2250], [-1970, 2050]], 140, 'companions-return', 'The Companions, back from the pursuit, meet the fleeing horse'),
       arrow('persia', [[2000, -400], [3000, -1500], [3300, -3400]], 110, 'mazaeus-withdraws', 'Mazaeus’s wing gives way before the Thessalians', 'dashed'),
     ],

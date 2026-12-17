@@ -92,11 +92,11 @@ const pages = [
         [GRANICUS_E, [27.45, 40.05], [27.75, 39.85], [27.88, 39.65], [27.67, 39.1], [27.84, 38.92], [27.95, 38.65],
           SARDIS, [27.97, 38.23], [27.73, 38.09], [27.5, 37.98], EPHESUS, [27.36, 37.8], [27.33, 37.65], MILETUS]),
       // from the Hellespont down the coast, inside Lesbos and Chios, through the strait of Mycale
-      'fleet-lade-334': route('The fleet of Nicanor, the fleet commander, 160 ships (Arrian), seizes the anchorage at Lade',
+      'fleet-lade-334': route('The fleet of Nicanor, the fleet commander, 160 ships, seizes the anchorage at Lade',
         'macedon', [[26.3, 40.08], [26.15, 39.98], [26.0, 39.75], [26.05, 39.55], [26.4, 39.45], [26.7, 39.25],
           [26.75, 39.0], [26.6, 38.75], [26.3, 38.62], [26.25, 38.45], [26.3, 38.2], [26.6, 38.0], [26.9, 37.85],
           [27.0, 37.7], [27.05, 37.6], [27.17, 37.52], [27.225, 37.515]]),
-      'persian-fleet-334': route('The Persian fleet, about 400 ships (Arrian), arrives too late and cannot enter the harbour',
+      'persian-fleet-334': route('The Persian fleet, about 400 ships, arrives too late and cannot enter the harbour',
         'persia', [[26.85, 37.3], [27.1, 37.45], [27.12, 37.6], [27.0, 37.69]]),
     } },
   { dir: '050-halicarnassus', title: 'The siege of Halicarnassus', date: 'Autumn 334 BC',

@@ -4,8 +4,16 @@ The orator Demosthenes, Philip's leading opponent, goes to [Thebes](@thebes-city
 
 @image demosthenes-bust-1c46fb
 
-Diodorus gives Philip more than 30,000 foot and at least 2,000 horse; the allies' strength is unknown. The Athenians, under Chares and Lysicles, hold one wing and the Boeotians the other. Ellis calls the course of the fighting "virtually impossible to recover". Diodorus tells only that Philip's son Alexander, eighteen, held one wing with the most seasoned generals and Philip the other, and that after a long struggle Alexander broke the enemy line first, before Philip drove back the troops facing him. Plutarch adds the report that Alexander was first to break the Theban Sacred Band, a unit Diodorus does not name.
+Philip has more than 30,000 foot and at least 2,000 horse;\* the allies' strength is unknown. The Athenians, under Chares and Lysicles, hold one wing and the Boeotians the other. The course of the fighting is "virtually impossible to recover".\*\* By one account Philip's son Alexander, eighteen, holds one wing with the most seasoned generals and Philip the other, and after a long struggle Alexander breaks the enemy line first, before Philip drives back the troops facing him.\* By another report Alexander is the first to break the Theban Sacred Band, a unit the first account does not name.\*\*\*
 
-More than 1,000 Athenians fall and at least 2,000 are taken, Diodorus says, and many Boeotians die. In Athens the orator Lycurgus has Lysicles sentenced to death. Philip sends the Athenian prisoners home without ransom and makes peace with Athens. Thebes must pay to recover its dead and prisoners, and take a Macedonian garrison in the Cadmeia, its citadel.
+More than 1,000 Athenians fall and at least 2,000 are taken, and many Boeotians die.\* In Athens the orator Lycurgus has Lysicles sentenced to death. Philip sends the Athenian prisoners home without ransom and makes peace with Athens. Thebes must pay to recover its dead and prisoners, and take a Macedonian garrison in the Cadmeia, its citadel.
 
 @image cadmea-thebes-8a703f
+
+### Notes
+
+\* Diodorus gives Philip's strength, the two wings and the losses.
+
+\*\* Ellis.
+
+\*\*\* Plutarch gives the Sacred Band; Diodorus does not name it.

@@ -43,19 +43,19 @@ const arc = (is, upstream) => { const s = (CUT - is.w) / is.a, t0 = Math.asin(s)
 const bankLine = (side, w0, w1) => { const out = []; for (let w = w0; w1 > w0 ? w <= w1 : w >= w1; w += w1 > w0 ? 500 : -500) out.push([cAt(w) + side * HALF, w]); return out; };
 const up = [...bankLine(-1, -9500, CUT), [cAt(CUT) - HALF, CUT], ...arc(isl1, true), ...arc(isl2, true), [cAt(CUT) + HALF, CUT], ...bankLine(1, CUT + 100, -9500).filter(p => p[1] < CUT)];
 const down = [[cAt(CUT) - HALF, CUT], ...arc(isl1, false), ...arc(isl2, false), [cAt(CUT) + HALF, CUT], ...bankLine(1, -5500, 5500), ...bankLine(-1, 5500, -5500)];
-const riverName = 'The Hydaspes, drawn on its modern course at Stein’s crossing; the islands are drawn where none can be found today';
+const riverName = 'The Hydaspes, drawn on its modern course at one proposed crossing; the islands are drawn where none can be found today';
 const water = [
   { area: f.path(up), id: 'hydaspes', name: riverName },
   { area: f.path(down), id: 'hydaspes', name: riverName },
 ];
 
 const N = {
-  horseArchers: 'Saka horse archers, 1,000 (Arrian)',
-  cavalryAll: 'Macedonian cavalry under Alexander, 5,000 (Arrian)',
+  horseArchers: 'Saka horse archers, 1,000',
+  cavalryAll: 'Macedonian cavalry under Alexander, 5,000',
   companions: 'Companion cavalry under Alexander: the royal squadron and the regiments of Hephaestion and Perdiccas',
   archers: 'Archers under Tauron, hurrying after the cavalry',
   light: 'Archers, Agrianians and javelin men under Tauron, on both ends of the foot',
-  footColumn: 'Macedonian foot, not much under 6,000 (Arrian), following slowly',
+  footColumn: 'Macedonian foot, not much under 6,000, following slowly',
   hypaspists: 'Hypaspists, the royal hypaspists under Seleucus at their head',
   phalanx: 'Phalanx battalions, Coenus’s among them, led by Antigenes',
   coenus: 'Coenus with his own cavalry regiment and that of Demetrius, son of Althaemenes',
@@ -93,9 +93,9 @@ writePlan(`${G}/020-hydaspes-crossing`, {
   },
   markers: {
     'hydaspes-crossing-alexander': mark(-1150, -2950, 'Alexander', 'First ashore; leads the cavalry', 'macedon'),
-    'hydaspes-crossing-son': mark(-2150, -1750, 'Porus’s son', 'Killed, with 400 horse (Arrian)', 'porus', 'skull'),
+    'hydaspes-crossing-son': mark(-2150, -1750, 'Porus’s son', 'Killed, with 400 horse', 'porus', 'skull'),
     'hydaspes-crossing-chariots': mark(-1300, -2000, 'Chariots', 'Taken, stuck in the clay', 'porus', 'skull'),
-    'hydaspes-crossing-headland': mark(-4450, -5750, 'Wooded headland', 'Fleet hidden; Stein’s Jalalpur', 'macedon', 'flag'),
+    'hydaspes-crossing-headland': mark(-4450, -5750, 'Wooded headland', 'Fleet hidden; perhaps Jalalpur', 'macedon', 'flag'),
     'hydaspes-crossing-scouts': mark(-2250, -6350, 'Porus’s scouts', 'Ride off to warn Porus', 'porus', 'swords'),
     'hydaspes-crossing-mercenaries': mark(-4500, -4250, 'Meleager, Attalus and Gorgias', 'Cross once battle is joined', 'macedon'),
   },
@@ -138,7 +138,7 @@ writePlan(`${G}/030-hydaspes-cavalry`, {
     'hydaspes-cavalry-porus': mark(-400, 130, 'Porus', 'On the largest elephant', 'porus'),
     'hydaspes-cavalry-alexander': mark(-1850, 800, 'Alexander', 'Charges the Indian left', 'macedon'),
     'hydaspes-cavalry-coenus': mark(-850, 1450, 'Coenus', 'Rides round behind the Indians', 'macedon'),
-    'hydaspes-cavalry-chariots': mark(1250, -150, 'Chariots', 'Put out of action (Diodorus)', 'porus', 'skull'),
+    'hydaspes-cavalry-chariots': mark(1250, -150, 'Chariots', 'Put out of action, by one account', 'porus', 'skull'),
     'hydaspes-cavalry-foot': mark(-80, -950, 'Seleucus, Antigenes, Tauron', 'Wait for the Indian line to break', 'macedon'),
   },
 });

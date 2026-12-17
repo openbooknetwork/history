@@ -121,7 +121,7 @@ const pages = [
       'alexander-331b': route('Alexander goes by Paraetonium to the oracle at Siwa', 'macedon',
         [ALEXANDRIA, [29.5, 30.95], [28.9, 30.85], [28.0, 31.05], PARAETONIUM, [26.8, 30.5], [26.0, 29.6], SIWA]),
       // back by the same road, after Aristobulus, and along the coast and the Delta to Memphis
-      'alexander-331c': route('Alexander returns by the same road to Memphis (Aristobulus)', 'macedon',
+      'alexander-331c': route('Alexander returns by the same road to Memphis (by one account)', 'macedon',
         [SIWA, [26.0, 29.6], [26.8, 30.5], PARAETONIUM, [28.0, 31.05], [28.9, 30.85], [29.5, 30.95], [29.95, 31.05],
           [30.5, 30.55], [31.0, 30.05], MEMPHIS], { offset: 5 }),
     } },

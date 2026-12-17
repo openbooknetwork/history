@@ -6,7 +6,7 @@ As Persian horsemen leave their line to help the force riding round the right, a
 
 On the other wing the Persian right and its chariots press hard on [Parmenion](@gaugamela-break-parmenion), whose horsemen are outnumbered.
 
-The sources do not give where each unit stood at the end of this phase, how far the Persian centre shifted to its left, or the line of Darius's flight.
+Where each unit stood at the end of this phase, how far the Persian centre shifted to its left, and the line of Darius's flight are not recorded.
 
 ### Notes
 

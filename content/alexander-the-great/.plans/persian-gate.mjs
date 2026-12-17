@@ -35,7 +35,7 @@ const N = {
   engines: 'Persian engines of war on the higher ground',
   guard: 'Persian advance guard on the crest',
   main: 'Ariobarzanes’s main body in the camp',
-  horse: 'Ariobarzanes’s cavalry, 700 (Arrian) or 300 (Diodorus)',
+  horse: 'Ariobarzanes’s cavalry, 700 or 300',
   posts: 'Persian guard posts behind the camp',
   craterus: 'The battalions of Craterus and Meleager, under Craterus',
   craterusHorse: 'Craterus’s archers and cavalry',
@@ -43,7 +43,7 @@ const N = {
   royal: 'The royal squadron of the Companions and one more cavalry unit',
   philotas: 'Philotas’s column: the battalions of Coenus, Amyntas, son of Andromenes, and Polyperchon',
   philotasHorse: 'Philotas’s cavalry: the rest of the Companions and the scouts',
-  ptolemy: 'Ptolemy’s detachment, 3,000 foot (Arrian)',
+  ptolemy: 'Ptolemy’s detachment, 3,000 foot',
 };
 
 const heights = [

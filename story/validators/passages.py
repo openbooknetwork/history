@@ -10,7 +10,10 @@ id>.md, cut where a file would pass what one Read gives. With --part it gives ev
 file instead, in passages-<section>-part.md. It prints the path and the counts.
 
 A quote is found by its first words, with anything but letters between them, as a scan of a book breaks its lines
-anywhere. Positions count characters."""
+anywhere. Positions count characters.
+
+The digest, research.md, is made by the build's task export-plan. Before it stands, as in the plan workflow, the
+section's claims are read from research/<section number>.yaml in the same form."""
 
 import os
 import re
@@ -57,6 +60,22 @@ def line_at(text, index):
     return text.count("\n", 0, index) + 1
 
 
+def digest(plan, section):
+    """The digest's text: research.md, or the section's own part of it, made from its claims file, where
+    research.md does not stand yet."""
+    from ..markdown import claim_line, not_found_line  # story.markdown reads this module on its own import
+
+    made = os.path.join(plan, "research.md")
+    claims = os.path.join(plan, "research", f"{section}.yaml")
+    if os.path.exists(made) or not os.path.exists(claims):
+        return yamlread.read(made)
+    data = yamlread.load(yamlread.read(claims))
+    data = data if isinstance(data, dict) else {}
+    return "\n".join([f"## {section} {os.path.basename(claims)}", "",
+                      *(claim_line(c) for c in data.get("claims") or [] if isinstance(c, dict)),
+                      *(not_found_line(e) for e in data.get("not_found") or [] if isinstance(e, dict)), ""])
+
+
 def number(x):
     """A window as a name and a message print it."""
     return str(x)
@@ -93,7 +112,7 @@ def passages(story, section, only=(), around=600, part=None):
 
     # the digest's lines by claim id
     lines = {}
-    for line in yamlread.read(part if part is not None else os.path.join(plan, "research.md")).split("\n"):
+    for line in (yamlread.read(part) if part is not None else digest(plan, section)).split("\n"):
         m = re.match(r"- ([0-9]+\.[0-9]+) ", line)
         if m:
             lines[m[1]] = line
@@ -171,7 +190,7 @@ def passages(story, section, only=(), around=600, part=None):
     # that are no claim, such as its Coverage, and the claims no page rests on
     if not only and not part:
         mine, rest, inside = [], [], False
-        for line in yamlread.read(os.path.join(plan, "research.md")).split("\n"):
+        for line in digest(plan, section).split("\n"):
             if line.startswith("## "):
                 inside = line.startswith(f"## {section} ")
                 continue

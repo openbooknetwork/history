@@ -23,6 +23,8 @@ import pytest
 import yaml
 from PIL import Image
 
+from story.images.contact_sheet import contact_sheet
+
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "contact-sheet.mjs"
 EXPECTED = Path(__file__).parent / "expected" / "contact_sheet"
@@ -183,3 +185,21 @@ def test_contact_sheet(case, args, real, tmp_path):
     node = json.loads(expected_file.read_text())
     mine = run([sys.executable, "-m", "story.images.contact_sheet", *args], side(tmp_path, "port", real))
     assert_matches(mine, node)
+
+
+def test_the_sheet_shows_the_image_a_name_took(tmp_path, monkeypatch):
+    """A text, a marker and a card hold names: the story's image index gives the image of each, or `none`."""
+    story = tmp_path / "content" / "named"
+    write(story / "story.yaml", {"title": "x"})
+    for name in ("first", "second", "third"):
+        image(story / "shared" / "images" / name, (40, 40))
+    write(story / "shared" / "images.yaml",
+          {"wanted": "first", "on-marker": "second", "on-card": "third", "not-found": "none"})
+    page = story / "pages" / "01-one"
+    write(page / "page.yaml", {"battle": "b"})
+    write(page / "text" / "en.md", "@image wanted\n@image not-found\n")
+    write(page / "markers.yaml", {"m": {"image": "on-marker"}})
+    write(story / "shared" / "battles" / "b" / "battle.yaml", {"images": ["on-card"]})
+    monkeypatch.chdir(tmp_path)
+    tiles = [tile for sheet in contact_sheet("named")["sheets"] for tile in sheet["tiles"]]
+    assert [tile["id"] for tile in tiles] == ["first", "second", "third"]

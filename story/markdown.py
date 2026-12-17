@@ -29,6 +29,11 @@ def claim_line(claim):
     return f"- {claim.get('id')} {claim.get('type')}: {says}. {claim.get('standing')}. {quotes}".rstrip()
 
 
+def not_found_line(entry):
+    """What the research looked for and did not find, as a line of the digest."""
+    return f"Not found for the page {cell(entry.get('page'))}: {cell(entry.get('says'))}"
+
+
 def research(story, page_lists):
     """The digest of every section's claims, a part for each section in the order of the page lists."""
     out = [f"# Research for {story.name}", "", MADE.format(source="`.plan/research/<number>.yaml`"), ""]
@@ -37,8 +42,7 @@ def research(story, page_lists):
         data = data if isinstance(data, dict) else {}
         out += [f"## {pages.number} {pages.name}", ""]
         out += [claim_line(c) for c in data.get("claims") or [] if isinstance(c, dict)]
-        out += [f"Not found for the page {cell(e.get('page'))}: {cell(e.get('says'))}"
-                for e in data.get("not_found") or [] if isinstance(e, dict)]
+        out += [not_found_line(e) for e in data.get("not_found") or [] if isinstance(e, dict)]
         out.append("")
     return "\n".join(out)
 

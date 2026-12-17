@@ -161,6 +161,8 @@ class _Story:
         self.tiles, self.places = [], {}
         self.markers = {**spread(self.load("content/shared/markers.yaml")),
                         **spread(self.load(os.path.join(story, "shared/markers.yaml")))}
+        # the image each name of a text, a marker or a card took, as the story's image index gives it
+        self.index = spread(self.load(os.path.join(story, "shared/images.yaml")))
 
     @staticmethod
     def read(file):
@@ -203,7 +205,11 @@ class _Story:
         ids = []
 
         def show(image, place):
-            """An image the page shows, at a place."""
+            """An image the page shows, at a place: the image of the index where the place holds a name of it.
+            A name the index gives `none` has no image, and the page shows nothing there."""
+            image = self.index.get(str(image), image)
+            if image == "none":
+                return
             ids.append(image)
             self.places.setdefault(str(image), {})[place] = True
         for m in IMAGE_LINE.finditer(self.read(os.path.join(full, "text/en.md"))):

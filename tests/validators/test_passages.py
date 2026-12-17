@@ -14,8 +14,11 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
+
+from story.markdown import research
 
 from recorded import assert_smoke, recorded, small_sections
 
@@ -230,3 +233,32 @@ def test_passages_returns_what_it_prints(roots, monkeypatch):
                f"{r['quotes']} quotes placed.\nA file a page, each one Read: {' '.join(r['made'])}\n")
     assert printed.encode() == node[0]
     assert {str(rel): snapshot(port_root / rel) for rel in kept} == node[3]
+
+
+def test_the_passages_come_from_the_claims_before_the_digest_stands(tmp_path):
+    """The plan workflow has no research.md yet: the section's claims file gives the same passages."""
+    story = tmp_path / "content" / "early"
+    plan = story / ".plan"
+    (plan / "010-sec").mkdir(parents=True)
+    (plan / "research").mkdir()
+    (story / ".references").mkdir()
+    (story / "story.yaml").write_text("title: Early\n")
+    (story / ".references" / "A.txt").write_text("Before it. Joan of Arc rode to the city of Orléans. After it.\n")
+    (plan / "010-sec" / "pages.yaml").write_text('- id: first\n  title: First\n  rests_on: ["010.1"]\n')
+    (plan / "research" / "010.yaml").write_text(
+        'claims:\n  - { id: "010.1", type: Event, says: Joan rides, standing: sound,\n'
+        '      quotes: [{ quote: "Joan of Arc rode to the city", file: A.txt, kind: scholarly }] }\n'
+        "not_found:\n  - { page: first, says: the day she left }\n")
+    made = plan / "passages-010-first.md"
+
+    def run():
+        done = subprocess.run([sys.executable, "-m", MODULE, "early", "010"], cwd=tmp_path, capture_output=True,
+                              text=True, env={**os.environ, "PYTHONPATH": str(REPO)})
+        assert done.returncode == 0, done.stderr
+        return done.stdout, {f.name: f.read_text() for f in plan.glob("passages-*")}
+
+    section = SimpleNamespace(number="010", name="sec")
+    early = run()
+    assert "After it." in made.read_text()
+    (plan / "research.md").write_text(research(story, SimpleNamespace(lists=[section])))
+    assert run() == early

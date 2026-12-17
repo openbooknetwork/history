@@ -262,3 +262,44 @@ def test_the_passages_come_from_the_claims_before_the_digest_stands(tmp_path):
     assert "After it." in made.read_text()
     (plan / "research.md").write_text(research(story, SimpleNamespace(lists=[section])))
     assert run() == early
+
+
+def small_story(tmp_path, pages, battle=None):
+    """A story of one section whose claim 010.1 quotes a file with brackets in its name: its plan folder."""
+    story = tmp_path / "content" / "small"
+    plan = story / ".plan"
+    (plan / "010-sec").mkdir(parents=True)
+    (plan / "research").mkdir()
+    (story / ".wikipedia").mkdir()
+    (story / "story.yaml").write_text("title: Small\n")
+    (story / ".wikipedia" / "Siege_(1429).wiki").write_text("Before it. Joan of Arc rode to the city. After it.\n")
+    (plan / "010-sec" / "pages.yaml").write_text(pages)
+    (plan / "research" / "010.yaml").write_text(
+        'claims:\n  - { id: "010.1", type: Event, says: Joan rides, standing: sound, pages: [first],\n'
+        '      quotes: [{ quote: "Joan of Arc rode to the city", file: Siege_(1429).wiki, kind: wikipedia }] }\n')
+    if battle:
+        (plan / "010-sec" / "battles").mkdir()
+        (plan / "010-sec" / "battles" / "siege-1429.yaml").write_text(battle)
+    done = subprocess.run([sys.executable, "-m", MODULE, "small", "010"], cwd=tmp_path, capture_output=True,
+                          text=True, env={**os.environ, "PYTHONPATH": str(REPO)})
+    assert done.returncode == 0, done.stderr
+    return plan
+
+
+def test_a_file_name_with_brackets_is_found(tmp_path):
+    """A quote of Siege_(1429).wiki is placed, not taken for a file that is not fetched."""
+    plan = small_story(tmp_path, '- id: first\n  rests_on: ["010.1"]\n')
+    assert "After it." in (plan / "passages-010-first.md").read_text()
+
+
+def test_before_any_page_rests_on_a_claim_its_pages_say_it(tmp_path):
+    """In the plan workflow no page has rests_on: the claim's own pages give its passage."""
+    plan = small_story(tmp_path, "- id: first\n  title: First\n")
+    assert "After it." in (plan / "passages-010-first.md").read_text()
+
+
+def test_a_battle_gets_the_passages_of_its_claims(tmp_path):
+    """A battle's plan names its claims: a file of its own gives their passages."""
+    plan = small_story(tmp_path, '- id: first\n  rests_on: []\n- id: phase\n  phase_of: siege-1429\n',
+                       "id: siege-1429\nname: Siege\nphases:\n  - moves: [{ unit: a, claim: \"010.1\" }]\n")
+    assert "After it." in (plan / "passages-010-siege-1429.md").read_text()

@@ -6,8 +6,10 @@
 For one section it writes content/<story>/.plan/passages-<section>.md, which git ignores, with each claim its pages
 rest on: the digest's line whole, then for each quote of the line the file and the passage around the quote, about
 270 characters before it and 600 after by default. It writes the same a file a page too, passages-<section>-<page
-id>.md, cut where a file would pass what one Read gives. With --part it gives every line of a researcher's part
-file instead, in passages-<section>-part.md. It prints the path and the counts.
+id>.md, cut where a file would pass what one Read gives, and a file a battle of the section's battles folder with
+every claim its plan names. Before any page lists what it rests on, each claim's `pages` say it. With --part it
+gives every line of a researcher's part file instead, in passages-<section>-part.md. It prints the path and the
+counts.
 
 A quote is found by its first words, with anything but letters between them, as a scan of a book breaks its lines
 anywhere. Positions count characters.
@@ -106,6 +108,13 @@ def passages(story, section, only=(), around=600, part=None):
     listed = read("pages.yaml")
     pages = [p for p in (listed if isinstance(listed, list) else [])
              if isinstance(p, dict) and p.get("id") and (not only or p["id"] in only)]
+    # before the section is planned no page lists what it rests on: then each claim names its pages
+    named = {}
+    if not any(isinstance(p.get("rests_on"), list) for p in pages):
+        claims_file = read(os.path.join("..", "research", f"{section}.yaml")) if folder else None
+        for c in (claims_file.get("claims") or []) if isinstance(claims_file, dict) else []:
+            for page in (c.get("pages") or []) if isinstance(c, dict) and isinstance(c.get("pages"), list) else []:
+                named.setdefault(str(page), []).append(c.get("id"))
     text_plan = read("text.yaml")
     disputes = text_plan.get("pages") if isinstance(text_plan, dict) else None
     disputes = disputes if isinstance(disputes, dict) else {}
@@ -133,7 +142,7 @@ def passages(story, section, only=(), around=600, part=None):
     # with a part file every line of it is printed, in its order, whether a page rests on it yet or not: the file
     # a research reviewer reads
     walked = [{"id": os.path.basename(part.rstrip("/")), "title": "every line of the part file", "all": True}] \
-        if part else pages
+        if part else pages + battles(os.path.join(plan, folder, "battles"), only)
     for p in walked:
         pid, title = p["id"], p.get("title")
         title = "" if title is None else title
@@ -142,8 +151,10 @@ def passages(story, section, only=(), around=600, part=None):
         by_page.append([pid, title, own])
         if p.get("all"):
             ids = list(lines)
+        elif "claims" in p:
+            ids = p["claims"]
         else:
-            rests_on = p.get("rests_on")
+            rests_on = p.get("rests_on", named.get(str(pid)))
             told = disputes.get(str(pid))
             told = told.get("disputes") if isinstance(told, dict) else None
             claims = (rests_on if isinstance(rests_on, list) else []) + \
@@ -168,7 +179,7 @@ def passages(story, section, only=(), around=600, part=None):
                 put(f"### {ident}", "", "No line of the digest has this id.", "")
                 continue
             put(f"### {ident}", "", line, "")
-            for m in re.finditer(r'"([^"]+)"\s*\(([^,)]+)[^)]*\)', line):
+            for m in re.finditer(r'"([^"]+)"\s*\(((?:[^,()]|\([^()]*\))+)[^)]*\)', line):
                 quote, name = m[1], m[2]
                 if not again:
                     quotes += 1
@@ -217,6 +228,38 @@ def passages(story, section, only=(), around=600, part=None):
     write_text(file, text)
     return {"file": file, "lines": text.count("\n") + 1, "pages": len(pages), "claims": len(printed),
             "placed": placed, "quotes": quotes, "made": made}
+
+
+def battles(folder, only):
+    """The battles of a section's battles folder, as pages that rest on every claim their plan names, in its order:
+    [{id, title, claims}]. Only those in `only`, where it names any."""
+    found = []
+    for name in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+        if not name.endswith(".yaml") or only and name[:-5] not in only:
+            continue
+        try:
+            plan = yamlread.load(yamlread.read(os.path.join(folder, name)))
+        except (OSError, yamlread.YamlError):
+            continue
+        claims = []
+
+        def walk(x):
+            """Every claim id under a value, from its keys claim and claims."""
+            if isinstance(x, dict):
+                for k, v in x.items():
+                    if k == "claim" and v:
+                        claims.append(str(v))
+                    elif k == "claims" and isinstance(v, list):
+                        claims.extend(str(c) for c in v if c)
+                    else:
+                        walk(v)
+            elif isinstance(x, list):
+                for v in x:
+                    walk(v)
+        walk(plan)
+        title = plan.get("name") if isinstance(plan, dict) else None
+        found.append({"id": name[:-5], "title": title or name[:-5], "claims": list(dict.fromkeys(claims))})
+    return found
 
 
 def write_pages(plan, section, folder, around, only, by_page):

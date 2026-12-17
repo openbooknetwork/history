@@ -32,6 +32,7 @@ claims:
       - file: archive.org-download-chroniquesdeperc00cagn-djvu.txt.txt   # the name alone, no folder
         kind: primary            # wikipedia, scholarly, primary or institution
         quote: "we found ourselves to number about 1,200 lances"
+    # thin: "searched Monstrelet, Cagny and DeVries"   only as "A thin claim" under "How" says
 not_found:                       # a page whose `tells` no source you read gives, with what you searched
   - page: the-voices
     says: "No source read gives the year of the first voice. Searched the trial record and three lives."
@@ -67,6 +68,10 @@ not_found:                       # a page whose `tells` no source you read gives
 - Give each claim its standing. For each claim the story turns on, and each strength and casualty figure, look for a
   second source that is independent of the first. A date, a place or a figure is `agreed` only with that second
   account. Where two sources differ, keep both and make the claim `disputed`.
+- **A thin claim.** Where a claim the story turns on has `wikipedia` quotes alone, search the other files, then the
+  works its article cites, once. Where a better source gives it, quote that. Where none does, add `thin` to the claim
+  with what you searched, and go on: the user rules on it, and no review asks for its source again. Any other claim
+  may rest on Wikipedia without the mark.
 - Your section has the least number of `scholarly` sources the other sections have.
 - For each author used with two works, check whether the later work withdraws what the earlier says.
 - Nothing goes under `not_found` before a search of the files already read.
@@ -80,4 +85,5 @@ Write only your claims file and `content/<story>/references.urls`.
 The check of the task passes. A research reviewer then reads your claims: each failure names a `claim` or a `page`,
 and you correct the claim or add the claim or the second quote it asks for.
 
-Your report: the count of your claims by standing, each entry of `not_found`, and each failure you answered.
+Your report: the count of your claims by standing, each claim marked `thin`, each entry of `not_found`,
+and each failure you answered.

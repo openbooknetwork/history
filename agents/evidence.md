@@ -42,7 +42,8 @@ Plans and reviews name a claim by its id, so `grep -rn "<id>" content/<story>/.p
 
 The cause of the event a page tells, who began a war and who won it, a death toll, a border a treaty set, and each
 "first", "largest" and "last". Such a claim takes a `scholarly` or `primary` source. One that rests on `wikipedia`
-alone is `thin`: the digest lists it, and the user decides whether the story tells it.
+alone, after a search for a better one, is `thin`: the claims file marks it with what was searched, and the user
+decides once whether the story tells it. No review sends a marked claim back for its source.
 
 ## The basis of a drawing
 

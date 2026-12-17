@@ -7,7 +7,7 @@ from story.reviews import depended, reviewer_passed
 from winslow import Producer
 
 from story.claims import read_from
-from ...constraints import PageListAgreed
+from ...constraints import PageListAgreed, ThinClaimsRuled
 from story.fullplan import FullPlan, section_plan_lacks
 from story.mapdesign import MapDesign
 from story.names import Names
@@ -21,7 +21,7 @@ class WritePlan(Producer, SectionTask):
     groups = "section-coordinator"
     agent_name = "section-coordinator-{section}"
     dependencies = ("review-claims", "decide-names", "design-map")
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ThinClaimsRuled)
 
     def can_check(self):
         passed = reviewer_passed(depended(self, "review-claims"))

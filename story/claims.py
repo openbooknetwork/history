@@ -11,6 +11,7 @@ pages rest on, each claim with the words of a source that carry it.
           - file: archive.org-download-chroniquesdeperc00cagn-djvu.txt.txt
             kind: primary            # wikipedia, scholarly, primary or institution
             quote: "we found ourselves to number about 1,200 lances"
+        thin: "searched Monstrelet and Cagny"   # only on a claim the story turns on that wikipedia alone gives
     not_found:                       # a page whose `tells` no source read gives, with what was searched
       - page: the-voices
         says: "No source read gives the year of the first voice."
@@ -25,6 +26,7 @@ import unicodedata
 
 from story.disk import read_text_yaml, tally
 from story.reviews import digest
+from story.rulings import Rulings
 
 # The claims are only read: no reader of Claims changes a claim or its quotes, so the memo's own data is handed
 # out with copy=False.
@@ -99,6 +101,12 @@ class Claims:
         """The ids of the claims."""
         return [claim.get("id") for claim in self.entries]
 
+    @property
+    def thin(self):
+        """The claims marked `thin`, each with what the person who rules on it needs."""
+        return [{"claim": claim.get("id"), "says": claim.get("says"), "searched": claim["thin"],
+                 "pages": claim.get("pages")} for claim in self.entries if claim.get("thin")]
+
     def read(self):
         """The file as it parses, with every value as text, and what stops it from parsing."""
         return read_text_yaml(self.file, copy=False)
@@ -142,7 +150,18 @@ class Claims:
         files = {quote.get("file") for quote in quotes if isinstance(quote.get("file"), str)}
         if claim.get("standing") in ("agreed", "disputed") and len(files) < 2:
             lacks.append(f"quotes of two files, as a claim that is {claim['standing']} has two accounts")
-        return lacks
+        return lacks + self.thin_lacks(claim, quotes)
+
+    @staticmethod
+    def thin_lacks(claim, quotes):
+        """What the mark `thin` of a claim lacks: it says what was searched, and no better source carries the claim."""
+        if "thin" not in claim:
+            return []
+        thin = claim["thin"]
+        if not (isinstance(thin, str) and len(thin.split()) >= 2):
+            return ["what was searched for a better source, under `thin`"]
+        better = any(quote.get("kind") != "wikipedia" for quote in quotes)
+        return ["no `thin`, as a source that is not wikipedia carries it,"] if better else []
 
     def lacks(self, pages):
         """What the claims lack, a line each: nothing where they are whole. `pages` are the ids of the section's
@@ -178,11 +197,13 @@ class Claims:
 
 
 def read_from(story, numbers):
-    """For each section, what stands for what its claims say now, and the ids of every claim of the story: what a
-    file decided from the claims records under `read`, and what a `claim` of it may name."""
+    """For each section, what stands for what its claims say now, and the ids of every claim of the story but those
+    marked `thin` and ruled to be dropped: what a file decided from the claims records under `read`, and what a
+    `claim` of it may name. A ruling holds for a claim only while it bears the mark."""
     sections = [Claims(story, number) for number in numbers]
     said = {claims.number: claims.said for claims in sections}
-    return said, {ident for claims in sections for ident in claims.ids if isinstance(ident, str)}
+    dropped = Rulings(story).thin_ruled("drop") & {claim["claim"] for claims in sections for claim in claims.thin}
+    return said, {ident for claims in sections for ident in claims.ids if isinstance(ident, str)} - dropped
 
 
 def in_short(lacks):

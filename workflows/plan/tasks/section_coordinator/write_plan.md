@@ -14,6 +14,9 @@ and without you, so each file is whole for its reader.
 - `content/<story>/.plan/brief/<number>.md`, your slice of the brief. Your section's lines are your limits.
 - `content/<story>/.plan/research/<number>.yaml`, your section's claims, reviewed. Each quote names the file it was
   read in, under `content/<story>/.wikipedia/` or `.references/`. Open that file for the full account.
+- `thin-claims` in `content/<story>/.plan/rulings.yaml`, where it stands: the rulings on claims that rest on Wikipedia
+  alone. Nothing rests on a claim ruled `drop`. A page that rests on one ruled `doubt` has an entry for it under
+  `disputes`, which says how the text shows the doubt, such as "by one account".
 - `content/<story>/.plan/names.yaml`, for the form of each name.
 - `content/<story>/.plan/map-design.yaml`, the families and the zones, each with the sections that use it.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.

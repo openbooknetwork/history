@@ -92,8 +92,7 @@ The user is at the terminal. Stop for the user at these points and no others:
 
 - the brief, written with the user where it is missing;
 - each task that waits for a ruling: the coverage of a section that rests on `wikipedia` alone, the brief with
-  its page count, and the page titles in order;
-- once the claims are reviewed: the `thin` claims;
+  its page count, the page titles in order, and the `thin` claims in one list once all claims are reviewed;
 - a task the launcher leaves that you cannot clear.
 
 At a stop, say in a few lines what is decided, show what the user has to read, and wait. Between stops do not

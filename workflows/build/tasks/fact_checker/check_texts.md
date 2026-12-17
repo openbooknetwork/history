@@ -80,7 +80,8 @@ changes: [section-fact]
    nothing, and neither does an article tagged as having no footnotes, a redirect or a disambiguation page. Another
    edition of a work counts as that work. A claim is `found` where you have read it in a source file, never because
    the plan or the claims say it, `differs` where the file says otherwise, `unsourced` where no file has it, and
-   `thin` where the story turns on it and only `wikipedia` files have it.
+   `thin` where the story turns on it and only `wikipedia` files have it. A thin claim is no failure, as the writer
+   cannot search: a claim whose line holds "Thin:" has the user's ruling, and any other goes into your report.
 3. **Attribution.** The body keeps to "Who says it" and "Notes": only a note names who gives a thing, and it names the
    one the file gives. A claim the files differ on is `disputed` where the
    body tells one account as the fact: its fix is a wording true for each account ("three or four thousand", "on 23
@@ -110,8 +111,8 @@ your report where it stands.
 ## Limits
 
 - Fix a fact, as its source gives it, and a sentence that follows a source too closely. Leave any other wording to the
-  section reviewer, who reads the texts after you. Each claim that is not `found` and each fault of steps 3 to 7 that
-  you do not fix goes into your review.
+  section reviewer, who reads the texts after you. Each claim that is neither `found` nor `thin` and each fault of
+  steps 3 to 7 that you do not fix goes into your review.
 - The maps are another agent's: a fault of a marker's position or note, a zone, a route, or a page's `date`, `when` or
   `tally` goes into your report, with the words you propose. `sources` is the writer's, and yours to fix.
 - Which forces stand on a side of a card is the plan's: a card grouped in another way no longer fits it. A wrong

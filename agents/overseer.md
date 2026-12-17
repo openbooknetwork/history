@@ -123,7 +123,7 @@ A step is known by its name in `decisions.md` and in these notes.
 | `final-brief` | `outline` | the coverage ruled on, the brief settled and agreed, `rules.md` written, the brief cut into slices | you |
 | `pre-plans` | `pre-plan` | each section's page list | section coordinators |
 | `pre-plan-check` | `pre-plan` | overlaps, order and gaps across the sections, then the page lists agreed | `editor`, then you |
-| `research` | `plan` | each section's claims, reviewed | researchers, research reviewers |
+| `research` | `plan` | each section's claims, reviewed, then the `thin` ones ruled on | researchers, research reviewers, then you |
 | `names` | `plan` | the form of each name | `names` |
 | `map-design` | `plan` | the map's extent, its families and its zones | `map-architect` |
 | `plans` | `plan` | the full section plans, the battle plans and the cards | section coordinators, battle coordinators |
@@ -148,16 +148,14 @@ it asks. Do them as `agents/winslow.md` says.
 
 - **`write-brief`.** With the user, write the brief as `write_brief.md` says. Write `content/<story>/story.yaml`
   with the book's fields of `content/black-death/story.yaml`.
-- **`agree-coverage`, `settle-brief`, `agree-brief`, `agree-page-lists`.** Each waits for a ruling. With the user
-  present the ruling is the user's: show what the task's file says to show, and ask. In a cloud run it is yours,
-  as "Rulings" in `agents/cloud.md` says. Write the ruling to `rulings.yaml` in the form the task's file gives.
+- **`agree-coverage`, `settle-brief`, `agree-brief`, `agree-page-lists`, `agree-thin-claims`.** Each
+  waits for a ruling. With the user present the ruling is the user's: show what the task's file says to show, and
+  ask. In a cloud run it is yours, as "Rulings" in `agents/cloud.md` says. Write the ruling to `rulings.yaml` in the
+  form the task's file gives.
 - **`write-rules`.** Write `content/<story>/.plan/rules.md` as `write_rules.md` says.
 - **`place-images`.** Winslow writes the story's image index. The task asks you for a name that no list of
   images names and for the story's cover in `story.yaml`, as `place_images.md` says.
 - `slice-brief` and `export-plan` are Winslow's own work: the launcher runs them.
-
-Once the claims are reviewed, read with the user each claim that "Claims a story turns on" in `agents/evidence.md`
-calls `thin`. It goes on only when the user agrees it, and `decisions.md` keeps the ruling.
 
 Keep `rules.md` current from `final-brief` on. A ruling that every later agent has to follow becomes a rule there
 the moment you make it, and `decisions.md` keeps its reason. Every agent reads `rules.md`. Only you, the user and

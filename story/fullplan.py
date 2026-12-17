@@ -16,6 +16,7 @@ from story.disk import ROOT, read_json_yaml
 # The plan's files are only read: the checks build lists of lacks and never change what they parse, so the memo's
 # own data is handed out with copy=False.
 from story.reviews import digest
+from story.rulings import Rulings
 from story.validators.card_guard import against_plan, places_of
 
 SCHEMAS = ROOT / "scripts" / "plan-schemas"
@@ -174,6 +175,11 @@ class FullPlan:
         cited = [claim for page in pages for claim in page.get("rests_on") or []]
         cited += [d["claim"] for entry in text["pages"].values() for d in entry.get("disputes") or []]
         lacks += [f"a claim of the story for the id {claim}" for claim in dict.fromkeys(cited) if claim not in ids]
+        doubted = Rulings(self.story).thin_ruled("doubt")
+        for page in own:
+            told = {d["claim"] for d in (text["pages"].get(page["id"]) or {}).get("disputes") or []}
+            lacks += [f"text.yaml: under `disputes` of the page `{page['id']}`, how the text tells the doubt of the "
+                      f"claim {claim}" for claim in page.get("rests_on") or [] if claim in doubted - told]
         names = {page["id"] for page in own}
         for file, keys in (("map.yaml", set(plan)), ("text.yaml", set(text["pages"]))):
             lacks += [f"{file}: an entry for the page `{name}`" for name in sorted(names - keys)]

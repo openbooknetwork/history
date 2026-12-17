@@ -6,6 +6,7 @@ import re
 
 from .claims import Claims
 from .names import Names
+from .rulings import Rulings
 
 MADE = "Made from {source} by the task export-plan. It is not edited: a change goes into {source}."
 
@@ -26,7 +27,8 @@ def claim_line(claim):
         f'"{cell(q.get("quote")).replace(chr(34), "”")}" ({cell(q.get("file"))}, {cell(q.get("kind"))})'
         for q in claim.get("quotes") or [] if isinstance(q, dict)
     )
-    return f"- {claim.get('id')} {claim.get('type')}: {says}. {claim.get('standing')}. {quotes}".rstrip()
+    thin = f" Thin: wikipedia alone, {cell(claim['thin']).replace(chr(34), '”')}" if claim.get("thin") else ""
+    return f"- {claim.get('id')} {claim.get('type')}: {says}. {claim.get('standing')}. {quotes}{thin}".rstrip()
 
 
 def not_found_line(entry):
@@ -35,13 +37,16 @@ def not_found_line(entry):
 
 
 def research(story, page_lists):
-    """The digest of every section's claims, a part for each section in the order of the page lists."""
+    """The digest of every section's claims, a part for each section in the order of the page lists. A claim marked
+    `thin` and ruled to be dropped is left out."""
+    dropped = Rulings(story).thin_ruled("drop")
     out = [f"# Research for {story.name}", "", MADE.format(source="`.plan/research/<number>.yaml`"), ""]
     for pages in page_lists.lists:
         data, _ = Claims(story, pages.number).read()
         data = data if isinstance(data, dict) else {}
         out += [f"## {pages.number} {pages.name}", ""]
-        out += [claim_line(c) for c in data.get("claims") or [] if isinstance(c, dict)]
+        out += [claim_line(c) for c in data.get("claims") or []
+                if isinstance(c, dict) and not (c.get("thin") and c.get("id") in dropped)]
         out += [not_found_line(e) for e in data.get("not_found") or [] if isinstance(e, dict)]
         out.append("")
     return "\n".join(out)

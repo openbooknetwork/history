@@ -8,6 +8,10 @@ with its reason. A person writes them, or the agent that stands in for one.
       - point: 010-bauge
         ruling: change-brief  # or keep-brief
         reason: Verneuil reads wrongly without the victory the Dauphin's army had won.
+    thin-claims:              # each claim the story turns on that wikipedia alone gives
+      - claim: "060.4"
+        ruling: doubt         # tell, doubt or drop
+        reason: The siege makes no sense without it, and no book gives the number.
     brief:
       agreed: 3f9a1c...       # what stands for the brief as it was agreed
     page-lists:
@@ -17,6 +21,7 @@ with its reason. A person writes them, or the agent that stands in for one.
 from .disk import load
 
 RULINGS = ("change-brief", "keep-brief")
+THIN = ("tell", "doubt", "drop")
 
 
 class Rulings:
@@ -46,6 +51,14 @@ class Rulings:
             if entry.get("ruling") in RULINGS and entry.get("reason")
         }
         return [point for point in points if point not in settled]
+
+    def thin_ruled(self, *rulings):
+        """The ids of the claims under `thin-claims` with a reason and one of these rulings, or any with none given."""
+        return {
+            str(entry.get("claim"))
+            for entry in self.entries("thin-claims")
+            if entry.get("ruling") in (rulings or THIN) and entry.get("reason")
+        }
 
     def agrees(self, value, part="brief"):
         """True when a part of the story as it is now is the one that was agreed: the brief, or the page lists

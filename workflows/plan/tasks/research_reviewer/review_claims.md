@@ -63,6 +63,9 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
   says it. Two works that follow one chronicle are one source.
 - **The standing.** Where two sources differ the claim is `disputed`, and where a source says a point is not known it
   is `open`.
+- **A thin claim.** A claim marked `thin` passes on its source: the user rules on it. It is a failure only where you
+  can name the file, or the work, that gives it and that its search left out. A claim the story turns on that has
+  `wikipedia` quotes alone and no mark is a failure: the researcher searches once, then marks it.
 - **The kind.** Each quote's `kind` is the kind of its source, as the source map has it.
 - **The later work.** For an author used with two works, the later one does not withdraw what the earlier says.
 - **Nothing claimed missing unsearched.** Each entry of `not_found` holds after a search of the files already read.

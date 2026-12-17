@@ -5,7 +5,7 @@ from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, first
 
 from story.claims import read_from
-from ...constraints import ClaimsReviewed, PageListAgreed
+from ...constraints import ClaimsReviewed, PageListAgreed, ThinClaimsRuled
 from story.names import Names, in_short, unnamed_commanders
 from story.task import StoryTask
 
@@ -17,8 +17,8 @@ class DecideNames(StoryTask):
 
     groups = "names"
     agent_name = "names"
-    dependencies = "review-claims"
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
+    dependencies = ("review-claims", "agree-thin-claims")
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled)
 
     def check(self):
         names = Names(self.story)

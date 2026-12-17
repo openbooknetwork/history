@@ -31,6 +31,8 @@ battle out from the plan, and the battle auditor judges the result by it.
   awk '/^## Emblems/{exit} 1' node_modules/@openbooknetwork/harita/docs/battles.md
   awk '/^## /{p=/Generators|Drawing rules/} p' content/punic-wars/.plans/README.md
   ```
+- `thin-claims` in `content/<story>/.plan/rulings.yaml`, where it stands. Nothing rests on a claim ruled `drop`, and
+  what rests on one ruled `doubt` keeps its "about" or "by one account".
 - How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
 
 ## Writes

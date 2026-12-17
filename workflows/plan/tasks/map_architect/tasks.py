@@ -5,7 +5,7 @@ from story.constraints import BriefAgreed, BriefSliced
 from story.disk import ROOT, first
 
 from story.claims import read_from
-from ...constraints import ClaimsReviewed, PageListAgreed
+from ...constraints import ClaimsReviewed, PageListAgreed, ThinClaimsRuled
 from story.mapdesign import MapDesign, in_short
 from story.names import Names
 from ...storyfile import StoryFile
@@ -20,7 +20,7 @@ class DesignMap(StoryTask):
     groups = "map-architect"
     agent_name = "map-architect"
     dependencies = "decide-names"
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled)
 
     def can_check(self):
         said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
@@ -53,7 +53,7 @@ class ApplyMap(StoryTask):
     groups = "map-architect"
     agent_name = "map-architect"
     dependencies = DesignMap
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled)
 
     def can_check(self):
         said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])

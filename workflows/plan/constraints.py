@@ -5,6 +5,14 @@ from winslow import Constraint
 from story.reviews import producer_key, round_passed
 
 from story.claims import Claims
+from story.rulings import Rulings
+
+
+def unruled_thin(task):
+    """The claims of every section that are marked `thin` and have no ruling."""
+    ruled = Rulings(task.story).thin_ruled()
+    return [claim for pages in task.page_lists.lists for claim in Claims(task.story, pages.number).thin
+            if claim["claim"] not in ruled]
 
 
 class PageListAgreed(Constraint):
@@ -32,4 +40,13 @@ class ClaimsReviewed(Constraint):
             if not round_passed(task, "review-claims", {"section": pages.number}, work) or claims.lacks(ids):
                 waiting.append(pages.number)
         self.reject_if(waiting, f"the claims of {len(waiting)} sections are not whole with a passed review")
+        return True
+
+
+class ThinClaimsRuled(Constraint):
+    """Each claim that rests on wikipedia alone and that the story turns on has a ruling."""
+
+    def apply(self, task):
+        waiting = unruled_thin(task)
+        self.reject_if(waiting, f"{len(waiting)} claims that rest on wikipedia alone wait for a ruling")
         return True

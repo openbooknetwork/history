@@ -20,7 +20,8 @@ the map in the same place within a few years share a page. No page starts before
 page of the section before yours included, as "Order" in `agents/outline.md` says, and every page has its `when`.
 Every event of your slice of the brief is on a page.
 
-Give each battle a card on the page of its campaign, and an id of the form `<name>-<year>`, such as `issus-333`.
+A page holds one battle at most: two battles get two pages, also where they share a place or a month. Give each
+battle an id of the form `<name>-<year>`, such as `issus-333`.
 Give a battle `phases: true` only where the source map names a file with the positions and the movements of both
 sides.
 

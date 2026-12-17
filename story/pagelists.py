@@ -110,6 +110,8 @@ class PageList:
         )
         if "battles" in page and not whole:
             lacks.append("`battles` as a list of `{ id: <name>-<year>, phases: true or false }`")
+        if isinstance(battles, list) and len(battles) > 1:
+            lacks.append("one battle at most in `battles`, two battles get two pages")
         extra = sorted(set(page) - {*PARTS, "phase_of", "rests_on"})
         if extra:
             lacks.append(f"no part named {', '.join(extra)}")

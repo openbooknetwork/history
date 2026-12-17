@@ -7,3 +7,7 @@ Around [Saint-Quentin](@st-quentin) the southernmost of three German armies is t
 The three armies have 74 divisions in all. Two of them, Otto von Below's German Seventeenth Army and Georg von der Marwitz's Second Army, answer to Crown Prince Rupprecht of Bavaria, who heads an army group. The third, Oskar von Hutier's Eighteenth Army, answers to the German Crown Prince.
 
 Facing them, General Julian Byng's British Third Army holds from Arras south to the Flesquières salient. From there General Hubert Gough's Fifth Army holds on down to the French at Barisis, with about twelve infantry and three cavalry divisions on the longest front of any British army.
+
+### Notes
+
+\* Figures: Tunstall; Tunstall and Wikipedia for the 74 divisions; Wikipedia for the brigade; Watson for the guns; Keegan for 303,450; the British official history, in Wikipedia, for the prisoners.

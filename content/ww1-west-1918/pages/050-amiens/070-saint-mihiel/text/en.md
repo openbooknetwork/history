@@ -7,3 +7,7 @@ On 12 September the American I and IV Corps attack the south face, V Corps the w
 @image saint-mihiel-renault-tank
 
 Pershing then halts the advance, so that his divisions can go north for the next great attack, due on 26 September.
+
+### Notes
+
+\* Figures: Grotelueschen; Wikipedia for the German divisions.

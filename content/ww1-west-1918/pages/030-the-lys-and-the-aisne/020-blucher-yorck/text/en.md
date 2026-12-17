@@ -7,3 +7,7 @@ General Denis Duchêne and his French Sixth Army guard the ridge. Beside his men
 On the morning of the 27th more than 4,000 German guns open fire, and the bombardment lasts 160 minutes. It falls on men packed close together. Gas and then the infantry follow. The front gives way, and on the first day the Germans cross the Aisne and push the allies back to the Vesle. By 30 May they have taken about 50,000 prisoners and more than 800 guns.
 
 The easy success misleads Ludendorff. The diversion turns into a drive to the south, and by the end of May his troops stand on the [Marne](@marne-river) at [Château-Thierry](@chateau-thierry). In [Paris](@paris-aisne-1918) many pack up and leave, as they last did in 1914. On 3 June the Germans are within about 56 kilometres of the city by one account, and about 70 by another. But the drive goes no further: early in June the allies strike back and bring it to a halt. The Germans hold a deep new salient, but it is hard to supply and it lengthens the line they have to defend.
+
+### Notes
+
+\* Figures: Wikipedia for the prisoners, Edmonds for the British divisions, Hart for the German armies.

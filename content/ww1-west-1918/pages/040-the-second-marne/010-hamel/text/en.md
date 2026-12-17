@@ -7,3 +7,7 @@ Monash plans his first set-piece attack as corps commander. Its aims are limited
 In the night the tanks move up from Fouilloy and Hamelet. At 03:10 on 4 July the barrage opens, and the infantry follow it. The 4th Brigade takes [Pear Trench](@pear-trench), a strongpoint, and clears [Vaire Wood](@vaire-wood) and [Hamel Wood](@hamel-wood). The 11th Brigade takes the village, and the 6th the southern flank. Across the Somme, at Ville-sur-Ancre, the 15th Brigade makes a feint attack to draw the Germans' attention.
 
 Monash has planned for 90 minutes. The attack takes all its objectives in 93, and the line moves about 2 km forward on a front of 6 km. About 1,400 Australians and Americans are killed or wounded. The Germans lose about 1,600 men as prisoners and perhaps 2,000 more. Hamel becomes a model for larger attacks.
+
+### Notes
+
+\* Figures: Anzac Portal; Laffin for 7,000; the Australian official history for 1,400; Wikipedia for the companies; Monash's estimate for 5,600; Coulthard-Clark for the German losses.

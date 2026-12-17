@@ -23,3 +23,7 @@ On 20 and 21 October Germany agrees to leave the occupied lands and to change it
 note, of 23 October, or the 24th by one account, answers that the United States will deal only with the people's
 representatives. With "the military masters and the monarchical autocrats of Germany", he writes, it must demand
 surrender.
+
+### Notes
+
+\* Figures: Wikipedia.

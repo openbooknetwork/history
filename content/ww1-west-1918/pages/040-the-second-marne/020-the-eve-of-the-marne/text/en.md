@@ -9,3 +9,7 @@ The attack is no surprise. French airmen have seen the German build-up, and a ra
 Influenza runs through the German army in June and July, and some battalions are down by a quarter or more. One general asks for a delay for want of men, and the attack is put back five days, to 15 July, which gives the French time to clear their forward lines. How much the sickness weakens the army is in doubt.
 
 So begins the Second Battle of the Marne. Its dates are counted in several ways: 15 to 18 July, 18 July to the middle of August, 15 July to 6 August, or 15 July to 18 August.
+
+### Notes
+
+\* Figures: Wikipedia; Grotelueschen for the Americans, Hart for the German losses.

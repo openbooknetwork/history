@@ -5,3 +5,7 @@ In front of the Canadians lies the [Canal du Nord](@canal-du-nord-crossing), bui
 At 5:20 a.m., while it is still dark, four Canadian battalions, about 2,100 men, go forward. The Germans know an attack is coming, yet it still takes them by surprise. Canadian engineers put bridges across the dry bed, and more Canadian divisions and a British division follow through the gap. The Canadians break three German lines and take [Bourlon Wood](@bourlon-wood), the high ground where the Germans have placed their guns. By one account they advance nearly 8 km on the first day.
 
 The Germans now bring up troops from six more divisions against the Canadians and from three more against the British, and the advance slows. Still, by 1 October every objective Currie set is taken, and the main German defences around Cambrai are overrun. About 7,000 Germans are taken prisoner. The cost is high: the 1st Canadian Division by itself counts more than 1,000 killed, wounded and missing.
+
+### Notes
+
+\* Figures: Wikipedia for the strengths, Veterans Affairs Canada for the losses.

@@ -66,11 +66,11 @@ writePlan(page(`015-${P}`, 'Hazebrouck Holds, the Kemmelberg Falls', '12–29 Ap
     units: [
       // Germany
       unit('germany', 'infantry', [2.715, 50.7], 7000, 2500, 280, 'sixth-army',
-        'German Sixth Army under Ferdinand von Quast, eight divisions on 9 April (Edmonds): it takes Merville and Bailleul'),
+        'German Sixth Army under Ferdinand von Quast, eight divisions on 9 April: it takes Merville and Bailleul'),
       unit('germany', 'infantry', [2.69, 50.618], 5000, 2500, 210, 'sixth-army',
         'German Sixth Army under Ferdinand von Quast: its attack towards Béthune on 18 April is beaten off'),
       unit('germany', 'infantry', [2.85, 50.765], 6000, 2500, 320, 'fourth-army',
-        'German Fourth Army under Friedrich Sixt von Armin: three divisions take the Kemmelberg, 25–26 April (Edmonds)'),
+        'German Fourth Army under Friedrich Sixt von Armin: three divisions take the Kemmelberg, 25–26 April'),
       // Britain, from south to north
       unit('britain', 'infantry', [2.75, 50.535], 4000, 1800, 45, '55th-division', 'British 55th Division by Festubert'),
       unit('britain', 'infantry', [2.625, 50.582], 5000, 1800, 20, '4th-division', 'British 4th Division on Hinges Ridge'),
@@ -84,7 +84,7 @@ writePlan(page(`015-${P}`, 'Hazebrouck Holds, the Kemmelberg Falls', '12–29 Ap
         'Northern flank of the British Second Army under Herbert Plumer, drawn back to Ypres and the Yser Canal'),
       // Portugal, Australia, France, Belgium
       unit('portugal', 'infantry', [2.52, 50.56], 3500, 1800, 90, 'portuguese-2nd-division',
-        'Portuguese 2nd Division under Manuel Gomes da Costa, three brigades (Meneses), routed on 9 April'),
+        'Portuguese 2nd Division under Manuel Gomes da Costa, three brigades, routed on 9 April'),
       unit('australia', 'infantry', [2.645, 50.716], 4000, 1800, 100, '1st-australian-division',
         '1st Australian Division before Hazebrouck: it stops the Sixth Army on 13 April'),
       unit('france', 'infantry', [2.745, 50.828], 4500, 1800, 145, 'french-division',

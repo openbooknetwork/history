@@ -9,3 +9,7 @@ At [Landrecies](@landrecies) the 25th Division rushes a bridge the Germans have 
 Further north the Third Army pushes into the [Forest of Mormal](@foret-de-mormal). The New Zealand Division must take [Le Quesnoy](@le-quesnoy), whose star-shaped walls were built in the 17th century. By the afternoon the German soldiers inside are ready to give up, but their officers are not. About 4 p.m. a New Zealand rifle battalion climbs the walls by a single ladder, and the 711 Germans still inside surrender.
 
 The French next to the British fail to cross the canal on the 4th, but the next day, as the Germans fall back, they enter [Guise](@guise). On the first evening the German Second Army has already begun to pull back its right wing, and most likely all its divisions.
+
+### Notes
+
+\* Figures: Wikipedia for the divisions, the British official history for the prisoners.

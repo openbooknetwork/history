@@ -20,3 +20,7 @@ without asking his allies, demands that Germany leave all the land it occupies b
 second, of 14 October, is sharp: the submarine war must end at once, and Germany must be ruled by a constitutional
 government. Marshal Foch, the allied commander, has believed since the end of August that the allies might win the war
 in 1918.
+
+### Notes
+
+\* Figures: Wikipedia.

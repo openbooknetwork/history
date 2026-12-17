@@ -9,3 +9,7 @@ The shells and gas come before dawn on the 9th, at about 4:15 by one account; by
 That day the Germans break open about 15 kilometres of front and reach [Estaires](@estaires) on the Lys, where British reserves stop them. On the 10th the Sixth Army takes [Armentières](@armentieres), and Friedrich Sixt von Armin's Fourth Army joins in to the north and takes [Mesen](@messines) (then Messines). On 11 April Field Marshal Douglas Haig, the British commander-in-chief, issues his "backs to the wall" order of the day.
 
 @image haig-backs-to-the-wall-order
+
+### Notes
+
+\* Figures: Meneses for the Portuguese, Edmonds for the German divisions, Whalen for the German losses.

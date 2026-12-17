@@ -7,3 +7,7 @@ On the evening of 30 August men of the Australian 2nd Division get across the ri
 @image mont-saint-quentin-hill
 
 On 1 September they take the summit again, and this time they keep it. The same day they break into Péronne and take most of the town, and on 2 September all of it is theirs. About 2,600 Germans are taken prisoner.
+
+### Notes
+
+\* Figures: Wikipedia.

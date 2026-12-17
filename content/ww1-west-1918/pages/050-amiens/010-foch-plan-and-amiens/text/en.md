@@ -9,3 +9,7 @@ Fourteen infantry divisions now gather in the Fourth Army before [Villers-Breton
 The British gather more than 2,000 guns and more than 400 fighting tanks; other counts of the tanks run to about 600. With the French, they have over 1,900 aircraft. Facing them, General Georg von der Marwitz's German Second Army holds the salient left from the spring, down to [Montdidier](@montdidier-july-1918). By one count it has ten weak divisions in line and four in reserve; by another, six divisions face the British and two the French.
 
 @image amiens-mark-v-tanks
+
+### Notes
+
+\* Figures: Badsey; Wikipedia for the 600 tanks, the Canadian and American troops and the second count of the German divisions.

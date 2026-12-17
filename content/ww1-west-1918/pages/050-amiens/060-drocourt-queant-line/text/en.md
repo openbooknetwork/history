@@ -5,3 +5,7 @@ At five in the morning of 2 September, in the half light, Canadian and British t
 @image canadians-arras-1918
 
 The German army is to begin its retreat to the Hindenburg Line: the supreme command gives the order on 7 September. If the allies fail to get through that line, the supreme command hopes, the war may yet end in a peace by agreement. The ground the Germans won in the spring, at such cost, is given up without a fight.
+
+### Notes
+
+\* Figures: Oliver for the Canadian strength, the Canadian War Museum for their losses, Wikipedia for the prisoners.

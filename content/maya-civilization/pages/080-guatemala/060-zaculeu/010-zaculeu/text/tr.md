@@ -1,4 +1,4 @@
-Batı yaylalarındaki Mamların ana kasabası bugünkü [Huehuetenango](@huehuetenango-1525) olan Xinabahul’dur. Lovell’e göre K'iche'ler, krallarının Mam kralı Kayb'il B'alam’ın önerdiği bir plan yüzünden idam edilmesine içerlemiştir ve Mamların üzerine yürümeyi önerirler. İspanyollar öneriyi hemen benimser.
+Batı yaylalarındaki Mamların ana kasabası bugünkü [Huehuetenango](@huehuetenango-1525) olan Xinabahul’dur. Bir anlatıya göre\*\* K'iche'ler, krallarının Mam kralı Kayb'il B'alam’ın önerdiği bir plan yüzünden idam edilmesine içerlemiştir ve Mamların üzerine yürümeyi önerirler. İspanyollar öneriyi hemen benimser.
 
 @image zaculeu-temple-b87482
 
@@ -7,3 +7,9 @@ Temmuz 1525’te Pedro de Alvarado’nun kardeşi Gonzalo de Alvarado y Contrera
 Bu muharebeden sonra ordu birkaç gün dinlenir, ardından Huehuetenango’yu boşalmış bulur. Kayb'il B'alam Zaculeu kalesine çekilmiştir ve Gonzalo’nun teslim koşullarını yanıtsız bırakır. Zaculeu, Selegua Nehri’ne bakan bir platonun üzerindedir, güneyinde ve doğusunda derin vadiler vardır. Tek giriş kuzeydeki dar bir kara boynudur. Bu boynun dörtte üçünü kaplayan tahkimli bir yapı girişi korur, duvarlar ve hendekler de yaklaşımı savunur.
 
 @image zaculeu-1950-f8d690
+
+### Notlar
+
+\* Rakamlar: Zaculeu’daki 6.000 savaşçı için Lovell.
+
+\*\* Lovell.

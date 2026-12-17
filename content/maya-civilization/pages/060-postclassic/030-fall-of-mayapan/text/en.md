@@ -1,4 +1,4 @@
-In 1441, the year the chronicles give, Ah Xiu Xupan of the Xiu lineage leads a revolt against the Cocom rulers of [Mayapan](@mayapan-1441), helped by mercenaries from elsewhere in Mexico. The rebels kill every Cocom in the city. One member of the family, away trading in Honduras, survives. Mayapan is sacked and burned. Excavators have found burnt roof beams in the ceremonial centre and a mass grave in the main plaza. No altars or burial cists are built after about 1461.
+In 1441, the year the Maya accounts give, Ah Xiu Xupan of the Xiu lineage leads a revolt against the Cocom rulers of [Mayapan](@mayapan-1441), helped by mercenaries from elsewhere in Mexico. The rebels kill every Cocom in the city. One member of the family, away trading in Honduras, survives. Mayapan is sacked and burned. Excavators have found burnt roof beams in the ceremonial centre and a mass grave in the main plaza. No altars or burial cists are built after about 1461.
 
 @image fall-of-mayapan-chumayel-05a651
 

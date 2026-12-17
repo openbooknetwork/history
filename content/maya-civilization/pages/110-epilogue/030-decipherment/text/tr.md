@@ -6,6 +6,6 @@
 
 @image decipherment-piedras-negras-10af55
 
-Aralık 1973’te, ilk [Palenque](@palenque-1973) Mesa Redonda toplantısında Linda Schele, Floyd Lounsbury ve Peter Mathews bir öğleden sonra içinde Palenque kral listesinin büyük bölümünü yeniden kurar. Bugün Maya metinlerinin yüzde 90’ından fazlası okunabilmektedir. Knorozov Guatemala’ya ilk kez 1990’da gider ve [Tikal’i](@tikal-1990) görür, [Mérida](@merida-2018) da 2018’de ona bir anıt diker. Aynı yıl [Maya Biyosfer Rezervi’nin](@lidar-2018) 2.100 km²’lik bir bölümünde havadan lazerle yapılan bir tarama, aralarında evler, yükseltilmiş yollar ve surların bulunduğu 60.000’den fazla yapıyı haritaya geçirir. Arkeologlar MS 650 ile 800 arasında kuzey Guatemala’da 7 ile 11 milyon insan yaşadığını tahmin eder.
+Aralık 1973’te, ilk [Palenque](@palenque-1973) Mesa Redonda toplantısında Linda Schele, Floyd Lounsbury ve Peter Mathews bir öğleden sonra içinde Palenque kral listesinin büyük bölümünü yeniden kurar. Bugün Maya metinlerinin yüzde 90’ından fazlası okunabilmektedir. Knorozov Guatemala’ya ilk kez 1990’da gider ve [Tikal’i](@tikal-1990) görür, [Mérida](@merida-2018) da 2018’de ona bir anıt diker. Aynı yıl [Maya Biyosfer Rezervi’nin](@lidar-2018) 2.100 km²’lik bir bölümünde havadan lazerle yapılan bir tarama, aralarında evler, yükseltilmiş yollar ve surların bulunduğu 60.000’den fazla yapıyı haritaya geçirir. Bir tahmine göre MS 650 ile 800 arasında kuzey Guatemala’da 7 ile 11 milyon insan yaşamıştır.
 
 @image decipherment-knorozov-b49eb5

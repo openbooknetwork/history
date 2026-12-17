@@ -6,6 +6,10 @@ At Copán K'inich Yax K'uk' Mo' builds one temple in the talud-tablero style of 
 
 @image copan-yax-kuk-mo-f22100
 
-Around this time the [Ilopango](@ilopango-431) volcano in El Salvador, 130 km south of Copán, erupts. It throws out 37 to 82 km³ of ash and rock, one of the largest eruptions of the last 7,000 years, and its pyroclastic flows devastate Maya settlements. Radiocarbon dates place it between 410 and 535, a study of ice cores published in 2020 in about 431.
+Around this time the [Ilopango](@ilopango-431) volcano in El Salvador, 130 km south of Copán, erupts. It throws out 37 to 82 km³ of ash and rock, one of the largest eruptions of the last 7,000 years, and its pyroclastic flows devastate Maya settlements. Radiocarbon dates place it between 410 and 535, ice cores in about 431\*.
 
 @image copan-ilopango-a2bd0b
+
+### Notes
+
+\* A study of ice cores published in 2020.

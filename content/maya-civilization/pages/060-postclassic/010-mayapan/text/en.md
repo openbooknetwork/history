@@ -6,6 +6,10 @@ In the centre the Temple of Kukulcan, a pyramid of nine terraces with four stair
 
 @image mayapan-mural-7353ef
 
-The chronicles written after the conquest give several accounts of the city’s rise. By Diego de Landa’s account the lords of Yucatán found Mayapan after the fall of Chichen Itza, divide the towns among them and choose the head of the Cocom family as their leader. The noble families of the provinces keep members at Mayapan, and mercenaries from [Tabasco](@tabasco-1300) keep order. Other accounts make the Xiu, who trace their line to Uxmal, the first rulers, until the Cocom and their Canul mercenaries take control by 1300. A council governs the league, led by the jalach winik and the high priest.
+Accounts written after the conquest tell the city’s rise in several ways. By one account\* the lords of Yucatán found Mayapan after the fall of Chichen Itza, divide the towns among them and choose the head of the Cocom family as their leader. The noble families of the provinces keep members at Mayapan, and mercenaries from [Tabasco](@tabasco-1300) keep order. Other accounts make the Xiu, who trace their line to Uxmal, the first rulers, until the Cocom and their Canul mercenaries take control by 1300. A council governs the league, led by the jalach winik and the high priest.
 
 Mayapan trades cotton, salt and honey for obsidian, metal and cacao. All its obsidian comes from [El Chayal](@el-chayal-1300) in highland Guatemala. Censers and temples like its own appear at [Zacpeten](@zacpeten-1300) and Topoxte in the Petén lakes.
+
+### Notes
+
+\* Landa.

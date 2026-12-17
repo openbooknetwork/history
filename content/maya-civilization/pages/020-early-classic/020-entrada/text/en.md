@@ -2,7 +2,7 @@ On 8 January AD 378 Siyaj K'ak', "Fire is Born", reaches [El Perú](@el-peru-378
 
 @image entrada-stela-31-back-29261d
 
-Siyaj K'ak' bears the title "Lord of the West" and is shown in the battle dress of Teotihuacan, the great city of the Valley of Mexico, 1,000 km to the west. He acts for a lord whose name is written with a spearthrower and an owl. A monument at Tikal records the accession of this Spearthrower Owl on 4 May 374, and David Stuart identifies him as a king of Teotihuacan.
+Siyaj K'ak' bears the title "Lord of the West" and is shown in the battle dress of Teotihuacan, the great city of the Valley of Mexico, 1,000 km to the west. He acts for a lord whose name is written with a spearthrower and an owl. A monument at Tikal records the accession of this Spearthrower Owl on 4 May 374, and by one reading\* he is a king of Teotihuacan.
 
 @image entrada-teotihuacan-00a303
 
@@ -11,3 +11,7 @@ Siyaj K'ak' does not take the throne of Tikal himself. On 13 September 379 Yax N
 Stela 31, raised by Yax Nuun Ahiin’s son Sihyaj Chan K'awiil II, shows Yax Nuun Ahiin as a Teotihuacan warrior with a spearthrower and a shield bearing the face of Tlaloc. Whether Teotihuacan conquered Tikal or acted through a faction in the city is debated.
 
 @image entrada-yax-nuun-ahiin-cecb24
+
+### Notes
+
+\* Stuart.

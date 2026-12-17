@@ -2,7 +2,7 @@
 
 @image caracol-caana-57062a
 
-In April 562 Caracol and the Kaanul kingdom defeat Tikal in a "star war", named after a glyph that shows a star pouring liquid on the earth. Martin and Grube name the Kaanul king as Sky Witness, later studies of Dzibanche as K'ahk' Ti' Ch'ich'. Wak Chan K'awiil is probably captured and sacrificed, which ends his line on the throne of Tikal.
+In April 562 Caracol and the Kaanul kingdom defeat Tikal in a "star war", named after a glyph that shows a star pouring liquid on the earth. The Kaanul king is named Sky Witness by one reading\*, and K'ahk' Ti' Ch'ich' by later readings of Dzibanche. Wak Chan K'awiil is probably captured and sacrificed, which ends his line on the throne of Tikal.
 
 @image caracol-battle-vessel-c0635c
 
@@ -11,3 +11,7 @@ Tikal is not sacked, but its power is broken. Its Stela 17, raised by Wak Chan K
 Caracol grows quickly in the following decades, and Yajaw Te' K'inich II rebuilds Caana, its largest building. The account of these wars survives on the damaged Altar 21, which his son K'an II sets in the centre of the Caracol ballcourt in 633.
 
 @image caracol-caana-mask-6ba9c8
+
+### Notes
+
+\* Martin and Grube.

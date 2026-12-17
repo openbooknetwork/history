@@ -6,8 +6,12 @@ Grijalva doğu kıyısı boyunca güneye iner, biri büyük olasılıkla [Tulum]
 
 @image grijalva-tulum-9a8ee1
 
-İspanyollar bir önceki yılın yenilgisinin öcünü almak için Champotón’da karaya çıkar. İspanyol kaynakları bir ile yedi arasında ölü ve elli ile altmış arasında yaralı verir. Yaralılar arasında iki ok yarası alan ve dişleri kırılan Grijalva da vardır. Ölen 200 kadar Maya arasında Moch Couoh da bulunur. Landa bu çarpışmayı batıya gidiş yoluna, Sharer ile Traxler ise dönüş yolculuğuna yerleştirir.
+İspanyollar bir önceki yılın yenilgisinin öcünü almak için Champotón’da karaya çıkar. İspanyol kaynakları bir ile yedi arasında ölü ve elli ile altmış arasında yaralı verir. Yaralılar arasında iki ok yarası alan ve dişleri kırılan Grijalva da vardır. Ölen 200 kadar Maya arasında Moch Couoh da bulunur. Bu çarpışma bir anlatıya göre batıya gidiş yolunda, bir başkasına göre dönüş yolculuğunda olur\*.
 
 Filo 8 Haziran’da büyük bir ırmağın ağzına ulaşır ve tayfalar ırmağa Grijalva adını verir. [Potonchán’da](@potonchan-1518) Chontal beyi Tabscoob, Grijalva ile hediyeleşir ve Grijalva ona yeşil kadife yeleğini verir. Tabscoob batıda altını bol, Culua adlı bir ülkeden söz eder ve İspanyollardan gitmelerini ister. Grijalva Küba’ya dönmeden önce Moctezuma’nın elçilerinin kendisini karşıladığı San Juan de Ulúa’ya ve Pánuco Irmağı’na kadar ilerler.
 
 @image grijalva-moctezuma-1b307c
+
+### Notlar
+
+\* Batıya gidiş yolu için Landa, dönüş yolculuğu için Sharer ile Traxler.

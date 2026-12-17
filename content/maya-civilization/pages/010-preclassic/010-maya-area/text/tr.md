@@ -6,8 +6,12 @@ Bölge üç kısımdan oluşur. Dağlık bölge, Chiapas’tan Guatemala boyunca
 
 @image maya-area-usumacinta-d2b584
 
-Maya dilleri tek bir dile, büyük olasılıkla Guatemala’nın [Cuchumatanes](@cuchumatanes-2000bc) dağlarında konuşulan Proto-Mayacaya dayanır. Lyle Campbell ile Terrence Kaufman’ın sınıflandırmasına göre ilk ayrılma MÖ 2200 dolayında, Huastecan dalını konuşanların Körfez kıyısı boyunca kuzeybatıya göçmesiyle olur. Bugün 30 kadar Maya dili konuşulmaktadır.
+Maya dilleri tek bir dile, büyük olasılıkla Guatemala’nın [Cuchumatanes](@cuchumatanes-2000bc) dağlarında konuşulan Proto-Mayacaya dayanır. Bir sınıflandırmaya göre\* ilk ayrılma MÖ 2200 dolayında, Huastecan dalını konuşanların Körfez kıyısı boyunca kuzeybatıya göçmesiyle olur. Bugün 30 kadar Maya dili konuşulmaktadır.
 
 @image maya-area-cenote-f1ab16
 
 Alçak bölgede MÖ 3000 dolayında çiftçiler vardır. MÖ 1800 dolayında [Soconusco’nun](@soconusco-1800bc) Büyük Okyanus kıyısındaki köyler mısır, fasulye, kabak ve acı biber yetiştirir. Kuzey Belize’de MÖ 1200 dolayından kalma bir köy olan [Cuello’da](@cuello-1200bc) mısır beslenmenin üçte birinden azını oluşturur. Etin yarısından fazlasını geyik, kalanın çoğunu tatlı su kaplumbağası ve köpek sağlar.
+
+### Notlar
+
+\* Campbell ile Kaufman.

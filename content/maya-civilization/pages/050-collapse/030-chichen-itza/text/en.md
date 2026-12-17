@@ -8,4 +8,4 @@ The Temple of Kukulcán, called El Castillo by the Spanish, rises about 30 m in 
 
 @image chichen-itza-ball-court-60bbb5
 
-Chichen Itza declines as a regional centre by 1100. Some colonial Maya chronicles say that Hunac Ceel of Mayapan conquers it, while archaeology places its decline before the rise of Mayapan.
+Chichen Itza declines as a regional centre by 1100. By some colonial Maya accounts Hunac Ceel of Mayapan conquers it, while archaeology places its decline before the rise of Mayapan.

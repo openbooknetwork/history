@@ -1,4 +1,4 @@
-V. Karl, Grijalva ve Cortés seferlerine katılmış olan Francisco de Montejo’yu 8 Aralık 1526’da Yucatán adelantadosu atar. Montejo Haziran 1527’de dört gemiyle İspanya’dan yola çıkar. Yanındakiler Sharer ve Traxler’e göre 400 kişi, Chamberlain’e göre mürettebat dışında 250 askerdir. Eylül sonunda [Cozumel’e](@cozumel-1527) varır ve adanın beyi Aj Naum Pat onu barışla karşılar.
+V. Karl, Grijalva ve Cortés seferlerine katılmış olan Francisco de Montejo’yu 8 Aralık 1526’da Yucatán adelantadosu atar. Montejo Haziran 1527’de dört gemiyle İspanya’dan yola çıkar. Yanındakiler 400 kişi ya da mürettebat dışında 250 askerdir\*. Eylül sonunda [Cozumel’e](@cozumel-1527) varır ve adanın beyi Aj Naum Pat onu barışla karşılar.
 
 @image montejo-1527-san-gervasio-c7d744
 
@@ -11,3 +11,7 @@ Montejo Ekab kıyısında yarımadanın ilk İspanyol kasabası [Salamanca de Xe
 @image montejo-1527-arms-6bdd5f
 
 Santo Domingo’dan gelen bir erzak gemisi Montejo’yu güneye, Chetumal eyaletinin başkenti [Chaktumal’a](@chaktumal-1528) götürür. Burada gemi kazasından kurtulmuş denizci Gonzalo Guerrero İspanyollara geri dönmeyi reddeder. Montejo Honduras’taki Ulúa Irmağı’na kadar iner ve Dávila’nın koloniyi taşıdığı Xamanha’ya döner. 1528’in sonunda Yeni İspanya’ya gider.
+
+### Notlar
+
+\* 400 kişiyi Sharer ile Traxler, 250 askeri Chamberlain verir.

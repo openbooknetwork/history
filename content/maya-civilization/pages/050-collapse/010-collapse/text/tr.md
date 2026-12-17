@@ -8,4 +8,8 @@ Pasión Nehri üzerindeki [Seibal](@seibal-849) yeniden canlanır. Wat'ul Chatel
 
 @image collapse-tonina-c5330c
 
-Yucatán Yarımadası’ndaki [Chichancanab Gölü’nden](@chichancanab-900) alınan ve 1995’te yayımlanan tortu örnekleri, 9. yüzyılda uzun ve şiddetli bir kuraklığı kaydeder. 2012 tarihli bir çalışma, yağıştaki düşüşü yüzde 25 ile 40 arasında hesaplar. Öne sürülen öteki nedenler arasında dış istila, aşırı nüfus, toprağın tükenmesi, ticaret yollarının çöküşü ve salgın hastalıklar vardır. Araştırmacılar 80’den fazla açıklama ileri sürmüştür.
+Yucatán Yarımadası’ndaki [Chichancanab Gölü’nden](@chichancanab-900) alınan ve 1995’te yayımlanan tortu örnekleri, 9. yüzyılda uzun ve şiddetli bir kuraklığı kaydeder. Bir hesaba göre\* yağış yüzde 25 ile 40 arasında düşer. Öne sürülen öteki nedenler arasında dış istila, aşırı nüfus, toprağın tükenmesi, ticaret yollarının çöküşü ve salgın hastalıklar vardır. 80’den fazla açıklama ileri sürülmüştür.
+
+### Notlar
+
+\* 2012 tarihli bir çalışma.

@@ -7,3 +7,7 @@ Karaya çıkan birlik kıyıya yakın kuyularda tatlı su bulur ve fıçıları 
 Seferde, hepsi asker olmayan 110 kadar adam vardır. Silahları kılıç, arbalet ve tüfektir. Champotón savaşçıları yay ve okla, kargı, taş, mızrak ve sopayla dövüşür ve kapitone pamuk zırh giyer.
 
 @image champoton-warrior-ac7a21
+
+### Notlar
+
+\* Rakamlar: Bernal Díaz.

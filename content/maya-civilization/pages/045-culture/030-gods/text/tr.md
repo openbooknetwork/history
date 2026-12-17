@@ -8,6 +8,10 @@ Kan tanrıları besler. Krallar ve kraliçeler obsidyen bıçaklar ya da vatoz d
 
 @image gods-copan-ballcourt-981157
 
-Kuzeybatı Yucatán’da ırmak yoktur, su kireçtaşındaki obruklarda, cenotelerde bulunur ve bunların bazılarının yeraltı dünyasına açıldığına inanılır. Diego de Landa’nın 1566’da kaydettiğine göre kuraklık zamanlarında [Chichen Itza’daki](@chichen-itza-cenote) Kutsal Cenote’ye Chaak’a adak olarak insanlar ve değerli eşyalar atılır. 1904’ten itibaren tarama ve dalışlarla buradan yeşim, altın, bakır, kopal, ahşap ve kumaştan binlerce nesne ile erkeklerin, kadınların ve pek çok çocuğun kemikleri çıkarılır.
+Kuzeybatı Yucatán’da ırmak yoktur, su kireçtaşındaki obruklarda, cenotelerde bulunur ve bunların bazılarının yeraltı dünyasına açıldığına inanılır. Kuraklık zamanlarında [Chichen Itza’daki](@chichen-itza-cenote) Kutsal Cenote’ye Chaak’a adak olarak insanlar ve değerli eşyalar atılır\*. 1904’ten itibaren tarama ve dalışlarla buradan yeşim, altın, bakır, kopal, ahşap ve kumaştan binlerce nesne ile erkeklerin, kadınların ve pek çok çocuğun kemikleri çıkarılır.
 
 @image gods-sacred-cenote-2742a8
+
+### Notlar
+
+\* Landa, 1566’da.

@@ -6,4 +6,10 @@ In March 1524 Alvarado reaches [Q'umarkaj](@utatlan-1524), which his Nahuatl-spe
 
 @image qumarkaj-tohil-b2f75b
 
-The Mam king Kayb'il B'alam is received with great honour at Q'umarkaj during Alvarado’s stay, and by Lovell’s account it is he who suggests the plan to trap the Spanish in the city. From Q'umarkaj Alvarado sends to the Kaqchikel at [Iximche](@iximche-1524) for help against the remaining K'iche'. He writes that they send 4,000 warriors, while the Kaqchikel annals give 400. His third letter to Cortés, written at Q'umarkaj, is dated 11 April 1524.
+The Mam king Kayb'il B'alam is received with great honour at Q'umarkaj during Alvarado’s stay, and by one account\* it is he who suggests the plan to trap the Spanish in the city. From Q'umarkaj Alvarado sends to the Kaqchikel at [Iximche](@iximche-1524) for help against the remaining K'iche'. He writes that they send 4,000 warriors, while by another account\*\* they send 400. His third letter to Cortés, written at Q'umarkaj, is dated 11 April 1524.
+
+### Notes
+
+\* Lovell.
+
+\*\* The Kaqchikel annals.

@@ -6,8 +6,12 @@ El Mirador grows from the 6th century BC and is at its height from the 3rd centu
 
 @image mirador-la-danta-a7db92
 
-Causeways 2 to 6 m high and 20 to 50 m wide link El Mirador with Nakbe, El Tintal and other cities of the Mirador Basin. Farmers carry mud from the bajos, the seasonal swamps, onto terraced fields of maize, squash, beans and cacao. Richard Hansen holds that the more than 45 sites of the basin form the earliest state in Mesoamerica.
+Causeways 2 to 6 m high and 20 to 50 m wide link El Mirador with Nakbe, El Tintal and other cities of the Mirador Basin. Farmers carry mud from the bajos, the seasonal swamps, onto terraced fields of maize, squash, beans and cacao. By one view\*, the more than 45 sites of the basin form the earliest state in Mesoamerica.
 
 @image mirador-jaguar-paw-069470
 
 [Calakmul](@calakmul-300bc), 40 km to the north, and [Tikal](@tikal-350bc), 65 km to the south, are also sizeable Preclassic cities. [Cival](@cival-500bc), 40 km east of Tikal, flourishes over the same centuries with perhaps 10,000 people. Its plazas are aligned with the sunrise at the equinoxes, a wall surrounds the city, and its largest pyramid is 27 m high.
+
+### Notes
+
+\* Hansen.

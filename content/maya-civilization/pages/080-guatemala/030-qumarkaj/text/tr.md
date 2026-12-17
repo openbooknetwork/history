@@ -6,4 +6,10 @@ Mart 1524’te Alvarado, Nahuatlca konuşan müttefiklerinin Tecpan Utatlan dedi
 
 @image qumarkaj-tohil-b2f75b
 
-Mam kralı Kayb'il B'alam, Alvarado oradayken Q'umarkaj’da büyük törenle karşılanır. Lovell’e göre İspanyolları şehirde tuzağa düşürme planını öneren de odur. Alvarado Q'umarkaj’dan [Iximche’deki](@iximche-1524) Kaqchikellere haber gönderip kalan K'iche'lere karşı yardım ister. Kaqchikellerin 4.000 savaşçı yolladığını yazar, Kaqchikel yıllıkları ise 400 der. Cortés’e Q'umarkaj’da yazdığı üçüncü mektubu 11 Nisan 1524 tarihlidir.
+Mam kralı Kayb'il B'alam, Alvarado oradayken Q'umarkaj’da büyük törenle karşılanır. Bir anlatıya göre\* İspanyolları şehirde tuzağa düşürme planını öneren de odur. Alvarado Q'umarkaj’dan [Iximche’deki](@iximche-1524) Kaqchikellere haber gönderip kalan K'iche'lere karşı yardım ister. Kaqchikellerin 4.000 savaşçı yolladığını yazar, başka bir anlatıya göre\*\* ise 400 savaşçı gelir. Cortés’e Q'umarkaj’da yazdığı üçüncü mektubu 11 Nisan 1524 tarihlidir.
+
+### Notlar
+
+\* Lovell.
+
+\*\* Kaqchikel yıllıkları.

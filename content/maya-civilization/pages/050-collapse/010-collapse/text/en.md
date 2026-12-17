@@ -8,4 +8,8 @@ Monument 101 at [Toniná](@tonina-909) carries the last known Long Count date, 1
 
 @image collapse-tonina-c5330c
 
-Sediment cores from [Lake Chichancanab](@chichancanab-900) on the Yucatán Peninsula, published in 1995, record a long and severe drought in the 9th century. A study of 2012 estimates the fall in rainfall at 25 to 40 percent. Other proposed causes include foreign invasion, overpopulation, soil exhaustion, the collapse of trade routes and disease. Scholars have put forward more than 80 explanations.
+Sediment cores from [Lake Chichancanab](@chichancanab-900) on the Yucatán Peninsula, published in 1995, record a long and severe drought in the 9th century. By one estimate\* rainfall falls by 25 to 40 percent. Other proposed causes include foreign invasion, overpopulation, soil exhaustion, the collapse of trade routes and disease. More than 80 explanations have been put forward.
+
+### Notes
+
+\* A study of 2012.

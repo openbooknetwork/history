@@ -9,3 +9,7 @@ Potonchán, Chontal Mayalarının Tabasco eyaletinin başkentidir. Ticareti [Xic
 Bu kez kıyılardaki çalılıklar savaşçılarla doludur ve kanolardaki adamlar İspanyollara işaretlerle gitmelerini söyler. Cortés, Aguilar aracılığıyla barış için geldiğini bildirir, ardından sandallara arbaletçiler ve tüfekçiler yerleştirir. Cortés’in 500 kadar askeri ve birkaç topu vardır, atları ise hâlâ gemilerdedir. İspanyollar geceyi burunda geçirir ve üç asker karanlıkta kente giden yolu keşfe çıkar.
 
 @image centla-painting-30063c
+
+### Notlar
+
+\* Rakamlar: 800 ölü için Bernal Díaz, 40.000 için Cortés ile Bernal Díaz; 10.000 ile 13.000 için Izquierdo.

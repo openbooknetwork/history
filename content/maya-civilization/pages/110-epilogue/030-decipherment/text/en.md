@@ -6,6 +6,6 @@ In 1958 Heinrich Berlin identifies the emblem glyphs, royal titles built on a pl
 
 @image decipherment-piedras-negras-10af55
 
-In December 1973, at the first Mesa Redonda de [Palenque](@palenque-1973), Linda Schele, Floyd Lounsbury and Peter Mathews reconstruct most of the king list of Palenque in one afternoon. More than 90 percent of Maya texts can now be read. Knorozov first visits Guatemala in 1990 and sees [Tikal](@tikal-1990), and [Mérida](@merida-2018) raises a monument to him in 2018. In the same year an airborne laser survey of 2,100 km² of the [Maya Biosphere Reserve](@lidar-2018) maps more than 60,000 structures, among them houses, causeways and fortifications. Archaeologists estimate that 7 to 11 million people lived in northern Guatemala between AD 650 and 800.
+In December 1973, at the first Mesa Redonda de [Palenque](@palenque-1973), Linda Schele, Floyd Lounsbury and Peter Mathews reconstruct most of the king list of Palenque in one afternoon. More than 90 percent of Maya texts can now be read. Knorozov first visits Guatemala in 1990 and sees [Tikal](@tikal-1990), and [Mérida](@merida-2018) raises a monument to him in 2018. In the same year an airborne laser survey of 2,100 km² of the [Maya Biosphere Reserve](@lidar-2018) maps more than 60,000 structures, among them houses, causeways and fortifications. By one estimate 7 to 11 million people lived in northern Guatemala between AD 650 and 800.
 
 @image decipherment-knorozov-b49eb5

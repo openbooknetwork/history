@@ -9,3 +9,7 @@ Potonchán is the capital of the Chontal Maya province of Tabasco. It is a river
 This time warriors fill the bushes along the banks, and men in canoes tell the Spaniards by signs to leave. Through Aguilar, Cortés tells them that he comes in peace, then arms the boats with crossbowmen and musketeers. He has about 500 soldiers and a few guns, and his horses are still aboard the ships. The Spaniards camp on the point for the night, and three soldiers go out in the dark to scout the road to the town.
 
 @image centla-painting-30063c
+
+### Notes
+
+\* Figures: Bernal Díaz for the 800 dead and, with Cortés, for the 40,000; Izquierdo for the 10,000 to 13,000.

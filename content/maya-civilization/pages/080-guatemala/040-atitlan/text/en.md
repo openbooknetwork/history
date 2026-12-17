@@ -1,4 +1,4 @@
-On 14 April 1524 the lords Belehe Qat and Cahi Imox receive the Spanish at [Iximche](@iximche-1524), the Kaqchikel capital. Recinos, following the Spanish records, dates the arrival two days earlier. The Kaqchikel give warriors against the remaining K'iche' and against their neighbours the Tz'utujil, whose capital Tecpan Atitlan lies on Lake Atitlán. At the request of the Kaqchikel lords Alvarado sends two Kaqchikel messengers there, and the Tz'utujil kill both.
+On 14 April 1524 the lords Belehe Qat and Cahi Imox receive the Spanish at [Iximche](@iximche-1524), the Kaqchikel capital. By the Spanish records the arrival comes two days earlier\*. The Kaqchikel give warriors against the remaining K'iche' and against their neighbours the Tz'utujil, whose capital Tecpan Atitlan lies on Lake Atitlán. At the request of the Kaqchikel lords Alvarado sends two Kaqchikel messengers there, and the Tz'utujil kill both.
 
 @image atitlan-lake-13da5f
 
@@ -7,3 +7,7 @@ Five days after his arrival Alvarado leaves Iximche with 60 cavalry, 150 Spanish
 @image atitlan-lienzo-6e72d1
 
 The next day the army enters Tecpan Atitlan and finds it deserted. Alvarado sends captured townspeople to the Tz'utujil lords with orders to submit, and the lords swear loyalty to the king of Spain. Three days after Alvarado’s return to Iximche they come there with tribute.
+
+### Notes
+
+\* Recinos.

@@ -8,4 +8,8 @@ Tajoom Uk'ab K'ahk' 630’da ölür ve halefi Yuknoom Head 631’de Naranjo’yu
 
 @image naranjo-631-star-war-glyph-85c231
 
-636’da dördüncü bir savaş olur ve kırk yıl hüküm süren K'an II döneminde Caracol zenginleşir: yolları uzatılır, nüfusu artar ve büyük bir inşaat dönemi başlar. Naranjo’daki B-18 Yapısı üzerinde bulunan hiyeroglifli bir merdiven bu savaşları anlatır. Eski okumaya göre K'an II bu merdiveni yenik kentte diktirir. Alexandre Tokovinine ise onu önce Caracol’da yapılıp sonradan Naranjo’ya taşınmış bir anıt olarak okur.
+636’da dördüncü bir savaş olur ve kırk yıl hüküm süren K'an II döneminde Caracol zenginleşir: yolları uzatılır, nüfusu artar ve büyük bir inşaat dönemi başlar. Naranjo’daki B-18 Yapısı üzerinde bulunan hiyeroglifli bir merdiven bu savaşları anlatır. Eski okumaya göre K'an II bu merdiveni yenik kentte diktirir. Başka bir okumaya göre\* ise merdiven önce Caracol’da yapılıp sonradan Naranjo’ya taşınmış bir anıttır.
+
+### Notlar
+
+\* Tokovinine.

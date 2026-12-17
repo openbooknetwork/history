@@ -7,3 +7,7 @@ A landing party finds fresh water at wells near the shore and fills the casks. A
 The expedition has about 110 men, not all of them soldiers, armed with swords, crossbows and muskets. The warriors of Champotón fight with bows and arrows, darts, stones, spears and clubs, and wear padded cotton armour.
 
 @image champoton-warrior-ac7a21
+
+### Notes
+
+\* Figures: Bernal Díaz.

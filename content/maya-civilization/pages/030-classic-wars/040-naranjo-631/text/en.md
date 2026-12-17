@@ -8,4 +8,8 @@ Tajoom Uk'ab K'ahk' dies in 630, and in 631 his successor Yuknoom Head brings Na
 
 @image naranjo-631-star-war-glyph-85c231
 
-A fourth war follows in 636, and Caracol prospers under K'an II, who reigns for forty years: its causeways are extended, its population grows and a building boom begins. A hieroglyphic stairway on Structure B-18 at Naranjo tells the story of these wars. By the older reading K'an II sets it up in the defeated city. Alexandre Tokovinine reads it as a monument first built at Caracol and carried to Naranjo later.
+A fourth war follows in 636, and Caracol prospers under K'an II, who reigns for forty years: its causeways are extended, its population grows and a building boom begins. A hieroglyphic stairway on Structure B-18 at Naranjo tells the story of these wars. By the older reading K'an II sets it up in the defeated city. By another reading\* it is a monument first built at Caracol and carried to Naranjo later.
+
+### Notes
+
+\* Tokovinine.

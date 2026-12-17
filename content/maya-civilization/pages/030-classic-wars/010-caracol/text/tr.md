@@ -2,7 +2,7 @@
 
 @image caracol-caana-57062a
 
-562 Nisan’ında Caracol ve Kaanul krallığı Tikal’i bir "yıldız savaşı"nda yener. Bu ad, toprağa sıvı döken bir yıldızı gösteren bir gliften gelir. Martin ile Grube bu Kaanul kralını Sky Witness, Dzibanche üzerine sonraki çalışmalar ise K'ahk' Ti' Ch'ich' olarak adlandırır. Wak Chan K'awiil büyük olasılıkla esir alınıp kurban edilir ve soyunun Tikal tahtındaki dönemi sona erer.
+562 Nisan’ında Caracol ve Kaanul krallığı Tikal’i bir "yıldız savaşı"nda yener. Bu ad, toprağa sıvı döken bir yıldızı gösteren bir gliften gelir. Bu Kaanul kralı bir okumada\* Sky Witness, Dzibanche’nin sonraki okumalarında ise K'ahk' Ti' Ch'ich' adını taşır. Wak Chan K'awiil büyük olasılıkla esir alınıp kurban edilir ve soyunun Tikal tahtındaki dönemi sona erer.
 
 @image caracol-battle-vessel-c0635c
 
@@ -11,3 +11,7 @@ Tikal yağmalanmaz ama gücü kırılır. Wak Chan K'awiil’in diktirdiği Stel
 Caracol sonraki on yıllarda hızla büyür ve Yajaw Te' K'inich II kentin en büyük yapısı Caana’yı yeniden inşa ettirir. Bu savaşların anlatısı, oğlu K'an II’nin 633’te Caracol’daki top oyunu sahasının ortasına yerleştirdiği hasarlı Sunak 21 üzerinde günümüze ulaşır.
 
 @image caracol-caana-mask-6ba9c8
+
+### Notlar
+
+\* Martin ile Grube.

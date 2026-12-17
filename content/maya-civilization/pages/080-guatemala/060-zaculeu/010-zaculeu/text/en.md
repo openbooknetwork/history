@@ -1,4 +1,4 @@
-The Mam of the western highlands have their main town at Xinabahul, now [Huehuetenango](@huehuetenango-1525). Lovell writes that the K'iche' resent the execution of their kings for a plan that the Mam king Kayb'il B'alam had suggested, and propose a march on the Mam, which the Spanish quickly take up.
+The Mam of the western highlands have their main town at Xinabahul, now [Huehuetenango](@huehuetenango-1525). By one account\*\* the K'iche' resent the execution of their kings for a plan that the Mam king Kayb'il B'alam had suggested, and propose a march on the Mam, which the Spanish quickly take up.
 
 @image zaculeu-temple-b87482
 
@@ -7,3 +7,9 @@ In July 1525 Pedro de Alvarado’s brother Gonzalo de Alvarado y Contreras leave
 After that battle the army rests for a few days and then finds Huehuetenango deserted. Kayb'il B'alam has withdrawn to the fortress of Zaculeu, and he leaves Gonzalo’s offer of terms unanswered. Zaculeu stands on a plateau above the Selegua River, with deep ravines on the south and east. The only way in is a narrow neck of land on the north, guarded by a fortified structure across three quarters of its width, and walls and ditches defend the approach.
 
 @image zaculeu-1950-f8d690
+
+### Notes
+
+\* Figures: Lovell for the 6,000 warriors in Zaculeu.
+
+\*\* Lovell.

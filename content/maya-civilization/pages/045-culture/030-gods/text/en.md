@@ -8,6 +8,10 @@ Blood feeds the gods. Kings and queens draw their own with obsidian blades or st
 
 @image gods-copan-ballcourt-981157
 
-Northwestern Yucatán has no rivers, and its water lies in cenotes, sinkholes in the limestone, some of them held to lead to the underworld. In times of drought people and valuables are thrown into the Sacred Cenote at [Chichen Itza](@chichen-itza-cenote) as offerings to Chaak, as Diego de Landa records in 1566. From 1904 dredging and diving bring up thousands of objects of jade, gold, copper, copal, wood and cloth, and the bones of men, women and many children.
+Northwestern Yucatán has no rivers, and its water lies in cenotes, sinkholes in the limestone, some of them held to lead to the underworld. In times of drought people and valuables are thrown into the Sacred Cenote at [Chichen Itza](@chichen-itza-cenote) as offerings to Chaak\*. From 1904 dredging and diving bring up thousands of objects of jade, gold, copper, copal, wood and cloth, and the bones of men, women and many children.
 
 @image gods-sacred-cenote-2742a8
+
+### Notes
+
+\* Landa, in 1566.

@@ -6,8 +6,12 @@ El Mirador MÖ 6. yüzyıldan başlayarak büyür ve MÖ 3. yüzyıldan başlaya
 
 @image mirador-la-danta-a7db92
 
-2 ile 6 m yüksekliğinde ve 20 ile 50 m genişliğindeki yükseltilmiş yollar El Mirador’u Nakbe’ye, El Tintal’e ve Mirador Havzası’nın öbür kentlerine bağlar. Çiftçiler mevsimlik bataklıklardan, bajolardan çamur taşıyarak mısır, kabak, fasulye ve kakao ekilen teraslı tarlalar yapar. Richard Hansen, havzadaki 45’i aşkın yerleşimin Mezoamerika’daki ilk devleti oluşturduğu görüşündedir.
+2 ile 6 m yüksekliğinde ve 20 ile 50 m genişliğindeki yükseltilmiş yollar El Mirador’u Nakbe’ye, El Tintal’e ve Mirador Havzası’nın öbür kentlerine bağlar. Çiftçiler mevsimlik bataklıklardan, bajolardan çamur taşıyarak mısır, kabak, fasulye ve kakao ekilen teraslı tarlalar yapar. Bir görüşe göre\* havzadaki 45’i aşkın yerleşim Mezoamerika’daki ilk devleti oluşturur.
 
 @image mirador-jaguar-paw-069470
 
 40 km kuzeydeki [Calakmul](@calakmul-300bc) ile 65 km güneydeki [Tikal](@tikal-350bc) de Preklasik dönemin büyük kentlerindendir. Tikal’in 40 km doğusundaki [Cival](@cival-500bc) aynı yüzyıllarda belki 10.000 kişiyle gelişir. Meydanları ekinoks günlerindeki gün doğumuna göre yönlendirilmiştir, kentin çevresinde bir sur vardır, en büyük piramidi 27 m yüksekliğindedir.
+
+### Notlar
+
+\* Hansen.

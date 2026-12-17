@@ -11,3 +11,7 @@ General Joseph Alfred Micheler's new Reserve Army Group is to make the attack. T
 The Germans know what is coming. About 15 March they learn of a great French attack, a raid brings in a copy of the instructions for it, and on 13 April they find on a dead despatch rider the Fifth Army's order to attack Brimont. Max von Boehn's 7th Army, which will meet the main thrust, has more troops and guns, some of them freed by the March retreat. The staff of Fritz von Below's 1st Army takes over part of the front, and the whole of it comes under the German Crown Prince's army group. Their new defence in depth rests on a reserve of 40 divisions, won partly by shortening the front.
 
 The French attack is set for 16 April.
+
+### Notes
+
+\* Figures: Clayton for the Aisne; Doughty for the 1.2 million and 134,000; Pierrefeu for 118,000; Wynne for 117,000; Painlevé, in Bean, for 122,000; Nicholson for 187,000; Logier for 21,697; the French official history, in Fasse, for 17,000; the German official history for 163,000; Falls for 3,550; The Times history for 6,120.

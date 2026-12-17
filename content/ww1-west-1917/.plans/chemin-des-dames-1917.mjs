@@ -83,7 +83,7 @@ writePlan(page(`050-${P1}`, 'The Chemin des Dames: 16 April', '16 April 1917', '
       unit('french', 'infantry', [3.585, 49.436], 6000, 2000, 0, 'xx-corps', 'French XX Corps, Mangin’s Sixth Army: its 153rd Division on the Chemin des Dames south of Courtecon'),
       unit('french', 'infantry', [3.69, 49.424], 5500, 2000, 0, 'ii-colonial-corps', 'French II Colonial Corps, Mangin’s Sixth Army: stopped after half a mile, west of Oulches'),
       unit('french', 'infantry', [3.77, 49.43], 4500, 2000, 0, 'i-corps', 'French I Corps, Mazel’s Fifth Army: on the German support line below Craonne'),
-      unit('french', 'armour', [3.835, 49.421], 2500, 1800, 30, 'french-tanks', 'French tanks with Mazel’s Fifth Army, 132 (Bean): shot to pieces south of the Miette'),
+      unit('french', 'armour', [3.835, 49.421], 2500, 1800, 30, 'french-tanks', 'French tanks with Mazel’s Fifth Army, 132: shot to pieces south of the Miette'),
       unit('french', 'infantry', [3.895, 49.433], 4000, 2000, 10, 'fifth-army-42nd-69th', 'French 42nd and 69th Divisions, Mazel’s Fifth Army: on the German second position north of Berry-au-Bac'),
       unit('french', 'infantry', [3.962, 49.385], 6000, 2000, 70, 'fifth-army-bermericourt', 'Divisions of Mazel’s Fifth Army between the Aisne and Berméricourt: thrown back to their start line'),
       russians,

@@ -9,3 +9,7 @@ More heavy guns, taken from the British armies further south, now stand facing t
 Plumer means to take the plateau in short steps. No step goes deeper than about 1,400 m, and each stops on ground the guns still cover. There the infantry dig in, and the artillery is to break the German counter-attack divisions as they come forward. Four steps are planned, about six days apart, so that guns and supplies can move up in between. The first is to take the near edge of the plateau astride the [Menin road](@menin-road), as far as [Polygon Wood](@polygon-wood). [Broodseinde](@broodseinde) and the ridge that runs on to [Passchendaele](@passchendaele-steps) lie beyond.
 
 Facing the British is the German 4th Army of Friedrich Sixt von Armin, in the army group of Crown Prince Rupprecht of Bavaria. The quiet misleads the Germans. "The Flanders fight seems actually to have ended," Rupprecht writes in his diary on 12 September, and he thinks of pulling several divisions out. When the British bombardment opens on 15 September, he judges that it is probably only meant to deceive.
+
+### Notes
+
+\* Figures: Bean; Edmonds for 20,255; Perry for Polygon Wood and 9 October; Liddle and Edmonds for 13,000 and 2,735; Bean and Harris for German losses as high as the British; the German official history for 35,000.

@@ -7,3 +7,7 @@ For eight days the French guns have pounded a front of about 18 km, and their ga
 The German 5th Army of Max von Gallwitz counter-attacks on four days of August, but it can make no great counter-stroke: the divisions kept for that have gone to Flanders. About 10,000 Germans are taken prisoner. Erich Ludendorff, who leads the German high command with Paul von Hindenburg, has the army's chief of staff dismissed over Gallwitz's head. To him the French army has "quickly overcome its depression".
 
 At Ypres the British Fifth Army's attacks on the Gheluvelt plateau gain almost nothing in the rain and mud. Hubert Gough, its commander, tells Douglas Haig, his commander-in-chief, that the heights cannot be taken without more help from the Second Army. On 25 or 26 August Haig hands the main attack to Herbert Plumer, whose Second Army takes over the front facing the plateau, with Gough's army working on its left. After one more attack fails on 27 August, Haig halts the attacks until the weather improves.
+
+### Notes
+
+\* Figures: Michelin for 9,500, Doughty for 10,000.

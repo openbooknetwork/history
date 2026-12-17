@@ -11,3 +11,7 @@ Currie insists that the guns come forward and the roads be made good first, aski
 Where the 3rd and 4th Canadian Divisions meet, shelling has dammed the [Ravebeek](@ravebeek) and left an impassable swamp. So the attack must go in two prongs: the 3rd up the [Bellevue](@bellevue-spur) spur, the 4th south of the swamp towards [Decline Copse](@decline-copse) on the Roulers railway. The British Fifth Army is to attack on their left and I Anzac Corps on their right, with the French and a Belgian division further north at Merckem. On the ridge the German Group Ypres, under Alfred zu Dohna-Schlobitten, keeps only a thin forward zone. Its main line has been drawn back to the Keiberg, Vienna Cottages and Bellevue, with strongpoints such as [Crest Farm](@crest-farm) below the village.
 
 On 24 October Austrian and German troops break through the Italian front at Caporetto. Fearing that Italy may be forced out of the war, Britain and France each promise six divisions for Italy. On the morning of 26 October the Canadians stand ready.
+
+### Notes
+
+\* Figures: Nicholson and Edmonds for 15,654, LoCicero for 12,924; the German official history for the German losses.

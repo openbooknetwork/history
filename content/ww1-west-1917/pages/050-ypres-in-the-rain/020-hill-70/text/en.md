@@ -9,3 +9,7 @@ By 18 August the German 6th Army of Otto von Below has counter-attacked 21 times
 On 21 August Currie attacks Lens itself. One of his brigades runs into a German attack made at the same hour and is thrown back to its start line. This attack and another on 23 August fail with heavy losses. When the battle ends on 25 August the hill is Canadian and Lens still German.
 
 The Canadians lose about 9,200 men. German losses are disputed, from about 10,000 to 25,000. Divisions meant for Ypres have been held back at Lens, and the German plan to relieve the tired troops at Ypres has broken down. Currie calls the battle "altogether the hardest battle in which the Corps has participated".
+
+### Notes
+
+\* Figures: Wikipedia for the divisions; Veterans Affairs Canada for the 100,000 and up to 25,000; Nicholson, Rawling and Cook for 9,198; Foley for about 10,000; British First Army intelligence for 12,000–15,000; Cook for about 20,000.

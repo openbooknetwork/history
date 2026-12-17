@@ -9,3 +9,7 @@ Against them stands the German 4th Army of General Friedrich Sixt von Armin, in 
 Gough's men are to take three lines, blue, black and green, about 1,000, 2,000 and 3,500 yards ahead. Before them lie [Pilckem](@pilckem) ridge, the village of [St Julien](@st-julien) and, beyond the Steenbeek stream, [Langemarck](@langemarck). The green line takes in the Wilhelmstellung, the third German position. Should the Germans give way, patrols may push on further still, to a red line at Broodseinde.
 
 At 3:50 a.m. on 31 July it is still dark under low cloud when the barrage opens and the infantry go forward.
+
+### Notes
+
+\* Figures: Bean for the divisions and 3,091 guns; Haig to the cabinet for 31,850; Edmonds for the rest of the British losses; Greenhalgh, in Wikipedia, for 893 guns; the French official history for the French losses; 4th Army records for 30,000; the German official history for 11–21 August; Gough for 5,626; Haig's report for more than 6,000.

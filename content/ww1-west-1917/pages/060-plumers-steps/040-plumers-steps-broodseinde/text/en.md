@@ -2,6 +2,10 @@ The third step falls on 4 October, and now the two Anzac Corps make the main att
 
 The German front is now packed with troops. That morning two divisions of [Friedrich Sixt von Armin](@plumers-steps-broodseinde-sixt-von-armin)'s 4th Army are massed on the ridge for an attack of their own at Zonnebeke. The British barrage falls on them first, and the Australians overrun them. The 1st and 2nd Australian Divisions take the ridge at [Broodseinde](@plumers-steps-broodseinde-broodseinde), and II Anzac takes all its objectives but a small dent at Daisy Wood. The 11th Division enters Poelcappelle.
 
-The men crowded into the German front line are destroyed, and the German official history calls it "the black day of October 4". The three Australian divisions lose about 6,400 men.
+The men crowded into the German front line are destroyed, in what is later called "the black day of October 4".\* The three Australian divisions lose about 6,400 men.
 
 At half past noon light rain begins to fall. It goes on for the next three days and turns to a downpour on 7 October, and the tracks and the road for the guns give way. Ludendorff orders the German front to give way before the British fire, and Crown Prince Rupprecht of Bavaria comes to think of a series of withdrawals, though they may uncover the Belgian coast.
+
+### Notes
+
+\* The words of the German official history.

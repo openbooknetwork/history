@@ -9,3 +9,7 @@ Boehn judges the ridge lost, and his withdrawal begins on 26 October, the day th
 @image first-division-lorraine-1917
 
 In a quiet sector in Lorraine, the American 1st Division has gone into the line beside a French division. On 23 October, the day of the attack on the Aisne, the division fires America's first shot of the war. Two days later a German raid on its trenches kills three of its men.
+
+### Notes
+
+\* Figures: Fasse; Foerster for the guns; Doughty for the killed, wounded and missing; Fasse and Philpott for about 14,000; Philpott for 38,000 and 12,000 prisoners; the Reichsarchiv for 18,000.

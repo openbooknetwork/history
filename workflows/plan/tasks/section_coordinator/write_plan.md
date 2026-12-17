@@ -47,8 +47,9 @@ with phase pages" in `agents/text.md` says.
    route the passage that gives its stations, by its author and its place in the work.
 3. **Cards.** Write the card of each battle that has a card alone,
    `content/<story>/shared/battles/<battle id>/battle.yaml`, from its entry in `battles.yaml`: the sides with
-   their families, the commanders, strengths and casualties, and the outcome. Where states fought side by side, the side
-   names the army of each under `forces`, as "Battle cards" in `agents/pages.md` says. The card's format is
+   their families, the commanders, strengths and casualties, each without its author and with `*` at its end, and
+   the outcome. Where states fought side by side, the side names the army of each under `forces`, as "Battle cards"
+   in `agents/pages.md` says. The card's format is
    `node_modules/@openbooknetwork/harita/docs/battles.md`. A family is a family or an alias of the map design.
    The battle coordinator writes the card of a battle with phases. An image the plan gives the card goes in its
    `images` list by its name, as a placeholder. Every card stands before a page that shows it is built.
@@ -134,7 +135,8 @@ pages:
   phases: true                 # and nothing more: the battle coordinator writes battles/granicus-334.yaml
 ```
 
-A figure names its author, and a figure no source gives is left out.
+A figure of `battles.yaml` names its author, and a figure no source gives is left out. The card written from it
+drops the author and ends the figure with `*`: "The note of a battle card" in `agents/text.md`.
 
 An image a page wants has a name, unique in the story, and a line on what it should show. It stands in the
 text unless `on` gives it to a marker or to a card, as `marker <id>` or `card <battle id>`. The writer, the

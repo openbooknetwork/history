@@ -15,7 +15,9 @@ Read these first:
 ## What you look for
 
 - **Figures.** The commanders, strengths and casualties of each side and each of its forces match the source, on the
-  card and in the phase texts. A figure the sources differ on names its author.
+  card and in the phase texts. Where the sources differ, the card and the texts give each account with "or" and name
+  no author. A card figure whose plan names an author ends with `*`, and the note of the page that shows the card
+  names the author: "The note of a battle card" in `agents/text.md`. A phase text names no author either.
 - **Positions.** Each unit stands and moves as the battle's plan says, and each claim the plan cites says what the
   plan takes from it. No text excuses a position as a reconstruction: `agents/text.md`, Only the story.
 - **Unknowns.** A figure or a measure the plan marks `unknown` is on no card and in no text. A unit, a movement or

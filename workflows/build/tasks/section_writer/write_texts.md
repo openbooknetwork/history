@@ -36,6 +36,8 @@ Read these in full first:
    - Keep the source's doubt: "about" and "perhaps" stay with the claim they belong to.
    - Tell the change the map shows, and link each of the page's `markers` where the text first names its place.
    - Keep to "Only the story", "Who says it" and "Notes" in `agents/text.md`.
+   - On a page that shows a battle's card, write the card's note, "Figures: ...", from the authors the card's plan
+     gives each figure marked `*`: "The note of a battle card" in `agents/text.md`.
    - Close the source file before you write a paragraph, and write it from your notes in your own sentences.
    - Place a placeholder, `@image <name>` on a line of its own, where each image the page's `images` gives the
      text belongs. Leave one out where the text has no place for it, and report that. Invent none.

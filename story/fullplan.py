@@ -16,6 +16,7 @@ from story.disk import ROOT, read_json_yaml
 # The plan's files are only read: the checks build lists of lacks and never change what they parse, so the memo's
 # own data is handed out with copy=False.
 from story.reviews import digest
+from story.validators.card_guard import against_plan, places_of
 
 SCHEMAS = ROOT / "scripts" / "plan-schemas"
 FILES = ("pages", "map", "text", "battles")
@@ -44,7 +45,8 @@ def force_names(sides):
 def card_lacks(story, battle, design, planned, name=None, date=None):
     """What a battle's card lacks: it is there, with its name, date and result, its families and colours those of
     the map design, each side and each force coloured by one of them, and the forces of `planned`, the sides its plan
-    gives the card. A battle plan gives the name and date the card must have."""
+    gives the card, each of their figures without the author its plan gives and with `*` at its end. A battle
+    plan gives the name and date the card must have."""
     file = story / "shared" / "battles" / battle / "battle.yaml"
     if not file.is_file():
         return [f"its card, shared/battles/{battle}/battle.yaml, for the battle `{battle}`"]
@@ -74,6 +76,9 @@ def card_lacks(story, battle, design, planned, name=None, date=None):
         told = "; ".join(f"{side['name']}: {', '.join(names) or 'none'}" for side, names in zip(planned, wanted))
         lacks.append(f"the card of `{battle}`: the `forces` of each side, with the names and in the order of its plan: "
                      f"{told}")
+    elif isinstance(planned, list):
+        # agents/text.md, The note of a battle card: the plan keeps the authors, and the page's note names them
+        lacks += [f"the card of `{battle}`: {line}" for line in against_plan(sides, planned, places_of(story))[0]]
     return lacks
 
 

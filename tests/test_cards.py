@@ -11,7 +11,7 @@ from story.cards import parties
 from story.fullplan import FullPlan, card_lacks, schema_lacks
 from story.names import commanders
 from story.tools import name_keys
-from story.validators.card_guard import card_guard
+from story.validators.card_guard import authors, card_guard
 from story.validators.plan_check import Checker
 
 ALLIES = {"name": "Allies", "family": "britain", "commanders": ["Ferdinand Foch"], "forces": [
@@ -34,6 +34,16 @@ def card_of(sides):
         return {**out, "forces": [told(f) for f in party["forces"]]} if "forces" in party else out
     return {"name": BATTLE["name"], "date": BATTLE["date"], "result": BATTLE["outcome"], "families": COLOURS,
             "sides": [told(side) for side in sides]}
+
+
+def bare(sides):
+    """The sides of a card as the rule writes them: each figure without its author, a `*` at its end."""
+    sides = copy.deepcopy(sides)
+    for party in [side for side in sides] + [f for side in sides for f in side.get("forces", [])]:
+        for field in ("strength", "casualties"):
+            if field in party:
+                party[field] = party[field].split(": ", 1)[1] + "*"
+    return sides
 
 
 def write_card(story, card):
@@ -94,8 +104,19 @@ def test_both_schema_readers_and_both_schemas_judge_forces_alike(tmp_path, chang
 
 
 def test_a_card_with_the_forces_of_its_plan_is_whole(tmp_path):
-    write_card(tmp_path, card_of([ALLIES, GERMANY]))
+    write_card(tmp_path, card_of(bare([ALLIES, GERMANY])))
     assert card_lacks(tmp_path, "amiens-1918", DESIGN, [ALLIES, GERMANY]) == []
+
+
+@pytest.mark.parametrize("figure, lack", [
+    ("Badsey: 24,000*", "Allies, French First Army, casualties, Badsey (the card names the author)"),
+    ("24,000", "Allies, French First Army, casualties, no * (its plan gives Badsey)"),
+], ids=["an author", "no star"])
+def test_the_plans_check_of_a_card_wants_its_authors_in_the_notes(tmp_path, figure, lack):
+    card = card_of(bare([ALLIES, GERMANY]))
+    card["sides"][0]["forces"][1]["casualties"] = figure
+    write_card(tmp_path, card)
+    assert card_lacks(tmp_path, "amiens-1918", DESIGN, [ALLIES, GERMANY]) == [f"the card of `amiens-1918`: {lack}"]
 
 
 def test_a_card_without_forces_may_name_its_sides_as_it_likes(tmp_path):
@@ -104,7 +125,7 @@ def test_a_card_without_forces_may_name_its_sides_as_it_likes(tmp_path):
 
 
 def test_a_force_needs_a_colour_of_its_own(tmp_path):
-    card = card_of([ALLIES, GERMANY])
+    card = card_of(bare([ALLIES, GERMANY]))
     card["sides"][0]["forces"][0].pop("color")
     card["sides"][0]["forces"][1]["color"] = "portugal"
     write_card(tmp_path, card)
@@ -133,7 +154,7 @@ def test_a_card_keeps_the_forces_of_its_plan(tmp_path, card, plan):
 
 @pytest.mark.parametrize("wrong", [["britain"], {"light": "britain"}, 7, None], ids=str)
 def test_a_colour_that_is_no_text_is_a_line_and_no_crash(tmp_path, wrong):
-    card = card_of([ALLIES, GERMANY])
+    card = card_of(bare([ALLIES, GERMANY]))
     card["sides"][0]["forces"][0]["color"] = card["sides"][1]["color"] = wrong
     write_card(tmp_path, card)
     assert len(card_lacks(tmp_path, "amiens-1918", DESIGN, [ALLIES, GERMANY])) == 2
@@ -176,7 +197,7 @@ def test_the_plans_ask_for_a_forces_family_in_the_map_design(tmp_path):
     full = FullPlan(tmp_path, PageList(tmp_path))
     assert full.map_lacks([], {}, [{**BATTLE, "sides": sides}], DESIGN) == [
         "battles.yaml: a family or an alias of the map design, not `gaul`"]
-    write_card(tmp_path, card_of([ALLIES, GERMANY]))
+    write_card(tmp_path, card_of(bare([ALLIES, GERMANY])))
     assert battle_plan(tmp_path, sides).lacks([], set(), DESIGN) == [
         "a family or an alias of the map design, not `gaul`"]
 
@@ -214,24 +235,124 @@ def test_name_keys_gives_a_forces_commander_haritas_key_in_a_group_folder_too(tm
         name_keys.keys("no-such-story")
 
 
-@pytest.mark.parametrize("change, lost", [
-    (lambda s: None, []),
-    (lambda s: s["forces"][1].update(casualties="24,000"), ["Allies, French First Army, casualties, Badsey"]),
-    # two forces of one family are told apart by their names
-    (lambda s: [f.update(color="britain") for f in s["forces"]] and s["forces"].reverse(), []),
-    (lambda s: s.pop("forces"), ["Allies, British Fourth Army, strength, Badsey (the card has no such force)",
-                                 "Allies, French First Army, casualties, Badsey (the card has no such force)"]),
-], ids=["whole", "an author lost", "by name", "a merged card"])
-def test_the_card_guard_reads_the_figures_of_forces(tmp_path, monkeypatch, change, lost):
+def guarded(tmp_path, monkeypatch, card, text="Body.\n\n### Notes\n\n\\* Figures: Badsey.\n", page=True):
+    """What the card guard finds for the battle of Amiens with this card, shown by a page in a group folder whose
+    text is the one given, or with no text where it is None, or by no page."""
     story = tmp_path / "content" / "west-1918"
     plan = story / ".plan" / "010-first"
     plan.mkdir(parents=True)
     (story / "story.yaml").write_text("title: West\n")
     (plan / "battles.yaml").write_text(yaml.safe_dump([BATTLE], allow_unicode=True))
-    card = card_of([ALLIES, GERMANY])
-    change(card["sides"][0])
     write_card(story, card)
+    folder = story / "pages" / "010-first" / "020-amiens" / "010-amiens"
+    if page:
+        folder.mkdir(parents=True)
+        (folder / "page.yaml").write_text("title: Amiens\nbattle: amiens-1918\n")
+    if page and text is not None:
+        (folder / "text").mkdir()
+        (folder / "text" / "en.md").write_text(text)
     monkeypatch.chdir(tmp_path)
-    found = card_guard("west-1918")
-    assert [line.split("battle.yaml: ")[1] for line in found["lost"]] == lost
-    assert (found["ok"] is None) == bool(lost)
+    return card_guard("west-1918")
+
+
+@pytest.mark.parametrize("change, faults", [
+    (lambda s: None, []),
+    (lambda s: s["forces"][1].update(casualties="Badsey: 24,000*"),
+     ["Allies, French First Army, casualties, Badsey (the card names the author)"]),
+    (lambda s: s["forces"][1].update(casualties="24,000 (badsey)*"),
+     ["Allies, French First Army, casualties, Badsey (the card names the author)"]),
+    (lambda s: s["forces"][1].update(casualties="24,000"),
+     ["Allies, French First Army, casualties, no * (its plan gives Badsey)"]),
+    (lambda s: s["forces"][1].pop("casualties"),
+     ["Allies, French First Army, casualties, no figure (its plan gives one, from Badsey)"]),
+    # two forces of one family are told apart by their names
+    (lambda s: [f.update(color="britain") for f in s["forces"]] and s["forces"].reverse(), []),
+    (lambda s: s.pop("forces"), ["Allies, British Fourth Army, strength, Badsey (the card has no such force)",
+                                 "Allies, French First Army, casualties, Badsey (the card has no such force)"]),
+], ids=["whole", "an author kept", "an author kept in brackets", "no star", "no figure", "by name", "a merged card"])
+def test_the_card_guard_reads_the_figures_of_forces(tmp_path, monkeypatch, change, faults):
+    card = card_of(bare([ALLIES, GERMANY]))
+    change(card["sides"][0])
+    found = guarded(tmp_path, monkeypatch, card)
+    assert [line.split("battle.yaml: ")[1] for line in found["faults"]] == faults
+    assert (found["ok"] is None) == bool(faults)
+
+
+@pytest.mark.parametrize("text, faults", [
+    ("Body.\n\n### Notes\n\n\\* Figures: Badsey.\n", []),
+    ("Body.\n\n### Notes\n\n\\* Her own words.\n", ["amiens-1918, Badsey (no note of the page names the author)"]),
+    ("Badsey counts them.\n", ["amiens-1918, Badsey (no note of the page names the author)"]),
+], ids=["named", "another note", "a body alone"])
+def test_the_card_guard_wants_the_authors_in_the_notes_of_the_page(tmp_path, monkeypatch, text, faults):
+    found = guarded(tmp_path, monkeypatch, card_of(bare([ALLIES, GERMANY])), text)
+    assert [line.split("text/en.md: ")[1] for line in found["faults"]] == faults
+    assert all("/pages/010-first/020-amiens/010-amiens/" in line for line in found["faults"])
+
+
+@pytest.mark.parametrize("page, text, note", [
+    (False, None, "no page shows amiens-1918 yet"),
+    (True, None, "shows amiens-1918 and has no text yet"),
+], ids=["no page", "no text"])
+def test_a_card_whose_page_is_not_written_is_a_note(tmp_path, monkeypatch, page, text, note):
+    found = guarded(tmp_path, monkeypatch, card_of(bare([ALLIES, GERMANY])), text, page)
+    assert found["faults"] == [] and found["ok"]
+    assert [line for line in found["notes"] if note in line]
+
+
+@pytest.mark.parametrize("figure, names", [
+    ("British official history, in Wikipedia: about 20,000", ["British official history", "Wikipedia"]),
+    ("Badsey: about 20,000", ["Badsey"]),
+    ("about 20,000 (Badsey)", ["Badsey"]),
+    ("About 239,000 (21 March to 4 April)", []),
+    ("118,019 (118,019 French, 55,584 Piedmontese)", []),
+    ("the Sixth and Fourth Armies: eight divisions", []),
+    ("German Second Army: ten divisions", []),
+    ("About 20,000 British for the battle", []),
+    ("Aristobulus, in Plutarch: 34 killed", ["Aristobulus", "Plutarch"]),
+    ("Arrian gives 30,000 foot", ["Arrian"]),
+    ("Yoshinaka killed; Imai Kanehira took his own life", []),
+], ids=lambda v: v if isinstance(v, str) else None)
+def test_the_card_guard_finds_authors_and_no_more(figure, names):
+    assert sorted(authors(figure)) == sorted(names)
+
+
+def test_a_place_at_the_head_of_a_figure_is_no_author():
+    assert authors("Saint-Loup: 114 killed") == ["Saint-Loup"]
+    assert authors("Saint-Loup: 114 killed", {"saint-loup"}) == []
+    assert authors("Menin Road: 20,255; Polygon Wood: 15,375", {"menin", "polygon wood"}) == []
+
+
+@pytest.mark.parametrize("figure, names", [
+    ("Differ: 85,000 (Foerster, the German official history), 100,000 (NAM)", ["Foerster", "German official history",
+                                                                              "NAM"]),
+    ("18 divisions on 30 November (AWM: twenty)", ["AWM"]),
+], ids=["differ", "a colon in brackets"])
+def test_the_card_guard_finds_authors_in_brackets(figure, names):
+    assert sorted(authors(figure)) == sorted(names)
+
+
+@pytest.mark.parametrize("note, faults", [
+    ("\\* Figures: the Australian War Memorial for the 14.", []),
+    ("\\* Figures: AWM for the 14.", ["amiens-1918, AWM (no note of the page names the author)"]),
+    ("\\* Figures: the Army Museum for the 14.", ["amiens-1918, AWM (no note of the page names the author)"]),
+], ids=["written out", "as initials", "another name"])
+def test_initials_of_the_plan_are_written_out_in_the_note(tmp_path, monkeypatch, note, faults):
+    allies = changed(ALLIES, lambda s: [f.update(strength="AWM: 14", casualties="AWM: 24,000") for f in s["forces"]])
+    monkeypatch.setitem(BATTLE, "sides", [allies, GERMANY])
+    found = guarded(tmp_path, monkeypatch, card_of(bare([allies, GERMANY])), f"Body.\n\n### Notes\n\n{note}\n")
+    assert [line.split("text/en.md: ")[1] for line in found["faults"]] == faults
+
+
+def test_a_card_in_the_new_form_with_british_on_it_passes(tmp_path, monkeypatch):
+    german = {**GERMANY, "casualties": "British official history, in Wikipedia: about 20,000"}
+    card = card_of(bare([ALLIES, GERMANY]))
+    card["sides"][1]["casualties"] = "About 20,000 British for the battle*"
+    text = "Body.\n\n### Notes\n\n\\* Figures: Badsey; British official history, Wikipedia for the German losses.\n"
+    monkeypatch.setitem(BATTLE, "sides", [ALLIES, german])
+    found = guarded(tmp_path, monkeypatch, card, text)
+    assert found["faults"] == [] and found["ok"]
+    card["sides"][1]["casualties"] = "About 20,000 (British official history)*"
+    (tmp_path / "content" / "west-1918" / "shared" / "battles" / "amiens-1918" / "battle.yaml").write_text(
+        yaml.safe_dump(card, allow_unicode=True))
+    assert [line.split("battle.yaml: ")[1] for line in card_guard("west-1918")["faults"]] == [
+        "Germany, casualties, British official history (the card names the author)"]

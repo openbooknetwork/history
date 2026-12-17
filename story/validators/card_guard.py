@@ -1,21 +1,31 @@
-"""A battle card whose strength or casualties no longer names an author its plan names. Ported from
-scripts/card-guard.mjs, now retired (its header, in git history, says it all); run from the repository root:
+"""A battle card that names an author of its plan, a figure of it without its `*`, or a page that shows the card
+without the author in its notes. Ported from scripts/card-guard.mjs, now retired, and turned over by the rule that
+names no one who reports a thing outside a page's notes (agents/text.md, Notes). Run from the repository root:
 
     python -m story.validators.card_guard <story> [section number ...]
 
 A section's plan gives each battle's card sides, in .plan/<number>-<id>/battles.yaml or in card.sides of
 battles/<battle id>.yaml beside it; the card is shared/battles/<battle id>/battle.yaml of the story, or the
-battle's folder in content/shared/battles/. An author is the words before a colon in a figure, each name there, or
-a capitalised name a sentence or a clause of the plan's figure opens with; the card keeps it where its figure has
-the name anywhere, in any case. One line for each author a card lost:
+battle's folder in content/shared/battles/. The plan keeps the author of each figure, as "Badsey: about 20,000" or
+"about 20,000 (Badsey)". The card made from it drops the author and ends the figure with `*`, and the text of the page
+that shows the card (`battle: <battle id>` in its page.yaml) names the author in its notes.
 
-    <battle.yaml>: <side>, <strength|casualties>, <author>
+An author is each name of the words before a colon at the head of a sentence, each name in brackets where all the
+brackets hold is names, and a name that "gives", "says" or "has" a figure. "British official history, in Wikipedia"
+gives two: "British official history" and "Wikipedia". A name is the words as they stand, so "British" alone is
+none, and a head that is one of the story's places ("Menin Road: 20,255") is none either. A note names an author by
+its first word, and initials such as "AWM" only written out, "Australian War Memorial". One line for each fault:
+
+    <battle.yaml>: <side>, <strength|casualties>, <author> (the card names the author)
+    <battle.yaml>: <side>, <strength|casualties>, no * (its plan gives <authors>)
+    <battle.yaml>: <side>, <strength|casualties>, no figure (its plan gives one, from <authors>)
+    <text>: <battle id>, <author> (no note of the page names the author)
 
 The forces of a side are compared in the same way, inside the matching side of the card, and their line names the side,
-then the force.
+then the force. A battle no page shows yet, or whose page has no text yet, is a note and no fault.
 
-`card_guard()` returns {notes, lost, ok}: the lines the script prints and the closing line where nothing is lost;
-it raises Unreadable where the script stops with status 2. The command ends with 1 where a card lost an author."""
+`card_guard()` returns {notes, faults, ok}: the lines the script prints and the closing line where there is no fault;
+it raises Unreadable where the script stops with status 2. The command ends with 1 where a card has a fault."""
 
 import os
 import sys
@@ -27,21 +37,31 @@ from ..yamlread import YamlError, load, read as read_text
 from .common import story_dir
 
 USAGE = "usage: python -m story.validators.card_guard <story> [section number ...], from the repo root"
-# words that open a figure and are no author
+# words that open a name and make it no author
 PLAIN = set((
     "a an the about around roughly some more most many much few fewer less over under not no none unknown uncertain "
     "at up nearly almost perhaps probably possibly between both each all only also and or but with without in on of "
     "by from for to its his her their this that these those it they he she one two three four five six seven eight "
     "nine ten heavy light total killed wounded captured dead lost losses foot horse infantry cavalry ships modern "
     "ancient later other another as if when while where though although against after before during including plus "
-    "then there see").split(" "))
+    "then there see fleet engaged disputed men army troops guns tanks divisions january february march april may "
+    "june july august september october november december first second third fourth fifth sixth seventh eighth ninth "
+    "tenth eleventh twelfth differ differs accounts sources prisoners missing casualties strength aircraft planes "
+    "sailors soldiers").split(" "))
+# the last words of a unit, which is no author: "the German Sixth Army: 20 divisions"
+UNITS = set("army armies corps division divisions brigade brigades regiment regiments battalion battalions fleet "
+            "fleets squadron squadrons column columns garrison garrisons".split(" "))
 _WORD = r"\p{Lu}[\p{L}'’-]*"
 JS_S = r"\s"
-NAME = regex.compile(rf"{_WORD}(?:{JS_S}+{_WORD})*")
-HEAD = regex.compile(rf"^{_WORD}(?:{JS_S}+{_WORD})*")
-SENTENCES = regex.compile(rf"(?<=[.;!?]){JS_S}+|{JS_S}+[(–—]{JS_S}*|\(")
-CLAUSES = regex.compile(rf",{JS_S}+")
 SPACES = regex.compile(rf"{JS_S}+")
+BRACKETS = regex.compile(r"\(([^()]*)\)")
+SENTENCES = regex.compile(rf"(?<=[.;]){JS_S}+|{JS_S}+[–—]{JS_S}+")
+CLAUSES = regex.compile(rf"[,;]{JS_S}+")
+# the parts of a list of authors: "Aristobulus, in Plutarch", "Kemp and Kilman, from the rosters"
+PARTS = regex.compile(rf"{JS_S}*(?:[,;]|{JS_S}and{JS_S}){JS_S}*")
+LEAD = regex.compile(rf"^(?:(?:in|after|from|by|citing|quoting|and|the|The){JS_S}+)+")
+SAYS = regex.compile(rf"^({_WORD}(?:{JS_S}+{_WORD})*){JS_S}+(?:gives|says|has|puts|counts|reports|reckons|estimates"
+                     r"|writes|records)\b")
 
 
 class Unreadable(Exception):
@@ -69,25 +89,89 @@ def same(a, b):
     return a == b and isinstance(a, bool) == isinstance(b, bool)
 
 
-def authors(figure):
-    """The authors a figure names: before a colon, and at the head of a sentence or a clause."""
+def name_of(part):
+    """The author a part of a list names, or None: the words as they stand, an opening "in" or "the" taken off. A
+    name opens with a capital, its first word is no common word, its last no unit's, and it holds no digit and five
+    words at most."""
+    part = LEAD.sub("", part.strip(" .:)(")).strip()
+    words = SPACES.split(part)
+    if not part or ":" in part or not regex.match(r"\p{Lu}", part) or regex.search(r"\d", part) or len(words) > 5:
+        return None
+    if regex.sub(r"[’']s$", "", words[0]).lower() in PLAIN or (len(words) > 1 and words[-1].lower() in UNITS):
+        return None
+    return part
+
+
+def places_of(story):
+    """The names of the places and states of a story, in lower case and without "the": of .plan/names.yaml and the
+    labels of shared/markers.yaml. A head such as "Saint-Loup: 114 killed" names a place, and no author."""
+    found = set()
+
+    def add(name):
+        if isinstance(name, str) and name.strip():
+            found.add(regex.sub(r"^the\s+", "", name.strip().lower()))
+    try:
+        listed = read(os.path.join(story, ".plan", "names.yaml"))
+    except (YamlError, OSError):
+        listed = None
+    for key in ("places", "states"):
+        for entry in get(listed, key) or []:
+            add(get(entry, "name"))
+            for more in (get(entry, "also") or []) + (get(entry, "other_forms") or []):
+                add(more)
+    try:
+        markers = read(os.path.join(story, "shared", "markers.yaml"))
+    except (YamlError, OSError):
+        markers = None
+    for marker in markers.values() if isinstance(markers, dict) else []:
+        label = get(marker, "label")
+        for one in label.values() if isinstance(label, dict) else [label]:
+            add(one)
+    return found
+
+
+def authors(figure, places=frozenset()):
+    """The authors a figure names: before a colon at the head of a sentence, in brackets, and as the one who gives
+    it. A head that is one of the story's places, or opens with one ("Menin Road"), is none."""
+    text = figure_text(figure)
     found = {}
-    for sentence in SENTENCES.split(figure_text(figure)):
+    def place(name):
+        name = name.lower()
+        return name in places or any(name.startswith(p + " ") for p in places)
+
+    for inside in BRACKETS.findall(text):
+        if ":" in inside:   # "(AWM: twenty)"
+            found.update((n, True) for n in map(name_of, PARTS.split(inside[:inside.find(":")])) if n and not place(n))
+            continue
+        parts = [p for p in PARTS.split(inside) if p.strip()]
+        named = [name_of(p) for p in parts]
+        if parts and all(named):
+            found.update((n, True) for n in named)
+    for sentence in SENTENCES.split(BRACKETS.sub(" ", text)):
         colon = sentence.find(":")
         if colon > 0:
-            head = sentence[:colon].strip()
-            names = [n for n in NAME.findall(head) if n.lower() not in PLAIN]
-            # "Modern estimates:" has one capital, the sentence's own: the words as they stand are the author
-            if len(names) == 1 and head.startswith(names[0]) and " " in head and "," not in head and names[0] != head:
-                found[head] = True
-            else:
-                for n in names:
-                    found[n] = True
+            heads = [name_of(p) for p in PARTS.split(sentence[:colon])]
+            found.update((n, True) for n in heads if n and not place(n))
         for clause in CLAUSES.split(sentence[colon + 1:] if colon > 0 else sentence):
-            m = HEAD.match(clause.strip())
-            if m and SPACES.split(m.group(0))[0].lower() not in PLAIN:
-                found[m.group(0)] = True
+            m = SAYS.match(clause.strip())
+            if m and name_of(m.group(1)):
+                found[name_of(m.group(1))] = True
     return list(found)
+
+
+def key_word(author):
+    """The word of an author a note must have: its first, without "'s"."""
+    return regex.sub(r"[’']s$", "", SPACES.split(author)[0])
+
+
+def noted(notes, author):
+    """True where notes name an author: its first word, or for initials such as "AWM" the words written out,
+    "Australian War Memorial", as the notes have to write them. The initials alone are no name."""
+    if not regex.fullmatch(r"\p{Lu}{2,6}", author):
+        return names(notes, key_word(author))
+    small = r"(?:(?:of|the|for|de|du|des|der|für|and|und)\s+)?"
+    spelled = (r"\s+" + small).join(rf"{letter}[\p{{L}}'’-]*" for letter in author)
+    return bool(regex.search(rf"(?<!\p{{L}}){spelled}(?!\p{{L}})", notes))
 
 
 def names(figure, author):
@@ -150,10 +234,57 @@ def _compared(card_sides, sides, within=""):
         yield from _compared([f for _, f in forces(match)], [f for _, f in forces(side)], f"{name}, ")
 
 
+def against_plan(card_sides, sides, places=frozenset()):
+    """The faults of a card's figures against the sides of its plan, each "<side>, <strength|casualties>, <what is
+    wrong>", and every author the plan gives, in order, for the notes of the page that shows the card."""
+    faults, wanted = [], []
+    for what, label, side, match in _compared(card_sides, sides):
+        for field in ("strength", "casualties"):
+            given = authors(get(side, field), places)
+            wanted += [a for a in given if a not in wanted]
+            if not given:
+                continue
+            if match is None:
+                faults += [f"{label}, {field}, {a} (the card has no such {what})" for a in given]
+                continue
+            figure = figure_text(get(match, field))
+            if not figure.strip():
+                faults.append(f"{label}, {field}, no figure (its plan gives one, from {', '.join(given)})")
+                continue
+            faults += [f"{label}, {field}, {a} (the card names the author)" for a in given if names(figure, a)]
+            if "*" not in figure:
+                faults.append(f"{label}, {field}, no * (its plan gives {', '.join(given)})")
+    return faults, wanted
+
+
+def shown_by(story):
+    """{battle id: [page folder]} of the pages of a story that show a card, in group folders too."""
+    shown = {}
+    for folder, _, files in sorted(os.walk(os.path.join(story, "pages"))):
+        if "page.yaml" in files:
+            try:
+                battle = get(read(os.path.join(folder, "page.yaml")), "battle")
+            except YamlError:
+                continue    # the check of the pages reports it
+            if isinstance(battle, str):
+                shown.setdefault(battle, []).append(folder)
+    return shown
+
+
+def notes_of(text):
+    """The notes of a page's text: what follows its heading "### Notes"."""
+    m = regex.search(r"^###\s+Notes\s*$", text, regex.MULTILINE)
+    return text[m.end():] if m else ""
+
+
+def _plural(count, one, many=None):
+    return f"{count} {one if count == 1 else (many or one + 's')}"
+
+
 def card_guard(story_name, only=()):
-    """What the guard finds for a story: {notes, lost, ok}. notes are the battles the plan gives no card sides,
-    lost the authors cards lost, and ok the closing line, None where a card lost one. A story with no YAML plan has
-    neither notes nor losses, and ok says so."""
+    """What the guard finds for a story: {notes, faults, ok}. notes are the battles the plan gives no card sides and
+    the cards no written page shows yet, faults the lines of each fault, and ok the closing line, None where there is
+    a fault. A story with no YAML plan has neither, and ok says so."""
     story = story_dir(story_name)
     if not story:
         raise Unreadable(f"no story folder is named {story_name}")
@@ -162,12 +293,18 @@ def card_guard(story_name, only=()):
     sections = sorted(n for n in os.listdir(plan) if regex.match(r"^[0-9]{3}-", n)
                       and os.path.exists(os.path.join(plan, n, "battles.yaml"))) if os.path.exists(plan) else []
     if not sections:
-        return {"notes": [], "lost": [], "ok": f"{story} has no YAML plan: no section folder of {plan} holds a "
-                                              "battles.yaml. Nothing to check."}
+        return {"notes": [], "faults": [], "ok": f"{story} has no YAML plan: no section folder of {plan} holds a "
+                                                "battles.yaml. Nothing to check."}
     checked = [n for n in sections if not only or n[:3] in only]
     if not checked:
         raise Unreadable(f"{plan} holds no section folder with a battles.yaml numbered {', '.join(only)}")
-    lost, notes, cards, unbuilt = [], [], 0, 0
+    try:
+        language = get(read(os.path.join(story, "story.yaml")), "default_language") or "en"
+    except (YamlError, OSError):
+        language = "en"
+    shown = shown_by(story)
+    places = places_of(story)
+    faults, notes, cards, unbuilt = [], [], 0, 0
     for name in checked:
         folder = os.path.join(plan, name)
         listed = os.path.join(folder, "battles.yaml")
@@ -196,18 +333,26 @@ def card_guard(story_name, only=()):
             cards += 1
             card_sides = get(read(file), "sides")
             card_sides = card_sides if isinstance(card_sides, list) else []
-            for what, label, side, match in _compared(card_sides, sides):
-                for field in ("strength", "casualties"):
-                    for author in authors(get(side, field)):
-                        if match is None:
-                            lost.append(f"{file}: {label}, {field}, {author} (the card has no such {what})")
-                        elif not names(get(match, field), author):
-                            lost.append(f"{file}: {label}, {field}, {author}")
-    ok = None if lost else (
-        f"ok: {cards} card{'' if cards == 1 else 's'} of {len(checked)} section{'' if len(checked) == 1 else 's'} "
-        f"name every author of their plan"
-        + (f", {unbuilt} battle{' has' if unbuilt == 1 else 's have'} no card yet" if unbuilt else ""))
-    return {"notes": notes, "lost": lost, "ok": ok}
+            found, wanted = against_plan(card_sides, sides, places)
+            faults += [f"{file}: {line}" for line in found]
+            if not wanted:
+                continue
+            if ident not in shown:
+                notes.append(f"{file}: no page shows {ident} yet, so no note is checked for its authors")
+                continue
+            for page in shown[ident]:
+                text_file = os.path.join(page, "text", f"{language}.md")
+                if not os.path.exists(text_file):
+                    notes.append(f"{os.path.join(page, 'page.yaml')}: shows {ident} and has no text yet, so no note "
+                                 "is checked for its authors")
+                    continue
+                told = notes_of(read_text(text_file))
+                faults += [f"{text_file}: {ident}, {a} (no note of the page names the author)"
+                           for a in wanted if not noted(told, a)]
+    ok = None if faults else (
+        f"ok: {_plural(cards, 'card')} of {_plural(len(checked), 'section')} leave the authors of their plan to the "
+        "notes of their page" + (f", {_plural(unbuilt, 'battle has', 'battles have')} no card yet" if unbuilt else ""))
+    return {"notes": notes, "faults": faults, "ok": ok}
 
 
 def main(argv):
@@ -225,8 +370,8 @@ def main(argv):
         return 1
     if result["notes"]:
         print("\n".join(result["notes"]))
-    if result["lost"]:
-        print("\n".join(result["lost"]))
+    if result["faults"]:
+        print("\n".join(result["faults"]))
         return 1
     print(result["ok"])
     return 0

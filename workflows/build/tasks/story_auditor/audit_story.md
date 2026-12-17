@@ -21,9 +21,9 @@ Leave the section plans unread. Where `rules.md` and `agents/text.md` disagree, 
   the files that tell it and read the passages yourself: the digest's line is another agent's reading. The
   `sources` of a `page.yaml` are the works its text rests on.
 - **Doubt.** What the sources leave open is open in the story, in the words "Who says it" in `agents/text.md`
-  gives: a wording true for every account, or "by one account", and no historian in the body. A text, a card or a
-  map that settles a `disputed` or `open` claim is a fault, and so is a border or a battle line drawn sharper than
-  its basis.
+  gives: a wording true for every account, or "by one account". No one who reports a thing is named outside a
+  page's notes, on a card neither ("Notes" in `agents/text.md`). A text, a card or a map that settles a `disputed`
+  or `open` claim is a fault, and so is a border or a battle line drawn sharper than its basis.
 - **Maps.** Each map shows what its text tells: who holds the land, who moves where, where the battle is. Each
   place a text names is on its page's map. A state keeps its colour through the story, and land a state holds on
   the pages either side is not left blank between them.

@@ -23,7 +23,8 @@ Where two of these pull apart, the earlier one wins.
 5. **Concrete.** A number, a date or a consequence stands where "many", "soon" or "significant" would. A sentence
    that could sit in any story about any war goes.
 6. **In the book's own words.** Wikipedia is CC BY-SA, and the book takes facts from it and no sentences. A quote
-   from a chronicle or a letter is short and names its author.
+   from a chronicle or a letter is short, and its giver stands in a note unless that person acts in the event:
+   "Notes" below.
 7. **Short.** A body has three limits. It is never under 150 words and never over 350: both are hard, and a
    check fails on either. 300 is the soft limit: aim to stay under it, and a body between 300 and 350 passes
    where its writer says in its report why it runs long. The limits are the body's: the notes of "Notes" below
@@ -58,9 +59,10 @@ to be from God."
 - **No witness in the body.** Not "she told her judges", "Poulengy remembered it at the retrial", "he later
   said" or "by her own account".
 - **No historian in the body.** Not "Lang puts it at twelve miles", "by Lowell's count", "Ramsay has it in
-  September", "historians think" or a name in brackets after a claim. The body tells the account it follows, or
-  a wording true for every account: "on 23 February or 6 March", "twelve or thirteen miles", "by one account".
-  The sources list names the books.
+  September", "historians think", "the chronicler writes" or a name in brackets after a claim. The body tells the
+  account it follows, or a wording true for every account: "on 23 February or 6 March", "twelve or thirteen miles",
+  "by one account". Where the reader should know who gives it, an asterisk marks the sentence and the page's note
+  names the giver: "Notes" below.
 - **No more than the witness knew.** What only one person could know is told as theirs: "a voice she takes to
   be from God", and not that God speaks to her.
 - **A person of the time who acts is part of the story.** A letter written, a sermon preached or a chronicle
@@ -91,9 +93,21 @@ A person or a place takes the form `content/<story>/.plan/names.yaml` gives it f
 
 ## Notes
 
-A page has a note if and only if its text would confuse a reader without it: a quote whose moment the body
-cannot give, or a word of the time the sentence has no room to explain. A note has 25 words at most, and a page
-has two notes at most. Most pages have none. `story/validators/rules_lint.py` reports a longer note and a third one.
+**Nobody who reports a thing is named outside a page's notes.** This holds for a modern historian, a chronicler
+or an ancient writer as the giver of a fact (Arrian, Doukas, Monstrelet), an official history, a museum, a website
+and Wikipedia. It holds for a body, a battle card (strength, casualties, result, date), a marker's label or note,
+a tally, a route's or a zone's name, an image's caption and a glossary entry. An asterisk marks the figure or the
+sentence, and the page's note names who gives it. The doubt stays where the reader sees it: "about", "or", "by one
+account", "it is disputed". A doubt is never dropped with the name.
+
+What stays outside the notes: a person of the time who acts in the event (Doukas as envoy, Alençon as commander),
+a work of the time as a thing of the story ("his chronicle breaks off in 1348"), and in a caption the maker or the
+book a picture comes from. Image credits, the `sources` of a page and the plans under `.plan/` keep their names:
+a plan writes "Badsey: about 20,000", since the plan is where the proof is kept.
+
+A page has a note where its text would confuse a reader without it, a quote whose moment the body cannot give or a
+word of the time the sentence has no room to explain, and where it names who gives a sentence marked with an
+asterisk. A note has 25 words at most, and a page has two notes at most. Most pages have none.
 
 The body marks the sentence with an escaped marker, `\*` and then `\*\*`: without the backslash Markdown reads
 the marker as italics. After the body comes the heading `### Notes`, with one paragraph per note that starts
@@ -107,9 +121,49 @@ Her mother teaches her to sew and spin so well that she "feared no woman in Roue
 \* Her own words to her judges at Rouen in 1431.
 ```
 
-A note is not the place for who says a thing, for a second account or for the figures of each author. A
-disputed claim gets no note: the body tells a wording true for every account, or says in a clause that it is
-disputed. A sentence that only promises a note, "it is told two ways", goes. An `open` claim stays in the body.
+A quote keeps its words, and its giver goes into the note unless that person acts in the event. The note names an
+author as the sources list does: by the last name, or the first and last where two share one. A name is written
+out, never as initials: "National Army Museum", not "NAM".
+
+- **A note names somebody.** "Modern historians." tells the reader nothing: the body says "by modern estimates", and
+  the sentence gets no asterisk.
+- **Where one writer gives most of a page**, one note at the first such sentence says so: "Arrian, here and below,
+  where no other is named."
+- **The body may say what kind of witness speaks**, where it matters: "by a crusader's count", "by the account of his
+  enemy's court". Only the name goes into the note.
+
+### The note of a battle card
+
+A battle card names no author. Its figure ends with a plain `*`, and the authors go into one note in the text of
+the page that shows the card (`battle: <battle id>` in its `page.yaml`). The section writer writes that note, from
+the card's plan, which keeps each figure's author.
+
+```yaml
+strength: "Over 2,000 guns; 342 Mark V tanks and 72 Whippets, or almost 600 tanks*"
+casualties: "About 20,000 British for the battle*"
+```
+
+```
+### Notes
+
+\* Figures: Badsey; Wikipedia for the 600 tanks and the second count of the German divisions.
+```
+
+- **One note for the whole card**, however many figures carry the asterisk. It opens with "Figures:", and comes on
+  top of the page's two other notes. It has 60 words at most, and most cards need under 25.
+- **Each giver is tied to its figure** where there are two or more: "Bean for the 130,000". Never "in order: Bean;
+  Falls; Bean", which no reader can match to the card.
+- **Two accounts of one figure** stand side by side with "or": "About 239,000, or 303,450 from 21 March to 4
+  April*". What a figure counts stays on the card.
+- **A figure the plan gives no author** gets no asterisk.
+- **The card's note takes the first marker**, `\*`, and the body's notes take the next ones, `\*\*` and
+  `\*\*\*`.
+
+A marker's label or note on the map has no room for a note: it drops the name and keeps "about".
+
+`story/validators/rules_lint.py` reports a note over its limit, a note too many, a card's note "in order" and a card
+figure that names its author. `story/validators/card_guard.py` reports a card that names an author of its plan, a
+figure of an author without its `*`, and an author missing from the notes of the page that shows the card.
 
 ## Places in the text
 

@@ -22,6 +22,9 @@ a label, which is told apart by where it sits on the map:
   none of the words of its `needs`;
 - a work of `works` of names.yaml that a text does not write in italics.
 
+The notes of a text, after its heading "### Notes", are not read: they name who gives a fact, and the giver needs
+no row (agents/text.md, Notes).
+
 It reads YAML with story/yamlread.py. story/validators/close_wording.py shares its patterns and readers."""
 
 import json
@@ -59,6 +62,8 @@ NUMERAL = re.compile(r"[IVXLC]+")
 STEM = re.compile(r"(?:ians?|ia|ans?|ites?|es|s|a|e|y|us)\Z")
 HEADING = re.compile(r"(?:#+\s*|\*\*)([^*]*)")
 SOURCES = re.compile(r"(sources|references|further reading)\b", re.I | re.A)
+# the notes of a page name who gives a fact, who needs no row of names.md: agents/text.md, Notes
+NOTES = re.compile(r"notes\s*\Z", re.I | re.A)
 SKIPPED = re.compile(r"\s*(@|>)")
 LINK = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
 LIST_MARK = re.compile(r"^\s*(?:[-+]|[0-9]+\.)\s+", re.M)
@@ -126,13 +131,14 @@ def number(s):
 
 
 def kept_lines(md):
-    """The lines of a text that are read, each with its number in the file: no heading, sources list, @ line or
-    block quote."""
+    """The lines of a text that are read, each with its number in the file: no heading, sources list, notes, @ line
+    or block quote."""
     kept, sources = [], False
     for at, line in enumerate(md.split("\n"), 1):
         heading = HEADING.match(line)
         if heading:
-            sources = bool(SOURCES.match(strip(heading[1])))
+            title = strip(heading[1])
+            sources = bool(SOURCES.match(title) or (line.startswith("#") and NOTES.match(title)))
             if line.startswith("#") or sources:
                 continue
         if sources or SKIPPED.match(line):

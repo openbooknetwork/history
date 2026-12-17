@@ -27,6 +27,8 @@ A person, a place or a state gets no entry: those are names, and the map and the
 - **Its facts are sourced** as `agents/evidence.md` asks of a page: each date, figure and name stands in a source
   the entry lists, and where the story has claims, in a claim of `.plan/research/`.
 - **It links nothing**, a link to a marker, `[word](@id)`, among it.
+- **It names no one who reports a thing.** An entry has no notes, so its text tells the thing, with "about" or "by
+  one account" where the sources differ, and its `sources` name the works: "Notes" in `agents/text.md`.
 
 ## Binding a word
 

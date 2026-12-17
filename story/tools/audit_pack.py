@@ -12,7 +12,7 @@ turns, and run here they cost one. It runs, in this order:
     plan-check     the section's plan against its schemas, and land a page would leave bare on any screen
     rules-lint     the rules of agents/pages.md and agents/text.md a script can test
     names-check    names in the texts and in the words on the map
-    card-guard     a card's figures against its plan's authors
+    card-guard     a card's figures against its plan's authors: none on the card, a * there, each in the page's notes
     points         which zone holds each marked place, and how near its edge
     route-surface  each route on its own surface, land or sea
     units          with --battle: blocks that stand on each other, a marker on a block, a block too small on a phone

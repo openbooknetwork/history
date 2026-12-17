@@ -1,8 +1,10 @@
 """Runs story/validators/card_guard.py, the port of the retired scripts/card-guard.mjs, on wrong arguments and on
-made-up stories in a temporary folder for the branches the real stories do not reach, and asserts the same stdout,
-stderr and exit code as the script gave, kept under expected/test_card_guard/ (see recorded.py). On a sample of the
-real stories it asserts only that the port runs to an end. Where node threw, its stack trace is not ported: the port
-prints the line of it that names the error."""
+made-up stories in a temporary folder for the branches the real stories do not reach, and asserts the stdout, stderr
+and exit code kept under expected/test_card_guard/ (see recorded.py). The script gave them, until the rule of
+17 December 2026 turned the guard over: since then a card names no author of its plan, marks the figure with `*`, and
+the page that shows it names the author in its notes. The made-up cases were recorded again from the port then, each
+line read by hand. On a sample of the real stories it asserts only that the port runs to an end. Where node threw,
+its stack trace is not ported: the port prints the line of it that names the error."""
 
 import os
 import subprocess
@@ -77,6 +79,12 @@ FIGURES = [
     ["Livy: 5,000", "Polybius 6,000"],
     "Strabo:",
     ":Pliny 2,000",
+    # authors of the new rule's plans, and what is none
+    "British official history, in Wikipedia: about 20,000",
+    "about 20,000 (Badsey)",
+    "About 239,000 (21 March to 4 April)",
+    "the Sixth and Fourth Armies: eight divisions",
+    "Saint-Loup: 114 killed",
 ]
 
 
@@ -86,11 +94,13 @@ def made_up_story(root):
     plan = story / ".plan"
     (story).mkdir(parents=True)
     (story / "story.yaml").write_text("title: Made up\n")
+    (plan).mkdir()
+    (plan / "names.yaml").write_text("places:\n  - name: Saint-Loup\n")
     (root / "content" / "shared").mkdir()
     figures = [{"name": f"side-{i}", "family": f"f{i}", "strength": f, "casualties": f} for i, f in enumerate(FIGURES)]
     battles = [
         {"id": "figures", "sides": figures},
-        # the card keeps Diodorus in another case and Arrian across a line break
+        # the card still names Diodorus, in another case, and Arrian: a page shows it and has no text yet
         {"id": "kept", "sides": [{"name": "A", "family": "a", "strength": "Diodorus: 30,000; Arrian gives 40,000"}]},
         # matched by name, then by place, then not at all
         {"id": "by-name", "sides": [{"name": "Macedon", "family": "x", "strength": "Arrian: 1"},
@@ -101,10 +111,13 @@ def made_up_story(root):
         {"id": "no-sides"},
         {"id": "unbuilt", "sides": [{"name": "A", "strength": "Arrian: 1"}]},
         {"id": "in-shared", "sides": [{"name": "A", "family": "a", "strength": "Arrian: 1"}]},
+        # in the new form, shown by a page in a group folder whose notes name one author of three
+        {"id": "starred", "sides": [{"name": "A", "family": "a", "strength": "Badsey: about 20,000; Wikipedia: 25,000",
+                                     "casualties": "about 5,000 (Laffin)"}]},
         {"id": "", "sides": []},
         "a line that is no battle",
     ]
-    (plan / "010-first").mkdir(parents=True)
+    (plan / "010-first").mkdir()
     (plan / "010-first" / "battles.yaml").write_text(yaml.safe_dump(battles, allow_unicode=True, sort_keys=False))
     (plan / "010-first" / "battles").mkdir()
     (plan / "010-first" / "battles" / "phased.yaml").write_text(yaml.safe_dump(
@@ -126,6 +139,7 @@ def made_up_story(root):
         "by-name": [{"name": "Persia", "color": "q", "strength": "Curtius: 2"},
                     {"name": "Macedon", "color": "q", "strength": "nobody"}],
         "phased": [{"name": "A", "color": "a", "strength": "Plutarch says 10"}, "a side that is a string"],
+        "starred": [{"name": "A", "color": "a", "strength": "About 20,000, or 25,000*", "casualties": "About 5,000*"}],
     }.items():
         (cards / ident).mkdir(parents=True)
         (cards / ident / "battle.yaml").write_text(yaml.safe_dump({"sides": sides}, allow_unicode=True))
@@ -134,6 +148,14 @@ def made_up_story(root):
     (shared / "battle.yaml").write_text("sides:\n  - name: A\n    color: a\n    strength: 'Arrian: 1'\n")
     (root / "content" / "shared" / "battles" / "group" / "kept" / "battle.yaml").parent.mkdir(parents=True)
     (root / "content" / "shared" / "battles" / "group" / "kept" / "battle.yaml").write_text("sides: []\n")
+
+    pages = story / "pages" / "010-first"
+    (pages / "020-group" / "010-starred" / "text").mkdir(parents=True)
+    (pages / "020-group" / "010-starred" / "page.yaml").write_text("battle: starred\n")
+    (pages / "020-group" / "010-starred" / "text" / "en.md").write_text(
+        "Body.\\*\n\n### Notes\n\n\\* Figures: Badsey.\n")
+    (pages / "030-kept").mkdir(parents=True)
+    (pages / "030-kept" / "page.yaml").write_text("battle: kept\n")
 
     bare = root / "content" / "no-plan"
     bare.mkdir()

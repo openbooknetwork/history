@@ -538,3 +538,20 @@ def test_a_name_of_one_letter_with_no_full_stop_is_shared(tmp_path):
     table = INITIALS_NAMES + "| U Thant | secretary-general | 010 | |\n| U Nu | prime minister | 010 | |\n"
     write(tmp_path, {"names.md": table})
     assert sorted(group_people(read_rows(str(tmp_path / "names.md"), set(), set()))) == ["Santa", "Thomas", "U"]
+
+
+def test_the_notes_of_a_text_are_not_read(tmp_path, monkeypatch):
+    """The notes name who gives a figure, and the giver needs no row: agents/text.md, Notes. A name of the body
+    that no row writes is still reported."""
+    from story.validators.names_check import names_check
+    write(tmp_path, {
+        "content/notes/story.yaml": "title: notes\n",
+        "content/notes/.plan/names.md": NAMES,
+        "content/notes/pages/010-a/010-b/page.yaml": "{}\n",
+        "content/notes/pages/010-a/010-b/text/en.md":
+            "Memnon came with Qwerty.\\*\n\n### Notes\n\n\\* Figures: Humphries; Reichsarchiv for the guns.\n",
+    })
+    monkeypatch.chdir(tmp_path)
+    said = "\n".join(map(str, names_check("notes")))
+    assert "Qwerty" in said
+    assert not any(word in said for word in ("Humphries", "Reichsarchiv", "Figures"))

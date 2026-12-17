@@ -299,3 +299,70 @@ def test_usage(tmp_path, args):
     """Without a story the port prints its usage and ends with status 2."""
     out, err, code = port(args, tmp_path)
     assert (out, code) == (b"", 2) and err.startswith(b"usage: python -m story.validators.rules_lint ")
+
+
+def lint_page(tmp_path, monkeypatch, notes, battle=True, figure="About 20,000*"):
+    """The faults of one made-up page with these notes, showing a card with this figure where battle is true: those
+    of its notes and of its card alone."""
+    from story.validators.rules_lint import lint
+    story = tmp_path / "content" / "s"
+    page = story / "pages" / "010-a" / "010-a"
+    (page / "text").mkdir(parents=True)
+    (story / "story.yaml").write_text("title: S\n")
+    (page / "page.yaml").write_text("title: A\ndate: 1918\nwhen: 1918-08-08\n" + ("battle: x-1918\n" if battle else ""))
+    card = story / "shared" / "battles" / "x-1918"
+    card.mkdir(parents=True)
+    (card / "battle.yaml").write_text(f"date: 1918\nsides:\n  - name: A\n    casualties: \"{figure}\"\n")
+    (page / "text" / "en.md").write_text("The army attacks at dawn.\\*\n\n### Notes\n\n" + "\n\n".join(notes) + "\n")
+    monkeypatch.chdir(tmp_path)
+    faults, _ = lint("s")
+    return [f for f in faults if f["field"] == "notes" or f["file"].endswith("battle.yaml")]
+
+
+WORDS_40 = " ".join(["word"] * 38)
+
+
+@pytest.mark.parametrize("notes, battle, wanted", [
+    (["\\* One.", "\\*\\* Two.", "\\*\\*\\* Figures: Badsey."], True, []),
+    (["\\* One.", "\\*\\* Two.", "\\*\\*\\* Three."], True, ["two notes at most"]),
+    (["\\* One.", "\\*\\* Two.", "\\*\\*\\* Figures: Badsey."], False, ["two notes at most"]),
+    (["\\* One.", "\\*\\* Figures: Badsey.", "\\*\\*\\* Figures: Bean."], True, ["two notes at most"]),
+    ([f"\\* Figures: Badsey {WORDS_40}."], True, []),
+    ([f"\\* Figures: Badsey {WORDS_40} {WORDS_40}."], True, ["a note of 60 words at most"]),
+    ([f"\\* Her own words {WORDS_40}."], True, ["a note of 25 words at most"]),
+    ([f"\\* Figures: Badsey {WORDS_40}."], False, ["a note of 25 words at most"]),
+    (["\\* Figures, in order: Bean; Falls; Bean."], True, ["each giver tied to its figure"]),
+], ids=["a card's note on top", "three of the body", "no card", "two card notes", "a card's note of 40 words",
+        "a card's note of 78 words", "a body's note of 40 words", "Figures without a card", "in order"])
+def test_a_page_with_a_card_has_one_more_note_of_60_words(tmp_path, monkeypatch, notes, battle, wanted):
+    found = lint_page(tmp_path, monkeypatch, notes, battle)
+    assert [w for w in wanted if not any(w in f["new"] for f in found)] == []
+    assert len(found) == len(wanted)
+
+
+@pytest.mark.parametrize("figure, faulted", [
+    ("About 20,000*", False),
+    ("About 20,000 British for the battle*", False),
+    ("About 239,000 (21 March to 4 April)*", False),
+    ("The Sixth and Fourth Armies: eight divisions*", False),
+    ("Prisoners: 9,500 by 26 August, or 10,000 by 9 September*", False),
+    ("Badsey: about 20,000", True),
+    ("About 20,000 (Badsey)*", True),
+    ("British official history, in Wikipedia: about 20,000", True),
+])
+def test_a_card_figure_that_names_its_author_is_a_fault(tmp_path, monkeypatch, figure, faulted):
+    found = [f for f in lint_page(tmp_path, monkeypatch, ["\\* Figures: Badsey."], True, figure)
+             if f["file"].endswith("battle.yaml")]
+    assert bool(found) == faulted
+    assert all(f["field"] == "sides.0.casualties" and f["kind"] == "attribution" for f in found)
+
+
+@pytest.mark.parametrize("phases, owner", [(False, "section-coordinator"), (True, "battle-coordinator")])
+def test_a_card_that_names_its_author_is_the_fault_of_who_writes_the_card(tmp_path, monkeypatch, phases, owner):
+    if phases:
+        plan = tmp_path / "content" / "s" / ".plan" / "010-a" / "battles"
+        plan.mkdir(parents=True)
+        (plan / "x-1918.yaml").write_text("id: x-1918\n")
+    found = [f for f in lint_page(tmp_path, monkeypatch, ["\\* Figures: Badsey."], True, "Badsey: about 20,000")
+             if f["file"].endswith("battle.yaml")]
+    assert [f["owner"] for f in found] == [owner]

@@ -10,6 +10,7 @@ where there is none, and ends with status 1 where there are faults. `lint` gives
 It reads its YAML with story/yamlread.py and prints the fault list with PyYAML.
 """
 
+import glob
 import json
 import math
 import os
@@ -21,6 +22,8 @@ import yaml
 
 from ..cleantext import clean
 from ..yamlread import YamlError, load as load_yaml, read
+from ..cards import parties
+from .card_guard import authors, places_of
 from .common import number_text, story_dir
 from .view import crowded, merc, scale, OffMap
 
@@ -124,6 +127,8 @@ WORD = regex.compile(r"[\p{L}\p{N}]")
 HEADING_OR_IMAGE = re.compile(r"\s*(?:@image\b|#)")
 NOTES = re.compile(r"###\s+Notes\s*\Z")
 FOOTNOTE = re.compile(r"\[\^[^\]]+\]:")
+CARD_NOTE = re.compile(r"\s*(?:\\\*)+\s*Figures\b")
+IN_ORDER = re.compile(r"\bin (?:that |this )?order\b", re.I)
 SOURCES = re.compile(r"\s*(?:#+\s+)?Sources:?\s*\Z", re.I)
 LINK = re.compile(r"\]\([^)]*\)")
 
@@ -232,6 +237,12 @@ class Lint:
             return {}
         return {} if value is None else value
 
+    def card_owner(self, battle):
+        """Who writes a battle's card and mends it: the battle coordinator for a battle with its own plan, with
+        phases, and the section coordinator for a card alone (agents/overseer.md, the plan's files)."""
+        planned = glob.glob(os.path.join(glob.escape(str(self.dir)), ".plan", "*", "battles", f"{battle}.yaml"))
+        return "battle-coordinator" if planned else "section-coordinator"
+
     def fault(self, page, file=None, field=None, old=None, has_old=False, **f):
         """An entry of the fault list, numbered within its section's list."""
         key = text_of(page["list"])
@@ -272,10 +283,12 @@ class Lint:
                     if isinstance(e, (dict, list)):
                         self.entries[ident] = e
 
-        self.cards = {}
+        self.cards, self.card_files = {}, {}
         for f in every:
             if os.path.basename(f) == "battle.yaml":
                 self.cards[os.path.basename(os.path.dirname(f))] = self.read(f)
+                self.card_files[os.path.basename(os.path.dirname(f))] = f
+        self.places = places_of(folder)
 
         story = self.read(os.path.join(folder, "story.yaml"))
         lang = story.get("default_language") if isinstance(story, dict) else None
@@ -468,6 +481,17 @@ class Lint:
                            new=f"{battle}-{'<year>' if y is None else abs(y)}, with the battle's folder renamed to it",
                            source="agents/pages.md, Battle cards, and spec.md 2.3: a battle id has the form "
                                   "<name>-<year>", kind="battle", introduced="plan", owner="section-coordinator")
+            for key, party in parties(field(card, "sides")):
+                for part in ("strength", "casualties"):
+                    named = authors(party.get(part), self.places)
+                    if named:
+                        self.fault(page, file=self.card_files.get(battle), field=f"{key}.{part}",
+                                   old=text_of(party.get(part)), has_old=True,
+                                   new=f"the figure without {', '.join(named)}, a * at its end, and the author in a "
+                                       "note of this page's text that opens with \"Figures:\"",
+                                   source="agents/text.md, Notes: nobody who reports a thing is named outside a "
+                                          "page's notes, a battle card too", kind="attribution", introduced="plan",
+                                   owner=self.card_owner(battle))
             site_at = field(card, "lnglat")
             if is_point(site_at) and framed:
                 k, site = scale(box), merc(site_at)
@@ -544,19 +568,33 @@ class Lint:
             stripped = LINK.sub(" ", re.sub(rf"^(?:\\\*)+\s*", "", line))
             return sum(1 for w in re.split(r"\s+", stripped) if WORD.search(w))
 
-        if len(notes) > 2:
+        # a note that opens with "Figures" is the note of the page's battle card: one comes on top of the two
+        card = isinstance(page.get("battle"), str)
+        figures = [line for line in notes if card and CARD_NOTE.match(line)]
+        count = len(notes) - min(1, len(figures))
+        if count > 2 or len(figures) > 1:
             self.fault(page, file=file, field="notes", old=f"{len(notes)} notes", has_old=True,
-                       new="two notes at most, and each only where the text would confuse a reader without it: no "
-                           "note for who says a thing or for a second account",
-                       source="agents/text.md, Notes: a page has two notes at most", kind="wording",
-                       introduced="texts", owner="section-reviewer")
+                       new="two notes at most, and on a page with a battle card one more, and only one, that "
+                           "opens with \"Figures:\". Each note only where the text would confuse a reader without "
+                           "it, or to name who gives a sentence marked with *",
+                       source="agents/text.md, Notes: a page has two notes at most, and one more for its battle "
+                              "card", kind="wording", introduced="texts", owner="section-reviewer")
         for line in notes:
-            if note_words(line) > 25:
+            most = 60 if line in figures[:1] else 25
+            if note_words(line) > most:
                 self.fault(page, file=file, field="notes", old=line.strip(), has_old=True,
-                           new=f"a note of 25 words at most, where this one has {note_words(line)}, or no note where "
-                               "the text is clear without it",
-                           source="agents/text.md, Notes: a note has 25 words at most", kind="wording",
+                           new=f"a note of {most} words at most, where this one has {note_words(line)}, or no note "
+                               "where the text is clear without it",
+                           source="agents/text.md, Notes: " + ("a card's note has 60 words at most" if most == 60
+                                                                else "a note has 25 words at most"), kind="wording",
                            introduced="texts", owner="section-reviewer")
+        for line in figures[:1]:
+            if IN_ORDER.search(line):
+                self.fault(page, file=file, field="notes", old=line.strip(), has_old=True,
+                           new="each giver tied to its figure, \"Bean for the 130,000\", and no list \"in order\" "
+                               "that a reader cannot match to the card",
+                           source="agents/text.md, Notes: each giver of a card's note is tied to a figure",
+                           kind="attribution", introduced="texts", owner="section-writer")
 
 
 def truthy(v):

@@ -33,6 +33,9 @@ allies", and its family is that of its first force.
 
 A finished card with allies on sides of their own stays as it is until its story is corrected.
 
+A card names no author: its figure ends with `*`, and the page that shows the card names the authors in its notes,
+as "The note of a battle card" in `agents/text.md` says. Its plan keeps the authors.
+
 ## Battle plans
 
 Every battle in the stories is drawn as phase pages by the `battle-plan` emblem that harita ships, laid out by
@@ -102,8 +105,9 @@ These hold for a story whose pages each list their zones.
 - A marker's label has 30 characters at most and its note 60, and `story/validators/rules_lint.py` reports a longer one.
   The label is the name alone: "Saint-Jean-le-Blanc", and what kind of place it is goes into the note. The note
   tells one event in a few words, with its date: "Joan rides in by torchlight, evening of 29 April 1429". It
-  names no source, gives no second account and says nothing of how sure the place is: the text tells the rest,
-  and "Only the story" in `agents/text.md` holds for a note as for a text. A fact that matters and has no room
+  names no source and no one who reports a thing, and keeps "about" where it drops the name ("Notes" in
+  `agents/text.md`). It gives no second account and says nothing of how sure the place is: the text tells the
+  rest, and "Only the story" in `agents/text.md` holds for a note as for a text. A fact that matters and has no room
   in the note belongs in the page's text, and never makes the note longer.
 
 ## Shared zones

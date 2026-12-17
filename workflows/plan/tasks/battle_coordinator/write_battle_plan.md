@@ -50,7 +50,8 @@ say so in your report: the battle then keeps a card alone, which is the overseer
    `uv run python -m story.validators.plan_check <story> <number>` and fix each problem it prints.
 6. **Card.** Write the battle's card, `content/<story>/shared/battles/<battle id>/battle.yaml`, from the `card` of
    the plan you have just made: the sides with their families, the commanders, strengths and casualties, and the
-   outcome, with the same `forces` in the same order. The card's format is
+   outcome, with the same `forces` in the same order. Each figure drops its author and ends with `*`: "Badsey:
+   about 20,000" of the plan is "About 20,000*" on the card. The card's format is
    `node_modules/@openbooknetwork/harita/docs/battles.md`. An image the plan gives the card goes in its `images` list
    by its name, as a placeholder. The card stands before the page that shows it is built.
 7. **Check.** Check the task, and put right what it lists.
@@ -91,7 +92,9 @@ card:
   outcome: Macedonian victory
 ```
 
-A figure on the card names its author, and a figure no source gives is left out. The card's name and date are
+A figure of the plan's `card` names its author, as above, and a figure no source gives is left out. The card you
+write from it in step 6 drops the author and ends the figure with `*`, and the section writer names the author in
+the note of the page that shows the card: "The note of a battle card" in `agents/text.md`. The card's name and date are
 those of the plan. Its families carry the colours of the map design, and each side is coloured by one of its
 families.
 

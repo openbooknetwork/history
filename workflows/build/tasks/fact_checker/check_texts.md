@@ -39,11 +39,12 @@ Read these first:
    footnotes, a redirect or a disambiguation page. Another edition of a work counts as that work. A claim is
    `found` where a file says it, `differs` where the file says otherwise, `unsourced` where no file has it, and
    `thin` where the story turns on it and only `wikipedia` files have it.
-3. **Attribution.** The body names no witness and no historian: "Who says it" and "Notes" in `agents/text.md`. A
-   claim the files differ on is `disputed` where the body tells one account as the fact: its fix is a wording true
-   for each account ("three or four thousand", "on 23 February or 6 March") or a clause that it is disputed. A body
-   sentence that reports a report ("she told her judges", "by Lang's count") is a fault of wording, and its fix is
-   the event in the present. A quote is the author's own words, as the file has them.
+3. **Attribution.** The body names no witness and no historian, and only a note names who gives a thing: "Who
+   says it" and "Notes" in `agents/text.md`. A claim the files differ on is `disputed` where the body tells one
+   account as the fact: its fix is a wording true for each account ("three or four thousand", "on 23 February or
+   6 March") or a clause that it is disputed. A body sentence that reports a report ("she told her judges", "by
+   Lang's count") is a fault of wording, and its fix is the event in the present. A quote is the author's own
+   words, as the file has them. A note that names a giver names the one the file gives.
 4. **Meaning.** Read each sentence beside the passage it rests on. It is `overstated` where the text is surer
    than the source: "about" or "perhaps" dropped, one account told as the fact, a question the source leaves open
    told as settled, a cause the source only suggests.
@@ -56,9 +57,12 @@ Read these first:
    the order of its clauses, with the source's sentence beside it. This step judges the wording alone: a sentence
    in the book's own words can still be false.
 6. **Cards.** A battle with a card alone has no battle audit: you are its check. Check its card's `battle.yaml`
-   line by line against the files: its sides, their forces and commanders, each strength and casualty figure with its
-   author, its date and its site. Which forces stand on a side is the plan's: a card grouped in another way no longer
-   fits its plan, so a wrong grouping goes into your report. A battle with phases is the battle auditor's.
+   line by line against the files: its sides, their forces and commanders, each strength and casualty figure, its
+   date and its site. The card names no author, and its figure ends with `*` where the plan names one. The card, its
+   plan and the note of the page that shows it agree: the note names each author the plan gives, tied to its figure.
+   `uv run python -m story.validators.card_guard <story> <number>` lists where they do not. Which forces stand on
+   a side is the plan's: a card grouped in another way no longer fits its plan, so a wrong grouping goes into your
+   report. A battle with phases is the battle auditor's.
 7. **Page files.** Check each page's `date`, `when` and `tally` against its text and the claims, and that each of
    its `sources` is a work the page's files cite for what the text says. A listed work that no file holds or cites
    goes into your report as unread, and a work the files cite for the text that the page leaves out is a fault.

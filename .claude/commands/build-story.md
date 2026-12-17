@@ -55,7 +55,8 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   `uv run python -m story.tools.pack unpack all --story $story`, as "Packs" in agents/overseer.md says. Where it
   ends with status 1, run no launcher: ask the user in "Local", and abort with the lines it printed in "Away" and
   "Cloud". After the unpack, in every mode, run `./node_modules/.bin/harita sources $story` where
-  `content/$story/wikipedia.urls` exists: a pack carries no reference.
+  `content/$story/wikipedia.urls` exists: a pack carries the references sealed, and a machine without their key
+  passes over them.
 - **Every source, or no run.** `harita sources` ends with a line such as `31 fetched, 0 kept, 32 failed`. Where
   it names a source that failed, run no launcher: the claims would be written without it, and no later check
   sees that. In "Local", show the user the failed addresses and the file names the command prints for them, to

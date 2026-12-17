@@ -52,6 +52,19 @@ def run_unpack(tmp_path, target="out", **more):
     return code, said
 
 
+@pytest.fixture(autouse=True)
+def keys(tmp_path_factory, monkeypatch):
+    """No test reads the key of the machine it runs on: the key file is one of a folder of its own, outside the
+    test's repo, and is not there until a test makes it."""
+    folder = tmp_path_factory.mktemp("keys")
+    monkeypatch.delenv(tool.KEY_ENV, raising=False)
+    monkeypatch.setenv(tool.KEY_FILE_ENV, str(folder / "key"))
+    return folder
+
+
+KEY, OTHER_KEY = b"k" * 32, b"o" * 32
+
+
 @pytest.fixture
 def src(tmp_path):
     put(tmp_path, "src/keep/b.txt", "bee")
@@ -811,3 +824,129 @@ def test_the_image_originals_of_a_story_travel_its_own_and_the_shared_ones_it_na
     assert tool.main(["unpack", "images", "--story", STORY]) == 0
     assert (repo / "content/shared/images/church-ef4c5f/image.png").read_text() == "shared and named"
     assert (repo / f"content/{STORY}/shared/images/own-1a2b3c/image.yaml").read_text() == "file: image.jpg\n"
+
+
+def test_a_sealed_pack_holds_no_byte_of_its_files_and_unpacks_with_its_key_alone(src, tmp_path):
+    put(tmp_path, "src/keep/a.txt", "a text that may not be published " * 40)
+    assert run_pack(tmp_path, key=KEY)[0] == 0
+    folder = tmp_path / "packs"
+    m = manifest(folder)
+    assert m["sealed"] is True and sorted(m["files"]) == ["keep/a.txt", "keep/b.txt", "keep/deep/c.txt"]
+    names = sorted(p.name for p in folder.glob("pack-*"))
+    assert names == sorted(m["archives"]) and all(n.endswith(".sealed") for n in names)
+    for name in names:
+        data = (folder / name).read_bytes()
+        assert data.startswith(engine.SEAL) and b"PK" not in data[:len(engine.SEAL) + 16]
+        assert b"may not be published" not in data and b"keep/a.txt" not in data
+        assert not zipfile.is_zipfile(folder / name)
+    assert run_unpack(tmp_path, key=KEY)[0] == 0
+    assert tree(tmp_path / "out") == {k: v for k, v in tree(tmp_path / "src").items() if k.startswith("keep/")}
+    # another key opens nothing, and writes nothing; neither does a call without a key
+    with pytest.raises(engine.PackError, match="another key"):
+        run_unpack(tmp_path, target="wrong", key=OTHER_KEY)
+    with pytest.raises(engine.PackError, match="another key"):
+        run_unpack(tmp_path, target="wrong", key=OTHER_KEY, dry=True)
+    with pytest.raises(engine.PackError, match="sealed pack"):
+        run_unpack(tmp_path, target="wrong")
+    assert not (tmp_path / "wrong").exists() or tree(tmp_path / "wrong") == {}
+
+
+def test_a_sealed_pack_adds_what_changed_and_a_changed_archive_is_refused(src, tmp_path):
+    assert run_pack(tmp_path, key=KEY)[0] == 0
+    first = sorted(manifest(tmp_path / "packs")["archives"])
+    code, said = run_pack(tmp_path, key=KEY)
+    assert code == 0 and "nothing new" in said[-1]
+    put(tmp_path, "src/keep/new.txt", "new")
+    assert run_pack(tmp_path, key=KEY)[0] == 0
+    m = manifest(tmp_path / "packs")
+    assert set(first) < set(m["archives"]) and len(m["archives"]) == 2
+    assert run_unpack(tmp_path, key=KEY)[0] == 0
+    assert (tmp_path / "out/keep/new.txt").read_text() == "new"
+    # a plain pack never joins a sealed one, nor a sealed one a plain
+    with pytest.raises(engine.PackError, match="sealed pack"):
+        run_pack(tmp_path)
+    # a byte changed in an archive whose manifest was made to fit is caught by the encryption itself
+    name = first[0]
+    data = bytearray((tmp_path / "packs" / name).read_bytes())
+    data[-1] ^= 1
+    (tmp_path / "packs" / name).write_bytes(bytes(data))
+    m["archives"][name]["sha256"] = hashlib.sha256(bytes(data)).hexdigest()
+    (tmp_path / "packs/manifest.json").write_text(json.dumps(m))
+    with pytest.raises(engine.PackError, match="does not open"):
+        run_unpack(tmp_path, target="again", key=KEY)
+
+
+def test_a_plain_kind_refuses_a_sealed_manifest_and_a_sealed_kind_a_plain_one(src, tmp_path):
+    assert run_pack(tmp_path)[0] == 0
+    with pytest.raises(engine.PackError, match="plain pack"):
+        run_unpack(tmp_path, key=KEY)
+    with pytest.raises(engine.PackError, match="plain pack"):
+        run_pack(tmp_path, key=KEY)
+    m = manifest(tmp_path / "packs")
+    m["sealed"] = True
+    (tmp_path / "packs/manifest.json").write_text(json.dumps(m))
+    with pytest.raises(engine.PackError, match="an archive is named"):
+        run_unpack(tmp_path, key=KEY)
+
+
+def test_the_references_of_a_story_travel_sealed_where_the_machine_has_a_key(repo, keys, capsys, monkeypatch):
+    put(repo, f"content/{STORY}/.references/book.txt", "may not be published")
+    put(repo, f"content/{STORY}/.wikipedia/en/Alamo.md", "w")
+    # without a key: `all` carries the rest and says so, and the kind alone is refused
+    assert tool.main(["pack", "all", "--story", STORY]) == 0
+    assert "references: passed over, not packed" in capsys.readouterr().out
+    assert not (repo / "packs/references").exists() and (repo / "packs/wikipedia" / STORY).is_dir()
+    assert tool.main(["pack", "references", "--story", STORY]) == 1
+    assert "has no key" in capsys.readouterr().err
+    # `key` makes one, once, readable by its owner alone, and never prints it
+    assert tool.main(["key"]) == 0
+    text = (keys / "key").read_text().strip()
+    said = capsys.readouterr().out
+    assert len(text) >= tool.KEY_MIN and text not in said and str(keys / "key") in said
+    assert (keys / "key").stat().st_mode & 0o777 == 0o600
+    assert tool.main(["key"]) == 0 and (keys / "key").read_text().strip() == text
+    assert tool.main(["key", "more"]) == 2
+    # with it the references are packed, sealed
+    assert tool.main(["pack", "all", "--story", STORY]) == 0
+    folder = repo / "packs/references" / STORY
+    m = manifest(folder)
+    assert m["sealed"] is True and list(m["files"]) == [".references/book.txt"]
+    for name in m["archives"]:
+        assert b"may not be published" not in (folder / name).read_bytes()
+    assert tool.main(["status", "references", "--story", STORY]) == 0
+    capsys.readouterr()
+    import shutil
+    shutil.rmtree(repo / "content" / STORY / ".references")
+    for mark in (repo / ".cache").glob("pack-*.seen"):
+        mark.unlink()
+    # a machine with another key writes nothing of any kind; one with no key takes the rest
+    (keys / "key").write_text("another key of this length or more, 1234567890\n")
+    shutil.rmtree(repo / "content" / STORY / ".wikipedia")
+    assert tool.main(["unpack", "all", "--story", STORY]) == 1
+    assert "another key" in capsys.readouterr().err
+    assert not (repo / f"content/{STORY}/.wikipedia").exists()
+    (keys / "key").unlink()
+    assert tool.main(["unpack", "all", "--story", STORY]) == 0
+    assert "references: passed over, not unpacked" in capsys.readouterr().out
+    assert (repo / f"content/{STORY}/.wikipedia/en/Alamo.md").exists()
+    assert not (repo / f"content/{STORY}/.references").exists()
+    # the key of the environment opens it
+    monkeypatch.setenv(tool.KEY_ENV, text)
+    assert tool.main(["unpack", "all", "--story", STORY]) == 0
+    assert (repo / f"content/{STORY}/.references/book.txt").read_text() == "may not be published"
+
+
+def test_a_key_that_is_short_or_inside_the_repo_is_refused(repo, capsys, monkeypatch):
+    put(repo, f"content/{STORY}/.references/book.txt", "b")
+    monkeypatch.setenv(tool.KEY_ENV, "short")
+    assert tool.main(["pack", "references", "--story", STORY]) == 1
+    assert "32 or more" in capsys.readouterr().err
+    assert tool.main(["pack", "all", "--story", STORY]) == 1
+    capsys.readouterr()
+    monkeypatch.delenv(tool.KEY_ENV)
+    monkeypatch.setenv(tool.KEY_FILE_ENV, str(repo / "secret/key"))
+    assert tool.main(["key"]) == 1
+    assert "inside the repo" in capsys.readouterr().err
+    assert not (repo / "secret").exists()
+    assert tool.main(["pack", "references", "--story", STORY]) == 1
+    assert not (repo / "packs").exists()

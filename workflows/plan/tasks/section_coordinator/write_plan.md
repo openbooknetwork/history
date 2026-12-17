@@ -1,63 +1,38 @@
 # Write the plan of your section
 
-Write the full plan of your section in the folder the context gives under `folder`: complete `pages.yaml`, and
-write `map.yaml`, `text.yaml` and `battles.yaml` beside it. A writer, the cartographer and the battle agents each
-start from one of these files and from `pages.yaml`, without the others and without you, so write each so its
-reader can work from it alone.
+## Goal
 
-Read these first. `<number>` is the `section` of the context:
+The full plan of your section stands in the folder the context gives under `folder`: `pages.yaml` completed, and
+`map.yaml`, `text.yaml` and `battles.yaml` beside it, with the card of each battle that has a card alone. A writer,
+the cartographer and the battle agents each start from one of these files and from `pages.yaml`, without the others
+and without you, so each file is whole for its reader.
+
+## Reads
+
+`<number>` is the `section` of the context.
 
 - `content/<story>/.plan/brief/<number>.md`, your slice of the brief. Your section's lines are your limits.
-- `content/<story>/.plan/research/<number>.yaml`, your section's claims, reviewed. Each quote names the file it
-  was read in, under `content/<story>/.wikipedia/` or `.references/`. Open that file for the full account.
+- `content/<story>/.plan/research/<number>.yaml`, your section's claims, reviewed. Each quote names the file it was
+  read in, under `content/<story>/.wikipedia/` or `.references/`. Open that file for the full account.
 - `content/<story>/.plan/names.yaml`, for the form of each name.
 - `content/<story>/.plan/map-design.yaml`, the families and the zones, each with the sections that use it.
-- "Battle cards", "Zone families" and "Zones and markers from page to page" in
-  `agents/pages.md`, and `agents/evidence.md`.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - `scripts/plan-schemas/`, the schema of each file you write.
+- The sides of a card, families, zones and markers from page to page, the basis of a drawing, where a battle's lead
+  page stops, and how a card's figures are written:
 
-## The pages
+  ```
+  awk '/^## /{p=/Battle cards|Zone families|Zones and markers from page to page/} p' agents/pages.md
+  awk '/^## /{p=/basis of a drawing/} p' agents/evidence.md
+  awk '/^##/{p=/A battle with phase pages|The note of a battle card/} p' agents/text.md
+  awk '/^## Emblems/{exit} 1' node_modules/@openbooknetwork/harita/docs/battles.md
+  ```
+- Where the context gives `lacks` or `failures`: `agents/making.md`.
 
-The shape of `pages.yaml` is agreed: which pages there are, and which battles get phases. Give each page that is
-no phase page its `rests_on`: the ids of the claims it rests on. Put right what is written about a page where the
-sources say otherwise: its `title`, `date`, `when`, what it `tells`, and its `markers`. Its `id` and its `battles`
-stay as agreed: a page you would add, drop or split, or a battle you would give phases or take them from, goes
-into your report. A page whose `tells` no source gives has an entry in `not_found` of your claims, and
-needs no `rests_on`.
+## Writes
 
-A battle with phases is planned by its own task: give it its entry in `battles.yaml` with `id`, `page` and
-`phases: true` alone, and write no phase page. The `account` of the page that holds its card leads into the battle
-and stops where the fighting starts: the course, the result and the losses are the phase pages', as "A battle
-with phase pages" in `agents/text.md` says.
-
-## The work
-
-1. **Sources.** For each page choose the source files its writer reads, with the headings that cover the page.
-   Prefer the `scholarly` and `primary` files. Three or four files serve most pages. A file is named from the
-   story's folder, as `.references/<file>`.
-2. **Map.** A page shows seven icons at most, its battle card counted as one: mark the places its event turns on, and
-   list a place the text only passes through under `unmarked`. The markers of a page in `map.yaml` are the markers
-   `pages.yaml` gives it. A marker id that pages of different `when` share gets no note on the map, as "Zones and
-   markers from page to page" in `agents/pages.md` says: where a page needs a note on such a place, give that page a
-   marker id of its own in `pages.yaml`. For each page fix its frame, and its zones, routes and markers. A zone is a
-   zone of the map design that serves your section, and on the pages the design gives it where it gives pages. A
-   route's family is a family of the design that serves your section. Give each route and marker its basis. A
-   `reconstruction` says in `why` what it is inferred from, and what no source leads to stays off the map. Give each
-   route the passage that gives its stations, by its author and its place in the work.
-3. **Cards.** Write the card of each battle that has a card alone,
-   `content/<story>/shared/battles/<battle id>/battle.yaml`, from its entry in `battles.yaml`: the sides with
-   their families, the commanders, strengths and casualties, each without its author and with `*` at its end, and
-   the outcome. Where states fought side by side, the side names the army of each under `forces`, as "Battle cards"
-   in `agents/pages.md` says. The card's format is
-   `node_modules/@openbooknetwork/harita/docs/battles.md`. A family is a family or an alias of the map design.
-   The battle coordinator writes the card of a battle with phases. An image the plan gives the card goes in its
-   `images` list by its name, as a placeholder. Every card stands before a page that shows it is built.
-4. **Plan files**, in the layouts below. Run `uv run python -m story.validators.plan_check <story> <number>` and
-   fix each problem it prints, until it prints `ok`. Then check the task, and put right what it lists. One fact
-   stands in one file: a page's title, date and markers are in `pages.yaml` alone, and the other files name a page
-   by its id and repeat nothing of it. Every event of your section's claims is on a page, or under `left_out` in
-   `text.yaml` with its reason.
+`pages.yaml`: each page that is no phase page gets its `rests_on`, the ids of the claims it rests on. A page whose
+`tells` no source gives has an entry in `not_found` of your claims, and needs no `rests_on`.
 
 ```yaml
 # map.yaml: the cartographer and the map auditor read it. By page id.
@@ -135,23 +110,56 @@ pages:
   phases: true                 # and nothing more: the battle coordinator writes battles/granicus-334.yaml
 ```
 
-A figure of `battles.yaml` names its author, and a figure no source gives is left out. The card written from it
-drops the author and ends the figure with `*`: "The note of a battle card" in `agents/text.md`.
+A figure of `battles.yaml` names its author, and a figure no source gives is left out.
 
-An image a page wants has a name, unique in the story, and a line on what it should show. It stands in the
-text unless `on` gives it to a marker or to a card, as `marker <id>` or `card <battle id>`. The writer, the
-cartographer and the card take the name as a placeholder, and the image finder finds an image for it.
+The card of each battle with a card alone, `content/<story>/shared/battles/<battle id>/battle.yaml`, is written from
+its entry in `battles.yaml`: the sides with their families, the commanders, strengths and casualties, and the outcome.
+Each figure drops its author and ends with `*`. An image the plan gives the card goes in its `images` list by its
+name, as a placeholder.
 
-Where the claims lack what a decision of yours needs, do not search for it: say in your report what is missing.
-Write only the four files of your section's plan, and the cards of its battles that have a card alone.
+## Tools
 
-## The review
+- ```
+  uv run python -m story.validators.plan_check <story> <number>
+  ```
+  It checks the plan files against their schemas and against each other. Run it until it prints `ok`; its lines that
+  start with `note:` are no problems. Then check the task, and put right what it lists.
 
-A fact-checker reads your plan. Answer its review as `agents/making.md` says.
+## How
 
-## Your report
+1. **Pages.** The shape of `pages.yaml` is agreed: which pages there are, and which battles get phases. Put right what
+   is written about a page where the sources say otherwise: its `title`, `date`, `when`, `tells` and `markers`.
+2. **Sources.** For each page choose the source files its writer reads, with the headings that cover the page. Prefer
+   the `scholarly` and `primary` files. Three or four files serve most pages.
+3. **Map.** A page shows seven icons at most, its battle card counted as one: mark the places its event turns on, and
+   list a place the text only passes through under `unmarked`. A marker id that pages of different `when` share gets
+   no note on the map: where a page needs a note on such a place, give that page a marker id of its own in
+   `pages.yaml`. For each page fix its frame, and its zones, routes and markers, from the map design. Give each route
+   and marker its basis. A `reconstruction` says in `why` what it is inferred from, and what no source leads to stays
+   off the map. Give each route the passage that gives its stations, by its author and its place in the work.
+4. **Battles.** A battle with phases is planned by its own task: its entry in `battles.yaml` has `id`, `page` and
+   `phases: true` alone, and you write no phase page. The `account` of the page that holds its card leads into the
+   battle and stops where the fighting starts: the course, the result and the losses are the phase pages'. Where
+   states fought side by side, the side names the army of each under `forces`.
+5. **Images.** An image a page wants has a name, unique in the story, and a line on what it should show. It stands in
+   the text unless `on` gives it to a marker or to a card, as `marker <id>` or `card <battle id>`. The writer, the
+   cartographer and the card take the name as a placeholder, and the image finder finds an image for it.
+6. **One fact, one file.** A page's title, date and markers are in `pages.yaml` alone, and the other files name a page
+   by its id. Every event of your section's claims is on a page, or under `left_out` in `text.yaml` with its reason.
 
-The page count beside the count the brief expected, each page you would add, drop or split, each point where the
-brief's lines did not fit the sources, each family or zone the map design lacks, and the id of each page that
-rests on a `single`, `disputed`, `open` or `thin` claim. Each decision that is the plan's own and rests on no
+## Limits
+
+- A page's `id` and its `battles` stay as agreed. A page you would add, drop or split, or a battle you would give
+  phases or take them from, goes into your report.
+- Where the claims lack what a decision of yours needs, do not search for it: say in your report what is missing.
+- Write only the four files of your section's plan, and the cards of its battles that have a card alone. Every card
+  stands before a page that shows it is built.
+
+## Done
+
+The check of the task passes. A fact checker then reads your plan, and you put each of its failures right.
+
+Your report: the page count beside the count the brief expected, each page you would add, drop or split, each point
+where the brief's lines did not fit the sources, each family or zone the map design lacks, and the id of each page
+that rests on a `single`, `disputed`, `open` or `thin` claim. Each decision that is the plan's own and rests on no
 source, such as two events merged into one page, is a line of the report too.

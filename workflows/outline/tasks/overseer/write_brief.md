@@ -1,12 +1,20 @@
 # Write the brief
 
-Write the brief of the story in two files of `content/<story>/.plan/`: `brief.md` for a reader and `brief.yaml`
-for the tasks. The two agree. With the user present, the brief is written with the user.
+## Goal
 
-## brief.md
+The brief of the story stands in two files of `content/<story>/.plan/` that agree: `brief.md` for a reader and
+`brief.yaml` for the tasks. With the user present, it is written with the user.
 
-The subject, its years, whether it tells a war or a people, and what the reader knows at the end. Then, under
-`## Sections`, the sections in order, each under a heading of this form and with these parts:
+## Reads
+
+- What the user said of the story: its subject and its years.
+- How long a story runs, and which battles get phase pages:
+  `awk '/^## /{p=/Story size/} p' agents/outline.md`
+
+## Writes
+
+`brief.md`: the subject, its years, whether it tells a war or a people, and what the reader knows at the end. Then,
+under `## Sections`, the sections in order, each under a heading of this form:
 
 ```
 ### 020 the-road-to-chinon, 1425 – April 1429
@@ -19,15 +27,12 @@ The subject, its years, whether it tells a war or a people, and what the reader 
 **Pages:** 5
 ```
 
-A section's number is in tens and has three digits. Its id is in lower case with hyphens. Size the story as
-`agents/outline.md` says.
-
-## brief.yaml
+`brief.yaml`, one entry for each section, in the order of the numbers:
 
 ```yaml
 sections:
-  - number: "020"          # as in the heading, in quotes
-    id: the-road-to-chinon # as in the heading
+  - number: "020"          # in tens, three digits, in quotes, as in the heading
+    id: the-road-to-chinon # lower case with hyphens, as in the heading
     years: 1425 – April 1429
     pages: 5               # the count of "Pages"
     battles:               # each battle of "Battles", or [] where the section has none
@@ -35,5 +40,6 @@ sections:
         phases: false      # true where the battle may get phase pages, false for a card alone
 ```
 
-One entry for each section, in the order of the numbers. The heading of a section in `brief.md` opens with the
-`number` and the `id` of its entry.
+## Done
+
+The check of the task passes: it lists what the two files lack, and where they disagree.

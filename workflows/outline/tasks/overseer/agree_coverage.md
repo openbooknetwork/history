@@ -1,27 +1,36 @@
 # Rule on the sections that rest on Wikipedia alone
 
-The context of the task lists under `sections` the numbers of the sections whose only kind of source is
-`wikipedia`, as `content/<story>/.plan/sources.yaml` has them. A section goes on like that only by a ruling.
+## Goal
 
-Read the section's part of `content/<story>/.plan/sources.md`: what it rests on and what no source covers.
+Each section whose only kind of source is `wikipedia` goes on by a ruling, or waits for more sources. The context
+lists these sections under `sections`, as `content/<story>/.plan/sources.yaml` has them.
 
-Who rules:
+## Reads
 
-- With the user present, the ruling is the user's. Show each section with its coverage, and ask.
-- In a cloud run it is yours, as "Rulings" in `agents/cloud.md` says. Take the careful side.
+- `content/<story>/.plan/sources.md`, the part of each listed section: what it rests on and what no source covers.
 
-Where `sources.md` gives the section other kinds of source than `sources.yaml` does, the two files disagree. They
-are the research-coordinator's: say which section, and leave this task open until they agree.
+## Writes
 
-A section that should not go on as it is needs more sources. That is the research-coordinator's work: say which
-section and what is wanted, and leave this task open.
-
-For each section that goes on, add an entry to `content/<story>/.plan/rulings.yaml`:
+For each section that goes on, an entry in `content/<story>/.plan/rulings.yaml`. Keep the entries already there.
 
 ```yaml
 coverage:
   - section: "060"
-    reason: The trial record is the source here, and the articles only order it.
+    reason: "The trial record is the source here, and the articles only order it."
 ```
 
-The reason says why the section can stand on what it has. Keep the entries that are already in the file.
+The reason says why the section can stand on what it has.
+
+## How
+
+With the user present, show each section with its coverage, and ask.
+
+## Limits
+
+The source map is the research coordinator's, and so is a search for more sources. Where `sources.md` gives a
+section other kinds than `sources.yaml` does, or a section should not go on as it is, say which section and what is
+wanted, and leave the task open.
+
+## Done
+
+The check passes once every listed section has its entry.

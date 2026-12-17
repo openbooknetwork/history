@@ -1,23 +1,30 @@
 # Agree the page lists
 
-The page lists of the story are agreed as they stand now. The editor has read them together.
+## Goal
 
-The context of the task gives under `counts`, for each section, the count of its pages beside the count the brief
-expected.
+The page lists of the story are agreed as they stand now, after the editor has read them together.
 
-Who agrees:
+## Reads
 
-- With the user present, show each section's page titles in order with its count, and ask. The work goes on when
-  the user agrees them.
-- In a cloud run it is yours, as "Rulings" in `agents/cloud.md` says. A count far from the brief's is a reason to
-  look at that section's list again.
+- The context gives under `counts`, for each section, the count of its pages beside the count the brief expected.
+- The `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`.
 
-Write to `content/<story>/.plan/rulings.yaml` the value the context gives under `page-lists`:
+## Writes
+
+In `content/<story>/.plan/rulings.yaml`, the value the context gives under `page-lists`. Keep the other parts of the
+file.
 
 ```yaml
 page-lists:
-  agreed: <the value of `page-lists` in the context>
+  agreed: "<the value of `page-lists` in the context>"
 ```
 
-Keep the other parts of the file. A page added, dropped or split after this, or a battle given phases or
-taken from them, asks for the agreement again.
+## How
+
+With the user present, show each section's page titles in order with its count, and ask. A count far from the
+brief's is a reason to look at that section's list again.
+
+## Done
+
+The check passes while the value is the page lists'. A page added, dropped or split after this, or a battle given
+phases or taken from them, asks for the agreement again.

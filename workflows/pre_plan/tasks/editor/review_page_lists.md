@@ -1,33 +1,25 @@
 # Read the page lists together
 
-Read the `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`, in the order of the sections, with
-`content/<story>/.plan/brief.md` and `content/<story>/.plan/rules.md`, the standing rules of this story. They are
-page lists with no claims yet.
+## Goal
 
-## What to look for
+The page lists of all sections, read in order as one story, run forward in time, leave out no event of the brief and
+tell each event once. They have no claims yet.
 
-- **Order in time.** No page starts before the page ahead of it, within a section and from one section to the
-  next, as "Order" in `agents/outline.md` says. A page that steps back in time goes where its date puts it.
-- **Nothing missing.** Each event the brief gives a section is on a page of its list. An event several sections
-  each left to another is on no page: name it.
-- **Told once.** Each event has one page.
-- **Forward only.** Each page's `title` and `tells` keep to its own moment: none names an end a later page tells,
-  and none tells again what an earlier page told, as "The story moves forward" in `agents/text.md` says.
-- **Marked once.** No two sections mark one place under one marker id. A place two sections need has an id in
-  each.
-- **One id, one thing.** No page id and no battle id is in two sections.
+## Reads
 
-The context of the task lists under `across` what a script already sees of these.
+- The `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`, in the order of the sections.
+- `content/<story>/.plan/brief.md` and `content/<story>/.plan/rules.md`, the standing rules of this story.
+- What a page keeps to, and how a review is written:
 
-Read each sentence you wrote aloud in your head. Leave to the user what is the user's to decide, such as the page
-count or a ruling of the brief: it goes into your report.
+  ```
+  awk '/^## /{p=/The story moves forward/} p' agents/text.md
+  cat agents/reviews.md
+  ```
 
-## The review
+## Writes
 
-Fix what you can and write each round as `agents/reviews.md` says. Every fault you do not fix goes into your review, and
-the coordinator puts it right. A fault of two sections, such as a marker id in both, goes into the file of each. A
-review has one file for each section: write one for every section the context gives under `files`. Each failure names
-the `page` it is about, where it is about one. A section that passes has `failures: []`:
+A round, with a file for each section the context gives under `files`. Each failure and each fix names the `page` it
+is about, where it is about one. A fault of two sections, such as a marker id in both, goes into the file of each.
 
 ```yaml
 failures:
@@ -40,7 +32,28 @@ actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
-Write only your review files and your fixes in the `pages.yaml` files.
+## How
 
-The faults a script sees from one section to another, which the context gives under `across`, go into the round
-too: while one remains, the task asks for a new round.
+The context lists under `across` what a script sees from one section to the next: a page that starts before the last
+page of the section ahead, and a page, battle or marker id in two sections. A place two sections need takes an id in
+each. Each fault of `across` goes into the round too. You judge what no script sees:
+
+- **Order in time.** A page whose `tells` steps back in time goes where its date puts it.
+- **Nothing missing.** Each event the brief gives a section is on a page of its list. An event that several sections
+  each left to another is on no page: name it.
+- **Told once.** Each event has one page.
+- **Forward only.** Each page's `title` and `tells` keep to its own moment: none names an end a later page tells, and
+  none tells again what an earlier page told.
+
+Read each sentence you wrote aloud in your head.
+
+## Limits
+
+Fix only the `pages.yaml` files. What is the user's to decide, such as the page count or a ruling of the brief, goes
+into your report.
+
+## Done
+
+The check of the task passes. While a fault of `across` remains, it asks for a new round.
+
+Your report: the count of pages you read, each failure you wrote, and each point you left to the user.

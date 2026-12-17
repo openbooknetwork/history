@@ -1,14 +1,31 @@
 # Find the other sources
 
-Read `agents/evidence.md` in full first: which sources count, and when two are independent. Find the sources other
-than Wikipedia, and list them in `content/<story>/references.urls`, in the form of
-`wikipedia.urls`: one address a line, with the author and the work after a `#`.
+## Goal
 
-The fetched articles are in `content/<story>/.wikipedia/`. For each section of the brief, follow the footnotes of
-its articles and search for `scholarly`, `primary` and `institution` sources, as `agents/evidence.md` has those
-kinds. Every section gets the same least number of `scholarly` sources: search again for a section that is short.
+`content/<story>/references.urls` lists the sources other than Wikipedia, the `scholarly`, `primary` and
+`institution` ones, and every section of the brief has the same least number of `scholarly` sources.
 
-Give the address of the readable text itself, a page or a PDF, and not of a catalogue entry or a search result.
-Fetching the sources is the next task, and Winslow runs it.
+## Reads
 
-You read for coverage and write no claim. Write only the files this task names.
+- `content/<story>/.plan/brief.md`, for the sections.
+- The fetched articles in `content/<story>/.wikipedia/`: their footnotes lead to the sources.
+- Which sources count, and when two are independent:
+  `awk '/^## /{p=/Which sources count|Independent sources/} p' agents/evidence.md`
+
+## Writes
+
+One address a line, with the author and the work after a `#`, as in `wikipedia.urls`:
+
+```
+https://sourcebooks.web.fordham.edu/halsall/source/joanofarc.asp  # Joan's letter to the English, March 1429
+```
+
+## How
+
+For each section, follow the footnotes of its articles and search for the three kinds. Search again for a section
+that is short of `scholarly` sources. Give the address of the readable text itself, a page or a PDF, and not of a
+catalogue entry or a search result.
+
+## Done
+
+The check passes at ten sources or more. Winslow fetches them in the next task.

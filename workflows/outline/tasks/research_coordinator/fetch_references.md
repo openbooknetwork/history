@@ -1,16 +1,21 @@
 # Sources that are not fetched
 
-Winslow fetches the sources: start the task with `run_tasks`. The context of its outcome lists under `missing`
-the addresses of `references.urls` that have no file in `content/<story>/.references/` after the fetch.
+## Goal
 
-For each of them, do one of these in `content/<story>/references.urls`:
+Every address of `content/<story>/references.urls` has its file in `content/<story>/.references/`.
 
-- Replace the line with another address of the same work.
-- Take the line off the list, where the work is found nowhere else. Note the work for "Unread" of the source map.
+## How
 
-Then start the task again. Its run can be repeated: it fetches only the addresses that have no file, and does
-nothing where every address has one. So after you change the list, start it with `{"force_run": true}`.
+Winslow fetches the sources: start the task with `run_tasks`. The context of its outcome lists under `missing` each
+address that has no file after the fetch. For each, in `references.urls`:
 
-The task is done when every address of the list has its file.
+- replace the line with another address of the same work;
+- or take the line off the list, where the work is found nowhere else, and keep the work for "Unread" of the
+  source map.
 
-You read for coverage and write no claim. Write only the files this task names.
+Then start the task again with `{"force_run": true}`. Its run can be repeated: it fetches only the addresses that
+have no file.
+
+## Done
+
+The task passes once every address has its file.

@@ -9,3 +9,7 @@ On 2 April Nelson attacks the line of hulks and floating batteries moored before
 Paul I has been murdered in [Saint Petersburg](@amiens-st-petersburg) on the night of 23 to 24 March, and under his son Alexander I the league breaks up. Russia makes peace with France in October 1801. On 25 March 1802 Joseph Bonaparte and Lord Cornwallis sign the Treaty of [Amiens](@amiens-amiens), in which Britain gives back most of its conquests except Ceylon and Trinidad and agrees to return [Malta](@amiens-malta) to the Knights of St John, and France agrees to evacuate Naples and Egypt.
 
 @image amiens-gillray-e7d405
+
+### Notes
+
+\* Figures: the Danish naval museum.

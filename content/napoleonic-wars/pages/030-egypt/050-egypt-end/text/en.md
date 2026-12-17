@@ -11,3 +11,7 @@ On 24 January 1800 Kléber signs the Convention of [El Arish](@egypt-end-el-aris
 On 8 March 1801 a British army under Sir Ralph Abercromby lands at Abukir. It defeats Menou outside Alexandria on 21 March, where Abercromby is mortally wounded. British and Ottoman troops take Rosetta and then Cairo, where General Augustin Belliard surrenders with 13,000 men on 27 June. Menou surrenders Alexandria on 2 September, the army is shipped to France in British ships, and the antiquities the French collected, among them the Rosetta Stone found in July 1799, go to Britain.
 
 @image egypt-end-alexandria-68a79a
+
+### Notes
+
+\* Figures: Bourrienne gives the same estimate.

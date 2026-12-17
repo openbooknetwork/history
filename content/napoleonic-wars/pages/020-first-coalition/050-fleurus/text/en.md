@@ -9,3 +9,7 @@ After Fleurus Jourdan’s force becomes the Army of Sambre and Meuse. Pichegru, 
 In Paris the victory weakens the case for the Terror. On 27 July Robespierre is arrested, and he is executed the next day with Louis Antoine de Saint-Just, who was with Jourdan’s army at Fleurus as representative of the Convention. In the winter the French overrun the Dutch Republic, and on 18 January 1795 the Batavian Revolution in [Amsterdam](@fleurus-amsterdam) replaces it with the Batavian Republic, allied to France.
 
 @image fleurus-thermidor-710aa0
+
+### Notes
+
+\* Figures: Smith.

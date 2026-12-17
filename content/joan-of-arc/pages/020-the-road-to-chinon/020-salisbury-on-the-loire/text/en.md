@@ -10,4 +10,4 @@ On 12 February 1429 Sir John Fastolf is bringing stores from Paris to the siege,
 
 ### Notes
 
-\* Figures: Monstrelet 1,600, one man of note, 3,000 to 4,000 and six score; the Journal of the Siege 1,500, 3,000 to 4,000 and 300 to 400; the Bourgeois 1,500 and 7,000; Cagny 2,000 and 4,000 and more; Oman 1,000 archers and four times.
+\* Figures: Monstrelet for the 1,600, one man of note, the 3,000 to 4,000 and six score; the Journal of the Siege for the 1,500, the 3,000 to 4,000 and the 300 to 400 killed; the Bourgeois for the 1,500 and 7,000; Cagny for 2,000 and 4,000 and more; Oman for the 1,000 archers and four times.

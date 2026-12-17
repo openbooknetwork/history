@@ -10,4 +10,4 @@ Napoleon III goes no further. He offers Franz Joseph an armistice, signed on 8 J
 
 ### Notes
 
-\* Figures: Wylly; Thayer the 138,000, 17,000 and 129,000; Bolton King the 12,000 French.
+\* Figures: Wylly; Thayer for the 138,000, 17,000 and 129,000; Bolton King for the 12,000 French.

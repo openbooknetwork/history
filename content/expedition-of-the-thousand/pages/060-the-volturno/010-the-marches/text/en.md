@@ -10,4 +10,4 @@ Cialdini's batteries shell Ancona from the land and Admiral Carlo di Persano's f
 
 ### Notes
 
-\* Figures: King for 13,000 and 5,000; Trevelyan for the Piedmontese losses, and after the official return and the Papal bulletin for 16,449 and 6,550; Lamoricière for 4,600; the Italian staff history for the Papal losses.
+\* Figures: King for the 13,000 and the 5,000; Trevelyan for the Piedmontese losses, and after the official return and the Papal bulletin for the 16,449 and the 6,550; Lamoricière for the 4,600; the Italian staff history for the Papal losses.

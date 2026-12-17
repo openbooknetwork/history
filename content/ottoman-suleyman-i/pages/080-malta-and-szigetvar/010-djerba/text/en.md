@@ -12,4 +12,4 @@ On 27 September Piyale sails into Istanbul with some 4,000 prisoners, Sande amon
 
 ### Notes
 
-\* Figures: Merriman 31 July, 27 galleys, 5,000 and 85 or 86; Prescott 54 galleys, 4,000 and 85 or 86; Bostan 19 galleys and 120 ships; Özcan 120 ships and 4,000; Wikipedia 50 to 60; Mallia-Milanes about half; Anderson and Lane-Poole 18,000; Önalp no ship lost.
+\* Figures: Merriman; Prescott for 54 galleys and, with Merriman, the 85 or 86; Özcan and Prescott for the 4,000 taken; Özcan and Bostan for the 120 ships; Bostan for 19 galleys taken; Wikipedia for 50 to 60 galleys; Mallia-Milanes for about half; Anderson and Lane-Poole for 18,000 men; Önalp for no ship lost.

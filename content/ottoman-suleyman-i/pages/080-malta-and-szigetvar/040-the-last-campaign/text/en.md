@@ -10,4 +10,4 @@ The two towns fall by 19 August. Assaults on the castle fail, until on 5 Septemb
 
 ### Notes
 
-\* Figures: Istvánffy for 8 September; Varga and Vatin for the 50,000, Merriman for the 200,000 and the 2,500; Varga and Guldescu for the Ottoman losses; Varga and Kelenik for the 2,300; Wikipedia for the garrison's dead.
+\* Figures: Varga; Istvánffy for 8 September; Vatin for the 50,000 too; Merriman for the 200,000 and the 2,500; Guldescu for the Ottoman losses too; Kelenik for the 2,300 too; Wikipedia for the garrison's dead.

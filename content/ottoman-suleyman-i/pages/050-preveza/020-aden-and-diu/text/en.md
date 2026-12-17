@@ -14,4 +14,4 @@ On the way home, on 27 November, the fleet calls at Shihr, a port on the south A
 
 ### Notes
 
-\* Figures: the TDV İslâm Ansiklopedisi entry 80 vessels; Önalp 76; Merriman 70.
+\* Figures: the TDV İslâm Ansiklopedisi entry for the 80 vessels; Önalp for the 76; Merriman for the 70.

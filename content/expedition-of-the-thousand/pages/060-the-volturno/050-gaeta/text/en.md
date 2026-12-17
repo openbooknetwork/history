@@ -10,4 +10,4 @@ Since 18 February the first Italian parliament has sat at [Turin](@turin-1861), 
 
 ### Notes
 
-\* Figures: King for 20,000, the Cambridge Modern History for 10,000; Severo for the losses, the Piedmontese from their official report, which he doubts.
+\* Figures: King for the 20,000, the Cambridge Modern History for the 10,000; Severo for the losses, the Piedmontese from their official report, which he doubts.

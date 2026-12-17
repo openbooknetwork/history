@@ -14,4 +14,4 @@ Winter is close. The city has food for two months, and the month lost to the rai
 
 ### Notes
 
-\* Figures: Christian chroniclers 250,000 to 300,000; Hammer 120,000 and 16,000 in 1834, 250,000 and barely 20,000 in 1829; Merriman 75,000 and 12,000 to nearly 20,000; Zinkeisen 20,000 foot; Wikipedia 75,000 to 100,000 and 21,000; Hammer, Merriman and Zinkeisen the guns.
+\* Figures: Christian chroniclers for the 250,000 to 300,000; Hammer for the 120,000 and 16,000 in 1834, and the 250,000 and barely 20,000 in 1829; Merriman for the 75,000 and the 12,000 to nearly 20,000; Zinkeisen for the 20,000 foot; Wikipedia for the 75,000 to 100,000 and the 21,000; Hammer, Merriman and Zinkeisen for the guns.

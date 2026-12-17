@@ -8,4 +8,4 @@ So Garibaldi means to break in by surprise where the defences are thin and reach
 
 ### Notes
 
-\* Figures: Trevelyan; Thayer the 750 too; Garibaldi 3,000 in all; Cava and delli Franci 24,000; Thayer and Bolton King about 20,000; the Neapolitan official count, in Trevelyan, the 208 killed; Mundy and Trevelyan the 800 wounded.
+\* Figures: Trevelyan; Thayer for the 750 too; Garibaldi for the 3,000 in all; Cava and delli Franci for the 24,000; Thayer and Bolton King for about 20,000; the Neapolitan official count, in Trevelyan, for the 208 killed; Mundy and Trevelyan for the 800 wounded.

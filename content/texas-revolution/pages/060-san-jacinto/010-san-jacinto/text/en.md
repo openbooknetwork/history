@@ -12,4 +12,4 @@ The scout Deaf Smith and a few men wreck [Vince's Bridge](@vinces-bridge), on th
 
 ### Notes
 
-\* Figures: Houston's report the 783, the 1,500 and the 630 killed; Houston later the 700; Santa Anna the 800; Kemp and Kilman the 910, the 1,265 and the 9 killed; Barker the 2 killed and the 1,150 or 1,200; Bancroft the 6 killed and the 1,300; Rives the doubt and the last 1,150; Hardin, in Wikipedia, the 650.
+\* Figures: Houston's report; Houston later for the 700; Santa Anna for the 800; Kemp and Kilman for the 910, 1,265 and 9 killed; Barker for the 2 killed and 1,150 or 1,200; Bancroft for the 6 killed and 1,300; Rives for not more than 1,150 and the doubt on the killed; Hardin, in Wikipedia, for the 650 killed.

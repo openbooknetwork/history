@@ -10,4 +10,4 @@ During the night the Mexican guns fall silent and the sharpshooters are pulled b
 
 ### Notes
 
-\* Figures: Martínez Caro the 1,400, the 300 killed and the 183; Sánchez Navarro the 110 killed and the 257; Santa Anna the 70 killed; Bancroft the 2,500; Rives the 2,000 to 2,400 and the 188; Ruiz, in Bancroft, the 182.
+\* Figures: Martínez Caro for the 1,400, the 300 killed and the 183; Sánchez Navarro for the 110 killed and the 257; Santa Anna for the 70 killed; Bancroft for the 2,500; Rives for the 2,000 to 2,400 and the 188; Ruiz, in Bancroft, for the 182.

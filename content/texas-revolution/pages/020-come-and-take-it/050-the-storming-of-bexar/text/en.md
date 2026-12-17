@@ -10,4 +10,4 @@ Tejanos stand on both sides. The company of Plácido Benavides, a Tejano of Vict
 
 ### Notes
 
-\* Figures: Yoakum; Cooke, in Barker, the 700; Garrison 2 killed and the 150 killed and wounded; Barr, in Wikipedia, 5 or 6; Sánchez Navarro 300; Bancroft the counts of 100 to 400.
+\* Figures: Yoakum; Cooke, in Barker, for the 700; Garrison for the 2 killed and the 150 killed and wounded; Barr, in Wikipedia, for the 5 or 6 killed; Sánchez Navarro for the 300; Bancroft for the counts of 100 to 400.

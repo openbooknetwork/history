@@ -10,4 +10,4 @@ At dawn on Sunday 27 March the prisoners are told they are going home or to work
 
 ### Notes
 
-\* Figures: Urrea; Bancroft the 1,200; Shackelford, in Yoakum, the 275 and the 7 killed; Boyle the 311.
+\* Figures: Urrea; Bancroft for the 1,200; Shackelford, in Yoakum, for the 275 and the 7 killed; Boyle for the 311.

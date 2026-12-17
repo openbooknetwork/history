@@ -16,4 +16,4 @@ On 27 October the League takes [Herceg Novi](@herceg-novi) (then Castelnuovo) an
 
 ### Notes
 
-\* Figures: Katib Çelebi, Bostan and Turan the 122; Bostan the 20,000, 168 and 128; Lane-Poole 140, nearly 200 and seven galleys; Katib Çelebi 162 and two galleys; Turan 208 or 246 and 36; Fernández Duro 150; Merriman a few.
+\* Figures: Katib Çelebi, Bostan and Turan for the 122; Bostan for the 20,000 men, the 168 galleys and the 128 ships; Lane-Poole for the 140, nearly 200 and seven galleys; Katib Çelebi for the 162 and two galleys; Turan for the 208 or 246 and the 36; Fernández Duro for 150; Merriman for a few.

@@ -10,4 +10,4 @@ The rest of the army arrives half an hour after the fight. Some want to storm BÃ
 
 ### Notes
 
-\* Figures: Yoakum 90, 400, Andrews and about 60 killed; Filisola about 100, with Garrison, the cavalry and 13 killed; Bowie, in Bancroft, 67.
+\* Figures: Yoakum for the 90, the 400, Andrews and the 60 killed; Filisola and Garrison for about 100; Filisola for the cavalry and the 13 killed; Bowie, in Bancroft, for the 67 killed.

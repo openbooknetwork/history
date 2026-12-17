@@ -12,4 +12,4 @@ More assaults fail in October, and so, on the last day of November, does a great
 
 ### Notes
 
-\* Figures: Merriman; Setton the 400 sail and the 7,500; Setton and Porter, from accounts of the time, the 200,000; Wikipedia, after Clodfelter, the 50,000 to 60,000; Hammer, from the knights' accounts, more than 100,000.
+\* Figures: Merriman; Setton for the 400 sail and the 7,500; Setton and Porter, from accounts of the time, for the 200,000; Wikipedia, after Clodfelter, for the 50,000 to 60,000 dead; Hammer, from the knights' accounts, for more than 100,000 dead.

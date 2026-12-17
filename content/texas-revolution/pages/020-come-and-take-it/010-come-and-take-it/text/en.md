@@ -12,4 +12,4 @@ The Texians fire the cannon and charge. Castañeda's orders let him withdraw rat
 
 ### Notes
 
-\* Figures: Bennet about 150 and 200; Yoakum 168, 100 cavalry and a few killed; Filisola 80; Rives the Texian wounded and one Mexican killed; Linn, in Bancroft, none.
+\* Figures: Bennet for about 150 and the 200; Yoakum for the 168, the 100 cavalry and a few killed; Filisola for the 80; Rives for the Texian wounded and one Mexican killed; Linn, in Bancroft, for none killed.

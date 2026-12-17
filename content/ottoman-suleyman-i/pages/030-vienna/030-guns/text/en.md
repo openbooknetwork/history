@@ -12,4 +12,4 @@ Meanwhile perhaps 80,000 men of the Empire, of Ferdinand's lands and of Charles'
 
 ### Notes
 
-\* Figures: Merriman 100,000 and 700 townsmen; Wikipedia over 120,000; Hammer 200,000 and 700 men; Zinkeisen barely 700; Iorga at most 1,000.
+\* Figures: Merriman for the 100,000 and the 700 townsmen; Wikipedia for over 120,000; Hammer for the 200,000 and the 700 men; Zinkeisen for barely 700; Iorga for at most 1,000.

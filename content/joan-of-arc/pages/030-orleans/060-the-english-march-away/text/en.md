@@ -6,4 +6,4 @@ Joan and the captains ride back in to give thanks, and Orléans holds a processi
 
 ### Notes
 
-\* Figures: Lowell, with Lang from Windecke and the Chronique de Tournai for the 3,000; Monstrelet 7,000, 100, 6,000 to 8,000; Joan at her trial 10,000 or 12,000, a hundred wounded; Charles VII's letter two dead, 600; the Journal of the Siege 114, 400 to 500; the Chronique de la Pucelle 10,000, 160, 200; Oman an army of 5,000; Ramsay 300.
+\* Figures: Lowell, with Lang from Windecke and the Chronique de Tournai for the 3,000; Monstrelet for 7,000, 100 killed and 6,000 to 8,000; Joan at her trial for 10,000 or 12,000 and the hundred wounded; Charles VII's letter for two dead and 600; the Journal of the Siege for 114 and 400 to 500; the Chronique de la Pucelle for 10,000 English, 160 and 200; Oman for 5,000 English; Ramsay for 300.

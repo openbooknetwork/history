@@ -6,4 +6,4 @@ Next morning she wants to attack again, and the Baron of Montmorency, who has al
 
 ### Notes
 
-\* Figures: the Bourgeois of Paris; Cagny very few hurt; Monstrelet the guns and the 400; the Journal of the Siege the 2,000. Ramsay names Boussac among the commanders.
+\* Figures: the Bourgeois of Paris; Cagny for very few hurt; Monstrelet for the guns and the 400; the Journal of the Siege for the 2,000. Ramsay names Boussac among the commanders.

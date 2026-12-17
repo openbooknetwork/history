@@ -16,4 +16,4 @@ Behind the Hungarian army the road to Buda and the west lies open, and the kingd
 
 ### Notes
 
-\* Figures: Emecen 80,000, well above these and 40,000-50,000; Merriman 45,000 and 25,000-28,000; Brodarics 24,000-25,000 and up to 25,000 dead; the sultan's campaign diary 50-60, the 24,000 buried and the 2,000 prisoners; Celalzade 150; Wikipedia's sources 50,000; Nagy-L. two and a half times; Overy, as Wikipedia gives him, 14,000.
+\* Figures: Emecen; Merriman for the 45,000 and the 25,000-28,000; Brodarics for the 24,000-25,000 and up to 25,000 dead; the sultan's campaign diary for the 50-60 dead, the 24,000 buried and the 2,000 prisoners; Celalzade for 150; Wikipedia's sources for 50,000; Nagy-L. for two and a half times; Overy, as Wikipedia gives him, for 14,000.

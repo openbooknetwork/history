@@ -8,4 +8,4 @@ An archer pulls her from her horse by her cloth-of-gold tunic, and she surrender
 
 ### Notes
 
-\* Figures: Monstrelet; Chastellain 500 armed men, her brother and her steward; the Bourgeois of Paris 400; the Duke of Burgundy's letter the many taken and the Burgundian losses.
+\* Figures: Monstrelet; Chastellain for the 500 armed men, her brother and her steward; the Bourgeois of Paris for the 400; the Duke of Burgundy's letter for the many taken and the Burgundian losses.

@@ -16,4 +16,4 @@ The council of war chooses to begin with [Fort St Elmo](@fort-st-elmo), on the t
 
 ### Notes
 
-\* Figures: Prescott; Merriman 8,500, 9,600, nearly 200, 30,000 men, 20,000 dead; Bostan 8,000, 240, 35,000 men, 20,000 dead; Bosio 193, 30,000 men and dead; Mallia-Milanes 500 knights, 23,000 to 25,000; Wikipedia 1,500, 600, 8,000 in September, 25,000, 6,000; Lane-Poole 180; Currey 30,000 dead; Balbi 35,000 dead.
+\* Figures: Prescott; Merriman for 8,500, 9,600 and nearly 200; Bostan for 240 and 35,000 men; Bostan and Wikipedia for 8,000 in September; Merriman and Bostan for the 20,000 dead; Bosio and Merriman for the 30,000 men; Bosio and Currey for the 30,000 dead; Bosio for 193 ships; Mallia-Milanes for 500 knights and 23,000 to 25,000; Wikipedia for 1,500, 600, 25,000 dead and 6,000 at St Elmo; Lane-Poole for 180; Balbi for 35,000 dead.

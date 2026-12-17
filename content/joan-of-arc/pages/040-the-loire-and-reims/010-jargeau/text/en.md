@@ -8,4 +8,4 @@ Suffolk yields to a squire, Guillaume Regnault, after knighting him. His brother
 
 ### Notes
 
-\* Figures: Cagny 2,000 to 3,000, 16 or 20, 700 to 800 and 40 or 50 taken; Alençon 1,200 lances and more than a thousand; Monstrelet five or six thousand, 300 to 400 with the townsmen and about 300 killed; the Journal of the Siege 8,000; Chartier 600 to 700 and 300 to 400 killed; Lowell about 600.
+\* Figures: Cagny; Alençon for 1,200 lances and more than a thousand killed; Monstrelet for five or six thousand, 300 to 400 with the townsmen and about 300 killed; the Journal of the Siege for 8,000; Chartier for 600 to 700 and 300 to 400 killed; Lowell for about 600.

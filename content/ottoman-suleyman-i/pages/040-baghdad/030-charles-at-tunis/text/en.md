@@ -10,4 +10,4 @@ Tunis is lost to the sultan within a year, but his admiral is free and still has
 
 ### Notes
 
-\* Figures: Merriman 30,000, 5,000 and the fleet; Currey 25,000, 6,000 at La Goletta and 3,000 to 4,000; Katib Çelebi 24,000; Lane-Poole 600 ships and nearly 10,000; Hammer 9,700; Iorga 6,000 before Tunis; the Spanish accounts as Wikipedia gives them.
+\* Figures: Merriman for the 30,000, the 5,000 and the fleet; Currey for the 25,000, the 6,000 at La Goletta and the 3,000 to 4,000; Katib Çelebi for the 24,000; Lane-Poole for the 600 ships and nearly 10,000; Hammer for 9,700; Iorga for the 6,000 before Tunis; the Spanish accounts as Wikipedia gives them for the 80,000 to 100,000.

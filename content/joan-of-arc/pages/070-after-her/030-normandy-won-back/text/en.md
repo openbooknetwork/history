@@ -10,4 +10,4 @@ Caen agrees on 24 June to surrender. On 1 July Richemont escorts Somerset out an
 
 ### Notes
 
-\* Figures: Oman; Beaucourt ten or twelve, four to five thousand, the 3,774 too and the 1,200 to 1,400 taken; Ramsay Kyriell's 2,500 and perhaps 1,000, and the exaggeration; Monstrelet's continuator not more than 3,000, six to seven thousand and the 3,773.
+\* Figures: Oman; Beaucourt for ten or twelve, four to five thousand, the 3,774 too and the 1,200 to 1,400 taken; Ramsay for Kyriell's 2,500 and perhaps 1,000, and the exaggeration; Monstrelet's continuator for not more than 3,000, six to seven thousand and the 3,773.

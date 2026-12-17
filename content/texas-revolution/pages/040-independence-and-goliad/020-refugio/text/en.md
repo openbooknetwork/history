@@ -10,4 +10,4 @@ Meanwhile an order from Sam Houston, the Texian commander-in-chief, reaches Fann
 
 ### Notes
 
-\* Figures: Urrea; Texian witnesses, in Bancroft, 200 to 500; Yoakum 28 and 100; Smith 150.
+\* Figures: Urrea; Texian witnesses, in Bancroft, for the 200 to 500; Yoakum for the 28 and the 100; Smith for the 150.

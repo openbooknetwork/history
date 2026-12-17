@@ -12,4 +12,4 @@ The Constable d'Albret, John I, Duke of Alençon, Edward, Duke of Bar, and the C
 
 ### Notes
 
-\* Figures: Ramsay; Oman not much more than 6,000, fewer than 100, three or four times and the 1,500 nobles; Monstrelet the 150,000 and the 10,000; the Gesta the 5,000 archers.
+\* Figures: Ramsay; Oman for not much more than 6,000, fewer than 100 English dead, three or four times and the 1,500 nobles; Monstrelet for the 150,000 and the 10,000 dead; the Gesta for the 5,000 archers.

@@ -12,4 +12,4 @@ Castillon surrenders the next day. Bordeaux, blockaded from 1 August, agrees ter
 
 ### Notes
 
-\* Figures: Monstrelet's continuator; Beaucourt the 1,800 lances, three hundred guns and the 7,000, from the chroniclers and Basin's 10,000; Ramsay the 700 with the continuator, and from Aeneas Sylvius the 500 and 800; Oman more than a hundred guns.
+\* Figures: Monstrelet's continuator; Beaucourt for the 1,800 lances, three hundred guns and the 7,000, from the chroniclers and Basin's 10,000; Ramsay for the 700 with the continuator, and from Aeneas Sylvius for the 500 and 800; Oman for more than a hundred guns.

@@ -12,4 +12,4 @@ Later that day General Fileno Briganti, who holds the Calabrian shore of the Str
 
 ### Notes
 
-\* Figures: Trevelyan 3,360, the 150 and the 1,000; Forbes 4,200, the 7 and the 1,500; King 4,000.
+\* Figures: Trevelyan for the 3,360, the 150 killed and wounded and the 1,000; Forbes for the 4,200, the 7 and the 1,500; King for the 4,000.

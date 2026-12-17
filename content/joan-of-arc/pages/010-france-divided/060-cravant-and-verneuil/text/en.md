@@ -8,4 +8,4 @@ The Earls of Buchan and Douglas, Douglas's son James, the Counts of Aumale, Vent
 
 ### Notes
 
-\* Figures: the Bourgeois under 10,000, 18,000 and 9,000; Cagny more than 10,000 and 7,000 to 8,000; Beaucourt 14,000 and 20,000; Ramsay 2,000 or 3,000 and half as many again; Wavrin, in Beaucourt and Ramsay, 1,600; Bedford's letter, in Ramsay, 7,262; the Chronique de la Pucelle 6,000 to 7,000.
+\* Figures: the Bourgeois; Cagny for more than 10,000 and 7,000 to 8,000; Beaucourt for 14,000 and 20,000; Ramsay for 2,000 or 3,000 and half as many again; Wavrin, in Beaucourt and Ramsay, for the 1,600 dead; Bedford's letter, in Ramsay, for the 7,262 dead; the Chronique de la Pucelle for 6,000 to 7,000.

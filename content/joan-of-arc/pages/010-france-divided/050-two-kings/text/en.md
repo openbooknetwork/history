@@ -10,4 +10,4 @@ So France has two kings. Henry VI holds the north: by 1428, Paris and its countr
 
 ### Notes
 
-\* Figures: Jean Juvenal, in Wylie and Waugh, 5,000 to 6,000; Le Fèvre, in Wylie and Waugh, twice the English; Oman twice Clarence's horse; Wylie and Waugh, from a record of the time, the 1,500; the Chronique de la Pucelle the 600.
+\* Figures: Jean Juvenal, in Wylie and Waugh, for the 5,000 to 6,000; Le Fèvre, in Wylie and Waugh, for twice the English; Oman for twice Clarence's horse; Wylie and Waugh, from a record of the time, for the 1,500; the Chronique de la Pucelle for the 600.

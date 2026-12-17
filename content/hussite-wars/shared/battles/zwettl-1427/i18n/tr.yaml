@@ -1,6 +1,6 @@
 # tr strings for the battle "zwettl-1427".
 # Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
-# default language, and harita build --strict reports them. Regenerate with: harita i18n tr
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n tr
 
 # Taborites and Orphans
 battle.sides.0.name: "Táborcular ve Yetimler"
@@ -17,8 +17,8 @@ battle.sides.1.name: "Avusturya Dükalığı"
 # Unknown
 battle.sides.1.strength: "Bilinmiyor"
 
-# 4,000 by Andreas of Regensburg, 9,000 by the Czech accounts
-battle.sides.1.casualties: "Regensburglu Andreas’a göre 4.000, Çek kaynaklarına göre 9.000"
+# 4,000,* or 9,000 by the Czech accounts
+battle.sides.1.casualties: "4.000,* Çek kaynaklarına göre 9.000"
 
 # Battle of Zwettl
 battle.name: "Zwettl Muharebesi"

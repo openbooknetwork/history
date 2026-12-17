@@ -2,4 +2,10 @@ Kurtarma ordusu öğleden önce saldırır. Kuzeyden ve kuzeydoğudan dere vadis
 
 @image bellifortis-handgun-9c924b
 
-İki sıranın arasında kalan şövalyelere üç yandan ateş edilir. Eski Çek Yıllıkları, Husçuların arabalardan, houfnicelerden ve sahra toplarından saldırganların arasında yollar açılana kadar ateş ettiğini yazar. Thüringenli tarihçi Johannes Rothe, Husçuların soyluları uzun kancalarla atlarından çektiğini ve tozun o kadar yoğun olduğunu, kimsenin yanındakini zor gördüğünü anlatır.
+İki sıranın arasında kalan şövalyelere üç yandan ateş edilir. Bir anlatıya göre Husçular arabalardan, houfnicelerden ve sahra toplarından saldırganların arasında yollar açılana kadar ateş eder.\* Başka bir anlatıya göre Husçular soyluları uzun kancalarla atlarından çeker ve toz o kadar yoğundur ki kimse yanındakini zor görür.\*\*
+
+### Notlar
+
+\* Eski Çek Yıllıkları.
+
+\*\* Thüringenli vakayinameci Johannes Rothe.

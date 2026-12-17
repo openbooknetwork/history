@@ -32,8 +32,8 @@ const place = (lnglat, label, note, icon) => ({ lnglat, icon, label, ...(note ? 
 const tactic = (lnglat, label, note, color) => mark(lnglat, label, note, color, 'lightbulb');
 const clash = uw => ({ at: P(...uw), size: 70 });
 
-const FIELD_ARMY = 'about 10,000 foot and 700 horse by Čornej, 9,000 foot and 700 horse by Bartošek of Drahonice, 6,000 to 8,000 men by Šmahel';
-const LEAGUE = '12,000 to 13,000 foot and about 1,200 horse by Čornej, 10,000 foot and 1,000 horse by Bartošek of Drahonice';
+const FIELD_ARMY = 'about 10,000 foot and 700 horse, 9,000 foot and 700 horse, or 6,000 to 8,000 men';
+const LEAGUE = '12,000 to 13,000 foot and about 1,200 horse, or 10,000 foot and 1,000 horse';
 const R = [0, 515], L = [0, -515], H = [-790, -1090];
 
 const fieldFort = (name, extra = {}) => unit('taborites', 'wagon-fort', R, 480, 300, FIELD, 'field-fort', name, { count: 30, ...extra });
@@ -41,7 +41,7 @@ const fieldFort = (name, extra = {}) => unit('taborites', 'wagon-fort', R, 480, 
 // horse finds a gate open behind the fort (Piccolomini), here on the south-west where its ride ends
 const PURSUIT_GAP = { bearing: 272, wagons: 3 }, BREACH = 200;
 const lordsFort = name => unit('prague', 'wagon-fort', L, 600, 380, LORDS, 'lords-fort', name, { count: 30 });
-const capek = unit('taborites', 'cavalry', [0, 730], 240, 80, FIELD, 'capek', 'Horse of the field armies under Jan Čapek of Sány, about 700 by Bartošek of Drahonice');
+const capek = unit('taborites', 'cavalry', [0, 730], 240, 80, FIELD, 'capek', 'Horse of the field armies under Jan Čapek of Sány, about 700');
 const hidden = unit('prague', 'knights', H, 200, 85, toward(H, R), 'hidden-horse',
   'Horse of the league held below the slope to the brook, out of sight of the field armies: lords who had once fought beside Tábor, '
   + 'among them Jan Malovec of Pacov, Mikuláš of Landštejn and Arnošt of Leskov. Only a few commanders know it is there.');
@@ -49,8 +49,8 @@ const hidden = unit('prague', 'knights', H, 200, 85, toward(H, R), 'hidden-horse
 // --- the afternoon: two wagon forts a kilometre apart, the field armies' guns open fire and fall short ---
 const fort1 = fieldFort('Wagon fort of the Taborite and Orphan field armies at the foot of Lipská hora: 360 to 480 wagons, drawn as 30, chained in '
   + `six rows, with the slope behind it and its right flank on the small Jordán pond by most accounts. Prokop the Great and Prokop the Lesser command ${FIELD_ARMY}.`);
-const guns1 = unit('taborites', 'artillery', [0, 315], 260, 70, FIELD, 'field-guns', 'Guns of the field armies: more than 40 howitzers by Bartošek of Drahonice, 32 by the Zittau chronicler', { count: 6 });
-const lords1 = lordsFort(`Wagon fort of the lords’ league on the plain north-east of Hřiby: 660 to 720 wagons by Čornej, drawn as 30, in 11 or 12 rows under `
+const guns1 = unit('taborites', 'artillery', [0, 315], 260, 70, FIELD, 'field-guns', 'Guns of the field armies: more than 40 howitzers, or 32', { count: 6 });
+const lords1 = lordsFort(`Wagon fort of the lords’ league on the plain north-east of Hřiby: 660 to 720 wagons, drawn as 30, in 11 or 12 rows under `
   + `Jan Černín of Vysoká. Four guns stand at the front, the rest on the flanks. Diviš Bořek of Miletínek commands ${LEAGUE}.`);
 const van1 = unit('prague', 'infantry', [-60, -260], 340, 85, LORDS, 'vanguard',
   'Vanguard of the league under Mikuláš Krchlebec of Krchleby, burgrave of Zvíkov, on foot: Rožmberk men, men of Prácheň and Karlštejn and of Menhart of Hradec');

@@ -36,11 +36,11 @@ const works = [{ side: 'neutral', path: f.path([[-160, 0], [140, 0]]), width: 14
 // the Hussite position, the same in every phase
 const hussites = [
   unit('taborites', 'wagons', 110, 0, 100, 32, NE, 'wagons-end', 'Four war wagons chained wheel to wheel across the end of the dike. Horses cannot pass them, and handguns and crossbows fire through the gaps', { count: 4 }),
-  unit('taborites', 'wagons', -15, 57, 190, 32, SSE, 'wagons-side', 'Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons by the Old Czech Annals', { count: 8 }),
+  unit('taborites', 'wagons', -15, 57, 190, 32, SSE, 'wagons-side', 'Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons', { count: 8 }),
   unit('taborites', 'handguns', 10, 20, 120, 30, SSE, 'handguns', 'Handgunners and crossbowmen behind the wagons'),
-  unit('taborites', 'infantry', 10, -30, 100, 40, SSE, 'hussites', 'The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen, by the Old Czech Annals'),
+  unit('taborites', 'infantry', 10, -30, 100, 40, SSE, 'hussites', 'The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen'),
 ];
-const ROYAL = 'The royalists have more than 2,000 horse by the chronicle of the old Prague collegiate, about 700 by Čornej and Bělina';
+const ROYAL = 'The royalists have more than 2,000 horse, or about 700';
 
 // --- overview: the march from Plzeň, the royalists gather ---
 writePlan(`${G}/010-sudomer`, {

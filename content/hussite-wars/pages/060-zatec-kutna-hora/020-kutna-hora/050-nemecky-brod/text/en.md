@@ -2,10 +2,16 @@
 
 @image kutna-hora-flight-b90e57
 
-Many of those who flee past the town across the frozen Sázava drown when the ice breaks, 548 armoured men by one version of the Old Czech Annals. The versions of the annals count 12,000 or 2,000 royal dead in the flight, and six or seven banners and 540 loaded wagons are taken. [Sigismund](@nemecky-brod-sigismund) escapes into Moravia.
+Many of those who flee past the town across the frozen Sázava drown when the ice breaks, 548 armoured men by one version of a chronicle.\* Its two versions count 12,000 or 2,000 royal dead in the flight, and six or seven banners and 540 loaded wagons are taken. [Sigismund](@nemecky-brod-sigismund) escapes into Moravia.
 
 @image sazava-brod-411e89
 
-Some of the royal commanders hold Německý Brod, and on 9 January a whole day’s assault, with guns firing on both sides, fails. On 10 January, while the garrison is negotiating its surrender, Hussite troops break in without Žižka’s knowledge and kill most of the soldiers and townspeople, about 1,500 by the chronicle of the Old Prague Collegiate, and the town is burned. In March 1423 Žižka calls it a sin and asks his followers to do penance at Německý Brod.
+Some of the royal commanders hold Německý Brod, and on 9 January a whole day’s assault, with guns firing on both sides, fails. On 10 January, while the garrison is negotiating its surrender, Hussite troops break in without Žižka’s knowledge and kill most of the soldiers and townspeople, about 1,500 by one account,\*\* and the town is burned. In March 1423 Žižka calls it a sin and asks his followers to do penance at Německý Brod.
 
 @image brod-walls-100ae8
+
+### Notes
+
+\* The Old Czech Annals, for both.
+
+\*\* The chronicle of the Old Prague Collegiate.

@@ -6,6 +6,10 @@ In the summer of 1421, after the diet of Čáslav, Žižka besieges Rabí, the c
 
 @image zizka-jena-codex-d626c6
 
-The rest of the Pikarts gather on an island in the Nežárka between Veselí nad Lužnicí and Stráž, raid the country round it and burn Kardašova Řečice. Their enemies call them Adamites and say that they go naked and live in free love, and historians such as František Šmahel take these reports to be exaggerated. In October 1421 Žižka storms their fort of Ostrov on the island, at Hamr, and has the forty or so men and women taken there burned.
+The rest of the Pikarts gather on an island in the Nežárka between Veselí nad Lužnicí and Stráž, raid the country round it and burn Kardašova Řečice. Their enemies call them Adamites and say that they go naked and live in free love, and these reports are taken to be exaggerated.\* In October 1421 Žižka storms their fort of Ostrov on the island, at Hamr, and has the forty or so men and women taken there burned.
 
 @image adamites-burning-8bfa77
+
+### Notes
+
+\* Šmahel, among others.

@@ -2,7 +2,7 @@ Ekim 1424’te Žižka’nın ölümünden sonra Orebçiler kendilerine Yetimler
 
 @image retz-walls-19eb16
 
-Táborcu sahra ordusunun başına onun yerine Prokop geçer. Prokop, Eski Kent’te zengin tüccar bir dayısının yanında büyümüş Praglı bir rahiptir ve Holý, Latincesiyle Rasus, yani Tıraşlı diye anılır. Táborcular onu ruhani yöneticileri yapar: Komutan unvanı taşımaz, ama orduyu komutanlarıyla birlikte o yönetir ve 1426’dan itibaren Husçuların önde gelen adamıdır. Sonraki yazarlar ona Büyük Prokop der.
+Táborcu sahra ordusunun başına onun yerine Prokop geçer. Prokop, Eski Kent’te zengin tüccar bir dayısının yanında büyümüş Praglı bir rahiptir ve Holý, Latincesiyle Rasus, yani Tıraşlı diye anılır. Táborcular onu ruhani yöneticileri yapar: Komutan unvanı taşımaz, ama orduyu komutanlarıyla birlikte o yönetir ve 1426’dan itibaren Husçuların önde gelen adamıdır. Sonradan Büyük Prokop diye anılır.
 
 @image prokop-portrait-35cc4a
 

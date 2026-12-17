@@ -2,8 +2,12 @@
 
 @image prague-new-town-hall-f1cf09
 
-Belediye başkanı Jan Podvinský’nin başındaki meclis üyeleri bunu reddeder. Kalabalık binaya saldırır ve içerdekileri pencerelerden atar, dördü meclis üyesi olmak üzere 13 ya da 14 kişi ölür. Dönemin bazı tarihçileri bir pencereden Želivský’ye taş atıldığını anlatır, ancak günümüz tarihçileri saldırıyı önceden hazırlanmış bir eylem sayar. Březovalı Vavřinec, kralın saray adamı Jan Žižka’yı kalabalığın içinde anar.
+Belediye başkanı Jan Podvinský’nin başındaki meclis üyeleri bunu reddeder. Kalabalık binaya saldırır ve içerdekileri pencerelerden atar, dördü meclis üyesi olmak üzere 13 ya da 14 kişi ölür. Bazı anlatılara göre bir pencereden Želivský’ye taş atılır, ancak saldırı önceden hazırlanmış bir eylem sayılır. Bir anlatıya göre kralın saray adamı Jan Žižka da kalabalığın içindedir.\*
 
 @image liebscher-defenestration-f4dea1
 
 Yeni Şehir düzeni sağlamak için dört komutan seçer, Kunratice yakınındaki Nový Hrad kalesindeki kral da 2 Ağustos’ta yeni meclis üyelerini onaylar. Wenceslas 16 Ağustos 1419’da orada ölür. Varisi, Husçuların Hus’un ölümünden sorumlu tuttuğu baba bir kardeşi, Macaristan Kralı ve Romalıların Kralı Sigismund’dur.
+
+### Notlar
+
+\* Březová’lı Vavřinec.

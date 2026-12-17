@@ -2,7 +2,7 @@ After Žižka’s death in October 1424 his Orebites call themselves the Orphans
 
 @image retz-walls-19eb16
 
-Prokop takes his place at the head of the Taborite field army. He is a [Prague](@prague-1425) priest, brought up by a rich merchant uncle in the Old Town, and is called Holý, in Latin Rasus, the Shaven. The Taborites make him their spiritual administrator: he holds no captain’s rank but leads the army with its captains, and from 1426 he is the leading man of the Hussites. Later writers call him Prokop the Great.
+Prokop takes his place at the head of the Taborite field army. He is a [Prague](@prague-1425) priest, brought up by a rich merchant uncle in the Old Town, and is called Holý, in Latin Rasus, the Shaven. The Taborites make him their spiritual administrator: he holds no captain’s rank but leads the army with its captains, and from 1426 he is the leading man of the Hussites. He is later called Prokop the Great.
 
 @image prokop-portrait-35cc4a
 

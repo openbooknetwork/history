@@ -1,6 +1,6 @@
 # tr strings for the battle "trnava-1430".
 # Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
-# default language, and harita build --strict reports them. Regenerate with: harita i18n tr
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n tr
 
 # Orphans and Taborites with men of the New Town of Prague
 battle.sides.0.name: "Prag Yeni Kenti’nin adamlarıyla birlikte Yetimler ve Táborcular"
@@ -8,8 +8,8 @@ battle.sides.0.name: "Prag Yeni Kenti’nin adamlarıyla birlikte Yetimler ve T�
 # About 10,000 by older estimates
 battle.sides.0.strength: "Eski tahminlere göre yaklaşık 10.000"
 
-# About 2,000 killed and as many horses by Bartošek of Drahonice, Velek Koudelník killed
-battle.sides.0.casualties: "Drahoniceli Bartošek’e göre yaklaşık 2.000 ölü ve bir o kadar at, Velek Koudelník öldürülür"
+# About 2,000 killed and as many horses,* Velek Koudelník killed
+battle.sides.0.casualties: "Yaklaşık 2.000 ölü ve bir o kadar at,* Velek Koudelník öldürülür"
 
 # Kingdom of Hungary, with Serbian, Moravian and Czech troops
 battle.sides.1.name: "Sırp, Moravyalı ve Çek birlikleriyle Macaristan Krallığı"
@@ -17,8 +17,8 @@ battle.sides.1.name: "Sırp, Moravyalı ve Çek birlikleriyle Macaristan Krallı
 # 10,000 to 12,000
 battle.sides.1.strength: "10.000 ile 12.000 arası"
 
-# About 6,000 by Hugo Toman
-battle.sides.1.casualties: "Hugo Toman’a göre yaklaşık 6.000"
+# About 6,000*
+battle.sides.1.casualties: "Yaklaşık 6.000*"
 
 # Battle of Trnava
 battle.name: "Trnava Muharebesi"

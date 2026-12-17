@@ -2,4 +2,10 @@ The relief army attacks before noon, up the gentle slope from the brook valley i
 
 @image bellifortis-handgun-9c924b
 
-Between the two lines the knights are shot at from three sides. The Old Czech Annals write that the Hussites fire from the wagons, the howitzers and the field guns until they cut lanes through the attackers. The Thuringian chronicler Johannes Rothe writes that the Hussites pull the nobles from their horses with long hooks, and that the dust is so thick that one man can hardly see another.
+Between the two lines the knights are shot at from three sides. By one account the Hussites fire from the wagons, the howitzers and the field guns until they cut lanes through the attackers.\* By another they pull the nobles from their horses with long hooks, and the dust is so thick that one man can hardly see another.\*\*
+
+### Notes
+
+\* The Old Czech Annals.
+
+\*\* The Thuringian chronicler Johannes Rothe.

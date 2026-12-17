@@ -4,6 +4,10 @@ Prokop splits the army into five columns 8 to 10 km apart and sends them south-w
 
 @image plauen-castle-74d73e
 
-Frederick of Brandenburg, burgrave of Nuremberg and Sigismund’s deputy in the Empire, meets the Hussite captains at Zwernitz castle near Bayreuth on 6 February and again at [Beheimstein](@beheimstein-1430) castle at Pegnitz about 10 February. They agree on ransom from Frederick, Nuremberg and other princes, over 30,000 guilders by Heymann, on a truce to 25 July and on a public hearing of the Four Articles at Nuremberg on 23 April. The army goes home by Cheb, which buys a truce for 900 guilders, and the ride ends in Prague on 21 February. The pope and Sigismund forbid the hearing, and Frederick calls it off.
+Frederick of Brandenburg, burgrave of Nuremberg and Sigismund’s deputy in the Empire, meets the Hussite captains at Zwernitz castle near Bayreuth on 6 February and again at [Beheimstein](@beheimstein-1430) castle at Pegnitz about 10 February. They agree on ransom from Frederick, Nuremberg and other princes, over 30,000 guilders by one count,\* on a truce to 25 July and on a public hearing of the Four Articles at Nuremberg on 23 April. The army goes home by Cheb, which buys a truce for 900 guilders, and the ride ends in Prague on 21 February. The pope and Sigismund forbid the hearing, and Frederick calls it off.
 
 @image frederick-brandenburg-4975a1
+
+### Notes
+
+\* Heymann.

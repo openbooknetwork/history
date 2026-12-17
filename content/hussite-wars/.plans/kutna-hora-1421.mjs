@@ -24,8 +24,8 @@ const bind = f => ({
 });
 const unit = (side, type, uw, width, depth, facing, id, name, extra = {}) => ({ side, type, uw, width, depth, facing, id, name, ...extra });
 
-const ROYAL = 'Sigismund’s army: about 50,000 by the Old Czech Annals, 80,000 Hungarians and 12,000 Austrians by Eberhard Windecke';
-const HUSSITES = 'the Hussites of Tábor, Prague and the towns, a third of the royal army by Thomas Ebendorfer';
+const ROYAL = 'Sigismund’s army: about 50,000, or 80,000 Hungarians and 12,000 Austrians';
+const HUSSITES = 'the Hussites of Tábor, Prague and the towns, a third of the royal army by one count';
 
 // --- overview: the marches of December 1421 ---
 writePlan(`${G}/010-kutna-hora`, {
@@ -69,11 +69,11 @@ const fort = unit('taborites', 'wagon-fort', [0, 0], 560, 340, 270, 'fort',
 const guns = unit('taborites', 'artillery', [0, -95], 240, 55, 270, 'guns', 'Guns and handguns on the western side of the fort, facing the royal army');
 const foot = unit('taborites', 'infantry', [0, 60], 320, 70, 270, 'foot', 'Hussite foot with flails, halberds and pikes, the men of Kutná Hora who marched out with them among them');
 const main = unit('hungary', 'knights', [0, -850], 650, 200, 90, 'main-body',
-  `The largest royal body, Hungarian horse and foot with many hundreds of oxen and cows driven among them as cover against the guns, by Laurence of Březová. ${ROYAL}`);
+  `The largest royal body, Hungarian horse and foot with many hundreds of oxen and cows driven among them as cover against the guns, by one account. ${ROYAL}`);
 const nw = unit('hungary', 'cavalry', [700, -560], 380, 130, 135, 'hungarians', 'Hungarian horse under Pippo Spano');
 const sw = unit('austria', 'knights', [-850, -650], 380, 130, 45, 'austrians', 'Austrian men at arms sent by Duke Albert V');
 const south = unit('royalists', 'cavalry', [-820, 80], 380, 130, 0, 'lords', 'Moravian lords and the Catholic lords of Bohemia');
-const inTown = unit('hungary', 'infantry', [200, 950], 320, 110, 180, 'in-town', 'Royal troops in Kutná Hora, many hundreds let in through the Kolín gate by exiles from the town, by Laurence of Březová');
+const inTown = unit('hungary', 'infantry', [200, 950], 320, 110, 180, 'in-town', 'Royal troops in Kutná Hora, many hundreds let in through the Kolín gate by exiles from the town, by one account');
 // the point on the ring at u, d metres outside it
 const edge = (u, d = 0) => [u, -170 * Math.sqrt(Math.max(0, 1 - (u / 280) ** 2)) - d];
 const ATTACK = 'The royal bodies charge the wagons and are driven back by the guns, until night';
@@ -142,12 +142,12 @@ const nb = frame([15.2195, 49.9915], 0), N = bind(nb);
 const nbBox = [15.2, 49.9685, 15.245, 49.9975];
 const advance = 170, wagonsAt = [-620, 150];
 const wagons = unit('taborites', 'wagons', wagonsAt, 560, 220, (advance + 90) % 360, 'wagons',
-  'The Hussite army of Taborites, Praguers and Orebites with its wagons, and the men raised round Jičín and Turnov. The chronicles do not record how the wagons stood at Nebovidy. Fewer wagons are drawn than there were.',
+  'The Hussite army of Taborites, Praguers and Orebites with its wagons, and the men raised round Jičín and Turnov. How the wagons stood at Nebovidy is not recorded. Fewer wagons are drawn than there were.',
   { rows: 4, count: 8 });
 const nbFoot = unit('taborites', 'infantry', [-1150, -60], 380, 90, advance, 'foot', 'Hussite foot attacking the height');
 const prague = unit('prague', 'infantry', [-1150, 560], 320, 90, advance, 'praguers', 'Prague foot');
 const vanguard = unit('hungary', 'knights', [-1660, 320], 820, 220, 350, 'vanguard',
-  'The royal vanguard, mostly Hungarians, on the rising ground south of the village. It cannot form a line before the Hussites are on it. The royal troops stood on the hills “so thick that it looked like a forest”, by the Old Czech Annals');
+  'The royal vanguard, mostly Hungarians, on the rising ground south of the village. It cannot form a line before the Hussites are on it. The royal troops stood on the hills “so thick that it looked like a forest”, by one account');
 const NB_ATTACK = 'The Hussites attack before the vanguard can form a line';
 writePlan(`${G}/040-nebovidy`, {
   bbox: nbBox,
@@ -209,7 +209,7 @@ writePlan(`${G}/050-nemecky-brod`, {
   },
   markers: {
     'nemecky-brod-habry': B.mark([5900, -3000], 'Road from Habry', 'Royal stand broken there, 8 January', 'hungary', 'flag'),
-    'nemecky-brod-ice': B.mark([560, -3100], 'Ice on the Sázava', '548 drown, by the Old Czech Annals', 'hungary', 'skull'),
+    'nemecky-brod-ice': B.mark([560, -3100], 'Ice on the Sázava', '548 drown, by one account', 'hungary', 'skull'),
     'nemecky-brod-town': B.mark([300, 1000], 'Německý Brod', 'Stormed 10 January', 'hungary', 'skull'),
     'nemecky-brod-zizka': B.mark([4600, -300], 'Jan Žižka', 'Puts out the fire, then pursues', 'taborites'),
     'nemecky-brod-sigismund': B.mark([-1900, 400], 'Sigismund', 'Escapes into Moravia', 'hungary'),

@@ -2,8 +2,12 @@
 
 @image oldrich-rozmberk-0b9d28
 
-Žižka, Passau’ya giden tuz yolu üzerindeki Alman kasabası Prachatice’yi ilk kez 25 Nisan 1420’de alır. Eylülde kasabanın Katolik kentlileri geri döner ve Husçulardan iki ya da üç kişiyi yakar. Žižka 12 Kasım’da yeniden gelir ve kasaba koşullu teslimi reddedince onu saldırıyla ele geçirir. Vavřinec z Březové’ye göre sokaklarda 135 erkek öldürülür, 85’i Aziz Yakup Kilisesi’nin sakristisine kapatılıp yakılır, kadınlar ve çocuklar kasabadan çıkarılır.
+Žižka, Passau’ya giden tuz yolu üzerindeki Alman kasabası Prachatice’yi ilk kez 25 Nisan 1420’de alır. Eylülde kasabanın Katolik kentlileri geri döner ve Husçulardan iki ya da üç kişiyi yakar. Žižka 12 Kasım’da yeniden gelir ve kasaba koşullu teslimi reddedince onu saldırıyla ele geçirir. Bir anlatıya göre sokaklarda 135 erkek öldürülür, 85’i Aziz Yakup Kilisesi’nin sakristisine kapatılıp yakılır, kadınlar ve çocuklar kasabadan çıkarılır.\*
 
 @image prachatice-gate-edb25c
 
 Eylül 1420’de Táborcu rahipler Pelhřimovlu Mikuláš’ı piskopos seçer. 18 Kasım’da Písek’te Žižka Rožmberklı Oldřich ile ateşkes yapar ve [Tábor](@tabor-1421) yakınlarındaki Rožmberk kaleleri Příběnice ile Příběničky Táborcuların eline geçer. Tábor’un dört komutanından biri olan Husili Mikuláš aralık ayında attan düşerek ölür ve Žižka Táborcuların önderi olur.
+
+### Notlar
+
+\* Rakamlar: Březová’lı Vavřinec.

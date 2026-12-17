@@ -33,9 +33,9 @@ const blockhouses = [
   unit('taborites', 'fort', -95, 0, 80, 80, EAST, 'blockhouses', 'Two timber blockhouses that Žižka has built on the western end of the ridge, next to the gallows'),
   unit('taborites', 'fort', -10, 0, 70, 70, EAST, 'blockhouses', 'Two timber blockhouses that Žižka has built on the western end of the ridge, next to the gallows'),
 ];
-const DEFENDERS = 'Žižka’s men in the works: 26 men, two women and a girl by Laurence of Březová, with stones, spears and flails';
+const DEFENDERS = 'Žižka’s men in the works: 26 men, two women and a girl by one count, with stones, spears and flails';
 const defenders = unit('taborites', 'infantry', 55, 0, 130, 45, EAST, 'defenders', DEFENDERS);
-const MEISSEN = 'The men of Meissen and the Austrians under Heinrich of Isenburg: 7,000 to 8,000 horse by Laurence of Březová';
+const MEISSEN = 'The men of Meissen and the Austrians under Heinrich of Isenburg: 7,000 to 8,000 horse by one count';
 
 // --- overview: Prague under siege ---
 writePlan(`${G}/010-vitkov`, {
@@ -107,8 +107,8 @@ writePlan(`${G}/040-vitkov-flank`, {
     units: [
       ...blockhouses, defenders,
       unit('empire', 'fort', 300, 110, 50, 50, EAST, 'tower', 'The vineyard tower'),
-      unit('prague', 'infantry', 420, 120, 170, 50, NORTH, 'peasants', 'Peasants without armour, with flails, led out of the city by a priest carrying the sacrament. Several hundred by the Old Czech Annals'),
-      unit('prague', 'archers', 170, 150, 130, 40, NORTH, 'shooters', 'About 50 shooters from the city, by Laurence of Březová'),
+      unit('prague', 'infantry', 420, 120, 170, 50, NORTH, 'peasants', 'Peasants without armour, with flails, led out of the city by a priest carrying the sacrament. Several hundred by one account'),
+      unit('prague', 'archers', 170, 150, 130, 40, NORTH, 'shooters', 'About 50 shooters from the city'),
       unit('empire', 'infantry', 500, -420, 220, 80, NORTH, 'meissen-fled', 'Men of Meissen who got down the slope alive'),
       at('empire', 'knights', [14.45, 50.0986], 350, 90, 160, 'spital-field', 'The crusader horse, fleeing back across the river'),
     ],
@@ -123,7 +123,7 @@ writePlan(`${G}/040-vitkov-flank`, {
   markers: {
     'vitkov-flank-priest': mark(560, 280, 'Priest with the sacrament', 'Leads the sally from the city', 'prague'),
     'vitkov-flank-isenburg': mark(250, -300, 'Heinrich of Isenburg', 'Mortally wounded', 'empire', 'skull'),
-    'vitkov-flank-dead': mark(800, -330, 'Crusaders', 'About 300 dead, by Laurence', 'empire', 'skull'),
+    'vitkov-flank-dead': mark(800, -330, 'Crusaders', 'About 300 dead', 'empire', 'skull'),
     'vitkov-flank-flank': tactic(-100, 320, 'Flank attack', 'Up the vineyards into their flank', 'prague'),
     'vitkov-flank-edge': tactic(-200, -300, 'Steep slope', 'Pushed over the northern edge', 'prague'),
   },

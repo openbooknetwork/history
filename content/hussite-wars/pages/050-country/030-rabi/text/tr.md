@@ -6,6 +6,10 @@ Ocak 1421’de, Efkaristiya’nın ekmeğini ve şarabını yalnızca birer işa
 
 @image zizka-jena-codex-d626c6
 
-Pikartların geri kalanı Veselí nad Lužnicí ile Stráž arasında, Nežárka ırmağındaki bir adada toplanır, çevreye baskınlar yapar ve Kardašova Řečice’yi yakar. Düşmanları onlara Ademciler der ve çıplak dolaştıklarını, serbest aşk yaşadıklarını anlatır, František Šmahel gibi tarihçiler ise bu anlatımları abartılı bulur. Ekim 1421’de Žižka adadaki Ostrov tahkimatını Hamr yakınlarında saldırıyla alır ve orada esir düşen kırk kadar kadın ve erkeği yaktırır.
+Pikartların geri kalanı Veselí nad Lužnicí ile Stráž arasında, Nežárka ırmağındaki bir adada toplanır, çevreye baskınlar yapar ve Kardašova Řečice’yi yakar. Düşmanları onlara Ademciler der ve çıplak dolaştıklarını, serbest aşk yaşadıklarını anlatır, bu anlatımlar ise abartılı sayılır.\* Ekim 1421’de Žižka adadaki Ostrov tahkimatını Hamr yakınlarında saldırıyla alır ve orada esir düşen kırk kadar kadın ve erkeği yaktırır.
 
 @image adamites-burning-8bfa77
+
+### Notlar
+
+\* Başkalarıyla birlikte Šmahel.

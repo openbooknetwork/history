@@ -2,8 +2,12 @@ Birliğin arabalarına yaklaşık 80 metre kala öncü durur ve geri döner, ara
 
 @image lipany-breach-ef371f
 
-Aynı anda gizlenen atlılar bir yay çizerek sahra ordularının kalesine gelir, kalenin açık durduğu yerde sekiz arabayı devirir ve içeri dalar. Aeneas Silvius Piccolomini, savunanların daha önce hiç bir araba kalesinin içinde atlı görmediğini yazar. Büyük Prokop ile Küçük Prokop arabaların üzerinde savaşırken öldürülür, Dubálı Jan Roháč esir alınır. [Sánylı Jan Čapek](@lipany-rout-capek) ile Ondřej Keřský atlılarla birlikte Kolín’e gider, son gruplar akşam saat 8 dolaylarında teslim olur.
+Aynı anda gizlenen atlılar bir yay çizerek sahra ordularının kalesine gelir, kalenin açık durduğu yerde sekiz arabayı devirir ve içeri dalar. Bir anlatıya göre savunanlar daha önce hiç bir araba kalesinin içinde atlı görmemiştir.\* Büyük Prokop ile Küçük Prokop arabaların üzerinde savaşırken öldürülür, Dubálı Jan Roháč esir alınır. [Sánylı Jan Čapek](@lipany-rout-capek) ile Ondřej Keřský atlılarla birlikte Kolín’e gider, son gruplar akşam saat 8 dolaylarında teslim olur.
 
 @image lipany-capek-51e7d6
 
-Çek tarihçiler sahra ordularının kaybını muharebede öldürülen yaklaşık 1.300 kişi ve o akşam yakındaki köylerin ambarlarında yakılan yaklaşık 700 esir olarak verir. Piccolomini’nin anlatımına göre esirler, savaşta paralı hizmet vaadiyle ambarlara çağrılmıştır. İki yabancı kaynak birliğin kaybını 200 ya da 500 olarak verir. Yazılı kaynaklar bundan sonra Yetimlerin sahra ordusundan neredeyse hiç söz etmez.
+Sahra orduları muharebede yaklaşık 1.300 ölü verir, o akşam da yaklaşık 700 esir yakındaki köylerin ambarlarında yakılır. Bir anlatıya göre esirler, savaşta paralı hizmet vaadiyle ambarlara çağrılır.\* İki yabancı kaynağa göre birliğin kaybı 200 ya da 500’dür. Yazılı kaynaklar bundan sonra Yetimlerin sahra ordusundan neredeyse hiç söz etmez.
+
+### Notlar
+
+\* Aeneas Silvius Piccolomini.

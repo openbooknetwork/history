@@ -1,6 +1,6 @@
 # tr strings for the story "hussite-wars".
 # Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
-# default language, and harita build --strict reports them. Regenerate with: harita i18n tr
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n tr
 
 # Before 1415: Bohemia
 groups.bohemia.title: "1415 öncesi: Bohemya"
@@ -503,8 +503,8 @@ markers.vitkov-flank-priest.note: "Şehirden çıkışı yönetir"
 # Mortally wounded
 markers.vitkov-flank-isenburg.note: "Ölümcül biçimde yaralanır"
 
-# About 300 dead, by Laurence
-markers.vitkov-flank-dead.note: "Vavřinec’e göre 300 kadar ölü"
+# About 300 dead
+markers.vitkov-flank-dead.note: "300 kadar ölü"
 
 # Up the vineyards into their flank
 markers.vitkov-flank-flank.note: "Bağlardan yukarı, yanlarına"
@@ -695,8 +695,8 @@ routes.zizka-1422.name: "Žižka Kutná Hora’dan Habry üzerinden Německý Br
 # Royal stand broken there, 8 January
 markers.nemecky-brod-habry.note: "Kraliyet direnişi orada kırılır, 8 Ocak"
 
-# 548 drown, by the Old Czech Annals
-markers.nemecky-brod-ice.note: "Eski Çek Yıllıkları’na göre 548 kişi boğulur"
+# 548 drown, by one account
+markers.nemecky-brod-ice.note: "Bir anlatıya göre 548 kişi boğulur"
 
 # Stormed 10 January
 markers.nemecky-brod-town.note: "10 Ocak’ta saldırıyla alınır"
@@ -725,14 +725,14 @@ markers.nemecky-brod-1423.note: "Žižka’nın birliğinin toplantısı, 7–8 
 # Its men join Žižka under Diviš Bořek
 markers.hradec-kralove-1423.note: "Halkı Diviš Bořek komutasında Žižka’ya katılır"
 
-# The march into Upper Hungary as the Old Czech Annals tell it, a record written after 1525
-routes.zizka-1423-hungary.name: "Eski Çek Yıllıkları’nın anlattığı Yukarı Macaristan yürüyüşü, 1525’ten sonra yazılmış bir kayıt"
+# The march into Upper Hungary as one account tells it, a record written after 1525
+routes.zizka-1423-hungary.name: "Bir anlatıya göre Yukarı Macaristan yürüyüşü, 1525’ten sonra yazılmış bir kayıt"
 
 # Žižka marches into Moravia and lays siege to Jihlava and Telč, September 1423
 routes.zizka-1423-moravia.name: "Žižka Moravya’ya yürür ve Jihlava ile Telč’i kuşatma altına alır, Eylül 1423"
 
-# The retreat with the wagons as the Old Czech Annals tell it
-routes.zizka-1423-retreat.name: "Eski Çek Yıllıkları’nın anlattığı arabalarla geri çekiliş"
+# The retreat with the wagons as one account tells it
+routes.zizka-1423-retreat.name: "Bir anlatıya göre arabalarla geri çekiliş"
 
 # Peace of Tábor and Prague, 26 June
 markers.konopiste-1423.note: "Tábor ile Prag barışı, 26 Haziran"
@@ -743,8 +743,8 @@ markers.strachuv-dvur-1423.note: "Žižka Diviš Bořek’i yener, 4 Ağustos"
 # Jihlava and Telč besieged, September
 markers.jihlava-1423.note: "Jihlava ve Telč kuşatılır, Eylül"
 
-# Furthest point in the Old Czech Annals
-markers.upper-hungary-1423.note: "Eski Çek Yıllıkları’nda en uç nokta"
+# Furthest point by one account
+markers.upper-hungary-1423.note: "Bir anlatıya göre en uç nokta"
 
 # Žižka marches from Hradec Králové by Jaroměř up the Úpa to Skalice, January 1424
 routes.zizka-1424-skalice.name: "Žižka Hradec Králové’den Jaroměř üzerinden Úpa boyunca Skalice’ye yürür, Ocak 1424"
@@ -1292,8 +1292,8 @@ markers.vilemov-1469.note: "Jiří, Matthias’ın etrafını sarar, 1469"
 # Matthias elected king, 3 May 1469
 markers.olomouc-1469.note: "Matthias kral seçilir, 3 Mayıs 1469"
 
-# First burial, by the Old Czech Annals
-markers.hradec-1424.note: "Eski Çek Yıllıkları’na göre ilk mezarı"
+# First burial, by one account
+markers.hradec-1424.note: "Bir anlatıya göre ilk mezarı"
 
 # Grave destroyed 1623, skull found 1910
 markers.caslav-1424.note: "Mezar 1623’te yıkılır, kafatası 1910’da bulunur"
@@ -1403,14 +1403,14 @@ emblems.sudomer-dike.dike: "Markovec ile Škaredý arasındaki, birkaç metre ge
 # Four war wagons chained wheel to wheel across the end of the dike. Horses cannot pass them, and handguns and crossbows fire through the gaps
 emblems.sudomer-dike.wagons-end: "Setin ucunda enlemesine, tekerlek tekerleğe zincirlenmiş dört savaş arabası. Atlar onları geçemez, el topları ve arbaletler aradaki boşluklardan ateş eder"
 
-# Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons by the Old Czech Annals
-emblems.sudomer-dike.wagons-side: "Set boyunca zincirlenmiş, açık yanda boşaltılmış gölete bakan sekiz savaş arabası. Eski Çek Yıllıkları’na göre Husçuların 12 arabası vardır"
+# Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons
+emblems.sudomer-dike.wagons-side: "Set boyunca zincirlenmiş, açık yanda boşaltılmış gölete bakan sekiz savaş arabası. Husçuların 12 arabası vardır"
 
 # Handgunners and crossbowmen behind the wagons
 emblems.sudomer-dike.handguns: "Arabaların arkasında el topçuları ve arbaletçiler"
 
-# The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen, by the Old Czech Annals
-emblems.sudomer-dike.hussites: "Dolany’li Břeněk Švihovský ve Jan Žižka komutasında Plzeňli Husçular: Eski Çek Yıllıkları’na göre kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, savaş dövenleri, mızraklar ve teberler, bir de 9 atlı"
+# The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen
+emblems.sudomer-dike.hussites: "Dolany’li Břeněk Švihovský ve Jan Žižka komutasında Plzeňli Husçular: kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, savaş dövenleri, mızraklar ve teberler, bir de 9 atlı"
 
 # Hospitallers of the commandery of Strakonice under Jindřich of Hradec, about 300 horse
 emblems.sudomer-dike.hospitallers: "Hradec’li Jindřich komutasında Strakonice komturluğunun Hospitalierleri, 300 kadar atlı"
@@ -1418,8 +1418,8 @@ emblems.sudomer-dike.hospitallers: "Hradec’li Jindřich komutasında Strakonic
 # The Iron Lords under Petr Konopišťský of Šternberk and Mikeš Divůček of Jemniště, mintmaster of Kutná Hora, about 400 horse
 emblems.sudomer-dike.iron-lords: "Šternberk’li Petr Konopišťský ile Kutná Hora darphane ustası Jemniště’li Mikeš Divůček komutasında Demir Beyler, 400 kadar atlı"
 
-# The Landfrieden of Plzeň under Bohuslav of Švamberk. The royalists have more than 2,000 horse by the chronicle of the old Prague collegiate, about 700 by Čornej and Bělina
-emblems.sudomer-dike.landfrieden: "Švamberk’li Bohuslav komutasında Plzeň Barış Birliği. Kral yanlılarının, Kronika starého pražského kolegiáta’ya göre 2.000’i aşkın, Čornej ile Bělina’ya göre 700 kadar atlısı vardır"
+# The Landfrieden of Plzeň under Bohuslav of Švamberk. The royalists have more than 2,000 horse, or about 700
+emblems.sudomer-dike.landfrieden: "Švamberk’li Bohuslav komutasında Plzeň Barış Birliği. Kral yanlılarının 2.000’i aşkın ya da 700 kadar atlısı vardır"
 
 # The Hospitallers follow the same way round the pond
 emblems.sudomer-dike.hospitallers-ride: "Hospitalierler göletin çevresinden aynı yolu izler"
@@ -1448,14 +1448,14 @@ emblems.sudomer-dismount.dike: "Markovec ile Škaredý arasındaki, birkaç metr
 # Four war wagons chained wheel to wheel across the end of the dike. Horses cannot pass them, and handguns and crossbows fire through the gaps
 emblems.sudomer-dismount.wagons-end: "Setin ucunda enlemesine, tekerlek tekerleğe zincirlenmiş dört savaş arabası. Atlar onları geçemez, el topları ve arbaletler aradaki boşluklardan ateş eder"
 
-# Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons by the Old Czech Annals
-emblems.sudomer-dismount.wagons-side: "Set boyunca zincirlenmiş, açık yanda boşaltılmış gölete bakan sekiz savaş arabası. Eski Çek Yıllıkları’na göre Husçuların 12 arabası vardır"
+# Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons
+emblems.sudomer-dismount.wagons-side: "Set boyunca zincirlenmiş, açık yanda boşaltılmış gölete bakan sekiz savaş arabası. Husçuların 12 arabası vardır"
 
 # Handgunners and crossbowmen behind the wagons
 emblems.sudomer-dismount.handguns: "Arabaların arkasında el topçuları ve arbaletçiler"
 
-# The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen, by the Old Czech Annals
-emblems.sudomer-dismount.hussites: "Dolany’li Břeněk Švihovský ve Jan Žižka komutasında Plzeňli Husçular: Eski Çek Yıllıkları’na göre kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, savaş dövenleri, mızraklar ve teberler, bir de 9 atlı"
+# The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen
+emblems.sudomer-dismount.hussites: "Dolany’li Břeněk Švihovský ve Jan Žižka komutasında Plzeňli Husçular: kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, savaş dövenleri, mızraklar ve teberler, bir de 9 atlı"
 
 # The Hospitallers charge along the dike, a few horses wide, and are shot down before the wagons
 emblems.sudomer-dismount.hospitallers: "Hospitalierler birkaç at genişliğinde set boyunca hücum eder ve arabaların önünde vurulup düşer"
@@ -1466,8 +1466,8 @@ emblems.sudomer-dismount.iron-lords-foot: "Tam zırhla yaya, çamurun içinden a
 # Their horses, sunk in the mud of the drained pond
 emblems.sudomer-dismount.iron-lords-horses: "Atları, boşaltılmış göletin çamuruna batmış"
 
-# The Landfrieden of Plzeň under Bohuslav of Švamberk. The royalists have more than 2,000 horse by the chronicle of the old Prague collegiate, about 700 by Čornej and Bělina
-emblems.sudomer-dismount.landfrieden: "Švamberk’li Bohuslav komutasında Plzeň Barış Birliği. Kral yanlılarının, Kronika starého pražského kolegiáta’ya göre 2.000’i aşkın, Čornej ile Bělina’ya göre 700 kadar atlısı vardır"
+# The Landfrieden of Plzeň under Bohuslav of Švamberk. The royalists have more than 2,000 horse, or about 700
+emblems.sudomer-dismount.landfrieden: "Švamberk’li Bohuslav komutasında Plzeň Barış Birliği. Kral yanlılarının 2.000’i aşkın ya da 700 kadar atlısı vardır"
 
 # The Hospitallers ride at the end of the dike
 emblems.sudomer-dismount.hospitallers-charge: "Hospitalierler setin ucuna hücum eder"
@@ -1502,14 +1502,14 @@ emblems.sudomer-dusk.dike: "Markovec ile Škaredý arasındaki, birkaç metre ge
 # Four war wagons chained wheel to wheel across the end of the dike. Horses cannot pass them, and handguns and crossbows fire through the gaps
 emblems.sudomer-dusk.wagons-end: "Setin ucunda enlemesine, tekerlek tekerleğe zincirlenmiş dört savaş arabası. Atlar onları geçemez, el topları ve arbaletler aradaki boşluklardan ateş eder"
 
-# Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons by the Old Czech Annals
-emblems.sudomer-dusk.wagons-side: "Set boyunca zincirlenmiş, açık yanda boşaltılmış gölete bakan sekiz savaş arabası. Eski Çek Yıllıkları’na göre Husçuların 12 arabası vardır"
+# Eight war wagons chained along the dike, facing the drained pond on the open side. The Hussites have 12 wagons
+emblems.sudomer-dusk.wagons-side: "Set boyunca zincirlenmiş, açık yanda boşaltılmış gölete bakan sekiz savaş arabası. Husçuların 12 arabası vardır"
 
 # Handgunners and crossbowmen behind the wagons
 emblems.sudomer-dusk.handguns: "Arabaların arkasında el topçuları ve arbaletçiler"
 
-# The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen, by the Old Czech Annals
-emblems.sudomer-dusk.hussites: "Dolany’li Břeněk Švihovský ve Jan Žižka komutasında Plzeňli Husçular: Eski Çek Yıllıkları’na göre kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, savaş dövenleri, mızraklar ve teberler, bir de 9 atlı"
+# The Hussites from Plzeň under Břeněk Švihovský of Dolany and Jan Žižka: about 400 on foot with women and children, flails, spears and halberds, and 9 horsemen
+emblems.sudomer-dusk.hussites: "Dolany’li Břeněk Švihovský ve Jan Žižka komutasında Plzeňli Husçular: kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, savaş dövenleri, mızraklar ve teberler, bir de 9 atlı"
 
 # The Hospitallers fall back, carrying Jindřich of Hradec wounded
 emblems.sudomer-dusk.hospitallers: "Hospitalierler yaralı Hradec’li Jindřich’i taşıyarak geri çekilir"
@@ -1601,14 +1601,14 @@ emblems.vitkov-works.ditches: "Sırtın, ancak birkaç atlının yan yana sığd
 # Two timber blockhouses that Žižka has built on the western end of the ridge, next to the gallows
 emblems.vitkov-works.blockhouses: "Žižka’nın sırtın batı ucunda, darağacının yanında yaptırdığı iki ahşap blokhaus"
 
-# Žižka’s men in the works: 26 men, two women and a girl by Laurence of Březová, with stones, spears and flails
-emblems.vitkov-works.defenders: "Tahkimattaki Žižka’nın adamları: Březová’lı Vavřinec’e göre 26 erkek, iki kadın ve bir kız, taşlar, mızraklar ve savaş dövenleriyle"
+# Žižka’s men in the works: 26 men, two women and a girl by one count, with stones, spears and flails
+emblems.vitkov-works.defenders: "Tahkimattaki Žižka’nın adamları: bir sayıma göre 26 erkek, iki kadın ve bir kız, taşlar, mızraklar ve savaş dövenleriyle"
 
 # A watchtower in the vineyards on the south slope
 emblems.vitkov-works.tower: "Güney yamaçtaki bağlarda bir gözetleme kulesi"
 
-# The men of Meissen and the Austrians under Heinrich of Isenburg: 7,000 to 8,000 horse by Laurence of Březová
-emblems.vitkov-works.meissen: "Isenburg’lu Heinrich komutasında Meissenliler ve Avusturyalılar: Březová’lı Vavřinec’e göre 7.000 ile 8.000 atlı"
+# The men of Meissen and the Austrians under Heinrich of Isenburg: 7,000 to 8,000 horse by one count
+emblems.vitkov-works.meissen: "Isenburg’lu Heinrich komutasında Meissenliler ve Avusturyalılar: bir sayıma göre 7.000 ile 8.000 atlı"
 
 # Crusader horse on the Spital field, many thousands, ready to attack the city
 emblems.vitkov-works.spital-field: "Hastane Tarlası’nda şehre saldırmaya hazır binlerce haçlı atlısı"
@@ -1640,8 +1640,8 @@ emblems.vitkov-assault.ditches: "Sırtın, ancak birkaç atlının yan yana sı�
 # Two timber blockhouses that Žižka has built on the western end of the ridge, next to the gallows
 emblems.vitkov-assault.blockhouses: "Žižka’nın sırtın batı ucunda, darağacının yanında yaptırdığı iki ahşap blokhaus"
 
-# Žižka’s men in the works: 26 men, two women and a girl by Laurence of Březová, with stones, spears and flails
-emblems.vitkov-assault.defenders: "Tahkimattaki Žižka’nın adamları: Březová’lı Vavřinec’e göre 26 erkek, iki kadın ve bir kız, taşlar, mızraklar ve savaş dövenleriyle"
+# Žižka’s men in the works: 26 men, two women and a girl by one count, with stones, spears and flails
+emblems.vitkov-assault.defenders: "Tahkimattaki Žižka’nın adamları: bir sayıma göre 26 erkek, iki kadın ve bir kız, taşlar, mızraklar ve savaş dövenleriyle"
 
 # The vineyard tower, taken by the crusaders
 emblems.vitkov-assault.tower: "Haçlıların ele geçirdiği bağ kulesi"
@@ -1652,8 +1652,8 @@ emblems.vitkov-assault.meissen-foot: "Yaya Meissenliler: borular çalarak hendek
 # Their horses, held behind on the ridge
 emblems.vitkov-assault.meissen-horses: "Atları, sırtta geride tutuluyor"
 
-# The rest of the Meissen horse, waiting on the ridge. The men of Meissen and the Austrians under Heinrich of Isenburg: 7,000 to 8,000 horse by Laurence of Březová
-emblems.vitkov-assault.meissen: "Meissen atlılarının geri kalanı sırtta bekler. Isenburg’lu Heinrich komutasında Meissenliler ve Avusturyalılar: Březová’lı Vavřinec’e göre 7.000 ile 8.000 atlı"
+# The rest of the Meissen horse, waiting on the ridge. The men of Meissen and the Austrians under Heinrich of Isenburg: 7,000 to 8,000 horse by one count
+emblems.vitkov-assault.meissen: "Meissen atlılarının geri kalanı sırtta bekler. Isenburg’lu Heinrich komutasında Meissenliler ve Avusturyalılar: bir sayıma göre 7.000 ile 8.000 atlı"
 
 # Crusader horse on the Spital field, many thousands
 emblems.vitkov-assault.spital-field: "Hastane Tarlası’nda binlerce haçlı atlısı"
@@ -1682,17 +1682,17 @@ emblems.vitkov-flank.ditches: "Sırtın, ancak birkaç atlının yan yana sığd
 # Two timber blockhouses that Žižka has built on the western end of the ridge, next to the gallows
 emblems.vitkov-flank.blockhouses: "Žižka’nın sırtın batı ucunda, darağacının yanında yaptırdığı iki ahşap blokhaus"
 
-# Žižka’s men in the works: 26 men, two women and a girl by Laurence of Březová, with stones, spears and flails
-emblems.vitkov-flank.defenders: "Tahkimattaki Žižka’nın adamları: Březová’lı Vavřinec’e göre 26 erkek, iki kadın ve bir kız, taşlar, mızraklar ve savaş dövenleriyle"
+# Žižka’s men in the works: 26 men, two women and a girl by one count, with stones, spears and flails
+emblems.vitkov-flank.defenders: "Tahkimattaki Žižka’nın adamları: bir sayıma göre 26 erkek, iki kadın ve bir kız, taşlar, mızraklar ve savaş dövenleriyle"
 
 # The vineyard tower
 emblems.vitkov-flank.tower: "Bağ kulesi"
 
-# Peasants without armour, with flails, led out of the city by a priest carrying the sacrament. Several hundred by the Old Czech Annals
-emblems.vitkov-flank.peasants: "Kutsal ekmeği taşıyan bir rahibin şehirden çıkardığı, zırhsız, savaş dövenli köylüler. Eski Çek Yıllıkları’na göre birkaç yüz kişi"
+# Peasants without armour, with flails, led out of the city by a priest carrying the sacrament. Several hundred by one account
+emblems.vitkov-flank.peasants: "Kutsal ekmeği taşıyan bir rahibin şehirden çıkardığı, zırhsız, savaş dövenli köylüler. Bir anlatıya göre birkaç yüz kişi"
 
-# About 50 shooters from the city, by Laurence of Březová
-emblems.vitkov-flank.shooters: "Březová’lı Vavřinec’e göre şehirden gelen 50 kadar nişancı"
+# About 50 shooters from the city
+emblems.vitkov-flank.shooters: "Şehirden gelen 50 kadar nişancı"
 
 # Men of Meissen who got down the slope alive
 emblems.vitkov-flank.meissen-fled: "Yamaçtan sağ inebilen Meissenliler"
@@ -1775,8 +1775,8 @@ emblems.kutna-hora-ring.vrchlice: "Kentin altındaki vadisinde Vrchlice deresi"
 # Kutná Hora, the silver town, drawn after the outline of the medieval town
 emblems.kutna-hora-ring.walls: "Gümüş kenti Kutná Hora, ortaçağ kentinin sınırlarına göre çizilmiştir"
 
-# Wagon fort of the Hussites of Tábor, Prague and the towns, a third of the royal army by Thomas Ebendorfer. The wagons stand chained wheel to wheel, guns and handguns fire through the gaps, flails and halberds hold them. The number of wagons is not recorded, 36 are drawn.
-emblems.kutna-hora-ring.fort: "Tábor, Prag ve kentlerin Husçuları, Thomas Ebendorfer’e göre kraliyet ordusunun üçte biri kadar araba kalesi. Arabalar tekerlek tekerleğe zincirlenmiştir, toplar ve el topları aralıklardan ateş eder, savaş dövenleri ve teberler aralıkları tutar. Araba sayısı kaydedilmemiştir, 36 araba çizilmiştir."
+# Wagon fort of the Hussites of Tábor, Prague and the towns, a third of the royal army by one count. The wagons stand chained wheel to wheel, guns and handguns fire through the gaps, flails and halberds hold them. The number of wagons is not recorded, 36 are drawn.
+emblems.kutna-hora-ring.fort: "Tábor, Prag ve kentlerin Husçuları, bir sayıma göre kraliyet ordusunun üçte biri kadar araba kalesi. Arabalar tekerlek tekerleğe zincirlenmiştir, toplar ve el topları aralıklardan ateş eder, savaş dövenleri ve teberler aralıkları tutar. Araba sayısı kaydedilmemiştir, 36 araba çizilmiştir."
 
 # Guns and handguns on the western side of the fort, facing the royal army
 emblems.kutna-hora-ring.guns: "Kalenin batı yanında, kraliyet ordusuna dönük toplar ve el topları"
@@ -1784,8 +1784,8 @@ emblems.kutna-hora-ring.guns: "Kalenin batı yanında, kraliyet ordusuna dönük
 # Hussite foot with flails, halberds and pikes, the men of Kutná Hora who marched out with them among them
 emblems.kutna-hora-ring.foot: "Savaş dövenleri, teberler ve kargılarla Husçu yayalar, aralarında onlarla birlikte çıkan Kutná Hora’nın adamları"
 
-# The largest royal body, Hungarian horse and foot with many hundreds of oxen and cows driven among them as cover against the guns, by Laurence of Březová. Sigismund’s army: about 50,000 by the Old Czech Annals, 80,000 Hungarians and 12,000 Austrians by Eberhard Windecke
-emblems.kutna-hora-ring.main-body: "En büyük kraliyet bölüğü: Vavřinec z Březové’ye göre toplara karşı korunmak için aralarına yüzlerce öküz ve inek sürülmüş Macar atlılar ve yayalar. Sigismund’un ordusu: Eski Çek Yıllıkları’na göre yaklaşık 50.000, Eberhard Windecke’ye göre 80.000 Macar ve 12.000 Avusturyalı"
+# The largest royal body, Hungarian horse and foot with many hundreds of oxen and cows driven among them as cover against the guns, by one account. Sigismund’s army: about 50,000, or 80,000 Hungarians and 12,000 Austrians
+emblems.kutna-hora-ring.main-body: "En büyük kraliyet bölüğü: bir anlatıya göre toplara karşı korunmak için aralarına yüzlerce öküz ve inek sürülmüş Macar atlılar ve yayalar. Sigismund’un ordusu: yaklaşık 50.000 ya da 80.000 Macar ve 12.000 Avusturyalı"
 
 # Hungarian horse under Pippo Spano
 emblems.kutna-hora-ring.hungarians: "Pippo Spano komutasında Macar atlılar"
@@ -1796,8 +1796,8 @@ emblems.kutna-hora-ring.austrians: "Dük V. Albrecht’in gönderdiği Avusturya
 # Moravian lords and the Catholic lords of Bohemia
 emblems.kutna-hora-ring.lords: "Moravyalı senyörler ve Bohemya’nın Katolik senyörleri"
 
-# Royal troops in Kutná Hora, many hundreds let in through the Kolín gate by exiles from the town, by Laurence of Březová
-emblems.kutna-hora-ring.in-town: "Kutná Hora’daki kraliyet askerleri, Vavřinec z Březové’ye göre kentten sürülmüş kişilerin Kolín kapısından içeri aldığı yüzlerce adam"
+# Royal troops in Kutná Hora, many hundreds let in through the Kolín gate by exiles from the town, by one account
+emblems.kutna-hora-ring.in-town: "Kutná Hora’daki kraliyet askerleri, bir anlatıya göre kentten sürülmüş kişilerin Kolín kapısından içeri aldığı yüzlerce adam"
 
 # After a short breakfast the Hussites march out of the Kouřim gate and close their wagons about 400 m from the walls
 emblems.kutna-hora-ring.march-out: "Kısa bir kahvaltının ardından Husçular Kouřim kapısından çıkar ve arabalarını surların yaklaşık 400 m ötesinde kale biçiminde kapatır"
@@ -1826,8 +1826,8 @@ emblems.kutna-hora-breakout.walls: "Gümüş kenti Kutná Hora, ortaçağ kentin
 # The royal camp, pitched barely a bowshot from the wagon fort to draw food from the town
 emblems.kutna-hora-breakout.camp: "Kentten erzak almak için araba kalesinin ancak bir ok atımı ötesine kurulan kraliyet ordugâhı"
 
-# The wagons of the Hussites of Tábor, Prague and the towns, a third of the royal army by Thomas Ebendorfer, in a column. They drive through the royal camp in the dark, and the guns on the wagons fire as they roll. Fewer wagons are drawn than there were.
-emblems.kutna-hora-breakout.column: "Tábor, Prag ve kentlerin Husçuları, Thomas Ebendorfer’e göre kraliyet ordusunun üçte biri kadar arabaları, bir kol halinde. Karanlıkta kraliyet ordugâhının içinden geçerler, arabaların üzerindeki toplar ilerlerken ateş eder. Gerçekte olduğundan az araba çizilmiştir."
+# The wagons of the Hussites of Tábor, Prague and the towns, a third of the royal army by one count, in a column. They drive through the royal camp in the dark, and the guns on the wagons fire as they roll. Fewer wagons are drawn than there were.
+emblems.kutna-hora-breakout.column: "Tábor, Prag ve kentlerin Husçuları, bir sayıma göre kraliyet ordusunun üçte biri kadar arabaları, bir kol halinde. Karanlıkta kraliyet ordugâhının içinden geçerler, arabaların üzerindeki toplar ilerlerken ateş eder. Gerçekte olduğundan az araba çizilmiştir."
 
 # Royal horse scattered by the gunfire in the dark
 emblems.kutna-hora-breakout.scattered: "Karanlıktaki top ateşiyle dağılan kraliyet atlıları"
@@ -1853,8 +1853,8 @@ pages.kutna-hora-breakout.date: "21 Aralık’ı 22 Aralık 1421’e bağlayan g
 # The breakout
 pages.kutna-hora-breakout.title: "Kuşatmanın yarılması"
 
-# The Hussite army of Taborites, Praguers and Orebites with its wagons, and the men raised round Jičín and Turnov. The chronicles do not record how the wagons stood at Nebovidy. Fewer wagons are drawn than there were.
-emblems.nebovidy.wagons: "Táborcular, Praglılar ve Orebçilerden oluşan Husçu ordusu arabalarıyla, yanlarında Jičín ve Turnov çevresinden toplanan adamlar. Vakayinameler Nebovidy’de arabaların nasıl durduğunu kaydetmez. Gerçekte olduğundan az araba çizilmiştir."
+# The Hussite army of Taborites, Praguers and Orebites with its wagons, and the men raised round Jičín and Turnov. How the wagons stood at Nebovidy is not recorded. Fewer wagons are drawn than there were.
+emblems.nebovidy.wagons: "Táborcular, Praglılar ve Orebçilerden oluşan Husçu ordusu arabalarıyla, yanlarında Jičín ve Turnov çevresinden toplanan adamlar. Nebovidy’de arabaların nasıl durduğu kayıtlı değildir. Gerçekte olduğundan az araba çizilmiştir."
 
 # Hussite foot attacking the height
 emblems.nebovidy.foot: "Yükseltiye saldıran Husçu yayalar"
@@ -1862,8 +1862,8 @@ emblems.nebovidy.foot: "Yükseltiye saldıran Husçu yayalar"
 # Prague foot
 emblems.nebovidy.praguers: "Praglı yayalar"
 
-# The royal vanguard, mostly Hungarians, on the rising ground south of the village. It cannot form a line before the Hussites are on it. The royal troops stood on the hills “so thick that it looked like a forest”, by the Old Czech Annals
-emblems.nebovidy.vanguard: "Köyün güneyindeki yükseltide, çoğu Macarlardan oluşan kraliyet öncüsü. Husçular üzerine gelmeden bir hat kuramaz. Eski Çek Yıllıkları’na göre kraliyet askerleri tepelerde “orman gibi görünecek kadar sık” durur"
+# The royal vanguard, mostly Hungarians, on the rising ground south of the village. It cannot form a line before the Hussites are on it. The royal troops stood on the hills “so thick that it looked like a forest”, by one account
+emblems.nebovidy.vanguard: "Köyün güneyindeki yükseltide, çoğu Macarlardan oluşan kraliyet öncüsü. Husçular üzerine gelmeden bir hat kuramaz. Bir anlatıya göre kraliyet askerleri tepelerde “orman gibi görünecek kadar sık” durur"
 
 # Žižka’s army comes from Kolín, about 4 km to the north
 emblems.nebovidy.from-kolin: "Žižka’nın ordusu yaklaşık 4 km kuzeydeki Kolín’den gelir"
@@ -1895,8 +1895,8 @@ emblems.nemecky-brod.fleeing: "Habry’den kaçan kraliyet ordusu, 8 Ocak 1422"
 # Hussite horse in pursuit
 emblems.nemecky-brod.horse: "Takipteki Husçu atlılar"
 
-# The wagons of the Hussites of Tábor, Prague and the towns, a third of the royal army by Thomas Ebendorfer, following the same day. Fewer wagons are drawn than there were
-emblems.nemecky-brod.wagons: "Tábor, Prag ve kentlerin Husçuları, Thomas Ebendorfer’e göre kraliyet ordusunun üçte biri kadar arabaları, aynı gün arkadan gelir. Gerçekte olduğundan az araba çizilmiştir"
+# The wagons of the Hussites of Tábor, Prague and the towns, a third of the royal army by one count, following the same day. Fewer wagons are drawn than there were
+emblems.nemecky-brod.wagons: "Tábor, Prag ve kentlerin Husçuları, bir sayıma göre kraliyet ordusunun üçte biri kadar arabaları, aynı gün arkadan gelir. Gerçekte olduğundan az araba çizilmiştir"
 
 # The fugitives cross the frozen Sázava, and the ice breaks under the armoured men
 emblems.nemecky-brod.ice: "Kaçanlar donmuş Sázava’yı geçer ve buz zırhlı adamların altında kırılır"
@@ -1946,23 +1946,23 @@ pages.malesov.date: "Mart – 7 Haziran 1424"
 # The chase across Bohemia
 pages.malesov.title: "Bohemya boyunca kovalamaca"
 
-# The brook in the narrow valley south of Malešov, the Bohynka of Hugo Toman’s map of 1898. Traced from the elevation of today
-emblems.malesov-ground.brook: "Malešov’un güneyindeki dar vadide akan dere, Hugo Toman’ın 1898 haritasındaki Bohynka. Bugünkü yükseltiden çizilmiştir"
+# The brook in the narrow valley south of Malešov, the Bohynka of a map of 1898. Traced from the elevation of today
+emblems.malesov-ground.brook: "Malešov’un güneyindeki dar vadide akan dere, 1898 tarihli bir haritadaki Bohynka. Bugünkü yükseltiden çizilmiştir"
 
-# Battle wagons in a line, 300 in May by Bartošek of Drahonice. They stand ready to roll forward with the foot, and handguns fire from them
-emblems.malesov-ground.wagons: "Bir sıra halinde savaş arabaları, Drahoniceli Bartošek’e göre Mayıs’ta 300. Yayalarla birlikte ileri yuvarlanmaya hazır dururlar, el topçuları da onların içinden ateş eder"
+# Battle wagons in a line, 300 in May. They stand ready to roll forward with the foot, and handguns fire from them
+emblems.malesov-ground.wagons: "Bir sıra halinde savaş arabaları, Mayıs’ta 300. Yayalarla birlikte ileri yuvarlanmaya hazır dururlar, el topçuları da onların içinden ateş eder"
 
 # Žižka’s field guns and howitzers between the wagons
 emblems.malesov-ground.guns: "Arabaların arasında Žižka’nın sahra topları ve houfniceleri"
 
-# Hay wagons loaded with stones in the centre of the line, hidden from the enemy, by the younger Old Czech Annals
-emblems.malesov-ground.stone-wagons: "Genç Eski Çek Yıllıkları’na göre hattın ortasında, düşmandan gizlenmiş taş yüklü saman arabaları"
+# Hay wagons loaded with stones in the centre of the line, hidden from the enemy, by one account
+emblems.malesov-ground.stone-wagons: "Bir anlatıya göre hattın ortasında, düşmandan gizlenmiş taş yüklü saman arabaları"
 
-# Orebite and Taborite foot with flails, halberds, spears and handguns, 7,000 in May by Bartošek of Drahonice
-emblems.malesov-ground.foot: "Savaş dövenleri, teberler, mızraklar ve el toplarıyla Orebçi ve Táborcu yayalar, Drahoniceli Bartošek’e göre Mayıs’ta 7.000"
+# Orebite and Taborite foot with flails, halberds, spears and handguns, 7,000 in May
+emblems.malesov-ground.foot: "Savaş dövenleri, teberler, mızraklar ve el toplarıyla Orebçi ve Táborcu yayalar, Mayıs’ta 7.000"
 
-# Žižka’s horse, 500 by Bartošek, held back on the wings
-emblems.malesov-ground.horse: "Žižka’nın kanatlarda geride tutulan atlıları, Bartošek’e göre 500"
+# Žižka’s horse, 500, held back on the wings
+emblems.malesov-ground.horse: "Žižka’nın kanatlarda geride tutulan atlıları, 500"
 
 # The head of the column: Prague men at arms and the lords’ horse, crossing the brook
 emblems.malesov-ground.prague-head: "Kolun başı: dereyi geçen Prag zırhlıları ve soyluların atlıları"
@@ -1979,8 +1979,8 @@ emblems.malesov-ground.prague-wagons: "Kolun arkasında Prag’ın arabaları ve
 # The fortress of Malešov, 6 km south-west of Kutná Hora
 emblems.malesov-ground.fortress: "Kutná Hora’nın 6 km güneybatısındaki Malešov kalesi"
 
-# The army of Prague and the lords follows Žižka’s track past the fortress and down into the valley. By the Old Czech Annals they do not wait for all their men to come up
-emblems.malesov-ground.prague-march: "Prag ve soylular ordusu Žižka’nın izinden kalenin önünden geçerek vadiye iner. Eski Çek Yıllıkları’na göre bütün adamlarının yetişmesini beklemezler"
+# The army of Prague and the lords follows Žižka’s track past the fortress and down into the valley. By one account they do not wait for all their men to come up
+emblems.malesov-ground.prague-march: "Prag ve soylular ordusu Žižka’nın izinden kalenin önünden geçerek vadiye iner. Bir anlatıya göre bütün adamlarının yetişmesini beklemezler"
 
 # 7 June 1424
 pages.malesov-ground.date: "7 Haziran 1424"
@@ -1988,20 +1988,20 @@ pages.malesov-ground.date: "7 Haziran 1424"
 # Žižka turns at Malešov
 pages.malesov-ground.title: "Žižka Malešov’da döner"
 
-# The brook in the narrow valley south of Malešov, the Bohynka of Hugo Toman’s map of 1898. Traced from the elevation of today
-emblems.malesov-wagons.brook: "Malešov’un güneyindeki dar vadide akan dere, Hugo Toman’ın 1898 haritasındaki Bohynka. Bugünkü yükseltiden çizilmiştir"
+# The brook in the narrow valley south of Malešov, the Bohynka of a map of 1898. Traced from the elevation of today
+emblems.malesov-wagons.brook: "Malešov’un güneyindeki dar vadide akan dere, 1898 tarihli bir haritadaki Bohynka. Bugünkü yükseltiden çizilmiştir"
 
-# Battle wagons in a line, 300 in May by Bartošek of Drahonice. They stand ready to roll forward with the foot, and handguns fire from them
-emblems.malesov-wagons.wagons: "Bir sıra halinde savaş arabaları, Drahoniceli Bartošek’e göre Mayıs’ta 300. Yayalarla birlikte ileri yuvarlanmaya hazır dururlar, el topçuları da onların içinden ateş eder"
+# Battle wagons in a line, 300 in May. They stand ready to roll forward with the foot, and handguns fire from them
+emblems.malesov-wagons.wagons: "Bir sıra halinde savaş arabaları, Mayıs’ta 300. Yayalarla birlikte ileri yuvarlanmaya hazır dururlar, el topçuları da onların içinden ateş eder"
 
 # Žižka’s field guns and howitzers between the wagons
 emblems.malesov-wagons.guns: "Arabaların arasında Žižka’nın sahra topları ve houfniceleri"
 
-# Orebite and Taborite foot with flails, halberds, spears and handguns, 7,000 in May by Bartošek of Drahonice
-emblems.malesov-wagons.foot: "Savaş dövenleri, teberler, mızraklar ve el toplarıyla Orebçi ve Táborcu yayalar, Drahoniceli Bartošek’e göre Mayıs’ta 7.000"
+# Orebite and Taborite foot with flails, halberds, spears and handguns, 7,000 in May
+emblems.malesov-wagons.foot: "Savaş dövenleri, teberler, mızraklar ve el toplarıyla Orebçi ve Táborcu yayalar, Mayıs’ta 7.000"
 
-# Žižka’s horse, 500 by Bartošek, held back on the wings
-emblems.malesov-wagons.horse: "Žižka’nın kanatlarda geride tutulan atlıları, Bartošek’e göre 500"
+# Žižka’s horse, 500, held back on the wings
+emblems.malesov-wagons.horse: "Žižka’nın kanatlarda geride tutulan atlıları, 500"
 
 # Half of the Prague army, across the brook and climbing towards the wagons
 emblems.malesov-wagons.prague-head: "Dereyi geçmiş ve arabalara doğru tırmanan Prag ordusunun yarısı"
@@ -2015,8 +2015,8 @@ emblems.malesov-wagons.prague-wagons: "Kolun arkasında Prag’ın arabaları ve
 # The fortress of Malešov, 6 km south-west of Kutná Hora
 emblems.malesov-wagons.fortress: "Kutná Hora’nın 6 km güneybatısındaki Malešov kalesi"
 
-# Hay wagons loaded with stones run down the slope into the head of the column and break its ranks, by the younger Old Czech Annals. Men on foot cannot stand against them, and the narrow valley leaves no room to step aside
-emblems.malesov-wagons.stone-wagons: "Genç Eski Çek Yıllıkları’na göre taş yüklü saman arabaları yamaçtan aşağı kolun başına dalar ve saflarını dağıtır. Yayalar onlara karşı duramaz, dar vadi de kenara çekilecek yer bırakmaz"
+# Hay wagons loaded with stones run down the slope into the head of the column and break its ranks, by one account. Men on foot cannot stand against them, and the narrow valley leaves no room to step aside
+emblems.malesov-wagons.stone-wagons: "Bir anlatıya göre taş yüklü saman arabaları yamaçtan aşağı kolun başına dalar ve saflarını dağıtır. Yayalar onlara karşı duramaz, dar vadi de kenara çekilecek yer bırakmaz"
 
 # The guns fire into the confusion
 emblems.malesov-wagons.gunfire: "Toplar karmaşanın içine ateş eder"
@@ -2027,8 +2027,8 @@ pages.malesov-wagons.date: "7 Haziran 1424"
 # The wagons of stones
 pages.malesov-wagons.title: "Taş arabaları"
 
-# The brook in the narrow valley south of Malešov, the Bohynka of Hugo Toman’s map of 1898. Traced from the elevation of today
-emblems.malesov-rout.brook: "Malešov’un güneyindeki dar vadide akan dere, Hugo Toman’ın 1898 haritasındaki Bohynka. Bugünkü yükseltiden çizilmiştir"
+# The brook in the narrow valley south of Malešov, the Bohynka of a map of 1898. Traced from the elevation of today
+emblems.malesov-rout.brook: "Malešov’un güneyindeki dar vadide akan dere, 1898 tarihli bir haritadaki Bohynka. Bugünkü yükseltiden çizilmiştir"
 
 # The battle wagons roll forward with the foot
 emblems.malesov-rout.wagons: "Savaş arabaları yayalarla birlikte ileri yuvarlanır"
@@ -2081,11 +2081,11 @@ pages.usti.title: "Ústí kuşatması ve Sakson kurtarma ordusu"
 # The Ždírnický brook, on its present course. The relief army forms up in its valley between Český Újezd and Hrbovice.
 emblems.usti-fort.zdirnice-brook: "Bugünkü yatağıyla Ždírnický deresi. Kurtarma ordusu Český Újezd ile Hrbovice arasındaki vadisinde düzen alır."
 
-# Wagon fort of the Hussite unions on Běhání hill: about 500 wagons by the chronicles, drawn as 40, chained wheel to wheel. Sigismund Korybut, Prokop the Great and Jan Roháč of Dubá command about 11,000 by Čornej and Bělina, 24,000 to 25,000 by the chronicles. The hill was dug away by a coal mine in 1977–1997.
-emblems.usti-fort.wagon-fort: "Husçu birliklerinin Běhání tepesindeki araba kalesi: dönemin tarihçilerine göre yaklaşık 500 araba, 40 araba çizilmiştir, tekerlek tekerleğe zincirli. Sigismund Korybut, Büyük Prokop ve Dubálı Jan Roháč, Čornej ile Bělina’ya göre yaklaşık 11.000, dönemin tarihçilerine göre 24.000 ile 25.000 kişiyi yönetir. Tepe 1977–1997 arasında bir kömür ocağı tarafından kazınıp yok edilmiştir."
+# Wagon fort of the Hussite unions on Běhání hill: about 500 wagons, drawn as 40, chained wheel to wheel. Sigismund Korybut, Prokop the Great and Jan Roháč of Dubá command about 11,000, or 24,000 to 25,000. The hill was dug away by a coal mine in 1977–1997.
+emblems.usti-fort.wagon-fort: "Husçu birliklerinin Běhání tepesindeki araba kalesi: yaklaşık 500 araba, 40 araba çizilmiştir, tekerlek tekerleğe zincirli. Sigismund Korybut, Büyük Prokop ve Dubálı Jan Roháč, yaklaşık 11.000 ya da 24.000 ile 25.000 kişiyi yönetir. Tepe 1977–1997 arasında bir kömür ocağı tarafından kazınıp yok edilmiştir."
 
-# Second line of wagons behind the north side. With some 500 wagons the Hussites can set two lines one behind the other (Čornej and Bělina).
-emblems.usti-fort.second-line: "Kuzey yanının arkasında ikinci araba sırası. Yaklaşık 500 arabası olan Husçular iki sırayı arka arkaya kurabilir (Čornej ve Bělina)."
+# Second line of wagons behind the north side. With some 500 wagons the Hussites can set two lines one behind the other.
+emblems.usti-fort.second-line: "Kuzey yanının arkasında ikinci araba sırası. Yaklaşık 500 arabası olan Husçular iki sırayı arka arkaya kurabilir."
 
 # Howitzers (houfnice) and light field guns (tarasnice) aimed through gaps in the wagon line
 emblems.usti-fort.guns: "Araba sırasındaki aralıklara doğrultulmuş houfniceler ve hafif sahra topları (tarasnice)"
@@ -2102,8 +2102,8 @@ emblems.usti-fort.hussite-foot: "Halkanın içinde tutulan, savaş döveni, tebe
 # Hussite horse, a few hundred, held inside the ring for a sally
 emblems.usti-fort.hussite-horse: "Bir çıkış için halkanın içinde tutulan birkaç yüz Husçu atlı"
 
-# Knights and men at arms of Meissen, Saxony, Thuringia and Hesse under Boso of Vitzthum. The relief army: about 13,000 by Čornej and Bělina, 10,000 horse and 20,000 foot by Bartošek of Drahonice, 70,000 by the Old Czech Annals.
-emblems.usti-fort.relief-horse: "Vitzthumlu Boso komutasında Meissen, Saksonya, Thüringen ve Hessen şövalyeleri ve zırhlı atlıları. Kurtarma ordusu: Čornej ile Bělina’ya göre yaklaşık 13.000, Drahoniceli Bartošek’e göre 10.000 atlı ve 20.000 yaya, Eski Çek Yıllıkları’na göre 70.000."
+# Knights and men at arms of Meissen, Saxony, Thuringia and Hesse under Boso of Vitzthum. The relief army: about 13,000, or 10,000 horse and 20,000 foot, or 70,000.
+emblems.usti-fort.relief-horse: "Vitzthumlu Boso komutasında Meissen, Saksonya, Thüringen ve Hessen şövalyeleri ve zırhlı atlıları. Kurtarma ordusu: yaklaşık 13.000, ya da 10.000 atlı ve 20.000 yaya, ya da 70.000."
 
 # Horse of the relief army coming on from Chabařovice in the north-west
 emblems.usti-fort.relief-horse-nw: "Kuzeybatıdan, Chabařovice’den gelen kurtarma ordusu atlıları"
@@ -2123,8 +2123,8 @@ emblems.usti-assault.zdirnice-brook: "Bugünkü yatağıyla Ždírnický deresi.
 # The Hussite wagon fort, opened on the north side where the knights overturn a row of wagons and cut the chains
 emblems.usti-assault.wagon-fort: "Şövalyelerin bir sıra arabayı devirip zincirleri kestiği kuzey yanında açılmış Husçu araba kalesi"
 
-# Second line of wagons behind the north side. With some 500 wagons the Hussites can set two lines one behind the other (Čornej and Bělina).
-emblems.usti-assault.second-line: "Kuzey yanının arkasında ikinci araba sırası. Yaklaşık 500 arabası olan Husçular iki sırayı arka arkaya kurabilir (Čornej ve Bělina)."
+# Second line of wagons behind the north side. With some 500 wagons the Hussites can set two lines one behind the other.
+emblems.usti-assault.second-line: "Kuzey yanının arkasında ikinci araba sırası. Yaklaşık 500 arabası olan Husçular iki sırayı arka arkaya kurabilir."
 
 # Howitzers and field guns fire into the knights between the two lines of wagons
 emblems.usti-assault.guns: "Houfniceler ve sahra topları iki araba sırası arasındaki şövalyelere ateş eder"
@@ -2177,8 +2177,8 @@ emblems.usti-rout.wagon-fort: "Çıkış için açılan Husçu araba kalesi"
 # Hussite foot out of the wagons, charging with flails and halberds
 emblems.usti-rout.hussite-foot: "Arabalardan çıkıp savaş dövenleri ve teberlerle saldıran Husçu yayalar"
 
-# Hussite horse riding down the fugitives for a mile and a half (Bartošek of Drahonice)
-emblems.usti-rout.hussite-horse: "Kaçanları bir buçuk mil boyunca kovalayan Husçu atlılar (Drahoniceli Bartošek)"
+# Hussite horse riding down the fugitives for a mile and a half
+emblems.usti-rout.hussite-horse: "Kaçanları bir buçuk mil boyunca kovalayan Husçu atlılar"
 
 # Hussite foot surrounding the fugitives in Hrbovice and Předlice
 emblems.usti-rout.village-foot: "Hrbovice ve Předlice’deki kaçakların etrafını saran Husçu yayalar"
@@ -2285,17 +2285,17 @@ pages.lipany.title: "Ordular Lipany’de karşılaşır"
 # The Bylanka brook in the valley west of Hřiby
 emblems.lipany-forts.bylanka: "Hřiby’nin batısındaki vadide akan Bylanka deresi"
 
-# Wagon fort of the Taborite and Orphan field armies at the foot of Lipská hora: 360 to 480 wagons, drawn as 30, chained in six rows, with the slope behind it and its right flank on the small Jordán pond by most accounts. Prokop the Great and Prokop the Lesser command about 10,000 foot and 700 horse by Čornej, 9,000 foot and 700 horse by Bartošek of Drahonice, 6,000 to 8,000 men by Šmahel.
-emblems.lipany-forts.field-fort: "Táborcu ve Yetim sahra ordularının Lipská hora eteğindeki araba kalesi: 360 ile 480 araba, burada 30 olarak çizildi, altı sıra hâlinde zincirlenmiş, arkasında yamaç, çoğu anlatıma göre sağ kanadı küçük Jordán gölüne dayalı. Büyük Prokop ile Küçük Prokop komutasında Čornej’e göre yaklaşık 10.000 yaya ve 700 atlı, Drahoniceli Bartošek’e göre 9.000 yaya ve 700 atlı, Šmahel’e göre 6.000 ile 8.000 kişi."
+# Wagon fort of the Taborite and Orphan field armies at the foot of Lipská hora: 360 to 480 wagons, drawn as 30, chained in six rows, with the slope behind it and its right flank on the small Jordán pond by most accounts. Prokop the Great and Prokop the Lesser command about 10,000 foot and 700 horse, 9,000 foot and 700 horse, or 6,000 to 8,000 men.
+emblems.lipany-forts.field-fort: "Táborcu ve Yetim sahra ordularının Lipská hora eteğindeki araba kalesi: 360 ile 480 araba, burada 30 olarak çizildi, altı sıra hâlinde zincirlenmiş, arkasında yamaç, çoğu anlatıma göre sağ kanadı küçük Jordán gölüne dayalı. Büyük Prokop ile Küçük Prokop komutasında yaklaşık 10.000 yaya ve 700 atlı, 9.000 yaya ve 700 atlı ya da 6.000 ile 8.000 kişi."
 
-# Guns of the field armies: more than 40 howitzers by Bartošek of Drahonice, 32 by the Zittau chronicler
-emblems.lipany-forts.field-guns: "Sahra ordularının topları: Drahoniceli Bartošek’e göre 40’tan fazla houfnice, Zittau vakanüvisine göre 32"
+# Guns of the field armies: more than 40 howitzers, or 32
+emblems.lipany-forts.field-guns: "Sahra ordularının topları: 40’tan fazla houfnice ya da 32"
 
-# Horse of the field armies under Jan Čapek of Sány, about 700 by Bartošek of Drahonice
-emblems.lipany-forts.capek: "Sánylı Jan Čapek komutasında sahra ordularının atlıları, Drahoniceli Bartošek’e göre yaklaşık 700"
+# Horse of the field armies under Jan Čapek of Sány, about 700
+emblems.lipany-forts.capek: "Sánylı Jan Čapek komutasında sahra ordularının atlıları, yaklaşık 700"
 
-# Wagon fort of the lords’ league on the plain north-east of Hřiby: 660 to 720 wagons by Čornej, drawn as 30, in 11 or 12 rows under Jan Černín of Vysoká. Four guns stand at the front, the rest on the flanks. Diviš Bořek of Miletínek commands 12,000 to 13,000 foot and about 1,200 horse by Čornej, 10,000 foot and 1,000 horse by Bartošek of Drahonice.
-emblems.lipany-forts.lords-fort: "Soylular birliğinin Hřiby’nin kuzeydoğusundaki düzlükte kurduğu araba kalesi: Čornej’e göre 660 ile 720 araba, burada 30 olarak çizildi, Vysokálı Jan Černín komutasında 11 ya da 12 sıra hâlinde. Dört top önde, ötekiler kanatlarda durur. Miletínekli Diviš Bořek komutasında Čornej’e göre 12.000 ile 13.000 yaya ve 1.200 kadar atlı, Drahoniceli Bartošek’e göre 10.000 yaya ve 1.000 atlı."
+# Wagon fort of the lords’ league on the plain north-east of Hřiby: 660 to 720 wagons, drawn as 30, in 11 or 12 rows under Jan Černín of Vysoká. Four guns stand at the front, the rest on the flanks. Diviš Bořek of Miletínek commands 12,000 to 13,000 foot and about 1,200 horse, or 10,000 foot and 1,000 horse.
+emblems.lipany-forts.lords-fort: "Soylular birliğinin Hřiby’nin kuzeydoğusundaki düzlükte kurduğu araba kalesi: 660 ile 720 araba, burada 30 olarak çizildi, Vysokálı Jan Černín komutasında 11 ya da 12 sıra hâlinde. Dört top önde, ötekiler kanatlarda durur. Miletínekli Diviš Bořek komutasında 12.000 ile 13.000 yaya ve 1.200 kadar atlı ya da 10.000 yaya ve 1.000 atlı."
 
 # Vanguard of the league under Mikuláš Krchlebec of Krchleby, burgrave of Zvíkov, on foot: Rožmberk men, men of Prácheň and Karlštejn and of Menhart of Hradec
 emblems.lipany-forts.vanguard: "Zvíkov burgravı Krchlebyli Mikuláš Krchlebec komutasında birliğin yaya öncüsü: Rožmberk’in adamları, Prácheň ve Karlštejn’in adamları ve Hradecli Menhart’ın adamları"
@@ -2324,8 +2324,8 @@ emblems.lipany-feint.field-fort: "Sahra ordularının araba kalesi, takip için 
 # Guns of the field armies, fired at the vanguard as it turns away
 emblems.lipany-feint.field-guns: "Sahra ordularının topları, geri dönen öncüye ateş ederken"
 
-# Horse of the field armies under Jan Čapek of Sány, about 700 by Bartošek of Drahonice
-emblems.lipany-feint.capek: "Sánylı Jan Čapek komutasında sahra ordularının atlıları, Drahoniceli Bartošek’e göre yaklaşık 700"
+# Horse of the field armies under Jan Čapek of Sány, about 700
+emblems.lipany-feint.capek: "Sánylı Jan Čapek komutasında sahra ordularının atlıları, yaklaşık 700"
 
 # Wagons from the head of the field armies’ column go with the pursuit and cover its flank
 emblems.lipany-feint.pursuit-wagons: "Sahra orduları kolunun başındaki arabalar takiple birlikte gider ve kanadını korur"

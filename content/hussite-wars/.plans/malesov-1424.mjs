@@ -14,7 +14,7 @@ const brook = {
     [15.22463, 49.90767], [15.22407, 49.9083], [15.22403, 49.90902], [15.22317, 49.90949], [15.22235, 49.91002], [15.22154, 49.91054],
     [15.22042, 49.91068], [15.219, 49.9115], [15.2165, 49.9112], [15.2143, 49.911]],
   width: 18, id: 'brook',
-  name: 'The brook in the narrow valley south of Malešov, the Bohynka of Hugo Toman’s map of 1898. Traced from the elevation of today',
+  name: 'The brook in the narrow valley south of Malešov, the Bohynka of a map of 1898. Traced from the elevation of today',
 };
 const ground = { water: [brook] };
 const fortress = { side: 'neutral', type: 'fort', at: [15.224, 49.9114], width: 90, facing: 0, id: 'fortress', name: 'The fortress of Malešov, 6 km south-west of Kutná Hora' };
@@ -25,11 +25,11 @@ const mark = (u, w, label, note, color, icon = 'user') => ({ lnglat: P(u, w), ic
 const idea = (u, w, label, note, color = 'orebites') => mark(u, w, label, note, color, 'lightbulb');
 const clash = (u, w) => ({ at: P(u, w), size: 56 });
 
-const FOOT = 'Orebite and Taborite foot with flails, halberds, spears and handguns, 7,000 in May by Bartošek of Drahonice';
-const WAGONS = 'Battle wagons in a line, 300 in May by Bartošek of Drahonice. They stand ready to roll forward with the foot, and handguns fire from them';
+const FOOT = 'Orebite and Taborite foot with flails, halberds, spears and handguns, 7,000 in May';
+const WAGONS = 'Battle wagons in a line, 300 in May. They stand ready to roll forward with the foot, and handguns fire from them';
 const GUNS = 'Žižka’s field guns and howitzers between the wagons';
-const HORSE = 'Žižka’s horse, 500 by Bartošek, held back on the wings';
-const STONES = 'Hay wagons loaded with stones in the centre of the line, hidden from the enemy, by the younger Old Czech Annals';
+const HORSE = 'Žižka’s horse, 500, held back on the wings';
+const STONES = 'Hay wagons loaded with stones in the centre of the line, hidden from the enemy, by one account';
 const PRAGUE_ARMY = 'The army of Prague and the lords: Prague militia, Utraquist lords and Catholic men of the Landfried of Plzeň under Diviš Bořek of Miletínek. Larger than Žižka’s army by every account, numbers unknown';
 
 // Žižka's line on the slope, the same on the first two phases
@@ -72,7 +72,7 @@ writePlan(`${G}/020-malesov-ground`, {
       fortress,
     ],
     arrows: [
-      arrow('prague', [[-1000, 1010], [-640, 900], [-330, 790], [-120, 690]], 45, 'prague-march', 'The army of Prague and the lords follows Žižka’s track past the fortress and down into the valley. By the Old Czech Annals they do not wait for all their men to come up'),
+      arrow('prague', [[-1000, 1010], [-640, 900], [-330, 790], [-120, 690]], 45, 'prague-march', 'The army of Prague and the lords follows Žižka’s track past the fortress and down into the valley. By one account they do not wait for all their men to come up'),
     ],
   },
   markers: {
@@ -97,7 +97,7 @@ writePlan(`${G}/030-malesov-wagons`, {
       fortress,
     ],
     arrows: [
-      ...[-40, 0, 40].map(du => arrow('orebites', [[du, 30], [du + 15, 150], [du + 30, 255]], 30, 'stone-wagons', 'Hay wagons loaded with stones run down the slope into the head of the column and break its ranks, by the younger Old Czech Annals. Men on foot cannot stand against them, and the narrow valley leaves no room to step aside')),
+      ...[-40, 0, 40].map(du => arrow('orebites', [[du, 30], [du + 15, 150], [du + 30, 255]], 30, 'stone-wagons', 'Hay wagons loaded with stones run down the slope into the head of the column and break its ranks, by one account. Men on foot cannot stand against them, and the narrow valley leaves no room to step aside')),
       arrow('orebites', [[-125, 30], [-60, 250]], 70, 'gunfire', 'The guns fire into the confusion', 'fire'),
       arrow('orebites', [[125, 30], [150, 250]], 70, 'gunfire', 'The guns fire into the confusion', 'fire'),
     ],

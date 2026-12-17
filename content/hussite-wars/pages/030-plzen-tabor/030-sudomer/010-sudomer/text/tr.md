@@ -1,4 +1,4 @@
-Sudoměř’de 12 arabalı yaklaşık 400 Plzeňli Husçu, dönemin Praglı bir tarihçisine göre 2.000’i aşkın, günümüz tahminlerine göre yaklaşık 700 kişilik bir kral yanlısı atlı orduyu durdurur. İki balık göleti arasındaki bir set üzerinde dururlar, atlılar onlara ancak birkaç metre genişliğinde bir cepheden ulaşabilir, açık kalan yanları da arabalarıyla kapatırlar.
+Sudoměř’de 12 arabalı yaklaşık 400 Plzeňli Husçu, 2.000’i aşkın ya da yaklaşık 700 kişilik bir kral yanlısı atlı orduyu durdurur.\* İki balık göleti arasındaki bir set üzerinde dururlar, atlılar onlara ancak birkaç metre genişliğinde bir cepheden ulaşabilir, açık kalan yanları da arabalarıyla kapatırlar.
 
 @image sudomer-hettes-9c234d
 
@@ -7,3 +7,7 @@ Husçular, Praglıların kralın vekilharcı Lešno’lu Václav’la kararlaşt
 25 Mart’ta Strakonice komturluğunun Hospitalier şövalyeleri, tarikatlarının priorluk ustası Hradec’li Jindřich ile Barış Birliği’ne katılır. Şternberk’li Petr Konopišťský ile Kutná Hora darphane ustası Jemniště’li Mikeš Divůček’in şövalyeleri olan Demir Beyler, kısa süre önce ele geçirdikleri Písek’ten gelir. Kral yanlıları aynı öğleden sonra Sudoměř çiftliğinin güneydoğusunda saldırır.
 
 @image sudomer-field-f645fc
+
+### Notlar
+
+\* Rakamlar: Husçular için Eski Çek Yıllıkları; kral yanlılarının 2.000’i için Kronika starého pražského kolegiáta, 700’ü için Čornej ile Bělina.

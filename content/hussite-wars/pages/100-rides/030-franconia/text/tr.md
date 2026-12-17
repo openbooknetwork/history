@@ -4,6 +4,10 @@ Prokop orduyu birbirinden 8 ile 10 km uzaklıkta beş kola böler ve onları gü
 
 @image plauen-castle-74d73e
 
-Nürnberg burgrafı ve Sigismund’un İmparatorluktaki vekili Brandenburglu Friedrich, 6 Şubat’ta Bayreuth yakınındaki Zwernitz kalesinde, 10 Şubat dolaylarında da Pegnitz’teki [Beheimstein](@beheimstein-1430) kalesinde Husçu komutanlarla buluşur. Friedrich’in, Nürnberg’in ve başka prenslerin ödeyeceği fidyede (Heymann’a göre 30.000 altından fazla), 25 Temmuz’a kadar sürecek bir ateşkeste ve 23 Nisan’da Nürnberg’de Dört Madde’nin açık bir oturumda savunulmasında anlaşırlar. Ordu, 900 altına ateşkes satın alan Cheb üzerinden döner ve akın 21 Şubat’ta Prag’da sona erer. Papa ve Sigismund bu oturumu yasaklar, Friedrich de oturumu iptal eder.
+Nürnberg burgrafı ve Sigismund’un İmparatorluktaki vekili Brandenburglu Friedrich, 6 Şubat’ta Bayreuth yakınındaki Zwernitz kalesinde, 10 Şubat dolaylarında da Pegnitz’teki [Beheimstein](@beheimstein-1430) kalesinde Husçu komutanlarla buluşur. Friedrich’in, Nürnberg’in ve başka prenslerin ödeyeceği fidyede (bir sayıma göre 30.000 altından fazla\*), 25 Temmuz’a kadar sürecek bir ateşkeste ve 23 Nisan’da Nürnberg’de Dört Madde’nin açık bir oturumda savunulmasında anlaşırlar. Ordu, 900 altına ateşkes satın alan Cheb üzerinden döner ve akın 21 Şubat’ta Prag’da sona erer. Papa ve Sigismund bu oturumu yasaklar, Friedrich de oturumu iptal eder.
 
 @image frederick-brandenburg-4975a1
+
+### Notlar
+
+\* Heymann.

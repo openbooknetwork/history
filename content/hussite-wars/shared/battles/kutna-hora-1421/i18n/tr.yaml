@@ -1,12 +1,12 @@
 # tr strings for the battle "kutna-hora-1421".
 # Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
-# default language, and harita build --strict reports them. Regenerate with: harita i18n tr
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n tr
 
 # Hussites of Tábor, Prague and the towns
 battle.sides.0.name: "Tábor, Prag ve kentlerin Husçuları"
 
-# About a third of the royal army by Thomas Ebendorfer
-battle.sides.0.strength: "Thomas Ebendorfer’e göre kraliyet ordusunun üçte biri kadar"
+# About a third of the royal army*
+battle.sides.0.strength: "Kraliyet ordusunun üçte biri kadar*"
 
 # Unknown, the Hussites of Kutná Hora killed
 battle.sides.0.casualties: "Bilinmiyor, Kutná Hora’daki Husçular öldürülür"
@@ -14,11 +14,11 @@ battle.sides.0.casualties: "Bilinmiyor, Kutná Hora’daki Husçular öldürül�
 # Sigismund’s royal army
 battle.sides.1.name: "Sigismund’un kraliyet ordusu"
 
-# About 50,000 by the Old Czech Annals, 80,000 Hungarians and 12,000 Austrians by Eberhard Windecke
-battle.sides.1.strength: "Eski Çek Yıllıkları’na göre yaklaşık 50.000, Eberhard Windecke’ye göre 80.000 Macar ve 12.000 Avusturyalı"
+# About 50,000, or 80,000 Hungarians and 12,000 Austrians*
+battle.sides.1.strength: "Yaklaşık 50.000 ya da 80.000 Macar ve 12.000 Avusturyalı*"
 
-# 12,000 or 2,000 in the flight by two versions of the Old Czech Annals, 548 drowned in the Sázava
-battle.sides.1.casualties: "Eski Çek Yıllıkları’nın iki nüshasına göre kaçış sırasında 12.000 ya da 2.000, Sázava’da boğulan 548 kişi"
+# 12,000 or 2,000 in the flight,* 548 drowned in the Sázava
+battle.sides.1.casualties: "Kaçış sırasında 12.000 ya da 2.000,* Sázava’da boğulan 548 kişi"
 
 # Battle of Kutná Hora
 battle.name: "Kutná Hora Muharebesi"

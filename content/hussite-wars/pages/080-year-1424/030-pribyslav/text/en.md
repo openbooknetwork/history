@@ -2,8 +2,12 @@ After Malešov Žižka moves into north-eastern Bohemia, burning villages and sm
 
 @image liben-embassy-319fe3
 
-By Aeneas Silvius the priest Jan Rokycana rides out of the city and wins Žižka over to peace. On 14 September Korybut and the Praguers make peace with Žižka, backed by a pledge of 14,000 threescore of small groschen, and the two sides pile up a heap of stones on the Spital Field in its memory. The reunited Hussites then agree on a campaign into Moravia against Duke Albert of Austria, Sigismund’s son-in-law.
+By one account the priest Jan Rokycana rides out of the city and wins Žižka over to peace.\* On 14 September Korybut and the Praguers make peace with Žižka, backed by a pledge of 14,000 threescore of small groschen, and the two sides pile up a heap of stones on the Spital Field in its memory. The reunited Hussites then agree on a campaign into Moravia against Duke Albert of Austria, Sigismund’s son-in-law.
 
-The army sets out on 23 September, and Žižka turns aside to lay siege to the castle of Přibyslav. There he dies on 11 October 1424 of an illness the chronicles describe as a swelling. It was long taken for plague, but no plague is recorded in Bohemia that year. His followers of the eastern union then call themselves the Orphans, as men who have lost their father.
+The army sets out on 23 September, and Žižka turns aside to lay siege to the castle of Přibyslav. There he dies on 11 October 1424 of an illness described at the time as a swelling. It was long taken for plague, but no plague is recorded in Bohemia that year. His followers of the eastern union then call themselves the Orphans, as men who have lost their father.
 
 @image zizka-death-bdf9cb
+
+### Notes
+
+\* Aeneas Silvius.

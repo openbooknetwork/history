@@ -1,4 +1,4 @@
-O sırada on dört yaşında olan [Poděbradyli](@podebrady-1458) Jiří, büyük olasılıkla Lipany’de soylular birliğinin saflarında savaşır. 1448’de doğu Bohemya’nın Utrakist soylularının önderi olarak yaklaşık 9.000 askerle Kutná Hora’dan [Prag’a](@prague-1448) yürür ve şehri bir gece baskınıyla, Çek anlatımına göre tek bir adam kaybederek alır. Ardından genç Kral Ladislaus adına Bohemya’yı yönetir. Eylül 1452’de [Tábor](@tabor-1452) ona teslim olur ve Uzlaşma’yı kabul eder.
+O sırada on dört yaşında olan [Poděbradyli](@podebrady-1458) Jiří, büyük olasılıkla Lipany’de soylular birliğinin saflarında savaşır. 1448’de doğu Bohemya’nın Utrakist soylularının önderi olarak yaklaşık 9.000 askerle Kutná Hora’dan [Prag’a](@prague-1448) yürür ve şehri bir gece baskınıyla, Çek anlatısına göre tek bir adam kaybederek alır. Ardından genç Kral Ladislaus adına Bohemya’yı yönetir. Eylül 1452’de [Tábor](@tabor-1452) ona teslim olur ve Uzlaşma’yı kabul eder.
 
 @image podebrady-mucha-aec912
 

@@ -2,4 +2,8 @@
 
 @image lipany-krchlebec-16b233
 
-A wagon fort holds as long as its wagons stay chained: horsemen cannot ride through them, and men on foot who climb them meet flails and handguns. The feigned retreat brings the defenders out. Taking it for a real flight, the field armies unchain their wagons and pursue onto the plain, horse and foot, shouting “They are running!”. Bartošek of Drahonice has the whole fort move after the league. Most modern historians hold that a detachment went out with a few wagons from the head of the column and left the fort open behind it.
+A wagon fort holds as long as its wagons stay chained: horsemen cannot ride through them, and men on foot who climb them meet flails and handguns. The feigned retreat brings the defenders out. Taking it for a real flight, the field armies unchain their wagons and pursue onto the plain, horse and foot, shouting “They are running!”. By one account the whole fort moves after the league.\* By most later accounts a detachment goes out with a few wagons from the head of the column and leaves the fort open behind it.\*
+
+### Notes
+
+\* Bartošek of Drahonice.

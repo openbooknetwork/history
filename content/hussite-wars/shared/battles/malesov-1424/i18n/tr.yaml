@@ -1,12 +1,12 @@
 # tr strings for the battle "malesov-1424".
 # Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
-# default language, and harita build --strict reports them. Regenerate with: harita i18n tr
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n tr
 
 # Orebites and Taborites
 battle.sides.0.name: "Orebçiler ve Táborcular"
 
-# 7,000 foot, 500 horse and 300 wagons in May, by Bartošek of Drahonice
-battle.sides.0.strength: "Drahoniceli Bartošek’e göre Mayıs’ta 7.000 yaya, 500 atlı ve 300 araba"
+# 7,000 foot, 500 horse and 300 wagons in May*
+battle.sides.0.strength: "Mayıs’ta 7.000 yaya, 500 atlı ve 300 araba*"
 
 # About 200 by modern accounts
 battle.sides.0.casualties: "Günümüz anlatılarına göre yaklaşık 200"
@@ -17,8 +17,8 @@ battle.sides.1.name: "Prag ve soylular"
 # Larger than Žižka's army, numbers unknown
 battle.sides.1.strength: "Žižka’nın ordusundan büyük, sayısı bilinmiyor"
 
-# 1,400 dead on both sides by Bartošek of Drahonice, 3,000 Praguers by Aeneas Silvius. All wagons and guns lost
-battle.sides.1.casualties: "Drahoniceli Bartošek’e göre iki taraftan 1.400 ölü, Aeneas Silvius’a göre 3.000 Praglı. Bütün arabalar ve toplar kaybedilir"
+# 1,400 dead on both sides, or 3,000 Praguers.* All wagons and guns lost
+battle.sides.1.casualties: "İki taraftan 1.400 ölü ya da 3.000 Praglı.* Bütün arabalar ve toplar kaybedilir"
 
 # Battle of Malešov
 battle.name: "Malešov Muharebesi"

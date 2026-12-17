@@ -2,6 +2,10 @@
 
 @image oreb-church-cfc1f6
 
-Eylül ortasında Žižka Moravya’ya yürür, [Jihlava’yı](@jihlava-1423) kuşatma altına alır ve kentlilerin bir çıkışını püskürtür, 19 Eylül’de de Telč’i kuşatma altına alır. Eski Çek Yıllıkları bundan sonra bugünkü Slovakya toprakları olan [Yukarı Macaristan’a](@upper-hungary-1423) bir yürüyüşü ve Macar atlılarının saldırıları altında arabalarla geri çekilişi ayrıntılı biçimde anlatır. Tarihçiler bu kaydı 1525 sonrasına tarihler, ya uydurma ya da Yetimlerin 1431 seferinin anlatısı sayar. 22 Kasım’da rahip Ambrož bir mektupla onu, ordugâhında Opočno tarafınca onu öldürmesi için para verilmiş bir adam bulunduğu konusunda uyarır.
+Eylül ortasında Žižka Moravya’ya yürür, [Jihlava’yı](@jihlava-1423) kuşatma altına alır ve kentlilerin bir çıkışını püskürtür, 19 Eylül’de de Telč’i kuşatma altına alır. Bir anlatı bundan sonra bugünkü Slovakya toprakları olan [Yukarı Macaristan’a](@upper-hungary-1423) bir yürüyüşü ve Macar atlılarının saldırıları altında arabalarla geri çekilişi ayrıntılı biçimde anlatır.\* Bu kayıt 1525 sonrasına tarihlenir ve ya uydurma ya da Yetimlerin 1431 seferinin anlatısı sayılır. 22 Kasım’da rahip Ambrož bir mektupla onu, ordugâhında Opočno tarafınca onu öldürmesi için para verilmiş bir adam bulunduğu konusunda uyarır.
 
 @image war-wagon-1437-0aac2a
+
+### Notlar
+
+\* Eski Çek Yıllıkları.

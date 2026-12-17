@@ -15,9 +15,9 @@ The main sources are Laurence of Březová's Hussite Chronicle (an eyewitness in
 Annals, Eberhard Windecke for Sigismund's side and Aeneas Silvius Piccolomini's Historia Bohemica. Modern accounts:
 Frederick G. Heymann, John Žižka and the Hussite Revolution (1955), František Šmahel, Die Hussitische Revolution
 (2002), Stephen Turnbull, The Hussite Wars 1419–36 (2004), Petr Čornej, Velké dějiny zemí Koruny české V (2000).
-The chronicles give large numbers for the crusade armies. Write the source's number with its author in the name
-("the crusaders, 100,000 by Laurence of Březová") and draw the block at the size modern estimates allow. Where the
-field is known by tradition only, say so in the text.
+The chronicles give large numbers for the crusade armies. Write the source's number in the name without its
+author, who goes into the page's note (agents/text.md, "Notes"): "the crusaders, 100,000 by one count". Draw the
+block at the size modern estimates allow. Where the field is known by tradition only, say so in the text.
 
 ## Tactics are the subject
 

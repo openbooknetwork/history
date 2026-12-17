@@ -28,15 +28,15 @@ const tactic = (uw, label, note, color = 'taborites') => mark(uw, label, note, c
 const clash = uw => ({ at: P(...uw), size: 75 });
 
 const NORTH = 0, SOUTH = 180;
-const HUSSITES = 'about 11,000 by Čornej and Bělina, 24,000 to 25,000 by the chronicles';
-const RELIEF = 'about 13,000 by Čornej and Bělina, 10,000 horse and 20,000 foot by Bartošek of Drahonice, 70,000 by the Old Czech Annals';
+const HUSSITES = 'about 11,000, or 24,000 to 25,000';
+const RELIEF = 'about 13,000, or 10,000 horse and 20,000 foot, or 70,000';
 const HRBOVICE = [564, -178], PREDLICE = [1700, 120];
 
 // --- the Hussites: one fort on every phase, its second line, guns and handguns inside ---
 // gaps: compass bearings from the fort's centre where wagons are left out, for the breach and the sally
 const fort = (name, gaps) => unit('taborites', 'wagon-fort', [0, 0], 900, 540, NORTH, 'wagon-fort', name, { count: 40, ...(gaps ? { gaps } : {}) });
 const second = unit('taborites', 'wagons', [0, -80], 420, 70, NORTH, 'second-line',
-  'Second line of wagons behind the north side. With some 500 wagons the Hussites can set two lines one behind the other (Čornej and Bělina).', { count: 9 });
+  'Second line of wagons behind the north side. With some 500 wagons the Hussites can set two lines one behind the other.', { count: 9 });
 const guns = name => [-300, 300].map(u => unit('taborites', 'artillery', [u, -90], 120, 70, NORTH, 'guns', name, { count: 3 }));
 const handguns = name => unit('taborites', 'handguns', [0, 40], 380, 50, NORTH, 'handguns', name, { count: 8 });
 // Lützow: behind the guns stand men covered by large shields whose pointed ends are driven into the ground
@@ -51,7 +51,7 @@ writePlan(`${G}/020-usti-fort`, {
   emblem: {
     ...ground,
     units: [
-      fort(`Wagon fort of the Hussite unions on Běhání hill: about 500 wagons by the chronicles, drawn as 40, chained wheel to wheel. Sigismund Korybut, Prokop the Great and Jan Roháč of Dubá command ${HUSSITES}. The hill was dug away by a coal mine in 1977–1997.`),
+      fort(`Wagon fort of the Hussite unions on Běhání hill: about 500 wagons, drawn as 40, chained wheel to wheel. Sigismund Korybut, Prokop the Great and Jan Roháč of Dubá command ${HUSSITES}. The hill was dug away by a coal mine in 1977–1997.`),
       second,
       ...guns('Howitzers (houfnice) and light field guns (tarasnice) aimed through gaps in the wagon line'),
       pavises('Pavise bearers: large shields with pointed ends driven into the ground, a cover behind the second line (Lützow)'),
@@ -118,7 +118,7 @@ writePlan(`${G}/040-usti-rout`, {
     units: [
       fort('The Hussite wagon fort, opened for the sally', [{ bearing: 330, wagons: 2 }, { bearing: 295, wagons: 2 }, { bearing: 75, wagons: 2 }]),
       unit('taborites', 'infantry', SALLY, 420, 120, toward([0, 0], SALLY), 'hussite-foot', 'Hussite foot out of the wagons, charging with flails and halberds'),
-      unit('taborites', 'cavalry', CHASE, 300, 90, toward([0, 0], CHASE), 'hussite-horse', 'Hussite horse riding down the fugitives for a mile and a half (Bartošek of Drahonice)'),
+      unit('taborites', 'cavalry', CHASE, 300, 90, toward([0, 0], CHASE), 'hussite-horse', 'Hussite horse riding down the fugitives for a mile and a half'),
       unit('taborites', 'infantry', VILLAGES, 300, 100, toward(VILLAGES, CAUGHT), 'village-foot', 'Hussite foot surrounding the fugitives in Hrbovice and Předlice'),
       unit('empire', 'knights', REAR, 300, 100, toward(REAR, SALLY), 'rear-guard', 'The nobles of the relief army fight as the rear guard while the foot runs'),
       unit('empire', 'knights', CAUGHT, 280, 100, toward(CAUGHT, VILLAGES), 'caught-horse', 'Part of the relief horse, cut off in Hrbovice and Předlice. The Hussites set fire to the villages.'),

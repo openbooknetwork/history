@@ -1,12 +1,12 @@
 # tr strings for the battle "sudomer-1420".
 # Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
-# default language, and harita build --strict reports them. Regenerate with: harita i18n tr
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n tr
 
 # Hussites of Plzeň
 battle.sides.0.name: "Plzeňli Husçular"
 
-# About 400 on foot with women and children, 12 wagons and 9 horsemen, by the Old Czech Annals
-battle.sides.0.strength: "Eski Çek Yıllıkları’na göre kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, 12 araba ve 9 atlı"
+# About 400 on foot with women and children, 12 wagons and 9 horsemen*
+battle.sides.0.strength: "Kadınlar ve çocuklarla birlikte yaklaşık 400 yaya, 12 araba ve 9 atlı*"
 
 # Heavy, Břeněk Švihovský killed and 30 taken prisoner
 battle.sides.0.casualties: "Ağır, Břeněk Švihovský öldürülür ve 30 kişi esir düşer"
@@ -14,8 +14,8 @@ battle.sides.0.casualties: "Ağır, Břeněk Švihovský öldürülür ve 30 ki�
 # Landfrieden of Plzeň, Hospitallers of Strakonice and the Iron Lords
 battle.sides.1.name: "Plzeň Barış Birliği, Strakonice Hospitalierleri ve Demir Beyler"
 
-# More than 2,000 horse by the chronicle of the old Prague collegiate, about 700 by modern estimates
-battle.sides.1.strength: "Kronika starého pražského kolegiáta’ya göre 2.000’i aşkın, günümüz tahminlerine göre 700 kadar atlı"
+# More than 2,000 horse, or about 700*
+battle.sides.1.strength: "2.000’i aşkın ya da 700 kadar atlı*"
 
 # Heavy, Jindřich of Hradec mortally wounded
 battle.sides.1.casualties: "Ağır, Hradec’li Jindřich ölümcül biçimde yaralanır"

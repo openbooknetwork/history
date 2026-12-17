@@ -2,4 +2,8 @@
 
 @image vitkov-karlin-view-801e48
 
-[Tahkimatların](@vitkov-works-ditches) önünde sırt birkaç metre genişliğinde bir boyuna daralır, kuzey yanı da Hastane Tarlası’na dik iner. Boyunda ancak birkaç atlı yan yana sığar ve üç hendek ile topraktan ve taştan bir duvar onu art arda keser. İçeride, Březová’lı Vavřinec’e göre 26 erkek, iki kadın ve bir kız vardır.
+[Tahkimatların](@vitkov-works-ditches) önünde sırt birkaç metre genişliğinde bir boyuna daralır, kuzey yanı da Hastane Tarlası’na dik iner. Boyunda ancak birkaç atlı yan yana sığar ve üç hendek ile topraktan ve taştan bir duvar onu art arda keser. Bir sayıma göre içeride 26 erkek, iki kadın ve bir kız vardır.\*
+
+### Notlar
+
+\* Březová’lı Vavřinec.

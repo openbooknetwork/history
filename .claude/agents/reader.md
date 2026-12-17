@@ -17,7 +17,7 @@ Work as `agents/winslow.md` says: your tasks are the ones that name you as their
 check passes. Your task is `read-story`. Its file, `workflows/build/tasks/reader/read_story.md`, says what to read
 first, what you look for, how you write your review and what your report holds. Leave the plans and the sources unread.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 A fault that new words alone put right you fix yourself, as "Fixing while you review" in `agents/reviews.md` says. A
 fault that needs more goes back to its producer as a failure: a text to the section writer, a map to the cartographer, a

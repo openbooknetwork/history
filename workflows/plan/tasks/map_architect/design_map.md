@@ -35,6 +35,8 @@ You write the design file and no other. A claim you find wrong is the researcher
 - **A tally.** Where the story counts something page by page, such as the dead, what it counts and the source of
   its figures.
 
+Run `./node_modules/.bin/harita patterns`, and change a family it lists as looking like another.
+
 ## The file
 
 ```yaml

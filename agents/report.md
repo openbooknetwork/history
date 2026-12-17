@@ -11,8 +11,8 @@ Most agents are started by the launcher for the tasks of a Winslow workflow. A f
   `agents/winslow.md` says. A review reaches you, and yours reaches a producer, as `agents/reviews.md` says, and
   through no other file. "Turns", "Who finds it fixes it" and "Image placeholders" below hold for you. End with
   the report `agents/winslow.md` asks for, and what your task's file lists under "Your report".
-- **An agent started by hand.** No workflow holds the work of the `name-finder`, the `translator` and the
-  `translation-reviewer`. Your prompt is the block of "The dispatch". "Turns" and "Who finds it fixes it" hold for
+- **An agent started by hand.** No workflow holds the work of the `name-finder`, the `glossary-name-finder`, the
+  `translator`, the `translation-reviewer`, the `glossary-translator` and the `glossary-translation-reviewer`. Your prompt is the block of "The dispatch". "Turns" and "Who finds it fixes it" hold for
   you. End with the block of "The report".
 
 Nothing that the next agent needs stays only in a scratchpad or a message: it is in a file of the story, or in
@@ -43,9 +43,9 @@ An agent that finds a fault fixes it then and there. To write a fault down and w
 costs a round for a thing you could have closed. A later round of a review reads what "A later round" in
 `agents/reviews.md` says, and fixes or fails what it finds there in the same way.
 
-- **Fix what you find,** in whatever file it is, where you have in front of you what the fix rests on: the line
-  of the source, the entry of the plan, the rule. A wrong date in a text, a marker's note, a zone missing from a
-  page's list, a caption's year, a sentence too close to its source: the one who sees it puts it right.
+- **Fix what you find,** in a file your task lets you change, where you have in front of you what the fix rests
+  on: the line of the source, the entry of the plan, the rule. A wrong date in a text, a zone missing from a page's
+  list, a caption's year, a sentence too close to its source: the one who sees it puts it right.
 - **Record the fix.** A reviewer lists it under `fixed` in its round file and copies the types of its change, as
   "Fixing while you review" and "Naming your change" in `agents/reviews.md` say. Any other agent names the file
   and the change in its report.

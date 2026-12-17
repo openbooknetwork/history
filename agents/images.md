@@ -22,8 +22,8 @@ itself stays where it stands. A placeholder with no image goes with its line.
 Choose an image whose licence in `index.yaml` is public domain, CC0, CC BY or CC BY-SA, the licences that allow
 the book to show it with a credit.
 
-Each fact of a caption is on the image's Commons file page or in a line of the digest: what the image shows, who
-made it and when. A fact that stands in neither stays out of the caption. The image finder's candidates file,
+Each fact of a caption is on the image's Commons file page: what the image shows, who made it and when. A fact
+that stands only elsewhere, in the digest too, stays out of the caption. The image finder's candidates file,
 `content/<story>/.candidates/<section id>/index.yaml`, keeps what each Commons page gives, and the section's
 fact checker holds each caption against it.
 

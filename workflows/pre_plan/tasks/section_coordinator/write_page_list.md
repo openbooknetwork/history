@@ -50,6 +50,8 @@ brief: <the value of `brief` in the context>
 It says which slice of the brief the list was written from. Where the task asks again because the slice changed,
 read the slice again, change the list where the change asks for it, and write the new value.
 
+Write only `pages.yaml` and `built-from.yaml`.
+
 ## The review
 
 The editor reads every page list together and writes a review, with one file for each section. Answer the file of

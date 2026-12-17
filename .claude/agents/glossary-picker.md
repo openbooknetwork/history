@@ -14,8 +14,7 @@ check passes. Your task is `pick-terms`. Each signal of the task names its files
 shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in full before
 anything else. Where they differ, this book's come first.
 
-"Turns" in `agents/report.md` holds for you too. So does "Who finds it fixes it" there: a fault you meet and can
-put right from where you stand, you put right, as your task's files say.
+"Turns" and "Who finds it fixes it" in `agents/report.md` hold for you too.
 
 The story is finished. You change no text and write no entry: the writer works from your list.
 

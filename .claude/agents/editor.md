@@ -19,10 +19,7 @@ you may fix yourself, how you write your review and what your report holds:
 - `edit-story`, once every section's texts are reviewed and the images are placed, or are found later:
   `workflows/build/tasks/editor/edit_story.md`.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too.
-
-Read each sentence you wrote aloud in your head. Leave to the user what is the user's to decide, such as the page count
-or a ruling of the brief: it goes into your report.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 Write only your review files, and the fixes your task's file allows: with `review-page-lists` in the `pages.yaml` files,
 and with `edit-story` in the `text/en.md` files.

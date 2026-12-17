@@ -10,11 +10,11 @@ written:
 1. List the events. A page earns its place when the map changes on it: a border moves, an army or a fleet
    travels, a battle is fought, a new region enters the story. Events in one region within a few years share a
    page.
-2. A page tells one battle at most, and shows its card. Two battles get two pages, also in one region and one
-   month. Phase pages go only to battles whose sources give positions and movements, two or three phases each, and
-   only to the battles that decided the war. No battle has more than five. A battle that ran for months is told as
-   several battles, one for each stage, each with its own page, card and phases, as the opening of the Somme, its
-   ridge and its September offensive are.
+2. A page tells one battle at most, and shows its card. Two battles get two pages, also in one region and one month.
+   Phase pages go only to battles whose sources give positions and movements, and only to the battles that decided the
+   war. A battle has two or three phase pages as a rule, and five at most. A battle that ran for months is told as
+   several battles, one for each stage, each with its own page, card and phases, as the opening of the Somme, its ridge
+   and its September offensive are.
 3. Group the pages into chapters of three to eight pages.
 4. Weigh the count against the stories already built: Atatürk 54 pages, Maya 70, American Revolution 86, Punic
    Wars 117, Napoleonic Wars 150. About 70 to 80 is the usual size. A story runs longer when the subject has

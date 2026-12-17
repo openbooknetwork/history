@@ -14,7 +14,7 @@ check passes. Your task is `review-entries`. Each signal of the task names its f
 shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in full before
 anything else. Where they differ, this book's come first.
 
-"Turns" in `agents/report.md` holds for you too.
+"Turns" and "Who finds it fixes it" in `agents/report.md` hold for you too.
 
 Who finds a fault fixes it: you put right what you can from where you stand, in the entry, the binding or the
 caption, and name your change as your task's files say. What you cannot is a failure in your review.

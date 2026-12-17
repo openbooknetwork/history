@@ -19,8 +19,7 @@ check passes. You have two tasks:
 - `place-entry-images`: Winslow's own work, once the review passed. Where it is `FAILED`, `run_tasks` on it.
   Where it asks for action, an entry holds a placeholder your list does not name: add it to the list.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too. So does "Who finds it fixes it" there: a fault you meet and can
-put right from where you stand, you put right, as your task's files say.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 Write only the image folders under `content/shared/images/`, your queries file and
 `content/<story>/.plan/glossary/images.yaml`.

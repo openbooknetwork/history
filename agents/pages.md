@@ -38,7 +38,7 @@ as "The note of a battle card" in `agents/text.md` says. Its plan keeps the auth
 
 ## Battle plans
 
-Every battle in the stories is drawn as phase pages by the `battle-plan` emblem that harita ships, laid out by
+Every battle with phase pages is drawn by the `battle-plan` emblem that harita ships, laid out by
 one generator per battle in `content/<story>/.plans/`. Read
 `content/punic-wars/.plans/README.md` before drawing a battle or changing one, and rerun the battle's generator
 after every edit to it.

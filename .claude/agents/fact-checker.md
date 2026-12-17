@@ -28,8 +28,8 @@ In every task:
   section. The sources are the files of `content/<story>/.references/` and `content/<story>/.wikipedia/`.
 - Run each command from the root of the repository, with paths from there. Do not `cd`: the shell stays where a `cd`
   left it, and the next path from the root fails.
-- Where your task names sections of a guide, print those sections and leave the rest of the guide. Print "Turns", which
-  holds for you in every task, with `awk '/^## /{p=/Turns/} p' agents/report.md`.
+- Where your task names sections of a guide, print those sections and leave the rest of the guide. Print "Turns" and "Who
+  finds it fixes it", which hold for you in every task, with `awk '/^## /{p=/Turns|Who finds/} p' agents/report.md`.
 - Make the folder of a round with `mkdir -p`: before a first round, the folder around it is not there either. Never
   edit a round file once its folder has its name: write the file anew beside it and `mv` it over the old one, or
   Winslow does not read it.

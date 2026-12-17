@@ -8,6 +8,7 @@ Read these first:
 - `agents/evidence.md` in full: which sources count, when two are independent, and the standing of a claim.
 - The file the context gives under `pages`, the section's pages. Each page's `tells` is what the claims carry.
 - `content/<story>/.plan/sources.md`, the source map, for what each file is.
+- `content/<story>/.plan/rules.md`, the standing rules of this story.
 
 The source of a quote is in `content/<story>/.wikipedia/` or `.references/`, under the name its `file` gives.
 Search the file for the quote and read the passage around it.
@@ -24,6 +25,9 @@ Search the file for the quote and read the passage around it.
 - **The later work.** For an author used with two works, the later one does not withdraw what the earlier says.
 - **Nothing claimed missing unsearched.** Each entry of `not_found` holds after a search of the files already
   read: search them for it.
+- **The pointer finds its passage.** The file, and the heading, chapter or page, are precise enough that the next
+  agent opens the passage and not the book.
+- **Enough sources.** The section has the least number of `scholarly` sources the other sections have.
 - **The pages are covered.** Each page has the claims its `tells` needs, and each battle the claims of its card.
 
 Check in full each date, each place and each figure, every `agreed` claim, every entry of `not_found`, and each
@@ -33,9 +37,9 @@ claim the story turns on. Of the rest, read one in three.
 
 Fix what you can and write each round as "Fixing while you review", "A round" and "A later round" in
 `agents/reviews.md` say. Every fault you do not fix goes into your review, and the researcher puts it right. A
-later round also checks each claim the researcher added or changed since, and a new failure in a claim a round
-passed is only for a figure no quote gives, or another fault the story turns on. The researcher answers what you
-asked.
+later round also checks each claim the researcher added or changed since. What a round passed is not opened again
+for taste, but a fault you can show from a quote or a rule is never left, however small. The researcher answers
+what you asked.
 
 A review has one file, for the researcher. Change no earlier round. Each failure names the `claim` or the `page` it
 is about, or neither for a fault of the whole section. Where the claims pass, write `failures: []`:

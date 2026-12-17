@@ -13,7 +13,7 @@ Read these first, together in one turn:
 - `content/<story>/.plan/names.md` and `content/<story>/.plan/rules.md`, the standing rules of this story.
 - Every page of the story in folder order: `page.yaml` and `text/en.md`, and each battle's `battle.yaml`.
 
-Leave the section plans unread. Where `rules.md` and `agents/text.md` disagree, `text.md` holds.
+Leave the section plans unread.
 
 ## What you look for
 
@@ -24,14 +24,15 @@ Leave the section plans unread. Where `rules.md` and `agents/text.md` disagree, 
   gives: a wording true for every account, or "by one account". No one who reports a thing is named outside a
   page's notes, on a card neither ("Notes" in `agents/text.md`). A text, a card or a map that settles a `disputed`
   or `open` claim is a fault, and so is a border or a battle line drawn sharper than its basis.
-- **Maps.** Each map shows what its text tells: who holds the land, who moves where, where the battle is. Each
-  place a text names is on its page's map. A state keeps its colour through the story, and land a state holds on
-  the pages either side is not left blank between them.
+- **Maps.** Each map shows what its text tells: who holds the land, who moves where, where the battle is. Each place the
+  event of a page turns on is on its map: a place the text only passes through needs no marker. A state keeps its colour
+  through the story, and land a state holds on the pages either side is not left blank between them.
 - **Order.** The dates run forward, each person and place is introduced where the reader first meets it, and each
   page reads to someone who opens the story there. No page goes back in time to tell again what the reader has read:
   the page that holds the card of a battle with phase pages stops where the fighting starts.
-- **Balance.** The story gives each side its commanders, its reasons and its losses. A `disputed` event is told
-  with both accounts. A battle card gives the losses of each side the sources give.
+- **Balance.** The story gives each side its commanders, its reasons and its losses. A `disputed` event is told in a
+  wording true for every account, or with a clause that it is disputed. A battle card gives the losses of each side the
+  sources give.
 - **Missing.** Each event the digest gives a section is on a page, or is small enough to leave out.
 - **Battles.** Each card's sides, commanders, figures and outcome match the digest.
 - **Images.** Each caption says what its image shows and when it was made.

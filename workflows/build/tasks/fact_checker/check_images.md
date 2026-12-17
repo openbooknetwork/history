@@ -14,6 +14,7 @@ than the Commons page of the image says. What you remember of a picture is no gr
   and in `on` the marker or the card it is for.
 - `content/<story>/.candidates/<number>/index.yaml`, what the Commons page of each candidate gives: who made it, when,
   and what it shows. It is long, so search it as "Tools" says.
+- `content/<story>/.plan/rules.md`, the standing rules of this story.
 - How a review is written:
 
   ```

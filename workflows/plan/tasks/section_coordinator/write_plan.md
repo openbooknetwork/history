@@ -87,7 +87,7 @@ section:
     - { event: an event of the digest's section that gets no page and no clause, why: the reason }
 pages:
   the-danube:
-    account: the event, why it happened, the change of the map, and each line of the map that is a reconstruction
+    account: the event, why it happened, and the change of the map
     files:
       - { file: .references/bosworth-conquest-and-empire.md, read: "The northern campaign" }
     passages: ["Arrian 1.1.5 to 1.4.5"]
@@ -143,6 +143,8 @@ text unless `on` gives it to a marker or to a card, as `marker <id>` or `card <b
 cartographer and the card take the name as a placeholder, and the image finder finds an image for it.
 
 Where the task says the plan lacks something, the context lists under `lacks` each thing that is missing.
+
+Write only the four files of your section's plan, and the cards of its battles that have a card alone.
 
 ## The review
 

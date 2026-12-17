@@ -14,8 +14,7 @@ check passes. Your task is `write-entries`. Each signal of the task names its fi
 shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in full before
 anything else. Where they differ, this book's come first.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too. So does "Who finds it fixes it" there: a fault you meet and can
-put right from where you stand, you put right, as your task's files say.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 The story's texts are finished and reviewed. In a text you add the link of a binding and change nothing else.
 

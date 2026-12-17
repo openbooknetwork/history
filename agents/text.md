@@ -1,6 +1,7 @@
 # Writing a text
 
-For whoever writes, reviews or edits a page's English text.
+For whoever writes, reviews or edits a page's English text. Where a story's `rules.md` and this file differ,
+this file holds.
 
 The reader steps through the story on a map, often on a phone, and may open any page first. They know no more of
 the subject than a school leaver does. Each page changes the map once, and its text tells what happened there and
@@ -14,8 +15,9 @@ Where two of these pull apart, the earlier one wins.
    differ on a figure or on who did what, the body gives a wording true for each: "three or four thousand men".
    Where they leave a question open, the text says that it is open. `agents/evidence.md` gives the standing of a
    claim and how a text tells each.
-2. **The text and the map agree.** The text tells the change the page's map shows, and each place it names is on
-   the map.
+2. **The text and the map agree.** The text tells the change the page's map shows, and each place the event turns
+   on is on the map. A place the text only passes through stays a name, with no marker and no link: "Zones and
+   markers from page to page" in `agents/pages.md`.
 3. **The reader can follow.** Each event has its who, where and when, and the cause that led to it. A person gets
    a few words on who they are where the page first names them, since a reader may start at this page.
 4. **Even handed.** The text uses the words a historian of neither side would use. A massacre, an atrocity or a

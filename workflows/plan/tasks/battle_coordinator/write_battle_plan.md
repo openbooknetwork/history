@@ -56,6 +56,8 @@ say so in your report: the battle then keeps a card alone, which is the overseer
    by its name, as a placeholder. The card stands before the page that shows it is built.
 7. **Check.** Check the task, and put right what it lists.
 
+Write only the battle's plan file, its ground file, the entries of its phase pages in `pages.yaml`, and its card.
+
 ## The plan's layout
 
 ```yaml

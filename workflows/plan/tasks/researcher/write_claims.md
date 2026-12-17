@@ -70,6 +70,17 @@ Give each claim its standing, `agreed`, `single`, `disputed` or `open`, as "The 
 second source that is independent of the first. Where two sources differ, keep both and make the claim
 `disputed`.
 
+## Rules for every claim
+
+- A date, a place or a figure is `agreed` only with a second account, independent of the first.
+- Your section has the least number of `scholarly` sources the other sections have.
+- For each author used with two works, check whether the later work withdraws what the earlier says.
+- Nothing goes under `not_found` before a search of the files already read.
+- A source the source map lacks is added to `content/<story>/references.urls` and fetched with
+  `./node_modules/.bin/harita sources <story>`.
+
+The research reviewer holds these rules on your claims.
+
 ## The review
 
 A reviewer reads your claims and writes a review file. Answer it as "When your work is reviewed" in

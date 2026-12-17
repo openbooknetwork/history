@@ -40,16 +40,4 @@ figures of a page at once, and not one term a turn. It prints passages too: a ra
 line>-<last line>`, prints those lines, and one call takes many ranges and many terms. Give it `--out <a file of your
 own>`, and `--hits <n>` where five hits of a file are too few.
 
-## Rules for every claim
-
-- A date, a place or a figure is `agreed` only as "The standing of a claim" in `agents/evidence.md` says: with a second
-  account, independent of the first.
-- Your section has the least number of `scholarly` sources the other sections have.
-- For each author used with two works, check whether the later work withdraws what the earlier says.
-- Nothing goes under `not_found` before a search of the files already read.
-- A source the source map lacks is added to `content/<story>/references.urls` and fetched with
-  `./node_modules/.bin/harita sources <story>`.
-
-The research reviewer holds these rules on your claims.
-
 Write only your claims file and `references.urls`. A claim keeps its id for good.

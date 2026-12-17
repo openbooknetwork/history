@@ -18,7 +18,8 @@ Read these in full first:
    `uv run python -m story.validators.close_wording <story> <number>` lists them. Write it again from the fact and
    in another order of clauses.
 2. **The map.** Take a capture of each page as "Checking a story" in `agents/pages.md` says. The text tells the
-   change the map shows, and each place the text names is on the map. Each text keeps to "Only the story", "Who says
+   change the map shows, and each place the event turns on is on the map. A place the text only passes through needs
+   no marker. Each text keeps to "Only the story", "Who says
    it" and "Notes" in `agents/text.md`: rewrite or cut a sentence or a note that does not. Fix the text where the
    text is wrong.
 3. **The reader.** Read each page as someone who opens the story there: each event has its who, where, when and

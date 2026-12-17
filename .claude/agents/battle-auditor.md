@@ -14,12 +14,13 @@ Work as `agents/winslow.md` says: your tasks are the ones that name you as their
 check passes. Your task is `audit-battle`. Its file, `workflows/build/tasks/battle_auditor/audit_battle.md`, says what
 to read first, what you look for, how you write your review and what your report holds.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 ## What you fix yourself
 
-"Fixing while you review" in `agents/reviews.md` holds for you. A card's date, a word of a phase text, a figure the
-sources give otherwise: put it right, and list it under `fixed`. A name or a note that the generator writes is a string
+"Fixing while you review" in `agents/reviews.md` holds for you. A word of a phase text, or a figure of one that the
+sources give otherwise: put it right, and list it under `fixed`. The card is the battle coordinator's: a fault of the
+card goes into your report. A name or a note that the generator writes is a string
 in the generator: change the string, run the generator again and see that only that text changed.
 
 Where a unit stands, how it moves and where a marker sits are building. Leave such a fault to the battle implementor, as

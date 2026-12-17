@@ -17,8 +17,6 @@ check passes. Your task is `design-map`. Its file, `workflows/plan/tasks/map_arc
 first, what to decide and the layout of the design file, `content/<story>/.plan/map-design.yaml`. The task `apply-map`
 is Winslow's: it writes the map fields of `content/<story>/story.yaml` from your design.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too.
-
-Run `./node_modules/.bin/harita patterns`, and change a family it lists as looking like another.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 Write only `map-design.yaml`. A claim you find wrong is the researcher's: say so in your report.

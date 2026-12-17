@@ -13,9 +13,9 @@ Work as `agents/winslow.md` says: your tasks are the ones that name you as their
 check passes. Your task is `draw-maps`. Its file, `workflows/build/tasks/cartographer/draw_maps.md`, says what to read
 first, gives the steps, and says how you answer the map auditor's review.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 Where `pages.yaml` or `map.yaml` of the section's plan is missing, report that and stop.
 
-Write only the section's page files, routes and markers. The battle implementor writes the battle folders and the phase
+Write only the files your task's file names. The battle implementor writes the battle folders and the phase
 pages, the writer the texts, and the map keeper the zones.

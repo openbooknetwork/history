@@ -19,7 +19,7 @@ to read first, what you look for, what you may fix yourself, how you write your 
 The agent of the whole story has one task, `revise-wording`, the wording seat, once the story auditor and the fact
 seat have passed: `workflows/build/tasks/section_reviewer/revise_wording.md`.
 
-"Turns" and "Image placeholders" in `agents/report.md` hold for you too.
+"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 Write only your review files and your fixes in the texts of your section. The `when`, `zones` and `tally` lines and
-every `markers.yaml` are the cartographer's: a fault there is a failure for the cartographer.
+every `markers.yaml` are the cartographer's: a fault there goes into your report.

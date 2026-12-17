@@ -1,7 +1,8 @@
 # Read the page lists together
 
 Read the `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`, in the order of the sections, with
-`content/<story>/.plan/brief.md`. They are page lists with no claims yet.
+`content/<story>/.plan/brief.md` and `content/<story>/.plan/rules.md`, the standing rules of this story. They are
+page lists with no claims yet.
 
 ## What to look for
 
@@ -17,6 +18,9 @@ Read the `pages.yaml` of every `content/<story>/.plan/<number>-<section id>/`, i
 - **One id, one thing.** No page id and no battle id is in two sections.
 
 The context of the task lists under `across` what a script already sees of these.
+
+Read each sentence you wrote aloud in your head. Leave to the user what is the user's to decide, such as the page
+count or a ruling of the brief: it goes into your report.
 
 ## The review
 

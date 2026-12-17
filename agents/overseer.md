@@ -89,8 +89,8 @@ agent is at work, and prints what is left. A workflow is done when every one of 
 skipped.
 
 Your own `mcp__winslow__*` tools come from `.mcp.json`, and a session has them where the server answered when the
-session started, or when the session next searched its tools. With them you check a task, read a roster and end a session. Without them you run no
-workflow.
+session started, or when the session next searched its tools. With them you check a task, read a roster and end a
+session. Without them you run no workflow.
 
 **Ending a session.** The launcher never ends a session: you do, once you are content with its work. When the
 launcher has ended, check every task of the session (`check_tasks` on all of them). Where every task is completed
@@ -200,10 +200,10 @@ audit. What is cut is what each pass carries, and how often work goes round the 
 
 - Geometry comes before any capture. Which zone holds a place and whether a route keeps to its surface are
   questions for `story/validators/points.py` and `story/validators/route_surface.py`, and the rules a script can
-  test for `story/validators/rules_lint.py`. An auditor takes one desktop capture a page, and a reviewer takes
-  none of its own.
-- A fault is fixed by whoever finds it, where the fix is a clause. A fault of taste that would take a producer's
-  whole run, such as a marker the plan does not ask for, is not written at all.
+  test for `story/validators/rules_lint.py`. An auditor and the section reviewer take one capture a page, the reader
+  and the story auditor theirs at a phone's size, and the other reviewers none of their own.
+- A fault is fixed by whoever finds it, where the fix needs no new research, as `agents/reviews.md` says. A fault of
+  taste that would take a producer's whole run, such as a marker the plan does not ask for, is not written at all.
 - A pass is skipped only where another pass covers it, and `decisions.md` holds the ruling.
 
 ## The hooks

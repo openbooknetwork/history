@@ -1,4 +1,4 @@
-Simavnalı Şeyh Bedreddin, Konya’da ve Kahire’de okumuş bir fıkıh âlimi ve mutasavvıftır, Musa’nın kazaskerliğini yapmıştır. Musa’nın yenilgisinden sonra Mehmed onu görevden alır ve maaş bağlayarak ailesiyle birlikte [İznik’e](@iznik-1413) gönderir. Müritlerinden Börklüce Mustafa Aydın yöresinde, Torlak Kemal Manisa yöresinde vaaz verir. Bir anlatıma göre Börklüce, malların ortak olması gerektiğini ve Hristiyanların da Müslümanlar kadar Tanrı’ya bağlı olduğunu öğretir.\*
+Simavnalı Şeyh Bedreddin, Konya’da ve Kahire’de okumuş bir fıkıh âlimi ve mutasavvıftır, Musa’nın kazaskerliğini yapmıştır. Musa’nın yenilgisinden sonra Mehmed onu görevden alır ve maaş bağlayarak ailesiyle birlikte [İznik’e](@iznik-1413) gönderir. Müritlerinden Börklüce Mustafa Aydın yöresinde, Torlak Kemal Manisa yöresinde vaaz verir. Bir anlatıya göre Börklüce, malların ortak olması gerektiğini ve Hristiyanların da Müslümanlar kadar Tanrı’ya bağlı olduğunu öğretir.\*
 
 @image bedreddin-grave-51f9b8
 

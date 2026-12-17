@@ -4,6 +4,6 @@ Vezirler kendi adlarına konuşması için Karaman beylerbeyi, yani eyalet valis
 
 @image janissary-sixteenth-century
 
-14 Ağustos’ta yeniçeriler ayaklanır. Bazı komutanların kışkırtmasıyla, ortada düşman yokken neden hâlâ harap bir ülkede yürüdüklerini sorarlar. Bir anlatıma göre [geçtikleri ovada](@eleskirt) sultanın çadırına ateş edecek kadar ileri giderler. Selim onların karşısına çıkar ve kısa, sert bir konuşma yapar. Karısını, çocuğunu özleyen evine dönebilir, der: “Biz buraya kadar geri dönmek için gelmedik.” Ordu onun ardından yürümeyi sürdürür.
+14 Ağustos’ta yeniçeriler ayaklanır. Bazı komutanların kışkırtmasıyla, ortada düşman yokken neden hâlâ harap bir ülkede yürüdüklerini sorarlar. Bir anlatıya göre [geçtikleri ovada](@eleskirt) sultanın çadırına ateş edecek kadar ileri giderler. Selim onların karşısına çıkar ve kısa, sert bir konuşma yapar. Karısını, çocuğunu özleyen evine dönebilir, der: “Biz buraya kadar geri dönmek için gelmedik.” Ordu onun ardından yürümeyi sürdürür.
 
 Sonunda şahtan haber gelir. Akıncı komutanı Mihaloğlu Mehmed Bey cepheden, şahın valisinin [Hoy’a](@khoy-1514) ulaştığını ve İsmail’in de pek geride olmadığını bildirir; bir casus ve birkaç esir de aynı haberi getirir. İsmail, Hoy yakınındaki [Çaldıran](@chaldiran-plain) ovasında savaşacağına söz vermiştir ve Selim ordusunu oraya doğru hızlandırır.

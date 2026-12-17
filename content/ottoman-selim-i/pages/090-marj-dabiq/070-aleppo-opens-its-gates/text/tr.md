@@ -6,6 +6,6 @@ Halep savaşmadan teslim olur. Selim 28 Ağustos 1516’da gelir ve halk onu şe
 
 Selim iç kalede, Gavri’nin ve emirlerinin saklanmak üzere bıraktıklarını bulur: silahlar, altın işlemeli eyerler, at zırhları, bir milyon kadar altın sikke ve değerli kumaştan 3.000’den fazla kaftan.
 
-Kanadıyla birlikte alanı terk eden Halep valisi Hayır Bey, Selim’e boyun eğer. Bir anlatıma göre kaçarken yakalanır, bir başkasına göre Halep kapılarında teslim olur. Selim ona hilat giydirir ve onu kendi emirleri arasına alır. Bir anlatıma göre de kendi sultanına ihanet ettiği için ona hain der. Hayır Bey artık yuvarlak bir sarık takar ve sakalını kısa kırpar, kendi memlükleri de onu bırakıp Mısır’a gider.
+Kanadıyla birlikte alanı terk eden Halep valisi Hayır Bey, Selim’e boyun eğer. Bir anlatıya göre kaçarken yakalanır, bir başkasına göre Halep kapılarında teslim olur. Selim ona hilat giydirir ve onu kendi emirleri arasına alır. Bir anlatıya göre de kendi sultanına ihanet ettiği için ona hain der. Hayır Bey artık yuvarlak bir sarık takar ve sakalını kısa kırpar, kendi memlükleri de onu bırakıp Mısır’a gider.
 
 Halep Selim’in eline geçince Suriye’nin geri kalanı ona açılır.

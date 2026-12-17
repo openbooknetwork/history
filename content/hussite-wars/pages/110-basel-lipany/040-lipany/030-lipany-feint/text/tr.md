@@ -2,7 +2,7 @@ Zvíkov burgravı Krchlebyli [Mikuláš Krchlebec](@lipany-feint-krchlebec), bir
 
 @image lipany-krchlebec-16b233
 
-Bir araba kalesi arabaları zincirli kaldıkça dayanır: atlılar arabaların arasından geçemez, arabalara tırmanan yayaları da savaş dövenleri ve el topları karşılar. [Sahte geri çekilme](@lipany-feint-retreat) savunanları dışarı çıkarır. Bunu gerçek bir kaçış sanan sahra orduları arabalarının zincirlerini çözer ve “Kaçıyorlar!” diye bağırarak atlı ve yaya düzlüğe doğru takibe geçer. Bir anlatıya göre bütün kale birliğin ardından ilerler.\* Sonraki anlatıların çoğuna göre ise kolun başındaki birkaç arabayla bir birlik dışarı çıkar ve kaleyi arkasında açık bırakır.
+Bir araba kalesi arabaları zincirli kaldıkça dayanır: atlılar arabaların arasından geçemez, arabalara tırmanan yayaları da savaş dövenleri ve el topları karşılar. [Sahte geri çekilme](@lipany-feint-retreat) savunanları dışarı çıkarır. Bunu gerçek bir kaçış sanan sahra orduları arabalarının zincirlerini çözer ve “Kaçıyorlar!” diye bağırarak atlı ve yaya düzlüğe doğru takibe geçer. Bir anlatıya göre bütün kale birliğin ardından ilerler.\* Günümüz anlatılarının çoğuna göre ise kolun başındaki birkaç arabayla bir birlik dışarı çıkar ve kaleyi arkasında açık bırakır.
 
 ### Notlar
 

@@ -4,7 +4,7 @@ Hunyadi Ekim 1441’de Braşov kentlilerine II. Vlad için para bastırır, iki 
 
 @image sibiu-fortifications-2a1c79
 
-Hunyadi Osmanlıları Kızılkule Geçidi’nden Eflak’a kadar izler ve Vlad’ı yeniden Macaristan’a bağlar. Bir anlatıma göre bunun üzerine Bulgaristan’daki Osmanlı valisi Vlad’ı ihanetle suçlar,\*\* Murad da onu [Edirne’ye](@edirne) çağırır. Vlad büyük oğlu Mircea’yı Eflak’ı yönetmeye bırakır, Edirne’ye varmasından kısa süre sonra da sultanın emriyle tutuklanır ve Gelibolu’da tutulur.
+Hunyadi Osmanlıları Kızılkule Geçidi’nden Eflak’a kadar izler ve Vlad’ı yeniden Macaristan’a bağlar. Bir anlatıya göre bunun üzerine Bulgaristan’daki Osmanlı valisi Vlad’ı ihanetle suçlar,\*\* Murad da onu [Edirne’ye](@edirne) çağırır. Vlad büyük oğlu Mircea’yı Eflak’ı yönetmeye bırakır, Edirne’ye varmasından kısa süre sonra da sultanın emriyle tutuklanır ve Gelibolu’da tutulur.
 
 ### Notlar
 

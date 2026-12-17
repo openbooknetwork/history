@@ -1,4 +1,4 @@
-Şafakta Osmanlı hattı ovanın bir ucundan öbür ucuna uzanır. Her kanadın ucunda bir azap birliği, yani yaya asker durur: sağda 10.000, solda 8.000. Azapların arkasında birbirine zincirlenmiş toplar vardır; bir anlatıma göre toplar bunun yerine merkezin çevresinde zincirlenmiştir. [Selim’in](@chaldiran-the-charges-selim) planı şudur: düşman üstlerine gelince azaplar yana çekilecek ve atlıları topların önünde bırakacaktır.
+Şafakta Osmanlı hattı ovanın bir ucundan öbür ucuna uzanır. Her kanadın ucunda bir azap birliği, yani yaya asker durur: sağda 10.000, solda 8.000. Azapların arkasında birbirine zincirlenmiş toplar vardır; bir anlatıya göre toplar bunun yerine merkezin çevresinde zincirlenmiştir. [Selim’in](@chaldiran-the-charges-selim) planı şudur: düşman üstlerine gelince azaplar yana çekilecek ve atlıları topların önünde bırakacaktır.
 
 [Şah İsmail](@chaldiran-the-charges-ismail) Osmanlı ordusunu kuşatmak ister. İki atlı kanadı aynı anda iki Osmanlı kanadına saldıracak, sonra dönüp merkeze arkadan vuracaktır. İki kanat birlikte hücuma kalkar.
 

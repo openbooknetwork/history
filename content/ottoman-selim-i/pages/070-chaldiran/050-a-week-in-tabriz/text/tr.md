@@ -4,7 +4,7 @@ Tebriz’de yalnızca bir hafta kadar kalır: çoğu hesaba göre sekiz ya da do
 
 Selim otlağı ve yakacağı bol [Karabağ](@karabakh) ovalarında kışlamak ister, ama yeniçeriler gitmeyi reddeder ve Selim [Kars](@kars) üzerinden geri döner. Yolda Gürcü ve Safevi atlıları orduyu taciz eder ve toplarından bazılarını alıp götürür; erzak da iyice azalır.
 
-Yolda Osmanlı komutanı Bıyıklı Mehmed Paşa’nın kuşattığı [Bayburt](@bayburt-1514) kalesi anahtarlarını sultana gönderir ve Bıyıklı, Erzincan valisi yapılır. Bir anlatıma göre [Kiğı](@kigi-1514) da teslim olur.
+Yolda Osmanlı komutanı Bıyıklı Mehmed Paşa’nın kuşattığı [Bayburt](@bayburt-1514) kalesi anahtarlarını sultana gönderir ve Bıyıklı, Erzincan valisi yapılır. Bir anlatıya göre [Kiğı](@kigi-1514) da teslim olur.
 
 Askerler geçtikleri yerleri yağmalar ve Selim bundan vezirlerini sorumlu tutar. 28 Ekim’de sadrazam Hersekzade Ahmed Paşa’yı, onunla birlikte vezir Dukakinzade Ahmed Paşa’yı görevden alır.
 

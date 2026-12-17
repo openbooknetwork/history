@@ -4,7 +4,7 @@ Saldırıya önce Osmanlı kanatları geçer. Haçlıların sağında akıncıla
 
 Haçlıların sağ kanadı bozulur ve ordunun arkasından, körfezin karşı yakasındaki Galata kalesine ulaşmak için kentin güneyindeki göl bataklıklarına doğru kaçar. Kaçanların çoğu bataklıklarda öldürülür. [Cesarini](@varna-wings-cesarini) de onlarla birlikte kaçar. Yalnızca Talovac’ın Hırvatları araba istihkâmının arkasına dönebilir.
 
-Haçlıların solunda Anadolu sipahileri saldırır, geri püskürtülür ve yeniden saldırır. [Hunyadi Yanoş](@varna-wings-hunyadi) kraldan kendisi dönene kadar beklemesini ister, iki süvari bölüğüyle sol kanada gider ve Anadolu sipahileri bozulup kaçar. Beylerbeyleri [Karaca Bey](@varna-wings-karaca) öldürülür. Bir anlatıma göre kanadı çözülünce [Murad](@varna-wings-murad) muharebe alanından çekilmeyi düşünür, yeniçeriler de onu alıkoyar.\*
+Haçlıların solunda Anadolu sipahileri saldırır, geri püskürtülür ve yeniden saldırır. [Hunyadi Yanoş](@varna-wings-hunyadi) kraldan kendisi dönene kadar beklemesini ister, iki süvari bölüğüyle sol kanada gider ve Anadolu sipahileri bozulup kaçar. Beylerbeyleri [Karaca Bey](@varna-wings-karaca) öldürülür. Bir anlatıya göre kanadı çözülünce [Murad](@varna-wings-murad) muharebe alanından çekilmeyi düşünür, yeniçeriler de onu alıkoyar.\*
 
 ### Notlar
 

@@ -2,7 +2,7 @@
 
 @image rila-charter-ivan-shishman-9207de
 
-Tırnova, üç ay süren kuşatmanın ardından Çarevets tepesi yönünden yapılan bir saldırıyla 17 Temmuz 1393’te düşer. Bir anlatıma göre şehir ihanetle alınır.\* Kiliseler cami, hamam ve ahıra çevrilir, 110 ileri gelen şehirli ve boyar öldürülür. Evtimiy bağışlanır ve Trakya’ya, büyük olasılıkla [Baçkovo Manastırı’na](@bachkovo) sürülür, Bulgar kilisesi de Konstantinopolis Patrikhanesi’ne bağlanır.
+Tırnova, üç ay süren kuşatmanın ardından Çarevets tepesi yönünden yapılan bir saldırıyla 17 Temmuz 1393’te düşer. Bir anlatıya göre şehir ihanetle alınır.\* Kiliseler cami, hamam ve ahıra çevrilir, 110 ileri gelen şehirli ve boyar öldürülür. Evtimiy bağışlanır ve Trakya’ya, büyük olasılıkla [Baçkovo Manastırı’na](@bachkovo) sürülür, Bulgar kilisesi de Konstantinopolis Patrikhanesi’ne bağlanır.
 
 Süleyman, Tırnova’ya bir Osmanlı valisi bırakarak ayrılır. Şişman, Bayezid’in vasalı olarak Niğbolu’yu ve Tuna kıyısındaki birkaç kasabayı elinde tutar, Vidinli İvan Sratsimir de vasallığını yeniler.
 

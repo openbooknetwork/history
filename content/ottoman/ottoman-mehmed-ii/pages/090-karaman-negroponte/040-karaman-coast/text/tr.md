@@ -2,7 +2,7 @@ Artık vezir olan Gedik Ahmed Paşa 1471’de Akdeniz kıyısındaki [Alanya’y
 
 @image alanya-red-tower-a9b40e
 
-Ağustos 1472’de donanma Antalya’ya varır. Sabah erkenden Vittore Soranzo’nun on kadırgası limanın zincirini kırar, gemiciler çarşıyı yağmalar ve rıhtımdaki ambarları yakar. Stefano Malipiero surlara saldırıyı yönetir, ama merdivenler kısa gelir, başka bir anlatıma göre ise saldıranlar dış suru alır ve arkasında ikinci bir sur bulur. Donanmanın ağır topları yoktur, ertesi gün de kentin dış mahallelerini yakıp yıkarak çekilir.
+Ağustos 1472’de donanma Antalya’ya varır. Sabah erkenden Vittore Soranzo’nun on kadırgası limanın zincirini kırar, gemiciler çarşıyı yağmalar ve rıhtımdaki ambarları yakar. Stefano Malipiero surlara saldırıyı yönetir, ama merdivenler kısa gelir, başka bir anlatıya göre ise saldıranlar dış suru alır ve arkasında ikinci bir sur bulur. Donanmanın ağır topları yoktur, ertesi gün de kentin dış mahallelerini yakıp yıkarak çekilir.
 
 @image pietro-mocenigo-tomb-e2e034
 

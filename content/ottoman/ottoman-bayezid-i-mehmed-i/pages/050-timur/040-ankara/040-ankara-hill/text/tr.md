@@ -2,7 +2,7 @@
 
 Timur, Bayezid’i yakalamak için oğlu [Şahruh’u](@ankara-hill-shahrukh) Miranşah ve başka komutanlarla gönderir. Timur askerleri tepeyi kuşatır, yeniçeriler akşama kadar saldırıları geri püskürtür. Güneş batarken Bayezid 300 kadar atlıyla kuzeydoğuya doğru çemberi yarar, yanındakilerin birçoğu sıcaktan ve susuzluktan ölür.
 
-Timur ordusunda bulunan Çağatay hanı Sultan Mahmud, tepeden 16 kilometre kadar uzakta, Mahmutoğlan’da atı tökezleyen [Bayezid’e](@ankara-hill-bayezid) yetişir ve bir gürz darbesinin ardından onu esir alır. Bir anlatıma göre onu Germiyanoğlu Yakub Bey tanır.\* Oğlu Musa Çelebi de onunla birlikte esir düşer. Bayezid gece yarısına doğru [Timur’un](@ankara-hill-timur) çadırına getirilir, bir Timurlu anlatıma göre Timur onu saygıyla karşılar.\*
+Timur ordusunda bulunan Çağatay hanı Sultan Mahmud, tepeden 16 kilometre kadar uzakta, Mahmutoğlan’da atı tökezleyen [Bayezid’e](@ankara-hill-bayezid) yetişir ve bir gürz darbesinin ardından onu esir alır. Bir anlatıya göre onu Germiyanoğlu Yakub Bey tanır.\* Oğlu Musa Çelebi de onunla birlikte esir düşer. Bayezid gece yarısına doğru [Timur’un](@ankara-hill-timur) çadırına getirilir, bir Timurlu anlatıya göre Timur onu saygıyla karşılar.\*
 
 @image bayezid-before-timur-7c5c81
 

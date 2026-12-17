@@ -1,4 +1,4 @@
-Kardeşi Cem Şubat 1495’te ölmüştür. II. Bayezid artık babası II. Mehmed’in fetihlerine geri döner ve Venedik’le arası adım adım bozulur. 1496’dan itibaren limanları Venedik ticaretine kapatılır, 1498’de de İstanbul’daki Venedikli tüccarlar tutuklanır ve mallarına el konur. Bir anlatıma göre Venedik’in İtalya’daki rakipleri, en başta Milanolu Ludovico Sforza, onu kışkırtır. 1499’da çarpışmalar başlar.
+Kardeşi Cem Şubat 1495’te ölmüştür. II. Bayezid artık babası II. Mehmed’in fetihlerine geri döner ve Venedik’le arası adım adım bozulur. 1496’dan itibaren limanları Venedik ticaretine kapatılır, 1498’de de İstanbul’daki Venedikli tüccarlar tutuklanır ve mallarına el konur. Bir anlatıya göre Venedik’in İtalya’daki rakipleri, en başta Milanolu Ludovico Sforza, onu kışkırtır. 1499’da çarpışmalar başlar.
 
 Hem ordunun hem donanmanın hedefi [İnebahtı’dır](@lepanto-1499): Venedik’in Mora’yı anakaradan ayıran uzun körfez boyunca elinde tuttuğu son kasaba, körfezin kuzeyindeki anakarada da son kasabası. Venedikliler darbenin Korfu’ya ineceğini bekler.
 

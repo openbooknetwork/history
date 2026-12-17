@@ -4,4 +4,4 @@ Napoli, kralın oğlu Calabria Dükü Alfonso (sonradan II. Alfonso) komutasınd
 
 Gedik Ahmed, Cem’e karşı Yenişehir’deki savaşa yetişir. Ama zaferden sonra İstanbul’a geldiğinde sultan, Cem’i tuttuğundan şüphelenerek onu tutuklatır. Yeniçeriler ve kapıkulu askerleri ayaklanır ve serbest bırakılmasını sağlar. Bayezid ona vezirlik rütbesini geri verir ve eski topraklarında ayaklanan Karamanlı Kasım Bey’in üzerine gönderir.
 
-Şüphe sürer. Bir anlatıma göre eski kinler de rol oynar: Gedik Ahmed İtalya’daki savaşın bırakılmasına karşı çıkmıştır ve askerlerin bağlılığı ondadır. 18 Kasım 1482’de [Edirne’deki](@edirne-1482) Yeni Saray’da vezirlere verilen bir ziyafetin ardından boğdurulur.
+Şüphe sürer. Bir anlatıya göre eski kinler de rol oynar: Gedik Ahmed İtalya’daki savaşın bırakılmasına karşı çıkmıştır ve askerlerin bağlılığı ondadır. 18 Kasım 1482’de [Edirne’deki](@edirne-1482) Yeni Saray’da vezirlere verilen bir ziyafetin ardından boğdurulur.

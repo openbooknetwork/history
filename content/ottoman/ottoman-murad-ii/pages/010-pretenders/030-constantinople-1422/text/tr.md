@@ -2,7 +2,7 @@ Mustafa’nın ölümünden sonra Murad, sadrazamı Çandarlı İbrahim Paşa’
 
 @image constantinople-triple-wall-allom-2564ca
 
-Osmanlılar bu kuşatmada ilk kez kendi toplarını kullanır. Altın Kapı ile Romanos Kapısı arasındaki suru döverler ama gedik açamazlar, 24 Ağustos’taki genel saldırı da başarısız olur. Bir anlatıma göre dış surların üzerinde mor giysili bir kadın yürürken görülür,\* Bizans geleneği de şehrin kurtuluşunu Meryem Ana’ya bağlar. Bu sırada Bizans, Anadolu’da Murad’ın küçük kardeşi Mustafa’yı destekler, Murad da 6 Eylül 1422’de kuşatmayı kaldırıp onun üzerine yürür.
+Osmanlılar bu kuşatmada ilk kez kendi toplarını kullanır. Altın Kapı ile Romanos Kapısı arasındaki suru döverler ama gedik açamazlar, 24 Ağustos’taki genel saldırı da başarısız olur. Bir anlatıya göre dış surların üzerinde mor giysili bir kadın yürürken görülür,\* Bizans geleneği de şehrin kurtuluşunu Meryem Ana’ya bağlar. Bu sırada Bizans, Anadolu’da Murad’ın küçük kardeşi Mustafa’yı destekler, Murad da 6 Eylül 1422’de kuşatmayı kaldırıp onun üzerine yürür.
 
 @image michael-viii-hyperpyron-06749e
 

@@ -1,6 +1,6 @@
 II. Bayezid şahın yükselişini savaşla değil, uyanıklıkla karşılar. Anadolu’daki Kızılbaşlar İran’da Şah İsmail’e katılmak için ayrılmaktadır, sultan da onları durdurmak ister.
 
-Bir süre önce, hiçbir kaydın kesinleştirmediği yıllarda, Kızılbaşları Antalya çevresindeki Teke’den ve Burdur çevresindeki topraklardan çıkarmıştır. Onları Mora’da Venedik’ten yeni alınan kasabalara iskân etmiştir: [Modon’a](@modon-1503) ve [Koron’a](@coron-1503). Bir anlatıma göre onları [İnebahtı’ya](@lepanto-1503) da göndermiştir.
+Bir süre önce, hiçbir kaydın kesinleştirmediği yıllarda, Kızılbaşları Antalya çevresindeki Teke’den ve Burdur çevresindeki topraklardan çıkarmıştır. Onları Mora’da Venedik’ten yeni alınan kasabalara iskân etmiştir: [Modon’a](@modon-1503) ve [Koron’a](@coron-1503). Bir anlatıya göre onları [İnebahtı’ya](@lepanto-1503) da göndermiştir.
 
 @image methoni-castle-1503
 

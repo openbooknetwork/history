@@ -2,7 +2,7 @@ Haçlı donanması Haziran 1444’te papalık elçisi Kardinal Francesco Condulm
 
 @image dardanelles-belon-1554-17515b
 
-Murad Anadolu askeriyle [Manisa’dan](@manisa) yola çıkar. Donanma Çanakkale Boğazı’nı tuttuğu için Balıkesir, [Bursa](@bursa) ve Gemlik üzerinden İstanbul Boğazı’na yürür, ordu da 18 ya da 20 Ekim’de Anadolu yakasındaki [Anadolu Hisarı’ndan](@anadoluhisari-1444) Rumeli’ye geçer. Bir anlatıma göre Ceneviz gemileri askerleri adam başına bir duka altına karşıya taşır, Halil Paşa da kadırgaları uzak tutmak için Rumeli kıyısına toplar yerleştirtir.\* Bugünkü bir anlatıma göre de ters rüzgârlar donanmayı geride tutar, Venedikliler geçişi durdurmak için ciddi bir çaba göstermez ve Cenevizliler Murad’dan para almakla suçlanır.\*\*
+Murad Anadolu askeriyle [Manisa’dan](@manisa) yola çıkar. Donanma Çanakkale Boğazı’nı tuttuğu için Balıkesir, [Bursa](@bursa) ve Gemlik üzerinden İstanbul Boğazı’na yürür, ordu da 18 ya da 20 Ekim’de Anadolu yakasındaki [Anadolu Hisarı’ndan](@anadoluhisari-1444) Rumeli’ye geçer. Bir anlatıya göre Ceneviz gemileri askerleri adam başına bir duka altına karşıya taşır, Halil Paşa da kadırgaları uzak tutmak için Rumeli kıyısına toplar yerleştirtir.\* Bugünkü bir anlatıya göre de ters rüzgârlar donanmayı geride tutar, Venedikliler geçişi durdurmak için ciddi bir çaba göstermez ve Cenevizliler Murad’dan para almakla suçlanır.\*\*
 
 @image anadoluhisari-772b23
 

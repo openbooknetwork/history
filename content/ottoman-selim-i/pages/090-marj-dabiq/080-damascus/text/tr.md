@@ -2,8 +2,8 @@ Eylül 1516’da Selim, 12.000 kadar kapıkulu askeriyle [Halep’ten](@aleppo-1
 
 Kimse yolunu kesmez. [Hama](@hama) ve [Humus](@homs) teslim olur ve ikisine de hemen bir sancak beyi, yani bir Osmanlı sancak valisi atanır.
 
-Bozgundan sonra Şam’da toplanan Memlük emirleri şehri tutamaz. Bir anlatıma göre bir sultan üzerinde anlaşamazlar: kimi Hama valisi Canbirdi Gazali’yi, kimi de Gavri’nin bir oğlunu ister. Bir başkasına göre o oğlu sultan olarak kabul ederler. Her iki durumda da Osmanlılar gelmeden Kahire’ye giderler. Arap emiri Nasırüddin İbn Haneş konusunda anlatımlar ayrılır. Birine göre Memlükler şehri ona emanet ederek ayrılır ve Hayır Bey onu şehri teslim etmeye ikna eder. Öbürüne göre ise Şam yakınında bir Osmanlı birliğiyle çarpışır ve Selim’in erzak yollarını keser.
+Bozgundan sonra Şam’da toplanan Memlük emirleri şehri tutamaz. Bir anlatıya göre bir sultan üzerinde anlaşamazlar: kimi Hama valisi Canbirdi Gazali’yi, kimi de Gavri’nin bir oğlunu ister. Bir başkasına göre o oğlu sultan olarak kabul ederler. Her iki durumda da Osmanlılar gelmeden Kahire’ye giderler. Arap emiri Nasırüddin İbn Haneş konusunda anlatımlar ayrılır. Birine göre Memlükler şehri ona emanet ederek ayrılır ve Hayır Bey onu şehri teslim etmeye ikna eder. Öbürüne göre ise Şam yakınında bir Osmanlı birliğiyle çarpışır ve Selim’in erzak yollarını keser.
 
-Selim eylül sonunda, bir anlatıma göre 27 Eylül’de, [Şam’a](@damascus-1516-09) ulaşır, ama şehirde düzen sağlanana kadar surların dışındaki bir mahallede çadırında kalır. On ikinci gün, ekimde, şehre büyük bir alayla girer. Memlüklerden kurtulduğu için sevinen halk ona bağlılık yemini eder.
+Selim eylül sonunda, bir anlatıya göre 27 Eylül’de, [Şam’a](@damascus-1516-09) ulaşır, ama şehirde düzen sağlanana kadar surların dışındaki bir mahallede çadırında kalır. On ikinci gün, ekimde, şehre büyük bir alayla girer. Memlüklerden kurtulduğu için sevinen halk ona bağlılık yemini eder.
 
 Dört ay önce Memlük sultanı bu şehre törenle girmişti. Şimdi şehir savaşsız Selim’in olmuştur ve Suriye Kahire’den Osmanlılara geçmiştir.

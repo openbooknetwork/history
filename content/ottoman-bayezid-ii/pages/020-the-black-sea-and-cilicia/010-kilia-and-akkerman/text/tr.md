@@ -2,7 +2,7 @@ II. Bayezid 1484 yazında Boğdan voyvodası Büyük Stefan’a karşı bizzat s
 
 Toplar 6 Temmuz’da Kili’ye ateş açar ve gece gündüz ateş eder. Kasabayı birkaç yüz Boğdanlı savunur ve 15 Temmuz’da teslim olurlar. Kırım hanı ve sultanın tâbisi Mengli Giray, Tatarlarıyla orduya katılır ve birlikte Akkirman üzerine yürürler. Akkirman ağustos başında teslim olur: anlatımların çoğuna göre 4 Ağustos’ta, bir başkasına göre on altı günlük bir kuşatmanın ardından. Bu iki kaleyle denizin bütün kıyısı ve Tuna’nın ağızları sultanın olur.
 
-Stefan yardım için Lehistan’a başvurur. Bir anlatıma göre 12 Eylül 1485’te Kolomıya’da Kral IV. Kazimierz’e bağlılık yemini eder. O uzaktayken Rumeli beylerbeyi Hadım Ali Paşa atlılar ve bir miktar yeniçeriyle Boğdan’a akın eder ve 19 Eylül’de adamları Stefan’ın başkenti [Suceava’yı](@suceava-1485) yakar.
+Stefan yardım için Lehistan’a başvurur. Bir anlatıya göre 12 Eylül 1485’te Kolomıya’da Kral IV. Kazimierz’e bağlılık yemini eder. O uzaktayken Rumeli beylerbeyi Hadım Ali Paşa atlılar ve bir miktar yeniçeriyle Boğdan’a akın eder ve 19 Eylül’de adamları Stefan’ın başkenti [Suceava’yı](@suceava-1485) yakar.
 
 @image stephen-the-great-portrait
 

@@ -6,7 +6,7 @@
 
 @image manuel-ii-family-57cf74
 
-Murad şehrin devrini kabul etmez ve muhtemelen Şubat 1424’te bir Venedik elçisini zindana attırır. Bir anlatıma göre Murad, şehrin dedesi Bayezid’in Bizanslılardan aldığı, babadan kalma malı olduğunu söyler.\* Aynı ay Bizans Murad’la barış yapar: 1403’te kazandığı Karadeniz ve Marmara kıyısındaki kasabaları [Misivri](@mesembria) ile Silivri dışında geri verir ve sultana yılda 300.000 akçe vergi öder. Yeniden Osmanlılara bağlanan imparatorluğun elinde [Konstantinopolis](@constantinople) ile çevresinden, bu iki kasabadan ve Mora’dan pek fazlası kalmaz.
+Murad şehrin devrini kabul etmez ve muhtemelen Şubat 1424’te bir Venedik elçisini zindana attırır. Bir anlatıya göre Murad, şehrin dedesi Bayezid’in Bizanslılardan aldığı, babadan kalma malı olduğunu söyler.\* Aynı ay Bizans Murad’la barış yapar: 1403’te kazandığı Karadeniz ve Marmara kıyısındaki kasabaları [Misivri](@mesembria) ile Silivri dışında geri verir ve sultana yılda 300.000 akçe vergi öder. Yeniden Osmanlılara bağlanan imparatorluğun elinde [Konstantinopolis](@constantinople) ile çevresinden, bu iki kasabadan ve Mora’dan pek fazlası kalmaz.
 
 ### Notlar
 

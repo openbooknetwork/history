@@ -1,4 +1,4 @@
-Mart 1512’de II. Bayezid boyun eğer. Yeniçerilerin ve sarayının baskısıyla Selim’i Şehzade Ahmed’e karşı ordunun komutanı yapar ve onu İstanbul’a çağırır. Selim o sırada çoktan yoldadır. Karakışın ortasında, yarısı Kırım Tatarı yaklaşık 3.000 atlıyla [Feodosya’dan (o zamanki adıyla Kefe)](@caffa-1512) ayrılmış ve soğuk yüzünden pek çok adam kaybetmiştir. Bir anlatıma göre ocak sonunda Belgorod-Dnestrovski (o zamanki adıyla Akkirman) yakınında bir nehri buzun üzerinden geçmiş ve Kili üzerinden yola devam etmişlerdir.
+Mart 1512’de II. Bayezid boyun eğer. Yeniçerilerin ve sarayının baskısıyla Selim’i Şehzade Ahmed’e karşı ordunun komutanı yapar ve onu İstanbul’a çağırır. Selim o sırada çoktan yoldadır. Karakışın ortasında, yarısı Kırım Tatarı yaklaşık 3.000 atlıyla [Feodosya’dan (o zamanki adıyla Kefe)](@caffa-1512) ayrılmış ve soğuk yüzünden pek çok adam kaybetmiştir. Bir anlatıya göre ocak sonunda Belgorod-Dnestrovski (o zamanki adıyla Akkirman) yakınında bir nehri buzun üzerinden geçmiş ve Kili üzerinden yola devam etmişlerdir.
 
 @image bayezid-ii-old-sultan
 
@@ -8,7 +8,7 @@ Mart 1512’de II. Bayezid boyun eğer. Yeniçerilerin ve sarayının baskısıy
 
 @image selim-accession-1512
 
-Bayezid ömrünün sonunu doğduğu yer olan [Dimetoka’da](@dimetoka-1512) geçirmek ister. Sarayda yirmi gün kadar kaldıktan sonra yola çıkar, Selim de şehrin kapısına kadar arabasının yanında yürür. Bayezid yolda, 26 Mayıs, 2 Haziran ya da 10 Haziran 1512’de ölür. Öldüğü yer belli değildir: bir anlatıma göre Çorlu yakınında bir köydür.
+Bayezid ömrünün sonunu doğduğu yer olan [Dimetoka’da](@dimetoka-1512) geçirmek ister. Sarayda yirmi gün kadar kaldıktan sonra yola çıkar, Selim de şehrin kapısına kadar arabasının yanında yürür. Bayezid yolda, 26 Mayıs, 2 Haziran ya da 10 Haziran 1512’de ölür. Öldüğü yer belli değildir: bir anlatıya göre Çorlu yakınında bir köydür.
 
 @image didymoteicho-castle
 

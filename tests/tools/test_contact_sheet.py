@@ -203,3 +203,22 @@ def test_the_sheet_shows_the_image_a_name_took(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     tiles = [tile for sheet in contact_sheet("named")["sheets"] for tile in sheet["tiles"]]
     assert [tile["id"] for tile in tiles] == ["first", "second", "third"]
+
+
+def test_before_the_index_stands_the_finders_lists_give_the_image(tmp_path, monkeypatch):
+    """The index is written once every image check has passed: before it, .plan/images/ gives each placeholder's
+    image, and the index wins where it holds the name."""
+    story = tmp_path / "content" / "listed"
+    write(story / "story.yaml", {"title": "x"})
+    for name in ("first", "second", "third"):
+        image(story / "shared" / "images" / name, (40, 40))
+    write(story / ".plan" / "images" / "010.yaml",
+          [{"placeholder": "wanted", "image": "first"}, {"placeholder": "dropped", "image": "none"},
+           {"placeholder": "indexed", "image": "second"}])
+    write(story / ".plan" / "images" / "020.yaml", "- [not yaml\n")
+    write(story / "shared" / "images.yaml", {"indexed": "third"})
+    write(story / "pages" / "01-one" / "page.yaml", {})
+    write(story / "pages" / "01-one" / "text" / "en.md", "@image wanted\n@image dropped\n@image indexed\n")
+    monkeypatch.chdir(tmp_path)
+    tiles = [tile for sheet in contact_sheet("listed")["sheets"] for tile in sheet["tiles"]]
+    assert [(tile["id"], tile["picture"]) for tile in tiles] == [("first", True), ("third", True)]

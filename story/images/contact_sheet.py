@@ -3,9 +3,11 @@ alike on nearby pages stand out. Ported from scripts/contact-sheet.mjs; run from
 
     python -m story.images.contact_sheet <story id>
 
-It reads each page's text, marker and battle card images. A marker is the page's own, in its markers.yaml, or a
-shared one the page switches on by id. It writes .cache/<story id>-images-<n>.png, 40 thumbnails a sheet, then
-prints each image the story shows in more than one place, a place being a page or a battle's card.
+It reads each page's text, marker and battle card images, a placeholder through the story's image index or, where
+the index does not hold it yet, the image finder's list in .plan/images/. A marker is the page's own, in its
+markers.yaml, or a shared one the page switches on by id. It writes .cache/<story id>-images-<n>.png, 40
+thumbnails a sheet, then prints each image the story shows in more than one place, a place being a page or a
+battle's card.
 
 The script draws with sharp, the port with Pillow: what is printed is the script's byte for byte, the sheets have
 the script's size, tiles and labels, and their pixels differ a little, by the resampling and the font.
@@ -162,7 +164,22 @@ class _Story:
         self.markers = {**spread(self.load("content/shared/markers.yaml")),
                         **spread(self.load(os.path.join(story, "shared/markers.yaml")))}
         # the image each name of a text, a marker or a card took, as the story's image index gives it
-        self.index = spread(self.load(os.path.join(story, "shared/images.yaml")))
+        self.index = {**self.listed(), **spread(self.load(os.path.join(story, "shared/images.yaml")))}
+
+    def listed(self):
+        """The image each placeholder took in the image finders' lists, .plan/images/<number>.yaml, which give the
+        index only once every image check has passed: a list that is no YAML is passed over."""
+        found, plan = {}, os.path.join(self.story, ".plan/images")
+        for name in sorted(os.listdir(plan)) if os.path.isdir(plan) else []:
+            try:
+                entries = self.load(os.path.join(plan, name)) if name.endswith(".yaml") else None
+            except Crash:
+                continue
+            for e in entries if isinstance(entries, list) else []:
+                if isinstance(e, dict) and e.get("placeholder") and e.get("image") \
+                        and str(e["placeholder"]) not in self.files:
+                    found[str(e["placeholder"])] = str(e["image"])
+        return found
 
     @staticmethod
     def read(file):

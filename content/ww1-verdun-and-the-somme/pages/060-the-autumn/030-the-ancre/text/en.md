@@ -9,3 +9,7 @@ At 5:45 a.m. on 13 November, in thick fog, five divisions of II and V Corps atta
 The first snow falls on the night of 17 to 18 November. Haig lets Gough make one last push for better winter ground, and it goes in through sleet. South of the river British, Canadian and Australian troops get close to [Grandcourt](@grandcourt), and the 4th Canadian Division takes the trenches south of it. Then Haig shuts the offensive down. After nearly five months, the battle of the Somme is over.
 
 The Ancre has cost the Fifth Army about 22,000 casualties, or 23,274 from 11 to 24 November by another count. It has taken about 7,000 prisoners, "a particularly heavy blow" in Ludendorff's words. On 21 November Haig writes that the ground is "a morass, almost bottomless in places".
+
+### Notes
+
+\* Figures: Wikipedia, "Battle of the Ancre"; the Imperial War Museums for the 22,000; Boraston too for the prisoners.

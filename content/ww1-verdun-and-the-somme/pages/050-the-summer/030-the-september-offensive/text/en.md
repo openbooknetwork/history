@@ -11,3 +11,7 @@ In September the new command asks the armies in the west for plans for a shorter
 On the Somme, Foch, who coordinates the battle for Joffre, plans blows by four armies in turn. On 3 September the British 20th Division, with a brigade of the 16th Division, takes [Guillemont](@guillemont). The 7th Division gets into [Ginchy](@ginchy) the same day and is thrown out. On 9 September the 16th Division takes Ginchy, on a rise that looks down on [Combles](@combles). South of the river General Alfred Micheler's French Tenth Army attacks on 4 September and takes Chilly, Soyécourt and about 4,000 prisoners. On 12 September General Émile Fayolle's French Sixth Army takes [Bouchavesnes](@bouchavesnes) and with it breaks the German third line.
 
 In July the Germans split their forces on the Somme in two. Since then Fritz von Below, who once led the German Second Army, has commanded a re-formed German First Army north of the river. The French Sixth Army and two British armies, the Fourth and the Reserve, now make ready to strike the German First Army together. The British blow is to fall at [Flers](@flers) and [Courcelette](@courcelette), with a new weapon: the tank, a slow armoured machine that carries guns.
+
+### Notes
+
+\* Figures: Michael David Kennedy for the tanks; Wikipedia for the German losses: 130,000 in its article on Flers–Courcelette, 135,000 in that on Morval.

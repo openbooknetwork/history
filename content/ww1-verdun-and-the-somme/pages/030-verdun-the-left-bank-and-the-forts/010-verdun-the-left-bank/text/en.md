@@ -22,3 +22,7 @@ Le Mort-Homme stands some 1.5 km north of Chattancourt, and its top looks down o
 Corbeaux, Cumières and Esnes. General Pétain's French Second Army holds these hills and has massed its guns on
 them. While those guns stand, every German step on the right bank draws fire from the flank. On 6 March the
 Germans attack.
+
+### Notes
+
+\* Figures, in Wikipedia: Holstein for French losses, with Schwencke at Fort Vaux; Schwencke for German losses there; the Michelin guide for the rest.

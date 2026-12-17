@@ -9,3 +9,7 @@ Four German divisions face the attack, with two in reserve and about 800 guns. A
 For a week the heaviest French guns pound [Fort Vaux](@fort-vaux-left). On 2 November a 220 mm shell sets off a huge explosion, and the Germans leave. A French company then walks in without a fight. On 5 November the front runs again where it ran on 24 February, and the French go no further until December. German reinforcements meant for the Somme have been held up.
 
 The victory brings Nivelle great prestige. Émile Fayolle, who commands the French Sixth Army on the Somme, gives the credit to his own front: Nivelle's success, he says dryly, is "a consequence of the Somme offensive". Nivelle's way of fighting is not new, though: the French army has fought like this for some months.
+
+### Notes
+
+\* Figures: Wikipedia, "Battle of Verdun".

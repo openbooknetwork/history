@@ -9,3 +9,7 @@ General Frédéric-Georges Herr commands the French troops at Verdun. North and 
 Against them on the right bank stand the III, VII Reserve and XVIII Corps of the German Fifth Army, brought in for this attack, with XV Corps on the Woëvre plain to the east. Crown Prince Wilhelm commands the army in name; the real command lies with generals such as his chief of staff, Knobelsdorf. The Germans have about 1,200 guns, two thirds of them heavy, and the French about 630.
 
 The French front lines run in an arc about 10 km out from the town, from [Brabant](@brabant) in the west to [Ornes](@ornes-1916) in the east. On them hangs the day.
+
+### Notes
+
+\* Figures: Wikipedia; Jankowski for the some 1,200 guns and for French losses as many as the Germans'; both for the 25,000.

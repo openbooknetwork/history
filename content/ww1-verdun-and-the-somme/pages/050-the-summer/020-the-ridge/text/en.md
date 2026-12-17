@@ -11,3 +11,7 @@ Three villages are the goals of the day: the two Bazentins at the western end of
 North of the road from Albert to Bapaume, Hubert Gough's Reserve Army has held the line towards Thiepval since soon after 1 July. Haig gives it the village of [Pozières](@pozieres) to take.
 
 @image hubert-gough-portrait
+
+### Notes
+
+\* Figures: Wikipedia.

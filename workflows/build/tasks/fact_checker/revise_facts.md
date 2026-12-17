@@ -1,54 +1,45 @@
 # Set the story's last changes beside their sources
 
-You are the fact seat, one task for the whole story. The story auditor has passed. The editor, the reader and the
-story auditor changed sentences of the texts after the fact check of each section, and no fact checker has read
-those sentences. You read them, and only them.
+## Goal
 
-## Start with `changed`
+Each sentence of the story that the editor, the reader or the story auditor changed says what its source says. No fact
+checker has read those sentences since the fact check of their section. You read them, and only them. This is the fact
+seat, one task for the whole story.
 
-Before you read any other file, look at the context of your task. It gives one entry for each section under
-`files`, by the section's number, and each entry has a `changed`.
+## Reads
+
+Look at the context of your task before you open any file. It gives an entry for each section under `files`, by the
+section's number, and each entry has a `changed`.
 
 Where every `changed` says "nothing changed", nothing is left to read: write the round, a passing file for each
-section, as "A round" in `agents/reviews.md` says, and report. Read no notes and open no text for it.
+section, and report. Of the guides you need "A round" alone:
+`awk '/^## /{p=/A round/} p' agents/reviews.md`.
 
 In any other case, read these first:
 
-- `agents/evidence.md` in full, and points 1 and 6 of "What matters, in order" in `agents/text.md`.
-- `agents/reviews.md`, from "Fixing while you review" to "A later round".
-- `content/<story>/.plan/names.yaml` and `content/<story>/.plan/rules.md`.
+- `content/<story>/.plan/names.yaml`, and `content/<story>/.plan/rules.md`, the standing rules of this story.
+- What makes a source and a claim good, and how a review is written:
 
-## What you read
+  ```
+  awk '/^## /{p=!/basis of a drawing/} p' agents/evidence.md
+  awk '/^## /{p=/Fixing while|Check your own|Where a fix|A round|A later round/} p' agents/reviews.md
+  ```
 
-The `changed` of a section lists what differs from the version the section's fact check last stood for: each
-sentence with its `old` and `new`, who changed it under `by`, and what that fix `did`. A line that differs where
-no sentence does, such as a link's target, an `@` line or a heading, is listed as the file has it. In a later
-round it lists what changed since your last round.
+Then read of each section what its `changed` asks for:
 
 - "nothing changed": the section passes, and you open none of its files.
 - "read in full", in any wording, or no `changed` at all: check the whole section as `check_texts.md` beside this
   file says.
-- A list: for each entry, read its whole paragraph in the page's `text/en.md`, and its `did` lines.
+- A list: for each entry, its whole paragraph in the page's `text/en.md`, and its `did` lines. The text is in
+  `content/<story>/pages/<number>-<section id>/<nnn>-<page id>/`.
 
-## What you look for
+The list holds each sentence that differs from the version the section's fact check last stood for, or in a later round
+from your own last round: its `old` and `new`, who changed it under `by`, and what that fix `did`. A line that differs
+where no sentence does, such as a link's target, an `@` line or a heading, is listed as the file has it.
 
-For each changed sentence, set each date, figure, name, place and cause it holds beside its source. For a changed
-link, check that its target is the place, the person or the page the sentence means. For a changed `@` line, check
-what it shows against the page. The source is the quote of its claim in
-`content/<story>/.plan/research/<section number>.yaml`, or the passage of the source file.
-`uv run python -m story.validators.passages <story> <section number>` writes the passages of a section, a file a
-page. Keep every "about", "some" and "perhaps" of the quote. A sentence that holds no date, figure, name, place or
-cause passes: its wording is the wording seat's.
+## Writes
 
-Where a `did` says why a fix was made, keep what it was made for.
-
-## The review
-
-Fix a fact as its source gives it, and leave the wording to the wording seat. A fault you cannot fix so goes to the
-section's writer as a failure. Write each round as "A round" in `agents/reviews.md` says: a file for every section,
-also for one that passes. Name each change as "Naming your change" says: the tool prints `revise-fact` or
-`revise-wording`. Then do every step of "Check your own change": the wording seat reads your change, and nobody
-reads it for its facts after you.
+A round, with a file for every section, also for one that passes:
 
 ```yaml
 failures: []
@@ -57,10 +48,49 @@ fixed:
     did: "The editor's sentence gave 20,000 men; claim 030.7 has \"about 20,000\"."
 actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
-after: "4b7d10e2"
+after: "4b7d10e2"         # this line and the next only where you changed something, as the tool prints them
 changes: [revise-fact]
 ```
 
-## Your report
+## Tools
 
-The count of the sentences you read, by section, each fix with its claim or its source's line, and each failure.
+- ```
+  uv run python -m story.validators.passages <story> <number>
+  ```
+  It writes, a file a page, each claim the page rests on with the text around each of its quotes, and prints the paths.
+  The last file, `0-rest`, holds the claims no page rests on.
+- ```
+  uv run python -m story.tools.find_in_sources <story> --out <a file of your own> "<words>" "<file>:<first>-<last>"
+  ```
+  It searches every source file for each term, and prints the lines of each range. `<file>` is a part of a file's name
+  that fits one file. Give all your terms and ranges in one call.
+- ```
+  uv run python -m story.fingerprint <story> texts <number> --since <fingerprint> --round <write>
+  ```
+  The line of "Naming your change", to run for each section you changed, after your last edit. `<fingerprint>` is the
+  one the context gave for the section before your first edit, and `<write>` the path under `write`. Where it prints
+  "not checked", put right what it lists and run it again. Then copy its `after` and `changes` lines into the section's
+  file as they are. Where it prints "no change", write neither.
+
+## How
+
+- For each changed sentence, set each date, figure, name, place and cause it holds beside the quote of its claim or the
+  passage of the source file. Keep every "about", "some" and "perhaps" of the quote.
+- A sentence that holds no date, figure, name, place or cause passes: its wording is the wording seat's.
+- For a changed link, check that its target is the place, the person or the page the sentence means. For a changed `@`
+  line, check what it shows against the page.
+- Where a `did` says why a fix was made, keep what it was made for.
+
+## Limits
+
+- Fix a fact as its source gives it, in the book's own words, and leave the wording to the wording seat. A fault you
+  cannot fix so goes to the section's writer as a failure.
+- Do every step of "Check your own change": the wording seat reads your change, and nobody reads it for its facts
+  after you.
+
+## Done
+
+The check of the task passes: each date, figure or name you changed has its claim's id, or its file and line, in `did`.
+
+Your report: the count of the sentences you read, by section, each fix with its claim or its source's line, and each
+failure.

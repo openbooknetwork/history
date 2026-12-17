@@ -1,31 +1,32 @@
 # Check the plan of your section
 
-Check the plan of your section before anything is drawn from it: `pages.yaml`, `map.yaml` and `battles.yaml` in
-the folder of the section's plan, the plan of each battle with phases in its `battles/` folder, and each battle's
-card under `content/<story>/shared/battles/`. For each route read the passage it names, in the file that holds it.
+## Goal
 
-Read `agents/evidence.md` first.
+Every route, border, card and date of the section's plan stands in a source, or is marked as a reconstruction with its
+reason. This is settled before anything is drawn from the plan.
 
-## What you look for
+## Reads
 
-- **Routes.** Each station of a route is in its passage, in the passage's order. A station the passage does not
-  give is a `reconstruction` with a `why`, or a fault.
-- **Borders.** Each zone a page lists has, in `content/<story>/.plan/map-design.yaml`, a claim or a
-  `reconstruction` with what it is inferred from. Read the claim's file where the page's `tells` turns on the
-  border.
-- **Cards.** Each figure of a card, in `battles.yaml` or in a battle's plan, names its author and stands in a file.
-  The card under `shared/battles/` names no author, and ends with `*` each figure whose plan names one.
-  The sides are the camps of the battle, as "Battle cards" in `agents/pages.md` says: allies on sides of their own,
-  allied states merged into one name, or a figure or a commander with the wrong force is a fault.
-- **Dates.** Each page's `when` and `date` agree with its claims.
+The context gives the section's `pages.yaml` under `pages`, and the rest of the plan lies in the same folder.
 
-## The review
+- `pages.yaml`, `map.yaml` and `battles.yaml`, and `battles/<battle id>.yaml` for each battle that has `phases: true`.
+- `content/<story>/shared/battles/<battle id>/battle.yaml`, the card of each battle of the section.
+- `content/<story>/.plan/map-design.yaml`, the entry of each zone the pages list.
+- `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `text.yaml`, where a fact you find wrong may stand too, in the page's `account`.
+- These sections of the guides: the standing of a claim and the basis of a drawing, the sides of a card, and how a
+  review is written.
 
-Fix what you can and write each round as "Fixing while you review", "A round" and "A later round" in
-`agents/reviews.md` say. Every fault you do not fix goes into your review, and the coordinator puts it right. A
-review has one file for each plan: the section's plan and each battle's. Write one for every plan the context gives
-under `files`. Each failure names the `page` it is about, where it is about one. A plan that passes has
-`failures: []`:
+  ```
+  awk '/^## /{p=/standing of a claim|basis of a drawing/} p' agents/evidence.md
+  awk '/^## /{p=/Battle cards/} p' agents/pages.md
+  awk '/^## /{p=/Fixing while|A round|A later round/} p' agents/reviews.md
+  ```
+
+## Writes
+
+A round, with a file for each plan the context gives under `files`: `section` is the section's plan, and any other key
+is the plan of the battle with that id. Each failure and each fix names the `page` it is about, where it is about one:
 
 ```yaml
 failures:
@@ -38,6 +39,48 @@ actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
-## Your report
+## Tools
 
-The count of routes, zones, cards and dates you checked, and each failure you wrote.
+- ```
+  uv run python -m story.validators.passages <story> <number>
+  ```
+  It writes, a file a page, each claim the page rests on with its standing and the text around each of its quotes, and
+  prints the paths. Read these files first. The claims no page rests on, those of a battle's phases among them, stand
+  in the last one, `0-rest`, without the text around their quotes. A claim of another section, as a zone can name, is
+  in `content/<story>/.plan/research/<its section's number>.yaml`.
+- ```
+  uv run python -m story.tools.find_in_sources <story> --out <a file of your own> "<words>" "<file>:<first>-<last>"
+  ```
+  It searches every source file for each term, and prints the lines of each range. `<file>` is a part of a file's name
+  that fits one file. Give all your terms and ranges in one call. Use it for what the passages do not hold: the passage
+  a route names, a figure of a card, and a quote the passages file calls "Not placed".
+- ```
+  uv run python -m story.validators.plan_check <story> <number>
+  ```
+  Run it after a fix of yours, until it prints `ok`. Its lines that start with `note:` are no problems.
+
+## How
+
+- **Routes.** For each route read the passage it names, in the file that holds it. Each station is in that passage, in
+  the passage's order. A station the passage does not give is a `reconstruction` with a `why`, or a fault.
+- **Borders.** A check already holds that each zone of the map design names a claim or is marked as a
+  `reconstruction`. Read whether the `basis` of a reconstruction says what it is inferred from. Where a page's `tells`
+  turns on the border, read the claim's source too.
+- **Cards.** Each figure of a card, in `battles.yaml` or in a battle's plan, names its author and stands in a source.
+  The card under `shared/battles/` names no author, and ends with `*` each figure whose plan names one.
+  The sides are the camps of the battle, as "Battle cards" says: allies on sides of their own, allied states merged
+  into one name, or a figure or a commander with the wrong force is a fault.
+- **Dates.** Each page's `when` and `date` agree with its claims.
+
+## Limits
+
+- Fix only the files of the section's plan and its cards. A source, a claim, a name and the map design are not yours
+  to change.
+- A card's facts stand twice, in the plan and in `battle.yaml`. Put a wrong one right in both.
+- Every fault you do not fix goes into your review.
+
+## Done
+
+The check of the task passes. A fix of yours makes Winslow ask you for one more round, which reads only what changed.
+
+Your report: the count of routes, zones, cards and dates you checked, and each failure you wrote.

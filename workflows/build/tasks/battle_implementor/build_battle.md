@@ -6,8 +6,8 @@ battle's card is written already, with its plan, and the section's maps stand.
 
 Read these first:
 
-- "Battle cards" and "Battle plans" in `agents/pages.md`, and "Battles" in
-  `node_modules/@openbooknetwork/harita/README.md`.
+- "Battle cards" and "Battle plans" in `agents/pages.md`, and
+  `node_modules/@openbooknetwork/harita/docs/battles.md`.
 - `content/punic-wars/.plans/README.md`, what a battle generator can draw, and
   `content/joan-of-arc/.plans/patay-1429.mjs` as your model for the layout: each phase page is a folder
   `<nnn>-<page id>` in the section's folder, after the battle's page, and no group folder.

@@ -8,8 +8,8 @@ Read these in full first:
 
 - `agents/pages.md`, this book's rules for pages, zones and families.
 - "The basis of a drawing" in `agents/evidence.md`.
-- The parts of `node_modules/@openbooknetwork/harita/README.md` on a page, zones, routes, markers and a tally,
-  the format of the files you write, and the page generator of another section or story, such as
+- `map.md`, `zones.md` and "page.yaml" of `content.md` in `node_modules/@openbooknetwork/harita/docs/`, the format
+  of the files you write, and the page generator of another section or story, such as
   `content/joan-of-arc/.plans/pages040.mjs`, as a model for your own where you keep one.
 - `content/<story>/.plan/map-design.yaml`: the families and the zones of the story.
 - `pages.yaml` and `map.yaml` of the plan. Of `text.yaml` you read only each page's `images`, and `battles.yaml`

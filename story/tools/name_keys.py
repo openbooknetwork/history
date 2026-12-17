@@ -4,12 +4,13 @@ Run from the repo root:
     uv run python -m story.tools.name_keys <story> [<lang>]
 Try: uv run python -m story.tools.name_keys napoleonic-wars ja
 
-harita writes a marker's label (`markers.<id>.label`) and a battle's commander (`battle.sides.<i>.commanders.<j>`)
-into a catalogue only once the key holds a value, and shows the English until then. So a translator who fills what
-the catalogue lists leaves every label on the map and every commander of a battle card in English, which a reader
-of Arabic or Japanese cannot read. This prints each such key as a line of three fields with a tab between them: the
-catalogue file the key belongs in, the key, and its English text. With a language it prints only the keys that
-language's catalogue does not hold yet, and ends with status 1 where one is left.
+harita writes a marker's label (`markers.<id>.label`) and a battle's commander (`battle.sides.<i>.commanders.<j>`,
+or `battle.sides.<i>.forces.<k>.commanders.<j>` for one force of a side) into a catalogue only once the key holds a
+value, and shows the English until then. So a translator who fills what the catalogue lists leaves every label on the
+map and every commander of a battle card in English, which a reader of Arabic or Japanese cannot read. This prints
+each such key as a line of three fields with a tab between them: the catalogue file the key belongs in, the key, and
+its English text. With a language it prints only the keys that language's catalogue does not hold yet, and ends with
+status 1 where one is left.
 
 A name with the same form in the language as in English needs no key. Write a key at the end of its file as
 `key: "value"`, and the next `harita i18n <lang>` moves it under its heading."""
@@ -21,10 +22,16 @@ import sys
 
 import yaml
 
+from ..cards import parties
+from ..validators.common import story_dir
+
 
 def keys(story):
     """Each marker label and battle commander of the story: (catalogue file with {lang}, key, English text)."""
-    root = os.path.join("content", story)
+    folder = story_dir(story)
+    if folder is None:
+        sys.exit(f"no story folder is named {story}")
+    root = str(folder)
     rows = []
     for file in sorted(glob.glob(os.path.join(root, "**", "markers.yaml"), recursive=True)):
         for own, marker in (yaml.safe_load(open(file, encoding="utf-8")) or {}).items():
@@ -33,11 +40,11 @@ def keys(story):
                 rows.append((os.path.join(root, "i18n", "{lang}.yaml"), f"markers.{own}.label", label))
     for file in sorted(glob.glob(os.path.join(root, "shared", "battles", "*", "battle.yaml"))):
         battle = yaml.safe_load(open(file, encoding="utf-8")) or {}
-        for i, side in enumerate(battle.get("sides") or []):
-            for j, commander in enumerate(side.get("commanders") or []):
+        for key, party in parties(battle.get("sides")):
+            for j, commander in enumerate(party.get("commanders") or []):
                 if isinstance(commander, str):
                     rows.append((os.path.join(os.path.dirname(file), "i18n", "{lang}.yaml"),
-                                 f"battle.sides.{i}.commanders.{j}", commander))
+                                 f"battle.{key}.commanders.{j}", commander))
     return rows
 
 

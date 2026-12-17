@@ -44,13 +44,14 @@ report: the battle then keeps a card alone, which is the overseer's ruling.
    nothing sourced leads to stays out of the plan. Where more than half of a phase is reconstruction, say so in
    the report: the overseer decides whether the phase keeps its page.
 5. **Plan file.** Write `battles/<battle id>.yaml` in the section's plan folder, in the layout below. It alone
-   holds the battle's sides, figures and card fields. Run
+   holds the battle's sides, figures and card fields. Where states fought side by side, the side of the `card` names
+   the army of each under `forces`, as "Battle cards" in `agents/pages.md` says. Run
    `uv run python -m story.validators.plan_check <story> <number>` and fix each problem it prints.
 6. **Card.** Write the battle's card, `content/<story>/shared/battles/<battle id>/battle.yaml`, from the `card` of
    the plan you have just made: the sides with their families, the commanders, strengths and casualties, and the
-   outcome. Its format is "Battles" in `node_modules/@openbooknetwork/harita/README.md`. An image the plan gives
-   the card goes in its `images` list by its name, as a placeholder. The card stands before the page that shows it
-   is built.
+   outcome, with the same `forces` in the same order. The card's format is
+   `node_modules/@openbooknetwork/harita/docs/battles.md`. An image the plan gives the card goes in its `images` list
+   by its name, as a placeholder. The card stands before the page that shows it is built.
 7. **Check.** Check the task, and put right what it lists.
 
 ## The plan's layout

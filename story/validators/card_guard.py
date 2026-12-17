@@ -11,6 +11,9 @@ the name anywhere, in any case. One line for each author a card lost:
 
     <battle.yaml>: <side>, <strength|casualties>, <author>
 
+The forces of a side are compared in the same way, inside the matching side of the card, and their line names the side,
+then the force.
+
 `card_guard()` returns {notes, lost, ok}: the lines the script prints and the closing line where nothing is lost;
 it raises Unreadable where the script stops with status 2. The command ends with 1 where a card lost an author."""
 
@@ -19,6 +22,7 @@ import sys
 
 import regex
 
+from ..cards import forces
 from ..yamlread import YamlError, load, read as read_text
 from .common import story_dir
 
@@ -136,6 +140,16 @@ def _side_match(card_sides, side, i):
     return named
 
 
+def _compared(card_sides, sides, within=""):
+    """(what it is, name, side of the plan, its side of the card or None) for each side of the plan, its forces after
+    it."""
+    for i, side in enumerate(sides):
+        match = _side_match(card_sides, side, i)
+        name = f"{within}{get(side, 'name')}"
+        yield "force" if within else "side", name, side, match
+        yield from _compared([f for _, f in forces(match)], [f for _, f in forces(side)], f"{name}, ")
+
+
 def card_guard(story_name, only=()):
     """What the guard finds for a story: {notes, lost, ok}. notes are the battles the plan gives no card sides,
     lost the authors cards lost, and ok the closing line, None where a card lost one. A story with no YAML plan has
@@ -182,14 +196,13 @@ def card_guard(story_name, only=()):
             cards += 1
             card_sides = get(read(file), "sides")
             card_sides = card_sides if isinstance(card_sides, list) else []
-            for i, side in enumerate(sides):
-                match = _side_match(card_sides, side, i)
+            for what, label, side, match in _compared(card_sides, sides):
                 for field in ("strength", "casualties"):
                     for author in authors(get(side, field)):
                         if match is None:
-                            lost.append(f"{file}: {get(side, 'name')}, {field}, {author} (the card has no such side)")
+                            lost.append(f"{file}: {label}, {field}, {author} (the card has no such {what})")
                         elif not names(get(match, field), author):
-                            lost.append(f"{file}: {get(side, 'name')}, {field}, {author}")
+                            lost.append(f"{file}: {label}, {field}, {author}")
     ok = None if lost else (
         f"ok: {cards} card{'' if cards == 1 else 's'} of {len(checked)} section{'' if len(checked) == 1 else 's'} "
         f"name every author of their plan"

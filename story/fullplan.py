@@ -11,6 +11,7 @@ import re
 
 from jsonschema import validators
 
+from story.cards import forces, parties
 from story.disk import ROOT, read_json_yaml
 # The plan's files are only read: the checks build lists of lacks and never change what they parse, so the memo's
 # own data is handed out with copy=False.
@@ -32,10 +33,15 @@ def schema_lacks(name, data):
     return [f"{name}.yaml: {error.message} at `{where(error)}`" for error in errors]
 
 
-def card_lacks(story, battle, design, name=None, date=None):
+def force_names(sides):
+    """The names of each side's forces, a list for each side."""
+    return [[force.get("name") for _, force in forces(side)] for side in sides]
+
+
+def card_lacks(story, battle, design, planned, name=None, date=None):
     """What a battle's card lacks: it is there, with its name, date and result, its families and colours those of
-    the map design, and each side coloured by one of them. A battle plan gives the name and date the card must
-    have."""
+    the map design, each side and each force coloured by one of them, and the forces of `planned`, the sides its plan
+    gives the card. A battle plan gives the name and date the card must have."""
     file = story / "shared" / "battles" / battle / "battle.yaml"
     if not file.is_file():
         return [f"its card, shared/battles/{battle}/battle.yaml, for the battle `{battle}`"]
@@ -54,9 +60,17 @@ def card_lacks(story, battle, design, name=None, date=None):
         if not same:
             lacks.append(f"the card of `{battle}`: the family `{family}` with the colours of the map design")
     sides = card.get("sides") if isinstance(card.get("sides"), list) else []
-    coloured = lambda side: side.get("color") in families or COLOUR.fullmatch(str(side.get("color")))  # noqa: E731
+    coloured = lambda side: side.get("color") in [*families] or COLOUR.fullmatch(str(side.get("color")))  # noqa: E731
     lacks += [f"the card of `{battle}`: a side coloured by one of its families, or by a colour of its own"
               for side in sides if not (isinstance(side, dict) and coloured(side))]
+    lacks += [f"the card of `{battle}`: the force `{force.get('name')}` coloured by one of its families, or by a "
+              "colour of its own" for side in sides for _, force in forces(side) if not coloured(force)]
+    # a card that merges what the plan keeps apart, or leaves a force out
+    wanted = force_names(planned) if isinstance(planned, list) else force_names(sides)
+    if force_names(sides) != wanted and any(force_names(sides) + wanted):
+        told = "; ".join(f"{side['name']}: {', '.join(names) or 'none'}" for side, names in zip(planned, wanted))
+        lacks.append(f"the card of `{battle}`: the `forces` of each side, with the names and in the order of its plan: "
+                     f"{told}")
     return lacks
 
 
@@ -173,7 +187,7 @@ class FullPlan:
                     lacks.append(f"battles.yaml: `id`, `page` and `phases` alone for `{name}`, which has phases")
                 continue
             lacks += [f"battles.yaml: its `{part}` for the battle `{name}`" for part in CARD if part not in battle]
-            lacks += card_lacks(self.story, name, self.design)
+            lacks += card_lacks(self.story, name, self.design, battle.get("sides"))
             if own_file.is_file():
                 lacks.append(f"no battles/{name}.yaml, since the battle `{name}` has a card alone")
         lacks += [f"battles.yaml: the battle `{name}` that pages.yaml names" for name in named if name not in by_id]
@@ -206,9 +220,9 @@ class FullPlan:
                 if family is None or number not in (family.get("sections") or []):
                     lacks.append(f"map.yaml: a family of the map design for this section, not `{route['family']}`")
         for battle in battles:
-            for side in battle.get("sides") or []:
-                if side["family"] not in families and side["family"] not in aliases:
-                    lacks.append(f"battles.yaml: a family or an alias of the map design, not `{side['family']}`")
+            for _, party in parties(battle.get("sides")):
+                if party["family"] not in families and party["family"] not in aliases:
+                    lacks.append(f"battles.yaml: a family or an alias of the map design, not `{party['family']}`")
         return lacks
 
     def text_lacks(self, text):

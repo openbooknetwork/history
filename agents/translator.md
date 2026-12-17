@@ -20,6 +20,9 @@ language of another script fills them all. A language of the Latin script fills 
 English, as Marseille is Marsilya in Turkish and Napoleon is Napolyon. Write each key at the end of its file as
 `key: "value"`, then run `harita i18n <lang> --story <story>`, which moves it under its heading.
 
+Run it for an update too, beside the list of what is stale. That list leaves out a commander with no translation yet,
+and a commander who moved into a force of his side has none under his new key.
+
 ## Marker notes
 
 A marker's note is short in English, and it is a whole thought all the same. Your note says all of it: who acts, the

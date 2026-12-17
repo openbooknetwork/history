@@ -47,8 +47,9 @@ with phase pages" in `agents/text.md` says.
    route the passage that gives its stations, by its author and its place in the work.
 3. **Cards.** Write the card of each battle that has a card alone,
    `content/<story>/shared/battles/<battle id>/battle.yaml`, from its entry in `battles.yaml`: the sides with
-   their families, the commanders, strengths and casualties, and the outcome. Its format is "Battles" in
-   `node_modules/@openbooknetwork/harita/README.md`. A side's family is a family or an alias of the map design.
+   their families, the commanders, strengths and casualties, and the outcome. Where states fought side by side, the side
+   names the army of each under `forces`, as "Battle cards" in `agents/pages.md` says. The card's format is
+   `node_modules/@openbooknetwork/harita/docs/battles.md`. A family is a family or an alias of the map design.
    The battle coordinator writes the card of a battle with phases. An image the plan gives the card goes in its
    `images` list by its name, as a placeholder. Every card stands before a page that shows it is built.
 4. **Plan files**, in the layouts below. Run `uv run python -m story.validators.plan_check <story> <number>` and
@@ -112,6 +113,21 @@ pages:
       strength: "Diodorus: more than 30,000 foot"
       casualties: "Diodorus: more than 500"
     - { name: Thebes, family: thebes, commanders: [], casualties: "Diodorus: more than 6,000" }
+  outcome: Macedonian victory
+- id: chaeronea-338
+  page: chaeronea
+  phases: false
+  name: Battle of Chaeronea
+  date: "August 338 BC"
+  site: Chaeronea
+  sides:
+    - { name: Macedon, family: macedon, commanders: [Philip II, Alexander] }
+    - name: Greek allies         # two states on one side: each is a force, two or more
+      family: athens             # that of the first force
+      commanders: []             # who led the whole camp
+      forces:
+        - { name: Athens, family: athens, commanders: [Chares], casualties: "Diodorus: more than 1,000 dead" }
+        - { name: Thebes, family: thebes, commanders: [Theagenes] }
   outcome: Macedonian victory
 - id: granicus-334
   page: the-granicus

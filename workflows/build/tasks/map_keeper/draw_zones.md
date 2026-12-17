@@ -8,8 +8,7 @@ Read these in full first:
 
 - `agents/pages.md`, this book's rules for pages, zones, families and generators.
 - "The basis of a drawing" in `agents/evidence.md`.
-- `node_modules/@openbooknetwork/harita/README.md`: "Zones" and "Shared zones", the format of every file you
-  write.
+- `node_modules/@openbooknetwork/harita/docs/zones.md`, the format of every file you write.
 - `content/<story>/.plan/map-design.yaml`: the families and the zones, each with its land, its basis, its claims
   and the sections and pages that show it.
 - The claims of type `Border` in `content/<story>/.plan/research/<number>.yaml`, and the passages they quote in

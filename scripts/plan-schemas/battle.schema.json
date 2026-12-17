@@ -233,6 +233,39 @@
        },
        "casualties": {
         "type": "string"
+       },
+       "forces": {
+        "type": "array",
+        "minItems": 2,
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "name",
+          "family",
+          "commanders"
+         ],
+         "properties": {
+          "name": {
+           "type": "string"
+          },
+          "family": {
+           "type": "string"
+          },
+          "commanders": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          },
+          "strength": {
+           "type": "string"
+          },
+          "casualties": {
+           "type": "string"
+          }
+         }
+        }
        }
       }
      }

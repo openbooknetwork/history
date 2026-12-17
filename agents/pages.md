@@ -20,6 +20,19 @@ where the battle was fought, so it never moves for layout. A town marker under a
 card's crossed swords lead, the town's marker waits under them, and it comes forward when the reader points at
 the town's name in the text. So the text links the town.
 
+A card's sides are the camps of the battle: who fought together stands on one side, and a third side is only for a
+third party that fought for itself. Where armies of two or more states fought on a side, the side names each under
+`forces`. Armies of one state are one force. A state's corps or contingent inside another state's army is a force of
+its own where the page's text tells of it, as the Australian Corps in the British Fourth Army.
+
+Each force has its own family, commanders, strength and casualties. A commander of more than one force stands with the
+army that is his own. The side's own fields hold only what is said of the whole camp: a commander over all of it, or
+a figure for all of it together. A figure that counts some of the forces stands with the force it is mostly about, and
+says whom it counts. The side's name is the one the texts use for the camp, such as "Allies", else "Macedon and its
+allies", and its family is that of its first force.
+
+A finished card with allies on sides of their own stays as it is until its story is corrected.
+
 ## Battle plans
 
 Every battle in the stories is drawn as phase pages by the `battle-plan` emblem that harita ships, laid out by

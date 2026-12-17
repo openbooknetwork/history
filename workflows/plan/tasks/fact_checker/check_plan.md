@@ -13,7 +13,9 @@ Read `agents/evidence.md` first.
 - **Borders.** Each zone a page lists has, in `content/<story>/.plan/map-design.yaml`, a claim or a
   `reconstruction` with what it is inferred from. Read the claim's file where the page's `tells` turns on the
   border.
-- **Cards.** Each figure of a card in `battles.yaml` names its author and stands in a file.
+- **Cards.** Each figure of a card, in `battles.yaml` or in a battle's plan, names its author and stands in a file.
+  The sides are the camps of the battle, as "Battle cards" in `agents/pages.md` says: allies on sides of their own,
+  allied states merged into one name, or a figure or a commander with the wrong force is a fault.
 - **Dates.** Each page's `when` and `date` agree with its claims.
 
 ## The review

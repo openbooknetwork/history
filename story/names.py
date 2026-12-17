@@ -44,6 +44,7 @@ and reports each breach in a text or a marker's note.
 
 import re
 
+from story.cards import parties
 from story.disk import read_json_yaml, read_text_yaml, tally, text
 
 KINDS = {
@@ -161,14 +162,14 @@ class Names:
 
 def commanders(plan):
     """Every commander text of a battle plan as it parses, in its order: of each unit of `sides`, then of each side
-    of the `card`."""
+    of the `card` and its forces."""
     if not isinstance(plan, dict):
         return []
     sides = [side for side in plan.get("sides") or [] if isinstance(side, dict)]
     said = [unit.get("commander") for side in sides for unit in side.get("units") or [] if isinstance(unit, dict)]
     card = plan.get("card") if isinstance(plan.get("card"), dict) else {}
-    for side in card.get("sides") or []:
-        named = side.get("commanders") if isinstance(side, dict) else None
+    for _, party in parties(card.get("sides")):
+        named = party.get("commanders")
         said += named if isinstance(named, list) else [named]
     return list(dict.fromkeys(one.strip() for one in said if text(one)))
 

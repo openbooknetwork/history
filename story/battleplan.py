@@ -2,6 +2,7 @@
 of `scripts/plan-schemas/battle.schema.json`, with its phase pages in the section's `pages.yaml` and its card in
 `content/<story>/shared/battles/<battle id>/battle.yaml`."""
 
+from story.cards import parties
 from story.disk import read_json_yaml
 from story.reviews import digest
 
@@ -68,7 +69,8 @@ class BattlePlan:
         families = {f.get("id") for f in design.get("families") or [] if isinstance(f, dict)}
         aliases = {a for f in design.get("families") or [] if isinstance(f, dict) for a in f.get("aliases") or []}
         used = [side["family"] for side in plan["sides"]]
-        used += [side.get("family") for side in plan["card"].get("sides") or []]
+        used += [party["family"] for _, party in parties(plan["card"]["sides"])]
         known = families | aliases
         lacks += [f"a family or an alias of the map design, not `{f}`" for f in dict.fromkeys(used) if f not in known]
-        return lacks + card_lacks(self.story, self.battle, design, plan["name"], plan["date"])
+        return lacks + card_lacks(self.story, self.battle, design, plan["card"]["sides"], plan["name"],
+                                  plan["date"])

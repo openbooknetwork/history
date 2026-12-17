@@ -56,8 +56,9 @@ Read these first:
    the order of its clauses, with the source's sentence beside it. This step judges the wording alone: a sentence
    in the book's own words can still be false.
 6. **Cards.** A battle with a card alone has no battle audit: you are its check. Check its card's `battle.yaml`
-   line by line against the files: its sides and commanders, each strength and casualty figure with its author,
-   its date and its site. A battle with phases is the battle auditor's.
+   line by line against the files: its sides, their forces and commanders, each strength and casualty figure with its
+   author, its date and its site. Which forces stand on a side is the plan's: a card grouped in another way no longer
+   fits its plan, so a wrong grouping goes into your report. A battle with phases is the battle auditor's.
 7. **Page files.** Check each page's `date`, `when` and `tally` against its text and the claims, and that each of
    its `sources` is a work the page's files cite for what the text says. A listed work that no file holds or cites
    goes into your report as unread, and a work the files cite for the text that the page leaves out is a fault.

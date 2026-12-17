@@ -9,3 +9,7 @@ Piyale Pasha, kapudan of the Ottoman fleet since 1555, sails from Istanbul in ea
 Medinaceli and Gian Andrea slip away by night; Álvaro de Sande stays to hold the fort. Turgut joins Piyale on 16 May with men and guns from Tripoli. Ottoman trenches cut the fort off from its ships, and then its well is taken. After a last sortie it surrenders on 30 or 31 July, and Djerba passes to the beylerbey of Tripoli.
 
 On 27 September Piyale sails into Istanbul with some 4,000 prisoners, Sande among them. Djerba crowns what Preveza began in 1538: the sultan's power at sea is at its height. But the victory is not followed up, and within a few years Spain has rebuilt its galleys.
+
+### Notes
+
+\* Figures: Merriman 31 July, 27 galleys, 5,000 and 85 or 86; Prescott 54 galleys, 4,000 and 85 or 86; Bostan 19 galleys and 120 ships; Özcan 120 ships and 4,000; Wikipedia 50 to 60; Mallia-Milanes about half; Anderson and Lane-Poole 18,000; Önalp no ship lost.

@@ -13,3 +13,7 @@ The fleet, put at anything from 180 to 240 ships, leaves [Istanbul](@istanbul) a
 The island is the knights' base against Ottoman shipping and a step towards Sicily, though whether its fall would open the way to Italy is far from sure.
 
 The council of war chooses to begin with [Fort St Elmo](@fort-st-elmo), on the tip of Mount Sciberras. Taking it would win the harbour of Marsamxett behind it, where the fleet could lie safe from the sirocco. By one account Mustafa would rather strike inland first, but he gives way to Piyale.
+
+### Notes
+
+\* Figures: Prescott; Merriman 8,500, 9,600, nearly 200, 30,000 men, 20,000 dead; Bostan 8,000, 240, 35,000 men, 20,000 dead; Bosio 193, 30,000 men and dead; Mallia-Milanes 500 knights, 23,000 to 25,000; Wikipedia 1,500, 600, 8,000 in September, 25,000, 6,000; Lane-Poole 180; Currey 30,000 dead; Balbi 35,000 dead.

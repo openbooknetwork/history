@@ -13,3 +13,7 @@ The reason Doria holds back is disputed. The Venetians and the pope's men blame 
 On 27 October the League takes [Herceg Novi](@herceg-novi) (then Castelnuovo) and leaves Spaniards to hold it, but Hayreddin takes it back in August 1539 after a siege of about three weeks. In October 1540 Venice makes peace. It gives up [Nafplio](@nafplio) (then Nauplia) and [Monemvasia](@monemvasia), its last places in the Morea, with Nadin and Vrana in Dalmatia and the islands Hayreddin has taken, and agrees to pay 300,000 ducats.
 
 @image monemvasia-rock
+
+### Notes
+
+\* Figures: Katib Çelebi, Bostan and Turan the 122; Bostan the 20,000, 168 and 128; Lane-Poole 140, nearly 200 and seven galleys; Katib Çelebi 162 and two galleys; Turan 208 or 246 and 36; Fernández Duro 150; Merriman a few.

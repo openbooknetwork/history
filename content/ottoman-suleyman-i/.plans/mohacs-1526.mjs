@@ -46,12 +46,12 @@ const janissaries = unit('ottomans', 'infantry', 0, 2900, 1200, 300, OT, 'ot-jan
 const sultan = unit('ottomans', 'cavalry', 0, 3450, 600, 300, OT, 'ot-sultan', 'Süleyman with his household troops');
 const anatolia = unit('ottomans', 'cavalry', 3000, 2300, 1000, 300, OT, 'ot-anatolia', 'Anatolian troops under Behram Pasha, beylerbey of Anatolia');
 const camp = unit('hungary', 'camp', 0, -3000, 700, 500, HU, 'hu-camp', 'The Hungarian camp, toward Mohács');
-const KING = 'The king’s line: Louis II among his household, with about 1,000 heavy horse round him (Brodarics), in a line mostly of horse';
+const KING = 'The king’s line: Louis II among his household, with about 1,000 heavy horse round him, in a line mostly of horse';
 const RIGHT = 'Hungarian right wing: horse under Ferenc Batthyány, ban of Croatia, and János Tahy';
 const LEFT = 'Hungarian left wing: horse under Péter Perényi, with Pál Tomori, in the place kept for John Zápolya';
 const CENTRE = 'Hungarian infantry in the centre of the first line';
 const RUMELIA = 'Rumelian troops under İbrahim Pasha, grand vizier and beylerbey of Rumelia';
-const AKINCI = 'Akıncı raiders under Bali Bey and Hüsrev Bey, possibly 10,000 to 20,000 in the whole army (Merriman)';
+const AKINCI = 'Akıncı raiders under Bali Bey and Hüsrev Bey, possibly 10,000 to 20,000 in the whole army';
 const RASKAY = 'Hungarian horse under Gáspár Ráskay';
 
 const SOURCES = {
@@ -80,7 +80,7 @@ writePlan(page('041-mohacs-the-lines', 'Mohács: the lines', ['brodarics', 'kema
     units: [camp, guns, janissaries, sultan, anatolia,
       unit('hungary', 'knights', -1500, 0, 1200, 300, HU, 'hu-right', RIGHT),
       unit('hungary', 'infantry', 0, 0, 1400, 300, HU, 'hu-centre', CENTRE),
-      unit('hungary', 'artillery', 0, -350, 900, 300, HU, 'hu-guns', 'Hungarian guns just behind the front, about 80 (Brodarics)'),
+      unit('hungary', 'artillery', 0, -350, 900, 300, HU, 'hu-guns', 'Hungarian guns just behind the front, about 80'),
       unit('hungary', 'knights', 1500, 0, 1200, 300, HU, 'hu-left', LEFT),
       unit('hungary', 'knights', 0, -950, 1200, 300, HU, 'hu-king', KING),
       unit('hungary', 'cavalry', -2500, -650, 400, 300, f.face(180), 'hu-raskay', RASKAY + ', riding out against the column in the valley'),
@@ -111,7 +111,7 @@ writePlan(page('042-mohacs-the-charge', 'Mohács: the charge', ['brodarics', 'ke
     water, works: [chain],
     units: [camp, guns, janissaries, sultan, anatolia,
       unit('hungary', 'infantry', 0, 0, 1400, 300, HU, 'hu-centre', CENTRE),
-      unit('hungary', 'artillery', 0, -350, 900, 300, HU, 'hu-guns', 'Hungarian guns, about 80 (Brodarics)'),
+      unit('hungary', 'artillery', 0, -350, 900, 300, HU, 'hu-guns', 'Hungarian guns, about 80'),
       unit('hungary', 'knights', -1300, 1500, 1000, 300, HU, 'hu-right', RIGHT + ', charging'),
       unit('hungary', 'knights', 1200, 1500, 1000, 300, HU, 'hu-left', LEFT + ', charging'),
       unit('hungary', 'knights', -300, 950, 1000, 300, HU, 'hu-king', KING + ', riding forward over the ground of the first clash'),
@@ -147,7 +147,7 @@ writePlan(page('043-mohacs-the-guns', 'Mohács: the guns and the rout', ['brodar
     units: [guns, janissaries, sultan, anatolia,
       unit('hungary', 'camp', 0, -3000, 700, 500, HU, 'hu-camp', 'The Hungarian camp, sacked and burned by the akıncı'),
       unit('hungary', 'infantry', 900, -600, 1100, 300, f.face(315), 'hu-centre', CENTRE + ', fleeing north and east with the whole army'),
-      unit('hungary', 'artillery', -300, -350, 700, 300, HU, 'hu-guns', 'Hungarian guns, about 80 (Brodarics)'),
+      unit('hungary', 'artillery', -300, -350, 700, 300, HU, 'hu-guns', 'Hungarian guns, about 80'),
       unit('hungary', 'knights', -1600, 300, 900, 300, f.face(270), 'hu-right', RIGHT + ', fleeing when the Ottoman guns open'),
       unit('hungary', 'knights', -1500, 1900, 900, 300, f.face(180), 'hu-king', KING + ', driven from the guns and turning on the Ottoman cavalry of the left wing'),
       unit('hungary', 'knights', 2900, 1900, 900, 300, HU, 'hu-left', LEFT + ', broken on the Anatolians'),

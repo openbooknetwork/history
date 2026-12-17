@@ -7,3 +7,7 @@ The sultan has a bridge built over the Sava at Šabac, but on 19 July, just as i
 The citadel holds out under its Hungarian captains, Blasius Oláh and Mihály Móré, its garrison of about 700 worn down to some 400. Then a [mine](#siege-mine) brings down its great tower, and late in August the mercenaries of the garrison force their masters to give it up. The Hungarians have been promised free departure, but most of them are probably cut down. Part of the townspeople are sent to Istanbul and settled near it, where the Belgrade Forest keeps the name.
 
 Belgrade and Smederevo go to Bali Bey, son of Yahya Pasha, with 3,000 Janissaries and some 200 guns. The last great barrier on the Danube road into Hungary is gone.
+
+### Notes
+
+\* Figures: Hammer for the guns, the boats and the 400; Ágoston for the 700 and the 70 who survived.

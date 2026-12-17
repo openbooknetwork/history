@@ -11,3 +11,7 @@ Early in September the fleet reaches Diu. The army of Mahmud Shah III of Gujarat
 The allies mistrust each other: the Gujaratis, fearing the fate of the ruler of Aden, hold back supplies, and word comes that a Portuguese fleet is on its way to relieve the fort. In the night of 5 to 6 November the pasha sails away, leaving heavy guns on the shore.
 
 On the way home, on 27 November, the fleet calls at Shihr, a port on the south Arabian coast east of Aden, and its ruler submits. On 24 February 1539 the pasha has the ruler of [Zabid](@zabid) killed at a council. Zabid and Aden become the Ottoman province of Yemen.
+
+### Notes
+
+\* Figures: the TDV İslâm Ansiklopedisi entry 80 vessels; Önalp 76; Merriman 70.

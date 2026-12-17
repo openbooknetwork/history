@@ -11,3 +11,7 @@ Ferdinand stays at [Prague](@prague-1529), the capital of his kingdom of Bohemia
 What Vienna means to the sultan is in doubt. On one reading he resolved in 1527 to strike at it and break Habsburg power in central Europe; on another the city is not the army's main target at all, and the army has marched without the means of a siege from the start.
 
 Winter is close. The city has food for two months, and the month lost to the rain may decide the siege.
+
+### Notes
+
+\* Figures: Christian chroniclers 250,000 to 300,000; Hammer 120,000 and 16,000 in 1834, 250,000 and barely 20,000 in 1829; Merriman 75,000 and 12,000 to nearly 20,000; Zinkeisen 20,000 foot; Wikipedia 75,000 to 100,000 and 21,000; Hammer, Merriman and Zinkeisen the guns.

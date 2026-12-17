@@ -9,3 +9,7 @@ Leaving the Danube road, the army turns west, and on 5 August its first troops c
 The end is told two ways. In most accounts Jurišić, his powder gone, accepts a surrender in name only, and a handful of Ottoman soldiers guard the breach. In another he turns down an offer of terms and the besiegers simply leave. The army has lost almost all of August.
 
 Meanwhile perhaps 80,000 men of the Empire, of Ferdinand's lands and of Charles's Spanish and Italian veterans gather at [Vienna](@vienna-1532), while Charles waits at Regensburg until 2 September. The sultan does not march on Vienna. He turns south into Styria, raiding, attacks [Graz](@graz) without success and heads home. Charles reaches Vienna on 23 September, and the two never meet.
+
+### Notes
+
+\* Figures: Merriman 100,000 and 700 townsmen; Wikipedia over 120,000; Hammer 200,000 and 700 men; Zinkeisen barely 700; Iorga at most 1,000.

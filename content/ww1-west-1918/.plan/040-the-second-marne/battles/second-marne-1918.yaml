@@ -48,20 +48,29 @@ sides:
           (Wikipedia)", claim: "040.27" }
       - { id: third-army, type: army, commander: Karl von Einem, strength: "with the First Army about 23 divisions
           (Wikipedia)", claim: "040.27" }
-  - name: French armies, with American, British and Italian troops
+  - name: French armies
     family: france
     units:   # west to east
       - { id: tenth-army, type: army, commander: Charles Mangin, strength: unknown, claim: "040.35" }
-      - { id: us-1st-division, type: infantry division, strength: unknown, claim: "040.36" }
       - { id: moroccan-1st-division, type: infantry division, strength: unknown, claim: "040.36" }
-      - { id: us-2nd-division, type: infantry division, strength: unknown, claim: "040.36" }
       - { id: sixth-army, type: army, commander: Jean Degoutte, strength: unknown, claim: "040.20" }
-      - { id: us-3rd-division, type: infantry division, strength: unknown, claim: "040.32" }
-      - { id: british-divisions, type: infantry, strength: "two divisions, the 51st (Highland) and the 62nd (West
-          Riding)", claim: "040.41" }
-      - { id: italian-corps, type: corps, strength: "about 24,000 fighting men (Wikipedia)", claim: "040.41" }
       - { id: fifth-army, type: army, commander: Henri Berthelot, strength: unknown, claim: "040.41" }
       - { id: fourth-army, type: army, commander: Henri Gouraud, strength: unknown, claim: "040.20" }
+  - name: American divisions
+    family: usa
+    units:
+      - { id: us-1st-division, type: infantry division, strength: unknown, claim: "040.36" }
+      - { id: us-2nd-division, type: infantry division, strength: unknown, claim: "040.36" }
+      - { id: us-3rd-division, type: infantry division, strength: unknown, claim: "040.32" }
+  - name: British divisions
+    family: britain
+    units:
+      - { id: british-divisions, type: infantry, strength: "two divisions, the 51st (Highland) and the 62nd (West
+          Riding)", claim: "040.41" }
+  - name: Italian corps
+    family: italy
+    units:
+      - { id: italian-corps, type: corps, strength: "about 24,000 fighting men (Wikipedia)", claim: "040.41" }
 phases:
   - page: across-the-marne
     title: "Across the Marne"
@@ -159,14 +168,28 @@ phases:
 card:
   site: the Marne salient, between Soissons and Reims
   sides:
-    - name: French armies, with American, British and Italian troops
+    - name: "Allies"
       family: france
-      commanders: [Ferdinand Foch, Charles Mangin, Jean Degoutte, Henri Gouraud, Henri Berthelot]
-      strength: "about 300,000 Americans among them (Grotelueschen); about 350 tanks in the counter-attack
-        (Wikipedia)"
+      commanders: ["Ferdinand Foch"]
+      strength: "About 350 tanks in the counter-attack (Wikipedia)"
+      forces:
+        - name: "French armies"
+          family: france
+          commanders: ["Charles Mangin", "Jean Degoutte", "Henri Gouraud", "Henri Berthelot"]
+        - name: "American divisions"
+          family: usa
+          commanders: []
+          strength: "About 300,000 men (Grotelueschen)"
+        - name: "British XXII Corps"
+          family: britain
+          commanders: []
+        - name: "Italian corps"
+          family: italy
+          commanders: []
+          strength: "About 24,000 fighting men (Wikipedia)"
     - name: German armies
       family: germany
       commanders: [Erich Ludendorff, Max von Boehn, Johannes von Eben, Bruno von Mudra, Karl von Einem]
-      strength: "about 40 divisions in the attack of 15 July (Wikipedia)"
-      casualties: "about 29,367 taken prisoner and 793 guns lost (Hart)"
+      strength: "About 40 divisions in the attack of 15 July (Wikipedia)"
+      casualties: "About 29,367 taken prisoner and 793 guns lost (Hart)"
   outcome: Allied victory

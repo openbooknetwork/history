@@ -26,20 +26,20 @@ emblem:
     - {path: [[3.9756, 49.1226], [3.9713, 49.1359], [3.9462, 49.1425], [3.9221, 49.1487], [3.9013, 49.1613], [3.8842, 49.1639], [3.8703, 49.1743], [3.8536, 49.187], [3.8528, 49.1951], [3.8491, 49.2014], [3.8225, 49.2181], [3.8066, 49.2266], [3.7896, 49.2327], [3.7586, 49.2463], [3.7416, 49.2547], [3.7299, 49.259], [3.7203, 49.2617], [3.7081, 49.267], [3.7027, 49.2709], [3.6863, 49.2771], [3.676, 49.2904], [3.675, 49.3041], [3.6602, 49.3082]], width: 110, id: ardre, name: The Ardre}
   units:
     - {side: france, type: infantry, at: [3.25, 49.235], width: 7000, depth: 3000, facing: 90, id: tenth-army, name: French Tenth Army under Mangin}
-    - {side: france, type: infantry, at: [3.2245, 49.35], width: 3000, depth: 3000, facing: 95, id: us-1st-division, name: 'American 1st Division, on the north of the French XX Corps'}
+    - {side: usa, type: infantry, at: [3.2245, 49.35], width: 3000, depth: 3000, facing: 95, id: us-1st-division, name: 'American 1st Division, on the north of the French XX Corps'}
     - {side: france, type: infantry, at: [3.2345, 49.32], width: 3000, depth: 3000, facing: 95, id: moroccan-1st-division, name: 'Moroccan 1st Division, between the two American divisions'}
-    - {side: france, type: infantry, at: [3.2545, 49.29], width: 3000, depth: 3000, facing: 100, id: us-2nd-division, name: 'American 2nd Division, on the south of the French XX Corps'}
+    - {side: usa, type: infantry, at: [3.2545, 49.29], width: 3000, depth: 3000, facing: 100, id: us-2nd-division, name: 'American 2nd Division, on the south of the French XX Corps'}
     - {side: germany, type: infantry, at: [3.335, 49.315], width: 12000, depth: 3000, facing: 270, id: ninth-army, name: 'German Ninth Army under Eben: the VII, XXXIX Reserve and XIII Corps, overwhelmed'}
     - {side: france, type: infantry, at: [3.265, 49.14], width: 12000, depth: 3000, facing: 67, id: sixth-army, name: 'French Sixth Army under Degoutte, south of the Ourcq'}
     - {side: germany, type: infantry, at: [3.65, 49.04], width: 14000, depth: 4000, facing: 180, id: seventh-army, name: 'German Seventh Army under Boehn, still south of the Marne, ordered back over the river'}
-    - {side: france, type: infantry, at: [3.939, 49.181], width: 5000, depth: 3000, facing: 303, id: italian-corps, name: 'Italian corps, about 24,000 fighting men, with the Fifth Army'}
+    - {side: italy, type: infantry, at: [3.939, 49.181], width: 5000, depth: 3000, facing: 303, id: italian-corps, name: 'Italian corps, about 24,000 fighting men, with the Fifth Army'}
     - {side: france, type: infantry, at: [3.983, 49.238], width: 6000, depth: 3000, facing: 298, id: fifth-army, name: 'French Fifth Army under Berthelot, on the Reims side of the salient'}
-    - {side: france, type: infantry, at: [3.915, 49.125], width: 4500, depth: 3000, facing: 305, id: british-divisions, name: 'British 51st (Highland) and 62nd (West Riding) Divisions, newly arrived'}
+    - {side: britain, type: infantry, at: [3.915, 49.125], width: 4500, depth: 3000, facing: 305, id: british-divisions, name: 'British 51st (Highland) and 62nd (West Riding) Divisions, newly arrived'}
   arrows:
     - {side: france, path: [[3.17, 49.3], [3.25, 49.305], [3.31, 49.31]], width: 3000, id: xx-corps-attack, name: 'The Tenth Army attacks at 4:35 a.m. behind a rolling barrage, with no bombardment before it, and with tanks: about 350 in the whole counter-attack'}
     - {side: france, path: [[3.2, 49.115], [3.26, 49.13], [3.305, 49.15]], width: 2500, id: sixth-army-attack, name: The Sixth Army attacks south of the Ourcq after half an hour of bombardment}
     - {side: germany, path: [[3.65, 49.06], [3.645, 49.09], [3.64, 49.125]], width: 2500, id: seventh-army-back, name: The Seventh Army is ordered back north of the Marne, style: dashed}
-    - {side: france, path: [[3.905, 49.135], [3.875, 49.16], [3.85, 49.185]], width: 2000, id: british-ardre, name: Berthelot sends the British and the Italians into the Ardre valley}
+    - {side: britain, path: [[3.905, 49.135], [3.875, 49.16], [3.85, 49.185]], width: 2000, id: british-ardre, name: Berthelot sends the British and the Italians into the Ardre valley}
   clashes:
     - {at: [3.268, 49.33], size: 3500}
     - {at: [3.3, 49.152], size: 3000}

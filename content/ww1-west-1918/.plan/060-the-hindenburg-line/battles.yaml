@@ -8,15 +8,19 @@
   date: "26 September – 11 November 1918"
   site: between the Meuse and the Argonne, and in Champagne beside them
   sides:
-    - name: American First Army
+    - name: "Allies"
       family: usa
-      commanders: [John J. Pershing, Hunter Liggett]
-      strength: "Grotelueschen: about 600,000 at the start, more than a million in all; Wikipedia: 1.2 million"
-      casualties: "Grotelueschen: about 117,000"
-    - name: French Fourth Army
-      family: france
-      commanders: [Henri Gouraud]
-      strength: "Grotelueschen: more than 100,000 French in the First Army; Wikipedia: 31 divisions beside it"
+      commanders: []
+      forces:
+        - name: "American First Army"
+          family: usa
+          commanders: ["John J. Pershing", "Hunter Liggett"]
+          strength: "Grotelueschen: about 600,000 at the start, more than a million in all, and more than 100,000 French with them; Wikipedia: 1.2 million Americans"
+          casualties: "Grotelueschen: about 117,000"
+        - name: "French Fourth Army"
+          family: france
+          commanders: ["Henri Gouraud"]
+          strength: "Wikipedia: 31 divisions, with those of the French Fifth Army"
     - name: German Fifth Army
       family: germany
       commanders: [Max von Gallwitz, Georg von der Marwitz]
@@ -30,14 +34,18 @@
   date: "27 September – 1 October 1918"
   site: the Canal du Nord between Sains-lès-Marquion and Mœuvres, west of Cambrai
   sides:
-    - name: Canadian Corps
-      family: canada
-      commanders: [Arthur Currie]
-      strength: "Wikipedia: four battalions, about 2,100 men, in the first assault"
-      casualties: "Veterans Affairs Canada: more than 1,000 in the 1st Canadian Division alone"
-    - name: British First and Third Armies
+    - name: "Allies"
       family: britain
-      commanders: [Henry Horne]
+      commanders: []
+      forces:
+        - name: "British First and Third Armies"
+          family: britain
+          commanders: ["Henry Horne", "Julian Byng"]
+        - name: "Canadian Corps"
+          family: canada
+          commanders: ["Arthur Currie"]
+          strength: "Wikipedia: four battalions, about 2,100 men, in the first assault"
+          casualties: "Veterans Affairs Canada: more than 1,000 in the 1st Canadian Division alone"
     - name: German army
       family: germany
       commanders: []
@@ -51,10 +59,22 @@
   date: "28 September – 2 October 1918"
   site: east of Ypres, on the ground of Passchendaele
   sides:
-    - name: Flanders Army Group
+    - name: "Flanders Army Group"
       family: belgium
-      commanders: [Albert I, Jean Degoutte]
-      strength: "Wikipedia: 12 Belgian, 10 British and 6 French divisions"
+      commanders: ["Albert I", "Jean Degoutte"]
+      forces:
+        - name: "Belgian army"
+          family: belgium
+          commanders: []
+          strength: "Wikipedia: 12 divisions"
+        - name: "British Second Army"
+          family: britain
+          commanders: ["Herbert Plumer"]
+          strength: "Wikipedia: 10 divisions"
+        - name: "French Sixth Army"
+          family: france
+          commanders: []
+          strength: "Wikipedia: 6 divisions"
     - name: German Fourth Army
       family: germany
       commanders: [Crown Prince Rupprecht]

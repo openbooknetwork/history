@@ -7,13 +7,21 @@ images: [currie-1918]
 default_language: en
 families:
   canada: { color: "#8e44ad", color_dark: "#c39bd3" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
   germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
 sides:
-  - name: "Canadian Corps and British 4th Division"
+  - name: "Allies"
     color: canada
-    commanders: ["Arthur Currie"]
-    strength: "Oliver: the Canadian Corps more than 100,000 in the Hundred Days"
-    casualties: "Canadian War Museum: more than 11,000 from 26 August"
+    commanders: []
+    forces:
+      - name: "Canadian Corps"
+        color: canada
+        commanders: ["Arthur Currie"]
+        strength: "Oliver: more than 100,000 in the Hundred Days"
+        casualties: "Canadian War Museum: more than 11,000 from 26 August"
+      - name: "British 4th Division"
+        color: britain
+        commanders: []
   - name: "German army"
     color: germany
     commanders: []

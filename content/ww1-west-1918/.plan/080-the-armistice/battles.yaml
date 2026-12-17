@@ -7,14 +7,21 @@
   date: "4 November 1918"
   site: the Sambre and Oise canal and the forest of Mormal, between Guise and Valenciennes
   sides:
-    - name: British armies
+    - name: "Allies"
       family: britain
-      commanders: [Henry Rawlinson, Julian Byng]
-      strength: "Wikipedia: 17 British divisions, the 3rd and 4th Canadian among them, with 37 tanks"
-    - name: French First Army
-      family: france
       commanders: []
-      strength: "Wikipedia: 11 divisions"
+      forces:
+        - name: "British armies"
+          family: britain
+          commanders: ["Henry Rawlinson", "Julian Byng", "Henry Horne"]
+          strength: "Wikipedia: 17 divisions, the 3rd and 4th Canadian among them, with 37 tanks"
+        - name: "New Zealand Division"
+          family: new-zealand
+          commanders: []
+        - name: "French First Army"
+          family: france
+          commanders: []
+          strength: "Wikipedia: 11 divisions"
     - name: German Empire
       family: germany
       commanders: []

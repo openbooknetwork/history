@@ -5,16 +5,30 @@
   date: "4 July 1918"
   site: Le Hamel
   sides:
-    - name: "Australian Corps, with American and British troops"
+    - name: "Allies"
       family: australia
-      commanders: [John Monash]
-      strength: "about 7,000 (Laffin) or about 8,000 (Anzac Portal), with 60 tanks"
-      casualties: "about 1,400 killed or wounded (Australian official history)"
+      commanders: []
+      strength: "About 7,000 (Laffin) or about 8,000 (Anzac Portal)"
+      casualties: "About 1,400 killed or wounded (Australian official history)"
+      forces:
+        - name: "Australian Corps"
+          family: australia
+          commanders: ["John Monash"]
+          casualties: "About 1,062 at Hamel and 142 at Ville-sur-Ancre (Anzac Portal)"
+        - name: "American 33rd Division"
+          family: usa
+          commanders: []
+          strength: "Four companies (Wikipedia)"
+          casualties: "About 176 (Anzac Portal)"
+        - name: "British 5th Tank Brigade"
+          family: britain
+          commanders: []
+          strength: "60 tanks"
     - name: German Second Army
       family: germany
       commanders: [Georg von der Marwitz]
-      strength: "about 5,600 (Monash's estimate) or about 5,000 (Anzac Portal)"
-      casualties: "about 1,600 captured and about 2,000 more (Coulthard-Clark)"
+      strength: "About 5,600 (Monash's estimate) or about 5,000 (Anzac Portal)"
+      casualties: "About 1,600 captured and about 2,000 more (Coulthard-Clark)"
   outcome: Allied victory
 - id: second-marne-1918
   page: the-eve-of-the-marne

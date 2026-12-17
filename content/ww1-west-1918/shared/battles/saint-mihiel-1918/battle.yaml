@@ -10,15 +10,20 @@ families:
   france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
   germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
 sides:
-  - name: "American First Army"
+  - name: "Allies"
     color: usa
-    commanders: ["John J. Pershing"]
-    strength: "Grotelueschen: about 550,000, with over 1,400 allied aircraft"
-    casualties: "Grotelueschen: about 7,000"
-  - name: "French II Colonial Corps"
-    color: france
     commanders: []
-    strength: "Grotelueschen: about 110,000 French in the First Army"
+    strength: "Grotelueschen: over 1,400 aircraft"
+    forces:
+      - name: "American First Army"
+        color: usa
+        commanders: ["John J. Pershing"]
+        strength: "Grotelueschen: about 550,000 Americans"
+        casualties: "Grotelueschen: about 7,000"
+      - name: "French II Colonial Corps"
+        color: france
+        commanders: []
+        strength: "Grotelueschen: about 110,000 French in the First Army"
   - name: "German Army Detachment C"
     color: germany
     commanders: []

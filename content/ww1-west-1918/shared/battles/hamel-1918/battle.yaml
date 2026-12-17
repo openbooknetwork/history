@@ -6,15 +6,31 @@ source: https://en.wikipedia.org/wiki/Battle_of_Hamel
 images: [hamel-diggers-and-doughboys]
 families:
   australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
   germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
 sides:
-  - name: "Australian Corps, with American and British troops"
+  - name: "Allies"
     color: australia
-    commanders: ["John Monash"]
-    strength: "about 7,000 (Laffin) or about 8,000 (Anzac Portal), with 60 tanks"
-    casualties: "about 1,400 killed or wounded (Australian official history)"
+    commanders: []
+    strength: "About 7,000 (Laffin) or about 8,000 (Anzac Portal)"
+    casualties: "About 1,400 killed or wounded (Australian official history)"
+    forces:
+      - name: "Australian Corps"
+        color: australia
+        commanders: ["John Monash"]
+        casualties: "About 1,062 at Hamel and 142 at Ville-sur-Ancre (Anzac Portal)"
+      - name: "American 33rd Division"
+        color: usa
+        commanders: []
+        strength: "Four companies (Wikipedia)"
+        casualties: "About 176 (Anzac Portal)"
+      - name: "British 5th Tank Brigade"
+        color: britain
+        commanders: []
+        strength: "60 tanks"
   - name: "German Second Army"
     color: germany
     commanders: ["Georg von der Marwitz"]
-    strength: "about 5,600 (Monash's estimate) or about 5,000 (Anzac Portal)"
-    casualties: "about 1,600 captured and about 2,000 more (Coulthard-Clark)"
+    strength: "About 5,600 (Monash's estimate) or about 5,000 (Anzac Portal)"
+    casualties: "About 1,600 captured and about 2,000 more (Coulthard-Clark)"

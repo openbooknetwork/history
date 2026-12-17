@@ -8,14 +8,18 @@
   date: "27 May – 6 June 1918"
   site: the Chemin des Dames, between Soissons and Reims
   sides:
-    - name: France
+    - name: "Allies"
       family: france
-      commanders: [Denis Duchêne]
-      casualties: "just over 50,000 allied soldiers taken prisoner by 30 May (the Aisne article)"
-    - name: Britain
-      family: britain
-      commanders: [Alexander Hamilton-Gordon]
-      strength: "four divisions of IX Corps (Edmonds)"
+      commanders: []
+      casualties: "About 50,000 taken prisoner by 30 May (Wikipedia)"
+      forces:
+        - name: "French Sixth Army"
+          family: france
+          commanders: ["Denis Duchêne"]
+        - name: "British IX Corps"
+          family: britain
+          commanders: ["Alexander Hamilton-Gordon"]
+          strength: "Four divisions (Edmonds)"
     - name: Germany
       family: germany
       commanders: [Crown Prince Wilhelm]
@@ -28,10 +32,18 @@
   date: "28 May 1918"
   site: Cantigny
   sides:
-    - name: United States
+    - name: "Allies"
       family: usa
-      commanders: [Robert Bullard]
-      strength: "about 3,600 men of the 28th Infantry with support (the Cantigny article)"
+      commanders: []
+      forces:
+        - name: "American 1st Division"
+          family: usa
+          commanders: ["Robert Bullard"]
+          strength: "About 3,600 men of the 28th Infantry with support (Wikipedia)"
+        - name: "French army"
+          family: france
+          commanders: []
+          strength: "Heavy guns, aircraft and tanks, lent to the Americans"
     - name: Germany
       family: germany
       commanders: [Oskar von Hutier]
@@ -44,14 +56,17 @@
   date: "6–26 June 1918"
   site: Belleau Wood
   sides:
-    - name: United States
+    - name: "Allies"
       family: usa
-      commanders: [Omar Bundy, James Harbord]
-      strength: "the 2nd Division, one brigade of Marines and one of soldiers"
-    - name: France
-      family: france
       commanders: []
-      strength: "the 167th Division"
+      forces:
+        - name: "American 2nd Division"
+          family: usa
+          commanders: ["Omar Bundy", "James Harbord"]
+          strength: "One brigade of Marines and one of soldiers"
+        - name: "French 167th Division"
+          family: france
+          commanders: []
     - name: Germany
       family: germany
       commanders: []
@@ -68,8 +83,15 @@
       family: germany
       commanders: []
       strength: "21 divisions on a front of about 23 miles (Hart)"
-    - name: France
+    - name: "Allies"
       family: france
-      commanders: [Charles Mangin]
-      strength: "in the counter-attack of 11 June, four divisions and 150 tanks (Hart)"
+      commanders: []
+      forces:
+        - name: "French army"
+          family: france
+          commanders: ["Charles Mangin"]
+          strength: "In the counter-attack of 11 June, four divisions and 150 tanks (Hart)"
+        - name: "American troops"
+          family: usa
+          commanders: []
   outcome: "Inconclusive: a German advance of six to nine miles, halted on 11 June and called off on the 12th"

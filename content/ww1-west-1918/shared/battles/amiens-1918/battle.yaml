@@ -6,18 +6,36 @@ source: https://en.wikipedia.org/wiki/Battle_of_Amiens_(1918)
 default_language: en
 families:
   britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  australia: { color: "#2e7d32", color_dark: "#66bb6a" }
+  canada: { color: "#8e44ad", color_dark: "#c39bd3" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
   france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
   germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
 sides:
-  - name: "British Fourth Army, with the Australian and Canadian Corps"
+  - name: "Allies"
     color: britain
-    commanders: ["Douglas Haig", "Henry Rawlinson", "Richard Butler", "John Monash", "Arthur Currie"]
-    strength: "Badsey: about fourteen infantry divisions in the whole army, the Canadian Corps four of them (Wikipedia), over 2,000 guns, 342 Mark V tanks and 72 Whippets; Wikipedia: almost 600 tanks"
-    casualties: "Badsey: about 20,000 British for the battle"
-  - name: "French First Army"
-    color: france
-    commanders: ["Marie-Eugène Debeney"]
-    casualties: "Badsey: about 24,000"
+    commanders: ["Douglas Haig"]
+    forces:
+      - name: "British Fourth Army"
+        color: britain
+        commanders: ["Henry Rawlinson", "Richard Butler"]
+        strength: "Badsey: about fourteen infantry divisions, with the Australian and Canadian Corps and an American division in reserve; over 2,000 guns, 342 Mark V tanks and 72 Whippets; Wikipedia: almost 600 tanks"
+        casualties: "Badsey: about 20,000 British for the battle"
+      - name: "Australian Corps"
+        color: australia
+        commanders: ["John Monash"]
+      - name: "Canadian Corps"
+        color: canada
+        commanders: ["Arthur Currie"]
+        strength: "Wikipedia: four divisions"
+      - name: "American 33rd Division"
+        color: usa
+        commanders: []
+        strength: "Wikipedia: three battalions, at the Chipilly spur"
+      - name: "French First Army"
+        color: france
+        commanders: ["Marie-Eugène Debeney"]
+        casualties: "Badsey: about 24,000"
   - name: "German Second Army"
     color: germany
     commanders: ["Georg von der Marwitz"]

@@ -168,12 +168,23 @@ card:
       strength: "Tunstall and Wikipedia: 74 divisions; Watson: 6,473 guns and 3,532 mortars"
       casualties: >-
         Tunstall: about 239,000; Keegan: 303,450 (21 March to 4 April)
-    - name: British Empire
+    - name: "Allies"
       family: britain
-      commanders: [Douglas Haig, Julian Byng, Hubert Gough, Henry Rawlinson]
-      strength: "Tunstall: 34 infantry and 3 cavalry divisions attacked"
-      casualties: "British official history, in Wikipedia: over 75,000 taken prisoner"
-    - name: France
-      family: france
-      commanders: [Philippe Pétain, Émile Fayolle]
+      commanders: []
+      forces:
+        - name: "British armies"
+          family: britain
+          commanders: ["Douglas Haig", "Julian Byng", "Hubert Gough", "Henry Rawlinson"]
+          strength: "Tunstall: 34 infantry and 3 cavalry divisions under attack"
+          casualties: "British official history, in Wikipedia: over 75,000 taken prisoner"
+        - name: "French army"
+          family: france
+          commanders: ["Philippe Pétain", "Émile Fayolle"]
+        - name: "New Zealand Division"
+          family: new-zealand
+          commanders: []
+        - name: "Australian 9th Brigade"
+          family: australia
+          commanders: ["Henry Goddard"]
+          strength: "Wikipedia: about 3,500"
   outcome: "German tactical success, operational failure: about 3,100 km² taken, but not Amiens or Arras"

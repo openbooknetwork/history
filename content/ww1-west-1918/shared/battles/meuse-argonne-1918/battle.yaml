@@ -10,15 +10,19 @@ families:
   germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
 images: [meuse-argonne-americans-1918]
 sides:
-  - name: "American First Army"
+  - name: "Allies"
     color: usa
-    commanders: ["John J. Pershing", "Hunter Liggett"]
-    strength: "Grotelueschen: about 600,000 at the start, more than a million in all; Wikipedia: 1.2 million"
-    casualties: "Grotelueschen: about 117,000"
-  - name: "French Fourth Army"
-    color: france
-    commanders: ["Henri Gouraud"]
-    strength: "Grotelueschen: more than 100,000 French in the First Army; Wikipedia: 31 divisions beside it"
+    commanders: []
+    forces:
+      - name: "American First Army"
+        color: usa
+        commanders: ["John J. Pershing", "Hunter Liggett"]
+        strength: "Grotelueschen: about 600,000 at the start, more than a million in all, and more than 100,000 French with them; Wikipedia: 1.2 million Americans"
+        casualties: "Grotelueschen: about 117,000"
+      - name: "French Fourth Army"
+        color: france
+        commanders: ["Henri Gouraud"]
+        strength: "Wikipedia: 31 divisions, with those of the French Fifth Army"
   - name: "German Fifth Army"
     color: germany
     commanders: ["Max von Gallwitz", "Georg von der Marwitz"]

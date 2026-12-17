@@ -139,13 +139,30 @@ phases:
 card:
   site: east of Amiens, between the Somme and the Avre
   sides:
-    - { name: "British Fourth Army, with the Australian and Canadian Corps", family: britain,
-        commanders: [Douglas Haig, Henry Rawlinson, Richard Butler, John Monash, Arthur Currie],
-        strength: "Badsey: about fourteen infantry divisions in the whole army, the Canadian Corps four of them
-          (Wikipedia), over 2,000 guns, 342 Mark V tanks and 72 Whippets; Wikipedia: almost 600 tanks",
-        casualties: "Badsey: about 20,000 British for the battle" }
-    - { name: French First Army, family: france, commanders: [Marie-Eugène Debeney],
-        casualties: "Badsey: about 24,000" }
+    - name: "Allies"
+      family: britain
+      commanders: ["Douglas Haig"]
+      forces:
+        - name: "British Fourth Army"
+          family: britain
+          commanders: ["Henry Rawlinson", "Richard Butler"]
+          strength: "Badsey: about fourteen infantry divisions, with the Australian and Canadian Corps and an American division in reserve; over 2,000 guns, 342 Mark V tanks and 72 Whippets; Wikipedia: almost 600 tanks"
+          casualties: "Badsey: about 20,000 British for the battle"
+        - name: "Australian Corps"
+          family: australia
+          commanders: ["John Monash"]
+        - name: "Canadian Corps"
+          family: canada
+          commanders: ["Arthur Currie"]
+          strength: "Wikipedia: four divisions"
+        - name: "American 33rd Division"
+          family: usa
+          commanders: []
+          strength: "Wikipedia: three battalions, at the Chipilly spur"
+        - name: "French First Army"
+          family: france
+          commanders: ["Marie-Eugène Debeney"]
+          casualties: "Badsey: about 24,000"
     - { name: German Second Army, family: germany, commanders: [Georg von der Marwitz],
         strength: "Badsey: about ten weak divisions in line and four in reserve, at most 530 guns; Wikipedia: six
           facing the British, two facing the French, two in reserve",

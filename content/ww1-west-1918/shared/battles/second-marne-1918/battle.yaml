@@ -5,14 +5,32 @@ result: "Allied victory"
 source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Marne
 families:
   france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  italy: { color: "#7d8a2e", color_dark: "#b3c25a" }
   germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
 sides:
-  - name: "French armies, with American, British and Italian troops"
+  - name: "Allies"
     color: france
-    commanders: ["Ferdinand Foch", "Charles Mangin", "Jean Degoutte", "Henri Gouraud", "Henri Berthelot"]
-    strength: "about 300,000 Americans among them (Grotelueschen); about 350 tanks in the counter-attack (Wikipedia)"
+    commanders: ["Ferdinand Foch"]
+    strength: "About 350 tanks in the counter-attack (Wikipedia)"
+    forces:
+      - name: "French armies"
+        color: france
+        commanders: ["Charles Mangin", "Jean Degoutte", "Henri Gouraud", "Henri Berthelot"]
+      - name: "American divisions"
+        color: usa
+        commanders: []
+        strength: "About 300,000 men (Grotelueschen)"
+      - name: "British XXII Corps"
+        color: britain
+        commanders: []
+      - name: "Italian corps"
+        color: italy
+        commanders: []
+        strength: "About 24,000 fighting men (Wikipedia)"
   - name: "German armies"
     color: germany
     commanders: ["Erich Ludendorff", "Max von Boehn", "Johannes von Eben", "Bruno von Mudra", "Karl von Einem"]
-    strength: "about 40 divisions in the attack of 15 July (Wikipedia)"
-    casualties: "about 29,367 taken prisoner and 793 guns lost (Hart)"
+    strength: "About 40 divisions in the attack of 15 July (Wikipedia)"
+    casualties: "About 29,367 taken prisoner and 793 guns lost (Hart)"

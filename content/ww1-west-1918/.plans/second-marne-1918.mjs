@@ -27,7 +27,7 @@ const GROUND = path.join(STORY, '.plan/040-the-second-marne/battles/second-marne
 
 // The same frame on every phase, the lead page's, so the camera holds still.
 const bbox = [2.95, 48.85, 4.75, 49.55];
-const FR = 'france', DE = 'germany';
+const FR = 'france', US = 'usa', GB = 'britain', IT = 'italy', DE = 'germany'; // the families of the card's forces
 
 const unit = (side, type, at, width, depth, facing, id, name, extra = {}) => ({ side, type, at, width, depth, facing, id, name, ...extra });
 const arrow = (side, pts, width, id, name, style) => ({ side, path: pts, width, id, name, ...(style ? { style } : {}) });
@@ -84,8 +84,8 @@ writePlan(page('021-across-the-marne', 'Across the Marne', '15–17 July 1918', 
       unit(FR, 'infantry', [3.15, 49.29], 18000, 3000, 90, 'tenth-army', 'French Tenth Army under Mangin, gathering for its counter-attack'),
       seventhBridgehead('German Seventh Army under Boehn, about 17 divisions with the Ninth Army: seven divisions over the Marne by 12 bridges, round Dormans'),
       unit(FR, 'infantry', [3.64, 48.985], 20000, 4000, 0, 'sixth-army', 'French Sixth Army under Degoutte, south of the Marne'),
-      unit(FR, 'infantry', [3.49, 49.052], 6000, 3000, 0, 'us-3rd-division', 'American 3rd Division, under French command, on the south bank of the Marne'),
-      unit(FR, 'infantry', [3.72, 48.935], 7000, 3000, 0, 'british-divisions', 'British troops coming up behind the Sixth Army'),
+      unit(US, 'infantry', [3.49, 49.052], 6000, 3000, 0, 'us-3rd-division', 'American 3rd Division, under French command, on the south bank of the Marne'),
+      unit(GB, 'infantry', [3.72, 48.935], 7000, 3000, 0, 'british-divisions', 'British troops coming up behind the Sixth Army'),
       unit(DE, 'infantry', [4.24, 49.162], 16000, 3000, 180, 'first-army', 'German First Army under Mudra, east of Reims: about 23 divisions with the Third Army'),
       unit(DE, 'infantry', [4.56, 49.172], 18000, 3000, 180, 'third-army', 'German Third Army under Einem, east of Reims: about 23 divisions with the First Army'),
       unit(FR, 'infantry', [4.40, 49.115], 38000, 3000, 0, 'fourth-army', 'French Fourth Army under Gouraud, on its main line four to five km behind the front'),
@@ -115,21 +115,21 @@ writePlan(page('022-mangin-strikes', 'Mangin Strikes towards Soissons', '18–19
     water,
     units: [
       unit(FR, 'infantry', [3.25, 49.235], 7000, 3000, 90, 'tenth-army', 'French Tenth Army under Mangin'),
-      unit(FR, 'infantry', [3.2245, 49.35], 3000, 3000, 95, 'us-1st-division', 'American 1st Division, on the north of the French XX Corps'),
+      unit(US, 'infantry', [3.2245, 49.35], 3000, 3000, 95, 'us-1st-division', 'American 1st Division, on the north of the French XX Corps'),
       unit(FR, 'infantry', [3.2345, 49.32], 3000, 3000, 95, 'moroccan-1st-division', 'Moroccan 1st Division, between the two American divisions'),
-      unit(FR, 'infantry', [3.2545, 49.29], 3000, 3000, 100, 'us-2nd-division', 'American 2nd Division, on the south of the French XX Corps'),
+      unit(US, 'infantry', [3.2545, 49.29], 3000, 3000, 100, 'us-2nd-division', 'American 2nd Division, on the south of the French XX Corps'),
       unit(DE, 'infantry', [3.335, 49.315], 12000, 3000, 270, 'ninth-army', 'German Ninth Army under Eben: the VII, XXXIX Reserve and XIII Corps, overwhelmed'),
       unit(FR, 'infantry', [3.265, 49.14], 12000, 3000, 67, 'sixth-army', 'French Sixth Army under Degoutte, south of the Ourcq'),
       seventhBridgehead('German Seventh Army under Boehn, still south of the Marne, ordered back over the river'),
-      unit(FR, 'infantry', [3.939, 49.181], 5000, 3000, 303, 'italian-corps', 'Italian corps, about 24,000 fighting men, with the Fifth Army'),
+      unit(IT, 'infantry', [3.939, 49.181], 5000, 3000, 303, 'italian-corps', 'Italian corps, about 24,000 fighting men, with the Fifth Army'),
       unit(FR, 'infantry', [3.983, 49.238], 6000, 3000, 298, 'fifth-army', 'French Fifth Army under Berthelot, on the Reims side of the salient'),
-      unit(FR, 'infantry', [3.915, 49.125], 4500, 3000, 305, 'british-divisions', 'British 51st (Highland) and 62nd (West Riding) Divisions, newly arrived'),
+      unit(GB, 'infantry', [3.915, 49.125], 4500, 3000, 305, 'british-divisions', 'British 51st (Highland) and 62nd (West Riding) Divisions, newly arrived'),
     ],
     arrows: [
       arrow(FR, [[3.17, 49.30], [3.25, 49.305], [3.31, 49.31]], 3000, 'xx-corps-attack', 'The Tenth Army attacks at 4:35 a.m. behind a rolling barrage, with no bombardment before it, and with tanks: about 350 in the whole counter-attack'),
       arrow(FR, [[3.20, 49.115], [3.26, 49.13], [3.305, 49.15]], 2500, 'sixth-army-attack', 'The Sixth Army attacks south of the Ourcq after half an hour of bombardment'),
       arrow(DE, [[3.65, 49.06], [3.645, 49.09], [3.64, 49.125]], 2500, 'seventh-army-back', 'The Seventh Army is ordered back north of the Marne', 'dashed'),
-      arrow(FR, [[3.905, 49.135], [3.875, 49.16], [3.85, 49.185]], 2000, 'british-ardre', 'Berthelot sends the British and the Italians into the Ardre valley'),
+      arrow(GB, [[3.905, 49.135], [3.875, 49.16], [3.85, 49.185]], 2000, 'british-ardre', 'Berthelot sends the British and the Italians into the Ardre valley'),
     ],
     clashes: [{ at: [3.268, 49.33], size: 3500 }, { at: [3.30, 49.152], size: 3000 }, { at: [3.915, 49.19], size: 2500 }],
   },

@@ -129,11 +129,27 @@ phases:
 card:
   site: the valley of the Lys, from Festubert to Ypres
   sides:
-    - { name: Britain and Portugal, family: britain,
-        commanders: [Douglas Haig, Herbert Plumer, Henry Horne, Manuel Gomes da Costa],
-        strength: "with the Portuguese 2nd Division, three brigades (Meneses)",
-        casualties: "Portuguese, on 9 April: dead in the low hundreds and more than 6,000 taken prisoner (Meneses)" }
-    - { name: France, family: france, commanders: [Ferdinand Foch] }
+    - name: "Allies"
+      family: britain
+      commanders: ["Ferdinand Foch"]
+      forces:
+        - name: "British armies"
+          family: britain
+          commanders: ["Douglas Haig", "Herbert Plumer", "Henry Horne"]
+        - name: "Portuguese 2nd Division"
+          family: portugal
+          commanders: ["Manuel Gomes da Costa"]
+          strength: "Three brigades (Meneses)"
+          casualties: "On 9 April: dead in the low hundreds and more than 6,000 taken prisoner (Meneses)"
+        - name: "1st Australian Division"
+          family: australia
+          commanders: []
+        - name: "Belgian army"
+          family: belgium
+          commanders: []
+        - name: "French reserves"
+          family: france
+          commanders: []
     - { name: Germany, family: germany, commanders: [Ferdinand von Quast, Friedrich Sixt von Armin],
         strength: "the Sixth and Fourth Armies: eight divisions on 9 April and four more on the 10th (Edmonds)",
         casualties: "about 120,000 in Flanders in April (Whalen)" }

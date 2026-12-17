@@ -59,7 +59,7 @@ const pages = [
         note: 'Falls to the revolutionaries, 6 November 1918' },
     } },
   { dir: '030-over-the-meuse', id: 'over-the-meuse',
-    zones: ['german-held-1918-11-06'], routes: [],
+    zones: ['germany-1918', 'german-held-1918-11-06'], routes: [],
     markers: {
       'barricourt-heights': { lnglat: P.barricourt, icon: 'mountain', color: 'usa', label: 'Barricourt Heights', rank: 2,
         note: 'The American First Army takes them, 1 November 1918' },

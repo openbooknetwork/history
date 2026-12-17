@@ -114,7 +114,23 @@ phases:
 card:
   site: the St Quentin Canal and the Bellicourt Tunnel, between Vendhuile and Bellenglise, north of St Quentin
   sides:
-    - { name: Allies, family: britain, commanders: [Henry Rawlinson, John Monash, Walter Braithwaite],
-        strength: "Wikipedia: the British Fourth Army, with the Australian Corps and the American II Corps, about 1,600 guns and about 150 tanks; the French First Army to its south" }
+    - name: "Allies"
+      family: britain
+      commanders: []
+      forces:
+        - name: "British Fourth Army"
+          family: britain
+          commanders: ["Henry Rawlinson", "Walter Braithwaite"]
+          strength: "Wikipedia: about 1,600 guns and about 150 tanks"
+        - name: "Australian Corps"
+          family: australia
+          commanders: ["John Monash"]
+        - name: "American II Corps"
+          family: usa
+          commanders: []
+          strength: "Wikipedia: the 27th and 30th Divisions, under Monash"
+        - name: "French First Army"
+          family: france
+          commanders: []
     - { name: German army, family: germany, commanders: [], casualties: "Wikipedia: about 5,100 taken prisoner by the Fourth Army on 29 September" }
   outcome: "Allied victory: the canal crossed on 29 September and the Beaurevoir Line broken by 5 October"

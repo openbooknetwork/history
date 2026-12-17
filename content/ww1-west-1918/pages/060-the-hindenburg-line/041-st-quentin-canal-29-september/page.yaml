@@ -28,20 +28,20 @@ emblem:
   units:
     - {side: germany, type: infantry, at: [3.22313, 49.99638], width: 2000, depth: 400, facing: 270, id: de-main-line, name: 'German garrison of the main line over the northern part of the tunnel, still holding'}
     - {side: germany, type: infantry, at: [3.24617, 49.99005], width: 2600, depth: 400, facing: 270, id: de-catelet-nauroy-line, name: 'German garrison of the Le Catelet-Nauroy line, holding in the north'}
-    - {side: britain, type: infantry, at: [3.21335, 49.99457], width: 2000, depth: 450, facing: 90, id: us-27th, name: 'US 27th Division under Monash: none of its objectives taken, with heavy losses'}
-    - {side: britain, type: infantry, at: [3.23011, 49.97919], width: 1300, depth: 400, facing: 90, id: aus-3rd, name: 'Australian 3rd Division under Monash, fighting for the ground the Americans should have taken'}
+    - {side: usa, type: infantry, at: [3.21335, 49.99457], width: 2000, depth: 450, facing: 90, id: us-27th, name: 'US 27th Division under Monash: none of its objectives taken, with heavy losses'}
+    - {side: australia, type: infantry, at: [3.23011, 49.97919], width: 1300, depth: 400, facing: 90, id: aus-3rd, name: 'Australian 3rd Division under Monash, fighting for the ground the Americans should have taken'}
     - {side: britain, type: armour, at: [3.23081, 49.96698], width: 800, depth: 400, facing: 90, id: tanks, name: 'About 150 tanks of the 4th and 5th Tank Brigades, crossing on the tunnel mound'}
-    - {side: britain, type: infantry, at: [3.24338, 49.96698], width: 1300, depth: 450, facing: 90, id: us-30th, name: 'US 30th Division under Monash: Bellicourt, the southern tunnel entrance, and on to Nauroy'}
-    - {side: britain, type: infantry, at: [3.25315, 49.95205], width: 900, depth: 400, facing: 90, id: aus-5th, name: 'Australian 5th Division under Monash, joining the Americans at Nauroy'}
-    - {side: britain, type: infantry, at: [3.18822, 49.95929], width: 1400, depth: 450, facing: 90, id: aus-2nd, name: 'Australian 2nd Division under Monash, in reserve'}
+    - {side: usa, type: infantry, at: [3.24338, 49.96698], width: 1300, depth: 450, facing: 90, id: us-30th, name: 'US 30th Division under Monash: Bellicourt, the southern tunnel entrance, and on to Nauroy'}
+    - {side: australia, type: infantry, at: [3.25315, 49.95205], width: 900, depth: 400, facing: 90, id: aus-5th, name: 'Australian 5th Division under Monash, joining the Americans at Nauroy'}
+    - {side: australia, type: infantry, at: [3.18822, 49.95929], width: 1400, depth: 450, facing: 90, id: aus-2nd, name: 'Australian 2nd Division under Monash, in reserve'}
     - {side: britain, type: infantry, at: [3.25525, 49.93215], width: 2200, depth: 450, facing: 90, id: br-46th, name: 'British 46th Division under Braithwaite: across the cutting, Bellenglise taken, about 4,200 prisoners and 70 guns'}
     - {side: britain, type: infantry, at: [3.26921, 49.93396], width: 2200, depth: 400, facing: 90, id: br-32nd, name: 'British 32nd Division under Braithwaite, through the 46th and east of the canal by nightfall'}
     - {side: britain, type: artillery, at: [3.17007, 49.95205], width: 5600, depth: 400, facing: 90, id: artillery, name: 'British Fourth Army artillery under Rawlinson, about 1,600 guns: 1,044 field, 593 heavy'}
-    - {side: britain, type: infantry, at: [3.22313, 49.88873], width: 2400, depth: 600, facing: 90, id: fr-first-army, name: 'French First Army, attacking on 9.5 km south of the British Fourth Army'}
+    - {side: france, type: infantry, at: [3.22313, 49.88873], width: 2400, depth: 600, facing: 90, id: fr-first-army, name: 'French First Army, attacking on 9.5 km south of the British Fourth Army'}
   arrows:
     - {side: britain, path: [[3.17426, 49.95205], [3.19799, 49.95658], [3.22173, 49.9611]], width: 160, id: artillery-fire, name: 'The bombardment, almost a million shells, mustard gas among them', style: fire}
-    - {side: britain, path: [[3.1966, 49.99457], [3.20707, 49.99457], [3.21894, 49.99457]], width: 110, id: us-27th-attack, name: 'The US 27th Division attacks over the northern part of the tunnel, in fog'}
-    - {side: britain, path: [[3.20777, 49.96562], [3.22871, 49.96562], [3.23919, 49.96698]], width: 110, id: us-30th-attack, name: The US 30th Division breaks the main line and takes Bellicourt}
+    - {side: usa, path: [[3.1966, 49.99457], [3.20707, 49.99457], [3.21894, 49.99457]], width: 110, id: us-27th-attack, name: 'The US 27th Division attacks over the northern part of the tunnel, in fog'}
+    - {side: usa, path: [[3.20777, 49.96562], [3.22871, 49.96562], [3.23919, 49.96698]], width: 110, id: us-30th-attack, name: The US 30th Division breaks the main line and takes Bellicourt}
     - {side: britain, path: [[3.22173, 49.92853], [3.24128, 49.92853], [3.25106, 49.92944]], width: 110, id: br-46th-crossing, name: 'The 46th Division crosses the canal cutting with lifebelts, floating piers and ladders'}
     - {side: britain, path: [[3.22173, 49.9412], [3.24826, 49.94029], [3.26572, 49.93758]], width: 100, id: br-32nd-through, name: The 32nd Division passes through the 46th}
   clashes:

@@ -38,11 +38,18 @@
   date: "2 September 1918"
   site: "Dury (Pas-de-Calais)"
   sides:
-    - name: Canadian Corps and British 4th Division
+    - name: "Allies"
       family: canada
-      commanders: [Arthur Currie]
-      strength: "Oliver: the Canadian Corps more than 100,000 in the Hundred Days"
-      casualties: "Canadian War Museum: more than 11,000 from 26 August"
+      commanders: []
+      forces:
+        - name: "Canadian Corps"
+          family: canada
+          commanders: ["Arthur Currie"]
+          strength: "Oliver: more than 100,000 in the Hundred Days"
+          casualties: "Canadian War Museum: more than 11,000 from 26 August"
+        - name: "British 4th Division"
+          family: britain
+          commanders: []
     - name: German army
       family: germany
       commanders: []
@@ -55,15 +62,20 @@
   date: "12 – 16 September 1918"
   site: Saint-Mihiel
   sides:
-    - name: American First Army
+    - name: "Allies"
       family: usa
-      commanders: [John J. Pershing]
-      strength: "Grotelueschen: about 550,000, with over 1,400 allied aircraft"
-      casualties: "Grotelueschen: about 7,000"
-    - name: French II Colonial Corps
-      family: france
       commanders: []
-      strength: "Grotelueschen: about 110,000 French in the First Army"
+      strength: "Grotelueschen: over 1,400 aircraft"
+      forces:
+        - name: "American First Army"
+          family: usa
+          commanders: ["John J. Pershing"]
+          strength: "Grotelueschen: about 550,000 Americans"
+          casualties: "Grotelueschen: about 7,000"
+        - name: "French II Colonial Corps"
+          family: france
+          commanders: []
+          strength: "Grotelueschen: about 110,000 French in the First Army"
     - name: German Army Detachment C
       family: germany
       commanders: []

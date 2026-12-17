@@ -2,4 +2,8 @@
 
 @image cankiri-from-castle-cdaf35
 
-After Ankara, Samsun passed through the hands of local lords to the Candar beys, and İsfendiyar gave it to his younger son Hızır. Beside the Muslim town stood the walled town of the Genoese, as Clavijo saw it in 1403. In 1420 Mehmed sets out from [Tokat](@tokat-1420), takes his son Murad and Murad’s tutor Hamza Bey with him at [Amasya](@amasya-1420), and sends Hamza ahead to Samsun. The Genoese set their town on fire and sail away, and Hızır hands the keys of the castle to Mehmed in the weeks after 11 August 1420, or in 1419 by another account.
+After Ankara, Samsun passed through the hands of local lords to the Candar beys, and İsfendiyar gave it to his younger son Hızır. In 1403 the walled town of the Genoese stood beside the Muslim town.\* In 1420 Mehmed sets out from [Tokat](@tokat-1420), takes his son Murad and Murad’s tutor Hamza Bey with him at [Amasya](@amasya-1420), and sends Hamza ahead to Samsun. The Genoese set their town on fire and sail away, and Hızır hands the keys of the castle to Mehmed in the weeks after 11 August 1420, or in 1419 by another account.
+
+### Notes
+
+\* Clavijo, who saw it that year.

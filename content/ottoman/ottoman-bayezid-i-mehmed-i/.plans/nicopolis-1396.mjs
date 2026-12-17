@@ -134,7 +134,7 @@ writePlan(`${G}/040-nicopolis-serbs`, {
       BAYEZID,
     ],
     arrows: [
-      arrow('serbia', [[-1900, 1100], [-2150, 200], [-1800, -900], [-1100, -1550], [-650, -1700]], 150, 'serbs-charge', 'The Serbs charge into the Hungarian centre. Schiltberger, who fought on the Hungarian side, writes that they brought down the king’s banner'),
+      arrow('serbia', [[-1900, 1100], [-2150, 200], [-1800, -900], [-1100, -1550], [-650, -1700]], 150, 'serbs-charge', 'The Serbs charge into the Hungarian centre. By one account they bring down the king’s banner'),
       arrow('hungary', [[-1900, -2200], [-2500, -2900], [-2950, -3450]], 100, 'transylvanians-leave', 'Seeing riderless horses run back through the lines, the Transylvanians leave the field', 'dashed'),
       arrow('wallachia', [[2200, -2100], [2350, -2900], [2300, -3450]], 100, 'wallachians-leave', 'Mircea’s Wallachians leave the field', 'dashed'),
       arrow('hungary', [[200, -1950], [-500, -3000], [-1500, -3900], [-2400, -4500], [-2700, -4800]], 130, 'rout', 'The crusaders flee to the Danube, where many drown trying to reach the boats', 'dashed'),

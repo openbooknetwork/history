@@ -4,4 +4,8 @@ In the spring of 1403 Mehmed, Timur’s vassal at [Amasya](@amasya-1403), propos
 
 @image mehmed-timur-akce-dde83f
 
-Supported by Cüneyd of İzmir and other beys whom Timur had restored, İsa fights on, but Mehmed beats him again in [Karasi](@balikesir-1403) and he flees to Karaman. He is later caught in a bath at [Eskişehir](@eskisehir-1403) and strangled by Mehmed’s men. By the report of Clavijo he is dead by September 1403, while older Turkish histories place his death in 1406. İsa is buried beside his father at Bursa.
+Supported by Cüneyd of İzmir and other beys whom Timur had restored, İsa fights on, but Mehmed beats him again in [Karasi](@balikesir-1403) and he flees to Karaman. He is later caught in a bath at [Eskişehir](@eskisehir-1403) and strangled by Mehmed’s men. By one report he is dead by September 1403,\* while older Turkish accounts place his death in 1406. İsa is buried beside his father at Bursa.
+
+### Notes
+
+\* Clavijo.

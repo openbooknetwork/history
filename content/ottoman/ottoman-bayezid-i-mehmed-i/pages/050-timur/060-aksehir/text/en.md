@@ -4,6 +4,10 @@ Bayezid’s sons keep what Timur leaves them, as his vassals. Süleyman rules th
 
 @image bayezid-cage-album-768e84
 
-Bayezid dies a captive in Timur’s camp at [Akşehir](@aksehir-1403) on 8 March 1403, of illness by the Timurid historians, by poison he took himself according to Âşıkpaşazâde and Oruç Bey. Ibn Arabshah tells of an iron cage, while Yazdi writes that Timur treated his captive with respect. Muhammad Sultan, Timur’s grandson and heir, dies of his wounds near Afyonkarahisar a few days later, and Timur leaves Anatolia that year. He dies at Otrar (Farab) on the Syr Darya on 17 or 18 February 1405, at the start of a campaign against China.
+Bayezid dies a captive in Timur’s camp at [Akşehir](@aksehir-1403) on 8 March 1403, of illness by the Timurid accounts, by poison he took himself by two Ottoman ones. One account tells of an iron cage, while another has Timur treat his captive with respect.\* Muhammad Sultan, Timur’s grandson and heir, dies of his wounds near Afyonkarahisar a few days later, and Timur leaves Anatolia that year. He dies at Otrar (Farab) on the Syr Darya on 17 or 18 February 1405, at the start of a campaign against China.
 
 @image gur-e-amir-prokudin-gorskii-4f95ef
+
+### Notes
+
+\* Âşıkpaşazâde and Oruç Bey for the poison; Ibn Arabshah for the cage, Yazdi for the respect.

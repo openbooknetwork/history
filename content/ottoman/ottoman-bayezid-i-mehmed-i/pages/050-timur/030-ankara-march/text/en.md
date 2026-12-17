@@ -6,4 +6,8 @@ Bayezid lifts the blockade of Constantinople and gathers his army at [Bursa](@bu
 
 @image timur-envoy-bayezid-80053c
 
-Timur avoids the mountain roads and turns south down the Kızılırmak valley. He reaches [Kayseri](@kayseri-1398) in about six days, spends four days there gathering the new harvest for his army and marches on by [Kırşehir](@kirsehir-1402), where his scouts meet the Ottoman outposts. Three days later he reaches Ankara and besieges the castle. Bayezid turns back and marches for eight days in the summer heat, by Yozgat and Kalecik in Ömer Halis Bıyıktay’s reconstruction, while Halil Çetin has him follow Timur’s road by Kırşehir. The Ottoman army reaches the plain north-east of Ankara tired and short of water.
+Timur avoids the mountain roads and turns south down the Kızılırmak valley. He reaches [Kayseri](@kayseri-1398) in about six days, spends four days there gathering the new harvest for his army and marches on by [Kırşehir](@kirsehir-1402), where his scouts meet the Ottoman outposts. Three days later he reaches Ankara and besieges the castle. Bayezid turns back and marches for eight days in the summer heat, by Yozgat and Kalecik in one reconstruction, while another has him follow Timur’s road by Kırşehir.\* The Ottoman army reaches the plain north-east of Ankara tired and short of water.
+
+### Notes
+
+\* Bıyıktay for Yozgat and Kalecik, Çetin for Kırşehir.

@@ -4,4 +4,8 @@
 
 @image mehmed-timur-akce-dde83f
 
-İzmir’deki Cüneyd Bey ile Timur’un geri getirdiği öteki beylerin desteğiyle savaşı sürdüren İsa, [Karesi’de](@balikesir-1403) Mehmed’e bir kez daha yenilir ve Karamanoğulları’na sığınır. Daha sonra [Eskişehir’de](@eskisehir-1403) bir hamamda Mehmed’in adamlarınca yakalanıp boğulur. Clavijo’ya göre Eylül 1403’te artık hayatta değildir, eski Türk tarihleri ise ölümünü 1406’ya koyar. İsa, Bursa’da babasının yanına gömülür.
+İzmir’deki Cüneyd Bey ile Timur’un geri getirdiği öteki beylerin desteğiyle savaşı sürdüren İsa, [Karesi’de](@balikesir-1403) Mehmed’e bir kez daha yenilir ve Karamanoğulları’na sığınır. Daha sonra [Eskişehir’de](@eskisehir-1403) bir hamamda Mehmed’in adamlarınca yakalanıp boğulur. Bir anlatıma göre Eylül 1403’te artık hayatta değildir,\* eski Türk anlatımları ise ölümünü 1406’ya koyar. İsa, Bursa’da babasının yanına gömülür.
+
+### Notlar
+
+\* Clavijo.

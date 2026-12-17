@@ -6,4 +6,8 @@ Manuel sets out with Boucicaut on 10 December 1399, with a suite of about 40, an
 
 @image manuel-henry-iv-e84be6
 
-In Constantinople John VII refuses Bayezid’s demand to surrender the city. Bayezid keeps up the blockade, and many of the people slip out of the walls to give themselves up to the Ottomans. The Castilian traveller Clavijo writes a few years later that John had agreed to hand over the city if Bayezid defeated Timur, an agreement historians doubt.
+In Constantinople John VII refuses Bayezid’s demand to surrender the city. Bayezid keeps up the blockade, and many of the people slip out of the walls to give themselves up to the Ottomans. By an account of a few years later, John agrees to hand over the city if Bayezid defeats Timur, though such an agreement is doubted.\*
+
+### Notes
+
+\* Clavijo, a Castilian traveller.

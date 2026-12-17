@@ -6,4 +6,10 @@ At [Pasinler](@pasinler-1400) the beys whom Bayezid has driven from their lands,
 
 @image ahmad-jalayir-1396-4e2093
 
-In August 1400 Timur takes Sivas, the Ottoman fortress on the upper Kızılırmak, and burns the town. He lets those who surrender go and has about 4,000 of the defenders buried alive. Sharaf ad-Din Ali Yazdi and Nizam ad-Din Shami write that they were Christians, most of them Armenians, and by one tradition Bayezid’s son Ertuğrul dies in the town. From Sivas Timur turns south against the Mamluks.
+In August 1400 Timur takes Sivas, the Ottoman fortress on the upper Kızılırmak, and burns the town. He lets those who surrender go and has about 4,000 of the defenders buried alive. By the Timurid accounts they are Christians, most of them Armenians,\*\* and by one tradition Bayezid’s son Ertuğrul dies in the town. From Sivas Timur turns south against the Mamluks.
+
+### Notes
+
+\* Figures: Yazdi.
+
+\*\* Yazdi and Shami.

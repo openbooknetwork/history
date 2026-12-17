@@ -6,4 +6,10 @@ Bayezid’in topraklarından ettiği beyler, aralarında Germiyanoğlu Yakub Bey
 
 @image ahmad-jalayir-1396-4e2093
 
-Ağustos 1400’de Timur, Kızılırmak’ın yukarı kesimindeki Osmanlı kalesi Sivas’ı alır ve şehri yakar. Teslim olanları serbest bırakır, savunucuların 4.000 kadarını ise diri diri toprağa gömdürür. Şerafeddin Ali Yezdî ile Nizâmeddin Şâmî bunların Hristiyan, çoğunun da Ermeni olduğunu yazar. Bir rivayete göre Bayezid’in oğlu Ertuğrul da Sivas’ta ölür. Timur Sivas’tan güneye, Memlûklerin üzerine döner.
+Ağustos 1400’de Timur, Kızılırmak’ın yukarı kesimindeki Osmanlı kalesi Sivas’ı alır ve şehri yakar. Teslim olanları serbest bırakır, savunucuların 4.000 kadarını ise diri diri toprağa gömdürür. Timurlu anlatımlara göre bunlar Hristiyandır, çoğu da Ermenidir.\*\* Bir rivayete göre Bayezid’in oğlu Ertuğrul da Sivas’ta ölür. Timur Sivas’tan güneye, Memlûklerin üzerine döner.
+
+### Notlar
+
+\* Rakamlar: Yezdi.
+
+\*\* Yezdi ve Şami.

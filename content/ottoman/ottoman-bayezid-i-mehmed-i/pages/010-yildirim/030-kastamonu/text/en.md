@@ -4,6 +4,10 @@ In 1391 Bayezid marches on Süleyman Bey of Candar, the son of Kötürüm Bayezi
 
 @image kastamonu-castle-79792e
 
-Bayezid takes Osmancık on the Kızılırmak, which Kadı Burhaneddin claims as his own, and the castle of Kırkdilim on the road to Çorum. Burhaneddin marches from [Sivas](@sivas-1392) and attacks the Ottoman army camped in the pass at Kırkdilim. By the account of his court historian Aziz Astarabadi the Ottomans retreat after three days of fighting, while Manuel’s letters from the campaign suggest otherwise. Burhaneddin raids as far as Ankara and Sivrihisar, and Ahmed, the emir of Amasya, whom he besieges, hands his fortress to the Ottomans in 1392, or 1393 by other accounts.
+Bayezid takes Osmancık on the Kızılırmak, which Kadı Burhaneddin claims as his own, and the castle of Kırkdilim on the road to Çorum. Burhaneddin marches from [Sivas](@sivas-1392) and attacks the Ottoman army camped in the pass at Kırkdilim. By the account of Burhaneddin’s own court the Ottomans retreat after three days of fighting,\* while Manuel’s letters from the campaign suggest otherwise. Burhaneddin raids as far as Ankara and Sivrihisar, and Ahmed, the emir of Amasya, whom he besieges, hands his fortress to the Ottomans in 1392, or 1393 by other accounts.
 
 @image isfendiyar-gravestone-31d84a
+
+### Notes
+
+\* Astarabadi, Burhaneddin’s court historian.

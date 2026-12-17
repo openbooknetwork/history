@@ -6,4 +6,8 @@ Bayezid Konstantinopolis ablukasını kaldırır. Rumeli ile Anadolu’dan topla
 
 @image timur-envoy-bayezid-80053c
 
-Timur dağ yollarından kaçınır ve Kızılırmak vadisinden güneye döner. Altı gün kadar sonra [Kayseri’ye](@kayseri-1398) varır, orada dört gün kalarak yeni hasadı ordusu için toplatır ve keşif birliklerinin Osmanlı öncüleriyle karşılaştığı [Kırşehir](@kirsehir-1402) üzerinden yürür. Üç gün sonra Ankara’ya ulaşır ve kaleyi kuşatma altına alır. Bayezid geri döner ve yaz sıcağında sekiz gün yürür. Ömer Halis Bıyıktay’a göre Yozgat ve Kalecik üzerinden gelir, Halil Çetin ise onun Timur’un Kırşehir yolunu izlediğini savunur. Osmanlı ordusu Ankara’nın kuzeydoğusundaki ovaya yorgun ve susuz ulaşır.
+Timur dağ yollarından kaçınır ve Kızılırmak vadisinden güneye döner. Altı gün kadar sonra [Kayseri’ye](@kayseri-1398) varır, orada dört gün kalarak yeni hasadı ordusu için toplatır ve keşif birliklerinin Osmanlı öncüleriyle karşılaştığı [Kırşehir](@kirsehir-1402) üzerinden yürür. Üç gün sonra Ankara’ya ulaşır ve kaleyi kuşatma altına alır. Bayezid geri döner ve yaz sıcağında sekiz gün yürür. Bir yeniden kuruluşa göre Yozgat ve Kalecik üzerinden gelir, bir başkasına göre ise Timur’un Kırşehir yolunu izler.\* Osmanlı ordusu Ankara’nın kuzeydoğusundaki ovaya yorgun ve susuz ulaşır.
+
+### Notlar
+
+\* Yozgat ve Kalecik için Bıyıktay, Kırşehir için Çetin.

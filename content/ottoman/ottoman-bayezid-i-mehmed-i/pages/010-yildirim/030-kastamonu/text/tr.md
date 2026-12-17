@@ -4,6 +4,10 @@ Bayezid, V. İoannis’ten [Konstantinopolis’in](@constantinople) Altın Kapı
 
 @image kastamonu-castle-79792e
 
-Bayezid, Kadı Burhaneddin’in kendi toprağı saydığı Kızılırmak kıyısındaki Osmancık’ı ve Çorum yolundaki Kırkdilim Kalesi’ni alır. Burhaneddin [Sivas’tan](@sivas-1392) yürür ve Kırkdilim geçidinde ordugâh kuran Osmanlı ordusuna saldırır. Saray tarihçisi Aziz b. Erdeşir-i Esterâbâdî’ye göre Osmanlılar üç gün süren çarpışmanın ardından çekilir, Manuel’in seferden yazdığı mektuplar ise bunun aksini düşündürür. Burhaneddin Ankara ve Sivrihisar’a kadar akın eder. Onun kuşattığı Amasya’nın emiri Ahmed de kalesini 1392’de, başka anlatımlara göre 1393’te Osmanlılara teslim eder.
+Bayezid, Kadı Burhaneddin’in kendi toprağı saydığı Kızılırmak kıyısındaki Osmancık’ı ve Çorum yolundaki Kırkdilim Kalesi’ni alır. Burhaneddin [Sivas’tan](@sivas-1392) yürür ve Kırkdilim geçidinde ordugâh kuran Osmanlı ordusuna saldırır. Burhaneddin’in sarayında yazılmış bir anlatıma göre Osmanlılar üç gün süren çarpışmanın ardından çekilir,\* Manuel’in seferden yazdığı mektuplar ise bunun aksini düşündürür. Burhaneddin Ankara ve Sivrihisar’a kadar akın eder. Onun kuşattığı Amasya’nın emiri Ahmed de kalesini 1392’de, başka anlatımlara göre 1393’te Osmanlılara teslim eder.
 
 @image isfendiyar-gravestone-31d84a
+
+### Notlar
+
+\* Burhaneddin’in saray tarihçisi Esterabadi.

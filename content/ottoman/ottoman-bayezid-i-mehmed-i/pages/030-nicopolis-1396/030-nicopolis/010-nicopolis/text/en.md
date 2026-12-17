@@ -2,6 +2,10 @@
 
 @image nikopol-kanitz-0b36c6
 
-Johann Schiltberger, who fights in Sigismund’s army at the age of 16, gives the crusaders about 16,000 men and the Ottomans 200,000. The Ottoman historian Şükrullah, writing in the 1460s, gives 130,000 crusaders and 60,000 Ottomans. Modern estimates put each army at 15,000 to 20,000 men, and David Nicolle gives 16,000 crusaders and 15,000 Ottomans. Bayezid has with him about 1,500 Serbian heavy horsemen under Stefan Lazarević, his brother-in-law and vassal.
+By a crusader’s count the crusaders are about 16,000 men and the Ottomans 200,000, and an Ottoman account of the 1460s gives 130,000 crusaders and 60,000 Ottomans. Modern estimates put each army at 15,000 to 20,000 men, or 16,000 crusaders and 15,000 Ottomans.\* Bayezid has with him about 1,500 Serbian heavy horsemen under Stefan Lazarević, his brother-in-law and vassal.
 
 At a war council on 24 September Sigismund and Mircea propose to send the Wallachian foot first against the Ottoman light troops, with the French behind them and the Hungarians and the other allies following. The Count of Eu claims the front place as Constable of France, Boucicaut backs him, and Nevers agrees. That evening Sigismund sends word that Bayezid is six hours away, and the hostages taken at Rahova are killed.
+
+### Notes
+
+\* Figures: Schiltberger, a crusader of 16, for 200,000 Ottomans; Şükrullah for 130,000 and 60,000; Nicolle for 15,000 Ottomans.

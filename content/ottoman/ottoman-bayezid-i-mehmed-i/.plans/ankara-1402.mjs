@@ -23,13 +23,13 @@ const toward = ([u0, w0], [u1, w1]) => f.face(Math.round(Math.atan2(w1 - w0, u1 
 const CATALTEPE = [-400, -4100];
 
 // the Ottoman army
-const SERBS = unit('serbia', 'knights', -2200, -350, 1700, 600, 'serbs', 'Stefan Lazarević on the right wing with his Serbian horsemen in black armour, his brother Vuk and Đurađ and Grgur Branković. Doukas gives them 5,000 men');
+const SERBS = unit('serbia', 'knights', -2200, -350, 1700, 600, 'serbs', 'Stefan Lazarević on the right wing with his Serbian horsemen in black armour, his brother Vuk and Đurađ and Grgur Branković. By one account they are 5,000 men');
 const BAYEZID = unit('ottomans', 'infantry', 0, -400, 1500, 700, 'bayezid', 'Bayezid in the centre on a low rise, with about 10,000 janissaries, the azaps in front of them, his sons İsa, Musa and Mustafa and the grand vizier Çandarlı Ali Pasha');
-const SULEYMAN = unit('ottomans', 'cavalry', 1950, -350, 1600, 600, 'suleyman', 'Süleyman Çelebi on the left wing with the sipahis of Anatolia. Nizam ad-Din Shami and İsmail Hakkı Uzunçarşılı put the Rumelian troops here and the Anatolian troops on the right beside the Serbs');
+const SULEYMAN = unit('ottomans', 'cavalry', 1950, -350, 1600, 600, 'suleyman', 'Süleyman Çelebi on the left wing with the sipahis of Anatolia. Some accounts put the Rumelian troops here and the Anatolian troops on the right beside the Serbs');
 const BEYLIKS = unit('beyliks', 'cavalry', 3550, -350, 1200, 600, 'beyliks', 'The troops of Aydın, Saruhan, Menteşe and Germiyan, lands Bayezid annexed in 1390, on the left wing with Süleyman. The accounts place them no closer', { facing: OTT });
 const MEHMED = unit('ottomans', 'cavalry', 600, -2700, 1500, 500, 'mehmed', 'Mehmed Çelebi with the reserve behind the centre');
-const TATARS = unit('tatars', 'cavalry', 3700, -1900, 1400, 500, 'tatars', 'The Black Tatars, horse archers settled in Anatolia, behind the left wing. Spencer Tucker counts a quarter of Bayezid’s army as Tatars', { facing: OTT });
-const HILL = unit('ottomans', 'infantry', ...CATALTEPE, 900, 400, 'cataltepe', 'Troops Bayezid leaves against an encirclement on Çataltepe, about 4 km behind the line in Alexandrescu-Dersca’s account. Drawn on the ridge that fits that distance');
+const TATARS = unit('tatars', 'cavalry', 3700, -1900, 1400, 500, 'tatars', 'The Black Tatars, horse archers settled in Anatolia, behind the left wing. By one count a quarter of Bayezid’s army are Tatars', { facing: OTT });
+const HILL = unit('ottomans', 'infantry', ...CATALTEPE, 900, 400, 'cataltepe', 'Troops Bayezid leaves against an encirclement on Çataltepe, about 4 km behind the line by one account. Drawn on the ridge that fits that distance');
 // Timur's army
 const ELEPHANTS = unit('timurids', 'elephants', 0, 2000, 1400, 250, 'elephants', 'Thirty-two war elephants brought from India, in front of Timur’s centre', { count: 8 });
 const TIMUR = unit('timurids', 'cavalry', 0, 3000, 2200, 900, 'timur', 'Timur in the centre with the main body. The accounts put his grandson Muhammad Sultan here or with the right wing');
@@ -74,7 +74,7 @@ writePlan(`${G}/020-ankara-lines`, {
     'ankara-lines-suleyman': mark(1950, -1800, 'Süleyman Çelebi', 'Left wing', 'ottomans'),
     'ankara-lines-mehmed': mark(-1050, -3200, 'Mehmed Çelebi', 'The reserve', 'ottomans'),
     'ankara-lines-timur': mark(0, 3850, 'Timur', 'In the centre', 'timurids'),
-    'ankara-cataltepe': mark(CATALTEPE[0], CATALTEPE[1] - 1250, 'Çataltepe', 'Bayezid’s last stand, after Bıyıktay', 'ottomans', 'mountain'),
+    'ankara-cataltepe': mark(CATALTEPE[0], CATALTEPE[1] - 1250, 'Çataltepe', 'Bayezid’s last stand, by one account', 'ottomans', 'mountain'),
   },
 });
 
@@ -102,7 +102,7 @@ writePlan(`${G}/030-ankara-desertion`, {
       arrow('tatars', [[3300, -1650], [2800, -1450], [2300, -1250]], 90, 'tatars-fire', 'The Tatars shoot into the Ottoman left from behind', 'fire'),
       arrow('timurids', [[1700, 550], [1750, 0], [1800, -700]], 170, 'miranshah-attack', 'Timur’s right wing breaks the Ottoman left'),
       arrow('ottomans', [[2100, -1300], [2500, -2600], [2300, -3800], [1400, -5200], [-500, -6400], [-3000, -7200], [-5500, -7700]], 120, 'suleyman-leaves', 'Süleyman leaves the field for Bursa with the grand vizier Çandarlı Ali Pasha and the commander of the janissaries', 'dashed'),
-      arrow('serbia', [[-2200, -650], [-2600, -1000], [-3100, -1500], [-3400, -1700]], 150, 'serbs-out', 'The Serbs break out to the north-west. Stefan is wounded and Grgur Branković taken. Laonikos Chalkokondyles praises their fight', 'dashed'),
+      arrow('serbia', [[-2200, -650], [-2600, -1000], [-3100, -1500], [-3400, -1700]], 150, 'serbs-out', 'The Serbs break out to the north-west. Stefan is wounded and Grgur Branković taken. One account praises their fight', 'dashed'),
     ],
     clashes: [{ at: P(1800, -650), size: 280 }, { at: P(-2300, 300), size: 280 }],
   },
@@ -123,7 +123,7 @@ writePlan(`${G}/040-ankara-hill`, {
   emblem: {
     water: stream(80),
     units: [
-      unit('ottomans', 'infantry', ...CATALTEPE, 1000, 500, 'bayezid', 'Bayezid with a few thousand janissaries on the hill until sunset. Bıyıktay names the hill Çataltepe. Drawn on the ridge about 4 km behind the Ottoman line'),
+      unit('ottomans', 'infantry', ...CATALTEPE, 1000, 500, 'bayezid', 'Bayezid with a few thousand janissaries on the hill until sunset. One study names the hill Çataltepe. Drawn on the ridge about 4 km behind the Ottoman line'),
       unit('timurids', 'cavalry', -2000, -4000, 1400, 500, 'ring', RING, { facing: f.face(0) }),
       unit('timurids', 'cavalry', 1300, -4000, 1400, 500, 'ring', RING, { facing: f.face(180) }),
       unit('timurids', 'cavalry', -400, -2800, 1800, 500, 'ring', RING),

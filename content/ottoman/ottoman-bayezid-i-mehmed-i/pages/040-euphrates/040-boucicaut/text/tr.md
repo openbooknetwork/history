@@ -6,4 +6,8 @@ Manuel 10 Aralık 1399’da 40 kadar kişilik maiyetiyle Boucicaut’nun yanınd
 
 @image manuel-henry-iv-e84be6
 
-Konstantinopolis’te VII. İoannis, Bayezid’in şehri teslim etmesi isteğini reddeder. Bayezid ablukayı sürdürür, halktan pek çok kişi surların dışına kaçarak Osmanlılara teslim olur. Kastilyalı gezgin Clavijo birkaç yıl sonra İoannis’in, Bayezid Timur’u yenerse şehri teslim etmeye razı olduğunu yazar, ancak tarihçiler böyle bir anlaşmanın yapıldığından kuşku duyar.
+Konstantinopolis’te VII. İoannis, Bayezid’in şehri teslim etmesi isteğini reddeder. Bayezid ablukayı sürdürür, halktan pek çok kişi surların dışına kaçarak Osmanlılara teslim olur. Birkaç yıl sonraki bir anlatıma göre İoannis, Bayezid Timur’u yenerse şehri teslim etmeye razı olmuştur, ancak böyle bir anlaşmanın yapıldığı kuşkuludur.\*
+
+### Notlar
+
+\* Kastilyalı gezgin Clavijo.

@@ -2,6 +2,10 @@ Ivan Shishman of Tarnovo, an Ottoman vassal since 1388, holds secret talks with 
 
 @image rila-charter-ivan-shishman-9207de
 
-Tarnovo falls on 17 July 1393 after a siege of three months, to an assault from the side of the Tsarevets hill. Gregory Tsamblak, a pupil of Euthymius, writes that the city was taken by treason. The churches are turned into mosques, baths and stables, and 110 leading townsmen and boyars are killed. Euthymius is spared and sent into exile in Thrace, probably to the [Bachkovo Monastery](@bachkovo), and the Bulgarian church comes under the Patriarchate of Constantinople.
+Tarnovo falls on 17 July 1393 after a siege of three months, to an assault from the side of the Tsarevets hill. By one account the city is taken by treason.\* The churches are turned into mosques, baths and stables, and 110 leading townsmen and boyars are killed. Euthymius is spared and sent into exile in Thrace, probably to the [Bachkovo Monastery](@bachkovo), and the Bulgarian church comes under the Patriarchate of Constantinople.
 
 Süleyman leaves an Ottoman governor in Tarnovo. Shishman keeps Nikopol and a few towns on the Danube as Bayezid’s vassal, and Ivan Sratsimir of Vidin renews his own vassalage.
+
+### Notes
+
+\* Tsamblak, a pupil of Euthymius.

@@ -1,4 +1,4 @@
-In 1416 a man who says he is Mustafa, the son of Bayezid lost at Ankara, appears in Wallachia, and Mircea backs him. Ottoman chronicles call him Düzme Mustafa, the false Mustafa, while many modern historians accept that he was Bayezid’s son. Cüneyd, whom Mehmed had made governor of [Nicopolis](@nicopolis-1416) on the Danube in 1414, joins him. By Loredan’s letter of June 1416, the Ottoman fleet at [Gallipoli](@gallipoli) was to sail to the Danube and stop Mustafa from crossing into Rumelia.
+In 1416 a man who says he is Mustafa, the son of Bayezid lost at Ankara, appears in Wallachia, and Mircea backs him. Ottoman accounts call him Düzme Mustafa, the false Mustafa, while many modern accounts accept him as Bayezid’s son. Cüneyd, whom Mehmed had made governor of [Nicopolis](@nicopolis-1416) on the Danube in 1414, joins him. By Loredan’s letter of June 1416, the Ottoman fleet at [Gallipoli](@gallipoli) was to sail to the Danube and stop Mustafa from crossing into Rumelia.
 
 @image mehmed-hunting-danube-442d39
 

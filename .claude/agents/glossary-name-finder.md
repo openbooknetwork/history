@@ -38,5 +38,5 @@ differ, this file comes first.
 Write only `i18n/terms/<lang>.yaml`, `content/<story>/terms-<lang>.urls` and the files of
 `content/<story>/.terms-<lang>/`.
 
-Your prompt is the block of "The dispatch" in `agents/report.md`, and your task is `find` or `add`: with `add` you
+Your prompt is the block of "The dispatch" in `agents/by-hand.md`, and your task is `find` or `add`: with `add` you
 look up the terms the dispatch's `names` gives. End with the block of "The report" there.

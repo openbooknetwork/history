@@ -12,7 +12,7 @@ Read these first. `<number>` is the `section` of the context:
   was read in, under `content/<story>/.wikipedia/` or `.references/`. Open that file for the full account.
 - `content/<story>/.plan/names.yaml`, for the form of each name.
 - `content/<story>/.plan/map-design.yaml`, the families and the zones, each with the sections that use it.
-- `agents/outline.md`, "Battle cards", "Zone families" and "Zones and markers from page to page" in
+- "Battle cards", "Zone families" and "Zones and markers from page to page" in
   `agents/pages.md`, and `agents/evidence.md`.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - `scripts/plan-schemas/`, the schema of each file you write.
@@ -142,13 +142,11 @@ An image a page wants has a name, unique in the story, and a line on what it sho
 text unless `on` gives it to a marker or to a card, as `marker <id>` or `card <battle id>`. The writer, the
 cartographer and the card take the name as a placeholder, and the image finder finds an image for it.
 
-Where the task says the plan lacks something, the context lists under `lacks` each thing that is missing.
-
 Write only the four files of your section's plan, and the cards of its battles that have a card alone.
 
 ## The review
 
-A fact-checker reads your plan. Answer its review as "When your work is reviewed" in `agents/reviews.md` says.
+A fact-checker reads your plan. Answer its review as `agents/making.md` says.
 
 ## Your report
 

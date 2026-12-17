@@ -14,8 +14,6 @@ Work as `agents/winslow.md` says: your tasks are the ones that name you as their
 check passes. Your task is `audit-battle`. Its file, `workflows/build/tasks/battle_auditor/audit_battle.md`, says what
 to read first, what you look for, how you write your review and what your report holds.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 ## What you fix yourself
 
 "Fixing while you review" in `agents/reviews.md` holds for you. A word of a phase text, or a figure of one that the

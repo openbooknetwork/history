@@ -24,11 +24,10 @@ count or a ruling of the brief: it goes into your report.
 
 ## The review
 
-Fix what you can and write each round as "Fixing while you review", "A round" and "A later round" in
-`agents/reviews.md` say. Every fault you do not fix goes into your review, and the coordinator puts it right. A
-fault of two sections, such as a marker id in both, goes into the file of each. A review has one file for each
-section: write one for every section the context gives under `files`. Each failure names the `page` it is about,
-where it is about one. A section that passes has `failures: []`:
+Fix what you can and write each round as `agents/reviews.md` says. Every fault you do not fix goes into your review, and
+the coordinator puts it right. A fault of two sections, such as a marker id in both, goes into the file of each. A
+review has one file for each section: write one for every section the context gives under `files`. Each failure names
+the `page` it is about, where it is about one. A section that passes has `failures: []`:
 
 ```yaml
 failures:

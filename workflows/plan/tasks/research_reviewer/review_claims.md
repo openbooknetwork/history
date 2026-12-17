@@ -11,7 +11,8 @@ Read these first:
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 
 The source of a quote is in `content/<story>/.wikipedia/` or `.references/`, under the name its `file` gives.
-Search the file for the quote and read the passage around it.
+`uv run python -m story.validators.passages <story> <number>` writes each claim with the text around its quotes, a
+file a page, and prints the paths: read those first, and open a source only for what they lack.
 
 ## What you look for
 
@@ -35,11 +36,10 @@ claim the story turns on. Of the rest, read one in three.
 
 ## The review
 
-Fix what you can and write each round as "Fixing while you review", "A round" and "A later round" in
-`agents/reviews.md` say. Every fault you do not fix goes into your review, and the researcher puts it right. A
-later round also checks each claim the researcher added or changed since. What a round passed is not opened again
-for taste, but a fault you can show from a quote or a rule is never left, however small. The researcher answers
-what you asked.
+Fix what you can and write each round as `agents/reviews.md` says. Every fault you do not fix goes into your review, and
+the researcher puts it right. A later round also checks each claim the researcher added or changed since. What a round
+passed is not opened again for taste, but a fault you can show from a quote or a rule is never left, however small. The
+researcher answers what you asked.
 
 A review has one file, for the researcher. Change no earlier round. Each failure names the `claim` or the `page` it
 is about, or neither for a fault of the whole section. Where the claims pass, write `failures: []`:

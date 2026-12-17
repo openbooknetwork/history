@@ -14,8 +14,6 @@ Work as `agents/winslow.md` says: your tasks are the ones that name you as their
 check passes. Your task is `find-images`. Its file, `workflows/build/tasks/image_finder/find_images.md`, says what to
 read first, gives the steps, and says how you answer the fact checker's review.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 Once every section is reviewed, Winslow writes the story's image index from your list, and each placeholder then shows
 its image. So you leave the placeholders in the texts, the markers and the cards as they are, and you share no file
 with the writer or the reviewers. Other image finders work on other sections at the same time.

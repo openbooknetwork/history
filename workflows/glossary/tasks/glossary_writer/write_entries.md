@@ -6,8 +6,9 @@ The steps are sozluk's, in the file the context names under `instructions`. In t
   Where the story has them, the claims of `content/<story>/.plan/research/` that tell of each term,
   `content/<story>/.plan/names.yaml` for the form of each name an entry writes, and
   `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 - **Sources.** `uv run python -m story.tools.find_in_sources <story> "<term>"` searches the files of `.wikipedia/`
   and `.references/`. A story with no such folders has the works its pages list under `sources` in their
   `page.yaml`.
 - **The check** runs `harita check`.
-- **The review.** Answer it as "When your work is reviewed" in `agents/reviews.md` says.
+- **The review.** Answer it as `agents/making.md` says.

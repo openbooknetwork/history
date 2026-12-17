@@ -18,6 +18,7 @@ Read these in full first:
 - The story's zones in `content/<story>/shared/zones/` and `shared/zones.yaml`, and the routes of the section
   before yours, so a march continues from where it ended.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 
 ## Steps
 
@@ -57,8 +58,7 @@ Write only the section's page files, routes and markers, and your generator.
 
 ## The review
 
-A map auditor checks your maps against the sources and the captures. Answer its review as "When your work is
-reviewed" in `agents/reviews.md` says.
+A map auditor checks your maps against the sources and the captures. Answer its review as `agents/making.md` says.
 
 ## Your report
 

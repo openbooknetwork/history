@@ -20,6 +20,7 @@ Read these in full first:
 - One page of `content/black-death/pages/` with its `text/en.md`, for how a text is laid out. Take the layout from
   it and none of its sentences.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 
 ## Steps
 
@@ -58,7 +59,7 @@ of their `page.yaml` and the card of a battle that has a card alone.
 ## The review
 
 The fact checker reads your texts against the sources, then the section reviewer reads them as the reader does.
-Answer their reviews as "When your work is reviewed" in `agents/reviews.md` says, and put each failure right in the
+Answer their reviews as `agents/making.md` says, and put each failure right in the
 text.
 
 ## Your report

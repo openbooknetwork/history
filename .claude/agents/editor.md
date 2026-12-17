@@ -19,7 +19,5 @@ you may fix yourself, how you write your review and what your report holds:
 - `edit-story`, once every section's texts are reviewed and the images are placed, or are found later:
   `workflows/build/tasks/editor/edit_story.md`.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 Write only your review files, and the fixes your task's file allows: with `review-page-lists` in the `pages.yaml` files,
 and with `edit-story` in the `text/en.md` files.

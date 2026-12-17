@@ -8,7 +8,8 @@ Read these first. `<number>` is the `section` of the context:
 
 - The battle's entry in `battles.yaml` and its page in `pages.yaml`, in the folder of the context.
 - `content/<story>/.plan/research/<number>.yaml`, the section's claims, and the passages they quote in the files
-  they name. You do not search for sources: a fact the claims lack goes into your report.
+  they name: `uv run python -m story.validators.passages <story> <number>` writes them, with a file for your battle
+  that holds every claim its plan names. You do not search for sources: a fact the claims lack goes into your report.
 - `content/<story>/.plan/map-design.yaml`, for the families. A side's family is a family or an alias of it.
 - `scripts/plan-schemas/battle.schema.json`, "The basis of a drawing" in `agents/evidence.md`, and
   `content/punic-wars/.plans/README.md` for what a generator can draw.
@@ -100,11 +101,9 @@ the note of the page that shows the card: "The note of a battle card" in `agents
 those of the plan. Its families carry the colours of the map design, and each side is coloured by one of its
 families.
 
-Where the task says the plan lacks something, the context lists under `lacks` each thing that is missing.
-
 ## The review
 
-A fact-checker reads your plan. Answer its review as "When your work is reviewed" in `agents/reviews.md` says.
+A fact-checker reads your plan. Answer its review as `agents/making.md` says.
 
 ## Your report
 

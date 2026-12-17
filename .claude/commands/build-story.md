@@ -39,13 +39,13 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   script of your own that talks to the Winslow server, and start no agent of a workflow by hand. A task is done
   when its Winslow check says so, and never because you judge it so: where the launcher leaves a task, read its
   message and put right what stops it.
-- **No tools, no run.** You run no workflow without your own `mcp__winslow__*` tools: without them you cannot
-  check a task, read a roster or end a session. Before anything else of the run, the sources and the first
-  build too, see that the server answers on the port, as your mode below says, and that your tools include
-  `mcp__winslow__check_tasks` and `mcp__winslow__end_session`. A tool your session lists by its name alone counts.
-  Where they do not and the server answers, search your tools for `winslow` once and look again: a session that
-  started before the server connects to it then. Where they are still missing, abort: start no launcher, build nothing, and report that the overseer has no Winslow tools,
-  with what `curl -s --max-time 5 -o /dev/null -w "%{http_code}" http://127.0.0.1:<port>/mcp` prints.
+- **No tools, no run.** You run no workflow without your own `mcp__winslow__*` tools: without them you cannot check a
+  task, read a roster or end a session. Before anything else of the run, the sources and the first build too, see that
+  the server answers on the port, as your mode below says, and that your tools include `mcp__winslow__check_tasks` and
+  `mcp__winslow__end_session`. A tool your session lists by its name alone counts. Where they do not and the server
+  answers, search your tools for `winslow` once and look again: a session that started before the server connects to it
+  then. Where they are still missing, abort: start no launcher, build nothing, and report that the overseer has no
+  Winslow tools, with what `curl -s --max-time 5 -o /dev/null -w "%{http_code}" http://127.0.0.1:<port>/mcp` prints.
 - **Tools that fail later.** Where a call of the tools fails during the run, call it again every 5 minutes, four
   times. Where it still fails, abort: start no other launcher. Read the last lines of the output of the launcher
   that runs: where they say the server `does not answer`, stop that launcher, since it waits without end. Where
@@ -66,7 +66,8 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
 - **Run.** Then run the launcher for each workflow in turn, as "The run" in agents/overseer.md says. Run the
   launcher in the background, with its output in a file, and read the file's last lines when it ends.
 - **Your own tasks.** The launcher starts an agent for the `overseer` tasks too. Give it the rulings with
-  `--note`, such as `--note "The user is away: the overseer's rulings are yours, as agents/cloud.md says."`, or
+  `--rulings`, which reaches the overseer's agent alone, such as
+  `--rulings "The user is away: the overseer's rulings are yours, as agents/cloud.md says."`, or
   do those tasks yourself as "Your tasks" in agents/overseer.md says and run the launcher again.
 - **Left work.** Where the launcher ends with a task left, read its message, put right what stops it, and run the
   launcher again with `--session`. Go on to the next workflow only when every task of this one is completed, and
@@ -99,8 +100,8 @@ At a stop, say in a few lines what is decided, show what the user has to read, a
 ask: run the workflows.
 
 The server is yours to start. Where `curl -s -o /dev/null http://127.0.0.1:<port>/mcp` fails, run
-`uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"` in the background. Where you then have no `mcp__winslow__*`
-tools, ask the user once to type `/mcp` and connect `winslow`. Where you still have none after that, abort.
+`uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"` in the background. Where you then
+have no `mcp__winslow__*` tools, ask the user once to type `/mcp` and connect `winslow`. Where you still have none after that, abort.
 
 Commits are the user's. At each stop, and as each workflow ends, give the user one commit command that names the
 paths of what changed. Do not push and open no pull request. When the story passes `story`, tell the user how to
@@ -114,7 +115,7 @@ launcher leaves that you cannot clear.
 
 - Start the server as "Local" says. Where you have no `mcp__winslow__*` tools, nobody can connect them: abort.
   The server you started stays up, so a new session on this machine has the tools: say so in your report.
-- Give the launcher `--note "The user is away: the overseer's rulings are yours, as agents/cloud.md says."`.
+- Give the launcher `--rulings "The user is away: the overseer's rulings are yours, as agents/cloud.md says."`.
 - Where `content/$story/.plan/brief.md` is missing, write the brief yourself as its task's file and
   agents/outline.md say, from the story's id and anything the user typed with it, and `story.yaml` with it.
 - Write each ruling where its task's file says, and into `decisions.md` as `away ruling: <what> — <reason>`, so

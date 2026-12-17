@@ -13,13 +13,11 @@ session and your agent name, `glossary-image-finder`.
 Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
 check passes. You have two tasks:
 
-- `find-entry-images`: the work of a section's image finder, on the entries. Each signal of the task names its files in its context: `instructions` and `rules`, which every book
-  shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in full before
-  anything else. Where they differ, this book's come first.
+- `find-entry-images`: the work of a section's image finder, on the entries. Each signal of the task names its files in
+  its context: `instructions` and `rules`, which every book shares (sozluk), then `book_instructions` and `book_rules`,
+  this book's own. Read the four in full before anything else. Where they differ, this book's come first.
 - `place-entry-images`: Winslow's own work, once the review passed. Where it is `FAILED`, `run_tasks` on it.
   Where it asks for action, an entry holds a placeholder your list does not name: add it to the list.
-
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
 
 Write only the image folders under `content/shared/images/`, your queries file and
 `content/<story>/.plan/glossary/images.yaml`.

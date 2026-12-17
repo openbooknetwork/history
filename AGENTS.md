@@ -21,7 +21,9 @@ Before you write or change a workflow, read `workflows/AGENTS.md` in full.
 7. **Take few turns.** Send calls that do not wait on each other together. Send long output to a file and read the
    part you need. To learn a script, read the comment that opens it, not its code.
 8. **End with a report**: what is done, what is left and why, the files you changed, the faults you passed on, and
-   what was unclear in your instructions.
+   what was unclear in your instructions. A decision that is the user's goes there with the answer you propose, and a
+   fault you met a second time is named as a fault of the process. Nothing the next agent needs stays only in a
+   scratch file or a message.
 
 ## Commits and pull requests
 

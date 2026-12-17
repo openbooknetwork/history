@@ -43,9 +43,9 @@ Read these first:
 
 ## The review
 
-Fix what you can and write each round as `agents/reviews.md` says, from "Fixing while you review" to "A later
-round". Every fault you do not fix goes into your review, and the map keeper puts it right. Each failure and each
-fix names the `zone` it is about, where it is about one, and zones that pass have `failures: []`:
+Fix what you can and write each round as `agents/reviews.md` says, and check each change of yours as
+`agents/build-fixes.md` says. Every fault you do not fix goes into your review, and the map keeper puts it right. Each
+failure and each fix names the `zone` it is about, where it is about one, and zones that pass have `failures: []`:
 
 ```yaml
 failures:

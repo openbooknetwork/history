@@ -15,7 +15,7 @@ section, as "A round" in `agents/reviews.md` says, and report. Read no notes and
 In any other case, read these first:
 
 - `agents/text.md` in full. Its order of what matters is the order of your review.
-- `agents/reviews.md`, from "Fixing while you review" to "A later round".
+- `agents/reviews.md` and `agents/build-fixes.md`.
 - `content/<story>/.plan/names.yaml` and `content/<story>/.plan/rules.md`.
 
 ## What you read
@@ -47,10 +47,10 @@ no fault.
 ## The review
 
 Fix wording that changes no fact. A fix that would touch a date, a figure, a name or a cause goes to the section's
-writer as a failure. Write each round as "A round" in `agents/reviews.md` says: a file for every section, also for
-one that passes. Name each change as "Naming your change" says: the tool prints `revise-wording`, and a change
-that prints `revise-fact` you undo. Then do every step of "Check your own change": nobody reads a change of words
-after you.
+writer as a failure. Write each round as "A round" in `agents/reviews.md` says: a file for every section, also for one
+that passes. Name each change as "Naming your change" in `agents/build-fixes.md` says: the tool prints `revise-wording`,
+and a change that prints `revise-fact` you undo. Then do every step of "Check your own change": nobody reads a change of
+words after you.
 
 ```yaml
 failures: []

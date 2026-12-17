@@ -18,7 +18,7 @@ than the Commons page of the image says. What you remember of a picture is no gr
 - How a review is written:
 
   ```
-  awk '/^## /{p=/Fixing while|Check your own|A round|A later round/} p' agents/reviews.md
+  cat agents/reviews.md agents/build-fixes.md
   ```
 
 ## Writes
@@ -54,7 +54,7 @@ changes: [fact]
 - ```
   uv run python -m story.fingerprint <story> images <number> --since <fingerprint> --round <write>
   ```
-  The line of "Naming your change", to run after your last edit. `<fingerprint>` is the one the context gave before
+  The line of "Naming your change" in `agents/build-fixes.md`, to run after your last edit. `<fingerprint>` is the one the context gave before
   your first edit, and `<write>` the path under `write`. Where it prints "not checked", put right what it lists and run
   it again. Then copy its `after` and `changes` lines into your file as they are. Where it prints "no change", write
   neither.

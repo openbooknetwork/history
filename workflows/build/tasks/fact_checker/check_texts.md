@@ -22,7 +22,7 @@ The context gives the folder of the pages under `pages` and the folder of the se
   ```
   awk '/^## /{p=!/basis of a drawing/} p' agents/evidence.md
   awk '/^## /{p=/What matters, in order|Who says it|^## Notes/} p' agents/text.md
-  awk '/^## /{p=/Fixing while|Check your own|Where a fix|A round|A later round/} p' agents/reviews.md
+  cat agents/reviews.md agents/build-fixes.md
   ```
 
 ## Writes
@@ -63,10 +63,10 @@ changes: [section-fact]
 - ```
   uv run python -m story.fingerprint <story> texts <number> --since <fingerprint> --round <write>
   ```
-  The line of "Naming your change", to run after your last edit. `<fingerprint>` is the one the context gave before
-  your first edit, and `<write>` the path under `write`. Where it prints "not checked", put right what it lists and run
-  it again. Then copy its `after` and `changes` lines into your file as they are. Where it prints "no change", write
-  neither.
+  The line of "Naming your change" in `agents/build-fixes.md`, to run after your last edit. `<fingerprint>` is the one
+  the context gave before your first edit, and `<write>` the path under `write`. Where it prints "not checked", put
+  right what it lists and run it again. Then copy its `after` and `changes` lines into your file as they are. Where it
+  prints "no change", write neither.
 
 ## How
 

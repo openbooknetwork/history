@@ -15,6 +15,7 @@ Read these first:
 - `pages.yaml` and `battles.yaml` of the plan, the context's `plan`, and the battle's card,
   `content/<story>/shared/battles/<battle id>/battle.yaml`.
 - `content/<story>/.plan/names.yaml`, `content/<story>/.plan/rules.md` and `agents/text.md`.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 - The passages of the section's claims: `uv run python -m story.validators.passages <story> <number>` writes them,
   a file a page, as `content/<story>/.plan/passages-<number>-<page id>.md`, with `-2`, `-3` for the parts of a
   long one.
@@ -53,9 +54,8 @@ Write only the battle's generator and its phase pages. A fault of the card or of
 
 ## The review
 
-A battle auditor checks your battle against its plan, its sources and the captures. Answer its review as "When
-your work is reviewed" in `agents/reviews.md` says, and put each failure right in the generator where the generator
-writes it.
+A battle auditor checks your battle against its plan, its sources and the captures. Answer its review as
+`agents/making.md` says, and put each failure right in the generator where the generator writes it.
 
 ## Your report
 

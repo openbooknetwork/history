@@ -10,11 +10,9 @@ You write the glossary entries of one story of this book, and bind each term's w
 dispatch names the story, its Winslow session and your agent name, `glossary-writer`.
 
 Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `write-entries`. Each signal of the task names its files in its context: `instructions` and `rules`, which every book
-shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in full before
-anything else. Where they differ, this book's come first.
-
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
+check passes. Your task is `write-entries`. Each signal of the task names its files in its context: `instructions` and
+`rules`, which every book shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in
+full before anything else. Where they differ, this book's come first.
 
 The story's texts are finished and reviewed. In a text you add the link of a binding and change nothing else.
 

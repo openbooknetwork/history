@@ -16,8 +16,6 @@ Work as `agents/winslow.md` says: your tasks are the ones that name you as their
 check passes. Your task is `review-claims`. Its file, `workflows/plan/tasks/research_reviewer/review_claims.md`, says
 what to read first, what you look for, how much you check in full, how you write your review and what your report holds.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 "Fixing while you review" in `agents/reviews.md` holds for you. A claim that says more than its quote, a wrong standing
 or a loose pointer you put right in the claims file yourself. A claim that needs the sources searched again, such as a
 second account to find, is a failure for the researcher, with what you found.

@@ -9,6 +9,7 @@ steps for finding, checking and adding an image, with these differences:
 - **Add to the book.** Run `./node_modules/.bin/harita image` without `--story`: an entry's image is the book's,
   under `content/shared/images/`.
 - **The list** is the file the context names under `images`, `.plan/glossary/images.yaml`.
-- **The review.** Answer it as "When your work is reviewed" in `agents/reviews.md` says.
+- **Placeholders.** `agents/placeholders.md` says what an image's placeholder is.
+- **The review.** Answer it as `agents/making.md` says.
 
 Write the image folders, your queries file and your list.

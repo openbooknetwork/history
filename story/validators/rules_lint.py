@@ -4,7 +4,7 @@ judge. Run from the repo root:
 
     python -m story.validators.rules_lint <story> [section number ...]
 
-It prints each fault as an entry of the fault list of agents/report.md, with the id <list>-rules-lint-<n>, or ok
+It prints each fault as an entry of a fault list, with the id <list>-rules-lint-<n>, or ok
 where there is none, and ends with status 1 where there are faults. `lint` gives the faults to a task.
 
 It reads its YAML with story/yamlread.py and prints the fault list with PyYAML.

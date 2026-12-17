@@ -11,15 +11,17 @@ Read these first, together in one turn:
 - `content/<story>/.plan/research.md`: what the sources say per section. Each line names the file its quote was
   read in, under `content/<story>/.wikipedia/` or `.references/`.
 - `content/<story>/.plan/names.md` and `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 - Every page of the story in folder order: `page.yaml` and `text/en.md`, and each battle's `battle.yaml`.
 
 Leave the section plans unread.
 
 ## What you look for
 
-- **Truth.** Each date, name and figure of a text is in a source file. For each claim the story turns on, open
-  the files that tell it and read the passages yourself: the digest's line is another agent's reading. The
-  `sources` of a `page.yaml` are the works its text rests on.
+- **Truth.** Each date, name and figure of a text is in a source file. For each claim the story turns on, open the files
+  that tell it and read the passages yourself: the digest's line is another agent's reading. `uv run python -m
+  story.tools.find_in_sources <story> --out <a file of your own> "<words>" "<file>:<first>-<last>"` finds every term and
+  prints every range in one call. The `sources` of a `page.yaml` are the works its text rests on.
 - **Doubt.** What the sources leave open is open in the story, in the words "Who says it" in `agents/text.md`
   gives: a wording true for every account, or "by one account". No one who reports a thing is named outside a
   page's notes, on a card neither ("Notes" in `agents/text.md`). A text, a card or a map that settles a `disputed`
@@ -47,13 +49,13 @@ Leave the section plans unread.
 3. **Build.** Run `./node_modules/.bin/harita check <story>` and
    `./node_modules/.bin/harita build --strict --story <story>`. Where the strict build fails only on objects the
    store lacks, the story is not uploaded yet: build again with `--no-store`, and say so in your report. That is
-   no fault of a producer. Where your dispatch says the images are found later, build without `--strict`, as
-   "Image placeholders" in `agents/report.md` says.
+   no fault of a producer. Where your dispatch says the images are found later, build without `--strict`: the
+   build is good where each warning it prints is of an image that waits, and any other warning is a fault.
 
 ## The review
 
-Fix what you can and write each round as `agents/reviews.md` says, from "Fixing while you review" to "A later
-round", with these changes for an audit of the whole story:
+Fix what you can and write each round as `agents/reviews.md` says, and check each change of yours as
+`agents/build-fixes.md` says, with these changes for an audit of the whole story:
 
 - A doubt the text settled that a clause leaves open is also yours to fix.
 - A fault you cannot fix goes to its producer as a failure: a zone or a route to draw again, a battle's phases, an

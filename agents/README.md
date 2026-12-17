@@ -10,8 +10,11 @@ The notes are split by job. Read the file of each job you were given.
 | Gather, plan from or check the sources | `agents/evidence.md` |
 | Work on the tasks of a Winslow workflow | `agents/winslow.md` |
 | Take a story over from another machine, or hand it on | "Packs" in `agents/overseer.md` |
-| Keep your turns few, fix what you find, and report | `agents/report.md` |
-| Review another agent's work in Winslow, or answer such a review | `agents/reviews.md` |
+| Make work that a reviewer reads, and answer its review | `agents/making.md` |
+| Review another agent's work in Winslow | `agents/reviews.md` |
+| Check a fix you made of the build's or the glossary's work | `agents/build-fixes.md` |
+| Meet an image placeholder in a page, a text or a card | `agents/placeholders.md` |
+| Start an agent by hand, or work as one: its dispatch and its report | `agents/by-hand.md` |
 | Build or change pages: maps, battles and zones | `agents/pages.md` |
 | Write or edit a page's English text | `agents/text.md` |
 | Find, add or change images | `agents/images.md` |

@@ -20,5 +20,5 @@ each in full before anything else:
 The instructions write commands as `kitap <args>`. In this book run them as `./node_modules/.bin/harita <args>`, from
 the repo root.
 
-Your prompt is the block of "The dispatch" in `agents/report.md`, and your task is `review`. End with the block of "The
+Your prompt is the block of "The dispatch" in `agents/by-hand.md`, and your task is `review`. End with the block of "The
 report" there.

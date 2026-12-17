@@ -17,7 +17,5 @@ Work as `agents/winslow.md` says: your tasks are the ones that name you as their
 check passes. Your task is `draw-zones`. Its file, `workflows/build/tasks/map_keeper/draw_zones.md`, says what to read
 first, gives the steps, and says how you answer the map auditor's review.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 Write only the story's zones, their `zones.yaml` entries, their generator and the fetched files of `.plan/ground/`. The
 generator writes `ground.yaml`: never edit it by hand.

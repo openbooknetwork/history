@@ -8,10 +8,9 @@ What you look for is sozluk's, in the file the context names under `instructions
   `uv run python -m story.tools.find_in_sources <story> "<words>"` finds a passage.
 - **Images.** Check them as `workflows/build/tasks/fact_checker/check_images.md` has a fact checker check a
   section's, with the entry's text in the place of the plan's `text.yaml`.
-- **The round.** Fix as "Fixing while you review" in `agents/reviews.md` says, and write each round as that file
-  says, from "Fixing while you review" to "A later round".
-- **Naming your change.** After your last edit of a producer's work, name your change with the line for that
-  producer, as "Naming your change" there says:
+- **The round.** Fix and write each round as `agents/reviews.md` says.
+- **Naming your change.** After your last edit of a producer's work, name and check your change with the line for
+  that producer, as `agents/build-fixes.md` says:
 
   ```
   uv run python -m story.fingerprint <story> entries --since <fingerprint> --round <write>

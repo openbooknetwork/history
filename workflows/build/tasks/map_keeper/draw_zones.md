@@ -59,15 +59,13 @@ Read these in full first:
    run the generator so the zone is yours again, and keep the pair apart with `./node_modules/.bin/harita zones
    --apart <zone> <zone> --why <text>`, where the text names what the review found.
 
-Where the task says the zones lack something, the context lists under `lacks` each thing that is missing.
-
 Write only the story's zones, their `zones.yaml` entries, their generator and the fetched files of
 `.plan/ground/`. `ground.yaml` is the generator's and is never edited by hand.
 
 ## The review
 
-A map auditor checks your zones against the sources. Answer its review as "When your work is reviewed" in
-`agents/reviews.md` says, and put each failure right in the generator or in `zones.yaml`.
+A map auditor checks your zones against the sources. Answer its review as `agents/making.md` says, and put each failure
+right in the generator or in `zones.yaml`.
 
 ## Your report
 

@@ -13,7 +13,7 @@ section's number, and each entry has a `changed`.
 
 Where every `changed` says "nothing changed", nothing is left to read: write the round, a passing file for each
 section, and report. Of the guides you need "A round" alone:
-`awk '/^## /{p=/A round/} p' agents/reviews.md`.
+`awk '/^## /{p=/A round$/} p' agents/reviews.md`.
 
 In any other case, read these first:
 
@@ -22,7 +22,7 @@ In any other case, read these first:
 
   ```
   awk '/^## /{p=!/basis of a drawing/} p' agents/evidence.md
-  awk '/^## /{p=/Fixing while|Check your own|Where a fix|A round|A later round/} p' agents/reviews.md
+  cat agents/reviews.md agents/build-fixes.md
   ```
 
 Then read of each section what its `changed` asks for:
@@ -67,7 +67,7 @@ changes: [revise-fact]
 - ```
   uv run python -m story.fingerprint <story> texts <number> --since <fingerprint> --round <write>
   ```
-  The line of "Naming your change", to run for each section you changed, after your last edit. `<fingerprint>` is the
+  The line of "Naming your change" in `agents/build-fixes.md`, to run for each section you changed, after your last edit. `<fingerprint>` is the
   one the context gave for the section before your first edit, and `<write>` the path under `write`. Where it prints
   "not checked", put right what it lists and run it again. Then copy its `after` and `changes` lines into the section's
   file as they are. Where it prints "no change", write neither.
@@ -85,7 +85,7 @@ changes: [revise-fact]
 
 - Fix a fact as its source gives it, in the book's own words, and leave the wording to the wording seat. A fault you
   cannot fix so goes to the section's writer as a failure.
-- Do every step of "Check your own change": the wording seat reads your change, and nobody reads it for its facts
+- Do every step of "Check your own change" in `agents/build-fixes.md`: the wording seat reads your change, and nobody reads it for its facts
   after you.
 
 ## Done

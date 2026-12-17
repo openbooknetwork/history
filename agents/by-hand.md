@@ -1,0 +1,44 @@
+# Agents started by hand
+
+No workflow holds the work of the `name-finder`, the `glossary-name-finder`, the `translator`, the
+`translation-reviewer`, the `glossary-translator` and the `glossary-translation-reviewer`. The overseer, or a person,
+starts each with the block of "The dispatch" as its whole prompt, and it ends with the block of "The report".
+
+## The dispatch
+
+An agent started by hand gets this block as its whole prompt. It needs no code fence.
+
+```yaml
+story: alexander-the-great
+section: all              # all, for an agent that works on the whole story
+pages: [the-danube]       # only where the work is named pages and no others
+lang: tr                  # only for an agent that works in one language
+names: [Constantinople]   # only for a name finder that looks up named names
+step: translation         # the step's name, as "Steps" in agents/overseer.md lists them
+task: translate           # one word from the list in the role's definition
+note: The Turkish names file was checked on 2 March.    # optional
+```
+
+The block points and does not paste. It holds no rule, which is in `rules.md`, and no list of files to read, which
+your definition gives. `note` states a fact about this one dispatch that no file holds. It is one sentence, and it
+tells you nothing to do.
+
+## The report
+
+An agent started by hand ends with this block and at most ten lines after it.
+
+```yaml
+step: translation       # the step and the task of your dispatch
+task: translate
+status: pass            # pass, faults or blocked
+changed_files: []       # each file of the book this run wrote or changed
+unresolved: []          # each question the sources leave open, and each choice that waits for the user
+stale: []               # each file built from something this report changes or finds wrong
+```
+
+`status` is `pass` when the work is done and nobody else has to act, `faults` when another agent's file has to
+change, and `blocked` when the work could not be done: a file is missing, or a source is unread.
+
+The ten lines hold what your definition asks for. Name a file by its path, and do not copy what it holds. An
+answer you gave to a question the sources leave open goes under `unresolved`, with the answer and what it rests
+on.

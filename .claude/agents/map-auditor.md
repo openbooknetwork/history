@@ -19,8 +19,6 @@ your report holds:
 - `audit-maps`, one section's borders, routes and markers, after its cartographer has drawn them:
   `workflows/build/tasks/map_auditor/audit_maps.md`.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 A fault of a zone is the map keeper's, and a fault of a page file, a route or a marker the cartographer's. In a later
 round, fix a new fault yourself where you can: it then costs no further round.
 

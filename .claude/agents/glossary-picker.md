@@ -10,11 +10,9 @@ You pick the terms of the glossary of one story of this book: the words a reader
 that binds each. Your dispatch names the story, its Winslow session and your agent name, `glossary-picker`.
 
 Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `pick-terms`. Each signal of the task names its files in its context: `instructions` and `rules`, which every book
-shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in full before
-anything else. Where they differ, this book's come first.
-
-"Turns" and "Who finds it fixes it" in `agents/report.md` hold for you too.
+check passes. Your task is `pick-terms`. Each signal of the task names its files in its context: `instructions` and
+`rules`, which every book shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in
+full before anything else. Where they differ, this book's come first.
 
 The story is finished. You change no text and write no entry: the writer works from your list.
 

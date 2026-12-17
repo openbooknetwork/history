@@ -75,8 +75,10 @@ not run already. In a cloud session it runs before you start, and you never star
 `agents/cloud.md` says what keeps it up. Then run the launcher for each workflow in turn, from the repo root:
 
 ```
-uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"    # your own machine only, and only where none answers
-uv run python launcher.py <workflow> <story> [--session <id>] [--note "<one line for every agent>"]
+# on your own machine only, and only where none answers:
+uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"
+uv run python launcher.py <workflow> <story> [--session <id>] [--note "<a line for every agent>"] \
+    [--rulings "<a line for the overseer's agent alone>"]
 ```
 
 `--images later` starts a `build` that finds no image, as "A build that finds its images later" below says. The
@@ -231,7 +233,9 @@ Where images cannot be fetched, as in a cloud session, start the build with `--i
   fault, and the workflow is done when every other task is completed.
 - The pages keep their placeholders, each a hatched box with its name. No file of `.plan/images/` is written: a
   section with no list is a section nobody searched. `none` in a list still means searched, and nothing fits.
-- Every agent's dispatch says so, and "Image placeholders" in `agents/report.md` says what follows from it.
+- Every agent's dispatch says so, and `agents/placeholders.md` says what follows from it. An agent whose task's
+  file names `build --strict` builds without `--strict`: the build is good where each warning it prints is of an
+  image that waits, and any other warning is a fault. The story is not put on the main page, and has no cover.
 - Before the launcher's first run of `build`, write `draft: true` into `content/<story>/story.yaml`. A build of
   the book, and a dev server that names no story, then leave the story out. `--story <story>` still builds it.
 - It passes `story` where `./node_modules/.bin/harita build --story <story>`, without `--strict`, prints no
@@ -334,7 +338,7 @@ work as it stood at the last pack: pack again after the last launcher run, or th
 ### Translations
 
 No workflow holds these two steps. Start their agents yourself with the Agent tool, each with the block of "The
-dispatch" in `agents/report.md` as its whole prompt.
+dispatch" in `agents/by-hand.md` as its whole prompt.
 
 - **`name-forms`.** For each language of `languages` in `site.yaml` after `en`, dispatch one `name-finder` with
   the story id and the language. They run at once, since each language has its own files. A name it leaves

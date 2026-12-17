@@ -7,7 +7,8 @@ when each is done.
 ## Your tasks
 
 Your dispatch names the story, the Winslow session and your agent name, such as `section-writer-040`. Your tasks
-are the ones that name you as their agent.
+are the ones that name you as their agent. In a task's file `<story>` is the story's folder name, and `<number>` the
+number of a section, such as `040`: the `section` of the context, in a task of one section.
 
 The dispatch gives their keys, in the line "Your task keys", and the asks: for each task that asked for work when
 you were started, one line of JSON with its `key`, its `message` and its `context`. These are the task's
@@ -30,7 +31,8 @@ filter matches a name that contains yours, so keep the keys whose `agent_name` i
   where the task's instructions say its run can be repeated.
 
 Both return a batch id. `batch` with the session and that id gives each task of the batch its `status`, its
-`signal_message` and its `signal_context`. Ask again while the batch's own `status` is not `FINISHED`.
+`signal_message` and its `signal_context`. Ask again while the batch's own `status` is not `FINISHED`. To wait, ask
+`batch` again: a command that only sleeps is refused.
 
 ## What each status asks of you
 
@@ -56,7 +58,7 @@ instructions say how to do the work: follow them, and nothing else decides what 
    where one of these holds:
    - the dispatch has no asks;
    - the line's context or message was cut for its length;
-   - the folder that the context names under `write` exists already.
+   - the folder that the context names under `write` exists already: `ls -d <write> 2>/dev/null` prints it.
 
    From your first check on, Winslow's answer replaces every line of the dispatch.
 3. Take the first task that is not completed, and do what its status asks.

@@ -125,8 +125,8 @@ land and stay apart go into `content/shared/zones/apart.yaml` with `./node_modul
 
 ## Checking a story
 
-A marker or a card can hold an image placeholder, which the check reports as unknown: "Image placeholders" in
-`agents/report.md` says what it is and how to run the check past it. A task whose file says to take no capture
+A marker or a card can hold an image placeholder, which the check reports as unknown: `agents/placeholders.md`
+says what it is and how to run the check past it. A task whose file says to take no capture
 and start no server skips steps 2 and 3.
 
 1. `./node_modules/.bin/harita check <story> [page ids]` reads the pages, texts, images, markers, battles, routes
@@ -148,15 +148,5 @@ and start no server skips steps 2 and 3.
    caught a page while a dev server was rebuilding it.
 
 A story is done when the check prints ok and `./node_modules/.bin/harita build --strict --story <story>` builds
-it. A story whose images are found later builds without `--strict`, as "Image placeholders" in
-`agents/report.md` says. `npm run build -- --strict` builds every story of the book and takes far longer.
-
-## Agents working in parallel
-
-Give each agent its own page folders and the battle folders of its pages. A story's `i18n/<lang>.yaml` takes one
-writer at a time, because two agents saving the same file lose one agent's lines. So each agent writes its
-translations beside it, to `content/<story>/.i18n-parts/<agent>.<lang>.yaml`, with flat keys such as
-`pages.<id>.title`. A battle's strings go straight into the battle folder's `i18n/tr.yaml`.
-
-Once every agent is done, `uv run python -m story.tools.merge_parts <story> i18n` merges these files and deletes them.
-`./node_modules/.bin/harita i18n tr --story <story>` then lays the catalogue out again.
+it. A story whose images are found later builds without `--strict`, as "A build that finds its images later" in
+`agents/overseer.md` says. `npm run build -- --strict` builds every story of the book and takes far longer.

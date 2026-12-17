@@ -9,6 +9,7 @@ Read these first:
 - `agents/text.md`, above all "The story moves forward" and "A battle with phase pages", "Across pages" and
   "The reader can follow" in "What matters, in order".
 - `content/<story>/.plan/names.md` and `content/<story>/.plan/rules.md`.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 
 Leave the plans and the sources unread: the reader has only the pages.
 
@@ -37,7 +38,8 @@ Fix a fault yourself where new words alone put it right, every date, figure, nam
 later" cut, a title that names the end, a clause that tells an earlier page again, a missing link between two
 pages. Make the fix in the producer's file, or in the script that writes it where its first line says one does,
 and run the script. List each fix in that producer's file under `fixed`, as "Fixing while you review" in
-`agents/reviews.md` says, and write the two lines of your change as "Naming your change" there says:
+`agents/reviews.md` says, and write the two lines of your change as "Naming your change" in `agents/build-fixes.md`
+says:
 
 ```yaml
 fixed:

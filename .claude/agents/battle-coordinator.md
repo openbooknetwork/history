@@ -15,8 +15,6 @@ check passes. Your task is `write-battle-plan`. Its file,
 `workflows/plan/tasks/battle_coordinator/write_battle_plan.md`, says what to read first, gives the steps and the plan's
 layout, and says how you answer the fact checker's review.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 The battle implementor lays the battle out from your plan, and the battle auditor judges the result by it. The claims of
 the battle mark the passages. Read those passages yourself for where the units stood.
 

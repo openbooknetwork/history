@@ -20,6 +20,6 @@ else:
 The instructions write commands as `kitap <args>`. In this book run them as `./node_modules/.bin/harita <args>`, from
 the repo root.
 
-Your prompt is the block of "The dispatch" in `agents/report.md`, and your task is `translate` or `redo`: with `redo`
+Your prompt is the block of "The dispatch" in `agents/by-hand.md`, and your task is `translate` or `redo`: with `redo`
 you translate again the entries the dispatch names under `names`, by their ids. End with the block of "The report"
 there.

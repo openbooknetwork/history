@@ -10,11 +10,9 @@ You review the glossary of one story of this book: its entries, the words bound 
 dispatch names the story, its Winslow session and your agent name, `glossary-reviewer`.
 
 Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `review-entries`. Each signal of the task names its files in its context: `instructions` and `rules`, which every book
-shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in full before
-anything else. Where they differ, this book's come first.
-
-"Turns" and "Who finds it fixes it" in `agents/report.md` hold for you too.
+check passes. Your task is `review-entries`. Each signal of the task names its files in its context: `instructions` and
+`rules`, which every book shares (sozluk), then `book_instructions` and `book_rules`, this book's own. Read the four in
+full before anything else. Where they differ, this book's come first.
 
 Who finds a fault fixes it: you put right what you can from where you stand, in the entry, the binding or the
 caption, and name your change as your task's files say. What you cannot is a failure in your review.

@@ -55,7 +55,7 @@ Write only `pages.yaml` and `built-from.yaml`.
 ## The review
 
 The editor reads every page list together and writes a review, with one file for each section. Answer the file of
-your section as "When your work is reviewed" in `agents/reviews.md` says, and put each failure right in
+your section as `agents/making.md` says, and put each failure right in
 `pages.yaml`.
 
 ## Your report

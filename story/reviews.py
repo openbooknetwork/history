@@ -283,7 +283,7 @@ def unchecked(reviewer):
                 states = _states(reviewer) if states is None else states
                 if states.get(producer.identity_key) is ReviewState.REVIEW:
                     found[str(file.path)] = ["the file lists fixes and has no `after`: run the command of "
-                                             "\"Naming your change\" and copy its lines"]
+                                             "\"Naming your change\" in agents/build-fixes.md and copy its lines"]
             continue
         now = producer.review_fingerprint()
         # the answer stands while the round file and the work do: the agent puts a `did` right in the file

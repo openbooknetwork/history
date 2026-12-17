@@ -16,6 +16,7 @@ Read these first:
   `content/<story>/.plan/research/<number>.yaml`, and the files they quote, at what they say of borders, marches
   and places.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 
 ## What you look for
 
@@ -78,12 +79,12 @@ Read these first:
 
 ## The review
 
-Fix what you can and write each round as `agents/reviews.md` says, from "Fixing while you review" to "A later
-round". A marker's note or icon, a route's name, a zone's name, a page's date line and a zone missing from a
-page's list are yours to fix, and so is a marker that stands a few kilometres off: put the point the plan or the
-source gives. A border or a route's line is drawing, which you cannot do from where you stand. Every fault you do
-not fix goes into your review, and the cartographer puts it right. Each failure has what it `says`, the `page` it
-is about, and the line of the source it goes against. Maps that pass have `failures: []`:
+Fix what you can and write each round as `agents/reviews.md` says, and check each change of yours as
+`agents/build-fixes.md` says. A marker's note or icon, a route's name, a zone's name, a page's date line and a zone
+missing from a page's list are yours to fix, and so is a marker that stands a few kilometres off: put the point the plan
+or the source gives. A border or a route's line is drawing, which you cannot do from where you stand. Every fault you do
+not fix goes into your review, and the cartographer puts it right. Each failure has what it `says`, the `page` it is
+about, and the line of the source it goes against. Maps that pass have `failures: []`:
 
 ```yaml
 failures:

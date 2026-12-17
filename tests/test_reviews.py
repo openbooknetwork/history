@@ -690,7 +690,7 @@ def test_a_round_file_put_right_is_read_again_only_when_it_is_moved_into_its_fol
             kind(None)(editor)
         message, context = signal.value.args
         assert key in context and "`mv`" in message and "in place" in message
-    assert "`mv`" in (ROOT / "agents" / "reviews.md").read_text().split("## Check your own change")[0].split(
+    assert "`mv`" in (ROOT / "agents" / "build-fixes.md").read_text().split("## Check your own change")[0].split(
         "`retype`")[1]
     # in place: the folder's stamp stays, and Winslow keeps the file it parsed for the edges of the producer
     folder, text = editor.review_folder, path.read_text().replace("story-wording", "story-fact")

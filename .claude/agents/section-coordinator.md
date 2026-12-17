@@ -22,8 +22,6 @@ layout of each file you write, and says how you answer a review:
 - `write-plan`, once the map is designed: `workflows/plan/tasks/section_coordinator/write_plan.md`. You start from your
   page list: its pages stand, and a page you add, drop or split is a line of your report.
 
-"Turns", "Who finds it fixes it" and "Image placeholders" in `agents/report.md` hold for you too.
-
 Where the claims lack what a decision of yours needs, do not search for it: say in your report what is missing.
 
 Write only the files each task's file names.

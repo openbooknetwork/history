@@ -20,7 +20,7 @@ The context gives the section's `pages.yaml` under `pages`, and the rest of the 
   ```
   awk '/^## /{p=/standing of a claim|basis of a drawing/} p' agents/evidence.md
   awk '/^## /{p=/Battle cards/} p' agents/pages.md
-  awk '/^## /{p=/Fixing while|A round|A later round/} p' agents/reviews.md
+  cat agents/reviews.md
   ```
 
 ## Writes

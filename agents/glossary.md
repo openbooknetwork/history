@@ -13,8 +13,8 @@ The shared rules write `kitap <args>`. In this book run `./node_modules/.bin/har
 
 ## Who finds it fixes it
 
-As everywhere in this book (`agents/report.md`). The reviewer names each change it makes of a producer's work, as
-"Naming your change" in `agents/reviews.md` says.
+As everywhere in this book: rule 5 of `AGENTS.md`. The reviewer names each change it makes of a producer's work,
+as "Naming your change" in `agents/build-fixes.md` says.
 
 ## Which words get an entry
 

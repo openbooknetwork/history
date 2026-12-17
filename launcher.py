@@ -4,7 +4,7 @@ own, which ends when its work is done. Run from the root of the repository, with
 
     uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"
     uv run python launcher.py <workflow> <story> [--session <id>] [--every 20] [--most 8] [--dry-run]
-                              [--images later]
+                              [--images later] [--note <line>] [--rulings <line>]
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
 agent name that has a task in ACTION_REQUIRED and no agent at work. A role's tools and model are those of its file
@@ -153,8 +153,10 @@ def round_folders(namespace, keys):
 
 
 class Launcher:
-    def __init__(self, call, workflow, story, session, dry, note, most=None, alone=()):
+    def __init__(self, call, workflow, story, session, dry, note, most=None, alone=(), rulings=None):
         self.call, self.story, self.session, self.dry, self.note = call, story, session, dry, note
+        # a line for the overseer's agent alone, such as who gives the rulings: another agent that read it would rule
+        self.rulings = rulings
         # the most agents at work at once, or None for no limit: each builds the story, and a small machine has
         # memory for a few builds only
         self.most = most
@@ -203,6 +205,7 @@ class Launcher:
                     "when you are done."
         dispatch += f"\n\n{asks_block(keys, asks, at)}"
         dispatch += f"\n\n{self.note}" if self.note else ""
+        dispatch += f"\n\n{self.rulings}" if self.rulings and role == "overseer" else ""
         if self.dry:
             print(f"would start {name} ({role}) with:\n  " + dispatch.replace("\n", "\n  "), flush=True)
             return
@@ -351,8 +354,8 @@ class Launcher:
 
 
 IMAGES_LATER = ("The images of this story are found later, in another build: no image is searched, placed or judged "
-                "in this one. A placeholder is no fault, and no build of yours is `--strict`, as \"Image "
-                "placeholders\" in `agents/report.md` says.")
+                "in this one. A placeholder is no fault, and no build of yours is `--strict`, as "
+                "`agents/placeholders.md` says.")
 
 
 def start_values(workflow, story, images=None):
@@ -385,7 +388,8 @@ async def main():
     parser.add_argument("--session", help="the id of a running session; by default a new one starts")
     parser.add_argument("--every", type=int, default=20, help="seconds between two rounds")
     parser.add_argument("--dry-run", action="store_true", help="one round that says which agents it would start")
-    parser.add_argument("--note", help="a line every agent gets in its dispatch, such as who gives the rulings")
+    parser.add_argument("--note", help="a line every agent gets in its dispatch")
+    parser.add_argument("--rulings", help="a line the overseer's agent alone gets, such as who gives the rulings")
     parser.add_argument("--most", type=int, help="the most agents at work at once; by default no limit")
     parser.add_argument("--images", choices=["find", "later"],
                         help="for a new session of `build`: `later` builds the story with its placeholders")
@@ -415,7 +419,7 @@ async def main():
                                   f"{'later' if later else 'now'}, as it was started", flush=True)
                         note = with_images(args.note, later)
                         launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, note, args.most,
-                                            args.alone)
+                                            args.alone, args.rulings)
                     launcher.call = call
                     while await launcher.round() and not args.dry_run:
                         await asyncio.sleep(args.every)

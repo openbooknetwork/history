@@ -11,6 +11,7 @@ Read these in full first:
   card.
 - Each page's `page.yaml` and `text/en.md`, and the `battle.yaml` of its card, for what an image has to show.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 
 ## Steps
 
@@ -48,7 +49,7 @@ file and your section's list.
 
 ## The review
 
-A fact checker checks your images. Answer its review as "When your work is reviewed" in `agents/reviews.md` says,
+A fact checker checks your images. Answer its review as `agents/making.md` says,
 and put each failure right with another image or a caption put right.
 
 ## Your report

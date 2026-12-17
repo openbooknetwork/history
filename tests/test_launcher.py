@@ -169,6 +169,15 @@ def test_a_note_follows_the_asks(local, capsys):
     assert said.index("Your task keys") < said.index("never these lines.") < said.index("The overseer gives")
 
 
+def test_the_rulings_reach_the_overseer_alone(local, capsys):
+    roster = [{**task, "groups": ["overseer"]} for task in ROSTER]
+    for groups, told in ((None, False), (["overseer"], True)):
+        one = a_launcher(roster=ROSTER if groups is None else roster, dry=True)
+        one.rulings = "The user is away: the rulings are yours."
+        asyncio.run(one.round())
+        assert ("The user is away" in capsys.readouterr().out) is told
+
+
 def test_long_contexts_give_way_under_the_cap():
     asks = [{"key": f"check-texts-{n}", "message": f"message {n}", "context": {"failures": "é" * (20_000 + n)}}
             for n in range(7)]

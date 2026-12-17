@@ -12,6 +12,7 @@ Read these first:
   `hands_on`.
 - Every page of the story in folder order.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 
 ## What you look for
 
@@ -37,9 +38,10 @@ Read these first:
 
 ## The review
 
-Fix what you can and write each round as `agents/reviews.md` says, from "Fixing while you review" to "A later
-round". The texts have other reviewers, who do not see a fix of yours: fix only wording that changes no fact, such
-as a second introduction cut to a clause, and send a fix that would touch a fact to the writer as a failure.
+Fix what you can and write each round as `agents/reviews.md` says, and check each change of yours as
+`agents/build-fixes.md` says. The texts have other reviewers, who do not see a fix of yours: fix only wording that
+changes no fact, such as a second introduction cut to a clause, and send a fix that would touch a fact to the writer as
+a failure.
 
 Each fault you do not fix goes into the file of the section or the battle that should change, with the page and
 what it should do. A fault of a plan, a map or an image goes into your report. A writer's fix goes through the fact

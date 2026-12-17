@@ -65,5 +65,5 @@ Read these first:
 
 Write only `i18n/names/<lang>.yaml` and `content/<story>/names-<lang>.urls`. That is your own work.
 
-Your prompt is the block of "The dispatch" in `agents/report.md`, and your task is `find` or `add`: with `add` you
+Your prompt is the block of "The dispatch" in `agents/by-hand.md`, and your task is `find` or `add`: with `add` you
 look up the names the dispatch's `names` gives. End with the block of "The report" there.

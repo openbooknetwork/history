@@ -11,6 +11,7 @@ Read these first:
   and each phase page's `page.yaml` and `text/en.md`.
 - `content/punic-wars/.plans/README.md`, how a battle is laid out by its generator.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
+- `agents/placeholders.md`, what an image's placeholder is and how to check past it.
 
 ## What you look for
 
@@ -35,10 +36,10 @@ Read these first:
 
 ## The review
 
-Fix what you can and write each round as `agents/reviews.md` says, from "Fixing while you review" to "A later
-round". Each fault you do not fix goes into your review, with the file and the line or the capture that shows it,
-what is wrong, and the line of the source it goes against. A fault of the card goes into your report: the card is
-the battle coordinator's. Each failure names the `page` it is about, where it is about one. A battle that passes
+Fix what you can and write each round as `agents/reviews.md` says, and check each change of yours as
+`agents/build-fixes.md` says. Each fault you do not fix goes into your review, with the file and the line or the capture
+that shows it, what is wrong, and the line of the source it goes against. A fault of the card goes into your report: the
+card is the battle coordinator's. Each failure names the `page` it is about, where it is about one. A battle that passes
 has `failures: []`:
 
 ```yaml

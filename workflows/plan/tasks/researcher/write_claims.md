@@ -83,10 +83,10 @@ The research reviewer holds these rules on your claims.
 
 ## The review
 
-A reviewer reads your claims and writes a review file. Answer it as "When your work is reviewed" in
-`agents/reviews.md` says. Each failure has what it `says` and the `claim` or the `page` it is about. Put each right
-in your claims file: correct the claim, or add the claim or the second quote it asks for. Where you hold that a
-claim is right as it stands, or your search found nothing more, leave the claim unchanged and reply:
+A reviewer reads your claims and writes a review file. Answer it as `agents/making.md` says. Each failure has what it
+`says` and the `claim` or the `page` it is about. Put each right in your claims file: correct the claim, or add the
+claim or the second quote it asks for. Where you hold that a claim is right as it stands, or your search found nothing
+more, leave the claim unchanged and reply:
 
 ```yaml
 failures:
@@ -98,8 +98,6 @@ actioned: true
 
 Put a `reply` in double quotes, with a `\"` for a double quote inside. A colon in the words then does no harm.
 `actioned: true` says: my work stands as it is for these failures.
-
-Where the task says the claims lack something, the context lists under `lacks` each thing that is missing.
 
 ## Your report
 

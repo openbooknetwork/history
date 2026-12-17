@@ -1,4 +1,4 @@
-Bosna Kralı Stefan Tomašević, Kasım 1461’de [Yayçe’de](@jajce-may-1463) Papa II. Pius’un gönderdiği tacı giyer. 1462 baharında Matyas Korvin’le barışır ve ona padişaha haraç ödemeyi bırakacağına söz verir, Haziran 1462’de de haracı reddeder. Halkokondilis’in anlattığına göre padişahın elçisine haraç için ayrılan parayı gösterir ve bu parayı savaşa harcamayı yeğleyeceğini söyler. Matyas, İskender Bey ve Raguzalılar yardım sözü verir, ama hiçbir yardım gelmez.
+Bosna Kralı Stefan Tomašević, Kasım 1461’de [Yayçe’de](@jajce-may-1463) Papa II. Pius’un gönderdiği tacı giyer. 1462 baharında Matyas Korvin’le barışır ve ona padişaha haraç ödemeyi bırakacağına söz verir, Haziran 1462’de de haracı reddeder. Bir anlatıya göre padişahın elçisine haraç için ayrılan parayı gösterir ve bu parayı savaşa harcamayı yeğleyeceğini söyler.\* Matyas, İskender Bey ve Raguzalılar yardım sözü verir, ama hiçbir yardım gelmez.
 
 @image tomasevic-donor-39133e
 
@@ -7,3 +7,7 @@ Bosna Kralı Stefan Tomašević, Kasım 1461’de [Yayçe’de](@jajce-may-1463)
 Esir kral komutanlarına teslim olmalarını emreder ve bir hafta içinde 70’ten fazla kasaba kapılarını açar. Mehmed kendini Mahmud Paşa’nın sözüyle bağlı saymaz, 25 Mayıs 1463’te Stefan Tomašević, amcası Radivoj ve kuzeni Tvrtko ile birlikte Yayçe yakınındaki bir alanda başı vurularak öldürülür ve Bosna Krallığı sona erer. Mehmed Milodraž’da Bosna Fransiskenlerine, imparatorluk içinde serbestçe dolaşmalarını, kiliselerini ve manastırlarını korumalarını sağlayan Milodraž Ahidnamesi’ni verir, Bosna da bir Osmanlı sancağı olur.
 
 @image ahdname-milodraz-451a97
+
+### Notlar
+
+\* Halkokondilis.

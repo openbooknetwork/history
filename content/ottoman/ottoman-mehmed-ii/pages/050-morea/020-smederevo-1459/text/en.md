@@ -4,6 +4,10 @@ After the Morea campaign Mehmed meets Mahmud at [Skopje](@skopje-1458). A Hungar
 
 @image golubac-fortress-b1d2af
 
-Mehmed regards Serbia as his vassal and the new despot as a breach of his rights. He marches from [Sofia](@sofia-1459) in June 1459, and when he appears before Smederevo the Serbs of the town bring him its keys. Stephen surrenders the fortress on 20 June by Fine’s account, or in early July by another, and flees to Bosnia, and by the end of 1459 the other Serbian castles have surrendered and the Serbian Despotate has come to an end. In 1460 Ali Bey Mihaloğlu takes Michael Szilágyi, the uncle of King Matthias, prisoner at [Baziaș](@bazias-1460) on the Danube, and the Ottomans put him to death.
+Mehmed regards Serbia as his vassal and the new despot as a breach of his rights. He marches from [Sofia](@sofia-1459) in June 1459, and when he appears before Smederevo the Serbs of the town bring him its keys. Stephen surrenders the fortress on 20 June by one account, or in early July by another,\* and flees to Bosnia, and by the end of 1459 the other Serbian castles have surrendered and the Serbian Despotate has come to an end. In 1460 Ali Bey Mihaloğlu takes Michael Szilágyi, the uncle of King Matthias, prisoner at [Baziaș](@bazias-1460) on the Danube, and the Ottomans put him to death.
 
 @image smederevo-kunike-2b7757
+
+### Notes
+
+\* Fine for 20 June.

@@ -4,6 +4,10 @@ The Ottomans plunder the Mat valley and camp on the plain of Albulena (Ujëbardh
 
 @image mat-river-ead8ab
 
-On 2 September 1457 Skanderbeg attacks the camp with his army split into three groups. The Ottomans are taken by surprise and flee, and Babinger puts their losses at 15,000 killed and 15,000 taken prisoner, with 24 standards and the whole camp. Hamza is captured and sent as a prisoner to Naples, and Isak Bey escapes. When an Ottoman envoy comes to ransom the prisoners and asks for a truce, Skanderbeg demands Svetigrad and Berat, and Mehmed refuses. On 23 December 1457 Pope Calixtus III names Skanderbeg captain general of the Curia in the war against the Ottomans.
+On 2 September 1457 Skanderbeg attacks the camp with his army split into three groups. The Ottomans are taken by surprise and flee, and by one count they lose 15,000 killed and 15,000 taken prisoner,\* with 24 standards and the whole camp. Hamza is captured and sent as a prisoner to Naples, and Isak Bey escapes. When an Ottoman envoy comes to ransom the prisoners and asks for a truce, Skanderbeg demands Svetigrad and Berat, and Mehmed refuses. On 23 December 1457 Pope Calixtus III names Skanderbeg captain general of the Curia in the war against the Ottomans.
 
 @image calixtus-iii-sano-40f67a
+
+### Notes
+
+\* Figures: Babinger.

@@ -7,3 +7,7 @@ Stefan Osmanlıların önündeki toprakları yakıp yıkar ve onların küçük 
 Osmanlılar [Suçava’yı](@suceava-1476) ve [Neamț’ı](@neamt-1476) alamaz, ordugâhta açlık ve salgın hastalık baş gösterir, Erdel’den de Báthory István ile III. Vlad’ın komutasında bir ordu gelir. Mehmed ağustosta Boğdan’dan çekilir. Kasımda Báthory ile Vlad Tırgovişte’yi ve [Bükreş’i](@bucharest-1476) alır, Vlad da üçüncü kez Eflak voyvodası olur, ama Basarab Osmanlı yardımıyla geri döner ve Vlad Aralık 1476’nın sonunda ya da Ocak 1477’nin başında [Snagov](@snagov-1477) yakınında öldürülür.
 
 @image neamt-citadel-2720ec
+
+### Notlar
+
+\* Rakamlar: Kármán.

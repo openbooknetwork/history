@@ -7,3 +7,7 @@ After southern Serbia, Mehmed turns against Belgrade, the strongest fortress of 
 Since February the Franciscan friar John of Capistrano has preached a crusade in Hungary. Peasants, townsmen, students and friars gather at [Zemun](@zemun-1456-crusaders) on the far bank of the Sava, 25,000 by one count and 30,000 to 60,000 by others, many of them armed only with clubs, flails and slings. Capistrano reaches Belgrade on 2 July. Hunyadi raises 10,000 to 12,000 men of his own, most of them horsemen, and about 200 boats on the Danube above the city.
 
 @image capistrano-vivarini-e1e354
+
+### Notes
+
+\* Figures: Babinger.

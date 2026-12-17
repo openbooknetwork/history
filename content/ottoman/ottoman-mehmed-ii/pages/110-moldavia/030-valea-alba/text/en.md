@@ -7,3 +7,7 @@ Stephen lays waste to the land before the Ottomans and attacks their smaller det
 The Ottomans fail to take [Suceava](@suceava-1476) and [Neamț](@neamt-1476), hunger and disease break out in the camp, and an army under Stephen Báthory and Vlad III comes from Transylvania. In August Mehmed leaves Moldavia. In November Báthory and Vlad take Târgoviște and [Bucharest](@bucharest-1476), and Vlad becomes prince of Wallachia for the third time, but Basarab returns with Ottoman help, and Vlad is killed near [Snagov](@snagov-1477) in late December 1476 or early January 1477.
 
 @image neamt-citadel-2720ec
+
+### Notes
+
+\* Figures: Kármán.

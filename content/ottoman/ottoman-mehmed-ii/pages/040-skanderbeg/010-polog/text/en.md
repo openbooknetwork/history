@@ -6,4 +6,10 @@ In 1452 Mehmed sends his first army against Skanderbeg, about 25,000 men under T
 
 @image pareto-chart-albania-ba261f
 
-In spring 1453 Skanderbeg marches into Macedonia to lay waste the land around Svetigrad and draw its garrison out. Ibrahim Pasha, who is coming from [Skopje](@skopje-1453) with 14,000 men to invade Albania, camps in the Polog valley near Tetovo and blocks Skanderbeg’s way. On 22 April, in a storm, Skanderbeg’s horsemen break into the Ottoman camp, and Ibrahim is killed, in single combat with Skanderbeg by Francione’s account. Barleti puts the Ottoman dead at 10,000 and the Albanian dead at 300, and Francione puts the Ottoman dead at 3,000. The Albanians plunder the valley and return to [Debar](@debar).
+In spring 1453 Skanderbeg marches into Macedonia to lay waste the land around Svetigrad and draw its garrison out. Ibrahim Pasha, who is coming from [Skopje](@skopje-1453) with 14,000 men to invade Albania, camps in the Polog valley near Tetovo and blocks Skanderbeg’s way. On 22 April, in a storm, Skanderbeg’s horsemen break into the Ottoman camp, and Ibrahim is killed, in single combat with Skanderbeg as one account tells.\*\* The Ottoman dead number 10,000 and the Albanian dead 300 by one count, and the Ottoman dead 3,000 by another.\* The Albanians plunder the valley and return to [Debar](@debar).
+
+### Notes
+
+\* Figures: Barleti for 300 and 10,000, Francione for 3,000.
+
+\*\* Francione.

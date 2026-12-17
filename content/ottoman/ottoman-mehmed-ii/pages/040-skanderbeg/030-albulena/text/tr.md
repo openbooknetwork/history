@@ -4,6 +4,10 @@ Osmanlılar Mat vadisini yağmalar ve Mat Irmağı’nın güneyinde, [Leş](@le
 
 @image mat-river-ead8ab
 
-2 Eylül 1457’de İskender Bey ordusunu üç gruba ayırarak ordugâha saldırır. Gafil avlanan Osmanlılar kaçar, Babinger kayıplarını 15.000 ölü ve 15.000 esir olarak verir, 24 sancak ve bütün ordugâh da Arnavutların eline geçer. Hamza esir düşer ve Napoli’ye gönderilir, İshak Bey ise kaçar. Bir Osmanlı elçisi esirleri fidyeyle kurtarmaya ve ateşkes istemeye gelince İskender Bey Svetigrad’ı ve Berat’ı geri ister, Mehmed de bunu reddeder. 23 Aralık 1457’de Papa III. Callixtus, İskender Bey’i Osmanlılara karşı savaşta Papalığın başkomutanı ilan eder.
+2 Eylül 1457’de İskender Bey ordusunu üç gruba ayırarak ordugâha saldırır. Gafil avlanan Osmanlılar kaçar, bir sayıma göre kayıpları 15.000 ölü ve 15.000 esirdir,\* 24 sancak ve bütün ordugâh da Arnavutların eline geçer. Hamza esir düşer ve Napoli’ye gönderilir, İshak Bey ise kaçar. Bir Osmanlı elçisi esirleri fidyeyle kurtarmaya ve ateşkes istemeye gelince İskender Bey Svetigrad’ı ve Berat’ı geri ister, Mehmed de bunu reddeder. 23 Aralık 1457’de Papa III. Callixtus, İskender Bey’i Osmanlılara karşı savaşta Papalığın başkomutanı ilan eder.
 
 @image calixtus-iii-sano-40f67a
+
+### Notlar
+
+\* Rakamlar: Babinger.

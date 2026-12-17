@@ -4,6 +4,10 @@ Mora seferinden sonra Mehmed [Üsküp’te](@skopje-1458) Mahmud Paşa ile bulu�
 
 @image golubac-fortress-b1d2af
 
-Mehmed Sırbistan’ı kendi vasalı sayar ve yeni despotu haklarının çiğnenmesi olarak görür. Haziran 1459’da [Sofya’dan](@sofia-1459) yola çıkar, Semendire önüne geldiğinde de kentin Sırpları ona kentin anahtarlarını getirir. Stefan Tomašević kaleyi Fine’a göre 20 Haziran’da, bir başka anlatıma göre temmuz başında teslim eder ve Bosna’ya kaçar, 1459 sonuna dek öbür Sırp kaleleri de teslim olur ve Sırp Despotluğu sona erer. 1460’ta Mihaloğlu Ali Bey, Kral Matyas’ın dayısı Mihály Szilágyi’yi Tuna kıyısındaki [Baziaș’ta](@bazias-1460) esir alır, Osmanlılar da onu öldürür.
+Mehmed Sırbistan’ı kendi vasalı sayar ve yeni despotu haklarının çiğnenmesi olarak görür. Haziran 1459’da [Sofya’dan](@sofia-1459) yola çıkar, Semendire önüne geldiğinde de kentin Sırpları ona kentin anahtarlarını getirir. Stefan Tomašević kaleyi bir anlatıya göre 20 Haziran’da, bir başkasına göre temmuz başında teslim edip Bosna’ya kaçar.\* 1459 sonuna dek öbür Sırp kaleleri de teslim olur ve Sırp Despotluğu sona erer. 1460’ta Mihaloğlu Ali Bey, Kral Matyas’ın dayısı Mihály Szilágyi’yi Tuna kıyısındaki [Baziaș’ta](@bazias-1460) esir alır, Osmanlılar da onu öldürür.
 
 @image smederevo-kunike-2b7757
+
+### Notlar
+
+\* 20 Haziran için Fine.

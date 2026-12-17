@@ -2,8 +2,12 @@
 
 @image buondelmonti-constantinople-paris-4bcd13
 
-Savunanlar 7.000 kadardır, bunların 2.000’i yabancıdır ve yalnızca dış suru tutarlar. [XI. Konstantinos](@constantinople-constantine) kara surlarının Likos’un altından geçtiği orta kesimini, Mesoteikhion’u, [Giustiniani](@constantinople-giustiniani) de Cenevizlileriyle Edirnekapı’yı tutar. Onların kuzeyinde Bocchiardi kardeşler, mühendis Johannes Grant [Eğrikapı’da](@kaligaria-gate), Venedik balyosu Girolamo Minotto da sarayda durur. Güneyde Maurizio Cataneo [Silivrikapı’yı](@pege-gate), Filippo Contarini [Altınkapı’ya](@golden-gate) kadar olan surları, Cenevizli Manuel kapının kendisini, Dimitrios Kantakuzenos da güney ucunu tutar. İmparatorun akrabası Theophilos Palaiologos, Kaldellis’e göre Grant’la birlikte Eğrikapı’da, Runciman’a göre Cataneo’yla birlikte Silivrikapı’da durur.
+Savunanlar 7.000 kadardır, bunların 2.000’i yabancıdır ve yalnızca dış suru tutarlar. [XI. Konstantinos](@constantinople-constantine) kara surlarının Likos’un altından geçtiği orta kesimini, Mesoteikhion’u, [Giustiniani](@constantinople-giustiniani) de Cenevizlileriyle Edirnekapı’yı tutar. Onların kuzeyinde Bocchiardi kardeşler, mühendis Johannes Grant [Eğrikapı’da](@kaligaria-gate), Venedik balyosu Girolamo Minotto da sarayda durur. Güneyde Maurizio Cataneo [Silivrikapı’yı](@pege-gate), Filippo Contarini [Altınkapı’ya](@golden-gate) kadar olan surları, Cenevizli Manuel kapının kendisini, Dimitrios Kantakuzenos da güney ucunu tutar. İmparatorun akrabası Theophilos Palaiologos, bir anlatıya göre Grant’la birlikte Eğrikapı’da, bir başkasına göre Cataneo’yla birlikte Silivrikapı’da durur.\*
 
 @image theodosian-walls-towers-c945f0
 
 Marmara surlarında Jacopo Contarini Studios’u, Osmanlı tahtında hak iddia eden Şehzade Orhan Türk askerleriyle Eleutherios Limanı’nı, Ceneviz ve Katalan birlikleri eski Büyük Saray’ı, Kardinal İsidoros da Akropolis burnunu tutar. Gabriele Trevisano’nun Venedikli ve Cenevizli denizcileri Haliç surlarını tutar, burada Lukas Notaras da Petrion’u savunur, ama bazı kaynaklar onu kara surlarının gerisindeki Petra semtinde bir yedek kuvvetin başına koyar. Nikeforos Palaiologos öbür yedek kuvveti [Havariyun Kilisesi’nde](@holy-apostles) bekletir, Venedikli Alviso Diedo’nun komutasındaki 26 gemi de Haliç’te durur.
+
+### Notlar
+
+\* Eğrikapı için Kaldellis, Silivrikapı için Runciman.

@@ -2,8 +2,14 @@
 
 @image chartier-assault-constantinople-584048
 
-[Giustiniani](@constantinople-assault-giustiniani) ağır yaralanır ve şehrin içinden limandaki gemisine taşınır, Cenevizlileri de onun ardından gider. Venedikli Barbaro yaranın hafif olduğunu yazar. Yeniçeriler Likos’un kuzeyindeki Beşinci Askerî Kapı’da hattı yarar ve savunanlar çözülür. Dukas’ın anlattığına göre 50 kadar Osmanlı askeri sarayın yakınında açık bırakılmış küçük bir kapıdan, [Kerkoporta’dan](@kerkoporta) içeri girer ve bayraklarını surun üzerine diker.
+[Giustiniani](@constantinople-assault-giustiniani) ağır yaralanır ve şehrin içinden limandaki gemisine taşınır, Cenevizlileri de onun ardından gider. Venedikli bir görgü tanığı yaranın hafif olduğunu yazar.\* Yeniçeriler Likos’un kuzeyindeki Beşinci Askerî Kapı’da hattı yarar ve savunanlar çözülür. Bir Rum tarihçinin anlattığına göre 50 kadar Osmanlı askeri sarayın yakınında açık bırakılmış küçük bir kapıdan, [Kerkoporta’dan](@kerkoporta) içeri girer ve bayraklarını surun üzerine diker.\*\*
 
 @image topkapi-gate-walls-291401
 
-[XI. Konstantinos’un](@constantinople-assault-constantine) akıbeti bilinmez. Kaynakların çoğuna göre imparatorluk alametlerini üzerinden atar ve sokaklarda çarpışırken öldürülür. Barbaro kendini astığını yazar, bazı Osmanlı kaynaklarına göre ise Marmara’ya giderken Osmanlı denizcileri tarafından öldürülür.
+[XI. Konstantinos’un](@constantinople-assault-constantine) akıbeti bilinmez. Kaynakların çoğuna göre imparatorluk alametlerini üzerinden atar ve sokaklarda çarpışırken öldürülür. Aynı Venedikli onun kendini astığını yazar,\* bazı Osmanlı kaynaklarına göre ise Marmara’ya giderken Osmanlı denizcileri tarafından öldürülür.
+
+### Notlar
+
+\* Barbaro.
+
+\*\* Dukas.

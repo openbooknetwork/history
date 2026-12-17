@@ -431,7 +431,7 @@ writePlan(`${G}/070-constantinople-assault`, {
     ],
     arrows: [
       arrow('ottomans', [outAt(GATE.lycus, 60), outAt(mid(GATE.lycus, GATE.fifth), -140), inAt(GATE.fifth, 400)], 200, 'breach', 'The janissaries break through at the Fifth Military Gate, north of the Lycus'),
-      arrow('ottomans', [outAt(KERKOPORTA, 200), outAt(KERKOPORTA, 20), inAt(KERKOPORTA, 120)], 80, 'kerkoporta', 'In Doukas’s account about 50 Ottomans enter by the Kerkoporta, a postern left open, and raise their flags on the wall'),
+      arrow('ottomans', [outAt(KERKOPORTA, 200), outAt(KERKOPORTA, 20), inAt(KERKOPORTA, 120)], 80, 'kerkoporta', 'By one account about 50 Ottomans enter by the Kerkoporta, a postern left open, and raise their flags on the wall'),
       arrow('genoa', [inAt(GATE.lycus, 120), [28.934, 41.0255], [28.945, 41.0265], [28.9545, 41.0268]], 90, 'giustiniani', 'Giustiniani, wounded, is carried through the city to his ship in the harbour', 'dashed'),
       arrow('ottomans', [outAt(GATE.blachernae, 300), outAt(GATE.blachernae, 40)], 160, 'blachernae', 'Karaca Pasha’s Rumelians attack the walls of Blachernae'),
     ],
@@ -440,7 +440,7 @@ writePlan(`${G}/070-constantinople-assault`, {
   markers: {
     'constantinople-assault-constantine': mk(inAt(GATE.lycus, 1000), 'Constantine XI', 'Fate unknown', 'byzantium', 'skull'),
     'constantinople-assault-giustiniani': mk([28.9465, 41.0262], 'Giustiniani', 'Wounded, carried to his ship', 'genoa'),
-    kerkoporta: { lnglat: KERKOPORTA, icon: 'door-open', color: 'byzantium', label: 'Kerkoporta', note: 'A postern, in Doukas' },
+    kerkoporta: { lnglat: KERKOPORTA, icon: 'door-open', color: 'byzantium', label: 'Kerkoporta', note: 'A postern, by one account' },
   },
 });
 

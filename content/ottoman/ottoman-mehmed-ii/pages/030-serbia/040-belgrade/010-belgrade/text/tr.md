@@ -7,3 +7,7 @@ Macarların Nándorfehérvár dediği [Belgrad](@belgrade-1456), iki nehrin aras
 Fransisken keşişi Giovanni da Capistrano şubattan beri Macaristan’da haçlı seferi vaaz etmektedir. Köylüler, kasabalılar, öğrenciler ve keşişler Sava’nın karşı yakasındaki [Zemun’da](@zemun-1456-crusaders) toplanır. Bir hesaba göre 25.000, başka hesaplara göre 30.000 ile 60.000 kişidirler ve çoğunun elinde yalnızca sopa, harman döveni ve sapan vardır. Capistrano 2 Temmuz’da Belgrad’a ulaşır. Hunyadi de çoğu atlı 10.000 ile 12.000 kişilik kendi askerini ve şehrin yukarısında, Tuna’da 200 kadar tekne toplar.
 
 @image capistrano-vivarini-e1e354
+
+### Notlar
+
+\* Rakamlar: Babinger.

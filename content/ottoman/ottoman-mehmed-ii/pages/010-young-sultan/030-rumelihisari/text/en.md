@@ -1,4 +1,4 @@
-In spring 1452 Mehmed builds the castle of [Rumelihisarı](@rumelihisari) (Boğazkesen, the cutter of the strait) on the European shore of the Bosporus, where the strait is less than 700 m wide, across from [Anadoluhisarı](@anadoluhisari), which Bayezid I had built in the 1390s. Work begins on 15 April 1452, or in late March by Turkish histories, and ends in August. Doukas counts 1,000 masons at work, and each of the three great towers is named after the vizier who oversees its building: Halil Pasha, Zaganos Pasha and Saruca Pasha. Constantine XI sends envoys to protest, and Mehmed has them put to death.
+In spring 1452 Mehmed builds the castle of [Rumelihisarı](@rumelihisari) (Boğazkesen, the cutter of the strait) on the European shore of the Bosporus, where the strait is less than 700 m wide, across from [Anadoluhisarı](@anadoluhisari), which Bayezid I had built in the 1390s. Work begins on 15 April 1452, or in late March by Turkish accounts, and ends in August. By one account 1,000 masons are at work,\* and each of the three great towers is named after the vizier who oversees its building: Halil Pasha, Zaganos Pasha and Saruca Pasha. Constantine XI sends envoys to protest, and Mehmed has them put to death.
 
 @image rumelihisari-otagtepe-3407a6
 
@@ -7,3 +7,7 @@ A garrison of 400 janissaries holds the castle, and every ship that passes must 
 @image dardanelles-gun-64dc0c
 
 In October 1452 Turahan Bey and his sons Ahmed and Ömer invade the Morea on Mehmed’s orders, so that the despots Thomas and Demetrios cannot help their brother Constantine. Turahan breaks through the rebuilt [Hexamilion](@hexamilion), plunders the land from Corinthia to Messenia and winters in the peninsula. The despots’ only success is an ambush at [Dervenakia](@dervenakia-1452), where Matthew Palaiologos Asen takes Ahmed prisoner and carries him to [Mistra](@mistra).
+
+### Notes
+
+\* Doukas.

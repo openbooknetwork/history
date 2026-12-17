@@ -2,8 +2,12 @@ Karamanoğlu II. İbrahim 1464’te ölür ve oğulları topraklarını paylaşa
 
 @image konya-alaeddin-hill-c9eadc
 
-1465’te Pir Ahmed Osmanlı askerleriyle İshak’ı [Dağpazarı’nda](@dagpazari-1465) yener, bey olur ve söz verdiği toprakları bırakır, ama Mehmed Arnavutluk’tayken onları geri alır. Faruk Sümer’in tarihlemesine göre Nisan 1468’de Mehmed’in ordusu önce [Gevele](@gevele-1468) kalesini, ardından Konya’yı alır, Mehmed de [Karaman’a](@larende-1468) (o zamanki adıyla Larende) ilerler, Pir Ahmed ise doğuya kaçar. Konya ve Larende’den birçok aile İstanbul’a göçürülür, Mahmud Paşa da 1468’de, resmî gerekçeye göre bu göçün yürütülüşü yüzünden sadrazamlıktan alınır.
+1465’te Pir Ahmed Osmanlı askerleriyle İshak’ı [Dağpazarı’nda](@dagpazari-1465) yener, bey olur ve söz verdiği toprakları bırakır, ama Mehmed Arnavutluk’tayken onları geri alır. Nisan 1468’de, bir tarihlemeye göre,\* Mehmed’in ordusu önce [Gevele](@gevele-1468) kalesini, ardından Konya’yı alır, Mehmed de [Karaman’a](@larende-1468) (o zamanki adıyla Larende) ilerler, Pir Ahmed ise doğuya kaçar. Konya ve Larende’den birçok aile İstanbul’a göçürülür, Mahmud Paşa da 1468’de, resmî gerekçeye göre bu göçün yürütülüşü yüzünden sadrazamlıktan alınır.
 
 @image karaman-citadel-bcfcf9
 
 Mehmed oğlu Mustafa’yı Konya’ya vali bırakır. 1469’da Gedik Ahmed Paşa [Aksaray’ı](@aksaray-1469) ve [Ereğli’yi](@eregli-1469) alır, Pir Ahmed’in elinde yalnızca [Ermenek](@ermenek-1469) gibi Toros kaleleri ve onların altındaki kıyı kalır.
+
+### Notlar
+
+\* Sümer.

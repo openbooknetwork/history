@@ -6,4 +6,8 @@ Dönüş yolunda yeniçeriler yeni padişahtan cülus bahşişi ister, Mehmed de
 
 @image janissary-bellini-4539b8
 
-Mehmed Anadolu’dayken XI. Konstantinos elçiler göndererek Osmanlı hanedanının hayattaki tek öteki erkeği olan ve [Konstantinopolis’te](@constantinople) rehine olarak yaşayan Orhan Çelebi’nin bakımı için daha fazla para ister. Elçiler, Orhan’ın tahtta hak iddia etmesi için serbest bırakılabileceğini ima eder. Dukas bu elçiliği 1451’e, Karaman seferinin sürdüğü günlere, Caroline Finkel ise 1452’ye koyar. Halil Paşa elçileri [Bursa’da](@bursa-1451) kabul edip sert sözlerle geri çevirir, [Edirne’ye](@edirne) dönen Mehmed de Orhan için ayrılan gelirleri keser.
+Mehmed Anadolu’dayken XI. Konstantinos elçiler göndererek Osmanlı hanedanının hayattaki tek öteki erkeği olan ve [Konstantinopolis’te](@constantinople) rehine olarak yaşayan Orhan Çelebi’nin bakımı için daha fazla para ister. Elçiler, Orhan’ın tahtta hak iddia etmesi için serbest bırakılabileceğini ima eder. Bir anlatı bu elçiliği 1451’e, Karaman seferinin sürdüğü günlere, bir başkası 1452’ye koyar.\* Halil Paşa elçileri [Bursa’da](@bursa-1451) kabul edip sert sözlerle geri çevirir, [Edirne’ye](@edirne) dönen Mehmed de Orhan için ayrılan gelirleri keser.
+
+### Notlar
+
+\* 1451 için Dukas, 1452 için Finkel.

@@ -6,4 +6,10 @@
 
 @image pareto-chart-albania-ba261f
 
-1453 baharında İskender Bey, Svetigrad’ın çevresini yakıp yıkmak ve kalenin muhafızlarını dışarı çekmek için Makedonya’ya girer. Arnavutluk’a girmek üzere 14.000 askerle [Üsküp’ten](@skopje-1453) gelen İbrahim Paşa, Kalkandelen yakınında Polog ovasında ordugâh kurar ve İskender Bey’in yolunu keser. 22 Nisan’da bir fırtınanın ortasında İskender Bey’in atlıları Osmanlı ordugâhına dalar, İbrahim de öldürülür, Francione’nin anlatımına göre İskender Bey’le teke tek dövüşürken. Barleti Osmanlı ölülerini 10.000, Arnavut ölülerini 300 olarak verir, Francione ise Osmanlı ölülerini 3.000 olarak verir. Arnavutlar ovayı yağmalar ve [Debre’ye](@debar) döner.
+1453 baharında İskender Bey, Svetigrad’ın çevresini yakıp yıkmak ve kalenin muhafızlarını dışarı çekmek için Makedonya’ya girer. Arnavutluk’a girmek üzere 14.000 askerle [Üsküp’ten](@skopje-1453) gelen İbrahim Paşa, Kalkandelen yakınında Polog ovasında ordugâh kurar ve İskender Bey’in yolunu keser. 22 Nisan’da bir fırtınanın ortasında İskender Bey’in atlıları Osmanlı ordugâhına dalar, İbrahim de öldürülür, bir anlatıya göre İskender Bey’le teke tek dövüşürken.\*\* Osmanlı ölüleri bir sayıma göre 10.000, Arnavut ölüleri 300, bir başkasına göre ise Osmanlı ölüleri 3.000’dir.\* Arnavutlar ovayı yağmalar ve [Debre’ye](@debar) döner.
+
+### Notlar
+
+\* Rakamlar: 300 ve 10.000 için Barleti, 3.000 için Francione.
+
+\*\* Francione.

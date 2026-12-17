@@ -8,4 +8,8 @@ In 1338–1339 [Ambrogio Lorenzetti](@lorenzetti) painted the frescoes of good a
 
 @image lorenzetti-good-government-1b6bae
 
-[Perugia](@perugia) and [Orvieto](@orvieto), hill towns of Umbria, have the plague in April and May 1348. Orvieto’s year of plague is the subject of a book by the historian Élisabeth Carpentier, Une ville devant la peste (1962), which, one account has it, follows the epidemic and its aftermath through the town’s own records. [Rome](@rome), where no pope has lived for almost forty years, appears to have the plague by August 1348.
+[Perugia](@perugia) and [Orvieto](@orvieto), hill towns of Umbria, have the plague in April and May 1348. Orvieto’s year of plague and its aftermath can be followed, one account has it, through the town’s own records.\* [Rome](@rome), where no pope has lived for almost forty years, appears to have the plague by August 1348.
+
+### Notes
+
+\* The historian Élisabeth Carpentier, in her book on Orvieto, Une ville devant la peste (1962).

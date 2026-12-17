@@ -4,4 +4,8 @@ The plague reaches Kilkenny by the winter and is at its worst there in Lent 1349
 
 @image kilkenny-franciscan-friary-2c392a
 
-The English chronicler Geoffrey le Baker writes that the plague kills the English settlers of Ireland in great numbers, while the native Irish of the mountains and uplands are barely touched until 1357, when it falls on them everywhere. By one account the settlers suffer more because they live close together, in the towns and ports that trade with England, while many of the Gaelic Irish live scattered across the hills. The Irish annals record the plague in a few lines, so the losses in Gaelic Ireland are hard to measure.
+An English account has the plague kill the English settlers of Ireland in great numbers, while the native Irish of the mountains and uplands are barely touched until 1357, when it falls on them everywhere.\* By one account the settlers suffer more because they live close together, in the towns and ports that trade with England, while many of the Gaelic Irish live scattered across the hills. The Irish annals record the plague in a few lines, so the losses in Gaelic Ireland are hard to measure.
+
+### Notes
+
+\* The English chronicler Geoffrey le Baker.

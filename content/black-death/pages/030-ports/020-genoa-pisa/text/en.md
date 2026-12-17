@@ -4,8 +4,14 @@ A letter written at Avignon in April 1348 by Louis Heyligen, a Flemish musician 
 
 @image genoa-1481-6e4543
 
-In January 1348 the plague reaches [Pisa](@pisa), down the coast in Tuscany. The Sienese chronicler Agnolo di Tura writes that it comes from Genoa. From Pisa it moves inland along the roads, to [Lucca](@lucca), about 20 km away, in February, and to [Pistoia](@pistoia) by the end of March. On land, it is said, it travels a few kilometres a day at most.
+In January 1348 the plague reaches [Pisa](@pisa), down the coast in Tuscany. By one account it comes from Genoa.\* From Pisa it moves inland along the roads, to [Lucca](@lucca), about 20 km away, in February, and to [Pistoia](@pistoia) by the end of March. On land, it is said, it travels a few kilometres a day at most.
 
-In the Camposanto, the walled cemetery beside Pisa cathedral, a fresco shows the Triumph of Death. Riders on a hunt come upon three open coffins, and Death with a scythe flies over a crowd of the rich. Historians long read it as a picture of the plague. In 1974 the art historian Luciano Bellosi gave it to the painter Buonamico Buffalmacco and dated it to about 1336–1341, years before the plague, and many now follow him.
+In the Camposanto, the walled cemetery beside Pisa cathedral, a fresco shows the Triumph of Death. Riders on a hunt come upon three open coffins, and Death with a scythe flies over a crowd of the rich. It was long read as a picture of the plague. In 1974 it was given to the painter Buonamico Buffalmacco and dated to about 1336–1341, years before the plague, and many now follow that view.\*\*
 
 @image pisa-triumph-of-death-de18cf
+
+### Notes
+
+\* The Sienese chronicler Agnolo di Tura.
+
+\*\* The art historian Luciano Bellosi.

@@ -6,4 +6,8 @@ The Florentine merchant Francesco Pegolotti, in a handbook for traders written a
 
 At the western end of the roads, [Genoa](@genoa-1340) and [Venice](@venice-1340) keep trading ports. Genoa holds [Caffa](@caffa-1340) in the Crimea and Pera across the Golden Horn from [Constantinople](@constantinople-1340), and both republics have a quarter at Tana. There their merchants buy silk, spices, furs, wax and grain. They also buy young Turkic and Mongol slaves and sell them to the Mamluk sultans of Egypt, who make soldiers of them.
 
-Europe has about 80 million people, by the estimate the historian Ole Benedictow uses.
+Europe has about 80 million people, by one estimate.\*
+
+### Notes
+
+\* The estimate Benedictow uses.

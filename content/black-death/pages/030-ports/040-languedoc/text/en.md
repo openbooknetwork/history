@@ -6,6 +6,10 @@ The dates do not follow the road. Carcassonne has the plague in January 1348, an
 
 Montpellier has one of the great medical schools of Europe, and its masters, it is said, are among the first to write about the new sickness. One of them, who does not give his name, writes in 1349 that it passes through the air from the eyes of the sick to anyone who looks at them.
 
-Perpignan is the chief town of Roussillon, which King Peter IV of Aragon took from the king of Mallorca in 1344. The historian Richard Emery has read the registers of its notaries, who wrote down the town’s loans, sales and wills. Moneylenders make 25 loans in February 1348, but after mid-April they make almost none until August. Of about 125 notaries and scribes at work before the plague, only about 45 appear in the records after it. Most of the town’s physicians vanish from the records too.
+Perpignan is the chief town of Roussillon, which King Peter IV of Aragon took from the king of Mallorca in 1344. The registers of its notaries, who wrote down the town’s loans, sales and wills, show what the plague does to it.\* Moneylenders make 25 loans in February 1348, but after mid-April they make almost none until August. Of about 125 notaries and scribes at work before the plague, only about 45 appear in the records after it. Most of the town’s physicians vanish from the records too.
 
 @image carcassonne-aude-gate-bee958
+
+### Notes
+
+\* As the historian Richard Emery reads them.

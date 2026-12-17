@@ -2,7 +2,7 @@ Norse settlers come to Orkney and Shetland in the late 8th and early 9th centuri
 
 @image orkney-birsay-2f9e8a
 
-The Orkneyinga saga, written down in Iceland in the early 13th century, tells that Harald Fairhair, king of Norway, takes the Northern Isles about 875 and gives them as an earldom to Rognvald of Møre. Rognvald passes them to his brother Sigurd the Mighty, earl until about 892, who wins Caithness and Sutherland on the Scottish mainland together with Thorstein the Red. Rognvald’s son Torf-Einarr, earl from about 895 to 910, founds the line of earls that rules Orkney for centuries. Some historians think the story of Harald’s voyage is modelled on the expeditions of Magnus Barefoot two centuries later.
+By an account written down in Iceland in the early 13th century\*, Harald Fairhair, king of Norway, takes the Northern Isles about 875 and gives them as an earldom to Rognvald of Møre. Rognvald passes them to his brother Sigurd the Mighty, earl until about 892, who wins Caithness and Sutherland on the Scottish mainland together with Thorstein the Red. Rognvald’s son Torf-Einarr, earl from about 895 to 910, founds the line of earls that rules Orkney for centuries. By one view the story of Harald’s voyage is modelled on the expeditions of Magnus Barefoot two centuries later.
 
 @image orkney-flatey-abb55e
 
@@ -10,4 +10,10 @@ For the Hebrides and Man the sources are mostly Irish annals and sagas. The Nors
 
 @image orkney-scar-b3b071
 
-Sigurd the Stout, earl from about the 980s, holds Orkney, Shetland and Caithness, and from about 990 the Hebrides, where he places a jarl named Gilli. By the Orkneyinga saga his mother makes him a raven banner that brings victory to the army it goes before and death to the man who carries it, and with it he defeats Findláech of Moray. The saga tells that Olaf Tryggvason, sailing from Dublin to Norway in 995, makes Sigurd accept baptism at [South Walls](@south-walls-995). The Annals of Ulster record Sigurd’s death at Clontarf in 1014, the earliest mention of the earldom of Orkney.
+Sigurd the Stout, earl from about the 980s, holds Orkney, Shetland and Caithness, and from about 990 the Hebrides, where he places a jarl named Gilli. By the same account his mother makes him a raven banner that brings victory to the army it goes before and death to the man who carries it, and with it he defeats Findláech of Moray. By the same account Olaf Tryggvason, sailing from Dublin to Norway in 995, makes Sigurd accept baptism at [South Walls](@south-walls-995). The record of Sigurd’s death at Clontarf in 1014 is the earliest mention of the earldom of Orkney.\*\*
+
+### Notes
+
+\* The Orkneyinga saga.
+
+\*\* The Annals of Ulster.

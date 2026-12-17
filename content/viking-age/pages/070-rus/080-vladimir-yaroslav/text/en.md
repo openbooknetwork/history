@@ -1,4 +1,4 @@
-On his way home from the Danube in 972 Sviatoslav is ambushed and killed by the Pechenegs at the [Dnieper rapids](@khortytsia-972). His son Yaropolk of [Kiev](@kiev-978) kills his brother Oleg in 977, and Vladimir, prince of [Novgorod](@novgorod-1015), flees over the sea. He comes back with a Varangian army, takes [Polotsk](@polotsk-978) and kills its ruler Rogvolod, then takes Kiev, by the Primary Chronicle in 980.
+On his way home from the Danube in 972 Sviatoslav is ambushed and killed by the Pechenegs at the [Dnieper rapids](@khortytsia-972). His son Yaropolk of [Kiev](@kiev-978) kills his brother Oleg in 977, and Vladimir, prince of [Novgorod](@novgorod-1015), flees over the sea. He comes back with a Varangian army, takes [Polotsk](@polotsk-978) and kills its ruler Rogvolod, then takes Kiev, by one account in 980.\*
 
 @image vladimir-yaroslav-coin-623001
 
@@ -10,4 +10,10 @@ Yaroslav, prince of Novgorod since 1010, refuses tribute to his father in 1014 a
 
 @image vladimir-yaroslav-runestone-158381
 
-Around 1041 the Swede Ingvar leads an expedition east to Serkland, the land of the Saracens. Few of his men return, and 26 runestones in Sweden name men who died with him. In 1043 Yaroslav’s son Vladimir sails against [Constantinople](@constantinople-1043), and Michael Psellos, who sees the battle, writes that the Byzantine fleet destroys the Rus' boats with Greek fire, while the Rus' chronicles blame a storm. Yaroslav dies in 1054.
+Around 1041 the Swede Ingvar leads an expedition east to Serkland, the land of the Saracens. Few of his men return, and 26 runestones in Sweden name men who died with him. In 1043 Yaroslav’s son Vladimir sails against [Constantinople](@constantinople-1043), and by the account of an eyewitness\*\* the Byzantine fleet destroys the Rus' boats with Greek fire, while the Rus' accounts\* blame a storm. Yaroslav dies in 1054.
+
+### Notes
+
+\* The Primary Chronicle and the other Rus' chronicles.
+
+\*\* Michael Psellos.

@@ -6,8 +6,14 @@ Harald has left no troops in York, and the Northumbrians are to bring the hostag
 
 @image stamford-bridge-paris-c8e252
 
-The Norwegians expect no fighting, and by Snorri’s account the day is hot, so many leave their mail shirts at the ships. They wait on both banks of the river and know nothing of an English army until it comes into view.
+The Norwegians expect no fighting, and by one account\* the day is hot, so many leave their mail shirts at the ships. They wait on both banks of the river and know nothing of an English army until it comes into view.
 
-Manuscripts C, D and E of the Anglo-Saxon Chronicle name Stamford Bridge. Tradition places the main fight on Battle Flats, the rising ground east of the river. Charles Plummer reads the Chronicle’s words “beyond the bridge” from the Norwegian side, which puts the fight on the west bank. In 2020 metal detectorists found Viking military objects near Low Catton, 1.6 km south on the east bank, and take them for traces of the battle.
+Three versions of one account name Stamford Bridge.\*\* Tradition places the main fight on Battle Flats, the rising ground east of the river. By one reading\*\* that account’s words “beyond the bridge” are seen from the Norwegian side, which puts the fight on the west bank. In 2020 metal detectorists found Viking military objects near Low Catton, 1.6 km south on the east bank, and take them for traces of the battle.
 
 @image stamford-bridge-battle-flat-60b604
+
+### Notes
+
+\* Snorri Sturluson.
+
+\*\* Manuscripts C, D and E of the Anglo-Saxon Chronicle; Plummer reads its words from the Norwegian side.

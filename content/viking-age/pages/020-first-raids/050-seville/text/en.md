@@ -8,6 +8,10 @@ On 25 September the fleet sails up the Guadalquivir and camps on Isla Menor in t
 
 @image seville-mosque-5db9d8
 
-After several clashes the Muslim army wins at Talyata, now Tablada, on 11 or 17 November. Muslim writers give 500 to 1,000 Vikings killed, 30 ships burned and at least 400 captured and hanged from palm trees, details that Ann Christys thinks later authors may have added. The survivors trade their plunder and captives for food and clothes and leave Spain. Abd ar-Rahman builds an arsenal at Seville and walls round its towns, and the Viking raids of 859 and 966 fail.
+After several clashes the Muslim army wins at Talyata, now Tablada, on 11 or 17 November. By Muslim accounts 500 to 1,000 Vikings are killed, 30 ships burned and at least 400 captured and hanged from palm trees, details that may have been added later.\* The survivors trade their plunder and captives for food and clothes and leave Spain. Abd ar-Rahman builds an arsenal at Seville and walls round its towns, and the Viking raids of 859 and 966 fail.
 
 @image seville-dirham-e7b956
+
+### Notes
+
+\* Christys thinks later authors may have added the details.

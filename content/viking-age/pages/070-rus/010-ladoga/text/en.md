@@ -8,4 +8,8 @@ From Ladoga traders go up the Volkhov to Lake Ilmen, haul their boats over a por
 
 In 839 envoys of the Byzantine emperor Theophilos come to the Frankish emperor Louis the Pious at [Ingelheim](@ingelheim-839). With them are men who say that their people are called Rhos and that their king, the chacanus, sent them to [Constantinople](@constantinople-839) in friendship. Theophilos asks Louis to let them travel home through his empire, because the road they came by runs through fierce and savage peoples. Louis finds that they are Swedes, suspects them of spying and holds them until he can learn whether they came in good faith.
 
-The Annals of St Bertin record the visit under 839, the earliest mention of the Rus' in a Western source. Historians still debate whether chacanus stands for the Khazar title khagan or for the Norse name Håkon.
+The visit is recorded under 839\*, the earliest mention of the Rus' in a Western source. Whether chacanus stands for the Khazar title khagan or for the Norse name Håkon is still debated.
+
+### Notes
+
+\* In the Annals of St Bertin.

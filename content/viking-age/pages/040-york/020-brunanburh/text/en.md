@@ -6,8 +6,14 @@ Edward’s son Æthelstan meets Sihtric at [Tamworth](@tamworth-926) in January 
 
 @image brunanburh-penny-5699a2
 
-In August 937 Olaf Guthfrithson, king of Dublin, sails to join Constantine and Owain of Strathclyde, and the allies invade England. Æthelstan and his half-brother Edmund meet them with an army of West Saxons and Mercians at Brunanburh, and after fighting all day they put the invaders to flight. By the poem on the battle in the Anglo-Saxon Chronicle five young kings and seven of Olaf’s earls fall, Constantine loses a son, and Olaf escapes by sea to Dublin.
+In August 937 Olaf Guthfrithson, king of Dublin, sails to join Constantine and Owain of Strathclyde, and the allies invade England. Æthelstan and his half-brother Edmund meet them with an army of West Saxons and Mercians at Brunanburh, and after fighting all day they put the invaders to flight. By a poem on the battle\* five young kings and seven of Olaf’s earls fall, Constantine loses a son, and Olaf escapes by sea to Dublin.
 
 @image brunanburh-aethelstan-23bed1
 
-The site of Brunanburh is disputed, and more than forty places have been proposed. Most historians favour Bromborough on the Wirral, whose name may come from Brunanburh, while John of Worcester and other writers of the 12th century bring Olaf’s fleet into the Humber.
+The site of Brunanburh is disputed, and more than forty places have been proposed. Bromborough on the Wirral, whose name may come from Brunanburh, is most favoured, while accounts of the 12th century bring Olaf’s fleet into the Humber.\*\*
+
+### Notes
+
+\* The poem in the Anglo-Saxon Chronicle.
+
+\*\* John of Worcester and other writers of the 12th century.

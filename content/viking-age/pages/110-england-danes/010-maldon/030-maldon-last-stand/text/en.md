@@ -6,4 +6,8 @@ Many of the English recognise the horse by its trappings, take the rider for Byr
 
 @image maldon-last-stand-ely-9464f5
 
-The monks of Ely take Byrhtnoth’s headless body to their abbey and bury it there. Byrhtferth of Ramsey writes that the Vikings lose so many men that they can hardly man their ships. On the advice of Archbishop Sigeric of Canterbury, King Æthelred pays them 10,000 pounds to leave, the first tribute to Viking raiders in generations.
+The monks of Ely take Byrhtnoth’s headless body to their abbey and bury it there. By one account\* the Vikings lose so many men that they can hardly man their ships. On the advice of Archbishop Sigeric of Canterbury, King Æthelred pays them 10,000 pounds to leave, the first tribute to Viking raiders in generations.
+
+### Notes
+
+\* Byrhtferth of Ramsey.

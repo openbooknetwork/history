@@ -12,7 +12,7 @@ const bbox = f.box([[-1000, -600], [800, 800]], 0);
 const stream = {
   path: [[0.48708, 50.91084], [0.486, 50.91058], [0.48513, 50.9104], [0.4842, 50.91], [0.48323, 50.90984], [0.4825, 50.90961], [0.4819, 50.9095], [0.48175, 50.9091],
     [0.48154, 50.90873], [0.48105, 50.9085], [0.4803, 50.9082], [0.4794, 50.90807], [0.4783, 50.90813], [0.4777, 50.90811], [0.47699, 50.9074]],
-  width: 18, id: 'stream', name: 'The stream across the field, perhaps the Sandlacu, “sandy water”, that gave Orderic Vitalis the name Senlac',
+  width: 18, id: 'stream', name: 'The stream across the field, perhaps the Sandlacu, “sandy water”, that gave the field the name Senlac',
 };
 const marsh = {
   area: [[0.487, 50.9112], [0.4852, 50.9108], [0.4835, 50.9105], [0.4818, 50.91], [0.481, 50.909], [0.4795, 50.9085], [0.4776, 50.9086], [0.4766, 50.9078],
@@ -34,15 +34,15 @@ const arrow = (side, pts, id, name, style) => ({ side, path: PP(pts), width: 38,
 const mark = (uw, label, note, color, icon = 'user') => ({ lnglat: P(...uw), icon, color, label, note });
 const clash = uw => ({ at: P(...uw), size: 55 });
 
-const ENGLISH = 'English shield wall under Harold, housecarls and fyrd on foot: 7,000 to 8,000 by Gravett and Marren, '
-  + '5,000 to 13,000 in the modern estimates Lawson surveys, 400,000 by Wace';
-const ARMY = 'William’s army: 7,000 to 8,000 by Bennett, 7,500 by Gravett, 10,000 by Marren, 10,000 to 12,000 by Lawson, '
-  + '14,000 to 150,000 by writers of the time';
-const HORSE = 'William’s horsemen, 1,000 to 2,000 by Bennett, 3,000 by Marren';
+const ENGLISH = 'English shield wall under Harold, housecarls and fyrd on foot: 7,000 to 8,000 by two modern estimates, '
+  + '5,000 to 13,000 by others, 400,000 by a 12th-century account';
+const ARMY = 'William’s army: 7,000 to 8,000, 7,500, 10,000 or 10,000 to 12,000 by modern estimates, '
+  + '14,000 to 150,000 by accounts of the time';
+const HORSE = 'William’s horsemen, 1,000 to 2,000 or 3,000 by modern estimates';
 
 // --- about 9 in the morning: archers, then foot, then horsemen attack up the slope and are thrown back ---
 const wall1 = unit('english', 'infantry', [0, 0], 700, 70, ENG, 'english', ENGLISH);
-const archers1 = unit('normans', 'archers', [-40, 250], 860, 40, NOR, 'archers', 'Norman archers with a few crossbowmen and slingers, about a quarter of the army by Gravett');
+const archers1 = unit('normans', 'archers', [-40, 250], 860, 40, NOR, 'archers', 'Norman archers with a few crossbowmen and slingers, about a quarter of the army by one estimate');
 const bretons1 = unit('normans', 'infantry', [-360, 560], 260, 60, NOR, 'bretons', 'Breton division under Alan the Red, with men of Anjou, Poitou and Maine: spearmen on foot');
 const normans1 = unit('normans', 'infantry', [0, 380], 320, 60, NOR, 'normans', `Norman division under Duke William: spearmen on foot. ${ARMY}`);
 const french1 = unit('normans', 'infantry', [340, 380], 260, 60, NOR, 'french', 'French division under William fitzOsbern and Eustace of Boulogne, with men of Picardy, Boulogne and Flanders: spearmen on foot');
@@ -114,7 +114,7 @@ writePlan(`${G}/040-hastings-harold`, {
     ...ground,
     units: [wall3, ...foot3, archers3, ...horse3].map(draw),
     arrows: [
-      arrow('normans', [[340, 70], [470, 120], [530, 290], front(horse3[2], 10)], 'feigned-flight', 'Feigned flight: the horsemen turn away, draw the English down after them and cut them off, twice by William of Poitiers', 'dashed'),
+      arrow('normans', [[340, 70], [470, 120], [530, 290], front(horse3[2], 10)], 'feigned-flight', 'Feigned flight: the horsemen turn away, draw the English down after them and cut them off, twice by one account', 'dashed'),
       arrow('normans', [front(horse3[1]), front(foot3[1], -10)], 'last-assault', 'The last assault of horse, foot and archers under William'),
       arrow('english', [[-150, -55], [-250, -330], [-230, -560]], 'english-flight', 'At dusk the English break and flee north', 'dashed'),
     ],

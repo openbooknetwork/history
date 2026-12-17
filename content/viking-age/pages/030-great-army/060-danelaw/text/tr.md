@@ -1,4 +1,4 @@
-Teslimden üç hafta sonra Guthrum önde gelen 29 adamıyla birlikte Athelney yakınındaki [Aller’e](@aller-878), Alfred’in yanına gelir ve vaftiz babalığını Alfred’in yaptığı törenle orada vaftiz edilerek Æthelstan adını alır. Sekiz gün sonra vaftiz yağının bağının çözülmesi töreni [Wedmore](@wedmore-878) kraliyet malikânesinde yapılır, Guthrum on iki gün boyunca kendisini ve adamlarını armağanlarla onurlandıran kralın yanında kalır. Wedmore’daki anlaşmadan söz eden tek çağdaş yazar Asser’dir, tarihçiler bu anlaşmaya Wedmore Antlaşması der.
+Teslimden üç hafta sonra Guthrum önde gelen 29 adamıyla birlikte Athelney yakınındaki [Aller’e](@aller-878), Alfred’in yanına gelir ve vaftiz babalığını Alfred’in yaptığı törenle orada vaftiz edilerek Æthelstan adını alır. Sekiz gün sonra vaftiz yağının bağının çözülmesi töreni [Wedmore](@wedmore-878) kraliyet malikânesinde yapılır, Guthrum on iki gün boyunca kendisini ve adamlarını armağanlarla onurlandıran kralın yanında kalır. Bugün Wedmore Antlaşması denen Wedmore’daki anlaşma, dönemin yalnızca bir anlatısından bilinir.\*
 
 @image danelaw-baptism-f31ac5
 
@@ -11,3 +11,7 @@ Teslimden üç hafta sonra Guthrum önde gelen 29 adamıyla birlikte Athelney ya
 @image danelaw-london-penny-491f16
 
 Alfred, Wessex halkının çoğu bunlardan birine en fazla 25 kilometre uzaklıkta yaşayacak biçimde burh denen tahkimli yerlerden bir ağ kurar. 10. yüzyılın başlarında ya da daha önce hazırlanan bir liste olan Burghal Hidage, Wessex’teki 30 kadar burhu ve her birine ayrılan hide sayısını verir. Her hide bir adam verir ve surun yaklaşık 5 metrelik her bölümünü dört adam korur, bu yüzden 2.400’er hide ile değerlendirilen [Winchester](@winchester-880) ile [Wallingford](@wallingford-880) en büyük garnizonlara sahiptir.
+
+### Notlar
+
+\* Asser.

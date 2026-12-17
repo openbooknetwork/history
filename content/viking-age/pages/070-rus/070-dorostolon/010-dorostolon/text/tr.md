@@ -1,4 +1,4 @@
-İmparator I. İoannis Çimiskis 970 yılını Küçük Asya’da Vardas Fokas’ın isyanını bastırmakla geçirir. 971’in başlarında birliklerini Trakya’ya geçirir ve Svyatoslav’a karşı bizzat yöneteceği sefer için erzak ve kuşatma makineleri toplar. Diyakoz Leon’a göre ordusu 15.000 piyade ve 13.000 atlıdan oluşur. Rum ateşiyle donatılmış 300 gemilik bir donanma, Rusların nehrin ötesine çekilme yolunu kesmek üzere Tuna’nın ağzına doğru yelken açar.
+İmparator I. İoannis Çimiskis 970 yılını Küçük Asya’da Vardas Fokas’ın isyanını bastırmakla geçirir. 971’in başlarında birliklerini Trakya’ya geçirir ve Svyatoslav’a karşı bizzat yöneteceği sefer için erzak ve kuşatma makineleri toplar. Bir anlatıya göre ordusu 15.000 piyade ve 13.000 atlıdan oluşur.\*\* Rum ateşiyle donatılmış 300 gemilik bir donanma, Rusların nehrin ötesine çekilme yolunu kesmek üzere Tuna’nın ağzına doğru yelken açar.
 
 @image dorostolon-preslav-b583b2
 
@@ -8,4 +8,10 @@ Svyatoslav ve Rus ordusunun ana gövdesi Tuna kıyısındaki Dorostolon’a çek
 
 @image dorostolon-gunthertuch-5f8c50
 
-Romalıların Durostorum’u, bugünkü Silistre olan Dorostolon, Tuna’nın sağ kıyısında surlarla çevrili bir kenttir. Yirmi yıl kadar sonra [Konstantinopolis’te](@constantinople-971) yazan Diyakoz Leon ile ondan bir yüzyıl sonra yazan İoannis Skilicis kuşatmayı ayrıntılarıyla anlatır. Leon Rus ordusunu 60.000 kişi olarak verir, tarihçi Julian Romane ise 30.000 olarak tahmin eder.
+Romalıların Durostorum’u, bugünkü Silistre olan Dorostolon, Tuna’nın sağ kıyısında surlarla çevrili bir kenttir. Biri yirmi yıl kadar sonra [Konstantinopolis’te](@constantinople-971), öteki bir yüzyıl sonra yazılan iki anlatı kuşatmayı ayrıntılarıyla anlatır.\*\* İlkine göre Rus ordusu 60.000 kişidir, günümüzden bir tahmine göre ise 30.000.\*
+
+### Notlar
+
+\* Sayılar: Diyakoz Leon; 30.000 için tarihçi Julian Romane.
+
+\*\* 15.000 ile 13.000’i veren Diyakoz Leon ve ondan bir yüzyıl sonra İoannis Skilicis.

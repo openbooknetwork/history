@@ -10,4 +10,8 @@ Cnut dies at Shaftesbury on 12 November 1035 and is buried in the Old Minster at
 
 @image cnut-harthacnut-penny-58fd80
 
-On 8 June 1042 Harthacnut collapses at a wedding feast at Lambeth and dies, the last Danish king of England. Edward, Æthelred’s son, becomes king. In Denmark Magnus succeeds under the pact he had made with Harthacnut, and by Heimskringla’s account he writes to Edward to claim England as well.
+On 8 June 1042 Harthacnut collapses at a wedding feast at Lambeth and dies, the last Danish king of England. Edward, Æthelred’s son, becomes king. In Denmark Magnus succeeds under the pact he had made with Harthacnut, and by one account\* he writes to Edward to claim England as well.
+
+### Notes
+
+\* Heimskringla.

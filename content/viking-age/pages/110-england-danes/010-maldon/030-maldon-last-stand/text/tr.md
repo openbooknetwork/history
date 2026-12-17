@@ -6,4 +6,8 @@ Vikingler kalkanlarını taşıyarak suyun üzerinden batıya geçer ve anakarad
 
 @image maldon-last-stand-ely-9464f5
 
-Ely keşişleri Byrhtnoth’un başsız cesedini manastırlarına götürüp orada gömer. Ramseyli Byrhtferth’e göre Vikingler o kadar çok adam yitirir ki gemilerine yetecek adam bulmakta zorlanırlar. Kral Æthelred, Canterbury Başpiskoposu Sigeric’in öğüdüyle Vikinglere ülkeden ayrılmaları için 10.000 pound öder, bu, kuşaklardır Viking akıncılarına ödenen ilk haraçtır.
+Ely keşişleri Byrhtnoth’un başsız cesedini manastırlarına götürüp orada gömer. Bir anlatıya göre\* Vikingler o kadar çok adam yitirir ki gemilerine yetecek adam bulmakta zorlanırlar. Kral Æthelred, Canterbury Başpiskoposu Sigeric’in öğüdüyle Vikinglere ülkeden ayrılmaları için 10.000 pound öder, bu, kuşaklardır Viking akıncılarına ödenen ilk haraçtır.
+
+### Notlar
+
+\* Ramseyli Byrhtferth.

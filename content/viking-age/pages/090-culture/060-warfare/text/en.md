@@ -8,6 +8,12 @@ Swords are costly and pass from one generation to the next. About 170 blades of 
 
 In battle men stand in a shield wall, the skjaldborg or shield fort, with the best-armed warriors in the front ranks, and fights open with arrows and thrown spears. The levy, the leiðangr, divides the coast into ship districts, each of which builds, crews and supplies a warship for two or three summer months, and the Older [Gulating](@gulen-950) Law requires each man to bring an axe or a sword, a spear and a shield, and each rowing bench a bow and 24 arrows. Kings and jarls keep a sworn retinue, the hird, and Cnut's housecarls in England live under a law of their own. The ring fortress of [Trelleborg](@slagelse-980) on Zealand, built from timber felled in 980, may have held a garrison of royal housecarls.
 
-Skaldic poems and the sagas, written down in the 13th century, tell of berserkers who fight in a trance-like fury. The earliest mention is in Thorbjörn Hornklofi's poem for Harald Fairhair from the late 9th century, which places berserkers and wolf-skinned úlfheðnar in his fleet at [Hafrsfjord](@hafrsfjord-890). Jarl Eiríkr Hákonarson outlaws berserkers in Norway in 1015, and the Icelandic law code Grágás sentences them to outlawry.
+By accounts written down in the 13th century\*, berserkers fight in a trance-like fury. The earliest mention, in a poem for Harald Fairhair from the late 9th century\*\*, places berserkers and wolf-skinned úlfheðnar in his fleet at [Hafrsfjord](@hafrsfjord-890). Jarl Eiríkr Hákonarson outlaws berserkers in Norway in 1015, and the Icelandic law code Grágás sentences them to outlawry.
 
 @image warfare-berserker-55366d
+
+### Notes
+
+\* Skaldic poems and the sagas.
+
+\*\* A poem by Thorbjörn Hornklofi.

@@ -1,4 +1,4 @@
-Emperor John I Tzimiskes spends 970 putting down the revolt of Bardas Phokas in Asia Minor. In early 971 he moves his troops to Thrace and gathers supplies and siege engines for a campaign against Sviatoslav that he leads in person. Leo the Deacon gives him 15,000 foot soldiers and 13,000 horsemen. A fleet of 300 ships armed with Greek fire sails for the mouth of the Danube to cut off the Rus' retreat across the river.
+Emperor John I Tzimiskes spends 970 putting down the revolt of Bardas Phokas in Asia Minor. In early 971 he moves his troops to Thrace and gathers supplies and siege engines for a campaign against Sviatoslav that he leads in person. By one account he has 15,000 foot soldiers and 13,000 horsemen.\*\* A fleet of 300 ships armed with Greek fire sails for the mouth of the Danube to cut off the Rus' retreat across the river.
 
 @image dorostolon-preslav-b583b2
 
@@ -8,4 +8,10 @@ Sviatoslav and the main Rus' army fall back to Dorostolon on the Danube. Fearing
 
 @image dorostolon-gunthertuch-5f8c50
 
-Dorostolon, the Roman Durostorum and modern Silistra, is a walled town on the right bank of the Danube. Leo the Deacon, writing in [Constantinople](@constantinople-971) two decades later, and John Skylitzes a century after him describe the siege in detail. Leo sets the Rus' army at 60,000 men, while the historian Julian Romane estimates 30,000.
+Dorostolon, the Roman Durostorum and modern Silistra, is a walled town on the right bank of the Danube. Two accounts, one written in [Constantinople](@constantinople-971) two decades later and the other a century after it, describe the siege in detail.\*\* By the first the Rus' army has 60,000 men, and by a modern estimate 30,000.\*
+
+### Notes
+
+\* Figures: Leo the Deacon; the historian Julian Romane for the 30,000.
+
+\*\* Leo the Deacon, who gives the 15,000 and the 13,000, and John Skylitzes a century after him.

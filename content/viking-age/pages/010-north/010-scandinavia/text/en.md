@@ -2,7 +2,7 @@ Around 790 Scandinavia is a land of many peoples and small realms. The Danes hol
 
 @image scandinavia-vendel-helmet-bd2534
 
-Power lies with chieftains and petty kings. The kings’ sagas that name these rulers were written in the 12th and 13th centuries. Archaeologists estimate about nine petty realms in western Norway alone and at least 20 in the whole country. In Denmark the Kanhave canal on Samsø, dug about 726, and the first rampart of the Danevirke, built about 737, point to a royal power able to order such works.
+Power lies with chieftains and petty kings. The kings’ sagas that name these rulers were written in the 12th and 13th centuries. By one estimate there are about nine petty realms in western Norway alone and at least 20 in the whole country. In Denmark the Kanhave canal on Samsø, dug about 726, and the first rampart of the Danevirke, built about 737, point to a royal power able to order such works.
 
 @image scandinavia-birka-8a052c
 

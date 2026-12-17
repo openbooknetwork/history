@@ -77,7 +77,7 @@ writePlan(`${G}/020-stamford-bridge-crossing`, {
     arrows: [
       arrow('english', [[240, -1050], [228, -950], [220, -880]], 40, 'english-advance', 'The English army comes down the road from York'),
       arrow('norway', [[90, -60], [30, -15], [-30, 15], [-140, 170], [-210, 300]], 35, 'west-bank-flight', 'Survivors flee over the bridge to the east bank', 'dashed'),
-      arrow('norway', [go(back(wall1, 0.3), 122, 20), [-800, 800], [-1150, 760]], 30, 'messengers', 'By Snorri’s account, riders go to the ships at Riccall for help'),
+      arrow('norway', [go(back(wall1, 0.3), 122, 20), [-800, 800], [-1150, 760]], 30, 'messengers', 'By one account, riders go to the ships at Riccall for help'),
     ],
     clashes: [clash(mid(front(van), front(westNorse)))],
   },
@@ -91,7 +91,7 @@ writePlan(`${G}/020-stamford-bridge-crossing`, {
 
 // --- the English cross and attack the shield wall, Harald and Tostig fall ---
 // equal widths and opposite bows keep the two curved lines 50 m apart along their whole length
-const ring = unit('norway', 'infantry', [-400, 640], 750, 70, 302, 'shield-wall', 'Norwegian shield wall under Harald Hardrada and Tostig, many without mail. By Snorri’s account its wings bend back into a ring', { bow: 200 });
+const ring = unit('norway', 'infantry', [-400, 640], 750, 70, 302, 'shield-wall', 'Norwegian shield wall under Harald Hardrada and Tostig, many without mail. By one account its wings bend back into a ring', { bow: 200 });
 const line2 = unit('english', 'infantry', go(ring.ne, 302, 70 / 2 + 50 + 100 / 2), 750, 100, 122, 'english', 'English army under Harold Godwinson, 10,500 to 15,000', { bow: -200 });
 writePlan(`${G}/030-stamford-bridge-shield-wall`, {
   bbox,
@@ -105,7 +105,7 @@ writePlan(`${G}/030-stamford-bridge-shield-wall`, {
   },
   markers: {
     'stamford-bridge-shield-wall-harold': mark([-560, 0], 'Harold Godwinson', 'Housecarls and thegns, on foot', 'english'),
-    'stamford-bridge-shield-wall-harald': mark([-600, 820], 'Harald Hardrada', 'Arrow in the throat, by Snorri', 'norway', 'skull'),
+    'stamford-bridge-shield-wall-harald': mark([-600, 820], 'Harald Hardrada', 'Arrow in the throat, by one account', 'norway', 'skull'),
     'stamford-bridge-shield-wall-tostig': mark([-230, 1080], 'Tostig', 'Takes the banner, then falls', 'norway', 'skull'),
   },
 });

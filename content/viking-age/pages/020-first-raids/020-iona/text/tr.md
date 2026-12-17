@@ -1,4 +1,4 @@
-795’te Ulster Yıllıkları "Rechru’nun putperestlerce yakılışını" kaydeder, bu İrlanda’ya yapılan ilk Viking baskınıdır. Rechru, Antrim kıyısı açığındaki [Rathlin](@rathlin-795) ya da Dublin’in kuzeyindeki [Lambay](@lambay-795) adası olarak tanımlanır. Aynı yıl akıncılar, Mull Adası açığında Columba’nın kurduğu [Iona](@iona-795) manastırına ve Sligo kıyısı açığındaki [Inishmurray’e](@inishmurray-795) saldırır. Büyük olasılıkla batı Norveç fiyortlarından Shetland ve Orkney üzerinden, İskoçya’nın Atlantik kıyısı boyunca gelirler.
+795’te bir İrlanda anlatısı "Rechru’nun putperestlerce yakılışını" kaydeder\*, bu İrlanda’ya yapılan ilk Viking baskınıdır. Rechru, Antrim kıyısı açığındaki [Rathlin](@rathlin-795) ya da Dublin’in kuzeyindeki [Lambay](@lambay-795) adası olarak tanımlanır. Aynı yıl akıncılar, Mull Adası açığında Columba’nın kurduğu [Iona](@iona-795) manastırına ve Sligo kıyısı açığındaki [Inishmurray’e](@inishmurray-795) saldırır. Büyük olasılıkla batı Norveç fiyortlarından Shetland ve Orkney üzerinden, İskoçya’nın Atlantik kıyısı boyunca gelirler.
 
 @image iona-abbey-c74536
 
@@ -8,6 +8,10 @@ Ardından 798’de Brega kıyısına, 807’de de Connacht kıyısına baskınla
 
 @image iona-kells-71a20d
 
-Baskınlar, her yılın olaylarını birkaç sözcükle kaydeden İrlanda yıllıklarından bilinir. Bu yıllıklar, 740 dolaylarına kadar Iona’da tutulan kayıtları da kullanan ve 800 dolaylarından itibaren İrlanda’nın orta kesiminde derlenen İrlanda Vakayinamesi’ne dayanır. Bu kaynağı en eksiksiz biçimde Ulster Yıllıkları korur, yıllıkların adını verdiği ilk akıncı da 837’de anılan Saxolb’dur.
+Baskınlar, her yılın olaylarını birkaç sözcükle kaydeden İrlanda yıllıklarından bilinir. Bu yıllıklar, 740 dolaylarına kadar Iona’da tutulan kayıtları da kullanan ve 800 dolaylarından itibaren İrlanda’nın orta kesiminde derlenen İrlanda Vakayinamesi’ne dayanır. Bu kaynağı en eksiksiz biçimde Ulster Yıllıkları korur, bu yıllıkların adını verdiği ilk akıncı da 837’de anılan Saxolb’dur.
 
 @image iona-annals-7d768b
+
+### Notlar
+
+\* Ulster Yıllıkları.

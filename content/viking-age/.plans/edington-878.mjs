@@ -41,8 +41,8 @@ writePlan(`${G}/020-edington-shield-wall`, {
   emblem: {
     units: [
       fort('Bratton Camp, an Iron Age hillfort, the Danish stronghold by tradition'),
-      unit('danes', 'infantry', 0, 0, 800, 70, 'danes', 'Guthrum’s army, the whole Viking army by Asser, about 4,000 by modern estimates'),
-      unit('english', 'infantry', 0, 140, 820, 85, 'west-saxons', 'Alfred’s army in the dense shield wall of Asser’s account, the men of Somerset, Wiltshire and western Hampshire, 2,000 to 6,000 by modern estimates'),
+      unit('danes', 'infantry', 0, 0, 800, 70, 'danes', 'Guthrum’s army, the whole Viking army by one account, about 4,000 by modern estimates'),
+      unit('english', 'infantry', 0, 140, 820, 85, 'west-saxons', 'Alfred’s army in a dense shield wall by one account, the men of Somerset, Wiltshire and western Hampshire, 2,000 to 6,000 by modern estimates'),
     ],
     arrows: [
       arrow('english', [[-650, 950], [-480, 600], [-320, 250]], 60, 'advance', 'Alfred’s army comes up from Iley Oak at dawn'),
@@ -71,7 +71,7 @@ writePlan(`${G}/030-edington-siege`, {
     ],
   },
   markers: {
-    'edington-siege-field': mark(P(150, 250), 'Battlefield', 'Great slaughter, by Asser', 'danes', 'skull'),
+    'edington-siege-field': mark(P(150, 250), 'Battlefield', 'Great slaughter, by one account', 'danes', 'skull'),
     'edington-siege-guthrum': mark(P(-1080, -1380), 'Guthrum', 'Sues for peace after 14 days', 'danes'),
     'edington-siege-alfred': mark(P(80, -880), 'Alfred', 'Camps before the gates', 'english'),
     'edington-siege-village': mark(P(...VILLAGE), 'Edington', 'Village below the scarp', 'english', 'landmark'),

@@ -2,4 +2,8 @@
 
 @image paris-flood-petit-chatelet-182123
 
-Danlar kuleye sol kıyıdan saldırıp onu ateşe verir ve on iki savunucu öldürülür. Abbo on ikisinin de adını kaydeder. Dan ordusunun bir bölümü ardından kuşatmadan ayrılıp Le Mans, Chartres ve Évreux’ye akın eder, bir kuvvet ise kentin önündeki ordugâhlarda kalır.
+Danlar kuleye sol kıyıdan saldırıp onu ateşe verir ve on iki savunucu öldürülür. On ikisinin de adı kayda geçmiştir.\* Dan ordusunun bir bölümü ardından kuşatmadan ayrılıp Le Mans, Chartres ve Évreux’ye akın eder, bir kuvvet ise kentin önündeki ordugâhlarda kalır.
+
+### Notlar
+
+\* Abbo.

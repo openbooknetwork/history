@@ -18,8 +18,8 @@ card on their page and have no phases. Six have sources that give positions and 
 - Stamford Bridge 1066: the Anglo-Saxon Chronicle and Snorri Sturluson's Heimskringla.
 
 Draw only what the sources describe. The sagas and the Cogad were written down one to two centuries after the
-events: where a plan follows one of them, say so in the text ("by Snorri's account"). Where the field is known by
-tradition only, say so too.
+events: where a plan follows one of them, say so in the text ("by one account", with an asterisk, and the author
+in the page's notes; no author is named outside the notes). Where the field is known by tradition only, say so too.
 
 ## Folders and ids
 
@@ -49,8 +49,8 @@ commander take his colour. Rivers, marshes and the sea take the `water` family.
 - Walls, ramparts, bridges and bridge towers: `works` along the real line. A small fortress: `fort`.
 
 The chronicles give large numbers: Abbo writes of 700 ships and 40,000 men at Paris, Leo the Deacon of 60,000
-Rus'. Write the source's number with its author in the name ("Sigfrid's army, 40,000 by Abbo") and draw the
-block at the size modern estimates allow.
+Rus'. Write the source's number in the name without its author ("Sigfrid's army, 40,000 by one account"), name
+the author in the notes of the page's text, and draw the block at the size modern estimates allow.
 
 Twelve units on a phase page at most, as in the Punic Wars rules, and fewer is better.
 

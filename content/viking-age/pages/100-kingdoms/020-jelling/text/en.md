@@ -1,6 +1,6 @@
 Gorm the Old first appears in 936, when he receives Archbishop Unni of Hamburg-Bremen. He rules from [Jelling](@jelling-958) in Jutland, perhaps over Jutland alone, and raises the smaller of the two Jelling stones in memory of his wife Thyra. The burial chamber in the northern mound at Jelling is built of timber felled in 958, and Gorm probably dies in the winter of 958 to 959.
 
-Gorm’s son Harald Bluetooth raises the larger stone around 965 in memory of his parents. Its runes say that Harald won all of Denmark and Norway for himself and made the Danes Christian, and one face carries an image of the crucified Christ. Widukind of Corvey, writing in Harald’s lifetime, tells that a cleric named Poppa converted the king by carrying a heavy weight of heated iron without being burned. Harald moves his father’s body from the mound into a church beside it.
+Gorm’s son Harald Bluetooth raises the larger stone around 965 in memory of his parents. Its runes say that Harald won all of Denmark and Norway for himself and made the Danes Christian, and one face carries an image of the crucified Christ. By an account written in Harald’s lifetime\*, a cleric named Poppa converted the king by carrying a heavy weight of heated iron without being burned. Harald moves his father’s body from the mound into a church beside it.
 
 @image jelling-stone-6ba2ea
 
@@ -8,6 +8,12 @@ Harald strengthens the Danevirke, the rampart across the neck of Jutland, with a
 
 @image jelling-poppo-d14dee
 
-In Norway Haakon Sigurdsson, jarl of Lade, rules from about 975 as Harald’s vassal but breaks with him, and by the sagas’ account he defeats a Danish fleet of Jomsvikings at Hjörungavágr, traditionally in 986. At about the same time Harald’s son Sweyn Forkbeard rebels and drives him out of Denmark. Adam of Bremen, writing a century later, says that Harald dies of his wounds at [Jumne](@jumne-986), the Jomsborg of the sagas, and is buried at Roskilde.
+In Norway Haakon Sigurdsson, jarl of Lade, rules from about 975 as Harald’s vassal but breaks with him, and by one account\*\* he defeats a Danish fleet of Jomsvikings at Hjörungavágr, traditionally in 986. At about the same time Harald’s son Sweyn Forkbeard rebels and drives him out of Denmark. By an account written a century later\*\*, Harald dies of his wounds at [Jumne](@jumne-986), the Jomsborg of other accounts\*\*, and is buried at Roskilde.
 
 @image jelling-trelleborg-000164
+
+### Notes
+
+\* Widukind of Corvey.
+
+\*\* The sagas for Hjörungavágr and the name Jomsborg, Adam of Bremen for Harald’s death.

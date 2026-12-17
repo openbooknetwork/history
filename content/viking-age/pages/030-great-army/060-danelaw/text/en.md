@@ -1,4 +1,4 @@
-Three weeks after the surrender Guthrum comes with 29 of his leading men to Alfred at [Aller](@aller-878), near Athelney, and is baptised there with Alfred as his godfather, taking the name Æthelstan. Eight days later the unbinding of his chrism takes place at the royal estate of [Wedmore](@wedmore-878), and Guthrum stays twelve days with the king, who honours him and his men with gifts. Asser is the only contemporary writer to tell of an agreement at Wedmore, which historians call the Treaty of Wedmore.
+Three weeks after the surrender Guthrum comes with 29 of his leading men to Alfred at [Aller](@aller-878), near Athelney, and is baptised there with Alfred as his godfather, taking the name Æthelstan. Eight days later the unbinding of his chrism takes place at the royal estate of [Wedmore](@wedmore-878), and Guthrum stays twelve days with the king, who honours him and his men with gifts. An agreement at Wedmore, now called the Treaty of Wedmore, is known from one account of the time alone.\*
 
 @image danelaw-baptism-f31ac5
 
@@ -11,3 +11,7 @@ In 886 Alfred occupies [London](@london-886), restores the old Roman city and gi
 @image danelaw-london-penny-491f16
 
 Alfred builds a network of fortified places, the burhs, so that most people in Wessex live within about 15 miles of one. The Burghal Hidage, a list of the early 10th century or before, names some 30 burhs in Wessex and the hides assigned to each. One man comes from every hide, and four men guard every pole of wall, so [Winchester](@winchester-880) and [Wallingford](@wallingford-880), rated at 2,400 hides each, have the largest garrisons.
+
+### Notes
+
+\* Asser.

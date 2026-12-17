@@ -8,6 +8,12 @@
 
 @image hardrada-elisiv-96c731
 
-Harald Danimarka tahtında da hak iddia eder, 1048’den başlayarak neredeyse her yıl Danimarka kıyılarına akın eder ve 1049’da [Hedeby’yi](@hedeby-1049) yakar. 9 Ağustos 1062’de Halland’daki Nissan ırmağının ağzında Sweyn’in donanmasıyla karşılaşır ve Snorri’nin anlatımına göre bütün gece süren savaşta 70 Danimarka gemisinin mürettebatını temizler. Sweyn kaçar ve iki kral 1064’te eski sınırları koruyarak barış yapar. Ülke içinde büyük ailelerin ve Opplandene çiftçilerinin direnişini kırması ona Hardrada, yani “sert hükümdar” adını kazandırır.
+Harald Danimarka tahtında da hak iddia eder, 1048’den başlayarak neredeyse her yıl Danimarka kıyılarına akın eder ve 1049’da [Hedeby’yi](@hedeby-1049) yakar. 9 Ağustos 1062’de Halland’daki Nissan ırmağının ağzında Sweyn’in donanmasıyla karşılaşır ve bir anlatıya göre\*\* bütün gece süren savaşta 70 Danimarka gemisinin mürettebatını temizler. Sweyn kaçar ve iki kral 1064’te eski sınırları koruyarak barış yapar. Ülke içinde büyük ailelerin ve Opplandene çiftçilerinin direnişini kırması ona Hardrada, yani “sert hükümdar” adını kazandırır.
 
 @image hardrada-nisa-6d6c41
+
+### Notlar
+
+\* Sayılar: 300 gemi için sagalar, daha küçük Danimarka donanması için Saxo.
+
+\*\* Snorri Sturluson.

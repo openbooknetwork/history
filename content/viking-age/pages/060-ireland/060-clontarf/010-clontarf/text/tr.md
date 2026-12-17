@@ -2,8 +2,14 @@
 
 @image clontarf-ward-0b478e
 
-Sigtrygg denizaşırı yardım arar ve [Orkney](@orkney-1014) kontu Şişman Sigurd ile [Man Adası’ndan](@man-1014) Brodir adlı bir Vikingi yanına çeker. Njáls destanı, Sigtrygg’in ikisine de İrlanda krallığını vaat ettiğini yazar. Orkney ve Man filoları 1014’ün Kutsal Haftası’nda Dublin’e gelir.
+Sigtrygg denizaşırı yardım arar ve [Orkney](@orkney-1014) kontu Şişman Sigurd ile [Man Adası’ndan](@man-1014) Brodir adlı bir Vikingi yanına çeker. Bir anlatıya göre\* Sigtrygg ikisine de İrlanda krallığını vaat eder. Orkney ve Man filoları 1014’ün Kutsal Haftası’nda Dublin’e gelir.
 
-Brian Munster ordusunu toplar, Máel Sechnaill ile iki Connacht kralı, Uí Fiachrach Aidhne kralı Mael Ruanaid Ua hEidhin ve Uí Maine kralı Tadhg Ua Cellaigh de ona katılır, ordu Dublin’in üzerine yürür. Yaklaşık bir yüzyıl sonra yazılan Cogad Gáedel re Gallaib’e göre Brian adamlarını Liffey’in karşı yakasına geçirip kentin kuzeyindeki toprakları Howth’a kadar yaktırır, yetmişini geçmiş olan Brian ise dua etmek için geride kalır. 23 Nisan’da, Kutsal Cuma sabahı, Dublin ve Leinster ordusu onu karşılamak üzere kentten çıkar.
+Brian Munster ordusunu toplar, Máel Sechnaill ile iki Connacht kralı, Uí Fiachrach Aidhne kralı Mael Ruanaid Ua hEidhin ve Uí Maine kralı Tadhg Ua Cellaigh de ona katılır, ordu Dublin’in üzerine yürür. Yaklaşık bir yüzyıl sonra yazılan bir anlatıya göre\*\* Brian adamlarını Liffey’in karşı yakasına geçirip kentin kuzeyindeki toprakları Howth’a kadar yaktırır, yetmişini geçmiş olan Brian ise dua etmek için geride kalır. 23 Nisan’da, Kutsal Cuma sabahı, Dublin ve Leinster ordusu onu karşılamak üzere kentten çıkar.
 
 @image clontarf-frazer-2a2f1e
+
+### Notlar
+
+\* Njáls destanı.
+
+\*\* Cogad Gáedel re Gallaib.

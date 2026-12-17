@@ -39,7 +39,7 @@ const ground = [{ area: [[-6.2112, 53.3598], [-6.2029, 53.3594], [-6.1978, 53.35
   [-6.1800, 53.3612], [-6.1760, 53.3636], [-6.1650, 53.3680], [-6.1500, 53.3780], [-6.1400, 53.3850], [-6.1330, 53.3920],
   [-6.1510, 53.3870], [-6.1580, 53.3850]] }];
 
-const bridge = { side: 'neutral', path: [[-6.2458, 53.36244], [-6.2442, 53.36376]], width: 30, id: 'dubgall-bridge', name: 'Dubgall’s Bridge, which Seán Duffy places on the Tolka' };
+const bridge = { side: 'neutral', path: [[-6.2458, 53.36244], [-6.2442, 53.36376]], width: 30, id: 'dubgall-bridge', name: 'Dubgall’s Bridge, by one reading on the Tolka' };
 const weir = { side: 'neutral', path: [[-6.2385, 53.3598], [-6.2330, 53.3606], [-6.2270, 53.3612]], width: 25, style: 'trench', id: 'weir', name: 'The fishing weir of Clontarf, where Toirdelbach drowns, at an approximate place' };
 
 const unit = (side, type, at, width, depth, id, name, extra = {}) => ({ side, type, at, width, depth, facing: side === 'celts' ? IRISH : NORSE, id, name, ...extra });
@@ -49,7 +49,7 @@ const mark = (lnglat, label, note, color, icon = 'user') => ({ lnglat, icon, col
 const copy = x => JSON.parse(JSON.stringify(x));
 
 const tent = unit('celts', 'camp', P(-500, -1300), 240, 200, 'tent', 'Brian’s tent behind the lines, guarded by a few men', { facing: IRISH });
-const meath = unit('celts', 'infantry', P(-1250, -700), 450, 120, 'meath', 'Máel Sechnaill, king of Tara, and the men of Meath, standing apart by the Cogad’s account');
+const meath = unit('celts', 'infantry', P(-1250, -700), 450, 120, 'meath', 'Máel Sechnaill, king of Tara, and the men of Meath, standing apart by one account');
 // the road from the town: over the Liffey, along the north bank and over the Tolka at Dubgall's Bridge
 const fromTown = [[-6.2600, 53.3545], [-6.2530, 53.3580], [-6.2450, 53.3631], [-6.2380, 53.3652]];
 
@@ -62,7 +62,7 @@ const west = [
 // --- overview: the fleets from Orkney and Man, Brian's march, the burning of Fine Gall; the battle card at Clontarf ---
 writePlan(`${G}/010-clontarf`, {
   routes: {
-    'sigtrygg-1013': { name: 'Sigtrygg sails to Orkney to win Earl Sigurd, by Njáls saga, winter 1013–1014', color: 'norse', style: 'dashed', path: [...west].reverse() },
+    'sigtrygg-1013': { name: 'Sigtrygg sails to Orkney to win Earl Sigurd, by one account, winter 1013–1014', color: 'norse', style: 'dashed', path: [...west].reverse() },
     'sigurd-1014': { name: 'Sigurd, earl of Orkney, sails to Dublin, Holy Week 1014', color: 'orkney', offset: 6, path: west },
     'brodir-1014': { name: 'Brodir’s fleet from the Isle of Man to Dublin, Holy Week 1014', color: 'isles', path: [
       [-4.48, 54.15], [-4.45, 54.1], [-4.65, 54.0], [-4.9, 53.93], [-5.5, 53.6], [-5.9, 53.42], [-6.1, 53.345], [-6.2, 53.352]] },
@@ -70,7 +70,7 @@ writePlan(`${G}/010-clontarf`, {
       [-8.441, 52.806], [-8.15, 52.86], [-7.75, 52.95], [-7.35, 53.05], [-6.911, 53.158], [-6.7, 53.24], [-6.5, 53.3], [-6.3215, 53.3431]] },
     'meath-1014': { name: 'Máel Sechnaill and the men of Meath join Brian, April 1014', color: 'mide', path: [
       [-6.612, 53.578], [-6.55, 53.47], [-6.43, 53.39], [-6.3215, 53.3431]] },
-    'fine-gall-1014': { name: 'Brian’s men burn the country north of Dublin as far as Howth, by the Cogad, April 1014', color: 'celts', path: [
+    'fine-gall-1014': { name: 'Brian’s men burn the country north of Dublin as far as Howth, by one account, April 1014', color: 'celts', path: [
       [-6.3215, 53.3431], [-6.33, 53.36], [-6.3, 53.39], [-6.22, 53.41], [-6.13, 53.4], [-6.066, 53.386]] },
   },
   markers: {
@@ -124,12 +124,12 @@ writePlan(`${G}/030-clontarf-rout`, {
     works: [bridge, weir],
     units: [
       { ...tent, name: 'Brian’s tent, where Brodir kills him' },
-      { ...meath, name: 'Máel Sechnaill and the men of Meath. The Annals of the Four Masters say that he completes the rout' },
-      unit('norse', 'irregular', P(-1000, 190), 420, 110, 'dubliners', 'The men of Dublin, cut down by the men of Connacht. By the Cogad 20 of them survive'),
+      { ...meath, name: 'Máel Sechnaill and the men of Meath. By one account he completes the rout' },
+      unit('norse', 'irregular', P(-1000, 190), 420, 110, 'dubliners', 'The men of Dublin, cut down by the men of Connacht. By one account 20 of them survive'),
       unit('norse', 'irregular', P(-300, 230), 520, 110, 'leinster', 'The Leinstermen break. Máel Mórda, king of Leinster, is killed'),
       unit('norse', 'irregular', P(430, 250), 520, 110, 'foreigners', 'The Vikings from overseas break and make for their ships'),
       unit('norse', 'ships', P(700, 1050), 800, 400, 'fleet', 'The rising tide carries the ships away from the shore', { count: 8, rows: 2, facing: 150 }),
-      unit('celts', 'infantry', P(-850, 30), 450, 150, 'connacht', 'The men of Connacht. By the Cogad 100 of them survive'),
+      unit('celts', 'infantry', P(-850, 30), 450, 150, 'connacht', 'The men of Connacht. By the same account 100 of them survive'),
       unit('celts', 'infantry', P(-250, 60), 560, 150, 'munster', 'The men of Munster'),
       unit('celts', 'infantry', P(430, 90), 520, 150, 'dal-gcais', 'The Dál gCais under Murchad drive the Vikings into the sea'),
     ],

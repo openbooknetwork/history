@@ -30,7 +30,7 @@ const water = [estuary, channel];
 // wedge and the whole estuary, so no edge of it runs under the translucent water, and the water lies on top
 const land = [{ area: [[0.6900, 51.7240], [0.6900, 51.7300], [0.7280, 51.7312], [0.7280, 51.7128], [0.7150, 51.7141], [0.6988, 51.7201], [0.6900, 51.7240]] }];
 const causeway = { side: 'neutral', path: [A, [0.70700, 51.71925], B], width: 18, id: 'causeway', name: 'The causeway to Northey Island, passable at low tide' };
-const fleet = { side: 'norway', type: 'ships', at: [0.71249, 51.72187], width: 260, depth: 40, count: 7, facing: 131, id: 'fleet', name: 'The Viking fleet at Northey Island, 93 ships by the Anglo-Saxon Chronicle' };
+const fleet = { side: 'norway', type: 'ships', at: [0.71249, 51.72187], width: 260, depth: 40, count: 7, facing: 131, id: 'fleet', name: 'The Viking fleet at Northey Island, 93 ships by one account' };
 
 const unit = (side, type, u, w, width, depth, id, name, extra = {}) => ({ side, type, at: P(u, w), width, depth, facing: side === 'english' ? ENGLISH : VIKINGS, id, name, ...extra });
 const arrow = (side, path, width, id, name, style) => ({ side, path, width, id, name, ...(style ? { style } : {}) });
@@ -59,7 +59,7 @@ writePlan(`${G}/020-maldon-causeway`, {
   emblem: copy({
     land, water, works: [causeway],
     units: [
-      unit('english', 'infantry', 0, -100, 260, 45, 'english', 'Byrhtnoth’s army on the shore: his household troops and the Essex levy, about 1,000 by Cyril Hart’s estimate'),
+      unit('english', 'infantry', 0, -100, 260, 45, 'english', 'Byrhtnoth’s army on the shore: his household troops and the Essex levy, about 1,000 by one estimate'),
       unit('english', 'infantry', 0, 8, 75, 30, 'three', 'Wulfstan, Ælfhere and Maccus hold the causeway'),
       { side: 'norway', type: 'infantry', at: [0.71150, 51.71940], width: 200, depth: 90, facing: 275, id: 'vikings', name: 'The Viking army on Northey Island, 2,000 to 4,000 men by modern estimates' },
       fleet,
@@ -71,7 +71,7 @@ writePlan(`${G}/020-maldon-causeway`, {
     'maldon-causeway-byrhtnoth': mark(P(-80, -210), 'Byrhtnoth', 'Ealdorman of Essex', 'english'),
     'maldon-causeway-three': mark(P(-230, 110), 'Wulfstan, Ælfhere, Maccus', 'Hold the causeway', 'english', 'swords'),
     'maldon-causeway-vikings': mark([0.71330, 51.71940], 'Viking army', 'Camped on Northey Island', 'norway', 'swords'),
-    'maldon-causeway-fleet': mark([0.71080, 51.72290], 'The fleet', '93 ships by the Chronicle', 'norway', 'ship'),
+    'maldon-causeway-fleet': mark([0.71080, 51.72290], 'The fleet', '93 ships by one account', 'norway', 'ship'),
   },
 });
 

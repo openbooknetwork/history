@@ -8,6 +8,10 @@ Donanma 25 Eylül’de Guadalquivir’e girer ve bataklıklardaki Isla Menor’d
 
 @image seville-mosque-5db9d8
 
-Birkaç çatışmadan sonra Müslüman ordusu 11 ya da 17 Kasım’da bugünkü Tablada olan Talyata’da zafer kazanır. Müslüman yazarlar 500 ile 1.000 arasında Vikingin öldürüldüğünü, 30 geminin yakıldığını ve en az 400 kişinin esir alınıp hurma ağaçlarına asıldığını yazar, Ann Christys bu ayrıntıların bir kısmının sonraki yazarlarca eklenmiş olabileceğini düşünür. Kurtulanlar ganimetlerini ve esirlerini yiyecek ve giysi karşılığında bırakıp İspanya’dan ayrılır. Abdurrahman Sevilla’da bir tersane kurdurur ve kentlerin çevresine surlar yaptırır, 859 ve 966’daki Viking baskınları başarısız kalır.
+Birkaç çatışmadan sonra Müslüman ordusu 11 ya da 17 Kasım’da bugünkü Tablada olan Talyata’da zafer kazanır. Müslüman anlatılarına göre 500 ile 1.000 arasında Viking öldürülür, 30 gemi yakılır ve en az 400 kişi esir alınıp hurma ağaçlarına asılır, bu ayrıntılar sonradan eklenmiş olabilir.\* Kurtulanlar ganimetlerini ve esirlerini yiyecek ve giysi karşılığında bırakıp İspanya’dan ayrılır. Abdurrahman Sevilla’da bir tersane kurdurur ve kentlerin çevresine surlar yaptırır, 859 ve 966’daki Viking baskınları başarısız kalır.
 
 @image seville-dirham-e7b956
+
+### Notlar
+
+\* Christys bu ayrıntıların sonraki yazarlarca eklenmiş olabileceğini düşünür.

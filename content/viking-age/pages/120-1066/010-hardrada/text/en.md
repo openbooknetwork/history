@@ -8,6 +8,12 @@ In 1042 Harald escapes from Constantinople with two ships and returns to Kiev, w
 
 @image hardrada-elisiv-96c731
 
-Harald claims Denmark as well and raids its coasts almost every year from 1048, and in 1049 he burns [Hedeby](@hedeby-1049). On 9 August 1062 he meets Sweyn’s fleet at the mouth of the river Nissan in Halland, and by Snorri’s account clears 70 Danish ships in a battle that lasts through the night. Sweyn escapes, and in 1064 the two kings make peace on the old borders. At home Harald breaks the opposition of the great families and the farmers of the Uplands, which earns him the name Hardrada, the hard ruler.
+Harald claims Denmark as well and raids its coasts almost every year from 1048, and in 1049 he burns [Hedeby](@hedeby-1049). On 9 August 1062 he meets Sweyn’s fleet at the mouth of the river Nissan in Halland, and by one account\*\* clears 70 Danish ships in a battle that lasts through the night. Sweyn escapes, and in 1064 the two kings make peace on the old borders. At home Harald breaks the opposition of the great families and the farmers of the Uplands, which earns him the name Hardrada, the hard ruler.
 
 @image hardrada-nisa-6d6c41
+
+### Notes
+
+\* Figures: the sagas for the 300 ships, Saxo for the smaller Danish fleet.
+
+\*\* Snorri Sturluson.

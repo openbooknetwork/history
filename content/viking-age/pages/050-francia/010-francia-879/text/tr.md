@@ -2,7 +2,7 @@
 
 @image francia-879-coronation-45f8aa
 
-3 Ağustos 881’de III. Louis ile Karloman, Abbeville’in batısında Vimeu bölgesindeki Saucourt’ta Danları yener. Fulda Yıllıkları 9.000 Dan’ın öldürüldüğünü yazar, Eski Yüksek Almanca Ludwigslied de zaferi kutlar. Ordu doğuya, Meuse’e döner ve [Asselt’te](@asselt-882) tahkimli bir ordugâh kurar. Kış boyunca Liège’i, Maastricht’i ve Tongeren’i yakar, Aachen’deki Şarlman sarayını ateşe verir, Köln’ü, Bonn’u ve Prüm Manastırı’nı yağmalar, 5 Nisan 882’de de [Trier’i](@trier-882) alır.
+3 Ağustos 881’de III. Louis ile Karloman, Abbeville’in batısında Vimeu bölgesindeki Saucourt’ta Danları yener. Bir sayıma göre 9.000 Dan öldürülür\*, Eski Yüksek Almanca Ludwigslied de zaferi kutlar. Ordu doğuya, Meuse’e döner ve [Asselt’te](@asselt-882) tahkimli bir ordugâh kurar. Kış boyunca Liège’i, Maastricht’i ve Tongeren’i yakar, Aachen’deki Şarlman sarayını ateşe verir, Köln’ü, Bonn’u ve Prüm Manastırı’nı yağmalar, 5 Nisan 882’de de [Trier’i](@trier-882) alır.
 
 @image francia-879-saucourt-66efce
 
@@ -11,3 +11,7 @@
 @image francia-879-ludwigslied-ac77f8
 
 883’te ordunun geri kalanı batıya döner, Somme’da Karloman’ı yener ve kışı Amiens’te geçirir. Şubat 884’te Karloman ayrılmaları için 12.000 pound gümüş önerir, ordu da ekimde Boulogne’a geçer ve orada bir bölümü İngiltere’ye, bir bölümü Leuven’e gitmek üzere ikiye ayrılır. Karloman Aralık 884’te ölür ve Batı Frank soyluları Şişman Karl’ı kral olmaya çağırır.
+
+### Notlar
+
+\* Sayılar: Fulda Yıllıkları.

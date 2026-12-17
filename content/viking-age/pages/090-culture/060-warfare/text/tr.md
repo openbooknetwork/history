@@ -8,6 +8,12 @@ Kılıçlar pahalıdır ve kuşaktan kuşağa geçer. 9. ile 11. yüzyıllar ara
 
 Savaşta adamlar en iyi silahlanmış savaşçıların ön saflarda durduğu bir kalkan duvarında, skjaldborg ya da kalkan kalesinde dizilir, çarpışmalar oklar ve atılan mızraklarla başlar. Leiðangr denen asker yükümlülüğü kıyıyı gemi bölgelerine ayırır, her bölge bir savaş gemisi yapar, mürettebatını sağlar ve gemiyi iki ya da üç yaz ayı için donatır. Eski [Gulating](@gulen-950) Yasası her adamın bir balta ya da kılıç, bir mızrak ve bir kalkan, her kürek sırasının da bir yay ve 24 ok getirmesini ister. Krallar ve jarllar hird denen yeminli bir maiyet tutar, Knut’un İngiltere’deki huskarlları da kendilerine özgü bir yasaya tabidir. Sjælland’daki [Trelleborg](@slagelse-980) halka kalesi 980’de kesilmiş kerestelerle yapılır ve belki kraliyet huskarllarından bir garnizon barındırır.
 
-Skald şiirleri ve 13. yüzyılda yazıya geçirilen sagalar, kendinden geçmiş bir öfkeyle savaşan berserkerlerden söz eder. Bunlardan ilk kez Thorbjörn Hornklofi’nin 9. yüzyıl sonunda Güzel Saçlı Harald için yazdığı şiirde söz edilir, şiir berserkerleri ve kurt postlu úlfheðnar’ı Harald’ın [Hafrsfjord’daki](@hafrsfjord-890) filosuna yerleştirir. Jarl Eiríkr Hákonarson 1015’te Norveç’te berserkerleri kanun dışı ilan eder, İzlanda yasası Grágás da onları sürgünle cezalandırır.
+13. yüzyılda yazıya geçirilen anlatılar\*, kendinden geçmiş bir öfkeyle savaşan berserkerlerden söz eder. Bunlardan ilk kez 9. yüzyıl sonunda Güzel Saçlı Harald için yazılan bir şiirde\*\* söz edilir, şiir berserkerleri ve kurt postlu úlfheðnar’ı Harald’ın [Hafrsfjord’daki](@hafrsfjord-890) filosuna yerleştirir. Jarl Eiríkr Hákonarson 1015’te Norveç’te berserkerleri kanun dışı ilan eder, İzlanda yasası Grágás da onları sürgünle cezalandırır.
 
 @image warfare-berserker-55366d
+
+### Notlar
+
+\* Skald şiirleri ve sagalar.
+
+\*\* Thorbjörn Hornklofi’nin bir şiiri.

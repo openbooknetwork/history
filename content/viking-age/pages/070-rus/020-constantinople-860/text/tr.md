@@ -6,6 +6,14 @@ Boğaz’dan Marmara Denizi’ne geçip görevden alınmış Patrik İgnatios’
 
 @image constantinople-860-icon-1a1d27
 
-Fotios’un vaazları Rhos adını anan ilk Yunanca metinlerdir. Fotios onları uzak kuzey ülkelerinden gelen, başlarında tek bir hükümdar bulunmayan, adı sanı bilinmez bir halk olarak anar ve saldırılarının “gökten inen bir yıldırım gibi” geldiğini yazar. Papa I. Nikolaus’un 865 tarihli bir mektubu ve Diyakoz Ioannes’in Venedik vakayinamesi, akıncıların cezasız ve zafer içinde evlerine döndüğünü söyler.
+Fotios’un vaazları Rhos adını anan ilk Yunanca metinlerdir. Fotios onları uzak kuzey ülkelerinden gelen, başlarında tek bir hükümdar bulunmayan, adı sanı bilinmez bir halk olarak anar ve saldırılarının “gökten inen bir yıldırım gibi” geldiğini yazar. İki Batı anlatısına göre\*\* akıncılar cezasız ve zafer içinde evlerine dönmüştür.
 
-Sonraki Bizans yazarları geri çekilmeyi imparatorun dönüşüne ve Meryem’in giysisi denize daldırılınca kopan bir fırtınaya bağlar. Geçmiş Yılların Hikâyesi bu anlatıyı Georgios Hamartolos’tan alır, 866 yılına tarihler ve önder olarak Rürik’in adamlarından olup Kiev’i yöneten Askold ile Dir’in adını verir.
+Sonraki Bizans anlatıları geri çekilmeyi imparatorun dönüşüne ve Meryem’in giysisi denize daldırılınca kopan bir fırtınaya bağlar. Bir başka anlatı bu öyküyü bir Bizans vakayinamesinden alır,\*\*\* 866 yılına tarihler ve önder olarak Rürik’in adamlarından olup Kiev’i yöneten Askold ile Dir’in adını verir.\*
+
+### Notlar
+
+\* Sayılar: Geçmiş Yılların Hikâyesi.
+
+\*\* Papa I. Nikolaus’un 865 tarihli bir mektubu ve Diyakoz Ioannes’in Venedik vakayinamesi.
+
+\*\*\* Georgios Hamartolos’tan alan Geçmiş Yılların Hikâyesi.

@@ -2,4 +2,10 @@ Geri çekilme [William’ın](@hastings-flight-william) sol kanadında başlar, 
 
 @image hastings-flight-fallen-45388e
 
-Kaynaklar bu takip konusunda ayrılır. 12. yüzyılda yazan Wace, [Harold’ın](@hastings-flight-harold) adamlarına yerlerinden ayrılmamalarını emrettiğini söyler. Bayeux Duvar Halısı, Harold’ın kardeşleri Gyrth ile Leofwine’in ölümünü tepecikteki çarpışmanın hemen öncesinde gösterir, bu da takibe onların önderlik ettiği anlamına gelebilir, William of Poitiers ise cesetlerinin Harold’ınkinin yakınında bulunduğunu yazar.
+Anlatılar bu takip konusunda ayrılır. 12. yüzyılda yazılan birine göre\* [Harold](@hastings-flight-harold) adamlarına yerlerinden ayrılmamalarını emretmiştir. Bayeux Duvar Halısı, Harold’ın kardeşleri Gyrth ile Leofwine’in ölümünü tepecikteki çarpışmanın hemen öncesinde gösterir, bu da takibe onların önderlik ettiği anlamına gelebilir, bir başkasına göre\*\* ise cesetleri Harold’ınkinin yakınında bulunmuştur.
+
+### Notlar
+
+\* Wace.
+
+\*\* William of Poitiers.

@@ -6,8 +6,14 @@ Edward’ın oğlu Æthelstan Ocak 926’da [Tamworth’te](@tamworth-926) Sihtr
 
 @image brunanburh-penny-5699a2
 
-Ağustos 937’de Dublin Kralı Olaf Guthfrithson, Konstantin’e ve Strathclyde Kralı Owain’e katılmak için denize açılır ve müttefikler İngiltere’ye girer. Æthelstan ile üvey kardeşi Edmund onları Batı Saksonlardan ve Mercialılardan oluşan bir orduyla Brunanburh’da karşılar ve bütün gün süren çarpışmadan sonra istilacıları kaçırır. Anglo-Sakson Yıllıkları’ndaki savaş şiirine göre beş genç kral ve Olaf’ın yedi jarlı ölür, Konstantin bir oğlunu yitirir, Olaf da deniz yoluyla Dublin’e kaçar.
+Ağustos 937’de Dublin Kralı Olaf Guthfrithson, Konstantin’e ve Strathclyde Kralı Owain’e katılmak için denize açılır ve müttefikler İngiltere’ye girer. Æthelstan ile üvey kardeşi Edmund onları Batı Saksonlardan ve Mercialılardan oluşan bir orduyla Brunanburh’da karşılar ve bütün gün süren çarpışmadan sonra istilacıları kaçırır. Bir savaş şiirine göre\* beş genç kral ve Olaf’ın yedi jarlı ölür, Konstantin bir oğlunu yitirir, Olaf da deniz yoluyla Dublin’e kaçar.
 
 @image brunanburh-aethelstan-23bed1
 
-Brunanburh’un yeri tartışmalıdır ve kırktan fazla yer önerilmiştir. Tarihçilerin çoğu adı Brunanburh’tan geliyor olabilecek Wirral’daki Bromborough’yu yeğler, Worcester’lı John ve 12. yüzyılın başka yazarları ise Olaf’ın donanmasını Humber’e sokar.
+Brunanburh’un yeri tartışmalıdır ve kırktan fazla yer önerilmiştir. En çok, adı Brunanburh’tan geliyor olabilecek Wirral’daki Bromborough yeğlenir, 12. yüzyılın anlatıları ise Olaf’ın donanmasını Humber’e sokar.\*\*
+
+### Notlar
+
+\* Anglo-Sakson Yıllıkları’ndaki şiir.
+
+\*\* Worcester’lı John ve 12. yüzyılın başka yazarları.

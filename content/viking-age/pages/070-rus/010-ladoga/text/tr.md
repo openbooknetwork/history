@@ -8,4 +8,8 @@ Tüccarlar Ladoga’dan Volhov boyunca İlmen Gölü’ne çıkar, teknelerini k
 
 839’da Bizans imparatoru Theophilos’un elçileri [Ingelheim’da](@ingelheim-839) Frank imparatoru Dindar Louis’nin huzuruna çıkar. Yanlarında, halklarının adının Rhos olduğunu ve chacanus denen krallarının onları dostluk için [Konstantinopolis’e](@constantinople-839) gönderdiğini söyleyen adamlar vardır. Theophilos, geldikleri yol azgın ve vahşi halkların arasından geçtiği için Louis’den bu adamların onun ülkesinden geçerek evlerine dönmelerine izin vermesini ister. Louis onların İsveçli olduğunu anlar, casus olmalarından kuşkulanır ve iyi niyetle gelip gelmediklerini öğrenene dek onları yanında alıkoyar.
 
-Saint-Bertin Yıllıkları bu ziyareti 839 yılı altında kaydeder, bu bir Batı kaynağında Ruslardan söz edilen ilk yerdir. Tarihçiler chacanus’un Hazar unvanı kağan mı, yoksa İskandinav adı Håkon mu olduğunu hâlâ tartışır.
+Bu ziyaret 839 yılı altında kayda geçer\*, bu bir Batı kaynağında Ruslardan söz edilen ilk yerdir. Chacanus’un Hazar unvanı kağan mı, yoksa İskandinav adı Håkon mu olduğu hâlâ tartışılır.
+
+### Notlar
+
+\* Saint-Bertin Yıllıkları’nda.

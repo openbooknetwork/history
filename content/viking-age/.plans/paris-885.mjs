@@ -26,7 +26,7 @@ const unit = (side, type, at, width, depth, facing, id, name, extra = {}) => ({ 
 const arrow = (side, pts, width, id, name, style) => ({ side, path: PP(pts), width, id, name, ...(style ? { style } : {}) });
 const mark = (at, label, note, color, icon = 'user') => ({ lnglat: P(...at), icon, color, label, note });
 // the moored fleet lies along the right bank below the city, bows upstream
-const fleet = unit('danes', 'ships', [405, -690], 64, 300, 103, 'fleet', 'Sigfrid’s fleet, 700 ships by Abbo, about 300 by modern estimates', { count: 12, rows: 6 });
+const fleet = unit('danes', 'ships', [405, -690], 64, 300, 103, 'fleet', 'Sigfrid’s fleet, 700 ships by one account, about 300 by modern estimates', { count: 12, rows: 6 });
 const camp = unit('danes', 'camp', [540, -470], 220, 160, 180, 'camp', 'The Danish camp round the church of Saint-Germain-le-Rond, walled with stone');
 
 // --- overview: Sigfrid's fleet from Rouen, Charles the Fat's march from Metz, the Danes' way to Burgundy ---
@@ -53,7 +53,7 @@ writePlan(`${G}/020-paris-tower`, {
       fleet,
       unit('danes', 'infantry', [350, -30], 190, 45, 180, 'assault', 'Danish warriors attack the tower with arrows, stones and fire'),
       unit('danes', 'siege', [372, -215], 90, 40, 117, 'rams', 'Rams and miners against the tower, 27 November'),
-      unit('franks', 'infantry', [112, -40], 90, 28, 0, 'defenders', 'Odo’s men-at-arms, about 200 by Abbo'),
+      unit('franks', 'infantry', [112, -40], 90, 28, 0, 'defenders', 'Odo’s men-at-arms, about 200 by one account'),
     ],
     arrows: [
       arrow('danes', [[322, -30], [290, -28]], 30, 'assault-arrow', 'The Danes storm the tower'),
@@ -82,7 +82,7 @@ writePlan(`${G}/030-paris-fireships`, {
       unit('danes', 'infantry', [380, -170], 110, 34, 150, 'groups', 'The Danes attack in three groups, by land and from the river'),
       unit('danes', 'infantry', [410, -20], 110, 34, 180, 'groups', 'The Danes attack in three groups, by land and from the river'),
       unit('danes', 'infantry', [345, 125], 110, 34, 225, 'groups', 'The Danes attack in three groups, by land and from the river'),
-      unit('danes', 'siege', [345, -40], 100, 36, 180, 'rams', 'Three rams on sixteen wheels under a high roof, each holding sixty men by Abbo', { count: 3 }),
+      unit('danes', 'siege', [345, -40], 100, 36, 180, 'rams', 'Three rams on sixteen wheels under a high roof, each holding sixty men by one account', { count: 3 }),
       unit('danes', 'ships', [238, -200], 66, 44, 100, 'fire-ships', 'Three ships set on fire and sent against the bridge', { count: 3 }),
       unit('franks', 'infantry', [112, -40], 90, 28, 0, 'defenders', 'Odo’s men-at-arms'),
       unit('franks', 'siege', [58, 70], 80, 32, 10, 'mangonels', 'Frankish mangonels, whose stones keep the rams off', { count: 2 }),

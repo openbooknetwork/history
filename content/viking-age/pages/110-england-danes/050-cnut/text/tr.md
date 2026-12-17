@@ -10,4 +10,8 @@ Cnut 12 Kasım 1035’te Shaftesbury’de ölür ve Winchester’daki Old Minste
 
 @image cnut-harthacnut-penny-58fd80
 
-8 Haziran 1042’de Harthacnut, Lambeth’teki bir düğün şöleninde yere yığılıp ölür, İngiltere’nin son Dan kralı odur. Æthelred’in oğlu Edward kral olur. Danimarka’da Harthacnut ile yaptığı anlaşma gereği Magnus tahta geçer ve Heimskringla’ya göre Edward’a yazdığı mektupta İngiltere üzerinde de hak iddia eder.
+8 Haziran 1042’de Harthacnut, Lambeth’teki bir düğün şöleninde yere yığılıp ölür, İngiltere’nin son Dan kralı odur. Æthelred’in oğlu Edward kral olur. Danimarka’da Harthacnut ile yaptığı anlaşma gereği Magnus tahta geçer ve bir anlatıya göre\* Edward’a yazdığı mektupta İngiltere üzerinde de hak iddia eder.
+
+### Notlar
+
+\* Heimskringla.

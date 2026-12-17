@@ -2,4 +2,10 @@ The retreat begins on [William’s](@hastings-flight-william) left, where the Br
 
 @image hastings-flight-fallen-45388e
 
-The sources disagree about the pursuit. Wace, writing in the 12th century, says that [Harold](@hastings-flight-harold) ordered his men to keep their places. The Bayeux Tapestry shows the deaths of Harold’s brothers Gyrth and Leofwine just before the fight at the hillock, which may mean that they led the pursuit, while William of Poitiers says that their bodies were found near Harold’s.
+The accounts disagree about the pursuit. By one, written in the 12th century\*, [Harold](@hastings-flight-harold) ordered his men to keep their places. The Bayeux Tapestry shows the deaths of Harold’s brothers Gyrth and Leofwine just before the fight at the hillock, which may mean that they led the pursuit, while by another\*\* their bodies were found near Harold’s.
+
+### Notes
+
+\* Wace.
+
+\*\* William of Poitiers.

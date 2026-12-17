@@ -6,6 +6,10 @@ In 893 the army at Appledore breaks out and plunders Hampshire and Berkshire. Al
 
 @image hastein-benfleet-c3a636
 
-Hastein gathers his men at a new camp at Shoebury and leads them up the Thames and the Severn. Æthelred and the ealdormen of Wiltshire and Somerset, with Welsh allies, besiege the Danes at [Buttington](@buttington-893) for many weeks, until hunger drives them out to fight, and by the Chronicle’s count many thousands are killed. Late in 893 the survivors cross England to the deserted Roman walls of [Chester](@chester-893), where the English destroy the corn and cattle around them.
+Hastein gathers his men at a new camp at Shoebury and leads them up the Thames and the Severn. Æthelred and the ealdormen of Wiltshire and Somerset, with Welsh allies, besiege the Danes at [Buttington](@buttington-893) for many weeks, until hunger drives them out to fight, and by one count\* many thousands are killed. Late in 893 the survivors cross England to the deserted Roman walls of [Chester](@chester-893), where the English destroy the corn and cattle around them.
 
 In 894 the army raids in Wales and returns through Northumbria and East Anglia to Mersea Island in Essex. Late that year it brings its ships up the Thames and the Lea and builds a fort about 20 miles above London. In 895 Alfred builds two forts on the river below it, and the Danes leave their ships and ride across England to [Bridgnorth](@bridgnorth-895) on the Severn. In 896 the army breaks up: some go to East Anglia and Northumbria, and those without money take ships to the Seine.
+
+### Notes
+
+\* The Anglo-Saxon Chronicle.

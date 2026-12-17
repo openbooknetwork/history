@@ -1,4 +1,4 @@
-Svyatoslav 972’de Tuna’dan dönerken [Dinyeper çağlayanlarında](@khortytsia-972) Peçeneklerin pususuna düşer ve öldürülür. [Kiev’deki](@kiev-978) oğlu Yaropolk 977’de kardeşi Oleg’i öldürür, [Novgorod](@novgorod-1015) knezi Vladimir ise denizin ötesine kaçar. Vladimir bir Vareg ordusuyla geri döner, [Polotsk’u](@polotsk-978) alıp hükümdarı Rogvolod’u öldürür, ardından Geçmiş Yılların Hikâyesi’ne göre 980’de Kiev’i alır.
+Svyatoslav 972’de Tuna’dan dönerken [Dinyeper çağlayanlarında](@khortytsia-972) Peçeneklerin pususuna düşer ve öldürülür. [Kiev’deki](@kiev-978) oğlu Yaropolk 977’de kardeşi Oleg’i öldürür, [Novgorod](@novgorod-1015) knezi Vladimir ise denizin ötesine kaçar. Vladimir bir Vareg ordusuyla geri döner, [Polotsk’u](@polotsk-978) alıp hükümdarı Rogvolod’u öldürür, ardından bir anlatıya göre 980’de Kiev’i alır.\*
 
 @image vladimir-yaroslav-coin-623001
 
@@ -10,4 +10,10 @@ Svyatoslav 972’de Tuna’dan dönerken [Dinyeper çağlayanlarında](@khortyts
 
 @image vladimir-yaroslav-runestone-158381
 
-1041 dolaylarında İsveçli Ingvar doğuya, Sarazenlerin ülkesi Serkland’a bir sefer düzenler. Adamlarından pek azı geri döner ve İsveç’teki 26 runik taş onunla birlikte ölenleri anar. 1043’te Yaroslav’ın oğlu Vladimir [Konstantinopolis](@constantinople-1043) üzerine sefere çıkar, çarpışmayı gözleriyle gören Mihail Psellos Bizans donanmasının Rus teknelerini Rum ateşiyle yok ettiğini yazar, Rus vakayinameleri ise yenilgiyi bir fırtınaya bağlar. Yaroslav 1054’te ölür.
+1041 dolaylarında İsveçli Ingvar doğuya, Sarazenlerin ülkesi Serkland’a bir sefer düzenler. Adamlarından pek azı geri döner ve İsveç’teki 26 runik taş onunla birlikte ölenleri anar. 1043’te Yaroslav’ın oğlu Vladimir [Konstantinopolis](@constantinople-1043) üzerine sefere çıkar, çarpışmayı gözleriyle gören birinin anlatısına göre\*\* Bizans donanması Rus teknelerini Rum ateşiyle yok eder, Rus anlatıları\* ise yenilgiyi bir fırtınaya bağlar. Yaroslav 1054’te ölür.
+
+### Notlar
+
+\* Geçmiş Yılların Hikâyesi ve öteki Rus vakayinameleri.
+
+\*\* Mihail Psellos.

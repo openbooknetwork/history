@@ -1,4 +1,4 @@
-In 795 the Annals of Ulster record "the burning of Rechru by heathens", the first Viking raid on Ireland. Rechru is identified with [Rathlin](@rathlin-795) off the coast of Antrim or with [Lambay](@lambay-795) north of Dublin. In the same year raiders strike [Iona](@iona-795), the monastery founded by Columba off the Isle of Mull, and [Inishmurray](@inishmurray-795) off the coast of Sligo. They probably come from the fjords of western Norway by Shetland and Orkney and down the Atlantic coast of Scotland.
+In 795 an Irish account records "the burning of Rechru by heathens"\*, the first Viking raid on Ireland. Rechru is identified with [Rathlin](@rathlin-795) off the coast of Antrim or with [Lambay](@lambay-795) north of Dublin. In the same year raiders strike [Iona](@iona-795), the monastery founded by Columba off the Isle of Mull, and [Inishmurray](@inishmurray-795) off the coast of Sligo. They probably come from the fjords of western Norway by Shetland and Orkney and down the Atlantic coast of Scotland.
 
 @image iona-abbey-c74536
 
@@ -11,3 +11,7 @@ In 807 the Columban community begins a new monastery inland, at [Kells](@kells-8
 The raids are known from the Irish annals, which record the events of each year in a few words. They derive from the Chronicle of Ireland, which drew on annals kept on Iona until about 740 and was compiled in the Irish midlands from about 800. The Annals of Ulster preserve it most fully, and the first raider they name is Saxolb, in 837.
 
 @image iona-annals-7d768b
+
+### Notes
+
+\* The Annals of Ulster.

@@ -2,7 +2,7 @@
 
 @image scandinavia-vendel-helmet-bd2534
 
-Güç reislerin ve küçük kralların elindedir. Bu hükümdarların adlarını veren kral sagaları 12. ve 13. yüzyıllarda yazılmıştır. Arkeologlar yalnızca batı Norveç’te dokuz kadar, ülkenin tamamında en az 20 küçük krallık olduğunu tahmin eder. Danimarka’da 726 dolaylarında kazılan Samsø’daki Kanhave kanalı ile 737 dolaylarında yapılan Danevirke’nin ilk suru, böyle işleri yaptırabilecek bir krallık gücüne işaret eder.
+Güç reislerin ve küçük kralların elindedir. Bu hükümdarların adlarını veren kral sagaları 12. ve 13. yüzyıllarda yazılmıştır. Bir tahmine göre yalnızca batı Norveç’te dokuz kadar, ülkenin tamamında en az 20 küçük krallık vardır. Danimarka’da 726 dolaylarında kazılan Samsø’daki Kanhave kanalı ile 737 dolaylarında yapılan Danevirke’nin ilk suru, böyle işleri yaptırabilecek bir krallık gücüne işaret eder.
 
 @image scandinavia-birka-8a052c
 

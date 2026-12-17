@@ -1,7 +1,8 @@
 # Agents
 
 Working notes for coding agents in this repository. `README.md` covers the project for people. `agents/README.md`
-lists the notes of each job and the roles of `.claude/agents/`.
+lists the notes of each job and the roles of `.claude/agents/`. Where no task file says what to read, read there the
+file of each job you were given, before you start.
 
 Run every command from the repo root, and the book's commands as `./node_modules/.bin/harita <args>`.
 
@@ -17,9 +18,11 @@ Before you write or change a workflow, read `workflows/AGENTS.md` in full.
 5. **Who finds it fixes it.** Fix a fault at once where your task lets you change the file, and record the fix. Pass
    on every other fault: in a review, as a failure for the producer you review; else in your report. Give the file,
    the fault and the line that shows it.
-6. **Change no file your task does not name**, and run no git command that writes.
-7. **Take few turns.** Send calls that do not wait on each other together. Send long output to a file and read the
-   part you need. To learn a script, read the comment that opens it, not its code.
+6. **Change no file your task does not name**, and run no git command that writes. In a cloud run the overseer alone
+   saves the work, as `agents/cloud.md` says.
+7. **Take few turns**: your whole context is sent again on every turn. Send calls that do not wait on each other
+   together. Send long output to a file and read the part you need: of a command that prints over 30,000 characters
+   you see only a short preview. To learn a script, read the comment that opens it, not its code.
 8. **End with a report**: what is done, what is left and why, the files you changed, the faults you passed on, and
    what was unclear in your instructions. A decision that is the user's goes there with the answer you propose, and a
    fault you met a second time is named as a fault of the process. Nothing the next agent needs stays only in a

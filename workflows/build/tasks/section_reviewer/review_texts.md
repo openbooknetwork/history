@@ -84,7 +84,7 @@ changes: [section-wording]
    subject: move it where it does not. Where the image finder's list offers an image under `shows` and a text has a
    place for it, add its `@image` line. Change no other image line.
 7. **Read it aloud.** Read each text aloud in your head. A sentence that sounds translated, squeezed or made by a
-   machine is a failure. Another possible wording of a good sentence is none.
+   machine is a fault: write it again yourself. Another possible wording of a good sentence is no reason to change it.
 
 ## Limits
 

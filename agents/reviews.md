@@ -47,7 +47,10 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
    with who changed it under `by` and what that fix `did`. Where it says "read in full", read the work in full. Where
    `changed` no longer fits the file, check the task first. Read your last failures against their fixes, and what
    changed, your own fixes among it. What a round passed stands: reopen it for a fault a source or a rule shows,
-   however small, never for taste, and never undo a fix of yours because an earlier round passed the text.
+   however small, never for taste, and never undo a fix of yours because an earlier round passed the text. A review
+   that finds something new each round never ends.
+7. A failure of yours may carry a `reply`: the producer's reason to leave the work as it is. Where the reason holds,
+   drop the failure. Where it does not, write the failure again and say why the reason fails.
 
 In the build and the glossary a change you named with its types does not ask you again; in the plan and the pre-plan
 your own change always does.

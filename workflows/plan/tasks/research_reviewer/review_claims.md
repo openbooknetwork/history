@@ -76,9 +76,12 @@ the story turns on. Of the rest, read one in three.
 
 ## Limits
 
-- Fix in the claims file yourself a claim that says more than its quote, a wrong standing or a loose pointer.
+- Fix in the claims file yourself a claim that says more than its quote, a wrong standing or a loose pointer. Add
+  yourself a quote or a second account that you have read in its file: to send back "add this line" costs a round.
 - A claim that needs the sources searched again, such as a second account to find, is a failure for the researcher,
   with what you found.
+- The researcher may not change the source map. A fault of it goes into your report and is no failure, or it comes
+  back each round.
 - Change only the claims file and your round.
 
 ## Done

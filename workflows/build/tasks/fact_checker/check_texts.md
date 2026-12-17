@@ -78,9 +78,9 @@ changes: [section-fact]
    for the page, then every other source file. For a claim the story turns on, read the passage of each file that
    tells it, and name the work its footnote cites. A passage the file itself tags as lacking a citation supports
    nothing, and neither does an article tagged as having no footnotes, a redirect or a disambiguation page. Another
-   edition of a work counts as that work. A claim is `found` where a file says it, `differs` where the file says
-   otherwise, `unsourced` where no file has it, and `thin` where the story turns on it and only `wikipedia` files
-   have it.
+   edition of a work counts as that work. A claim is `found` where you have read it in a source file, never because
+   the plan or the claims say it, `differs` where the file says otherwise, `unsourced` where no file has it, and
+   `thin` where the story turns on it and only `wikipedia` files have it.
 3. **Attribution.** The body keeps to "Who says it" and "Notes": only a note names who gives a thing, and it names the
    one the file gives. A claim the files differ on is `disputed` where the
    body tells one account as the fact: its fix is a wording true for each account ("three or four thousand", "on 23

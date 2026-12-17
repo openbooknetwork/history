@@ -84,7 +84,9 @@ Read no manual whole and no code of the engine or of a script: what a command do
 3. **Check and look.** After each run of the generator, run `units_check` and move the blocks apart first. Then check
    the task: it compares the pages with the plan, runs the generator once more to see that no file changes, then the
    units check, the engine's check, the names check and the linter on the phase pages. Then run the pack once, and
-   fix what its captures show wrong.
+   fix what its captures show wrong. A marker that names a place, such as a village or a hill, stays on that place, and
+   a unit where the plan puts it: where the two cover each other, frame the phase closer, or leave out a marker that
+   no text links to. A village moved a kilometre to clear a block is a wrong map.
 
 ## Limits
 

@@ -42,3 +42,6 @@ the old one, under a name that starts with a dot, and `mv` it over, such as
    "about", "some" and "perhaps" of that quote. Give the claim's id, or the file and line, in `did`.
 6. Keep what each earlier `did` the tool prints for a sentence you changed was made for. Where you cannot, undo your
    change and write a failure that names that `did`.
+
+Where a step made you change the work again, run the line of "Naming your change" again and copy its new lines: the
+old `after` no longer stands for the work.

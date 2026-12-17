@@ -87,7 +87,8 @@ changes: [fact]
   before is a failure of the battle.
 - **Generator.** The pack's run of the generator changes no file, so the pages are the generator's own.
 - **Captures.** At a phone's size each unit is apart from its neighbours, each label can be read, the two sides differ
-  in colour, and a unit's hover label names its commander and its strength.
+  in colour, and a unit's hover label names its commander and its strength. Where the marker of a place covers a
+  block, ask for a closer frame or for the marker to go, never for the place or the unit to move off its ground.
 
 ## Limits
 

@@ -14,13 +14,14 @@ none of their own.
   they quote, in the files they name.
 - `map.yaml` in each `content/<story>/.plan/<number>-<section id>/`: the zones each page lists, and its frame.
 - `content/<story>/.plan/names.yaml`, for each zone's name, and `content/<story>/.plan/rules.md`.
-- The format of every file you write, and the library you draw with, with a generator as a model:
+- The format of every file you write, and the library you draw with:
 
   ```
   cat node_modules/@openbooknetwork/harita/docs/zones.md
   sed -n '1,47p' scripts/zones-lib.mjs
-  cat content/joan-of-arc/.plans/zones.mjs
   ```
+- A generator as your model, `content/joan-of-arc/.plans/zones.mjs`. Open it with the Read tool: it is too long for
+  `cat`, which would show you only its start.
 - These sections of the guides: generators, zone families, zones from page to page, shared zones, and the basis of a
   drawing.
 

@@ -13,7 +13,7 @@ book, or `none` after a search that found nothing. The steps are sozluk's, in th
 
 ## Writes
 
-- `.cache/<story>-glossary-image-queries.yaml`, your queries: under the story's id, an entry for each page that binds
+- `.cache/glossary-image-finder/queries.yaml`, your queries: under the story's id, an entry for each page that binds
   a term, with Commons search terms under `queries`, English Wikipedia titles or Wikipedia addresses under
   `articles`, and Commons file names you know under `files`:
 
@@ -32,7 +32,7 @@ book, or `none` after a search that found nothing. The steps are sozluk's, in th
 From the repo root:
 
 - ```
-  uv run python -m story.images.fetch_candidates <story> --queries .cache/<story>-glossary-image-queries.yaml \
+  uv run python -m story.images.fetch_candidates <story> --queries .cache/glossary-image-finder/queries.yaml \
     --out glossary [--pages <page id>,<page id>]
   ```
   It searches Commons for each page's queries and takes every image of its articles, and writes the candidates with

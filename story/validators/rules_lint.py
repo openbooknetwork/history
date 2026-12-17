@@ -113,11 +113,12 @@ WHO_WORDS = [
     regex.compile(r"\bby (?:the )?[A-Z][\p{L}'’ -]{1,40}?[’']s? (?:own )?(?:count|account|reckoning|dating"
                   r"|telling|estimate)\b"),
     re.compile(r"\bby (?:her|his|their) own (?:count|account|telling)\b"),
-    re.compile(r"\bby the (?:count|account|reckoning|telling) of\b"),
+    # "by the account of Burhaneddin's own court" tells what kind of witness speaks, and names no writer
+    regex.compile(r"\bby the (?:count|account|reckoning|telling) of [A-Z][\p{L}-]+(?![\p{L}'’-])"),
     regex.compile(r"\b(?:she|he|they|[A-Z][\p{L}'’-]+) (?:later |afterwards )?(?:said|recalled|remembered"
                   r"|testified|deposed)\b"),
     re.compile(r"\btold (?:her|his|the|their) (?:judges|court)\b"),
-    re.compile(r"\b(?:according to|historians|modern (?:accounts?|writers?|estimates?|authors?))\b", re.I),
+    re.compile(r"\b(?:according to|historians|modern (?:writers?|authors?))\b", re.I),
     re.compile(r"\bputs (?:it|them|this|the [a-z]+(?: [a-z]+)?) (?:at|in|on|to|as|about|before|after)\b"),
     re.compile(r"\bdates (?:it|this|them|the [a-z]+) to\b"),
     re.compile(r"\breckons\b"),

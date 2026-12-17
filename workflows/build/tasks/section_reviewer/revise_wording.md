@@ -1,56 +1,46 @@
 # Read the story's last changes as its reader does
 
-You are the wording seat, one task for the whole story, and its last reader. The story auditor and the fact seat
-have passed. The editor, the reader, the story auditor and the fact seat changed sentences of the texts after the
-review of each section, and no section reviewer has read those sentences. You read them, and only them.
+## Goal
 
-## Start with `changed`
+Each sentence of the story that the editor, the reader, the story auditor or the fact seat changed reads well to the
+reader. No section reviewer has read those sentences since the review of their section. You read them, and only them.
+This is the wording seat, one task for the whole story, and its last reader: nobody reads a change of yours after you.
 
-Before you read any other file, look at the context of your task. It gives one entry for each section under
-`files`, by the section's number, and each entry has a `changed`.
+## Reads
+
+Look at the context of your task before you open any file. It gives an entry for each section under `files`, by the
+section's number, and each entry has a `changed`.
 
 Where every `changed` says "nothing changed", nothing is left to read: write the round, a passing file for each
-section, as "A round" in `agents/reviews.md` says, and report. Read no notes and open no text for it.
+section, and report. Of the guides you need "A round" alone:
+`awk '/^## /{p=/A round$/} p' agents/reviews.md`.
 
 In any other case, read these first:
 
-- `agents/text.md` in full. Its order of what matters is the order of your review.
-- `agents/reviews.md` and `agents/build-fixes.md`.
-- `content/<story>/.plan/names.yaml` and `content/<story>/.plan/rules.md`.
+- `content/<story>/.plan/names.yaml`, and `content/<story>/.plan/rules.md`.
+- What matters in a text and its language, and how a review is written:
 
-## What you read
+  ```
+  awk '/^## /{p=/What matters, in order|Language/} p' agents/text.md
+  cat agents/reviews.md agents/build-fixes.md
+  ```
 
-The `changed` of a section lists what differs from the version the section's review last stood for: each
-sentence with its `old` and `new`, who changed it under `by`, and what that fix `did`. A line that differs where
-no sentence does, such as a link's target, an `@` line or a heading, is listed as the file has it. In a later
-round it lists what changed since your last round.
+Then read of each section what its `changed` asks for:
 
 - "nothing changed": the section passes, and you open none of its files.
-- "read in full", in any wording, or no `changed` at all: review the whole section as `review_texts.md` beside
-  this file says.
-- A list: for each entry, read its whole paragraph in the page's `text/en.md`, and its `did` lines.
-  Where the change cut or changed the end of a page, read the first paragraph of the next page too.
+- "read in full", in any wording, or no `changed` at all: review the whole section as `review_texts.md` beside this
+  file says.
+- A list: for each entry, its whole paragraph in the page's `text/en.md`, and its `did` lines. Where the change cut or
+  changed the end of a page, read the first paragraph of the next page too. The text is in
+  `content/<story>/pages/<number>-<section id>/<nnn>-<page id>/`.
 
-## What you look for
+The list holds each sentence that differs from the version the section's review last stood for, or in a later round
+from your own last round: its `old` and `new`, who changed it under `by`, and what that fix `did`. A line that differs
+where no sentence does, such as a link's target, an `@` line or a heading, is listed as the file has it.
 
-Read each changed sentence as the section reviewer reads one, by points 3 and 6 of "What you look for" in
-`review_texts.md`:
+## Writes
 
-- Each "he", "his", "she", "her" and "they" points to one person the reader can name.
-- Each person and place the sentence names has a few words on who or what it is, where the page has none yet.
-- The sentence does not read squeezed, translated or made by a machine. Split it where it does.
-- The paragraph still reads as one piece: nothing is told twice, and no step is missing where words were cut.
-
-Where a `did` says why a fix was made, keep what it was made for. Another possible wording of a good sentence is
-no fault.
-
-## The review
-
-Fix wording that changes no fact. A fix that would touch a date, a figure, a name or a cause goes to the section's
-writer as a failure. Write each round as "A round" in `agents/reviews.md` says: a file for every section, also for one
-that passes. Name each change as "Naming your change" in `agents/build-fixes.md` says: the tool prints `revise-wording`,
-and a change that prints `revise-fact` you undo. Then do every step of "Check your own change": nobody reads a change of
-words after you.
+A round, with a file for every section, also for one that passes:
 
 ```yaml
 failures: []
@@ -59,13 +49,44 @@ fixed:
     did: "\"He\" could be Garibaldi or Bixio after the editor's cut; it now names Bixio."
 actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
-after: "4b7d10e2"
+after: "4b7d10e2"         # this line and the next only where you changed something, as the tool prints them
 changes: [revise-wording]
 ```
 
-Write only your review files and your fixes in the texts. The `when`, `zones` and `tally` lines and every
-`markers.yaml` are the cartographer's: a fault there goes into your report.
+## Tools
 
-## Your report
+- ```
+  uv run python -m story.fingerprint <story> texts <number> --since <fingerprint> --round <write>
+  ```
+  The line of "Naming your change" in `agents/build-fixes.md`, to run for each section you changed, after your last
+  edit. `<fingerprint>` is the one the context gave for the section before your first edit, and `<write>` the path under
+  `write`. Where it prints "not checked", put right what it lists and run it again. Then copy its `after` and `changes`
+  lines into the section's file as they are. Where it prints "no change", write neither. It prints `revise-wording`
+  for a change of words: a change it names `revise-fact` you undo.
 
-The count of the sentences you read, by section, each fix, and each failure.
+## How
+
+Read each changed sentence as the section reviewer reads one:
+
+- Each "he", "his", "she", "her" and "they" points to one person the reader can name.
+- Each person and place the sentence names has a few words on who or what it is, where the page has none yet.
+- The sentence does not read squeezed, translated or made by a machine. Split it where it does.
+- The paragraph still reads as one piece: nothing is told twice, and no step is missing where words were cut.
+
+Where a `did` says why a fix was made, keep what it was made for. Another possible wording of a good sentence is no
+fault.
+
+## Limits
+
+- Fix wording that changes no fact. A fix that would touch a date, a figure, a name or a cause goes to the section's
+  writer as a failure.
+- Do every step of "Check your own change" in `agents/build-fixes.md`: nobody reads a change of words after you.
+- The `when`, `zones` and `tally` lines and every `markers.yaml` are the cartographer's: a fault there goes into your
+  report.
+
+## Done
+
+The check of the task passes: the round has a file for every section, and each change of yours is named with its
+`after` and `changes`.
+
+Your report: the count of the sentences you read, by section, each fix, and each failure.

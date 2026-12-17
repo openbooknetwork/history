@@ -67,9 +67,8 @@ changes: [fact]
 - **Subject.** Open the image itself. It shows what `text.yaml` asks for, and an image on a marker shows that marker's
   place.
 - **Kind.** An image does not repeat the kind of the image beside it in page order: two portraits of one manuscript, or
-  two views of one town. Compare the images as you open them. Once `content/<story>/shared/images.yaml` stands,
-  `uv run python -m story.images.contact_sheet <story>` draws them all on sheets in `.cache/`. Before that its sheets
-  hold labels and no picture.
+  two views of one town. `uv run python -m story.images.contact_sheet <story>` draws every image the story shows on
+  sheets, `.cache/<story>-images-<n>.png`, in page order, and prints each image shown in more than one place.
 - **Offered.** An entry of the list with `shows` is an image no name asked for. It fits the page it names.
 
 ## Limits

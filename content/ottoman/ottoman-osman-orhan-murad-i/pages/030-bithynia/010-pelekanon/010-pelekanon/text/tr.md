@@ -4,6 +4,10 @@ Ordu Marmara Denizi kıyısı boyunca doğuya, İzmit’e doğru yürür ve kü�
 
 @image eskihisar-castle-a68fda
 
-Muharebenin en ayrıntılı anlatımı, muharebede bulunan ve sonradan imparator olan Kantakuzenos’undur. Nikephoros Gregoras daha kısa bir anlatım verir. Muharebe 10–11 Haziran 1329’a, bazı anlatımlarda 15 Haziran’a tarihlenir. Pelekanon kıyıda Gebze yakınında Darıca ile Eskihisar arasına, Flokren ise Darıca ile Tuzla arasına yerleştirilir. Başka tarihçiler Pelekanon’u Konstantinopolis’e daha yakın olan Maltepe’de arar.
+Muharebenin en ayrıntılı anlatımı Bizans komutanlarından birine aittir, dönemin başka bir yazarı da daha kısa bir anlatım verir.\* Muharebe 10–11 Haziran 1329’a, bazı anlatımlarda 15 Haziran’a tarihlenir. Pelekanon kıyıda Gebze yakınında Darıca ile Eskihisar arasına, Flokren ise Darıca ile Tuzla arasına yerleştirilir. Başka bir okumaya göre Pelekanon Konstantinopolis’e daha yakın olan Maltepe’dedir.
 
 @image kantakouzenos-emperor-monk-f21ee6
+
+### Notlar
+
+\* Önce Kantakuzenos, sonra Gregoras.

@@ -2,10 +2,14 @@ After Pločnik, Tsar Ivan Shishman of [Tarnovo](@tarnovo) renounces his vassalag
 
 @image shumen-fortress-gate-c14543
 
-Tutrakan on the Danube surrenders after Ali Pasha burns its fields. Shishman holds [Nikopol](@nikopol), and when Ali Pasha cannot take it, Murad comes with more troops, by the account of the Ottoman chronicler Sadeddin. Shishman asks for a truce and promises [Silistra](@silistra-1388), but then refuses to hand it over and strengthens its walls. Ali Pasha crosses the mountains a second time, takes Shumen, Cherven and Svishtov and besieges Shishman in Nikopol again. Shishman submits on harder terms: he hands over Silistra and accepts Ottoman garrisons in Shumen and Ovech.
+Tutrakan on the Danube surrenders after Ali Pasha burns its fields. Shishman holds [Nikopol](@nikopol), and when Ali Pasha cannot take it, Murad comes with more troops, by one Ottoman account.\* Shishman asks for a truce and promises [Silistra](@silistra-1388), but then refuses to hand it over and strengthens its walls. Ali Pasha crosses the mountains a second time, takes Shumen, Cherven and Svishtov and besieges Shishman in Nikopol again. Shishman submits on harder terms: he hands over Silistra and accepts Ottoman garrisons in Shumen and Ovech.
 
 @image nikopol-danube-4f95aa
 
 Shishman keeps Tarnovo, the lands west of it and some castles on the Danube, and Varna and Kaliakra stay Bulgarian. Ivan Sratsimir of Vidin probably becomes an Ottoman vassal at this time and takes an Ottoman garrison.
 
 @image tarnovo-tsarevets-f3827c
+
+### Notes
+
+\* Sadeddin.

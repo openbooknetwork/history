@@ -24,7 +24,7 @@ const mark = (u, w, dE, dN, label, note, color, icon = 'user') => ({ lnglat: P(u
 // the bearing of a move from one local point to another, for units that turn
 const toward = ([u0, w0], [u1, w1]) => f.face(Math.round(Math.atan2(w1 - w0, u1 - u0) * 180 / Math.PI));
 
-const MALCOLM = 'Positions after Noel Malcolm’s reconstruction from later accounts';
+const MALCOLM = 'Positions reconstructed from later accounts';
 const LIGHT = 'Light horsemen with bows on the flanks of Lazar’s army';
 
 // --- overview: Kosovo field between the rivers, the marches end here ---
@@ -119,7 +119,7 @@ writePlan(`${G}/040-kosovo-bayezid`, {
       arrow('ottomans', [[1750, 800], [1400, 250], [800, -150], [250, -450]], 160, 'bayezid-counter', 'Bayezid’s counterattack from the right drives the Serbian forces back'),
       arrow('ottomans', [[-2900, 1500], [-2550, 1050], [-2200, 800]], 110, 'light-counter', 'Ottoman light troops close on the Serbian heavy horse'),
       arrow('serbia', [[-700, -1100], [-900, -1700], [-1100, -2300]], 150, 'serb-rout', 'The Serbian foot soldiers are routed', 'dashed'),
-      arrow('serbia', [[-1900, -1500], [-1850, -2100], [-1700, -2650]], 130, 'brankovic-leaves', 'Vuk Branković leaves the field with his troops after Lazar is captured. Tradition from 1601 on calls it a betrayal, which most historians reject', 'dashed'),
+      arrow('serbia', [[-1900, -1500], [-1850, -2100], [-1700, -2650]], 130, 'brankovic-leaves', 'Vuk Branković leaves the field with his troops after Lazar is captured. Tradition from 1601 on calls it a betrayal, a charge now mostly rejected', 'dashed'),
       arrow('bosnia', [[1300, -1300], [1350, -1750], [1450, -2150]], 130, 'bosnians-leave', 'The Bosnians and the last Serbian troops yield the field', 'dashed'),
     ],
     clashes: [{ at: P(200, -580), size: 200 }, { at: P(-2110, 700), size: 200 }, { at: P(-1650, 925), size: 200 }],

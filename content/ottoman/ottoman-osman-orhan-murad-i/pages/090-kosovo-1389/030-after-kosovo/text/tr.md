@@ -2,7 +2,7 @@ Babası ölünce komutayı Bayezid üstlenir ve savaş alanında sultan ilan edi
 
 @image bayezid-accession-iskendername-a63dd1
 
-Osmanlı ordusu Kosova’dan çekilir. Vlatko Vuković’ten haber alan Kral Tvrtko, 1 Ağustos’ta Trogir’e yazdığı mektupta Türklere karşı bir zafer kazanıldığını duyurur, Floransa da Ekim’de onu kutlayan bir yanıt gönderir. Tarihçiler muharebeyi berabere sayar. Ama savaşabilecek erkeklerinin neredeyse hepsini Kosova’ya getiren Sırbistan için kayıplar çok daha ağırdır, Osmanlılar ise Anadolu’dan yeni askerler getirebilir.
+Osmanlı ordusu Kosova’dan çekilir. Vlatko Vuković’ten haber alan Kral Tvrtko, 1 Ağustos’ta Trogir’e yazdığı mektupta Türklere karşı bir zafer kazanıldığını duyurur, Floransa da Ekim’de onu kutlayan bir yanıt gönderir. Muharebe berabere sayılır. Ama savaşabilecek erkeklerinin neredeyse hepsini Kosova’ya getiren Sırbistan için kayıplar çok daha ağırdır, Osmanlılar ise Anadolu’dan yeni askerler getirebilir.
 
 @image kosovo-murad-tomb-1a0262
 

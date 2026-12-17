@@ -1,4 +1,4 @@
-According to the chronicles, Andronikos II orders the governor of Prusa to give the city up. On 6 April 1326 Orhan enters Prusa, which the Turks call Bursa. The townspeople accept Ottoman rule and the poll tax and keep their lives and goods, and by Ottoman tradition the city pays 30,000 gold pieces.
+By the Ottoman accounts, Andronikos II orders the governor of Prusa to give the city up. On 6 April 1326 Orhan enters Prusa, which the Turks call Bursa. The townspeople accept Ottoman rule and the poll tax and keep their lives and goods, and by Ottoman tradition the city pays 30,000 gold pieces.
 
 @image bursa-citadel-walls-a99544
 

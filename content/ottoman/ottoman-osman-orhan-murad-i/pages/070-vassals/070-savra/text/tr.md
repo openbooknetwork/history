@@ -2,8 +2,12 @@
 
 @image shkoder-rozafa-355e47
 
-Çandarlı Hayreddin Paşa askerlerini Ohri bölgesinden Lüşnye yakınındaki Savra ovasına getirir. Balša akını Draç’tayken haber alır. Mavro Orbini’nin anlatımına göre orada 1.000 kişi toplar ve beylerinin öğütlerine kulak asmadan akıncıların üzerine yürür. 18 Eylül 1385’te öldürülür ve başı Hayreddin’e götürülür. Muharebenin başlıca kaynağı olan Orbini’nin tarihi pek çok yanlış içerir.
+Çandarlı Hayreddin Paşa askerlerini Ohri bölgesinden Lüşnye yakınındaki Savra ovasına getirir. Balša akını Draç’tayken haber alır. Bir anlatıma göre orada 1.000 kişi toplar ve beylerinin öğütlerine kulak asmadan akıncıların üzerine yürür. 18 Eylül 1385’te öldürülür ve başı Hayreddin’e götürülür.\* Muharebenin başlıca kaynağı olan bu anlatım pek çok yanlış içerir.
 
 Topia, büyük olasılıkla Osmanlı vasalı olarak Draç’ı geri alır ve bölgenin Sırp ve Arnavut beylerinin çoğu Osmanlı üstünlüğünü tanır. Osmanlılar Akçahisar’ı (Krujë), Berat’ı ve Ülgün’ü (Ulcinj) alır ama kısa süre sonra bırakır, yalnızca [Kesriye’yi](@kastoria-1385) (Kastoria) ellerinde tutar. Zeta’da Balša’nın yerine yeğeni II. Đurađ Balšić geçer.
 
 @image durres-tower-08b868
+
+### Notlar
+
+\* Rakamlar: Orbini.

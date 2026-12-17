@@ -2,7 +2,7 @@ Bayezid takes command when his father dies and is proclaimed sultan on the field
 
 @image bayezid-accession-iskendername-a63dd1
 
-The Ottoman army withdraws from Kosovo. Informed by Vlatko Vuković, King Tvrtko announces a victory over the Turks in a letter to Trogir on 1 August, and Florence replies with congratulations in October. Historians judge the battle a draw, but the losses fall much harder on Serbia, which brought almost all its fighting men to Kosovo, while the Ottomans can draw on fresh troops from Anatolia.
+The Ottoman army withdraws from Kosovo. Informed by Vlatko Vuković, King Tvrtko announces a victory over the Turks in a letter to Trogir on 1 August, and Florence replies with congratulations in October. The battle is judged a draw, but the losses fall much harder on Serbia, which brought almost all its fighting men to Kosovo, while the Ottomans can draw on fresh troops from Anatolia.
 
 @image kosovo-murad-tomb-1a0262
 

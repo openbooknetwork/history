@@ -4,6 +4,10 @@ The army marches east along the coast of the Sea of Marmara toward Nicomedia and
 
 @image eskihisar-castle-a68fda
 
-The fullest account of the battle is by Kantakouzenos, who fights in it and later becomes emperor, and Nikephoros Gregoras gives a shorter one. The battle is dated 10–11 June 1329, in some accounts 15 June. Pelekanon is placed on the coast between Darıca and Eskihisar near Gebze, and Philokrene between Darıca and Tuzla. Other historians place Pelekanon at Maltepe, closer to Constantinople.
+The fullest account of the battle is by one of the Byzantine commanders, and another writer of the time gives a shorter one.\* The battle is dated 10–11 June 1329, in some accounts 15 June. Pelekanon is placed on the coast between Darıca and Eskihisar near Gebze, and Philokrene between Darıca and Tuzla. By another reading Pelekanon lies at Maltepe, closer to Constantinople.
 
 @image kantakouzenos-emperor-monk-f21ee6
+
+### Notes
+
+\* Kantakouzenos, then Gregoras.

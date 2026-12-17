@@ -6,4 +6,4 @@
 
 @image toplica-valley-d5f467
 
-Tarihçiler muharebeyi 1386’ya ya da 1387’ye, bazıları da 1385’e tarihler, Niş’in düşüşünden önce mi sonra mı olduğu da belli değildir. Lazar şehri geri alamaz. Bu, Osmanlıların Güney Slav topraklarında uğradığı ilk büyük yenilgidir. Tırnova Çarı İvan Şişman da vasallığını reddeder ve Murad’a asker göndermez.
+Muharebe 1386’ya ya da 1387’ye, bazı anlatımlarda 1385’e tarihlenir, Niş’in düşüşünden önce mi sonra mı olduğu da belli değildir. Lazar şehri geri alamaz. Bu, Osmanlıların Güney Slav topraklarında uğradığı ilk büyük yenilgidir. Tırnova Çarı İvan Şişman da vasallığını reddeder ve Murad’a asker göndermez.

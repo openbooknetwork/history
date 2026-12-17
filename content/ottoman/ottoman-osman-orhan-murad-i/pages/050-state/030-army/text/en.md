@@ -4,6 +4,10 @@ The raiders, the akıncı, are light horsemen who strike beyond the border and l
 
 @image akinci-beys-suleymanname-972480
 
-On the proposal of the scholar Kara Rüstem, backed by Kara Halil, Murad takes a fifth of all captives, the pençik, a rule that Ottoman tradition dates to 1363 and some historians to after 1376. By Aşıkpaşazade’s account the fifth is taken at [Gallipoli](@pencik-gallipoli), where the raiders bring their captives across to Anatolia. The young captives work for Turkish farmers and learn Turkish, then join a new infantry that serves the sultan alone, the yeniçeri or janissaries. The levy of boys from the sultan’s own Christian subjects, the devşirme, is first attested in the 1390s.
+On the proposal of the scholar Kara Rüstem, backed by Kara Halil, Murad takes a fifth of all captives, the pençik, a rule that Ottoman tradition dates to 1363 and other datings to after 1376. By one account the fifth is taken at [Gallipoli](@pencik-gallipoli), where the raiders bring their captives across to Anatolia.\* The young captives work for Turkish farmers and learn Turkish, then join a new infantry that serves the sultan alone, the yeniçeri or janissaries. The levy of boys from the sultan’s own Christian subjects, the devşirme, is first attested in the 1390s.
 
 @image janissaries-1558-346721
+
+### Notes
+
+\* Aşıkpaşazade.

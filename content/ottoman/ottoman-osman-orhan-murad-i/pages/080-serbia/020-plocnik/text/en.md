@@ -6,4 +6,4 @@ An Ottoman force under a commander named Şahin, by some accounts a frontier lor
 
 @image toplica-valley-d5f467
 
-Historians date the battle to 1386 or 1387, and some to 1385, and it is unclear whether it came before or after the fall of Niš. Lazar does not retake the town. It is the first major Ottoman defeat in the South Slavic lands, and Tsar Ivan Shishman of Tarnovo renounces his vassalage and refuses to send troops to Murad.
+The battle is dated to 1386 or 1387, in some accounts to 1385, and it is unclear whether it came before or after the fall of Niš. Lazar does not retake the town. It is the first major Ottoman defeat in the South Slavic lands, and Tsar Ivan Shishman of Tarnovo renounces his vassalage and refuses to send troops to Murad.

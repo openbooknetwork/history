@@ -2,10 +2,14 @@ Ploşnik’ten sonra [Tırnova](@tarnovo) Çarı İvan Şişman vasallığını 
 
 @image shumen-fortress-gate-c14543
 
-Tutrakan, Ali Paşa çevresindeki tarlaları yaktıktan sonra teslim olur. Şişman [Niğbolu’yu](@nikopol) elinde tutar. Ali Paşa şehri alamayınca, Osmanlı tarihçisi Sadeddin’in anlatımına göre Murad yeni kuvvetlerle gelir. Şişman ateşkes ister ve [Silistre’yi](@silistra-1388) vermeyi vaat eder, ama sonra şehri teslim etmez ve surlarını güçlendirir. Ali Paşa dağları ikinci kez aşar, Şumnu’yu, Çerven’i ve Ziştovi’yi alır ve Şişman’ı yeniden Niğbolu’da kuşatma altına alır. Şişman bu kez daha ağır koşullarla boyun eğer: Silistre’yi teslim eder ve Şumnu ile Pravadi’ye Osmanlı garnizonları yerleşir.
+Tutrakan, Ali Paşa çevresindeki tarlaları yaktıktan sonra teslim olur. Şişman [Niğbolu’yu](@nikopol) elinde tutar. Ali Paşa şehri alamayınca, bir Osmanlı anlatımına göre Murad yeni kuvvetlerle gelir.\* Şişman ateşkes ister ve [Silistre’yi](@silistra-1388) vermeyi vaat eder, ama sonra şehri teslim etmez ve surlarını güçlendirir. Ali Paşa dağları ikinci kez aşar, Şumnu’yu, Çerven’i ve Ziştovi’yi alır ve Şişman’ı yeniden Niğbolu’da kuşatma altına alır. Şişman bu kez daha ağır koşullarla boyun eğer: Silistre’yi teslim eder ve Şumnu ile Pravadi’ye Osmanlı garnizonları yerleşir.
 
 @image nikopol-danube-4f95aa
 
 Şişman, Tırnova’yı, onun batısındaki toprakları ve Tuna kıyısındaki bazı kaleleri elde tutar, Varna ve Kaliakra da Bulgarların elinde kalır. Vidinli İvan Sratsimir de büyük olasılıkla bu sırada Osmanlı vasalı olur ve şehre bir Osmanlı garnizonu yerleşir.
 
 @image tarnovo-tsarevets-f3827c
+
+### Notlar
+
+\* Sadeddin.

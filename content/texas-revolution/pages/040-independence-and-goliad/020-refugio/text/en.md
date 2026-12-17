@@ -7,3 +7,7 @@ On 14 March King and Ward part: by one account they quarrel over who commands, b
 Nearly out of ammunition, Ward's men slip out in the night of 14 to 15 March, in wind and rain. They leave their wounded and make through the swamps toward [Victoria](@victoria-1836). King's men are caught away from the mission. About 16 March Urrea lets thirty of them be shot on the Goliad road, and frees the colonists and Mexicans among them. Santa Anna's second in command, a critic of Urrea in other things, still holds the shooting lawful against "hordes of murderers and thieves".
 
 Meanwhile an order from Sam Houston, the Texian commander-in-chief, reaches Fannin on 13 or 14 March. Dated 11 March, it tells him to fall back to Victoria.
+
+### Notes
+
+\* Figures: Urrea; Texian witnesses, in Bancroft, 200 to 500; Yoakum 28 and 100; Smith 150.

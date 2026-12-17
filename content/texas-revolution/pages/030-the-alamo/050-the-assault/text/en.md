@@ -7,3 +7,7 @@ How many men he sends is counted very differently: 1,400 by his general order of
 @image alamo-plan-sanchez-navarro
 
 During the night the Mexican guns fall silent and the sharpshooters are pulled back. At about four in the morning of Sunday 6 March, while it is still dark, the soldiers creep forward to their starting points around the fort. There they wait quietly for a bugle call to send them in. José Juan Sánchez Navarro, a Mexican officer, is ordered to the head of Cos's column. "God help us all!" he writes.
+
+### Notes
+
+\* Figures: Martínez Caro the 1,400, the 300 killed and the 183; Sánchez Navarro the 110 killed and the 257; Santa Anna the 70 killed; Bancroft the 2,500; Rives the 2,000 to 2,400 and the 188; Ruiz, in Bancroft, the 182.

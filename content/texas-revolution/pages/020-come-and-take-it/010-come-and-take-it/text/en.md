@@ -9,3 +9,7 @@ Castañeda camps on a mound near the [ford](@guadalupe-crossing). Volunteers rid
 At dawn on 2 October they find his camp in the fog. In a parley Moore says the gun is kept to defend the constitution of 1824. Castañeda answers that he is a republican too and does not want to fight, but he has his orders. The Texians' answer is "come and take it", painted on a white flag under a picture of the cannon, or on a sign over the gun. By tradition, Caroline Zumwalt and Eveline DeWitt made the flag.
 
 The Texians fire the cannon and charge. Castañeda's orders let him withdraw rather than risk the honour of Mexican arms, and he rides back to Béxar without the gun. No Texian is killed; the Mexican dead are put at none to a few. Two days later the settlers' leader, Stephen F. Austin, writes that war is declared.
+
+### Notes
+
+\* Figures: Bennet about 150 and 200; Yoakum 168, 100 cavalry and a few killed; Filisola 80; Rives the Texian wounded and one Mexican killed; Linn, in Bancroft, none.

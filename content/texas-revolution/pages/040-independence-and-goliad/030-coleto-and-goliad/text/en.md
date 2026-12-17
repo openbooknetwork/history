@@ -7,3 +7,7 @@ Under a law of 30 December 1835, issued by the war minister José María Tornel,
 @image goliad-executions
 
 At dawn on Sunday 27 March the prisoners are told they are going home or to work, marched out in three columns and shot outside the town. The wounded are shot in the fort, Fannin last. By different counts, 300 to 417 men die. Some 27 of the prisoners escape; one of Fannin's force, John C. Duval, swims the San Antonio River under fire. About 80 men taken landing at Copano are spared, with doctors and skilled tradesmen. Colonel Francisco Garay saves others, as does a Mexican woman remembered as Francita Alavez, the "Angel of Goliad". For Santa Anna, the law condemns men who surrender at discretion, and Portilla has too few men to hold them.
+
+### Notes
+
+\* Figures: Urrea; Bancroft the 1,200; Shackelford, in Yoakum, the 275 and the 7 killed; Boyle the 311.

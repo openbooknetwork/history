@@ -38,14 +38,14 @@ const water = ground.features.filter(x => x.properties.kind === 'river')
   .map(x => ({ path: x.geometry.coordinates, width: 30, id: 'san-antonio-river', name: 'The San Antonio River' }));
 
 // Units that stand still from phase to phase.
-const camp = unit('texas', 'infantry', 720, 60, 130, 90, TX, 'burleson-camp', 'Burleson’s camp at the Old Mill: the rest of an army of about 700 on 3 December (Cooke, in Barker)');
-const alamo = unit('mexico', 'infantry', 167, 736, 120, 80, WEST, 'alamo-garrison', 'The Alamo, held by Cos’s garrison: about 800 in all before Ugartechea came (Yoakum), some 300 defenders (Sánchez Navarro)');
+const camp = unit('texas', 'infantry', 720, 60, 130, 90, TX, 'burleson-camp', 'Burleson’s camp at the Old Mill: the rest of an army of about 700 on 3 December');
+const alamo = unit('mexico', 'infantry', 167, 736, 120, 80, WEST, 'alamo-garrison', 'The Alamo, held by Cos’s garrison: about 800 in all before Ugartechea came, or some 300 defenders');
 const presidial = unit('mexico', 'cavalry', 300, 760, 100, 60, WEST, 'presidial-cavalry', 'Presidial cavalry companies under Captains Galán and Barragán, with Inspector Elguezábal');
 const breastworks = [
   unit('mexico', 'artillery', 60, -55, 50, 40, MX, 'plaza-breastworks', 'Breastworks and guns at the street entrances of the main plaza'),
   unit('mexico', 'artillery', 60, 55, 50, 40, MX, 'plaza-breastworks', 'Breastworks and guns at the street entrances of the main plaza'),
 ];
-const johnsonVeramendi = unit('texas', 'infantry', 165, 62, 80, 50, TX, 'johnson-division', 'Johnson’s division in the Veramendi house: the second of two divisions of 301 men (Yoakum), with Benavides’s Tejano company');
+const johnsonVeramendi = unit('texas', 'infantry', 165, 62, 80, 50, TX, 'johnson-division', 'Johnson’s division in the Veramendi house: the second of two divisions of 301 men, with Benavides’s Tejano company');
 
 const SOURCES = {
   yoakum: 'H. Yoakum, History of Texas, vol. 2 (1855), ch. I.',
@@ -73,7 +73,7 @@ writePlan(page('051-bexar-into-the-town', 'Béxar: into the town', '5 December 1
     water,
     units: [camp, alamo, presidial, ...breastworks,
       unit('mexico', 'infantry', 0, 0, 90, 40, MX, 'morelos-battalion', 'The Morelos battalion under Colonel Nicolás Condelle, holding the main plaza'),
-      unit('texas', 'infantry', 165, -50, 80, 50, TX, 'milam-division', 'Milam’s division in the de la Garza house: the first of two divisions of 301 men (Yoakum)'),
+      unit('texas', 'infantry', 165, -50, 80, 50, TX, 'milam-division', 'Milam’s division in the de la Garza house: the first of two divisions of 301 men'),
       johnsonVeramendi,
       unit('texas', 'light', 430, 590, 100, 50, f.face(150), 'neill-detachment', 'Neill’s detachment east of the river, facing the Alamo'),
     ],
@@ -130,7 +130,7 @@ writePlan(page('053-bexar-the-priests-house', 'Béxar: the priest’s house', '8
       unit('texas', 'infantry', 130, -110, 170, 50, TX, 'milam-division', 'Milam’s old division, now under Johnson, holding the houses from the de la Garza house to the Zambrano Row'),
       unit('texas', 'infantry', 65, 10, 70, 40, TX, 'johnson-division', 'A party of about a hundred Texians from the de la Garza house, in the priest’s house on the north side of the plaza'),
       unit('mexico', 'infantry', 167, 610, 90, 50, WEST, 'morelos-battalion', 'The Morelos battalion under Condelle, fallen back into the Alamo'),
-      unit('mexico', 'infantry', 300, 736, 90, 60, WEST, 'ugartechea-column', 'Ugartechea’s column from Laredo, crowded into the Alamo: 500 convicts and 100 regulars (Yoakum), or some 600 by Filisola'),
+      unit('mexico', 'infantry', 300, 736, 90, 60, WEST, 'ugartechea-column', 'Ugartechea’s column from Laredo, crowded into the Alamo: 500 convicts and 100 regulars, or some 600'),
       unit('mexico', 'cavalry', -430, 520, 100, 60, f.face(200), 'presidial-cavalry', 'Four presidial companies, about 175 mounted men under Galán and Barragán, riding off for the Rio Grande'),
     ],
     arrows: [

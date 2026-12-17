@@ -7,3 +7,7 @@ At dawn on 28 October, in thick fog, Mexican troops from Béxar close round the 
 As the fog lifts, the infantry forms on the prairie, and Bowie brings his men round to join Fannin. Then a gun opens with [grapeshot](#grapeshot) about 80 yards away as the bugles sound the charge. The Texians fire from the edge of the bank and drop below it to reload. Three times they kill or drive off the men at the gun. After about half an hour the Mexicans fall back, and the Texians turn the gun on them. The Texians lose one man, Richard Andrews; the Mexican dead are counted from 13 to about 60 or more.
 
 The rest of the army arrives half an hour after the fight. Some want to storm Béxar at once. By one account Austin urges it, and Bowie and other officers refuse; by another, Austin holds back. In the end the town is judged too strong, and the siege goes on.
+
+### Notes
+
+\* Figures: Yoakum 90, 400, Andrews and about 60 killed; Filisola about 100, with Garrison, the cavalry and 13 killed; Bowie, in Bancroft, 67.

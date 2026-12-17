@@ -7,3 +7,7 @@ The siege drags on into December. Men go home every day, and a planned assault i
 @image ben-milam-portrait
 
 Tejanos stand on both sides. The company of Plácido Benavides, a Tejano of Victoria, goes with the Texians, while the [presidial companies](#presidial-company) of the frontier hold the town for Cos.
+
+### Notes
+
+\* Figures: Yoakum; Cooke, in Barker, the 700; Garrison 2 killed and the 150 killed and wounded; Barr, in Wikipedia, 5 or 6; Sánchez Navarro 300; Bancroft the counts of 100 to 400.

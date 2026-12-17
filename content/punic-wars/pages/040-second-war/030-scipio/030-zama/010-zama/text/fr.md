@@ -4,4 +4,8 @@ Le Sénat romain a ratifié un projet de paix, mais avec le retour d’Hannibal,
 
 @image scipio-hannibal-meeting-83d784
 
-Polybe et Tite-Live rapportent une entrevue entre les deux commandants avant la bataille, en présence des seuls interprètes. Hannibal offre la paix, Carthage renonçant à toute prétention sur la Sicile, la Sardaigne et l’Ibérie, et Scipion refuse.
+Deux récits anciens rapportent une entrevue entre les deux commandants avant la bataille, en présence des seuls interprètes.\* Hannibal offre la paix, Carthage renonçant à toute prétention sur la Sicile, la Sardaigne et l’Ibérie, et Scipion refuse.
+
+### Notes
+
+\* Polybe et Tite-Live.

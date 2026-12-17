@@ -11,3 +11,7 @@ El 24 de enero de 1800 Kléber firma la Convención de [El Arish](@egypt-end-el-
 El 8 de marzo de 1801 un ejército británico al mando de sir Ralph Abercromby desembarca en Abukir. Derrota a Menou ante Alejandría el 21 de marzo, donde Abercromby cae herido de muerte. Tropas británicas y otomanas toman Rosetta y luego El Cairo, donde el general Augustin-Daniel Belliard se rinde con 13 000 hombres el 27 de junio. Menou entrega Alejandría el 2 de septiembre, el ejército es devuelto a Francia en barcos británicos, y las antigüedades que han reunido los franceses, entre ellas la piedra de Rosetta, hallada en julio de 1799, pasan a Gran Bretaña.
 
 @image egypt-end-alexandria-68a79a
+
+### Notas
+
+\* Cifras: Bourrienne da la misma estimación.

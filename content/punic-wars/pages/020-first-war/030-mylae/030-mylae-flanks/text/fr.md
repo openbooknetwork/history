@@ -2,4 +2,8 @@ Le reste de la flotte carthaginoise fait un large détour pour attaquer les Roma
 
 @image mylae-duilius-column-015c40
 
-Ce sont les chiffres de Polybe. L’inscription de la colonne de [Duilius](@mylae-flanks-duilius) donne 31 navires capturés et 13 coulés. Duilius poursuit sa route pour dégager Ségeste, que les Carthaginois assiègent. À Rome, il célèbre le premier triomphe pour une victoire sur mer, et une colonne ornée des éperons des navires capturés est élevée sur le Forum.
+Ces chiffres proviennent d’un seul récit.\* L’inscription de la colonne de [Duilius](@mylae-flanks-duilius) donne 31 navires capturés et 13 coulés. Duilius poursuit sa route pour dégager Ségeste, que les Carthaginois assiègent. À Rome, il célèbre le premier triomphe pour une victoire sur mer, et une colonne ornée des éperons des navires capturés est élevée sur le Forum.
+
+### Notes
+
+\* Polybe.

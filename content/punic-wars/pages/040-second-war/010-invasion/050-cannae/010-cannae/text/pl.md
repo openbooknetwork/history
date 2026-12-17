@@ -7,3 +7,7 @@ Wiosną Hannibal opuszcza leże zimowe w [Geronium](@geronium-217) i zdobywa rzy
 Paullus umieszcza dwie trzecie armii w obozie na jednym brzegu rzeki, a na drugim brzegu, około 2 km dalej, umacnia mniejszy obóz. Dnia 1 sierpnia Hannibal proponuje bitwę, a Paullus jej odmawia. Jazda numidyjska podjeżdża wtedy pod mniejszy obóz i atakuje Rzymian czerpiących wodę z rzeki.
 
 @image cannae-column-fbeca5
+
+### Przypisy
+
+\* Liczby: pierwsze wyliczenie strat każdej ze stron według Polibiusza, drugie według Liwiusza.

@@ -6,6 +6,10 @@ La città è governata da due sufeti eletti ogni anno, da un consiglio di anzian
 
 @image carthage-ports-525977
 
-Per più di due secoli Cartagine combatte contro le città greche di Sicilia, guidate da Siracusa, per il controllo dell’isola. Una serie di trattati con Roma divide i commerci delle due città. Polibio data il primo al 509 a.C. L’ultimo, del 279 a.C., le unisce contro Pirro dell’Epiro.
+Per più di due secoli Cartagine combatte contro le città greche di Sicilia, guidate da Siracusa, per il controllo dell’isola. Una serie di trattati con Roma divide i commerci delle due città. Secondo un racconto, il primo risale al 509 a.C.\* L’ultimo, del 279 a.C., le unisce contro Pirro dell’Epiro.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Note
+
+\* Polibio.

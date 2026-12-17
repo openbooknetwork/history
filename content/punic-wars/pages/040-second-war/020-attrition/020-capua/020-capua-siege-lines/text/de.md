@@ -2,4 +2,8 @@ Die Konsuln Quintus [Fulvius Flaccus](@capua-lines-fulvius) und [Appius Claudius
 
 @image capua-bronze-coin-6ec519
 
-Um die Stadt ziehen sie einen Graben und einen Wall zur Stadt hin und einen zweiten Graben mit Wall nach außen gegen ein Entsatzheer. Die drei Heere lagern zwischen den beiden Linien. Livius schreibt, dass römische Leichtbewaffnete hinter den Reitern auf den Pferden in den Kampf reiten und die Ausfälle der capuanischen Reiter zurückschlagen.
+Um die Stadt ziehen sie einen Graben und einen Wall zur Stadt hin und einen zweiten Graben mit Wall nach außen gegen ein Entsatzheer. Die drei Heere lagern zwischen den beiden Linien. Nach einem Bericht reiten römische Leichtbewaffnete hinter den Reitern auf den Pferden in den Kampf und schlagen die Ausfälle der capuanischen Reiter zurück.\*
+
+### Anmerkungen
+
+\* Livius.

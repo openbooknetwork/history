@@ -2,4 +2,8 @@ Trong nhiều ngày, hai đạo quân dàn trận trên đồng bằng giữa ha
 
 @image ilipa-aerial-395b83
 
-Polybius viết rằng Hasdrubal kéo quân ra muộn vào buổi sáng, và Scipio luôn ra sau ông. Không bên nào tấn công, và đến tối cả hai lại hành quân trở về doanh trại. Scipio để cho quân Carthage quen dần với nếp đó.
+Theo một nguồn, Hasdrubal kéo quân ra muộn vào buổi sáng, và Scipio luôn ra sau ông.\* Không bên nào tấn công, và đến tối cả hai lại hành quân trở về doanh trại. Scipio để cho quân Carthage quen dần với nếp đó.
+
+### Ghi chú
+
+\* Polybius.

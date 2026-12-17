@@ -1,4 +1,4 @@
-Os romanos partem muito cedo e marcham para leste ao longo da margem, provavelmente em três colunas paralelas prontas para formar uma linha de batalha. Os relatos antigos descrevem uma névoa matinal espessa sobre o lago, que alguns historiadores modernos consideram exagerada. Flamínio não envia cavalaria à frente para fazer o reconhecimento.
+Os romanos partem muito cedo e marcham para leste ao longo da margem, provavelmente em três colunas paralelas prontas para formar uma linha de batalha. Os relatos antigos descrevem uma névoa matinal espessa sobre o lago, que alguns hoje consideram exagerada. Flamínio não envia cavalaria à frente para fazer o reconhecimento.
 
 @image trasimene-tuoro-82f4d1
 

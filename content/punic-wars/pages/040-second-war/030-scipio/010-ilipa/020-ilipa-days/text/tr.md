@@ -2,4 +2,8 @@ Birkaç gün boyunca iki ordu kamplar arasındaki ovada savaş düzenine girer v
 
 @image ilipa-aerial-395b83
 
-Polybios, Hasdrubal’in ordusunu sabahın geç saatlerinde çıkardığını ve Scipio’nun her seferinde ondan sonra çıktığını yazar. İki taraf da saldırmaz ve akşam ikisi de kampına döner. Scipio, Kartacalıların bu düzene alışmasını bekler.
+Bir anlatıya göre Hasdrubal ordusunu sabahın geç saatlerinde çıkarır, Scipio da her seferinde ondan sonra çıkar.\* İki taraf da saldırmaz ve akşam ikisi de kampına döner. Scipio, Kartacalıların bu düzene alışmasını bekler.
+
+### Notlar
+
+\* Polybios.

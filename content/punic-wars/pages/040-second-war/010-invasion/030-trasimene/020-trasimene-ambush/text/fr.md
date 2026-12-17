@@ -2,4 +2,4 @@
 
 @image trasimene-vatican-map-c6bf9d
 
-À la nuit tombée, Hannibal fait marcher son armée derrière les collines, jusqu’aux pentes tournées à l’opposé du lac. La cavalerie se poste le plus à l’ouest, près de l’entrée de la route du rivage, l’infanterie gauloise au milieu, et l’infanterie africaine et ibère le plus à l’est, près du camp. Les historiens modernes placent la plus grande partie de l’infanterie légère autour du défilé ou avec les [Gaulois](@trasimene-ambush-gauls).
+À la nuit tombée, Hannibal fait marcher son armée derrière les collines, jusqu’aux pentes tournées à l’opposé du lac. La cavalerie se poste le plus à l’ouest, près de l’entrée de la route du rivage, l’infanterie gauloise au milieu, et l’infanterie africaine et ibère le plus à l’est, près du camp. On pense que la plus grande partie de l’infanterie légère attend autour du défilé ou avec les [Gaulois](@trasimene-ambush-gauls).

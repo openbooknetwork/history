@@ -6,4 +6,8 @@ Provavelmente em 237 a.C., os sardos nativos expulsam os amotinados, que fogem 
 
 @image sardinia-tuvixeddu-67c620
 
-Enfraquecida por trinta anos de guerra, Cartago cede as duas ilhas e paga mais 1.200 talentos. Políbio chama a tomada de injusta e a aponta como a principal causa da guerra seguinte entre as duas cidades. Roma combate revoltas nas ilhas durante anos e as governa como uma única província.
+Enfraquecida por trinta anos de guerra, Cartago cede as duas ilhas e paga mais 1.200 talentos. Um relato chama a tomada de injusta e a aponta como a principal causa da guerra seguinte entre as duas cidades.\* Roma combate revoltas nas ilhas durante anos e as governa como uma única província.
+
+### Notas
+
+\* Políbio.

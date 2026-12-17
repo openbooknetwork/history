@@ -6,4 +6,8 @@ MÖ 195’te bir Roma elçiliği onu Selevkos İmparatorluğu’nun kralı III. 
 
 @image hannibal-tomb-gebze-892341
 
-Hannibal Girit’e kaçar, oradan da Bitinya kralı I. Prusias’ın yanına sığınır ve onun hizmetinde Bergama kralı II. Eumenes’e karşı savaşır. Livius ve Nepos’a göre Roma onun teslimini istediğinde, Marmara kıyısındaki [Libyssa’da](@libyssa-183), bugünkü Gebze yakınlarında zehir içer. Ölüm yılı MÖ 183, 182 ya da 181 olarak verilir.
+Hannibal Girit’e kaçar, oradan da Bitinya kralı I. Prusias’ın yanına sığınır ve onun hizmetinde Bergama kralı II. Eumenes’e karşı savaşır. Roma onun teslimini istediğinde, iki antik anlatıya göre Marmara kıyısındaki [Libyssa’da](@libyssa-183), bugünkü Gebze yakınlarında zehir içer.\* Ölüm yılı MÖ 183, 182 ya da 181 olarak verilir.
+
+### Notlar
+
+\* Livius ve Nepos.

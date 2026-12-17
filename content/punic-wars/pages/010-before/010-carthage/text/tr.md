@@ -6,6 +6,10 @@ Kenti her yıl seçilen iki sufet, bir yaşlılar meclisi ve bir halk meclisi y�
 
 @image carthage-ports-525977
 
-Kartaca iki yüzyılı aşkın bir süre, Siraküza’nın önderliğindeki Sicilya Yunan kentleriyle ada için savaşır. Roma ile yapılan bir dizi antlaşma iki kentin ticaret alanlarını ayırır. Polybios ilkini MÖ 509’a tarihlendirir. Sonuncusu, MÖ 279’da, iki kenti Epirlı Pyrrhos’a karşı birleştirir.
+Kartaca iki yüzyılı aşkın bir süre, Siraküza’nın önderliğindeki Sicilya Yunan kentleriyle ada için savaşır. Roma ile yapılan bir dizi antlaşma iki kentin ticaret alanlarını ayırır. Bir anlatıya göre ilki MÖ 509’a tarihlenir.\* Sonuncusu, MÖ 279’da, iki kenti Epirlı Pyrrhos’a karşı birleştirir.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Notlar
+
+\* Polybios.

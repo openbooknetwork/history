@@ -6,4 +6,8 @@ Có lẽ vào năm 237 TCN, người Sardinia bản địa đánh đuổi nhữ
 
 @image sardinia-tuvixeddu-67c620
 
-Suy yếu sau ba mươi năm chiến tranh, Carthage từ bỏ cả hai đảo và nộp thêm 1.200 talent. Polybius gọi việc chiếm đảo là bất công và coi đó là nguyên nhân chính của cuộc chiến tiếp theo giữa hai thành phố. Trong nhiều năm sau đó, La Mã phải dẹp các cuộc nổi dậy trên hai đảo và cai trị chúng như một tỉnh.
+Suy yếu sau ba mươi năm chiến tranh, Carthage từ bỏ cả hai đảo và nộp thêm 1.200 talent. Một nguồn gọi việc chiếm đảo là bất công và coi đó là nguyên nhân chính của cuộc chiến tiếp theo giữa hai thành phố.\* Trong nhiều năm sau đó, La Mã phải dẹp các cuộc nổi dậy trên hai đảo và cai trị chúng như một tỉnh.
+
+### Ghi chú
+
+\* Polybius.

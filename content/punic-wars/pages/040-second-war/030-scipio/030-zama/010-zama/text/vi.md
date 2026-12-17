@@ -4,4 +4,8 @@ Viện Nguyên lão La Mã đã phê chuẩn một bản dự thảo hoà ước
 
 @image scipio-hannibal-meeting-83d784
 
-Polybius và Livy kể về một cuộc gặp giữa hai vị chỉ huy trước trận đánh, chỉ có các thông ngôn có mặt. Hannibal đề nghị hoà bình, theo đó Carthage từ bỏ mọi yêu sách đối với Sicilia, Sardinia và Iberia, và Scipio từ chối.
+Hai ghi chép cổ đại kể về một cuộc gặp giữa hai vị chỉ huy trước trận đánh, chỉ có các thông ngôn có mặt.\* Hannibal đề nghị hoà bình, theo đó Carthage từ bỏ mọi yêu sách đối với Sicilia, Sardinia và Iberia, và Scipio từ chối.
+
+### Ghi chú
+
+\* Polybius và Livy.

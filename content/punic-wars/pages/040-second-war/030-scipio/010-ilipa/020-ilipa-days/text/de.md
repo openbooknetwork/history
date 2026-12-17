@@ -2,4 +2,8 @@ Mehrere Tage lang stellen sich die beiden Heere in der Ebene zwischen den Lagern
 
 @image ilipa-aerial-395b83
 
-Polybios schreibt, dass Hasdrubal sein Heer am späten Vormittag hinausführt und dass Scipio immer nach ihm herauskommt. Keine Seite greift an, und am Abend marschieren beide in ihre Lager zurück. Scipio lässt die Karthager sich an diesen Ablauf gewöhnen.
+Nach einem Bericht führt Hasdrubal sein Heer am späten Vormittag hinaus, und Scipio kommt immer nach ihm heraus.\* Keine Seite greift an, und am Abend marschieren beide in ihre Lager zurück. Scipio lässt die Karthager sich an diesen Ablauf gewöhnen.
+
+### Anmerkungen
+
+\* Polybios.

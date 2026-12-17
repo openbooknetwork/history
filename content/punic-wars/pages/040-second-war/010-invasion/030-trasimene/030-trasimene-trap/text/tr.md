@@ -1,4 +1,4 @@
-Romalılar sabah çok erken yola çıkar ve kıyı boyunca doğuya yürür, büyük olasılıkla savaş hattına hızla geçebilecekleri üç paralel kol halinde. Antik anlatılar göl üzerinde yoğun bir sabah sisinden söz eder, bazı modern tarihçiler bunun abartıldığını düşünür. Flaminius keşif için önden süvari göndermez.
+Romalılar sabah çok erken yola çıkar ve kıyı boyunca doğuya yürür, büyük olasılıkla savaş hattına hızla geçebilecekleri üç paralel kol halinde. Antik anlatılar göl üzerinde yoğun bir sabah sisinden söz eder, bugün bazıları bunun abartıldığını düşünür. Flaminius keşif için önden süvari göndermez.
 
 @image trasimene-tuoro-82f4d1
 

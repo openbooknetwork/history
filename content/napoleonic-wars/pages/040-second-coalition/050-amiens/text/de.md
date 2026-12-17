@@ -9,3 +9,7 @@ Am 2. April greift Nelson mit zwölf Linienschiffen die Reihe von Blockschiffen 
 Paul I. ist in der Nacht vom 23. auf den 24. März in [Sankt Petersburg](@amiens-st-petersburg) ermordet worden, und unter seinem Sohn Alexander I. zerfällt das Bündnis. Russland schließt im Oktober 1801 Frieden mit Frankreich. Am 25. März 1802 unterzeichnen Joseph Bonaparte und Lord Cornwallis den Frieden von [Amiens](@amiens-amiens). Darin gibt Großbritannien die meisten seiner Eroberungen außer Ceylon und Trinidad zurück und verpflichtet sich, [Malta](@amiens-malta) dem Malteserorden zurückzugeben, und Frankreich verpflichtet sich, Neapel und Ägypten zu räumen.
 
 @image amiens-gillray-e7d405
+
+### Anmerkungen
+
+\* Zahlen: das dänische Marinemuseum.

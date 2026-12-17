@@ -1,4 +1,4 @@
-Rzymianie wyruszają bardzo wcześnie i maszerują brzegiem na wschód, prawdopodobnie w trzech równoległych kolumnach, gotowych do sformowania linii bojowej. Starożytne relacje opisują gęstą poranną mgłę nad jeziorem, którą niektórzy współcześni historycy uważają za wyolbrzymioną. Flaminiusz nie wysyła przodem jazdy na zwiad.
+Rzymianie wyruszają bardzo wcześnie i maszerują brzegiem na wschód, prawdopodobnie w trzech równoległych kolumnach, gotowych do sformowania linii bojowej. Starożytne relacje opisują gęstą poranną mgłę nad jeziorem, którą dziś niektórzy uważają za wyolbrzymioną. Flaminiusz nie wysyła przodem jazdy na zwiad.
 
 @image trasimene-tuoro-82f4d1
 

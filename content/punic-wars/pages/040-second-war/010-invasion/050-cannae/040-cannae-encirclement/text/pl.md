@@ -2,4 +2,8 @@
 
 @image cannae-paullus-c0e545
 
-Armia rzymska zostaje okrążona ze wszystkich stron. Polibiusz pisze, że zewnętrzne szeregi są wycinane jeden po drugim, a ocalali stłoczeni, aż giną tam, gdzie stoją. W walce giną Paullus, były konsul Serwiliusz Geminus i Marek Minucjusz Rufus, były dowódca jazdy Fabiusza.
+Armia rzymska zostaje okrążona ze wszystkich stron. Według jednej z relacji zewnętrzne szeregi są wycinane jeden po drugim, a ocalali stłoczeni, aż giną tam, gdzie stoją.\* W walce giną Paullus, były konsul Serwiliusz Geminus i Marek Minucjusz Rufus, były dowódca jazdy Fabiusza.
+
+### Przypisy
+
+\* Polibiusz.

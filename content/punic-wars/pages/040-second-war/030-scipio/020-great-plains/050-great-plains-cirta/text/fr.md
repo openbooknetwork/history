@@ -2,6 +2,10 @@ Hasdrubal s’enfuit à [Carthage](@carthage-203), où il est relevé de son com
 
 @image masinissa-coin-388057
 
-Massinissa épouse Sophonisbe. Tite-Live écrit que lorsque Scipion exige qu’elle lui soit livrée comme épouse d’un roi ennemi, Massinissa lui envoie du poison et qu’elle le boit. Scipion porte son armée à [Tunis](@tunis-203), en vue de Carthage. Carthage ouvre des pourparlers de paix et rappelle Hannibal et Magon d’Italie.
+Massinissa épouse Sophonisbe. Selon un récit, lorsque Scipion exige qu’elle lui soit livrée comme épouse d’un roi ennemi, Massinissa lui envoie du poison et elle le boit.\* Scipion porte son armée à [Tunis](@tunis-203), en vue de Carthage. Carthage ouvre des pourparlers de paix et rappelle Hannibal et Magon d’Italie.
 
 @image sophonisba-poison-b4612e
+
+### Notes
+
+\* Tite-Live.

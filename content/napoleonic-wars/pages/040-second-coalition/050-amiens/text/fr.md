@@ -9,3 +9,7 @@ Le 2 avril, Nelson attaque avec douze vaisseaux de ligne la ligne de pontons et 
 Paul Ier a été assassiné à [Saint-Pétersbourg](@amiens-st-petersburg) dans la nuit du 23 au 24 mars, et sous son fils Alexandre Ier la ligue se disloque. La Russie fait la paix avec la France en octobre 1801. Le 25 mars 1802, Joseph Bonaparte et Lord Cornwallis signent le traité d’[Amiens](@amiens-amiens), par lequel la Grande-Bretagne rend la plupart de ses conquêtes, sauf Ceylan et la Trinité, et accepte de rendre [Malte](@amiens-malta) à l’ordre de Saint-Jean de Jérusalem, et la France accepte d’évacuer Naples et l’Égypte.
 
 @image amiens-gillray-e7d405
+
+### Notes
+
+\* Chiffres : le musée naval danois.

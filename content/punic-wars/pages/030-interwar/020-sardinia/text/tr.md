@@ -6,4 +6,8 @@ Büyük olasılıkla MÖ 237’de Sardinyalılar isyancıları adadan kovar, onl
 
 @image sardinia-tuvixeddu-67c620
 
-Otuz yıllık savaşla yıpranmış olan Kartaca iki adadan da vazgeçer ve 1.200 talent daha öder. Polybios bu el koymayı haksız bulur ve iki kent arasındaki bir sonraki savaşın başlıca nedeni sayar. Roma adalarda yıllarca isyanlarla uğraşır ve iki adayı tek bir eyalet olarak yönetir.
+Otuz yıllık savaşla yıpranmış olan Kartaca iki adadan da vazgeçer ve 1.200 talent daha öder. Bir anlatı bu el koymayı haksız bulur ve iki kent arasındaki bir sonraki savaşın başlıca nedeni sayar.\* Roma adalarda yıllarca isyanlarla uğraşır ve iki adayı tek bir eyalet olarak yönetir.
+
+### Notlar
+
+\* Polybios.

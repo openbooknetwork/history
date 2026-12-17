@@ -2,4 +2,10 @@ Le même après-midi, à la surprise des défenseurs, les Romains attaquent de n
 
 @image new-carthage-furnius-80a1b5
 
-Scipion envoie [500 hommes d’élite](@new-carthage-2-five-hundred) à travers la lagune avec des guides. Polybe écrit que l’eau baissait chaque soir avec la marée, Tite-Live qu’un vent du nord la repoussait. Les historiens modernes doutent des deux et évoquent des vannes sur le chenal, ou une lagune de toute façon assez peu profonde pour être passée à gué. Les 500 atteignent le mur nord sans être vus, l’escaladent, se fraient un chemin vers l’est le long du mur et ouvrent la porte est de l’intérieur.
+Scipion envoie [500 hommes d’élite](@new-carthage-2-five-hundred) à travers la lagune avec des guides. Selon un récit, l’eau baissait chaque soir avec la marée,\* selon un autre, un vent du nord la repoussait.\*\* Les deux explications sont aujourd’hui mises en doute, et l’on évoque des vannes sur le chenal, ou une lagune de toute façon assez peu profonde pour être passée à gué. Les 500 atteignent le mur nord sans être vus, l’escaladent, se fraient un chemin vers l’est le long du mur et ouvrent la porte est de l’intérieur.
+
+### Notes
+
+\* Polybe.
+
+\*\* Tite-Live.

@@ -2,4 +2,8 @@
 
 @image cannae-paullus-c0e545
 
-Quân La Mã bị bao vây từ mọi phía. Polybius viết rằng các hàng ngoài cùng lần lượt bị giết và những người sống sót bị dồn lại với nhau, cho đến khi họ bị giết ngay tại chỗ. Paullus, cựu chấp chính quan Servilius Geminus và Marcus Minucius Rufus, cựu kị binh trưởng của Fabius, tử trận trong cuộc giao chiến.
+Quân La Mã bị bao vây từ mọi phía. Theo một nguồn, các hàng ngoài cùng lần lượt bị giết và những người sống sót bị dồn lại với nhau, cho đến khi họ bị giết ngay tại chỗ.\* Paullus, cựu chấp chính quan Servilius Geminus và Marcus Minucius Rufus, cựu kị binh trưởng của Fabius, tử trận trong cuộc giao chiến.
+
+### Ghi chú
+
+\* Polybius.

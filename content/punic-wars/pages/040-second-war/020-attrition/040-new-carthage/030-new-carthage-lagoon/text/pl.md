@@ -2,4 +2,10 @@ Tego samego popołudnia, ku zaskoczeniu obrońców, Rzymianie atakują znowu ze 
 
 @image new-carthage-furnius-80a1b5
 
-Scypion wysyła przez lagunę [500 doborowych żołnierzy](@new-carthage-2-five-hundred) z przewodnikami. Polibiusz pisze, że woda opadała co wieczór wraz z odpływem, Liwiusz, że cofał ją wiatr północny. Współcześni historycy wątpią w oba wyjaśnienia i przypuszczają, że na kanale były śluzy albo że laguna była i tak dość płytka, by ją przejść w bród. Pięciuset żołnierzy niepostrzeżenie dociera pod mur północny, wspina się na niego, przebija się wzdłuż muru na wschód i otwiera bramę wschodnią od wewnątrz.
+Scypion wysyła przez lagunę [500 doborowych żołnierzy](@new-carthage-2-five-hundred) z przewodnikami. Według jednej z relacji woda opadała co wieczór wraz z odpływem,\* według innej cofał ją wiatr północny.\*\* Dziś wątpi się w oba wyjaśnienia i przypuszcza się, że na kanale były śluzy albo że laguna była i tak dość płytka, by ją przejść w bród. Pięciuset żołnierzy niepostrzeżenie dociera pod mur północny, wspina się na niego, przebija się wzdłuż muru na wschód i otwiera bramę wschodnią od wewnątrz.
+
+### Przypisy
+
+\* Polibiusz.
+
+\*\* Liwiusz.

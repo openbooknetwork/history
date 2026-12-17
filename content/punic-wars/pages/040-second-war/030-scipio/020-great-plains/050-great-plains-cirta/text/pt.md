@@ -2,6 +2,10 @@ Asdrúbal foge para [Cartago](@carthage-203), onde é afastado do comando. Léli
 
 @image masinissa-coin-388057
 
-Massinissa se casa com Sofonisba. Tito Lívio escreve que, quando Cipião exige que ela seja entregue como esposa de um rei inimigo, Massinissa lhe manda veneno e ela o bebe. Cipião leva o exército para [Túnis](@tunis-203), à vista de Cartago. Cartago abre negociações de paz e chama Aníbal e Magão de volta da Itália.
+Massinissa se casa com Sofonisba. Segundo um relato, quando Cipião exige que ela seja entregue como esposa de um rei inimigo, Massinissa lhe manda veneno e ela o bebe.\* Cipião leva o exército para [Túnis](@tunis-203), à vista de Cartago. Cartago abre negociações de paz e chama Aníbal e Magão de volta da Itália.
 
 @image sophonisba-poison-b4612e
+
+### Notas
+
+\* Tito Lívio.

@@ -2,4 +2,8 @@ Rankiem 2 sierpnia [Warron](@cannae-deploy-varro) ustawia armię na równinie na
 
 @image cannae-ruins-22e9ce
 
-Hannibal również opiera lewe skrzydło o rzekę. [Hazdrubal](@cannae-deploy-hasdrubal) dowodzi tam 6000–7000 jazdy iberyjskiej i galijskiej, a [Hannon](@cannae-deploy-hanno) 3000–4000 Numidów na prawym skrzydle. W centrum stoją na przemian oddziały Galów i Iberów, a wśród nich Hannibal i jego brat Magon. Polibiusz pisze, że Hannibal wysuwa te oddziały naprzód, tak że linia wybrzusza się ku Rzymianom w kształt półksiężyca, a piechota libijska, uzbrojona w zdobyczny sprzęt rzymski, stoi cofnięta na obu jej końcach. Balearscy procarze i oszczepnicy osłaniają czoło piechoty obu armii.
+Hannibal również opiera lewe skrzydło o rzekę. [Hazdrubal](@cannae-deploy-hasdrubal) dowodzi tam 6000–7000 jazdy iberyjskiej i galijskiej, a [Hannon](@cannae-deploy-hanno) 3000–4000 Numidów na prawym skrzydle. W centrum stoją na przemian oddziały Galów i Iberów, a wśród nich Hannibal i jego brat Magon. Według jednej z relacji Hannibal wysuwa te oddziały naprzód, tak że linia wybrzusza się ku Rzymianom w kształt półksiężyca, a piechota libijska, uzbrojona w zdobyczny sprzęt rzymski, stoi cofnięta na obu jej końcach.\* Balearscy procarze i oszczepnicy osłaniają czoło piechoty obu armii.
+
+### Przypisy
+
+\* Polibiusz.

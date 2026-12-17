@@ -2,4 +2,8 @@ Konsüller Quintus [Fulvius Flaccus](@capua-lines-fulvius) ile [Appius Claudius]
 
 @image capua-bronze-coin-6ec519
 
-Kentin çevresine Capua’ya bakan bir hendek kazıp bir sur yükseltirler, kurtarmaya gelecek bir orduya karşı da dışa bakan ikinci bir hendek ve sur yaparlar. Üç ordu iki hattın arasında kamp kurar. Livius’a göre Roma hafif piyadesi süvarilerin terkisinde savaşa girer ve Capualı atlıların akınlarını püskürtür.
+Kentin çevresine Capua’ya bakan bir hendek kazıp bir sur yükseltirler, kurtarmaya gelecek bir orduya karşı da dışa bakan ikinci bir hendek ve sur yaparlar. Üç ordu iki hattın arasında kamp kurar. Bir anlatıya göre Roma hafif piyadesi süvarilerin terkisinde savaşa girer ve Capualı atlıların akınlarını püskürtür.\*
+
+### Notlar
+
+\* Livius.

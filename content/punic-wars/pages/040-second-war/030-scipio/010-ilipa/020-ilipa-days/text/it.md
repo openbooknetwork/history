@@ -2,4 +2,8 @@ Per diversi giorni i due eserciti si schierano nella pianura tra i campi e resta
 
 @image ilipa-aerial-395b83
 
-Polibio scrive che Asdrubale fa uscire il suo esercito a mattina inoltrata, e che Scipione esce sempre dopo di lui. Nessuna delle due parti attacca, e la sera entrambe rientrano nel campo. Scipione lascia che i Cartaginesi si abituino a questo schema.
+Secondo un racconto, Asdrubale fa uscire il suo esercito a mattina inoltrata, e Scipione esce sempre dopo di lui.\* Nessuna delle due parti attacca, e la sera entrambe rientrano nel campo. Scipione lascia che i Cartaginesi si abituino a questo schema.
+
+### Note
+
+\* Polibio.

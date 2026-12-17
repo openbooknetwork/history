@@ -2,4 +2,8 @@
 
 @image cannae-paullus-c0e545
 
-Roma ordusu dört bir yandan kuşatılmıştır. Polybios dış safların birbiri ardına kılıçtan geçirildiğini, sağ kalanların sıkıştırıldığını ve sonunda oldukları yerde öldürüldüğünü yazar. Paullus, eski konsül Servilius Geminus ve Fabius’un eski süvari komutanı Marcus Minucius Rufus çarpışmada ölür.
+Roma ordusu dört bir yandan kuşatılmıştır. Bir anlatıya göre dış saflar birbiri ardına kılıçtan geçirilir, sağ kalanlar sıkıştırılır ve sonunda oldukları yerde öldürülür.\* Paullus, eski konsül Servilius Geminus ve Fabius’un eski süvari komutanı Marcus Minucius Rufus çarpışmada ölür.
+
+### Notlar
+
+\* Polybios.

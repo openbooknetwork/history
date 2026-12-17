@@ -9,3 +9,7 @@ Pada 2 April Nelson menyerang barisan kapal tua dan baterai terapung yang ditamb
 Pavel I telah dibunuh di [Sankt-Peterburg](@amiens-st-petersburg) pada malam 23–24 Maret, dan di bawah putranya, Aleksandr I, liga itu bubar. Rusia berdamai dengan Prancis pada Oktober 1801. Pada 25 Maret 1802 Joseph Bonaparte dan Lord Cornwallis menandatangani Perjanjian [Amiens](@amiens-amiens). Di dalamnya Britania Raya mengembalikan sebagian besar wilayah taklukannya kecuali Ceylon dan Trinidad dan setuju mengembalikan [Malta](@amiens-malta) kepada Ksatria Santo Yohanes, sedangkan Prancis setuju mengosongkan Napoli dan Mesir.
 
 @image amiens-gillray-e7d405
+
+### Catatan
+
+\* Angka: museum angkatan laut Denmark.

@@ -2,4 +2,8 @@ Wiosną 255 p.n.e. [Ksantyppos](@regulus-deployment-xanthippus) wyprowadza z Ka
 
 @image regulus-golitsyn-plan-caf8c9
 
-Następnego ranka Ksantyppos ustawia kartagińską piechotę obywatelską w centrum, weteranów z Sycylii i nowych najemników po obu jej stronach, a jazdę na obu skrzydłach. Sto słoni stoi w jednej linii przed piechotą. Regulus ustawia legiony w głębszym i gęstszym szyku niż zwykle. Polibiusz uważa ten szyk za skuteczny przeciw słoniom, choć skraca on rzymski front. Harcownicy osłaniają legiony, a 500 jeźdźców zostaje podzielonych między skrzydła.
+Następnego ranka Ksantyppos ustawia kartagińską piechotę obywatelską w centrum, weteranów z Sycylii i nowych najemników po obu jej stronach, a jazdę na obu skrzydłach. Sto słoni stoi w jednej linii przed piechotą. Regulus ustawia legiony w głębszym i gęstszym szyku niż zwykle. Według jednej z relacji ten szyk jest skuteczny przeciw słoniom,\* choć skraca on rzymski front. Harcownicy osłaniają legiony, a 500 jeźdźców zostaje podzielonych między skrzydła.
+
+### Przypisy
+
+\* Polibiusz.

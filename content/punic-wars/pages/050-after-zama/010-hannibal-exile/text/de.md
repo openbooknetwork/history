@@ -6,4 +6,8 @@ Im Jahr 195 v. Chr. beschuldigt ihn eine römische Gesandtschaft geheimer Verb
 
 @image hannibal-tomb-gebze-892341
 
-Hannibal flieht nach Kreta und von dort zu König Prusias I. von Bithynien, dem er in einem Krieg gegen Eumenes II. von Pergamon dient. Als Rom seine Auslieferung verlangt, nimmt er nach Livius und Nepos in [Libyssa](@libyssa-183) am Marmarameer, nahe dem heutigen Gebze, Gift. Als Todesjahr werden 183, 182 oder 181 v. Chr. angegeben.
+Hannibal flieht nach Kreta und von dort zu König Prusias I. von Bithynien, dem er in einem Krieg gegen Eumenes II. von Pergamon dient. Als Rom seine Auslieferung verlangt, nimmt er nach zwei antiken Berichten in [Libyssa](@libyssa-183) am Marmarameer, nahe dem heutigen Gebze, Gift.\* Als Todesjahr werden 183, 182 oder 181 v. Chr. angegeben.
+
+### Anmerkungen
+
+\* Livius und Nepos.

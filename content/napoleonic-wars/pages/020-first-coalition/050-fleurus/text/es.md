@@ -9,3 +9,7 @@ Después de Fleurus, la fuerza de Jourdan pasa a ser el Ejército de Sambre y Mo
 En París la victoria debilita los argumentos a favor del Terror. El 27 de julio Robespierre es detenido, y al día siguiente es ejecutado junto con Louis Antoine de Saint-Just, que había estado con el ejército de Jourdan en Fleurus como representante de la Convención. En invierno los franceses invaden las Provincias Unidas, y el 18 de enero de 1795 la Revolución bátava de [Ámsterdam](@fleurus-amsterdam) las sustituye por la República Bátava, aliada de Francia.
 
 @image fleurus-thermidor-710aa0
+
+### Notas
+
+\* Cifras: Smith.

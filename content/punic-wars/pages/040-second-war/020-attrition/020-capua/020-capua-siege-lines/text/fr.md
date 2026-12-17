@@ -2,4 +2,8 @@ Les consuls Quintus [Fulvius Flaccus](@capua-lines-fulvius) et [Appius Claudius]
 
 @image capua-bronze-coin-6ec519
 
-Autour de la ville, ils creusent un fossé et élèvent un mur face à Capoue, puis un second fossé et un second mur tournés vers l’extérieur contre une armée de secours. Les trois armées campent entre les deux lignes. Tite-Live écrit que des fantassins légers romains montent en croupe derrière les cavaliers pour aller au combat et repoussent les incursions des cavaliers campaniens.
+Autour de la ville, ils creusent un fossé et élèvent un mur face à Capoue, puis un second fossé et un second mur tournés vers l’extérieur contre une armée de secours. Les trois armées campent entre les deux lignes. Selon un récit, des fantassins légers romains montent en croupe derrière les cavaliers pour aller au combat et repoussent les incursions des cavaliers campaniens.\*
+
+### Notes
+
+\* Tite-Live.

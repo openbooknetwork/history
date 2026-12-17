@@ -4,4 +4,4 @@ Auf dem Heimweg gerät die römische Flotte vor [Kamarina](@regulus-aftermath-ca
 
 @image regulus-departure-213683
 
-Regulus stirbt in Gefangenschaft in Karthago. Spätere römische Autoren fügen eine Geschichte hinzu, in der Karthago ihn auf Ehrenwort nach Rom schickt, um einen Frieden zu vermitteln, und Regulus sein Wort hält und nach Karthago zurückkehrt, um dort zu sterben.
+Regulus stirbt in Gefangenschaft in Karthago. Eine spätere römische Geschichte fügt hinzu, dass Karthago ihn auf Ehrenwort nach Rom schickt, um einen Frieden zu vermitteln, und dass Regulus sein Wort hält und nach Karthago zurückkehrt, um dort zu sterben.

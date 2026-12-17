@@ -2,4 +2,8 @@ Pada musim semi tahun 255 SM, [Xanthippus](@regulus-deployment-xanthippus) memi
 
 @image regulus-golitsyn-plan-caf8c9
 
-Keesokan paginya Xanthippus menempatkan infanteri warga Kartago di tengah, para veteran dari Sisilia dan tentara bayaran baru di kedua sisinya, dan kavaleri di kedua sayap. Seratus gajah berdiri dalam satu barisan di depan infanteri. Regulus menyusun legiun-legiunnya lebih dalam dan lebih rapat daripada biasanya. Polybius menganggap formasi ini efektif melawan gajah, meskipun formasi itu memperpendek barisan depan Romawi. Pasukan pelempar melindungi legiun-legiun itu, dan 500 prajurit berkuda dibagi di antara kedua sayap.
+Keesokan paginya Xanthippus menempatkan infanteri warga Kartago di tengah, para veteran dari Sisilia dan tentara bayaran baru di kedua sisinya, dan kavaleri di kedua sayap. Seratus gajah berdiri dalam satu barisan di depan infanteri. Regulus menyusun legiun-legiunnya lebih dalam dan lebih rapat daripada biasanya. Satu sumber menganggap formasi ini efektif melawan gajah,\* meskipun formasi itu memperpendek barisan depan Romawi. Pasukan pelempar melindungi legiun-legiun itu, dan 500 prajurit berkuda dibagi di antara kedua sayap.
+
+### Catatan
+
+\* Polybius.

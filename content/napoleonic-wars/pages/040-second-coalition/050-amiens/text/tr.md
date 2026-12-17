@@ -9,3 +9,7 @@ Büyük Britanya denizde Fransa ile ticaret yapan tarafsız gemileri durdurup ar
 I. Pavel 23’ü 24 Mart’a bağlayan gece [Sankt-Peterburg’da](@amiens-st-petersburg) öldürülmüştür, oğlu I. Aleksandr döneminde birlik dağılır. Rusya Ekim 1801’de Fransa ile barış yapar. 25 Mart 1802’de Joseph Bonapart ile Lord Cornwallis [Amiens](@amiens-amiens) Antlaşması’nı imzalar. Büyük Britanya Seylan ve Trinidad dışında ele geçirdiği yerlerin çoğunu geri verir ve [Malta’yı](@amiens-malta) Malta Şövalyeleri’ne iade etmeyi kabul eder, Fransa da Napoli’yi ve Mısır’ı boşaltmayı üstlenir.
 
 @image amiens-gillray-e7d405
+
+### Notlar
+
+\* Rakamlar: Danimarka deniz müzesi.

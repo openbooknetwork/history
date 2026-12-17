@@ -6,4 +6,8 @@ Nel 195 a.C. un’ambasceria romana lo accusa di intese con Antioco III, re del
 
 @image hannibal-tomb-gebze-892341
 
-Annibale fugge a Creta e da lì presso il re Prusia I di Bitinia, che serve in una guerra contro Eumene II di Pergamo. Quando Roma ne chiede la consegna, secondo Livio e Nepote si avvelena a [Libyssa](@libyssa-183), sul mar di Marmara, vicino all’odierna Gebze. L’anno della sua morte è indicato come il 183, il 182 o il 181 a.C.
+Annibale fugge a Creta e da lì presso il re Prusia I di Bitinia, che serve in una guerra contro Eumene II di Pergamo. Quando Roma ne chiede la consegna, secondo due racconti antichi si avvelena a [Libyssa](@libyssa-183), sul mar di Marmara, vicino all’odierna Gebze.\* L’anno della sua morte è indicato come il 183, il 182 o il 181 a.C.
+
+### Note
+
+\* Livio e Nepote.

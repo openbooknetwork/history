@@ -6,4 +6,8 @@ Probablement en 237 av. J.-C., les Sardes chassent les mutins, qui s’enfuien
 
 @image sardinia-tuvixeddu-67c620
 
-Affaiblie par trente ans de guerre, Carthage cède les deux îles et paie 1 200 talents de plus. Polybe qualifie cette mainmise d’injuste et y voit la cause principale de la guerre suivante entre les deux cités. Rome combat des révoltes dans les îles pendant des années et les gouverne comme une seule province.
+Affaiblie par trente ans de guerre, Carthage cède les deux îles et paie 1 200 talents de plus. Un récit qualifie cette mainmise d’injuste et y voit la cause principale de la guerre suivante entre les deux cités.\* Rome combat des révoltes dans les îles pendant des années et les gouverne comme une seule province.
+
+### Notes
+
+\* Polybe.

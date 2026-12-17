@@ -2,4 +2,8 @@ La [infantería romana](@cannae-enc-romans) penetra cada vez más en la curva de
 
 @image cannae-paullus-c0e545
 
-El ejército romano queda encerrado por todos lados. Polibio escribe que las filas exteriores caen una tras otra y los supervivientes se ven empujados unos contra otros, hasta que mueren donde están. Paulo, el antiguo cónsul Servilio Gémino y Marco Minucio Rufo, antiguo jefe de la caballería de Fabio, mueren en el combate.
+El ejército romano queda encerrado por todos lados. Según un relato, las filas exteriores caen una tras otra y los supervivientes se ven empujados unos contra otros, hasta que mueren donde están.\* Paulo, el antiguo cónsul Servilio Gémino y Marco Minucio Rufo, antiguo jefe de la caballería de Fabio, mueren en el combate.
+
+### Notas
+
+\* Polibio.

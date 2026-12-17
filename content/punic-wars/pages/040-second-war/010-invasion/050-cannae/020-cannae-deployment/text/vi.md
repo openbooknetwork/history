@@ -2,4 +2,8 @@ Sáng ngày 2 tháng 8, [Varro](@cannae-deploy-varro) dàn quân trên đồng b
 
 @image cannae-ruins-22e9ce
 
-Hannibal cũng tựa cánh trái của mình vào sông. Ở đó [Hasdrubal](@cannae-deploy-hasdrubal) chỉ huy 6.000 đến 7.000 kị binh Iberia và Gaul, còn [Hanno](@cannae-deploy-hanno) chỉ huy 3.000 đến 4.000 kị binh Numidia ở bên phải. Ở trung tâm, người Gaul và người Iberia đứng xen kẽ từng đại đội, có Hannibal và em trai ông là Mago ở giữa họ. Polybius viết rằng Hannibal cho các đại đội này tiến lên để chiến tuyến phình về phía người La Mã thành hình lưỡi liềm, trong khi bộ binh Libya, trang bị bằng vũ khí La Mã thu được, đứng lùi lại ở hai đầu. Lính ném đá đảo Baleares và lính phóng lao che chắn mặt trước bộ binh của cả hai đạo quân.
+Hannibal cũng tựa cánh trái của mình vào sông. Ở đó [Hasdrubal](@cannae-deploy-hasdrubal) chỉ huy 6.000 đến 7.000 kị binh Iberia và Gaul, còn [Hanno](@cannae-deploy-hanno) chỉ huy 3.000 đến 4.000 kị binh Numidia ở bên phải. Ở trung tâm, người Gaul và người Iberia đứng xen kẽ từng đại đội, có Hannibal và em trai ông là Mago ở giữa họ. Theo một nguồn, Hannibal cho các đại đội này tiến lên để chiến tuyến phình về phía người La Mã thành hình lưỡi liềm, trong khi bộ binh Libya, trang bị bằng vũ khí La Mã thu được, đứng lùi lại ở hai đầu.\* Lính ném đá đảo Baleares và lính phóng lao che chắn mặt trước bộ binh của cả hai đạo quân.
+
+### Ghi chú
+
+\* Polybius.

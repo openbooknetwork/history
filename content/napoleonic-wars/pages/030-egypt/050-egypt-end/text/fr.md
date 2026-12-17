@@ -11,3 +11,7 @@ Le 24 janvier 1800, Kléber signe la convention d’[El-Arich](@egypt-end-el-ari
 Le 8 mars 1801, une armée britannique commandée par Sir Ralph Abercromby débarque à Aboukir. Elle bat Menou devant Alexandrie le 21 mars, où Abercromby est mortellement blessé. Les troupes britanniques et ottomanes prennent Rosette puis Le Caire, où le général Augustin Belliard capitule avec 13 000 hommes le 27 juin. Menou rend Alexandrie le 2 septembre, l’armée est rapatriée en France sur des navires britanniques, et les antiquités rassemblées par les Français, parmi lesquelles la pierre de Rosette découverte en juillet 1799, partent pour la Grande-Bretagne.
 
 @image egypt-end-alexandria-68a79a
+
+### Notes
+
+\* Chiffres : Bourrienne donne la même estimation.

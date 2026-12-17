@@ -4,4 +4,4 @@ W drodze powrotnej flotę rzymską zaskakuje burza u wybrzeży [Kamaryny](@regul
 
 @image regulus-departure-213683
 
-Regulus umiera w niewoli w Kartaginie. Późniejsi pisarze rzymscy dodają opowieść, według której Kartagina wysyła go na słowo do Rzymu, by wynegocjował pokój, a Regulus dotrzymuje słowa i wraca do Kartaginy na śmierć.
+Regulus umiera w niewoli w Kartaginie. Późniejsza opowieść rzymska dodaje, że Kartagina wysyła go na słowo do Rzymu, by wynegocjował pokój, a Regulus dotrzymuje słowa i wraca do Kartaginy na śmierć.

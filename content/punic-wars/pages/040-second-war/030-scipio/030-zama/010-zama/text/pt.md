@@ -4,4 +4,8 @@ O Senado romano ratificou um projeto de paz, mas, com a volta de Aníbal, Cartag
 
 @image scipio-hannibal-meeting-83d784
 
-Políbio e Tito Lívio contam um encontro entre os dois comandantes antes da batalha, só com intérpretes presentes. Aníbal oferece a paz, com Cartago renunciando a qualquer pretensão sobre a Sicília, a Sardenha e a Ibéria, e Cipião recusa.
+Dois relatos antigos contam um encontro entre os dois comandantes antes da batalha, só com intérpretes presentes.\* Aníbal oferece a paz, com Cartago renunciando a qualquer pretensão sobre a Sicília, a Sardenha e a Ibéria, e Cipião recusa.
+
+### Notas
+
+\* Políbio e Tito Lívio.

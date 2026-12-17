@@ -2,10 +2,14 @@ Perjanjian tahun 201 SM membiarkan [Kartago](@carthage-151) memegang tanahnya d
 
 @image masinissa-cirta-coin-166631
 
-Kartago makmur berkat perdagangan dan pertanian dan membayar cicilan terakhir ganti ruginya pada tahun 151 SM. Sebuah perutusan Romawi yang salah satu anggotanya adalah Cato Tua mengunjungi kota itu pada tahun 153 atau 152 SM untuk menyelesaikan sengketa dengan Masinissa, dan Cato terkesan oleh kekayaannya. Menurut Plutarkhos, sejak itu ia mengakhiri setiap pidatonya di Senat dengan pendapat bahwa Kartago tidak boleh ada lagi. Ungkapan ini kini dikenal sebagai “Carthago delenda est”, Kartago harus dihancurkan.
+Kartago makmur berkat perdagangan dan pertanian dan membayar cicilan terakhir ganti ruginya pada tahun 151 SM. Sebuah perutusan Romawi yang salah satu anggotanya adalah Cato Tua mengunjungi kota itu pada tahun 153 atau 152 SM untuk menyelesaikan sengketa dengan Masinissa, dan Cato terkesan oleh kekayaannya. Menurut satu sumber, sejak itu ia mengakhiri setiap pidatonya di Senat dengan pendapat bahwa Kartago tidak boleh ada lagi.\* Ungkapan ini kini dikenal sebagai “Carthago delenda est”, Kartago harus dihancurkan.
 
 @image masinissa-tomb-c39b58
 
 @image cato-bust-ae8e7b
 
 Pada tahun 151 SM, Kartago membentuk pasukan di bawah seorang jenderal bernama Hasdrubal dan memerangi Masinissa tanpa persetujuan Roma. Pasukan itu dikalahkan di Oroscopa dan menyerah, dan orang Numidia membunuh banyak tawanan. Roma menganggap perang itu sebagai pelanggaran perjanjian dan menyiapkan ekspedisi ke Afrika.
+
+### Catatan
+
+\* Plutarkhos.

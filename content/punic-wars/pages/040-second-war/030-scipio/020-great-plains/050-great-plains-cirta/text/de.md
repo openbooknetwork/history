@@ -2,6 +2,10 @@ Hasdrubal flieht nach [Karthago](@carthage-203), wo man ihm den Befehl entzieht.
 
 @image masinissa-coin-388057
 
-Masinissa heiratet Sophonisbe. Livius schreibt, dass Masinissa ihr Gift schickt und sie es trinkt, als Scipio ihre Auslieferung als Frau eines feindlichen Königs verlangt. Scipio verlegt sein Heer nach [Tunis](@tunis-203), in Sichtweite Karthagos. Karthago nimmt Friedensverhandlungen auf und ruft Hannibal und Mago aus Italien zurück.
+Masinissa heiratet Sophonisbe. Nach einem Bericht schickt Masinissa ihr Gift, als Scipio ihre Auslieferung als Frau eines feindlichen Königs verlangt, und sie trinkt es.\* Scipio verlegt sein Heer nach [Tunis](@tunis-203), in Sichtweite Karthagos. Karthago nimmt Friedensverhandlungen auf und ruft Hannibal und Mago aus Italien zurück.
 
 @image sophonisba-poison-b4612e
+
+### Anmerkungen
+
+\* Livius.

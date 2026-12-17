@@ -9,3 +9,7 @@ Em 2 de abril, Nelson ataca com doze navios de linha a fileira de cascos e bater
 Paulo I foi assassinado em [São Petersburgo](@amiens-st-petersburg) na noite de 23 para 24 de março e, sob seu filho Alexandre I, a liga se desfaz. A Rússia faz a paz com a França em outubro de 1801. Em 25 de março de 1802, José Bonaparte e lorde Cornwallis assinam o Tratado de [Amiens](@amiens-amiens), pelo qual a Grã-Bretanha devolve a maior parte de suas conquistas, exceto o Ceilão e Trindade, e aceita devolver [Malta](@amiens-malta) aos Cavaleiros de São João, e a França aceita evacuar Nápoles e o Egito.
 
 @image amiens-gillray-e7d405
+
+### Notas
+
+\* Números: o museu naval dinamarquês.

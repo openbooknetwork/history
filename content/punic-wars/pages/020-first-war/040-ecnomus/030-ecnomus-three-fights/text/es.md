@@ -1,4 +1,4 @@
-Cuando la cuña romana embiste contra el centro cartaginés, las naves de [Amílcar](@ecnomus-fights-hamilcar) retroceden, probablemente ciando, y los cónsules las siguen. La tercera escuadra romana, frenada por los remolques, se queda atrás, y se abre un hueco entre las escuadras de cabeza y las de retaguardia. Los historiadores antiguos y modernos ven en ello el plan de Amílcar: deshacer la compacta formación romana y atacar las naves por el costado, lejos de los corvi.
+Cuando la cuña romana embiste contra el centro cartaginés, las naves de [Amílcar](@ecnomus-fights-hamilcar) retroceden, probablemente ciando, y los cónsules las siguen. La tercera escuadra romana, frenada por los remolques, se queda atrás, y se abre un hueco entre las escuadras de cabeza y las de retaguardia. Tanto el relato antiguo como los modernos ven en ello el plan de Amílcar: deshacer la compacta formación romana y atacar las naves por el costado, lejos de los corvi.
 
 @image ecnomus-punic-keel-4fe6c7
 

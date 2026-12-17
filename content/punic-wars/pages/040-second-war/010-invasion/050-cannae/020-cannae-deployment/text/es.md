@@ -2,4 +2,8 @@ En la mañana del 2 de agosto, [Varrón](@cannae-deploy-varro) despliega el ejé
 
 @image cannae-ruins-22e9ce
 
-Aníbal apoya también su izquierda en el río. [Asdrúbal](@cannae-deploy-hasdrubal) manda allí de 6000 a 7000 jinetes íberos y galos, y [Hannón](@cannae-deploy-hanno), de 3000 a 4000 númidas a la derecha. En el centro, galos e íberos forman en compañías alternas, con Aníbal y su hermano Magón entre ellos. Polibio escribe que Aníbal adelanta estas compañías de modo que la línea se curva hacia los romanos en forma de media luna, mientras la infantería libia, armada con equipo romano capturado, se queda atrás en ambos extremos. Honderos baleares y lanzadores de jabalina cubren el frente de la infantería de los dos ejércitos.
+Aníbal apoya también su izquierda en el río. [Asdrúbal](@cannae-deploy-hasdrubal) manda allí de 6000 a 7000 jinetes íberos y galos, y [Hannón](@cannae-deploy-hanno), de 3000 a 4000 númidas a la derecha. En el centro, galos e íberos forman en compañías alternas, con Aníbal y su hermano Magón entre ellos. Según un relato, Aníbal adelanta estas compañías de modo que la línea se curva hacia los romanos en forma de media luna, mientras la infantería libia, armada con equipo romano capturado, se queda atrás en ambos extremos.\* Honderos baleares y lanzadores de jabalina cubren el frente de la infantería de los dos ejércitos.
+
+### Notas
+
+\* Polibio.

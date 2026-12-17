@@ -7,3 +7,7 @@ Roma MÖ 216 için Gaius Terentius Varro ile Lucius Aemilius Paullus’u konsül
 Paullus ordunun üçte ikisini nehrin bir yakasında konuşlandırır, öbür yakada yaklaşık 2 km ötede daha küçük bir kamp kurdurur. 1 Ağustos’ta Hannibal savaş teklif eder, Paullus kabul etmez. Bunun üzerine Numidya süvarisi küçük kampa kadar gelir ve nehirden su taşıyan Romalılara saldırır.
 
 @image cannae-column-fbeca5
+
+### Notlar
+
+\* Rakamlar: iki tarafın kayıplarında ilk sayı Polybios’un, ikincisi Livius’un.

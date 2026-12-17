@@ -7,3 +7,7 @@ In primavera Annibale lascia i quartieri d’inverno di [Gerunio](@geronium-217)
 Paolo accampa due terzi dell’esercito su una riva del fiume e fortifica un campo più piccolo sull’altra riva, a circa 2 km. Il 1º agosto Annibale offre battaglia e Paolo rifiuta. I cavalieri numidi si spingono allora fino al campo più piccolo e attaccano i Romani che vanno a prendere acqua al fiume.
 
 @image cannae-column-fbeca5
+
+### Note
+
+\* Cifre: Polibio per il primo conteggio delle perdite di ciascuna parte, Livio per il secondo.

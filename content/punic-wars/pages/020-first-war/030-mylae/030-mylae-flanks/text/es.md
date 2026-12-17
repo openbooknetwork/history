@@ -2,4 +2,8 @@ El resto de la flota cartaginesa da un amplio rodeo para atacar a los romanos po
 
 @image mylae-duilius-column-015c40
 
-Estas son las cifras de Polibio. La inscripción de la columna de [Duilio](@mylae-flanks-duilius) da 31 naves capturadas y 13 hundidas. Duilio sigue navegando para socorrer Segesta, que los cartagineses asedian. En Roma celebra el primer triunfo por una victoria naval, y en el Foro se erige una columna adornada con los espolones de las naves capturadas.
+Estas cifras proceden de un solo relato.\* La inscripción de la columna de [Duilio](@mylae-flanks-duilius) da 31 naves capturadas y 13 hundidas. Duilio sigue navegando para socorrer Segesta, que los cartagineses asedian. En Roma celebra el primer triunfo por una victoria naval, y en el Foro se erige una columna adornada con los espolones de las naves capturadas.
+
+### Notas
+
+\* Polibio.

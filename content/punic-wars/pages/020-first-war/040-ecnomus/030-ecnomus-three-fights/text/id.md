@@ -1,4 +1,4 @@
-Ketika baji Romawi menerjang bagian tengah Kartago, kapal-kapal [Hamilcar](@ecnomus-fights-hamilcar) mundur, kemungkinan dengan mendayung mundur, dan para konsul mengejar mereka. Skuadron Romawi ketiga, yang diperlambat oleh kapal-kapal yang ditariknya, tertinggal, dan terbukalah celah antara skuadron depan dan skuadron belakang. Para sejarawan kuno dan modern melihat hal ini sebagai rencana Hamilcar: memecah formasi Romawi yang rapat dan menyerang kapal-kapal dari samping, jauh dari corvus.
+Ketika baji Romawi menerjang bagian tengah Kartago, kapal-kapal [Hamilcar](@ecnomus-fights-hamilcar) mundur, kemungkinan dengan mendayung mundur, dan para konsul mengejar mereka. Skuadron Romawi ketiga, yang diperlambat oleh kapal-kapal yang ditariknya, tertinggal, dan terbukalah celah antara skuadron depan dan skuadron belakang. Catatan kuno maupun kajian modern sama-sama melihat hal ini sebagai rencana Hamilcar: memecah formasi Romawi yang rapat dan menyerang kapal-kapal dari samping, jauh dari corvus.
 
 @image ecnomus-punic-keel-4fe6c7
 

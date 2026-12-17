@@ -4,4 +4,8 @@ El Senado romano ha ratificado un proyecto de paz, pero con Aníbal de vuelta, C
 
 @image scipio-hannibal-meeting-83d784
 
-Polibio y Tito Livio cuentan un encuentro entre los dos comandantes antes de la batalla, solo con intérpretes presentes. Aníbal ofrece la paz, con la renuncia de Cartago a toda pretensión sobre Sicilia, Cerdeña e Iberia, y Escipión la rechaza.
+Dos relatos antiguos cuentan un encuentro entre los dos comandantes antes de la batalla, solo con intérpretes presentes.\* Aníbal ofrece la paz, con la renuncia de Cartago a toda pretensión sobre Sicilia, Cerdeña e Iberia, y Escipión la rechaza.
+
+### Notas
+
+\* Polibio y Tito Livio.

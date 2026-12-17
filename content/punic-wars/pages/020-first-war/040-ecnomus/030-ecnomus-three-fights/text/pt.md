@@ -1,4 +1,4 @@
-Quando a cunha romana investe contra o centro cartaginês, os navios de [Amílcar](@ecnomus-fights-hamilcar) recuam, provavelmente remando de ré, e os cônsules os seguem. A terceira esquadra romana, retardada pelos reboques, fica para trás, e abre-se um vão entre as esquadras da frente e as da retaguarda. Historiadores antigos e modernos veem nisso o plano de Amílcar: desfazer a formação compacta dos romanos e atacar os navios pelo lado, longe dos corvos.
+Quando a cunha romana investe contra o centro cartaginês, os navios de [Amílcar](@ecnomus-fights-hamilcar) recuam, provavelmente remando de ré, e os cônsules os seguem. A terceira esquadra romana, retardada pelos reboques, fica para trás, e abre-se um vão entre as esquadras da frente e as da retaguarda. Tanto o relato antigo quanto os modernos veem nisso o plano de Amílcar: desfazer a formação compacta dos romanos e atacar os navios pelo lado, longe dos corvos.
 
 @image ecnomus-punic-keel-4fe6c7
 

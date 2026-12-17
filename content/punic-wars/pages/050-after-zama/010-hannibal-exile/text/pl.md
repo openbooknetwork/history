@@ -6,4 +6,8 @@ W 195 p.n.e. poselstwo rzymskie oskarża go o konszachty z Antiochem III, król
 
 @image hannibal-tomb-gebze-892341
 
-Hannibal ucieka na Kretę, a stamtąd do króla Bitynii Prusjasza I, któremu służy w wojnie z Eumenesem II z Pergamonu. Gdy Rzym żąda jego wydania, według Liwiusza i Neposa zażywa truciznę w [Libyssie](@libyssa-183) nad Morzem Marmara, w pobliżu dzisiejszego Gebze. Jako rok jego śmierci podaje się 183, 182 lub 181 p.n.e.
+Hannibal ucieka na Kretę, a stamtąd do króla Bitynii Prusjasza I, któremu służy w wojnie z Eumenesem II z Pergamonu. Gdy Rzym żąda jego wydania, według dwóch starożytnych relacji zażywa truciznę w [Libyssie](@libyssa-183) nad Morzem Marmara, w pobliżu dzisiejszego Gebze.\* Jako rok jego śmierci podaje się 183, 182 lub 181 p.n.e.
+
+### Przypisy
+
+\* Liwiusz i Nepos.

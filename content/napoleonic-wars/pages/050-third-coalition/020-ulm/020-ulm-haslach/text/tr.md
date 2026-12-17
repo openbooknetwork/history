@@ -4,4 +4,4 @@
 
 Dupont geri çekilmenin bir takibe yol açacağını düşünür ve bunun yerine saldırır. 32. Hat Alayı Haslach ile Ulm arasında dört Avusturya alayıyla karşılaşır, 9. Hafif Alay da Jungingen kilisesini art arda gelen saldırılara karşı tutar. Kuzeydeki ormanlar Avusturya süvarisini Dupont’un yanından uzak tutar. Mack bu tümeni daha büyük bir kuvvetin öncüsü sanır ve yedeklerini savaşa sokmaz.
 
-Akşam karanlığında Dupont esirleriyle Albeck’e çekilir. Yaklaşık 1.500 asker ve 11 top kaybeder. Avusturyalıların 1.100 ölü ve yaralısı vardır, 4.000’i, başka anlatımlara göre 6.000’i esir düşer. Hafif yaralanan Mack Ulm’a döner ve kuzey yaka boyunca uzanan yol birkaç gün daha açık kalır.
+Akşam karanlığında Dupont esirleriyle Albeck’e çekilir. Yaklaşık 1.500 asker ve 11 top kaybeder. Avusturyalıların 1.100 ölü ve yaralısı vardır, 4.000’i, başka anlatılara göre 6.000’i esir düşer. Hafif yaralanan Mack Ulm’a döner ve kuzey yaka boyunca uzanan yol birkaç gün daha açık kalır.

@@ -1,4 +1,4 @@
-Appien décrit trois rues qui montent de la place principale vers la Byrsa, bordées de maisons de six étages. Les Romains les remontent pas à pas, tuant tous ceux qu’ils rencontrent et incendiant les maisons derrière eux, passant parfois de toit en toit pour échapper aux projectiles lancés d’en haut. Les combats durent encore six jours.
+Selon un récit, trois rues montent de la place principale vers la Byrsa, bordées de maisons de six étages.\* Les Romains les remontent pas à pas, tuant tous ceux qu’ils rencontrent et incendiant les maisons derrière eux, passant parfois de toit en toit pour échapper aux projectiles lancés d’en haut. Les combats durent encore six jours.
 
 @image hasdrubal-wife-0d2b7a
 
@@ -6,6 +6,10 @@ Le dernier jour, Scipion accepte de faire des prisonniers, et 50 000 personnes
 
 @image scipio-ruins-carthage-486a2a
 
-Une commission de dix sénateurs ordonne de détruire tout ce qui reste de Carthage et interdit à quiconque de s’y établir. Scipion célèbre un triomphe et prend le surnom d’Africain, comme son grand-père adoptif avant lui. La même année, une armée romaine sous Lucius Mummius détruit Corinthe. Le récit selon lequel les Romains auraient semé du sel sur le sol de Carthage est moderne, imprimé à partir de 1863, et les historiens le rejettent aujourd’hui.
+Une commission de dix sénateurs ordonne de détruire tout ce qui reste de Carthage et interdit à quiconque de s’y établir. Scipion célèbre un triomphe et prend le surnom d’Africain, comme son grand-père adoptif avant lui. La même année, une armée romaine sous Lucius Mummius détruit Corinthe. Le récit selon lequel les Romains auraient semé du sel sur le sol de Carthage est moderne, imprimé à partir de 1863, et il est aujourd’hui rejeté.
 
 @image last-day-of-corinth-b30d3a
+
+### Notes
+
+\* Appien.

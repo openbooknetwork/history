@@ -1,4 +1,4 @@
-Gdy rzymski klin uderza na centrum kartagińskie, okręty [Hamilkara](@ecnomus-fights-hamilcar) cofają się, prawdopodobnie wiosłując wstecz, a konsulowie płyną za nimi. Trzecia eskadra rzymska, spowolniona przez holowane jednostki, zostaje w tyle i między czołowymi a tylnymi eskadrami otwiera się luka. Historycy starożytni i współcześni widzą w tym plan Hamilkara: rozbić zwarty szyk rzymski i atakować okręty z boku, z dala od kruków.
+Gdy rzymski klin uderza na centrum kartagińskie, okręty [Hamilkara](@ecnomus-fights-hamilcar) cofają się, prawdopodobnie wiosłując wstecz, a konsulowie płyną za nimi. Trzecia eskadra rzymska, spowolniona przez holowane jednostki, zostaje w tyle i między czołowymi a tylnymi eskadrami otwiera się luka. Zarówno relacja starożytna, jak i współczesne opracowania widzą w tym plan Hamilkara: rozbić zwarty szyk rzymski i atakować okręty z boku, z dala od kruków.
 
 @image ecnomus-punic-keel-4fe6c7
 

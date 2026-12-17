@@ -11,3 +11,7 @@ Z gazet, które Sidney Smith przekazuje wysłannikom francuskim podczas wymiany 
 8 marca 1801 r. pod Abu Kir ląduje armia brytyjska pod wodzą sir Ralpha Abercromby’ego. 21 marca pokonuje Menou pod Aleksandrią, gdzie Abercromby zostaje śmiertelnie ranny. Wojska brytyjskie i osmańskie zajmują Rosettę, a potem Kair, gdzie 27 czerwca generał Augustin Belliard kapituluje z 13 000 ludzi. 2 września Menou poddaje Aleksandrię, armię przewozi się do Francji na okrętach brytyjskich, a zebrane przez Francuzów zabytki, wśród nich kamień z Rosetty znaleziony w lipcu 1799 r., trafiają do Wielkiej Brytanii.
 
 @image egypt-end-alexandria-68a79a
+
+### Przypisy
+
+\* Liczby: Bourrienne podaje ten sam szacunek.

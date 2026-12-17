@@ -2,4 +2,4 @@ W tamtych czasach droga biegła wzdłuż północnego brzegu jeziora, między wo
 
 @image trasimene-vatican-map-c6bf9d
 
-Po zmroku Hannibal wysyła armię nocnymi marszami za wzgórza, na zbocza odwrócone od jeziora. Jazda zajmuje pozycję najdalej na zachodzie, w pobliżu wejścia na drogę nadbrzeżną, piechota galijska pośrodku, a piechota afrykańska i iberyjska najdalej na wschodzie, blisko obozu. Współcześni historycy umieszczają większość lekkiej piechoty wokół wąwozu lub razem z [Galami](@trasimene-ambush-gauls).
+Po zmroku Hannibal wysyła armię nocnymi marszami za wzgórza, na zbocza odwrócone od jeziora. Jazda zajmuje pozycję najdalej na zachodzie, w pobliżu wejścia na drogę nadbrzeżną, piechota galijska pośrodku, a piechota afrykańska i iberyjska najdalej na wschodzie, blisko obozu. Większość lekkiej piechoty czeka prawdopodobnie wokół wąwozu lub razem z [Galami](@trasimene-ambush-gauls).

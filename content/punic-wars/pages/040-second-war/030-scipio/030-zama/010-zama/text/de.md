@@ -4,4 +4,8 @@ Der römische Senat hat einen Friedensentwurf ratifiziert, doch mit Hannibals R�
 
 @image scipio-hannibal-meeting-83d784
 
-Polybios und Livius berichten von einem Treffen der beiden Feldherren vor der Schlacht, bei dem nur Dolmetscher zugegen sind. Hannibal bietet Frieden an, wobei Karthago auf alle Ansprüche auf Sizilien, Sardinien und Iberien verzichtet, und Scipio lehnt ab.
+Zwei antike Berichte erzählen von einem Treffen der beiden Feldherren vor der Schlacht, bei dem nur Dolmetscher zugegen sind.\* Hannibal bietet Frieden an, wobei Karthago auf alle Ansprüche auf Sizilien, Sardinien und Iberien verzichtet, und Scipio lehnt ab.
+
+### Anmerkungen
+
+\* Polybios und Livius.

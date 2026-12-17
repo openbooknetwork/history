@@ -9,3 +9,7 @@ Sau trận Fleurus, lực lượng của Jourdan trở thành Tập đoàn quân
 Ở Paris, chiến thắng này làm suy yếu lí lẽ biện hộ cho thời kì Khủng bố. Ngày 27 tháng 7 Robespierre bị bắt, và ông bị xử tử ngày hôm sau cùng với Louis Antoine de Saint-Just, người từng ở cùng quân đội của Jourdan tại Fleurus với tư cách đại diện của Hội nghị Quốc ước. Vào mùa đông, quân Pháp tràn qua Cộng hoà Hà Lan, và ngày 18 tháng 1 năm 1795 cuộc Cách mạng Batavia ở [Amsterdam](@fleurus-amsterdam) thay thế nó bằng Cộng hoà Batavia, đồng minh của Pháp.
 
 @image fleurus-thermidor-710aa0
+
+### Ghi chú
+
+\* Số liệu: Smith.

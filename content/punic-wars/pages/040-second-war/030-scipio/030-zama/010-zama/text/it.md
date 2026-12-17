@@ -4,4 +4,8 @@ Il Senato romano ha ratificato una bozza di pace, ma con il ritorno di Annibale 
 
 @image scipio-hannibal-meeting-83d784
 
-Polibio e Livio raccontano di un incontro tra i due comandanti prima della battaglia, alla presenza dei soli interpreti. Annibale offre la pace, con la rinuncia di Cartagine a ogni pretesa sulla Sicilia, la Sardegna e l’Iberia, e Scipione rifiuta.
+Due racconti antichi parlano di un incontro tra i due comandanti prima della battaglia, alla presenza dei soli interpreti.\* Annibale offre la pace, con la rinuncia di Cartagine a ogni pretesa sulla Sicilia, la Sardegna e l’Iberia, e Scipione rifiuta.
+
+### Note
+
+\* Polibio e Livio.

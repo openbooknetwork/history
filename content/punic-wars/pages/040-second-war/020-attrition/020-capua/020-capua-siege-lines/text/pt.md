@@ -2,4 +2,8 @@ Os cônsules Quinto [Fúlvio Flaco](@capua-lines-fulvius) e [Ápio Cláudio](@ca
 
 @image capua-bronze-coin-6ec519
 
-Em volta da cidade, cavam um fosso e erguem um muro voltado para Cápua, e um segundo fosso e muro voltados para fora, contra um exército de socorro. Os três exércitos acampam entre as duas linhas. Tito Lívio escreve que a infantaria ligeira romana vai ao combate na garupa dos cavaleiros e repele as investidas dos cavaleiros capuanos.
+Em volta da cidade, cavam um fosso e erguem um muro voltado para Cápua, e um segundo fosso e muro voltados para fora, contra um exército de socorro. Os três exércitos acampam entre as duas linhas. Segundo um relato, a infantaria ligeira romana vai ao combate na garupa dos cavaleiros e repele as investidas dos cavaleiros capuanos.\*
+
+### Notas
+
+\* Tito Lívio.

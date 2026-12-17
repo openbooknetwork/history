@@ -9,3 +9,7 @@ Setelah Fleurus pasukan Jourdan menjadi Tentara Sambre dan Meuse. Pichegru, yang
 Di Paris kemenangan itu melemahkan alasan untuk mempertahankan Pemerintahan Teror. Pada 27 Juli Robespierre ditangkap. Keesokan harinya ia dihukum mati bersama Louis Antoine de Saint-Just, yang ikut bersama pasukan Jourdan di Fleurus sebagai wakil Konvensi. Pada musim dingin pasukan Prancis menguasai Republik Belanda, dan pada 18 Januari 1795 Revolusi Bataaf di [Amsterdam](@fleurus-amsterdam) menggantinya dengan Republik Bataaf, sekutu Prancis.
 
 @image fleurus-thermidor-710aa0
+
+### Catatan
+
+\* Angka: Smith.

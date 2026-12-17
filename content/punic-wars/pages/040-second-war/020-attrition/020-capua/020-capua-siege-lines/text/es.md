@@ -2,4 +2,8 @@ Los cónsules Quinto [Fulvio Flaco](@capua-lines-fulvius) y [Apio Claudio](@capu
 
 @image capua-bronze-coin-6ec519
 
-Alrededor de la ciudad cavan un foso y levantan un muro frente a Capua, y un segundo foso y un segundo muro hacia fuera contra un ejército de socorro. Los tres ejércitos acampan entre las dos líneas. Tito Livio escribe que la infantería ligera romana entra en combate a la grupa de los jinetes y rechaza las incursiones de la caballería capuana.
+Alrededor de la ciudad cavan un foso y levantan un muro frente a Capua, y un segundo foso y un segundo muro hacia fuera contra un ejército de socorro. Los tres ejércitos acampan entre las dos líneas. Según un relato, la infantería ligera romana entra en combate a la grupa de los jinetes y rechaza las incursiones de la caballería capuana.\*
+
+### Notas
+
+\* Tito Livio.

@@ -2,4 +2,8 @@ I consoli Quinto [Fulvio Flacco](@capua-lines-fulvius) e [Appio Claudio](@capua-
 
 @image capua-bronze-coin-6ec519
 
-Attorno alla città scavano un fossato e innalzano un muro rivolti verso Capua, e un secondo fossato con un secondo muro rivolti verso l’esterno contro un esercito di soccorso. I tre eserciti si accampano tra le due linee. Livio scrive che la fanteria leggera romana va in battaglia in groppa dietro i cavalieri e respinge le sortite dei cavalieri capuani.
+Attorno alla città scavano un fossato e innalzano un muro rivolti verso Capua, e un secondo fossato con un secondo muro rivolti verso l’esterno contro un esercito di soccorso. I tre eserciti si accampano tra le due linee. Secondo un racconto, la fanteria leggera romana va in battaglia in groppa dietro i cavalieri e respinge le sortite dei cavalieri capuani.\*
+
+### Note
+
+\* Livio.

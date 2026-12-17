@@ -6,6 +6,10 @@ Kota ini diperintah oleh dua sufet yang dipilih setiap tahun, sebuah dewan tetua
 
 @image carthage-ports-525977
 
-Selama lebih dari dua abad, Kartago berperang melawan kota-kota Yunani di Sisilia, yang dipimpin Sirakusa, untuk menguasai pulau itu. Serangkaian perjanjian dengan Roma membagi perdagangan kedua kota. Polybius menempatkan perjanjian pertama pada tahun 509 SM. Perjanjian terakhir, pada tahun 279 SM, menyatukan keduanya melawan Pyrrhus dari Epirus.
+Selama lebih dari dua abad, Kartago berperang melawan kota-kota Yunani di Sisilia, yang dipimpin Sirakusa, untuk menguasai pulau itu. Serangkaian perjanjian dengan Roma membagi perdagangan kedua kota. Menurut satu sumber, perjanjian pertama dibuat pada tahun 509 SM.\* Perjanjian terakhir, pada tahun 279 SM, menyatukan keduanya melawan Pyrrhus dari Epirus.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Catatan
+
+\* Polybius.

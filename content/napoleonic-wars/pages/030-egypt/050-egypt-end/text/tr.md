@@ -11,3 +11,7 @@ Bonapart, bir esir değişimi sırasında Sidney Smith’in Fransız elçilerine
 8 Mart 1801’de Sir Ralph Abercromby komutasındaki bir İngiliz ordusu Abukir’e çıkar. 21 Mart’ta İskenderiye önlerinde Menou’yu yener, Abercromby bu savaşta ölümcül biçimde yaralanır. İngiliz ve Osmanlı birlikleri Reşit’i, ardından Kahire’yi alır, General Augustin Daniel Belliard 27 Haziran’da 13.000 askerle teslim olur. Menou 2 Eylül’de İskenderiye’yi teslim eder, ordu İngiliz gemileriyle Fransa’ya taşınır. Fransızların topladığı eski eserler, aralarında Temmuz 1799’da bulunan Reşit Taşı da, Büyük Britanya’ya geçer.
 
 @image egypt-end-alexandria-68a79a
+
+### Notlar
+
+\* Rakamlar: Bourrienne de aynı tahmini verir.

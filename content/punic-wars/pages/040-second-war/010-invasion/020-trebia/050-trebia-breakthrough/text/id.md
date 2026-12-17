@@ -2,4 +2,10 @@ Di tengah, legiun-legiun Romawi mengalahkan 8.000 [orang Galia](@trebia-breakthr
 
 @image trebia-folard-66c8d2
 
-Orang Kartago membantai sisa tentara Romawi yang sebagian terkepung di antara barisan pertempuran dan sungai. Paul Erdkamp memperkirakan 20.000 orang Romawi tewas, belum termasuk tawanan. Hannibal kehilangan beberapa ribu orang Galia di bagian tengahnya, lebih sedikit dari infanteri dan kavalerinya yang lain, dan beberapa gajah. Menurut catatan Polybius, selama musim dingin rekrutan Galia menambah pasukannya menjadi 60.000 orang.
+Orang Kartago membantai sisa tentara Romawi yang sebagian terkepung di antara barisan pertempuran dan sungai. Satu perkiraan menyebut 20.000 orang Romawi tewas, belum termasuk tawanan.\* Hannibal kehilangan beberapa ribu orang Galia di bagian tengahnya, lebih sedikit dari infanteri dan kavalerinya yang lain, dan beberapa gajah. Menurut satu sumber, selama musim dingin rekrutan Galia menambah pasukannya menjadi 60.000 orang.\*\*
+
+### Catatan
+
+\* Erdkamp.
+
+\*\* Polybius.

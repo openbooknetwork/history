@@ -6,4 +6,8 @@ Wahrscheinlich 237 v. Chr. vertreiben die einheimischen Sarden die Meuterer, d
 
 @image sardinia-tuvixeddu-67c620
 
-Von dreißig Jahren Krieg geschwächt, tritt Karthago beide Inseln ab und zahlt weitere 1 200 Talente. Polybios nennt die Wegnahme ungerecht und bezeichnet sie als Hauptursache des nächsten Krieges zwischen den beiden Städten. Rom bekämpft noch jahrelang Aufstände auf den Inseln und verwaltet sie als eine Provinz.
+Von dreißig Jahren Krieg geschwächt, tritt Karthago beide Inseln ab und zahlt weitere 1 200 Talente. Ein Bericht nennt die Wegnahme ungerecht und bezeichnet sie als Hauptursache des nächsten Krieges zwischen den beiden Städten.\* Rom bekämpft noch jahrelang Aufstände auf den Inseln und verwaltet sie als eine Provinz.
+
+### Anmerkungen
+
+\* Polybios.

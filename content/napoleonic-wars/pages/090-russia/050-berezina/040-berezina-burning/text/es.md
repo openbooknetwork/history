@@ -4,4 +4,8 @@ Hacia las 22:00 del 28 de noviembre cruza el cuerpo de Victor, y tres horas desp
 
 Los cosacos y las tropas de Wittgenstein hacen prisioneros a los que se han quedado atrás, pero sin puentes Wittgenstein no puede seguirlos. Los franceses marchan hacia el oeste por el camino de Zembin y Vilna y destruyen tras de sí tres puentes sobre el [pantano de Gaina](@berezina-burning-gaina), para que Chaplits no pueda perseguirlos.
 
-David Chandler estima las pérdidas francesas en 20 000 a 30 000 combatientes, la mayoría de los cuerpos de Oudinot y Victor, y quizá 30 000 no combatientes, y las rusas en no menos de 10 000 muertos. Napoleón, sus generales, unos 200 cañones y unos 40 000 hombres escapan.
+Según una estimación,\* los franceses pierden 20 000 a 30 000 combatientes, la mayoría de los cuerpos de Oudinot y Victor, y quizá 30 000 no combatientes, y los rusos no menos de 10 000 muertos. Napoleón, sus generales, unos 200 cañones y unos 40 000 hombres escapan.
+
+### Notas
+
+\* Chandler.

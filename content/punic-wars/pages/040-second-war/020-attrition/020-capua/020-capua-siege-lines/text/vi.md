@@ -2,4 +2,8 @@ Hai chấp chính quan Quintus [Fulvius Flaccus](@capua-lines-fulvius) và [Appi
 
 @image capua-bronze-coin-6ec519
 
-Quanh thành phố, họ đào một con hào và đắp một bức tường hướng vào Capua, rồi một con hào và bức tường thứ hai hướng ra ngoài để chống một đạo quân cứu viện. Ba đạo quân đóng trại giữa hai phòng tuyến. Livy viết rằng bộ binh nhẹ La Mã ngồi sau lưng kị binh để vào trận và đánh lui những cuộc xuất kích của kị binh Capua.
+Quanh thành phố, họ đào một con hào và đắp một bức tường hướng vào Capua, rồi một con hào và bức tường thứ hai hướng ra ngoài để chống một đạo quân cứu viện. Ba đạo quân đóng trại giữa hai phòng tuyến. Theo một nguồn, bộ binh nhẹ La Mã ngồi sau lưng kị binh để vào trận và đánh lui những cuộc xuất kích của kị binh Capua.\*
+
+### Ghi chú
+
+\* Livy.

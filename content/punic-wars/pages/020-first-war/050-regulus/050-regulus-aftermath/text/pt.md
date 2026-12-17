@@ -4,4 +4,4 @@ Na volta, a frota romana é apanhada por uma tempestade ao largo de [Camarina](@
 
 @image regulus-departure-213683
 
-Régulo morre no cativeiro em Cartago. Escritores romanos posteriores acrescentam uma história em que Cartago o envia a Roma sob palavra para negociar a paz, e Régulo cumpre a palavra e volta a Cartago para morrer.
+Régulo morre no cativeiro em Cartago. Uma história romana posterior acrescenta que Cartago o envia a Roma sob palavra para negociar a paz, e que Régulo cumpre a palavra e volta a Cartago para morrer.

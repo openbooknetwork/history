@@ -6,6 +6,10 @@ Zwei jährlich gewählte Sufeten, ein Ältestenrat und eine Volksversammlung reg
 
 @image carthage-ports-525977
 
-Mehr als zwei Jahrhunderte lang kämpft Karthago mit den griechischen Städten Siziliens unter der Führung von Syrakus um die Herrschaft über die Insel. Eine Reihe von Verträgen mit Rom teilt den Handel der beiden Städte auf. Polybios datiert den ersten auf 509 v. Chr. Der letzte, 279 v. Chr., verbündet sie gegen Pyrrhos von Epirus.
+Mehr als zwei Jahrhunderte lang kämpft Karthago mit den griechischen Städten Siziliens unter der Führung von Syrakus um die Herrschaft über die Insel. Eine Reihe von Verträgen mit Rom teilt den Handel der beiden Städte auf. Der erste stammt nach einem Bericht aus dem Jahr 509 v. Chr.\* Der letzte, 279 v. Chr., verbündet sie gegen Pyrrhos von Epirus.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Anmerkungen
+
+\* Polybios.

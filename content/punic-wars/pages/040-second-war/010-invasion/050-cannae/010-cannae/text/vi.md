@@ -7,3 +7,7 @@ Vào mùa xuân, Hannibal rời nơi trú đông ở [Geronium](@geronium-217) v
 Paullus cho hai phần ba quân đội đóng trại trên một bờ sông và xây một doanh trại nhỏ hơn có công sự ở bờ bên kia, cách khoảng 2 km. Ngày 1 tháng 8, Hannibal khiêu chiến và Paullus từ chối. Sau đó kị binh Numidia phi đến doanh trại nhỏ và tấn công những người La Mã đang lấy nước dưới sông.
 
 @image cannae-column-fbeca5
+
+### Ghi chú
+
+\* Số liệu: Polybius cho con số thương vong thứ nhất của mỗi bên, Livy cho con số thứ hai.

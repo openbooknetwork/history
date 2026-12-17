@@ -2,4 +2,4 @@ Pada masa itu jalan menyusuri tepi utara danau, di antara air dan deretan bukit 
 
 @image trasimene-vatican-map-c6bf9d
 
-Setelah gelap, Hannibal mengirim pasukannya berjalan malam di balik perbukitan, ke lereng-lereng yang membelakangi danau. Kavaleri mengambil posisi paling barat, dekat pintu masuk jalan tepi danau, infanteri Galia di tengah, dan infanteri Afrika dan Iberia paling timur, dekat perkemahan. Para sejarawan modern menempatkan sebagian besar infanteri ringan di sekitar ngarai atau bersama [orang Galia](@trasimene-ambush-gauls).
+Setelah gelap, Hannibal mengirim pasukannya berjalan malam di balik perbukitan, ke lereng-lereng yang membelakangi danau. Kavaleri mengambil posisi paling barat, dekat pintu masuk jalan tepi danau, infanteri Galia di tengah, dan infanteri Afrika dan Iberia paling timur, dekat perkemahan. Sebagian besar infanteri ringan diperkirakan menunggu di sekitar ngarai atau bersama [orang Galia](@trasimene-ambush-gauls).

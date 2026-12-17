@@ -2,4 +2,4 @@ All’epoca la strada seguiva la riva settentrionale del lago, tra l’acqua e u
 
 @image trasimene-vatican-map-c6bf9d
 
-Col buio Annibale manda il suo esercito con marce notturne dietro le colline, sui pendii rivolti dalla parte opposta al lago. La cavalleria prende posizione più a ovest di tutti, vicino all’ingresso della strada lungo la riva, la fanteria gallica al centro e la fanteria africana e iberica più a est, vicino al campo. Gli storici moderni collocano gran parte della fanteria leggera attorno alla gola o con i [Galli](@trasimene-ambush-gauls).
+Col buio Annibale manda il suo esercito con marce notturne dietro le colline, sui pendii rivolti dalla parte opposta al lago. La cavalleria prende posizione più a ovest di tutti, vicino all’ingresso della strada lungo la riva, la fanteria gallica al centro e la fanteria africana e iberica più a est, vicino al campo. Si ritiene che gran parte della fanteria leggera attenda attorno alla gola o con i [Galli](@trasimene-ambush-gauls).

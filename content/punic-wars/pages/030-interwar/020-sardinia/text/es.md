@@ -6,4 +6,8 @@ Probablemente en el 237 a. C. los sardos nativos expulsan a los amotinados, qu
 
 @image sardinia-tuvixeddu-67c620
 
-Debilitada por treinta años de guerra, Cartago renuncia a las dos islas y paga otros 1200 talentos. Polibio califica la anexión de injusta y la señala como la causa principal de la siguiente guerra entre las dos ciudades. Roma combate revueltas en las islas durante años y las gobierna como una sola provincia.
+Debilitada por treinta años de guerra, Cartago renuncia a las dos islas y paga otros 1200 talentos. Un relato califica la anexión de injusta y la señala como la causa principal de la siguiente guerra entre las dos ciudades.\* Roma combate revueltas en las islas durante años y las gobierna como una sola provincia.
+
+### Notas
+
+\* Polibio.

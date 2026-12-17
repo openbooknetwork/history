@@ -4,6 +4,10 @@ Incoraggiati dalla vittoria di Panormo, nel 250 a.C. i Romani assediano con ent
 
 All’inizio dell’assedio 50 quinqueremi cartaginesi si radunano presso le isole Egadi, aspettano un forte vento di ponente ed entrano nel porto prima che i Romani possano reagire. Sbarcano 4.000 o 10.000 uomini, secondo le diverse fonti, e ripartono di notte con la cavalleria. Navi leggere e veloci, con piloti che conoscono le secche, tengono rifornita la guarnigione. La più nota è comandata da Annibale Rodio, che forza il blocco più e più volte finché i Romani non catturano la sua nave.
 
-Nel 249 a.C. il console Publio Claudio Pulcro, che ha aggiunto ai suoi equipaggi 10.000 nuovi rematori, decide di attaccare la flotta cartaginese a Drepano, 25 km a nord, e salpa in una notte senza luna. Scrittori posteriori raccontano che durante il viaggio i polli sacri rifiutano di mangiare e che Pulcro li getta in mare dicendo che, se non vogliono mangiare, bevano. La storia è raccontata solo da autori successivi a Polibio.
+Nel 249 a.C. il console Publio Claudio Pulcro, che ha aggiunto ai suoi equipaggi 10.000 nuovi rematori, decide di attaccare la flotta cartaginese a Drepano, 25 km a nord, e salpa in una notte senza luna. Secondo un racconto posteriore, durante il viaggio i polli sacri rifiutano di mangiare e Pulcro li getta in mare dicendo che, se non vogliono mangiare, bevano.\*
 
 @image lilybaeum-chickens-442f25
+
+### Note
+
+\* La storia non è in Polibio; la raccontano solo autori successivi a lui.

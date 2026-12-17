@@ -1,4 +1,4 @@
-En el 237 a. C. Amílcar Barca lleva el ejército de la Guerra de los Mercenarios a Iberia y probablemente desembarca en [Gades](@gades-237). En esa época Cartago solo conserva unas pocas ciudades de la costa sur. Antes de partir, según el relato de Polibio, Amílcar hace jurar a su hijo Aníbal, de nueve años, que nunca será amigo de Roma.
+En el 237 a. C. Amílcar Barca lleva el ejército de la Guerra de los Mercenarios a Iberia y probablemente desembarca en [Gades](@gades-237). En esa época Cartago solo conserva unas pocas ciudades de la costa sur. Antes de partir, según un relato, Amílcar hace jurar a su hijo Aníbal, de nueve años, que nunca será amigo de Roma.\*
 
 @image iberia-hannibal-oath-5a67e0
 
@@ -9,3 +9,7 @@ En ocho años de guerra y diplomacia, Amílcar gana el sur y el este de la pení
 En el 221 a. C. Asdrúbal muere a manos de un esclavo que venga a su amo celta. El ejército elige como comandante a Aníbal, que tiene entonces 26 años, y Cartago lo confirma. En el 221 y el 220 a. C. Aníbal hace campaña en la Meseta contra los olcades y los vacceos, y al regreso derrota junto al [Tajo](@iberia-tagus) a una coalición encabezada por los carpetanos. En algún momento posterior al 226 a. C., Roma toma bajo su protección la ciudad de Sagunto, al sur del Ebro.
 
 @image iberia-lady-of-elche-dfeec6
+
+### Notas
+
+\* Polibio.

@@ -9,3 +9,7 @@ Dopo Fleurus le forze di Jourdan diventano l’Armata della Sambre e Mosa. Piche
 A Parigi la vittoria indebolisce le ragioni del Terrore. Il 27 luglio Robespierre viene arrestato, e il giorno dopo è giustiziato insieme a Louis Antoine de Saint-Just, che a Fleurus era con l’esercito di Jourdan come rappresentante della Convenzione. In inverno i francesi invadono la Repubblica delle Sette Province Unite, e il 18 gennaio 1795 la Rivoluzione batava ad [Amsterdam](@fleurus-amsterdam) la sostituisce con la Repubblica Batava, alleata della Francia.
 
 @image fleurus-thermidor-710aa0
+
+### Note
+
+\* Cifre: Smith.

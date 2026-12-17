@@ -4,4 +4,4 @@ Trên đường về, hạm đội La Mã gặp bão ngoài khơi [Camarina](@re
 
 @image regulus-departure-213683
 
-Regulus chết trong cảnh tù đày ở Carthage. Các tác giả La Mã về sau thêm vào một câu chuyện, kể rằng Carthage cho ông về La Mã theo lời hứa danh dự để thu xếp hoà bình, và Regulus giữ lời, quay về Carthage để chịu chết.
+Regulus chết trong cảnh tù đày ở Carthage. Một câu chuyện La Mã về sau kể thêm rằng Carthage cho ông về La Mã theo lời hứa danh dự để thu xếp hoà bình, và Regulus giữ lời, quay về Carthage để chịu chết.

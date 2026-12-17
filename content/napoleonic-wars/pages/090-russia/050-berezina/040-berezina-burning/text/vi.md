@@ -4,4 +4,8 @@ Vào khoảng 22 giờ ngày 28 tháng 11, quân đoàn của Victor vượt s�
 
 Quân Cossack và quân của Wittgenstein bắt làm tù binh những người bị bỏ lại, nhưng không có cầu, Wittgenstein không thể đuổi theo. Quân Pháp hành quân về phía tây theo con đường đi Zembin và Vilna và phá huỷ ba cây cầu qua [đầm lầy Gaina](@berezina-burning-gaina) phía sau, để Chaplits không thể truy kích.
 
-David Chandler ước tính thiệt hại của quân Pháp là 20.000 đến 30.000 chiến binh, phần lớn thuộc các quân đoàn của Oudinot và Victor, và có lẽ 30.000 người không chiến đấu, còn thiệt hại của quân Nga là không dưới 10.000 người chết. Napoleon, các tướng của ông, khoảng 200 khẩu pháo và chừng 40.000 người thoát được.
+Theo một ước tính, thiệt hại của quân Pháp là 20.000 đến 30.000 chiến binh, phần lớn thuộc các quân đoàn của Oudinot và Victor, và có lẽ 30.000 người không chiến đấu, còn thiệt hại của quân Nga là không dưới 10.000 người chết.\* Napoleon, các tướng của ông, khoảng 200 khẩu pháo và chừng 40.000 người thoát được.
+
+### Ghi chú
+
+\* Chandler.

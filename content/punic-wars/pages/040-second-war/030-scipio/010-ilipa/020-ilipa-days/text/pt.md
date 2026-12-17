@@ -2,4 +2,8 @@ Durante vários dias, os dois exércitos se formam na planície entre os acampam
 
 @image ilipa-aerial-395b83
 
-Políbio escreve que Asdrúbal leva o exército para fora no fim da manhã e que Cipião sempre sai depois dele. Nenhum dos lados ataca, e à noite os dois voltam aos acampamentos. Cipião deixa os cartagineses se acostumarem a esse padrão.
+Segundo um relato, Asdrúbal leva o exército para fora no fim da manhã, e Cipião sempre sai depois dele.\* Nenhum dos lados ataca, e à noite os dois voltam aos acampamentos. Cipião deixa os cartagineses se acostumarem a esse padrão.
+
+### Notas
+
+\* Políbio.

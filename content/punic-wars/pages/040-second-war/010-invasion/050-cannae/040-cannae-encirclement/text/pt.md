@@ -2,4 +2,8 @@ A [infantaria romana](@cannae-enc-romans) avança cada vez mais para dentro da c
 
 @image cannae-paullus-c0e545
 
-O exército romano está cercado por todos os lados. Políbio escreve que as fileiras externas são abatidas uma após a outra e os sobreviventes comprimidos, até serem mortos onde estão. Paulo, o ex-cônsul Servílio Gêmino e Marco Minúcio Rufo, ex-mestre da cavalaria de Fábio, morrem no combate.
+O exército romano está cercado por todos os lados. Segundo um relato, as fileiras externas são abatidas uma após a outra e os sobreviventes comprimidos, até serem mortos onde estão.\* Paulo, o ex-cônsul Servílio Gêmino e Marco Minúcio Rufo, ex-mestre da cavalaria de Fábio, morrem no combate.
+
+### Notas
+
+\* Políbio.

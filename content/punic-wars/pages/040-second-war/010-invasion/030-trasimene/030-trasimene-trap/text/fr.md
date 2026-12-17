@@ -1,4 +1,4 @@
-Les Romains partent de très bonne heure et marchent vers l’est le long du rivage, probablement en trois colonnes parallèles prêtes à former une ligne de bataille. Les récits anciens décrivent un épais brouillard matinal sur le lac, que certains historiens modernes jugent exagéré. Flaminius n’envoie pas de cavalerie en reconnaissance.
+Les Romains partent de très bonne heure et marchent vers l’est le long du rivage, probablement en trois colonnes parallèles prêtes à former une ligne de bataille. Les récits anciens décrivent un épais brouillard matinal sur le lac, que certains jugent aujourd’hui exagéré. Flaminius n’envoie pas de cavalerie en reconnaissance.
 
 @image trasimene-tuoro-82f4d1
 

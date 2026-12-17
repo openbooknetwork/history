@@ -4,4 +4,8 @@ Verso le 22 del 28 novembre il corpo di Victor attraversa, e tre ore dopo sui po
 
 Cosacchi e truppe di Wittgenstein fanno prigionieri quelli rimasti indietro, ma senza ponti Wittgenstein non può inseguire. I francesi marciano verso ovest sulla strada per Zembin e Vilna e distruggono alle proprie spalle tre ponti sulla [palude della Gaina](@berezina-burning-gaina), così che Čaplic non possa inseguirli.
 
-David Chandler stima le perdite francesi in 20.000–30.000 combattenti, per lo più dei corpi di Oudinot e di Victor, e forse 30.000 non combattenti, e le perdite russe in non meno di 10.000 morti. Napoleone, i suoi generali, circa 200 cannoni e circa 40.000 uomini si salvano.
+Secondo una stima,\* i francesi perdono 20.000–30.000 combattenti, per lo più dei corpi di Oudinot e di Victor, e forse 30.000 non combattenti, e i russi non meno di 10.000 morti. Napoleone, i suoi generali, circa 200 cannoni e circa 40.000 uomini si salvano.
+
+### Note
+
+\* Chandler.

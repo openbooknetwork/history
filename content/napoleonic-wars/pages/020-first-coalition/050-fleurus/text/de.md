@@ -9,3 +9,7 @@ Nach Fleurus wird aus Jourdans Truppen die Sambre-Maas-Armee. Pichegru, der an d
 In Paris schwächt der Sieg die Gründe für die Schreckensherrschaft. Am 27. Juli wird Robespierre verhaftet und am nächsten Tag zusammen mit Louis Antoine de Saint-Just hingerichtet, der als Vertreter des Konvents bei Jourdans Heer in Fleurus gewesen war. Im Winter überrennen die Franzosen die Republik der Vereinigten Niederlande, und am 18. Januar 1795 ersetzt die Batavische Revolution in [Amsterdam](@fleurus-amsterdam) sie durch die mit Frankreich verbündete Batavische Republik.
 
 @image fleurus-thermidor-710aa0
+
+### Anmerkungen
+
+\* Zahlen: Smith.

@@ -2,4 +2,8 @@ Selama beberapa hari, kedua tentara membentuk barisan di dataran di antara kedua
 
 @image ilipa-aerial-395b83
 
-Polybius menulis bahwa Hasdrubal membawa keluar tentaranya menjelang siang, dan bahwa Scipio selalu keluar sesudahnya. Tidak ada pihak yang menyerang, dan pada sore hari keduanya kembali ke perkemahan. Scipio membiarkan orang Kartago terbiasa dengan pola itu.
+Menurut satu sumber, Hasdrubal membawa keluar tentaranya menjelang siang, dan Scipio selalu keluar sesudahnya.\* Tidak ada pihak yang menyerang, dan pada sore hari keduanya kembali ke perkemahan. Scipio membiarkan orang Kartago terbiasa dengan pola itu.
+
+### Catatan
+
+\* Polybius.

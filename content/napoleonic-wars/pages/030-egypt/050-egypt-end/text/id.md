@@ -11,3 +11,7 @@ Pada 24 Januari 1800 Kléber menandatangani Konvensi [El Arish](@egypt-end-el-ar
 Pada 8 Maret 1801 pasukan Britania di bawah Sir Ralph Abercromby mendarat di Abukir. Pasukan itu mengalahkan Menou di luar Aleksandria pada 21 Maret, dan di sana Abercromby terluka parah hingga tewas. Pasukan Britania dan Utsmaniyah merebut Rosetta lalu Kairo, tempat Jenderal Augustin Belliard menyerah dengan 13.000 orang pada 27 Juni. Menou menyerahkan Aleksandria pada 2 September. Pasukan Prancis diangkut ke Prancis dengan kapal-kapal Britania, dan benda-benda purbakala yang dikumpulkan Prancis, di antaranya Batu Rosetta yang ditemukan pada Juli 1799, jatuh ke tangan Britania.
 
 @image egypt-end-alexandria-68a79a
+
+### Catatan
+
+\* Angka: Bourrienne memberikan perkiraan yang sama.

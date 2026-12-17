@@ -1,4 +1,4 @@
-Người La Mã xuất phát rất sớm và hành quân về phía đông dọc bờ hồ, có lẽ thành ba cánh song song sẵn sàng dàn thành chiến tuyến. Các ghi chép cổ mô tả một màn sương sớm dày đặc trên mặt hồ, điều mà một số sử gia hiện đại cho là bị phóng đại. Flaminius không cử kị binh đi trước trinh sát.
+Người La Mã xuất phát rất sớm và hành quân về phía đông dọc bờ hồ, có lẽ thành ba cánh song song sẵn sàng dàn thành chiến tuyến. Các ghi chép cổ mô tả một màn sương sớm dày đặc trên mặt hồ, điều mà ngày nay một số người cho là bị phóng đại. Flaminius không cử kị binh đi trước trinh sát.
 
 @image trasimene-tuoro-82f4d1
 

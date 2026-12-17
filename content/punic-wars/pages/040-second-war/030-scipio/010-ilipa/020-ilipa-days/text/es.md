@@ -2,4 +2,8 @@ Durante varios días los dos ejércitos forman en la llanura entre los campament
 
 @image ilipa-aerial-395b83
 
-Polibio escribe que Asdrúbal saca a su ejército a media mañana y que Escipión siempre sale después que él. Ninguno de los dos ataca, y por la tarde ambos vuelven al campamento. Escipión deja que los cartagineses se acostumbren a esta rutina.
+Según un relato, Asdrúbal saca a su ejército bien entrada la mañana y Escipión siempre sale después que él.\* Ninguno de los dos ataca, y por la tarde ambos vuelven al campamento. Escipión deja que los cartagineses se acostumbren a esta rutina.
+
+### Notas
+
+\* Polibio.

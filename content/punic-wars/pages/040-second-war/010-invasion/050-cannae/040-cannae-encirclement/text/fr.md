@@ -2,4 +2,8 @@ L’[infanterie romaine](@cannae-enc-romans) s’enfonce plus profondément dans
 
 @image cannae-paullus-c0e545
 
-L’armée romaine est enfermée de tous côtés. Polybe écrit que les rangs extérieurs sont abattus les uns après les autres et les survivants refoulés les uns contre les autres, jusqu’à être tués sur place. Paul Émile, l’ancien consul Servilius Geminus et Marcus Minucius Rufus, l’ancien maître de la cavalerie de Fabius, meurent dans le combat.
+L’armée romaine est enfermée de tous côtés. Selon un récit, les rangs extérieurs sont abattus les uns après les autres et les survivants refoulés les uns contre les autres, jusqu’à être tués sur place.\* Paul Émile, l’ancien consul Servilius Geminus et Marcus Minucius Rufus, l’ancien maître de la cavalerie de Fabius, meurent dans le combat.
+
+### Notes
+
+\* Polybe.

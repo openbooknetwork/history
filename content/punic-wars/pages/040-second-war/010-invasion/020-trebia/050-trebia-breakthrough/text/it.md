@@ -2,4 +2,10 @@ Al centro le legioni romane mettono in rotta gli 8.000 [Galli](@trebia-breakthro
 
 @image trebia-folard-66c8d2
 
-I Cartaginesi massacrano il resto dell’esercito romano, in parte circondato, tra la linea di battaglia e il fiume. Paul Erdkamp stima 20.000 Romani uccisi, senza contare i prigionieri. Annibale perde diverse migliaia dei Galli del centro, meno fanti e cavalieri degli altri reparti e diversi elefanti. Durante l’inverno, secondo Polibio, le reclute galliche portano il suo esercito a 60.000 uomini.
+I Cartaginesi massacrano il resto dell’esercito romano, in parte circondato, tra la linea di battaglia e il fiume. Una stima indica 20.000 Romani uccisi, senza contare i prigionieri.\* Annibale perde diverse migliaia dei Galli del centro, meno fanti e cavalieri degli altri reparti e diversi elefanti. Durante l’inverno, secondo un racconto, le reclute galliche portano il suo esercito a 60.000 uomini.\*\*
+
+### Note
+
+\* Erdkamp.
+
+\*\* Polibio.

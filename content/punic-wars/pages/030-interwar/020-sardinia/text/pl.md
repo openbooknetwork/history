@@ -6,4 +6,8 @@ Prawdopodobnie w 237 p.n.e. rdzenni Sardyńczycy wypędzają buntowników, któ
 
 @image sardinia-tuvixeddu-67c620
 
-Osłabiona trzydziestoma latami wojen Kartagina oddaje obie wyspy i płaci kolejne 1200 talentów. Polibiusz nazywa to zajęcie niesprawiedliwym i uznaje je za główną przyczynę następnej wojny między obu miastami. Rzym jeszcze przez lata tłumi bunty na wyspach i rządzi nimi jako jedną prowincją.
+Osłabiona trzydziestoma latami wojen Kartagina oddaje obie wyspy i płaci kolejne 1200 talentów. Jedna z relacji nazywa to zajęcie niesprawiedliwym i uznaje je za główną przyczynę następnej wojny między obu miastami.\* Rzym jeszcze przez lata tłumi bunty na wyspach i rządzi nimi jako jedną prowincją.
+
+### Przypisy
+
+\* Polibiusz.

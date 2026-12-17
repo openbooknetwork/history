@@ -11,3 +11,7 @@ Em 24 de janeiro de 1800, Kléber assina a Convenção de [Alarixe](@egypt-end-e
 Em 8 de março de 1801, um exército britânico sob Sir Ralph Abercromby desembarca em Abukir. Derrota Menou diante de Alexandria em 21 de março, onde Abercromby é ferido de morte. Tropas britânicas e otomanas tomam Roseta e depois o Cairo, onde o general Augustin Belliard se rende com 13.000 homens em 27 de junho. Menou entrega Alexandria em 2 de setembro, o exército é levado para a França em navios britânicos, e as antiguidades que os franceses reuniram, entre elas a Pedra de Roseta, encontrada em julho de 1799, vão para a Grã-Bretanha.
 
 @image egypt-end-alexandria-68a79a
+
+### Notas
+
+\* Números: Bourrienne dá a mesma estimativa.

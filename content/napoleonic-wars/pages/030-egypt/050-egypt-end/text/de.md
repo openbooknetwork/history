@@ -11,3 +11,7 @@ Am 24. Januar 1800 unterzeichnet Kléber in Smiths Gegenwart mit dem Großwesir 
 Am 8. März 1801 landet ein britisches Heer unter Sir Ralph Abercromby bei Abukir. Es schlägt Menou am 21. März vor Alexandria, wo Abercromby tödlich verwundet wird. Britische und osmanische Truppen nehmen Rosette und dann Kairo, wo General Augustin-Daniel Belliard am 27. Juni mit 13 000 Mann kapituliert. Menou übergibt Alexandria am 2. September, das Heer wird auf britischen Schiffen nach Frankreich gebracht, und die Altertümer, die die Franzosen gesammelt haben, darunter der im Juli 1799 gefundene Stein von Rosette, gehen nach Großbritannien.
 
 @image egypt-end-alexandria-68a79a
+
+### Anmerkungen
+
+\* Zahlen: Bourrienne gibt dieselbe Schätzung an.

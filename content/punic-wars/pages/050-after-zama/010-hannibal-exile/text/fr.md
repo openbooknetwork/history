@@ -6,4 +6,8 @@ En 195 av. J.-C., une ambassade romaine l’accuse d’intelligences avec Anti
 
 @image hannibal-tomb-gebze-892341
 
-Hannibal s’enfuit en Crète, puis auprès du roi Prusias Ier de Bithynie, qu’il sert dans une guerre contre Eumène II de Pergame. Quand Rome exige qu’il lui soit livré, il s’empoisonne à [Libyssa](@libyssa-183), sur la mer de Marmara, près de l’actuelle Gebze, selon Tite-Live et Cornélius Népos. L’année de sa mort est donnée comme 183, 182 ou 181 av. J.-C.
+Hannibal s’enfuit en Crète, puis auprès du roi Prusias Ier de Bithynie, qu’il sert dans une guerre contre Eumène II de Pergame. Quand Rome exige qu’il lui soit livré, il s’empoisonne à [Libyssa](@libyssa-183), sur la mer de Marmara, près de l’actuelle Gebze, selon deux récits anciens.\* L’année de sa mort est donnée comme 183, 182 ou 181 av. J.-C.
+
+### Notes
+
+\* Tite-Live et Cornélius Népos.

@@ -1,4 +1,4 @@
-Annibale lascia [Nuova Cartagine](@new-carthage-219) con il suo esercito a maggio o giugno del 218 a.C. Attraversa l’Ebro in tre colonne, sottomette in due mesi di duri combattimenti le tribù tra il fiume e i Pirenei e lascia Annone con 11.000 uomini a tenerle. Suo fratello Asdrubale resta al comando in Iberia. Secondo Polibio, quando alla fine di settembre raggiunge il Rodano, Annibale ha 38.000 fanti, 8.000 cavalieri e 37 elefanti.
+Annibale lascia [Nuova Cartagine](@new-carthage-219) con il suo esercito a maggio o giugno del 218 a.C. Attraversa l’Ebro in tre colonne, sottomette in due mesi di duri combattimenti le tribù tra il fiume e i Pirenei e lascia Annone con 11.000 uomini a tenerle. Suo fratello Asdrubale resta al comando in Iberia. Secondo un racconto, quando alla fine di settembre raggiunge il Rodano, Annibale ha 38.000 fanti, 8.000 cavalieri e 37 elefanti.\*
 
 @image alps-hannibal-bust-fdb697
 
@@ -6,6 +6,10 @@ Il console Publio Cornelio Scipione, ritardato da una rivolta gallica nella vall
 
 @image alps-turner-5d52a2
 
-Annibale risale il Rodano e attraversa le Alpi a stagione avanzata, tra la neve e gli attacchi delle tribù di montagna, in quindici giorni secondo il racconto di Polibio. Quale valico abbia preso è ancora discusso. Raggiunge la valle del Po con 20.000 fanti e 6.000 cavalieri e prende la città principale dei [Taurini](@taurini-218) dopo un assedio di tre giorni.
+Annibale risale il Rodano e attraversa le Alpi a stagione avanzata, tra la neve e gli attacchi delle tribù di montagna, in quindici giorni secondo un racconto.\* Quale valico abbia preso è ancora discusso. Raggiunge la valle del Po con 20.000 fanti e 6.000 cavalieri e prende la città principale dei [Taurini](@taurini-218) dopo un assedio di tre giorni.
 
 @image alps-goya-1158c0
+
+### Note
+
+\* Polibio.

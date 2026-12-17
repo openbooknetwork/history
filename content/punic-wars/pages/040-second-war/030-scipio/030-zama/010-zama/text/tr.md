@@ -4,4 +4,8 @@ Roma Senatosu bir barış taslağını onaylamıştır, ama Hannibal dönünce K
 
 @image scipio-hannibal-meeting-83d784
 
-Polybios ve Livius savaştan önce iki komutanın yalnızca çevirmenlerin bulunduğu bir görüşme yaptığını anlatır. Hannibal, Kartaca’nın Sicilya, Sardinya ve İberya üzerindeki bütün haklarından vazgeçmesi karşılığında barış önerir, Scipio reddeder.
+İki antik anlatı, savaştan önce iki komutanın yalnızca çevirmenlerin bulunduğu bir görüşme yaptığını aktarır.\* Hannibal, Kartaca’nın Sicilya, Sardinya ve İberya üzerindeki bütün haklarından vazgeçmesi karşılığında barış önerir, Scipio reddeder.
+
+### Notlar
+
+\* Polybios ve Livius.

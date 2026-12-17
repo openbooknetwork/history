@@ -2,4 +2,10 @@ Im Zentrum schlagen die römischen Legionen die 8 000 [Gallier](@trebia-breakth
 
 @image trebia-folard-66c8d2
 
-Die Karthager machen den teilweise eingeschlossenen Rest des römischen Heeres zwischen der Schlachtlinie und dem Fluss nieder. Paul Erdkamp schätzt 20 000 getötete Römer, die Gefangenen nicht mitgezählt. Hannibal verliert mehrere Tausend der Gallier in seinem Zentrum, weniger von seinem übrigen Fußvolk und seiner Reiterei sowie mehrere Elefanten. Über den Winter bringen gallische Rekruten sein Heer nach dem Bericht des Polybios auf 60 000 Mann.
+Die Karthager machen den teilweise eingeschlossenen Rest des römischen Heeres zwischen der Schlachtlinie und dem Fluss nieder. Eine Schätzung nennt 20 000 getötete Römer, die Gefangenen nicht mitgezählt.\* Hannibal verliert mehrere Tausend der Gallier in seinem Zentrum, weniger von seinem übrigen Fußvolk und seiner Reiterei sowie mehrere Elefanten. Über den Winter bringen gallische Rekruten sein Heer nach einem Bericht auf 60 000 Mann.\*\*
+
+### Anmerkungen
+
+\* Erdkamp.
+
+\*\* Polybios.

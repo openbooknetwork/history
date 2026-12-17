@@ -4,4 +4,8 @@
 
 Kozacy i wojska Wittgensteina biorą do niewoli pozostawionych, ale bez mostów Wittgenstein nie może ścigać. Francuzi maszerują na zachód drogą do Zembina i Wilna i niszczą za sobą trzy mosty na [bagnach Hajny](@berezina-burning-gaina), tak by Czaplic nie mógł ich ścigać.
 
-David Chandler szacuje straty francuskie na 20 000–30 000 walczących, w większości z korpusów Oudinota i Victora, i może 30 000 niewalczących, a straty rosyjskie na nie mniej niż 10 000 zabitych. Napoleon, jego generałowie, około 200 dział i około 40 000 ludzi uchodzą.
+Jeden z szacunków\* określa straty francuskie na 20 000–30 000 walczących, w większości z korpusów Oudinota i Victora, i może 30 000 niewalczących, a straty rosyjskie na nie mniej niż 10 000 zabitych. Napoleon, jego generałowie, około 200 dział i około 40 000 ludzi uchodzą.
+
+### Przypisy
+
+\* Chandler.

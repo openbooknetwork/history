@@ -6,4 +6,8 @@ Probabilmente nel 237 a.C. i Sardi indigeni cacciano gli ammutinati, che fuggon
 
 @image sardinia-tuvixeddu-67c620
 
-Indebolita da trent’anni di guerra, Cartagine cede entrambe le isole e paga altri 1.200 talenti. Polibio definisce ingiusta questa conquista e la indica come la causa principale della guerra successiva tra le due città. Per anni Roma combatte rivolte sulle isole e le governa come un’unica provincia.
+Indebolita da trent’anni di guerra, Cartagine cede entrambe le isole e paga altri 1.200 talenti. Un racconto definisce ingiusta questa conquista e la indica come la causa principale della guerra successiva tra le due città.\* Per anni Roma combatte rivolte sulle isole e le governa come un’unica provincia.
+
+### Note
+
+\* Polibio.

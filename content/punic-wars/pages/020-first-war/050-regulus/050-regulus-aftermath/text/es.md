@@ -4,4 +4,4 @@ En el viaje de regreso, una tormenta sorprende a la flota romana frente a [Camar
 
 @image regulus-departure-213683
 
-Régulo muere cautivo en Cartago. Escritores romanos posteriores añaden un relato en el que Cartago lo envía a Roma bajo palabra para negociar la paz, y Régulo cumple su palabra y vuelve a Cartago para morir.
+Régulo muere cautivo en Cartago. Un relato romano posterior añade que Cartago lo envía a Roma bajo palabra para negociar la paz, y que Régulo cumple su palabra y vuelve a Cartago para morir.

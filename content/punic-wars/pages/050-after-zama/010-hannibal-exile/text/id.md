@@ -6,4 +6,8 @@ Pada tahun 195 SM, sebuah perutusan Romawi menuduhnya berhubungan dengan Antiok
 
 @image hannibal-tomb-gebze-892341
 
-Hannibal melarikan diri ke Kreta dan dari sana kepada Raja Prusias I dari Bithynia, yang dilayaninya dalam perang melawan Eumenes II dari Pergamon. Ketika Roma menuntut agar ia diserahkan, ia meminum racun di [Libyssa](@libyssa-183) di tepi Laut Marmara, dekat Gebze sekarang, menurut Livius dan Nepos. Tahun kematiannya disebut 183, 182, atau 181 SM.
+Hannibal melarikan diri ke Kreta dan dari sana kepada Raja Prusias I dari Bithynia, yang dilayaninya dalam perang melawan Eumenes II dari Pergamon. Ketika Roma menuntut agar ia diserahkan, ia meminum racun di [Libyssa](@libyssa-183) di tepi Laut Marmara, dekat Gebze sekarang, menurut dua sumber kuno.\* Tahun kematiannya disebut 183, 182, atau 181 SM.
+
+### Catatan
+
+\* Livius dan Nepos.

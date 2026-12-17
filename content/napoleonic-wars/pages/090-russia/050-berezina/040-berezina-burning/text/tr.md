@@ -4,4 +4,8 @@
 
 Kazaklar ve Wittgenstein’ın birlikleri geride kalanları esir alır, ama köprüler olmadan Wittgenstein izleyemez. Fransızlar Zembin ve Vilna yolundan batıya yürür ve Çaplits’in takip edememesi için arkalarındaki [Gaina bataklığı](@berezina-burning-gaina) üzerinde üç köprüyü yıkar.
 
-David Chandler Fransız kayıplarını çoğu Oudinot’nun ve Victor’un kolordularından olmak üzere 20.000 ile 30.000 asker ve belki 30.000 sivil, Rus kayıplarını da en az 10.000 ölü olarak hesaplar. Napolyon, generalleri, yaklaşık 200 top ve 40.000 kadar asker kurtulur.
+Bir tahmine göre\* Fransız kayıpları, çoğu Oudinot’nun ve Victor’un kolordularından olmak üzere 20.000 ile 30.000 asker ve belki 30.000 sivil, Rus kayıpları da en az 10.000 ölüdür. Napolyon, generalleri, yaklaşık 200 top ve 40.000 kadar asker kurtulur.
+
+### Notlar
+
+\* Chandler.

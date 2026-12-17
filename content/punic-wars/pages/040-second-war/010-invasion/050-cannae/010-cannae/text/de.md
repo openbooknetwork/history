@@ -7,3 +7,7 @@ Im Frühjahr verlässt Hannibal sein Winterquartier in [Geronium](@geronium-217)
 Paullus lässt zwei Drittel des Heeres an einem Ufer des Flusses lagern und befestigt am anderen Ufer ein kleineres Lager, etwa 2 km entfernt. Am 1. August bietet Hannibal die Schlacht an, und Paullus lehnt ab. Numidische Reiter reiten daraufhin zum kleineren Lager und greifen die Römer an, die am Fluss Wasser holen.
 
 @image cannae-column-fbeca5
+
+### Anmerkungen
+
+\* Zahlen: Polybios für die erste Angabe der Verluste jeder Seite, Livius für die zweite.

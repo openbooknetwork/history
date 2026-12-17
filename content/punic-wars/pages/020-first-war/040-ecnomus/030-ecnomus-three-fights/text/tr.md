@@ -1,4 +1,4 @@
-Roma kaması Kartaca merkezine yüklenirken [Hamilkar’ın](@ecnomus-fights-hamilcar) gemileri büyük olasılıkla tornistan ederek geri çekilir ve konsüller onları izler. Yedeğe aldığı gemiler yüzünden yavaşlayan üçüncü Roma filosu geride kalır ve öndeki filolarla arkadakiler arasında bir boşluk açılır. Antik ve modern tarihçiler bunu Hamilkar’ın planı olarak görür: sıkı Roma düzenini dağıtmak ve gemilere corvusların erişemeyeceği yanlardan saldırmak.
+Roma kaması Kartaca merkezine yüklenirken [Hamilkar’ın](@ecnomus-fights-hamilcar) gemileri büyük olasılıkla tornistan ederek geri çekilir ve konsüller onları izler. Yedeğe aldığı gemiler yüzünden yavaşlayan üçüncü Roma filosu geride kalır ve öndeki filolarla arkadakiler arasında bir boşluk açılır. Antik anlatı da modern anlatılar da bunu Hamilkar’ın planı olarak görür: sıkı Roma düzenini dağıtmak ve gemilere corvusların erişemeyeceği yanlardan saldırmak.
 
 @image ecnomus-punic-keel-4fe6c7
 

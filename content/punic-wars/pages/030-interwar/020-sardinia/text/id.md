@@ -6,4 +6,8 @@ Kemungkinan pada tahun 237 SM, penduduk asli Sardinia mengusir para pemberontak
 
 @image sardinia-tuvixeddu-67c620
 
-Karena lemah setelah tiga puluh tahun perang, Kartago menyerahkan kedua pulau itu dan membayar 1.200 talenta lagi. Polybius menyebut perampasan itu tidak adil dan menganggapnya penyebab utama perang berikutnya antara kedua kota. Selama bertahun-tahun sesudahnya, Roma memerangi pemberontakan di pulau-pulau itu dan memerintah keduanya sebagai satu provinsi.
+Karena lemah setelah tiga puluh tahun perang, Kartago menyerahkan kedua pulau itu dan membayar 1.200 talenta lagi. Satu sumber menyebut perampasan itu tidak adil dan menganggapnya penyebab utama perang berikutnya antara kedua kota.\* Selama bertahun-tahun sesudahnya, Roma memerangi pemberontakan di pulau-pulau itu dan memerintah keduanya sebagai satu provinsi.
+
+### Catatan
+
+\* Polybius.

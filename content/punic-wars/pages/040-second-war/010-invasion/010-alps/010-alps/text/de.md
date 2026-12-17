@@ -1,4 +1,4 @@
-Hannibal verlässt [Neukarthago](@new-carthage-219) mit seinem Heer im Mai oder Juni 218 v. Chr. Er überquert den Ebro in drei Kolonnen, unterwirft in zwei Monaten harter Kämpfe die Stämme zwischen dem Fluss und den Pyrenäen und lässt Hanno mit 11 000 Mann zurück, um sie im Zaum zu halten. Sein Bruder Hasdrubal behält den Befehl in Iberien. Polybios gibt Hannibal 38 000 Mann Fußvolk, 8 000 Reiter und 37 Elefanten, als er Ende September die Rhone erreicht.
+Hannibal verlässt [Neukarthago](@new-carthage-219) mit seinem Heer im Mai oder Juni 218 v. Chr. Er überquert den Ebro in drei Kolonnen, unterwirft in zwei Monaten harter Kämpfe die Stämme zwischen dem Fluss und den Pyrenäen und lässt Hanno mit 11 000 Mann zurück, um sie im Zaum zu halten. Sein Bruder Hasdrubal behält den Befehl in Iberien. Nach einem Bericht hat Hannibal 38 000 Mann Fußvolk, 8 000 Reiter und 37 Elefanten, als er Ende September die Rhone erreicht.\*
 
 @image alps-hannibal-bust-fdb697
 
@@ -6,6 +6,10 @@ Der Konsul Publius Cornelius Scipio, durch einen gallischen Aufstand im Potal au
 
 @image alps-turner-5d52a2
 
-Hannibal zieht die Rhone hinauf und überquert spät im Jahr die Alpen, durch Schnee und Angriffe der Bergstämme, nach dem Bericht des Polybios in fünfzehn Tagen. Welchen Pass er nimmt, ist bis heute umstritten. Er erreicht das Potal mit 20 000 Mann Fußvolk und 6 000 Reitern und nimmt nach dreitägiger Belagerung den Hauptort der [Tauriner](@taurini-218) ein.
+Hannibal zieht die Rhone hinauf und überquert spät im Jahr die Alpen, durch Schnee und Angriffe der Bergstämme, einem Bericht zufolge in fünfzehn Tagen.\* Welchen Pass er nimmt, ist bis heute umstritten. Er erreicht das Potal mit 20 000 Mann Fußvolk und 6 000 Reitern und nimmt nach dreitägiger Belagerung den Hauptort der [Tauriner](@taurini-218) ein.
 
 @image alps-goya-1158c0
+
+### Anmerkungen
+
+\* Polybios.

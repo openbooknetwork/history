@@ -1,4 +1,4 @@
-Die Römer brechen sehr früh auf und marschieren am Ufer entlang nach Osten, wahrscheinlich in drei parallelen Kolonnen, bereit, eine Schlachtlinie zu bilden. Antike Berichte schildern einen dichten Morgennebel über dem See, den manche modernen Historiker für übertrieben halten. Flaminius schickt keine Reiterei zur Aufklärung voraus.
+Die Römer brechen sehr früh auf und marschieren am Ufer entlang nach Osten, wahrscheinlich in drei parallelen Kolonnen, bereit, eine Schlachtlinie zu bilden. Antike Berichte schildern einen dichten Morgennebel über dem See, den manche heute für übertrieben halten. Flaminius schickt keine Reiterei zur Aufklärung voraus.
 
 @image trasimene-tuoro-82f4d1
 

@@ -1,4 +1,4 @@
-Im Jahr 237 v. Chr. führt Hamilkar Barkas das Heer des Söldnerkriegs nach Iberien und landet wahrscheinlich bei [Gades](@gades-237). Karthago hält zu dieser Zeit nur wenige Städte an der Südküste. Nach dem Bericht des Polybios lässt Hamilkar vor seinem Aufbruch seinen neunjährigen Sohn Hannibal schwören, niemals ein Freund Roms zu sein.
+Im Jahr 237 v. Chr. führt Hamilkar Barkas das Heer des Söldnerkriegs nach Iberien und landet wahrscheinlich bei [Gades](@gades-237). Karthago hält zu dieser Zeit nur wenige Städte an der Südküste. Nach einem Bericht lässt Hamilkar vor seinem Aufbruch seinen neunjährigen Sohn Hannibal schwören, niemals ein Freund Roms zu sein.\*
 
 @image iberia-hannibal-oath-5a67e0
 
@@ -9,3 +9,7 @@ In acht Jahren Krieg und Diplomatie gewinnt Hamilkar den Süden und Osten der Ha
 Im Jahr 221 v. Chr. wird Hasdrubal von einem Sklaven getötet, der seinen keltischen Herrn rächt. Das Heer wählt den damals 26-jährigen Hannibal zu seinem Befehlshaber, und Karthago bestätigt ihn. In den Jahren 221 und 220 v. Chr. führt Hannibal auf der Meseta Feldzüge gegen die Olkaden und die Vaccäer und besiegt auf dem Rückweg am [Tajo](@iberia-tagus) ein Bündnis unter Führung der Carpetaner. Zu einem Zeitpunkt nach 226 v. Chr. nimmt Rom die Stadt Sagunt südlich des Ebro unter seinen Schutz.
 
 @image iberia-lady-of-elche-dfeec6
+
+### Anmerkungen
+
+\* Polybios.

@@ -9,3 +9,7 @@ Il 2 aprile Nelson attacca con dodici vascelli la linea di pontoni e batterie ga
 Paolo I è stato assassinato a [San Pietroburgo](@amiens-st-petersburg) nella notte tra il 23 e il 24 marzo, e sotto suo figlio Alessandro I la lega si scioglie. La Russia fa la pace con la Francia nell’ottobre 1801. Il 25 marzo 1802 Giuseppe Bonaparte e Lord Cornwallis firmano il trattato di [Amiens](@amiens-amiens), con cui la Gran Bretagna restituisce la maggior parte delle sue conquiste, tranne Ceylon e Trinidad, e accetta di restituire [Malta](@amiens-malta) ai Cavalieri Ospitalieri, e la Francia accetta di sgomberare Napoli e l’Egitto.
 
 @image amiens-gillray-e7d405
+
+### Note
+
+\* Cifre: il museo navale danese.

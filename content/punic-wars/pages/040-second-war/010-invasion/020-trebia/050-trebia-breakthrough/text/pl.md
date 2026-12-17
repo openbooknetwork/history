@@ -2,4 +2,10 @@ W centrum legiony rzymskie rozbijają 8000 [Galów](@trebia-breakthrough-gauls) 
 
 @image trebia-folard-66c8d2
 
-Kartagińczycy wycinają częściowo okrążoną resztę armii rzymskiej między linią bitwy a rzeką. Paul Erdkamp szacuje liczbę zabitych Rzymian na 20 000, nie licząc jeńców. Hannibal traci kilka tysięcy Galów ze swojego centrum, mniej z pozostałej piechoty i jazdy, oraz kilka słoni. Według Polibiusza przez zimę rekruci galijscy zwiększają jego armię do 60 000 ludzi.
+Kartagińczycy wycinają częściowo okrążoną resztę armii rzymskiej między linią bitwy a rzeką. Według jednego z szacunków liczba zabitych Rzymian wynosi 20 000, nie licząc jeńców.\* Hannibal traci kilka tysięcy Galów ze swojego centrum, mniej z pozostałej piechoty i jazdy, oraz kilka słoni. Według jednej z relacji przez zimę rekruci galijscy zwiększają jego armię do 60 000 ludzi.\*\*
+
+### Przypisy
+
+\* Erdkamp.
+
+\*\* Polibiusz.

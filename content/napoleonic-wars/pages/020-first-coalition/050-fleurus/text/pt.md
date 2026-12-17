@@ -9,3 +9,7 @@ Depois de Fleurus, a força de Jourdan se torna o Exército de Sambre-et-Meuse. 
 Em Paris, a vitória enfraquece os argumentos a favor do Terror. Em 27 de julho, Robespierre é preso, e é executado no dia seguinte com Saint-Just, que estava com o exército de Jourdan em Fleurus como representante da Convenção. No inverno, os franceses invadem as Províncias Unidas e, em 18 de janeiro de 1795, a Revolução Batava em [Amsterdã](@fleurus-amsterdam) as substitui pela República Batava, aliada da França.
 
 @image fleurus-thermidor-710aa0
+
+### Notas
+
+\* Números: Smith.

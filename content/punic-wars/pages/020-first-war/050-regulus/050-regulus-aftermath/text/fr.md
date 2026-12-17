@@ -4,4 +4,4 @@ Sur le chemin du retour, la flotte romaine est prise dans une tempête au large 
 
 @image regulus-departure-213683
 
-Regulus meurt en captivité à Carthage. Des auteurs romains plus tardifs ajoutent un récit selon lequel Carthage l’envoie à Rome sur parole pour négocier la paix, et Regulus tient parole et revient à Carthage pour y mourir.
+Regulus meurt en captivité à Carthage. Un récit romain plus tardif ajoute que Carthage l’envoie à Rome sur parole pour négocier la paix, et que Regulus tient parole et revient à Carthage pour y mourir.

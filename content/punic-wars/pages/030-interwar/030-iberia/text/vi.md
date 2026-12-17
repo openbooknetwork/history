@@ -1,4 +1,4 @@
-Năm 237 TCN, Hamilcar Barca đưa đạo quân của Chiến tranh Lính đánh thuê sang Iberia và có lẽ đổ bộ tại [Gades](@gades-237). Lúc này Carthage chỉ giữ vài thị trấn trên bờ biển phía nam. Theo lời Polybius, trước khi lên đường, Hamilcar bắt cậu con trai chín tuổi Hannibal thề không bao giờ làm bạn với La Mã.
+Năm 237 TCN, Hamilcar Barca đưa đạo quân của Chiến tranh Lính đánh thuê sang Iberia và có lẽ đổ bộ tại [Gades](@gades-237). Lúc này Carthage chỉ giữ vài thị trấn trên bờ biển phía nam. Theo một nguồn, trước khi lên đường, Hamilcar bắt cậu con trai chín tuổi Hannibal thề không bao giờ làm bạn với La Mã.\*
 
 @image iberia-hannibal-oath-5a67e0
 
@@ -9,3 +9,7 @@ Qua tám năm chiến tranh và ngoại giao, Hamilcar giành được miền na
 Năm 221 TCN, Hasdrubal bị một nô lệ giết để trả thù cho chủ của y, một người Celt. Quân đội chọn Hannibal, khi đó 26 tuổi, làm chỉ huy, và Carthage xác nhận ông. Năm 221 và 220 TCN, Hannibal chinh chiến trên cao nguyên Meseta chống lại người Olcades và người Vaccaei, và trên đường về đánh bại một liên minh do người Carpetani đứng đầu tại sông [Tagus](@iberia-tagus). Vào một thời điểm nào đó sau năm 226 TCN, La Mã nhận thị trấn Saguntum, ở phía nam sông Ebro, dưới sự bảo hộ của mình.
 
 @image iberia-lady-of-elche-dfeec6
+
+### Ghi chú
+
+\* Polybius.

@@ -2,6 +2,10 @@ Hasdrubal melarikan diri ke [Kartago](@carthage-203), dan di sana ia dicopot dar
 
 @image masinissa-coin-388057
 
-Masinissa menikahi Sophonisba. Livius menulis bahwa ketika Scipio menuntut agar Sophonisba diserahkan sebagai istri seorang raja musuh, Masinissa mengirim racun kepadanya dan ia meminumnya. Scipio memindahkan tentaranya ke [Tunis](@tunis-203), di depan mata Kartago. Kartago membuka perundingan damai dan memanggil pulang Hannibal dan Mago dari Italia.
+Masinissa menikahi Sophonisba. Menurut satu sumber, ketika Scipio menuntut agar Sophonisba diserahkan sebagai istri seorang raja musuh, Masinissa mengirim racun kepadanya dan ia meminumnya.\* Scipio memindahkan tentaranya ke [Tunis](@tunis-203), di depan mata Kartago. Kartago membuka perundingan damai dan memanggil pulang Hannibal dan Mago dari Italia.
 
 @image sophonisba-poison-b4612e
+
+### Catatan
+
+\* Livius.

@@ -2,4 +2,8 @@ Pendant plusieurs jours, les deux armées se rangent dans la plaine entre les ca
 
 @image ilipa-aerial-395b83
 
-Polybe écrit qu’Hasdrubal fait sortir son armée tard dans la matinée, et que Scipion sort toujours après lui. Aucun des deux camps n’attaque, et le soir les deux armées regagnent leur camp. Scipion laisse les Carthaginois s’habituer à ce rituel.
+Selon un récit, Hasdrubal fait sortir son armée tard dans la matinée, et Scipion sort toujours après lui.\* Aucun des deux camps n’attaque, et le soir les deux armées regagnent leur camp. Scipion laisse les Carthaginois s’habituer à ce rituel.
+
+### Notes
+
+\* Polybe.

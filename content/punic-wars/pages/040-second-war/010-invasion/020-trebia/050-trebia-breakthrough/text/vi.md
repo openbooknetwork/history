@@ -2,4 +2,10 @@
 
 @image trebia-folard-66c8d2
 
-Quân Carthage tiêu diệt phần còn lại của quân La Mã, vốn đã bị bao vây một phần, ở khoảng giữa chiến tuyến và dòng sông. Paul Erdkamp ước tính 20.000 người La Mã bị giết, chưa kể tù binh. Hannibal mất vài nghìn người Gaul ở trung tâm, ít hơn ở các đơn vị bộ binh và kị binh khác, và một số con voi. Theo Polybius, trong mùa đông, những tân binh người Gaul nâng quân số của ông lên 60.000 người.
+Quân Carthage tiêu diệt phần còn lại của quân La Mã, vốn đã bị bao vây một phần, ở khoảng giữa chiến tuyến và dòng sông. Một ước tính cho rằng 20.000 người La Mã bị giết, chưa kể tù binh.\* Hannibal mất vài nghìn người Gaul ở trung tâm, ít hơn ở các đơn vị bộ binh và kị binh khác, và một số con voi. Theo một nguồn, trong mùa đông, những tân binh người Gaul nâng quân số của ông lên 60.000 người.\*\*
+
+### Ghi chú
+
+\* Erdkamp.
+
+\*\* Polybius.

@@ -9,3 +9,7 @@ Na morzu Wielka Brytania zatrzymuje i przeszukuje neutralne statki handlujące z
 W nocy z 23 na 24 marca w [Petersburgu](@amiens-st-petersburg) zamordowano Pawła I, a za panowania jego syna Aleksandra I liga się rozpada. Rosja zawiera pokój z Francją w październiku 1801 r. 25 marca 1802 r. Józef Bonaparte i lord Cornwallis podpisują traktat w [Amiens](@amiens-amiens). Wielka Brytania oddaje w nim większość swoich zdobyczy poza Cejlonem i Trynidadem i zgadza się zwrócić [Maltę](@amiens-malta) joannitom, a Francja zgadza się opuścić Neapol i Egipt.
 
 @image amiens-gillray-e7d405
+
+### Przypisy
+
+\* Liczby: duńskie muzeum marynarki wojennej.

@@ -2,4 +2,8 @@ Das [römische Fußvolk](@cannae-enc-romans) drängt tiefer in die Biegung der k
 
 @image cannae-paullus-c0e545
 
-Das römische Heer ist von allen Seiten eingeschlossen. Polybios schreibt, dass die äußeren Reihen eine nach der anderen niedergemacht und die Überlebenden zusammengedrängt werden, bis sie dort getötet werden, wo sie stehen. Paullus, der frühere Konsul Servilius Geminus und Marcus Minucius Rufus, der frühere Reiterführer des Fabius, fallen im Kampf.
+Das römische Heer ist von allen Seiten eingeschlossen. Nach einem Bericht werden die äußeren Reihen eine nach der anderen niedergemacht und die Überlebenden zusammengedrängt, bis sie dort getötet werden, wo sie stehen.\* Paullus, der frühere Konsul Servilius Geminus und Marcus Minucius Rufus, der frühere Reiterführer des Fabius, fallen im Kampf.
+
+### Anmerkungen
+
+\* Polybios.

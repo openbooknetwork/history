@@ -9,3 +9,7 @@ Po Fleurus siły Jourdana stają się Armią Sambry i Mozy. Pichegru, dowodzący
 W Paryżu zwycięstwo osłabia argumenty za terrorem. 27 lipca Robespierre zostaje aresztowany, a następnego dnia stracony wraz z Louisem de Saint-Justem, który jako przedstawiciel Konwentu był pod Fleurus przy armii Jourdana. Zimą Francuzi opanowują Republikę Zjednoczonych Prowincji, a 18 stycznia 1795 r. rewolucja batawska w [Amsterdamie](@fleurus-amsterdam) zastępuje ją sprzymierzoną z Francją Republiką Batawską.
 
 @image fleurus-thermidor-710aa0
+
+### Przypisy
+
+\* Liczby: Smith.

@@ -7,3 +7,7 @@ Pada musim semi, Hannibal meninggalkan tempat musim dinginnya di [Geronium](@ger
 Paullus menempatkan dua pertiga tentara di perkemahan di satu tepi sungai dan membentengi perkemahan yang lebih kecil di tepi seberang, sekitar 2 km dari perkemahan utama. Pada 1 Agustus, Hannibal menantang bertempur dan Paullus menolak. Kavaleri Numidia kemudian mendatangi perkemahan yang lebih kecil itu dan menyerang orang Romawi yang sedang mengambil air dari sungai.
 
 @image cannae-column-fbeca5
+
+### Catatan
+
+\* Angka: Polybius untuk hitungan pertama kerugian tiap pihak, Livius untuk hitungan kedua.

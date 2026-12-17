@@ -6,6 +6,10 @@ Miastem rządzą dwaj sufeci wybierani co roku, rada starszych i zgromadzenie ob
 
 @image carthage-ports-525977
 
-Przez ponad dwa stulecia Kartagina walczy o panowanie nad Sycylią z tamtejszymi miastami greckimi, na których czele stoją Syrakuzy. Seria traktatów z Rzymem dzieli handel obu miast. Polibiusz datuje pierwszy z nich na 509 p.n.e. Ostatni, z 279 p.n.e., łączy je przeciw Pyrrusowi z Epiru.
+Przez ponad dwa stulecia Kartagina walczy o panowanie nad Sycylią z tamtejszymi miastami greckimi, na których czele stoją Syrakuzy. Seria traktatów z Rzymem dzieli handel obu miast. Pierwszy z nich pochodzi według jednej z relacji z 509 p.n.e.\* Ostatni, z 279 p.n.e., łączy je przeciw Pyrrusowi z Epiru.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Przypisy
+
+\* Polibiusz.

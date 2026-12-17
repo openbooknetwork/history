@@ -6,6 +6,10 @@ Hai quan suffete được bầu mỗi năm, một hội đồng trưởng lão v
 
 @image carthage-ports-525977
 
-Trong hơn hai thế kỉ, Carthage đánh nhau với các thành phố Hy Lạp ở Sicilia, đứng đầu là Syracuse, để giành quyền kiểm soát hòn đảo. Một loạt hiệp ước với La Mã phân chia việc buôn bán của hai thành phố. Polybius xác định hiệp ước đầu tiên vào năm 509 TCN. Hiệp ước cuối cùng, năm 279 TCN, liên kết hai bên chống lại Pyrrhus xứ Epirus.
+Trong hơn hai thế kỉ, Carthage đánh nhau với các thành phố Hy Lạp ở Sicilia, đứng đầu là Syracuse, để giành quyền kiểm soát hòn đảo. Một loạt hiệp ước với La Mã phân chia việc buôn bán của hai thành phố. Theo một nguồn, hiệp ước đầu tiên có từ năm 509 TCN.\* Hiệp ước cuối cùng, năm 279 TCN, liên kết hai bên chống lại Pyrrhus xứ Epirus.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Ghi chú
+
+\* Polybius.

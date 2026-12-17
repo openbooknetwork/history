@@ -4,4 +4,4 @@ Dalam perjalanan pulang, armada Romawi dilanda badai di lepas [Camarina](@regulu
 
 @image regulus-departure-213683
 
-Regulus meninggal dalam tawanan di Kartago. Para penulis Romawi kemudian menambahkan kisah bahwa Kartago mengirimnya ke Roma dengan janji akan kembali untuk mengatur perdamaian, dan Regulus menepati janjinya dan kembali ke Kartago untuk mati.
+Regulus meninggal dalam tawanan di Kartago. Sebuah kisah Romawi yang muncul belakangan menambahkan bahwa Kartago mengirimnya ke Roma dengan janji akan kembali untuk mengatur perdamaian, dan Regulus menepati janjinya dan kembali ke Kartago untuk mati.

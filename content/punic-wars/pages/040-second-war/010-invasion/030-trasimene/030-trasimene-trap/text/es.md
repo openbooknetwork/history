@@ -1,4 +1,4 @@
-Los romanos se ponen en marcha muy temprano y avanzan hacia el este por la orilla, probablemente en tres columnas paralelas listas para formar una línea de batalla. Los relatos antiguos describen una espesa niebla matinal sobre el lago, que algunos historiadores modernos consideran exagerada. Flaminio no envía caballería por delante para explorar.
+Los romanos se ponen en marcha muy temprano y avanzan hacia el este por la orilla, probablemente en tres columnas paralelas listas para formar una línea de batalla. Los relatos antiguos describen una espesa niebla matinal sobre el lago, que algunos hoy consideran exagerada. Flaminio no envía caballería por delante para explorar.
 
 @image trasimene-tuoro-82f4d1
 

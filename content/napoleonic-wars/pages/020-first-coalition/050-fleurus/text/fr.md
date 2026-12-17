@@ -9,3 +9,7 @@ Après Fleurus, l’armée de Jourdan devient l’armée de Sambre-et-Meuse. Pic
 À Paris, la victoire affaiblit les arguments en faveur de la Terreur. Le 27 juillet, Robespierre est arrêté, et il est exécuté le lendemain avec Louis Antoine de Saint-Just, qui était à Fleurus avec l’armée de Jourdan comme représentant de la Convention. Pendant l’hiver, les Français envahissent les Provinces-Unies, et le 18 janvier 1795 la Révolution batave à [Amsterdam](@fleurus-amsterdam) les remplace par la République batave, alliée de la France.
 
 @image fleurus-thermidor-710aa0
+
+### Notes
+
+\* Chiffres : Smith.

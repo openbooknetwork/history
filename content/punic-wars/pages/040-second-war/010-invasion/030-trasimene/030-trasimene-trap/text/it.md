@@ -1,4 +1,4 @@
-I Romani partono molto presto e marciano verso est lungo la riva, probabilmente in tre colonne parallele pronte a formare una linea di battaglia. Le fonti antiche descrivono una fitta nebbia mattutina sul lago, che alcuni storici moderni ritengono esagerata. Flaminio non manda avanti cavalleria in esplorazione.
+I Romani partono molto presto e marciano verso est lungo la riva, probabilmente in tre colonne parallele pronte a formare una linea di battaglia. Le fonti antiche descrivono una fitta nebbia mattutina sul lago, che alcuni oggi ritengono esagerata. Flaminio non manda avanti cavalleria in esplorazione.
 
 @image trasimene-tuoro-82f4d1
 

@@ -1,4 +1,4 @@
-MÖ 218 kasımının sonlarında Scipio [Ticinus’u](@ticinus-218) bir tekne köprüsüyle geçer ve süvarisiyle velitesleri Hannibal’i bulmak için batıya götürür. Hannibal’in ağır süvarisi doğrudan onların üzerine atılır. Atlılar göğüs göğse çarpışırken Numidyalılar hattın iki ucundan dolanır ve Romalılara arkadan saldırır. Scipio ağır yaralanır, çoğu anlatıma göre onu çarpışmadan 16 yaşındaki oğlu, sonraki Scipio Africanus çıkarır.
+MÖ 218 kasımının sonlarında Scipio [Ticinus’u](@ticinus-218) bir tekne köprüsüyle geçer ve süvarisiyle velitesleri Hannibal’i bulmak için batıya götürür. Hannibal’in ağır süvarisi doğrudan onların üzerine atılır. Atlılar göğüs göğse çarpışırken Numidyalılar hattın iki ucundan dolanır ve Romalılara arkadan saldırır. Scipio ağır yaralanır, çoğu anlatıya göre onu çarpışmadan 16 yaşındaki oğlu, sonraki Scipio Africanus çıkarır.
 
 @image trebia-ticino-mirys-cbbb9a
 

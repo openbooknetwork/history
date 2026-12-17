@@ -4,4 +4,8 @@ Vers 22 h le 28 novembre, le corps de Victor passe, et trois heures plus tard l
 
 Les Cosaques et les troupes de Wittgenstein font prisonniers ceux qui sont restés, mais sans ponts Wittgenstein ne peut pas suivre. Les Français marchent vers l’ouest par la route de Zembin et de Vilna et détruisent derrière eux trois ponts sur le [marais de la Gaïna](@berezina-burning-gaina), si bien que Tchaplits ne peut pas les poursuivre.
 
-David Chandler estime les pertes françaises à 20 000 à 30 000 combattants, pour la plupart des corps d’Oudinot et de Victor, et peut-être 30 000 non-combattants, et les pertes russes à pas moins de 10 000 tués. Napoléon, ses généraux, environ 200 canons et quelque 40 000 hommes s’échappent.
+Selon une estimation,\* les Français perdent 20 000 à 30 000 combattants, pour la plupart des corps d’Oudinot et de Victor, et peut-être 30 000 non-combattants, et les Russes pas moins de 10 000 tués. Napoléon, ses généraux, environ 200 canons et quelque 40 000 hommes s’échappent.
+
+### Notes
+
+\* Chandler.

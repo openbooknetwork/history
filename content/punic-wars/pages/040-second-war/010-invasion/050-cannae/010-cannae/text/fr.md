@@ -7,3 +7,7 @@ Au printemps, Hannibal quitte ses quartiers d’hiver de [Gérunium](@geronium-2
 Paul Émile installe les deux tiers de l’armée dans un camp sur une rive du fleuve et fortifie un camp plus petit sur l’autre rive, à environ 2 km. Le 1er août, Hannibal offre la bataille et Paul Émile la refuse. La cavalerie numide s’avance alors jusqu’au petit camp et attaque les Romains qui puisent de l’eau au fleuve.
 
 @image cannae-column-fbeca5
+
+### Notes
+
+\* Chiffres : Polybe pour le premier décompte des pertes de chaque camp, Tite-Live pour le second.

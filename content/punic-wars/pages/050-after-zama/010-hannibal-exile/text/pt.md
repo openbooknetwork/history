@@ -6,4 +6,8 @@ Em 195 a.C., uma embaixada romana o acusa de manter contatos com Antíoco III, 
 
 @image hannibal-tomb-gebze-892341
 
-Aníbal foge para Creta e de lá para o rei Prúsias I da Bitínia, a quem serve numa guerra contra Eumenes II de Pérgamo. Quando Roma exige que ele seja entregue, ele toma veneno em [Líbissa](@libyssa-183), no mar de Mármara, perto da atual Gebze, segundo Tito Lívio e Cornélio Nepos. O ano da morte dele é dado como 183, 182 ou 181 a.C.
+Aníbal foge para Creta e de lá para o rei Prúsias I da Bitínia, a quem serve numa guerra contra Eumenes II de Pérgamo. Quando Roma exige que ele seja entregue, ele toma veneno em [Líbissa](@libyssa-183), no mar de Mármara, perto da atual Gebze, segundo dois relatos antigos.\* O ano da morte dele é dado como 183, 182 ou 181 a.C.
+
+### Notas
+
+\* Tito Lívio e Cornélio Nepos.

@@ -2,4 +2,8 @@ La [fanteria romana](@cannae-enc-romans) preme sempre più a fondo nella curva d
 
 @image cannae-paullus-c0e545
 
-L’esercito romano è chiuso da ogni lato. Polibio scrive che le file esterne vengono abbattute una dopo l’altra e i superstiti spinti gli uni contro gli altri, finché non vengono uccisi sul posto. Paolo, l’ex console Servilio Gemino e Marco Minucio Rufo, già maestro della cavalleria di Fabio, muoiono nel combattimento.
+L’esercito romano è chiuso da ogni lato. Secondo un racconto, le file esterne vengono abbattute una dopo l’altra e i superstiti spinti gli uni contro gli altri, finché non vengono uccisi sul posto.\* Paolo, l’ex console Servilio Gemino e Marco Minucio Rufo, già maestro della cavalleria di Fabio, muoiono nel combattimento.
+
+### Note
+
+\* Polibio.

@@ -6,6 +6,10 @@ Gobiernan la ciudad dos sufetes elegidos cada año, un consejo de ancianos y una
 
 @image carthage-ports-525977
 
-Durante más de dos siglos Cartago lucha contra las ciudades griegas de Sicilia, encabezadas por Siracusa, por el control de la isla. Una serie de tratados con Roma reparte el comercio de las dos ciudades. Polibio fecha el primero en el 509 a. C. El último, del 279 a. C., las une contra Pirro de Epiro.
+Durante más de dos siglos Cartago lucha contra las ciudades griegas de Sicilia, encabezadas por Siracusa, por el control de la isla. Una serie de tratados con Roma reparte el comercio de las dos ciudades. Según un relato, el primero data del 509 a. C.\* El último, del 279 a. C., las une contra Pirro de Epiro.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Notas
+
+\* Polibio.

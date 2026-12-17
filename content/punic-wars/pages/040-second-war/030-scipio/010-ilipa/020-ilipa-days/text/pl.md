@@ -2,4 +2,8 @@ Przez kilka dni obie armie ustawiają się na równinie między obozami i stoją
 
 @image ilipa-aerial-395b83
 
-Polibiusz pisze, że Hazdrubal wyprowadza armię późnym rankiem, a Scypion zawsze wychodzi po nim. Żadna ze stron nie atakuje, a wieczorem obie wracają do obozów. Scypion pozwala Kartagińczykom przywyknąć do tego schematu.
+Według jednej z relacji Hazdrubal wyprowadza armię późnym rankiem, a Scypion zawsze wychodzi po nim.\* Żadna ze stron nie atakuje, a wieczorem obie wracają do obozów. Scypion pozwala Kartagińczykom przywyknąć do tego schematu.
+
+### Przypisy
+
+\* Polibiusz.

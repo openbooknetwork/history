@@ -2,4 +2,4 @@ Thời đó, con đường chạy dọc bờ bắc của hồ, giữa mặt nư�
 
 @image trasimene-vatican-map-c6bf9d
 
-Khi trời tối, Hannibal cho quân hành quân đêm vòng ra sau các ngọn đồi, đến những sườn đồi quay lưng về phía hồ. Kị binh chiếm vị trí xa nhất về phía tây, gần lối vào con đường ven hồ, bộ binh Gaul ở giữa, còn bộ binh châu Phi và Iberia ở xa nhất về phía đông, gần doanh trại. Các sử gia hiện đại cho rằng phần lớn bộ binh nhẹ được bố trí quanh hẻm núi hoặc cùng với [người Gaul](@trasimene-ambush-gauls).
+Khi trời tối, Hannibal cho quân hành quân đêm vòng ra sau các ngọn đồi, đến những sườn đồi quay lưng về phía hồ. Kị binh chiếm vị trí xa nhất về phía tây, gần lối vào con đường ven hồ, bộ binh Gaul ở giữa, còn bộ binh châu Phi và Iberia ở xa nhất về phía đông, gần doanh trại. Phần lớn bộ binh nhẹ được cho là chờ sẵn quanh hẻm núi hoặc cùng với [người Gaul](@trasimene-ambush-gauls).

@@ -2,4 +2,8 @@ Au printemps 255 av. J.-C., [Xanthippe](@regulus-deployment-xanthippus) fait s
 
 @image regulus-golitsyn-plan-caf8c9
 
-Le lendemain matin, Xanthippe place l’infanterie des citoyens carthaginois au centre, avec les vétérans de Sicile et les nouveaux mercenaires de part et d’autre et la cavalerie sur les deux ailes. Les 100 éléphants se tiennent sur une seule ligne devant l’infanterie. Regulus range ses légions plus profondes et plus serrées que d’habitude, une formation que Polybe juge efficace contre les éléphants, bien qu’elle raccourcisse le front romain. Des tirailleurs couvrent les légions, et les 500 cavaliers sont répartis entre les ailes.
+Le lendemain matin, Xanthippe place l’infanterie des citoyens carthaginois au centre, avec les vétérans de Sicile et les nouveaux mercenaires de part et d’autre et la cavalerie sur les deux ailes. Les 100 éléphants se tiennent sur une seule ligne devant l’infanterie. Regulus range ses légions plus profondes et plus serrées que d’habitude, une formation qu’un récit juge efficace contre les éléphants,\* bien qu’elle raccourcisse le front romain. Des tirailleurs couvrent les légions, et les 500 cavaliers sont répartis entre les ailes.
+
+### Notes
+
+\* Polybe.

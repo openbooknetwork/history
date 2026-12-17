@@ -4,4 +4,4 @@ Dönüş yolunda Roma donanması Sicilya’nın güney kıyısında [Camarina](@
 
 @image regulus-departure-213683
 
-Regulus Kartaca’da esir olarak ölür. Sonraki Romalı yazarlar bir öykü ekler: Kartaca onu barış görüşmesi için söz karşılığı Roma’ya gönderir, Regulus da sözünü tutup ölmek üzere Kartaca’ya döner.
+Regulus Kartaca’da esir olarak ölür. Sonradan çıkan bir Roma öyküsüne göre Kartaca onu barış görüşmesi için söz karşılığı Roma’ya gönderir, Regulus da sözünü tutup ölmek üzere Kartaca’ya döner.

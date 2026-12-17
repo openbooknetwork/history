@@ -4,4 +4,4 @@ Sulla via del ritorno la flotta romana è sorpresa da una tempesta al largo di [
 
 @image regulus-departure-213683
 
-Regolo muore prigioniero a Cartagine. Scrittori romani posteriori aggiungono un racconto in cui Cartagine lo manda a Roma sulla parola per trattare la pace, e Regolo mantiene la promessa e torna a Cartagine a morire.
+Regolo muore prigioniero a Cartagine. Un racconto romano posteriore aggiunge che Cartagine lo manda a Roma sulla parola per trattare la pace, e che Regolo mantiene la promessa e torna a Cartagine a morire.

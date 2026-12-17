@@ -6,4 +6,8 @@ Năm 195 TCN, một phái đoàn La Mã cáo buộc ông có liên hệ với A
 
 @image hannibal-tomb-gebze-892341
 
-Hannibal trốn sang đảo Crete và từ đó đến với vua Prusias I của Bithynia, phục vụ nhà vua trong cuộc chiến chống Eumenes II của Pergamon. Khi La Mã đòi giao nộp ông, ông uống thuốc độc tại [Libyssa](@libyssa-183) bên biển Marmara, gần Gebze ngày nay, theo Livy và Nepos. Năm mất của ông được ghi là 183, 182 hoặc 181 TCN.
+Hannibal trốn sang đảo Crete và từ đó đến với vua Prusias I của Bithynia, phục vụ nhà vua trong cuộc chiến chống Eumenes II của Pergamon. Khi La Mã đòi giao nộp ông, ông uống thuốc độc tại [Libyssa](@libyssa-183) bên biển Marmara, gần Gebze ngày nay, theo hai ghi chép cổ đại.\* Năm mất của ông được ghi là 183, 182 hoặc 181 TCN.
+
+### Ghi chú
+
+\* Livy và Nepos.

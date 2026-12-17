@@ -1,4 +1,4 @@
-Als der römische Keil auf das karthagische Zentrum stößt, weichen [Hamilkars](@ecnomus-fights-hamilcar) Schiffe zurück, wahrscheinlich rückwärts rudernd, und die Konsuln folgen ihnen. Das dritte römische Geschwader, durch seine Schlepplast gebremst, fällt zurück, und zwischen den vorderen und den hinteren Geschwadern öffnet sich eine Lücke. Antike und moderne Historiker sehen darin Hamilkars Plan: die geschlossene römische Formation aufzubrechen und die Schiffe von der Seite anzugreifen, abseits der Corvi.
+Als der römische Keil auf das karthagische Zentrum stößt, weichen [Hamilkars](@ecnomus-fights-hamilcar) Schiffe zurück, wahrscheinlich rückwärts rudernd, und die Konsuln folgen ihnen. Das dritte römische Geschwader, durch seine Schlepplast gebremst, fällt zurück, und zwischen den vorderen und den hinteren Geschwadern öffnet sich eine Lücke. Der antike Bericht wie auch moderne Darstellungen sehen darin Hamilkars Plan: die geschlossene römische Formation aufzubrechen und die Schiffe von der Seite anzugreifen, abseits der Corvi.
 
 @image ecnomus-punic-keel-4fe6c7
 

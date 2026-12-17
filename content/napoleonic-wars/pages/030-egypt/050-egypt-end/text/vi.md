@@ -11,3 +11,7 @@ Ngày 24 tháng 1 năm 1800, Kleber kí Hiệp định [El Arish](@egypt-end-el-
 Ngày 8 tháng 3 năm 1801, một đạo quân Anh dưới quyền Sir Ralph Abercromby đổ bộ ở Abukir. Đạo quân này đánh bại Menou bên ngoài Alexandria ngày 21 tháng 3, trong trận này Abercromby bị trọng thương. Quân Anh và quân Ottoman chiếm Rosetta rồi Cairo, nơi tướng Augustin Belliard đầu hàng cùng 13.000 người ngày 27 tháng 6. Menou giao nộp Alexandria ngày 2 tháng 9, quân đội được tàu Anh chở về Pháp, còn những cổ vật mà người Pháp thu thập, trong đó có phiến đá Rosetta được tìm thấy vào tháng 7 năm 1799, về tay nước Anh.
 
 @image egypt-end-alexandria-68a79a
+
+### Ghi chú
+
+\* Số liệu: Bourrienne cũng đưa ra ước tính tương tự.

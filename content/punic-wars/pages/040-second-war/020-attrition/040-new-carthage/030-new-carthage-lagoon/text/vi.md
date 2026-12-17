@@ -2,4 +2,10 @@ Ngay chiều hôm đó, trước sự bất ngờ của quân phòng thủ, ngư
 
 @image new-carthage-furnius-80a1b5
 
-Scipio cử [500 lính tinh nhuệ](@new-carthage-2-five-hundred) cùng người dẫn đường lội qua đầm phá. Polybius viết rằng mỗi chiều tối nước rút xuống theo thuỷ triều, còn Livy viết rằng một cơn gió bắc đẩy nước lùi ra. Các sử gia hiện đại nghi ngờ cả hai cách giải thích và cho rằng có những cửa cống trên con kênh, hoặc đầm phá vốn đủ nông để lội qua. 500 người đến tường thành phía bắc mà không bị phát hiện, leo lên, đánh mở đường về phía đông dọc tường thành và mở cổng phía đông từ bên trong.
+Scipio cử [500 lính tinh nhuệ](@new-carthage-2-five-hundred) cùng người dẫn đường lội qua đầm phá. Theo một nguồn, mỗi chiều tối nước rút xuống theo thuỷ triều,\* còn theo một nguồn khác, một cơn gió bắc đẩy nước lùi ra.\*\* Ngày nay cả hai cách giải thích đều bị nghi ngờ, và có ý kiến cho rằng có những cửa cống trên con kênh, hoặc đầm phá vốn đủ nông để lội qua. 500 người đến tường thành phía bắc mà không bị phát hiện, leo lên, đánh mở đường về phía đông dọc tường thành và mở cổng phía đông từ bên trong.
+
+### Ghi chú
+
+\* Polybius.
+
+\*\* Livy.

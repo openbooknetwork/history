@@ -2,4 +2,8 @@ O restante da frota cartaginesa faz uma ampla volta para atacar os romanos pelos
 
 @image mylae-duilius-column-015c40
 
-Esses são os números de Políbio. A inscrição da coluna de [Duílio](@mylae-flanks-duilius) registra 31 navios capturados e 13 afundados. Duílio segue viagem para socorrer Segesta, que os cartagineses estão sitiando. Em Roma, ele celebra o primeiro triunfo por uma vitória no mar, e uma coluna decorada com os esporões dos navios capturados é erguida no Fórum.
+Esses números vêm de um único relato.\* A inscrição da coluna de [Duílio](@mylae-flanks-duilius) registra 31 navios capturados e 13 afundados. Duílio segue viagem para socorrer Segesta, que os cartagineses estão sitiando. Em Roma, ele celebra o primeiro triunfo por uma vitória no mar, e uma coluna decorada com os esporões dos navios capturados é erguida no Fórum.
+
+### Notas
+
+\* Políbio.

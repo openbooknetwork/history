@@ -1,4 +1,4 @@
-Şafakta Romalılar [Drepana’ya](@lilybaeum-approach-drepana) yaklaşmıştır, ama karanlıkta gemiler düzenini yitirmiş, 10.000 yeni kürekçi eski mürettebatla tempo tutturamamıştır. 120’yi aşkın, bazı anlatımlara göre 200 gemilik donanma kıyı boyunca uzun ve dağınık bir sıra halinde ilerler. [Pulcher’in](@lilybaeum-approach-pulcher) amiral gemisi geride yer alır.
+Şafakta Romalılar [Drepana’ya](@lilybaeum-approach-drepana) yaklaşmıştır, ama karanlıkta gemiler düzenini yitirmiş, 10.000 yeni kürekçi eski mürettebatla tempo tutturamamıştır. 120’yi aşkın, bazı anlatılara göre 200 gemilik donanma kıyı boyunca uzun ve dağınık bir sıra halinde ilerler. [Pulcher’in](@lilybaeum-approach-pulcher) amiral gemisi geride yer alır.
 
 @image lilybaeum-drepana-view-4568c2
 

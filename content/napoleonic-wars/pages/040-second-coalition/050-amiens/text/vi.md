@@ -9,3 +9,7 @@ Ngày 2 tháng 4, Nelson tấn công hàng xác tàu và khẩu đội pháo n�
 Paul I đã bị ám sát ở [Sankt-Peterburg](@amiens-st-petersburg) trong đêm 23 rạng ngày 24 tháng 3, và dưới thời con trai ông là Alexander I, liên minh tan rã. Nga kí hoà ước với Pháp vào tháng 10 năm 1801. Ngày 25 tháng 3 năm 1802, Joseph Bonaparte và Lord Cornwallis kí Hiệp ước [Amiens](@amiens-amiens), theo đó Anh trả lại phần lớn những vùng đã chiếm, trừ Ceylon và Trinidad, và đồng ý trả [Malta](@amiens-malta) lại cho các Hiệp sĩ Cứu tế, còn Pháp đồng ý rút khỏi Napoli và Ai Cập.
 
 @image amiens-gillray-e7d405
+
+### Ghi chú
+
+\* Số liệu: bảo tàng hải quân Đan Mạch.

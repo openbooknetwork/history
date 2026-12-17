@@ -1,4 +1,4 @@
-Orang Romawi berangkat pagi-pagi sekali dan bergerak ke timur menyusuri tepi danau, kemungkinan dalam tiga barisan sejajar yang siap membentuk garis tempur. Catatan-catatan kuno menggambarkan kabut pagi yang tebal di atas danau, yang menurut sebagian sejarawan modern dilebih-lebihkan. Flaminius tidak mengirim kavaleri lebih dahulu untuk mengintai.
+Orang Romawi berangkat pagi-pagi sekali dan bergerak ke timur menyusuri tepi danau, kemungkinan dalam tiga barisan sejajar yang siap membentuk garis tempur. Catatan-catatan kuno menggambarkan kabut pagi yang tebal di atas danau, yang oleh sebagian kalangan kini dianggap dilebih-lebihkan. Flaminius tidak mengirim kavaleri lebih dahulu untuk mengintai.
 
 @image trasimene-tuoro-82f4d1
 

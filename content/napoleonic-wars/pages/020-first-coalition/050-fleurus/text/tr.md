@@ -9,3 +9,7 @@ Fleurus’ten sonra Jourdan’ın kuvveti Sambre ve Meuse Ordusu adını alır. 
 Paris’te zafer Terör’ün gerekçesini zayıflatır. 27 Temmuz’da Robespierre tutuklanır ve ertesi gün, Fleurus’te Konvansiyon temsilcisi olarak Jourdan’ın ordusunda bulunan Louis Antoine de Saint-Just ile birlikte idam edilir. Kışın Fransızlar Hollanda Cumhuriyeti’ni ele geçirir ve 18 Ocak 1795’te [Amsterdam’daki](@fleurus-amsterdam) Batavya Devrimi onun yerine Fransa’nın müttefiki Batavya Cumhuriyeti’ni kurar.
 
 @image fleurus-thermidor-710aa0
+
+### Notlar
+
+\* Rakamlar: Smith.

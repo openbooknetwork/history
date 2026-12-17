@@ -1,4 +1,4 @@
-Quand le coin romain fonce sur le centre carthaginois, les navires d’[Hamilcar](@ecnomus-fights-hamilcar) reculent, probablement en reculant à la rame, et les consuls les suivent. La troisième escadre romaine, ralentie par ses remorques, reste en arrière, et un vide s’ouvre entre les escadres de tête et celles de l’arrière. Les historiens anciens et modernes y voient le plan d’Hamilcar : disloquer la formation romaine compacte et attaquer les navires par le côté, loin des corvi.
+Quand le coin romain fonce sur le centre carthaginois, les navires d’[Hamilcar](@ecnomus-fights-hamilcar) reculent, probablement en reculant à la rame, et les consuls les suivent. La troisième escadre romaine, ralentie par ses remorques, reste en arrière, et un vide s’ouvre entre les escadres de tête et celles de l’arrière. Le récit ancien comme les récits modernes y voient le plan d’Hamilcar : disloquer la formation romaine compacte et attaquer les navires par le côté, loin des corvi.
 
 @image ecnomus-punic-keel-4fe6c7
 

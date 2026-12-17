@@ -7,3 +7,7 @@ Na primavera, Aníbal deixa os quartéis de inverno em [Gerônio](@geronium-217)
 Paulo instala dois terços do exército numa margem do rio e fortifica um acampamento menor na outra margem, a cerca de 2 km. Em 1º de agosto, Aníbal oferece batalha, e Paulo recusa. A cavalaria númida então avança até o acampamento menor e ataca os romanos que buscam água no rio.
 
 @image cannae-column-fbeca5
+
+### Notas
+
+\* Números: Políbio para a primeira contagem das perdas de cada lado, Tito Lívio para a segunda.

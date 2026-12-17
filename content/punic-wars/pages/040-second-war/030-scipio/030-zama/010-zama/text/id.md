@@ -4,4 +4,8 @@ Senat Romawi telah meratifikasi rancangan perdamaian, tetapi setelah Hannibal ke
 
 @image scipio-hannibal-meeting-83d784
 
-Polybius dan Livius menceritakan pertemuan antara kedua panglima itu sebelum pertempuran, hanya dengan kehadiran juru bahasa. Hannibal menawarkan perdamaian, dengan Kartago melepaskan semua tuntutan atas Sisilia, Sardinia, dan Iberia, dan Scipio menolak.
+Dua sumber kuno menceritakan pertemuan antara kedua panglima itu sebelum pertempuran, hanya dengan kehadiran juru bahasa.\* Hannibal menawarkan perdamaian, dengan Kartago melepaskan semua tuntutan atas Sisilia, Sardinia, dan Iberia, dan Scipio menolak.
+
+### Catatan
+
+\* Polybius dan Livius.

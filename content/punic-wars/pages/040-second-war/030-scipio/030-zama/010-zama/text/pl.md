@@ -4,4 +4,8 @@ Senat rzymski ratyfikował projekt pokoju, ale gdy Hannibal wraca, Kartagina go 
 
 @image scipio-hannibal-meeting-83d784
 
-Polibiusz i Liwiusz opowiadają o spotkaniu obu wodzów przed bitwą, w obecności samych tłumaczy. Hannibal proponuje pokój, w którym Kartagina zrzeka się wszelkich roszczeń do Sycylii, Sardynii i Iberii, a Scypion odmawia.
+Dwie starożytne relacje opowiadają o spotkaniu obu wodzów przed bitwą, w obecności samych tłumaczy.\* Hannibal proponuje pokój, w którym Kartagina zrzeka się wszelkich roszczeń do Sycylii, Sardynii i Iberii, a Scypion odmawia.
+
+### Przypisy
+
+\* Polibiusz i Liwiusz.

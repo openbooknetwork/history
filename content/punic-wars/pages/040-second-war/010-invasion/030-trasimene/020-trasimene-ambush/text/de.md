@@ -2,4 +2,4 @@ Damals folgte die Straße dem Nordufer des Sees, zwischen dem Wasser und einer K
 
 @image trasimene-vatican-map-c6bf9d
 
-Nach Einbruch der Dunkelheit schickt Hannibal sein Heer in Nachtmärschen hinter die Hügel, auf die vom See abgewandten Hänge. Die Reiterei bezieht am weitesten westlich Stellung, nahe dem Eingang der Uferstraße, das gallische Fußvolk in der Mitte und das afrikanische und iberische Fußvolk am weitesten östlich, nahe dem Lager. Moderne Historiker verorten die meisten Leichtbewaffneten am Engpass oder bei den [Galliern](@trasimene-ambush-gauls).
+Nach Einbruch der Dunkelheit schickt Hannibal sein Heer in Nachtmärschen hinter die Hügel, auf die vom See abgewandten Hänge. Die Reiterei bezieht am weitesten westlich Stellung, nahe dem Eingang der Uferstraße, das gallische Fußvolk in der Mitte und das afrikanische und iberische Fußvolk am weitesten östlich, nahe dem Lager. Die meisten Leichtbewaffneten warten nach heutiger Annahme am Engpass oder bei den [Galliern](@trasimene-ambush-gauls).

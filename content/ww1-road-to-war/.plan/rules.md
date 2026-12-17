@@ -4,7 +4,7 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
 
 ## Shape
 
-- **39 pages in seven sections**: 010 has 4, 020 has 6, 030 has 5, 040 has 7, 050 has 5, 060 has 5, 070 has 7. A
+- **40 pages in seven sections**: 010 has 4, 020 has 6, 030 has 5, 040 has 8, 050 has 5, 060 has 5, 070 has 7. A
   section's plan holds exactly its count.
 - **From the proclamation of 18 January 1871 to 4 August 1914.** The last page ends with Britain at war with
   Germany. No fighting in the west is told: `ww1-west-1914-1915` opens with the invasion of Belgium.
@@ -28,6 +28,7 @@ The rules every agent of this story follows, beyond `agents/`. `decisions.md` ke
 
 ## Battles
 
+- **One battle a page.** A page opens one card, so two battles need two pages.
 - **No phase pages.** The battles are those of the two Balkan Wars: Kumanovo, Lule Burgas and the Bregalnica, each
   a card on the page of its campaign. A card carries the dates, sides, commanders and result the sources agree on.
   For Kumanovo and Lule Burgas the positions by division come from Wikipedia alone, so no map draws them.

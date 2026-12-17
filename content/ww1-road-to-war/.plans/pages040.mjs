@@ -24,6 +24,7 @@ const P = {
   kilkis: [22.87, 40.99], dojran: [22.71, 41.18], silistra: [27.26, 44.10], bucharest: [26.10, 44.43],
   kavala: [24.40, 40.94], dedeagatch: [25.87, 40.85], doxato: [24.24, 41.10], vienna: [16.37, 48.21],
   debar: [20.52, 41.52], djakova: [20.43, 42.38],
+  vranje: [21.90, 42.55], presevo: [21.65, 42.31], pristina: [21.17, 42.67], stip: [22.20, 41.74],
   // a river and no town: its middle course between Kočani (22.41, 41.92) and Štip (22.20, 41.74), where 040.33 puts
   // the line; the card of the battle stands at 22.25, 41.80
   bregalnica: [22.30, 41.84],
@@ -56,14 +57,30 @@ const pages = [
       'skopje': { lnglat: P.skopje, icon: 'map-pin', color: 'ottoman', label: 'Skopje',
         note: 'In the disputed zone left to Nicholas II, March 1912' },
     } },
-  { dir: '020-kumanovo-and-lule-burgas', id: 'kumanovo-and-lule-burgas',
-    // battles.yaml gives this page two cards, and a page shows one: the check takes the last, Lule Burgas
-    battle: 'lule-burgas-1912',
-    routes: ['serbian-first-army-1912', 'ottoman-eastern-army-1912'],
+  // one battle a page (decisions.md, 17 December 2026): Kumanovo and what the Serbs did in Macedonia, then Lule Burgas
+  // and what the Bulgarians did in Thrace
+  { dir: '020-kumanovo', id: 'kumanovo',
+    battle: 'kumanovo-1912',
+    routes: ['serbian-first-army-1912'],
     routeFiles: {
-      // the two towns of 040.11, joined straight, as the plan says
-      'serbian-first-army-1912': route('The Serbian First Army marches from Kumanovo to Skopje, 24–26 October 1912', 'serbia',
-        [P.kumanovo, P.skopje]),
+      // the towns of 040.59 and 040.11, joined straight, as the plan says
+      'serbian-first-army-1912': route('The Serbian First Army marches from Vranje by Kumanovo to Skopje, 20–26 October 1912', 'serbia',
+        [P.vranje, P.presevo, P.kumanovo, P.skopje]),
+    },
+    markers: {
+      'pristina-1912': { lnglat: P.pristina, icon: 'flag', color: 'serbia', label: 'Pristina',
+        note: 'Serbian Third Army enters, 22 October 1912' },
+      'kumanovo': { lnglat: P.kumanovo, icon: 'swords', color: 'serbia', label: 'Kumanovo', rank: 1,
+        note: 'Serbs break the Vardar Army, 23–24 October 1912' },
+      'skopje-1912': { lnglat: P.skopje, icon: 'flag', color: 'serbia', label: 'Skopje',
+        note: 'Serbian First Army enters, 26 October 1912' },
+      'stip-1912': { lnglat: P.stip, icon: 'map-pin', color: 'ottoman', label: 'Štip',
+        note: 'Ottomans flee this way, 24 October 1912' },
+    } },
+  { dir: '025-lule-burgas', id: 'lule-burgas',
+    battle: 'lule-burgas-1912',
+    routes: ['ottoman-eastern-army-1912'],
+    routeFiles: {
       // the stations of 040.9 and 040.13; the path between them follows the road from Lüleburgaz by Çorlu to Çatalca
       'ottoman-eastern-army-1912': route('The Ottoman Eastern Army falls back from Kırklareli by Lüleburgaz to the Çatalca lines, October – November 1912', 'ottoman',
         [P.kirkKilisse, [27.30, 41.58], P.luleBurgas, [27.58, 41.28], P.corlu, P.silivriRoad, P.catalca]),
@@ -71,14 +88,11 @@ const pages = [
     markers: {
       'kirk-kilisse': { lnglat: P.kirkKilisse, icon: 'flag', color: 'bulgaria', label: 'Kırklareli',
         note: 'Bulgarian Third Army takes the abandoned town, Oct 1912' },
-      'kumanovo': { lnglat: P.kumanovo, icon: 'swords', color: 'serbia', label: 'Kumanovo', rank: 1,
-        note: 'Serbs break the Vardar Army, 23–24 October 1912' },
       'lule-burgas': { lnglat: P.luleBurgas, icon: 'swords', color: 'bulgaria', label: 'Lüleburgaz', rank: 1,
         note: 'Bulgarians win, 28 October – 2 November 1912' },
       'adrianople-1912': { lnglat: P.adrianople, icon: 'shield', color: 'ottoman', label: 'Edirne',
         image: 'adrianople-siege-1912', note: 'Besieged by the Bulgarian Second Army, autumn 1912' },
-      'skopje-1912': { lnglat: P.skopje, icon: 'flag', color: 'serbia', label: 'Skopje',
-        note: 'Serbian First Army enters, 26 October 1912' },
+      'constantinople-1912': 'shared',
     } },
   { dir: '030-salonika-and-chataldzha', id: 'salonika-and-chataldzha',
     routes: [], routeFiles: {},

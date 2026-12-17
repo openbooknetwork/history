@@ -326,6 +326,10 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Pınarhisar | whole story; also Bunarhisar | Pınarhisar, Kırklareli Province, Turkey | 040 (040.9) | Buni Hisar |
 | Çorlu | whole story | Çorlu, Tekirdağ Province, Turkey | 040 (040.9) | Chorlu, Tchorlou |
 | Kumanovo | whole story | Kumanovo, North Macedonia | 040 (040.10) |  |
+| Vranje | whole story | Vranje, Serbia | 040 (040.59) |  |
+| Preševo | whole story | Preševo, Serbia | 040 (040.59) |  |
+| Pristina | whole story | Pristina, Kosovo | 040 (040.59) | Priština |
+| Ovče Pole | whole story | the plateau between Štip, Veles and Sveti Nikole, North Macedonia | 040 (040.59) |  |
 | Vardar | whole story | Vardar River, North Macedonia and Greece | 040 (040.10) |  |
 | Zebrnjak | whole story | Zebrnjak, near Kumanovo, North Macedonia | 040 (040.11) |  |
 | Skopje | whole story | Skopje, North Macedonia | 040 (040.11) | Üsküb, Uskub |

@@ -64,7 +64,7 @@ Order: the pages run in time order, and so do the sections. A treaty, an army or
 shown as it stands at the page's own date: section 050 opens in December 1913 and shows the armies and the plans
 as they stood that winter, and does not go back to the years in which they were made.
 
-Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
+Size: 40 pages in 7 sections. The owner's limit for a story of this war is 50.
 
 ## Sections
 
@@ -145,7 +145,7 @@ Size: 39 pages in 7 sections. The owner's limit for a story of this war is 50.
 
 **Battles:** Kumanovo (card), Lule Burgas (card), the Bregalnica (card)
 
-**Pages:** 7
+**Pages:** 8
 
 ### 050 the-armies-and-the-plans, December 1913 – June 1914
 

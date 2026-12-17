@@ -12,21 +12,31 @@
   rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8"]
   markers: [sofia-1912, belgrade-1912, athens, cetinje-1912, constantinople-1912, skopje]
   battles: []
-- id: kumanovo-and-lule-burgas
-  title: "Kumanovo and Lule Burgas"
-  date: "October – November 1912"
+- id: kumanovo
+  title: "Kumanovo"
+  date: "October 1912"
   when: 1912-10-23
   tells: >-
-    In Thrace the Bulgarian First and Third Armies win a victory at Kirk Kilisse over the Ottoman Eastern Army,
-    which falls back towards Lule Burgas, and the Bulgarian Third Army takes the town. In Macedonia
-    the Serbian First Army breaks the Ottoman Vardar Army at Kumanovo on 23–24 October, and enters Skopje on 26
-    October. The Bulgarians win at Lule Burgas, 28 October – 2 November, the Ottomans fall back to the Chataldzha
-    lines before Constantinople, and the Bulgarian Second Army besieges Adrianople. Hall calls Lule Burgas the largest
-    battle in Europe between 1871 and 1914.
-  rests_on: ["040.9", "040.10", "040.11", "040.12", "040.13", "040.14", "040.15", "040.53", "040.58"]
-  markers: [kirk-kilisse, kumanovo, lule-burgas, adrianople-1912, skopje-1912]
+    Serbia sends three armies to close on the Ottomans in Macedonia. At Kumanovo, on 23–24 October, the Ottoman
+    Vardar Army of Zeki Pasha attacks the Serbian First Army of Crown Prince Alexander, surprises its command and is
+    broken. The Ottomans give up Skopje, and the Serbs enter it on 26 October.
+  rests_on: ["040.10", "040.11", "040.12", "040.53", "040.59", "040.60", "040.61", "040.62"]
+  markers: [pristina-1912, kumanovo, skopje-1912, stip-1912]
   battles:
     - { id: kumanovo-1912, phases: false }
+- id: lule-burgas
+  title: "Lule Burgas"
+  date: "October – November 1912"
+  when: 1912-10-28
+  tells: >-
+    In Thrace the Bulgarian First and Third Armies have won a victory at Kirk Kilisse over the Ottoman Eastern Army,
+    which has fallen back towards Lule Burgas, and the Bulgarian Third Army has taken the town. The Bulgarians win
+    again at Lule Burgas, 28 October – 2 November, the largest battle in Europe since the war of 1870–71, while Russia
+    urges them to halt in time. The Ottomans fall back to the Chataldzha lines before Constantinople, and the
+    Bulgarian Second Army besieges Adrianople.
+  rests_on: ["040.9", "040.13", "040.14", "040.15", "040.53", "040.58", "040.62", "040.63", "040.64", "040.65", "040.66"]
+  markers: [kirk-kilisse, lule-burgas, adrianople-1912, constantinople-1912]
+  battles:
     - { id: lule-burgas-1912, phases: false }
 - id: salonika-and-chataldzha
   title: "Thessaloniki and the Çatalca Lines"

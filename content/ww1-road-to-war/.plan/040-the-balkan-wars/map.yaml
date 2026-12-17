@@ -17,16 +17,34 @@ the-balkan-league:
     Shar Mountains: "Serbia's share lay north of them (040.3), a name in the text."
     St Petersburg: "Off the frame. Russia's hand is told in the text."
     Ouchy: "Off the frame. The peace with Italy is a clause (040.8)."
-kumanovo-and-lule-burgas:
-  bbox: [20.5, 40.3, 29.5, 43.5]
-  zones: [ottoman-1912, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1878]
+kumanovo:
+  bbox: [20.6, 41.6, 22.8, 42.8]
+  zones: [ottoman-1912, bulgaria-1885, serbia-1878, romania-1878]
   routes:
     - id: serbian-first-army-1912
       family: serbia
-      stations: [Kumanovo, Skopje]
-      passage: "Battle_of_Kumanovo.wiki, Battle, 24 October, and Aftermath and legacy"
+      stations: [Vranje, Preševo, Kumanovo, Skopje]
+      passage: "Battle_of_Kumanovo.wiki, Background; Prelude; Battle, 24 October; Aftermath and legacy"
       basis: sourced
-      why: "The First Army takes Kumanovo on 24 October and enters Skopje on 26 October (040.11). The line between the two towns is drawn straight."
+      why: "The First Army sets out from round Vranje, takes Preševo and reaches Kumanovo on 22 October (040.59), takes the town on 24 October and enters Skopje on 26 October (040.11). The lines between the towns are drawn straight."
+  markers:
+    pristina-1912: { name: Pristina, what: "Serbian Third Army enters, 22 October 1912", basis: sourced, why: "040.59, from Wikipedia alone." }
+    kumanovo: { name: Kumanovo, what: "Serbs break the Vardar Army, 23–24 October 1912", basis: sourced, rank: 1 }
+    skopje-1912: { name: Skopje, what: "Serbian First Army enters, 26 October 1912", basis: sourced, why: "040.11, from Wikipedia alone." }
+    stip-1912: { name: Štip, what: "Ottomans flee this way, 24 October 1912", basis: sourced, why: "040.11, from Wikipedia alone." }
+  unmarked:
+    Macedonia: "The western theatre, a region with no border of its own; Kumanovo and Skopje mark it."
+    Kosovo: "The land the Third Army crosses, which Pristina marks, and the battle of 1389 that Schurman says Kumanovo avenged."
+    Vranje: "The first station of the Serbian route, where the First Army gathered (040.59); the text does not name it."
+    Preševo: "A station of the Serbian route (040.59); the text does not name it."
+    Ovče Pole: "The plateau where the Serbs expected the battle (040.59), a name in the text."
+    Zebrnjak: "The height the Serbs took at Kumanovo; the card stands there."
+    Vardar: "The river the Ottomans could not hold (040.61), a name in the text."
+    Thrace: "Where the main Ottoman army stood (040.62), off the frame's east; the next page shows it."
+lule-burgas:
+  bbox: [26.3, 40.8, 29.1, 42.0]
+  zones: [ottoman-1912, bulgaria-1885, romania-1878]
+  routes:
     - id: ottoman-eastern-army-1912
       family: ottoman
       stations: [Kırklareli, Lüleburgaz, Çatalca]
@@ -35,20 +53,18 @@ kumanovo-and-lule-burgas:
       why: "The Eastern Army gives up Kirk Kilisse, forms its new line at Lule Burgas–Bunarhisar (040.9), and falls back from there to the Çatalca line (040.13). The stations are the sources'; the path between them is drawn by the road east of Edirne."
   markers:
     kirk-kilisse: { name: Kırklareli, what: "Bulgarian victory; the Third Army takes the town, Oct 1912", basis: sourced, why: "040.9: Hall and Schurman give the victory, Wikipedia the town and who took it; no source gives the day, so the note gives the month." }
-    kumanovo: { name: Kumanovo, what: "Serbs break the Vardar Army, 23–24 October 1912", basis: sourced, rank: 1 }
     lule-burgas: { name: Lüleburgaz, what: "Bulgarians win, 28 October – 2 November 1912", basis: sourced, rank: 1 }
     adrianople-1912: { name: Edirne, what: "Besieged by the Bulgarian Second Army, autumn 1912", basis: sourced, why: "040.15 gives the siege and the army, and no day or month: Wikipedia tells it with Kirk Kilisse, before Lule Burgas, so the note gives the season." }
-    skopje-1912: { name: Skopje, what: "Serbian First Army enters, 26 October 1912", basis: sourced, why: "040.11, from Wikipedia alone." }
+    constantinople-1912: { name: Istanbul, basis: sourced, why: "The capital behind the Ottoman army, and the city Russia did not want the Bulgarians to take (040.65). A label with no note, as on the League page." }
   unmarked:
-    Macedonia: "The western theatre, a region with no border of its own; Kumanovo and Skopje mark it."
-    Kosovo: "Named as the battle of 1389 that Schurman says Kumanovo avenged, a name in the text."
     Thrace: "The eastern theatre, a region with no border of its own; Kırklareli, Lüleburgaz and Edirne mark it."
     Pınarhisar: "The north end of the Ottoman line at Lule Burgas, named with the battle; the card stands there."
-    Zebrnjak: "The height the Serbs took at Kumanovo; the positions by division come from Wikipedia alone, and the rules keep them off the map."
-    Štip: "Where part of the Vardar Army fled (040.11), a name in the text."
-    Vardar: "The valley Kumanovo opened (040.10), a name in the text."
+    Sofia: "One end of the road the Bulgarians came by (040.62), off the frame's west."
     Çatalca: "The end of the Ottoman route; the next page marks the lines."
-    Istanbul: "Named as the city behind the Çatalca lines; the next page marks it."
+    Ioannina: "Off the frame: one of the three fortresses that held out (040.15), a name in the text."
+    Shkodër: "As Ioannina."
+    Epirus: "The land of Ioannina, off the frame."
+    Albania: "The land of Shkodër, off the frame."
 salonika-and-chataldzha:
   bbox: [18.8, 38.8, 29.6, 43.6]
   zones: [ottoman-1912-armistice, balkan-league-1912, bulgaria-1885, serbia-1878, montenegro-1878, greece-1881, romania-1878, austria-hungary-1908, italy-1912, russia-1878]

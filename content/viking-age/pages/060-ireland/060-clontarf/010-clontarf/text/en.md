@@ -4,7 +4,7 @@ In 1012 Flaithbertach Ua Néill, king of Cenél nEógain in the north, rises aga
 
 Sigtrygg looks for help overseas and wins Sigurd the Stout, earl of [Orkney](@orkney-1014), and Brodir, a Viking of the [Isle of Man](@man-1014). By one account\* he promises each of them the kingship of Ireland. The fleets of Orkney and Man sail into Dublin in Holy Week 1014.
 
-Brian musters the army of Munster, joined by Máel Sechnaill and two kings of Connacht, Mael Ruanaid Ua hEidhin of Uí Fiachrach Aidhne and Tadhg Ua Cellaigh of Uí Maine, and marches on Dublin. By an account written about a century later\*\*, he sends his men across the Liffey to burn the country north of the town as far as Howth, while Brian, now over seventy, stays behind to pray. On the morning of Good Friday, 23 April, the army of Dublin and Leinster comes out of the town to meet him.
+Brian musters the army of Munster, joined by Máel Sechnaill and two kings of Connacht, Mael Ruanaid Ua hEidhin of Uí Fiachrach Aidhne and Tadhg Ua Cellaigh of Uí Maine, and marches on Dublin. By an account written about a century later,\*\* he sends his men across the Liffey to burn the country north of the town as far as Howth, while Brian, now over seventy, stays behind to pray. On the morning of Good Friday, 23 April, the army of Dublin and Leinster comes out of the town to meet him.
 
 @image clontarf-frazer-2a2f1e
 

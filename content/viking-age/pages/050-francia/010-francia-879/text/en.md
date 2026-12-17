@@ -2,7 +2,7 @@ In 879 a Viking army that has wintered at [Fulham](@fulham-879) on the Thames cr
 
 @image francia-879-coronation-45f8aa
 
-On 3 August 881 Louis III and Carloman defeat the Danes at Saucourt in the Vimeu, west of Abbeville. By one count 9,000 Danes are killed\*, and the Old High German Ludwigslied celebrates the victory. The army turns east to the Meuse and makes a fortified camp at [Asselt](@asselt-882). Over the winter it burns Liège, Maastricht and Tongeren, sets Charlemagne’s palace at Aachen on fire, plunders Cologne, Bonn and the abbey of Prüm and on 5 April 882 takes [Trier](@trier-882).
+On 3 August 881 Louis III and Carloman defeat the Danes at Saucourt in the Vimeu, west of Abbeville. By one count 9,000 Danes are killed,\* and the Old High German Ludwigslied celebrates the victory. The army turns east to the Meuse and makes a fortified camp at [Asselt](@asselt-882). Over the winter it burns Liège, Maastricht and Tongeren, sets Charlemagne’s palace at Aachen on fire, plunders Cologne, Bonn and the abbey of Prüm and on 5 April 882 takes [Trier](@trier-882).
 
 @image francia-879-saucourt-66efce
 

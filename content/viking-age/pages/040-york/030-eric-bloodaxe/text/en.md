@@ -8,7 +8,7 @@ In 947 or 948 they take as their king Eric, son of Harold, whom other accounts\*
 
 @image eric-bloodaxe-penny-784f04
 
-In 954 the Northumbrians expel Eric again. By a 13th-century account, which draws on a lost northern source\*\*, Earl Oswulf betrays him and Maccus, son of Olaf, kills him with his son and his brother at [Stainmore](@stainmore-954), in the pass over the Pennines. Eadred then rules Northumbria through Oswulf as earl, and earls under the English kings govern it from then on.
+In 954 the Northumbrians expel Eric again. By a 13th-century account, which draws on a lost northern source,\*\* Earl Oswulf betrays him and Maccus, son of Olaf, kills him with his son and his brother at [Stainmore](@stainmore-954), in the pass over the Pennines. Eadred then rules Northumbria through Oswulf as earl, and earls under the English kings govern it from then on.
 
 @image eric-bloodaxe-rey-cross-0b76b6
 

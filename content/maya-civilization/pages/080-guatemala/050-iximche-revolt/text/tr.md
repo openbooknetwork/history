@@ -2,7 +2,7 @@ Mayıs 1524’ten itibaren Alvarado Pasifik ovasındaki Pipillere ve Xincalara k
 
 @image iximche-revolt-ruins-d2979d
 
-Alvarado çok geçmeden Kaqchikel krallarından altın ister: her biri 15 peso değerinde 1.000 altın yaprak. Bir Kaqchikel rahibi tanrıların İspanyolları yok edeceğini bildirir ve 28 Ağustos 1524’te Kaqchikeller şehirlerini bırakıp ormanlara ve tepelere çekilir. On gün sonra İspanyollar onlara savaş ilan eder. Kaqchikeller yollara sivri kazıklı çukurlar kazar, bu çukurlarda birçok İspanyol ve atın öldüğü söylenir\*.
+Alvarado çok geçmeden Kaqchikel krallarından altın ister: her biri 15 peso değerinde 1.000 altın yaprak. Bir Kaqchikel rahibi tanrıların İspanyolları yok edeceğini bildirir ve 28 Ağustos 1524’te Kaqchikeller şehirlerini bırakıp ormanlara ve tepelere çekilir. On gün sonra İspanyollar onlara savaş ilan eder. Kaqchikeller yollara sivri kazıklı çukurlar kazar, bu çukurlarda birçok İspanyol ve atın öldüğü söylenir.\*
 
 @image iximche-revolt-quauhquechollan-a57dde
 

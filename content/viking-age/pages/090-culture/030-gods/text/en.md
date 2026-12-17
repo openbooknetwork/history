@@ -1,4 +1,4 @@
-The Norse worship many gods. Odin is the god of war, poetry, runes and the dead, Thor the god of thunder who guards gods and men with his hammer, and Freyr the god of fertility, peace and good harvests. Chieftains and kings lead the sacrifices, the blót, in their halls and at outdoor sites, since religious and secular authority lie in the same hands. Most of the myths survive in Eddic poems and in the Prose Edda\*, written down in Christian Iceland in the 13th century.
+The Norse worship many gods. Odin is the god of war, poetry, runes and the dead, Thor the god of thunder who guards gods and men with his hammer, and Freyr the god of fertility, peace and good harvests. Chieftains and kings lead the sacrifices, the blót, in their halls and at outdoor sites, since religious and secular authority lie in the same hands. Most of the myths survive in Eddic poems and in the Prose Edda,\* written down in Christian Iceland in the 13th century.
 
 @image gods-thor-dc1696
 

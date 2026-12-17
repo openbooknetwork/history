@@ -1,4 +1,4 @@
-By an account compiled in [Kiev](@kiev-882) around 1113\*\*, in 860–862 the Chuds, Slovenes, Krivichs, Meryans and Ves drive the Varangians back over the sea and refuse them tribute. They soon fall to fighting among themselves and invite the Varangians to rule them. Rurik comes in 862 with his brothers Sineus and Truvor, who settle at [Beloozero](@beloozero-862) and [Izborsk](@izborsk-862) and die soon after. One version of it places Rurik first at [Ladoga](@ladoga-862), another at [Novgorod](@novgorod-862), where he rules until his death in 879.
+By an account compiled in [Kiev](@kiev-882) around 1113,\*\* in 860–862 the Chuds, Slovenes, Krivichs, Meryans and Ves drive the Varangians back over the sea and refuse them tribute. They soon fall to fighting among themselves and invite the Varangians to rule them. Rurik comes in 862 with his brothers Sineus and Truvor, who settle at [Beloozero](@beloozero-862) and [Izborsk](@izborsk-862) and die soon after. One version of it places Rurik first at [Ladoga](@ladoga-862), another at [Novgorod](@novgorod-862), where he rules until his death in 879.
 
 @image rurik-oleg-calling-c50d87
 

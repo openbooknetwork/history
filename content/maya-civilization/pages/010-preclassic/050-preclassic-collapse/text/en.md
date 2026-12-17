@@ -2,7 +2,7 @@ Between about AD 100 and 250 building stops at many of the great Preclassic citi
 
 @image preclassic-collapse-mirador-stela-2-c1ec3d
 
-In the highlands and on the Pacific coast, cities stop raising stelae with texts between about AD 100 and 300. Newcomers from the western highlands may lie behind this decline\*\*. At [Kaminaljuyu](@kaminaljuyu-200) the old traditions change at the end of the Preclassic, perhaps with a new population. [Seibal](@seibal-300) on the Pasión River loses most of its people and is almost empty by about AD 300.
+In the highlands and on the Pacific coast, cities stop raising stelae with texts between about AD 100 and 300. Newcomers from the western highlands may lie behind this decline.\*\* At [Kaminaljuyu](@kaminaljuyu-200) the old traditions change at the end of the Preclassic, perhaps with a new population. [Seibal](@seibal-300) on the Pasión River loses most of its people and is almost empty by about AD 300.
 
 @image preclassic-collapse-kaminaljuyu-1890-71b913
 

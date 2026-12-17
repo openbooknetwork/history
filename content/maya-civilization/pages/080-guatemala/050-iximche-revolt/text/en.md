@@ -2,11 +2,11 @@ From May 1524 Alvarado campaigns against the Pipil and the Xinca of the Pacific 
 
 @image iximche-revolt-ruins-d2979d
 
-Alvarado soon demands gold from the Kaqchikel kings, 1,000 leaves of gold worth 15 pesos each. A Kaqchikel priest foretells that the gods will destroy the Spanish, and on 28 August 1524 the Kaqchikel leave their city for the forests and hills. Ten days later the Spanish declare war on them. The Kaqchikel dig pits with sharp stakes on the roads, and many Spaniards and horses are said to die in them\*.
+Alvarado soon demands gold from the Kaqchikel kings, 1,000 leaves of gold worth 15 pesos each. A Kaqchikel priest foretells that the gods will destroy the Spanish, and on 28 August 1524 the Kaqchikel leave their city for the forests and hills. Ten days later the Spanish declare war on them. The Kaqchikel dig pits with sharp stakes on the roads, and many Spaniards and horses are said to die in them.\*
 
 @image iximche-revolt-quauhquechollan-a57dde
 
-On 9 February 1526 sixteen Spanish deserters burn the palace of the Ahpo Xahil and sack the temples. By another count there are sixty\*\*. The Spanish town founded at nearby [Tecpán](@tecpan-1524) suffers constant attacks, and in 1527 the Spanish move their capital to the Almolonga valley, at today’s [Ciudad Vieja](@ciudad-vieja-1527).
+On 9 February 1526 sixteen Spanish deserters burn the palace of the Ahpo Xahil and sack the temples. By another count there are sixty.\*\* The Spanish town founded at nearby [Tecpán](@tecpan-1524) suffers constant attacks, and in 1527 the Spanish move their capital to the Almolonga valley, at today’s [Ciudad Vieja](@ciudad-vieja-1527).
 
 @image iximche-revolt-lienzo-fb0595
 

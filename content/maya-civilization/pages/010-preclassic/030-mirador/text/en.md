@@ -6,7 +6,7 @@ El Mirador grows from the 6th century BC and is at its height from the 3rd centu
 
 @image mirador-la-danta-a7db92
 
-Causeways 2 to 6 m high and 20 to 50 m wide link El Mirador with Nakbe, El Tintal and other cities of the Mirador Basin. Farmers carry mud from the bajos, the seasonal swamps, onto terraced fields of maize, squash, beans and cacao. By one view\*, the more than 45 sites of the basin form the earliest state in Mesoamerica.
+Causeways 2 to 6 m high and 20 to 50 m wide link El Mirador with Nakbe, El Tintal and other cities of the Mirador Basin. Farmers carry mud from the bajos, the seasonal swamps, onto terraced fields of maize, squash, beans and cacao. By one view,\* the more than 45 sites of the basin form the earliest state in Mesoamerica.
 
 @image mirador-jaguar-paw-069470
 

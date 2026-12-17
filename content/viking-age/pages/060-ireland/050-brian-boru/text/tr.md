@@ -2,7 +2,7 @@
 
 @image brian-boru-cashel-775bd5
 
-980’de [Tara](@tara-980) kralı Máel Sechnaill, [Dublin](@dublin-989) ve Adalar Norselerini Tara’da yener. Dublin kralı Amlaíb Cuarán inzivaya çekilmek üzere Iona’ya gider, Máel Sechnaill de Dublin’i üç gün kuşatma altında tutar ve kentte tutulan rehineleri, bir anlatıya göre 2.000 kişiyi\*, alıp götürür. 989’da kenti yirmi gece yeniden kuşatma altına alır ve ele geçirir.
+980’de [Tara](@tara-980) kralı Máel Sechnaill, [Dublin](@dublin-989) ve Adalar Norselerini Tara’da yener. Dublin kralı Amlaíb Cuarán inzivaya çekilmek üzere Iona’ya gider, Máel Sechnaill de Dublin’i üç gün kuşatma altında tutar ve kentte tutulan rehineleri, bir anlatıya göre 2.000 kişiyi,\* alıp götürür. 989’da kenti yirmi gece yeniden kuşatma altına alır ve ele geçirir.
 
 982’den itibaren Brian ile Máel Sechnaill çoğunlukla Leinster’da birbirleriyle savaşır, sonunda 997’de [Clonfert’te](@clonfert-997) buluşup İrlanda’yı paylaşırlar: güney Brian’ın, kuzey Máel Sechnaill’in olur. 999’un sonunda Leinster ve Dublin Brian’a karşı ayaklanır. 30 Aralık’ta Brian ile Máel Sechnaill, Leinster kralı Máel Mórda ile Dublin kralı İpek Sakallı Sigtrygg’i büyük olasılıkla Lyons Tepesi yakınındaki Glenmama’da yener. 1 Ocak 1000’de Brian’ın ordusu Dublin’i ve yanındaki Thor korusunu yakar.
 

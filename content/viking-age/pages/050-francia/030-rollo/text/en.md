@@ -1,4 +1,4 @@
-Rollo leads the Danes who have settled on the lower Seine around [Rouen](@rouen-911). An account written about a century later for Rollo’s grandson calls him a Dane\*, while other accounts\*\* make him Hrólfr, son of the jarl of Møre in western Norway. His earliest well attested appearance is among the leaders of the Danes at the siege of Paris in 885–886.
+Rollo leads the Danes who have settled on the lower Seine around [Rouen](@rouen-911). An account written about a century later for Rollo’s grandson calls him a Dane,\* while other accounts\*\* make him Hrólfr, son of the jarl of Møre in western Norway. His earliest well attested appearance is among the leaders of the Danes at the siege of Paris in 885–886.
 
 @image rollo-roll-673524
 

@@ -1,4 +1,4 @@
-V. Karl, Grijalva ve Cortés seferlerine katılmış olan Francisco de Montejo’yu 8 Aralık 1526’da Yucatán adelantadosu atar. Montejo Haziran 1527’de dört gemiyle İspanya’dan yola çıkar. Yanındakiler 400 kişi ya da mürettebat dışında 250 askerdir\*. Eylül sonunda [Cozumel’e](@cozumel-1527) varır ve adanın beyi Aj Naum Pat onu barışla karşılar.
+V. Karl, Grijalva ve Cortés seferlerine katılmış olan Francisco de Montejo’yu 8 Aralık 1526’da Yucatán adelantadosu atar. Montejo Haziran 1527’de dört gemiyle İspanya’dan yola çıkar. Yanındakiler 400 kişi ya da mürettebat dışında 250 askerdir.\* Eylül sonunda [Cozumel’e](@cozumel-1527) varır ve adanın beyi Aj Naum Pat onu barışla karşılar.
 
 @image montejo-1527-san-gervasio-c7d744
 

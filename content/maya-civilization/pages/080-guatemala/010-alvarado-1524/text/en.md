@@ -8,7 +8,7 @@ Alvarado leaves Tenochtitlan between late November and December 1523 with about 
 
 The army follows the Pacific coast unopposed as far as the [Samalá River](@samala-1524), on the edge of the K'iche' kingdom. A K'iche' army fails to stop the crossing, and the conquistadors plunder the settlements beyond the river. On 8 February 1524 they storm Xetulul, which the Mexican allies call Zapotitlán. K'iche' archers wound many of the attackers, and the army camps in the town’s marketplace.
 
-Alvarado reports the campaign to Cortés in four letters, two of which survive. Spanish, Tlaxcalan and Kaqchikel accounts tell it too\*.
+Alvarado reports the campaign to Cortés in four letters, two of which survive. Spanish, Tlaxcalan and Kaqchikel accounts tell it too.\*
 
 @image alvarado-1524-bernal-diaz-25e166
 

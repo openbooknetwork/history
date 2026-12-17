@@ -2,7 +2,7 @@ MS 100 ile 250 dolayları arasında Preklasik dönemin büyük kentlerinin çoğ
 
 @image preclassic-collapse-mirador-stela-2-c1ec3d
 
-Dağlık bölgede ve Büyük Okyanus kıyısında kentler MS 100 ile 300 dolayları arasında yazılı steller dikmeyi bırakır. Bu gerilemenin ardında batıdaki dağlık bölgeden gelen yeni topluluklar olabilir\*\*. [Kaminaljuyu’da](@kaminaljuyu-200) eski gelenekler Preklasik dönemin sonunda, belki de yeni bir nüfusla birlikte değişir. Pasión Irmağı kıyısındaki [Seibal](@seibal-300) nüfusunun çoğunu yitirir ve MS 300 dolayında neredeyse boşalmıştır.
+Dağlık bölgede ve Büyük Okyanus kıyısında kentler MS 100 ile 300 dolayları arasında yazılı steller dikmeyi bırakır. Bu gerilemenin ardında batıdaki dağlık bölgeden gelen yeni topluluklar olabilir.\*\* [Kaminaljuyu’da](@kaminaljuyu-200) eski gelenekler Preklasik dönemin sonunda, belki de yeni bir nüfusla birlikte değişir. Pasión Irmağı kıyısındaki [Seibal](@seibal-300) nüfusunun çoğunu yitirir ve MS 300 dolayında neredeyse boşalmıştır.
 
 @image preclassic-collapse-kaminaljuyu-1890-71b913
 

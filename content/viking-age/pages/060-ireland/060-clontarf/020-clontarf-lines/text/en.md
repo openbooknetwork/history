@@ -1,4 +1,4 @@
-By one account\*, the army of Dublin marches out at dawn and is joined at Clontarf by the fleet in Dublin Bay, which comes in on the morning high tide. The Vikings from overseas under Brodir, Sigurd and a champion called Plait form the front, followed by the men of Dublin under Sigtrygg’s brother Dubgall and Gilla Ciaráin, and then by the Leinstermen under [Máel Mórda](@clontarf-lines-mael-morda). Sigtrygg stays in Dublin with enough men to hold it and watches the battle from the walls with his wife Sláine, [Brian’s](@clontarf-lines-brian) daughter.
+By one account,\* the army of Dublin marches out at dawn and is joined at Clontarf by the fleet in Dublin Bay, which comes in on the morning high tide. The Vikings from overseas under Brodir, Sigurd and a champion called Plait form the front, followed by the men of Dublin under Sigtrygg’s brother Dubgall and Gilla Ciaráin, and then by the Leinstermen under [Máel Mórda](@clontarf-lines-mael-morda). Sigtrygg stays in Dublin with enough men to hold it and watches the battle from the walls with his wife Sláine, [Brian’s](@clontarf-lines-brian) daughter.
 
 @image clontarf-lines-1905-a990ab
 

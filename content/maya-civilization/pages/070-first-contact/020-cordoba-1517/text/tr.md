@@ -1,6 +1,6 @@
 Francisco Hernández de Córdoba 8 Şubat 1517’de iki gemi, bir brigantin ve aralarında Bernal Díaz del Castillo’nun da bulunduğu 110 kadar adamla Küba’dan yola çıkar. Küba valisi Diego Velázquez de Cuéllar’ın da payı olan bu girişimin amacı yeni topraklar keşfetmek ve köle toplamaktır. Kılavuz, Kolomb’la birlikte denize açılmış olan Antón de Alaminos’tur.
 
-İspanyollar gemilerden iki fersah içeride büyük bir kent görür ve ona Gran Cairo adını verirler. Kent bir anlatıya göre Catoche Burnu’nda, bir başkasına göre ise [Isla Mujeres’tedir](@isla-mujeres-1517)\*. 4 Mart’ta on büyük kano gemilere yanaşır. Ertesi gün Maya önderi İspanyolları karaya çıkarmak için on iki kanoyla geri gelir.
+İspanyollar gemilerden iki fersah içeride büyük bir kent görür ve ona Gran Cairo adını verirler. Kent bir anlatıya göre Catoche Burnu’nda, bir başkasına göre ise [Isla Mujeres’tedir](@isla-mujeres-1517).\* 4 Mart’ta on büyük kano gemilere yanaşır. Ertesi gün Maya önderi İspanyolları karaya çıkarmak için on iki kanoyla geri gelir.
 
 @image cordoba-1517-catoche-d4d37a
 

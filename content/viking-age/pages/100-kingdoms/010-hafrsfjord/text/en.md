@@ -1,4 +1,4 @@
-The Battle of Hafrsfjord is fought between 872 and 900, by most reckonings in the 880s. The traditional year 872 comes from a count back from the Battle of Svolder in a later account\*, made in the 1830s, and Norway celebrated a thousand years as a kingdom on that basis in 1872. The only account from Harald’s own time is a poem attributed to his court poet\*\*, which tells of his victory at Hafrsfjord over Kjotve the Rich and Haklang.
+The Battle of Hafrsfjord is fought between 872 and 900, by most reckonings in the 880s. The traditional year 872 comes from a count back from the Battle of Svolder in a later account,\* made in the 1830s, and Norway celebrated a thousand years as a kingdom on that basis in 1872. The only account from Harald’s own time is a poem attributed to his court poet,\*\* which tells of his victory at Hafrsfjord over Kjotve the Rich and Haklang.
 
 @image hafrsfjord-flateyjarbok-5d08fd
 

@@ -8,7 +8,7 @@ Alvarado Kasım sonu ile Aralık 1523 arasında yaklaşık 200 Tlaxcalalı ve Ch
 
 Ordu, K'iche' krallığının sınırındaki [Samalá Nehri’ne](@samala-1524) kadar Pasifik kıyısı boyunca karşı koyan olmadan ilerler. Bir K'iche' ordusu geçişi engelleyemez ve konkistadorlar nehrin ötesindeki yerleşimleri yağmalar. 8 Şubat 1524’te Meksikalı müttefiklerin Zapotitlán dediği Xetulul’e saldırıp kasabayı alırlar. K'iche' okçuları saldıranların çoğunu yaralar, ordu kasabanın pazar yerinde kamp kurar.
 
-Alvarado seferi Cortés’e dört mektupla bildirir, bunların ikisi günümüze ulaşır. İspanyol, Tlaxcalalı ve Kaqchikel anlatıları da olayları kendi açılarından aktarır\*.
+Alvarado seferi Cortés’e dört mektupla bildirir, bunların ikisi günümüze ulaşır. İspanyol, Tlaxcalalı ve Kaqchikel anlatıları da olayları kendi açılarından aktarır.\*
 
 @image alvarado-1524-bernal-diaz-25e166
 

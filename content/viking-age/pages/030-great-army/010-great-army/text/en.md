@@ -1,4 +1,4 @@
-In 865 a large Danish army lands in East Anglia. It is called the *mycel hæþen here*, the great heathen army\*, and later sources name Ivar the Boneless, Ubba and Halfdan among its leaders. The East Angles make peace and supply the army with horses, and it winters in their kingdom. Modern estimates of its size range from under a thousand men to a few thousand.
+In 865 a large Danish army lands in East Anglia. It is called the *mycel hæþen here*, the great heathen army,\* and later sources name Ivar the Boneless, Ubba and Halfdan among its leaders. The East Angles make peace and supply the army with horses, and it winters in their kingdom. Modern estimates of its size range from under a thousand men to a few thousand.
 
 @image great-army-fleet-d7b9c3
 

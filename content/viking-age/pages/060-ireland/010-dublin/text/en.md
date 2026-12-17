@@ -6,7 +6,7 @@ In 841 they build fortified ship camps, longphorts in Irish, at [Linn Duachaill]
 
 @image dublin-donnybrook-190b34
 
-In 851 a new group arrives, called the Dubgaill\*, the “dark foreigners”, as against the Finngaill, the “fair foreigners” already in Ireland. The Dubgaill kill many Finngaill at Dublin, plunder their camp and raid Linn Duachaill. In 852, by one account\*, the Finngaill bring 160 ships against them at [Snám Aignech](@carlingford-852), now Carlingford Lough, and after three days of fighting abandon their ships to the Dubgaill. The two names were long read as Norwegians and Danes, and many now read them as the settlers already in Ireland and the newcomers.
+In 851 a new group arrives, called the Dubgaill,\* the “dark foreigners”, as against the Finngaill, the “fair foreigners” already in Ireland. The Dubgaill kill many Finngaill at Dublin, plunder their camp and raid Linn Duachaill. In 852, by one account,\* the Finngaill bring 160 ships against them at [Snám Aignech](@carlingford-852), now Carlingford Lough, and after three days of fighting abandon their ships to the Dubgaill. The two names were long read as Norwegians and Danes, and many now read them as the settlers already in Ireland and the newcomers.
 
 In 853 Amlaíb, “son of the king of Lochlann”, comes to Ireland. By the same account the foreigners of Ireland submit to him and he takes tribute from the Irish. He is called the first king of Dublin. Lochlann is often read as Norway, and by several readings as the Norse lands in the Scottish islands.
 

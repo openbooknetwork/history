@@ -1,4 +1,4 @@
-In 795 an Irish account records "the burning of Rechru by heathens"\*, the first Viking raid on Ireland. Rechru is identified with [Rathlin](@rathlin-795) off the coast of Antrim or with [Lambay](@lambay-795) north of Dublin. In the same year raiders strike [Iona](@iona-795), the monastery founded by Columba off the Isle of Mull, and [Inishmurray](@inishmurray-795) off the coast of Sligo. They probably come from the fjords of western Norway by Shetland and Orkney and down the Atlantic coast of Scotland.
+In 795 an Irish account records "the burning of Rechru by heathens",\* the first Viking raid on Ireland. Rechru is identified with [Rathlin](@rathlin-795) off the coast of Antrim or with [Lambay](@lambay-795) north of Dublin. In the same year raiders strike [Iona](@iona-795), the monastery founded by Columba off the Isle of Mull, and [Inishmurray](@inishmurray-795) off the coast of Sligo. They probably come from the fjords of western Norway by Shetland and Orkney and down the Atlantic coast of Scotland.
 
 @image iona-abbey-c74536
 

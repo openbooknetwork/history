@@ -8,7 +8,7 @@ The Normans cross on 27 September and land at Pevensey in Sussex the next day, t
 
 The English army fights on foot: the king’s housecarls in mail, most of them with two-handed axes, and the fyrd, the levies of the shires. About half of William’s army is infantry, a quarter cavalry and a quarter archers and crossbowmen. Most modern estimates put each army at 7,000 to 8,000 men, with a range of 5,000 to 13,000 for the English and up to 12,000 for the Normans.
 
-The field lies about 11 km north of Hastings, between Caldbec Hill to the north and Telham Hill to the south, in wooded country with a marsh nearby. One account calls it the battle “at the hoary apple tree”, and a later one names it Senlac\*, perhaps from the stream that crosses the field. Most accounts place the English on the ridge where Battle Abbey now stands, and some recent ones on Caldbec Hill.
+The field lies about 11 km north of Hastings, between Caldbec Hill to the north and Telham Hill to the south, in wooded country with a marsh nearby. One account calls it the battle “at the hoary apple tree”, and a later one names it Senlac,\* perhaps from the stream that crosses the field. Most accounts place the English on the ridge where Battle Abbey now stands, and some recent ones on Caldbec Hill.
 
 @image hastings-field-c9e465
 

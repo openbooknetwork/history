@@ -2,7 +2,7 @@ Norse settlers come to Orkney and Shetland in the late 8th and early 9th centuri
 
 @image orkney-birsay-2f9e8a
 
-By an account written down in Iceland in the early 13th century\*, Harald Fairhair, king of Norway, takes the Northern Isles about 875 and gives them as an earldom to Rognvald of Møre. Rognvald passes them to his brother Sigurd the Mighty, earl until about 892, who wins Caithness and Sutherland on the Scottish mainland together with Thorstein the Red. Rognvald’s son Torf-Einarr, earl from about 895 to 910, founds the line of earls that rules Orkney for centuries. By one view the story of Harald’s voyage is modelled on the expeditions of Magnus Barefoot two centuries later.
+By an account written down in Iceland in the early 13th century,\* Harald Fairhair, king of Norway, takes the Northern Isles about 875 and gives them as an earldom to Rognvald of Møre. Rognvald passes them to his brother Sigurd the Mighty, earl until about 892, who wins Caithness and Sutherland on the Scottish mainland together with Thorstein the Red. Rognvald’s son Torf-Einarr, earl from about 895 to 910, founds the line of earls that rules Orkney for centuries. By one view the story of Harald’s voyage is modelled on the expeditions of Magnus Barefoot two centuries later.
 
 @image orkney-flatey-abb55e
 

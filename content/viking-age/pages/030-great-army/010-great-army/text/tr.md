@@ -1,4 +1,4 @@
-865’te büyük bir Dan ordusu Doğu Anglia’ya çıkar. Bu ordu *mycel hæþen here*, yani büyük pagan ordusu diye anılır\*, daha sonraki kaynaklar da komutanları arasında Kemiksiz İvar, Ubba ve Halfdan’ı sayar. Doğu Angllar barış yapıp orduya at verir, ordu da kışı onların krallığında geçirir. Günümüz tahminlerine göre ordunun mevcudu bin kişinin altından birkaç bin kişiye kadar değişir.
+865’te büyük bir Dan ordusu Doğu Anglia’ya çıkar. Bu ordu *mycel hæþen here*, yani büyük pagan ordusu diye anılır,\* daha sonraki kaynaklar da komutanları arasında Kemiksiz İvar, Ubba ve Halfdan’ı sayar. Doğu Angllar barış yapıp orduya at verir, ordu da kışı onların krallığında geçirir. Günümüz tahminlerine göre ordunun mevcudu bin kişinin altından birkaç bin kişiye kadar değişir.
 
 @image great-army-fleet-d7b9c3
 

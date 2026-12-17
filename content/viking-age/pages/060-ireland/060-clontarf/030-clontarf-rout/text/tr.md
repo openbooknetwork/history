@@ -6,7 +6,7 @@ Aynı anlatıya göre [Murchad](@clontarf-rout-murchad), Orkney kontu [Sigurd’
 
 @image clontarf-rout-armagh-c048e2
 
-Ölenler arasında Brian, Murchad, Toirdelbach, Máel Mórda ve Sigurd vardır\*\*, günümüz tahminleri ölü sayısını 7.000 ile 10.000 arasında verir. Brian Armagh’ta gömülür. Máel Sechnaill 1022’deki ölümüne kadar yeniden yüksek kral olur, Sigtrygg de 1036’ya kadar Dublin kralı kalır.
+Ölenler arasında Brian, Murchad, Toirdelbach, Máel Mórda ve Sigurd vardır,\*\* günümüz tahminleri ölü sayısını 7.000 ile 10.000 arasında verir. Brian Armagh’ta gömülür. Máel Sechnaill 1022’deki ölümüne kadar yeniden yüksek kral olur, Sigtrygg de 1036’ya kadar Dublin kralı kalır.
 
 ### Notlar
 

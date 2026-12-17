@@ -1,4 +1,4 @@
-Charles V names Francisco de Montejo, a veteran of the Grijalva and Cortés expeditions, adelantado of Yucatán on 8 December 1526. Montejo sails from Spain in June 1527 with four ships and 400 men, or 250 soldiers besides the crews\*. In late September he reaches [Cozumel](@cozumel-1527), where the lord Aj Naum Pat receives him in peace.
+Charles V names Francisco de Montejo, a veteran of the Grijalva and Cortés expeditions, adelantado of Yucatán on 8 December 1526. Montejo sails from Spain in June 1527 with four ships and 400 men, or 250 soldiers besides the crews.\* In late September he reaches [Cozumel](@cozumel-1527), where the lord Aj Naum Pat receives him in peace.
 
 @image montejo-1527-san-gervasio-c7d744
 

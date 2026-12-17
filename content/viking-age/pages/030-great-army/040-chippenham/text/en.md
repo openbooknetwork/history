@@ -6,7 +6,7 @@ Alfred escapes with a small band into the woods and the moors of Somerset. At Ea
 
 @image chippenham-athelney-2a5f03
 
-That winter a brother of Ivar and Halfdan, named Ubba in later sources, sails with 23 ships from Dyfed, where his army has wintered, to Devon. He besieges a fort called Cynwit, where Odda, ealdorman of Devon, and his men have taken refuge with little food or water. By one account\*\*\* the West Saxons break out at dawn and overwhelm the Danes, who lose their leader, 840 men by one count\*, and the war banner called the Raven. The site of the fort is probably Countisbury Hill on the north coast of Devon.
+That winter a brother of Ivar and Halfdan, named Ubba in later sources, sails with 23 ships from Dyfed, where his army has wintered, to Devon. He besieges a fort called Cynwit, where Odda, ealdorman of Devon, and his men have taken refuge with little food or water. By one account\*\*\* the West Saxons break out at dawn and overwhelm the Danes, who lose their leader, 840 men by one count,\* and the war banner called the Raven. The site of the fort is probably Countisbury Hill on the north coast of Devon.
 
 @image chippenham-wind-hill-fb1f15
 

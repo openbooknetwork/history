@@ -6,7 +6,7 @@ In 1102 Magnus returns to Man and Ireland. He marries Sigurd to a daughter of th
 
 @image largs-eirspennill-22c227
 
-In 1263 Haakon IV answers a Scottish attack on Skye by leading to the Hebrides the largest fleet, by one account\*, ever to sail from Norway. On the night of 30 September a storm drives some of his ships ashore at Largs on the Firth of Clyde. On 2 October the Scottish army attacks the Norwegians guarding them, about 200 on a mound and 700 to 800 on the beach by one count\*, and drives them back to their ships. Haakon withdraws to Orkney and dies at [Kirkwall](@kirkwall-1263) in December.
+In 1263 Haakon IV answers a Scottish attack on Skye by leading to the Hebrides the largest fleet, by one account,\* ever to sail from Norway. On the night of 30 September a storm drives some of his ships ashore at Largs on the Firth of Clyde. On 2 October the Scottish army attacks the Norwegians guarding them, about 200 on a mound and 700 to 800 on the beach by one count,\* and drives them back to their ships. Haakon withdraws to Orkney and dies at [Kirkwall](@kirkwall-1263) in December.
 
 @image largs-hole-8b9f46
 

@@ -1,4 +1,4 @@
-795’te bir İrlanda anlatısı "Rechru’nun putperestlerce yakılışını" kaydeder\*, bu İrlanda’ya yapılan ilk Viking baskınıdır. Rechru, Antrim kıyısı açığındaki [Rathlin](@rathlin-795) ya da Dublin’in kuzeyindeki [Lambay](@lambay-795) adası olarak tanımlanır. Aynı yıl akıncılar, Mull Adası açığında Columba’nın kurduğu [Iona](@iona-795) manastırına ve Sligo kıyısı açığındaki [Inishmurray’e](@inishmurray-795) saldırır. Büyük olasılıkla batı Norveç fiyortlarından Shetland ve Orkney üzerinden, İskoçya’nın Atlantik kıyısı boyunca gelirler.
+795’te bir İrlanda anlatısı "Rechru’nun putperestlerce yakılışını" kaydeder,\* bu İrlanda’ya yapılan ilk Viking baskınıdır. Rechru, Antrim kıyısı açığındaki [Rathlin](@rathlin-795) ya da Dublin’in kuzeyindeki [Lambay](@lambay-795) adası olarak tanımlanır. Aynı yıl akıncılar, Mull Adası açığında Columba’nın kurduğu [Iona](@iona-795) manastırına ve Sligo kıyısı açığındaki [Inishmurray’e](@inishmurray-795) saldırır. Büyük olasılıkla batı Norveç fiyortlarından Shetland ve Orkney üzerinden, İskoçya’nın Atlantik kıyısı boyunca gelirler.
 
 @image iona-abbey-c74536
 

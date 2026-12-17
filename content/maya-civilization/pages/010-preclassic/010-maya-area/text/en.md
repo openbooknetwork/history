@@ -6,7 +6,7 @@ The area has three parts. The highlands are a band of volcanoes, ranges and vall
 
 @image maya-area-usumacinta-d2b584
 
-The Mayan languages go back to one language, Proto-Mayan, probably spoken in the [Cuchumatanes](@cuchumatanes-2000bc) highlands of Guatemala. By one classification\*, the first split comes around 2200 BC, when Huastecan speakers move northwest along the Gulf coast. About 30 Mayan languages are spoken today.
+The Mayan languages go back to one language, Proto-Mayan, probably spoken in the [Cuchumatanes](@cuchumatanes-2000bc) highlands of Guatemala. By one classification,\* the first split comes around 2200 BC, when Huastecan speakers move northwest along the Gulf coast. About 30 Mayan languages are spoken today.
 
 @image maya-area-cenote-f1ab16
 

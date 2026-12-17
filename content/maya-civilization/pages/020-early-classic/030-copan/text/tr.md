@@ -6,7 +6,7 @@ K'inich Yax K'uk' Mo' Copán’da biri Teotihuacan’ın talud-tablero üslubund
 
 @image copan-yax-kuk-mo-f22100
 
-Aynı dönemde Copán’ın 130 km güneyinde, El Salvador’daki [Ilopango](@ilopango-431) volkanı patlar. Volkan 37 ile 82 km³ arasında kül ve kaya püskürtür, bu son 7.000 yılın en büyük patlamalarından biridir, piroklastik akıntıları Maya yerleşimlerini yıkar. Radyokarbon tarihleri patlamayı 410 ile 535 arasına koyar, buz çekirdekleri ise MS 431 dolayına\*.
+Aynı dönemde Copán’ın 130 km güneyinde, El Salvador’daki [Ilopango](@ilopango-431) volkanı patlar. Volkan 37 ile 82 km³ arasında kül ve kaya püskürtür, bu son 7.000 yılın en büyük patlamalarından biridir, piroklastik akıntıları Maya yerleşimlerini yıkar. Radyokarbon tarihleri patlamayı 410 ile 535 arasına koyar, buz çekirdekleri ise MS 431 dolayına.\*
 
 @image copan-ilopango-a2bd0b
 

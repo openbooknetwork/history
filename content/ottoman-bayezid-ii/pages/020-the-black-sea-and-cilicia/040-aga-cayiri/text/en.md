@@ -5,3 +5,7 @@ Hersekzade plans to block the Mamluks near [İskenderun](@iskenderun-1488), wher
 In mid-August 1488 the two armies meet at Ağa Çayırı, on the plain between Adana and Tarsus. The Ottomans arrive late, and the Mamluks attack at once. At first the Ottomans hold. Then the line cracks: once the Anatolian troops on the right have given way, the Karaman contingent on the left takes flight as well. The Janissaries stand for a long time, but they too give way. By one account Azbak, thinking he has lost, begins to pull back late in the day and returns next morning to find the Ottomans gone. Hadım Ali Pasha's army falls back to Ereğli and leaves its guns on the field.
 
 Azbak lays siege to [Adana](@adana-1488), which holds out for the sultan until its powder store blows up, by one account on 1 April 1489. Karagöz Pasha, the first to flee, is put to death in Istanbul. Alaüddevle of Dulkadir goes over to the Mamluks and marries a daughter to Azbak's son; the accounts differ on whether he changes sides before the campaign or after the Mamluk victories. The war drags on with no decision, though the Mamluks have the better of it in Cilicia.
+
+### Notes
+
+\* Figures: Fisher.

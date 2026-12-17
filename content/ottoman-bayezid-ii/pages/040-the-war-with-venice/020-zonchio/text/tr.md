@@ -7,3 +7,7 @@ Sonra Loredan ile Alban d’Armer büyük gemilerini, Kemal Reis’inki sandıkl
 Zanta’da XII. Louis’nin gönderdiği bir Fransız filosu Venediklilere katılır ve İnebahtı’ya giden körfezin yolunu kesmek için Chlemoutsi (Holomiç) açıklarında beklerler. Osmanlı donanması kıyıya sokulur, ordu da yanı sıra yürür. Venedik ateş gemileri işe yaramaz ve ağustosta üç gün müttefikler saldırır, birkaç kadırga alır ama donanmayı durduramaz. Fransızlar Kefalonya’ya, Venedikliler Zanta’ya gider ve donanma körfeze girer.
 
 Hiçbir yardım kalmayınca İnebahtı ağustos sonunda, anlatıma göre ayın 26’sında, 28’inde ya da 29’unda, yağmalanmadan teslim olur. Bayezid körfezin ağzında, Rio ve Antirrio’da, karşı karşıya iki kale yaptırır. Venedik Grimani’yi zincire vurulmuş olarak eve getirir ve Cres adasına sürgün eder.
+
+### Notlar
+
+\* Rakamlar: 241, 123 ve 24 için Fisher; 270, 130 ve 22 için Zinkeisen; 260 ve 95 için Crowley’e dayanarak Vikipedi; 22 ve d’Armer’in esir düşmesi için ayrıca Vikipedi; 260 ya da 300 için İnalcık; 300 için Iorga; 150 için Hammer.

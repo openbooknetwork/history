@@ -7,3 +7,7 @@ Modon bir rastlantıyla düşer. Dört beş Venedik yardım kadırgası limana d
 [Koron’da](@coron-1500) korkuya kapılan kasabalılar komutanlarının sözünü dinlemez ve 15 Ağustos’ta teslim olur. Navarin, komutanı Modon’un düştüğünden emin olunca teslim olur. Modon’un ve Koron’un gelirleri kutsal şehirlere, Mekke ve Medine’ye verilir. Anabolu dayanır ve sultan kuşatmasından vazgeçer.
 
 Venedik, Yunanistan anakarasındaki başlıca iki toprağını, doğuya giden deniz yollarını gözettiği iki limanı kaybetmiştir. Haber Venedik’e ulaştığında cumhuriyetin yüksek meclislerinden biri gözyaşı döker.
+
+### Notlar
+
+\* Rakamlar: toplar için Miller ve Iorga, gemiler için Fisher; garnizon ve akıbeti için Miller.

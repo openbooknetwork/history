@@ -5,3 +5,7 @@ For about eighteen days Cem rules at Bursa. He sends envoys to his brother, amon
 Cem's commander Gedik Nasuh tries to hold the road from İznik, but Sinan Pasha, beylerbey of Anatolia, drives him back. In June the two armies meet by the river of [Yenişehir](@yenisehir), on the 20th or the 22nd. By one account Cem's chamberlain, whom Bayezid has promised the governorship of Anatolia, leads the best of Cem's men over to the sultan, and this decides the day. The fighting lasts from morning to noon. Then the Turkmens, Karamanids and tribesmen of Cem's army break and run.
 
 Cem is lightly wounded. By the next morning he is at Eskişehir, and a week later back in Konya. He stays only three days. Then he leaves for Egypt with his family, and the road takes him through Tarsus, Adana, [Aleppo](@aleppo-1481), Damascus and Jerusalem. At the end of September 1481 he comes to [Cairo](@cairo-1481), where Qaitbay, sultan of the Mamluks, who rule Egypt and Syria, receives him with honour.
+
+### Notes
+
+\* Figures: Fisher.

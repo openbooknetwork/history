@@ -11,3 +11,7 @@ Early in August 1511 Selim catches up with the sultan's army near [Çorlu](@corl
 The attackers are put at 10,000, or at about 40,000. Selim's men break and scatter, and he loses some 2,000 horsemen. Selim escapes on his fast black horse and rides north to the port of [Pomorie (then Ahyolu)](@ahyolu-1511). About 3,000 of his followers gather there, and on 3 August they take ship for [Feodosia (then Caffa)](@caffa-1511), where his son governs.
 
 @image ahyolu-coast
+
+### Notes
+
+\* Figures: Hammer, after Menavino, for the 10,000 attacked, Söylemez for 40,000; Emecen for the 3,000 on the road, Söylemez for the 1,000 Tatars, Iorga for the light horse; Hammer, after a Venetian report, for their losses.

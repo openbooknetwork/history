@@ -9,3 +9,7 @@ Sultanın oğlu Şehzade Korkut [Antalya’dan](@antalya) Manisa’ya giderken �
 Bayezid sadrazamı Hadım Ali Paşa’yı ve bir başka oğlu Şehzade Ahmed’i 3.000 ya da 4.000 yeniçeri ve başka askerlerle gönderir. Altıntaş’ta buluşurlar ve Şahkulu’nu üssünde kuşatırlar, ama o doğuya doğru yarıp çıkar ve yolunu kesen Karaman beylerbeyi Haydar Paşa’yı öldürür. Ali Paşa şehzadeyi geride bırakarak atlı yeniçerilerle peşine düşer. 2 Temmuz’da onu Kayseri ile [Sivas](@sivas-1511) arasındaki Çubukova’da yakalar. Ali Paşa’nın o sırada yaklaşık 2.000 yorgun adamı vardır. Saldırır, kuşatılır ve öldürülür; savaşta düşen ilk Osmanlı sadrazamıdır. Şahkulu’nun da orada düşüp düşmediği tartışmalıdır: bazı anlatımlara göre çarpışmada ölür, bazılarına göre akıbeti bilinmez.
 
 Yaşlı ve hasta sultan İstanbul’da ve Edirne’de kalır, Anadolu’yu vezirlerine ve valilerine bırakmıştır. Ayaklanma, sultanın artık Anadolu’yu yönetmediğini gösterir.
+
+### Notlar
+
+\* Rakamlar: Emecen; kayıplar için Şehzade Ahmed’in raporu.

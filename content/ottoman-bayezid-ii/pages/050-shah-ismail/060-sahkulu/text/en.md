@@ -9,3 +9,7 @@ Before [Kütahya](@kutahya) they beat Karagöz Ahmed Pasha, governor of Anatolia
 Bayezid sends his grand vizier, Hadım Ali Pasha, and another son, Prince Ahmed, with 3,000 or 4,000 Janissaries and other troops. They meet at Altıntaş and shut Şahkulu in at his base, but he breaks out eastwards and kills Haydar Pasha, governor of Karaman, who stands in his way. Ali Pasha rides after him with mounted Janissaries, leaving the prince behind. On 2 July he catches him at Çubukova, between Kayseri and [Sivas](@sivas-1511). By then Ali Pasha has about 2,000 tired men. He attacks, is surrounded and is killed, the first Ottoman grand vizier to fall in battle. Whether Şahkulu falls there too is disputed: by some accounts he dies in the fight, by others his fate is unknown.
 
 The sultan, old and ill, stays at Istanbul and Edirne and has left Anatolia to his viziers and governors. The rising shows that he no longer rules it.
+
+### Notes
+
+\* Figures: Emecen; Prince Ahmed's report for the losses.

@@ -11,3 +11,7 @@ Ağustos 1511 başında Selim, [Çorlu](@corlu-town-1511) yakınında sultanın 
 Saldıranların sayısı 10.000 ya da yaklaşık 40.000 olarak verilir. Selim’in adamları bozulup dağılır ve Selim 2.000 kadar atlı kaybeder. Selim hızlı kara atıyla kaçar ve kuzeye, [Pomorie (o zamanki adıyla Ahyolu)](@ahyolu-1511) limanına gider. Yaklaşık 3.000 adamı orada toplanır ve 3 Ağustos’ta oğlunun valilik yaptığı [Feodosya’ya (o zamanki adıyla Kefe)](@caffa-1511) gitmek üzere gemiye binerler.
 
 @image ahyolu-coast
+
+### Notlar
+
+\* Rakamlar: saldıran 10.000 için Menavino’ya dayanarak Hammer, 40.000 için Söylemez; yoldaki 3.000 için Emecen, 1.000 Tatar için Söylemez, hafif atlılar için Iorga; onların kayıpları için bir Venedik raporuna dayanarak Hammer.

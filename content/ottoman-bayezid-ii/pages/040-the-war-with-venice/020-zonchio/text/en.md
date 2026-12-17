@@ -7,3 +7,7 @@ Then Loredan and Alban d'Armer lay their great ships against an Ottoman carrack 
 At Zakynthos (then Zante) a French squadron sent by Louis XII joins the Venetians, and they wait off Chlemoutsi (then Castle Tornese) to bar the way into the gulf that leads to Nafpaktos. The Ottoman fleet hugs the shore, the army marching beside it. Venetian fire ships fail, and on three days in August the allies attack, take a few galleys and cannot stop it. The French leave for Kefalonia, the Venetians for Zakynthos, and the fleet enters the gulf.
 
 With no help left, Nafpaktos surrenders unsacked at the end of August, on the 26th, 28th or 29th by account. Bayezid has two forts built facing each other across the mouth of the gulf, at Rio and Antirrio. Venice brings Grimani home in chains and banishes him to the island of Cres.
+
+### Notes
+
+\* Figures: Fisher for 241, 123 and 24; Zinkeisen for 270, 130 and 22; Wikipedia, from Crowley, for 260 and 95; Wikipedia also for 22 and for d'Armer taken; İnalcık for 260 or 300; Iorga for 300; Hammer for 150.

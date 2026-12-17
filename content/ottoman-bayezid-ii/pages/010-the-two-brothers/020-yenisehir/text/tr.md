@@ -5,3 +5,7 @@ Cem yaklaşık on sekiz gün Bursa’da hüküm sürer. Ağabeyine elçiler gön
 Cem’in komutanı Gedik Nasuh İznik’ten gelen yolu tutmaya çalışır, ama Anadolu beylerbeyi Sinan Paşa onu geri püskürtür. Haziranda, ayın 20’sinde ya da 22’sinde, iki ordu [Yenişehir](@yenisehir) çayının kıyısında karşılaşır. Bir anlatıma göre Bayezid’in Anadolu beylerbeyliği vaat ettiği Cem’in mabeyincisi, Cem’in en iyi askerlerini sultanın tarafına geçirir ve savaşın sonucunu bu belirler. Çarpışma sabahtan öğlene kadar sürer. Sonra Cem’in ordusundaki Türkmenler, Karamanlılar ve aşiret adamları bozulup kaçar.
 
 Cem hafif yaralanır. Ertesi sabah Eskişehir’de, bir hafta sonra da yeniden Konya’dadır. Orada yalnızca üç gün kalır. Sonra ailesiyle birlikte Mısır’a doğru yola çıkar, yolu onu Tarsus, Adana, [Halep](@aleppo-1481), Şam ve Kudüs’ten geçirir. Eylül 1481 sonunda [Kahire’ye](@cairo-1481) varır. Mısır’ı ve Suriye’yi yöneten Memlüklerin sultanı Kayıtbay onu büyük bir saygıyla karşılar.
+
+### Notlar
+
+\* Rakamlar: Fisher.

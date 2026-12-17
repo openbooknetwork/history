@@ -1,74 +1,102 @@
 # Draw the zones of your story
 
-The map architect designed the map: its extent, its families and its zones, in
-`content/<story>/.plan/map-design.yaml`. You draw what every section rests on, so that each zone exists once. The
-cartographers of the sections then list your zones on their pages and draw none of their own.
+## Goal
 
-Read these in full first:
+Every zone of the map design stands once, drawn by the story's zone generator or taken from a zone that stands, and
+each line of it says what it rests on. The cartographers of the sections then list your zones on their pages and draw
+none of their own.
 
-- `agents/pages.md`, this book's rules for pages, zones, families and generators.
-- "The basis of a drawing" in `agents/evidence.md`.
-- `node_modules/@openbooknetwork/harita/docs/zones.md`, the format of every file you write.
-- `content/<story>/.plan/map-design.yaml`: the families and the zones, each with its land, its basis, its claims
-  and the sections and pages that show it.
-- The claims of type `Border` in `content/<story>/.plan/research/<number>.yaml`, and the passages they quote in
-  the files they name.
+## Reads
+
+- `content/<story>/.plan/map-design.yaml`: the families and the zones, each with its land, its basis, its claims and
+  the sections and pages that show it.
+- The claims of type `Border` in `content/<story>/.plan/research/<number>.yaml`, one file a section, and the passages
+  they quote, in the files they name.
 - `map.yaml` in each `content/<story>/.plan/<number>-<section id>/`: the zones each page lists, and its frame.
-- `content/<story>/.plan/names.yaml`, for each zone's name.
-- `content/<story>/.plan/rules.md`, the standing rules of this story.
-- The manual at the top of `scripts/zones-lib.mjs`, and `content/joan-of-arc/.plans/zones.mjs` as a model.
+- `content/<story>/.plan/names.yaml`, for each zone's name, and `content/<story>/.plan/rules.md`.
+- The format of every file you write, and the library you draw with, with a generator as a model:
 
-## Steps
+  ```
+  cat node_modules/@openbooknetwork/harita/docs/zones.md
+  sed -n '1,47p' scripts/zones-lib.mjs
+  cat content/joan-of-arc/.plans/zones.mjs
+  ```
+- These sections of the guides: generators, zone families, zones from page to page, shared zones, and the basis of a
+  drawing.
 
-1. **Zones.** Draw each zone of the map design with one generator, `content/<story>/.plans/zones.mjs`, written
-   with `scripts/zones-lib.mjs`. A shape is made of lines, and each line says what it rests on:
-   - `src(claim, ...)` where a claim gives the line: along a river, a lake's shore or a region of today that the
-     claim names, or through the towns it lists. Fetch every river, lake, region and range you need first, in
-     one call:
+  ```
+  awk '/^## /{p=/Generators|Zone families|Zones and markers|Shared zones/} p' agents/pages.md
+  awk '/^## /{p=/basis of a drawing/} p' agents/evidence.md
+  ```
+- Where the context gives `failures`, `agents/making.md`.
 
-     ```
-     uv run python -m story.tools.ground <west,south,east,north> --name <name>,<name>,... \
-       --out-dir content/<story>/.plan/ground
-     ```
+## Writes
 
-     A region of today takes `--kind region`. The command reads Natural Earth from disk, and prints each name it
-     lacks, such as a small river or a stream. Run it once more for those names with `--osm`, which asks the
-     OpenStreetMap servers and may wait a minute and a half, or draw the line as an estimate. A range comes as an
-     area round the mountains, with no crest: use its edge, or `est`.
-   - `est(why, points)` where no source gives a line. The `why` says what you inferred it from. Give few points
-     and no detail the sources lack.
+- `content/<story>/.plans/zones.mjs`, the generator, written with `scripts/zones-lib.mjs`.
+- What it writes when it runs: the story's `shared/zones/<id>.geojson` files and `content/<story>/.plan/ground.yaml`,
+  the list of every line with its basis. Neither is edited by hand.
+- `content/<story>/shared/zones.yaml`, an entry for each zone that takes another zone's outline, and for each stage of
+  a zone: `<id>: { zone: <outline id>, name: "...", family: ... }`.
+- The fetched files of `content/<story>/.plan/ground/`.
 
-   The library refuses a shape made of bare points, so every coordinate you type is in an `est` with its reason.
-   Give each zone the places it must hold and must not, as `inside` and `outside`: the towns and sites its claims
-   name. Where two zones meet, make the line once and give it to both. A zone the map design gives as `shared`
-   is that zone of `content/shared/zones/`: give it an entry in `shared/zones.yaml` that takes its outline under
-   the story's id. Before you draw a state's lands, run `./node_modules/.bin/harita zones --like <file>`: a zone
-   of `content/shared/zones/` that covers the same land is taken as it is, through an entry in `zones.yaml`. A
-   zone of another story that covers it is settled by the task `share-zones`, which Winslow runs by itself. A
-   zone of the design with `same_as` takes the outline of that zone through an entry in `shared/zones.yaml`. A
-   zone that stands and that you do not draw is read with `standing(id)`. Where the map design gives a zone no
-   basis, leave it undrawn and report it.
-2. **Stages.** A zone is cut once for the whole story. Where the pages show a zone cut back in stages, give each
-   stage its `zones.yaml` entry, as "Zones and markers from page to page" in `agents/pages.md` says.
-3. **Run.** Run your generator, `node content/<story>/.plans/zones.mjs`, then check the task. The check runs the
-   generator once more, and a second run must change no file: a generator that reads a zone file it writes
-   grows that zone on every run, so read a base outline from `.plans/zones-base/` or draw from the world's own
-   shapes. The generator writes no file for a zone that has an entry in `zones.yaml` or is a zone of the
-   book: `share-zones` gave it another zone's outline, and the run names each such zone. Where a review fails the
-   outline such a zone took, a change in the generator shows nowhere: take the zone's entry out of `zones.yaml`,
-   run the generator so the zone is yours again, and keep the pair apart with `./node_modules/.bin/harita zones
-   --apart <zone> <zone> --why <text>`, where the text names what the review found.
+## Tools
 
-Write only the story's zones, their `zones.yaml` entries, their generator and the fetched files of
-`.plan/ground/`. `ground.yaml` is the generator's and is never edited by hand.
+- ```
+  uv run python -m story.tools.ground <west,south,east,north> --name <name>,<name>,... \
+    --out-dir content/<story>/.plan/ground
+  ```
+  It writes the shape of each river, lake, region and range of those names inside the box, a file a name, from
+  Natural Earth on disk. Fetch every one you need in one call. A region of today takes `--kind region`. It prints
+  each name it lacks, such as a small river: run it once more for those with `--osm`, which asks the OpenStreetMap
+  servers and may wait a minute and a half, or draw the line as an estimate. A range comes as an area round the
+  mountains, with no crest: use its edge, or `est`.
+- ```
+  ./node_modules/.bin/harita zones --like <file>
+  ```
+  It lists the zones of every story and of the book that cover the same land as the zone file.
+- ```
+  node content/<story>/.plans/zones.mjs
+  ```
+  It writes the zones and `ground.yaml`, and fails on a zone with no line on its edge or a failing test.
+- ```
+  ./node_modules/.bin/harita zones --apart <zone> <zone> --why <text>
+  ```
+  It keeps two zones that cover the same land apart, in `content/shared/zones/apart.yaml`.
 
-## The review
+## How
 
-A map auditor checks your zones against the sources. Answer its review as `agents/making.md` says, and put each failure
-right in the generator or in `zones.yaml`.
+1. **Shared first.** Before you draw a state's lands, run `harita zones --like` on them. A zone of
+   `content/shared/zones/` that covers the same land is taken as it is, through an entry in `zones.yaml`. So is a
+   zone the map design gives as `shared`, under the story's id, and a zone with `same_as`, which takes that zone's
+   outline. A zone of another story that covers the land is settled by the task `share-zones`, which Winslow runs
+   by itself. A zone that stands and that you do not draw, the generator reads with `standing(id)`.
+2. **Lines.** A shape is made of lines, and each says what it rests on. `src(claim, ...)` is a line a claim gives:
+   along a river, a lake's shore or a region of today that the claim names, or through the towns it lists.
+   `est(why, points)` is a line no source gives: the `why` says what you inferred it from. Give few points and no
+   detail the sources lack. The library refuses a shape of bare points, so every coordinate you type is in an
+   `est`. Where two zones meet, make the line once and give it to both.
+3. **Tests.** Give each zone the towns and sites its claims put inside it and outside it, as `inside` and `outside`.
+4. **Stages.** A zone is cut once for the whole story. Where the pages show a zone cut back in stages, give each
+   stage its own `zones.yaml` entry.
+5. **Run.** Run the generator, then check the task. The check runs it once more, and that run must change no file.
+   A generator that reads a zone file it writes grows that zone on every run: read a base outline from
+   `content/<story>/.plans/zones-base/`, or draw from the world's own shapes.
 
-## Your report
+The generator writes no file for a zone with an entry in `zones.yaml`, or for a zone of the book, and the run names
+each such zone. Where a review fails the outline such a zone took, take the zone's entry out of `zones.yaml`, run the
+generator so the zone is yours again, and keep the pair apart with `harita zones --apart`, with what the review found
+as the reason.
 
-The totals of `content/<story>/.plan/ground.yaml`: the lines that are sourced and those that are estimated, in
-count and in km. Each zone you left undrawn, each feature no server gave, and each zone a page lists that the
-map design lacks. `ground.yaml` holds each estimate with its reason, so list none of them again.
+## Limits
+
+- Write only the files of "Writes".
+- A zone the map design gives no basis stays undrawn, and goes into your report.
+- A failure of the map auditor is put right in the generator or in `zones.yaml`.
+
+## Done
+
+The check of the task passes: every zone stands, and a second run of the generator changes no file.
+
+Your report: the totals of `ground.yaml`, the lines sourced and estimated, in count and in km; each zone you left
+undrawn; each feature no server gave; and each zone a page lists that the map design lacks. `ground.yaml` holds each
+estimate with its reason, so list none of them again.

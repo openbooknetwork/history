@@ -7,3 +7,7 @@ On 4 June the main armies meet at [Magenta](@magenta), in Lombardy. The French a
 On 24 June Napoleon III and Victor Emmanuel meet the whole Austrian army, with Emperor Franz Joseph present, at [Solferino](@solferino). The French fight their way up the heights of Solferino and hold them by five in the afternoon. On their left the Piedmontese fight Ludwig von Benedek's corps at [San Martino](@san-martino) until dark, and that night Benedek's men fall back. The Austrians retire behind the Mincio.
 
 Napoleon III goes no further. He offers Franz Joseph an armistice, signed on 8 July, and a few days later the two emperors meet at [Villafranca](@villafranca). Austria is to give Lombardy, without the towns of Mantua and Peschiera, to France, which will hand it to Piedmont. Venetia stays Austrian. The terms are made with hardly a word to Victor Emmanuel. He signs them, but Cavour resigns in anger.
+
+### Notes
+
+\* Figures: Wylly; Thayer the 138,000, 17,000 and 129,000; Bolton King the 12,000 French.

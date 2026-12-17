@@ -9,3 +9,7 @@ On 20 August the force marches on [Reggio](@reggio). General Gallotti holds it w
 That morning, while Reggio is being taken, Enrico Cosenz, who commands Garibaldi's men at the Faro, crosses from there with 1,000 to 1,500 men in rowing boats. They land at [Favazzina](@favazzina), between Scilla and Bagnara, drive off Bourbon troops on the coast road and climb into the Aspromonte by Solano. General Vial, the Bourbon commander in Lower Calabria, keeps his headquarters far to the north.
 
 Later that day General Fileno Briganti, who holds the Calabrian shore of the Strait for Francis II, comes down from [Villa San Giovanni](@villa-san-giovanni), exchanges a few shots outside Reggio and falls back.
+
+### Notes
+
+\* Figures: Trevelyan 3,360, the 150 and the 1,000; Forbes 4,200, the 7 and the 1,500; King 4,000.

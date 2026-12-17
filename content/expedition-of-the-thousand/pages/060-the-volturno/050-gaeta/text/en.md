@@ -7,3 +7,7 @@ Through the winter Cialdini's guns pound the town, and typhus breaks out inside 
 In March the last two Bourbon strongholds give up: the [citadel of Messina](@messina-citadel-1861), after a siege of nine days, and the small mountain fortress of [Civitella del Tronto](@civitella-del-tronto) in Abruzzo. No Bourbon soldier now holds any part of the old kingdom.
 
 Since 18 February the first Italian parliament has sat at [Turin](@turin-1861), and the south, Umbria and the Marches all send deputies to it. Victor Emmanuel II takes the title of King of Italy on 17 March 1861, the day the new kingdom is proclaimed. Piedmont has become Italy.
+
+### Notes
+
+\* Figures: King for 20,000, the Cambridge Modern History for 10,000; Severo for the losses, the Piedmontese from their official report, which he doubts.

@@ -45,8 +45,8 @@ const water = [{ path: course, width: 90, id: 'volturno', name: 'The Volturno' }
 const archGuns = unit(G, 'artillery', 350, -900, 500, 300, TO_CAPUA, 'arch-guns', 'Two guns under the Roman arch at the entrance of Santa Maria');
 const sicilians = unit(G, 'infantry', 1150, -150, 700, 300, TO_CAPUA, 'sicilians', 'Sicilians holding the amphitheatre of ancient Capua, outside Santa Maria');
 const milbitzHome = unit(G, 'infantry', -350, 350, 1100, 450, TO_CAPUA, 'milbitz', 'Garibaldini under General Milbitz, holding Santa Maria; Garibaldi with them from early morning');
-const bixio = unit(G, 'infantry', -3900, 12100, 2400, 500, 45, 'bixio', 'Garibaldini under Nino Bixio at Maddaloni, 5,653 (Trevelyan) or 5,000 (King)');
-const bronzetti = unit(G, 'infantry', 4000, 8400, 700, 400, 0, 'bronzetti', 'Pilade Bronzetti in the castle of Castel Morrone, 283 (Trevelyan) or 300 (King)');
+const bixio = unit(G, 'infantry', -3900, 12100, 2400, 500, 45, 'bixio', 'Garibaldini under Nino Bixio at Maddaloni, 5,653 or 5,000');
+const bronzetti = unit(G, 'infantry', 4000, 8400, 700, 400, 0, 'bronzetti', 'Pilade Bronzetti in the castle of Castel Morrone, 283 or 300');
 const batteries = unit(B, 'artillery', 1900, -2300, 700, 300, FROM_CAPUA, 'bourbon-batteries', 'Bourbon batteries in the plain before Santa Maria');
 const tabacchiFront = unit(B, 'infantry', 1300, -1350, 1100, 400, FROM_CAPUA, 'tabacchi', 'Bourbon columns under General Tabacchi, on the railway embankment and at Sant’Agostino');
 const gapColumns = unit(B, 'infantry', 2100, 900, 900, 400, 110, 'gap-columns', 'Bourbon columns in the sunken lanes between Santa Maria and Sant’Angelo; Ritucci commands the attack from Capua');
@@ -77,10 +77,10 @@ writePlan(page('021-volturno-the-fog', 'The Volturno: the fog', '1 October 1860,
   emblem: {
     water,
     units: [archGuns, sicilians, milbitzHome, batteries, tabacchiFront, gapColumns, bixio, bronzetti,
-      unit(G, 'infantry', 3500, 1500, 1800, 500, 290, 'medici', 'Garibaldini under Giacomo Medici in Sant’Angelo and on Monte Tifata, 4,000 (Trevelyan)'),
+      unit(G, 'infantry', 3500, 1500, 1800, 500, 290, 'medici', 'Garibaldini under Giacomo Medici in Sant’Angelo and on Monte Tifata, 4,000'),
       turrCaserta('The reserve under István Türr at Caserta, sending parts of it to Santa Maria'),
-      unit(B, 'infantry', 5200, 8900, 1000, 400, 180, 'ruiz', 'Bourbon column under General Ruiz in the hills, 5,000 (Trevelyan) or 4,000 (King)'),
-      unit(B, 'infantry', 1900, 14700, 1100, 400, 225, 'von-mechel', 'Swiss column under Johann Lukas von Mechel on the road from Dugenta: 3,000 in the attack (Trevelyan), 8,000 (King)'),
+      unit(B, 'infantry', 5200, 8900, 1000, 400, 180, 'ruiz', 'Bourbon column under General Ruiz in the hills, 5,000 or 4,000'),
+      unit(B, 'infantry', 1900, 14700, 1100, 400, 225, 'von-mechel', 'Swiss column under Johann Lukas von Mechel on the road from Dugenta: 3,000 in the attack, or 8,000'),
     ],
     arrows: [
       arrow(B, [[2600, -3500], [2500, -1200], [2150, 350]], 200, 'gap-columns-advance', 'Bourbon columns climb the sunken lanes into the gap between Santa Maria and Sant’Angelo'),
@@ -106,11 +106,11 @@ writePlan(page('022-volturno-the-hills', 'The Volturno: Sant\'Angelo, Castel Mor
   emblem: {
     water,
     units: [archGuns, sicilians, milbitzHome, batteries, tabacchiFront, gapColumns, bixio, bronzetti,
-      unit(G, 'infantry', 3600, 1700, 1800, 500, 290, 'medici', 'Garibaldini under Giacomo Medici, 4,000 (Trevelyan), holding the upper village of Sant’Angelo and charging with the bayonet; Garibaldi leads them'),
+      unit(G, 'infantry', 3600, 1700, 1800, 500, 290, 'medici', 'Garibaldini under Giacomo Medici, 4,000, holding the upper village of Sant’Angelo and charging with the bayonet; Garibaldi leads them'),
       unit(B, 'infantry', 3500, -700, 1000, 400, 100, 'sant-angelo-columns', 'Bourbon columns in the lower part of Sant’Angelo, after storming the battery on the Capua road'),
       unit(B, 'infantry', 4500, 2600, 1100, 400, 180, 'tifata-column', 'Bourbon column climbing the wooded slopes of Monte Tifata'),
-      unit(B, 'infantry', 5000, 8400, 1000, 400, 180, 'ruiz', 'Bourbon column under General Ruiz, held before Castel Morrone: 5,000 (Trevelyan) or 4,000 (King)'),
-      unit(B, 'infantry', 900, 15200, 1100, 400, 225, 'von-mechel', 'Swiss column under Johann Lukas von Mechel, beaten off from the Arches of the Valley: 3,000 in the attack (Trevelyan), 8,000 (King)'),
+      unit(B, 'infantry', 5000, 8400, 1000, 400, 180, 'ruiz', 'Bourbon column under General Ruiz, held before Castel Morrone: 5,000 or 4,000'),
+      unit(B, 'infantry', 900, 15200, 1100, 400, 225, 'von-mechel', 'Swiss column under Johann Lukas von Mechel, beaten off from the Arches of the Valley: 3,000 in the attack, or 8,000'),
     ],
     arrows: [
       arrow(B, [[3300, -3200], [3500, -2300], [3500, -1250]], 200, 'sant-angelo-assault', 'Bourbon columns storm the forward battery on the Capua road and pour into the lower village'),

@@ -7,3 +7,7 @@ Landi cannot decide. He knows the enemy is coming from Salemi, and Palermo has j
 Beyond Vita the road passes below the bare hill of [Pietralunga](@pietralunga). Across a short, deep valley rises the Pianto Romano, steeper and cut into terraces, with Calatafimi behind it.
 
 The two sides are far from even. Landi's whole force is put at 3,000 to 4,000 men, and about 2,000 of them come into the fight. Garibaldi has about 1,200 men, his own and a band of Sicilian squadre, by one count; by another, 800 of his own and 1,500 Sicilians. Nino Bixio commands his first battalion, and Baron Sant'Anna, a landowner of Alcamo, leads a band of the squadre.
+
+### Notes
+
+\* Figures: Trevelyan; King for the 800 and 1,500 and for 3,500; Abba for the dead on the hill; Garibaldi too for the 2,000 engaged; an eyewitness in Mundy for 4,000.

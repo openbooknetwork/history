@@ -53,19 +53,19 @@ const bboxTruce = [13.345, 38.104, 13.386, 38.128];
 
 // The names the units carry, where they stay the same from page to page.
 const N = {
-  vanguard: 'The vanguard of picked men under Lajos Tüköry, with Giuseppe Missori; two or three score (Trevelyan), a small band (Garibaldi)',
-  squadre: 'The Sicilian squadre under Giuseppe La Masa, rather more than 3,000 (Trevelyan)',
+  vanguard: 'The vanguard of picked men under Lajos Tüköry, with Giuseppe Missori; two or three score, or a small band',
+  squadre: 'The Sicilian squadre under Giuseppe La Masa, rather more than 3,000',
   carabineers: 'The Genoese Carabineers',
   bixio: 'The leading companies of Nino Bixio',
-  main: 'Garibaldi with the rest of the Thousand; the Thousand about 750 in all (Trevelyan, Thayer), the whole column about 3,000 (Garibaldi)',
-  posts: 'Captain Giuseppe Follo’s posts at the Oreto bridges: a battalion (Cava, Thayer), 260 Cacciatori (de’ Sivo) or one company (delli Franci)',
+  main: 'Garibaldi with the rest of the Thousand; the Thousand about 750 in all, the whole column about 3,000',
+  posts: 'Captain Giuseppe Follo’s posts at the Oreto bridges: a battalion, 260 Cacciatori or one company',
   marra: 'General Marra’s riflemen with two guns at the Porta Sant’Antonino',
   landi: 'General Francesco Landi’s troops at the Piazza Bologni',
   palace: 'Lanza’s troops at the Royal Palace; the garrison of Palermo 16,000 to 24,000 in all, by author',
   cataldo: 'General Cataldo’s troops at the Quattro Venti and the Vicaria prison',
   bonanno: 'General Bonanno’s battalions near Parco and Monreale',
   castellammare: 'The garrison and guns of the Castellammare fort',
-  fleet: 'The Bourbon warships in the roads, two by delli Franci',
+  fleet: 'The Bourbon warships in the roads, two by one count',
   insurgents: 'The people of Palermo at the barricades, and from 28 May many of the 2,000 freed prisoners of the Vicaria',
 };
 
@@ -147,7 +147,7 @@ writePlan(page('022-palermo-the-bridge-and-the-gate', 'Palermo: the bridge and t
     water,
     units: [
       unit(GAR, 'infantry', [13.3688, 38.1142], 120, 120, 270, 'vanguard', `${N.vanguard}: through the barricade at the Porta Termini`),
-      unit(GAR, 'infantry', [13.3660, 38.1145], 150, 120, 270, 'thousand-main-body', 'Garibaldi with the rest of the Thousand at the Fiera Vecchia, about four in the morning; the Thousand about 750 in all (Trevelyan, Thayer)'),
+      unit(GAR, 'infantry', [13.3660, 38.1145], 150, 120, 270, 'thousand-main-body', 'Garibaldi with the rest of the Thousand at the Fiera Vecchia, about four in the morning; the Thousand about 750 in all'),
       unit(GAR, 'infantry', [13.3682, 38.1165], 120, 120, 270, 'genoese-carabineers', 'The Genoese Carabineers, who carried the two bridges with Bixio'),
       unit(GAR, 'infantry', [13.3684, 38.1120], 120, 120, 270, 'bixio-companies', 'Nino Bixio’s leading companies, who carried the two bridges with the Carabineers'),
       unit(GAR, 'irregular', [13.3643, 38.1120], 200, 130, 270, 'squadre', `${N.squadre}, inside the gate behind the Thousand`),
@@ -185,7 +185,7 @@ writePlan(page('023-palermo-the-city-rises', 'Palermo: the city rises', '27 to 2
   emblem: {
     water,
     units: [
-      unit(GAR, 'infantry', PL.pretoria, 140, 120, 270, 'thousand-main-body', 'Garibaldi and the Thousand, with his headquarters at the Piazza Pretoria; the Thousand about 750 in all (Trevelyan, Thayer)'),
+      unit(GAR, 'infantry', PL.pretoria, 140, 120, 270, 'thousand-main-body', 'Garibaldi and the Thousand, with his headquarters at the Piazza Pretoria; the Thousand about 750 in all'),
       unit(GAR, 'irregular', [13.3655, 38.1185], 200, 130, 270, 'squadre', `${N.squadre}, in the streets`),
       unit(GAR, 'irregular', [13.3610, 38.1205], 280, 150, 270, 'insurgents', N.insurgents),
       unit(GAR, 'irregular', [13.3645, 38.1113], 260, 140, 270, 'insurgents', N.insurgents),
@@ -232,7 +232,7 @@ writePlan(page('024-palermo-the-truce', 'Palermo: the truce', '29 to 30 May 1860
       unit(BOU, 'infantry', PL.palace, 280, 160, 90, 'palace-troops', 'Lanza’s troops round the Royal Palace, with Landi’s, Bonanno’s and Cataldo’s; the garrison of Palermo 16,000 to 24,000 in all, by author'),
       unit(BOU, 'infantry', [13.3549, 38.1134], 120, 120, 90, 'palace-troops', 'Lanza’s troops round the Royal Palace, with Landi’s, Bonanno’s and Cataldo’s; the garrison of Palermo 16,000 to 24,000 in all, by author'),
       unit(BOU, 'light', [13.3500, 38.1110], 200, 120, 90, 'buonopane-battalions', 'Colonel Buonopane’s two battalions of light infantry, landed from Naples'),
-      unit(BOU, 'infantry', [13.3668, 38.1143], 160, 120, 270, 'mechel-column', 'Von Mechel’s column with Major Bosco, holding the Fiera Vecchia under the truce: four battalions, three or four thousand men (Trevelyan); four battalions, four guns and two squadrons (delli Franci); five or six thousand (Garibaldi)'),
+      unit(BOU, 'infantry', [13.3668, 38.1143], 160, 120, 270, 'mechel-column', 'Von Mechel’s column with Major Bosco, holding the Fiera Vecchia under the truce: four battalions, three or four thousand men; four battalions, four guns and two squadrons; or five or six thousand'),
       castellammare, fleet,
     ],
     arrows: [

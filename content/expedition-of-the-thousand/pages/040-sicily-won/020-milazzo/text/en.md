@@ -11,3 +11,7 @@ Bosco signals to Messina that food and water are short, but Clary sends no help,
 @image milazzo-castle-view-f928e8
 
 The battle decides who holds Sicily, and it is the last field battle on the island. Of Sicily, Francis II now holds little more than Messina.
+
+### Notes
+
+\* Figures: Trevelyan, with Forbes for the 750 to 800; Forbes for the 150 killed and the 200; Bosco for 2,500 and 116; Thayer, after a Bourbon account, for 1,500 and, after the Neapolitans, for the 40 dead.

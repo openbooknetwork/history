@@ -7,3 +7,7 @@ Enrico Cialdini's corps takes the coast road south. It first captures [Pesaro](@
 Lamoricière marches for the port of [Ancona](@ancona), to hold out behind its walls. Cialdini turns inland to cut him off. On 18 September he catches him near [Loreto](@loreto) and routs him on the hills of [Castelfidardo](@castelfidardo). Cialdini has 13,000 to more than 16,000 men there, but fewer than 5,000 of them fight. The counts of the Papal force run from 4,600 to 6,550 men. It leaves 88 dead, about 600 prisoners and three guns on the field, and reports about 400 wounded. Lamoricière's second in command, Georges de Pimodan, is mortally wounded. Lamoricière gets away to Ancona with a handful of horsemen, and at midday on 19 September the troops who have fled into Loreto surrender.
 
 Cialdini's batteries shell Ancona from the land and Admiral Carlo di Persano's fleet from the sea. At the end of September the city gives up, with Lamoricière and all its garrison: on the 29th, or on the 24th or 25th by other accounts. The Marches and Umbria are now in Piedmont's hands, and nothing stands between the royal army and the Kingdom of the Two Sicilies. Across the border, Abruzzo (then the Abruzzi) has already risen, and its leaders ask Victor Emmanuel II to cross the Tronto and take the kingdom.
+
+### Notes
+
+\* Figures: King for 13,000 and 5,000; Trevelyan for the Piedmontese losses, and after the official return and the Papal bulletin for 16,449 and 6,550; Lamoricière for 4,600; the Italian staff history for the Papal losses.

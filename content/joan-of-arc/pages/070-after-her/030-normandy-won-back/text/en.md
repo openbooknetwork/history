@@ -7,3 +7,7 @@ About 15 March 1450 Sir Thomas Kyriell lands at Cherbourg with the last English 
 They meet at Formigny on 15 April. The English stand with a stream and orchards behind them and their archers behind stakes in front. After about three hours of skirmishing the French bring up two culverins, and English archers rush out and seize them. Richemont's arrival decides the battle. Kyriell is taken, and Gough escapes to Bayeux. The French heralds count 3,774 English dead. How many French fell is not known, though their chroniclers name only about a dozen.
 
 Caen agrees on 24 June to surrender. On 1 July Richemont escorts Somerset out and Dunois, once the Bastard of Orléans, takes the town. Cherbourg, the last English stronghold in Normandy, gives up on 12 August 1450.
+
+### Notes
+
+\* Figures: Oman; Beaucourt ten or twelve, four to five thousand, the 3,774 too and the 1,200 to 1,400 taken; Ramsay Kyriell's 2,500 and perhaps 1,000, and the exaggeration; Monstrelet's continuator not more than 3,000, six to seven thousand and the 3,773.

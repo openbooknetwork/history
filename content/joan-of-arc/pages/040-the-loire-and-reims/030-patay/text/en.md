@@ -11,3 +11,7 @@ Talbot is taken, by Xaintrailles's archers, and so are the English captains Lord
 [Janville](@janville-shut) shuts its gates on the fugitives and gives itself to the king. The English burn Montpipeau, Saint-Sigismond and other strongholds and flee. In a week they have lost every place on the Loire about Orléans, and the Beauce is clear almost to Paris. On 19 June Joan and Alençon bring the prisoners back to [Orléans](@orleans-19-june-1429).
 
 [Chartres](@chartres-1429) and Étampes stay English.
+
+### Notes
+
+\* Figures: Wavrin 6,000, 12,000 to 13,000, 5,000 and 2,000 dead; Monstrelet 8,000 to 9,000, four or five thousand and 1,800; both the small loss; the Journal of the Siege 1,400 to 1,500, 4,000 and 2,200; Gruel 2,200; Chartier 4,000 to 5,000; Alençon a thousand; Cagny 2,000 to 3,000; Dunois more than 4,000; Oman a third.

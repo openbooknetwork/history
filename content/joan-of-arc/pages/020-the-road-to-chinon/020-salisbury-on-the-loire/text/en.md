@@ -7,3 +7,7 @@ On 12 October Salisbury camps by the Portereau, the suburb across the river, and
 @image salisbury-struck-miniature-686363
 
 On 12 February 1429 Sir John Fastolf is bringing stores from Paris to the siege, among them herrings for the fasting season. At Rouvray, two leagues from Janville, French and Scots under Charles, Count of Clermont, come out against him, and he makes a park of his carts and stakes. The French have agreed to fight mounted, but the Scots of Sir John Stewart of Darnley dismount and attack. The English sally out and break them, and Clermont's horsemen ride away. Darnley is among the dead. After the Battle of the Herrings, as the fight is called, Clermont goes home, and the king's council talks of withdrawing to Dauphiné.
+
+### Notes
+
+\* Figures: Monstrelet 1,600, one man of note, 3,000 to 4,000 and six score; the Journal of the Siege 1,500, 3,000 to 4,000 and 300 to 400; the Bourgeois 1,500 and 7,000; Cagny 2,000 and 4,000 and more; Oman 1,000 archers and four times.

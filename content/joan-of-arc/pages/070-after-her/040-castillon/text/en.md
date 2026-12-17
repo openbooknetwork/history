@@ -9,3 +9,7 @@ On 13 or 14 July 1453 the French lay siege to Castillon. Jean Bureau and his bro
 Talbot marches from Bordeaux to relieve the town and arrives at daybreak on 17 July, probably crossing the Dordogne at Branne. He drives French archers out of an abbey west of the town and attacks the camp. For about an hour the English fight at the palisades while the French guns fire into them. Then the Breton men-at-arms under the lord of Montauban and the lord of La Hunaudaye come down on the English left, and the French charge out of the camp. Talbot is killed, and his son Viscount Lisle with him. Four or five hundred English dead are buried.
 
 Castillon surrenders the next day. Bordeaux, blockaded from 1 August, agrees terms early in October, and on 19 October 1453 Charles VII's officers take possession of the city. The Hundred Years' War ends here. Of all the lands the English held in France, Calais is left.
+
+### Notes
+
+\* Figures: Monstrelet's continuator; Beaucourt the 1,800 lances, three hundred guns and the 7,000, from the chroniclers and Basin's 10,000; Ramsay the 700 with the continuator, and from Aeneas Sylvius the 500 and 800; Oman more than a hundred guns.

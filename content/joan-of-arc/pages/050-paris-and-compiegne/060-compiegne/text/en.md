@@ -5,3 +5,7 @@ Joan hears of the siege at Crépy. She rides through the night to see her good f
 An archer pulls her from her horse by her cloth-of-gold tunic, and she surrenders and gives her word to the Bastard of Wandonne, a man-at-arms of John of Luxembourg's company. The duke comes too late for the fight and speaks with her; what they say is not known. That evening she is given into John of Luxembourg's keeping.
 
 @image philip-the-good-portrait-02399b
+
+### Notes
+
+\* Figures: Monstrelet; Chastellain 500 armed men, her brother and her steward; the Bourgeois of Paris 400; the Duke of Burgundy's letter the many taken and the Burgundian losses.

@@ -5,3 +5,7 @@ In summer 1424 Bedford besieges [Ivry](@ivry-1424). An army of Charles VII, Fren
 @image bedford-hours-duke-kneeling-833207
 
 The Earls of Buchan and Douglas, Douglas's son James, the Counts of Aumale, Ventadour and Tonnerre and the Viscount of Narbonne are killed, and the Duke of Alençon and Marshal La Fayette are taken. Bedford has Narbonne's body hanged for his part in John the Fearless's murder at Montereau. It is another Agincourt. Charles VII can no longer fight in the open field and from now on can only stand on the defensive, while Bedford means to carry the war down the Loire.
+
+### Notes
+
+\* Figures: the Bourgeois under 10,000, 18,000 and 9,000; Cagny more than 10,000 and 7,000 to 8,000; Beaucourt 14,000 and 20,000; Ramsay 2,000 or 3,000 and half as many again; Wavrin, in Beaucourt and Ramsay, 1,600; Bedford's letter, in Ramsay, 7,262; the Chronique de la Pucelle 6,000 to 7,000.

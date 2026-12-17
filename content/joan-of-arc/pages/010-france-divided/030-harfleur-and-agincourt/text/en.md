@@ -9,3 +9,7 @@ Against most of his council, Henry leaves on 8 or 9 October and marches for the 
 On Friday 25 October the French under the Constable d'Albret bar the road to Calais between the woods and enclosures of Agincourt and Tramecourt. The ploughed fields are soaked by a week of rain. Henry draws up his army in a single line, with Edward, Duke of York, leading the right, Lord Camoys the left and the king himself the centre, and sharpened stakes planted before the archers. Henry moves forward until the French are within bowshot. Their horsemen are shot down or turn back through their own ranks, and the men-at-arms on foot, struggling through the mud, are beaten. At an alarm Henry has the prisoners killed.
 
 The Constable d'Albret, John I, Duke of Alençon, Edward, Duke of Bar, and the Count of Nevers die, and Charles of Orléans, John, Duke of Bourbon, and Marshal Boucicaut are taken to England. Henry reaches Calais on 29 October, leaving Harfleur in English hands.
+
+### Notes
+
+\* Figures: Ramsay; Oman not much more than 6,000, fewer than 100, three or four times and the 1,500 nobles; Monstrelet the 150,000 and the 10,000; the Gesta the 5,000 archers.

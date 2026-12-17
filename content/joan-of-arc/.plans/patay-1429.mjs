@@ -39,7 +39,7 @@ const woods = unit('neutral', 'irregular', -2300, -1050, 2000, 600, f.face(90), 
 // The English units that stand still from phase to phase.
 const vanguard = unit('english', 'infantry', 170, 0, 900, 200, ENG, 'english-vanguard', 'English vanguard under a knight with a white standard, behind the hedges');
 const train = unit('english', 'wagons', 480, 0, 700, 200, ENG, 'english-train', 'The English train: artillery, victuals and merchants', { rows: 2 });
-const archers = unit('english', 'archers', -2450, 0, 380, 200, ENG, 'talbot-archers', 'Talbot on foot with 500 picked archers (Wavrin), holding the narrow way');
+const archers = unit('english', 'archers', -2450, 0, 380, 200, ENG, 'talbot-archers', 'Talbot on foot with 500 picked archers, holding the narrow way');
 
 const village = (page, note, color = 'english') => ({ [`${page}-patay`]: mark(720, -480, 'Patay', note, color, 'map-pin') });
 
@@ -75,9 +75,9 @@ writePlan(page('031-patay-the-hedges', 'Patay: the hedges', ['wavrin', 'murray',
     units: [woods, vanguard, train, archers,
       unit('english', 'infantry', -1300, 0, 350, 500, FR, 'english-main-body', 'English main body under Fastolf, Talbot and Sir Thomas Rempston, marching on to join the vanguard'),
       unit('english', 'infantry', -1950, 0, 300, 250, FR, 'english-rearguard', 'English rearguard, closing up behind the main body; its place is approximate'),
-      unit('france', 'cavalry', -4700, 0, 260, 200, FR, 'french-scouts', 'French scouts, 60 or 80 of the best mounted (Wavrin)'),
-      unit('france', 'knights', -5400, 0, 600, 200, FR, 'french-vanguard', 'French vanguard under La Hire and Poton de Xaintrailles, 1,400 to 1,500 (the Journal of the Siege)'),
-      unit('france', 'cavalry', -6200, 0, 1100, 300, FR, 'french-main-body', 'French main body under Alençon and the Bastard of Orléans, with Joan; 8,000 to 9,000 (Monstrelet)'),
+      unit('france', 'cavalry', -4700, 0, 260, 200, FR, 'french-scouts', 'French scouts, 60 or 80 of the best mounted'),
+      unit('france', 'knights', -5400, 0, 600, 200, FR, 'french-vanguard', 'French vanguard under La Hire and Poton de Xaintrailles, 1,400 to 1,500'),
+      unit('france', 'cavalry', -6200, 0, 1100, 300, FR, 'french-main-body', 'French main body under Alençon and the Bastard of Orléans, with Joan; 8,000 to 9,000'),
     ],
     arrows: [
       arrow('english', [[-3000, 300], [-2500, 1250], [-900, 1300], [-80, 450]], 90, 'english-vanguard-march', 'The English vanguard and train go ahead to the hedges near Patay'),
@@ -102,9 +102,9 @@ writePlan(page('032-patay-the-stag', 'Patay: the stag', ['wavrin', 'monstrelet',
     units: [woods, vanguard, train, archers,
       unit('english', 'infantry', -1000, 0, 350, 500, FR, 'english-main-body', 'English main body under Fastolf and Rempston, hurrying north to the hedges'),
       unit('english', 'infantry', -1450, 0, 300, 250, FR, 'english-rearguard', 'English rearguard at the tail of the main body; its place is approximate'),
-      unit('france', 'cavalry', -3300, -350, 260, 200, FR, 'french-scouts', 'French scouts, 60 or 80 (Wavrin): they hear the shout and send word back'),
-      unit('france', 'knights', -2690, 0, 400, 200, FR, 'french-vanguard', 'French vanguard under La Hire and Xaintrailles, 1,400 to 1,500 (the Journal of the Siege), in the narrow way'),
-      unit('france', 'cavalry', -4400, 0, 1100, 300, FR, 'french-main-body', 'French main body under Alençon and the Bastard of Orléans, 8,000 to 9,000 (Monstrelet), galloping up'),
+      unit('france', 'cavalry', -3300, -350, 260, 200, FR, 'french-scouts', 'French scouts, 60 or 80: they hear the shout and send word back'),
+      unit('france', 'knights', -2690, 0, 400, 200, FR, 'french-vanguard', 'French vanguard under La Hire and Xaintrailles, 1,400 to 1,500, in the narrow way'),
+      unit('france', 'cavalry', -4400, 0, 1100, 300, FR, 'french-main-body', 'French main body under Alençon and the Bastard of Orléans, 8,000 to 9,000, galloping up'),
     ],
     arrows: [
       arrow('neutral', [[-1500, -720], [-1380, -420], [-1150, -200]], 60, 'stag', 'A stag breaks from the woods into the English ranks'),
@@ -129,10 +129,10 @@ writePlan(page('033-patay-the-rout', 'Patay: the rout', ['wavrin', 'murrayDunois
   emblem: {
     works,
     units: [woods, train,
-      unit('english', 'infantry', -1000, 0, 400, 450, ENG, 'english-main-body', 'English main body, broken: the French take or kill whom they will (Wavrin)'),
+      unit('english', 'infantry', -1000, 0, 400, 450, ENG, 'english-main-body', 'English main body, broken: the French take or kill whom they will'),
       unit('english', 'cavalry', 780, 1480, 220, 200, f.face(45), 'fastolf-company', 'Fastolf with a small company, riding for Étampes'),
-      unit('france', 'knights', -1430, 0, 500, 250, FR, 'french-vanguard', 'French vanguard under La Hire and Xaintrailles, 1,400 to 1,500 (the Journal of the Siege), in among the English main body'),
-      unit('france', 'cavalry', -1950, 0, 1000, 300, FR, 'french-main-body', 'French main body under Alençon and the Bastard of Orléans, 8,000 to 9,000 (Monstrelet), joining the rout'),
+      unit('france', 'knights', -1430, 0, 500, 250, FR, 'french-vanguard', 'French vanguard under La Hire and Xaintrailles, 1,400 to 1,500, in among the English main body'),
+      unit('france', 'cavalry', -1950, 0, 1000, 300, FR, 'french-main-body', 'French main body under Alençon and the Bastard of Orléans, 8,000 to 9,000, joining the rout'),
     ],
     arrows: [
       arrow('english', [[250, -250], [800, -50], [1250, 400]], 90, 'english-vanguard-flight', 'The English vanguard leaves the hedges under its white standard', 'dashed'),

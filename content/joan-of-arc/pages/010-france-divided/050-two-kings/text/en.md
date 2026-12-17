@@ -7,3 +7,7 @@ Henry V besieges [Meaux](@meaux-1422) on the Marne from October 1421 until May 1
 The Dauphin Charles has not waited: on 30 October he has already taken the title of King at [Mehun-sur-Yèvre](@mehun-1422), as Charles VII. His enemies call him the "King of Bourges", because he stays so long at [Bourges](@bourges-1422).
 
 So France has two kings. Henry VI holds the north: by 1428, Paris and its country, Normandy, Perche, Alençon and most of Maine and Champagne. Charles VII is obeyed south of the Loire, between the Garonne and the Rhône, and in Dauphiné.
+
+### Notes
+
+\* Figures: Jean Juvenal, in Wylie and Waugh, 5,000 to 6,000; Le Fèvre, in Wylie and Waugh, twice the English; Oman twice Clarence's horse; Wylie and Waugh, from a record of the time, the 1,500; the Chronique de la Pucelle the 600.

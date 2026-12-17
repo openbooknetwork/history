@@ -18,7 +18,7 @@ of the claims, so that the research runs on a settled list. Every event of your 
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - What earns a page, which battles get phase pages, and the order of pages:
   `awk '/^## /{p=/Story size|Order/} p' agents/outline.md`
-- Where the context gives `failures` of the editor's review: `agents/making.md`.
+- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
 
 ## Writes
 

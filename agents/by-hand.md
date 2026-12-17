@@ -4,6 +4,9 @@ No workflow holds the work of the `name-finder`, the `glossary-name-finder`, the
 `translation-reviewer`, the `glossary-translator` and the `glossary-translation-reviewer`. The overseer, or a person,
 starts each with the block of "The dispatch" as its whole prompt, and it ends with the block of "The report".
 
+Whoever dispatched a translation stamps it: once the reviewer of a language reports `pass`, for a story or for its
+glossary, run `./node_modules/.bin/harita i18n <lang> --story <story> --stamp`, as kitap's `translating.md` says.
+
 ## The dispatch
 
 An agent started by hand gets this block as its whole prompt. It needs no code fence.
@@ -35,6 +38,9 @@ changed_files: []       # each file of the book this run wrote or changed
 unresolved: []          # each question the sources leave open, and each choice that waits for the user
 stale: []               # each file built from something this report changes or finds wrong
 ```
+
+You run no `--stamp`: the stamps are written by whoever dispatched you, after the review, as kitap's guides say.
+Where sozluk's `glossary-translation.md` says to stamp when the language is done, that run is the dispatcher's too.
 
 `status` is `pass` when the work is done and nobody else has to act, `faults` when another agent's file has to
 change, and `blocked` when the work could not be done: a file is missing, or a source is unread.

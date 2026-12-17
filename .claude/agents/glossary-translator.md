@@ -22,12 +22,15 @@ Read these before anything else. Where they differ, the later one comes first.
 
 - `node_modules/@openbooknetwork/kitap/agents/translator.md`, in full: the steps every book shares, which name the
   writing rules you read too.
-- This book's rules for every language, and the part of your language where it has one, here Turkish:
+- This book's rules for every language, and the part of your language where it has one:
 
   ```
   awk 'BEGIN{p=1} /^## /{p=!/^## (Turkish|Persian|Hindi|Russian|French|Japanese|Korean)$/} p' agents/translator.md
   awk '/^## /{p=/^## Turkish$/} p' agents/translator.md
   ```
+
+  In the `Turkish` line, put the heading of your language, where `agents/translator.md` has one: Turkish,
+  Persian, Hindi, Russian, French, Japanese or Korean. A language with no heading skips that line.
 
 - What differs for a glossary, in every book and in this one, and the blocks of a dispatch and a report:
 

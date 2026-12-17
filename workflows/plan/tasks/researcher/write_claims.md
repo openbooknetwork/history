@@ -17,7 +17,7 @@ claim, or an entry of `not_found`.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - Which sources count, when two are independent, the standing of a claim, and the claims a story turns on:
   `awk '/^## /{p=!/basis of a drawing/} p' agents/evidence.md`
-- Where the context gives `lacks` or `failures`: `agents/making.md`.
+- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
 
 ## Writes
 

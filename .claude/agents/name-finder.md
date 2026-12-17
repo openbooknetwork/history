@@ -25,14 +25,17 @@ Your prompt is the block of "The dispatch" in `agents/by-hand.md`: it names the 
 - `i18n/names/<lang>.yaml`, where it exists: the forms other stories found. An entry there stands, and you add the
   names it lacks.
 - `node_modules/@openbooknetwork/kitap/writing/<lang>.md`, the rules of the language, names among them.
-- This book's rules on names, and those of your language where it has a part, here Turkish, and the blocks of a
-  dispatch and a report:
+- This book's rules on names, and those of your language where it has a part, and the blocks of a dispatch and a
+  report:
 
   ```
   awk '/^## /{p=/Names of the story.s years/} p' agents/translator.md
   awk '/^## /{p=/^## Turkish$/} p' agents/translator.md
   awk '/^## /{p=/The dispatch|The report/} p' agents/by-hand.md
   ```
+
+  In the `Turkish` line, put the heading of your language, where `agents/translator.md` has one: Turkish,
+  Persian, Hindi, Russian, French, Japanese or Korean. A language with no heading skips that line.
 
 ## Writes
 

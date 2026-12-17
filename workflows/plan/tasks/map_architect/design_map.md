@@ -70,17 +70,14 @@ context gives, with every section it holds.
   ls content/shared/zones/
   ```
   It lists the zones other stories already drew, by folder.
-- ```
-  ./node_modules/.bin/harita patterns
-  ```
-  It lists, for each story, the families that look alike on one of its built pages. Change a family of yours it
-  lists as looking like another.
 
 ## How
 
 - **Families.** Each state, army and people of the story gets a family. The family that lies on top has the lowest
   priority number. Two families that never share land may have the same number. A state another story shows takes
-  the colour it has there. A family that only a route or a battle card uses has no zone.
+  the colour it has there. Two families whose zones can stand on one page differ clearly in colour, or one takes a
+  `pattern`: no check sees this before the pages are built. A family that only a route or a battle card uses has no
+  zone.
 - **Zones.** The zones the story needs, section by section. Name the shared zone that covers the same land in the
   same years, where one exists.
 - **The basis.** Each zone says in a line how the sources give its edge. Where no source gives a line and the zone is

@@ -75,7 +75,9 @@ read:
 
 - **People.** For each ruler, commander and writer the claims name, the form English scholarship uses today, and the
   few words that say who they are.
-- **Places.** For each place, its form for the years of the story, and where it is today.
+- **Places.** For each place, its form for the years of the story, and where it is today. kitap's rule 10 gives a
+  place today's name: here this file comes first, as "Names of the story's years" in `agents/translator.md` does
+  for the translations.
 - **States and peoples.** The name of each state, dynasty and people, and the adjective that goes with it.
 - **A form that changes.** Where a person, a place or a state changes its name within the story, it is still one
   entry: `name` is the form of most of the story, and `forms` gives each other form with its years.

@@ -27,7 +27,7 @@ and without you, so each file is whole for its reader.
   awk '/^##/{p=/A battle with phase pages|The note of a battle card/} p' agents/text.md
   awk '/^## Emblems/{exit} 1' node_modules/@openbooknetwork/harita/docs/battles.md
   ```
-- Where the context gives `lacks` or `failures`: `agents/making.md`.
+- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
 
 ## Writes
 

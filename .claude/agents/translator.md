@@ -21,13 +21,16 @@ Read these before anything else:
 - `node_modules/@openbooknetwork/kitap/agents/translator.md`, in full: the steps every book shares, which name the
   writing rules you read too.
 - This book's own rules, which come first where the two differ: the parts for every language, and the part of your
-  language where it has one, here Turkish. Then the blocks of a dispatch and a report:
+  language where it has one. Then the blocks of a dispatch and a report:
 
   ```
   awk 'BEGIN{p=1} /^## /{p=!/^## (Turkish|Persian|Hindi|Russian|French|Japanese|Korean)$/} p' agents/translator.md
   awk '/^## /{p=/^## Turkish$/} p' agents/translator.md
   awk '/^## /{p=/The dispatch|The report/} p' agents/by-hand.md
   ```
+
+  In the `Turkish` line, put the heading of your language, where `agents/translator.md` has one: Turkish,
+  Persian, Hindi, Russian, French, Japanese or Korean. A language with no heading skips that line.
 
 - `i18n/names/<lang>.yaml`: the form of each person, place and state.
 

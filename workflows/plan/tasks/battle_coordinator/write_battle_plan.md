@@ -31,7 +31,7 @@ battle out from the plan, and the battle auditor judges the result by it.
   awk '/^## Emblems/{exit} 1' node_modules/@openbooknetwork/harita/docs/battles.md
   awk '/^## /{p=/Generators|Drawing rules/} p' content/punic-wars/.plans/README.md
   ```
-- Where the context gives `lacks` or `failures`: `agents/making.md`.
+- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
 
 ## Writes
 

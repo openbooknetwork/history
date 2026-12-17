@@ -7,3 +7,7 @@ On 23 November Selim comes to Bursa for the winter, and while his troops rest, P
 Early in 1513 Selim rides on Korkut at [Manisa](@manisa-1513) with some 10,000 horsemen. Korkut slips away and hides in a cave, where he is taken; by another account he is caught by the sea near İzmir. On the road to Bursa the head of the palace gatekeepers strangles him, about 13 March.
 
 In the spring Prince Ahmed marches on Bursa, by one account with 25,000 horsemen, and beats Selim's vanguard. Selim is left with 8,000 or at most 10,000 men until Dukakinzade Ahmed Pasha and Saadet Giray's Tatars join him. The armies meet in the plain of [Yenişehir](@yenisehir-town-1513), east of Bursa, on 15 April 1513, or on 24 April by another account. In one telling, Prince Ahmed's charge breaks the troops sent against him, but the beylerbey of Anatolia with the Janissaries on one side and the Tatars on the other rout his army. As he flees, the bank of a ditch gives way and he falls with his horse into the water. Dukakinzade catches him, and Selim has the same gatekeeper strangle him.
+
+### Notes
+
+\* Figures: Hammer, after Menavino for the 8,000 and Venetian reports for the 10,000; Emecen for 15 April, Hammer after Ulloa for 24 April.

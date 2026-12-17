@@ -7,3 +7,7 @@ Mayıs 1516’da ordular Mardin’in güneybatısında, Kızıltepe (o zamanki a
 Artık [Birecik](@birecik-1516), [Ergani](@ergani-1516) ve Sincar teslim olur, Mardin kasabası da ikinci kez teslim olur. İç kalesi ise teslim olmaz. Kara Han’ın kardeşi Süleyman Han orayı kışa kadar, belki daha uzun süre tutar. Şanlıurfa’nın (o zamanki adıyla Ruha), Harput’un ve Musul’un ne zaman teslim olduğu belirsizdir. Diyarbekir bölgesi artık sultanındır ve Kürt beyleri kendi topraklarını ona bağlı olarak ellerinde tutar.
 
 26 Haziran’da Kara Han’ın başı, Orta Anadolu’dan doğuya doğru yürüyen Selim’e ulaşır.
+
+### Notlar
+
+\* Rakamlar: 20.000 için Hammer ve Tan’da İdris; gerisi için Hammer’in savaş düzeni; kayıplar için Tan ve İlhan.

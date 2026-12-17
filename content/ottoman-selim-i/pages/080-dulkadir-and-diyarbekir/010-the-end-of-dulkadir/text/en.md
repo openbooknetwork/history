@@ -7,3 +7,7 @@ With Kemah taken on 19 May 1515, Selim turns on Dulkadir. On 5 June at [Sivas](@
 The armies meet at Ördekli, near [Göksun](@goksun-1515), on 13 June, or 12 June by another reckoning. Ali Bey calls on the Turkmen who once followed his father, and some come over. In one account Janissary musketeers fire from behind wagons and break the Dulkadir horse. Alaüddevle falls back to Turnadağ, and the fighting goes on at the foot of the mountain. He is killed, though the accounts differ on how and where: an Ottoman groom, struck by his fine clothes, leaps on him there and cuts off his head, or he is taken and put to death with four of his sons.
 
 The heads of Alaüddevle and his men are brought to Selim at Göksun, and he sends Alaüddevle's on to Cairo with his letter of victory, as a warning. At Göksun he gives Dulkadir to Ali Bey to rule as an Ottoman vassal, and the Friday sermon is read in Selim's name. Dulkadir keeps its own ruler, but the Mamluk sultan is no longer its overlord.
+
+### Notes
+
+\* Figures: Hammer, Emecen and Turan for 12 June; Turan for the Ottoman 10,000 and the thirty beys; Hammer for the 10,000 Janissaries and the sons taken; Emecen for 10,400, the vanguard and the Dulkadir horse; Köker for the army of 30,000; Arifi Paşa for the Dulkadir 30,000.

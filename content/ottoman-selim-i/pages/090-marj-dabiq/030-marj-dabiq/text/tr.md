@@ -9,3 +9,7 @@ Selim, Hadım Sinan Paşa ve kapıkulu askerleriyle merkezde durur. Sultanın t�
 Alanda kaç adam bulunduğunu kimse bilmez. Osmanlılar için verilen sayılar 8.000 yeniçeri ile 25.000–30.000 atlıdan yaklaşık 120.000 adama kadar değişir, Memlükler için 50.000 ile 80.000 arasındadır ve bunların belki 5.000 ile 14.000 kadarı sultanın kendi memlükleridir. Osmanlı topları 50, yaklaşık 300 araba ya da 500 olarak sayılır. Memlüklerin de topları vardır, ama atlıları hücuma ve kılıca güvenir.
 
 Suriye’nin kaderi bu güne bağlıdır, Suriye’nin ötesinde de Mısır yolu.
+
+### Notlar
+
+\* Rakamlar: Emecen, ama 120.000 için başka kaynaklar; 50.000 ve 1.000 karanisa için Hammer; yeniçeri ve atlılar, 50 top, 12.000 memlük ve yaklaşık 1.000 için Hammer’deki bir Venedik raporu; 500 top için İbn Zünbül; hücum için İbn İyas.

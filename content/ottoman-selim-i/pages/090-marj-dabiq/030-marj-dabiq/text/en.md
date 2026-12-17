@@ -9,3 +9,7 @@ Selim stands in the centre with Hadım Sinan Pasha and the household troops. In 
 No one knows how many men stand on the field. The Ottomans are given at anywhere from 8,000 Janissaries and 25,000 to 30,000 horsemen to about 120,000 men, and the Mamluks at 50,000 to 80,000, among them perhaps 5,000 to 14,000 of the sultan's own mamluks. The Ottoman guns are counted at 50, at about 300 carts, or at 500. The Mamluks have guns too, but their horsemen trust in the charge and the sword.
 
 Syria hangs on the day, and beyond Syria the road to Egypt.
+
+### Notes
+
+\* Figures: Emecen, but other sources for 120,000; Hammer for 50,000 and the 1,000 Qaranisa; a Venetian report in Hammer for the Janissaries and horse, the 50 guns, the 12,000 mamluks and about 1,000; Ibn Zunbul for 500 guns; Ibn Iyas for the charge.

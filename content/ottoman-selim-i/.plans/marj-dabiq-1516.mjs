@@ -32,14 +32,14 @@ const mark = (u, w, label, note, color, icon = 'user') => ({ lnglat: P(u, w), ic
 
 // --- the names of the units, as the plan gives them ---
 const N = {
-  anatolian: 'Ottoman right, the army of Anatolia under Zeynel Pasha, with Hüsrev Pasha, Şehsuvaroğlu Ali Bey and Mahmud Bey Ramazanoğlu; 20,000 (Emecen)',
-  guns: 'Ottoman guns, chained carriage to carriage: about 300 carriages (Emecen), 50 (a Venetian report in Hammer) or 500 (Ibn Zunbul and Suheili)',
-  janissaries: 'Janissaries with their muskets: 12,000 (Emecen) or 8,000 (a Venetian report in Hammer)',
-  household: 'Selim and the grand vizier Hadım Sinan Pasha with the household troops; 30,000 (Emecen)',
-  rumelian: 'Ottoman left under Bıyıklı Mehmed Pasha and Mehmed Pasha of Rum, with Yusuf Pasha of Rumelia and Saadet Giray in Emecen; 20,000 (Emecen)',
+  anatolian: 'Ottoman right, the army of Anatolia under Zeynel Pasha, with Hüsrev Pasha, Şehsuvaroğlu Ali Bey and Mahmud Bey Ramazanoğlu; 20,000',
+  guns: 'Ottoman guns, chained carriage to carriage: about 300 carriages, 50 or 500',
+  janissaries: 'Janissaries with their muskets: 12,000 or 8,000',
+  household: 'Selim and the grand vizier Hadım Sinan Pasha with the household troops; 30,000',
+  rumelian: 'Ottoman left under Bıyıklı Mehmed Pasha and Mehmed Pasha of Rum, with, by one account, Yusuf Pasha of Rumelia and Saadet Giray; 20,000',
   khayr: 'Mamluk left under Khayr Bey, governor of Aleppo',
   qaranisa: 'The qaranisa, the older mamluks, under the atabek Sudun al-Ajami',
-  julban: 'Al-Ghawri under his standard, with the caliph al-Mutawakkil III, Prince Kasım and his own mamluks, the julban; 5,000 to 14,000 horsemen (Lane-Poole)',
+  julban: 'Al-Ghawri under his standard, with the caliph al-Mutawakkil III, Prince Kasım and his own mamluks, the julban; 5,000 to 14,000 horsemen',
   sibay: 'Mamluk right under Sibay, governor of Damascus',
 };
 

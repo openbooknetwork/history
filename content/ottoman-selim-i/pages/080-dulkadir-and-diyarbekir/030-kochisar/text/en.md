@@ -7,3 +7,7 @@ In May 1516 the armies meet on a plain near Kızıltepe (then Koçhisar), southw
 [Birecik](@birecik-1516), [Ergani](@ergani-1516) and Sinjar now come over, and Mardin's town surrenders a second time. Its citadel does not. Qara Khan's brother Sulayman Khan holds it into the winter, or longer. When Şanlıurfa (then Ruha), Harput and Mosul come in is uncertain. The region of Diyarbekir is now the sultan's, with the Kurdish beys holding their own lands under him.
 
 On 26 June Qara Khan's head reaches Selim, who is marching east through central Anatolia.
+
+### Notes
+
+\* Figures: İdris, in Hammer and Tan, for the 20,000; Hammer's order of battle for the rest; Tan and İlhan for the losses.

@@ -4,4 +4,8 @@
 
 Osmanlılar alanı tutar. [Şahın ordugâhı](@chaldiran-the-janissaries-camp) hazinesi, emirleri ve kadınlarıyla, aralarında en sevdiği karısıyla birlikte onların eline geçer. Ordugâhta esir alınan erkekler idam edilir.
 
-Kayıplar da orduların büyüklüğü kadar belirsizdir. Bir Safevi tarihine göre 2.000 Safevi ve 3.000 Osmanlı ölür, bir başkasına göre 7.000 Kızılbaş ve 20.000 Türk; bir Venedikli yazar ise Osmanlı ölülerini 30.000 olarak verir. Osmanlı ölüleri arasında Rumeli beylerbeyi ile on ila on yedi sancak beyi, yani sancak valisi de vardır. Şahın on dört hanı da düşer.
+Kayıplar da orduların büyüklüğü kadar belirsizdir. Bir Safevi tarihine göre 2.000 Safevi ve 3.000 Osmanlı ölür, bir başkasına göre 7.000 Kızılbaş ve 20.000 Türk; bir Venedikli yazar ise Osmanlı ölülerini 30.000 olarak verir.\* Osmanlı ölüleri arasında Rumeli beylerbeyi ile on ila on yedi sancak beyi, yani sancak valisi de vardır. Şahın on dört hanı da düşer.
+
+### Notlar
+
+\* 2.000 ve 3.000 için Hasan-ı Rumlu, 7.000 ve 20.000 için Alem-ara-yı Safevi, 30.000 için Giovio.

@@ -7,3 +7,7 @@ Kemah’ı 19 Mayıs 1515’te alan Selim, Dulkadıroğullarına yönelir. 5 Haz
 Ordular 13 Haziran’da, başka bir hesaba göre 12 Haziran’da, [Göksun](@goksun-1515) yakınındaki Ördekli’de karşılaşır. Ali Bey bir zamanlar babasının ardından giden Türkmenlere seslenir ve bir kısmı onun tarafına geçer. Bir anlatıma göre yeniçeri tüfekçileri arabaların arkasından ateş ederek Dulkadir atlılarını bozar. Alaüddevle Turnadağ’a çekilir ve çarpışma dağın eteğinde sürer. Alaüddevle öldürülür, ama nasıl ve nerede öldürüldüğü anlatımlarda farklıdır: ya bir Osmanlı seyisi onun gösterişli giysilerinden etkilenip orada üzerine atılır ve başını keser, ya da Alaüddevle yakalanır ve dört oğluyla birlikte idam edilir.
 
 Alaüddevle’nin ve adamlarının başları Göksun’da Selim’e getirilir. Selim, Alaüddevle’ninkini ibret olsun diye zafernamesiyle birlikte Kahire’ye gönderir. Göksun’da Dulkadıroğullarını bir Osmanlı vasalı olarak yönetmesi için Ali Bey’e verir ve cuma hutbesi Selim adına okunur. Dulkadıroğulları kendi hükümdarını korur, ama Memlük sultanı artık onun metbuu, yani üst hükümdarı değildir.
+
+### Notlar
+
+\* Rakamlar: 12 Haziran için Hammer, Emecen ve Turan; Osmanlıların 10.000’i ve otuz bey için Turan; 10.000 yeniçeri ve yakalanan oğullar için Hammer; 10.400, öncü ve Dulkadir atlıları için Emecen; 30.000 kişilik ordu için Köker; Dulkadir’in 30.000’i için Arifi Paşa.

@@ -7,3 +7,7 @@ From [Damascus](@damascus-1516-12) Selim writes to the new sultan. If Tumanbay s
 Tumanbay sends Janbirdi al-Ghazali, once governor of Hama, towards Gaza with 5,000 or 10,000 men, a small force by one account. Selim sends his grand vizier, Hadım Sinan Pasha, ahead from Damascus with 4,000 or 5,000. On 21 December 1516 the two meet by the caravanserai of [Khan Yunis](@khan-yunis-1516), south-west of Gaza. The Mamluks are beaten and many of their emirs fall. Wounded, al-Ghazali rides back to Cairo with a few men. One account dates the fight two days earlier, and another places it far to the north-east.
 
 While the armies fight, word spreads in Gaza that al-Ghazali has won. Townsmen, or by one account the troops of a Mamluk officer of the town, fall on the Ottoman camp and kill the Ottomans they find there, the sick and the old among them. When the battle is won, Selim has the people of Gaza massacred: about a thousand men, women and children die, by one count.
+
+### Notes
+
+\* Figures: Emecen for 4,000 Ottomans and 5,000 Mamluks, Hammer for 5,000 Ottomans and 10,000 Mamluks, Ibn Iyas for the small force.

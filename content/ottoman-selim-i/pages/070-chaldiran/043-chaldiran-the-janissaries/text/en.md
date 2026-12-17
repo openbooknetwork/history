@@ -4,4 +4,8 @@
 
 The Ottomans hold the field. [The shah's camp](@chaldiran-the-janissaries-camp) falls to them, with his treasure, his emirs and his women, among them his favourite wife. The men taken prisoner in the camp are put to death.
 
-The losses are as uncertain as the size of the armies. One Safavid chronicle gives 2,000 Safavid dead and 3,000 Ottoman; another gives 7,000 Kizilbash and 20,000 Turks; a Venetian writer puts the Ottoman dead at 30,000. Among the Ottoman dead are the beylerbey of Rumelia and between ten and seventeen sanjak beys, the governors of provinces; fourteen of the shah's khans fall as well.
+The losses are as uncertain as the size of the armies. One Safavid chronicle gives 2,000 Safavid dead and 3,000 Ottoman; another gives 7,000 Kizilbash and 20,000 Turks; a Venetian writer puts the Ottoman dead at 30,000.\* Among the Ottoman dead are the beylerbey of Rumelia and between ten and seventeen sanjak beys, the governors of provinces; fourteen of the shah's khans fall as well.
+
+### Notes
+
+\* Hasan-i Rumlu for 2,000 and 3,000, the Âlem-ârâ-yı Safevî for 7,000 and 20,000, Giovio for 30,000.

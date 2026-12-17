@@ -7,3 +7,7 @@ Memlük komutanı Canbirdi Gazali aralıkta Gazze yakınında yenilince Osmanlı
 Memlük sultanı Tomanbay, Osmanlılar çölde yorgun düşmüşken Salihiye’de saldırmayı yeğler, ama güçlü bir savunma hattı isteyen emirlerine boyun eğer. Şehrin hemen dışındaki Ridaniye’de [Mukattam tepelerinden](@muqattam-1517) ırmağa doğru bir hendek kazarlar. Hendeğin arkasında İskenderiye limanından ve sultanların oturduğu Kahire Kalesi’nden getirilmiş toplar durur. Kalkanlar ve tahta perdeler bu topları gizler, bazı ağır toplar da Osmanlıları ani bir yaylım ateşiyle karşılamak için kuma gömülmüştür. Bazı Osmanlı anlatımları hendeğin 6 km uzunluğunda olduğunu söyler ve 200 top sayar, ama top sayısı şüphelidir. Tomanbay’ın yaklaşık otuz sancak altında, memlüklerden ve Bedevilerden oluşan 20.000 kadar atlısı vardır.
 
 Selim esirlerden, casuslardan ve Hayır Bey’in adamlarından gizli topları öğrenir. Hattın üzerine önden saldırmamaya, onu Mukattam tepeleri üzerinden dolanmaya karar verir. Bir anlatıma göre Gazali, Memlüklerin planını Hayır Bey aracılığıyla gizlice ona iletir; bir başkası ise Gazali’yi sadık sayar. Ordular 22 Ocak 1517 Perşembe günü karşılaşır; bir anlatım ertesi günü verir.
+
+### Notlar
+
+\* Rakamlar: Emecen; Memlük ordusu için İbn İyas, ona dayanarak Emecen de aynısını verir; 25.000 için Hammer.

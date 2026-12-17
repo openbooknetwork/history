@@ -13,3 +13,7 @@ The Taira come up under Kiyomori's son Taira no Shigehira, with his brother Tomo
 Yorimasa, hit by an arrow while he covers the prince's escape, takes his own life at the Byōdō-in. Mochihito is shot from his horse and killed on the road to Nara, and the Nara monks coming to meet him turn back.
 
 Early in the 6th month by the Japanese count, in the summer of 1180, Kiyomori moves the court, the child emperor and both retired emperors to his own estate at [Fukuhara](@fukuhara-1180), where Kobe now stands, away from the warrior monks near Kyoto.
+
+### Notes
+
+\* Figures: *The Tale of the Heike* for the 1,500 and the 28,000; Murdoch and Brinkley for the lower figures.

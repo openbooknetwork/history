@@ -13,3 +13,7 @@ Yoritomo then crosses into Sagami with about three hundred men and takes post on
 Yoritomo hides in the Hakone hills with a handful of men. It is told that Kajiwara Kagetoki, a man of Ōba's army, finds his hiding place and sends the search another way. From [Cape Manazuru](@cape-manazuru) Yoritomo escapes by boat across the bay to [Awa](@awa-boso-1180) on the Bōsō peninsula, where friends take him in.
 
 From Awa he marches round the head of the bay, through Kazusa, Shimōsa and Musashi. On the way the warriors of the Kantō, the great eastern plain, come over to him. Many are of Taira families themselves, such as the Chiba and Taira no Hirotsune, the vice-governor of Kazusa. By one count he has ten thousand men when he reaches the Sumida River, and Hirotsune joins him there with twenty thousand more; by another he leads some twenty-five thousand. That autumn he makes [Kamakura](@kamakura-1180), on the coast of Sagami, his headquarters.
+
+### Notes
+
+\* Figures: *The Tale of the Heike* for Yoritomo's 300 and, as Ōba's report, the 1,000; Murdoch and Brinkley for the 3,000 and Itō's 300.

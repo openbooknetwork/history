@@ -11,3 +11,7 @@ Yoshinaka flees east with about a dozen men to look for Imai, who has left Seta 
 @image tomoe-gozen
 
 Imai stays behind to hold off the pursuers, and Yoshinaka rides on alone toward the pine wood of [Awazu](@awazu). As the story of his end goes, it is the 23rd day of the month and nearly dark. The rice fields lie under a skin of ice, and his horse sinks to its neck in the mud. Ishida Tamehisa, a warrior of Miura, shoots him in the face, and his head is taken. When Imai sees that his lord is dead, he puts the point of his sword in his mouth and throws himself from his horse.
+
+### Notes
+
+\* Figures: *The Tale of the Heike*.

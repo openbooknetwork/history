@@ -7,3 +7,7 @@ Yoritomo passes the [Shirakawa Barrier](@shirakawa-barrier) on 11 September. Fro
 On 2 October Yasuhira sets [Hiraizumi](@hiraizumi-1189) on fire and leaves it. Yoritomo enters the burnt city the next day, and pays his men from the gold, silver and goods that three generations of the Northern Fujiwara have stored. Yasuhira offers to surrender and is refused. He flees north, and on 14 October his own retainer Kawada Jirō kills him at [Nienosaku](@nienosaku) and brings the head to Yoritomo. Yoritomo has Kawada put to death for betraying his lord. By another account Yasuhira has fled across the strait to Ezo, today's Hokkaido, when his man kills him.
 
 With the court's leave Yoritomo takes over the government of Mutsu and Dewa. The Northern Fujiwara are gone, and from now on his rule reaches across the whole country.
+
+### Notes
+
+\* Figures: *Azuma Kagami* for Yoritomo's army; Kitazume for Yasuhira's.

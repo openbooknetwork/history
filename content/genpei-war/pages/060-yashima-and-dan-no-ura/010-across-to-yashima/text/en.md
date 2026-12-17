@@ -7,3 +7,7 @@ His men set fire to the houses of Takamatsu and [Mure](@mure). Thinking a great 
 @image nasu-no-yoichi-fan
 
 The Taira draw off to [Shido Bay](@shido-bay). There on 24 March Yoshitsune attacks again with thirty ships brought by Kōno Michinobu of Iyo, and the Taira sail west to the base of Kiyomori's son Taira no Tomomori at [Hikoshima](@hikoshima). Kajiwara arrives with the main fleet a day later and finds only ashes. Yashima is won, but most of the Taira fleet has escaped.
+
+### Notes
+
+\* Figures: Brinkley for the Minamoto; *The Tale of the Heike* for the Taira, by a captive's word.

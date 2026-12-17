@@ -7,3 +7,7 @@ The fleets meet on 25 April at [Dan-no-ura](@dan-no-ura) in the [Straits of Shim
 @image dan-no-ura-engi-scroll
 
 Munemori, the head of the house, sails with the Taira fleet, and so does the child emperor Antoku, who has the regalia of the throne on board. The Taira have no other base left and nowhere to fall back to: the emperor, the regalia and the house itself hang on this one fight.
+
+### Notes
+
+\* Figures: *The Tale of the Heike* for the 3,000 and 1,000 ships; *Azuma Kagami* for 840 and about 600; Murdoch for about 700 and no more than 500; Brinkley for 700 to 800 and some 500.

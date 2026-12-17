@@ -11,3 +11,7 @@ In the night before the battle the Taira break and flee without a fight. As the 
 Yoritomo wants to pursue them to Kyoto, but his officers hold that the Kantō must be made safe first. The Satake of Hitachi, though Minamoto themselves, stand against him. He turns back to Kamakura.
 
 Inland, in Shinano, his cousin Minamoto no Yoshinaka has risen in answer to the prince's summons. Yoshinaka has grown up in the hills of [Kiso](@kiso-1180), and he fights on his own account, not under Yoritomo. In 1180, before winter, he beats the Taira governor of Shinano and pushes on into Kōzuke.
+
+### Notes
+
+\* Figures: Brinkley for the lower figures; *The Tale of the Heike* for the higher.

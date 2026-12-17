@@ -7,3 +7,7 @@ The army marches through Harima, and late in the 9th month by the Japanese count
 Then Sasaki Moritsuna, one of Noriyori's warriors, gives a local man fine clothes and a sword to show him a shallow place. He rides his horse into the strait with a few of his men, swimming where it is deep and wading where it is not, and reaches the far side. By one account the whole army rides in after him. All day the riders fight the enemy ships from the water, and at nightfall they land on Kojima. The next day the fleet of the Taira sails back to [Yashima](@yashima-january-1185), and Moritsuna is given Kojima as his reward.
 
 It is a small fight, yet the best that Noriyori's march can show. His army can walk the coast, but without ships it cannot reach the Taira on the sea.
+
+### Notes
+
+\* Figures: *The Tale of the Heike*.

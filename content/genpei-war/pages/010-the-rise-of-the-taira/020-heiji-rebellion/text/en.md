@@ -5,3 +5,7 @@ Kiyomori hurries back to [Rokuhara](@rokuhara). Nijō escapes to him dressed as 
 The Minamoto hold the emperor's palace, and the Taira attack it, by one account with 1,000 men under Kiyomori's eldest son Taira no Shigemori and his uncle Taira no Yorimori. They fall back as if beaten, draw the Minamoto out, then turn and take the palace. Minamoto no Yorimasa, camped outside with 300 men, goes over to the Taira. The Minamoto attack on Rokuhara fails with heavy loss, and they flee the capital.
 
 Yoshitomo heads east to raise new troops, losing many men where the monks of Mount Hiei bar the road. In [Owari](@owari) a retainer who has taken him in kills him in his bath. His son Minamoto no Yoritomo, thirteen or fourteen years old, is captured. Kiyomori's stepmother pleads for his life, and he is exiled to [Izu](@izu). The youngest son, the baby Minamoto no Yoshitsune, is placed in the [Kurama temple](@kurama-temple) by Kiyomori's order. About 1174, at fifteen, he slips away north to [Hiraizumi](@hiraizumi), where Fujiwara no Hidehira, the great lord of Mutsu, takes him in.
+
+### Notes
+
+\* Figures: Murdoch; Wikipedia for the 500.

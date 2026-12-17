@@ -5,3 +5,7 @@ Noriyori leads the main army down the direct road west and camps before the [Iku
 The Taira wait along the shore between the two gates, a hundred thousand men by one account. Kiyomori's son Tomomori commands at the Ikuta wood, with his brother Shigehira as his second. Kiyomori's youngest brother Tadanori leads the western army. Munemori has the child emperor Antoku and the regalia with him. Their ships lie along the beach, and across the sea is their other base, [Yashima](@yashima-base-1184).
 
 The attack comes on 20 or 21 March 1184, the 7th day of the 2nd month by the Japanese count. For Go-Shirakawa the prize is the regalia. For the Taira, this camp is their road back to the capital, and behind it there is only the sea.
+
+### Notes
+
+\* Figures: *The Tale of the Heike*; Murdoch for the 70,000 and Brinkley for the 76,000.

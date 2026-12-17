@@ -9,3 +9,7 @@ Then hunger stops the war. In the Yōwa famine, drought and floods ruin the harv
 @image hojoki-manuscript
 
 Only in the north does fighting go on. In 1181 or 1182 Jō Nagamochi, head of a Taira house of Echigo, leads the men of Echigo, Dewa and Aizu into [Shinano](@shinano-1181) against Minamoto no Yoshinaka, Yoritomo's cousin. At [Yokotagawara](@yokotagawara), the story goes, Yoshinaka's men come on in seven bands under red Taira flags, and the Jō cheer them as friends. Then the bands join, raise the white flags of the Minamoto, and destroy the Jō army. One account gives forty thousand horsemen against three thousand. Yoshinaka goes on to overrun [Echigo](@echigo-1181).
+
+### Notes
+
+\* Figures: *The Tale of the Heike*.

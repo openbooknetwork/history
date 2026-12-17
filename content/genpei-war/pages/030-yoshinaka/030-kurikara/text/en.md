@@ -7,3 +7,7 @@ The famous oxen with burning torches tied to their horns, driven into the Taira 
 @image kurikara-pass-today
 
 Yoshinaka follows the Taira back into Kaga and beats them again at Shinohara, in a battle that opens with duels of champions. Among the dead is Saitō Sanemori, an old warrior of the Taira side, past seventy, who, the story goes, has dyed his hair black to fight among the young. The Taira are chased along the road all the way to Seta, close to Kyoto. Their army is gone.
+
+### Notes
+
+\* Figures: *The Tale of the Heike*.

@@ -9,3 +9,7 @@ Go-Shirakawa returns to the capital escorted by Minamoto no Yoshinaka's army, an
 Yoshinaka sends an army west to cross to Yashima. Late in 1183 a Taira fleet under Taira no Tomomori, a son of Kiyomori, and his cousin Noritsune meets it at sea off Mizushima in Bitchū. The Taira lash their ships into one platform, boarded over so that their men can fight as if on land. They shoot, close in hand to hand, and swim their horses ashore to rout the Minamoto, whose leader Ashikaga Yoshikiyo is killed. One account, which calls him Yada Yoshikiyo, gives him seven thousand men in five hundred ships against a thousand Taira vessels.
 
 Then the Taira beat Yukiie at [Muroyama](@muroyama) in Harima, attacking him with five divisions in turn. By one account only thirty of his five hundred men are left when he breaks out, takes ship and flees on to Kawachi.
+
+### Notes
+
+\* Figures: *The Tale of the Heike*.

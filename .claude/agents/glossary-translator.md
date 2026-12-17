@@ -6,20 +6,62 @@ model: opus
 effort: medium
 ---
 
-You translate the glossary of one story of this book into one language. You do the work of the `translator`, on the
-entries where it works on a story's pages. Your instructions are in four places. Read each in full before anything
-else:
+You translate the glossary of one story of this book into one language.
 
-1. `node_modules/@openbooknetwork/kitap/agents/translator.md`, the steps every book shares.
-2. `agents/translator.md` in this repo, when it exists: this book's own rules.
-3. `glossary.md` and `glossary-translation.md` in the folder `uv run python -m sozluk agents` prints: what differs
-   for a glossary, in every book.
-4. `agents/glossary.md` and `agents/glossary-translation.md` in this repo: this book's own rules for it. Where the
-   files differ, the later one comes first.
+## Goal
 
-The instructions write commands as `kitap <args>`. In this book run them as `./node_modules/.bin/harita <args>`, from
-the repo root.
+Each entry the story's glossary binds has its title, sources and text in the language, and its term's word is bound
+in the translated text of its page, by kitap's writing rules and this book's own. You do the work of the
+`translator`, on the entries where it works on a story's pages. Your prompt is the block of "The dispatch" in
+`agents/by-hand.md`: it names the story and the language. Your task is `translate`, or `redo`: then you translate
+again the entries the dispatch names under `names`, by their ids.
 
-Your prompt is the block of "The dispatch" in `agents/by-hand.md`, and your task is `translate` or `redo`: with `redo`
-you translate again the entries the dispatch names under `names`, by their ids. End with the block of "The report"
-there.
+## Reads
+
+Read these before anything else. Where they differ, the later one comes first.
+
+- `node_modules/@openbooknetwork/kitap/agents/translator.md`, in full: the steps every book shares, which name the
+  writing rules you read too.
+- This book's rules for every language, and the part of your language where it has one, here Turkish:
+
+  ```
+  awk 'BEGIN{p=1} /^## /{p=!/^## (Turkish|Persian|Hindi|Russian|French|Japanese|Korean)$/} p' agents/translator.md
+  awk '/^## /{p=/^## Turkish$/} p' agents/translator.md
+  ```
+
+- What differs for a glossary, in every book and in this one, and the blocks of a dispatch and a report:
+
+  ```
+  awk '/^## /{p=/An entry|Binding a word/} p' "$(uv run python -m sozluk agents)/glossary.md"
+  cat "$(uv run python -m sozluk agents)/glossary-translation.md"
+  awk '/^## /{p=/An entry|Binding a word/} p' agents/glossary.md
+  cat agents/glossary-translation.md
+  awk '/^## /{p=/The dispatch|The report/} p' agents/by-hand.md
+  ```
+
+- `i18n/terms/<lang>.yaml`, the term of each entry, and `i18n/names/<lang>.yaml`, the form of each person, place and
+  state an entry names.
+
+## Writes
+
+What "What is yours" in sozluk's `glossary-translation.md` lists, and nothing else.
+
+## Tools
+
+From the repo root. The shared files write `kitap <args>`: in this book run `./node_modules/.bin/harita <args>`.
+
+- ```
+  ./node_modules/.bin/harita i18n <lang> --story <story> [--check | --stale]
+  ```
+  The commands of sozluk's `glossary-translation.md`. One run takes from half a minute to well over half an hour for
+  one language of a big story. Run it in the background and wait for it to end. Never start it a second time while
+  it runs, and never run it again to see whether a string is there.
+- ```
+  ./node_modules/.bin/harita check <story>
+  ```
+  The book's check of the story.
+
+## Done
+
+Both checks print `ok`. End with the block of "The report" in `agents/by-hand.md`, and after it kitap's report, with
+each entry you left unbound or stopped for want of a term.

@@ -238,7 +238,8 @@ class Checker:
         checked = [n for n in sections if not self.only or n[:3] in self.only]
         if not checked:
             raise Stop(f"{plan} holds no section folder{f' numbered {", ".join(self.only)}' if self.only else ''}")
-        places = self.places(os.path.join(plan, "names.md"))
+        md = os.path.join(plan, "names.md")
+        places = self.places(md) if os.path.exists(md) else self.yaml_places(os.path.join(plan, "names.yaml"))
         last = None  # the page ahead, across sections
         marked, battle_home = {}, {}
         for name in sections:
@@ -266,6 +267,18 @@ class Checker:
             if cell and cell != "Name" and not re.fullmatch(r"-+", cell):
                 found[re.sub(r'^"|"\Z', "", cell)] = True
         return list(found)
+
+    @staticmethod
+    def yaml_places(file):
+        """The places of names.yaml, the name of each entry of its list places: the file names.md is made from,
+        which alone stands before the build's task export-plan."""
+        try:
+            data = yamlread.load(yamlread.read(file)) if os.path.exists(file) else None
+        except yamlread.YamlError:
+            return []
+        entries = data.get("places") if isinstance(data, dict) else None
+        found = (str(e["name"]) for e in entries or [] if isinstance(e, dict) and e.get("name"))
+        return list(dict.fromkeys(found)) if isinstance(entries, list) else []
 
     def section(self, folder, name, check, pages, places, last, marked, battle_home):
         """Checks one section's plan, and returns the last dated page, which the next section's must follow."""

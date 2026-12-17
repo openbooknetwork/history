@@ -406,3 +406,15 @@ def test_usage(tmp_path, args):
     """Without a story the port prints its usage and ends with status 2."""
     out, err, code = port(args, tmp_path)
     assert (out, code) == (b"", 2) and err.startswith(b"usage: python -m story.validators.plan_check ")
+
+
+def test_places_come_from_names_yaml_before_names_md_stands(made, tmp_path):
+    """The plan workflow has names.yaml and no names.md yet: its places give the same notes."""
+    shutil.copytree(made / "content" / "places", tmp_path / "content" / "places")
+    (tmp_path / "content" / "places" / ".plan" / "names.md").unlink()
+    places = ["Orléans", "Reims", "Paris", "Burgundy", "Saint-Denis", "Macedonia", "Loire"]
+    (tmp_path / "content" / "places" / ".plan" / "names.yaml").write_text(
+        dump({"people": [{"name": "Joan"}], "places": [{"name": n, "years": "1429"} for n in places]}))
+    before = port(["places"], made)
+    assert b"Paris" in before[0]
+    assert port(["places"], tmp_path) == before

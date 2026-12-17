@@ -9,3 +9,7 @@ The forts still fire on any Germans within range. On 8 August General Karl von E
 [Fort Barchon](@fort-barchon) falls by the 9th and Évegnée by the 12th. That day the heaviest siege guns open fire, among them 42-centimetre howitzers. Pontisse falls on the 13th, Liers and Fléron on the 14th, Boncelles and Lantin on the 15th. The same day the magazine of Fort Loncin blows up under the shells, and Leman is pulled unconscious from the ruins and taken prisoner. [Hollogne](@fort-hollogne) and [Flémalle](@fort-flemalle), the last two, hold out until the morning of 16 August.
 
 The way west is open. How long Liège has delayed the German march is disputed: perhaps not at all, perhaps up to five days.
+
+### Notes
+
+\* Figures, all as Wikipedia cites them: Strachan for the 59,800; Humphries and Maker for the 30,000; Zuber for the other counts of both sides.

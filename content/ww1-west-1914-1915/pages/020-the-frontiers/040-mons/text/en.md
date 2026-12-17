@@ -11,3 +11,7 @@ On Sunday 23 August the BEF fights its first battle of the war. German guns open
 The attack spreads west along the canal until six German divisions are fighting two British. Soon after noon the Germans cross near Obourg, and at about two the Royal Fusiliers leave Nimy. That evening and night II Corps goes back about 5 km, to a line through [Frameries](@frameries) and Wasmes. The British have lost just over 1,600 men. How many the Germans have lost is disputed. They are over the canal, but a day late.
 
 At about midnight or soon after, Lieutenant Edward Spears, the British liaison officer with the French, brings news that their Fifth Army is retreating. The BEF would stand alone, so Sir John orders it back too, from early on the 24th.
+
+### Notes
+
+\* Figures: Blondeau; Gordon, in Wikipedia, for the 80,000; Edmonds for the British losses.

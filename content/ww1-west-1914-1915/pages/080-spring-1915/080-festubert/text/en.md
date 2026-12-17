@@ -7,3 +7,7 @@ The next night the Germans draw back just over 1 km to a new line dug in haste. 
 By then the want of shells is a quarrel at home. It helps to bring down Britain's Liberal government. On 25 May the prime minister, H. H. Asquith, forms a coalition, and David Lloyd George gets a new Ministry of Munitions.
 
 @image munitions-1915
+
+### Notes
+
+\* Figures: Edmonds.

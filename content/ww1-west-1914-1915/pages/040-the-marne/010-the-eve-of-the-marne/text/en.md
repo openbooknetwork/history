@@ -11,3 +11,7 @@ In Lorraine the German Sixth Army of Crown Prince Rupprecht of Bavaria has attac
 @image marne-joffre-order
 
 That day Joffre writes the order his troops will hear in the morning. A unit that can advance no further must hold its ground and “be slain rather than give way”.
+
+### Notes
+
+\* Figures: Edmonds.

@@ -9,3 +9,7 @@ In the centre the Belgians lose ground, and on 26 October they fall back to the 
 On 30 October the Germans wade forward, cross the bank and take [Ramskapelle](@ramskapelle). Belgian and French troops win it back. By then the attackers stand knee-deep, with a lake behind them. That night Beseler’s corps begins to go back over the Yser. Another corps stays across near Diksmuide until 2 November.
 
 By some counts the battle lasts until 10 November, but the line is now safe. The flood shields the Germans too, and they can now send their divisions south to Ypres. About 14,000 Belgians have been killed or wounded.
+
+### Notes
+
+\* Figures: the Belgian army's report; Ronarc'h for the marines.

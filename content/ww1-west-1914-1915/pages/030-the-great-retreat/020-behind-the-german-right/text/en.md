@@ -9,3 +9,7 @@ On the evening of the 25th German troops begin to sack [Leuven](@louvain-library
 The Germans say that civilians have fired on them. They are wrong. A British inquiry of 1915 finds that Germans shot at Germans, as troops beaten by the Belgians came back into the town in disorder. Leuven is one town of many. In Belgium the German army deliberately kills about 5,500 civilians from August to October 1914, and in France about 900.
 
 Early on the 26th the German high command takes still more men from the right wing. It orders two corps and a cavalry division to the Eastern Front, where Germany is fighting Russia. The armies marching on France go on without them.
+
+### Notes
+
+\* Figures: Perris for the Germans; Lodier for the garrison; the German command for the prisoners.

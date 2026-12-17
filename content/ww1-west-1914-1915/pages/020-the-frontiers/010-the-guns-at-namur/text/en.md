@@ -9,3 +9,7 @@ General Max von Gallwitz leads about 107,000 men against Namur. At Liège the Ge
 By the evening of the 22nd the last gun cupola of [Fort Marchovelette](@fort-marchovelette) is out of action. Only three French battalions have come to help. On the 23rd German infantry attacks between the forts from the north-east. Marchovelette and [Fort Cognelée](@fort-cognelee) are lost, [Fort Maizeret](@fort-maizeret) is out of the fight, and by evening five of the nine forts are in ruins.
 
 That night the 4th Division escapes by the one way still open, south between the Sambre and the Meuse. The Germans cut off its rearguard at Ermeton-sur-Biert, but 12,000 men get through to France. The last forts, [Fort Suarlée](@fort-suarlee) among them, give up on 25 August.
+
+### Notes
+
+\* Figures: Tyng, in Wikipedia; the Belgian report for the French battalions; Edmonds for the losses.

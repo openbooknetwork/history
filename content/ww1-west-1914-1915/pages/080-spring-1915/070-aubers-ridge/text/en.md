@@ -7,3 +7,7 @@ Haig hears that the French are making good progress, and orders a second attack 
 By 3 a.m. the next day the British are back in their own lines, with more than 11,000 men lost. The Germans have held them without calling on their reserves, and feel safe enough to send two divisions from here that same night to fight the French.
 
 On 14 May *The Times*, a London newspaper, writes that British soldiers died in vain on Aubers Ridge because more shells were needed.
+
+### Notes
+
+\* Figures: Edmonds.

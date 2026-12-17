@@ -145,7 +145,7 @@ writePlan(page('020-marne-the-ourcq', 'The Marne: on the Ourcq', '5 September 19
 const wide = [2.50, 48.52, 4.30, 49.34];
 const D = 3000;                                             // the depth of every block in this frame
 const field = [...rivers(wide, ['marne', 'ourcq', 'grand-morin', 'petit-morin'], 420, 0.0045), marshes];
-const sixthArmy = unit(F, [2.895, 49.052], 12500, D, 90, 'sixth-army', 'French Sixth Army under Maunoury, some 70,000 men on 5 September (Edmonds)');
+const sixthArmy = unit(F, [2.895, 49.052], 12500, D, 90, 'sixth-army', 'French Sixth Army under Maunoury, some 70,000 men on 5 September');
 const seventhDivision = unit(F, [2.825, 49.155], 4500, D, 110, 'seventh-division', 'French 7th Division, with five or six thousand men brought up from Gagny by taxi');
 const fourthReserve = unit(G, [2.985, 49.057], 4800, D, 270, 'iv-reserve-corps', 'German IV Reserve Corps under Gronau, about 24,000 men on 5 September');
 const fourthCorps = unit(G, [2.985, 49.105], 4800, D, 270, 'iv-corps', 'German IV Corps');

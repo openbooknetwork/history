@@ -11,3 +11,7 @@ The price is disputed. The British lose 7,812 men and 38 guns, or, as their comm
 On the 27th the rear guard of the British I Corps, the 2nd Royal Munster Fusiliers, is cut off at [Étreux](@etreux). The Munsters hold up the Germans for about six hours. The last Munsters, no more than 250, fight on in an orchard, almost out of ammunition. All but a few of the battalion are killed or captured.
 
 The stand at Le Cateau starts a long quarrel. Sir John praises it in his dispatch of September 1914. In a book of 1919 he takes the praise back and blames the day’s losses for weakening his army. Others hold that Smith-Dorrien was right to fight, even against his orders.
+
+### Notes
+
+\* Figures: Edmonds; Sir John French for the 14,000 men and 80 guns.

@@ -11,3 +11,7 @@ The French fight on for the villages. Within a week they take [Carency](@carency
 In June the French fire gas shells for the first time. A last general attack begins on the 16th and gains little, and the battle ends that month. [Souchez](@souchez) and Vimy Ridge are still German. The French have lost about 102,500 men, some 35,000 of them killed. German losses are uncertain, about 49,000 by one count.
 
 The French have not fought alone. Since 9 May the British have been attacking too, about 25 km further north.
+
+### Notes
+
+\* Figures: Edmonds; the French official account, in Edmonds, for the French losses.

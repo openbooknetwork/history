@@ -9,3 +9,7 @@ The French 3rd Colonial Division crosses the river Semois and passes through [Ro
 At [Neufchâteau](@neufchateau) a French colonial brigade loses about two thirds of its men. The XVII Corps breaks up in the forest north of [Bertrix](@bertrix), and the XI Corps fights for [Maissin](@maissin) into the evening. Further south, the IV Corps is stopped at [Virton](@virton), and the V Corps runs into trenches near [Longwy](@longwy) and is routed.
 
 About 27,000 French soldiers are killed on 22 August, on all fronts together. It is the deadliest day in the history of the French army. Joffre orders the attack to go on, but by the end of the 23rd all but two corps are back where they started.
+
+### Notes
+
+\* Figures: Edmonds; House for Rossignol.

@@ -9,3 +9,7 @@ On 20 August Rupprecht strikes back. Before Morhange the French stand in a narro
 They are slow to follow. On the 23rd they enter [Lunéville](@luneville) and push on towards the gap of Charmes, which leads behind the French armies further north. But the French stand again east of Nancy and along the edge of the Vosges. Their two armies make a right angle, with the gap in the corner, and on the 24th they close in. The next morning the Germans take [Rozelieures](@rozelieures), and by two in the afternoon they have left it again. At three Castelnau sends his whole army forward. That night the Germans pull back. After another day of hard fighting the line settles just inside France.
 
 Joffre has already drawn a lesson: on the 24th he orders all his armies to prepare their attacks with artillery.
+
+### Notes
+
+\* Figures: Edmonds for the armies; the German army's report of January 1915 for the dead; the Deutsches Historisches Museum for the prisoners.

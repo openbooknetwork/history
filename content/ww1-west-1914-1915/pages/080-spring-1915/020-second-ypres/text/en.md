@@ -11,3 +11,7 @@ The Germans want to test the gas in battle, and to hide the move of their troops
 @image albrecht-of-wurttemberg
 
 About 14 April a German prisoner tells the French about the gas, but they suspect a trick. The attack is set for dawn on 22 April, but there is no wind, and it is put off. That day shells fall on Ypres, and families leave with their goods on handcarts. In the afternoon the Germans are still waiting.
+
+### Notes
+
+\* Figures: Edmonds; the German official history for 34,933; Jones for around 35,000.

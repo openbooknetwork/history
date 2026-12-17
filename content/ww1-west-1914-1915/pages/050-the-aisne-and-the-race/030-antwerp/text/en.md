@@ -11,3 +11,7 @@ In the night of the 6th the Belgian field army starts west over the Scheldt, thr
 Shells fall on Antwerp from late on the 7th. The last Belgian division and the British leave on the evening of the 8th. City officials sign the surrender on the 9th, and the military governor, Victor Deguise, has to accept it on the 10th.
 
 Some 20,000 to 33,000 Belgian soldiers are interned in the Netherlands. Counts of the prisoners run from a few men to 20,000. About 1,500 to 2,000 British are interned too. The city is lost, but its defence has kept Beseler’s divisions from the coast.
+
+### Notes
+
+\* Figures: Edmonds; the Belgian prime minister, 29 September, for the Belgians; Simoens for the Belgian losses, the German General Staff for their second count; the Belgian report for the 2,200 marines.

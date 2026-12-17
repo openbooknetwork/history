@@ -7,3 +7,7 @@ The ground is a bare chalk plain between mining villages. On either side the Ger
 In early August Haig planned to open the attack with only two divisions, because he had heavy guns for no more. Chlorine gas has changed his mind. If the wind is right, a cloud of it is to roll ahead of all six divisions and open the way through both German positions in one rush.
 
 Then everything will hang on the reserve. Haig wants two of its divisions close behind him and under his orders, and after a letter from his chief, Sir John French, he thinks he has them. But Sir John means to keep command of them himself. The 21st and 24th Divisions, new to the war, march up on the night of the 24th. Even the first of them need six or seven hours for 11 to 18 km. They are due at dawn at [Nœux-les-Mines](@noeux-les-mines) and [Beuvry](@beuvry), several kilometres behind the front.
+
+### Notes
+
+\* Figures: Edmonds.

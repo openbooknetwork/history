@@ -9,3 +9,7 @@ The next morning Joffre gives up hope of the ridge and wants the men and the she
 A last attack on 11 October costs 2,200 men and gains almost nothing. Foch wants another, since his men lie just under the crest with the Germans above them. Joffre has too few shells for it. The fighting stops in mid-October, or by another account on 4 November. By 15 October the army has lost about 48,200 men, and the ridge is still German.
 
 On its left the British have attacked since the first day, round a mining village called Loos.
+
+### Notes
+
+\* Figures: Edmonds.

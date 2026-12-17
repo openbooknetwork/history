@@ -9,3 +9,7 @@ In Tamines German soldiers have been shooting townspeople since the night of the
 On 23 August Max von Hausen’s German Third Army crosses the Meuse at [Dinant](@dinant). The French throw part of it back but cannot retake the town. Hausen’s men go from house to house and shoot people in groups. In the quarter of Les Rivages, after French soldiers fire from the other bank, they kill 77 of their prisoners, most of them women and children. In all 674 people are killed, about one in ten of the town. The Germans say that civilians fired on them, but there was virtually no such shooting in Belgium.
 
 By that night [Namur](@namur-given-up) has been given up and the French Fourth Army is falling back from the Ardennes. The Germans are over the Meuse as well, so Lanrezac orders a retreat.
+
+### Notes
+
+\* Figures: Doughty, in Wikipedia, for the divisions; Le Gall for the men.

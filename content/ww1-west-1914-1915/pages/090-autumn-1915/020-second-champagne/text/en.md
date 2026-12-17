@@ -9,3 +9,7 @@ There they stop. The Germans have seen the attack coming and have moved most of 
 From 26 to 29 September the French attack the second position again and make only small breaches. The [Navarin farm](@navarin-farm) and the hill of [Tahure](@tahure) stay German. Then the guns shell the Germans for five more days. The new attack, on 6 October, wins the French the village of Tahure and almost nothing else.
 
 The fighting dies away in October. Its end is put on 14 October, 20 October or 6 November. The first four days have brought the French some 18,000 prisoners. The French have lost well over 60,000 men by one count and about 143,500 by another, and the Germans about 85,000. Behind the lost ground the German line is whole.
+
+### Notes
+
+\* Figures: Edmonds; Falkenhayn for the 35 divisions; Lukasik for the 62,000.

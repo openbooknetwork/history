@@ -11,3 +11,7 @@ At both ends of the gap some Germans hold out: opposite [Port Arthur](@port-arth
 At dawn on 12 March a large German counter-attack fails with heavy losses. At 10:40 that night Haig gives up the breakthrough. A last local attack fails on the 13th. Sir John wires to Lord Kitchener, the Secretary of State for War, that his troops are tired and, above all, short of ammunition.
 
 The British keep the village and a strip at most about 1,100 m deep. Aubers Ridge stays German. The British have lost about 12,900 men, and the Germans probably about 12,000.
+
+### Notes
+
+\* Figures: Edmonds.

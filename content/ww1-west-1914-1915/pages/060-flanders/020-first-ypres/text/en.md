@@ -13,3 +13,7 @@ South of Ypres the fighting has already begun. Through the second half of Octobe
 @image first-ypres-indian-troops
 
 If the allies give way as they did in August, the Germans will reach the Channel ports. On 21 October the new corps come on towards Langemark (then Langemarck), north-east of Ypres.
+
+### Notes
+
+\* Figures: Edmonds; Jones for the German losses.

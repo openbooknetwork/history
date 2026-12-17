@@ -67,15 +67,27 @@
   markers: [vimy-ridge, souchez, notre-dame-de-lorette, carency, neuville-saint-vaast]
   battles:
     - { id: second-artois-1915, phases: false }
-- id: aubers-ridge-and-festubert
-  title: "Aubers Ridge and Festubert"
-  date: "9 – 27 May 1915"
+- id: aubers-ridge
+  title: "Aubers Ridge"
+  date: "9 May 1915"
   when: 1915-05-09
   tells: >-
-    On 9 May, the day of the French attack in Artois, the British attack towards Aubers Ridge and fail; they attack
-    again at Festubert from 15 May and gain little. At home the want of shells becomes a quarrel of politics.
-  rests_on: ["080.2", "080.57", "080.58", "080.59", "080.60", "080.61", "080.62", "080.63", "080.64", "080.65",
-    "080.66", "080.67", "080.68", "080.74", "080.75", "080.76", "080.77", "080.78", "080.79"]
-  markers: [aubers-ridge-may-1915, fromelles-1915, neuve-chapelle-may-1915, festubert-1915]
+    On 9 May, the day of the French attack in Artois, the British attack towards Aubers Ridge at two places, try once
+    more in the afternoon, and are back in their own lines by the next morning. The Times blames the want of shells.
+  rests_on: ["080.2", "080.57", "080.58", "080.59", "080.60", "080.67", "080.74", "080.75", "080.76", "080.79",
+    "080.80", "080.81", "080.82"]
+  markers: [aubers-ridge-may-1915, fromelles-1915, neuve-chapelle-may-1915]
   battles:
-    - { id: aubers-ridge-and-festubert-1915, phases: false }
+    - { id: aubers-ridge-1915, phases: false }
+- id: festubert
+  title: "Festubert"
+  date: "15 – 27 May 1915"
+  when: 1915-05-15
+  tells: >-
+    Pressed by the French, the British attack again from the night of 15 May and gain a strip of ground. The Germans
+    hold a new line behind it. At home the want of shells becomes a quarrel of politics.
+  rests_on: ["080.2", "080.61", "080.62", "080.63", "080.64", "080.65", "080.66", "080.68", "080.77", "080.78",
+    "080.82", "080.83", "080.84", "080.85", "080.86"]
+  markers: [festubert-1915, rue-du-bois-1915]
+  battles:
+    - { id: festubert-1915, phases: false }

@@ -19,21 +19,36 @@
 - id: second-ypres-1915
   page: second-ypres
   phases: true
-- id: aubers-ridge-and-festubert-1915
-  page: aubers-ridge-and-festubert
+- id: aubers-ridge-1915
+  page: aubers-ridge
   phases: false
-  name: Aubers Ridge and Festubert
-  date: "9 May and 15 – 25 May 1915"
-  site: the Rue du Bois, between Festubert and Neuve Chapelle
+  name: Battle of Aubers Ridge
+  date: "9 May 1915"
+  site: the Rue du Bois, south of Neuve Chapelle
   sides:
     - name: Britain
       family: britain
       commanders: [Sir John French, Sir Douglas Haig]
-      casualties: "Edmonds: 11,619 on 9 May; 16,648 from 15 to 25 May"
+      casualties: "Edmonds: 11,619"
     - name: Germany
       family: germany
       commanders: [Crown Prince Rupprecht of Bavaria]
-  outcome: "The attack on Aubers Ridge fails; a small British gain at Festubert"
+  outcome: "The British attack fails; Aubers Ridge stays German"
+- id: festubert-1915
+  page: festubert
+  phases: false
+  name: Battle of Festubert
+  date: "15 – 27 May 1915"
+  site: the fields north-east of Festubert
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [Sir John French, Sir Douglas Haig]
+      casualties: "Edmonds: 16,648 from 15 to 25 May"
+    - name: Germany
+      family: germany
+      commanders: [Crown Prince Rupprecht of Bavaria]
+  outcome: "A small British gain; the Germans hold a new line"
 - id: second-artois-1915
   page: second-artois
   phases: false

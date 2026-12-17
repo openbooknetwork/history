@@ -141,31 +141,53 @@ pages:
     images:
       - { name: lorette-chapel-ruins-1915, shows: "the ruins of the chapel or the trenches on the Lorette spur, 1915" }
       - { name: petain-1915, shows: "Philippe Pétain as a general, about 1915", "on": card second-artois-1915 }
-  aubers-ridge-and-festubert:
+  aubers-ridge:
     account: >-
       On 9 May, the day of the French attack, Haig's British First Army attacks towards Aubers Ridge, about 25 kilometres
       to the north, at two places some 6,000 yards apart, by the Rue du Bois and towards Fromelles (080.2, 080.57,
       080.58). The bombardment lasts only forty minutes, for surprise and for want of heavy guns and shells (080.74). The
       German defences are strong, with machine guns hidden low in them, and much of the British ammunition is poor
       (080.60). Men are shot on the ladders; at Fromelles two mines open the German line, and those who get through are cut
-      off (080.75). By 3 a.m. on the 10th the men are back in their own lines, with more than 11,000 lost (080.57,
-      080.59). That night the Germans send two divisions from here to the French front (080.76). Joffre and Foch press
-      for a new attack. Haig takes up the French way, about sixty hours of bombardment and a nearer goal (080.77), and
-      attacks at Festubert at 11:30 p.m. on 15 May (080.61, 080.62). The Germans draw back about three-quarters of a
-      mile to a new line and hold it (080.64). Sir John French gives up the offensive on 25 May, with almost no shells
-      left and about 16,600 men lost, and the official dates run to 27 May (080.63, 080.65, 080.78). At home The Times
-      writes on 14 May that the attack on Aubers Ridge failed for want of shells. The quarrel helps to bring down the
-      Liberal government: Asquith forms a coalition on 25 May, and Lloyd George gets a new Ministry of Munitions
-      (080.67, 080.68, 080.79). German losses at Festubert rest on Wikipedia alone (080.66) and stay out. Change of the map:
-      a strip by Festubert, too small for the zones, which show the line before the attack. Reconstructed on the map: the
-      three arrows, and the point that stands for the ridge.
+      off (080.75). Haig hears of the French progress and orders a second attack by the Rue du Bois, which is put off
+      twice (080.80). At 4 p.m. Scottish soldiers reach the German trench, pipers playing, and most are shot down there
+      (080.81). By 3 a.m. on the 10th the men are back in their own lines, with more than 11,000 lost (080.57, 080.59).
+      The Germans called on no reserves (080.82), and that night send two divisions from here to the French front (080.76).
+      On 14 May The Times writes that men died in vain for want of shells (080.67, 080.79), which hands over to the next
+      page. Change of the map: none, for the attack gains nothing. Reconstructed on the map: the two arrows, and the point
+      that stands for the ridge.
     files:
       - { file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt,
-          read: "ch. II, all; ch. III, the plan, The Preliminary Bombardment and The Night Assault; ch. IV, The Close of
-            the Operations, Retrospect and Note II" }
+          read: "ch. I, Preparations; ch. II, all" }
+    passages: ["Edmonds, 1915 vol. II, ch. I and II"]
+    disputes: []
+    sources:
+      - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I (1927)."
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II (1928)."
+    images:
+      - { name: aubers-ridge-bombardment, shows: "the front at Aubers Ridge, May 1915",
+          "on": card aubers-ridge-1915 }
+  festubert:
+    account: >-
+      On 12 May Joffre and Foch press the British for a new attack, to draw German reserves from the French (080.77,
+      080.83). Haig, who commands the First Army (080.2), takes up the French way, about sixty hours of bombardment and a
+      nearer goal (080.62, 080.77). The attack begins from the Rue du Bois at 11:30 p.m. on 15 May, the first British night
+      attack of the war (080.61, 080.62). The right goes forward in silence and takes the German trench; the left is seen
+      and stopped (080.84). At dawn the 7th Division attacks north of Festubert and breaks in, but the German work between
+      the two attacks holds (080.85). The next night the Germans draw back about three-quarters of a mile to a new line,
+      unknown to the British for days, fill it with troops sent by rail, and hold it against the 47th and Canadian
+      Divisions (080.64, 080.82, 080.86). Sir John French gives up the offensive on 25 May, with almost no shells left and
+      about 16,600 men lost, and the official dates run to 27 May (080.63, 080.65, 080.78). The quarrel over shells helps
+      to bring down the Liberal government: Asquith forms a coalition on 25 May, and Lloyd George gets a new Ministry of
+      Munitions (080.68). German losses at Festubert rest on Wikipedia alone (080.66) and stay out. Change of the map: a
+      strip by Festubert, too small for the zones, which show the line before the attack. Reconstructed on the map: the
+      two arrows.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210676-2015.210676.Military-Operations-djvu.txt.txt,
+          read: "ch. III, the plan, The Preliminary Bombardment, The Night Assault and The Dawn Assault; ch. IV, the 16th
+            and 17th May, The Close of the Operations, Retrospect and Note II" }
       - { file: .references/encyclopedia.1914-1918-online.net-article-shells-crisis-of-1915.txt,
           read: "The Causes of Shell Shortage; The Political Ramifications" }
-    passages: ["Edmonds, 1915 vol. II, ch. II to IV"]
+    passages: ["Edmonds, 1915 vol. II, ch. III and IV"]
     disputes:
       - claim: "080.63"
         how: "Sir John French gives up the offensive on 25 May; a clause says the official dates run to 27 May"
@@ -175,5 +197,3 @@ pages:
       - "Hew Strachan, Shells Crisis of 1915, 1914-1918-online (2016)."
     images:
       - { name: munitions-1915, shows: "shells being made in a British factory, or a British munitions poster, 1915" }
-      - { name: aubers-ridge-bombardment, shows: "the front at Aubers Ridge or Festubert, May 1915",
-          "on": card aubers-ridge-and-festubert-1915 }

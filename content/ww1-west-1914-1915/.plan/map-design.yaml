@@ -255,7 +255,7 @@ zones:
     claims: ["080.40", "080.42", "080.43", "080.48", "080.53"]
     reconstruction: "true"
     sections: ["080"]
-    pages: { "080": ["second-ypres-the-ridges", "second-artois", "aubers-ridge-and-festubert"] }
+    pages: { "080": ["second-ypres-the-ridges", "second-artois", "aubers-ridge", "festubert"] }
   - id: germany-summer-1915
     family: germany
     land: "As germany-ridges-1915, but in Artois the French hold Carency, Ablain-Saint-Nazaire, the Lorette spur and Neuville-Saint-Vaast, and at Festubert the British stand up to three-quarters of a mile further east. Souchez, Vimy Ridge, Loos and Aubers Ridge are German."
@@ -375,7 +375,7 @@ zones:
     family: france
     years: "22 April to 25 May 1915"
     sections: ["080"]
-    pages: { "080": ["second-ypres-the-gas", "second-ypres-st-julien", "second-ypres-the-ridges", "second-artois", "aubers-ridge-and-festubert"] }
+    pages: { "080": ["second-ypres-the-gas", "second-ypres-st-julien", "second-ypres-the-ridges", "second-artois", "aubers-ridge", "festubert"] }
   - id: france-summer-1915
     same_as: france-1914
     family: france
@@ -476,7 +476,7 @@ zones:
     family: belgium
     years: "25 May to December 1915"
     sections: ["080", "090"]
-    pages: { "080": ["second-ypres-the-ridges", "second-artois", "aubers-ridge-and-festubert"] }
+    pages: { "080": ["second-ypres-the-ridges", "second-artois", "aubers-ridge", "festubert"] }
 notes: >-
   Each page draws five zones, one of each family: germany, france and belgium at the stage of its date, with
   britain-1914 and neutral-1914. A zone with no list of pages is on every page of its sections. The front moves, and a

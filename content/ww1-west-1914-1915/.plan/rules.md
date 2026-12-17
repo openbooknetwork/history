@@ -3,8 +3,8 @@
 The rules every agent of this story follows, beyond `agents/`.
 
 ## Shape
-- **51 pages in nine sections, phase pages counted.** 010: 5, 020: 4, 030: 6, 040: 7, 050: 5, 060: 6, 070: 4,
-  080: 7, 090: 7. A section's plan holds exactly its count. **One page, one battle.**
+- **52 pages in nine sections, phase pages counted.** 010: 5, 020: 4, 030: 6, 040: 7, 050: 5, 060: 6, 070: 4,
+  080: 8, 090: 7. A section's plan holds exactly its count. **One page, one battle.**
 - **Phase pages for four battles alone:** the Marne five (040), First Ypres three (060), Second Ypres three (080)
   and Loos two (090). Every other battle of the brief gets a card. A battle's phase pages sit together, with no
   other page between them. Where the sources do not place a phase, it is left out rather than guessed, and the

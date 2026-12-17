@@ -127,8 +127,8 @@ second-artois:
     Lens: "named only to place the front"
     Ablain-Saint-Nazaire: "one of the villages fought over, at the foot of the Lorette spur"
     the Labyrinthe: "a German work south of Neuville-Saint-Vaast, whose marker stands for it"
-aubers-ridge-and-festubert:
-  bbox: [2.725, 50.518, 2.88, 50.628]
+aubers-ridge:
+  bbox: [2.725, 50.545, 2.88, 50.635]
   zones: [germany-ridges-1915, france-spring-1915, belgium-ridges-1915, britain-1914, neutral-1914]
   routes:
     - id: first-army-1915-rue-du-bois
@@ -147,32 +147,52 @@ aubers-ridge-and-festubert:
       why: >-
         The history has the 8th Division attack on both sides of the road to Fromelles, against Rouges Bancs, and lose
         by night the bits of trench it entered. One line along the road stands for it and stops at the German front.
-    - id: first-army-1915-festubert
-      family: britain
-      stations: [the British line north of Festubert, the road called La Quinque Rue]
-      passage: "Edmonds, 1915 vol. II, ch. III, the 7th Division on 16 May (claims 080.62, 080.64, 080.77)"
-      basis: reconstruction
-      why: >-
-        The history gives the start north of Festubert and the goal, a road about 1,000 yards ahead, near which the
-        Germans made their new line. One line stands for the divisions that went forward from 15 to 25 May.
   markers:
     aubers-ridge-may-1915:
       name: Aubers Ridge
-      what: "The British attack towards it fails, 9 May 1915"
+      what: "The attack fails, 9 May 1915"
       basis: reconstruction
       why: "A ridge and no point: the icon stands on its crest at Aubers, as on neuve-chapelle."
     fromelles-1915:
       name: Fromelles
-      what: "The northern attack goes towards it, 9 May 1915"
+      what: "Goal of the northern attack, 9 May 1915"
       basis: sourced
     neuve-chapelle-may-1915:
       name: Neuve Chapelle
       what: "British since March 1915; it lies between the two attacks of 9 May"
       basis: sourced
-    festubert-1915:
-      name: Festubert
-      what: "The British attack by night, 15 May 1915"
-      basis: sourced
   unmarked:
     the Rue du Bois: "the start of the southern British attack; the battle's card stands by it"
     Artois: "the region of the French attack, south of the frame; the page before shows it"
+festubert:
+  bbox: [2.73, 50.539, 2.775, 50.573]
+  zones: [germany-ridges-1915, france-spring-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  routes:
+    - id: first-army-1915-night-attack
+      family: britain
+      stations: [the Rue du Bois, the German trenches by the Ferme du Bois]
+      passage: "Edmonds, 1915 vol. II, ch. III, The Night Assault of the 2nd and the Meerut Divisions (claims 080.62, 080.84)"
+      basis: reconstruction
+      why: >-
+        The history gives the start, between Chocolat Menier Corner and Port Arthur on the Rue du Bois, and the German
+        support trench that the right reached. One short line stands for the 2nd and the Meerut Divisions.
+    - id: first-army-1915-festubert
+      family: britain
+      stations: [the British line north of Festubert, the ground before the new German line]
+      passage: "Edmonds, 1915 vol. II, ch. III and IV, the 7th Division on 16 May and after (claims 080.64, 080.85, 080.86)"
+      basis: reconstruction
+      why: >-
+        The history gives the start north of Festubert and the Orchard, about a mile and a quarter from the village, where
+        the British front then stood. One line stands for the divisions that went forward from 16 to 25 May.
+  markers:
+    festubert-1915:
+      name: Festubert
+      what: "Attack north of it at dawn, 16 May 1915"
+      basis: sourced
+    rue-du-bois-1915:
+      name: the Rue du Bois
+      what: "The night attack starts here, 15 May 1915"
+      basis: sourced
+  unmarked:
+    Aubers Ridge: "named only for the failure of 9 May; the page before shows it"
+    Artois: "the region of the French attack, south of the frame"

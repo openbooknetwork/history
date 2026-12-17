@@ -67,3 +67,5 @@
   mulhouse and sarrebourg-and-morhange, artois-and-aubers into second-artois and aubers-ridge-and-festubert,
   artois-and-loos into third-artois and loos. The story has 51 pages, past the cap of 50, with the user's leave. This
   ends the two away rulings above on which card such a page opens. The brief keeps its 48.
+- user's ruling, 2026-12-17, later the same day: Aubers Ridge and Festubert are two battles and get two pages and two
+  cards, aubers-ridge and festubert, in place of aubers-ridge-and-festubert. The story has 52 pages.

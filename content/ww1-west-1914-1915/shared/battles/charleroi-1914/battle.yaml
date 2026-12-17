@@ -1,0 +1,19 @@
+lnglat: [4.55, 50.395]
+name: "Battle of Charleroi"
+date: "21 – 23 August 1914"
+result: "German victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Charleroi
+default_language: en
+images: [lanrezac-portrait]
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Charles Lanrezac"]
+    strength: "Doughty: 15 divisions; Le Gall: about 300,000"
+  - name: "Germany"
+    color: germany
+    commanders: ["Karl von Bülow", "Max von Hausen"]
+    strength: "Doughty: 18 divisions; Le Gall: about 700,000, with the First Army"

@@ -1,0 +1,150 @@
+# The map of section 060, by page id. The three phase pages of First Ypres are planned in battles/first-ypres-1914.yaml.
+# Each page draws the five zones the notes of map-design.yaml give it, one of each family. The BEF has no zone: it shows
+# by its routes, its markers and the battle cards.
+the-yser:
+  bbox: [2.66, 51.0, 2.96, 51.17]
+  zones: [germany-yser-1914, france-yser-1914, belgium-yser-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-1914-yser-tervate
+      family: germany
+      stations: [Keiem, Tervate, the railway bank near Pervijze]
+      passage: "Schwink, Ypres 1914, pp. 21 and 28-29 (Keiem, the crossing in the bend) and pp. 49-50 (Pervijze); Edmonds, Military Operations 1914, vol. II, p. 118 and the account of 30 October"
+      basis: reconstruction
+      why: "The 6th Reserve Division of the III Reserve Corps. Each station is sourced: Keiem taken on 18 October (060.11), the river crossed in the bend of Tervate in the night of 21 to 22 October (060.13), the railway at Pervijze reached on 30 October. The line between the stations is inferred: it runs west over the plain, with no road named."
+    - id: german-1914-yser-ramskapelle
+      family: germany
+      stations: [Mannekensvere, the Yser north of Schoorbakke, Ramskapelle]
+      passage: "Schwink, Ypres 1914, pp. 27-30 (the sector from Mannekensvere to Schoorbakke) and p. 50 (Ramskapelle); Belgian Army, The War of 1914, pp. 79-84"
+      basis: reconstruction
+      why: "The 5th Reserve Division of the III Reserve Corps. Its sector of the river and Ramskapelle, taken on 30 October (060.20), are sourced. No source names the point where it crossed, so the line crosses the river between Mannekensvere and Schoorbakke and goes straight to Ramskapelle."
+  markers:
+    nieuwpoort-sluices:
+      name: Nieuwpoort
+      what: "Sluices opened to the sea at high tide, late October 1914"
+      basis: sourced
+      why: "The locks stand on the east side of the town, where the Yser and the canals meet (060.7, 060.18)."
+      rank: 2
+    tervate:
+      name: Tervate
+      what: "Germans cross the Yser, night of 21–22 October 1914"
+      basis: sourced
+      why: "The hamlet in the bend of the river (060.13), about 51.081 N 2.841 E."
+    yser-railway-embankment:
+      name: Railway bank
+      what: "The Belgian line from 26 October 1914"
+      basis: sourced
+      why: "The bank runs from Nieuwpoort to Diksmuide (060.6, 060.16). The marker stands on it at Pervijze, about halfway, about 51.073 N 2.794 E."
+    ramskapelle:
+      name: Ramskapelle
+      what: "Taken by the Germans, 30 October 1914, then retaken"
+      basis: sourced
+      why: "060.20; the village, about 51.109 N 2.762 E, west of the railway bank."
+    diksmuide-bridgehead:
+      name: Diksmuide
+      what: "French marines and Belgians hold it, October 1914"
+      basis: sourced
+      why: "060.4, 060.15; about 51.033 N 2.865 E."
+      rank: 1
+  unmarked:
+    the Yser: "the river on the map, and the line between the sides at Tervate and Diksmuide."
+    Lombardsijde: "a Belgian outpost; the page has the bridgehead at Nieuwpoort by it."
+    Mannekensvere: "a Belgian outpost, and the start of a route."
+    Schore: "a Belgian outpost, lost on 18 October; only named with the others."
+    Keiem: "a Belgian outpost, lost on 18 October, and the start of a route."
+    Beerst: "a Belgian outpost; only named with the others."
+    Boezinge: "the south end of the first Belgian front; nothing of this page happens there, and it lies outside the frame."
+    Ypres: "where the German divisions went next; the next page marks it."
+    Dunkirk: "a port the Germans aimed at, outside the frame."
+    Calais: "a port the Germans aimed at, outside the frame."
+
+first-ypres:
+  bbox: [2.45, 50.48, 3.3, 51.1]
+  zones: [germany-yser-1914, france-yser-1914, belgium-yser-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-1914-to-diksmuide
+      family: germany
+      stations: [Torhout, Diksmuide]
+      passage: "Schwink, Ypres 1914, p. 19 (the order for 18 October) and p. 23 (19 October)"
+      basis: sourced
+      why: "The XXII Reserve Corps: on the line of Torhout on the evening of 18 October, and before Diksmuide on the 19th."
+    - id: german-1914-to-roeselare
+      family: germany
+      stations: [Izegem, Roeselare, Moorslede]
+      passage: "Schwink, Ypres 1914, p. 19 (Iseghem, 18 October) and p. 24 (Roulers and Morslede, 19 October); Edmonds, Military Operations 1914, vol. II, pp. 133-134"
+      basis: reconstruction
+      why: "The XXVI Reserve Corps, which comes on towards Langemark. Each station is sourced, but two parts of the corps reached the last two on 19 October: three of its regiments took Roeselare, and the 52nd Reserve Division, further south, came to Moorslede. The one line through both stands for the corps. The route stops where the corps stood on the evening of 19 October: the attack itself is the first phase page's."
+    - id: british-1914-to-ypres
+      family: britain
+      stations: [Hazebrouck, Poperinge, Ypres]
+      passage: "Edmonds, Military Operations 1914, vol. II, p. 146, I. Corps: Arrival at Ypres"
+      basis: reconstruction
+      why: "Haig's I Corps on 20 October. Each station is sourced, but for two divisions: the 1st marched from Hazebrouck through Poperinge and turned off towards Elverdinge, and the 2nd went from Poperinge, part of it through Ypres. The one line joins the two and stands for the corps."
+  markers:
+    ypres-1914:
+      name: Ypres
+      what: "Haig's I Corps arrives, 20 October 1914"
+      basis: sourced
+      why: "Edmonds, vol. II, p. 146. The town is the centre of the curve the Allies hold (060.37)."
+      rank: 2
+    menin-road:
+      name: Menin Road
+      what: "The road from Ypres east to Menen, October 1914"
+      basis: sourced
+      why: "The marker stands on the road just west of Geluveld, about 50.836 N 2.985 E, on the Allied side of the line (060.61)."
+    armentieres:
+      name: Armentières
+      what: "British III Corps holds here, October 1914"
+      basis: sourced
+      why: "060.40, 060.41"
+    la-bassee:
+      name: La Bassée
+      what: "British II Corps holds west of it, October 1914"
+      basis: sourced
+      why: "060.40 to 060.42. The town lies on the German side of the line."
+  unmarked:
+    the Yser: "told and marked on the page before."
+    Diksmuide: "the north end of the new corps' line, the end of a route, and marked on the page before."
+    Langemark: "the first phase page marks it."
+    Geluveld: "the south end of the new corps' line; the second phase page marks it."
+    Menen: "only the name of the road."
+    Torhout: "the start of a route."
+    Roeselare: "a station of a route."
+    Hazebrouck: "the start of the British route."
+    Dunkirk: "a port the Germans aimed at, outside the frame."
+    Calais: "a port the Germans aimed at, outside the frame."
+
+flanders-dies-down:
+  bbox: [2.5, 50.48, 3.3, 51.2]
+  zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914, britain-1914, neutral-1914]
+  markers:
+    ypres-salient:
+      name: Ypres salient
+      what: "Ypres in Allied hands, 22 November 1914"
+      basis: sourced
+      why: "060.90, 060.92. The marker stands at Ypres, the centre of the salient."
+      rank: 2
+    broodseinde:
+      name: Broodseinde
+      what: "French driven back here, 12 November 1914"
+      basis: sourced
+      why: "060.88; about 50.876 N 3.002 E. The map design leaves the few hundred yards lost here out of the zone."
+    wijtschate-line-end:
+      name: Wijtschate
+      what: "British line ends opposite it, 22 November 1914"
+      basis: sourced
+      why: "060.90. The village itself is German (060.75)."
+    givenchy-line-end:
+      name: Givenchy
+      what: "British line starts here, 22 November 1914"
+      basis: sourced
+      why: "060.90. Givenchy on the La Bassée canal, on the Allied side."
+    diksmuide-lost:
+      name: Diksmuide
+      what: "Falls to the Germans, 10 November 1914"
+      basis: sourced
+      why: "060.23"
+  unmarked:
+    the Yser: "the river on the map; the front runs along it."
+    Nieuwpoort: "the north end of the line, marked on the-yser and told on the first page of the next section."
+    Mesen: "lost on 1 November, named as the state of the line; the second phase page marks it."
+    the La Bassée canal: "the canal by Givenchy, which is marked."

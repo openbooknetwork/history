@@ -1,0 +1,164 @@
+# map.yaml of section 070: the cartographer and the map auditor read it. By page id.
+# The front does not move in this section: the four pages show the same five zones. The map design's notes ask for
+# one zone of each family on every page. Edmonds is J. E. Edmonds and G. C. Wynne, Military Operations, France and
+# Belgium, 1915, vol. I.
+one-line-to-the-sea:
+  bbox: [2.0, 47.3, 7.9, 51.4]
+  zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914, britain-1914, neutral-1914]
+  markers:
+    nieuwpoort-line:
+      name: Nieuwpoort
+      what: "The line meets the North Sea here, November 1914"
+      basis: sourced
+      why: "Falkenhayn: the front joined the coast at Nieuport."
+    bethune-coalfield:
+      name: Béthune
+      what: "Miners on the allied side work under German shelling"
+      basis: sourced
+      why: "Chancerel: the front crossed the coal basin, and the miners of Béthune worked under shelling."
+    noyon-winter-1914:
+      name: Noyon
+      what: "The German line comes within 90 km of Paris"
+      basis: sourced
+      why: "Edmonds, p. 67: the salient between Reims and Amiens, its tip at Noyon, 55 miles from Paris."
+    st-mihiel:
+      name: Saint-Mihiel
+      what: "In a German salient on the Meuse since 24 September 1914"
+      basis: sourced
+      why: "The British official history of 1914, vol. II: the German success at St. Mihiel on 24 September."
+    vosges:
+      name: the Vosges
+      what: "The front here has been fixed since the early autumn"
+      basis: reconstruction
+      why: >-
+        The Territoire du Nord article has the front fixed from the Vosges to Picardy before the race to the sea. No
+        source places the line in the hills, so the marker stands in the middle of the range, on the edge of the
+        German zone.
+    swiss-frontier:
+      name: Swiss frontier
+      what: "The southern end of the line"
+      basis: reconstruction
+      why: >-
+        Falkenhayn and Le Naour end the front at Switzerland and name no place. The marker stands where the edge of
+        the German zone meets the Swiss frontier, east of Belfort.
+  unmarked:
+    Lille: "Named in a clause as a town behind the German line; the page turns on the line."
+    Belfort: "Passed through, as the southern end of the part that settled first."
+    La Bassée: "Passed through, as the northern end of the part that settled first."
+    the Yser: "Named as the river that shields the Belgian corner, whose zone shows it."
+    Paris: "Named as a distance alone."
+    Givenchy: "One end of the British front, marked on the next page of the section."
+    Wijtschate: "The other end of the British front, marked on the next page of the section."
+    Reims: "A bound of the Noyon salient; the marker at Noyon stands for it."
+    Amiens: "A bound of the Noyon salient; the marker at Noyon stands for it."
+the-trenches:
+  bbox: [2.6, 50.48, 3.02, 50.84]
+  zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914, britain-1914, neutral-1914]
+  routes:
+    - id: first-division-givenchy-1914
+      family: britain
+      stations: [Béthune, Givenchy]
+      passage: "Edmonds, 1915, vol. I, ch. I, p. 21"
+      basis: reconstruction
+      why: >-
+        Edmonds gives both ends: the 1st (Guards) Brigade reached Béthune at 3 a.m. on 21 December and attacked after
+        noon towards Givenchy, which it recovered after dark. He names no road between them, so the line runs straight
+        on, north of the La Bassée canal.
+  markers:
+    festubert:
+      name: Festubert
+      what: "Trenches lost and won back in a night, 23 November 1914"
+      basis: sourced
+      why: "Edmonds, p. 4: 800 yards of trenches east of Festubert."
+    wijtschate-december:
+      name: Wijtschate
+      what: "A British and French attack fails, 14 December 1914"
+      basis: sourced
+      why: "Edmonds, p. 18. The village is on the German side of the line."
+    givenchy:
+      name: Givenchy
+      what: "Ten mines, then a German attack, 20 December 1914"
+      basis: sourced
+      why: "Edmonds, p. 20. This is Givenchy-lès-la-Bassée, and not Givenchy-en-Gohelle by Vimy."
+      rank: 2
+    cuinchy:
+      name: Cuinchy
+      what: "Fights for the brickstacks, January and February 1915"
+      basis: sourced
+      why: >-
+        Edmonds, pp. 29 and 30: just south of the La Bassée canal, about a kilometre from Givenchy, whose marker
+        leads.
+      rank: 1
+    st-eloi:
+      name: Sint-Elooi
+      what: "Two German mines and an attack, 14 March 1915"
+      basis: sourced
+      why: "Edmonds, p. 31: south of Ypres."
+    lys:
+      name: the Lys
+      what: "The river rises seven feet in the winter of 1914 to 1915"
+      basis: reconstruction
+      why: >-
+        Edmonds, p. 28, gives the flood for the river and names no place. The marker stands on the river between
+        Armentières and Frelinghien, where it runs through the British front.
+  unmarked:
+    the La Bassée canal: "It parts Givenchy from Cuinchy, which are marked a kilometre from each other on its two banks."
+    Béthune: "The start of the route, named in no more than a clause."
+    Ypres: "Named to say where Sint-Elooi lies."
+    La Quinque Rue: "The northern end of the attack of 20 December, beside Festubert; the text can leave it out."
+    the Petit Bois: "The wood west of Wijtschate, one aim of the same attack; the text can leave it out."
+first-champagne:
+  bbox: [4.35, 49.08, 4.9, 49.32]
+  zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914, britain-1914, neutral-1914]
+  markers:
+    perthes:
+      name: Perthes-lès-Hurlus
+      what: "The German list names four battles after this village"
+      basis: sourced
+      why: >-
+        Edmonds, p. 20, note 1. The village is gone; its site lies in the army camp of Suippes, east of Souain
+        (Chemins de mémoire). Wikipedia's battle article links to another Perthes, in the Ardennes: do not use it.
+    souain:
+      name: Souain
+      what: "One of the sectors the French attack all winter"
+      basis: sourced
+      why: "Chemins de mémoire, Minaucourt. The battle card stands at this village, so this marker waits under it."
+    beausejour:
+      name: Beauséjour
+      what: "The I Colonial Corps attacks here, 21 December 1914"
+      basis: sourced
+      why: "Chemins de mémoire, Minaucourt. A destroyed farm near Minaucourt."
+    massiges:
+      name: Massiges
+      what: "The Germans hold the hill shaped like a hand above it"
+      basis: sourced
+      why: "Chemins de mémoire, Minaucourt: the Main de Massiges, attacked with the sector of Beauséjour."
+  unmarked:
+    Reims: "Named to say where the attack lies; it stands west of the frame."
+    Artois: "The other half of Joffre's plan, far to the north-west."
+    Noyon: "Named in the Noyon salient, which the page before it in the section marks."
+    the Bois Sabot: "A wood of the Souain sector; no source read gives its place."
+christmas-1914:
+  bbox: [2.66, 50.56, 3.06, 50.78]
+  zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914, britain-1914, neutral-1914]
+  markers:
+    ploegsteert:
+      name: Ploegsteert
+      what: "A rifleman photographs the meeting, 25 December 1914"
+      basis: sourced
+      why: "Lafon's caption of the photograph IWM Q 11718 gives the place and the day."
+    frelinghien:
+      name: Frelinghien
+      what: "Two captains agree not to shoot, 25 December 1914"
+      basis: sourced
+      why: "Stockwell's diary, in Riley, pp. 165 to 167."
+    rouge-banc:
+      name: Rouge Banc
+      what: "Men of both sides bury their dead, 25 December 1914"
+      basis: reconstruction
+      why: >-
+        Lafon's caption of IWM Q 50720 names the Bridoux-Rouge Banc sector of the 7th Division. No source read gives
+        its point: the marker stands on the edge of the German zone between Armentières and Neuve Chapelle, where
+        names.yaml puts the sector.
+  unmarked:
+    the Lys: "Named to say where Frelinghien lies."

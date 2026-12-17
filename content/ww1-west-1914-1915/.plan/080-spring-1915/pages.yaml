@@ -1,0 +1,81 @@
+- id: neuve-chapelle
+  title: "Neuve Chapelle"
+  date: "10 – 13 March 1915"
+  when: 1915-03-10
+  tells: >-
+    After a bombardment of thirty-five minutes, Haig's British First Army takes the village of Neuve Chapelle
+    in a morning, then cannot go on towards Aubers Ridge while the Germans bring up reserves, and the attack
+    is stopped on 13 March.
+  rests_on: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8", "080.9", "080.10", "080.11",
+    "080.12", "080.13", "080.14", "080.15"]
+  markers: [neuve-chapelle-1915, aubers-ridge, bois-du-biez, port-arthur, moated-grange]
+  battles:
+    - { id: neuve-chapelle-1915, phases: false }
+- id: second-ypres
+  title: "Second Ypres"
+  date: "22 April – 25 May 1915"
+  when: 1915-04-22
+  tells: >-
+    In April 1915 the salient around Ypres is held by French, British and Canadian divisions on the line First
+    Ypres left. North of the town the German Fourth Army has set gas cylinders along its front, and on the
+    evening of 22 April it opens them. The battle runs to 25 May.
+  rests_on: ["080.16", "080.17", "080.18", "080.19", "080.20", "080.21", "080.22", "080.23", "080.26"]
+  markers: [ypres-1915, langemarck-1915, st-julien, gravenstafel, poelcappelle-1915, steenstraat]
+  battles:
+    - { id: second-ypres-1915, phases: true }
+- id: second-ypres-the-gas
+  title: "Second Ypres: the Gas"
+  date: "22 April 1915"
+  when: 1915-04-22
+  tells: >-
+    The Germans let chlorine out of cylinders north of Ypres. The French line gives way, and the Canadians hold
+    the flank.
+  phase_of: second-ypres-1915
+  markers: []
+  battles: []
+- id: second-ypres-st-julien
+  title: "Second Ypres: St Julien"
+  date: "24 April – early May 1915"
+  when: 1915-04-24
+  tells: >-
+    A second gas cloud falls on the Canadians near St Julien, the village is lost, and the counter-attacks fail. By an
+    order of 27 April the troops around Ypres go under Plumer, and on the 28th he is told to prepare a withdrawal,
+    against Foch's protest. In the night of 3 to 4 May the line is drawn back nearer Ypres. Smith-Dorrien leaves the
+    Second Army on 6 May.
+  phase_of: second-ypres-1915
+  markers: []
+  battles: []
+- id: second-ypres-the-ridges
+  title: "Second Ypres: Frezenberg and Bellewaarde"
+  date: "8 – 25 May 1915"
+  when: 1915-05-08
+  tells: >-
+    The new line nearer Ypres is attacked on Frezenberg ridge from 8 May and on Bellewaarde ridge on 24 May, and
+    both are lost. The page gives the losses of the battle with the author of each figure, or "about".
+  phase_of: second-ypres-1915
+  markers: []
+  battles: []
+- id: second-artois
+  title: "The French Reach Vimy Ridge"
+  date: "9 May – June 1915"
+  when: 1915-05-09
+  tells: >-
+    On 9 May the French Tenth Army attacks in Artois and Pétain's corps breaks through to the crest of Vimy Ridge, but
+    the reserves come too late; the fighting for the villages and the Lorette spur goes on into June.
+  rests_on: ["080.48", "080.49", "080.50", "080.51", "080.52", "080.53", "080.54", "080.55", "080.56", "080.69",
+    "080.70", "080.71", "080.72", "080.73"]
+  markers: [vimy-ridge, souchez, notre-dame-de-lorette, carency, neuville-saint-vaast]
+  battles:
+    - { id: second-artois-1915, phases: false }
+- id: aubers-ridge-and-festubert
+  title: "Aubers Ridge and Festubert"
+  date: "9 – 27 May 1915"
+  when: 1915-05-09
+  tells: >-
+    On 9 May, the day of the French attack in Artois, the British attack towards Aubers Ridge and fail; they attack
+    again at Festubert from 15 May and gain little. At home the want of shells becomes a quarrel of politics.
+  rests_on: ["080.2", "080.57", "080.58", "080.59", "080.60", "080.61", "080.62", "080.63", "080.64", "080.65",
+    "080.66", "080.67", "080.68", "080.74", "080.75", "080.76", "080.77", "080.78", "080.79"]
+  markers: [aubers-ridge-may-1915, fromelles-1915, neuve-chapelle-may-1915, festubert-1915]
+  battles:
+    - { id: aubers-ridge-and-festubert-1915, phases: false }

@@ -1,0 +1,56 @@
+# Written by content/ww1-west-1914-1915/.plans/second-ypres-1915.mjs. Change it there and run it again.
+title: "Second Ypres: St Julien"
+date: "24 April – early May 1915"
+when: 1915-04-24
+zones: [germany-st-julien-1915, france-spring-1915, belgium-st-julien-1915, britain-1914, neutral-1914]
+routes: []
+sources:
+  - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I (1927)."
+  - "A. F. Duguid, Official History of the Canadian Forces in the Great War, vol. I (1938)."
+  - "Veterans Affairs Canada, Battle of Ypres."
+  - "Nicholas Lloyd, French, John Denton Pinkstone, Earl of Ypres, 1914-1918-online."
+bbox: [2.825, 50.822, 3.015, 50.935]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.88473, 50.85818], [2.87065, 50.87653], [2.87153, 50.8856], [2.86873, 50.89207], [2.86276, 50.8961], [2.85523, 50.90027], [2.85128, 50.90484], [2.84715, 50.91754], [2.84255, 50.92129], [2.83877, 50.92576], [2.83727, 50.92923], [2.83237, 50.9357], [2.83087, 50.94007], [2.82681, 50.94598], [2.82759, 50.95]], width: 70, id: yser-canal, name: The canal from Ypres to the Yser}
+    - {path: [[2.90723, 50.91083], [2.90241, 50.91353], [2.89382, 50.91677], [2.88916, 50.91997], [2.88897, 50.92222], [2.88793, 50.92466], [2.88599, 50.9261], [2.88628, 50.92828], [2.88812, 50.92993]], width: 30, id: steenbeek, name: The Steenbeek}
+    - {path: [[2.92789, 50.89837], [2.92277, 50.90126], [2.9213, 50.9037], [2.91769, 50.90512], [2.91599, 50.9068], [2.91192, 50.90925], [2.90838, 50.91008]], width: 30, id: steenbeek, name: The Steenbeek}
+    - {path: [[2.97941, 50.91368], [2.97471, 50.91385], [2.97035, 50.91316], [2.96712, 50.91229], [2.9581, 50.90957], [2.95345, 50.90963], [2.94526, 50.90867]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[3.00252, 50.91921], [2.99555, 50.9181], [2.99087, 50.9167], [2.9848, 50.91407], [2.97953, 50.9137]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.9451, 50.9087], [2.93173, 50.90598]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.93159, 50.90588], [2.92714, 50.90518], [2.92451, 50.90426]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.92439, 50.9042], [2.92097, 50.90387]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.95561, 50.87489], [2.94825, 50.87621], [2.9456, 50.87734], [2.94252, 50.87795], [2.93979, 50.88016], [2.93559, 50.88142], [2.93515, 50.88398], [2.93698, 50.88683], [2.93724, 50.88913], [2.93557, 50.89075], [2.93394, 50.89413], [2.92956, 50.89628], [2.92789, 50.89837]], width: 25, id: hanebeek, name: The Hanebeek}
+    - {path: [[2.9491, 50.85003], [2.94344, 50.84998], [2.93937, 50.84937], [2.93684, 50.8483], [2.93382, 50.84865], [2.9302, 50.84925], [2.92769, 50.8513], [2.9294, 50.8533], [2.92947, 50.85578], [2.92802, 50.85751], [2.92495, 50.85941], [2.9223, 50.86009], [2.91934, 50.86119], [2.91648, 50.86278], [2.91007, 50.86098], [2.90512, 50.86061], [2.88895, 50.86202], [2.88271, 50.86067]], width: 25, id: bellewaardebeek, name: The Bellewaardebeek}
+    - {area: [[2.90496, 50.83668], [2.91163, 50.83556], [2.91862, 50.83564], [2.91891, 50.83603], [2.91434, 50.83699], [2.90567, 50.8407], [2.90435, 50.83963], [2.90496, 50.83668]], id: zillebeke-lake, name: The lake of Zillebeke}
+  works:
+    - {side: britain, style: trench, width: 50, id: line-of-23-april, name: The thin line put together on 23 April by the detachment of A. D. Geddes and others, path: [[2.9205, 50.8808], [2.908, 50.8803], [2.8985, 50.8797], [2.8905, 50.8812]]}
+  units:
+    - {side: germany, type: infantry, at: [2.901, 50.8848], width: 1400, depth: 330, facing: 187, id: 52nd-reserve-division, name: 'German 52nd Reserve Division, on Mauser Ridge'}
+    - {side: germany, type: infantry, at: [2.9212, 50.8867], width: 1000, depth: 330, facing: 190, id: 51st-reserve-division, name: 'German 51st Reserve Division, by Sint-Juliaan'}
+    - {side: germany, type: infantry, at: [2.9725, 50.8655], width: 1700, depth: 330, facing: 266, id: xxvii-reserve-corps, name: 'German XXVII Reserve Corps, before Frezenberg on 4 May'}
+    - {side: germany, type: infantry, at: [2.971, 50.843], width: 1800, depth: 330, facing: 272, id: xv-corps, name: 'German XV Corps, before the British 27th Division on 4 May'}
+    - {side: france, type: infantry, at: [2.8812, 50.882], width: 1100, depth: 330, facing: 35, id: 152nd-french-division, name: 'French 152nd Division, east of the canal'}
+    - {side: britain, type: infantry, at: [2.9085, 50.8778], width: 1200, depth: 330, facing: 356, id: 4th-division, name: 'British 4th Division, between Mouse Trap Farm and Turco Farm, its right drawn in'}
+    - {side: britain, type: infantry, at: [2.942, 50.8747], width: 2200, depth: 330, facing: 25, id: 28th-division, name: 'British 28th Division, from Frezenberg to Mouse Trap Farm'}
+    - {side: britain, type: infantry, at: [2.9563, 50.845], width: 2200, depth: 330, facing: 92, id: 27th-division, name: 'British 27th Division, by Sanctuary Wood and Hooge'}
+    - {side: britain, type: infantry, at: [2.9035, 50.8718], width: 700, depth: 330, facing: 0, id: 10th-brigade, name: 'British 10th Brigade under C. P. A. Hull, on Hill Top Ridge on 4 May'}
+    - {side: britain, type: infantry, at: [2.8925, 50.8645], width: 900, depth: 330, facing: 5, id: lahore-division, name: 'Lahore Division of the Indian Corps, at La Brique before its attack of 26 April'}
+    - {side: britain, type: infantry, at: [2.917, 50.8685], width: 800, depth: 330, facing: 30, id: northumberland-brigade, name: 'Northumberland Brigade, at Wieltje before its attack of 26 April'}
+    - {side: britain, type: infantry, at: [2.905, 50.8612], width: 600, depth: 330, facing: 0, id: geddes-detachment, name: 'The detachment of A. D. Geddes, at Sint-Jan before its counter-attack of 23 April; broken up on 28 April'}
+    - {side: britain, type: infantry, at: [2.866, 50.87], width: 800, depth: 330, facing: 40, id: 2nd-canadian-brigade, name: '2nd Canadian Brigade under Arthur Currie, by the canal on 4 May'}
+    - {side: britain, type: infantry, at: [2.84, 50.872], width: 800, depth: 330, facing: 60, id: 3rd-canadian-brigade, name: '3rd Canadian Brigade under Richard Turner, in reserve west of the canal on 4 May'}
+  arrows:
+    - {side: britain, path: [[2.953, 50.9045], [2.944, 50.894], [2.939, 50.8845], [2.929, 50.877]], width: 130, id: 3rd-canadian-retreat, name: 'The 3rd Canadian Brigade is forced back past Sint-Juliaan, 24 April', style: dashed}
+    - {side: britain, path: [[2.976, 50.894], [2.959, 50.885], [2.935, 50.8735], [2.924, 50.869]], width: 130, id: 2nd-canadian-retreat, name: 'The 2nd Canadian Brigade goes back from Gravenstafel, before dawn on 26 April', style: dashed}
+    - {side: britain, path: [[2.993, 50.856], [2.979, 50.8545], [2.964, 50.8525]], width: 130, id: 27th-withdrawal, name: 'The 27th Division withdraws from Polygon Wood, night of 3 to 4 May', style: dashed}
+    - {side: britain, path: [[2.988, 50.879], [2.973, 50.8775], [2.9575, 50.8745]], width: 130, id: 28th-withdrawal, name: 'The 28th Division withdraws from Zonnebeke to Frezenberg Ridge, night of 3 to 4 May', style: dashed}
+    - {side: germany, path: [[2.979, 50.917], [2.97, 50.9105], [2.96, 50.904]], width: 130, id: second-gas-attack, name: 'A mixed brigade of the XXVII Reserve Corps follows the gas, 24 April'}
+    - {side: germany, path: [[2.937, 50.913], [2.9365, 50.903], [2.9365, 50.8935]], width: 130, id: 51st-reserve-attack, name: 'The 51st Reserve Division takes Sint-Juliaan, afternoon of 24 April'}
+    - {side: germany, path: [[3.006, 50.868], [2.993, 50.8668], [2.9775, 50.8658]], width: 130, id: xxvii-follow, name: 'The XXVII Reserve Corps follows through Zonnebeke and Polygon Wood, 4 May'}
+    - {side: britain, path: [[2.916, 50.8715], [2.924, 50.879], [2.9335, 50.8868]], width: 130, id: 10th-attack, name: 'The 10th Brigade attacks towards Sint-Juliaan, 25 April'}
+    - {side: britain, path: [[2.9205, 50.871], [2.926, 50.8752], [2.9345, 50.8797]], width: 130, id: northumberland-attack, name: 'The Northumberland Brigade attacks towards Sint-Juliaan, 26 April'}
+    - {side: britain, path: [[2.893, 50.8665], [2.8935, 50.874], [2.8965, 50.8822]], width: 130, id: lahore-attack, name: 'The Lahore Division attacks Mauser Ridge, 26 and 27 April'}
+    - {side: france, path: [[2.8835, 50.8842], [2.886, 50.887], [2.888, 50.8905]], width: 130, id: 152nd-attack, name: 'The French 152nd Division attacks beside the Lahore Division, 26 April'}
+markers: [second-ypres-st-julien-ypres, second-ypres-st-julien-sint-juliaan, second-ypres-st-julien-gravenstafel, second-ypres-st-julien-turner, second-ypres-st-julien-currie, second-ypres-st-julien-hull, second-ypres-st-julien-plumer]

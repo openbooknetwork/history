@@ -1,0 +1,518 @@
+extent: [-4, 44.3, 12, 53]        # west, south, east, north
+land: ["France", "Belgium", "Luxembourg", "Germany", "Netherlands", "United Kingdom", "Switzerland"]
+countries: ["France", "Belgium", "Luxembourg", "Germany", "Netherlands", "United Kingdom", "Switzerland", "Italy", "Austria", "Liechtenstein", "Jersey", "Guernsey"]
+max_zoom: 16
+smoothing: 4
+families:
+  - id: germany
+    state: "The German Empire with Alsace-Lorraine, its armies in the West, and the land they held in Luxembourg, Belgium and France."
+    priority: 0
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "germans", "prussian", "bavarian", "saxon", "wurttemberg"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: france
+    state: "The French Republic, the land of France the Germans did not hold, and the French armies with their colonial, Algerian and Moroccan troops."
+    priority: 1
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french", "algerian", "moroccan", "colonial"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: britain
+    state: "Britain and the British Expeditionary Force, with the Indian Corps and the Canadian Division that served in it."
+    priority: 1
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british", "bef", "indian", "canadian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: belgium
+    state: "The kingdom of Belgium, the land of it the Germans did not hold, and the Belgian army."
+    priority: 1
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["belgian", "belgians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: neutral
+    state: "The neutral states beside the front, the Netherlands and Switzerland, drawn as one zone."
+    priority: 2
+    color: "#a39171"
+    color_dark: "#cbbb93"
+    pattern: dots
+    aliases: ["netherlands", "dutch", "switzerland", "swiss"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+zones:
+  # ---- The two zones that stay the same through the whole story.
+  - id: britain-1914
+    family: britain
+    land: "Great Britain, as far as the box reaches: the south of England and Wales across the Channel."
+    years: "1914 to 1915"
+    basis: "By states: the coast of the island. No claim is about the island itself."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: neutral-1914
+    family: neutral
+    land: "The Netherlands and Switzerland, in their borders of today, which are those of 1914 near enough for the scale."
+    years: "1914 to 1915"
+    basis: "By states: their frontiers. The claims have the German plan leave the Netherlands out, Belgian soldiers interned there, and the front end at the Swiss frontier."
+    claims: ["010.9", "050.48", "070.1"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+
+  # ---- The land the Germans held, one zone for each stage of the front.
+  - id: germany-1914
+    family: germany
+    land: "The German Empire in its frontiers of 1914, with Alsace-Lorraine and with Eupen and Malmedy, which are Belgian today; and Luxembourg, entered on 2 August. No part of Belgium or France."
+    years: "4 August 1914"
+    basis: "By states: the frontiers of 1914. Luxembourg is drawn in because the German armies stood there (010.5); Edmonds and Perris have them enter it on 2 August. The cavalry that crossed on 4 August is a route, not a zone."
+    claims: ["010.2", "010.5"]
+    sections: ["010"]
+    pages: { "010": ["the-armies-deploy"] }
+  - id: germany-liege-1914
+    family: germany
+    land: "As germany-1914, with the strip of Belgium between the German frontier and the east bank of the Meuse below Liège, from Visé and Lixhe south to before the eastern forts. Liège and its twelve forts are Belgian."
+    years: "5 August 1914"
+    basis: "By places, with no line: the crossing by Visé and Lixhe (010.2, 010.3), and the attack on the eastern forts that began on 5 August and was beaten back (010.26). The edge south-east of Liège is inferred from the forts."
+    claims: ["010.2", "010.3", "010.24", "010.26"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["liege", "mulhouse"] }
+  - id: germany-brussels-1914
+    family: germany
+    land: "As germany-1914, with Belgium east of a line from the Dutch frontier east of Antwerp, south of the fortress, by Aarschot and Leuven to Brussels, then by Wavre to the outposts of Namur and up the Meuse and across the Ardennes to the French frontier. Antwerp and Namur with their forts, and the west and south-west of Belgium, are Belgian."
+    years: "20 August 1914"
+    basis: "By places, with no line: Leuven entered on the 19th and Brussels on the 20th, the Belgian army inside Antwerp, the outposts of Namur driven in (010.76, 010.78, 010.79, 010.80). The edge through the Ardennes is inferred from the advance through Luxembourg and Belgium (010.8)."
+    claims: ["010.8", "010.76", "010.78", "010.79", "010.80"]
+    reconstruction: "true"
+    sections: ["010"]
+    pages: { "010": ["brussels-falls", "sarrebourg-and-morhange"] }
+  - id: germany-frontiers-1914
+    family: germany
+    land: "As germany-brussels-1914, with the land south and south-west of Brussels down to the canal from Condé to Mons and the Sambre from Charleroi to Namur, then the east bank of the Meuse from Namur by Dinant to Givet, and the Ardennes down to the woods north of the Semois. Namur with its ring of forts is Belgian, and so are Mons, Charleroi and the land south of the canal and the Sambre. No part of France."
+    years: "21 to 23 August 1914"
+    basis: "By rivers and places, as the battles of these days open: the canal at Mons held by the BEF (020.66), the angle of the Sambre and the Meuse held by the French (020.49), the ring of Namur attacked from outside (020.8), and the meetings on the Semois, at Neufchâteau and at Maissin (020.32). Between these places the edge is inferred, and in the Ardennes it runs through ground neither side held."
+    claims: ["020.8", "020.32", "020.33", "020.49", "020.51", "020.66"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["the-guns-at-namur", "into-the-ardennes", "the-sambre", "mons"] }
+  - id: germany-retreat-1914
+    family: germany
+    land: "As germany-frontiers-1914, with Mons, Charleroi, Namur, Dinant and the rest of Belgium east of Condé, and a strip of northern France down to a line north of Bavay and round Maubeuge, then by Givet to Mézières, Sedan and Montmédy and past the north and east of Verdun; in Lorraine the land before the Grand Couronné, with Lunéville, to the Vosges. Maubeuge with its forts is a French island; Verdun, Nancy and the gap of Charmes are French. Antwerp with the land west of it, Ghent and the coast are Belgian."
+    years: "The night of 24 to 25 August 1914"
+    basis: "By places: the BEF's line through Bavay (030.6), the French Fourth Army's line Montmédy, Sedan, Mézières (020.41), Maubeuge invested (030.11), the Belgian sortie past Mechelen that ended where it began (030.18, 030.19), the French east of Nancy and at the gap of Charmes (010.69). Pont-à-Mousson, Champenoux, Lunéville and Dombasle as the arc in Lorraine stand in the Wikipedia article on the Grand Couronné, in no claim. The rest is inferred."
+    claims: ["010.69", "020.14", "020.40", "020.41", "020.54", "030.6", "030.11", "030.18", "030.19"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["the-retreat-from-mons", "behind-the-german-right"] }
+  - id: germany-le-cateau-1914
+    family: germany
+    land: "As germany-retreat-1914, with the land down to a line north of Cambrai, by the Cambrai road and Le Cateau to Landrecies, and from there east by the upper Oise to Mézières. Maubeuge is still a French island."
+    years: "The morning of 26 August 1914"
+    basis: "By places: the British line from Le Cateau along the Cambrai road (030.27), the French at Cambrai on its left (030.36), the Germans in Landrecies in the night (030.8). East of Landrecies the edge is inferred."
+    claims: ["030.8", "030.11", "030.25", "030.27", "030.36"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["le-cateau"] }
+  - id: germany-guise-1914
+    family: germany
+    land: "As germany-le-cateau-1914, with Cambrai, Péronne and Saint-Quentin, down to the Oise at Guise and west to before Amiens; from Guise east to Rethel and the Aisne, and on to the Meuse north of Verdun. La Fère and Laon are French, and Maubeuge is still a French island."
+    years: "The morning of 29 August 1914"
+    basis: "By a river and places: the Oise at Guise and the French attack towards Saint-Quentin (030.39, 030.42), the French Sixth Army gathering near Amiens (030.3). The edge east of Guise is inferred from the retreat of the French Fourth Army (020.41)."
+    claims: ["020.41", "030.3", "030.11", "030.39", "030.42"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["guise"] }
+  - id: germany-paris-1914
+    family: germany
+    land: "As germany-guise-1914, with the land down to a line from Amiens by Chantilly and Senlis to the Marne west of Château-Thierry, up the Marne past Château-Thierry, then south of Reims by Châlons to the Argonne and round the west and north of Verdun. Compiègne, Laon, La Fère, Soissons and Reims are German; Paris and Meaux are French, and Maubeuge is still a French island."
+    years: "3 September 1914"
+    basis: "By places and a river: Amiens reached (030.59), Senlis taken (030.57), detachments at Chantilly (030.66), the Marne crossed near Château-Thierry (030.58), La Fère and Laon left to them (030.60). Reims is drawn German because they gave it up on 12 September (040.90). The edge from there to Verdun is inferred."
+    claims: ["030.50", "030.57", "030.58", "030.59", "030.60", "030.66", "040.90"]
+    reconstruction: "true"
+    sections: ["030"]
+    pages: { "030": ["kluck-wheels-inward", "paris-prepares"] }
+  - id: germany-marne-eve-1914
+    family: germany
+    land: "As germany-paris-1914, with the land south of the Marne to just over the Grand Morin: from north-west of Meaux, between Saint-Soupplets and Penchard, over the Marne east of Meaux to the Grand Morin, then by Esternay and north of Sézanne to the marshes of Saint-Gond, Vitry-le-François and Revigny, and up the west side of Verdun. Amiens is left out: the land west of the Oise is French. Verdun, Nancy and the Grand Couronné are French, and Maubeuge is still a French island."
+    years: "5 September 1914"
+    basis: "By armies and places: Kluck over the Grand Morin with the IV Reserve Corps north of Meaux (040.16, 040.34), the line of each allied army (040.11 to 040.15), Vitry taken (040.14), the Germans past Verdun on the west (040.18), the Grand Couronné held (040.28). West of the Oise the edge is inferred from Kluck's turn (030.49)."
+    claims: ["030.12", "030.49", "040.9", "040.11", "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.18", "040.28", "040.34"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["the-eve-of-the-marne", "marne-the-ourcq"] }
+  - id: germany-marne-gap-1914
+    family: germany
+    land: "As germany-marne-eve-1914, but the front before Paris runs north to south west of the Ourcq by Acy-en-Multien, Étrépilly and Varreddes to the Marne, and south of the Marne it stands back on the Grand Morin. The marshes of Saint-Gond are the edge before Foch."
+    years: "The night of 7 September 1914"
+    basis: "By places and rivers: the line Varreddes, Étrépilly, Acy (040.43), the BEF along the Grand Morin (040.44), the French Fifth Army on it on the 7th (040.46), Foch's advanced guards back over the marshes (040.47). East of the marshes as on the 5th. Maubeuge gave up that same evening and is still drawn French."
+    claims: ["030.12", "040.39", "040.43", "040.44", "040.46", "040.47"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["marne-the-gap-opens"] }
+  - id: germany-marne-petit-morin-1914
+    family: germany
+    land: "As germany-marne-gap-1914, but the front stands on the Marne at La Ferté-sous-Jouarre and behind the Petit Morin, east of Montmirail, which is French; further east the Germans hold the southern edge of the marshes of Saint-Gond and Fère-Champenoise. Maubeuge is German."
+    years: "The evening of 8 September 1914"
+    basis: "By rivers and places: the Petit Morin forced and the Marne reached at La Ferté (040.54, 040.57), Bülow's right drawn back from Montmirail (040.58), Fère-Champenoise and the edge of the marshes lost (040.59). How far Foch went back is given as 8 or 10 miles (040.60): the edge keeps to the town, which both accounts allow."
+    claims: ["030.12", "040.43", "040.54", "040.57", "040.58", "040.59", "040.60"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["marne-into-the-gap"] }
+  - id: germany-marne-turn-1914
+    family: germany
+    land: "As germany-marne-petit-morin-1914, but the British stand north of the Marne between La Ferté-sous-Jouarre and Château-Thierry, up to Montreuil-aux-Lions, and the German Second Army is going back north-east to the Marne, with Mondement and the marshes French again. On the Ourcq the front is where it was."
+    years: "The evening of 9 September 1914"
+    basis: "By places: the British crossings from Nogent to Saâcy and the halt near Montreuil (040.68, 040.69), the retreat of the Second Army ordered (040.70), Mondement retaken (040.77), the Germans before Foch going back (040.78). The edge between Château-Thierry and the marshes is inferred from that retreat."
+    claims: ["040.68", "040.69", "040.70", "040.71", "040.77", "040.78", "040.79"]
+    reconstruction: "true"
+    sections: ["040"]
+    pages: { "040": ["marne-the-turn"] }
+  - id: germany-aisne-1914
+    family: germany
+    land: "The German Empire in its frontiers of 1914; Luxembourg; Belgium but for Antwerp and the land west of it and of Brussels; and France north of a line from the Oise near Noyon by Tracy-le-Mont and the heights north of the Aisne, past Soissons and Vailly to the Chemin des Dames and Craonne, then round the north and east of Reims by the Moronvilliers hills, Souain, Ville-sur-Tourbe and Varennes to the Meuse at Forges, round the north and east of Verdun, and along the Seille and the frontier to the Vosges. Reims, Soissons, Verdun, Saint-Mihiel, Pont-à-Mousson, Nancy and Lunéville are French. Amiens, Arras and Lille are French."
+    years: "13 to 28 September 1914"
+    basis: "By a stated line and places: the line Soissons, Reims, Verdun (040.92), its course east of Reims to Forges (040.93), Kluck's heights from Vailly to Tracy (040.82), the German positions on the night of 14 September (050.8), and the British front that did not move until 1 October (050.12). In Lorraine the Wikipedia articles have the French close up to the Seille on 13 September, which no claim gives. From the Vosges south the edge is the frontier of 1914, and west of the Oise it is inferred."
+    claims: ["040.82", "040.90", "040.91", "040.92", "040.93", "050.8", "050.9", "050.10", "050.12"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["marne-to-the-aisne", "what-the-marne-settled"], "050": ["the-aisne"] }
+  - id: germany-picardy-1914
+    family: germany
+    land: "As germany-aisne-1914, with the land east of a line from the Oise by Lassigny, Roye and Chaulnes over the Somme west of Péronne, then by Maricourt, Fricourt and Thiepval, with Bapaume behind it; and with the salient of Saint-Mihiel on the Meuse. North of Thiepval the flank is open: the edge bends back east by Cambrai to the Belgian frontier, and Arras, Lens and Lille are French. Antwerp with its forts, and the land west of it, are Belgian, with the Germans before Mechelen."
+    years: "28 September 1914"
+    basis: "By places the sources name as a line: Lassigny, Roye, Bray (050.26), Maricourt, Fricourt, Thiepval (050.27), the front at the end of September (050.28), Saint-Mihiel taken on 24 September (070.5), and the covering line before Mechelen (050.36). The open flank north of Thiepval is inferred."
+    claims: ["050.26", "050.27", "050.28", "050.36", "070.5"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["round-the-flank-in-picardy", "antwerp"] }
+  - id: germany-artois-1914
+    family: germany
+    land: "As germany-picardy-1914, with the land east of a line from Thiepval past the eastern edge of Arras to Vimy and Souchez, the eastern part of the Lorette spur, and Lens, then north-east to before Lille; and in Belgium Antwerp, and Ghent, entered on 11 October. Arras and Lille are French; Ypres, Bruges, Ostend and the coast are Belgian."
+    years: "11 October 1914"
+    basis: "By places: the front from Thiepval past Arras to Vimy and Souchez (050.53), Lens taken (050.54), the footing on the Lorette spur (050.55), Antwerp given up (050.47), Ghent entered (050.63). Lille fell in the night of 11 to 12 October at the earliest (050.57) and is drawn French. Between Lille and Ghent the edge is inferred: only cavalry was there (050.56)."
+    claims: ["050.47", "050.53", "050.54", "050.55", "050.56", "050.57", "050.63"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["arras-and-the-move-north"] }
+  - id: germany-yser-1914
+    family: germany
+    land: "As germany-artois-1914, with Lille, Ghent, Bruges and Ostend, and all of Belgium but the corner behind the Allied line of 18 October: from the La Bassée canal by Aubers and before Armentières, east of Mesen, Zandvoorde, Geluveld, Zonnebeke and Langemark, then by Diksmuide and the Belgian outposts just east of the Yser, at Beerst, Keiem, Schore, Mannekensvere and Lombardsijde, to the sea."
+    years: "18 to 19 October 1914"
+    basis: "By places, as the sources give the line: from La Bassée to the sea by armies (060.38), the Belgian line and its outposts (050.70, 060.4), the closing of the last gap (050.72), Ostend taken on the 15th (050.68). East of Ypres both sides were still moving, and the edge is inferred."
+    claims: ["050.57", "050.68", "050.70", "050.72", "060.4", "060.38"]
+    reconstruction: "true"
+    sections: ["050", "060"]
+    pages: { "050": ["to-the-yser"], "060": ["the-yser", "first-ypres"] }
+  - id: germany-langemarck-1914
+    family: germany
+    land: "As germany-yser-1914, but round Ypres the front runs by Bikschote, Langemark, Zonnebeke, Reutel and Geluveld, all on the Allied side, to Zandvoorde and Mesen; and on the Yser the outposts are lost, the river is the edge, and the Germans hold a bridgehead on the west bank at Tervate. Diksmuide is Belgian."
+    years: "24 October 1914"
+    basis: "By places the sources give as a line: Bikschote, Langemark, Zonnebeke, Reutel, Geluveld (060.47), Langemark not taken (060.49), Polygon Wood cleared (060.52), the crossing at Tervate (060.13), the outposts fallen (060.11). In France the edge stays as on 19 October."
+    claims: ["060.11", "060.13", "060.40", "060.47", "060.49", "060.51", "060.52"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["first-ypres-langemarck"] }
+  - id: germany-gheluvelt-1914
+    family: germany
+    land: "As germany-langemarck-1914, but south-east of Ypres the Germans hold Geluveld, to a line about 600 yards west of it, with Zandvoorde and Hollebeke; Mesen and Wijtschate are still on the Allied side. On the Yser they have gone back over the river, and Diksmuide is Belgian."
+    years: "The night of 31 October 1914"
+    basis: "By places: the line drawn back 600 yards west of Geluveld after dark (060.73), Zandvoorde and Hollebeke lost on the 30th (060.64), Mesen given up only on 1 November (060.74), Wijtschate lost on the 2nd (060.75), the Germans going back over the Yser (060.21). Whether the village was retaken that afternoon is disputed (060.71) and does not change the line of the night."
+    claims: ["060.21", "060.64", "060.71", "060.73", "060.74", "060.75"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["first-ypres-gheluvelt"] }
+  - id: germany-winter-1914
+    family: germany
+    land: "The German Empire in its frontiers of 1914; Luxembourg; Belgium but for the corner behind the Yser and round Ypres; and France behind the one line to the Swiss frontier. The line runs from the sea east of Nieuwpoort up the Yser, with Diksmuide German, to Steenstrate, round Ypres by Langemark, Zonnebeke and the west side of Geluveld, Hollebeke and Wijtschate, west of Mesen, by Ploegsteert and Frelinghien to the east of Armentières, west of Neuve Chapelle and Aubers, by Festubert, Givenchy and Cuinchy, all three on the Allied side, east of Béthune, west of Loos and Lens, by the Lorette spur, Souchez and Vimy, east of Arras, then as germany-picardy-1914 to the Oise and as germany-aisne-1914 to Verdun, with the salient of Saint-Mihiel, and by the Seille and the Vosges to the Swiss frontier."
+    years: "11 November 1914 to 22 April 1915"
+    basis: "By places, with no drawn line: one front from the sea to Switzerland (060.93, 070.1), Belgium lost but for the corner behind the Yser (070.7), the Ypres salient (060.92), Diksmuide (060.23), Mesen and Wijtschate (060.74, 060.75), the British front from Givenchy to opposite Wijtschate (060.90), the Noyon salient (070.12), Saint-Mihiel (070.5), and in Champagne Souain, Perthes, Beauséjour and Massiges (070.60). The village of Langemark is Allied, as the salient stood on 22 April (080.19, 080.28). The Vosges have no line in any claim: the frontier of 1914 is used."
+    claims: ["040.93", "050.28", "050.53", "060.23", "060.74", "060.75", "060.90", "060.92", "060.93", "070.1", "070.5", "070.7", "070.9", "070.12", "070.60", "080.18", "080.19", "080.28"]
+    reconstruction: "true"
+    sections: ["060", "070", "080"]
+    pages: { "060": ["first-ypres-nonne-bosschen", "flanders-dies-down"], "070": ["one-line-to-the-sea", "the-trenches", "first-champagne", "christmas-1914"], "080": ["neuve-chapelle", "second-ypres"] }
+  - id: germany-gas-1915
+    family: germany
+    land: "As germany-winter-1914, but north of Ypres the Germans hold Langemark, Pilkem and the slope south of it, the canal at Het Sas and Steenstrate with the crossings there, and Kitchener's Wood down to its southern edge; Sint-Juliaan, Keerselaere and Mouse Trap Farm are Allied. Neuve Chapelle, with a strip of at most 1,200 yards, is British."
+    years: "The night of 22 to 23 April 1915"
+    basis: "By places: where each German division stopped (080.28), the Canadian flank by Keerselaere, Sint-Juliaan and Mouse Trap Farm and the line at Kitchener's Wood (080.30), Neuve Chapelle kept since March (080.15)."
+    claims: ["080.15", "080.27", "080.28", "080.30"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["second-ypres-the-gas"] }
+  - id: germany-st-julien-1915
+    family: germany
+    land: "As germany-gas-1915, but the front east of Ypres stands on the line by Sanctuary Wood, Hooge, Frezenberg, Mouse Trap Farm and Turco Farm, all on the Allied side: Sint-Juliaan, Gravenstafel, Zonnebeke and Polygon Wood are German."
+    years: "4 May 1915"
+    basis: "By a line the sources name place by place, after the withdrawal that ended in the night of 3 to 4 May (080.37); Sint-Juliaan was lost on 24 April (080.33)."
+    claims: ["080.33", "080.34", "080.37"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["second-ypres-st-julien"] }
+  - id: germany-ridges-1915
+    family: germany
+    land: "As germany-st-julien-1915, but Frezenberg, Verlorenhoek, Bellewaarde ridge and Mouse Trap Farm are German: the edge runs from Turco Farm to Hooge a little over 1,000 yards nearer Ypres. In Artois the front is the one of the winter, with Carency, Ablain, the Lorette spur, Neuville-Saint-Vaast, Souchez and Vimy Ridge on the German side."
+    years: "9 to 25 May 1915"
+    basis: "By places and depth: the strip lost by 13 May (080.40), Bellewaarde ridge and Mouse Trap Farm lost on the 24th (080.42). In Artois the places fought over from 9 May (080.53) give the line before the attack."
+    claims: ["080.40", "080.42", "080.43", "080.48", "080.53"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["second-ypres-the-ridges", "second-artois", "aubers-ridge-and-festubert"] }
+  - id: germany-summer-1915
+    family: germany
+    land: "As germany-ridges-1915, but in Artois the French hold Carency, Ablain-Saint-Nazaire, the Lorette spur and Neuville-Saint-Vaast, and at Festubert the British stand up to three-quarters of a mile further east. Souchez, Vimy Ridge, Loos and Aubers Ridge are German."
+    years: "July to 24 September 1915"
+    basis: "By places: the Lorette spur French, Souchez and Vimy Ridge German at the end of the spring battle (080.53), Aubers Ridge back where it began (080.57), the German line drawn back about three-quarters of a mile at Festubert (080.64). In Champagne the line the Germans had fortified since 1914 (090.33). Carency, Ablain and Neuville are drawn French as the ground between the start line and the spur."
+    claims: ["080.53", "080.57", "080.64", "090.33", "090.57"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["why-joffre-attacks-again", "second-champagne", "third-artois", "loos"] }
+  - id: germany-loos-1915
+    family: germany
+    land: "As germany-summer-1915, but between Grenay and the La Bassée canal the British hold the Double Crassier, Loos, the slope below the redoubt of Hill 70, the Lens to La Bassée road before Hulluch, the Quarries, Fosse 8 and the Hohenzollern Redoubt; Hill 70, Hulluch, Cité Saint-Élie and the ground at the canal are German. In Champagne the French hold the German first position over about 12 kilometres between Souain and Massiges, up to the second position."
+    years: "The evening of 25 September 1915"
+    basis: "By places: the ground of each British division (090.69 to 090.74), the line at nightfall (090.75, 090.76), and the Quarries, lost again only in the night (090.78). In Champagne the first position taken and the second not (090.18, 090.32); its width is given as 12 kilometres or 15 miles (090.26), and the shorter is drawn. Souchez fell on the 26th (090.44)."
+    claims: ["090.18", "090.26", "090.32", "090.44", "090.69", "090.70", "090.71", "090.72", "090.73", "090.74", "090.75", "090.76", "090.78"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["loos-the-gas-cloud"] }
+  - id: germany-autumn-1915
+    family: germany
+    land: "As germany-loos-1915, but Fosse 8, the Quarries and all but a part of the Hohenzollern Redoubt are German again, with Loos and the slope of Hill 70 still British; in Artois Souchez is French and Vimy Ridge German; in Champagne Tahure village is French, with the Navarin farm and the hill of Tahure on the German side."
+    years: "13 October to December 1915"
+    basis: "By places: Fosse 8 retaken (090.87), the Quarries (090.78), no more than part of the redoubt on 13 October (090.90), the line below Hill 70 (090.86), Souchez (090.44) and Vimy Ridge (090.43), Tahure (090.31) and the second position at Navarin and the hill (090.32). The year moved the line about 3 kilometres in Artois and 5 in Champagne (090.113)."
+    claims: ["090.31", "090.32", "090.43", "090.44", "090.78", "090.86", "090.87", "090.90", "090.113"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["loos-the-reserves", "haig-and-chantilly"] }
+
+  # ---- France: one outline, the frontier of 1914. Each id is cut by the German zones of its own pages.
+  - id: france-1914
+    family: france
+    land: "France in its frontiers of 1914, without Alsace-Lorraine. The German zone of each page cuts away what the Germans held."
+    years: "4 to 23 August 1914"
+    basis: "By states: the frontier of 1914. From 24 August its eastern and northern edge on each page is the front line of the German zone that shares the page."
+    claims: ["010.12"]
+    sections: ["010", "020"]
+  - id: france-retreat-1914
+    same_as: france-1914
+    family: france
+    years: "The night of 24 to 25 August 1914"
+    sections: ["030"]
+    pages: { "030": ["the-retreat-from-mons", "behind-the-german-right"] }
+  - id: france-le-cateau-1914
+    same_as: france-1914
+    family: france
+    years: "The morning of 26 August 1914"
+    sections: ["030"]
+    pages: { "030": ["le-cateau"] }
+  - id: france-guise-1914
+    same_as: france-1914
+    family: france
+    years: "The morning of 29 August 1914"
+    sections: ["030"]
+    pages: { "030": ["guise"] }
+  - id: france-paris-1914
+    same_as: france-1914
+    family: france
+    years: "3 September 1914"
+    sections: ["030"]
+    pages: { "030": ["kluck-wheels-inward", "paris-prepares"] }
+  - id: france-marne-eve-1914
+    same_as: france-1914
+    family: france
+    years: "5 September 1914"
+    sections: ["040"]
+    pages: { "040": ["the-eve-of-the-marne", "marne-the-ourcq"] }
+  - id: france-marne-gap-1914
+    same_as: france-1914
+    family: france
+    years: "The night of 7 September 1914"
+    sections: ["040"]
+    pages: { "040": ["marne-the-gap-opens"] }
+  - id: france-marne-petit-morin-1914
+    same_as: france-1914
+    family: france
+    years: "The evening of 8 September 1914"
+    sections: ["040"]
+    pages: { "040": ["marne-into-the-gap"] }
+  - id: france-marne-turn-1914
+    same_as: france-1914
+    family: france
+    years: "The evening of 9 September 1914"
+    sections: ["040"]
+    pages: { "040": ["marne-the-turn"] }
+  - id: france-aisne-1914
+    same_as: france-1914
+    family: france
+    years: "13 to 28 September 1914"
+    sections: ["040", "050"]
+    pages: { "040": ["marne-to-the-aisne", "what-the-marne-settled"], "050": ["the-aisne"] }
+  - id: france-picardy-1914
+    same_as: france-1914
+    family: france
+    years: "28 September 1914"
+    sections: ["050"]
+    pages: { "050": ["round-the-flank-in-picardy", "antwerp"] }
+  - id: france-artois-1914
+    same_as: france-1914
+    family: france
+    years: "11 October 1914"
+    sections: ["050"]
+    pages: { "050": ["arras-and-the-move-north"] }
+  - id: france-yser-1914
+    same_as: france-1914
+    family: france
+    years: "18 to 31 October 1914"
+    sections: ["050", "060"]
+    pages: { "050": ["to-the-yser"], "060": ["the-yser", "first-ypres", "first-ypres-langemarck", "first-ypres-gheluvelt"] }
+  - id: france-winter-1914
+    same_as: france-1914
+    family: france
+    years: "11 November 1914 to 22 April 1915"
+    sections: ["060", "070", "080"]
+    pages: { "060": ["first-ypres-nonne-bosschen", "flanders-dies-down"], "070": ["one-line-to-the-sea", "the-trenches", "first-champagne", "christmas-1914"], "080": ["neuve-chapelle", "second-ypres"] }
+  - id: france-spring-1915
+    same_as: france-1914
+    family: france
+    years: "22 April to 25 May 1915"
+    sections: ["080"]
+    pages: { "080": ["second-ypres-the-gas", "second-ypres-st-julien", "second-ypres-the-ridges", "second-artois", "aubers-ridge-and-festubert"] }
+  - id: france-summer-1915
+    same_as: france-1914
+    family: france
+    years: "July to 24 September 1915"
+    sections: ["090"]
+    pages: { "090": ["why-joffre-attacks-again", "second-champagne", "third-artois", "loos"] }
+  - id: france-loos-1915
+    same_as: france-1914
+    family: france
+    years: "The evening of 25 September 1915"
+    sections: ["090"]
+    pages: { "090": ["loos-the-gas-cloud"] }
+  - id: france-autumn-1915
+    same_as: france-1914
+    family: france
+    years: "13 October to December 1915"
+    sections: ["090"]
+    pages: { "090": ["loos-the-reserves", "haig-and-chantilly"] }
+
+  # ---- Belgium: one outline, the frontier of 1914. Each id is cut by the German zones of its own pages.
+  - id: belgium-1914
+    family: belgium
+    land: "Belgium in its frontiers of 1914, without Eupen and Malmedy. The German zone of each page cuts away what the Germans held."
+    years: "4 August 1914"
+    basis: "By states: the frontier of 1914. From 5 August its eastern edge on each page is the front line of the German zone that shares the page."
+    claims: ["010.2", "010.17"]
+    sections: ["010"]
+    pages: { "010": ["the-armies-deploy"] }
+  - id: belgium-liege-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "5 August 1914"
+    sections: ["010"]
+    pages: { "010": ["liege", "mulhouse"] }
+  - id: belgium-brussels-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "20 August 1914"
+    sections: ["010"]
+    pages: { "010": ["brussels-falls", "sarrebourg-and-morhange"] }
+  - id: belgium-frontiers-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "21 to 23 August 1914"
+    sections: ["020"]
+  - id: belgium-antwerp-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "24 August to 28 September 1914"
+    claims: ["030.17", "030.19", "050.36"]
+    sections: ["030", "040", "050"]
+    pages: { "050": ["the-aisne", "round-the-flank-in-picardy", "antwerp"] }
+  - id: belgium-artois-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "11 October 1914"
+    sections: ["050"]
+    pages: { "050": ["arras-and-the-move-north"] }
+  - id: belgium-yser-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "18 to 19 October 1914"
+    sections: ["050", "060"]
+    pages: { "050": ["to-the-yser"], "060": ["the-yser", "first-ypres"] }
+  - id: belgium-langemarck-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "24 October 1914"
+    sections: ["060"]
+    pages: { "060": ["first-ypres-langemarck"] }
+  - id: belgium-gheluvelt-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "The night of 31 October 1914"
+    sections: ["060"]
+    pages: { "060": ["first-ypres-gheluvelt"] }
+  - id: belgium-winter-1914
+    same_as: belgium-1914
+    family: belgium
+    years: "11 November 1914 to 22 April 1915"
+    claims: ["060.26", "070.7"]
+    sections: ["060", "070", "080"]
+    pages: { "060": ["first-ypres-nonne-bosschen", "flanders-dies-down"], "080": ["neuve-chapelle", "second-ypres"] }
+  - id: belgium-gas-1915
+    same_as: belgium-1914
+    family: belgium
+    years: "The night of 22 to 23 April 1915"
+    sections: ["080"]
+    pages: { "080": ["second-ypres-the-gas"] }
+  - id: belgium-st-julien-1915
+    same_as: belgium-1914
+    family: belgium
+    years: "4 May 1915"
+    sections: ["080"]
+    pages: { "080": ["second-ypres-st-julien"] }
+  - id: belgium-ridges-1915
+    same_as: belgium-1914
+    family: belgium
+    years: "25 May to December 1915"
+    sections: ["080", "090"]
+    pages: { "080": ["second-ypres-the-ridges", "second-artois", "aubers-ridge-and-festubert"] }
+notes: >-
+  Each page draws five zones, one of each family: germany, france and belgium at the stage of its date, with
+  britain-1914 and neutral-1914. A zone with no list of pages is on every page of its sections. The front moves, and a
+  zone is cut once for the whole story by the zones that share a page with it, so each German stage is a zone of its
+  own, and France and Belgium are one outline each, the frontier of 1914, under a new id wherever the front moves in
+  that country. The German stages that share one french or belgian id have the same edge in that country: keep it so
+  when drawing. Two of them need care. The edge in Belgium does not move from germany-retreat-1914 to
+  germany-picardy-1914, and the edge in France does not move from germany-yser-1914 to germany-gheluvelt-1914, nor from
+  germany-gas-1915 to germany-ridges-1915.
+  What a page shows: the page of a battle card shows the line as its battle begins, a phase page the line at the end of
+  its phase, and every other page the line at the end of its date. So the gains of a battle first show on the page
+  after its card.
+  The German zone is all the Germans held, the Empire, Luxembourg and the occupied land, since a page shows one zone of
+  a family. Maubeuge is a French island in it until 7 September 1914, and Namur a Belgian one on the pages of 020.
+  The land the BEF held is no zone: it is French and Belgian land, and the BEF shows by its routes, markers and battle
+  cards. So do the Indian and Canadian troops, under their aliases. The French advances into Alsace and Lorraine of
+  August 1914 are routes: no ground there was kept by a line the claims give.
+  Four simplifications. In the Vosges and Upper Alsace the edge is the frontier of 1914, because no claim and no source
+  of this story says what the French kept there. Small changes are left out: the winter actions, the five square
+  kilometres of First Champagne and the ground lost at Broodseinde on 12 November. Neuve Chapelle shows British from
+  second-ypres-the-gas on, and not yet on second-ypres, where the difference is about a kilometre. The flooded land
+  behind the Yser is no zone, and is marked on its page.
+  The box reaches south to Bordeaux, which paris-prepares marks, and is wide enough for a page that shows the whole
+  front on a desktop. Italy, Austria and Liechtenstein are in it for that reason alone, drawn with their borders and no
+  zone. Warsaw and Galicia, named on why-joffre-attacks-again, lie outside it: that page marks no place there.
+  No zone of content/shared/zones covers this land in these years. The colours are those of the other stories of this
+  war: Germany, France and Britain as in ww1-road-to-war, ww1-verdun-and-the-somme, ww1-west-1917 and ww1-west-1918,
+  Belgium and the neutral states as in ww1-west-1917. Germany-autumn-1915 is the front ww1-verdun-and-the-somme opens
+  with, as germany-1915, so the two can become one shared zone once both stories stand in one branch.
+read:
+  "010": dbc35adf2ad628d82b2939a54673cd4e648167c8ea613e2969dde4cf62c2e557
+  "020": c3511ff64dbeea74be9698ac60abf74d283702a526f74b89910616f9ef6246a5
+  "030": 80906fb52f7c5ec6a3f4d8cc52954fe6c4ef32db98f95bdf9e78452f41b3baa4
+  "040": 5bc7af29bc18c4b9cc16eaca1768ff41b71d0bfbe1de624ed6772d818e5847ac
+  "050": bf5995cea7f97c66cfa823031ff03972868d38547ad9ea9931940833542f9106
+  "060": 4990bf3a465404a8323be7223fe9629fc2beccde4399aa3ce95f4b1556b47345
+  "070": 854fc3d9199d3dc80e7b10d1041928619a134802d4deb59548f0d25a2a7a7e79
+  "080": 045ad3ebb9244429f23137a70048cf6c899c2dde3cfb882c58b1086e9ea1653b
+  "090": dd997ec2f43024e10f8599b9dedf620a7e523fb045feece20bd652d7870e9136

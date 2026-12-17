@@ -1,0 +1,18 @@
+# The card stands on the plateau by Audigny, where the French corps and the Germans from Guise met.
+lnglat: [3.653, 49.869]
+name: "Battle of Guise"
+date: "29 – 30 August 1914"
+result: "The German Second Army is checked, and the French go on with the retreat. Both sides claim the battle"
+source: https://en.wikipedia.org/wiki/Battle_of_St._Quentin_(1914)
+images: [guise-battle]
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: France
+    color: france
+    commanders: ["Charles Lanrezac"]
+  - name: Germany
+    color: germany
+    commanders: ["Karl von Bülow"]

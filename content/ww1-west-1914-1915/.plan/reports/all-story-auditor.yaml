@@ -1,0 +1,40 @@
+step: build
+task: audit-story
+round: 1
+status: pass
+changed_files:
+  - content/ww1-west-1914-1915/.plans/the-marne-1914.mjs   # and the five phase pages' page.yaml it writes
+  - content/ww1-west-1914-1915/.plans/pages030.mjs         # and kluck-wheels-inward/markers.yaml
+  - content/ww1-west-1914-1915/.plans/pages050.mjs         # and antwerp/markers.yaml
+fixed:
+  battle 040 the-marne-1914: 5   # the five phase pages had no zones, and now show those of map-design.yaml
+  maps 030: 1   # kluck-wheels-inward: a note settled a disputed date (030.58)
+  maps 050: 1   # antwerp: a note settled a disputed date (050.47); the map auditor of 050 reworded my fix, which stands
+sent_back: {}
+plan_faults: []
+unresolved:
+  - "The strict build passes only with --no-store: the story's images are not uploaded. The images were judged from
+    the contact sheets and image.yaml, and not in place on the page."
+  - "liege: how long Liege delayed the German march."
+  - "mons: the German losses."
+  - "le-cateau: how many German divisions fought, and the losses."
+  - "kluck-wheels-inward: whether the first Germans crossed the Marne on 2 or 3 September 1914."
+  - "marne-into-the-gap: what powers Moltke gave Hentsch."
+  - "marne-the-turn: who decided the retreat of the German First Army."
+  - "what-the-marne-settled: the worth of the victory."
+  - "antwerp: the city signed on 9 October 1914, the military governor accepted on the 10th; the end is dated to both."
+  - "first-ypres-langemarck: how many of the young soldiers were volunteers or students, and whether they sang."
+  - "first-ypres-gheluvelt: whether the village itself was retaken."
+  - "first-champagne and second-champagne: the French losses."
+  - "christmas-1914: how much football was played."
+  - "second-ypres-st-julien: whether Smith-Dorrien resigned or was ordered home."
+  - "second-ypres-the-ridges: the French losses."
+  - "artois-and-aubers: the German losses."
+notes:
+  - "All 48 texts, maps, captions and cards were read, and the statement of every claim. Sources were opened for a
+    sample of the quotes and figures, not for each one."
+  - "My edits woke the map auditors of 030 and 050 and the battle auditor of 040 before my round was written. The note
+    of chateau-thierry changed once more after the auditor of 030 had passed it."
+  - "After round 1 the check of audit-story is BLOCKED: it waits for the map auditor of 030, the editor and the reader to
+    read my changes."
+stale: []

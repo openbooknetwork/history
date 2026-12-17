@@ -1,0 +1,26 @@
+task: read-story
+round: 3
+fixed:   # round 1; rounds 2 and 3 fixed nothing
+  texts 040: 1   # what-the-marne-settled: a step back in time
+  texts 090: 1   # why-joffre-attacks-again: a missing link between August and 7 July
+sent_back:   # round 1, all three put right by round 2; rounds 2 and 3 sent nothing back
+  maps 050: 1    # antwerp: the title names the end
+  maps 060: 1    # flanders-dies-down: the title tells again what to-the-yser told
+  texts 050: 1   # to-the-yser: the last sentence tells the opening of the-yser
+plan_faults:
+  - "Section 070 goes back in time: the-trenches and first-champagne run to March 1915, then christmas-1914 opens on
+    25 December 1914. rules.md orders pages by their first day, so it stands."
+  - "The titles of antwerp and flanders-dies-down stand in the plan's pages.yaml too."
+unclear:
+  - "read_story.md sends a title to `texts` and says a title may be fixed as wording. A title lies in page.yaml, which
+    only the fingerprint of `maps` covers, and a changed title prints `fact`. So both titles went to `maps`."
+notes:
+  - "The images do not load in a static build served from this machine: their links point at the asset store. They were
+    read with their captions from the contact sheets of story.images.contact_sheet, and not in place on the page."
+  - "A strict build fails: 6 of 48 pages are over the budget of 250 KB. The three it names are Marne phase pages, at
+    315 KB each, with a chunk of 235 KB as the heaviest file. The build without --strict only warns."
+  - "Round 2 read antwerp, to-the-yser, the-yser, flanders-dies-down and the seven pages of the Marne, the battle in
+    full: no new fault."
+  - "Round 3 read the pages changed since round 2: kluck-wheels-inward, antwerp, the five phase pages of the Marne,
+    christmas-1914 and neuve-chapelle, with the eve of the Marne beside them. The new zones of the phase pages move
+    with the story and show nothing early: no new fault."

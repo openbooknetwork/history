@@ -1,0 +1,21 @@
+lnglat: [3.985, 50.467]
+name: "Battle of Mons"
+date: "23 August 1914"
+result: "The British hold for the day and withdraw; the Germans cross the canal"
+source: https://en.wikipedia.org/wiki/Battle_of_Mons
+default_language: en
+images: [mons-royal-fusiliers-1914]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Expeditionary Force"
+    color: britain
+    commanders: ["Sir John French", "Sir Horace Smith-Dorrien", "Sir Douglas Haig"]
+    strength: "Blondeau: 70,000; Gordon: some 80,000"
+    casualties: "Edmonds: just over 1,600"
+  - name: "Germany"
+    color: germany
+    commanders: ["Alexander von Kluck"]
+    strength: "Blondeau: 160,000"
+    casualties: "Blondeau: around 4,900 on 23 and 24 August"

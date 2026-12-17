@@ -1,0 +1,178 @@
+# The section's maps. The land the British hold is no zone: it is French and Belgian land (map-design.yaml, notes).
+neuve-chapelle:
+  bbox: [2.73, 50.555, 2.88, 50.62]
+  zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914, britain-1914, neutral-1914]
+  routes:
+    - id: garhwal-1915-neuve-chapelle
+      family: britain
+      stations: [the trench between Port Arthur and Pont Logy, Neuve Chapelle, the old trench east of the village]
+      passage: "Edmonds and Wynne, 1915 vol. I, ch. VI, The Indian Corps (claims 080.6, 080.8)"
+      basis: reconstruction
+      why: >-
+        The history gives the start, 600 yards between Port Arthur and Pont Logy, and the objective, the Smith-Dorrien
+        trench east of the village. The line between them is inferred, straight to the north-east and east. It stops
+        at the trench, well short of the Bois du Biez.
+    - id: iv-corps-1915-neuve-chapelle
+      family: britain
+      stations: [the trench between Pont Logy and the Moated Grange, the north end of Neuve Chapelle,
+        the old trench east of the village]
+      passage: "Edmonds and Wynne, 1915 vol. I, ch. VI, The IV. Corps (claims 080.6, 080.8)"
+      basis: reconstruction
+      why: >-
+        One line stands for the 25th and 23rd Brigades. Their start and their objective are given, and the way between
+        them is inferred.
+  markers:
+    neuve-chapelle-1915:
+      name: Neuve Chapelle
+      what: "The British take the village, morning of 10 March 1915"
+      basis: sourced
+    aubers-ridge:
+      name: Aubers Ridge
+      what: "The goal of the attack, never reached"
+      basis: reconstruction
+      why: "A ridge and no point: the icon stands on its crest at Aubers, 2 miles north-east of Neuve Chapelle."
+    bois-du-biez:
+      name: Bois du Biez
+      what: "The Germans dig in at its edge, 10 March 1915"
+      basis: sourced
+    port-arthur:
+      name: Port Arthur
+      what: "Germans opposite hold out, 10 March 1915"
+      basis: sourced
+    moated-grange:
+      name: the Moated Grange
+      what: "The north end of the gap, held by Germans, 10 March"
+      basis: sourced
+  unmarked:
+    Lille: "far outside the frame: German reserves pass through it by rail"
+    Ypres: "named only for the French corps that could not be relieved there"
+second-ypres:
+  # No routes: both sides already stand in their trenches on 22 April, and no claim gives a march to the field. The map
+  # stops before the gas: no arrow of the attack and no gap.
+  bbox: [2.82, 50.82, 3.04, 50.95]
+  zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914, britain-1914, neutral-1914]
+  markers:
+    ypres-1915:
+      name: Ypres
+      what: "The town behind the salient, in allied hands"
+      basis: sourced
+    langemarck-1915:
+      name: Langemark
+      what: "Held by the French 45th (Algerian) Division, April 1915"
+      basis: reconstruction
+      why: >-
+        Inferred from claims 080.18 and 080.29: the 45th stands next to the Canadians, and the village lies behind its
+        part of the front.
+    st-julien:
+      name: Sint-Juliaan
+      what: "Behind the Canadian front, 22 April 1915"
+      basis: sourced
+    gravenstafel:
+      name: Gravenstafel
+      what: "Behind the Canadian right, 22 April 1915"
+      basis: reconstruction
+      why: >-
+        The Canadians hold the line between the 28th Division and the French (claim 080.18), and Currie's 2nd Brigade
+        the right of it (080.21). The village lies behind that part.
+    poelcappelle-1915:
+      name: Poelkapelle
+      what: "East end of the gas front, ready on 11 April 1915"
+      basis: sourced
+    steenstraat:
+      name: Steenstrate
+      what: "West end of the gas front, ready on 11 April 1915"
+      basis: sourced
+  unmarked:
+    Pilckem Ridge: "the objective of the attack: the phase page of the gas shows it, and the page has seven icons"
+    Zillebeke: "named only for the first gas front, south-east of Ypres"
+second-artois:
+  bbox: [2.695, 50.345, 2.79, 50.41]
+  zones: [germany-ridges-1915, france-spring-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  routes:
+    - id: petain-1915-vimy
+      family: france
+      stations: [the French line between Carency and La Targette, the Arras–Souchez road,
+        the crest of Vimy Ridge between La Folie farm and Souchez]
+      passage: "Edmonds, 1915 vol. II, ch. II, Note I, The French Offensive of 9th May 1915 (claims 080.49, 080.50)"
+      basis: reconstruction
+      why: >-
+        The history names the width of the start, the road crossed and the stretch of the crest reached. One line
+        through the middle of each stands for the Moroccan and the 77th Divisions. The retreat from the crest the same
+        day is in the text and not drawn.
+  markers:
+    vimy-ridge:
+      name: Vimy Ridge
+      what: "The French reach the crest and lose it, 9 May 1915"
+      basis: reconstruction
+      why: "A ridge and no point: the icon stands on the crest between La Folie farm and Souchez, which was reached."
+      rank: 2
+    souchez:
+      name: Souchez
+      what: "Its ruins are still German in June 1915"
+      basis: sourced
+    notre-dame-de-lorette:
+      name: the Lorette spur
+      what: "In French hands by June 1915"
+      basis: sourced
+    carency:
+      name: Carency
+      what: "Taken house by house in the week after 9 May 1915"
+      basis: sourced
+    neuville-saint-vaast:
+      name: Neuville-Saint-Vaast
+      what: "In French hands after a month, 10 June 1915"
+      basis: sourced
+  unmarked:
+    Arras: "named only to place the front, which runs between Arras and Lens"
+    Lens: "named only to place the front"
+    Ablain-Saint-Nazaire: "one of the villages fought over, at the foot of the Lorette spur"
+    the Labyrinthe: "a German work south of Neuville-Saint-Vaast, whose marker stands for it"
+aubers-ridge-and-festubert:
+  bbox: [2.725, 50.518, 2.88, 50.628]
+  zones: [germany-ridges-1915, france-spring-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  routes:
+    - id: first-army-1915-rue-du-bois
+      family: britain
+      stations: [the Rue du Bois, the German front trench]
+      passage: "Edmonds, 1915 vol. II, ch. II, the I. Corps and the Indian Corps on 9 May (claims 080.57, 080.58)"
+      basis: reconstruction
+      why: >-
+        The history gives the road the attack starts from and that it fails before the German front. One short line
+        stands for the 1st and the Meerut Divisions, and it stops at the German trench.
+    - id: iv-corps-1915-fromelles
+      family: britain
+      stations: [the British line on the road from Sailly to Fromelles, the German front trench by Rouges Bancs]
+      passage: "Edmonds, 1915 vol. II, ch. II, the IV. Corps on 9 May (claims 080.57, 080.58, 080.75)"
+      basis: reconstruction
+      why: >-
+        The history has the 8th Division attack on both sides of the road to Fromelles, against Rouges Bancs, and lose
+        by night the bits of trench it entered. One line along the road stands for it and stops at the German front.
+    - id: first-army-1915-festubert
+      family: britain
+      stations: [the British line north of Festubert, the road called La Quinque Rue]
+      passage: "Edmonds, 1915 vol. II, ch. III, the 7th Division on 16 May (claims 080.62, 080.64, 080.77)"
+      basis: reconstruction
+      why: >-
+        The history gives the start north of Festubert and the goal, a road about 1,000 yards ahead, near which the
+        Germans made their new line. One line stands for the divisions that went forward from 15 to 25 May.
+  markers:
+    aubers-ridge-may-1915:
+      name: Aubers Ridge
+      what: "The British attack towards it fails, 9 May 1915"
+      basis: reconstruction
+      why: "A ridge and no point: the icon stands on its crest at Aubers, as on neuve-chapelle."
+    fromelles-1915:
+      name: Fromelles
+      what: "The northern attack goes towards it, 9 May 1915"
+      basis: sourced
+    neuve-chapelle-may-1915:
+      name: Neuve Chapelle
+      what: "British since March 1915; it lies between the two attacks of 9 May"
+      basis: sourced
+    festubert-1915:
+      name: Festubert
+      what: "The British attack by night, 15 May 1915"
+      basis: sourced
+  unmarked:
+    the Rue du Bois: "the start of the southern British attack; the battle's card stands by it"
+    Artois: "the region of the French attack, south of the frame; the page before shows it"

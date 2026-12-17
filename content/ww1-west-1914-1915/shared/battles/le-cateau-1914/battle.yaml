@@ -1,0 +1,21 @@
+# The card stands on the ridge west of the town, about Troisvilles, in the middle of the British line.
+lnglat: [3.47, 50.108]
+name: "Battle of Le Cateau"
+date: "26 August 1914"
+result: "The British break off in the afternoon and get away, hardly pursued"
+source: https://en.wikipedia.org/wiki/Battle_of_Le_Cateau
+images: [le-cateau-british-guns]
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+sides:
+  - name: Germany
+    color: germany
+    commanders: ["Alexander von Kluck"]
+    strength: "Edmonds: two infantry and three cavalry divisions brought against the British"
+  - name: Britain
+    color: britain
+    commanders: ["Sir Horace Smith-Dorrien"]
+    strength: "Edmonds: three divisions"
+    casualties: "Edmonds: 7,812 men and 38 guns. Sir John French: at least 14,000 men and about 80 guns"

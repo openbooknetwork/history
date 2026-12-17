@@ -1,0 +1,26 @@
+lnglat: [4.41, 51.22]
+name: "Siege of Antwerp"
+date: "28 September – 10 October 1914"
+result: "German victory; the Belgian field army escapes to the west"
+source: https://en.wikipedia.org/wiki/Siege_of_Antwerp_(1914)
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  belgium: { color: "#d4a017", color_dark: "#f2c94c" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+images: [antwerp-royal-naval-division]
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Hans von Beseler"]
+    strength: "Edmonds: about six divisions, with 160 heavy and 13 super-heavy guns"
+  - name: "Belgium"
+    color: belgium
+    commanders: ["King Albert I", "Victor Deguise"]
+    strength: "Belgian prime minister, 29 September: field army 65,000, garrison about 80,000"
+    casualties: "Simoens: about 33,000 interned in the Netherlands and some 20,000 taken prisoner; German General Staff: some 20,000 and about 5,000"
+  - name: "Britain"
+    color: britain
+    commanders: []
+    strength: "The Royal Marine Brigade (Edmonds: 2,085 men; the Belgian report: 2,200) and two naval brigades"
+    casualties: "Edmonds: 57 killed, 138 wounded, 1,479 interned and 936 taken prisoner"

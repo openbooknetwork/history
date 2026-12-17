@@ -1,0 +1,45 @@
+# Written by content/ww1-west-1914-1915/.plans/second-ypres-1915.mjs. Change it there and run it again.
+title: "Second Ypres: Frezenberg and Bellewaarde"
+date: "8 – 25 May 1915"
+when: 1915-05-08
+zones: [germany-ridges-1915, france-spring-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+routes: []
+sources:
+  - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I (1927)."
+  - "A. F. Duguid, Official History of the Canadian Forces in the Great War, vol. I (1938)."
+  - "Spencer Jones, Ypres, Battles of, 1914-1918-online (2015)."
+bbox: [2.825, 50.822, 3.015, 50.935]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.88473, 50.85818], [2.87065, 50.87653], [2.87153, 50.8856], [2.86873, 50.89207], [2.86276, 50.8961], [2.85523, 50.90027], [2.85128, 50.90484], [2.84715, 50.91754], [2.84255, 50.92129], [2.83877, 50.92576], [2.83727, 50.92923], [2.83237, 50.9357], [2.83087, 50.94007], [2.82681, 50.94598], [2.82759, 50.95]], width: 70, id: yser-canal, name: The canal from Ypres to the Yser}
+    - {path: [[2.90723, 50.91083], [2.90241, 50.91353], [2.89382, 50.91677], [2.88916, 50.91997], [2.88897, 50.92222], [2.88793, 50.92466], [2.88599, 50.9261], [2.88628, 50.92828], [2.88812, 50.92993]], width: 30, id: steenbeek, name: The Steenbeek}
+    - {path: [[2.92789, 50.89837], [2.92277, 50.90126], [2.9213, 50.9037], [2.91769, 50.90512], [2.91599, 50.9068], [2.91192, 50.90925], [2.90838, 50.91008]], width: 30, id: steenbeek, name: The Steenbeek}
+    - {path: [[2.97941, 50.91368], [2.97471, 50.91385], [2.97035, 50.91316], [2.96712, 50.91229], [2.9581, 50.90957], [2.95345, 50.90963], [2.94526, 50.90867]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[3.00252, 50.91921], [2.99555, 50.9181], [2.99087, 50.9167], [2.9848, 50.91407], [2.97953, 50.9137]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.9451, 50.9087], [2.93173, 50.90598]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.93159, 50.90588], [2.92714, 50.90518], [2.92451, 50.90426]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.92439, 50.9042], [2.92097, 50.90387]], width: 25, id: lekkerboterbeek, name: The Lekkerboterbeek}
+    - {path: [[2.95561, 50.87489], [2.94825, 50.87621], [2.9456, 50.87734], [2.94252, 50.87795], [2.93979, 50.88016], [2.93559, 50.88142], [2.93515, 50.88398], [2.93698, 50.88683], [2.93724, 50.88913], [2.93557, 50.89075], [2.93394, 50.89413], [2.92956, 50.89628], [2.92789, 50.89837]], width: 25, id: hanebeek, name: The Hanebeek}
+    - {path: [[2.9491, 50.85003], [2.94344, 50.84998], [2.93937, 50.84937], [2.93684, 50.8483], [2.93382, 50.84865], [2.9302, 50.84925], [2.92769, 50.8513], [2.9294, 50.8533], [2.92947, 50.85578], [2.92802, 50.85751], [2.92495, 50.85941], [2.9223, 50.86009], [2.91934, 50.86119], [2.91648, 50.86278], [2.91007, 50.86098], [2.90512, 50.86061], [2.88895, 50.86202], [2.88271, 50.86067]], width: 25, id: bellewaardebeek, name: The Bellewaardebeek}
+    - {area: [[2.90496, 50.83668], [2.91163, 50.83556], [2.91862, 50.83564], [2.91891, 50.83603], [2.91434, 50.83699], [2.90567, 50.8407], [2.90435, 50.83963], [2.90496, 50.83668]], id: zillebeke-lake, name: The lake of Zillebeke}
+  units:
+    - {side: germany, type: infantry, at: [2.9355, 50.8785], width: 1100, depth: 330, facing: 210, id: xxvi-reserve-corps, name: 'German XXVI Reserve Corps, at Mouse Trap Farm'}
+    - {side: germany, type: infantry, at: [2.9425, 50.859], width: 1500, depth: 330, facing: 250, id: xxvii-reserve-corps, name: 'German XXVII Reserve Corps, at Verlorenhoek and on Bellewaarde Ridge'}
+    - {side: germany, type: infantry, at: [2.964, 50.8422], width: 1200, depth: 330, facing: 262, id: xv-corps, name: 'German XV Corps, before Hooge'}
+    - {side: britain, type: infantry, at: [2.9035, 50.8756], width: 1200, depth: 330, facing: 21, id: 4th-division, name: 'British 4th Division, from Wieltje to Turco Farm'}
+    - {side: britain, type: infantry, at: [2.915, 50.8678], width: 700, depth: 330, facing: 52, id: 10th-brigade, name: 'British 10th Brigade under C. P. A. Hull, at Wieltje'}
+    - {side: britain, type: infantry, at: [2.928, 50.8622], width: 1100, depth: 330, facing: 72, id: 28th-division, name: 'British 28th Division, west of Verlorenhoek'}
+    - {side: britain, type: infantry, at: [2.935, 50.8515], width: 800, depth: 330, facing: 62, id: 80th-brigade, name: 'British 80th Brigade, with Princess Patricia’s Canadians, behind Bellewaarde Ridge'}
+    - {side: britain, type: cavalry, at: [2.939, 50.8415], width: 800, depth: 330, facing: 35, id: 1st-cavalry-division, name: 'British 1st Cavalry Division, on foot, south-west of Hooge'}
+    - {side: britain, type: infantry, at: [2.95, 50.8325], width: 1400, depth: 330, facing: 85, id: 27th-division, name: 'British 27th Division, by Sanctuary Wood, where it fights from 8 to 13 May'}
+  arrows:
+    - {side: britain, path: [[2.953, 50.8697], [2.944, 50.8687], [2.932, 50.8645]], width: 130, id: 28th-retreat, name: 'The 28th Division falls back from Frezenberg Ridge, 8 May', style: dashed}
+    - {side: britain, path: [[2.9185, 50.8812], [2.913, 50.8806], [2.9065, 50.8783]], width: 110, id: 4th-retreat, name: 'The 4th Division gives up the corner by Mouse Trap Farm, night after 24 May', style: dashed}
+    - {side: britain, path: [[2.895, 50.8628], [2.903, 50.8636], [2.9105, 50.8658]], width: 130, id: 10th-advance, name: 'The 10th Brigade goes forward by Wieltje, evening of 8 May'}
+    - {side: germany, path: [[2.9736, 50.8786], [2.9624, 50.8765], [2.9547, 50.8715]], width: 130, id: xxvii-attack, name: 'The XXVII Reserve Corps breaks the front at Frezenberg, 8 May'}
+    - {side: germany, path: [[2.952, 50.8865], [2.95, 50.881], [2.946, 50.8745]], width: 130, id: xxvi-attack, name: 'The XXVI Reserve Corps attacks between Frezenberg and Mouse Trap Farm, 8 May'}
+    - {side: germany, path: [[2.979, 50.8362], [2.968, 50.8362], [2.9555, 50.8355]], width: 130, id: xv-attack, name: 'The XV Corps attacks the 27th Division by the Menin Road, 8 May'}
+    - {side: germany, path: [[2.9625, 50.8402], [2.955, 50.84], [2.9475, 50.8402]], width: 130, id: xv-gas-attack, name: 'The XV Corps follows the gas at Hooge, 24 May'}
+    - {side: germany, path: [[2.9369, 50.89], [2.9316, 50.8853], [2.924, 50.8818]], width: 130, id: xxvi-farm, name: 'The XXVI Reserve Corps takes Mouse Trap Farm, 24 May'}
+markers: [second-ypres-the-ridges-ypres, second-ypres-the-ridges-frezenberg, second-ypres-the-ridges-bellewaarde, second-ypres-the-ridges-mouse-trap-farm, second-ypres-the-ridges-plumer, second-ypres-the-ridges-albrecht]

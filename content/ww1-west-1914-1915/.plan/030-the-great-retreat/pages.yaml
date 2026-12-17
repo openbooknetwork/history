@@ -1,0 +1,65 @@
+- id: the-retreat-from-mons
+  title: "The Retreat from Mons"
+  date: "24 – 25 August 1914"
+  when: 1914-08-24
+  tells: >-
+    The BEF and the French Fifth Army march south on foot. The BEF fights rearguard actions at Élouges on the
+    24th and Landrecies on the 25th, while Joffre gives up his plan of attack and orders a new army, the Sixth,
+    to gather on his left.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.61", "030.74"]
+  markers: [elouges, bavay, landrecies, amiens]
+  battles: []
+- id: behind-the-german-right
+  title: "Behind the German Right"
+  date: "24 – 26 August 1914"
+  when: 1914-08-24
+  tells: >-
+    The German right leaves men behind as it marches: corps to besiege Maubeuge, which holds out until
+    7 September, and corps to watch Antwerp, whose army makes a sortie on 25 and 26 August. On the evening of
+    the 25th German troops begin to sack Leuven (then Louvain), and they burn its university library. Two corps are
+    ordered to the East on the 26th.
+  rests_on: ["030.11", "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19", "030.20", "030.21", "030.23", "030.24", "030.62", "030.73", "030.75", "030.76", "030.77"]
+  markers: [maubeuge-forts, antwerp-watched, mechelen, louvain-library]
+  battles: [{ id: maubeuge-1914, phases: false }]
+- id: le-cateau
+  title: "Le Cateau"
+  date: "26 – 27 August 1914"
+  when: 1914-08-26
+  tells: >-
+    Smith-Dorrien's II Corps turns and fights Kluck's First Army at Le Cateau, then gets away south; French and
+    Smith-Dorrien later argue over the stand. On the 27th the Munsters are cut off at Étreux, covering I Corps.
+  rests_on: ["030.10", "030.25", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37", "030.38"]
+  markers: [le-cateau, etreux, cambrai]
+  battles: [{ id: le-cateau-1914, phases: false }]
+- id: guise
+  title: "Guise"
+  date: "29 – 30 August 1914"
+  when: 1914-08-29
+  tells: >-
+    Lanrezac's French Fifth Army turns and strikes at Bülow's Second Army around Guise and Saint-Quentin, checks
+    it for a day, and then goes on south towards the Marne.
+  rests_on: ["030.39", "030.40", "030.41", "030.42", "030.43", "030.44", "030.45", "030.46", "030.47", "030.60", "030.61"]
+  markers: [guise, st-quentin, laon, la-fere]
+  battles: [{ id: guise-1914, phases: false }]
+- id: kluck-wheels-inward
+  title: "Kluck Turns East of Paris"
+  date: "31 August – 3 September 1914"
+  when: 1914-08-31
+  tells: >-
+    The German First Army, far beyond its railways, turns south-east to follow the French and passes east of
+    Paris instead of around it. The BEF's cavalry fights at Néry on 1 September, and Kluck's army crosses the
+    Marne by the 3rd, its first troops on the evening of the 2nd by his own account.
+  rests_on: ["030.48", "030.49", "030.50", "030.51", "030.52", "030.54", "030.55", "030.56", "030.57", "030.58", "030.59", "030.60", "030.61"]
+  markers: [compiegne, nery, crepy-en-valois, senlis, chateau-thierry, paris-passed]
+  battles: []
+- id: paris-prepares
+  title: "Paris Prepares"
+  date: "2 – 4 September 1914"
+  when: 1914-09-02
+  tells: >-
+    The government leaves Paris for Bordeaux on 2 September, and Gallieni holds the city with Maunoury's Sixth
+    Army. Joffre replaces Lanrezac with Franchet d'Espèrey on the 3rd, and on the 4th orders the attack for the
+    6th.
+  rests_on: ["030.2", "030.50", "030.63", "030.64", "030.65", "030.66", "030.67", "030.68", "030.69", "030.70", "030.71", "030.72"]
+  markers: [paris, bordeaux, chantilly, sezanne]
+  battles: []

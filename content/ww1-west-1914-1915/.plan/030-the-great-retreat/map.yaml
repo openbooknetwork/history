@@ -1,0 +1,226 @@
+the-retreat-from-mons:
+  bbox: [2.1, 49.75, 4.7, 50.6]
+  zones: [germany-retreat-1914, france-retreat-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: bef-i-corps-1914-landrecies
+      family: britain
+      stations: [Feignies, La Longueville, Pont-sur-Sambre, Landrecies]
+      passage: "Edmonds, Military Operations 1914, vol. 1, ch. V: the orders for 25 August and the march of the 2nd Division"
+      basis: reconstruction
+      why: "Edmonds gives two columns east of the Forest of Mormal. One line stands for both: it follows the 2nd Division, over the Sambre at Pont-sur-Sambre and by Noyelles and Maroilles to Landrecies. The start at Feignies is the 1st Division's place on the night of the 24th, at the end of ch. IV."
+    - id: bef-ii-corps-1914-le-cateau
+      family: britain
+      stations: [Élouges, Saint-Waast, Bavay, Montay, Le Cateau]
+      passage: "Edmonds, Military Operations 1914, vol. 1, ch. IV, the flank guard of 24 August, and ch. V, the orders for 25 August"
+      basis: reconstruction
+      why: "Edmonds has the flank guard reach Saint-Waast and gives II Corps three roads west of the forest, the Roman road from Bavay to Montay as its eastern bound. One line on the Roman road stands for the three."
+    - id: french-fifth-army-1914-retreat
+      family: france
+      stations: [Charleroi, Beaumont, Avesnes]
+      passage: "Perris, The Battle of the Marne, ch. I; Edmonds, Military Operations 1914, vol. 1, ch. III, the order of the night of 23 August"
+      basis: reconstruction
+      why: "Perris has the army driven over the frontier from Avesnes to Rocroi on the 25th. The line is drawn at the western end of that front, by Beaumont: Edmonds has the army ordered back, in the night of the 23rd, south of the line Givet, Philippeville, Beaumont, Maubeuge, with its left about Solre-le-Château."
+    - id: german-first-army-1914-solesmes
+      family: germany
+      stations: [Élouges, Wargnies-le-Grand, Solesmes]
+      passage: "Edmonds, Military Operations 1914, vol. 1, ch. IV, notes on the German movements, and ch. VI, note I; Kluck, The March on Paris, ch. II"
+      basis: reconstruction
+      why: "The IV Corps fought at Élouges, was ordered on Wargnies-le-Grand on the 24th and was in Solesmes on the evening of the 25th. The way between the three is inferred."
+  markers:
+    elouges: { name: Élouges, what: "a small British flank guard holds off a German corps, 24 August; about 50.40 N 3.75 E", basis: sourced }
+    bavay: { name: Bavay, what: "the British line on the night of 24 August; about 50.30 N 3.79 E", basis: sourced }
+    landrecies: { name: Landrecies, what: "the Guards hold off a German attack just outside the town, night of 25 August; about 50.13 N 3.69 E", basis: sourced }
+    amiens: { name: Amiens, what: "Joffre's new Sixth Army is to gather near here; about 49.89 N 2.30 E", basis: sourced }
+  unmarked:
+    Mons: "the battle of the page before; the text only says where the retreat starts"
+    Le Cateau: "the goal of the march, marked on its own battle's page"
+    Maubeuge: "marked on the next page"
+    the Forest of Mormal: "a wood between Bavay and Landrecies, and the two British routes pass on its two sides"
+    Laon: "a name in Joffre's plan, marked on the page of Guise"
+    La Fère: "a name in Joffre's plan, marked on the page of Guise"
+    Saint-Quentin: "a name in Joffre's plan, marked on the page of Guise"
+
+behind-the-german-right:
+  bbox: [3.5, 50.1, 5.2, 51.35]
+  zones: [germany-retreat-1914, france-retreat-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: belgian-sortie-1914-centre
+      family: belgium
+      stations: [Antwerp, Mechelen, Hofstade]
+      passage: "Belgian Army, The War of 1914: Military Operations of Belgium, the sortie of 25 and 26 August"
+      basis: reconstruction
+      why: "The report has the 6th Division start from the camp of Antwerp and take Hofstade. The road by Mechelen is from the article on the siege of Antwerp, which has the divisions advance south from the town."
+    - id: belgian-sortie-1914-right
+      family: belgium
+      stations: [Mechelen, Zemst, Weerde, Eppegem]
+      passage: "Belgian Army, The War of 1914: Military Operations of Belgium, the sortie of 25 and 26 August"
+      basis: reconstruction
+      why: "The report gives the three villages the 1st and 5th Divisions took, between the Willebroek canal and the Senne. One line through them stands for the two divisions. The start at Mechelen is from the article on the siege of Antwerp."
+    - id: german-siege-corps-1914-maubeuge
+      family: germany
+      stations: [Namur, Givry, Maubeuge]
+      passage: "Edmonds, Military Operations 1914, vol. 1, ch. X, notes on the German movements; Wikipedia, Siege of Maubeuge, German preparations"
+      basis: reconstruction
+      why: "Edmonds has the 13th Reserve Division on the march from Namur, and the heavy guns came from Namur to the ground between Givry and Solre. No source gives the road between."
+  markers:
+    maubeuge-forts: { name: Maubeuge, what: "a ring of forts and works round the town, besieged; about 50.28 N 3.97 E", basis: sourced, rank: 0 }
+    antwerp-watched: { name: Antwerp, what: "two German corps watch the Belgian army here; about 51.22 N 4.40 E", basis: sourced }
+    mechelen: { name: Mechelen, what: "the Belgian sortie goes south past here, 25 August; about 51.03 N 4.48 E", basis: sourced }
+    louvain-library: { name: Leuven, what: "the sack begins on 25 August, and the library burns; about 50.88 N 4.70 E", basis: reconstruction, why: "The claims name the library and no street. The marker stands on the old town." }
+  unmarked:
+    Namur: "the siege corps comes from there, and its fall is told in the section before"
+    Mons: "a battle already over, named as the reason the sortie ends"
+    the Sambre: "a river named as the place of a battle already over, and in the siege of Maubeuge"
+    Hofstade: "a village a few kilometres south of Mechelen, at the head of the route"
+    Elewijt: "a village beside Hofstade; a marker would stand on Mechelen's"
+
+le-cateau:
+  bbox: [2.95, 49.75, 3.95, 50.4]
+  zones: [germany-le-cateau-1914, france-le-cateau-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-iv-corps-1914-le-cateau
+      family: germany
+      stations: [Solesmes, Le Cateau]
+      passage: "Kluck, The March on Paris, ch. II, the order of 25 August and the account of the 26th"
+      basis: reconstruction
+      why: "Kluck gives the IV Corps the road from Valenciennes by Solesmes to Le Cateau, and has it engage between Caudry, Troisvilles and Reumont. The road stands for a wider advance."
+    - id: german-ii-corps-1914-cambrai
+      family: germany
+      stations: [Denain, Cambrai]
+      passage: "Edmonds, Military Operations 1914, vol. 1, ch. IX, note II, d'Amade's force on the British left"
+      basis: reconstruction
+      why: "Edmonds has the corps swing west through Denain on the 25th and fight at Cambrai on the 26th. The road between is inferred."
+    - id: bef-i-corps-1914-etreux
+      family: britain
+      stations: [Landrecies, Étreux, Guise]
+      passage: "Perris, The Battle of the Marne, ch. I; Edmonds, Military Operations 1914, vol. 1, ch. X"
+      basis: reconstruction
+      why: "Perris has the corps go on from Landrecies to Guise, and Edmonds has its rear guard cut off at Étreux on the 27th. The straight road between them is inferred."
+    - id: bef-ii-corps-1914-retreat
+      family: britain
+      stations: [Le Cateau, Bellicourt, Vermand, Ham]
+      passage: "Edmonds, Military Operations 1914, vol. 1, ch. IX and X, the retreat of II Corps after Le Cateau"
+      basis: reconstruction
+      why: "Edmonds gives the 3rd Division the road by Bellicourt and Vermand to Ham. It stands for the three divisions; the 4th went further west, and the start at Le Cateau is the line of battle."
+  markers:
+    le-cateau: { name: Le Cateau, what: "the British right stands here, 26 August; about 50.10 N 3.54 E", basis: sourced, rank: 0 }
+    etreux: { name: Étreux, what: "the Munsters are cut off, 27 August; about 50.00 N 3.66 E", basis: sourced }
+    cambrai: { name: Cambrai, what: "French troops hold a German corps, 26 August; about 50.18 N 3.24 E", basis: sourced }
+  unmarked:
+    Caudry: "a village inside the British line; the card stands beside it"
+    Inchy: "a village inside the British line; the card stands beside it"
+
+guise:
+  bbox: [2.95, 49.45, 4.15, 50.05]
+  zones: [germany-guise-1914, france-guise-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: french-fifth-army-1914-st-quentin
+      family: france
+      stations: [Origny-Sainte-Benoite, Saint-Quentin]
+      passage: "Whitton, Guise, Battle of, Encyclopædia Britannica, 1922: the attack of 29 August"
+      basis: reconstruction
+      why: "Whitton has the main body cross the Oise above and below Origny, and the head of the XVIII Corps come near Saint-Quentin. The line stops short of the town, which the French did not enter."
+    - id: french-fifth-army-1914-guise
+      family: france
+      stations: [Sains-Richaumont, Audigny, Guise]
+      passage: "Whitton, Guise, Battle of, Encyclopædia Britannica, 1922: the attack of five o'clock on 29 August"
+      basis: reconstruction
+      why: "Whitton has the I Corps come up from Sains and the army attack towards Guise on a front of 18 miles. One line stands for that front, and it ends at the Oise."
+    - id: french-fifth-army-1914-laon
+      family: france
+      stations: [Guise, Marle, Laon]
+      passage: "Whitton, Guise, Battle of, Encyclopædia Britannica, 1922: the orders of 30 August"
+      basis: reconstruction
+      why: "Whitton has the army go back to the high ground north of the Serre and stand round Laon by the 31st. Marle, its headquarters on the 28th, lies on the way."
+    - id: german-second-army-1914-guise
+      family: germany
+      stations: [Étreux, Guise, Audigny]
+      passage: "Whitton, Guise, Battle of, Encyclopædia Britannica, 1922; Edmonds, Military Operations 1914, vol. 1, ch. XI, note II"
+      basis: reconstruction
+      why: "Whitton puts the Second Army on a line through Étreux on the 27th, and the X and Guard Corps over the Oise at and east of Guise on the 28th and 29th. One line stands for the two corps."
+  markers:
+    guise: { name: Guise, what: "two German corps cross the Oise here, 28 and 29 August; about 49.90 N 3.63 E", basis: sourced }
+    st-quentin: { name: Saint-Quentin, what: "the first goal of the French attack, given up; about 49.85 N 3.29 E", basis: sourced }
+    laon: { name: Laon, what: "the Fifth Army falls back round the town by 31 August; about 49.56 N 3.62 E", basis: sourced }
+    la-fere: { name: La Fère, what: "an old fortress the French leave empty; about 49.66 N 3.37 E", basis: sourced }
+  unmarked:
+    the Oise: "the river the battle is fought on both sides of; the base map draws it"
+
+kluck-wheels-inward:
+  bbox: [2.15, 48.8, 3.8, 50.0]
+  zones: [germany-paris-1914, france-paris-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: kluck-left-1914-marne
+      family: germany
+      stations: [Péronne, Roye, Noyon, Attichy, Villers-Cotterêts, Château-Thierry]
+      passage: "Kluck, The March on Paris, ch. III, the orders of 30 August to 3 September"
+      basis: reconstruction
+      why: "Kluck gives the III Corps the road by Roye and Noyon, the Aisne at Attichy on the 31st and Villers-Cotterêts on 1 September, and the IX Corps the Marne at Château-Thierry. The two corps of the left share one line. The start at Péronne stands for the passage of the Somme: the order of 27 August has the III Corps cross just south of it, at Brie and Saint-Christ (ch. II)."
+    - id: kluck-centre-1914-crepy
+      family: germany
+      stations: [Roye-sur-Matz, Compiègne, Gilocourt, Crépy-en-Valois]
+      passage: "Kluck, The March on Paris, ch. III, the orders for 30 August and 1 September"
+      basis: sourced
+    - id: kluck-right-1914-senlis
+      family: germany
+      stations: [Villers-Bretonneux, Tricot, Verberie, Senlis]
+      passage: "Kluck, The March on Paris, ch. III, the II Corps from 30 August to 2 September"
+      basis: sourced
+    - id: bef-1914-to-the-marne
+      family: britain
+      stations: [Compiègne, Crépy-en-Valois, Meaux]
+      passage: "Perris, The Battle of the Marne, ch. IV, part II; Edmonds, Military Operations 1914, vol. 1, ch. XIII, the army on the night of 2 September; Kluck, The March on Paris, ch. III, 1 September"
+      basis: reconstruction
+      why: "Kluck has the British retire from about Compiègne and Noyon towards Crépy-en-Valois. Perris has the BEF pass Senlis, Crépy-en-Valois and Villers-Cotterêts and cross the Marne at and near Meaux. One line in the middle stands for the whole front."
+    - id: french-fifth-army-1914-marne
+      family: france
+      stations: [Laon, Fismes, Dormans]
+      passage: "Kluck, The March on Paris, ch. III, the air reports of 2 September"
+      basis: reconstruction
+      why: "Kluck's airmen saw the French retreat from Braine and Fismes on Château-Thierry and Dormans. The start round Laon is Whitton's, and the way from Laon to Fismes is inferred."
+  markers:
+    compiegne: { name: Compiègne, what: "Kluck's army turns in over the Oise, from 31 August; about 49.42 N 2.83 E", basis: sourced }
+    nery: { name: Néry, what: "British cavalry surprised at dawn, 1 September; about 49.28 N 2.78 E", basis: sourced }
+    crepy-en-valois: { name: Crépy-en-Valois, what: "a British rear guard fights here, 1 September; about 49.24 N 2.89 E", basis: sourced }
+    senlis: { name: Senlis, what: "the Germans burn and kill in the town, 2 September; about 49.21 N 2.59 E", basis: sourced }
+    chateau-thierry: { name: Château-Thierry, what: "Kluck's first troops over the Marne, 2 September; about 49.05 N 3.40 E", basis: sourced }
+    paris-passed: { name: Paris, what: "Kluck's army passes it on the east; about 48.86 N 2.35 E", basis: sourced }
+  unmarked:
+    Amiens: "the Germans pass through it before the page's first day; it is marked on the first page of the section"
+    Villers-Cotterêts: "a station of the German route; its fight was one of three rear-guard actions of the day"
+    La Fère: "marked on the page of Guise; the text only says it was found empty"
+    Laon: "marked on the page of Guise; the text only says it was found empty"
+    the Seine: "the goal of an order that was given up"
+    the Marne: "the river the base map draws; Château-Thierry marks the crossing"
+    the Oise: "the river the base map draws; Compiègne marks the crossing"
+    Noyon: "a station of the German route"
+
+paris-prepares:
+  bbox: [-1.2, 44.6, 4.3, 49.6]
+  zones: [germany-paris-1914, france-paris-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: french-government-1914-bordeaux
+      family: france
+      stations: [Paris, Bordeaux]
+      passage: "Perris, The Battle of the Marne, ch. IV, part I"
+      basis: reconstruction
+      why: "Perris gives the start and the end and the night of 2 September. No source gives the way, so the line is a plain one between the two cities."
+    - id: french-sixth-army-1914-paris
+      family: france
+      stations: [Clermont, Creil, Dammartin-en-Goële]
+      passage: "Perris, The Battle of the Marne, ch. IV, part II; Edmonds, Military Operations 1914, vol. 1, ch. XIII, the night of 2 September"
+      basis: reconstruction
+      why: "Perris has the last units leave Clermont on 2 September and the army rest from Dammartin to the Marne. Edmonds has it through Creil that night. The way between is inferred."
+    - id: german-first-army-1914-montmirail
+      family: germany
+      stations: [Château-Thierry, Montmirail]
+      passage: "Kluck, The March on Paris, ch. III, the order of 3 September and the line of the 4th"
+      basis: sourced
+  markers:
+    paris: { name: Paris, what: "Gallieni is to defend the city to the end; about 48.86 N 2.35 E", basis: sourced, rank: 1 }
+    bordeaux: { name: Bordeaux, what: "the government moves here from Paris, 2 September; about 44.84 N 0.58 W", basis: sourced }
+    chantilly: { name: Chantilly, what: "German detachments arrive, 3 September; about 49.19 N 2.47 E", basis: sourced }
+    sezanne: { name: Sézanne, what: "the Fifth Army is to attack north from here on the 6th; about 48.72 N 3.72 E", basis: sourced }
+  unmarked:
+    Courtacon: "the other end of the Fifth Army's front; Sézanne marks it"
+    the Marne: "the river the base map draws"

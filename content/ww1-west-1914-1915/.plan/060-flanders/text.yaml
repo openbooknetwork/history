@@ -1,0 +1,150 @@
+section:
+  years: "16 October – 22 November 1914"
+  opens: >-
+    The race to the north has reached the sea. Antwerp has fallen, the Belgian army stands behind the Yser from
+    Nieuwpoort to Diksmuide, and the British 7th Division is at Ypres. The reader knows the armies, Falkenhayn as head of
+    the German armies since 14 September, the BEF's move from the Aisne to Flanders, and Beseler, who took Antwerp. The
+    Germans hold Ostend, Bruges, Ghent and Lille.
+  introduces:
+    - Pierre Ronarc'h and the French marines, Paul Grossetti, Horace Hood
+    - the Yser sluices, Tervate, Ramskapelle, the railway bank from Nieuwpoort to Diksmuide
+    - the new German reserve corps, Victor d'Urbal, the Menin Road, the ridge round Ypres
+    - the Indian troops of the British army in France
+    - "on the phase pages: Langemark, Max von Fabeck, Geluveld, FitzClarence, Lomax, Mesen, Wijtschate, Alexander von Linsingen, Karl von Plettenberg, Winckler, Nonne Bosschen"
+    - the Ypres salient, Broodseinde
+  hands_on: >-
+    The Belgians hold the corner of Belgium behind the flooded Yser plain. The French hold the salient round Ypres, and the
+    British one line from Givenchy to opposite Wijtschate. Diksmuide, Mesen and Wijtschate are German. No open flank is
+    left, and both sides dig in. The next section opens with the whole line, from the sea to Switzerland, and leaves this
+    one to say only that the last gap in Flanders is closed. What the armies do against an unbroken line is unsettled.
+  left_out:
+    - { event: "The fighting of the three phases of First Ypres, claims 060.45 to 060.85", why: "It is told on the three phase pages, which battles/first-ypres-1914.yaml plans. Only the loss of Mesen and Wijtschate (060.74, 060.75) is named again, as the state of the line in November." }
+    - { event: "The Allied line of about 18 October, corps by corps (060.38)", why: "Wikipedia alone gives it whole. The pages tell the line from the Belgian report and Edmonds, as far as these give it." }
+    - { event: "The French losses of 50,000 to 85,000 (060.99)", why: "Only Wikipedia gives Beckett's range, and rules.md drops a claim with no strong source. The page gives Jones's figure for all the Allies together." }
+pages:
+  the-yser:
+    account: >-
+      The Belgian army, tired after Antwerp, makes its stand on the last river of its country: about 82,000 men, with King
+      Albert at their head. Its front runs 22 miles from the sea to Boezinge, and about 6,500 French marines under
+      Ronarc'h hold Diksmuide with Belgian troops. The German Fourth Army of Duke Albrecht comes down the coast to cross
+      the river and reach Dunkirk and Calais. First contact is on 16 October. On the 18th Beseler's III Reserve Corps
+      attacks the outposts east of the river, and Schore and Keiem fall; British and French ships under Hood shell the
+      Germans on the coast. In the night of 21 to 22 October German infantry crosses at Tervate, where the river bends.
+      The French 42nd Division comes to help, and at Diksmuide the attacks are thrown back, fifteen in one night. The
+      Belgians still lose ground in the centre, and on the 26th they are back on the railway from Nieuwpoort to
+      Diksmuide, a bank three to six feet above the plain. The staff has planned a flood the day before. The sluices at
+      Nieuwpoort, made to keep the sea out, are opened to it at high tide, and from the 28th the water rises between the
+      river and the bank. On 30 October the Germans still cross the bank and take Ramskapelle. Belgian and French troops
+      take it back, and that night the Germans, with the water rising round them, begin to go back over the Yser; one
+      corps near Diksmuide stays across until 2 November. The flood saves the Belgian line, and it also covers the
+      Germans, who send the divisions from the Yser south to Ypres. Belgian losses close the battle. Diksmuide falls on
+      10 November and the line of the river holds; that day is told on flanders-dies-down, so this page at most looks
+      ahead to it in a clause. The map shows the line as the battle begins, with the outposts still Belgian, so the text
+      says that the Germans cross and go back. The two German routes are reconstructions: their stations are sourced and
+      the lines between them are not. The flooded land is no zone.
+    files:
+      - { file: .references/archive.org-download-warof1914militar01belg-warof1914militar01belg-djvu.txt.txt, read: "Battle of the Yser, pp. 72-86 (file lines 2425-2920); the 82,000 men, file line 2303" }
+      - { file: .references/archive.org-download-3edmilitaryopera02edmouoft-3edmilitaryopera02edmouoft-djvu.txt.txt, read: "18th October, The Battle of the Yser, pp. 117-118 (file lines 9075-9145); 27 and 28 October, the sluices (17322-17345); 30 October (19870-19910); the marines' strength (5358)" }
+      - { file: .references/archive.org-download-ypres1914officia00schwuoft-ypres1914officia00schwuoft-djvu.txt.txt, read: "The Advance of the Fourth Army, pp. 21-23 (file lines 1436-1560); The Operations of the Fourth Army, pp. 27-30 and 49-53 (1690-1800, 2560-2720)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-warfare-1914-1918-belgium.txt, read: "A Disastrous Start in 1914" }
+    passages:
+      - "Belgian Army, The War of 1914, pp. 72-86"
+      - "Edmonds, Military Operations 1914, vol. II, pp. 117-118, and the accounts of 28 and 30 October"
+      - "Schwink, Ypres 1914, pp. 49-53"
+    disputes:
+      - { claim: "060.1", how: "The page keeps 16 to 31 October. The text has first contact on the 16th and the attack on the 18th, which every account bears, and one clause says that some histories carry the battle on to 10 November." }
+      - { claim: "060.14", how: "The text gives no day for the 42nd Division: it comes while the fight for the bend goes on." }
+      - { claim: "060.18", how: "The text says the sluices were opened at high tide in the last days of October and the water rose from the 28th. It does not give the nights from 26 to 30 October, which Wikipedia alone has and for which it cites Edmonds, who does not say it." }
+      - { claim: "060.19", how: "The staff plans it and Belgian engineers open the sluices. The text names no one man as its author." }
+      - { claim: "060.24", how: "About 14,000 killed and wounded by the army's own report. Sheldon's 20,000 rests on Wikipedia alone and is not told." }
+    sources:
+      - "Belgian Army, The War of 1914: Military Operations of Belgium, 1915"
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. II, 1925"
+      - "O. Schwink, Ypres 1914: An Official Account Published by Order of the German General Staff, tr. 1919"
+      - "T. Simoens, \"Warfare 1914-1918 (Belgium)\", 1914-1918-online"
+      - "E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, 1919"
+      - "Wikipedia, \"Battle of the Yser\""
+    images:
+      - { name: yser-flooded-plain, shows: "the flooded land between the Yser and the railway, at Ramskapelle or near it, in 1914 or the first years of the war" }
+      - { name: yser-nieuwpoort-sluices, shows: "the locks and sluices at Nieuwpoort about the time of the war", "on": marker nieuwpoort-sluices }
+      - { name: yser-diksmuide-ruins, shows: "Diksmuide in ruins, 1914 or soon after", "on": marker diksmuide-bridgehead }
+      - { name: yser-king-albert, shows: "King Albert I of the Belgians in uniform, in the war", "on": card yser-1914 }
+      - { name: yser-marine-fusiliers, shows: "French marines (fusiliers marins) on the Yser front, 1914 or 1915", "on": card yser-1914 }
+  first-ypres:
+    account: >-
+      While the Belgians fight for the Yser, the armies meet again further south, round Ypres. Both sides come to
+      Ypres to attack. Foch, whom Joffre has sent to direct the French in the north, plans an advance to the east.
+      Falkenhayn wants to break through to Dunkirk and Calais and decide the war in the west in 1914. He has four new
+      reserve corps for it, which go into Duke Albrecht's Fourth Army between Diksmuide and Geluveld; Crown Prince
+      Rupprecht's Sixth Army stands to the south. Against them come the BEF of Sir John French, with Haig's I Corps
+      reaching Ypres on 20 October, the French under d'Urbal and, on the left, the Belgians: three nations and no common
+      commander. Foch can only propose, and his proposals are mostly followed. Ypres lies in a shallow bowl, and the low
+      ridge round it is the rim. The numbers are against the Allies: on 21 October about seven British divisions and five
+      of Allied cavalry hold some 35 miles against eleven German divisions, eight of them fresh. South of Ypres the same
+      fight is already on. The British II Corps before La Bassée and the III Corps at Armentières hold against the Sixth
+      Army through the second half of October; the II Corps loses nearly 14,000 men, and Indian troops take over from it
+      at the end of the month. What hangs on the battle: had the Allies given way as in August, Edmonds writes, the
+      Germans would have reached Dunkirk and Calais. The page stops there, as the new corps come on towards Langemark:
+      the fighting round Ypres, its result and its losses are the phase pages' and flanders-dies-down's. The map shows the
+      line of 18 to 19 October, the approach of two of the new corps and Haig's road to Ypres. East of Ypres both sides
+      were still moving, so the edge of the zone there is a reconstruction.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera02edmouoft-3edmilitaryopera02edmouoft-djvu.txt.txt, read: "ch. V, The Plans of the Belligerents and The Country round Ypres, pp. 125-131 (file lines 9749-10120); I. Corps: Arrival at Ypres, p. 146 (10922-10957); the forces on 21 October (12268-12290); the II Corps at La Bassée, its losses and relief (15490-15510, 17390-17480)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-ypres-battles-of.txt, read: "The First Battle of Ypres 1914" }
+      - { file: .references/archive.org-download-ypres1914officia00schwuoft-ypres1914officia00schwuoft-djvu.txt.txt, read: "The Advance of the Fourth Army, pp. 19-25 (file lines 1358-1625)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-foch-ferdinand.txt, read: "First World War Career, on Flanders" }
+    passages:
+      - "Edmonds, Military Operations 1914, vol. II, pp. 125-131 and 146"
+      - "Schwink, Ypres 1914, pp. 19-25"
+    disputes:
+      - { claim: "060.28", how: "The page keeps the British dates, 19 October to 22 November. The text gives no other end here: flanders-dies-down says that the French and the Germans end the battle on other days." }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. II, 1925"
+      - "S. Jones, \"Ypres, Battles of\", 1914-1918-online"
+      - "O. Schwink, Ypres 1914: An Official Account Published by Order of the German General Staff, tr. 1919"
+      - "E. Greenhalgh, \"Foch, Ferdinand\", 1914-1918-online"
+      - "H. Afflerbach, \"Falkenhayn, Erich von\", 1914-1918-online"
+      - "C. Markovits, \"Indian Expeditionary Force\", 1914-1918-online"
+    images:
+      - { name: ypres-cloth-hall-1914, shows: "the Cloth Hall or the main square of Ypres in 1914 or before, still whole", "on": marker ypres-1914 }
+      - { name: first-ypres-foch-portrait, shows: "Ferdinand Foch in uniform, in the first years of the war" }
+      - { name: first-ypres-indian-troops, shows: "Indian soldiers of the British army in France or Flanders, autumn 1914" }
+  flanders-dies-down:
+    account: >-
+      The attack of 11 November was the last great one, and the battle goes out slowly. Diksmuide had fallen on 10
+      November, and Mesen and Wijtschate in the first days of the month, and nowhere had the line broken. On the 12th the
+      Germans still drive the French back some 600 yards past the crossroads of Broodseinde. Then the weather takes over:
+      mud, hard frost on the 18th, snow on the 19th and 20th. On 17 November Duke Albrecht gives up the offensive, with
+      his troops worn out. From the 15th the French relieve Haig's corps, and by the 22nd the British hold one line of 21
+      miles from Givenchy on the La Bassée canal to opposite Wijtschate, the Belgians 15 miles in the north and the French
+      the rest, about 430, Ypres included. Ypres stays Allied, in a salient that sticks out into the German line. The
+      front now runs without a gap from the sea to Switzerland: there is no flank left to pass, and trench warfare begins.
+      Who won is told in two voices. Ypres and the ports were held, and Britain kept the battle as a victory; the German
+      account of 1917 called it a German one, and admitted that the break-through had failed. The cost: about 130,000
+      Germans and about 100,000 of the Allies, some 58,000 of them British, so that little is left of the regular army
+      that sailed in August. After the battle Falkenhayn sends about seven infantry divisions and one of cavalry to the
+      Russian front. The map changes from the last card's: the Germans now hold Diksmuide, Mesen and Wijtschate, and the
+      Allies the salient. The few hundred yards lost at Broodseinde are too small to draw, and the zone's edge between the
+      places the sources name is a reconstruction.
+    files:
+      - { file: .references/archive.org-download-3edmilitaryopera02edmouoft-3edmilitaryopera02edmouoft-djvu.txt.txt, read: "ch. XVIII, the close of the battle: 12 November (file lines 29355-29380), the weather (29138-29160), the relief, the new line and the Retrospect, pp. 459-460 (29770-29845), the British and German losses, Notes, pp. 466-468 (30090-30160, 30610-30710)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-ypres-battles-of.txt, read: "The First Battle of Ypres 1914; the first lines of The Second Battle of Ypres 1915, on the salient" }
+      - { file: .references/archive.org-download-ypres1914officia00schwuoft-ypres1914officia00schwuoft-djvu.txt.txt, read: "The Last Phase, pp. 123-124 (file lines 5480-5520); Conclusion, pp. 126-128 (5600-5690); the fall of Diksmuide (4850-4870)" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "the end of the attack in Flanders and the divisions sent east (file lines 1550-1650)" }
+    passages:
+      - "Edmonds, Military Operations 1914, vol. II, pp. 452, 459-460 and 466-468"
+      - "Schwink, Ypres 1914, pp. 123-128"
+    disputes:
+      - { claim: "060.28", how: "One clause: the battle ends on 22 November for the British, on the 13th for the French and on the 30th for the Germans." }
+      - { claim: "060.94", how: "Both views stand side by side, the German one with its own admission that the break-through failed. The text takes neither side." }
+      - { claim: "060.96", how: "About 130,000 by Jones. The 80,000 of Strachan and Sheldon rests on Wikipedia alone and is not told. Edmonds's 134,000 covers a longer front and time, so no figures are added up." }
+      - { claim: "060.98", how: "About 58,000 by Edmonds, from 14 October to 30 November. Beckett's 55,000 is near enough to leave out." }
+    sources:
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. II, 1925"
+      - "S. Jones, \"Ypres, Battles of\", 1914-1918-online"
+      - "O. Schwink, Ypres 1914: An Official Account Published by Order of the German General Staff, tr. 1919"
+      - "E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, 1919"
+      - "Wikipedia, \"First Battle of Ypres\""
+    images:
+      - { name: ypres-winter-trench-1914, shows: "a trench or shelter near Ypres in November or December 1914, in mud or snow" }
+      - { name: ypres-cloth-hall-burning, shows: "the Cloth Hall of Ypres burning or in ruins, November 1914 or soon after", "on": marker ypres-salient }

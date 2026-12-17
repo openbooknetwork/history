@@ -1,0 +1,21 @@
+# The card stands on the besieged town.
+lnglat: [3.973, 50.278]
+name: "Siege of Maubeuge"
+date: "25 August – 7 September 1914"
+result: "German victory: the fortress gives up after two weeks"
+source: https://en.wikipedia.org/wiki/Siege_of_Maubeuge
+images: [maubeuge-casemate]
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: Germany
+    color: germany
+    commanders: ["Hans von Zwehl"]
+    strength: "Perris: about 60,000 men"
+  - name: France
+    color: france
+    commanders: ["Fournier"]
+    strength: "Lodier: about 49,000 men, services included"
+    casualties: "The German command: 40,000 taken prisoner"

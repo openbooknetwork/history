@@ -1,0 +1,367 @@
+the-aisne:
+  bbox: [3.0, 49.3, 4.0, 49.65]
+  zones: [germany-aisne-1914, france-aisne-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-vii-reserve-1914-aisne
+      family: germany
+      stations: [Maubeuge, Laon, Cerny-en-Laonnois]
+      passage: "Edmonds 1914, vol. I, ch. XIX, note 'The 13th September on the German Side', pp. 393-394"
+      basis: reconstruction
+      why: >-
+        Edmonds gives the march to the ground south of Laon and on to Braye and Cerny, and the corps came from the
+        siege of Maubeuge. The road between Maubeuge and Laon is inferred from the ends.
+    - id: french-sixth-1914-vic
+      family: france
+      stations: [Vic-sur-Aisne, Nouvron]
+      passage: "Edmonds 1914, vol. I, ch. XVIII, 'The French on the 12th September'; Kluck, ch. IV, 13 September"
+      basis: reconstruction
+      why: >-
+        Edmonds has the VII Corps cross at Vic. Kluck has the French attack his IV Reserve Corps, whose ground was
+        Nouvron. The line joins the two; it stops below the village, which the Germans held.
+    - id: british-i-corps-1914-aisne
+      family: britain
+      stations: [Bourg-et-Comin, Vendresse, Troyon]
+      passage: "Edmonds 1914, vol. I, ch. XIX, pp. 380-381, and ch. XX; French, 1914, ch. VII, 14 September"
+      basis: sourced
+    - id: french-cavalry-1914-sissonne
+      family: france
+      stations: [Pontavert, Amifontaine, Sissonne]
+      passage: "Edmonds 1914, vol. I, ch. XIX, 'The French on the 13th September', pp. 391-392"
+      basis: sourced
+  markers:
+    aisne:
+      name: Aisne
+      what: "The allies cross from 12 September 1914"
+      basis: sourced
+      why: The river. The icon stands on it west of Soissons, clear of Vailly and Bourg.
+    vailly:
+      name: Vailly
+      what: "The British II Corps crosses, 13 to 14 September 1914"
+      basis: sourced
+    bourg:
+      name: Bourg-et-Comin
+      what: "The British I Corps crosses, 13 September 1914"
+      basis: sourced
+    chemin-des-dames:
+      name: Chemin des Dames
+      what: "The Germans hold the ridge from 13 September 1914"
+      basis: sourced
+      why: >-
+        The road along the ridge. The icon stands on its western half, north of Vailly, since the battle card stands
+        on the ridge near Cerny.
+      rank: 1
+    craonne:
+      name: Craonne
+      what: "Lost and retaken; German from 17 September 1914"
+      basis: sourced
+  unmarked:
+    Soissons: "at the western end of the British front; another section marks the town and nothing turns on it here"
+    Venizel: "the first British crossing, named in one sentence; a few kilometres from other icons"
+    Missy-sur-Aisne: "a crossing named in passing"
+    Pontavert: "the start of a route"
+    Berry-au-Bac: "named in passing for the French Fifth Army's crossing"
+    Sissonne: "the end of a route; the ride changed nothing"
+    Vic-sur-Aisne: "the start of a route"
+    Troyon: "the end of the British route, and beside the battle card"
+    Maubeuge: "outside the frame; named for where the German reserve came from"
+    Luxembourg: "outside the frame; the German headquarters where Falkenhayn took over"
+round-the-flank-in-picardy:
+  bbox: [2.2, 49.45, 3.4, 50.25]
+  zones: [germany-picardy-1914, france-picardy-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-ix-reserve-1914-noyon
+      family: germany
+      stations: [Saint-Quentin, Noyon]
+      passage: "Falkenhayn, ch. I-II: the corps 'coming from Belgium ... marching upon Noyon from St. Quentin'"
+      basis: sourced
+    - id: french-sixth-1914-oise
+      family: france
+      stations: [Compiègne, Carlepont]
+      passage: "Edmonds 1914, vol. I, ch. XXII, pp. 456-457"
+      basis: reconstruction
+      why: >-
+        Edmonds has the two corps advance up both sides of the Oise and stop on a line through Carlepont. The start
+        at Compiègne is inferred from the river.
+    - id: french-second-1914-roye
+      family: france
+      stations: [Amiens, Roye]
+      passage: "Edmonds 1914, vol. I, ch. XXII, p. 457"
+      basis: reconstruction
+      why: >-
+        Edmonds gives the gathering about Amiens and the advance over the Avre against Lassigny, Roye and Chaulnes.
+        The road between is inferred from the ends.
+    - id: french-second-1914-peronne
+      family: france
+      stations: [Amiens, Péronne]
+      passage: "Edmonds 1914, vol. I, ch. XXII, p. 457: the left wing 'reached Peronne and formed a bridgehead'"
+      basis: reconstruction
+      why: The left wing of the same army. Edmonds gives the two ends and no road.
+    - id: german-xviii-1914-roye
+      family: germany
+      stations: [Reims, Ham, Roye]
+      passage: "Edmonds 1914, vol. I, ch. XXII, p. 457"
+      basis: sourced
+    - id: german-xxi-1914-chaulnes
+      family: germany
+      stations: [Cambrai, Chaulnes]
+      passage: "Edmonds 1914, vol. I, ch. XXII, p. 458"
+      basis: sourced
+    - id: german-ii-bavarian-1914-albert
+      family: germany
+      stations: [Valenciennes, Bapaume, Albert]
+      passage: "Edmonds 1914, vol. I, ch. XXII, pp. 458-459"
+      basis: reconstruction
+      why: >-
+        Edmonds gives the end of the railway at Valenciennes, the Bapaume district and the approach to Albert, with no
+        road. The line stops at Fricourt, east of Albert, where the French held.
+  markers:
+    noyon:
+      name: Noyon
+      what: "The first French try stops short of it, 18 September 1914"
+      basis: sourced
+    lassigny:
+      name: Lassigny
+      what: "The French Second Army digs in here, 26 September 1914"
+      basis: sourced
+    roye:
+      name: Roye
+      what: "A German corps strikes back, about 24 September 1914"
+      basis: sourced
+    chaulnes:
+      name: Chaulnes
+      what: "The German XXI Corps arrives, 24 September 1914"
+      basis: sourced
+    peronne:
+      name: Péronne
+      what: "The French reach it and are driven out, September 1914"
+      basis: sourced
+    albert:
+      name: Albert
+      what: "The Germans are stopped short of it, 28 September 1914"
+      basis: sourced
+    thiepval:
+      name: Thiepval
+      what: "The north end of the new line, 28 September 1914"
+      basis: sourced
+  unmarked:
+    Bapaume: "the Germans pass through it on their way to Albert, and the page has its seven icons"
+    Carlepont: "the end of a route, close to Noyon"
+    Amiens: "the start of the French routes and the German aim; another section marks the town"
+    Bray-sur-Somme: "one point of the line of 26 September, close to Albert"
+    Maricourt: "one point of the line of 28 September, close to Albert"
+    Fricourt: "one point of the line of 28 September, close to Albert"
+    Saint-Quentin: "named for the railway that fed the German wing, and the start of a route"
+antwerp:
+  bbox: [3.55, 50.92, 4.75, 51.35]
+  zones: [germany-picardy-1914, france-picardy-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-siege-1914-antwerp
+      family: germany
+      stations: [Mechelen, Sint-Katelijne-Waver, the Nete below Lier, Antwerp]
+      passage: "Edmonds 1914, vol. II, ch. I-II, 1 to 9 October; the Belgian report, VI"
+      basis: sourced
+    - id: belgian-army-1914-leaves-antwerp
+      family: belgium
+      stations: [Antwerp, Temse, Sint-Niklaas, Zelzate, Eeklo]
+      passage: "The Belgian report, VII: the bridges of Tamise, Hoboken and Burght; the king's nights at St Nicolas, Selzaete and Eecloo"
+      basis: reconstruction
+      why: >-
+        The report gives the bridges and the places where the king slept while he went with the army. The line takes
+        his stages as the army's road. Today's names: Temse (Tamise), Zelzate (Selzaete), Eeklo (Eecloo).
+    - id: german-scheldt-1914-lokeren
+      family: germany
+      stations: [Schoonaarde, Lokeren]
+      passage: "Edmonds 1914, vol. II, ch. II, 7 and 8 October, pp. 50-53"
+      basis: sourced
+  markers:
+    antwerp-city:
+      name: Antwerp
+      what: "Shelled from the night of 7 October 1914; it gives up"
+      basis: sourced
+    fort-sint-katelijne-waver:
+      name: Fort Sint-Katelijne-Waver
+      what: "Broken by 42-cm guns; its garrison leaves, 29 September"
+      basis: sourced
+      rank: 2
+    fort-walem:
+      name: Fort Walem
+      what: "Taken in the afternoon of 2 October 1914"
+      basis: sourced
+      rank: 1
+    lier:
+      name: Lier
+      what: "The Germans cross the Nete below it, 5 October 1914"
+      basis: sourced
+      rank: 1
+    schoonaarde:
+      name: Schoonaarde
+      what: "The Germans get over the Scheldt, 7 October 1914"
+      basis: sourced
+    ghent:
+      name: Ghent
+      what: "Allied troops cover the retreat, 9 to 10 October 1914"
+      basis: sourced
+  unmarked:
+    Nete: "the river below Lier; the marker of Lier tells the crossing, and an eighth icon would be too many"
+    Mechelen: "the start of the German route; another section marks the town"
+    Koningshooikt: "a fort of the same line, named in passing"
+    Dendermonde: "a crossing where the Germans failed, close to Schoonaarde"
+    Baasrode: "a crossing where the Germans failed, close to Schoonaarde"
+    Lokeren: "the end of a route"
+    Zeebrugge: "outside the frame; the British 7th Division landed there"
+    Bruges: "outside the frame; the next page marks it"
+    Melle: "beside Ghent, whose marker tells the action"
+    Kontich: "named for the signing of the surrender alone"
+    Dunkirk: >-
+      outside the frame. The British naval brigades came from it by train on a roundabout way that Edmonds does not
+      name, so they have no route.
+arras-and-the-move-north:
+  bbox: [1.7, 49.95, 3.2, 50.9]
+  zones: [germany-artois-1914, france-artois-1914, belgium-artois-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-i-bavarian-reserve-1914-lens
+      family: germany
+      stations: [Douai, Lens]
+      passage: "Edmonds 1914, vol. I, ch. XXII, p. 461, and vol. II, ch. I: the corps captured Lens on 5 October"
+      basis: reconstruction
+      why: >-
+        Edmonds has three corps come into action on the front from Arras to Douai, this one the furthest north, and
+        take Lens. The start at Douai is inferred from that front.
+    - id: german-iv-cavalry-1914-hazebrouck
+      family: germany
+      stations: [Lille, Ypres, Hazebrouck, Bailleul]
+      passage: "Edmonds 1914, vol. I, ch. XXII, pp. 462-463, and vol. II, ch. III, 'The Arrival of the B.E.F. in Flanders'"
+      basis: reconstruction
+      why: >-
+        Edmonds has the corps move north of Lille, through Ypres, meet troops near Hazebrouck and fall back on
+        Bailleul. The line passes north of Lille, which was French, and turns before Hazebrouck.
+    - id: british-ii-corps-1914-bethune
+      family: britain
+      stations: [Compiègne, Abbeville, Béthune]
+      passage: "Edmonds 1914, vol. I, ch. XXII, pp. 464-465; French, 1914, ch. IX, 8 to 11 October"
+      basis: reconstruction
+      why: >-
+        Both give the trains from Compiègne, the arrival at Abbeville and the advance on Béthune. Neither names the
+        railway, so the line between the stations is inferred.
+    - id: british-iii-corps-1914-hazebrouck
+      family: britain
+      stations: [Compiègne, Saint-Omer, Hazebrouck]
+      passage: "Edmonds 1914, vol. I, ch. XXII, p. 464; French, 1914, ch. IX, 11 October"
+      basis: reconstruction
+      why: The stations are given, and the railway between them is inferred.
+  markers:
+    arras:
+      name: Arras
+      what: "The French hold the city, 1 to 9 October 1914"
+      basis: sourced
+    lens:
+      name: Lens
+      what: "Taken by the Germans, 4 or 5 October 1914"
+      basis: sourced
+    lorette-spur:
+      name: Lorette Spur
+      what: "Bavarians hold its eastern part, early October 1914"
+      basis: sourced
+      rank: 1
+    lille:
+      name: Lille
+      what: "French Territorials still hold it, 11 October 1914"
+      basis: sourced
+    bethune:
+      name: Béthune
+      what: "The British II Corps arrives, 11 October 1914"
+      basis: sourced
+    abbeville:
+      name: Abbeville
+      what: "The British II Corps leaves its trains, 8 to 9 October"
+      basis: sourced
+    hazebrouck:
+      name: Hazebrouck
+      what: "German cavalry turns back short of it, 7 or 8 October"
+      basis: sourced
+  unmarked:
+    Vimy: "one point of the line of 6 October, close to Lens and Arras"
+    Souchez: "one point of the line of 6 October, beside the Lorette Spur"
+    Thiepval: "the south end of the line; the page on Picardy marks it"
+    Ypres: "the German cavalry rides through; the next page marks it"
+    Saint-Omer: "a station of a route"
+    Compiègne: "outside the frame; the start of the British trains"
+to-the-yser:
+  bbox: [2.45, 50.75, 3.85, 51.35]
+  zones: [germany-yser-1914, france-yser-1914, belgium-yser-1914, britain-1914, neutral-1914]
+  routes:
+    - id: belgian-army-1914-nieuwpoort
+      family: belgium
+      stations: [Eeklo, Bruges, Ostend, Nieuwpoort]
+      passage: "Edmonds 1914, vol. II, ch. II, 10 to 14 October, pp. 65-68; the Belgian report, VII, pp. 63-65"
+      basis: reconstruction
+      why: >-
+        Edmonds has three divisions round Ostend on the 10th and the army between Diksmuide, Nieuwpoort and Veurne
+        after it. The Belgian report gives the railway by Eeklo and Bruges. The coast road from Ostend is inferred.
+    - id: belgian-army-1914-diksmuide
+      family: belgium
+      stations: [Bruges, Torhout, Diksmuide]
+      passage: "Edmonds 1914, vol. II, ch. II, 10 October, p. 65; the Belgian report, VII: the railway Bruges-Thourout"
+      basis: reconstruction
+      why: Edmonds has two divisions at Torhout and Diksmuide. The road between the stations is inferred.
+    - id: british-7th-1914-ypres
+      family: britain
+      stations: [Ghent, Aalter, Tielt, Roeselare, Ypres]
+      passage: "Edmonds 1914, vol. II, ch. II, 'The Withdrawal to the Yser and to Ypres', pp. 66-67"
+      basis: sourced
+      why: "Today's names: Aalter (Aeltre), Tielt (Thielt)."
+    - id: french-marines-1914-diksmuide
+      family: france
+      stations: [Ghent, Diksmuide]
+      passage: "Edmonds 1914, vol. II, ch. II, pp. 66-67: the French Naval Brigade moved ahead 'to Dixmude'"
+      basis: reconstruction
+      why: >-
+        Edmonds gives the ends and has the brigade ahead of the 7th Division. The line follows that division's road to
+        Tielt and turns west for Diksmuide.
+    - id: german-iii-reserve-1914-ostend
+      family: germany
+      stations: [Ghent, Bruges, Ostend]
+      passage: "Edmonds 1914, vol. II, ch. II, p. 66; Schwink, Preliminary Remarks, 14 and 15 October"
+      basis: sourced
+    - id: german-fourth-1914-west
+      family: germany
+      stations: [Brussels, Deinze, Tielt]
+      passage: "Schwink, Preliminary Remarks, 13 to 17 October"
+      basis: reconstruction
+      why: >-
+        Schwink has the four new corps leave their trains west and south-west of Brussels, march to the line Eeklo to
+        Deinze, and reach Oostkamp and Tielt on the 17th. One line stands for the four corps, through the middle.
+  markers:
+    ostend:
+      name: Ostend
+      what: "Taken by the German III Reserve Corps, 15 October 1914"
+      basis: sourced
+    bruges:
+      name: Bruges
+      what: "On the German line of 14 October 1914"
+      basis: sourced
+    yser:
+      name: Yser
+      what: "The Belgian army stands behind it, 15 October 1914"
+      basis: sourced
+      why: The river. The icon stands on it halfway between Nieuwpoort and Diksmuide.
+    diksmuide:
+      name: Diksmuide
+      what: "French marines hold a bridgehead, October 1914"
+      basis: sourced
+    nieuwpoort:
+      name: Nieuwpoort
+      what: "The line reaches the sea, October 1914"
+      basis: sourced
+    ypres:
+      name: Ypres
+      what: "The British IV Corps arrives, 14 October 1914"
+      basis: sourced
+  unmarked:
+    Ghent: "left on 11 October, the start of three routes; the page on Antwerp marks it"
+    Torhout: "a station of a route"
+    Roeselare: "a station of a route"
+    Lille: "at the edge of the frame; its fall is one sentence, and the page before marks it"
+    La Bassée: "outside the frame; named as the south end of the line in Flanders"
+    Boezinge: "the south end of the Belgian line, close to Ypres"
+    Brussels: "outside the frame; where the new German army left its trains"

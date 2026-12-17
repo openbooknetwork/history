@@ -1,0 +1,25 @@
+lnglat: [2.885, 50.897]   # on Pilckem Ridge, the goal of the gas attack of 22 April
+name: "Second Battle of Ypres"
+date: "22 April – 25 May 1915"
+result: "The Germans push the line back nearer Ypres; the town stays in Allied hands"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Ypres
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Albrecht of Württemberg"]
+    strength: "Edmonds: 4 divisions in the gas attack of 22 April; the greater part of 3 corps on 8 May"
+    casualties: "German official history: 34,933; Jones: around 35,000"
+  - name: "Britain"
+    color: britain
+    commanders: ["Sir John French", "Sir Horace Smith-Dorrien", "Sir Herbert Plumer"]
+    strength: "Edmonds: 3 divisions in the line on 22 April, one of them Canadian"
+    casualties: "Edmonds: about 59,000, with Canadians and Indians, 22 April to 31 May"
+  - name: "France"
+    color: france
+    commanders: ["Ferdinand Foch"]
+    strength: "Edmonds: 2 divisions in the line on 22 April"

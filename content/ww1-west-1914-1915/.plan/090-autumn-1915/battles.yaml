@@ -1,0 +1,41 @@
+# battles.yaml of 090 autumn-1915: the battle agents and the fact checker read it.
+# Edmonds is Military Operations, France and Belgium, 1915, vol. II; Falkenhayn is his General Headquarters;
+# Lukasik is "Champagne Offensives" in the encyclopedia 1914-1918-online.
+- id: second-champagne-1915
+  page: second-champagne
+  phases: false
+  name: Second Champagne
+  date: "From 25 September 1915"
+  site: "Between Souain and Massiges, east of Reims"
+  sides:
+    - name: France
+      family: france
+      commanders: [Édouard de Castelnau, Philippe Pétain, Fernand de Langle de Cary]
+      strength: "Edmonds: 27 divisions on 25 September; Falkenhayn: 35 in all"
+      casualties: "Edmonds: about 143,500 by 7 October; Lukasik: over 62,000 in all"
+    - name: Germany
+      family: germany
+      commanders: [Karl von Einem]
+      strength: "Edmonds: 6 divisions facing the attack"
+      casualties: "Edmonds: 85,000, from the official lists"
+  outcome: "The French take the first position in places and are stopped at the second"
+- id: third-artois-1915
+  page: third-artois
+  phases: false
+  name: Third Artois
+  date: "From 25 September 1915"
+  site: "Vimy Ridge and Souchez, north of Arras"
+  sides:
+    - name: France
+      family: france
+      commanders: [Ferdinand Foch, Victor d'Urbal]
+      strength: "Edmonds: 17 infantry divisions"
+      casualties: "Edmonds: about 48,200 by 15 October"
+    - name: Germany
+      family: germany
+      commanders: [Crown Prince Rupprecht of Bavaria]
+      casualties: "Edmonds: 56,000 in Artois, with the losses at Loos, from the official lists"
+  outcome: "The French take Souchez; the Germans keep Vimy Ridge"
+- id: loos-1915
+  page: loos
+  phases: true

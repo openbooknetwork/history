@@ -1,0 +1,48 @@
+- id: one-line-to-the-sea
+  title: "One Line from the Sea to Switzerland"
+  date: "Late November 1914"
+  when: 1914-11-22
+  tells: >-
+    With the fighting in Flanders over, one unbroken line runs from Nieuwpoort on the North Sea to the Swiss
+    frontier; most of Belgium and a part of northern France, with much of its coal and iron, lie behind the German
+    side.
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6", "070.7", "070.8", "070.9", "070.10", "070.11",
+    "070.12", "070.13", "070.14", "070.15", "070.16"]
+  markers: [nieuwpoort-line, bethune-coalfield, noyon-winter-1914, st-mihiel, vosges, swiss-frontier]
+  battles: []
+- id: the-trenches
+  title: "The First Winter in the Trenches"
+  date: "November 1914 – March 1915"
+  when: 1914-11-23
+  tells: >-
+    What a trench line is: the front trench, the lines behind it, the wire and the guns, in the flooded clay of
+    the Lys plain. The BEF's small attacks and defences of the winter, at Festubert, Wijtschate, Givenchy, Cuinchy
+    and Sint-Elooi, show what an attack on such a line costs, told here with no card.
+  rests_on: ["070.15", "070.17", "070.18", "070.19", "070.20", "070.21", "070.22", "070.23", "070.25", "070.26",
+    "070.27", "070.28", "070.29", "070.30", "070.31", "070.33", "070.34", "070.35", "070.36", "070.37", "070.38",
+    "070.39", "070.41", "070.42", "070.43", "070.45", "070.46", "070.82"]
+  markers: [festubert, wijtschate-december, givenchy, cuinchy, st-eloi, lys]
+  battles: []
+- id: first-champagne
+  title: "The French Attack in Champagne"
+  date: "20 December 1914 – 17 March 1915"
+  when: 1914-12-20
+  tells: >-
+    The French Fourth Army of de Langle de Cary attacks the German Third Army east of Reims, round Souain, Perthes
+    and Beauséjour, stops in mid-January and attacks again from 16 February. It gets into the German front line and
+    little further; the sources end the battle on 17 or on 20 March.
+  rests_on: ["070.12", "070.47", "070.48", "070.49", "070.50", "070.51", "070.52", "070.53", "070.54", "070.56",
+    "070.57", "070.59", "070.60", "070.61", "070.62", "070.63", "070.64", "070.65", "070.66", "070.67"]
+  markers: [perthes, souain, beausejour, massiges]
+  battles:
+    - { id: first-champagne-1914, phases: false }
+- id: christmas-1914
+  title: "Christmas 1914"
+  date: "25 – 26 December 1914"
+  when: 1914-12-25
+  tells: >-
+    On parts of the British front, men stop firing on Christmas Day without orders, bury their dead and meet
+    between the lines.
+  rests_on: ["070.69", "070.71", "070.72", "070.73", "070.74", "070.76", "070.77", "070.78", "070.79", "070.80"]
+  markers: [ploegsteert, frelinghien, rouge-banc]
+  battles: []

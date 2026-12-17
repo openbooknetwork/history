@@ -1,0 +1,19 @@
+lnglat: [5.574, 50.645]
+name: "Battle of Liège"
+date: "5 – 16 August 1914"
+result: "German victory; the city is entered on 7 August and the last forts give up on 16 August"
+source: https://en.wikipedia.org/wiki/Battle_of_Li%C3%A8ge
+default_language: en
+images: [liege-siege-howitzer-1914]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  belgium: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Otto von Emmich", "Erich Ludendorff", "Karl von Einem"]
+    strength: "The force of the first attack. Strachan: about 59,800 men with 100 guns; Zuber: 28,900 to 31,200 with 140 guns"
+  - name: "Belgium"
+    color: belgium
+    commanders: ["Gérard Leman"]
+    strength: "Humphries and Maker: about 30,000 men; Zuber: 32,000 with 280 guns"

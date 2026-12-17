@@ -1,0 +1,47 @@
+# Written by content/ww1-west-1914-1915/.plans/loos-1915.mjs. Change it there and run it again.
+title: "Loos: the Reserves"
+date: "26 September – 13 October 1915"
+when: 1915-09-26
+zones: [germany-autumn-1915, france-autumn-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+routes: []
+sources:
+  - "J. E. Edmonds, Military Operations, France and Belgium, 1915, vol. II, 1928"
+  - "National Army Museum, \"Battle of Loos\""
+  - "Spencer Jones, \"The Nadir of the Regular Army: 28th Division and the Battle for the Hohenzollern Redoubt, September-October 1915\", Journal of the Society for Army Historical Research, 98, 2020"
+  - "Wikipedia, \"Battle of Loos\""
+bbox: [2.738, 50.428, 2.846, 50.536]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.8828, 50.52515], [2.86244, 50.52985], [2.82643, 50.52548], [2.7772, 50.52136], [2.75229, 50.52245]], width: 60, id: la-bassee-canal, name: The La Bassée canal}
+    - {path: [[2.75229, 50.52245], [2.73976, 50.52338], [2.68914, 50.53672], [2.68528, 50.53704], [2.68, 50.53674]], width: 60, id: la-bassee-canal, name: The La Bassée canal}
+  works:
+    - {side: germany, style: trench, width: 50, id: german-second-position, name: The German second position, path: [[2.795, 50.5115], [2.8, 50.503], [2.8045, 50.496], [2.8105, 50.489], [2.815, 50.4825], [2.8265, 50.477], [2.8275, 50.468], [2.828, 50.459], [2.822, 50.4515], [2.813, 50.446], [2.803, 50.4405]]}
+  units:
+    - {side: britain, type: infantry, at: [2.7815, 50.4452], width: 1400, depth: 350, facing: 156, id: 47th-division, name: '47th (London) Division under Charles Barter, by the Double Crassier, facing Lens'}
+    - {side: britain, type: infantry, at: [2.8, 50.4598], width: 900, depth: 350, facing: 95, id: 15th-division, name: '15th (Scottish) Division under Frederick McCracken, on the slope below Hill 70'}
+    - {side: britain, type: infantry, at: [2.8125, 50.469], width: 900, depth: 350, facing: 90, id: 21st-division, name: '21st Division under George Forestier-Walker, at the Chalk Pit and the Bois Hugo'}
+    - {side: britain, type: infantry, at: [2.799, 50.4743], width: 900, depth: 350, facing: 90, id: 24th-division, name: '24th Division under Sir J. G. Ramsay, south-west of Hulluch'}
+    - {side: britain, type: infantry, at: [2.801, 50.4832], width: 800, depth: 350, facing: 75, id: 1st-division, name: '1st Division under Arthur Holland, before Hulluch'}
+    - {side: britain, type: infantry, at: [2.779, 50.4885], width: 900, depth: 350, facing: 55, id: 7th-division, name: '7th Division under Sir Thompson Capper, in the old German front line west of the Quarries'}
+    - {side: britain, type: infantry, at: [2.785, 50.5032], width: 900, depth: 350, facing: 45, id: 9th-division, name: '9th (Scottish) Division under George Thesiger, at Fosse 8 with a brigade of the 24th'}
+    - {side: britain, type: infantry, at: [2.7535, 50.4735], width: 1100, depth: 350, facing: 120, id: guards-division, name: 'Guards Division under the Earl of Cavan, in reserve'}
+    - {side: britain, type: infantry, at: [2.764, 50.4985], width: 1000, depth: 350, facing: 80, id: 46th-division, name: '46th (North Midland) Division under E. J. Montagu-Stuart-Wortley, 13 October'}
+    - {side: germany, type: infantry, at: [2.8155, 50.4555], width: 800, depth: 300, facing: 285, id: hill-70-reserves, name: 'German reserves from Lens, in the redoubt on Hill 70'}
+    - {side: germany, type: infantry, at: [2.819, 50.4875], width: 800, depth: 300, facing: 250, id: hulluch-garrison, name: The German garrison of Hulluch and the second position}
+    - {side: germany, type: infantry, at: [2.797, 50.5005], width: 1100, depth: 300, facing: 240, id: northern-reserves, name: 'German reserves from the north, before Cité Saint-Élie and Haisnes'}
+  arrows:
+    - {side: britain, path: [[2.758, 50.4715], [2.775, 50.46], [2.792, 50.453], [2.8095, 50.4538]], width: 110, id: guards-attack, name: 'The Guards come up through Loos and attack Hill 70, 27 September'}
+    - {side: britain, path: [[2.808, 50.4668], [2.793, 50.4662], [2.777, 50.467]], width: 90, id: 21st-retreat, name: 'The 21st Division falls back, 26 September', style: dashed}
+    - {side: britain, path: [[2.7955, 50.474], [2.786, 50.4738], [2.775, 50.4745]], width: 90, id: 24th-retreat, name: 'The 24th Division falls back, 26 September', style: dashed}
+    - {side: britain, path: [[2.815, 50.4655], [2.8165, 50.462], [2.8165, 50.4585]], width: 110, id: 21st-attack, name: The 21st Division drifts south-east towards Hill 70}
+    - {side: britain, path: [[2.8025, 50.4745], [2.815, 50.4768], [2.8258, 50.4745]], width: 110, id: 24th-attack, name: The 24th Division reaches the uncut wire of the second position}
+    - {side: britain, path: [[2.7675, 50.4988], [2.771, 50.4992], [2.7755, 50.4998]], width: 110, id: 46th-attack, name: 'The 46th Division attacks the Hohenzollern Redoubt, 13 October'}
+    - {side: britain, path: [[2.783, 50.501], [2.781, 50.4998], [2.7785, 50.4985]], width: 90, id: 9th-retreat, name: 'The line goes back from Fosse 8 to the redoubt, 27 September', style: dashed}
+    - {side: germany, path: [[2.8245, 50.459], [2.8235, 50.4665], [2.816, 50.469]], width: 110, id: bois-hugo-attack, name: 'The Germans counter-attack through the Bois Hugo, 26 September'}
+    - {side: germany, path: [[2.82, 50.4845], [2.8205, 50.4815], [2.8205, 50.478]], width: 80, id: hulluch-fire, name: Fire from Hulluch into the side of the attack, style: fire}
+    - {side: germany, path: [[2.7945, 50.509], [2.785, 50.5105], [2.7775, 50.507], [2.7765, 50.5015]], width: 110, id: fosse-8-retaken, name: The Germans take back Fosse 8 by 27 September and the redoubt by 4 October}
+    - {side: germany, path: [[2.8165, 50.4475], [2.808, 50.449], [2.7985, 50.4495]], width: 110, id: october-attack, name: 'The German counter-attack of 8 October, which fails'}
+  clashes:
+    - {at: [2.7768, 50.4998], size: 240}
+markers: [loos-the-reserves-21st, loos-the-reserves-24th, loos-the-reserves-cavan, loos-the-reserves-loos, loos-the-reserves-hill-70, loos-the-reserves-46th, loos-the-reserves-redoubt]

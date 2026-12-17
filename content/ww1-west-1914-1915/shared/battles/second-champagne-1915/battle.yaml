@@ -1,0 +1,21 @@
+lnglat: [4.600, 49.205]
+name: "Second Champagne"
+date: "From 25 September 1915"
+result: "The French take the first position in places and are stopped at the second"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Champagne
+default_language: en
+images: [champagne-autumn-1915]
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Édouard de Castelnau", "Philippe Pétain", "Fernand de Langle de Cary"]
+    strength: "Edmonds: 27 divisions on 25 September; Falkenhayn: 35 in all"
+    casualties: "Edmonds: about 143,500 by 7 October; Lukasik: over 62,000 in all"
+  - name: "Germany"
+    color: germany
+    commanders: ["Karl von Einem"]
+    strength: "Edmonds: 6 divisions facing the attack"
+    casualties: "Edmonds: 85,000, from the official lists"

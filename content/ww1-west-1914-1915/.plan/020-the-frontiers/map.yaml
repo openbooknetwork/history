@@ -1,0 +1,204 @@
+the-guns-at-namur:
+  bbox: [4.5, 50.08, 5.12, 50.6]
+  zones: [germany-frontiers-1914, france-1914, belgium-frontiers-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-38th-division-1914-namur
+      family: germany
+      stations: [Andenne, Gelbressée, Namur]
+      passage: "Wikipedia, Siege of Namur (1914), Bombardment and Attack (21 to 23 August); claims 020.8, 020.9"
+      basis: reconstruction
+      why: >-
+        The article has the 38th Division at Andenne on 21 August, sends it to the north bank for the main attack
+        between Daussoulx and Gelbressée, and has that attack reach the north of Namur on the 23rd. No source gives
+        its road or its crossing. The line crosses the Meuse at Andenne, where Mokveld has a German pontoon bridge.
+    - id: german-22nd-division-1914-namur
+      family: germany
+      stations: [Goyet, Fort Andoy]
+      passage: "Wikipedia, Siege of Namur (1914), Bombardment and Attack (21 to 24 August); claims 020.8, 020.9"
+      basis: reconstruction
+      why: >-
+        The article has the 22nd Division on a line by Thon, Goyet and Faulx on 21 August, has it bombard Maizeret
+        and Andoy on the 23rd, and sends it against Andoy on the 24th. The middle of that line is the start, and the
+        road between is inferred.
+    - id: belgian-4th-division-1914-from-namur
+      family: belgium
+      stations: [Namur, Bioul, Ermeton-sur-Biert, Mariembourg]
+      passage: "The War of 1914, Military Operations of Belgium, part IV, Retreat of the Namur Division towards France; claims 020.14, 020.15"
+      basis: reconstruction
+      why: >-
+        The Belgian report names the bivouac between Bioul and Arbre, Ermeton-sur-Biert, where the rearguard was
+        surrounded, and Mariembourg. The roads between them are inferred.
+  markers:
+    namur-siege: { name: Namur, what: "the Belgian 4th Division leaves the town, night of 23 August 1914; about 50.464 N 4.867 E", basis: sourced, rank: 1 }
+    fort-cognelee: { name: Fort Cognelée, what: "lost to the Germans, 23 August 1914; the fort north of Namur", basis: sourced }
+    fort-marchovelette: { name: Fort Marchovelette, what: "its last gun cupola is knocked out, 22 August 1914; the fort north-east of Namur", basis: sourced }
+    fort-maizeret: { name: Fort Maizeret, what: "wrecked by the siege guns by 23 August 1914; the fort east of Namur", basis: sourced }
+    fort-suarlee: { name: Fort Suarlée, what: "among the last forts to give up, 25 August 1914; the fort north-west of Namur", basis: sourced }
+    andenne: { name: Andenne, what: "German troops kill townspeople, 20–21 August 1914; about 50.489 N 5.095 E", basis: sourced }
+  unmarked:
+    Seilles: "across the Meuse from Andenne, and told with it; the andenne marker carries it"
+    Fort Andoy: "one of the first targets; the end of a route, and an eighth icon would break the limit"
+    Fort Dave: "gives up with Suarlée on the 25th; told in the text alone"
+    Fort Émines: "gives up with Suarlée on the 25th; told in the text alone"
+    Gelbressée: "a station of the attack from the north-east"
+    Ermeton-sur-Biert: "where the rearguard is surrounded; a station of the Belgian route"
+    Mariembourg: "the last station of the Belgian route"
+    Antwerp: "where the division goes later; outside the frame"
+into-the-ardennes:
+  bbox: [5.0, 49.4, 5.9, 50.05]
+  zones: [germany-frontiers-1914, france-1914, belgium-frontiers-1914, britain-1914, neutral-1914]
+  routes:
+    - id: french-xi-corps-1914-maissin
+      family: france
+      stations: [Paliseul, Maissin]
+      passage: "House, The Battle of the Ardennes, ch. 2 and ch. 4, Maissin-Anloy; claims 020.32, 020.79"
+      basis: reconstruction
+      why: "House has the corps at Paliseul, eight kilometres short of Maissin, on 22 August. The road between is inferred."
+    - id: french-5th-colonial-brigade-1914
+      family: france
+      stations: [Jamoigne, Suxy, Neufchâteau]
+      passage: "House, ch. 2, De Langle's order of 21 August, and ch. 3, the withdrawal upon Suxy; claims 020.32, 020.38"
+      basis: reconstruction
+      why: >-
+        The order gives the Colonial Corps the road by Pin, Jamoigne and Suxy to Neufchâteau, and the brigade falls
+        back on Suxy along the way it came. That it passed Jamoigne is inferred from the order.
+    - id: french-3rd-colonial-division-1914
+      family: france
+      stations: [Saint-Vincent, Breuvanne, Rossignol]
+      passage: "House, ch. 2, De Langle's order of 21 August and Moreau's journal, and ch. 5, Rossignol; claims 020.34, 020.35"
+      basis: reconstruction
+      why: "The order gives the road from Saint-Vincent by Rossignol, and the advance guard the bridge at Breuvanne. The line between them is inferred."
+    - id: french-iv-corps-1914-virton
+      family: france
+      stations: [Velosnes, Virton]
+      passage: "House, ch. 1 and ch. 2 (Boëlle's headquarters at Velosnes, the fight at Virton and Ethe); claims 020.26, 020.33"
+      basis: reconstruction
+      why: "House gives the corps headquarters and the place of the fight. The road between is inferred."
+    - id: german-12th-division-1914-rossignol
+      family: germany
+      stations: [Les Fossés, Rossignol]
+      passage: "House, ch. 1, the German move south in the night of 21 to 22 August; claims 020.34, 020.35"
+      basis: sourced
+    - id: german-11th-division-1914-tintigny
+      family: germany
+      stations: [Léglise, Tintigny]
+      passage: "House, ch. 1, the German move south in the night of 21 to 22 August; claims 020.32, 020.35"
+      basis: sourced
+    - id: german-v-corps-1914-virton
+      family: germany
+      stations: [Arlon, Virton]
+      passage: "House, ch. 1, the Crown Prince's orders of 21 August and the fight at Virton and Ethe; claim 020.33"
+      basis: reconstruction
+      why: "House has the corps march down from round Arlon into the next valley and meet the French at Virton and Ethe. Its road is inferred."
+  markers:
+    rossignol: { name: Rossignol, what: "the 3rd Colonial Division is surrounded, 22 August 1914; about 49.718 N 5.487 E", basis: sourced, rank: 2 }
+    neufchateau: { name: Neufchâteau, what: "the 5th Colonial Brigade is beaten off, 22 August 1914; about 49.841 N 5.435 E", basis: sourced }
+    virton: { name: Virton, what: "the French IV Corps is stopped in fog, 22 August 1914; about 49.567 N 5.532 E", basis: sourced }
+    longwy: { name: Longwy, what: "the French V Corps is routed near by, 22 August 1914; about 49.520 N 5.760 E", basis: sourced }
+    bertrix: { name: Bertrix, what: "the French XVII Corps meets the German XVIII Corps, 22 August 1914; about 49.855 N 5.253 E", basis: sourced }
+    maissin: { name: Maissin, what: "the French XI Corps fights for the village, 22 August 1914; about 49.967 N 5.178 E", basis: sourced }
+  unmarked:
+    Tintigny: "where the German 11th Division crosses the Semois; the end of a route"
+    Breuvanne: "the bridge behind Rossignol; a station of a route, and too near Rossignol for an icon of its own"
+    Anloy: "between Maissin and Bertrix, which carry the fights of the French left"
+    Ethe: "beside Virton, whose marker carries the fight"
+    Arlon: "the start of the German V Corps; a station of a route"
+    the Semois: "the river of the base map"
+    Montmédy: "on the line of the retirement of 24 August, which no route of this page shows"
+    Sedan: "on the line of the retirement of 24 August, which no route of this page shows"
+    Mézières: "on the line of the retirement of 24 August; outside the frame"
+the-sambre:
+  bbox: [4.25, 50.15, 5.0, 50.6]
+  zones: [germany-frontiers-1914, france-1914, belgium-frontiers-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-second-army-1914-sambre
+      family: germany
+      stations: [Sombreffe, Tamines]
+      passage: "Edmonds, 1914, vol. I, ch. I (the German line by Nivelles, Genappes and Sombreffe) and ch. II (the advance to the Sambre led by the Guard and X Corps); claims 020.50, 020.51"
+      basis: reconstruction
+      why: >-
+        Edmonds gives the German line through Sombreffe and the corps in its order, and the crossing at Tamines is in
+        the claims. No source names the road. The line stands for the left of the army, whose centre and right came
+        to the river further west.
+    - id: german-third-army-1914-dinant
+      family: germany
+      stations: [the heights east of Dinant, Dinant, Neffe]
+      passage: "François and Vesentini, Essai sur l'origine des massacres, II, Dinant (23 August); claims 020.53, 020.60"
+      basis: reconstruction
+      why: >-
+        The article has the Germans on the heights above the right bank, then in the town, then throwing a bridge
+        from Les Rivages to Neffe. Edmonds has the army come from the east. The start is a point on the heights, as
+        no source names the villages it came from.
+    - id: french-x-corps-1914-sambre
+      family: france
+      stations: [Arsimont, Fosses-la-Ville, Saint-Gérard]
+      passage: "Wikipedia, Battle of Charleroi, 21 August; Edmonds, 1914, vol. I, ch. II (the X Corps on the line St. Gérard, Biesme, Gerpinnes); claim 020.52"
+      basis: reconstruction
+      why: "The article gives Arsimont and the positions round Fosse on the 21st, Edmonds Saint-Gérard on the evening of the 22nd. The roads are inferred."
+    - id: french-iii-corps-1914-sambre
+      family: france
+      stations: [Charleroi, Jamioulx]
+      passage: "Edmonds, 1914, vol. I, ch. II (the III Corps on the line from Gerpinnes to Jamioulx); claims 020.49, 020.52"
+      basis: reconstruction
+      why: "The corps stood on the Sambre opposite Charleroi and went back to the line Gerpinnes to Jamioulx. The left end of that line is drawn, and the road is inferred."
+  markers:
+    charleroi: { name: Charleroi, what: "the French III Corps is driven from the river, 22 August 1914; about 50.411 N 4.444 E", basis: sourced }
+    tamines: { name: Tamines, what: "German troops shoot townsmen by the Sambre, 22 August 1914; about 50.433 N 4.609 E", basis: sourced, rank: 2 }
+    dinant: { name: Dinant, what: "German troops cross the Meuse and kill 674 civilians, 23 August 1914; about 50.260 N 4.912 E", basis: sourced }
+    namur-given-up: { name: Namur, what: "the Belgian division gives up the town, 23 August 1914; about 50.464 N 4.867 E", basis: sourced }
+  unmarked:
+    Roselies: "a crossing beside Tamines, whose marker carries the crossings"
+    Aiseau: "a crossing beside Tamines, won back for a time; told in the text alone"
+    Givet: "the southern end of the French line on the Meuse; at the edge of the frame"
+    Les Rivages: "a quarter of Dinant"
+    Leffe: "a quarter of Dinant"
+    Saint-Nicolas: "a quarter of Dinant"
+    the Sambre: "the river of the base map"
+    the Meuse: "the river of the base map"
+mons:
+  bbox: [3.6, 50.32, 4.12, 50.6]
+  zones: [germany-frontiers-1914, france-1914, belgium-frontiers-1914, britain-1914, neutral-1914]
+  routes:
+    - id: german-iv-corps-1914-mons
+      family: germany
+      stations: [Chièvres, Stambruges, Hensies]
+      passage: "Kluck, The March on Paris, ch. II, Army Order for 23 August, 4, and the evening of the 23rd; claim 020.68"
+      basis: reconstruction
+      why: "The order gives Ath and Chièvres to Basècles and Stambruges, and the corps stood north of Hensies and Thulin that evening. The roads between are inferred."
+    - id: german-iii-corps-1914-mons
+      family: germany
+      stations: [Lens, Jurbise, Jemappes]
+      passage: "Kluck, The March on Paris, ch. II, Army Order for 23 August, 4, and the evening of the 23rd; claim 020.68"
+      basis: reconstruction
+      why: "The order sends the corps by Lens and Jurbise to Saint-Ghislain and Jemappes, and its left division crossed at Jemappes. One line stands for its two divisions."
+    - id: german-ix-corps-1914-mons
+      family: germany
+      stations: [Soignies, Obourg, Mons]
+      passage: "Kluck, The March on Paris, ch. II, Army Order for 23 August, 4 and 8, and the evening of the 23rd; Edmonds, 1914, vol. I, ch. III; claims 020.68, 020.71"
+      basis: reconstruction
+      why: "The corps left a battalion at Soignies that morning, crossed the canal west of Obourg after noon and held the southern edge of Mons by evening. One line stands for its two divisions."
+    - id: british-3rd-division-1914-frameries
+      family: britain
+      stations: [Jemappes, Frameries]
+      passage: "Edmonds, 1914, vol. I, ch. III (the Scots Fusiliers fall back through Jemappes upon Frameries); claim 020.72"
+      basis: sourced
+    - id: british-5th-division-1914-wasmes
+      family: britain
+      stations: [Saint-Ghislain, Wasmes]
+      passage: "Edmonds, 1914, vol. I, ch. III (the West Kent, with orders to retire to Wasmes at midnight); claim 020.72"
+      basis: sourced
+  markers:
+    mons: { name: Mons, what: "the Germans reach its southern edge, evening of 23 August 1914; about 50.454 N 3.952 E", basis: sourced }
+    nimy: { name: Nimy, what: "the Royal Fusiliers hold the bridges to about 2 p.m., 23 August 1914; about 50.475 N 3.955 E", basis: sourced, rank: 2 }
+    mons-canal: { name: Mons–Condé Canal, what: "II Corps fights on this line, 23 August 1914; about 50.453 N 3.870 E", basis: reconstruction, why: "The canal is a line and the marker a point. It stands near the bridge of Mariette, where the two British divisions met." }
+    saint-ghislain: { name: Saint-Ghislain, what: "the 13th Brigade holds the canal till night, 23 August 1914; about 50.449 N 3.819 E", basis: sourced }
+    frameries: { name: Frameries, what: "on the new British line, night of 23 August 1914; about 50.407 N 3.895 E", basis: sourced }
+  unmarked:
+    Obourg: "the eastern end of the loop, under the battle card; a station of the IX Corps"
+    Jemappes: "a station of two routes; told in the text alone"
+    Mariette: "where the two British divisions met; the canal's marker stands there"
+    Condé-sur-l'Escaut: "the western end of the line, at the edge of the frame; the sources differ on how far the line went"
+    Wasmes: "the end of a route, on the new British line"
+    Nouvelles: "the right of the new line; Frameries carries it"
+    Valenciennes: "the goal of the next day's retreat; outside the frame"
+    Maubeuge: "the goal of the next day's retreat, on the next section's pages"

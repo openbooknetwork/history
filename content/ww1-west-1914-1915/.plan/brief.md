@@ -66,9 +66,11 @@ Size: 48 pages in 9 sections, phase pages counted. The owner's limit for a story
   six divisions, and the BEF, which begins to cross to France on 9 August
 - 4 August: German cavalry cross the Belgian frontier and move on Visé, north of Liège
 - Liège: the ring of forts holds after the city is entered on 7 August; heavy siege howitzers break the forts
-  one by one, and the last fall on 16 and 17 August
-- The French go into Alsace and reach Mulhouse, are driven out, and come again on 14 August; in Lorraine the
-  French First and Second Armies are beaten at Sarrebourg and Morhange on 20 August
+  one by one, and the last two, Hollogne and Flémalle, give up on 16 August
+- The French go into Alsace and reach Mulhouse, are driven out, and come again on 14 August; this second advance
+  lasts to 26 August and is told whole on this page, by its first day; in Lorraine the French First and Second
+  Armies are beaten at Sarrebourg and Morhange on 20 August
+- Haelen, 12 August: the Belgian cavalry make a stand on the Gete
 - 18 to 20 August: the Belgian army falls back into the fortress of Antwerp; on the 20th the Germans enter
   Brussels and come within range of Namur
 
@@ -100,6 +102,8 @@ Size: 48 pages in 9 sections, phase pages counted. The owner's limit for a story
 - The retreat of the French left and the BEF from 24 August, on foot, to the south of the Marne; Joffre gives
   up his plan of attack and begins to build a new army, the Sixth, on his left
 - Louvain, 25 August: the town and its university library are burned
+- The BEF's rearguard actions of the retreat, at Elouges, Landrecies, Étreux and Néry (1 September); the research
+  fixes each day
 - Le Cateau, 26 August: the British II Corps of Smith-Dorrien turns and fights Kluck, and gets away
 - Guise, 29 and 30 August: the French Fifth Army strikes back at Bülow, and then goes on south
 - Behind the German right: Maubeuge holds out until 7 September, corps are left to watch Antwerp, and two corps
@@ -117,6 +121,8 @@ Size: 48 pages in 9 sections, phase pages counted. The owner's limit for a story
 **Tells:**
 - The two sides on the eve, from Paris to Verdun, and what each commander knows; Moltke is in Luxembourg, far
   from his armies
+- In Lorraine, during the battle: the Germans attack the Grand Couronné before Nancy and are held; told on the
+  page of the eve as the state of the eastern front of France, with no card
 - Phase 1, 5 September: the French Sixth Army, moving east towards the Ourcq, meets the German IV Reserve Corps
   a day before the attack is due
 - Phase 2, 6 and 7 September: the attack along the whole line; Kluck pulls his corps back over the Marne and
@@ -162,6 +168,9 @@ where a library has him, and names what it looked for if a phase cannot be drawn
 - Phase 2, Gheluvelt, 29 to 31 October: a new German army group attacks south-east of Ypres; on the 31st the
   line breaks at Gheluvelt and is closed again by a counter-attack
 - Phase 3, Nonne Bosschen, 11 November: the last great attack, with a division of the Prussian Guard, fails
+- South of Ypres, at the same time: the British fight at La Bassée, Armentières and Messines; Messines is told in
+  phase 2 of First Ypres, and La Bassée and Armentières on its page as the line south of it, with no card of
+  their own
 - The fighting in Flanders dies down by 22 November, and with it the last chance to pass the enemy's flank
 
 **Battles:** the Yser (card), First Ypres (card and phase pages)
@@ -174,6 +183,8 @@ where a library has him, and names what it looked for if a phase cannot be drawn
 - The front at the end of 1914: one line from the North Sea to Switzerland, with most of Belgium and a part of
   northern France and its coal and iron behind the German side
 - What a trench line is: the front trench, the lines behind it, the wire and the guns
+- The small actions of the BEF's first winter, at Givenchy, Cuinchy and St Eloi: what an attack on a trench
+  line cost, told on the trench page with no card
 - Christmas 1914: on parts of the front men stop firing for the day, bury their dead, and meet between the lines
 - The first attacks on the line: in Champagne the French Fourth Army attacks from 20 December 1914 to 17 March
   1915 and takes the German front line and little more

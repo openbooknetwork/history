@@ -1,0 +1,296 @@
+id: second-ypres-1915
+name: Second Battle of Ypres
+date: "22 April – 25 May 1915"
+sources:
+  - file: .references/archive.org-download-in.ernet.dli.2015.210675-2015.210675.Military-Operations-djvu.txt.txt
+    gives: >-
+      ch. IX with Note I: the line of 22 April, the German plan and how far each division came. Ch. XI to XIV with
+      their notes: the second gas, Sint-Juliaan and the counter-attacks. Ch. XV and XVI: the withdrawal and the new
+      line. Ch. XVII and XVIII with their notes: Frezenberg and Bellewaarde, who stood where and what was lost. The
+      end of ch. XVIII: the losses
+    claims: ["080.16", "080.18", "080.20", "080.21", "080.24", "080.26", "080.27", "080.28", "080.29", "080.30",
+      "080.31", "080.32", "080.33", "080.34", "080.35", "080.36", "080.37", "080.39", "080.40", "080.42", "080.44",
+      "080.45"]
+  - file: .references/publications.gc.ca-collections-collection-2009-forces-D61-18-1938-1E.txt
+    gives: >-
+      ch. VI and VII: the German objectives by division and the new Canadian flank. Ch. X: the second gas seen from the
+      Canadian line. Ch. XIV: the German plan for 8 May and Bellewaarde Ridge
+    claims: ["080.24", "080.27", "080.29", "080.32", "080.35", "080.37", "080.39", "080.40", "080.42"]
+  - file: .references/encyclopedia.1914-1918-online.net-article-ypres-battles-of.txt
+    gives: "the result, the ground gained and a German loss"
+    claims: ["080.16", "080.43", "080.45"]
+ground:
+  field: >-
+    The salient east and north of Ypres, low farmland that falls gently from the ridge of Broodseinde and Passendale
+    to the Ypres–Yser canal. Low spurs cross it: Pilckem Ridge, with Mauser Ridge south of it, north of the town;
+    Gravenstafel in the north-east; Frezenberg and Bellewaarde in the east. The canal closes the field on the west. The
+    Steenbeek runs past Sint-Juliaan to the north-west. It is a ditch of ten feet at most and stops nobody. The water
+    is in second-ypres-1915-ground.geojson, by its course of today from OpenStreetMap: the canal (Ieperleekanaal), the
+    Steenbeek, the Lekkerboterbeek, the Hanebeek, the Bellewaardebeek and the lake of Zillebeke. The lake of
+    Bellewaarde was not found there: draw it as an estimate just north of Hooge, or leave it out.
+  facing: >-
+    On 22 April the Germans north of Ypres face south and the French face north, from the canal at Steenstrate to the
+    Poelkapelle road. The Canadians face north-east, the 28th Division east, and the 27th Division south-east and
+    south. From 23 April the new flank faces north and north-west. On 8 May the Germans on the ridges face west, and
+    the British line from Hooge to Mouse Trap Farm faces east and north-east.
+  front: >-
+    22 April: about 6 kilometres of gas front, from Steenstrate to the Poelkapelle road (080.26). 24 April: about 1,000
+    yards of gas (080.32). 24 May: about four and a half miles of gas, from Hooge to near Turco Farm (080.42)
+  basis: sourced
+sides:
+  - name: Germany                # 22 April from the canal eastward, then the corps that join on the east and south
+    family: germany
+    units:
+      - { id: 45th-reserve-division, type: infantry, strength: unknown, claim: "080.29" }
+      - { id: 46th-reserve-division, type: infantry, strength: unknown, claim: "080.29" }
+      - { id: 52nd-reserve-division, type: infantry, strength: unknown, claim: "080.29" }
+      - { id: 51st-reserve-division, type: infantry, strength: unknown, claim: "080.29" }
+      - { id: xxvi-reserve-corps, type: infantry, strength: unknown, claim: "080.39" }    # the 51st and 52nd together
+      - { id: xxvii-reserve-corps, type: infantry, strength: unknown, claim: "080.39" }
+      - { id: xv-corps, type: infantry, strength: unknown, claim: "080.39" }
+  - name: France                 # from the canal eastward
+    family: france
+    units:
+      - { id: 87th-territorial-division, type: infantry, strength: unknown, claim: "080.18" }
+      - { id: 45th-algerian-division, type: infantry, strength: unknown, claim: "080.18" }
+      - { id: 152nd-french-division, type: infantry, strength: unknown, claim: "080.34" }   # from 26 April
+  - name: Britain                # 22 April from the Canadians on the left to the 27th Division on the right
+    family: britain
+    units:
+      - { id: 3rd-canadian-brigade, type: infantry, commander: Richard Turner, strength: unknown, claim: "080.21" }
+      - { id: 2nd-canadian-brigade, type: infantry, commander: Arthur Currie, strength: unknown, claim: "080.21" }
+      - { id: 10th-and-16th-canadian-battalions, type: infantry, strength: unknown, claim: "080.30" }
+      - { id: geddes-detachment, type: infantry, commander: A. D. Geddes, strength: unknown, claim: "080.31" }
+      - { id: 28th-division, type: infantry, strength: unknown, claim: "080.18" }
+      - { id: 27th-division, type: infantry, strength: unknown, claim: "080.18" }
+      - { id: 10th-brigade, type: infantry, commander: C. P. A. Hull, strength: unknown, claim: "080.33" }
+      - { id: lahore-division, type: infantry, strength: unknown, claim: "080.34" }
+      - { id: northumberland-brigade, type: infantry, strength: unknown, claim: "080.34" }
+      - { id: 4th-division, type: infantry, strength: unknown, claim: "080.37" }
+      - { id: 80th-brigade, type: infantry, strength: unknown, claim: "080.39" }          # of the 27th Division
+      - { id: 1st-cavalry-division, type: cavalry, strength: unknown, claim: "080.42" }   # on foot, in the trenches
+phases:
+  - page: second-ypres-the-gas
+    title: "Second Ypres: the Gas"
+    opens: >-
+      5 p.m. on 22 April. The French hold the north face of the salient: the 87th Territorial Division from the canal
+      at Steenstrate over about two-thirds of the front, the 45th (Algerian) Division over the last third to the
+      Poelkapelle road (080.18). The Canadians go on from there to the south-east, with Turner's 3rd Brigade next to
+      the French and Currie's 2nd Brigade towards Gravenstafel (080.21). The 28th and 27th Divisions hold the line
+      from opposite Passendale to Polygon Wood and on towards Hill 60 (080.18). Opposite the French, from west to
+      east, stand the German 45th, 46th, 52nd and 51st Reserve Divisions with the gas cylinders in their front trench
+      (080.26, 080.29). Their order comes from their goals: Steenstrate, the canal at Het Sas and Boezinge, Pilkem,
+      Langemark. The 10th and 16th Canadian Battalions are in reserve, between Ypres and Sint-Jan and on the west bank
+      of the canal near Brielen. The blocks stand as in the night of 22 to 23 April, on the line of the zone
+      germany-gas-1915: each German division where it stopped (080.28), the Canadians on their front and their new
+      flank, the two battalions at the southern edge of Kitchener's Wood (080.30), and the 28th and 27th Divisions
+      where they stood. The two French divisions stand west of the canal, by Boezinge and south of it (reconstruction:
+      they fled that way, 080.27).
+    moves:
+      - unit: 87th-territorial-division
+        does: breaks under the gas and flees back towards the canal and over it
+        basis: sourced
+        claim: "080.27"
+      - unit: 45th-algerian-division
+        does: >-
+          breaks under the gas and flees south and south-west; only the troops next to the Canadians stay for a time
+        basis: sourced
+        claim: "080.27"
+      - { unit: 45th-reserve-division, does: goes south-west and takes Steenstrate late in the evening, basis: sourced,
+          claim: "080.28" }
+      - { unit: 46th-reserve-division, does: goes south-west to the canal and crosses it at Het Sas, basis: sourced,
+          claim: "080.28" }
+      - unit: 52nd-reserve-division
+        does: >-
+          goes south, reaches Pilkem at 5.30 p.m. and digs in on the south slope of Pilckem Ridge, from the canal near
+          Boezinge to the south edge of Kitchener's Wood
+        basis: sourced
+        claim: "080.28"
+      - unit: 51st-reserve-division
+        does: >-
+          goes south past Langemark towards 6 p.m. and stops for the night at the Steenbeek, short of Sint-Juliaan
+        basis: sourced
+        claim: "080.28"
+      - unit: 3rd-canadian-brigade
+        does: >-
+          keeps its front and bends its left back along the Poelkapelle road by Keerselaere and Sint-Juliaan to Mouse
+          Trap Farm, with gaps between the posts
+        basis: sourced
+        claim: "080.30"
+      - unit: 10th-and-16th-canadian-battalions
+        does: >-
+          attack Kitchener's Wood near midnight from the south, go through it, and fall back to its southern edge
+        basis: sourced
+        claim: "080.30"
+      - unit: 10th-and-16th-canadian-battalions
+        does: come up from near Ypres to Mouse Trap Farm before the attack
+        basis: reconstruction
+        why: >-
+          the British history puts both in reserve by Ypres and then under Turner, whose headquarters is the farm; the
+          way between is inferred. Leave it undrawn where the page is full
+    decides: >-
+      The French line north of Ypres is gone, and a hole of about 6.5 kilometres lies open (080.27). The Germans stop
+      on Pilckem Ridge, which was their goal, with no reserves to go on. The Canadians keep their front and the start
+      of a new flank. No number of French losses goes on the page (080.46).
+  - page: second-ypres-st-julien
+    title: "Second Ypres: St Julien"
+    opens: >-
+      Just before 4 a.m. on 24 April. The Canadians hold a sharp point in the north-east: the 2nd Brigade on the right
+      near Gravenstafel and the 3rd at the tip, its left bent back to Sint-Juliaan (080.30, 080.32). West of the
+      village a thin line runs on by Kitchener's Wood and Mouse Trap Farm towards the canal, put together on 23 April
+      by the detachment of Colonel Geddes and others (080.31). The French stand by the canal. The 28th and 27th
+      Divisions still hold their old front in the east and south (080.18). The 51st Reserve Division stands north-west
+      of the tip, a brigade of the XXVII Reserve Corps comes against it from the north-east, and the 52nd Reserve
+      Division is dug in on Mauser Ridge. The arrows start from this line, and each later attack from the place its
+      move names. The page ends on 4 May, and the blocks stand on the line of that morning, the one of the zone
+      germany-st-julien-1915 (080.37). From south to north: the 27th Division by Sanctuary Wood and Hooge, the 28th
+      from Frezenberg to Mouse Trap Farm, the 4th from there to Turco Farm, and the French 152nd beyond it. Behind
+      them stand the 10th Brigade on Hill Top Ridge and the 2nd Canadian Brigade by the canal. The 3rd Canadian
+      Brigade is in reserve west of the canal: put its block at the west edge of the page. These three places are from
+      the Canadian history, p. 377. The Lahore Division and the Northumberland Brigade have left the salient by then:
+      their blocks stand where their attacks of 26 April began, at La Brique and Wieltje, Allied ground on both lines.
+      The detachment of Geddes was broken up on 28 April and gets no block. The Germans stand in front of the new
+      line: the XV Corps before the 27th Division, the XXVII Reserve Corps before Frezenberg, the 51st Reserve
+      Division north of Mouse Trap Farm by Sint-Juliaan, and the 52nd on Mauser Ridge. No British or French block
+      stands at Gravenstafel, Zonnebeke or Polygon Wood, which are German.
+    moves:
+      - unit: xxvii-reserve-corps
+        does: >-
+          follows the gas with one mixed brigade against the tip, on a front of about 1,000 yards held by the 8th and
+          15th Canadian Battalions
+        basis: sourced
+        claim: "080.32"
+      - { unit: 51st-reserve-division, does: goes south by Keerselaere and enters Sint-Juliaan on the afternoon of the
+          24th, basis: sourced, claim: "080.33" }
+      - { unit: 3rd-canadian-brigade, does: "is forced back from the tip, through and past Sint-Juliaan, to the line
+          before Wieltje on the 24th", basis: sourced, claim: "080.33" }
+      - unit: 2nd-canadian-brigade
+        does: stays in its old front near Gravenstafel through the afternoon of the 24th, its left now open
+        basis: sourced
+        claim: "080.33"
+      - unit: 2nd-canadian-brigade
+        does: goes back before dawn on the 26th from the ridge of Gravenstafel to Wieltje and Sint-Jan
+        basis: reconstruction
+        why: >-
+          the Canadian history, "Final Withdrawal of the 2nd C.I.B." (pp. 347-348), gives the move, the hour and both
+          villages; no claim holds it
+      - unit: 10th-brigade
+        does: >-
+          attacks on the morning of the 25th from Wieltje north-east towards Sint-Juliaan and Kitchener's
+          Wood, is stopped
+          about 100 yards from the first houses and falls back to a line south of the village
+        basis: sourced
+        claim: "080.33"
+      - unit: lahore-division
+        does: >-
+          attacks north on the 26th from La Brique over Hill Top Ridge against Mauser Ridge, is stopped a
+          little over 100
+          yards from the German line, and fails again on the 27th
+        basis: sourced
+        claim: "080.34"
+      - { unit: northumberland-brigade, does: "attacks on the 26th from Wieltje towards Sint-Juliaan and gets only a
+          short way past the British front", basis: sourced, claim: "080.34" }
+      - { unit: 152nd-french-division, does: attacks north beside the Lahore Division on the 26th and falls back,
+          basis: sourced, claim: "080.34" }
+      - unit: 52nd-reserve-division
+        does: holds Mauser Ridge against the attacks of the 26th and 27th
+        basis: reconstruction
+        why: >-
+          the German account in the British history gives this division the sector east of the Pilkem road,
+          and it stopped
+          there on 22 April (080.28); no claim names the defenders of the ridge
+      - { unit: 27th-division, does: "withdraws in the night of 3 to 4 May from Polygon Wood to the line by Sanctuary
+          Wood and Hooge", basis: sourced, claim: "080.37" }
+      - { unit: 28th-division, does: withdraws the same night from Zonnebeke to Frezenberg Ridge, basis: sourced,
+          claim: "080.37" }
+      - unit: 4th-division
+        does: >-
+          draws in its right the same night from below Gravenstafel, and keeps its left between Mouse Trap
+          Farm and Turco
+          Farm
+        basis: sourced
+        claim: "080.37"
+      - unit: xxvii-reserve-corps
+        does: follows on 4 May through Zonnebeke and Polygon Wood to before Frezenberg
+        basis: reconstruction
+        why: >-
+          the German accounts in the British history, ch. XVI, Note (pp. 307-308), give the move; the claim has only
+          that both places were given up (080.37)
+      - unit: xv-corps
+        does: follows on 4 May to the front of the 27th Division. No arrow
+        basis: reconstruction
+        why: >-
+          the same Note has the three corps reach a line by Nonne Bosschen that day, and this one stands before that
+          division on 8 May (080.39)
+    decides: >-
+      Sint-Juliaan and the tip of the salient are lost, and no counter-attack wins the ground back. The troops round
+      Ypres go under Plumer by an order of 27 April, as Plumer's Force from the 28th, and he is to prepare a
+      withdrawal (080.35). Foch protests on the 28th, and the order to go back is given only on 1 May (080.36). In the
+      night of 3 to 4 May the three British divisions go back about 4,000 yards on average to the new line, and
+      Zonnebeke and Polygon Wood are given up (080.37). Smith-Dorrien leaves the Second Army on 6 May; say that
+      sources differ on how, resigned or ordered home (080.38).
+  - page: second-ypres-the-ridges
+    title: "Second Ypres: Frezenberg and Bellewaarde"
+    opens: >-
+      The morning of 8 May, on the line where the page before ends. It is a half circle about three miles from Ypres,
+      by Sanctuary Wood, Hooge, Frezenberg, Mouse Trap Farm and Turco Farm (080.37). The 27th Division holds it from
+      near Hill 60 to just short of the Ypres–Roeselare railway, with its 80th Brigade on the left on Bellewaarde
+      Ridge; the 28th Division from there over the front slope of Frezenberg Ridge to Mouse Trap Farm; the 4th
+      Division from the farm to Turco Farm, where the French begin (080.37, 080.39). Opposite, from south to north,
+      stand the XV Corps before the 27th Division, the XXVII Reserve Corps before Frezenberg, and the XXVI Reserve
+      Corps from Frezenberg to Mouse Trap Farm (080.39). The 10th Brigade is in reserve near La Brique. The arrows
+      start from this line. The page ends on 25 May, and the blocks stand on the line of that day, the one of the zone
+      germany-ridges-1915 (080.40, 080.42). The 1st Cavalry Division stands just south-west of Hooge, by the Menin
+      road and Zouave Wood, where it fought on the 24th; it was relieved that night. North of it stand the 80th
+      Brigade, west of the lake of Bellewaarde where its counter-attack of that night ended, the 28th Division west of
+      Verlorenhoek, the 10th Brigade at Wieltje, and the 4th Division from there to Turco Farm. The 27th Division
+      stands south of them by Sanctuary Wood, its place in the fighting of 8 to 13 May: on 24 May it was in reserve.
+      No claim holds these places of the 24th (reconstruction, from Edmonds, pp. 329, 340-341 and 350-352). The
+      Germans stand on the ground they won: the XV Corps at Hooge, the XXVII Reserve Corps on Bellewaarde Ridge and at
+      Verlorenhoek, the XXVI Reserve Corps at Mouse Trap Farm. No British block stands on Frezenberg Ridge, on
+      Bellewaarde Ridge or at the farm.
+    moves:
+      - { unit: xxvii-reserve-corps, does: breaks the front of the 28th Division on both sides of Frezenberg on 8 May,
+          basis: sourced, claim: "080.39" }
+      - { unit: xxvi-reserve-corps, does: attacks the left of the 28th Division between Frezenberg and Mouse Trap Farm
+          on 8 May, basis: sourced, claim: "080.39" }
+      - { unit: xv-corps, does: attacks the 27th Division by the Menin road on 8 May, basis: sourced, claim: "080.39" }
+      - { unit: 28th-division, does: falls back from Frezenberg Ridge to a line behind Verlorenhoek, basis: sourced,
+          claim: "080.39" }
+      - { unit: 80th-brigade, does: "holds Bellewaarde Ridge on 8 May, with Princess Patricia's Canadians, and bends its
+          left back", basis: sourced, claim: "080.39" }
+      - unit: 10th-brigade
+        does: goes forward by Wieltje in the evening of 8 May and helps to close the gap
+        basis: sourced
+        claim: "080.39"
+      - { unit: xv-corps, does: "follows the gas on 24 May at Hooge and, with the XXVII Reserve Corps, takes Bellewaarde
+          Ridge", basis: sourced, claim: "080.42" }
+      - { unit: xxvi-reserve-corps, does: takes Mouse Trap Farm on 24 May, basis: sourced, claim: "080.42" }
+      - { unit: 1st-cavalry-division, does: "holds the line at Hooge on 24 May and loses the part between Hooge and the
+          lake of Bellewaarde", basis: sourced, claim: "080.42" }
+      - { unit: 4th-division, does: "gives up the corner by Mouse Trap Farm in the night after 24 May, and goes back to
+          a line from Wieltje towards Turco Farm", basis: sourced, claim: "080.42" }
+    decides: >-
+      The salient is much smaller, and Ypres stays in Allied hands (080.43). By 13 May the Germans have a strip
+      between Hooge and Mouse Trap Farm, a little over 1,000 yards deep in the British history and more in the
+      Canadian one (080.40). On 24 May they add Bellewaarde Ridge and the farm, and the battle ends on the 25th
+      (080.42). Losses: about 59,000 British, with the Canadians and Indians, to 31 May, in Edmonds (080.44); about
+      35,000 German (080.45); about 6,000 Canadians within the British figure (080.47).
+card:
+  site: the salient round Ypres
+  sides:
+    - name: Germany
+      family: germany
+      commanders: [Albrecht of Württemberg]
+      strength: "Edmonds: 4 divisions in the gas attack of 22 April; the greater part of 3 corps on 8 May"
+      casualties: "German official history: 34,933; Jones: around 35,000"
+    - name: Britain
+      family: britain
+      commanders: [Sir John French, Sir Horace Smith-Dorrien, Sir Herbert Plumer]
+      strength: "Edmonds: 3 divisions in the line on 22 April, one of them Canadian"
+      casualties: "Edmonds: about 59,000, with Canadians and Indians, 22 April to 31 May"
+    - name: France
+      family: france
+      commanders: [Ferdinand Foch]
+      strength: "Edmonds: 2 divisions in the line on 22 April"
+  outcome: "The Germans push the line back nearer Ypres; the town stays in Allied hands"

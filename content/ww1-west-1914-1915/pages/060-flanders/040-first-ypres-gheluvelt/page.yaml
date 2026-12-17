@@ -1,0 +1,40 @@
+# Written by content/ww1-west-1914-1915/.plans/first-ypres-1914.mjs. Change it there and run it again.
+title: "First Ypres: Gheluvelt"
+date: "29–31 October 1914"
+when: 1914-10-29
+zones: [germany-gheluvelt-1914, france-yser-1914, belgium-gheluvelt-1914]
+routes: []
+sources:
+  - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. II, 1925"
+  - "O. Schwink, Ypres 1914: An Official Account Published by Order of the German General Staff, tr. 1919"
+  - "Sir John French, 1914, 1919"
+bbox: [2.862, 50.748, 3.04, 50.868]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.88281, 50.86042], [2.87988, 50.85695], [2.87395, 50.85174], [2.87929, 50.8367], [2.88823, 50.82161], [2.90299, 50.81919], [2.90827, 50.816], [2.92252, 50.81181], [2.93654, 50.81313], [2.94262, 50.80812], [2.96629, 50.78675], [2.97172, 50.78258], [2.99455, 50.76955], [2.9984, 50.76336]], width: 60, id: comines-canal, name: The Ypres–Comines canal}
+    - {path: [[2.8, 50.75851], [2.80886, 50.75891], [2.81434, 50.76059], [2.82249, 50.76064], [2.82858, 50.76166], [2.84403, 50.75851], [2.84853, 50.75939], [2.8565, 50.75756], [2.86189, 50.75573], [2.86789, 50.7548], [2.87537, 50.75457], [2.88064, 50.75461], [2.88486, 50.75512], [2.88834, 50.75332], [2.89486, 50.75267], [2.90196, 50.75441], [2.9132, 50.75539], [2.91875, 50.75636], [2.9256, 50.75817], [2.93183, 50.75614], [2.93707, 50.75561], [2.94091, 50.75402], [2.94524, 50.75258], [2.95005, 50.75421], [2.95608, 50.75302]], width: 35, id: douve, name: The Douve}
+  works:
+    - {side: neutral, width: 30, id: menin-road, name: 'The Menin Road, from Ypres to Menen', path: [[2.889, 50.8515], [2.911, 50.8497], [2.943, 50.8462], [2.9615, 50.8437], [2.975, 50.8403], [2.9944, 50.8345], [3.01, 50.828], [3.04, 50.818]]}
+  units:
+    - {side: britain, type: infantry, at: [2.995, 50.856], width: 1300, depth: 340, facing: 92, id: british-2nd-division, name: 'British 2nd Division, west of Reutel'}
+    - {side: britain, type: infantry, at: [2.9833, 50.8447], width: 360, depth: 330, facing: 105, id: south-wales-borderers, name: 'South Wales Borderers, back from the château of Geluveld after dark'}
+    - {side: britain, type: infantry, at: [2.9812, 50.8402], width: 360, depth: 330, facing: 105, id: worcestershire-2nd, name: '2nd Worcestershire: 7 officers and 350 men charged to the château'}
+    - {side: britain, type: infantry, at: [2.978, 50.8345], width: 560, depth: 340, facing: 110, id: british-1st-division, name: 'British 1st Division at the Menin Road, after the loss of Geluveld'}
+    - {side: britain, type: infantry, at: [2.963, 50.8275], width: 1300, depth: 340, facing: 142, id: british-7th-division, name: 'British 7th Division, fallen back after the loss of Zandvoorde'}
+    - {side: britain, type: cavalry, at: [2.9055, 50.779], width: 1900, depth: 340, facing: 92, id: british-cavalry-corps, name: 'British Cavalry Corps, fighting on foot, from Wijtschate to Mesen'}
+    - {side: germany, type: infantry, at: [3.014, 50.844], width: 1800, depth: 380, facing: 262, id: xxvii-reserve-corps, name: German XXVII Reserve Corps}
+    - {side: germany, type: infantry, at: [2.989, 50.8215], width: 2000, depth: 380, facing: 318, id: xv-corps, name: 'German XV Corps, going on from Zandvoorde against Geluveld'}
+    - {side: germany, type: infantry, at: [2.9365, 50.7965], width: 1500, depth: 380, facing: 292, id: ii-bavarian-corps, name: II Bavarian Corps}
+    - {side: germany, type: infantry, at: [2.9245, 50.782], width: 900, depth: 340, facing: 280, id: bavarian-reserve-division-6th, name: '6th Bavarian Reserve Division, in the line on 31 October'}
+    - {side: germany, type: infantry, at: [2.929, 50.766], width: 1500, depth: 380, facing: 270, id: division-26th, name: German 26th (Württemberg) Division}
+  arrows:
+    - {side: germany, path: [[3.023, 50.831], [3.011, 50.8285], [2.9988, 50.8333]], width: 190, id: xxvii-reserve-corps-attack, name: 'The XXVII Reserve Corps takes the crossroads, 29 October, and attacks Geluveld, 31 October'}
+    - {side: germany, path: [[3, 50.802], [2.991, 50.807], [2.9822, 50.8122]], width: 190, id: xv-corps-attack, name: 'The XV Corps takes Zandvoorde, 30 October'}
+    - {side: germany, path: [[2.964, 50.7985], [2.953, 50.8045], [2.9395, 50.8062]], width: 190, id: ii-bavarian-corps-attack, name: 'The II Bavarian Corps takes Hollebeke, 30 October'}
+    - {side: germany, path: [[2.925, 50.765], [2.913, 50.7645], [2.903, 50.7643]], width: 190, id: division-26th-attack, name: 'The 26th Division attacks Mesen, 30 and 31 October'}
+    - {side: britain, path: [[2.984, 50.848], [2.9895, 50.8445], [2.9925, 50.8385]], width: 150, id: worcestershire-charge, name: 'The 2nd Worcestershire charges to the château of Geluveld, 31 October'}
+  clashes:
+    - {at: [2.993, 50.838], size: 220}
+    - {at: [2.902, 50.7643], size: 260}
+markers: [gheluvelt, messines, wytschaete, polygon-wood, first-ypres-gheluvelt-fabeck, first-ypres-gheluvelt-fitzclarence, first-ypres-gheluvelt-lomax]

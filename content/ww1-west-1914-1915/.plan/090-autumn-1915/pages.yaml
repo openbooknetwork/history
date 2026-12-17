@@ -1,0 +1,92 @@
+- id: why-joffre-attacks-again
+  title: "Why Joffre Attacks Again"
+  date: "July – September 1915"
+  when: 1915-07
+  tells: >-
+    In the summer the Germans drive the Russians out of Poland and Galicia. Joffre plans a new double attack in
+    the West, in Champagne and in Artois with the British beside him, and Falkenhayn must bring divisions back
+    from the East before the blow he expects in Champagne.
+  rests_on:
+    ["090.1", "090.2", "090.3", "090.4", "090.5", "090.6", "090.7", "090.8", "090.9", "090.10", "090.11", "090.12",
+    "090.13", "090.14", "090.15", "090.17", "090.115"]
+  markers: [noyon-salient-1915, artois-attack, champagne-attack]
+  battles: []
+- id: second-champagne
+  title: "Champagne: the Second Position"
+  date: "From 25 September 1915"
+  when: 1915-09-25
+  tells: >-
+    From 25 September the French armies in Champagne take the German front position in places and are stopped at the
+    second position behind it, where wire still stands and German reserves come up. The page says that the end of
+    the battle is put on different days.
+  rests_on:
+    ["090.13", "090.14", "090.18", "090.19", "090.20", "090.21", "090.22", "090.23", "090.24", "090.25", "090.26",
+    "090.27", "090.28", "090.29", "090.30", "090.31", "090.32", "090.33", "090.34", "090.35", "090.36", "090.37",
+    "090.115"]
+  markers: [souain-1915, navarin-farm, tahure, main-de-massiges]
+  battles:
+    - id: second-champagne-1915
+      phases: false
+- id: third-artois
+  title: "Vimy Ridge Again"
+  date: "From 25 September 1915"
+  when: 1915-09-25
+  tells: >-
+    On the day of the attack in Champagne the French Tenth Army attacks Vimy Ridge again. It takes Souchez on the 26th,
+    reaches the highest point of the ridge with a few units on the 28th and does not keep the ridge.
+  rests_on:
+    ["090.38", "090.39", "090.40", "090.41", "090.42", "090.43", "090.44", "090.45", "090.46", "090.47", "090.48",
+    "090.49", "090.115", "090.116", "090.117", "090.118", "090.119", "090.120", "090.121"]
+  markers: [souchez-1915, vimy, bois-de-la-folie]
+  battles:
+    - id: third-artois-1915
+      phases: false
+- id: loos
+  title: "The British at Loos"
+  date: "25 September 1915"
+  when: 1915-09-25
+  tells: >-
+    Beside the French the British First Army of Haig is to attack at Loos, with gas and with two new divisions of the
+    reserve behind: the armies, the ground and what hangs on the day. The phase pages tell the fighting.
+  rests_on:
+    ["090.38", "090.40", "090.50", "090.52", "090.53", "090.54", "090.55", "090.56", "090.57", "090.58", "090.59",
+    "090.60", "090.122", "090.123", "090.124", "090.125", "090.126"]
+  markers: [loos, hulluch, hill-70-september-1915, grenay, noeux-les-mines, beuvry]
+  battles:
+    - id: loos-1915
+      phases: true
+- id: loos-the-gas-cloud
+  title: "Loos: the Gas Cloud"
+  date: "25 September 1915"
+  when: 1915-09-25
+  tells: >-
+    The British First Army attacks behind its own cloud of chlorine, the first British use of gas. In places the
+    gas blows back onto the British trenches, and by evening the troops are inside the German positions near Loos
+    and Hulluch.
+  phase_of: loos-1915
+  markers: []
+  battles: []
+- id: loos-the-reserves
+  title: "Loos: the Reserves"
+  date: "26 September – 13 October 1915"
+  when: 1915-09-26
+  tells: >-
+    The two new divisions of the reserve, the 21st and the 24th, come up after night marches, attack on 26
+    September and are thrown back. The fighting for the Hohenzollern Redoubt runs on to 13 October; the page
+    says that some sources end the battle on 8 October.
+  phase_of: loos-1915
+  markers: []
+  battles: []
+- id: haig-and-chantilly
+  title: "Haig and Chantilly"
+  date: "December 1915"
+  when: 1915-12
+  tells: >-
+    Sir John French gives up the command of the BEF and Haig takes it. The allies meet at Chantilly and agree to
+    attack together in 1916. The page closes the story with what the year cost each army, as each counted it, and
+    how little the line moved.
+  rests_on:
+    ["090.97", "090.98", "090.99", "090.100", "090.101", "090.102", "090.103", "090.104", "090.105", "090.106",
+    "090.108", "090.109", "090.110", "090.111", "090.112", "090.113", "090.114"]
+  markers: [chantilly-1915, somme-plan, artois-line, champagne-line]
+  battles: []

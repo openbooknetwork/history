@@ -1,0 +1,20 @@
+lnglat: [4.867, 50.464]
+name: "Siege of Namur"
+date: "20 – 25 August 1914"
+result: "German victory"
+source: https://en.wikipedia.org/wiki/Siege_of_Namur_(1914)
+default_language: en
+images: [namur-fort-ruins-1914]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  belgium: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Max von Gallwitz", "Karl von Bülow"]
+    strength: "Tyng: about 107,000"
+  - name: "Belgium"
+    color: belgium
+    commanders: ["Augustin Michel"]
+    strength: "Tyng: about 37,000; Belgian report: three French battalions join on 22 August"
+    casualties: "Edmonds: 5,500 in the withdrawal"

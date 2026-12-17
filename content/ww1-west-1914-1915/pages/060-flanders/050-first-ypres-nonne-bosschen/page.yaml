@@ -1,0 +1,40 @@
+# Written by content/ww1-west-1914-1915/.plans/first-ypres-1914.mjs. Change it there and run it again.
+title: "First Ypres: Nonne Bosschen"
+date: "11 November 1914"
+when: 1914-11-11
+zones: [germany-winter-1914, france-winter-1914, belgium-winter-1914]
+routes: []
+sources:
+  - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. II, 1925"
+  - "O. Schwink, Ypres 1914: An Official Account Published by Order of the German General Staff, tr. 1919"
+  - "Sir John French, 1914, 1919"
+bbox: [2.908, 50.795, 3.014, 50.862]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.88281, 50.86042], [2.87988, 50.85695], [2.87395, 50.85174], [2.87929, 50.8367], [2.88823, 50.82161], [2.90299, 50.81919], [2.90827, 50.816], [2.92252, 50.81181], [2.93654, 50.81313], [2.94262, 50.80812], [2.96629, 50.78675], [2.97172, 50.78258], [2.99455, 50.76955], [2.9984, 50.76336]], width: 60, id: comines-canal, name: The Ypres–Comines canal}
+  works:
+    - {side: neutral, width: 30, id: menin-road, name: 'The Menin Road, from Ypres to Menen', path: [[2.889, 50.8515], [2.911, 50.8497], [2.943, 50.8462], [2.9615, 50.8437], [2.975, 50.8403], [2.9944, 50.8345], [3.01, 50.828], [3.04, 50.818]]}
+  units:
+    - {side: france, type: infantry, at: [2.93, 50.8255], width: 1000, depth: 220, facing: 155, id: french-at-the-canal, name: 'French troops, north of the canal'}
+    - {side: britain, type: infantry, at: [2.948, 50.831], width: 1200, depth: 220, facing: 148}
+    - {side: britain, type: infantry, at: [2.966, 50.8375], width: 1100, depth: 220, facing: 125, id: british-ii-corps-part, name: 'Part of the British II Corps, at the Menin Road'}
+    - {side: britain, type: infantry, at: [2.9755, 50.8433], width: 420, depth: 180, facing: 115, id: guards-brigade-1st, name: 'British 1st (Guards) Brigade under FitzClarence, about 300 men left in the evening'}
+    - {side: britain, type: infantry, at: [2.9725, 50.8473], width: 380, depth: 180, facing: 150, id: oxfordshire-light-infantry, name: 'Oxfordshire Light Infantry, south of the wood after its charge'}
+    - {side: britain, type: infantry, at: [2.9895, 50.8478], width: 950, depth: 200, facing: 172, id: british-2nd-division, name: 'British 2nd Division, along the south edge of Polygon Wood'}
+    - {side: britain, type: artillery, at: [2.96, 50.853], width: 800, depth: 220, facing: 120, id: british-guns, name: 'British guns, from near Hooge to behind Polygon Wood'}
+    - {side: germany, type: infantry, at: [3.002, 50.8415], width: 800, depth: 260, facing: 335, id: reserve-division-54th, name: German 54th Reserve Division}
+    - {side: germany, type: infantry, at: [2.9885, 50.8395], width: 800, depth: 260, facing: 300, id: guard-division, name: Guard Division under Winckler}
+    - {side: germany, type: infantry, at: [2.98, 50.8315], width: 900, depth: 260, facing: 305, id: german-4th-division, name: 'German 4th Division, in Plettenberg’s corps'}
+    - {side: germany, type: infantry, at: [2.961, 50.82], width: 1900, depth: 280, facing: 330, id: xv-corps, name: 'German XV Corps, between the canal and the Menin Road'}
+    - {side: germany, type: infantry, at: [2.927, 50.802], width: 1500, depth: 300, facing: 310, id: fabeck-group, name: 'Fabeck’s divisions, south of the canal'}
+  arrows:
+    - {side: germany, path: [[2.9855, 50.842], [2.9803, 50.8458], [2.9752, 50.8498]], width: 150, id: guard-division-attack, name: 'The Guard breaks in as far as the wood of Nonne Bosschen, morning'}
+    - {side: germany, path: [[2.977, 50.833], [2.9725, 50.8352]], width: 110, id: german-4th-division-attack, name: The 4th Division attacks at the Menin Road and is stopped}
+    - {side: germany, path: [[2.958, 50.823], [2.9535, 50.828]], width: 110, id: xv-corps-attack, name: The XV Corps attacks north of the canal}
+    - {side: germany, path: [[2.9998, 50.8432], [2.9962, 50.8453]], width: 100, id: reserve-division-54th-attack, name: The 54th Reserve Division attacks Polygon Wood and does not get in}
+    - {side: britain, path: [[2.9655, 50.856], [2.969, 50.8525], [2.9718, 50.8486]], width: 120, id: oxfordshire-charge, name: 'The Oxfordshire Light Infantry charges through the wood, afternoon'}
+  clashes:
+    - {at: [2.9712, 50.8358], size: 170}
+    - {at: [2.995, 50.846], size: 150}
+markers: [nonne-bosschen, first-ypres-nonne-bosschen-polygon-wood, first-ypres-nonne-bosschen-fitzclarence, first-ypres-nonne-bosschen-winckler, first-ypres-nonne-bosschen-plettenberg, first-ypres-nonne-bosschen-linsingen, first-ypres-nonne-bosschen-fabeck]

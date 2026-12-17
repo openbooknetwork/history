@@ -1,0 +1,50 @@
+# battles.yaml of section 010: the fact checker and the battle agents read it. Each battle has a card alone. A count
+# that stands in a Wikipedia article is given by the author the article cites for it.
+- id: liege-1914
+  page: liege
+  phases: false
+  name: "Battle of Liège"
+  date: "5 – 16 August 1914"
+  site: Liège
+  sides:
+    - name: Germany
+      family: germany
+      commanders: ["Otto von Emmich", "Erich Ludendorff", "Karl von Einem"]
+      strength: "The force of the first attack. Strachan: about 59,800 men with 100 guns; Zuber: 28,900 to 31,200 with 140 guns"
+    - name: Belgium
+      family: belgium
+      commanders: ["Gérard Leman"]
+      strength: "Humphries and Maker: about 30,000 men; Zuber: 32,000 with 280 guns"
+  outcome: "German victory; the city is entered on 7 August and the last forts give up on 16 August"
+- id: mulhouse-1914
+  page: mulhouse
+  phases: false
+  name: "Battle of Mulhouse"
+  date: "7 – 10 August 1914"
+  site: Mulhouse
+  sides:
+    - name: France
+      family: france
+      commanders: ["Louis Bonneau"]
+    - name: Germany
+      family: germany
+      commanders: ["Josias von Heeringen"]
+  outcome: "German victory; the French take the town on 8 August, lose it by the 10th and fall back towards Belfort"
+- id: sarrebourg-morhange-1914
+  page: sarrebourg-and-morhange
+  phases: false
+  name: "Battles of Sarrebourg and Morhange"
+  date: "20 August 1914"
+  site: between Morhange and Sarrebourg
+  sides:
+    - name: Germany
+      family: germany
+      commanders: ["Crown Prince Rupprecht of Bavaria", "Josias von Heeringen"]
+      strength: "Edmonds: 345,000, with the troops in Upper Alsace"
+      casualties: "German army report of January 1915: 219 officers and 5,823 other ranks buried on the field"
+    - name: France
+      family: france
+      commanders: ["Édouard de Castelnau", "Augustin Dubail"]
+      strength: "Edmonds: about 456,000"
+      casualties: "The same report: 222 officers and 11,642 other ranks buried on the field. Deutsches Historisches Museum: over 10,000 taken prisoner, 20 to 22 August"
+  outcome: "German victory; both French armies retreat"

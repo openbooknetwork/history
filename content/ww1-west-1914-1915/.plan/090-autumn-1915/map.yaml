@@ -1,0 +1,190 @@
+# map.yaml of 090 autumn-1915: the cartographer and the map auditor read it. By page id.
+# Every page draws five zones, one of each family, as the map design's notes ask. The points under `what` are
+# approximate: look each place up before you draw it. No marker id here stands on two pages.
+why-joffre-attacks-again:
+  bbox: [1.6, 48.8, 5.4, 50.9]
+  zones: [germany-summer-1915, france-summer-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  markers:
+    noyon-salient-1915:
+      name: Noyon salient
+      what: "Three German armies hold this bulge of the front. About 49.58 N 3.00 E"
+      basis: sourced
+      why: "The point is the town of Noyon, which gives the bulge its name (090.5)."
+      rank: 1
+    artois-attack:
+      name: Artois
+      what: "The second attack: French, with the British beside them. About 50.35 N 2.78 E"
+      basis: reconstruction
+      why: "Edmonds gives the front, Arras to the La Bassée canal (p. 134). The point is near its middle."
+    champagne-attack:
+      name: Champagne
+      what: "The main attack, by the French alone. About 49.20 N 4.50 E"
+      basis: reconstruction
+      why: "Edmonds gives the front, east of Reims from Prosnes to Ville-sur-Tourbe. The point is near its middle."
+  unmarked:
+    Warsaw: "in the East, off the story's map: a name in the text alone"
+    Galicia: "in the East, off the story's map"
+    Russian Poland: "in the East, off the story's map"
+    Loos: "named once as the ground Haig does not want; the page loos marks it"
+    Vimy Ridge: "named once as the reason the weight moves to Champagne; third-artois marks it"
+    Chantilly: "only the meeting of 7 July, which settles nothing; haig-and-chantilly marks it"
+    Belgium: "where two corps from the East arrive; no source read gives their stations, so there is no route"
+second-champagne:
+  bbox: [4.36, 49.11, 4.88, 49.32]
+  zones: [germany-summer-1915, france-summer-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  routes:
+    - id: french-1915-navarin
+      family: france
+      stations: [Souain, the Navarin farm]
+      passage: "Falkenhayn, General Headquarters, p. 168 (the Souain to Somme-Py road); La Grande Encyclopédie, p.
+          2791"
+      basis: reconstruction
+      why: >-
+        Falkenhayn puts the French attack on and east of the Souain to Somme-Py road, and the Encyclopédie has it
+        stopped at the Navarin farm on that road. The arrow follows the road and ends in front of the farm, on the
+        French side.
+    - id: french-1915-tahure
+      family: france
+      stations: [Perthes-lès-Hurlus, Tahure]
+      passage: "Edmonds, Military Operations 1915, vol. II, p. 371 n. 1; La Grande Encyclopédie, p. 2791"
+      basis: reconstruction
+      why: >-
+        The centre of the Second Army takes Tahure on 6 October, and the hill behind it stays German. Perthes is on
+        the line fortified since 1914; no source read gives the units' road, so the arrow is straight and ends in
+        the village.
+  markers:
+    souain-1915:
+      name: Souain
+      what: "The French attack along the road north and east of it. About 49.19 N 4.54 E"
+      basis: sourced
+    navarin-farm:
+      name: Navarin farm
+      what: "The German second position holds here. About 49.22 N 4.54 E"
+      basis: sourced
+    tahure:
+      name: Tahure
+      what: "The French take the village on 6 October. About 49.23 N 4.63 E"
+      basis: sourced
+    main-de-massiges:
+      name: Main de Massiges
+      what: "A hill in the German line since 1914. About 49.19 N 4.75 E"
+      basis: sourced
+  unmarked:
+    the hill of Tahure: "just behind the village, which is marked; named as the place the French are stopped"
+    Massiges: "the village under the Main de Massiges, which is marked"
+    Reims: "named only as the west end of the German Third Army's front; off the frame"
+    Perthes-lès-Hurlus: "the start of an arrow; first-champagne marks it"
+third-artois:
+  bbox: [2.72, 50.356, 2.805, 50.404]
+  zones: [germany-summer-1915, france-summer-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  routes:
+    - id: french-1915-souchez
+      family: france
+      stations: [Souchez, the Bois de Givenchy]
+      passage: "Edmonds, Military Operations 1915, vol. II, p. 269 and p. 347"
+      basis: reconstruction
+      why: >-
+        Edmonds gives an advance of about half a mile on 26 September, past the Souchez stream and almost to the
+        wood. The start is the line of 24 September in front of Souchez, as germany-summer-1915 draws it.
+    - id: french-1915-vimy
+      family: france
+      stations: [the French line west of the Bois de la Folie, the Bois de la Folie, Point 140]
+      passage: "Edmonds, Military Operations 1915, vol. II, p. 365 and its n. 1"
+      basis: reconstruction
+      why: >-
+        Edmonds puts the south of the wood 2,000 yards from the old French line and has part of the 6th Division
+        reach Point 140 on 28 September. The way between the two is inferred.
+  markers:
+    vimy:
+      name: Vimy Ridge
+      what: "A few French units reach its top on 28 September. About 50.38 N 2.77 E"
+      basis: reconstruction
+      why: "The point is Point 140, the highest of the ridge by Edmonds. Find it by the height of the ridge."
+    souchez-1915:
+      name: Souchez
+      what: "The French take the village on 26 September. About 50.39 N 2.74 E"
+      basis: sourced
+    bois-de-la-folie:
+      name: the Bois de la Folie
+      what: "The French have the south of the wood by the morning of 28 September. About 50.369 N 2.784 E"
+      basis: reconstruction
+      why: "Edmonds puts the south of the wood 2,000 yards from the old French line, and a mile west of Vimy (p. 365)."
+  unmarked:
+    Arras: "south of the frame: the attack reached as far, and gained nothing there"
+    Douai: "the far aim in the plain behind the ridge, outside the frame"
+    Petit Vimy: "named in no text the page needs; under Vimy Ridge"
+    the Bois de Givenchy: "the end of an arrow, half a mile from Souchez"
+    Point 140: "the top of Vimy Ridge, where the marker of the ridge stands"
+loos:
+  bbox: [2.555, 50.435, 2.85, 50.545]
+  zones: [germany-summer-1915, france-summer-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  routes:
+    - id: british-21st-division-1915
+      family: britain
+      stations: [Place à Bruay, Labuissière, Four à Chaux, Nœux-les-Mines]
+      passage: "Edmonds, Military Operations 1915, vol. II, p. 277 and its n. 1"
+      basis: sourced
+      why: "Place à Bruay is a mile north-east of Bruay, Four à Chaux south of Houchin. Page 170 swaps the two
+          divisions."
+    - id: british-24th-division-1915
+      family: britain
+      stations: [north-west corner of Béthune, western and southern suburbs of Béthune, Beuvry]
+      passage: "Edmonds, Military Operations 1915, vol. II, p. 277"
+      basis: sourced
+  markers:
+    loos:
+      name: Loos
+      what: "A mining village in the German front position. About 50.46 N 2.79 E"
+      basis: sourced
+    hulluch:
+      name: Hulluch
+      what: "A village by the Lens to La Bassée road. About 50.49 N 2.82 E"
+      basis: sourced
+    hill-70-september-1915:
+      name: Hill 70
+      what: "A bare knoll behind the German front. About 50.46 N 2.82 E"
+      basis: sourced
+    grenay:
+      name: Grenay
+      what: "The south end of the British front. About 50.45 N 2.74 E"
+      basis: sourced
+    noeux-les-mines:
+      name: Nœux-les-Mines
+      what: "The 21st Division is to be here by dawn. About 50.48 N 2.66 E"
+      basis: sourced
+    beuvry:
+      name: Beuvry
+      what: "The 24th Division is to be here by dawn. About 50.52 N 2.68 E"
+      basis: sourced
+  unmarked:
+    Lens: "named only for the road; the page has its seven icons"
+    La Bassée: "named only for the road and the canal"
+    the La Bassée canal: "named only as the north end of the British front"
+    Vimy Ridge: "south of the frame; the page before marks it"
+    Lillers: "named at most as the area where the reserve is kept; off the frame"
+haig-and-chantilly:
+  bbox: [1.5, 48.4, 5.6, 51.2]
+  zones: [germany-autumn-1915, france-autumn-1915, belgium-ridges-1915, britain-1914, neutral-1914]
+  markers:
+    chantilly-1915:
+      name: Chantilly
+      what: "The allies meet here, 6 to 8 December 1915. About 49.19 N 2.47 E"
+      basis: sourced
+      rank: 1
+    somme-plan:
+      name: Somme
+      what: "The French and the British are to attack here in 1916. About 49.95 N 2.82 E"
+      basis: reconstruction
+      why: "The sources name the Somme and no place on it. The point is where the front of 1915 crosses the river."
+    artois-line:
+      name: Artois
+      what: "The front has moved about 3 km in the year. About 50.39 N 2.75 E"
+      basis: reconstruction
+      why: "Le Naour gives the 3 km and no place. The point is by Souchez, which the French took (090.44)."
+    champagne-line:
+      name: Champagne
+      what: "The front has moved about 5 km in the year. About 49.22 N 4.60 E"
+      basis: reconstruction
+      why: "Le Naour gives the 5 km and no place. The point is between the Navarin farm and Tahure."
+  unmarked:
+    Loos: "named once as the battle that costs Sir John French his command; the page loos marks it"

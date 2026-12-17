@@ -1,0 +1,52 @@
+- id: the-aisne
+  title: "Dug In on the Aisne"
+  date: "13 – 28 September 1914"
+  when: 1914-09-13
+  tells: >-
+    The Germans stop on the heights north of the Aisne and dig in; the BEF and the French cross the river, win
+    footings on the slopes and get no further. On 14 September Falkenhayn takes Moltke's place at the head of the
+    German armies.
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15", "050.16", "050.17", "050.18", "050.74"]
+  markers: [aisne, vailly, bourg, chemin-des-dames, craonne]
+  battles: [{ id: aisne-1914, phases: false }]
+- id: round-the-flank-in-picardy
+  title: "Round the Flank in Picardy"
+  date: "17 – 28 September 1914"
+  when: 1914-09-17
+  tells: >-
+    The French try to pass the open German flank north of the Oise, and each German corps that arrives blocks
+    them; the Germans try the same in turn. The line runs north past Roye, Péronne and Albert, and no one gets round.
+  rests_on: ["050.18", "050.19", "050.20", "050.21", "050.22", "050.23", "050.24", "050.25", "050.26", "050.27", "050.28", "050.29"]
+  markers: [noyon, lassigny, roye, chaulnes, peronne, albert, thiepval]
+  battles: []
+- id: antwerp
+  title: "The Fall of Antwerp"
+  date: "28 September – 10 October 1914"
+  when: 1914-09-28
+  tells: >-
+    The German heavy guns break the forts south of Antwerp and the attack crosses the Nete; British naval troops
+    come too late to hold it; the Belgian field army leaves west for the coast, and the city gives up on 10 October.
+  rests_on: ["050.30", "050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40", "050.41", "050.42", "050.43", "050.44", "050.45", "050.46", "050.47", "050.48", "050.49", "050.50", "050.51"]
+  markers: [antwerp-city, fort-sint-katelijne-waver, fort-walem, lier, schoonaarde, ghent]
+  battles: [{ id: antwerp-1914, phases: false }]
+- id: arras-and-the-move-north
+  title: "Arras, Lens and the Move North"
+  date: "1 – 11 October 1914"
+  when: 1914-10-01
+  tells: >-
+    The race reaches Artois: the French hold Arras, the Germans take Lens and a footing on the Lorette Spur, and
+    German cavalry rides for the coast and fails; the BEF leaves the Aisne by rail for Flanders, on the left of the
+    French.
+  rests_on: ["050.52", "050.53", "050.54", "050.55", "050.56", "050.59", "050.60", "050.61", "050.62"]
+  markers: [arras, lens, lorette-spur, lille, bethune, abbeville, hazebrouck]
+  battles: []
+- id: to-the-yser
+  title: "To the Yser and the Sea"
+  date: "11 – 19 October 1914"
+  when: 1914-10-11
+  tells: >-
+    The Belgian army falls back by Ostend to the Yser and the British 7th Division reaches Ypres; Lille falls to the
+    Germans; by about 19 October the last open ground, from Diksmuide to the sea at Nieuwpoort, is held.
+  rests_on: ["050.20", "050.21", "050.51", "050.57", "050.58", "050.63", "050.64", "050.65", "050.66", "050.67", "050.68", "050.69", "050.70", "050.71", "050.72", "050.73"]
+  markers: [ostend, bruges, yser, diksmuide, nieuwpoort, ypres]
+  battles: []

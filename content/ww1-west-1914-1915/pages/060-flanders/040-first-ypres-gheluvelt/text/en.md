@@ -1,0 +1,9 @@
+In the last days of October 1914 the German high command forms a new army group under [Max von Fabeck](@first-ypres-gheluvelt-fabeck), with more than 250 heavy guns. It is to break through south-east of Ypres. The British I Corps holds the line there, past [Geluveld](@gheluvelt) (then Gheluvelt) to Zandvoorde. From Zandvoorde by [Mesen](@messines) (then Messines) to the Douve stands the Cavalry Corps, fighting on foot.
+
+On the 29th, in thick fog, the Germans take the crossroads on the Menin Road east of Geluveld. On the 30th Fabeck attacks. His troops take Zandvoorde and Hollebeke, but on the ridge between Mesen and [Wijtschate](@wytschaete) (then Wytschaete) they are thrown back.
+
+On the 31st Geluveld is attacked from the east and the south. The British before it have 2,000 men at most. Their line breaks, and the village is lost. Early that afternoon a shell hits the château at Hooge, where the staffs of two divisions have met. It kills several officers and mortally wounds [General Lomax](@first-ypres-gheluvelt-lomax) of the 1st Division.
+
+North of the village the South Wales Borderers still hold the grounds of Geluveld’s own château. [General FitzClarence](@first-ypres-gheluvelt-fitzclarence) of the 1st (Guards) Brigade sends the 2nd Worcestershire to them from the corner of [Polygon Wood](@polygon-wood). Three companies, 7 officers and 350 men, charge over open ground under shellfire. They reach the Borderers, and the Germans there are stopped. Whether the village itself is retaken is disputed.
+
+After dark the British give Geluveld up and draw back to a line about 550 m west of it. The Menin Road to Ypres stays shut. The main German effort of the day falls further south, on the ridge from Mesen to the canal, which Fabeck holds to be decisive. That night Mesen is still British.

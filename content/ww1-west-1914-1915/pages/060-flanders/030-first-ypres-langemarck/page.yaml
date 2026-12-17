@@ -1,0 +1,37 @@
+# Written by content/ww1-west-1914-1915/.plans/first-ypres-1914.mjs. Change it there and run it again.
+title: "First Ypres: Langemarck"
+date: "21–24 October 1914"
+when: 1914-10-21
+zones: [germany-langemarck-1914, france-yser-1914, belgium-langemarck-1914]
+routes: []
+sources:
+  - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. II, 1925"
+  - "O. Schwink, Ypres 1914: An Official Account Published by Order of the German General Staff, tr. 1919"
+  - "Sir John French, 1914, 1919"
+  - "L. Grawe, \"Langemarck Myth\", 1914-1918-online"
+bbox: [2.8, 50.82, 3.06, 50.955]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[2.88473, 50.85818], [2.87065, 50.87653], [2.87153, 50.8856], [2.86873, 50.89207], [2.86276, 50.8961], [2.85523, 50.90027], [2.85128, 50.90484], [2.84715, 50.91754], [2.84255, 50.92129], [2.83877, 50.92576], [2.83727, 50.92923], [2.83237, 50.9357], [2.83087, 50.94007], [2.82681, 50.94598], [2.82759, 50.95]], width: 70, id: yser-canal, name: The canal from Ypres to the Yser}
+    - {path: [[2.88281, 50.86042], [2.87988, 50.85695], [2.87395, 50.85174], [2.87929, 50.8367], [2.88823, 50.82161], [2.90299, 50.81919], [2.90827, 50.816], [2.92252, 50.81181], [2.93654, 50.81313], [2.94262, 50.80812], [2.96629, 50.78675], [2.97172, 50.78258], [2.99455, 50.76955], [2.9984, 50.76336]], width: 60, id: comines-canal, name: The Ypres–Comines canal}
+  works:
+    - {side: neutral, width: 30, id: menin-road, name: 'The Menin Road, from Ypres to Menen', path: [[2.889, 50.8515], [2.911, 50.8497], [2.943, 50.8462], [2.9615, 50.8437], [2.975, 50.8403], [2.9944, 50.8345], [3.01, 50.828], [3.04, 50.818]]}
+  units:
+    - {side: france, type: cavalry, at: [2.8345, 50.9105], width: 1500, depth: 400, facing: 65, id: de-mitry-cavalry, name: 'French cavalry under de Mitry, west of the canal'}
+    - {side: britain, type: infantry, at: [2.896, 50.9175], width: 2400, depth: 400, facing: 22, id: british-1st-division, name: 'British 1st Division under Lomax, from Langemark along the road to Bikschote'}
+    - {side: france, type: infantry, at: [2.96, 50.896], width: 4400, depth: 450, facing: 42, id: french-ix-corps, name: 'French IX Corps, in the line from the evening of 23 October'}
+    - {side: britain, type: infantry, at: [2.9945, 50.863], width: 1400, depth: 400, facing: 85, id: british-2nd-division, name: 'British 2nd Division, between Zonnebeke and Polygon Wood'}
+    - {side: britain, type: infantry, at: [3.001, 50.837], width: 1700, depth: 400, facing: 95, id: british-7th-division, name: 'British 7th Division, from Reutel to before Geluveld'}
+    - {side: germany, type: infantry, at: [2.883, 50.94], width: 3000, depth: 500, facing: 188, id: xxiii-reserve-corps, name: German XXIII Reserve Corps}
+    - {side: germany, type: infantry, at: [2.958, 50.9215], width: 3400, depth: 500, facing: 222, id: xxvi-reserve-corps, name: German XXVI Reserve Corps}
+    - {side: germany, type: infantry, at: [3.029, 50.855], width: 2800, depth: 500, facing: 265, id: xxvii-reserve-corps, name: 'German XXVII Reserve Corps, between Zonnebeke and Beselare'}
+  arrows:
+    - {side: france, path: [[2.872, 50.9235], [2.858, 50.9205], [2.841, 50.9165]], width: 200, id: de-mitry-withdrawal, name: 'The French cavalry goes back over the canal, 21 October', style: dashed}
+    - {side: france, path: [[2.905, 50.86], [2.928, 50.873], [2.951, 50.889]], width: 220, id: french-ix-corps-march, name: 'The French IX Corps comes up through Ypres, from 23 October'}
+    - {side: germany, path: [[2.882, 50.9365], [2.88, 50.9315], [2.8785, 50.9262]], width: 220, id: xxiii-reserve-corps-attack, name: 'The XXIII Reserve Corps takes the Kortekeer inn, 22 October, and loses it the next day'}
+    - {side: germany, path: [[2.942, 50.925], [2.933, 50.9215], [2.9245, 50.917]], width: 220, id: xxvi-reserve-corps-attack, name: 'The XXVI Reserve Corps attacks Langemark, 22 and 23 October'}
+    - {side: germany, path: [[3.024, 50.851], [3.009, 50.8497], [2.993, 50.85]], width: 220, id: xxvii-reserve-corps-attack, name: 'The XXVII Reserve Corps breaks into Polygon Wood, 24 October, and is driven out'}
+  clashes:
+    - {at: [2.9232, 50.9162], size: 320}
+markers: [langemarck, bixschoote, zonnebeke, first-ypres-langemarck-polygon-wood, first-ypres-langemarck-lomax, first-ypres-langemarck-haig, first-ypres-langemarck-de-mitry]

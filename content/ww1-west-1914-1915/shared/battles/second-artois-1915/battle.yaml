@@ -1,0 +1,21 @@
+lnglat: [2.745, 50.372]   # on the Arras–Souchez road, which XXXIII Corps crossed on 9 May
+name: "Second Battle of Artois"
+date: "9 May – June 1915"
+result: "The French take the Lorette spur; Vimy Ridge stays German"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Artois
+images: [petain-1915]
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Ferdinand Foch", "Victor d'Urbal", "Philippe Pétain"]
+    strength: "Edmonds: 18 divisions and 3 cavalry divisions"
+    casualties: "French official account, in Edmonds: about 102,500, of whom some 35,000 killed"
+  - name: "Germany"
+    color: germany
+    commanders: ["Crown Prince Rupprecht of Bavaria"]
+    strength: "Edmonds: 4 divisions on 9 May, 13 by 15 May"
+    casualties: "Edmonds: 49,446"

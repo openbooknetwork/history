@@ -1,0 +1,9 @@
+On 11 November 1914 twelve and a half German divisions attack on the 14 km from Mesen (then Messines) to [Polygon Wood](@first-ypres-nonne-bosschen-polygon-wood). South of the Ypres–Comines canal stand the divisions of [Max von Fabeck](@first-ypres-nonne-bosschen-fabeck). North of it [Alexander von Linsingen](@first-ypres-nonne-bosschen-linsingen) leads a second army group. He has the XV Corps and, at the Menin Road, a fresh corps under [Karl von Plettenberg](@first-ypres-nonne-bosschen-plettenberg): the 4th Division and the Guard Division of [General Winckler](@first-ypres-nonne-bosschen-winckler). Facing them are the British I Corps, part of the II Corps, and French troops on both sides of the British.
+
+After a heavy bombardment the German infantry comes on in the morning fog. Almost everywhere it is stopped. North of the Menin Road, next to Polygon Wood, stands the 1st (Guards) Brigade of [General FitzClarence](@first-ypres-nonne-bosschen-fitzclarence), little more than 800 men. Here two regiments of the Prussian Guard break the line. They get about 900 m behind it, into the wood of [Nonne Bosschen](@nonne-bosschen).
+
+On the far side of the wood they meet the British guns, which drive them back among the trees. In the afternoon the Oxfordshire Light Infantry charges through the wood from the north-west and clears it.
+
+By one story the Prussian Guard alone was trusted with breaking the British line that day. The German orders name its one division beside many others.
+
+By evening the line is closed again. The Germans keep some of the front trenches and have not broken through, and Ypres is still in allied hands. The Guards Brigade has about 300 men left. FitzClarence means to win his trenches back in the dark. He goes forward to look at the ground, and a rifle bullet kills him.

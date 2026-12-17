@@ -1,0 +1,9 @@
+On the morning of 9 May 1915, to support the French attack in Artois, Sir Douglas Haig's British First Army makes a new try for [Aubers Ridge](@aubers-ridge-may-1915). It attacks in two places about 5.5 km apart, on either side of [Neuve Chapelle](@neuve-chapelle-may-1915): from a road called the Rue du Bois, and towards [Fromelles](@fromelles-1915).
+
+The guns fire for only forty minutes. Haig hopes to surprise the Germans, and he is short of heavy guns and shells. Many of the shells he has are faulty, and the German machine guns, hidden low in strong defences, are still there when the infantry goes forward. Men are shot on the ladders as they climb out of their trenches. Near Fromelles two mines blow open the German front, but the men who get through are cut off by fire behind them. By 3 a.m. the next day the British are back in their own lines, with more than 11,000 men lost. The Germans feel safe enough to send two divisions from here to fight the French.
+
+Joseph Joffre, the French commander-in-chief, and Ferdinand Foch, his general in Artois, press for another attack. This time Haig does as the French do. His guns fire for about sixty hours, and his men have a nearer goal, a road about 1 km ahead. They attack at [Festubert](@festubert-1915) on 15 May, at 11:30 p.m., the first British night attack of the war. The next night the Germans draw back just over 1 km to a new line, and hold it. Sir John French, the British commander-in-chief, gives up the offensive on 25 May with almost no shells in reserve, though the battle's official dates run to the 27th. Festubert has cost about 16,600 men.
+
+By then the shells are a quarrel at home. On 14 May *The Times* writes that men died in vain at Aubers Ridge because more shells were needed. The quarrel helps to bring down Britain's Liberal government. On 25 May the prime minister, H. H. Asquith, forms a coalition, and David Lloyd George gets a new Ministry of Munitions.
+
+@image munitions-1915

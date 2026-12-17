@@ -1,0 +1,54 @@
+- id: the-guns-at-namur
+  title: "The Guns at Namur"
+  date: "20 – 25 August 1914"
+  when: 1914-08-20
+  tells: >-
+    On 20 and 21 August German troops kill about 260 civilians at Andenne and Seilles, on the Meuse below Namur.
+    From the 21st the German siege guns fire on the ring of nine forts round Namur, and by the evening of the 23rd
+    five are in ruins. The Belgian 4th Division leaves the fortress that night and goes south to join the French,
+    and the last forts give up on the 25th.
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11",
+    "020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.18", "020.19", "020.20", "020.21", "020.22",
+    "020.23"]
+  markers: [namur-siege, fort-cognelee, fort-marchovelette, fort-maizeret, fort-suarlee, andenne]
+  battles: [{ id: namur-1914, phases: false }]
+- id: into-the-ardennes
+  title: "Into the Ardennes"
+  date: "21 – 23 August 1914"
+  when: 1914-08-21
+  tells: >-
+    The French Third and Fourth Armies march north into the forests of the Belgian Ardennes and on 22 August run
+    into the German Fourth and Fifth Armies in fog. They are beaten village by village; at Rossignol the 3rd
+    Colonial Division is surrounded and destroyed. By the end of the 23rd both armies are back where they began,
+    all but two corps on the northern flank, with very heavy loss.
+  rests_on: ["020.25", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.34",
+    "020.35", "020.36", "020.37", "020.38", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44", "020.79"]
+  markers: [rossignol, neufchateau, virton, longwy, bertrix, maissin]
+  battles: [{ id: ardennes-1914, phases: false }]
+- id: the-sambre
+  title: "Charleroi and the Sambre"
+  date: "21 – 23 August 1914"
+  when: 1914-08-21
+  tells: >-
+    In the angle of the Sambre and the Meuse, Bülow's German Second Army takes crossings of the Sambre from the
+    French Fifth Army of Lanrezac on 21 August and drives its centre back on the 22nd. On the 23rd Hausen's German
+    Third Army crosses the Meuse at Dinant, on Lanrezac's right flank, and that night he orders the retreat.
+    German troops kill more than 380 civilians at Tamines from the 21st to the 23rd, with a mass shooting on the
+    evening of the 22nd, and 674 at Dinant, nearly all on the 23rd.
+  rests_on: ["020.23", "020.45", "020.46", "020.47", "020.48", "020.49", "020.50", "020.51", "020.52", "020.53",
+    "020.54", "020.56", "020.57", "020.58", "020.59", "020.60", "020.61", "020.62", "020.74"]
+  markers: [charleroi, tamines, dinant, namur-given-up]
+  battles: [{ id: charleroi-1914, phases: false }]
+- id: mons
+  title: "Mons"
+  date: "23 August 1914"
+  when: 1914-08-23
+  tells: >-
+    The BEF fights its first battle along the canal at Mons against the German First Army of Kluck. Its II Corps
+    alone holds the canal, gives up the loop north of Mons in the afternoon, and goes back about three miles in the
+    evening and the night. About midnight the British learn that the French Fifth Army beside them is going back,
+    and Sir John French orders his own army back too.
+  rests_on: ["020.54", "020.63", "020.64", "020.65", "020.66", "020.67", "020.68", "020.69", "020.70", "020.71",
+    "020.72", "020.73", "020.74", "020.75", "020.76", "020.77", "020.78"]
+  markers: [mons, nimy, mons-canal, saint-ghislain, frameries]
+  battles: [{ id: mons-1914, phases: false }]

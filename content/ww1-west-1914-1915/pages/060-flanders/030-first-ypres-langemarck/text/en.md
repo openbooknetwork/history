@@ -1,0 +1,9 @@
+On 21 October 1914 [Sir Douglas Haig](@first-ypres-langemarck-haig)’s I Corps advances north-east from Ypres. The 1st Division of [General Lomax](@first-ypres-langemarck-lomax) goes through [Langemark](@langemarck) (then Langemarck), and the 2nd Division comes up on its right, north-west of [Zonnebeke](@zonnebeke). The new reserve corps of the German Fourth Army are coming the other way. Both sides mean to attack, and they run into each other. That afternoon the French cavalry of [Antoine de Mitry](@first-ypres-langemarck-de-mitry), on Haig’s left, is ordered back over the canal. With his flank open, Haig stops.
+
+On the 22nd the Germans attack. Near [Bikschote](@bixschoote) (then Bixschoote) they take the Kortekeer inn from the 1st Division in the evening, and lose it again the next day. At Langemark they come on from the north and the east. On the 23rd rifle fire stops a strong attack from the north, and one British battalion fires about 500 rounds a man. The village does not fall.
+
+The new corps mix volunteers, some of them pupils and students, with older reservists and militia. How many there are of each is disputed, and so is their singing. By a German account they storm the British line singing “Deutschland über alles”. By a British one the song is “The Watch on the Rhine”. Others doubt that they sing in the attack at all.
+
+From the evening of the 23rd the French IX Corps takes over the line north of Zonnebeke. The French now hold the northern half of the curve round Ypres, and the British the southern.
+
+On the 24th the German XXVII Reserve Corps breaks in past Reutel and enters [Polygon Wood](@first-ypres-langemarck-polygon-wood). The British 7th and 2nd Divisions drive it out the same day. By evening the attack of the new corps has failed, and the Fourth Army gives up the break-through here for the time.

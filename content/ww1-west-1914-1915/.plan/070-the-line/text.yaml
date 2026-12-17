@@ -1,0 +1,222 @@
+# text.yaml of section 070: the writer, the fact checker, the reviewer and the image finder read it.
+# Places take the form of names.yaml, with the form of 1914 once on a page in brackets: Nieuwpoort (then Nieuport),
+# Wijtschate (then Wytschaete), Sint-Elooi (then St Eloi).
+section:
+  years: "November 1914 – March 1915"
+  opens: >-
+    The section opens on 22 November 1914, as First Ypres ends. The reader has seen the armies try to pass each
+    other's flank from the Aisne to the sea, the Yser flooded, and the Germans fail to break through at Ypres. The
+    Germans hold nearly all of Belgium and a part of northern France. The allies hold Ypres and a corner of Belgium
+    behind the Yser.
+  introduces: [Karl von Einem as commander of the German Third Army, Clifton Stockwell, the British First and Second
+    Armies, Saint-Mihiel as a salient, the Noyon salient, Festubert, Givenchy, Cuinchy, Sint-Elooi,
+    Perthes-lès-Hurlus, Souain, Beauséjour, Massiges, Ploegsteert, Frelinghien, Rouge Banc]
+  hands_on: >-
+    In March 1915 the line stands almost where it stood in November. The Germans hold it on the defensive and have
+    sent divisions to the East. The BEF is now two armies, the First under Haig and the Second under Smith-Dorrien.
+    It is left unsettled how an attack can get through uncut wire, past the first trench and over the lines behind
+    it, with too few shells.
+  left_out:
+    - { event: "The daily sick of the two British armies in January 1915 (070.24)", why: "The knee-deep water tells the same thing, and the page has no room for a second figure." }
+    - { event: "The losses of the 7th and 8th Divisions on 18 and 19 December (070.32)", why: "The loss of one battalion at Wijtschate shows the cost; more figures would crowd the page." }
+    - { event: "The German VII Corps's own count for Givenchy (070.40)", why: "One side's claim, from a captured report, with no second source." }
+    - { event: "The prisoners and the German dead at Givenchy on 25 January (070.44)", why: "The scan reads 185 and Wikipedia, from the same page, 135: the figure is not sure." }
+    - { event: "The French corps of the first days in Champagne and the gaps in the wire under machine guns (070.55)", why: "It rests on Wikipedia alone. The attack of the Colonial Corps is told from Chemins de mémoire (070.56)." }
+    - { event: "The German counter-attacks of 30 December and of 7 to 8 January in Champagne (070.58)", why: "The days and places rest on Wikipedia alone. Lukasik has fierce counter-attacks, and the page tells those." }
+    - { event: "Perthes destroyed and joined to Souain (070.68)", why: "It is told of the whole war and of 1950, after the date of the page." }
+    - { event: "The truce beginning on Christmas Eve (070.70)", why: "It rests on Wikipedia alone. Edmonds and Sir John French have it begin on Christmas Day." }
+    - { event: "Brigadier-General Congreve's letter from near Neuve Chapelle (070.75)", why: "It rests on Wikipedia alone, which takes it from a newspaper." }
+    - { event: "No truce on this scale again, and the small attempt of Christmas 1915 (070.81)", why: "It looks past the date of the page." }
+pages:
+  one-line-to-the-sea:
+    account: >-
+      By 22 November 1914 the fighting in Flanders is over, and one unbroken front runs from the North Sea at
+      Nieuwpoort to the Swiss frontier. No open flank is left to go round: whoever wants to move has to go through.
+      The line is 700 kilometres long or more. It was not made in one day. From Belfort to La Bassée both sides were
+      settling into trenches by the middle of October, while the north still moved. Since the middle of September the
+      one change in the rest of the front has been Saint-Mihiel on the Meuse, which the Germans took on 24 September
+      and hold as a salient. Between Reims and Amiens their line bulges towards Paris, and its tip at Noyon is about
+      90 kilometres from the city.
+
+
+      What lies behind the line matters as much as the line. The Germans hold most of Belgium, 95 per cent of it by
+      one count, and the Belgian army keeps a corner behind the Yser. In France they hold Lille and the
+      part of the country that made much of its coal and iron before the war. The front cuts through the northern coalfield,
+      and at Béthune, on the allied side, the miners work under shelling.
+
+
+      Who holds what: the BEF has a front of about 34 kilometres from Givenchy to opposite Wijtschate, with French
+      troops on both sides of it. General Erich von Falkenhayn, chief of the German General Staff, decides to stand
+      on the defensive in France and sends divisions to the East, seven or eight of infantry and some cavalry. For
+      the French a large part of their own country is in enemy hands, so their army cannot sit still: end on that,
+      with no word of the attacks to come. The edge of the German zone in the Vosges and at the Swiss frontier is a
+      reconstruction, and the text says nothing of it.
+    files:
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "pp. 33 to 35, from the front at the coast to 'Beginning of trench warfare on the whole Western Front' (lines 1540 to 1670 of the file)" }
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210675-2015.210675.Military-Operations-djvu.txt.txt, read: "Ch. I, 'A Period of Recuperation', p. 4 (line 2865), and the Noyon salient, p. 67 (line 6700)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-raw-materials.txt, read: "A Shortage of Raw Materials" }
+      - { file: .references/defense.gouv.fr-memoires-ressources-historiques-premiere-guerre-mondiale-combattre-combats-fronts-23.txt, read: "the opening, to the end of 1914" }
+    passages:
+      - "Falkenhayn, General Headquarters, pp. 33 and 35"
+      - "Edmonds and Wynne, 1915, vol. I, pp. 4 and 67"
+      - "Edmonds, 1914, vol. II, on the front from Belfort to La Bassée and on St. Mihiel (070.4 and 070.5)"
+    disputes:
+      - { claim: "070.3", how: "the body says 700 kilometres or more, which is true for Le Naour's 700 and for the 475 miles of the British official history" }
+      - { claim: "070.10", how: "the body says much of the coal and iron and gives no share, since the counts for coal run from 40 to 75 per cent" }
+      - { claim: "070.16", how: "the body says seven or eight infantry divisions and some cavalry, with no number for the cavalry" }
+    sources:
+      - "Erich von Falkenhayn, General Headquarters 1914–1916 and its Critical Decisions"
+      - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I"
+      - "J. E. Edmonds, Military Operations, France and Belgium, 1914, vol. II"
+      - "Pierre Chancerel, \"Raw Materials\", 1914-1918-online"
+      - "Tom Simoens, \"Warfare 1914-1918 (Belgium)\", 1914-1918-online"
+      - "Jean-Yves Le Naour, \"1915. En finir avec les tranchées\", Chemins de mémoire"
+    images:
+      - { name: lille-occupied-1914, shows: "German soldiers in occupied Lille, autumn or winter of 1914" }
+  the-trenches:
+    account: >-
+      First what a trench line is, then what it does to an attack. Shells and rifle fire drive the infantry into the
+      ground. A trench system has a front trench behind barbed wire, more trenches behind it, and communication
+      trenches that join them. Falkenhayn's new rules end the German custom of a single line: several lines, joined
+      to one another, in two or more positions one behind the other. Few men are to hold the front trench, so that
+      shells kill fewer; they hold on until men from the rear come up, and lost ground is to be taken back. Near Ypres
+      the British watch the Germans dig line after line and put up more and more wire.
+
+
+      Most of the British front lies in the low meadows of the Lys, where clay keeps the water two feet or less below
+      the surface. The river rises seven feet. Some trenches are given up, and in others men stand knee-deep in mud
+      and water. In January a British field gun may fire four rounds a day.
+
+
+      The fights, in the order of their days, each in a sentence or two. On 23 November the Germans take 800 yards of
+      the Indian Corps's trenches east of Festubert; a counter-attack through the night wins them back, for 919 men
+      lost. On 14 December British and French troops attack Wijtschate, at Joffre's wish, and fail: the guns have not
+      cut the wire, and the 1st Gordon Highlanders lose 7 of their 9 officers and about 250 of 550 men. On 18 and 19
+      December six small attacks win trenches that mostly have to be given up within hours. On 20 December the
+      Germans fire ten small mines under the trenches before Givenchy and attack the Indian Corps, which has stood in
+      a Flanders winter without proper clothing for it. The British 1st Division is sent up by Béthune; by 22
+      December Givenchy and most of the lost ground are British again, at a cost to that division of 1,682 men, and
+      Haig's I Corps relieves the Indian Corps. At the end of December the BEF becomes two armies, the First under
+      Haig and the Second under Smith-Dorrien.
+
+
+      In January and February the fight is for the brickstacks at Cuinchy, south of the La Bassée canal: posts on a
+      railway embankment change hands on 1, 10 and 12 January. On 25 January the Germans attack on both banks. At
+      Givenchy a counter-attack at once wins the trenches back; at Cuinchy it comes late and fails. On 6 February the
+      4th (Guards) Brigade takes the brickstacks. On 14 March the Germans fire two mines at Sint-Elooi and take the
+      village and the Mound, a heap of earth with a good view. The village is won back that night, the Mound is not.
+
+
+      The body has room for about 300 words. Keep the trench system, the water, and the fights at Wijtschate, Givenchy
+      and Sint-Elooi; Festubert and Cuinchy take a sentence each, since both are marked. The attacks of 18 and 19
+      December, the two armies and the shells go first where room is short. The cost of Cuinchy and the British loss at
+      Sint-Elooi are in no source read: give none. The line of the route from Béthune to Givenchy is a reconstruction,
+      and the text says nothing of it.
+    files:
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210675-2015.210675.Military-Operations-djvu.txt.txt, read: "Ch. I, pp. 4 and 5 (line 2865) and pp. 15 to 23 (lines 3590 to 4100); ch. II, 'Winter Trench Warfare', pp. 27 to 31 (lines 4380 to 4620)" }
+      - { file: .references/archive.org-download-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt, read: "pp. 35 and 36, 'Beginning of trench warfare on the whole Western Front' (lines 1655 to 1700)" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "pp. 322 and 323, the attack of 14 December (line 14925), and pp. 327 and 328, Givenchy (line 15165)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-warfare-1914-1918-belgium.txt, read: "Refitting the Army. Defensive Thinking and Acting (1915-1916)" }
+    passages:
+      - "Edmonds and Wynne, 1915, vol. I, pp. 4, 5, 18 to 23 and 28 to 31"
+      - "Falkenhayn, General Headquarters, pp. 35 and 36"
+      - "Sir John French, 1914, pp. 322, 323, 327 and 328"
+    disputes:
+      - { claim: "070.82", how: "the body says that the attack does not take Wijtschate and what the Gordons lose. It does not say how far they got or who held the wood west of the village" }
+      - { claim: "070.36", how: "the body gives no day for the loss of Givenchy, and says that by 22 December the village is British again" }
+      - { claim: "070.16", how: "the divisions sent East are told on the page before; here a clause at most, with no number" }
+    sources:
+      - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I"
+      - "Erich von Falkenhayn, General Headquarters 1914–1916 and its Critical Decisions"
+      - "Sir John French, 1914"
+      - "Tom Simoens, \"Warfare 1914-1918 (Belgium)\", 1914-1918-online"
+      - "Claude Markovits, \"Indian Expeditionary Force\", 1914-1918-online"
+    images:
+      - { name: flooded-trench-winter-1914, shows: "British soldiers in a flooded trench in Flanders, winter of 1914 to 1915" }
+      - { name: indian-corps-trench-1914, shows: "Soldiers of the Indian Corps in or near the trenches in Flanders, autumn or winter of 1914 to 1915" }
+  first-champagne:
+    account: >-
+      The page tells the whole battle, since it has a card and no phase pages. General Joseph Joffre wants the Germans
+      off French soil. Their line bulges towards Paris in the Noyon salient, and he plans to strike both its shoulders,
+      in Artois and in Champagne, and break through. The attacks are also to keep the Germans from moving troops freely
+      against Russia.
+
+
+      On 20 December 1914 the French Fourth Army of General Fernand de Langle de Cary attacks east of Reims, with
+      nearly 700 guns behind it. Against it stands the German Third Army of General Karl von Einem. On 21 December the
+      I Colonial Corps attacks at Beauséjour and Massiges; within a few weeks the French lose 12,000 men in that sector.
+      The infantry gets into the first German line, and there it stays: fierce counter-attacks, bad weather and faulty
+      shells, some of which burst in the French guns, stop it. De Langle de Cary halts in mid-January and begins again
+      on 16 February with more guns, whose fire is to keep time with the infantry. The fighting goes on round Souain,
+      Perthes, Beauséjour and Massiges. Near Perthes the Germans turn to mine warfare, and the explosions leave huge
+      craters. On 7 March the French take the Bois Sabot, a fortified wood near Souain, with the bayonet.
+
+
+      The attack is called off on 17 or 20 March. The French have won about five square kilometres and have nowhere gone
+      forward more than three kilometres. Their losses are counted at 93,000 or at more than 200,000, the German at
+      about 80,000 from 16 February. The reason it failed, by Lukasik: the French could not strike the whole depth of the
+      German defence at once. Say nothing of the attacks in the same place in September 1915. No route is drawn, since
+      no source read places the corps of either side on the ground.
+    files:
+      - { file: .references/encyclopedia.1914-1918-online.net-article-champagne-offensives.txt, read: "Preliminaries; First Battle of Champagne" }
+      - { file: .references/cheminsdememoire.gouv.fr-fr-la-necropole-nationale-de-minaucourt-le-mesnil-les-hurlus.txt, read: "Les batailles de Champagne - 1914-1918, to the winter of 1915" }
+      - { file: .references/cheminsdememoire.gouv.fr-fr-la-necropole-nationale-de-souain-perthes-les-hurlus-la-crouee.txt, read: "the caption on the Bois Sabot, 7 March 1915 (line 41)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-western-front.txt, read: "1915: The Early Trench Battles, the paragraph on First Champagne" }
+    passages:
+      - "Edmonds and Wynne, 1915, vol. I, p. 20, note 1: the dates, the width and the German list of battles"
+      - "Falkenhayn, General Headquarters, pp. 64 and 65: the winter battle in Champagne"
+    disputes:
+      - { claim: "070.48", how: "the body says 17 or 20 March; the page's date keeps 17 March, the end in the French list of battles and in the brief" }
+      - { claim: "070.53", how: "the body gives no width for the attack: the sources run from 19 to 32 kilometres" }
+      - { claim: "070.65", how: "the body gives 93,000 or more than 200,000 and names no author; the card names them. Krause, with the higher figure, counts from 16 February" }
+      - { claim: "070.66", how: "the body gives about 80,000, from 16 February; the lower figures of Sheldon and Foley rest on Wikipedia alone and are not told" }
+    sources:
+      - "Sebastian Lukasik, \"Champagne Offensives\", 1914-1918-online"
+      - "Jonathan Krause, \"Western Front\", 1914-1918-online"
+      - "\"La nécropole nationale de Minaucourt-Le Mesnil-Les Hurlus\", Chemins de mémoire"
+      - "\"La nécropole nationale de Souain-Perthes-lès-Hurlus - La Crouée\", Chemins de mémoire"
+      - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I"
+      - "Erich von Falkenhayn, General Headquarters 1914–1916 and its Critical Decisions"
+      - "\"First Battle of Champagne\", Wikipedia"
+    images:
+      - { name: champagne-trench-winter-1915, shows: "French soldiers in a trench or a dugout in Champagne, winter of 1914 to 1915", "on": card first-champagne-1914 }
+      - { name: langle-de-cary-portrait, shows: "General Fernand de Langle de Cary in uniform, about 1914 or 1915" }
+  christmas-1914:
+    account: >-
+      On Christmas Day 1914 the firing stops on a few parts of the British front. Nobody has ordered it. Soon after
+      daylight unarmed Germans come out of their trenches at several points, some holding up Christmas trees. In some
+      places the British go out to meet them. Where there has been fighting lately, both sides bury the dead who lie
+      between the lines: near Rouge Banc, men of the British 7th Division and Germans do it together. Elsewhere men
+      talk, give each other food and tobacco, and sing carols and soldiers' songs, each side in its own language.
+
+
+      The scene to tell closely is Frelinghien on the Lys. The Germans call that they do not want to fight today and
+      roll a barrel of beer into no man's land. Captain Clifton Stockwell of the 2nd Royal Welch Fusiliers goes out to
+      meet the German captain. Both have orders to allow no truce, and they agree all the same not to shoot until the
+      next morning. Stockwell gives a plum pudding for the beer. No shot is fired there on 26 December either, and the
+      truce ends by agreement after it. At Ploegsteert, just across the Belgian frontier, a rifleman takes a photograph
+      of the two sides standing together.
+
+
+      It does not hold everywhere. Some who try are met with warning shots. French and German soldiers meet in some
+      places too. Some men tell of football between the lines, and it is disputed how much was played. Sir John French
+      hears of it, orders that it must not happen again and calls the local commanders to account. End there: say
+      nothing of later Christmases, and give no number of men, since no strong source read has one.
+    files:
+      - { file: .references/cymmrodorion.org-tent-uploads-2017-07-11-The-Royal-Welch-Fusiliers-and-the-Great-Christmas-Truce-1914.txt, read: "The truce at Frelinghien, pp. 164 to 168, and the first paragraph of Aftermath, p. 169 (lines 378 to 545)" }
+      - { file: .references/encyclopedia.1914-1918-online.net-article-christmas-truce.txt, read: "Christmas 1914, and the captions under Images" }
+      - { file: .references/archive.org-download-in.ernet.dli.2015.210675-2015.210675.Military-Operations-djvu.txt.txt, read: "Ch. I, p. 23, the paragraph on Christmas Day (line 4116)" }
+      - { file: .references/archive.org-download-1914frenuoft-1914frenuoft-djvu.txt.txt, read: "the paragraphs on Christmas morning (lines 15630 to 15660)" }
+    passages:
+      - "Stockwell's diary, 25 December 1914, in Riley, pp. 165 to 167"
+      - "Edmonds and Wynne, 1915, vol. I, p. 23"
+    disputes:
+      - { claim: "070.78", how: "the body says that some men tell of football and that it is disputed how much was played; it names no match and no score" }
+    sources:
+      - "Jonathon Riley, \"The Royal Welch Fusiliers and the Great Christmas Truce, 1914\", Honourable Society of Cymmrodorion"
+      - "Alexandre Lafon, \"Christmas Truce\", 1914-1918-online"
+      - "J. E. Edmonds and G. C. Wynne, Military Operations, France and Belgium, 1915, vol. I"
+      - "Sir John French, 1914"
+    images:
+      - { name: christmas-truce-ploegsteert, shows: "British and German soldiers together at Ploegsteert on 25 December 1914, such as IWM Q 11718 or Q 11745", "on": marker ploegsteert }
+      - { name: christmas-truce-burial, shows: "British and German soldiers burying their dead in the Bridoux-Rouge Banc sector at Christmas 1914, IWM Q 50720" }

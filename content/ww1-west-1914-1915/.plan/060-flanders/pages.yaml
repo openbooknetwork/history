@@ -1,0 +1,71 @@
+- id: the-yser
+  title: "The Yser"
+  date: "16–31 October 1914"
+  when: 1914-10-16
+  tells: >-
+    The Belgian army and the French marines hold the Yser from Nieuwpoort to Diksmuide against the German Fourth
+    Army. In the last days of October the Belgians let the sea in through the sluices at Nieuwpoort at high tide, the
+    plain between the river and the railway floods, and in the night of 30 to 31 October the Germans who crossed the
+    river begin to go back over it.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11", "060.12", "060.13", "060.14", "060.15", "060.16", "060.17", "060.18", "060.19", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27"]
+  markers: [nieuwpoort-sluices, tervate, yser-railway-embankment, ramskapelle, diksmuide-bridgehead]
+  battles:
+    - id: yser-1914
+      phases: false
+- id: first-ypres
+  title: "First Ypres"
+  date: "19 October – 22 November 1914"
+  when: 1914-10-19
+  tells: >-
+    East of Ypres the BEF and the French corps under Foch meet the new German reserve corps of the Fourth and
+    Sixth Armies, both sides still trying to pass the other's flank. South of Ypres, at the same time, the British
+    hold the line at La Bassée and Armentières. The armies, their leaders and what hangs on the battle; the phase
+    pages tell its three parts.
+  rests_on: ["060.9", "060.27", "060.28", "060.29", "060.30", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36", "060.37", "060.39", "060.40", "060.41", "060.42", "060.43", "060.44"]
+  markers: [ypres-1914, menin-road, armentieres, la-bassee]
+  battles:
+    - id: first-ypres-1914
+      phases: true
+- id: first-ypres-langemarck
+  title: "First Ypres: Langemarck"
+  date: "21–24 October 1914"
+  when: 1914-10-21
+  tells: >-
+    The new German reserve corps attack north and east of Ypres, around Langemarck, and are stopped by the BEF
+    and the French. The story of student volunteers who attacked singing is told as a dispute, with the
+    authors who give it.
+  phase_of: first-ypres-1914
+  markers: [langemarck, bixschoote, zonnebeke]
+  battles: []
+- id: first-ypres-gheluvelt
+  title: "First Ypres: Gheluvelt"
+  date: "29–31 October 1914"
+  when: 1914-10-29
+  tells: >-
+    A new German army group under Fabeck attacks south-east of Ypres, on the Menin road and against the
+    Messines ridge. On 31 October the British line breaks at Gheluvelt and is closed again by a counter-attack.
+  phase_of: first-ypres-1914
+  markers: [gheluvelt, messines, wytschaete, polygon-wood]
+  battles: []
+- id: first-ypres-nonne-bosschen
+  title: "First Ypres: Nonne Bosschen"
+  date: "11 November 1914"
+  when: 1914-11-11
+  tells: >-
+    The last great German attack, with a division of the Prussian Guard, breaks into the line along the Menin
+    road and is stopped in the Nonne Bosschen wood. The story that the Guard attacked alone that day is told as a
+    dispute, with the authors who give it.
+  phase_of: first-ypres-1914
+  markers: [nonne-bosschen]
+  battles: []
+- id: flanders-dies-down
+  title: "The Last Open Flank Closes"
+  date: "12–22 November 1914"
+  when: 1914-11-12
+  tells: >-
+    After local attacks the fighting in Flanders dies down by 22 November. With it goes the last chance to pass
+    the enemy's flank: the line now runs on from the flooded Yser plain to the sea. The losses
+    of First Ypres are given with "about" and the author of each figure.
+  rests_on: ["060.23", "060.28", "060.74", "060.75", "060.86", "060.87", "060.88", "060.89", "060.90", "060.91", "060.92", "060.93", "060.94", "060.95", "060.96", "060.97", "060.98", "060.100"]
+  markers: [ypres-salient, broodseinde, wijtschate-line-end, givenchy-line-end, diksmuide-lost]
+  battles: []

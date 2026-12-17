@@ -1,0 +1,24 @@
+# The card stands on the plateau between the Marne and the Petit Morin, where the gap between Kluck and Bülow opened.
+lnglat: [3.36, 48.93]
+name: "First Battle of the Marne"
+date: "5 – 12 September 1914"
+result: "French and British victory; the Germans fall back to the Aisne"
+source: https://en.wikipedia.org/wiki/First_Battle_of_the_Marne
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Joseph Joffre", "Michel-Joseph Maunoury", "Louis Franchet d'Espèrey", "Ferdinand Foch"]
+    strength: "Edmonds: 49 divisions and 8 cavalry divisions, the British among them"
+  - name: "Britain"
+    color: britain
+    commanders: ["Sir John French"]
+    casualties: "Edmonds: 1,701, for 6 – 10 September"
+  - name: "Germany"
+    color: germany
+    commanders: ["Helmuth von Moltke the Younger", "Alexander von Kluck", "Karl von Bülow", "Max von Hausen"]
+    strength: "Edmonds: 46 divisions and 7 cavalry divisions"

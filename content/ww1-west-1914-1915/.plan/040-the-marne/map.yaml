@@ -1,0 +1,93 @@
+# The map of section 040, by page id. The phase pages of the Marne are drawn from battles/the-marne-1914.yaml.
+the-eve-of-the-marne:
+  bbox: [2.1, 48.4, 6.5, 49.8]
+  zones: [germany-marne-eve-1914, france-marne-eve-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  routes:
+    - id: bulow-1914-to-montmirail
+      family: germany
+      stations: [Château-Thierry, Montmirail]
+      passage: "Kluck, The March on Paris, pp. 100-103, the orders and reports of 3 and 4 September; Edmonds, Military Operations 1914, vol. I, p. 289"
+      basis: reconstruction
+      why: "The right flank of the Second Army reached the Marne just east of Château-Thierry on the 3rd, Pargny-la-Dhuis on the 4th, and was to stand at Montmirail on the 5th. One line stands for the army, whose front on the 5th ran from Montmirail to Vertus (040.17)."
+    - id: kluck-1914-to-grand-morin
+      family: germany
+      stations: [La Ferté-sous-Jouarre, Rebais, the Grand Morin east of Coulommiers]
+      passage: "Kluck, The March on Paris, pp. 100-104, the orders for 4 and 5 September and their result; Edmonds, Military Operations 1914, vol. I, pp. 282-283 and 289"
+      basis: reconstruction
+      why: "The road of the IV Corps, in the middle of the army: over the Marne at La Ferté and Saâcy, towards Rebais on the 4th, over the Grand Morin to Choisy on the 5th. One line stands for the four corps that crossed the Grand Morin (040.16)."
+    - id: maunoury-1914-to-the-ourcq
+      family: france
+      stations: [Dammartin-en-Goële, the Dammartin to Meaux road west of Saint-Soupplets]
+      passage: "Perris, The Battle of the Marne, ch. V, i (the front of the Sixth Army on 3 September) and ch. VI, i (the march of Lamaze's divisions on 5 September); Edmonds, Military Operations 1914, vol. I, p. 282"
+      basis: reconstruction
+      why: "Lamaze's columns set out from Thieux, south of Dammartin, for Saint-Soupplets, Monthyon and Neufmontiers. One line stands for the army. It points at the Ourcq and stops short of Saint-Soupplets, where the first fight belongs to marne-the-ourcq."
+    - id: bef-1914-to-rozay
+      family: britain
+      stations: [Coulommiers, Rozay-en-Brie]
+      passage: "Edmonds, Military Operations 1914, vol. I, pp. 277 and 281"
+      basis: reconstruction
+      why: "The army stood on the Grand Morin on the 4th, the 1st Division at Coulommiers, and marched south in the night. The I Corps lay in and west of Rozay on the night of the 5th (040.11). One line stands for the three corps, and the road between the two towns is inferred."
+  markers:
+    paris-marne:
+      name: Paris
+      what: "Gallieni sends the Sixth Army out, 4 September 1914"
+      basis: sourced
+    the-ourcq:
+      name: the Ourcq
+      what: "The river the Sixth Army is to cross on 6 September"
+      basis: sourced
+      rank: 1
+      why: "Joffre's order names the crossing between Lizy-sur-Ourcq and May-en-Multien (Perris, ch. V, ii): the marker stands on the river at May. It leads over Meaux, which is close by at the opening view."
+    meaux:
+      name: Meaux
+      what: "Kluck's flank guard halts north of it, 5 September"
+      basis: sourced
+    verdun-marne:
+      name: Verdun
+      what: "The fortress at the right end of Sarrail's army"
+      basis: sourced
+    grand-couronne:
+      name: the Grand Couronné
+      what: "Castelnau holds the heights before Nancy"
+      basis: sourced
+      why: "The heights east and north of Nancy: the marker stands on Mount Amance, which the Bavarians attacked on 5 September (Perris, ch. X)."
+    luxembourg-ohl:
+      name: Luxembourg
+      what: "Moltke's headquarters, far behind his armies"
+      basis: sourced
+  unmarked:
+    Nancy: "it stands beside the Grand Couronné, whose marker names it in its note; a seventh marker would make eight icons with the card."
+    the Marne: "the river is on the map."
+    the Grand Morin: "the river is on the map; Kluck's route ends on it."
+    the marshes of Saint-Gond: "the German zone has its edge there, and the phase pages of the battle show the ground."
+    Montmirail: "the end of Bülow's route."
+    Lorraine: "a region; the Grand Couronné marks the fighting in it."
+    Saint-Gond: "as the marshes of Saint-Gond."
+
+what-the-marne-settled:
+  bbox: [2.3, 48.7, 5.7, 50.1]
+  zones: [germany-aisne-1914, france-aisne-1914, belgium-antwerp-1914, britain-1914, neutral-1914]
+  markers:
+    the-aisne:
+      name: the Aisne
+      what: "German troops dig in on the heights to the north"
+      basis: sourced
+      why: "A marker on the river, at Vic-sur-Aisne: Kluck's line ran on the heights north of it, from Vailly to Tracy-le-Mont (040.82; Edmonds, p. 374). It stands west of Soissons so that the two icons keep apart."
+    soissons:
+      name: Soissons
+      what: "The French find the bridges down, 12 September 1914"
+      basis: sourced
+    reims:
+      name: Reims
+      what: "Given up by the Germans, 12 September 1914"
+      basis: sourced
+    verdun-september:
+      name: Verdun
+      what: "Still French, with the new front north of it"
+      basis: sourced
+  unmarked:
+    Paris: "named only as the goal the German armies did not reach; it was marked on the eve."
+    the Marne: "the river is on the map."
+    Champagne: "a region; the edge of the German zone shows the front that crosses it."
+    Lorraine: "named in one clause, and outside the frame."
+    Belgium: "shown by the zones."

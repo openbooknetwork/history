@@ -1,0 +1,22 @@
+# The point is the one Wikipedia's article gives the battle, at Souain.
+lnglat: [4.5442, 49.1844]
+name: "First Battle of Champagne"
+date: "20 December 1914 – 17 March 1915"
+result: "No French breakthrough"
+source: https://en.wikipedia.org/wiki/First_Battle_of_Champagne
+images: [champagne-trench-winter-1915]
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Joseph Joffre", "Fernand de Langle de Cary"]
+    strength: "Fourth Army; Lukasik: nearly 700 guns on 20 December"
+    casualties: "Lukasik: 93,000; Krause, from 16 February: more than 200,000"
+  - name: "Germany"
+    color: germany
+    commanders: ["Karl von Einem"]
+    strength: "Third Army; Falkenhayn, from mid-February: no more than one man to six"
+    casualties: "Krause, from 16 February: 80,000"

@@ -1,0 +1,25 @@
+lnglat: [3.667, 49.433]
+name: "First Battle of the Aisne"
+date: "13 – 28 September 1914"
+result: "No decision; both sides dig in"
+source: https://en.wikipedia.org/wiki/First_Battle_of_the_Aisne
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [aisne-trench-september-1914]
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Michel-Joseph Maunoury", "Louis Franchet d'Espèrey"]
+    strength: "The Fifth and Sixth Armies"
+  - name: "Britain"
+    color: britain
+    commanders: ["Sir John French"]
+    strength: "The BEF"
+    casualties: "Edmonds: nearly 2,200 on 20 September alone"
+  - name: "Germany"
+    color: germany
+    commanders: ["Karl von Bülow", "Alexander von Kluck", "Josias von Heeringen"]
+    strength: "The First, Second and Seventh Armies"

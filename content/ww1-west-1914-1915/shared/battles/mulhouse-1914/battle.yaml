@@ -1,0 +1,16 @@
+lnglat: [7.34, 47.749]
+name: "Battle of Mulhouse"
+date: "7 – 10 August 1914"
+result: "German victory; the French take the town on 8 August, lose it by the 10th and fall back towards Belfort"
+source: https://en.wikipedia.org/wiki/Battle_of_Mulhouse
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "France"
+    color: france
+    commanders: ["Louis Bonneau"]
+  - name: "Germany"
+    color: germany
+    commanders: ["Josias von Heeringen"]

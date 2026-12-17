@@ -21,8 +21,9 @@ Read these first. `<number>` is the `section` of the context:
 
 The phase pages are yours. Add one entry to `pages.yaml` for each phase, after the battle's page, with
 `phase_of: <battle id>` and the seven parts of a page, and no `rests_on`. The plan's `phases` name these pages,
-one for each, in their order. Where no file gives the positions of both sides, write no plan and say so in your
-report: the battle then keeps a card alone, which is the overseer's ruling.
+one for each, in their order, five at most. Where the battle needs more, write five and say so in your report: the
+overseer then splits it into several battles. Where no file gives the positions of both sides, write no plan and
+say so in your report: the battle then keeps a card alone, which is the overseer's ruling.
 
 ## Steps
 

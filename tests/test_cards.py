@@ -162,6 +162,15 @@ def battle_plan(folder, sides):
     return BattlePlan(folder, PageList(folder), "amiens-1918")
 
 
+@pytest.mark.parametrize("count, refused", [(5, False), (6, True)])
+def test_a_battle_has_five_phases_at_most(tmp_path, count, refused):
+    plan = changed(phased([ALLIES, GERMANY]), lambda p: p.update(phases=p["phases"] * count))
+    checker = Checker(tmp_path, [])
+    checker.validate(plan, checker.schema("battle"), "", "battle.yaml")
+    assert schema_lacks("battle", plan) == (["battle.yaml: 6 entries, 5 at most, at `phases`"] if refused else [])
+    assert checker.problems == (["battle.yaml: phases has 6 entries, more than 5"] if refused else [])
+
+
 def test_the_plans_ask_for_a_forces_family_in_the_map_design(tmp_path):
     sides = [changed(ALLIES, lambda s: s["forces"][1].update(family="gaul")), GERMANY]
     full = FullPlan(tmp_path, PageList(tmp_path))

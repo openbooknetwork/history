@@ -23,7 +23,8 @@ Every event of your slice of the brief is on a page.
 A page holds one battle at most: two battles get two pages, also where they share a place or a month. Give each
 battle an id of the form `<name>-<year>`, such as `issus-333`.
 Give a battle `phases: true` only where the source map names a file with the positions and the movements of both
-sides.
+sides. A battle has five phase pages at most: one that needs more is told as several battles, one for each stage,
+each with its own page and id.
 
 ```yaml
 - id: the-danube               # lower case with hyphens, no two alike

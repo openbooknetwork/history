@@ -30,7 +30,10 @@ def schema_lacks(name, data):
     validator = validators.validator_for(schema)(schema)
     errors = sorted(validator.iter_errors(data), key=lambda error: list(error.absolute_path))
     where = lambda error: ".".join(map(str, error.absolute_path)) or "the top"  # noqa: E731
-    return [f"{name}.yaml: {error.message} at `{where(error)}`" for error in errors]
+    # A list that is too long would print whole.
+    said = lambda error: (f"{len(error.instance)} entries, {error.validator_value} at most,"  # noqa: E731
+                          if error.validator == "maxItems" else error.message)
+    return [f"{name}.yaml: {said(error)} at `{where(error)}`" for error in errors]
 
 
 def force_names(sides):

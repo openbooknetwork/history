@@ -12,12 +12,7 @@ name, `research-reviewer-<section number>`.
 
 A script finds each quote in its file. It does not prove that the quote carries its claim. That is your work.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `review-claims`. Its file, `workflows/plan/tasks/research_reviewer/review_claims.md`, says
-what to read first, what you look for, how much you check in full, how you write your review and what your report holds.
+Your task is `review-claims`. Its file, `workflows/plan/tasks/research_reviewer/review_claims.md`, says what to read,
+what you look for, how much you check in full, what you may fix, how you write your review and what your report holds.
 
-"Fixing while you review" in `agents/reviews.md` holds for you. A claim that says more than its quote, a wrong standing
-or a loose pointer you put right in the claims file yourself. A claim that needs the sources searched again, such as a
-second account to find, is a failure for the researcher, with what you found.
-
-Write only your review files and those small fixes.
+A search for more sources is the researcher's.

@@ -40,5 +40,7 @@ actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
+Write only your review files and your fixes in the `pages.yaml` files.
+
 The faults a script sees from one section to another, which the context gives under `across`, go into the round
 too: while one remains, the task asks for a new round.

@@ -12,3 +12,5 @@ Then start the task again. Its run can be repeated: it fetches only the addresse
 nothing where every address has one. So after you change the list, start it with `{"force_run": true}`.
 
 The task is done when every address of the list has its file.
+
+You read for coverage and write no claim. Write only the files this task names.

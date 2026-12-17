@@ -12,4 +12,4 @@ steps for finding, checking and adding an image, with these differences:
 - **Placeholders.** `agents/placeholders.md` says what an image's placeholder is.
 - **The review.** Answer it as `agents/making.md` says.
 
-Write the image folders, your queries file and your list.
+Write only the image folders under `content/shared/images/`, your queries file and your list.

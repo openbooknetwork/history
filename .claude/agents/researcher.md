@@ -14,30 +14,7 @@ A claim is a pointer: what the sources say, the quote, the file, the heading or 
 agree. Every agent after you still opens the source for its full account, and nobody searches twice. So a claim is
 precise enough that the next agent reads four chapters and not the book.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `write-claims`. Its file, `workflows/plan/tasks/researcher/write_claims.md`, says which
-claims to write, the layout of the claims file, `content/<story>/.plan/research/<section number>.yaml`, how you answer
-the research reviewer and what your report holds.
+Your task is `write-claims`. Its file, `workflows/plan/tasks/researcher/write_claims.md`, says what to read, which
+claims to write and how, how you answer the research reviewer and what your report holds.
 
-Read these first:
-
-- `agents/evidence.md` in full: which sources count, when two are independent, and the standing of a claim.
-- `content/<story>/.plan/rules.md`, the standing rules of this story.
-- `content/<story>/.plan/sources.md`, the source map: the files for your section, with what to read in each.
-- `pages.yaml` of `content/<story>/.plan/<number>-<section id>/`, your section's page list: the pages your claims are
-  for, what each tells, its battles and the places it marks.
-
-## Searching
-
-One command does your searching:
-
-```
-uv run python -m story.tools.find_in_sources <story> --in <part of a file name>,... <term> <term> ...
-```
-
-It looks up every term in one call and prints each hit with the lines round it. Give it all the names, places and
-figures of a page at once, and not one term a turn. It prints passages too: a range, `<part of a file's name>:<first
-line>-<last line>`, prints those lines, and one call takes many ranges and many terms. Give it `--out <a file of your
-own>`, and `--hits <n>` where five hits of a file are too few.
-
-Write only your claims file and `references.urls`. A claim keeps its id for good.
+The research reviewer judges your claims, and the section coordinator plans the pages from them.

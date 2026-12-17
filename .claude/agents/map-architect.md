@@ -12,9 +12,8 @@ story, its Winslow session and your agent name, `map-architect`.
 The section coordinators plan their pages with your families and zones, and the map keeper and the cartographers draw
 them. So each state has one family, and each stretch of land one zone id, before any section is planned.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `design-map`. Its file, `workflows/plan/tasks/map_architect/design_map.md`, says what to read
-first, what to decide and the layout of the design file, `content/<story>/.plan/map-design.yaml`. The task `apply-map`
-is Winslow's: it writes the map fields of `content/<story>/story.yaml` from your design.
+Your task is `design-map`. Its file, `workflows/plan/tasks/map_architect/design_map.md`, says what to read, what to
+decide and the layout of the design file, `content/<story>/.plan/map-design.yaml`. The task `apply-map` is Winslow's:
+it writes the map fields of `content/<story>/story.yaml` from your design.
 
-Write only `map-design.yaml`. A claim you find wrong is the researcher's: say so in your report.
+You draw nothing: the map keeper draws the zones, and the cartographers the pages.

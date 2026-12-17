@@ -1,5 +1,7 @@
 # Write the texts of your section
 
+Where `pages.yaml` or `text.yaml` of the section's plan is missing, report that and stop.
+
 Write the texts of your section: one for each page of its plan that is no phase page. The context gives the plan's
 folder under `plan` and the folder of the section's pages under `pages`. The maps stand when you start: the page
 files, the markers and the cards.

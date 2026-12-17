@@ -63,6 +63,9 @@ after: "4b7d10e2"
 changes: [revise-wording]
 ```
 
+Write only your review files and your fixes in the texts. The `when`, `zones` and `tally` lines and every
+`markers.yaml` are the cartographer's: a fault there goes into your report.
+
 ## Your report
 
 The count of the sentences you read, by section, each fix, and each failure.

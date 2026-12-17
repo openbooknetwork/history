@@ -13,12 +13,8 @@ The story auditor judges whether the story is true, and the editor whether its s
 reads well as a story: each page's text, map, card, images and captions together, in order, by someone who knows only
 what a school leaver knows and what the pages before have told.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `read-story`. Its file, `workflows/build/tasks/reader/read_story.md`, says what to read
-first, what you look for, how you write your review and what your report holds. Leave the plans and the sources unread.
+Your task is `read-story`. Its file, `workflows/build/tasks/reader/read_story.md`, says what to read, what you look
+for, what you may fix, how you write your review and what your report holds.
 
-A fault that new words alone put right you fix yourself, as "Fixing while you review" in `agents/reviews.md` says. A
-fault that needs more goes back to its producer as a failure: a text to the section writer, a map to the cartographer, a
-phase page to the battle implementor, an image or a caption to the image finder.
-
-Write only your review files and your wording fixes.
+A fault that needs more than new words goes back to its producer: a text to the section writer, a map to the
+cartographer, a phase page to the battle implementor, an image or a caption to the image finder.

@@ -1,10 +1,10 @@
 # Name the people of the battle plans
 
-A battle plan is written after the names are decided, and it may name a commander whom no claim of its section
-names. The context gives under `unnamed`, for each such battle, the commanders the names file does not name, and
-under `commanders` every commander text of that battle's plan. The plan is
-`content/<story>/.plan/<section>/battles/<battle id>.yaml`. The names file is the one the context gives under
-`file`. Read `content/<story>/.plan/rules.md` too, the standing rules of this story.
+A battle plan is written after the names are decided, and it may name a commander whom no claim of its section names.
+The context gives under `unnamed`, for each such battle, the commanders the names file does not name, and under
+`commanders` every commander text of that battle's plan. The plan is `content/<story>/.plan/<section>/battles/<battle
+id>.yaml`. The names file is the one the context gives under `file`. Read `content/<story>/.plan/rules.md` too, the
+standing rules of this story, and the claims of the battle's section alone.
 
 A commander is named where the forms of the file's entries hold every word of his name that has a capital letter:
 his entry's `name`, an `also` or a name of `forms`, and the name of a place or a state for a "of Diyarbekir".

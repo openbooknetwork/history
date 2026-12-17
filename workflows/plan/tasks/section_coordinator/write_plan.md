@@ -142,6 +142,7 @@ An image a page wants has a name, unique in the story, and a line on what it sho
 text unless `on` gives it to a marker or to a card, as `marker <id>` or `card <battle id>`. The writer, the
 cartographer and the card take the name as a placeholder, and the image finder finds an image for it.
 
+Where the claims lack what a decision of yours needs, do not search for it: say in your report what is missing.
 Write only the four files of your section's plan, and the cards of its battles that have a card alone.
 
 ## The review

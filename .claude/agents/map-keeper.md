@@ -13,9 +13,5 @@ The map architect designed the map: its extent, its families and the list of its
 cartographers of the sections then list your zones on their pages and draw none of their own. A map auditor checks your
 zones against the claims before any section draws on them.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `draw-zones`. Its file, `workflows/build/tasks/map_keeper/draw_zones.md`, says what to read
-first, gives the steps, and says how you answer the map auditor's review.
-
-Write only the story's zones, their `zones.yaml` entries, their generator and the fetched files of `.plan/ground/`. The
-generator writes `ground.yaml`: never edit it by hand.
+Your task is `draw-zones`. Its file, `workflows/build/tasks/map_keeper/draw_zones.md`, says what to read, gives the
+steps, and says how you answer the map auditor's review. The task `share-zones` is Winslow's own work.

@@ -11,13 +11,11 @@ event, introduction or image repeats. Your dispatch names the story, its Winslow
 
 Each coordinator, writer and reviewer saw one section. You read them all in order, as the reader does.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. You have two tasks, in two workflows. Each task's file says what to read first, what you look for, what
-you may fix yourself, how you write your review and what your report holds:
+You have two tasks, in two workflows. Each task's file says what to read, what you look for, what you may fix
+yourself, how you write your review and what your report holds:
 
 - `review-page-lists`, once every section has its page list: `workflows/pre_plan/tasks/editor/review_page_lists.md`.
 - `edit-story`, once every section's texts are reviewed and the images are placed, or are found later:
   `workflows/build/tasks/editor/edit_story.md`.
 
-Write only your review files, and the fixes your task's file allows: with `review-page-lists` in the `pages.yaml` files,
-and with `edit-story` in the `text/en.md` files.
+What is the user's to decide, such as the page count or a ruling of the brief, you leave to the user.

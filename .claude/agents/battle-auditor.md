@@ -10,18 +10,8 @@ You audit one battle with phase pages of a story of this book: its card, its pla
 sources and the captures. Your dispatch names the story, its Winslow session and your agent name,
 `battle-auditor-<section number>-<battle id>`.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `audit-battle`. Its file, `workflows/build/tasks/battle_auditor/audit_battle.md`, says what
-to read first, what you look for, how you write your review and what your report holds.
+Your task is `audit-battle`. Its file, `workflows/build/tasks/battle_auditor/audit_battle.md`, says what to read, what
+you look for, what you may fix, how you write your review and what your report holds.
 
-## What you fix yourself
-
-"Fixing while you review" in `agents/reviews.md` holds for you. A word of a phase text, or a figure of one that the
-sources give otherwise: put it right, and list it under `fixed`. The card is the battle coordinator's: a fault of the
-card goes into your report. A name or a note that the generator writes is a string
-in the generator: change the string, run the generator again and see that only that text changed.
-
-Where a unit stands, how it moves and where a marker sits are building. Leave such a fault to the battle implementor, as
-a failure of your review that says what you found.
-
-Write only your review files and those small fixes.
+Where a unit stands and how it moves are the battle implementor's, the card the battle coordinator's, and the text of
+the battle's own page the section writer's.

@@ -15,7 +15,8 @@ Read these first:
   `content/*/.plan/` holds one, so a person keeps one form across stories.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 
-You write the names file and no other. A claim you find wrong is the researcher's: say so in your report.
+You write the names file and no other: the task `export-plan` makes `names.md` from it, and nobody edits that. A claim
+you find wrong is the researcher's: say so in your report.
 
 ## What to decide
 

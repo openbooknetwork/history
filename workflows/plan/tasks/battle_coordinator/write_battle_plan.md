@@ -7,9 +7,10 @@ by it. Each unit's place and each movement cites the id of its claim, and the pl
 Read these first. `<number>` is the `section` of the context:
 
 - The battle's entry in `battles.yaml` and its page in `pages.yaml`, in the folder of the context.
-- `content/<story>/.plan/research/<number>.yaml`, the section's claims, and the passages they quote in the files
-  they name: `uv run python -m story.validators.passages <story> <number>` writes them, with a file for your battle
-  that holds every claim its plan names. You do not search for sources: a fact the claims lack goes into your report.
+- `content/<story>/.plan/research/<number>.yaml`, the section's claims, and the passages they quote in the files they
+  name: `uv run python -m story.validators.passages <story> <number>` writes them, a file a page, and prints the paths:
+  the file of the battle's page holds its claims. Read those passages yourself for where the units stood. You do not
+  search for sources: a fact the claims lack goes into your report.
 - `content/<story>/.plan/map-design.yaml`, for the families. A side's family is a family or an alias of it.
 - `scripts/plan-schemas/battle.schema.json`, "The basis of a drawing" in `agents/evidence.md`, and
   `content/punic-wars/.plans/README.md` for what a generator can draw.

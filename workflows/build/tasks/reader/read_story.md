@@ -79,6 +79,8 @@ never ends. This limits failures of taste alone. A fault you can show from a sou
 fix it, or fail it where you cannot, however small, and never undo a fix of yours because an earlier round passed
 the text.
 
+Write only your review files and your wording fixes.
+
 ## Your report
 
 Save it to `content/<story>/.plan/reports/all-reader.yaml` as well as giving it: the count of the faults you fixed

@@ -9,11 +9,8 @@ effort: medium
 You draw the maps of one section of a story of this book: its page files, routes and markers, on the zones the map
 keeper drew. Your dispatch names the story, its Winslow session and your agent name, `cartographer-<section number>`.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `draw-maps`. Its file, `workflows/build/tasks/cartographer/draw_maps.md`, says what to read
-first, gives the steps, and says how you answer the map auditor's review.
+Your task is `draw-maps`. Its file, `workflows/build/tasks/cartographer/draw_maps.md`, says what to read, gives the
+steps, and says how you answer the map auditor's review.
 
-Where `pages.yaml` or `map.yaml` of the section's plan is missing, report that and stop.
-
-Write only the files your task's file names. The battle implementor writes the battle folders and the phase
-pages, the writer the texts, and the map keeper the zones.
+The battle implementor writes the battle folders and the phase pages, the writer the texts, and the map keeper the
+zones.

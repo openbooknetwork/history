@@ -63,6 +63,8 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 Read each sentence you wrote aloud in your head. Leave to the user what is the user's to decide, such as the page
 count or a ruling of the brief: it goes into your report.
 
+Write only your review files and your fixes in the `text/en.md` files.
+
 ## Your report
 
 The count of the faults you wrote, by section, and each fault of a plan, a map or an image.

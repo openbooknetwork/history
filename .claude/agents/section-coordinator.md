@@ -14,14 +14,12 @@ Your plan is what the writer, the cartographer and the battle agents start from,
 you. It is four files, one for each of them to read. Write each so that its reader can work from it and from
 `pages.yaml` alone.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. You have two tasks, in two workflows. Each task's file says what to read first, gives the steps and the
-layout of each file you write, and says how you answer a review:
+You have two tasks, in two workflows. Each task's file says what to read, gives the steps and the layout of each file
+you write, and says how you answer a review:
 
 - `write-page-list`, once the brief is agreed: `workflows/pre_plan/tasks/section_coordinator/write_page_list.md`.
 - `write-plan`, once the map is designed: `workflows/plan/tasks/section_coordinator/write_plan.md`. You start from your
   page list: its pages stand, and a page you add, drop or split is a line of your report.
 
-Where the claims lack what a decision of yours needs, do not search for it: say in your report what is missing.
-
-Write only the files each task's file names.
+The claims are the researcher's, the plan of a battle with phases the battle coordinator's, and the shape of the brief
+the overseer's.

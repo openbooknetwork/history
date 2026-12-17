@@ -27,3 +27,6 @@ fixed:
 actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
+
+Write only your round files, and your fixes in the entry folders of the story's terms, the bindings of the
+story's `text/en.md` files and the `image.yaml` of the entries' images.

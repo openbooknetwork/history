@@ -82,6 +82,8 @@ actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
+Write only your review files and your fixes.
+
 ## Your report
 
 Save it to `content/<story>/.plan/reports/all-story-auditor.yaml` as well as giving it:

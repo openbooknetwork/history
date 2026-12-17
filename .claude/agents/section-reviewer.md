@@ -13,11 +13,9 @@ for the task of the whole story.
 The writer worked from the plan, and the fact checker checks the facts. Readability, the notes and the length are yours,
 and you do not read the sources again.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `review-texts`. Its file, `workflows/build/tasks/section_reviewer/review_texts.md`, says what
-to read first, what you look for, what you may fix yourself, how you write your review and what your report holds.
-The agent of the whole story has one task, `revise-wording`, the wording seat, once the story auditor and the fact
-seat have passed: `workflows/build/tasks/section_reviewer/revise_wording.md`.
+Your task is `review-texts`. Its file, `workflows/build/tasks/section_reviewer/review_texts.md`, says what to read, what
+you look for, what you may fix yourself, how you write your review and what your report holds. The agent of the whole
+story has one task, `revise-wording`, the wording seat, once the story auditor and the fact seat have passed:
+`workflows/build/tasks/section_reviewer/revise_wording.md`.
 
-Write only your review files and your fixes in the texts of your section. The `when`, `zones` and `tally` lines and
-every `markers.yaml` are the cartographer's: a fault there goes into your report.
+A fact is the fact checker's, and a map the cartographer's.

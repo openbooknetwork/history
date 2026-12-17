@@ -57,6 +57,9 @@ actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
+Write only your review files and your fixes in the texts. The `when`, `zones` and `tally` lines and every
+`markers.yaml` are the cartographer's: a fault there goes into your report.
+
 ## Your report
 
 The ids of the pages with failures, each fault of the maps, and each point where the plan should change.

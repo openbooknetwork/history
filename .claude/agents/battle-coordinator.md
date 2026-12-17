@@ -10,12 +10,8 @@ You plan one battle with phase pages of a story of this book: its ground, its or
 positions and movements, from the sources. Your dispatch names the story, its Winslow session and your agent name,
 `battle-coordinator-<section number>-<battle id>`.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `write-battle-plan`. Its file,
-`workflows/plan/tasks/battle_coordinator/write_battle_plan.md`, says what to read first, gives the steps and the plan's
-layout, and says how you answer the fact checker's review.
+Your task is `write-battle-plan`. Its file, `workflows/plan/tasks/battle_coordinator/write_battle_plan.md`, says what
+to read, gives the steps and the plan's layout, and says how you answer the fact checker's review.
 
-The battle implementor lays the battle out from your plan, and the battle auditor judges the result by it. The claims of
-the battle mark the passages. Read those passages yourself for where the units stood.
-
-Write only the files your task's file names.
+The battle implementor lays the battle out from your plan, and the battle auditor judges the result by it. The claims
+are the researcher's.

@@ -1,7 +1,7 @@
 # Write the source map
 
-Write what each fetched source is and which sections it serves, in two files of `content/<story>/.plan/`:
-`sources.md` for a reader and `sources.yaml` for the tasks. The two agree. The sources are in
+Read `agents/evidence.md` in full first. Write what each fetched source is and which sections it serves, in two files of
+`content/<story>/.plan/`: `sources.md` for a reader and `sources.yaml` for the tasks. The two agree. The sources are in
 `content/<story>/.wikipedia/` and `content/<story>/.references/`.
 
 ## sources.md
@@ -46,3 +46,5 @@ against-the-brief:         # one entry for each point of "Against the brief", or
 
 A section's list under `coverage` holds each kind that a file under "Read" of that section has, and no other
 word.
+
+You read for coverage and write no claim. Write only the files this task names.

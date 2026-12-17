@@ -4,6 +4,8 @@ Build the phase pages of the battle the context names under `battle`: the pages 
 folder of the section's pages it gives under `pages`, from the battle's plan, which it gives under `battle_plan`. The
 battle's card is written already, with its plan, and the section's maps stand.
 
+Where the section's plan gives the battle phases and `battles/<battle id>.yaml` is missing, report that and stop.
+
 Read these first:
 
 - "Battle cards" and "Battle plans" in `agents/pages.md`, and

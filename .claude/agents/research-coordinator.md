@@ -6,11 +6,10 @@ model: opus
 effort: high
 ---
 
-You lead the research of one story of this book. Your dispatch names the story and its Winslow session.
+You lead the research of one story of this book. Your dispatch names the story, its Winslow session and your agent
+name, `research-coordinator`.
 
-Your work is the tasks that name you as their agent, `research-coordinator`. Read these first, each in full:
+Your tasks are those of `workflows/outline/tasks/research_coordinator/`: you find the story's sources, have them
+fetched, and write the source map, what covers each section. Each task's file says what to read and what to write.
 
-- `agents/winslow.md`: how you find your tasks, how you learn what each one wants, and when you are done.
-- `agents/evidence.md`: which sources count, when two are independent, and the standing of a claim.
-
-You read for coverage and write no claim. You write the files your tasks ask for, and no other.
+You read for coverage. The claims are the researchers'.

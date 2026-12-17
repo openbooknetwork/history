@@ -15,7 +15,8 @@ Read these first:
 A book is long: search it for a name or a date, and read around what you find. One command does the searching:
 `uv run python -m story.tools.find_in_sources <story> --in <part of a file's name>,... <term> <term> ...` prints
 each hit of every term with the lines around it. A range, `<part of a file's name>:<first line>-<last line>`,
-prints those lines. Give all the names, places and figures of a page in one call, and not a term a turn.
+prints those lines. Give all the names, places and figures of a page in one call, and not a term a turn. Give it
+`--out <a file of your own>`, and `--hits <n>` where five hits of a file are too few.
 
 ## The claims
 
@@ -98,6 +99,8 @@ actioned: true
 
 Put a `reply` in double quotes, with a `\"` for a double quote inside. A colon in the words then does no harm.
 `actioned: true` says: my work stands as it is for these failures.
+
+Write only your claims file and `content/<story>/references.urls`.
 
 ## Your report
 

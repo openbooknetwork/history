@@ -4,7 +4,7 @@ Draw the maps of your section from its plan, in the folder the context gives und
 page in the folder the context gives under `pages`, with its page file, its routes and its markers, on the zones
 the map keeper drew.
 
-Read these in full first:
+Where `pages.yaml` or `map.yaml` of the section's plan is missing, report that and stop. Read these in full first:
 
 - `agents/pages.md`, this book's rules for pages, zones and families.
 - "The basis of a drawing" in `agents/evidence.md`.
@@ -54,7 +54,8 @@ Read these in full first:
    Take no capture and start no server: the map auditor looks at the pages. A problem that names a text or a
    battle another agent has yet to write stays as it is.
 
-Write only the section's page files, routes and markers, and your generator.
+Write only the section's page files, routes and markers, and your generator. The battle implementor writes the
+battle folders and the phase pages, the writer the texts, and the map keeper the zones.
 
 ## The review
 

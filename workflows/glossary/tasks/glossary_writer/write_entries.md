@@ -12,3 +12,7 @@ The steps are sozluk's, in the file the context names under `instructions`. In t
   `page.yaml`.
 - **The check** runs `harita check`.
 - **The review.** Answer it as `agents/making.md` says.
+
+The story's texts are finished and reviewed: in a text you add the link of a binding and change nothing else.
+Write only the entry folders of the new terms, under `content/shared/glossary/`, and the bindings in the story's
+`text/en.md` files.

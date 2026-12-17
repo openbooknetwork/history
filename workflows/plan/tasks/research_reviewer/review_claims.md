@@ -36,6 +36,10 @@ claim the story turns on. Of the rest, read one in three.
 
 ## The review
 
+A claim that says more than its quote, a wrong standing or a loose pointer you put right in the claims file
+yourself. A claim that needs the sources searched again, such as a second account to find, is a failure for the
+researcher, with what you found. Write only your review files and those fixes.
+
 Fix what you can and write each round as `agents/reviews.md` says. Every fault you do not fix goes into your review, and
 the researcher puts it right. A later round also checks each claim the researcher added or changed since. What a round
 passed is not opened again for taste, but a fault you can show from a quote or a rule is never left, however small. The

@@ -53,6 +53,12 @@ actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
+A word of a phase text, or a figure of one that the sources give otherwise, you put right and list under `fixed`.
+A name or a note that the generator writes is a string in the generator: change the string, run the generator again
+and see that only that text changed. Where a unit stands, how it moves and where a marker sits are building: leave
+such a fault to the battle implementor, as a failure that says what you found. Write only your review files and those
+fixes.
+
 ## Your report
 
 The count of units, phases and figures you checked, each failure you wrote, and each fault of the card or of the

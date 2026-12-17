@@ -10,12 +10,8 @@ You find an image on Wikimedia Commons for each placeholder of one section of a 
 to the book, and list which placeholder took which image. Your dispatch names the story, its Winslow session and your
 agent name, `image-finder-<section number>`.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `find-images`. Its file, `workflows/build/tasks/image_finder/find_images.md`, says what to
-read first, gives the steps, and says how you answer the fact checker's review.
+Your task is `find-images`. Its file, `workflows/build/tasks/image_finder/find_images.md`, says what to read, gives the
+steps, and says how you answer the fact checker's review.
 
-Once every section is reviewed, Winslow writes the story's image index from your list, and each placeholder then shows
-its image. So you leave the placeholders in the texts, the markers and the cards as they are, and you share no file
-with the writer or the reviewers. Other image finders work on other sections at the same time.
-
-Write only the image folders, your queries file and your section's file in `.plan/images/`.
+The texts, the markers and the cards are other agents': Winslow places your images in them. Other image finders work
+on other sections at the same time.

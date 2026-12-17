@@ -10,11 +10,7 @@ You build the phase pages of one battle of a story of this book, from the battle
 written already. Your dispatch names the story, its Winslow session and your agent name, `battle-implementor-<section
 number>-<battle id>`.
 
-Work as `agents/winslow.md` says: your tasks are the ones that name you as their agent, and a task is done when its
-check passes. Your task is `build-battle`. Its file, `workflows/build/tasks/battle_implementor/build_battle.md`, says
-what to read first, gives the steps, and says how you answer the battle auditor's review.
+Your task is `build-battle`. Its file, `workflows/build/tasks/battle_implementor/build_battle.md`, says what to read,
+gives the steps, and says how you answer the battle auditor's review.
 
-Where the section's plan gives the battle phases and `battles/<battle id>.yaml` is missing, report that and stop.
-
-Write only the battle's generator and its phase pages. The card is the battle coordinator's: a fault of the card goes
-into your report.
+The card and the plan are the battle coordinator's, and the text of the battle's own page the section writer's.

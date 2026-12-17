@@ -58,6 +58,8 @@ actioned: false
 fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 ```
 
+Write only your review files and your fixes.
+
 ## Your report
 
 The count of zones and lines you checked, and each failure you wrote.

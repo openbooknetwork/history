@@ -11,7 +11,9 @@ placed, or with their placeholders where your dispatch says the images are found
 
 - `content/<story>/.plan/brief.md`, `content/<story>/.plan/names.yaml` and `content/<story>/.plan/rules.md`.
 - The `text.yaml` of every `content/<story>/.plan/<number>-<section id>/`, for what each section `opens` with and
-  `hands_on`, and under each page's `disputes` the claims it tells as disputed or open, and how.
+  `hands_on`.
+- Each claim the sources dispute or leave open, with its id, what it says and its pages, from the claims files (see
+  "Tools"). A page's `disputes` in `text.yaml` says how its text was to tell such a claim, where the plan says so.
 - Every page of the story in folder order, the phase pages of its battles among them: `page.yaml` and `text/en.md` in
   `content/<story>/pages/<number>-<section id>/<nnn>-<page id>/`.
 - How a text is written, and how a review is written:
@@ -43,6 +45,11 @@ changes: [story-wording]
 ## Tools
 
 - ```
+  grep -h -B3 -A1 -E 'standing: "?(disputed|open)' content/<story>/.plan/research/*.yaml
+  ```
+  It prints each claim of standing `disputed` or `open`: its id, its type, what it `says`, and the `pages` that rest on
+  it.
+- ```
   uv run python -m story.images.contact_sheet <story>
   ```
   It draws every image the story shows, in page order, on sheets, `.cache/<story>-images-<n>.png`, and prints each
@@ -60,8 +67,8 @@ changes: [story-wording]
 
 - **Order in time.** No page starts before the page ahead of it, within a section and from one section to the next.
   Every page has a `when`.
-- **One account.** Two sections tell the same event, cause or figure the same way. Where a section's `disputes` names a
-  claim, every page that touches it keeps it disputed or open.
+- **One account.** Two sections tell the same event, cause or figure the same way. Every page that touches a claim
+  of standing `disputed` or `open` keeps it so, the pages of other sections too.
 - **Told once.** Each event has one page. A later page that needs it gives it a clause. The page that holds the card of
   a battle with phase pages stops where the fighting starts, and the phase pages tell the rest in order.
 - **Introductions.** Each person, state and place is introduced in full on the first page that names it, and by its

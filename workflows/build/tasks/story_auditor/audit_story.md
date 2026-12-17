@@ -62,7 +62,8 @@ changes: [story-fact]
   ```
   The first builds the story into a folder of your own, the second serves it on a free port, in the background, and
   the third captures each page named at phone size, as `<page id>.png`. With `SHOT_SCHEME=light` before it, and
-  another folder, it captures the light theme. Stop the server by its process id when you finish.
+  another folder, it captures the light theme, and with `SHOT_WAIT=12000` a map that came out blank. Build again
+  after a file changes. Stop the server by its process id when you finish.
 - ```
   uv run python -m story.tools.placeholders <story>
   ./node_modules/.bin/harita build --strict --story <story>

@@ -18,10 +18,11 @@ section, and report. Of the guides you need "A round" alone:
 In any other case, read these first:
 
 - `content/<story>/.plan/names.yaml`, and `content/<story>/.plan/rules.md`, the standing rules of this story.
-- What makes a source and a claim good, and how a review is written:
+- What makes a source and a claim good, points 1 and 6 of what matters in a text, and how a review is written:
 
   ```
   awk '/^## /{p=!/basis of a drawing/} p' agents/evidence.md
+  awk '/^## /{p=/What matters, in order/} p' agents/text.md
   cat agents/reviews.md agents/build-fixes.md
   ```
 
@@ -30,8 +31,8 @@ Then read of each section what its `changed` asks for:
 - "nothing changed": the section passes, and you open none of its files.
 - "read in full", in any wording, or no `changed` at all: check the whole section as `check_texts.md` beside this
   file says.
-- A list: for each entry, its whole paragraph in the page's `text/en.md`, and its `did` lines. The text is in
-  `content/<story>/pages/<number>-<section id>/<nnn>-<page id>/`.
+- A list: for each entry, its whole paragraph in the text of the entry's `page`, and its `did` lines. The text is
+  `content/<story>/pages/<number>-*/<nnn>-<page id>/text/en.md`.
 
 The list holds each sentence that differs from the version the section's fact check last stood for, or in a later round
 from your own last round: its `old` and `new`, who changed it under `by`, and what that fix `did`. A line that differs

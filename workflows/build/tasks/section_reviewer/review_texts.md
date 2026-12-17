@@ -56,7 +56,8 @@ changes: [section-wording]
     <page id> <page id>
   ```
   The first builds the story into a folder of your own, the second serves it on a free port, in the background, and
-  the third captures each page named, as `<page id>.png`. Stop the server by its process id when you finish.
+  the third captures each page named, as `<page id>.png`. A map that came out blank gets `SHOT_WAIT=12000` before
+  the third. Build again after a file changes. Stop the server by its process id when you finish.
 - ```
   uv run python -m story.fingerprint <story> texts <number> --since <fingerprint> --round <write>
   ```

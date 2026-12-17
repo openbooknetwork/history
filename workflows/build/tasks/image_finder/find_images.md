@@ -24,7 +24,7 @@ folder of its pages under `pages`, and the file you write under `list`.
 
 ## Writes
 
-- `.cache/<story>-<number>-image-queries.yaml`, the queries: under the story's id an entry for each page id, with
+- `.cache/image-finder-<number>/image-queries.yaml`, the queries: under the story's id an entry for each page id, with
   Commons search terms, the articles of `content/<story>/.wikipedia/` that cover the page, and Commons file names you
   already know. Every Commons image an article uses joins the candidates.
 

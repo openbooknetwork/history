@@ -44,9 +44,9 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 - ```
   uv run python -m story.validators.passages <story> <number>
   ```
-  It writes, a file a page, each claim the page rests on with its standing and the text around each of its quotes, and
-  prints the paths. Read these files first. The claims no page rests on, those of a battle's phases among them, stand
-  in the last one, `0-rest`, without the text around their quotes. A claim of another section, as a zone can name, is
+  It writes, a file a page and a file a battle plan, each claim the page or the plan rests on with its standing and the
+  text around each of its quotes, and prints the paths. Read these files first. The claims no page rests on stand in
+  the last one, `0-rest`, without the text around their quotes. A claim of another section, as a zone can name, is
   in `content/<story>/.plan/research/<its section's number>.yaml`.
 - ```
   uv run python -m story.tools.find_in_sources <story> --out <a file of your own> "<words>" "<file>:<first>-<last>"

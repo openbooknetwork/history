@@ -8,7 +8,8 @@ when each is done.
 
 Your dispatch names the story, the Winslow session and your agent name, such as `section-writer-040`. Your tasks
 are the ones that name you as their agent. In a task's file `<story>` is the story's folder name, and `<number>` the
-number of a section, such as `040`: the `section` of the context, in a task of one section.
+number of a section, such as `040`: the `section` of the context, in a task of one section. A path written as
+`content/<story>/` runs through the group folder where the story sits in one, such as `content/ottoman/<story>/`.
 
 The dispatch gives their keys, in the line "Your task keys", and the asks: for each task that asked for work when
 you were started, one line of JSON with its `key`, its `message` and its `context`. These are the task's

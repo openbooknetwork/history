@@ -27,9 +27,9 @@ uv run python -m story.fingerprint <story> entry-images --since <fingerprint> --
    `changes: [section-fact]`. The tool computes the types, which say which reviewers read the work again: you never
    choose or change one. Where it prints "no change", and for a producer you did not change, write neither.
 
-Where the context gives `retype` or `unchecked`, do what its lines say: put each line it gives in place of yours in
-the file it names, or do for each file what it asks. Then check again. Write the file anew beside the old
-one, under a name that starts with a dot, and `mv` it over, such as
+Where the context gives `retype`, put each line it gives in place of yours in the file it names, and change nothing
+else. Where it gives `unchecked`, do for each file what its lines say. Then check again. Write the file anew beside
+the old one, under a name that starts with a dot, and `mv` it over, such as
 `mv review-2/.new.yaml review-2/write-texts-a7017546.yaml`: a file edited in place is not read again.
 
 ## Check your own change

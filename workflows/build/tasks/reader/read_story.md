@@ -55,7 +55,8 @@ changes: [story-wording]
   ```
   The first builds the story into a folder of your own, the second serves it on a free port, in the background, and
   the last two capture each page named at phone size, as `<page id>.png`: once as it opens, once with its text open.
-  Build again after a file changes. Stop the server by its process id when you finish.
+  A map that came out blank gets `SHOT_WAIT=12000` too. Build again after a file changes. Stop the server by its
+  process id when you finish.
 - ```
   uv run python -m story.fingerprint <story> texts <number> --since <fingerprint> --round <write>
   uv run python -m story.fingerprint <story> maps <number> --since <fingerprint> --round <write>

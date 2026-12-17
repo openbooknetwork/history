@@ -21,4 +21,4 @@ The context of a task names its file under `instructions`. That file says what t
 review holds and what you may fix.
 
 You check, and make nothing: the plan is the coordinators', the texts the writer's, the images the image finder's, and
-the wording of a text the section reviewer's.
+the wording of a text the section reviewer's, but for a sentence too close to its source, which you fix.

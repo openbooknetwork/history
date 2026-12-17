@@ -54,9 +54,16 @@ changes: [fact]
   builds the story and takes captures of each phase at a laptop's and a phone's size and with the mouse over a unit
   of each side. Read the captures beside the texts.
 - ```
+  uv run python -m story.tools.find_in_sources <story> --out .cache/<your agent name>/find.txt "<words>" \
+    "<file>:<first>-<last>"
+  ```
+  It searches every source file for each term, and prints the lines of each range, `<file>` being a part of a file's
+  name that fits one file. Send every passage you need in one call.
+- ```
   node content/<story>/.plans/<battle id>.mjs
   ```
-  It writes the phase pages again, after a fix of yours in the generator.
+  It writes the phase pages again, after a fix of yours in the generator. Run it from the repo root, though the
+  Punic Wars' README runs its own from the story folder.
 - ```
   uv run python -m story.fingerprint <story> battle <number> <battle id> --since <fingerprint> --round <write>
   ```

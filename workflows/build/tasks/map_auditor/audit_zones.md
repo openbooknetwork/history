@@ -52,6 +52,12 @@ changes: [geometry]
   the story and takes a capture of each. Look at a zone on that one page: its edge is the same on each of its pages.
   Open a second page of a zone only where a fault turns on that page.
 - ```
+  uv run python -m story.tools.find_in_sources <story> --out .cache/<your agent name>/find.txt "<words>" \
+    "<file>:<first>-<last>"
+  ```
+  It searches every source file for each term, and prints the lines of each range, `<file>` being a part of a file's
+  name that fits one file. Send every passage you need in one call.
+- ```
   ./node_modules/.bin/harita zones --like <file>
   ```
   It lists the zones of every story and of the book that cover the same land as the zone file.

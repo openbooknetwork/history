@@ -24,7 +24,7 @@ the book to show it with a credit.
 
 Each fact of a caption is on the image's Commons file page: what the image shows, who made it and when. A fact
 that stands only elsewhere, in the digest too, stays out of the caption. The image finder's candidates file,
-`content/<story>/.candidates/<section id>/index.yaml`, keeps what each Commons page gives, and the section's
+`content/<story>/.candidates/<section number>/index.yaml`, keeps what each Commons page gives, and the section's
 fact checker holds each caption against it.
 
 Look for two images for a battle card. When no picture of the battle exists, look for one for each side: its

@@ -14,7 +14,8 @@ section's pages under `pages` and the folder of the section's plan under `plan`.
 - The battle's plan, and its ground file `battles/<battle id>-ground.geojson` beside it where it has one.
 - `pages.yaml` and `battles.yaml` of the plan, and the battle's card,
   `content/<story>/shared/battles/<battle id>/battle.yaml`.
-- The text of the page that holds the card, `text/en.md` in its folder.
+- The text of the page that holds the card, `text/en.md` in its folder. The section writer works beside you: where
+  that text is not written yet, read that page's entry in the plan's `text.yaml`, and read the text once it stands.
 - `content/<story>/.plan/names.yaml` and `content/<story>/.plan/rules.md`.
 - The passages of the battle's claims, from `passages` under "Tools".
 - What a battle generator can draw, with a generator as your model for the layout:
@@ -24,6 +25,8 @@ section's pages under `pages` and the folder of the section's plan under `plan`.
   awk '/^## /{p=/Generators|Drawing rules/} p' content/punic-wars/.plans/README.md
   cat content/joan-of-arc/.plans/patay-1429.mjs
   ```
+  The Punic Wars put each battle's pages in a group folder of their own and run a generator from the story folder.
+  You do neither: your phase pages go where "Writes" says, and the generator runs from the repo root, as Patay's does.
 - How a text is written in this book, whole, and these sections of `agents/pages.md`: battle cards and plans.
 
   ```

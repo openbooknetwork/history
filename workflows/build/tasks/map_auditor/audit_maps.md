@@ -62,6 +62,12 @@ changes: [geometry]
   Checks of the pack, to run alone only to look again after a fix. `points` prints which zone holds each marked
   place on each page and how far it is from the zone's edge, the nearest first: write no script of your own for it.
 - ```
+  uv run python -m story.tools.find_in_sources <story> --out .cache/<your agent name>/find.txt "<words>" \
+    "<file>:<first>-<last>"
+  ```
+  It searches every source file for each term, and prints the lines of each range, `<file>` being a part of a file's
+  name that fits one file. Send every passage you need in one call.
+- ```
   ./node_modules/.bin/harita zones --like <file>
   ```
   It lists the zones of every story and of the book that cover the same land as the zone file.
@@ -123,10 +129,13 @@ changes: [geometry]
 
 ## Limits
 
-- Yours to fix: a marker's note or icon, a route's name, a zone's name, a page's date line, a zone missing from a
-  page's list, and a marker that stands a few kilometres off, which takes the point the plan or the source gives.
+- Yours to fix: a marker's note or icon, a route's name, a zone's name, a page's date line, and a marker that stands
+  a few kilometres off, which takes the point the plan or the source gives.
 - A border or a route's line is drawing: a fault of it is a failure, which the cartographer puts right. So is every
   other fault you do not fix.
+- A page lists exactly the zones its plan's `map.yaml` gives it, and the cartographer's check holds it to that list.
+  A zone missing from a page, or one too many, is a fault of the plan: it goes into your report with the page and
+  the land it leaves bare, never into the page or the review.
 - A fault of a zone itself goes into your report, for the map keeper, not into the review.
 
 ## Done

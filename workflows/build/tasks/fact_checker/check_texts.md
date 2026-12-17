@@ -50,7 +50,8 @@ changes: [section-fact]
   uv run python -m story.validators.passages <story> <number>
   ```
   It writes, a file a page, each claim the page rests on with its standing and the text around each of its quotes, and
-  prints the paths. It settles most claims with no search. The last file, `0-rest`, holds the claims no page rests on.
+  prints the paths. It settles most claims with no search. The last file, `0-rest`, holds the claims no page rests on,
+  without the text around their quotes.
 - ```
   uv run python -m story.validators.close_wording <story> <number>
   ```

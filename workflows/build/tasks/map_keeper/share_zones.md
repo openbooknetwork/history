@@ -12,6 +12,10 @@ become one zone of the book, `content/shared/zones/<id>/`, and every other pair 
 - The context: under `failed` each step that did not end well, and under `lacks` each pair that still stands.
 - `content/<story>/.plan/zones.shared`, what Winslow did, under `did`.
 
+## Writes
+
+Only through the two commands below, and the entries of your story's `shared/zones.yaml`.
+
 ## Tools
 
 - ```

@@ -31,8 +31,8 @@ Then read of each section what its `changed` asks for:
 - "read in full", in any wording, or no `changed` at all: review the whole section as `review_texts.md` beside this
   file says.
 - A list: for each entry, its whole paragraph in the page's `text/en.md`, and its `did` lines. Where the change cut or
-  changed the end of a page, read the first paragraph of the next page too. The text is in
-  `content/<story>/pages/<number>-<section id>/<nnn>-<page id>/`.
+  changed the end of a page, read the first paragraph of the next page too. Each entry names its `page`, whose text is
+  `content/<story>/pages/<number>-*/<nnn>-<page id>/text/en.md`.
 
 The list holds each sentence that differs from the version the section's review last stood for, or in a later round
 from your own last round: its `old` and `new`, who changed it under `by`, and what that fix `did`. A line that differs

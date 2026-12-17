@@ -4,4 +4,4 @@ On the way home the Roman fleet is caught by a storm off [Camarina](@regulus-aft
 
 @image regulus-departure-213683
 
-Regulus dies in captivity in Carthage. Later Roman writers add a story in which Carthage sends him to Rome on parole to arrange a peace, and Regulus keeps his word and returns to Carthage to die.
+Regulus dies in captivity in Carthage. A later Roman story adds that Carthage sends him to Rome on parole to arrange a peace, and that Regulus keeps his word and returns to Carthage to die.

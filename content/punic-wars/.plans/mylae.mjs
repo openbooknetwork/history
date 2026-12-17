@@ -38,7 +38,7 @@ writePlan(`${G}/020-mylae-corvus`, {
   markers: {
     'mylae-corvus-duilius': mark(0, 3100, 'Duilius', 'Corvi raised at the bows', 'rome', 'user'),
     'mylae-corvus-hannibal': mark(-1700, 600, 'Hannibal Gisco', 'The fastest ships race ahead', 'carthage', 'user'),
-    'mylae-corvus-main': mark(2500, -800, 'Carthaginian fleet', '130 ships by Polybius', 'carthage'),
+    'mylae-corvus-main': mark(2500, -800, 'Carthaginian fleet', '130 ships, by one account', 'carthage'),
     'mylae-corvus-cape': cape,
   },
 });

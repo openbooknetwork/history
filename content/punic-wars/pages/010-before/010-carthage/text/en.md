@@ -6,6 +6,10 @@ Two suffetes elected each year, a council of elders and a citizen assembly gover
 
 @image carthage-ports-525977
 
-For more than two centuries Carthage fights the Greek cities of Sicily, led by Syracuse, for control of the island. A series of treaties with Rome divides the trade of the two cities. Polybius dates the first to 509 BC. The last, in 279 BC, joins them against Pyrrhus of Epirus.
+For more than two centuries Carthage fights the Greek cities of Sicily, led by Syracuse, for control of the island. A series of treaties with Rome divides the trade of the two cities. The first, by one account, dates from 509 BC.\* The last, in 279 BC, joins them against Pyrrhus of Epirus.
 
 @image carthage-tanit-coin-c8dbfb
+
+### Notes
+
+\* Polybius.

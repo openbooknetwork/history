@@ -6,4 +6,8 @@ In 195 BC a Roman embassy accuses him of dealings with Antiochus III, king of th
 
 @image hannibal-tomb-gebze-892341
 
-Hannibal escapes to Crete and from there to King Prusias I of Bithynia, whom he serves in a war against Eumenes II of Pergamon. When Rome demands his surrender, he takes poison at [Libyssa](@libyssa-183) on the Sea of Marmara, near present-day Gebze, according to Livy and Nepos. The year of his death is given as 183, 182 or 181 BC.
+Hannibal escapes to Crete and from there to King Prusias I of Bithynia, whom he serves in a war against Eumenes II of Pergamon. When Rome demands his surrender, he takes poison at [Libyssa](@libyssa-183) on the Sea of Marmara, near present-day Gebze, by two ancient accounts.\* The year of his death is given as 183, 182 or 181 BC.
+
+### Notes
+
+\* Livy and Nepos.

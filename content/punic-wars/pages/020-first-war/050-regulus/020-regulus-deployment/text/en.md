@@ -2,4 +2,8 @@ In the spring of 255 BC [Xanthippus](@regulus-deployment-xanthippus) leads 12,00
 
 @image regulus-golitsyn-plan-caf8c9
 
-The next morning Xanthippus places the Carthaginian citizen infantry in the centre, with the veterans from Sicily and the new mercenaries on either side and the cavalry on both wings. The 100 elephants stand in a single line in front of the infantry. Regulus draws up his legions deeper and denser than usual, a formation Polybius thinks effective against elephants, though it shortens the Roman front. Skirmishers screen the legions, and the 500 horsemen are split between the wings.
+The next morning Xanthippus places the Carthaginian citizen infantry in the centre, with the veterans from Sicily and the new mercenaries on either side and the cavalry on both wings. The 100 elephants stand in a single line in front of the infantry. Regulus draws up his legions deeper and denser than usual, a formation that one account thinks effective against elephants,\* though it shortens the Roman front. Skirmishers screen the legions, and the 500 horsemen are split between the wings.
+
+### Notes
+
+\* Polybius.

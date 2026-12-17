@@ -2,4 +2,8 @@ The [Roman infantry](@cannae-enc-romans) press deeper into the bend of the Carth
 
 @image cannae-paullus-c0e545
 
-The Roman army is enclosed on all sides. Polybius writes that the outer ranks are cut down one after another and the survivors pushed together, until they are killed where they stand. Paullus, the former consul Servilius Geminus and Marcus Minucius Rufus, Fabius’s former master of horse, die in the fighting.
+The Roman army is enclosed on all sides. By one account the outer ranks are cut down one after another and the survivors pushed together, until they are killed where they stand.\* Paullus, the former consul Servilius Geminus and Marcus Minucius Rufus, Fabius’s former master of horse, die in the fighting.
+
+### Notes
+
+\* Polybius.

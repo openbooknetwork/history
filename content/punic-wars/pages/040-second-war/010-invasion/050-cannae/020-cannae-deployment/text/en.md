@@ -2,4 +2,8 @@ On the morning of 2 August [Varro](@cannae-deploy-varro) draws up the army on th
 
 @image cannae-ruins-22e9ce
 
-Hannibal rests his left on the river as well. [Hasdrubal](@cannae-deploy-hasdrubal) commands 6,000 to 7,000 Iberian and Gallic cavalry there, and [Hanno](@cannae-deploy-hanno) 3,000 to 4,000 Numidians on the right. In the centre Gauls and Iberians stand in alternating companies, with Hannibal and his brother Mago among them. Polybius writes that Hannibal advances these companies so that the line bulges towards the Romans in a crescent, while the Libyan infantry, armed with captured Roman equipment, stand back at both ends. Balearic slingers and javelinmen screen the front of both armies’ infantry.
+Hannibal rests his left on the river as well. [Hasdrubal](@cannae-deploy-hasdrubal) commands 6,000 to 7,000 Iberian and Gallic cavalry there, and [Hanno](@cannae-deploy-hanno) 3,000 to 4,000 Numidians on the right. In the centre Gauls and Iberians stand in alternating companies, with Hannibal and his brother Mago among them. By one account Hannibal advances these companies so that the line bulges towards the Romans in a crescent, while the Libyan infantry, armed with captured Roman equipment, stand back at both ends.\* Balearic slingers and javelinmen screen the front of both armies’ infantry.
+
+### Notes
+
+\* Polybius.

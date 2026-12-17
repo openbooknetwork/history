@@ -115,7 +115,7 @@ writePlan(`${G}/050-cannae-aftermath`, {
     'varro-216': { group: 'escape', name: 'Varro escapes to Venusia with 70 horsemen', color: 'rome', path: [P(3300, -900), [16.02, 41.18], [15.9, 41.05], [15.815, 40.965]] },
     'survivors-216': { group: 'escape', name: 'Survivors make for Canusium', color: 'rome', style: 'dashed', path: [P(800, -1600), [16.09, 41.25], [16.066, 41.225]] },
   },
-  markers: { 'cannae-after-field': { lnglat: P(1800, 300), icon: 'skull', color: 'rome', label: 'Battlefield', note: 'Polybius: 70,000 dead. Livy: 48,200' } },
+  markers: { 'cannae-after-field': { lnglat: P(1800, 300), icon: 'skull', color: 'rome', label: 'Battlefield', note: '70,000 or 48,200 dead' } },
   show: ['canusium-216', 'venusia-216'],
 });
 

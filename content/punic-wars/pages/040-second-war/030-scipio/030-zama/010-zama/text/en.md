@@ -4,4 +4,8 @@ The Roman Senate has ratified a draft peace, but with Hannibal back, Carthage re
 
 @image scipio-hannibal-meeting-83d784
 
-Polybius and Livy tell of a meeting between the two commanders before the battle, with only interpreters present. Hannibal offers peace, with Carthage giving up all claim to Sicily, Sardinia and Iberia, and Scipio refuses.
+Two ancient accounts tell of a meeting between the two commanders before the battle, with only interpreters present.\* Hannibal offers peace, with Carthage giving up all claim to Sicily, Sardinia and Iberia, and Scipio refuses.
+
+### Notes
+
+\* Polybius and Livy.

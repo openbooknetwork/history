@@ -1,4 +1,4 @@
-As the Roman wedge drives at the Carthaginian centre, [Hamilcar’s](@ecnomus-fights-hamilcar) ships fall back, probably rowing astern, and the consuls follow them. The third Roman squadron, slowed by its tows, falls behind, and a gap opens between the leading and the rear squadrons. Ancient and modern historians see this as Hamilcar’s plan: to break up the compact Roman formation and attack the ships from the side, away from the corvi.
+As the Roman wedge drives at the Carthaginian centre, [Hamilcar’s](@ecnomus-fights-hamilcar) ships fall back, probably rowing astern, and the consuls follow them. The third Roman squadron, slowed by its tows, falls behind, and a gap opens between the leading and the rear squadrons. The ancient account and modern ones alike see this as Hamilcar’s plan: to break up the compact Roman formation and attack the ships from the side, away from the corvi.
 
 @image ecnomus-punic-keel-4fe6c7
 

@@ -6,4 +6,8 @@ Probably in 237 BC the native Sardinians drive the mutineers out, and they flee 
 
 @image sardinia-tuvixeddu-67c620
 
-Weakened by thirty years of war, Carthage gives up both islands and pays a further 1,200 talents. Polybius calls the seizure unjust and names it the main cause of the next war between the two cities. Rome fights revolts on the islands for years afterwards and governs them as one province.
+Weakened by thirty years of war, Carthage gives up both islands and pays a further 1,200 talents. One account calls the seizure unjust and names it the main cause of the next war between the two cities.\* Rome fights revolts on the islands for years afterwards and governs them as one province.
+
+### Notes
+
+\* Polybius.

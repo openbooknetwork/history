@@ -2,4 +2,8 @@ For several days the two armies form up on the plain between the camps and stand
 
 @image ilipa-aerial-395b83
 
-Polybius writes that Hasdrubal leads out his army late in the morning, and that Scipio always comes out after him. Neither side attacks, and in the evening both march back into camp. Scipio lets the Carthaginians grow used to the pattern.
+By one account Hasdrubal leads out his army late in the morning, and Scipio always comes out after him.\* Neither side attacks, and in the evening both march back into camp. Scipio lets the Carthaginians grow used to the pattern.
+
+### Notes
+
+\* Polybius.

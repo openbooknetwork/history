@@ -126,7 +126,7 @@ writePlan(`${G}/060-zama-peace`, {
     'scipio-tunis-202': { name: 'Scipio returns to Tunis', color: 'rome', path: [[9.43, 36.31], [9.65, 36.5], [9.95, 36.68], [10.17, 36.79]] },
   },
   markers: {
-    'zama-peace-field': { lnglat: P(0, 600), icon: 'skull', color: 'carthage', label: 'Zama', note: 'Polybius: 20,000 dead, 20,000 captured' },
+    'zama-peace-field': { lnglat: P(0, 600), icon: 'skull', color: 'carthage', label: 'Zama', note: '20,000 dead, 20,000 captured, by one account' },
   },
   show: ['hadrumetum-203', 'carthage-201', 'tunis-203'],
 });

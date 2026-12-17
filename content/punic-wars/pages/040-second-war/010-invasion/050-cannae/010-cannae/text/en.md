@@ -7,3 +7,7 @@ In spring Hannibal leaves his winter quarters at [Geronium](@geronium-217) and t
 Paullus camps two thirds of the army on one bank of the river and fortifies a smaller camp on the other bank, about 2 km away. On 1 August Hannibal offers battle and Paullus declines. Numidian cavalry then ride up to the smaller camp and attack the Romans fetching water from the river.
 
 @image cannae-column-fbeca5
+
+### Notes
+
+\* Figures: Polybius for the first count of each side’s losses, Livy for the second.

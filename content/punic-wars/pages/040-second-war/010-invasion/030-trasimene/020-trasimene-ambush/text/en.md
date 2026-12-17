@@ -2,4 +2,4 @@ At the time the road followed the north shore of the lake, between the water and
 
 @image trasimene-vatican-map-c6bf9d
 
-After dark Hannibal sends his army on night marches behind the hills, to the slopes that face away from the lake. The cavalry take post furthest west, near the entrance to the shore road, the Gallic infantry in the middle, and the African and Iberian infantry furthest east, close to the camp. Modern historians place most of the light infantry around the defile or with the [Gauls](@trasimene-ambush-gauls).
+After dark Hannibal sends his army on night marches behind the hills, to the slopes that face away from the lake. The cavalry take post furthest west, near the entrance to the shore road, the Gallic infantry in the middle, and the African and Iberian infantry furthest east, close to the camp. Most of the light infantry are thought to wait around the defile or with the [Gauls](@trasimene-ambush-gauls).

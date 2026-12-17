@@ -108,7 +108,7 @@ writePlan(`${G}/050-metaurus-aftermath`, {
     'hannibal-207': { name: 'Hannibal withdraws to Bruttium', color: 'carthage', style: 'dashed', path: [[16.0, 41.05], [16.45, 40.6], [16.75, 40.2], [16.85, 39.75], [16.95, 39.35]] },
   },
   markers: {
-    'metaurus-aftermath-field': { lnglat: P(1300, 800), icon: 'skull', color: 'carthage', label: 'The Metaurus', note: 'Polybius: 10,000 dead. Livy: 56,000' },
+    'metaurus-aftermath-field': { lnglat: P(1300, 800), icon: 'skull', color: 'carthage', label: 'The Metaurus', note: '10,000 or 56,000 dead' },
   },
 });
 

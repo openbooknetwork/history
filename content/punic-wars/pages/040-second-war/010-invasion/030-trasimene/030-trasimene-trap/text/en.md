@@ -1,4 +1,4 @@
-The Romans set off very early and march east along the shore, probably in three parallel columns ready to form a battle line. Ancient accounts describe a thick morning mist over the lake, which some modern historians think exaggerated. Flaminius sends no cavalry ahead to scout.
+The Romans set off very early and march east along the shore, probably in three parallel columns ready to form a battle line. Ancient accounts describe a thick morning mist over the lake, which some now think exaggerated. Flaminius sends no cavalry ahead to scout.
 
 @image trasimene-tuoro-82f4d1
 

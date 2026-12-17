@@ -41,7 +41,7 @@ const JANISSARIES = unit('ottomans', 'infantry', -50, 240, 1000, 150, OTT, 'jani
 const MURAD = unit('ottomans', 'cavalry', 0, -250, 500, 150, OTT, 'murad', 'Murad with the horsemen of his household, by the burial mound from which he watches the battle');
 const KING = cr('poland', 'knights', -350, 420, 'king', 'Władysław with his Polish guard: one of the two banners of the centre, 3,500 men with the Hungarian royal banner');
 const ROYAL = cr('hungary', 'knights', 130, 420, 'royal', 'The Hungarian royal banner: the king’s Hungarian guard, royal mercenaries and the banners of Hungarian nobles');
-const WALLACHIANS = unit('wallachia', 'cavalry', -100, 2650, 900, 250, CHR, 'wallachians', 'Mircea’s Wallachian horsemen in reserve behind the centre, 4,000 by Setton');
+const WALLACHIANS = unit('wallachia', 'cavalry', -100, 2650, 900, 250, CHR, 'wallachians', 'Mircea’s Wallachian horsemen in reserve behind the centre, 4,000 by one count');
 const WAGONS = unit('hungary', 'wagon-fort', -1100, 3050, 600, 380, CHR, 'wagons', 'The wagon fort, held by 300 or 600 Czech and Ruthenian mercenaries with Poles, Lithuanians and Wallachians, 7 to 10 men to a wagon, with bombards', { count: 60 });
 
 // --- overview: the town, the lake, the plateau and the two camps on the evening of 9 November ---

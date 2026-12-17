@@ -6,4 +6,4 @@ Constantine sends an envoy to ask that the lands of the duchy of Athens be left 
 
 @image mistra-despots-palace-515b80
 
-The Ottomans burn Corinth, and Murad marches along the northern coast to [Patras](@patras-1430), where the town is sacked and burned and the citadel holds out. Turahan raids the interior with 7,000 men as far as Mistra but does not take it. Before winter the Ottomans leave the Morea with, by the chroniclers’ accounts, 60,000 captives. The despots accept Murad as their lord, pay him tribute and promise never to rebuild the wall, and the duchy of Athens returns to Ottoman allegiance.
+The Ottomans burn Corinth, and Murad marches along the northern coast to [Patras](@patras-1430), where the town is sacked and burned and the citadel holds out. Turahan raids the interior with 7,000 men as far as Mistra but does not take it. Before winter the Ottomans leave the Morea with, by the accounts of the time, 60,000 captives. The despots accept Murad as their lord, pay him tribute and promise never to rebuild the wall, and the duchy of Athens returns to Ottoman allegiance.

@@ -1,4 +1,4 @@
-Hunyadi Yanoş 6 Haziran 1446’dan beri çocuk yaştaki kral V. Ladislaus adına Macaristan’ı vali olarak yönetir. Aralık 1447’de Eflak’a girmiş, Bălteni bataklıklarında öldürülen II. Vlad’ı tahttan indirmiş ve yerine yeni bir voyvoda getirmişti. Tarihçiler bu voyvodanın II. Vladislav mı, yoksa II. Basarab’ın oğlu Dan mı olduğu konusunda ayrılır. Şubat 1448’de Hunyadi’nin askerleri III. Petru’yu Boğdan tahtına çıkarır. Eylülde Hunyadi Papa V. Nikolaus’a yazdığı mektupta Osmanlıları tek bir meydan savaşında yenip Avrupa’dan atmak istediğini bildirir.
+Hunyadi Yanoş 6 Haziran 1446’dan beri çocuk yaştaki kral V. Ladislaus adına Macaristan’ı vali olarak yönetir. Aralık 1447’de Eflak’a girmiş, Bălteni bataklıklarında öldürülen II. Vlad’ı tahttan indirmiş ve yerine yeni bir voyvoda getirmişti. Bu voyvodanın II. Vladislav mı, yoksa II. Basarab’ın oğlu Dan mı olduğu tartışmalıdır. Şubat 1448’de Hunyadi’nin askerleri III. Petru’yu Boğdan tahtına çıkarır. Eylülde Hunyadi Papa V. Nikolaus’a yazdığı mektupta Osmanlıları tek bir meydan savaşında yenip Avrupa’dan atmak istediğini bildirir.
 
 @image hunyadi-slovak-1700-e4b0eb
 

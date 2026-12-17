@@ -1,4 +1,4 @@
-John Hunyadi has ruled Hungary as governor for the child king Ladislaus V since 6 June 1446. In December 1447 he invaded Wallachia and deposed Vlad II, who was killed in the marshes of Bălteni, and set up a new voivode. Historians disagree whether the new voivode was Vladislav II or Dan, a son of Basarab II. In February 1448 Hunyadi’s troops put Peter III on the throne of Moldavia, and in September he writes to Pope Nicholas V that he means to defeat the Ottomans in one battle and drive them out of Europe.
+John Hunyadi has ruled Hungary as governor for the child king Ladislaus V since 6 June 1446. In December 1447 he invaded Wallachia and deposed Vlad II, who was killed in the marshes of Bălteni, and set up a new voivode. It is disputed whether the new voivode was Vladislav II or Dan, a son of Basarab II. In February 1448 Hunyadi’s troops put Peter III on the throne of Moldavia, and in September he writes to Pope Nicholas V that he means to defeat the Ottomans in one battle and drive them out of Europe.
 
 @image hunyadi-slovak-1700-e4b0eb
 

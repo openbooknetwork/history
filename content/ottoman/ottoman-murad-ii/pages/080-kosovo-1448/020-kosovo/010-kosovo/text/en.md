@@ -2,4 +2,8 @@ The armies meet on Kosovo field, the plain on which Murad I and Prince Lazar of 
 
 @image kosovo-field-drenoc-2955b5
 
-Modern estimates give the crusaders 22,000 to 30,000 men and the Ottomans 40,000 to 60,000, and Turkish historians put the Ottomans at about 40,000. Hunyadi’s main strength is his heavy horse, and the sources give him 800 to 2,000 war wagons, each with a gun. Murad commands the janissaries and the guns in the centre, and his son Mehmed, sixteen, leads the Anatolian troops on the right wing in his first battle. Hunyadi holds the crusader centre himself, and the Wallachians form his left wing.
+Modern estimates give the crusaders 22,000 to 30,000 men and the Ottomans 40,000 to 60,000, and Turkish accounts put the Ottomans at about 40,000. Hunyadi’s main strength is his heavy horse, and the sources give him 800 to 2,000 war wagons, each with a gun. Murad commands the janissaries and the guns in the centre, and his son Mehmed, sixteen, leads the Anatolian troops on the right wing in his first battle. Hunyadi holds the crusader centre himself, and the Wallachians form his left wing.
+
+### Notes
+
+\* Figures: Chalkokondyles for 4,000 and 17,000; Babinger for 34,000; Bonfini for 8,000.

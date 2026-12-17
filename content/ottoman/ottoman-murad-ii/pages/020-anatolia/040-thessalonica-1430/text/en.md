@@ -4,6 +4,10 @@ Hunger and flight have cut the city’s people from 20,000 or more to between 10
 
 @image thessaloniki-walls-nyca-d694f3
 
-The Venetians flee to Antonio Diedo’s galleys in the harbour and sail to Negroponte. The city is plundered for three days, and by the account of the eyewitness John Anagnostes 7,000 people are carried off as captives, many of whom Đurađ Branković later ransoms. On the fourth day Murad enters the city, prays in the church of the Acheiropoietos, which becomes its first mosque, and gives the houses back to their owners. In July 1430 Hamza Bey makes peace with Venice, which gives up Thessalonica and keeps Durazzo, Scutari and Antivari in Albania.
+The Venetians flee to Antonio Diedo’s galleys in the harbour and sail to Negroponte. The city is plundered for three days, and by one account 7,000 people are carried off as captives,\* many of whom Đurađ Branković later ransoms. On the fourth day Murad enters the city, prays in the church of the Acheiropoietos, which becomes its first mosque, and gives the houses back to their owners. In July 1430 Hamza Bey makes peace with Venice, which gives up Thessalonica and keeps Durazzo, Scutari and Antivari in Albania.
 
 @image acheiropoietos-interior-b59947
+
+### Notes
+
+\* Figures: Anagnostes, an eyewitness, for the 7,000 captives.

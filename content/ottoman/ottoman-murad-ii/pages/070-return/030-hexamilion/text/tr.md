@@ -6,4 +6,4 @@ Konstantinos bir elçi gönderip Atina Dükalığı topraklarının kendisine b�
 
 @image mistra-despots-palace-515b80
 
-Osmanlılar Korint’i yakar, Murad da kuzey kıyısı boyunca [Balyabadra’ya](@patras-1430) yürür, kent yağmalanıp yakılır ama iç kale direnir. Turahan 7.000 kişiyle iç bölgelere Mistra’ya kadar akın eder, ama kenti alamaz. Osmanlılar kış gelmeden, dönemin tarihçilerine göre 60.000 esirle Mora’dan ayrılır. Despotlar Murad’ı efendileri olarak tanır, ona vergi öder ve suru bir daha yapmamaya söz verir, Atina Dükalığı da yeniden Osmanlılara bağlanır.
+Osmanlılar Korint’i yakar, Murad da kuzey kıyısı boyunca [Balyabadra’ya](@patras-1430) yürür, kent yağmalanıp yakılır ama iç kale direnir. Turahan 7.000 kişiyle iç bölgelere Mistra’ya kadar akın eder, ama kenti alamaz. Osmanlılar kış gelmeden, dönemin anlatımlarına göre 60.000 esirle Mora’dan ayrılır. Despotlar Murad’ı efendileri olarak tanır, ona vergi öder ve suru bir daha yapmamaya söz verir, Atina Dükalığı da yeniden Osmanlılara bağlanır.

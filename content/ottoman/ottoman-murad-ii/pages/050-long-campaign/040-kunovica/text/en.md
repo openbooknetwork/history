@@ -2,6 +2,6 @@ The crusaders march back by [Sofia](@sofia-1443), across the Iskar and along the
 
 @image pirot-fortress-f278ec
 
-Many Ottoman commanders are captured, among them Mahmud Bey, a brother of the grand vizier Çandarlı Halil Pasha. Ottoman chroniclers blame the rivalry between Kasım and Turahan for the defeat, and some say that Đurađ bribed Turahan to stay out of the fight. Murad holds Turahan responsible for the losses and for Mahmud’s capture and has him imprisoned at Tokat.
+Many Ottoman commanders are captured, among them Mahmud Bey, a brother of the grand vizier Çandarlı Halil Pasha. The Ottoman accounts blame the rivalry between Kasım and Turahan for the defeat, and some say that Đurađ bribed Turahan to stay out of the fight. Murad holds Turahan responsible for the losses and for Mahmud’s capture and has him imprisoned at Tokat.
 
 Four days after the battle the army reaches [Prokuplje](@prokuplje-1444). Đurađ proposes to spend the winter in the fortified towns of Serbia and to go on with the campaign in the spring, but Władysław and Hunyadi refuse and march home. They reach [Belgrade](@belgrade-1427) by the end of January 1444 and Buda in February, where they are welcomed as victors. The king and Cesarini spread word of the victories and contradict anyone who speaks of the losses in the mountains.

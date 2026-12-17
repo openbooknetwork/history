@@ -2,6 +2,10 @@
 
 @image lake-varna-e8aa5f
 
-Kenneth Setton Haçlıları 16.000 kadar asker ve 4.000 Eflaklı olarak verir, Macar tarihçi Lajos Elekes ise yalnız Macarlarla Lehleri 30.000 kişi olarak gösterir. Günümüz tahminleri Osmanlı ordusunu 50.000 ile 60.000 arasında gösterir, Halil İnalcık ise 30.000 kadarı Anadolu’dan olmak üzere 37.000 ile 40.000 kişi verir.
+Bir sayıma göre Haçlılar 16.000 kadar asker ve 4.000 Eflaklıdır, bir başkasına göre ise yalnız Macarlarla Lehler 30.000 kişidir.\* Günümüz tahminleri Osmanlı ordusunu 50.000 ile 60.000 ya da 30.000 kadarı Anadolu’dan olmak üzere 37.000 ile 40.000 kişi olarak gösterir.\*
 
 Gece toplanan savaş meclisinde Kardinal Cesarini önce geri çekilmeyi ister, sonra donanma gelene kadar araba istihkâmının arkasında beklemeyi önerir. Macar büyükleri ile Hırvat ve Çek komutanlar onu destekler. Hunyadi Yanoş ise gelip gelmeyeceği belli olmayan bir donanmayı arabalarının arkasında bekleyen bir ordunun açlıktan güçten düşeceğini söyler. Yirmi yaşındaki Vladislav Hunyadi’nin yanında yer alır ve komutayı ona verir.
+
+### Notlar
+
+\* Rakamlar: 16.000 Haçlı için Setton, 30.000 için Elekes, 37.000 ile 40.000 Osmanlı için İnalcık, Osmanlı ölüleri için Emecen.

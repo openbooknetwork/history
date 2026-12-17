@@ -6,4 +6,8 @@ Turahan Bey, governor of Thessaly from early 1423, leads his horsemen south into
 
 @image manuel-ii-family-57cf74
 
-Murad does not accept the handover, and probably in February 1424 he has a Venetian envoy thrown into prison. Doukas has him say that the city is his inheritance, won from the Byzantines by his grandfather Bayezid. In the same month Byzantium makes peace with Murad: it gives back the towns on the Black Sea and the Sea of Marmara that it had gained in 1403, except [Mesembria](@mesembria) and Selymbria, and pays a yearly tribute of 300,000 akçe. The empire, again an Ottoman vassal, holds little more than [Constantinople](@constantinople), these two towns and the Morea.
+Murad does not accept the handover, and probably in February 1424 he has a Venetian envoy thrown into prison. By one account he says that the city is his inheritance, won from the Byzantines by his grandfather Bayezid.\* In the same month Byzantium makes peace with Murad: it gives back the towns on the Black Sea and the Sea of Marmara that it had gained in 1403, except [Mesembria](@mesembria) and Selymbria, and pays a yearly tribute of 300,000 akçe. The empire, again an Ottoman vassal, holds little more than [Constantinople](@constantinople), these two towns and the Morea.
+
+### Notes
+
+\* Doukas.

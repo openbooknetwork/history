@@ -82,7 +82,7 @@ writePlan(`${G}/020-kosovo-flanks`, {
       unit('ottomans', 'light', 3150, 2150, 800, 150, toward([3150, 2150], [1950, 1950]), 'light-right', 'Ottoman light horse on the flank of the right wing'),
       unit('hungary', 'cavalry', -1900, 1950, 1100, 260, CHR, 'right', 'The crusader right wing: Hungarian horse, light and heavy, against the Ottoman left'),
       KNIGHTS,
-      unit('wallachia', 'cavalry', 1950, 1950, 1200, 280, CHR, 'left', 'The crusader left wing: the Wallachian horsemen, about 8,000 by Cartledge, with Moldavian and Hungarian horse, against the Ottoman right'),
+      unit('wallachia', 'cavalry', 1950, 1950, 1200, 280, CHR, 'left', 'The crusader left wing: the Wallachian horsemen, about 8,000 by one count, with Moldavian and Hungarian horse, against the Ottoman right'),
       WAGONS,
     ],
     arrows: [
@@ -149,7 +149,7 @@ writePlan(`${G}/040-kosovo-camp`, {
       unit('ottomans', 'cavalry', -1350, -550, 1000, 300, toward([-1350, -550], [300, -550]), 'rumelians', 'The Rumelian sipahis close round the wagon fort from the west'),
       unit('ottomans', 'cavalry', 1950, -500, 1000, 300, toward([1950, -500], [300, -550]), 'anatolians', 'The Anatolian troops under Mehmed close round the wagon fort from the east'),
       unit('ottomans', 'cavalry', 1200, -1500, 1000, 300, toward([1200, -1500], [300, -550]), 'thessalians', 'The Thessalian sipahis behind the wagon fort'),
-      unit('wallachia', 'cavalry', 2700, 1250, 700, 220, OTT, 'wallachians', 'The Wallachians, who go over to Murad on 20 October on terms he offers. Emanuel Antoche thinks the desertion an exaggeration'),
+      unit('wallachia', 'cavalry', 2700, 1250, 700, 220, OTT, 'wallachians', 'The Wallachians, who go over to Murad on 20 October on terms he offers. By one view the desertion is exaggerated'),
       unit('hungary', 'wagon-fort', 300, -550, 900, 500, CHR, 'wagon-fort', 'The wagon fort with the foot and the guns that are left. A last assault on the next day destroys the troops still inside', { count: 40 }),
     ],
     arrows: [

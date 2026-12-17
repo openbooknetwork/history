@@ -3,16 +3,19 @@
 The rules every agent of this story follows, beyond `agents/`.
 
 ## Shape
-- **40 pages in eight sections, phase pages counted.** A section's plan holds exactly the count of its agreed page
-  list (010: 4, 020: 8, 030: 3, 040: 6, 050: 4, 060: 5, 070: 5, 080: 5). The brief and its slices say 38, with 3
+- **41 pages in eight sections, phase pages counted.** A section's plan holds exactly the count of its agreed page
+  list (010: 4, 020: 8, 030: 3, 040: 6, 050: 5, 060: 5, 070: 5, 080: 5). The brief and its slices say 38, with 3
   for 050 and 4 for 080: the agreed page lists replace those two counts.
+- **One battle a page.** Hill 70 and Verdun in August 1917 have a page each, so 050 holds 5 (the user, 17 December
+  2026).
 - **Seventeen phase pages.** Arras 2, the Chemin des Dames 2, Messines 2, Third Ypres 8 (Pilckem Ridge and
   Langemarck 2, Plumer's steps 4, Passchendaele 2) and Cambrai 3. Hill 70, Verdun in August 1917 and La Malmaison
   have a card and no phase pages.
 - **Time order.** Pages and sections run in order of their first day. A battle's phase pages stand together with no
   other page between them. The later fighting at Arras has its own page after the two phases of the Aisne. Hill
-  70 is told on the page of 20 August. La Malmaison, Caporetto and the first Americans in the line stand between
-  Plumer's last step and the first Canadian attack.
+  70, which opens on 15 August, has its page after the two phases of Pilckem Ridge and Langemarck, and Verdun in
+  August the next. La Malmaison, Caporetto and the first Americans in the line stand between Plumer's last step and
+  the first Canadian attack.
 
 ## Scope
 - **A war, one front, February to December 1917.** No page on how people lived. The Russian revolutions, the

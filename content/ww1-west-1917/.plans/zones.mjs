@@ -259,7 +259,7 @@ const GZ = { feb: 'german-feb-1917', ancre: 'german-ancre-1917', march: 'german-
 for (const [k, id] of Object.entries(GZ)) z.zone(id, { family: 'german', ...GERMAN }, ST[k].shape, ST[k].tests);
 
 const FZ = { feb: 'french-feb-1917', ancre: 'french-ancre-1917', march: 'french-march-1917', sieg: 'french-siegfried-1917', vimy: 'french-vimy-1917',
-  arras: 'french-arras-1917', aisne: 'french-aisne-1917', april: 'french-april-1917', may: 'french-may-1917', langemarck: 'french-hill-70-1917',
+  arras: 'french-arras-1917', aisne: 'french-aisne-1917', april: 'french-april-1917', may: 'french-may-1917', mess: 'french-messines-1917', langemarck: 'french-hill-70-1917',
   verdun: 'french-verdun-1917', ailette: 'french-ailette-1917', cambrai: 'french-cambrai-1917', bourlon: 'french-bourlon-1917', dec: 'french-december-1917' };
 const swap = t => ({ inside: Object.fromEntries(Object.entries(t.outside).filter(([n, p]) => z.turf.booleanPointInPolygon(p, FRANCE))), outside: Object.fromEntries(Object.entries(t.inside).filter(([n, p]) => z.turf.booleanPointInPolygon(p, FRANCE))) });
 for (const [k, id] of Object.entries(FZ)) z.zone(id, { family: 'french', ...FRENCH }, z.diff(FRANCE, ST[k].shape), swap(ST[k].tests));

@@ -35,17 +35,30 @@
   phase_of: pilckem-langemarck-1917
   markers: []
   battles: []
-- id: verdun-and-hill-70
-  title: "Verdun, Hill 70 and the Change to Plumer"
-  date: "15–27 August 1917"
+- id: hill-70
+  title: "Hill 70"
+  date: "15–25 August 1917"
+  when: 1917-08-16
+  tells: >-
+    On 15 August, a day before the second attack at Langemarck, the Canadian Corps attacks near Lens to keep German
+    divisions from going to Flanders. Currie has chosen Hill 70, north of the town, over the town itself. His men
+    take it that morning and hold it against 21 counter-attacks and mustard gas. The attacks into Lens of 21 and 23
+    August fail, and Lens stays German.
+  rests_on: ["050.27", "050.28", "050.29", "050.30", "050.31", "050.32", "050.33", "050.34", "050.43", "050.51",
+    "050.52", "050.53", "050.54", "050.55", "050.56", "050.57"]
+  markers: [lens]
+  battles: [{ id: hill-70-1917, phases: false }]
+- id: verdun-in-august
+  title: "Verdun and the Change to Plumer"
+  date: "20–27 August 1917"
   when: 1917-08-20
   tells: >-
-    On 20 August the French attack at Verdun on both banks of the Meuse and take Mort-Homme, the next day Hill 304,
-    and about 10,000 prisoners, and the German 5th Army cannot answer, for its counter-attack divisions have gone to
-    Flanders. Near Lens the Canadians hold Hill 70, taken on 15 August, against counter-attacks, and Lens stays
-    German. At Ypres Gough's attacks have stalled in rain and mud, and on 25 August (Bean: 26 August) Haig gives
-    the main attack to Plumer and his Second Army.
-  rests_on: ["050.13", "050.21", "050.24", "050.25", "050.26", "050.27", "050.28", "050.29", "050.30", "050.31",
-    "050.32", "050.33", "050.34", "050.35", "050.36", "050.42", "050.43"]
-  markers: [verdun, mort-homme, hill-304, lens, ypres-aug-1917]
-  battles: [{ id: hill-70-1917, phases: false }, { id: verdun-1917, phases: false }]
+    On 20 August the French attack at Verdun on both banks of the Meuse, in support of the British in Flanders. They
+    take Mort-Homme and then Hill 304, Côte 344 and Samogneux, with about 10,000 prisoners, and the German 5th Army
+    has no divisions for a great counter-stroke, for they have gone to Flanders. At Ypres Gough's attacks have
+    stalled in rain and mud, and on 25 August (Bean: 26 August) Haig gives the main attack to Plumer and his Second
+    Army.
+  rests_on: ["050.13", "050.21", "050.24", "050.25", "050.26", "050.35", "050.36", "050.42", "050.45", "050.46",
+    "050.47", "050.48", "050.49", "050.50"]
+  markers: [verdun, mort-homme, hill-304, beaumont]
+  battles: [{ id: verdun-1917, phases: false }]

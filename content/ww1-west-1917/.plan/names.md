@@ -56,6 +56,7 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Otto von Below; Below | commander of the German 6th Army from 23 April 1917, at Arras and Hill 70, and then of the Austro-German 14th Army at Caporetto: the Hill 70 article says that soon after that battle he took command of the 14th Army | 020 (020.21) |  |
 | Ludwig von Falkenhausen; Falkenhausen | commander of the German 6th Army at Arras until 23 April 1917, removed after the defeat of 9 April | 020 (020.6) |  |
 | Fritz von Lossberg; Lossberg | German staff officer whom Ludendorff sent to the 6th Army as chief of staff on 11 April 1917, and chief of staff of the 4th Army in Flanders from June; Fasse writes of him as the specialist sent where things went wrong | 020 (020.20) | Loßberg |
+| Max von Gallwitz; Gallwitz | commander of the German 5th Army at Verdun in August 1917, whose chief of staff Ludendorff dismissed over his head after the defeat | 050 (050.50) |  |
 | Max von Boehn; Boehn | commander of the German 7th Army on the Aisne, who judged the Chemin des Dames untenable after 23 October 1917 | 020 (020.31) |  |
 | Hermann von Kuhl; Kuhl | Crown Prince Rupprecht's chief of staff, who proposed giving up the Messines salient before the attack | 040 (040.7) |  |
 | Friedrich Sixt von Armin; Sixt von Armin | commander of the German 4th Army in Flanders, at Messines and Third Ypres | 040 (040.8) |  |

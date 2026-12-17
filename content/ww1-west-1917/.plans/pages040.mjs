@@ -75,7 +75,7 @@ const pages = [
   { dir: '020-the-americans-arrive',
     title: 'The Americans Arrive', date: 'June – July 1917', when: '1917-06-10',
     bbox: [-2.6, 45.8, 8.5, 51.6],
-    zones: ['german-messines-1917', 'french-may-1917', 'belgian-messines-1917', 'britain-1917', 'neutral-1917'],
+    zones: ['german-messines-1917', 'french-messines-1917', 'belgian-messines-1917', 'britain-1917', 'neutral-1917'],
     routes: [],
     markers: {
       'saint-nazaire': { lnglat: P.saintNazaire, icon: 'ship', color: 'american', label: 'Saint-Nazaire',
@@ -92,7 +92,7 @@ const pages = [
   { dir: '030-nieuport',
     title: 'Nieuport and Mustard Gas', date: '10 July 1917', when: '1917-07-10',
     bbox: [2.5, 50.98, 3.0, 51.26],
-    zones: ['german-nieuport-1917', 'french-may-1917', 'belgian-nieuport-1917', 'britain-1917', 'neutral-1917'],
+    zones: ['german-nieuport-1917', 'french-messines-1917', 'belgian-nieuport-1917', 'britain-1917', 'neutral-1917'],
     routes: ['german-1917-strandfest'],
     routeFiles: {
       // a reconstruction: the attack fell between Lombartzyde and the sea and took the dune bridgehead to the Yser;
@@ -114,7 +114,7 @@ const pages = [
   { dir: '040-before-ypres',
     title: 'The Guns Open at Ypres', date: 'Mid – late July 1917', when: '1917-07-15',
     bbox: [2.65, 50.72, 3.2, 51.0],
-    zones: ['german-nieuport-1917', 'french-may-1917', 'belgian-nieuport-1917', 'britain-1917', 'neutral-1917'],
+    zones: ['german-nieuport-1917', 'french-messines-1917', 'belgian-nieuport-1917', 'britain-1917', 'neutral-1917'],
     routes: [],
     markers: {
       ypres,

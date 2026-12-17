@@ -11,7 +11,7 @@ section:
     Haig's aim in Flanders from section 040.
   introduces: [Third Ypres, the Eingreif (counter-attack) divisions, Pilckem, Bixschoote, St Julien, Langemarck,
     Gheluvelt, the Wilhelmstellung, John Charteris, Philip Griffiths, John Hussey, Ernest Gold, Hill 70,
-    Arthur Currie, the Canadian Corps, Mort-Homme, Hill 304]
+    Arthur Currie, the Canadian Corps, Mort-Homme, Hill 304, Max von Gallwitz]
   hands_on: >-
     At the end of August the British hold Pilckem ridge, St Julien and Langemarck, but the Gheluvelt plateau is
     still German, and Haig has halted the attacks until the weather improves and given the main attack to Plumer.
@@ -20,7 +20,7 @@ section:
     could have been foreseen.
   left_out:
     - { event: "The guns of each side counted gun by gun (050.8): Bean's 3,091 British guns and Wikipedia's count by army", why: "the card page gives the bombardment and its length; the two counts are of different things and the page needs no figure to lead into the battle" }
-    - { event: "The Hill 70 attack's hours, blue line in twenty minutes and red line at about 6 a.m. (050.43)", why: "the page tells Hill 70 in a few sentences beside Verdun and the change of command; the hill taken that morning is enough" }
+    - { event: "The Hill 70 attack's first objective, the blue line reached in twenty minutes (050.43)", why: "the page gives the start and the end of the morning; the line between them adds nothing" }
 pages:
   pilckem-ridge:
     account: >-
@@ -54,49 +54,77 @@ pages:
     images:
       - { name: ypres-pillbox-1917, shows: "a German concrete pillbox in the Ypres salient, 1917" }
       - { name: gough-portrait, shows: "General Hubert Gough, commander of the British Fifth Army, about 1917" }
-  verdun-and-hill-70:
+  hill-70:
     account: >-
-      Three things in the days round 20 August, told in this order. Hill 70 first, as it then stood (the brief:
-      it opens on 15 August, one day before Langemarck, and is told on this page): Currie, newly in command of the
-      Canadian Corps, chose the hill north of Lens over a direct attack on the town (050.30); on 15 August, as a
-      diversion to keep German divisions from Flanders, the 1st and 2nd Canadian Divisions took the hill, with the
-      4th making a feint at Lens, against the 7th Division of the German 6th Army (050.27, 050.31); over three
-      days they broke 21 counter-attacks with machine-guns and artillery directed from the hill while the Germans
-      fired mustard gas on a large scale (050.28); the attacks into Lens of 21 and 23 August failed, the Germans
-      kept the town, and the battle ended on 25 August with the hill Canadian (050.29). Divisions meant for Flanders
-      had to stay at Lens, and the German reliefs at Ypres broke down (050.34). Canadian losses about 9,200; German
-      losses disputed, from about 10,000 to as many as 25,000, each with its author (050.32, 050.33). Then Verdun:
-      on 20 August, after an eight-day bombardment on a front of about 18 km, the French Second Army, committed by
-      Pétain in support of Flanders and held back from mid-July partly by the mutinies, took Mort-Homme on the left
-      bank and Hill 304 the next day, and on the right bank Bois Talou, Champneuville, Côte 344 and Samogneux, to
-      the outskirts of Beaumont by 26 August; the German 5th Army could not counter-attack, for its Eingreif
-      divisions had gone to Flanders (050.24, 050.25, 050.42); about 10,000 prisoners (050.26); Ludendorff wrote
-      that the French army had overcome its depression (050.24). This is the first great French attack since the
-      Aisne, and the reader of section 030 should feel it. Last, Ypres: in rain and mud the Fifth Army's attacks
-      of 22 to 27 August on the plateau gained almost nothing; Gough told Haig the heights could not be taken
-      without more help from the Second Army, and on 27 August Haig halted the attacks until the weather improved
-      (050.13, 050.21, 050.35). Haig gave the main attack to Plumer, with the front facing the Gheluvelt plateau,
-      Gough's army to work on the left (050.36). No route is drawn: no source gives the way of the Eingreif
-      divisions to Flanders. Verdun, Mort-Homme and Hill 304 stand within a few pixels at the opening view, and two
-      of them wait under Mort-Homme: the text links all three.
+      The whole battle, from its start to its end, as it has a card and no phase pages. Why: on 7 July Haig orders the
+      Canadian Corps to take Lens, a coal-mining town German since October 1914, so that the German 6th Army cannot
+      send troops north to Flanders (050.51). Currie, at the head of the corps since June, persuades his superiors to
+      let him take the high ground north of the ruined town first: a direct attack would cost too many men, and the
+      Germans cannot leave the hill in other hands (050.30, 050.52). Rain puts the attack off from 30 July to 15
+      August (050.53). The day: at 4:25 a.m. the 1st and 2nd Canadian Divisions go up the hill, with the 4th making a
+      feint at Lens, against the 7th Division of the German 6th Army (050.27, 050.31, 050.54), and by 6:00 they hold
+      the top and most of their objectives (050.27, 050.43); at about 8:15 the 4th Guard Division makes the first
+      great counter-attack over open ground and is cut down (050.54). By 18 August 21 counter-attacks have failed,
+      while the Germans fire 15,000 to 20,000 mustard gas shells and the gunners suffer from them (050.28, 050.55).
+      Then Lens itself: on 21 August the Canadian attack meets a German one between the lines, and that attack and the
+      one of 23 August fail (050.29, 050.56). The battle ends on 25 August with the hill Canadian and Lens German.
+      Canadian losses about 9,200; German losses disputed, from about 10,000 to as many as 25,000 (050.32, 050.33).
+      What it did for Flanders: divisions meant for Ypres had to stay at Lens, and the German reliefs there broke down
+      (050.34). The page ends on Currie's own words on the battle (050.57). Hill 70 opens a day before Langemarck and
+      is told after it, since a battle's phase pages stand together: the text gives the day and goes back no further.
     files:
       - { file: .wikipedia/Battle_of_Hill_70.wiki, read: "Background, Prelude, Battle and Aftermath" }
-      - { file: .references/veterans.gc.ca-sites-default-files-Hill-70-EN.txt, read: "the whole leaflet: Currie, the attack, the 21 counter-attacks, the losses" }
-      - { file: .wikipedia/Nivelle_offensive.wiki, read: "Aftermath: the Second Offensive Battle of Verdun, 20 to 26 August" }
-      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069507-document-5519004.txt, read: "Bean, vol. IV, chapter XVII: the attacks of late August, Lens and the German reliefs, Verdun, and the handing of the attack to Plumer (from about line 2140 to line 2260)" }
-      - { file: .wikipedia/Battle_of_Langemarck_(1917).wiki, read: "Aftermath: Verdun, the 5th Army without its Eingreif divisions, and the change to Plumer" }
+      - { file: .references/veterans.gc.ca-sites-default-files-Hill-70-EN.txt, read: "the whole leaflet: Currie, the attack, the 21 counter-attacks, the losses, Currie's words" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069507-document-5519004.txt, read: "Bean, vol. IV, chapter XVII: Lens and the German reliefs (from about line 2170 to line 2182)" }
     passages: ["Bean, The A.I.F. in France 1917, chapter XVII, the end of August"]
     disputes:
-      - { claim: "050.33", how: "the German losses at Hill 70 are given as a range with their authors: about 10,000 (Foley), 12,000 to 15,000 (First Army intelligence), about 20,000 (Cook), as many as 25,000 (Veterans Affairs Canada); the German official history says complete records do not exist" }
-      - { claim: "050.36", how: "the day Haig gave the attack to Plumer is told as 25 August, with Bean's 26 August in a clause" }
-      - { claim: "050.25", how: "single, after Michelin and Doughty through Wikipedia: the places taken are told plainly, each day as the article gives it" }
+      - { claim: "050.33", how: "the German losses at Hill 70 are given as a range: about 10,000 (Foley), 12,000 to 15,000 (First Army intelligence), about 20,000 (Cook), as many as 25,000 (Veterans Affairs Canada); the card names the authors" }
     sources:
       - "Wikipedia, Battle of Hill 70"
       - "Veterans Affairs Canada, Hill 70 and Lens"
-      - "Wikipedia, Nivelle offensive"
       - "C. E. W. Bean, The Official History of Australia in the War of 1914–1918, vol. IV, The A.I.F. in France: 1917 (1933), chapter XVII"
-      - "Wikipedia, Battle of Langemarck (1917)"
     images:
       - { name: hill-70-canadians-trench, shows: "Canadian soldiers in a captured German trench on Hill 70, August 1917", "on": card hill-70-1917 }
-      - { name: mort-homme-1917, shows: "the ground of Mort-Homme or Hill 304 near Verdun, 1916 or 1917", "on": card verdun-1917 }
       - { name: currie-portrait, shows: "Lieutenant-General Arthur Currie, commander of the Canadian Corps, 1917" }
+  verdun-in-august:
+    account: >-
+      Two things, in this order. Verdun first, the whole battle, as it has a card and no phase pages: the attack,
+      committed by Pétain in support of Flanders and planned for mid-July, was held back partly by the mutinies and
+      partly by a German attack at the end of June that took some of the ground it was to start from, and that ground
+      has changed hands twice since (050.24, 050.25, 050.45). On 20 August, after an eight-day bombardment on a front
+      of about 18 km, with gas that cut off the German retreat and without tanks or any real surprise, the French
+      Second Army broke deep into the German positions (050.42, 050.48, 050.49). On the left bank it took Mort-Homme
+      and its tunnels on the first day and then Hill 304, on the right bank Bois Talou, Champneuville and Côte 344 and
+      then Samogneux, to the outskirts of Beaumont by 26 August (050.25, 050.46). The German 5th Army of Gallwitz
+      counter-attacked on single days but made no great counter-stroke, for its Eingreif divisions had gone to
+      Flanders (050.25, 050.47); about 10,000 prisoners (050.26); Ludendorff had the army's chief of staff dismissed
+      over Gallwitz's head (050.50) and wrote that the French army had overcome its depression (050.24). The reader of
+      section 030 should feel it. Last, Ypres: in rain and mud the Fifth Army's attacks of 22 to 27 August on the
+      plateau gained almost nothing; Gough told Haig the heights could not be taken without more help from the Second
+      Army, and on 27 August Haig halted the attacks until the weather improved (050.13, 050.21, 050.35). Haig gave
+      the main attack to Plumer, with the front facing the Gheluvelt plateau, Gough's army to work on the left
+      (050.36). No route is drawn: no source gives the way of the Eingreif divisions to Flanders.
+    files:
+      - { file: .wikipedia/Nivelle_offensive.wiki, read: "Aftermath: the Second Offensive Battle of Verdun, 20 to 26 August" }
+      - { file: .wikipedia/Battle_of_Passchendaele.wiki, read: "Battles: Verdun, the fighting on the ground of the attack from June to August; 25 and 27 August at Ypres" }
+      - { file: .references/edoc.hu-berlin.de-bitstreams-ad178382-a955-471a-beb4-a39d9d41222f-download.txt, read: "Fasse, note 1197: Verdun in August 1917, Gallwitz and the dismissals (from about line 11300 to line 11345)" }
+      - { file: .wikipedia/Battle_of_La_Malmaison.wiki, read: "Aftermath: the gas bombardment at Verdun in August" }
+      - { file: .references/s3-ap-southeast-2.amazonaws.com-awm-media-collection-RCDIG1069507-document-5519004.txt, read: "Bean, vol. IV, chapter XVII: the attacks of late August, Verdun, and the handing of the attack to Plumer (from about line 2020 to line 2260)" }
+      - { file: .wikipedia/Battle_of_Langemarck_(1917).wiki, read: "Aftermath: Verdun, the 5th Army without its Eingreif divisions, and the change to Plumer" }
+      - { file: .wikipedia/Battle_of_Poelcappelle.wiki, read: "Strategic background: Verdun, no German counter-stroke" }
+    passages: ["Bean, The A.I.F. in France 1917, chapter XVII, the end of August"]
+    disputes:
+      - { claim: "050.36", how: "the day Haig gave the attack to Plumer is told as 25 or 26 August" }
+      - { claim: "050.45", how: "the German attack is dated 28 to 29 June in one article and 29 to 30 June in another: told as the end of June" }
+      - { claim: "050.25", how: "single, after Michelin and Doughty through Wikipedia: the places taken are told plainly, and Hill 304 as taken after Mort-Homme, with no day" }
+    sources:
+      - "Wikipedia, Nivelle offensive"
+      - "Wikipedia, Battle of Passchendaele"
+      - "Alexander Fasse, Im Zeichen des „Tankdrachen“ (dissertation, Humboldt-Universität zu Berlin, 2007)"
+      - "Wikipedia, Battle of La Malmaison"
+      - "Wikipedia, Battle of Langemarck (1917)"
+      - "Wikipedia, Battle of Poelcappelle"
+      - "C. E. W. Bean, The Official History of Australia in the War of 1914–1918, vol. IV, The A.I.F. in France: 1917 (1933), chapter XVII"
+    images:
+      - { name: mort-homme-1917, shows: "the ground of Mort-Homme or Hill 304 near Verdun, 1916 or 1917", "on": card verdun-1917 }
+      - { name: vallotton-verdun-1917, shows: "Félix Vallotton's painting Verdun, 1917" }

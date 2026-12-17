@@ -1076,6 +1076,15 @@ zones:
     other_km: 5627
     inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok, gavrelle: ok, arleux: ok, guemappe: ok, bullecourt: ok, craonne: ok, vauclair: ok, laffauxmill: ok}
     outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok, roeux: ok, fresnoy: ok, malmaison: ok, chavignon: ok}
+  french-messines-1917:
+    lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 52, 53]
+    cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 51, 54]
+    edge_km: 6323
+    sourced_km: 11
+    estimated_km: 684
+    other_km: 5628
+    inside: {paris: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, nancy: ok, belfort: ok, thann: ok, masevaux: ok, soissons: ok, compiegne: ok, armentieres: ok, pontamousson: ok}
+    outside: {strasbourg: ok, metz: ok, lille: ok, cernay: ok, altkirch: ok, lens: ok, laon: ok, saintquentin: ok, cambrai: ok, stmihiel: ok}
   french-hill-70-1917:
     lines: [4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 23, 24, 26, 30, 32, 34, 35, 36, 37, 39, 40, 42, 44, 46, 52, 53, 59, 60, 63, 64]
     cut_by: [1, 2, 3, 7, 8, 16, 17, 18, 19, 20, 21, 22, 25, 27, 28, 29, 31, 33, 38, 41, 43, 45, 47, 48, 49, 50, 51, 54, 55, 56, 57, 58, 61, 62]
@@ -1255,7 +1264,7 @@ zones:
     inside: {amsterdam: ok, bern: ok, maastricht: ok}
     outside: {aachen: ok, basel_de: ok}
 totals:
-  zones: 54
+  zones: 55
   sourced_lines: 2
   estimated_lines: 92
   sourced_km: 18

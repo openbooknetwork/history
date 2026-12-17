@@ -249,13 +249,22 @@ zones:
     pages: { "020": ["chemin-des-dames-the-hills"] }
   - id: french-may-1917
     family: french
-    land: "France outside german-may-1917. Unchanged through the mutinies, Messines and Nieuport, which are in Belgium, and the first attacks at Ypres."
-    years: "17 May to 14 August 1917"
+    land: "France outside german-may-1917. Unchanged through the mutinies."
+    years: "17 May to 13 June 1917"
     basis: "The land of France outside german-may-1917; rules.md: the mutinies move no front."
     claims: ["020.54", "020.51"]
     reconstruction: "true"
     sections: ["020", "030", "040", "050"]
-    pages: { "020": ["arras-goes-on", "nivelle-falls"], "050": ["pilckem-ridge", "pilckem-langemarck-the-ridge"] }
+    pages: { "020": ["arras-goes-on", "nivelle-falls"], "040": ["haigs-flanders-plan"] }
+  - id: french-messines-1917
+    family: french
+    land: "France outside german-messines-1917: french-may-1917 with the corner by the Lys north of Armentières that the Germans leave after Messines. Unchanged at Nieuport and in the first attacks at Ypres, which are in Belgium."
+    years: "14 June to 14 August 1917"
+    basis: "The land of France outside german-messines-1917."
+    claims: ["040.25", "040.27", "040.28", "040.29"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["the-americans-arrive", "nieuport", "before-ypres"], "050": ["pilckem-ridge", "pilckem-langemarck-the-ridge"] }
 
   # ---- 040: Messines and Nieuport.
   - id: german-messines-ridge-1917
@@ -331,7 +340,7 @@ zones:
     claims: ["050.17", "050.18", "050.27", "050.31", "050.40"]
     reconstruction: "true"
     sections: ["050"]
-    pages: { "050": ["pilckem-langemarck-langemarck"] }
+    pages: { "050": ["pilckem-langemarck-langemarck", "hill-70"] }
   - id: german-verdun-1917
     family: german
     land: "As german-langemarck-1917, but at Verdun the French hold Mort-Homme and Hill 304 on the left bank of the Meuse and Bois Talou, Champneuville, Côte 344 and Samogneux on the right bank, to the outskirts of Beaumont."
@@ -340,7 +349,7 @@ zones:
     claims: ["050.25", "050.42"]
     reconstruction: "true"
     sections: ["050", "060"]
-    pages: { "050": ["verdun-and-hill-70"], "060": ["plumers-steps"] }
+    pages: { "050": ["verdun-in-august"], "060": ["plumers-steps"] }
   - id: french-hill-70-1917
     family: french
     land: "France outside german-langemarck-1917: french-may-1917 with Hill 70."
@@ -349,7 +358,7 @@ zones:
     claims: ["050.27"]
     reconstruction: "true"
     sections: ["050"]
-    pages: { "050": ["pilckem-langemarck-langemarck"] }
+    pages: { "050": ["pilckem-langemarck-langemarck", "hill-70"] }
   - id: french-verdun-1917
     family: french
     land: "France outside german-verdun-1917. Unchanged through Plumer's steps, which are in Belgium."
@@ -358,7 +367,7 @@ zones:
     claims: ["050.25"]
     reconstruction: "true"
     sections: ["050", "060"]
-    pages: { "050": ["verdun-and-hill-70"] }
+    pages: { "050": ["verdun-in-august"] }
   - id: belgian-pilckem-1917
     family: belgian
     land: "Belgium outside german-pilckem-1917."
@@ -376,7 +385,7 @@ zones:
     claims: ["050.17", "050.35"]
     reconstruction: "true"
     sections: ["050", "060"]
-    pages: { "050": ["pilckem-langemarck-langemarck", "verdun-and-hill-70"], "060": ["plumers-steps"] }
+    pages: { "050": ["pilckem-langemarck-langemarck", "hill-70", "verdun-in-august"], "060": ["plumers-steps"] }
 
   # ---- 060: Plumer's steps.
   - id: german-menin-road-1917
@@ -563,7 +572,7 @@ zones:
     reconstruction: "true"
     sections: ["080"]
     pages: { "080": ["cambrai-the-counter-attack", "the-year-ends"] }
-notes: "Each page draws five zones, one of each of german, french, belgian, british (britain-1917) and neutral (neutral-1917): the stage of its date, as each zone's pages list it; a section whose zone has no pages list draws it on all its pages, the french and belgian zones of 030 being french-may-1917 and belgian-1917, of 060 french-verdun-1917, of 070 french-ailette-1917. A zone is cut once for the whole story, so each german stage pairs with a french and a belgian zone cut by it alone: a french zone changes only where the front moves in France, a belgian one where it moves in Belgium, and a page never pairs a french or belgian zone with a german stage whose edge in that country differs. A card page shows the line before its battle; each phase page shows the line at the end of its phase, the last one what the battle won (agents/pages.md). The german zone of each stage is the whole of what the Germans held, the Empire, Luxembourg and occupied Belgium and France, since a page shows one zone of a family; Luxembourg, occupied since 1914, is drawn into it. The French corner of Upper Alsace is drawn into the french zones. The British, Dominion and American sectors of the front are not zones: they lie on French and Belgian land, and the armies show by their routes, markers and cards. Two simplifications: the outposts in front of the Siegfried position show German on 20 March and Allied from early April, and the Aisne shows at the Ailette on every page of 070 from La Malmaison on, the Passchendaele pages framing only Flanders. The box reaches east to Brest-Litovsk, which the page the-year-ends marks, and north over the whole German Empire, so that page can show the Empire whole; without that marker the box would stop near 9.0 east and 52.0 north. No shared zone of content/shared/zones covers this land in 1917, and no other story yet shows these states in 1917: the colours of France, Britain and Germany (as Prussia) are those of napoleonic-wars."
+notes: "Each page draws five zones, one of each of german, french, belgian, british (britain-1917) and neutral (neutral-1917): the stage of its date, as each zone's pages list it; a section whose zone has no pages list draws it on all its pages, the french and belgian zones of 030 being french-may-1917 and belgian-1917, the french one of 040 from the-americans-arrive on french-messines-1917, of 060 french-verdun-1917, of 070 french-ailette-1917. A zone is cut once for the whole story, so each german stage pairs with a french and a belgian zone cut by it alone: a french zone changes only where the front moves in France, a belgian one where it moves in Belgium, and a page never pairs a french or belgian zone with a german stage whose edge in that country differs. A card page shows the line before its battle; each phase page shows the line at the end of its phase, the last one what the battle won (agents/pages.md). The german zone of each stage is the whole of what the Germans held, the Empire, Luxembourg and occupied Belgium and France, since a page shows one zone of a family; Luxembourg, occupied since 1914, is drawn into it. The French corner of Upper Alsace is drawn into the french zones. The British, Dominion and American sectors of the front are not zones: they lie on French and Belgian land, and the armies show by their routes, markers and cards. Two simplifications: the outposts in front of the Siegfried position show German on 20 March and Allied from early April, and the Aisne shows at the Ailette on every page of 070 from La Malmaison on, the Passchendaele pages framing only Flanders. The box reaches east to Brest-Litovsk, which the page the-year-ends marks, and north over the whole German Empire, so that page can show the Empire whole; without that marker the box would stop near 9.0 east and 52.0 north. No shared zone of content/shared/zones covers this land in 1917, and no other story yet shows these states in 1917: the colours of France, Britain and Germany (as Prussia) are those of napoleonic-wars."
 read:
   "010": "39ee80c2140d54894568c474f3ce44ed9fa56188bd8d3f00bfeb6b7b0cd04690"
   "020": "14a1597b72189af049807592596038ba5308564e685d54bd06e7aac6092341ef"

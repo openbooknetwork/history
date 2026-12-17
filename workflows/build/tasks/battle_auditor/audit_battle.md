@@ -62,8 +62,7 @@ changes: [fact]
 - ```
   node content/<story>/.plans/<battle id>.mjs
   ```
-  It writes the phase pages again, after a fix of yours in the generator. Run it from the repo root, though the
-  Punic Wars' README runs its own from the story folder.
+  It writes the phase pages again, after a fix of yours in the generator.
 - ```
   uv run python -m story.fingerprint <story> battle <number> <battle id> --since <fingerprint> --round <write>
   ```

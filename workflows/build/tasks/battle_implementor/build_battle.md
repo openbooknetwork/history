@@ -25,8 +25,8 @@ section's pages under `pages` and the folder of the section's plan under `plan`.
   awk '/^## /{p=/Generators|Drawing rules/} p' content/punic-wars/.plans/README.md
   cat content/joan-of-arc/.plans/patay-1429.mjs
   ```
-  The Punic Wars put each battle's pages in a group folder of their own and run a generator from the story folder.
-  You do neither: your phase pages go where "Writes" says, and the generator runs from the repo root, as Patay's does.
+  The Punic Wars put each battle's pages in a group folder of their own. You do not: your phase pages go where
+  "Writes" says.
 - How a text is written in this book, whole, and these sections of `agents/pages.md`: battle cards and plans.
 
   ```

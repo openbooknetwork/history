@@ -6,8 +6,12 @@ Serbia has ordered mobilisation already, on 24 July or at three in the afternoon
 
 @image giesl-1914
 
-How much the reply gives is still argued. Eyre Crowe of the British Foreign Office finds it reasonable, and the Kaiser, Wilhelm II, writes that every reason for war has gone. In some readings Belgrade yields on all but point 6, which would let Austro-Hungarian officials hunt the plotters on Serbian soil. The American historian Sidney Fay finds points 4, 5 and 9 evaded or hedged with serious reservations. Christopher Clark calls it "a highly perfumed rejection on most points".
+How much the reply gives is still argued. Eyre Crowe of the British Foreign Office finds it reasonable, and the Kaiser, Wilhelm II, writes that every reason for war has gone. In some readings Belgrade yields on all but point 6, which would let Austro-Hungarian officials hunt the plotters on Serbian soil. In another, points 4, 5 and 9 are evaded or hedged with serious reservations; in a third, the reply is "a highly perfumed rejection on most points".\*
 
 @image serbian-reply-1914
 
 Vienna orders mobilisation the same day. Eight army corps are called up against Serbia, with 28 July as their first day, and Emperor Franz Joseph signs the order.
+
+### Notes
+
+\* Fay, an American historian, for points 4, 5 and 9; Clark for the "perfumed rejection".

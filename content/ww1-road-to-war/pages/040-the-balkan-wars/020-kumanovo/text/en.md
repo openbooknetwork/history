@@ -7,3 +7,7 @@ The morning of 23 October is foggy. At about eleven his troops strike the Serbia
 On 24 October the Serbian divisions in the rear join the fight. Early in the afternoon they take the hill of Zebrnjak, the key to the Ottoman defence, and at three o'clock the Serbs enter Kumanovo. The Ottomans flee towards Skopje and [Štip](@stip-1912), and the Serbs do not pursue them. The estimates of each side's losses run from about 4,500 to 7,000 men, and Serbian estimates of the Ottoman losses reach 12,000.
 
 The beaten army gives up [Skopje](@skopje-1912), and the Serbs enter it on 26 October. The victory opens Macedonia to Serbia, and to Serbs it avenges their defeat at Kosovo five centuries before. But the main Ottoman army stands in Thrace, facing the Bulgarians.
+
+### Notes
+
+\* Figures: Wikipedia; Erickson for the two counts of 7,000; Serbian estimates for the 12,000.

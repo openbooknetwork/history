@@ -9,3 +9,7 @@ On the [Bregalnica](@bregalnica) the Serbian First and Third armies stand ready 
 In the south the Greeks beat the small Bulgarian force at [Kilkis](@kilkis) after three days, enter the town on 4 July and push on past Dojran towards the Bulgarian border.
 
 On 10–11 July Romania enters the war, and its army crosses the Bulgarian frontier and seizes [Silistra](@silistra-1913). It meets no resistance and marches on until [Sofia](@sofia-1912) itself is within its reach. On 12 July the Ottoman army marches out of the Çatalca lines and crosses the Enos–Midia line. With Enver Bey at its head, it retakes [Edirne](@adrianople-retaken) (then Adrianople), which the Bulgarians have abandoned, in late July.
+
+### Notes
+
+\* Figures: Wikipedia; the Serbian staff, in the Carnegie report, for the night attack.

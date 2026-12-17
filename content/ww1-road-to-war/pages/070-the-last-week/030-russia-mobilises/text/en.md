@@ -6,4 +6,8 @@ In [St Petersburg](@st-petersburg-1914) the news of the declaration of war on Se
 
 @image nicholas-ii-1914
 
-How much the Russian step decides is an open question. The American historian Sidney Fay holds that this hasty mobilisation, ordered while Germany is still pressing Vienna to accept mediation, makes the war inevitable. Christopher Clark sees in it a turning point of the crisis, yet does not put the blame on Russia. Sean McMeekin stresses Sazonov's duplicity. Fritz Fischer holds that Bethmann Hollweg waits for the Russian step so that Russia will look the aggressor, and is glad when it comes. Annika Mombauer holds that the main push towards war comes from Vienna and Berlin.
+How much the Russian step decides is an open question. In one reading this hasty mobilisation, ordered while Germany is still pressing Vienna to accept mediation, makes the war inevitable. In another it is a turning point of the crisis, yet the blame does not lie with Russia. A third stresses Sazonov's duplicity. A fourth holds that Bethmann Hollweg waits for the Russian step so that Russia will look the aggressor, and is glad when it comes. A fifth holds that the main push towards war comes from Vienna and Berlin.\*
+
+### Notes
+
+\* Fay for the war made inevitable; Clark for the turning point; McMeekin for Sazonov; Fischer for Bethmann Hollweg; Mombauer for Vienna and Berlin.

@@ -7,3 +7,7 @@ There, from 28 October 1912, about 108,000 Bulgarians and some 126,000 to 130,00
 On the night of 2 November the Ottomans retreat. They have lost about 22,000 killed and wounded, with 2,000 or more taken prisoner, and the Bulgarians about 20,000. What is left of the army falls back to the Çatalca lines, the fortifications 30 to 40 kilometres from Istanbul. On the retreat cholera breaks out, and thousands of refugees flee to the city. Russia has hopes of its own for Istanbul, and its foreign minister, Sergei Sazonov, has urged the Bulgarians, even before the battle is over, to halt in time.
 
 Behind the front, the Bulgarian Second Army has shut in Edirne and its garrison of some 61,250 men. The fortress holds out, as do Ioannina (then Janina) in Epirus and Shkodër (then Scutari) in northern Albania.
+
+### Notes
+
+\* Figures: Wikipedia, which gives the 108,000 after Stoyanov and Erickson.

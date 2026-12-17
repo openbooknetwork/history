@@ -8,4 +8,8 @@ No answer comes. At midnight, by London's clock or by Berlin's, Britain and Germ
 
 @image scrap-of-paper-1914
 
-Who is to blame is still argued. Article 231 of the Treaty of Versailles, in 1919, lays the war on Germany and its allies. In 1928 the American historian Sidney Fay answers that the verdict of sole guilt must be given up, since every country of Europe bears some share. In the wake of Fritz Fischer's work, a broad consensus forms by the late 1970s or the 1980s that Germany's share is larger than the others'. Christopher Clark spreads the responsibility across the powers and holds that none of them seeks a general war. Annika Mombauer holds that the main push towards war comes from Berlin and Vienna.
+Who is to blame is still argued. Article 231 of the Treaty of Versailles, in 1919, lays the war on Germany and its allies. In 1928 comes the first of four answers: the verdict of sole guilt must be given up, since every country of Europe bears some share. A second answer leads to a broad consensus, by the late 1970s or the 1980s, that Germany's share is larger than the others'. A third spreads the responsibility across the powers and holds that none of them seeks a general war. A fourth holds that the main push towards war comes from Berlin and Vienna.\*
+
+### Notes
+
+\* Fay for the first answer; Fischer for the second; Clark for the third; Mombauer for the fourth.

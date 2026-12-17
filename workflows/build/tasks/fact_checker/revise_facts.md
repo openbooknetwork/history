@@ -67,10 +67,10 @@ changes: [revise-fact]
 - ```
   uv run python -m story.fingerprint <story> texts <number> --since <fingerprint> --round <write>
   ```
-  The line of "Naming your change" in `agents/build-fixes.md`, to run for each section you changed, after your last edit. `<fingerprint>` is the
-  one the context gave for the section before your first edit, and `<write>` the path under `write`. Where it prints
-  "not checked", put right what it lists and run it again. Then copy its `after` and `changes` lines into the section's
-  file as they are. Where it prints "no change", write neither.
+  The line of "Naming your change" in `agents/build-fixes.md`, to run for each section you changed, after your last
+  edit. `<fingerprint>` is the one the context gave for the section before your first edit, and `<write>` the path under
+  `write`. Where it prints "not checked", put right what it lists and run it again. Then copy its `after` and `changes`
+  lines into the section's file as they are. Where it prints "no change", write neither.
 
 ## How
 
@@ -85,8 +85,8 @@ changes: [revise-fact]
 
 - Fix a fact as its source gives it, in the book's own words, and leave the wording to the wording seat. A fault you
   cannot fix so goes to the section's writer as a failure.
-- Do every step of "Check your own change" in `agents/build-fixes.md`: the wording seat reads your change, and nobody reads it for its facts
-  after you.
+- Do every step of "Check your own change" in `agents/build-fixes.md`: the wording seat reads your change, and nobody
+  reads it for its facts after you.
 
 ## Done
 

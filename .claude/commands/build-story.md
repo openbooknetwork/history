@@ -101,7 +101,8 @@ ask: run the workflows.
 
 The server is yours to start. Where `curl -s -o /dev/null http://127.0.0.1:<port>/mcp` fails, run
 `uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"` in the background. Where you then
-have no `mcp__winslow__*` tools, ask the user once to type `/mcp` and connect `winslow`. Where you still have none after that, abort.
+have no `mcp__winslow__*` tools, ask the user once to type `/mcp` and connect `winslow`. Where you still have none after
+that, abort.
 
 Commits are the user's. At each stop, and as each workflow ends, give the user one commit command that names the
 paths of what changed. Do not push and open no pull request. When the story passes `story`, tell the user how to

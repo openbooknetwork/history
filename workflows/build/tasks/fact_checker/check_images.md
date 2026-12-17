@@ -54,10 +54,10 @@ changes: [fact]
 - ```
   uv run python -m story.fingerprint <story> images <number> --since <fingerprint> --round <write>
   ```
-  The line of "Naming your change" in `agents/build-fixes.md`, to run after your last edit. `<fingerprint>` is the one the context gave before
-  your first edit, and `<write>` the path under `write`. Where it prints "not checked", put right what it lists and run
-  it again. Then copy its `after` and `changes` lines into your file as they are. Where it prints "no change", write
-  neither.
+  The line of "Naming your change" in `agents/build-fixes.md`, to run after your last edit. `<fingerprint>` is the one
+  the context gave before your first edit, and `<write>` the path under `write`. Where it prints "not checked", put
+  right what it lists and run it again. Then copy its `after` and `changes` lines into your file as they are. Where it
+  prints "no change", write neither.
 
 ## How
 

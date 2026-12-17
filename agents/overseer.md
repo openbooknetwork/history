@@ -5,7 +5,7 @@ and the user. The work itself is done by the roles of `.claude/agents/`, each in
 built section by section. A section is one chapter: three to eight pages in one folder of
 `content/<story>/pages/`.
 
-`story-ideas.md` names the story and its years. Its plan in `content/<story>/.plan/` is the source from the moment
+The user names the story and its years. Its plan in `content/<story>/.plan/` is the source from the moment
 it is written, and it is committed with the story.
 
 ## What the plan folder holds

@@ -204,14 +204,20 @@ def test_a_turkish_name_stands_in_a_quote_that_prints_scholarly_marks():
     assert plain("fr", "château de la côte") == "château de la côte" and plain("tr", None) is None
 
 
-def test_a_quote_stands_with_the_bars_the_digest_wrote_as_slashes(tmp_path):
-    # the digest writes each | of a line as /: a link, a template, and a template with a slash of its own
+def test_the_digest_keeps_the_bars_of_a_quote_so_its_file_holds_it(tmp_path):
+    from story.markdown import claim_line
+
+    # a link, a template, and a template with a slash of its own, as a researcher copies them from the file
+    quotes = ["left [[Kodok|Fashoda]] with {{lang|de|Gepäck}} on", "on {{nowrap|1/2 November,}}\n at night",
+              "left [[Kodok|Khartoum]] with"]
+    lines = [claim_line({"id": f"010.{n}", "type": "event", "says": "x", "standing": "sourced",
+                         "quotes": [{"quote": quote, "file": "March.wiki", "kind": "wikipedia"}]})
+             for n, quote in enumerate(quotes, 1)]
+    assert '"left [[Kodok|Fashoda]] with {{lang|de|Gepäck}} on" (March.wiki, wikipedia)' in lines[0]
+    assert '"on {{nowrap|1/2 November,}} at night"' in lines[1]
     write(tmp_path, {"content/tale/story.yaml": "title: Tale\n", "content/tale/.wikipedia/March.wiki":
                      "A column left [[Kodok|Fashoda]] with {{lang|de|Gepäck}} on {{nowrap|1/2 November,}} at night.\n",
-                     "content/tale/.plan/research.md":
-                     '- 010.1 x "left [[Kodok/Fashoda]] with {{lang/de/Gepäck}} on" (March.wiki, wikipedia)\n'
-                     '- 010.2 x "on {{nowrap/1/2 November,}} at night" (March.wiki, wikipedia)\n'
-                     '- 010.3 x "left [[Kodok/Khartoum]] with" (March.wiki, wikipedia)\n'})
+                     "content/tale/.plan/research.md": "\n".join(lines) + "\n"})
     code, out, _ = port(tmp_path, ["tale"])
     assert code == 1 and out.count("is not in") == 1 and "Khartoum" in out and "1 problems in 3 quotes" in out
 

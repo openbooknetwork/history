@@ -16,6 +16,12 @@ def cell(value):
     return " ".join(str(value or "").replace("|", "/").split())
 
 
+def quoted(value):
+    """A quote as the text of one line: no line break, and every other mark as the source has it. The bar of a
+    link, [[Kodok|Fashoda]], stays: the line is no table cell, and quotes-check holds the quote against its file."""
+    return " ".join(str(value or "").split())
+
+
 def claim_line(claim):
     """One claim as a line of the digest: `- <id> <type>: <says> <standing>. "<quote>" (<file>, <kind>)`. A
     straight double quote of the text becomes a curly one, since a straight one opens a quote in the line."""
@@ -24,7 +30,7 @@ def claim_line(claim):
     # the standing alone stands there.
     says = re.sub(r"([.;]\s+)disputed\b", r"\1contested", says)
     quotes = " ".join(
-        f'"{cell(q.get("quote")).replace(chr(34), "”")}" ({cell(q.get("file"))}, {cell(q.get("kind"))})'
+        f'"{quoted(q.get("quote")).replace(chr(34), "”")}" ({cell(q.get("file"))}, {cell(q.get("kind"))})'
         for q in claim.get("quotes") or [] if isinstance(q, dict)
     )
     thin = f" Thin: wikipedia alone, {cell(claim['thin']).replace(chr(34), '”')}" if claim.get("thin") else ""

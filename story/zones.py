@@ -190,15 +190,16 @@ class Zones:
 
     def standing_pairs(self, fresh=False):
         """The pairs of zones of this story and of another that cover the same land and are neither one outline nor
-        kept apart, and what stopped the report. The report is the engine's and takes half a minute, so it runs
-        once for the same zones unless a fresh one is asked."""
+        kept apart, and what stopped the report. The report is the engine's, of this story's zones alone
+        (`--story`): it measures what can pair with them and leaves the rest of the book out. It runs once for the
+        same zones unless a fresh one is asked."""
         inputs = self.alike_inputs()
         try:
             held = json.loads(self.pairs.read_text())
         except (OSError, ValueError):
             held = {}
         if fresh or held.get("inputs") != inputs:
-            said, problem = self.harita("--json")
+            said, problem = self.harita("--json", "--story", self.story.name)
             if problem:
                 return [], problem
             try:

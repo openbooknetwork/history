@@ -43,7 +43,8 @@ def story_at(tmp_path, monkeypatch, reports):
 
     def run(command, **_):
         runs.append(command[2:])
-        said = reports.pop(0) if command[2:] == ["--json"] else ""
+        # the report is asked for the story's zones alone, which leaves the rest of the book unmeasured
+        said = reports.pop(0) if command[2:] == ["--json", "--story", "a-story"] else ""
         return subprocess.CompletedProcess(command, 0, said, "")
 
     monkeypatch.setattr(zones.subprocess, "run", run)

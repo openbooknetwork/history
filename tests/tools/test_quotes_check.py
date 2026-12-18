@@ -202,3 +202,25 @@ def test_a_turkish_name_stands_in_a_quote_that_prints_scholarly_marks():
     assert plain("tr", "Şah İsmâil’in Ma‘noğulları ve Pîrî Reis") == "Şah İsmail’in Manoğulları ve Piri Reis"
     assert squash("Ebu Bekir b. Ceyan") in squash(plain("tr", "Ebû Bekir b. Cey‘ân’dan bilgi alınmıştı"))
     assert plain("fr", "château de la côte") == "château de la côte" and plain("tr", None) is None
+
+
+def test_a_quote_stands_with_the_bars_the_digest_wrote_as_slashes(tmp_path):
+    # the digest writes each | of a line as /: a link, a template, and a template with a slash of its own
+    write(tmp_path, {"content/tale/story.yaml": "title: Tale\n", "content/tale/.wikipedia/March.wiki":
+                     "A column left [[Kodok|Fashoda]] with {{lang|de|Gepäck}} on {{nowrap|1/2 November,}} at night.\n",
+                     "content/tale/.plan/research.md":
+                     '- 010.1 x "left [[Kodok/Fashoda]] with {{lang/de/Gepäck}} on" (March.wiki, wikipedia)\n'
+                     '- 010.2 x "on {{nowrap/1/2 November,}} at night" (March.wiki, wikipedia)\n'
+                     '- 010.3 x "left [[Kodok/Khartoum]] with" (March.wiki, wikipedia)\n'})
+    code, out, _ = port(tmp_path, ["tale"])
+    assert code == 1 and out.count("is not in") == 1 and "Khartoum" in out and "1 problems in 3 quotes" in out
+
+
+def test_a_file_is_found_by_a_name_that_holds_a_comma(tmp_path):
+    write(tmp_path, {"content/tale/story.yaml": "title: Tale\n",
+                     "content/tale/.wikipedia/Douglas_Haig,_1st_Earl_Haig_(soldier).wiki": "Haig took command.\n",
+                     "content/tale/.plan/research.md":
+                     '- 010.1 x "Haig took command" (Douglas_Haig,_1st_Earl_Haig_(soldier).wiki, wikipedia)\n'
+                     '- 010.2 x "Haig took command" (Douglas_Haig,_2nd_Earl.wiki, wikipedia)\n'})
+    code, out, _ = port(tmp_path, ["tale"])
+    assert code == 1 and "no file Douglas_Haig," in out and "1 problems in 2 quotes" in out

@@ -39,7 +39,9 @@ MARKUP = (
     (re.compile(r"[“”]"), '"'),
     (re.compile(r"\s+"), " "),
 )
-CITE = re.compile(r'"([^"]+)"\s*\(((?:[^,()]|\([^(),]*\))+)[^)]*\)')
+# a quote and what follows it in round brackets: the file up to its first comma, then the rest
+CITE = re.compile(r'"([^"]+)"\s*\(((?:[^,()]|\([^(),]*\))+)((?:\([^()]*\)|[^)])*)\)')
+BARRED = re.compile(r"\[\[[^\]]*\]\]|\{\{[^{}]*\}\}")
 CLAIM_ID = re.compile(r"- ([0-9]+\.[0-9]+) ")
 SECTION = re.compile(r"[0-9]+-")
 # as the recorded runs of the tests print it; --terms <lang> reads the glossary's titles the same way as --names
@@ -70,6 +72,27 @@ def holds(body, quote):
     return True
 
 
+def barred(quote):
+    """A quote of the digest with the bars of its wiki markup back, in the two ways it may have stood. The digest
+    writes each | of a line as / (`cell` in story/markdown.py), so [[Kodok|Fashoda]] stands there as
+    [[Kodok/Fashoda]]. Either every / of a link or template was a bar, or its first alone, as in
+    {{nowrap|1/2 November}}."""
+    return [BARRED.sub(lambda found: found[0].replace("/", "|", count), quote) for count in (-1, 1)]
+
+
+def file_named(story, name, rest):
+    """The file a digest line names, among the story's fetched files. A file's own name may hold a comma, as
+    Douglas_Haig,_1st_Earl_Haig.wiki does, so the longest run of the bracket's parts that is a file is taken.
+    Where none is a file, the name up to the first comma, for the problem to print."""
+    parts = (name + rest).split(",")
+    for count in range(len(parts), 0, -1):
+        named = ",".join(parts[:count]).strip()
+        for folder in (".wikipedia", ".references"):
+            if named and os.path.isfile(os.path.join(story, folder, named)):
+                return os.path.join(story, folder, named)
+    return name.strip()
+
+
 class Check:
     """The problems found and the quotes counted, with each file read and squashed once."""
 
@@ -84,14 +107,15 @@ class Check:
             self.texts[name] = squash(read(file)) if exists else None
         return self.texts[name]
 
-    def prove(self, where, file, quote):
-        """Counts a quote, and adds a problem where its file is missing or does not hold it."""
+    def prove(self, where, file, quote, *also):
+        """Counts a quote, and adds a problem where its file is missing or does not hold it. `also` is the same
+        quote as its line may have been written from: it stands where the file holds one of them."""
         self.quotes += 1
         body = self.text(file) if file else None
         if body is None:
             self.problems.append(f"{where}: no file {'named' if file is None else file}, fetch it with "
                                  "./node_modules/.bin/harita sources <story>")
-        elif not holds(body, quote):
+        elif not any(holds(body, text) for text in (quote, *also)):
             self.problems.append(f'{where}: "{quote[:60]}" is not in {file}, copy the quote again from the file')
 
     def end(self):
@@ -174,10 +198,8 @@ def check_digest(story, part_file):
             check.problems.append(f"{where}: claim {claim} stands twice, give the later line the next free number")
         elif claim:
             ids.add(claim)
-        for quote, name in cites:
-            name = name.strip()
-            files = [os.path.join(story, folder, name) for folder in (".wikipedia", ".references")]
-            check.prove(where, next((f for f in files if os.path.exists(f)), name), quote)
+        for quote, name, rest in cites:
+            check.prove(where, file_named(story, name, rest), quote, *barred(quote))
     if part_file:
         return check.end()
     # the claims a plan rests on: the rests_on of each page of a section's pages.yaml, and the claim of each dispute

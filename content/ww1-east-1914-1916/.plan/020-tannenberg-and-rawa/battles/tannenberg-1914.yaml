@@ -1,0 +1,104 @@
+id: tannenberg-1914
+name: "Battle of Tannenberg"
+date: "26–30 August 1914"
+sources:
+  - file: ".wikipedia/Battle_of_Tannenberg.wiki"
+    gives: "the Russian line of 25–26 August, the divisions of each corps, Seeben and Usdau, Hohenstein, the ring closed at Jedwabno and the cauldron at Frogenau"
+    claims: ["020.1", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.18", "020.20"]
+  - file: ".references/archive.org-stream-mywarmemories19101lude-mywarmemories19101lude-djvu.txt.txt"
+    gives: "Ludendorff: the German line of 23–27 August from Montowo and Gross Gardienen to Mühlen, Usdau falling, the Landwehr at Hohenstein, Willenberg and Muschaken"
+    claims: ["020.4", "020.8", "020.10", "020.11", "020.14", "020.16", "020.17", "020.18"]
+  - file: ".references/archive.org-stream-outofmylife00hinduoft-outofmylife00hinduoft-djvu.txt.txt"
+    gives: "Hindenburg: the length of the front, Bischofsburg and Ortelsburg, the cauldron Neidenburg–Willenberg–Passenheim, and the Russian columns from Mlawa and Myszaniec"
+    claims: ["020.8", "020.9", "020.14", "020.15", "020.16"]
+  - file: ".references/archive.org-stream-withrussianarmy01alfr-withrussianarmy01alfr-djvu.txt.txt"
+    gives: "Knox: Usdau and Soldau on the 27th, the XIII Corps at Allenstein, the pursuit to Passenheim and Samsonov's council of war of the 28th"
+    claims: ["020.1", "020.11", "020.12", "020.17", "020.18", "020.20"]
+  - file: ".references/bjmh.gold.ac.uk-index.php-bjmh-article-download-654-776-867.txt"
+    gives: "Walsh: the XVII Corps through the VI Corps, the fight of the centre and the night of Samsonov's death"
+    claims: ["020.1", "020.9", "020.12", "020.13", "020.17", "020.18"]
+  - file: ".wikipedia/Battle_of_Tannenberg.infobox.txt"
+    gives: "the strength of the Second Army and the place of the battle"
+    claims: ["020.19"]
+ground:
+  field: "Southern East Prussia between Soldau, Allenstein and Ortelsburg, a land of thick woods (020.16). The German XX Corps holds the heights east of Gilgenburg, its left bent back west of Hohenstein to about Mühlen (020.10). The Russian Second Army comes up from the south and south-east, from Soldau and Neidenburg (020.1). No line of either side rests on a river or lake that the claims name, so no ground file is written."
+  facing: "The Germans face south and south-east; the Russians face north and north-west."
+  front: "Hindenburg: more than sixty miles, from Usdau on the German right to Bischofsburg on the left (020.8)"
+  basis: sourced
+sides:
+  - name: "Germany"
+    family: germany
+    units:
+      - { id: de-i-corps, type: "army corps", commander: "Hermann von François", strength: unknown, claim: "020.8" }
+      - { id: de-41st-division, type: "infantry division of Scholtz's XX Corps", strength: unknown, claim: "020.8" }
+      - { id: de-37th-division, type: "infantry division of Scholtz's XX Corps", strength: unknown, claim: "020.8" }
+      - { id: de-3rd-reserve-division, type: "reserve division", strength: unknown, claim: "020.8" }
+      - { id: de-landwehr, type: "Landwehr division", strength: unknown, claim: "020.11" }
+      - { id: de-i-reserve-corps, type: "reserve corps", commander: "Otto von Below", strength: unknown, claim: "020.9" }
+      - { id: de-xvii-corps, type: "army corps", commander: "August von Mackensen", strength: unknown, claim: "020.9" }
+  - name: "Russia"
+    family: russia
+    units:
+      - { id: ru-i-corps, type: "army corps", strength: unknown, claim: "020.8" }
+      - { id: ru-2nd-division, type: "infantry division", strength: unknown, claim: "020.8" }
+      - { id: ru-xv-corps, type: "army corps", commander: "General Martos", strength: unknown, claim: "020.10" }
+      - { id: ru-xiii-corps, type: "army corps", commander: "General Klyuev", strength: unknown, claim: "020.10" }
+      - { id: ru-vi-corps, type: "army corps", strength: unknown, claim: "020.9" }
+      - { id: ru-relief-columns, type: "columns from the south", strength: unknown, claim: "020.16" }
+phases:
+  - page: tannenberg-usdau
+    title: "Tannenberg: Usdau"
+    opens: "26 August. On the German right the I Corps, only part of it come by train, stands west of Usdau after taking Seeben on the 25th (020.8). The XX Corps holds the heights east of Gilgenburg, the 41st and 37th Infantry Divisions facing the Russian 2nd Infantry Division (020.8, 020.10); the 3rd Reserve Division stands west of Hohenstein (020.10), and the Landwehr division comes up near Osterode (020.8). Far to the north-east the XVII Corps and the I Reserve Corps come down on Bischofsburg (020.9). The Russian I Corps holds Usdau on the left (020.8); the XV Corps in the centre and the XIII Corps beside it are ordered north-west, the XIII on Allenstein (020.10, 020.8); the VI Corps stands apart at Bischofsburg on the right (020.10)."
+    moves:
+      - { unit: de-i-corps, does: "pushes forward against Usdau, which the Russian I Corps holds strongly, and keeps the attack for the next day", basis: sourced, claim: "020.8" }
+      - { unit: de-41st-division, does: "holds east of Gilgenburg and drives back the Russian 2nd Infantry Division", basis: sourced, claim: "020.8" }
+      - { unit: de-37th-division, does: "holds beside the 41st and drives back the Russian 2nd Infantry Division", basis: sourced, claim: "020.8" }
+      - { unit: ru-2nd-division, does: "falls back with heavy losses", basis: sourced, claim: "020.8" }
+      - { unit: de-3rd-reserve-division, does: "ordered on Hohenstein, holds back for fear of the Russian corps on its left", basis: sourced, claim: "020.8" }
+      - { unit: ru-xv-corps, does: "presses north-west against the XX Corps", basis: sourced, claim: "020.10" }
+      - { unit: ru-xiii-corps, does: "marches north-west on Allenstein", basis: sourced, claim: "020.8" }
+      - { unit: de-xvii-corps, does: "comes from the north-east, smashes through the VI Corps near Bischofsburg and drives south-west", basis: sourced, claim: "020.9" }
+      - { unit: de-i-reserve-corps, does: "strikes the VI Corps in flank and rear", basis: sourced, claim: "020.9" }
+      - { unit: ru-vi-corps, does: "falls back towards Ortelsburg, and does not tell Samsonov", basis: sourced, claim: "020.9" }
+    decides: "The Russian right is broken and the Second Army's right wing lies open without Samsonov knowing it; Usdau is still Russian."
+  - page: tannenberg-the-ring-closes
+    title: "Tannenberg: the ring closes"
+    opens: "27 August. The German I Corps stands before Usdau (020.8). The 41st Infantry Division stands at Gross Gardienen, and the 37th Infantry Division, the 3rd Reserve Division and the Landwehr on a line north from Mühlen towards Hohenstein (020.8). The XVII Corps and the I Reserve Corps follow the VI Corps south from Bischofsburg (020.9). The Russian I Corps holds Usdau, the XV Corps faces the XX Corps west of Hohenstein, the XIII Corps is on the road to Allenstein, and the VI Corps is going back on Ortelsburg (020.8, 020.9, 020.12)."
+    moves:
+      - { unit: de-i-corps, does: "takes Usdau on the 27th, throws the Russian I Corps back beyond Soldau, takes Soldau on the 28th and marches on Neidenburg", basis: sourced, claim: "020.11" }
+      - { unit: ru-i-corps, does: "falls back through Soldau and drops out of the battle", basis: sourced, claim: "020.11" }
+      - { unit: de-41st-division, does: "attacks from Gross Gardienen, makes no ground on the 27th, and is mauled by the XV Corps on the 28th but holds", basis: sourced, claim: "020.11" }
+      - { unit: ru-xv-corps, does: "attacks the XX Corps in bitter fighting and meets strong resistance", basis: sourced, claim: "020.12" }
+      - { unit: de-37th-division, does: "advances and reaches Hohenstein on the 28th", basis: sourced, claim: "020.12" }
+      - { unit: de-landwehr, does: "closes in on Hohenstein", basis: sourced, claim: "020.11" }
+      - { unit: de-3rd-reserve-division, does: "advances on the XV Corps", basis: sourced, claim: "020.12" }
+      - { unit: ru-xiii-corps, does: "reaches Allenstein with little opposition on the 27th, then turns back on Hohenstein", basis: sourced, claim: "020.12" }
+      - { unit: de-i-reserve-corps, does: "comes down south-west of Allenstein and engages the XIII Corps west of the town", basis: sourced, claim: "020.12" }
+      - { unit: de-xvii-corps, does: "pursues the VI Corps and reaches Passenheim", basis: sourced, claim: "020.11" }
+    decides: "The Russian left is gone and the Germans hold Hohenstein; on the evening of the 28th Samsonov orders the army back to fight its way out through Neidenburg. By one account half the ring is closed that evening, by another the whole of it by dawn on the 28th (020.13)."
+  - page: tannenberg-the-cauldron
+    title: "Tannenberg: the cauldron"
+    opens: "29 August. The German I Corps is at Neidenburg (020.11); the 37th Infantry Division and the Landwehr at Hohenstein (020.11, 020.12); the 3rd Reserve Division against the XV Corps (020.12); the I Reserve Corps south-west of Allenstein (020.14); the XVII Corps at Passenheim (020.11). The Russian XV and XIII Corps go back south through the woods between Hohenstein and Neidenburg (020.12, 020.15); the Russian I Corps is beyond Soldau and the VI beyond Ortelsburg (020.11, 020.9)."
+    moves:
+      - { unit: de-i-corps, does: "sends troops through Neidenburg to Willenberg and holds the road between them", basis: sourced, claim: "020.14" }
+      - { unit: de-xvii-corps, does: "advances to Jedwabno, and its patrols meet those of the I Corps", basis: sourced, claim: "020.14" }
+      - { unit: de-i-reserve-corps, does: "closes the ring round the XIII Corps from the north", basis: sourced, claim: "020.14" }
+      - { unit: ru-xv-corps, does: "retreats south into a German line, is caught in the cauldron round Frogenau, is shelled all day and surrenders", basis: sourced, claim: "020.15" }
+      - { unit: ru-xiii-corps, does: "is caught with the XV Corps in the cauldron and surrenders", basis: sourced, claim: "020.15" }
+      - { unit: de-3rd-reserve-division, does: "breaks through the Russian lines and reaches Muschaken, east of Neidenburg", basis: sourced, claim: "020.16" }
+      - { unit: ru-relief-columns, does: "come up from Mlawa and Myszaniec and strike at Neidenburg and Ortelsburg on the 30th, and fail", basis: sourced, claim: "020.16" }
+    decides: "The ring is closed round the Russian centre and its men surrender in long columns; the attempts from outside fail, and Samsonov shoots himself in the woods on the night of the 29th or the 30th (020.17). The losses are told on the card."
+card:
+  site: "Around Allenstein, between Usdau, Hohenstein and Neidenburg, in southern East Prussia"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Paul von Hindenburg"]
+      strength: "Wikipedia (Hastings) and the German museum: about 150,000"
+      casualties: "Dowling: 10,000 to 15,000; Wikipedia (Hastings): about 12,000"
+    - name: "Russia"
+      family: russia
+      commanders: ["Alexander Samsonov"]
+      strength: "Wikipedia (Golovin to Hastings): 123,000 to 180,000"
+      casualties: "Wikipedia and Nagornaja: 70,000 to about 120,000; Ludendorff and the German museum: over 90,000 taken prisoner"
+  outcome: "German victory; the Russian Second Army is surrounded and almost destroyed, and Samsonov kills himself"

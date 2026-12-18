@@ -1,0 +1,38 @@
+# Written by content/ww1-east-1914-1916/.plans/tannenberg-1914.mjs. Change it there and run it again.
+title: "Tannenberg: Usdau"
+date: "26 August 1914"
+when: 1914-08-26
+zones: []
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Tannenberg\"."
+  - "Erich Ludendorff, My War Memories, 1914–1918, vol. 1 (1919)."
+  - "Paul von Hindenburg, Out of My Life, tr. F. A. Holt (1920), ch. V."
+  - "Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)."
+bbox: [19.8, 53.2, 21.2, 53.97]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: germany, type: infantry, at: [20.0169, 53.3423], width: 6000, depth: 2600, facing: 90, id: de-i-corps, name: 'German I Corps under Hermann von François, only part of it come by train, west of Usdau'}
+    - {side: germany, type: infantry, at: [20.1088, 53.4288], width: 5000, depth: 2400, facing: 135, id: de-41st-division, name: 'German 41st Infantry Division, of Scholtz''s XX Corps, on the heights east of Gilgenburg'}
+    - {side: germany, type: infantry, at: [20.1617, 53.474], width: 5000, depth: 2400, facing: 135, id: de-37th-division, name: 'German 37th Infantry Division, of Scholtz''s XX Corps, beside the 41st'}
+    - {side: germany, type: infantry, at: [20.1851, 53.5697], width: 5000, depth: 2400, facing: 135, id: de-3rd-reserve-division, name: 'German 3rd Reserve Division under Curt von Morgen, west of Hohenstein'}
+    - {side: germany, type: infantry, at: [20.0271, 53.6729], width: 5000, depth: 2400, facing: 135, id: de-landwehr, name: 'German Landwehr division, coming up near Osterode'}
+    - {side: germany, type: infantry, at: [20.9267, 53.7833], width: 9000, depth: 2500, facing: 210, id: de-xvii-corps, name: 'German XVII Corps under August von Mackensen, driving south-west'}
+    - {side: germany, type: infantry, at: [20.7455, 53.8105], width: 7000, depth: 2500, facing: 120, id: de-i-reserve-corps, name: 'German I Reserve Corps under Otto von Below, striking the VI Corps in flank and rear'}
+    - {side: russia, type: infantry, at: [20.1604, 53.3107], width: 6000, depth: 2600, facing: 300, id: ru-i-corps, name: 'Russian I Corps, holding Usdau strongly'}
+    - {side: russia, type: infantry, at: [20.1843, 53.3791], width: 5000, depth: 2400, facing: 315, id: ru-2nd-division, name: 'Russian 2nd Infantry Division, falling back with heavy losses'}
+    - {side: russia, type: infantry, at: [20.2909, 53.4929], width: 8000, depth: 2500, facing: 315, id: ru-xv-corps, name: 'Russian XV Corps under Martos, pressing north-west'}
+    - {side: russia, type: infantry, at: [20.5244, 53.6173], width: 8000, depth: 2500, facing: 330, id: ru-xiii-corps, name: 'Russian XIII Corps under Klyuev, marching on Allenstein'}
+    - {side: russia, type: infantry, at: [20.9849, 53.6481], width: 7000, depth: 2500, facing: 0, id: ru-vi-corps, name: 'Russian VI Corps, falling back towards Ortelsburg'}
+  arrows:
+    - {side: germany, path: [[19.9641, 53.3514], [20.0169, 53.3469], [20.0698, 53.3378]], width: 900, id: de-i-corps-push, name: The German I Corps pushes forward against Usdau}
+    - {side: germany, path: [[21.1381, 53.9461], [21.0324, 53.8647], [20.9418, 53.8105]], width: 1100, id: de-xvii-corps-drive, name: The German XVII Corps smashes through the VI Corps and drives south-west}
+    - {side: germany, path: [[20.6247, 53.8828], [20.7002, 53.8376], [20.7908, 53.8014]], width: 1000, id: de-i-reserve-corps-strike, name: The German I Reserve Corps strikes the VI Corps in flank and rear}
+    - {side: russia, path: [[20.972, 53.8105], [21, 53.7114], [20.9849, 53.6662]], width: 1000, id: ru-vi-corps-retreat, name: The Russian VI Corps falls back towards Ortelsburg, style: dashed}
+    - {side: russia, path: [[20.5546, 53.5449], [20.532, 53.5901]], width: 1000, id: ru-xiii-corps-march, name: The Russian XIII Corps marches north-west on Allenstein}
+  clashes:
+    - {at: [20.0773, 53.3378], size: 1500}
+    - {at: [20.1466, 53.4017], size: 1500}
+    - {at: [20.8663, 53.7833], size: 1800}
+markers: [usdau, gilgenburg, hohenstein, tannenberg-usdau-francois, tannenberg-usdau-mackensen, bischofsburg, ortelsburg]

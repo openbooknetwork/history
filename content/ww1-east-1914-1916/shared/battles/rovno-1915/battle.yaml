@@ -1,0 +1,30 @@
+lnglat: [25.3254, 50.7472]
+name: "Rovno offensive"
+date: "27 August – 15 October 1915"
+result: "The offensive fails of its aim: Dubno and part of Volhynia taken, Lutsk taken and lost again, the attack on Rovno fails"
+source: https://en.wikipedia.org/wiki/Rovno_offensive
+images: [conrad-von-hotzendorf-1915]
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Central Powers"
+    color: austria-hungary
+    commanders: ["Franz Conrad von Hötzendorf"]
+    strength: "1,120,000 men on 28 August, Austro-Hungarian and German*"
+    casualties: "214,965 men*"
+    forces:
+      - name: "Austria-Hungary"
+        color: austria-hungary
+        commanders: ["Franz Conrad von Hötzendorf"]
+        strength: "38½ infantry and 8½ cavalry divisions, by Conrad's reckoning before the attack*"
+        casualties: "About 231,000, almost half of them prisoners*"
+      - name: "Germany"
+        color: germany
+        commanders: ["Alexander von Linsingen"]
+  - name: "Russia"
+    color: russia
+    commanders: ["Nikolai Ivanov", "Aleksei Brusilov"]
+    strength: "More than 1,000,000 men on 28 August*"
+    casualties: "289,695 men*"

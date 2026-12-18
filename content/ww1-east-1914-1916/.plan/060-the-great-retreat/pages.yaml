@@ -1,0 +1,48 @@
+- id: baranovichi-council
+  title: "Giving Up Poland"
+  date: "Early July 1915"
+  when: 1915-07-04
+  tells: "The Russian command plans to give up the Polish salient: lines are dug behind the front to delay the enemy, and Alekseyev's Northwestern Front, given the Third Army, is to draw back slowly, and on 4 July Knox reports that the whole Vistula line will be given up within a month."
+  rests_on: ["060.2", "060.3", "060.31"]
+  markers: [warsaw-jul-1915, baranovichi]
+  battles: []
+- id: bug-and-narew
+  title: "The Bug and the Narew"
+  date: "From 13 July 1915"
+  when: 1915-07-13
+  tells: "The Germans attack from the north on both sides of Przasnysz, push the Russian First and Twelfth Armies back to the Narew by 17 July, and win a crossing at Pułtusk and Różan on 23 or 24 July."
+  rests_on: ["060.4", "060.5", "060.6", "060.7", "060.8"]
+  markers: [przasnysz-1915, pultusk, rozan, narew-1915, bug-1915]
+  battles: [{ id: bug-narew-1915, phases: false }]
+- id: riga-schaulen
+  title: "Into Courland"
+  date: "From 14 July 1915"
+  when: 1915-07-14
+  tells: "The German Army of the Niemen attacks from 14 July, beats the Russian Fifth Army at Shavli, takes Mitau on 1 August, and by the end of August holds most of Courland and Lithuania, up to the approaches of Riga."
+  rests_on: ["060.10", "060.11", "060.12", "060.13", "060.14", "060.16"]
+  markers: [shavli, mitau, libau, riga, uxkull, friedrichstadt]
+  battles: [{ id: riga-schaulen-1915, phases: false }]
+- id: fall-of-warsaw
+  title: "The Fall of Warsaw"
+  date: "15 July – 5 August 1915"
+  when: 1915-07-15
+  tells: "Mackensen turns north between the Vistula and the Bug and takes Lublin on 31 July and Chełm on 1 August; Woyrsch crosses the Vistula and the Russians give up Ivangorod, and on 5 August the German Ninth Army of Prince Leopold enters Warsaw."
+  rests_on: ["060.2", "060.17", "060.18", "060.19", "060.20", "060.21", "060.22", "060.23"]
+  markers: [krasnystaw-1915, chelm, radom, lublin-1915, ivangorod-1915, warsaw-1915]
+  battles: []
+- id: novogeorgievsk
+  title: "Novogeorgievsk"
+  date: "10 – 20 August 1915"
+  when: 1915-08-10
+  tells: "The fortress north of Warsaw is shut in on 9 or 10 August and gives up to Beseler's siege guns between 18 and 20 August, by the account, with its whole garrison."
+  rests_on: ["060.24", "060.25", "060.26", "060.27", "060.28"]
+  markers: [novogeorgievsk]
+  battles: [{ id: novogeorgievsk-1915, phases: false }]
+- id: kovno-and-brest
+  title: "Kovno and Brest-Litovsk"
+  date: "17 – 26 August 1915"
+  when: 1915-08-17
+  tells: "Kovno falls on 17 or 18 August and Brest-Litovsk on 25 and 26 August; Stavka leaves Baranovichi for Mogilev, and the retreat costs the army about a million men and drives hundreds of thousands of people east with it."
+  rests_on: ["060.23", "060.29", "060.30", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36", "060.37"]
+  markers: [kovno, brest-litovsk, kovel, baranovichi, mogilev, byelsk]
+  battles: []

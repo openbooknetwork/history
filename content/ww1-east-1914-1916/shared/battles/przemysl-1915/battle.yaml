@@ -1,0 +1,21 @@
+lnglat: [22.77, 49.78]
+name: "Siege of Przemyśl"
+date: "November 1914 – 22 March 1915"
+result: "Russian victory: the fortress surrenders"
+source: https://en.wikipedia.org/wiki/Siege_of_Przemy%C5%9Bl
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [przemysl-fort-ruined-1915]
+sides:
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Hermann Kusmanek"]
+    strength: "About 130,000*"
+    casualties: "9 generals, 93 field officers, 2,500 junior officers and 117,000 rank and file taken prisoner; about 120,000 by another count*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Andrei Selivanov"]
+    strength: "The Russian Eleventh Army"

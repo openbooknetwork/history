@@ -1,0 +1,137 @@
+# map.yaml of section 090, Romania: the cartographer and the map auditor read it. By page id.
+romania-enters-the-war:
+  bbox: [21.5, 43.5, 28.0, 47.2]
+  zones: [austria-hungary-aug-1916, romania-1914, bulgaria-1914, russia-1916, russia-occupied-aug-1916, central-powers-occupied-1916]
+  routes:
+    - id: romanian-armies-into-transylvania-1916
+      family: romania
+      stations: [Carpathian passes, Brașov, Sibiu]
+      passage: "Hetzer, Romania essay, on the crossing of 27 August; Battle of Transylvania article, the Romanian advance"
+      basis: reconstruction
+      why: "090.4: the armies crossed the passes, took Brașov and came to the edge of Sibiu. The passes are drawn as one crossing on the Brașov road, since the claims name no single pass."
+    - id: ninth-army-transylvania-1916
+      family: germany
+      stations: [Sibiu, Brașov, Carpathian passes]
+      passage: "Hindenburg, Out of My Life, The Rumanian Campaign: Hermannstadt on 29 September, Kronstadt on 8 October"
+      basis: sourced
+  markers:
+    bucharest: { name: Bucharest, basis: sourced }
+    brasov: { name: Brașov, what: "taken by the Romanians, lost again on 8 October 1916", basis: sourced }
+    sibiu: { name: Sibiu, what: "Romanians beaten here, 26 to 29 September 1916", basis: sourced }
+    transylvania: { name: Transylvania, what: "Romanian goal of 1916, cleared by mid-October", basis: sourced }
+  unmarked:
+    Vienna: "the declaration of war is handed over there; the page's event is not in the city"
+    Pless: "where Hindenburg is named chief of staff; a place off the frame"
+    Turtucaia: "named for the war council of 15 September; its own page marks it"
+    the Dobruja: "named for the divisions sent there; its own pages mark it"
+turtucaia:
+  bbox: [24.8, 43.0, 29.0, 45.0]
+  zones: [romania-1914, bulgaria-1914, russia-1916, central-powers-occupied-1916, romania-occupied-sep-1916]
+  bare:
+    romania-sep-1916: "No land is bare: romania-1914 holds all of Romania of 1913 here, Turtucaia and the Dobruja with it, since the fortress held until 6 September (090.13). The last build cut romania-1914 by the occupied zones of the pages that now take its stages; the next build draws it whole."
+    austria-hungary-1914: "A strip of Transylvania at the frame's top on a phone. Austria-Hungary cannot share this page with romania-occupied-sep-1916, which would cut it on every page, and zones.yaml has no stage of Austria-Hungary for that zone."
+    austria-hungary-aug-1916: "A strip of Transylvania at the frame's top on a phone. Austria-Hungary cannot share this page with romania-occupied-sep-1916, which would cut it on every page, and zones.yaml has no stage of Austria-Hungary for that zone."
+    central-powers-occupied-sep-1916: "No land is bare: on this page of 2 to 6 September the southern Dobruja is still Romanian, and romania-1914 colours it. Mackensen came up against the Romanian–Russian line of Rasova–Cobadin–Tuzla only after Turtucaia fell (090.13, 090.18)."
+  markers:
+    turtucaia: { name: Turtucaia, what: "Romanian fortress, surrendered 6 September 1916", basis: sourced, rank: 2 }
+    danube: { name: the Danube, what: "the river border of Romania and Bulgaria in 1916", basis: sourced, rank: 1 }
+  unmarked:
+    Constanța: "the text names the railway to Constanța as the threat; it is marked on the Dobruja's pages"
+    Transylvania: "the text names it for the divisions sent from there; it is off this frame"
+    the Dobruja: "the land the attack goes into; the next page marks it, and the zones show it"
+    Cernavodă: "named for the railway under threat; marked on constanta-falls"
+cobadin:
+  bbox: [25.5, 43.3, 29.2, 45.0]
+  zones: [romania-sep-1916, bulgaria-1914, russia-1916, central-powers-occupied-sep-1916, romania-occupied-sep-1916]
+  bare:
+    austria-hungary-1914: "A strip of Transylvania at the frame's top on a phone. Austria-Hungary cannot share this page with romania-occupied-sep-1916, which would cut it on every page, and zones.yaml has no stage of Austria-Hungary for that zone."
+  routes:
+    - id: flamanda-crossing-1916
+      family: romania
+      stations: [Flămânda, Ryahovo]
+      passage: "Flămânda Offensive article; Hindenburg, Out of My Life, The Rumanian Campaign: battalions on the southern bank at Rahovo"
+      basis: sourced
+  markers:
+    cobadin: { name: Cobadin, basis: sourced, rank: 3 }
+    rasova: { name: Rasova, what: "west end of the fortified line, September 1916", basis: sourced }
+    tuzla: { name: Tuzla, what: "east end of the fortified line, September 1916", basis: sourced }
+    dobruja: { name: the Dobruja, basis: sourced }
+    flamanda: { name: Flămânda, what: "Romanian Danube crossing, 29 September 1916", basis: sourced }
+    constanta: { name: Constanța, what: "port at the end of the railway from Cernavodă", basis: sourced }
+  unmarked:
+    Ryahovo: "the end of the crossing's route, named in the text; the route shows it"
+    Turtucaia: "named as the fortress already lost; marked on the page before"
+    the Danube: "the river of the crossing; the route shows it, and the map draws it"
+constanta-falls:
+  bbox: [26.5, 43.5, 29.2, 45.3]
+  zones: [austria-hungary-1914, romania-oct-1916, bulgaria-1914, russia-1916, central-powers-occupied-oct-1916]
+  bare:
+    romania-occupied-sep-1916: "The Romanians were out of Transylvania by mid-October 1916, 25 October by one account (090.12); on this page of 19 to 25 October they hold no land there to draw."
+  routes:
+    - id: third-army-to-constanta-1916
+      family: bulgaria
+      stations: [Cobadin, Constanța]
+      passage: "Hindenburg, Out of My Life, The Rumanian Campaign: Constanza to the Bulgarian Third Army on 22 October; Ludendorff, My War Memories, the break-through over the Constanza–Cernavoda railway; Romania in World War I article, the Second Battle of Cobadin from 19 October"
+      basis: sourced
+  markers:
+    constanta-taken: { name: Constanța, what: "port taken by the Bulgarians, 22 October 1916", basis: sourced }
+    cernavoda: { name: Cernavodă, what: "Danube end of the railway, taken late October 1916", basis: sourced }
+    cobadin: { name: Cobadin, basis: sourced }
+    dobruja: { name: the Dobruja, basis: sourced }
+  unmarked:
+    the Black Sea: "Constanța's sea; the map shows the coast"
+the-jiu:
+  bbox: [22.0, 43.6, 26.0, 46.0]
+  zones: [austria-hungary-1914, romania-oct-1916, bulgaria-1914, central-powers-occupied-oct-1916]
+  routes:
+    - id: kuhne-through-the-jiu-1916
+      family: germany
+      stations: [Surduc Pass, Târgu Jiu, Craiova]
+      passage: "Ludendorff, My War Memories, The Campaign against Rumania, 1916: Kühne over the mountains, Targu Jiu on 17 November, Craiova by the 21st"
+      basis: sourced
+  markers:
+    jiu-valley: { name: the Jiu, what: "the way through the mountains, from 10 or 11 November 1916", basis: sourced }
+    targu-jiu: { name: Târgu Jiu, what: "Romanian divisions beaten, 17 November 1916", basis: sourced }
+    craiova: { name: Craiova, what: "taken by German cavalry, 21 November 1916", basis: sourced }
+    wallachia: { name: Wallachia, what: "the plain the Ninth Army reaches, November 1916", basis: sourced }
+  unmarked:
+    Vulcan Pass: "the text names it with the Surduc Pass; the route shows the way"
+    Câmpulung: "named for the October fighting in the passes; not the page's event"
+    Brașov: "named for the push stopped by snow; not the page's event"
+    Bucharest: "named as the goal of the push from Brașov; marked on the next page"
+the-arges:
+  bbox: [24.5, 43.4, 27.2, 45.3]
+  zones: [austria-hungary-1914, romania-nov-1916, bulgaria-1914, central-powers-occupied-nov-1916]
+  routes:
+    - id: danube-army-to-the-arges-1916
+      family: germany
+      stations: [Svishtov, Zimnicea, Argeș]
+      passage: "Ludendorff, My War Memories, The Wallachian Campaign: across the Danube on 23 November, the left wing attacked south-west of Bucharest on 1 December"
+      basis: reconstruction
+      why: "Ludendorff gives the crossing and the fighting south-west of Bucharest; the line between them is drawn straight, since no source gives the road."
+  markers:
+    arges: { name: the Argeș, basis: sourced, rank: 1 }
+    zimnicea: { name: Zimnicea, what: "Danube Army crosses the Danube, 23 November 1916", basis: sourced }
+    bucharest-taken: { name: Bucharest, what: "taken without a fight, 6 December 1916", basis: sourced, rank: 2 }
+    ploiesti: { name: Ploiești, what: "oil fields burned, town taken 6 December 1916", basis: sourced }
+  unmarked:
+    Svishtov: "the route's start, named in the text"
+    the Danube: "the river of the crossing; the route and the Zimnicea marker show it"
+    Wallachia: "the land the page's zone shows lost; marked on the-jiu"
+    the Neajlov: "named with the Argeș as the line of the attack; the card stands there"
+to-moldavia:
+  bbox: [24.5, 43.5, 30.0, 48.3]
+  zones: [austria-hungary-aug-1916, romania-dec-1916, bulgaria-1914, russia-1916, russia-occupied-aug-1916, central-powers-occupied-dec-1916]
+  markers:
+    siret: { name: the Siret, what: "the line held by Romanians and Russians, January 1917", basis: sourced, rank: 2 }
+    focsani: { name: Focșani, what: "taken by Mackensen, 8 January 1917", basis: sourced }
+    braila: { name: Brăila, what: "given up, 5 January 1917", basis: sourced }
+    moldavia: { name: Moldavia, what: "where the court and the army go, December 1916", basis: sourced, rank: 1 }
+  unmarked:
+    Riga: "the north end of the front, far off the frame; the text gives the front's length"
+    Măcin: "given up on 4 January with Brăila; a name in the text"
+    Poland: "the Act of 5 November is told in the text; Poland is off the frame"
+    Russian Poland: "off the frame; the text tells the Act of 5 November"
+    the Black Sea: "the south end of the front; the map shows the coast"
+    the Dobruja: "named as held by the Central Powers; the zone shows it"
+    Wallachia: "named as held by the Central Powers; the zone shows it"

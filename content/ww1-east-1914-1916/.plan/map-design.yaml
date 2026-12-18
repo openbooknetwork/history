@@ -1,0 +1,477 @@
+extent: [12.0, 42.5, 33.0, 60.5]          # west, south, east, north: Berlin and Thorn to Mogilev, Petrograd to the Dobruja
+land: ["Germany", "Poland", "Russia", "Lithuania", "Latvia", "Estonia", "Finland", "Belarus", "Ukraine", "Moldova", "Romania", "Hungary", "Slovakia", "Czechia", "Austria", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Italy", "Bulgaria"]
+countries: ["Germany", "Poland", "Russia", "Lithuania", "Latvia", "Estonia", "Belarus", "Ukraine", "Moldova", "Romania", "Hungary", "Slovakia", "Czechia", "Austria", "Bulgaria", "Serbia", "Denmark", "Sweden", "Finland", "Slovenia", "Croatia", "Bosnia and Herz.", "Montenegro", "Kosovo", "Macedonia", "Albania", "Greece", "Turkey", "Italy"]
+max_zoom: 16
+smoothing: 4
+families:
+  # --- the land each power held, in the colours of the other WW1 stories ---
+  - id: russia-occupied
+    state: "Land of Germany and Austria-Hungary held by the Russian army: eastern East Prussia in the winter of 1914, Galicia and the Bukovina; drawn in the Russian colour with a hatch."
+    priority: 1
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    pattern: hatch
+    sections: ["020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: central-powers-occupied
+    state: "Land of Russia and Romania held by the armies of the Central Powers: Russian Poland, Lithuania and Courland under Ober Ost and the occupation governments, part of Volhynia, and from September 1916 the Dobruja and Wallachia."
+    priority: 1
+    color: "#6b4f8a"
+    color_dark: "#a98ccf"
+    pattern: cross
+    aliases: ["occupied", "ober-ost"]
+    sections: ["030", "040", "050", "060", "070", "080", "090"]
+  - id: romania-occupied
+    state: "The part of Transylvania the Romanian armies held in September 1916; drawn in the Romanian colour with a hatch."
+    priority: 1
+    color: "#5e4226"
+    color_dark: "#b7824e"
+    pattern: hatch
+    sections: ["090"]
+  - id: germany
+    state: "The German Empire in its border of 1914, as far as the box goes: East and West Prussia, Posen, Silesia and the land to Berlin."
+    priority: 2
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "germans", "prussian", "bavarian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: austria-hungary
+    state: "Austria-Hungary in its border of 1914, with Galicia, the Bukovina, Transylvania and Bosnia and Herzegovina."
+    priority: 2
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["austro-hungarian", "austrian", "hungarian", "habsburg"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: russia
+    state: "The Russian Empire as far as the box goes: Finland, the Baltic provinces, Russian Poland, Lithuania, Belarus, the Ukraine and Bessarabia."
+    priority: 3
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["russian", "russians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: romania
+    state: "The kingdom of Romania in its border of 1913, with southern Dobruja: neutral to 27 August 1916, then at war on the side of the Entente."
+    priority: 3
+    color: "#5e4226"
+    color_dark: "#b7824e"
+    aliases: ["romanian", "romanians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: bulgaria
+    state: "The kingdom of Bulgaria in its border of 1913, without southern Dobruja; at war with Romania from September 1916."
+    priority: 3
+    color: "#24bcbc"
+    color_dark: "#7ae6e6"
+    aliases: ["bulgarian", "bulgarians"]
+    sections: ["090"]
+  - id: ottoman
+    state: "The Ottoman Empire, whose troops fought in the Dobruja in 1916. Its land lies south of the box: it has no zone, only routes and battle cards."
+    priority: 4
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    aliases: ["ottomans", "turkish"]
+    sections: ["090"]
+zones:
+  # --- the states, in the borders the war began with ---
+  - id: germany-1914
+    family: germany
+    land: "The German Empire as far as the box goes, with East Prussia, West Prussia, Posen and Silesia."
+    years: "1914 to 1916"
+    basis: "The border of 1914, which no claim gives: a reconstruction. Ober Ost and the land the Germans took is drawn apart, as central-powers-occupied."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: austria-hungary-1914
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The border of 1914, which no claim gives: a reconstruction. The land the Russians held is drawn on top, as russia-occupied."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: russia-1914
+    family: russia
+    land: "The Russian Empire as far as the box goes, with Finland, the Baltic provinces, Russian Poland and Bessarabia."
+    years: "1914 to 1916"
+    basis: "The border of 1914, which no claim gives: a reconstruction. The land the Central Powers took is drawn on top, as central-powers-occupied."
+    claims: []
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: romania-1914
+    family: romania
+    land: "Romania of 1913: Wallachia, Oltenia, Moldavia west of the Prut and the Dobruja with its southern part, Turtucaia and Silistra."
+    years: "1914 to 1916"
+    basis: "The border of 1913, which no claim gives: a reconstruction. Turtucaia stands as a Romanian fortress in 090.13."
+    claims: ["090.13"]
+    reconstruction: "true"
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: bulgaria-1914
+    family: bulgaria
+    land: "Bulgaria of 1913, south of the line from the Danube above Turtucaia to the Black Sea, without southern Dobruja."
+    years: "1913 to 1916"
+    basis: "The border of 1913, which no claim gives: a reconstruction."
+    claims: []
+    reconstruction: "true"
+    sections: ["090"]
+  # --- the land the Russians held ---
+  - id: russia-occupied-sep-1914
+    family: russia-occupied
+    land: "Eastern Galicia east of the San, with Lemberg, without the fortress of Przemyśl."
+    years: "September to October 1914"
+    basis: "The San as the line of the Austro-Hungarian retreat of 11 September and of the Russian fall-back in October; the land behind it from Lemberg's fall. No source draws the line on the map: a reconstruction."
+    claims: ["020.29", "020.30", "030.4"]
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["rawa"], "030": ["the-vistula"] }
+  - id: russia-occupied-late-sep-1914
+    family: russia-occupied
+    land: "Galicia east of the Dunajec and the Biała, north of the Carpathian foothills, without the fortress of Przemyśl."
+    years: "late September 1914"
+    basis: "The Dunajec and the Biała, to which the Austro-Hungarian armies went back, and Przemyśl left to be besieged; the edge along the foothills is a reconstruction."
+    claims: ["020.32", "020.33"]
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["przemysl-besieged"] }
+  - id: russia-occupied-dec-1914
+    family: russia-occupied
+    land: "Galicia east of the Dunajec to the crest of the Carpathians, with the Bukovina and Czernowitz, without the fortress of Przemyśl; and East Prussia east of the Angerapp and the Masurian Lakes."
+    years: "November 1914 to February 1915"
+    basis: "The Dunajec of 030.31, the Angerapp and the Masurian Lakes of 030.34; the Carpathian edge is disputed (030.32) and drawn on the crest; the Bukovina from its loss in February 1915 (040.4). A reconstruction between the rivers."
+    claims: ["030.31", "030.32", "030.33", "030.34", "040.4"]
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["lodz", "limanowa", "front-end-1914"], "040": ["carpathian-winter", "winter-battle-masuria", "przasnysz"] }
+  - id: russia-occupied-mar-1915
+    family: russia-occupied
+    land: "Galicia east of the Dunajec to the crest of the Carpathians, with Przemyśl and Stanislau, without Kolomea and the Bukovina."
+    years: "March to early May 1915"
+    basis: "The Dunajec of 030.31; Przemyśl from its fall on 22 March; Kolomea and Czernowitz lost on 18 February. Stanislau stays Russian since no source has it taken (040.5). A reconstruction between these places."
+    claims: ["030.31", "040.4", "040.5", "040.35"]
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["fall-of-przemysl"], "050": ["gorlice-tarnow", "gorlice-tarnow-the-breakthrough"] }
+  - id: russia-occupied-may-1915
+    family: russia-occupied
+    land: "Galicia east of the San, with Przemyśl, Lemberg and Stanislau, without Kolomea and the Bukovina."
+    years: "May 1915"
+    basis: "The San, reached at Jaroslau by 15 May and at Radymno on 24 May, and Przemyśl held to 3 June; a reconstruction between them."
+    claims: ["050.18", "050.20", "050.22"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["gorlice-tarnow-to-the-san", "gorlice-tarnow-przemysl"] }
+  - id: russia-occupied-jun-1915
+    family: russia-occupied
+    land: "Eastern Galicia east of the line from the Tanew by the Gródek lakes, with Lemberg."
+    years: "June 1915"
+    basis: "The Russian line of early June: the Third Army back towards the Tanew, the Eighth Army before Lemberg by the Gródek lakes. The south end, to the Dniester, is a reconstruction."
+    claims: ["050.24", "050.27"]
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["lemberg-retaken"] }
+  - id: russia-occupied-1915
+    family: russia-occupied
+    land: "The east edge of Galicia about Tarnopol, behind the Russian bridgehead there."
+    years: "July 1915 to May 1916"
+    basis: "The Russian bridgehead at Tarnopol in the line of the winter; how far west it ran no source gives: a reconstruction."
+    claims: ["050.28", "070.6", "070.24"]
+    reconstruction: "true"
+    sections: ["060", "070", "080"]
+    pages: { "080": ["lake-naroch", "lutsk", "lutsk-the-breakthrough", "lutsk-the-fall-of-lutsk"] }
+  - id: russia-occupied-jun-1916
+    family: russia-occupied
+    land: "The Bukovina with Czernowitz, and the east edge of Galicia about Tarnopol."
+    years: "June to July 1916"
+    basis: "Czernowitz taken on 17 June and the Bukovina won back; the edge of Galicia as in 1915. A reconstruction."
+    claims: ["070.24", "080.26", "080.39"]
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["czernowitz", "baranovichi"] }
+  - id: russia-occupied-aug-1916
+    family: russia-occupied
+    land: "The Bukovina and eastern Galicia east of a line by Brody, Stanislau, Kolomea and Kimpolung to the Carpathian passes."
+    years: "August to December 1916"
+    basis: "Brody taken on 28 July, Stanislau on 10 and 11 August, the line through Kolomea and Kimpolung by the end of June; a reconstruction between them."
+    claims: ["080.27", "080.37", "080.39"]
+    reconstruction: "true"
+    sections: ["080", "090"]
+    pages: { "080": ["kovel"], "090": ["romania-enters-the-war", "to-moldavia"] }
+  # --- the land the Central Powers held ---
+  - id: central-powers-occupied-dec-1914
+    family: central-powers-occupied
+    land: "Russian Poland west of the Bzura and the Rawka, and west of the Pilica and the Nida, with Łódź and Łowicz."
+    years: "December 1914 to July 1915"
+    basis: "The Russian line of the end of 1914 on the Bzura, the Rawka, the Pilica and the Nida, which held some seven months; Łódź given up on 6 December, Łowicz on 15 December. Drawn along the rivers, with the old frontier behind."
+    claims: ["030.25", "030.31"]
+    sections: ["030", "040", "050", "060"]
+    pages: { "030": ["limanowa", "front-end-1914"], "050": ["gorlice-tarnow", "lemberg-retaken"], "060": ["baranovichi-council", "bug-and-narew", "riga-schaulen", "fall-of-warsaw"] }
+  - id: central-powers-occupied-aug-1915
+    family: central-powers-occupied
+    land: "Russian Poland west of the Narew and the Vistula with Warsaw, without the fortress of Novogeorgievsk; the land between the Vistula and the Bug with Ivangorod, Lublin and Chełm; western Courland with Libau."
+    years: "August 1915"
+    basis: "Warsaw on 5 August, Ivangorod on 4 or 5 August, Lublin and Chełm on 31 July and 1 August, Libau in May; Novogeorgievsk held to 20 August. No line in the sources: a reconstruction by these places."
+    claims: ["060.16", "060.19", "060.20", "060.21", "060.25"]
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["novogeorgievsk", "kovno-and-brest"] }
+  - id: central-powers-occupied-sep-1915
+    family: central-powers-occupied
+    land: "The whole Polish salient, with Novogeorgievsk, Kovno, Brest-Litovsk and Kovel, and most of Courland and Lithuania, to the Dvina between Uxküll and Friedrichstadt; the bridgehead south of Riga Russian."
+    years: "late August to September 1915"
+    basis: "The whole Polish salient held by the end of August, Kovno on 17 August, Brest-Litovsk on 25 and 26 August, Kovel on 21 August, Courland to the Dvina; the line east of them is a reconstruction."
+    claims: ["060.12", "060.23", "060.30", "060.31"]
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["rovno", "vilna-and-dvinsk", "the-tsar-takes-command"] }
+  - id: central-powers-occupied-1915
+    family: central-powers-occupied
+    land: "Russian land west of the winter line of 1915: the Riga and Jacobstadt bridgeheads and Dvinsk Russian; west of Dvinsk by Lake Narotch to the Beresina, near Baranovichi, by Pinsk, along the Styr by Lutsk, near Dubno, to Galicia."
+    years: "October 1915 to June 1916"
+    basis: "The winter line by its places: Riga, Jacobstadt, Dvinsk, Lake Narotch, the Beresina, Baranovichi, Pinsk, the Styr, Lutsk and Dubno; Ober Ost's provinces behind it. Drawn between the places."
+    claims: ["070.10", "070.23", "070.24", "070.26"]
+    sections: ["070", "080"]
+    pages: { "070": ["the-front-at-the-end-of-1915"], "080": ["lake-naroch", "lutsk", "lutsk-the-breakthrough", "lutsk-the-fall-of-lutsk"] }
+  - id: central-powers-occupied-1916
+    family: central-powers-occupied
+    land: "The land of central-powers-occupied-1915 without Lutsk, Dubno and the land Brusilov's armies took in Volhynia: the line runs on the Stokhid before Kovel."
+    years: "June to December 1916"
+    basis: "Lutsk lost on 7 June, the line on the Stokhid that the attacks on Kovel could not break; the north of the line as in 1915, since Lake Naroch and Baranovichi won no ground. A reconstruction in Volhynia."
+    claims: ["070.23", "080.3", "080.22", "080.31", "080.34", "080.35"]
+    reconstruction: "true"
+    sections: ["080", "090"]
+    pages: { "080": ["czernowitz", "baranovichi", "kovel"], "090": ["romania-enters-the-war", "turtucaia"] }
+  - id: central-powers-occupied-sep-1916
+    family: central-powers-occupied
+    land: "The land of central-powers-occupied-1916, with southern Dobruja to the Rasova–Cobadin–Tuzla line, Turtucaia among it."
+    years: "September to mid-October 1916"
+    basis: "Turtucaia taken on 6 September, and Mackensen's army held on the fortified Rasova–Cobadin–Tuzla line; drawn along the line by its three places."
+    claims: ["090.13", "090.18", "090.26"]
+    sections: ["090"]
+    pages: { "090": ["cobadin"] }
+  - id: central-powers-occupied-oct-1916
+    family: central-powers-occupied
+    land: "The land of central-powers-occupied-1916, with the Dobruja south of a line just north of the Constanța–Cernavodă railway."
+    years: "late October to November 1916"
+    basis: "The Russian–Romanian line thrown back north over the Constanța–Cernavodă railway, and the pursuit stopped some 20 km north of it (090.22); the right bank of the Danube alone held, the north bank first gained on 23 November (090.26)."
+    claims: ["090.21", "090.22", "090.26"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["constanta-falls", "the-jiu"] }
+  - id: central-powers-occupied-nov-1916
+    family: central-powers-occupied
+    land: "The land of central-powers-occupied-oct-1916, with Oltenia from the Jiu valley to Craiova, and the Danube bank at Zimnicea."
+    years: "late November 1916"
+    basis: "Târgu Jiu on 17 November, Craiova on 21 November, the Danube Army's crossing at Svishtov–Zimnicea on 23 November; the front before the Argeș is a reconstruction."
+    claims: ["090.24", "090.26", "090.27"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["the-arges"] }
+  - id: central-powers-occupied-dec-1916
+    family: central-powers-occupied
+    land: "The land of central-powers-occupied-1916, with Wallachia, Bucharest and Ploiești and the Dobruja, to the line on the Siret."
+    years: "December 1916 to January 1917"
+    basis: "Bucharest and Ploiești taken on 6 December and the Romanian army back in Moldavia behind the Siret; where the line ran from the Siret to the Danube and how much of the northern Dobruja was taken no source gives: a reconstruction."
+    claims: ["090.30", "090.33"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["to-moldavia"] }
+  # --- the land the Romanians held ---
+  - id: romania-occupied-sep-1916
+    family: romania-occupied
+    land: "South-eastern Transylvania inside the passes, with Brașov, to the edge of Sibiu."
+    years: "September 1916"
+    basis: "The three Romanian armies over the passes, Brașov taken and the edge of Sibiu reached; no line in the sources: a reconstruction."
+    claims: ["090.4", "090.11"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["turtucaia", "cobadin"] }
+  # --- the stages of the states: a state's own outline, shown with one zone of land held (shared/zones.yaml) ---
+  - id: austria-hungary-sep-1914
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-sep-1914 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["020", "030"]
+    pages: { "020": ["rawa"], "030": ["the-vistula"] }
+  - id: austria-hungary-late-sep-1914
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-late-sep-1914 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["020"]
+    pages: { "020": ["przemysl-besieged"] }
+  - id: austria-hungary-dec-1914
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-dec-1914 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["lodz", "limanowa", "front-end-1914"], "040": ["carpathian-winter"] }
+  - id: austria-hungary-mar-1915
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-mar-1915 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["040", "050"]
+    pages: { "040": ["fall-of-przemysl"], "050": ["gorlice-tarnow"] }
+  - id: austria-hungary-jun-1915
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-jun-1915 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["050"]
+    pages: { "050": ["lemberg-retaken"] }
+  - id: austria-hungary-1915
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-1915 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["060", "070", "080"]
+    pages: { "060": ["baranovichi-council", "bug-and-narew", "fall-of-warsaw", "kovno-and-brest"], "070": ["rovno", "the-tsar-takes-command", "the-front-at-the-end-of-1915"], "080": ["lutsk"] }
+  - id: austria-hungary-jun-1916
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-jun-1916 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["080"]
+    pages: { "080": ["czernowitz"] }
+  - id: austria-hungary-aug-1916
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina."
+    years: "1914 to 1916"
+    basis: "The outline of austria-hungary-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-aug-1916 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["080", "090"]
+    pages: { "080": ["kovel"], "090": ["romania-enters-the-war", "to-moldavia"] }
+  - id: germany-dec-1914
+    family: germany
+    land: "The German Empire as far as the box goes, with East Prussia, West Prussia, Posen and Silesia."
+    years: "1914 to 1916"
+    basis: "The outline of germany-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-dec-1914 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["030", "040"]
+    pages: { "030": ["lodz", "limanowa", "front-end-1914"], "040": ["carpathian-winter", "winter-battle-masuria", "przasnysz"] }
+  - id: russia-dec-1914
+    family: russia
+    land: "The Russian Empire as far as the box goes, with Finland, the Baltic provinces, Russian Poland and Bessarabia."
+    years: "1914 to 1916"
+    basis: "The outline of russia-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-dec-1914 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["030", "040", "050", "060"]
+    pages: { "030": ["limanowa", "front-end-1914"], "040": ["carpathian-winter", "winter-battle-masuria", "przasnysz"], "050": ["gorlice-tarnow", "lemberg-retaken"], "060": ["baranovichi-council", "bug-and-narew", "riga-schaulen", "fall-of-warsaw"] }
+  - id: russia-aug-1915
+    family: russia
+    land: "The Russian Empire as far as the box goes, with Finland, the Baltic provinces, Russian Poland and Bessarabia."
+    years: "1914 to 1916"
+    basis: "The outline of russia-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-aug-1915 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["060"]
+    pages: { "060": ["novogeorgievsk", "kovno-and-brest"] }
+  - id: russia-sep-1915
+    family: russia
+    land: "The Russian Empire as far as the box goes, with Finland, the Baltic provinces, Russian Poland and Bessarabia."
+    years: "1914 to 1916"
+    basis: "The outline of russia-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-sep-1915 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["070"]
+    pages: { "070": ["rovno", "vilna-and-dvinsk", "the-tsar-takes-command"] }
+  - id: russia-1915
+    family: russia
+    land: "The Russian Empire as far as the box goes, with Finland, the Baltic provinces, Russian Poland and Bessarabia."
+    years: "1914 to 1916"
+    basis: "The outline of russia-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-1915 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["070", "080"]
+    pages: { "070": ["the-front-at-the-end-of-1915"], "080": ["lake-naroch", "lutsk"] }
+  - id: russia-1916
+    family: russia
+    land: "The Russian Empire as far as the box goes, with Finland, the Baltic provinces, Russian Poland and Bessarabia."
+    years: "1914 to 1916"
+    basis: "The outline of russia-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-1916 to -dec-1916 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: "true"
+    sections: ["080", "090"]
+    pages: { "080": ["baranovichi", "kovel"], "090": ["romania-enters-the-war", "turtucaia", "cobadin", "constanta-falls", "to-moldavia"] }
+  - id: romania-sep-1916
+    family: romania
+    land: "Romania of 1913: Wallachia, Oltenia, Moldavia west of the Prut and the Dobruja with its southern part, Turtucaia and Silistra."
+    years: "1914 to 1916"
+    basis: "The outline of romania-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-sep-1916 take this stage and the state keeps its other land."
+    claims: ["090.13"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["cobadin"] }
+  - id: romania-oct-1916
+    family: romania
+    land: "Romania of 1913: Wallachia, Oltenia, Moldavia west of the Prut and the Dobruja with its southern part, Turtucaia and Silistra."
+    years: "1914 to 1916"
+    basis: "The outline of romania-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-oct-1916 take this stage and the state keeps its other land."
+    claims: ["090.13"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["constanta-falls", "the-jiu"] }
+  - id: romania-nov-1916
+    family: romania
+    land: "Romania of 1913: Wallachia, Oltenia, Moldavia west of the Prut and the Dobruja with its southern part, Turtucaia and Silistra."
+    years: "1914 to 1916"
+    basis: "The outline of romania-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-nov-1916 take this stage and the state keeps its other land."
+    claims: ["090.13"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["the-arges"] }
+  - id: romania-dec-1916
+    family: romania
+    land: "Romania of 1913: Wallachia, Oltenia, Moldavia west of the Prut and the Dobruja with its southern part, Turtucaia and Silistra."
+    years: "1914 to 1916"
+    basis: "The outline of romania-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show central-powers-occupied-dec-1916 take this stage and the state keeps its other land."
+    claims: ["090.13"]
+    reconstruction: "true"
+    sections: ["090"]
+    pages: { "090": ["to-moldavia"] }
+notes: |
+  The box is the survey's: it holds Berlin and Thorn in the west, Petrograd in the north, Mogilev and Berdichev in
+  the east and the Dobruja in the south. Finland is added to the land, since it lay in the Russian Empire and the
+  box reaches it. Serbia and Italy are in the land only so that Austria-Hungary's Vojvodina and Trieste fill; no
+  zone is drawn for Serbia, Italy or the neutral states, so they show bare with their borders.
+  The colours are those of ww1-road-to-war and ww1-west-1917 for Russia, Austria-Hungary, Romania, Bulgaria and the
+  Ottomans, and of every WW1 story for Germany. The survey's own colours for Russia, Austria-Hungary, Romania and
+  Bulgaria and its family "neutral" are dropped: Romania keeps its own family while neutral. The map keeper may
+  start the five state zones from road-to-war's germany-1871, austria-hungary-1908, russia-1878, romania-1913 and
+  bulgaria-1913, which show the same borders in 1914.
+  The states are drawn in their borders of 1914, and the land that changed hands lies on top in its own family:
+  russia-occupied for German and Austro-Hungarian land the Russians held, central-powers-occupied for Russian and
+  Romanian land the Central Powers held, romania-occupied for Transylvania in 1916. The Central Powers' land is one
+  family since the claims give it as theirs together (060.23: "the Central Powers held the whole Polish salient")
+  and do not split it between Germany, Austria-Hungary and Bulgaria; Ober Ost (070.26) lies inside it.
+  Each occupied zone is the whole of its family's land at one date, since a page shows a family in one zone. A
+  page's zone is the land held when its battle ends or its section closes; the battle cards show the moves between.
+  The Russian advance into East Prussia in August and September 1914 is left to the battle cards: no claim gives
+  the land held, and it lasted a few weeks. Libau, taken in May 1915 (060.16), enters the zones only from August
+  1915. The lodz page shows the Russian zone of the winter and no Central Powers zone, since Łódź fell at its end.
+read:
+  "010": "3ae8ca88aace7cdaccaaae3a4e054d3818025a7977b7e81121cc089908382c96"
+  "020": "fffff302a5773a2d0ba18e2d03c7c44d6b7f350231c551759182aabb492594bd"
+  "030": "63c7e1bc3e9da1c8b61845ab46bf37be7ab817bad8dd1247fbc1f578bd787d04"
+  "040": "b468962c9761acc14a31da53a617022a239326618786ad9ca8f11a9a4cf601d5"
+  "050": "41d2239aa69d3959ed17f3a9c3a24e375f80793b9f97abbf471fe548afa2823f"
+  "060": "0f422aed8903e5531547ee8630f1b4ae3b19da7707f6b6b61558afb99366dcac"
+  "070": "d348d7c82672771ae84d7f4f6942eab0fa602a857fac1deb97721ab37f58057a"
+  "080": "fb671e91fdffa55d48828ca91d76e7e8ee88b7d23a9e7a9b301f4ba219d00448"
+  "090": "3aaec80dee5a160b03ecb620505eeb1cddd4763decda884424e5f5158fddf442"

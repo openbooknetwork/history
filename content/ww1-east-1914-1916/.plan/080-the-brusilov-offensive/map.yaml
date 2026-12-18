@@ -1,0 +1,118 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+lake-naroch:
+  bbox: [24.6, 54.2, 28.4, 55.6]
+  zones: [russia-1915, central-powers-occupied-1915]
+  markers:
+    lake-naroch-1916:
+      name: "Lake Naroch"
+      what: "Russian Second Army attacks either side, 18 March 1916"
+      basis: sourced
+      why: "080.8: the two wings attack north of the lake and between Lakes Naroch and Vishniev. The card stands here."
+    vilna-1916:
+      name: "Vilna"
+      what: "German-held town west of the attack, March 1916"
+      basis: sourced
+      why: "080.1: the offensive was east of Vilna."
+    postavy-1916:
+      name: "Postavy"
+      what: "Northern Russian attack group strikes here, March 1916"
+      basis: sourced
+      why: "080.8: the northern storming column attacked in the Postavy sector."
+  unmarked:
+    "Lake Vishniev": "the southern group attacks between it and Lake Naroch; a name in the text, under the card"
+    "Verdun": "the cause of the attack, far outside the frame"
+    "Chantilly": "where the pledge was made, far outside the frame"
+lutsk:
+  bbox: [23.6, 47.9, 27.4, 51.9]
+  zones: [russia-1915, austria-hungary-1915, romania-1914, central-powers-occupied-1915, russia-occupied-1915]
+  markers:
+    lutsk-1916:
+      name: "Lutsk"
+      basis: sourced
+      why: "080.16: headquarters of the Austro-Hungarian Fourth Army; 080.12: the aim of the main thrust. Shared by
+        four pages of different dates, so it has a label and no note."
+    kovel-1916:
+      name: "Kovel"
+      basis: sourced
+      why: "080.12: the north end of Brusilov's front. Shared by three pages, so it has a label and no note."
+    rovno-1916:
+      name: "Rovno"
+      what: "Headquarters of Kaledin's Russian Eighth Army, June 1916"
+      basis: sourced
+      why: "080.16: the Eighth Army, Kaledin, at Rovno."
+    czernowitz-1916:
+      name: "Czernowitz"
+      basis: sourced
+      why: "080.12: the south end of Brusilov's front, by the Romanian border. Shared with the czernowitz page, so
+        it has a label and no note."
+  unmarked:
+    "the Pripyat": "the north end of the front, a name in the text; the river is on the base map"
+    "Dubno": "the south end of the Fourth Army's sector; passed through"
+    "Rafalovka": "the north end of the Fourth Army's sector; passed through"
+    "Krevo": "where Evert's main blow was to fall, outside the frame"
+    "the Trentino": "the Austro-Hungarian offensive in Italy, outside the frame"
+czernowitz:
+  bbox: [24.4, 47.8, 26.7, 49.0]
+  zones: [austria-hungary-jun-1916, romania-1914, russia-1914, russia-occupied-jun-1916]
+  markers:
+    czernowitz-1916:
+      name: "Czernowitz"
+      basis: sourced
+      why: "080.26: taken on 17 June 1916. Shared with the lutsk page, so it has a label and no note."
+    kolomea-1916:
+      name: "Kolomea"
+      what: "Taken by the Russian Ninth Army, June 1916"
+      basis: sourced
+      why: "080.27: taken on 18 June or on 29 June; the note gives the month alone."
+    prut-1916:
+      name: "the Prut"
+      what: "Russian Ninth Army crosses the river, mid-June 1916"
+      basis: sourced
+      why: "080.25: the Seventh Army retreats to the Prut and the Russians cross it by 14 June. Placed on the river
+        north of Czernowitz."
+  unmarked:
+    "Okna": "the card stands on it: the breakthrough of the Ninth Army, 30 km north of Czernowitz (080.25)"
+    "the Dniester": "the north edge of the Ninth Army's attack; on the base map"
+    "Kimpolung": "on the line of the end of June, a name in the text"
+    "the Bukovina": "a region; russia-occupied-jun-1916 shows it held"
+    "the Carpathians": "a range, on the base map"
+baranovichi:
+  bbox: [25.0, 52.6, 27.2, 53.7]
+  zones: [russia-1916, central-powers-occupied-1916]
+  markers:
+    baranovichi-1916:
+      name: "Baranovichi"
+      basis: sourced
+      why: "080.31: the Fourth Army strikes north of Baranovichi. The card stands north of the town, so the town
+        has a label and no note."
+  unmarked:
+    "Krevo": "the offensive given up, outside the frame"
+kovel:
+  bbox: [23.8, 48.6, 26.6, 51.6]
+  zones: [russia-1916, austria-hungary-aug-1916, romania-1914, central-powers-occupied-1916, russia-occupied-aug-1916]
+  markers:
+    kovel-1916:
+      name: "Kovel"
+      basis: sourced
+      why: "080.34: the aim of the Guard Army's attacks, held by Linsingen."
+    stokhid-1916:
+      name: "the Stokhid"
+      what: "The Guard attacks over the marsh causeways, 28 July 1916"
+      basis: sourced
+      why: "080.34: the Guard Army attacks across the Stokhid marshes. Placed on the river east of Kovel, where the
+        line ran (central-powers-occupied-1916)."
+    brody-1916:
+      name: "Brody"
+      what: "Taken by the Russian Eleventh Army, 28 July 1916"
+      basis: sourced
+      why: "080.37."
+    stanislau-1916:
+      name: "Stanislau"
+      what: "Taken by the Russian Ninth Army, August 1916"
+      basis: sourced
+      why: "080.37: occupied on 10 August (Knox) or 11 August (Wikipedia); the note gives the month alone."
+  unmarked:
+    "Vladimir-Volynsky": "the aim of the later attacks west of Lutsk, which failed; a name in the text"
+    "Lutsk": "passed through on this page"
+    "Galicia": "a region; russia-occupied-aug-1916 shows the part held"
+    "the Bukovina": "a region; russia-occupied-aug-1916 shows it held"

@@ -1,0 +1,76 @@
+# battles.yaml of 010 the-first-battles: the battle agents and the fact checker read it.
+- id: stalluponen-1914
+  page: stalluponen
+  phases: false
+  name: "Battle of Stallupönen"
+  date: "17 August 1914"
+  site: "Stallupönen"
+  sides:
+    - name: "German I Corps"
+      family: germany
+      commanders: ["Hermann von François"]
+    - name: "Russian First Army"
+      family: russia
+      commanders: ["Paul von Rennenkampf"]
+      casualties: "Buttar (in the Wikipedia article): about 3,000 casualties and 5,000 prisoners in the 27th Division"
+  outcome: "Disputed: a German counter-attack, but the Russian First Army goes on west"
+- id: gumbinnen-1914
+  page: gumbinnen
+  phases: false
+  name: "Battle of Gumbinnen"
+  date: "20 August 1914"
+  site: "Gumbinnen"
+  sides:
+    - name: "German Eighth Army"
+      family: germany
+      commanders: ["Maximilian von Prittwitz"]
+      casualties: "Dowling: over 14,000 at Stallupönen and Gumbinnen together; Walsh: 8,000 in XVII Corps"
+    - name: "Russian First Army"
+      family: russia
+      commanders: ["Paul von Rennenkampf"]
+  outcome: "Russian victory: the Eighth Army leaves the field"
+- id: krasnik-1914
+  page: krasnik
+  phases: false
+  name: "Battle of Kraśnik"
+  date: "23 – 25 August 1914"
+  site: "Kraśnik"
+  sides:
+    - name: "Austro-Hungarian First Army"
+      family: austria-hungary
+      commanders: ["Viktor Dankl"]
+      casualties: "Buttar (in the Wikipedia article): about 15,000"
+    - name: "Russian Fourth Army"
+      family: russia
+      commanders: ["Anton von Saltza"]
+      casualties: "Buttar (in the Wikipedia article): about 25,000, 6,000 of them prisoners"
+  outcome: "Austro-Hungarian victory"
+- id: komarow-1914
+  page: komarow
+  phases: false
+  name: "Battle of Komarów"
+  date: "26 August – 2 September 1914"
+  site: "Komarów"
+  sides:
+    - name: "Austro-Hungarian Fourth Army"
+      family: austria-hungary
+      commanders: ["Moritz von Auffenberg"]
+    - name: "Russian Fifth Army"
+      family: russia
+      commanders: ["Pavel Plehve"]
+      casualties: "Walsh: about 30,000 to 31 August; Buttar (in the Wikipedia article): over 20,000 taken prisoner and 150 guns, or 10,000 prisoners in Oleynikov (its infobox)"
+  outcome: "Austro-Hungarian victory; the Russian Fifth Army escapes encirclement"
+- id: gnila-lipa-1914
+  page: gnila-lipa
+  phases: false
+  name: "Battle of the Gnila Lipa"
+  date: "26 – 30 August 1914"
+  site: "the Gnila Lipa"
+  sides:
+    - name: "Russian Third and Eighth Armies"
+      family: russia
+      commanders: ["Nikolai Ruzsky", "Aleksei Brusilov"]
+    - name: "Austro-Hungarian Third Army"
+      family: austria-hungary
+      commanders: ["Rudolf von Brudermann"]
+  outcome: "Russian victory; Lemberg given up on 2 September"

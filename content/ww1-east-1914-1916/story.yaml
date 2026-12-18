@@ -1,0 +1,24 @@
+# One story: a timeline shown on one map. One of ten stories on the First World War.
+id: ww1-east-1914-1916
+title: "The Eastern Front, 1914 – 1916: From Tannenberg to Bucharest"
+summary: "The war between Russia and the armies of Germany and Austria-Hungary from August 1914 to the end of 1916: Tannenberg, the Russian conquest of Galicia, the autumn battles in Poland, the Carpathian winter and Przemyśl, the breakthrough at Gorlice and the Russian retreat of 1915, Brusilov's offensive, and Romania's war to the fall of Bucharest."
+cover: russian-guard-west-of-lutsk-1916-3e2a6a   # Curt Schulz-Steglitz, the Russian Guard attacks west of Lutsk, 1916; shown on the main page
+span: "1914 – 1916"
+languages: [en]
+default_language: en
+# A first extent and first lists, for the survey. The map design settles them, and the families.
+extent: [12.0, 42.5, 33.0, 60.5]
+land: [Germany, Poland, Russia, Lithuania, Latvia, Estonia, Finland, Belarus, Ukraine, Moldova, Romania, Hungary, Slovakia, Czechia, Austria, Slovenia, Croatia, Bosnia and Herz., Serbia, Italy, Bulgaria]
+countries: [Germany, Poland, Russia, Lithuania, Latvia, Estonia, Belarus, Ukraine, Moldova, Romania, Hungary, Slovakia, Czechia, Austria, Bulgaria, Serbia, Denmark, Sweden, Finland, Slovenia, Croatia, Bosnia and Herz., Montenegro, Kosovo, Macedonia, Albania, Greece, Turkey, Italy]
+families:
+  germany: {priority: 2, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [german, germans, prussian, bavarian]}
+  austria-hungary: {priority: 2, color: '#d4a017', color_dark: '#f2c94c', aliases: [austro-hungarian, austrian, hungarian, habsburg]}
+  russia: {priority: 3, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [russian, russians]}
+  romania: {priority: 3, color: '#5e4226', color_dark: '#b7824e', aliases: [romanian, romanians]}
+  bulgaria: {priority: 3, color: '#24bcbc', color_dark: '#7ae6e6', aliases: [bulgarian, bulgarians]}
+  russia-occupied: {priority: 1, color: '#2e8b57', color_dark: '#5fcf8f', pattern: hatch}
+  central-powers-occupied: {priority: 1, color: '#6b4f8a', color_dark: '#a98ccf', pattern: cross, aliases: [occupied, ober-ost]}
+  romania-occupied: {priority: 1, color: '#5e4226', color_dark: '#b7824e', pattern: hatch}
+  ottoman: {priority: 4, color: '#6f153f', color_dark: '#d72d7c', aliases: [ottomans, turkish]}
+smoothing: 4
+max_zoom: 16

@@ -1,0 +1,897 @@
+story: ww1-east-1914-1916
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - bug
+  - bzura
+  - chernivtsi
+  - danube
+  - daugava
+  - dunajec
+  - narew
+  - pilica
+  - prut
+  - san
+  - siret
+  - styr
+  - suceava
+  - zakarpattia
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: >-
+      the border of Prussia with Russia, 1815 to 1914: Memel, Tilsit, Lyck, Soldau, Thorn and Ostrowo Prussian, Tauroggen, Suwałki, Mława, Kalisz and
+      Częstochowa Russian, down the Drwęca and the Prosna to the corner of the three empires at Myslowitz; the map design draws the German border of 1914 as a
+      reconstruction, and no claim gives it
+    from: [21.07, 55.87]
+    to: [19.17, 50.24]
+    points: 46
+    km: 934.6
+  - 'n': 2
+    kind: estimate
+    why: >-
+      the border of Prussian with Austrian Silesia, down the Przemsza and the Vistula and across to the Oder at Oderberg, Pless Prussian, Auschwitz and Bielitz
+      Austrian; no claim gives it
+    from: [19.17, 50.24]
+    to: [18.33, 49.92]
+    points: 6
+    km: 86.7
+  - 'n': 3
+    kind: estimate
+    why: >-
+      the border of Russia with Galicia and the Bukovina, 1846 to 1914: north of Cracow, down the Vistula to the San, along the Tanew to the Bug by Sokal, past
+      Brody to the Zbruch, and down it to the Dniester and across to the Prut, Sandomierz, Tomaszów, Radziwiłłów and Chotin Russian, Cracow, Sokal, Brody and
+      Czernowitz Austrian; the map design draws the empires' borders as a reconstruction, and no claim gives it
+    from: [19.17, 50.24]
+    to: [26.27, 48.24]
+    points: 31
+    km: 721
+  - 'n': 4
+    kind: estimate
+    why: >-
+      the border of the Bukovina and Transylvania with Moldavia and Wallachia, on the crest of the Carpathians to the Danube at Orsova: Suceava, Câmpulung,
+      Borsec, Brețcu, Brașov, Petroșani and Orsova Austro-Hungarian, Herța, Fălticeni, Bicaz, Sinaia and Târgu Jiu Romanian; the map design draws it as a
+      reconstruction, and no claim gives it
+    from: [26.27, 48.24]
+    to: [22.47, 44.68]
+    points: 30
+    km: 714.3
+  - 'n': 5
+    kind: estimate
+    why: 'closes the Prussian side through Moravia, Saxony and the Baltic: the borders of today cut it'
+    from: [18.33, 49.92]
+    to: [21.07, 55.87]
+    points: 7
+    km: 1374.9
+  - 'n': 6
+    kind: estimate
+    why: 'closes the Austro-Hungarian side through Serbia, Hungary and Moravia: the borders of today cut it'
+    from: [22.47, 44.68]
+    to: [18.33, 49.92]
+    points: 6
+    km: 932.7
+  - 'n': 7
+    kind: estimate
+    why: >-
+      the Sava and the Danube from the mouth of the Drina to Bazias, Serbia's border with Hungary in 1914: Šabac, Belgrade and Smederevo Serbian, Zemun and
+      Pančevo Hungarian; the map design draws Austria-Hungary as a reconstruction, and no claim gives it
+    from: [19.33, 44.92]
+    to: [21.38, 44.81]
+    points: 12
+    km: 188.8
+  - 'n': 8
+    kind: estimate
+    why: closes the Hungarian side through Romania, Hungary and Croatia
+    from: [21.38, 44.81]
+    to: [19.33, 44.92]
+    points: 6
+    km: 511.1
+  - 'n': 9
+    kind: estimate
+    why: >-
+      the Austro-Italian border of 1866 from the Carnic Alps to the sea west of Grado, Tarvisio, Cormons, Cervignano and Grado Austrian, Cividale and Palmanova
+      Italian; the map design draws it as a reconstruction, and no claim gives it
+    from: [12, 46.62]
+    to: [13.22, 45.7]
+    points: 11
+    km: 206.5
+  - 'n': 10
+    kind: estimate
+    why: closes the Austrian side through the Adriatic, Slovenia and Austria
+    from: [13.22, 45.7]
+    to: [12, 46.62]
+    points: 6
+    km: 815.7
+  - 'n': 11
+    kind: estimate
+    why: >-
+      the Romanian–Bulgarian border of 1913 from the Danube just above Turtucaia to the Black Sea south of Balchik, Turtucaia, Silistra, Dobrich and Balchik
+      Romanian (090.13 has Turtucaia a Romanian fortress), Ruse and Varna Bulgarian; no claim gives the line
+    from: [26.45, 44.06]
+    to: [28.12, 43.37]
+    points: 4
+    km: 154.7
+  - 'n': 12
+    kind: estimate
+    why: closes southern Dobruja through the Black Sea and Romania
+    from: [28.12, 43.37]
+    to: [26.45, 44.06]
+    points: 5
+    km: 368
+  - 'n': 13
+    kind: estimate
+    why: the Serbo-Bulgarian border of 1878 to 1919 west of Tsaribrod, which was Bulgarian; no claim gives it
+    from: [22.75, 43.2]
+    to: [22.8, 42.88]
+    points: 5
+    km: 54.1
+  - 'n': 14
+    kind: estimate
+    why: the Serbo-Bulgarian border of 1878 to 1919 west of Bosilegrad, which was Bulgarian; no claim gives it
+    from: [22.55, 42.62]
+    to: [22.4, 42.32]
+    points: 4
+    km: 41.4
+  - 'n': 15
+    kind: estimate
+    why: closes Tsaribrod through Bulgaria
+    from: [22.8, 42.88]
+    to: [22.75, 43.2]
+    points: 4
+    km: 75.3
+  - 'n': 16
+    kind: estimate
+    why: closes Bosilegrad through Bulgaria
+    from: [22.4, 42.32]
+    to: [22.55, 42.62]
+    points: 4
+    km: 92.6
+  - 'n': 17
+    kind: estimate
+    why: >-
+      the Prut from the end of the Russo-Austrian border down to the corner of Moldova of today, the line of Romania with Bessarabia in 1914: Herța Romanian,
+      Novoselytsia Russian; no claim names the river as a line
+    from: [26.2688, 48.2204]
+    to: [26.6281, 48.2627]
+    points: 7
+    km: 27.8
+  - 'n': 18
+    kind: estimate
+    why: closes the Herța land through Moldova, Romania and the Bukovina
+    from: [26.6281, 48.2627]
+    to: [26.27, 48.24]
+    points: 5
+    km: 133.1
+  - 'n': 19
+    kind: estimate
+    why: 'Transcarpathia of today, Hungarian in 1914, by its outline: it parts Galicia from Hungary along the Carpathian crest, and no claim gives that line'
+    from: [22.1328, 48.4048]
+    to: [22.1328, 48.4048]
+    points: 181
+    km: 599.7
+  - 'n': 20
+    kind: estimate
+    why: 'the region of Chernivtsi of today, by its outline: with Suceava it holds the Bukovina, whose line with Galicia no claim gives'
+    from: [26.6179, 48.259]
+    to: [26.6179, 48.259]
+    points: 199
+    km: 653.4
+  - 'n': 21
+    kind: estimate
+    why: 'the county of Suceava of today, by its outline: with Chernivtsi it holds the Bukovina, whose line with Moldavia is the Carpathian border drawn above'
+    from: [25.9657, 47.9649]
+    to: [25.9657, 47.9649]
+    points: 105
+    km: 443.7
+  - 'n': 22
+    kind: estimate
+    why: 'the fortress of Przemyśl, besieged and holding out (020.33, 030.33): no source gives the ring of its forts (a circle of 12 km)'
+    from: [22.77, 49.8879]
+    to: [22.77, 49.8879]
+    points: 25
+    km: 75.2
+  - 'n': 23
+    kind: sourced
+    claim: '020.29'
+    feature: san
+    from: [21.8405, 50.7399]
+    to: [22.8657, 49.0307]
+    points: 96
+    km: 308.8
+  - 'n': 24
+    kind: estimate
+    why: closes the land east of the San through Hungary, the Bukovina and Russia
+    from: [22.8657, 49.0307]
+    to: [21.84, 50.74]
+    points: 6
+    km: 1179.8
+  - 'n': 25
+    kind: sourced
+    claim: '030.31'
+    feature: dunajec
+    from: [20.7259, 50.2366]
+    to: [20.0417, 49.1705]
+    points: 59
+    km: 212.7
+  - 'n': 26
+    kind: estimate
+    why: closes the land east of the Dunajec through Hungary, Romania and Russia
+    from: [20.0417, 49.1705]
+    to: [20.73, 50.24]
+    points: 6
+    km: 1696.2
+  - 'n': 27
+    kind: sourced
+    claim: '020.32'
+    feature: dunajec
+    from: [20.7259, 50.2366]
+    to: [20.9098, 50.057]
+    points: 7
+    km: 24.4
+  - 'n': 28
+    kind: estimate
+    why: >-
+      the Biała from its mouth on the Dunajec by Tarnów up to the hills below Grybów: 020.32 names it as the line the Austro-Hungarian armies went back to, and
+      no server gave its course
+    from: [20.9098, 50.057]
+    to: [21, 49.52]
+    points: 4
+    km: 60.6
+  - 'n': 29
+    kind: estimate
+    why: >-
+      the edge of the Carpathian foothills, into which the Austro-Hungarian armies went back (020.32): Gorlice, Krosno and Sanok behind it, Przemyśl, Sambor and
+      Stryj before it; no source draws the line
+    from: [21, 49.52]
+    to: [25.2, 48.2]
+    points: 10
+    km: 356.3
+  - 'n': 30
+    kind: estimate
+    why: closes the land north of the foothills through the Bukovina and Russia
+    from: [25.2, 48.2]
+    to: [20.73, 50.24]
+    points: 5
+    km: 920.8
+  - 'n': 31
+    kind: estimate
+    why: >-
+      the Angerapp from Insterburg up to Lake Mamry, and the chain of the Masurian Lakes south to Lake Śniardwy and on to the frontier: 030.34 names them as the
+      German line of the winter, and no server gave their course; from the frontier on the Niemen to Insterburg no source gives the line
+    from: [22.15, 55.25]
+    to: [21.9, 53.43]
+    points: 9
+    km: 211.4
+  - 'n': 32
+    kind: estimate
+    why: closes East Prussia east of the Angerapp through Russia
+    from: [21.9, 53.43]
+    to: [22.15, 55.25]
+    points: 4
+    km: 429.3
+  - 'n': 33
+    kind: estimate
+    why: >-
+      the line between Stanislau, which no source has taken (040.5), and Kolomea, lost on 18 February 1915 (040.4), from the Carpathian crest to the Zbruch: no
+      source gives it
+    from: [24.2, 48.35]
+    to: [26.4, 48.6]
+    points: 6
+    km: 185.1
+  - 'n': 34
+    kind: estimate
+    why: closes the Kolomea corner through the Bukovina and Hungary
+    from: [26.4, 48.6]
+    to: [24.2, 48.35]
+    points: 4
+    km: 382.1
+  - 'n': 35
+    kind: estimate
+    why: >-
+      the Russian line of early June 1915, from the Tanew, towards which the Third Army stood back, by the Gródek lakes before Lemberg, where the Eighth Army
+      held (050.24); no server gave the Tanew or the lakes, and the south end to the Dniester and on to the crest is a reconstruction
+    from: [23.2, 50.38]
+    to: [24.4, 48.2]
+    points: 8
+    km: 263.5
+  - 'n': 36
+    kind: estimate
+    why: closes the land east of the line through Hungary and Russia
+    from: [24.4, 48.2]
+    to: [23.2, 50.38]
+    points: 6
+    km: 997.2
+  - 'n': 37
+    kind: estimate
+    why: >-
+      the west edge of the Russian ground about Tarnopol, the bridgehead of 070.6 and 070.24: how far west it ran no source gives, and it is drawn some 15 km
+      west of the town, from the frontier south of Brody to the Dniester
+    from: [25.35, 50.03]
+    to: [25.75, 48.7]
+    points: 5
+    km: 151.7
+  - 'n': 38
+    kind: estimate
+    why: closes the Tarnopol ground through the Bukovina and Russia
+    from: [25.75, 48.7]
+    to: [25.35, 50.03]
+    points: 5
+    km: 385.3
+  - 'n': 39
+    kind: estimate
+    why: 'from the frontier to Brody, taken on 28 July 1916 (080.37): no source gives the line'
+    from: [24.95, 50.22]
+    to: [25.08, 50.08]
+    points: 2
+    km: 18.1
+  - 'n': 40
+    kind: estimate
+    why: >-
+      from Brody, taken on 28 July 1916, to Stanislau, taken on 10 and 11 August (080.37): the claim names the two towns and no line between them, drawn
+      straight some 5 km west of both so that they stand on the Russian side
+    from: [25.08, 50.08]
+    to: [24.63, 48.92]
+    points: 2
+    km: 133
+  - 'n': 41
+    kind: estimate
+    why: >-
+      from Stanislau, taken on 10 and 11 August 1916 (080.37), to Kolomea, on the line of the end of June (080.27): drawn straight some 5 km west of both, so
+      that they stand on the Russian side
+    from: [24.63, 48.92]
+    to: [24.97, 48.53]
+    points: 2
+    km: 50
+  - 'n': 42
+    kind: estimate
+    why: >-
+      the line through Kolomea and Kimpolung that the Russians held by the end of June 1916 (080.27), drawn some 5 km west of the two towns so that both stand
+      on the Russian side: the claim names the towns, not where the line ran by them
+    from: [24.97, 48.53]
+    to: [25.48, 47.53]
+    points: 2
+    km: 117.5
+  - 'n': 43
+    kind: estimate
+    why: 'from Kimpolung to the Carpathian passes, towards which the Russians pushed (080.27): no source gives the line'
+    from: [25.48, 47.53]
+    to: [25.32, 47.2]
+    points: 2
+    km: 38.6
+  - 'n': 44
+    kind: estimate
+    why: closes the land east of the line through Moldavia and Russia
+    from: [25.32, 47.2]
+    to: [24.95, 50.22]
+    points: 6
+    km: 772.8
+  - 'n': 45
+    kind: estimate
+    why: >-
+      the Vistula from the German frontier below Nieszawa up to the mouth of the Bzura: the north edge of the land held at the end of 1914, which no claim
+      gives; the land north of the river is left Russian
+    from: [18.85, 52.85]
+    to: [20.2, 52.38]
+    points: 5
+    km: 107.4
+  - 'n': 46
+    kind: sourced
+    claim: '030.31'
+    feature: bzura
+    from: [20.2048, 52.3798]
+    to: [20.1614, 52.1835]
+    points: 11
+    km: 25.9
+  - 'n': 47
+    kind: estimate
+    why: 'the Rawka from its mouth on the Bzura up past Rawa to its source: 030.31 names it as the Russian line, and no server gave its course'
+    from: [20.1614, 52.1835]
+    to: [20.2, 51.6]
+    points: 5
+    km: 66
+  - 'n': 48
+    kind: estimate
+    why: 'from the head of the Rawka across to the Pilica below Tomaszów: 030.31 runs the line south from the one river to the other, and no source gives where'
+    from: [20.2, 51.6]
+    to: [20.05, 51.5]
+    points: 2
+    km: 15.2
+  - 'n': 49
+    kind: sourced
+    claim: '030.31'
+    feature: pilica
+    from: [20.0142, 51.5117]
+    to: [19.6894, 50.8009]
+    points: 26
+    km: 88.5
+  - 'n': 50
+    kind: estimate
+    why: >-
+      from the upper Pilica to the Nida and down it past Pińczów to its mouth on the Vistula at the Galician frontier: 030.31 names the Nida, and no server gave
+      its course
+    from: [19.6894, 50.8009]
+    to: [20.75, 50.3]
+    points: 5
+    km: 96.5
+  - 'n': 51
+    kind: estimate
+    why: closes Russian Poland west of the line through Galicia and Germany
+    from: [20.75, 50.3]
+    to: [18.85, 52.85]
+    points: 6
+    km: 706.2
+  - 'n': 52
+    kind: estimate
+    why: 'the fortress of Novogeorgievsk, holding out to 20 August 1915 (060.25): no source gives the ring of its forts (a circle of 10 km)'
+    from: [20.7, 52.5199]
+    to: [20.7, 52.5199]
+    points: 25
+    km: 62.7
+  - 'n': 53
+    kind: estimate
+    why: 'from the East Prussian frontier south to the Narew at Łomża: no source gives the line'
+    from: [22.15, 53.5]
+    to: [22.07, 53.18]
+    points: 2
+    km: 36
+  - 'n': 54
+    kind: estimate
+    why: >-
+      the Narew from Łomża down to Serock: the map design draws the land west of it as held in August 1915, by Warsaw (060.21), and no claim names the river as
+      a line
+    from: [22.0961, 53.1866]
+    to: [21.0877, 52.5135]
+    points: 43
+    km: 135.5
+  - 'n': 55
+    kind: estimate
+    why: >-
+      the Bug from Serock up past Brest-Litovsk to the Galician frontier: the map design draws the land between the Vistula and the Bug as held in August 1915,
+      with Ivangorod, Lublin and Chełm (060.19, 060.20, 060.23), and no claim names the river as a line; Brest, on its east bank, held to 25 August (060.30)
+    from: [21.0898, 52.5135]
+    to: [24.2527, 50.4235]
+    points: 204
+    km: 484.8
+  - 'n': 56
+    kind: estimate
+    why: closes the land west of the Bug and the Narew through Galicia, Germany and East Prussia
+    from: [24.2527, 50.4235]
+    to: [22.15, 53.5]
+    points: 6
+    km: 1330.2
+  - 'n': 57
+    kind: estimate
+    why: >-
+      the edge of western Courland held from May 1915 with Libau (060.16): from the coast between Libau and Windau to the East Prussian frontier; no source
+      gives the line
+    from: [21.35, 56.9]
+    to: [21.9, 55.45]
+    points: 5
+    km: 176.2
+  - 'n': 58
+    kind: estimate
+    why: closes western Courland through East Prussia and the Baltic
+    from: [21.9, 55.45]
+    to: [21.35, 56.9]
+    points: 4
+    km: 295.7
+  - 'n': 59
+    kind: estimate
+    why: 'the edge of the Russian bridgehead south of Riga (060.12), from the Gulf of Riga west of the town round to the Dvina at Uxküll: no source gives its line'
+    from: [23.4, 57.1]
+    to: [24.5, 56.8]
+    points: 5
+    km: 85.5
+  - 'n': 60
+    kind: sourced
+    claim: '060.12'
+    feature: daugava
+    from: [24.5116, 56.8171]
+    to: [25.0772, 56.6213]
+    points: 17
+    km: 44.3
+  - 'n': 61
+    kind: estimate
+    why: >-
+      the German and Austro-Hungarian line east of Kovno (17 August, 060.12), Brest-Litovsk (25 and 26 August, 060.30) and Kovel (21 August, 060.31), from the
+      Dvina at Friedrichstadt to the Galician frontier: the map design gives it as a reconstruction, and no source gives its course
+    from: [25.0772, 56.6213]
+    to: [24.85, 50.25]
+    points: 11
+    km: 741.7
+  - 'n': 62
+    kind: estimate
+    why: closes the land west of the line through Galicia, Germany and the Baltic
+    from: [24.85, 50.25]
+    to: [23.4, 57.1]
+    points: 6
+    km: 2065.1
+  - 'n': 63
+    kind: sourced
+    claim: '070.23'
+    feature: daugava
+    from: [24.5116, 56.8171]
+    to: [25.589, 56.5773]
+    points: 31
+    km: 82.5
+  - 'n': 64
+    kind: sourced
+    claim: '070.23'
+    from: [25.589, 56.5773]
+    to: [26.32, 52.1]
+    points: 14
+    km: 524
+  - 'n': 65
+    kind: sourced
+    claim: '070.24'
+    feature: styr
+    from: [26.3163, 52.104]
+    to: [25.313, 50.7705]
+    points: 61
+    km: 200.9
+  - 'n': 66
+    kind: sourced
+    claim: '070.24'
+    from: [25.313, 50.7705]
+    to: [25.7, 49.9]
+    points: 5
+    km: 122.2
+  - 'n': 67
+    kind: estimate
+    why: closes the land west of the winter line through Galicia, Germany and the Baltic
+    from: [25.7, 49.9]
+    to: [23.4, 57.1]
+    points: 6
+    km: 2114.2
+  - 'n': 68
+    kind: estimate
+    why: >-
+      the Stokhid from its mouth on the Pripyat up past Kovel, on which the line held through the attacks on Kovel (080.34, 080.35), and on west of Lutsk to the
+      Galician frontier before Vladimir-Volynsky (080.35): no server gave the river, and the south end is a reconstruction
+    from: [25.85, 51.9]
+    to: [24.55, 50.33]
+    points: 7
+    km: 201.7
+  - 'n': 69
+    kind: estimate
+    why: closes the land Brusilov's armies took east of the Stokhid through Galicia and Russia
+    from: [24.55, 50.33]
+    to: [25.85, 51.9]
+    points: 4
+    km: 470.7
+  - 'n': 70
+    kind: sourced
+    claim: '090.26'
+    feature: danube
+    from: [27.2703, 44.1397]
+    to: [27.79, 44.2399]
+    points: 11
+    km: 45.7
+  - 'n': 71
+    kind: sourced
+    claim: '090.26'
+    feature: danube
+    from: [27.79, 44.2399]
+    to: [28.0213, 44.5217]
+    points: 13
+    km: 49.4
+  - 'n': 72
+    kind: estimate
+    why: >-
+      the Rasova–Cobadin–Tuzla line, which the Romanian–Russian Army of the Dobruja held through the battle (090.18), from the Danube above Rasova and drawn
+      some 4 km south of the three towns so that they stand on the Romanian side: the claim names the towns, not where the line ran by them
+    from: [27.79, 44.2399]
+    to: [28.75, 43.955]
+    points: 5
+    km: 84.9
+  - 'n': 73
+    kind: estimate
+    why: closes the Dobruja south of the Rasova–Cobadin–Tuzla line through the Black Sea and Bulgaria to the Danube east of Silistra
+    from: [28.75, 43.955]
+    to: [27.2703, 44.1397]
+    points: 4
+    km: 375.5
+  - 'n': 74
+    kind: sourced
+    claim: '090.22'
+    from: [28.0213, 44.5217]
+    to: [28.8, 44.35]
+    points: 4
+    km: 65.4
+  - 'n': 75
+    kind: estimate
+    why: closes the Dobruja south of the line through the Black Sea and Bulgaria to the Danube east of Silistra
+    from: [28.8, 44.35]
+    to: [27.2703, 44.1397]
+    points: 4
+    km: 418.4
+  - 'n': 76
+    kind: estimate
+    why: >-
+      the east edge of Oltenia held in late November 1916, from the Carpathians east of the Jiu valley, where Kühne's group came through (090.24), past Craiova,
+      taken on 21 November (090.24), to the Danube: the front before the Argeș is a reconstruction
+    from: [24.05, 45.4]
+    to: [24.1, 43.7]
+    points: 4
+    km: 189.2
+  - 'n': 77
+    kind: estimate
+    why: closes Oltenia through Bulgaria, Serbia and Transylvania
+    from: [24.1, 43.7]
+    to: [24.05, 45.4]
+    points: 4
+    km: 470.4
+  - 'n': 78
+    kind: estimate
+    why: 'the bank at Zimnicea, where the Danube Army crossed on 23 November 1916 (090.26): no source gives the bridgehead''s size (a circle of 15 km)'
+    from: [25.37, 43.7949]
+    to: [25.37, 43.7949]
+    points: 25
+    km: 94
+  - 'n': 79
+    kind: estimate
+    why: 'from the Carpathian frontier east to the Siret: 090.33 puts the new line on the Siret, and where it ran from the mountains to the river no source gives'
+    from: [26.4, 45.85]
+    to: [27.3, 45.65]
+    points: 3
+    km: 73.3
+  - 'n': 80
+    kind: sourced
+    claim: '090.33'
+    feature: siret
+    from: [27.403, 45.7001]
+    to: [28.0291, 45.3955]
+    points: 22
+    km: 67.1
+  - 'n': 81
+    kind: estimate
+    why: >-
+      from the mouth of the Siret down the Danube to the sea: the map design draws the Dobruja as taken to the Danube, and how much of it was taken no source
+      gives
+    from: [28.0291, 45.3955]
+    to: [29.7, 45.2]
+    points: 4
+    km: 135.7
+  - 'n': 82
+    kind: estimate
+    why: closes Wallachia and the Dobruja through the Black Sea, Bulgaria, Serbia and Transylvania
+    from: [29.7, 45.2]
+    to: [26.4, 45.85]
+    points: 6
+    km: 1405.3
+  - 'n': 83
+    kind: estimate
+    why: >-
+      the edge of the Romanian advance into Transylvania in September 1916, from the Red Tower pass to the edge of Sibiu, past Făgăraș and round Brașov, taken
+      (090.4), and north up the eastern Carpathians: no source gives a line
+    from: [24.27, 45.48]
+    to: [25.6, 46.95]
+    points: 7
+    km: 220.2
+  - 'n': 84
+    kind: estimate
+    why: closes south-eastern Transylvania through Moldavia and Wallachia
+    from: [25.6, 46.95]
+    to: [24.27, 45.48]
+    points: 5
+    km: 500
+zones:
+  germany-1914:
+    lines: [1, 2, 5]
+    edge_km: 5362
+    sourced_km: 0
+    estimated_km: 1028
+    other_km: 4334
+    inside: {berlin: ok, posen: ok, konigsberg: ok, memel: ok, breslau: ok, kattowitz: ok, thorn: ok, gumbinnen: ok, lyck: ok}
+    outside: {warsaw: ok, cracow: ok, kalisz: ok, kovno: ok, prague: ok}
+  austria-hungary-1914:
+    lines: [2, 3, 4, 6, 7, 8, 9, 10]
+    edge_km: 7179
+    sourced_km: 0
+    estimated_km: 2045
+    other_km: 5134
+    inside: {vienna: ok, budapest: ok, prague: ok, cracow: ok, lemberg: ok, czernowitz: ok, trieste: ok, zagreb: ok, sarajevo: ok, novisad: ok, brasov: ok, cluj: ok, suceava: ok, przemysl: ok}
+    outside: {warsaw: ok, kattowitz: ok, belgrade: ok, bucharest: ok, iasi: ok, kishinev: ok, lublin: ok}
+  russia-1914:
+    lines: [1, 3, 4, 5, 17, 18]
+    cut_by: [2, 6]
+    edge_km: 10675
+    sourced_km: 0
+    estimated_km: 1699
+    other_km: 8976
+    inside: {stpetersburg: ok, helsinki: ok, warsaw: ok, lodz: ok, kalisz: ok, vilna: ok, riga: ok, kovno: ok, kishinev: ok, izmail: ok, lutsk: ok, kiev: ok, mogilev: ok}
+    outside: {herta: ok, konigsberg: ok, memel: ok, cracow: ok, lemberg: ok, brody: ok, czernowitz: ok, iasi: ok, thorn: ok}
+  romania-1914:
+    lines: [4, 11, 12, 17, 18]
+    cut_by: [2, 3, 6]
+    edge_km: 2550
+    sourced_km: 0
+    estimated_km: 927
+    other_km: 1623
+    inside: {bucharest: ok, iasi: ok, craiova: ok, constanta: ok, galati: ok, turtucaia: ok, silistra: ok, balchik: ok, herta: ok}
+    outside: {brasov: ok, cluj: ok, czernowitz: ok, suceava: ok, kishinev: ok, izmail: ok, varna: ok, ruse: ok}
+  bulgaria-1914:
+    lines: [11, 12, 13, 14, 15, 16]
+    edge_km: 1436
+    sourced_km: 0
+    estimated_km: 253
+    other_km: 1183
+    inside: {sofia: ok, varna: ok, ruse: ok, tsaribrod: ok}
+    outside: {turtucaia: ok, silistra: ok, balchik: ok, bucharest: ok, belgrade: ok}
+  russia-occupied-sep-1914:
+    lines: [3, 19, 20, 22, 23, 24]
+    cut_by: [2, 4, 6, 21]
+    edge_km: 1196
+    sourced_km: 249
+    estimated_km: 943
+    other_km: 4
+    inside: {lemberg: ok, stanislau: ok, tarnopol: ok, kolomea: ok}
+    outside: {przemysl: ok, rzeszow: ok, tarnow: ok, czernowitz: ok, cracow: ok}
+  russia-occupied-late-sep-1914:
+    lines: [3, 20, 22, 27, 28, 29]
+    cut_by: [2, 4, 6, 19, 21, 30]
+    edge_km: 1247
+    sourced_km: 24
+    estimated_km: 1227
+    other_km: 0
+    inside: {rzeszow: ok, jaroslau: ok, lemberg: ok, stanislau: ok, tarnopol: ok}
+    outside: {przemysl: ok, cracow: ok, czernowitz: ok}
+  russia-occupied-dec-1914:
+    lines: [1, 3, 4, 19, 20, 21, 22, 25, 26, 31]
+    cut_by: [2, 5, 6, 32]
+    edge_km: 2226
+    sourced_km: 127
+    estimated_km: 1723
+    other_km: 376
+    inside: {tarnow: ok, gorlice: ok, lemberg: ok, czernowitz: ok, kolomea: ok, gumbinnen: ok, stalluponen: ok, lyck: ok}
+    outside: {cracow: ok, przemysl: ok, konigsberg: ok, allenstein: ok}
+  russia-occupied-mar-1915:
+    lines: [3, 19, 25, 33]
+    cut_by: [2, 4, 6, 20, 21, 26, 34]
+    edge_km: 1446
+    sourced_km: 127
+    estimated_km: 1054
+    other_km: 265
+    inside: {tarnow: ok, przemysl: ok, lemberg: ok, stanislau: ok}
+    outside: {cracow: ok, kolomea: ok, czernowitz: ok, gumbinnen: ok}
+  russia-occupied-may-1915:
+    lines: [3, 19, 23, 24, 33]
+    cut_by: [2, 4, 6, 20, 21, 34]
+    edge_km: 1053
+    sourced_km: 275
+    estimated_km: 793
+    other_km: 0
+    inside: {przemysl: ok, lemberg: ok, stanislau: ok}
+    outside: {rzeszow: ok, tarnow: ok, kolomea: ok, czernowitz: ok}
+  russia-occupied-jun-1915:
+    lines: [3, 33, 35]
+    cut_by: [2, 4, 6, 19, 20, 21, 34, 36]
+    edge_km: 743
+    sourced_km: 0
+    estimated_km: 746
+    other_km: 0
+    inside: {lemberg: ok, tarnopol: ok, stanislau: ok}
+    outside: {przemysl: ok, jaroslau: ok, kolomea: ok, czernowitz: ok}
+  russia-occupied-1915:
+    lines: [3, 20, 37, 38]
+    cut_by: [2, 4, 6, 19, 21]
+    edge_km: 379
+    sourced_km: 0
+    estimated_km: 385
+    other_km: 0
+    inside: {tarnopol: ok}
+    outside: {lemberg: ok, brody: ok, stanislau: ok, czernowitz: ok}
+  russia-occupied-jun-1916:
+    lines: [3, 4, 20, 21, 37, 38]
+    cut_by: [2, 6, 19]
+    edge_km: 935
+    sourced_km: 0
+    estimated_km: 949
+    other_km: 0
+    inside: {tarnopol: ok, czernowitz: ok, suceava: ok}
+    outside: {lemberg: ok, stanislau: ok, brasov: ok}
+  russia-occupied-aug-1916:
+    lines: [3, 4, 20, 21, 39, 40, 41, 42, 43, 44]
+    cut_by: [2, 6, 19]
+    edge_km: 781
+    sourced_km: 0
+    estimated_km: 798
+    other_km: 0
+    inside: {tarnopol: ok, czernowitz: ok, suceava: ok, brody: ok, stanislau: ok, kolomea: ok, kimpolung: ok}
+    outside: {lemberg: ok, przemysl: ok, brasov: ok}
+  central-powers-occupied-dec-1914:
+    lines: [1, 3, 45, 46, 47, 48, 49, 50, 51]
+    cut_by: [2, 4, 5, 6, 17, 18]
+    edge_km: 895
+    sourced_km: 114
+    estimated_km: 781
+    other_km: 0
+    inside: {lodz: ok, lowicz: ok, kalisz: ok}
+    outside: {warsaw: ok, radom: ok, konigsberg: ok, cracow: ok}
+  central-powers-occupied-aug-1915:
+    lines: [1, 3, 5, 52, 53, 54, 55, 56, 57, 58]
+    cut_by: [2, 4, 6, 17, 18]
+    edge_km: 2130
+    sourced_km: 0
+    estimated_km: 1978
+    other_km: 152
+    inside: {warsaw: ok, lodz: ok, ivangorod: ok, lublin: ok, chelm: ok, libau: ok}
+    outside: {novogeorgievsk: ok, brest: ok, kovno: ok, riga: ok, konigsberg: ok, lemberg: ok}
+  central-powers-occupied-sep-1915:
+    lines: [1, 3, 5, 59, 60, 61, 62]
+    cut_by: [2, 4, 6, 17, 18]
+    edge_km: 2617
+    sourced_km: 44
+    estimated_km: 2150
+    other_km: 423
+    inside: {warsaw: ok, novogeorgievsk: ok, brest: ok, kovno: ok, kovel: ok, libau: ok, grodno: ok}
+    outside: {riga: ok, dvinsk: ok, minsk: ok, rovno: ok, lemberg: ok, konigsberg: ok}
+  central-powers-occupied-1915:
+    lines: [1, 3, 5, 59, 63, 64, 65, 66, 67]
+    cut_by: [2, 4, 6, 17, 18]
+    edge_km: 2836
+    sourced_km: 930
+    estimated_km: 1477
+    other_km: 429
+    inside: {warsaw: ok, kovno: ok, vilna: ok, grodno: ok, brest: ok, kovel: ok, pinsk: ok, lutsk: ok, dubno: ok, libau: ok}
+    outside: {riga: ok, dvinsk: ok, minsk: ok, rovno: ok, tarnopol: ok, lemberg: ok}
+  central-powers-occupied-1916:
+    lines: [1, 3, 5, 59, 63, 64, 65, 66, 67, 68, 69]
+    cut_by: [2, 4, 6, 17, 18]
+    edge_km: 2896
+    sourced_km: 670
+    estimated_km: 1780
+    other_km: 446
+    inside: {warsaw: ok, vilna: ok, brest: ok, kovel: ok, pinsk: ok, vladimirvolynsky: ok}
+    outside: {lutsk: ok, dubno: ok, rovno: ok, riga: ok, dvinsk: ok, bucharest: ok}
+  central-powers-occupied-sep-1916:
+    lines: [1, 3, 5, 11, 12, 59, 63, 64, 65, 66, 67, 68, 69, 70, 72, 73]
+    cut_by: [2, 4, 6, 17, 18]
+    edge_km: 3347
+    sourced_km: 715
+    estimated_km: 2048
+    other_km: 584
+    inside: {warsaw: ok, kovel: ok, turtucaia: ok, silistra: ok, balchik: ok}
+    outside: {lutsk: ok, constanta: ok, medgidia: ok, cobadin: ok, tuzla: ok, rasova: ok, bucharest: ok, oltenita: ok, calarasi: ok}
+  central-powers-occupied-oct-1916:
+    lines: [1, 3, 5, 11, 12, 59, 63, 64, 65, 66, 67, 68, 69, 70, 71, 74, 75]
+    cut_by: [2, 4, 6, 17, 18]
+    edge_km: 3412
+    sourced_km: 808
+    estimated_km: 1979
+    other_km: 625
+    inside: {warsaw: ok, kovel: ok, turtucaia: ok, constanta: ok, medgidia: ok, cobadin: ok}
+    outside: {lutsk: ok, bucharest: ok, craiova: ok, galati: ok, oltenita: ok, calarasi: ok, fetesti: ok}
+  central-powers-occupied-nov-1916:
+    lines: [1, 3, 4, 5, 11, 12, 59, 63, 64, 65, 66, 67, 68, 69, 70, 71, 74, 75, 76, 77, 78]
+    cut_by: [2, 6, 17, 18]
+    edge_km: 4093
+    sourced_km: 808
+    estimated_km: 2367
+    other_km: 918
+    inside: {warsaw: ok, kovel: ok, constanta: ok, craiova: ok, targujiu: ok, zimnicea: ok}
+    outside: {lutsk: ok, bucharest: ok, pitesti: ok, galati: ok, oltenita: ok, calarasi: ok, fetesti: ok}
+  central-powers-occupied-dec-1916:
+    lines: [1, 3, 4, 5, 11, 12, 59, 63, 64, 65, 66, 67, 68, 69, 79, 80, 81, 82]
+    cut_by: [2, 6, 17, 18]
+    edge_km: 4771
+    sourced_km: 737
+    estimated_km: 2471
+    other_km: 1563
+    inside: {warsaw: ok, kovel: ok, bucharest: ok, ploiesti: ok, craiova: ok, constanta: ok, pitesti: ok}
+    outside: {lutsk: ok, iasi: ok, galati: ok, kishinev: ok, izmail: ok}
+  romania-occupied-sep-1916:
+    lines: [4, 83, 84]
+    cut_by: [2, 3, 6, 20, 21]
+    edge_km: 556
+    sourced_km: 0
+    estimated_km: 557
+    other_km: 0
+    inside: {brasov: ok, sfantugheorghe: ok}
+    outside: {sibiu: ok, cluj: ok, bucharest: ok, czernowitz: ok}
+totals:
+  zones: 24
+  sourced_lines: 14
+  estimated_lines: 70
+  sourced_km: 1862
+  estimated_km: 27983

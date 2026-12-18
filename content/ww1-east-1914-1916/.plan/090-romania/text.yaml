@@ -1,0 +1,128 @@
+# text.yaml of section 090, Romania: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "August 1916 to January 1917"
+  opens: "Brusilov's offensive has broken the Austro-Hungarian line in Volhynia and the Bukovina and has run on at Kovel into the autumn at a great cost; Romania has stood neutral since 1914 and watched it. The reader knows Falkenhayn as chief of the German General Staff, Hindenburg and Ludendorff as the German command in the East, and Mackensen from Gorlice."
+  introduces: ["Romania at war", "Bulgaria", "the Ottoman Empire", "Arthur Arz von Straussenburg", "Stefan Toshev",
+    "Alexandru Averescu", "Viktor Kühne", "Constantin Prezan", "the German Ninth Army in Transylvania", "the Danube Army",
+    "the Army of the Dobruja", "Transylvania", "Brașov", "Sibiu", "Turtucaia", "the Dobruja", "Cobadin", "Constanța",
+    "Cernavodă", "Flămânda", "the Jiu", "Târgu Jiu", "Craiova", "Wallachia", "the Argeș", "Bucharest", "Ploiești",
+    "Moldavia", "the Siret", "Focșani", "Brăila", "the Act of 5 November"]
+  hands_on: "Romania has lost Wallachia, the Dobruja and Bucharest, and its army, with the court and the government, holds a line on the Siret in Moldavia beside the Russians, who have had to stretch their front south to the Black Sea. Hindenburg and Ludendorff now lead the whole German army. The two emperors have promised a kingdom of Poland. Russia's revolution and the peace of Brest-Litovsk are left to a later story."
+  left_out:
+    - event: "The strength of the Romanian garrison at Turtucaia and the losses of both sides there in figures"
+      why: "Claim 090.14 rests on Wikipedia's use of a Bulgarian history no one read; the thin-claims ruling drops it."
+    - event: "The Romanian commanders of the three armies in Transylvania"
+      why: "No claim names them, so the card and the text leave them out."
+pages:
+  romania-enters-the-war:
+    account: "Romania signs its treaty with the Entente on 17 August 1916 and declares war on Austria-Hungary on 27 August; Germany answers the next day, or the same day by one account. That night three Romanian armies, the First, the Second and the North Army, cross the Carpathian passes into Transylvania, take Brașov and come within a few kilometres of Sibiu. About 370,000 Romanians face some 34,000 men of the Austro-Hungarian First Army under Arz. The whole Romanian army is given as 600,000 to 850,000. Romania's entry costs Falkenhayn his post: on 29 August Hindenburg is made chief of the German General Staff, with Ludendorff as First Quartermaster-General, and Falkenhayn takes the new German Ninth Army, of German and Austro-Hungarian units, to Transylvania, with Arz under his orders. After Turtucaia, on 15 September, the Romanian war council stops the offensive and sends divisions to the Dobruja. The counter-attack starts in mid or late September, by the sources between 14 September and the end of the month. The Romanians are beaten at Sibiu from 26 to 29 September and at Brașov on 8 October, and by 16 October Transylvania is cleared and they stand at the passes again; their armies are beaten but not destroyed. The map changes from a Romanian hold on south-east Transylvania back to the border of 1914."
+    files:
+      - { file: .references/geschkult.fu-berlin.de-en-e-mwme-Essays-Files-Hetzer-Rumanien.txt, read: "the treaty, the declaration and the campaign of 1916" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "chapter 21, The Victory over Romania" }
+      - { file: .references/web.archive.org-web-2024id-https-encyclopedia.1914-1918-online.net-article-romania.txt, read: "Romania's Attack on Austria-Hungary" }
+      - { file: .references/archive.org-stream-outofmylife00hinduoft-outofmylife00hinduoft-djvu.txt.txt, read: "The Rumanian Campaign" }
+      - { file: .wikipedia/Battle_of_Transylvania.wiki }
+    passages: ["Hindenburg, Out of My Life, The Rumanian Campaign: Hermannstadt and Kronstadt",
+      "Ludendorff, My War Memories, the appointment at Pless on 29 August 1916"]
+    disputes:
+      - { claim: "090.2", how: "the text gives 28 August for Germany's declaration and a note gives 27 August from the Dobruja article" }
+      - { claim: "090.6", how: "the text gives the whole army as 600,000 to 850,000 men, and a note names who gives each figure" }
+      - { claim: "090.10", how: "the text says the counter-attack began in the second half of September, and a note gives 14, 18 and 19 September and the end of the month with their sources" }
+      - { claim: "090.12", how: "the text has the Romanians back at the passes by mid-October, and a note gives 25 October from the Romania article" }
+    images:
+      - { name: romanian-troops-carpathians-1916, shows: "Romanian troops crossing the Carpathians into Transylvania, 1916", "on": card transylvania-1916 }
+      - { name: falkenhayn-1916, shows: "Erich von Falkenhayn as commander of the Ninth Army, about 1916" }
+      - { name: brasov-1916, shows: "Brașov, Kronstadt, in the years of the First World War", "on": marker brasov }
+  turtucaia:
+    account: "Bulgaria and the Ottoman Empire declare war on Romania in the first days of September, on dates the sources give differently. Mackensen's army group of Bulgarian, German and Ottoman troops, chiefly the Bulgarian Third Army of Toshev, attacks into the Dobruja at the end of August or on 1 or 2 September. From 2 to 6 September Bulgarian troops with a German detachment storm the Romanian Danube fortress of Turtucaia, held under the head of the Romanian 17th Infantry Division, and the garrison surrenders on 6 September. The loss, and the threat to the railway from Cernavodă to Constanța, make the Romanian command send divisions from Transylvania to the Dobruja. The map shows the fortress lost on the Danube border."
+    files:
+      - { file: .references/archive.org-stream-mywarmemories19101lude-mywarmemories19101lude-djvu.txt.txt, read: "The Campaign against Rumania, 1916" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "chapter 21, The Victory over Romania" }
+      - { file: .references/geschkult.fu-berlin.de-en-e-mwme-Essays-Files-Hetzer-Rumanien.txt, read: "the Dobruja and the war on two fronts" }
+      - { file: .wikipedia/Battle_of_Turtucaia.wiki }
+      - { file: .wikipedia/Romania_in_World_War_I.wiki, read: "the declarations of war and the Dobruja" }
+    passages: ["Ludendorff, My War Memories, The Campaign against Rumania, 1916: Turtukai and Bode's detachment"]
+    disputes:
+      - { claim: "090.2", how: "the text gives Germany's declaration first, and a note gives the dates of each source" }
+      - { claim: "090.3", how: "the text says the sources give the Bulgarian and Ottoman dates differently, and a note lists them" }
+      - { claim: "090.16", how: "the text says the attack began at the turn of August and September, and a note gives the three dates" }
+    images:
+      - { name: turtucaia-fortress-1916, shows: "the fortress or the Danube bank at Turtucaia in 1916", "on": card turtucaia-1916 }
+      - { name: stefan-toshev, shows: "a portrait of General Stefan Toshev" }
+  cobadin:
+    account: "With Turtucaia taken, Mackensen's army of Bulgarians, Germans and Ottomans marches north into the Dobruja. Russian divisions have come to the Dobruja under the military convention, and with the Romanians they form the Army of the Dobruja on the fortified line from Rasova by Cobadin to Tuzla. From 17 to 19 September the Bulgarian Third Army attacks the line and is held; the Central Powers stand on the defensive until mid-October. To strike Mackensen's rear, the Romanian Third Army under Averescu crosses the Danube at Flămânda towards Ryahovo from 29 September, by the Wikipedia article alone; the crossing fails, under the guns of the Austro-Hungarian Danube Flotilla, and ends by 5 October. How it ended is told two ways. The map shows the Central Powers' hold on the southern Dobruja up to the line."
+    files:
+      - { file: .wikipedia/Dobruja_Campaign.wiki, read: "First Battle of Cobadin" }
+      - { file: .wikipedia/Flămânda_Offensive.wiki }
+      - { file: .references/archive.org-stream-outofmylife00hinduoft-outofmylife00hinduoft-djvu.txt.txt, read: "The Rumanian Campaign" }
+      - { file: .references/archive.org-stream-mywarmemories19101lude-mywarmemories19101lude-djvu.txt.txt, read: "The Campaign against Rumania, 1916" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "chapter 21, The Victory over Romania" }
+    passages: ["Hindenburg, Out of My Life, The Rumanian Campaign: the crossing at Rahovo",
+      "Ludendorff, My War Memories, The Campaign against Rumania, 1916: the fortified line at Tuzla"]
+    disputes:
+      - { claim: "090.16", how: "the text gives no day for the start of the march into the Dobruja; the turtucaia page's note gives the three" }
+      - { claim: "090.19", how: "the text gives the dates of the crossing with \"by one account\", since only Wikipedia gives them" }
+      - { claim: "090.20", how: "the text says Averescu called the crossing off on 3 October by one account, and that by Hindenburg's none who reached the southern bank came home" }
+    images:
+      - { name: dobruja-front-1916, shows: "Romanian or Russian troops in the Dobruja in 1916", "on": card cobadin-1916 }
+      - { name: alexandru-averescu, shows: "a portrait of General Alexandru Averescu" }
+  constanta-falls:
+    account: "After a month of preparing, Mackensen and Toshev attack again on 19 October. In about three days they break the Russian–Romanian line at Cobadin and throw it back north over the railway from Constanța to Cernavodă. Constanța, Romania's port on the Black Sea, falls to the Bulgarian Third Army on 22 October, and Cernavodă and the railway soon after; the pursuit stops some twenty kilometres north of the railway. The battle has no card: the page tells it in the text. The map shows the Central Powers' land pushed north over the railway."
+    files:
+      - { file: .references/archive.org-stream-outofmylife00hinduoft-outofmylife00hinduoft-djvu.txt.txt, read: "The Rumanian Campaign" }
+      - { file: .references/archive.org-stream-mywarmemories19101lude-mywarmemories19101lude-djvu.txt.txt, read: "On the Eve of a Decision in Rumania" }
+      - { file: .wikipedia/Dobruja_Campaign.wiki, read: "Second Battle of Cobadin" }
+      - { file: .wikipedia/Romania_in_World_War_I.wiki, read: "the Dobruja in October" }
+    passages: ["Hindenburg, Out of My Life, The Rumanian Campaign: Constanza on 22 October",
+      "Ludendorff, My War Memories, the break-through over the Constanza–Cernavoda railway"]
+    images:
+      - { name: constanta-harbour-1916, shows: "the harbour of Constanța about 1916", "on": marker constanta-taken }
+      - { name: cernavoda-bridge, shows: "the railway bridge over the Danube at Cernavodă" }
+  the-jiu:
+    account: "In October the Romanians hold the Ninth Army in the passes at Vulcan, Surduc and Câmpulung, win the first battle of the Jiu valley from 23 October, and snow stops the push from Brașov towards Bucharest. Falkenhayn turns west: the German High Command forms the group of Kühne, which breaks through the Surduc and Vulcan passes by the Jiu valley on 10 or 11 November. Kühne beats the Romanian divisions before him at Târgu Jiu on 17 November, and German cavalry enters Craiova on 21 November. The Ninth Army is in the plain of Wallachia. The map shows the way through the mountains and Oltenia lost."
+    files:
+      - { file: .references/archive.org-stream-mywarmemories19101lude-mywarmemories19101lude-djvu.txt.txt, read: "The Wallachian Campaign" }
+      - { file: .references/archive.org-stream-outofmylife00hinduoft-outofmylife00hinduoft-djvu.txt.txt, read: "The Rumanian Campaign" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "chapter 21, The Victory over Romania" }
+      - { file: .references/geschkult.fu-berlin.de-en-e-mwme-Essays-Files-Hetzer-Rumanien.txt, read: "the break into Wallachia" }
+      - { file: .wikipedia/Romania_in_World_War_I.wiki, read: "the Jiu valley" }
+    passages: ["Ludendorff, My War Memories, The Wallachian Campaign: Kuhne at Targu Jiu and Craiova",
+      "Hindenburg, Out of My Life, The Rumanian Campaign: the Szurduk Pass on 11 November"]
+    disputes:
+      - { claim: "090.25", how: "the text gives \"10 or 11 November\", and a note names the sources of each and the Romania article's 1 November" }
+    images:
+      - { name: jiu-gorge-1916, shows: "the gorge of the Jiu through the Carpathians", "on": card jiu-1916 }
+      - { name: craiova-1916, shows: "German cavalry or troops in Craiova, November 1916", "on": marker craiova }
+  the-arges:
+    account: "On 23 November, or the 28th by Hindenburg, Mackensen's Danube Army crosses the Danube from Svishtov to Zimnicea. The Romanian army, with Russian troops some 150,000 strong by one account, makes its last stand before the capital: from 1 December Prezan strikes the gap between the Danube Army and Falkenhayn's Ninth Army on the Argeș and the Neajlov and pushes back the Danube Army's left wing, until an Ottoman division and the Ninth Army's right wing stop him. Within three days the attack is beaten and the Romanians fall back everywhere. Before the Central Powers come, the oil fields of Ploiești are set on fire by Romanians under British direction. Bucharest, found empty, and Ploiești are taken on 6 December. Romania's losses of the campaign are given as 250,000 to 350,000 men. The map shows Wallachia lost to the Central Powers."
+    files:
+      - { file: .references/archive.org-stream-mywarmemories19101lude-mywarmemories19101lude-djvu.txt.txt, read: "The Wallachian Campaign" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "chapter 21, The Victory over Romania" }
+      - { file: .references/geschkult.fu-berlin.de-en-e-mwme-Essays-Files-Hetzer-Rumanien.txt, read: "the fall of Bucharest and the losses" }
+      - { file: .wikipedia/Battle_of_the_Argeș.wiki }
+      - { file: .wikipedia/Battle_of_Bucharest.wiki }
+    passages: ["Ludendorff, My War Memories, The Wallachian Campaign: 1 to 6 December and the oil fields",
+      "Hindenburg, Out of My Life, The Rumanian Campaign: the Argesch and 8 December"]
+    disputes:
+      - { claim: "090.26", how: "the text gives 23 November, and a note gives Hindenburg's 28 November" }
+      - { claim: "090.30", how: "the text gives 6 December, and a note gives Hindenburg's 8 and the 9 of the 1914-1918 encyclopedia" }
+      - { claim: "090.32", how: "the text gives the losses as \"about 250,000 to 350,000\", and a note gives each source's figure" }
+    images:
+      - { name: constantin-prezan, shows: "a portrait of General Constantin Prezan", "on": card arges-1916 }
+      - { name: ploiesti-oil-fires-1916, shows: "the oil fields of Ploiești burning, December 1916", "on": marker ploiesti }
+      - { name: bucharest-entry-1916, shows: "German troops entering Bucharest, December 1916", "on": marker bucharest-taken }
+  to-moldavia:
+    account: "The rest of the Romanian army goes back to Moldavia, where the court and the government go too. Romanians and Russians build a new line on the Siret; the Russians have to stretch their front south with some 40 divisions, and the Central Powers take divisions from the Riga front for Romania. In the retreat Măcin is given up on 4 January 1917 and Brăila on 5 January, and Mackensen takes Focșani on 8 January; an attempt to break the Siret line on 19 January fails. Romania's losses of 1916 are given as 250,000 to 350,000 dead, wounded and prisoners. At the end of 1916 the Russian front runs from Riga to the Black Sea, 1,720 versts by the Russian General Staff. Behind the front, by the Act of 5 November 1916, the emperors of Germany and Austria-Hungary had proclaimed a kingdom of Poland, made from Russian Poland, and the Polish army Ludendorff wanted from it did not come. The page closes the story. The map shows Wallachia and the Dobruja held by the Central Powers, and Moldavia free."
+    files:
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "chapter 21, The Victory over Romania" }
+      - { file: .references/web.archive.org-web-2024id-https-encyclopedia.1914-1918-online.net-article-romania.txt, read: "The Unoccupied Part of Romania" }
+      - { file: .references/archive.org-stream-withrussianarmy02alfr-withrussianarmy02alfr-djvu.txt.txt, read: "chapter XVIII, The Russian Army on the Eve of the Revolution" }
+      - { file: .references/archive.org-stream-mywarmemories19101lude-mywarmemories19101lude-djvu.txt.txt, read: "the Kingdom of Poland, 5 November 1916" }
+      - { file: .wikipedia/Romania_in_World_War_I.wiki, read: "the retreat to the Siret" }
+    passages: ["Knox, With the Russian Army, chapter XVIII: the length of the fronts",
+      "Ludendorff, My War Memories: the Proclamation of the Kingdom on 5 November"]
+    disputes:
+      - { claim: "090.32", how: "the text gives the losses as \"about 250,000 to 350,000\", and a note gives each source's figure" }
+    images:
+      - { name: siret-front-1917, shows: "Romanian or Russian troops on the Siret, winter 1916 to 1917", "on": marker siret }
+      - { name: act-of-5-november-1916, shows: "the proclamation of the Kingdom of Poland, November 1916" }

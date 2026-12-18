@@ -1,0 +1,35 @@
+# Written by content/ww1-east-1914-1916/.plans/gorlice-tarnow-1915.mjs. Change it there and run it again.
+title: "Gorlice–Tarnów: Przemyśl"
+date: "28 May – 3 June 1915"
+when: 1915-05-28
+zones: [germany-1914, austria-hungary-1914, russia-1914]
+routes: []
+sources:
+  - "Alfred Knox, With the Russian Army, 1914–1917, vol. 1 (1921), ch. VIII"
+  - "Wikipedia, 'Gorlice–Tarnów offensive'"
+  - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914–1918 (2014), ch. 8"
+  - "Erich von Falkenhayn, General Headquarters, 1914–1916, and its Critical Decisions (1919), ch. V"
+  - "Richard Lein, 'Offensive, Gorlice-Tarnow', 1914-1918-online"
+  - "Timothy C. Dowling, 'Eastern Front', 1914-1918-online"
+bbox: [22.35, 49.55, 23.85, 50.45]
+emblem:
+  kind: battle-plan
+  water:
+    - {path: [[22.45427, 49.40087], [22.44956, 49.41055], [22.43116, 49.42715], [22.40252, 49.43765], [22.35141, 49.4357], [22.34522, 49.44302], [22.3423, 49.45759], [22.32936, 49.47329], [22.31837, 49.4912], [22.32154, 49.52631], [22.3086, 49.53156], [22.2907, 49.53262], [22.2693, 49.54279], [22.25408, 49.54536], [22.23504, 49.55195], [22.21583, 49.56708], [22.20143, 49.58519], [22.19361, 49.59886], [22.19565, 49.60545], [22.22625, 49.60904], [22.25563, 49.6201], [22.28199, 49.63622], [22.29542, 49.65135], [22.29428, 49.66177], [22.27036, 49.67292], [22.23504, 49.69961], [22.21168, 49.71117], [22.20737, 49.72451], [22.21306, 49.74942], [22.22804, 49.78335], [22.24781, 49.81387], [22.26515, 49.83051], [22.28761, 49.83055], [22.35336, 49.81293], [22.40382, 49.81916], [22.46681, 49.79686], [22.51791, 49.80659], [22.54347, 49.80028], [22.563, 49.78779], [22.57252, 49.77855], [22.58644, 49.77652], [22.61598, 49.78124], [22.64454, 49.79108], [22.65577, 49.80142], [22.66065, 49.80874], [22.67384, 49.81143], [22.68816, 49.8076], [22.70476, 49.79072], [22.72315, 49.78653], [22.74733, 49.78929], [22.78826, 49.80488], [22.81349, 49.8037], [22.86158, 49.81118], [22.90089, 49.8124], [22.90968, 49.82046], [22.90846, 49.83714], [22.89186, 49.88207], [22.88884, 49.91161], [22.86891, 49.93643], [22.86671, 49.94766], [22.86036, 49.96027], [22.84083, 49.97574], [22.80421, 49.99311], [22.75709, 50.0102], [22.71795, 50.02949], [22.70086, 50.05207], [22.69459, 50.07185], [22.68181, 50.08438], [22.6714, 50.0915], [22.67115, 50.10545], [22.64845, 50.12376], [22.63364, 50.14321], [22.59946, 50.16128], [22.58188, 50.18618], [22.53053, 50.22061], [22.49098, 50.25292], [22.45777, 50.28799], [22.43133, 50.33373], [22.38201, 50.36701], [22.34213, 50.4]], width: 450, id: san, name: The San}
+  units:
+    - {side: germany, type: infantry, at: [22.745, 50.1], width: 19000, depth: 2500, facing: 57, id: eleventh-army, name: 'German Eleventh Army under August von Mackensen, on the San from Jaroslau to Radymno'}
+    - {side: germany, type: infantry, at: [23, 49.88], width: 5000, depth: 2500, facing: 200, id: xli-reserve-corps, name: 'German XLI Reserve Corps under Hermann von François, with its 81st Infantry Division north of Przemyśl'}
+    - {side: germany, type: infantry, at: [22.665, 49.745], width: 5000, depth: 2500, facing: 60, id: korps-kneussl, name: 'German Korps Kneussl, with the 11th Bavarian Infantry Division'}
+    - {side: russia, type: infantry, at: [22.99, 50.03], width: 5000, depth: 2500, facing: 190, id: iii-caucasian-corps, name: 'Russian III Caucasian Corps, down to 4,000 men'}
+    - {side: russia, type: infantry, at: [23.52, 49.81], width: 22000, depth: 2500, facing: 260, id: eighth-army, name: 'Russian Eighth Army under Aleksei Brusilov, falling back towards Lemberg'}
+    - {side: russia, type: infantry, at: [22.76, 50.33], width: 24000, depth: 2500, facing: 215, id: third-army, name: 'Russian Third Army, now under Leonid Lesh, falling back towards the Tanew'}
+  arrows:
+    - {side: germany, path: [[22.7, 49.94], [22.76, 49.87], [22.785, 49.82]], width: 700, id: eleventh-army-forts, name: The Eleventh Army takes the forts round Przemyśl from 31 May}
+    - {side: germany, path: [[22.86, 49.96], [22.92, 49.93], [22.965, 49.895]], width: 700, id: xli-reserve-corps-stubno, name: The 81st Infantry Division takes the villages north of Przemyśl on 28 May}
+    - {side: germany, path: [[22.68, 49.765], [22.725, 49.775], [22.76, 49.78]], width: 700, id: korps-kneussl-przemysl, name: The 11th Bavarian Infantry Division marches into Przemyśl on 3 June}
+    - {side: russia, path: [[22.96, 50.15], [22.98, 50.1], [22.99, 50.055]], width: 700, id: iii-caucasian-corps-south, name: The III Caucasian Corps presses south up the right bank of the San}
+    - {side: russia, path: [[22.84, 49.79], [23.1, 49.8], [23.39, 49.81]], width: 900, id: eighth-army-retreat, name: The Eighth Army gives up Przemyśl and falls back towards the Gródek lakes, style: dashed}
+    - {side: russia, path: [[22.64, 50.19], [22.7, 50.25], [22.74, 50.3]], width: 900, id: third-army-retreat, name: The Third Army falls back towards the Tanew, style: dashed}
+  clashes:
+    - {at: [22.79, 49.83], size: 2200}
+markers: [przemysl-1915, tanew-1915, gorlice-tarnow-przemysl-kneussl, gorlice-tarnow-przemysl-brusilov, gorlice-tarnow-przemysl-lesh, san-1915]

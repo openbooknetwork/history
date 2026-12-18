@@ -1,0 +1,20 @@
+lnglat: [23.2, 53.9]
+name: "Winter Battle in Masuria"
+date: "7 – 22 February 1915"
+result: "German victory, short of its aim: most of the Russian Tenth Army escaped"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Masurian_Lakes
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [masuria-winter-1915]
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Otto von Below", "Hermann von Eichhorn"]
+    casualties: "An estimated 20,000 to 31,000*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Thadeus von Sievers"]
+    casualties: "110,000 prisoners; or 133,000, 85,000 of them prisoners*"

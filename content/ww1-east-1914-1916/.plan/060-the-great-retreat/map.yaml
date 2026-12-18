@@ -1,0 +1,125 @@
+# map.yaml of section 060: the cartographer and the map auditor read it. The zones are those map-design.yaml gives
+# this section: three pages to 5 August show the Russian line of the winter (central-powers-occupied-dec-1914),
+# riga-schaulen too, and novogeorgievsk and kovno-and-brest the land taken by mid-August
+# (central-powers-occupied-aug-1915). The design has no zone of 060 for Courland and Lithuania or for the land
+# taken in late August: the routes and markers show the advance there. The battle cards show the moves between.
+# The states take the stage of shared/zones.yaml that fits each page's date (russia-dec-1914, russia-aug-1915,
+# austria-hungary-1915); germany-1914 and romania-1914 stay the base zones, since no page shows their land held.
+baranovichi-council:
+  bbox: [17.0, 49.5, 28.5, 55.5]
+  zones: [germany-1914, austria-hungary-1915, russia-dec-1914, romania-1914, central-powers-occupied-dec-1914, russia-occupied-1915]
+  markers:
+    warsaw-jul-1915: { name: "Warsaw", what: "the heart of the Polish salient the Russians plan to give up, July 1915", basis: sourced, rank: 2 }
+    baranovichi: { name: "Baranovichi", what: "no note: Stavka's seat, shown on two pages of other dates", basis: sourced, rank: 1 }
+  unmarked:
+    the Vistula: "the line Knox expects to be given up; a river the zone edge already shows"
+    Northwestern Front: "a group of armies, not a place"
+    the Bug: "the east edge of the Front's armies; marked on the page of the Narew"
+    Galicia: "the land lost in section 050; the zones show it"
+    Gorlice: "the breakthrough of section 050, named for why"
+
+bug-and-narew:
+  bbox: [19.5, 51.8, 23.5, 53.9]
+  zones: [germany-1914, austria-hungary-1915, russia-dec-1914, central-powers-occupied-dec-1914]
+  routes:
+    - id: gallwitz-1915-narew
+      family: germany
+      stations: [Przasnysz, Pułtusk]
+      passage: "Ludendorff, My War Memories, vol. 1, The Summer Campaign against Russia, 1915; Falkenhayn, General Headquarters, ch. VI; claims 060.4, 060.5, 060.6"
+      basis: reconstruction
+      why: "Ludendorff and Falkenhayn have the attack break through on both sides of Przasnysz on 13 July, reach the Narew by the 17th and cross it at Pułtusk and Różan. The line between the two places is inferred: no source gives the roads."
+  markers:
+    przasnysz-1915: { name: "Przasnysz", what: "the Russian line is broken on both sides of it, 13 July 1915", basis: sourced }
+    pultusk: { name: "Pułtusk", what: "German bridgehead over the Narew, 23 July 1915", basis: sourced, rank: 2 }
+    rozan: { name: "Różan", what: "stormed with Pułtusk, 23 July 1915", basis: sourced, rank: 1 }
+    narew-1915: { name: "the Narew", what: "the Russian First and Twelfth Armies fall back to it, 17 July 1915", basis: sourced }
+    bug-1915: { name: "the Bug", what: "the Russians draw back beyond it in August 1915", basis: sourced }
+  unmarked:
+    Novogeorgievsk: "a fortress that holds guns of the armies; marked on its own page"
+    Osowiec: "a fortress named only for its guns"
+    Białystok: "where the offensive ends on 27 August; named once"
+    Brest-Litovsk: "where the offensive ends on 27 August; marked on the page of its fall"
+
+riga-schaulen:
+  bbox: [20.5, 54.8, 26.5, 57.6]
+  zones: [germany-1914, russia-dec-1914, central-powers-occupied-dec-1914]
+  routes:
+    - id: niemen-army-1915
+      family: germany
+      stations: [the Windau, Shavli, Mitau]
+      passage: "Ludendorff, My War Memories, vol. 1, The Summer Campaign against Russia, 1915; claims 060.10, 060.11"
+      basis: reconstruction
+      why: "Ludendorff has Below cross the Windau to turn the Russians at Shavli, and the cavalry join the infantry advancing on Mitau, taken on 1 August. The line joins the three: no source gives the roads."
+  markers:
+    shavli: { name: "Shavli", what: "the Russian Fifth Army is beaten and falls back, 14 to 23 July 1915", basis: sourced }
+    mitau: { name: "Mitau", what: "given up by the Russians and taken, 1 August 1915", basis: sourced }
+    libau: { name: "Libau", what: "taken by German cavalry with hardly a fight, 7 May 1915", basis: sourced }
+    riga: { name: "Riga", what: "the Russians hold a bridgehead south of the city, September 1915", basis: sourced, rank: 2 }
+    uxkull: { name: "Uxküll", what: "the Germans reach the Dvina here, early September 1915", basis: sourced, rank: 1 }
+    friedrichstadt: { name: "Friedrichstadt", what: "the Germans reach the Dvina here, early September 1915", basis: sourced }
+  unmarked:
+    Ponieviesh: "where the Russian Fifth Army falls back to; named once"
+    the Windau: "the river Below crosses; the first station of the route"
+    the Dvina: "the river the Germans reach; Uxküll and Friedrichstadt mark it"
+    Kovno: "taken by the German Tenth Army in the same offensive; marked on the page of its fall"
+    Lithuania: "a land the Germans advance into, not a place; no zone of the section draws it"
+    Courland: "a land the Germans advance into, not a place; the route to Mitau shows the advance"
+    the Niemen: "the army's name, not a place on its route"
+
+fall-of-warsaw:
+  bbox: [20.0, 50.6, 24.2, 52.6]
+  zones: [germany-1914, austria-hungary-1915, russia-dec-1914, central-powers-occupied-dec-1914, russia-occupied-1915]
+  routes:
+    - id: mackensen-1915-lublin
+      family: germany
+      stations: [Krasnystaw, Lublin]
+      passage: "Wikipedia, Great Retreat (Russia); Knox, With the Russian Army, vol. 1, ch. VIII; claims 060.17, 060.19"
+      basis: reconstruction
+      why: "The article has Mackensen's Eleventh Army take Krasnystaw on 16 July and Lublin on 31 July, and Knox has Lublin given up on the night of 31 July. The line joins the two: no source gives the roads."
+  markers:
+    krasnystaw-1915: { name: "Krasnystaw", what: "Mackensen breaks the first Russian line, 16 July 1915", basis: sourced }
+    chelm: { name: "Chełm", what: "given up by the Russian Third Army, 1 August 1915", basis: sourced }
+    radom: { name: "Radom", what: "taken by Woyrsch's detachment, 17 or 19 July 1915", basis: sourced }
+    lublin-1915: { name: "Lublin", what: "given up by the Russian Fourth Army, night of 31 July 1915", basis: sourced }
+    ivangorod-1915: { name: "Ivangorod", what: "the fortress is given up, 4 or 5 August 1915", basis: sourced }
+    warsaw-1915: { name: "Warsaw", what: "the German Ninth Army marches in, 5 August 1915", basis: sourced }
+  unmarked:
+    the Vistula: "the river Woyrsch crosses north of Ivangorod; the bridges at Warsaw are blown"
+    the Bug: "the river the advance runs beside; marked on the page of the Narew"
+
+novogeorgievsk:
+  bbox: [20.2, 52.1, 21.3, 52.7]
+  zones: [russia-aug-1915, central-powers-occupied-aug-1915]
+  markers:
+    novogeorgievsk: { name: "Novogeorgievsk", what: "the fortress gives up with its garrison, 18 to 20 August 1915", basis: sourced }
+  unmarked:
+    Warsaw: "the city the fortress stands north of; marked on the page of its fall"
+    Antwerp: "where Beseler won his name in 1914, off the map"
+    the Vistula: "the river the fortress stands on, at the frame's edge"
+    the Narew: "the river the fortress stands on, at the frame's edge"
+    the Bug: "the river the field armies fall back beyond; marked on the page of the Narew"
+
+kovno-and-brest:
+  bbox: [22.0, 50.8, 31.0, 55.5]
+  zones: [germany-1914, russia-aug-1915, central-powers-occupied-aug-1915, austria-hungary-1915, romania-1914, russia-occupied-1915]
+  routes:
+    - id: stavka-1915-mogilev
+      family: russia
+      stations: [Baranovichi, Mogilev]
+      passage: "Wikipedia, Great Retreat (Russia); Knox, With the Russian Army, vol. 1, ch. VIII; claim 060.31"
+      basis: reconstruction
+      why: "The article has Stavka leave Baranovichi for Mogilev, and Knox has it at Mogilev by 7 September. The two ends are sourced; the line between them is inferred."
+  markers:
+    kovno: { name: "Kovno", what: "the fortress falls to the German Tenth Army, 17 or 18 August 1915", basis: sourced }
+    brest-litovsk: { name: "Brest-Litovsk", what: "the citadel is taken, 26 August 1915", basis: sourced }
+    kovel: { name: "Kovel", what: "given up by the Russians, 21 August 1915", basis: sourced }
+    baranovichi: { name: "Baranovichi", what: "no note: Stavka's seat, shown on two pages of other dates", basis: sourced }
+    mogilev: { name: "Mogilev", what: "Stavka's new seat, by 7 September 1915", basis: sourced }
+    byelsk: { name: "Byelsk", what: "twenty miles of refugees on the road, August 1915", basis: sourced }
+  unmarked:
+    Novogeorgievsk: "its fall is the page before; named once"
+    Grodno: "on the line the Russians fall back to; named once"
+    Warsaw: "given up on the page before; named once"
+    the Bug: "the river the advance runs along; marked on the page of the Narew"
+    Lithuania: "a land the Germans take, not a place; no zone of the section draws it"
+    the Niemen: "the river Litzmann crosses at Kovno, under its marker"

@@ -1,0 +1,63 @@
+# map.yaml of 010 the-first-battles: the cartographer and the map auditor read it. By page id.
+# No zone of the land held is drawn in this section: the map design leaves the Russian advance into East Prussia
+# to the battle cards, and Lemberg falls on 3 September, after the section's last battle. Each page shows the states
+# in their borders of 1914.
+stalluponen:
+  bbox: [19.8, 53.4, 23.4, 55.2]
+  zones: [germany-1914, russia-1914]
+  markers:
+    stalluponen: { name: "Stallupönen", basis: sourced, rank: 2 }
+    goldap: { name: "Goldap", what: "south end of François's line Goldap–Stallupönen, 13 August 1914", basis: sourced }
+    gumbinnen: { name: "Gumbinnen", basis: sourced }
+    insterburg: { name: "Insterburg", basis: sourced }
+    konigsberg: { name: "Königsberg", basis: sourced }
+    masurian-lakes: { name: "the Masurian Lakes", basis: sourced }
+  unmarked:
+    East Prussia: "a province, shown by the germany-1914 zone"
+    Allenstein: "named only as the place the Russian plan meant to trap the Eighth Army; its battle is section 020's"
+gumbinnen:
+  bbox: [18.3, 53.2, 23.4, 55.2]
+  zones: [germany-1914, russia-1914]
+  markers:
+    gumbinnen: { name: "Gumbinnen", basis: sourced, rank: 2 }
+    stalluponen: { name: "Stallupönen", basis: sourced }
+    insterburg: { name: "Insterburg", basis: sourced }
+    angerburg: { name: "Angerburg", what: "XVII Corps falls back to the Insterburg–Angerburg line, August 1914", basis: sourced }
+    konigsberg: { name: "Königsberg", basis: sourced }
+    vistula: { name: "the Vistula", basis: sourced }
+  unmarked:
+    East Prussia: "a province, shown by the germany-1914 zone"
+    Coblenz: "the German high command's seat, outside the box; named in the text only"
+krasnik:
+  bbox: [21.0, 50.1, 23.4, 51.6]
+  zones: [austria-hungary-1914, russia-1914]
+  markers:
+    krasnik: { name: "Kraśnik", basis: sourced, rank: 2 }
+    polichna: { name: "Polichna", what: "Dankl's V Corps takes the village, 23 August 1914", basis: sourced }
+    tanew: { name: "the Tanew", what: "Austro-Hungarian armies cross into Russian Poland, 22 – 23 August 1914", basis: sourced }
+    lublin: { name: "Lublin", basis: sourced }
+  unmarked:
+    Galicia: "a province, shown by the austria-hungary-1914 zone"
+    Russian Poland: "the land of the russia-1914 zone north of the frontier"
+    the San: "the text names the forest zone north of the San that Dankl's army crossed; the Tanew is marked for the crossing"
+komarow:
+  bbox: [22.2, 50.2, 24.5, 51.5]
+  zones: [austria-hungary-1914, russia-1914]
+  markers:
+    komarow: { name: "Komarów", basis: sourced, rank: 2 }
+    zamosc: { name: "Zamość", what: "Auffenberg takes the town, 27 August 1914", basis: sourced }
+    tomaszow: { name: "Tomaszów", what: "Boroević's VI Corps sends its orders from here, August 1914", basis: sourced }
+    krasnystaw: { name: "Krasnystaw", what: "Russian XXV Corps driven back here, late August 1914", basis: sourced }
+    lublin: { name: "Lublin", basis: sourced }
+gnila-lipa:
+  bbox: [23.5, 49.0, 26.0, 50.3]
+  zones: [austria-hungary-1914, russia-1914]
+  markers:
+    gnila-lipa: { name: "the Gnila Lipa", basis: sourced, rank: 2 }
+    zlota-lipa: { name: "the Zlota Lipa", what: "the first river line; Brudermann beaten, 26 – 27 August 1914", basis: sourced }
+    lemberg-falls-1914: { name: "Lemberg", what: "Given up 2 September; Russians enter 3 September 1914", basis: sourced }
+    tarnopol: { name: "Tarnopol", what: "Russians cross the frontier near here, 21 August 1914", basis: sourced }
+  unmarked:
+    Galicia: "a province, shown by the austria-hungary-1914 zone"
+    Halicz: "taken by the Russian Eighth Army as Lemberg fell; the text names it at most in passing"
+    Brody: "the north end of the frontier the Russians crossed; Tarnopol is marked for it"

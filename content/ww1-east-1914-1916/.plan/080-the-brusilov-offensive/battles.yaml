@@ -1,0 +1,75 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: lake-naroch-1916
+  page: lake-naroch
+  phases: false
+  name: "Lake Naroch offensive"
+  date: "18 – 30 March 1916"
+  site: "Lake Naroch"
+  sides:
+    - name: "Russia"
+      family: russia
+      commanders: ["Aleksei Evert", "Alexander Ragoza"]
+      strength: "Dowling: about 350,000; Hindenburg: about 370 battalions"
+      casualties: "Knox: about 70,000 in the Second Army by 27 March; Dowling: some 70,000; Hindenburg: at least 140,000"
+    - name: "Germany"
+      family: germany
+      commanders: ["Hermann von Eichhorn"]
+      strength: "Dowling: 75,000; Hindenburg: some 70 battalions"
+      casualties: "Dowling: 30,000"
+  outcome: "German victory"
+- id: lutsk-1916
+  page: lutsk
+  phases: true
+- id: czernowitz-1916
+  page: czernowitz
+  phases: false
+  name: "Battle of Czernowitz"
+  date: "4 – 17 June 1916"
+  site: "Okna, north of Czernowitz"
+  sides:
+    - name: "Russian Ninth Army"
+      family: russia
+      commanders: ["Platon Lechitsky"]
+      strength: "Knox: 160 battalions and 108 squadrons"
+    - name: "Austro-Hungarian Seventh Army"
+      family: austria-hungary
+      commanders: ["Karl von Pflanzer-Baltin"]
+      strength: "Knox: 131 battalions and 92 squadrons; Watson: 194,200"
+      casualties: "Watson: 76,200 by 8 June"
+  outcome: "Russian victory"
+- id: baranovichi-1916
+  page: baranovichi
+  phases: false
+  name: "Baranovichi offensive"
+  date: "2 – 9 July 1916"
+  site: "North of Baranovichi"
+  sides:
+    - name: "Russian Fourth Army"
+      family: russia
+      commanders: ["Alexander Ragoza"]
+      casualties: "Knox and Buttar: about 80,000"
+    - name: "Central Powers"
+      family: germany
+      commanders: []
+      forces:
+        - { name: "Germany", family: germany, commanders: ["Remus von Woyrsch"] }
+        - { name: "Austro-Hungarian XII Corps", family: austria-hungary, commanders: [] }
+  outcome: "German victory"
+- id: kovel-1916
+  page: kovel
+  phases: false
+  name: "Battle of Kovel"
+  date: "28 July – 9 August 1916"
+  site: "The Stokhid before Kovel"
+  sides:
+    - name: "Russia"
+      family: russia
+      commanders: ["Aleksei Brusilov", "Vladimir Bezobrazov"]
+      casualties: "Knox: 532 officers and 54,770 men of the Guard Army by 9 August"
+    - name: "Central Powers"
+      family: germany
+      commanders: []
+      forces:
+        - { name: "Germany", family: germany, commanders: ["Alexander von Linsingen"] }
+        - { name: "Austria-Hungary", family: austria-hungary, commanders: [] }
+  outcome: "Central Powers victory"

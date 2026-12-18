@@ -1,0 +1,36 @@
+- id: carpathian-winter
+  title: "Death in the Carpathians"
+  date: "23 January – April 1915"
+  when: 1915-01-23
+  tells: "Conrad attacks north from the Carpathian passes to free Przemyśl, with Linsingen's German South Army beside his own armies; Pflanzer-Baltin drives the Russians from Kolomea and Czernowitz in mid-February and is sent on towards Stanislau, but three offensives fail in the snow with very heavy loss, and the Russian drive into Hungary that follows halts in April."
+  markers: [lupkow-pass, uzsok-pass, przemysl-relief, kolomea-1915, czernowitz-1915, stanislau-1915]
+  battles:
+    - { id: carpathians-1915, phases: false }
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13"]
+- id: winter-battle-masuria
+  title: "The Winter Battle in Masuria"
+  date: "7 – 22 February 1915"
+  when: 1915-02-07
+  tells: "The German Eighth and Tenth Armies attack the Russian Tenth Army in deep snow; part of the Russian 20th Corps is surrounded in the Augustów forest and surrenders on 22 February, and the Russians leave East Prussia for the last time."
+  markers: [johannisburg-1915, lyck-1915, suwalki-1915, augustow-1915, augustow-forest]
+  battles:
+    - { id: masurian-lakes-1915, phases: false }
+  rests_on: ["040.14", "040.15", "040.16", "040.17", "040.18", "040.19", "040.20", "040.21", "040.22"]
+- id: przasnysz
+  title: "Przasnysz"
+  date: "February 1915"
+  when: 1915-02-07
+  tells: "North of Warsaw, Gallwitz's German troops drive on the Narew; Przasnysz falls to them on 24 February and is retaken by the Russian First and Twelfth Armies on 27 February, and the town stays Russian."
+  markers: [przasnysz-feb-1915]
+  battles:
+    - { id: przasnysz-1915, phases: false }
+  rests_on: ["040.23", "040.24", "040.25", "040.26", "040.27", "040.28", "040.29", "040.30"]
+- id: fall-of-przemysl
+  title: "The Fall of Przemyśl"
+  date: "22 March 1915"
+  when: 1915-03-22
+  tells: "With the relief from the Carpathians failed and its food gone, Kusmanek's garrison breaks out in vain on 19 March and gives up Przemyśl on 22 March, after a siege of more than four months."
+  markers: [przemysl-forts, przemysl-breakout]
+  battles:
+    - { id: przemysl-1915, phases: false }
+  rests_on: ["040.31", "040.32", "040.33", "040.34", "040.35", "040.36", "040.37", "040.38"]

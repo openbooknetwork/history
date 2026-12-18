@@ -1,0 +1,102 @@
+id: lutsk-1916
+name: "Battle of Lutsk"
+date: "4 – 8 June 1916"
+sources:
+  - file: .references/archive.org-stream-withrussianarmy02alfr-withrussianarmy02alfr-djvu.txt.txt
+    gives: "the Fourth Army's front, the Eighth Army's front of attack by Olyka, the bombardment and assault, the
+      widening of the breach and the occupation of Lutsk"
+    claims: ["080.13", "080.16", "080.17", "080.19", "080.21", "080.22"]
+  - file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt
+    gives: "the thrust from Olyka to Lutsk, the fall back through the three lines, the collapse of 6 June and the
+      relief of Joseph Ferdinand"
+    claims: ["080.12", "080.19", "080.21"]
+  - file: .references/archive.org-stream-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt
+    gives: "the short bombardment, the call for help of 5 June and the German divisions sent towards Kovel"
+    claims: ["080.20", "080.21", "080.24"]
+  - file: .wikipedia/Brusilov_offensive.wiki
+    gives: "the Fourth Army's strength and losses, its reserves spent, the fall back to the Styr and Lutsk taken"
+    claims: ["080.18", "080.19", "080.20", "080.21", "080.22", "080.23", "080.24"]
+  - file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-eastern-front.txt
+    gives: "the trenches sapped close, and Lutsk taken beyond the Styr"
+    claims: ["080.13", "080.22", "080.24"]
+ground:
+  field: "The Russian Eighth Army's trenches north and south of the village of Olyka, east of Lutsk, sapped forward
+    close to the Austro-Hungarian front line (080.13, 080.19); the Austro-Hungarian Fourth Army in three fortified
+    lines between Olyka and Lutsk, its headquarters at Lutsk, with the Styr behind it at Lutsk (080.16, 080.19,
+    080.21, 080.22). The Styr is drawn from the ground file lutsk-1916-ground.geojson."
+  facing: "The Russian Eighth Army faces west, towards Lutsk; the Austro-Hungarian Fourth Army faces east, towards
+    Olyka (080.12, 080.19, 080.21)."
+  front: "Knox: the Eighth Army's main attack on 25 versts, the hard fighting on the centre 15 versts north and south
+    of Olyka (080.19); the breach 40 versts wide on 6 June and 80 by 7 June, Rauchensteiner: 20 km wide and 75 km
+    deep on 6 June (080.21)."
+  basis: sourced
+sides:
+  - name: "Russian Eighth Army"
+    family: russia
+    units:
+      - { id: xl-corps, type: infantry, strength: "unknown", claim: "080.19" }
+      - { id: viii-corps, type: infantry, strength: "unknown", claim: "080.19" }
+      - { id: eighth-army-artillery, type: artillery, strength: "unknown", claim: "080.20" }
+  - name: "Austro-Hungarian Fourth Army"
+    family: austria-hungary
+    units:
+      - id: fourth-army
+        type: infantry
+        commander: "Archduke Joseph Ferdinand"
+        strength: "Knox: ten and a half infantry divisions and one cavalry division; Watson: 117,800"
+        claim: "080.16"
+      - { id: fourth-army-reserves, type: infantry, commander: "Archduke Joseph Ferdinand", strength: "unknown",
+          claim: "080.23" }
+  - name: "Germany"
+    family: germany
+    units:
+      - { id: german-divisions-kovel, type: infantry, commander: "Alexander von Linsingen",
+          strength: "Falkenhayn: four or five divisions", claim: "080.24" }
+phases:
+  - page: lutsk-the-breakthrough
+    title: "Lutsk: the breakthrough"
+    opens: "The XL and VIII Corps of the Russian Eighth Army stand in their trenches north and south of Olyka, on
+      the centre 15 versts of a 25-verst front of attack, sapped forward to within 60 to 100 metres of the
+      Austro-Hungarian front line, with the army's guns behind them (080.13, 080.19, 080.20). The Austro-Hungarian
+      Fourth Army holds its first line opposite, with a second and a third line behind it towards Lutsk and its
+      reserves behind those (080.19, 080.23)."
+    moves:
+      - { unit: eighth-army-artillery, does: "bombards chosen points of the Austro-Hungarian lines for some hours on
+          4 June", basis: sourced, claim: "080.20" }
+      - { unit: xl-corps, does: "storms out of its trenches early on 5 June and carries three lines, three versts
+          deep", basis: sourced, claim: "080.19" }
+      - { unit: viii-corps, does: "attacks beside the XL Corps, gains less ground and holds it against
+          counter-attacks", basis: sourced, claim: "080.19" }
+      - { unit: fourth-army-reserves, does: "are thrown in against the break and spent", basis: sourced,
+          claim: "080.23" }
+      - { unit: fourth-army, does: "falls back from its first line to its second, then towards its third",
+          basis: sourced, claim: "080.19" }
+    decides: "The Fourth Army's first lines are broken by Olyka and its reserves are spent; its commander asks
+      Linsingen for help (080.19, 080.23)."
+  - page: lutsk-the-fall-of-lutsk
+    title: "Lutsk: the town falls"
+    opens: "The XL and VIII Corps hold the ground won west of Olyka; the Austro-Hungarian Fourth Army stands in its
+      rear lines before Lutsk, its reserves spent (080.19, 080.23)."
+    moves:
+      - { unit: fourth-army, does: "its front collapses on 6 June and it falls back over the Styr", basis: sourced, claim: "080.21" }
+      - { unit: xl-corps, does: "advances with the Eighth Army as the breach widens to 40 versts on 6 June, and gets to
+          Lutsk as the last line before it is carried by frontal attack and the town occupied on 7 June",
+          basis: sourced, claim: "080.22" }
+      - { unit: viii-corps, does: "advances on Lutsk beside the XL Corps", basis: reconstruction,
+          why: "Knox gives the Eighth Army's advance of 6 and 7 June as a whole and the breach widened to 80
+          versts (080.21), not each corps' share" }
+      - { unit: german-divisions-kovel, does: "are ordered on 8 June to gather near Kovel under Linsingen for a
+          counter-attack; none reaches the field in this phase", basis: sourced, claim: "080.24" }
+    decides: "Lutsk falls on 7 June and the Fourth Army, down from 117,800 to 35,000 men within four days, is broken;
+      Joseph Ferdinand is relieved on 7 June, and Germany sends divisions to Kovel (080.18, 080.21, 080.22,
+      080.24)."
+card:
+  site: "Between Olyka and Lutsk"
+  sides:
+    - { name: "Russian Eighth Army", family: russia, commanders: ["Aleksei Kaledin"] }
+    - name: "Austro-Hungarian Fourth Army"
+      family: austria-hungary
+      commanders: ["Archduke Joseph Ferdinand"]
+      strength: "Knox: ten and a half infantry divisions and one cavalry division; Watson: 117,800"
+      casualties: "Watson: its strength fell to 35,000 within four days"
+  outcome: "Russian victory"

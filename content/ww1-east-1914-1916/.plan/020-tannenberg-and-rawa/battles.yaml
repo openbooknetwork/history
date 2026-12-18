@@ -1,0 +1,35 @@
+- id: tannenberg-1914
+  page: tannenberg
+  phases: true
+- id: first-masurian-lakes-1914
+  page: first-masurian-lakes
+  phases: false
+  name: "First Battle of the Masurian Lakes"
+  date: "2–16 September 1914"
+  site: "the Masurian Lakes, between Lötzen and Widminnen"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Paul von Hindenburg"]
+      strength: "Ludendorff: fifteen to sixteen divisions; Knox: about 175,000"
+      casualties: "Dowling: nearly 70,000; the German medical report (Wikipedia): 13,519 in September"
+    - name: "Russia"
+      family: russia
+      commanders: ["Paul von Rennenkampf"]
+      strength: "Ludendorff: twenty-four infantry divisions"
+      casualties: "Dowling: some 100,000; Ludendorff and the German museum: 45,000 prisoners"
+  outcome: "German victory; the Russian First Army leaves East Prussia, but is not destroyed"
+- id: rawa-1914
+  page: rawa
+  phases: false
+  name: "Battle of Rawa"
+  date: "3–11 September 1914"
+  site: "Rawa Ruska"
+  sides:
+    - name: "Russia"
+      family: russia
+      commanders: ["Nikolai Ruzsky", "Pavel Plehve"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: ["Franz Conrad von Hötzendorf", "Moritz von Auffenberg"]
+  outcome: "Russian victory; the Austro-Hungarian armies go back behind the San"

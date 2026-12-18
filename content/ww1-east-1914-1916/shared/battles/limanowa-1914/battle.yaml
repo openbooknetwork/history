@@ -1,0 +1,25 @@
+lnglat: [20.42, 49.71]
+name: "Battle of Limanowa–Łapanów"
+date: "1 – 13 December 1914"
+result: "Austro-Hungarian victory: Cracow safe, Przemyśl not relieved"
+source: https://en.wikipedia.org/wiki/Battle_of_Limanowa
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [limanowa-1914-austro-hungarian-infantry]
+sides:
+  - name: "Central Powers"
+    color: austria-hungary
+    commanders: ["Franz Conrad von Hötzendorf"]
+    forces:
+      - name: "Austro-Hungarian Fourth and Third Armies"
+        color: austria-hungary
+        commanders: ["Josef Roth", "Sándor Szurmay"]
+      - name: "German 47th Reserve Division"
+        color: germany
+        commanders: ["General von Besser"]
+  - name: "Russia"
+    color: russia
+    commanders: ["Radko Dimitriev"]

@@ -1,0 +1,28 @@
+lnglat: [22.5, 49.1]
+name: "Winter Battle in the Carpathians"
+date: "23 January – April 1915"
+result: "No decision: the relief of Przemyśl failed, and the Russian drive into Hungary halted in April"
+source: https://en.wikipedia.org/wiki/Carpathian_Front
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [carpathians-winter-1915]
+sides:
+  - name: "Austria-Hungary and Germany"
+    color: austria-hungary
+    commanders: ["Franz Conrad von Hötzendorf"]
+    forces:
+      - name: "Austria-Hungary"
+        color: austria-hungary
+        commanders: ["Svetozar Boroević", "Eduard von Böhm-Ermolli", "Karl von Pflanzer-Baltin"]
+        strength: "No more than about 175,000 infantry and about 1,000 guns at the start*"
+        casualties: "Over 100,000 by 8 February, and 45,000 more in ten days at the end of the month; about 800,000 officially reported for January to April, mostly to cold and sickness*"
+      - name: "German South Army"
+        color: germany
+        commanders: ["Alexander von Linsingen"]
+  - name: "Russia"
+    color: russia
+    commanders: []
+    strength: "45 divisions on the whole front from the Pilica to the Romanian frontier, the Przemyśl siege army not counted*"

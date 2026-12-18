@@ -1,0 +1,21 @@
+lnglat: [25.95, 48.55]
+name: "Battle of Czernowitz"
+date: "4 – 17 June 1916"
+result: "Russian victory"
+source: https://en.wikipedia.org/wiki/Brusilov_offensive
+images: [platon-lechitsky]
+default_language: en
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Russian Ninth Army"
+    color: russia
+    commanders: ["Platon Lechitsky"]
+    strength: "160 battalions and 108 squadrons*"
+  - name: "Austro-Hungarian Seventh Army"
+    color: austria-hungary
+    commanders: ["Karl von Pflanzer-Baltin"]
+    strength: "131 battalions and 92 squadrons; 194,200 men*"
+    casualties: "76,200 by 8 June*"

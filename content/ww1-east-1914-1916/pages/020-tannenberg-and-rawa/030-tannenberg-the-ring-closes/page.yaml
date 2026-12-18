@@ -1,0 +1,36 @@
+# Written by content/ww1-east-1914-1916/.plans/tannenberg-1914.mjs. Change it there and run it again.
+title: "Tannenberg: the ring closes"
+date: "27 – 28 August 1914"
+when: 1914-08-27
+zones: []
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Tannenberg\"."
+  - "Erich Ludendorff, My War Memories, 1914–1918, vol. 1 (1919)."
+  - "Alfred Knox, With the Russian Army 1914–1917, vol. 1 (1921), ch. II."
+  - "Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)."
+bbox: [19.8, 53.12, 21.05, 53.92]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: germany, type: infantry, at: [20.3192, 53.2785], width: 6000, depth: 2600, facing: 60, id: de-i-corps, name: 'German I Corps under Hermann von François, marching on Neidenburg'}
+    - {side: germany, type: infantry, at: [20.1239, 53.4243], width: 5000, depth: 2400, facing: 120, id: de-41st-division, name: 'German 41st Infantry Division, of Scholtz''s XX Corps, mauled by the XV Corps but holding'}
+    - {side: germany, type: infantry, at: [20.2531, 53.6149], width: 5000, depth: 2400, facing: 135, id: de-37th-division, name: 'German 37th Infantry Division, of Scholtz''s XX Corps, at Hohenstein'}
+    - {side: germany, type: infantry, at: [20.1788, 53.539], width: 5000, depth: 2400, facing: 120, id: de-3rd-reserve-division, name: 'German 3rd Reserve Division, advancing on the XV Corps'}
+    - {side: germany, type: infantry, at: [20.1323, 53.6556], width: 5000, depth: 2400, facing: 135, id: de-landwehr, name: 'German Landwehr division under von der Goltz, closing in on Hohenstein'}
+    - {side: germany, type: infantry, at: [20.3583, 53.7619], width: 7000, depth: 2500, facing: 120, id: de-i-reserve-corps, name: 'German I Reserve Corps under Otto von Below, south-west of Allenstein'}
+    - {side: germany, type: infantry, at: [20.8059, 53.684], width: 8000, depth: 2500, facing: 210, id: de-xvii-corps, name: 'German XVII Corps under August von Mackensen, at Passenheim'}
+    - {side: russia, type: infantry, at: [20.2135, 53.1519], width: 6000, depth: 2600, facing: 0, id: ru-i-corps, name: 'Russian I Corps, thrown back beyond Soldau'}
+    - {side: russia, type: infantry, at: [20.2415, 53.4599], width: 8000, depth: 2500, facing: 300, id: ru-xv-corps, name: 'Russian XV Corps under Martos, attacking the XX Corps'}
+    - {side: russia, type: infantry, at: [20.4187, 53.6805], width: 8000, depth: 2500, facing: 260, id: ru-xiii-corps, name: 'Russian XIII Corps under Klyuev, turning back on Hohenstein'}
+  arrows:
+    - {side: germany, path: [[20.0698, 53.3423], [20.1682, 53.2469], [20.2739, 53.2649]], width: 900, id: de-i-corps-advance, name: The German I Corps takes Usdau and Soldau and marches on Neidenburg}
+    - {side: russia, path: [[20.1453, 53.3152], [20.206, 53.2062], [20.2135, 53.17]], width: 900, id: ru-i-corps-retreat, name: The Russian I Corps falls back through Soldau, style: dashed}
+    - {side: russia, path: [[20.5093, 53.7438], [20.4791, 53.6986], [20.4489, 53.6805]], width: 1000, id: ru-xiii-corps-turn, name: The Russian XIII Corps reaches Allenstein and turns back on Hohenstein}
+    - {side: germany, path: [[20.972, 53.8105], [20.8814, 53.7292], [20.821, 53.702]], width: 1000, id: de-xvii-corps-pursuit, name: The German XVII Corps pursues the VI Corps to Passenheim}
+    - {side: germany, path: [[20.1927, 53.7099], [20.2455, 53.6466]], width: 900, id: de-37th-division-advance, name: The German 37th Infantry Division reaches Hohenstein}
+  clashes:
+    - {at: [20.1736, 53.4735], size: 1500}
+    - {at: [20.2166, 53.5074], size: 1500}
+    - {at: [20.3734, 53.7212], size: 1500}
+markers: [tannenberg-the-ring-closes-usdau, tannenberg-the-ring-closes-hohenstein, tannenberg-the-ring-closes-francois, tannenberg-the-ring-closes-martos, soldau, neidenburg, allenstein]

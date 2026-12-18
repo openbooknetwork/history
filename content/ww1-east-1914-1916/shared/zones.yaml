@@ -1,0 +1,28 @@
+# The stages of the four states. A zone is cut once for the whole story, by every zone of a lower priority number
+# that shares any page with it (harita docs/zones.md), so a state shown with the land held at several dates loses
+# all of it at once. Each state therefore takes one entry for each occupation zone that covers its land: each entry
+# shares its pages with that zone alone, and the base zone (austria-hungary-1914, germany-1914, russia-1914,
+# romania-1914) is kept for the pages that show none. The outlines are drawn by content/ww1-east-1914-1916/.plans/zones.mjs.
+#
+# Austria-Hungary, with the land the Russians held in Galicia and the Bukovina
+austria-hungary-sep-1914: {zone: austria-hungary-1914, name: "Austria-Hungary"}       # with russia-occupied-sep-1914: rawa, the-vistula
+austria-hungary-late-sep-1914: {zone: austria-hungary-1914, name: "Austria-Hungary"}  # with russia-occupied-late-sep-1914: przemysl-besieged
+austria-hungary-dec-1914: {zone: austria-hungary-1914, name: "Austria-Hungary"}       # with russia-occupied-dec-1914: lodz, limanowa, front-end-1914, carpathian-winter
+austria-hungary-mar-1915: {zone: austria-hungary-1914, name: "Austria-Hungary"}       # with russia-occupied-mar-1915: fall-of-przemysl, gorlice-tarnow
+austria-hungary-jun-1915: {zone: austria-hungary-1914, name: "Austria-Hungary"}       # with russia-occupied-jun-1915: lemberg-retaken
+austria-hungary-1915: {zone: austria-hungary-1914, name: "Austria-Hungary"}           # with russia-occupied-1915: baranovichi-council, fall-of-warsaw, kovno-and-brest, rovno, the-front-at-the-end-of-1915, lutsk
+austria-hungary-jun-1916: {zone: austria-hungary-1914, name: "Austria-Hungary"}       # with russia-occupied-jun-1916: czernowitz
+austria-hungary-aug-1916: {zone: austria-hungary-1914, name: "Austria-Hungary"}       # with russia-occupied-aug-1916: kovel, to-moldavia
+# Germany, with eastern East Prussia held by the Russians in the winter of 1914
+germany-dec-1914: {zone: germany-1914, name: "German Empire"}                        # with russia-occupied-dec-1914: lodz, limanowa, front-end-1914, carpathian-winter, winter-battle-masuria, przasnysz
+# Russia, with the Russian land the Central Powers held; the zones of 1916 hold the same Russian land
+russia-dec-1914: {zone: russia-1914, name: "Russian Empire"}                         # with central-powers-occupied-dec-1914: limanowa, front-end-1914, carpathian-winter, winter-battle-masuria, przasnysz, gorlice-tarnow, baranovichi-council, bug-and-narew, riga-schaulen, fall-of-warsaw
+russia-aug-1915: {zone: russia-1914, name: "Russian Empire"}                         # with central-powers-occupied-aug-1915: novogeorgievsk, kovno-and-brest
+russia-sep-1915: {zone: russia-1914, name: "Russian Empire"}                         # with central-powers-occupied-sep-1915: rovno, vilna-and-dvinsk, the-tsar-takes-command
+russia-1915: {zone: russia-1914, name: "Russian Empire"}                             # with central-powers-occupied-1915: the-front-at-the-end-of-1915, lake-naroch, lutsk
+russia-1916: {zone: russia-1914, name: "Russian Empire"}                             # with central-powers-occupied-1916 to -dec-1916: baranovichi, kovel, romania-enters-the-war, turtucaia, cobadin, constanta-falls, to-moldavia
+# Romania, with the Romanian land the Central Powers held from September 1916
+romania-sep-1916: {zone: romania-1914, name: "Romania"}                              # with central-powers-occupied-sep-1916: cobadin
+romania-oct-1916: {zone: romania-1914, name: "Romania"}                              # with central-powers-occupied-oct-1916: constanta-falls, the-jiu
+romania-nov-1916: {zone: romania-1914, name: "Romania"}                              # with central-powers-occupied-nov-1916: the-arges
+romania-dec-1916: {zone: romania-1914, name: "Romania"}                              # with central-powers-occupied-dec-1916: to-moldavia

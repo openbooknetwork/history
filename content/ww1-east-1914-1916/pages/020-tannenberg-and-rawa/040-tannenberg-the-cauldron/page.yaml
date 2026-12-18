@@ -1,0 +1,39 @@
+# Written by content/ww1-east-1914-1916/.plans/tannenberg-1914.mjs. Change it there and run it again.
+title: "Tannenberg: the cauldron"
+date: "29 – 30 August 1914"
+when: 1914-08-29
+zones: []
+routes: []
+sources:
+  - "Wikipedia, \"Battle of Tannenberg\"."
+  - "Erich Ludendorff, My War Memories, 1914–1918, vol. 1 (1919)."
+  - "Paul von Hindenburg, Out of My Life, tr. F. A. Holt (1920), ch. V."
+  - "Alfred Knox, With the Russian Army 1914–1917, vol. 1 (1921), ch. II."
+  - "Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)."
+  - "Oxana Nagornaja, \"Tannenberg, Battle of\", in 1914-1918-online. International Encyclopedia of the First World War."
+  - "Timothy C. Dowling, \"Eastern Front\", in 1914-1918-online. International Encyclopedia of the First World War."
+  - "Deutsches Historisches Museum, LeMO, \"Tannenberg 1914\"."
+bbox: [19.85, 53.05, 21.1, 53.75]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: germany, type: infantry, at: [20.7951, 53.3933], width: 12000, depth: 2600, facing: 0, id: de-i-corps, name: 'German I Corps under Hermann von François, holding the road from Neidenburg to Willenberg'}
+    - {side: germany, type: infantry, at: [20.8052, 53.5207], width: 7000, depth: 2500, facing: 240, id: de-xvii-corps, name: 'German XVII Corps under August von Mackensen, at Jedwabno'}
+    - {side: germany, type: infantry, at: [20.4041, 53.6195], width: 7000, depth: 2500, facing: 190, id: de-i-reserve-corps, name: 'German I Reserve Corps under Otto von Below, closing the ring from the north'}
+    - {side: germany, type: infantry, at: [20.238, 53.6195], width: 5000, depth: 2400, facing: 180, id: de-37th-division, name: 'German 37th Infantry Division, of Scholtz''s XX Corps, at Hohenstein'}
+    - {side: germany, type: infantry, at: [20.1172, 53.6014], width: 5000, depth: 2400, facing: 150, id: de-landwehr, name: 'German Landwehr division, at Hohenstein'}
+    - {side: germany, type: infantry, at: [20.5698, 53.3938], width: 5000, depth: 2400, facing: 300, id: de-3rd-reserve-division, name: 'German 3rd Reserve Division, through the Russian lines to Muschaken'}
+    - {side: russia, type: infantry, at: [20.1962, 53.4599], width: 7000, depth: 3000, facing: 180, id: ru-xv-corps, name: 'Russian XV Corps under Martos, caught in the cauldron; it surrenders'}
+    - {side: russia, type: infantry, at: [20.2984, 53.5019], width: 7000, depth: 3000, facing: 180, id: ru-xiii-corps, name: 'Russian XIII Corps under Klyuev, caught in the cauldron; it surrenders'}
+    - {side: russia, type: infantry, at: [20.4099, 53.2317], width: 6000, depth: 2600, facing: 0, id: ru-relief-columns, name: 'Russian columns from the south, from Mlawa and Myszaniec, striking at Neidenburg and Ortelsburg'}
+  arrows:
+    - {side: germany, path: [[20.4703, 53.3402], [20.6441, 53.3707], [20.9159, 53.3797]], width: 900, id: de-i-corps-willenberg, name: German I Corps troops go on through Neidenburg to Willenberg}
+    - {side: germany, path: [[20.8361, 53.6207], [20.8203, 53.5568]], width: 1000, id: de-xvii-corps-jedwabno, name: The German XVII Corps advances to Jedwabno}
+    - {side: germany, path: [[20.3739, 53.52], [20.4854, 53.4216], [20.5547, 53.4119]], width: 900, id: de-3rd-reserve-breakthrough, name: The German 3rd Reserve Division breaks through to Muschaken}
+    - {side: russia, path: [[20.3667, 53.1257], [20.4099, 53.2046]], width: 1000, id: ru-relief-columns-strike, name: Russian columns come up from the south and strike at Neidenburg on the 30th}
+  clashes:
+    - {at: [20.1286, 53.5077], size: 1800}
+    - {at: [20.2984, 53.5471], size: 1500}
+    - {at: [20.4099, 53.2724], size: 1500}
+    - {at: [20.6151, 53.4255], size: 1500}
+markers: [willenberg, jedwabno, frogenau, muschaken, tannenberg-the-cauldron-francois, tannenberg-the-cauldron-mackensen, neidenburg]

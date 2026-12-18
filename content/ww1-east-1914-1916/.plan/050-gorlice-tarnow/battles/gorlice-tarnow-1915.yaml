@@ -1,0 +1,177 @@
+id: gorlice-tarnow-1915
+name: "Gorlice–Tarnów offensive"
+date: "2 May – 3 June 1915"
+sources:
+  - file: .wikipedia/Gorlice–Tarnów_offensive.wiki
+    gives: >-
+      The German corps south to north on 1 May, the Fourth Army at Gromnik, the Russian corps south to north, the
+      harassing fire of 1 May and the bombardment of 2 May, the heavy train under Ziethen, the III Caucasian Corps
+      thrown in piecemeal, Emmich at Sanok and François on the San by 11 May, the bridgeheads ordered at Jaroslau
+      and Radymno on 12 May, Jaroslau by 15 May, the crossing on 17 May, Radymno on 24 May, the XXI and XII Corps
+      given to the Eighth Army, Stubno and Nakło on 28 May, the forts from 31 May, the 11th Bavarian Infantry
+      Division in Przemyśl on 3 June, and the Third Army to the Tanew and the Eighth to Gródek
+    claims: ["050.8", "050.9", "050.12", "050.14", "050.16", "050.17", "050.18", "050.19", "050.20", "050.21",
+      "050.22", "050.23", "050.24", "050.25"]
+  - file: .references/archive.org-stream-withrussianarmy01alfr-withrussianarmy01alfr-djvu.txt.txt
+    gives: >-
+      The Third Army's corps from right to left on 2 May, the IX and X Corps on the Dunajec, the XXI Corps moved
+      away in late April, the break over the X Corps between Gorlice and Tuchów, the IX Corps off the lower
+      Dunajec, the III Caucasian Corps through Jasło and the XXI Corps through Krosno, the XXIV Corps at the
+      crossings of the San, Jaroslau on the fourteenth day and the crossing the day after, Sieniawa on the 17th,
+      the III Caucasian Corps up the right bank of the San, Przemyśl given up on the night of 2 June, Lesh for
+      Dimitriev, and the lines of the Third and Eighth Armies about 10 June
+    claims: ["050.10", "050.11", "050.12", "050.14", "050.15", "050.16", "050.17", "050.18", "050.19", "050.21",
+      "050.22", "050.23", "050.24"]
+  - file: .references/archive.org-stream-generalheadquart00falk-generalheadquart00falk-djvu.txt.txt
+    gives: >-
+      The divisions of the Eleventh and Fourth Armies, the first objective on the line Gorlice–Gromnik, the start on
+      2 May, the full retreat by 6 May, and Przemyśl given up as its forts were stormed
+    claims: ["050.5", "050.7", "050.8", "050.12", "050.16", "050.22"]
+  - file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt
+    gives: >-
+      Men, guns and mortars in the area of the breakthrough, the four-hour barrage, the Russian losses in six days,
+      and the Bavarian troops in Przemyśl on 3 June
+    claims: ["050.8", "050.9", "050.12", "050.15", "050.17", "050.22"]
+  - file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-offensive-gorlice-tarnow.txt
+    gives: >-
+      The Third Army on the heights near Tarnów, the strength of both attacking armies, the Third Army almost
+      destroyed in eight days and the retreat to the San, and the losses to 21 June
+    claims: ["050.9", "050.11", "050.12", "050.13", "050.16", "050.25"]
+  - file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-eastern-front.txt
+    gives: "The Fourth Army at Tarnów and its storming of the town, the Russians lacking heavy guns, the men and guns on the stretch, and Przemyśl on 3 June"
+    claims: ["050.9", "050.10", "050.15", "050.22"]
+  - file: .references/web.archive.org-24id-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-russian-empire.txt
+    gives: "The strength of the new army and of the Russian Third Army facing it"
+    claims: ["050.7", "050.9"]
+ground:
+  field: >-
+    Western Galicia between the Carpathians and the upper Vistula, then the land east of it to the San. On 2 May the
+    front of attack runs from Gorlice in the south, at the foot of the Carpathians, north to Gromnik and on to
+    Tarnów (050.14; Falkenhayn's first objective is "a general line from Gorlice to Gromnik", passage of 050.12);
+    the Russian Third Army holds the heights near Tarnów (050.11) and, north of that, the line of the Dunajec, where
+    its IX and X Corps had sat for four months (050.14). The Russians have two lines of trenches at most, and on
+    much of the front one (passage of 050.14). Behind the front run Tuchów, Jasło and Krosno, the road of the
+    Russian reserves (050.15, 050.16), and the railway east towards Rzeszów and Jaroslau (passage of 050.15).
+    The next line is the San: Sanok upstream, then Przemyśl, Radymno and Jaroslau, with Sieniawa downstream of
+    Jaroslau (050.16, 050.18, 050.19, 050.20, 050.22); beyond it the Tanew to the north and the Gródek lakes
+    before Lemberg to the east (050.24). The water is the Dunajec and the San, drawn from
+    battles/gorlice-tarnow-1915-ground.geojson (Natural Earth, "Dunajec / Wisla" and "San / Wisla", box
+    20.6,49.4,23.2,50.4). The Wisłoka, the Tanew and the Gródek lakes are not in that file and were not fetched.
+  facing: >-
+    The Germans and Austro-Hungarians face east from the line Gorlice–Gromnik–Tarnów (050.14); the Russian Third
+    Army faces west (050.11). From 12 May the Russians face west from behind the San, and the Central Powers face
+    east across it (050.16, 050.18).
+  front: >-
+    The front of attack runs from Gorlice to Gromnik and Tarnów (050.14, 050.15); no claim gives its width. Knox
+    gives the Third Army's whole front on 2 May as 145 miles (passage of 050.14), and Dowling has the Russians fall
+    back along a front of 40 km (passage of 050.15).
+  basis: sourced
+sides:                         # each side from its south flank to its north flank; the reserves and armies last
+  - name: Germany
+    family: germany
+    units:
+      - { id: korps-kneussl, type: infantry, commander: Kneussl, strength: unknown, claim: "050.14" }
+      - { id: xli-reserve-corps, type: infantry, commander: Hermann von François, strength: unknown, claim: "050.14" }
+      - { id: guards-corps, type: infantry, commander: Karl von Plettenberg, strength: unknown, claim: "050.14" }
+      - { id: x-corps, type: infantry, strength: unknown, claim: "050.14" }
+      - { id: heavy-artillery, type: artillery, commander: Alfred Ziethen, strength: "unknown: the sources count only the guns of the whole breakthrough sector (Rauchensteiner: 604 guns and 70 mortars; Wikipedia: 457 light guns, 159 heavy pieces and 96 mortars)", claim: "050.8" }
+      - { id: eleventh-army, type: army, commander: August von Mackensen, strength: "Falkenhayn: eight German and two Austro-Hungarian infantry divisions and one Austro-Hungarian cavalry division", claim: "050.5" }
+  - name: Austria-Hungary
+    family: austria-hungary
+    units:
+      - { id: vi-corps, type: infantry, commander: Arthur Arz von Straussenburg, strength: unknown, claim: "050.14" }
+      - { id: fourth-army, type: army, commander: Archduke Joseph Ferdinand, strength: "Falkenhayn: five Austro-Hungarian infantry divisions, one Austro-Hungarian cavalry division and one German infantry division", claim: "050.10" }
+  - name: Russia
+    family: russia
+    units:
+      - { id: russian-x-corps, type: infantry, commander: Nikolai Protopopov, strength: unknown, claim: "050.14" }
+      - { id: russian-xxi-corps, type: infantry, commander: Yakov Shchkinsky, strength: unknown, claim: "050.14" }
+      - { id: russian-ix-corps, type: infantry, commander: Dmitry Shcherbachev, strength: unknown, claim: "050.14" }
+      - { id: russian-xxiv-corps, type: infantry, strength: unknown, claim: "050.14" }
+      - { id: iii-caucasian-corps, type: infantry, strength: "unknown: 4,000 men left by early June (Knox)", claim: "050.23" }
+      - { id: third-army, type: army, commander: Radko Dimitriev, strength: "Steinberg: about 60,000 men and 150 guns; Lein: almost as many as the attackers", claim: "050.9" }
+      - { id: eighth-army, type: army, commander: Aleksei Brusilov, strength: unknown, claim: "050.23" }
+phases:
+  - page: gorlice-tarnow-the-breakthrough
+    title: "The breakthrough"
+    opens: >-
+      2 May (1 May in two accounts, 050.12). From south to north Korps Kneussl stands south-west of Gorlice, then
+      the XLI Reserve Corps, the Austro-Hungarian VI Corps and the Guards Corps, with the X Corps in reserve behind
+      them (050.14); the heavy guns stand behind the line (050.8). The Austro-Hungarian Fourth Army stands north of
+      them at Gromnik and before Tarnów (050.14, 050.10). Opposite, the Russian Third Army holds the heights near
+      Tarnów and the Dunajec (050.11, 050.14): its X Corps faces Gorlice and Tuchów (passage of 050.15) and its IX
+      Corps holds the lower Dunajec on the north flank (050.14, passage of 050.15). The Russian XXI Corps stands
+      between them in one account and has gone east in late April in another (050.14). The III Caucasian Corps is
+      the one reserve, behind Jasło (050.16).
+    moves:
+      - { unit: heavy-artillery, does: "fires a four-hour bombardment on the Russian trenches on 2 May, the mortars with it; the Russians have almost no heavy guns to answer", basis: sourced, claim: "050.15" }
+      - { unit: xli-reserve-corps, does: "breaks through at Gorlice and drives on over the Russian trenches towards Tuchów", basis: reconstruction, why: "050.15 gives the break between Gorlice and Tuchów to the German line as a whole; 050.14 puts the XLI Reserve Corps next to Korps Kneussl at Gorlice, and François reports Gorlice in ruins on 3 May (passage of 050.17)" }
+      - { unit: korps-kneussl, does: "goes forward south of Gorlice on the south flank of the break", basis: reconstruction, why: "its place south-west of Gorlice (050.14) and the break between Gorlice and Tuchów (050.15)" }
+      - { unit: vi-corps, does: "goes forward with the German corps towards Tuchów", basis: reconstruction, why: "its place between the XLI Reserve and Guards Corps (050.14) and the break between Gorlice and Tuchów (050.15)" }
+      - { unit: guards-corps, does: "goes forward on the north flank of the Eleventh Army towards Gromnik", basis: reconstruction, why: "its place north of the VI Corps (050.14) and Falkenhayn's first objective, the line Gorlice–Gromnik (passage of 050.12)" }
+      - { unit: fourth-army, does: "storms Tarnów and holds the town", basis: sourced, claim: "050.15" }
+      - { unit: russian-x-corps, does: "has its trenches between Gorlice and Tuchów overrun", basis: sourced, claim: "050.15" }
+      - { unit: russian-ix-corps, does: "is bombarded, gives up the lower Dunajec and falls back east", basis: sourced, claim: "050.15" }
+      - { unit: iii-caucasian-corps, does: "counter-attacks through Jasło against the south flank of the German line and is swept aside", basis: sourced, claim: "050.16" }
+      - { unit: russian-xxi-corps, does: "counter-attacks through Krosno and fails", basis: sourced, claim: "050.16" }
+      - { unit: third-army, does: "is in full retreat on a wide front by 6 May, back towards the San", basis: sourced, claim: "050.16" }
+      - { unit: xli-reserve-corps, does: "reaches the San by 11 May", basis: sourced, claim: "050.16" }
+    decides: >-
+      The Russian line is broken on the first day (050.15). Within about eight days the Russian Third Army is almost
+      destroyed and ordered back to the San (050.16); the prisoners are counted from 12,000 by 3 May to 140,000 in
+      six days (050.17). By 11 May the Germans stand on the San and before Sanok (050.16).
+  - page: gorlice-tarnow-to-the-san
+    title: "To the San"
+    opens: >-
+      12 May. The Eleventh Army stands on the San and before Sanok, and Mackensen orders bridgeheads at Jaroslau and
+      Radymno (050.16, passage of 050.18). The Russian Third Army holds the river line behind it (050.16), its XXIV
+      Corps at the crossings (passage of 050.18).
+    moves:
+      - { unit: eleventh-army, does: "overwhelms the Russian XXIV Corps at the crossings of the San and takes Jaroslau by 15 May", basis: sourced, claim: "050.18" }
+      - { unit: russian-xxiv-corps, does: "is overwhelmed at the crossings of the San", basis: sourced, claim: "050.18" }
+      - { unit: eleventh-army, does: "crosses the San below Jaroslau, on the 16th by one account and the 17th by another, and on the 17th widens the bridgehead north to Sieniawa", basis: sourced, claim: "050.19" }
+      - { unit: third-army, does: "gives its XXI and XII Corps to the Russian Eighth Army and holds the San on both sides of the German bridgehead", basis: sourced, claim: "050.18" }
+      - { unit: eleventh-army, does: "takes Radymno on 24 May", basis: sourced, claim: "050.20" }
+    decides: >-
+      The Central Powers are over the San at Jaroslau and hold Radymno, but only this wedge has gone far (050.18,
+      050.19, 050.20, passage of 050.19). Dimitriev loses the Third Army to Lesh in late May or early June (050.21).
+  - page: gorlice-tarnow-przemysl
+    title: "Przemyśl"
+    opens: >-
+      28 May. The Germans hold the San from Jaroslau to Radymno (050.18, 050.20); Przemyśl stands in a salient south
+      of them, held by the Russian Eighth Army of Brusilov (050.23). The Russian Third Army stands north of it on
+      the San (050.24).
+    moves:
+      - { unit: xli-reserve-corps, does: "takes Stubno and Nakło north of the fortress on 28 May with its 81st Infantry Division", basis: sourced, claim: "050.22" }
+      - { unit: eleventh-army, does: "takes the forts round Przemyśl from 31 May", basis: sourced, claim: "050.22" }
+      - { unit: iii-caucasian-corps, does: "presses south up the right bank of the San and is too weak to go on, down to 4,000 men", basis: sourced, claim: "050.23" }
+      - { unit: eighth-army, does: "gives up Przemyśl on the night of 2 June on Brusilov's order and falls back towards Lemberg by the Gródek lakes", basis: sourced, claim: "050.23" }
+      - { unit: korps-kneussl, does: "marches into Przemyśl unopposed on 3 June with its 11th Bavarian Infantry Division", basis: sourced, claim: "050.22" }
+      - { unit: third-army, does: "falls back towards the Tanew, its headquarters at Zamość", basis: sourced, claim: "050.24" }
+    decides: >-
+      The Central Powers hold the San and Przemyśl (050.22, 050.24). The losses of the campaign to 21 June are
+      about 100,000 Russians killed or wounded and 250,000 taken prisoner, against about 90,000 of the Central
+      Powers (050.25).
+card:
+  site: "between Gorlice and Tuchów in western Galicia, where the front was broken"
+  sides:
+    - name: Central Powers
+      family: germany
+      commanders: []
+      strength: "Lein: about 220,000 men and some 900 guns in both attacking armies; Dowling: 357,000 men and 1,500 guns along the stretch, against 219,000 and 700"
+      casualties: "Lein: about 90,000 killed, wounded or missing to 21 June"
+      forces:
+        - name: German Eleventh Army
+          family: germany
+          commanders: [August von Mackensen, Hans von Seeckt]
+          strength: "Falkenhayn: eight German and two Austro-Hungarian infantry divisions and one cavalry division; Rauchensteiner: 107,000 men, 604 guns and 70 mortars in the area of the breakthrough"
+        - name: Austro-Hungarian Fourth Army
+          family: austria-hungary
+          commanders: [Archduke Joseph Ferdinand]
+          strength: "Falkenhayn: five Austro-Hungarian infantry divisions, one cavalry division and one German infantry division"
+    - name: Russia
+      family: russia
+      commanders: [Radko Dimitriev, Aleksei Brusilov]
+      strength: "Steinberg: about 60,000 men and 150 guns in the Third Army; Lein: almost as many as the attackers"
+      casualties: "Lein: about 100,000 killed or wounded and 250,000 taken prisoner to 21 June; Rauchensteiner: 210,000 lost in six days near the breakthrough, 140,000 of them prisoners"
+  outcome: "Central Powers victory: the Russian Third Army broken and driven over the San, and Przemyśl retaken"

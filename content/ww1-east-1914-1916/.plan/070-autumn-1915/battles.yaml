@@ -1,0 +1,38 @@
+# battles.yaml of section 070: the battle agents and the fact checker read it.
+- id: rovno-1915
+  page: rovno
+  phases: false
+  name: "Rovno offensive"
+  date: "27 August – 15 October 1915"
+  site: "Lutsk"
+  sides:
+    - name: "Central Powers"
+      family: austria-hungary
+      commanders: ["Franz Conrad von Hötzendorf"]
+      strength: "Wikipedia, \"Rovno offensive\": 1,120,000 men on 28 August, Austro-Hungarian and German"
+      casualties: "Wikipedia, \"Rovno offensive\": 214,965 men"
+      forces:
+        - name: "Austria-Hungary"
+          family: austria-hungary
+          commanders: ["Franz Conrad von Hötzendorf"]
+          strength: "Rauchensteiner: 38½ infantry and 8½ cavalry divisions, by Conrad's reckoning before the attack"
+          casualties: "Dowling: about 231,000, almost half of them prisoners"
+        - name: "Germany"
+          family: germany
+          commanders: ["Alexander von Linsingen"]
+    - name: "Russia"
+      family: russia
+      commanders: ["Nikolai Ivanov", "Aleksei Brusilov"]
+      strength: "Wikipedia, \"Rovno offensive\": more than 1,000,000 men on 28 August"
+      casualties: "Wikipedia, \"Rovno offensive\": 289,695 men"
+  outcome: "The offensive fails of its aim: Dubno and part of Volhynia taken, Lutsk taken and lost again, the attack on Rovno fails"
+- id: vilna-dvinsk-1915
+  page: vilna-and-dvinsk
+  phases: false
+  name: "Vilna and Dvinsk"
+  date: "29 August – 30 November 1915"
+  site: "Vilna"
+  sides:
+    - { name: "Germany", family: germany, commanders: ["Paul von Hindenburg", "Erich Ludendorff"] }
+    - { name: "Russia", family: russia, commanders: ["Nicholas II", "Mikhail Alekseyev", "Nikolai Ruzsky"] }
+  outcome: "Vilna taken by the Germans; the Russian Tenth Army escapes and Dvinsk holds"

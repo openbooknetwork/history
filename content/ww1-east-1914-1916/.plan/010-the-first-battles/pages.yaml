@@ -1,0 +1,40 @@
+- id: stalluponen
+  title: "Stallupönen"
+  date: "17 August 1914"
+  when: 1914-08-17
+  tells: "The German Eighth Army of Prittwitz stands alone in East Prussia; the Russian Northwestern Front of Zhilinsky sends the First Army of Rennenkampf from the east and the Second Army of Samsonov from the south, under the Grand Duke Nicholas as Russian commander. On 17 August the German I Corps of François meets Rennenkampf's army on the frontier at Stallupönen."
+  markers: [stalluponen, goldap, gumbinnen, insterburg, konigsberg, masurian-lakes]
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9"]
+  battles: [{ id: stalluponen-1914, phases: false }]
+- id: gumbinnen
+  title: "Gumbinnen"
+  date: "20 – 22 August 1914"
+  when: 1914-08-20
+  tells: "The Eighth Army attacks Rennenkampf's army at Gumbinnen and is beaten. Prittwitz speaks of going back behind the Vistula, and on 22 August Moltke replaces him with Hindenburg, with Ludendorff as chief of staff."
+  markers: [gumbinnen, stalluponen, insterburg, angerburg, konigsberg, vistula]
+  rests_on: ["010.10", "010.11", "010.12", "010.13", "010.14", "010.15"]
+  battles: [{ id: gumbinnen-1914, phases: false }]
+- id: krasnik
+  title: "Kraśnik"
+  date: "23 – 25 August 1914"
+  when: 1914-08-23
+  tells: "In Galicia the Austro-Hungarian armies march north into Russian Poland. The First Army of Dankl beats the Russian Fourth Army at Kraśnik and drives it back towards Lublin. The victory costs Dankl's army dear."
+  markers: [krasnik, polichna, tanew, lublin]
+  rests_on: ["010.16", "010.17", "010.18", "010.19"]
+  battles: [{ id: krasnik-1914, phases: false }]
+- id: komarow
+  title: "Komarów"
+  date: "26 August – 2 September 1914"
+  when: 1914-08-26
+  tells: "The Austro-Hungarian Fourth Army of Auffenberg fights the Russian Fifth Army of Plehve around Komarów, a battle the Russians name after Tomaszów. The Russian XXV Corps is driven back to Krasnystaw, but an Austro-Hungarian attempt to surround the Fifth Army fails: Plehve gets away with much of his army, and Auffenberg, short of supplies, does not follow. The Austro-Hungarians take 150 guns and, by the account, 10,000 or over 20,000 prisoners, and both sides lose heavily."
+  markers: [komarow, zamosc, tomaszow, krasnystaw, lublin]
+  rests_on: ["010.20", "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28"]
+  battles: [{ id: komarow-1914, phases: false }]
+- id: gnila-lipa
+  title: "The Gnila Lipa"
+  date: "26 – 30 August 1914"
+  when: 1914-08-26
+  tells: "East of Lemberg the Russian armies of Ruzsky and Brusilov beat Brudermann's Third Army on the Zlota Lipa and the Gnila Lipa. Lemberg is given up on 2 September, and the Russians enter on the 3rd."
+  markers: [gnila-lipa, zlota-lipa, lemberg-falls-1914, tarnopol]
+  rests_on: ["010.29", "010.30", "010.31", "010.32", "010.33"]
+  battles: [{ id: gnila-lipa-1914, phases: false }]

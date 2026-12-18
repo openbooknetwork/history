@@ -1,0 +1,17 @@
+lnglat: [24.6, 49.68]
+name: "Battle of the Gnila Lipa"
+date: "26 – 30 August 1914"
+result: "Russian victory; Lemberg given up on 2 September"
+source: https://en.wikipedia.org/wiki/Battle_of_Gnila_Lipa
+default_language: en
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+images: [aleksei-brusilov-1914]
+sides:
+  - name: "Russian Third and Eighth Armies"
+    color: russia
+    commanders: ["Nikolai Ruzsky", "Aleksei Brusilov"]
+  - name: "Austro-Hungarian Third Army"
+    color: austria-hungary
+    commanders: ["Rudolf von Brudermann"]

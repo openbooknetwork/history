@@ -1,0 +1,34 @@
+lnglat: [26.05, 44.2667]
+name: "Battle of the Argeș"
+date: "1 – 3 December 1916"
+result: "Central Powers victory: the Romanian attack beaten within three days; Bucharest taken on 6 December"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Argeș
+default_language: en
+images: [constantin-prezan]
+families:
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Romania and Russia"
+    color: romania
+    commanders: []
+    strength: "About 150,000 Romanians and Russians*"
+    forces:
+      - name: "Romanian army"
+        color: romania
+        commanders: ["Constantin Prezan"]
+      - name: "Russian troops"
+        color: russia
+        commanders: []
+  - name: "Central Powers"
+    color: germany
+    commanders: []
+    forces:
+      - name: "Danube Army and German Ninth Army"
+        color: germany
+        commanders: ["August von Mackensen", "Erich von Falkenhayn"]
+      - name: "Ottoman division"
+        color: ottoman
+        commanders: []

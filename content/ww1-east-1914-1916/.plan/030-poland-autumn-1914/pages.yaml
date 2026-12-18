@@ -1,0 +1,32 @@
+- id: the-vistula
+  title: "On the Vistula"
+  date: "29 September – 31 October 1914"
+  when: 1914-09-29
+  tells: "The new German Ninth Army and the Austro-Hungarians advance on Warsaw and Ivangorod, and Przemyśl is relieved in the second week of October. The Russians cross the Vistula and drive them back to their start. A page says what each side won and lost, and names no victor."
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11", "030.12", "030.13"]
+  markers: [warsaw, ivangorod, opatow, sandomierz, lodz, przemysl-oct]
+  battles: [{ id: vistula-river-1914, phases: false }]
+- id: lodz
+  title: "Łódź"
+  date: "1 November – 6 December 1914"
+  when: 1914-11-01
+  tells: "Hindenburg is made commander of all German forces in the East. The Ninth Army goes by rail to Thorn and strikes the Russian flank; a German corps is cut off near Brzeziny and breaks out. The Russians give up Łódź, and their march on Silesia is stopped. A page says what each side won and lost, and names no victor."
+  rests_on: ["030.14", "030.16", "030.17", "030.18", "030.19", "030.20", "030.21", "030.22", "030.23", "030.24", "030.25", "030.26"]
+  markers: [thorn, wloclawek, lodz, brzeziny, lowicz, warsaw]
+  battles: [{ id: lodz-1914, phases: false }]
+- id: limanowa
+  title: "Limanowa"
+  date: "1 – 13 December 1914"
+  when: 1914-12-01
+  tells: "The Russian Third Army nears Cracow; an Austro-Hungarian corps strikes its southern flank at Limanowa, the Russians fall back east and Neu Sandez is retaken. Cracow is safe."
+  rests_on: ["030.27", "030.28", "030.29", "030.30"]
+  markers: [cracow, limanowa, lapanow, neu-sandez, bartfeld, zakliczyn]
+  battles: [{ id: limanowa-1914, phases: false }]
+- id: front-end-1914
+  title: "The front at the end of 1914"
+  date: "December 1914"
+  when: 1914-12-14
+  tells: "The Russians hold a line on the Bzura and the Rawka west of Warsaw. In Galicia the line runs to the Carpathians, where the sources differ on who holds what; Przemyśl has been besieged again since early November. In East Prussia the Russians stand before the Masurian Lakes and the Angerapp."
+  rests_on: ["030.31", "030.32", "030.33", "030.34"]
+  markers: [bzura, rawka, warsaw, carpathians, cracow, east-prussia, przemysl-nov]
+  battles: []

@@ -1,0 +1,91 @@
+# battles.yaml of section 090, Romania: the battle agents and the fact checker read it.
+- id: transylvania-1916
+  page: romania-enters-the-war
+  phases: false
+  name: "Battle of Transylvania"
+  date: "27 August – 16 October 1916"
+  site: "Transylvania, from the Carpathian passes to Sibiu and Brașov"
+  sides:
+    - name: "Romania"
+      family: romania
+      commanders: []
+      strength: "Rauchensteiner: 370,000 at the start; the Transylvania article: 369,000"
+    - name: "Central Powers"
+      family: germany
+      commanders: []
+      forces:
+        - { name: "German Ninth Army", family: germany, commanders: ["Erich von Falkenhayn"] }
+        - name: "Austro-Hungarian First Army"
+          family: austria-hungary
+          commanders: ["Arthur Arz von Straussenburg"]
+          strength: "Rauchensteiner and the Transylvania article: 34,000 at the start"
+  outcome: "Central Powers victory: the Romanians driven back to the passes, their armies not destroyed"
+- id: turtucaia-1916
+  page: turtucaia
+  phases: false
+  name: "Battle of Turtucaia"
+  date: "2 – 6 September 1916"
+  site: "Turtucaia"
+  sides:
+    - name: "Central Powers"
+      family: bulgaria
+      commanders: []
+      forces:
+        - { name: "Bulgarian Third Army", family: bulgaria, commanders: ["Stefan Toshev"] }
+        - { name: "German detachment", family: germany, commanders: [] }
+    - { name: "Romania", family: romania, commanders: [] }
+  outcome: "Bulgarian and German victory: the fortress surrenders on 6 September"
+- id: cobadin-1916
+  page: cobadin
+  phases: false
+  name: "First Battle of Cobadin"
+  date: "17 – 19 September 1916"
+  site: "Cobadin, on the Rasova–Cobadin–Tuzla line"
+  sides:
+    - name: "Army of the Dobruja"
+      family: romania
+      commanders: []
+      forces:
+        - { name: "Romanian divisions", family: romania, commanders: [] }
+        - { name: "Russian divisions", family: russia, commanders: [] }
+    - name: "Central Powers"
+      family: bulgaria
+      commanders: ["August von Mackensen"]
+      forces:
+        - { name: "Bulgarian Third Army", family: bulgaria, commanders: ["Stefan Toshev"] }
+        - { name: "German troops", family: germany, commanders: [] }
+        - { name: "Ottoman VI Corps", family: ottoman, commanders: [] }
+  outcome: "Romanian and Russian success: the Central Powers halt their advance until mid-October"
+- id: jiu-1916
+  page: the-jiu
+  phases: false
+  name: "Second Battle of the Jiu Valley"
+  date: "November 1916"
+  site: "The Jiu valley and Târgu Jiu"
+  sides:
+    - { name: "German Ninth Army", family: germany, commanders: ["Erich von Falkenhayn", "Viktor Kühne"] }
+    - { name: "Romania", family: romania, commanders: [] }
+  outcome: "German victory: Târgu Jiu won on 17 November, Craiova taken on 21 November"
+- id: arges-1916
+  page: the-arges
+  phases: false
+  name: "Battle of the Argeș"
+  date: "1 – 3 December 1916"
+  site: "The Argeș and the Neajlov, south-west of Bucharest"
+  sides:
+    - name: "Romania and Russia"
+      family: romania
+      commanders: []
+      strength: "The Bucharest article: about 150,000 Romanians and Russians"
+      forces:
+        - { name: "Romanian army", family: romania, commanders: ["Constantin Prezan"] }
+        - { name: "Russian troops", family: russia, commanders: [] }
+    - name: "Central Powers"
+      family: germany
+      commanders: []
+      forces:
+        - name: "Danube Army and German Ninth Army"
+          family: germany
+          commanders: ["August von Mackensen", "Erich von Falkenhayn"]
+        - { name: "Ottoman division", family: ottoman, commanders: [] }
+  outcome: "Central Powers victory: the Romanian attack beaten within three days; Bucharest taken on 6 December"

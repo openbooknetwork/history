@@ -1,0 +1,30 @@
+lnglat: [21.3, 51.85]
+name: "Battle of the Vistula River"
+date: "29 September – 31 October 1914"
+result: "German and Austro-Hungarian retreat to their start; the Russians drawn north from Galicia"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Vistula_River
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [vistula-1914-german-infantry-poland]
+sides:
+  - name: "Central Powers"
+    color: germany
+    strength: "Eighteen divisions*"
+    forces:
+      - name: "German Ninth Army"
+        color: germany
+        commanders: ["Paul von Hindenburg"]
+        casualties: "60,000 to 70,000 before Warsaw, perhaps too many*"
+      - name: "Austro-Hungarian First Army"
+        color: austria-hungary
+        commanders: ["Viktor Dankl"]
+        strength: "477,000 rifles, 26,800 riders and 1,578 guns, on the whole Russian front*"
+        casualties: "40,000 to 50,000 at Ivangorod*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Grand Duke Nicholas", "Nikolai Ivanov"]
+    strength: "About sixty divisions; about 500,000 men and 2,400 guns*"
+    casualties: "About 150,000, or slightly more than 110,000*"

@@ -1,0 +1,59 @@
+- id: gorlice-tarnow
+  title: "Gorlice–Tarnów"
+  date: "April – 2 May 1915"
+  when: 1915-04-14
+  tells: >-
+    Why Falkenhayn makes the main effort of 1915 in the East: Conrad meets him in Berlin on 14 April and bows to his
+    terms, and a new German Eleventh Army of eight divisions under Mackensen, with Seeckt as chief of staff, comes
+    east on 500 trains with a train of heavy guns. Beside the Austro-Hungarian Fourth Army of Archduke Joseph
+    Ferdinand it faces the Russian Third Army of Radko Dimitriev between Gorlice and Tarnów. The page stops as the
+    attack starts on 2 May; the breakthrough, the San and Przemyśl are the phase pages'.
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11",
+             "050.13", "050.14"]
+  markers: [gorlice, tarnow, berlin-1915, eleventh-army-arrives]
+  battles: [{ id: gorlice-tarnow-1915, phases: true }]
+- id: gorlice-tarnow-the-breakthrough
+  title: "Gorlice–Tarnów: the breakthrough"
+  date: "2 – 11 May 1915"
+  when: 1915-05-02
+  tells: >-
+    From 2 May the German Eleventh Army and the Austro-Hungarian Fourth Army attack between Gorlice and Tarnów after
+    a heavy bombardment and break through the Russian Third Army, which falls back east.
+  phase_of: gorlice-tarnow-1915
+  markers: [gorlice, tarnow]
+  battles: []
+- id: gorlice-tarnow-to-the-san
+  title: "Gorlice–Tarnów: to the San"
+  date: "12 – 24 May 1915"
+  when: 1915-05-12
+  tells: >-
+    The pursuit reaches the San: Jaroslau is taken by 15 May, the Germans cross the river on the 16th or the 17th,
+    as the accounts differ, and Radymno falls on 24 May.
+  phase_of: gorlice-tarnow-1915
+  markers: [san-1915, jaroslau-1915, radymno-1915]
+  battles: []
+- id: gorlice-tarnow-przemysl
+  title: "Gorlice–Tarnów: Przemyśl"
+  date: "28 May – 3 June 1915"
+  when: 1915-05-28
+  tells: >-
+    The attack turns on Przemyśl: its forts are taken from 31 May, Brusilov orders the fortress given up, and
+    Bavarian troops march in on 3 June. The Central Powers hold the San and Przemyśl; the Russian Third Army, now
+    under Lesh, falls back towards the Tanew and Brusilov's Eighth Army towards Lemberg near Gródek. The losses of
+    the campaign to 21 June, as the sources give them: about 100,000 Russians killed or wounded and about 250,000
+    taken prisoner, against about 90,000 of the Central Powers killed, wounded or missing.
+  phase_of: gorlice-tarnow-1915
+  markers: [przemysl-1915, san-1915, tanew-1915]
+  battles: []
+- id: lemberg-retaken
+  title: "Lemberg Retaken"
+  date: "13 – 22 June 1915"
+  when: 1915-06-13
+  tells: >-
+    Mackensen, now over his Eleventh Army and the Austro-Hungarian Fourth and Second Armies, attacks east from the
+    bridgehead at Magierów on 13 June and reaches Gródek by the 17th. After the attack starts again on the 19th the
+    Russians fall back fast; on 21 June the Grand Duke orders Galicia given up, and on the 22nd Mackensen's
+    Austro-Hungarians enter Lemberg, with the Galician oil fields back in the hands of the Central Powers.
+  rests_on: ["050.26", "050.27", "050.28", "050.29", "050.30"]
+  markers: [magierow, grodek-1915, lemberg-1915, galician-oil]
+  battles: []

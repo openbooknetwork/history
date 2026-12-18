@@ -1,0 +1,87 @@
+# text.yaml of 010 the-first-battles: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "17 August – 3 September 1914"
+  opens: "The story's first section. The war of 1914 has begun (the story on the road to war ends on 4 August). Germany holds East Prussia with the Eighth Army alone; Austria-Hungary holds Galicia; Russia holds Russian Poland between them. The reader has been told nothing of the armies yet."
+  introduces: ["Grand Duke Nicholas", "Yakov Zhilinsky", "the Northwestern Front (a Russian 'Front' is a group of armies: explained here)", "Paul von Rennenkampf", "Alexander Samsonov", "Maximilian von Prittwitz", "Hermann von François", "August von Mackensen", "Helmuth von Moltke the Younger", "Paul von Hindenburg", "Erich Ludendorff", "Viktor Dankl", "Anton von Saltza", "Moritz von Auffenberg", "Pavel Plehve", "Svetozar Boroević", "Nikolai Ruzsky", "Aleksei Brusilov", "Rudolf von Brudermann", "East Prussia", "Galicia", "the Masurian Lakes", "the Vistula", "Lemberg"]
+  hands_on: "In East Prussia the Russian First Army has won at Gumbinnen and stands east of the Masurian Lakes, while the Russian Second Army comes up from the south; Hindenburg and Ludendorff have taken over the German Eighth Army (section 020 opens with Tannenberg on 26 August). In Galicia the Austro-Hungarian First and Fourth Armies have won in the north at Kraśnik and Komarów, but east of Lemberg the Third Army is beaten and Lemberg falls on 3 September. Whether the northern victories can make up for the loss of eastern Galicia is left open for Rawa in section 020."
+  left_out:
+    - { event: "The advance of the Russian Second Army of Samsonov from the south", why: "Named on Stallupönen and Gumbinnen as the threat that moved Prittwitz; its march is told on Tannenberg's first page in section 020." }
+    - { event: "The Russian Eighth Army takes Halicz as Lemberg falls (Knox)", why: "A side-step of the Gnila Lipa's end; the page ends on Lemberg, and Halicz may stand in a clause at most." }
+    - { event: "The planning of the Austro-Hungarian armies, Conrad's choice to strike north, and the Second Army sent to Serbia", why: "No claim of the section carries it; Serbia is another story's." }
+pages:
+  stalluponen:
+    account: "The section's frame first: the Grand Duke commands the Russian army; Zhilinsky's Northwestern Front sends Rennenkampf's First Army into East Prussia from the east, north of the Masurian Lakes, towards Königsberg, and Samsonov's Second Army from the south around the lakes, to trap the Eighth Army. Prittwitz's Eighth Army stands alone and on the defensive. Then the first fight: François has pushed his I Corps forward to the line Goldap–Stallupönen against orders, meets the First Army on the frontier on 17 August, and refuses Prittwitz's order to fall back until the Russians are beaten. A German counter-attack breaks the Russian 27th Division, the Germans then go back to Gumbinnen, and the First Army goes on west. The page tells the whole battle: it is a card alone."
+    files:
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-eastern-front.txt", read: "2 August 1914: The War of Movement" }
+      - { file: ".references/bjmh.gold.ac.uk-index.php-bjmh-article-download-654-776-867.txt", read: "The East Prussian Operation; Russian Operational Plan; the first lines of The Battle of Gumbinnen" }
+      - { file: ".references/archive.org-stream-withrussianarmy01alfr-withrussianarmy01alfr-djvu.txt.txt", read: "Chapter II, The Disaster to the 2nd Army, August, 1914" }
+      - { file: ".wikipedia/Battle_of_Stallupönen.wiki" }
+    passages: ["Knox, With the Russian Army 1914-1917, vol. 1, ch. II", "Hindenburg, Out of My Life, ch. V"]
+    disputes:
+      - { claim: "010.4", how: "the Eighth Army is 'about ten or twelve divisions', the two counts in a note" }
+      - { claim: "010.5", how: "the text gives 17 August, the day of the scholarly and the primary account, and a note names the Wikipedia article's 15 August" }
+      - { claim: "010.7", how: "the text tells what each side did (a Russian division broken, the Germans gone back to Gumbinnen, the First Army going on) and names no victor; a note gives the accounts" }
+    sources: ["Timothy C. Dowling, \"Eastern Front\", 1914-1918-online", "Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)", "Alfred Knox, With the Russian Army 1914-1917, vol. 1 (1921), chapter II", "Wikipedia: Battle of Stallupönen"]
+    images:
+      - { name: "grand-duke-nicholas-1914", shows: "a portrait of Grand Duke Nicholas Nikolaevich around 1914" }
+      - { name: "hermann-von-francois", shows: "a portrait of General Hermann von François", "on": "card stalluponen-1914" }
+  gumbinnen:
+    account: "On 20 August the Eighth Army attacks the Russian First Army at Gumbinnen. In the north François's I Corps does well; in the centre Mackensen's XVII Corps is broken by Russian artillery and streams back towards the Insterburg–Angerburg line. The Eighth Army breaks off and leaves the field to the Russians: over 14,000 German casualties at Stallupönen and Gumbinnen together. With the Russian Second Army coming up from the south, Prittwitz tells the high command he will go back behind the Vistula and give up East Prussia. Moltke replaces him: on 22 August Hindenburg, called back from retirement, takes the Eighth Army with Ludendorff as his chief of staff."
+    files:
+      - { file: ".references/bjmh.gold.ac.uk-index.php-bjmh-article-download-654-776-867.txt", read: "The Battle of Gumbinnen: 20 August 1914" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-eastern-front.txt", read: "2 August 1914: The War of Movement" }
+      - { file: ".references/archive.org-stream-outofmylife00hinduoft-outofmylife00hinduoft-djvu.txt.txt", read: "Chapter V, The Struggle for East Prussia" }
+      - { file: ".wikipedia/Battle_of_Gumbinnen.wiki" }
+    passages: ["Hindenburg, Out of My Life, ch. V", "Knox, With the Russian Army 1914-1917, vol. 1, ch. II"]
+    disputes:
+      - { claim: "010.10", how: "the battle is on 20 August; a note gives Hindenburg's 19 and 20 August" }
+      - { claim: "010.11", how: "the text says the Eighth Army left the field; a note gives Knox's view that the Russians nearly lost it and the view Walsh records that it was a German victory" }
+      - { claim: "010.13", how: "XVII Corps's loss is given with its source in a note: 8,000 casualties in Walsh, 6,000 prisoners in Buttar" }
+      - { claim: "010.15", how: "Hindenburg is called on 22 August; a note gives Knox's 23 August for his arrival with Ludendorff" }
+    sources: ["Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)", "Timothy C. Dowling, \"Eastern Front\", 1914-1918-online", "Paul von Hindenburg, Out of My Life (1920), chapter V", "Wikipedia: Battle of Gumbinnen"]
+    images:
+      - { name: "hindenburg-ludendorff-1914", shows: "Hindenburg and Ludendorff together, 1914" }
+      - { name: "maximilian-von-prittwitz", shows: "a portrait of General Maximilian von Prittwitz", "on": "card gumbinnen-1914" }
+  krasnik:
+    account: "The scene moves to Galicia. The Austro-Hungarian First and Fourth Armies march north into Russian Poland: Dankl's First Army crosses the forest zone north of the San and the Tanew. On 23 August it runs into Saltza's Russian Fourth Army near Kraśnik and by the 25th drives it back north-east towards Lublin. The victory costs dear: some regiments lose over 40 per cent of their men."
+    files:
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "ch. 5, The Initial Campaigns" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-eastern-front.txt", read: "2 August 1914: The War of Movement" }
+      - { file: ".references/bjmh.gold.ac.uk-index.php-bjmh-article-download-654-776-867.txt", read: "The Galician Operation" }
+      - { file: ".wikipedia/Battle_of_Kraśnik.wiki" }
+    passages: ["Knox, With the Russian Army 1914-1917, vol. 1, ch. I"]
+    disputes:
+      - { claim: "010.16", how: "the text says the armies set out on 22 and 23 August, and a note gives the three accounts of the start" }
+      - { claim: "010.18", how: "the losses are 'by one account' about 15,000 and 25,000, with Buttar in a note" }
+    sources: ["Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918 (2014), chapter 5", "Timothy C. Dowling, \"Eastern Front\", 1914-1918-online", "Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)", "Wikipedia: Battle of Kraśnik"]
+    images:
+      - { name: "viktor-dankl", shows: "a portrait of General Viktor Dankl", "on": "card krasnik-1914" }
+  komarow:
+    account: "At the same time Auffenberg's Austro-Hungarian Fourth Army, beside Dankl's, meets Plehve's Russian Fifth Army around Komarów, a battle the Russians call Tomaszów. Auffenberg takes Zamość on 27 August, and the Russian XXV Corps is driven back to Krasnystaw. The Austro-Hungarians try to surround the Fifth Army, but Plehve holds a half-circle west of Komarów and gets away with much of his army; Auffenberg, short of supplies and worn out, does not follow. Both sides lose heavily: the Fifth Army about 30,000 men, and the Fourth Army more senior officers than any Austro-Hungarian army in 1914. The page says where Komarów lies only as the sources do: no source places it between Zamość and Tomaszów."
+    files:
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "ch. 5, The Initial Campaigns" }
+      - { file: ".references/bjmh.gold.ac.uk-index.php-bjmh-article-download-654-776-867.txt", read: "The Galician Operation" }
+      - { file: ".references/archive.org-stream-withrussianarmy01alfr-withrussianarmy01alfr-djvu.txt.txt", read: "Chapter I, The Outbreak of War. General Headquarters and South-West Front in August, 1914" }
+      - { file: ".wikipedia/Battle_of_Komarów_(1914).wiki" }
+    passages: ["Knox, With the Russian Army 1914-1917, vol. 1, ch. I"]
+    disputes:
+      - { claim: "010.21", how: "the date line is 26 August to 2 September; the text says the fighting ran to the end of August, and a note gives the other dates" }
+      - { claim: "010.26", how: "'by one account over 20,000 prisoners and 150 guns', with the other count of 10,000 in a note" }
+    sources: ["Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918 (2014), chapter 5", "Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)", "Alfred Knox, With the Russian Army 1914-1917, vol. 1 (1921), chapter I", "Wikipedia: Battle of Komarów (1914)"]
+    images:
+      - { name: "moritz-von-auffenberg", shows: "a portrait of General Moritz von Auffenberg", "on": "card komarow-1914" }
+  gnila-lipa:
+    account: "East of Lemberg, Ruzsky's Russian Third Army and Brusilov's Eighth Army march into eastern Galicia against Brudermann's Austro-Hungarian Third Army, which covers Lemberg. They beat it first on the Zlota Lipa, then on the Gnila Lipa, and it falls back past Lemberg in disorder. Lemberg, the capital of Galicia, is given up on 2 September, and the Russians enter it the next day."
+    files:
+      - { file: ".references/bjmh.gold.ac.uk-index.php-bjmh-article-download-654-776-867.txt", read: "The Galician Operation" }
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "ch. 5, The Initial Campaigns" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-eastern-front.txt", read: "2 August 1914: The War of Movement" }
+      - { file: ".wikipedia/Battle_of_Gnila_Lipa.wiki" }
+    passages: ["Knox, With the Russian Army 1914-1917, vol. 1, ch. I"]
+    disputes:
+      - { claim: "010.31", how: "the date line is 26 to 30 August; a note gives Walsh's split into the Zlota Lipa (26 and 27 August) and the Gnila Lipa (28 to 31 August)" }
+      - { claim: "010.33", how: "the text says 'the Russians' enter Lemberg; a note gives the Third Army in two accounts and Brusilov's forces in one" }
+    sources: ["Stephen Walsh, \"The Russian Army and the Conduct of Operations in 1914\", British Journal for Military History 2:2 (2016)", "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918 (2014), chapter 5", "Timothy C. Dowling, \"Eastern Front\", 1914-1918-online", "Wikipedia: Battle of Gnila Lipa"]
+    images:
+      - { name: "aleksei-brusilov-1914", shows: "a portrait of Aleksei Brusilov around 1914", "on": "card gnila-lipa-1914" }
+      - { name: "lemberg-1914", shows: "Lemberg in 1914 or the Russian entry into the city", "on": "marker lemberg-falls-1914" }

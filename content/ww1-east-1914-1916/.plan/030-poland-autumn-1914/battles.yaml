@@ -1,0 +1,61 @@
+# battles.yaml of section 030: the battle agents and the fact checker read it. Each figure names its author.
+- id: vistula-river-1914
+  page: the-vistula
+  phases: false
+  name: "Battle of the Vistula River"
+  date: "29 September – 31 October 1914"
+  site: "Warsaw and Ivangorod"
+  sides:
+    - name: "Central Powers"
+      family: germany
+      commanders: []
+      strength: "Hindenburg: eighteen divisions"
+      forces:
+        - name: "German Ninth Army"
+          family: germany
+          commanders: ["Paul von Hindenburg"]
+          casualties: "Russian governor of Warsaw, in Knox: 60,000 to 70,000 before Warsaw, perhaps too many"
+        - name: "Austro-Hungarian First Army"
+          family: austria-hungary
+          commanders: ["Viktor Dankl"]
+          strength: "Rauchensteiner: 477,000 rifles, 26,800 riders and 1,578 guns, on the whole Russian front"
+          casualties: "Rauchensteiner: 40,000 to 50,000 at Ivangorod"
+    - name: "Russia"
+      family: russia
+      commanders: ["Grand Duke Nicholas", "Nikolai Ivanov"]
+      strength: "Hindenburg: about sixty divisions; Lincoln, in the Wikipedia article: about 500,000 men and 2,400 guns"
+      casualties: "Russian historians, in the Wikipedia article: about 150,000, or by Oskin slightly more than 110,000"
+  outcome: "German and Austro-Hungarian retreat to their start; the Russians drawn north from Galicia"
+- id: lodz-1914
+  page: lodz
+  phases: false
+  name: "Battle of Łódź"
+  date: "11 November – 6 December 1914"
+  site: "Łódź"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Paul von Hindenburg", "August von Mackensen"]
+      strength: "Hindenburg: about five and a half corps and five cavalry divisions; Buttar, in the Wikipedia article: 15 infantry and five cavalry divisions"
+      casualties: "Dowling: some 35,000; Russian historians, in the Wikipedia article: about 125,000 in the Ninth Army, or 160,000 with other units"
+    - name: "Russia"
+      family: russia
+      commanders: ["Nikolai Ruzsky", "Sergei Scheidemann", "Paul von Rennenkampf", "Pavel Plehve"]
+      strength: "Buttar, in the Wikipedia article: 24 infantry and eight cavalry divisions"
+      casualties: "Dowling: almost three times the German; Russian historians, in the Wikipedia article: from 110,000 to 316,478"
+  outcome: "No encirclement of the Russians; the Russian march on Silesia stopped and Łódź given up"
+- id: limanowa-1914
+  page: limanowa
+  phases: false
+  name: "Battle of Limanowa–Łapanów"
+  date: "1 – 13 December 1914"
+  site: "Limanowa and Łapanów"
+  sides:
+    - name: "Central Powers"
+      family: austria-hungary
+      commanders: ["Franz Conrad von Hötzendorf"]
+      forces:
+        - { name: "Austro-Hungarian Fourth and Third Armies", family: austria-hungary, commanders: ["Josef Roth", "Sándor Szurmay"] }
+        - { name: "German 47th Reserve Division", family: germany, commanders: ["General von Besser"] }
+    - { name: "Russia", family: russia, commanders: ["Radko Dimitriev"] }
+  outcome: "Austro-Hungarian victory: Cracow safe, Przemyśl not relieved"

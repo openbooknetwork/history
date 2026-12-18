@@ -1,0 +1,48 @@
+agent: story-auditor
+task: audit-story-f7209041
+round: review-2
+fixed: {}          # none this round; round 1 fixed texts 020 (przemysl-besieged) and texts 080 (lake-naroch)
+sent_back:
+  zones: 0         # the three failures of round 1 are put right: each state has a stage per occupation zone
+  maps: 0
+  battles: 0
+  texts: 0
+  images: 0
+verified:
+  - "The base zones are now built whole: austria-hungary-1914 648,158 km2 (648,984 drawn), germany-1914 258,803
+    (260,090), russia-1914 1,005,016 (1,029,391), romania-1914 133,342 (133,296). Galicia, Russian Poland, East
+    Prussia, Wallachia and the Dobruja carry their state's colour on every page captured, dark and light."
+  - "New image przemysl-fort-archduke-karl-1914 on przemysl-besieged: Commons dates it 1914 (Bain News Service),
+    and the caption fits the photograph."
+plan_faults:
+  - file: content/ww1-east-1914-1916/.plan/map-design.yaml
+    fault: "Second time (named in round 1, not ruled on yet): fall-of-warsaw shows central-powers-occupied-dec-1914,
+      not -aug-1915, so Warsaw, Lublin, Chełm, Radom and Ivangorod stay Russian on the page that tells their fall.
+      lodz ends with Łódź German on 6 December, and its map has no central-powers-occupied zone."
+  - file: "content/ww1-east-1914-1916/.plan/ (Tannenberg battle plan)"
+    fault: "Second time: tannenberg-the-cauldron, the last phase page, gives no losses, against agents/text.md,
+      'A battle with phase pages'."
+  - file: content/ww1-east-1914-1916/shared/battles/tannenberg-1914/battle.yaml
+    fault: "Second time: casualties '70,000 to about 120,000; over 90,000 taken prisoner': the low count is smaller
+      than the prisoners (020.18)."
+unresolved:
+  - page: stalluponen
+    question: "Who won Stallupönen is disputed (010.5 to 010.7); the page leaves it open in a note."
+  - page: gumbinnen
+    question: "Gumbinnen as a Russian or a German success (010.11): the card says Russian victory, the note gives the
+      other view."
+  - page: the-vistula
+    question: "No victor is named for the Vistula, Łódź, the Carpathian winter, or Vilna and Dvinsk, as rules.md asks."
+  - page: romania-enters-the-war
+    question: "The dates of the Bulgarian and Ottoman declarations of war on Romania stay disputed (turtucaia note)."
+  - build: "harita build --strict fails only because the store holds no upload of this story (HTTP 404). With
+      --no-store it passes. The story is not uploaded yet. For the same reason the image thumbnails on the maps show
+      as broken in a local build."
+checks:
+  placeholders: ok
+  strict_build: "passes with --no-store only"
+  captures: "49 pages in dark at 390x780 in .cache/story-auditor/dark2, 9 in light in light2"
+unclear:
+  - "The task says `--out .cache/story-auditor/site`, but the build prints 'wrote dist/...' whatever --out is given.
+    The files do land in the --out folder, so only the message is misleading."
+  - "Port 8765, used in round 1, was taken by another process. The task could say to pick a free port first."

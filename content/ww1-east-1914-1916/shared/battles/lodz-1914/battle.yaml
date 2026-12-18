@@ -1,0 +1,22 @@
+lnglat: [19.46, 51.76]
+name: "Battle of Łódź"
+date: "11 November – 6 December 1914"
+result: "No encirclement of the Russians; the Russian march on Silesia stopped and Łódź given up"
+source: https://en.wikipedia.org/wiki/Battle_of_%C5%81%C3%B3d%C5%BA_(1914)
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [lodz-1914-mackensen-portrait]
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Paul von Hindenburg", "August von Mackensen"]
+    strength: "About five and a half corps and five cavalry divisions; or 15 infantry and five cavalry divisions*"
+    casualties: "Some 35,000; or about 125,000 in the Ninth Army, or 160,000 with other units*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Nikolai Ruzsky", "Sergei Scheidemann", "Paul von Rennenkampf", "Pavel Plehve"]
+    strength: "24 infantry and eight cavalry divisions*"
+    casualties: "Almost three times the German; or from 110,000 to 316,478*"

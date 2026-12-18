@@ -1,0 +1,69 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id.
+# The phase pages of gorlice-tarnow-1915 are planned by the battle coordinator in battles/gorlice-tarnow-1915.yaml,
+# and get no entry here. A marker id that pages of different `when` share (gorlice,
+# tarnow, san-1915) has a label and no note. Only Berlin's point is read from a file (ww1-road-to-war's
+# shared/markers.yaml, 13.40 E 52.52 N); the cartographer places the other markers on their towns.
+gorlice-tarnow:
+  bbox: [12.8, 48.6, 24.6, 53.0]
+  zones: [germany-1914, austria-hungary-mar-1915, russia-dec-1914, central-powers-occupied-dec-1914, russia-occupied-mar-1915]
+  markers:
+    gorlice: { name: Gorlice, what: "the town at the south end of the front of attack; label only, no note", basis: sourced }
+    tarnow: { name: Tarnów, what: "the town at the north end of the front of attack; label only, no note", basis: sourced }
+    berlin-1915:
+      name: Berlin
+      what: "about 52.52 N 13.40 E; Conrad meets Falkenhayn here on 14 April 1915 (050.3)"
+      basis: sourced
+    eleventh-army-arrives:
+      name: Grybów
+      what: "where the German Eleventh Army's trains unload behind the front, April 1915"
+      basis: reconstruction
+      why: "Falkenhayn's telegram of 13 April 1915 has the army entrained for Muczyn–Grybów–Bochnia (General
+        Headquarters, ch. V, footnote); no source names the station each train stopped at, so the marker stands at
+        Grybów, the middle station of the three and the nearest to Gorlice."
+      rank: 0
+  unmarked:
+    Galicia: "a region the zones show"
+    Teschen: "Conrad's headquarters, named only as the address of Falkenhayn's telegram"
+    the Carpathians: "where Austria-Hungary lost its men in the winter; the cause of the attack, not its ground"
+    the San: "named only as the ground of a later phase page, which marks it"
+    Przemyśl: "named only as the ground of a later phase page, which marks it"
+  # No route: Falkenhayn says the trains took wide detours and no source gives their way east.
+lemberg-retaken:
+  bbox: [21.8, 48.9, 25.0, 50.6]
+  zones: [austria-hungary-jun-1915, russia-dec-1914, central-powers-occupied-dec-1914, russia-occupied-jun-1915]
+  routes:
+    - id: mackensen-1915-lemberg
+      family: germany
+      stations: [Magierów, Gródek, Lemberg]
+      passage: "Wikipedia, Gorlice–Tarnów offensive, 'The battle', last two paragraphs (after Buttar, pp. 239–257);
+        Falkenhayn, General Headquarters, ch. V ('On June 22nd Lemberg fell')"
+      basis: reconstruction
+      why: "The sources give the start from the bridgehead at Magierów on 13 June, the Germans near Gródek by 17 June
+        and Lemberg entered on 22 June by Mackensen's Austro-Hungarians; no source gives the road, so the route joins
+        the three places. It takes the German colour of the group's commander, since the group was German-led and
+        mixed."
+  markers:
+    magierow:
+      name: Magierów
+      what: "the bridgehead Mackensen's group attacks from on 13 June 1915"
+      basis: sourced
+    grodek-1915:
+      name: Gródek
+      what: "the Russian line by the Gródek lakes, reached by 17 June 1915"
+      basis: sourced
+    lemberg-1915:
+      name: Lemberg
+      what: "Mackensen's Austro-Hungarians enter the city on 22 June 1915"
+      basis: sourced
+      rank: 1
+    galician-oil:
+      name: Borysław
+      what: "the Galician oil field, back with the Central Powers in June 1915"
+      basis: reconstruction
+      why: "Rauchensteiner names the extraction sites of Borysław as the ones re-established after the Russians
+        left (ch. 12, 'Factory War and Domestic Front, 1915'); no source gives the field's extent, so the marker
+        stands on Borysław."
+  unmarked:
+    Galicia: "a region the zones show"
+    the San: "where the advance starts again; the route starts at Magierów, just east of it"
+    Przemyśl: "named only as the place the page follows on from"

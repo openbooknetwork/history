@@ -1,0 +1,114 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id. Marker ids that pages of
+# different dates share (warsaw, lodz, cracow) take a label and no note.
+the-vistula:
+  bbox: [18.8, 49.5, 23.3, 52.6]
+  zones: [germany-1914, austria-hungary-sep-1914, russia-1914, russia-occupied-sep-1914]
+  routes:
+    - id: german-9th-army-advance-oct-1914
+      family: germany
+      stations: ["Opatów", "Radom", "Warsaw"]
+      passage: "Hindenburg, Out of My Life, ch. VI 'The Campaign in Poland': 'On October 6 we crossed the line Opatow — Radom and reached the Vistula', and the attack stopped 'about one day's march from the enceinte' of Warsaw"
+      basis: reconstruction
+      why: "Hindenburg gives the line Opatów–Radom and the halt a day's march before Warsaw (030.2, 030.7); the road from Radom north to Warsaw is inferred from these."
+    - id: german-9th-army-retreat-oct-1914
+      family: germany
+      stations: ["Warsaw", "Łódź", "Częstochowa"]
+      passage: "Hindenburg, Out of My Life, ch. VI 'The Campaign in Poland': 'Our retreat in the general direction of Czenstochau began on October 27'"
+      basis: reconstruction
+      why: "Hindenburg gives the direction, Częstochowa (030.11); the Russians were back in Łódź by 30 October (030.12), so the retreat is drawn through it."
+  markers:
+    warsaw: { name: "Warsaw", basis: sourced, rank: 2 }
+    ivangorod: { name: "Ivangorod", what: "Russians cross the Vistula, Dankl's attack fails, October 1914", basis: sourced, rank: 2 }
+    opatow: { name: "Opatów", what: "Germans cross the Opatów–Radom line, 6 October 1914", basis: sourced, rank: 1 }
+    sandomierz: { name: "Sandomierz", what: "Austro-Hungarian cavalry arrive, 6 October 1914", basis: sourced, rank: 1 }
+    lodz: { name: "Łódź", basis: sourced, rank: 1 }
+    przemysl-oct: { name: "Przemyśl", what: "Fortress relieved, second week of October 1914", basis: sourced, rank: 2 }
+  unmarked:
+    Radom: "a station of the German advance; the route shows it"
+    Częstochowa: "the end of the German retreat; the route shows it"
+    the San: "the Russians fall back behind it; the river shows on the base map"
+    Silesia: "the land the Ninth Army was sent to guard; a region, not a place the event turns on"
+    Russian Poland: "the land of the whole page; the Russian zone shows it"
+    Galicia: "a province; the Russian zone shows the part held"
+    the Vistula: "the river shows on the base map, between the marked crossings"
+lodz:
+  bbox: [18.2, 51.3, 21.4, 53.3]
+  zones: [germany-dec-1914, austria-hungary-dec-1914, russia-1914, russia-occupied-dec-1914]
+  routes:
+    - id: german-9th-army-to-thorn-nov-1914
+      family: germany
+      stations: ["Częstochowa", "Thorn"]
+      passage: "Hindenburg, Out of My Life, ch. VI 'The Campaign in Poland': 'we must transfer to Thorn the forces to be employed in the attack', from 'the neighbourhood of Czenstochau'"
+      basis: reconstruction
+      why: "Hindenburg moves the forces from the region of Częstochowa to Thorn (030.16); the railway between them is not given and is drawn straight."
+    - id: german-9th-army-attack-nov-1914
+      family: germany
+      stations: ["Thorn", "Włocławek", "Łódź"]
+      passage: "Battle_of_Łódź_(1914).wiki, 'Battle': the I and XXV Reserve Corps strike the 5th Siberian Corps on 11 November; Dowling, 'Eastern Front', '1914': 'up the Vistula ... in front of Lodz'"
+      basis: sourced
+      why: "030.16, 030.17: from Thorn by Włocławek to the front before Łódź."
+    - id: lowicz-force-nov-1914
+      family: russia
+      stations: ["Łowicz", "Brzeziny"]
+      passage: "Knox, With the Russian Army vol. 1, ch. V 'Hindenburg's Second Offensive in Poland': 'the right and left columns of the Lovich Force had captured Strikov and Brezini'"
+      basis: sourced
+      why: "030.20: the Russian columns from Łowicz retake Brzeziny behind the German XXV Reserve Corps."
+  markers:
+    thorn: { name: "Thorn", what: "Ninth Army gathers by rail, early November 1914", basis: sourced, rank: 2 }
+    wloclawek: { name: "Włocławek", what: "Mackensen attacks the Russian First Army, 11 November 1914", basis: sourced, rank: 2 }
+    lodz: { name: "Łódź", basis: sourced, rank: 1 }
+    brzeziny: { name: "Brzeziny", what: "German corps cut off, breaks out north, 22–25 November 1914", basis: sourced, rank: 2 }
+    lowicz: { name: "Łowicz", what: "Russian columns set out for Brzeziny, November 1914", basis: sourced, rank: 1 }
+    warsaw: { name: "Warsaw", basis: sourced, rank: 2 }
+  unmarked:
+    Posen: "Hindenburg's new headquarters; named once in the text"
+    Silesia: "the aim of the Russian march; a region, south of the frame"
+    the Vistula: "the river shows on the base map"
+    Stryków: "taken with Brzeziny by the Łowicz columns in Knox alone; names.yaml has no form for it"
+limanowa:
+  bbox: [19.6, 49.1, 21.6, 50.3]
+  zones: [germany-dec-1914, austria-hungary-dec-1914, russia-dec-1914, russia-occupied-dec-1914, central-powers-occupied-dec-1914]
+  routes:
+    - id: szurmay-group-dec-1914
+      family: austria-hungary
+      stations: ["Bartfeld", "Neu Sandez"]
+      passage: "Battle_of_Limanowa.wiki, 'Battle': 'the arrival of the Austro-Hungarian IX Corps from Bartfeld' and 'Szurmay's Austro-Hungarians to capture Neu-Sandez on 12 December'"
+      basis: reconstruction
+      why: "030.29 gives the corps coming from Bartfeld and Szurmay taking Neu Sandez; the road over the Carpathians between them is inferred."
+    - id: russian-retreat-limanowa-dec-1914
+      family: russia
+      stations: ["Limanowa", "Zakliczyn"]
+      passage: "Battle_of_Limanowa.wiki, 'Battle': 'Ivanov then ordered the Russian 8th Army Corps to retreat towards Zakliczyn'"
+      basis: reconstruction
+      why: "030.29 gives the direction, Zakliczyn; the start at Limanowa, where the flank was struck (030.27), is inferred."
+  markers:
+    cracow: { name: "Cracow", basis: sourced, rank: 2 }
+    limanowa: { name: "Limanowa", what: "Roth's group strikes the Russian flank, December 1914", basis: sourced, rank: 1 }
+    lapanow: { name: "Łapanów", what: "Russian line before Cracow, December 1914", basis: reconstruction, why: "The battle takes the town's name (030.27, 030.30); no claim says what stood there, so the note says no more than the line.", rank: 1 }
+    neu-sandez: { name: "Neu Sandez", what: "Szurmay retakes the town, about 12 December 1914", basis: sourced, rank: 2 }
+    bartfeld: { name: "Bartfeld", what: "Austro-Hungarian corps comes up, December 1914", basis: sourced, rank: 1 }
+    zakliczyn: { name: "Zakliczyn", what: "Russians fall back towards it, December 1914", basis: sourced, rank: 1 }
+  unmarked:
+    Przemyśl: "besieged behind the front; marked on the next page"
+    the Carpathians: "the mountains show on the base map, south of Bartfeld"
+    the Dunajec: "Ludendorff's river of the defeat; shows on the base map"
+front-end-1914:
+  bbox: [18.5, 48.5, 24.5, 55.0]
+  zones: [germany-dec-1914, austria-hungary-dec-1914, russia-dec-1914, romania-1914, russia-occupied-dec-1914, central-powers-occupied-dec-1914]
+  markers:
+    bzura: { name: "the Bzura", what: "Russian line west of Warsaw, December 1914", basis: sourced, rank: 2 }
+    rawka: { name: "the Rawka", what: "Russian line west of Warsaw, December 1914", basis: sourced, rank: 1 }
+    warsaw: { name: "Warsaw", basis: sourced, rank: 2 }
+    carpathians: { name: "the Carpathians", what: "Front in the mountains for the winter of 1914", basis: sourced, rank: 1 }
+    cracow: { name: "Cracow", basis: sourced, rank: 1 }
+    east-prussia: { name: "East Prussia", what: "Russians halt at the lakes and the Angerapp, winter 1914", basis: sourced, rank: 1 }
+    przemysl-nov: { name: "Przemyśl", what: "Besieged a second time, from November 1914", basis: sourced, rank: 2 }
+  unmarked:
+    Łódź: "given up on the page before; the German zone shows it"
+    Łowicz: "lost on 15 December; the German zone shows it"
+    the Pilica: "part of the line south of the Rawka; the zone's edge shows it"
+    the Nida: "part of the line; the zone's edge shows it"
+    the Dunajec: "part of the line; the zone's edge shows it"
+    the Masurian Lakes: "named in the East Prussia marker's note; the zone's edge shows them"
+    Galicia: "a province; the Russian zone shows the part held"
+    the Angerapp: "named in the East Prussia marker's note; the zone's edge shows it"

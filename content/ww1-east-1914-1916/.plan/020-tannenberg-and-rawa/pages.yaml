@@ -1,0 +1,56 @@
+- id: tannenberg
+  title: "Tannenberg"
+  date: "26 August 1914"
+  when: 1914-08-26
+  tells: "Things as they stand on 26 August. Samsonov's Russian Second Army crossed the southern frontier of East Prussia on 21 August, took Ortelsburg, advanced on Soldau and Neidenburg and moved on Hohenstein. Zhilinsky and Samsonov did not agree on its direction, and the VI Corps was sent apart towards Bischofsburg. The German Eighth Army of Hindenburg and Ludendorff has come south by rail and road against it, and the Russians send their orders by radio in clear. The battle is fought near Allenstein, and it takes the name of Tannenberg, 30 km to the west, for the defeat of the Teutonic Knights there in 1410; the fighting is the phase pages'."
+  markers: [ortelsburg, soldau, neidenburg, bischofsburg, allenstein, tannenberg]
+  battles: [{ id: tannenberg-1914, phases: true }]
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7"]
+- id: tannenberg-usdau
+  phase_of: tannenberg-1914
+  title: "Tannenberg: Usdau"
+  date: "26 August 1914"
+  when: 1914-08-26
+  tells: "François and his German I Corps, only part of it come by train, are ordered to attack towards Usdau on the Russian left. The German XX Corps holds the centre between Gilgenburg and Hohenstein. The German XVII Corps and I Reserve Corps strike the Russian VI Corps, which stands apart near Bischofsburg, and drive it back towards Ortelsburg."
+  markers: [usdau, gilgenburg, hohenstein, bischofsburg, ortelsburg]
+  battles: []
+- id: tannenberg-the-ring-closes
+  phase_of: tannenberg-1914
+  title: "Tannenberg: the ring closes"
+  date: "27 – 28 August 1914"
+  when: 1914-08-27
+  tells: "François takes Usdau and then Soldau and moves on Neidenburg. In the centre the Russian XV and XIII Corps press on, but on the 28th the Germans reach Hohenstein and Samsonov orders a retreat to Neidenburg. By one account half of the ring round the Second Army is closed that evening, by another the whole of it already by dawn on the 28th."
+  markers: [usdau, soldau, neidenburg, hohenstein, allenstein]
+  battles: []
+- id: tannenberg-the-cauldron
+  phase_of: tannenberg-1914
+  title: "Tannenberg: the cauldron"
+  date: "29 – 30 August 1914"
+  when: 1914-08-29
+  tells: "Patrols of François's I Corps, sent on through Neidenburg to Willenberg, meet Mackensen's XVII Corps from Jedwabno, and the Russian centre is surrounded round Frogenau. Its men surrender in long columns, attempts to break the ring fail, from outside at Neidenburg and from inside at Muschaken, and Samsonov shoots himself in the woods on the night of the 29th or the 30th. The losses and the strength of the Second Army are given in one form, with their source."
+  markers: [willenberg, jedwabno, frogenau, tannenberg, neidenburg, muschaken]
+  battles: []
+- id: first-masurian-lakes
+  title: "The First Masurian Lakes"
+  date: "2 – 16 September 1914"
+  when: 1914-09-02
+  tells: "Reinforced from the west, the Eighth Army turns on Rennenkampf's Russian First Army, which stands from the Deime to the Masurian Lakes. While it holds in front, German corps strike its southern flank at Widminnen and towards Lyck, and take Goldap on 10 September. Rennenkampf falls back before he is surrounded, and by the middle of September his army is out of East Prussia."
+  markers: [masurian-lakes-sep, allenburg, widminnen, lyck, goldap-sep, insterburg-sep]
+  battles: [{ id: first-masurian-lakes-1914, phases: false }]
+  rests_on: ["020.21", "020.22", "020.23", "020.24", "020.25", "020.26"]
+- id: rawa
+  title: "Rawa"
+  date: "3 – 11 September 1914"
+  when: 1914-09-03
+  tells: "In Galicia, after Lemberg falls on 3 September, Conrad turns Auffenberg's Austro-Hungarian Fourth Army south-east, but Plehve's Russian Fifth Army comes from Komarów onto its open flank and it is almost surrounded. From 9 September Auffenberg falls back, and on the 11th all the Austro-Hungarian armies are ordered back behind the San. The campaign in Galicia ends, and Russia rules eastern Galicia for about nine months."
+  markers: [rawa-ruska, lemberg-sep, komarow-sep, niemirow, san-sep]
+  battles: [{ id: rawa-1914, phases: false }]
+  rests_on: ["020.27", "020.28", "020.29", "020.30", "020.31"]
+- id: przemysl-besieged
+  title: "Przemyśl Besieged"
+  date: "16 September 1914"
+  when: 1914-09-16
+  tells: "The Austro-Hungarian armies go on back to the Dunajec and the Biała. On 16 September their high command orders the field armies away and leaves the fortress of Przemyśl on the San to hold out alone; the Russians take Jaroslau, and on 24 September their Third Army begins the siege."
+  markers: [przemysl-sep, san-sep, dunajec, biala, jaroslau]
+  battles: []
+  rests_on: ["020.32", "020.33", "020.34"]

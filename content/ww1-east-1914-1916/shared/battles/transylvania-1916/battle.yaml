@@ -1,0 +1,27 @@
+lnglat: [24.974, 45.845]
+name: "Battle of Transylvania"
+date: "27 August – 16 October 1916"
+result: "Central Powers victory: the Romanians driven back to the passes, their armies not destroyed"
+source: https://en.wikipedia.org/wiki/Battle_of_Transylvania
+default_language: en
+images: [romanian-troops-carpathians-1916]
+families:
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Romania"
+    color: romania
+    commanders: []
+    strength: "370,000 at the start, or 369,000*"
+  - name: "Central Powers"
+    color: germany
+    commanders: []
+    forces:
+      - name: "German Ninth Army"
+        color: germany
+        commanders: ["Erich von Falkenhayn"]
+      - name: "Austro-Hungarian First Army"
+        color: austria-hungary
+        commanders: ["Arthur Arz von Straussenburg"]
+        strength: "34,000 at the start*"

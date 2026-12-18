@@ -1,0 +1,31 @@
+lnglat: [21.11, 49.78]
+name: "Gorlice–Tarnów offensive"
+date: "2 May – 3 June 1915"
+result: "Central Powers victory: the Russian Third Army broken and driven over the San, and Przemyśl retaken"
+source: https://en.wikipedia.org/wiki/Gorlice–Tarnów_offensive
+default_language: en
+images: []
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Central Powers"
+    color: germany
+    commanders: []
+    strength: "About 220,000 men and some 900 guns in both attacking armies; or 357,000 men and 1,500 guns along the stretch, against 219,000 and 700*"
+    casualties: "About 90,000 killed, wounded or missing to 21 June*"
+    forces:
+      - name: "German Eleventh Army"
+        color: germany
+        commanders: ["August von Mackensen", "Hans von Seeckt"]
+        strength: "Eight German and two Austro-Hungarian infantry divisions and one cavalry division; 107,000 men, 604 guns and 70 mortars in the area of the breakthrough*"
+      - name: "Austro-Hungarian Fourth Army"
+        color: austria-hungary
+        commanders: ["Archduke Joseph Ferdinand"]
+        strength: "Five Austro-Hungarian infantry divisions, one cavalry division and one German infantry division*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Radko Dimitriev", "Aleksei Brusilov"]
+    strength: "About 60,000 men and 150 guns in the Third Army; or almost as many as the attackers*"
+    casualties: "About 100,000 killed or wounded and 250,000 taken prisoner to 21 June; or 210,000 lost in six days near the breakthrough, 140,000 of them prisoners*"

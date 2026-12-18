@@ -1,0 +1,73 @@
+# map.yaml of section 070: the cartographer and the map auditor read it. By page id.
+rovno:
+  bbox: [23.3, 48.9, 27.6, 51.9]
+  zones: [russia-sep-1915, austria-hungary-1915, germany-1914, romania-1914, russia-occupied-1915, central-powers-occupied-sep-1915]
+  markers:
+    lutsk: { name: "Lutsk", what: "Taken 31 August, retaken by the Russians 23 September 1915", basis: sourced, rank: 2 }
+    rovno: { name: "Rovno", what: "The goal of the offensive; the attack on it fails", basis: sourced, rank: 1 }
+    styr: { name: "the Styr", what: "Brusilov's army falls back over the river, 31 August 1915", basis: sourced, why: "The marker stands on the river at Lutsk, where the claims place the crossing." }
+    dubno: { name: "Dubno", basis: sourced }
+    tarnopol-1915: { name: "Tarnopol", basis: sourced }
+  unmarked:
+    Kiev: "Conrad's hope beyond Rovno; the text names it only as a goal."
+    Galicia: "The land the offensive aimed to clear, shown by the zones."
+    Volhynia: "The region of the fighting, shown by the frame."
+    Kovel: "Falkenhayn's account of the plan passes through it; nothing on this page happens there."
+  # dubno and tarnopol-1915 are shared with the-front-at-the-end-of-1915, of another `when`: no note. The text says
+  # that the 1st Army took Dubno on 9 September and that the Russians attacked from the bridgehead at Tarnopol.
+vilna-and-dvinsk:
+  bbox: [22.8, 53.6, 28.8, 56.7]
+  zones: [russia-sep-1915, germany-1914, central-powers-occupied-sep-1915]
+  routes:
+    - id: german-cavalry-vilna-1915
+      family: germany
+      stations: [Kovno, Vilkomir, Sventsiany, Molodechno]
+      passage: "Ludendorff, My War Memories, vol. 1, the advance of 9 to 14 September 1915 (Vilkomir, Sventsiany, Molodechno)"
+      basis: reconstruction
+      why: "Ludendorff has the cavalry fight through the lake country between Vilkomir and Sventsiany, take Sventsiany on the 13th, turn towards Smorgon and Molodechno, and reach the Vilna-Molodechno-Polotzk railway near Smorgon and Vileika by the 14th; the end at Molodechno stands for that railway, as no source has the cavalry in the town. The start at Kovno is inferred from the plan to break through north-east of Kovno (070.11)."
+  markers:
+    vilna: { name: "Vilna", what: "Given up by the Russian Tenth Army, September 1915", basis: sourced, rank: 2 }
+    sventsiany: { name: "Sventsiany", what: "German cavalry breaks through the gap, 13 September 1915", basis: sourced, rank: 1 }
+    dvinsk: { name: "Dvinsk", basis: sourced, rank: 1 }
+  unmarked:
+    Kovno: "The start of the advance; the route begins there."
+    Vilkomir: "A station of the route alone."
+    Molodechno: "The railway the cavalry cut; the route ends there."
+    Novo-Sventiany: "The Vilna article's form of the cavalry's first gain; a few km from Sventsiany."
+    Jacobstadt: "Named with the Niemen Army's goal only."
+    Minsk: "Named only as the end of a railway the cavalry was to cut."
+    the Niemen: "Named only in the name of the Niemen Army."
+  # dvinsk is shared with the-front-at-the-end-of-1915, of another `when`: no note. The text tells that it held.
+the-tsar-takes-command:
+  bbox: [24.0, 52.8, 33.0, 60.3]
+  zones: [russia-sep-1915, austria-hungary-1915, germany-1914, romania-1914, russia-occupied-1915, central-powers-occupied-sep-1915]
+  markers:
+    mogilev-1915: { name: "Mogilev", what: "Stavka, where the tsar commands from 5 September 1915", basis: sourced }
+    petrograd: { name: "Petrograd", what: "The capital the tsar leaves to his ministers", basis: sourced }
+  unmarked:
+    the Caucasus: "Grand Duke Nicholas's new post lies far outside the frame; named in the text only."
+the-front-at-the-end-of-1915:
+  bbox: [20.8, 48.9, 30.8, 57.6]
+  zones: [russia-1915, austria-hungary-1915, germany-1914, romania-1914, russia-occupied-1915, central-powers-occupied-1915]
+  markers:
+    riga-1915: { name: "Riga", what: "Russian bridgehead at the north end of the line, 1915", basis: sourced }
+    dvinsk: { name: "Dvinsk", basis: sourced }
+    baranovichi-1915: { name: "Baranovichi", what: "The line runs near the town, winter 1915", basis: sourced }
+    pinsk: { name: "Pinsk", basis: sourced }
+    dubno: { name: "Dubno", basis: sourced }
+    tarnopol-1915: { name: "Tarnopol", basis: sourced }
+    kovno-1915: { name: "Kovno", what: "Seat of Ober Ost from October 1915", basis: sourced }
+  unmarked:
+    Jacobstadt: "A bridgehead of the line, between Riga and Dvinsk; named in the text only."
+    Lake Naroch: "A place of the line, named in the text; marked in 080 for its battle."
+    the Beresina: "A place of the line, named in the text only."
+    Lutsk: "On the line along the Styr; named in the text only, to keep seven icons."
+    the Styr: "The line in the south; named in the text only."
+    Courland: "One of Ober Ost's provinces, shown by the occupied zone."
+    Lithuania: "One of Ober Ost's provinces, shown by the occupied zone."
+    Suwalki: "One of Ober Ost's provinces, named in the text only."
+    Vilna: "One of Ober Ost's provinces, named in the text only; marked on vilna-and-dvinsk."
+    Grodno: "One of Ober Ost's provinces, named in the text only."
+    Bialystok: "One of Ober Ost's provinces, named in the text only."
+  # dvinsk, dubno and tarnopol-1915 are shared with pages of another `when`: no note. The text tells each place's
+  # part in the line.

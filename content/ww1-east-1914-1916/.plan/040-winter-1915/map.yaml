@@ -1,0 +1,58 @@
+carpathian-winter:
+  bbox: [21.0, 47.8, 26.6, 50.2]
+  zones: [germany-dec-1914, austria-hungary-dec-1914, russia-dec-1914, romania-1914, russia-occupied-dec-1914, central-powers-occupied-dec-1914]
+  markers:
+    lupkow-pass: { name: "Łupków Pass", what: "the west end of the front the Second Army attacked, between the Uzsok and Łupków passes", basis: sourced, why: "Rauchensteiner: Conrad insisted on attacking between the Uzsok Pass and the Łupków Pass (040.3)." }
+    uzsok-pass: { name: "Uzsok Pass", what: "the east end of that front", basis: sourced, why: "Rauchensteiner (040.3)." }
+    przemysl-relief: { name: "Przemyśl", what: "the besieged fortress the offensive set out to free", basis: sourced, why: "040.1, 040.3.", rank: 1 }
+    kolomea-1915: { name: "Kolomea", what: "taken back by Pflanzer-Baltin's army group, 18 February 1915", basis: sourced, why: "Rauchensteiner gives 18 February; the article's 16 February has no footnote (040.4)." }
+    czernowitz-1915: { name: "Czernowitz", what: "taken back by Pflanzer-Baltin's army group, February 1915", basis: sourced, why: "Rauchensteiner and Dowling (040.4)." }
+    stanislau-1915: { name: "Stanislau", what: "the goal Pflanzer-Baltin was sent on to, and where the Russian Ninth Army staff came; not taken in any source", basis: sourced, why: "Rauchensteiner (040.5) and Knox (040.6). No source that counts says it was taken: the note gives no capture." }
+  unmarked:
+    the Carpathians: "the mountains as a whole; the passes and the zones show them"
+    Hungary: "where the Russian drive of April aimed (040.13); a region, told in the text"
+    the Bukovina: "the region of Pflanzer-Baltin's attack; Czernowitz and Kolomea mark it"
+    the Pilica: "the end of Knox's count of divisions (040.11), far off the frame"
+    the Dukla Pass: "no claim names it"
+    the Verecke Pass: "no claim names it"
+winter-battle-masuria:
+  bbox: [21.3, 53.2, 23.8, 54.5]
+  zones: [germany-dec-1914, russia-dec-1914, russia-occupied-dec-1914, central-powers-occupied-dec-1914]
+  routes:
+    - id: german-1915-masuria
+      family: germany
+      stations: [Johannisburg, Lyck, Augustów]
+      passage: "Knox, With the Russian Army, ch. VI (the German attack on the Russian 10th Army, 7 February at Johannisburg); Ludendorff, My War Memories, The Winter Battle in Masuria (Lyck on the 14th, Litzmann in Augustowo); claims 040.14, 040.17"
+      basis: reconstruction
+      why: "Knox has the German attack drive the Russian 57th Division from Johannisburg on 7 February, Ludendorff has Lyck fall on the 14th and Litzmann reach Augustowo after it. The order of the three places follows their dates; the roads between are inferred, and the line shows the drive of the southern wing, not one army's road."
+  markers:
+    johannisburg-1915: { name: "Johannisburg", what: "where the German Eighth Army's attack broke in, 7 February 1915", basis: sourced, why: "Knox (040.14)." }
+    lyck-1915: { name: "Lyck", what: "held by the 3rd Siberian Corps, falls on 14 February 1915", basis: sourced, why: "Ludendorff and the article (040.17)." }
+    suwalki-1915: { name: "Suwałki", what: "taken on 16 February 1915, by the article alone", basis: sourced, why: "The article (040.17); no other source dates it." }
+    augustow-1915: { name: "Augustów", what: "reached by the Germans on 16 to 17 February 1915", basis: sourced, why: "The article and Ludendorff (040.17).", rank: 1 }
+    augustow-forest: { name: "Augustów forest", what: "where the Russian 20th Corps was surrounded and gave up, 22 February 1915", basis: reconstruction, why: "Knox and Ludendorff name the forest (040.18); the icon stands in the forest east of Augustów, since no source gives a point." }
+  unmarked:
+    East Prussia: "a region; the zones show it"
+    Insterburg: "no claim names it for this battle"
+    Grodno: "no claim names it"
+    Osowiec: "no claim names it"
+przasnysz:
+  bbox: [19.8, 52.2, 22.2, 53.5]
+  zones: [germany-dec-1914, russia-dec-1914, central-powers-occupied-dec-1914, russia-occupied-dec-1914]
+  markers:
+    przasnysz-feb-1915: { name: "Przasnysz", what: "stormed by Morgen's corps on 24 February 1915, retaken by the Russians on the 27th", basis: sourced, why: "Ludendorff, Knox and the article (040.24, 040.25)." }
+  unmarked:
+    Warsaw: "named only to place the fighting north of it"
+    the Narew: "Gallwitz's goal (040.23); the river is drawn in the base map, and a point would say less"
+    Mława: "no claim names it"
+    Ciechanów: "no claim names it"
+    Ostrołęka: "no claim names it"
+    Łomża: "no claim names it"
+fall-of-przemysl:
+  bbox: [22.4, 49.6, 23.2, 49.95]
+  zones: [austria-hungary-mar-1915, russia-1914, russia-occupied-mar-1915]
+  markers:
+    przemysl-forts: { name: "Przemyśl", what: "the fortress gives up, 22 March 1915, its guns blown up", basis: sourced, why: "Rauchensteiner, Knox and the DHM (040.35).", rank: 1 }
+    przemysl-breakout: { name: "Breakout to the east", what: "the garrison's sortie of 19 March 1915 is driven back", basis: reconstruction, why: "Rauchensteiner has Kusmanek break out to the east (040.34); no source gives the road, so the icon stands a few kilometres east of the fort ring." }
+  unmarked:
+    the Carpathians: "where the relief failed; told on the page before"

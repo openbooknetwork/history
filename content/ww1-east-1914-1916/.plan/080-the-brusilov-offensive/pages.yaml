@@ -1,0 +1,79 @@
+- id: lake-naroch
+  title: "Lake Naroch"
+  date: "18 – 30 March 1916"
+  when: 1916-03-18
+  tells: >-
+    At Joffre's request, to draw German divisions away from Verdun, the Russian Western Front attacks the German line
+    by Lake Naroch, east of Vilna, in the thaw; poorly scouted and poorly supported by its guns, the attack is stopped
+    with heavy losses and the line hardly moves.
+  rests_on: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8"]
+  markers: [lake-naroch-1916, vilna-1916, postavy-1916]
+  battles: [{ id: lake-naroch-1916, phases: false }]
+- id: lutsk
+  title: "Brusilov's plan and Lutsk"
+  date: "April – June 1916"
+  when: 1916-04
+  tells: >-
+    At the war council of April 1916 Brusilov, the new commander of the Southwestern Front, wins leave to attack on a
+    wide front with all four of his armies, the trenches dug close to the enemy's, while Evert's front is to strike
+    the main blow later; who faces whom from the Pripyat to the Romanian border, and what hangs on the attack. The
+    page stops as the bombardment starts; the fighting is the phase pages'.
+  rests_on: ["080.9", "080.10", "080.11", "080.12", "080.13", "080.14", "080.15", "080.16", "080.17", "080.18"]
+  markers: [lutsk-1916, kovel-1916, rovno-1916, czernowitz-1916]
+  battles: [{ id: lutsk-1916, phases: true }]
+- id: lutsk-the-breakthrough
+  phase_of: lutsk-1916
+  title: "Lutsk: the breakthrough"
+  date: "4 – 5 June 1916"
+  when: 1916-06-04
+  tells: >-
+    After a short, exact bombardment on 4 June Kaledin's Russian Eighth Army attacks from Olyka the Austro-Hungarian
+    Fourth Army of Archduke Joseph Ferdinand and breaks through its first lines.
+  markers: [lutsk-1916, olyka-1916]
+  battles: []
+- id: lutsk-the-fall-of-lutsk
+  phase_of: lutsk-1916
+  title: "Lutsk: the town falls"
+  date: "6 – 8 June 1916"
+  when: 1916-06-06
+  tells: >-
+    The front of the Austro-Hungarian Fourth Army collapses on 6 June and it falls back over the Styr; Lutsk is
+    taken on 7 June and Joseph Ferdinand is relieved. Austria-Hungary has called for German help, and on 8 June
+    Falkenhayn sends German divisions to Linsingen near Kovel.
+  markers: [lutsk-1916, kovel-1916]
+  battles: []
+- id: czernowitz
+  title: "Czernowitz"
+  date: "June 1916"
+  when: 1916-06-17
+  tells: >-
+    In the south Lechitsky's Russian Ninth Army breaks the Austro-Hungarian Seventh Army at Okna, crosses the Prut,
+    takes Czernowitz on 17 June and pushes on through the Bukovina towards Kolomea and the Carpathians, while
+    Alekseyev moves the Russian Third Army from Evert's front to Brusilov's.
+  rests_on: ["080.25", "080.26", "080.27", "080.28"]
+  markers: [czernowitz-1916, kolomea-1916, prut-1916]
+  battles: [{ id: czernowitz-1916, phases: false }]
+- id: baranovichi
+  title: "Baranovichi"
+  date: "2 – 9 July 1916"
+  when: 1916-07-02
+  tells: >-
+    Evert's Western Front gives up its main blow and strikes instead with Ragoza's Russian Fourth Army north of
+    Baranovichi; the attack breaks into the line where Austro-Hungarians hold it, is driven back once Germans come
+    up, and gains almost nothing, and the reserves of the northern fronts go south to Brusilov.
+  rests_on: ["080.29", "080.30", "080.31", "080.32", "080.33"]
+  markers: [baranovichi-1916]
+  battles: [{ id: baranovichi-1916, phases: false }]
+- id: kovel
+  title: "Kovel and the cost"
+  date: "28 July – September 1916"
+  when: 1916-07-28
+  tells: >-
+    The Guard and the Russian armies of the north attack across the Stokhid marshes towards Kovel and fail; further
+    south Brody and Stanislau fall, and the offensive goes on into the autumn and ends. What it won, Russia's
+    greatest feat of arms of the war, and what it cost both sides, told with the doubt of the figures, a cost that
+    fed the revolution of 1917.
+  rests_on: ["080.33", "080.34", "080.35", "080.36", "080.37", "080.38", "080.39", "080.40", "080.41", "080.42",
+    "080.43", "080.45", "080.46"]
+  markers: [kovel-1916, stokhid-1916, brody-1916, stanislau-1916]
+  battles: [{ id: kovel-1916, phases: false }]

@@ -1,0 +1,52 @@
+# battles.yaml of section 060: the fact checker and the battle agents read it. Each battle has a card alone. A count
+# that stands in a Wikipedia article is given by the author the article cites for it. The losses of the Bug–Narew
+# and Riga–Schaulen offensives (060.9, 060.15) are ruled drop and stand on no card.
+- id: bug-narew-1915
+  page: bug-and-narew
+  phases: false
+  name: "Bug–Narew offensive"
+  date: "13 July – 27 August 1915"
+  site: "the Narew, Pułtusk"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Max von Gallwitz", "Friedrich von Scholtz"]
+      strength: "German medical report, as the Wikipedia article cites it: Gallwitz's group 281,784 men and 822 guns; the Eighth Army 110,500 men"
+    - name: "Russia"
+      family: russia
+      commanders: ["Mikhail Alekseyev", "Alexander Litvinov", "Alexei Churin", "Vladimir Smirnov"]
+      strength: "Nelipovich, as the Wikipedia article cites him: the First Army 378,095 men and the Twelfth Army 212,082"
+  outcome: "German victory: the Narew line is broken, but the Russian armies draw back east without being cut off"
+- id: riga-schaulen-1915
+  page: riga-schaulen
+  phases: false
+  name: "Riga–Schaulen offensive"
+  date: "14 July – 28 August 1915"
+  site: "Shavli"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Otto von Below"]
+      strength: "Reichsarchiv, as the Wikipedia article cites it: the Army of the Niemen 158,905 men and 600 guns"
+    - name: "Russia"
+      family: russia
+      commanders: ["Pavel Plehve"]
+      strength: "Nelipovich, as the Wikipedia article cites him: the Fifth Army 217,041 men"
+  outcome: "German victory: most of Courland and Lithuania taken, but not Riga or the far bank of the Dvina"
+- id: novogeorgievsk-1915
+  page: novogeorgievsk
+  phases: false
+  name: "Siege of Novogeorgievsk"
+  date: "10 – 20 August 1915"
+  site: "Novogeorgievsk"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Hans von Beseler"]
+      strength: "Ludendorff: mainly Landsturm and Landwehr, with the heaviest Austro-Hungarian howitzers"
+    - name: "Russia"
+      family: russia
+      commanders: ["Nikolai Bobyr"]
+      strength: "Ludendorff: a garrison of about 80,000; Nelipovich, as the Wikipedia article cites him: 1,027 officers and 90,214 soldiers"
+      casualties: "The whole garrison taken. Falkenhayn: 85,000 prisoners and 700 guns; Nelipovich, as the Wikipedia article cites him: 1,500 officers, up to 90,000 soldiers and 1,640 guns"
+  outcome: "German victory: the fortress gives up with its whole garrison"

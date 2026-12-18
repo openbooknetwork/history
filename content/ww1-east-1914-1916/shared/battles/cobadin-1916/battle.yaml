@@ -1,0 +1,37 @@
+lnglat: [28.232, 44.065]
+name: "First Battle of Cobadin"
+date: "17 – 19 September 1916"
+result: "Romanian and Russian success: the Central Powers halt their advance until mid-October"
+source: https://en.wikipedia.org/wiki/Dobruja_Campaign
+default_language: en
+images: [dobruja-front-1916]
+families:
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Army of the Dobruja"
+    color: romania
+    commanders: []
+    forces:
+      - name: "Romanian divisions"
+        color: romania
+        commanders: []
+      - name: "Russian divisions"
+        color: russia
+        commanders: []
+  - name: "Central Powers"
+    color: bulgaria
+    commanders: ["August von Mackensen"]
+    forces:
+      - name: "Bulgarian Third Army"
+        color: bulgaria
+        commanders: ["Stefan Toshev"]
+      - name: "German troops"
+        color: germany
+        commanders: []
+      - name: "Ottoman VI Corps"
+        color: ottoman
+        commanders: []

@@ -1,0 +1,86 @@
+# Markers that pages of different `when` share have a label and no note: allenstein, hohenstein, neidenburg,
+# soldau, tannenberg, usdau (East Prussia, 26 to 29 August) and san-sep (Galicia, 3 and 16 September).
+# The Tannenberg phase pages are the battle plan's (battles/tannenberg-1914.yaml); this file holds no entry for them.
+tannenberg:
+  bbox: [19.4, 52.9, 21.6, 54.1]
+  zones: [germany-1914, russia-1914]
+  routes:
+    - id: second-army-aug-1914
+      family: russia
+      stations: [Neidenburg, Lahna, Hohenstein]
+      passage: "Wikipedia, Battle of Tannenberg, 'Prelude: 17–22 August'"
+      basis: sourced
+      why: "020.1: Samsonov ordered the XV Corps from the Neidenburg front towards Hohenstein on 22 August, and it pushed the German XX Corps out of Lahna on the 23rd."
+  markers:
+    ortelsburg: { name: Ortelsburg, what: "Taken by the Russian VI Corps, August 1914", basis: sourced }
+    soldau: { name: Soldau, basis: sourced }
+    neidenburg: { name: Neidenburg, basis: sourced }
+    bischofsburg: { name: Bischofsburg, what: "The Russian VI Corps sent here, apart, 24 August 1914", basis: sourced }
+    allenstein: { name: Allenstein, basis: sourced, rank: 2 }
+    tannenberg: { name: Tannenberg, basis: sourced, rank: 1 }
+  unmarked:
+    Hohenstein: "The XV Corps' goal, drawn as the last station of the route; its icon would stand on Tannenberg, a few kilometres away, and the phase pages mark it."
+    Deutsch-Eylau: "Where the German I Corps left its trains (020.4); the I Corps' place in the line is the phase pages', and a seventh icon with the card would pass the limit."
+    Osterode: "Named only as Samsonov's goal in the quarrel with Zhilinsky (020.3)."
+    Seeburg: "Named only as Zhilinsky's goal in the quarrel with Samsonov (020.3)."
+    Lahna: "A station of the route; the text names it, the icon is not needed."
+    East Prussia: "The province the page's frame shows whole in its south; the zone germany-1914 draws it."
+    Gumbinnen: "The battle of section 010, named as what came before; it lies outside the frame."
+first-masurian-lakes:
+  bbox: [20.6, 53.6, 22.9, 54.9]
+  zones: [germany-1914, russia-1914]
+  routes:
+    - id: german-flank-sep-1914
+      family: germany
+      stations: [Lötzen, Widminnen, Lyck]
+      passage: "Ludendorff, My War Memories, vol. 1, 'The Battle of the Masurian Lakes'; Wikipedia, First Battle of the Masurian Lakes, 'Battle'"
+      basis: sourced
+      why: "020.22: the I and XVII Corps went round the southern flank through and east of the lakes, by Lötzen and Widminnen and towards Lyck."
+  markers:
+    masurian-lakes-sep: { name: the Masurian Lakes, what: "German corps pass through the lakes, 7 to 9 September 1914", basis: sourced }
+    allenburg: { name: Allenburg, what: "On the Russian First Army's line, early September 1914", basis: sourced }
+    widminnen: { name: Widminnen, what: "The German I Corps takes up to 1,000 prisoners, September 1914", basis: sourced }
+    lyck: { name: Lyck, what: "German corps strike towards it, September 1914", basis: sourced }
+    goldap-sep: { name: Goldap, what: "Taken by the German I Reserve Corps, 10 September 1914", basis: sourced }
+    insterburg-sep: { name: Insterburg, what: "The German I Reserve Corps advances on it, September 1914", basis: sourced }
+  unmarked:
+    the Deime: "The north end of the Russian line, a river; the text names it, and Allenburg marks the line."
+    Wehlau: "On the Russian line between the Deime and Allenburg; a name in the text."
+    Gerdauen: "On the Russian line; a name in the text."
+    Angerburg: "On the Russian line at the north end of the lakes; a name in the text."
+    Lötzen: "The first station of the German route; the lakes' marker stands beside it."
+    the Pregel: "Named by Ludendorff for the line the Germans held in front; a name in the text."
+    Lake Mauer: "The south end of the line the Germans held in front; the lakes' marker stands for it."
+    Osowiec: "Where Ludendorff has more Russian divisions assembling; a name in the text at most."
+    East Prussia: "The province the frame shows; the zone germany-1914 draws it."
+    Tannenberg: "The battle before, named in the opening line; it lies outside the frame."
+rawa:
+  bbox: [22.2, 49.5, 24.5, 51.0]
+  zones: [austria-hungary-sep-1914, russia-1914, russia-occupied-sep-1914]
+  routes:
+    - id: fifth-army-sep-1914
+      family: russia
+      stations: [Komarów, Rawa Ruska]
+      passage: "Walsh, 'The Russian Army and the Conduct of Operations in 1914', on Rawa; Wikipedia, Battle of Rawa, 'Battle'"
+      basis: sourced
+      why: "020.28: Plehve's corps advanced from Komarów and moved south-west into the rear of the Austro-Hungarian Fourth Army at Rawa Ruska."
+  markers:
+    rawa-ruska: { name: Rawa Ruska, what: "The Russian Fifth Army reaches the Austro-Hungarian rear, September 1914", basis: sourced }
+    lemberg-sep: { name: Lemberg, what: "Taken by the Russian Third Army, 3 September 1914", basis: sourced }
+    komarow-sep: { name: Komarów, what: "The Russian Fifth Army sets out from here, 4 September 1914", basis: sourced }
+    niemirow: { name: Niemirów, what: "Right of the Austro-Hungarian Fourth Army, facing south, 5 September 1914", basis: sourced }
+    san-sep: { name: the San, basis: sourced }
+  unmarked:
+    Przemyśl: "On the San; the next page marks it, where the fortress is left alone."
+    Galicia: "A province, drawn by the zones austria-hungary-sep-1914 and russia-occupied-sep-1914."
+przemysl-besieged:
+  bbox: [20.2, 49.3, 23.5, 50.5]
+  zones: [austria-hungary-late-sep-1914, russia-1914, russia-occupied-late-sep-1914]
+  markers:
+    przemysl-sep: { name: Przemyśl, what: "The fortress left to hold out alone, 16 September 1914", basis: sourced, rank: 2 }
+    san-sep: { name: the San, basis: sourced }
+    dunajec: { name: the Dunajec, what: "The Austro-Hungarian armies go back to it, September 1914", basis: sourced }
+    biala: { name: the Biała, what: "The Austro-Hungarian armies go back to it, September 1914", basis: sourced }
+    jaroslau: { name: Jaroslau, what: "Taken by Plehve; Przemyśl's railway cut, September 1914", basis: sourced }
+  unmarked:
+    Kraków: "Named by Knox as the far end of Przemyśl's railway; a name in the text at most."

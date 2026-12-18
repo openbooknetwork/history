@@ -1,0 +1,17 @@
+lnglat: [23.62, 50.23]
+name: "Battle of Rawa"
+date: "3–11 September 1914"
+result: "Russian victory; the Austro-Hungarian armies go back behind the San"
+source: https://en.wikipedia.org/wiki/Battle_of_Rawa
+default_language: en
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+images: [rawa-1914-plehve-portrait]
+sides:
+  - name: "Russia"
+    color: russia
+    commanders: ["Nikolai Ruzsky", "Pavel Plehve"]
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Franz Conrad von Hötzendorf", "Moritz von Auffenberg"]

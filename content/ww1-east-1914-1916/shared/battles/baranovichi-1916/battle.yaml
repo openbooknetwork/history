@@ -1,0 +1,24 @@
+lnglat: [26.0, 53.25]
+name: "Baranovichi offensive"
+date: "2 – 9 July 1916"
+result: "German victory"
+source: https://en.wikipedia.org/wiki/Baranovichi_offensive
+images: [alexander-ragoza]
+default_language: en
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Russian Fourth Army"
+    color: russia
+    commanders: ["Alexander Ragoza"]
+    casualties: "About 80,000*"
+  - name: "Central Powers"
+    color: germany
+    forces:
+      - name: "Germany"
+        color: germany
+        commanders: ["Remus von Woyrsch"]
+      - name: "Austro-Hungarian XII Corps"
+        color: austria-hungary

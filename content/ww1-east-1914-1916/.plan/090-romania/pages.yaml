@@ -1,0 +1,57 @@
+- id: romania-enters-the-war
+  title: "Romania Crosses the Carpathians"
+  date: "27 August – 16 October 1916"
+  when: 1916-08-27
+  tells: "Romania declares war on Austria-Hungary and three armies cross the passes into Transylvania; on 29 August Hindenburg takes Falkenhayn's place as chief of the German general staff; the German Ninth Army of Falkenhayn and the Austro-Hungarian First Army strike back, and by mid-October, or 25 October by one account, the Romanians are back at the passes."
+  rests_on: ["090.1", "090.2", "090.4", "090.5", "090.6", "090.7", "090.8", "090.9", "090.10", "090.11", "090.12",
+    "090.17"]
+  markers: [bucharest, brasov, sibiu, transylvania]
+  battles: [{ id: transylvania-1916, phases: false }]
+- id: turtucaia
+  title: "The Fall of Turtucaia"
+  date: "2 – 6 September 1916"
+  when: 1916-09-02
+  tells: "Bulgarian and German troops storm the Romanian fortress of Turtucaia on the Danube; the dates on which Bulgaria and the Ottomans declared war on Romania are told as disputed."
+  rests_on: ["090.2", "090.3", "090.13", "090.15", "090.16", "090.17"]
+  markers: [turtucaia, danube]
+  battles: [{ id: turtucaia-1916, phases: false }]
+- id: cobadin
+  title: "Halted at Cobadin"
+  date: "17 September – 5 October 1916"
+  when: 1916-09-17
+  tells: "Mackensen's army of Bulgarians, Germans and Ottomans marches into the Dobruja and is halted at Cobadin on 19 September by Romanians and Russians; from 29 September to 5 October a Romanian crossing of the Danube at Flămânda fails."
+  rests_on: ["090.15", "090.16", "090.18", "090.19", "090.20"]
+  markers: [cobadin, rasova, tuzla, dobruja, flamanda, constanta]
+  battles: [{ id: cobadin-1916, phases: false }]
+- id: constanta-falls
+  title: "Constanța and the Railway"
+  date: "19 – 25 October 1916"
+  when: 1916-10-19
+  tells: "Mackensen attacks again in the Dobruja, breaks the line at Cobadin and takes the port of Constanța and the railway from it to Cernavodă."
+  rests_on: ["090.15", "090.21", "090.22"]
+  markers: [constanta-taken, cernavoda, cobadin, dobruja]
+  battles: []
+- id: the-jiu
+  title: "Through the Jiu Valley"
+  date: "November 1916"
+  when: 1916-11-10
+  tells: "Falkenhayn's Ninth Army, stopped in the passes in October, comes through the mountains by the valley of the Jiu on 10 or 11 November, wins at Târgu Jiu on 17 November, takes Craiova on 21 November and goes down into the plain of Wallachia."
+  rests_on: ["090.8", "090.23", "090.24", "090.25"]
+  markers: [jiu-valley, targu-jiu, craiova, wallachia]
+  battles: [{ id: jiu-1916, phases: false }]
+- id: the-arges
+  title: "The Argeș and Bucharest"
+  date: "1 – 6 December 1916"
+  when: 1916-12-01
+  tells: "The Romanian army fights its last battle before the capital on the Argeș, from 1 to 3 December, and loses; Bucharest and Ploiești are taken on 6 December."
+  rests_on: ["090.8", "090.26", "090.27", "090.28", "090.29", "090.30", "090.31", "090.32"]
+  markers: [arges, zimnicea, bucharest-taken, ploiesti]
+  battles: [{ id: arges-1916, phases: false }]
+- id: to-moldavia
+  title: "Back to Moldavia"
+  date: "December 1916 – January 1917"
+  when: 1916-12-07
+  tells: "The Romanian army goes back to Moldavia and holds the Siret beside the Russians; the front at the end of 1916 runs from Riga to the Black Sea; by the Act of 5 November the two emperors had promised a kingdom of Poland."
+  rests_on: ["090.32", "090.33", "090.34", "090.35", "090.36"]
+  markers: [siret, focsani, braila, moldavia]
+  battles: []

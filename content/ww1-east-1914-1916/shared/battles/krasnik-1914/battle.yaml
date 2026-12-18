@@ -1,0 +1,19 @@
+lnglat: [22.217, 50.933]
+name: "Battle of Kraśnik"
+date: "23 – 25 August 1914"
+result: "Austro-Hungarian victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Kra%C5%9Bnik
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [viktor-dankl]
+sides:
+  - name: "Austro-Hungarian First Army"
+    color: austria-hungary
+    commanders: ["Viktor Dankl"]
+    casualties: "About 15,000*"
+  - name: "Russian Fourth Army"
+    color: russia
+    commanders: ["Anton von Saltza"]
+    casualties: "About 25,000, 6,000 of them prisoners*"

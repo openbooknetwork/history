@@ -1,0 +1,18 @@
+lnglat: [23.48, 50.63]
+name: "Battle of Komarów"
+date: "26 August – 2 September 1914"
+result: "Austro-Hungarian victory; the Russian Fifth Army escapes encirclement"
+source: https://en.wikipedia.org/wiki/Battle_of_Komar%C3%B3w_(1914)
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [moritz-von-auffenberg]
+sides:
+  - name: "Austro-Hungarian Fourth Army"
+    color: austria-hungary
+    commanders: ["Moritz von Auffenberg"]
+  - name: "Russian Fifth Army"
+    color: russia
+    commanders: ["Pavel Plehve"]
+    casualties: "About 30,000 to 31 August; over 20,000 or 10,000 taken prisoner, and 150 guns*"

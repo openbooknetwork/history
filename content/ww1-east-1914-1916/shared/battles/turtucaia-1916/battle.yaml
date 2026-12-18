@@ -1,0 +1,25 @@
+lnglat: [26.6167, 44.05]
+name: "Battle of Turtucaia"
+date: "2 – 6 September 1916"
+result: "Bulgarian and German victory: the fortress surrenders on 6 September"
+source: https://en.wikipedia.org/wiki/Battle_of_Turtucaia
+default_language: en
+images: [turtucaia-fortress-1916]
+families:
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+sides:
+  - name: "Central Powers"
+    color: bulgaria
+    commanders: []
+    forces:
+      - name: "Bulgarian Third Army"
+        color: bulgaria
+        commanders: ["Stefan Toshev"]
+      - name: "German detachment"
+        color: germany
+        commanders: []
+  - name: "Romania"
+    color: romania
+    commanders: []

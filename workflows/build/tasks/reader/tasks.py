@@ -1,6 +1,6 @@
 """The task of the reader, who reads the built story in order on a phone, as someone who does not know the history."""
 
-from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, Quiet, SelfChecked, TypesComputed
 from story.reviews import review_context, reviewer_passed
 from story.task import StoryTask
 from winslow import Reviewer
@@ -27,7 +27,7 @@ class ReadStory(Reviewer, StoryTask):
     # a map, a battle or an image. It names no type of a text, so no reviewer's fix of a text asks it again.
     content_types = ("fact", "wording")
     dependencies = (*PRODUCERS, *SECTION_REVIEWERS, EditStory)
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
     success_constraints = (TypesComputed, SelfChecked)
 
     def can_check(self):

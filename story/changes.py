@@ -24,6 +24,7 @@ import hashlib
 import json
 import os
 import re
+import time
 from pathlib import Path
 
 import yaml
@@ -116,6 +117,16 @@ def _read(path):
             yield name, clean(text) if file.suffix == ".md" else text
         else:
             yield name, "sha256:" + hashlib.sha256(file.read_bytes()).hexdigest()
+
+
+def age(fingerprint, now=None):
+    """The seconds since the snapshot of a fingerprint was saved, which is since a check first saw the work as it
+    stands: None where none was saved. A work that comes back to an earlier version has that version's age."""
+    file = SNAPSHOTS / f"{fingerprint}.json"
+    try:
+        return (time.time() if now is None else now) - file.stat().st_mtime
+    except OSError:
+        return None
 
 
 def load(fingerprint):

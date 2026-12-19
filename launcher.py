@@ -8,9 +8,10 @@ own, which ends when its work is done. Run from the root of the repository, with
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
 agent name that has a task in ACTION_REQUIRED and no agent at work. A role's tools and model are those of its file
-in .claude/agents/. The launcher ends when no task asks for work and no agent is at work, and prints what is left. An
-agent whose tasks ask for the same thing after two runs is started no more: a person looks at it. Nor is an agent
-that was started `--starts` times, six by default, for one task that still asks: it trades one fault for another.
+in .claude/agents/. The launcher ends when no task asks for work, no agent is at work and no review waits for its
+work to be quiet (story.constraints.Quiet), and prints what is left. An agent whose tasks ask for the same thing
+after two runs is started no more: a person looks at it. Nor is an agent that was started `--starts` times, six by
+default, for one task that still asks: it trades one fault for another.
 
 An agent's dispatch carries its task keys and what Winslow asked of each task that asks, so the agent starts its
 first task without asking Winslow. Each agent's result is a file of its own in .winslow/local/agents/, named by the
@@ -351,7 +352,11 @@ class Launcher:
         capped = [name for name in asking
                   if name not in stuck and name not in started and self.capped(name, asking[name])]
         # a run this round can open a gate the round checked before it, so a round with a run is never the last
-        if not failed and not self.agents and not self.running() and set(asking) <= {*stuck, *capped}:
+        # a review that waits for its work to be quiet (story.constraints.Quiet) starts by itself
+        waits = any(o["status"] == "BLOCKED" and (o.get("signal_context") or {}).get("quiet_in")
+                    for o in outcomes.values())
+        if (not failed and not waits and not self.agents and not self.running()
+                and set(asking) <= {*stuck, *capped}):
             counts = Counter(o["status"] for o in outcomes.values())
             print("done:", dict(counts), flush=True)
             for name in stuck:

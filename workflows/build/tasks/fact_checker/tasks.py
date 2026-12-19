@@ -2,7 +2,7 @@
 ones whose `section` is its own. And its seat of the whole story, last in the build."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, Quiet, SelfChecked, TypesComputed
 from story.disk import ROOT
 from story.reviews import SAME, depended, review_context, reviewer_passed, section_base
 from story.task import StoryTask, TypesByStory
@@ -24,7 +24,7 @@ class CheckTexts(TypesByStory, Reviewer, SectionTask):
     # A fact changed by the section's own two reviewers: a change of a later compartment does not ask it again.
     content_types = ("section-fact",)
     dependencies = WriteTexts
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
     success_constraints = (TypesComputed, SelfChecked)
 
     def agent_context(self):
@@ -39,7 +39,7 @@ class CheckImages(Reviewer, SectionTask):
     agent_name = "fact-checker-{section}"
     dependencies = FindImages
     eligibility_constraints = ImagesFound
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
     success_constraints = TypesComputed
 
     def agent_context(self):
@@ -59,7 +59,7 @@ class ReviseFacts(TypesByStory, Reviewer, StoryTask):
     content_types = ("section-fact", "story-fact", "revise-fact")
     # The story auditor by its name: its module reads this one.
     dependencies = (WriteTexts, "AuditStory")
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
     success_constraints = (TypesComputed, SelfChecked)
 
     def is_eligible(self):

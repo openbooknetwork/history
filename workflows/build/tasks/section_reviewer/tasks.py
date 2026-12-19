@@ -2,7 +2,7 @@
 And its seat of the whole story, last in the build."""
 
 from story import changes
-from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, Quiet, SelfChecked, TypesComputed
 from story.reviews import SAME, depended, review_context, reviewer_passed, section_base
 from story.task import StoryTask, TypesByStory
 from winslow import Reviewer
@@ -24,7 +24,7 @@ class ReviewTexts(TypesByStory, Reviewer, SectionTask):
     max_reviews = 12
     content_types = ("section-fact", "section-wording")
     dependencies = (WriteTexts, CheckTexts)
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
     success_constraints = (TypesComputed, SelfChecked)
 
     def can_check(self):
@@ -49,7 +49,7 @@ class ReviseWording(TypesByStory, Reviewer, StoryTask):
     content_types = changes.TEXT_TYPES
     # The story auditor by its name: its module reads this one.
     dependencies = (WriteTexts, ReviseFacts, "AuditStory")
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
     success_constraints = (TypesComputed, SelfChecked)
 
     def is_eligible(self):

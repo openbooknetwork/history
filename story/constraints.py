@@ -3,8 +3,10 @@
 import functools
 
 from winslow import Constraint, ConstraintType
+from winslow.exceptions import ReviewCycleError
+from winslow.review.state import ReviewState
 
-from . import asks, rules
+from . import asks, changes, reviews, rules
 from .claims import Claims, read_from
 from .disk import ROOT, first
 from .fullplan import section_plan_lacks
@@ -52,6 +54,38 @@ class SectionPlanned(Constraint):
 # (winslow.review.files, the index of a folder), and a file written in place leaves the stamp as it was.
 MOVE_IN = ("write each file anew beside the old one and `mv` it over the old one, inside the round's folder: a file "
            "changed in place is not read again")
+
+
+# The seconds a producer's work stands as it is before a review of it starts.
+QUIET = 300
+
+
+class Quiet(Constraint):
+    """Of a reviewer: each work it is asked to review has stood as it is for QUIET seconds. A reviewer that fixes
+    a work changes it during its run and names the type of its change only in its round, at the end. In between
+    the change has no type, and a change with no type asks every reviewer. So a review waits until the work is
+    quiet, and by then the round is there and its type says who is asked. The wait only delays a review: a round
+    that comes later still leaves the change untyped, as before. The age of a work is the age of its snapshot.
+    The signal carries `quiet_in`, the seconds left, and the launcher does not end while a task waits so."""
+
+    valid_types = ConstraintType.CHECKABILITY
+
+    def apply(self, task):
+        if not QUIET:
+            return True
+        try:
+            asked = {review.producer for review in task.review_states() if review.state is ReviewState.REVIEW}
+        except ReviewCycleError:
+            return True
+        for producer in reviews.reviewed(task):
+            if producer.identity_key not in asked:
+                continue
+            age = changes.age(producer.review_fingerprint())
+            if age is not None and 0 <= age < QUIET:
+                left = int(QUIET - age) + 1
+                self.reject(f"the work of {producer.get_name()} changed {int(age)} s ago: its review waits until "
+                            f"it has stood for {QUIET // 60} minutes", context={"quiet_in": left})
+        return True
 
 
 class TypesComputed(Constraint):

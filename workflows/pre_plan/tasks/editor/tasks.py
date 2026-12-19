@@ -1,6 +1,6 @@
 """The tasks of the editor, who reads the sections of a story together."""
 
-from story.constraints import BriefAgreed, BriefSliced, stands
+from story.constraints import BriefAgreed, BriefSliced, Quiet, stands
 from story.reviews import review_context
 from story.task import StoryTask
 from winslow import Reviewer
@@ -16,7 +16,7 @@ class ReviewPageLists(Reviewer, StoryTask):
     groups = "editor"
     agent_name = "editor"
     dependencies = WritePageList
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten, stands("brief"), stands("page-list"))
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet, PageListsWritten, stands("brief"), stands("page-list"))
 
     def agent_context(self):
         return {

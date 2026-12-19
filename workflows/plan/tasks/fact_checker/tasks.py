@@ -1,7 +1,7 @@
 """The tasks of the fact-checker, one for each section: a fact-checker takes the one whose `section` is its own."""
 
 from story import rules
-from story.constraints import BriefAgreed, BriefSliced, SectionPlanned, stands
+from story.constraints import BriefAgreed, BriefSliced, Quiet, SectionPlanned, stands
 from story.disk import first
 from story.reviews import review_context
 from winslow import Reviewer
@@ -21,7 +21,7 @@ class CheckPlan(Reviewer, SectionTask):
     agent_name = "fact-checker-{section}"
     max_reviews = 5
     dependencies = (WritePlan, WriteBattlePlan)
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned, stands("brief"),
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet, PageListAgreed, SectionPlanned, stands("brief"),
                                 stands("rulings"), stands("plan"), stands("battle-plan"))
 
     def depends_on(self, task):

@@ -1,6 +1,6 @@
 """The task of the story auditor, who reads the finished story as its reader meets it, against the sources."""
 
-from story.constraints import BriefAgreed, BriefSliced, SelfChecked, TypesComputed
+from story.constraints import BriefAgreed, BriefSliced, Quiet, SelfChecked, TypesComputed
 from story.reviews import review_context, reviewer_passed
 from story.task import StoryTask, TypesByStory
 from winslow import Reviewer
@@ -29,7 +29,7 @@ class AuditStory(TypesByStory, Reviewer, StoryTask):
     # section's reviewers or by the story's.
     content_types = ("fact", "geometry", "section-fact", "story-fact")
     dependencies = (*PRODUCERS, *SECTION_REVIEWERS, EditStory, ReadStory)
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, Quiet)
     success_constraints = (TypesComputed, SelfChecked)
 
     def can_check(self):

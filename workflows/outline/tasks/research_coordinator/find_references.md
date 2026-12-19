@@ -14,7 +14,7 @@
 
 ## Writes
 
-One address a line, with the author and the work after a `#`, as in `wikipedia.urls`:
+One address a line, with the author and the work after a `#`, as in `wikipedia.urls`. No address stands twice:
 
 ```
 https://sourcebooks.web.fordham.edu/halsall/source/joanofarc.asp  # Joan's letter to the English, March 1429
@@ -28,4 +28,4 @@ catalogue entry or a search result.
 
 ## Done
 
-The check passes at ten sources or more. Winslow fetches them in the next task.
+The check passes at ten sources or more, each line in its form. Winslow fetches them in the next task.

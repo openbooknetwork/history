@@ -14,6 +14,9 @@ The context gives the section's `pages.yaml` under `pages`, and the rest of the 
 - `content/<story>/.plan/map-design.yaml`, the entry of each zone the pages list.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - `text.yaml`, where a fact you find wrong may stand too, in the page's `account`.
+- `notes` of the context, where it stands: what the checks of the battle plans note and fail nothing for, such as
+  the count of reconstructed moves of a phase, and a commander written one or two letters off a form of the names.
+  Judge each.
 - These sections of the guides: the standing of a claim and the basis of a drawing, the sides of a card, and how a
   review is written.
 

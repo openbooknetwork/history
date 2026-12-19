@@ -24,7 +24,7 @@ zone from it.
         years: "1420 to 1449"
         basis: "By provinces and towns, with no line: the conquest of 1417 to 1419."
         claims: ["010.31", "010.33"]     # the claims it rests on
-        reconstruction: "true"           # where no source gives the line and the zone is inferred
+        reconstruction: true             # where no source gives the line and the zone is inferred
         shared: normandy-1420            # a zone of content/shared/zones/ that covers the same land, where one does
         sections: ["010", "020"]
         pages: { "020": ["the-voices"] } # where a section uses the zone on some of its pages only
@@ -157,9 +157,9 @@ class MapDesign:
             if not known:
                 lacks.append("`claims`, a list of ids of claims of the story, or [] for a reconstruction")
             elif not claims and zone.get("reconstruction") != "true":
-                lacks.append("a claim it rests on, or `reconstruction: \"true\"` where no source gives its line")
+                lacks.append("a claim it rests on, or `reconstruction: true` where no source gives its line")
         if "reconstruction" in zone and zone["reconstruction"] not in ("true", "false"):
-            lacks.append("`reconstruction` as \"true\" or \"false\"")
+            lacks.append("`reconstruction` as true or false")
         shared = zone.get("shared")
         folder = isinstance(shared, str) and NAME.fullmatch(shared) and (self.shared / shared).is_dir()
         if "shared" in zone and not folder:

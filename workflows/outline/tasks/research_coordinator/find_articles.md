@@ -13,7 +13,8 @@ each campaign, each battle, and each ruler and commander the brief names.
 
 ## Writes
 
-One address a line, with what the article is after a `#`. A line that starts with `#` is a heading or a comment:
+One address a line, with what the article is after a `#`. Each address is a Wikipedia article and starts with
+`http`, and none stands twice. A line that starts with `#` is a heading or a comment:
 
 ```
 # The whole story
@@ -22,4 +23,4 @@ https://en.wikipedia.org/wiki/Alexander_the_Great  # the king, his life and camp
 
 ## Done
 
-The check passes at five articles or more. Winslow fetches them in the next task.
+The check passes at five articles or more, each line in its form. Winslow fetches them in the next task.

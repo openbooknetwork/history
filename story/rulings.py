@@ -12,6 +12,10 @@ with its reason. A person writes them, or the agent that stands in for one.
       - claim: "060.4"
         ruling: doubt         # tell, doubt or drop
         reason: The siege makes no sense without it, and no book gives the number.
+    battles:                  # a battle whose phases the sources do not carry as the brief gives them
+      - battle: rawa-1914
+        ruling: no-phases     # the battle keeps a card alone; or keep-phases, or fewer-phases with `pages`
+        reason: No file gives the positions of both sides.
     brief:
       agreed: 3f9a1c...       # what stands for the brief as it was agreed
     page-lists:
@@ -59,6 +63,14 @@ class Rulings:
             for entry in self.entries("thin-claims")
             if entry.get("ruling") in (rulings or THIN) and entry.get("reason")
         }
+
+    def no_phases(self, battle):
+        """True where a ruling `no-phases` with a reason leaves a battle of the brief with phases a card alone: it
+        has no plan of its own and no phase page, and its card is its section coordinator's."""
+        return any(
+            entry.get("battle") == battle and entry.get("ruling") == "no-phases" and entry.get("reason")
+            for entry in self.entries("battles")
+        )
 
     def agrees(self, value, part="brief"):
         """True when a part of the story as it is now is the one that was agreed: the brief, or the page lists

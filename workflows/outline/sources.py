@@ -36,6 +36,16 @@ BLOCK = re.compile(
 HIDDEN = re.compile(r"<(script|style|noscript|svg|template|nav|footer|form)\b[\s\S]*?</\1>", re.IGNORECASE)
 BROWSER = "Mozilla/5.0 (compatible; history sources)"  # some sites refuse a client that names no browser
 THIN = 400  # a page with less text than this is an error page or a login wall
+# O16: the marks of a bot check, which a site sends in place of the page. The list grows with each one met. A mark
+# counts on a short page alone, so that an article which names the word is not refused: the wall of joan-of-arc was
+# some 550 characters (content/joan-of-arc/.plan/run/notes.md).
+WALLS = ("Anubis",)
+WALL = 2000
+
+
+def bot_wall(text):
+    """The mark of a bot check that a fetched text holds, or nothing where it is the page asked for."""
+    return next((mark for mark in WALLS if mark.lower() in text.lower()), None) if len(text) < WALL else None
 PAUSE = 0.3  # stays inside Wikipedia's rate limits
 
 
@@ -111,9 +121,12 @@ def page(address):
 
 
 class Sources:
-    """One list of a story's sources and its folder. It holds no state: every answer is read from the disk."""
+    """One list of a story's sources and its folder. Every answer is read from the disk. The one thing it keeps is
+    `failed`: each address its own last fetch could not get, with the reason, so that the task which fetched says
+    which address it is and does not fetch it again in every round (`refused`)."""
 
     def __init__(self, story, name, least):
+        self.failed = {}
         self.name = f"{name}.urls"
         self.urls = story / self.name
         self.folder = story / f".{name}"
@@ -146,6 +159,18 @@ class Sources:
         """The addresses that have no file in the folder."""
         return [address for address in self.addresses if not self.file(address).is_file()]
 
+    def by_hand(self, address):
+        """The time a page of an address was saved from a browser, as the `.html` beside its file, or nothing."""
+        file = self.file(address).with_suffix(".html")
+        return file.stat().st_mtime_ns if file.is_file() else None
+
+    @property
+    def refused(self):
+        """The addresses with no file that a fetch of this object tried and could not get, each with the reason. An
+        address whose page was saved by hand since then is not among them: the next fetch reads that page."""
+        kept = {address: self.failed.get(address) for address in self.missing}
+        return {address: one[0] for address, one in kept.items() if one and one[1] == self.by_hand(address)}
+
     @cached_property
     def agent(self):
         """Wikimedia asks for a contact in the user agent: the book's title and its repository, from site.yaml."""
@@ -174,6 +199,8 @@ class Sources:
         text = page_text(raw) if re.search(r"<html|<body|<!doctype html", raw, re.IGNORECASE) else raw.strip()
         if len(text) < THIN:
             raise ValueError(f"the page gave {len(text)} characters of text")
+        if bot_wall(text):
+            raise ValueError(f"the page is a bot check, by its mark `{bot_wall(text)}`, and not the page asked for")
         file.write_text(f"{address}\n\n{text}\n")
 
     def fetch(self, log):
@@ -183,7 +210,9 @@ class Sources:
             file = self.file(address)
             try:
                 self.article(address, file) if ADDRESS.match(address) else self.other(address, file)
+                self.failed.pop(address, None)
                 log(f"fetched {file.name}")
             except Exception as error:
+                self.failed[address] = (str(error), self.by_hand(address))
                 log(f"FAILED {address}: {error}")
             time.sleep(PAUSE)

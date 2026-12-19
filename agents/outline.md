@@ -12,7 +12,8 @@ written:
    page.
 2. A page tells one battle at most, and shows its card. Two battles get two pages, also in one region and one month.
    Phase pages go only to battles whose sources give positions and movements, and only to the battles that decided the
-   war. A battle has two or three phase pages as a rule, and five at most. A battle that ran for months is told as
+   war. A battle has two or three phase pages as a rule, and five at most. The brief gives each such battle its count,
+   and a section's count of pages holds its phase pages. A battle that ran for months is told as
    several battles, one for each stage, each with its own page, card and phases, as the opening of the Somme, its ridge
    and its September offensive are.
 3. Group the pages into chapters of three to eight pages.
@@ -37,4 +38,7 @@ and the user has agreed the count. Agents build exactly the pages of their chapt
 Pages run in time order. A story has no flashback: no page starts before the page ahead of it, within a chapter
 or from one chapter to the next. Where a later chapter needs an earlier state of the map, such as an empire
 before a campaign into it, that page goes where its date puts it, or the later page shows the state at its own
-date. Every page sets `when`, and the build's order check then holds the rule.
+date. Every page sets `when`, and the build's order check then holds the rule. The brief holds it first, for the
+sections: each entry of `brief.yaml` names the `when` of its first and of its last page, and no section starts
+before the last page of the section ahead. The page lists hold it next: a section's first and last page have the two
+dates of its entry.

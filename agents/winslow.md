@@ -41,10 +41,12 @@ Both return a batch id. `batch` with the session and that id gives each task of 
 - **`ACTION_REQUIRED`.** The work is yours. Read the file that `signal_context.instructions` names, do the
   work, then `check_tasks` on the task.
 - **`FAILED`.** The work is Winslow's. `run_tasks` on the task. Where it is still `FAILED`, act on its message
-  and its context, and run it again.
+  and its context, and run it again. A fetch that could not get an address leaves its task `BLOCKED`, with each
+  address and the reason in its message: the task's file says what to do with them.
 - **`BLOCKED`.** A task before it is not done. Do that one first. Where it is not yours, stop and report. A
   review task that is `BLOCKED` with "waiting for producers" or "a producer has open failures" stops: that work
-  is another agent's.
+  is another agent's. So does a task that "does not stand", which waits on the writer of the file it names, and a
+  task of yours that "waits on" an ask, which waits on the answer: `agents/making.md` says what an ask is.
 
 The message says what is missing, as a count where there are many things. The context holds the things counted,
 and the file of instructions under `instructions`. Beside the task's own keys, a context may hold `failures`, the

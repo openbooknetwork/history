@@ -1,9 +1,11 @@
-"""The tasks of the overseer: `!g overseer` selects them. Here the overseer agrees the page lists. A person gives
-the ruling, or the agent that stands in for one, and `.plan/rulings.yaml` keeps it.
+"""The tasks of the overseer: `!g overseer` selects them. Here the overseer agrees the page lists, and answers
+what a section coordinator asks of the brief. A person gives the ruling, or the agent that stands in for one, and
+`.plan/rulings.yaml` keeps it.
 """
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, stands, validated
 from story.reviews import depended, reviewer_passed
+from story.tasks.asks import AnswerAsksTask
 
 from ...constraints import PageListsWritten
 from story.task import StoryTask
@@ -16,7 +18,8 @@ class AgreePageLists(StoryTask):
     groups = "overseer"
     agent_name = "overseer"
     dependencies = ReviewPageLists
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListsWritten, stands("brief"), stands("page-list"))
+    success_constraints = validated("rulings")
 
     def can_check(self):
         passed = reviewer_passed(depended(self, ReviewPageLists))
@@ -36,3 +39,13 @@ class AgreePageLists(StoryTask):
                 context={"instructions": self.instructions, "page-lists": value, "counts": counts},
             )
         return True
+
+
+class AnswerBriefAsks(AnswerAsksTask):
+    """No ask of a section coordinator on the brief waits for the overseer's answer. The brief is not changed here:
+    the overseer answers that it stands, or that the outline must run again."""
+
+    groups = "overseer"
+    agent_name = "overseer"
+    role = "overseer"
+    validations = ("page-list",)

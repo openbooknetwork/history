@@ -4,12 +4,13 @@ own, which ends when its work is done. Run from the root of the repository, with
 
     uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"
     uv run python launcher.py <workflow> <story> [--session <id>] [--every 20] [--most 8] [--dry-run]
-                              [--images later] [--note <line>] [--rulings <line>]
+                              [--images later] [--note <line>] [--rulings <line>] [--starts 6]
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
 agent name that has a task in ACTION_REQUIRED and no agent at work. A role's tools and model are those of its file
 in .claude/agents/. The launcher ends when no task asks for work and no agent is at work, and prints what is left. An
-agent whose tasks ask for the same thing after two runs is started no more: a person looks at it.
+agent whose tasks ask for the same thing after two runs is started no more: a person looks at it. Nor is an agent
+that was started `--starts` times, six by default, for one task that still asks: it trades one fault for another.
 
 An agent's dispatch carries its task keys and what Winslow asked of each task that asks, so the agent starts its
 first task without asking Winslow. Each agent's result is a file of its own in .winslow/local/agents/, named by the
@@ -54,6 +55,8 @@ REVIEWS = Path(".winslow/local/reviews")
 # Where Winslow keeps the manifest of each open session.
 SESSIONS = Path(".winslow/local/state/open")
 TRIES = 2
+# The most starts of one agent name for one task that still asks, in one run of the launcher.
+STARTS = 6
 # The most bytes of a dispatch's asks: Linux allows about 128 KB for one argument of a command.
 CAP = 60_000
 TOO_LONG = "too long: check this task"
@@ -153,7 +156,7 @@ def round_folders(namespace, keys):
 
 
 class Launcher:
-    def __init__(self, call, workflow, story, session, dry, note, most=None, alone=(), rulings=None):
+    def __init__(self, call, workflow, story, session, dry, note, most=None, alone=(), rulings=None, starts=STARTS):
         self.call, self.story, self.session, self.dry, self.note = call, story, session, dry, note
         # a line for the overseer's agent alone, such as who gives the rulings: another agent that read it would rule
         self.rulings = rulings
@@ -167,6 +170,8 @@ class Launcher:
         self.folder = None        # the workflow's folder under the reviews, once the session's manifest gives it
         self.tried = Counter()   # runs of an agent name while its tasks asked the same thing
         self.asked = {}          # what an agent name's tasks asked when its last run started
+        self.starts = starts     # the most starts of an agent name for one task that still asks
+        self.begun = Counter()   # the starts of an agent name for each task that asked, by the name and the key
         self.agents = {}         # each agent name at work: its process, the file of its result, and its start
 
     async def batch(self, tool, keys):
@@ -312,7 +317,7 @@ class Launcher:
         if failed and not self.dry:
             outcomes |= await self.batch("run_tasks", failed)
         ended = self.ended()
-        asking, sent, begun = {}, {}, set()
+        asking, sent, begun, started = {}, {}, set(), set()
         for key, o in outcomes.items():
             name = tasks[key].get("agent_name")
             if o["status"] == "ACTION_REQUIRED" and name:
@@ -334,23 +339,36 @@ class Launcher:
             begun.add(role)
             same = self.asked.get(name) == asks
             self.tried[name] = self.tried[name] + 1 if same else 1
-            if self.tried[name] > TRIES:
+            if self.tried[name] > TRIES or self.capped(name, asks):
                 continue
             self.asked[name] = asks
+            self.begun.update((name, key) for key, *_ in asks)
+            started.add(name)
             keys = [task["key"] for task in roster if task.get("agent_name") == name]
             self.start(name, tasks[asks[0][0]], keys, sent[name], checked)
         stuck = [name for name in asking if self.tried[name] > TRIES]
+        # an agent started in this round has its last start still to work
+        capped = [name for name in asking
+                  if name not in stuck and name not in started and self.capped(name, asking[name])]
         # a run this round can open a gate the round checked before it, so a round with a run is never the last
-        if not failed and not self.agents and not self.running() and set(asking) <= set(stuck):
+        if not failed and not self.agents and not self.running() and set(asking) <= {*stuck, *capped}:
             counts = Counter(o["status"] for o in outcomes.values())
             print("done:", dict(counts), flush=True)
             for name in stuck:
                 print(f"{name} asks the same after {TRIES} sessions: {[ask[:2] for ask in asking[name]]}", flush=True)
+            for name in capped:
+                print(f"{name} still asks after {self.starts} sessions for one task: "
+                      f"{[ask[:2] for ask in asking[name]]}", flush=True)
             for key, o in outcomes.items():
                 if o["status"] in ("BLOCKED", "ERROR"):
                     print(f"{o['status']} {key}: {o.get('signal_message')}", flush=True)
             return False
         return True
+
+    def capped(self, name, asks):
+        """True where an agent name was started the most times for one of the tasks that ask now: an agent that
+        trades one fault for another asks a new thing each time, so the rule of the same ask never ends it."""
+        return any(self.begun[name, key] >= self.starts for key, *_ in asks)
 
 
 IMAGES_LATER = ("The images of this story are found later, in another build: no image is searched, placed or judged "
@@ -391,6 +409,8 @@ async def main():
     parser.add_argument("--note", help="a line every agent gets in its dispatch")
     parser.add_argument("--rulings", help="a line the overseer's agent alone gets, such as who gives the rulings")
     parser.add_argument("--most", type=int, help="the most agents at work at once; by default no limit")
+    parser.add_argument("--starts", type=int, default=STARTS,
+                        help="the most starts of one agent for one task that still asks")
     parser.add_argument("--images", choices=["find", "later"],
                         help="for a new session of `build`: `later` builds the story with its placeholders")
     parser.add_argument("--alone", action="append", default=[], metavar="ROLE",
@@ -419,7 +439,7 @@ async def main():
                                   f"{'later' if later else 'now'}, as it was started", flush=True)
                         note = with_images(args.note, later)
                         launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, note, args.most,
-                                            args.alone, args.rulings)
+                                            args.alone, args.rulings, args.starts)
                     launcher.call = call
                     while await launcher.round() and not args.dry_run:
                         await asyncio.sleep(args.every)

@@ -1,6 +1,8 @@
 """The tasks of the fact-checker, one for each section: a fact-checker takes the one whose `section` is its own."""
 
-from story.constraints import BriefAgreed, BriefSliced, SectionPlanned
+from story import rules
+from story.constraints import BriefAgreed, BriefSliced, SectionPlanned, stands
+from story.disk import first
 from story.reviews import review_context
 from winslow import Reviewer
 
@@ -19,12 +21,16 @@ class CheckPlan(Reviewer, SectionTask):
     agent_name = "fact-checker-{section}"
     max_reviews = 5
     dependencies = (WritePlan, WriteBattlePlan)
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, SectionPlanned, stands("brief"),
+                                stands("rulings"), stands("plan"), stands("battle-plan"))
 
     def depends_on(self, task):
         return getattr(task, "section", None) == self.section
 
     def agent_context(self):
         # The file of each plan in a round is named by the identity key of the task that writes it.
-        return {"instructions": self.instructions, **self.files(),
+        # What the validations of the section's battle plans note and fail nothing for: a commander near a form of
+        # the names, the reconstructed moves of a phase.
+        notes = [note for found in rules.each("battle-plan", self.story, self.section) for note in found.notes]
+        return {"instructions": self.instructions, **self.files(), **({"notes": first(notes)} if notes else {}),
                 **review_context(self, lambda p: getattr(p, "battle", "section"))}

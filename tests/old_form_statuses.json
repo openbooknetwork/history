@@ -1,0 +1,1646 @@
+{
+ "expedition-of-the-thousand": {
+  "outline": {
+   "agree-brief-a6096083": [
+    "COMPLETED",
+    null
+   ],
+   "agree-coverage-6133e77e": [
+    "COMPLETED",
+    null
+   ],
+   "fetch-articles-38cc6d6e": [
+    "FAILED",
+    "85 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "fetch-references-fcd79f58": [
+    "FAILED",
+    "34 sources of references.urls are not in .references/"
+   ],
+   "find-articles-f6883a02": [
+    "COMPLETED",
+    null
+   ],
+   "find-references-75552d33": [
+    "BLOCKED",
+    "85 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "settle-brief-eabdb1ae": [
+    "COMPLETED",
+    null
+   ],
+   "slice-brief-3405f846": [
+    "COMPLETED PREVIOUSLY",
+    null
+   ],
+   "write-brief-9b8cf0f2": [
+    "COMPLETED",
+    null
+   ],
+   "write-rules-648b29c2": [
+    "COMPLETED",
+    null
+   ],
+   "write-source-map-052dcd1f": [
+    "BLOCKED",
+    "85 articles of wikipedia.urls are not in .wikipedia/"
+   ]
+  },
+  "plan": {
+   "agree-thin-claims-43ab401a": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "apply-map-815a8c57": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "check-plan-0620363c": [
+    "BLOCKED",
+    "waiting for producers: write-plan (030) (BLOCKED), write-battle-plan (030, palermo-1860) (BLOCKED)"
+   ],
+   "check-plan-3745b028": [
+    "BLOCKED",
+    "waiting for producers: write-plan (060) (BLOCKED), write-battle-plan (060, volturno-1860) (BLOCKED)"
+   ],
+   "check-plan-78c82ba9": [
+    "BLOCKED",
+    "waiting for producers: write-plan (040) (BLOCKED)"
+   ],
+   "check-plan-e32dbafd": [
+    "BLOCKED",
+    "waiting for producers: write-plan (020) (BLOCKED), write-battle-plan (020, calatafimi-1860) (BLOCKED)"
+   ],
+   "check-plan-f3281408": [
+    "BLOCKED",
+    "waiting for producers: write-plan (010) (BLOCKED)"
+   ],
+   "check-plan-f749b9fb": [
+    "BLOCKED",
+    "waiting for producers: write-plan (050) (BLOCKED)"
+   ],
+   "decide-names-0936a609": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "design-map-58e2b985": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "name-battle-people-73beb8f5": [
+    "ACTION REQUIRED",
+    "commanders of the battle plans that the names do not name: 2"
+   ],
+   "review-claims-1db0ebc0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (050) (ACTION REQUIRED)"
+   ],
+   "review-claims-2250858a": [
+    "BLOCKED",
+    "waiting for producers: write-claims (010) (ACTION REQUIRED)"
+   ],
+   "review-claims-7639098c": [
+    "BLOCKED",
+    "waiting for producers: write-claims (040) (ACTION REQUIRED)"
+   ],
+   "review-claims-79e6aacc": [
+    "BLOCKED",
+    "waiting for producers: write-claims (020) (ACTION REQUIRED)"
+   ],
+   "review-claims-8ed57773": [
+    "BLOCKED",
+    "waiting for producers: write-claims (060) (ACTION REQUIRED)"
+   ],
+   "review-claims-f1b295c0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (030) (ACTION REQUIRED)"
+   ],
+   "write-battle-plan-43f251dd": [
+    "BLOCKED",
+    "the plan of the section 030 is not whole"
+   ],
+   "write-battle-plan-4a09fc73": [
+    "BLOCKED",
+    "the plan of the section 060 is not whole"
+   ],
+   "write-battle-plan-8f1e88de": [
+    "BLOCKED",
+    "the plan of the section 020 is not whole"
+   ],
+   "write-claims-2e6d32fc": [
+    "ACTION REQUIRED",
+    "the claims of the section 050 lack: a fetched file, by its name alone, (108 times)"
+   ],
+   "write-claims-4a882c3d": [
+    "ACTION REQUIRED",
+    "the claims of the section 030 lack: a fetched file, by its name alone, (173 times)"
+   ],
+   "write-claims-540348bd": [
+    "ACTION REQUIRED",
+    "the claims of the section 020 lack: a fetched file, by its name alone, (101 times)"
+   ],
+   "write-claims-8bf512ed": [
+    "ACTION REQUIRED",
+    "the claims of the section 060 lack: a fetched file, by its name alone, (141 times)"
+   ],
+   "write-claims-92dee522": [
+    "ACTION REQUIRED",
+    "the claims of the section 010 lack: a fetched file, by its name alone, (103 times)"
+   ],
+   "write-claims-c7e71029": [
+    "ACTION REQUIRED",
+    "the claims of the section 040 lack: a fetched file, by its name alone, (117 times)"
+   ],
+   "write-plan-7691afd0": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-91b72a9a": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-ab8ee92c": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-c772edfe": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-d8b9b199": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-fe0a0822": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ]
+  },
+  "pre-plan": {
+   "agree-page-lists-cb73f970": [
+    "BLOCKED",
+    "the last review of the page lists has not passed"
+   ],
+   "review-page-lists-fb6365cd": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "write-page-list-7120c55b": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a7d5c3eb": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a8b18dce": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-ab569706": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-d2d4bfc2": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-fa090a7a": [
+    "COMPLETED",
+    null
+   ]
+  }
+ },
+ "genpei-war": {
+  "build": {
+   "audit-battle-0e131ab8": [
+    "BLOCKED",
+    "waiting for producers: build-battle (060, dan-no-ura-1185) (ACTION REQUIRED)"
+   ],
+   "audit-battle-a3301552": [
+    "BLOCKED",
+    "waiting for producers: build-battle (050, ichi-no-tani-1184) (ACTION REQUIRED)"
+   ],
+   "audit-maps-26ef0227": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (030) (BLOCKED)"
+   ],
+   "audit-maps-819b4ba4": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (040) (BLOCKED)"
+   ],
+   "audit-maps-868b9f97": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (060) (BLOCKED)"
+   ],
+   "audit-maps-97af1145": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (070) (BLOCKED)"
+   ],
+   "audit-maps-9d54920b": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (020) (BLOCKED)"
+   ],
+   "audit-maps-b037ff26": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (010) (BLOCKED)"
+   ],
+   "audit-maps-fd79b4ef": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (050) (BLOCKED)"
+   ],
+   "audit-story-f7209041": [
+    "BLOCKED",
+    "waiting for producers: draw-zones (ACTION REQUIRED), draw-maps (010) (BLOCKED), draw-maps (020) (BLOCKED), draw-maps (030) (BLOCKED), draw-maps (040) (BLOCKED), draw-maps (050) (BLOCKED), draw-maps (060) (BLOCKED), draw-maps (070) (BLOCKED), build-battle (050, ichi-no-tani-1184) (ACTION REQUIRED), build-battle (060, dan-no-ura-1185) (ACTION REQUIRED), find-images (010) (ACTION REQUIRED), find-images (020) (ACTION REQUIRED), find-images (030) (ACTION REQUIRED), find-images (040) (ACTION REQUIRED), find-images (050) (ACTION REQUIRED), find-images (060) (ACTION REQUIRED), find-images (070) (ACTION REQUIRED)"
+   ],
+   "audit-zones-c8266302": [
+    "BLOCKED",
+    "waiting for producers: draw-zones (ACTION REQUIRED)"
+   ],
+   "build-battle-cd5889eb": [
+    "ACTION REQUIRED",
+    "the battle dan-no-ura-1185 lacks: a run of the generator that ends well, not"
+   ],
+   "build-battle-f5189511": [
+    "ACTION REQUIRED",
+    "the battle ichi-no-tani-1184 lacks: a run of the generator that ends well, not"
+   ],
+   "check-images-06e39e70": [
+    "BLOCKED",
+    "waiting for producers: find-images (060) (ACTION REQUIRED)"
+   ],
+   "check-images-136ca99f": [
+    "BLOCKED",
+    "waiting for producers: find-images (040) (ACTION REQUIRED)"
+   ],
+   "check-images-18bdc255": [
+    "BLOCKED",
+    "waiting for producers: find-images (010) (ACTION REQUIRED)"
+   ],
+   "check-images-5e66d497": [
+    "BLOCKED",
+    "waiting for producers: find-images (030) (ACTION REQUIRED)"
+   ],
+   "check-images-80055d34": [
+    "BLOCKED",
+    "waiting for producers: find-images (050) (ACTION REQUIRED)"
+   ],
+   "check-images-915192a8": [
+    "BLOCKED",
+    "waiting for producers: find-images (070) (ACTION REQUIRED)"
+   ],
+   "check-images-cb624456": [
+    "BLOCKED",
+    "waiting for producers: find-images (020) (ACTION REQUIRED)"
+   ],
+   "check-texts-00a60bc3": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-1da4fca1": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-2a8c33f5": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-5e2338af": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-6e78a83c": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-80b457b5": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-a4b361b0": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "draw-maps-35b77b12": [
+    "BLOCKED",
+    "the plan of the section 030 is not whole"
+   ],
+   "draw-maps-42bbc30e": [
+    "BLOCKED",
+    "the plan of the section 050 is not whole"
+   ],
+   "draw-maps-4f628b39": [
+    "BLOCKED",
+    "the plan of the section 010 is not whole"
+   ],
+   "draw-maps-60e17549": [
+    "BLOCKED",
+    "the plan of the section 020 is not whole"
+   ],
+   "draw-maps-7d2bc1f1": [
+    "BLOCKED",
+    "the plan of the section 060 is not whole"
+   ],
+   "draw-maps-b8415f8a": [
+    "BLOCKED",
+    "the plan of the section 040 is not whole"
+   ],
+   "draw-maps-bddfed04": [
+    "BLOCKED",
+    "the plan of the section 070 is not whole"
+   ],
+   "draw-zones-c8455587": [
+    "ACTION REQUIRED",
+    "the zones lack: a run of the zone generator that ends well, not: }  Node.js v26.13.1"
+   ],
+   "edit-story-1ca49c0a": [
+    "BLOCKED",
+    "waiting for producers: build-battle (050, ichi-no-tani-1184) (ACTION REQUIRED), build-battle (060, dan-no-ura-1185) (ACTION REQUIRED)"
+   ],
+   "export-plan-2ab6f5c2": [
+    "BLOCKED",
+    "the claims of 7 sections are not whole"
+   ],
+   "find-images-0b715879": [
+    "ACTION REQUIRED",
+    "the images of the section 070 lack: the image: its file (12 times)"
+   ],
+   "find-images-2b37d71f": [
+    "ACTION REQUIRED",
+    "the images of the section 020 lack: the image: its file (9 times)"
+   ],
+   "find-images-36a790f6": [
+    "ACTION REQUIRED",
+    "the images of the section 010 lack: the image: its file (7 times)"
+   ],
+   "find-images-a358c174": [
+    "ACTION REQUIRED",
+    "the images of the section 040 lack: the image: its file (4 times)"
+   ],
+   "find-images-b1bd9a36": [
+    "ACTION REQUIRED",
+    "the images of the section 050 lack: the image: its file (8 times)"
+   ],
+   "find-images-dc4b47fc": [
+    "ACTION REQUIRED",
+    "the images of the section 060 lack: the image: its file (7 times)"
+   ],
+   "find-images-f3167560": [
+    "ACTION REQUIRED",
+    "the images of the section 030 lack: the image: its file (10 times)"
+   ],
+   "list-story-69db2741": [
+    "BLOCKED",
+    "waits for 1 reviews of the story to pass"
+   ],
+   "place-images-8170e7e7": [
+    "BLOCKED",
+    "waits for 31 reviews of the sections to pass"
+   ],
+   "read-story-acf4e7a7": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (010) (BLOCKED), draw-maps (020) (BLOCKED), draw-maps (030) (BLOCKED), draw-maps (040) (BLOCKED), draw-maps (050) (BLOCKED), draw-maps (060) (BLOCKED), draw-maps (070) (BLOCKED), build-battle (050, ichi-no-tani-1184) (ACTION REQUIRED), build-battle (060, dan-no-ura-1185) (ACTION REQUIRED), find-images (010) (ACTION REQUIRED), find-images (020) (ACTION REQUIRED), find-images (030) (ACTION REQUIRED), find-images (040) (ACTION REQUIRED), find-images (050) (ACTION REQUIRED), find-images (060) (ACTION REQUIRED), find-images (070) (ACTION REQUIRED)"
+   ],
+   "review-texts-27c3923e": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 060 to pass"
+   ],
+   "review-texts-305e8105": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 050 to pass"
+   ],
+   "review-texts-4d6f052e": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 030 to pass"
+   ],
+   "review-texts-93f72a64": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 010 to pass"
+   ],
+   "review-texts-9eacaae8": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 040 to pass"
+   ],
+   "review-texts-cedca740": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 020 to pass"
+   ],
+   "review-texts-fbfa8666": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 070 to pass"
+   ],
+   "revise-facts-4c7133c9": [
+    "SKIPPED",
+    null
+   ],
+   "revise-wording-a92e70e3": [
+    "SKIPPED",
+    null
+   ],
+   "share-zones-8c16206a": [
+    "COMPLETED PREVIOUSLY",
+    null
+   ],
+   "write-texts-0dc776c4": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-19dd1438": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-88607c84": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-8b0a71dc": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-990f29ba": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-a7017546": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-df76e19e": [
+    "COMPLETED",
+    null
+   ]
+  },
+  "outline": {
+   "agree-brief-a6096083": [
+    "COMPLETED",
+    null
+   ],
+   "agree-coverage-6133e77e": [
+    "COMPLETED",
+    null
+   ],
+   "fetch-articles-38cc6d6e": [
+    "FAILED",
+    "103 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "fetch-references-fcd79f58": [
+    "FAILED",
+    "17 sources of references.urls are not in .references/"
+   ],
+   "find-articles-f6883a02": [
+    "COMPLETED",
+    null
+   ],
+   "find-references-75552d33": [
+    "BLOCKED",
+    "103 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "settle-brief-eabdb1ae": [
+    "COMPLETED",
+    null
+   ],
+   "slice-brief-3405f846": [
+    "COMPLETED PREVIOUSLY",
+    null
+   ],
+   "write-brief-9b8cf0f2": [
+    "COMPLETED",
+    null
+   ],
+   "write-rules-648b29c2": [
+    "COMPLETED",
+    null
+   ],
+   "write-source-map-052dcd1f": [
+    "BLOCKED",
+    "103 articles of wikipedia.urls are not in .wikipedia/"
+   ]
+  },
+  "plan": {
+   "agree-thin-claims-43ab401a": [
+    "BLOCKED",
+    "the claims of 7 sections are not whole with a passed review"
+   ],
+   "apply-map-815a8c57": [
+    "BLOCKED",
+    "the claims of 7 sections are not whole with a passed review"
+   ],
+   "check-plan-0620363c": [
+    "BLOCKED",
+    "waiting for producers: write-plan (030) (BLOCKED)"
+   ],
+   "check-plan-3745b028": [
+    "BLOCKED",
+    "waiting for producers: write-plan (060) (BLOCKED), write-battle-plan (060, dan-no-ura-1185) (BLOCKED)"
+   ],
+   "check-plan-78c82ba9": [
+    "BLOCKED",
+    "waiting for producers: write-plan (040) (BLOCKED)"
+   ],
+   "check-plan-a82baf1f": [
+    "BLOCKED",
+    "waiting for producers: write-plan (070) (BLOCKED)"
+   ],
+   "check-plan-e32dbafd": [
+    "BLOCKED",
+    "waiting for producers: write-plan (020) (BLOCKED)"
+   ],
+   "check-plan-f3281408": [
+    "BLOCKED",
+    "waiting for producers: write-plan (010) (BLOCKED)"
+   ],
+   "check-plan-f749b9fb": [
+    "BLOCKED",
+    "waiting for producers: write-plan (050) (BLOCKED), write-battle-plan (050, ichi-no-tani-1184) (BLOCKED)"
+   ],
+   "decide-names-0936a609": [
+    "BLOCKED",
+    "the claims of 7 sections are not whole with a passed review"
+   ],
+   "design-map-58e2b985": [
+    "BLOCKED",
+    "the claims of 7 sections are not whole with a passed review"
+   ],
+   "name-battle-people-73beb8f5": [
+    "COMPLETED",
+    null
+   ],
+   "review-claims-1db0ebc0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (050) (ACTION REQUIRED)"
+   ],
+   "review-claims-2250858a": [
+    "BLOCKED",
+    "waiting for producers: write-claims (010) (ACTION REQUIRED)"
+   ],
+   "review-claims-7639098c": [
+    "BLOCKED",
+    "waiting for producers: write-claims (040) (ACTION REQUIRED)"
+   ],
+   "review-claims-79e6aacc": [
+    "BLOCKED",
+    "waiting for producers: write-claims (020) (ACTION REQUIRED)"
+   ],
+   "review-claims-8ed57773": [
+    "BLOCKED",
+    "waiting for producers: write-claims (060) (ACTION REQUIRED)"
+   ],
+   "review-claims-c9a8f562": [
+    "BLOCKED",
+    "waiting for producers: write-claims (070) (ACTION REQUIRED)"
+   ],
+   "review-claims-f1b295c0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (030) (ACTION REQUIRED)"
+   ],
+   "write-battle-plan-76f340e2": [
+    "BLOCKED",
+    "the plan of the section 060 is not whole"
+   ],
+   "write-battle-plan-94c241c5": [
+    "BLOCKED",
+    "the plan of the section 050 is not whole"
+   ],
+   "write-claims-2e6d32fc": [
+    "ACTION REQUIRED",
+    "the claims of the section 050 lack: a fetched file, by its name alone, (77 times)"
+   ],
+   "write-claims-4a882c3d": [
+    "ACTION REQUIRED",
+    "the claims of the section 030 lack: a fetched file, by its name alone, (122 times)"
+   ],
+   "write-claims-540348bd": [
+    "ACTION REQUIRED",
+    "the claims of the section 020 lack: a fetched file, by its name alone, (111 times)"
+   ],
+   "write-claims-8bf512ed": [
+    "ACTION REQUIRED",
+    "the claims of the section 060 lack: a fetched file, by its name alone, (121 times)"
+   ],
+   "write-claims-92dee522": [
+    "ACTION REQUIRED",
+    "the claims of the section 010 lack: a fetched file, by its name alone, (108 times)"
+   ],
+   "write-claims-a51cddf6": [
+    "ACTION REQUIRED",
+    "the claims of the section 070 lack: a fetched file, by its name alone, (140 times)"
+   ],
+   "write-claims-c7e71029": [
+    "ACTION REQUIRED",
+    "the claims of the section 040 lack: a fetched file, by its name alone, (81 times)"
+   ],
+   "write-plan-0893a052": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-7691afd0": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-91b72a9a": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-ab8ee92c": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-c772edfe": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-d8b9b199": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-fe0a0822": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ]
+  },
+  "pre-plan": {
+   "agree-page-lists-cb73f970": [
+    "BLOCKED",
+    "the last review of the page lists has not passed"
+   ],
+   "review-page-lists-fb6365cd": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "write-page-list-7120c55b": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a7d5c3eb": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a8b18dce": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-ab569706": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-d2d4bfc2": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-dc7e9afe": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-fa090a7a": [
+    "COMPLETED",
+    null
+   ]
+  }
+ },
+ "texas-revolution": {
+  "build": {
+   "audit-battle-141c3d76": [
+    "BLOCKED",
+    "waiting for producers: build-battle (060, san-jacinto-1836) (ACTION REQUIRED)"
+   ],
+   "audit-battle-420fab71": [
+    "BLOCKED",
+    "waiting for producers: build-battle (020, bexar-1835) (ACTION REQUIRED)"
+   ],
+   "audit-battle-7995c017": [
+    "BLOCKED",
+    "waiting for producers: build-battle (030, alamo-1836) (ACTION REQUIRED)"
+   ],
+   "audit-maps-26ef0227": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (030) (BLOCKED)"
+   ],
+   "audit-maps-819b4ba4": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (040) (BLOCKED)"
+   ],
+   "audit-maps-868b9f97": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (060) (BLOCKED)"
+   ],
+   "audit-maps-9d54920b": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (020) (BLOCKED)"
+   ],
+   "audit-maps-b037ff26": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (010) (BLOCKED)"
+   ],
+   "audit-maps-fd79b4ef": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (050) (BLOCKED)"
+   ],
+   "audit-story-f7209041": [
+    "BLOCKED",
+    "waiting for producers: draw-zones (ACTION REQUIRED), draw-maps (010) (BLOCKED), draw-maps (020) (BLOCKED), draw-maps (030) (BLOCKED), draw-maps (040) (BLOCKED), draw-maps (050) (BLOCKED), draw-maps (060) (BLOCKED), build-battle (020, bexar-1835) (ACTION REQUIRED), build-battle (030, alamo-1836) (ACTION REQUIRED), build-battle (060, san-jacinto-1836) (ACTION REQUIRED), find-images (010) (ACTION REQUIRED), find-images (020) (ACTION REQUIRED), find-images (030) (ACTION REQUIRED), find-images (040) (ACTION REQUIRED), find-images (050) (ACTION REQUIRED), find-images (060) (ACTION REQUIRED)"
+   ],
+   "audit-zones-c8266302": [
+    "BLOCKED",
+    "waiting for producers: draw-zones (ACTION REQUIRED)"
+   ],
+   "build-battle-4546b673": [
+    "ACTION REQUIRED",
+    "the battle san-jacinto-1836 lacks: a run of the generator that ends well, not"
+   ],
+   "build-battle-a32efb89": [
+    "ACTION REQUIRED",
+    "the battle alamo-1836 lacks: a run of the generator that ends well, not"
+   ],
+   "build-battle-d76d9bb4": [
+    "ACTION REQUIRED",
+    "the battle bexar-1835 lacks: a run of the generator that ends well, not"
+   ],
+   "check-images-06e39e70": [
+    "BLOCKED",
+    "waiting for producers: find-images (060) (ACTION REQUIRED)"
+   ],
+   "check-images-136ca99f": [
+    "BLOCKED",
+    "waiting for producers: find-images (040) (ACTION REQUIRED)"
+   ],
+   "check-images-18bdc255": [
+    "BLOCKED",
+    "waiting for producers: find-images (010) (ACTION REQUIRED)"
+   ],
+   "check-images-5e66d497": [
+    "BLOCKED",
+    "waiting for producers: find-images (030) (ACTION REQUIRED)"
+   ],
+   "check-images-80055d34": [
+    "BLOCKED",
+    "waiting for producers: find-images (050) (ACTION REQUIRED)"
+   ],
+   "check-images-cb624456": [
+    "BLOCKED",
+    "waiting for producers: find-images (020) (ACTION REQUIRED)"
+   ],
+   "check-texts-00a60bc3": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-1da4fca1": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-2a8c33f5": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-5e2338af": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-80b457b5": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "check-texts-a4b361b0": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "draw-maps-35b77b12": [
+    "BLOCKED",
+    "the plan of the section 030 is not whole"
+   ],
+   "draw-maps-42bbc30e": [
+    "BLOCKED",
+    "the plan of the section 050 is not whole"
+   ],
+   "draw-maps-4f628b39": [
+    "BLOCKED",
+    "the plan of the section 010 is not whole"
+   ],
+   "draw-maps-60e17549": [
+    "BLOCKED",
+    "the plan of the section 020 is not whole"
+   ],
+   "draw-maps-7d2bc1f1": [
+    "BLOCKED",
+    "the plan of the section 060 is not whole"
+   ],
+   "draw-maps-b8415f8a": [
+    "BLOCKED",
+    "the plan of the section 040 is not whole"
+   ],
+   "draw-zones-c8455587": [
+    "ACTION REQUIRED",
+    "the zones lack: a run of the zone generator that ends well, not: }  Node.js v26.13.1"
+   ],
+   "edit-story-1ca49c0a": [
+    "BLOCKED",
+    "waiting for producers: build-battle (020, bexar-1835) (ACTION REQUIRED), build-battle (030, alamo-1836) (ACTION REQUIRED), build-battle (060, san-jacinto-1836) (ACTION REQUIRED)"
+   ],
+   "export-plan-2ab6f5c2": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole"
+   ],
+   "find-images-2b37d71f": [
+    "ACTION REQUIRED",
+    "the images of the section 020 lack: the image: its file (10 times)"
+   ],
+   "find-images-36a790f6": [
+    "ACTION REQUIRED",
+    "the images of the section 010 lack: the image: its file (7 times)"
+   ],
+   "find-images-a358c174": [
+    "ACTION REQUIRED",
+    "the images of the section 040 lack: the image: its file (7 times)"
+   ],
+   "find-images-b1bd9a36": [
+    "ACTION REQUIRED",
+    "the images of the section 050 lack: the image: its file (8 times)"
+   ],
+   "find-images-dc4b47fc": [
+    "ACTION REQUIRED",
+    "the images of the section 060 lack: the image: its file (7 times)"
+   ],
+   "find-images-f3167560": [
+    "ACTION REQUIRED",
+    "the images of the section 030 lack: the image: its file (14 times)"
+   ],
+   "list-story-69db2741": [
+    "BLOCKED",
+    "waits for 3 reviews of the story to pass"
+   ],
+   "place-images-8170e7e7": [
+    "BLOCKED",
+    "waits for 28 reviews of the sections to pass"
+   ],
+   "read-story-acf4e7a7": [
+    "BLOCKED",
+    "waiting for producers: draw-maps (010) (BLOCKED), draw-maps (020) (BLOCKED), draw-maps (030) (BLOCKED), draw-maps (040) (BLOCKED), draw-maps (050) (BLOCKED), draw-maps (060) (BLOCKED), build-battle (020, bexar-1835) (ACTION REQUIRED), build-battle (030, alamo-1836) (ACTION REQUIRED), build-battle (060, san-jacinto-1836) (ACTION REQUIRED), find-images (010) (ACTION REQUIRED), find-images (020) (ACTION REQUIRED), find-images (030) (ACTION REQUIRED), find-images (040) (ACTION REQUIRED), find-images (050) (ACTION REQUIRED), find-images (060) (ACTION REQUIRED)"
+   ],
+   "review-texts-27c3923e": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 060 to pass"
+   ],
+   "review-texts-305e8105": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 050 to pass"
+   ],
+   "review-texts-4d6f052e": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 030 to pass"
+   ],
+   "review-texts-93f72a64": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 010 to pass"
+   ],
+   "review-texts-9eacaae8": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 040 to pass"
+   ],
+   "review-texts-cedca740": [
+    "BLOCKED",
+    "waits for the fact check of the texts of the section 020 to pass"
+   ],
+   "revise-facts-4c7133c9": [
+    "BLOCKED",
+    "waits for the story audit to pass"
+   ],
+   "revise-wording-a92e70e3": [
+    "BLOCKED",
+    "waits for the story audit to pass"
+   ],
+   "share-zones-8c16206a": [
+    "COMPLETED PREVIOUSLY",
+    null
+   ],
+   "write-texts-0dc776c4": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-88607c84": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-8b0a71dc": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-990f29ba": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-a7017546": [
+    "COMPLETED",
+    null
+   ],
+   "write-texts-df76e19e": [
+    "COMPLETED",
+    null
+   ]
+  },
+  "outline": {
+   "agree-brief-a6096083": [
+    "BLOCKED",
+    "the source map lacks: sources.md: a row under `## Works`"
+   ],
+   "agree-coverage-6133e77e": [
+    "BLOCKED",
+    "the source map lacks: sources.md: a row under `## Works`"
+   ],
+   "fetch-articles-38cc6d6e": [
+    "FAILED",
+    "91 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "fetch-references-fcd79f58": [
+    "FAILED",
+    "40 sources of references.urls are not in .references/"
+   ],
+   "find-articles-f6883a02": [
+    "COMPLETED",
+    null
+   ],
+   "find-references-75552d33": [
+    "BLOCKED",
+    "91 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "settle-brief-eabdb1ae": [
+    "BLOCKED",
+    "the source map lacks: sources.md: a row under `## Works`"
+   ],
+   "slice-brief-3405f846": [
+    "COMPLETED PREVIOUSLY",
+    null
+   ],
+   "write-brief-9b8cf0f2": [
+    "COMPLETED",
+    null
+   ],
+   "write-rules-648b29c2": [
+    "COMPLETED",
+    null
+   ],
+   "write-source-map-052dcd1f": [
+    "BLOCKED",
+    "91 articles of wikipedia.urls are not in .wikipedia/"
+   ]
+  },
+  "plan": {
+   "agree-thin-claims-43ab401a": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "apply-map-815a8c57": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "check-plan-0620363c": [
+    "BLOCKED",
+    "waiting for producers: write-plan (030) (BLOCKED), write-battle-plan (030, alamo-1836) (BLOCKED)"
+   ],
+   "check-plan-3745b028": [
+    "BLOCKED",
+    "waiting for producers: write-plan (060) (BLOCKED), write-battle-plan (060, san-jacinto-1836) (BLOCKED)"
+   ],
+   "check-plan-78c82ba9": [
+    "BLOCKED",
+    "waiting for producers: write-plan (040) (BLOCKED)"
+   ],
+   "check-plan-e32dbafd": [
+    "BLOCKED",
+    "waiting for producers: write-plan (020) (BLOCKED), write-battle-plan (020, bexar-1835) (BLOCKED)"
+   ],
+   "check-plan-f3281408": [
+    "BLOCKED",
+    "waiting for producers: write-plan (010) (BLOCKED)"
+   ],
+   "check-plan-f749b9fb": [
+    "BLOCKED",
+    "waiting for producers: write-plan (050) (BLOCKED)"
+   ],
+   "decide-names-0936a609": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "design-map-58e2b985": [
+    "BLOCKED",
+    "the claims of 6 sections are not whole with a passed review"
+   ],
+   "name-battle-people-73beb8f5": [
+    "ACTION REQUIRED",
+    "commanders of the battle plans that the names do not name: 2"
+   ],
+   "review-claims-1db0ebc0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (050) (ACTION REQUIRED)"
+   ],
+   "review-claims-2250858a": [
+    "BLOCKED",
+    "waiting for producers: write-claims (010) (ACTION REQUIRED)"
+   ],
+   "review-claims-7639098c": [
+    "BLOCKED",
+    "waiting for producers: write-claims (040) (ACTION REQUIRED)"
+   ],
+   "review-claims-79e6aacc": [
+    "BLOCKED",
+    "waiting for producers: write-claims (020) (ACTION REQUIRED)"
+   ],
+   "review-claims-8ed57773": [
+    "BLOCKED",
+    "waiting for producers: write-claims (060) (ACTION REQUIRED)"
+   ],
+   "review-claims-f1b295c0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (030) (ACTION REQUIRED)"
+   ],
+   "write-battle-plan-91cf2a9f": [
+    "BLOCKED",
+    "the plan of the section 060 is not whole"
+   ],
+   "write-battle-plan-be12c0a0": [
+    "BLOCKED",
+    "the plan of the section 030 is not whole"
+   ],
+   "write-battle-plan-daebe020": [
+    "BLOCKED",
+    "the plan of the section 020 is not whole"
+   ],
+   "write-claims-2e6d32fc": [
+    "ACTION REQUIRED",
+    "the claims of the section 050 lack: a fetched file, by its name alone, (142 times)"
+   ],
+   "write-claims-4a882c3d": [
+    "ACTION REQUIRED",
+    "the claims of the section 030 lack: a fetched file, by its name alone, (178 times)"
+   ],
+   "write-claims-540348bd": [
+    "ACTION REQUIRED",
+    "the claims of the section 020 lack: a fetched file, by its name alone, (158 times)"
+   ],
+   "write-claims-8bf512ed": [
+    "ACTION REQUIRED",
+    "the claims of the section 060 lack: a fetched file, by its name alone, (164 times)"
+   ],
+   "write-claims-92dee522": [
+    "ACTION REQUIRED",
+    "the claims of the section 010 lack: a fetched file, by its name alone, (126 times)"
+   ],
+   "write-claims-c7e71029": [
+    "ACTION REQUIRED",
+    "the claims of the section 040 lack: a fetched file, by its name alone, (117 times)"
+   ],
+   "write-plan-7691afd0": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-91b72a9a": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-ab8ee92c": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-c772edfe": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-d8b9b199": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ],
+   "write-plan-fe0a0822": [
+    "BLOCKED",
+    "the claims of the section have no passed review"
+   ]
+  },
+  "pre-plan": {
+   "agree-page-lists-cb73f970": [
+    "BLOCKED",
+    "the last review of the page lists has not passed"
+   ],
+   "review-page-lists-fb6365cd": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "write-page-list-7120c55b": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a7d5c3eb": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a8b18dce": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-ab569706": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-d2d4bfc2": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-fa090a7a": [
+    "COMPLETED",
+    null
+   ]
+  }
+ },
+ "ww1-road-to-war": {
+  "outline": {
+   "agree-brief-a6096083": [
+    "ACTION REQUIRED",
+    "the brief as it stands is not agreed in .plan/rulings.yaml"
+   ],
+   "agree-coverage-6133e77e": [
+    "COMPLETED",
+    null
+   ],
+   "fetch-articles-38cc6d6e": [
+    "FAILED",
+    "30 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "fetch-references-fcd79f58": [
+    "FAILED",
+    "44 sources of references.urls are not in .references/"
+   ],
+   "find-articles-f6883a02": [
+    "COMPLETED",
+    null
+   ],
+   "find-references-75552d33": [
+    "BLOCKED",
+    "30 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "settle-brief-eabdb1ae": [
+    "COMPLETED",
+    null
+   ],
+   "slice-brief-3405f846": [
+    "COMPLETED PREVIOUSLY",
+    null
+   ],
+   "write-brief-9b8cf0f2": [
+    "COMPLETED",
+    null
+   ],
+   "write-rules-648b29c2": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-source-map-052dcd1f": [
+    "BLOCKED",
+    "30 articles of wikipedia.urls are not in .wikipedia/"
+   ]
+  },
+  "plan": {
+   "agree-thin-claims-43ab401a": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "apply-map-815a8c57": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "check-plan-0620363c": [
+    "BLOCKED",
+    "waiting for producers: write-plan (030) (BLOCKED)"
+   ],
+   "check-plan-3745b028": [
+    "BLOCKED",
+    "waiting for producers: write-plan (060) (BLOCKED)"
+   ],
+   "check-plan-78c82ba9": [
+    "BLOCKED",
+    "waiting for producers: write-plan (040) (BLOCKED)"
+   ],
+   "check-plan-a82baf1f": [
+    "BLOCKED",
+    "waiting for producers: write-plan (070) (BLOCKED)"
+   ],
+   "check-plan-e32dbafd": [
+    "BLOCKED",
+    "waiting for producers: write-plan (020) (BLOCKED)"
+   ],
+   "check-plan-f3281408": [
+    "BLOCKED",
+    "waiting for producers: write-plan (010) (BLOCKED)"
+   ],
+   "check-plan-f749b9fb": [
+    "BLOCKED",
+    "waiting for producers: write-plan (050) (BLOCKED)"
+   ],
+   "decide-names-0936a609": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "design-map-58e2b985": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "name-battle-people-73beb8f5": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "review-claims-1db0ebc0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (050) (BLOCKED)"
+   ],
+   "review-claims-2250858a": [
+    "BLOCKED",
+    "waiting for producers: write-claims (010) (BLOCKED)"
+   ],
+   "review-claims-7639098c": [
+    "BLOCKED",
+    "waiting for producers: write-claims (040) (BLOCKED)"
+   ],
+   "review-claims-79e6aacc": [
+    "BLOCKED",
+    "waiting for producers: write-claims (020) (BLOCKED)"
+   ],
+   "review-claims-8ed57773": [
+    "BLOCKED",
+    "waiting for producers: write-claims (060) (BLOCKED)"
+   ],
+   "review-claims-c9a8f562": [
+    "BLOCKED",
+    "waiting for producers: write-claims (070) (BLOCKED)"
+   ],
+   "review-claims-f1b295c0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (030) (BLOCKED)"
+   ],
+   "write-claims-2e6d32fc": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-claims-4a882c3d": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-claims-540348bd": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-claims-8bf512ed": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-claims-92dee522": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-claims-a51cddf6": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-claims-c7e71029": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-plan-0893a052": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-plan-7691afd0": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-plan-91b72a9a": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-plan-ab8ee92c": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-plan-c772edfe": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-plan-d8b9b199": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-plan-fe0a0822": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ]
+  },
+  "pre-plan": {
+   "agree-page-lists-cb73f970": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "review-page-lists-fb6365cd": [
+    "BLOCKED",
+    "waiting for producers: write-page-list (010) (BLOCKED), write-page-list (020) (BLOCKED), write-page-list (030) (BLOCKED), write-page-list (040) (BLOCKED), write-page-list (050) (BLOCKED), write-page-list (060) (BLOCKED), write-page-list (070) (BLOCKED)"
+   ],
+   "write-page-list-7120c55b": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-page-list-a7d5c3eb": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-page-list-a8b18dce": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-page-list-ab569706": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-page-list-d2d4bfc2": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-page-list-dc7e9afe": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ],
+   "write-page-list-fa090a7a": [
+    "BLOCKED",
+    "the brief as it stands is not agreed"
+   ]
+  }
+ },
+ "ww1-west-1914-1915": {
+  "outline": {
+   "agree-brief-a6096083": [
+    "BLOCKED",
+    "the source map lacks: sources.md: a row under `## Works` (18 times)"
+   ],
+   "agree-coverage-6133e77e": [
+    "BLOCKED",
+    "the source map lacks: sources.md: a row under `## Works` (18 times)"
+   ],
+   "fetch-articles-38cc6d6e": [
+    "FAILED",
+    "35 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "fetch-references-fcd79f58": [
+    "FAILED",
+    "68 sources of references.urls are not in .references/"
+   ],
+   "find-articles-f6883a02": [
+    "COMPLETED",
+    null
+   ],
+   "find-references-75552d33": [
+    "BLOCKED",
+    "35 articles of wikipedia.urls are not in .wikipedia/"
+   ],
+   "settle-brief-eabdb1ae": [
+    "BLOCKED",
+    "the source map lacks: sources.md: a row under `## Works` (18 times)"
+   ],
+   "slice-brief-3405f846": [
+    "COMPLETED PREVIOUSLY",
+    null
+   ],
+   "write-brief-9b8cf0f2": [
+    "COMPLETED",
+    null
+   ],
+   "write-rules-648b29c2": [
+    "COMPLETED",
+    null
+   ],
+   "write-source-map-052dcd1f": [
+    "BLOCKED",
+    "35 articles of wikipedia.urls are not in .wikipedia/"
+   ]
+  },
+  "plan": {
+   "agree-thin-claims-43ab401a": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "apply-map-815a8c57": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "check-plan-0620363c": [
+    "BLOCKED",
+    "waiting for producers: write-plan (030) (BLOCKED)"
+   ],
+   "check-plan-3745b028": [
+    "BLOCKED",
+    "waiting for producers: write-plan (060) (BLOCKED), write-battle-plan (060, first-ypres-1914) (BLOCKED)"
+   ],
+   "check-plan-66e89128": [
+    "BLOCKED",
+    "waiting for producers: write-plan (090) (BLOCKED), write-battle-plan (090, loos-1915) (BLOCKED)"
+   ],
+   "check-plan-78c82ba9": [
+    "BLOCKED",
+    "waiting for producers: write-plan (040) (BLOCKED), write-battle-plan (040, the-marne-1914) (BLOCKED)"
+   ],
+   "check-plan-a82baf1f": [
+    "BLOCKED",
+    "waiting for producers: write-plan (070) (BLOCKED)"
+   ],
+   "check-plan-c0d85074": [
+    "BLOCKED",
+    "waiting for producers: write-plan (080) (BLOCKED), write-battle-plan (080, second-ypres-1915) (BLOCKED)"
+   ],
+   "check-plan-e32dbafd": [
+    "BLOCKED",
+    "waiting for producers: write-plan (020) (BLOCKED)"
+   ],
+   "check-plan-f3281408": [
+    "BLOCKED",
+    "waiting for producers: write-plan (010) (BLOCKED)"
+   ],
+   "check-plan-f749b9fb": [
+    "BLOCKED",
+    "waiting for producers: write-plan (050) (BLOCKED)"
+   ],
+   "decide-names-0936a609": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "design-map-58e2b985": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "name-battle-people-73beb8f5": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "review-claims-0a9ce72a": [
+    "BLOCKED",
+    "waiting for producers: write-claims (090) (BLOCKED)"
+   ],
+   "review-claims-1db0ebc0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (050) (BLOCKED)"
+   ],
+   "review-claims-2250858a": [
+    "BLOCKED",
+    "waiting for producers: write-claims (010) (BLOCKED)"
+   ],
+   "review-claims-3ef6918f": [
+    "BLOCKED",
+    "waiting for producers: write-claims (080) (BLOCKED)"
+   ],
+   "review-claims-7639098c": [
+    "BLOCKED",
+    "waiting for producers: write-claims (040) (BLOCKED)"
+   ],
+   "review-claims-79e6aacc": [
+    "BLOCKED",
+    "waiting for producers: write-claims (020) (BLOCKED)"
+   ],
+   "review-claims-8ed57773": [
+    "BLOCKED",
+    "waiting for producers: write-claims (060) (BLOCKED)"
+   ],
+   "review-claims-c9a8f562": [
+    "BLOCKED",
+    "waiting for producers: write-claims (070) (BLOCKED)"
+   ],
+   "review-claims-f1b295c0": [
+    "BLOCKED",
+    "waiting for producers: write-claims (030) (BLOCKED)"
+   ],
+   "write-battle-plan-56b8598c": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-battle-plan-64ae1688": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-battle-plan-d140bbf5": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-battle-plan-f5d04bfb": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-2e6d32fc": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-4a882c3d": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-540348bd": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-60a4ede4": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-8bf512ed": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-92dee522": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-a51cddf6": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-c7e71029": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-claims-e6e4f91a": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-0893a052": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-3fc42ca6": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-40af8aab": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-7691afd0": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-91b72a9a": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-ab8ee92c": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-c772edfe": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-d8b9b199": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ],
+   "write-plan-fe0a0822": [
+    "BLOCKED",
+    "the page lists as they stand are not agreed"
+   ]
+  },
+  "pre-plan": {
+   "agree-page-lists-cb73f970": [
+    "BLOCKED",
+    "the last review of the page lists has not passed"
+   ],
+   "review-page-lists-fb6365cd": [
+    "ACTION REQUIRED",
+    "the work is not reviewed as it stands"
+   ],
+   "write-page-list-316eea98": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-7120c55b": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a7d5c3eb": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-a8b18dce": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-ab569706": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-d2d4bfc2": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-dc7e9afe": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-fa090a7a": [
+    "COMPLETED",
+    null
+   ],
+   "write-page-list-fe2f6760": [
+    "COMPLETED",
+    null
+   ]
+  }
+ }
+}

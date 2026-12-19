@@ -3,7 +3,7 @@ waits for a ruling. A person gives it, or the agent that stands in for one, and 
 its reason.
 """
 
-from story.constraints import BriefAgreed, BriefSliced, BriefWritten
+from story.constraints import BriefAgreed, BriefSliced, BriefWritten, stands, validated
 from story.disk import written
 
 from ...constraints import SourceMapWritten
@@ -17,6 +17,7 @@ class WriteBrief(OutlineTask):
 
     groups = "overseer"
     agent_name = "overseer"
+    success_constraints = validated("brief")
 
     def check(self):
         lacks = self.brief.summary()
@@ -31,7 +32,8 @@ class AgreeCoverage(OutlineTask):
     groups = "overseer"
     agent_name = "overseer"
     dependencies = WriteSourceMap
-    checkability_constraints = SourceMapWritten
+    checkability_constraints = (SourceMapWritten, stands("brief"), stands("source-map"))
+    success_constraints = validated("rulings")
 
     def check(self):
         sections = self.rulings.unruled(self.source_map.thin)
@@ -49,7 +51,8 @@ class SettleBrief(OutlineTask):
     groups = "overseer"
     agent_name = "overseer"
     dependencies = WriteSourceMap
-    checkability_constraints = SourceMapWritten
+    checkability_constraints = (SourceMapWritten, stands("brief"), stands("source-map"))
+    success_constraints = validated("rulings")
 
     def check(self):
         points = {point.get("id"): point for point in self.source_map.points}
@@ -68,7 +71,8 @@ class AgreeBrief(OutlineTask):
     groups = "overseer"
     agent_name = "overseer"
     dependencies = (AgreeCoverage, SettleBrief)
-    checkability_constraints = (BriefWritten, SourceMapWritten)
+    checkability_constraints = (BriefWritten, SourceMapWritten, stands("brief"), stands("source-map"))
+    success_constraints = validated("rulings")
 
     def can_check(self):
         sections = self.rulings.unruled(self.source_map.thin)
@@ -94,7 +98,8 @@ class WriteRules(OutlineTask):
     groups = "overseer"
     agent_name = "overseer"
     dependencies = AgreeBrief
-    checkability_constraints = BriefAgreed
+    checkability_constraints = (BriefAgreed, stands("brief"), stands("rulings"))
+    success_constraints = validated("rules")
 
     def check(self):
         if not written(self.story / ".plan" / "rules.md"):
@@ -104,13 +109,14 @@ class WriteRules(OutlineTask):
 
 class SliceBrief(OutlineTask):
     """The agreed brief is cut into a slice for each section, in `.plan/brief/`. A change of the brief makes the
-    slices stale, and the task fails until they are cut again."""
+    slices stale, and the task fails until they are cut again. Its gates are rules of the check, so that a brief
+    that is not agreed or does not stand blocks it: a task that fails and cannot run is run again without end."""
 
     groups = "overseer"
     agent_name = "overseer"
     dependencies = AgreeBrief
+    checkability_constraints = (BriefAgreed, stands("brief"), stands("rulings"))
     success_constraints = BriefSliced
-    runnability_constraints = BriefAgreed
     populate_missing_context = True
 
     def run(self):

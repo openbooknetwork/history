@@ -1,0 +1,215 @@
+"""The forms of the three files a section's plan adds to its page list: `map.yaml`, `text.yaml` and `battles.yaml`,
+in the shapes of scripts/plan-schemas/. New here are a marker's `note` and the claims of a figure:
+
+    # map.yaml
+    markers:
+      tannenberg:
+        name: Tannenberg
+        what: The village the battle is named after.
+        note: The Eighth Army's name for the battle.     # left out where the marker has no note
+        basis: sourced
+
+    # battles.yaml, and `card.sides` of a battle plan
+    sides:
+      - name: Germany
+        strength: About 150,000 (Showalter)
+        strength_claims: ["020.14"]
+        casualties: About 12,000 (Showalter) or 20,000 (Wikipedia)
+        casualties_claims: ["020.31", "020.32"]
+"""
+
+from typing import Annotated, Any, ClassVar
+
+from pydantic import AfterValidator, Field, RootModel, ValidationInfo, model_validator
+
+from story.forms.base import (
+    SLUG,
+    Basis,
+    BattleId,
+    Box,
+    ClaimId,
+    Entries,
+    Flag,
+    Form,
+    Keyed,
+    Slug,
+    Text,
+    Whole,
+    formed,
+    refuse,
+    sink_of,
+)
+
+
+def a_tally(value):
+    if isinstance(value, bool) or not isinstance(value, (str, int, float)) or value == "":
+        raise refuse("as a text or a number")
+    return value
+
+
+On = Annotated[Text, formed(rf"(?:marker|route|card) {SLUG}", "as `marker <id>`, `route <id>` or `card <battle id>`")]
+
+
+def why_of_a_reconstruction(entry, info):
+    """S1: an entry with the basis `reconstruction` says why."""
+    if entry.basis == "reconstruction" and not entry.why:
+        sink_of(info).say("its `why`, since its basis is `reconstruction`,", "S1")
+
+
+class Route(Form):
+    entry: ClassVar[str] = "the route `{}`"
+
+    id: Slug
+    family: Text
+    stations: Annotated[list[Text], Field(min_length=2)]
+    passage: Text
+    basis: Basis
+    why: Text | None = None
+
+    @model_validator(mode="after")
+    def says_why(self, info: ValidationInfo):
+        why_of_a_reconstruction(self, info)
+        return self
+
+
+class Marker(Form):
+    entry: ClassVar[str] = "the marker `{}`"
+
+    name: Text
+    what: Text | None = None
+    note: Text | None = None
+    basis: Basis
+    why: Text | None = None
+    rank: Whole | None = None
+
+    @model_validator(mode="after")
+    def says_why(self, info: ValidationInfo):
+        why_of_a_reconstruction(self, info)
+        return self
+
+
+class MapPage(Form):
+    entry: ClassVar[str] = "the page `{}`"
+
+    bbox: Box
+    zones: list[Slug] | None = None
+    routes: Entries[Route] | None = None
+    markers: Keyed[Marker] | None = None
+    tally: Annotated[Any, AfterValidator(a_tally)] = None
+    bare: dict[Text, Text] | None = None
+    unmarked: dict[Text, Text] | None = None
+
+    @model_validator(mode="after")
+    def box_in_its_order(self, info: ValidationInfo):  # M4, its first half
+        west, south, east, north = self.bbox
+        if not (west < east and south < north):
+            sink_of(info).say("a `bbox` as west, south, east, north, west of east and south of north,", "M4")
+        return self
+
+
+class PlanMap(RootModel[Keyed[MapPage]]):
+    @property
+    def pages(self):
+        return self.root
+
+
+class LeftOut(Form):
+    event: Text
+    why: Text
+
+
+class Frame(Form):
+    years: Text
+    opens: Text
+    hands_on: Text
+    introduces: list[Text] | None = None
+    left_out: list[LeftOut] | None = None
+
+
+class File(Form):
+    file: Text
+    read: Text | None = None
+
+
+class Dispute(Form):
+    claim: ClaimId
+    how: Text
+
+
+class Image(Form):
+    entry: ClassVar[str] = "the image `{}`"
+    key: ClassVar[str] = "name"
+    rule_of: ClassVar[dict] = {"on": "S3"}
+
+    name: Slug
+    shows: Text
+    on: On | None = None  # S3, its first half
+
+
+class TextPage(Form):
+    entry: ClassVar[str] = "the page `{}`"
+
+    account: Text
+    files: Annotated[list[File], Field(min_length=1)]
+    passages: list[Text] | None = None
+    disputes: list[Dispute] | None = None
+    sources: list[Text] | None = None
+    images: Entries[Image] | None = None
+
+
+class PlanText(Form):
+    section: Frame
+    pages: Keyed[TextPage]
+
+    @property
+    def images(self):
+        """(page id, image) for each image that stands."""
+        return [(name, image) for name, page in self.pages.items() for image in page.images or ()]
+
+
+class Force(Form):
+    entry: ClassVar[str] = "the force `{}`"
+    key: ClassVar[str] = "name"
+
+    name: Text
+    family: Text
+    commanders: list[Text]
+    strength: Text | None = None
+    strength_claims: list[ClaimId] | None = None
+    casualties: Text | None = None
+    casualties_claims: list[ClaimId] | None = None
+
+
+class Side(Force):
+    entry: ClassVar[str] = "the side `{}`"
+
+    forces: Entries[Force] | None = None
+
+    @model_validator(mode="after")
+    def family_of_its_first_force(self, info: ValidationInfo):  # S5
+        forces = self.forces
+        if forces is not None and forces.whole and len(forces) and self.family != forces[0].family:
+            sink_of(info).say(f"the `family` of its first force, {forces[0].family},", "S5")
+        return self
+
+
+class PlanBattle(Form):
+    entry: ClassVar[str] = "the battle `{}`"
+
+    id: BattleId
+    page: Slug
+    phases: Flag
+    name: Text | None = None
+    date: Text | None = None
+    site: Text | None = None
+    sides: Entries[Side] | None = None
+    outcome: Text | None = None
+
+
+class Battles(RootModel[Entries[PlanBattle]]):
+    @property
+    def battles(self):
+        return self.root.standing
+
+    def of(self, name):
+        return next((battle for battle in self.battles if battle.id == name), None)

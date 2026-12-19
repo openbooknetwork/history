@@ -17,7 +17,8 @@ claim, or an entry of `not_found`.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - Which sources count, when two are independent, the standing of a claim, and the claims a story turns on:
   `awk '/^## /{p=!/basis of a drawing/} p' agents/evidence.md`
-- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
+- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`. No line of your claims
+  needs an ask: each is yours to put right.
 
 ## Writes
 
@@ -47,6 +48,8 @@ not_found:                       # a page whose `tells` no source you read gives
 - `quote` is the source's own words as the file has them, four words or more. Leave out a stretch in the middle with
   `…`. Case, spacing and wiki markup do not count, but words inside a footnote or a template of a wiki file are not
   found: quote the text of the article.
+- A quote's `file` has a row under "Works" in `content/<story>/.plan/sources.md`, and its `kind` is the kind of that
+  row. An `.infobox.txt` goes by the row of its article.
 
 ## Tools
 
@@ -61,7 +64,8 @@ not_found:                       # a page whose `tells` no source you read gives
   ./node_modules/.bin/harita sources <story>
   ```
   It fetches each address of the story's two lists that has no file yet. Add a source the source map lacks to
-  `content/<story>/references.urls` first.
+  `content/<story>/references.urls` first. Then give the fetched file its row under "Works" in `sources.md`, as the
+  rows there are written: the file's name, its author and work, its kind alone, and what it covers.
 
 ## How
 
@@ -70,15 +74,16 @@ not_found:                       # a page whose `tells` no source you read gives
   account. Where two sources differ, keep both and make the claim `disputed`.
 - **A thin claim.** Where a claim the story turns on has `wikipedia` quotes alone, search the other files, then the
   works its article cites, once. Where a better source gives it, quote that. Where none does, add `thin` to the claim
-  with what you searched, and go on: the user rules on it, and no review asks for its source again. Any other claim
-  may rest on Wikipedia without the mark.
+  with what you searched, and go on: the user rules on it, and no review asks for its source again. A claim of the
+  type `Figure` with `wikipedia` quotes alone always bears `thin`. Any other claim may rest on Wikipedia without the
+  mark.
 - Your section has the least number of `scholarly` sources the other sections have.
 - For each author used with two works, check whether the later work withdraws what the earlier says.
 - Nothing goes under `not_found` before a search of the files already read.
 
 ## Limits
 
-Write only your claims file and `content/<story>/references.urls`.
+Write only your claims file, `content/<story>/references.urls`, and the row of a source you fetched in `sources.md`.
 
 ## Done
 

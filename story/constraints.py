@@ -1,8 +1,12 @@
 """The rules that tasks of more than one workflow rest on."""
 
-from winslow import Constraint
+import functools
 
+from winslow import Constraint, ConstraintType
+
+from . import asks, rules
 from .claims import Claims, read_from
+from .disk import ROOT, first
 from .fullplan import section_plan_lacks
 from .reviews import unchecked, wrong_changes
 
@@ -73,3 +77,129 @@ class SelfChecked(Constraint):
             task.require_action(f"{len(found)} files of the last round hold an unchecked change; {MOVE_IN}",
                                 context={"unchecked": found})
         return True
+
+
+# The validations of the early workflows (story/rules), as constraints. A validation is one function, and the factory
+# gives it two classes: `validated(name)` for the task that writes the file, and `stands(name)` for each task that
+# reads it. Both ask the same function, so a file never passes for one and fails for the other. Each is locked to
+# its list: a rejection in a success list fails a task, and the launcher starts no agent for a failed task; a call
+# for action in a checkability list is an error of the task.
+
+MANY = {"page-list": "the page lists", "claims": "the claims", "plan": "the plans", "battle-plan": "the battle plans"}
+FEW = 5  # the lines a reader's signal carries of a file that does not stand
+
+
+def counted(count, unit="fault"):
+    return f"{count} {unit}" if count == 1 else f"{count} {unit}s"
+
+
+def several(says):
+    """True where a validation names its file as more than one thing: "the rulings", "the claims of the section 020"."""
+    return says.split(" of ")[0].endswith("s")
+
+
+def from_root(file):
+    """A file as a context names it: from the root of the repository."""
+    return str(file.relative_to(ROOT)) if file.is_relative_to(ROOT) else str(file)
+
+
+def found_for(task, name):
+    """What a validation finds for a task: for the task's own section or battle where it has one, else for each
+    section, or each battle with phases, of the story."""
+    per, section = rules.VALIDATIONS[name].per, getattr(task, "section", None)
+    if not set(per) - {key for key in per if getattr(task, key, None)}:
+        return [rules.run(name, task.story, **{key: getattr(task, key) for key in per})]
+    return rules.each(name, task.story, section)
+
+
+def lacking(found, task):
+    """The context of a producer whose file has lines of its own: the lines under `lacks`; under `ask` the asks
+    file and each line that may be asked, with its key and the role that answers; under `answers` each answered ask
+    whose line still stands."""
+    own, answered = found.own, {answer["line"] for answer in found.answers}
+    may = {fault.key: fault for fault in reversed(own) if fault.key and fault.ask and fault.key not in answered}
+    lines = [{"line": key, "to": fault.ask, "lacks": fault.line} for key, fault in reversed(may.items())]
+    file = from_root(asks.file_of(task.story, found.name, **found.params))
+    return {
+        "lacks": first([fault.line for fault in own]),
+        **({"ask": {"file": file, "lines": first(lines)}} if lines else {}),
+        **({"answers": first(list(found.answers))} if found.answers else {}),
+    }
+
+
+def validation_lacks(task):
+    """The lines of its own that the validations of a producer's task give, for a signal that another part of the
+    task raises first: the failures of a review."""
+    held = task.get_success_constraints() or ()
+    held = held if isinstance(held, (tuple, list)) else (held,)
+    lines = [fault.line for constraint in held if isinstance(constraint, type) and issubclass(constraint, Validated)
+             for found in found_for(task, constraint.validation) for fault in found.own]
+    return {"lacks": first(lines)} if lines else {}
+
+
+class Validated(Constraint):
+    """Of the task that writes a file: the file stands, by its validation. It passes while the file is not written,
+    so that the task's own check says what is not there, and for a story of the old form. Where lines are the
+    producer's own it asks for action, with the lines. Where every line left waits on an ask it blocks the task,
+    and names the asks file. It never rejects, so it never fails a task. `validated(name)` makes the class."""
+
+    valid_types = ConstraintType.SUCCESS
+    validation = None
+
+    def apply(self, task):
+        (found,) = found_for(task, self.validation)
+        instructions = {"instructions": task.instructions} if task.instructions else {}
+        if found.own:
+            task.require_action(f"{found.says} {'have' if several(found.says) else 'has'} {counted(len(found.own))}",
+                                context={**instructions, **lacking(found, task)})
+        if found.held:
+            file = from_root(asks.file_of(task.story, found.name, **found.params))
+            waits = [wait for wait in found.waits if wait.get("ruling") != asks.OUTLINE]
+            roles = ", ".join(dict.fromkeys(wait["to"] for wait in waits))
+            wait = "wait" if several(found.says) else "waits"
+            said = (f"{wait} on {counted(len(waits), 'ask')} to {roles}" if waits else
+                    f"{wait} for `outline` to run again: the overseer answered that the brief must change")
+            task.block(f"{found.says} {said}, in {file}", context={"asks": file, "waits": first(list(found.waits))})
+        return True
+
+
+class Stands(Constraint):
+    """Of a task that reads a file: the file stands, by its validation. A task of one section rests on its own
+    section's file, a task of the whole story on every section's. It passes while the file is not written, where
+    another rule of the task says so, and for a story of the old form. The reader's signal carries the first
+    lines under `lacks`, so that whoever reads why the task waits sees the fault itself. `stands(name)` makes the
+    class."""
+
+    valid_types = ConstraintType.CHECKABILITY
+    validation = None
+
+    def apply(self, task):
+        found = [each for each in found_for(task, self.validation) if each.faults]
+        lines = [line for each in found for line in each.lines]
+        if lines:
+            of = "sections" if "battle" not in rules.VALIDATIONS[self.validation].per else "battles"
+            says = found[0].says if len(found) == 1 else f"{MANY[self.validation]} of {len(found)} {of}"
+            # the lines are another agent's to clear: the first few say what the reader waits for
+            context = {"lacks": first(lines, 40 if task.populate_missing_context else FEW)}
+            does = "do" if len(found) > 1 or several(says) else "does"
+            self.reject(f"{says} {does} not stand: {counted(len(lines))}", context=context)
+        return True
+
+
+def _made(base, name, ending):
+    if name not in rules.VALIDATIONS:
+        raise KeyError(f"no validation of story.rules is named {name}")
+    title = "".join(part.title() for part in name.split("-"))
+    return type(f"{title}{ending}", (base,), {"validation": name, "__doc__": base.__doc__, "__module__": __name__})
+
+
+@functools.cache
+def validated(name):
+    """The success constraint of the task that writes the file of a validation: `validated("page-list")`."""
+    return _made(Validated, name, "Validated")
+
+
+@functools.cache
+def stands(name):
+    """The checkability constraint of a task that reads the file of a validation: `stands("brief")`."""
+    return _made(Stands, name, "Stands")

@@ -2,12 +2,15 @@
 
 ## Goal
 
-Each point where the sources differ from the brief has a ruling. The context lists the points under `points`, each
-with its `id`, its `section` and what it `says`.
+Each point where the sources differ from the brief has a ruling, and each battle with phases has the count of phase
+pages its sources carry. The context lists the points under `points`, each with its `id`, its `section` and what it
+`says`.
 
 ## Reads
 
 - "Against the brief" in `content/<story>/.plan/sources.md`, which tells each point at length.
+- `battles` in `content/<story>/.plan/sources.yaml`: for each battle, whether a file gives the `positions` of both
+  sides.
 - `content/<story>/.plan/brief.md` and `content/<story>/.plan/brief.yaml`.
 
 ## Writes
@@ -31,6 +34,19 @@ against-the-brief:
 
 With the user present, show each point, and ask.
 
+Then the battles. The `phase_pages` of the brief were a guess: set each from what the source map says of the battle.
+A battle whose `positions` is false gets `phases: false`. Where the user wants its phase pages all the same, the
+brief keeps them and `rulings.yaml` says so:
+
+```yaml
+battles:
+  - battle: krbava-field-1493
+    ruling: keep-phases
+    reason: "The user asks for its phase pages."
+```
+
+Change `pages` and "Pages" with each count you change.
+
 ## Limits
 
 A change to the sections of the brief, their numbers or their ids, makes the source map ask for its work again. That
@@ -38,4 +54,5 @@ work is the research coordinator's.
 
 ## Done
 
-The check passes once every point has its entry.
+The check passes once every point has its entry and `rulings.yaml` stands. An entry that names nothing of the story,
+or lacks its reason, is listed under `lacks`.

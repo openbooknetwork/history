@@ -11,25 +11,27 @@ of the claims, so that the research runs on a settled list. Every event of your 
 
 - `content/<story>/.plan/brief/<number>.md`, your slice of the brief: the story's strategy and your section's years,
   events and battles. Your section's lines are your limits. `<number>.yaml` beside it holds the count of pages the
-  brief expects.
+  brief expects, its two dates, and its battles, each with its `id`, its `phases` and its `phase_pages`.
 - `content/<story>/.plan/sources.md`, the source map: what covers your section, and which file gives the positions
   and movements of a battle. Each file it names is in `content/<story>/.wikipedia/` or `.references/`. Open one for
   the full account.
 - `content/<story>/.plan/rules.md`, the standing rules of this story.
 - What earns a page, which battles get phase pages, and the order of pages:
   `awk '/^## /{p=/Story size|Order/} p' agents/outline.md`
-- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
+- How a text goes into YAML, how you answer `lacks` and `failures`, and how you write an ask: `agents/making.md`.
 
 ## Writes
 
 `pages.yaml`, a page in order of date for each change of the map, each with these seven parts and no `rests_on`,
-which comes with the full plan:
+which comes with the full plan. The list holds no phase page: the battle coordinator writes those with its plan. So
+it has the `pages` of your slice less the `phase_pages` of its battles.
 
 ```yaml
 - id: the-danube               # lower case with hyphens, no two alike
   title: "To the Danube"
   date: "Spring 335 BC"        # as a reader sees it
-  when: -0335-03               # a year, a year and a month, or a full date. A year BC has a minus
+  when: "-0335-03"             # a year, a year and a month, or a full date, in quotes. A year BC has a minus
+  until: "-0335-05"            # the last day the page tells, as a `when`. Left out for one day or one moment
   tells: "Alexander beats the Triballi, crosses the Danube by night and scatters the Getae."
   markers: [danube, getic-town, peuce]
   battles: []                  # a battle is { id: thebes-335, phases: false }
@@ -53,11 +55,16 @@ brief: "<the value of `brief` in the context>"
 
 - Two events that change the map in the same place within a few years share a page.
 - No page starts before the page ahead of it, the last page of the section before yours included.
-- A page holds one battle at most: two battles get two pages, also where they share a place or a month. A battle's id
-  is `<name>-<year>`, such as `issus-333`.
-- Give a battle `phases: true` only where the source map names a file with the positions and the movements of both
-  sides. A battle has five phase pages at most: one that needs more is told as several battles, one for each stage,
-  each with its own page and id.
+- Your first page has the `when` your `<number>.yaml` gives as `first`, and your last page the one it gives as
+  `last`: the sections were set in time order by these two. A `when` may say more than the brief's, a day where the
+  brief has a month. Where your section and its neighbour share a month in the two dates, both need the day.
+- A page holds one battle at most: two battles get two pages, also where they share a place or a month.
+- The battles of your list are the battles of your `<number>.yaml`, each by its `id` and with its `phases`. You add
+  no battle, drop none, and neither give phases nor take them.
+- Where the sources speak against the brief, a page outside the two dates, a battle the brief lacks, or phases for a
+  battle with no file that gives the positions of both sides, the brief is at fault: write an ask, and change
+  nothing of the brief yourself. An ask is taken only on a line of `ask.lines`, so write the list there as the
+  sources have it: the check then gives that line with its key, and you ask on the key.
 - Where the task asks again because your slice changed, read the slice again, change the list where the change asks
   for it, and write the new value to `built-from.yaml`.
 

@@ -33,7 +33,7 @@ battle out from the plan, and the battle auditor judges the result by it.
   ```
 - `thin-claims` in `content/<story>/.plan/rulings.yaml`, where it stands. Nothing rests on a claim ruled `drop`, and
   what rests on one ruled `doubt` keeps its "about" or "by one account".
-- How a text goes into YAML, and how you answer `lacks` and `failures`: `agents/making.md`.
+- How a text goes into YAML, how you answer `lacks` and `failures`, and how you write an ask: `agents/making.md`.
 
 ## Writes
 
@@ -52,12 +52,14 @@ battle out from the plan, and the battle auditor judges the result by it.
     field: the river, hill, road or coast each line rests on
     facing: which way each side faces
     front: the width of the front, or unknown
+    water: false                 # true where the field rests on a river, a lake or a coast: then its ground file stands
     basis: sourced
   sides:                         # each side from one flank to the other
     - name: Macedon
       family: macedon
       units:
         - { id: companions, type: cavalry, commander: Alexander, strength: unknown, claim: "030.41" }
+        - { id: phalanx, type: infantry, commander: Parmenion, strength: unknown, claim: "030.41" }
   phases:
     - page: granicus-the-crossing
       title: "The crossing"
@@ -69,19 +71,36 @@ battle out from the plan, and the battle auditor judges the result by it.
   card:
     site: the east bank of the Granicus
     sides:
-      - { name: Macedon, family: macedon, commanders: [Alexander], strength: "Arrian: ...", casualties: "Arrian: ..." }
-      - { name: Persia, family: persia, commanders: [Arsites], strength: "Arrian: ..." }
+      - name: Macedon
+        family: macedon
+        commanders: [Alexander]
+        strength: "Arrian: ..."
+        strength_claims: ["030.41"]
+        casualties: "Arrian: ..."
+        casualties_claims: ["030.47"]
+      - { name: Persia, family: persia, commanders: [Arsites], strength: "Arrian: ...", strength_claims: ["030.42"] }
     outcome: Macedonian victory
   ```
 
-  A figure of the plan's `card` names its author, as above, and a figure no source gives is left out. Where states
-  fought side by side, a side of the `card` names the army of each under `forces`.
-- An entry in `pages.yaml` for each phase, after the battle's page, with `phase_of: <battle id>` and the seven parts
-  of a page, and no `rests_on`. The plan's `phases` name these pages, one for each, in their order, five at most.
+  A figure of the plan's `card` is written as a figure of `battles.yaml` is, with its `_claims` list: see "Writes" in
+  `workflows/plan/tasks/section_coordinator/write_plan.md`. Where states fought side by side, a side of the `card`
+  names the army of each under `forces`.
+- No unit id stands twice, and a move's `unit` is a unit of `sides`. A unit or a move that is `sourced` names its
+  `claim`, and a move that is a `reconstruction` its `why`. Each `file` of `sources` is a fetched file.
+- A `commander` is the `name` of the man's entry in `names.yaml`, and never a form of its `other_forms`. What says
+  who he is, such as his corps or his army, follows a comma or stands in brackets.
+- An entry in `pages.yaml` for each phase, straight after the battle's page and together, with
+  `phase_of: <battle id>` and the seven parts of a page, and no `rests_on`. The plan's `phases` name these pages, one
+  for each, in their order: as many as the brief gives the battle, the `phase_pages` of its entry in
+  `content/<story>/.plan/brief/<number>.yaml`.
 - The card, `content/<story>/shared/battles/<battle id>/battle.yaml`, from the plan's `card`, with the plan's name and
   date and the same `forces` in the same order. Each figure drops its author and ends with `*`: "Badsey: about
   20,000" of the plan is "About 20,000*" on the card. An image the plan gives the card goes in its `images` list by
   its name, as a placeholder. The card stands before the page that shows it is built.
+- The card's `lnglat`, `[longitude, latitude]`: the place the battle was fought, by its claims. It lies inside the
+  `bbox` of the battle's page in the section's `map.yaml`, which is the section coordinator's file. Where the place
+  is right and the box does not hold it, the check lists the line under `ask.lines`: write an ask to the section
+  coordinator. A card is never moved to suit a box.
 - The ground file, where the field rests on water: see the second tool.
 
 ## Tools
@@ -112,7 +131,7 @@ battle out from the plan, and the battle auditor judges the result by it.
    does.
 2. **Order of battle.** List each side's units from one flank to the other: the type, the commander, the strength. A
    strength no source gives is `unknown`.
-3. **Phases.** Split the battle into the phases the section's plan gives it. For each phase say where each unit
+3. **Phases.** Split the battle into the count of phases the brief gives it. For each phase say where each unit
    stands as it opens, what moves, and what the phase decides.
 4. **Basis.** Mark each place, movement and measure `sourced` with the id of its claim, or `reconstruction` with what
    you rest it on: the usual order of that army, the ground, or the phase after it. A unit or a movement that nothing
@@ -120,14 +139,17 @@ battle out from the plan, and the battle auditor judges the result by it.
 
 ## Limits
 
-- Where the battle needs more than five phases, write five and say so in your report: the overseer then splits it
-  into several battles.
-- Where no file gives the positions of both sides, write no plan and say so in your report: the battle then keeps a
-  card alone, which is the overseer's ruling.
-- Where more than half of a phase is reconstruction, or the sources tell more or fewer phases than the plan has
-  pages, say so in your report: the overseer decides.
+- Where the sources tell fewer phases than the brief gives, write the phases they tell. The check then lists the
+  count under `ask.lines`: write an ask, and the overseer rules.
+- Where the battle needs more phases than the brief gives, write the brief's count and say so in your report.
+- Where no file gives the positions of both sides, write no plan, no phase page and no card, and reconstruct no
+  position to have one. The check then lists the missing plan under `ask.lines`: write an ask, and the overseer
+  rules. With its ruling `no-phases` the battle keeps a card alone, which the section coordinator writes, and your
+  task is done.
+- Where more than half of a phase is reconstruction, say so in your report: the overseer decides.
 - You do not search for sources: a fact the claims lack goes into your report.
-- Write only the battle's plan file, its ground file, the entries of its phase pages in `pages.yaml`, and its card.
+- Write only the battle's plan file, its ground file, the entries of its phase pages in `pages.yaml`, its card, and
+  your asks.
 
 ## Done
 

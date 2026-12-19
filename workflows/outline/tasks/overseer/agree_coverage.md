@@ -34,3 +34,4 @@ wanted, and leave the task open.
 ## Done
 
 The check passes once every listed section has its entry.
+Where the context lists `lacks`, `rulings.yaml` has a fault: put each line right.

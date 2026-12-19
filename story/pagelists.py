@@ -19,14 +19,13 @@ import re
 
 import yaml
 
-from .brief import Brief
+from .brief import WHEN, Brief
 from .disk import parse_base, tally
 from .parsecache import parsed
 from .reviews import digest
 
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 BATTLE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*-\d+")
-WHEN = re.compile(r"(-?)(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?")
 TEXTS = ("id", "title", "date", "when", "tells")
 PARTS = (*TEXTS, "markers", "battles")
 
@@ -112,7 +111,8 @@ class PageList:
             lacks.append("`battles` as a list of `{ id: <name>-<year>, phases: true or false }`")
         if isinstance(battles, list) and len(battles) > 1:
             lacks.append("one battle at most in `battles`, two battles get two pages")
-        extra = sorted(set(page) - {*PARTS, "phase_of", "rests_on"})
+        # `until` is of the new form (story/forms/pages.py): let through here, and in no fingerprint or digest
+        extra = sorted(set(page) - {*PARTS, "phase_of", "rests_on", "until"})
         if extra:
             lacks.append(f"no part named {', '.join(extra)}")
         return lacks
@@ -178,8 +178,11 @@ class PageLists:
         and its battles, and the slice of the brief each list was confirmed against. What is written about a page
         can be put right later, and the agreement stands."""
         shape = [
-            (pages.number, pages.built_from, [(page.get("id"), page.get("battles")) for page in pages.pages
-                                              if "phase_of" not in page])
+            (
+                pages.number,
+                pages.built_from,
+                [(page.get("id"), page.get("battles")) for page in pages.pages if "phase_of" not in page],
+            )
             for pages in self.lists
         ]
         return hashlib.sha256(repr(shape).encode()).hexdigest()

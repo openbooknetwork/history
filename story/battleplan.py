@@ -5,6 +5,7 @@ of `scripts/plan-schemas/battle.schema.json`, with its phase pages in the sectio
 from story.cards import parties
 from story.disk import read_json_yaml
 from story.reviews import digest
+from story.rulings import Rulings
 
 from story.fullplan import about, card_lacks, schema_lacks
 
@@ -30,8 +31,9 @@ class BattlePlan:
 
     @property
     def phased(self):
-        """True while the section's page list gives the battle phases."""
-        return any(b.get("id") == self.battle and b.get("phases") in (True, "true") for b in self.list.battles)
+        """True while the section's page list gives the battle phases, and no ruling `no-phases` takes them off."""
+        listed = any(b.get("id") == self.battle and b.get("phases") in (True, "true") for b in self.list.battles)
+        return listed and not Rulings(self.story).no_phases(self.battle)
 
     def phase_page_lacks(self):
         """What the battle's phase pages lack against the schema of a page list."""

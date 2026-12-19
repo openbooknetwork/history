@@ -40,3 +40,24 @@ rules of a task. This file adds what holds for this repository alone.
 A shared rule gives a count as its reason. It gives the things counted as the context only to a task that
 sets `populate_missing_context = True`: the task whose agent acts on them. A task the rule only blocks gets
 the count alone.
+
+## The validation of a file
+
+Each file of `outline`, `pre-plan` and `plan` has a validation in `story/rules/`: its form, and its rules against
+the files before it. No task runs a validation. A task holds it as a constraint, which `story/constraints.py` makes
+from the validation's name:
+
+- `success_constraints = validated("page-list")` on the task that writes the file. It asks the task's agent for
+  action, with the lines under `lacks`, and never fails the task: the launcher starts an agent for
+  `ACTION_REQUIRED` alone. It passes while the file is not written, so the task's own `check()` says what is missing.
+- `checkability_constraints = stands("page-list")` on each task that reads the file. It blocks the reader, and
+  gives it the first five lines under `lacks`, so that the fault can be read where the task waits.
+
+Never the one in the other's list, and never a gate in `runnability_constraints`: a check would pass it by. A line
+that waits on an ask blocks the writer's task, and the owner's task, an `AnswerAsksTask` of `story/tasks/asks.py`,
+asks for the answer: `story/asks.py`. A line that names a file its task's agent may not write is given the role that
+may, and that role has an answer task in the workflow. A new file gets its validation in `story/rules/` first, then
+the two constraints, and `tests/test_validation_workflows.py` lists which task holds which.
+
+A validation's answer is kept for as long as no file it read has changed, by the files' digests (`story/rules/`).
+A rule reads a file through `Files`, or the change of that file is not seen.

@@ -6,10 +6,18 @@ The YAML holds what a task acts on, the sections and what each is sized for:
       - number: "010"          # in tens, three digits, in quotes
         id: france-divided     # lower case with hyphens
         years: 1407 – 1424
-        pages: 6               # the count expected
+        first: "1407-11"       # the `when` of its first page, in the form of a page's `when`, in quotes
+        last: "1424-08"        # the `when` of its last page: no section starts before the `last` of the one ahead;
+                               # story/forms/brief.py holds the two dates, for a brief of the new form
+        pages: 6               # the count expected; in a brief of the new form its phase pages are counted
         battles:               # each battle the section tells, or []
           - name: Agincourt
-            phases: false      # true where the battle may get phase pages, false for a card alone
+            phases: false      # true where the battle gets phase pages, false for a card alone
+
+A brief of the new form has four fields more: `form: 2` and `max_pages`, the owner's limit of pages, at the top,
+and for a battle its `id`, as `<name>-<year>`, and with `phases: true` its `phase_pages`, from 1 to 5. A story
+whose brief was agreed before them keeps the old form, where `phases: true` meant that the battle may get phase
+pages (story/forms/brief.py).
 
 The brief says what the story is and what each section tells, under a heading `### <number> <id>, <years>` for
 each section of the YAML.
@@ -31,6 +39,23 @@ from .parsecache import parsed
 
 HEAD = "Slice of brief.md for {number}, cut by the task slice-brief. It is not edited: a change goes into brief.md."
 RANGE = re.compile(r"(\d{3})(?:\s*[–-]\s*(\d{3}))?")
+WHEN = re.compile(r"(-?)(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?")
+
+
+def moment(when):
+    """A `when` as year, month and day, as far as it gives them: nothing where it has no such form."""
+    match = WHEN.fullmatch(str(when))
+    if not match:
+        return None
+    sign, year, month, day = match.groups()
+    return ((-1 if sign else 1) * int(year), *(int(part) for part in (month, day) if part))
+
+
+def earlier(one, other):
+    """True where one moment is before the other, as far as both give the date: 1914-09 is not before
+    1914-09-12."""
+    shared = min(len(one), len(other))
+    return one[:shared] < other[:shared]
 
 
 def last_cell(row):

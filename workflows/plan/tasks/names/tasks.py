@@ -1,13 +1,14 @@
 """The tasks of the names role: `!g names` selects them.
 """
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, stands, validated
 from story.disk import ROOT, first
 
 from story.claims import read_from
 from ...constraints import ClaimsReviewed, PageListAgreed, ThinClaimsRuled
 from story.names import Names, in_short, unnamed_commanders
 from story.task import StoryTask
+from story.tasks.asks import AnswerAsksTask
 
 
 class DecideNames(StoryTask):
@@ -18,7 +19,9 @@ class DecideNames(StoryTask):
     groups = "names"
     agent_name = "names"
     dependencies = ("review-claims", "agree-thin-claims")
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled,
+                                stands("brief"), stands("claims"), stands("rulings"))
+    success_constraints = validated("names")
 
     def check(self):
         names = Names(self.story)
@@ -46,7 +49,8 @@ class NameBattlePeople(StoryTask):
     groups = "names"
     agent_name = "names"
     dependencies = ("decide-names", "write-battle-plan")
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, stands("brief"))
+    success_constraints = validated("names")
 
     def check(self):
         unnamed, commanders = unnamed_commanders(self.story, self.page_lists)
@@ -62,3 +66,13 @@ class NameBattlePeople(StoryTask):
                 },
             )
         return True
+
+
+class AnswerNamesAsks(AnswerAsksTask):
+    """No ask of a section coordinator on the names waits for the answer of the names role: a place of a map that
+    stands in no form of `names.yaml`."""
+
+    groups = "names"
+    agent_name = "names"
+    role = "names"
+    validations = ("plan", "battle-plan")

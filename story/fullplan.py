@@ -188,11 +188,17 @@ class FullPlan:
 
     def battle_lacks(self, pages, battles):
         lacks, by_id = [], {battle["id"]: battle for battle in battles}
-        named = {b["id"]: (page["id"], b["phases"]) for page in pages for b in page.get("battles") or []}
+        # a ruling `no-phases` leaves a battle the page list gives phases a card alone: the list stays as agreed
+        ruled = Rulings(self.story).no_phases
+        named = {b["id"]: (page["id"], b["phases"] and not ruled(b["id"]))
+                 for page in pages for b in page.get("battles") or []}
         for battle in battles:
             name = battle["id"]
             if name not in named:
                 lacks.append(f"battles.yaml: a page of pages.yaml that names the battle `{name}`")
+            elif named[name] != (battle["page"], battle["phases"]) and ruled(name):
+                lacks.append(f"battles.yaml: `phases: false`, on its page of pages.yaml, with its card, for the "
+                             f"battle `{name}`, which its ruling `no-phases` leaves a card alone")
             elif named[name] != (battle["page"], battle["phases"]):
                 lacks.append(f"battles.yaml: the page and the phases pages.yaml gives the battle `{name}`")
             own_file = self.folder / "battles" / f"{name}.yaml"

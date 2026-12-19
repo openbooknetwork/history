@@ -8,7 +8,13 @@ and battles.yaml, with battles/<battle id>.yaml beside them for a battle with ph
 a schema for each. A section with pages.yaml alone is a pre-plan, and its pages have no rests_on yet. Beyond the
 schemas it checks that one fact stands in one file, that the pages run in time order, that no page leaves land bare
 that its neighbours colour, and notes the places an account names and its map does not mark and the markers that
-stand on each other at a page's opening view. Prints the notes, then ok or each problem."""
+stand on each other at a page's opening view. Prints the notes, then ok or each problem.
+
+For a story of the new form, one whose brief has `form`, it prints first what the validations of the early
+workflows say (story/rules), under the name of each: the same function and the same lines as the tasks of
+`outline`, `pre-plan` and `plan` hold their files to. Two rules that stood here alone are theirs for such a story:
+a battle id in the `battles.yaml` of two sections (S8), and a page list with `rests_on` before its plan (P2). One
+rule has one place."""
 
 import json
 import os
@@ -18,7 +24,9 @@ from pathlib import Path
 
 import regex
 
-from .. import yamlread
+from .. import rules, yamlread
+from ..forms.files import old_form
+from ..rulings import Rulings
 from .common import say, story_dir
 from .plan_zones import bare_land, built_neighbour, parse_json, walk
 from .view import OffMap, crowded
@@ -132,6 +140,8 @@ class Checker:
         self.problems, self.notes = [], []
         self.zone_names = {}
         self.schemas = {}
+        # for a story the validations of story.rules judge, they hold S8 and P2
+        self.old = not validated(Path(folder))
 
     def schema(self, name):
         """A plan schema of scripts/plan-schemas/."""
@@ -309,7 +319,7 @@ class Checker:
         plan_map, text, battles = self.load(f("map.yaml"), "map"), self.load(f("text.yaml"), "text"), \
             self.load(f("battles.yaml"), "battles")
         if plan_map is MISSING and text is MISSING and battles is MISSING:
-            for p in items:
+            for p in items if self.old else ():
                 rests_on = get(p, "rests_on")
                 if isinstance(rests_on, (dict, list)) or rests_on:
                     problems.append(f"{f('pages.yaml')}: {show(get(p, 'id'))} has rests_on, and the section "
@@ -437,7 +447,7 @@ class Checker:
         problems = self.problems
         for b in bl:
             bid = get(b, "id")
-            if hashable(bid) in battle_home:
+            if hashable(bid) in battle_home and self.old:
                 problems.append(f"{f('battles.yaml')}: {show(bid)} is a battle of {battle_home[hashable(bid)]} too")
             battle_home[hashable(bid)] = name
             if hashable(get(b, "page")) not in ids:
@@ -476,6 +486,9 @@ class Checker:
                 elif not same(get(hit, "page", MISSING), pid):
                     problems.append(f"{f('pages.yaml')}: {show(pid)} names the battle {show(bid)}, which "
                                     f"battles.yaml puts on {show(get(hit, 'page'))}")
+                elif (get(b, "phases") is True and get(hit, "phases") is False and isinstance(bid, str)
+                      and Rulings(Path(self.dir)).no_phases(bid)):
+                    pass  # a ruling `no-phases` leaves the battle a card alone, and the page list stays as agreed
                 elif not same(get(hit, "phases", MISSING), get(b, "phases", MISSING)):
                     problems.append(f"{f('pages.yaml')}: {show(pid)} gives {show(bid)} phases: "
                                     f"{show(get(b, 'phases'))}, and battles.yaml "
@@ -510,20 +523,52 @@ def check(story, only=()):
     return Checker(str(folder), only).run()
 
 
+def validated(folder):
+    """True for a story the validations of story.rules judge: it has a brief, and is not of the old form."""
+    return (folder / ".plan" / "brief.yaml").is_file() and not old_form(folder)
+
+
+def standing(story, only=()):
+    """What the validations of the early workflows say for a story of the new form, or for the sections numbered in
+    only: (lines to print, how many faults). Each validation with a fault has its name, its count and its lines;
+    what it notes and fails nothing for follows as notes. None in place of the lines for a story they do not
+    judge."""
+    folder = story_dir(story) if story else None
+    if not folder or not validated(folder):
+        return None, 0
+    out, count = [], 0
+    for name, chosen in rules.VALIDATIONS.items():
+        sections = only if "section" in chosen.per and only else [None]
+        for found in (each for section in sections for each in rules.each(name, folder, section)):
+            out += [f"note: {note}" for note in found.notes]
+            if found.faults:
+                held = f", {len(found.held)} of them waiting on an ask" if found.held else ""
+                out.append(f"{name}: {len(found.faults)} fault{'s'[: len(found.faults) != 1]} of {found.says}{held}")
+                out += [f"  {line}" for line in found.lines]
+                count += len(found.faults)
+    return out, count
+
+
 def main(argv):
-    """The command line: prints the notes, then ok, or each problem with exit code 1."""
+    """The command line: prints what the validations say, then the notes, then ok, or each problem with exit
+    code 1."""
     if not argv or not argv[0]:
         say("err", USAGE)
         return 2
+    said, faults = standing(argv[0], argv[1:])
     try:
         notes, problems = check(argv[0], argv[1:])
     except (Stop, OffMap) as e:
-        say("err", str(e))
-        return 2
-    for n in notes:
+        # a story of the new form with no section planned yet still has its brief and its sources to hold
+        if said is None or not str(e).endswith("holds no section folder"):
+            say("err", str(e))
+            return 2
+        notes, problems = [], []
+    for n in [*(said or ()), *notes]:
         say("out", n)
     if problems:
         say("out", "\n".join(problems))
+    if problems or faults:
         return 1
     say("out", "ok")
     return 0

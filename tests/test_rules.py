@@ -1,0 +1,1139 @@
+"""The rules of story.rules, one by one: for each rule of the spec a story that breaks it and gets its line. The
+story of tests/new_form_story.py keeps every rule and gets none."""
+
+import shutil
+
+import pytest
+import yaml
+
+from story import rules
+from story.forms.files import OLD, old_form
+from story.rules.plan import wikipedia_alone
+from tests.new_form_story import BATTLE as FOUGHT
+from tests.new_form_story import NO_PHASES, build, card_alone, dump, unplanned
+from workflows.outline.sources import bot_wall
+
+BRIEF, MD, SOURCES, SOURCES_MD, RULINGS = (
+    f".plan/{name}" for name in ("brief.yaml", "brief.md", "sources.yaml", "sources.md", "rulings.yaml")
+)
+P010, P020 = ".plan/010-the-march", ".plan/020-the-battle"
+BATTLE, NAMES, DESIGN = f"{P020}/battles/tannenberg-1914.yaml", ".plan/names.yaml", ".plan/map-design.yaml"
+S020, B020 = {"section": "020"}, {"section": "020", "battle": "tannenberg-1914"}
+
+
+def every(story):
+    """Each validation with its lines, for the whole story."""
+    return {(name, *found.params.values()): found for name in rules.VALIDATIONS for found in rules.each(name, story)}
+
+
+def test_the_whole_story_gets_no_line(tmp_path):
+    """The input that keeps each rule: fifteen runs of the twelve validations, no line and no file missing."""
+    found = every(build(tmp_path))
+    assert len(found) == 15 and len(rules.VALIDATIONS) == 12
+    assert {key: one.lines for key, one in found.items() if one.lines or one.unwritten} == {}
+    assert found[("battle-plan", "020", "tannenberg-1914")].notes == (
+        "battles/tannenberg-1914.yaml: 1 of the 2 moves of the phase `tannenberg-the-ring` are reconstructions",
+    )
+
+
+def text(files, path, old, new):
+    """A file as text, with one part of it changed."""
+    value = files[path] if isinstance(files[path], str) else dump(files[path])
+    assert old in value, (path, old)
+    files[path] = value.replace(old, new, 1)
+
+
+def put(path, *keys_and_value):
+    """A change that sets one value of a YAML file: put(file, "sections", 0, "pages", 2)."""
+    *keys, last, value = keys_and_value
+
+    def change(files):
+        at = files[path]
+        for key in keys:
+            at = at[key]
+        if value is DROP:
+            del at[last]
+        elif last is ADD:
+            at.append(value)
+        else:
+            at[last] = value
+
+    return change
+
+
+def swap(path, old, new):
+    return lambda files: text(files, path, old, new)
+
+
+def both(*changes):
+    def change(files):
+        for one in changes:
+            one(files)
+
+    return change
+
+
+def without(*paths):
+    def change(files):
+        for path in paths:
+            files[path] = None
+
+    return change
+
+
+def with_file(path, value="x"):
+    return lambda files: files.__setitem__(path, value)
+
+
+DROP, ADD = object(), object()
+SIDE = (f"{P020}/battles.yaml", 1, "sides", 0)
+CASES = [
+    # (rule, validation, parameters, the change, a part of the line)
+    ("F1", "brief", {}, swap(BRIEF, "'010'", "010"), "`number` in quotes: a loader reads 010"),
+    ("F2", "brief", {}, swap(BRIEF, "form: 2", "form: 2\nform: 2"), "the key `form` stands twice"),
+    ("F3", "brief", {}, swap(BRIEF, "sections:", "sections: ["), "brief.yaml is no YAML, line"),
+    ("F4", "brief", {}, put(BRIEF, "sections", 0, "note", "x"), "no part named note for the section 010"),
+    ("F5", "brief", {}, put(BRIEF, "sections", 0, "years", " "), "`years` that is not blank for the section 010"),
+    ("F11", "brief", {}, with_file(".plan/090-ghost/pages.yaml"), "a section for the folder `090-ghost`"),
+    ("F11", "brief", {}, with_file(".plan/brief/090.yaml"), "a section for the slice `brief/090.yaml`"),
+    (
+        "O1",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "number", "015"),
+        "`number` of three digits, in tens, and it has 015",
+    ),
+    (
+        "O2",
+        "brief",
+        {},
+        swap(MD, "the-march, August 1914", "the-march, Aug 1914"),
+        "the `years` of its entry, August 1914",
+    ),
+    ("O3", "brief", {}, swap(MD, "**Pages:** 3", "**Pages:** 4"), "the `pages` of its entry, 3, under `**Pages:**`"),
+    ("O4", "brief", {}, put(BRIEF, "sections", 1, "battles", 0, "id", "Tannenberg"), "`id` as `<name>-<year>`"),
+    (
+        "O4",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 1, "id", "tannenberg-1914"),
+        "one battle only with the id `tannenberg-1914`",
+    ),
+    (
+        "O5",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "battles", 0, "phase_pages", DROP),
+        "`phase_pages`, from 1 to 5, since it has `phases: true` for the battle `tannenberg-1914` of the section 020",
+    ),
+    ("O5", "brief", {}, put(BRIEF, "sections", 1, "battles", 1, "phase_pages", 1), "no `phase_pages`, since"),
+    ("O5", "brief", {}, put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 6), "`phase_pages` of 5 or less"),
+    ("O6", "brief", {}, swap(MD, "`lakes-1914` (card)", "the Lakes (card)"), "the battle id `lakes-1914` in backticks"),
+    ("O6", "brief", {}, swap(MD, "Rawa is told", "`rawa-1914` is told"), "no `rawa-1914` in backticks"),
+    ("O7", "brief", {}, put(BRIEF, "sections", 0, "pages", 2), "`pages` of 3 or more for the section 010"),
+    (
+        "O7",
+        "brief",
+        {},
+        both(put(BRIEF, "sections", 0, "pages", 9), put(BRIEF, "max_pages", 20)),
+        "eight pages at most beside its 0 phase pages, and `pages` is 9",
+    ),
+    ("O8", "brief", {}, put(BRIEF, "max_pages", 7), "7 pages at most, its `max_pages`, and the sections have 8"),
+    ("O9", "brief", {}, put(BRIEF, "sections", 0, "first", DROP), "brief.yaml: `first` for the section 010"),
+    ("O9", "brief", {}, put(BRIEF, "sections", 0, "last", "August 1914"), "`last` as a year, a year and a month"),
+    ("O9", "brief", {}, put(BRIEF, "sections", 0, "last", "1914-07"), "a `last` that is not before its `first`"),
+    (
+        "O9",
+        "brief",
+        {},
+        put(BRIEF, "sections", 1, "first", "1914-08-19"),
+        "a `first` that is not before the `last` of the section 010 for the section 020",
+    ),
+    ("O11", "brief", {}, swap(MD, "## Sections", "## Parts"), "brief.md: the heading `## Sections`"),
+    ("O11", "brief", {}, swap(MD, "The armies gather.", ""), "`**Tells:**` with a line or more for the section 010"),
+    ("O12", "brief", {}, without("story.yaml"), "story.yaml is not written"),
+    ("O12", "brief", {}, put("story.yaml", "id", "another"), "the `id` a-story, the name of its folder"),
+    ("O12", "brief", {}, put("story.yaml", "languages", []), "`languages`, a list of one language or more"),
+    ("O13", "brief", {}, put(BRIEF, "form", 1), "brief.yaml: `form` as one of 2"),
+    ("O13", "brief", {}, put(BRIEF, "form", DROP), "brief.yaml: `form: 2`, the form of the brief of a new story"),
+    ("O14", "wikipedia-urls", {}, swap("wikipedia.urls", "  # the battle", ""), "what the address is, after `#`"),
+    ("O14", "references-urls", {}, swap("references.urls", "https", "see https"), "one address that starts `http`"),
+    (
+        "O14",
+        "references-urls",
+        {},
+        swap("references.urls", "\n", "\nhttps://example.org/showalter.pdf # again\n"),
+        "an address once",
+    ),
+    (
+        "O15",
+        "wikipedia-urls",
+        {},
+        swap("wikipedia.urls", "en.wikipedia.org/wiki", "example.org"),
+        "an article of Wikipedia",
+    ),
+    ("O17", "source-map", {}, put(SOURCES, "read", "020", DROP), "an entry under `read` for the section 020"),
+    ("O17", "source-map", {}, put(SOURCES, "coverage", "030", ["primary"]), "no key 030 under `coverage`"),
+    ("O18", "source-map", {}, put(SOURCES, "read", "010", ["lost.txt"]), "a fetched file, in place of `lost.txt`"),
+    (
+        "O18",
+        "source-map",
+        {},
+        swap(SOURCES_MD, "| scholarly |", "| scholarly (a book) |"),
+        "a kind alone in the Kind cell",
+    ),
+    (
+        "O18",
+        "source-map",
+        {},
+        swap(SOURCES_MD, "| `book.txt` |", "| `other.txt` |"),
+        "a row under `## Works` for `book.txt`",
+    ),
+    (
+        "O19",
+        "source-map",
+        {},
+        put(SOURCES, "coverage", "020", ["wikipedia"]),
+        "the kinds of its `read` files, scholarly, wikipedia, under `coverage` for the section 020",
+    ),
+    (
+        "O20",
+        "source-map",
+        {},
+        both(
+            put(SOURCES, "coverage", "010", ["wikipedia", "wikipedia"]),
+            put(SOURCES, "read", "010", ["Tannenberg.wiki"]),
+        ),
+        "each kind once under `coverage` for the section 010",
+    ),
+    (
+        "O21",
+        "source-map",
+        {},
+        put(SOURCES, "against-the-brief", 0, "id", "rawa"),
+        "an `id` that opens with its section",
+    ),
+    ("O21", "source-map", {}, put(SOURCES, "against-the-brief", 1, "id", "020-calendar"), "its `section`, 020, or"),
+    ("O22", "source-map", {}, swap(SOURCES_MD, "## Unread", "## Not read"), "sources.md: the heading `## Unread`"),
+    (
+        "O23",
+        "source-map",
+        {},
+        put(SOURCES, "battles", "lakes-1914", DROP),
+        "an entry under `battles` for the battle `lakes-1914`",
+    ),
+    (
+        "O23",
+        "source-map",
+        {},
+        put(SOURCES, "battles", "rawa-1914", {"files": [], "positions": False}),
+        "no entry under `battles` for `rawa-1914`",
+    ),
+    (
+        "O23",
+        "source-map",
+        {},
+        put(SOURCES, "battles", "lakes-1914", "files", ["lost.txt"]),
+        "a fetched file, in place of `lost.txt`",
+    ),
+    (
+        "O23",
+        "source-map",
+        {},
+        swap(SOURCES_MD, "`lakes-1914`: `book.txt`", "The Lakes: `book.txt`"),
+        'the battle id `lakes-1914` in backticks in the "Battles:" part',
+    ),
+    (
+        "O24",
+        "rulings",
+        {},
+        put(SOURCES, "battles", "tannenberg-1914", "positions", False),
+        "a ruling `keep-phases` under `battles`, or `phases: false` in the brief",
+    ),
+    (
+        "O25",
+        "rulings",
+        {},
+        put(RULINGS, "against-the-brief", 0, "point", "nope"),
+        "a point of sources.yaml for the entry `nope`",
+    ),
+    (
+        "O25",
+        "rulings",
+        {},
+        put(RULINGS, "against-the-brief", 0, "reason", DROP),
+        "rulings.yaml: `reason` for the point `020-rawa`",
+    ),
+    ("O25", "rulings", {}, put(RULINGS, "thin-claims", 0, "ruling", "maybe"), "`ruling` as tell, doubt or drop"),
+    (
+        "O25",
+        "rulings",
+        {},
+        put(RULINGS, "thin-claims", 0, "claim", "020.9"),
+        "a claim of the story for the entry 020.9",
+    ),
+    (
+        "O25",
+        "rulings",
+        {},
+        put(RULINGS, "coverage", [{"section": "090", "reason": "x"}]),
+        "a section of the brief for the entry 090",
+    ),
+    (
+        "O25",
+        "rulings",
+        {},
+        put(RULINGS, "battles", [{"battle": "rawa-1914", "ruling": "keep-phases", "reason": "x"}]),
+        "a battle of the brief for the entry `rawa-1914`",
+    ),
+    (
+        "O25",
+        "rulings",
+        {},
+        put(RULINGS, "battles", [{"battle": "tannenberg-1914", "ruling": "fewer-phases", "reason": "x"}]),
+        "`pages`, the phase pages it keeps",
+    ),
+    (
+        "O26",
+        "rules",
+        {},
+        swap(".plan/rules.md", "# Story rules", "# Rules"),
+        "rules.md: `# Story rules` as its first line",
+    ),
+    (
+        "P1",
+        "page-list",
+        {"section": "010"},
+        put(f"{P010}/pages.yaml", 1, DROP),
+        "pages.yaml: 3 pages that are no phase pages, the brief's 3 less its 0 phase pages, and it has 2",
+    ),
+    (
+        "P1",
+        "plan",
+        S020,
+        put(f"{P020}/pages.yaml", 3, DROP),
+        "4 pages that are no phase pages, the brief's 5 less its 1",
+    ),
+    (
+        "P2",
+        "page-list",
+        {"section": "010"},
+        without(*(f"{P010}/{name}.yaml" for name in ("map", "text", "battles"))),
+        "no `rests_on` while the section has no map.yaml, text.yaml and battles.yaml, for the page `mobilisation`",
+    ),
+    (
+        "P3",
+        "page-list",
+        S020,
+        put(f"{P020}/pages.yaml", 0, "battles", 0, "phases", False),
+        "`phases: true`, as the brief has it, for the battle `tannenberg-1914`",
+    ),
+    (
+        "P3",
+        "page-list",
+        S020,
+        put(f"{P020}/pages.yaml", 2, "battles", []),
+        "a page with the brief's battle `lakes-1914`",
+    ),
+    (
+        "P3",
+        "plan",
+        S020,
+        put(f"{P020}/pages.yaml", 3, "battles", [{"id": "rawa-1914", "phases": False}]),
+        "no battle `rawa-1914`, which is no battle of the brief's section 020",
+    ),
+    (
+        "P4",
+        "page-list",
+        {"section": "010"},
+        put(f"{P010}/pages.yaml", 1, "until", "1914-08-09"),
+        "an `until` that is not before its `when` for the page `the-road`",
+    ),
+    (
+        "P5",
+        "page-list",
+        S020,
+        put(f"{P010}/pages.yaml", 2, "when", "1914-08-27"),
+        "a first page not before `the-border`, 1914-08-27, the last page of the section 010, for the page `tannenberg`",
+    ),
+    (
+        "P5",
+        "page-list",
+        S020,
+        put(f"{P020}/pages.yaml", 3, "markers", ["berlin"]),
+        "no marker id `berlin`, which the section 010 has too",
+    ),
+    (
+        "P5",
+        "brief",
+        {},
+        put(BRIEF, "sections", 0, "last", "1914-08"),
+        "the day in its `first` and in the `last` of the section 010, which are of one month, for the section 020",
+    ),
+    (
+        "P6",
+        "page-list",
+        S020,
+        put(f"{P020}/pages.yaml", 0, "when", "1914-08-27"),
+        "the brief's `first`, 1914-08-26, as the `when` of its first page, and `tannenberg` has 1914-08-27",
+    ),
+    ("P6", "plan", S020, put(f"{P020}/pages.yaml", 4, "when", "1914-10-02"), "the brief's `last`, 1914-09,"),
+    (
+        "L1",
+        "claims",
+        S020,
+        put(".plan/research/020.yaml", "claims", 1, "quotes", 0, "file", "new.txt"),
+        "sources.md: a row under `## Works` for `new.txt`, which the claim 020.2 quotes",
+    ),
+    (
+        "L1",
+        "claims",
+        S020,
+        put(".plan/research/020.yaml", "claims", 1, "quotes", 0, "kind", "primary"),
+        "the `kind` of its row in sources.md, scholarly, for the quote of `book.txt` for the claim 020.2",
+    ),
+    (
+        "L2",
+        "claims",
+        S020,
+        put(".plan/research/020.yaml", "claims", 2, "thin", DROP),
+        "`thin`, what was searched for a better source, as a Figure that Wikipedia alone gives, for the claim 020.3",
+    ),
+    (
+        "N1",
+        "names",
+        {},
+        put(NAMES, "people", 1, "also", ["Paul von Hindenburg"]),
+        "no form `Paul von Hindenburg`, which is the `name` of another entry of `people`, for `Alexander Samsonov`",
+    ),
+    (
+        "N1",
+        "names",
+        {},
+        put(NAMES, "people", 1, "also", ["Hindenburg"]),
+        "a check with `needs` for the phrase `Hindenburg`, which Paul von Hindenburg and Alexander Samsonov share",
+    ),
+    (
+        "N3",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "the-lakes", "markers", "allenstein", "name", "Vigneulles"),
+        "a form of names.yaml, in place of `Vigneulles`, for the marker `allenstein` of the page `the-lakes`",
+    ),
+    (
+        "N3",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "tannenberg", "routes", 0, "stations", ["Allenstein", "Hohenstein"]),
+        "in place of `Hohenstein`, for the route `second-army`",
+    ),
+    (
+        "N4",
+        "battle-plan",
+        B020,
+        put(BATTLE, "sides", 0, "units", 0, "commander", "Eighth Army, Paul von Hindenburg"),
+        "the name of a person as the commander `Eighth Army, Paul von Hindenburg`",
+    ),
+    (
+        "N5",
+        "battle-plan",
+        B020,
+        put(BATTLE, "sides", 1, "units", 0, "commander", "Aleksandr Samsonov"),
+        "`Alexander Samsonov`, the `name` of names.yaml, in place of its other form `Aleksandr Samsonov`",
+    ),
+    (
+        "M1",
+        "map-design",
+        {},
+        put(DESIGN, "zones", 0, "stands", DROP),
+        "`stands`, with a span or more, since it has `years` for the zone",
+    ),
+    (
+        "M1",
+        "map-design",
+        {},
+        put(DESIGN, "zones", 0, "stands", [{"from": "1914", "to": "1913"}]),
+        "a `to` that is not before its `from`",
+    ),
+    (
+        "M1",
+        "map-design",
+        {},
+        put(DESIGN, "zones", 0, "stands", [{"from": "1914", "to": "1916"}, {"from": "1915"}]),
+        "no two spans of `stands` that overlap",
+    ),
+    (
+        "M2",
+        "plan",
+        S020,
+        put(DESIGN, "zones", 0, "stands", [{"from": "1914-09"}]),
+        "no zone `germany-1914`, which stands 1914-09 to the end and not in the days of the page, 1914-08-26 to",
+    ),
+    (
+        "M3",
+        "map-design",
+        {},
+        put(DESIGN, "families", 1, "color", "#3d4a5d"),
+        "colours or a `pattern` that tell the families `germany` and `russia` apart",
+    ),
+    (
+        "M4",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "after", "bbox", [21.0, 53.0, 19.0, 54.5]),
+        "a `bbox` as west, south, east, north",
+    ),
+    (
+        "M4",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "after", "bbox", [9.0, 53.0, 21.0, 54.5]),
+        "a `bbox` inside the `extent`",
+    ),
+    (
+        "M5",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "after", "tally", DROP),
+        "its `tally`, since the map design sets one, for the page `after`",
+    ),
+    (
+        "C47",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "after", "zones", ["poland-1914"]),
+        "a zone of the map design for this section",
+    ),
+    (
+        "C48",
+        "plan",
+        S020,
+        both(
+            put(DESIGN, "zones", 0, "pages", {"020": ["tannenberg"]}),
+            put(f"{P020}/map.yaml", "after", "zones", ["germany-1914"]),
+        ),
+        "`germany-1914` only on the pages the map design gives it",
+    ),
+    (
+        "S1",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "tannenberg", "routes", 0, "why", DROP),
+        "its `why`, since its basis is `reconstruction`, for the route `second-army` of the page `tannenberg`",
+    ),
+    (
+        "S1",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "after", "markers", {"berg": {"name": "Berlin", "basis": "reconstruction"}}),
+        "its `why`, since its basis is `reconstruction`, for the marker `berg`",
+    ),
+    (
+        "S1",
+        "battle-plan",
+        B020,
+        put(BATTLE, "phases", 0, "moves", 0, "claim", DROP),
+        "its `claim`, since its basis is `sourced`",
+    ),
+    (
+        "S1",
+        "battle-plan",
+        B020,
+        put(BATTLE, "phases", 0, "moves", 1, "why", DROP),
+        "its `why`, since its basis is `reconstruction`",
+    ),
+    (
+        "S2",
+        "plan",
+        S020,
+        put(f"{P020}/text.yaml", "pages", "after", "images", [{"name": "army-road", "shows": "x"}]),
+        "one image only with the name `army-road`",
+    ),
+    (
+        "S2",
+        "plan",
+        S020,
+        put(f"{P020}/text.yaml", "pages", "after", "images", [{"name": "the-order", "shows": "x"}]),
+        "no image named `the-order`, which the section 010 has too, for the page `after`",
+    ),
+    (
+        "S2",
+        "plan",
+        S020,
+        put("shared/battles/lakes-1914/battle.yaml", "images", ["lakes-photo", "army-road"]),
+        "one image only with the name `army-road`, for the card of `lakes-1914`",
+    ),
+    (
+        "S3",
+        "plan",
+        S020,
+        put(f"{P020}/text.yaml", "pages", "tannenberg", "images", 0, "on", "page tannenberg"),
+        "`on` as `marker <id>`, `route <id>` or `card <battle id>`",
+    ),
+    (
+        "S3",
+        "plan",
+        S020,
+        put(f"{P020}/text.yaml", "pages", "tannenberg", "images", 0, "on", "marker berlin"),
+        "`on` as a marker of this section's plan, in place of `marker berlin`",
+    ),
+    ("S4", "plan", S020, put(*SIDE, "strength", "About 150,000"), "the author of the figure"),
+    ("S4", "plan", S020, put(*SIDE, "strength_claims", DROP), "`strength_claims`, the claims the figure is from"),
+    ("S4", "plan", S020, put(*SIDE, "strength_claims", ["020.9"]), "a claim of the story, in place of 020.9"),
+    ("S4", "plan", S020, put(*SIDE, "casualties_claims", ["020.1"]), "no `casualties_claims` without a `casualties`"),
+    ("S4", "plan", S020, put(RULINGS, "thin-claims", 0, "ruling", "drop"), "no claim ruled `drop`, as 020.3 is"),
+    (
+        "S4",
+        "plan",
+        S020,
+        put(RULINGS, "thin-claims", []),
+        "a claim that Wikipedia alone does not give, or no figure, in place of 020.3, which has no ruling",
+    ),
+    (
+        "S4",
+        "battle-plan",
+        B020,
+        put(BATTLE, "card", "sides", 0, "strength_claims", DROP),
+        "battles/tannenberg-1914.yaml: `strength_claims`, the claims the figure is from",
+    ),
+    (
+        "S5",
+        "plan",
+        S020,
+        put(f"{P020}/battles.yaml", 1, "sides", 2, "family", "russia"),
+        "the `family` of its first force, germany, for the side `Central Powers` of the battle `lakes-1914`",
+    ),
+    (
+        "S6",
+        "plan",
+        S020,
+        put("shared/battles/lakes-1914/battle.yaml", "lnglat", DROP),
+        "the card of `lakes-1914`: `lnglat`",
+    ),
+    (
+        "S6",
+        "plan",
+        S020,
+        put("shared/battles/lakes-1914/battle.yaml", "lnglat", [25.0, 54.0]),
+        "a `bbox` that holds the card of `lakes-1914`, at [25.0, 54.0], for the page `the-lakes`",
+    ),
+    (
+        "S6",
+        "plan",
+        S020,
+        put("shared/battles/lakes-1914/battle.yaml", "images", []),
+        "the image `lakes-photo` of text.yaml under its `images`",
+    ),
+    (
+        "S6",
+        "battle-plan",
+        B020,
+        put("shared/battles/tannenberg-1914/battle.yaml", "lnglat", [25.0, 54.0]),
+        (
+            "the card of `tannenberg-1914`: an `lnglat` inside the `bbox` of its page `tannenberg` in map.yaml, "
+            "[19.0, 53.0, 21.0, 54.5], and it has [25.0, 54.0]"
+        ),
+    ),
+    (
+        "S7",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "the-lakes", "markers", "allenstein", "note", "A note."),
+        "no `note`, since pages of different `when` share it, for the marker `allenstein` of the page `the-lakes`",
+    ),
+    (
+        "S8",
+        "plan",
+        S020,
+        put(f"{P010}/battles.yaml", ADD, {"id": "lakes-1914", "page": "the-road", "phases": True}),
+        "no battle `lakes-1914`, which is a battle of the section 010 too",
+    ),
+    (
+        "B1",
+        "battle-plan",
+        B020,
+        put(BATTLE, "sides", 1, "units", 0, "id", "eighth-army"),
+        "one unit only with the id `eighth-army`",
+    ),
+    (
+        "B1",
+        "battle-plan",
+        B020,
+        put(BATTLE, "phases", 0, "moves", 0, "unit", "ninth-army"),
+        "a unit of `sides` as the `unit` of a move, in place of `ninth-army`, for the phase `tannenberg-the-ring`",
+    ),
+    (
+        "B2",
+        "battle-plan",
+        B020,
+        put(BATTLE, "sources", 0, "file", ".wikipedia/Lost.wiki"),
+        "a fetched file, as `.wikipedia/<name>`",
+    ),
+    (
+        "B3",
+        "battle-plan",
+        B020,
+        without(f"{P020}/battles/tannenberg-1914-ground.geojson"),
+        "battles/tannenberg-1914-ground.geojson, the ground file, since `ground.water` is true",
+    ),
+    ("B3", "battle-plan", B020, put(BATTLE, "ground", "water", DROP), "`ground.water`"),
+    (
+        "B4",
+        "battle-plan",
+        B020,
+        both(put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 2), put(BRIEF, "sections", 1, "pages", 6)),
+        "battles/tannenberg-1914.yaml: 2 phases, the brief's `phase_pages`, and it has 1",
+    ),
+    (
+        "B5",
+        "battle-plan",
+        B020,
+        lambda files: files[f"{P020}/pages.yaml"].append(files[f"{P020}/pages.yaml"].pop(1)),
+        "the phase pages of `tannenberg-1914` straight after its page `tannenberg`, and together",
+    ),
+    (
+        "O25",
+        "rulings",
+        {},
+        put(RULINGS, "battles", [{"battle": "tannenberg-1914", "ruling": "fewer-phases", "pages": 1, "reason": "x"}]),
+        "rulings.yaml: `pages` under the brief's `phase_pages`, 1, since it is ruled `fewer-phases`, for the battle",
+    ),
+    (
+        "F5",
+        "battle-plan",
+        B020,
+        put(f"{P020}/pages.yaml", 1, "title", ""),
+        "pages.yaml, a phase page: `title` that is not blank",
+    ),
+]
+
+
+@pytest.mark.parametrize(
+    "rule, name, params, change, said", CASES, ids=[f"{case[0]}-{n}" for n, case in enumerate(CASES)]
+)
+def test_a_story_that_breaks_a_rule_gets_its_line(tmp_path, rule, name, params, change, said):
+    found = rules.run(name, build(tmp_path, change), **params)
+    hits = [fault for fault in found.faults if said in fault.line]
+    assert hits, found.lines or found.unwritten
+    assert hits[0].rule == rule, hits[0]
+
+
+def test_every_rule_of_the_spec_has_a_case():
+    ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 27)] + [f"P{n}" for n in range(1, 7)]
+    ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 6)] + [f"M{n}" for n in range(1, 6)]
+    ids += [f"S{n}" for n in range(1, 9)] + [f"B{n}" for n in range(1, 7)]
+    elsewhere = {
+        "O10": "dropped: it refuses right data (the design's review, B1)",
+        "O16": "test_a_bot_wall_is_no_page",
+        "O20": "in CASES",
+        "N2": "a note, since it refuses right names: test_a_name_a_claim_names_earlier_is_a_note",
+        "B6": "no line of its own: test_the_count_of_a_section_is_held_by_p1_and_b4",
+    }
+    assert sorted(set(ids) - {case[0] for case in CASES} - set(elsewhere)) == []
+
+
+def test_a_bot_wall_is_no_page():
+    """O16: a short page with the mark of a bot check is refused, and an article that names the word is not."""
+    assert bot_wall("Making sure you are not a bot. Protected by Anubis.") == "Anubis"
+    assert bot_wall("Anubis is the god of the dead. " * 100) is None
+    assert bot_wall("The battle of Tannenberg.") is None
+
+
+def test_the_overseer_gets_every_claim_that_wikipedia_alone_gives(tmp_path):
+    """L3: with or without `thin`."""
+    change = put(".plan/research/020.yaml", "claims", 2, "thin", DROP)
+    assert [claim["claim"] for claim in wikipedia_alone(build(tmp_path))] == ["020.3"]
+    (tmp_path / "bare").mkdir()
+    assert [(claim["claim"], claim["thin"]) for claim in wikipedia_alone(build(tmp_path / "bare", change))] == [
+        ("020.3", None)
+    ]
+
+
+def test_a_fault_of_one_form_hides_no_rule_of_the_others(tmp_path):
+    """F9, F6: a page with a fault of its own, and the rules across files still speak for the pages that stand."""
+    story = build(
+        tmp_path,
+        both(
+            put(f"{P020}/pages.yaml", 3, "title", 7),
+            put(f"{P020}/pages.yaml", 0, "battles", 0, "phases", False),
+            put(f"{P020}/pages.yaml", 4, "when", "1914-10-02"),
+        ),
+    )
+    found = rules.run("page-list", story, section="020")
+    assert sorted({fault.rule for fault in found.faults}) == ["F1", "P3", "P6"]
+    assert not any(fault.rule == "P1" for fault in found.faults), "an entry with a fault is not called missing"
+
+
+def test_a_ruling_lets_a_battle_go_on(tmp_path):
+    """O24 with a ruling `keep-phases`; B4 with a ruling `fewer-phases` (test 6 of the spec)."""
+    keep = put(
+        RULINGS, "battles", [{"battle": "tannenberg-1914", "ruling": "keep-phases", "reason": "The owner asks."}]
+    )
+    story = build(tmp_path, both(put(SOURCES, "battles", "tannenberg-1914", "positions", False), keep))
+    assert rules.run("rulings", story).lines == []
+    fewer = put(
+        RULINGS, "battles", [{"battle": "tannenberg-1914", "ruling": "fewer-phases", "pages": 1, "reason": "x"}]
+    )
+    (tmp_path / "fewer").mkdir()
+    story = build(
+        tmp_path / "fewer",
+        both(put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 2), put(BRIEF, "sections", 1, "pages", 6), fewer),
+    )
+    assert rules.run("battle-plan", story, **B020).lines == []
+    assert rules.run("rulings", story).lines == []
+
+
+def test_the_lines_that_may_be_asked_name_their_owner(tmp_path):
+    """The road of a fault: P3, P5 and P6 go to the overseer, N3 to the names, M2, M4 and M5 to the map architect,
+    B4 to the overseer, S4 to the overseer for a ruling, and S6 to the section coordinator for the box of a card
+    that is the battle coordinator's, each with a key an ask can name."""
+    change = both(
+        put(f"{P020}/pages.yaml", 0, "battles", 0, "phases", False),
+        put(f"{P020}/map.yaml", "the-lakes", "markers", "allenstein", "name", "Vigneulles"),
+        put(f"{P020}/map.yaml", "after", "tally", DROP),
+        put(f"{P020}/map.yaml", "the-end", "bbox", [9.0, 53.0, 21.0, 54.5]),
+        put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 2),
+        put(RULINGS, "thin-claims", []),
+        put("shared/battles/tannenberg-1914/battle.yaml", "lnglat", [25.0, 54.0]),
+    )
+    story = build(tmp_path, change)
+    asked = {
+        fault.rule: (fault.ask, fault.key)
+        for name, params in (("plan", S020), ("battle-plan", B020))
+        for fault in rules.run(name, story, **params).faults
+        if fault.ask
+    }
+    assert asked == {
+        "P3": ("overseer", "P3 tannenberg-1914"),
+        "N3": ("names", "N3 Vigneulles"),
+        "M4": ("map-architect", "M4 the-end"),
+        "M5": ("map-architect", "M5 after"),
+        "B4": ("overseer", "B4 tannenberg-1914"),
+        "S4": ("overseer", "S4 020.3"),
+        "S6": ("section-coordinator", "S6 tannenberg-1914"),
+    }
+    # the card of a battle with a card alone and its box are both the section coordinator's: no ask
+    (tmp_path / "alone").mkdir()
+    alone = build(tmp_path / "alone", put("shared/battles/lakes-1914/battle.yaml", "lnglat", [25.0, 54.0]))
+    assert [(fault.rule, fault.ask) for fault in rules.run("plan", alone, **S020).faults] == [("S6", None)]
+    assert sorted(rules.run("plan", story, **S020).asked) == ["map-architect", "names", "overseer"]
+
+
+def test_the_two_plans_give_lines_on_different_things(tmp_path):
+    """A fault of a phase page is the battle's line and not the section's; a fault of the section's page the
+    other way. And the section's plan stands before its battle plans are written."""
+    story = build(tmp_path, both(put(f"{P020}/pages.yaml", 1, "title", ""), put(f"{P020}/pages.yaml", 3, "date", "")))
+    assert rules.run("plan", story, **S020).lines == ["pages.yaml: `date` that is not blank for the page `after`"]
+    assert rules.run("battle-plan", story, **B020).lines == [
+        "pages.yaml, a phase page: `title` that is not blank for the page `tannenberg-the-ring`"
+    ]
+    (tmp_path / "early").mkdir()
+    early = build(
+        tmp_path / "early",
+        both(without(BATTLE, "shared/battles/tannenberg-1914/battle.yaml"), put(f"{P020}/pages.yaml", 1, DROP)),
+    )
+    assert rules.run("plan", early, **S020).lines == []
+    # a battle plan that is not written is a line of its own validation, which its coordinator may ask on (B7)
+    assert [fault.rule for fault in rules.run("battle-plan", early, **B020).faults] == ["B7"]
+
+
+def test_a_file_that_is_not_written_gives_no_line(tmp_path):
+    story = build(tmp_path, without(BRIEF, RULINGS, ".plan/rules.md", NAMES), slices=False)
+    for name in ("brief", "rules", "names", "source-map"):
+        found = rules.run(name, story)
+        assert found.faults == () and found.unwritten, name
+    # a story has no rulings until its first: the file reads as an empty one
+    found = rules.run("rulings", story)
+    assert found.faults == () and found.unwritten is None
+
+
+def test_the_phases_are_judged_before_the_first_ruling(tmp_path):
+    """O24 speaks while `rulings.yaml` is not written: a missing file is an empty set of rulings."""
+    story = build(tmp_path, both(put(SOURCES, "battles", "tannenberg-1914", "positions", False), without(RULINGS)))
+    assert not (story / RULINGS).exists()
+    (line,) = rules.run("rulings", story).faults
+    assert line.rule == "O24" and "for the battle `tannenberg-1914`" in line.line
+    (tmp_path / "whole").mkdir()
+    assert rules.run("rulings", build(tmp_path / "whole", without(RULINGS))).lines == []
+
+
+def test_a_name_a_claim_names_earlier_is_a_note(tmp_path):
+    """N2 fails nothing: on the built stories it refused right names. It is a note of the names, and it reads a
+    whole form alone, never a part of another entry's form."""
+    story = build(tmp_path, put(NAMES, "places", 2, "claim", "020.1"))
+    found = rules.run("names", story)
+    note = "names.yaml: the claim 010.1, of a section before its `claim` 020.1, may name `Berlin` of `places` first, "
+    assert found.faults == () and found.notes == (note + "by `Berlin`",)
+    assert rules.run("names", build(tmp_path, None)).notes == ()
+
+    def inside(files):
+        # `Berlin` stands in 010.1 only inside the longer form of another place
+        files[NAMES]["places"][2]["claim"] = "020.1"
+        files[NAMES]["places"].append({"name": "Berlin Palace", "today": "Berlin", "years": "whole story"})
+        claim = files[".plan/research/010.yaml"]["claims"][0]
+        claim["says"] = "Germany mobilised at the Berlin Palace on 1 August 1914."
+
+    assert rules.run("names", build(tmp_path, inside)).notes == ()
+
+
+def test_the_count_of_a_section_is_held_by_p1_and_b4(tmp_path):
+    """The spec's B6 is no line: a section's plan holds the brief's `pages` where its own pages are the brief's
+    less the phase pages (P1), each battle plan has the phases the brief or a ruling gives it (B4), and a battle's
+    phase pages are its phases (story.battleplan). Each says its line to the agent that wrote the pages, and the
+    battle coordinator never gets the section coordinator's."""
+    from story.battleplan import BattlePlan
+    from story.pagelists import PageLists
+
+    def counts(story):
+        pages = yaml.safe_load((story / P020 / "pages.yaml").read_text())
+        slice = yaml.safe_load((story / ".plan/brief/020.yaml").read_text())
+        return len(pages), slice["pages"]
+
+    def phases(story):
+        lists = PageLists(story)
+        return BattlePlan(story, lists.of("020"), "tannenberg-1914").lacks([], {"020.1", "020.2", "020.3"}, {})
+
+    said = "its `phases`, a phase for each phase page of pages.yaml in their order, and no others"
+    story = build(tmp_path)
+    assert counts(story) == (5, 5) and said not in phases(story)
+    assert rules.run("plan", story, **S020).lines == [] == rules.run("battle-plan", story, **B020).lines
+
+    # a page of its own that the section coordinator dropped: P1, to it, and no line to the battle coordinator
+    story = build(tmp_path, put(f"{P020}/pages.yaml", 3, DROP))
+    assert [fault.rule for fault in rules.run("plan", story, **S020).faults] == ["P1"]
+    assert rules.run("battle-plan", story, **B020).lines == [] and said not in phases(story)
+
+    # a phase page that the battle coordinator dropped: its own task's line, and none to the section coordinator
+    story = build(tmp_path, put(f"{P020}/pages.yaml", 1, DROP))
+    assert rules.run("plan", story, **S020).lines == [] and said in phases(story)
+
+    # a ruling `fewer-phases` takes a phase page off: the count is the brief's less that page, and nothing speaks
+    fewer = [{"battle": "tannenberg-1914", "ruling": "fewer-phases", "pages": 1, "reason": "One phase."}]
+    more = both(
+        put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 2),
+        put(BRIEF, "sections", 1, "pages", 6),
+        swap(MD, "**Pages:** 5", "**Pages:** 6"),
+    )
+    story = build(tmp_path, both(more, put(RULINGS, "battles", fewer)))
+    assert counts(story) == (5, 6) and said not in phases(story)
+    assert rules.run("plan", story, **S020).lines == [] == rules.run("battle-plan", story, **B020).lines
+    # without the ruling the battle plan is a phase short, and B4 says so to the battle coordinator
+    assert [fault.rule for fault in rules.run("battle-plan", build(tmp_path, more), **B020).faults] == ["B4"]
+
+
+def test_a_ruling_of_fewer_phases_without_its_pages_raises_nothing(tmp_path):
+    """A `fewer-phases` ruling without `pages` is the overseer's fault (O25). The battle plan's validation gives
+    no line of a rule that raised, and no line of its own on the count it cannot know."""
+    ruling = [{"battle": "tannenberg-1914", "ruling": "fewer-phases", "reason": "One."}]
+    change = both(
+        put(BRIEF, "sections", 1, "battles", 0, "phase_pages", 2),
+        put(BRIEF, "sections", 1, "pages", 6),
+        put(RULINGS, "battles", ruling),
+    )
+    story = build(tmp_path, change)
+    assert rules.run("battle-plan", story, **B020).lines == []
+    (line,) = rules.run("rulings", story).faults
+    assert line.rule == "O25" and "`pages`, the phase pages it keeps, from 1 to 4" in line.line
+
+
+def test_a_figure_without_a_number_needs_no_author(tmp_path):
+    """S4 asks for an author only where the text holds a number."""
+    story = build(tmp_path, put(*SIDE, "strength", "Elements of five divisions"))
+    assert not [fault for fault in rules.run("plan", story, **S020).faults if "the author" in fault.line]
+    story = build(tmp_path, put(*SIDE, "strength", "Elements of 5 divisions"))
+    (line,) = [fault for fault in rules.run("plan", story, **S020).faults if "the author" in fault.line]
+    assert "`12,000 (Showalter)`, or before a colon, `Showalter: 12,000`" in line.line
+
+
+def test_an_answer_is_kept_until_a_file_it_read_changes(tmp_path, monkeypatch):
+    """story.rules.run gives the answer it kept while no file the validation read has changed, and judges anew a
+    file that was rewritten, a file that came, and a folder that gained a file."""
+    story = build(tmp_path)
+    judged, original = [], rules.judged
+    monkeypatch.setattr(rules, "judged", lambda chosen, *rest: judged.append(chosen.name) or original(chosen, *rest))
+    first = rules.run("plan", story, **S020)
+    assert rules.run("plan", story, **S020) is first and judged == ["plan"]
+    # a file of another section that the rules read across sections, rewritten with the same length
+    file = story / P010 / "text.yaml"
+    file.write_text(file.read_text().replace("the-order", "army-road"))
+    again = rules.run("plan", story, **S020)
+    assert judged == ["plan", "plan"] and any("no image named `army-road`" in line for line in again.lines)
+    # an asks file that comes, and a ground file that goes
+    assert rules.run("battle-plan", story, **B020) is rules.run("battle-plan", story, **B020)
+    (story / P020 / "battles" / "tannenberg-1914-ground.geojson").unlink()
+    assert [fault.rule for fault in rules.run("battle-plan", story, **B020).faults] == ["B3"]
+    # with the switch off every call judges
+    monkeypatch.setenv("HISTORY_RULES_MEMO", "0")
+    count = len(judged)
+    rules.run("plan", story, **S020), rules.run("plan", story, **S020)
+    assert len(judged) == count + 2
+
+
+def test_a_story_of_the_old_form_is_not_judged(tmp_path):
+    """A brief without `form` is of the old form for the stories named, and a fault (O13) for every other."""
+    story = build(tmp_path, put(BRIEF, "form", DROP))
+    assert not old_form(story) and any(fault.rule == "O13" for fault in rules.run("brief", story).faults)
+    old = story.with_name(OLD[0])
+    shutil.copytree(story, old)
+    assert old_form(old) and rules.run("brief", old).faults == () and rules.run("brief", old, even_old=True).faults
+    brief = old / ".plan" / "brief.yaml"
+    brief.write_text("form: 2\n" + brief.read_text())
+    assert not old_form(old)
+
+
+GARBAGE = [
+    "",
+    "7",
+    "- 1\n- [2]",
+    "a: [",
+    "? [a]\n: 1",
+    "sections: 7",
+    "{claims: {a: 1}, people: 3, zones: [1], pages: x}",
+    "- {id: 7, battles: 3, markers: {}, phase_of: [], when: [1]}\n- 3",
+    "\x00\x01",
+    "a: &a [*a]",
+    yaml.safe_dump(
+        {
+            "sections": [{"number": [], "battles": [3, {"id": {}}]}, None],
+            "pages": {"a": 3, "b": {}},
+            "section": 3,
+            "claims": [3, {"id": "020.1", "quotes": 3}],
+            "coverage": [],
+            "read": 7,
+            "battles": {"x": 3},
+            "people": [3],
+            "families": [{}],
+            "zones": [{"stands": 3}],
+        }
+    ),
+]
+
+
+@pytest.mark.parametrize("garbage", range(len(GARBAGE)))
+def test_no_rule_raises_on_any_file(tmp_path, garbage):
+    """F7: each file of the story in turn as a text that is no file of its kind, and every validation run."""
+    from tests.new_form_story import fresh
+
+    paths = [path for path in fresh() if path.endswith((".yaml", ".md", ".urls"))]
+    for n, path in enumerate(paths):
+        root = tmp_path / str(n)
+        root.mkdir()
+        story = build(root, with_file(path, GARBAGE[garbage]), slices=path != BRIEF)
+        raised = [
+            line
+            for found in every(story).values()
+            for fault in found.faults
+            if fault.rule == "raised"
+            for line in [fault.line]
+        ]
+        assert raised == [], path
+
+
+def test_a_file_without_a_row_gives_one_line_for_all_its_claims(tmp_path):
+    """L1: a file three claims quote and no row holds is one line, not three."""
+
+    def no_row(files):
+        for claim in files[".plan/research/020.yaml"]["claims"][:3]:
+            claim["quotes"][0]["file"] = "new.txt"
+
+    found = rules.run("claims", build(tmp_path, no_row), section="020")
+    assert [line for line in found.lines if "new.txt" in line] == [
+        "sources.md: a row under `## Works` for `new.txt`, which the claim 020.1 and 2 more quote"
+    ]
+
+
+def test_a_battle_with_phases_has_its_plan_or_a_ruling_of_no_phases(tmp_path):
+    """B7: a battle plan that is not written is a line of its validation, which may be asked of the overseer. A
+    ruling `no-phases` leaves the battle a card alone: its validation says nothing, with or without a plan, and the
+    section's own pages are still the brief's less its phase pages (P1), so the section has that battle's phase
+    pages fewer than the brief's `pages`."""
+    story = build(tmp_path, unplanned)
+    found = rules.run("battle-plan", story, **B020)
+    (fault,) = found.faults
+    assert found.unwritten is None and (fault.rule, fault.ask, fault.key) == ("B7", "overseer", f"B7 {FOUGHT}")
+    assert fault.line == (
+        f"battles/{FOUGHT}.yaml: the plan of the battle `{FOUGHT}`, or an ask where no file gives the positions "
+        "of both sides"
+    )
+    assert [one.lines for one in rules.each("battle-plan", story)] == [[fault.line]]
+
+    story = build(tmp_path, card_alone)
+    pages = yaml.safe_load((story / P020 / "pages.yaml").read_text())
+    slice = yaml.safe_load((story / ".plan/brief/020.yaml").read_text())
+    assert (len(pages), slice["pages"]) == (4, 5), "the section has the battle's one phase page fewer"
+    assert pages[0]["battles"] == [{"id": FOUGHT, "phases": True}], "the page list stays as it was agreed"
+    for name, params in (("battle-plan", B020), ("plan", S020), ("page-list", S020), ("rulings", {}), ("brief", {})):
+        found = rules.run(name, story, **params)
+        assert found.faults == () and found.unwritten is None, (name, found.lines)
+    # the card is the section coordinator's now: its rules speak in the section's validation
+    story = build(tmp_path, both(card_alone, put(f"shared/battles/{FOUGHT}/battle.yaml", "lnglat", [25.0, 54.0])))
+    assert rules.run("battle-plan", story, **B020).faults == ()
+    assert rules.run("plan", story, **S020).lines == [
+        f"map.yaml: a `bbox` that holds the card of `{FOUGHT}`, at [25.0, 54.0], for the page `tannenberg`"
+    ]
+    # a plan that was written before the ruling is not judged: story.fullplan asks the section for its removal
+    story = build(tmp_path, put(RULINGS, "battles", [dict(NO_PHASES)]))
+    assert rules.run("battle-plan", story, **B020).faults == ()
+
+
+def test_the_section_is_asked_for_the_card_of_a_battle_ruled_no_phases(tmp_path):
+    """story.fullplan and story.battleplan read the ruling: the battle coordinator's task lacks nothing, and the
+    section's plan lacks the battle as a battle with a card alone until its coordinator writes it so."""
+    from story.battleplan import BattlePlan
+    from story.claims import Claims, read_from
+    from story.fullplan import section_plan_lacks
+    from story.pagelists import PageLists
+    from story.rulings import Rulings
+
+    def lacks(story):
+        lists = PageLists(story)
+        _, ids = read_from(story, [each.number for each in lists.lists])
+        own = BattlePlan(story, lists.of("020"), FOUGHT).lacks([], ids, {})
+        return own, section_plan_lacks(story, lists, Claims(story, "020"), "020", ids)
+
+    story = build(tmp_path, both(unplanned, put(RULINGS, "battles", [dict(NO_PHASES)])))
+    assert Rulings(story).no_phases(FOUGHT) and not Rulings(story).no_phases("lakes-1914")
+    own, section = lacks(story)
+    assert (
+        own == []
+        and (
+            f"battles.yaml: `phases: false`, on its page of pages.yaml, with its card, for the battle `{FOUGHT}`, which "
+            "its ruling `no-phases` leaves a card alone"
+        )
+        in section
+    )
+    assert not [line for line in lacks(build(tmp_path, card_alone))[1] if line.startswith("battles.yaml")]
+    # a ruling with no reason does not count, here as in the form
+    story = build(tmp_path, both(unplanned, put(RULINGS, "battles", [{"battle": FOUGHT, "ruling": "no-phases"}])))
+    assert not Rulings(story).no_phases(FOUGHT) and f"battles/{FOUGHT}.yaml is not written" in lacks(story)[0]
+
+
+@pytest.mark.parametrize(
+    ("change", "line"),
+    [
+        (
+            put(RULINGS, "battles", [{**NO_PHASES, "pages": 1}]),
+            "no `pages`, since it is ruled `no-phases`,",
+        ),
+        (
+            put(RULINGS, "battles", [dict(NO_PHASES), {"battle": FOUGHT, "ruling": "keep-phases", "reason": "Kept."}]),
+            f"rulings.yaml: one ruling for the battle `{FOUGHT}`: `no-phases` leaves it a card alone",
+        ),
+        (
+            put(RULINGS, "battles", [{**NO_PHASES, "battle": "lakes-1914"}]),
+            "rulings.yaml: no ruling `no-phases` for the battle `lakes-1914`, which has `phases: false` in the brief",
+        ),
+    ],
+)
+def test_a_ruling_of_no_phases_that_does_not_count_is_the_overseers(tmp_path, change, line):
+    """O25: `no-phases` takes no `pages`, stands alone for its battle, and is of a battle the brief gives phases."""
+    found = rules.run("rulings", build(tmp_path, both(card_alone, change)))
+    assert [fault.rule for fault in found.faults] == ["O25"] and line in found.lines[0]
+
+
+def test_a_ruling_of_no_phases_answers_the_missing_positions(tmp_path):
+    """O24: a battle with phases and no file with the positions of both sides needs `keep-phases`, or, once the
+    battle coordinator has asked in `plan`, `no-phases`."""
+    positions = put(SOURCES, "battles", FOUGHT, "positions", False)
+    assert [fault.rule for fault in rules.run("rulings", build(tmp_path, positions)).faults] == ["O24"]
+    assert rules.run("rulings", build(tmp_path, both(card_alone, positions))).faults == ()

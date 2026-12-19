@@ -28,3 +28,4 @@ brief's is a reason to look at that section's list again.
 
 The check passes while the value is the page lists'. A page added, dropped or split after this, or a battle given
 phases or taken from them, asks for the agreement again.
+Where the context lists `lacks`, `rulings.yaml` has a fault: put each line right.

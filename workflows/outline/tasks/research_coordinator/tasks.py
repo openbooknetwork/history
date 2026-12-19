@@ -1,6 +1,6 @@
 """The tasks of the research-coordinator."""
 
-from story.constraints import BriefWritten
+from story.constraints import BriefWritten, stands, validated
 
 from ...constraints import ArticlesFetched, ArticlesListed, ReferencesFetched, ReferencesListed
 from ..base import OutlineTask
@@ -12,7 +12,8 @@ class FindArticles(OutlineTask):
     groups = "research-coordinator"
     agent_name = "research-coordinator"
     dependencies = "write-brief"
-    checkability_constraints = BriefWritten
+    checkability_constraints = (BriefWritten, stands("brief"))
+    success_constraints = validated("wikipedia-urls")
 
     def check(self):
         found, least = len(self.wikipedia.addresses), self.wikipedia.least
@@ -25,12 +26,13 @@ class FindArticles(OutlineTask):
 
 
 class FetchArticles(OutlineTask):
-    """Every article of `wikipedia.urls` is in `.wikipedia/`, as `<Title>.wiki`."""
+    """Every article of `wikipedia.urls` is in `.wikipedia/`, as `<Title>.wiki`. Once its fetch has tried every
+    address left, the task is blocked and names each with the reason."""
 
     groups = "research-coordinator"
     agent_name = "research-coordinator"
     dependencies = FindArticles
-    checkability_constraints = ArticlesListed
+    checkability_constraints = (ArticlesListed, stands("wikipedia-urls"))
     success_constraints = ArticlesFetched
     populate_missing_context = True
 
@@ -45,7 +47,8 @@ class FindReferences(OutlineTask):
     agent_name = "research-coordinator"
     dependencies = FetchArticles
     # Without these the task asks for the action before the articles whose footnotes lead to the sources are on disk.
-    checkability_constraints = (ArticlesListed, ArticlesFetched)
+    checkability_constraints = (ArticlesListed, ArticlesFetched, stands("brief"), stands("wikipedia-urls"))
+    success_constraints = validated("references-urls")
 
     def check(self):
         found, least = len(self.references.addresses), self.references.least
@@ -60,13 +63,14 @@ class FindReferences(OutlineTask):
 
 class FetchReferences(OutlineTask):
     """Every source of `references.urls` is in `.references/`. The task fails while one is not: Winslow runs a
-    task only after its check has failed. An address that still fails after the fetch is for the agent to replace
-    with another address of the same work, or to take off the list."""
+    task only after its check has failed. Once its fetch has tried every address left, the task is blocked and
+    names each with the reason, a bot check among them (O16): it is not fetched again in every round. Such an
+    address is replaced with another address of the same work, taken off the list, or saved from a browser."""
 
     groups = "research-coordinator"
     agent_name = "research-coordinator"
     dependencies = FindReferences
-    checkability_constraints = ReferencesListed
+    checkability_constraints = (ReferencesListed, stands("references-urls"))
     success_constraints = ReferencesFetched
     populate_missing_context = True
 
@@ -82,7 +86,9 @@ class WriteSourceMap(OutlineTask):
     agent_name = "research-coordinator"
     dependencies = FetchReferences
     # Without these the task asks for the map before the sources it describes are listed and on disk.
-    checkability_constraints = (ArticlesListed, ArticlesFetched, ReferencesListed, ReferencesFetched)
+    checkability_constraints = (ArticlesListed, ArticlesFetched, ReferencesListed, ReferencesFetched,
+                                stands("brief"), stands("wikipedia-urls"), stands("references-urls"))
+    success_constraints = validated("source-map")
 
     def check(self):
         lacks = self.source_map.summary(self.brief.sections, self.wikipedia.files + self.references.files)

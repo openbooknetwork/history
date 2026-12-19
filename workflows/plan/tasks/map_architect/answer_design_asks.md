@@ -1,0 +1,33 @@
+# Answer the asks on the map design
+
+## Goal
+
+Each ask to you has an answer. A section coordinator writes an ask where its `map.yaml` and the design do not fit, and
+it finds the design at fault: a zone that does not stand in the days of a page, a zone or a family the design does
+not give its section, a `tally` the story does not count, or an `extent` that does not hold the `bbox` of a page. Its
+task waits until you answer. The context lists the asks under `asks`.
+
+## Reads
+
+- What an ask holds, where you write the answer, and what `stands` and `changed` mean:
+  `awk '/^## /{p=/Reads|Writes|How/} p' workflows/pre_plan/tasks/overseer/answer_brief_asks.md`
+- `content/<story>/.plan/map-design.yaml`, and the asker's `pages.yaml` and `map.yaml`.
+
+## How
+
+- The design is wrong: change it, a zone's `stands`, `sections` or `pages`, a family's `sections`, the `tally`, or
+  the `extent` where the story needs the land the page shows. Then answer `changed`. The task `design-map` checks
+  the design again, and `apply-map` writes the new `extent` into `story.yaml`.
+- The design is right: answer `stands`, and name in the reason the zone the page should show, or the `bbox` that
+  lies inside the `extent`. A zone that does not stand in the days of a page is often right for a page that tells
+  more days than its `when`: say then that the page takes an `until` in `pages.yaml`.
+
+You do not answer `outline`: that ruling is the overseer's.
+
+## Limits
+
+Write the design file and the `answer` of each ask, and nothing else.
+
+## Done
+
+The check passes once no ask to you waits.

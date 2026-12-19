@@ -1,6 +1,6 @@
 """The tasks of the researcher, one for each section: a researcher takes the one whose `section` is its own."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, stands, validated
 from story.disk import first
 from winslow import Producer
 
@@ -15,7 +15,8 @@ class WriteClaims(Producer, SectionTask):
 
     groups = "researcher"
     agent_name = "researcher-{section}"
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, stands("brief"))
+    success_constraints = validated("claims")
 
     def review_fingerprint(self):
         return self.claims.fingerprint()

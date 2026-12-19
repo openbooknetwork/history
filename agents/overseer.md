@@ -20,6 +20,7 @@ Whoever takes the story over, on another machine or in another session, starts f
 | `rules.md` | you alone | every standing rule of this story, beyond `agents/` |
 | `rulings.yaml` | you | each ruling a task waited for, with its reason |
 | `decisions.md` | you | each other decision with its reason, and what is left to do |
+| `asks/<file>.yaml` | the agent whose check names it | what a later file's agent asks the owner of an earlier file, with the owner's answer |
 | `<number>-<section id>/pages.yaml` | `section-coordinator` | the core of each page: its id, title, dates, what it tells, its claims, markers and battles |
 | `<number>-<section id>/map.yaml` | `section-coordinator` | each page's frame, zones, routes and markers, each with its basis |
 | `<number>-<section id>/text.yaml` | `section-coordinator` | the section's frame, and each page's account, files, disputes and images |
@@ -153,6 +154,9 @@ it asks. Do them as `agents/winslow.md` says.
   ask. In a cloud run it is yours, as "Rulings" in `agents/cloud.md` says. Write the ruling to `rulings.yaml` in the
   form the task's file gives.
 - **`write-rules`.** Write `content/<story>/.plan/rules.md` as `write_rules.md` says.
+- **`answer-brief-asks`**, in `pre-plan` and in `plan`. A coordinator asks where it finds the brief at fault, and
+  waits. Answer each ask as `answer_brief_asks.md` says. No task of the two workflows changes the brief: where it
+  must change, you answer `outline` and run `outline` again.
 - **`place-images`.** Winslow writes the story's image index. The task asks you for a name that no list of
   images names and for the story's cover in `story.yaml`, as `place_images.md` says.
 - `slice-brief` and `export-plan` are Winslow's own work: the launcher runs them.
@@ -375,7 +379,11 @@ whose inputs changed asks for work again, and a review whose work changed since 
 run the launcher for the workflow of the file you changed, and for each workflow after it.
 
 A change to the story's shape, such as a page added, removed or split, or a battle that loses its phase pages,
-starts in the section's page list or its plan, and never in the built pages.
+starts in the brief, which holds each section's count of pages, its battles and their phase pages, and never in the
+built pages. Change the brief in `outline`, agree it again, and run each workflow after it. A battle that keeps
+fewer phase pages than the brief gives needs no change of the brief: it has a ruling `fewer-phases`. Nor does a
+battle that loses them in `plan` because no file gives the positions of both sides: it has a ruling `no-phases`,
+and keeps a card alone.
 
 ## Commits
 

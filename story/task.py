@@ -9,6 +9,7 @@ from winslow.exceptions import MisconfigurationError, signal_context
 
 from . import changes
 from .brief import Brief
+from .constraints import validation_lacks
 from .disk import CONTENT, ROOT
 from .pagelists import PageLists
 from .reviews import TOO_LONG, producer_reviews, size, unchecked, wrong_changes
@@ -134,8 +135,10 @@ class StoryTask(Task):
             retype = wrong_changes(self) if isinstance(self, Reviewer) else {}
             # a fix with no `after` leaves the reviewer in review, where no success constraint runs: each signal says it
             held = unchecked(self) if isinstance(self, Reviewer) else {}
+            # a producer hears the failures of a review before its validations: that signal carries their lines too
+            lacks = validation_lacks(self) if "failures" in (context or {}) and "lacks" not in context else {}
             own = {**own, **({"reviews": reviews} if reviews else {}), **({"retype": retype} if retype else {}),
-                   **({"unchecked": held} if held else {})}
+                   **({"unchecked": held} if held else {}), **lacks}
         except Exception as error:  # noqa: BLE001 - any fault of a file the context reads
             own = {"context_error": f"{type(error).__name__}: {error}"}
         return within_limit(own, context or {})

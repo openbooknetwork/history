@@ -42,10 +42,13 @@ zones:
   - id: english-normandy-1420
     family: english
     land: "Normandy, with the towns the English held by 1420."
-    years: "1420 to 1449"
+    years: "1420 to 1449"             # as a reader sees it
+    stands:                            # when the zone stands, for the checks: one span or more
+      - from: "1420"                   # in the form of a page's `when`, in quotes
+        to: "1449"                     # the last day it stands; left out where it stands to the story's end
     basis: "By provinces and towns, with no line: the conquest of 1417 to 1419."
     claims: ["010.31", "010.33"]       # the claims it rests on, or [] for a reconstruction
-    reconstruction: "true"             # where no source gives the line and the zone is inferred
+    reconstruction: true               # no quotes. Where no source gives the line and the zone is inferred
     shared: normandy-1420              # a folder of content/shared/zones/ with the same land and years
     sections: ["010", "020"]           # sections of its family
     pages: { "020": ["the-voices"] }   # where a section draws it on some of its pages only
@@ -53,6 +56,7 @@ zones:
     same_as: english-normandy-1420     # the same land under a new id, in place of land and basis
     family: english
     years: "1429"
+    stands: [{ from: "1429", to: "1429" }]
     sections: ["030"]
 tally: { label: "Dead", note: "The dead of each battle, by author." }   # where the story counts page by page
 notes: "How the zones fit, and the reasons for the box."
@@ -63,6 +67,10 @@ read:
 `opacity` (0.1 to 1), `smoothing` (a whole number of passes), `aliases`, `pattern`, `shared`, `pages` and `tally`
 are left out where the story needs none. `read` says which claims the design was made from: write the mapping the
 context gives, with every section it holds.
+
+- A zone with `years` has `stands`. In a span `to` is not before `from`, and no two spans of a zone overlap. A page
+  may show a zone only where a span meets the days of the page, from its `when` to its `until`.
+- Where the design sets a `tally`, every page of every section's `map.yaml` has its `tally`.
 
 ## Tools
 
@@ -76,8 +84,8 @@ context gives, with every section it holds.
 - **Families.** Each state, army and people of the story gets a family. The family that lies on top has the lowest
   priority number. Two families that never share land may have the same number. A state another story shows takes
   the colour it has there. Two families whose zones can stand on one page differ clearly in colour, or one takes a
-  `pattern`: no check sees this before the pages are built. A family that only a route or a battle card uses has no
-  zone.
+  `pattern`: the check measures the colours of the families whose zones stand in one section. A family that only a
+  route or a battle card uses has no zone.
 - **Zones.** The zones the story needs, section by section. Name the shared zone that covers the same land in the
   same years, where one exists.
 - **The basis.** Each zone says in a line how the sources give its edge. Where no source gives a line and the zone is
@@ -93,8 +101,9 @@ Write the design file and no other. A claim you find wrong is the researcher's: 
 
 ## Done
 
-The check of the task passes. Where it does not, the context lists under `lacks` each thing that is missing. Winslow
-then writes the map fields of `content/<story>/story.yaml` from the design.
+The check of the task passes. Where it does not, the context lists under `lacks` each thing that is missing, as
+point 1 of `agents/making.md` says. Winslow then writes the map fields of `content/<story>/story.yaml` from the
+design.
 
 Your report: the families, each shared zone the story takes, each zone that is a reconstruction, and each state you
 drew into another's zone with the reason.

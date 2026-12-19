@@ -61,6 +61,14 @@ read:
 - `claim` says where the sources first name it, and nothing about the texts: `names.md` shows it as "First named
   in". An entry that stands in no claim, such as the writer of a source, gives the number of its `section` instead.
 - `also`, `other_forms`, `forms`, `works` and `checks` are left out where there are none.
+- No `also` and no `other_forms` of an entry is the `name` of another entry of its list. Two entries of one list that
+  share a bare form, such as two men called "Charles", have an entry of `checks` with `needs`.
+- An entry's `claim` is of no later section than the first section a claim of which names the entry. No check holds
+  this: a form may stand in an earlier claim as a part of another name. `plan_check` prints as a `note:` each entry
+  whose `name`, `also` or `other_forms` stands whole in a claim of an earlier section: read each, and change the
+  `claim` where it is the same person, place or state.
+- `other_forms` holds each form a source writes for a commander. A battle plan that writes such a form is told the
+  `name`.
 - `read` says which claims the names were decided from: the mapping the context gives under `read`, with every
   section it holds.
 
@@ -104,7 +112,8 @@ researcher's: it goes into your report.
 
 ## Done
 
-The check of the task passes. Where it does not, the context lists under `lacks` each thing that is missing.
+The check of the task passes. Where it does not, the context lists under `lacks` each thing that is missing, as
+point 1 of `agents/making.md` says.
 
 Your report: the count of people, places and states, each name where the sources differ and the form you chose, and
 each form that differs from another story's names.

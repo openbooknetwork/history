@@ -73,6 +73,9 @@
       "reconstruction",
       "unknown"
      ]
+    },
+    "water": {
+     "type": "boolean"
     }
    }
   },
@@ -264,8 +267,36 @@
           },
           "casualties": {
            "type": "string"
+          },
+          "strength_claims": {
+           "type": "array",
+           "items": {
+            "type": "string",
+            "pattern": "^\\d{3}\\.\\d+$"
+           }
+          },
+          "casualties_claims": {
+           "type": "array",
+           "items": {
+            "type": "string",
+            "pattern": "^\\d{3}\\.\\d+$"
+           }
           }
          }
+        }
+       },
+       "strength_claims": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "pattern": "^\\d{3}\\.\\d+$"
+        }
+       },
+       "casualties_claims": {
+        "type": "array",
+        "items": {
+         "type": "string",
+         "pattern": "^\\d{3}\\.\\d+$"
         }
        }
       }

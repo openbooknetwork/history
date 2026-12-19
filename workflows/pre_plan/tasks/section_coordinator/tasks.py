@@ -2,7 +2,7 @@
 its own."""
 
 from story.brief import section_parameters
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, stands, validated
 from story.disk import ROOT, written
 from story.task import StoryTask
 from winslow import Parameter, Producer
@@ -15,7 +15,8 @@ class WritePageList(Producer, StoryTask):
     section = Parameter()
     groups = "section-coordinator"
     agent_name = "section-coordinator-{section}"
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    checkability_constraints = (BriefAgreed, BriefSliced, stands("brief"), stands("rules"))
+    success_constraints = validated("page-list")
 
     @classmethod
     def get_parameters(cls, workflow_config):

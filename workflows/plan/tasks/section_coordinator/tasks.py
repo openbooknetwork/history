@@ -1,7 +1,7 @@
 """The tasks of the section-coordinator, one for each section: a coordinator takes the one whose `section` is
 its own."""
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, stands, validated
 from story.disk import ROOT, first, tally
 from story.reviews import depended, reviewer_passed
 from winslow import Producer
@@ -11,6 +11,7 @@ from ...constraints import PageListAgreed, ThinClaimsRuled
 from story.fullplan import FullPlan, section_plan_lacks
 from story.mapdesign import MapDesign
 from story.names import Names
+from story.tasks.asks import AnswerAsksTask
 from ..base import SectionTask
 
 
@@ -21,7 +22,9 @@ class WritePlan(Producer, SectionTask):
     groups = "section-coordinator"
     agent_name = "section-coordinator-{section}"
     dependencies = ("review-claims", "decide-names", "design-map")
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ThinClaimsRuled)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ThinClaimsRuled, stands("brief"),
+                                stands("claims"), stands("rulings"), stands("names"), stands("map-design"))
+    success_constraints = validated("plan")
 
     def can_check(self):
         passed = reviewer_passed(depended(self, "review-claims"))
@@ -50,3 +53,14 @@ class WritePlan(Producer, SectionTask):
             message = f"the plan of the section {self.section} lacks: {short}"
             self.require_action(message, context={"lacks": first(lacks)})
         return True
+
+
+class AnswerPlanAsks(AnswerAsksTask, SectionTask):
+    """No ask of a battle coordinator on the section's plan waits for the section coordinator's answer: a card
+    of a battle with phases that lies outside the `bbox` of its page. The card is the battle coordinator's and
+    `map.yaml` the section coordinator's."""
+
+    groups = "section-coordinator"
+    agent_name = "section-coordinator-{section}"
+    role = "section-coordinator"
+    validations = ("battle-plan",)

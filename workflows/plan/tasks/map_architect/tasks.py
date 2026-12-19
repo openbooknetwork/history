@@ -1,7 +1,7 @@
 """The tasks of the map-architect: `!g map-architect` selects them.
 """
 
-from story.constraints import BriefAgreed, BriefSliced
+from story.constraints import BriefAgreed, BriefSliced, stands, validated
 from story.disk import ROOT, first
 
 from story.claims import read_from
@@ -10,6 +10,7 @@ from story.mapdesign import MapDesign, in_short
 from story.names import Names
 from ...storyfile import StoryFile
 from story.task import StoryTask
+from story.tasks.asks import AnswerAsksTask
 
 
 class DesignMap(StoryTask):
@@ -20,7 +21,9 @@ class DesignMap(StoryTask):
     groups = "map-architect"
     agent_name = "map-architect"
     dependencies = "decide-names"
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled,
+                                stands("brief"), stands("claims"), stands("names"))
+    success_constraints = validated("map-design")
 
     def can_check(self):
         said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
@@ -53,7 +56,8 @@ class ApplyMap(StoryTask):
     groups = "map-architect"
     agent_name = "map-architect"
     dependencies = DesignMap
-    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled)
+    checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled,
+                                stands("brief"), stands("map-design"))
 
     def can_check(self):
         said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
@@ -66,3 +70,13 @@ class ApplyMap(StoryTask):
 
     def check(self):
         return StoryFile(self.story).map_fields() == MapDesign(self.story).story_fields()
+
+
+class AnswerDesignAsks(AnswerAsksTask):
+    """No ask of a section coordinator on the map design waits for the map architect's answer: a zone and a page
+    that do not fit, or a page with no tally."""
+
+    groups = "map-architect"
+    agent_name = "map-architect"
+    role = "map-architect"
+    validations = ("plan", "battle-plan")

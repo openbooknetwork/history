@@ -1,0 +1,707 @@
+"""The validations of `plan`: the claims of a section, the names, the map design, the plan of a section and the
+plan of a battle. Rule ids are those of the spec: L, N, M, S and B.
+
+The plan of a section and the plan of a battle give lines on different things, so that two agents are never asked
+for one entry. The section's validation reads the pages that are no phase pages, the three files beside them and
+the cards of the battles with a card alone. A battle's validation reads its own file, its phase pages and its card.
+
+The count of a whole section, the spec's B6, is no line of its own: the section's pages that are no phase pages are
+held by P1, a battle's phases by B4, and its phase pages are its phases (story/battleplan.py). Together they hold
+the brief's `pages`, and each says its line to the agent that wrote the pages (tests/test_rules.py).
+
+Each line goes to an agent that may write the file it names, or may be asked of the owner of that file: the names
+(N3), the map architect (M2, M4, M5, C47, C48), the overseer (P3, P5, P6, B4, B7, and S4 for a ruling), and the
+section coordinator, for the `bbox` of a page that a card of a battle with phases lies outside (S6).
+"""
+
+import re
+from pathlib import Path
+
+from story.brief import earlier, moment
+from story.forms import prose
+from story.forms.base import Fault
+from story.forms.battle import BattlePlan
+from story.forms.claims import Claims
+from story.forms.design import Design
+from story.forms.files import FETCHED, Files, lines
+from story.forms.names import Names
+from story.forms.pages import PageList
+from story.names import named, people_of
+from story.rules import validation
+from story.rules.pre_plan import PAGE_RULES, page_list_form, pages_file
+from story.validators.card_guard import authors, figure_text, places_of
+
+ARCHITECT, NAMES, OVERSEER, SECTION = "map-architect", "names", "overseer", "section-coordinator"
+
+
+def plan(name):
+    return lambda story: Path(story) / ".plan" / name
+
+
+# the claims
+
+
+def claims_file(story, section):
+    return Files(story).claims_file(section)
+
+
+def claims_form(files, section):
+    return lines(files.claims(section))
+
+
+def quotes_have_rows(files, section):
+    """L1: a quote's `file` has a row in the Works table of sources.md, and its `kind` is the kind of that row. A
+    file gives one line for each of the three faults, with the first claim that quotes it and how many more do."""
+    claims, rows = files.claims(section).value, files.works()
+    if claims is None or rows is None:
+        return
+    found = {}
+    for claim in claims.claims:
+        for quote in claim.quotes:
+            row = prose.row_of(quote.file, rows)
+            if row not in rows:
+                fault = "row"
+            elif rows[row] not in prose.KINDS:  # O18, for a row a researcher added: the outline is over
+                fault = "kind"
+            elif rows[row] != quote.kind:
+                fault = "other"
+            else:
+                continue
+            ids = found.setdefault((fault, quote.file, row), [])
+            ids += [claim.id] if claim.id not in ids else []
+    for (fault, file, row), ids in found.items():
+        more = len(ids) - 1
+        quoted = f"the claim {ids[0]} quotes" if not more else f"the claim {ids[0]} and {more} more quote"
+        if fault == "row":
+            yield Fault(f"sources.md: a row under `## Works` for `{file}`, which {quoted}", "L1")
+        elif fault == "kind":
+            yield Fault(
+                f"sources.md: a kind alone in the Kind cell, one of {', '.join(prose.KINDS)}, with nothing after "
+                f"it, for `{row}`, which {quoted}",
+                "L1",
+            )
+        else:
+            of = f"the claim {ids[0]}" if not more else f"the claim {ids[0]} and {more} more"
+            yield Fault(
+                f"research/{section}.yaml: the `kind` of its row in sources.md, {rows[row]}, for the quote "
+                f"of `{file}` for {of}",
+                "L1",
+            )
+
+
+validation(
+    "claims",
+    Claims,
+    claims_file,
+    claims_form,
+    (quotes_have_rows,),
+    per=("section",),
+    says="the claims of the section {section}",
+    unit="claims",
+)
+
+
+def wikipedia_alone(story):
+    """L3: every claim of the story whose quotes are all of the kind `wikipedia`, with or without `thin`, for the
+    overseer who rules on the thin claims."""
+    claims, _ = Files(story).every_claim()
+    return [
+        {"claim": claim.id, "says": claim.says, "thin": claim.thin, "pages": list(claim.pages)}
+        for claim in claims.values()
+        if claim.wikipedia_alone
+    ]
+
+
+# the names
+
+
+def finders(forms):
+    """The forms as patterns of whole words, the longest first, as story.names matches a commander."""
+    return [re.compile(rf"(?<![\w-]){re.escape(form)}(?!\w|-\w)") for form in sorted(set(forms), key=len, reverse=True)]
+
+
+def names_form(files):
+    return lines(files.names_file())
+
+
+def whole_forms(entry):
+    """The forms of an entry that name it whole: its `name`, its `also` and its `other_forms`."""
+    return list(dict.fromkeys((entry.name, *(entry.also or ()), *(entry.other_forms or ()))))
+
+
+def named_earlier(files):
+    """N2, a note that fails nothing: a claim of a section before the section of an entry's `claim` holds a whole
+    form of the entry in its `says`. A form counts as a whole phrase, where it is the form of one entry alone and
+    does not lie inside a longer form of another entry. On the built stories a third of such lines were no fault,
+    "Hall" in "the Hall of Mirrors" and "Canada" in "Veterans Affairs Canada", so the rule is no line: the names
+    agent reads the notes with `plan_check`."""
+    names = files.names_file().value
+    if names is None:
+        return
+    claims, _ = files.every_claim()
+    said = sorted((claim.id[:3], int(claim.id[4:]), claim.id, claim.says) for claim in claims.values())
+    of = {}
+    for entry in names.entries:
+        for form in whole_forms(entry):
+            of.setdefault(form, set()).add(entry.name)
+    spans, by_claim = {}, {}
+    for form in of:
+        (find,) = finders([form])
+        spans[form] = [
+            (place, match.start(), match.end())
+            for place, one in enumerate(said)
+            if form in one[3]
+            for match in find.finditer(one[3])
+        ]
+        for place, start, end in spans[form]:
+            by_claim.setdefault(place, []).append((start, end, form))
+    for kind, entries in names.lists.items():
+        for entry in entries:
+            mine = whole_forms(entry)
+            hits = [
+                (place, form)
+                for form in mine
+                if len(of[form]) == 1
+                for place, start, end in spans[form]
+                # not a part of a longer form of another entry: "Mustafa" in "Mustafa Pasha"
+                if not any(
+                    a <= start and end <= b and b - a > end - start and other not in mine
+                    for a, b, other in by_claim[place]
+                )
+            ]
+            if not entry.claim or not hits:
+                continue
+            place, form = min(hits)
+            if entry.claim[:3] > said[place][0]:
+                yield (
+                    f"names.yaml: the claim {said[place][2]}, of a section before its `claim` {entry.claim}, may "
+                    f"name `{entry.name}` of `{kind}` first, by `{form}`"
+                )
+
+
+validation("names", Names, plan("names.yaml"), names_form, says="the names", unit="entries", notes=named_earlier)
+
+
+# the map design
+
+
+def design_form(files):
+    return lines(files.design())
+
+
+validation("map-design", Design, plan("map-design.yaml"), design_form, says="the map design")
+
+
+# the plan of a section
+
+
+def plan_form(files, section):
+    """The form of the pages that are no phase pages, of the three files beside them, and of each card of a battle
+    with a card alone."""
+    yield from page_list_form(files, section)
+    for name, read in (("map", files.map), ("text", files.texts), ("battles", files.battles)):
+        if files.written(files.plan_file(section, name)):  # story.fullplan says which file is not written
+            yield from lines(read(section))
+    battles = files.battles(section).value
+    for battle in battles.battles if battles else ():
+        if not battle.phases and files.written(files.card_file(battle.id)):
+            yield from lines(files.card(battle.id))
+
+
+def own(files, section):
+    """The pages of a section that are no phase pages, by id."""
+    pages = files.own_pages(section).value
+    return {page.id: page for page in pages.pages} if pages else {}
+
+
+def zones_fit_their_pages(files, section):
+    """M2, C47, C48: a page shows a zone of the design for this section, on the pages the design gives it, and
+    only where a span of the zone meets the days of the page."""
+    design, plan, pages = files.design().value, files.map(section).value, own(files, section)
+    if design is None or plan is None:
+        return
+    for name, entry in plan.pages.items():
+        for zone_id in entry.zones or ():
+            zone, key = design.zone(zone_id), f"{zone_id} {name}"
+            if zone is None or section not in zone.sections:
+                if zone is not None or zone_id not in design.zones.written:
+                    yield Fault(
+                        f"map.yaml: a zone of the map design for this section, in place of `{zone_id}`, for the "
+                        f"page `{name}`",
+                        "C47",
+                        ARCHITECT,
+                        f"C47 {key}",
+                    )
+                continue
+            if zone.on(section) is not None and name not in zone.on(section):
+                yield Fault(
+                    f"map.yaml: `{zone_id}` only on the pages the map design gives it, and not on the page `{name}`",
+                    "C48",
+                    ARCHITECT,
+                    f"C48 {key}",
+                )
+            page, spans = pages.get(name), design.spans(zone)
+            if page is None or not spans:
+                continue
+            meets = any(
+                not earlier(moment(page.end), moment(span.start))
+                and (span.to is None or not earlier(moment(span.to), moment(page.when)))
+                for span in spans
+            )
+            if not meets:
+                stands = ", ".join(f"{span.start} to {span.to or 'the end'}" for span in spans)
+                days = page.when if page.end == page.when else f"{page.when} to {page.end}"
+                yield Fault(
+                    f"map.yaml: no zone `{zone_id}`, which stands {stands} and not in the days of the page, "
+                    f"{days}, or an `until` in pages.yaml where the page tells days after its `when`, for the "
+                    f"page `{name}`",
+                    "M2",
+                    ARCHITECT,
+                    f"M2 {key}",
+                )
+
+
+def boxes_and_tallies(files, section):
+    """M4, its second half, and M5: a page's `bbox` lies inside the design's `extent`, and each page has its
+    `tally` where the design sets one."""
+    design, plan = files.design().value, files.map(section).value
+    if design is None or plan is None:
+        return
+    west, south, east, north = design.extent
+    for name, entry in plan.pages.items():
+        box = entry.bbox
+        if not (west <= box[0] and south <= box[1] and box[2] <= east and box[3] <= north):
+            yield Fault(
+                f"map.yaml: a `bbox` inside the `extent` of the map design, {design.extent}, for the page `{name}`",
+                "M4",
+                ARCHITECT,
+                f"M4 {name}",
+            )
+        if design.tally and entry.tally is None:
+            yield Fault(
+                f"map.yaml: its `tally`, since the map design sets one, for the page `{name}`",
+                "M5",
+                ARCHITECT,
+                f"M5 {name}",
+            )
+
+
+def places_are_named(files, section):
+    """N3: a marker's `name` and each station of a route stand in a form of names.yaml: each word with a capital
+    letter is inside a form."""
+    names, plan = files.names_file().value, files.map(section).value
+    if names is None or plan is None:
+        return
+    find = finders(form for entry in names.entries for form in entry.written)
+    for name, entry in plan.pages.items():
+        places = [(f"the marker `{marker}`", one.name) for marker, one in (entry.markers or {}).items()]
+        places += [(f"the route `{route.id}`", station) for route in entry.routes or () for station in route.stations]
+        for where, place in places:
+            if not named(place, find):
+                yield Fault(
+                    f"map.yaml: a form of names.yaml, in place of `{place}`, for {where} of the page `{name}`",
+                    "N3",
+                    NAMES,
+                    f"N3 {place}",
+                )
+
+
+def images(files, section):
+    text = files.texts(section).value
+    return text.images if text else []
+
+
+def card_images(files, section):
+    """(battle id, name) for each image a card of the section lists that its text.yaml does not give the card."""
+    battles, given = files.battles(section).value, {(image.on, image.name) for _, image in images(files, section)}
+    for battle in battles.battles if battles else ():
+        card = files.card(battle.id).value if files.written(files.card_file(battle.id)) else None
+        for name in card.images if card else ():
+            if (f"card {battle.id}", name) not in given:
+                yield battle.id, name
+
+
+def an_image_once(files, section):
+    """S2: no image name stands twice in the story. The later section gets the line."""
+    mine = [(f"the page `{page}`", image.name) for page, image in images(files, section)]
+    mine += [(f"the card of `{battle}`", name) for battle, name in card_images(files, section)]
+    names = [name for _, name in mine]
+    for where, name in mine:
+        if names.count(name) > 1:
+            yield Fault(f"text.yaml: one image only with the name `{name}`, for {where}", "S2")
+    for number in files.before(section):
+        theirs = {image.name for _, image in images(files, number)} | {name for _, name in card_images(files, number)}
+        for where, name in mine:
+            if name in theirs:
+                yield Fault(
+                    f"text.yaml: no image named `{name}`, which the section {number} has too, for {where}", "S2"
+                )
+
+
+def images_stand_on_the_plan(files, section):
+    """S3, its second half: an image's `on` names a marker or a route of this section's map.yaml, or a battle of
+    its battles.yaml."""
+    plan, battles = files.map(section).value, files.battles(section).value
+    if plan is None or battles is None or not plan.root.whole or not battles.root.whole:
+        return
+    known = {
+        "marker": {marker for entry in plan.pages.values() for marker in (entry.markers or {})},
+        "route": {route.id for entry in plan.pages.values() for route in entry.routes or ()},
+        "card": {battle.id for battle in battles.battles},
+    }
+    for page, image in images(files, section):
+        kind, _, name = (image.on or "").partition(" ")
+        if image.on and name not in known[kind]:
+            yield Fault(
+                f"text.yaml: `on` as a {kind} of this section's plan, in place of `{image.on}`, for the image "
+                f"`{image.name}` of the page `{page}`",
+                "S3",
+            )
+
+
+def figures(file, battle, sides, claims, rulings, places):
+    """S4: each `strength` and `casualties` that holds a number names an author, and each has its `_claims`; each
+    of them is a claim of the story that is not ruled `drop`, and one that Wikipedia alone gives is ruled `tell` or
+    `doubt`. That last line may be asked of the overseer, who alone writes a ruling."""
+    parties = [(side, None) for side in sides or ()]
+    parties += [(force, side) for side in sides or () for force in side.forces or ()]
+    for party, side in parties:
+        whose = f"`{party.name}`" + (f" of `{side.name}`" if side else "")
+        for part in ("strength", "casualties"):
+            figure, cited = getattr(party, part), getattr(party, f"{part}_claims")
+            where = f"for the {part} of {whose} in the battle `{battle}`"
+            if figure is None:
+                if cited is not None:
+                    yield Fault(f"{file}: no `{part}_claims` without a `{part}`, {where}", "S4")
+                continue
+            if re.search(r"\d", figure_text(figure)) and not authors(figure, places):
+                yield Fault(
+                    f"{file}: the author of the figure, in brackets after it, `12,000 (Showalter)`, or before a "
+                    f"colon, `Showalter: 12,000`, {where}",
+                    "S4",
+                )
+            if not cited:
+                yield Fault(f"{file}: `{part}_claims`, the claims the figure is from, {where}", "S4")
+            for name in cited or ():
+                claim = claims.get(name)
+                if claim is None:
+                    yield Fault(f"{file}: a claim of the story, in place of {name}, {where}", "S4")
+                elif rulings.get(name) == "drop":
+                    yield Fault(f"{file}: no claim ruled `drop`, as {name} is, {where}", "S4")
+                elif claim.wikipedia_alone and rulings.get(name) not in ("tell", "doubt"):
+                    yield Fault(
+                        f"{file}: a claim that Wikipedia alone does not give, or no figure, in place of {name}, "
+                        f"which has no ruling `tell` or `doubt`, {where}",
+                        "S4",
+                        OVERSEER,
+                        f"S4 {name}",
+                    )
+
+
+def evidence(files):
+    """What S4 reads beside the figures: the claims that stand, the rulings of the thin claims, and the places of
+    the story, which are no authors."""
+    claims, _ = files.every_claim()
+    rulings = files.rulings().value
+    # card_guard reads these two by itself: named here, so that a change of either is seen (story.rules.run)
+    files.written(files.plan / "names.yaml"), files.written(files.story / "shared" / "markers.yaml")
+    try:
+        places = places_of(str(files.story))
+    except Exception:  # noqa: BLE001 - a names file or a markers file that does not read: no place is known
+        places = frozenset()
+    return claims, rulings.of_claims() if rulings else {}, places
+
+
+def figures_name_their_claims(files, section):
+    battles = files.battles(section).value
+    if battles is None:
+        return
+    known = evidence(files)
+    for battle in battles.battles:
+        yield from figures("battles.yaml", battle.id, battle.sides, *known)
+
+
+def card_holds(files, battle, page, box, given, phased=False):
+    """S6: the card lists the card images of the plan, and the page's `bbox` holds its `lnglat`. The card of a
+    battle with a card alone and the `bbox` are both the section coordinator's. The card of a battle with phases
+    is its battle coordinator's and the `bbox` is not: the line is on the card, and may be asked of the section
+    coordinator where the box is the one at fault."""
+    card = files.card(battle).value if files.written(files.card_file(battle)) else None
+    if card is None:
+        return
+    for name in given:
+        if name not in card.images:
+            yield Fault(f"the card of `{battle}`: the image `{name}` of text.yaml under its `images`", "S6")
+    lng, lat = card.lnglat
+    if not box or (box[0] <= lng <= box[2] and box[1] <= lat <= box[3]):
+        return
+    if phased:
+        yield Fault(
+            f"the card of `{battle}`: an `lnglat` inside the `bbox` of its page `{page}` in map.yaml, {list(box)}, "
+            f"and it has {card.lnglat}",
+            "S6",
+            SECTION,
+            f"S6 {battle}",
+        )
+    else:
+        yield Fault(
+            f"map.yaml: a `bbox` that holds the card of `{battle}`, at {card.lnglat}, for the page `{page}`", "S6"
+        )
+
+
+def cards_hold(files, section):
+    battles, plan = files.battles(section).value, files.map(section).value
+    for battle in battles.battles if battles else ():
+        if battle.phases:  # its card is its battle plan's
+            continue
+        given = [image.name for _, image in images(files, section) if image.on == f"card {battle.id}"]
+        entry = plan.pages.get(battle.page) if plan else None
+        yield from card_holds(files, battle.id, battle.page, entry.bbox if entry else None, given)
+
+
+def a_shared_marker_has_no_note(files, section):
+    """S7: a marker id that pages of different `when` share has no `note`."""
+    plan, pages = files.map(section).value, own(files, section)
+    if plan is None:
+        return
+    shown = {}
+    for name, entry in plan.pages.items():
+        for marker in entry.markers or ():
+            shown.setdefault(marker, []).append(name)
+    for marker, names in shown.items():
+        if len({pages[name].when for name in names if name in pages}) > 1:
+            for name in names:
+                if plan.pages[name].markers[marker].note:
+                    yield Fault(
+                        f"map.yaml: no `note`, since pages of different `when` share it, for the marker "
+                        f"`{marker}` of the page `{name}`",
+                        "S7",
+                    )
+
+
+def a_battle_in_one_section(files, section):
+    """S8: a battle id stands in the battles.yaml of one section only."""
+    battles = files.battles(section).value
+    for number in files.before(section) if battles else ():
+        theirs = files.battles(number).value
+        for name in battles.root.written:
+            if theirs and name in theirs.root.written:
+                yield Fault(f"battles.yaml: no battle `{name}`, which is a battle of the section {number} too", "S8")
+
+
+validation(
+    "plan",
+    PageList,
+    pages_file,
+    plan_form,
+    (
+        *PAGE_RULES,
+        zones_fit_their_pages,
+        boxes_and_tallies,
+        places_are_named,
+        an_image_once,
+        images_stand_on_the_plan,
+        figures_name_their_claims,
+        cards_hold,
+        a_shared_marker_has_no_note,
+        a_battle_in_one_section,
+    ),
+    per=("section",),
+    says="the plan of the section {section}",
+    needs=lambda files, section: [files.slice_file(section)],
+)
+
+
+# the plan of a battle
+
+
+def battle_file(story, section, battle):
+    return Files(story).battle_file(section, battle)
+
+
+def planned_or_ruled(files, section, battle):
+    """B7: a battle the page list gives phases has its plan, or a ruling `no-phases`. Where no file gives the
+    positions of both sides the battle coordinator writes no plan and reconstructs none: it asks, and the overseer
+    rules that the battle keeps a card alone. The battle then has nothing for this validation to judge: its
+    entry of battles.yaml and its card are its section coordinator's (story/fullplan.py)."""
+    rulings = files.rulings().value
+    if rulings and rulings.of_battle(battle, "no-phases"):
+        return []
+    if not files.written(files.battle_file(section, battle)):
+        return [
+            Fault(
+                f"battles/{battle}.yaml: the plan of the battle `{battle}`, or an ask where no file gives the "
+                "positions of both sides",
+                "B7",
+                OVERSEER,
+                f"B7 {battle}",
+            )
+        ]
+    return None
+
+
+def battle_form(files, section, battle):
+    """The form of the battle's plan, of its phase pages, and of its card."""
+    yield from lines(files.battle(section, battle))
+    for fault in lines(files.phase_pages(section, battle)):
+        yield Fault(fault.line.replace("pages.yaml", "pages.yaml, a phase page", 1), fault.rule)
+    if files.written(files.card_file(battle)):
+        yield from lines(files.card(battle))
+
+
+def sources_are_fetched(files, section, battle):
+    """B2: each `sources[].file` is a fetched file."""
+    plan = files.battle(section, battle).value
+    for source in plan.sources if plan else ():
+        parts = Path(source.file).parts
+        if not (len(parts) == 2 and parts[0] in FETCHED and parts[1] in files.names(files.story / parts[0])):
+            yield Fault(
+                f"battles/{battle}.yaml: a fetched file, as `.wikipedia/<name>` or `.references/<name>`, in "
+                f"place of `{source.file}` under `sources`",
+                "B2",
+            )
+
+
+def ground_is_there(files, section, battle):
+    """B3: the ground file of the battle is there where `ground.water` is true."""
+    plan = files.battle(section, battle).value
+    if plan and plan.ground.water and f"{battle}-ground.geojson" not in files.names(files.folder(section) / "battles"):
+        yield Fault(f"battles/{battle}-ground.geojson, the ground file, since `ground.water` is true", "B3")
+
+
+def kept(files, section, battle):
+    """The phase pages the brief gives a battle, or the count a ruling `fewer-phases` leaves it: (count, ruled)."""
+    slice, rulings = files.slice(section).value, files.rulings().value
+    told = next((one for one in slice.battles if one.id == battle), None) if slice else None
+    ruling = rulings.of_battle(battle, "fewer-phases") if rulings else None
+    if ruling:
+        return ruling.pages, True
+    return (told.phase_pages if told else None), False
+
+
+def phases_are_the_briefs(files, section, battle):
+    """B4: the plan has the brief's `phase_pages` phases, or the count a ruling `fewer-phases` gives."""
+    plan = files.battle(section, battle).value
+    wanted, ruled = kept(files, section, battle)
+    if plan is None or wanted is None or not plan.phases.whole or plan.phases.count == wanted:
+        return  # a ruling `fewer-phases` without its `pages` gives no count: the rulings say so (O25)
+    whose = "the count its ruling `fewer-phases` gives" if ruled else "the brief's `phase_pages`"
+    yield Fault(
+        f"battles/{battle}.yaml: {wanted} phase{'' if wanted == 1 else 's'}, {whose}, and it has {plan.phases.count}",
+        "B4",
+        OVERSEER,
+        f"B4 {battle}",
+    )
+
+
+def phase_pages_follow_their_page(files, section, battle):
+    """B5: a battle's phase pages come straight after its page in pages.yaml, and sit together."""
+    data, _ = files.data(files.plan_file(section, "pages"))
+    pages = [page if isinstance(page, dict) else {} for page in data] if isinstance(data, list) else []
+    phases = [place for place, page in enumerate(pages) if page.get("phase_of") == battle]
+    home = (
+        next(
+            (
+                place
+                for place, page in enumerate(pages)
+                if any(isinstance(one, dict) and one.get("id") == battle for one in page.get("battles") or () if True)
+                and "phase_of" not in page
+            ),
+            None,
+        )
+        if all(isinstance(page.get("battles") or [], list) for page in pages)
+        else None
+    )
+    if phases and home is not None and phases != list(range(home + 1, home + 1 + len(phases))):
+        yield Fault(
+            f"pages.yaml: the phase pages of `{battle}` straight after its page `{pages[home].get('id')}`, "
+            "and together",
+            "B5",
+        )
+
+
+def names_of(files):
+    names = files.names_file().value
+    return names.entries if names else []
+
+
+def commanders_take_the_name(files, section, battle):
+    """N5: a commander that is an `other_forms` of an entry, letter for letter, takes the entry's `name`."""
+    plan = files.battle(section, battle).value
+    other = {form: entry.name for entry in names_of(files) for form in entry.other_forms or ()}
+    for commander in plan.commanders if plan else ():
+        for person in people_of(commander):
+            if person in other:
+                yield Fault(
+                    f"battles/{battle}.yaml: `{other[person]}`, the `name` of names.yaml, in place of its other "
+                    f"form `{person}`, for the commander `{commander}`",
+                    "N5",
+                )
+
+
+def card_figures(files, section, battle):
+    plan = files.battle(section, battle).value
+    if plan is not None:
+        yield from figures(f"battles/{battle}.yaml", battle, plan.card.sides, *evidence(files))
+
+
+def its_card_holds(files, section, battle):
+    pages, plan = files.own_pages(section).value, files.map(section).value
+    page = pages.page_of(battle) if pages else None
+    entry = plan.pages.get(page.id) if plan and page else None
+    given = [image.name for _, image in images(files, section) if image.on == f"card {battle}"]
+    yield from card_holds(files, battle, page.id if page else None, entry.bbox if entry else None, given, True)
+
+
+def near(one, other, most=2):
+    """True where two names are one or two letters apart."""
+    if one == other or abs(len(one) - len(other)) > most:
+        return False
+    row = list(range(len(other) + 1))
+    for i, a in enumerate(one, 1):
+        row, last = [i], row
+        for j, b in enumerate(other, 1):
+            row.append(min(last[j] + 1, row[j - 1] + 1, last[j - 1] + (a != b)))
+    return row[-1] <= most
+
+
+def battle_notes(files, section, battle):
+    """What fails nothing and goes to the fact checker: a commander one or two letters from a form of names.yaml
+    (N5), and how many moves of each phase are reconstructions."""
+    plan = files.battle(section, battle).value
+    if plan is None:
+        return
+    forms = {form for entry in names_of(files) for form in (*entry.written, *(entry.other_forms or ()))}
+    find = finders(forms)
+    for commander in plan.commanders:
+        for person in people_of(commander):
+            close = sorted(form for form in forms if near(person, form))
+            if close and not named(person, find):
+                yield f"battles/{battle}.yaml: the commander `{person}` is near `{close[0]}` of names.yaml"
+    for phase in plan.phases:
+        if phase.reconstructed:
+            yield (
+                f"battles/{battle}.yaml: {phase.reconstructed} of the {len(phase.moves)} moves of the phase "
+                f"`{phase.page}` are reconstructions"
+            )
+
+
+validation(
+    "battle-plan",
+    BattlePlan,
+    battle_file,
+    battle_form,
+    (
+        sources_are_fetched,
+        ground_is_there,
+        phases_are_the_briefs,
+        phase_pages_follow_their_page,
+        commanders_take_the_name,
+        card_figures,
+        its_card_holds,
+    ),
+    per=("section", "battle"),
+    says="the plan of the battle `{battle}`",
+    notes=battle_notes,
+    stead=planned_or_ruled,
+)

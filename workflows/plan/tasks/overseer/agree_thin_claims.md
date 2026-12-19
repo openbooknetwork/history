@@ -4,7 +4,9 @@
 
 Each claim the story turns on that Wikipedia alone gives has a ruling: the story tells it, tells it with its doubt, or
 leaves it out. The context lists those that wait under `claims`, each with what it `says`, what was `searched` for a
-better source, and its `pages`. The list may be cut: the check gives the rest once these have their ruling.
+better source, and its `pages`. The list may be cut: the check gives the rest once these have their ruling. Under
+`wikipedia_alone` the context lists every claim whose quotes are all of the kind `wikipedia`, marked `thin` or not, as
+a script found them: read it for a claim the story turns on that bears no mark.
 
 ## Writes
 
@@ -37,4 +39,5 @@ Search for no source yourself: the researcher has, and the reviewer has checked 
 
 ## Done
 
-The check passes once every claim marked `thin` has its entry.
+The check passes once every claim marked `thin` has its entry and `rulings.yaml` stands: an entry that names no
+claim of the story, or lacks its reason, is listed under `lacks`.

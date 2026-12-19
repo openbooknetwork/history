@@ -3,7 +3,8 @@
 ## Goal
 
 The brief, `brief.md` and `brief.yaml` in `content/<story>/.plan/`, is agreed as it stands now: its sections, what
-each tells, its battles and its page counts. Every point against it is settled by now.
+each tells, its battles and its page counts. Every point against it is settled by now, and each battle's
+`phase_pages` is set from the source map, as `settle_brief.md` says.
 
 ## Reads
 
@@ -27,3 +28,4 @@ With the user present, show the brief with the page count of each section and th
 ## Done
 
 The check passes while the value is the brief's. A change of either file after this asks for the agreement again.
+Where the context lists `lacks`, `rulings.yaml` has a fault: put each line right first.

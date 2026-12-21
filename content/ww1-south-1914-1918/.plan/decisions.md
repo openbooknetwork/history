@@ -155,3 +155,13 @@
   and bulgaria-joins, where the map's extent cuts them; the reader proposes a wider extent, a change of
   map-design.yaml that cuts every zone again. (c) The cartographer of 010: the note of Belgrade on kolubara in
   map.yaml is over 60 characters and the page holds a shorter one; I propose to shorten the plan's note.
+- 2026-12-22 ruling for the user, who handed the open points over: Dobro Pole keeps its two phase pages. The
+  sources give the positions of both sides; the plan marks as `basis: reconstruction` only which of the two
+  Bulgarian divisions held the west and which the east.
+- 2026-12-22 ruling for the user: the IV Corps keeps "four divisions". Claim 080.11 quotes Edmonds's text, "the
+  four divisions of the Italian IV Corps which had held this sector disappeared".
+- 2026-12-22 ruling for the user: the three states the story auditor saw left off (Albania on bulgaria-joins, the
+  heel of Italy on the-great-retreat, the bay of Valona on mojkovac) stay as they are, as the auditor proposes.
+  The edge of the zones at 25° E on a phone, and the long note of Belgrade in map.yaml, stay too: no page states
+  anything wrong, and a wider extent draws every zone of the story again.
+- 2026-12-22 still open: `harita upload --story ww1-south-1914-1918`. It needs the store's credentials.

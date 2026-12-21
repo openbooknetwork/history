@@ -85,7 +85,8 @@ the story turns on. Of the rest, read one in three.
   with what you found.
 - The researcher may not change the source map. A fault of it goes into your report and is no failure, or it comes
   back each round.
-- Change only the claims file and your round.
+- Change only the claims file and your round. For a fix of yours, do the steps of "Your own change in the plan and
+  the pre-plan" in `agents/reviews.md`.
 
 ## Done
 

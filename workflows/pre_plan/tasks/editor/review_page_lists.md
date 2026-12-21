@@ -49,7 +49,8 @@ Read each sentence you wrote aloud in your head.
 
 ## Limits
 
-Fix only the `pages.yaml` files. What is the user's to decide, such as the page count or a ruling of the brief, goes
+Fix only the `pages.yaml` files, and for a fix of yours do the steps of "Your own change in the plan and the
+pre-plan" in `agents/reviews.md`. What is the user's to decide, such as the page count or a ruling of the brief, goes
 into your report.
 
 ## Done

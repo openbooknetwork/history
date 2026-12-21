@@ -169,9 +169,8 @@ def _changed(producer, folders, base, now):
     if not differing:
         # a snapshot is missing, or the two versions differ in a file the snapshots do not hold
         return NOT_KNOWN
-    # the recorded changes from the base on: Producer has no public method for its edges in Winslow 0.11
-    declared = producer.get_content_types()
-    edges = producer_edges(folders, producer.identity_key, producer.accepts_change, declared) if declared else ()
+    # the recorded changes from the base on: Producer has no public method for its edges in Winslow 0.12
+    edges = producer_edges(folders, producer.identity_key, producer.accepts_change, producer.get_content_types())
     made, at, walked = {}, {base}, set()
     while True:
         onward = [edge for edge in edges if edge.before in at and edge not in walked]
@@ -217,13 +216,16 @@ def wrong_changes(reviewer):
             continue
         after = file.after if file.after is not None else producer.review_fingerprint()
         named = set(map(str, file.changes)) if isinstance(file.changes, list) else None
+        declared = producer.get_content_types()
+        if not declared and file.changes is None:
+            # a producer with no types has no type to name: `after` alone is its reviewer's whole line
+            named = set()
         if after == file.fingerprint:
             if named != set() or file.after is None:
                 wrong[str(file.path)] = "remove the lines `after` and `changes`: the work did not change"
             continue
         kinds = changes.computed(file.fingerprint, after)
-        types = changes.recorded(None if kinds is None else set(kinds), producer.get_content_types(),
-                                 compartment_of(reviewer, producer))
+        types = changes.recorded(None if kinds is None else set(kinds), declared, compartment_of(reviewer, producer))
         if named != types or file.after is None:
             wrong[str(file.path)] = f'after: "{after}"\nchanges: [{", ".join(sorted(types))}]'
     return wrong

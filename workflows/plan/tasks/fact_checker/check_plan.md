@@ -84,6 +84,7 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 
 ## Done
 
-The check of the task passes. A fix of yours makes Winslow ask you for one more round, which reads only what changed.
+The check of the task passes. For a fix of yours, do first the steps of "Your own change in the plan and the
+pre-plan" in `agents/reviews.md`.
 
 Your report: the count of routes, zones, cards and dates you checked, and each failure you wrote.

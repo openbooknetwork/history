@@ -6,6 +6,11 @@ import pytest
 import yaml
 
 from story import changes, fingerprint, selfcheck
+from story.battleplan import BattlePlan
+from story.claims import Claims
+from story.disk import CONTENT
+from story.fullplan import FullPlan
+from story.pagelists import PageLists
 
 CLIFF = "content/a-story/pages/050-ichi-no-tani/022-the-cliff/text/en.md"
 ZONES = "content/a-story/shared/zones.yaml"
@@ -120,3 +125,55 @@ def test_a_change_of_a_text_is_printed_with_the_fixers_compartment(local, capsys
 def test_a_change_of_a_map_is_printed_plain(local, capsys, monkeypatch):
     fingerprint.main(["a-story", "maps", "050", "--since", "a", "--round", str(local)])
     assert capsys.readouterr().out.endswith('after: "b"\nchanges: [fact]\n')
+
+
+STORY, SECTION, BATTLE = "expedition-of-the-thousand", "030", "palermo-1860"
+
+
+@pytest.fixture
+def planned(tmp_path, monkeypatch):
+    """A story with a plan, read where it lies, and its snapshots kept out of the repository's."""
+    if not (CONTENT / STORY).is_dir():
+        pytest.skip(f"{STORY} is not in content/")
+    monkeypatch.setattr(changes, "SNAPSHOTS", tmp_path / "snapshots")
+    return CONTENT / STORY
+
+
+def producers_fingerprint(story, kind):
+    """As the `review_fingerprint()` of the kind's producer in `pre-plan` and `plan` computes it."""
+    pages = PageLists(story).of(SECTION)
+    made = {"page-list": pages, "claims": Claims(story, SECTION), "plan": FullPlan(story, pages),
+            "battle-plan": BattlePlan(story, pages, BATTLE)}
+    return made[kind].fingerprint()
+
+
+@pytest.mark.parametrize("kind", sorted(fingerprint.UNTYPED))
+def test_a_kind_of_the_plan_prints_its_producers_fingerprint(planned, capsys, kind):
+    battle = [BATTLE] if kind == "battle-plan" else []
+    fingerprint.main([STORY, kind, SECTION, *battle])
+    assert capsys.readouterr().out == f"{producers_fingerprint(planned, kind)}\n"
+
+
+def test_the_kinds_of_the_plan_are_four_works_of_one_section(planned):
+    assert len({producers_fingerprint(planned, kind) for kind in fingerprint.UNTYPED}) == 4
+
+
+@pytest.mark.parametrize("kind", sorted(fingerprint.UNTYPED))
+def test_a_kind_of_the_plan_takes_no_since(planned, capsys, monkeypatch, kind):
+    def never(*args):
+        raise AssertionError("a kind of the plan has no check of its change")
+
+    monkeypatch.setattr(fingerprint, "fingerprint", never)
+    monkeypatch.setattr(fingerprint, "checked", never)
+    battle = [BATTLE] if kind == "battle-plan" else []
+    with pytest.raises(SystemExit) as stop:
+        fingerprint.main([STORY, kind, SECTION, *battle, "--since", "a", "--round", "reviews/check-plan-1/review-2"])
+    assert stop.value.code == fingerprint.NO_SINCE.format(kind=kind) and kind in stop.value.code
+    assert stop.value.code != fingerprint.__doc__ and "no `changes`" in stop.value.code
+    assert capsys.readouterr().out == ""
+
+
+def test_a_battles_plan_with_no_battle_ends_with_the_usage(planned, capsys):
+    with pytest.raises(SystemExit) as stop:
+        fingerprint.main([STORY, "battle-plan", SECTION])
+    assert stop.value.code == fingerprint.__doc__ and capsys.readouterr().out == ""

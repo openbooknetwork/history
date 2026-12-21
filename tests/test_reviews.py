@@ -15,6 +15,7 @@ import pytest
 import yaml
 from winslow.review import ReviewFolder, ReviewState
 from winslow.review.files import producer_edges
+from winslow.review.state import carried_from, review_state
 
 from story.battleplan import BattlePlan
 from story.battles import BattlePages
@@ -482,6 +483,31 @@ def test_changed_follows_a_round_file_written_after_it_was_first_asked(scratch):
     editor.write(1, fingerprint="a", changes=["story-fact"], after="b", fixed=fix("70 men; claim 050.3 gives 30."))
     assert [(e["by"], e["did"]) for e in reviews.changed(checker, scratch.producer)] == [
         ("edit-story-1, round 1", ["70 men; claim 050.3 gives 30."])]
+
+
+def test_changed_names_a_declared_change_of_a_producer_with_no_types(scratch):
+    # a producer of the plan declares no type: its reviewer writes `after` and no `changes`
+    plan = SimpleNamespace(identity_key="write-plan-1", get_name=lambda: "write-plan", review_fingerprint=lambda: "l",
+                           get_content_types=frozenset, accepts_change=lambda types, before, after: True)
+    folder = scratch.producer.story.parent / "reviews"
+    checker, auditor = Fake(folder / "check-plan-1", plan), Fake(folder / "audit-plan-1", plan)
+    plan.reviewers = [checker, auditor]
+    auditor.write(1, fingerprint="k")
+    assert [e["by"] for e in reviews.changed(auditor, plan)] == ["by the writer or by hand"]
+    checker.write(1, fingerprint="k", after="l", fixed=[{"page": "ichi-no-tani", "did": "70 men; 050.3 gives 30."}])
+    assert reviews.changed(auditor, plan) == [{"page": CARD, "old": "strength: 70 men", "new": "strength: 30 men",
+                                               "by": "check-plan-1, round 1", "did": []}]
+    # `after` with no `changes` is the whole line of such a change: nothing to retype, and the checker has passed
+    assert reviews.wrong_changes(checker) == {} and reviews.reviewer_passed(checker)
+    # the checker's own change is not listed back to it, and Winslow carries its review over it
+    assert reviews.changed(checker, plan) == []
+    (edge,) = producer_edges([checker.review_folder, auditor.review_folder], "write-plan-1", plan.accepts_change, ())
+    assert (edge.author, edge.types, edge.accepted) == ("check-plan-1", frozenset(), True)
+    states = {r.identity_key: review_state(r.review_folder.last_file("write-plan-1"), "l", lambda: False,
+                                           carried_from([edge], r.identity_key, None, "k"))[0]
+              for r in plan.reviewers}
+    # so the checker passed and has no wait (story.constraints.Quiet), and the change asks the other reviewer
+    assert states == {"check-plan-1": ReviewState.PASSED, "audit-plan-1": ReviewState.REVIEW}
 
 
 def size(context):

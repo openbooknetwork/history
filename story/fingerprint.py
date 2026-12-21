@@ -7,10 +7,14 @@
     uv run python -m story.fingerprint <story> zones
     uv run python -m story.fingerprint <story> entries
     uv run python -m story.fingerprint <story> entry-images
+    uv run python -m story.fingerprint <story> page-list <section>
+    uv run python -m story.fingerprint <story> claims <section>
+    uv run python -m story.fingerprint <story> plan <section>
+    uv run python -m story.fingerprint <story> battle-plan <section> <battle>
 
-A reviewer that changed the work adds `--since <fingerprint> --round <path>`: the fingerprint its context gave for
-the producer's file, and the path its context gives under `write`. The command then checks the change before it
-prints (story.selfcheck):
+A reviewer of the build or the glossary that changed the work adds `--since <fingerprint> --round <path>`: the
+fingerprint its context gave for the producer's file, and the path its context gives under `write`. The command
+then checks the change before it prints (story.selfcheck):
 
 - It runs the names check and the linter on the files that differ between the two versions. Where they report, it
   prints their lines and "not checked", prints no `after`, and ends with status 1.
@@ -22,14 +26,21 @@ prints (story.selfcheck):
 
 The zones, and the entries of a glossary and their images, have no section, so their change is listed and not
 checked. `--since` without `--round` prints this text.
+
+The last four kinds are the work of `pre-plan` and `plan`, whose producers declare no type of change. Their reviewer
+writes what the plain form prints as `after`, with no `changes` (agents/reviews.md). They take no `--since`: the
+command says so and ends with status 1.
 """
 
 import sys
 from pathlib import Path
 
 from . import changes, selfcheck
+from .battleplan import BattlePlan
 from .battles import BattlePages
+from .claims import Claims
 from .disk import CONTENT
+from .fullplan import FullPlan
 from .glossary import Entries, EntryImages
 from .imagelist import SectionImages
 from .maps import SectionMaps
@@ -43,6 +54,10 @@ KINDS = {
     "maps": lambda story, pages, _: SectionMaps(story, pages),
     "images": lambda story, pages, _: SectionImages(story, pages),
     "battle": lambda story, pages, battle: BattlePages(story, pages, battle),
+    "page-list": lambda story, pages, _: pages,
+    "claims": lambda story, pages, _: Claims(story, pages.number),
+    "plan": lambda story, pages, _: FullPlan(story, pages),
+    "battle-plan": lambda story, pages, battle: BattlePlan(story, pages, battle),
 }
 
 
@@ -55,6 +70,10 @@ def fingerprint(story_id, kind, section=None, battle=None):
 
 # The kinds of work of the whole story, which have no section.
 WHOLE = {"zones": Zones, "entries": Entries, "entry-images": EntryImages}
+# The kinds of `pre-plan` and `plan`. Their producers declare no type, so their change has no lines to compute.
+UNTYPED = {"page-list", "claims", "plan", "battle-plan"}
+NO_SINCE = ("{kind} takes no --since: its change is not checked here. Run the line without --since and --round, and "
+            "write what it prints as `after`, with no `changes` (agents/reviews.md)")
 # The producer of each kind, by its task's name.
 PRODUCERS = {"texts": "write-texts", "maps": "draw-maps", "images": "find-images", "battle": "build-battle",
              "zones": "draw-zones", "entries": "write-entries", "entry-images": "find-entry-images"}
@@ -125,6 +144,11 @@ def main(args):
         sys.exit(__doc__)
     if len(args) < 2 or args[1] not in {*KINDS, *WHOLE} or (args[1] not in WHOLE and len(args) < 3):
         sys.exit(__doc__)
+    # a battle's plan with no battle would print the fingerprint of nothing, which a reviewer would write as `after`
+    if args[1] == "battle-plan" and len(args) < 4:
+        sys.exit(__doc__)
+    if before and args[1] in UNTYPED:
+        sys.exit(NO_SINCE.format(kind=args[1]))
     now = fingerprint(*args)
     if not before:
         print(now)

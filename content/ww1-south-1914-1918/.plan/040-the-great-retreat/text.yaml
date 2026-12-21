@@ -1,0 +1,107 @@
+# text.yaml of section 040: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "November 1915 – February 1916"
+  opens: "The section before this one told how Bulgaria joined the Central Powers, how Belgrade fell to the Austro-Hungarian Third Army and the German Eleventh Army under Mackensen, how the Bulgarian First Army took Niš and the Bulgarian Second Army Skopje, how the French of the Army of the Orient marched up the Vardar to Krivolak and could not reach the Serbs, and how Cadorna's Third Battle of the Isonzo ended on 4 November with the line held. As this section opens, on 10 November 1915, the three Serbian armies are falling back south-west into Kosovo, and the Italians are about to attack on the Isonzo again."
+  introduces: ["the Field of Blackbirds (Kosovo Polje)", "Pristina", "Mitrovica", "Peć", "the Čakor Pass", "Andrijevica",
+    "Scutari", "Durazzo", "San Giovanni di Medua", "Valona", "Corfu", "Bizerte", "Luma", "Dibra", "Elbasan", "Spas",
+    "Puka", "Kosturino", "Rocky Peak", "Mojkovac", "Mount Lovćen", "Cetinje", "King Peter", "Nicholas I of Montenegro",
+    "Janko Vukotić", "Ignaz Trollmann", "Georgi Todorov", "Bryan Mahon", "the British 10th Division",
+    "the Austro-Hungarian 47th Infantry Division", "the Military General Governorate"]
+  hands_on: "By the end of January 1916 Serbia and Montenegro are occupied: Austria-Hungary holds the north-west of Serbia with Belgrade and Montenegro, Bulgaria the east and the south. The Serbian army, cut to a remnant, is being shipped to Corfu, the last of it into February, and King Nicholas has gone into exile. The British and the French sit in their camp at Salonika. On the Isonzo the front is quiet for the winter. Left open: whether the Serbian army can fight again, and what the Allies will do at Salonika. The next section opens in March 1916 with the Fifth Battle of the Isonzo."
+  left_out:
+    - { event: "The death of thousands of the rescued on Corfu and at Bizerte after March 1916", why: "Its count runs to 23 March 1916; the page gives it in one clause, and the recovery of the army belongs to the next sections." }
+    - { event: "The German mediation of 1916 that moved the Bulgarian zone out of western Kosovo", why: "It falls after the section's days and moves no army; the page names the division of Serbia only." }
+pages:
+  fourth-isonzo:
+    account: "A week after the Third Battle ended, Cadorna, the Italian commander-in-chief, attacked again on the Isonzo on 10 November 1915. Name no Italian army and no goal of the attack: the one claim that gives them is dropped. Edmonds tells it as the fighting of the Third Battle continued after a week's pause for reorganization. The barrages of massed guns did not break the line, and the attacks brought Italy no operational gain. Its end is in doubt: 2 December in Edmonds' text and in Wikipedia, mid-December in Rauchensteiner, 16 December in Edmonds' own chronology; in December the fighting on the Isonzo came to a halt in all sectors. Italian losses were about 49,000 (Edmonds: 48,967, 7,498 of them dead; Rauchensteiner: 49,000); Austro-Hungarian losses 25,000 by Rauchensteiner, and Edmonds gives only 71,691 for the Third and Fourth Battles together. Name no ground as taken: the claim that Oslavia and the Podgora fell is dropped. Name no victor."
+    files:
+      - { file: .references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt, read: "Chapter I, the battles of 1915" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "Chapter 11, The Third Front" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-isonzo-battles-of.txt, read: "1 The First Wave: 23 June – 15 December 1915" }
+      - { file: .wikipedia/Fourth_Battle_of_the_Isonzo.wiki }
+    disputes:
+      - { claim: "040.1", how: "the body gives 10 November to 2 December, and a note gives mid-December and 16 December with their authors" }
+      - { claim: "040.5", how: "the body says the Austro-Hungarians lost fewer, about 25,000 by one count; the note gives each count with its author" }
+    sources:
+      - "James Edmonds, Military Operations Italy 1915-1919 (1949)"
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy (2014)"
+      - "Alessandro Salvador, “Isonzo, Battles of”, 1914-1918-online"
+      - "Wikipedia, “Fourth Battle of the Isonzo”"
+    images:
+      - { name: isonzo-trenches-1915, shows: "Italian infantry or trenches on the Isonzo front in 1915" }
+  kosovo:
+    account: "From mid-November 1915 the German, Austro-Hungarian and Bulgarian armies under August von Mackensen drove the three Serbian armies together into Kosovo, the field of the battle of 1389. The aim was to encircle the Serbian army and destroy it in one last battle. The Serbs, about 150,000 men by Rauchensteiner's count (a German estimate gives 130,000 to 150,000), got through into Kosovo between Mitrovica and Pristina before they could be cut off. On 23 November the Serbian lines broke: the Austro-Hungarian 59th Division reached Mitrovica, and the German IV Reserve Corps and the Bulgarian Ninth Division reached Pristina the same day. On 24 November Mackensen declared the campaign ended. The page stops with the Serbian army still whole enough to retreat; the order to retreat of 25 November opens the next page."
+    files:
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "Chapter 12, Factory War and Domestic Front, 1915" }
+      - { file: .references/web.archive.org-d-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-south-east-europe.txt, read: "2.3 The Austro-Hungarian – German – Bulgarian Invasion against Serbia 1915" }
+      - { file: .wikipedia/Kosovo_offensive_(1915).wiki, read: "Offensive" }
+      - { file: .wikipedia/Great_Retreat_(Serbia).wiki, read: "Kosovo offensive, 10–24 November" }
+    disputes:
+      - { claim: "040.11", how: "the body says \"about 150,000\"; the note gives the German estimate of 130,000 to 150,000 and the 220,000 of the Wikipedia article on the retreat" }
+    sources:
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy (2014)"
+      - "Dmitar Tasić, “Warfare 1914-1918 (South East Europe)”, 1914-1918-online"
+      - "Wikipedia, “Kosovo offensive (1915)”"
+    images:
+      - { name: serbian-army-kosovo-1915, shows: "Serbian troops in Kosovo in November 1915, before the retreat", "on": "card kosovo-1915" }
+  the-great-retreat:
+    account: "On 25 November 1915 the Serbian High Command ordered the army to retreat through the mountains of Montenegro and Albania to the Adriatic, to fight on beside the Allies. With it went King Peter, old and ill, the government, thousands of refugees and the Austro-Hungarian prisoners of war. There were three routes: one through Montenegro by Peć, over the Čakor Pass, and by Andrijevica to Scutari; one by Luma, Dibra and Elbasan to Durazzo; and the king's, with the government and the headquarters, by Luma, Spas and Puka to Scutari. Most were sheep tracks over snowbound mountains. Hunger, cold, disease and attacks by Albanians killed many; the Montenegrin army covered the retreat, and held at Mojkovac in January (one clause: the battle is the page mojkovac). The Allies used the ports of San Giovanni di Medua, Durazzo and Valona, and Italian ships did most of the work, with French and British. The first Serbs were taken off at Valona on 16 December 1915; most went to Corfu, from January 1916, and some to Bizerte; King Peter reached Durazzo on 17 February 1916 and was taken to Italy. How many were saved and how many died is told as doubt. Of about 70,000 Austro-Hungarian prisoners who set out, about 23,000 reached the coast. Many died after their rescue: 4,847 soldiers on Corfu between 23 January and 23 March 1916."
+    files:
+      - { file: .references/archive.org-stream-fromserbiatojugo00gordrich-fromserbiatojugo00gordrich-djvu.txt.txt, read: "Chapter X" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "Chapter 14, War Aims and Central Europe" }
+      - { file: .references/cssii.unifi.it-upload-sub-il-salvataggio-dell.txt, read: "Il salvataggio dell'Esercito Serbo (whole paper)" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-serbia.txt, read: "2 The Serbian Army in the Great War" }
+      - { file: .wikipedia/Great_Retreat_(Serbia).wiki, read: "Retreat; Albanian coast; Aftermath" }
+    passages: ["Gordon-Smith, From Serbia to Jugoslavia, ch. X: the three routes"]
+    disputes:
+      - { claim: "040.11", how: "the body gives the army as about 150,000 at the start; the note gives the 220,000 soldiers and 80,000 refugees of the Wikipedia article" }
+      - { claim: "040.16", how: "the body says the dead are not known, \"tens of thousands\"; the note gives 80,000 missing in combat and the retreat (Bjelajac) and the 1919 figures of 77,455 dead and 77,278 missing (Wikipedia)" }
+      - { claim: "040.18", how: "the body says the sea lift ran from December 1915 to February 1916, the first at Valona on 16 December; the note gives 6 January and mid-January as the start of the transports to Corfu, with their authors" }
+      - { claim: "040.19", how: "the body says \"between about 150,000 and 260,000\" were taken off; the note gives 153,000, over 190,000 and over 260,000 with their authors" }
+    sources:
+      - "Gordon Gordon-Smith, From Serbia to Jugoslavia (1920)"
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy (2014)"
+      - "Pier Paolo Ramoino, “Il salvataggio dell'Esercito Serbo”, CSSII"
+      - "Mile Bjelajac, “Serbia”, 1914-1918-online"
+      - "Dmitar Tasić, “Warfare 1914-1918 (South East Europe)”, 1914-1918-online"
+      - "Wikipedia, “Great Retreat (Serbia)”"
+    images:
+      - { name: serbian-retreat-albania-1915, shows: "Serbian soldiers or refugees crossing the Albanian mountains in the winter of 1915" }
+      - { name: king-peter-retreat-1915, shows: "King Peter of Serbia carried or riding with the army on the retreat", "on": "marker durazzo-1915" }
+      - { name: serbian-army-corfu-1916, shows: "Serbian soldiers landed on Corfu in 1916", "on": "marker corfu-1916" }
+  kosturino:
+    account: "After the Serbs went west, the British and French who had come up the Vardar from Salonika were left alone in southern Serbia. The British 10th Division stood on the Kosturino ridge; Bryan Mahon, who commanded the British at Salonika, held the British side of the joint command with Sarrail. The Bulgarian Second Army under Georgi Todorov, reinforced at Strumica, opened a heavier bombardment on 6 December 1915. Before dawn on 7 December, in thick fog, Bulgarians crept up the gullies and took Rocky Peak, and about 2 p.m. the British line was breached. The British and French fell back down the Vardar: all the British were in Greece by the early hours of 12 December and the French by late that day. That ended the expedition into Serbia, and the Allies withdrew to Salonika. Falls gives the losses only for the whole expedition: British 33 officers and 1,176 other ranks, French 143 officers and 4,822. Name no victor beyond the withdrawal; the Bulgarian side's losses are given by no source read."
+    files:
+      - { file: .references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt, read: "Chapter IV, The Retreat from Serbia: The Actions of Kosturino; The Retreat into Greece" }
+      - { file: .references/web.archive.org-d-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-south-east-europe.txt, read: "2.3 The Austro-Hungarian – German – Bulgarian Invasion against Serbia 1915" }
+      - { file: .references/gutenberg.org-cache-epub-72185-pg72185.txt.txt }
+      - { file: .wikipedia/Battle_of_Kosturino.wiki, read: "Battle; Aftermath" }
+    sources:
+      - "Cyril Falls, Military Operations Macedonia, vol. 1 (1933)"
+      - "Dmitar Tasić, “Warfare 1914-1918 (South East Europe)”, 1914-1918-online"
+      - "Wikipedia, “Battle of Kosturino”"
+    images:
+      - { name: tenth-division-macedonia-1915, shows: "British soldiers of the 10th Division in the Macedonian hills, winter 1915", "on": "card kosturino-1915" }
+  mojkovac:
+    account: "The Montenegrin army under Janko Vukotić covered the Serbian retreat. At Mojkovac on 6 and 7 January 1916 it held off the Austro-Hungarians, kept them from cutting off the Serbs, and kept its line until it withdrew on 18 January; how the battle went is disputed, and by then most Serbian troops had reached the coast. Tell it as what each side held, and name no victor. In the west the Austro-Hungarian 47th Infantry Division under Ignaz Trollmann took Mount Lovćen, with fire from warships decisive, and Cetinje, the capital, was taken on 13 January. King Nicholas left Montenegro on 19 January for Scutari. The ministers who stayed ended the resistance. The signing of the surrender falls after the page's last day by the date of Raspopović, 25 January: the body ends on it in one closing sentence, as what followed, and tells its date as doubt. Serbia was then divided: Austria-Hungary held the north-west with Belgrade as a Military General Governorate under a general, Bulgaria the east and the south, and Kosovo was split between them. The page tells the division in a paragraph; the occupation itself belongs to later sections."
+    files:
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-montenegro.txt, read: "4 The Offensive of the Austro-Hungarian Army in October 1915; 5 Negotiation of Armistice" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-lovcen.txt }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "Chapter 14, War Aims and Central Europe" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-serbia.txt, read: "6 Occupation and the first Rebellion in the Occupied Countries" }
+      - { file: .wikipedia/Battle_of_Mojkovac.wiki, read: "Battle; Results" }
+      - { file: .wikipedia/Montenegrin_campaign.wiki, read: "Armistice" }
+    disputes:
+      - { claim: "040.23", how: "the body says Lovćen fell in the second week of January; the note gives 8 and 9, 7 to 10, and 11 January with their authors" }
+      - { claim: "040.26", how: "the closing sentence says the ministers signed the surrender later in January; the note gives 16, 17 and 25 January with their authors" }
+      - { claim: "040.27", how: "the body says Kosovo was split between the two; the note says by one account the Bulgarians at first held western Kosovo too and left it in 1916" }
+    sources:
+      - "Radoslav Raspopović, “Montenegro”, 1914-1918-online"
+      - "Heiko Brendel, “Lovćen”, 1914-1918-online"
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy (2014)"
+      - "Mile Bjelajac, “Serbia”, 1914-1918-online"
+      - "Wikipedia, “Battle of Mojkovac”"
+      - "Wikipedia, “Montenegrin campaign”"
+    images:
+      - { name: lovcen-1916, shows: "Mount Lovćen or Austro-Hungarian troops on it in January 1916", "on": "marker lovcen-1916" }
+      - { name: nicholas-of-montenegro, shows: "King Nicholas I of Montenegro" }

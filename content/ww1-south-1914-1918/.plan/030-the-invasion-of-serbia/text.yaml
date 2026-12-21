@@ -1,0 +1,224 @@
+# text.yaml of section 030: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "September – November 1915"
+  opens: >-
+    Serbia has thrown the Austro-Hungarian armies back twice in 1914 and lived through the typhus winter of 1915,
+    and its front on the Sava, the Drina and the Danube has been quiet since. Italy has been at war with
+    Austria-Hungary since 23 May 1915, and Cadorna's first two attacks on the Isonzo have won little ground
+    before Gorizia and on Monte San Michele. Bulgaria is still neutral, and Greece is neutral with Venizelos as
+    prime minister. The reader knows Belgrade, the Sava, the Danube, Cadorna, Boroević, Gorizia, the Carso,
+    Monte San Michele and Sabotino; Mackensen, Kövess, the Bulgarian armies and the Army of the Orient are new.
+  introduces: ["August von Mackensen", "Max von Gallwitz", "Hermann Kövess", "Erich von Falkenhayn",
+    "Mihailo Živković", "Ferdinand of Bulgaria", "Kliment Boyadzhiev", "Georgi Todorov", "Stefan Bogdanov",
+    "Maurice Sarrail", "Eleftherios Venizelos", "King Constantine", "Alexandros Zaimis",
+    "the German Eleventh Army", "the Austro-Hungarian Third Army", "the Bulgarian First Army",
+    "the Bulgarian Second Army", "the Army of the Orient", "Bulgaria", "Sofia", "Pless", "Temesvár", "Salonika",
+    "the Dardanelles", "Smederevo", "Pirot", "Zaječar", "Negotin", "Niš", "Vranje", "Macedonia", "the Vardar",
+    "Kumanovo", "Veles", "Skopje", "Ovče Pole", "Plava", "the Bainsizza", "Krivolak", "Karahojali", "Vozarci",
+    "the Crna", "Gradsko", "the Monastery of Archangel", "Strumica"]
+  hands_on: >-
+    By mid-November 1915 the Central Powers hold Belgrade, the Morava valley and Niš, and the Bulgarians hold the
+    Vardar from Vranje to Veles and Skopje, so the Serbian armies are pressed back into the south-west with no road
+    left to Salonika. On the Vardar the French of the Army of the Orient have been stopped at Krivolak and on the
+    Crna, and on 22 November Sarrail orders preparations for the retreat. On the Isonzo the Third Battle has
+    ended on 4 November with a few trenches won, and the Fourth follows within days. What is left unsettled is
+    the fate of the Serbian army, which the next section follows to Kosovo and over the mountains.
+  left_out:
+    - event: "The meeting of the Bulgarian opposition with Tsar Ferdinand on 17 September 1915, and the
+        unpopularity of the war in Bulgaria"
+      why: "Politics that moved no army; rules.md tells politics only where it moves armies."
+    - event: "The terms of the secret agreement on Serbian land between Germany and Bulgaria"
+      why: "The page names the agreement in a clause; its terms are politics, not the march of the armies."
+pages:
+  bulgaria-joins:
+    account: >-
+      Bulgaria joined the Central Powers on 6 September 1915: a treaty with Germany, a secret agreement on Serbian
+      land and a military convention that Austria-Hungary also signed. Hall puts the treaty at Sofia and Falls puts
+      the convention at Pless; the page gives both places in one sentence and picks neither. Bulgaria mobilised in
+      September, and the day is told as doubt: Hall has the government announce it on 15 September, Falls and the
+      Wikipedia article on Bulgaria have Tsar Ferdinand order it on 22 September. Field Marshal August von
+      Mackensen took command of three armies, the German Eleventh Army under Gallwitz, the Austro-Hungarian Third
+      Army under Kövess and the Bulgarian First Army under Boyadzhiev, while the Bulgarian Second Army under Todorov
+      worked under the Bulgarian high command; each army is named here with its state, number and commander. He set
+      up his headquarters at Temesvár, north of the Danube, on 20 September (Falls). How strong the invasion was is
+      told as doubt: about 500,000 men against 250,000 Serbs (Rauchensteiner), 26 divisions with 492,000 rifles
+      (Bjelajac), or 330,000 rifles against 190,000 in Falkenhayn's count (Falls). On 5 October the first French
+      and British troops, sent from the Dardanelles, landed at Salonika (Falls, Villari, Hassiotis; Hall gives 7
+      October); the Allied force was two divisions, one French and one British, too small to save Serbia. The same
+      day Venizelos left office: Hassiotis says King Constantine forced him to resign, Falls that he resigned
+      fearing civil war, and Zaimis took his place. The Army of the Orient is named here first and explained once,
+      as the Allied army at Salonika. The page stops on the eve of the attack across the Danube.
+    files:
+      - { file: .references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt, read: "Chapter II, The Crushing of Serbia: The Campaign against Serbia; The Landing of the Allies at Salonika" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "The Fourth Offensive against Serbia" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-bulgaria.txt, read: "Entry into World War I" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-greece.txt, read: "The Conflict within the Greek Political Regime; The Salonika Front and its Impact on Greece" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-serbia.txt, read: "The Serbian Army in the Great War" }
+    disputes:
+      - { claim: "030.1", how: "the body names Sofia for the treaty and Pless for the convention, after Hall and Falls" }
+      - { claim: "030.2", how: "the body says mobilisation was announced on 15 September by one account and ordered on 22 September by another" }
+      - { claim: "030.5", how: "the body gives 'about 500,000' and a note gives Bjelajac's 492,000 rifles and Falkenhayn's 330,000 rifles" }
+      - { claim: "030.6", how: "the body gives 5 October, and a note gives Hall's 7 October" }
+      - { claim: "030.7", how: "the body says Venizelos left office, forced out by the king by one account, by his own choice by another" }
+    sources:
+      - "Cyril Falls, Military Operations: Macedonia, vol. 1"
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914 – 1918"
+      - "Richard C. Hall, \"Bulgaria\", 1914-1918-online"
+      - "Loukianos Hassiotis, \"Greece\", 1914-1918-online"
+      - "Mile Bjelajac, \"Serbia\", 1914-1918-online"
+    images:
+      - { name: tsar-ferdinand-1915, shows: "Tsar Ferdinand of Bulgaria, about 1915" }
+      - { name: mackensen-portrait, shows: "Field Marshal August von Mackensen in uniform, about 1915" }
+      - { name: allied-landing-salonika-1915, shows: "French or British troops landing at Salonika in October 1915", "on": "marker salonika" }
+  fall-of-belgrade:
+    account: >-
+      The German and Austro-Hungarian attack across the Sava and the Danube. The first day is told as doubt:
+      Rauchensteiner puts the guns on 5 October and the first crossings on 6 October, Falls the bombardment on 6
+      October and the crossings on the 7th, and Bjelajac, Tasić and Hall open the offensive on 6 October. The
+      Austro-Hungarian Third Army under Kövess had eight divisions, two or three of them German, and five or six
+      brigades (Rauchensteiner; Falls); its German divisions crossed the Sava from Semlin into the battle for the
+      city. Downstream the German Eleventh Army under Gallwitz crossed the Danube between Smederevo and Ram, to
+      advance up the Morava valley. Belgrade fell between 9 and 11 October: Falls has it captured on the 9th,
+      Rauchensteiner has General Živković forced to give it up on 11 October. The page ends with the bridgeheads
+      joined and the Serbs falling back south; the end on 16 October is the Wikipedia article's alone, so the text
+      gives no event for that day.
+    files:
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "The Fourth Offensive against Serbia" }
+      - { file: .references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt, read: "Chapter II, The Crushing of Serbia: The Campaign against Serbia" }
+      - { file: .references/web.archive.org-d-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-south-east-europe.txt, read: "The Austro-Hungarian – German – Bulgarian Invasion against Serbia 1915" }
+      - { file: .wikipedia/Fall_of_Belgrade_(1915).wiki, read: "Battle" }
+    disputes:
+      - { claim: "030.8", how: "the body says the attack opened on 6 October by most accounts" }
+      - { claim: "030.9", how: "a note gives the guns on 5 October after Rauchensteiner and the crossings on 7 October after Falls" }
+      - { claim: "030.10", how: "the body says Belgrade fell between 9 and 11 October, with each day's author in a note" }
+      - { claim: "030.12", how: "the card gives both counts; the body says eight divisions, two or three of them German" }
+      - { claim: "030.5", how: "the strength of the whole invasion is told on the page bulgaria-joins, and here only by reference" }
+    sources:
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914 – 1918"
+      - "Cyril Falls, Military Operations: Macedonia, vol. 1"
+      - "Dmitar Tasić, \"Warfare 1914-1918 (South East Europe)\", 1914-1918-online"
+    images:
+      - { name: danube-crossing-1915, shows: "Austro-Hungarian troops crossing the Danube under the fire of river monitors, an illustration of 1915", "on": "card belgrade-1915" }
+      - { name: kovess-portrait, shows: "General Hermann Kövess in uniform, about 1915" }
+  the-morava:
+    account: >-
+      Bulgaria declared war on Serbia and attacked in mid-October; the day is told as doubt, 14 October in
+      Rauchensteiner, Tasić and the Wikipedia article on Bulgaria's war, the declaration on the 13th and the march on
+      the 14th in Falls, and no source read uses the Old Style calendar. The Bulgarian First Army under
+      Boyadzhiev, under Mackensen's orders, marched from the western Bulgarian border on Niš against the Serbian
+      Second Army. It advanced slowly against a stubborn defence (Falls; Bjelajac says the Serbian Second Army
+      halted it). After a break in the centre of the front the Serbs fell back, and Pirot and Zaječar were taken
+      on 26 October; a correspondent at Niš heard that the Pirot garrison was fighting a rearguard in the hills to
+      the east. By one account, the Wikipedia article's alone, units of the First Army took Negotin on the Danube
+      on 25 October and met the German Eleventh Army there. On 5 November the First Army took Niš and met
+      Mackensen's Germans (Hall, Hassiotis). The Serbs fell back west and south. The Bulgarian losses of the whole
+      campaign, some 30,000 (Bjelajac), are given once, with the note that they count the whole Serbian front.
+      The end on 9 November is the Wikipedia article's on the offensive alone, so the text gives no event for
+      that day.
+    files:
+      - { file: .references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt, read: "Chapter III, The Expedition into Serbia: The Advance into Serbia" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-bulgaria.txt, read: "World War Victories" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-serbia.txt, read: "The Serbian Army in the Great War" }
+      - { file: .references/archive.org-stream-fromserbiatojugo00gordrich-fromserbiatojugo00gordrich-djvu.txt.txt, read: "Chapter III, The Battle of the Morava" }
+      - { file: .wikipedia/Bulgaria_during_World_War_I.wiki, read: "Conquest of Serbia" }
+    disputes:
+      - { claim: "030.13", how: "the body gives 14 October, and a note gives the 13th, 12th, 11th and 15th with their sources" }
+      - { claim: "030.18", how: "the body tells Negotin 'by one account', since the Wikipedia article alone gives it and the scholarly sources put the meeting at Niš" }
+      - { claim: "030.19", how: "the body says 'some 30,000' for the whole Serbian front, not for this offensive alone" }
+    sources:
+      - "Cyril Falls, Military Operations: Macedonia, vol. 1"
+      - "Richard C. Hall, \"Bulgaria\", 1914-1918-online"
+      - "Mile Bjelajac, \"Serbia\", 1914-1918-online"
+      - "Gordon Gordon-Smith, From Serbia to Jugoslavia (1920)"
+    images:
+      - { name: serbian-reservists-morava-1915, shows: "Serbian reservists near the Morava, autumn 1915", "on": "card morava-1915" }
+      - { name: nis-1915, shows: "the town of Niš, the Serbian war capital, about 1915", "on": "marker nis" }
+  ovce-pole:
+    account: >-
+      The independent Bulgarian Second Army under Todorov invaded Macedonia to take the Vardar valley and cut the
+      Serbs off from the Allies at Salonika. Against it stood only a detachment of new regiments, mostly recruits,
+      volunteers and irregulars (Falls). The Second Army cut the railway from Niš to Salonika at Vranje on 16 or 17
+      October (Wikipedia; Villari), took Kumanovo by 19 or on 20 October (Falls; Wikipedia), reached the Vardar at
+      Veles, and took Skopje on 22 October (Bjelajac); Villari gives 27 October for Veles and Skopje. With Skopje
+      the Serbian road to Salonika was cut. The page tells what the Bulgarians won and names no victor. The start
+      of the Bulgarian attack is told on the page the-morava and is referred to here. The end on 15 November is
+      the Wikipedia article's on the offensive alone, so the text gives no event for that day.
+    files:
+      - { file: .references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt, read: "Chapter II, The Crushing of Serbia: The Campaign against Serbia; Chapter III, The Advance into Serbia" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-serbia.txt, read: "The Serbian Army in the Great War" }
+      - { file: .references/gutenberg.org-cache-epub-72185-pg72185.txt.txt, read: "Chapter I, Introduction" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-greece.txt, read: "The Salonika Front and its Impact on Greece" }
+      - { file: .wikipedia/Bulgaria_during_World_War_I.wiki, read: "Conquest of Serbia" }
+    disputes:
+      - { claim: "030.13", how: "the body refers to the attack of mid-October, told with its doubt on the page the-morava" }
+      - { claim: "030.20", how: "the body gives 16 or 17 October" }
+      - { claim: "030.21", how: "the body says Kumanovo fell about 19 or 20 October" }
+      - { claim: "030.22", how: "the body gives 22 October for Skopje, and a note gives Villari's 27 October" }
+      - { claim: "030.19", how: "the Bulgarian losses are given on the page the-morava for the whole front; this page gives no figure" }
+    sources:
+      - "Cyril Falls, Military Operations: Macedonia, vol. 1"
+      - "Mile Bjelajac, \"Serbia\", 1914-1918-online"
+      - "Luigi Villari, The Macedonian Campaign (1922)"
+      - "Loukianos Hassiotis, \"Greece\", 1914-1918-online"
+    images:
+      - { name: bulgarian-infantry-1915, shows: "Bulgarian infantry on the march, 1915", "on": "card ovce-pole-1915" }
+      - { name: skopje-1915, shows: "Skopje (Uskub) and the Vardar, about 1915", "on": "marker skopje" }
+  third-isonzo:
+    account: >-
+      On 18 October 1915 Cadorna attacked again on the Isonzo with two-thirds of the Italian army, 25 divisions
+      against 11 Austro-Hungarian (Edmonds), and Gorizia as the main target (Rauchensteiner). The plan was attacks
+      on both wings, on the Carso and at Plava below the Bainsizza, followed by one in the centre (Edmonds). The
+      Italian Third Army came up to Monte San Michele; the Italian Second Army held Sabotino for a short time and was
+      thrown back. The battle peaked from 1 to 4 November (Rauchensteiner) and ended on 4 November; Edmonds's own
+      chronology ends it on the 3rd. Boroević's Austro-Hungarian armies held their line, and the gain was a few
+      trenches. The page tells the gains and the losses and names no victor. Losses: about 67,000 Italian
+      (Rauchensteiner; Edmonds gives 67,008, 10,733 of them killed) and 41,000 Austro-Hungarian (Rauchensteiner);
+      Cappellano says the Italian losses of the last two battles of 1915 were almost double the Austrian. Cadorna
+      is told from both sides only where the page touches him: the losses against the ground and the kind of war.
+    files:
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "The War of Attrition" }
+      - { file: .references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt, read: "Chapter II, From the Opening of Hostilities until the End of 1916" }
+      - { file: .references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-italy.txt, read: "The Offensive Operations of 1915" }
+      - { file: .wikipedia/Third_Battle_of_the_Isonzo.wiki, read: "Battle" }
+    disputes:
+      - { claim: "030.24", how: "the body gives 18 October to 4 November, and a note gives Edmonds's chronology ending on 3 November" }
+      - { claim: "030.27", how: "the body says about 67,000 Italian and 41,000 Austro-Hungarian, with each author in a note" }
+    sources:
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914 – 1918"
+      - "James E. Edmonds and H. R. Davies, Military Operations: Italy 1915-1919"
+      - "Filippo Cappellano, \"Warfare 1914-1918 (Italy)\", 1914-1918-online"
+    images:
+      - { name: italian-infantry-carso-1915, shows: "Italian infantry in trenches on the Carso, 1915", "on": "card third-isonzo-1915" }
+      - { name: monte-sabotino-view, shows: "Monte Sabotino above the Isonzo near Gorizia", "on": "marker sabotino" }
+  krivolak:
+    account: >-
+      General Maurice Sarrail reached Salonika on 12 October as commander of the French troops in the Orient. The
+      French marched up the Vardar; on the 21st the Bulgarian 14th Regiment, coming down from Strumica to blow the
+      railway bridge near Strumica Station, met them and was driven off (Falls). The day they reached Krivolak is
+      told as doubt: Villari gives 20 October, while Falls sends the leading brigade of the 57th Division up the
+      line to Krivolak only after the clash of the 21st. By 27 October the whole French 57th Division was up; it held a bridgehead east of the Vardar on
+      the high ground at Karahojali, with flying bridges at Krivolak, and on 3 November beat off a Bulgarian attack
+      with heavy loss. A second bridgehead stood at Vozarci on the Crna. On the Crna the French took Gradsko Station
+      on 5 November and were held before the Monastery of Archangel on 6 and 7 November; from 10 to 13 November a
+      Bulgarian counter-attack under Bogdanov took Gradsko Station back (Falls, Wikipedia; Villari gives the
+      fighting as 5 to 19 November). On 20 November the Bulgarians took the high ground over Vozarci and the French
+      fell back across the Crna; on 22 November Sarrail learnt that the Serbian attack towards Skopje had failed
+      and ordered preparations for the retreat. The three French divisions, the 156th, 57th and 122nd, could not
+      reach the Serbs. The page tells what each side gained and lost and names no victor. The losses are told as
+      the sources give them: 4,333 Bulgarian in the first attack and 1,544 on 13 November (Lon, cited by Falls),
+      and 143 French officers and 4,822 men for the whole expedition to December (Falls).
+    files:
+      - { file: .references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt, read: "Chapter III, The Expedition into Serbia: The Advance into Serbia" }
+      - { file: .references/gutenberg.org-cache-epub-72185-pg72185.txt.txt, read: "Chapter I, Introduction" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-greece.txt, read: "The Salonika Front and its Impact on Greece" }
+      - { file: .wikipedia/Battle_of_Krivolak.wiki, read: "Battle" }
+    disputes:
+      - { claim: "030.34", how: "the body gives Lon's counts for two attacks and Falls's count for the whole French expedition, and says each counts different days" }
+      - { claim: "030.31", how: "the body gives the days of Falls and the Wikipedia article, and a note gives Villari's 5 to 19 November" }
+    sources:
+      - "Cyril Falls, Military Operations: Macedonia, vol. 1"
+      - "Luigi Villari, The Macedonian Campaign (1922)"
+      - "Loukianos Hassiotis, \"Greece\", 1914-1918-online"
+    images:
+      - { name: french-soldiers-salonika-1915, shows: "French soldiers of the Army of the Orient resting, Salonika 1915", "on": "card krivolak-1915" }
+      - { name: sarrail-portrait, shows: "General Maurice Sarrail in uniform, about 1915" }

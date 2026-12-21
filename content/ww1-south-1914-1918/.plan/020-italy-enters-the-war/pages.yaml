@@ -1,0 +1,38 @@
+- id: the-typhus-winter
+  title: "The Typhus Winter"
+  date: "Winter 1915"
+  when: "1915-01"
+  until: "1915-03"
+  tells: "Typhus sweeps through Serbia in the winter months of 1915 and kills wounded soldiers, prisoners and civilians. To the south-west, Albania has no ruler: Greek troops hold its south since October 1914, and Italian marines hold the port of Valona."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5"]
+  markers: [serbia-typhus, valona-italian, northern-epirus-greek]
+  battles: []
+- id: italy-goes-to-war
+  title: "Italy Goes to War"
+  date: "26 April – 23 May 1915"
+  when: "1915-04-26"
+  until: "1915-05-23"
+  tells: "In the secret Treaty of London of 26 April, Britain, France and Russia promise Italy lands of Austria-Hungary, and Italy declares war on Austria-Hungary on 23 May. The front runs from the Stelvio Pass through the Alps to the Isonzo and the sea, with the Trentino in Italy's flank. Cadorna leads the Italian army; Boroević takes the Austro-Hungarian Fifth Army on the Isonzo."
+  rests_on: ["020.6", "020.7", "020.8", "020.9", "020.10", "020.11", "020.12", "020.13"]
+  markers: [rome-1915, stelvio-pass, trentino-salient, isonzo-front-1915, trieste-1915]
+  battles: []
+- id: the-first-isonzo
+  title: "The First Battle of the Isonzo"
+  date: "23 June – 7 July 1915"
+  when: "1915-06-23"
+  until: "1915-07-07"
+  tells: "Cadorna's first attack on the Isonzo sends the Italian Second Army against Gorizia and the Third Army against the Carso. The fighting runs round Redipuglia, Monte San Michele, the Podgora and Monte Sabotino; the Italians gain often only a few hundred metres, and Gorizia is not taken."
+  rests_on: ["020.11", "020.13", "020.14", "020.16", "020.17"]
+  markers: [gorizia-bridgehead, monte-sabotino, podgora, redipuglia, tolmino-1915]
+  battles:
+    - { id: first-isonzo-1915, phases: false }
+- id: the-second-isonzo
+  title: "The Second Battle of the Isonzo"
+  date: "18 July – 3 August 1915"
+  when: "1915-07-18"
+  until: "1915-08-03"
+  tells: "The Italian Third Army attacks Monte San Michele on the Carso to open the way to Gorizia. The Italian line reaches the western slopes of the mountain but not its top, and the battle stops for want of shells; both sides lose more than 40,000 men."
+  rests_on: ["020.11", "020.13", "020.18", "020.19", "020.20", "020.21"]
+  markers: [monte-san-michele, cappuccio-wood]
+  battles:
+    - { id: second-isonzo-1915, phases: false }

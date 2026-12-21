@@ -1,0 +1,59 @@
+- id: bulgaria-joins
+  title: "Bulgaria Joins the Central Powers"
+  date: "6 September – 5 October 1915"
+  when: "1915-09-06"
+  until: "1915-10-05"
+  tells: "Bulgaria signs with the Central Powers on 6 September and mobilises; Mackensen sets up his army group's headquarters at Temesvár; the first Allied troops land at Salonika on 5 October, and Venizelos leaves office the same day."
+  markers: [sofia, temesvar, salonika, athens]
+  battles: []
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.35"]
+- id: fall-of-belgrade
+  title: "Belgrade"
+  date: "5 – 16 October 1915"
+  when: "1915-10-05"
+  until: "1915-10-16"
+  tells: "The Austro-Hungarian Third Army and the German Eleventh Army cross the Sava and the Danube and take Belgrade from the Serbs."
+  markers: [belgrade-citadel, zemun, smederevo]
+  battles:
+    - { id: belgrade-1915, phases: false }
+  rests_on: ["030.3", "030.5", "030.8", "030.9", "030.10", "030.11", "030.12"]
+- id: the-morava
+  title: "The Morava"
+  date: "14 October – 9 November 1915"
+  when: "1915-10-14"
+  until: "1915-11-09"
+  tells: "The Bulgarian First Army crosses the eastern border of Serbia, takes Pirot and Zaječar on 26 October and Niš on 5 November, and meets Mackensen's Germans."
+  markers: [pirot, zajecar, negotin, nis]
+  battles:
+    - { id: morava-1915, phases: false }
+  rests_on: ["030.3", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19"]
+- id: ovce-pole
+  title: "Ovče Pole"
+  date: "14 October – 15 November 1915"
+  when: "1915-10-14"
+  until: "1915-11-15"
+  tells: "The Bulgarian Second Army strikes into Macedonia, cuts the railway to Salonika at Vranje, reaches the Vardar and takes Kumanovo and Skopje."
+  markers: [vranje, kumanovo, skopje, veles]
+  battles:
+    - { id: ovce-pole-1915, phases: false }
+  rests_on: ["030.3", "030.13", "030.14", "030.19", "030.20", "030.21", "030.22", "030.23"]
+- id: third-isonzo
+  title: "The Third Battle of the Isonzo"
+  date: "18 October – 4 November 1915"
+  when: "1915-10-18"
+  until: "1915-11-04"
+  tells: "Cadorna attacks again on the Isonzo, at Plava, before Gorizia and on Monte San Michele, and Boroević's armies hold their line at a heavy cost to both sides."
+  markers: [plava, gorizia, sabotino, san-michele]
+  battles:
+    - { id: third-isonzo-1915, phases: false }
+  rests_on: ["030.24", "030.25", "030.26", "030.27"]
+- id: krivolak
+  title: "Krivolak"
+  date: "21 October – 22 November 1915"
+  when: "1915-10-21"
+  until: "1915-11-22"
+  tells: "The French divisions of the Army of the Orient march up the Vardar to Krivolak, fight the Bulgarians on the Vardar and the Crna, and cannot reach the Serbs."
+  markers: [krivolak, karahojali, vozarci, gradsko, strumica]
+  battles:
+    - { id: krivolak-1915, phases: false }
+  rests_on: ["030.28", "030.29", "030.30", "030.31", "030.32", "030.33", "030.34", "030.35"]

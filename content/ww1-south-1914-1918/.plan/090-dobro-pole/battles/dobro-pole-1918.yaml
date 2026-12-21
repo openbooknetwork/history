@@ -1,0 +1,136 @@
+id: dobro-pole-1918
+name: Battle of Dobro Pole
+date: "15 – 17 September 1918"
+sources:
+  - file: .references/archive.org-stream-military-operations-macedonia-vol-2-MilitaryOperationsMacedoniaVol2-djvu.txt.txt
+    gives: "Falls, Military Operations Macedonia vol. 2: the bombardment, the tasks of each division, the Bulgarian regiments from the Sokol to the Vetrenik, the assault of 15 September, the second and third lines, the losses"
+    claims: ["090.12", "090.13", "090.14", "090.15", "090.16", "090.17", "090.18", "090.19"]
+  - file: .references/gutenberg.org-cache-epub-72185-pg72185.txt.txt
+    gives: "Villari, The Macedonian Campaign: the fronts of the Serbian First and Second Armies and their divisions, the guns and rifles, the hours of 15 September, the Kozjak, Zborsko, Staravina and Zovik, the losses"
+    claims: ["090.12", "090.13", "090.14", "090.15", "090.16", "090.17", "090.19"]
+  - file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-bulgaria.txt
+    gives: "Hall, Bulgaria: the 2nd and 3rd Divisions under the German Eleventh Army, their collapse and the outcome"
+    claims: ["090.12", "090.13", "090.18"]
+  - file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-greece.txt
+    gives: "Hassiotis, Greece: the bombardment of 14 September and the fall of Dobro Pole the next day"
+    claims: ["090.12"]
+  - file: .references/web.archive.org-ncyclopedia.1914-1918-online.net-article-franchet-desperey-louis-felix-marie-francois.txt
+    gives: "the dates of the breakthrough, 15 to 18 September"
+    claims: ["090.18"]
+  - file: .wikipedia/Battle_of_Dobro_Pole.wiki
+    gives: "the English article, read beside the scholarly sources only: the heights struck on 15 September, Zborsko, the losses, and the coordinates of the card"
+    claims: ["090.15", "090.16", "090.17", "090.19"]
+ground:
+  field: >-
+    The heights of the Moglena mountains on the border of Greece and North Macedonia. The Allied line runs west to
+    east: the Serbian First Army from the Lesnica to the Sokol, then the Serbian Second Army from the Sokol to the
+    Sušica (090.13). In front of the Second Army stand, west to east, the Sokol, Dobro Pole (the Pyramid), Point
+    1765 behind it, Kravica, Kravički Kamen and the Vetrenik, a salient of the Bulgarian line (090.13, 090.15).
+    Behind the first Bulgarian line lies a second, from the Kozjak to the Crna (090.15, 090.16), and the
+    Gradešnica, which the Drina Division crossed, north of the First Army (090.16). The Crna is drawn from
+    dobro-pole-1918-ground.geojson (OpenStreetMap, "Crna Reka"); the Gradešnica is not drawn. Card at the
+    coordinates of the English article, 41.035 N 21.885 E.
+  facing: >-
+    The Serbian and French divisions face north, up the slopes, against the Bulgarians, who face south (090.13);
+    the facing follows from the Bulgarian line on the heights above the Allied front.
+  front: unknown; the claims give its ends, the Lesnica, the Sokol and the Sušica (090.13)
+  water: true
+  basis: sourced
+sides:                         # each side from its west flank to its east flank
+  - name: Greece
+    family: greece
+    units:
+      - { id: greek-left, type: infantry, strength: unknown, claim: "090.16" }
+  - name: Serbia
+    family: serbia
+    units:
+      - { id: serbian-first-army, type: infantry, strength: unknown, claim: "090.13" }
+      - { id: sumadija, type: infantry, strength: unknown, claim: "090.13" }
+      - { id: yugoslav, type: infantry, strength: unknown, claim: "090.13" }
+      - { id: timok, type: infantry, strength: unknown, claim: "090.13" }
+  - name: France
+    family: france
+    units:
+      - { id: colonial-16th, type: infantry, strength: unknown, claim: "090.16" }
+      - { id: division-122nd, type: infantry, strength: unknown, claim: "090.13" }
+      - { id: colonial-17th, type: infantry, strength: unknown, claim: "090.13" }
+  - name: Bulgaria
+    family: bulgaria
+    units:
+      - { id: bulgarian-2nd, type: infantry, strength: "two of the four regiments in line from the Sokol to the Vetrenik (Falls)", claim: "090.13" }
+      - { id: bulgarian-3rd, type: infantry, strength: "two of the four regiments in line from the Sokol to the Vetrenik (Falls)", claim: "090.13" }
+phases:
+  - page: dobro-pole-the-assault
+    title: "Dobro Pole: the assault"
+    opens: >-
+      Dawn of 15 September, after a day of bombardment from 8 a.m. on the 14th (090.12). The Serbian First Army
+      holds from the Lesnica to the Sokol, the Danube and Drina Divisions in line (090.13). The French 122nd
+      Division stands under the Sokol and Dobro Pole, the 17th Colonial under Kravica and Kravički Kamen, the
+      Šumadija Division on their right under the Vetrenik, with the Yugoslav and Timok Divisions behind (090.13).
+      The French 16th Colonial Division and the Greeks stand west of the First Army, before Zborsko: a
+      reconstruction from their attack of the 16th (090.16). The Bulgarian 2nd and 3rd Divisions hold the heights
+      from the Sokol to the Vetrenik, four regiments in line (090.13); the 2nd on the west and the 3rd on the east
+      is a reconstruction from the 2nd falling back behind the Crna on the 17th (090.17).
+    moves:
+      - { unit: division-122nd, does: "attacks at 5.30 a.m.; takes Dobro Pole soon after 7.30 a.m., Point 1765 about 2 p.m. and the Sokol after dark", basis: sourced, claim: "090.15" }
+      - { unit: colonial-17th, does: "takes Kravica by 8 a.m. and holds off five counter-attacks; storms Kravički Kamen about 3.45 p.m. with the Šumadija Division", basis: sourced, claim: "090.15" }
+      - { unit: sumadija, does: "takes the Vetrenik and helps storm Kravički Kamen", basis: sourced, claim: "090.15" }
+      - { unit: yugoslav, does: "begins to pass through the French at 6 p.m.", basis: sourced, claim: "090.15" }
+      - { unit: timok, does: "begins to pass through the French at 6 p.m.", basis: sourced, claim: "090.15" }
+      - { unit: bulgarian-2nd, does: "loses the Sokol, Dobro Pole and Point 1765, and falls back on the second line, which the Eleventh Army ordered that afternoon", basis: reconstruction, why: "090.15 gives the heights lost but not which Bulgarian division held each; the 2nd on the west and the 3rd on the east follows from the 2nd falling back behind the Crna on the 17th (090.17)" }
+      - { unit: bulgarian-3rd, does: "loses Kravica, Kravički Kamen and the Vetrenik, and falls back on the second line", basis: reconstruction, why: "090.15 gives the heights lost but not which Bulgarian division held each; the 2nd on the west and the 3rd on the east follows from the 2nd falling back behind the Crna on the 17th (090.17)" }
+    decides: >-
+      The first Bulgarian line from the Sokol to the Vetrenik falls in one day, and the Serbian divisions of
+      pursuit go through the gap (090.15).
+  - page: dobro-pole-the-breakthrough
+    title: "Dobro Pole: the breakthrough"
+    opens: >-
+      16 September. The French 122nd and 17th Colonial Divisions hold the heights taken on the 15th; the Yugoslav
+      and Timok Divisions are passing through them (090.15). The Bulgarian 2nd and 3rd Divisions hold their second
+      line from the Kozjak to the Crna (090.15, 090.16). The Serbian First Army stands south of the Gradešnica, the
+      16th Colonial Division and the Greeks before Zborsko (090.16).
+    moves:
+      - { unit: yugoslav, does: "attacks the Kozjak on the 16th; the French account has it take, lose and retake the heights, the German has every attack held until 7 p.m.", basis: sourced, claim: "090.16" }
+      - { unit: serbian-first-army, does: "the Drina Division crosses the Gradešnica by 10 a.m. on the 16th; on the 17th the army pushes through the gap the 2nd Division left", basis: sourced, claim: "090.16" }
+      - { unit: colonial-16th, does: "attacks Zborsko on the 16th and is thrown back; occupies Zborsko with the Greeks on the 17th", basis: sourced, claim: "090.17" }
+      - { unit: greek-left, does: "attacks Zborsko with the French on the 16th and is thrown back; occupies Zborsko with the French on the 17th", basis: sourced, claim: "090.17" }
+      - { unit: timok, does: "breaks the Bulgarians at Blatec on the 17th", basis: sourced, claim: "090.17" }
+      - { unit: bulgarian-2nd, does: "loses the second line in the night of the 16th; its commander takes it behind the Crna without orders on the 17th", basis: sourced, claim: "090.17" }
+      - { unit: bulgarian-3rd, does: "loses the second line in the night of the 16th and falls back to a third line", basis: sourced, claim: "090.17" }
+    decides: >-
+      The Bulgarian front is broken: the gap behind the Crna lets the Serbians through, and the French end the
+      battle of the breakthrough at nightfall on 17 September (090.17, 090.18).
+card:
+  site: Dobro Pole and the heights from the Sokol to the Vetrenik, in the Moglena mountains
+  sides:
+    - name: Allies
+      family: serbia
+      commanders: ["Louis Franchet d'Espèrey"]
+      strength: "Villari: 36,000 rifles, 2,000 light machine guns, 81 aeroplanes and 600 guns on the Franco-Serbian front"
+      strength_claims: ["090.14"]
+      forces:
+        - name: Serbia
+          family: serbia
+          commanders: ["Živojin Mišić"]
+          strength: "Falls and Villari: the First Army with the Danube, Drina and Morava Divisions; the Second Army with the Šumadija, Yugoslav and Timok Divisions"
+          strength_claims: ["090.13"]
+          casualties: "Falls: about 500 in the Šumadija Division on 15 September; Villari: 200 on 15 September"
+          casualties_claims: ["090.19"]
+        - name: France
+          family: france
+          commanders: []
+          strength: "Falls and Villari: the 122nd and 17th Colonial Divisions"
+          strength_claims: ["090.13"]
+          casualties: "Falls: 1,230 in the 17th Colonial and 790 in the 122nd Division on 15 September; Villari: 1,700 on 15 September"
+          casualties_claims: ["090.19"]
+        - name: Greece
+          family: greece
+          commanders: []
+    - name: Bulgaria
+      family: bulgaria
+      commanders: []
+      strength: "Falls: the 2nd and 3rd Divisions of the German Eleventh Army, four regiments in line from the Sokol to the Vetrenik"
+      strength_claims: ["090.13"]
+      casualties: "Falls: nearly 3,000 prisoners and 33 guns taken on 15 September; the English article: 2,689 dead and 3,000 prisoners"
+      casualties_claims: ["090.19"]
+  outcome: Allied victory

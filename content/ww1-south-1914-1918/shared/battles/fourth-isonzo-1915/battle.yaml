@@ -1,0 +1,18 @@
+lnglat: [13.6, 45.92]
+name: "Fourth Battle of the Isonzo"
+date: "10 November – 2 December 1915"
+result: "No operational gain for Italy; the front stands"
+source: https://en.wikipedia.org/wiki/Fourth_Battle_of_the_Isonzo
+default_language: en
+families:
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Italy"
+    color: italy
+    commanders: ["Luigi Cadorna"]
+    casualties: "48,967 (7,498 dead), or 49,000*"
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: []
+    casualties: "25,000*"

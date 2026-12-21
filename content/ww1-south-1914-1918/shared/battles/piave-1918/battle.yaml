@@ -1,0 +1,32 @@
+lnglat: [12.209, 45.831]
+name: "Second Battle of the Piave"
+date: "15 – 23 June 1918"
+result: "Italian victory: the offensive is thrown back over the Piave"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Piave_River
+images: []
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Franz Conrad von Hötzendorf", "Svetozar Boroević"]
+    casualties: "143,000, or over 118,000*"
+  - name: "Allies"
+    color: italy
+    commanders: ["Armando Diaz"]
+    strength: "Fifty-five divisions, five of them British and French*"
+    forces:
+      - name: "Italy"
+        color: italy
+        commanders: []
+        casualties: "85,000 to 86,000 dead, wounded and prisoners*"
+      - name: "Britain"
+        color: britain
+        commanders: []
+      - name: "France"
+        color: france
+        commanders: []

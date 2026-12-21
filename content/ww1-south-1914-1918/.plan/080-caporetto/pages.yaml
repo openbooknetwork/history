@@ -1,0 +1,55 @@
+- id: caporetto-eve
+  title: "Caporetto: The Eve"
+  date: "24 October 1917"
+  when: "1917-10-24"
+  tells: "On the upper Isonzo the German Fourteenth Army of Below stands beside the Austro-Hungarian armies, facing the Italian Second Army of Capello, as things stand on 24 October."
+  markers: [caporetto, plezzo, tolmino]
+  battles:
+    - { id: caporetto-1917, phases: true }
+  rests_on: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8", "080.9", "080.10"]
+- id: caporetto-breakthrough
+  title: "Caporetto: The Breakthrough"
+  date: "24 – 26 October 1917"
+  when: "1917-10-24"
+  until: "1917-10-26"
+  tells: "Krauss attacks from the Plezzo basin and Stein, Berrer and Scotti from the Tolmino bridgehead; the Italian IV Corps breaks, the Colovrat and Monte Maggiore fall, and on the third day the Italian front collapses."
+  phase_of: caporetto-1917
+  markers: []
+  battles: []
+- id: caporetto-tagliamento
+  title: "Caporetto: Back to the Tagliamento"
+  date: "27 – 31 October 1917"
+  when: "1917-10-27"
+  until: "1917-10-31"
+  tells: "The Second and Third Armies fall back to the Tagliamento; Berrer's men take Udine and split the Second Army, the XXIV Corps holds at Pozzuolo, and the Germans take 12,000 prisoners at the blown bridges of Codroipo."
+  phase_of: caporetto-1917
+  markers: []
+  battles: []
+- id: caporetto-piave
+  title: "Caporetto: Back to the Piave"
+  date: "1 – 10 November 1917"
+  when: "1917-11-01"
+  until: "1917-11-10"
+  tells: "The Austro-Hungarian 55th Division of Krauss's corps and the German 12th Division cross the Tagliamento at Cornino and Pinzano, the Italians fall back by the Livenza and the Monticano to the Piave, and by 10 November they hold the Piave and Monte Grappa."
+  phase_of: caporetto-1917
+  markers: []
+  battles: []
+- id: diaz-takes-command
+  title: "Diaz Takes Command"
+  date: "8 – 9 November 1917"
+  when: "1917-11-08"
+  until: "1917-11-09"
+  tells: "Diaz takes Cadorna's place at the head of the Italian army and says he will hold the Piave, and British and French divisions come to Italy and gather on the Mincio, far behind the Piave."
+  markers: [peschiera, mantua, mincio, piave]
+  battles: []
+  rests_on: ["080.26", "080.27", "080.28", "080.29", "080.30", "080.31"]
+- id: monte-grappa
+  title: "Monte Grappa and the Piave"
+  date: "11 November – 23 December 1917"
+  when: "1917-11-11"
+  until: "1917-12-23"
+  tells: "The Austro-Hungarians and the German Alpenkorps attack Monte Grappa and the Piave, and the new Italian line holds."
+  markers: [monte-grappa, monte-tomba, the-melette, zenson, piave]
+  battles:
+    - { id: monte-grappa-1917, phases: false }
+  rests_on: ["080.20", "080.32", "080.33", "080.34", "080.35", "080.36", "080.37", "080.38", "080.40", "080.41"]

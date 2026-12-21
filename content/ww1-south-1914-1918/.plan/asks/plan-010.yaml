@@ -1,0 +1,10 @@
+asks:
+  - line: "P6 last"
+    to: overseer
+    file: brief.yaml
+    entry: "the section 010, its `last`"
+    says: "The brief gives 010 `last: 1914-11-16`, from the Wikipedia article on Kolubara alone (infobox line 11, body lines 58 and 99). No scholarly source read gives 16 November. The page tells the third invasion from its start: 31 October (Rauchensteiner) or 6 November (Falls, Tasic), claim 010.25, disputed; and Valjevo taken on 15 November (Rauchensteiner, Falls), claim 010.26. The fact checker asks for a first day a claim gives. Please set `last: \"1914-10-31\"` for 010, in brief.yaml and its slice, and in the slice's Tells line 'Kolubara, 31 October to 15 December'. The plan now has the page `kolubara` from 31 October to 22 December 1914, and the card of the battle on the river from 15 November to 15 December 1914."
+    answer:
+      ruling: outline
+      reason: "The sources speak against 16 November: it comes from the Wikipedia article alone, and Rauchensteiner starts the third invasion on 31 October, the `when` of the page kolubara. The brief's 010 takes last 1914-10-31 and the Tells line 'Kolubara, 31 October to 15 December' in a rerun of outline; no count changes."
+      brief: "10186c0ad41bf7f607ffe23938cf3fb02bba81059c25eb3bfa3a16d64d8d0fa8"

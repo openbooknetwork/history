@@ -1,0 +1,27 @@
+- id: serbia-freed
+  title: "Serbia Freed"
+  date: "October – 1 November 1918"
+  when: "1918-10"
+  until: "1918-11-01"
+  tells: "After Bulgaria leaves the war, the Serbian and French armies go north past Vranje and Niš, push back the German divisions sent to stop them, and Serbian troops enter Belgrade on 1 November."
+  markers: [vranje-1918, nis-1918, belgrade-1918, danube]
+  rests_on: ["100.1", "100.2", "100.3", "100.4", "100.5", "100.6"]
+  battles: []
+- id: vittorio-veneto
+  title: "Vittorio Veneto"
+  date: "24 October – 4 November 1918"
+  when: "1918-10-24"
+  until: "1918-11-04"
+  tells: "Diaz attacks on Monte Grappa and across the Piave at Papadopoli Island; Austro-Hungarian units refuse to counter-attack, Vittorio Veneto falls, and the army falls apart as the Italians push on to the Tagliamento."
+  markers: [grappa-1918, papadopoli, vittorio-veneto, tagliamento]
+  rests_on: ["100.7", "100.8", "100.9", "100.10", "100.11", "100.12", "100.13", "100.14", "100.15", "100.16", "100.17"]
+  battles: [{ id: vittorio-veneto-1918, phases: false }]
+- id: villa-giusti
+  title: "The Armistice of Villa Giusti"
+  date: "3 – 4 November 1918"
+  when: "1918-11-03"
+  until: "1918-11-04"
+  tells: "On 3 November the armistice is signed at Villa Giusti near Padua and takes effect a day later; the same afternoon the Italians reach Trento and Trieste, and the war on these fronts ends."
+  markers: [villa-giusti, trento-1918, trieste]
+  rests_on: ["100.14", "100.17", "100.18", "100.19", "100.20", "100.21", "100.22", "100.23"]
+  battles: []

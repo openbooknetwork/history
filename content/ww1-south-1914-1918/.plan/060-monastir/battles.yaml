@@ -1,0 +1,56 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: kaymakchalan-1916
+  page: kaymakchalan
+  phases: false
+  name: "Battle of Kaymakchalan"
+  date: "12 – 30 September 1916"
+  site: "Kaymakchalan"
+  sides:
+    - name: "Serbia"
+      family: serbia
+      commanders: []
+      casualties: "Gordon-Smith: 10,000 killed and wounded up to 23 September"
+      casualties_claims: ["060.6"]
+    - name: "Bulgaria"
+      family: bulgaria
+      commanders: []
+      casualties: "Gordon-Smith: 73 officers and 3,000 men of one regiment put out of action"
+      casualties_claims: ["060.6"]
+  outcome: "The Serbians hold the peak from 30 September; the Bulgarians fall back on the night of 2 October"
+- id: monastir-1916
+  page: monastir
+  phases: false
+  name: "Capture of Monastir"
+  date: "October – 11 December 1916"
+  site: "Monastir"
+  sides:
+    - name: "Allies"
+      family: serbia
+      commanders: ["Maurice Sarrail"]
+      casualties: "Falls: about 50,000 in battle in the whole offensive, August to December"
+      casualties_claims: ["060.19"]
+      forces:
+        - name: "Serbia"
+          family: serbia
+          commanders: ["Živojin Mišić"]
+          casualties: "Falls: about 27,000 Serbian, August to December"
+          casualties_claims: ["060.19"]
+        - name: "France"
+          family: france
+          commanders: []
+          casualties: "Falls: 13,786 French"
+          casualties_claims: ["060.19"]
+        - name: "Russia"
+          family: russia
+          commanders: []
+    - name: "Central Powers"
+      family: bulgaria
+      commanders: ["Otto von Below"]
+      forces:
+        - name: "Bulgaria"
+          family: bulgaria
+          commanders: []
+        - name: "German Eleventh Army"
+          family: germany
+          commanders: ["Arnold von Winckler"]
+  outcome: "The Allies take Monastir on 19 November; the Bulgarians and Germans hold the heights north of the town"

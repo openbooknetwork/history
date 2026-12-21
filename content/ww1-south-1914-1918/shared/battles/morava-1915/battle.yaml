@@ -1,0 +1,17 @@
+lnglat: [22.3, 43.4]
+name: "Morava Offensive"
+date: "14 October – 9 November 1915"
+result: "Pirot, Zaječar and Niš taken by the Bulgarians; the Serbs fall back west and south"
+source: https://en.wikipedia.org/wiki/Morava_Offensive
+default_language: en
+families:
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+  serbia: { color: "#7b3f9e", color_dark: "#b886d6" }
+images: [serbian-reservists-morava-1915]
+sides:
+  - name: "Bulgarian First Army"
+    color: bulgaria
+    commanders: ["Kliment Boyadzhiev"]
+  - name: "Serbian Second Army"
+    color: serbia
+    commanders: []

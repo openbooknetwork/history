@@ -1,0 +1,229 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id.
+# Each marker id of this section stands on one page alone, so each may carry a note.
+bulgaria-joins:
+  bbox: [19.5, 37.6, 25.0, 46.2]
+  zones: [austria-hungary-1914, serbia-1914, montenegro-1914, bulgaria-1914, greece-1914, italy-1914]
+  markers:
+    sofia:
+      name: "Sofia"
+      what: "where Bulgaria signed its treaty with the Central Powers"
+      note: "Bulgaria joins the Central Powers, 6 September 1915"
+      basis: sourced
+      why: "Hall: 'In a treaty signed in Sofia on 6 September 1915, Bulgaria joined the Central Powers.'"
+      rank: 2
+    temesvar:
+      name: "Temesvár"
+      what: "Mackensen's army group headquarters"
+      note: "Mackensen's headquarters, from 20 September 1915"
+      basis: sourced
+      why: "Falls: Mackensen 'established his headquarters at Temisoara on the 20th September'; Rauchensteiner names Timișoara (Temesvár)."
+      rank: 1
+    salonika:
+      name: "Salonika"
+      what: "where the first Allied troops landed"
+      note: "First French and British troops land, 5 October 1915"
+      basis: sourced
+      why: "Falls: 'The first British and French troops landed on the 5th October'."
+      rank: 2
+    athens:
+      name: "Athens"
+      what: "where Venizelos left office"
+      note: "Venizelos leaves office, 5 October 1915"
+      basis: sourced
+      why: "Hassiotis: on 5 October 1915 Constantine forced Venizelos to resign; Falls has him resign."
+      rank: 1
+  unmarked:
+    Pless: "Falls puts the military convention there; it lies north of the map's extent."
+    the Dardanelles: "Named once, as where the first Allied troops came from; east of the frame."
+    the Danube: "Named as the line where Mackensen's armies gathered; a river, drawn by the base map."
+fall-of-belgrade:
+  bbox: [19.9, 44.4, 21.6, 45.1]
+  zones: [austria-hungary-1914, serbia-1914]
+  routes:
+    - id: third-army-semlin-belgrade-1915
+      family: austria-hungary
+      stations: ["Semlin", "Belgrade"]
+      passage: "Rauchensteiner, The Fourth Offensive against Serbia: 'From Zemun, two German divisions that had first crossed the Sava intervened in the battle for the Serbian capital'"
+      basis: sourced
+  markers:
+    belgrade-citadel:
+      name: "Belgrade"
+      what: "the Serbian capital, given up by Živković"
+      note: "Taken by the Central Powers, 9 to 11 October 1915"
+      basis: sourced
+      why: "Falls: Belgrade captured on the 9th; Rauchensteiner: Živković forced to give it up on 11 October."
+      rank: 1
+    zemun:
+      name: "Semlin"
+      what: "the Austro-Hungarian bank of the Sava, facing Belgrade"
+      note: "The Third Army crosses the Sava, October 1915"
+      basis: sourced
+      why: "Rauchensteiner: 'From Zemun, two German divisions that had first crossed the Sava intervened in the battle for the Serbian capital.'"
+    smederevo:
+      name: "Smederevo"
+      what: "where the German Eleventh Army crossed the Danube"
+      note: "The German Eleventh Army crosses the Danube, October 1915"
+      basis: sourced
+      why: "Falls: 'The German Eleventh Army was to cross the Danube between Smederevo (Semendria) and Ram'."
+  unmarked:
+    the Sava: "A river, drawn by the base map."
+    the Danube: "A river, drawn by the base map."
+    the Morava: "Named as the valley the Eleventh Army was to advance up; a river, drawn by the base map."
+    Ram: "Named as the end of the Eleventh Army's crossing front; not in names.yaml, so the text names Smederevo alone."
+the-morava:
+  bbox: [21.3, 42.8, 23.3, 44.4]
+  zones: [serbia-1914, bulgaria-1914, austria-hungary-1914]
+  routes:
+    - id: bulgarian-first-army-1915
+      family: bulgaria
+      stations: ["Pirot", "Niš"]
+      passage: "Bulgaria_during_World_War_I.wiki, Conquest of Serbia: Pirot and Zaječar 'occupied on 26 October'; Falls, The Crushing of Serbia: the First Army to 'march on Nis'; Hall, World War Victories: 'By 5 November, the Bulgarian First Army seized Niš'"
+      basis: sourced
+  markers:
+    pirot:
+      name: "Pirot"
+      what: "the border fortress the Serbs gave up"
+      note: "Taken by the Bulgarian First Army, 26 October 1915"
+      basis: sourced
+      why: "Bulgaria_during_World_War_I.wiki: the two towns occupied on 26 October; Gordon-Smith: the garrison had evacuated Pirot."
+    zajecar:
+      name: "Zaječar"
+      what: "the northern town the Bulgarians took with Pirot"
+      note: "Taken by the Bulgarian First Army, 26 October 1915"
+      basis: sourced
+      why: "Bulgaria_during_World_War_I.wiki: Pirot and Zaječar occupied on 26 October."
+    negotin:
+      name: "Negotin"
+      what: "the town on the Danube where Bulgarian units met the Germans"
+      note: "Bulgarian units take the town, 25 October 1915"
+      basis: sourced
+      why: "Serbian_campaign_(1915).wiki: 'On 25 October units of First Army captured Negotin'."
+    nis:
+      name: "Niš"
+      what: "the Serbian war capital"
+      note: "Taken by the Bulgarian First Army, 5 November 1915"
+      basis: sourced
+      why: "Hall and Hassiotis: Niš taken on 5 November 1915."
+      rank: 1
+  unmarked:
+    the Morava: "A river, drawn by the base map."
+    the Danube: "A river, drawn by the base map; Negotin, which is marked, stands on it."
+ovce-pole:
+  bbox: [20.9, 41.4, 23.0, 42.9]
+  zones: [serbia-1914, bulgaria-1914, greece-1914]
+  routes:
+    - id: bulgarian-second-army-1915
+      family: bulgaria
+      stations: ["Vranje", "Kumanovo", "Skopje"]
+      passage: "Villari, ch. I: the railway cut at Vrania on 17 October; Falls, The Crushing of Serbia: Kumanovo captured by the 19th; Bjelajac, The Serbian Army in the Great War: Skopje taken on 22 October"
+      basis: sourced
+  markers:
+    vranje:
+      name: "Vranje"
+      what: "where the Bulgarians cut the railway to Salonika"
+      note: "The railway to Salonika cut, 16 or 17 October 1915"
+      basis: sourced
+      why: "Villari: 'On October 17th the railway was cut at Vrania'; Bulgaria_during_World_War_I.wiki gives 16 October."
+    kumanovo:
+      name: "Kumanovo"
+      what: "a town of the Bulgarian advance"
+      note: "Taken by the Bulgarian Second Army, October 1915"
+      basis: sourced
+      why: "Falls: the Second Army 'captured Kumanovo by the 19th'."
+    skopje:
+      name: "Skopje"
+      what: "the town whose fall cut the Serbs off from Salonika"
+      note: "Taken by the Bulgarian Second Army, 22 October 1915"
+      basis: sourced
+      why: "Bjelajac: Skopje taken on 22 October."
+      rank: 1
+    veles:
+      name: "Veles"
+      what: "where the Bulgarians reached the Vardar"
+      note: "The Bulgarians reach the Vardar, October 1915"
+      basis: sourced
+      why: "Bulgaria_during_World_War_I.wiki: the fighting around Veles about 20 October; Villari: Veles occupied on the 27th."
+  unmarked:
+    the Vardar: "A river, drawn by the base map."
+    Macedonia: "A region, named in the text."
+    Niš: "Named as the end of the railway that was cut; north of the frame and marked on the page the-morava."
+    Salonika: "Named as the end of the railway that was cut; south of the frame."
+third-isonzo:
+  bbox: [13.25, 45.75, 13.9, 46.15]
+  zones: [italy-1914, austria-hungary-1914]
+  markers:
+    plava:
+      name: "Plava"
+      what: "the Italian attack on the northern wing"
+      note: "The Italians attack below the Bainsizza, October 1915"
+      basis: sourced
+      why: "Edmonds: 'attacks on both wings on the Carso and at Plava'."
+    gorizia:
+      name: "Gorizia"
+      what: "the main target of the battle"
+      note: "The main Italian target, not taken in 1915"
+      basis: sourced
+      why: "Rauchensteiner: 'The main target of the attack was the town of Gorizia.'"
+      rank: 1
+    sabotino:
+      name: "Monte Sabotino"
+      what: "the height held briefly by the Italian Second Army"
+      note: "Held briefly by the Italians, then lost, autumn 1915"
+      basis: sourced
+      why: "Third_Battle_of_the_Isonzo.wiki: the Second Army held Sabotin for a brief period."
+    san-michele:
+      name: "Monte San Michele"
+      what: "the height on the Carso the Third Army came up to"
+      note: "The Italian Third Army comes up to it, autumn 1915"
+      basis: sourced
+      why: "Third_Battle_of_the_Isonzo.wiki: 'The Third Army was able to approach Mt. San Michele'; Edmonds: attacks on the Carso."
+  unmarked:
+    the Isonzo: "A river, drawn by the base map."
+    the Bainsizza: "A plateau, named in the text beside Plava."
+    the Carso: "A plateau, named in the text beside Monte San Michele."
+krivolak:
+  bbox: [21.5, 40.5, 23.1, 41.9]
+  zones: [serbia-1914, bulgaria-1914, greece-1914]
+  routes:
+    - id: french-vardar-1915
+      family: france
+      stations: ["Salonika", "Krivolak"]
+      passage: "Villari, ch. I: 'On October 20th the French reached Krivolak on the Vardar'; Falls, The Expedition into Serbia: the French moved up the Vardar"
+      basis: sourced
+  markers:
+    krivolak:
+      name: "Krivolak"
+      what: "the French front on the Vardar"
+      note: "The French reach Krivolak, late October 1915"
+      basis: sourced
+      why: "Villari: 'On October 20th the French reached Krivolak on the Vardar'; Falls sends the leading brigade of the 57th Division up the line to Krivolak only after the clash of the 21st."
+    karahojali:
+      name: "Karahojali"
+      what: "the French bridgehead east of the Vardar"
+      note: "French bridgehead holds against a Bulgarian attack, 3 November 1915"
+      basis: sourced
+      why: "Falls: the bridgehead east of the Vardar with its centre on the high ground at Karahojali beat off an attack on the 3rd."
+    vozarci:
+      name: "Vozarci"
+      what: "the French bridgehead on the Crna"
+      note: "French bridgehead lost to the Bulgarians, 20 November 1915"
+      basis: sourced
+      why: "Falls: a second bridgehead at Vozarci on the Crna; on the 20th the Bulgarians took the high ground over it."
+    gradsko:
+      name: "Gradsko"
+      what: "the railway station the French took and lost"
+      note: "Taken by the French on 5 November, lost again in November 1915"
+      basis: sourced
+      why: "Falls and Battle_of_Krivolak.wiki: Gradsko Station entered on 5 November and retaken by Bogdanov's counter-attack."
+    strumica:
+      name: "Strumica"
+      what: "where the Bulgarian 14th Regiment came from"
+      note: "The Bulgarian 14th Regiment marches from here, 21 October 1915"
+      basis: sourced
+      why: "Falls: the Bulgarian 14th Regiment moving down from Strumica met the French on the 21st."
+  unmarked:
+    the Vardar: "A river, drawn by the base map."
+    the Crna: "A river, drawn by the base map."
+    the Monastery of Archangel: "Where the French push stopped on 6 and 7 November; named in the text, since the page has six icons already and no source read places it beyond 'a very strong position'."
+    Salonika: "The route's start; the marker of the place stands on the page bulgaria-joins with its own note."
+    Skopje: "Named as the goal of the Serbian attack that failed; marked on the page ovce-pole."

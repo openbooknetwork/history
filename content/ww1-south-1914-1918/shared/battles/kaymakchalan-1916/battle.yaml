@@ -1,0 +1,19 @@
+lnglat: [21.80, 40.97]
+name: "Battle of Kaymakchalan"
+date: "12 – 30 September 1916"
+result: "The Serbians hold the peak from 30 September; the Bulgarians fall back on the night of 2 October"
+source: https://en.wikipedia.org/wiki/Battle_of_Kaymakchalan
+images: [kaymakchalan-peak]
+default_language: en
+families:
+  serbia: { color: "#7b3f9e", color_dark: "#b886d6" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+sides:
+  - name: "Serbia"
+    color: serbia
+    commanders: []
+    casualties: "10,000 killed and wounded up to 23 September*"
+  - name: "Bulgaria"
+    color: bulgaria
+    commanders: []
+    casualties: "73 officers and 3,000 men of one regiment put out of action*"

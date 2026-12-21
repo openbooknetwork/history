@@ -1,0 +1,39 @@
+- id: war-on-serbia
+  title: "War on Serbia"
+  date: "28 July – 11 August 1914"
+  when: "1914-07-28"
+  until: "1914-08-11"
+  tells: "Austria-Hungary declares war on Serbia and shells Belgrade; the Austro-Hungarian Fifth and Sixth Armies under Potiorek take their places on the Drina and the Sava, the Serbian army under Putnik waits inland, and Montenegro stands beside Serbia."
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10"]
+  markers: [belgrade, drina, sava]
+  battles: []
+- id: cer
+  title: "Cer"
+  date: "12 – 24 August 1914"
+  when: "1914-08-12"
+  until: "1914-08-24"
+  tells: "The first Austro-Hungarian invasion crosses the Drina and the Sava from 12 August; the Serbs throw it back from Cer Mountain across the rivers, and by 24 August the invaders are out of Serbia, Šabac with them."
+  rests_on: ["010.3", "010.5", "010.10", "010.11", "010.12", "010.13", "010.14", "010.15", "010.17"]
+  markers: [cer, sabac, loznica, drina]
+  battles:
+    - { id: cer-1914, phases: false }
+- id: the-drina
+  title: "The Drina"
+  date: "7 – 24 September 1914"
+  when: "1914-09-07"
+  until: "1914-09-24"
+  tells: "The second invasion crosses the Drina; the Serbs end their own attack into Syrmia and turn back, and both sides dig in along the river."
+  rests_on: ["010.3", "010.5", "010.18", "010.19", "010.20", "010.21", "010.22", "010.23", "010.24"]
+  markers: [drina, syrmia, sava, loznica]
+  battles:
+    - { id: drina-1914, phases: false }
+- id: kolubara
+  title: "Kolubara"
+  date: "31 October – 22 December 1914"
+  when: "1914-10-31"
+  until: "1914-12-22"
+  tells: "The third invasion takes Valjevo and, on 2 December, Belgrade; the Serbian counter-attack of 3 December breaks it on the Kolubara, Belgrade is Serbian again on 15 December, and Potiorek is relieved on 22 December."
+  rests_on: ["010.3", "010.5", "010.25", "010.26", "010.27", "010.28", "010.29", "010.30", "010.31", "010.32", "010.33", "010.34", "010.35"]
+  markers: [kolubara, valjevo, belgrade-retaken]
+  battles:
+    - { id: kolubara-1914, phases: false }

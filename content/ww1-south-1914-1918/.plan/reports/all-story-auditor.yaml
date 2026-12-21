@@ -1,0 +1,27 @@
+agent: story-auditor
+task: audit-story-f7209041
+fixed:
+  texts 080: 2   # caporetto-eve corps commanders swapped; monte-grappa card note missing "Figures:"
+  battle 080 caporetto-1917: 1   # breakthrough unit labels, the same swap, in .plans/caporetto-1917.mjs
+sent_back: {}
+plan_faults:
+  - file: content/ww1-south-1914-1918/.plan/research/080.yaml
+    claim: "080.5"
+    wrong: "Gives the XXVII Corps to Cavaciocchi and the IV Corps to Badoglio, marked agreed."
+    against: "Edmonds's own order of battle (MilOpsItalyEdmonds lines 18321-18323) gives XXVII Corps to Badoglio and IV Corps to Cavaciocchi; icmh-cihm ACTA2014 line 12453 has 'the XXVII Corp, commanded by Badoglio'. Edmonds's prose at line 3503 and line 4939 ('Badoglio, commander of the IV Corps') swaps them, and 080.5 and 080.27 quote that prose. The battle plan .plan/080-caporetto/battles/caporetto-1917.yaml follows it too. The pages are fixed; the claim and the plan still hold the swap."
+unresolved:
+  - page: caporetto-breakthrough
+    question: "Edmonds gives the IV Corps four divisions in his prose (line 3734) and three in his order of battle (line 18323); the text keeps the prose's four."
+  - build: "The strict build passed only with --no-store: the store holds no upload of this story yet (latest.json answered 404)."
+round_2:
+  fixed: 0
+  sent_back: 0
+  did: "Read the texts 080 changes of review-texts round 6 and check-texts round 8: they keep the corps pairing and add the source split to note ** of caporetto-eve; all pass. Gave the source lines of the monte-grappa card note 'Figures: Edmonds' (Edmonds lines 5163 and 5816-5817), as the check asked. Every other producer is unchanged since round 1 and passes."
+round_3:
+  fixed: 0
+  sent_back: 0
+  did: "Read the zones added to seven pages (the-drina, kolubara, bulgaria-joins, the-morava, the-great-retreat, mojkovac, florina) against each text, and captured the seven at phone size in the dark and the light theme: the added land draws in its state's colour, and no text tells a change of it. Read the three sentences revise-wording changed in the-great-retreat, crna-bend-1917 and ortigara-1917: they pass. No file of a producer changed. plan_check and harita check print ok; the strict build passes only with --no-store."
+  plan_faults_closed: "080.5, the swap of the XXVII and IV Corps commanders: the overseer put the plan right on 20 Dec 2026 (decisions.md)."
+  for_the_overseer:
+    - "Land still bare on a phone, outside the rule on neighbours, so plan_check passes it: Albania on bulgaria-joins, the heel of Italy on the-great-retreat, and the bay of Valona on mojkovac. Proposed: leave it, or add albania-1915, italy-1914 and italy-valona-1914 in the map.yaml of 030 and 040."
+    - "On a phone, bulgaria-joins shows the straight east edge at 25 E where the zones of Bulgaria and Austria-Hungary are cut, inside both states. Proposed: leave it, since the box of map-design.yaml sets the cut."

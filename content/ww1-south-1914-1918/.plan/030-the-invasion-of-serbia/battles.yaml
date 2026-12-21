@@ -1,0 +1,97 @@
+# battles.yaml of section 030: the battle agents and the fact checker read it.
+# Every battle of the section has a card alone. Results in doubt are told as gains and losses (rules.md).
+- id: belgrade-1915
+  page: fall-of-belgrade
+  phases: false
+  name: "Fall of Belgrade"
+  date: "5 – 16 October 1915"
+  site: "Belgrade"
+  sides:
+    - name: "Central Powers"
+      family: austria-hungary
+      commanders: ["August von Mackensen"]
+      forces:
+        - name: "Austro-Hungarian Third Army"
+          family: austria-hungary
+          commanders: ["Hermann Kövess"]
+          strength: "Rauchensteiner: eight divisions, two of them German, and five brigades; Falls: five Austrian and three German divisions and six brigades"
+          strength_claims: ["030.12"]
+        - name: "German Eleventh Army"
+          family: germany
+          commanders: ["Max von Gallwitz"]
+    - name: "Serbia"
+      family: serbia
+      commanders: ["Mihailo Živković"]
+  outcome: "Belgrade and the river crossings taken by the Central Powers; the Serbs fall back south"
+- id: morava-1915
+  page: the-morava
+  phases: false
+  name: "Morava Offensive"
+  date: "14 October – 9 November 1915"
+  site: "Eastern Serbia, from Zaječar to Pirot and Niš"
+  sides:
+    - name: "Bulgarian First Army"
+      family: bulgaria
+      commanders: ["Kliment Boyadzhiev"]
+    - name: "Serbian Second Army"
+      family: serbia
+      commanders: []
+  outcome: "Pirot, Zaječar and Niš taken by the Bulgarians; the Serbs fall back west and south"
+- id: ovce-pole-1915
+  page: ovce-pole
+  phases: false
+  name: "Ovče Pole Offensive"
+  date: "14 October – 15 November 1915"
+  site: "Ovče Pole"
+  sides:
+    - name: "Bulgarian Second Army"
+      family: bulgaria
+      commanders: ["Georgi Todorov"]
+    - name: "Serbian troops in Macedonia"
+      family: serbia
+      commanders: []
+      strength: "Falls: a detachment of new regiments, mostly recruits, volunteers and irregulars"
+      strength_claims: ["030.23"]
+  outcome: "Vranje, Kumanovo and Skopje taken by the Bulgarians; the Serbs cut off from Salonika"
+- id: third-isonzo-1915
+  page: third-isonzo
+  phases: false
+  name: "Third Battle of the Isonzo"
+  date: "18 October – 4 November 1915"
+  site: "Gorizia and the Carso"
+  sides:
+    - name: "Italy"
+      family: italy
+      commanders: ["Luigi Cadorna"]
+      strength: "Edmonds: 25 divisions; Rauchensteiner: two-thirds of the Italian army"
+      strength_claims: ["030.24"]
+      casualties: "67,000 (Rauchensteiner); 67,008, 10,733 of them killed (Edmonds)"
+      casualties_claims: ["030.27"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: ["Svetozar Boroević"]
+      strength: "Edmonds: 11 divisions"
+      strength_claims: ["030.24"]
+      casualties: "Rauchensteiner: 41,000"
+      casualties_claims: ["030.27"]
+  outcome: "The Austro-Hungarian line holds; the Italians gain a few trenches"
+- id: krivolak-1915
+  page: krivolak
+  phases: false
+  name: "Battle of Krivolak"
+  date: "21 October – 22 November 1915"
+  site: "Krivolak"
+  sides:
+    - name: "Army of the Orient"
+      family: france
+      commanders: ["Maurice Sarrail"]
+      strength: "Villari: three French divisions, the 156th, 57th and 122nd"
+      strength_claims: ["030.33"]
+      casualties: "Falls: 143 officers and 4,822 men, for the whole French expedition to December"
+      casualties_claims: ["030.34"]
+    - name: "Bulgarian Second Army"
+      family: bulgaria
+      commanders: ["Georgi Todorov", "Stefan Bogdanov"]
+      casualties: "Lon: 4,333 in the first attack on the French and 1,544 on 13 November"
+      casualties_claims: ["030.34"]
+  outcome: "The French are held on the Vardar and the Crna, and fall back towards Salonika without reaching the Serbs"

@@ -1,0 +1,148 @@
+war-on-serbia:
+  bbox: [17.5, 40.6, 23.5, 46.3]
+  zones: [austria-hungary-1914, serbia-1914, montenegro-1914, bulgaria-1914, albania-1913, greece-1914]
+  markers:
+    belgrade:
+      name: Belgrade
+      what: "the Serbian capital, shelled from 29 July"
+      note: "Shelled from the Danube and Semlin, 29 July 1914"
+      basis: sourced
+      rank: 2
+    drina:
+      name: the Drina
+      what: "the river frontier with Bosnia, where the Fifth and Sixth Armies stood"
+      basis: sourced
+      rank: 1
+    sava:
+      name: the Sava
+      what: "the river frontier in the north, where the Second Army stood until it left for Galicia"
+      basis: sourced
+      rank: 1
+  unmarked:
+    Semlin: "the guns at Semlin are told in a clause; Belgrade's marker stands beside it"
+    Bežanija: "named in a clause on the shelling, beside Belgrade"
+    the Danube: "the river shows on the base map; the monitors' fire is told with Belgrade's marker"
+    the Morava: "the First Army's place inland is told in a line; no source gives its town"
+    Galicia: "where the Second Army left for, outside the frame"
+    Bosnia: "the Austro-Hungarian zone shows it"
+cer:
+  bbox: [19.0, 44.3, 20.1, 45.1]
+  zones: [austria-hungary-1914, serbia-1914]
+  routes:
+    - id: austria-hungary-1914-08-fifth-army
+      family: austria-hungary
+      stations: [the Drina, Loznica, Cer]
+      passage: "Falls, Military Operations Macedonia vol. 1, ch. I; Bjelajac, The Serbian Army in the Great War"
+      basis: reconstruction
+      why: "Bjelajac sends the Fifth Army toward Loznica from 12 August, Falls has the Serbian Second and Third Armies meet it and drive it back across the Drina, and Tasić puts that fighting on the slopes of Cer Mountain; the line from Loznica up to Cer is inferred."
+    - id: austria-hungary-1914-08-sava
+      family: austria-hungary
+      stations: [the Sava, Šabac]
+      passage: "Bjelajac, The Serbian Army in the Great War; Falls, Military Operations Macedonia vol. 1, ch. I"
+      basis: sourced
+      why: "Bjelajac directs the attack across the Sava toward Šabac, and Falls has the detachment there take it."
+  markers:
+    cer:
+      name: Cer
+      what: "the mountain where the Serbian Second and Third Armies met the invasion"
+      note: "Serbs throw the invaders back from the range, August 1914"
+      basis: sourced
+      rank: 1
+    sabac:
+      name: Šabac
+      what: "the town across the Sava the invaders took and lost"
+      note: "Taken by the invaders, and lost again by 24 August 1914"
+      basis: sourced
+      rank: 2
+    loznica:
+      name: Loznica
+      what: "the town on the Drina the Fifth Army marched on"
+      basis: sourced
+      rank: 2
+    drina:
+      name: the Drina
+      what: "the river the invasion crossed and was thrown back over"
+      basis: sourced
+      rank: 1
+  unmarked:
+    the Sava: "the river shows on the base map; the crossing to Šabac is a route"
+the-drina:
+  bbox: [18.9, 44.0, 20.3, 45.2]
+  zones: [austria-hungary-1914, serbia-1914, montenegro-1914]
+  routes:
+    - id: serbia-1914-09-syrmia
+      family: serbia
+      stations: [the Sava, Syrmia]
+      passage: "Falls, Military Operations Macedonia vol. 1, ch. I"
+      basis: sourced
+      why: "Falls has the Serbian First Army cross the Sava into Syrmia on 6 September and leave it by the 14th."
+    - id: austria-hungary-1914-09-sixth-army
+      family: austria-hungary
+      stations: [the Drina, Jagodnja]
+      passage: "Rauchensteiner, The First World War and the End of the Habsburg Monarchy, ch. 6"
+      basis: reconstruction
+      why: "Rauchensteiner has the Sixth Army fight on the ridges of Jagodnja, and Falls has it win bridgeheads further up the Drina; the crossing place is inferred."
+  markers:
+    drina:
+      name: the Drina
+      what: "the river the second invasion crossed, and where both sides dug in"
+      basis: sourced
+      rank: 1
+    syrmia:
+      name: Syrmia
+      what: "the land across the Sava the Serbian First Army entered and left"
+      note: "Serbian First Army crosses in, 6 September; out by the 14th"
+      basis: sourced
+      rank: 1
+    sava:
+      name: the Sava
+      what: "the river the Serbian First Army crossed both ways"
+      basis: sourced
+      rank: 1
+    loznica:
+      name: Loznica
+      what: "the town on the lower Drina where the Fifth Army crossed"
+      basis: reconstruction
+      why: "Falls has the Fifth Army repulsed on the lower Drina, below the Sixth Army's bridgeheads; Loznica stands for that stretch of the river."
+      rank: 2
+  unmarked:
+    Jagodnja: "the card stands on it"
+    Mačkov Kamen: "a height on Jagodnja, under the card"
+    Krupanj: "named in the clause on one Serbian division's losses"
+kolubara:
+  bbox: [19.0, 43.9, 20.8, 45.0]
+  zones: [austria-hungary-1914, serbia-1914, montenegro-1914]
+  routes:
+    - id: austria-hungary-1914-11-advance
+      family: austria-hungary
+      stations: [the Drina, Valjevo, the Kolubara]
+      passage: "Rauchensteiner, The First World War and the End of the Habsburg Monarchy, ch. 6"
+      basis: reconstruction
+      why: "Rauchensteiner has the Fifth and Sixth Armies reach the Kolubara and enter Valjevo on 15 November; their start on the Drina is the front of the-drina, and the line between is inferred."
+    - id: serbia-1914-12-belgrade
+      family: serbia
+      stations: [the Kolubara, Belgrade]
+      passage: "Falls, Military Operations Macedonia vol. 1, ch. I"
+      basis: reconstruction
+      why: "Falls has the counter-attack break out from the Kolubara line and the Serbian cavalry enter Belgrade at 10 a.m. on 15 December; the road between is inferred."
+  markers:
+    kolubara:
+      name: the Kolubara
+      what: "the river line where the Serbian counter-attack broke the invasion"
+      note: "Serbian counter-attack breaks the invaders, 3 December 1914"
+      basis: sourced
+      rank: 1
+    valjevo:
+      name: Valjevo
+      what: "the town the Fifth and Sixth Armies entered on 15 November"
+      note: "Entered by the Austro-Hungarians, 15 November 1914"
+      basis: sourced
+      rank: 2
+    belgrade-retaken:
+      name: Belgrade
+      what: "the capital, given up and won back"
+      note: "Given up in December; Serbian cavalry back in, 15 December 1914"
+      basis: sourced
+      rank: 2
+  unmarked:
+    the Drina: "where the invaders started and were driven back to; a station of the route"

@@ -1,0 +1,30 @@
+- id: caporetto-1917
+  page: caporetto-eve
+  phases: true
+- id: monte-grappa-1917
+  page: monte-grappa
+  phases: false
+  name: "First Battle of Monte Grappa"
+  date: "11 November – 23 December 1917"
+  site: "Monte Grappa"
+  sides:
+    - name: "Austria-Hungary and Germany"
+      family: austria-hungary
+      commanders: []
+      forces:
+        - name: "Austro-Hungarian army"
+          family: austria-hungary
+          commanders: ["Alfred Krauss"]
+          strength: "Edmonds: four divisions, very weak, against Monte Grappa on 13 November"
+          strength_claims: ["080.34"]
+        - name: "German troops"
+          family: germany
+          commanders: []
+          casualties: "Edmonds: 33 officers and 1,173 men of the Jäger Division on Monte Grappa, 17 to 27 November"
+          casualties_claims: ["080.35"]
+    - name: "Italy"
+      family: italy
+      commanders: ["Armando Diaz"]
+      strength: "Edmonds: one division of the IX Corps and two of the XVIII Corps in the Grappa sector"
+      strength_claims: ["080.33"]
+  outcome: "The Italian line on Monte Grappa and the Piave holds; Monte Tomba, the Melette and Monte Asolone are lost"

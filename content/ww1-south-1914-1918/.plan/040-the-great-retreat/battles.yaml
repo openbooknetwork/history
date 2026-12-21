@@ -1,0 +1,78 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it. Four battles, each with a card alone.
+- id: fourth-isonzo-1915
+  page: fourth-isonzo
+  phases: false
+  name: "Fourth Battle of the Isonzo"
+  date: "10 November – 2 December 1915"
+  site: "the Isonzo front"
+  sides:
+    - name: "Italy"
+      family: italy
+      commanders: ["Luigi Cadorna"]
+      casualties: "Edmonds: 48,967 (7,498 dead); Rauchensteiner: 49,000"
+      casualties_claims: ["040.4"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: []
+      casualties: "Rauchensteiner: 25,000"
+      casualties_claims: ["040.5"]
+  outcome: "No operational gain for Italy; the front stands"
+- id: kosovo-1915
+  page: kosovo
+  phases: false
+  name: "Kosovo offensive"
+  date: "10 – 24 November 1915"
+  site: "Kosovo"
+  sides:
+    - name: "Central Powers"
+      family: germany
+      commanders: ["August von Mackensen"]
+      forces:
+        - { name: "Germany", family: germany, commanders: [] }
+        - { name: "Austria-Hungary", family: austria-hungary, commanders: [] }
+        - { name: "Bulgaria", family: bulgaria, commanders: [] }
+    - name: "Serbia"
+      family: serbia
+      commanders: []
+      strength: "Rauchensteiner: about 150,000 men"
+      strength_claims: ["040.11"]
+  outcome: "Kosovo taken; the Serbian army escapes encirclement and retreats"
+- id: kosturino-1915
+  page: kosturino
+  phases: false
+  name: "Battle of Kosturino"
+  date: "6 – 12 December 1915"
+  site: "Kosturino"
+  sides:
+    - name: "Allies"
+      family: britain
+      commanders: []
+      forces:
+        - name: "Britain"
+          family: britain
+          commanders: ["Bryan Mahon"]
+          casualties: "Falls: 33 officers and 1,176 other ranks, for the whole expedition into Serbia"
+          casualties_claims: ["040.31"]
+        - name: "France"
+          family: france
+          commanders: ["Maurice Sarrail"]
+          casualties: "Falls: 143 officers and 4,822 other ranks, for the whole expedition into Serbia"
+          casualties_claims: ["040.31"]
+    - name: "Bulgarian Second Army"
+      family: bulgaria
+      commanders: ["Georgi Todorov"]
+  outcome: "The British and the French withdraw into Greece"
+- id: mojkovac-1916
+  page: mojkovac
+  phases: false
+  name: "Battle of Mojkovac"
+  date: "6 – 7 January 1916"
+  site: "Mojkovac"
+  sides:
+    - name: "Montenegro"
+      family: montenegro
+      commanders: ["Janko Vukotić"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: []
+  outcome: "Austro-Hungarian advance held; the Montenegrins withdraw on 18 January"

@@ -1,0 +1,27 @@
+lnglat: [11.8, 45.87]
+name: "First Battle of Monte Grappa"
+date: "11 November – 23 December 1917"
+result: "The Italian line on Monte Grappa and the Piave holds; Monte Tomba, the Melette and Monte Asolone are lost"
+source: https://en.wikipedia.org/wiki/First_Battle_of_Monte_Grappa
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+images: [monte-grappa-defences-1917]
+sides:
+  - name: "Austria-Hungary and Germany"
+    color: austria-hungary
+    forces:
+      - name: "Austro-Hungarian army"
+        color: austria-hungary
+        commanders: ["Alfred Krauss"]
+        strength: "Four divisions, very weak, against Monte Grappa on 13 November*"
+      - name: "German troops"
+        color: germany
+        commanders: []
+        casualties: "33 officers and 1,173 men of the Jäger Division on Monte Grappa, 17 to 27 November*"
+  - name: "Italy"
+    color: italy
+    commanders: ["Armando Diaz"]
+    strength: "One division of the IX Corps and two of the XVIII Corps in the Grappa sector*"

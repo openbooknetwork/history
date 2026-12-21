@@ -1,0 +1,21 @@
+lnglat: [13.57, 45.93]
+name: "Third Battle of the Isonzo"
+date: "18 October – 4 November 1915"
+result: "The Austro-Hungarian line holds; the Italians gain a few trenches"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_the_Isonzo
+default_language: en
+families:
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+images: [italian-infantry-carso-1915]
+sides:
+  - name: "Italy"
+    color: italy
+    commanders: ["Luigi Cadorna"]
+    strength: "25 divisions, two-thirds of the Italian army*"
+    casualties: "About 67,000; 67,008, 10,733 of them killed*"
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Svetozar Boroević"]
+    strength: "11 divisions*"
+    casualties: "41,000*"

@@ -1,0 +1,21 @@
+lnglat: [13.62, 45.94]
+name: "Sixth Battle of the Isonzo"
+date: "6 – 17 August 1916"
+result: "Italians take Gorizia, a bridgehead over the Isonzo and a foothold on the Carso"
+source: https://en.wikipedia.org/wiki/Sixth_Battle_of_the_Isonzo
+images: [gorizia-august-1916]
+default_language: en
+families:
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Italy"
+    color: italy
+    commanders: ["Luigi Cadorna", "the Duke of Aosta", "Luigi Capello"]
+    strength: "22 divisions*"
+    casualties: "About 51,000; or 1,759 officers and 49,473 men*"
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Svetozar Boroević"]
+    strength: "9 divisions*"
+    casualties: "37,000; about 41,800; or around 50,000*"

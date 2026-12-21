@@ -1,0 +1,21 @@
+lnglat: [11.51, 45.88]
+name: "Battle of Asiago"
+date: "15 May – 29 July 1916"
+result: "Attack halted short of the plain; Italians retake Asiago and part of the lost ground"
+source: https://en.wikipedia.org/wiki/Battle_of_Asiago
+images: [asiago-ruins-1916]
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+sides:
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Archduke Eugen", "Viktor Dankl", "Hermann Kövess"]
+    strength: "About 157,000 in the main area of attack*"
+    casualties: "83,000 killed, wounded and missing*"
+  - name: "Italy"
+    color: italy
+    commanders: ["Luigi Cadorna", "Roberto Brusati", "Pietro Frugoni"]
+    strength: "114,000 in the First Army*"
+    casualties: "146,000 killed, wounded and missing; or 35,000 dead, 45,000 prisoners and 206,000 sick and wounded*"

@@ -1,0 +1,35 @@
+lnglat: [22.395, 41.089]
+name: "Battle of Skra-di-Legen"
+date: "30 May 1918"
+result: "Allied victory: the Greeks take the salient and hold it"
+source: https://en.wikipedia.org/wiki/Battle_of_Skra-di-Legen
+images: [skra-kogevinas-1918]
+default_language: en
+families:
+  greece: { color: "#1f35a3", color_dark: "#6076e1" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+sides:
+  - name: "Allies"
+    color: greece
+    commanders: ["Adolphe Guillaumat"]
+    casualties: "2,795, all but 136 of them Greek*"
+    forces:
+      - name: "Greece"
+        color: greece
+        commanders: []
+        strength: "The Archipelago Division, with a regiment each of the Seres and Crete Divisions*"
+        casualties: "500 to 600 killed and wounded*"
+      - name: "France"
+        color: france
+        commanders: []
+        strength: "A strong group of French artillery*"
+      - name: "Britain"
+        color: britain
+        commanders: []
+        strength: "2 8-inch guns*"
+  - name: "Bulgaria"
+    color: bulgaria
+    commanders: []
+    casualties: "1,812 taken prisoner, or some 1,700*"

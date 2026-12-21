@@ -1,0 +1,125 @@
+- id: doiran-1917
+  page: doiran-1917
+  phases: false
+  name: "Battle of Doiran (1917)"
+  date: "22 April – 9 May 1917"
+  site: "Lake Doiran"
+  sides:
+    - name: "Britain"
+      family: britain
+      commanders: ["George Milne"]
+      strength: "Falls: the XII Corps, the 22nd and 26th Divisions, with the 60th in May"
+      strength_claims: ["070.3"]
+      casualties: "Falls: 3,163 in the week of the April attack and 1,861 on the night of 8 May; Wikipedia: 12,000"
+      casualties_claims: ["070.4"]
+    - name: "Bulgaria"
+      family: bulgaria
+      commanders: ["Vladimir Vazov"]
+      strength: "Falls: about 25 battalions between the Vardar and the lake, with the German 59th Regiment"
+      strength_claims: ["070.3"]
+      casualties: "Wikipedia: 2,000; Falls: 835 for 24 and 25 April alone"
+      casualties_claims: ["070.4"]
+  outcome: "The British attacks fail; the Bulgarian line holds"
+- id: crna-bend-1917
+  page: crna-bend-1917
+  phases: false
+  name: "Battle of the Crna Bend (1917)"
+  date: "5 – 9 May 1917"
+  site: "the Crna Bend"
+  sides:
+    - name: "Allies"
+      family: france
+      commanders: ["Georges Lebouc"]
+      strength: "Wikipedia: about 69 battalions and 412 guns in the sector"
+      strength_claims: ["070.8"]
+      casualties: "Wikipedia: about 5,450 on 9 May"
+      casualties_claims: ["070.9"]
+      forces:
+        - name: "France"
+          family: france
+          commanders: []
+          casualties: "Falls: 1,053 in the 16th Colonial Division and 526 in the 17th"
+          casualties_claims: ["070.9"]
+        - name: "Russia"
+          family: russia
+          commanders: []
+        - name: "Italy"
+          family: italy
+          commanders: []
+          casualties: "Villari: about 2,700 killed and wounded"
+          casualties_claims: ["070.9"]
+    - name: "Central Powers"
+      family: germany
+      commanders: []
+      strength: "Wikipedia: 40 battalions and 122 guns in the sector"
+      strength_claims: ["070.8"]
+      forces:
+        - { name: "Germany", family: germany, commanders: [] }
+        - name: "Bulgaria"
+          family: bulgaria
+          commanders: []
+          casualties: "Wikipedia: 1,626 Bulgarian from 5 to 9 May"
+          casualties_claims: ["070.9"]
+  outcome: "The Allied attack fails; every gain is lost by nightfall"
+- id: tenth-isonzo-1917
+  page: tenth-isonzo-1917
+  phases: false
+  name: "Tenth Battle of the Isonzo"
+  date: "12 May – 8 June 1917"
+  site: "Monte Kuk"
+  sides:
+    - name: "Italy"
+      family: italy
+      commanders: ["Luigi Cadorna", "Luigi Capello", "the Duke of Aosta"]
+      strength: "Wikipedia: 38 divisions; Edmonds, after the Austrian official history: 280,000 front soldiers"
+      strength_claims: ["070.15"]
+      casualties: "Edmonds: 36,000 killed, 96,000 wounded and 25,000 prisoners"
+      casualties_claims: ["070.16"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: ["Svetozar Boroević"]
+      strength: "Wikipedia: 14 divisions; Edmonds, after the Austrian official history: 165,000 front soldiers"
+      strength_claims: ["070.15"]
+      casualties: "Edmonds: 7,300 killed, 45,000 wounded and 23,400 prisoners; Wikipedia: about 125,000"
+      casualties_claims: ["070.16"]
+  outcome: "Italians take Monte Kuk and most of Monte Vodice; part of the Carso gains lost"
+- id: ortigara-1917
+  page: ortigara-1917
+  phases: false
+  name: "Battle of Mount Ortigara"
+  date: "10 – 25 June 1917"
+  site: "Mount Ortigara"
+  sides:
+    - name: "Italy"
+      family: italy
+      commanders: []
+      casualties: "Edmonds: about 950 officers and 22,000 men"
+      casualties_claims: ["070.20"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: []
+      casualties: "Edmonds, after the Austrian official history: 251 officers and 8,577 men"
+      casualties_claims: ["070.20"]
+  outcome: "Italians take the summit and lose it again"
+- id: eleventh-isonzo-1917
+  page: eleventh-isonzo-1917
+  phases: false
+  name: "Eleventh Battle of the Isonzo"
+  date: "18 August – 12 September 1917"
+  site: "the Bainsizza"
+  sides:
+    - name: "Italy"
+      family: italy
+      commanders: ["Luigi Cadorna", "Luigi Capello"]
+      strength: "Wikipedia: 52 divisions and 5,200 guns; German Historical Museum: 48 divisions and 6,800 guns"
+      strength_claims: ["070.32"]
+      casualties: "Edmonds: about 40,000 killed, 108,000 wounded and 18,000 prisoners"
+      casualties_claims: ["070.33"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: ["Svetozar Boroević"]
+      strength: "Edmonds: 18 divisions"
+      strength_claims: ["070.32"]
+      casualties: "Edmonds: 10,000 dead, more than 45,000 wounded and about 30,000 missing"
+      casualties_claims: ["070.33"]
+  outcome: "Italians take most of the Bainsizza and Monte Santo; Monte San Gabriele and Monte Hermada hold"

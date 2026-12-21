@@ -1,0 +1,35 @@
+lnglat: [21.6, 41.15]
+name: "Battle of the Crna Bend (1917)"
+date: "5 – 9 May 1917"
+result: "The Allied attack fails; every gain is lost by nightfall"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Crna_Bend_(1917)
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+sides:
+  - name: "Allies"
+    color: france
+    commanders: ["Georges Lebouc"]
+    strength: "About 69 battalions and 412 guns in the sector*"
+    casualties: "About 5,450 on 9 May*"
+    forces:
+      - name: "France"
+        color: france
+        casualties: "1,053 in the 16th Colonial Division and 526 in the 17th*"
+      - name: "Russia"
+        color: russia
+      - name: "Italy"
+        color: italy
+        casualties: "About 2,700 killed and wounded*"
+  - name: "Central Powers"
+    color: germany
+    strength: "40 battalions and 122 guns in the sector*"
+    forces:
+      - name: "Germany"
+        color: germany
+      - name: "Bulgaria"
+        color: bulgaria
+        casualties: "1,626 Bulgarian from 5 to 9 May*"

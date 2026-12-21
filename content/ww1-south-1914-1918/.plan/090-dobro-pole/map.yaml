@@ -1,0 +1,120 @@
+skra-di-legen:
+  bbox: [21.9, 40.85, 22.9, 41.35]
+  zones: [greece-1914, bulgaria-1914, bulgaria-occupied-serbia-1916, serbia-monastir-1916, austria-hungary-occupied-1916]
+  markers:
+    skra-di-legen:
+      name: "Skra-di-Legen"
+      what: "the Bulgarian salient the Greeks stormed"
+      note: "Stormed by Greek divisions at dawn, 30 May 1918"
+      basis: sourced
+  unmarked:
+    "the Ljumnica": "A stream the Cretan regiment crossed beside the salient, too close to the card to mark apart."
+    "the Vardar": "Names where the salient lies; the base map draws the river."
+    "Seres": "The name of a Greek division, not a place of the battle."
+    "Salonika": "Where Guillaumat and Franchet d'Espèrey held command; a name in the text only."
+    "Paris": "Where Guillaumat was recalled to; outside the frame."
+the-piave-1918:
+  bbox: [11.3, 45.45, 12.85, 46.05]
+  zones: [austria-hungary-1914, italy-1917, austria-hungary-occupied-venetia]
+  markers:
+    montello:
+      name: "the Montello"
+      what: "the ridge the Austro-Hungarian XXIV Corps took on 15 June"
+      note: "Taken by two Austro-Hungarian divisions, 15 June 1918"
+      basis: sourced
+    lower-piave:
+      name: "San Donà"
+      what: "where the Austro-Hungarian XXIII Corps crossed the lower Piave"
+      note: "The XXIII Corps crosses the lower Piave, 15 June 1918"
+      basis: sourced
+    asiago-plateau-1918:
+      name: "the Asiago plateau"
+      what: "where the mountain attack broke in and was thrown back on the first day"
+      note: "Attack thrown back by the end of the day, 15 June 1918"
+      basis: sourced
+  unmarked:
+    "the Piave": "The river the whole page turns on; the base map draws it."
+    "Papadopoli Island": "The XVI Corps failed to cross there; a name in the text, as the page of Vittorio Veneto marks it under its own id."
+dobro-pole-eve:
+  bbox: [21.65, 40.9, 22.15, 41.2]
+  zones: [greece-1914, bulgaria-1914, bulgaria-occupied-serbia-1916, serbia-monastir-1916, austria-hungary-occupied-1916]
+  markers:
+    dobro-pole:
+      name: "Dobro Pole"
+      what: "the height the French 122nd Division was to take"
+      note: "The French 122nd Division faces it, 14 September 1918"
+      basis: sourced
+    sokol:
+      name: "the Sokol"
+      what: "the left end of the front of attack, held by the Bulgarians"
+      note: "The western end of the front of attack, September 1918"
+      basis: sourced
+    kravica:
+      name: "Kravica"
+      what: "the height the French 17th Colonial Division was to take"
+      note: "The French 17th Colonial Division faces it, 14 September"
+      basis: sourced
+    vetrenik:
+      name: "the Vetrenik"
+      what: "the height the Serbian Šumadija Division was to take"
+      note: "The Serbian Šumadija Division faces it, 14 September 1918"
+      basis: sourced
+  unmarked:
+    "the Sušica": "The right end of the Serbian Second Army's front; a name in the text."
+    "the Danube": "The name of a Serbian division, not a place of the battle."
+doiran-1918:
+  bbox: [22.5, 41.1, 22.95, 41.4]
+  zones: [greece-1914, bulgaria-1914, bulgaria-occupied-serbia-1916]
+  markers:
+    pip-ridge:
+      name: "the P Ridge"
+      what: "the ridge the XII Corps attacked, held by the Bulgarian 9th (Pleven) Division"
+      note: "British and Greek attacks thrown back, 18 – 19 September 1918"
+      basis: sourced
+    grand-couronne:
+      name: "the Grand Couronné"
+      what: "the height that held the Bulgarian works by the lake"
+      note: "Held by the Bulgarian 9th (Pleven) Division, September 1918"
+      basis: sourced
+    blaga-planina:
+      name: "the Blaga Planina"
+      what: "the hills north of the lake the XVI Corps attacked with the Greek Crete Division"
+      note: "Attacked by the British XVI Corps, 18 September 1918"
+      basis: sourced
+  unmarked:
+    "Lake Doiran": "The base map draws the lake; a name in the text."
+    "Dobro Pole": "The breakthrough of the page before, outside the frame; a name in the text."
+    "Seres": "The name of a Greek division, not a place of the battle."
+bulgaria-leaves-the-war:
+  bbox: [20.9, 40.5, 23.2, 42.2]
+  zones: [greece-1914, bulgaria-1914, bulgaria-occupied-serbia-1916, serbia-monastir-1916, austria-hungary-occupied-1916, albania-1915]
+  routes:
+    - id: french-cavalry-1918-skopje
+      family: france
+      stations: [Prilep, Skopje]
+      passage: "Falls, Military Operations Macedonia vol. 2, ch. XI, The Capture of Skoplije"
+      basis: reconstruction
+      why: "The French cavalry entered Prilep on 23 September and Jouinot-Gambetta's cavalry brigade took Skopje on 29 September after a march across the mountains; the line from the one town to the other is inferred, and no station between them is drawn."
+  markers:
+    uskub:
+      name: "Skopje"
+      what: "the town the French cavalry took, cutting the enemy armies in two"
+      note: "Taken by French cavalry at dawn, 29 September 1918"
+      basis: sourced
+    prilep:
+      name: "Prilep"
+      what: "the town the French cavalry entered on the way north"
+      note: "French cavalry ride in, 23 September 1918"
+      basis: sourced
+    stip:
+      name: "Štip"
+      what: "the town the Serbians entered on the way north"
+      note: "Serbian troops enter the town, 26 September 1918"
+      basis: sourced
+    salonika-armistice:
+      name: "Salonika"
+      what: "where Bulgaria signed the armistice"
+      note: "Bulgaria signs the armistice, night of 29 September 1918"
+      basis: sourced
+  unmarked:
+    "Veles": "Entered with Štip on 26 September; a name in the text."

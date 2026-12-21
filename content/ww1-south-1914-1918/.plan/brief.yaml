@@ -1,0 +1,168 @@
+form: 2
+max_pages: 50
+sections:
+  - number: "010"
+    id: serbia-1914
+    years: "28 July – December 1914"
+    first: "1914-07-28"
+    last: "1914-10-31"
+    pages: 4
+    battles:
+      - id: cer-1914
+        name: "Cer"
+        phases: false
+      - id: drina-1914
+        name: "the Drina"
+        phases: false
+      - id: kolubara-1914
+        name: "Kolubara"
+        phases: false
+  - number: "020"
+    id: italy-enters-the-war
+    years: "January – August 1915"
+    first: "1915-01"
+    last: "1915-07-18"
+    pages: 4
+    battles:
+      - id: first-isonzo-1915
+        name: "the First Battle of the Isonzo"
+        phases: false
+      - id: second-isonzo-1915
+        name: "the Second Battle of the Isonzo"
+        phases: false
+  - number: "030"
+    id: the-invasion-of-serbia
+    years: "September – October 1915"
+    first: "1915-09-06"
+    last: "1915-10-21"
+    pages: 6
+    battles:
+      - id: belgrade-1915
+        name: "Belgrade"
+        phases: false
+      - id: morava-1915
+        name: "the Morava"
+        phases: false
+      - id: ovce-pole-1915
+        name: "Ovče Pole"
+        phases: false
+      - id: third-isonzo-1915
+        name: "the Third Battle of the Isonzo"
+        phases: false
+      - id: krivolak-1915
+        name: "Krivolak"
+        phases: false
+  - number: "040"
+    id: the-great-retreat
+    years: "November 1915 – January 1916"
+    first: "1915-11-10"
+    last: "1916-01-06"
+    pages: 5
+    battles:
+      - id: fourth-isonzo-1915
+        name: "the Fourth Battle of the Isonzo"
+        phases: false
+      - id: kosovo-1915
+        name: "Kosovo"
+        phases: false
+      - id: kosturino-1915
+        name: "Kosturino"
+        phases: false
+      - id: mojkovac-1916
+        name: "Mojkovac"
+        phases: false
+  - number: "050"
+    id: asiago-and-gorizia
+    years: "March – August 1916"
+    first: "1916-03-11"
+    last: "1916-08-17"
+    pages: 5
+    battles:
+      - id: asiago-1916
+        name: "Asiago"
+        phases: false
+      - id: gorizia-1916
+        name: "Gorizia"
+        phases: false
+      - id: florina-1916
+        name: "Florina"
+        phases: false
+  - number: "060"
+    id: monastir
+    years: "12 September – November 1916"
+    first: "1916-09-12"
+    last: "1916-11-19"
+    pages: 3
+    battles:
+      - id: kaymakchalan-1916
+        name: "Kaymakchalan"
+        phases: false
+      - id: monastir-1916
+        name: "Monastir"
+        phases: false
+  - number: "070"
+    id: the-year-of-attrition
+    years: "April – September 1917"
+    first: "1917-04-22"
+    last: "1917-08-18"
+    pages: 6
+    battles:
+      - id: doiran-1917
+        name: "Doiran"
+        phases: false
+      - id: crna-bend-1917
+        name: "the Crna Bend"
+        phases: false
+      - id: tenth-isonzo-1917
+        name: "the Tenth Battle of the Isonzo"
+        phases: false
+      - id: ortigara-1917
+        name: "Mount Ortigara"
+        phases: false
+      - id: eleventh-isonzo-1917
+        name: "the Eleventh Battle of the Isonzo"
+        phases: false
+  - number: "080"
+    id: caporetto
+    years: "October – November 1917"
+    first: "1917-10-24"
+    last: "1917-11-11"
+    pages: 6
+    battles:
+      - id: caporetto-1917
+        name: "Caporetto"
+        phases: true
+        phase_pages: 3
+      - id: monte-grappa-1917
+        name: "Monte Grappa"
+        phases: false
+  - number: "090"
+    id: dobro-pole
+    years: "May – September 1918"
+    first: "1918-05-29"
+    last: "1918-09-29"
+    pages: 7
+    battles:
+      - id: skra-1918
+        name: "Skra-di-Legen"
+        phases: false
+      - id: piave-1918
+        name: "the Piave"
+        phases: false
+      - id: dobro-pole-1918
+        name: "Dobro Pole"
+        phases: true
+        phase_pages: 2
+      - id: doiran-1918
+        name: "Doiran"
+        phases: false
+  - number: "100"
+    id: the-end
+    years: "October – November 1918"
+    first: "1918-10"
+    last: "1918-11-03"
+    pages: 3
+    battles:
+      - id: vittorio-veneto-1918
+        name: "Vittorio Veneto"
+        phases: false

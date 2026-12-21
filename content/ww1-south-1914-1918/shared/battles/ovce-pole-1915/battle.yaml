@@ -1,0 +1,18 @@
+lnglat: [21.95, 41.85]
+name: "Ovče Pole Offensive"
+date: "14 October – 15 November 1915"
+result: "Vranje, Kumanovo and Skopje taken by the Bulgarians; the Serbs cut off from Salonika"
+source: https://en.wikipedia.org/wiki/Ovče_Pole_Offensive
+default_language: en
+families:
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+  serbia: { color: "#7b3f9e", color_dark: "#b886d6" }
+images: [bulgarian-infantry-1915]
+sides:
+  - name: "Bulgarian Second Army"
+    color: bulgaria
+    commanders: ["Georgi Todorov"]
+  - name: "Serbian troops in Macedonia"
+    color: serbia
+    commanders: []
+    strength: "A detachment of new regiments, mostly recruits, volunteers and irregulars*"

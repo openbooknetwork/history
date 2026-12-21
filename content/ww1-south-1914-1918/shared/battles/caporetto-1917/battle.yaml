@@ -1,0 +1,29 @@
+lnglat: [13.58, 46.25]
+name: "Battle of Caporetto"
+date: "24 October – 10 November 1917"
+result: "Central Powers victory: the Italian front falls back about 150 kilometres from the Isonzo to the Piave"
+source: https://en.wikipedia.org/wiki/Battle_of_Caporetto
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+sides:
+  - name: "Austria-Hungary and Germany"
+    color: austria-hungary
+    commanders: []
+    strength: "1,845 guns, 500 of them heavy, or over 3,300, or 2,200*"
+    casualties: "About 50,000 killed and wounded, or about 70,000 casualties*"
+    forces:
+      - name: "Austro-Hungarian army"
+        color: austria-hungary
+        commanders: ["Alfred Krauss", "Karl Scotti"]
+        strength: "Nine divisions in the Fourteenth Army*"
+      - name: "German Fourteenth Army"
+        color: germany
+        commanders: ["Otto von Below", "General von Stein", "General Berrer"]
+        strength: "Six or seven divisions*"
+  - name: "Italy"
+    color: italy
+    commanders: ["Luigi Cadorna", "Luigi Capello"]
+    strength: "Second Army: 25 divisions in eight corps, 670,000 men*"
+    casualties: "10,000 to 13,000 dead, about 30,000 wounded and 265,000 to 300,000 prisoners*"

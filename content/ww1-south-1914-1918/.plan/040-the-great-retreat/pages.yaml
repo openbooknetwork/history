@@ -1,0 +1,49 @@
+- id: fourth-isonzo
+  title: "The Fourth Battle of the Isonzo"
+  date: "10 November – 2 December 1915"
+  when: "1915-11-10"
+  until: "1915-12-02"
+  tells: "The Italians attack again on the Isonzo a week after the Third Battle; the attacks bring Italy no operational gain for about 49,000 men lost, and the fighting on the Isonzo comes to a halt in December."
+  rests_on: ["040.1", "040.3", "040.4", "040.5", "040.6", "040.7"]
+  markers: []
+  battles:
+    - { id: fourth-isonzo-1915, phases: false }
+- id: kosovo
+  title: "Kosovo"
+  date: "10 – 24 November 1915"
+  when: "1915-11-10"
+  until: "1915-11-24"
+  tells: "German, Austro-Hungarian and Bulgarian armies press the three Serbian armies together on the plain of Kosovo; they reach Mitrovica and Pristina on 23 November, and Mackensen declares the campaign ended on 24 November, but the Serbian army is not cut off."
+  rests_on: ["040.8", "040.9", "040.10", "040.11"]
+  markers: [pristina-1915, mitrovica-1915]
+  battles:
+    - { id: kosovo-1915, phases: false }
+- id: the-great-retreat
+  title: "The Great Retreat"
+  date: "25 November 1915 – February 1916"
+  when: "1915-11-25"
+  until: "1916-02-29"
+  tells: "The Serbian army, King Peter, the refugees and the prisoners cross the mountains of Montenegro and Albania by three routes to Scutari and Durazzo; Allied ships take the survivors off from December 1915, most of them to Corfu, and tens of thousands die on the way."
+  rests_on: ["040.11", "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.18", "040.19", "040.20", "040.21"]
+  markers: [pec-1915, scutari-1915, san-giovanni-di-medua-1915, durazzo-1915, valona-1915, corfu-1916]
+  battles: []
+- id: kosturino
+  title: "Kosturino"
+  date: "6 – 12 December 1915"
+  when: "1915-12-06"
+  until: "1915-12-12"
+  tells: "The Bulgarian Second Army attacks the British 10th Division on the Kosturino ridge; the British and the French go back down the Vardar into Greece, and the Allies withdraw to Salonika, where the front begins."
+  rests_on: ["040.28", "040.29", "040.30", "040.31"]
+  markers: [kosturino-1915, salonika-1915-12]
+  battles:
+    - { id: kosturino-1915, phases: false }
+- id: mojkovac
+  title: "Mojkovac and the End of Montenegro"
+  date: "6 – 19 January 1916"
+  when: "1916-01-06"
+  until: "1916-01-19"
+  tells: "Montenegrins hold the Austro-Hungarians at Mojkovac on 6 and 7 January, but Lovćen falls and Cetinje is taken on 13 January; King Nicholas leaves on 19 January, the ministers who stay end the resistance, and Serbia is divided between Austria-Hungary and Bulgaria."
+  rests_on: ["040.21", "040.22", "040.23", "040.24", "040.25", "040.26", "040.27"]
+  markers: [mojkovac-1916, lovcen-1916, cetinje-1916]
+  battles:
+    - { id: mojkovac-1916, phases: false }

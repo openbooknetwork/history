@@ -1,0 +1,19 @@
+lnglat: [13.54, 45.89]
+name: "Second Battle of the Isonzo"
+date: "18 July – 3 August 1915"
+result: "Italian line on the western slopes of Monte San Michele; Gorizia not taken"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_the_Isonzo
+images: [second-isonzo-guns]
+default_language: en
+families:
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Italy"
+    color: italy
+    commanders: ["Luigi Cadorna", "the Duke of Aosta"]
+    casualties: "About 41,800*"
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Svetozar Boroević"]
+    casualties: "About 46,600*"

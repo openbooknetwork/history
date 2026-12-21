@@ -1,0 +1,62 @@
+- id: skra-di-legen
+  title: "The Greeks at Skra-di-Legen"
+  date: "29 – 30 May 1918"
+  when: "1918-05-29"
+  until: "1918-05-30"
+  tells: "After a bombardment from 29 May, Greek divisions storm the Bulgarian salient of Skra-di-Legen at dawn on 30 May and hold it against counter-attacks. Guillaumat, who followed Sarrail at Salonika in December 1917, has planned it; in June Franchet d'Espèrey follows Guillaumat."
+  markers: [skra-di-legen]
+  battles: [{ id: skra-1918, phases: false }]
+  rests_on: ["090.1", "090.2", "090.3", "090.4", "090.6", "090.30"]
+- id: the-piave-1918
+  title: "The Last Austro-Hungarian Offensive"
+  date: "15 – 23 June 1918"
+  when: "1918-06-15"
+  until: "1918-06-23"
+  tells: "Austria-Hungary attacks across the Piave and in the mountains, crosses the river at the Montello and on the lower Piave, and is thrown back over it within nine days."
+  markers: [montello, lower-piave, asiago-plateau-1918]
+  battles: [{ id: piave-1918, phases: false }]
+  rests_on: ["090.7", "090.8", "090.9", "090.10", "090.11"]
+- id: dobro-pole-eve
+  title: "Dobro Pole: the Eve"
+  date: "14 – 15 September 1918"
+  when: "1918-09-14"
+  until: "1918-09-15"
+  tells: "Franchet d'Espèrey masses French and Serbian divisions under the heights of Dobro Pole; after a bombardment from 14 September they stand ready to attack the Bulgarian line on the morning of 15 September."
+  markers: [dobro-pole, sokol, kravica, vetrenik]
+  battles: [{ id: dobro-pole-1918, phases: true }]
+  rests_on: ["090.12", "090.13", "090.14"]
+- id: dobro-pole-the-assault
+  title: "Dobro Pole: the Assault"
+  date: "15 September 1918"
+  when: "1918-09-15"
+  tells: "At 5.30 a.m. the French 122nd and 17th Colonial Divisions and the Serbian Šumadija Division storm the heights from the Sokol to the Vetrenik; Dobro Pole falls in the morning and the Sokol after dark, and at 6 p.m. the Yugoslav and Timok Divisions begin to pass through the French."
+  phase_of: dobro-pole-1918
+  markers: []
+  battles: []
+- id: dobro-pole-the-breakthrough
+  title: "Dobro Pole: the Breakthrough"
+  date: "16 – 17 September 1918"
+  when: "1918-09-16"
+  until: "1918-09-17"
+  tells: "The Serbians take the Bulgarian second line from the Kozjak to the Crna in the night of the 16th; on the 17th the Bulgarian 2nd Division falls back behind the Crna without orders, the Serbian First Army pushes through the gap, and the front is broken."
+  phase_of: dobro-pole-1918
+  markers: []
+  battles: []
+- id: doiran-1918
+  title: "Doiran, 1918"
+  date: "18 – 19 September 1918"
+  when: "1918-09-18"
+  until: "1918-09-19"
+  tells: "British and Greek divisions attack the Bulgarian hills by Lake Doiran and the P Ridge and are thrown back with heavy losses, but the Bulgarians leave the position because the line has broken at Dobro Pole."
+  markers: [pip-ridge, grand-couronne, blaga-planina]
+  battles: [{ id: doiran-1918, phases: false }]
+  rests_on: ["090.20", "090.21", "090.22"]
+- id: bulgaria-leaves-the-war
+  title: "Bulgaria Leaves the War"
+  date: "29 – 30 September 1918"
+  when: "1918-09-29"
+  until: "1918-09-30"
+  tells: "French cavalry take Skopje on 29 September and cut the Bulgarian and German armies in two; that night Bulgaria signs the armistice at Salonika, and it takes effect at noon on 30 September."
+  markers: [uskub, prilep, stip, salonika-armistice]
+  battles: []
+  rests_on: ["090.23", "090.24", "090.25", "090.26", "090.27", "090.28", "090.29"]

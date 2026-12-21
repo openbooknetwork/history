@@ -1,0 +1,123 @@
+the-typhus-winter:
+  bbox: [18.2, 39.4, 23.2, 46.0]
+  zones: [austria-hungary-1914, italy-1914, serbia-1914, montenegro-1914, bulgaria-1914, greece-1914, albania-1914,
+    italy-valona-1914, greece-northern-epirus]
+  markers:
+    serbia-typhus:
+      name: "Serbia"
+      what: "the country the typhus swept through"
+      note: "Typhus kills tens of thousands, winter 1915"
+      basis: reconstruction
+      why: "The sources name Serbia as a whole and no town; the icon stands in the middle of the kingdom of 1913."
+    valona-italian:
+      name: "Valona"
+      what: "the port Italian marines held"
+      note: "Italian marines land, December 1914"
+      basis: sourced
+    northern-epirus-greek:
+      name: "Northern Epirus"
+      what: "southern Albania under Greek military rule"
+      note: "Greek troops take over, October 1914"
+      basis: reconstruction
+      why: "A region named with no place: the icon stands in southern Albania between the frontier of 1913 and Valona."
+  unmarked:
+    "Saseno": "the island off Valona, inside the Italian zone and too close to the port for an icon of its own"
+    "the Strait of Otranto": "the sea lane Valona commands, named in passing"
+italy-goes-to-war:
+  bbox: [9.6, 41.6, 14.6, 47.2]
+  zones: [austria-hungary-1914, italy-1914]
+  markers:
+    rome-1915:
+      name: "Rome"
+      what: "where the declaration of war was handed over"
+      note: "Italy declares war on Austria-Hungary, 23 May 1915"
+      basis: sourced
+    stelvio-pass:
+      name: "the Stelvio Pass"
+      what: "the western end of the front, where Italy, Austria-Hungary and Switzerland met"
+      basis: sourced
+    trentino-salient:
+      name: "the Trentino"
+      what: "the Austrian salient in Italy's flank"
+      note: "Austrian land a few kilometres from the Po plain"
+      basis: sourced
+    isonzo-front-1915:
+      name: "the Isonzo"
+      what: "the river where Cadorna put his main effort"
+      note: "Cadorna's main effort, Boroević's Fifth Army"
+      basis: sourced
+    trieste-1915:
+      name: "Trieste"
+      what: "the goal beyond the Isonzo, promised to Italy"
+      note: "Promised to Italy in the Treaty of London"
+      basis: sourced
+  unmarked:
+    "London": "the treaty was signed far outside the map; the text names it"
+    "Vienna": "outside the map's extent; the text names it where the declaration was handed over"
+    "the Brenner": "a line of the treaty's promises, told in the text"
+    "Istria": "a land of the treaty's promises, told in the text"
+    "Dalmatia": "a land of the treaty's promises, outside the frame; told in the text"
+    "Valona": "a promise of the treaty, outside the frame; the page before marks it"
+    "Friuli": "where the Italian army massed, a region named in passing"
+    "Ljubljana": "a goal beyond the Isonzo named in passing"
+    "Galicia": "where the Fifth Army's divisions came from, far outside the map"
+    "Saseno": "a promise of the treaty, outside the frame"
+    "the Tyrol": "a land of the treaty and of the border, which the zones show"
+    "Gorizia": "a promise of the treaty, near the Isonzo marker; the next page marks it"
+    "Gradisca": "a promise of the treaty, named in passing"
+    "Carinthia": "a land along the border, which the zones show"
+    "the Littoral": "a land along the border, which the zones show"
+    "the Adriatic": "the sea at the end of the front, which the map shows"
+    "the Po plain": "named in the note of the Trentino marker"
+the-first-isonzo:
+  bbox: [13.25, 45.7, 13.95, 46.3]
+  zones: [austria-hungary-1914, italy-1914]
+  markers:
+    gorizia-bridgehead:
+      name: "Gorizia"
+      what: "the town the Italian Second Army attacked"
+      note: "The Italian Second Army fails to take it, July 1915"
+      basis: sourced
+    monte-sabotino:
+      name: "Monte Sabotino"
+      what: "a height before Gorizia where the fighting ran"
+      note: "Fought over in the first battle, June–July 1915"
+      basis: sourced
+    podgora:
+      name: "the Podgora"
+      what: "a height before Gorizia where the fighting ran"
+      note: "Fought over in the first battle, June–July 1915"
+      basis: sourced
+    redipuglia:
+      name: "Redipuglia"
+      what: "the western edge of the Carso, where the Third Army fought"
+      note: "The Italian Third Army attacks the Carso, June 1915"
+      basis: sourced
+    tolmino-1915:
+      name: "Tolmino"
+      what: "the Austro-Hungarian bridgehead, the side aim of the attack"
+      note: "A side aim of the attack, not taken"
+      basis: sourced
+  unmarked:
+    "Monte San Michele": "the next page marks it for its own battle; here the text names it among the places fought over"
+    "the Carso": "a plateau, not a place: Redipuglia marks its western edge"
+    "the Isonzo": "the river the map draws; the page before marks it"
+the-second-isonzo:
+  bbox: [13.3, 45.75, 13.8, 46.05]
+  zones: [austria-hungary-1914, italy-1914]
+  markers:
+    monte-san-michele:
+      name: "Monte San Michele"
+      what: "the height the Italian Third Army attacked"
+      note: "The Italians reach its western slopes, July 1915"
+      basis: sourced
+    cappuccio-wood:
+      name: "the Cappuccio Wood"
+      what: "a wood on the Carso the Italians took"
+      note: "Taken by the Italians, July–August 1915"
+      basis: reconstruction
+      why: "The sources name the wood and give no place; the icon stands on the western slopes of Monte San Michele beside it."
+  unmarked:
+    "Gorizia": "the goal the attack was to open; the page before marks it"
+    "Tolmino": "an aim of the Second Army, marked on the page before"
+    "the Carso": "a plateau, not a place: Monte San Michele stands on it"

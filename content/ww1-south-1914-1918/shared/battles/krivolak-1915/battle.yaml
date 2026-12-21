@@ -1,0 +1,20 @@
+lnglat: [22.1208, 41.5272]
+name: "Battle of Krivolak"
+date: "21 October – 22 November 1915"
+result: "The French are held on the Vardar and the Crna, and fall back towards Salonika without reaching the Serbs"
+source: https://en.wikipedia.org/wiki/Battle_of_Krivolak
+default_language: en
+families:
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+images: [french-soldiers-salonika-1915]
+sides:
+  - name: "Army of the Orient"
+    color: france
+    commanders: ["Maurice Sarrail"]
+    strength: "Three French divisions, the 156th, 57th and 122nd*"
+    casualties: "143 officers and 4,822 men, for the whole French expedition to December*"
+  - name: "Bulgarian Second Army"
+    color: bulgaria
+    commanders: ["Georgi Todorov", "Stefan Bogdanov"]
+    casualties: "4,333 in the first attack on the French and 1,544 on 13 November*"

@@ -1,0 +1,33 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: vittorio-veneto-1918
+  page: vittorio-veneto
+  phases: false
+  name: "Battle of Vittorio Veneto"
+  date: "24 October – 4 November 1918"
+  site: "Vittorio"
+  sides:
+    - name: "Allies"
+      family: italy
+      commanders: ["Armando Diaz"]
+      strength: "57 divisions and 8,900 guns (Frizzera); 56 divisions, 4 cavalry divisions and 7,700 guns (Edmonds)"
+      strength_claims: ["100.9"]
+      forces:
+        - name: "Italy"
+          family: italy
+          commanders: ["Gaetano Giardino", "Enrico Caviglia"]
+          casualties: "28,000 on Monte Grappa in the first six days (Frizzera)"
+          casualties_claims: ["100.11"]
+        - name: "Britain"
+          family: britain
+          commanders: ["the Earl of Cavan"]
+        - name: "France"
+          family: france
+          commanders: []
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: ["Svetozar Boroević", "Archduke Joseph"]
+      strength: "58 divisions and 7,000 guns (Frizzera); 55 divisions, 6 cavalry divisions and 6,030 guns (Edmonds)"
+      strength_claims: ["100.9"]
+      casualties: "Rauchensteiner: 360,000 taken prisoner, 436,675 by the official Italian count"
+      casualties_claims: ["100.17"]
+  outcome: "Allied victory; the Austro-Hungarian front collapses"

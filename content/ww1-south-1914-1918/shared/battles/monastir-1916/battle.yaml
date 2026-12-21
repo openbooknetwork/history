@@ -1,0 +1,40 @@
+lnglat: [21.34, 41.03]
+name: "Capture of Monastir"
+date: "October – 11 December 1916"
+result: "The Allies take Monastir on 19 November; the Bulgarians and Germans hold the heights north of the town"
+source: https://en.wikipedia.org/wiki/Monastir_offensive
+images: [monastir-entry-1916]
+default_language: en
+families:
+  serbia: { color: "#7b3f9e", color_dark: "#b886d6" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Allies"
+    color: serbia
+    commanders: ["Maurice Sarrail"]
+    casualties: "About 50,000 in battle in the whole offensive, August to December*"
+    forces:
+      - name: "Serbia"
+        color: serbia
+        commanders: ["Živojin Mišić"]
+        casualties: "About 27,000 Serbian, August to December*"
+      - name: "France"
+        color: france
+        commanders: []
+        casualties: "13,786 French*"
+      - name: "Russia"
+        color: russia
+        commanders: []
+  - name: "Central Powers"
+    color: bulgaria
+    commanders: ["Otto von Below"]
+    forces:
+      - name: "Bulgaria"
+        color: bulgaria
+        commanders: []
+      - name: "German Eleventh Army"
+        color: germany
+        commanders: ["Arnold von Winckler"]

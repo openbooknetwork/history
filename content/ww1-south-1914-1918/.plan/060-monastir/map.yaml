@@ -1,0 +1,81 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+kaymakchalan:
+  bbox: [20.9, 40.55, 22.3, 41.35]
+  zones: [greece-1914, bulgaria-occupied-serbia-1915, albania-1915, bulgaria-1914, austria-hungary-occupied-1916]
+  markers:
+    kaymakchalan:
+      name: "Kaymakchalan"
+      what: "the peak on the old Serbian-Greek border that the Serbians stormed"
+      note: "Serbians take the peak for good, 30 September 1916"
+      basis: sourced
+      rank: 2
+    florina-1916:
+      name: "Florina"
+      what: "the town the French and Russians took on the left of the Serbians"
+      note: "French and Russians take the town, September 1916"
+      basis: sourced
+    gornichevo:
+      name: "Gornichevo"
+      what: "the village the Serbians took in the first days of the offensive"
+      note: "Serbians take the village and 32 guns, 14 September 1916"
+      basis: sourced
+    monastir:
+      name: "Monastir"
+      what: "the town the offensive aimed at; a label alone, as two pages of different days mark it"
+      basis: sourced
+  unmarked:
+    "Salonika": "the base the offensive started from; named in the text only"
+    "Lake Ostrovo": "the Serbians pass it on the way north; named in the text only"
+    "the Crna": "the river the peak looks down on; the next page marks the Crna Bend"
+monastir:
+  bbox: [20.95, 40.75, 21.95, 41.35]
+  zones: [serbia-monastir-1916, bulgaria-occupied-serbia-1916, greece-1914, albania-1915,
+    austria-hungary-occupied-1916]
+  markers:
+    monastir:
+      name: "Monastir"
+      what: "the town the French and Russians entered on 19 November 1916; a label alone, as two pages mark it"
+      basis: sourced
+    kenali:
+      name: "Kenali"
+      what: "the village on the plain south of Monastir through which the Bulgarian line ran"
+      note: "Bulgarians leave the Kenali line, 14 or 15 November 1916"
+      basis: sourced
+    crna-bend:
+      name: "the Crna Bend"
+      what: "the bend of the Crna east of Monastir, where the Serbians took Hill 1378"
+      note: "Serbians take height after height, November 1916"
+      basis: sourced
+    hill-1050:
+      name: "Hill 1050"
+      what: "the height north of Monastir where the last attacks failed"
+      note: "Last Allied attacks fail, 10 and 11 December 1916"
+      basis: sourced
+  unmarked:
+    "Hill 1378": "the highest point of the Crna Bend; the crna-bend marker stands for it"
+    "Chervena Stena": "a height of the new line north of the town; named in the text only"
+    "Hill 1248": "a height of the new line north of the town; named in the text only"
+    "Kaymakchalan": "the battle of the page before; named in the text only"
+    "Skopje": "where Otto von Below's army group was formed; named in the text only"
+the-carso-in-autumn:
+  bbox: [13.25, 45.7, 13.95, 46.1]
+  zones: [italy-1914, austria-hungary-1914]
+  markers:
+    gorizia-autumn-1916:
+      name: "Gorizia"
+      what: "the town taken in August; the Second Army attacked east of it in the Ninth Battle"
+      note: "Second Army attacks east of the town, 1 November 1916"
+      basis: sourced
+    nova-vas:
+      name: "Nova Vas"
+      what: "the village on the Carso the Seventh Battle struck toward"
+      note: "Seventh Battle strikes toward the village, September 1916"
+      basis: sourced
+    carso-autumn-1916:
+      name: "the Carso"
+      what: "the stony plateau where the Third Army attacked in all three battles"
+      note: "Third Army gains a little ground, September to November 1916"
+      basis: reconstruction
+      why: "The sources name the Carso as a plateau, not a point: the marker stands on its middle, between Monte San Michele and Nova Vas."
+  unmarked:
+    "the Isonzo": "the river of the front; named in the text only"

@@ -1,0 +1,165 @@
+the-high-mountains:
+  bbox: [11.6, 45.6, 14.0, 46.8]
+  zones: [austria-hungary-1914, italy-1914]
+  markers:
+    dolomites:
+      name: "the Dolomites"
+      what: "the mountain front of the Dolomites, held by both armies on the heights"
+      note: "Snow and avalanches, winter 1916"
+      basis: sourced
+    cortina:
+      name: "Cortina d'Ampezzo"
+      what: "the town behind the Dolomites front, held by the Italians since May 1915, with Italian hospitals"
+      note: "Italian since May 1915; Italian hospitals"
+      basis: sourced
+    monte-cristallo:
+      name: "Monte Cristallo"
+      what: "one of the heights above Cortina that the Italians set out to take"
+      note: "A height above Cortina the Italians sought"
+      basis: sourced
+    tolmin-bridgehead:
+      name: "Tolmino"
+      what: "the northern end of the stretch of the Isonzo where the Fifth Battle was fought"
+      note: "Northern end of the attack, March 1916"
+      basis: sourced
+    isonzo-front-1916:
+      name: "the Isonzo"
+      what: "the middle river between Tolmino and Monte San Michele, where the Fifth Battle was fought"
+      note: "Fifth Battle of the Isonzo, March 1916"
+      basis: reconstruction
+      why: "The sources give the stretch, between Tolmino and Monte San Michele, and no single place: the icon stands on the river between the two."
+  unmarked:
+    "Monte San Michele": "the southern end of the stretch of the Fifth Battle; it is marked on the page of Gorizia, and the icon of the Isonzo stands for the stretch here."
+    "Gorizia": "named only to say Sabotino falls in August; it is marked on its own page."
+    "the Alps": "named as the ground of the war in the high mountains, with no place of its own."
+asiago:
+  bbox: [10.8, 45.3, 12.2, 46.25]
+  zones: [austria-hungary-1914, italy-1914]
+  markers:
+    trento:
+      name: "Trento"
+      what: "the Austro-Hungarian base in the Trentino from which the attack came"
+      note: "Base of the attack, May 1916"
+      basis: sourced
+      why: "The sources give the attack from the Trentino; Trento stands for the base as its chief town."
+    asiago:
+      name: "Asiago"
+      what: "the town on the plateau taken by the attackers and won back by the Italians"
+      note: "Taken late May 1916, later won back by the Italians"
+      basis: sourced
+      rank: 1
+    arsiero:
+      name: "Arsiero"
+      what: "the town taken by the attackers on the edge of the plateaus"
+      note: "Taken by the Austro-Hungarians, May 1916"
+      basis: sourced
+    vicenza:
+      name: "Vicenza"
+      what: "the town of the plain the attack aimed at, near which Cadorna formed the Fifth Army"
+      note: "Goal of the attack, never reached"
+      basis: sourced
+  unmarked:
+    "the Adige": "the attack came east of it; a name that places the front, not a place the event turns on."
+    "Padua": "named only for where the Fifth Army was formed, with Vicenza, which is marked."
+    "the Isonzo": "named for the reserves Cadorna drew from it; it lies off the frame."
+    "Galicia": "named for Brusilov's attack in the east; it lies far off the frame."
+    "the Trentino": "the region the attack came from, a name for the land around Trento, which is marked."
+fort-rupel:
+  bbox: [22.5, 40.25, 24.0, 41.6]
+  zones: [greece-1914, bulgaria-1914, bulgaria-occupied-serbia-1915]
+  markers:
+    vasilika-camps:
+      name: "the Vasilika valley"
+      what: "the six camps of the Serbian divisions, about 10 miles south-east of Salonika"
+      note: "Six Serbian camps, end of May 1916"
+      basis: sourced
+    fort-rupel:
+      name: "Fort Rupel"
+      what: "the Greek fort on the Struma handed over without a fight"
+      note: "Given up to Bulgarians and Germans, 26-27 May 1916"
+      basis: sourced
+      rank: 1
+    struma-pass:
+      name: "the Struma"
+      what: "the pass of the Struma below Fort Rupel, down which the Bulgarians and Germans came"
+      note: "Bulgarians and Germans hold the pass, 27 May 1916"
+      basis: reconstruction
+      why: "Falls has the enemy advance down the Struma and hold the mouth of the pass near Seres; the icon stands at the mouth of the pass, south of the fort."
+    seres:
+      name: "Seres"
+      what: "the Greek town near the mouth of the pass"
+      note: "Greek town below the Rupel pass"
+      basis: sourced
+  unmarked:
+    "Salonika": "the Allied base, shown by the camps beside it; a town every page of the front names."
+    "Corfu": "where the Serbian army rested; it lies far off the frame."
+    "Macedonia": "the region the Allies took control of, with no place of its own."
+    "Athens": "named for the order not to resist; it lies off the frame."
+gorizia:
+  bbox: [13.3, 45.72, 13.9, 46.08]
+  zones: [austria-hungary-1914, italy-1914]
+  markers:
+    gorizia-taken:
+      name: "Gorizia"
+      what: "the town the Italians entered after the heights before it fell"
+      note: "Entered by the Italians, August 1916"
+      basis: sourced
+    sabotino-summit:
+      name: "Monte Sabotino"
+      what: "the height north-west of Gorizia, taken by the VI Corps on the first afternoon"
+      note: "Taken on the first afternoon, 6 August 1916"
+      basis: sourced
+    podgora-hill:
+      name: "the Podgora"
+      what: "the height before Gorizia, taken after three days of fighting"
+      note: "Taken after three days of fighting, August 1916"
+      basis: sourced
+    san-michele-summit:
+      name: "Monte San Michele"
+      what: "the height on the edge of the Carso, taken by the Third Army"
+      note: "Taken by the Italian Third Army, August 1916"
+      basis: sourced
+    karst-plateau:
+      name: "the Carso"
+      what: "the plateau south of Gorizia, on which the Italians won a foothold"
+      note: "Italians win a foothold, August 1916"
+      basis: sourced
+  unmarked:
+    "the Isonzo": "the river the Italians crossed at Gorizia; it runs through the frame and the map shows it."
+    "the Tyrol": "named for the troops sent there from the Isonzo; it lies off the frame."
+    "Oslavia": "named with the Podgora in the fighting for the lower heights; the Podgora is marked."
+florina:
+  bbox: [21.1, 40.3, 23.2, 41.3]
+  zones: [greece-1914, bulgaria-occupied-serbia-1915, bulgaria-1914, albania-1915]
+  markers:
+    florina:
+      name: "Florina"
+      what: "the Greek town the Bulgarian First Army took in the first days of its attack"
+      note: "Taken by the Bulgarians, August 1916"
+      basis: sourced
+    banitsa:
+      name: "Banitsa"
+      what: "the village where the Serbian Danube Division was beaten back"
+      note: "Serbians beaten back, 19 August 1916"
+      basis: sourced
+    chegan:
+      name: "Chegan"
+      what: "a village in the Serbian line on the heights west of Lake Ostrovo"
+      note: "Serbian line west of the lake, August 1916"
+      basis: sourced
+    lake-ostrovo:
+      name: "Lake Ostrovo"
+      what: "the lake west of which the Serbians held"
+      note: "Serbians hold the heights west of it"
+      basis: sourced
+    national-defence-salonika:
+      name: "Salonika"
+      what: "the town where Venizelist officers rose and declared Greek Macedonia for the Entente"
+      note: "National Defence rises, 30 August 1916"
+      basis: sourced
+  unmarked:
+    "Malka Nidže": "a height behind Florina that the Bulgarians took; the card and the marker of Florina stand for it."
+    "Gornichevo": "named with Chegan for the Serbian front of July; Chegan is marked."
+    "the Voras": "named by Wikipedia alone; the text does not place the fighting there."
+    "Macedonia": "the region of the whole front, named for the declaration of Greek Macedonia, with no place of its own."
+    "Monastir": "named for the railway the Bulgarians advanced along; it lies at the edge of the frame."

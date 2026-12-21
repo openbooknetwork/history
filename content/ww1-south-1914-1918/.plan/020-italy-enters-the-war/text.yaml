@@ -1,0 +1,68 @@
+section:
+  years: "January – August 1915"
+  opens: "Serbia has thrown back the Austro-Hungarian invasions of 1914 and holds its borders of 1913, worn out, with tens of thousands wounded and Austro-Hungarian prisoners in its towns. Italy is neutral. Albania has had no ruler since Prince Wilhelm of Wied left in September 1914."
+  introduces: ["Northern Epirus", "Valona", "Saseno", "the Treaty of London", "Luigi Cadorna", "Svetozar Boroević",
+    "Archduke Eugen as commander of the south-western front", "Pietro Frugoni", "the Duke of Aosta",
+    "the Austro-Hungarian Fifth Army on the Isonzo", "the Italian Second and Third Armies", "the Stelvio Pass",
+    "the Trentino", "the Isonzo (Soča)", "the Carso", "Gorizia", "Tolmino", "Redipuglia", "Monte San Michele",
+    "the Podgora", "Monte Sabotino", "the Cappuccio Wood"]
+  hands_on: "Italy and Austria-Hungary face each other on the Isonzo after two battles that cost each side tens of thousands of men and left the main front where it was: Gorizia and Monte San Michele stay Austro-Hungarian. Serbia has overcome the typhus in the spring but cannot make up its losses; Italy holds Valona, and Albania still has no ruler. Italy is not yet at war with Germany."
+  left_out:
+    - { event: "Italy's seizure of the island of Saseno on 31 October 1914", why: "Before the section's months, and a date Wikipedia alone gives; the page names the island with Valona and leaves the day out." }
+    - { event: "Italy's declaration of war on Germany on 28 August 1916", why: "A later year; the section's last lines only say Italy is not yet at war with Germany." }
+    - { event: "The places the Italians gained in the first battle, such as Krn, Plezzo and the Colovrat", why: "Claim 020.15 is ruled drop: no source read beyond Wikipedia names them, and Edmonds says the Austrian maps show no change of the main front." }
+pages:
+  the-typhus-winter:
+    account: "Over the winter and early spring of 1915 typhus swept through Serbia. Serbia had about 360 doctors and medical staff for tens of thousands of wounded and more than 100,000 people sick of typhus; the epidemic struck wounded soldiers, Austro-Hungarian prisoners and civilians alike, and Serbia overcame it only in the spring. The dead are counted very differently: tell them as tens of thousands, and give the counts in a note. To the south-west Albania had no ruler: Prince Wilhelm of Wied had fled and central authority fell apart. At the end of October 1914 Greek troops crossed into southern Albania, Northern Epirus, and set up a military administration there, leaving Valona out. Italy answered by taking the island of Saseno and landing marines at Valona, which put the Strait of Otranto under its control; Austria-Hungary accepted the occupation. The map shows the Greek zone in the south and the Italian zone around the bay of Valona."
+    files:
+      - { file: ".references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-serbia.txt", read: "the paragraphs on losses, typhus and relief, lines 68 to 115" }
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "Albania and Valona, lines 13500 to 13540; typhus, lines 17355 to 17370 and 27265 to 27280" }
+      - { file: ".references/gutenberg.org-cache-epub-17291-pg17291.txt.txt", read: "the typhus barracks, lines 4900 to 4960" }
+      - { file: ".wikipedia/Albania_during_World_War_I.wiki", read: "Departure of Prince Wilhelm; Greek occupation of Northern Epirus" }
+    disputes:
+      - { claim: "020.2", how: "the body says tens of thousands died; a note gives the counts with their authors: about 27,000 Serbian soldiers and 20 to 25 percent of the prisoners (Bjelajac), and 150,000 dead in 1915 in a newspaper report the Wikipedia article follows" }
+    sources: ["Bjelajac, \"Serbia\", 1914-1918-online", "Rauchensteiner, The First World War and the End of the Habsburg Monarchy", "\"Albania during World War I\", Wikipedia"]
+    images:
+      - { name: serbia-typhus-1915, shows: "a typhus hospital or a field hospital in Serbia in 1915, with its staff or patients" }
+      - { name: valona-bay-1915, shows: "the bay of Valona with the island of Saseno, or Italian marines at Valona", "on": "marker valona-italian" }
+  italy-goes-to-war:
+    account: "On 26 April 1915 Italy, Britain, France and Russia signed the secret Treaty of London. Italy was to take the field within one month, and at the peace to obtain lands of Austria-Hungary: the Trentino and the Tyrol up to the Brenner, Trieste, Gorizia and Gradisca, all Istria and Dalmatia, and Valona and Saseno. On 23 May, Pentecost Sunday, Italy declared war on Austria-Hungary, handing the declaration over in Vienna and in Rome; with Germany it went to war only in August 1916. The front ran from the Stelvio Pass, where Italy, Austria-Hungary and Switzerland met, along the borders of the Tyrol, Carinthia and the Littoral to the Isonzo and the Adriatic, about 600 km long and 450 km of it in high Alps. The Trentino reached into Italy a few kilometres from the Po plain and threatened the flank of the army massed in Friuli, so Cadorna held it with one army on the defensive and put his main effort on the Isonzo, the way to Trieste and Ljubljana. Cadorna had led the Italian army since 27 July 1914; tell him from both sides: harsh discipline, summary executions and death sentences, and attack whatever the losses, against an army short of heavy guns, shells and machine guns that fought against the ground, and a command no worse than that of Joffre and Haig. Facing him on the Isonzo was the new Austro-Hungarian Fifth Army of Svetozar Boroević, brought from Galicia and the Balkans, under Archduke Eugen's command of the south-western front. The page ends before the first attack."
+    files:
+      - { file: ".references/en.wikisource.org-wiki-Treaty-of-London-1915.txt", read: "Articles 2, 4, 5 and 6, and the article on taking the field" }
+      - { file: ".references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt", read: "Chapter I, The Pact of London, lines 1640 to 1680; Chapter II, the Opposing Austro-Hungarian Forces, lines 2030 to 2055" }
+      - { file: ".references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-italy.txt", read: "the plans of 1915 and the Trentino salient, and the discipline of the army" }
+      - { file: ".references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-cadorna-luigi.txt", read: "the whole article" }
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "Italy's declaration of war and the new front, lines 14190 to 14230 and 14700 to 14730" }
+    passages: ["Treaty of London, Articles 2 to 6"]
+    sources: ["Treaty of London, 26 April 1915, Wikisource", "Edmonds, Military Operations: Italy 1915-1919", "Cappellano, \"Warfare 1914-1918 (Italy)\", 1914-1918-online", "\"Cadorna, Luigi\", 1914-1918-online", "Rauchensteiner, The First World War and the End of the Habsburg Monarchy", "\"Italian front (World War I)\", Wikipedia"]
+    images:
+      - { name: cadorna-portrait, shows: "Luigi Cadorna in uniform, about 1915" }
+      - { name: boroevic-portrait, shows: "Svetozar Boroević in uniform, about 1915", "on": "marker isonzo-front-1915" }
+      - { name: stelvio-front, shows: "Italian or Austro-Hungarian positions in the high Alps near the Stelvio Pass", "on": "marker stelvio-pass" }
+  the-first-isonzo:
+    account: "On 23 June 1915 Cadorna opened his first attack on the Isonzo: the Italian Second Army under Pietro Frugoni moved on Gorizia, with Tolmino as a side aim, and the Italian Third Army under the Duke of Aosta on the Carso plateau. The Italians had about twice the defenders' men and guns, before Gorizia up to six times their infantry, but mostly light guns and few shells. The fighting ran round Redipuglia, Monte San Michele, the Podgora and Monte Sabotino. The gains were meagre, often only a few hundred metres, Gorizia was not taken, and Boroević got two divisions as reinforcements. The battle ended on 7 July. The Italians lost about 15,000 men and the defenders about 10,000. Tell it as gains and losses, with no victor."
+    files:
+      - { file: ".references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt", read: "Chapter II, The First Four Battles of the Isonzo, lines 2060 to 2095" }
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "the First Battle of the Isonzo, lines 15040 to 15075" }
+      - { file: ".references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-isonzo-battles-of.txt", read: "the battles of 1915" }
+      - { file: ".references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-italy.txt", read: "the battles of 1915 and the ratio of forces" }
+    disputes:
+      - { claim: "020.14", how: "the body says Boroević got two divisions, and leaves out whether they came during the battle or in the pause after it" }
+    sources: ["Edmonds, Military Operations: Italy 1915-1919", "Rauchensteiner, The First World War and the End of the Habsburg Monarchy", "Salvador, \"Isonzo, Battles of\", 1914-1918-online", "Cappellano, \"Warfare 1914-1918 (Italy)\", 1914-1918-online"]
+    images:
+      - { name: first-isonzo-trench, shows: "Italian infantry in a trench on the Carso or the Isonzo in 1915", "on": "card first-isonzo-1915" }
+      - { name: gorizia-1915, shows: "Gorizia and the Isonzo seen from the heights to the west, 1915 to 1916", "on": "marker gorizia-bridgehead" }
+  the-second-isonzo:
+    account: "The second attack began on 18 July 1915, after hardly two weeks. Both armies now had more heavy guns. The main role went to the Duke of Aosta's Third Army: to take Monte San Michele on the Carso and so open the way to Gorizia, while the Second Army attacked again toward Gorizia and Tolmino. The Italian line advanced to the western slopes of Monte San Michele and took the Cappuccio Wood, and held several small gains against counter-attacks; the top was not taken. On 3 August Cadorna halted the attack for want of shells and guns. The Italians lost about 41,800 men and the Austro-Hungarians about 46,600, more than 40,000 each, yet the main front had not moved. Tell it as gains and losses, with no victor."
+    files:
+      - { file: ".references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt", read: "Chapter II, The First Four Battles of the Isonzo, lines 2080 to 2110" }
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "the Second Battle of the Isonzo, after the first, from line 15060" }
+      - { file: ".wikipedia/Second_Battle_of_the_Isonzo.wiki", read: "Overview; The battle" }
+      - { file: ".wikipedia/Luigi_Cadorna.wiki", read: "First World War" }
+    disputes:
+      - { claim: "020.18", how: "the body gives 18 July, and a note says Rauchensteiner has 17 July" }
+      - { claim: "020.21", how: "the body says each side lost more than 40,000; a note gives Edmonds's and Rauchensteiner's counts, and the larger ones of the Wikipedia article" }
+    sources: ["Edmonds, Military Operations: Italy 1915-1919", "Rauchensteiner, The First World War and the End of the Habsburg Monarchy", "\"Second Battle of the Isonzo\", Wikipedia", "\"Luigi Cadorna\", Wikipedia"]
+    images:
+      - { name: monte-san-michele, shows: "Monte San Michele on the Carso, a view of the height or its trenches", "on": "marker monte-san-michele" }
+      - { name: second-isonzo-guns, shows: "Italian or Austro-Hungarian heavy guns on the Isonzo front in 1915", "on": "card second-isonzo-1915" }

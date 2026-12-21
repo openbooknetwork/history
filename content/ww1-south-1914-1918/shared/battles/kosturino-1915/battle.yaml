@@ -1,0 +1,27 @@
+lnglat: [22.6, 41.4]
+name: "Battle of Kosturino"
+date: "6 – 12 December 1915"
+result: "The British and the French withdraw into Greece"
+source: https://en.wikipedia.org/wiki/Battle_of_Kosturino
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+images: [tenth-division-macedonia-1915]
+sides:
+  - name: "Allies"
+    color: britain
+    commanders: []
+    forces:
+      - name: "Britain"
+        color: britain
+        commanders: ["Bryan Mahon"]
+        casualties: "33 officers and 1,176 other ranks, for the whole expedition into Serbia*"
+      - name: "France"
+        color: france
+        commanders: ["Maurice Sarrail"]
+        casualties: "143 officers and 4,822 other ranks, for the whole expedition into Serbia*"
+  - name: "Bulgarian Second Army"
+    color: bulgaria
+    commanders: ["Georgi Todorov"]

@@ -1,0 +1,36 @@
+lnglat: [21.885, 41.035]
+name: "Battle of Dobro Pole"
+date: "15 – 17 September 1918"
+result: "Allied victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Dobro_Pole
+images: []
+default_language: en
+families:
+  serbia: { color: "#7b3f9e", color_dark: "#b886d6" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  greece: { color: "#1f35a3", color_dark: "#6076e1" }
+  bulgaria: { color: "#24bcbc", color_dark: "#7ae6e6" }
+sides:
+  - name: "Allies"
+    color: serbia
+    commanders: ["Louis Franchet d'Espèrey"]
+    strength: "36,000 rifles, 2,000 light machine guns, 81 aeroplanes and 600 guns on the Franco-Serbian front*"
+    forces:
+      - name: "Serbia"
+        color: serbia
+        commanders: ["Živojin Mišić"]
+        strength: "The First Army with the Danube, Drina and Morava Divisions; the Second Army with the Šumadija, Yugoslav and Timok Divisions*"
+        casualties: "About 500 in the Šumadija Division on 15 September, or 200 on 15 September*"
+      - name: "France"
+        color: france
+        commanders: []
+        strength: "The 122nd and 17th Colonial Divisions*"
+        casualties: "1,230 in the 17th Colonial and 790 in the 122nd Division on 15 September, or 1,700 on 15 September*"
+      - name: "Greece"
+        color: greece
+        commanders: []
+  - name: "Bulgaria"
+    color: bulgaria
+    commanders: []
+    strength: "The 2nd and 3rd Divisions of the German Eleventh Army, four regiments in line from the Sokol to the Vetrenik*"
+    casualties: "Nearly 3,000 prisoners and 33 guns taken on 15 September; or 2,689 dead and 3,000 prisoners*"

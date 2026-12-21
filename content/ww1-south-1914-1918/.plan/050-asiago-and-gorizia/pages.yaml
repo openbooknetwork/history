@@ -1,0 +1,45 @@
+- id: the-high-mountains
+  title: "War in the High Mountains"
+  date: "11 – 15 March 1916"
+  when: "1916-03-11"
+  until: "1916-03-15"
+  tells: "Snow, cold and avalanches in the Dolomites and the Alps kill more men than the fighting and hold both armies on the heights, and the Fifth Battle of the Isonzo, in the middle of March, wins nothing of note between Tolmino and Monte San Michele."
+  markers: [dolomites, cortina, monte-cristallo, tolmin-bridgehead, isonzo-front-1916]
+  battles: []
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5"]
+- id: asiago
+  title: "The Attack from the Trentino"
+  date: "15 May – 29 July 1916"
+  when: "1916-05-15"
+  until: "1916-07-29"
+  tells: "The Austro-Hungarian Eleventh and Third Armies attack from the Trentino onto the plateaus above the plain of Venetia and take Asiago and Arsiero, but never come down into the plain; Cadorna holds them with reserves from the Isonzo, Brusilov's attack in the east draws troops away, and the Italian counter-offensive takes back part of the lost ground and Asiago."
+  markers: [trento, asiago, arsiero, vicenza]
+  battles: [{ id: asiago-1916, phases: false }]
+  rests_on: ["050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15", "050.16"]
+- id: fort-rupel
+  title: "The Serbians at Salonika, the Bulgarians at Rupel"
+  date: "May 1916"
+  when: "1916-05-26"
+  until: "1916-05-31"
+  tells: "By the end of May the Serbian army, rested on Corfu, has come by sea to camps near Salonika; on 26 and 27 May the Greek garrison of Fort Rupel is ordered not to resist, and Bulgarians and Germans take the fort and the mouth of the Struma pass."
+  markers: [vasilika-camps, fort-rupel, struma-pass, seres]
+  battles: []
+  rests_on: ["050.17", "050.18", "050.19", "050.20"]
+- id: gorizia
+  title: "Gorizia"
+  date: "6 – 17 August 1916"
+  when: "1916-08-06"
+  until: "1916-08-17"
+  tells: "The Sixth Battle of the Isonzo: the VI Corps of the Italian Second Army takes Monte Sabotino on the first afternoon and the Podgora after three days, the Third Army takes Monte San Michele, and the Italians enter Gorizia, Italy's first large success on the river."
+  markers: [gorizia-taken, sabotino-summit, podgora-hill, san-michele-summit, karst-plateau]
+  battles: [{ id: gorizia-1916, phases: false }]
+  rests_on: ["050.21", "050.22", "050.23", "050.24", "050.25", "050.26", "050.27"]
+- id: florina
+  title: "Florina and the National Defence"
+  date: "17 – 30 August 1916"
+  when: "1916-08-17"
+  until: "1916-08-30"
+  tells: "The Bulgarians strike first on the Macedonian front: their First Army takes Florina and Banitsa but is held by the Serbians on the heights west of Lake Ostrovo; on 30 August Venizelist officers of the National Defence rise at Salonika and declare Greek Macedonia for the Entente."
+  markers: [florina, banitsa, chegan, lake-ostrovo, national-defence-salonika]
+  battles: [{ id: florina-1916, phases: false }]
+  rests_on: ["050.28", "050.29", "050.30", "050.31"]

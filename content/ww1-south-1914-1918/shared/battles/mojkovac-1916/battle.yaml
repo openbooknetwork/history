@@ -1,0 +1,16 @@
+lnglat: [19.58, 42.96]
+name: "Battle of Mojkovac"
+date: "6 – 7 January 1916"
+result: "Austro-Hungarian advance held; the Montenegrins withdraw on 18 January"
+source: https://en.wikipedia.org/wiki/Battle_of_Mojkovac
+default_language: en
+families:
+  montenegro: { color: "#6d4c41", color_dark: "#a88a7f" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Montenegro"
+    color: montenegro
+    commanders: ["Janko Vukotić"]
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: []

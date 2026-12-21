@@ -1,0 +1,26 @@
+lnglat: [20.457, 44.818]
+name: "Fall of Belgrade"
+date: "5 – 16 October 1915"
+result: "Belgrade and the river crossings taken by the Central Powers; the Serbs fall back south"
+source: https://en.wikipedia.org/wiki/Fall_of_Belgrade_(1915)
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  serbia: { color: "#7b3f9e", color_dark: "#b886d6" }
+images: [danube-crossing-1915]
+sides:
+  - name: "Central Powers"
+    color: austria-hungary
+    commanders: ["August von Mackensen"]
+    forces:
+      - name: "Austro-Hungarian Third Army"
+        color: austria-hungary
+        commanders: ["Hermann Kövess"]
+        strength: "Eight divisions, two of them German, and five brigades; or five Austrian and three German divisions and six brigades*"
+      - name: "German Eleventh Army"
+        color: germany
+        commanders: ["Max von Gallwitz"]
+  - name: "Serbia"
+    color: serbia
+    commanders: ["Mihailo Živković"]

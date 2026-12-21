@@ -1,0 +1,152 @@
+id: caporetto-1917
+name: "Battle of Caporetto"
+date: "24 October – 10 November 1917"
+sources:
+  - file: .references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt
+    gives: "the order of battle of both sides, the movements of each corps from the Isonzo to the Piave, and the losses"
+    claims: ["080.3", "080.4", "080.5", "080.11", "080.13", "080.15", "080.17", "080.18", "080.19", "080.22", "080.25"]
+  - file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-caporetto-battle-of.txt
+    gives: "the start of the attack, the divisions of the Fourteenth Army, the fall of the Italian front and the losses"
+    claims: ["080.1", "080.3", "080.4", "080.13", "080.14", "080.15", "080.16", "080.21", "080.22", "080.25"]
+  - file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt
+    gives: "the attackers' artillery, the breakthrough in the Saga valley and the Italian losses"
+    claims: ["080.2", "080.4", "080.9", "080.11", "080.18", "080.22"]
+  - file: .references/dhm.de-lemo-kapitel-erster-weltkrieg-kriegsverlauf-piave-durchbruch-1917.txt
+    gives: "the German divisions, the guns, the advance of the first day and the fall of Udine"
+    claims: ["080.3", "080.9", "080.12", "080.16", "080.21"]
+  - file: .references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-italy.txt
+    gives: "the German divisions, the size of the Italian Second Army and the guns lost"
+    claims: ["080.3", "080.10", "080.21"]
+  - file: .wikipedia/Battle_of_Caporetto.wiki
+    gives: "the gas at Plezzo, the breach between the IV and XXVII Corps, and the losses"
+    claims: ["080.1", "080.5", "080.9", "080.11", "080.19", "080.22", "080.25"]
+ground:
+  field: >-
+    The upper Isonzo from the Plezzo basin in the north to the Tolmino bridgehead west of the river, with the
+    Colovrat heights and Monte Jessa on the west bank above the valley, and the Bainsizza south of Tolmino. Behind
+    the Italian line the ground falls to Cividale and the Friuli plain, crossed by the Torre, the Tagliamento, the
+    Livenza, the Monticano and the Piave.
+  facing: >-
+    The German Fourteenth Army faces west out of the Plezzo basin and the Tolmino bridgehead, with the Second and
+    First Isonzo Armies south of it facing west on the Bainsizza and towards the sea. The Italian Second Army faces
+    east, its IV Corps from Monte Rombon north of Plezzo southward and its XXVII Corps at Kal on the Bainsizza.
+  front: >-
+    From the Plezzo basin to the Tolmino bridgehead (080.4); the gap the attack opened on 24 October was 15 miles
+    (080.11). The width of the whole front from Monte Rombon to the sea is unknown.
+  water: true
+  basis: sourced
+sides:
+  - name: "Austria-Hungary and Germany"
+    family: austria-hungary
+    units:
+      - { id: krauss-corps, type: corps, commander: "Alfred Krauss (Austro-Hungarian corps of the Fourteenth Army)", strength: unknown, claim: "080.4" }
+      - { id: german-12th-division, type: division, strength: unknown, claim: "080.18" }
+      - { id: stein-corps, type: corps, commander: "General von Stein (German corps of the Fourteenth Army)", strength: unknown, claim: "080.4" }
+      - { id: berrer-corps, type: corps, commander: "General Berrer (German corps of the Fourteenth Army)", strength: unknown, claim: "080.4" }
+      - { id: german-26th-division, type: division, strength: unknown, claim: "080.17" }
+      - { id: scotti-corps, type: corps, commander: "Karl Scotti (Austro-Hungarian corps of the Fourteenth Army)", strength: unknown, claim: "080.4" }
+      - { id: second-isonzo-army, type: army, strength: unknown, claim: "080.4" }
+      - { id: first-isonzo-army, type: army, strength: unknown, claim: "080.4" }
+  - name: "Italy"
+    family: italy
+    units:
+      - { id: fourth-army, type: army, strength: unknown, claim: "080.19" }
+      - { id: xii-corps, type: corps, strength: unknown, claim: "080.18" }
+      - { id: iv-corps, type: corps, commander: "General Cavaciocchi (IV Corps)", strength: "four divisions", claim: "080.11" }
+      - { id: vii-corps, type: corps, strength: unknown, claim: "080.5" }
+      - { id: xxvii-corps, type: corps, commander: "Pietro Badoglio (XXVII Corps)", strength: unknown, claim: "080.5" }
+      - { id: second-army, type: army, commander: "Luigi Capello (Second Army)", strength: "25 divisions", claim: "080.5" }
+      - { id: xxiv-corps, type: corps, strength: unknown, claim: "080.17" }
+      - { id: third-army, type: army, strength: "9 divisions", claim: "080.5" }
+phases:
+  - page: caporetto-breakthrough
+    title: "Caporetto: The Breakthrough"
+    opens: >-
+      24 October. North to south the Fourteenth Army stands with Krauss's corps in the Plezzo basin and the corps of
+      Stein, Berrer and Scotti in the Tolmino bridgehead, the Second Isonzo Army south of it on the Bainsizza and the
+      First Isonzo Army nearest the sea (080.4). Facing them the Italian IV Corps holds from Monte Rombon north of
+      Plezzo southward, the XXVII Corps stands at Kal on the Bainsizza, the VII Corps is in reserve behind the gap,
+      and the rest of the Second Army holds the Bainsizza, with the Third Army towards the sea (080.5).
+    moves:
+      - { unit: stein-corps, does: "attacks at 8 a.m. from the Tolmino bridgehead after gas from 2 a.m. and a bombardment from 6.30; by night it is on the west bank of the Isonzo at the foot of the Colovrat", basis: sourced, claim: "080.11" }
+      - { unit: krauss-corps, does: "attacks an hour later from the Plezzo basin; by night its head is at Saga", basis: sourced, claim: "080.11" }
+      - { unit: iv-corps, does: "breaks up as a 15-mile gap opens in the Italian front", basis: sourced, claim: "080.11" }
+      - { unit: vii-corps, does: "holds the Colovrat heights instead of counter-attacking", basis: sourced, claim: "080.11" }
+      - { unit: berrer-corps, does: "reaches Monte Jessa, at the eastern end of the Colovrat", basis: sourced, claim: "080.11" }
+      - { unit: scotti-corps, does: "reaches Globocek and is turned back", basis: sourced, claim: "080.11" }
+      - { unit: stein-corps, does: "with Krauss's corps takes the Colovrat on 25 October, then comes within 5 miles of Cividale on the 26th", basis: sourced, claim: "080.13" }
+      - { unit: krauss-corps, does: "takes Monte Maggiore on 26 October", basis: sourced, claim: "080.13" }
+      - { unit: berrer-corps, does: "with Scotti's corps takes Globocek and reaches the third Italian line on Monte Corada", basis: sourced, claim: "080.13" }
+      - { unit: scotti-corps, does: "takes Globocek with Berrer's corps and reaches Monte Corada", basis: sourced, claim: "080.13" }
+      - { unit: second-isonzo-army, does: "reaches the second Italian line on the Bainsizza", basis: sourced, claim: "080.13" }
+      - { unit: second-army, does: "falls back over the Isonzo near Plava and northward", basis: sourced, claim: "080.13" }
+    decides: >-
+      The Italian front north of the Bainsizza is broken: some 30,000 prisoners are taken on the Colovrat, and on the
+      third day the Italian front collapses (080.13).
+  - page: caporetto-tagliamento
+    title: "Caporetto: Back to the Tagliamento"
+    opens: >-
+      27 October. Krauss's corps stands on Monte Maggiore and Stein's corps 5 miles from Cividale; Berrer's and
+      Scotti's corps are on Monte Corada (080.13). Cadorna orders the retreat to the Tagliamento, on the night of 26 to
+      27 October by two accounts and on 30 October by a third (080.14).
+    moves:
+      - { unit: second-army, does: "falls back behind the Torre under cover of rear guards on its third line", basis: sourced, claim: "080.15" }
+      - { unit: third-army, does: "begins its retreat on 27 October", basis: sourced, claim: "080.15" }
+      - { unit: stein-corps, does: "enters Cividale on 27 October", basis: reconstruction, why: "080.13 puts Stein's corps within 5 miles of Cividale on the 26th, and 080.15 gives the fall of Cividale on the 27th without naming the corps" }
+      - { unit: berrer-corps, does: "its 200th Division fords the flooded Torre at Beivars at 4 a.m. on 28 October and enters Udine, where Berrer is killed; the Second Army is split in two", basis: sourced, claim: "080.15" }
+      - { unit: second-army, does: "its left reaches the Tagliamento at Pinzano and Cornino on 29 October", basis: sourced, claim: "080.15" }
+      - { unit: third-army, does: "is for the most part across the Tagliamento on 29 October", basis: sourced, claim: "080.15" }
+      - { unit: first-isonzo-army, does: "follows the Third Army west from the lower Isonzo", basis: reconstruction, why: "the Third Army it faced retreats from 27 October (080.15), and on 10 November the two Isonzo Armies face it on the Piave (080.20)" }
+      - { unit: xxiv-corps, does: "holds the Pozzuolo position to cover Codroipo until the close of 30 October, then crosses the Tagliamento at Madrisio and Latisana", basis: sourced, claim: "080.17" }
+      - { unit: german-26th-division, does: "takes 12,000 prisoners at Codroipo after the three bridges are blown about 1 p.m. on 30 October with Italians still on the east bank", basis: sourced, claim: "080.17" }
+      - { unit: krauss-corps, does: "is held off by the Pinzano bridgehead with Stein's corps", basis: sourced, claim: "080.17" }
+    decides: >-
+      By 7 a.m. on 31 October the Italian troops are across the Tagliamento, and nowhere have the Austro-Germans
+      crossed it (080.17). Udine has fallen, on 28 October by two accounts and on 30 October by a third (080.16).
+  - page: caporetto-piave
+    title: "Caporetto: Back to the Piave"
+    opens: >-
+      1 November. The Italians hold the west bank of the Tagliamento and the Pinzano bridgehead; the Fourteenth Army
+      stands on the east bank, Krauss's and Stein's corps facing Pinzano and Cornino (080.17). The XII Corps is in the
+      mountains to the north (080.18).
+    moves:
+      - { unit: krauss-corps, does: "its Austro-Hungarian 55th Division crosses the Tagliamento at Cornino on the night of 2 to 3 November", basis: sourced, claim: "080.18" }
+      - { unit: german-12th-division, does: "crosses the Tagliamento at Pinzano", basis: sourced, claim: "080.18" }
+      - { unit: xii-corps, does: "two of its divisions are cut off in the mountains by Krauss's corps and over 10,000 men taken", basis: sourced, claim: "080.18" }
+      - { unit: second-army, does: "leaves the Tagliamento on the night of 4 November, on Cadorna's order of that afternoon", basis: sourced, claim: "080.18" }
+      - { unit: third-army, does: "leaves the Tagliamento with the Second Army on the night of 4 November", basis: sourced, claim: "080.18" }
+      - { unit: second-army, does: "the Italian rear guards hold the Livenza on 6 November, then fall back to the Monticano; the main bodies cross the Piave from the 7th", basis: sourced, claim: "080.19" }
+      - { unit: krauss-corps, does: "reaches Longarone on 9 November and cuts off a division of the Fourth Army's I Corps, taking about 10,000 men", basis: sourced, claim: "080.19" }
+      - { unit: fourth-army, does: "loses the division of its I Corps that formed its rear guard at Longarone", basis: sourced, claim: "080.19" }
+    decides: >-
+      All the bridges over the Piave are blown on 9 November, and by 10 November the Italians hold the Piave and
+      Monte Grappa (080.19). The front has fallen back about 150 kilometres from the Isonzo (080.21).
+card:
+  site: "the upper Isonzo between Plezzo and Tolmino, at Caporetto"
+  sides:
+    - name: "Austria-Hungary and Germany"
+      family: austria-hungary
+      commanders: []
+      strength: "Rauchensteiner: 1,845 guns, 500 of them heavy; DHM: over 3,300 guns; Wikipedia: 2,200 guns"
+      strength_claims: ["080.9"]
+      casualties: "Grillini: about 50,000 killed or wounded; Wikipedia: about 70,000; Edmonds: not disclosed"
+      casualties_claims: ["080.25"]
+      forces:
+        - name: "Austro-Hungarian army"
+          family: austria-hungary
+          commanders: ["Alfred Krauss", "Karl Scotti"]
+          strength: "Grillini: nine Austro-Hungarian divisions in the Fourteenth Army"
+          strength_claims: ["080.3"]
+        - name: "German Fourteenth Army"
+          family: germany
+          commanders: ["Otto von Below", "General von Stein", "General Berrer"]
+          strength: "Grillini and Edmonds: six German divisions, Edmonds with an improvised Jäger Division; DHM and Cappellano: seven"
+          strength_claims: ["080.3"]
+    - name: "Italy"
+      family: italy
+      commanders: ["Luigi Cadorna", "Luigi Capello"]
+      strength: "Edmonds: 25 divisions in the Second Army; Cappellano: eight corps and 670,000 men"
+      strength_claims: ["080.5", "080.10"]
+      casualties: "Edmonds: 10,000 killed, 30,000 wounded, 265,000 prisoners; Grillini: 11,000 dead, 29,000 wounded, 300,000 prisoners; Rauchensteiner: about 10,000 dead, 30,000 wounded, 294,000 prisoners; Wikipedia: 13,000 killed, 30,000 wounded, 265,000 to 275,000 prisoners"
+      casualties_claims: ["080.22"]
+  outcome: "Central Powers victory: the Italian front falls back about 150 kilometres from the Isonzo to the Piave"

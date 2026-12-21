@@ -1,0 +1,36 @@
+# Written by content/ww1-south-1914-1918/.plans/dobro-pole-1918.mjs. Change it there and run it again.
+title: "Dobro Pole: the Assault"
+date: "15 September 1918"
+when: 1918-09-15
+zones: []
+routes: []
+sources:
+  - "Falls, Military Operations Macedonia vol. 2, ch. VIII"
+  - "Villari, The Macedonian Campaign, ch. XIV"
+  - "Wikipedia, 'Battle of Dobro Pole'"
+bbox: [21.77, 40.995, 22, 41.115]
+emblem:
+  kind: battle-plan
+  works:
+    - {side: bulgaria, style: trench, width: 60, id: bulgarian-first-line, name: The Bulgarian first line from the Sokol to the Vetrenik, path: [[21.83071, 41.0327], [21.845, 41.03315], [21.885, 41.03815], [21.915, 41.04815], [21.932, 41.05615], [21.95, 41.06315], [21.96786, 41.06541]]}
+    - {side: bulgaria, style: trench, width: 60, id: bulgarian-second-line, name: The Bulgarian second line from the Crna to the Kozjak, path: [[21.672, 41.072], [21.74, 41.077], [21.8, 41.079], [21.86, 41.081], [21.91, 41.088], [21.955, 41.10085], [21.98476, 41.104]]}
+  units:
+    - {side: serbia, type: infantry, at: [21.8, 41.022], width: 4500, depth: 800, facing: 0, id: serbian-first-army, name: 'Serbian First Army, the Danube and Drina Divisions in line from the Lesnica to the Sokol'}
+    - {side: france, type: infantry, at: [21.864, 41.046], width: 3000, depth: 800, facing: 0, id: division-122nd, name: 'French 122nd Division, on the Sokol, Dobro Pole and Point 1765'}
+    - {side: france, type: infantry, at: [21.922, 41.061], width: 1800, depth: 800, facing: 0, id: colonial-17th, name: 'French 17th Colonial Division, on Kravica and the Kravički Kamen'}
+    - {side: serbia, type: infantry, at: [21.963, 41.073], width: 1800, depth: 800, facing: 0, id: sumadija, name: 'Serbian Šumadija Division, on the Vetrenik'}
+    - {side: serbia, type: infantry, at: [21.893, 41.023], width: 1600, depth: 800, facing: 0, id: timok, name: 'Serbian Timok Division, passing through the French'}
+    - {side: serbia, type: infantry, at: [21.935, 41.036], width: 1600, depth: 800, facing: 0, id: yugoslav, name: 'Serbian Yugoslav Division, passing through the French'}
+    - {side: bulgaria, type: infantry, at: [21.83, 41.0865], width: 5000, depth: 800, facing: 180, id: bulgarian-2nd, name: 'Bulgarian 2nd Division of the German Eleventh Army, on its second line'}
+    - {side: bulgaria, type: infantry, at: [21.925, 41.0955], width: 3200, depth: 800, facing: 180, id: bulgarian-3rd, name: 'Bulgarian 3rd Division of the German Eleventh Army, on its second line'}
+  arrows:
+    - {side: france, path: [[21.875, 41.018], [21.884, 41.03], [21.885, 41.042]], width: 220, id: french-122nd-attack, name: '5.30 a.m.: the 122nd Division takes Dobro Pole, then Point 1765, and the Sokol after dark'}
+    - {side: france, path: [[21.918, 41.03], [21.919, 41.045], [21.925, 41.056]], width: 220, id: french-17th-attack, name: The 17th Colonial Division takes Kravica by 8 a.m. and the Kravički Kamen about 3.45 p.m.}
+    - {side: serbia, path: [[21.945, 41.04], [21.952, 41.056], [21.96, 41.068]], width: 220, id: sumadija-attack, name: The Šumadija Division takes the Vetrenik}
+    - {side: serbia, path: [[21.935, 41.03], [21.94, 41.042], [21.945, 41.05]], width: 160, id: serbian-pursuit, name: '6 p.m.: the Yugoslav and Timok Divisions begin to pass through the French'}
+    - {side: bulgaria, path: [[21.86, 41.05], [21.845, 41.065], [21.835, 41.08]], width: 180, id: bulgarian-2nd-back, name: The Bulgarians fall back on their second line, style: dashed}
+    - {side: bulgaria, path: [[21.94, 41.067], [21.935, 41.08], [21.928, 41.09]], width: 180, id: bulgarian-3rd-back, name: The Bulgarians fall back on their second line, style: dashed}
+  clashes:
+    - {at: [21.915, 41.045], size: 500}
+    - {at: [21.845, 41.03225], size: 450}
+markers: [dobro-pole-the-assault-sokol, dobro-pole-the-assault-dobro-pole, dobro-pole-the-assault-point-1765, dobro-pole-the-assault-kravica, dobro-pole-the-assault-kravicki-kamen, dobro-pole-the-assault-vetrenik]

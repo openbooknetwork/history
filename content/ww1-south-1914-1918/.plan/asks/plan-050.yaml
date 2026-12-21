@@ -1,0 +1,10 @@
+asks:
+  - line: "P6 first"
+    to: overseer
+    file: brief.yaml
+    entry: "the section 050, its `first`"
+    says: "The brief gives 050 `first: 1916-03-09`, from the opening line of the Wikipedia article on the Fifth Isonzo alone. The article's own body has the bombardment start on 11 March, the British official history gives 11 to 15 March after the Italian account, and the Austrian account 11 to 16 March (claim 050.1; Edmonds lines 2158 and 2178). The fact checker asks for 11 – 15 March. Please set `first: \"1916-03-11\"` for 050, in brief.yaml and its slice."
+    answer:
+      ruling: outline
+      reason: "The sources speak against the brief: Edmonds after the Italian account gives 11 to 15 March, the Austrian account 11 to 16 March, and the Wikipedia article's own body starts the bombardment on 11 March (claim 050.1). The brief's 050 takes first 1916-03-11 in outline; keep the page's when at 1916-03-11."
+      brief: de0ae91911a524cb1350e6b7d6dcd1186a00b476cf22b82d566e1a4c097de3f7

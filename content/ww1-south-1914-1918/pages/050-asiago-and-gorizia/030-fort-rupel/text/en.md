@@ -1,0 +1,9 @@
+Since the retreat of the winter, the Serbian army has rested and been armed again on Corfu. In the spring the Allies ship it by sea round Greece to Salonika, and they do not lose a single man on the way. The last troops arrive at the end of May. About 120,000 Serbians are now at Salonika, some 3,000 of whom have been there since before the move. The six divisions keep the old names of three armies, the First, the Second and the Third, but with two divisions each these armies are only the size of a small corps in a Western army. Their camps lie in [the Vasilika valley](@vasilika-camps), about 10 miles south-east of the port, one camp to a division.
+
+@image serbian-army-salonika-1916
+
+Greece is still neutral. King Constantine and his generals know that a Bulgarian attack is coming, and they welcome it: they hope it will push the Allied army out of Macedonia. On 26 May Bulgarian and German troops come down the valley of [the Struma](@struma-pass) towards [Fort Rupel](@fort-rupel), a Greek fort on the border with Bulgaria. Orders from Athens, where Stefanos Skouloudis has lately become prime minister, forbid the Greek troops to fight, and the men of the fort stand aside. By the next day the Bulgarians and Germans, about a division strong, hold both the fort and the mouth of the pass near [Seres](@seres). The enemy now stands close to the eastern end of the Allied front.
+
+@image fort-rupel
+
+The Allies answer at once. From now on Greek Macedonia is theirs to run, under martial law and censorship. General Maurice Sarrail, the French commander of the Allied army at Salonika, has been eager to put the city under a state of siege, but the French high command has held him back. When the news of Rupel comes, the French government gives him a free hand to do whatever the safety of the Allied troops requires.

@@ -1,0 +1,111 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+serbia-freed:
+  bbox: [19.0, 41.9, 23.5, 45.4]
+  zones: [austria-hungary-1914, serbia-1914, bulgaria-1914, greece-1914, italy-1917]
+  bare:
+    austria-hungary-occupied-1916: "The page shows Serbia freed: the design gives it serbia-1914, which stands from 1 November, and keeps the occupation zone, ending 31 October, off this page."
+    albania-1915: "The map design gives the Albanian zones no use in section 100, and the text names no event in Albania."
+  routes:
+    - id: serbian-first-army-1918
+      family: serbia
+      stations: ["Vranje", "Leskovac", "Niš", "Belgrade"]
+      passage: "Falls, Military Operations Macedonia vol. 2, chapter XII, 'The Last Act'"
+      basis: sourced
+      why: "Falls names the line Pristina-Vranje, Leskovac on 7 October, the battle of Niš and the advance to the Danube; the entry into Belgrade on 1 November is from the same chapter and the 1914-1918-online article on Serbia."
+  markers:
+    vranje-1918:
+      name: "Vranje"
+      what: "the eastern end of the line the Austro-Hungarian 9th Division and the Germans were to hold"
+      note: "The Serbians meet the rear guards, 3 October 1918"
+      basis: sourced
+    nis-1918:
+      name: "Niš"
+      what: "the town whose fall cut the Berlin-Constantinople railway"
+      note: "Serbian and French troops take the town, October 1918"
+      basis: sourced
+      rank: 2
+    belgrade-1918:
+      name: "Belgrade"
+      what: "the capital, entered by Serbian troops"
+      note: "Serbian troops enter the capital, 1 November 1918"
+      basis: sourced
+      rank: 2
+    danube:
+      name: "the Danube"
+      what: "the river the German and Austro-Hungarian troops crossed back over"
+      note: "The Central Powers cross back, 25 October to 1 November 1918"
+      basis: reconstruction
+      why: "Falls gives the crossing of the Danube and the Sava from 25 October to 1 November, at no one place; the icon stands on the river east of Belgrade, where the frame shows it apart from the city."
+      rank: 1
+  unmarked:
+    "Leskovac": "a station of the route, which the text passes through"
+    "Pristina": "the western end of the line, which the text names only with Vranje"
+    "the Sava": "named with the Danube; one river marker is enough"
+    "Salonika": "where the Bulgarian armistice was signed; told in the section before"
+vittorio-veneto:
+  bbox: [11.3, 45.3, 13.4, 46.4]
+  zones: [austria-hungary-1914, italy-1917, austria-hungary-occupied-venetia]
+  routes:
+    - id: italian-eighth-army-1918
+      family: italy
+      stations: ["the Montello", "Vittorio"]
+      passage: "Frizzera, 'Vittorio Veneto, Battle of', 1914-1918-online; Edmonds, Military Operations Italy, chapter XX"
+      basis: sourced
+      why: "Edmonds puts the Eighth Army around the Montello; Frizzera has it reach Vittorio on 30 October."
+    - id: tenth-army-1918
+      family: britain
+      stations: ["Papadopoli Island", "the Livenza", "the Tagliamento"]
+      passage: "Edmonds, Military Operations Italy, chapters XIX, XX, XXII and XXIV"
+      basis: sourced
+      why: "The Tenth Army of Lord Cavan, with the British XIV Corps, which Edmonds follows: Papadopoli Island from 23 October, the Livenza on 1-2 November, the Tagliamento on 3-4 November."
+  markers:
+    grappa-1918:
+      name: "Monte Grappa"
+      what: "where the Italian Fourth Army attacked first, to draw the reserves"
+      note: "The Italian Fourth Army attacks, 24 October 1918"
+      basis: sourced
+    papadopoli:
+      name: "Papadopoli Island"
+      what: "the island in the Piave the British took first"
+      note: "British troops cross the Piave, night of 23/24 October 1918"
+      basis: sourced
+    vittorio-veneto:
+      name: "Vittorio"
+      what: "the town the Italian Eighth Army reached, splitting the Austro-Hungarian army"
+      note: "The Italian Eighth Army arrives, 30 October 1918"
+      basis: sourced
+      rank: 1
+    tagliamento:
+      name: "the Tagliamento"
+      what: "the river the Allies reached and crossed at the end"
+      note: "The Allies reach it 3 November and cross it 4 November 1918"
+      basis: sourced
+  unmarked:
+    "the Montello": "a station of the Eighth Army's route"
+    "Veneto": "the region the frame shows; Vittorio is marked"
+    "the Livenza": "a station of the Tenth Army's route"
+    "the Piave": "the river runs through the frame and the zones show it"
+    "Trento": "where the armistice commission met; marked on the page after"
+    "Caporetto": "named for the anniversary of its battle, a year before; no event of this page"
+villa-giusti:
+  bbox: [10.6, 44.9, 14.2, 46.6]
+  zones: [austria-hungary-1914, italy-1914]
+  markers:
+    villa-giusti:
+      name: "Villa Giusti"
+      what: "the villa outside Padua where the armistice was signed"
+      note: "Armistice signed 3 November, in force 4 November 1918"
+      basis: sourced
+    trento-1918:
+      name: "Trento"
+      what: "the town the first Italian troops entered in armoured cars"
+      note: "Italian armoured cars enter, afternoon of 3 November 1918"
+      basis: sourced
+    trieste:
+      name: "Trieste"
+      what: "the port Italian troops reached on 3 November"
+      note: "Italian troops reach the city, 3 November 1918"
+      basis: sourced
+  unmarked:
+    "Padua": "named to place Villa Giusti, which is marked"
+    "Belgrade": "the armistice reached the Balkans; the page before marks the city"

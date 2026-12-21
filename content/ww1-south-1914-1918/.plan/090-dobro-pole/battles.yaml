@@ -1,0 +1,105 @@
+- id: skra-1918
+  page: skra-di-legen
+  phases: false
+  name: "Battle of Skra-di-Legen"
+  date: "30 May 1918"
+  site: "Skra-di-Legen"
+  sides:
+    - name: "Allies"
+      family: greece
+      commanders: ["Adolphe Guillaumat"]
+      casualties: "Falls: 2,795, all but 136 of them Greek"
+      casualties_claims: ["090.4"]
+      forces:
+        - name: "Greece"
+          family: greece
+          commanders: []
+          strength: "The Archipelago Division, with a regiment each of the Seres and Crete Divisions (Falls)"
+          strength_claims: ["090.1", "090.2"]
+          casualties: "Villari: 500 to 600 killed and wounded"
+          casualties_claims: ["090.4"]
+        - name: "France"
+          family: france
+          commanders: []
+          strength: "A strong group of French artillery (Villari)"
+          strength_claims: ["090.1"]
+        - name: "Britain"
+          family: britain
+          commanders: []
+          strength: "2 8-inch guns (Villari)"
+          strength_claims: ["090.1"]
+    - name: "Bulgaria"
+      family: bulgaria
+      commanders: []
+      casualties: "Falls: 1,812 taken prisoner; Villari: some 1,700 taken prisoner"
+      casualties_claims: ["090.4"]
+  outcome: "Allied victory: the Greeks take the salient and hold it"
+- id: piave-1918
+  page: the-piave-1918
+  phases: false
+  name: "Second Battle of the Piave"
+  date: "15 – 23 June 1918"
+  site: "the Piave"
+  sides:
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: ["Franz Conrad von Hötzendorf", "Svetozar Boroević"]
+      casualties: "Marcuzzi: 143,000; Rauchensteiner: over 118,000"
+      casualties_claims: ["090.11"]
+    - name: "Allies"
+      family: italy
+      commanders: ["Armando Diaz"]
+      strength: "Fifty-five divisions, five of them British and French (Marcuzzi)"
+      strength_claims: ["090.7"]
+      forces:
+        - name: "Italy"
+          family: italy
+          commanders: []
+          casualties: "Marcuzzi: 85,000 dead, wounded and prisoners; Cappellano: 86,000"
+          casualties_claims: ["090.11"]
+        - name: "Britain"
+          family: britain
+          commanders: []
+        - name: "France"
+          family: france
+          commanders: []
+  outcome: "Italian victory: the offensive is thrown back over the Piave"
+- id: dobro-pole-1918
+  page: dobro-pole-eve
+  phases: true
+- id: doiran-1918
+  page: doiran-1918
+  phases: false
+  name: "Battle of Doiran"
+  date: "18 – 19 September 1918"
+  site: "Lake Doiran"
+  sides:
+    - name: "Allies"
+      family: britain
+      commanders: []
+      casualties: "Falls: 394 officers and 6,709 other ranks, without the Zouaves; Villari: about 3,900 British and 2,300 Greek"
+      casualties_claims: ["090.21"]
+      forces:
+        - name: "Britain"
+          family: britain
+          commanders: []
+          strength: "The XII Corps with the 22nd Division and part of the 83rd Brigade, and the XVI Corps (Falls)"
+          strength_claims: ["090.20"]
+        - name: "Greece"
+          family: greece
+          commanders: []
+          strength: "The Seres and Crete Divisions (Falls)"
+          strength_claims: ["090.20"]
+        - name: "France"
+          family: france
+          commanders: []
+          strength: "Zouaves (Falls)"
+          strength_claims: ["090.20"]
+    - name: "Bulgaria"
+      family: bulgaria
+      commanders: []
+      strength: "The 9th Division with 122 guns (Falls)"
+      strength_claims: ["090.20"]
+      casualties: "Falls: 2,726 between the lake and the P Ridge, probably under 3,000 in all; Villari: some 4,600"
+      casualties_claims: ["090.21"]
+  outcome: "Bulgarian victory; the position is left on 21 September after the breakthrough at Dobro Pole"

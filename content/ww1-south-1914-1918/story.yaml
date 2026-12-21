@@ -1,0 +1,27 @@
+# One story: a timeline shown on one map. One of ten stories on the First World War.
+id: ww1-south-1914-1918
+title: "The Southern Fronts, 1914 – 1918: Serbia, Salonika and Italy"
+cover: piave-sartorio-a81e42   # Giulio Aristide Sartorio, the Austrians cross the Piave again, June 1918; shown on the main page
+languages: [en]
+default_language: en
+# A first extent and first lists, for the survey. The map design settles them, and the families.
+extent: [9.0, 37.0, 25.0, 47.5]
+land: [Italy, San Marino, Vatican, Austria, Hungary, Slovenia, Croatia, Bosnia and Herz., Serbia, Kosovo, Montenegro, Albania, Macedonia, Greece, Bulgaria, Romania]
+countries: [Italy, San Marino, Vatican, France, Switzerland, Liechtenstein, Germany, Austria, Hungary, Slovakia, Slovenia, Croatia, Bosnia and Herz., Serbia, Kosovo, Montenegro, Albania, Macedonia, Greece, Bulgaria, Romania, Turkey, Tunisia]
+max_zoom: 16
+families:
+  greece-occupied: {priority: 0, color: '#1f35a3', color_dark: '#6076e1', pattern: cross}
+  italy-occupied: {priority: 0, color: '#72a31f', color_dark: '#b2e160', pattern: hatch}
+  austria-hungary-occupied: {priority: 1, color: '#d4a017', color_dark: '#f2c94c', pattern: hatch}
+  bulgaria-occupied: {priority: 2, color: '#24bcbc', color_dark: '#7ae6e6', pattern: hatch}
+  austria-hungary: {priority: 3, color: '#d4a017', color_dark: '#f2c94c', aliases: [austro-hungarian, austrian, hungarian, habsburg]}
+  italy: {priority: 4, color: '#72a31f', color_dark: '#b2e160', aliases: [italian, italians]}
+  serbia: {priority: 5, color: '#7b3f9e', color_dark: '#b886d6', aliases: [serbian, serbians, serbs]}
+  montenegro: {priority: 6, color: '#6d4c41', color_dark: '#a88a7f', pattern: dots, aliases: [montenegrin, montenegrins]}
+  bulgaria: {priority: 7, color: '#24bcbc', color_dark: '#7ae6e6', aliases: [bulgarian, bulgarians]}
+  greece: {priority: 8, color: '#1f35a3', color_dark: '#6076e1', pattern: hatch, aliases: [greek, greeks]}
+  albania: {priority: 9, color: '#c0ca33', color_dark: '#dce775', pattern: dots, aliases: [albanian, albanians]}
+  germany: {priority: 10, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [german, germans]}
+  france: {priority: 11, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [french]}
+  britain: {priority: 11, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british]}
+  russia: {priority: 11, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [russian, russians]}

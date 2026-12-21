@@ -1,0 +1,61 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "September to December 1916"
+  opens: "In Macedonia the Bulgarians have struck first in August, taken Florina and been held by the Serbians on Chegan and the Voras; the Allied army at Salonika, with the Serbian army back from Corfu, is ready to attack toward Monastir, the town Bulgaria has held since the winter of 1915. In Italy the Third Army has taken Gorizia in August, Italy's first large success on the Isonzo, and Cadorna means to widen the bridgehead."
+  introduces: ["Kaymakchalan", "Gornichevo", "Kenali", "the Crna Bend", "Hill 1378", "Hill 1050", "Hill 1248", "Chervena Stena", "Nova Vas", "Arnold von Winckler", "Otto von Below", "Nikola Zhekov", "Miloš Vasić", "the Serbian Drina Division", "the Serbian Danube Division", "the German Eleventh Army", "the Russian brigades of the Army of the Orient"]
+  hands_on: "The Allies hold Monastir and a strip of Serbian land from the Greek border to the heights north of the town and the bend of the Crna; the Bulgarians and Germans hold the heights and shell the town, and the line will stand there until September 1918. The offensive did not take Bulgaria out of the war or save Romania. In Italy the three autumn attacks have won a little ground on the Carso at a heavy cost, and the Isonzo front waits for the spring of 1917."
+  left_out:
+    - { event: "Romania's war of 1916, which the offensive was meant to help", why: "the brief gives it to the story of the Eastern Front; the monastir page names it in one clause as a hope the offensive did not meet" }
+    - { event: "the British holding attacks on the Struma and at Doiran in the autumn of 1916", why: "no claim of the section tells them, and the brief's lines for 060 name only Kaymakchalan, the Carso and Monastir" }
+    - { event: "Greek affairs of the autumn of 1916, Venizelos's government at Salonika", why: "politics that move no army on these pages; the section 070 tells Greece joining the Allies" }
+pages:
+  kaymakchalan:
+    account: "On 12 September 1916 the Allied army at Salonika, the Army of the Orient under Sarrail, opens its offensive toward Monastir in the west: the Serbians attack in the hills and the French and Russians on their left. On 14 September the Serbians take Gornichevo and 32 guns. The French and Russians take Florina, on 17 September by Falls and Villari, on 23 September by the Wikipedia article. The Serbian Drina Division fights up Kaymakchalan, the mountain on the old border of Serbia and Greece, against the Bulgarians; it holds the summit about 20 September, is driven off by a counter-attack with troops of four Bulgarian divisions, and storms it for good on 30 September. The loss of the peak, the Serbian advance beside it and the French pressure north of Florina make the Bulgarians fall back. The Serbians cross the border and stand on Serbian soil again for the first time since the retreat of 1915. Losses were heavy on both sides; the sources give them only in part. The page tells the whole battle, as Kaymakchalan has a card alone."
+    files:
+      - { file: ".references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt", read: "Chapter IX, The Progress of the Monastir Offensive" }
+      - { file: ".references/archive.org-stream-fromserbiatojugo00gordrich-fromserbiatojugo00gordrich-djvu.txt.txt", read: "Part II, chapter V, The Operations: The First Phase" }
+      - { file: ".references/gutenberg.org-cache-epub-72185-pg72185.txt.txt", read: "Chapter II, Operations in the Summer and Autumn of 1916" }
+      - { file: ".wikipedia/Battle_of_Kaymakchalan.wiki" }
+      - { file: ".wikipedia/Monastir_offensive.wiki", read: "Opening phase" }
+    passages: ["Falls, Military Operations Macedonia vol. 1, chapter IX", "Gordon-Smith, From Serbia to Jugoslavia, part II, chapter V", "Villari, The Macedonian Campaign, chapter II"]
+    disputes:
+      - { claim: "060.4", how: "the text names the Serbian First Army of Mišić, by one account, and says that Gordon-Smith gives the Third Army of Vasić" }
+      - { claim: "060.6", how: "each figure takes its author: Gordon-Smith's 10,000 Serbian killed and wounded to 23 September beside the 4,643 of the Wikipedia article; the Bulgarian regiment's 73 officers and 3,000 men keep the regiment Gordon-Smith names, the 2nd" }
+      - { claim: "060.7", how: "Florina falls on 17 September by Falls and Villari, on 23 September by another account" }
+      - { claim: "060.3", how: "the Bulgarian units are named by one account only; the text may name the Drina Division, and leaves the Bulgarian brigade and regiment out or says \"by one account\"" }
+    images:
+      - { name: kaymakchalan-peak, shows: "the peak of Kaymakchalan, or Serbian soldiers on it in 1916", "on": "card kaymakchalan-1916" }
+      - { name: serbian-army-macedonia-1916, shows: "Serbian soldiers or guns in the Macedonian mountains in 1916" }
+  the-carso-in-autumn:
+    account: "After Gorizia, Cadorna turns from broad attacks to short ones on narrow fronts, to widen the Gorizia bridgehead: the Italians call them spallate, shoulder-barges. Edmonds calls the Seventh, Eighth and Ninth Battles of the Isonzo three stages of a single battle, with pauses for regrouping between them: 14 to 17 September, 10 to 12 October and 1 to 4 November 1916. The Seventh strikes on the Carso toward Nova Vas; in the Ninth two corps of the Italian Second Army attack east of Gorizia and two corps of the Italian Third Army on the Carso. They win only a little ground on the Carso, and the last is called off on 4 November for heavy losses, tired troops and bad weather. The losses of both sides are counted in tens of thousands. The three battles are told in a line each and get no card; the page names who led the Italian armies only where the claims give them."
+    files:
+      - { file: ".references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt", read: "Chapter II, The Autumn Offensive, 14th September-4th November 1916" }
+      - { file: ".references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-isonzo-battles-of.txt" }
+      - { file: ".references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-italy.txt" }
+      - { file: ".wikipedia/Seventh_Battle_of_the_Isonzo.wiki" }
+      - { file: ".wikipedia/Eighth_Battle_of_the_Isonzo.wiki" }
+      - { file: ".wikipedia/Ninth_Battle_of_the_Isonzo.wiki" }
+    passages: ["Edmonds, Military Operations Italy, chapter II"]
+    disputes:
+      - { claim: "060.8", how: "the Ninth Battle starts on 1 November, as Edmonds and the article's text give; the 31 October of its infobox is left out" }
+      - { claim: "060.11", how: "the body gives Edmonds's about 75,500 Italian and about 63,000 Austro-Hungarian losses, and a note gives Cappellano's 77,000 and 74,000" }
+    images:
+      - { name: carso-trenches-1916, shows: "Italian trenches or soldiers on the stony Carso plateau in 1916" }
+  monastir:
+    account: "After Kaymakchalan the Bulgarians fall back, on the night of 2 October, to a fortified line through Kenali and along the bend of the Crna, south of Monastir. The German Eleventh Army under Winckler has taken over the Monastir front from the Bulgarian First Army on 26 September, and Otto von Below's army group is set over both. Sarrail gives the push on Monastir to Mišić of the Serbian First Army, with a French division and the Russian troops under him. In the Crna Bend the Serbians, with French Zouaves, take height after height against Bulgarian and German troops, and the Serbian Danube Division takes Hill 1378, the highest point of the bend. On the plain the French attack on the Kenali line on 14 November is thrown back, but the Bulgarians leave it that night. The German and Bulgarian troops give up Monastir in the night of 18 November, on Winckler's order; on 19 November French and Serbian cavalry, then French and Russian infantry, enter the town, four years to the day after the Serbians took it from the Turks in 1912. The Bulgarians and Germans dig in on the heights a few kilometres north (Chervena Stena, Hill 1248, Hill 1050) and shell the town from there until September 1918. The last Serbian and Russian attacks on Hill 1050 on 10 and 11 December fail, and on 11 December the offensive ends. The Allies lost about 50,000 men in battle from August to December, most of them Serbians. The front moved north by 40 to 50 km and took Monastir, but did not take Bulgaria out of the war or save Romania."
+    files:
+      - { file: ".references/archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt", read: "Chapter IX, The Progress of the Monastir Offensive; chapter XI, The End of the Monastir Offensive" }
+      - { file: ".references/gutenberg.org-cache-epub-72185-pg72185.txt.txt", read: "Chapter II, Operations in the Summer and Autumn of 1916" }
+      - { file: ".references/archive.org-stream-fromserbiatojugo00gordrich-fromserbiatojugo00gordrich-djvu.txt.txt", read: "Part II, chapter VIII, The Second Phase of the Operations: The Capture of Monastir" }
+      - { file: ".references/web.archive.org-d-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-south-east-europe.txt" }
+      - { file: ".wikipedia/Monastir_offensive.wiki", read: "Prelude to decisive battle; Fall of Monastir and end of the offensive; Aftermath" }
+    passages: ["Falls, Military Operations Macedonia vol. 1, chapters IX and XI", "Villari, The Macedonian Campaign, chapter II", "Gordon-Smith, From Serbia to Jugoslavia, part II, chapter VIII"]
+    disputes:
+      - { claim: "060.15", how: "Hill 1378 falls on 18 November by Falls and on 5 November by Villari: the text gives both or says \"in November\"; the Bulgarians leave the Kenali line on the night of the 14th, by Villari on the 15th" }
+      - { claim: "060.16", how: "Zhekov's protest against giving up the town rests on one account and is told as such, or left out" }
+      - { claim: "060.18", how: "the offensive ends on 11 December: by one account Joffre ordered Sarrail to stop, by Falls Sarrail decided it himself" }
+      - { claim: "060.21", how: "the front moved north by about 40 km (Tasić) or about 50 km by another account: the text says \"40 to 50 km\" or gives both" }
+      - { claim: "060.19", how: "the 80,000 sick dead or sent away rest on one account and are told as such" }
+    images:
+      - { name: monastir-entry-1916, shows: "Allied troops in Monastir in November or December 1916", "on": "card monastir-1916" }
+      - { name: crna-bend-heights, shows: "the heights of the Crna Bend, or Serbian or French soldiers there in 1916" }

@@ -1,0 +1,161 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id.
+# Each marker id belongs to one page, so each has its own note. Claim 040.2 (Oslavia and the Podgora taken) is ruled
+# drop, so the Fourth Isonzo marks no ground as won, and names no Italian army or its goal: no other claim gives them.
+fourth-isonzo:
+  bbox: [13.2, 45.6, 14.0, 46.15]
+  zones: [italy-1914, austria-hungary-1914]
+  markers: {}
+  unmarked:
+    Oslavia: "Claim 040.2 is ruled drop: no source read names the ground taken."
+    the Podgora: "As Oslavia."
+    the Isonzo: "The river the battle is named after; the base map draws it."
+    Gorizia: "Claim 040.2, the one that gives the Second Army's aim, is ruled drop; the page names no goal."
+    the Carso: "As Gorizia: no kept claim places an army of the Fourth Battle on it."
+kosovo:
+  bbox: [19.6, 41.8, 22.2, 43.5]
+  zones: [serbia-1914, montenegro-1914, albania-1915, austria-hungary-1914, bulgaria-1914, greece-1914]
+  markers:
+    pristina-1915:
+      name: "Pristina"
+      what: "reached by the German IV Reserve Corps and the Bulgarian Ninth Division"
+      note: "Reached by German and Bulgarian troops, 23 November 1915"
+      basis: sourced
+      why: "Kosovo_offensive_(1915).wiki and Great_Retreat_(Serbia).wiki, claim 040.9."
+    mitrovica-1915:
+      name: "Mitrovica"
+      what: "reached by the Austro-Hungarian 59th Division"
+      note: "Austro-Hungarian 59th Division arrives, 23 November 1915"
+      basis: sourced
+      why: "Kosovo_offensive_(1915).wiki, claim 040.9."
+  unmarked:
+    Kosovo: "The region the page is about; its card stands in it and the zone of Serbia covers it."
+    the Field of Blackbirds: "The plain is the page's subject and its card stands on it; names.yaml has no form for it."
+the-great-retreat:
+  bbox: [18.6, 39.3, 21.8, 43.2]
+  zones: [austria-hungary-occupied-serbia-1915, bulgaria-occupied-serbia-1915, montenegro-1914, albania-1915,
+    italy-valona-1914, greece-1914, austria-hungary-1914, bulgaria-1914]
+  routes:
+    - id: serbian-retreat-montenegro-1915
+      family: serbia
+      stations: ["Peć", "the Čakor Pass", "Andrijevica", "Scutari"]
+      passage: "Gordon-Smith, From Serbia to Jugoslavia, ch. X; Rauchensteiner, The First World War and the End of the Habsburg Monarchy, ch. 14"
+      basis: sourced
+    - id: serbian-retreat-durazzo-1915
+      family: serbia
+      stations: ["Luma", "Dibra", "Elbasan", "Durazzo"]
+      passage: "Gordon-Smith, From Serbia to Jugoslavia, ch. X"
+      basis: sourced
+    - id: serbian-retreat-king-1915
+      family: serbia
+      stations: ["Luma", "Spas", "Puka", "Scutari"]
+      passage: "Gordon-Smith, From Serbia to Jugoslavia, ch. X"
+      basis: sourced
+    - id: serbian-sealift-corfu-1916
+      family: serbia
+      stations: ["Durazzo", "Valona", "Corfu"]
+      passage: "Rauchensteiner, The First World War and the End of the Habsburg Monarchy, ch. 14; Ramoino, Il salvataggio dell'Esercito Serbo"
+      basis: reconstruction
+      why: "The ports and Corfu are sourced (claims 040.17, 040.18, 040.19); the sea lane between them is inferred, since no source gives the ships' course."
+  markers:
+    pec-1915:
+      name: "Peć"
+      what: "where the northern column left Kosovo for Montenegro"
+      note: "Northern column turns into Montenegro, late 1915"
+      basis: sourced
+      why: "Gordon-Smith (via Ipek) and Rauchensteiner (chiefly from Peć over the Čakor Pass), claim 040.13."
+    scutari-1915:
+      name: "Scutari"
+      what: "the end of two of the three routes"
+      note: "Two Serbian columns gather here, winter 1915"
+      basis: sourced
+      why: "Gordon-Smith: two routes end at Scutari, claim 040.13."
+    san-giovanni-di-medua-1915:
+      name: "San Giovanni di Medua"
+      what: "a port of the evacuation"
+      note: "Port of the Allied sea lift, winter 1915-16"
+      basis: sourced
+      why: "Ramoino and Rauchensteiner name the port, claim 040.17."
+    durazzo-1915:
+      name: "Durazzo"
+      what: "the end of the central route and a port of the evacuation"
+      note: "King Peter arrives to sail away, 17 February 1916"
+      basis: sourced
+      why: "Gordon-Smith (route to Durazzo), Ramoino (King Peter at Durazzo on 17 February 1916), claims 040.13, 040.17, 040.18."
+    valona-1915:
+      name: "Valona"
+      what: "the port where the first Serbs were taken off"
+      note: "First Serbian troops ship out, 16 December 1915"
+      basis: sourced
+      why: "Rauchensteiner, claim 040.18."
+    corfu-1916:
+      name: "Corfu"
+      what: "the island where the Allies took the Serbian army"
+      note: "Serbian army landed to recover, from January 1916"
+      basis: sourced
+      why: "Rauchensteiner, Bjelajac and Wikipedia, claims 040.18, 040.19, 040.20."
+  unmarked:
+    Andrijevica: "A station of the northern route, drawn on the route."
+    Luma: "A station of two routes, drawn on them."
+    Dibra: "A station of the central route."
+    Elbasan: "A station of the central route."
+    Spas: "A station of the king's route."
+    Puka: "A station of the king's route."
+    the Čakor Pass: "A station of the northern route."
+    Mojkovac: "Told in one clause here; its battle is the page mojkovac."
+    the Adriatic: "The sea the base map draws; the ports on it are marked."
+    Bizerte: "Far outside the frame; named only as where some of the rescued were taken."
+kosturino:
+  bbox: [21.9, 40.5, 23.3, 41.7]
+  zones: [bulgaria-occupied-serbia-1915, bulgaria-1914, greece-1914, albania-1915]
+  routes:
+    - id: allied-withdrawal-vardar-1915
+      family: britain
+      stations: ["Kosturino", "Salonika"]
+      passage: "Falls, Military Operations Macedonia, vol. 1, ch. IV"
+      basis: reconstruction
+      why: "Falls gives the withdrawal down the Vardar into Greece and the Allies back at Salonika; the line between the two is inferred along the river."
+  markers:
+    kosturino-1915:
+      name: "Kosturino"
+      what: "the ridge the British 10th Division held"
+      note: "British 10th Division attacked, 6 to 7 December 1915"
+      basis: sourced
+      why: "Falls: the line ran along the Kosturino Ridge, claim 040.28."
+    salonika-1915-12:
+      name: "Salonika"
+      what: "the base the Allies fell back to"
+      note: "Allies fall back here, December 1915"
+      basis: sourced
+      why: "Tasić and Falls, claim 040.30."
+  unmarked:
+    Rocky Peak: "A height of the ridge, under the card; the text names it."
+    the Vardar: "A river the map shows."
+    Strumica: "Named only as where the Bulgarian Second Army was reinforced."
+mojkovac:
+  bbox: [18.4, 41.8, 22.0, 45.0]
+  zones: [montenegro-1914, austria-hungary-occupied-serbia-1915, bulgaria-occupied-serbia-1915, austria-hungary-1914,
+    albania-1915, bulgaria-1914, greece-1914, italy-1914]
+  markers:
+    mojkovac-1916:
+      name: "Mojkovac"
+      what: "where the Montenegrins held the Austro-Hungarians"
+      note: "Montenegrins hold, 6 to 7 January 1916"
+      basis: sourced
+      why: "Tasić and Battle_of_Mojkovac.wiki, claims 040.21, 040.22."
+    lovcen-1916:
+      name: "Mount Lovćen"
+      what: "the mountain the 47th Infantry Division took"
+      note: "Taken by the 47th Infantry Division, January 1916"
+      basis: sourced
+      why: "Rauchensteiner, Brendel and Raspopović, claim 040.23."
+    cetinje-1916:
+      name: "Cetinje"
+      what: "the Montenegrin capital"
+      note: "Montenegrin capital taken, 13 January 1916"
+      basis: sourced
+      why: "Brendel, claim 040.24."
+  unmarked:
+    Scutari: "Named only as where King Nicholas went on 19 January."
+    San Giovanni di Medua: "As Scutari: the king reached it on 21 January, after the page's last day, and the surrender was signed on 25 January (Raspopović), after it too."
+    Belgrade: "Named in the clause on the division of Serbia; the zones show it."
+    Kosovo: "Named only in the division of Serbia; the zones show it."

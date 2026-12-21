@@ -1,0 +1,20 @@
+lnglat: [13.58, 45.9]
+name: "First Battle of the Isonzo"
+date: "23 June – 7 July 1915"
+result: "Small Italian gains; Gorizia not taken"
+source: https://en.wikipedia.org/wiki/First_Battle_of_the_Isonzo
+images: [first-isonzo-trench]
+default_language: en
+families:
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Italy"
+    color: italy
+    commanders: ["Luigi Cadorna", "Pietro Frugoni", "the Duke of Aosta"]
+    strength: "About twice the defenders in men and guns*"
+    casualties: "About 15,000*"
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Svetozar Boroević"]
+    casualties: "About 10,000*"

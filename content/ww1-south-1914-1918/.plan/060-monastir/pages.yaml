@@ -1,0 +1,27 @@
+- id: kaymakchalan
+  title: "The Peak on the Old Border"
+  date: "12 – 30 September 1916"
+  when: "1916-09-12"
+  until: "1916-09-30"
+  tells: "The Allied offensive from Salonika opens, and the Serbians fight up Kaymakchalan and take the peak on the old Serbian border from the Bulgarians."
+  markers: [kaymakchalan, florina-1916, gornichevo, monastir]
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7"]
+  battles: [{ id: kaymakchalan-1916, phases: false }]
+- id: the-carso-in-autumn
+  title: "Autumn on the Carso"
+  date: "14 September – 4 November 1916"
+  when: "1916-09-14"
+  until: "1916-11-04"
+  tells: "Cadorna turns to short, narrow attacks east of Gorizia and on the Carso: the Seventh, Eighth and Ninth Battles of the Isonzo, three linked attacks of a few days each, win little ground at a heavy cost to both sides."
+  markers: [gorizia-autumn-1916, nova-vas, carso-autumn-1916]
+  rests_on: ["060.8", "060.9", "060.10", "060.11", "060.12"]
+  battles: []
+- id: monastir
+  title: "Monastir"
+  date: "19 November – 11 December 1916"
+  when: "1916-11-19"
+  until: "1916-12-11"
+  tells: "After the fighting at Kenali and in the bend of the Crna, French and Russian soldiers enter Monastir on 19 November; the offensive ends on 11 December, with the line held in the hills north of the town."
+  markers: [monastir, kenali, crna-bend, hill-1050]
+  rests_on: ["060.13", "060.14", "060.15", "060.16", "060.17", "060.18", "060.19", "060.21"]
+  battles: [{ id: monastir-1916, phases: false }]

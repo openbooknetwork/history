@@ -1,0 +1,58 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "October – November 1918"
+  opens: "Bulgaria has left the war by the Armistice of Salonica, in force at midday on 30 September 1918, after the breakthrough at Dobro Pole. The Army of the Orient stands in Serbian Macedonia; German and Austro-Hungarian troops are still in Serbia, which Austria-Hungary and Bulgaria have held since the winter of 1915-16. In Italy the front runs along the Piave and Monte Grappa, where the Austro-Hungarian attack of June 1918 failed, and Diaz has not attacked since."
+  introduces: ["Gaetano Giardino", "Enrico Caviglia", "the Earl of Cavan", "Archduke Joseph", "Viktor Weber von Webenau", "Papadopoli Island", "Vittorio", "the Livenza", "Villa Giusti", "Vranje", "Leskovac"]
+  hands_on: "Serbia is free of the enemy from 1 November; the Austro-Hungarian army in Italy has broken up, and the Armistice of Villa Giusti ends the fighting on every Austro-Hungarian front at 3 p.m. on 4 November 1918. The terms and what followed are left to the story of the peace."
+  left_out:
+    - { event: "The terms of the Armistice of Villa Giusti, and of the Armistice of Salonica", why: "The brief gives the terms and what followed to the story of the peace; the pages give the days alone." }
+    - { event: "The war on the Asiago plateau at the end, where the Austrians gave up Asiago", why: "Edmonds tells it in a chapter of its own; the page of Vittorio Veneto tells the main front, and the section has three pages." }
+    - { event: "The German Eleventh Army's retreat to Kruševac and Knjaževac, and the move of German troops to Romania", why: "Germany's other fronts belong to other stories; the page tells the Serbian advance." }
+pages:
+  serbia-freed:
+    account: "With Bulgaria out of the war, the Allies went after the German and Austro-Hungarian troops still in Serbia. The Serbian First Army under Voivode Bojović led the advance north, with French cavalry beside it. The Austro-Hungarian 9th Division and German troops were to hold the line from Pristina to Vranje; the Serbians met them on 3 October and drove them back, and took Leskovac on 7 October. The Central Powers sent the German Alpine Corps and two German divisions and four Austro-Hungarian divisions, in number of formations as many as the Serbians. The battle of Niš began on 10 October, and Serbian and French troops took the town, which cut the Berlin-Constantinople railway. Field Marshal Kövess, the new commander in the Balkans, then pulled back behind the Danube and the Sava. The Serbians marched often more than ten miles a day; the enemy crossed the rivers from 25 October, blew up the railway bridge near Belgrade on 1 November, and Serbian troops entered the city that day. Serbia was free of the enemy."
+    files:
+      - { file: .references/archive.org-stream-military-operations-macedonia-vol-2-MilitaryOperationsMacedoniaVol2-djvu.txt.txt, read: "Chapter XII, The Last Act: The Danube or Constantinople?" }
+      - { file: .references/archive.org-stream-fromserbiatojugo00gordrich-fromserbiatojugo00gordrich-djvu.txt.txt, read: "the armistice with Bulgaria and the capture of Nish" }
+      - { file: .references/web.archive.org-web-2022id-https-encyclopedia.1914-1918-online.net-article-serbia.txt, read: "the liberation of Serbia in 1918" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "The War becomes History: the Balkans in October and November 1918" }
+    passages: ["Falls, vol. 2, chapter XII", "Gordon-Smith, From Serbia to Jugoslavia, the capture of Nish"]
+    disputes:
+      - { claim: "100.4", how: "the body has the battle begin on 10 October and gives the entry into the town as 12 October by one account" }
+      - { claim: "100.3", how: "the body counts the formations as Falls does, and calls the German divisions weak by no source of its own" }
+    sources: ["Cyril Falls, Military Operations: Macedonia, vol. 2 (1935)", "Gordon Gordon-Smith, From Serbia to Jugoslavia (1920)", "1914-1918-online, 'Serbia'", "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy"]
+    images:
+      - { name: serbian-army-belgrade-1918, shows: "Serbian troops in Belgrade in November 1918", "on": "marker belgrade-1918" }
+      - { name: nis-1918, shows: "Niš or its railway station in 1918", "on": "marker nis-1918" }
+  vittorio-veneto:
+    account: "The flooded Piave held the offensive back to 24 October 1918, a year to the day after Caporetto began. Diaz had about as many divisions and more guns than the Austro-Hungarian army groups of Boroević and Archduke Joseph. Giardino's Fourth Army attacked on Monte Grappa to draw the reserves; it gained little and lost heavily, and the Austro-Hungarians held the Grappa until the night of 30/31 October. On the Piave, British troops of Lord Cavan's Tenth Army had crossed to Papadopoli Island from the night of 23/24 October and held it by the 26th. On 27 October the Allies won bridgeheads on the east bank, and the Tenth Army's broke the line; Caviglia moved two fresh divisions there from the Eighth Army. On 28 October the Austro-Hungarian reserve divisions refused to counter-attack: Hungarian, Czech and South Slav units would not fight, and the Hungarian government had called its soldiers home. The high command ordered a general retreat and formed an armistice commission at Trento. The Eighth Army reached Vittorio on 30 October and split the Austro-Hungarian army in two. Diaz ordered the pursuit on 31 October; the Allies crossed the Livenza, reached the Tagliamento on 3 November and crossed it on 4 November against almost no resistance. How much the battle caused the collapse is argued: some authors call it an easy victory over an army already breaking up."
+    files:
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-vittorio-veneto-battle-of.txt, read: "the whole article" }
+      - { file: .references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt, read: "Chapters XIX to XXIV, The Battle of Vittorio Veneto" }
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "The War becomes History: the last offensive in Italy" }
+      - { file: .references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-warfare-1914-1918-italy.txt, read: "1918, the Grappa and Vittorio Veneto" }
+    passages: ["Edmonds, Military Operations Italy, chapters XIX to XXIV"]
+    disputes:
+      - { claim: "100.9", how: "the body says the two sides were about equal in divisions, and gives the guns of both accounts in a note" }
+      - { claim: "100.11", how: "the body gives the Italian losses on the Grappa as 28,000 in the first days, with its authors in a note" }
+      - { claim: "100.17", how: "the body gives the prisoners as hundreds of thousands, and the note the range: 300,000 in the last 36 hours by the Italian report, 360,000 by Rauchensteiner, 436,675 as the official Italian count" }
+      - { claim: "100.7", how: "the body says that how much the battle caused the collapse is argued, and gives both views" }
+    sources: ["Marco Frizzera, 'Vittorio Veneto, Battle of', 1914-1918-online", "James Edmonds and H. R. Davies, Military Operations: Italy 1915-1919 (1949)", "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy", "1914-1918-online, 'Warfare 1914-1918 (Italy)'"]
+    images:
+      - { name: vittorio-veneto-piave-crossing, shows: "Italian or British troops crossing the Piave, October 1918", "on": "card vittorio-veneto-1918" }
+      - { name: monte-grappa-1918, shows: "Italian troops on Monte Grappa in 1918", "on": "marker grappa-1918" }
+  villa-giusti:
+    account: "The Austro-Hungarian armistice commission, formed at Trento on 28 October, first reached the Italian army on 29 October. Early on 3 November the high command under Arz ordered all its armies to stop fighting at once; the order was cancelled, but much of the front had it already, and Austro-Hungarian troops let the Allies pass, thinking the war over. The armistice was signed at the Villa Giusti outside Padua on 3 November, by General Weber for the Austro-Hungarian supreme command and General Badoglio for Italy, who held to the clause that the fighting would stop only 24 hours after the signing and told Weber to accept at once. It took effect at 3 p.m. on 4 November, and many soldiers were taken prisoner in those hours. That afternoon of 3 November Italian troops reached Trento, the first in armoured cars after two British officers, and Trieste. The armistice held on every front where Austro-Hungarian troops stood, the Balkans with them, and the war on these fronts ended."
+    files:
+      - { file: .references/e-book.fwf.ac.at-api-object-o-539-download.txt, read: "The War becomes History: the armistice of Villa Giusti" }
+      - { file: .references/archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt, read: "Chapter XXV, How the Armistice came about; Chapter XXIII for Trento" }
+      - { file: .references/history.state.gov-historicaldocuments-frus1919Parisv02-d110.txt, read: "the text of the armistice and its signatures" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-vittorio-veneto-battle-of.txt, read: "the end of the battle and the armistice" }
+    passages: ["Edmonds, Military Operations Italy, chapter XXV", "The armistice with Austria-Hungary, Papers relating to the Foreign Relations of the United States, Paris Peace Conference 1919, vol. 2"]
+    disputes:
+      - { claim: "100.19", how: "the body gives the signing in the afternoon of 3 November, and the note the two hours, 3 p.m. and 3.20 p.m." }
+      - { claim: "100.17", how: "the body says many were taken prisoner before the armistice took effect, with no figure" }
+    sources: ["Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy", "James Edmonds and H. R. Davies, Military Operations: Italy 1915-1919 (1949)", "Papers relating to the Foreign Relations of the United States, Paris Peace Conference 1919, vol. 2", "Marco Frizzera, 'Vittorio Veneto, Battle of', 1914-1918-online"]
+    images:
+      - { name: villa-giusti-1918, shows: "the Villa Giusti near Padua, or the signing of the armistice", "on": "marker villa-giusti" }
+      - { name: trento-november-1918, shows: "Italian troops in Trento in November 1918", "on": "marker trento-1918" }

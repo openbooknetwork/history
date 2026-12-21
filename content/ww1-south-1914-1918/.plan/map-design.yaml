@@ -1,0 +1,300 @@
+extent: [9.0, 37.0, 25.0, 47.5]
+land: ["Italy", "San Marino", "Vatican", "Austria", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia",
+  "Kosovo", "Montenegro", "Albania", "Macedonia", "Greece", "Bulgaria", "Romania"]
+countries: ["Italy", "San Marino", "Vatican", "France", "Switzerland", "Liechtenstein", "Germany", "Austria",
+  "Hungary", "Slovakia", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Kosovo", "Montenegro", "Albania",
+  "Macedonia", "Greece", "Bulgaria", "Romania", "Turkey", "Tunisia"]
+max_zoom: 16
+families:
+  - id: greece-occupied
+    state: "The land of southern Albania, Northern Epirus, under a Greek military administration from October 1914."
+    priority: 0
+    color: "#1f35a3"
+    color_dark: "#6076e1"
+    pattern: cross
+    sections: ["020"]
+  - id: italy-occupied
+    state: "Land outside Italy held by Italian troops: the port of Valona and the island of Saseno in Albania."
+    priority: 0
+    color: "#72a31f"
+    color_dark: "#b2e160"
+    pattern: hatch
+    sections: ["020", "040", "050", "060", "070", "090"]
+  - id: austria-hungary-occupied
+    state: "Land outside Austria-Hungary held by its armies: north-western Serbia and Montenegro from the winter of 1915-16, and Friuli and Venetia east of the Piave after Caporetto."
+    priority: 1
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    pattern: hatch
+    sections: ["040", "050", "060", "070", "080", "090", "100"]
+  - id: bulgaria-occupied
+    state: "The east and south of Serbia, Serbian Macedonia with it, held by Bulgaria from the winter of 1915-16."
+    priority: 2
+    color: "#24bcbc"
+    color_dark: "#7ae6e6"
+    pattern: hatch
+    sections: ["040", "050", "060", "070", "090"]
+  - id: austria-hungary
+    state: "The Austro-Hungarian monarchy in its borders of 1914, with Bosnia and Herzegovina, the Tyrol and Trentino, the Littoral and Dalmatia."
+    priority: 3
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["austro-hungarian", "austrian", "hungarian", "habsburg"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090", "100"]
+  - id: italy
+    state: "The kingdom of Italy, at war with Austria-Hungary from 23 May 1915."
+    priority: 4
+    color: "#72a31f"
+    color_dark: "#b2e160"
+    aliases: ["italian", "italians"]
+    sections: ["020", "030", "040", "050", "060", "070", "080", "090", "100"]
+  - id: serbia
+    state: "The kingdom of Serbia in its borders of 1913, with Kosovo and Macedonia, and its army."
+    priority: 5
+    color: "#7b3f9e"
+    color_dark: "#b886d6"
+    aliases: ["serbian", "serbians", "serbs"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "090", "100"]
+  - id: montenegro
+    state: "The kingdom of Montenegro, Serbia's ally, until its surrender in January 1916."
+    priority: 6
+    color: "#6d4c41"
+    color_dark: "#a88a7f"
+    pattern: dots
+    aliases: ["montenegrin", "montenegrins"]
+    sections: ["010", "020", "030", "040"]
+  - id: bulgaria
+    state: "The kingdom of Bulgaria, with the Central Powers from September 1915 to the armistice of 30 September 1918."
+    priority: 7
+    color: "#24bcbc"
+    color_dark: "#7ae6e6"
+    aliases: ["bulgarian", "bulgarians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "090", "100"]
+  - id: greece
+    state: "The kingdom of Greece, neutral until it joined the Allies in June 1917, with Salonika, the base of the Army of the Orient."
+    priority: 8
+    color: "#1f35a3"
+    color_dark: "#6076e1"
+    pattern: hatch
+    aliases: ["greek", "greeks"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "090", "100"]
+  - id: albania
+    state: "The principality of Albania in its frontier of 1913, without a ruler from September 1914."
+    priority: 9
+    color: "#c0ca33"
+    color_dark: "#dce775"
+    pattern: dots
+    aliases: ["albanian", "albanians"]
+    sections: ["010", "020", "040", "050", "060", "070", "090"]
+  - id: germany
+    state: "The German armies of the story: Mackensen's Eleventh Army in Serbia, the Eleventh Army in Macedonia, the Fourteenth Army and the Alpenkorps in Italy. Routes and battle cards only."
+    priority: 10
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "germans"]
+    sections: ["030", "040", "050", "060", "070", "080", "090", "100"]
+  - id: france
+    state: "The French divisions of the Army of the Orient and of Italy in 1917-18. Routes and battle cards only."
+    priority: 11
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french"]
+    sections: ["030", "040", "050", "060", "070", "080", "090", "100"]
+  - id: britain
+    state: "The British divisions at Salonika and in Italy. Routes and battle cards only."
+    priority: 11
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british"]
+    sections: ["040", "070", "080", "090", "100"]
+  - id: russia
+    state: "The Russian brigades of the Army of the Orient. Routes and battle cards only."
+    priority: 11
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["russian", "russians"]
+    sections: ["060", "070"]
+zones:
+  - id: austria-hungary-1914
+    family: austria-hungary
+    land: "Austria-Hungary in its borders of 1914, Bosnia and Herzegovina with it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-07-28" }]
+    basis: "By the frontiers of 1914: the Drina, the Sava and the Danube against Serbia, and the borders of the Tyrol, Carinthia and the Littoral against Italy, as the sources name them."
+    claims: ["010.3", "010.4", "010.11", "020.9", "020.10"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090", "100"]
+  - id: italy-1914
+    family: italy
+    land: "Italy in its borders of 1914."
+    years: "1914 to 1917, and from 3 November 1918"
+    stands:
+      - { from: "1914-07-28", to: "1917-11-09" }
+      - { from: "1918-11-03" }
+    basis: "By the frontier of 1914, from the Stelvio Pass along the Tyrol, Carinthia and the Littoral to the sea, as the sources name it. From 3 November 1918 it stands again: the Allies reach the Tagliamento on 3 November and cross it on the 4th, and Italian troops are in Udine, Trento and Trieste on the 3rd."
+    claims: ["020.9", "020.10", "100.16", "100.22"]
+    sections: ["020", "030", "040", "050", "060", "070", "080", "100"]
+    pages: { "100": ["villa-giusti"] }
+  - id: italy-1917
+    family: italy
+    land: "Italy behind the Piave and Monte Grappa, without Friuli and the Venetia east of the river."
+    years: "1917 to 1918"
+    stands: [{ from: "1917-11-10", to: "1918-11-02" }]
+    basis: "The Piave from the sea to Monte Grappa, a river the sources give; from the Grappa west across the Asiago plateau, by the ruins of Asiago and the Melette, to the old frontier the line is inferred from the places the sources name."
+    claims: ["080.19", "080.21", "080.33", "080.35", "080.38", "080.41", "090.10"]
+    reconstruction: true
+    sections: ["080", "090", "100"]
+    pages: { "080": ["monte-grappa"], "100": ["serbia-freed", "vittorio-veneto"] }
+  - id: austria-hungary-occupied-venetia
+    family: austria-hungary-occupied
+    land: "Friuli and the Venetia between the frontier of 1914 and the Piave, with the mountains north of Monte Grappa."
+    years: "1917 to 1918"
+    stands: [{ from: "1917-11-10", to: "1918-11-02" }]
+    basis: "The Piave from the sea to Monte Grappa, a river the sources give; from the Grappa west across the Asiago plateau, by the ruins of Asiago and the Melette, to the old frontier the line is inferred from the places the sources name."
+    claims: ["080.19", "080.21", "080.35", "080.38", "080.41", "090.10"]
+    reconstruction: true
+    sections: ["080", "090", "100"]
+    pages: { "080": ["monte-grappa"], "090": ["the-piave-1918"], "100": ["vittorio-veneto"] }
+  - id: serbia-1914
+    family: serbia
+    land: "Serbia in its borders of 1913, with Kosovo and Macedonia."
+    years: "1914 to 1915, and from 1 November 1918"
+    stands:
+      - { from: "1914-07-28", to: "1915-11-24" }
+      - { from: "1918-11-01" }
+    basis: "By the frontiers of 1913: the Drina, the Sava and the Danube in the north and west, the eastern border with Bulgaria and the border with Greece at Kaymakchalan, as the sources name them."
+    claims: ["010.4", "010.11", "010.18", "030.15", "060.5", "100.6"]
+    sections: ["010", "020", "030", "040", "100"]
+    pages: { "040": ["kosovo"], "100": ["serbia-freed"] }
+  - id: serbia-monastir-1916
+    family: serbia
+    land: "The strip of Serbian Macedonia won back in 1916, from the Greek border north to the heights above Monastir and the bend of the Crna."
+    years: "1916 to 1918"
+    stands: [{ from: "1916-11-19" }]
+    basis: "The old border with Greece, and in the north the heights the sources name (Chervena Stena, Hill 1248, Hill 1050) and the bend of the Crna; the line between them is inferred."
+    claims: ["060.5", "060.16", "060.17", "060.21"]
+    reconstruction: true
+    sections: ["060", "070", "090"]
+    pages: { "060": ["monastir"] }
+  - id: austria-hungary-occupied-serbia-1915
+    family: austria-hungary-occupied
+    land: "North-western Serbia with Belgrade and western Kosovo, the land Austria-Hungary held."
+    years: "1915 to 1916"
+    stands: [{ from: "1915-11-25", to: "1916-01-24" }]
+    basis: "By districts, with no line: the north-west and Belgrade, and Kosovo west of the Bulgarian part. The sources differ on Kosovo; the design follows the split of the Wikipedia article after Mitrović."
+    claims: ["040.27"]
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["the-great-retreat", "kosturino", "mojkovac"] }
+  - id: austria-hungary-occupied-1916
+    family: austria-hungary-occupied
+    land: "North-western Serbia with Belgrade and western Kosovo, and Montenegro after its surrender."
+    years: "1916 to 1918"
+    stands: [{ from: "1916-01-25", to: "1918-10-31" }]
+    basis: "By districts, with no line, as the 1915 zone, and Montenegro by its frontier of 1913. The surrender is dated 16, 17 or 25 January; the design takes 25 January."
+    claims: ["040.24", "040.26", "040.27", "100.6"]
+    reconstruction: true
+    sections: ["050", "060", "070", "090"]
+    pages: { "090": ["skra-di-legen", "dobro-pole-eve", "doiran-1918", "bulgaria-leaves-the-war"] }
+  - id: bulgaria-occupied-serbia-1915
+    family: bulgaria-occupied
+    land: "The east and south of Serbia, Niš, eastern Kosovo and Serbian Macedonia with Monastir, the land Bulgaria held."
+    years: "1915 to 1916"
+    stands: [{ from: "1915-11-25", to: "1916-11-18" }]
+    basis: "By districts, with no line: the east and the south of Serbia, beside the Austro-Hungarian zone; the old border of Bulgaria and of Greece as the sources name them."
+    claims: ["040.27", "030.22", "030.23"]
+    reconstruction: true
+    sections: ["040", "050", "060"]
+    pages: { "040": ["the-great-retreat", "kosturino", "mojkovac"], "060": ["kaymakchalan"] }
+  - id: bulgaria-occupied-serbia-1916
+    family: bulgaria-occupied
+    land: "The Bulgarian part of Serbia without the strip around Monastir won back by the Allies."
+    years: "1916 to 1918"
+    stands: [{ from: "1916-11-19", to: "1918-09-30" }]
+    basis: "As the 1915 zone, cut in the south at the heights north of Monastir and the bend of the Crna, which the sources name; the line between them is inferred."
+    claims: ["040.27", "060.17", "090.28"]
+    reconstruction: true
+    sections: ["060", "070", "090"]
+    pages: { "060": ["monastir"], "090": ["skra-di-legen", "dobro-pole-eve", "doiran-1918", "bulgaria-leaves-the-war"] }
+  - id: montenegro-1914
+    family: montenegro
+    land: "Montenegro in its borders of 1913."
+    years: "1914 to 1916"
+    stands: [{ from: "1914-07-28", to: "1916-01-24" }]
+    basis: "The frontier of 1913, which no source read draws: inferred from the routes and places the sources give in Montenegro."
+    claims: ["010.7", "040.13", "040.24"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: bulgaria-1914
+    family: bulgaria
+    land: "Bulgaria in its borders of 1914."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-07-28" }]
+    basis: "By the frontier of 1914, the western border with Serbia as the sources name it."
+    claims: ["030.14", "030.15"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "090", "100"]
+  - id: greece-1914
+    family: greece
+    land: "Greece in its borders of 1914, with Salonika and Greek Macedonia."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-07-28" }]
+    basis: "By the frontier of 1914, the border with Serbia at Kaymakchalan as the sources name it."
+    claims: ["060.5", "030.6"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "090", "100"]
+  - id: albania-1913
+    family: albania
+    land: "Albania in its frontier of 1913."
+    years: "1914"
+    stands: [{ from: "1914-07-28", to: "1914-10-26" }]
+    basis: "By the frontier of 1913, which the sources name as the southern Albanian border."
+    claims: ["020.3", "020.4"]
+    sections: ["010"]
+  - id: albania-1914
+    family: albania
+    land: "Albania without Northern Epirus and without Valona and Saseno."
+    years: "Winter 1915"
+    stands: [{ from: "1914-12", to: "1915-03" }]
+    basis: "The frontier of 1913, less the Greek and the Italian zones, whose edges are inferred."
+    claims: ["020.3", "020.4", "020.5"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["the-typhus-winter"] }
+  - id: albania-1915
+    family: albania
+    land: "Albania without Valona and Saseno."
+    years: "1915 to 1918"
+    stands: [{ from: "1915-04" }]
+    basis: "The frontier of 1913, less the Italian zone, whose edge is inferred. The sources read give no Greek hold on the south after the winter of 1915 and no occupation of 1916, so none is drawn."
+    claims: ["020.3", "020.5", "040.17"]
+    reconstruction: true
+    sections: ["040", "050", "060", "070", "090"]
+  - id: italy-valona-1914
+    family: italy-occupied
+    land: "The port of Valona and the island of Saseno, with the land around the bay."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-12" }]
+    basis: "A port and an island, with no line: the land around the bay is inferred. Saseno was taken on 31 October and Valona in December 1914; the zone starts with the landing."
+    claims: ["020.5", "040.17"]
+    reconstruction: true
+    sections: ["020", "040", "050", "060", "070", "090"]
+  - id: greece-northern-epirus
+    family: greece-occupied
+    land: "Southern Albania, Northern Epirus, without Valona."
+    years: "Winter 1915"
+    stands: [{ from: "1914-10-27", to: "1915-03" }]
+    basis: "A region named, with no line: inferred from the frontier of 1913 and the exclusion of Valona. The sources read give no end to the Greek hold, so the zone stands to the end of the winter its page tells."
+    claims: ["020.4"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["the-typhus-winter"] }
+notes: "The box holds every theatre: the Stelvio and the Mincio in the west, Athens and the Isthmus in the south, Sofia and the Struma in the east, the Dolomites and the Danube in the north. The marker london-1915 lies outside it. States are drawn in their borders of 1913-14; land held beyond a border takes the hatched family of the occupier, and lies on top. Each zone that is cut by another stands in stages, and `pages` keeps the stages of one family off the same page: serbia-1914 against the occupation zones, montenegro-1914 against austria-hungary-occupied-1916, and the Italian and the Balkan zones of austria-hungary-occupied. The phase pages of Caporetto (24 October to 10 November 1917) take italy-1914. No zone is drawn for land the sources read do not give: the Bulgarian hold on eastern Greek Macedonia, the occupation of Albania in 1916, and the Italian gains on the Isonzo, which the battle cards show. Germany, France, Britain and Russia hold no land in the box and have no zone."
+read:
+  "010": "67a4d616d2f5141413bf101ef89be8c9ca48a35fdc97a4736795c54ac1e1e802"
+  "020": "f388312bfc7767c4c70aaf9c2c9a8541d4bbfebdb0758a81097e2328252e76a5"
+  "030": "822dd0fb1a0adeed1a5a7fa8696235655c66062a2b47624900e2d186e904ec4b"
+  "040": "a8a355a3ef9110b5745e89fbdbef82969d8ba1bb5eecb1a665777324d1e14bb6"
+  "050": "3589a5d05e2b5acd07a8824440a28bfcbf960ea9cf0857897229ce4c25ea31f6"
+  "060": "b85fc84d693d6d7f323348899ac901955e46ff488c27b9a8604ee121ce76378c"
+  "070": "59069a2889cee4128b3af298de4ff2cefc232719762e97b03cab3e441938c1d5"
+  "080": "1cc8fa4f39d178da5f18b577b599f4f9ed5b8852682a3d93da2825ed20bec28b"
+  "090": "db4320056282c04cbae5a4cb2a3e29ae9695f1ccc287a4c2be86d52d28193106"
+  "100": "8fda81107754f26136ae5a1179f48e362c17e6c3d4286adb3d0c6005b1d079c2"

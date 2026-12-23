@@ -201,7 +201,8 @@ starts: why the armies meet there, who leads them, how many they are, and what h
 as "Battle plans" in `agents/pages.md` says.
 
 - The first phase page opens where the lead page stops. Where the lines or the first moves are the first phase's, the
-  lead page leaves them to it.
+  lead page leaves them to it. The lead page names no day after the day its first phase page opens, and tells no
+  fighting of the battle from the days before it.
 - Each phase page tells only its phase, forward from the one before.
 - The last phase page tells how the battle ends: who holds the field, who falls back, and the losses the sources
   give. What follows goes on that page or the page after it.

@@ -26,6 +26,7 @@ import regex
 
 from .. import rules, yamlread
 from ..forms.files import old_form
+from ..leadpage import accounts_of, early, late
 from ..rulings import Rulings
 from .common import say, story_dir
 from .plan_zones import bare_land, built_neighbour, parse_json, walk
@@ -353,6 +354,15 @@ class Checker:
             self.unmarked(f, items, plan_map, text, places)
         self.stacked(f, check, items, plan_map, text, bl)
         self.battles(f, items, ids, bl, name, battle_home)
+        if check:
+            plain = [{**p, "when": yamlread.text(p.get("when"))} for p in items if isinstance(p, dict)]
+            accounts = accounts_of(text)
+            lines = late(plain, accounts)
+            for bid, doc in self.dated.items():
+                lines += early(plain, accounts, bid, get(doc, "date"), get(doc, "prelude"))
+            # notes: the gate is the check of write-battle-plan, and a problem here would fail the plan of a story
+            # planned before the rule, for the hook and the auditors, who do not own it
+            self.notes.extend(f"note: {f('pages.yaml')}: {line}" for line in lines)
         return last
 
     def bare(self, f, name, items, plan_map):
@@ -445,6 +455,7 @@ class Checker:
     def battles(self, f, items, ids, bl, name, battle_home):
         """Each battle in battles.yaml once, on its page, with its own file where it has phases."""
         problems = self.problems
+        self.dated = {}  # the plan of each battle with phases, by its id, for the notes on its lead page
         for b in bl:
             bid = get(b, "id")
             if hashable(bid) in battle_home and self.old:
@@ -461,6 +472,8 @@ class Checker:
                     problems.append(f"{f('battles.yaml')}: {show(bid)} has phases, so {', '.join(extra)} belong "
                                     f"in battles/{show(bid)}.yaml alone")
                 doc = self.load(own, "battle")
+                if isinstance(doc, dict) and isinstance(bid, str):
+                    self.dated[bid] = doc
                 if doc is MISSING:
                     problems.append(f"{own}: is missing, and {show(bid)} has phases")
                 elif (isinstance(doc, (dict, list)) or doc) and not same(get(doc, "id", MISSING), bid):

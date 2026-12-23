@@ -1,6 +1,6 @@
 """The form of `battles/<battle id>.yaml`, the plan of one battle with phases, in the shape of
 scripts/plan-schemas/battle.schema.json. New here are `ground.water`, true where the field rests on water and the
-battle has a ground file, and the claims of each figure of `card.sides` (story/forms/plan.py)."""
+battle has a ground file, the claims of each figure of `card.sides` (story/forms/plan.py), and `prelude`."""
 
 import re
 from typing import Annotated, ClassVar
@@ -123,6 +123,8 @@ class BattlePlan(Form):
     id: BattleId
     name: Text
     date: Text
+    # what the days before the first phase hold, where it is no fighting: story/leadpage.py
+    prelude: Text | None = None
     sources: Annotated[list[Source], Field(min_length=1)]
     ground: Ground
     sides: Entries[BattleSide]

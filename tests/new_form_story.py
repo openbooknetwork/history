@@ -404,6 +404,7 @@ def fresh():
             "id": "tannenberg-1914",
             "name": "Tannenberg",
             "date": "26–30 August 1914",
+            "prelude": "Two days of marches before the ring closes on 28 August.",
             "sources": [{"file": ".wikipedia/Tannenberg.wiki", "gives": "Both sides.", "claims": ["020.1"]}],
             "ground": {"field": "Woods and lakes.", "front": "From north to south.", "water": True},
             "sides": [

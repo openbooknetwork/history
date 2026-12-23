@@ -132,7 +132,8 @@ battle out from the plan, and the battle auditor judges the result by it.
 2. **Order of battle.** List each side's units from one flank to the other: the type, the commander, the strength. A
    strength no source gives is `unknown`.
 3. **Phases.** Split the battle into the count of phases the brief gives it. For each phase say where each unit
-   stands as it opens, what moves, and what the phase decides.
+   stands as it opens, what moves, and what the phase decides. The first phase opens where the battle's fighting
+   starts. Where the battle's `date` or its lead page opens days before that, say what those days hold in `prelude`.
 4. **Basis.** Mark each place, movement and measure `sourced` with the id of its claim, or `reconstruction` with what
    you rest it on: the usual order of that army, the ground, or the phase after it. A unit or a movement that nothing
    sourced leads to stays out of the plan.
@@ -147,9 +148,27 @@ battle out from the plan, and the battle auditor judges the result by it.
   rules. With its ruling `no-phases` the battle keeps a card alone, which the section coordinator writes, and your
   task is done.
 - Where more than half of a phase is reconstruction, say so in your report: the overseer decides.
+- The page that holds the battle's card, its lead page, tells nothing after the day your first phase page opens: "A
+  battle with phase pages" in `agents/text.md`. Where the check lists a date the lead page tells after that day, move
+  what it tells to the phase page it belongs to and cut it from the lead page's `tells` in `pages.yaml` and its
+  `account` in `text.yaml`. These two fields are the only parts of the section's plan you change. Where the later
+  event is no part of your battle, cut nothing and say so in your report: the page list is then wrong, and the
+  overseer rules.
+- Where the check says the battle is dated from days before your first phase page opens, or that the lead page tells
+  such days, no phase page holds them. What the claims say of those days decides:
+  - They hold fighting of the battle: open your first phase page on the day that fighting starts, and move it there
+    from the lead page. Where the brief's count has room, give it a phase page of its own. The count stays the
+    brief's.
+  - They hold no fighting of the battle, such as a march, a landing, a council, a bombardment before the infantry
+    moves, or another fight that is no part of your battle: say what they hold in one sentence in `prelude`, a field
+    of your plan after `date`. A siege dated from the landing is such a battle. Where the sources date the battle
+    from its first fighting, date it from your first phase as well.
+  A new `date` alone never mends a lead page that tells fighting of the battle: the fact checker reads the page. The
+  card's date follows the plan's; in a built story say in your report that the card's translations are then stale.
 - You do not search for sources: a fact the claims lack goes into your report.
-- Write only the battle's plan file, its ground file, the entries of its phase pages in `pages.yaml`, its card, and
-  your asks.
+- Write only the battle's plan file, its ground file, the entries of its phase pages in `pages.yaml`, its card,
+  your asks, and of the lead page its `tells` in `pages.yaml` and its `account` in `text.yaml`, where the check
+  names them.
 
 ## Done
 

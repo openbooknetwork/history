@@ -8,6 +8,7 @@ from story.reviews import digest
 from story.rulings import Rulings
 
 from story.fullplan import about, card_lacks, schema_lacks
+from story.leadpage import accounts_of, early, late
 
 
 class BattlePlan:
@@ -42,6 +43,20 @@ class BattlePlan:
             return []
         own = [page for page in data if isinstance(page, dict) and page.get("phase_of") == self.battle]
         return [lack.replace("pages.yaml", "pages.yaml, a phase page", 1) for lack in schema_lacks("pages", own)]
+
+    def lead_lacks(self):
+        """Each date the battle's lead page tells after its first phase opens, a line each, and a line where days
+        before that opening may hold the battle's fighting and the plan gives no `prelude`. The check of the plan's
+        own task reads it, and the build does not: a story planned before the rule keeps its plan whole."""
+        if not self.phased:
+            return []
+        text, problem = read_json_yaml(self.list.folder / "text.yaml") \
+            if (self.list.folder / "text.yaml").is_file() else (None, None)
+        accounts = {} if problem else accounts_of(text)
+        plan, problem = read_json_yaml(self.file) if self.file.is_file() else (None, None)
+        plan = plan if isinstance(plan, dict) and not problem else {}
+        return late(self.list.pages, accounts, self.battle) \
+            + early(self.list.pages, accounts, self.battle, plan.get("date"), plan.get("prelude"))
 
     def lacks(self, list_lacks, ids, design):
         """What the plan lacks, a line each: nothing where it is whole, or where the battle has no phases any more.

@@ -74,6 +74,10 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
   The sides are the camps of the battle, as "Battle cards" says: allies on sides of their own, allied states merged
   into one name, or a figure or a commander with the wrong force is a fault.
 - **Dates.** Each page's `when` and `date` agree with its claims.
+- **Lead pages.** The page that holds the card of a battle with phases tells no fighting of that battle: its `tells`
+  and `account` stop where the first phase page opens, give or take a day. Where the battle's plan has a `prelude`,
+  the claims bear out what it says those days hold, and that it is no fighting of that battle. A fault here is a
+  failure of the battle's plan.
 
 ## Limits
 

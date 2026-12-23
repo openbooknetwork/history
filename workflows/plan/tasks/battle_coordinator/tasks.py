@@ -59,7 +59,8 @@ class WriteBattlePlan(Producer, StoryTask):
         design, _ = MapDesign(self.story).read()
         list_lacks = section_list_lacks(self.page_lists, self.section)
         design = design if isinstance(design, dict) else {}
-        lacks = BattlePlan(self.story, pages, self.battle).lacks(list_lacks, ids, design)
+        plan = BattlePlan(self.story, pages, self.battle)
+        lacks = plan.lacks(list_lacks, ids, design) + plan.lead_lacks()
         if lacks:
             short = tally(lacks, (r" `[^`]*`|(?<=the id) [0-9.]+", ""))
             message = f"the plan of the battle {self.battle} lacks: {short}"

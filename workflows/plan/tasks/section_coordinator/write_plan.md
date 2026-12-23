@@ -157,10 +157,12 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
    no note on the map: where a page needs a note on such a place, give that page a marker id of its own in
    `pages.yaml`. For each page fix its frame, and its zones, routes and markers, from the map design. A `bbox` is
    west, south, east, north, inside the design's `extent`. A page shows a zone only where a span of the zone's
-   `stands` meets the days of the page, from its `when` to its `until`. Give each route and marker its basis. A
-   `reconstruction` says in `why` what it is inferred from, and what no source leads to stays off the map. Give each
-   route the passage that gives its stations, by its author and its place in the work. A marker's `name` and each
-   station of a route is written in a form of `names.yaml`.
+   `stands` meets the days of the page, from its `when` to its `until`. A page lists every zone of the design
+   that stands on its `when` and has land in its frame, on any screen, or another zone of its family; or names the
+   zone under `bare` with the reason, `bare: { <zone id>: "<why the page leaves its land bare>" }`. Give each route
+   and marker its basis. A `reconstruction` says in `why` what it is inferred from, and what no source leads to
+   stays off the map. Give each route the passage that gives its stations, by its author and its place in the
+   work. A marker's `name` and each station of a route is written in a form of `names.yaml`.
 4. **Battles.** A battle with phases is planned by its own task: its entry in `battles.yaml` has `id`, `page` and
    `phases: true` alone, and you write no phase page. The `account` of the page that holds its card leads into the
    battle and stops where the fighting starts: the course, the result and the losses are the phase pages'. Where
@@ -182,6 +184,12 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
 - Where the names lack a place or a name of your `introduces`, the map design lacks a zone for your page's days,
   sets a tally your pages cannot count or has an `extent` too small for a page, or the brief's two dates do not fit
   the sources, and the earlier file is the one at fault, write an ask.
+- The check asks a page for a zone with land in its frame. Three asks answer such a line, and the line names
+  the one that fits. To the zone planner, where the zone's rough shape is too large and its land does not reach
+  the frame. To the map architect, where the land is drawn and the zone should not stand on the page's day. To
+  the map architect too, where the design does not give the zone to your page: then do not list it, since the
+  check refuses a zone the design does not give. Where the land is there and the page leaves it bare on purpose,
+  write no ask: name the zone under `bare` with the reason.
 - A battle coordinator may ask you for the `bbox` of its battle's page, where its card lies outside it: your task
   `answer-plan-asks` then asks for the answer.
 - A battle with phases that the overseer rules `no-phases`, since no file gives the positions of both sides, keeps

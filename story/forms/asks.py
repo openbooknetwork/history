@@ -3,8 +3,8 @@ file asks the owner of an earlier one, where a line of its validation is a fault
 
     asks:
       - line: "P3 masurian-lakes-1914"     # the key of the line, as the task's context gives it under `ask`
-        to: overseer                       # overseer, names, map-architect or section-coordinator: the
-                                           # role the context names
+        to: overseer                       # overseer, names, map-architect, zone-planner or
+                                           # section-coordinator: the role the context names
         file: brief.yaml                   # the earlier file
         entry: "the section 020"           # the entry of it that is wrong
         says: "The brief gives 020 no battle of the lakes, and two sources place it there."
@@ -25,7 +25,7 @@ from pydantic import ConfigDict, Field
 
 from story.forms.base import Entries, Form, Text, one_of
 
-ROLES = ("overseer", "names", "map-architect", "section-coordinator")
+ROLES = ("overseer", "names", "map-architect", "zone-planner", "section-coordinator")
 RULINGS = ("stands", "changed", "outline")
 
 

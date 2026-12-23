@@ -14,6 +14,8 @@ none of their own.
   they quote, in the files they name.
 - `map.yaml` in each `content/<story>/.plan/<number>-<section id>/`: the zones each page lists, and its frame.
 - `content/<story>/.plan/names.yaml`, for each zone's name, and `content/<story>/.plan/rules.md`.
+- `content/<story>/.plan/rough-zones.yaml`, where it is written: the zone planner's rough borders, each with its
+  `basis`. They are notes. Draw each zone anew, as steps 1 to 5 say.
 - The format of every file you write, and the library you draw with:
 
   ```

@@ -1,16 +1,22 @@
 """The rules of story.rules, one by one: for each rule of the spec a story that breaks it and gets its line. The
 story of tests/new_form_story.py keeps every rule and gets none."""
 
+import json
 import shutil
 
 import pytest
 import yaml
 
 from story import rules
-from story.forms.files import OLD, PLANNED_BEFORE_N6, UNDATED, old_form
+from story.asks import ASKED
+from story.forms.base import read_data
+from story.forms.files import OLD, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, UNDATED, Files, old_form
+from story.forms.rough import Rough, closed
+from story.rules import plan as plan_rules
 from story.rules.plan import wikipedia_alone
+from story.shapes import Shapes
 from tests.new_form_story import BATTLE as FOUGHT
-from tests.new_form_story import NO_PHASES, build, card_alone, dump, unplanned
+from tests.new_form_story import NO_PHASES, build, card_alone, dump, island, marked, unplanned, zone
 from workflows.outline.sources import bot_wall
 
 BRIEF, MD, SOURCES, SOURCES_MD, RULINGS = (
@@ -18,6 +24,7 @@ BRIEF, MD, SOURCES, SOURCES_MD, RULINGS = (
 )
 P010, P020 = ".plan/010-the-march", ".plan/020-the-battle"
 BATTLE, NAMES, DESIGN = f"{P020}/battles/tannenberg-1914.yaml", ".plan/names.yaml", ".plan/map-design.yaml"
+ROUGH, MAP_020 = ".plan/rough-zones.yaml", f"{P020}/map.yaml"
 S020, B020 = {"section": "020"}, {"section": "020", "battle": "tannenberg-1914"}
 
 
@@ -27,9 +34,9 @@ def every(story):
 
 
 def test_the_whole_story_gets_no_line(tmp_path):
-    """The input that keeps each rule: fifteen runs of the twelve validations, no line and no file missing."""
+    """The input that keeps each rule: sixteen runs of the thirteen validations, no line and no file missing."""
     found = every(build(tmp_path))
-    assert len(found) == 15 and len(rules.VALIDATIONS) == 12
+    assert len(found) == 16 and len(rules.VALIDATIONS) == 13
     assert {key: one.lines for key, one in found.items() if one.lines or one.unwritten} == {}
     assert found[("battle-plan", "020", "tannenberg-1914")].notes == (
         "battles/tannenberg-1914.yaml: 1 of the 2 moves of the phase `tannenberg-the-ring` are reconstructions",
@@ -86,6 +93,33 @@ def with_file(path, value="x"):
 
 
 DROP, ADD = object(), object()
+# the frame of every page of the story, on each screen, lies inside this box, and the two rough zones outside it
+FRAME = (17.5, 51.5, 22.5, 56.0)
+GERMANY_LINE = (ROUGH, "lines", "germany-1914")
+RING = island(10.5, 50.5, 16.0, 59.5)["points"]
+
+
+def points(ring):
+    """Each point as a list of its own: a point that stands twice in a file is else written as an alias."""
+    return [list(point) for point in ring]
+
+
+def in_two(first, second):
+    """A change: Germany's rough shape as a part of two lines, each with the points given."""
+    line = {"basis": "x", "sure": "guess"}
+    return both(
+        put(ROUGH, "lines", "west", {**line, "points": points(first)}),
+        put(ROUGH, "lines", "east", {**line, "points": points(second)}),
+        put(ROUGH, "zones", "germany-1914", "parts", [["west", "east"]]),
+    )
+
+
+def drawing(west, south, east, north):
+    """A zone's drawing: a box."""
+    ring = [[west, south], [east, south], [east, north], [west, north], [west, south]]
+    return json.dumps({"type": "Feature", "properties": {}, "geometry": {"type": "Polygon", "coordinates": [ring]}})
+
+
 SIDE = (f"{P020}/battles.yaml", 1, "sides", 0)
 FIRST_020 = (SOURCES, "dates", "020", "first", "sources", 0)
 DATES_010 = {"first": {"opens": "x", "sources": []}, "last": {"opens": "x", "sources": []}}
@@ -577,6 +611,164 @@ CASES = [
         "`germany-1914` only on the pages the map design gives it",
     ),
     (
+        "M6",
+        "rough-zones",
+        {},
+        put(ROUGH, "zones", "russia-1914", DROP),
+        "rough-zones.yaml: an entry for the zone `russia-1914` of the map design, drawn from its `land` and `basis`, "
+        'with `design: "',
+    ),
+    (
+        "M6",
+        "rough-zones",
+        {},
+        put(DESIGN, "zones", 0, "land", "Its land after the war."),
+        "rough-zones.yaml: `germany-1914` drawn again from its `land` and `basis` as they stand in the map design, "
+        'with `design: "',
+    ),
+    (
+        "M6",
+        "rough-zones",
+        {},
+        put(ROUGH, "zones", "poland-1914", {"design": "00000000", "parts": [["russia-1914"]]}),
+        "no entry for `poland-1914`, which is no zone of the map design",
+    ),
+    (
+        "M6",
+        "rough-zones",
+        {},
+        put(DESIGN, "zones", 1, "shared", "russia-1914"),
+        "no entry for `russia-1914`, which has its drawing by `shared` or `same_as`",
+    ),
+    ("M8", "rough-zones", {}, put(*GERMANY_LINE, "points", [[11.0, 51.0]]), "`points` with 2 or more for the line"),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(*GERMANY_LINE, "points", 0, [51.0, 11.0, 0.0]),
+        "`points[0]` with 2 at most for the line `germany-1914`",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(*GERMANY_LINE, "points", 1, [11.875, 49.5]),
+        "each point as [lng, lat] inside the `extent` of the map design, [10.0, 50.0, 30.0, 60.0], and it has "
+        "[11.875, 49.5]: a point beyond the map goes on the map's edge, for the line `germany-1914`",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(*GERMANY_LINE, "points", points([*RING[:16:2], RING[0]])),
+        "16 points or more in its largest part, and it has 8: 8 more where its border turns, for the zone "
+        "`germany-1914`",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        in_two(RING[:9], [*RING[8:], RING[3]]),
+        "`west` split into two lines at [14.625, 50.5], where `east` ends: a line is used whole, and the part takes "
+        "the half it needs, for the part 1 of the zone `germany-1914`",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        in_two(RING[:9], [*RING[8:-1], [10.6, 50.5]]),
+        "the same two numbers in both lines: `west` ends at [10.5, 50.5] and `east` at [10.6, 50.5], 0.10 degree "
+        "apart, for the part 1",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        in_two(RING[:9], RING[8:12]),
+        "a line that ends at [10.5, 50.5], where `west` ends and no other line of the part does, for the part 1",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(*GERMANY_LINE, "points", points([*RING[:-1], [10.6, 50.5]])),
+        "the last point of `germany-1914` as its first, in the same two numbers: it begins at [10.5, 50.5] and ends "
+        "at [10.6, 50.5], 0.10 degree apart, for the part 1",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        both(
+            in_two(RING[:9], RING[8:]),
+            put(ROUGH, "lines", "across", {"basis": "x", "sure": "guess", "points": points([RING[0], RING[8]])}),
+            put(ROUGH, "zones", "germany-1914", "parts", [["west", "east", "across"]]),
+        ),
+        "two lines that end at [10.5, 50.5], and 3 do, `across`, `east`, `west`: take out the one that is no edge of "
+        "this part, for the part 1",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(ROUGH, "zones", "germany-1914", "parts", [["germany-1914", "russia-1914"]]),
+        "one loop, and its lines make two: a part of their own for `russia-1914`, for the part 1 of the zone",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(ROUGH, "zones", "germany-1914", "parts", [["the-oder"]]),
+        "a line of `lines`, in place of `the-oder`, for the part 1 of the zone `germany-1914`",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(ROUGH, "zones", "germany-1914", "parts", [["germany-1914", "germany-1914"]]),
+        "`germany-1914` once, and it is there 2 times, for the part 1",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(*GERMANY_LINE, "points", 5, list(RING[2])),
+        "each point once, and [13.25, 50.5] is there twice: the outline touches itself, for the part 1",
+    ),
+    (
+        "M8",
+        "rough-zones",
+        {},
+        put(*GERMANY_LINE, "points", 2, [13.25, 59.9]),
+        "an outline that does not cross itself: move a point of [11.875, 50.5] to [13.25, 59.9], which crosses "
+        "[13.25, 59.5] to [11.875, 59.5], for the part 1 of the zone `germany-1914`",
+    ),
+    (
+        "M9",
+        "rough-zones",
+        {},
+        put(ROUGH, "lines", "russia-1914", island(15.0, 50.5, 29.5, 59.5)),
+        "`over: [russia-1914]` for the zone `germany-1914`, where the map design lays its `land` on or inside that "
+        "of `russia-1914`; else one line for their border, named by both, in place of the two that cross: they "
+        "share 18% of `germany-1914`, around [15.5, 55.0], and both stand on one day",
+    ),
+    (
+        "M9",
+        "rough-zones",
+        {},
+        put(ROUGH, "zones", "russia-1914", "over", ["poland-1914"]),
+        "another zone with an entry under `over`, in place of `poland-1914`, for the zone `russia-1914`",
+    ),
+    (
+        "M7",
+        "plan",
+        S020,
+        put(*GERMANY_LINE, island(*FRAME)),
+        "map.yaml: `germany-1914` under `zones`, or under `bare` with the reason, or an ask to the zone planner where "
+        "its land does not reach the frame: it stands on 1914-09-10 and its rough shape (a guess) holds 100.0% of a "
+        "laptop, bare, for the page `after`",
+    ),
+    (
         "S1",
         "plan",
         S020,
@@ -782,7 +974,7 @@ def test_a_story_that_breaks_a_rule_gets_its_line(tmp_path, rule, name, params, 
 
 def test_every_rule_of_the_spec_has_a_case():
     ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 30)] + [f"P{n}" for n in range(1, 7)]
-    ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 6)]
+    ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 10)]
     ids += [f"S{n}" for n in range(1, 9)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {
         "O10": "dropped: it refuses right data (the design's review, B1)",
@@ -870,6 +1062,8 @@ def test_the_lines_that_may_be_asked_name_their_owner(tmp_path):
         "N3": ("names", "N3 Vigneulles"),
         "M4": ("map-architect", "M4 the-end"),
         "M5": ("map-architect", "M5 after"),
+        # the box of `the-end`, wide enough for M4, shows Germany's rough shape, and the page does not list it
+        "M7": ("zone-planner", "M7 germany-1914 the-end"),
         "B4": ("overseer", "B4 tannenberg-1914"),
         "S4": ("overseer", "S4 020.3"),
         "S6": ("section-coordinator", "S6 tannenberg-1914"),
@@ -878,7 +1072,306 @@ def test_the_lines_that_may_be_asked_name_their_owner(tmp_path):
     (tmp_path / "alone").mkdir()
     alone = build(tmp_path / "alone", put("shared/battles/lakes-1914/battle.yaml", "lnglat", [25.0, 54.0]))
     assert [(fault.rule, fault.ask) for fault in rules.run("plan", alone, **S020).faults] == [("S6", None)]
-    assert sorted(rules.run("plan", story, **S020).asked) == ["map-architect", "names", "overseer"]
+    assert sorted(rules.run("plan", story, **S020).asked) == ["map-architect", "names", "overseer", "zone-planner"]
+    # a role a line names has an answer task only where story.asks lists it for the validation
+    assert set(rules.run("plan", story, **S020).asked) <= set(ASKED["plan"])
+
+
+def m7(story, section="020"):
+    """The lines of M7 for a section: {page: (zone, role, line)}."""
+    found = rules.run("plan", story, section=section)
+    assert [fault.rule for fault in found.faults if fault.rule != "M7"] == [], found.lines
+    assert all(fault.key == f"M7 {fault.key.split()[1]} {fault.key.split()[2]}" for fault in found.faults)
+    return {fault.key.split()[2]: (fault.key.split()[1], fault.ask, fault.line) for fault in found.faults}
+
+
+def made(tmp_path, name, *changes):
+    (tmp_path / name).mkdir()
+    return build(tmp_path / name, both(*changes))
+
+
+IN_FRAME = put(*GERMANY_LINE, island(*FRAME))
+
+
+def test_a_page_is_asked_for_each_zone_with_land_in_its_frame(tmp_path):
+    """M7: a zone that stands on the page's day and has land in its frame is asked of each page that does not
+    list it. The line goes to the zone planner where the shape is its rough one, to the map architect where a
+    drawing gives it, and to the map architect, in other words, where the design does not give the zone to the
+    page: listing it there would break C48."""
+    rough = m7(made(tmp_path, "rough", IN_FRAME))
+    assert {page: got[:2] for page, got in rough.items()} == {
+        page: ("germany-1914", "zone-planner") for page in ("the-lakes", "after", "the-end")
+    }
+    assert "an ask to the zone planner where its land does not reach the frame" in rough["after"][2]
+    assert "its rough shape (a guess) holds 100.0% of a laptop, bare, for the page `after`" in rough["after"][2]
+
+    drawn = m7(made(tmp_path, "drawn", with_file("shared/zones/germany-1914.geojson", drawing(*FRAME))))
+    assert {got[:2] for got in drawn.values()} == {("germany-1914", "map-architect")} and len(drawn) == 3
+    assert "under `bare` with the reason, or an ask to the map architect where it does not stand on that day: " in (
+        drawn["after"][2]
+    )
+    assert "it stands on 1914-09-10 and holds 100.0% of a laptop, bare, for the page `after`" in drawn["after"][2]
+
+    kept = made(tmp_path, "kept", IN_FRAME, put(DESIGN, "zones", 0, "pages", {"020": ["tannenberg"]}))
+    assert {page: got[:2] for page, got in m7(kept).items()} == {
+        page: ("germany-1914", "map-architect") for page in ("the-lakes", "after", "the-end")
+    }
+    assert m7(kept)["after"][2] == (
+        "map.yaml: `germany-1914` under `bare` with the reason, or an ask to the map architect, who does not give it "
+        "to this page: it stands on 1914-09-10 and its rough shape (a guess) holds 100.0% of a laptop, bare, for the "
+        "page `after`"
+    )
+    assert sorted(rules.run("plan", kept, **S020).asked) == ["map-architect"]
+    assert rules.run("plan", made(tmp_path, "asked", IN_FRAME), **S020).asked == ["zone-planner"]
+
+
+def test_a_page_answers_by_its_zones_a_zone_of_the_family_or_bare(tmp_path):
+    """M7: the page lists the zone, or another zone of its family, or names a zone of the family under `bare`."""
+    later = {**zone("germany-1915", "germany"), "stands": [{"from": "1915"}]}
+    later_shape = put(ROUGH, "zones", "germany-1915", {"design": marked(later), "parts": [["russia-1914"]]})
+    story = made(
+        tmp_path,
+        "answers",
+        IN_FRAME,
+        put(DESIGN, "zones", ADD, later),
+        later_shape,
+        put(MAP_020, "the-lakes", "zones", ["germany-1914"]),
+        put(MAP_020, "after", "zones", ["germany-1915"]),
+        put(MAP_020, "the-end", "bare", {"germany-1915": "The page shows the lakes alone."}),
+    )
+    # `germany-1915` does not stand in 1914, so M2 speaks of the page that lists it, and M7 of none
+    found = rules.run("plan", story, **S020)
+    assert [fault.rule for fault in found.faults] == ["M2"], found.lines
+
+
+def test_a_page_is_judged_alone_and_on_its_day(tmp_path):
+    """M7: the line of a page is the same whatever the pages beside it list, the first page of a section gets
+    one with no page before it, and a zone that does not stand on the page's `when` is not asked. `until` is
+    not read: `the-road` tells days to 15 August, and a zone that stands from 12 August is not asked of it."""
+    alone = m7(made(tmp_path, "alone", IN_FRAME))
+    beside = m7(made(tmp_path, "beside", IN_FRAME, put(MAP_020, "the-lakes", "zones", ["germany-1914"])))
+    assert beside == {page: got for page, got in alone.items() if page != "the-lakes"}
+    first = m7(made(tmp_path, "first", IN_FRAME), "010")
+    assert sorted(first) == ["mobilisation", "the-border"]
+
+    def from_the(day):
+        return put(DESIGN, "zones", 0, "stands", [{"from": day}])
+
+    def redrawn(files):
+        files[ROUGH]["zones"]["germany-1914"]["design"] = marked(files[DESIGN]["zones"][0])
+
+    late = made(tmp_path, "late", IN_FRAME, from_the("1914-09-11"), redrawn, put(MAP_020, "tannenberg", "zones", []))
+    assert sorted(m7(late)) == ["the-end"]
+    unlisted = put(f"{P010}/map.yaml", "the-road", "zones", [])
+    road = made(tmp_path, "road", IN_FRAME, from_the("1914-08-12"), redrawn, unlisted)
+    assert sorted(m7(road, "010")) == ["the-border"]
+
+
+def test_a_drawing_is_read_before_the_rough_shape(tmp_path):
+    """The exact drawing is the last word: where a zone has one, its rough shape is not read. Then a zone with no
+    shape at all gets no line."""
+    far, near = drawing(10.5, 50.5, 16.0, 59.5), drawing(*FRAME)
+    assert m7(made(tmp_path, "far", IN_FRAME, with_file("shared/zones/germany-1914.geojson", far))) == {}
+    assert len(m7(made(tmp_path, "near", with_file("shared/zones/germany-1914.geojson", near)))) == 3
+    # the story's `zones.yaml` names another outline, the design a zone of the book, and the book has the id
+    outline = both(
+        with_file("shared/zones/prussia.geojson", near),
+        with_file("shared/zones.yaml", "germany-1914: {zone: prussia, name: Germany, family: germany}\n"),
+    )
+    assert len(m7(made(tmp_path, "outline", outline))) == 3
+    shared = made(tmp_path, "shared", put(DESIGN, "zones", 0, "shared", "prussia-1914"))
+    book = shared.parent / "shared" / "zones"
+    (book / "prussia-1914").mkdir(parents=True)
+    (book / "prussia-1914" / "zone.geojson").write_text(near)
+    assert len(m7(shared)) == 3
+    files = Files(shared)
+    assert Shapes(files, files.design().value).of("germany-1914")[1] is False
+    assert m7(made(tmp_path, "none", IN_FRAME, put(ROUGH, "zones", "germany-1914", "parts", [["the-oder"]]))) == {}
+
+
+def test_a_zone_that_is_the_same_as_another_takes_its_shape(tmp_path):
+    """A zone with `same_as` has no entry of its own in either file: its shape is the other zone's, the drawing
+    where that zone is drawn and else its rough shape."""
+    same = {"id": "germany-autumn", "family": "germany", "same_as": "germany-1914", "sections": ["010", "020"]}
+    same |= {"years": "1914", "stands": [{"from": "1914-09-01"}]}
+
+    def read(name, *changes):
+        story = made(tmp_path, name, put(DESIGN, "zones", ADD, same), *changes)
+        assert rules.run("map-design", story).lines == [] and rules.run("rough-zones", story).lines == []
+        files = Files(story)
+        shape, rough = Shapes(files, files.design().value).of("germany-autumn")
+        return tuple(float(edge) for edge in shape.box), rough
+
+    assert read("rough", IN_FRAME) == (FRAME, True)
+    assert read("drawn", with_file("shared/zones/germany-1914.geojson", drawing(*FRAME))) == (FRAME, False)
+
+
+def test_a_zone_with_a_part_that_does_not_close_has_no_shape():
+    """M8: half a shape would hide the rest of the zone's land from M7, so a zone one of whose parts is open has
+    no rings at all, and the open part has its lines."""
+    line = {"basis": "x", "sure": "sure"}
+    lines = {"whole": {**line, "points": points(RING)}, "open": {**line, "points": points(RING[:9])}}
+    zones = {"germany-1914": {"design": "x", "parts": [["whole"], ["open"]]}}
+    read = read_data(Rough, {"lines": lines, "zones": zones}, "rough-zones.yaml")
+    assert read.faults == ()
+    found, faults = closed(read.value, (10, 50, 30, 60))
+    assert found == {} and {fault.rule for fault in faults} == {"M8"} and len(faults) == 2
+
+
+def test_land_under_a_listed_zone_is_not_bare(tmp_path):
+    """M7, cover: a point that a zone the page lists holds counts for no other zone, since the page colours it.
+    Russia's shape holds the whole frame and Germany's the same land: a page that lists Russia is asked for
+    nothing, and a page that lists neither is asked for both families."""
+    covered = made(
+        tmp_path,
+        "covered",
+        IN_FRAME,
+        put(ROUGH, "lines", "russia-1914", island(*FRAME)),
+        put(MAP_020, "after", "zones", ["russia-1914"]),
+    )
+    found = rules.run("plan", covered, **S020)
+    assert sorted(fault.key for fault in found.faults) == [
+        "M7 germany-1914 the-end",
+        "M7 germany-1914 the-lakes",
+        "M7 russia-1914 the-end",
+        "M7 russia-1914 the-lakes",
+    ]
+    # a patch that holds one point of a screen's grid at most is no land: the rule speaks from 0.2% of a screen
+    patch = made(tmp_path, "patch", put(*GERMANY_LINE, island(19.9, 53.9, 19.95, 53.95)))
+    assert m7(patch) == {}
+
+
+def test_a_family_gets_one_line_a_page(tmp_path):
+    """M7: two zones of one family with land in the frame give one line, for the first in the design's order."""
+    second = zone("germany-east-1914", "germany")
+    story = made(
+        tmp_path,
+        "two",
+        IN_FRAME,
+        put(DESIGN, "zones", ADD, second),
+        put(ROUGH, "lines", "germany-east-1914", island(19.5, 53.2, 20.5, 54.2)),
+        put(ROUGH, "zones", "germany-east-1914", {"design": marked(second), "parts": [["germany-east-1914"]]}),
+    )
+    assert {page: got[0] for page, got in m7(story).items()} == {
+        page: "germany-1914" for page in ("the-lakes", "after", "the-end")
+    }
+
+
+def test_a_story_planned_before_the_rule_is_not_asked(tmp_path):
+    """No built story is opened again: a story of PLANNED_BEFORE_M7 gets no line of M7, and none for rough zones
+    it never had or has in any form."""
+    assert PLANNED_BEFORE_M7 == PLANNED_BEFORE_N6
+    story = made(tmp_path, "new", IN_FRAME, put(ROUGH, "zones", "russia-1914", DROP))
+    assert len(m7(story)) == 3 and len(rules.run("rough-zones", story).faults) == 1
+    before = story.with_name("ww1-south-1914-1918")
+    shutil.copytree(story, before)
+    assert rules.run("plan", before, **S020).lines == [] and rules.run("rough-zones", before).lines == []
+    (before / ROUGH).unlink()
+    found = rules.run("rough-zones", before)
+    assert found.lines == [] and found.unwritten is None
+
+
+def test_the_lines_of_a_part_close_in_any_order_and_direction(tmp_path):
+    """M8: a part is a set of lines joined by their end points alone, so the same lines in any order, each in
+    either direction, close into the same ring."""
+    ring = RING[:-1]
+    cuts = [ring[0:5], ring[4:9], ring[8:13], [*ring[12:], ring[0]]]
+
+    def rings(order, turned):
+        lines = {
+            f"line-{place}": {"basis": "x", "sure": "sure", "points": cuts[place][:: -1 if place in turned else 1]}
+            for place in range(4)
+        }
+        zones = {"germany-1914": {"design": "x", "parts": [[f"line-{place}" for place in order]]}}
+        read = read_data(Rough, {"lines": lines, "zones": zones}, "rough-zones.yaml")
+        assert read.faults == ()
+        found, faults = closed(read.value, (10, 50, 30, 60))
+        assert faults == []
+        return found
+
+    first = rings((0, 1, 2, 3), ())
+    assert first == {"germany-1914": [[tuple(point) for point in ring]]}
+    others = (((3, 1, 0, 2), ()), ((0, 1, 2, 3), (1, 2)), ((2, 0, 3, 1), (0, 3)), ((1, 0, 3, 2), (0, 1, 2, 3)))
+    for order, turned in others:
+        assert rings(order, turned) == first, (order, turned)
+
+
+def test_two_zones_that_overlap_are_told_apart_or_laid_over(tmp_path):
+    """M9: `over` answers it, zones of one family and zones that share no day are not held, and a zone far
+    smaller than the map is held: the grid lies over the smaller zone's own box."""
+    overlap = put(ROUGH, "lines", "russia-1914", island(15.0, 50.5, 29.5, 59.5))
+
+    def lines(name, *changes):
+        return [fault.rule for fault in rules.run("rough-zones", made(tmp_path, name, *changes)).faults]
+
+    assert lines("overlap", overlap) == ["M9"]
+    assert lines("over", overlap, put(ROUGH, "zones", "germany-1914", "over", ["russia-1914"])) == []
+    assert lines("under", overlap, put(ROUGH, "zones", "russia-1914", "over", ["germany-1914"])) == []
+
+    def redrawn(files):
+        for place, entry in enumerate(files[DESIGN]["zones"]):
+            files[ROUGH]["zones"][entry["id"]]["design"] = marked(entry)
+
+    assert lines("family", overlap, put(DESIGN, "zones", 1, "family", "germany"), redrawn) == []
+    spans = both(
+        put(DESIGN, "zones", 0, "stands", [{"from": "1914", "to": "1914-08-31"}]),
+        put(DESIGN, "zones", 1, "stands", [{"from": "1914-09-01"}]),
+    )
+    assert lines("days", overlap, spans, redrawn) == []
+    # a town of 0.02 by 0.02 degree inside Germany: no point of a grid over the map would fall in it
+    town = put(ROUGH, "lines", "russia-1914", island(12.0, 55.0, 12.02, 55.02))
+    found = rules.run("rough-zones", made(tmp_path, "town", town))
+    assert [fault.rule for fault in found.faults] == ["M9"] and "100% of `russia-1914`" in found.lines[0]
+
+
+SOUTH_STORY = "ww1-south-1914-1918"
+# the eight zones that the pages of the South story lacked when its pages were built, by page
+EIGHT = {
+    "010": {"kolubara": ["montenegro-1914"], "the-drina": ["montenegro-1914"]},
+    "030": {"bulgaria-joins": ["italy-1914"], "the-morava": ["austria-hungary-1914"]},
+    "040": {"the-great-retreat": ["bulgaria-1914"], "mojkovac": ["italy-1914", "greece-1914"]},
+    "050": {"florina": ["albania-1915"]},
+}
+# what the rule still asks of the story as it stands: three zones the design does not give the page, and two
+STANDS = {
+    ("war-on-serbia", "italy-1914"),
+    ("bulgaria-joins", "albania-1915"),
+    ("ovce-pole", "albania-1915"),
+    ("the-great-retreat", "italy-1914"),
+    ("greece-joins-the-allies", "austria-hungary-occupied-1916"),
+}
+
+
+def test_the_rule_names_the_eight_zones_the_south_story_lacked(tmp_path):
+    """M7 on the plan of the South story with its drawings, under a name that is not of PLANNED_BEFORE_M7: the
+    plan as it stands gets five lines, and with the eight zones of its late fix taken off again it gets those
+    eight too, each on its own page, with no page built."""
+    from story.disk import ROOT
+
+    real = ROOT / "content" / SOUTH_STORY
+    if not (real / ".plan" / "map-design.yaml").is_file() or not (real / "shared" / "zones").is_dir():
+        pytest.skip("the South story is not in content/")
+
+    def asked(name, lacking):
+        story = tmp_path / name / "content" / "south"
+        shutil.copytree(real / ".plan", story / ".plan")
+        shutil.copytree(real / "shared", story / "shared", ignore=shutil.ignore_patterns("battles", "images*"))
+        (story.parent / "shared").symlink_to(real.parent / "shared")
+        files, got = Files(story), set()
+        for section in files.sections():
+            file = files.plan_file(section, "map")
+            plan = yaml.safe_load(file.read_text())
+            for page, zones in lacking.get(section, {}).items():
+                assert set(zones) <= set(plan[page]["zones"]), page
+                plan[page]["zones"] = [name for name in plan[page]["zones"] if name not in zones]
+            file.write_text(dump(plan))
+            for fault in plan_rules.no_land_is_left_bare(Files(story), section):
+                got.add((fault.key.split()[2], fault.key.split()[1]))
+        return got
+
+    assert asked("stands", {}) == STANDS
+    lacked = {(page, name) for pages in EIGHT.values() for page, zones in pages.items() for name in zones}
+    assert asked("lacked", EIGHT) == STANDS | lacked and len(lacked) == 8
 
 
 def test_an_introduction_is_held_against_the_names(tmp_path):

@@ -1,6 +1,8 @@
 """plan_check prints what the validations of the early workflows say, for a story of the new form, and no longer
 holds its own copy of the two rules that moved to them (F10). For a story of the old form it prints what it did."""
 
+import json
+
 import pytest
 
 from story.validators import common, plan_check
@@ -103,6 +105,35 @@ def test_a_story_with_a_brief_alone_is_judged(told):
 
     code, lines, _ = told(brief_alone, settle=False)
     assert code in (0, 1) and lines
+
+
+def drawn_and_left_bare(files):
+    """Germany is drawn over the frame of every page of 020, and the page `after` does not list it, between two
+    pages that do."""
+    ring = [[17.5, 51.5], [22.5, 51.5], [22.5, 56.0], [17.5, 56.0], [17.5, 51.5]]
+    files["shared/zones/germany-1914.geojson"] = json.dumps(
+        {"type": "Feature", "properties": {}, "geometry": {"type": "Polygon", "coordinates": [ring]}}
+    )
+    for page in ("the-lakes", "the-end"):
+        files[".plan/020-the-battle/map.yaml"][page]["zones"] = ["germany-1914"]
+
+
+def test_land_left_bare_is_said_once_by_the_rule_that_holds_the_story(told):
+    """A story with a map design is held by M7 of the validation `plan`, and the older check, which holds a page
+    against its neighbours, says nothing of it: one fault would else be two lines with two remedies. A story with
+    no map design has no M7, so it keeps the older check, whatever its name."""
+    code, lines, _ = told(drawn_and_left_bare, "020")
+    assert code == 1 and not [line for line in lines if "leaves bare" in line], lines
+    (said,) = [line for line in lines if "for the page `after`" in line]
+    assert "`germany-1914` under `zones`, or under `bare` with the reason" in said
+
+    def no_design(files):
+        drawn_and_left_bare(files)
+        files[".plan/map-design.yaml"] = None
+
+    code, lines, _ = told(no_design, "020", settle=False)
+    (said,) = [line for line in lines if "leaves bare" in line]
+    assert code == 1 and "map.yaml: after leaves bare" in said and "land that germany-1914 colours on" in said
 
 
 def test_a_story_of_the_old_form_gets_no_line_of_the_validations():

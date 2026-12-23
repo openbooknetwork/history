@@ -26,6 +26,8 @@ from story.forms.design import Design
 from story.forms.names import Names
 from story.forms.pages import PageList
 from story.forms.plan import Battles, PlanMap, PlanText
+from story.forms.rough import FILE as ROUGH
+from story.forms.rough import Rough, closed
 from story.forms.rulings import Rulings
 from story.forms.sources import SourceMap
 
@@ -56,6 +58,10 @@ PLANNED_BEFORE_N6 = (
     "napoleonic-wars",
     "ww1-south-1914-1918",
 )
+# The stories whose plan was agreed before M7 held each page to the zones that have land in its frame: a built
+# story is not opened again, so they get no line of it, need no rough zones, and keep the check they had, which
+# holds a page against its neighbours (story/validators/plan_check.py).
+PLANNED_BEFORE_M7 = PLANNED_BEFORE_N6
 FETCHED = (".wikipedia", ".references")
 
 
@@ -214,6 +220,17 @@ class Files:
 
     def design(self):
         return self.form(Design, self.plan / "map-design.yaml")
+
+    def rough(self):
+        return self.form(Rough, self.plan / ROUGH)
+
+    def closed(self):
+        """The rough zones as rings, by zone id, and the lines of M8: closed once for all the rules of a
+        validation, which each ask for them."""
+        if "closed" not in self._forms:
+            rough, design = self.rough().value, self.design().value
+            self._forms["closed"] = closed(rough, design.extent if design else None) if rough else ({}, [])
+        return self._forms["closed"]
 
     def map(self, section):
         return self.form(PlanMap, self.plan_file(section, "map"))

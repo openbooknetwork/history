@@ -6,6 +6,7 @@ from story.disk import first, tally
 from story.reviews import depended, reviewer_passed
 from winslow import Producer
 
+from ...constraints import NoLandBare
 from ..base import SectionTask
 from ..map_auditor.tasks import AuditZones
 
@@ -19,7 +20,7 @@ class DrawMaps(Producer, SectionTask):
     content_types = changes.DECLARED["draw-maps"]
     dependencies = AuditZones
     # the section's plan is the plan workflow's: its maps start once it is whole
-    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned)
+    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned, NoLandBare)
 
     def can_check(self):
         # A dependency holds back only a run: the gate waits for the zones' audit.

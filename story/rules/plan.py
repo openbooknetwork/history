@@ -1,5 +1,5 @@
-"""The validations of `plan`: the claims of a section, the names, the map design, the plan of a section and the
-plan of a battle. Rule ids are those of the spec: L, N, M, S and B.
+"""The validations of `plan`: the claims of a section, the names, the map design, the rough zones, the plan of a
+section and the plan of a battle. Rule ids are those of the spec: L, N, M, S and B.
 
 The plan of a section and the plan of a battle give lines on different things, so that two agents are never asked
 for one entry. The section's validation reads the pages that are no phase pages, the three files beside them and
@@ -10,12 +10,16 @@ held by P1, a battle's phases by B4, and its phase pages are its phases (story/b
 the brief's `pages`, and each says its line to the agent that wrote the pages (tests/test_rules.py).
 
 Each line goes to an agent that may write the file it names, or may be asked of the owner of that file: the names
-(N3, N6), the map architect (M2, M4, M5, C47, C48), the overseer (P3, P5, P6, B4, B7, and S4 for a ruling), and the
-section coordinator, for the `bbox` of a page that a card of a battle with phases lies outside (S6).
+(N3, N6), the map architect (M2, M4, M5, C47, C48, and M7 for a zone the design does not give the page or one that
+is drawn), the zone planner (M7, for a zone whose shape is its rough one), the overseer (P3, P5, P6, B4, B7, and S4
+for a ruling), and the section coordinator, for the `bbox` of a page that a card of a battle with phases lies
+outside (S6).
 """
 
 import re
 from pathlib import Path
+
+import numpy as np
 
 from story import markdown
 from story.brief import earlier, moment
@@ -24,16 +28,25 @@ from story.forms.base import Fault
 from story.forms.battle import BattlePlan
 from story.forms.claims import Claims
 from story.forms.design import Design
-from story.forms.files import FETCHED, PLANNED_BEFORE_N6, Files, lines
+from story.forms.files import FETCHED, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, Files, lines
 from story.forms.names import Names
 from story.forms.pages import PageList
+from story.forms.rough import FILE as ROUGH
+from story.forms.rough import Rough, area, digest
 from story.names import named, people_of
 from story.rules import validation
 from story.rules.pre_plan import PAGE_RULES, page_list_form, pages_file
 from story.validators.card_guard import authors, figure_text, places_of
+from story.shapes import Shapes
 from story.validators.names_check import capital, take_words, unwritten, words
+from story.validators.plan_zones import GRID, SHARE, Shape
+from story.validators.view import OffMap, frames
 
 ARCHITECT, NAMES, OVERSEER, SECTION = "map-architect", "names", "overseer", "section-coordinator"
+PLANNER = "zone-planner"
+# M9: on a grid this fine over the smaller zone's box, the blind shapes of the South story overlap in no pair, and
+# shapes pushed outward by 0.01 degree overlap in some by more than this share (the spec's tests 6 and 8).
+APART, MOST_SHARED = 100, 0.01
 
 
 def plan(name):
@@ -194,6 +207,123 @@ def design_form(files):
 validation("map-design", Design, plan("map-design.yaml"), design_form, says="the map design")
 
 
+# the rough zones
+
+
+def rough_form(files):
+    return lines(files.rough())
+
+
+def planned_before(files):
+    """A story planned before M7 needs no rough zones: no line, whatever it has."""
+    return [] if files.story.name in PLANNED_BEFORE_M7 else None
+
+
+def each_zone_has_its_entry(files):
+    """M6: each zone of the design that is drawn for this story, with no `shared` and no `same_as`, has an entry,
+    drawn from the zone as the design has it now, and no other id has one. The line gives the digest, so a zone the
+    design changed is drawn again and the entry then says so."""
+    design, rough = files.design().value, files.rough().value
+    if design is None or rough is None or not design.zones.whole:
+        return
+    wanted = {zone.id: digest(zone) for zone in design.zones if not zone.shared and not zone.same_as}
+    for name, mark in wanted.items():
+        entry = rough.zones.get(name)
+        if name not in rough.zones.written:
+            yield Fault(
+                f'{ROUGH}: an entry for the zone `{name}` of the map design, drawn from its `land` and `basis`, with '
+                f'`design: "{mark}"`',
+                "M6",
+            )
+        elif entry is not None and entry.design != mark:
+            yield Fault(
+                f'{ROUGH}: `{name}` drawn again from its `land` and `basis` as they stand in the map design, with '
+                f'`design: "{mark}"`',
+                "M6",
+            )
+    for name in rough.zones.written:
+        if name not in wanted:
+            zone = design.zone(name)
+            why = "is no zone of the map design" if zone is None else "has its drawing by `shared` or `same_as`"
+            yield Fault(f"{ROUGH}: no entry for `{name}`, which {why}", "M6")
+
+
+def lines_make_loops(files):
+    """M8, beside what the form holds of it."""
+    if files.design().value is not None and files.rough().value is not None:
+        yield from files.closed()[1]
+
+
+def share_a_day(design, one, other):
+    return any(
+        (theirs.to is None or not earlier(moment(theirs.to), moment(mine.start)))
+        and (mine.to is None or not earlier(moment(mine.to), moment(theirs.start)))
+        for mine in design.spans(one)
+        for theirs in design.spans(other)
+    )
+
+
+def zones_lie_apart(files):
+    """M9: two zones of different families that stand on one day share no land, unless one names the other under
+    `over`. M7 counts land under a zone a page lists for no other zone, so a shape that lies over a neighbour hides
+    the neighbour's land from it (the spec's tests 6 and 8)."""
+    design, rough = files.design().value, files.rough().value
+    if design is None or rough is None:
+        return
+    rings = files.closed()[0]
+    for name, entry in rough.zones.items():
+        for other in entry.over or ():
+            if other not in rough.zones.written or other == name:
+                yield Fault(
+                    f"{ROUGH}: another zone with an entry under `over`, in place of `{other}`, for the zone `{name}`",
+                    "M9",
+                )
+    zones = [zone for zone in design.zones if zone.id in rings]
+    shapes = {zone.id: Shape(rings[zone.id]) for zone in zones}
+    size = {zone.id: sum(abs(area(ring)) for ring in rings[zone.id]) for zone in zones}
+    grids = {}
+    for place, one in enumerate(zones):
+        for other in zones[place + 1 :]:
+            small, large = sorted((one, other), key=lambda zone: size[zone.id])
+            laid = large.id in (rough.zones[small.id].over or ()) or small.id in (rough.zones[large.id].over or ())
+            if one.family == other.family or laid or not share_a_day(design, one, other):
+                continue
+            west, south, east, north = shapes[small.id].box
+            far = shapes[large.id].box
+            if far[0] > east or far[2] < west or far[1] > north or far[3] < south:
+                continue
+            if small.id not in grids:
+                xs = west + (east - west) * (np.arange(APART) + 0.5) / APART
+                ys = south + (north - south) * (np.arange(APART) + 0.5) / APART
+                grids[small.id] = (xs, ys, shapes[small.id].holds(xs, ys))
+            xs, ys, mine = grids[small.id]
+            both = mine & shapes[large.id].holds(xs, ys)
+            if both.sum() > MOST_SHARED * mine.sum():
+                column, row = np.argwhere(both).mean(axis=0)
+                steps = np.arange(APART)
+                around = [round(float(np.interp(place, steps, axis)), 2) for place, axis in ((column, xs), (row, ys))]
+                yield Fault(
+                    f"{ROUGH}: `over: [{large.id}]` for the zone `{small.id}`, where the map design lays its `land` "
+                    f"on or inside that of `{large.id}`; else one line for their border, named by both, in place of "
+                    f"the two that cross: they share {both.sum() / mine.sum() * 100:.0f}% of `{small.id}`, around "
+                    f"{around}, and both stand on one day",
+                    "M9",
+                )
+
+
+validation(
+    "rough-zones",
+    Rough,
+    plan(ROUGH),
+    rough_form,
+    (each_zone_has_its_entry, lines_make_loops, zones_lie_apart),
+    says="the rough zones",
+    unit="zones",
+    needs=lambda files: [files.plan / "map-design.yaml"],
+    stead=planned_before,
+)
+
+
 # the plan of a section
 
 
@@ -286,6 +416,79 @@ def boxes_and_tallies(files, section):
                 ARCHITECT,
                 f"M5 {name}",
             )
+
+
+def stands_on(design, zone, day):
+    return any(
+        not earlier(day, moment(span.start)) and (span.to is None or not earlier(moment(span.to), day))
+        for span in design.spans(zone)
+    )
+
+
+def no_land_is_left_bare(files, section):
+    """M7: a page lists every zone of the design that stands on its `when` and has land in its frame, on any of the
+    three screens, or a zone of the same family, or names one under `bare`. The page is judged alone, by the day,
+    the design and the shapes, so that the line comes in `plan` and not after the page's neighbours are built. Land
+    under a zone the page lists is coloured, so it counts for no other zone. A family gets one line a page, for
+    its first zone in the design's order, so that the key of an ask holds when a shape moves. No zone is exempt:
+    where the design does not give the zone to the page the line says so, since listing it would break C47 or C48."""
+    design, plan, pages = files.design().value, files.map(section).value, own(files, section)
+    if design is None or plan is None or files.story.name in PLANNED_BEFORE_M7:
+        return
+    shapes, family = Shapes(files, design), {zone.id: zone.family for zone in design.zones}
+    for name, entry in plan.pages.items():
+        page, box, listed = pages.get(name), entry.bbox, list(entry.zones or ())
+        if page is None or not (box[0] < box[2] and box[1] < box[3]):  # M4 says the box
+            continue
+        answered = {family.get(zone) for zone in (*listed, *(entry.bare or {}))}
+        due = [
+            zone
+            for zone in design.zones
+            if zone.family not in answered and stands_on(design, zone, moment(page.when)) and shapes.of(zone.id)[0]
+        ]
+        try:
+            screens = frames(box) if due else ()
+        except OffMap:  # a box that is no place on Earth lies outside the `extent`: M4 says so
+            continue
+        worst = {}
+        for screen in screens:
+            west, south, east, north = screen["box"]
+            xs = west + (east - west) * (np.arange(GRID[0]) + 0.5) / GRID[0]
+            ys = south + (north - south) * (np.arange(GRID[1]) + 0.5) / GRID[1]
+            coloured = np.zeros(GRID, dtype=bool)
+            for zone in listed:
+                shape, _ = shapes.of(zone)
+                if shape is not None:
+                    coloured |= shape.holds(xs, ys)
+            for zone in due:
+                share = (shapes.of(zone.id)[0].holds(xs, ys) & ~coloured).mean()
+                if share >= SHARE and share > worst.get(zone.id, (0, None))[0]:
+                    worst[zone.id] = (share, screen["name"])
+        said = set()
+        for zone in due:
+            if zone.id not in worst or zone.family in said:
+                continue
+            said.add(zone.family)
+            (share, screen), rough = worst[zone.id], shapes.of(zone.id)[1]
+            given = section in zone.sections and (zone.on(section) is None or name in zone.on(section))
+            holds = f"{'its rough shape (a guess) ' if rough else ''}holds {share * 100:.1f}% of a {screen}, bare"
+            where = f"it stands on {page.when} and {holds}, for the page `{name}`"
+            if not given:
+                line = (
+                    f"map.yaml: `{zone.id}` under `bare` with the reason, or an ask to the map architect, who does "
+                    f"not give it to this page: {where}"
+                )
+            else:
+                # a drawing is the last word on where the land lies, so only the zone's days are left to ask about
+                ask = (
+                    "zone planner where its land does not reach the frame" if rough
+                    else "map architect where it does not stand on that day"
+                )
+                line = (
+                    f"map.yaml: `{zone.id}` under `zones`, or under `bare` with the reason, or an ask to the {ask}: "
+                    f"{where}"
+                )
+            yield Fault(line, "M7", PLANNER if given and rough else ARCHITECT, f"M7 {zone.id} {name}")
 
 
 def places_are_named(files, section):
@@ -521,6 +724,7 @@ validation(
         *PAGE_RULES,
         zones_fit_their_pages,
         boxes_and_tallies,
+        no_land_is_left_bare,
         places_are_named,
         introductions_are_named,
         an_image_once,

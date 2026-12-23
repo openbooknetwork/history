@@ -4,8 +4,10 @@
 
 Each ask to you has an answer. A section coordinator writes an ask where its `map.yaml` and the design do not fit, and
 it finds the design at fault: a zone that does not stand in the days of a page, a zone or a family the design does
-not give its section, a `tally` the story does not count, or an `extent` that does not hold the `bbox` of a page. Its
-task waits until you answer. The context lists the asks under `asks`.
+not give its section, a `tally` the story does not count, or an `extent` that does not hold the `bbox` of a page. It
+asks too where the check wants a zone on its page, since the zone has land in the page's frame, and the design does
+not give the zone to that page, or the zone should not stand on the page's day. Its task waits until you answer. The
+context lists the asks under `asks`.
 
 ## Reads
 
@@ -21,6 +23,9 @@ task waits until you answer. The context lists the asks under `asks`.
 - The design is right: answer `stands`, and name in the reason the zone the page should show, or the `bbox` that
   lies inside the `extent`. A zone that does not stand in the days of a page is often right for a page that tells
   more days than its `when`: say then that the page takes an `until` in `pages.yaml`.
+- A zone the check wants on a page: where the page should show it, give it to the page by `sections` or `pages`,
+  and where it does not stand on the page's day, change its `stands`; then answer `changed`. Where the design is
+  right, answer `stands`: the coordinator then names the zone under `bare` in its `map.yaml`.
 
 You do not answer `outline`: that ruling is the overseer's.
 

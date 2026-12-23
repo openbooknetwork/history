@@ -9,6 +9,8 @@ import json
 import yaml
 
 from story.brief import Brief
+from story.forms.design import Zone
+from story.forms.rough import digest
 
 GERMANY = {
     "name": "Germany",
@@ -79,6 +81,40 @@ def zone(name, family):
         "basis": "By its borders of 1914.",
         "claims": ["010.1"],
         "sections": ["010", "020"],
+    }
+
+
+def island(west, south, east, north):
+    """A line of sixteen points round a box, which ends where it began."""
+    xs = [west + (east - west) * place / 4 for place in range(5)]
+    ys = [south + (north - south) * place / 4 for place in range(5)]
+    ring = [[x, south] for x in xs] + [[east, y] for y in ys[1:]]
+    ring += [[x, north] for x in xs[-2::-1]] + [[west, y] for y in ys[-2::-1]]
+    return {"basis": "Its borders of 1914.", "sure": "fair", "points": ring}
+
+
+class Quoted(str):
+    """A text that is written in quotes, as the check's line gives a `design`: PyYAML writes `53178e98` bare, which
+    the forms read as a number."""
+
+
+yaml.SafeDumper.add_representer(
+    Quoted, lambda dumper, value: dumper.represent_scalar("tag:yaml.org,2002:str", str(value), style='"')
+)
+
+
+def marked(zone):
+    """The `design` of a zone's rough shape, for the zone as the design has it."""
+    return Quoted(digest(Zone.model_validate(zone)))
+
+
+def rough_zones(design):
+    """The rough zones of the design: Germany in the west of the map and Russia in the east, and neither in the
+    frame of any page, so that no page is asked for a zone it does not list."""
+    boxes = {"germany-1914": (10.5, 50.5, 16.0, 59.5), "russia-1914": (24.0, 50.5, 29.5, 59.5)}
+    return {
+        "lines": {name: island(*box) for name, box in boxes.items()},
+        "zones": {zone["id"]: {"design": marked(zone), "parts": [[zone["id"]]]} for zone in design["zones"]},
     }
 
 
@@ -469,6 +505,7 @@ def fresh():
             "images": ["lakes-photo"],
         },
     }
+    files[".plan/rough-zones.yaml"] = rough_zones(files[".plan/map-design.yaml"])
     return copy.deepcopy(files)
 
 

@@ -25,7 +25,7 @@ from pathlib import Path
 import regex
 
 from .. import rules, yamlread
-from ..forms.files import old_form
+from ..forms.files import PLANNED_BEFORE_M7, old_form
 from ..leadpage import accounts_of, early, late
 from ..rulings import Rulings
 from .common import say, story_dir
@@ -348,7 +348,10 @@ class Checker:
                         and given is not MISSING and given is not None:
                     problems.append(f"{f(n)}: has no entry for the page {show(get(p, 'id'))}")
         bl = [b for b in battles if isinstance(b, (dict, list))] if isinstance(battles, list) else []
-        if check and isinstance(plan_map, dict):
+        # M7 of the validation `plan` holds each page alone, in a story planned since it that has a map design:
+        # every other story keeps this check, which holds a page against its neighbours
+        held = Path(self.dir).name not in PLANNED_BEFORE_M7 and Path(self.dir, ".plan", "map-design.yaml").is_file()
+        if check and isinstance(plan_map, dict) and not held:
             self.bare(f, name, items, plan_map)
         if check and places:
             self.unmarked(f, items, plan_map, text, places)

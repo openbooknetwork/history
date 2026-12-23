@@ -22,7 +22,7 @@ from story.disk import CONTENT
 from story.forms.files import old_form
 from tests import early
 from tests.early import root  # noqa: F401 - the fixture
-from tests.new_form_story import BATTLE, NO_PHASES, card_alone, dump, fresh, unplanned
+from tests.new_form_story import BATTLE, NO_PHASES, card_alone, dump, fresh, island, unplanned
 
 WORKFLOWS = ("outline", "pre-plan", "plan")
 OLD = "expedition-of-the-thousand"
@@ -58,12 +58,14 @@ HOLDS = {
         "name-battle-people": ({"names"}, {"brief"}),
         "design-map": ({"map-design"}, {"brief", "claims", "names"}),
         "apply-map": (set(), {"brief", "map-design"}),
-        "write-plan": ({"plan"}, {"brief", "claims", "rulings", "names", "map-design"}),
+        "draw-rough-zones": ({"rough-zones"}, {"brief", "map-design"}),
+        "write-plan": ({"plan"}, {"brief", "claims", "rulings", "names", "map-design", "rough-zones"}),
         "write-battle-plan": ({"battle-plan"}, {"brief", "rulings", "names", "map-design", "plan"}),
         "check-plan": (set(), {"brief", "rulings", "plan", "battle-plan"}),
         "answer-brief-asks": ({"rulings"}, set()),
         "answer-names-asks": (set(), set()),
         "answer-design-asks": (set(), set()),
+        "answer-rough-zones-asks": (set(), set()),
         "answer-plan-asks": (set(), set()),
     },
 }
@@ -675,7 +677,8 @@ def test_row_6_a_box_outside_the_extent_of_the_design(root, monkeypatch):  # noq
     """M4: the page's `bbox` is the section coordinator's and the `extent` the map architect's."""
 
     def wide(files):
-        files[".plan/020-the-battle/map.yaml"]["after"]["bbox"] = [9.0, 53.0, 21.0, 54.5]
+        # so wide a box shows Germany's rough shape too, and the page lists the zone, as M7 asks
+        files[".plan/020-the-battle/map.yaml"]["after"] |= {"bbox": [9.0, 53.0, 21.0, 54.5], "zones": ["germany-1914"]}
 
     _, key = road(
         root,
@@ -691,6 +694,183 @@ def test_row_6_a_box_outside_the_extent_of_the_design(root, monkeypatch):  # noq
         entry="extent",
     )
     assert key == "M4 after"
+
+
+FRAME = (17.5, 51.5, 22.5, 56.0)  # holds the frame of every page of the story, on each screen
+ROUGH = ".plan/rough-zones.yaml"
+
+
+def in_frame(files):
+    """M7: Germany's rough shape lies in the frame of every page, and one page of 020 does not list Germany."""
+    files[ROUGH]["lines"]["germany-1914"] = island(*FRAME)
+    for page in ("the-lakes", "the-end"):
+        files[".plan/020-the-battle/map.yaml"][page]["zones"] = ["germany-1914"]
+
+
+def test_row_12_a_zone_with_land_in_the_frame_of_a_page(root, monkeypatch):  # noqa: F811
+    """M7: `map.yaml` is the section coordinator's and the rough shape the zone planner's, who has a task that
+    answers."""
+    _, key = road(
+        root,
+        monkeypatch,
+        "plan",
+        in_frame,
+        "write-plan 020",
+        "plan-020",
+        "zone-planner",
+        "answer-rough-zones-asks",
+        "its rough shape (a guess) holds 100.0% of a laptop, bare, for the page `after`",
+        file="rough-zones.yaml",
+        entry="the zone germany-1914",
+    )
+    assert key == "M7 germany-1914 after"
+
+
+def test_the_rough_zones_are_drawn_before_a_section_is_planned(root, monkeypatch):  # noqa: F811
+    """With no `rough-zones.yaml` the zone planner is asked for it, and no section is planned: a plan written
+    without the shapes would pass M7 unjudged."""
+    early.build(root, lambda files: files.update({ROUGH: None}))
+    found = checked(root, monkeypatch, "plan")
+    one = found["draw-rough-zones"]
+    assert (one.status, one.message, one.agent) == (
+        ASKS,
+        "the rough zones are not drawn: rough-zones.yaml is not written",
+        "zone-planner",
+    )
+    assert one.context["file"].endswith("content/a-story/.plan/rough-zones.yaml")
+    assert one.context["instructions"].endswith("zone_planner/draw_rough_zones.md")
+    for task in ("write-plan 010", "write-plan 020"):
+        assert (found[task].status, found[task].message) == (BLOCKED, "the rough zones are not drawn")
+    none_bad(found)
+
+
+def test_a_zone_the_design_changes_is_drawn_again_and_no_other_change_asks(root, monkeypatch):  # noqa: F811
+    """A rerun, by itself. A zone whose `land` changed after the sections were planned asks the zone planner, with
+    the digest to write, and every section waits meanwhile and asks nobody. A change of a zone's `pages` or of a
+    colour moves no border: it asks nobody for a shape."""
+    story = early.build(root)
+    file = story / ".plan" / "map-design.yaml"
+
+    def redesign(change):
+        design = yaml.safe_load(file.read_text())
+        change(design)
+        file.write_text(dump(design))
+        return checked(root, monkeypatch, "plan")
+
+    def other(design):
+        design["zones"][0]["pages"] = {"010": ["the-road"], "020": ["tannenberg"]}
+        design["families"][1]["color"] = "#b03a2e"
+
+    found = redesign(other)
+    assert found["draw-rough-zones"].status in early.PASSING, found["draw-rough-zones"].message
+    assert not [task for task, one in found.items() if one.agent == "zone-planner" and one.status == ASKS]
+
+    found = redesign(lambda design: design["zones"][0].update({"land": "Its land after the war."}))
+    one = found["draw-rough-zones"]
+    assert (one.status, one.message, one.agent) == (ASKS, "the rough zones have 1 fault", "zone-planner")
+    assert one.lacks[0].startswith("rough-zones.yaml: `germany-1914` drawn again from its `land` and `basis`")
+    for task in ("write-plan 010", "write-plan 020"):
+        assert found[task].status == BLOCKED and "the rough zones do not stand" in found[task].message
+    # `apply-map` has the new colour to write into story.yaml, which is its own run and no agent's work
+    none_bad({task: one for task, one in found.items() if task != "apply-map"})
+
+
+def test_the_maps_of_a_section_wait_where_a_drawing_leaves_land_bare(root, monkeypatch):  # noqa: F811
+    """`build`: once the zones are drawn M7 reads the drawings, and a page can get a line it did not have in
+    `plan`. The cartographer's task of that section then waits, with the lines, before a page of it is drawn."""
+
+    def drawn(story):
+        workflow = early.load("build", early.STORY, monkeypatch, root / "content")
+        (task,) = [one for one in workflow.tasks if one.get_name() == "draw-maps" and one.section == "020"]
+        said, runner = {}, type(workflow.runner)
+        original = runner.set_status
+
+        def set_status(self, task, status, batch_uuid, *args, **more):
+            said.update(message=more.get("message"), context=more.get("context"))
+            return original(self, task, status, batch_uuid, *args, **more)
+
+        runner.set_status = set_status
+        try:
+            workflow.runner.check([task])
+        finally:
+            runner.set_status = original
+        return str(workflow.store[task]), said.get("message") or "", said.get("context") or {}
+
+    status, message, _ = drawn(early.build(root))
+    assert "leaves land bare" not in message, (status, message)
+
+    ring = [[FRAME[0], FRAME[1]], [FRAME[2], FRAME[1]], [FRAME[2], FRAME[3]], [FRAME[0], FRAME[3]]]
+    drawing = json.dumps({"type": "Feature", "geometry": {"type": "Polygon", "coordinates": [[*ring, ring[0]]]}})
+    story = early.build(root, lambda files: files.update({"shared/zones/germany-1914.geojson": drawing}))
+    status, message, context = drawn(story)
+    assert status == BLOCKED, (status, message)
+    assert message == (
+        "the plan of the section 020 leaves land bare, by the zones as they are drawn: 3 lines; `plan` runs "
+        "again, then `build`"
+    )
+    assert len(context["lacks"]) == 3 and all("`germany-1914` under `zones`" in line for line in context["lacks"])
+
+
+def test_the_maps_wait_from_the_drawing_on_and_go_on_once_the_plan_is_put_right(root, monkeypatch):  # noqa: F811
+    """One story through `plan`, `build`, `plan` and `build`, with no file changed by hand but the ones an agent
+    writes. The rough shapes give no line, so `plan` passes and the maps do not wait. A drawing that shows no new
+    land changes nothing. A drawing that does holds the maps of each section it gives a line, and the same lines
+    ask the section coordinators in `plan`: the answer of the validation is not kept past a drawing that was not
+    there when it was given. With each page put right the maps wait no longer, and nobody opened the gate."""
+    story = early.build(root)
+
+    def maps():
+        found = checked(root, monkeypatch, "build")
+        return {label: (one.status, one.message) for label, one in found.items() if label.startswith("draw-maps")}
+
+    def draw(*box):
+        west, south, east, north = box
+        ring = [[west, south], [east, south], [east, north], [west, north], [west, south]]
+        file = story / "shared" / "zones" / "germany-1914.geojson"
+        file.parent.mkdir(parents=True, exist_ok=True)
+        file.write_text(json.dumps({"type": "Feature", "geometry": {"type": "Polygon", "coordinates": [ring]}}))
+
+    assert not passing(checked(root, monkeypatch, "plan"))
+    before = maps()
+    assert set(before) == {"draw-maps 010", "draw-maps 020"} and "bare" not in str(before)
+    draw(10.5, 50.5, 16.0, 59.5)
+    assert maps() == before
+
+    draw(*FRAME)
+    held = maps()
+    assert {label: status for label, (status, _) in held.items()} == dict.fromkeys(before, BLOCKED)
+    assert all("leaves land bare, by the zones as they are drawn" in message for _, message in held.values())
+    found = checked(root, monkeypatch, "plan")
+    asked = {label: one for label, one in found.items() if one.status == ASKS}
+    assert set(asked) == {"write-plan 010", "write-plan 020"}
+    for one in asked.values():
+        (file,) = (story / ".plan").glob(f"{one.task.section}-*/map.yaml")
+        plan = yaml.safe_load(file.read_text())
+        for line in one.lacks:
+            assert "`germany-1914` under `zones`" in line and "an ask to the map architect" in line
+            page = line.rsplit("`", 2)[1]
+            plan[page]["zones"] = [*(plan[page].get("zones") or []), "germany-1914"]
+        file.write_text(dump(plan))
+    assert not passing(checked(root, monkeypatch, "plan"))
+    assert maps() == before
+
+    # a line of another rule is the plan's own business: the gate holds the maps for M7 alone
+    (file,) = (story / ".plan").glob("020-*/map.yaml")
+    plan = yaml.safe_load(file.read_text())
+    plan["tannenberg"]["routes"][0].pop("why")
+    file.write_text(dump(plan))
+    assert rules.run("plan", story, section="020").lines and "bare" not in str(maps())
+
+
+def test_a_story_planned_before_the_rule_needs_no_rough_zones(root, monkeypatch):  # noqa: F811
+    """No built story is opened again: for a story of PLANNED_BEFORE_M7, which has no `rough-zones.yaml`, the zone
+    planner is asked for nothing and each section's plan stands as it did."""
+    # each module took the list by name when it was loaded, a workflow's own among them
+    for module in list(sys.modules.values()):
+        if getattr(module, "PLANNED_BEFORE_M7", None) is not None:
+            monkeypatch.setattr(module, "PLANNED_BEFORE_M7", (early.STORY,))
+    early.build(root, lambda files: files.update({ROUGH: None}))
+    assert not passing(checked(root, monkeypatch, "plan"))
 
 
 def test_row_8_a_card_of_a_battle_with_phases_outside_the_box_of_its_page(root, monkeypatch):  # noqa: F811
@@ -1013,6 +1193,11 @@ FAULTS = {
         "map-design.yaml: ",
         {"plan": ["design-map"]},
     ),
+    "rough-zones": (
+        put(".plan/rough-zones.yaml", lambda rough: rough["lines"]["russia-1914"]["points"].pop()),
+        "rough-zones.yaml: a line that ends at [24.0, 50.5], where `russia-1914` ends and no other line of the part",
+        {"plan": ["draw-rough-zones"]},
+    ),
     "plan": (
         put(".plan/020-the-battle/map.yaml", lambda plan: plan["tannenberg"]["routes"][0].pop("why")),
         "map.yaml: ",
@@ -1194,12 +1379,18 @@ def as_recorded(story, name, monkeypatch, tmp_path):
 @pytest.mark.parametrize("story", [story for story in PINNED])
 def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, story):
     """Each task of the three early workflows has, for five of the old stories, the status and the message it had
-    before this work, but for the one in MEANT. The answer tasks are new, and pass."""
+    before this work, but for the one in MEANT. The answer tasks are new, and pass. `draw-rough-zones` is new too:
+    it rests on what `apply-map` rests on, so it waits where that waits, and asks nobody for an old story."""
     for name in WORKFLOWS:
         now, before = as_recorded(story, name, monkeypatch, tmp_path)
         new = {key: value for key, value in now.items() if key not in before}
         assert {key: value for key, value in now.items() if key in before} == before
-        assert all(key.startswith("answer-") and value[0] in early.PASSING for key, value in new.items()), new
+        (applied,) = [value for key, value in now.items() if key.startswith("apply-map-")] or [None]
+        drawn = {key: value for key, value in new.items() if key.startswith("draw-rough-zones-")}
+        assert all(value == applied or value[0] in early.PASSING for value in drawn.values()), drawn
+        assert all(value[0] != ASKS for value in drawn.values()), drawn
+        rest = {key: value for key, value in new.items() if key not in drawn}
+        assert all(key.startswith("answer-") and value[0] in early.PASSING for key, value in rest.items()), rest
 
 
 @pytest.mark.parametrize("story", [story for story, workflows in PINNED.items() if "build" in workflows])

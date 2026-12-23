@@ -8,6 +8,8 @@ from winslow import Producer
 
 from story.claims import read_from
 from ...constraints import PageListAgreed, ThinClaimsRuled
+from story.forms.files import PLANNED_BEFORE_M7
+from story.forms.rough import FILE as ROUGH
 from story.fullplan import FullPlan, section_plan_lacks
 from story.mapdesign import MapDesign
 from story.names import Names
@@ -21,9 +23,10 @@ class WritePlan(Producer, SectionTask):
 
     groups = "section-coordinator"
     agent_name = "section-coordinator-{section}"
-    dependencies = ("review-claims", "decide-names", "design-map")
+    dependencies = ("review-claims", "decide-names", "design-map", "draw-rough-zones")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ThinClaimsRuled, stands("brief"),
-                                stands("claims"), stands("rulings"), stands("names"), stands("map-design"))
+                                stands("claims"), stands("rulings"), stands("names"), stands("map-design"),
+                                stands("rough-zones"))
     success_constraints = validated("plan")
 
     def can_check(self):
@@ -33,6 +36,9 @@ class WritePlan(Producer, SectionTask):
         self.block_if(Names(self.story).lacks(ids, said), "the names are not decided from the claims as they stand")
         pages = {each.number: [page.get("id") for page in each.pages] for each in self.page_lists.lists}
         self.block_if(MapDesign(self.story).lacks(ids, said, pages), "the map design is not whole")
+        # `stands` passes while the file is not written, and a plan written without the shapes gets no line of M7
+        drawn = self.story.name in PLANNED_BEFORE_M7 or (self.story / ".plan" / ROUGH).is_file()
+        self.block_if(not drawn, "the rough zones are not drawn")
         return True
 
     def review_fingerprint(self):

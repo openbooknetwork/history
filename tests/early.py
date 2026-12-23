@@ -214,11 +214,22 @@ def settled(story):
     said, _ = read_from(story, [str(entry["number"]) for entry in brief.cut])
     for name in ("names.yaml", "map-design.yaml"):
         rewrite(plan / name, lambda data: data.update({"read": said}))
+    rewrite(plan / "rough-zones.yaml", lambda data: drawn_from(plan / "map-design.yaml", data))
     try:
         fields = MapDesign(story).story_fields()
     except Exception:  # noqa: BLE001 - a design a test broke on purpose gives no fields
         return
     rewrite(story / "story.yaml", lambda data: data.update(fields))
+
+
+def drawn_from(design, rough):
+    """Records each rough zone as drawn from its zone of the design as it is now."""
+    try:
+        zones = {zone["id"]: zone for zone in yaml.safe_load(design.read_text())["zones"]}
+        for name, entry in rough["zones"].items():
+            entry["design"] = new_form_story.marked(zones[name])
+    except Exception:  # noqa: BLE001 - a design or a file of rough zones that a test broke on purpose
+        return
 
 
 def passed(workflow):

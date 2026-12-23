@@ -76,14 +76,17 @@ These hold for a story whose pages each list their zones.
 
 - A zone's legend name carries no date, since the page's own date tells the reader the year. A dated name is kept
   only where the zone shows a border of another year than its page's.
-- A page shows every zone its neighbours show for its frame, unless its text tells a change, so no land shows
-  bare between two pages that show it held. A page has a frame for each screen, a laptop, a desktop and a phone,
+- A page shows every zone of the map design that stands on its `when` and has land in its frame, or another zone
+  of that zone's family, so no land that a state holds shows bare. Where a page leaves such land bare on purpose,
+  its `map.yaml` entry says why under `bare`. A page has a frame for each screen, a laptop, a desktop and a phone,
   and a phone held upright shows far more to the north and south of a page's bbox than a capture does.
   `story/validators/view.py` holds the three, as measured, and every check reads them there. A zone stays on a page
   where any of the three shows its land, though a capture shows only its row in the legend: that row is no
   fault, and taking the zone off leaves the land bare on a phone. A page has one list of zones and one legend,
-  the same on every screen. `uv run python -m story.validators.plan_check <story>` names the screen that shows
-  the land.
+  the same on every screen. `uv run python -m story.validators.plan_check <story>` names the zone, the day and
+  the screen that shows the land. A zone's shape is its drawing, and before it is drawn the rough shape of
+  `content/<story>/.plan/rough-zones.yaml`, which the zone planner makes in `plan`. A story planned before this
+  rule keeps the older one: a page shows every zone its neighbours show for its frame.
 - A zone is cut once for the whole story, by the zones that share any page with it, and not page by page. So a
   zone cut back in stages takes one `zones.yaml` entry per stage.
 - Two icons that would stand on each other at a page's opening view show one at a time. The marker of the higher

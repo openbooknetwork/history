@@ -30,7 +30,7 @@ OUTLINE = "outline"
 # each (tests/test_validation_workflows.py).
 ASKED = {
     "page-list": ("overseer",),
-    "plan": ("overseer", "names", "map-architect"),
+    "plan": ("overseer", "names", "map-architect", "zone-planner"),
     "battle-plan": ("overseer", "section-coordinator"),
 }
 

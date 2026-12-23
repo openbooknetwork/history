@@ -19,6 +19,7 @@ from story.forms.design import Design
 from story.forms.names import Names
 from story.forms.pages import PageList
 from story.forms.plan import Battles, PlanMap, PlanText
+from story.forms.rough import Rough
 from story.forms.rulings import Rulings
 from story.forms.sources import SourceMap
 from story.forms.strict import NoYaml, Unquoted, parse
@@ -206,6 +207,7 @@ EXAMPLES = (
     ("coverage:                  #", SourceMap),
     ("id: granicus-334", BattlePlan),
     ("extent:", Design),
+    ("lines:", Rough),
     ("people:", Names),
     ("claims:", Claims),
     ("# map.yaml", PlanMap),

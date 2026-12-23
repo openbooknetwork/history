@@ -31,6 +31,7 @@ The roles of `.claude/agents/`. Each role's file names its task files in `workfl
 | `research-reviewer` | checks a researcher's claims against their quotes |
 | `names` | decides the form of each person's and place's name |
 | `map-architect` | designs a story's map: its extent, families and shared zones |
+| `zone-planner` | draws a rough shape of each zone of the design, which the plan's check holds each page against |
 | `map-keeper` | draws the zones every chapter rests on |
 | `section-coordinator` | plans one chapter and picks the sources of each page |
 | `section-writer`, `fact-checker`, `section-reviewer` | a chapter's texts |

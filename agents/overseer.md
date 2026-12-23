@@ -29,6 +29,7 @@ Whoever takes the story over, on another machine or in another session, starts f
 | `research/<section number>.yaml` | a `researcher` | the section's claims, each with its quote, its file and its standing |
 | `names.yaml` | `names` | the form of each person's and place's name, per year where it changes |
 | `map-design.yaml` | `map-architect` | the map's extent, its families and its zones |
+| `rough-zones.yaml` | `zone-planner` | a rough shape of each zone, made of border lines: which pages show its land |
 | `research.md`, `names.md` | Winslow, task `export-plan` | the claims and the names as Markdown, for the validators: never edited |
 | `images/<section number>.yaml` | `image-finder` | which image each placeholder of the section took |
 | `reports/all-reader.yaml`, `reports/all-story-auditor.yaml` | `reader`, `story-auditor` | their reports, with each fault of a plan they found |
@@ -127,6 +128,7 @@ A step is known by its name in `decisions.md` and in these notes.
 | `research` | `plan` | each section's claims, reviewed, then the `thin` ones ruled on | researchers, research reviewers, then you |
 | `names` | `plan` | the form of each name | `names` |
 | `map-design` | `plan` | the map's extent, its families and its zones | `map-architect` |
+| `rough-zones` | `plan` | a rough shape of each zone of the design, before any section is planned | `zone-planner` |
 | `plans` | `plan` | the full section plans, the battle plans and the cards | section coordinators, battle coordinators |
 | `plan-check` | `plan` | each plan's routes, borders, cards and dates against the sources | fact checkers |
 | `maps` | `build` | the shared zones, audited, then each section's maps, audited | `map-keeper`, cartographers, map auditors |
@@ -196,6 +198,12 @@ a third repair.
 Nothing a task can do is left for the owner. Zones that are like zones of other stories are settled by the task
 `share-zones`, which Winslow runs by itself: where a report lists such pairs as "the owner's step", run the build
 launcher again.
+
+**Land left bare, found in `build`.** The plan's check holds each page to the zones whose land lies in its frame.
+In `plan` it reads the zone planner's rough shapes, and once the map keeper has drawn the zones it reads the
+drawings. A drawing can show land in a frame that the rough shape did not: `draw-maps` of that section then waits,
+and its message says "leaves land bare". No task of `build` changes a plan. Run `plan` again, where the section
+coordinator puts each line right, then `build`: change no `map.yaml` yourself.
 
 ## Lean by default
 

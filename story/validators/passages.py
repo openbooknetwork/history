@@ -17,9 +17,11 @@ anywhere. Positions count characters.
 The digest, research.md, is made by the build's task export-plan. Before it stands, as in the plan workflow, the
 section's claims are read from research/<section number>.yaml in the same form."""
 
+import contextlib
 import os
 import re
 import sys
+import threading
 import unicodedata
 
 import regex
@@ -225,7 +227,7 @@ def passages(story, section, only=(), around=600, part=None):
         made = write_pages(plan, section, folder, around, only, by_page)
     file = os.path.join(plan, f"passages-{section}-part.md" if part else f"passages-{section}.md")
     text = "\n".join(out)
-    write_text(file, text)
+    write_whole(file, text)
     return {"file": file, "lines": text.count("\n") + 1, "pages": len(pages), "claims": len(printed),
             "placed": placed, "quotes": quotes, "made": made}
 
@@ -265,14 +267,10 @@ def battles(folder, only):
 def write_pages(plan, section, folder, around, only, by_page):
     """A file a page, cut at a claim where it would pass what one Read gives: passages-<section>-<page id>.md, with
     -2, -3 after it for the parts of a long page, and the window in the name where it is not the usual one. The
-    files of an earlier run are removed first, unless the run names its pages. Returns the paths written."""
+    files of an earlier run are removed, unless the run names its pages. Returns the paths written."""
     tag = "" if around == 600 else f"-w{number(around)}"
     tail = re.escape(tag) + r"(-\d+)?" if tag else r"(?<!-w\d+)(?<!-w\d+-\d+)"
     old = regex.compile(f"^passages-{section}-.+{tail}\\.md\\Z", regex.ASCII)
-    if not only:
-        for n in sorted(os.listdir(plan)):
-            if old.search(n) and n != f"passages-{section}-part.md":
-                os.remove(os.path.join(plan, n))
     made = []
     for ident, title, claims in by_page:
         parts = [[]]
@@ -283,11 +281,31 @@ def write_pages(plan, section, folder, around, only, by_page):
         for i, lines in enumerate(parts):
             f = os.path.join(plan, f"passages-{section}-{ident}{tag}{f'-{i + 1}' if i else ''}.md")
             count = f", part {i + 1} of {len(parts)}" if len(parts) > 1 else ""
-            write_text(f, "\n".join([f"Passages for the page {ident} of {folder}{count}: {title}."
+            write_whole(f, "\n".join([f"Passages for the page {ident} of {folder}{count}: {title}."
                                      " Made by story/validators/passages.py. It is not edited: a quote is changed in "
                                      "research.md.", "", *lines]))
             made.append(f)
+    # The files of an earlier run go last, and only those this run did not write again: the agents of a section
+    # run the script at the same time, and a file one of them reads must not be away while another writes. Such
+    # a call may have listed the same files and removed one first.
+    for n in sorted(os.listdir(plan)) if not only else []:
+        f = os.path.join(plan, n)
+        if old.search(n) and n != f"passages-{section}-part.md" and f not in made:
+            with contextlib.suppress(FileNotFoundError):
+                os.remove(f)
     return made
+
+
+def write_whole(path, text):
+    """The agents of a section run the script at the same time and read its files meanwhile. A file is put in its
+    place whole, so a reader meets the earlier file or the new one, never an empty one or a part."""
+    temp = os.path.join(os.path.dirname(path), f".{os.path.basename(path)}.{os.getpid()}.{threading.get_ident()}")
+    try:
+        write_text(temp, text)
+        os.replace(temp, path)
+    finally:
+        with contextlib.suppress(FileNotFoundError):
+            os.remove(temp)
 
 
 def main(argv):

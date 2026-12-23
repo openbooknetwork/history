@@ -25,16 +25,28 @@ a label, which is told apart by where it sits on the map:
 The notes of a text, after its heading "### Notes", are not read: they name who gives a fact, and the giver needs
 no row (agents/text.md, Notes).
 
-It reads YAML with story/yamlread.py. story/validators/close_wording.py shares its patterns and readers."""
+It reads YAML with story/yamlread.py. story/validators/close_wording.py shares its patterns and readers.
 
+A server's task checks ask for the same story from many threads at once, and each call read every text against
+every form, whatever section it was asked for: 22 such calls took four minutes. So what a call reads from
+names.md and from a text is kept for the life of the process, by the content it was read from (`Names`), and a
+call reads the files' bytes again each time to find it: a check must see what an agent wrote a moment ago. What
+depends on more than one file is never kept: the pages and their order, the words in lower case of all texts,
+the sections asked for, names.yaml, the markers and the maps."""
+
+import functools
+import hashlib
+import io
 import json
 import os
 import re
 import sys
+from typing import NamedTuple
 
 import regex
 
-from ..cleantext import read_clean
+from ..cleantext import clean
+from ..once import Once
 from ..yamlread import load as load_yaml, read
 from .common import story_dir
 
@@ -56,8 +68,21 @@ SMALL = set("""with from when whom that this after before into over also then un
 USAGE = "usage: python -m story.validators.names_check <story> [section number ...], from the repo root"
 
 
-WORD = regex.compile(r"[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*")
-CAPITAL = regex.compile(r"\p{Lu}")
+class Matcher:
+    """`regex` gives up the GIL at every match of a `str`. A match of this module takes under a microsecond, so
+    under threads that only costs: 16 threads fought for the GIL at each of 460,000 searches a call, and 100,000
+    searches each took them 23 s where they take 0.9 s with `concurrent=False`. This holds only beside the kept
+    readings of `Names`: a thread that kept the GIL through every match of a whole reading, on each call, would
+    stall the server's event loop for half a second."""
+
+    def __init__(self, pattern):
+        compiled = regex.compile(pattern)
+        for name in ("search", "match", "fullmatch", "sub", "split", "findall", "finditer"):
+            setattr(self, name, functools.partial(getattr(compiled, name), concurrent=False))
+
+
+WORD = Matcher(r"[\p{L}\p{M}]+(?:-[\p{L}\p{M}]+)*")
+CAPITAL = Matcher(r"\p{Lu}")
 NUMERAL = re.compile(r"[IVXLC]+")
 STEM = re.compile(r"(?:ians?|ia|ans?|ites?|es|s|a|e|y|us)\Z")
 HEADING = re.compile(r"(?:#+\s*|\*\*)([^*]*)")
@@ -67,9 +92,11 @@ NOTES = re.compile(r"notes\s*\Z", re.I | re.A)
 SKIPPED = re.compile(r"\s*(@|>)")
 LINK = re.compile(r"!?\[([^\]]*)\]\([^)]*\)")
 LIST_MARK = re.compile(r"^\s*(?:[-+]|[0-9]+\.)\s+", re.M)
-SENTENCE_END = regex.compile(r"(?<=[.!?][)’']*) (?=[^\p{Ll}])")
+SENTENCE_END = Matcher(r"(?<=[.!?][)’']*) (?=[^\p{Ll}])")
 # An initial with its full stop, inside a name or at the end of a piece of a text: the "J." of "Thomas J. Green".
-INITIAL = regex.compile(r"(?<![\p{L}\p{M}])\p{Lu}\p{M}*\.(?= |\Z)")
+INITIAL = Matcher(r"(?<![\p{L}\p{M}])\p{Lu}\p{M}*\.(?= |\Z)")
+ENDS_WITH_INITIAL = Matcher(r"(?<![\p{L}\p{M}])\p{Lu}\p{M}*\.\Z")
+ONE_NAME = Matcher(r"\p{Lu}[\p{L}\p{M}-]*")
 QUOTED = re.compile('“[^”]*”|"[^"]*"')
 # A run of a line in italics, between two `*`, two `***` or two `_`: `**` is bold, `\*` is the mark of a note,
 # and a `*` before a space opens a list item.
@@ -121,7 +148,7 @@ def finder(s):
     a label, as "The"."""
     escaped = regex.escape(s)
     escaped = "[Tt]he " + escaped[len(regex.escape("the ")):] if s.startswith("the ") else escaped
-    return regex.compile(r"(?<![\p{L}\p{M}-])" + escaped + r"(?![\p{L}\p{M}]|-\p{L})")
+    return Matcher(r"(?<![\p{L}\p{M}-])" + escaped + r"(?![\p{L}\p{M}]|-\p{L})")
 
 
 def number(s):
@@ -159,7 +186,7 @@ def uncut(pieces, whole):
     looked for in all the pieces that follow, so each cut of "J. W. E. Wallace" is undone."""
     out = []
     for at, piece in enumerate(pieces):
-        if out and regex.search(r"(?<![\p{L}\p{M}])\p{Lu}\p{M}*\.\Z", out[-1]):
+        if out and ENDS_WITH_INITIAL.search(out[-1]):
             head = plain(out[-1])
             joined = f"{head} {plain(' '.join(pieces[at:]))}"
             if any(m.start() < len(head) < m.end() for rx in whole for m in rx.finditer(joined)):
@@ -237,8 +264,12 @@ def unwritten(run, known, stems):
 
 def read_rows(names_file, known, stems):
     """The rows of names.md's tables; every capitalised word it writes goes into `known`, its stem into `stems`."""
+    return rows_of(read(names_file), known, stems)
+
+
+def rows_of(text, known, stems):
     rows, table, cols = [], None, None
-    for line in read(names_file).split("\n"):
+    for line in text.split("\n"):
         take_words(line, known, stems)
         h = re.match(r"## (.+)", line)
         if h:
@@ -260,7 +291,7 @@ def read_rows(names_file, known, stems):
         name = strip(re.sub(r"\([^)]*\)", "", cell("Name")))
         parts = name.split(", ")
         # "Andromachus, Menedemus, Caranus" is three people, "Nicanor, the fleet commander" is one
-        several = len(parts) > 1 and all(regex.fullmatch(r"\p{Lu}[\p{L}\p{M}-]*", p) for p in parts)
+        several = len(parts) > 1 and all(ONE_NAME.fullmatch(p) for p in parts)
         forms = [f for f in map(plain, parts if several else name.split(";")) if f]
         brackets = re.findall(r"\(([^)]*)\)", cell("Name"))
         rows.append(Row(table, plain(name), forms, cell("Who"), cell("First named in"), several, brackets))
@@ -458,6 +489,119 @@ def map_words(story):
     return out
 
 
+def decoded(data):
+    """A reading's key is the hash of a file's bytes, so its text must come from those very bytes, not from a
+    second read of a file that may have changed between the two. The decoder is the one `yamlread.read` opens
+    a file with, so a byte that is no UTF-8 and a line end read as they did."""
+    return io.TextIOWrapper(io.BytesIO(data), encoding="utf-8", errors="replace", newline="").read()
+
+
+def file_bytes(path):
+    with open(path, "rb") as f:
+        return f.read()
+
+
+class Sentence(NamedTuple):
+    """Which of `keep` and `skip` counts depends on the words in lower case of all the story's texts, which a
+    sentence does not know: so it holds both and each call chooses."""
+    text: str
+    first: str | None
+    keep: tuple
+    skip: tuple
+    hits: tuple
+    found: tuple
+
+
+class Text(NamedTuple):
+    clean: str
+    sentences: tuple
+    small: frozenset
+    lines: tuple
+
+
+class Names:
+    """What a call reads from names.md, and what it reads from each text against it, kept for the next call.
+
+    Nothing here is read from anything but the bytes of names.md, the bytes of a text and the constants of this
+    module: so equal bytes give an equal reading wherever they stand, and it holds no path and no section. The table of the texts belongs to one reading of the names, since the names decide where a
+    sentence ends and what it names: a changed names.md gives a new reading with an empty table.
+    Nothing kept is changed once built, as calls in other threads read it at the same time.
+
+    A test that changes a constant of the module calls `clear()`."""
+
+    def __init__(self, names_file, data):
+        known, stems = set(), set()
+        rows = rows_of(decoded(data), known, stems)
+        if not rows:
+            raise NamesFileError(f"{names_file}: no table rows found")
+        shared = group_people(rows)
+        # every form of every row, the longest first, so "Perdiccas III" is taken before "Perdiccas"
+        forms = {}
+        for row in rows:
+            for f in row.forms:
+                forms.setdefault(f, []).append(row)
+        places = group_places(rows)
+        for row in rows:
+            row.forms, row.rest, row.telling = tuple(row.forms), tuple(row.rest), frozenset(row.telling)
+            row.brackets, row.others = tuple(row.brackets), tuple(row.others)
+        self.rows, self.known, self.stems = tuple(rows), frozenset(known), frozenset(stems)
+        self.shared = {key: tuple(rows_) for key, rows_ in shared.items()}
+        self.ordered = tuple((tuple(forms[f]), finder(f)) for f in sorted(forms, key=lambda f: -len(f)))
+        # no sentence ends at the initial of a name of names.md: "Thomas J. Green" is read whole
+        self.whole = tuple(finder(f) for f in forms if INITIAL.search(f))
+        self.keys = {key: finder(key) for key in shared}
+        self.places = {key: (tuple(rows_), frozenset(telling), tuple(longer), finder(key))
+                       for key, (rows_, telling, longer) in places.items()}
+        self.texts = Once()
+
+    def text(self, data):
+        raw = clean(decoded(data))
+        told = tuple(self.read_sentence(s) for s in sentences(raw, self.whole))
+        small = frozenset(w for s in told for w in words(s.text) if not capital(w))
+        return Text(raw, told, small, tuple(plain_lines(raw)))
+
+    def read_sentence(self, sentence):
+        tokens = list(WORD.finditer(sentence))
+
+        def unknown(i):
+            out = []
+            while i < len(tokens):
+                if not capital(tokens[i][0]):
+                    i += 1
+                    continue
+                j = i
+                while j + 1 < len(tokens) and capital(tokens[j + 1][0]) and re.fullmatch(
+                        "(?:[’']s)? ", sentence[tokens[j].end():tokens[j + 1].start()]):
+                    j += 1
+                news = unwritten([t[0] for t in tokens[i:j + 1]], self.known, self.stems)
+                if news:
+                    out.append(" ".join(news))
+                i = j + 1
+            return tuple(out)
+
+        first = tokens[0][0] if tokens and capital(tokens[0][0]) else None
+        keep = unknown(0)
+        rest = plain(sentence)
+        lower = {w.lower() for w in words(sentence)}
+        hits, found = [], []
+        for rows_, rx in self.ordered:
+            if rx.search(rest):
+                rest = rx.sub(" · ", rest)
+                hits += rows_
+        for key, rows_ in self.shared.items():
+            if self.keys[key].search(rest):
+                fits = tuple(r for r in rows_ if r.rest and all(w in lower for w in r.rest))
+                found.append((key, fits, any(w in lower for r in rows_ for w in r.telling)))
+        return Sentence(sentence, first, keep, unknown(1) if first else keep, tuple(hits), tuple(found))
+
+
+READINGS = Once()
+
+
+def clear():
+    READINGS.keep(lambda key: False)
+
+
 def names_check(name, sections=()):
     """The problems of a story's texts against its names.md, sorted, one a line; [] for none.
     `sections` are the section numbers as given on the command line, such as "030" or "30". Raises
@@ -490,18 +634,24 @@ def scan(name, sections=()):
         raise NamesFileError(f"{names_file}: no such file")
     wanted_sections = {number(s) for s in sections}
 
-    known, stems = set(), set()
-    rows = read_rows(names_file, known, stems)
-    if not rows:
-        raise NamesFileError(f"{names_file}: no table rows found")
-    shared = group_people(rows)
+    # The folder is in the key so that two roots which hold a story of one id, two worktrees of one server, do
+    # not drop each other's reading on every call.
+    data = file_bytes(names_file)
+    key, new_names = (os.path.abspath(story), hashlib.sha256(data).digest()), []
 
-    # every form of every row, the longest first, so "Perdiccas III" is taken before "Perdiccas"
-    forms = {}
-    for row in rows:
-        for f in row.forms:
-            forms.setdefault(f, []).append(row)
-    ordered = [(forms[f], finder(f)) for f in sorted(forms, key=lambda f: -len(f))]
+    def read_names():
+        names = Names(names_file, data)
+        new_names.append(names)
+        return names
+
+    names = READINGS.get(key, read_names)
+    # Only the call that built a reading trims the table, so a call that found all it asked for costs no other
+    # call a reading. One reading of the names is kept for a story's folder, and below the texts of its pages
+    # as they are now: that bounds the table with no count and no age. A reading that is dropped while another
+    # call holds it stays good for that call, as it is the reading of the bytes that call saw.
+    if new_names:
+        READINGS.keep(lambda k: k[0] != key[0] or k == key)
+    rows, shared, ordered = names.rows, names.shared, names.ordered
 
     pages_dir = os.path.join(story, "pages")
     pages = page_texts(pages_dir)
@@ -512,67 +662,62 @@ def scan(name, sections=()):
     def wanted(file):
         return not wanted_sections or number(section_of(file)) in wanted_sections
 
+    new_texts, held = [], set()
+
+    def read_text(file):
+        data = file_bytes(file)
+        digest = hashlib.sha256(data).digest()
+
+        def build():
+            text = names.text(data)
+            new_texts.append(digest)
+            return text
+
+        held.add(digest)
+        return names.texts.get(digest, build)
+
+    texts = [(file, read_text(file)) for file in pages]
+    if new_texts:
+        names.texts.keep(lambda digest: digest in held)
+
     # the word that opens a sentence is taken for a name only when no text of the story writes it in lower case
-    # and no sentence ends at the initial of a name of names.md: "Thomas J. Green" is read whole
-    whole = [finder(f) for f in forms if INITIAL.search(f)]
-    texts = [(file, sentences(read_clean(file), whole)) for file in pages]
-    common = {w for _, ss in texts for s in ss for w in words(s) if not capital(w)}
+    common = set().union(*(text.small for _, text in texts))
 
     def opener(w):
         return w.lower() in common or re.sub("-.*", "", w.lower(), count=1) in common or bool(
             re.search(r"(?:ing|ed|ly)\Z", w))
 
     problems, first_page, unknown = [], {}, {}
-    for file, ss in texts:
+    for file, text in texts:
         told, flagged = set(), set()   # shared names this page has pinned to a row, and those it has failed
-        for sentence in ss:
+
+        def hit(row):
+            first_page.setdefault(row, file)
+            if row.key in shared:
+                told.add(row.key)
+
+        for sentence in text.sentences:
             # names with no row
-            tokens = list(WORD.finditer(sentence))
-            i = 0
-            while i < len(tokens):
-                if not capital(tokens[i][0]) or (i == 0 and opener(tokens[0][0])):
-                    i += 1
-                    continue
-                j = i
-                while j + 1 < len(tokens) and capital(tokens[j + 1][0]) and re.fullmatch(
-                        "(?:[’']s)? ", sentence[tokens[j].end():tokens[j + 1].start()]):
-                    j += 1
-                news = unwritten([t[0] for t in tokens[i:j + 1]], known, stems)
-                if news:
-                    files = unknown.setdefault(" ".join(news), [])
-                    if file not in files:
-                        files.append(file)
-                i = j + 1
+            for news in sentence.skip if sentence.first and opener(sentence.first) else sentence.keep:
+                files = unknown.setdefault(news, [])
+                if file not in files:
+                    files.append(file)
 
             # the rows this sentence names
-            rest = plain(sentence)
-            lower = {w.lower() for w in words(sentence)}
-
-            def hit(row):
-                first_page.setdefault(row, file)
-                if row.key in shared:
-                    told.add(row.key)
-
-            for rows_, rx in ordered:
-                if rx.search(rest):
-                    rest = rx.sub(" · ", rest)
-                    for row in rows_:
-                        hit(row)
-            for key, rows_ in shared.items():
-                if not finder(key).search(rest):
-                    continue
-                fits = [r for r in rows_ if r.rest and all(w in lower for w in r.rest)]
+            for row in sentence.hits:
+                hit(row)
+            for key, fits, tells in sentence.found:
                 for row in fits:
                     hit(row)
                 if fits or key in told or key in flagged:
                     continue
-                if any(w in lower for r in rows_ for w in r.telling):
+                if tells:
                     told.add(key)
                     continue
                 flagged.add(key)
                 if wanted(file):
                     problems.append(f'{file}: "{key}" stands without the words that tell who it is; names.md has '
-                                    + ", ".join(f'"{r.name}"' for r in rows_))
+                                    + ", ".join(f'"{r.name}"' for r in shared[key]))
 
     # The words on each page's map stand alone in a legend or under an icon, so each must tell who a shared name
     # means by itself, though the page's text does. Only that is checked of them, not names with no row.
@@ -581,7 +726,7 @@ def scan(name, sections=()):
         for _, rx in ordered:
             if rx.search(rest):
                 rest = rx.sub(" · ", rest)
-        return [(key, rows_) for key, rows_ in shared.items() if finder(key).search(rest) and not (
+        return [(key, rows_) for key, rows_ in shared.items() if names.keys[key].search(rest) and not (
             any(r.rest and all(w in lower for w in r.rest) for r in rows_)
             or any(w in lower for r in rows_ for w in r.telling))]
 
@@ -606,40 +751,40 @@ def scan(name, sections=()):
 
     # The rules the story states for a script. Each reads a line of a text or the note of a marker, and asks the
     # whole page for the words that tell: the page's text, and for a note the note too.
-    places = group_places(rows)
+    places = names.places
     checks, works = stated(story)
+    checks = [(phrase, finder(phrase), kind, [finder(f) for f in forms_], say) for phrase, kind, forms_, say in checks]
+    works = [(work, finder(work)) for work in works]
 
     def breaks(text, page):
         """What a line or a note breaks, each as (the phrase, what to say of it)."""
         found = []
-        for key, (rows_, telling, longer) in places.items():
+        for key, (rows_, telling, longer, rx) in places.items():
             rest = text
             for form in longer:
                 rest = form.sub(" · ", rest)
-            if finder(key).search(rest) and not telling & {w.lower() for w in words(page)}:
+            if rx.search(rest) and not telling & {w.lower() for w in words(page)}:
                 found.append((key, "the page does not say which place it is; names.md has "
                               + ", ".join(f'"{r.name} ({r.brackets[0]})"' for r in rows_)))
-        for phrase, kind, forms_, say in checks:
+        for phrase, rx, kind, forms_, say in checks:
             rest = text
             for form in forms_ if kind == "within" else []:
-                rest = finder(form).sub(" · ", rest)
-            if finder(phrase).search(rest) and not (kind == "needs" and any(finder(f).search(page) for f in forms_)):
+                rest = form.sub(" · ", rest)
+            if rx.search(rest) and not (kind == "needs" and any(f.search(page) for f in forms_)):
                 found.append((phrase, say))
         return found
 
     page_text = {}
-    for file in pages:
-        raw = read_clean(file)
-        lines = plain_lines(raw)
-        page_text[os.path.dirname(os.path.dirname(file))] = page = " ".join(line for _, line in lines)
+    for file, text in texts:
+        page_text[os.path.dirname(os.path.dirname(file))] = page = " ".join(line for _, line in text.lines)
         if not wanted(file):
             continue
-        for at, line in lines:
+        for at, line in text.lines:
             problems += [f'{file}: "{phrase}" (line {at}): {say}' for phrase, say in breaks(line, page)]
-        for at, line in kept_lines(raw) if works else []:
+        for at, line in kept_lines(text.clean) if works else []:
             italics = [m.span() for m in ITALICS.finditer(line)]
-            for work in works:
-                bare = [m for m in finder(work).finditer(line)
+            for work, rx in works:
+                bare = [m for m in rx.finditer(line)
                         if not any(a < m.start() and m.end() < b for a, b in italics)]
                 if bare:
                     problems.append(f'{file}: "{work}" (line {at}): a work is written in italics, *{work}*; '

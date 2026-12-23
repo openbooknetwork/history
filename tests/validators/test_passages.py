@@ -303,3 +303,47 @@ def test_a_battle_gets_the_passages_of_its_claims(tmp_path):
     plan = small_story(tmp_path, '- id: first\n  rests_on: []\n- id: phase\n  phase_of: siege-1429\n',
                        "id: siege-1429\nname: Siege\nphases:\n  - moves: [{ unit: a, claim: \"010.1\" }]\n")
     assert "After it." in (plan / "passages-010-siege-1429.md").read_text()
+
+
+def test_a_file_another_call_removed_first_stops_no_run(tmp_path, monkeypatch):
+    """Two agents of one section run the script at the same moment, and both list the page files of an earlier run
+    before either removes them: the second then met a file that was gone and raised FileNotFoundError."""
+    from story.validators import passages
+
+    plan = small_story(tmp_path, '- id: first\n  rests_on: ["010.1"]\n')
+    listdir = os.listdir
+
+    def listed_before_the_other_call_removed(folder):
+        names = listdir(folder)
+        return [*names, "passages-010-gone.md"] if Path(folder).name == ".plan" else names
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(passages.os, "listdir", listed_before_the_other_call_removed)
+    made = passages.passages("small", "010")["made"]
+    assert [Path(f).name for f in made] == ["passages-010-first.md"]
+    assert "After it." in (plan / "passages-010-first.md").read_text()
+
+
+def test_a_reader_meets_a_whole_file_while_a_run_writes(tmp_path, monkeypatch):
+    """An agent reads a page's file while another agent of the section runs the script again: the file was away
+    from the moment the run removed it until it wrote it, and open and empty while it wrote."""
+    from story.validators import passages
+
+    plan = small_story(tmp_path, '- id: first\n  rests_on: ["010.1"]\n')
+    stale = plan / "passages-010-gone.md"
+    stale.write_text("old")
+    before = {f.resolve(): f.read_text() for f in (plan / "passages-010-first.md", plan / "passages-010.md")}
+    write_text, seen = passages.write_text, []
+
+    def watched(path, text):
+        assert Path(path).resolve() not in before, f"{path} is written in place"
+        seen.append({f: f.read_text() for f in before})
+        write_text(path, text)
+
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(passages, "write_text", watched)
+    passages.passages("small", "010")
+    assert seen == [before, before]
+    assert {f: f.read_text() for f in before} == before
+    assert not stale.exists()
+    assert [p.name for p in plan.iterdir() if p.name.startswith(".")] == []

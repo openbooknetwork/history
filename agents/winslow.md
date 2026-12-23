@@ -31,9 +31,11 @@ filter matches a name that contains yours, so keep the keys whose `agent_name` i
 - **`run_tasks` with the option `{"force_run": true}`** runs a task again that has already passed. Use it only
   where the task's instructions say its run can be repeated.
 
-Both return a batch id. `batch` with the session and that id gives each task of the batch its `status`, its
-`signal_message` and its `signal_context`. Ask again while the batch's own `status` is not `FINISHED`. To wait, ask
-`batch` again: a command that only sleeps is refused.
+Both answer at once with a batch id, and the batch runs on. Call `batch` with the session, that id and `wait: 240`:
+Winslow holds the call until the batch is complete, and then gives each task of the batch its `status`, its
+`signal_message` and its `signal_context`. Where the answer's `completed_at` is null, the 240 seconds were over
+first: make the same call again. Wait in no other way: a `batch` without `wait` answers at once, and each such call
+is a turn you pay for. A command that only sleeps is refused.
 
 ## What each status asks of you
 
@@ -47,6 +49,9 @@ Both return a batch id. `batch` with the session and that id gives each task of 
   review task that is `BLOCKED` with "waiting for producers" or "a producer has open failures" stops: that work
   is another agent's. So does a task that "does not stand", which waits on the writer of the file it names, and a
   task of yours that "waits on" an ask, which waits on the answer: `agents/making.md` says what an ask is.
+  A review task whose message says that the work "changed" some seconds ago waits until that work has stood
+  unchanged for five minutes, and its context gives the seconds left as `quiet_in`. Never wait for it, with `batch`
+  or in any other way: end and report. The launcher starts you again when the time is over.
 
 The message says what is missing, as a count where there are many things. The context holds the things counted,
 and the file of instructions under `instructions`. Beside the task's own keys, a context may hold `failures`, the

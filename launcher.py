@@ -11,7 +11,15 @@ agent name that has a task in ACTION_REQUIRED and no agent at work. A role's too
 in .claude/agents/. The launcher ends when no task asks for work, no agent is at work and no review waits for its
 work to be quiet (story.constraints.Quiet), and prints what is left. An agent whose tasks ask for the same thing
 after two runs is started no more: a person looks at it. Nor is an agent that was started `--starts` times, six by
-default, for one task that still asks: it trades one fault for another.
+default, for one task that still asks: it trades one fault for another. And a task of Winslow's own that is FAILED
+again after two runs keeps the launcher alive no more: no run of the launcher's puts it right.
+
+Before it ends, the launcher checks every task once more, the last look: a round takes minutes in a build, so an
+agent that ended in it can have changed a task the round had checked already. Where the last look gives the launcher
+something to do, a task to run, a review that waits, or an agent to start that no limit holds, it goes on. A limit
+holds an agent through the last look: a new ask starts an agent that asked the same thing, and nothing starts one
+that was started `--starts` times for a task that still asks. Its last lines begin with `stuck:` where a limit
+stopped an agent or a task stayed FAILED.
 
 An agent's dispatch carries its task keys and what Winslow asked of each task that asks, so the agent starts its
 first task without asking Winslow. Each agent's result is a file of its own in .winslow/local/agents/, named by the
@@ -174,6 +182,12 @@ class Launcher:
         self.starts = starts     # the most starts of an agent name for one task that still asks
         self.begun = Counter()   # the starts of an agent name for each task that asked, by the name and the key
         self.agents = {}         # each agent name at work: its process, the file of its result, and its start
+        # the rounds in a row whose check found a task FAILED, by its key: a run that fails each time would keep
+        # the launcher alive for ever
+        self.ran = Counter()
+        # a last look that found work, with no run and no agent at work since: the next end takes no other look,
+        # so a check that answers differently each time cannot keep the launcher alive
+        self.looked = False
 
     async def batch(self, tool, keys):
         """Submits a check or run batch and returns each task's outcome, by key."""
@@ -315,18 +329,16 @@ class Launcher:
         outcomes = await self.batch("check_tasks", list(tasks))
         checked = now()
         failed = [key for key, o in outcomes.items() if o["status"] == "FAILED"]
+        self.ran = Counter({key: self.ran[key] for key in failed})
         if failed and not self.dry:
+            # a spent task is run all the same: the work of an agent can be what its run waited for
             outcomes |= await self.batch("run_tasks", failed)
+            self.ran.update(failed)
+        if any(not self.spent(key) for key in failed):
+            self.looked = False
         ended = self.ended()
-        asking, sent, begun, started = {}, {}, set(), set()
-        for key, o in outcomes.items():
-            name = tasks[key].get("agent_name")
-            if o["status"] == "ACTION_REQUIRED" and name:
-                # the context too: two rounds of failures can carry the same message
-                said = json.dumps(o.get("signal_context"), sort_keys=True)
-                asking.setdefault(name, []).append((key, o.get("signal_message"), said))
-                sent.setdefault(name, []).append(
-                    {"key": key, "message": o.get("signal_message"), "context": o.get("signal_context")})
+        asking, sent = self.asks(tasks, outcomes)
+        begun, started = set(), set()
         for name, asks in asking.items():
             # an agent that ended in this round may have worked after the check: its asks wait for the next check
             if name in self.agents or name in ended or self.running_elsewhere(name):
@@ -351,24 +363,86 @@ class Launcher:
         # an agent started in this round has its last start still to work
         capped = [name for name in asking
                   if name not in stuck and name not in started and self.capped(name, asking[name])]
-        # a run this round can open a gate the round checked before it, so a round with a run is never the last
-        # a review that waits for its work to be quiet (story.constraints.Quiet) starts by itself
-        waits = any(o["status"] == "BLOCKED" and (o.get("signal_context") or {}).get("quiet_in")
-                    for o in outcomes.values())
-        if (not failed and not waits and not self.agents and not self.running()
-                and set(asking) <= {*stuck, *capped}):
-            counts = Counter(o["status"] for o in outcomes.values())
-            print("done:", dict(counts), flush=True)
-            for name in stuck:
-                print(f"{name} asks the same after {TRIES} sessions: {[ask[:2] for ask in asking[name]]}", flush=True)
-            for name in capped:
-                print(f"{name} still asks after {self.starts} sessions for one task: "
-                      f"{[ask[:2] for ask in asking[name]]}", flush=True)
-            for key, o in outcomes.items():
-                if o["status"] in ("BLOCKED", "ERROR"):
-                    print(f"{o['status']} {key}: {o.get('signal_message')}", flush=True)
-            return False
-        return True
+        at_work = bool(self.agents or self.running())
+        if at_work:
+            # this launcher's agent or another's: it can end in a round that checked its task already
+            self.looked = False
+        # a run this round can open a gate the round checked before it, so a round with a run is never the last.
+        # The run of a spent task is followed by the last look, which checks that gate
+        if (any(not self.spent(key) for key in failed) or self.waits(outcomes) or at_work
+                or not set(asking) <= {*stuck, *capped}):
+            return True
+        if not self.dry and not self.looked:
+            # the round's answers can be older than the work of an agent that ended in it: the ending rests on a
+            # check made after every agent has ended
+            outcomes = await self.batch("check_tasks", list(tasks))
+            asking, _ = self.asks(tasks, outcomes)
+            found = self.work(outcomes, asking)
+            if found:
+                self.looked = True
+                print(f"the last look found work, so the launcher goes on: {'; '.join(found)}", flush=True)
+                return True
+        limits = {name: self.limit(name, asks) for name, asks in asking.items()}
+        spent = [key for key, o in outcomes.items() if o["status"] == "FAILED"]
+        counts = Counter(o["status"] for o in outcomes.values())
+        print("done:", dict(counts), flush=True)
+        for name, limit in limits.items():
+            said = (f"asks the same after {TRIES} sessions" if limit == "same"
+                    else f"still asks after {self.starts} sessions for one task")
+            print(f"stuck: {name} {said}: {[ask[:2] for ask in asking[name]]}", flush=True)
+        for key in spent:
+            print(f"stuck: {key} is FAILED after {self.ran[key]} runs: {outcomes[key].get('signal_message')}",
+                  flush=True)
+        for key, o in outcomes.items():
+            if o["status"] in ("BLOCKED", "ERROR"):
+                print(f"{o['status']} {key}: {o.get('signal_message')}", flush=True)
+        left = ([f"{', '.join(limits)} started no more, with {sum(map(len, asking.values()))} of {len(outcomes)} "
+                 f"tasks that still ask"] if limits else [])
+        left += [f"{', '.join(spent)} FAILED after every run"] if spent else []
+        if left:
+            # the last line, for whoever reads the end of the output alone
+            print(f"stuck: {'; '.join(left)}: a person looks at each", flush=True)
+        return False
+
+    @staticmethod
+    def asks(tasks, outcomes):
+        """What each agent name's tasks ask, by name: as the launcher compares it from round to round, and as a
+        dispatch sends it."""
+        asking, sent = {}, {}
+        for key, o in outcomes.items():
+            name = tasks[key].get("agent_name")
+            if o["status"] == "ACTION_REQUIRED" and name:
+                # the context too: two rounds of failures can carry the same message
+                said = json.dumps(o.get("signal_context"), sort_keys=True)
+                asking.setdefault(name, []).append((key, o.get("signal_message"), said))
+                sent.setdefault(name, []).append(
+                    {"key": key, "message": o.get("signal_message"), "context": o.get("signal_context")})
+        return asking, sent
+
+    @staticmethod
+    def waits(outcomes):
+        """True where a review waits for its work to be quiet (story.constraints.Quiet): it starts by itself."""
+        return any(o["status"] == "BLOCKED" and (o.get("signal_context") or {}).get("quiet_in")
+                   for o in outcomes.values())
+
+    def limit(self, name, asks):
+        """The limit that keeps an agent name from another start for these asks, `same` or `starts`, or None. It
+        counts nothing, so a look can ask it."""
+        if self.asked.get(name) == asks and self.tried[name] >= TRIES:
+            return "same"
+        return "starts" if self.capped(name, asks) else None
+
+    def work(self, outcomes, asking):
+        """What the last look leaves the launcher to do, a line each: only this keeps it from ending. A status that
+        changed with nothing to do for it is no reason to go on."""
+        found = [f"{key} is FAILED" for key, o in outcomes.items() if o["status"] == "FAILED" and not self.spent(key)]
+        found += ["a review waits for its work to be quiet"] if self.waits(outcomes) else []
+        return found + [f"{name} is asked for {', '.join(key for key, *_ in asks)}"
+                        for name, asks in asking.items() if not self.limit(name, asks)]
+
+    def spent(self, key):
+        """True where a task was FAILED again after TRIES runs in a row: it is no reason to go on."""
+        return self.ran[key] > TRIES
 
     def capped(self, name, asks):
         """True where an agent name was started the most times for one of the tasks that ask now: an agent that

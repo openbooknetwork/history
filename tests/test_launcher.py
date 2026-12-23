@@ -400,3 +400,227 @@ def test_the_note_of_a_session_whose_images_are_found_later_is_read_from_its_man
     assert launcher.with_images(None, False) is None and launcher.with_images("a note", False) == "a note"
     assert launcher.with_images(None, True) == launcher.IMAGES_LATER
     assert launcher.with_images("a note", True) == "a note\n\n" + launcher.IMAGES_LATER
+
+
+LATE = [
+    {"key": "write-texts-1", "groups": ["section-writer"], "agent_name": "section-writer-020"},
+    {"key": "edit-story-1", "groups": ["editor"], "agent_name": "editor"},
+]
+PASSED = {"status": "COMPLETED"}
+BEHIND = {"status": "BLOCKED", "signal_message": "waiting for producers: write-texts (020) (ACTION REQUIRED)"}
+
+
+def asked(message, **context):
+    return {"status": "ACTION_REQUIRED", "signal_message": message, "signal_context": context}
+
+
+def a_winslow(checks, roster=LATE, dry=False, **options):
+    """A launcher whose Winslow answers each check batch with the next of `checks`, and the last of them from then
+    on. `seen` holds the number of each check made, so a test can tell a round's check from a last look, and `ran`
+    the keys of each run. A run changes no answer."""
+    seen, ran = [], []
+
+    async def call(tool, **values):
+        if tool == "roster":
+            return SimpleNamespace(content=[SimpleNamespace(text=json.dumps(task)) for task in roster])
+        if tool == "check_tasks":
+            seen.append(min(len(seen), len(checks) - 1))
+        if tool == "run_tasks":
+            ran.append(values["keys"])
+        answer = {"batch_uuid": "b"} if tool != "batch" else {"status": "FINISHED", "tasks": checks[seen[-1]]}
+        return SimpleNamespace(content=[SimpleNamespace(text=json.dumps(answer))])
+    one = launcher.Launcher(call, "build", "a-story", "s-1", dry, None, **options)
+    one.seen, one.ran_keys = seen, ran
+    return one
+
+
+def rounds(one, most=12):
+    """Runs the launcher's rounds until it ends, each started agent ending before the next round. Returns what
+    each round answered."""
+    went = []
+    while len(went) < most and (not went or went[-1]):
+        for agent in one.agents.values():
+            agent.process.returncode = 0
+        went.append(asyncio.run(one.round()))
+    return went
+
+
+def test_the_last_look_sees_what_an_agent_changed_after_the_round_checked_it(local, capsys):
+    # 20 Dec 2026, ww1-south-1914-1918: a round of six minutes checked the writer's task, then the editor failed
+    # that work and ended, and the round's stale answer had no task that asked
+    stale = {"write-texts-1": PASSED, "edit-story-1": BEHIND}
+    failed = {"write-texts-1": asked("the reviews have failures"), "edit-story-1": BEHIND}
+    one = a_winslow([{"write-texts-1": PASSED, "edit-story-1": asked("the work is not reviewed")}, stale, failed])
+    assert asyncio.run(one.round()) is True and set(one.agents) == {"editor"}
+    one.agents["editor"].process.returncode = 0
+    assert asyncio.run(one.round()) is True, "the launcher ended on the answer of before the editor's work"
+    assert one.seen == [0, 1, 2] and len(local.started) == 1, "the last look itself starts no agent"
+    said = capsys.readouterr().out
+    assert "the last look found work, so the launcher goes on: section-writer-020 is asked for write-texts-1" in said
+    assert "done:" not in said
+    assert asyncio.run(one.round()) is True and set(one.agents) == {"section-writer-020"}
+
+
+def test_the_last_look_sees_a_fix_that_no_check_of_its_agent_registered(local, capsys):
+    # the writer made its fix and ended before its own check was through: its task asks the same in the round's
+    # answer, and only a later check reads the fix
+    roster = LATE + [{"key": "check-texts-1", "groups": ["fact-checker"], "agent_name": "fact-checker-020"}]
+    asks = {"write-texts-1": asked("the reviews have failures"), "edit-story-1": BEHIND, "check-texts-1": BEHIND}
+    fixed = {"write-texts-1": PASSED, "edit-story-1": BEHIND, "check-texts-1": asked("1 producer to review")}
+    one = a_winslow([asks] * 5 + [fixed], roster)
+    # two runs and the rounds they ended in, then the round that would end on the same ask
+    assert rounds(one, most=5) == [True] * 5
+    assert one.seen == [0, 1, 2, 3, 4, 5] and len(local.started) == 2
+    assert "the launcher goes on: fact-checker-020 is asked for check-texts-1" in capsys.readouterr().out
+    assert asyncio.run(one.round()) is True and set(one.agents) == {"fact-checker-020"}
+
+
+def test_a_last_look_that_changes_nothing_ends_the_launcher(local, capsys):
+    left = {"write-texts-1": {"status": "BLOCKED", "signal_message": "the maps do not stand"}, "edit-story-1": BEHIND}
+    one = a_winslow([left])
+    assert asyncio.run(one.round()) is False
+    assert len(one.seen) == 2 and not local.started
+    said = capsys.readouterr().out
+    assert "done: {'BLOCKED': 2}" in said and "BLOCKED write-texts-1: the maps do not stand" in said
+    assert "stuck" not in said and "last look" not in said
+
+
+def test_a_status_that_changed_with_nothing_to_do_for_it_ends_the_launcher(local, capsys):
+    before = {"write-texts-1": {"status": "BLOCKED", "signal_message": "the maps do not stand"}, "edit-story-1": BEHIND}
+    after = {"write-texts-1": {"status": "ERROR", "signal_message": "no such file"}, "edit-story-1": BEHIND}
+    one = a_winslow([before, after])
+    assert asyncio.run(one.round()) is False
+    # what is left is printed as the last look gave it
+    assert "ERROR write-texts-1: no such file" in capsys.readouterr().out
+
+
+def test_an_agent_that_asked_the_same_twice_stays_stopped_through_the_last_look(local, capsys):
+    same = {"write-texts-1": asked("the reviews have failures", failures=["a"]), "edit-story-1": BEHIND}
+    one = a_winslow([same])
+    assert rounds(one) == [True, True, True, True, False]
+    assert len(local.started) == 2 and len(one.seen) == 6
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert ("stuck: section-writer-020 asks the same after 2 sessions: "
+            "[('write-texts-1', 'the reviews have failures')]") in lines
+    assert lines[-1] == ("stuck: section-writer-020 started no more, with 1 of 2 tasks that still ask: "
+                         "a person looks at each")
+
+
+def test_an_agent_that_asked_the_same_twice_is_started_for_a_new_ask_of_the_last_look(local):
+    same = {"write-texts-1": asked("the reviews have failures", failures=["a"]), "edit-story-1": BEHIND}
+    new = {"write-texts-1": asked("the reviews have failures", failures=["b"]), "edit-story-1": BEHIND}
+    one = a_winslow([same] * 5 + [new])
+    assert rounds(one, most=6) == [True] * 6
+    assert len(local.started) == 3 and one.tried["section-writer-020"] == 1
+
+
+def test_an_agent_at_its_most_starts_stays_stopped_whatever_the_last_look_asks(local, capsys):
+    checks = [{"write-texts-1": asked("the reviews have failures", failures=[n]), "edit-story-1": BEHIND}
+              for n in range(8)]
+    one = a_winslow(checks, starts=1)
+    # the round its one run ended in is the last: the look, made after that run, asks a new thing in vain
+    assert rounds(one) == [True, False]
+    assert len(local.started) == 1 and one.seen == [0, 1, 2]
+    assert "stuck: section-writer-020 still asks after 1 sessions for one task: " in capsys.readouterr().out
+
+
+def test_a_last_look_whose_work_the_next_round_does_not_find_is_the_last(local):
+    # a check that answers differently each time: one look goes on, and the round after it ends with no other
+    nothing = {"write-texts-1": PASSED, "edit-story-1": BEHIND}
+    one = a_winslow([nothing, {"write-texts-1": {"status": "FAILED"}, "edit-story-1": BEHIND}, nothing])
+    assert asyncio.run(one.round()) is True
+    assert asyncio.run(one.round()) is False
+    assert one.seen == [0, 1, 2] and not local.started
+
+
+def test_a_dry_run_takes_no_last_look(local):
+    one = a_winslow([{"write-texts-1": PASSED, "edit-story-1": BEHIND}], dry=True)
+    assert asyncio.run(one.round()) is False and len(one.seen) == 1
+
+
+NOTHING = {"write-texts-1": PASSED, "edit-story-1": BEHIND}
+WRITER = {"write-texts-1": asked("the reviews have failures"), "edit-story-1": BEHIND}
+OWN = LATE + [{"key": "slice-brief", "groups": [], "agent_name": None}]
+BROKEN = {**NOTHING, "slice-brief": {"status": "FAILED", "signal_message": "the brief has no sections"}}
+
+
+def test_a_wait_the_last_look_finds_holds_the_launcher_with_one_check_a_round(local, capsys):
+    wait = {"write-texts-1": PASSED, "edit-story-1": {
+        "status": "BLOCKED", "signal_message": "the work of write-texts (020) changed 9 s ago",
+        "signal_context": {"quiet_in": 292}}}
+    one = a_winslow([NOTHING, wait, wait, wait, NOTHING])
+    # the wait ends by the clock alone, story.constraints.Quiet: no round in between takes a look of its own
+    assert rounds(one) == [True, True, True, False]
+    assert one.seen == [0, 1, 2, 3, 4] and not local.started
+    assert "the launcher goes on: a review waits for its work to be quiet" in capsys.readouterr().out
+
+
+def test_each_end_after_a_start_takes_a_last_look_of_its_own(local):
+    # the case of 20 Dec 2026 twice in one run: the second stale round is no end either
+    editor = {"write-texts-1": PASSED, "edit-story-1": asked("the work is not reviewed")}
+    one = a_winslow([editor, NOTHING, WRITER, editor, NOTHING, WRITER])
+    assert rounds(one, most=4) == [True] * 4
+    assert one.seen == [0, 1, 2, 3, 4, 5] and len(local.started) == 2
+
+
+def test_an_end_after_a_run_takes_a_last_look_of_its_own(local):
+    failed = {**NOTHING, "slice-brief": {"status": "FAILED"}}
+    done = {**NOTHING, "slice-brief": PASSED}
+    one = a_winslow([done, failed, failed, done, {**WRITER, "slice-brief": PASSED}], OWN)
+    # the first look finds the task to run; the round that ends after its run looks again, and finds the writer
+    assert rounds(one, most=3) == [True] * 3
+    assert one.seen == [0, 1, 2, 3, 4] and one.ran_keys == [["slice-brief"]]
+
+
+def test_an_end_after_an_agent_of_another_launcher_takes_a_last_look_of_its_own(local):
+    # a look found work that the next check did not show, and then an agent this launcher did not start worked
+    # through a round that had checked its task already
+    one = a_winslow([NOTHING, WRITER, NOTHING, NOTHING, WRITER])
+    assert asyncio.run(one.round()) is True
+    local.ps = "claude -p story: a-story\\012winslow session: s-1\\012agent name: editor\\012\\012Read\n"
+    assert asyncio.run(one.round()) is True and one.seen == [0, 1, 2]
+    local.ps = ""
+    assert asyncio.run(one.round()) is True, "the launcher ended on the answer of before that agent's end"
+    assert one.seen == [0, 1, 2, 3, 4] and not local.started
+
+
+def test_a_task_that_is_failed_after_every_run_ends_the_launcher(local, capsys):
+    one = a_winslow([BROKEN], OWN)
+    assert rounds(one) == [True, True, False]
+    # the round that ends runs it too, and its last look is the check after that run
+    assert one.ran_keys == [["slice-brief"]] * 3 and len(one.seen) == 4
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert "stuck: slice-brief is FAILED after 3 runs: the brief has no sections" in lines
+    assert lines[-1] == "stuck: slice-brief FAILED after every run: a person looks at each"
+
+
+def test_a_failed_task_that_passed_in_between_has_its_runs_again(local):
+    one = a_winslow([BROKEN, BROKEN, {**WRITER, "slice-brief": PASSED}, BROKEN, BROKEN, BROKEN], OWN)
+    assert rounds(one, most=5) == [True] * 5
+    assert not one.spent("slice-brief") and len(one.ran_keys) == 4
+
+
+def test_a_spent_task_does_not_end_the_launcher_while_other_work_is_left(local, capsys):
+    one = a_winslow([BROKEN, BROKEN, BROKEN, {**BROKEN, **WRITER}], OWN)
+    # the third round would end; its last look finds the writer asked, and the launcher goes on to start it
+    assert rounds(one, most=4) == [True] * 4
+    assert set(one.agents) == {"section-writer-020"} and "done:" not in capsys.readouterr().out
+
+
+def test_the_run_of_a_spent_task_is_no_reason_for_another_last_look(local):
+    # a check that answers differently each time, beside a task that is run in every round
+    one = a_winslow([BROKEN] * 3 + [{**BROKEN, **WRITER}, BROKEN] * 20, OWN)
+    assert rounds(one) == [True, True, True, False]
+    assert one.seen == [0, 1, 2, 3, 4] and not local.started
+
+
+@pytest.mark.parametrize("first", [0, 1])
+def test_an_ask_that_alternates_between_two_ends_the_launcher(local, capsys, first):
+    two = [{"write-texts-1": asked("the reviews have failures", failures=[n]), "edit-story-1": BEHIND}
+           for n in ("a", "b")]
+    one = a_winslow([two[(first + n) % 2] for n in range(200)])
+    went = rounds(one, most=60)
+    # each start counts against the one task, whatever it asks: `--starts` ends what the rule of the same ask
+    # does not
+    assert went[-1] is False and len(local.started) <= one.starts
+    assert capsys.readouterr().out.strip().split("\n")[-1].startswith("stuck: section-writer-020 started no more")

@@ -7,7 +7,7 @@ import pytest
 import yaml
 
 from story import rules
-from story.forms.files import OLD, UNDATED, old_form
+from story.forms.files import OLD, PLANNED_BEFORE_N6, UNDATED, old_form
 from story.rules.plan import wikipedia_alone
 from tests.new_form_story import BATTLE as FOUGHT
 from tests.new_form_story import NO_PHASES, build, card_alone, dump, unplanned
@@ -476,6 +476,13 @@ CASES = [
         "a form of names.yaml, in place of `Vigneulles`, for the marker `allenstein` of the page `the-lakes`",
     ),
     (
+        "N6",
+        "plan",
+        S020,
+        put(f"{P020}/text.yaml", "section", "introduces", ["the Treaty of London"]),
+        "words that names.yaml writes, in place of `Treaty`, `London`, for `the Treaty of London` under `introduces`",
+    ),
+    (
         "N3",
         "plan",
         S020,
@@ -775,7 +782,7 @@ def test_a_story_that_breaks_a_rule_gets_its_line(tmp_path, rule, name, params, 
 
 def test_every_rule_of_the_spec_has_a_case():
     ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 30)] + [f"P{n}" for n in range(1, 7)]
-    ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 6)] + [f"M{n}" for n in range(1, 6)]
+    ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 6)]
     ids += [f"S{n}" for n in range(1, 9)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {
         "O10": "dropped: it refuses right data (the design's review, B1)",
@@ -872,6 +879,23 @@ def test_the_lines_that_may_be_asked_name_their_owner(tmp_path):
     alone = build(tmp_path / "alone", put("shared/battles/lakes-1914/battle.yaml", "lnglat", [25.0, 54.0]))
     assert [(fault.rule, fault.ask) for fault in rules.run("plan", alone, **S020).faults] == [("S6", None)]
     assert sorted(rules.run("plan", story, **S020).asked) == ["map-architect", "names", "overseer"]
+
+
+def test_an_introduction_is_held_against_the_names(tmp_path):
+    """N6: a word the names write anywhere passes, a `who` cell too, as it passes the build's names check. The
+    line may be asked of the names, with a key. A story planned before the rule gets no line."""
+    introduces = [f"{P020}/text.yaml", "section", "introduces"]
+    named = build(tmp_path, put(*introduces, ["Paul von Hindenburg", "the Eighth Army", "the Germans", "Russia"]))
+    assert rules.run("plan", named, **S020).lines == []
+    (tmp_path / "new").mkdir()
+    story = build(tmp_path / "new", put(*introduces, ["Hindenburg", "the Treaty of London"]))
+    assert [(fault.rule, fault.ask, fault.key) for fault in rules.run("plan", story, **S020).faults] == [
+        ("N6", "names", "N6 the Treaty of London")
+    ]
+    assert "ww1-south-1914-1918" in PLANNED_BEFORE_N6 and set(OLD) < set(PLANNED_BEFORE_N6)
+    before = story.with_name(PLANNED_BEFORE_N6[-1])
+    shutil.copytree(story, before)
+    assert rules.run("plan", before, **S020).lines == []
 
 
 def test_the_two_plans_give_lines_on_different_things(tmp_path):

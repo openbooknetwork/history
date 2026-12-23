@@ -216,15 +216,30 @@ class NamesFileError(Exception):
     """The story or its names file cannot be checked: status 2."""
 
 
+def take_words(text, known, stems):
+    """The one reading of the names for this check and for N6 of story/rules/plan.py: were there two, the plan
+    could pass a name that the build then refuses."""
+    for w in words(text):
+        if capital(w):
+            known.add(w)
+            if len(stem(w)) > 3:
+                stems.add(stem(w))
+
+
+def unwritten(run, known, stems):
+    """Shared with N6 of story/rules/plan.py, so that the plan refuses no name that this check takes."""
+    def is_known(w):
+        return (w in known or re.sub(r"n?s?\Z", "", w, count=1) in known
+                or (len(stem(w)) > 3 and stem(w) in stems))
+
+    return [w for w in run if len(w) > 1 and not numeral(w) and w not in NOT_NAMES and not is_known(w)]
+
+
 def read_rows(names_file, known, stems):
     """The rows of names.md's tables; every capitalised word it writes goes into `known`, its stem into `stems`."""
     rows, table, cols = [], None, None
     for line in read(names_file).split("\n"):
-        for w in words(line):
-            if capital(w):
-                known.add(w)
-                if len(stem(w)) > 3:
-                    stems.add(stem(w))
+        take_words(line, known, stems)
         h = re.match(r"## (.+)", line)
         if h:
             table, cols = strip(h[1]), None
@@ -497,10 +512,6 @@ def scan(name, sections=()):
     def wanted(file):
         return not wanted_sections or number(section_of(file)) in wanted_sections
 
-    def is_known(w):
-        return (w in known or re.sub(r"n?s?\Z", "", w, count=1) in known
-                or (len(stem(w)) > 3 and stem(w) in stems))
-
     # the word that opens a sentence is taken for a name only when no text of the story writes it in lower case
     # and no sentence ends at the initial of a name of names.md: "Thomas J. Green" is read whole
     whole = [finder(f) for f in forms if INITIAL.search(f)]
@@ -526,8 +537,7 @@ def scan(name, sections=()):
                 while j + 1 < len(tokens) and capital(tokens[j + 1][0]) and re.fullmatch(
                         "(?:[’']s)? ", sentence[tokens[j].end():tokens[j + 1].start()]):
                     j += 1
-                news = [t[0] for t in tokens[i:j + 1]]
-                news = [w for w in news if len(w) > 1 and not numeral(w) and w not in NOT_NAMES and not is_known(w)]
+                news = unwritten([t[0] for t in tokens[i:j + 1]], known, stems)
                 if news:
                     files = unknown.setdefault(" ".join(news), [])
                     if file not in files:

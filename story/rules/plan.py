@@ -10,26 +10,28 @@ held by P1, a battle's phases by B4, and its phase pages are its phases (story/b
 the brief's `pages`, and each says its line to the agent that wrote the pages (tests/test_rules.py).
 
 Each line goes to an agent that may write the file it names, or may be asked of the owner of that file: the names
-(N3), the map architect (M2, M4, M5, C47, C48), the overseer (P3, P5, P6, B4, B7, and S4 for a ruling), and the
+(N3, N6), the map architect (M2, M4, M5, C47, C48), the overseer (P3, P5, P6, B4, B7, and S4 for a ruling), and the
 section coordinator, for the `bbox` of a page that a card of a battle with phases lies outside (S6).
 """
 
 import re
 from pathlib import Path
 
+from story import markdown
 from story.brief import earlier, moment
 from story.forms import prose
 from story.forms.base import Fault
 from story.forms.battle import BattlePlan
 from story.forms.claims import Claims
 from story.forms.design import Design
-from story.forms.files import FETCHED, Files, lines
+from story.forms.files import FETCHED, PLANNED_BEFORE_N6, Files, lines
 from story.forms.names import Names
 from story.forms.pages import PageList
 from story.names import named, people_of
 from story.rules import validation
 from story.rules.pre_plan import PAGE_RULES, page_list_form, pages_file
 from story.validators.card_guard import authors, figure_text, places_of
+from story.validators.names_check import capital, take_words, unwritten, words
 
 ARCHITECT, NAMES, OVERSEER, SECTION = "map-architect", "names", "overseer", "section-coordinator"
 
@@ -306,6 +308,27 @@ def places_are_named(files, section):
                 )
 
 
+def introductions_are_named(files, section):
+    """N6: each word with a capital letter in an item of `introduces` is a word the names write. The build's names
+    check refuses a text that writes a name the names do not, and no agent of the build may change the names: so
+    the test is that check's own, on the names as the build exports them."""
+    names, text = files.names_file().value, files.texts(section).value
+    if names is None or text is None or files.story.name in PLANNED_BEFORE_N6:
+        return
+    known, stems = set(), set()
+    take_words(markdown.names(files.story), known, stems)
+    for item in text.section.introduces or ():
+        news = unwritten([word for word in words(item) if capital(word)], known, stems)
+        if news:
+            yield Fault(
+                f"text.yaml: words that names.yaml writes, in place of {', '.join(f'`{word}`' for word in news)}, "
+                f"for `{item}` under `introduces`",
+                "N6",
+                NAMES,
+                f"N6 {item}",
+            )
+
+
 def images(files, section):
     text = files.texts(section).value
     return text.images if text else []
@@ -499,6 +522,7 @@ validation(
         zones_fit_their_pages,
         boxes_and_tallies,
         places_are_named,
+        introductions_are_named,
         an_image_once,
         images_stand_on_the_plan,
         figures_name_their_claims,

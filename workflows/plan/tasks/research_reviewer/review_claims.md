@@ -63,6 +63,10 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
   says it. Two works that follow one chronicle are one source.
 - **The standing.** Where two sources differ the claim is `disputed`, and where a source says a point is not known it
   is `open`.
+- **A man and his unit.** Where a claim gives a commander with his unit, search the sources for the man and for the
+  unit with the second tool, and read every hit, an order of battle first. Where a file shows only its first hits,
+  ask for the rest with `--hits <count>`. The claim's own quote can hold the fault. Where two passages differ, in
+  one work or in two, the claim is `disputed`.
 - **A thin claim.** A claim marked `thin` passes on its source: the user rules on it. It is a failure only where you
   can name the file, or the work, that gives it and that its search left out. A claim the story turns on that has
   `wikipedia` quotes alone and no mark is a failure: the researcher searches once, then marks it.
@@ -74,8 +78,8 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 - **Enough sources.** The section has the least number of `scholarly` sources the other sections have.
 - **The pages are covered.** Each page has the claims its `tells` needs, and each battle the claims of its card.
 
-Check in full each date, each place and each figure, every `agreed` claim, every entry of `not_found`, and each claim
-the story turns on. Of the rest, read one in three.
+Check in full each date, each place and each figure, each commander given with his unit, every `agreed` claim, every
+entry of `not_found`, and each claim the story turns on. Of the rest, read one in three.
 
 ## Limits
 

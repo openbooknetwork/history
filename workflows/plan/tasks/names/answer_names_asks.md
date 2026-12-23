@@ -3,7 +3,8 @@
 ## Goal
 
 Each ask to you has an answer. A section coordinator writes an ask where a marker or a station of a route names a
-place that the names file lacks. Its task waits until you answer. The context lists the asks under `asks`.
+place that the names file lacks, or where the `introduces` of its `text.yaml` holds a name with a word that the
+names file does not write. Its task waits until you answer. The context lists the asks under `asks`.
 
 ## Reads
 
@@ -19,6 +20,10 @@ place that the names file lacks. Its task waits until you answer. The context li
   the form under `also`. Then answer `changed`.
 - The file has the place in another form, or no source names it: answer `stands`, and give in the reason the form the
   asker writes.
+- The section introduces a name the file does not write, and the claims give the name: give it an entry, or a rule
+  under `rules` where it is no person, place or state. Then answer `changed`.
+- The file has that name in another form, or no claim gives it: answer `stands`, and give in the reason the form the
+  asker writes, or say that the item goes.
 
 You do not answer `outline`: that ruling is the overseer's.
 

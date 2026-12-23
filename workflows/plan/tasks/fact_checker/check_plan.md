@@ -69,6 +69,10 @@ fingerprint: "9c2e41d0"   # the fingerprint the context gives for this file
 - **Borders.** A check already holds that each zone of the map design names a claim or is marked as a
   `reconstruction`. Read whether the `basis` of a reconstruction says what it is inferred from. Where a page's `tells`
   turns on the border, read the claim's source too.
+- **Who holds the land.** For each page, the zones its map takes agree with what the claims of the section say of
+  who holds that land on the page's days. A zone that shows land as one side's, on days when the claims give it to
+  another, is a failure that names the page and the claims. Where the map design gives the page that zone, say so
+  in the failure: the coordinator then asks the map architect to change the design.
 - **Cards.** Each figure of a card, in `battles.yaml` or in a battle's plan, names its author and stands in a source.
   The card under `shared/battles/` names no author, and ends with `*` each figure whose plan names one.
   The sides are the camps of the battle, as "Battle cards" says: allies on sides of their own, allied states merged

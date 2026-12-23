@@ -133,6 +133,11 @@ def no_place(files):
     files[".plan/020-the-battle/map.yaml"]["the-lakes"]["markers"]["allenstein"]["name"] = "Ortelsburg"
 
 
+def no_introduction(files):
+    """N6: the text plan of 020 introduces a name that names.yaml does not write."""
+    files[".plan/020-the-battle/text.yaml"]["section"]["introduces"] = ["the Treaty of London"]
+
+
 def two_phases(files):
     """B4: the brief gives Tannenberg two phase pages, and its plan has one phase."""
     brief = files[".plan/brief.yaml"]
@@ -573,6 +578,33 @@ def test_row_4_a_place_with_no_name(root, monkeypatch):  # noqa: F811
     assert found["answer-names-asks"].status in early.PASSING and found["decide-names"].status in early.PASSING
     one = found["write-plan 020"]
     assert one.status in early.PASSING or not any("Ortelsburg" in lack for lack in one.lacks), one.lacks
+    none_bad(found)
+
+
+def test_row_11_an_introduction_with_no_name(root, monkeypatch):  # noqa: F811
+    story, key = road(
+        root,
+        monkeypatch,
+        "plan",
+        no_introduction,
+        "write-plan 020",
+        "plan-020",
+        "names",
+        "answer-names-asks",
+        "words that names.yaml writes, in place of `Treaty`, `London`",
+        file="names.yaml",
+        entry="the rules",
+    )
+    # the names agent writes the name into a rule and answers `changed`: the line is gone, and nothing waits
+    names = story / ".plan" / "names.yaml"
+    data = yaml.safe_load(names.read_text())
+    data["rules"] = [*(data.get("rules") or []), "The agreement of 26 April 1915 is the Treaty of London."]
+    names.write_text(dump(data))
+    ask(story, "plan-020", key, "names", "changed", file="names.yaml", entry="the rules")
+    found = checked(root, monkeypatch, "plan")
+    assert found["answer-names-asks"].status in early.PASSING and found["decide-names"].status in early.PASSING
+    one = found["write-plan 020"]
+    assert one.status in early.PASSING or not any("Treaty" in lack for lack in one.lacks), one.lacks
     none_bad(found)
 
 

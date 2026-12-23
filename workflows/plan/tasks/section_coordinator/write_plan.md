@@ -179,9 +179,9 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
 - Where the claims lack what a decision of yours needs, do not search for it: say in your report what is missing.
 - Write only the four files of your section's plan, the cards of its battles that have a card alone, and your asks.
   Every card stands before a page that shows it is built.
-- Where the names lack a place, the map design lacks a zone for your page's days, sets a tally your pages cannot
-  count or has an `extent` too small for a page, or the brief's two dates do not fit the sources, and the earlier
-  file is the one at fault, write an ask.
+- Where the names lack a place or a name of your `introduces`, the map design lacks a zone for your page's days,
+  sets a tally your pages cannot count or has an `extent` too small for a page, or the brief's two dates do not fit
+  the sources, and the earlier file is the one at fault, write an ask.
 - A battle coordinator may ask you for the `bbox` of its battle's page, where its card lies outside it: your task
   `answer-plan-asks` then asks for the answer.
 - A battle with phases that the overseer rules `no-phases`, since no file gives the positions of both sides, keeps

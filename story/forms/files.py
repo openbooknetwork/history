@@ -47,6 +47,15 @@ OLD = (
 # The stories whose source map was agreed before `dates`: a built story is not opened again, so they are not
 # asked for the part. One of them that is given `dates` is judged in full.
 UNDATED = ("ww1-south-1914-1918",)
+# The stories whose plan was agreed before N6 held the `introduces` of a section against the names: a planned
+# story is not opened again, so they get no line of it.
+PLANNED_BEFORE_N6 = (
+    *OLD,
+    "alexander-the-great",
+    "joan-of-arc",
+    "napoleonic-wars",
+    "ww1-south-1914-1918",
+)
 FETCHED = (".wikipedia", ".references")
 
 

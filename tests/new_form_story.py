@@ -57,6 +57,10 @@ def claim(name, kind, says, quotes, pages, **more):
     return {"id": name, "type": kind, "says": says, "standing": "single", "pages": pages, "quotes": quotes, **more}
 
 
+def dated(file, when, words):
+    return {"file": file, "when": when, "quote": words}
+
+
 def map_page(**more):
     return {"bbox": [19.0, 53.0, 21.0, 54.5], "tally": "none", **more}
 
@@ -157,9 +161,11 @@ def fresh():
         "story.yaml": {"id": "a-story", "title": "A story", "languages": ["en"]},
         "wikipedia.urls": "# The battle\nhttps://en.wikipedia.org/wiki/Battle_of_Tannenberg  # the battle\n",
         "references.urls": "https://example.org/showalter.pdf  # Showalter, Tannenberg\n",
-        ".wikipedia/Tannenberg.wiki": "The article.",
+        ".wikipedia/Tannenberg.wiki": "The article. The battle was fought from 26 to 30 August 1914. The Russians had "
+        "left East Prussia by the middle of September 1914.",
         ".wikipedia/Tannenberg.infobox.txt": "The infobox.",
-        ".references/book.txt": "The book.",
+        ".references/book.txt": "The book. Germany gave the order to mobilise on 1 August. The first corps reached "
+        "the border on 20 August. The battle opened on 26 August.",
         ".plan/brief.yaml": {"form": 2, "max_pages": 12, "sections": sections},
         ".plan/brief.md": BRIEF_MD,
         ".plan/rules.md": "# Story rules\n\nDates are in the Gregorian calendar.\n",
@@ -175,6 +181,30 @@ def fresh():
                 {"id": "020-rawa", "section": "020", "says": "Rawa is a battle the brief lacks."},
                 {"id": "calendar", "says": "The sources use two calendars."},
             ],
+            "dates": {
+                "010": {
+                    "first": {
+                        "opens": "The order to mobilise",
+                        "sources": [dated("book.txt", "1914-08-01", "the order to mobilise on 1 August")],
+                    },
+                    "last": {
+                        "opens": "The armies at the border",
+                        "sources": [dated("book.txt", "1914-08-20", "reached the border on 20 August")],
+                    },
+                },
+                "020": {
+                    "first": {
+                        "opens": "The battle of Tannenberg",
+                        "sources": [dated("book.txt", "1914-08-26", "The battle opened on 26 August")],
+                    },
+                    "last": {
+                        "opens": "What came after the battle",
+                        "sources": [
+                            dated("Tannenberg.wiki", "1914-09", "left East Prussia by the middle of September 1914")
+                        ],
+                    },
+                },
+            },
         },
         ".plan/rulings.yaml": {
             "against-the-brief": [

@@ -476,6 +476,28 @@ def test_row_2_the_dates_of_the_page_list_and_the_brief(root, monkeypatch):  # n
     )
 
 
+def test_the_asks_of_two_sections_reach_the_overseer_in_one_check(root, monkeypatch):  # noqa: F811
+    """An asks file is of one section, and the overseer's task lists the asks of every section that wait: two dates
+    of the brief that two page lists refuse are answered in one sitting."""
+
+    def two(files):
+        late_first(files)
+        files[".plan/010-the-march/pages.yaml"][2]["when"] = "1914-08-19"
+
+    story = early.build(root, two)
+    ask(story, "page-list-010", "P6 last", "overseer", entry="the section 010")
+    ask(story, "page-list-020", "P6 first", "overseer")
+    found = checked(root, monkeypatch, "pre-plan")
+    owner = found["answer-brief-asks"]
+    assert owner.status == ASKS and owner.message == "2 asks wait for an answer"
+    assert [(each["asks"], each["line"]) for each in owner.context["asks"]] == [
+        (".plan/asks/page-list-010.yaml", "P6 last"),
+        (".plan/asks/page-list-020.yaml", "P6 first"),
+    ]
+    assert {found[f"write-page-list {section}"].status for section in ("010", "020")} == {BLOCKED}
+    none_bad(found)
+
+
 def test_row_2_in_the_plan_the_same_line_is_the_plans(root, monkeypatch):  # noqa: F811
     road(
         root,
@@ -1027,6 +1049,52 @@ def test_a_changed_brief_that_adds_a_battle_asks_for_the_source_map_again(root, 
     assert found["write-brief"].status in early.PASSING
     assert {found[task].status for task in ("agree-coverage", "settle-brief", "agree-brief")} == {BLOCKED}
     none_bad(found)
+
+
+def test_a_date_against_the_brief_goes_to_the_coordinator_then_the_overseer(root, monkeypatch):  # noqa: F811
+    """A source gives another day than the brief's `first` (O29): the research coordinator is asked for the point
+    and the overseer's tasks wait; with the point the overseer is asked for its ruling; ruled, nobody is asked."""
+    monkeypatch.setattr("requests.get", lambda *args, **more: pytest.fail("a test fetches nothing"))
+    readers = ("agree-coverage", "settle-brief", "agree-brief")
+    point = {"id": "020-first", "section": "020", "says": "The article opens the battle on 27 August."}
+
+    def other(files):
+        files[".plan/sources.yaml"]["dates"]["020"]["first"]["sources"].append(
+            {"file": "Tannenberg.wiki", "when": "1914-08-27", "quote": "was fought from 26 to 30 August 1914"}
+        )
+
+    def raised(files):
+        other(files)
+        files[".plan/sources.yaml"]["against-the-brief"].append(point)
+
+    def ruled(files):
+        raised(files)
+        files[".plan/rulings.yaml"]["against-the-brief"].append(
+            {"point": "020-first", "ruling": "keep-brief", "reason": "The page opens with the first shots."}
+        )
+
+    early.build(root, other)
+    found = checked(root, monkeypatch, "outline")
+    one = found["write-source-map"]
+    assert one.status == ASKS and one.agent == "research-coordinator"
+    assert one.lacks == [
+        (
+            "sources.yaml: a point `020-first` under `against-the-brief`, since `Tannenberg.wiki` gives 1914-08-27 and "
+            "the brief's `first` is 1914-08-26, for the section 020"
+        )
+    ]
+    assert {found[task].status for task in readers} == {BLOCKED}
+    none_bad(found)
+
+    early.build(root, raised)
+    found = checked(root, monkeypatch, "outline")
+    one = found["settle-brief"]
+    assert found["write-source-map"].status in early.PASSING
+    assert one.status == ASKS and one.agent == "overseer" and one.context["points"] == [point]
+    none_bad(found)
+
+    early.build(root, ruled)
+    assert not passing(checked(root, monkeypatch, "outline"))
 
 
 def test_a_second_run_of_pre_plan_on_a_planned_story_asks_nobody(root, monkeypatch):  # noqa: F811

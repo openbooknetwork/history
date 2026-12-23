@@ -7,7 +7,7 @@ import pytest
 import yaml
 
 from story import rules
-from story.forms.files import OLD, old_form
+from story.forms.files import OLD, UNDATED, old_form
 from story.rules.plan import wikipedia_alone
 from tests.new_form_story import BATTLE as FOUGHT
 from tests.new_form_story import NO_PHASES, build, card_alone, dump, unplanned
@@ -87,6 +87,8 @@ def with_file(path, value="x"):
 
 DROP, ADD = object(), object()
 SIDE = (f"{P020}/battles.yaml", 1, "sides", 0)
+FIRST_020 = (SOURCES, "dates", "020", "first", "sources", 0)
+DATES_010 = {"first": {"opens": "x", "sources": []}, "last": {"opens": "x", "sources": []}}
 CASES = [
     # (rule, validation, parameters, the change, a part of the line)
     ("F1", "brief", {}, swap(BRIEF, "'010'", "010"), "`number` in quotes: a loader reads 010"),
@@ -242,6 +244,59 @@ CASES = [
         {},
         swap(SOURCES_MD, "`lakes-1914`: `book.txt`", "The Lakes: `book.txt`"),
         'the battle id `lakes-1914` in backticks in the "Battles:" part',
+    ),
+    ("O27", "source-map", {}, put(SOURCES, "dates", DROP), "sources.yaml: `dates`, what the sources give for"),
+    ("O27", "source-map", {}, put(SOURCES, "dates", "020", DROP), "an entry under `dates` for the section 020"),
+    ("O27", "source-map", {}, put(SOURCES, "dates", "030", DATES_010), "no key 030 under `dates`"),
+    ("O27", "source-map", {}, put(SOURCES, "dates", "010", "last", DROP), "sources.yaml: `dates.010.last`"),
+    ("O27", "source-map", {}, put(*FIRST_020, "when", "August 1914"), "`dates.020.first.sources[0].when` as a year"),
+    (
+        "O28",
+        "source-map",
+        {},
+        put(*FIRST_020, "file", "lost.txt"),
+        "a fetched file, in place of `lost.txt`, under `dates` for the `first` of the section 020",
+    ),
+    (
+        "O28",
+        "source-map",
+        {},
+        swap(SOURCES_MD, "| `book.txt` |", "| `other.txt` |"),
+        "sources.yaml: a file with a row under `## Works` of sources.md, in place of `book.txt`, under `dates`",
+    ),
+    (
+        "O28",
+        "source-map",
+        {},
+        put(*FIRST_020, "quote", "on 26 August"),
+        "a quote of 4 words or more of `book.txt`, under `dates` for the `first` of the section 020",
+    ),
+    (
+        "O28",
+        "source-map",
+        {},
+        put(*FIRST_020, "quote", "The battle opened on 27 August"),
+        "sources.yaml: a quote that stands in `book.txt`, under `dates` for the `first` of the section 020",
+    ),
+    (
+        "O29",
+        "source-map",
+        {},
+        put(*FIRST_020, "when", "1914-08-27"),
+        (
+            "sources.yaml: a point `020-first` under `against-the-brief`, since `book.txt` gives 1914-08-27 and the "
+            "brief's `first` is 1914-08-26, for the section 020"
+        ),
+    ),
+    (
+        "O29",
+        "source-map",
+        {},
+        put(SOURCES, "dates", "010", "last", "sources", []),
+        (
+            "sources.yaml: a point `010-last` under `against-the-brief`, since no source that is not wikipedia gives "
+            "the day of the brief's `last`, 1914-08-20, for the section 010"
+        ),
     ),
     (
         "O24",
@@ -719,7 +774,7 @@ def test_a_story_that_breaks_a_rule_gets_its_line(tmp_path, rule, name, params, 
 
 
 def test_every_rule_of_the_spec_has_a_case():
-    ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 27)] + [f"P{n}" for n in range(1, 7)]
+    ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 30)] + [f"P{n}" for n in range(1, 7)]
     ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 6)] + [f"M{n}" for n in range(1, 6)]
     ids += [f"S{n}" for n in range(1, 9)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {
@@ -981,6 +1036,207 @@ def test_a_story_of_the_old_form_is_not_judged(tmp_path):
     assert not old_form(old)
 
 
+def lines_of(story, *ids):
+    """The lines of the source map's validation that are of the rules named."""
+    return [fault.line for fault in rules.run("source-map", story).faults if fault.rule in ids]
+
+
+def test_a_month_and_a_day_of_one_month_need_no_point(tmp_path):
+    """O29 (a): two dates differ only as far as both give the date."""
+    last = (SOURCES, "dates", "020", "last", "sources")
+    month = {"file": "Tannenberg.wiki", "when": "1914-08", "quote": "from 26 to 30 August 1914"}
+    change = both(put(*last, 0, "when", "1914-09-13"), put(*FIRST_020[:-1], ADD, month))
+    assert rules.run("source-map", build(tmp_path, change)).lines == []
+    # a day of another month is another date
+    story = build(tmp_path, put(*last, 0, "when", "1914-10-01"))
+    (line,) = lines_of(story, "O29")
+    assert "a point `020-last`" in line
+    assert "`Tannenberg.wiki` gives 1914-10-01 and the brief's `last` is 1914-09" in line
+
+
+def test_a_day_that_wikipedia_alone_gives_needs_a_point(tmp_path):
+    """O29 (b), and where it is silent: a date of the brief without a day, and a section on Wikipedia alone."""
+    article = {"file": "Tannenberg.wiki", "when": "1914-08-26", "quote": "from 26 to 30 August 1914"}
+    alone = put(*FIRST_020[:-1], [article])
+    assert lines_of(build(tmp_path, alone), "O29") == [
+        (
+            "sources.yaml: a point `020-first` under `against-the-brief`, since no source that is not wikipedia gives "
+            "the day of the brief's `first`, 1914-08-26, for the section 020"
+        )
+    ]
+    # a book that names the month alone does not give the day
+    month = both(alone, put(*FIRST_020[:-1], ADD, {**article, "file": "book.txt", "when": "1914-08", "quote": QUOTE}))
+    assert len(lines_of(build(tmp_path, month), "O29")) == 1
+    # the brief's `last` of 020 is a month, and the article alone gives it
+    assert rules.run("source-map", build(tmp_path)).lines == []
+    thin = both(alone, put(SOURCES, "coverage", "020", ["wikipedia"]), put(SOURCES, "read", "020", ["Tannenberg.wiki"]))
+    assert rules.run("source-map", build(tmp_path, thin)).lines == []
+
+
+def test_sources_that_differ_always_give_a_point(tmp_path):
+    """O29 (a): the brief has the day of one source and another source gives another day, so the overseer picks."""
+    other = {"file": "Tannenberg.wiki", "when": "1914-08-27", "quote": "from 26 to 30 August 1914"}
+    story = build(tmp_path, put(*FIRST_020[:-1], ADD, other))
+    assert lines_of(story, "O29") == [
+        (
+            "sources.yaml: a point `020-first` under `against-the-brief`, since `Tannenberg.wiki` gives 1914-08-27 and "
+            "the brief's `first` is 1914-08-26, for the section 020"
+        )
+    ]
+
+
+def test_a_point_of_the_other_end_does_not_answer(tmp_path):
+    """O29: the point's id is its tie to the date, so `020-last` says nothing of the `first` of 020."""
+    other = put(*FIRST_020, "when", "1914-08-27")
+    point = {"id": "020-last", "section": "020", "says": "The book ends the section later."}
+    (line,) = lines_of(build(tmp_path, both(other, put(SOURCES, "against-the-brief", ADD, point))), "O29")
+    assert "a point `020-first`" in line
+    point = {**point, "id": "020-first"}
+    assert lines_of(build(tmp_path, both(other, put(SOURCES, "against-the-brief", ADD, point))), "O29") == []
+
+
+def test_a_year_and_a_year_before_christ_are_read_as_dates(tmp_path):
+    """O29: a brief that gives a year is held to the year alone, and a year BC is before the same year AD."""
+    year = put(BRIEF, "sections", 1, "first", "1914")
+    assert rules.run("source-map", build(tmp_path, year)).lines == []
+    (line,) = lines_of(build(tmp_path, both(year, put(*FIRST_020, "when", "1915-08-26"))), "O29")
+    assert "`book.txt` gives 1915-08-26 and the brief's `first` is 1914" in line
+    first = (SOURCES, "dates", "010", "first", "sources", 0, "when")
+    old = put(BRIEF, "sections", 0, "first", "-0335")
+    assert lines_of(build(tmp_path, both(old, put(*first, "-0335-10"))), "O29") == []
+    (line,) = lines_of(build(tmp_path, both(old, put(*first, "0335"))), "O29")
+    assert "`book.txt` gives 0335 and the brief's `first` is -0335" in line
+
+
+def test_a_source_of_no_known_kind_gets_its_own_line_alone(tmp_path):
+    """O29 (b) waits for the kind: the Kind cell has its line (O18), and no point is asked on a kind not read."""
+    month = put(*FIRST_020, "when", "1914-08")
+    assert [fault.rule for fault in rules.run("source-map", build(tmp_path, month)).faults] == ["O29"]
+    change = both(month, swap(SOURCES_MD, "| scholarly | all", "| a book | all"))
+    assert [fault.rule for fault in rules.run("source-map", build(tmp_path, change)).faults] == ["O18"]
+
+
+QUOTE = "The battle opened on 26 August"
+RAUCHENSTEINER = "e-book.fwf.ac.at-api-object-o-539-download.txt"
+FALLS = "archive.org-stream-military-operations-macedonia-vol-1-WebPage-djvu.txt.txt"
+EDMONDS = "archive.org-stream-mil-ops-italy-edmonds-MilOpsItalyEdmonds-djvu.txt.txt"
+KOLUBARA, ISONZO = "Battle_of_Kolubara.wiki", "Fifth_Battle_of_the_Isonzo.wiki"
+# The two dates of the story ww1-south-1914-1918 that came back from `plan` as asks, as its sources give them.
+SOUTH = {
+    "010": (
+        "last",
+        "Kolubara: the third invasion",
+        [
+            (RAUCHENSTEINER, "1914-10-31", "on 31 October, the Austro-Hungarian troops now attacked once again"),
+            (
+                FALLS,
+                "1914-11-06",
+                "On the 5th November he began his artillery preparation and on the following day launched his attack.",
+            ),
+            (KOLUBARA, "1914-11-16", "16 November – 15 December 1914"),
+        ],
+    ),
+    "050": (
+        "first",
+        "The war in the high mountains, and the Fifth Battle of the Isonzo",
+        [
+            (EDMONDS, "1916-03-11", "11th-15th March, came about"),
+            (ISONZO, "1916-03-09", "was fought from 9 to 15 March 1916"),
+        ],
+    ),
+}
+
+
+def south(first_of_050, last_of_010):
+    """A change: the story has the sections 010 and 050 of the South story, with the brief's two dates as given.
+    The other end of each section is a month that no source dates, which asks for nothing."""
+
+    def change(files):
+        def section(number, **dates):
+            return {"number": number, "id": f"part-{number}", "years": "x", "pages": 3, "battles": [], **dates}
+
+        files[BRIEF]["sections"] = [
+            section("010", first="1914-07", last=last_of_010),
+            section("050", first=first_of_050, last="1916-08"),
+        ]
+        files[MD] = "# A story\n\n## Sections\n\n" + "".join(
+            f"### {number} part-{number}, x\n\n**Tells:**\nIt.\n\n**Battles:** none\n\n**Pages:** 3\n\n"
+            for number in SOUTH
+        )
+        rows, dates = "", {}
+        for number, (key, opens, sources) in SOUTH.items():
+            other = "last" if key == "first" else "first"
+            dates[number] = {
+                key: {"opens": opens, "sources": [dict(zip(("file", "when", "quote"), one)) for one in sources]},
+                other: {"opens": "Another page", "sources": []},
+            }
+            for name, _, words in sources:
+                kind = "wikipedia" if name.endswith(".wiki") else "scholarly"
+                files[f"{'.wikipedia' if kind == 'wikipedia' else '.references'}/{name}"] = f"It says: {words}"
+                rows += f"| `{name}` | A work | {kind} | all of it |\n"
+        head = "| File | Work | Kind | Covers |\n|---|---|---|---|\n"
+        files[SOURCES_MD] = f"# Sources\n\n## Works\n{head}{rows}\n## Unread\n"
+        files[SOURCES] = {
+            "coverage": {number: ["scholarly", "wikipedia"] for number in SOUTH},
+            "read": {number: [name for name, _, _ in SOUTH[number][2]] for number in SOUTH},
+            "battles": {},
+            "against-the-brief": [],
+            "dates": dates,
+        }
+
+    return change
+
+
+def test_the_dates_of_the_south_story_get_their_points(tmp_path):
+    """The two dates that no rule held: with the brief as it was, the source map is asked for both points."""
+    asks = "sources.yaml: a point `{}` under `against-the-brief`, since `{}` gives {} and the brief's `{}` is {}, for"
+    found = rules.run("source-map", build(tmp_path, south("1916-03-09", "1914-11-16"), slices=False))
+    assert found.lines == [
+        asks.format("010-last", RAUCHENSTEINER, "1914-10-31", "last", "1914-11-16") + " the section 010",
+        asks.format("050-first", EDMONDS, "1916-03-11", "first", "1916-03-09") + " the section 050",
+    ]
+    # the brief as it is now, with the days of Rauchensteiner and of Edmonds: the other sources still differ
+    found = rules.run("source-map", build(tmp_path, south("1916-03-11", "1914-10-31"), slices=False))
+    assert found.lines == [
+        asks.format("010-last", FALLS, "1914-11-06", "last", "1914-10-31") + " the section 010",
+        asks.format("050-first", ISONZO, "1916-03-09", "first", "1916-03-11") + " the section 050",
+    ]
+
+
+def test_a_ruled_point_stands_after_the_brief_takes_the_date(tmp_path):
+    """A second run: once the point is there and ruled, the overseer sets the brief's date to the source's, and
+    neither the source map nor the rulings are asked for anything."""
+    point = {"id": "020-first", "section": "020", "says": "The book opens the battle on 27 August."}
+    ruling = {"point": "020-first", "ruling": "change-brief", "reason": "The book is right."}
+    other = both(
+        swap(".references/book.txt", "opened on 26 August", "opened on 27 August"),
+        put(*FIRST_020, "when", "1914-08-27"),
+        put(*FIRST_020, "quote", "The battle opened on 27 August"),
+    )
+    assert len(lines_of(build(tmp_path, other), "O29")) == 1
+    ruled = both(other, put(SOURCES, "against-the-brief", ADD, point), put(RULINGS, "against-the-brief", ADD, ruling))
+    story = build(tmp_path, ruled)
+    judged = ("brief", "source-map", "rulings")
+    assert [rules.run(name, story).lines for name in judged] == [[], [], []]
+    brief = story / BRIEF
+    brief.write_text(brief.read_text().replace("1914-08-26", "1914-08-27"))
+    assert yaml.safe_load(brief.read_text())["sections"][1]["first"] == "1914-08-27"
+    assert [rules.run(name, story).lines for name in judged] == [[], [], []]
+
+
+def test_a_story_before_the_dates_is_not_asked_for_them(tmp_path):
+    """A story of UNDATED has a source map without `dates`, and gets no line for it. Once it has `dates`, they are
+    judged as any other story's."""
+    story = build(tmp_path, put(SOURCES, "dates", DROP))
+    assert [fault.rule for fault in rules.run("source-map", story).faults] == ["O27"]
+    before = story.with_name(UNDATED[0])
+    shutil.copytree(story, before)
+    assert rules.run("source-map", before).lines == []
+    shutil.rmtree(before)
+    shutil.copytree(build(tmp_path, put(*FIRST_020, "when", "1914-08-27")), before)
+    assert [fault.rule for fault in rules.run("source-map", before).faults] == ["O29"]
+
+
 GARBAGE = [
     "",
     "7",
@@ -1001,6 +1257,7 @@ GARBAGE = [
             "coverage": [],
             "read": 7,
             "battles": {"x": 3},
+            "dates": 7,
             "people": [3],
             "families": [{}],
             "zones": [{"stands": 3}],

@@ -17,7 +17,7 @@ It prints one problem a line and a count, and ends with status 1 when there is a
 missing digest or names file. A value of the wrong type in a file stops it with a line that names the error, and
 status 1.
 
-The squashing of a text is story/claims.py's. A section plan is read with JSON's rules (story/disk.py), so a claim
+The squashing of a text is story/quotes.py's. A section plan is read with JSON's rules (story/disk.py), so a claim
 id such as 040.5 stays text."""
 
 import os

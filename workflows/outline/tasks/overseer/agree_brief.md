@@ -3,8 +3,8 @@
 ## Goal
 
 The brief, `brief.md` and `brief.yaml` in `content/<story>/.plan/`, is agreed as it stands now: its sections, what
-each tells, its battles and its page counts. Every point against it is settled by now, and each battle's
-`phase_pages` is set from the source map, as `settle_brief.md` says.
+each tells, its battles and its page counts. Every point against it is settled by now, the two dates of each section
+among them, and each battle's `phase_pages` is set from the source map, as `settle_brief.md` says.
 
 ## Reads
 

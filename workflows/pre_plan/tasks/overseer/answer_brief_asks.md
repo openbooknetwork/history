@@ -35,8 +35,11 @@ asks:
 - `outline`: the brief is wrong. The brief is changed in the workflow `outline` alone: no task of this workflow
   writes it, and you do not change it here. Beside `ruling` and `reason` the answer then names the brief it is
   given on: `brief: <digest>`, the value your context gives under `brief`. The asker waits while the brief is that
-  one. Run `outline` again: change the brief in `write-brief`, agree it, and let it cut the slices. Then run this
-  workflow again. Where the line still stands on the changed brief, it is the asker's again.
+  one. Do not run `outline`, and do not change the brief, while the launcher of this workflow runs: it ends by
+  itself. The other sections go on, and each that finds the brief at fault asks in this run. Whoever started the
+  launcher then runs `outline` once for all the answers: change the brief in `write-brief`, agree it, and let it cut
+  the slices. Then run this workflow again. Where the line still stands on the changed brief, it is the asker's
+  again.
 
 An answer is given once: the asker may not ask a second time on a line you answered. With the user present, show each
 ask with the answer you propose, and ask. With no user present, answer `stands` where the sources carry the brief,

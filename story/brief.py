@@ -58,6 +58,12 @@ def earlier(one, other):
     return one[:shared] < other[:shared]
 
 
+def differ(one, other):
+    """True where two dates are not the same day, as far as both give the date."""
+    one, other = moment(one), moment(other)
+    return earlier(one, other) or earlier(other, one)
+
+
 def last_cell(row):
     return re.sub(r"\|\s*$", "", row).split("|")[-1]
 

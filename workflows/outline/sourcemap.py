@@ -8,6 +8,8 @@ tasks. The YAML holds what a task has to rule on:
       - id: 010-bauge
         section: "010"
         says: Baugé, 1421, is a battle the brief lacks.
+
+Its part `dates`, the two dates of each section against the sources, is read by story/rules/outline.py alone.
 """
 
 import re

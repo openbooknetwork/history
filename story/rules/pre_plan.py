@@ -5,7 +5,7 @@ Every rule here reads the pages that are no phase pages: a phase page is its bat
 validation judges it (story/rules/plan.py).
 """
 
-from story.brief import earlier, moment
+from story.brief import differ, earlier, moment
 from story.forms.base import Fault
 from story.forms.files import Files, lines
 from story.forms.pages import PageList
@@ -16,12 +16,6 @@ PLAN = ("map", "text", "battles")
 
 def pages_file(story, section):
     return Files(story).plan_file(section, "pages")
-
-
-def differ(one, other):
-    """True where two dates are not the same day, as far as both give the date."""
-    one, other = moment(one), moment(other)
-    return earlier(one, other) or earlier(other, one)
 
 
 def page_list_form(files, section):

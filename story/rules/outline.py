@@ -1,15 +1,17 @@
 """The validations of `outline`: the brief, the two lists of addresses, the source map, the rulings and the rules.
-Rule ids are those of the spec: O1 to O26, F11."""
+Rule ids are those of the spec: O1 to O29, F11."""
 
 import re
 from pathlib import Path
 
+from story.brief import differ, moment
 from story.forms import prose
 from story.forms.base import SLUG, Fault
 from story.forms.brief import Brief
-from story.forms.files import lines
+from story.forms.files import UNDATED, lines
 from story.forms.rulings import Rulings
 from story.forms.sources import SourceMap
+from story.quotes import WORDS, holds, parts, squash
 from story.rules import validation
 
 KINDS = ", ".join(prose.KINDS)
@@ -165,19 +167,24 @@ def source_map_form(files):
 
 
 def a_key_for_each_section(files):
-    """O17: `coverage` and `read` each have a key for each section of the brief and no other."""
+    """O17, and O27 for `dates`: `coverage`, `read` and `dates` each have a key for each section of the brief and
+    no other. A story of UNDATED is not asked for `dates`."""
     sources, brief = files.sources().value, files.brief().value
     if sources is None or brief is None:
         return
     numbers = list(brief.sections.written)
-    for part in ("coverage", "read"):
+    for part, rule in (("coverage", "O17"), ("read", "O17"), ("dates", "O27")):
         keys = getattr(sources, part)
+        if keys is None:
+            if files.story.name not in UNDATED:
+                yield Fault(f"sources.yaml: {SourceMap.wants[part]}", rule)
+            continue
         for number in numbers:
             if number not in keys:
-                yield Fault(f"sources.yaml: an entry under `{part}` for the section {number}", "O17")
+                yield Fault(f"sources.yaml: an entry under `{part}` for the section {number}", rule)
         for key in keys:
             if key not in numbers:
-                yield Fault(f"sources.yaml: no key {key} under `{part}`, which is no section of the brief", "O17")
+                yield Fault(f"sources.yaml: no key {key} under `{part}`, which is no section of the brief", rule)
 
 
 def read_files_have_rows(files):
@@ -243,12 +250,85 @@ def a_battle_entry_for_each_battle(files):
             yield Fault(f'sources.md: the battle id `{name}` in backticks in the "Battles:" part of its section', "O23")
 
 
+def dates_are_read(files):
+    """O28: each source of `dates` names a fetched file with a row in the Works table, and its quote has four words
+    or more and stands in the file."""
+    sources, rows = files.sources().value, files.works()
+    if sources is None or rows is None or not sources.dates:
+        return
+    fetched, texts = files.fetched(), {}
+    for number, entry in sources.dates.items():
+        for key in ("first", "last"):
+            where = f"under `dates` for the `{key}` of the section {number}"
+            for source in getattr(entry, key).sources:
+                name = source.file
+                if name not in fetched:
+                    yield Fault(f"sources.yaml: a fetched file, in place of `{name}`, {where}", "O28")
+                elif prose.row_of(name, rows) not in rows:
+                    yield Fault(
+                        f"sources.yaml: a file with a row under `## Works` of sources.md, in place of `{name}`, "
+                        f"{where}",
+                        "O28",
+                    )
+                elif len(" ".join(parts(source.quote)).split()) < WORDS:
+                    yield Fault(f"sources.yaml: a quote of {WORDS} words or more of `{name}`, {where}", "O28")
+                else:
+                    if name not in texts:
+                        texts[name] = squash(files.fetched_text(name) or "")
+                    if not holds(texts[name], source.quote):
+                        yield Fault(f"sources.yaml: a quote that stands in `{name}`, {where}", "O28")
+
+
+def a_point_for_each_other_date(files):
+    """O29: an end of a section has a point `<number>-first` or `<number>-last` where a source gives another date
+    than the brief, or where the brief gives a day that no source but Wikipedia gives. It asks one way only: a point
+    may stay once the brief has taken the date, so a ruled point is never asked away (O25).
+
+    A section that rests on Wikipedia alone is not asked for the second: `agree-coverage` rules on the whole of
+    it, and a point there would have nothing to be ruled by. Nor is an end with a source whose kind is not known:
+    the missing row (O28) or the Kind cell (O18) has its own line, and a second one would ask for a point that the
+    kind may make needless."""
+    sources, brief, rows = files.sources().value, files.brief().value, files.works()
+    if sources is None or brief is None or rows is None or not sources.dates:
+        return
+    for section in brief.sections:
+        entry, number = sources.dates.get(section.number), section.number
+        for key in ("first", "last") if entry else ():
+            told, given, point = getattr(section, key), getattr(entry, key).sources, f"{number}-{key}"
+            if point in sources.points.written:
+                continue
+            asks = f"sources.yaml: a point `{point}` under `against-the-brief`, since"
+            other = next((source for source in given if differ(source.when, told)), None)
+            kinds = [rows.get(prose.row_of(source.file, rows)) for source in given]
+            kinds = [kind if kind in prose.KINDS else None for kind in kinds]
+            better = any(kind != "wikipedia" and len(moment(source.when)) == 3 for source, kind in zip(given, kinds))
+            if other:
+                yield Fault(
+                    f"{asks} `{other.file}` gives {other.when} and the brief's `{key}` is {told}, for the section "
+                    f"{number}",
+                    "O29",
+                )
+            elif len(moment(told)) == 3 and number not in sources.thin and not better and None not in kinds:
+                yield Fault(
+                    f"{asks} no source that is not wikipedia gives the day of the brief's `{key}`, {told}, for the "
+                    f"section {number}",
+                    "O29",
+                )
+
+
 validation(
     "source-map",
     SourceMap,
     plan("sources.yaml"),
     source_map_form,
-    (a_key_for_each_section, read_files_have_rows, unread_is_told, a_battle_entry_for_each_battle),
+    (
+        a_key_for_each_section,
+        read_files_have_rows,
+        unread_is_told,
+        a_battle_entry_for_each_battle,
+        dates_are_read,
+        a_point_for_each_other_date,
+    ),
     says="the source map",
     needs=lambda files: [files.plan / "brief.yaml"],
 )

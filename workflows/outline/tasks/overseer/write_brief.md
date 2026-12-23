@@ -65,7 +65,8 @@ sections:
 Sections run in time order, as "Order" in agents/outline.md says. `first` and `last` are when the first and the
 last page of a section start, not when its events end: a page that starts on 26 August and tells a battle to
 30 August has 26 August. No section has a `first` before the `last` of the section ahead of it. Where two fronts
-run side by side, cut the sections by time, not by front.
+run side by side, cut the sections by time, not by front. `first` and `last` are a first guess, as `phase_pages`
+is: the source map holds each against the sources, and `settle-brief` settles the days that differ.
 
 ## Done
 

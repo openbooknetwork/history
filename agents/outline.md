@@ -40,5 +40,6 @@ or from one chapter to the next. Where a later chapter needs an earlier state of
 before a campaign into it, that page goes where its date puts it, or the later page shows the state at its own
 date. Every page sets `when`, and the build's order check then holds the rule. The brief holds it first, for the
 sections: each entry of `brief.yaml` names the `when` of its first and of its last page, and no section starts
-before the last page of the section ahead. The page lists hold it next: a section's first and last page have the two
-dates of its entry.
+before the last page of the section ahead. The source map holds the two dates next, against the sources: where a
+source gives another day, the overseer rules before the brief is agreed. The page lists hold it after that: a section's
+first and last page have the two dates of its entry.

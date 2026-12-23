@@ -11,6 +11,8 @@ pages its sources carry. The context lists the points under `points`, each with 
 - "Against the brief" in `content/<story>/.plan/sources.md`, which tells each point at length.
 - `battles` in `content/<story>/.plan/sources.yaml`: for each battle, whether a file gives the `positions` of both
   sides.
+- `dates` in `sources.yaml`: for a point on a date, what the page `opens` with, and each file with the day it gives
+  and its words.
 - `content/<story>/.plan/brief.md` and `content/<story>/.plan/brief.yaml`.
 
 ## Writes
@@ -31,6 +33,14 @@ against-the-brief:
   write the ruling.
 - `keep-brief`: the brief stays as it is, and the reason says why. Where the brief already tells what the point asks
   for, this is the ruling, and the reason names the place in the brief.
+
+A point whose id ends in `-first` or `-last` is on a date of the brief: a source gives another day for what the
+section's first or last page opens with, or Wikipedia alone gives the brief's day. `change-brief`: set `first` or
+`last` in `brief.yaml` to a day a source gives, or take the day out where none but Wikipedia gives one. Put the
+same into the section's lines in `brief.md`, and into its `years` where they name it. Where the sources differ
+from each other, take the day of the event the page opens with, and name the other days in the reason.
+`keep-brief`: the date stays, and the reason says why, such as a page that opens with another event than the one
+the source dates.
 
 With the user present, show each point, and ask.
 

@@ -156,7 +156,7 @@ it asks. Do them as `agents/winslow.md` says.
 - **`write-rules`.** Write `content/<story>/.plan/rules.md` as `write_rules.md` says.
 - **`answer-brief-asks`**, in `pre-plan` and in `plan`. A coordinator asks where it finds the brief at fault, and
   waits. Answer each ask as `answer_brief_asks.md` says. No task of the two workflows changes the brief: where it
-  must change, you answer `outline` and run `outline` again.
+  must change, you answer `outline`, and run `outline` once, after the launcher has ended.
 - **`place-images`.** Winslow writes the story's image index. The task asks you for a name that no list of
   images names and for the story's cover in `story.yaml`, as `place_images.md` says.
 - `slice-brief` and `export-plan` are Winslow's own work: the launcher runs them.

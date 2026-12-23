@@ -12,6 +12,20 @@ against-the-brief:         # each point where the sources differ from the brief,
   - id: 020-rawa
     section: "020"         # left out where the point is of the whole story
     says: Rawa is a battle the brief lacks.
+dates:                     # for each section of the brief, what the sources give for its `first` and its `last`
+  "020":
+    first:
+      opens: Tannenberg    # what the section's first page opens with, in the brief's words
+      sources:             # each file that gives the day, or []
+        - file: showalter-tannenberg.pdf
+          when: "1914-08-26"   # as exact as the file, in the form of the brief's dates
+          quote: "the battle opened on 26 August"
+    last:
+      opens: The retreat from the lakes
+      sources: []
+
+A source map written before `dates` has none, so the form lets the part be missing: story/rules/outline.py asks for
+it (O27), except of the stories named in UNDATED (story/forms/files.py).
 """
 
 import re
@@ -19,7 +33,7 @@ from typing import ClassVar
 
 from pydantic import ConfigDict, Field, ValidationInfo, model_validator
 
-from story.forms.base import BattleId, Entries, Flag, Form, Kind, Number, Slug, Text, sink_of
+from story.forms.base import BattleId, Entries, Flag, Form, Kind, Number, Slug, Text, When, sink_of
 
 
 class Point(Form):
@@ -44,13 +58,34 @@ class BattleSources(Form):
     positions: Flag
 
 
+class Dated(Form):
+    file: Text
+    when: When
+    quote: Text
+
+
+class End(Form):
+    opens: Text
+    sources: list[Dated]
+
+
+class SectionDates(Form):
+    first: End
+    last: End
+
+
 class SourceMap(Form):
     model_config = ConfigDict(populate_by_name=True)
+    rule_of: ClassVar[dict] = {"dates": "O27"}
+    wants: ClassVar[dict] = {
+        "dates": "`dates`, what the sources give for the `first` and the `last` of each section",
+    }
 
     coverage: dict[Number, list[Kind]]
     read: dict[Number, list[Text]]
     battles: dict[BattleId, BattleSources]
     points: Entries[Point] = Field(alias="against-the-brief")
+    dates: dict[Number, SectionDates] | None = None  # O27
 
     @property
     def thin(self):

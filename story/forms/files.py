@@ -44,6 +44,9 @@ OLD = (
     "ww1-west-1917",
     "ww1-west-1918",
 )
+# The stories whose source map was agreed before `dates`: a built story is not opened again, so they are not
+# asked for the part. One of them that is given `dates` is judged in full.
+UNDATED = ("ww1-south-1914-1918",)
 FETCHED = (".wikipedia", ".references")
 
 
@@ -232,6 +235,14 @@ class Files:
     def fetched(self):
         """The names of the fetched files."""
         return {name for folder in FETCHED for name in self.names(self.story / folder)}
+
+    def fetched_text(self, name):
+        """The text of a fetched file by its bare name. It is read through `text`, so that a validation is judged
+        anew once the source has changed."""
+        if name not in self.fetched():
+            return None
+        texts = (self.text(self.story / folder / name) for folder in FETCHED)
+        return next((text for text in texts if text is not None), None)
 
     def works(self):
         """The rows of the Works table of sources.md, or None where it is not written."""

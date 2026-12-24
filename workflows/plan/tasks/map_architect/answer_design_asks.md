@@ -20,8 +20,8 @@ context lists the asks under `asks`.
 - The design is wrong: change it, a zone's `stands`, `sections` or `pages`, a family's `sections`, the `tally`, or
   the `extent` where the story needs the land the page shows. Then answer `changed`. The task `design-map` checks
   the design again, and `apply-map` writes the new `extent` into `story.yaml`. Where you widen the `extent`, run
-  `uv run python -m story.tools.countries <west,south,east,north>` on the new one, and add to `countries`, and to
-  `land` where a zone covers it, each name it prints that the lists lack: a wider frame holds more countries.
+  `uv run python -m story.tools.countries <west,south,east,north>` on the new one. Add to `land` and to `countries`
+  each name it prints as in the box that a zone has ground in and the lists lack: a wider frame holds more ground.
 - The design is right: answer `stands`, and name in the reason the zone the page should show, or the `bbox` that
   lies inside the `extent`. A zone that does not stand in the days of a page is often right for a page that tells
   more days than its `when`: say then that the page takes an `until` in `pages.yaml`.

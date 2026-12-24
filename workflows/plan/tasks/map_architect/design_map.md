@@ -88,12 +88,12 @@ context gives, with every section it holds.
 ## How
 
 - **Countries.** `land` and `countries` take the names of today's countries as Natural Earth writes them, and you
-  write neither from memory: run `countries` on your `extent` first, and again when you change the extent.
+  write neither from memory: run the tool of "Tools" on your `extent` first, and again when you change the extent.
   Natural Earth draws some ground under names nobody would think of: Cyprus is five countries there, two of them
-  British bases. `countries` takes every name the tool prints as in the box, so that the map draws all its
-  ground, and may take one of those it prints as near, to draw a border at the edge. `land` takes each of them a
-  zone of yours has ground in: a zone is cut to `land`, so a piece left out is a gap in the zone. Every name of
-  `land` stands in `countries` too. The check refuses a name the tool does not print.
+  British bases. `land` takes each name the tool prints that a zone of yours has ground in: a zone is cut to
+  `land`, so a piece left out is a gap in the zone. `countries` takes every name of `land`, and each other country
+  the map is to draw with its borders, from the tool's two lists. The check refuses a name Natural Earth does not
+  have, and the build stops on a country that lies beyond the tool's second list.
 - **Families.** Each state, army and people of the story gets a family. The family that lies on top has the lowest
   priority number. Two families that never share land may have the same number. A state another story shows takes
   the colour it has there. Two families whose zones can stand on one page differ clearly in colour, or one takes a

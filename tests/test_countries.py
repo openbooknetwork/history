@@ -55,14 +55,30 @@ def test_every_name_it_prints_is_a_name_the_check_takes():
 def test_what_it_prints(capsys):
     assert countries.main(["63.2,45.8,63.5,46.0"]) == 0
     out = capsys.readouterr().out.splitlines()
-    assert out[0].startswith("1 countries have ground in 63.2,45.8,63.5,46.0")
+    assert out[0] == "with ground in 63.2,45.8,63.5,46.0, by the names `land` and `countries` take: 1"
     assert out[1].split() == ['"Kazakhstan"', "516", "km2"] and out[-1] == 'countries: ["Kazakhstan"]'
+    assert out[2] == "with ground within 5 degrees of it and none in it: 3"
     assert countries.main(["-140,-50,-130,-45"]) == 0
     assert capsys.readouterr().out.splitlines() == [
-        "0 countries have ground in -140,-50,-130,-45: `countries` takes each, and `land` each a zone covers",
-        "  none", "countries: []"]
+        "with ground in -140,-50,-130,-45, by the names `land` and `countries` take: 0", "  none", "countries: []"]
 
 
-@pytest.mark.parametrize("argv", [[], ["1,2,3"], ["10,50,5,60"], ["a,b,c,d"], ["1,2,3,4", "more"]])
+def test_ground_under_a_km2_is_not_printed_as_none(capsys):
+    countries.main(["12.3,41.8,12.6,42.0"])
+    assert ['"Vatican"', "<1", "km2"] in [line.split() for line in capsys.readouterr().out.splitlines()]
+
+
+@pytest.mark.parametrize("argv", [
+    [], ["1,2,3"], ["10,50,5,60"], ["a,b,c,d"], ["1,2,3,4", "more"], ["200,0,210,50"], ["0,0,10,95"]])
 def test_a_box_that_does_not_read_gets_the_line_of_use(argv, capsys):
     assert countries.main(argv) == 2 and capsys.readouterr().err.startswith("usage: ")
+
+
+def test_without_the_atlas_it_names_the_install(monkeypatch, tmp_path, capsys):
+    monkeypatch.setattr(countries, "ATLAS", tmp_path / "none.json")
+    assert countries.main(["1,2,3,4"]) == 1 and "`npm ci` installs it" in capsys.readouterr().err
+
+
+def test_the_check_names_this_tool_as_it_is_run():
+    assert "python -m story.tools.countries <west,south,east,north>" in plan_rules.LISTED
+    assert "python -m story.tools.countries <west,south,east,north>" in countries.USE

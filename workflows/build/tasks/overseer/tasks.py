@@ -1,5 +1,6 @@
 """The tasks of the overseer of the build. Each is one for the story."""
 
+from winslow import transient_property
 
 from story.claims import Claims, read_from
 from story.constraints import BriefAgreed, BriefSliced
@@ -8,6 +9,7 @@ from story.imagelist import SectionImages, cover_choices, cover_lack, index_file
 from story.markdown import files
 from story.names import Names
 from story.reviews import reviewer_passed
+from story.strictbuild import strict_build
 from story.task import StoryTask
 
 from ...constraints import ImagesFound
@@ -90,6 +92,54 @@ class PlaceImages(StoryTask):
         return True
 
 
+# by name: the modules of these roles import this one for ExportPlan
+LAST = ("PlaceImages", "AuditStory", "ReviseFacts", "ReviseWording")
+
+
+def wait_for_the_story(task):
+    """Blocks a task of the finished story while a review of the story has not passed. A dependency holds back
+    only a run, and these tasks have none: the story is finished once nothing of it is still to change."""
+    waiting = [t for t in task.dependent_tasks if t.get_name() != "place-images" and not reviewer_passed(t)]
+    task.block_if(waiting, f"waits for {len(waiting)} reviews of the story to pass",
+                  context={"tasks": [t.identity_key for t in waiting]})
+
+
+class StrictBuild(StoryTask):
+    """The finished story passes the strict build, which no other task runs: a page over its size, or a string
+    with no translation, is found here or by nobody. The build's last check asks the asset store for every object
+    the story links to, and the upload is the user's, after the story is read. So a story that fails on the store
+    alone is blocked, at no fault of anyone, and one that fails without the store asks the overseer. A story
+    with placeholders cannot pass a strict build."""
+
+    groups = "overseer"
+    agent_name = "overseer"
+    eligibility_constraints = ImagesFound
+    checkability_constraints = (BriefAgreed, BriefSliced)
+    dependencies = LAST
+
+    @transient_property
+    def built(self):
+        # the gate and the check of one execution read one pair of builds
+        return strict_build(self.story)
+
+    def agent_context(self):
+        return {"instructions": self.instructions}
+
+    def can_check(self):
+        # before any build: a build reads pages that an agent may still be writing
+        wait_for_the_story(self)
+        built = self.built
+        self.block_if(built.ok and not built.uploaded,
+                      "the strict build passes but for the asset store's check: the upload is the user's, and no "
+                      "agent's", context={"lines": built.lines})
+        return True
+
+    def check(self):
+        if not self.built.ok:
+            self.require_action("the strict build fails", context={"lines": self.built.lines})
+        return True
+
+
 SITE = ROOT / "site.yaml"
 
 
@@ -121,14 +171,10 @@ class ListStory(StoryTask):
     is_terminal = True
     checkability_constraints = (BriefAgreed, BriefSliced)
 
-    # by name: the modules of these roles import this one for ExportPlan
-    dependencies = ("PlaceImages", "AuditStory", "ReviseFacts", "ReviseWording")
+    dependencies = LAST
 
     def can_check(self):
-        # A dependency holds back only a run: the story is listed once nothing of it is still to change.
-        waiting = [t for t in self.dependent_tasks if t.get_name() != "place-images" and not reviewer_passed(t)]
-        self.block_if(waiting, f"waits for {len(waiting)} reviews of the story to pass",
-                      context={"tasks": [t.identity_key for t in waiting]})
+        wait_for_the_story(self)
         return True
 
     def check(self):

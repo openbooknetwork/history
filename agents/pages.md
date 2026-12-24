@@ -153,5 +153,10 @@ and start no server skips steps 2 and 3.
    caught a page while a dev server was rebuilding it.
 
 A story is done when the check prints ok and `./node_modules/.bin/harita build --strict --story <story>` builds
-it. A story whose images are found later builds without `--strict`, as "A build that finds its images later" in
+it. That build ends by asking the asset store for the story's images and tiles, and a new story is not uploaded
+yet: where the build's one error is that the store holds no upload of the story, or lacks objects of it, build
+with `--strict --no-store`. That is no fault, and the upload is the user's, never an agent's. This is the build
+of an agent that checks its own pages: the finished story's is the task `strict-build`, which Winslow runs. A
+story whose
+images are found later builds without `--strict`, as "A build that finds its images later" in
 `agents/overseer.md` says. `npm run build -- --strict` builds every story of the book and takes far longer.

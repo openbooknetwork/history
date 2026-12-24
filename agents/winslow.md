@@ -45,9 +45,11 @@ is a turn you pay for. A command that only sleeps is refused.
 - **`FAILED`.** The work is Winslow's. `run_tasks` on the task. Where it is still `FAILED`, act on its message
   and its context, and run it again. A fetch that could not get an address leaves its task `BLOCKED`, with each
   address and the reason in its message: the task's file says what to do with them.
-- **`BLOCKED`.** A task before it is not done. Do that one first. Where it is not yours, stop and report. A
-  review task that is `BLOCKED` with "waiting for producers" or "a producer has open failures" stops: that work
-  is another agent's. So does a task that "does not stand", which waits on the writer of the file it names, and a
+- **`BLOCKED`.** A task before it is not done. Do that one first. Where it is not yours, stop and report. The
+  task `strict-build` that "passes but for the asset store's check" waits for the user's upload, which no agent makes:
+  report it and go on. A review task that is `BLOCKED` with "waiting for producers" or "a producer has open
+  failures" stops: that work is another agent's. So does a task that "does not stand", which waits on the writer
+  of the file it names, and a
   task of yours that "waits on" an ask, which waits on the answer: `agents/making.md` says what an ask is.
   A review task whose message says that the work "changed" some seconds ago waits until that work has stood
   unchanged for five minutes, and its context gives the seconds left as `quiet_in`. Never wait for it, with `batch`

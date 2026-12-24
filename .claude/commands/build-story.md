@@ -71,16 +71,18 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
   do those tasks yourself as "Your tasks" in agents/overseer.md says and run the launcher again.
 - **Left work.** Where the launcher ends with a task left, read its message, put right what stops it, and run the
   launcher again with `--session`. Go on to the next workflow only when every task of this one is completed, and
-  end its session first, as "Ending a session" in agents/overseer.md says.
+  end its session first, as "Ending a session" in agents/overseer.md says. The task `strict-build` of `build` may
+  stay `BLOCKED` on the asset store: it waits for the user's upload, and is no work left.
 - **State on disk.** As a step ends, add the line `step <name>: done` to `content/$story/.plan/decisions.md`,
   with the date, what it made and the cost so far, summed from `total_cost_usd` in `.winslow/local/agents/*.json`.
 - **After a compaction or a restart.** Read `decisions.md` and `rules.md` again, then run the launcher: its
   checks say what is done.
-- **"Passes `story`"** means: every task of `build` is completed or skipped, `harita check $story` prints no
-  problem, the strict build ends well, or for a build that finds its images later the build without `--strict`
-  that "A build that finds its images later" in agents/overseer.md names, and `rules_lint` and `generated_check`
-  print `ok`, as "When the build workflow is done" in agents/overseer.md says. What `names_check` prints goes
-  into your last report as it is.
+- **"Passes `story`"** means four things, as "When the build workflow is done" in agents/overseer.md says. Every
+  task of `build` is completed or skipped, but for `strict-build` where it is `BLOCKED` on the asset store alone:
+  that task is the strict build, and it waits for the user's upload. `harita check $story` prints no problem.
+  `rules_lint` and `generated_check` print `ok`. And for a build that finds its images later, which has no task
+  `strict-build`, the build without `--strict` that "A build that finds its images later" in agents/overseer.md
+  names ends well. What `names_check` prints goes into your last report as it is.
 - Do not run `name-forms` or `translation`.
 - Write each thing of the process itself that broke or had to be worked around to
   `content/$story/.plan/run/notes.md`, one line each, as it happens.

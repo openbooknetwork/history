@@ -90,7 +90,8 @@ The launcher checks every task of the session, runs the tasks Winslow does itsel
 agent name whose task asks for work. Each agent is a `claude -p` process of its own, with the tools and the model
 of its role's file, and it works as `agents/winslow.md` says. The launcher ends when no task asks for work and no
 agent is at work, and prints what is left. A workflow is done when every one of its tasks is completed or
-skipped.
+skipped. One task of `build` may be left: `strict-build`, blocked on the asset store, which waits for the user's
+upload.
 
 Your own `mcp__winslow__*` tools come from `.mcp.json`, and a session has them where the server answered when the
 session started, or when the session next searched its tools. With them you check a task, read a roster and end a
@@ -98,12 +99,12 @@ session. Without them you run no workflow.
 
 **Ending a session.** The launcher never ends a session: you do, once you are content with its work. When the
 launcher has ended, check every task of the session (`check_tasks` on all of them). Where every task is completed
-or skipped,
+or skipped, or `strict-build` alone is left, blocked on the asset store as "When the build workflow is done" says,
 read what the workflow made, and for `build` the last rounds of the reader, the story auditor and the two seats,
 `revise-facts` and `revise-wording`, which read last what the editor, the reader and the auditor changed. If you
 are content, end the session with `end_session` and its id, without `force`, and write `session <id>: ended` to
 `decisions.md`.
-Where a task is not completed, or the result does not content you, leave the session open: put right what stops it
+Where another task is not completed, or the result does not content you, leave the session open: put right what stops it
 and run the launcher again with `--session`. A session left open holds its tasks' claims and shows in every list of
 sessions, so end each one you are done with, a dry run's too.
 
@@ -161,6 +162,8 @@ it asks. Do them as `agents/winslow.md` says.
   ask. In a cloud run it is yours, as "Rulings" in `agents/cloud.md` says. Write the ruling to `rulings.yaml` in the
   form the task's file gives.
 - **`write-rules`.** Write `content/<story>/.plan/rules.md` as `write_rules.md` says.
+- **`strict-build`**, in `build`. Winslow builds the finished story strictly. It asks you where the build fails,
+  as `strict_build.md` says, and is `BLOCKED` where the story is only not uploaded: leave that to the user.
 - **`answer-brief-asks`**, in `pre-plan` and in `plan`. A coordinator asks where it finds the brief at fault, and
   waits. Answer each ask as `answer_brief_asks.md` says. No task of the two workflows changes the brief: where it
   must change, you answer `outline`, and run `outline` once, after the launcher has ended.
@@ -244,8 +247,8 @@ own.
 Where images cannot be fetched, as in a cloud session, start the build with `--images later`. It is the option
 `images` of the build workflow, `find` where it is not given.
 
-- Winslow skips four tasks: `find-images`, `check-images`, `place-images` and `list-story`. A skipped task is no
-  fault, and the workflow is done when every other task is completed.
+- Winslow skips five tasks: `find-images`, `check-images`, `place-images`, `strict-build` and `list-story`. A
+  skipped task is no fault, and the workflow is done when every other task is completed.
 - The pages keep their placeholders, each a hatched box with its name. No file of `.plan/images/` is written: a
   section with no list is a section nobody searched. `none` in a list still means searched, and nothing fits.
 - Every agent's dispatch says so, and `agents/placeholders.md` says what follows from it. An agent whose task's
@@ -258,7 +261,7 @@ Where images cannot be fetched, as in a cloud session, start the build with `--i
   a strict build alone, such as a string with no translation: the second build makes them.
 
 To find the images afterwards, on a machine that reaches Wikimedia Commons, run the build again without the
-option: `uv run python launcher.py build <story> --alone image-finder`. The four tasks then belong to the run:
+option: `uv run python launcher.py build <story> --alone image-finder`. The five tasks then belong to the run:
 the finders search, the fact checker checks, the reader and the story auditor look at the images, you choose the
 cover, and the story is listed, with `draft: true` taken out of `story.yaml`. The story then passes `story`
 by the strict build. Each image brings a caption to translate: run `translation` after this build, not before.
@@ -341,7 +344,12 @@ work as it stood at the last pack: pack again after the last launcher run, or th
 
 ## When the build workflow is done
 
-1. Check the story as "Checking a story" in `agents/pages.md` says.
+1. Run `./node_modules/.bin/harita check <story>`: it prints no problem. The strict build of the finished story
+   is the task `strict-build`: Winslow runs it, and you run none of your own. Where the build fails, the task
+   asks you, and its file says what to do. Where it passes but for the asset store's check, the task is
+   `BLOCKED`: as a rule the story is not uploaded yet, and that is no fault. The upload is the user's, never
+   yours: the story passes `story` with this one task blocked, and your report gives the user the command,
+   `./node_modules/.bin/harita upload --story <story>`, and says that the strict build passes after it.
 2. Run `uv run python -m story.validators.rules_lint <story>`,
    `uv run python -m story.validators.names_check <story>` and
    `uv run python -m story.validators.generated_check <story>`, while no agent is writing pages. Each must print

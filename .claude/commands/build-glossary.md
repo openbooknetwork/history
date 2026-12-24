@@ -21,7 +21,9 @@ agents/glossary.md, and `glossary.md` in the folder `uv run python -m sozluk age
 - **Left work.** Where the launcher ends with a task left, read its message, put right what stops it, and run the
   launcher again with `--session`.
 - **Done** means: every task of `glossary` is completed, `./node_modules/.bin/harita check $story` prints no
-  problem, and the strict build of the story ends well.
+  problem, and the strict build of the story ends well. Where its one error is that the asset store holds no
+  upload of the story, or lacks objects of it, the story is not uploaded: build with `--strict --no-store`, and
+  leave the upload to the user.
 - **With `translate`**, go on to the steps `glossary-name-forms` and `glossary-translation` for each language, as
   "The glossary" in agents/overseer.md says. Without it, stop after the workflow.
 - Commits are the user's: when you are done, give one commit command that names the paths of what changed.

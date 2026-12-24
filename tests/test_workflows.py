@@ -214,7 +214,111 @@ def test_the_last_task_of_the_build_asks_the_overseer_to_list_the_story_on_the_m
     assert "story.yaml holds `draft: true`" in str(asked.value)
 
 
-IMAGE_TASKS = {"find-images", "check-images", "place-images", "list-story"}
+def test_the_strict_build_is_a_task_that_blocks_on_the_store_and_asks_the_overseer_for_a_fault(monkeypatch):
+    from winslow.exceptions import TaskActionRequired
+
+    from story.strictbuild import Built
+
+    tasks = load("build", STORY, monkeypatch).tasks
+    task = next(t for t in tasks if t.get_name() == "strict-build")
+    seats = {t.get_name() for t in tasks if t.get_name() in SEATS and t.is_eligible()}
+    assert task.agent_name == "overseer" and not task.is_terminal
+    assert {d.get_name() for d in task.dependent_tasks} == {"place-images", "audit-story", *seats}
+    # the main page lists a story before its upload: the terminal task does not wait for this one
+    assert not [t.get_name() for t in tasks if task in t.dependent_tasks]
+    overseer_tasks = sys.modules[type(task).__module__]
+    built = []
+    # a transient property is read within a batch alone: the tests give the task its builds
+    monkeypatch.setattr(type(task), "built", property(lambda self: built.append(1) or outcome))
+
+    # a review of the story has not passed: no build is made, since an agent may still be writing a page
+    monkeypatch.setattr(overseer_tasks, "reviewer_passed", lambda t: False)
+    outcome = Built(False, False, ["error: a page is over its size"])
+    with pytest.raises(TaskBlock) as blocked:
+        task.can_check()
+    assert "reviews of the story to pass" in str(blocked.value) and not built
+
+    monkeypatch.setattr(overseer_tasks, "reviewer_passed", lambda t: True)
+    # a fault of the story: the gate lets the check through, and the check asks the overseer with the lines
+    assert task.can_check() is True
+    with pytest.raises(TaskActionRequired) as asked:
+        task.check()
+    assert str(asked.value) == "the strict build fails"
+    assert asked.value.context["lines"] == outcome.lines
+    assert asked.value.context["instructions"] == "workflows/build/tasks/overseer/strict_build.md"
+
+    # the store alone: blocked, for the user, with the instructions that tell an agent to leave the upload
+    outcome = Built(True, False, ["error: the store holds no upload of this story"])
+    with pytest.raises(TaskBlock) as blocked:
+        task.can_check()
+    assert "the upload is the user's, and no agent's" in str(blocked.value)
+    assert blocked.value.context["lines"] == outcome.lines
+    assert blocked.value.context["instructions"] == "workflows/build/tasks/overseer/strict_build.md"
+
+    outcome = Built(True, True, [])
+    assert task.can_check() is True and task.check() is True
+
+
+def test_the_builds_of_the_gate_and_the_check_are_one_pair_in_a_batch(monkeypatch):
+    workflow = load("build", STORY, monkeypatch)
+    task = next(t for t in workflow.tasks if t.get_name() == "strict-build")
+    overseer_tasks = sys.modules[type(task).__module__]
+    from story.strictbuild import Built
+
+    from winslow.session import Session
+
+    made = []
+    Session(workflow)
+    monkeypatch.setattr(overseer_tasks, "reviewer_passed", lambda t: True)
+    monkeypatch.setattr(overseer_tasks, "strict_build",
+                        lambda story: made.append(story.name) or Built(False, False, []))
+    workflow.runner.check([task])
+    assert made == [STORY] and str(workflow.store[task]) == "ACTION REQUIRED"
+    monkeypatch.setattr(overseer_tasks, "strict_build", lambda story: Built(True, False, ["error: the store"]))
+    workflow.runner.check([task])
+    assert str(workflow.store[task]) == "BLOCKED"
+    monkeypatch.setattr(overseer_tasks, "strict_build", lambda story: Built(True, True, []))
+    workflow.runner.check([task])
+    assert str(workflow.store[task]) == "COMPLETED"
+
+
+@pytest.mark.parametrize("statuses, built, commands", [
+    ([True], (True, True, []), 1),
+    ([False, True], (True, False, ["error: the store holds no upload"]), 2),
+    ([False, False], (False, False, ["error: a page is over its size"]), 2),
+])
+def test_the_exit_status_of_two_builds_tells_a_fault_of_the_store_from_a_fault_of_the_story(
+        monkeypatch, statuses, built, commands):
+    from story import strictbuild
+
+    ran = []
+    said = [["wrote dist", "error: the store holds no upload"], ["wrote dist", "error: a page is over its size"]]
+
+    def run(command, timeout):
+        # the limit is far under the batch's patience and over the 106 s of the largest story, black-death
+        assert timeout == strictbuild.TIMEOUT == 300
+        ran.append(command)
+        return (said[len(ran) - 1] if not statuses[len(ran) - 1] else ["wrote dist"]), statuses[len(ran) - 1]
+
+    monkeypatch.setattr(strictbuild, "run", run)
+    assert strictbuild.strict_build(CONTENT / STORY) == strictbuild.Built(*built)
+    assert len(ran) == commands and all("--strict" in c and STORY in c for c in ran)
+    # into a folder of its own, never the repository's dist/
+    out = ran[0][ran[0].index("--out") + 1]
+    assert "dist" not in out and not CONTENT.parent.joinpath(out).exists()
+    # the two commands differ in the store's check alone
+    assert "--no-store" not in ran[0] and (commands == 1 or ran[1] == [*ran[0], "--no-store"])
+
+
+def test_the_lines_of_a_failed_build_start_at_its_first_error_and_are_few_and_short():
+    from story.strictbuild import LINES, WIDTH, said
+
+    assert said(["wrote a", "error: one", "error: two"]) == ["error: one", "error: two"]
+    assert said([str(n) for n in range(30)]) == ["25", "26", "27", "28", "29"]
+    assert said(["error: " + "x" * 999] * 30) == [("error: " + "x" * 999)[:WIDTH]] * LINES and said([]) == []
+
+
+IMAGE_TASKS = {"find-images", "check-images", "place-images", "strict-build", "list-story"}
 
 
 def eligible(tasks):

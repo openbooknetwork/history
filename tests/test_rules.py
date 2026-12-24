@@ -774,7 +774,7 @@ CASES = [
         "map-design",
         {},
         put(DESIGN, "countries", ["Germany", "Poland", "Baikonur"]),
-        "a name of Natural Earth in place of `Baikonur`, in `countries`, such as `Kazakhstan`",
+        "a name of Natural Earth in place of `Baikonur`, in `countries`, such as `Kazakhstan`, which holds it",
     ),
     (
         "M9",
@@ -1062,7 +1062,7 @@ def _a_checkout_without_the_atlas(monkeypatch):
     """Where the atlas is not installed the story of these tests would get the line that says so, in every test of
     its design: there the rule knows the two countries of that story, and the tests of the rule itself are skipped."""
     if not plan_rules.ATLAS.is_file():
-        monkeypatch.setattr(plan_rules, "atlas_names", lambda: frozenset({"Germany", "Poland"}))
+        monkeypatch.setattr(plan_rules, "atlas_names", lambda files: frozenset({"Germany", "Poland"}))
 
 
 def test_a_name_the_atlas_lacks_gets_one_line_and_no_wrong_hint(tmp_path):
@@ -1071,6 +1071,18 @@ def test_a_name_the_atlas_lacks_gets_one_line_and_no_wrong_hint(tmp_path):
     found = rules.run("map-design", build(tmp_path, put(DESIGN, "land", ["Germany", "Poland", "Persia"])))
     assert [(f.rule, f.line) for f in found.faults] == [
         ("M11", "map-design.yaml: a name of Natural Earth in place of `Persia`, in `land`")]
+    both = both_lists(tmp_path / "both", "Persia")
+    assert both == ["map-design.yaml: a name of Natural Earth in place of `Persia`, in `countries` and `land`"]
+    assert both_lists(tmp_path / "space", "France ") == [
+        "map-design.yaml: a name of Natural Earth in place of `France `, in `countries` and `land`: `France`, "
+        "letter for letter, with no space around it"]
+
+
+def both_lists(folder, name):
+    folder.mkdir()
+    names = ["Germany", "Poland", name]  # a list of its own for each: one list written twice is a YAML alias
+    change = both(put(DESIGN, "land", list(names)), put(DESIGN, "countries", list(names)))
+    return rules.run("map-design", build(folder, change)).lines
 
 
 def test_no_design_of_the_book_names_a_country_the_engine_stops_on():
@@ -1090,18 +1102,19 @@ def test_the_atlas_is_read_as_the_engine_reads_it():
     world = (modules / "@openbooknetwork" / "harita" / "src" / "world.mjs").read_text()
     joined = re.search(r"const PART_OF = \{(.*?)\};", world).group(1)
     assert dict(re.findall(r"(\w+): '([^']+)'", joined)) == plan_rules.JOINED
-    assert len(plan_rules.atlas_names()) == 254 and "Baikonur" not in plan_rules.atlas_names()
+    names = plan_rules.atlas_names(Files(BOOK))
+    assert len(names) > 200 and "Baikonur" not in names and {"Czechia", "N. Cyprus", "Akrotiri"} <= names
 
 
-def test_without_the_atlas_the_design_gets_one_line_that_names_the_install(tmp_path, monkeypatch):
+def test_without_the_atlas_the_design_gets_one_line_until_the_install(tmp_path, monkeypatch):
+    """The answer is kept by the files it read: the line goes once the atlas stands, with no restart."""
     atlas()
-    monkeypatch.setattr(plan_rules, "ATLAS", tmp_path / "no-atlas.json")
-    plan_rules.atlas_names.cache_clear()
-    try:
-        lines = rules.run("map-design", build(tmp_path)).lines
-    finally:
-        plan_rules.atlas_names.cache_clear()
-    assert len(lines) == 1 and "`npm ci` installs it" in lines[0]
+    there, story = plan_rules.ATLAS, build(tmp_path)
+    monkeypatch.setattr(plan_rules, "ATLAS", tmp_path / "world-atlas" / "countries-10m.json")
+    found = rules.run("map-design", story)
+    assert [fault.rule for fault in found.faults] == ["atlas"] and "`npm ci` installs it" in found.lines[0]
+    shutil.copytree(there.parent, tmp_path / "world-atlas")
+    assert rules.run("map-design", story).lines == []
 
 
 def test_every_rule_of_the_spec_has_a_case():

@@ -19,6 +19,7 @@ outside (S6).
 import difflib
 import json
 import re
+import unicodedata
 from functools import lru_cache
 from pathlib import Path
 
@@ -214,15 +215,26 @@ ATLAS = ROOT / "node_modules" / "world-atlas" / "countries-10m.json"
 JOINED = {"Baikonur": "Kazakhstan"}
 
 
-@lru_cache(maxsize=1)
-def atlas_names():
-    """The names the engine gives the countries of its atlas, Natural Earth at 1:10m: None where the atlas is not
-    installed. It is read outside `Files` on purpose: it is a file of the tools, the same for every story, and
-    changes with an install alone."""
-    if not ATLAS.is_file():
-        return None
+@lru_cache(maxsize=2)
+def names_of_the_atlas(installed):
+    """The names the engine gives the countries of its atlas, Natural Earth at 1:10m, as harita src/world.mjs reads
+    them. `installed` is the text of the atlas's package.json: a new install is read anew, in a server that runs
+    for days too."""
     countries = json.loads(ATLAS.read_text(encoding="utf-8"))["objects"]["countries"]["geometries"]
     return frozenset(c["properties"]["name"] for c in countries) - set(JOINED)
+
+
+def atlas_names(files):
+    """The atlas's names, or None where it is not installed. Its package.json is read through `files`, so that a
+    kept answer is judged anew once the atlas is installed or changed: the atlas itself is a file of the tools,
+    the same for every story, and too long to digest at each check."""
+    installed = files.text(ATLAS.parent / "package.json")
+    return names_of_the_atlas(installed) if installed is not None and ATLAS.is_file() else None
+
+
+def alike(name):
+    """A name as the eye reads it: one form of its accents, no case and no space around it."""
+    return unicodedata.normalize("NFC", name).strip().casefold()
 
 
 def countries_are_drawn(files):
@@ -232,26 +244,33 @@ def countries_are_drawn(files):
     design = files.design().value
     if design is None:
         return
-    known = atlas_names()
+    known = atlas_names(files)
     if known is None:
+        # no fault of the design, and no rule of the spec: the line stands until the install, then goes by itself
         yield Fault(
-            "map-design.yaml: the engine's atlas, node_modules/world-atlas, to check its countries by: `npm ci` "
-            "installs it, and it is no fault of the design",
-            "M11",
+            "map-design.yaml: its countries cannot be checked, since the engine's atlas, node_modules/world-atlas, "
+            "is not installed: `npm ci` installs it, and the design has no fault in this. Say so in your report",
+            "atlas",
         )
         return
     for name in dict.fromkeys(design.land):
         # a name the atlas lacks gets the line of M11 alone: "in `countries` too" would ask for a wrong name twice
         if name in known and name not in design.countries:
             yield Fault(f"map-design.yaml: `{name}` in `countries` too, since `land` names it", "M10")
-    for field in ("countries", "land"):
-        for name in dict.fromkeys(getattr(design, field)):
-            if name in known:
-                continue
+    for name in dict.fromkeys([*design.countries, *design.land]):
+        if name in known:
+            continue
+        where = " and ".join(f"`{field}`" for field in ("countries", "land") if name in getattr(design, field))
+        same = sorted(one for one in known if alike(one) == alike(name))
+        if name in JOINED:
+            hint = f", such as `{JOINED[name]}`, which holds it"
+        elif same:
+            hint = f": `{same[0]}`, letter for letter, with no space around it"
+        else:
             # 0.8 and no lower: at the default, `Persia` is told `Serbia` and `Holland` `Poland`
-            close = [JOINED[name]] if name in JOINED else difflib.get_close_matches(name, sorted(known), 3, 0.8)
+            close = difflib.get_close_matches(name, sorted(known), 3, 0.8)
             hint = ", such as " + " or ".join(f"`{one}`" for one in close) if close else ""
-            yield Fault(f"map-design.yaml: a name of Natural Earth in place of `{name}`, in `{field}`{hint}", "M11")
+        yield Fault(f"map-design.yaml: a name of Natural Earth in place of `{name}`, in {where}{hint}", "M11")
 
 
 validation("map-design", Design, plan("map-design.yaml"), design_form, (countries_are_drawn,), says="the map design")

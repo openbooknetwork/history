@@ -205,9 +205,13 @@ def pick_by_zones(dir_, story, pages, files, wanted):
     zone_box = {}
 
     def drawn(z):
-        """The zone whose outline an entry is drawn on: the entry's own `zone`, else the entry's id."""
-        id_ = field(field(entries, z), "zone")
-        return z if id_ is None else id_
+        """The zone whose outline an entry is drawn on, through each entry on the way: a stage of a zone that takes
+        another's outline is two entries from its file. An id with no entry is its own."""
+        seen = set()
+        while z not in seen and field(field(entries, z), "zone") is not None:
+            seen.add(z)
+            z = field(field(entries, z), "zone")
+        return z
 
     def box_of(z):
         id_ = drawn(z)

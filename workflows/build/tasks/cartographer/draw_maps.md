@@ -15,6 +15,7 @@ The context gives the folder of the section's plan under `plan`, and the folder 
 - `content/<story>/.plan/names.yaml`, for each name on the map, and `content/<story>/.plan/rules.md`.
 - The story's zones, in `content/<story>/shared/zones/` and `shared/zones.yaml`, and the routes of the section
   before yours, so a march goes on from where it ended.
+- `content/<story>/.plan/stages.yaml`, where it is written: each stage of a zone, with the pages that show it.
 - The format of the files you write, and a page generator as a model where you keep one:
 
   ```
@@ -55,8 +56,10 @@ It lists each stretch of the section's routes that leaves its land or its water.
 
 1. **Pages.** A page that already has a folder keeps its id. The phase pages are the battle implementor's: leave a gap
    in the numbers after a battle's page for them.
-2. **Zones.** List on each page the zones `map.yaml` gives it. You draw none: a zone that is missing, or whose border
-   does not fit your page, goes into your report.
+2. **Zones.** List on each page the zones `map.yaml` gives it. Where `stages.yaml` names your page under a stage of
+   one of them, list that stage in the zone's place, in the page and in your generator: the engine cuts a zone once
+   for the whole story, and the stage is the zone cut by your page's zones alone. The check names each such swap.
+   You draw no zone: one that is missing, or whose border does not fit your page, goes into your report.
 3. **Routes.** Draw each route through the stations `map.yaml` gives it. Keep a sea route on water and a land route on
    land along its whole length, and test it with `route_surface`: put right each stretch it lists, or say in your
    report why it stands, such as a stretch within two kilometres of a port the route calls at.

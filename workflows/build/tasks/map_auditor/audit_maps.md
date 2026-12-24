@@ -134,6 +134,8 @@ changes: [geometry]
 - A border or a route's line is drawing: a fault of it is a failure, which the cartographer puts right. So is every
   other fault you do not fix.
 - A page lists exactly the zones its plan's `map.yaml` gives it, and the cartographer's check holds it to that list.
+  Where `content/<story>/.plan/stages.yaml` gives the page a stage of a zone, the page lists the stage in the zone's
+  place: the same state, cut by the zones of that page alone. A stage is made by rule and is no fault.
   A zone missing from a page, or one too many, is a fault of the plan: it goes into your report with the page and
   the land it leaves bare, never into the page or the review.
 - A fault of a zone itself goes into your report, for the map keeper, not into the review.

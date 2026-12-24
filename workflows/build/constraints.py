@@ -4,6 +4,7 @@ from winslow import Constraint, ConstraintType
 
 from story import rules
 from story.disk import first
+from story.stages import Stages
 
 
 class ImagesFound(Constraint):
@@ -33,4 +34,27 @@ class NoLandBare(Constraint):
             f"{len(lines)} line{'' if len(lines) == 1 else 's'}; `plan` runs again, then `build`",
             context={"lacks": first(lines)},
         )
+        return True
+
+
+class StagedByRule(Constraint):
+    """The story's stages are made by rule: it is none of the stories built before the rule, whose stages their
+    map keeper made by hand and their plans name. The task of the stages names this among its
+    `eligibility_constraints` and is skipped for such a story."""
+
+    def apply(self, task):
+        self.reject_if(not Stages(task.story).ruled, "the stages of this story were made before the rule")
+        return True
+
+
+class ZonesStaged(Constraint):
+    """Of a task that writes a page's zones: the stages stand as the plan and the outlines give them. The engine
+    cuts a zone once for the whole story, so a page shows a zone that loses land as the stage of its own cut, and
+    `.plan/stages.yaml` says which. A page drawn before the record stands lists the wrong id and is drawn twice."""
+
+    valid_types = ConstraintType.CHECKABILITY
+
+    def apply(self, task):
+        lacks = Stages(task.story).stale()
+        self.reject_if(lacks, "the stages wait for stage-zones", context={"lacks": first(lacks)})
         return True

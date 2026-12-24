@@ -12,6 +12,7 @@ import tempfile
 from .disk import CONTENT, ROOT, read_json_yaml
 from .mapdesign import MapDesign
 from .reviews import digest
+from .stages import Stages, outside
 
 BOOK = CONTENT / "shared" / "zones"
 
@@ -124,8 +125,14 @@ class Zones:
         return lacks
 
     def fingerprint(self):
-        """The fingerprint of the map keeper's work: the zones, their entries, the generator and its ground."""
-        return digest(paths=[self.folder, self.entries_file, self.generator, self.ground])
+        """The fingerprint of the map keeper's work: the zones, their entries, the generator and its ground. The
+        stages are the work of stage-zones, made by rule from this work and the plan: a stage that changes is no
+        change of the keeper's, so the keeper's own entries are read without the block. A story built before the
+        rule keeps the fingerprint its reviews were written for, of the file whole."""
+        stages = Stages(self.story)
+        if not stages.ruled:
+            return digest(paths=[self.folder, self.entries_file, self.generator, self.ground])
+        return digest({"zones.yaml": stages.entries()}, [self.folder, self.generator, self.ground])
 
     def inputs(self):
         """A digest of what a run of the generator rests on and of what it wrote: while it stands, a second run
@@ -172,7 +179,9 @@ class Zones:
                       for f in CONTENT.rglob("*.geojson") if ".plan" not in f.parts and ".plans" not in f.parts)
         apart = BOOK / "apart.yaml"
         kept = hashlib.sha256(apart.read_bytes()).hexdigest() if apart.is_file() else ""
-        entries = hashlib.sha256(self.entries_file.read_bytes()).hexdigest() if self.entries_file.is_file() else ""
+        # without the stages: no stage is a zone file, so none can pair with a zone of another story
+        entries = hashlib.sha256(outside(self.entries_file.read_text()).encode()).hexdigest() \
+            if self.entries_file.is_file() else ""
         return hashlib.sha256(json.dumps([self.written(), entries, book, kept], sort_keys=True).encode()).hexdigest()
 
     def harita(self, *args):

@@ -14,6 +14,7 @@ from .disk import ROOT, read_json_yaml
 # The plan and page files are only read here and by the callers of SectionMaps.plan, which build new mappings and
 # digests from them, so the memo's own data is handed out with copy=False.
 from .reviews import digest
+from .stages import Stages
 from .validators.generated_check import DATA, regenerated
 from .validators.names_check import NamesFileError, names_check
 from .validators.rules_lint import lint
@@ -180,8 +181,14 @@ class SectionMaps:
         bbox = data.get("bbox")
         if bbox and not (isinstance(bbox, list) and len(bbox) == 4):
             lacks.append("a `bbox` of four numbers, west, south, east, north")
-        lacks += [f"the `{part}` of map.yaml" for part in ("zones", "routes")
-                  if sorted(ids(data.get(part))) != sorted(ids(planned.get(part)))]
+        # a zone that has a stage on this page is listed as that stage: the engine cuts a zone once for the story
+        stages = Stages(self.story).of(page["id"])
+        zones = [stages.get(zone, zone) for zone in ids(planned.get("zones"))]
+        if sorted(ids(data.get("zones")), key=str) != sorted(zones, key=str):
+            swaps = ", ".join(f"`{stages[zone]}` for `{zone}`" for zone in ids(planned.get("zones")) if zone in stages)
+            lacks.append("the `zones` of map.yaml" + (f", with {swaps}, as .plan/stages.yaml gives" if swaps else ""))
+        if sorted(ids(data.get("routes"))) != sorted(ids(planned.get("routes"))):
+            lacks.append("the `routes` of map.yaml")
         if ids(data.get("markers")) != ids(page.get("markers")):
             lacks.append("the `markers` of pages.yaml, in their order, each id as planned")
         if "tally" in planned and data.get("tally") != planned["tally"]:

@@ -87,7 +87,9 @@ changes: [geometry]
   through `shared/zones.yaml` and not drawn again. A match in another story was settled before your audit, and you
   read the zones as the maps will show them. A zone that took an outline its claims do not bear is a failure: the map
   keeper takes its entry out of `zones.yaml`, draws it again and keeps the pair apart.
-- **Stages.** Each stage a page shows has its own `zones.yaml` entry.
+- **Stages.** A zone that loses land page by page has an entry for each cut, in the block of `zones.yaml` that the
+  task `stage-zones` makes by rule after your audit. Judge the outlines, never that block: a stage that is wrong is
+  a fault of an outline, which is yours, or of a page's list of zones, which is the plan's.
 
 ## Limits
 

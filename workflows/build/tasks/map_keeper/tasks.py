@@ -7,9 +7,11 @@ from story.disk import first, tally
 from story.mapdesign import MapDesign
 from story.markdown import files
 from story.task import StoryTask
+from story.stages import StageError, Stages
 from story.zones import Zones
 from winslow import Constraint, Producer, transient_property
 
+from ...constraints import StagedByRule
 from ..overseer.tasks import ExportPlan
 
 
@@ -112,4 +114,48 @@ class ShareZones(StoryTask):
             return False  # nothing was tried on the zones as they stand: Winslow runs the task
         self.require_action(f"{len(lacks)} zones are like zones of other stories, and sharing them failed",
                             context={"lacks": first(lacks), "failed": first(failed)})
+        return True
+
+
+class StageZones(StoryTask):
+    """Each zone that loses land page by page has its stages: an entry of `shared/zones.yaml` for each cut, and
+    `.plan/stages.yaml`, which says which page shows which. The engine cuts a zone once for the whole story, so
+    without them a page shows the land a zone loses later as a hole. Winslow makes them itself, by rule, from the
+    plan's zone lists and the outlines: an agent is asked only where an outline cannot be read. It comes after
+    share-zones, which can turn a zone's file into an entry, and before any page is drawn. The stages are no part
+    of the fingerprint of draw-zones, so a stage that changes opens no audit of the zones."""
+
+    groups = "map-keeper"
+    agent_name = "map-keeper"
+    dependencies = ShareZones
+    eligibility_constraints = StagedByRule
+    checkability_constraints = (BriefAgreed, BriefSliced)
+
+    def can_check(self):
+        self.block_if(Zones(self.story).lacks(), "the zones do not stand")
+        return True
+
+    def agent_context(self):
+        return {"instructions": self.instructions}
+
+    @transient_property
+    def problems(self):
+        """What stops the rule on the story as it stands, read once for a pass: after a run the check reads again."""
+        stages = Stages(self.story)
+        try:
+            stages.compute()
+        except StageError as error:
+            return error.lines
+        return []
+
+    def run(self):
+        Stages(self.story).settle()
+
+    def check(self):
+        if not Stages(self.story).stale():
+            return True
+        if not self.problems:
+            return False  # the stages are not those of the story as it stands: Winslow runs the task
+        self.require_action(f"the stages wait for {len(self.problems)} outlines the rule cannot read",
+                            context={"lacks": first(self.problems)})
         return True

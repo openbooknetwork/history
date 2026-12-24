@@ -88,7 +88,9 @@ These hold for a story whose pages each list their zones.
   `content/<story>/.plan/rough-zones.yaml`, which the zone planner makes in `plan`. A story planned before this
   rule keeps the older one: a page shows every zone its neighbours show for its frame.
 - A zone is cut once for the whole story, by the zones that share any page with it, and not page by page. So a
-  zone cut back in stages takes one `zones.yaml` entry per stage.
+  zone cut back in stages takes one `zones.yaml` entry per stage. In a story built since 24 December 2026 the task
+  `stage-zones` of `build` makes these entries by rule, and `.plan/stages.yaml` says which page lists which: no
+  agent writes one, and a plan names the zone alone. `story/stages.py` holds the rule and the stories before it.
 - Two icons that would stand on each other at a page's opening view show one at a time. The marker of the higher
   `rank` leads, with a count such as `+1` on its icon, and of equal rank the one the page lists first. The other
   waits under it and comes forward when the reader points at its name in the text, taps the count or zooms in.

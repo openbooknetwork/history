@@ -38,8 +38,8 @@ none of their own.
 - `content/<story>/.plans/zones.mjs`, the generator, written with `scripts/zones-lib.mjs`.
 - What it writes when it runs: the story's `shared/zones/<id>.geojson` files and `content/<story>/.plan/ground.yaml`,
   the list of every line with its basis. Neither is edited by hand.
-- `content/<story>/shared/zones.yaml`, an entry for each zone that takes another zone's outline, and for each stage of
-  a zone: `<id>: { zone: <outline id>, name: "...", family: ... }`.
+- `content/<story>/shared/zones.yaml`, an entry for each zone that takes another zone's outline:
+  `<id>: { zone: <outline id>, name: "...", family: ... }`.
 - The fetched files of `content/<story>/.plan/ground/`.
 
 ## Tools
@@ -79,9 +79,7 @@ none of their own.
    detail the sources lack. The library refuses a shape of bare points, so every coordinate you type is in an
    `est`. Where two zones meet, make the line once and give it to both.
 3. **Tests.** Give each zone the towns and sites its claims put inside it and outside it, as `inside` and `outside`.
-4. **Stages.** A zone is cut once for the whole story. Where the pages show a zone cut back in stages, give each
-   stage its own `zones.yaml` entry.
-5. **Run.** Run the generator, then check the task. The check runs it once more, and that run must change no file.
+4. **Run.** Run the generator, then check the task. The check runs it once more, and that run must change no file.
    A generator that reads a zone file it writes grows that zone on every run: read a base outline from
    `content/<story>/.plans/zones-base/`, or draw from the world's own shapes.
 
@@ -95,6 +93,9 @@ as the reason.
 - Write only the files of "Writes".
 - A zone the map design gives no basis stays undrawn, and goes into your report.
 - A failure of the map auditor is put right in the generator or in `zones.yaml`.
+- Write no stage of a zone. A zone is cut once for the whole story, so a zone that loses land page by page needs an
+  entry for each cut: the task `stage-zones` makes those by rule, in a block of `zones.yaml` between two lines that
+  name it. Leave that block as it is. Draw each zone whole, as the map design gives it.
 
 ## Done
 

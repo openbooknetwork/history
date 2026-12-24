@@ -6,9 +6,10 @@ from story.disk import first, tally
 from story.reviews import depended, reviewer_passed
 from winslow import Producer
 
-from ...constraints import NoLandBare
+from ...constraints import NoLandBare, ZonesStaged
 from ..base import SectionTask
 from ..map_auditor.tasks import AuditZones
+from ..map_keeper.tasks import StageZones
 
 
 class DrawMaps(Producer, SectionTask):
@@ -18,9 +19,10 @@ class DrawMaps(Producer, SectionTask):
     groups = "cartographer"
     agent_name = "cartographer-{section}"
     content_types = changes.DECLARED["draw-maps"]
-    dependencies = AuditZones
+    # the stages: a page lists a zone that loses land as the stage of its own cut
+    dependencies = (AuditZones, StageZones)
     # the section's plan is the plan workflow's: its maps start once it is whole
-    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned, NoLandBare)
+    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned, NoLandBare, ZonesStaged)
 
     def can_check(self):
         # A dependency holds back only a run: the gate waits for the zones' audit.

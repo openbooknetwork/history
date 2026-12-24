@@ -4,6 +4,7 @@ Its dispatch carries the agent's task keys and what Winslow asked of it, each re
 agent that ends leaves a line in the costs file. No test here starts a process or reaches a server."""
 
 import asyncio
+from collections import Counter
 import json
 import re
 from datetime import UTC, datetime
@@ -414,11 +415,22 @@ def asked(message, **context):
     return {"status": "ACTION_REQUIRED", "signal_message": message, "signal_context": context}
 
 
-def a_winslow(checks, roster=LATE, dry=False, **options):
+FREE = {"dependencies": [], "constraints": [], "can_run": {"name": "can_run", "passed": True}}
+
+
+def waiting_for(*dependencies, active=False):
+    """What `runnability` answers for a task with these dependencies open, each a (label, status)."""
+    rows = [{"key": key, "label": key, "status": status, "active": active} for key, status in dependencies]
+    return {**FREE, "dependencies": rows, "can_run": {"name": "can_run", "passed": None}}
+
+
+def a_winslow(checks, roster=LATE, dry=False, answers=({},), **options):
     """A launcher whose Winslow answers each check batch with the next of `checks`, and the last of them from then
     on. `seen` holds the number of each check made, so a test can tell a round's check from a last look, and `ran`
-    the keys of each run. A run changes no answer."""
-    seen, ran = [], []
+    the keys of each run. A run changes no answer. `answers` goes with `checks`: after each check, what `runnability`
+    answers for a key, and a key it does not name can run. A tuple gives the answers of one key in turn, for the
+    asks made after one check."""
+    seen, ran, turns = [], [], Counter()
 
     async def call(tool, **values):
         if tool == "roster":
@@ -428,6 +440,12 @@ def a_winslow(checks, roster=LATE, dry=False, **options):
         if tool == "run_tasks":
             ran.append(values["keys"])
         answer = {"batch_uuid": "b"} if tool != "batch" else {"status": "FINISHED", "tasks": checks[seen[-1]]}
+        if tool == "runnability":
+            answer = answers[min(seen[-1], len(answers) - 1)].get(values["task_key"], FREE)
+            if isinstance(answer, tuple):
+                turn = turns[seen[-1], values["task_key"]]
+                turns[seen[-1], values["task_key"]] += 1
+                answer = answer[min(turn, len(answer) - 1)]
         return SimpleNamespace(content=[SimpleNamespace(text=json.dumps(answer))])
     one = launcher.Launcher(call, "build", "a-story", "s-1", dry, None, **options)
     one.seen, one.ran_keys = seen, ran
@@ -624,3 +642,167 @@ def test_an_ask_that_alternates_between_two_ends_the_launcher(local, capsys, fir
     # does not
     assert went[-1] is False and len(local.started) <= one.starts
     assert capsys.readouterr().out.strip().split("\n")[-1].startswith("stuck: section-writer-020 started no more")
+
+
+WAITS = {"slice-brief": waiting_for(("check-images-5", "BLOCKED"))}
+UNSAID = {**NOTHING, "slice-brief": {"status": "FAILED", "signal_message": None}}
+
+
+def test_a_failed_task_that_waits_for_a_dependency_is_not_run_and_not_stuck(local, capsys):
+    # the case of 24 Dec 2026: place-images, FAILED by its check while its reviews were blocked, was run three
+    # times, refused three times, and named as stuck with no message
+    one = a_winslow([UNSAID], OWN, answers=[WAITS])
+    assert rounds(one) == [False]
+    assert one.ran_keys == [] and not one.ran["slice-brief"] and len(one.seen) == 2
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert "waits: slice-brief is FAILED and cannot run yet: it waits for check-images-5 (BLOCKED)" in lines
+    assert lines[-1] == "waits: slice-brief cannot run yet: a person looks at what each waits for"
+    assert not any(line.startswith("stuck:") for line in lines)
+
+
+def test_a_wait_names_four_dependencies_and_counts_the_rest():
+    answer = waiting_for(*[(f"review-{n}", "BLOCKED") for n in range(13)])
+    assert launcher.held(answer) == ("it waits for review-0 (BLOCKED), review-1 (BLOCKED), review-2 (BLOCKED), "
+                                     "review-3 (BLOCKED) and 9 more")
+
+
+@pytest.mark.parametrize("answer, line", [
+    (FREE, None),
+    ({**FREE, "can_run": {"name": "can_run", "passed": None, "error": "KeyError: 'x'"}}, None),
+    ({**FREE, "constraints": [{"name": "HasCover", "passed": None}]}, None),
+    ({**FREE, "can_run": {"name": "can_run", "passed": False, "message": "no cover"}},
+     "its gate can_run refuses the run: no cover"),
+    ({**FREE, "constraints": [{"name": "HasCover", "passed": False, "message": ""}]},
+     "its gate HasCover refuses the run: with no message"),
+])
+def test_only_an_open_dependency_or_a_gate_that_says_no_holds_a_task(answer, line):
+    assert launcher.held(answer) == line
+
+
+def test_a_task_a_gate_refuses_is_not_run_and_has_the_gates_message(local, capsys):
+    refused = {**FREE, "can_run": {"name": "can_run", "passed": False, "message": "story.yaml names no cover"}}
+    one = a_winslow([UNSAID], OWN, answers=[{"slice-brief": refused}])
+    assert rounds(one) == [False] and one.ran_keys == []
+    assert ("waits: slice-brief is FAILED and cannot run yet: its gate can_run refuses the run: story.yaml names no "
+            "cover") in capsys.readouterr().out
+
+
+def test_a_held_task_is_run_once_its_dependency_is_complete(local):
+    done = {**NOTHING, "slice-brief": PASSED}
+    one = a_winslow([{**UNSAID, **WRITER}, UNSAID, done], OWN, answers=[WAITS, {}, {}])
+    # the writer's agent keeps the launcher going; the next check finds the dependency complete
+    assert rounds(one, most=2) == [True, True]
+    assert one.ran_keys == [["slice-brief"]] and one.ran["slice-brief"] == 1
+
+
+def test_a_dependency_in_a_batch_of_another_client_keeps_the_launcher_going(local, capsys):
+    moving = {"slice-brief": waiting_for(("check-images-5", "RUNNING"), active=True)}
+    one = a_winslow([UNSAID], OWN, answers=[moving])
+    assert rounds(one, most=3) == [True] * 3 and one.ran_keys == []
+    assert "done:" not in capsys.readouterr().out
+
+
+def test_a_round_in_which_a_task_is_held_keeps_its_count(local, capsys):
+    # run, run, held, and free again at the last look: the third run is the one that spends it
+    one = a_winslow([BROKEN] * 5, OWN, answers=[{}, {}, WAITS, {}, {}])
+    assert rounds(one)[-1] is False and one.ran_keys == [["slice-brief"]] * 3
+    assert "stuck: slice-brief is FAILED after 3 runs: the brief has no sections" in capsys.readouterr().out
+
+
+def test_the_last_look_asks_again_what_holds_a_task(local, capsys):
+    # free at each round's check and spent by the third; held at the last look, whose answer the ending rests on
+    one = a_winslow([BROKEN] * 4, OWN, answers=[{}, {}, {}, WAITS])
+    assert rounds(one)[-1] is False
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert lines[-1] == "waits: slice-brief cannot run yet: a person looks at what each waits for"
+
+
+def test_the_last_look_goes_on_for_a_dependency_in_a_batch(local, capsys):
+    moving = {"slice-brief": waiting_for(("check-images-5", "RUNNING"), active=True)}
+    one = a_winslow([UNSAID] * 2, OWN, answers=[WAITS, moving])
+    assert rounds(one, most=1) == [True]
+    assert "the launcher goes on: slice-brief waits for a task in a batch" in capsys.readouterr().out
+
+
+TWO = OWN + [{"key": "place-images", "groups": [], "agent_name": None}]
+BOTH = {**BROKEN, "place-images": {"status": "FAILED", "signal_message": None}}
+PLACE = {"place-images": waiting_for(("check-images-5", "BLOCKED"))}
+
+
+def test_a_held_task_beside_a_free_one_is_not_run_and_not_counted(local, capsys):
+    one = a_winslow([BOTH], TWO, answers=[PLACE])
+    assert rounds(one)[-1] is False
+    assert one.ran_keys == [["slice-brief"]] * 3 and not one.ran["place-images"]
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert "waits: place-images is FAILED and cannot run yet: it waits for check-images-5 (BLOCKED)" in lines
+    # the last line names both, for whoever reads it alone
+    assert lines[-1] == ("stuck: slice-brief FAILED after every run; place-images cannot run yet: "
+                         "a person looks at each")
+
+
+@pytest.mark.parametrize("later, goes_on", [(FREE, True), (PLACE["place-images"], False)])
+def test_with_no_last_look_left_a_held_task_is_asked_for_again_after_a_run(local, later, goes_on):
+    # the run of a spent task can be what the held task waited for, and no last look follows that run
+    one = a_winslow([BOTH], TWO, answers=[{"place-images": (PLACE["place-images"], later)}])
+    one.looked = True
+    one.ran["slice-brief"] = launcher.TRIES + 1
+    assert asyncio.run(one.round()) is goes_on and one.ran_keys == [["slice-brief"]]
+
+
+def test_a_dry_run_names_a_held_task_and_runs_nothing(local, capsys):
+    one = a_winslow([UNSAID], OWN, dry=True, answers=[WAITS])
+    assert asyncio.run(one.round()) is False and one.ran_keys == []
+    assert "waits: slice-brief is FAILED and cannot run yet" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("answer", [{"error": "s-1 has ended"}, "Unknown tool: runnability", []])
+def test_an_answer_that_is_no_answer_ends_the_launcher_and_runs_nothing(local, capsys, answer):
+    # the incident's own line was the other way to end here: the task run, refused, and called stuck
+    one = a_winslow([UNSAID], OWN, answers=[{"slice-brief": answer}])
+    assert rounds(one) == [False] and one.ran_keys == []
+    out = capsys.readouterr().out
+    assert "does not say whether slice-brief can run, so the launcher ends" in out and "stuck:" not in out
+
+
+def test_a_stuck_task_keeps_what_its_run_said(local, capsys):
+    one = a_winslow([UNSAID], OWN)
+
+    async def call(tool, **values):
+        answer = await one.fake(tool, **values)
+        if tool == "batch" and one.ran_keys and len(one.ran_keys) > one.read:
+            one.read = len(one.ran_keys)
+            said = {**UNSAID, "slice-brief": {"status": "ERROR", "signal_message": "the index is not written"}}
+            return SimpleNamespace(content=[SimpleNamespace(text=json.dumps({"status": "FINISHED", "tasks": said}))])
+        return answer
+    one.fake, one.read, one.call = one.call, 0, call
+    assert rounds(one)[-1] is False
+    assert "stuck: slice-brief is FAILED after 3 runs: the index is not written" in capsys.readouterr().out
+
+
+def test_a_server_without_the_tool_ends_the_launcher_with_one_line(monkeypatch):
+    class Client:
+        def __init__(self, *streams):
+            pass
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *error):
+            return False
+
+        async def initialize(self):
+            pass
+
+        async def list_tools(self):
+            return SimpleNamespace(tools=[SimpleNamespace(name="roster"), SimpleNamespace(name="check_tasks")])
+
+    class Streams(Client):
+        async def __aenter__(self):
+            return None, None
+
+    monkeypatch.setattr(launcher, "streamable_http_client", Streams)
+    monkeypatch.setattr(launcher, "ClientSession", Client)
+    monkeypatch.setattr("sys.argv", ["launcher.py", "build", "a-story"])
+    with pytest.raises(SystemExit) as end:
+        asyncio.run(launcher.main())
+    assert "has no tool `runnability`" in str(end.value) and "start it again" in str(end.value)

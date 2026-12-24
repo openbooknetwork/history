@@ -14,12 +14,18 @@ after two runs is started no more: a person looks at it. Nor is an agent that wa
 default, for one task that still asks: it trades one fault for another. And a task of Winslow's own that is FAILED
 again after two runs keeps the launcher alive no more: no run of the launcher's puts it right.
 
+Before it runs a FAILED task, the launcher asks Winslow what holds a run of it back, with the tool `runnability`. A
+task that waits for a dependency, or that a gate of its own refuses, is held: no run is asked of Winslow, which
+would refuse it, and no round counts against the task. What it waits for keeps the launcher going or not, never the
+held task itself. At the end a held task has a line that begins with `waits:` and says what it waits for.
+
 Before it ends, the launcher checks every task once more, the last look: a round takes minutes in a build, so an
 agent that ended in it can have changed a task the round had checked already. Where the last look gives the launcher
 something to do, a task to run, a review that waits, or an agent to start that no limit holds, it goes on. A limit
 holds an agent through the last look: a new ask starts an agent that asked the same thing, and nothing starts one
 that was started `--starts` times for a task that still asks. Its last lines begin with `stuck:` where a limit
-stopped an agent or a task stayed FAILED.
+stopped an agent or a task stayed FAILED after its runs, and its last line with `waits:` where held tasks alone are
+left.
 
 An agent's dispatch carries its task keys and what Winslow asked of each task that asks, so the agent starts its
 first task without asking Winslow. Each agent's result is a file of its own in .winslow/local/agents/, named by the
@@ -164,6 +170,40 @@ def round_folders(namespace, keys):
             if folder.is_dir() and ROUND.fullmatch(folder.name)}
 
 
+NAMED = 4  # the most dependencies a `waits:` line names: a task at the end of a build waits for a dozen reviews
+
+TOOL = "runnability"
+OLD = (f"the Winslow server at {URL} has no tool `{TOOL}`: it was started before winslow 0.14.0 was installed. "
+       f"Stop it, run `uv sync`, start it again, and run the launcher again.")
+
+
+def held(answer):
+    """Why Winslow would refuse a run of a FAILED task now, as a clause, or None where a run can start. `answer` is
+    what the tool `runnability` gave for the task, straight after a check of every task: a dependency's status is
+    then the one a run would meet. A gate that was not called, or that raised, holds nothing: the run says so.
+    A dependency is named by its key, as the launcher's `BLOCKED` lines name it."""
+    waited = answer.get("dependencies") or []
+    if waited:
+        named = ", ".join(f"{dep['key']} ({dep['status']})" for dep in waited[:NAMED])
+        return f"it waits for {named}" + (f" and {len(waited) - NAMED} more" if len(waited) > NAMED else "")
+    gates = [*(answer.get("constraints") or []), answer.get("can_run") or {}]
+    shut = next((gate for gate in gates if gate.get("passed") is False), None)
+    if shut is None:
+        return None
+    return f"its gate {shut['name']} refuses the run: {shut.get('message') or 'with no message'}"
+
+
+def reasons(answers):
+    """The held tasks among those Winslow answered for, each by its key with why it is held."""
+    return {key: why for key, answer in answers.items() if (why := held(answer))}
+
+
+def moving(answer):
+    """True where a batch is at work on a dependency of the task: another client's, since the launcher's own
+    batches have ended when it asks. That dependency changes with no round of this launcher."""
+    return any(dep.get("active") for dep in answer.get("dependencies") or [])
+
+
 class Launcher:
     def __init__(self, call, workflow, story, session, dry, note, most=None, alone=(), rulings=None, starts=STARTS):
         self.call, self.story, self.session, self.dry, self.note = call, story, session, dry, note
@@ -185,6 +225,8 @@ class Launcher:
         # the rounds in a row whose check found a task FAILED, by its key: a run that fails each time would keep
         # the launcher alive for ever
         self.ran = Counter()
+        # what the last run of a task said, by its key: the check that follows a run says FAILED with no message
+        self.said = {}
         # a last look that found work, with no run and no agent at work since: the next end takes no other look,
         # so a check that answers differently each time cannot keep the launcher alive
         self.looked = False
@@ -315,6 +357,24 @@ class Launcher:
             print(f"ended {name}: {said}, {round(line['seconds'] / 60)} min", flush=True)
         return names
 
+    async def runs(self, keys):
+        """What Winslow says of a run of each of these tasks, by key, or None where it gives no answer for one: the
+        launcher then ends, as it does without a roster. A refused read comes as data, `{"error": ...}`, so a task
+        whose answer is no answer would pass for one that can run, and be run until it is called stuck."""
+        answers = {}
+        for key in keys:
+            said = text(await self.call(TOOL, session_id=self.session, task_key=key))
+            try:
+                answers[key] = json.loads(said)
+                known = "dependencies" in answers[key]
+            except (ValueError, TypeError):
+                known = False
+            if not known:
+                print(f"session {self.session} does not say whether {key} can run, so the launcher ends: "
+                      f"{said[:300]}", flush=True)
+                return None
+        return answers
+
     async def round(self):
         """One round. Returns False when nothing is left to do."""
         answer = (await self.call("roster", session_id=self.session)).content
@@ -329,12 +389,23 @@ class Launcher:
         outcomes = await self.batch("check_tasks", list(tasks))
         checked = now()
         failed = [key for key, o in outcomes.items() if o["status"] == "FAILED"]
+        answers = await self.runs(failed)
+        if answers is None:
+            return False
+        why = reasons(answers)
+        free = [key for key in failed if key not in why]
+        # a held round keeps the count of a task: built from the tasks run, a task that is held in one round and
+        # run in the next would never be spent
         self.ran = Counter({key: self.ran[key] for key in failed})
-        if failed and not self.dry:
+        if free and not self.dry:
             # a spent task is run all the same: the work of an agent can be what its run waited for
-            outcomes |= await self.batch("run_tasks", failed)
-            self.ran.update(failed)
-        if any(not self.spent(key) for key in failed):
+            ran = await self.batch("run_tasks", free)
+            outcomes |= ran
+            self.said |= {key: ran[key].get("signal_message") for key in free}
+            self.ran.update(free)
+        # a held task is no reason to go on: what it waits for is, an agent, a run, or a batch of another client
+        going = any(not self.spent(key) for key in free) or any(map(moving, answers.values()))
+        if going:
             self.looked = False
         ended = self.ended()
         asking, sent = self.asks(tasks, outcomes)
@@ -369,21 +440,33 @@ class Launcher:
             self.looked = False
         # a run this round can open a gate the round checked before it, so a round with a run is never the last.
         # The run of a spent task is followed by the last look, which checks that gate
-        if (any(not self.spent(key) for key in failed) or self.waits(outcomes) or at_work
-                or not set(asking) <= {*stuck, *capped}):
+        if going or self.waits(outcomes) or at_work or not set(asking) <= {*stuck, *capped}:
             return True
         if not self.dry and not self.looked:
             # the round's answers can be older than the work of an agent that ended in it: the ending rests on a
             # check made after every agent has ended
             outcomes = await self.batch("check_tasks", list(tasks))
             asking, _ = self.asks(tasks, outcomes)
-            found = self.work(outcomes, asking)
+            answers = await self.runs([key for key, o in outcomes.items() if o["status"] == "FAILED"])
+            if answers is None:
+                return False
+            why = reasons(answers)
+            found = self.work(outcomes, asking, why, answers)
             if found:
                 self.looked = True
                 print(f"the last look found work, so the launcher goes on: {'; '.join(found)}", flush=True)
                 return True
+        elif why and free and not self.dry:
+            # no last look follows the run of a spent task, and that run can have completed what a held task
+            # waited for: the launcher asks once more for the held tasks, and goes on for one that can run now
+            answers = await self.runs(list(why))
+            if answers is None:
+                return False
+            if set(reasons(answers)) != set(why):
+                return True
         limits = {name: self.limit(name, asks) for name, asks in asking.items()}
-        spent = [key for key, o in outcomes.items() if o["status"] == "FAILED"]
+        spent = [key for key, o in outcomes.items() if o["status"] == "FAILED" and key not in why]
+        waiting = [key for key, o in outcomes.items() if o["status"] == "FAILED" and key in why]
         counts = Counter(o["status"] for o in outcomes.values())
         print("done:", dict(counts), flush=True)
         for name, limit in limits.items():
@@ -391,17 +474,22 @@ class Launcher:
                     else f"still asks after {self.starts} sessions for one task")
             print(f"stuck: {name} {said}: {[ask[:2] for ask in asking[name]]}", flush=True)
         for key in spent:
-            print(f"stuck: {key} is FAILED after {self.ran[key]} runs: {outcomes[key].get('signal_message')}",
-                  flush=True)
+            said = self.said.get(key) or outcomes[key].get("signal_message")
+            print(f"stuck: {key} is FAILED after {self.ran[key]} runs: {said}", flush=True)
+        for key in waiting:
+            print(f"waits: {key} is FAILED and cannot run yet: {why[key]}", flush=True)
         for key, o in outcomes.items():
             if o["status"] in ("BLOCKED", "ERROR"):
                 print(f"{o['status']} {key}: {o.get('signal_message')}", flush=True)
         left = ([f"{', '.join(limits)} started no more, with {sum(map(len, asking.values()))} of {len(outcomes)} "
                  f"tasks that still ask"] if limits else [])
         left += [f"{', '.join(spent)} FAILED after every run"] if spent else []
+        # the last line, for whoever reads the end of the output alone: it names every task that is left
+        held_back = [f"{', '.join(waiting)} cannot run yet"] if waiting else []
         if left:
-            # the last line, for whoever reads the end of the output alone
-            print(f"stuck: {'; '.join(left)}: a person looks at each", flush=True)
+            print(f"stuck: {'; '.join(left + held_back)}: a person looks at each", flush=True)
+        elif waiting:
+            print(f"waits: {held_back[0]}: a person looks at what each waits for", flush=True)
         return False
 
     @staticmethod
@@ -432,10 +520,12 @@ class Launcher:
             return "same"
         return "starts" if self.capped(name, asks) else None
 
-    def work(self, outcomes, asking):
+    def work(self, outcomes, asking, why, answers):
         """What the last look leaves the launcher to do, a line each: only this keeps it from ending. A status that
-        changed with nothing to do for it is no reason to go on."""
-        found = [f"{key} is FAILED" for key, o in outcomes.items() if o["status"] == "FAILED" and not self.spent(key)]
+        changed with nothing to do for it is no reason to go on, and neither is a FAILED task that is held."""
+        found = [f"{key} is FAILED" for key, o in outcomes.items()
+                 if o["status"] == "FAILED" and key not in why and not self.spent(key)]
+        found += [f"{key} waits for a task in a batch" for key, answer in answers.items() if moving(answer)]
         found += ["a review waits for its work to be quiet"] if self.waits(outcomes) else []
         return found + [f"{name} is asked for {', '.join(key for key, *_ in asks)}"
                         for name, asks in asking.items() if not self.limit(name, asks)]
@@ -495,7 +585,7 @@ async def main():
     parser.add_argument("--alone", action="append", default=[], metavar="ROLE",
                         help="a role of which one agent works at a time, such as image-finder; may be given again")
     args = parser.parse_args()
-    launcher, session, done = None, args.session, False
+    launcher, session, done, old = None, args.session, False, False
     # the server can stop for a moment, as when it restarts: the launcher waits, connects again and goes on with the
     # agents it started, which outlive the connection
     while not done:
@@ -503,31 +593,38 @@ async def main():
             async with streamable_http_client(URL) as (read, write):
                 async with ClientSession(read, write) as client:
                     await client.initialize()
-                    call = lambda name, **values: client.call_tool(name, values)  # noqa: E731
-                    if not session:
-                        values = start_values(args.workflow, args.story, args.images)
-                        started = json.loads(text(await call("start_session", workflow=args.workflow, values=values)))
-                        session = started["session"]["session_id"]
-                    if launcher is None:
-                        print(f"session {session}", flush=True)
-                        # the manifest Winslow wrote at the start: a running session keeps the value it started
-                        # with, whatever `--images` says now
-                        later = images_later(session)
-                        if args.images and (args.images == "later") != later:
-                            print(f"--images {args.images} is left out: the session finds its images "
-                                  f"{'later' if later else 'now'}, as it was started", flush=True)
-                        note = with_images(args.note, later)
-                        launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, note, args.most,
-                                            args.alone, args.rulings, args.starts)
-                    launcher.call = call
-                    while await launcher.round() and not args.dry_run:
-                        await asyncio.sleep(args.every)
+                    # asked here, where a line can end the launcher: an error raised in a round would leave the
+                    # two connections as a group of exceptions, and only in the first round with a FAILED task
+                    old = TOOL not in {tool.name for tool in (await client.list_tools()).tools}
+                    if not old:
+                        call = lambda name, **values: client.call_tool(name, values)  # noqa: E731
+                        if not session:
+                            values = start_values(args.workflow, args.story, args.images)
+                            started = json.loads(text(await call(
+                                "start_session", workflow=args.workflow, values=values)))
+                            session = started["session"]["session_id"]
+                        if launcher is None:
+                            print(f"session {session}", flush=True)
+                            # the manifest Winslow wrote at the start: a running session keeps the value it started
+                            # with, whatever `--images` says now
+                            later = images_later(session)
+                            if args.images and (args.images == "later") != later:
+                                print(f"--images {args.images} is left out: the session finds its images "
+                                      f"{'later' if later else 'now'}, as it was started", flush=True)
+                            note = with_images(args.note, later)
+                            launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, note, args.most,
+                                                args.alone, args.rulings, args.starts)
+                        launcher.call = call
+                        while await launcher.round() and not args.dry_run:
+                            await asyncio.sleep(args.every)
                     done = True
         except Exception as err:  # a lost server shows as an exception group of httpx errors
             if not unreachable(err):
                 raise
             print(f"the server at {URL} does not answer; trying again in {RETRY} s", flush=True)
             await asyncio.sleep(RETRY)
+    if old:
+        raise SystemExit(OLD)
 
 
 RETRY = 10

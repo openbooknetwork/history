@@ -75,17 +75,25 @@ context gives, with every section it holds.
 ## Tools
 
 - ```
+  uv run python -m story.tools.countries <west,south,east,north>
+  ```
+  It lists the countries of today that have ground in a box, by the names `land` and `countries` take, each with
+  its ground there in km2, and after them those within five degrees of the box. Its last line is the first list,
+  to copy.
+- ```
   ls content/shared/zones/
   ```
   It lists the zones other stories already drew, by folder.
 
 ## How
 
-- **Countries.** `land` and `countries` take the names of today's countries as Natural Earth writes them, such as
-  "Czechia" and "N. Cyprus": the check names each one it does not know. A zone is cut to the countries of `land`, so
-  list every piece of the ground a zone covers: Natural Earth draws some islands and bases as several pieces, as
-  Cyprus, which is "Cyprus", "N. Cyprus", "Cyprus U.N. Buffer Zone", "Akrotiri" and "Dhekelia", and a piece left
-  out is a gap in the zone. Every name of `land` stands in `countries` too.
+- **Countries.** `land` and `countries` take the names of today's countries as Natural Earth writes them, and you
+  write neither from memory: run `countries` on your `extent` first, and again when you change the extent.
+  Natural Earth draws some ground under names nobody would think of: Cyprus is five countries there, two of them
+  British bases. `countries` takes every name the tool prints as in the box, so that the map draws all its
+  ground, and may take one of those it prints as near, to draw a border at the edge. `land` takes each of them a
+  zone of yours has ground in: a zone is cut to `land`, so a piece left out is a gap in the zone. Every name of
+  `land` stands in `countries` too. The check refuses a name the tool does not print.
 - **Families.** Each state, army and people of the story gets a family. The family that lies on top has the lowest
   priority number. Two families that never share land may have the same number. A state another story shows takes
   the colour it has there. Two families whose zones can stand on one page differ clearly in colour, or one takes a

@@ -213,6 +213,7 @@ ATLAS = ROOT / "node_modules" / "world-atlas" / "countries-10m.json"
 # The names the engine joins to the country around them, each with that country (harita src/world.mjs, PART_OF): it
 # knows no country by such a name. tests/test_rules.py reads world.mjs and holds the two alike.
 JOINED = {"Baikonur": "Kazakhstan"}
+LISTED = ": `uv run python -m story.tools.countries <west,south,east,north>` lists the names in a box"
 
 
 @lru_cache(maxsize=2)
@@ -269,7 +270,7 @@ def countries_are_drawn(files):
         else:
             # 0.8 and no lower: at the default, `Persia` is told `Serbia` and `Holland` `Poland`
             close = difflib.get_close_matches(name, sorted(known), 3, 0.8)
-            hint = ", such as " + " or ".join(f"`{one}`" for one in close) if close else ""
+            hint = ", such as " + " or ".join(f"`{one}`" for one in close) if close else LISTED
         yield Fault(f"map-design.yaml: a name of Natural Earth in place of `{name}`, in {where}{hint}", "M11")
 
 

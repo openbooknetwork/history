@@ -1070,9 +1070,10 @@ def test_a_name_the_atlas_lacks_gets_one_line_and_no_wrong_hint(tmp_path):
     atlas()
     found = rules.run("map-design", build(tmp_path, put(DESIGN, "land", ["Germany", "Poland", "Persia"])))
     assert [(f.rule, f.line) for f in found.faults] == [
-        ("M11", "map-design.yaml: a name of Natural Earth in place of `Persia`, in `land`")]
+        ("M11", "map-design.yaml: a name of Natural Earth in place of `Persia`, in `land`" + plan_rules.LISTED)]
     both = both_lists(tmp_path / "both", "Persia")
-    assert both == ["map-design.yaml: a name of Natural Earth in place of `Persia`, in `countries` and `land`"]
+    assert both == [
+        "map-design.yaml: a name of Natural Earth in place of `Persia`, in `countries` and `land`" + plan_rules.LISTED]
     assert both_lists(tmp_path / "space", "France ") == [
         "map-design.yaml: a name of Natural Earth in place of `France `, in `countries` and `land`: `France`, "
         "letter for letter, with no space around it"]

@@ -1,0 +1,87 @@
+- id: van-1915
+  page: van
+  phases: false
+  name: "Defence of Van"
+  date: "20 April – mid-May 1915"
+  site: "Van"
+  sides:
+    - name: "Armenians of Van"
+      family: armenia
+      commanders: ["Aram Manukian", "Armenag Yegarian"]
+      strength: "About 1,500 (Knapp), about 1,300 (Ussher) or 700 (Rushdouni), with some 300 proper rifles (Knapp, Ussher, Rushdouni)"
+      strength_claims: ["030.11"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Cevdet Bey"]
+      strength: "5,000 (Yarrow), 6,000 (Çakmak) or about 10,000 (Kévorkian)"
+      strength_claims: ["030.12"]
+  outcome: "The Armenians hold their quarters until the Ottoman force leaves"
+- id: cape-helles-1915
+  page: cape-helles
+  phases: false
+  name: "Landing at Cape Helles"
+  date: "25 – 26 April 1915"
+  site: "Cape Helles"
+  sides:
+    - name: "Allies"
+      family: britain
+      commanders: ["Ian Hamilton"]
+      forces:
+        - name: "British 29th Division"
+          family: britain
+          commanders: ["Aylmer Hunter-Weston"]
+          strength: "4,900 in the first wave (Aspinall-Oglander), about 9,000 landed (Kannengiesser)"
+          strength_claims: ["030.47", "030.59"]
+          casualties: "About 3,000 on 25 April (Kannengiesser)"
+          casualties_claims: ["030.59"]
+        - name: "French Corps"
+          family: france
+          commanders: ["Albert d'Amade"]
+          strength: "One regiment at Kum Kale"
+          strength_claims: ["030.55"]
+          casualties: "778 at Kum Kale (Aspinall-Oglander)"
+          casualties_claims: ["030.56"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Otto Liman von Sanders", "Halil Sami Bey"]
+      strength: "One battalion at the tip of the peninsula at dawn (Aspinall-Oglander)"
+      strength_claims: ["030.46"]
+      casualties: "1,898 south of Achi Baba and 1,730 at Kum Kale (Aspinall-Oglander)"
+      casualties_claims: ["030.58", "030.56"]
+  outcome: "The Allies win their beaches but do not reach Achi Baba"
+- id: anzac-cove-1915
+  page: anzac-cove
+  phases: true
+- id: first-krithia-1915
+  page: first-krithia
+  phases: false
+  name: "First Battle of Krithia"
+  date: "28 April 1915"
+  site: "the ground south-west of Krithia"
+  sides:
+    - name: "Allies"
+      family: britain
+      commanders: []
+      forces:
+        - name: "British 29th Division"
+          family: britain
+          commanders: ["Aylmer Hunter-Weston"]
+          strength: "8,000 to 9,000 infantry (Aspinall-Oglander)"
+          strength_claims: ["030.88"]
+          casualties: "2,000 (Aspinall-Oglander)"
+          casualties_claims: ["030.88"]
+        - name: "French Corps"
+          family: france
+          commanders: ["General Vandenberg"]
+          strength: "Some 5,000 (Aspinall-Oglander)"
+          strength_claims: ["030.88"]
+          casualties: "1,001 (Aspinall-Oglander)"
+          casualties_claims: ["030.88"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Halil Sami Bey"]
+      strength: "Nine or ten battalions (Aspinall-Oglander)"
+      strength_claims: ["030.84"]
+      casualties: "As heavy as the Allied losses (Aspinall-Oglander)"
+      casualties_claims: ["030.89"]
+  outcome: "The Allied attack fails, and Krithia stays Ottoman"

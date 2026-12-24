@@ -1,0 +1,47 @@
+agent: story-auditor
+task: audit-story-f7209041
+round: 1
+fixed: {}
+sent_back: {}
+files_changed: []
+faults_of_the_plan:
+- file: ".plan/080-jerusalem/pages.yaml and map.yaml"
+  page: beersheba
+  wrong: "One marker id, gaza-late-1917, serves beersheba, third-gaza and mughar-ridge, so it can carry no state's
+    colour. It shows in the default accent, which looks close to the British red, so on the page of 31 October 1917
+    Gaza can be read as British. It was Ottoman until 7 November. beersheba-late-1917 has no colour for the same
+    reason."
+  against: "The Ottomans gave up Gaza on 7 November 1917, as the story's own page third-gaza tells it. Falls, the
+    second volume, has the withdrawal begin on the night of the 5th."
+  proposed: "A marker id for each stage, with the colour of who holds the town on that page. The land colours are
+    right, and the text is right, so the story can be released without this."
+unresolved:
+- { page: the-black-sea-raid, question: "The day the Ottoman Empire entered the war, by the raid or by the
+    declarations." }
+- { page: sarikamish, question: "The day the battle ended, and the Ottoman losses." }
+- { page: van, question: "The date of the relief of Van. Ussher's 55,000 dead in the province rests on one witness and is
+    not told." }
+- { page: the-armenian-genocide, question: "The number of the dead and of the deported; the sources give ranges." }
+- { page: sari-bair-chunuk-bair, question: "How many men Kemal had for his counter-attack, and whose shells
+    hit the Gurkhas." }
+- { page: suvla-bay, question: "Whether the Ottomans needed their last reserves on 21 August 1915. German accounts say so,
+    and Ottoman reports do not. The page tells both." }
+- { page: ctesiphon, question: "Who won." }
+- { page: kut-surrenders, question: "How many of the prisoners died." }
+- { page: the-revolt-in-mecca, question: "What Ottoman troops did at Awali, and the number of Hussein's men." }
+- { page: erzincan, question: "Who held Bitlis after August 1916." }
+- { page: armistice-of-erzincan, question: "Which side asked for the armistice of Erzincan." }
+- { page: sardarabad, question: "The scale of the battle, and how Karakilisa ended." }
+- { page: baku, question: "The losses." }
+- { page: damascus-and-aleppo, question: "Who entered Damascus first." }
+- { page: all, question: "The strict build passed only with --no-store: the store holds no upload of this story yet, so
+    its images were not checked against the store." }
+how_read: "All 49 pages captured with the map open at 390x780 in the dark theme, 9 in the light theme, 4 in Text view. All
+  49 texts, the battle cards, captions and marker notes were read against the digest. For the claims the story turns on
+  I opened the source files; I did not open the source of every figure. The captures show the images as broken, since
+  the store has none, so I opened the 122 picture files as small copies and read each caption beside its picture. How an
+  image sits on its page was not seen."
+checks: "story.tools.placeholders printed ok. harita build passed with 49 pages. harita build --strict failed on the
+  store's missing objects alone, and passed with --no-store."
+unclear: "The task does not say what an auditor does with a fault that is the plan's but shows on a map. I passed the maps
+  producer and put it here, as the limits say."

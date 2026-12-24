@@ -1,0 +1,19 @@
+lnglat: [43.38, 38.4942]
+name: "Defence of Van"
+date: "20 April – mid-May 1915"
+result: "The Armenians hold their quarters until the Ottoman force leaves"
+source: https://en.wikipedia.org/wiki/Defense_of_Van_(1915)
+images: [van-defenders-1915]
+default_language: en
+families:
+  armenia: { color: "#e08a1e", color_dark: "#ffc06a" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Armenians of Van"
+    color: armenia
+    commanders: ["Aram Manukian", "Armenag Yegarian"]
+    strength: "700, about 1,300 or about 1,500, with some 300 proper rifles*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Cevdet Bey"]
+    strength: "5,000, 6,000 or about 10,000*"

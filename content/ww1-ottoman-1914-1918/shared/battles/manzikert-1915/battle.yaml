@@ -1,0 +1,19 @@
+lnglat: [42.5441, 39.1477]
+name: "Battle of Manzikert"
+date: "11 – 26 July 1915"
+result: "Ottoman victory: the Russians leave Manzikert and go back north"
+source: https://en.wikipedia.org/wiki/Battle_of_Manzikert_(1915)
+default_language: en
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Abdülkerim Pasha"]
+    strength: "26,578 men with 67 guns, or up to 89 battalions*"
+  - name: "Russian Empire"
+    color: russia
+    commanders: ["Pyotr Oganovsky"]
+    strength: "32 battalions and 114 squadrons with 94 guns*"
+    casualties: "6,000, or about 10,000*"

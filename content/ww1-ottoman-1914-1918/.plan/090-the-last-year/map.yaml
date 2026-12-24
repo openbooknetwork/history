@@ -1,0 +1,400 @@
+# map.yaml of section 090: the cartographer and the map auditor read it. By page id. The point of a marker is the
+# "about N E" of its `what`. A number such as 090.4 is a claim of .plan/research/090.yaml. "Falls I" and "Falls II" are
+# the two parts of Military Operations: Egypt and Palestine; "Moberly IV" is The Campaign in Mesopotamia, vol. 4.
+across-the-jordan:
+  bbox: [35.2, 31.6, 36.2, 32.25]
+  zones: [ottoman-jordan-1918, britain-palestine-1918-02]
+  routes:
+    - id: shea-infantry-march-1918
+      family: britain
+      stations: [Jericho, Ghoraniye, Shunet Nimrin, Es Salt, Amman]
+      passage: "Falls I, ch. XV: the crossing, the capture of Es Salt and the attacks on Amman; Allenby's despatch of 18 September 1918, sections 11 and 12"
+      basis: sourced
+      why: "The 60th Division: its road runs from the river past Shunet Nimrin to Es Salt, and a brigade went on to Amman by the Es Salt road on 28 March. The start from Jericho stands for the camps in the valley."
+    - id: chaytor-mounted-march-1918
+      family: britain
+      stations: [Hijla, Amman]
+      passage: "Falls I, ch. XV: the Anzac Mounted Division and the Camel Brigade cross at Hijla and march by Naur and Ain es Sir"
+      basis: reconstruction
+      why: "The two ends are given, and the way between them by Naur and Ain es Sir, south of the Es Salt road. The line between those places is inferred. They are not in names.yaml, so they are no stations."
+  markers:
+    jericho-1918:
+      name: Jericho
+      what: "the town in the valley behind the British crossings; about 31.86 N 35.46 E"
+      note: "In British hands since February 1918"
+      basis: sourced
+      why: "Allenby's despatch of 18 September 1918: Jericho occupied on 21 February, then the country round it made a base for the operations against Amman."
+    jordan-crossing:
+      name: Hijla
+      what: "where the first troops got over the river; about 31.82 N 35.55 E"
+      note: "Swimmers carry the first line over, 22 March 1918"
+      basis: sourced
+      why: "090.2"
+    shunet-nimrin:
+      name: Shunet Nimrin
+      what: "the Ottoman position on the road below Es Salt; about 31.90 N 35.62 E"
+      note: "Holds out in the second attack, 30 April to 4 May 1918"
+      basis: sourced
+      why: "090.12"
+    es-salt:
+      name: Es Salt
+      what: "the hill town on the way to Amman; about 32.04 N 35.73 E"
+      note: "Entered without a fight, 25 March 1918"
+      basis: sourced
+      why: "090.4"
+    amman:
+      name: Amman
+      what: "the town on the Hejaz railway, waiting under the battle card; about 31.95 N 35.93 E"
+      note: "Attacked on 27, 28 and 30 March 1918, and held"
+      basis: sourced
+      why: "090.5"
+  unmarked:
+    Ghoraniye: "the second crossing, a few kilometres from Hijla: a station of the infantry's route"
+    the Jordan: "the river the map shows"
+    the Citadel: "a hill inside Amman, too close to the town's marker"
+    Transjordan: "the land east of the river as a whole"
+    the Hejaz: "a part of the name of the railway; the land itself lies far to the south"
+sardarabad:
+  bbox: [39.2, 38.9, 45.2, 41.6]
+  zones: [ottoman-1914, ottoman-caucasus-1918-05, armenia-1918, transcaucasia-may-1918, persia-1914, russia-1918]
+  routes:
+    - id: third-army-spring-1918
+      family: ottoman
+      stations: [Erzincan, Mamahatun, Erzurum, Kars, Alexandropol, Sardarabad]
+      passage: "Çakmak, Doğu Cephesi Harekâtı, the forward operation of the Third Army, 12 February to 26 May 1918; Gürbüz, from the crossing of the Arpa on 15 May to Sardarabad on 21 May"
+      basis: reconstruction
+      why: "The towns and their days are given. The last stretch, from Alexandropol south to Sardarabad, is inferred from the troops of the southern front reaching Sardarabad by 21 May. Two corps shared the road: the route is the Third Army's, not one corps's."
+  markers:
+    erzincan-1918:
+      name: Erzincan
+      what: "where the advance started; about 39.75 N 39.49 E"
+      note: "Entered on 13 February 1918, a day into the advance"
+      basis: sourced
+      why: "090.15"
+    erzurum-1918:
+      name: Erzurum
+      what: "the fortress town; about 39.91 N 41.28 E"
+      note: "Ottoman again on 12 March 1918"
+      basis: sourced
+      why: "090.15"
+    kars-1918:
+      name: Kars
+      what: "the fortress beyond the frontier of 1914; about 40.60 N 43.10 E"
+      note: "The Ottoman army enters on 25 April 1918"
+      basis: sourced
+      why: "090.16"
+    alexandropol:
+      name: Alexandropol
+      what: "the railway town over the Arpa; about 40.79 N 43.85 E"
+      note: "Taken in the middle of May 1918"
+      basis: sourced
+      why: "090.17: 15 or 16 May, so the note gives no day."
+    sardarabad:
+      name: Sardarabad
+      what: "the place of the battle, waiting under the battle card; about 40.09 N 43.95 E"
+      note: "Taken on 21 May 1918, then lost again"
+      basis: sourced
+      why: "090.20. The point is that of the battle's memorial, from Battle_of_Sardarabad.wiki."
+    yerevan:
+      name: Yerevan
+      what: "the town behind the Armenian lines; about 40.18 N 44.51 E"
+      note: "The Ottoman advance stops short of it"
+      basis: sourced
+      why: "090.19"
+  unmarked:
+    Trabzon: "taken on 24 February by another division, off the road of the advance; the page has its seven icons without it"
+    Bash Abaran: "the second fight of these days, north of Yerevan: a name in the text"
+    Karakilisa: "the disputed fight of 26 to 28 May, told in a line"
+    the Arpa: "the river just west of Alexandropol, crossed on 15 May"
+    the Caucasus: "the front as a whole"
+baku:
+  bbox: [45.9, 37.1, 50.7, 41.3]
+  zones: [ottoman-1914, ottoman-caucasus-1918-08, transcaucasia-aug-1918, persia-1914, russia-1918, armenia-summer-1918]
+  routes:
+    - id: army-of-islam-1918
+      family: ottoman
+      stations: [Ganja, Goychay, Kurdamir, Baku]
+      passage: "Türkmen, the march from Ganja to Baku; Keskin and İlhan Satılmış, the fighting at Goychay and Kurdamir, June and July 1918"
+      basis: sourced
+      why: "The four places are given in this order. The line between them follows the railway where the cartographer can."
+    - id: dunsterforce-1918
+      family: britain
+      stations: [Enzeli, Baku]
+      passage: "Moberly IV, ch. XLIII: Dunsterville leaves Enzeli by steamer on 16 August 1918 and reaches Baku the next day"
+      basis: sourced
+      why: "A sea route: it stays off the land. The force went back the same way on 14 and 15 September, and no second line is drawn."
+  markers:
+    ganja:
+      name: Ganja
+      what: "where the Army of Islam was formed; about 40.68 N 46.36 E"
+      note: "Nuri Pasha arrives on 25 May 1918"
+      basis: sourced
+      why: "090.26"
+    goychay:
+      name: Goychay
+      what: "the first fighting on the road to Baku; about 40.65 N 47.74 E"
+      note: "Fighting from 17 to 30 June 1918"
+      basis: sourced
+      why: "090.27"
+    kurdamir:
+      name: Kurdamir
+      what: "the station on the railway to Baku; about 40.34 N 48.16 E"
+      note: "Taken about 10 July 1918"
+      basis: sourced
+      why: "090.27"
+    baku:
+      name: Baku
+      what: "the oil city; about 40.38 N 49.85 E. It waits under the battle card, which stands on the lines west of it"
+      note: "Taken by the Army of Islam on 15 September 1918"
+      basis: sourced
+      why: "090.32"
+    enzeli:
+      name: Enzeli
+      what: "the Persian port the British sailed from; about 37.47 N 49.46 E"
+      note: "The British sail from here on 16 August 1918"
+      basis: sourced
+      why: "090.28"
+  unmarked:
+    the Dirty Volcano: "a hill in the line before Baku, too close to the card"
+    Wolf's Gap: "a pass in the line before Baku, too close to the card"
+    the Caucasus: "a part of the army's name"
+megiddo:
+  bbox: [34.5, 31.7, 36.4, 33.0]
+  zones: [ottoman-jordan-1918, britain-palestine-1918-02, egypt-1914]
+  routes:
+    - id: fourth-cavalry-september-1918
+      family: britain
+      stations: [Tabsor, Megiddo, El Afule, Beisan]
+      passage: "Falls II, ch. XXIV, the 4th Cavalry Division; Allenby's despatch of 31 October 1918, section 17"
+      basis: sourced
+      why: "Through the gap by Tabsor, up the plain, then over the hills by the Musmus Pass to El Lejjun, beside Megiddo, on the morning of 20 September."
+    - id: nazareth-raid-1918
+      family: britain
+      stations: [Tabsor, Nazareth]
+      passage: "Falls II, ch. XXIV, the 5th Cavalry Division; Allenby's despatch of 31 October 1918, section 17"
+      basis: reconstruction
+      why: "The 5th Cavalry Division rode nearer the sea than the 4th, and came into the plain of Esdraelon by Abu Shusheh, north-west of Megiddo. Tabsor stands for the gap: the division passed west of it. The line between the places is inferred."
+    - id: chaytor-september-1918
+      family: britain
+      stations: [Es Salt, Amman]
+      passage: "Falls II, ch. XXV; Allenby's despatch of 31 October 1918, section 20"
+      basis: sourced
+    - id: seventh-army-retreat-1918
+      family: ottoman
+      stations: [Nablus, the Wadi el Fara]
+      passage: "Falls II, the retreat of the Seventh Army by the Wadi el Fara road, 21 September 1918"
+      basis: sourced
+      why: "The valley runs from the hills north-east of Nablus down to the Jordan at about 32.10 N 35.52 E. The route stops in it, where the column was broken."
+    - id: fourth-army-retreat-1918
+      family: ottoman
+      stations: [Amman, Deraa]
+      passage: "Allenby's despatch of 31 October 1918, section 20: the retreat north along the Hejaz railway and the Pilgrim Route; Falls II, ch. XXV"
+      basis: sourced
+  markers:
+    tabsor:
+      name: Tabsor
+      what: "the trenches where the line broke; about 32.19 N 34.87 E"
+      note: "The infantry breaks the line, 19 September 1918"
+      basis: sourced
+      why: "090.43"
+    nablus:
+      name: Nablus
+      what: "the headquarters of the Seventh Army; about 32.22 N 35.26 E"
+      note: "The Seventh Army leaves it by the valley road"
+      basis: sourced
+      why: "090.47"
+    el-afule:
+      name: El Afule
+      what: "the railway junction in the plain; about 32.61 N 35.29 E"
+      note: "British cavalry cuts the railway, 20 September 1918"
+      basis: sourced
+      why: "090.46"
+    nazareth:
+      name: Nazareth
+      what: "the headquarters of the Yildirim Army Group; about 32.70 N 35.30 E"
+      note: "Cavalry rides in at dawn, 20 September 1918"
+      basis: sourced
+      why: "090.45"
+    beisan:
+      name: Beisan
+      what: "the town that closes the way to the Jordan; about 32.50 N 35.50 E"
+      note: "Reached on the afternoon of 20 September 1918"
+      basis: sourced
+      why: "090.46"
+    amman-taken:
+      name: Amman
+      what: "the town of the Fourth Army; about 31.95 N 35.93 E"
+      note: "Taken by Chaytor's force, 25 September 1918"
+      basis: sourced
+      why: "090.48"
+  unmarked:
+    Megiddo: "the mound that gives the battle its name, on the cavalry's route beside El Afule; the page has its seven icons without it"
+    the Wadi el Fara: "the valley at the end of the Seventh Army's route"
+    the Wadi: "the same valley, the Wadi el Fara, and not the stream below Kut"
+    Damascus: "where the next page goes, outside the frame"
+    Deraa: "the end of the Fourth Army's route; the next page marks it"
+    Es Salt: "a station of Chaytor's route"
+    the Jordan: "the river the map shows"
+damascus-and-aleppo:
+  bbox: [34.7, 32.2, 38.2, 36.6]
+  zones: [ottoman-amman-1918, britain-palestine-1918-09, egypt-1914, britain-1914, other-states-1918]
+  routes:
+    - id: australians-to-damascus-1918
+      family: britain
+      stations: [Nazareth, Quneitra, Damascus]
+      passage: "Falls II, ch. XXVI; Allenby's despatch of 31 October 1918, sections 22 and 23"
+      basis: sourced
+      why: "The Australian Mounted Division from Tiberias and the 5th Cavalry Division from Nazareth, over the Jordan at Jisr Benat Yakub, south of Lake Hule. Tiberias and the bridge are not in names.yaml, so they are no stations, but the line passes both."
+    - id: fourth-cavalry-to-damascus-1918
+      family: britain
+      stations: [Beisan, Er Remte, Deraa, Damascus]
+      passage: "Falls II, ch. XXVI; Allenby's despatch of 31 October 1918, sections 22 and 23"
+      basis: sourced
+      why: "By the Pilgrims' Road from Deraa."
+    - id: feisal-to-damascus-1918
+      family: sharifate
+      stations: [Deraa, Damascus]
+      passage: "Allenby's despatch of 31 October 1918, section 23: the cavalry goes north with the Arabs on its right flank"
+      basis: sourced
+      why: "Drawn to the east of the cavalry's route."
+    - id: fifth-cavalry-to-aleppo-1918
+      family: britain
+      stations: [Damascus, Homs, Hama, Aleppo]
+      passage: "Falls II, ch. XXVII; Allenby's despatch of 31 October 1918, sections 25 to 27; Wavell, ch. VIII"
+      basis: sourced
+      why: "The division went by Riyaq and Baalbek to Homs, west of the straight line; the two are not in names.yaml, so they are no stations."
+  markers:
+    kuneitra:
+      name: Quneitra
+      what: "the town on the direct road to Damascus; about 33.13 N 35.82 E"
+      note: "Australian horsemen enter on 28 September 1918"
+      basis: sourced
+      why: "090.50"
+    deraa:
+      name: Deraa
+      what: "the railway junction south of Damascus; about 32.62 N 36.10 E"
+      note: "Feisal's Arabs break in at dusk, 27 September 1918"
+      basis: sourced
+      why: "090.51"
+    damascus:
+      name: Damascus
+      what: "the city, waiting under the battle card; about 33.51 N 36.30 E"
+      note: "Falls on 1 October 1918"
+      basis: sourced
+      why: "090.54"
+    homs:
+      name: Homs
+      what: "the first town on the way to Aleppo; about 34.73 N 36.72 E"
+      note: "The cavalry arrives in the middle of October 1918"
+      basis: sourced
+      why: "090.57: the 16th by one count and the 15th by another, so the note gives no day."
+    hama:
+      name: Hama
+      what: "the second town on the way to Aleppo; about 35.13 N 36.75 E"
+      note: "Reached on 21 October 1918"
+      basis: sourced
+      why: "090.57"
+    aleppo:
+      name: Aleppo
+      what: "the last city taken; about 36.20 N 37.16 E"
+      note: "The Ottoman troops leave in the night of 25 October 1918"
+      basis: sourced
+      why: "090.58"
+  unmarked:
+    Er Remte: "where the cavalry met the Arabs: a station of the eastern route"
+    the Barada Gorge: "just west of Damascus, too close to the card"
+    Haritan: "just north of Aleppo, too close to its marker"
+    Nazareth: "the start of the western column, a station of its route"
+    Beisan: "the start of the eastern column, a station of its route"
+sharqat:
+  bbox: [42.3, 34.5, 44.5, 36.6]
+  zones: [ottoman-sharqat-1918, britain-iraq-1918-10, persia-1914]
+  routes:
+    - id: seventeenth-division-october-1918
+      family: britain
+      stations: [Tikrit, the Fat-ha position, Sharqat]
+      passage: "Moberly IV, ch. XLIV and XLV: the 17th Division up the right bank of the Tigris, 23 to 29 October 1918"
+      basis: sourced
+      why: "On the west bank all the way. The division was stopped before the Ottoman position by Sharqat."
+    - id: cassels-october-1918
+      family: britain
+      stations: [the Fat-ha position, Huwaish]
+      passage: "Moberly IV, ch. XLIV: the 11th Cavalry Brigade east of the Tigris, over the ford opposite Hadraniya on 26 October 1918, then south to Huwaish"
+      basis: reconstruction
+      why: "The brigade rode up the east side of the river past Sharqat, crossed about 13 miles above it and came down five miles to Huwaish. The start at the gorge stands for the ground east of it, where the whole force set out; the line to the ford is inferred."
+  markers:
+    fat-ha:
+      name: the Fat-ha gorge
+      what: "the first Ottoman position, on both banks of the Tigris; about 35.05 N 43.40 E"
+      note: "The Ottoman troops leave it in the night of 23 October 1918"
+      basis: sourced
+      why: "090.61"
+    huwaish:
+      name: Huwaish
+      what: "where the cavalry closed the road to Mosul; about 35.57 N 43.25 E"
+      note: "Cassels stands across the Mosul road, 26 October 1918"
+      basis: reconstruction
+      why: "090.62. The point is inferred from Moberly: five miles from Hadraniya, which is about 13 miles above Sharqat, and about 16 miles south of Qaiyara."
+    sharqat:
+      name: Sharqat
+      what: "the town beside the last battle; about 35.47 N 43.24 E. It waits under the battle card"
+      rank: 1
+      note: "The Tigris Group surrenders on 30 October 1918"
+      basis: sourced
+      why: "090.65"
+    mosul:
+      name: Mosul
+      what: "the aim of the advance; about 36.34 N 43.13 E"
+      note: "Still Ottoman when the battle ends"
+      basis: sourced
+      why: "090.60, 090.73"
+  unmarked:
+    Tikrit: "where the force gathered: the start of the 17th Division's route"
+    Cemetery Hill: "a hill by Huwaish, too close to its marker"
+    the Tigris: "the river the map shows"
+    Mesopotamia: "the front as a whole"
+the-armistice-of-mudros:
+  bbox: [24.5, 32.5, 50.8, 42.3]
+  zones: [ottoman-armistice-1918, britain-1918-10, ottoman-caucasus-1918-09, armenia-summer-1918, transcaucasia-sep-1918, persia-1914, russia-1918, greece-1914, other-states-1918, egypt-1914, britain-1914, italy-1914]
+  markers:
+    mudros:
+      name: Mudros
+      what: "the harbour of Lemnos where the armistice was signed; about 39.87 N 25.27 E"
+      note: "The armistice is signed, evening of 30 October 1918"
+      basis: sourced
+      why: "090.68"
+    constantinople-1918:
+      name: Constantinople
+      what: "the capital, whose new government sent the envoys; about 41.01 N 28.97 E"
+      note: "A new government asks for the armistice, October 1918"
+      basis: sourced
+      why: "090.70, 090.71"
+    aleppo-armistice:
+      name: Aleppo
+      what: "the northern end of the British and Arab advance; about 36.20 N 37.16 E"
+      note: "Mustafa Kemal's army holds a line north of the city"
+      basis: sourced
+      why: "090.72"
+    mosul-armistice:
+      name: Mosul
+      what: "the Ottoman town the British on the Tigris have not reached; about 36.34 N 43.13 E"
+      note: "Still Ottoman; the British are at Qaiyara, to the south"
+      basis: sourced
+      why: "090.73"
+    baku-armistice:
+      name: Baku
+      what: "the eastern end of the land the Ottoman army held; about 40.38 N 49.85 E"
+      note: "Still held by Ottoman troops, 31 October 1918"
+      basis: sourced
+      why: "090.74"
+  unmarked:
+    Lemnos: "the island of Mudros harbour"
+    Qaiyara: "the British front on the Tigris, close to Mosul; the zone's edge shows it"
+    Deir el Jemal: "the Ottoman outposts north of Aleppo, close to its marker"
+    the Black Sea: "the sea the map shows"
+    the Caucasus: "the front as a whole: its zone shows the land held"
+    the Tigris: "the river the map shows"
+    Syria: "inside the British zone"
+    Palestine: "inside the British zone"
+    Gallipoli: "a look back in a clause"
+    Batum: "inside the land of the Caucasus zone; an order to leave it is told in a line"

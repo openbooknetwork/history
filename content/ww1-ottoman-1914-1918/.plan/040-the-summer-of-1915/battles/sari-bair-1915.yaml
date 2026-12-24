@@ -1,0 +1,300 @@
+id: sari-bair-1915
+name: "Battle of Sari Bair"
+date: "6 – 10 August 1915"
+sources:
+  - file: .references/archive.org-download-gallipoli-v-2-pt-01-p-003-008-GallipoliV2Pt12p159-167-djvu.txt.txt
+    gives: "ch. XII: the strengths of both sides, and where the Ottoman divisions stood on 6 August"
+    claims: ["040.34", "040.35", "040.36"]
+  - file: .references/archive.org-download-gallipoli-v-2-pt-01-p-003-008-GallipoliV2Pt15p182-203-djvu.txt.txt
+    gives: "ch. XV: the plan, the two columns in the night of 6 to 7 August, the Nek, and the Ottoman moves"
+    claims: ["040.33", "040.39", "040.41", "040.42", "040.43", "040.44"]
+  - file: .references/archive.org-download-gallipoli-v-2-pt-01-p-003-008-GallipoliV2Pt16p204-222-djvu.txt.txt
+    gives: "ch. XVI: the fighting of 7, 8 and 9 August for Chunuk Bair and Hill Q, with the Ottoman side"
+    claims: ["040.45", "040.46", "040.47", "040.48", "040.50", "040.51"]
+  - file: .references/archive.org-download-gallipoli-v-2-pt-01-p-003-008-GallipoliV2Pt22p303-311-djvu.txt.txt
+    gives: "ch. XXII: the British line at dawn on 10 August, the Ottoman counter-attack, and the end of the battle"
+    claims: ["040.52", "040.53", "040.54", "040.56"]
+  - file: .references/archive.org-download-gallipoli-v-2-pt-01-p-003-008-GallipoliV2Pt25p345-362-djvu.txt.txt
+    gives: "ch. XXV: the British losses"
+    claims: ["040.57"]
+  - file: .references/archive.org-download-storyanzacvol2-StoryAnzacVol2-djvu.txt.txt
+    gives: >-
+      Bean on Lone Pine, the two columns, Chunuk Bair and Hill Q, with the Ottoman regiments on the ridge and the
+      losses of both sides
+    claims: ["040.33", "040.34", "040.35", "040.36", "040.38", "040.39", "040.40", "040.41", "040.42", "040.43",
+      "040.44", "040.45", "040.46", "040.47", "040.49", "040.50", "040.51", "040.53", "040.54", "040.55", "040.56",
+      "040.57"]
+  - file: .references/archive.org-download-campaigngallipolikannengiesser-CampaignGallipoliKannengiesser-djvu.txt.txt
+    gives: "the Ottoman side on 7 August, and Allanson's own account of Hill Q"
+    claims: ["040.45", "040.50"]
+  - file: .references/archive.org-download-in.ernet.dli.2015.24341-2015.24341.Five-Years-In-Turkey-djvu.txt.txt
+    gives: "Liman von Sanders on the command given to Mustafa Kemal and on the attack of 10 August"
+    claims: ["040.49", "040.52"]
+  - file: .references/archive.org-download-DTIC-AD1031579-DTIC-AD1031579-djvu.txt.txt
+    gives: "one of the three sizes given for the counter-attack of 10 August"
+    claims: ["040.53", "040.55"]
+ground:
+  field: >-
+    The Sari Bair ridge above Anzac Cove, and the steep spurs and dry gullies on its seaward side. From south-west to
+    north-east the high points are Baby 700, Battleship Hill, Chunuk Bair, Hill Q and Hill 971. Lone Pine lies apart,
+    on 400 Plateau, south of Baby 700, and the Nek is the narrow neck before Baby 700. Rhododendron Spur climbs from
+    the foothills to the southern top of Chunuk Bair. Near its upper end stand two small rises, the Apex, about 500
+    yards from the ridge, and the Pinnacle beyond it. The Farm is a small shelf below Chunuk Bair, north of the
+    spur. The gullies come down to the sea: Sazli Dere south of the spur, Chailak Dere north of it, and
+    Aghyl Dere further north. Damakjelik Spur lies north of Aghyl Dere, and Abdul Rahman Spur runs north from Hill 971.
+    No line rests on water: the gullies are ways up the hill, not rivers, and need no water shape. The coast behind
+    the Allies is the one the map draws. The ground tool found no river or lake in the box of the lead page.
+  facing: >-
+    The Ottoman troops on the ridge face the sea, about west and north-west, and those before Lone Pine face west. The
+    Allies climb from the sea towards the ridge, about east and south-east, and the Australians at Lone Pine face
+    east. The compass directions are read from the ground, not from a source
+  front: >-
+    The Ottoman line of 8 August on the main ridge and Abdul Rahman Spur: some 5,800 yards (Aspinall-Oglander, vol. 2,
+    p. 215, in the passage of 040.48). No source gives a width for the whole field, with Lone Pine
+  water: false
+  basis: sourced
+sides:
+  - name: "British Empire"       # from Lone Pine in the south to the left column in the north, then 8 to 10 August
+    family: britain
+    units:
+      - { id: 1st-australian-division, type: infantry, strength: unknown, claim: "040.38" }
+      - { id: 3rd-light-horse-brigade, type: dismounted cavalry, strength: unknown, claim: "040.43" }
+      - { id: new-zealand-infantry-brigade, type: infantry, commander: "Francis Johnston", strength: unknown,
+          claim: "040.33" }
+      - { id: 29th-indian-brigade, type: infantry, commander: "Herbert Cox", strength: unknown, claim: "040.33" }
+      - { id: 4th-australian-brigade, type: infantry, commander: "John Monash", strength: unknown, claim: "040.33" }
+      - { id: wellington-battalion, type: infantry, commander: "William Malone", strength: unknown, claim: "040.46" }
+      - { id: 6th-loyal-north-lancashire, type: infantry, strength: unknown, claim: "040.54" }
+      - { id: 5th-wiltshire, type: infantry, strength: unknown, claim: "040.54" }
+      - { id: baldwins-column, type: infantry, commander: "Anthony Baldwin", strength: unknown, claim: "040.51" }
+      - { id: 6th-gurkhas, type: infantry, commander: "Cecil Allanson", strength: unknown, claim: "040.50" }
+  - name: "Ottoman Empire"       # from Lone Pine in the south to Hill 971 in the north, then 8 to 10 August
+    family: ottoman
+    units:
+      - { id: 16th-division, type: infantry, strength: unknown, claim: "040.36" }
+      - { id: 5th-division-reserve, type: infantry, strength: "two regiments", claim: "040.36" }
+      - { id: 19th-division, type: infantry, commander: "Mustafa Kemal", strength: unknown, claim: "040.36" }
+      - { id: 19th-division-reserve, type: infantry, strength: "one battalion and two companies", claim: "040.44" }
+      - { id: foothill-battalions, type: infantry, strength: "two battalions", claim: "040.36" }
+      - { id: 9th-division, type: infantry, commander: "Hans Kannengiesser", strength: "two regiments",
+          claim: "040.44" }
+      - { id: 4th-division, type: infantry, commander: "Cemil Bey", strength: unknown, claim: "040.45" }
+      - { id: 24th-regiment, type: infantry, strength: "one regiment, of the 8th Division", claim: "040.48" }
+      - { id: counter-attack-force, type: infantry, commander: "Mustafa Kemal",
+          strength: "six battalions (Aspinall-Oglander), three or four regiments (Bean) or 16 battalions (Piccirilli)",
+          claim: "040.53" }
+phases:
+  - page: sari-bair-the-night-march
+    title: "Sari Bair: the Night March"
+    opens: >-
+      5.30 p.m. on 6 August. The 1st Australian Division is in its trenches opposite Lone Pine (040.38). The 3rd Light
+      Horse Brigade is in the line opposite the Nek (040.43). The two columns wait behind the northern end of the Anzac
+      line: Johnston's New Zealand brigade for Chunuk Bair, and Cox with the 4th Australian and 29th Indian Brigades
+      for Hill 971 and Hill Q (040.33). The Ottoman 16th Division holds the line from Gaba Tepe to the northern end of
+      400 Plateau, with Lone Pine. Mustafa Kemal's 19th goes on from there to Baby 700 and the Nek. Two battalions
+      hold the foothills to the north, and two regiments of the 5th Division are in reserve near Boghali. The ridge
+      itself is almost empty (040.36). The 9th and 4th Divisions are not on the field yet. The arrows start from this
+      line. The page ends on the afternoon of 7 August, and the blocks stand as they stood then. The 1st Australian
+      Division stands at Lone Pine, with the 16th Division and the 5th Division's regiments against it. The light horse
+      stand back in their trenches, with the 19th Division opposite. The New Zealand brigade stands at the Apex
+      (040.45). The 4th Australian Brigade stands on Damakjelik Spur (the passages of 040.42), and the 29th Indian
+      Brigade is scattered on the slopes between it and Rhododendron Spur: one block, a reconstruction from
+      Aspinall-Oglander, pp. 195 and 208. On the ridge, from south to north, stand the 9th Division on Chunuk Bair,
+      the reserve of the 19th between there and Hill Q (040.44), and the 4th Division from Hill Q towards Hill 971.
+      The place of the 4th is a reconstruction from Bean, p. 642, and Aspinall-Oglander, p. 215. The two foothill
+      battalions are broken: show them by a mark where they stood on 6 August, north of the Anzac line, and by no
+      block on Allied ground. Boghali and the road from the south may lie outside the frame: their arrows then come in
+      from its edge. Where the page is full, keep five arrows: Lone Pine, the two columns, the Nek and the 9th
+      Division.
+    moves:
+      - unit: 1st-australian-division
+        does: "attacks the Ottoman trenches at Lone Pine at 5.30 p.m. on 6 August, as a feint"
+        basis: sourced
+        claim: "040.38"
+      - unit: 1st-australian-division
+        does: "takes the front trenches of Lone Pine and stays in them"
+        basis: reconstruction
+        why: >-
+          the claim gives the attack and not its result. The Wikipedia article on Sari Bair, in the passage of 040.38,
+          has the trenches captured, and Bean, in the passage of 040.38, has the attack cut off most of the garrison
+      - unit: 5th-division-reserve
+        does: "goes from near Boghali to Lone Pine in the evening, with all the near reserves Esad Pasha has"
+        basis: sourced
+        claim: "040.39"
+      - unit: foothill-battalions
+        does: "are driven out of the foothills by the Allied covering troops, about two hours later than planned"
+        basis: sourced
+        claim: "040.41"
+      - unit: new-zealand-infantry-brigade
+        does: >-
+          climbs Rhododendron Spur by night. The Canterbury Battalion loses its way, Johnston waits for it, and at
+          4.30 a.m. he is still short of an empty Chunuk Bair: 1,200 yards in Aspinall-Oglander, while in Bean the
+          leading battalion nears a saddle 600 yards from it. The page tells this as a point the sources differ on
+        basis: sourced
+        claim: "040.41"
+      - unit: 4th-australian-brigade
+        does: >-
+          goes north with Cox's column, loses three hours in a narrow gap 600 yards long, and is too tired at dawn to
+          go on to Hill 971
+        basis: sourced
+        claim: "040.42"
+      - unit: 29th-indian-brigade
+        does: "follows in the same column, and is still far from the ridge at dawn"
+        basis: sourced
+        claim: "040.42"
+      - unit: 3rd-light-horse-brigade
+        does: "charges on foot at the Nek at 4.30 a.m. on 7 August, line after line, and gains nothing"
+        basis: sourced
+        claim: "040.43"
+      - unit: 19th-division
+        does: "holds its trenches at the Nek against the charge. No arrow"
+        basis: sourced
+        claim: "040.43"
+      - unit: 19th-division-reserve
+        does: "is sent back by Mustafa Kemal to the ridge, a thin line between Chunuk Bair and Hill Q"
+        basis: sourced
+        claim: "040.44"
+      - unit: 9th-division
+        does: "comes up from the south, first called to Lone Pine, and reaches the ridge in the morning"
+        basis: sourced
+        claim: "040.39"
+      - unit: new-zealand-infantry-brigade
+        does: >-
+          sends its Auckland Battalion from the Apex towards Chunuk Bair late in the morning. It gets to the Pinnacle,
+          loses about 250 men and can go no further
+        basis: sourced
+        claim: "040.45"
+      - unit: 4th-division
+        does: "reaches the ridge in the early afternoon, and Cemil Bey takes over the command there"
+        basis: sourced
+        claim: "040.45"
+    decides: >-
+      The ridge was almost empty all night, and the columns did not reach it. By the afternoon of 7 August Ottoman
+      troops hold it (040.44, 040.45). The feint at Lone Pine drew off Esad Pasha's near reserves, but it also brought
+      the regiments of the 9th Division closer to Chunuk Bair (040.39). The dawn attacks from Anzac cost nearly 650 of
+      1,250 men, in Aspinall-Oglander (040.43).
+  - page: sari-bair-chunuk-bair
+    title: "Sari Bair: Chunuk Bair"
+    opens: >-
+      Before dawn on 8 August. The New Zealand brigade is at the Apex, with Malone's Wellington Battalion in front for
+      the attack and men of the 7th Gloucestershire behind it (040.45, 040.46). Allanson's 6th Gurkhas are on the
+      slope below Hill Q (reconstruction, from Aspinall-Oglander, pp. 195 and 211). Ottoman troops hold the main ridge
+      and the spur north of it, probably about 5,000 rifles (040.48): the 4th Division north of Chunuk Bair (Bean,
+      the passage of 040.46), and other troops on Battleship Hill (040.47). The southern top of Chunuk Bair has been
+      left empty in the night, but for a machine-gun crew asleep (040.46). The page covers three mornings, so each
+      arrow starts from the place its move names, and its name gives the day. The page ends on 10 August, after the
+      counter-attack, and the blocks stand as they stood then. Mustafa Kemal's force is on the crest of Chunuk Bair.
+      The 19th Division is on Battleship Hill, the 9th and the 24th Regiment behind the crest, and the 4th from Hill Q
+      northward. These four places are those of 8 August and a reconstruction for the 10th. Some of these regiments
+      were part of the attack of the 10th, and the sources do not agree which: name none in the label of the force.
+      The New Zealand brigade with its machine guns stands at the Apex (040.54), and what is left of the Wellington
+      Battalion holds the Apex with it (Aspinall-Oglander, p. 304). Baldwin's men are back below the Farm on the
+      seaward side (040.54). The 6th Gurkhas are back in the foothills below Hill Q. The 6th Loyal North Lancashire was overrun just
+      below the crest: mark it as destroyed there, on the seaward side and clear of the Ottoman block. The 5th
+      Wiltshire is scattered in Sazli Dere, south of the spur. No Allied block stands on the crest or at the Farm.
+      From the evening of 8 August Mustafa Kemal commands the whole Anafarta sector (040.49), so his name stands with
+      the counter-attack force and not with the 19th Division. Where the page is full, keep five arrows: Wellington on
+      the 8th, the Gurkhas up and back on the 9th, Baldwin to the Farm, and the counter-attack of the 10th.
+    moves:
+      - unit: 9th-division
+        does: "its infantry leaves the southern top of Chunuk Bair in the night of 7 to 8 August, by panic or mistake"
+        basis: sourced
+        claim: "040.46"
+      - unit: wellington-battalion
+        does: >-
+          goes up from the Apex before dawn on 8 August, with men of the 7th Gloucestershire, and takes the southern
+          top of Chunuk Bair without a shot
+        basis: sourced
+        claim: "040.46"
+      - unit: 4th-division
+        does: "fires on the New Zealanders from the northern top through the day of 8 August. No arrow"
+        basis: sourced
+        claim: "040.47"
+      - unit: 19th-division
+        does: "fires on them from Battleship Hill in the south on the same day. No arrow"
+        basis: reconstruction
+        why: >-
+          the fire from Battleship Hill is sourced (040.47), and no source read names the unit. The 19th Division is
+          the one that holds the line next to it (040.36), and Bean, p. 641, puts its headquarters behind that hill
+      - unit: 9th-division
+        does: "attacks the line below the crest again and again on 8 August, and cannot break it"
+        basis: sourced
+        claim: "040.47"
+      - unit: 24th-regiment
+        does: "comes up from the south to Chunuk Bair on the afternoon of 8 August"
+        basis: sourced
+        claim: "040.48"
+      - unit: wellington-battalion
+        does: "is relieved after dark on 8 August, almost destroyed, with Malone killed"
+        basis: sourced
+        claim: "040.47"
+      - unit: 6th-gurkhas
+        does: >-
+          climb with men of the 6th South Lancashire to the saddle between Chunuk Bair and Hill Q, at about 5.20 a.m.
+          on 9 August, and the Ottoman troops there run back
+        basis: sourced
+        claim: "040.50"
+      - unit: 6th-gurkhas
+        does: >-
+          go down again under heavy shells. Whose shells they were is disputed, and the page says so
+        basis: sourced
+        claim: "040.50"
+      - unit: baldwins-column
+        does: >-
+          is held up and has to turn back in the ravines in the dark, comes too late for the attack of 9 August, and
+          gets no further than the Farm
+        basis: sourced
+        claim: "040.51"
+      - unit: 6th-loyal-north-lancashire
+        does: "takes over the trench below the crest of Chunuk Bair in the night of 9 to 10 August"
+        basis: reconstruction
+        why: >-
+          the claims have it on Chunuk Bair at dawn on the 10th (040.54). The relief itself is in Aspinall-Oglander,
+          p. 303, and no claim holds it
+      - unit: counter-attack-force
+        does: >-
+          comes over the top of Chunuk Bair at about 4.45 a.m. on 10 August, in close lines with the bayonet, led by
+          Mustafa Kemal himself
+        basis: sourced
+        claim: "040.52"
+      - { unit: 6th-loyal-north-lancashire, does: "is overrun on Chunuk Bair", basis: sourced, claim: "040.54" }
+      - { unit: 5th-wiltshire, does: "is overrun behind it", basis: sourced, claim: "040.54" }
+      - unit: counter-attack-force
+        does: "goes on down to the Farm, is stopped by fire, and keeps the ridge"
+        basis: sourced
+        claim: "040.54"
+      - unit: baldwins-column
+        does: "falls back from the Farm, with Baldwin killed"
+        basis: sourced
+        claim: "040.54"
+      - unit: new-zealand-infantry-brigade
+        does: "stops the attack at the Apex with its machine guns, while naval guns fire on the slope. No arrow"
+        basis: sourced
+        claim: "040.54"
+      - unit: 6th-gurkhas
+        does: "leave their place below Hill Q on 10 August and go back to the foothills. No arrow"
+        basis: reconstruction
+        why: "Aspinall-Oglander, p. 307, gives the withdrawal, and no claim holds it"
+    decides: >-
+      The Allies held the southern top of Chunuk Bair for two days and lost it on 10 August. That day ends the battle.
+      The plan to take the ridge has failed, and Chunuk Bair and Hill 971 stay Ottoman (040.56). The Apex stays in
+      Allied hands (040.54). Losses at Anzac from 6 to 10 August: 12,000 to 13,000 on the British side and about 18,000
+      on the Ottoman side, 9,200 of them at Chunuk Bair and Hill 971 (040.57).
+card:
+  site: "Chunuk Bair, on the Sari Bair ridge"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Ian Hamilton", "William Birdwood", "Alexander Godley"]
+      strength: "About 37,000 men at Anzac (Aspinall-Oglander, Bean)"
+      strength_claims: ["040.34"]
+      casualties: "12,500 (Aspinall-Oglander); 12,000 to 13,000 (Bean)"
+      casualties_claims: ["040.57"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Otto Liman von Sanders", "Esad Pasha", "Mustafa Kemal"]
+      strength: "About 20,000 rifles with 76 guns on 6 August (Aspinall-Oglander)"
+      strength_claims: ["040.35"]
+      casualties: "About 18,000 (Bean, from Ottoman official accounts)"
+      casualties_claims: ["040.57"]
+  outcome: "Ottoman victory: the Allied attack on the ridge fails, and Chunuk Bair and Hill 971 stay Ottoman"

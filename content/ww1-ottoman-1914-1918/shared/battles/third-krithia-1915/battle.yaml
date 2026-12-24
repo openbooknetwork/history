@@ -1,0 +1,29 @@
+lnglat: [26.2039, 40.0789]
+name: "Third Battle of Krithia"
+date: "4 June 1915"
+result: "Ottoman victory: the British gain a few hundred metres, and Krithia stays Ottoman"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_Krithia
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "Allies"
+    color: britain
+    commanders: ["Ian Hamilton"]
+    strength: "About 30,000 men, some 20,000 of them in the first fighting*"
+    forces:
+      - name: "British VIII Corps"
+        color: britain
+        commanders: ["Aylmer Hunter-Weston"]
+        casualties: "Over 4,000, or about 4,500*"
+      - name: "French corps"
+        color: france
+        commanders: ["Henri Gouraud"]
+        casualties: "About 2,000*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Erich Weber", "Halil Sami Bey"]
+    strength: "About 25,000 to 28,000 rifles with 86 guns*"
+    casualties: "9,000, or up to 10,000*"

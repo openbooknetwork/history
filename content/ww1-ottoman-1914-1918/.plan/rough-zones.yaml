@@ -1,0 +1,1245 @@
+# The rough zones of the story: shapes for the plan's check, never for the reader. The map keeper draws anew.
+lines:
+  edge-austria-west:
+    basis: "The map's edge at 12 E, Tirol between Italy and Bavaria."
+    sure: sure
+    points: [[12, 46.48], [12, 47.62]]
+  austria-germany:
+    basis: "The border of 1914: Salzburg Austrian, the Salzach and the Inn. Germany is no zone."
+    sure: fair
+    points: [[12, 47.62], [12.25, 47.7], [12.8, 47.6], [13, 47.5], [13.05, 47.7], [12.9, 47.95], [12.8, 48.15], [13.4, 48.4], [13.45, 48.5]]
+  edge-north-austria:
+    basis: "The map's edge at 48.5 N, over Austria-Hungary."
+    sure: sure
+    points: [[13.45, 48.5], [20, 48.5], [26.25, 48.5]]
+  austria-romania-russia-1914:
+    basis: "The border of 1914: Khotin and Bessarabia Russian, down the Prut and the Chilia arm."
+    sure: fair
+    points: [[26.25, 48.5], [26.3, 48.35], [26.3, 48.2], [26.7, 48.25], [27.2, 47.8], [27.6, 47.3], [28.1, 46.9], [28.2, 46.3], [28.1, 45.9], [28.2, 45.47], [28.8, 45.3], [29.3, 45.45], [29.8, 45.25]]
+  coast-black-sea-west:
+    basis: "Romania and Bulgaria, a little offshore, to Rezovo."
+    sure: sure
+    points: [[29.8, 45.25], [29.75, 44.85], [29, 44.6], [28.75, 44.2], [28.65, 43.6], [28.6, 43.35], [28, 43.2], [27.95, 42.7], [27.7, 42.45], [27.95, 42.2], [28.08, 41.98]]
+  bulgaria-ottoman:
+    basis: "The border of September 1913: Adrianople and Dimetoka Ottoman. Not the line of 1915, when Bulgaria got the Maritsa."
+    sure: fair
+    points: [[28.08, 41.98], [27.6, 41.95], [27.25, 42.08], [26.95, 42], [26.6, 41.93], [26.35, 41.75], [26.2, 41.65], [26.15, 41.4], [26.3, 41.2], [26.33, 40.95], [26.03, 40.7]]
+  coast-aegean-bulgaria:
+    basis: "Dedeagach and Porto Lagos, Bulgarian from 1913, from the Maritsa to the Nestos."
+    sure: fair
+    points: [[26.03, 40.7], [25.4, 40.8], [25, 40.88], [24.8, 40.83]]
+  greece-north:
+    basis: "The border of 1913: Kavala, Seres, Florina and Yannina Greek, Strumica Bulgarian, Koritsa Albanian."
+    sure: fair
+    points: [[24.8, 40.83], [24.7, 41.1], [24.55, 41.35], [24.2, 41.55], [23.6, 41.4], [23.2, 41.38], [22.75, 41.33], [22.5, 41.13], [21.9, 41.1], [21.4, 40.9], [21, 40.85], [20.95, 40.6], [20.65, 40.1], [20.35, 39.85], [20.3, 39.7], [20.01, 39.69]]
+  coast-adriatic-east:
+    basis: "Albania, Montenegro and Dalmatia with its islands, to the Isonzo."
+    sure: sure
+    points: [[20.01, 39.69], [19.99, 39.85], [19.7, 40], [19.25, 40.4], [19.25, 41], [19.4, 41.4], [19.3, 41.9], [18.5, 42.35], [17.5, 42.65], [16, 42.95], [15.2, 43.8], [14.4, 44.4], [13.8, 44.75], [13.45, 45.1], [13.5, 45.5], [13.4, 45.72]]
+  italy-austria:
+    basis: "The border of 1914: Cortina, Gorizia and Trieste Austrian."
+    sure: fair
+    points: [[13.4, 45.72], [13.45, 45.95], [13.6, 46.2], [13.7, 46.5], [13.4, 46.55], [12.75, 46.64], [12.3, 46.62], [12, 46.48]]
+  coast-italy:
+    basis: "Italy with Sicily in one outline over the strait of Messina."
+    sure: sure
+    points: [[13.4, 45.72], [12.6, 45.4], [12.55, 44.9], [12.4, 44.4], [12.7, 44.05], [13.65, 43.65], [14.1, 42.8], [15, 42.2], [16.25, 42], [17, 41.25], [18.1, 40.75], [18.6, 40.1], [18.35, 39.75], [17.9, 40.2], [17.1, 40.4], [16.7, 39.9], [17.25, 39.4], [17.2, 38.9], [16.65, 38.4], [16.1, 37.87], [15.4, 37.4], [15.35, 37], [15.2, 36.62], [14.5, 36.7], [13.5, 37.15], [12.4, 37.5], [12.35, 37.95], [12.75, 38.2], [13.4, 38.25], [14.8, 38.2], [15.6, 38.4], [15.8, 38.65], [16.05, 38.8], [15.95, 39.3], [15.65, 39.95], [15.2, 39.98], [14.9, 40.25], [14.4, 40.55], [14, 40.75], [13.6, 41.15], [13, 41.2], [12.3, 41.65], [12, 41.9]]
+  edge-italy:
+    basis: "The map's edge at 12 E, over Italy."
+    sure: sure
+    points: [[12, 41.9], [12, 44], [12, 46.48]]
+  coast-libya:
+    basis: "From the map's edge past Tripoli and Benghazi to Sollum."
+    sure: sure
+    points: [[12, 33.05], [13.2, 33], [14.3, 32.65], [15.3, 32.45], [15.6, 31.7], [16.5, 31.3], [18, 30.7], [19, 30.35], [19.95, 30.9], [19.85, 31.9], [20.3, 32.65], [21.6, 33.05], [22.9, 32.8], [23.3, 32.35], [24.2, 32.1], [25.15, 31.7]]
+  libya-egypt:
+    basis: "The line of 25 E, as later maps draw it; it was not fixed in 1914."
+    sure: guess
+    points: [[25.15, 31.7], [24.85, 30.3], [25, 29.2], [25, 25], [25, 22], [25, 20], [24, 20], [24, 19.5]]
+  libya-south:
+    basis: "Libya's southern border, as later maps draw it."
+    sure: guess
+    points: [[24, 19.5], [20, 21.5], [16, 23.45], [15, 23], [14.2, 22.6], [12, 23.5]]
+  edge-libya:
+    basis: "The map's edge at 12 E, over Libya."
+    sure: sure
+    points: [[12, 23.5], [12, 28], [12, 33.05]]
+  sudan-chad:
+    basis: "The Sudan's western border at 24 E."
+    sure: fair
+    points: [[24, 19.5], [24, 17.5]]
+  edge-south-sudan:
+    basis: "The map's edge at 17.5 N, over the Sudan."
+    sure: sure
+    points: [[24, 17.5], [31, 17.5], [38.2, 17.5]]
+  sudan-eritrea:
+    basis: "The border to Ras Kasar; Eritrea is no zone."
+    sure: fair
+    points: [[38.2, 17.5], [38.35, 17.75], [38.7, 18]]
+  coast-egypt-red-sea:
+    basis: "From Ras Kasar to the Gulf of Aqaba, the Gulf of Suez inside."
+    sure: sure
+    points: [[38.7, 18], [38.2, 18.5], [37.6, 18.85], [37.45, 19.3], [37.4, 20.2], [37.4, 21], [37, 22], [36.2, 22.7], [35.7, 23.5], [35.65, 24.2], [35.1, 25], [34.55, 26], [34.15, 26.8], [33.95, 27.4], [34.3, 27.65], [34.48, 27.95], [34.55, 28.5], [34.68, 29], [34.92, 29.5]]
+  frontier-sinai-south:
+    basis: "The line of 1906 from El Auja to the head of the Gulf of Aqaba."
+    sure: fair
+    points: [[34.92, 29.5], [34.85, 29.7], [34.7, 30], [34.55, 30.4], [34.39, 30.87]]
+  frontier-sinai-auja:
+    basis: "The line of 1906, north of El Auja."
+    sure: fair
+    points: [[34.39, 30.87], [34.34, 31], [34.28, 31.15]]
+  frontier-sinai-rafa:
+    basis: "The frontier at Rafa, given by 060.76."
+    sure: sure
+    points: [[34.28, 31.15], [34.26, 31.22], [34.235, 31.28], [34.2, 31.35]]
+  coast-sinai-east:
+    basis: "Rafa, El Arish and Bir el Abd, a little offshore."
+    sure: sure
+    points: [[34.2, 31.35], [33.85, 31.22], [33.4, 31.2], [33.1, 31.2], [32.85, 31.14]]
+  coast-sinai-romani:
+    basis: "The coast north of Katia and Romani."
+    sure: sure
+    points: [[32.85, 31.14], [32.7, 31.12], [32.6, 31.1]]
+  coast-nile-delta:
+    basis: "Port Said, the Delta and Alexandria to Sollum."
+    sure: sure
+    points: [[32.6, 31.1], [32.35, 31.35], [31.9, 31.6], [31, 31.65], [30.3, 31.5], [29.8, 31.25], [29, 30.95], [28, 31.2], [27.2, 31.45], [26, 31.65], [25.15, 31.7]]
+  sinai-west-1915:
+    basis: "The desert east of the canal, whose east bank is British; Nekhl inside, the south of Sinai not."
+    sure: guess
+    points: [[32.6, 31.1], [32.6, 30.8], [32.62, 30.4], [32.7, 30], [32.75, 29.7], [32.9, 29.45], [33.3, 29.4], [33.8, 29.45], [34.4, 29.5], [34.92, 29.5]]
+  sinai-west-1916:
+    basis: "East of Katia and Romani, then south through the desert, west of Nekhl."
+    sure: guess
+    points: [[32.85, 31.14], [32.82, 30.95], [32.88, 30.7], [33, 30.4], [33.05, 30], [33.15, 29.7], [33.4, 29.5], [33.8, 29.45], [34.4, 29.47], [34.92, 29.5]]
+  coast-hejaz-north:
+    basis: "The coast from Aqaba by Wejh and Yenbo to Rabegh."
+    sure: sure
+    points: [[34.92, 29.5], [34.88, 29.3], [34.8, 29], [34.68, 28.5], [34.55, 27.95], [35, 27.8], [35.5, 27.1], [36.2, 26.2], [36.4, 25.7], [37, 24.9], [37.8, 24.1], [38.3, 23.6], [38.7, 22.95]]
+  coast-hejaz-mecca:
+    basis: "The coast from Rabegh by Jidda to Lith."
+    sure: sure
+    points: [[38.7, 22.95], [38.85, 22.3], [38.9, 21.8], [38.95, 21.3], [39.2, 20.9], [39.6, 20.5], [40.1, 20.2]]
+  coast-asir:
+    basis: "The coast from Lith to the map's edge."
+    sure: sure
+    points: [[40.1, 20.2], [40.6, 19.75], [41.1, 18.8], [42, 17.5]]
+  edge-south-asir:
+    basis: "The map's edge at 17.5 N, over Asir and Yemen."
+    sure: sure
+    points: [[42, 17.5], [44.5, 17.5]]
+  arabia-inner:
+    basis: "The desert between the Ottoman provinces and Hail, Nejd and Kuwait: Medina, the railway and Asir Ottoman, Jauf and Hail not."
+    sure: guess
+    points: [[44.5, 17.5], [44.3, 18.2], [43.8, 19.2], [43.2, 20.3], [42.8, 21.3], [42.4, 22.3], [41.8, 23.3], [41.3, 24.5], [40.9, 25.6], [40, 26.4], [39.2, 27.3], [38.6, 28.3], [38, 29.3], [38.2, 30.2], [39, 30.9], [40, 31.3], [42, 31.1], [44, 30.7], [45.5, 30.15], [47, 29.95], [47.7, 30.1], [48, 30]]
+  edge-arabia:
+    basis: "The map's edges at 17.5 N and 54.5 E, over inner Arabia and the Trucial coast."
+    sure: sure
+    points: [[44.5, 17.5], [49, 17.5], [54.5, 17.5], [54.5, 21], [54.5, 24.6]]
+  coast-gulf-arabia:
+    basis: "Abu Dhabi, Qatar, Bahrain, Hasa and Kuwait. Hasa is counted to Nejd, which took it in 1913."
+    sure: sure
+    points: [[54.5, 24.6], [53.5, 24.35], [52.5, 24.3], [51.75, 24.3], [51.75, 25.4], [51.35, 26.25], [50.8, 26.4], [50.3, 26.7], [50.1, 27.1], [49.5, 27.55], [48.9, 28.25], [48.45, 28.8], [48.3, 29.3], [48.45, 29.65], [48.2, 29.86], [48, 30]]
+  coast-gulf-khor:
+    basis: "The Ottoman coast between Fao and Kuwait."
+    sure: sure
+    points: [[48, 30], [48.2, 29.93], [48.45, 29.88]]
+  coast-gulf-fao:
+    basis: "The coast at Fao."
+    sure: sure
+    points: [[48.45, 29.88], [48.52, 29.86], [48.6, 29.9]]
+  frontier-shatt:
+    basis: "Up the Shatt al-Arab: Fao and Basra Ottoman, Abadan and Muhammera Persian."
+    sure: fair
+    points: [[48.6, 29.9], [48.45, 30.05], [48.33, 30.27], [48.18, 30.4], [48.03, 30.47], [48.03, 30.55]]
+  frontier-persia:
+    basis: "The border of 1913 and 1914, close to that of today: Khanaqin, Mandali and Badra Ottoman, Qasr-e Shirin and Urmia Persian."
+    sure: fair
+    points: [[48.03, 30.55], [48.02, 31], [47.7, 31], [47.85, 31.85], [47.4, 32.4], [46.7, 32.85], [46.1, 33], [45.95, 33.55], [45.5, 34], [45.5, 34.4], [45.7, 34.75], [45.85, 35], [46.15, 35.15], [46, 35.6], [46.25, 35.8], [45.5, 35.98], [45.3, 36.4], [45.05, 36.65], [44.9, 37], [44.8, 37.2], [44.6, 37.4], [44.45, 37.75], [44.25, 37.95], [44.42, 38.3]]
+  frontier-persia-van:
+    basis: "The same border from Kotur, Persian, to Little Ararat, with Bayezid Ottoman."
+    sure: fair
+    points: [[44.42, 38.3], [44.3, 38.45], [44.3, 38.85], [44.18, 39], [44.05, 39.35], [44.4, 39.42], [44.42, 39.65]]
+  frontier-caucasus-coast:
+    basis: "The border of 1878: Hopa and Id Ottoman, Batum, Artvin and Oltu Russian."
+    sure: fair
+    points: [[41.47, 41.45], [41.55, 41.3], [41.6, 41.1], [41.75, 40.95], [41.72, 40.78], [41.82, 40.62], [42, 40.45]]
+  frontier-caucasus-road:
+    basis: "The border of 1878 west of Sarikamish and Karaurgan, over the road to Erzurum, to the hills south of the Aras."
+    sure: fair
+    points: [[42, 40.45], [42.1, 40.42], [42.2, 40.34], [42.28, 40.25], [42.33, 40.17], [42.4, 40.08], [42.5, 40.02], [42.65, 39.97]]
+  frontier-caucasus-kaghyzman:
+    basis: "The border of 1878 along the hills south of the Aras: Kaghyzman Russian, Kara Killisse Ottoman."
+    sure: fair
+    points: [[42.65, 39.97], [42.95, 39.93], [43.35, 39.95], [43.7, 39.83]]
+  frontier-caucasus-ararat:
+    basis: "The border of 1878 to Little Ararat: Igdir Russian, Bayezid Ottoman."
+    sure: fair
+    points: [[43.7, 39.83], [44.05, 39.75], [44.3, 39.7], [44.42, 39.65]]
+  coast-thrace-anatolia:
+    basis: "From Rezovo over the mouth of the Bosphorus and along the Black Sea to Tirebolu."
+    sure: sure
+    points: [[28.08, 41.98], [28.15, 41.6], [28.6, 41.42], [29.15, 41.28], [30.2, 41.23], [31, 41.15], [31.35, 41.33], [32.3, 41.8], [33.3, 42.07], [34.2, 42], [35, 42.13], [35.25, 42], [35.5, 41.7], [36, 41.78], [36.4, 41.4], [36.7, 41.42], [37.1, 41.2], [37.6, 41.1], [38.3, 41], [38.85, 41.06]]
+  coast-tirebolu:
+    basis: "The coast from Tirebolu to the west of Trabzon."
+    sure: sure
+    points: [[38.85, 41.06], [39.1, 41.11], [39.4, 41.12]]
+  coast-trabzon:
+    basis: "The coast by Trabzon and Rize to Atina."
+    sure: sure
+    points: [[39.4, 41.12], [39.75, 41.05], [40.2, 40.99], [40.55, 41.08], [40.9, 41.21]]
+  coast-atina:
+    basis: "The coast from Atina to the mouth of the Arhavi."
+    sure: sure
+    points: [[40.9, 41.21], [41.2, 41.36], [41.3, 41.39]]
+  coast-hopa:
+    basis: "The coast from the mouth of the Arhavi past Hopa."
+    sure: sure
+    points: [[41.3, 41.39], [41.47, 41.45]]
+  coast-aegean-anatolia:
+    basis: "From the Maritsa round Gallipoli, over the mouth of the Dardanelles, and by Smyrna and Adana to the north of Tripoli. The islands stay outside."
+    sure: sure
+    points: [[26.03, 40.7], [26.3, 40.6], [26.75, 40.62], [26.7, 40.53], [26.5, 40.47], [26.3, 40.38], [26.17, 40.34], [26.18, 40.29], [26.23, 40.25], [26.23, 40.2], [26.14, 40.05], [26.13, 39.9], [26.12, 39.6], [26.05, 39.46], [26.6, 39.5], [26.8, 39.48], [26.62, 39.3], [26.75, 39], [26.75, 38.7], [26.4, 38.7], [26.25, 38.3], [26.6, 38.08], [27.2, 37.95], [27.12, 37.65], [27.15, 37.35], [27.2, 37.08], [27.24, 36.97], [27.45, 36.97], [27.38, 36.65], [28, 36.57], [28.35, 36.6], [29, 36.45], [29.2, 36.2], [30.35, 36.15], [30.65, 36.6], [31.3, 36.65], [32.2, 36.02], [32.9, 35.97], [33.8, 36.08], [34.5, 36.55], [35.4, 36.48], [36, 36.7], [35.7, 36.3], [35.85, 35.9], [35.65, 35.55], [35.8, 35.1], [35.8, 34.75]]
+  coast-lebanon:
+    basis: "The coast by Tripoli, Beirut and Acre to Haifa."
+    sure: sure
+    points: [[35.8, 34.75], [35.75, 34.45], [35.42, 33.95], [35.25, 33.5], [35.05, 33.1], [34.93, 32.88]]
+  coast-caesarea:
+    basis: "The coast from Haifa to Arsuf."
+    sure: sure
+    points: [[34.93, 32.88], [34.85, 32.5], [34.77, 32.22]]
+  coast-arsuf:
+    basis: "The coast from Arsuf to the Nahr el Auja."
+    sure: sure
+    points: [[34.77, 32.22], [34.74, 32.1]]
+  coast-jaffa:
+    basis: "The coast from the Nahr el Auja past Jaffa to the west of Yibna."
+    sure: sure
+    points: [[34.74, 32.1], [34.7, 31.98], [34.63, 31.83]]
+  coast-ashkelon:
+    basis: "The coast from Yibna to the north-west of Gaza."
+    sure: sure
+    points: [[34.63, 31.83], [34.52, 31.67], [34.42, 31.535]]
+  coast-gaza-north:
+    basis: "The dunes west of Gaza."
+    sure: sure
+    points: [[34.42, 31.535], [34.4, 31.51]]
+  coast-gaza-south:
+    basis: "From the dunes to the mouth of the Wadi Ghazze."
+    sure: sure
+    points: [[34.4, 31.51], [34.36, 31.47]]
+  coast-rafa:
+    basis: "From the Wadi Ghazze to Rafa."
+    sure: sure
+    points: [[34.36, 31.47], [34.315, 31.44], [34.27, 31.41], [34.2, 31.35]]
+  coast-odessa-crimea:
+    basis: "From the Danube by Odessa and the Crimea to Kerch."
+    sure: sure
+    points: [[29.8, 45.25], [29.85, 45.6], [30.55, 46], [30.8, 46.4], [31.4, 46.45], [31.8, 46.1], [32.8, 45.9], [32.3, 45.4], [33.3, 45.1], [33.3, 44.55], [33.7, 44.35], [34.5, 44.6], [35.4, 44.92], [36.4, 45], [36.53, 45.25]]
+  kerch-strait:
+    basis: "Over the strait. The Sea of Azov lies inside the Russia of 1914."
+    sure: sure
+    points: [[36.53, 45.25], [36.7, 45.05]]
+  coast-caucasus-north:
+    basis: "From Taman by Novorossiysk to Gagra."
+    sure: sure
+    points: [[36.7, 45.05], [37.25, 44.75], [37.75, 44.6], [38.9, 44.2], [39.6, 43.5], [39.95, 43.35]]
+  coast-georgia:
+    basis: "From Gagra by Poti to the north of Batum."
+    sure: sure
+    points: [[39.95, 43.35], [40.9, 42.9], [41.4, 42.6], [41.5, 42.1], [41.65, 41.87]]
+  coast-batum:
+    basis: "The coast of Batum to the frontier."
+    sure: sure
+    points: [[41.65, 41.87], [41.5, 41.65], [41.47, 41.45]]
+  coast-azov-east:
+    basis: "From Taganrog by the mouth of the Don to Taman."
+    sure: sure
+    points: [[38.25, 47.05], [39.2, 47.2], [38.3, 46.75], [37.8, 46.4], [37.9, 45.95], [37.5, 45.65], [36.9, 45.45], [36.6, 45.3], [36.7, 45.05]]
+  coast-azov-ukraine:
+    basis: "From Mariupol to Kerch, the east coast of the Crimea."
+    sure: sure
+    points: [[38.25, 47.05], [37.5, 46.95], [36.6, 46.65], [35.3, 46.25], [35, 45.7], [35.5, 45.4], [36.4, 45.5], [36.53, 45.25]]
+  ukraine-russia:
+    basis: "The Ukraine of 1918 by later borders: the Donets basin Ukrainian, Taganrog and Rostov Russian."
+    sure: guess
+    points: [[39.8, 48.5], [39.8, 47.95], [39, 47.85], [38.3, 47.6], [38.25, 47.05]]
+  edge-north-ukraine:
+    basis: "The map's edge at 48.5 N, over the Ukraine."
+    sure: sure
+    points: [[26.25, 48.5], [33, 48.5], [39.8, 48.5]]
+  edge-north-east:
+    basis: "The map's edges at 48.5 N and 54.5 E, over Russia."
+    sure: sure
+    points: [[39.8, 48.5], [47, 48.5], [54.5, 48.5], [54.5, 43], [54.5, 37.45]]
+  persia-russia-atrek:
+    basis: "The Atrek, the border east of the Caspian Sea."
+    sure: fair
+    points: [[54.5, 37.45], [54.1, 37.4], [53.8, 37.35]]
+  coast-caspian-north:
+    basis: "Round the Caspian Sea from the Atrek by Krasnovodsk and Astrakhan to the Samur."
+    sure: sure
+    points: [[53.8, 37.35], [53.75, 38.5], [53.3, 39.3], [52.75, 39.9], [52.7, 40.8], [52.4, 41.7], [51.8, 42.75], [51, 43.2], [50.2, 44.4], [51.1, 45.2], [53, 45.3], [53, 46.75], [51.5, 46.8], [49.3, 46.2], [48, 45.6], [47.1, 45], [47.1, 44.5], [47.6, 43.9], [47.65, 43.1], [48.65, 41.85]]
+  crest-caucasus:
+    basis: "The main crest, then the Samur: Sochi and Daghestan north of it, Zakataly and Kuba south."
+    sure: fair
+    points: [[39.95, 43.35], [40.2, 43.55], [41, 43.4], [42.4, 43.25], [43.5, 42.85], [44.6, 42.7], [45.7, 42.5], [46.5, 41.9], [47.3, 41.3], [47.9, 41.25], [48.4, 41.6], [48.65, 41.85]]
+  coast-caspian-kuba:
+    basis: "From the Samur to Sumgait."
+    sure: sure
+    points: [[48.65, 41.85], [49.3, 41.3], [49.72, 40.7]]
+  coast-absheron:
+    basis: "Round the peninsula of Baku to Alat."
+    sure: sure
+    points: [[49.72, 40.7], [50.1, 40.68], [50.5, 40.5], [50.45, 40.25], [50, 40.27], [49.75, 40.12], [49.6, 40.05]]
+  coast-caspian-lenkoran:
+    basis: "From Alat by Lenkoran to Astara."
+    sure: sure
+    points: [[49.6, 40.05], [49.55, 39.4], [49.1, 39], [48.95, 38.42]]
+  persia-russia-aras:
+    basis: "The border of 1828: along the Aras by Julfa, then over the steppe of Mughan to Astara."
+    sure: fair
+    points: [[48.95, 38.42], [48.55, 38.4], [48.1, 38.8], [48.3, 39], [48.1, 39.3], [48.35, 39.4], [48, 39.68], [47.5, 39.45], [47, 39.15], [46.5, 38.9], [46, 38.87], [45.45, 39], [45, 39.4], [44.75, 39.68], [44.6, 39.75], [44.42, 39.65]]
+  coast-persia-caspian:
+    basis: "Astara, Enzeli and the south shore to the Atrek."
+    sure: sure
+    points: [[48.95, 38.42], [49, 37.75], [49.5, 37.55], [50.2, 37.5], [50.7, 37], [51.3, 36.8], [52.6, 36.85], [53.7, 37], [53.8, 37.35]]
+  edge-persia:
+    basis: "The map's edge at 54.5 E, over Persia."
+    sure: sure
+    points: [[54.5, 37.45], [54.5, 32], [54.5, 26.5]]
+  coast-persia-gulf:
+    basis: "Lengeh and Bushire to the mouth of the Shatt al-Arab."
+    sure: sure
+    points: [[54.5, 26.5], [53.5, 26.65], [52.55, 27.3], [51.35, 27.75], [50.75, 28.7], [50.5, 29.4], [50.1, 30], [49.4, 30.05], [49, 30.2], [48.85, 29.95], [48.6, 29.9]]
+  coast-greece:
+    basis: "The mainland with Corfu, the Ionian islands, Kythera, Euboea, the Sporades and Thasos inside."
+    sure: sure
+    points: [[20.01, 39.69], [19.92, 39.83], [19.55, 39.8], [19.6, 39.55], [20, 39.1], [20.4, 38.75], [20.25, 38.15], [20.6, 37.7], [21.05, 37.55], [21.5, 37], [21.6, 36.7], [22.35, 36.4], [22.85, 36.1], [23.1, 36.1], [23.25, 36.5], [23.6, 37.25], [24.05, 37.6], [24.15, 37.92], [24.5, 37.9], [24.63, 38.07], [24.3, 38.5], [24.75, 38.75], [24.55, 39], [24.3, 39.25], [23.4, 39.3], [22.85, 39.95], [22.8, 40.35], [23.25, 40.15], [23.35, 39.9], [24, 39.9], [24.45, 40.12], [24, 40.45], [24.55, 40.52], [24.85, 40.6], [24.8, 40.83]]
+  isle-cyclades:
+    basis: "The Cyclades in one outline, the sea between them inside."
+    sure: sure
+    points: [[24.25, 37.65], [24.7, 37.99], [25, 37.92], [25.5, 37.55], [26.1, 36.95], [25.9, 36.3], [25.3, 36.3], [24.3, 36.6], [24.3, 37.2], [24.25, 37.65]]
+  isle-crete:
+    basis: "Crete."
+    sure: sure
+    points: [[23.5, 35.3], [23.55, 35.65], [24.1, 35.62], [24.8, 35.47], [25.7, 35.4], [26.35, 35.3], [26.25, 35], [25.5, 34.95], [24.75, 34.9], [24, 35.15], [23.5, 35.3]]
+  isle-lemnos:
+    basis: "Lemnos, with the bay of Mudros."
+    sure: sure
+    points: [[25.03, 39.86], [25.04, 40], [25.25, 40.02], [25.45, 40.03], [25.46, 39.92], [25.38, 39.8], [25.3, 39.77], [25.2, 39.79], [25.12, 39.8], [25.03, 39.86]]
+  isle-imbros:
+    basis: "Imbros."
+    sure: sure
+    points: [[25.65, 40.12], [25.72, 40.2], [25.9, 40.25], [26.03, 40.2], [25.98, 40.12], [25.85, 40.09], [25.65, 40.12]]
+  isle-tenedos:
+    basis: "Tenedos."
+    sure: sure
+    points: [[25.95, 39.82], [26.02, 39.86], [26.09, 39.84], [26.05, 39.78], [25.98, 39.78], [25.95, 39.82]]
+  isle-samothrace:
+    basis: "Samothrace."
+    sure: sure
+    points: [[25.43, 40.46], [25.55, 40.53], [25.73, 40.48], [25.6, 40.38], [25.43, 40.46]]
+  isle-lesbos:
+    basis: "Lesbos."
+    sure: sure
+    points: [[25.82, 39.2], [25.9, 39.3], [26.2, 39.4], [26.42, 39.35], [26.62, 39.05], [26.5, 38.94], [26.25, 38.95], [25.82, 39.2]]
+  isle-chios:
+    basis: "Chios."
+    sure: sure
+    points: [[25.83, 38.55], [26, 38.62], [26.16, 38.55], [26.18, 38.3], [26.05, 38.15], [25.93, 38.2], [25.98, 38.4], [25.83, 38.55]]
+  isle-samos:
+    basis: "Samos with Ikaria."
+    sure: sure
+    points: [[25.97, 37.52], [26.35, 37.72], [26.75, 37.84], [27.05, 37.8], [27.07, 37.7], [26.6, 37.62], [26.2, 37.55], [25.97, 37.52]]
+  isle-dodecanese:
+    basis: "Patmos, Leros, Kalymnos, Kos and Nisyros, Italian since 1912."
+    sure: sure
+    points: [[26.5, 37.35], [26.65, 37.4], [26.9, 37.2], [27, 37.05], [27.15, 36.92], [27.36, 36.92], [27.36, 36.84], [27.05, 36.72], [27.22, 36.6], [27.1, 36.53], [26.88, 36.68], [26.85, 36.9], [26.5, 37.35]]
+  isle-rhodes:
+    basis: "Rhodes, Italian since 1912."
+    sure: sure
+    points: [[27.68, 36.15], [27.85, 36.35], [28.2, 36.48], [28.26, 36.3], [28.1, 36.05], [27.75, 35.86], [27.68, 36.15]]
+  isle-karpathos:
+    basis: "Karpathos and Kasos, Italian since 1912."
+    sure: sure
+    points: [[26.85, 35.38], [27.05, 35.55], [27.1, 35.85], [27.25, 35.85], [27.25, 35.45], [26.95, 35.33], [26.85, 35.38]]
+  isle-cyprus:
+    basis: "Cyprus."
+    sure: sure
+    points: [[32.22, 35.1], [32.35, 34.72], [32.7, 34.6], [32.95, 34.53], [33.05, 34.62], [33.4, 34.72], [33.65, 34.77], [33.9, 34.9], [34.1, 34.93], [34, 35.1], [33.95, 35.25], [34.25, 35.45], [34.62, 35.72], [34.3, 35.63], [33.8, 35.45], [33.3, 35.4], [32.95, 35.45], [32.9, 35.22], [32.6, 35.22], [32.4, 35.08], [32.22, 35.1]]
+  isle-malta:
+    basis: "Malta with Gozo."
+    sure: sure
+    points: [[14.17, 36.05], [14.25, 36.1], [14.36, 36.05], [14.55, 35.93], [14.59, 35.83], [14.5, 35.79], [14.35, 35.84], [14.17, 36.05]]
+  helles-coast:
+    basis: "The tip of the peninsula, a little offshore."
+    sure: sure
+    points: [[26.178, 40.086], [26.168, 40.072], [26.16, 40.06], [26.155, 40.045], [26.16, 40.035], [26.172, 40.032], [26.185, 40.035], [26.198, 40.042], [26.21, 40.043], [26.22, 40.042], [26.232, 40.048], [26.24, 40.055]]
+  helles-line-april:
+    basis: "Three miles long, two miles inland, by 030.79; short of Krithia and Kereves Dere."
+    sure: fair
+    points: [[26.178, 40.086], [26.19, 40.08], [26.2, 40.077], [26.21, 40.074], [26.222, 40.068], [26.23, 40.062], [26.24, 40.055]]
+  helles-coast-gully:
+    basis: "The coast beside Gully Ravine, won by July."
+    sure: sure
+    points: [[26.178, 40.086], [26.19, 40.1]]
+  helles-coast-kereves:
+    basis: "The straits below Kereves Dere, won by July."
+    sure: sure
+    points: [[26.24, 40.055], [26.25, 40.06]]
+  helles-line-summer:
+    basis: "About 1,200 metres south of Krithia by 040.17; forward at Gully Ravine, back at Kereves Dere."
+    sure: fair
+    points: [[26.19, 40.1], [26.2, 40.097], [26.206, 40.09], [26.214, 40.085], [26.225, 40.083], [26.235, 40.078], [26.242, 40.07], [26.25, 40.06]]
+  anzac-coast:
+    basis: "The beach from below Bolton's Ridge to North Beach."
+    sure: sure
+    points: [[26.27, 40.216], [26.267, 40.225], [26.268, 40.233], [26.271, 40.242], [26.277, 40.25]]
+  anzac-second-ridge:
+    basis: "Bolton's Ridge, 400 Plateau and MacLaurin's Hill to the head of Monash Gully, by 030.74."
+    sure: fair
+    points: [[26.27, 40.216], [26.277, 40.217], [26.281, 40.222], [26.286, 40.227], [26.29, 40.231], [26.2925, 40.235], [26.295, 40.239]]
+  anzac-second-ridge-august:
+    basis: "The same line with Lone Pine."
+    sure: fair
+    points: [[26.27, 40.216], [26.277, 40.217], [26.281, 40.222], [26.287, 40.226], [26.2925, 40.229], [26.293, 40.232], [26.2925, 40.235], [26.295, 40.239]]
+  anzac-walkers-ridge:
+    basis: "From the head of Monash Gully by Walker's Ridge to the beach; The Nek is Ottoman."
+    sure: fair
+    points: [[26.295, 40.239], [26.2945, 40.242], [26.291, 40.244], [26.287, 40.246], [26.283, 40.249], [26.277, 40.25]]
+  suvla-line-august:
+    basis: "By the Apex and the foothills, west of Scimitar Hill and Tekke Tepe, to the western end of Kiretch Tepe. Claims give places, no line."
+    sure: guess
+    points: [[26.295, 40.239], [26.2945, 40.242], [26.296, 40.246], [26.302, 40.249], [26.303, 40.253], [26.299, 40.257], [26.3, 40.265], [26.295, 40.272], [26.29, 40.28], [26.283, 40.288], [26.275, 40.296], [26.268, 40.303], [26.268, 40.312], [26.265, 40.322], [26.26, 40.332], [26.25, 40.342]]
+  suvla-coast:
+    basis: "From Kiretch Tepe round Suvla Point and the bay to North Beach."
+    sure: sure
+    points: [[26.25, 40.342], [26.235, 40.338], [26.215, 40.33], [26.198, 40.32], [26.2, 40.312], [26.217, 40.305], [26.222, 40.3], [26.218, 40.29], [26.235, 40.28], [26.25, 40.268], [26.265, 40.257], [26.277, 40.25]]
+  shatt-east:
+    basis: "East of the river from the Persian frontier to Qurna. No source gives how far the land went."
+    sure: guess
+    points: [[48.03, 30.55], [47.85, 30.75], [47.65, 30.93], [47.5, 31.07]]
+  qurna-cap:
+    basis: "Just above Qurna, the end of the land held."
+    sure: fair
+    points: [[47.5, 31.07], [47.42, 31.09], [47.35, 31]]
+  shatt-west:
+    basis: "West of the river, round Shaiba, to the sea at Fao."
+    sure: guess
+    points: [[47.35, 31], [47.42, 30.85], [47.52, 30.68], [47.6, 30.55], [47.53, 30.43], [47.6, 30.33], [47.8, 30.3], [48, 30.3], [48.2, 30.2], [48.35, 30.02], [48.45, 29.88]]
+  tigris-east-amara:
+    basis: "About 15 km east of the Tigris, from Qurna by Amara to Ali Gharbi."
+    sure: guess
+    points: [[47.5, 31.07], [47.52, 31.3], [47.5, 31.55], [47.38, 31.8], [47.25, 31.98], [46.98, 32.22], [46.85, 32.5]]
+  ali-gharbi-cap:
+    basis: "Just above Ali Gharbi."
+    sure: fair
+    points: [[46.85, 32.5], [46.72, 32.57], [46.58, 32.5], [46.55, 32.4]]
+  tigris-west-amara:
+    basis: "About 15 km west of the Tigris, from Ali Gharbi to the Euphrates strip."
+    sure: guess
+    points: [[46.55, 32.4], [46.75, 32.1], [47, 31.85], [47.1, 31.6], [47.2, 31.35], [47.3, 31.12]]
+  euphrates-north:
+    basis: "North of the Euphrates and the Hammar lake, round Nasiriya."
+    sure: guess
+    points: [[47.3, 31.12], [46.9, 31.08], [46.6, 31.08], [46.35, 31.17], [46.2, 31.18], [46.1, 31.05]]
+  euphrates-south:
+    basis: "South of the Euphrates and the Hammar lake, from Nasiriya to Qurna."
+    sure: guess
+    points: [[46.1, 31.05], [46.2, 30.93], [46.45, 30.78], [46.8, 30.77], [47.1, 30.8], [47.35, 31]]
+  tigris-east-saad:
+    basis: "North of the Tigris by Sheikh Saad, to the Suwaikiya marsh."
+    sure: guess
+    points: [[46.85, 32.5], [46.65, 32.62], [46.4, 32.7], [46.2, 32.72]]
+  tigris-west-saad:
+    basis: "South of the Tigris by Sheikh Saad."
+    sure: guess
+    points: [[46.1, 32.45], [46.25, 32.44], [46.4, 32.38], [46.55, 32.4]]
+  front-kut-1915:
+    basis: "Round Kut and the lines of Es Sinn. The towns are given, the edge is not."
+    sure: guess
+    points: [[46.2, 32.72], [46, 32.72], [45.88, 32.64], [45.75, 32.58], [45.7, 32.5], [45.75, 32.42], [45.9, 32.4], [46.1, 32.45]]
+  front-hanna:
+    basis: "The Hanna trenches between the marsh and the Tigris, by 050.44; the right bank is a guess."
+    sure: fair
+    points: [[46.2, 32.72], [46.13, 32.68], [46.11, 32.62], [46.08, 32.54], [46.1, 32.45]]
+  front-sannaiyat:
+    basis: "Below Sannaiyat on the left bank and by Bait Isa on the right."
+    sure: fair
+    points: [[46.2, 32.72], [46.12, 32.72], [46.05, 32.65], [46.03, 32.59], [45.98, 32.56], [45.96, 32.5], [46, 32.43], [46.1, 32.45]]
+  front-shumran:
+    basis: "Below Sannaiyat, then the river past Kut, which stays Ottoman, to the Shumran bend; the edge south of the river is a guess."
+    sure: fair
+    points: [[46.2, 32.72], [46.12, 32.72], [46.05, 32.65], [46.03, 32.59], [45.95, 32.53], [45.88, 32.51], [45.83, 32.485], [45.78, 32.5], [45.72, 32.54], [45.66, 32.52], [45.6, 32.47], [45.62, 32.38], [45.78, 32.3], [45.95, 32.35], [46.1, 32.45]]
+  isle-kut:
+    basis: "The besieged town in its river bend, with the trenches north of it."
+    sure: fair
+    points: [[45.785, 32.505], [45.79, 32.525], [45.81, 32.532], [45.835, 32.53], [45.852, 32.518], [45.85, 32.5], [45.835, 32.488], [45.815, 32.485], [45.795, 32.49], [45.785, 32.505]]
+  front-diyala:
+    basis: "Along the Tigris to the Diyala, which is given, and Bawi; the edges away from the river are a guess."
+    sure: guess
+    points: [[46.2, 32.72], [45.95, 32.75], [45.6, 32.75], [45.35, 32.92], [45.1, 33.05], [44.85, 33.2], [44.72, 33.33], [44.6, 33.35], [44.51, 33.22], [44.45, 33.08], [44.6, 32.95], [44.9, 32.8], [45.1, 32.72], [45.4, 32.5], [45.65, 32.38], [45.9, 32.35], [46.1, 32.45]]
+  iraq-east:
+    basis: "East of the Tigris from Kut by Baquba to the east of Samarra."
+    sure: guess
+    points: [[46.2, 32.72], [45.95, 32.78], [45.6, 32.8], [45.2, 33.1], [44.95, 33.4], [44.8, 33.78], [44.5, 33.95], [44.2, 34.15]]
+  samarra-cap:
+    basis: "Just above Samarra, given by 070.41; Tikrit is Ottoman."
+    sure: fair
+    points: [[44.2, 34.15], [43.98, 34.3], [43.82, 34.3], [43.72, 34.2], [43.75, 34]]
+  samarra-falluja:
+    basis: "Over the steppe from the Tigris to the Euphrates."
+    sure: guess
+    points: [[43.75, 34], [43.92, 33.8], [43.88, 33.6], [43.72, 33.45]]
+  falluja-cap:
+    basis: "Just above Falluja."
+    sure: fair
+    points: [[43.72, 33.45], [43.66, 33.35], [43.75, 33.25]]
+  ramadi-cap:
+    basis: "Just above Ramadi, given by 080.18."
+    sure: fair
+    points: [[43.72, 33.45], [43.5, 33.52], [43.3, 33.52], [43.2, 33.45], [43.22, 33.35], [43.45, 33.3], [43.75, 33.25]]
+  euphrates-west:
+    basis: "West of the Euphrates by Kerbela, Najaf and Samawa to Nasiriya: the land between the rivers is drawn as held."
+    sure: guess
+    points: [[43.75, 33.25], [43.95, 33], [44, 32.7], [43.9, 32.5], [44.2, 32], [44.45, 31.75], [44.9, 31.35], [45.3, 31.15], [45.8, 30.98], [46.1, 31.05]]
+  kirkuk-east:
+    basis: "From the east of Samarra round Kirkuk to the Little Zab."
+    sure: guess
+    points: [[44.2, 34.15], [44.45, 34.4], [44.6, 34.9], [44.6, 35.4], [44.45, 35.6], [44.25, 35.63]]
+  front-sharqat:
+    basis: "Along the Little Zab and south of Sharqat to the west of the Fat-ha gorge."
+    sure: fair
+    points: [[44.25, 35.63], [43.9, 35.5], [43.6, 35.38], [43.35, 35.38], [43.15, 35.33], [43.15, 35.1], [43.3, 34.85]]
+  front-qaiyara:
+    basis: "Over the Little Zab to the north of Qaiyara, given by 090.73; Mosul is Ottoman."
+    sure: fair
+    points: [[44.25, 35.63], [43.9, 35.62], [43.6, 35.68], [43.45, 35.88], [43.25, 35.9], [43.12, 35.8], [43.08, 35.5], [43.12, 35.2], [43.3, 34.85]]
+  tikrit-west:
+    basis: "West of the Tigris by Tikrit to the south of Samarra."
+    sure: guess
+    points: [[43.3, 34.85], [43.48, 34.55], [43.55, 34.3], [43.75, 34]]
+  front-ghazze:
+    basis: "The Wadi Ghazze by 070.54, past Shellal; its end to the frontier is a guess."
+    sure: sure
+    points: [[34.36, 31.47], [34.39, 31.458], [34.41, 31.44], [34.42, 31.42], [34.435, 31.395], [34.45, 31.36], [34.465, 31.32], [34.48, 31.28], [34.49, 31.24], [34.47, 31.2], [34.42, 31.17], [34.35, 31.155], [34.28, 31.15]]
+  front-gaza-1917-04:
+    basis: "From the dunes over Mansura and Sheikh Abbas by 070.63, then behind the Wadi Ghazze."
+    sure: fair
+    points: [[34.4, 31.51], [34.42, 31.485], [34.44, 31.47], [34.47, 31.462], [34.5, 31.45], [34.52, 31.42], [34.5, 31.38], [34.5, 31.33], [34.505, 31.28], [34.51, 31.22], [34.46, 31.17], [34.36, 31.14], [34.28, 31.15]]
+  front-beersheba:
+    basis: "Before Gaza, south of Hareira, Sheria and Tel el Khuweilfe, round Beersheba."
+    sure: guess
+    points: [[34.42, 31.535], [34.435, 31.522], [34.427, 31.5], [34.445, 31.475], [34.5, 31.45], [34.53, 31.4], [34.57, 31.355], [34.64, 31.345], [34.7, 31.35], [34.78, 31.36], [34.84, 31.365], [34.9, 31.35], [34.93, 31.3], [34.91, 31.22], [34.82, 31.17], [34.65, 31.13], [34.45, 31.12], [34.28, 31.15]]
+  front-mughar:
+    basis: "South of Zernuqa, Mughar and Qatra by 080.35, then west of the Hebron hills, which is a guess."
+    sure: fair
+    points: [[34.63, 31.83], [34.71, 31.81], [34.76, 31.79], [34.83, 31.78], [34.87, 31.72], [34.88, 31.6], [34.9, 31.5], [34.95, 31.42], [34.98, 31.32]]
+  front-auja:
+    basis: "The Nahr el Auja, given, then the foot of the hills west of Jerusalem and Hebron, a guess."
+    sure: fair
+    points: [[34.74, 32.1], [34.82, 32.1], [34.9, 32.1], [34.96, 32.06], [35, 31.98], [35, 31.88], [35.02, 31.8], [34.98, 31.72], [34.95, 31.6], [34.96, 31.48], [34.98, 31.32]]
+  beersheba-south:
+    basis: "East and south of Beersheba to the frontier."
+    sure: guess
+    points: [[34.98, 31.32], [34.95, 31.2], [34.85, 31.14], [34.6, 31.1], [34.28, 31.15]]
+  front-jordan-1918:
+    basis: "Arsuf, north of Bire and Jericho, down the Jordan to the Dead Sea. The line through the hills is a guess."
+    sure: fair
+    points: [[34.77, 32.22], [34.9, 32.18], [35, 32.1], [35.1, 32.03], [35.22, 32], [35.35, 31.98], [35.45, 31.98], [35.54, 31.97], [35.55, 31.87], [35.54, 31.77]]
+  palestine-south:
+    basis: "Down the Dead Sea and west over the desert to the frontier at El Auja."
+    sure: guess
+    points: [[35.54, 31.77], [35.47, 31.5], [35.43, 31.2], [35.3, 31.02], [35, 30.92], [34.7, 30.87], [34.39, 30.87]]
+  front-haifa-amman:
+    basis: "By the towns: Haifa, Nazareth, Beisan, the Jordan, Es Salt and Amman. The edges between them are not given."
+    sure: guess
+    points: [[34.93, 32.88], [35.05, 32.87], [35.2, 32.79], [35.35, 32.77], [35.47, 32.68], [35.57, 32.55], [35.6, 32.42], [35.6, 32.25], [35.68, 32.13], [35.85, 32.1], [36.02, 32.05], [36.05, 31.93], [35.95, 31.86], [35.75, 31.86], [35.62, 31.82], [35.54, 31.77]]
+  front-aleppo:
+    basis: "Just north of Aleppo by 090.72; the desert east of Homs, Damascus and Deraa and the hills west of Hama are not given."
+    sure: guess
+    points: [[35.8, 34.75], [36.1, 34.8], [36.35, 34.95], [36.45, 35.4], [36.65, 35.9], [36.88, 36.2], [37.05, 36.35], [37.25, 36.36], [37.4, 36.2], [37.35, 35.8], [37.15, 35.3], [37.1, 34.8], [37, 34.3], [36.8, 33.8], [36.7, 33.3], [36.55, 32.8], [36.4, 32.3], [36.2, 31.95], [36.05, 31.72], [35.8, 31.72], [35.54, 31.77]]
+  front-azap:
+    basis: "East of Id, through Azap to Yüzveren by 010.47, east of Köprüköy; the north end is a guess."
+    sure: fair
+    points: [[42, 40.45], [42.02, 40.35], [42.03, 40.25], [42.01, 40.15], [41.99, 40.05], [42.02, 39.97], [42.05, 39.9]]
+  azap-south:
+    basis: "From Yüzveren over the Aras hills back to the frontier."
+    sure: guess
+    points: [[42.05, 39.9], [42.15, 39.85], [42.25, 39.83], [42.35, 39.85], [42.5, 39.9], [42.65, 39.97]]
+  front-manzikert-may:
+    basis: "West of Manzikert and Kara Killisse to the north shore of Lake Van."
+    sure: guess
+    points: [[42.05, 39.9], [42.1, 39.7], [42.2, 39.5], [42.28, 39.3], [42.32, 39.15], [42.4, 39.02], [42.55, 38.93], [42.75, 38.76]]
+  front-manzikert-august:
+    basis: "By the line Manzikert to Adilcevaz of 040.30; from there to Köprüköy a guess."
+    sure: fair
+    points: [[42.05, 39.9], [42.15, 39.7], [42.3, 39.5], [42.42, 39.3], [42.48, 39.15]]
+  front-adilcevaz:
+    basis: "From Manzikert to Adilcevaz on Lake Van by 040.30, both Russian."
+    sure: fair
+    points: [[42.48, 39.15], [42.55, 39], [42.65, 38.87], [42.75, 38.76]]
+  van-lake:
+    basis: "Over the lake to its south-east corner."
+    sure: guess
+    points: [[42.75, 38.76], [42.95, 38.68], [43.1, 38.55], [43.12, 38.35], [43.3, 38.22]]
+  van-hakkari:
+    basis: "South of Van to the Persian frontier."
+    sure: guess
+    points: [[43.3, 38.22], [43.6, 38.18], [43.9, 38.22], [44.2, 38.2], [44.42, 38.3]]
+  front-arhavi-1916:
+    basis: "Up the Arhavi from its mouth by 050.54, then over the mountains to Kizilkilise south-west of Id; between them a guess."
+    sure: guess
+    points: [[41.3, 41.39], [41.33, 41.27], [41.4, 41.14], [41.45, 41], [41.5, 40.88], [41.55, 40.74], [41.6, 40.6], [41.62, 40.45], [41.6, 40.3]]
+  front-hasankale-1916:
+    basis: "West of the Kargapazar ridge, Hasankale and Hinis, east of the forts of Erzurum, then south of Hinis to Manzikert."
+    sure: guess
+    points: [[41.6, 40.3], [41.57, 40.15], [41.55, 40.05], [41.55, 39.93], [41.55, 39.75], [41.55, 39.55], [41.57, 39.35], [41.7, 39.25], [41.95, 39.2], [42.2, 39.17], [42.48, 39.15]]
+  front-mush-bitlis:
+    basis: "Round Mush and Bitlis, then south of Lake Van."
+    sure: guess
+    points: [[41.2, 38.95], [41.3, 38.7], [41.6, 38.58], [41.85, 38.4], [42, 38.3], [42.2, 38.28], [42.5, 38.3], [42.9, 38.25], [43.3, 38.22]]
+  front-bayburt-1916:
+    basis: "West of Trabzon, east of Bayburt and Mamahatun, west of Erzurum."
+    sure: guess
+    points: [[39.4, 41.12], [39.45, 40.9], [39.6, 40.68], [39.95, 40.58], [40.25, 40.5], [40.45, 40.38], [40.5, 40.2], [40.52, 40], [40.6, 39.8], [40.75, 39.6], [41, 39.3], [41.2, 38.95]]
+  front-munzur-1917:
+    basis: "West of Trabzon and Erzincan, short of Kemah, over the Munzur mountains, north of Mush, to Tatvan, by 080.62."
+    sure: fair
+    points: [[38.85, 41.06], [38.9, 40.85], [38.85, 40.6], [38.9, 40.3], [39, 40], [39.12, 39.75], [39.18, 39.57], [39.5, 39.45], [40, 39.4], [40.4, 39.3], [40.9, 39.22], [41.4, 39.08], [41.8, 38.95], [42.1, 38.7], [42.22, 38.55], [42.28, 38.45], [42.6, 38.4], [42.9, 38.35], [43.3, 38.22]]
+  front-batum-1918:
+    basis: "From the coast north of Batum by the north of Ardahan and Alexandropol. Akhaltsikhe and Akhalkalaki are left out."
+    sure: guess
+    points: [[41.65, 41.87], [41.85, 41.85], [42.2, 41.72], [42.55, 41.55], [42.8, 41.4], [43.1, 41.22], [43.4, 41.12], [43.75, 41.05], [43.95, 40.97], [44.1, 40.82], [44.22, 40.65]]
+  front-sardarabad:
+    basis: "Between Alexandropol and Bash Abaran and before Sardarabad, by the places where the advance stopped."
+    sure: guess
+    points: [[44.22, 40.65], [44.2, 40.5], [44.1, 40.35], [43.97, 40.22], [43.9, 40.12], [43.85, 40.02]]
+  aras-ottoman:
+    basis: "From the Aras to the frontier, west of Igdir."
+    sure: guess
+    points: [[43.85, 40.02], [43.75, 39.92], [43.7, 39.83]]
+  armenia-east:
+    basis: "Round Bash Abaran, Lake Sevan and Yerevan to the Aras."
+    sure: guess
+    points: [[44.22, 40.65], [44.35, 40.72], [44.55, 40.75], [44.85, 40.72], [45.1, 40.68], [45.5, 40.48], [45.8, 40.2], [45.55, 40], [45.1, 39.93], [44.75, 39.88], [44.5, 39.93], [44.3, 40.02], [44.1, 40.03], [43.85, 40.02]]
+  islam-army-strip:
+    basis: "About 25 km each side of the railway from Ganja by Goychay and Kurdamir to the hills west of Baku."
+    sure: guess
+    points: [[49.72, 40.5], [49.2, 40.65], [48.6, 40.72], [48, 40.85], [47.5, 40.88], [46.8, 40.85], [46.2, 40.83], [46.08, 40.68], [46.25, 40.5], [46.8, 40.42], [47.4, 40.38], [47.9, 40.17], [48.4, 40.1], [49, 40.02], [49.4, 40.1], [49.66, 40.28]]
+  baku-line-august:
+    basis: "The Ottoman line before Baku; the town is not in it."
+    sure: fair
+    points: [[49.72, 40.5], [49.74, 40.43], [49.72, 40.36], [49.66, 40.28]]
+  baku-north:
+    basis: "From the Baku line to the sea at Sumgait."
+    sure: fair
+    points: [[49.72, 40.5], [49.7, 40.6], [49.72, 40.7]]
+  baku-south:
+    basis: "From the Baku line to the sea at Alat."
+    sure: fair
+    points: [[49.66, 40.28], [49.6, 40.18], [49.6, 40.05]]
+  mecca-east-1916:
+    basis: "East of Mecca, short of Taif, to the coast at Rabegh; Medina is Ottoman."
+    sure: guess
+    points: [[40.1, 20.2], [40.2, 20.5], [40.18, 20.8], [40.12, 21.05], [40.18, 21.3], [40.12, 21.6], [40, 21.9], [39.75, 22.25], [39.5, 22.7], [39.25, 23.02], [38.95, 23.08], [38.7, 22.95]]
+  hejaz-east-1917:
+    basis: "East of Taif, then between the coast and the railway, to the north of Aqaba; Medina and Ma'an are Ottoman."
+    sure: guess
+    points: [[40.1, 20.2], [40.5, 20.4], [40.8, 20.9], [40.8, 21.4], [40.5, 21.9], [40.1, 22.5], [39.6, 23], [39, 23.6], [38.6, 24.2], [38.2, 24.7], [37.6, 25.2], [37.1, 25.9], [36.8, 26.4], [36.2, 27.3], [35.7, 27.9], [35.4, 28.6], [35.25, 29.2], [35.2, 29.6], [35.1, 29.74], [34.98, 29.68], [34.92, 29.5]]
+zones:
+  ottoman-1914:
+    design: "adb308c9"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  russia-1914:
+    design: "25b24f8d"
+    parts:
+      - [austria-romania-russia-1914, edge-north-ukraine, edge-north-east, persia-russia-atrek, coast-caspian-north, coast-caspian-kuba, coast-absheron, coast-caspian-lenkoran, persia-russia-aras, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, coast-batum, coast-georgia, coast-caucasus-north, kerch-strait, coast-odessa-crimea]
+  russia-1918:
+    design: "1459197a"
+    parts:
+      - [ukraine-russia, edge-north-east, persia-russia-atrek, coast-caspian-north, crest-caucasus, coast-caucasus-north, coast-azov-east]
+  persia-1914:
+    design: "e50e9e73"
+    parts:
+      - [frontier-shatt, frontier-persia, frontier-persia-van, persia-russia-aras, coast-persia-caspian, persia-russia-atrek, edge-persia, coast-persia-gulf]
+  egypt-1914:
+    design: "5fc73100"
+    parts:
+      - [libya-egypt, sudan-chad, edge-south-sudan, sudan-eritrea, coast-egypt-red-sea, frontier-sinai-south, frontier-sinai-auja, frontier-sinai-rafa, coast-sinai-east, coast-sinai-romani, coast-nile-delta]
+  britain-1914:
+    design: "0c29305f"
+    parts:
+      - [isle-cyprus]
+      - [isle-malta]
+  greece-1914:
+    design: "1fff1419"
+    parts:
+      - [greece-north, coast-greece]
+      - [isle-cyclades]
+      - [isle-crete]
+      - [isle-lemnos]
+      - [isle-imbros]
+      - [isle-tenedos]
+      - [isle-samothrace]
+      - [isle-lesbos]
+      - [isle-chios]
+      - [isle-samos]
+  italy-1914:
+    design: "7c436ddf"
+    parts:
+      - [coast-italy, edge-italy, italy-austria]
+      - [coast-libya, libya-egypt, libya-south, edge-libya]
+      - [isle-dodecanese]
+      - [isle-rhodes]
+      - [isle-karpathos]
+  other-states-1914:
+    design: "094e7a75"
+    parts:
+      - [edge-austria-west, austria-germany, edge-north-austria, coast-black-sea-west, bulgaria-ottoman, coast-aegean-bulgaria, greece-north, coast-adriatic-east, italy-austria, austria-romania-russia-1914]
+      - [arabia-inner, edge-arabia, coast-gulf-arabia]
+  other-states-1918:
+    design: "9923f1f1"
+    parts:
+      - [edge-austria-west, austria-germany, edge-north-austria, coast-black-sea-west, bulgaria-ottoman, coast-aegean-bulgaria, greece-north, coast-adriatic-east, italy-austria, edge-north-ukraine, ukraine-russia, coast-azov-ukraine, coast-odessa-crimea]
+      - [arabia-inner, edge-arabia, coast-gulf-arabia]
+  britain-gallipoli-1915-04:
+    design: "91a57442"
+    parts:
+      - [helles-coast, helles-line-april]
+      - [anzac-coast, anzac-second-ridge, anzac-walkers-ridge]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-gallipoli-1915-06:
+    design: "84f30517"
+    parts:
+      - [helles-coast, helles-coast-gully, helles-coast-kereves, helles-line-summer]
+      - [anzac-coast, anzac-second-ridge, anzac-walkers-ridge]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-gallipoli-1915-08:
+    design: "6e540c64"
+    parts:
+      - [helles-coast, helles-coast-gully, helles-coast-kereves, helles-line-summer]
+      - [anzac-coast, anzac-second-ridge-august, suvla-line-august, suvla-coast]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1914:
+    design: "0a8ee733"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, qurna-cap]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1915-06:
+    design: "49724d6b"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-west-amara, euphrates-north, euphrates-south, ali-gharbi-cap]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1915-09:
+    design: "b0ecf85d"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-west-amara, euphrates-north, euphrates-south, tigris-east-saad, tigris-west-saad, front-kut-1915]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1915-12:
+    design: "14a66d49"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-west-amara, euphrates-north, euphrates-south, tigris-east-saad, tigris-west-saad, front-hanna]
+      - [isle-kut]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1916-04:
+    design: "ba43cbcd"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-west-amara, euphrates-north, euphrates-south, tigris-east-saad, tigris-west-saad, front-sannaiyat]
+      - [isle-kut]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1916-05:
+    design: "02bb8ba8"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-west-amara, euphrates-north, euphrates-south, tigris-east-saad, tigris-west-saad, front-sannaiyat]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1916-12:
+    design: "9ee2e2ad"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-west-amara, euphrates-north, euphrates-south, tigris-east-saad, tigris-west-saad, front-shumran]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1917-03:
+    design: "ed3eceae"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-west-amara, euphrates-north, euphrates-south, tigris-east-saad, tigris-west-saad, front-diyala]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-palestine-1917-03:
+    design: "2d70ea3e"
+    parts:
+      - [coast-rafa, frontier-sinai-rafa, front-ghazze]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-1917-04:
+    design: "dc32767b"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-east-saad, iraq-east, euphrates-west, euphrates-south, samarra-cap, samarra-falluja, falluja-cap]
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, front-gaza-1917-04]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-1917-09:
+    design: "067f0545"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-east-saad, iraq-east, euphrates-west, euphrates-south, samarra-cap, samarra-falluja, ramadi-cap]
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, front-gaza-1917-04]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1917-11:
+    design: "dc49b460"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-east-saad, iraq-east, euphrates-west, euphrates-south, samarra-cap, samarra-falluja, ramadi-cap]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-palestine-1917-11-01:
+    design: "0fcf07e4"
+    parts:
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, front-beersheba]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-palestine-1917-11-09:
+    design: "0779147d"
+    parts:
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, front-mughar, beersheba-south]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-palestine-1917-11-16:
+    design: "a3f8ba11"
+    parts:
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, front-auja, beersheba-south]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-palestine-1918-02:
+    design: "72da81f7"
+    parts:
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, frontier-sinai-auja, palestine-south, front-jordan-1918]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-palestine-1918-09:
+    design: "0404bf45"
+    parts:
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, frontier-sinai-auja, palestine-south, coast-caesarea, front-haifa-amman]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-iraq-1918-10:
+    design: "6fb9517b"
+    parts:
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-east-saad, iraq-east, euphrates-west, euphrates-south, kirkuk-east, tikrit-west, samarra-falluja, ramadi-cap, front-sharqat]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  britain-1918-10:
+    design: "74bca862"
+    parts:
+      - [coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, frontier-sinai-auja, palestine-south, coast-caesarea, coast-lebanon, front-aleppo]
+      - [coast-gulf-fao, frontier-shatt, shatt-east, shatt-west, tigris-east-amara, tigris-east-saad, iraq-east, euphrates-west, euphrates-south, kirkuk-east, tikrit-west, samarra-falluja, ramadi-cap, front-qaiyara]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  russia-occupied-1914-11:
+    design: "1c5cb583"
+    parts:
+      - [frontier-caucasus-road, front-azap, azap-south]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  russia-occupied-1915-05:
+    design: "052e81af"
+    parts:
+      - [front-azap, front-manzikert-may, van-lake, van-hakkari, frontier-persia-van, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  russia-occupied-1915-08:
+    design: "34aa357e"
+    parts:
+      - [front-azap, front-manzikert-august, front-adilcevaz, van-lake, van-hakkari, frontier-persia-van, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  russia-occupied-1916-02:
+    design: "907ba42f"
+    parts:
+      - [coast-hopa, front-arhavi-1916, front-hasankale-1916, front-adilcevaz, van-lake, van-hakkari, frontier-persia-van, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  russia-occupied-1916-05:
+    design: "32a65665"
+    parts:
+      - [coast-hopa, coast-atina, coast-trabzon, front-bayburt-1916, front-mush-bitlis, van-hakkari, frontier-persia-van, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  russia-occupied-1917:
+    design: "e0bd1f02"
+    parts:
+      - [coast-hopa, coast-atina, coast-trabzon, coast-tirebolu, front-munzur-1917, van-hakkari, frontier-persia-van, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  transcaucasia-1918:
+    design: "306526fe"
+    parts:
+      - [crest-caucasus, coast-caspian-kuba, coast-absheron, coast-caspian-lenkoran, persia-russia-aras, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, coast-batum, coast-georgia]
+  armenia-1918:
+    design: "462e076b"
+    parts:
+      - [front-sardarabad, armenia-east]
+    over: [transcaucasia-1918, transcaucasia-may-1918, transcaucasia-aug-1918, transcaucasia-sep-1918]
+  ottoman-caucasus-1918-05:
+    design: "d836f100"
+    parts:
+      - [coast-batum, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, aras-ottoman, front-sardarabad, front-batum-1918]
+    over: [transcaucasia-1918, transcaucasia-may-1918, transcaucasia-aug-1918, transcaucasia-sep-1918]
+  ottoman-caucasus-1918-08:
+    design: "2777be3f"
+    parts:
+      - [coast-batum, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, aras-ottoman, front-sardarabad, front-batum-1918]
+      - [islam-army-strip, baku-line-august]
+    over: [transcaucasia-1918, transcaucasia-may-1918, transcaucasia-aug-1918, transcaucasia-sep-1918]
+  ottoman-caucasus-1918-09:
+    design: "712b4330"
+    parts:
+      - [coast-batum, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, aras-ottoman, front-sardarabad, front-batum-1918]
+      - [islam-army-strip, baku-north, coast-absheron, baku-south]
+    over: [transcaucasia-1918, transcaucasia-may-1918, transcaucasia-aug-1918, transcaucasia-sep-1918]
+  ottoman-sinai-1915:
+    design: "78ab610e"
+    parts:
+      - [sinai-west-1915, frontier-sinai-south, frontier-sinai-auja, frontier-sinai-rafa, coast-sinai-east, coast-sinai-romani]
+    over: [egypt-1914, egypt-sinai-1915, egypt-sinai-1916]
+  ottoman-sinai-1916:
+    design: "5c0d215d"
+    parts:
+      - [sinai-west-1916, frontier-sinai-south, frontier-sinai-auja, frontier-sinai-rafa, coast-sinai-east]
+    over: [egypt-1914, egypt-sinai-1915, egypt-sinai-1916]
+  sharifate-1916:
+    design: "4f69944f"
+    parts:
+      - [coast-hejaz-mecca, mecca-east-1916]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  sharifate-1917:
+    design: "3bed88d2"
+    parts:
+      - [coast-hejaz-mecca, coast-hejaz-north, hejaz-east-1917]
+    over:
+      [ottoman-1914, ottoman-nov-1914, ottoman-basra-1914, ottoman-amara-1915, ottoman-kut-1915,
+       ottoman-hanna-1915, ottoman-sannaiyat-1916, ottoman-hai-1916, ottoman-diyala-1917,
+       ottoman-beachheads-apr-1915, ottoman-beachheads-jun-1915, ottoman-beachheads-aug-1915,
+       ottoman-van-may-1915, ottoman-van-aug-1915, ottoman-arhavi-1916, ottoman-bayburt-1916,
+       ottoman-munzur-1917, ottoman-mecca-1916, ottoman-aqaba-1917, ottoman-ghazze-1917, ottoman-ramadi-1917,
+       ottoman-beersheba-1917, ottoman-mughar-1917, ottoman-jaffa-1917, ottoman-jordan-1918, ottoman-amman-1918,
+       ottoman-sharqat-1918, ottoman-armistice-1918]
+  # The stages: each is the outline of its base zone, by the same lines.
+  ottoman-nov-1914:
+    design: "0556394d"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-basra-1914:
+    design: "cc7da5bf"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-amara-1915:
+    design: "1e624b1b"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-kut-1915:
+    design: "2390371d"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-hanna-1915:
+    design: "0f1356c6"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-sannaiyat-1916:
+    design: "04fbb2b7"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-hai-1916:
+    design: "8f5514d7"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-diyala-1917:
+    design: "fb8a4259"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-beachheads-apr-1915:
+    design: "ab843da4"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-beachheads-jun-1915:
+    design: "dca9db5e"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-beachheads-aug-1915:
+    design: "135febce"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-van-may-1915:
+    design: "75d42b44"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-van-aug-1915:
+    design: "4d572705"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-arhavi-1916:
+    design: "bff2b493"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-bayburt-1916:
+    design: "d583bec0"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-munzur-1917:
+    design: "4703c92c"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-mecca-1916:
+    design: "e28bdbae"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-aqaba-1917:
+    design: "c41af2a4"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-ghazze-1917:
+    design: "9257e1aa"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-ramadi-1917:
+    design: "a101df6a"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-beersheba-1917:
+    design: "3fe3e5d4"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-mughar-1917:
+    design: "23d56c80"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-jaffa-1917:
+    design: "b23e60ca"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-jordan-1918:
+    design: "91a09530"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-amman-1918:
+    design: "0731ae52"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-sharqat-1918:
+    design: "99052f05"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  ottoman-armistice-1918:
+    design: "56ea8137"
+    parts:
+      - [bulgaria-ottoman, coast-thrace-anatolia, coast-tirebolu, coast-trabzon, coast-atina, coast-hopa, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, frontier-shatt, frontier-persia, frontier-persia-van, coast-gulf-fao, coast-gulf-khor, arabia-inner, edge-south-asir, coast-asir, coast-hejaz-mecca, coast-hejaz-north, frontier-sinai-south, frontier-sinai-auja, coast-rafa, frontier-sinai-rafa, coast-gaza-south, coast-gaza-north, coast-ashkelon, coast-jaffa, coast-arsuf, coast-caesarea, coast-lebanon, coast-aegean-anatolia]
+  egypt-sinai-1915:
+    design: "c1dc299f"
+    parts:
+      - [libya-egypt, sudan-chad, edge-south-sudan, sudan-eritrea, coast-egypt-red-sea, frontier-sinai-south, frontier-sinai-auja, frontier-sinai-rafa, coast-sinai-east, coast-sinai-romani, coast-nile-delta]
+  egypt-sinai-1916:
+    design: "d8012a18"
+    parts:
+      - [libya-egypt, sudan-chad, edge-south-sudan, sudan-eritrea, coast-egypt-red-sea, frontier-sinai-south, frontier-sinai-auja, frontier-sinai-rafa, coast-sinai-east, coast-sinai-romani, coast-nile-delta]
+  transcaucasia-may-1918:
+    design: "a1b95ad7"
+    parts:
+      - [crest-caucasus, coast-caspian-kuba, coast-absheron, coast-caspian-lenkoran, persia-russia-aras, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, coast-batum, coast-georgia]
+  transcaucasia-aug-1918:
+    design: "af381be8"
+    parts:
+      - [crest-caucasus, coast-caspian-kuba, coast-absheron, coast-caspian-lenkoran, persia-russia-aras, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, coast-batum, coast-georgia]
+  transcaucasia-sep-1918:
+    design: "af77aeb2"
+    parts:
+      - [crest-caucasus, coast-caspian-kuba, coast-absheron, coast-caspian-lenkoran, persia-russia-aras, frontier-caucasus-coast, frontier-caucasus-road, frontier-caucasus-kaghyzman, frontier-caucasus-ararat, coast-batum, coast-georgia]
+  armenia-summer-1918:
+    design: "e7fab819"
+    parts:
+      - [front-sardarabad, armenia-east]
+    over: [transcaucasia-1918, transcaucasia-may-1918, transcaucasia-aug-1918, transcaucasia-sep-1918]

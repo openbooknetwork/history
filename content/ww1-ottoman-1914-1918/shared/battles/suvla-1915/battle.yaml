@@ -1,0 +1,19 @@
+lnglat: [26.2283, 40.3053]
+name: "Landing at Suvla Bay"
+date: "6 – 15 August 1915"
+result: "Ottoman victory: the British hold the shore and the plain, and the hills stay Ottoman"
+source: https://en.wikipedia.org/wiki/Landing_at_Suvla_Bay
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "British Empire"
+    color: britain
+    commanders: ["Frederick Stopford"]
+    strength: "Roughly 20,000 men by 7 August*"
+    casualties: "About 1,700 in the first 24 hours*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Wilhelm Willmer", "Mustafa Kemal"]
+    strength: "At first about 1,500 men, or about 3,000*"

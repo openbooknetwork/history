@@ -1,0 +1,19 @@
+lnglat: [43.946, 40.093]
+name: "Battle of Sardarabad"
+date: "21 – 29 May 1918"
+result: "The Ottoman advance is stopped before Yerevan"
+source: "https://en.wikipedia.org/wiki/Battle_of_Sardarabad"
+default_language: en
+images: [armenian-volunteers-1918]
+families:
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+  armenia: { color: "#e08a1e", color_dark: "#ffc06a" }
+sides:
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Vehip Pasha", "Kazım Karabekir", "Zihni Bey"]
+    strength: "One battalion at Sardarabad on 21 May*"
+  - name: "Armenians"
+    color: armenia
+    commanders: []
+    strength: "600 foot and 250 horse at Sardarabad on 21 May; 2,000 foot, 200 horse and 6 guns on 26 May*"

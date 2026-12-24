@@ -1,0 +1,34 @@
+lnglat:
+- 42.573
+- 40.338
+name: "Battle of Sarikamish"
+date: "22 December 1914 – 17 January 1915"
+result: "Russian victory"
+source: "https://en.wikipedia.org/wiki/Battle_of_Sarikamish"
+default_language: "en"
+families:
+  ottoman:
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+  russia:
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+images:
+- "sarikamish-russian-trenches"
+sides:
+- name: "Ottoman Third Army"
+  color: "ottoman"
+  commanders:
+  - "Enver Pasha"
+  - "Hafız Hakkı Pasha"
+  - "İhsan Pasha"
+  strength: "About 75,000 to 118,000*"
+  casualties: "About 53,000 dead and 7,000 prisoners, or 70,000 lost*"
+- name: "Russian Caucasus Army"
+  color: "russia"
+  commanders:
+  - "Alexander Myshlayevsky"
+  - "Georgy Bergmann"
+  - "Nikolai Yudenich"
+  strength: "From under 50,000 to 64,000*"
+  casualties: "About 20,000 to 32,000*"

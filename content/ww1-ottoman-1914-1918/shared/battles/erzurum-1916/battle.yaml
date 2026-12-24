@@ -1,0 +1,21 @@
+lnglat: [41.27, 39.9]
+name: "Erzurum offensive"
+date: "10 January – 16 February 1916"
+result: "Russian victory: the Ottoman Third Army gives up Erzurum"
+source: https://en.wikipedia.org/wiki/Erzurum_offensive
+default_language: en
+images: [nikolai-yudenich-1916]
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Russian Caucasus Army"
+    color: russia
+    commanders: ["Nikolai Yudenich"]
+    strength: "Over 120,000 infantry and 263 guns in February*"
+    casualties: "14,450, about 17,000, or about 40,000 with the pursuit*"
+  - name: "Ottoman Third Army"
+    color: ottoman
+    commanders: ["Mahmud Kamil Pasha", "Abdülkerim Pasha"]
+    strength: "About 39,000 in February*"
+    casualties: "About 35,500*"

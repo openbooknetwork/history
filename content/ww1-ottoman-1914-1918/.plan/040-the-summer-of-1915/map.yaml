@@ -1,0 +1,241 @@
+# map.yaml of section 040: the cartographer and the map auditor read it. By page id.
+krithia-in-summer:
+  bbox: [26.13, 40.03, 26.32, 40.14]
+  zones: [ottoman-beachheads-apr-1915, britain-gallipoli-1915-04, greece-1914]
+  markers:
+    krithia-june-1915:
+      name: "Krithia"
+      what: "the village three attacks do not reach; north of the front, in the ottoman colour"
+      note: "Never taken, and in ruins by the summer of 1915"
+      basis: sourced
+      why: "040.8 and 040.17: Krithia stays Ottoman, and the Allied line stops about 1,200 metres south of it."
+      rank: 2
+    achi-baba-june-1915:
+      name: "Achi Baba"
+      what: "the hill behind Krithia, the aim of the attack of May; in the ottoman colour"
+      note: "The aim of the attack of 6 May 1915, not reached"
+      basis: sourced
+      why: "040.1 and 040.3."
+    gully-ravine:
+      name: "Gully Ravine"
+      what: "the ravine beside the Aegean coast, west of Krithia; the Wikipedia article on its battle has 40.078 N
+            26.189 E"
+      note: "The British go forward here on 28 June 1915"
+      basis: sourced
+      why: "040.14 and 040.15."
+    kereves-dere:
+      name: "Kereves Dere"
+      what: "the valley at the eastern end of the front, by the straits, where the French attack"
+      note: "The French take trenches here from 21 June 1915"
+      basis: sourced
+      why: "040.13."
+  unmarked:
+    the Haricot redoubt: "a work above Kereves Dere, a few hundred metres from that marker; the text names it alone"
+
+manzikert-and-kara-killisse:
+  bbox: [41.5, 38.4, 44.2, 40.2]
+  zones: [ottoman-van-may-1915, russia-1914, russia-occupied-1915-05, persia-1914]
+  routes:
+    - id: oganovsky-1915-kop
+      family: russia
+      stations: ["Manzikert", "Kop"]
+      passage: "Çakmak, section on the battle of Malazgirt, 11 July 1915"
+      basis: reconstruction
+      why: >-
+        Çakmak has the 66th Division take Kop on 16 July. That it set out from the ground round Manzikert is inferred
+        from the Russian front of early July in Korsun's book of 1946, from Manzikert to Ahlat. The columns sent on
+        towards Mush and Bitlis are not drawn.
+    - id: abdulkerim-1915-pursuit
+      family: ottoman
+      stations: ["Kop", "Manzikert", "Tutak", "Kara Killisse"]
+      passage: "Çakmak, sections on Abdülkerim Pasha's attack of 22 July 1915 and on the pursuit"
+      basis: reconstruction
+      why: >-
+        Çakmak gives the fight at Kop, the entry into Manzikert on the night of 25 July and Kara Killisse on 3 August,
+        with the corps moving north on both sides of the Murat river. Tutak lies on that river between the two towns,
+        and the line through it is inferred.
+    - id: baratov-1915-flank
+      family: russia
+      stations: ["Dayar", "the Klych-Gyaduk pass", "Tutak", "Manzikert"]
+      passage: "Maslovsky, chapter 8, and Çakmak, section on the battle of Kılıçgedik"
+      basis: reconstruction
+      why: >-
+        Maslovsky has the force leave Dayar, and both have the pass and Tutak taken on the evening of 7 August; Çakmak
+        has the Russians in Manzikert on 11 August. Two columns, one for the pass and one for Tutak, are drawn as one
+        line, and the way from Tutak to Manzikert is inferred.
+  markers:
+    manzikert-july-1915:
+      name: "Manzikert"
+      what: "the town that changes hands twice; the Wikipedia article on the battle has 39.148 N 42.544 E"
+      note: "Ottoman from 25 July, Russian again in mid-August 1915"
+      basis: sourced
+      why: "040.23 and 040.30. The day in August is disputed, so the note gives the middle of the month."
+    kop-1915:
+      name: "Kop"
+      what: "where Abdülkerim falls on the Russian right; at Bulanık of today, north-west of Lake Van"
+      note: "The Russian right is struck here from 22 July 1915"
+      basis: reconstruction
+      why: >-
+        040.22 has the attack fall near Kop, and names.yaml has it north-west of Lake Van. Bulanık is inferred from
+        Çakmak, who has a regiment go from Manzikert to Bulanık and join the force that stood at Kop.
+    kara-killisse:
+      name: "Kara Killisse"
+      what: "the town of today's Ağrı, the northern end of the Ottoman pursuit; in the ottoman colour"
+      note: "Reached by the Ottoman pursuit, 3 August 1915"
+      basis: sourced
+      why: "040.25: Çakmak gives the day and writes the modern name."
+    lake-van-july-1915:
+      name: "Lake Van"
+      what: "the lake south-east of the fighting; a label on the water, with no note"
+      basis: sourced
+      why: "040.18 and 040.19 place the corps and its attack by the lake."
+  unmarked:
+    Mush: "the aim of one Russian column, which the text only passes through"
+    Bitlis: "the aim of another column, passed through"
+    Dayar: "the start of the route baratov-1915-flank, which shows it"
+    the Klych-Gyaduk pass: "a station of the route baratov-1915-flank, which shows it"
+    Tutak: "a station of two routes, which show it"
+    Erzurum: "the front the IX Corps comes from, west of the frame"
+    Tiflis: "the headquarters Yudenich leaves in the dark, far north of the frame"
+    Adilcevaz: "the end of the Russian line of 13 August, named in passing"
+
+sari-bair:
+  bbox: [26.24, 40.2, 26.36, 40.29]
+  zones: [ottoman-beachheads-jun-1915, britain-gallipoli-1915-06, greece-1914]
+  markers:
+    chunuk-bair-august-1915:
+      name: "Chunuk Bair"
+      what: "the height the right column is to take; the Wikipedia article on its battle has 40.252 N 26.309 E"
+      note: "The right column's goal, almost empty on 6 August 1915"
+      basis: sourced
+      why: "040.33 for the plan, 040.36 for the empty ridge."
+      rank: 2
+    hill-971-august-1915:
+      name: "Hill 971"
+      what: "the top of the ridge, north-east of Chunuk Bair, the goal of the left column"
+      note: "The goal of the left column on 6 August 1915"
+      basis: sourced
+      why: "040.33."
+    lone-pine-august-1915:
+      name: "Lone Pine"
+      what: "the Ottoman trenches on 400 Plateau, where the feint is to fall; just outside the Anzac line"
+      note: "The Australian feint is planned here for 6 August 1915"
+      basis: sourced
+      why: "040.36 and 040.38."
+    the-nek-august-1915:
+      name: "the Nek"
+      what: "the narrow neck of land before Baby 700, at the head of the Anzac line; held by the 19th Division"
+      note: "Held by Mustafa Kemal's 19th Division, 6 August 1915"
+      basis: sourced
+      why: "040.36."
+    anzac-august-1915:
+      name: "Anzac Cove"
+      what: "the beach behind the Anzac line, where the fresh troops land; in the britain colour"
+      note: "Fresh troops land by night before 6 August 1915"
+      basis: sourced
+      why: "040.34."
+      rank: 2
+  unmarked:
+    Sari Bair: "the ridge itself, which Chunuk Bair and Hill 971 mark"
+    Hill Q: "between Chunuk Bair and Hill 971 on the same ridge; the phase pages turn on it"
+    Gaba Tepe: "the southern end of the Ottoman line, named in passing"
+    400 Plateau: "Lone Pine stands on it and carries the marker"
+    Baby 700: "beside the Nek, which carries the marker"
+    Boghali: "where the reserve stood, named in passing"
+
+suvla-bay:
+  bbox: [26.17, 40.25, 26.37, 40.37]
+  zones: [ottoman-beachheads-jun-1915, britain-gallipoli-1915-06, greece-1914]
+  routes:
+    - id: ottoman-1915-bulair-suvla
+      family: ottoman
+      stations: ["Bulair", "Anafarta", "Tekke Tepe"]
+      passage: "Liman von Sanders, Five Years in Turkey, second part of the Dardanelles campaign, pp. 84 to 86"
+      basis: reconstruction
+      why: >-
+        Liman has the 7th and 12th Divisions come from the upper Saros Gulf and gather in the direction of Anafarta;
+        Aspinall-Oglander has the Ottomans come over Tekke Tepe at dawn on 9 August. The road between is inferred. The
+        line enters the frame from the north-east.
+  markers:
+    suvla-beaches:
+      name: "Suvla Bay"
+      what: "the beach south of the bay, where the first four battalions land; in the britain colour"
+      note: "The British IX Corps lands from the night of 6 August 1915"
+      basis: sourced
+      why: "040.58."
+      rank: 2
+    tekke-tepe:
+      name: "Tekke Tepe"
+      what: "the hill east of the plain, lost by less than half an hour; in the ottoman colour"
+      note: "The Ottomans reach the top first, dawn of 9 August 1915"
+      basis: sourced
+      why: "040.64."
+    kiretch-tepe:
+      name: "Kiretch Tepe"
+      what: "the long ridge along the coast north of the bay; in the ottoman colour"
+      note: "A British attack is driven back, 15–16 August 1915"
+      basis: sourced
+      why: "040.65."
+    scimitar-hill:
+      name: "Scimitar Hill"
+      what: >-
+        the low hill at the eastern edge of the plain, east of the Salt Lake, in the ottoman colour. The point of the
+        Wikipedia article, 40.303 N 26.230 E, lies too far west
+      note: "The last large British attack fails, 21 August 1915"
+      basis: sourced
+      why: "040.67; the place east of the plain follows the zone design for August."
+  unmarked:
+    Bulair: "far outside the frame, where the route ottoman-1915-bulair-suvla starts"
+    Chunuk Bair: "the page before marks it, and this page names it in half a sentence at most"
+    Azmak Dere: "the stream across the plain; named for the attack of 9 August alone"
+    Anafarta: "a station of the route, which shows it"
+
+townshend-takes-kut:
+  bbox: [45.55, 32.1, 46.95, 32.95]
+  zones: [ottoman-amara-1915, britain-iraq-1915-06, persia-1914]
+  routes:
+    - id: townshend-1915-kut
+      family: britain
+      stations: ["Ali Gharbi", "Sheikh Saad", "the Northern Redoubt", "Kut"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 1, chapter XII; Townshend, The Battle of Kut-al-Amara"
+      basis: reconstruction
+      why: >-
+        Townshend gives the way up the river by Ali Gharbi and Sheikh Saad, and Moberly the turn round the northern end
+        of the lines, the Northern Redoubt and Kut. The line follows the Tigris and then bends north of the marshes;
+        its course between the places is inferred.
+    - id: nureddin-1915-retreat
+      family: ottoman
+      stations: ["Es Sinn", "Kut", "Ctesiphon"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 1, chapter XII, the pursuit"
+      basis: reconstruction
+      why: >-
+        Moberly has the force in full retreat up the Tigris towards Baghdad, and by 3 October at Ctesiphon. The line
+        follows the river and leaves the frame in the north-west.
+  markers:
+    es-sinn:
+      name: "Es Sinn"
+      what: >-
+        the Ottoman lines across the Tigris, about 11 km north-east of Kut; the card's swords stand on it and this
+        marker waits under them; in the ottoman colour
+      note: "Nureddin's lines, left in the night of 28 September 1915"
+      basis: sourced
+      why: "040.70 for the place, 040.80 for the night."
+    kut-september-1915:
+      name: "Kut"
+      what: "the town in the bend of the Tigris; in the britain colour"
+      note: "The British enter on 29 September 1915"
+      basis: sourced
+      why: "040.81."
+      rank: 2
+    ali-gharbi:
+      name: "Ali Gharbi"
+      what: "the town down the Tigris where the British force gathered; in the britain colour"
+      note: "Townshend's force gathers here, September 1915"
+      basis: sourced
+      why: "Moberly, chapter XII, and Townshend's order of 11 September given there: no claim names the town."
+  unmarked:
+    the Northern Redoubt: "a part of the lines at Es Sinn, on the route townshend-1915-kut"
+    Sheikh Saad: "a station of the route townshend-1915-kut, passed through"
+    the Tigris: "the river the base map shows, which both routes follow"
+    Ctesiphon: "the end of the retreat, outside the frame; the next section tells it"
+    Baghdad: "the direction of the retreat, outside the frame"

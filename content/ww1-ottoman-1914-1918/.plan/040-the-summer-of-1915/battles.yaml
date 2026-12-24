@@ -1,0 +1,97 @@
+# battles.yaml of section 040: the battle agents and the fact checker read it.
+- id: third-krithia-1915
+  page: krithia-in-summer
+  phases: false
+  name: "Third Battle of Krithia"
+  date: "4 June 1915"
+  site: "the trenches south of Krithia"
+  sides:
+    - name: "Allies"
+      family: britain
+      commanders: ["Ian Hamilton"]
+      strength: "About 30,000 men, some 20,000 of them in the first fighting (Aspinall-Oglander)"
+      strength_claims: ["040.4"]
+      forces:
+        - name: "British VIII Corps"
+          family: britain
+          commanders: ["Aylmer Hunter-Weston"]
+          casualties: "About 4,500 (Aspinall-Oglander); over 4,000 (Bean)"
+          casualties_claims: ["040.9"]
+        - name: "French corps"
+          family: france
+          commanders: ["Henri Gouraud"]
+          casualties: "About 2,000 (Aspinall-Oglander)"
+          casualties_claims: ["040.9"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Erich Weber", "Halil Sami Bey"]
+      strength: "About 25,000 to 28,000 rifles with 86 guns (Aspinall-Oglander)"
+      strength_claims: ["040.5"]
+      casualties: "9,000, or up to 10,000 (Turkish accounts in Aspinall-Oglander)"
+      casualties_claims: ["040.10"]
+  outcome: "Ottoman victory: the British gain a few hundred metres, and Krithia stays Ottoman"
+- id: manzikert-1915
+  page: manzikert-and-kara-killisse
+  phases: false
+  name: "Battle of Manzikert"
+  date: "11 – 26 July 1915"
+  site: "Manzikert"
+  sides:
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Abdülkerim Pasha"]
+      strength: "26,578 men with 67 guns (Çakmak); up to 89 battalions (Korsun)"
+      strength_claims: ["040.21"]
+    - name: "Russian Empire"
+      family: russia
+      commanders: ["Pyotr Oganovsky"]
+      strength: "32 battalions and 114 squadrons with 94 guns (Çakmak)"
+      strength_claims: ["040.21"]
+      casualties: "About 10,000 (Çakmak); 6,000 (Larcher)"
+      casualties_claims: ["040.24"]
+  outcome: "Ottoman victory: the Russians leave Manzikert and go back north"
+- id: sari-bair-1915
+  page: sari-bair
+  phases: true
+- id: suvla-1915
+  page: suvla-bay
+  phases: false
+  name: "Landing at Suvla Bay"
+  date: "6 – 15 August 1915"
+  site: "Suvla Bay"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Frederick Stopford"]
+      strength: "Roughly 20,000 men by 7 August (Bean)"
+      strength_claims: ["040.61"]
+      casualties: "About 1,700 in the first 24 hours (Aspinall-Oglander)"
+      casualties_claims: ["040.61"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Wilhelm Willmer", "Mustafa Kemal"]
+      strength: "At first about 1,500 men (Wikipedia) or about 3,000 (Bean)"
+      strength_claims: ["040.60"]
+  outcome: "Ottoman victory: the British hold the shore and the plain, and the hills stay Ottoman"
+- id: es-sinn-1915
+  page: townshend-takes-kut
+  phases: false
+  name: "Battle of Es Sinn"
+  date: "28 September 1915"
+  site: "Es Sinn"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Charles Townshend", "Walter Delamain"]
+      strength: "Nearly 11,000 men with 28 guns (Moberly)"
+      strength_claims: ["040.73"]
+      casualties: "1,233, only 94 of them killed, from 26 to 28 September (Moberly); 1,229 (Townshend)"
+      casualties_claims: ["040.82"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Nureddin Pasha"]
+      strength: "No more than 6,000 infantry (Moberly); 9,000 or 10,000 men (Townshend)"
+      strength_claims: ["040.72"]
+      casualties: "Some 4,000 (Moberly); 1,700 killed and wounded and 1,289 prisoners (Townshend)"
+      casualties_claims: ["040.83"]
+  outcome: "British victory: Kut is entered on 29 September, and the Ottoman force gets away"

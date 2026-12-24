@@ -1,0 +1,38 @@
+# Written by content/ww1-ottoman-1914-1918/.plans/sari-bair-1915.mjs. Change it there and run it again.
+title: "Sari Bair: the Night March"
+date: "6 – 7 August 1915"
+when: 1915-08-06
+zones: []
+routes: []
+sources:
+  - "C. F. Aspinall-Oglander, Military Operations: Gallipoli, vol. 2 (1932)"
+  - "C. E. W. Bean, The Story of ANZAC, vol. 2 (1924)"
+  - "Hans Kannengiesser, The Campaign in Gallipoli"
+bbox: [26.279, 40.2255, 26.329, 40.2695]
+emblem:
+  kind: battle-plan
+  water:
+    - {area: [[26.2486, 40.2795], [26.2555, 40.2751], [26.263, 40.2699], [26.2692, 40.2646], [26.2743, 40.2593], [26.2774, 40.2554], [26.2802, 40.2514], [26.2811, 40.2497], [26.2818, 40.2472], [26.282, 40.2437], [26.2813, 40.2416], [26.2792, 40.2397], [26.2785, 40.2394], [26.2777, 40.2395], [26.2769, 40.2394], [26.2766, 40.239], [26.2773, 40.2362], [26.2773, 40.2351], [26.2763, 40.2339], [26.276, 40.2331], [26.2759, 40.2323], [26.2764, 40.2313], [26.2765, 40.2295], [26.2788, 40.223], [26.2789, 40.2193], [26.2785, 40.2158], [26.2768, 40.2137], [26.2743, 40.2111], [26.273, 40.2089], [26.268, 40.2071], [26.2687, 40.2044], [26.2712, 40.1992], [26.2714, 40.1963], [26.2705, 40.1928], [26.2671, 40.1907], [26.2629, 40.1847], [26.2614, 40.1815], [26.2524, 40.1731], [26.2422, 40.16], [26.18, 40.16], [26.18, 40.2795]], id: aegean, name: The Aegean Sea}
+  units:
+    - {side: britain, type: infantry, at: [26.2852, 40.2299], width: 600, depth: 160, facing: 95, id: 1st-australian-division, name: '1st Australian Division, in the front trenches of Lone Pine'}
+    - {side: britain, type: cavalry, at: [26.2866, 40.2408], width: 300, depth: 150, facing: 50, id: 3rd-light-horse-brigade, name: '3rd Australian Light Horse Brigade, on foot, back in its trenches opposite the Nek'}
+    - {side: britain, type: infantry, at: [26.30378, 40.25155], width: 340, depth: 160, facing: 85, id: new-zealand-infantry-brigade, name: 'New Zealand Infantry Brigade under Johnston, at the Apex'}
+    - {side: britain, type: infantry, at: [26.2965, 40.267], width: 520, depth: 170, facing: 60, id: 4th-australian-brigade, name: '4th Australian Brigade under Monash, on Damakjelik Spur'}
+    - {side: britain, type: irregular, at: [26.3015, 40.2597], width: 460, depth: 170, facing: 100, id: 29th-indian-brigade, name: 29th Indian Brigade under Cox}
+    - {side: ottoman, type: infantry, at: [26.292, 40.2278], width: 650, depth: 160, facing: 275, id: 16th-division, name: 'Ottoman 16th Division, facing the Australians at Lone Pine'}
+    - {side: ottoman, type: infantry, at: [26.2966, 40.2312], width: 420, depth: 160, facing: 268, id: 5th-division-reserve, name: 'Two regiments of the Ottoman 5th Division, sent to Lone Pine'}
+    - {side: ottoman, type: infantry, at: [26.2948, 40.2398], width: 900, depth: 170, facing: 270, id: 19th-division, name: 'Ottoman 19th Division under Mustafa Kemal, from the Nek southward'}
+    - {side: ottoman, type: irregular, at: [26.2998, 40.247], width: 260, depth: 150, facing: 300, id: foothill-battalions, name: What is left of the two Ottoman battalions of the foothills}
+    - {side: ottoman, type: infantry, at: [26.31027, 40.24902], width: 420, depth: 160, facing: 311, id: 9th-division, name: 'Two regiments of the Ottoman 9th Division under Kannengiesser, on Chunuk Bair'}
+    - {side: ottoman, type: infantry, at: [26.31267, 40.25389], width: 260, depth: 150, facing: 311, id: 19th-division-reserve, name: 'Mustafa Kemal’s reserve: one battalion and two companies, a thin line'}
+    - {side: ottoman, type: infantry, at: [26.31796, 40.25719], width: 560, depth: 160, facing: 326, id: 4th-division, name: Ottoman 4th Division under Cemil Bey}
+  arrows:
+    - {side: ottoman, path: [[26.329, 40.2365], [26.318, 40.2348], [26.306, 40.2322], [26.299, 40.2315]], width: 90, id: 5th-division-reserve, name: 'The Ottoman reserve goes from near Boghali to Lone Pine, evening of 6 August'}
+    - {side: ottoman, path: [[26.3205, 40.225], [26.3228, 40.233], [26.3205, 40.243], [26.31143, 40.24825]], width: 100, id: 9th-division, name: 'Two regiments of the 9th Division come from the south, morning of 7 August'}
+    - {side: britain, path: [[26.2806, 40.2282], [26.2835, 40.2296], [26.2874, 40.2288], [26.2902, 40.2288]], width: 80, id: 1st-australian-division, name: 'The Australians attack Lone Pine, 5.30 p.m. on 6 August'}
+    - {side: britain, path: [[26.2838, 40.2452], [26.2853, 40.25], [26.2935, 40.2515], [26.302, 40.251]], width: 90, id: new-zealand-infantry-brigade, name: Johnston’s column climbs Rhododendron Spur in the night of 6 to 7 August}
+    - {side: britain, path: [[26.2826, 40.247], [26.2822, 40.2545], [26.2835, 40.261], [26.2895, 40.2636], [26.2938, 40.2655]], width: 90, id: 4th-australian-brigade, name: 'Cox’s column goes north through a narrow gap, then inland, in the same night'}
+    - {side: britain, path: [[26.2877, 40.2413], [26.293, 40.2426]], width: 60, id: 3rd-light-horse-brigade, name: 'The light horse charge at the Nek, 4.30 a.m. on 7 August'}
+  clashes:
+    - {at: [26.30597, 40.25141], size: 150}
+markers: [sari-bair-the-night-march-johnston, sari-bair-the-night-march-cox, sari-bair-the-night-march-foothills, sari-bair-the-night-march-mustafa-kemal]

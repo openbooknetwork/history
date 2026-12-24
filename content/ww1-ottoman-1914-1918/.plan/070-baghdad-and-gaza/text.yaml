@@ -1,0 +1,111 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "February to July 1917"
+  opens: "On the Tigris the Ottoman Sixth Army under Halil Pasha holds Kut, where Townshend's force surrendered in April 1916, and the lines of Sannaiyat below it; the British hold the lower Tigris, the south bank up to the Shumran bend, and Basra. In Sinai the Egyptian Expeditionary Force under Murray has crossed the desert and taken Rafa on 9 January 1917, and stands at the edge of Palestine. In the Hejaz the Arab Revolt, begun in June 1916, holds Mecca and the coast, while Medina is still Ottoman. The reader has met Halil, Goltz, Enver, Cemal, Kress von Kressenstein, Murray, Chetwode, Chauvel and Feisal."
+  introduces: ["Stanley Maude", "Kazım Karabekir", "O. A. Reid", "Charles Dobell", "Major Tiller", "Edmund Allenby", "Sharif Nasir", "Auda Abu Tayi", "T. E. Lawrence", "the Howeitat", "the Shumran bend", "the Hai", "Bawi", "Samarra", "Istabulat", "Tikrit", "Mosul", "Ali Muntar", "the Wadi Ghazze", "Hareira", "Mansura", "Sheikh Abbas", "Wejh", "the Wadi Sirhan", "Ma'an", "Abu el Lissal", "Aqaba"]
+  hands_on: "The British hold Iraq up to Samarra on the Tigris; the Ottoman XVIII Corps is at Tikrit, and the Ottoman headquarters in Iraq is at Mosul. In Palestine the Ottoman army holds the line from Gaza towards Beersheba, twice attacked and twice held, and the British are dug in before it. Murray gives way to Allenby. The Arab Revolt has Aqaba as its base, and Medina and the Hejaz railway are still Ottoman. Open: how the British will get past Gaza, and what the empire will do about Baghdad."
+  left_out:
+    - { event: "The 9,000 Ottoman prisoners said to have been taken at the fall of Baghdad (070.36)", why: "the claim is ruled drop: no other work searched gives the number" }
+    - { event: "The 18,000 British casualties of the whole Samarra offensive (in 070.40)", why: "Wikipedia alone gives it, and far over the counts of the official history; the page gives the offensive a line" }
+pages:
+  the-tigris-crossed:
+    account: "In a line that looks back: since 14 December 1916, when it crossed the Hai without a fight, Maude's force of about 50,000 has cleared the south bank round Kut bit by bit, for 8,524 casualties by 4 February. The Ottoman XVIII Corps under Kazım Karabekir now holds the north bank from Sannaiyat to the Shumran bend, with far fewer men. Maude means to strike both ends of this line at once. At Sannaiyat an attack fails on 17 February; on 22 February the 7th Division takes and holds the first two lines there, at a cost of 1,332 men. That draws the Ottoman reserves downstream, away from the bend. At about 5.30 a.m. on 23 February three battalions start to cross the Tigris in the Shumran bend in pontoons, at three ferries. The first ferry surprises the sentries; the other two lose so many rowers that the men left there go over by the first. By 4.30 p.m. a bridge of 295 yards is ready, and the infantry of the 14th Division is over before midnight. The crossing costs about 350 men, some 200 of them rowers. That night the corps commander tells Halil that he cannot stop the British any longer, and Halil orders the retreat. On 24 February the Ottoman army leaves Kut. Its rear guard at the north-west corner of the bend stops the British cavalry that tries to ride round it, and the main body gets away up the river. British gunboats anchor off Kut that evening, and the town is found empty and in ruins. About 4,000 prisoners are taken from 23 to 27 February. What changed: the British have Kut and the river, and the road to Baghdad is open, but the Ottoman corps is not destroyed. The page tells the whole battle. The text links Kut, whose marker waits under the battle card."
+    files:
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210668-2015.210668.The-Campaign-djvu.txt.txt", read: "Chapter XXXI, The Battle of Kut al Amara, 1917 (concluded); for the look back, chapter XXIX and the end of XXX" }
+      - { file: ".references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-mesopotamian-front.txt", read: "The Fall of Baghdad on 11 March 1917" }
+      - { file: ".references/archive.org-download-DTIC-ADA589751-DTIC-ADA589751-djvu.txt.txt", read: "the advance from December 1916 to Kut, from line 1500" }
+    passages: ["Moberly, The Campaign in Mesopotamia, vol. 3, ch. XXXI"]
+    disputes:
+      - { claim: "070.20", how: "the body gives Maude's own estimate, about 10,300 rifles, 500 sabres and 91 guns, as his; a note may add that another account has the British five to one. The 17,000 of the Wikipedia article is left out" }
+      - { claim: "070.15", how: "the body has the Ottoman army leave Kut on 24 February; a note says that one account has the British in Kut on 23 February" }
+      - { claim: "070.17", how: "the body has the gunboats off Kut on the evening of 24 February and the town found empty; a note gives the two times for the raising of the flag" }
+      - { claim: "070.18", how: "the body gives about 4,000 prisoners; a note says that Maude first reported 4,500" }
+      - { claim: "070.8", how: "the shift of the Ottoman reserves is told as an officer of Halil's staff gives it" }
+    sources:
+      - "F. J. Moberly, The Campaign in Mesopotamia, vol. 3 (1925), ch. XXIX to XXXI."
+      - "Christoph Herzog, \"Mesopotamian Front\", in 1914-1918-online. International Encyclopedia of the First World War."
+      - "Michael Andrew Kappelmann, Parallel Campaigns: The British in Mesopotamia (master's thesis, 2013)."
+    images:
+      - { name: maude-1917, shows: "General Stanley Maude, a portrait", "on": "card second-kut-1917" }
+      - { name: tigris-pontoon-bridge-1917, shows: "the pontoon bridge or the pontoons on the Tigris at the Shumran bend, February 1917" }
+  baghdad-falls:
+    account: "After Kut Halil does not believe that he can hold Baghdad and has prepared no defence. Enver orders him to hold the city stubbornly and to join with the XIII Corps from Persia, but on 9 March the head of that corps is only at Karind, inside Persia. The XVIII Corps, about 9,000 rifles, faces more than 41,000 on two lines: the Diyala, which joins the Tigris below Baghdad, and the right bank of the Tigris. A first British try to cross the Diyala, in the night of 7 to 8 March, fails: the men in the first three pontoons are all hit. On 8 March Maude sends the Cavalry Division, with the 7th Division behind it, over a boat bridge at Bawi to go up the right bank. In the night of 8 to 9 March about a hundred men of the 6th Loyal North Lancashire get over the Diyala under Captain O. A. Reid, are cut off, and hold out until help comes the next night; Reid receives the Victoria Cross. The march on the right bank meets stubborn fighting on 9 March, with 768 British casualties, and it draws two-thirds of the Ottoman 51st Division over the Tigris. So the 13th Division crosses the Diyala at 4 a.m. on 10 March almost unopposed. A sandstorm hides the armies all that day, and the Ottoman corps commander believes, wrongly, that he is being surrounded. That evening Halil wants to fight, his commanders are all against it, and the order to retreat goes out at 8 p.m. British troops are at the railway station just before 6 a.m. on 11 March and enter the city without a fight; between the two armies there has been plundering. Maude lands in the afternoon. The Ottoman headquarters in Iraq moves to Mosul. In a line: the British go on north, fight at Istabulat on 21 and 22 April and reach the railway station of Samarra on 23 April, the end of the one finished stretch of the Baghdad railway in Iraq; the Ottoman corps goes back to Tikrit. The page tells the whole battle. The text links Baghdad, whose marker waits under the battle card."
+    files:
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210668-2015.210668.The-Campaign-djvu.txt.txt", read: "Chapter XXXIII, The Occupation of Baghdad; for Samarra, chapter XXXVI" }
+      - { file: ".references/web.archive.org-web-2021id-https-encyclopedia.1914-1918-online.net-article-mesopotamian-front.txt", read: "The Fall of Baghdad on 11 March 1917" }
+      - { file: ".references/archive.org-download-DTIC-ADA589751-DTIC-ADA589751-djvu.txt.txt", read: "the capture of Baghdad and the advance after it, from line 1523" }
+    passages: ["Moberly, The Campaign in Mesopotamia, vol. 3, ch. XXXIII and XXXVI"]
+    disputes:
+      - { claim: "070.35", how: "the body and the card give the counts of the official history for 10 March; the 25,000 and 70,000 of the Wikipedia article are left out" }
+      - { claim: "070.39", how: "the text says that Maude wanted to help the Russians reach the Tigris and to take the end of the railway; a note adds that another account has the aim as keeping the two Ottoman corps apart" }
+      - { claim: "070.27", how: "the move over the bridge at Bawi stands on 8 March; the later day of the Wikipedia article is left out" }
+      - { claim: "070.40", how: "where the losses at Istabulat are told, the body gives the official history's 2,228 British and over 3,700 Ottoman for its own days; the 18,000 of the Wikipedia article is left out" }
+    sources:
+      - "F. J. Moberly, The Campaign in Mesopotamia, vol. 3 (1925), ch. XXXIII, XXXV and XXXVI."
+      - "Christoph Herzog, \"Mesopotamian Front\", in 1914-1918-online. International Encyclopedia of the First World War."
+      - "Michael Andrew Kappelmann, Parallel Campaigns: The British in Mesopotamia (master's thesis, 2013)."
+    images:
+      - { name: baghdad-british-entry-1917, shows: "British or Indian troops coming into Baghdad, March 1917", "on": "card baghdad-1917" }
+      - { name: diyala-crossing-1917, shows: "the Diyala near its mouth, where the British crossed in March 1917" }
+  first-gaza:
+    account: "Murray gives Dobell and his Eastern Force the task: take Gaza and its garrison by a sudden blow, before help can come. The infantry is to attack from the south, while the mounted troops ride round the town and close it off. The garrison is about 4,000, nearly twice what Chetwode, who leads the attack, has reckoned with, and more Ottoman troops stand to the north and east under Kress von Kressenstein. At dawn on 26 March a thick fog lies over the Wadi Ghazze. It hides the mounted troops, who close Gaza from the east and north as far as the sea by late morning and capture the commander of the Ottoman 53rd Division on the road. It also holds back the infantry, whose attack starts only near midday. The British 53rd Division, with a brigade of the 54th, gets into the trenches of Ali Muntar at 3.50 p.m. and has the whole height by about 6.30 p.m., while Australians and New Zealanders come into the town from the north and east. But at 6.10 p.m., before the news of Ali Muntar has reached him, Chetwode, with Dobell's approval, orders the mounted troops back: Ottoman columns are on the way, and the horses have had no water all day. The garrison thinks itself beaten that night and calls for help, and the columns that worried the British are still only half-way. In the night the infantry leaves Ali Muntar as well, through a misunderstanding between the commanders. Patrols go back up at dawn on 27 March, and an Ottoman counter-attack drives them off. In the night of 27 to 28 March the British infantry goes back over the Wadi Ghazze. Losses are just under 4,000 British and about 2,450 Ottoman. Gaza is held, an Ottoman victory, though Murray reports a success to London. Kress wants to attack in his turn, and Cemal Pasha forbids it. The page tells the whole battle. The text links Gaza, whose marker waits under the battle card."
+    files:
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210672-2015.210672.Military-Operations-djvu.txt.txt", read: "Chapters XVI and XVII, The First Battle of Gaza, with the notes at the end of XVII" }
+      - { file: ".references/archive.org-download-australianimperi07gulluoft-australianimperi07gulluoft-djvu.txt.txt", read: "Chapter XVII, First Gaza Engagement" }
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.61335-2015.61335.The-Palestine-Campaigns-djvu.txt.txt", read: "Chapter III, the First Battle of Gaza" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-beersheba-gaza-line.txt", read: "The Battles" }
+    passages: ["MacMunn and Falls, Military Operations: Egypt and Palestine, vol. 1, ch. XVI and XVII", "Wavell, The Palestine Campaigns, ch. III"]
+    disputes:
+      - { claim: "070.44", how: "the text names Major Tiller; a note says that one account calls the commander Tala Bey" }
+      - { claim: "070.56", how: "the body gives about 2,450 Ottoman losses, by the Turkish General Staff; a note gives the about 1,200 of Cemal Pasha's report" }
+      - { claim: "070.58", how: "the text gives about 22,000 men at the front; the 31,000 of the Wikipedia article is left out" }
+      - { claim: "070.48", how: "the body has Ali Muntar taken \"at dusk\" or \"by about 6.30 p.m.\"; no exact minute is told as sure" }
+    sources:
+      - "George MacMunn and Cyril Falls, Military Operations: Egypt and Palestine, vol. 1 (1928), ch. XVI and XVII."
+      - "H. S. Gullett, The Australian Imperial Force in Sinai and Palestine (1923), ch. XVII."
+      - "A. P. Wavell, The Palestine Campaigns (1928), ch. III."
+      - "M. Talha Çiçek, \"Beersheba-Gaza Line\", in 1914-1918-online. International Encyclopedia of the First World War."
+    images:
+      - { name: gaza-ottoman-troops-1917, shows: "Ottoman soldiers or guns on the Gaza front in 1917", "on": "card first-gaza-1917" }
+      - { name: ali-muntar-1917, shows: "the ridge of Ali Muntar by Gaza, about 1917" }
+  second-gaza:
+    account: "The British have three weeks to prepare a second attack, and the Ottoman army uses them better. Gaza becomes the strongest point of a line that runs from the sea along the road to Beersheba as far as Hareira, 12 miles: no unbroken trench but a chain of redoubts that cover each other. The Ottoman 3rd Division is in Gaza, the Ottoman 53rd Division east of it and the 16th at Tel esh Sheria and Hareira, about 18,000 rifles under Kress von Kressenstein. Beersheba has only two battalions, but the British cannot supply water for a move round that way, so Dobell attacks head on. On 17 April the British 52nd and 54th Divisions take the ridges of Mansura and Sheikh Abbas by 7 a.m. with few losses, and dig in. On 19 April, after a bombardment from 5.30 a.m., helped by a French ship and two British monitors at sea, three divisions attack: the British 53rd along the coast, the 52nd towards Ali Muntar, the 54th east of it. Seven tanks, and gas shell used for the first time on this front, have little effect. The British hold Outpost Hill for part of the day and leave it in the evening; Samson Ridge, near the coast, is almost the only ground won. In the night Dobell hears what his divisions have lost and how little ammunition is left, and puts off the attack planned for 20 April. It is not taken up again. Losses from 17 to 20 April are about 6,450 British, against just under 4,000 in March, and about 2,000 Ottoman. It is a second Ottoman victory. Dobell gives up his command on 21 April and goes back to England, Murray is later replaced by General Edmund Allenby, and the two armies dig in before Gaza through the summer. The page tells the whole battle. The text links Gaza, whose marker waits under the battle card."
+    files:
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210672-2015.210672.Military-Operations-djvu.txt.txt", read: "Chapter XVIII, The Second Battle of Gaza, with its note from German and Turkish sources" }
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.61335-2015.61335.The-Palestine-Campaigns-djvu.txt.txt", read: "Chapter III, the Second Battle of Gaza" }
+      - { file: ".references/archive.org-download-australianimperi07gulluoft-australianimperi07gulluoft-djvu.txt.txt", read: "Chapter XVIII, Second Gaza" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-beersheba-gaza-line.txt", read: "The Battles; British Military Efforts" }
+    passages: ["MacMunn and Falls, Military Operations: Egypt and Palestine, vol. 1, ch. XVIII", "Wavell, The Palestine Campaigns, ch. III"]
+    disputes:
+      - { claim: "070.70", how: "the body and the card give about 18,000 rifles and 101 guns, by the Turkish General Staff; a note gives the 20,000 to 25,000 of the Australian official history" }
+      - { claim: "070.68", how: "the body gives about 6,450 for 17 to 20 April; the 6,716 of the Wikipedia article is left out" }
+    sources:
+      - "George MacMunn and Cyril Falls, Military Operations: Egypt and Palestine, vol. 1 (1928), ch. XVIII."
+      - "A. P. Wavell, The Palestine Campaigns (1928), ch. III."
+      - "H. S. Gullett, The Australian Imperial Force in Sinai and Palestine (1923), ch. XVIII."
+      - "M. Talha Çiçek, \"Beersheba-Gaza Line\", in 1914-1918-online. International Encyclopedia of the First World War."
+    images:
+      - { name: gaza-tank-1917, shows: "a British tank on the Gaza front, April 1917", "on": "card second-gaza-1917" }
+      - { name: gaza-trenches-1917, shows: "trenches or a redoubt before Gaza in 1917" }
+  aqaba:
+    account: "On 6 July 1917 an Arab force marches into Aqaba, the Ottoman port at the head of the gulf. The lines that look back tell how it came there. The defences of Aqaba look to the sea, so the plan is to come at it from the land. On 9 May a party of about fifty men on camels leaves Wejh under Sharif Nasir, a lieutenant of Feisal, with Auda Abu Tayi, a chief of the Eastern Howeitat, and the British officer T. E. Lawrence. They ride far round through the desert by the Wadi Sirhan, and tribesmen join them; by the end of June they are about 500. On 1 July an Ottoman battalion that has just come to Ma'an marches out and camps at Abu el Lissal, on the road to Aqaba. On 2 July the Arabs fire on it from the hills all day. At sunset Auda charges with fifty horsemen, the rest come down on their camels, and the battalion is destroyed. The posts on the way to the sea fall one after another: Guweira's 120 men are taken by the local sheikh, Kethira is stormed in the night of 4 July, during an eclipse of the moon, and at Khadra the garrison of Aqaba, about 300 men, surrenders after talks. There is no fight in the town itself. Not all the people of the region are with the revolt: some stay on the Ottoman side and resist it. The revolt now has a base over 200 miles north of Wejh and 130 miles from the British line before Gaza. Feisal's force is brought there by sea, and comes under Allenby's orders. The page says what the revolt won, and does not make it decide the war in Palestine. The story of the ride goes back mostly to Lawrence himself, and a note says so. The text links Aqaba, whose marker waits under the battle card, and Ma'an, whose marker waits under that of Abu el Lissal."
+    files:
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210672-2015.210672.Military-Operations-djvu.txt.txt", read: "Chapter XIII, The Arab Campaign against Turkey, from the ride of 9 May 1917" }
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.529101-2015.529101.revolt-in-djvu.txt.txt", read: "Chapters VII to XII, above all XI, Fighting to the Sea" }
+      - { file: ".references/archive.org-ownload-in.ernet.dli.2015.6782-2015.6782.Military-Operations-Egypt-Amp-Palestine-djvu.txt.txt", read: "Chapter XVIII, The Arab Campaign, its opening, and the importance of Aqaba" }
+      - { file: ".references/web.archive.org-8-online.net-article-revolutions-and-rebellions-arab-revolt-ottoman-empiremiddle-east.txt", read: "the paragraph on 1917 and Aqaba" }
+    passages: ["MacMunn and Falls, Military Operations: Egypt and Palestine, vol. 1, ch. XIII", "Lawrence, Revolt in the Desert, ch. XI"]
+    disputes:
+      - { claim: "070.73", how: "the body has the start on 9 May; a note says that one account has it in April" }
+      - { claim: "070.77", how: "the body has the fight at Abu el Lissal on 2 July; a note gives the 3 July of one table, and says that the accounts go back to Lawrence" }
+      - { claim: "070.78", how: "the 300 dead and 160 prisoners are given as Lawrence's count; no Ottoman count was found" }
+      - { claim: "070.81", how: "the body gives about 500 men at Abu el Lissal and says that more joined before Aqaba; a note may give the 2,000 allies Lawrence counts there. The 5,000 of the Wikipedia article is left out" }
+      - { claim: "070.84", how: "the resistance of people of the region is told in one sentence, by one account" }
+    sources:
+      - "George MacMunn and Cyril Falls, Military Operations: Egypt and Palestine, vol. 1 (1928), ch. XIII."
+      - "T. E. Lawrence, Revolt in the Desert (1927), ch. VII to XII."
+      - "Cyril Falls, Military Operations: Egypt and Palestine from June 1917, part II (1930), ch. XVIII."
+      - "Alia El Bakri, \"Revolutions and Rebellions: Arab Revolt\", in 1914-1918-online. International Encyclopedia of the First World War."
+    images:
+      - { name: aqaba-arab-force-1917, shows: "the Arab force riding into Aqaba, July 1917", "on": "card aqaba-1917" }
+      - { name: auda-abu-tayi, shows: "Auda Abu Tayi, a portrait" }

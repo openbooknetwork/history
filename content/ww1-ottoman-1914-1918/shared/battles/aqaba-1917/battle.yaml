@@ -1,0 +1,21 @@
+lnglat: [35.0, 29.53]
+name: "Battle of Aqaba"
+date: "2 – 6 July 1917"
+result: "Victory of the Arab force: Aqaba taken"
+source: https://en.wikipedia.org/wiki/Battle_of_Aqaba
+images: [aqaba-arab-force-1917]
+default_language: en
+families:
+  sharifate: { color: "#3f8f4f", color_dark: "#82cf90" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Arab Revolt"
+    color: sharifate
+    commanders: ["Sharif Nasir", "Auda Abu Tayi"]
+    strength: "About 500 at Abu el Lissal, with more before Aqaba*"
+    casualties: "Two killed at Abu el Lissal*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: []
+    strength: "A battalion at Abu el Lissal, and about 300 men at Khadra*"
+    casualties: "About 300 dead at Abu el Lissal*; over 600 prisoners in all*"

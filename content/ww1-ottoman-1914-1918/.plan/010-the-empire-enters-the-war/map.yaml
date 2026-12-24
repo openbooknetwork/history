@@ -1,0 +1,266 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. By page id.
+goeben-and-breslau:
+  bbox: [14.0, 35.5, 30.5, 42.0]
+  zones: [ottoman-1914, greece-1914, italy-1914, britain-1914, egypt-1914, russia-1914, other-states-1914]
+  routes:
+    - id: souchon-1914-08-constantinople
+      family: germany
+      stations: [Messina, Cape Matapan, Donoussa, the Dardanelles, Constantinople]
+      passage: "Corbett, Naval Operations I, chapter III, from the sailing from Messina to the end of the chapter"
+      basis: reconstruction
+      why: "The five places are sourced (010.4, 010.7, 010.8, 010.9, 010.16). Between them the course is the sea way, with
+        the false start from Messina towards the Adriatic before the turn for Cape Matapan (010.4), and the way east from
+        Cape Matapan through the channel north of Kythera, Corbett's Cervi Channel. The line keeps to the sea."
+  markers:
+    messina:
+      name: Messina
+      what: "the Italian port where the two ships take coal and which they leave on 6 August. In the italy colour"
+      note: "The ships coal here and leave on 6 August 1914"
+      basis: sourced
+      why: "010.4."
+    cape-matapan:
+      name: Cape Matapan
+      what: "the southern cape of Greece, where Gloucester gives up the chase on 7 August. In the greece colour"
+      note: "Gloucester turns back, 7 August 1914"
+      basis: sourced
+      why: "010.7."
+    donoussa:
+      name: Donoussa
+      what: "the small island east of Naxos where the ships take coal from a collier. In the greece colour"
+      note: "Coal from a collier, until dawn on 10 August 1914"
+      basis: sourced
+      why: "010.8: the coaling ends at 5 a.m. on 10 August."
+    dardanelles:
+      name: Dardanelles
+      what: "the entrance of the straits, off Cape Helles, where the ships are let in on the evening of 10 August. In the
+        ottoman colour"
+      note: "The ships are let in, evening of 10 August 1914"
+      basis: sourced
+      why: "010.9; Corbett has them anchor off Cape Helles at about 5 p.m."
+      rank: 2
+    constantinople-august-1914:
+      name: Constantinople
+      what: "the capital, where the ships join the Ottoman navy on 16 August. In the ottoman colour"
+      note: "The ships join the Ottoman navy, 16 August 1914"
+      basis: sourced
+      why: "010.13 and 010.16."
+      rank: 2
+  unmarked:
+    Philippeville: "shelled on 4 August, before the page opens, and west of the map's extent"
+    Bône: "as Philippeville"
+    Naxos: "only says where Donoussa lies"
+    Algeria: "as Philippeville"
+    the Mediterranean: "the sea of the whole frame"
+    the Adriatic: "only the direction of the false course"
+
+the-black-sea-raid:
+  bbox: [27.0, 40.3, 40.0, 47.0]
+  zones: [ottoman-1914, russia-1914, greece-1914, italy-1914, britain-1914, other-states-1914]
+  routes:
+    - id: raid-1914-10-odessa
+      family: ottoman
+      stations: [the Bosporus, Odessa]
+      passage: "Corbett, Naval Operations I, chapter XXVI, on the raid of 29 October"
+      basis: reconstruction
+      why: "The start on 27 October and the harbour of Odessa are sourced (010.20, 010.22). No source gives the course: it is
+        the direct sea way. The destroyers travel it."
+    - id: raid-1914-10-sevastopol
+      family: ottoman
+      stations: [the Bosporus, Sevastopol]
+      passage: "Corbett, Naval Operations I, chapter XXVI, on the raid of 29 October"
+      basis: reconstruction
+      why: "Sourced at both ends (010.20, 010.23). Corbett has Goeben steam about 100 miles eastward first and then head
+        for Sevastopol, so the line bends that way; the rest is the direct sea way. Goeben travels it, with Souchon."
+    - id: raid-1914-10-feodosia
+      family: ottoman
+      stations: [the Bosporus, Feodosia]
+      passage: "Corbett, Naval Operations I, chapter XXVI, on the raid of 29 October"
+      basis: reconstruction
+      why: "Sourced at both ends (010.20, 010.24), the course between is the direct sea way, south of the Crimea. Hamidiye
+        travels it."
+    - id: raid-1914-10-novorossiysk
+      family: ottoman
+      stations: [the Bosporus, Novorossiysk]
+      passage: "Corbett, Naval Operations I, chapter XXVI, on the raid of 29 October"
+      basis: reconstruction
+      why: "Sourced at both ends (010.20, 010.24), the course between is the direct sea way. Breslau travels it. Corbett
+        takes her by Feodosia first and Wikipedia does not, so the line makes no stop there."
+  markers:
+    constantinople-october-1914:
+      name: Constantinople
+      what: "the capital, from which the fleet sails on 27 October and where the cabinet splits after the raid. In the
+        ottoman colour"
+      note: "The fleet sails for the Black Sea, 27 October 1914"
+      basis: sourced
+      why: "010.20 and 010.30."
+    sevastopol:
+      name: Sevastopol
+      what: "the base of the Russian fleet, shelled by Goeben for about fifteen minutes. In the russia colour"
+      note: "Goeben shells the port, 29 October 1914"
+      basis: sourced
+      why: "010.23."
+    odessa:
+      name: Odessa
+      what: "the harbour where destroyers sink a Russian gunboat before dawn. In the russia colour"
+      note: "Destroyers sink a gunboat, 29 October 1914"
+      basis: sourced
+      why: "010.22."
+    feodosia:
+      name: Feodosia
+      what: "the open town in the Crimea that Hamidiye shells after a warning. In the russia colour"
+      note: "Hamidiye shells the town, 29 October 1914"
+      basis: sourced
+      why: "010.24."
+    novorossiysk:
+      name: Novorossiysk
+      what: "the oil port where Breslau and other ships burn the tanks. In the russia colour"
+      note: "Breslau burns the oil tanks, 29 October 1914"
+      basis: sourced
+      why: "010.24."
+  unmarked:
+    the Bosporus: "the start of the routes, beside the marker of Constantinople"
+    the Black Sea: "the sea of the whole frame"
+    the Dardanelles: "one sentence, on the shelling of 3 November; the page turns on the Russian coast"
+
+the-bergmann-offensive:
+  bbox: [41.1, 39.6, 42.8, 40.6]
+  zones: [ottoman-nov-1914, russia-1914, russia-occupied-1914-11]
+  routes:
+    - id: bergmann-1914-11-advance
+      family: russia
+      stations: [Sarikamish, Karaurgan, Köprüköy, Badicivan]
+      passage: "Korsun, Pervaya mirovaya voyna, chapter III, on the operation of Köprüköy; Çakmak, 'Rusların Taarruzu'
+        and 'Köprüköy Muharebesi'"
+      basis: reconstruction
+      why: "The start, Bergmann's headquarters, the village taken and the farthest fight are sourced (010.33, 010.35, 010.38,
+        010.39). The line follows the road from Sarikamish to Erzurum, north of the Aras. Korsun has three columns there:
+        they are drawn as one."
+    - id: turkestan-corps-1914-11
+      family: russia
+      stations: [Sarikamish, Karaurgan, Zivin]
+      passage: "Maslovsky, Mirovaya voyna, chapter 4, on the II Turkestan Corps in the Pasin valley; Korsun, chapter III"
+      basis: reconstruction
+      why: "The corps comes to Sarikamish by rail, gathers at Karaurgan and throws the Ottoman wing out of Zivin (010.42,
+        010.43 and the passage of Maslovsky). The way between is the road."
+    - id: third-army-1914-11-counterattack
+      family: ottoman
+      stations: [Hasankale, Köprüköy, Azap]
+      passage: "Çakmak, 'Köprüköy Muharebesi' and 'Azap Muharebesi (14-18 Kasım 1914)'"
+      basis: reconstruction
+      why: "The army is brought to order at Hasankale, takes Köprüköy back from 11 November and fights on the line of Azap from
+        the 14th (010.39 to 010.42). The line is the main thrust of a wide front, and the wing that reached Zivin is not
+        drawn."
+  markers:
+    sarikamish:
+      name: Sarikamish
+      what: "the Russian railhead the attack starts from and the reinforcements come through. In the russia colour"
+      note: "The Russian railhead, and the start of the attack"
+      basis: sourced
+      why: "010.33 and 010.43."
+    koprukoy:
+      name: Köprüköy
+      what: "the village and bridge on the Aras, taken by the Russians in the night of 6 to 7 November and won back from
+        the 11th. In the ottoman colour. It waits under the battle's card"
+      note: "Lost on 6 to 7 November 1914, won back from the 11th"
+      basis: sourced
+      why: "010.38 and 010.40."
+      rank: 2
+    azap:
+      name: Azap
+      what: "the village on the line where the second fight is fought, 14 to 18 November; east of Köprüköy and north of the
+        Aras, in today's district of Horasan. In the ottoman colour"
+      note: "The second fight, 14 to 18 November 1914"
+      basis: sourced
+      why: "010.41, 010.42 and 010.47."
+    hasankale:
+      name: Hasankale
+      what: "the town where the panic of 7 November is stopped. In the ottoman colour"
+      note: "The Ottoman flight is stopped near here, 7 November 1914"
+      basis: sourced
+      why: "010.39."
+    erzurum:
+      name: Erzurum
+      what: "the fortress and base of the Third Army, the end of the road the Russians take. In the ottoman colour"
+      note: "The fortress the Russians march towards"
+      basis: sourced
+      why: "010.33 and 010.37."
+  unmarked:
+    the Caucasus: "the whole region, wider than the frame"
+    Karaurgan: "Bergmann's headquarters, a station of the Russian routes"
+    Badicivan: "the farthest point of the Russian route"
+    Zivin: "the end of the route of the reinforcements"
+    Horasan: "only gives the south end of the Russian line, on the Aras"
+    Ardos: "a point of the Russian line, as Horasan"
+    Yüzveren: "a point of the last line, carried by the zone russia-occupied-1914-11"
+    the Aras: "the river, drawn on the base map"
+
+fao-and-basra:
+  bbox: [47.1, 29.7, 48.9, 31.2]
+  zones: [ottoman-basra-1914, persia-1914, britain-iraq-1914, other-states-1914]
+  routes:
+    - id: force-d-1914-11-basra
+      family: britain
+      stations: [Fao, Abadan, Sanniya, Saihan, Sahil, Basra]
+      passage: "Moberly, The Campaign in Mesopotamia I, chapters VI and VII"
+      basis: reconstruction
+      why: "Every station is sourced (010.56, 010.58, 010.60, 010.62, 010.68). The line goes up the Shatt al-Arab to Sanniya
+        by ship, passing Abadan without a landing, and from there by land along the Ottoman bank."
+    - id: force-d-1914-12-qurna
+      family: britain
+      stations: [Basra, Qurna]
+      passage: "Moberly, The Campaign in Mesopotamia I, chapter VII, on the capture of Qurna"
+      basis: reconstruction
+      why: "Both ends are sourced (010.68, 010.70). The way is the river."
+  markers:
+    fao:
+      name: Fao
+      what: "the village and old fort at the river's mouth where the first troops land. In the ottoman colour"
+      note: "The first troops land, 6 November 1914"
+      basis: sourced
+      why: "010.56."
+    abadan:
+      name: Abadan
+      what: "the oil works on the Persian bank that the force is sent to guard. In the persia colour"
+      note: "The oil works the force is sent to guard"
+      basis: sourced
+      why: "010.53."
+      rank: 2
+    saihan:
+      name: Saihan
+      what: "the village four miles west of the camp at Sanniya, where Delamain beats an Ottoman force. In the ottoman
+        colour"
+      note: "Delamain beats an Ottoman force, 15 November 1914"
+      basis: reconstruction
+      why: "Moberly gives the distance from the camp, and the camp as about two and a half miles above the oil works on the
+        Ottoman bank (010.58, 010.60): the place is measured from these."
+    sahil:
+      name: Sahil
+      what: "the place on the river, two miles south-east of the old mud fort, by which the main Ottoman position fell. In
+        the ottoman colour. It waits under the battle's card"
+      note: "The main Ottoman position falls, 17 November 1914"
+      basis: reconstruction
+      why: "010.62. Barrett meant to move his camp eight miles on from Sanniya, and camped at Sahil, two miles from the fort
+        (Moberly). Corbett has Sanniya about ten miles below the mouth of the Karun, so Sahil lies about two miles below
+        that mouth, near 30.39 N 48.165 E, measured along the river. The coordinates of Wikipedia's article, 30°25' N
+        48°01' E, lie about nine miles too far west, above the mouth of the Karun."
+    basra:
+      name: Basra
+      what: "the port the Ottoman troops leave and the British enter. In the ottoman colour"
+      note: "British troops enter, 22 November 1914"
+      basis: sourced
+      why: "010.67 and 010.68."
+      rank: 2
+    qurna:
+      name: Qurna
+      what: "the town where the Tigris meets the old channel of the Euphrates. In the ottoman colour"
+      note: "The Ottoman garrison surrenders, 9 December 1914"
+      basis: sourced
+      why: "010.70."
+  unmarked:
+    Sanniya: "the camp, a station of the route; with it the page would show eight icons"
+    the Persian Gulf: "the sea at the lower edge of the frame"
+    Mesopotamia: "the whole region, wider than the frame"
+    Bahrain: "where the force waited, outside the frame"
+    Amara: "the direction of the Ottoman retreat, outside the frame"
+    the Tigris: "the river, drawn on the base map"
+    the Euphrates: "as the Tigris"

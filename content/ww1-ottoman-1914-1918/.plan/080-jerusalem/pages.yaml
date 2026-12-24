@@ -1,0 +1,43 @@
+- id: beersheba
+  title: "Beersheba"
+  date: "31 October 1917"
+  when: "1917-10-31"
+  tells: "Allenby's Egyptian Expeditionary Force turns the open end of the Gaza–Beersheba line, held by the new Yildirim Army Group under Falkenhayn. Two infantry divisions attack Beersheba from the south-west in the morning, the mounted troops come round by the east, and late in the day the Australian light horse ride into the town over the trenches. A line looks back to Ramadi on the Euphrates, where the British took the Ottoman garrison on 28 and 29 September, while the army group meant for Baghdad was sent to Palestine."
+  markers: [beersheba-late-1917, tel-es-saba, gaza-late-1917]
+  battles: [{ id: beersheba-1917, phases: false }]
+  rests_on: ["080.1", "080.2", "080.3", "080.4", "080.5", "080.6", "080.7", "080.8", "080.9", "080.10", "080.11", "080.12", "080.13", "080.14", "080.15", "080.16", "080.17", "080.18", "080.19"]
+- id: third-gaza
+  title: "The Gaza Line Breaks"
+  date: "1–8 November 1917"
+  when: "1917-11-01"
+  until: "1917-11-08"
+  tells: "On the night of 1 to 2 November the British attack the trenches of Gaza, after days of shelling from land and sea, to hold the garrison there. The Ottoman troops from Beersheba stand at Tel el Khuweilfe and cover the road to Hebron. On 6 and 7 November the line breaks at Hareira and Sheria, the Ottoman army, which has begun to leave Gaza in the night of 5 to 6 November, is gone from the town by the morning of the 7th, and by the evening of 8 November the whole line is lost and the Seventh and Eighth Armies are in retreat."
+  markers: [gaza-late-1917, beersheba-late-1917, tel-el-khuweilfe, hareira, sheria, huj]
+  battles: [{ id: third-gaza-1917, phases: false }]
+  rests_on: ["080.7", "080.8", "080.20", "080.21", "080.22", "080.23", "080.24", "080.25", "080.26", "080.27", "080.28", "080.29", "080.30", "080.31"]
+- id: mughar-ridge
+  title: "Mughar Ridge"
+  date: "13–16 November 1917"
+  when: "1917-11-13"
+  until: "1917-11-16"
+  tells: "The British have followed the retreat up the coastal plain since 8 November. On 13 November infantry and a cavalry charge take the ridge at Mughar, in the line that covers Junction Station, and the station falls the next day. The railway to Jerusalem is cut and the two Ottoman armies are split: the Eighth goes back behind the Nahr el Auja, north of Jaffa, and the Seventh into the hills towards Jerusalem. The British are in Jaffa on 16 November."
+  markers: [gaza-late-1917, mughar, junction-station, jaffa-late-1917, nahr-el-auja, jerusalem-late-1917]
+  battles: [{ id: mughar-ridge-1917, phases: false }]
+  rests_on: ["080.32", "080.33", "080.34", "080.35", "080.36", "080.37", "080.38", "080.39", "080.40", "080.41", "080.42"]
+- id: jerusalem
+  title: "Jerusalem"
+  date: "17 November – 30 December 1917"
+  when: "1917-11-17"
+  until: "1917-12-30"
+  tells: "Allenby follows the Ottoman Seventh Army into the hills. The first advance is stopped round Nebi Samwil by 24 November, and fresh divisions take over. They attack from the west on 8 December, the Ottoman XX Corps leaves in the night, and the city surrenders on 9 December. Allenby enters on foot on 11 December. An Ottoman attack to win the city back fails between 26 and 30 December."
+  markers: [jerusalem-late-1917, nebi-samwil, junction-station, hebron-late-1917, bethlehem-late-1917, nablus-late-1917]
+  battles: [{ id: jerusalem-1917, phases: false }]
+  rests_on: ["080.43", "080.44", "080.45", "080.46", "080.47", "080.48", "080.49", "080.50", "080.51", "080.52", "080.53", "080.54", "080.55", "080.56", "080.57", "080.58", "080.67"]
+- id: armistice-of-erzincan
+  title: "The Armistice of Erzincan"
+  date: "18 December 1917"
+  when: "1917-12-18"
+  tells: "On 18 December, 5 December in the old calendar, the Ottoman command signs an armistice at Erzincan with the commander of the Russian Caucasus Army, who has the consent of the Transcaucasian Commissariat. The fighting in the Caucasus stops on a front that runs from the Black Sea west of Trabzon past Erzincan to Lake Van. The Russian army, which has been breaking up since the revolution, goes home, and a few Armenian and Georgian units are left to hold the land it took in 1916."
+  markers: [erzincan-late-1917, trabzon-late-1917, erzurum-late-1917, van-late-1917]
+  battles: []
+  rests_on: ["080.59", "080.60", "080.61", "080.62", "080.63", "080.64", "080.65"]

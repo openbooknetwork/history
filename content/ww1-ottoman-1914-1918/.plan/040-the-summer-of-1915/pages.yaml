@@ -1,0 +1,95 @@
+- id: krithia-in-summer
+  title: "The Trenches before Krithia"
+  date: "6 May – 5 July 1915"
+  when: "1915-05-06"
+  until: "1915-07-05"
+  tells: >-
+    At Helles the second attack on Krithia, from 6 to 8 May, gains a few hundred metres. In the Third Battle of
+    Krithia, on 4 June, the British break into the Ottoman trenches in the centre, but both flanks fail and the
+    village stays in Ottoman hands. At Gully Ravine, from 28 June to 5 July, the British advance along the coast and
+    the Ottoman counter-attacks fail with heavy losses.
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11",
+             "040.12", "040.13", "040.14", "040.15", "040.16", "040.17", "040.84"]
+  markers: [krithia-june-1915, achi-baba-june-1915, gully-ravine, kereves-dere]
+  battles: [{ id: third-krithia-1915, phases: false }]
+- id: manzikert-and-kara-killisse
+  title: "North of Lake Van"
+  date: "11 July – 13 August 1915"
+  when: "1915-07-11"
+  until: "1915-08-13"
+  tells: >-
+    Oganovsky's Russian corps attacks north-west of Lake Van and does not see that a strong Ottoman force is gathering
+    against it. Abdülkerim Pasha strikes back, retakes Manzikert by 26 July and follows the Russians north to Kara
+    Killisse. There Yudenich sends a hidden force under Baratov against his left flank in early August. The Ottoman
+    troops fall back, and by the middle of the month the Russians are in Manzikert again.
+  rests_on: ["040.18", "040.19", "040.20", "040.21", "040.22", "040.23", "040.24", "040.25", "040.26", "040.27",
+             "040.28", "040.29", "040.30", "040.31", "040.32"]
+  markers: [manzikert-july-1915, kop-1915, kara-killisse, lake-van-july-1915]
+  battles: [{ id: manzikert-1915, phases: false }]
+- id: sari-bair
+  title: "The August Offensive"
+  date: "6 August 1915"
+  when: "1915-08-06"
+  tells: >-
+    The Allies plan to break out of Anzac and take the Sari Bair ridge. An Australian attack at Lone Pine on the
+    evening of 6 August is to draw off Ottoman troops, while two columns march out by night for Chunuk Bair and
+    Hill 971. Birdwood has about 37,000 rifles, and Esad Pasha's three divisions opposite, one of them Mustafa
+    Kemal's 19th, have about 20,000. The page gives the plan and the forces and stops before the first attack; the
+    fighting and its end are the phase pages'.
+  rests_on: ["040.33", "040.34", "040.35", "040.36", "040.37", "040.38"]
+  markers: [chunuk-bair-august-1915, hill-971-august-1915, lone-pine-august-1915, the-nek-august-1915,
+            anzac-august-1915]
+  battles: [{ id: sari-bair-1915, phases: true }]
+- id: sari-bair-the-night-march
+  title: "Sari Bair: the Night March"
+  date: "6 – 7 August 1915"
+  when: "1915-08-06"
+  until: "1915-08-07"
+  tells: >-
+    On the evening of 6 August the Australians attack Lone Pine, and Esad Pasha sends his near reserves there. In the
+    night the two columns climb towards an almost empty ridge, too slowly, and the light horse charge at the Nek for
+    nothing. In the morning Mustafa Kemal's reserve and two regiments of the 9th Division reach the ridge first.
+  phase_of: sari-bair-1915
+  markers: []
+  battles: []
+- id: sari-bair-chunuk-bair
+  title: "Sari Bair: Chunuk Bair"
+  date: "8 – 10 August 1915"
+  when: "1915-08-08"
+  until: "1915-08-10"
+  tells: >-
+    Malone's New Zealanders take the southern top of Chunuk Bair before dawn on 8 August and hold it through the day.
+    On the 9th Allanson's Gurkhas reach the saddle by Hill Q and are shelled off it, and Baldwin's column comes too
+    late. At dawn on the 10th Mustafa Kemal leads a counter-attack over the crest. The ridge stays Ottoman, and the
+    page gives the losses of the battle.
+  phase_of: sari-bair-1915
+  markers: []
+  battles: []
+- id: suvla-bay
+  title: "The Landing at Suvla Bay"
+  date: "6 – 21 August 1915"
+  # The landing starts on 6 August, as `date` says. `when` is the 8th, since the page follows the Sari Bair phase page of
+  # that day, and no page starts before the page ahead of it.
+  when: "1915-08-08"
+  until: "1915-08-21"
+  tells: >-
+    On the night of 6 August Stopford's British IX Corps lands at Suvla Bay, north of Anzac, against about 1,500 men
+    under Major Willmer. It stays near the beaches while Ottoman divisions march down from the north and take the
+    hills first. Stopford is dismissed on the 15th, and a last large attack, at Scimitar Hill on the 21st, fails.
+  rests_on: ["040.49", "040.58", "040.59", "040.60", "040.61", "040.62", "040.63", "040.64", "040.65", "040.66",
+             "040.67", "040.68", "040.69"]
+  markers: [suvla-beaches, tekke-tepe, kiretch-tepe, scimitar-hill]
+  battles: [{ id: suvla-1915, phases: false }]
+- id: townshend-takes-kut
+  title: "Townshend Takes Kut"
+  date: "28 – 29 September 1915"
+  when: "1915-09-28"
+  until: "1915-09-29"
+  tells: >-
+    Townshend's division has come up the Tigris to the Ottoman lines at Es Sinn, below Kut, which Nureddin holds on
+    both banks. After a night march part of it goes round the northern end of the lines and attacks from there.
+    Nureddin's force gets away up the river, and the British enter Kut on the 29th.
+  rests_on: ["040.70", "040.71", "040.72", "040.73", "040.74", "040.75", "040.76", "040.77", "040.78", "040.79",
+             "040.80", "040.81", "040.82", "040.83"]
+  markers: [es-sinn, kut-september-1915, ali-gharbi]
+  battles: [{ id: es-sinn-1915, phases: false }]

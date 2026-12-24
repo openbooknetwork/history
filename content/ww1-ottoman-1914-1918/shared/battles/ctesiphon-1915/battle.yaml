@@ -1,0 +1,21 @@
+lnglat: [44.567, 33.094]
+name: "Battle of Ctesiphon"
+date: "22 – 25 November 1915"
+result: "No agreed victor: the British take the first Ottoman line, then fall back to Kut"
+source: https://en.wikipedia.org/wiki/Battle_of_Ctesiphon_(1915)
+default_language: en
+images: [charles-townshend-1915, nureddin-ctesiphon]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "British 6th (Poona) Division"
+    color: britain
+    commanders: ["Charles Townshend"]
+    strength: "13,756 men and 30 guns*"
+    casualties: "About 4,600*"
+  - name: "Ottoman force in Iraq"
+    color: ottoman
+    commanders: ["Nureddin Pasha"]
+    strength: "About 18,000 rifles*"
+    casualties: "6,188 in the fighting, or over 9,500 with those who deserted*"

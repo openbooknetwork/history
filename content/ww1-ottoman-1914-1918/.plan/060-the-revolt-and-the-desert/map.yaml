@@ -1,0 +1,131 @@
+# map.yaml of 060 the-revolt-and-the-desert: the cartographer and the map auditor read it. By page id.
+the-revolt-in-mecca:
+  bbox: [37.6, 20.9, 41.2, 25.6]
+  zones: [ottoman-mecca-1916, sharifate-1916, egypt-1914, other-states-1914]
+  routes:
+    - id: hejaz-railway-1916
+      family: ottoman
+      stations: [Damascus, Medina]
+      passage: "Wavell, chapter II, the paragraph on the Hejaz: \"The Hejaz railway from Damascus ends at Medina\"; MacMunn and Falls, page 225"
+      basis: reconstruction
+      why: "The two ends are given, and that the line came down from the north-west past Medain Saleh, 180 miles north-west of Medina. The course between is that of the old railway. The frame shows its southern end alone: the line comes in at the northern edge."
+    - id: egyptian-guns-1916
+      family: egypt
+      stations: [Jidda, Mecca]
+      passage: "MacMunn and Falls, page 226"
+      basis: reconstruction
+      why: "The source gives the two ends: two guns of the Egyptian batteries went from Jidda to Mecca. The way between is the road from Jidda to Mecca, on which the Jirwal barracks stood."
+  markers:
+    mecca: { name: "Mecca", what: "the town, under the battle card", note: "The last barracks gives up, 9 July 1916", basis: sourced, rank: 3 }
+    jidda: { name: "Jidda", what: "the port where the British guns were landed", note: "Surrenders after British bombardment, 16 June 1916", basis: sourced, rank: 2 }
+    taif: { name: "Taif", what: "the summer quarters of the garrison, in the hills south-east of Mecca, Ottoman", note: "Under siege by Abdullah from June 1916", basis: sourced, rank: 1 }
+    medina-1916: { name: "Medina", what: "the end of the railway, Ottoman", note: "Holds out under Fahreddin Pasha", basis: sourced, rank: 2 }
+    hejaz-railway:
+      name: "the Hejaz railway"
+      what: "a point on the line north-west of Medina, inside the frame, on the route hejaz-railway-1916"
+      note: "Brings fresh troops to Medina, June 1916"
+      basis: reconstruction
+      why: "The source puts the line north-west of Medina. The point on it is chosen for the label."
+  unmarked:
+    Damascus: "the far end of the railway, passed through in a clause; to show it the frame would shrink Mecca, Jidda and Taif"
+    the Hejaz: "the region the whole frame shows"
+    Syria: "named in a clause on the cause of the revolt, and north of the frame"
+    Jiyad: "a fort in Mecca, under the card at this scale"
+    the Jirwal barracks: "at Mecca, under the card at this scale"
+    Awali: "a suburb of Medina, under its marker at this scale"
+erzincan:
+  bbox: [38.8, 38.1, 42.5, 41.3]
+  zones: [ottoman-bayburt-1916, russia-1914, russia-occupied-1916-05]
+  routes:
+    - id: turkestan-corps-1916
+      family: russia
+      stations: [Bayburt, Kelkit, Erzincan]
+      passage: "Çakmak, pages 211 and 212, the Russian attack on Erzincan and the falls of Kelkit and Erzincan; Eşki, under \"Erzincan’ın İşgali\""
+      basis: reconstruction
+      why: "Bayburt fell on 16 July and Kelkit on the 22nd, and the 5th Turkestan Division came at Erzincan from the north. The three places are given; that one line joins them is inferred: other divisions took Kelkit, and the 5th Turkestan came by Pulur, in the district of Bayburt."
+    - id: caucasian-corps-1916
+      family: russia
+      stations: [Mamahatun, Erzincan]
+      passage: "Çakmak, page 211: the 39th Division crosses the Euphrates on 21 July and sees Erzincan on the fourth day; Korsun, page 67: its corps, the I Caucasian, stands west of Mamahatun before that"
+      basis: sourced
+    - id: third-army-retreat-1916
+      family: ottoman
+      stations: [Erzincan, Kemah]
+      passage: "Çakmak, page 212, the fall of Erzincan; Eşki, under \"Erzincan’ın İşgali\""
+      basis: reconstruction
+      why: "The sources give the retreat from Erzincan to the Kemah gorge, which begins about 10 km west of the town, and then out of the gorge. That the line ends at Kemah itself is inferred from the course of the gorge."
+  markers:
+    erzincan-1916: { name: "Erzincan", what: "the town, under the battle card", note: "The Russians enter, 25 July 1916", basis: sourced, rank: 3 }
+    bayburt-1916: { name: "Bayburt", what: "taken by the II Turkestan Corps", note: "Taken by the Russians, 16 July 1916", basis: sourced, rank: 2 }
+    mamahatun: { name: "Mamahatun", what: "on the road from Erzurum to Erzincan", note: "Retaken by the Russians, July 1916", basis: sourced, rank: 2 }
+    trabzon-july-1916: { name: "Trabzon", what: "the port the Third Army tried to win back, Russian since April", note: "The Ottoman attack towards it fails, summer 1916", basis: sourced, rank: 1 }
+    bitlis-1916: { name: "Bitlis", what: "taken by the Russians in the winter", note: "Left by the Russians, early August 1916", basis: sourced, rank: 1 }
+    mush-1916: { name: "Mush", what: "taken by the Russians in the winter", note: "Won back and lost again, August 1916", basis: sourced, rank: 1 }
+  unmarked:
+    Anatolia: "the land the whole frame shows, named in a clause"
+    Erzurum: "Russian since February and told on its own page; an eighth icon is over the limit"
+    Kelkit: "a station of the Russian route, passed through in a clause"
+    Kemah: "the end of the retreat, which the route shows"
+    Sivas: "only the road to it is named, and the town lies west of the frame"
+    Tatvan: "where the Russians stopped near Bitlis, named in a clause"
+    Of: "the point on the coast the Ottoman attack aimed at, named in a clause"
+romani:
+  bbox: [32.2, 30.65, 34.0, 31.4]
+  zones: [egypt-sinai-1916, ottoman-sinai-1916, ottoman-1914]
+  routes:
+    - id: ottoman-advance-1916
+      family: ottoman
+      stations: [El Arish, Bir el Abd, Katia, Romani]
+      passage: "MacMunn and Falls, pages 179 to 185, and page 199, which names El Arish as the starting point"
+      basis: sourced
+    - id: romani-retreat-1916
+      family: ottoman
+      stations: [Romani, Katia, Bir el Abd, El Arish]
+      passage: "MacMunn and Falls, pages 193 to 199"
+      basis: sourced
+      why: "The way back is the way out, along the northern caravan road. The two lines stand side by side."
+    - id: qantara-railway-1916
+      family: britain
+      stations: [Qantara, Romani]
+      passage: "MacMunn and Falls, pages 180 and 184; Wavell, chapter II, page 47"
+      basis: sourced
+      why: "The railway, along which the 42nd Division and the mounted troops for the counter-attack came up."
+  markers:
+    romani: { name: "Romani", what: "the British camp and its redoubts, under the battle card, about 30.99 N 32.65 E", note: "The Ottoman attack stops short here, 4 August 1916", basis: sourced, rank: 3 }
+    katia: { name: "Katia", what: "the oasis east of Romani", note: "The Ottoman rearguard holds until dark, 5 August 1916", basis: sourced, rank: 2 }
+    bir-el-abd: { name: "Bir el Abd", what: "the Ottoman camp and depot on the northern road", note: "Beats off Chauvel's horsemen, 9 August 1916", basis: sourced, rank: 1 }
+    kantara-1916: { name: "Qantara", what: "on the canal, where the railway to Romani starts", note: "The railway to Romani starts here", basis: sourced, rank: 2 }
+    suez-canal-1916: { name: "the Suez Canal", what: "a point on the canal south of Qantara, inside the frame", note: "The target of the Ottoman heavy guns", basis: sourced, rank: 1 }
+    el-arish-1916: { name: "El Arish", what: "the Ottoman base on the coast", note: "Kress falls back here, August 1916", basis: sourced, rank: 1 }
+  unmarked:
+    Sinai: "the land the whole frame shows"
+    Palestine: "named only to explain the Egyptian Expeditionary Force, and east of the frame"
+    Mount Meredith: "a dune a few kilometres from Romani, under the card at this scale"
+    Wellington Ridge: "a dune by the camp at Romani, under the card at this scale"
+    Mount Royston: "a dune a few kilometres from Romani, under the card at this scale"
+rafa:
+  bbox: [33.6, 30.75, 34.65, 31.65]
+  zones: [egypt-1914, ottoman-1914]
+  routes:
+    - id: magdhaba-march-1916
+      family: britain
+      stations: [El Arish, Magdhaba]
+      passage: "MacMunn and Falls, pages 252 to 254; Wavell, chapter III, page 64"
+      basis: sourced
+    - id: rafa-march-1917
+      family: britain
+      stations: [El Arish, Sheikh Zowaiid, El Magruntein]
+      passage: "MacMunn and Falls, pages 263 to 265"
+      basis: sourced
+  markers:
+    rafa-1917: { name: "Rafa", what: "the village on the frontier, north-east of the position at El Magruntein where the battle card stands", note: "Ottoman position beside it taken, 9 January 1917", basis: sourced, rank: 2 }
+    magdhaba: { name: "Magdhaba", what: "the post on the Wadi el Arish, about 30.89 N 34.02 E", note: "Its garrison is taken, 23 December 1916", basis: sourced, rank: 1 }
+    el-arish-1917: { name: "El Arish", what: "the British base, held since 21 December 1916", note: "The British railway arrives, 4 January 1917", basis: sourced, rank: 1 }
+    gaza-january-1917: { name: "Gaza", what: "the next town on the coast, Ottoman", basis: sourced, rank: 1 }
+  unmarked:
+    Palestine: "the land east of the frontier, which the frame shows"
+    El Magruntein: "the hill with the Ottoman position, on which the battle card stands"
+    Sheikh Zowaiid: "a halt on the night march, which the route shows"
+    Sinai: "the land west of the frontier, which the frame shows"
+    Shellal: "where Ottoman help started from, named in a clause"
+    Khan Yunis: "where Ottoman help started from, named in a clause"

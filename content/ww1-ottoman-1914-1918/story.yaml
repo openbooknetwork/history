@@ -1,0 +1,30 @@
+# One story: a timeline shown on one map. One of eleven stories on the First World War.
+id: ww1-ottoman-1914-1918
+title: "The Ottoman War, 1914 – 1918: Gallipoli, the Caucasus, Mesopotamia and Palestine"
+span: "1914 – 1918"
+cover: canal-ottoman-column-sinai-343e2c   # the Ottoman Camel Corps at Beersheba, 1915; shown on the main page
+languages: [en]
+default_language: en
+# A first extent and first lists, for the survey. The map design settles them, and the families.
+extent: [12.0, 17.5, 54.5, 48.5]
+land: [Turkey, Greece, Bulgaria, Romania, Moldova, Ukraine, Russia, Georgia, Armenia, Azerbaijan, Kazakhstan, Turkmenistan, Iran, Iraq, Kuwait, Syria, Lebanon, Israel, Palestine, Jordan, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Egypt, Sudan, Eritrea, Libya, Chad, Cyprus, N. Cyprus, Cyprus U.N. Buffer Zone, Akrotiri, Dhekelia, Malta, Italy, San Marino, Vatican, Austria, Czechia, Slovakia, Hungary, Slovenia, Croatia, Bosnia and Herz., Serbia, Montenegro, Kosovo, Albania, Macedonia]
+countries: [Turkey, Greece, Bulgaria, Romania, Moldova, Ukraine, Russia, Georgia, Armenia, Azerbaijan, Kazakhstan, Turkmenistan, Iran, Iraq, Kuwait, Syria, Lebanon, Israel, Palestine, Jordan, Saudi Arabia, Yemen, Oman, United Arab Emirates, Qatar, Bahrain, Egypt, Sudan, Eritrea, Libya, Chad, Cyprus, N. Cyprus, Cyprus U.N. Buffer Zone, Akrotiri, Dhekelia, Malta, Italy, San Marino, Vatican, Germany, Austria, Czechia, Slovakia, Hungary, Slovenia, Croatia, Bosnia and Herz., Serbia, Montenegro, Kosovo, Albania, Macedonia]
+smoothing: 4
+max_zoom: 16
+families:
+  britain-occupied: {priority: 0, color: '#c0392b', color_dark: '#ef6b5b', pattern: hatch}
+  russia-occupied: {priority: 0, color: '#2e8b57', color_dark: '#5fcf8f', pattern: hatch}
+  ottoman-occupied: {priority: 1, color: '#6f153f', color_dark: '#d72d7c', pattern: hatch}
+  sharifate: {priority: 2, color: '#3f8f4f', color_dark: '#82cf90', pattern: dots, aliases: [arab, arabs, hejaz, mecca]}
+  armenia: {priority: 2, color: '#e08a1e', color_dark: '#ffc06a', aliases: [armenian, armenians]}
+  britain: {priority: 3, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british, indian, anzac, australian, new-zealand, allies]}
+  greece: {priority: 3, color: '#1f35a3', color_dark: '#6076e1', pattern: hatch, aliases: [greek]}
+  italy: {priority: 3, color: '#72a31f', color_dark: '#b2e160', aliases: [italian]}
+  egypt: {priority: 4, color: '#c0392b', color_dark: '#ef6b5b', pattern: dots, aliases: [egyptian]}
+  transcaucasia: {priority: 4, color: '#7b9e3a', color_dark: '#b8d77a', pattern: cross, aliases: [georgia, azerbaijan]}
+  russia: {priority: 5, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [russian, russians]}
+  persia: {priority: 5, color: '#0f6f80', color_dark: '#55b9c9', aliases: [persian, iran]}
+  ottoman: {priority: 6, color: '#6f153f', color_dark: '#d72d7c', aliases: [ottomans, turkish]}
+  other-states: {priority: 7, color: '#a36a1f', color_dark: '#e1a960', pattern: dots, aliases: [neutrals]}
+  germany: {priority: 8, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [german, germans]}
+  france: {priority: 8, color: '#1f4e9c', color_dark: '#5b8ee0', aliases: [french]}

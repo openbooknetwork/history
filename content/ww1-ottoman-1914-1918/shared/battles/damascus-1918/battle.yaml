@@ -1,0 +1,28 @@
+lnglat: [36.3, 33.51]
+name: "Capture of Damascus"
+date: "26 September – 1 October 1918"
+result: "Allied victory: the city falls to the cavalry and the Arab force"
+source: "https://en.wikipedia.org/wiki/Capture_of_Damascus_(1918)"
+default_language: en
+images: [damascus-october-1918]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  sharifate: { color: "#3f8f4f", color_dark: "#82cf90" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Allies"
+    color: britain
+    commanders: []
+    forces:
+      - name: "Desert Mounted Corps"
+        color: britain
+        commanders: ["Harry Chauvel"]
+        strength: "Three mounted divisions*"
+      - name: "Arab force"
+        color: sharifate
+        commanders: ["Feisal"]
+        strength: "About 4,000, three quarters of them irregulars*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Otto Liman von Sanders", "Mersinli Cemal Pasha"]
+    casualties: "About 20,000 taken prisoner in and around the city*"

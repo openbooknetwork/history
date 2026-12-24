@@ -1,0 +1,242 @@
+# map.yaml of section 080: the cartographer and the map auditor read it. By page id.
+beersheba:
+  bbox: [34.3, 31.05, 35.1, 31.65]
+  zones: [britain-1917-09, ottoman-ramadi-1917, egypt-1914]
+  markers:
+    beersheba-late-1917:
+      name: Beersheba
+      what: "the town on the Ottoman left, with the wells the British needed; taken on 31 October"
+      basis: sourced
+      rank: 2
+    tel-es-saba:
+      name: Tel es Saba
+      what: "the mound about 5 km east of the town that held the mounted troops up"
+      note: "Holds the mounted troops up until 3 p.m., 31 October"
+      basis: sourced
+      rank: 1
+    gaza-late-1917:
+      name: Gaza
+      what: "the Ottoman right, by the sea, where the main attack was expected"
+      basis: sourced
+  unmarked:
+    Ramadi: "in Iraq, some 800 km outside the frame, and told in one line that looks back; the zone draws the land taken there"
+    Baghdad: "what the army group was meant to win back; far outside the frame"
+    Hebron: "the end of the road north from Beersheba; the text passes through it, and the page of Jerusalem marks it"
+    Palestine: "the land the whole frame shows"
+    the Euphrates: "the river of Ramadi, far outside the frame"
+third-gaza:
+  bbox: [34.3, 31.15, 35.05, 31.7]
+  zones: [britain-palestine-1917-11-01, ottoman-beersheba-1917, egypt-1914]
+  routes:
+    - id: xx-corps-1917-sheria-huj
+      family: britain
+      stations: [Beersheba, Tel esh Sheria, Huj]
+      passage: "Wavell, The Palestine Campaigns, chapters IV and V"
+      basis: reconstruction
+      why: >-
+        Wavell gives the places and their days: the corps formed up on the ground north-west of Beersheba, its 60th
+        Division took Tel esh Sheria at dawn on 7 November and, under the Desert Mounted Corps from that day, was in
+        Huj on the 8th. The line joins the places.
+  markers:
+    gaza-late-1917:
+      name: Gaza
+      what: "attacked in the night of 1 to 2 November, left by its garrison by the morning of the 7th"
+      basis: sourced
+      rank: 2
+    beersheba-late-1917:
+      name: Beersheba
+      what: "British since 31 October, where the attack on the line's left starts"
+      basis: sourced
+    tel-el-khuweilfe:
+      name: Tel el Khuweilfe
+      what: "the height beside the Hebron road where the Ottoman reserves stood"
+      note: "Ottoman reserves hold the British off, 2 to 7 November"
+      basis: sourced
+    hareira:
+      name: Hareira
+      what: "the redoubt in the middle of the line"
+      note: "The redoubt falls at dawn on 7 November"
+      basis: sourced
+      rank: 1
+    sheria:
+      name: Tel esh Sheria
+      what: "the mound beside the railway where the line was broken"
+      note: "Taken with the bayonet at 4 a.m. on 7 November"
+      basis: sourced
+      rank: 2
+    huj:
+      name: Huj
+      what: "north-east of Gaza, where British yeomanry charged a line of guns"
+      note: "British yeomanry ride down a line of guns, 8 November"
+      basis: sourced
+  unmarked:
+    Hebron: "the end of the road Khuweilfe covers; the page of Jerusalem marks it"
+    Umbrella Hill: "a work on the edge of Gaza, whose marker and card carry the event"
+    Sheikh Hasan: "the landing place of Gaza on the shore, and the town's marker carries the event"
+mughar-ridge:
+  bbox: [34.35, 31.4, 35.35, 32.2]
+  zones: [britain-palestine-1917-11-09, ottoman-mughar-1917, egypt-1914]
+  routes:
+    - id: british-1917-gaza-jaffa
+      family: britain
+      stations: [Gaza, Mughar, Jaffa]
+      passage: "Falls, Military Operations: Egypt and Palestine, part I, chapters VI to VIII; Wavell, chapter V"
+      basis: reconstruction
+      why: >-
+        Falls and Wavell give the advance up the coastal plain from Gaza to the line of Mughar, and the entry into
+        Jaffa on 16 November. Several columns moved side by side, and one line stands for them.
+    - id: eighth-army-1917-nahr-el-auja
+      family: ottoman
+      stations: [Mughar, the Nahr el Auja]
+      passage: "Falls, part I, notes at the end of chapters VIII and IX"
+      basis: reconstruction
+      why: >-
+        Falls gives the line the Eighth Army lost and the order of the night of 14 November that sent it behind the
+        river. The way between is inferred: north through the plain, east of Jaffa.
+    - id: xx-corps-ottoman-1917-jerusalem
+      family: ottoman
+      stations: [Junction Station, Jerusalem]
+      passage: "Falls, part I, notes at the end of chapters VIII and IX"
+      basis: reconstruction
+      why: >-
+        Falls has the Ottoman XX Corps astride the road from Junction Station into the hills by 15 November, and
+        ordered back on Jerusalem. The line joins the two places.
+  markers:
+    gaza-late-1917:
+      name: Gaza
+      what: "where the pursuit up the plain starts"
+      basis: sourced
+    mughar:
+      name: Mughar
+      what: "the ridge and the village in the Ottoman line"
+      note: "Infantry and yeomanry take the ridge, 13 November"
+      basis: sourced
+      rank: 3
+    junction-station:
+      name: Junction Station
+      what: "where the railway to Jerusalem left the main line; British from the morning of 14 November"
+      basis: sourced
+      rank: 2
+    jaffa-late-1917:
+      name: Jaffa
+      what: "the port, entered on 16 November"
+      note: "The British enter without a fight, 16 November"
+      basis: sourced
+      rank: 2
+    nahr-el-auja:
+      name: the Nahr el Auja
+      what: "the river north of Jaffa behind which the Eighth Army went"
+      note: "The Ottoman Eighth Army goes back behind the river"
+      basis: sourced
+      rank: 1
+    jerusalem-late-1917:
+      name: Jerusalem
+      what: "in the hills, where the Seventh Army's XX Corps went"
+      basis: sourced
+  unmarked:
+    Et Tine: "the place of a panic behind the front, told in a clause"
+    Qatra: "a village of the line beside Mughar, which carries the event"
+    Zernuqa: "the northern end of the line, beside Mughar, which carries the event"
+jerusalem:
+  bbox: [34.7, 31.45, 35.55, 32.3]
+  zones: [britain-palestine-1917-11-16, ottoman-jaffa-1917]
+  routes:
+    - id: british-1917-nebi-samwil
+      family: britain
+      stations: [Junction Station, Nebi Samwil]
+      passage: "Wavell, chapter V; Falls, part I, chapter IX"
+      basis: reconstruction
+      why: >-
+        Wavell gives the way of the 75th Division: the plain by Junction Station, the road from Jaffa to Jerusalem as
+        far as Enab, then north-east by Biddu to the height, on 19 to 21 November. The names of the story do not hold
+        Enab and Biddu, so the line runs from end to end and bends along that road.
+    - id: british-1917-hebron-road
+      family: britain
+      stations: [Hebron, Bethlehem, Jerusalem]
+      passage: "Falls, part I, chapter XI; Wavell, chapter V"
+      basis: reconstruction
+      why: >-
+        The road of the 53rd Division in December, up from Hebron by Bethlehem to the east side of Jerusalem, reached
+        on 9 December. The line follows the road as the towns give it.
+    - id: xx-corps-ottoman-1917-bire
+      family: ottoman
+      stations: [Jerusalem, Bire]
+      passage: "Falls, part I, chapter XI"
+      basis: reconstruction
+      why: >-
+        Falls has the corps leave in the night of 8 to 9 December by the roads to Nablus and Jericho. The line takes
+        the Nablus road as far as Bire, since no source read says where the corps stopped.
+  markers:
+    jerusalem-late-1917:
+      name: Jerusalem
+      what: "surrendered on 9 December, attacked again from the north on 26 December"
+      basis: sourced
+      rank: 3
+    nebi-samwil:
+      name: Nebi Samwil
+      what: "the height north-west of the city"
+      note: "Taken late on 21 November; the first advance ends here"
+      basis: sourced
+      rank: 2
+    junction-station:
+      name: Junction Station
+      what: "British since 14 November, on the way into the hills"
+      basis: sourced
+    hebron-late-1917:
+      name: Hebron
+      what: "on the road by which the 53rd Division came from the south"
+      note: "The British 53rd Division comes up this road in December"
+      basis: sourced
+    bethlehem-late-1917:
+      name: Bethlehem
+      what: "held by the Ottoman 27th Division from 20 November"
+      note: "The Ottoman 27th Division stands here from 20 November"
+      basis: sourced
+      rank: 1
+    nablus-late-1917:
+      name: Nablus
+      what: "the northern end of the road that fed the city; Falkenhayn's headquarters from 19 November"
+      note: "The road from here is the city's supply line"
+      basis: sourced
+  unmarked:
+    Jaffa: "British since 16 November and marked on the page before; the card and six places fill this page"
+    Bire: "the place on the Nablus road the first advance aimed at; the Ottoman route ends there"
+    Jericho: "the end of the second road out of the city; named only"
+    the Jaffa Gate: "a gate of the old city, whose marker carries the event"
+    Tel el Ful: "a hill about 5 km north of Jerusalem, whose marker carries the event"
+    Beit Hannina: "a village just north of Jerusalem; as Tel el Ful"
+armistice-of-erzincan:
+  bbox: [38.6, 38.0, 44.2, 41.4]
+  zones: [russia-occupied-1917, ottoman-munzur-1917, russia-1914, persia-1914]
+  markers:
+    erzincan-late-1917:
+      name: Erzincan
+      what: "the town of the armistice, behind the Russian line"
+      note: "The armistice is signed here on 18 December 1917"
+      basis: sourced
+      rank: 1
+    trabzon-late-1917:
+      name: Trabzon
+      what: "the port near the northern end of the front, Russian since 1916"
+      note: "The front starts on the coast west of the town"
+      basis: sourced
+    erzurum-late-1917:
+      name: Erzurum
+      what: "the fortress behind the front, Russian since 1916"
+      note: "Russian since February 1916"
+      basis: sourced
+    van-late-1917:
+      name: Van
+      what: "on the lake that the armistice line reached"
+      note: "The armistice line meets the lake west of the town"
+      basis: sourced
+  unmarked:
+    the Black Sea: "the sea the map shows, north of Trabzon"
+    the Caucasus: "the front as a whole, which the zones show"
+    Palestine: "the scene of the pages before, far outside the frame"
+    Jerusalem: "named in the opening clause as the page before"
+    Lake Van: "the lake the map shows; the marker of Van stands beside it"
+    the Munzur mountains: "the line crosses them south of Erzincan; the zone's edge shows it"
+    Kemah: "named by one account of the line, close to Erzincan"
+    Tiflis: "the seat of the Commissariat, north-east of the frame"
+    Mush: "Ottoman again since 1 May, told in a clause; the zone leaves it Ottoman"

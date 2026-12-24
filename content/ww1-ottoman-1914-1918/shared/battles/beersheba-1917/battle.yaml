@@ -1,0 +1,21 @@
+lnglat: [34.7997, 31.2497]
+name: "Battle of Beersheba"
+date: "31 October 1917"
+result: "British victory: the town and most of its wells taken in one day"
+source: https://en.wikipedia.org/wiki/Battle_of_Beersheba_(1917)
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+images: [beersheba-town-1917]
+sides:
+  - name: "Egyptian Expeditionary Force"
+    color: britain
+    commanders: ["Edmund Allenby", "Philip Chetwode", "Harry Chauvel"]
+    strength: "47,500 rifles and 11,000 sabres in the whole wing sent against Beersheba*"
+    casualties: "136 killed and 1,010 wounded in the XX Corps, and under 200 casualties in the Desert Mounted Corps*"
+  - name: "Ottoman III Corps"
+    color: ottoman
+    commanders: ["Friedrich Kress von Kressenstein", "İsmet Bey"]
+    strength: "About 4,400 to 5,000 men and 28 guns*"
+    casualties: "About 2,000 taken prisoner and some 500 dead buried on the field*"

@@ -1,0 +1,21 @@
+lnglat: [35.93, 31.95]
+name: "First attack on Amman"
+date: "21 March – 2 April 1918"
+result: "Ottoman victory: Amman and its railway are held"
+source: "https://en.wikipedia.org/wiki/First_Transjordan_attack_on_Amman"
+default_language: en
+images: [amman-1918-railway]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "British Empire"
+    color: britain
+    commanders: ["John Shea", "Edward Chaytor"]
+    strength: "The 60th Division, the Anzac Mounted Division and the Camel Brigade*"
+    casualties: "1,348, of them 215 killed*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Otto Liman von Sanders", "Mersinli Cemal Pasha"]
+    strength: "About 2,150 rifles and 10 guns at Amman, with some 2,000 more men by 30 March*"
+    casualties: "986 taken prisoner, 61 of them Germans*"

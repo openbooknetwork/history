@@ -1,0 +1,306 @@
+sarikamish:
+  bbox:
+  - 41.3
+  - 39.75
+  - 43.3
+  - 41.25
+  zones:
+  - "ottoman-nov-1914"
+  - "russia-1914"
+  - "russia-occupied-1914-11"
+  routes:
+  - id: "ottoman-xi-corps-1914-azap"
+    family: "ottoman"
+    stations:
+    - "Köprüköy"
+    - "Azap"
+    passage: "Çakmak, the entries of 24 and 25 December 1914; Martirosyan, Ottoman Plan of Attack"
+    basis: "reconstruction"
+    why: "Çakmak has the corps attack from the front and reach a line through Azap on the 25th, and two of its divisions\
+      \ west of that line before. The start at Köprüköy, on the main road behind it, is inferred. The route is short\
+      \ on purpose: this corps holds, and the other two march."
+  - id: "ottoman-ix-corps-1914-bardiz"
+    family: "ottoman"
+    stations:
+    - "Id"
+    - "Bardız"
+    - "Sarikamish"
+    passage: "Türkman, the advance of the IX Corps by Narman; Çakmak, the entries of 24 and 25 December 1914"
+    basis: "reconstruction"
+    why: "Çakmak has the corps gather in villages near Narman, which is Id, reach Bardız on the 24th and come to\
+      \ the west of Sarikamish on the 25th and 26th over the Bardız pass. One line stands for three divisions, and\
+      \ the road between the towns is inferred."
+  - id: "ottoman-x-corps-1914-oltu"
+    family: "ottoman"
+    stations:
+    - "Id"
+    - "Oltu"
+    - "the Allahuekber Mountains"
+    - "Sarikamish"
+    passage: "Çakmak, the entries of 22 to 27 December 1914; Martirosyan, Course of the Battle"
+    basis: "reconstruction"
+    why: "The 31st Division went by Id and the 30th by a road further north, and both met at Oltu; one line on the\
+      \ road of the 31st stands for both. From Oltu they went north-east to Kosor, a village names.yaml does not\
+      \ have, and then south over the mountains to the villages north-east of Sarikamish. The line bends that way.\
+      \ The 32nd Division, which went by Bardız, has no line."
+  markers:
+    sarikamish-winter-1915:
+      name: "Sarikamish"
+      what: "the Russian railhead and the goal of the march; under the card"
+      note: "Ottoman attacks fail, 26 to 29 December 1914"
+      basis: "sourced"
+      rank: 0
+    koprukoy-winter-1915:
+      name: "Köprüköy"
+      what: "the XI Corps holds the front on the main road near here"
+      note: "The XI Corps holds the front, December 1914"
+      basis: "reconstruction"
+      why: "The sources have the corps on the main road, west of the line through Azap. The town stands for that\
+        \ front."
+    oltu-winter-1915:
+      name: "Oltu"
+      what: "taken by the X Corps"
+      note: "The X Corps takes the town, 23 December 1914"
+      basis: "sourced"
+    bardiz-winter-1915:
+      name: "Bardız"
+      what: "the IX Corps's base for the attack"
+      note: "The IX Corps arrives, 24 December 1914"
+      basis: "sourced"
+    allahuekber-mountains-winter-1915:
+      name: "the Allahuekber Mountains"
+      what: "two divisions of the X Corps cross in deep snow and freeze"
+      note: "Two divisions cross in deep snow, 25 and 26 December 1914"
+      basis: "reconstruction"
+      why: "The range is given and no pass is. The marker stands on the ridge between Kosor and the villages north-east\
+        \ of Sarikamish."
+    ardahan-winter-1915:
+      name: "Ardahan"
+      what: "taken by Stange's small force and lost again"
+      note: "Taken in December 1914, lost in early January 1915"
+      basis: "sourced"
+  unmarked:
+    Erzurum: "the Third Army's base, marked in the section before; it only stands behind the front here"
+    Kars: "named as the place of the Russian reserve and the end of the railway; no fighting there"
+    Id: "the start of two routes and a place in Hasan İzzet's telegram"
+    Azap: "the end of the short route of the XI Corps, beside the marker of Köprüköy"
+    Constantinople: "Enver goes back there; it lies far outside the frame"
+the-raid-on-the-canal:
+  bbox:
+  - 31.9
+  - 29.3
+  - 35.1
+  - 31.7
+  zones:
+  - "ottoman-1914"
+  - "egypt-sinai-1915"
+  - "ottoman-sinai-1915"
+  routes:
+  - id: "ottoman-canal-1915-right"
+    family: "ottoman"
+    stations:
+    - "El Arish"
+    - "Katia"
+    - "Qantara"
+    passage: "Cemal Pasha, Memories of a Turkish Statesman, ch. V; MacMunn and Falls, vol. 1, the German account"
+    basis: "reconstruction"
+    why: "The two works give El Arish and Qantara, and Cemal Pasha the direction of Katia. The track between is\
+      \ inferred."
+  - id: "ottoman-canal-1915-left"
+    family: "ottoman"
+    stations:
+    - "Nekhl"
+    - "Suez"
+    passage: "Cemal Pasha, Memories of a Turkish Statesman, ch. V; MacMunn and Falls, vol. 1, the German account"
+    basis: "reconstruction"
+    why: "The column came to Nekhl from the head of the Gulf of Aqaba, and it is drawn from Nekhl on. The track\
+      \ to the canal north of Suez is inferred."
+  - id: "ottoman-canal-1915-centre"
+    family: "ottoman"
+    stations:
+    - "Beersheba"
+    - "El Auja"
+    - "Ibni"
+    - "Jifjafa"
+    - "Tussum"
+    passage: "MacMunn and Falls, vol. 1, the German account, and the attack at Tussum; Wavell, ch. II"
+    basis: "reconstruction"
+    why: "The stations are given, and the hills of Maghara and Yelleg as the two sides of the way. The last part,\
+      \ from Jifjafa to the canal south of Tussum, is inferred: the march was aimed at Ismailia."
+  markers:
+    beersheba-february-1915:
+      name: "Beersheba"
+      what: "the start of the main body and the end of the retreat"
+      note: "The main body starts from here, mid-January 1915"
+      basis: "sourced"
+    el-arish-february-1915:
+      name: "El Arish"
+      what: "the way of the northern column"
+      note: "The northern column passes, January 1915"
+      basis: "sourced"
+    nekhl-february-1915:
+      name: "Nekhl"
+      what: "the way of the southern column"
+      note: "The southern column passes, January 1915"
+      basis: "sourced"
+    qantara-february-1915:
+      name: "Qantara"
+      what: "a feint against the posts"
+      note: "A feint against the posts, 26 and 27 January 1915"
+      basis: "sourced"
+    tussum-february-1915:
+      name: "Tussum"
+      what: "the crossing with pontoons just south of here; under the card"
+      note: "Three pontoons get across, 3 February 1915"
+      basis: "sourced"
+      rank: 0
+    suez-february-1915:
+      name: "Suez"
+      what: "a feint at Kubri, a few miles north of the town"
+      note: "A feint just north of here, late January 1915"
+      basis: "sourced"
+  unmarked:
+    Ismailia: "a few miles north of Tussum, where its icon would stand under the card; the text names it as the\
+      \ goal"
+    Serapeum: "a few miles south of Tussum, and its icon would stand under the card"
+    Kubri: "a post just north of Suez, whose marker tells the feint"
+    El Auja: "a station of the main body's route, where nothing happens"
+    Ibni: "a station of the main body's route, where nothing happens"
+    Jifjafa: "a station of the main body's route, where nothing happens"
+    the Suez Canal: "the base map draws it, and the card and three markers stand on it"
+    Sinai: "the zone in the middle of the map shows it"
+    Syria: "Cemal Pasha's command, north of the frame"
+    Katia: "a station of the northern column's route, where nothing happens"
+the-fleet-at-the-dardanelles:
+  bbox:
+  - 25.9
+  - 39.75
+  - 26.6
+  - 40.3
+  zones:
+  - "ottoman-1914"
+  - "greece-1914"
+  routes:
+  - id: "allied-fleet-1915-narrows"
+    family: "britain"
+    stations:
+    - "Tenedos"
+    - "Sedd el Bahr"
+    - "Eren Keui Bay"
+    passage: "Corbett, Naval Operations, vol. 2, ch. XIII; Aspinall-Oglander, Gallipoli, vol. 1, ch. V"
+    basis: "reconstruction"
+    why: "Corbett has the fleet at Tenedos before the attack and after it, and has it enter the straits in the morning\
+      \ and fire from lines across the water off Eren Keui Bay. One line stands for the three divisions, French\
+      \ ships with them, and it stops short of Kephez, which no battleship passed\
+      \ that day. Its course in the straits is inferred."
+  markers:
+    sedd-el-bahr-march-1915:
+      name: "Sedd el Bahr"
+      what: "one of the outer forts on the European shore"
+      note: "The outer forts are silenced, 25 February 1915"
+      basis: "sourced"
+    kum-kale-march-1915:
+      name: "Kum Kale"
+      what: "one of the outer forts on the Asian shore, beside Orkanie"
+      note: "The first shells fall near here, 19 February 1915"
+      basis: "sourced"
+    eren-keui-bay-march-1915:
+      name: "Eren Keui Bay"
+      what: "the line of twenty mines; under the card"
+      note: "Twenty mines lie here unseen, 18 March 1915"
+      basis: "sourced"
+      rank: 0
+    kephez-march-1915:
+      name: "Kephez"
+      what: "the main minefield, which the sweepers cannot clear"
+      note: "Minesweepers fail under fire, 13 March 1915"
+      basis: "sourced"
+    narrows-march-1915:
+      name: "the Narrows"
+      what: "the forts the fleet has to silence, and never passes"
+      note: "The fleet shells the forts here, 18 March 1915"
+      basis: "sourced"
+  unmarked:
+    the Dardanelles: "the water in the middle of the map, which the markers line"
+    Constantinople: "the aim of the attack; a frame that held it would make the straits too small to read"
+    the Sea of Marmara: "the last step of Carden's plan, which was never reached"
+    Orkanie: "a fort beside Kum Kale, whose marker tells the first shells"
+    Tenedos: "the anchorage at the start of the route"
+    Gallipoli: "the peninsula itself, told in the next section"
+shaiba:
+  bbox:
+  - 45.9
+  - 30.0
+  - 48.4
+  - 31.4
+  zones:
+  - "ottoman-basra-1914"
+  - "britain-iraq-1914"
+  - "persia-1914"
+  - "other-states-1914"
+  routes:
+  - id: "ottoman-shaiba-1915-attack"
+    family: "ottoman"
+    stations:
+    - "Nasiriya"
+    - "Nukhaila"
+    - "Barjisiya wood"
+    - "Shaiba"
+    passage: "Moberly, The Campaign in Mesopotamia, vol. 1, ch. IX, the strength of the right wing and the battle\
+      \ of Shaiba"
+    basis: "reconstruction"
+    why: "Moberly has the right wing gather between Nasiriya and Nukhaila, and the attack come from the west and\
+      \ south-west, where the wood lies. The way between them is inferred."
+  - id: "british-shaiba-1915-attack"
+    family: "britain"
+    stations:
+    - "Shaiba"
+    - "Barjisiya wood"
+    passage: "Moberly, The Campaign in Mesopotamia, vol. 1, ch. IX, 14 April 1915"
+    basis: "reconstruction"
+    why: "Moberly gives the march from the camp by South mound, a hillock on the way, and then to the trenches at\
+      \ the wood. One line stands for two infantry brigades and the cavalry."
+  - id: "ottoman-shaiba-1915-retreat"
+    family: "ottoman"
+    stations:
+    - "Barjisiya wood"
+    - "Nukhaila"
+    - "Khamisiya"
+    passage: "Moberly, The Campaign in Mesopotamia, vol. 1, ch. IX, the pages after the battle"
+    basis: "reconstruction"
+    why: "Moberly has the beaten force go back to Nukhaila and beyond it, by an inland way, to Khamisiya. The line\
+      \ of the way is inferred."
+  markers:
+    basra-april-1915:
+      name: "Basra"
+      what: "the town the Ottoman force wants back"
+      note: "British since November 1914"
+      basis: "sourced"
+    shaiba-april-1915:
+      name: "Shaiba"
+      what: "the fortified British and Indian camp; under the card"
+      note: "The camp beats off the attack, 12 and 13 April 1915"
+      basis: "sourced"
+      rank: 0
+    barjisiya-wood-april-1915:
+      name: "Barjisiya wood"
+      what: "the Ottoman trenches, south-west of the camp"
+      note: "The Ottoman trenches are stormed, 14 April 1915"
+      basis: "sourced"
+    nukhaila-april-1915:
+      name: "Nukhaila"
+      what: "the supply place of the Ottoman right wing"
+      note: "The Ottoman force gathers here, spring 1915"
+      basis: "reconstruction"
+      why: "Moberly has it on the water north-west of Shaiba, on the way to Nasiriya, reached by boats and by cavalry\
+        \ from Shaiba. The exact spot is inferred from that."
+    nasiriya-april-1915:
+      name: "Nasiriya"
+      what: "the Ottoman base on the Euphrates"
+      note: "The Ottoman base on the Euphrates, spring 1915"
+      basis: "sourced"
+  unmarked:
+    Khamisiya: "the end of the retreat's route; the text tells what happened on the way"
+    North mound: "a hillock less than a kilometre from the camp, under the card in this frame"
+    South salient: "a part of the camp's own trenches"
+    the Euphrates: "a river of the base map"

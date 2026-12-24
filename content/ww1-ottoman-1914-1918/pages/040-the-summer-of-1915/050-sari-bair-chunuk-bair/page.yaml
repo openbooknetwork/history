@@ -1,0 +1,35 @@
+# Written by content/ww1-ottoman-1914-1918/.plans/sari-bair-1915.mjs. Change it there and run it again.
+title: "Sari Bair: Chunuk Bair"
+date: "8 – 10 August 1915"
+when: 1915-08-08
+zones: []
+routes: []
+sources:
+  - "C. F. Aspinall-Oglander, Military Operations: Gallipoli, vol. 2 (1932)"
+  - "C. E. W. Bean, The Story of ANZAC, vol. 2 (1924)"
+  - "Hans Kannengiesser, The Campaign in Gallipoli"
+  - "Sean P. Piccirilli, Mustafa Kemal at Gallipoli: A Leadership Analysis and Terrain Walk (2016)"
+bbox: [26.296, 40.2435, 26.323, 40.262]
+emblem:
+  kind: battle-plan
+  water:
+    - {area: [[26.2486, 40.2795], [26.2555, 40.2751], [26.263, 40.2699], [26.2692, 40.2646], [26.2743, 40.2593], [26.2774, 40.2554], [26.2802, 40.2514], [26.2811, 40.2497], [26.2818, 40.2472], [26.282, 40.2437], [26.2813, 40.2416], [26.2792, 40.2397], [26.2785, 40.2394], [26.2777, 40.2395], [26.2769, 40.2394], [26.2766, 40.239], [26.2773, 40.2362], [26.2773, 40.2351], [26.2763, 40.2339], [26.276, 40.2331], [26.2759, 40.2323], [26.2764, 40.2313], [26.2765, 40.2295], [26.2788, 40.223], [26.2789, 40.2193], [26.2785, 40.2158], [26.2768, 40.2137], [26.2743, 40.2111], [26.273, 40.2089], [26.268, 40.2071], [26.2687, 40.2044], [26.2712, 40.1992], [26.2714, 40.1963], [26.2705, 40.1928], [26.2671, 40.1907], [26.2629, 40.1847], [26.2614, 40.1815], [26.2524, 40.1731], [26.2422, 40.16], [26.18, 40.16], [26.18, 40.2795]], id: aegean, name: The Aegean Sea}
+  units:
+    - {side: britain, type: infantry, at: [26.30378, 40.25155], width: 210, depth: 110, facing: 85, id: new-zealand-infantry-brigade, name: 'New Zealand Infantry Brigade with its machine guns, holding the Apex'}
+    - {side: britain, type: infantry, at: [26.30144, 40.25168], width: 160, depth: 100, facing: 85, id: wellington-battalion, name: 'What is left of the Wellington Battalion, at the Apex'}
+    - {side: britain, type: irregular, at: [26.30428, 40.24882], width: 190, depth: 100, facing: 131, id: 5th-wiltshire, name: '5th Wiltshire, overrun on 10 August and scattered in the gully'}
+    - {side: britain, type: irregular, at: [26.30731, 40.25267], width: 200, depth: 90, facing: 131, id: 6th-loyal-north-lancashire, name: '6th Loyal North Lancashire, destroyed below the crest on 10 August'}
+    - {side: britain, type: infantry, at: [26.29871, 40.25506], width: 280, depth: 120, facing: 131, id: baldwins-column, name: 'What is left of Baldwin’s column, below the Farm'}
+    - {side: britain, type: infantry, at: [26.30217, 40.25923], width: 220, depth: 120, facing: 131, id: 6th-gurkhas, name: 6th Gurkhas under Allanson}
+    - {side: ottoman, type: infantry, at: [26.31008, 40.25119], width: 420, depth: 130, facing: 311, id: counter-attack-force, name: 'Mustafa Kemal’s force of 10 August, on the crest: six or 16 battalions, or three or four regiments'}
+    - {side: ottoman, type: infantry, at: [26.30206, 40.24575], width: 420, depth: 140, facing: 311, id: 19th-division, name: Ottoman 19th Division}
+    - {side: ottoman, type: infantry, at: [26.31059, 40.24833], width: 340, depth: 130, facing: 311, id: 9th-division, name: Ottoman 9th Division}
+    - {side: ottoman, type: infantry, at: [26.31383, 40.2512], width: 260, depth: 130, facing: 311, id: 24th-regiment, name: 'Ottoman 24th Regiment, 8th Division, up from the south on 8 August'}
+    - {side: ottoman, type: infantry, at: [26.3176, 40.25743], width: 560, depth: 140, facing: 326, id: 4th-division, name: Ottoman 4th Division under Cemil Bey}
+  arrows:
+    - {side: britain, path: [[26.30469, 40.25125], [26.30592, 40.25096], [26.30756, 40.25083]], width: 55, id: wellington-battalion, name: 'The Wellington Battalion takes the southern top, before dawn on 8 August'}
+    - {side: britain, path: [[26.30572, 40.25781], [26.30843, 40.25648], [26.3113, 40.25516]], width: 60, id: 6th-gurkhas, name: 'The Gurkhas reach the saddle by Hill Q, about 5.20 a.m. on 9 August'}
+    - {side: britain, path: [[26.31206, 40.25597], [26.30912, 40.25806], [26.30448, 40.25948]], width: 50, id: 6th-gurkhas, name: 'The Gurkhas go down again under heavy shells, 9 August', style: dashed}
+    - {side: britain, path: [[26.29898, 40.25764], [26.30116, 40.25654], [26.3036, 40.25456]], width: 60, id: baldwins-column, name: 'Baldwin’s column gets as far as the Farm, late, on 9 August'}
+    - {side: ottoman, path: [[26.31046, 40.25249], [26.30877, 40.25362], [26.30621, 40.25425]], width: 75, id: counter-attack-force, name: 'Mustafa Kemal’s attack comes over the crest, 4.45 a.m. on 10 August'}
+markers: [sari-bair-chunuk-bair-chunuk-bair, sari-bair-chunuk-bair-hill-q, sari-bair-chunuk-bair-the-farm, sari-bair-chunuk-bair-malone, sari-bair-chunuk-bair-allanson, sari-bair-chunuk-bair-baldwin, sari-bair-chunuk-bair-mustafa-kemal]

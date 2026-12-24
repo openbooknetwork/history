@@ -1,0 +1,887 @@
+extent: [12.0, 17.5, 54.5, 48.5]
+land: ["Turkey", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Russia", "Georgia", "Armenia", "Azerbaijan", "Kazakhstan", "Turkmenistan", "Iran", "Iraq", "Kuwait", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Saudi Arabia", "Yemen", "Oman", "United Arab Emirates", "Qatar", "Bahrain", "Egypt", "Sudan", "Eritrea", "Libya", "Chad", "Cyprus", "N. Cyprus", "Cyprus U.N. Buffer Zone", "Akrotiri", "Dhekelia", "Malta", "Italy", "San Marino", "Vatican", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia"]
+countries: ["Turkey", "Greece", "Bulgaria", "Romania", "Moldova", "Ukraine", "Russia", "Georgia", "Armenia", "Azerbaijan", "Kazakhstan", "Turkmenistan", "Iran", "Iraq", "Kuwait", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Saudi Arabia", "Yemen", "Oman", "United Arab Emirates", "Qatar", "Bahrain", "Egypt", "Sudan", "Eritrea", "Libya", "Chad", "Cyprus", "N. Cyprus", "Cyprus U.N. Buffer Zone", "Akrotiri", "Dhekelia", "Malta", "Italy", "San Marino", "Vatican", "Germany", "Austria", "Czechia", "Slovakia", "Hungary", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Montenegro", "Kosovo", "Albania", "Macedonia"]
+max_zoom: 16
+smoothing: 4
+families:
+  - id: britain-occupied
+    state: "Ottoman land held by British, Indian, Australian and New Zealand troops, at Gallipoli with the French: the beachheads, Iraq, Palestine and Syria."
+    priority: 0
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    pattern: hatch
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: russia-occupied
+    state: "Ottoman land held by the Russian Caucasus Army, from November 1914 to February 1918."
+    priority: 0
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    pattern: hatch
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: ottoman-occupied
+    state: "Land outside the Ottoman frontier of 1914 that Ottoman troops held: Sinai from 1915 to 1916, and the land beyond the Caucasus frontier in 1918."
+    priority: 1
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    pattern: hatch
+    sections: ["020", "030", "040", "050", "060", "090"]
+  - id: sharifate
+    state: "The land of Sharif Hussein's Arab Revolt in the Hejaz, and the Arab force of his sons."
+    priority: 2
+    color: "#3f8f4f"
+    color_dark: "#82cf90"
+    pattern: dots
+    aliases: ["arab", "arabs", "hejaz", "mecca"]
+    sections: ["060", "070", "080", "090"]
+  - id: armenia
+    state: "The Armenians: the defenders of Van in 1915, by battle card alone, and the land round Yerevan that Armenian troops held in 1918."
+    priority: 2
+    color: "#e08a1e"
+    color_dark: "#ffc06a"
+    aliases: ["armenian", "armenians"]
+    sections: ["030", "090"]
+  - id: britain
+    state: "Britain and its army, with the Indian, Australian and New Zealand troops: Cyprus and Malta on the map."
+    priority: 3
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british", "indian", "anzac", "australian", "new-zealand", "allies"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: greece
+    state: "The kingdom of Greece with its islands, Lemnos and Imbros among them."
+    priority: 3
+    color: "#1f35a3"
+    color_dark: "#6076e1"
+    pattern: hatch
+    aliases: ["greek"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: italy
+    state: "The kingdom of Italy, with Libya and the Dodecanese."
+    priority: 3
+    color: "#72a31f"
+    color_dark: "#b2e160"
+    aliases: ["italian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: egypt
+    state: "Egypt under British occupation, with Sinai, and the Sudan under British and Egyptian rule."
+    priority: 4
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    pattern: dots
+    aliases: ["egyptian"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: transcaucasia
+    state: "The lands south of the Caucasus that left Russia, drawn as one: the Transcaucasian Federation, and from late May 1918 Georgia and Azerbaijan, with Baku."
+    priority: 4
+    color: "#7b9e3a"
+    color_dark: "#b8d77a"
+    pattern: cross
+    aliases: ["georgia", "azerbaijan"]
+    sections: ["090"]
+  - id: russia
+    state: "The Russian Empire as far as the box goes, with Kars and Batum, and its Caucasus Army; in 1918 the Russian land north of the Caucasus."
+    priority: 5
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["russian", "russians"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: persia
+    state: "Persia, neutral, where Russian, Ottoman and British troops all marched."
+    priority: 5
+    color: "#0f6f80"
+    color_dark: "#55b9c9"
+    aliases: ["persian", "iran"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: ottoman
+    state: "The Ottoman Empire in its frontiers of August 1914, and its armies."
+    priority: 6
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    aliases: ["ottomans", "turkish"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: other-states
+    state: "States whose borders no page needs, drawn as one: those of the Balkans and Austria-Hungary, and the emirates of inner and eastern Arabia."
+    priority: 7
+    color: "#a36a1f"
+    color_dark: "#e1a960"
+    pattern: dots
+    aliases: ["neutrals"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: germany
+    state: "The German ships and troops with the Ottoman forces: Goeben and Breslau, and the Asia Corps. Routes and battle cards only."
+    priority: 8
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "germans"]
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: france
+    state: "The French ships and troops at the Dardanelles and on Gallipoli. Routes and battle cards only."
+    priority: 8
+    color: "#1f4e9c"
+    color_dark: "#5b8ee0"
+    aliases: ["french"]
+    sections: ["010", "020", "030", "040", "050", "070", "080"]
+zones:
+  - id: ottoman-1914
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "By the frontiers of 1914, as later maps draw them: no claim gives the whole border. The frontier in the Caucasus runs west of Sarikamish, which is Russian. The zone stays one for the whole story, and what the empire lost shows by the occupied land over it."
+    claims: ["010.32", "010.47", "060.76"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: russia-1914
+    family: russia
+    land: "The Russian Empire as far as the box goes: Bessarabia and the Black Sea coast with Odessa and the Crimea, the Caucasus with Kars, Ardahan, Sarikamish and Batum, Baku, and the land east of the Caspian Sea."
+    years: "1914 to 1917"
+    stands: [{ from: "1914-08-10", to: "1917-12-31" }]
+    basis: "By the frontiers of 1914, as later maps draw them: no claim gives the line. Sarikamish, Kars and Ardahan are Russian in the claims."
+    claims: ["010.21", "010.32", "020.1", "020.19"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: russia-1918
+    family: russia
+    land: "The Russian land north of the Caucasus mountains, with the Kuban, the lower Don, the lower Volga and the land east of the Caspian Sea, without the Ukraine and the Crimea."
+    years: "1918"
+    stands: [{ from: "1918-01-01" }]
+    basis: "No source of the story gives it: the crest of the Caucasus as the southern edge, from the Russian army's leaving and the government at Tiflis. Who ruled north of the crest is not told."
+    claims: ["080.61", "080.63"]
+    reconstruction: true
+    sections: ["090"]
+  - id: persia-1914
+    family: persia
+    land: "Persia in its frontiers of 1914, with Abadan, Urmia, Tabriz and Enzeli."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "By the frontier of 1914, close to that of today's Iran: no claim gives the line. The troops of other states on Persian land are not drawn."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: egypt-1914
+    family: egypt
+    land: "Egypt with the whole of Sinai to the line from Rafa to the head of the Gulf of Aqaba, and the Sudan as far south as the box goes."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "Sinai's edge at Rafa is the frontier the claim gives; its course to the Gulf of Aqaba and the western and southern borders are as later maps draw them."
+    claims: ["060.76", "020.75"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: britain-1914
+    family: britain
+    land: "Cyprus and Malta."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "By their coasts. No claim speaks of them."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: greece-1914
+    family: greece
+    land: "Greece in its frontiers of 1913, with Crete and the Aegean islands of Lemnos, Imbros, Tenedos, Lesbos, Chios and Samos, without the Dodecanese."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "By the frontiers after the Balkan Wars, as later maps draw them. The islands before the Dardanelles are Greek in the works read, and the Allies used them as bases."
+    claims: ["090.68"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: italy-1914
+    family: italy
+    land: "Italy with Sicily as far west as the box goes, Libya, and the Dodecanese with Rhodes."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "Messina is Italian in the claim; the borders of Italy and Libya are as later maps draw them, and Italy held no more than the coast of Libya in fact."
+    claims: ["010.4"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080", "090"]
+  - id: other-states-1914
+    family: other-states
+    land: "Austria-Hungary as far as the box goes, Serbia, Montenegro, Albania, Bulgaria with the Aegean coast to the Maritsa, Romania without Bessarabia; in Arabia the emirates of Hail and Nejd, Kuwait, Bahrain, Qatar, the Trucial coast and Oman."
+    years: "1914 to 1917"
+    stands: [{ from: "1914-08-10", to: "1917-12-31" }]
+    basis: "By the frontiers of 1914, as later maps draw them; the edge of the inner Arabian emirates against the Ottoman provinces is a rough line through the desert. No claim speaks of them, and their changes in the war are not drawn."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060", "070", "080"]
+  - id: other-states-1918
+    family: other-states
+    land: "Austria-Hungary as far as the box goes, Serbia, Montenegro, Albania, Bulgaria, Romania with Bessarabia, the Ukraine and the Crimea; in Arabia the emirates of Hail and Nejd, Kuwait, Bahrain, Qatar, the Trucial coast and Oman."
+    years: "1918"
+    stands: [{ from: "1918-01-01" }]
+    basis: "As in 1914, with the western land that had left Russia by 1918, by later borders. No claim speaks of it."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+  - id: britain-gallipoli-1915-04
+    family: britain-occupied
+    land: "Two beachheads on Gallipoli: the tip of the peninsula up to a line about two miles inland, from the sea west of Krithia to the straits below Kereves Dere; and at Anzac the strip along Second Ridge, from Bolton's Ridge by 400 Plateau and MacLaurin's Hill to the head of Monash Gully, Walker's Ridge and the beach."
+    years: "April to June 1915"
+    stands: [{ from: "1915-04-27", to: "1915-06-03" }]
+    basis: "The line at Helles on the evening of 27 April is given as three miles long and two inland; the Anzac line by the hills it ran over at nightfall on 25 April."
+    claims: ["030.74", "030.79"]
+    sections: ["030", "040"]
+  - id: britain-gallipoli-1915-06
+    family: britain-occupied
+    land: "The two beachheads in the summer: Helles up to a line about 1,200 metres south of Krithia, further forward on the coast beside Gully Ravine and further back above Kereves Dere, and Anzac as in April."
+    years: "June to August 1915"
+    stands: [{ from: "1915-06-04", to: "1915-08-09" }]
+    basis: "The distance from Krithia is given for the summer, and the gains by yards on 4 June, at Kereves Dere and at Gully Ravine; the line between them is inferred."
+    claims: ["040.8", "040.13", "040.15", "040.17", "040.36", "030.74"]
+    reconstruction: true
+    sections: ["040"]
+  - id: britain-gallipoli-1915-08
+    family: britain-occupied
+    land: "Helles as in the summer; and one strip along the coast from Anzac to Suvla: the old Anzac line with Lone Pine, the Apex below Chunuk Bair and the foothills, the plain round the Salt Lake short of Scimitar Hill and Tekke Tepe, and the western end of Kiretch Tepe."
+    years: "August to December 1915"
+    stands: [{ from: "1915-08-10", to: "1915-12-19" }]
+    basis: "By the places won and lost: the Apex held, Chunuk Bair, Hill 971, Tekke Tepe and Scimitar Hill not, Kiretch Tepe back at the old line. No source gives the whole line."
+    claims: ["040.54", "040.56", "040.64", "040.65", "040.67", "050.18", "050.20"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: britain-iraq-1914
+    family: britain-occupied
+    land: "The Ottoman bank of the Shatt al-Arab from Fao by Sahil to Basra, with Shaiba, and up to Qurna."
+    years: "December 1914 to May 1915"
+    stands: [{ from: "1914-12-09", to: "1915-05-31" }]
+    basis: "By the places taken from Fao to Qurna, and Shaiba held in April 1915. How far the land held went from the river is not given."
+    claims: ["010.56", "010.68", "010.70", "020.57"]
+    reconstruction: true
+    sections: ["010", "020", "030"]
+  - id: britain-iraq-1915-06
+    family: britain-occupied
+    land: "The Shatt al-Arab with Basra, the Tigris by Qurna and Amara up to Ali Gharbi, and the Euphrates up to Nasiriya."
+    years: "June to September 1915"
+    stands: [{ from: "1915-06-03", to: "1915-09-28" }]
+    basis: "By the towns Moberly's official history has the British occupy before Es Sinn, along the two rivers: Amara, Nasiriya and Ali Gharbi, which no claim gives. The claim gives the Ottoman lines at Es Sinn, below Kut."
+    claims: ["040.70"]
+    reconstruction: true
+    sections: ["040"]
+  - id: britain-iraq-1915-09
+    family: britain-occupied
+    land: "The land of the summer of 1915, with the Tigris up to Kut and the lines of Es Sinn."
+    years: "September to December 1915"
+    stands: [{ from: "1915-09-29", to: "1915-12-06" }]
+    basis: "By the towns: Kut taken on 29 September 1915. The advance to Ctesiphon and back is a route and no zone."
+    claims: ["040.81", "050.14"]
+    reconstruction: true
+    sections: ["040", "050"]
+  - id: britain-iraq-1915-12
+    family: britain-occupied
+    land: "The lower Tigris up to the trenches before Hanna, with Sheikh Saad and the Wadi, the Euphrates up to Nasiriya, and the town of Kut in its river bend as an island behind the Ottoman lines."
+    years: "December 1915 to April 1916"
+    stands: [{ from: "1915-12-07", to: "1916-04-04" }]
+    basis: "Kut by its siege; the front below it by the Hanna trenches, between the Tigris and the marsh, reached in the middle of January 1916."
+    claims: ["050.15", "050.42", "050.43", "050.44"]
+    reconstruction: true
+    sections: ["050"]
+  - id: britain-iraq-1916-04
+    family: britain-occupied
+    land: "The lower Tigris up to Sannaiyat on the left bank and Bait Isa on the right, the Euphrates up to Nasiriya, and the besieged town of Kut as an island."
+    years: "April 1916"
+    stands: [{ from: "1916-04-05", to: "1916-04-29" }]
+    basis: "By the trenches taken at Hanna and Bait Isa and the attack that failed at Sannaiyat; Kut until its surrender on 29 April."
+    claims: ["050.67", "050.68", "050.70"]
+    reconstruction: true
+    sections: ["050"]
+  - id: britain-iraq-1916-05
+    family: britain-occupied
+    land: "The lower Tigris up to Sannaiyat on the left bank and Bait Isa on the right, and the Euphrates up to Nasiriya, without Kut."
+    years: "April to December 1916"
+    stands: [{ from: "1916-04-30", to: "1916-12-13" }]
+    basis: "The front of April 1916 without Kut: Sannaiyat was still the Ottoman line in February 1917."
+    claims: ["050.68", "050.70", "070.6"]
+    reconstruction: true
+    sections: ["060"]
+  - id: britain-iraq-1916-12
+    family: britain-occupied
+    land: "The lower Tigris up to Sannaiyat on the left bank; on the right bank the land up to the Hai and beyond it to the Shumran bend, opposite Kut; and the Euphrates up to Nasiriya. Kut itself is Ottoman."
+    years: "December 1916 to February 1917"
+    stands: [{ from: "1916-12-14", to: "1917-02-23" }]
+    basis: "The river is the line from Sannaiyat to the Shumran bend, which the crossing of 23 February started from; the Hai was reached on 14 December. The edge away from the river is inferred."
+    claims: ["070.6", "070.9", "070.85"]
+    reconstruction: true
+    sections: ["060", "070"]
+  - id: britain-iraq-1917-03
+    family: britain-occupied
+    land: "The Tigris with Kut up to the left bank of the Diyala, below Baghdad, and up to Bawi on the right bank; and the Euphrates up to Nasiriya."
+    years: "March 1917"
+    stands: [{ from: "1917-02-25", to: "1917-03-10" }]
+    basis: "By the rivers: the Diyala was the Ottoman line until 10 March, and the bridge at Bawi led to the right bank. The edge away from the Tigris is inferred."
+    claims: ["070.17", "070.25", "070.27", "070.29"]
+    reconstruction: true
+    sections: ["070"]
+  - id: britain-palestine-1917-03
+    family: britain-occupied
+    land: "The strip of Palestine from the frontier at Rafa to the Wadi Ghazze, south of Gaza."
+    years: "March to April 1917"
+    stands: [{ from: "1917-03-26", to: "1917-04-23" }]
+    basis: "The Wadi Ghazze, a watercourse, is the line the British started from and went back over; the frontier at Rafa is the other edge."
+    claims: ["060.76", "070.46", "070.54"]
+    sections: ["070"]
+  - id: britain-1917-04
+    family: britain-occupied
+    land: "Two lands: in Iraq the Tigris with Baghdad up to Samarra, and the Euphrates up to Falluja; and in Palestine the strip from Rafa to a line before Gaza, over the ridges of Mansura and Sheikh Abbas."
+    years: "April to September 1917"
+    stands: [{ from: "1917-04-24", to: "1917-09-28" }]
+    basis: "Samarra is the end of the advance in the claim, and the ridges of Mansura and Sheikh Abbas were taken on 17 April. Falluja, taken on 19 March, is from Moberly's official history. The edges away from the rivers are inferred."
+    claims: ["070.38", "070.41", "070.63", "070.72"]
+    reconstruction: true
+    sections: ["070"]
+  - id: britain-1917-09
+    family: britain-occupied
+    land: "The two lands of the spring of 1917, with the Euphrates up to Ramadi."
+    years: "September to October 1917"
+    stands: [{ from: "1917-09-29", to: "1917-10-31" }]
+    basis: "As in the spring, with Ramadi, taken on 28 and 29 September."
+    claims: ["070.41", "070.72", "080.18"]
+    reconstruction: true
+    sections: ["080"]
+  - id: britain-iraq-1917-11
+    family: britain-occupied
+    land: "Iraq from the Gulf up to Samarra on the Tigris and Ramadi on the Euphrates."
+    years: "1917 to 1918"
+    stands: [{ from: "1917-11-01", to: "1918-10-22" }]
+    basis: "By the last towns taken in 1917. The small advances of 1918 before October rest on no claim and are left out."
+    claims: ["070.41", "080.18"]
+    reconstruction: true
+    sections: ["080", "090"]
+  - id: britain-palestine-1917-11-01
+    family: britain-occupied
+    land: "Palestine from Rafa to the trenches before Gaza, and Beersheba with the hills north of it short of Tel el Khuweilfe; Gaza, Sheria and Hareira are Ottoman."
+    years: "November 1917"
+    stands: [{ from: "1917-11-01", to: "1917-11-08" }]
+    basis: "By the towns and works held on each side after 31 October; the line between them is inferred."
+    claims: ["080.12", "080.25", "080.27", "080.28"]
+    reconstruction: true
+    sections: ["080"]
+  - id: britain-palestine-1917-11-09
+    family: britain-occupied
+    land: "The coastal plain with Gaza, Huj and Beersheba, up to a line south of Zernuqa, Mughar and Qatra and west of the Hebron hills."
+    years: "November 1917"
+    stands: [{ from: "1917-11-09", to: "1917-11-15" }]
+    basis: "The Ottoman line of 13 November is given as Zernuqa, Mughar and Qatra; the edge along the hills is inferred."
+    claims: ["080.30", "080.32", "080.35"]
+    reconstruction: true
+    sections: ["080"]
+  - id: britain-palestine-1917-11-16
+    family: britain-occupied
+    land: "The coastal plain up to the Nahr el Auja, north of Jaffa, with Junction Station, to the foot of the hills west of Jerusalem; Jerusalem, Bethlehem and Hebron are Ottoman."
+    years: "November to December 1917"
+    stands: [{ from: "1917-11-16", to: "1917-12-08" }]
+    basis: "By the Nahr el Auja, a river, and the towns taken by 16 November; the edge along the hills is inferred."
+    claims: ["080.39", "080.40", "080.41", "080.43"]
+    reconstruction: true
+    sections: ["080"]
+  - id: britain-palestine-1918-02
+    family: britain-occupied
+    land: "Southern Palestine up to a line from the coast at Arsuf, north of Jaffa, over the hills north of Jerusalem and Bire to the Jordan north of Jericho, and down the Jordan to the Dead Sea."
+    years: "February to September 1918"
+    stands: [{ from: "1918-02-21", to: "1918-09-24" }]
+    basis: "The Jordan is the line in the claim, and the front broken at Megiddo ran by Tabsor on the coast. Arsuf and Jericho, taken on 21 February 1918, are from the official histories; the line between is inferred."
+    claims: ["080.54", "090.9", "090.43"]
+    reconstruction: true
+    sections: ["090"]
+  - id: britain-palestine-1918-09
+    family: britain-occupied
+    land: "Palestine up to a line by Haifa, Nazareth and Beisan, with Nablus, and east of the Jordan the land by Es Salt to Amman."
+    years: "September 1918"
+    stands: [{ from: "1918-09-25", to: "1918-09-30" }]
+    basis: "By the towns reached between 19 and 25 September; Haifa and the edges between the towns are inferred."
+    claims: ["090.45", "090.46", "090.47", "090.48"]
+    reconstruction: true
+    sections: ["090"]
+  - id: britain-iraq-1918-10
+    family: britain-occupied
+    land: "Iraq up to the Fat-ha gorge and the ground south of Sharqat on the Tigris, east to the Little Zab and Kirkuk, and up to Ramadi on the Euphrates."
+    years: "October 1918"
+    stands: [{ from: "1918-10-26", to: "1918-10-29" }]
+    basis: "By the Fat-ha position, left on 23 October, and the 17th Division south of Sharqat. Cassels's brigade behind the Ottoman force is no zone. Kirkuk, taken on 25 October, is from Moberly's official history."
+    claims: ["090.61", "090.62", "090.63"]
+    reconstruction: true
+    sections: ["090"]
+  - id: britain-1918-10
+    family: britain-occupied
+    land: "The land held at the armistice: Palestine, the land east of the Jordan with Amman and Deraa, and Syria with Damascus, Homs, Hama and the coast by Beirut and Tripoli, up to a line just north of Aleppo; and Iraq up to Qaiyara on the Tigris, south of Mosul, with Kirkuk, and Ramadi on the Euphrates."
+    years: "October 1918"
+    stands: [{ from: "1918-10-30" }]
+    basis: "The line north of Aleppo and Qaiyara are given; between the two fronts lies desert, and the edges there are inferred. Feisal's Arab troops held part of the Syrian land beside the British, and it is drawn as one with it."
+    claims: ["090.51", "090.54", "090.57", "090.72", "090.73"]
+    reconstruction: true
+    sections: ["090"]
+  - id: russia-occupied-1914-11
+    family: russia-occupied
+    land: "A strip of Ottoman land inside the frontier, up to a line through Azap and Yüzveren, east of Köprüköy, on both sides of the road from Sarikamish to Erzurum."
+    years: "November to December 1914"
+    stands: [{ from: "1914-11-21", to: "1914-12-22" }]
+    basis: "The line through Azap and Yüzveren is given, about 25 kilometres inside the border; its ends to the north and the south are inferred."
+    claims: ["010.41", "010.47"]
+    reconstruction: true
+    sections: ["010", "020"]
+  - id: russia-occupied-1915-05
+    family: russia-occupied
+    land: "The land north and east of Lake Van, with Manzikert, Kara Killisse and Van, and the strip inside the frontier east of Köprüköy."
+    years: "May to August 1915"
+    stands: [{ from: "1915-05-18", to: "1915-08-12" }]
+    basis: "By the towns: Van from 18 May 1915, Manzikert lost only on 26 July. The Ottoman advance to Kara Killisse in early August is a route and no zone."
+    claims: ["030.18", "040.19", "040.23", "010.47"]
+    reconstruction: true
+    sections: ["030", "040"]
+  - id: russia-occupied-1915-08
+    family: russia-occupied
+    land: "The strip inside the frontier east of Köprüköy, Kara Killisse, and the north and east shores of Lake Van, up to a line from Manzikert to Adilcevaz, with Van."
+    years: "August 1915 to January 1916"
+    stands: [{ from: "1915-08-13", to: "1916-01-16" }]
+    basis: "The line from Manzikert to Adilcevaz is given for 13 August 1915, and the front before Köprüköy for January 1916; what lies between is inferred. Van was Russian again from the middle of August in Çakmak."
+    claims: ["040.30", "040.32", "050.29", "050.30"]
+    reconstruction: true
+    sections: ["030", "040", "050"]
+  - id: russia-occupied-1916-02
+    family: russia-occupied
+    land: "The land up to a line from the coast at the Arhavi, on its right, eastern bank, with Hopa, inland by Kızılkilise and the Kargapazar ridge, with Hasankale and Hınıs, to Manzikert and Adilcevaz on Lake Van, and round the lake's north and east shores with Van. Erzurum with its forts, the Gürcü Boğazı pass, Mush and Bitlis are Ottoman."
+    years: "January to February 1916"
+    stands: [{ from: "1916-01-26", to: "1916-02-07" }]
+    basis: "On the coast the Arhavi, a river, whose far bank the Ottoman troops held on 5 February 1916. Inland by the places taken: Hasankale on 19 January, the Kargapazar ridge in late January, and in Çakmak Hınıs on 25 and Kızılkilise on 26 January. By Lake Van the line is that of August 1915. What lies between is inferred. In Çakmak the Ottoman troops left the Arhavi after three days of fighting; Sadık has them leave after 15 February."
+    claims: ["040.30", "050.30", "050.31", "050.37", "050.54", "060.38"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["trabzon"] }
+  - id: russia-occupied-1916-05
+    family: russia-occupied
+    land: "The land up to a line from the coast west of Trabzon, east of Bayburt and Mamahatun, west of Erzurum, to Mush and Bitlis, with Rize, Hasankale, Manzikert and Van."
+    years: "May to July 1916"
+    stands: [{ from: "1916-05-30", to: "1916-07-09" }]
+    basis: "By the towns: Trabzon Russian from 18 April, Mamahatun Ottoman again from 30 May, Bayburt Ottoman until 16 July, Mush and Bitlis taken in the winter."
+    claims: ["050.62", "060.24", "060.26", "060.27", "060.38"]
+    reconstruction: true
+    sections: ["060"]
+  - id: russia-occupied-1917
+    family: russia-occupied
+    land: "The land up to a line from the Black Sea west of Trabzon over the Munzur mountains, west of Erzincan, to the south-western shore of Lake Van at Tatvan, with Bayburt, Erzurum, Manzikert and Van; Mush and Bitlis are Ottoman."
+    years: "1917 to 1918"
+    stands: [{ from: "1917-05-01", to: "1918-02-11" }]
+    basis: "The front of the armistice is given from the Black Sea over the Munzur mountains to Lake Van. Mush was Ottoman again from 1 May 1917. Who held Bitlis is disputed: it is drawn Ottoman after Çakmak and Maslovsky."
+    claims: ["060.41", "060.43", "080.62", "080.65"]
+    reconstruction: true
+    sections: ["070", "080"]
+  - id: transcaucasia-1918
+    family: transcaucasia
+    land: "The land between the crest of the Caucasus and the Russian frontier of 1914 with the Ottoman Empire and Persia: Tiflis, Batum, Kars, Yerevan, Ganja and Baku."
+    years: "1918"
+    stands: [{ from: "1918-01-01" }]
+    basis: "No source gives the borders of the new states, and no page needs them: the Russian provinces south of the mountains, by the old frontier."
+    claims: ["080.61", "090.14"]
+    reconstruction: true
+    sections: ["090"]
+  - id: armenia-1918
+    family: armenia
+    land: "The land round Yerevan that Armenian troops held: from Sardarabad and Bash Abaran to Lake Sevan."
+    years: "1918"
+    stands: [{ from: "1918-05-21" }]
+    basis: "No source gives a border: inferred from the places where the Ottoman advance was stopped in May 1918, with Yerevan behind them."
+    claims: ["090.19", "090.20"]
+    reconstruction: true
+    sections: ["090"]
+  - id: ottoman-caucasus-1918-05
+    family: ottoman-occupied
+    land: "The land beyond the Russian frontier of 1914 with Batum, Ardahan, Kars and Sarikamish, over the Arpa to Alexandropol, and south-east to the ground before Sardarabad."
+    years: "May 1918"
+    stands: [{ from: "1918-05-15", to: "1918-05-29" }]
+    basis: "By the towns taken: Kars on 25 April, Alexandropol on 15 or 16 May, the ground before Sardarabad by 21 May. Batum rests on the claim of October 1918; the line between is inferred."
+    claims: ["090.16", "090.17", "090.20", "090.75"]
+    reconstruction: true
+    sections: ["090"]
+  - id: ottoman-caucasus-1918-08
+    family: ottoman-occupied
+    land: "The land with Batum, Ardahan, Kars and Alexandropol; and further east the land of the Army of Islam along the railway, from Ganja by Goychay and Kurdamir to the lines before Baku."
+    years: "August to September 1918"
+    stands: [{ from: "1918-08-26", to: "1918-09-14" }]
+    basis: "By the towns of the advance from Ganja to Baku; the width of the strip, and the way from Alexandropol to Ganja, which is left open, are not given."
+    claims: ["090.16", "090.17", "090.26", "090.27", "090.29"]
+    reconstruction: true
+    sections: ["090"]
+  - id: ottoman-caucasus-1918-09
+    family: ottoman-occupied
+    land: "The land with Batum, Ardahan, Kars and Alexandropol; and further east the land of the Army of Islam along the railway, from Ganja by Goychay and Kurdamir to the Caspian Sea, with Baku."
+    years: "September to October 1918"
+    stands: [{ from: "1918-09-15" }]
+    basis: "As in August, with Baku, held to the armistice. The order of 24 October to leave the land won at Batum is not drawn, since no source says how far it was carried out."
+    claims: ["090.32", "090.74", "090.75"]
+    reconstruction: true
+    sections: ["090"]
+  - id: ottoman-sinai-1915
+    family: ottoman-occupied
+    land: "Sinai from the frontier at Rafa to the desert east of the Suez Canal, with El Arish and Nekhl; the east bank of the canal is British."
+    years: "1915 to 1916"
+    stands: [{ from: "1915-01-26", to: "1916-08-02" }]
+    basis: "The Ottoman columns crossed by El Arish, the middle road and Nekhl and went back unpursued; the British stood on the canal. The edge in the desert is inferred."
+    claims: ["020.29", "020.30", "020.36"]
+    reconstruction: true
+    sections: ["020", "030", "040", "050", "060"]
+  - id: ottoman-sinai-1916
+    family: ottoman-occupied
+    land: "Sinai east of a line past Katia, with Bir el Abd, El Arish, Magdhaba and Nekhl; Romani and the railway to Kantara are British."
+    years: "August to December 1916"
+    stands: [{ from: "1916-08-03", to: "1916-12-20" }]
+    basis: "Romani was the end of the British line and El Arish was left by 21 December 1916; the edge south of Katia is inferred."
+    claims: ["060.49", "060.53", "060.56", "060.62"]
+    reconstruction: true
+    sections: ["060"]
+  - id: sharifate-1916
+    family: sharifate
+    land: "Mecca and Jidda with the coast between and north of them; Taif and Medina are Ottoman."
+    years: "1916"
+    stands: [{ from: "1916-07-09", to: "1916-09-21" }]
+    basis: "The towns on each side are given for the middle of July 1916; the edges in the desert are inferred."
+    claims: ["060.10", "060.12", "060.14", "060.20"]
+    reconstruction: true
+    sections: ["060"]
+  - id: sharifate-1917
+    family: sharifate
+    land: "The Hejaz with Mecca, Jidda and Taif, and the Red Sea coast by Rabegh, Yenbo and Wejh to Aqaba; Medina, the railway and Ma'an are Ottoman."
+    years: "1917 to 1918"
+    stands: [{ from: "1917-07-06" }]
+    basis: "By the towns held, from Taif, which fell in September 1916, to Aqaba. The strip between the coast and the railway is inferred."
+    claims: ["060.14", "060.20", "070.73", "070.80", "070.83"]
+    reconstruction: true
+    sections: ["070", "080", "090"]
+  - id: ottoman-nov-1914
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-1914-11 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020"]
+    pages: { "010": ["the-bergmann-offensive"], "020": ["sarikamish"] }
+  - id: ottoman-basra-1914
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1914 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020"]
+    pages: { "010": ["fao-and-basra"], "020": ["shaiba"] }
+  - id: ottoman-amara-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1915-06 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["townshend-takes-kut"] }
+  - id: ottoman-kut-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1915-09 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["ctesiphon"] }
+  - id: ottoman-hanna-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1915-12 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["hanna"] }
+  - id: ottoman-sannaiyat-1916
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1916-04 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["kut-surrenders"] }
+  - id: ottoman-hai-1916
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1916-12 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["070"]
+    pages: { "070": ["the-tigris-crossed"] }
+  - id: ottoman-diyala-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1917-03 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["070"]
+    pages: { "070": ["baghdad-falls"] }
+  - id: ottoman-beachheads-apr-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-gallipoli-1915-04 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["030", "040"]
+    pages: { "030": ["first-krithia"], "040": ["krithia-in-summer"] }
+  - id: ottoman-beachheads-jun-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-gallipoli-1915-06 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["sari-bair", "suvla-bay"] }
+  - id: ottoman-beachheads-aug-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-gallipoli-1915-08 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["the-allies-leave-gallipoli"] }
+  - id: ottoman-van-may-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-1915-05 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["manzikert-and-kara-killisse"] }
+  - id: ottoman-van-aug-1915
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-1915-08 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["030", "050"]
+    pages: { "030": ["the-armenian-genocide"], "050": ["erzurum"] }
+  - id: ottoman-arhavi-1916
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-1916-02 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["trabzon"] }
+  - id: ottoman-bayburt-1916
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-1916-05 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["erzincan"] }
+  - id: ottoman-munzur-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show russia-occupied-1917 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["080"]
+    pages: { "080": ["armistice-of-erzincan"] }
+  - id: ottoman-mecca-1916
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show sharifate-1916 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["the-revolt-in-mecca"] }
+  - id: ottoman-aqaba-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-1917-04 and sharifate-1917 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["070"]
+    pages: { "070": ["aqaba"] }
+  - id: ottoman-ghazze-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-palestine-1917-03 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["070"]
+    pages: { "070": ["first-gaza", "second-gaza"] }
+  - id: ottoman-ramadi-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-1917-09 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["080"]
+    pages: { "080": ["beersheba"] }
+  - id: ottoman-beersheba-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-palestine-1917-11-01 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["080"]
+    pages: { "080": ["third-gaza"] }
+  - id: ottoman-mughar-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-palestine-1917-11-09 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["080"]
+    pages: { "080": ["mughar-ridge"] }
+  - id: ottoman-jaffa-1917
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-palestine-1917-11-16 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["080"]
+    pages: { "080": ["jerusalem"] }
+  - id: ottoman-jordan-1918
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-palestine-1918-02 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["across-the-jordan", "megiddo"] }
+  - id: ottoman-amman-1918
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-palestine-1918-09 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["damascus-and-aleppo"] }
+  - id: ottoman-sharqat-1918
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-iraq-1918-10 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["sharqat"] }
+  - id: ottoman-armistice-1918
+    family: ottoman
+    land: "The Ottoman Empire of August 1914: eastern Thrace to the Maritsa with Adrianople, Anatolia to the Russian frontier west of Sarikamish and to the Persian frontier, Syria, Palestine, Iraq to the Gulf at Fao, the Hejaz, Asir and Yemen. Without the inner Arabian emirates, Kuwait, Sinai, Cyprus and the Aegean islands. Occupied land lies on top of it."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of ottoman-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show britain-1918-10 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["the-armistice-of-mudros"] }
+  - id: egypt-sinai-1915
+    family: egypt
+    land: "Egypt with the whole of Sinai to the line from Rafa to the head of the Gulf of Aqaba, and the Sudan as far south as the box goes."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of egypt-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show ottoman-sinai-1915 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["020", "030"]
+    pages: { "020": ["the-raid-on-the-canal"], "030": ["the-armenian-genocide"] }
+  - id: egypt-sinai-1916
+    family: egypt
+    land: "Egypt with the whole of Sinai to the line from Rafa to the head of the Gulf of Aqaba, and the Sudan as far south as the box goes."
+    years: "1914 to 1918"
+    stands: [{ from: "1914-08-10" }]
+    basis: "The outline of egypt-1914, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show ottoman-sinai-1916 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["romani"] }
+  - id: transcaucasia-may-1918
+    family: transcaucasia
+    land: "The land between the crest of the Caucasus and the Russian frontier of 1914 with the Ottoman Empire and Persia: Tiflis, Batum, Kars, Yerevan, Ganja and Baku."
+    years: "1918"
+    stands: [{ from: "1918-01-01" }]
+    basis: "The outline of transcaucasia-1918, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show ottoman-caucasus-1918-05 and armenia-1918 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["sardarabad"] }
+  - id: transcaucasia-aug-1918
+    family: transcaucasia
+    land: "The land between the crest of the Caucasus and the Russian frontier of 1914 with the Ottoman Empire and Persia: Tiflis, Batum, Kars, Yerevan, Ganja and Baku."
+    years: "1918"
+    stands: [{ from: "1918-01-01" }]
+    basis: "The outline of transcaucasia-1918, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show ottoman-caucasus-1918-08 and armenia-1918 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["baku"] }
+  - id: transcaucasia-sep-1918
+    family: transcaucasia
+    land: "The land between the crest of the Caucasus and the Russian frontier of 1914 with the Ottoman Empire and Persia: Tiflis, Batum, Kars, Yerevan, Ganja and Baku."
+    years: "1918"
+    stands: [{ from: "1918-01-01" }]
+    basis: "The outline of transcaucasia-1918, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show ottoman-caucasus-1918-09 and armenia-1918 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["the-armistice-of-mudros"] }
+  - id: armenia-summer-1918
+    family: armenia
+    land: "The land round Yerevan that Armenian troops held: from Sardarabad and Bash Abaran to Lake Sevan."
+    years: "1918"
+    stands: [{ from: "1918-05-21" }]
+    basis: "The outline of armenia-1918, as a stage of its own: the build cuts a state by every zone of land held that shares a page with it, so the pages that show ottoman-caucasus-1918-08 and -09 take this stage and the state keeps its other land."
+    claims: []
+    reconstruction: true
+    sections: ["090"]
+    pages: { "090": ["baku", "the-armistice-of-mudros"] }
+notes: "The Ottoman Empire is one zone from first to last, in its frontiers of 1914, and the land its enemies held lies over it in their hatched families, so each front moves without a new drawing of the empire. A battle's page shows the land held before the battle, and Basra and Mecca the land held after it, since nothing was held before. The road to Trabzon opens on 5 February 1916, before Erzurum fell, and takes the line of that day, russia-occupied-1916-02, with the coast at the Arhavi. Zones of one family for fronts far apart stand side by side in time; where a page shows two fronts, on 31 October 1917 and at the armistice, one zone holds both. The landings of 25 April 1915 have no beachhead, since none was held yet. No tally: the losses are in dispute. The box holds Messina in the west, Taif in the south, Odessa in the north and Baku in the east, with room for the frames."
+read:
+  "010": "af2cc2789e95d95d39d175667c62c13e5f818d603caaebb51b49037a7e05350a"
+  "020": "0914b4742dcbb35b3116e7ae1b0d25f2fc3e16ff15a3b0d3a427007358234706"
+  "030": "cda2fca5b4d323768d4df2391c79899ab24a8bc0d88c3fdf6175d563a7eb72d6"
+  "040": "c985b283e19fe8aaa2f359bb6a435de5d5f6e60ec9f1a52ecba4a2d75dc1df28"
+  "050": "628adf7342f773e2776afcd9da6bc2b74d609d4227e5608cca5496ea810f8506"
+  "060": "a52b964f51ecfd04001c287a7be6bca39e0f7adf8a3d248b5f11e37affb1fde8"
+  "070": "ec57516b301b7d4812253baaec37284191670fe48e88e5d8daa7e43ca2f9eea0"
+  "080": "7324149572e9a1e2d8e18a1db10a8786f6c5a98de97ec15434fb8a0ad3bf7497"
+  "090": "d7e3d285ed5073fe3d2bf6a6c800c092fb2273511541b2fd6a603984385bd346"

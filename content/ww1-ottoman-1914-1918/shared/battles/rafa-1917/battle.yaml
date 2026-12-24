@@ -1,0 +1,27 @@
+lnglat: [34.235, 31.265]
+name: "Battle of Rafa"
+date: "9 January 1917"
+result: "British victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Rafa
+default_language: en
+images: [philip-chetwode-desert-column]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "British Empire"
+    color: britain
+    commanders: ["Philip Chetwode"]
+    casualties: "71 killed and 415 wounded*"
+    forces:
+      - name: "Australian and New Zealand horsemen"
+        color: britain
+        commanders: ["Harry Chauvel"]
+      - name: "British yeomanry and Camel Brigade"
+        color: britain
+        commanders: []
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: []
+    strength: "About 2,000*"
+    casualties: "About 200 killed and 1,600 taken prisoner*"

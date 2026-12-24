@@ -1,0 +1,23 @@
+agent: reader
+task: read-story-acf4e7a7
+round: 2
+fixed: {}
+sent_back: {}
+files_changed: []
+answered_from_round_1:
+- 'maps 010 to 090: every page I failed now lists the stage zone made for it, and no land shows bare in its capture.'
+- 'maps 040 and 080: the marker notes of krithia-in-summer and suvla-bay no longer run ahead, and Mughar Ridge no
+  longer shows the surrender of Jerusalem.'
+- 'texts 050, 070 and 090: kut-surrenders and aqaba are told in order, and second-gaza and baku end in their own time.'
+- 'images 070: first-gaza has the hill itself, and second-gaza British trenches of 1917, with no word of the fall.'
+faults_of_the_plan:
+- 'kut-surrenders and aqaba: the accounts in text.yaml asked each page to open on its end and look back, against
+  rules.md. The texts are right now; I did not read whether the plan was changed.'
+- 'the-armenian-genocide runs to the end of 1916, and the next page goes back to 25 April 1915. One page for the
+  whole genocide cannot avoid it. Proposed: keep it.'
+how_read: All 49 pages captured with the map open; the text captured on 11 pages, the changed ones among them. I read
+  in full the texts of van, cape-helles, first-krithia, kut-surrenders, baku and section 070. The other texts were
+  not changed since round 1 and were not read again. The captures do not load the images, so I opened the two new Gaza
+  pictures from their files, and read the captions of section 070.
+unclear: read_story.md lets the reader fix a clause that runs ahead, but the tool names nearly every such cut story-fact,
+  which the task tells the reader to undo. Noted in round 1 too.

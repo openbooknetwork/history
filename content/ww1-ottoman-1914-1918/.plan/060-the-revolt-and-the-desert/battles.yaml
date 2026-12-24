@@ -1,0 +1,93 @@
+# battles.yaml of 060 the-revolt-and-the-desert: the battle agents and the fact checker read it.
+- id: mecca-1916
+  page: the-revolt-in-mecca
+  phases: false
+  name: "Battle of Mecca"
+  date: "10 June – 9 July 1916"
+  site: "Mecca"
+  sides:
+    - name: "Sharif Hussein and his allies"
+      family: sharifate
+      commanders: ["Sharif Hussein"]
+      forces:
+        - { name: "Arab rebels", family: sharifate, commanders: [] }
+        - { name: "Egyptian gunners", family: egypt, commanders: [], strength: "MacMunn and Falls: two guns", strength_claims: ["060.8"] }
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: []
+      strength: "MacMunn and Falls: 1,000; Ünal: 1,200"
+      strength_claims: ["060.6"]
+      casualties: "The whole garrison taken prisoner"
+      casualties_claims: ["060.11"]
+  outcome: "Mecca taken by Sharif Hussein's men"
+- id: erzincan-1916
+  page: erzincan
+  phases: false
+  name: "Battle of Erzincan"
+  date: "2 – 25 July 1916"
+  site: "Erzincan"
+  sides:
+    - name: "Russia"
+      family: russia
+      commanders: ["Nikolai Yudenich"]
+      strength: "Eşki: 36,145 foot and 3,905 horse with 95 guns in the I Caucasian Corps alone"
+      strength_claims: ["060.79"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Vehip Pasha"]
+      strength: "Eşki: 30,700 foot and 1,650 horse with 65 guns, against that corps"
+      strength_claims: ["060.79"]
+      casualties: "Korsun: up to 17,000 taken prisoner; Maslovsky: more than 17,000"
+      casualties_claims: ["060.31"]
+  outcome: "Russian victory"
+- id: romani-1916
+  page: romani
+  phases: false
+  name: "Battle of Romani"
+  date: "3 – 5 August 1916"
+  site: "Romani"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Archibald Murray", "Herbert Lawrence"]
+      strength: "MacMunn and Falls: about 14,000 rifles on 22 July, before a second division joined"
+      strength_claims: ["060.80"]
+      casualties: "MacMunn and Falls: 1,130, of them 202 killed; Wavell: about 1,100"
+      casualties_claims: ["060.59"]
+      forces:
+        - { name: "British infantry and yeomanry", family: britain, commanders: [] }
+        - { name: "Australian and New Zealand horsemen", family: britain, commanders: ["Harry Chauvel"] }
+    - name: "Ottoman Empire and its allies"
+      family: ottoman
+      commanders: ["Friedrich Kress von Kressenstein"]
+      strength: "MacMunn and Falls, and Wavell: about 16,000; Gullett: about 18,000; Cemal Pasha: 10,000"
+      strength_claims: ["060.45"]
+      casualties: "MacMunn and Falls: nearly 4,000 taken prisoner to 12 August; the whole loss by an account in MacMunn and Falls: 5,500 to 6,000; Wavell: near half of 16,000; Murray: 9,000"
+      casualties_claims: ["060.57", "060.58"]
+      forces:
+        - { name: "Ottoman 3rd Division and camel regiment", family: ottoman, commanders: [] }
+        - { name: "German and Austro-Hungarian gunners", family: germany, commanders: [] }
+  outcome: "British victory"
+- id: rafa-1917
+  page: rafa
+  phases: false
+  name: "Battle of Rafa"
+  date: "9 January 1917"
+  site: "El Magruntein"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Philip Chetwode"]
+      casualties: "Wavell, and Gullett: 71 killed and 415 wounded"
+      casualties_claims: ["060.74"]
+      forces:
+        - { name: "Australian and New Zealand horsemen", family: britain, commanders: ["Harry Chauvel"] }
+        - { name: "British yeomanry and Camel Brigade", family: britain, commanders: [] }
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: []
+      strength: "Wavell: about 2,000"
+      strength_claims: ["060.66"]
+      casualties: "Wavell, and Gullett: about 200 killed; Wavell: 1,635 taken prisoner; Gullett: 1,602"
+      casualties_claims: ["060.72", "060.73"]
+  outcome: "British victory"

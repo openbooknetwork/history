@@ -1,0 +1,20 @@
+lnglat: [39.49, 39.75]
+name: "Battle of Erzincan"
+date: "2 – 25 July 1916"
+result: "Russian victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Erzincan_(1916)
+default_language: en
+images: [vehip-pasha-third-army]
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Russia"
+    color: russia
+    commanders: ["Nikolai Yudenich"]
+    strength: "36,145 foot and 3,905 horse with 95 guns in the I Caucasian Corps alone*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Vehip Pasha"]
+    strength: "30,700 foot and 1,650 horse with 65 guns, against that corps*"
+    casualties: "About 17,000 taken prisoner*"

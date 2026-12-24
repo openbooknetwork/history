@@ -1,0 +1,28 @@
+lnglat: [39.826, 21.423]
+name: "Battle of Mecca"
+date: "10 June – 9 July 1916"
+result: "Mecca taken by Sharif Hussein's men"
+source: https://en.wikipedia.org/wiki/Battle_of_Mecca_(1916)
+default_language: en
+images: [sharif-hussein-of-mecca]
+families:
+  sharifate: { color: "#3f8f4f", color_dark: "#82cf90" }
+  egypt: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Sharif Hussein and his allies"
+    color: sharifate
+    commanders: ["Sharif Hussein"]
+    forces:
+      - name: "Arab rebels"
+        color: sharifate
+        commanders: []
+      - name: "Egyptian gunners"
+        color: egypt
+        commanders: []
+        strength: "Two guns*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: []
+    strength: "1,000 to 1,200*"
+    casualties: "The whole garrison taken prisoner"

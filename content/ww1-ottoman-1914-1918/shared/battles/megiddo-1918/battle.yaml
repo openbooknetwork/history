@@ -1,0 +1,21 @@
+lnglat: [34.883, 32.4]
+name: "Battle of Megiddo"
+date: "19 – 25 September 1918"
+result: "British victory: the Seventh and Eighth Armies are broken and the Fourth retreats"
+source: "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
+default_language: en
+images: [allenby-1918]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "British Empire"
+    color: britain
+    commanders: ["Edmund Allenby", "Edward Bulfin", "Harry Chauvel", "Edward Chaytor"]
+    strength: "About 12,000 sabres, 57,000 rifles and 540 guns*"
+    casualties: "5,666 in the whole advance, to the end of October*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Otto Liman von Sanders", "Mustafa Kemal", "Cevat Pasha", "Mersinli Cemal Pasha"]
+    strength: "By British reckoning about 26,000 rifles to 32,000 rifles and 400 guns*"
+    casualties: "Over 75,000 taken prisoner in the whole advance, to the end of October*"

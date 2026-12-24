@@ -1,0 +1,36 @@
+lnglat: [32.648, 30.992]
+name: "Battle of Romani"
+date: "3 – 5 August 1916"
+result: "British victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Romani
+default_language: en
+images: [kress-von-kressenstein-1916]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Empire"
+    color: britain
+    commanders: ["Archibald Murray", "Herbert Lawrence"]
+    strength: "About 14,000 rifles on 22 July, before a second division joined*"
+    casualties: "About 1,100, of them 202 killed*"
+    forces:
+      - name: "British infantry and yeomanry"
+        color: britain
+        commanders: []
+      - name: "Australian and New Zealand horsemen"
+        color: britain
+        commanders: ["Harry Chauvel"]
+  - name: "Ottoman Empire and its allies"
+    color: ottoman
+    commanders: ["Friedrich Kress von Kressenstein"]
+    strength: "About 16,000; other counts from 10,000 to 18,000*"
+    casualties: "Nearly 4,000 taken prisoner to 12 August; 5,500 to 9,000 in all*"
+    forces:
+      - name: "Ottoman 3rd Division and camel regiment"
+        color: ottoman
+        commanders: []
+      - name: "German and Austro-Hungarian gunners"
+        color: germany
+        commanders: []

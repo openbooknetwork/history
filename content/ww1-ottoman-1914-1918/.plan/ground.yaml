@@ -1,0 +1,1603 @@
+story: ww1-ottoman-1914-1918
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features:
+  - arhavi
+  - diyala-river
+  - jordan
+  - kapisre
+  - tigris
+  - yarkon
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: >-
+      the Russian frontier of 1914 from the Black Sea to Little Ararat: no claim gives its course. Sarikamish, Bardız, Ardahan and Oltu lie on the Russian side
+      (020.1, 020.19), Azap and Köprüköy on the Ottoman side with the front of November 1914 about 25 km inside it (010.47), Hopa and Id Ottoman, Batum and
+      Kaghyzman Russian
+    from: [41.44, 41.48]
+    to: [44.47, 39.62]
+    points: 20
+    km: 374.2
+  - 'n': 2
+    kind: estimate
+    why: 'closes the Russian side of the frontier through Persia, Armenia, Georgia and the Black Sea: it is no border'
+    from: [44.47, 39.62]
+    to: [41.44, 41.48]
+    points: 7
+    km: 596.8
+  - 'n': 3
+    kind: estimate
+    why: >-
+      the Ottoman frontier with Bulgaria west of the Maritsa, Adrianople and Dimetoka Ottoman, Dedeagach Bulgarian: the map design draws eastern Thrace to the
+      Maritsa in the borders of 1914, and no claim gives them
+    from: [26.36, 41.74]
+    to: [26.02, 40.7]
+    points: 6
+    km: 132.9
+  - 'n': 4
+    kind: estimate
+    why: 'closes the Ottoman side of the frontier through Turkish Thrace of today: it is no border'
+    from: [26.02, 40.7]
+    to: [26.36, 41.74]
+    points: 5
+    km: 208.3
+  - 'n': 5
+    kind: estimate
+    why: >-
+      the Greek frontier with Bulgaria of 1913 by the lower Nestos, Kavala Greek and Xanthi Bulgarian: the map design gives Bulgaria the Aegean coast to the
+      Maritsa, and no claim gives the line
+    from: [24.82, 40.78]
+    to: [24.5, 41.6]
+    points: 4
+    km: 96
+  - 'n': 6
+    kind: estimate
+    why: 'closes western Thrace through Bulgaria, Turkey and the Aegean Sea north of Samothrace: it is no border'
+    from: [24.5, 41.6]
+    to: [24.82, 40.78]
+    points: 6
+    km: 504.3
+  - 'n': 7
+    kind: estimate
+    why: >-
+      the open sea round Patmos, Leros, Kos, Rhodes and Karpathos: the map design draws the Dodecanese Italian, no claim speaks of them, and the coasts cut the
+      line
+    from: [26.35, 37.4]
+    to: [26.35, 37.4]
+    points: 14
+    km: 711.5
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the open sea round Imbros: the islands before the Dardanelles are Greek in the map design, the Allies used them as bases (090.68 has Lemnos), and the
+      coast cuts the line
+    from: [25.6, 40.08]
+    to: [25.6, 40.08]
+    points: 6
+    km: 103.2
+  - 'n': 9
+    kind: estimate
+    why: 'the open sea round Tenedos, drawn Greek with Imbros and Lemnos after the map design: the coast cuts the line'
+    from: [25.93, 39.78]
+    to: [25.93, 39.78]
+    points: 6
+    km: 46.1
+  - 'n': 10
+    kind: estimate
+    why: 'the open sea round Cyprus, which the map design draws British by its coast: no claim speaks of it'
+    from: [32.1, 35.1]
+    to: [32.1, 35.1]
+    points: 14
+    km: 619.6
+  - 'n': 11
+    kind: estimate
+    why: 'the open sea round Malta and Gozo, which the map design draws British by their coast: no claim speaks of them'
+    from: [14.1, 36.05]
+    to: [14.1, 36.05]
+    points: 7
+    km: 144.8
+  - 'n': 12
+    kind: estimate
+    why: >-
+      the Austro-Italian frontier of 1914 from the Alps to the Adriatic, Cortina, Gorizia and Trieste Austrian: the map design draws the frontiers of 1914, and
+      no claim gives this one
+    from: [11.9, 46.42]
+    to: [13.25, 45.6]
+    points: 10
+    km: 250.6
+  - 'n': 13
+    kind: estimate
+    why: 'closes the Austrian side through the Adriatic, Croatia and Austria: it is no border'
+    from: [13.25, 45.6]
+    to: [11.9, 46.42]
+    points: 6
+    km: 831.4
+  - 'n': 14
+    kind: estimate
+    why: >-
+      the frontier of Austria-Hungary and Romania with Russian Bessarabia from the map's edge to the Prut, Khotin Russian and Czernowitz Austrian: the map
+      design draws the frontiers of 1914, and no claim gives this one
+    from: [26.25, 48.55]
+    to: [26.64, 48.25]
+    points: 4
+    km: 61
+  - 'n': 15
+    kind: estimate
+    why: 'closes the Austrian side through Moldavia, Hungary and Galicia: it is no border'
+    from: [26.64, 48.25]
+    to: [26.25, 48.55]
+    points: 5
+    km: 943.7
+  - 'n': 16
+    kind: estimate
+    why: >-
+      the desert edge between the Ottoman provinces and the emirates of Hail and Nejd: the map design calls it a rough line. Medina, the railway, Mecca, Taif
+      (060.20) and Basra lie on the Ottoman side, Kuwait outside it; no claim gives a line
+    from: [44.5, 17.3]
+    to: [47.1, 30]
+    points: 21
+    km: 2521.2
+  - 'n': 17
+    kind: estimate
+    why: 'closes the emirates through Kuwait, the Gulf and the map''s southern and eastern edges: it is no border'
+    from: [47.1, 30]
+    to: [44.5, 17.3]
+    points: 8
+    km: 2964.9
+  - 'n': 18
+    kind: estimate
+    why: >-
+      the Ottoman frontier with Persia from the Gulf up the Shatt al-Arab to the mountains, Abadan and Muhammera Persian: the map design draws the frontiers of
+      1914, no claim gives this one, and it is taken as close to the border of today
+    from: [48.5303, 29.961]
+    to: [44.7646, 37.1425]
+    points: 293
+    km: 1309.5
+  - 'n': 19
+    kind: estimate
+    why: >-
+      the Ottoman frontier with Persia east of Van, Urmia Persian and Bayezid Ottoman: the map design draws the frontiers of 1914, no claim gives this one, and
+      it is taken as close to the border of today
+    from: [44.7646, 37.1425]
+    to: [44.8078, 39.6399]
+    points: 120
+    km: 439.8
+  - 'n': 20
+    kind: estimate
+    why: >-
+      the Russian frontier with Persia along the Aras and over the Mughan steppe: the map design draws the frontiers of 1914, no claim gives this one, and it is
+      taken as close to the border of today
+    from: [44.8078, 39.6399]
+    to: [48.8759, 38.4343]
+    points: 130
+    km: 620.9
+  - 'n': 21
+    kind: estimate
+    why: >-
+      the Russian frontier with Persia by the Atrek east of the Caspian Sea: the map design draws the frontiers of 1914, no claim gives this one, and it is
+      taken as close to the border of today
+    from: [53.9123, 37.3434]
+    to: [54.3659, 37.362]
+    points: 6
+    km: 41.5
+  - 'n': 22
+    kind: estimate
+    why: >-
+      the frontier from Rafa to the Gulf of Aqaba: 060.76 has the British at the frontier of Palestine once Rafa was taken, no claim gives its course to the
+      Gulf, and it is taken as the border of today
+    from: [34.1985, 31.3135]
+    to: [34.8861, 29.4899]
+    points: 21
+    km: 216.5
+  - 'n': 23
+    kind: estimate
+    why: 'the border of Egypt with Libya: the map design draws the frontiers of 1914, no claim gives this one, and it is taken as close to the border of today'
+    from: [24.9824, 21.996]
+    to: [25.1517, 31.6563]
+    points: 40
+    km: 1102
+  - 'n': 24
+    kind: estimate
+    why: >-
+      the Russian frontier with Romania along the Prut, Bessarabia Russian: the map design draws the frontiers of 1914, no claim gives this one, and it is taken
+      as close to the border of today
+    from: [28.2009, 45.4621]
+    to: [26.6169, 48.2584]
+    points: 155
+    km: 426.4
+  - 'n': 25
+    kind: estimate
+    why: >-
+      the Greek frontier of 1913 with Albania, Serbia and Bulgaria: the map design draws the frontiers of 1914, no claim gives this one, and it is taken as
+      close to the border of today
+    from: [20, 39.6939]
+    to: [26.3325, 41.7135]
+    points: 247
+    km: 838.7
+  - 'n': 26
+    kind: estimate
+    why: >-
+      the Ottoman frontier with Bulgaria from the Black Sea to the Maritsa: the map design draws the frontiers of 1914, no claim gives this one, and it is taken
+      as close to the border of today
+    from: [26.3325, 41.7135]
+    to: [28.0173, 41.9718]
+    points: 63
+    km: 197.4
+  - 'n': 27
+    kind: estimate
+    why: >-
+      the crest of the Caucasus and the Samur, the southern edge of the Russian land in 1918: inferred from the government at Tiflis (080.61) and the Russian
+      army's leaving (080.63), and taken along the border of today
+    from: [48.5807, 41.8452]
+    to: [39.9874, 43.3886]
+    points: 196
+    km: 980.6
+  - 'n': 28
+    kind: estimate
+    why: 'the Ukraine of 1918 against Russia by the later border, as the map design says: no claim speaks of it'
+    from: [39.8542, 48.4999]
+    to: [38.2162, 47.1034]
+    points: 71
+    km: 297
+  - 'n': 29
+    kind: estimate
+    why: 'the Allied line at Helles on 27 April 1915: 030.79 gives it as three miles long and two inland, before Krithia; its ends on the two shores are inferred'
+    from: [26.165, 40.09]
+    to: [26.247, 40.055]
+    points: 5
+    km: 8.1
+  - 'n': 30
+    kind: estimate
+    why: 'the open sea off the beachhead: the coast cuts it, and it is no border'
+    from: [26.247, 40.055]
+    to: [26.165, 40.09]
+    points: 6
+    km: 19.3
+  - 'n': 31
+    kind: estimate
+    why: >-
+      the Allied line at Helles from June 1915, about 1,200 metres south of Krithia (040.17), forward on the coast beside Gully Ravine (040.15) and back above
+      Kereves Dere (040.13): the course between is inferred
+    from: [26.165, 40.107]
+    to: [26.262, 40.062]
+    points: 7
+    km: 10
+  - 'n': 32
+    kind: estimate
+    why: 'the open sea off the beachhead: the coast cuts it, and it is no border'
+    from: [26.262, 40.062]
+    to: [26.165, 40.107]
+    points: 6
+    km: 22.4
+  - 'n': 33
+    kind: sourced
+    claim: '030.74'
+    from: [26.276, 40.216]
+    to: [26.295, 40.239]
+    points: 4
+    km: 3.1
+  - 'n': 34
+    kind: sourced
+    claim: '030.74'
+    from: [26.295, 40.239]
+    to: [26.278, 40.25]
+    points: 3
+    km: 1.9
+  - 'n': 35
+    kind: estimate
+    why: 'the open sea off the beachhead: the coast cuts it, and it is no border'
+    from: [26.278, 40.25]
+    to: [26.276, 40.216]
+    points: 4
+    km: 10.8
+  - 'n': 36
+    kind: estimate
+    why: >-
+      the old Anzac line (030.74) with the Lone Pine trenches, which the map design counts to the land held from August 1915; it is drawn a few hundred metres
+      further forward on 400 Plateau
+    from: [26.276, 40.216]
+    to: [26.295, 40.239]
+    points: 5
+    km: 3.1
+  - 'n': 37
+    kind: estimate
+    why: >-
+      the line of late August 1915 from the old Anzac line by the Apex, which held (040.54), below Chunuk Bair and Hill 971, which stayed Ottoman (040.56), over
+      the plain east of Green Hill, taken on 7 August (GallipoliV2Pt19), to the foot of Scimitar Hill, which stayed Ottoman (040.67), by the British line at
+      Sulajik (GallipoliV2Pt25), short of Tekke Tepe (040.64), to the old line on Kiretch Tepe (040.65): the sources give the places and no line
+    from: [26.295, 40.239]
+    to: [26.255, 40.365]
+    points: 15
+    km: 15.5
+  - 'n': 38
+    kind: estimate
+    why: 'the open sea off the beachhead: the coast cuts it, and it is no border'
+    from: [26.255, 40.365]
+    to: [26.276, 40.216]
+    points: 6
+    km: 27.4
+  - 'n': 39
+    kind: estimate
+    why: 'overruns Persia east of the Shatt al-Arab, from the Gulf to Qurna: the frontier cuts it'
+    from: [48.7, 29.7]
+    to: [47.5, 31.07]
+    points: 5
+    km: 228.5
+  - 'n': 40
+    kind: estimate
+    why: just above Qurna, which surrendered on 9 December 1914 (010.70), the end of the land held
+    from: [47.5, 31.07]
+    to: [47.35, 31]
+    points: 3
+    km: 20
+  - 'n': 41
+    kind: estimate
+    why: >-
+      west of the Shatt al-Arab from Qurna (010.70) by Basra (010.68) with Shaiba (020.57) to the sea at Fao (010.56): no source gives how far from the river
+      the land held went: drawn some 15 km from it
+    from: [47.35, 31]
+    to: [48.38, 29.7]
+    points: 11
+    km: 206
+  - 'n': 42
+    kind: estimate
+    why: 'the open sea off Fao: the coast cuts it, and it is no border'
+    from: [48.38, 29.7]
+    to: [48.7, 29.7]
+    points: 2
+    km: 30.9
+  - 'n': 43
+    kind: estimate
+    why: >-
+      east of the Tigris from Qurna by Amara to Ali Gharbi, towns the map design takes from Moberly's history: no source gives how far from the river the land
+      held went: drawn some 15 km from it, short of Persia
+    from: [47.5, 31.07]
+    to: [46.85, 32.5]
+    points: 7
+    km: 177.3
+  - 'n': 44
+    kind: estimate
+    why: 'just above Ali Gharbi, where the British force gathered before Es Sinn: 040.70 has the Ottoman lines at Es Sinn, below Kut'
+    from: [46.85, 32.5]
+    to: [46.55, 32.4]
+    points: 4
+    km: 41.2
+  - 'n': 45
+    kind: estimate
+    why: 'west of the Tigris from Ali Gharbi by Amara to the Euphrates strip: no source gives how far from the river the land held went: drawn some 15 km from it'
+    from: [46.55, 32.4]
+    to: [47.3, 31.12]
+    points: 6
+    km: 162.5
+  - 'n': 46
+    kind: estimate
+    why: >-
+      north of the Euphrates and round Nasiriya, which the map design takes from Moberly's history: no source gives how far from the river the land held went:
+      drawn some 15 km from it
+    from: [47.3, 31.12]
+    to: [46.08, 31.08]
+    points: 6
+    km: 125.1
+  - 'n': 47
+    kind: estimate
+    why: 'south of the Euphrates from Nasiriya to Qurna: no source gives how far from the river the land held went: drawn some 15 km from it'
+    from: [46.08, 31.08]
+    to: [47.35, 31]
+    points: 6
+    km: 144.8
+  - 'n': 48
+    kind: estimate
+    why: 'north of the Tigris by Sheikh Saad (050.42) to the marsh of Suwaikiya (050.44): how far the land held went is inferred'
+    from: [46.85, 32.5]
+    to: [46.2, 32.72]
+    points: 4
+    km: 66.9
+  - 'n': 49
+    kind: estimate
+    why: 'south of the Tigris by Sheikh Saad (050.42): how far the land held went is inferred'
+    from: [46.1, 32.45]
+    to: [46.55, 32.4]
+    points: 4
+    km: 44
+  - 'n': 50
+    kind: estimate
+    why: 'round Kut, entered on 29 September 1915 (040.81), and the lines of Es Sinn below it (040.70): the edge beyond the town is inferred'
+    from: [46.2, 32.72]
+    to: [46.1, 32.45]
+    points: 8
+    km: 100.9
+  - 'n': 51
+    kind: estimate
+    why: 'the British side of the Hanna trenches, which ran from the Tigris to the Suwaikiya marsh (050.44): the marsh side above them is inferred'
+    from: [46.2, 32.72]
+    to: [46.11, 32.61]
+    points: 4
+    km: 15.4
+  - 'n': 52
+    kind: estimate
+    why: 'the right bank opposite the Hanna trenches, short of the Dujaila redoubt: inferred from the front on the left bank (050.44)'
+    from: [46.11, 32.61]
+    to: [46.1, 32.45]
+    points: 3
+    km: 18.5
+  - 'n': 53
+    kind: estimate
+    why: 'the British side of Sannaiyat on the left bank, where the last attack failed on 22 April 1916 (050.68): Hanna behind it was taken (050.67)'
+    from: [46.2, 32.72]
+    to: [46.055, 32.6]
+    points: 4
+    km: 22.6
+  - 'n': 54
+    kind: estimate
+    why: 'round Bait Isa on the right bank, taken on 17 April 1916 (050.67), the Dujaila redoubt Ottoman: the edge south of it is inferred'
+    from: [46.055, 32.6]
+    to: [46.1, 32.45]
+    points: 5
+    km: 33.7
+  - 'n': 55
+    kind: estimate
+    why: 'the besieged town of Kut in its bend of the Tigris (050.15, 050.70), with the ground north of it: the claims give the town and no line'
+    from: [45.785, 32.505]
+    to: [45.785, 32.505]
+    points: 10
+    km: 19.2
+  - 'n': 56
+    kind: sourced
+    claim: '070.6'
+    feature: tigris
+    from: [46.0354, 32.6247]
+    to: [45.7134, 32.5355]
+    points: 18
+    km: 41.2
+  - 'n': 57
+    kind: estimate
+    why: 'from the Ottoman line at Sannaiyat (070.6) to the Tigris below it: a step to the river bank'
+    from: [46.055, 32.6]
+    to: [46.0354, 32.6247]
+    points: 2
+    km: 3.3
+  - 'n': 58
+    kind: estimate
+    why: 'the right bank beyond the Hai, reached on 14 December 1916 (070.85), to the Shumran bend: how far south of the river the land held went is inferred'
+    from: [45.7134, 32.5355]
+    to: [46.1, 32.45]
+    points: 7
+    km: 75
+  - 'n': 59
+    kind: sourced
+    claim: '070.25'
+    feature: diyala-river
+    from: [44.5068, 33.2213]
+    to: [44.5786, 33.417]
+    points: 28
+    km: 33.5
+  - 'n': 60
+    kind: estimate
+    why: 'north of the Tigris from the Diyala down to Kut, left on 24 February 1917 (070.17): the edge away from the river is inferred'
+    from: [44.5786, 33.417]
+    to: [46.2, 32.72]
+    points: 8
+    km: 178.6
+  - 'n': 61
+    kind: estimate
+    why: 'the right bank of the Tigris from the bridge at Bawi (070.27) down to the Hai (070.85): the edge away from the river is inferred'
+    from: [44.51, 33.22]
+    to: [46.1, 32.45]
+    points: 9
+    km: 199.8
+  - 'n': 62
+    kind: estimate
+    why: 'east of the Tigris from Kut by Baghdad to the east of Samarra (070.38, 070.41): how far the land held went is inferred'
+    from: [46.2, 32.72]
+    to: [44.2, 34.15]
+    points: 8
+    km: 261.3
+  - 'n': 63
+    kind: estimate
+    why: >-
+      east of the Tigris from Kut round Balad Ruz and Shahraban, held in September 1917, and Mandali, taken on 29 September, then from Shahraban west to the
+      Diyala and on to the east of Samarra (070.41): the towns are in Moberly's history (2015.210669), and the edge between them is inferred
+    from: [46.2, 32.72]
+    to: [44.2, 34.15]
+    points: 13
+    km: 310.3
+  - 'n': 64
+    kind: estimate
+    why: >-
+      east of the Tigris from Kut by Balad Ruz and Mandali to the Persian frontier, and along it to Khaniqin, where the 14th Division stood east of the Diyala
+      in October 1918 (Moberly, 2015.210669): the edge south of Mandali is inferred, and the frontier cuts the rest
+    from: [46.2, 32.72]
+    to: [45.55, 34.45]
+    points: 9
+    km: 273.8
+  - 'n': 65
+    kind: estimate
+    why: 'just above Samarra, the end of the land held (070.41): Tikrit was Ottoman'
+    from: [44.2, 34.15]
+    to: [43.75, 34]
+    points: 5
+    km: 77.8
+  - 'n': 66
+    kind: estimate
+    why: 'over the steppe from the Tigris below Samarra to the Euphrates: no source gives the edge between the rivers'
+    from: [43.75, 34]
+    to: [43.72, 33.45]
+    points: 4
+    km: 72.1
+  - 'n': 67
+    kind: estimate
+    why: just above Falluja, which the map design takes from Moberly's history as the end on the Euphrates in the spring of 1917
+    from: [43.72, 33.45]
+    to: [43.75, 33.25]
+    points: 3
+    km: 26.4
+  - 'n': 68
+    kind: estimate
+    why: just above Ramadi, taken on 28 and 29 September 1917 (080.18)
+    from: [43.72, 33.45]
+    to: [43.75, 33.25]
+    points: 7
+    km: 114.3
+  - 'n': 69
+    kind: estimate
+    why: >-
+      above Hit, which the British held from 1918 with detachments beyond it at Sahiliya, in October too (Moberly, 2015.210669): the edges north and south of
+      the Euphrates are inferred
+    from: [43.72, 33.45]
+    to: [43.75, 33.25]
+    points: 11
+    km: 230.2
+  - 'n': 70
+    kind: estimate
+    why: 'west of the Euphrates down to Nasiriya: the land between the rivers below Baghdad and Falluja is drawn as held, and no source gives its western edge'
+    from: [43.75, 33.25]
+    to: [46.08, 31.08]
+    points: 10
+    km: 375.9
+  - 'n': 71
+    kind: estimate
+    why: >-
+      from Khaniqin by Kifri and Tuz Khurmatli, held since the summer of 1918, round Kirkuk, taken on 25 October 1918, to the Little Zab: the towns are in
+      Moberly's history (2015.210669), and the edge beyond them is inferred
+    from: [45.55, 34.45]
+    to: [44.25, 35.7]
+    points: 8
+    km: 189.8
+  - 'n': 72
+    kind: estimate
+    why: >-
+      down the Little Zab to the Tigris: the map design has the land held go east to it, the 18th Division barred the way over the river to the east (090.63),
+      and no claim names the Zab as the line
+    from: [44.25, 35.7]
+    to: [43.4539, 35.2423]
+    points: 114
+    km: 139.4
+  - 'n': 73
+    kind: estimate
+    why: >-
+      the ground south of Sharqat, where the 17th Division stood on 28 October 1918 (090.63), and west of the Fat-ha gorge, left on 23 October (090.61): the
+      edge is inferred
+    from: [43.4539, 35.2423]
+    to: [43.3, 34.85]
+    points: 5
+    km: 89.3
+  - 'n': 74
+    kind: estimate
+    why: >-
+      over the Little Zab and just north of Qaiyara on the Tigris, where the British stood on 31 October 1918 (090.73): Mosul was Ottoman, and the edges east
+      and west are inferred
+    from: [44.25, 35.7]
+    to: [43.3, 34.85]
+    points: 9
+    km: 224.2
+  - 'n': 75
+    kind: estimate
+    why: 'west of the Tigris by Tikrit to the south of Samarra: the advance of October 1918 went up the river (090.61), and the edge is inferred'
+    from: [43.3, 34.85]
+    to: [43.75, 34]
+    points: 4
+    km: 103.8
+  - 'n': 76
+    kind: estimate
+    why: 'the open sea off Palestine from Rafa to the front: the coast cuts it, and it is no border'
+    from: [34.1, 31.36]
+    to: [34.28, 31.5]
+    points: 2
+    km: 23.1
+  - 'n': 77
+    kind: estimate
+    why: 'overruns the frontier south-west of Rafa into Sinai: the frontier cuts it'
+    from: [34.1, 31.36]
+    to: [34.28, 31]
+    points: 3
+    km: 45.9
+  - 'n': 78
+    kind: estimate
+    why: >-
+      the Wadi Ghazze, the line the British crossed on 26 March 1917 and went back over on the 28th (070.46, 070.54): no map server gave its course, so it is
+      drawn in few points past the marker of the plan
+    from: [34.34, 31.485]
+    to: [34.49, 31.24]
+    points: 8
+    km: 31.9
+  - 'n': 79
+    kind: estimate
+    why: 'from the Wadi Ghazze south of Shellal back to the frontier: no source gives where the land held ended in the desert'
+    from: [34.49, 31.24]
+    to: [34.28, 31]
+    points: 4
+    km: 33.6
+  - 'n': 80
+    kind: estimate
+    why: 'from the dunes to the ridge of Mansura, before Gaza, which stayed Ottoman (070.72): the edge at the coast is inferred'
+    from: [34.36, 31.525]
+    to: [34.445, 31.472]
+    points: 4
+    km: 10
+  - 'n': 81
+    kind: sourced
+    claim: '070.63'
+    from: [34.445, 31.472]
+    to: [34.506, 31.45]
+    points: 3
+    km: 6.4
+  - 'n': 82
+    kind: estimate
+    why: >-
+      from Sheikh Abbas south behind the Wadi Ghazze to the frontier: the two armies dug in after April 1917 (070.72), and no claim gives the line before
+      Beersheba
+    from: [34.506, 31.45]
+    to: [34.28, 31]
+    points: 8
+    km: 59.3
+  - 'n': 83
+    kind: estimate
+    why: >-
+      before Gaza (080.28), Hareira and Sheria (080.27) and short of Tel el Khuweilfe (080.25), all Ottoman after 31 October 1917, round Beersheba (080.12): the
+      line between is inferred
+    from: [34.506, 31.45]
+    to: [34.95, 31.3]
+    points: 9
+    km: 51.4
+  - 'n': 84
+    kind: estimate
+    why: 'east and south of Beersheba (080.12) to the frontier: no source gives where the land held ended in the desert'
+    from: [34.95, 31.3]
+    to: [34.28, 31]
+    points: 5
+    km: 80.2
+  - 'n': 85
+    kind: estimate
+    why: the British side of the Ottoman line Zernuqa, Mughar, Qatra of 13 November 1917 (080.35), then along the west of the Hebron hills, which is inferred
+    from: [34.52, 31.86]
+    to: [34.95, 31.3]
+    points: 9
+    km: 84.4
+  - 'n': 86
+    kind: sourced
+    claim: '080.40'
+    feature: yarkon
+    from: [34.776, 32.1036]
+    to: [34.9198, 32.1104]
+    points: 24
+    km: 20.1
+  - 'n': 87
+    kind: estimate
+    why: 'from the mouth of the Nahr el Auja out to sea: it is no border'
+    from: [34.68, 32.11]
+    to: [34.776, 32.1036]
+    points: 2
+    km: 9.1
+  - 'n': 88
+    kind: estimate
+    why: >-
+      from the Nahr el Auja along the foot of the hills west of Jerusalem, Bethlehem and Hebron, with Junction Station (080.39) held: the advance into the hills
+      began on 19 November 1917 (080.43), and the edge is inferred
+    from: [34.9198, 32.1104]
+    to: [34.95, 31.3]
+    points: 9
+    km: 93.4
+  - 'n': 89
+    kind: estimate
+    why: >-
+      from the coast at Arsuf, short of Tabsor (090.43), over the hills north of Bire and of Jericho to the Jordan: Arsuf and Jericho the map design takes from
+      the official histories, the Ottoman line was pushed north to 30 December 1917 (080.54), and the line between is inferred
+    from: [34.7, 32.215]
+    to: [35.52, 31.97]
+    points: 9
+    km: 84.2
+  - 'n': 90
+    kind: sourced
+    claim: '090.9'
+    feature: jordan
+    from: [35.5376, 31.9703]
+    to: [35.5573, 31.7698]
+    points: 10
+    km: 24.3
+  - 'n': 91
+    kind: estimate
+    why: 'down the Dead Sea and west over the desert to the frontier: no source gives where the land held in southern Palestine ended'
+    from: [35.5573, 31.7698]
+    to: [34.28, 31]
+    points: 8
+    km: 203.1
+  - 'n': 92
+    kind: estimate
+    why: >-
+      by the towns reached from 20 to 25 September 1918, Acre, Tiberias and Samakh (the Brief Record, grearich), Nazareth (090.45), Beisan (090.46), Es Salt and
+      Amman (090.48), Deraa Ottoman: the edges between the towns are inferred
+    from: [34.95, 32.99]
+    to: [35.5573, 31.7698]
+    points: 18
+    km: 240.5
+  - 'n': 93
+    kind: estimate
+    why: 'from the coast north of Tripoli by Homs and Hama (090.57) to a line just north of Aleppo (090.72): the hills to the west are inferred'
+    from: [35.62, 34.78]
+    to: [37.4, 36.2]
+    points: 9
+    km: 283.5
+  - 'n': 94
+    kind: estimate
+    why: >-
+      the desert east of Aleppo, Hama, Homs (090.57), Damascus (090.54), Deraa (090.51) and Amman (090.48): the claims give the towns, and the edge in the
+      desert is inferred
+    from: [37.4, 36.2]
+    to: [35.5573, 31.7698]
+    points: 13
+    km: 564.6
+  - 'n': 95
+    kind: estimate
+    why: 'the open sea off the coast held: the coast cuts it, and it is no border'
+    from: [34.28, 31.5]
+    to: [34.36, 31.525]
+    points: 2
+    km: 8.1
+  - 'n': 96
+    kind: estimate
+    why: 'the mouth of the Wadi Ghazze, from the open sea: it is no border'
+    from: [34.28, 31.5]
+    to: [34.34, 31.485]
+    points: 2
+    km: 5.9
+  - 'n': 97
+    kind: estimate
+    why: 'the open sea off the coast held: the coast cuts it, and it is no border'
+    from: [34.28, 31.5]
+    to: [34.36, 31.525]
+    points: 2
+    km: 8.1
+  - 'n': 98
+    kind: estimate
+    why: 'the open sea off the coast held: the coast cuts it, and it is no border'
+    from: [34.28, 31.5]
+    to: [34.52, 31.86]
+    points: 4
+    km: 46.3
+  - 'n': 99
+    kind: estimate
+    why: 'the open sea off the coast held: the coast cuts it, and it is no border'
+    from: [34.28, 31.5]
+    to: [34.68, 32.11]
+    points: 5
+    km: 78.1
+  - 'n': 100
+    kind: estimate
+    why: 'the open sea off the coast held: the coast cuts it, and it is no border'
+    from: [34.28, 31.5]
+    to: [34.7, 32.215]
+    points: 5
+    km: 89.2
+  - 'n': 101
+    kind: estimate
+    why: 'the open sea off the coast held: the coast cuts it, and it is no border'
+    from: [34.28, 31.5]
+    to: [34.95, 32.99]
+    points: 7
+    km: 181
+  - 'n': 102
+    kind: estimate
+    why: 'the open sea off the coast held: the coast cuts it, and it is no border'
+    from: [34.28, 31.5]
+    to: [35.62, 34.78]
+    points: 11
+    km: 389.8
+  - 'n': 103
+    kind: estimate
+    why: 'overruns Russia from the Black Sea to the frontier''s end at Little Ararat: the frontier cuts it'
+    from: [41.44, 41.48]
+    to: [44.7, 39.7]
+    points: 6
+    km: 362.3
+  - 'n': 104
+    kind: estimate
+    why: 'overruns Persia from Little Ararat to the mountains south-east of Van: the frontier cuts it'
+    from: [44.7, 39.7]
+    to: [44.8, 38.3]
+    points: 3
+    km: 156.1
+  - 'n': 105
+    kind: estimate
+    why: >-
+      from the south-east corner of Lake Van round Başkale to the Persian frontier: Nazarbekov took the town on 22 May 1915 and came back to it on 15 June, and
+      Russian cavalry stood by Van and Başkale in July (BirinciDunyaDoguCephe; Maslovsky). Refugees from the Hakkari mountains reached it in safety in the
+      autumn of 1915, a correspondent on the road from Diliman to Van passed the country round it at the end of October, nearly 3,000 refugees were in it in
+      March 1916, and in April the Russian Government wanted the Assyrians to settle and plough there (treatmentofarmen00toynuoft). No source gives the day the
+      Russians came back after the retreat of the summer of 1915, so the first weeks from August are inferred; so is 1917, for which no source read names the
+      town or has the Ottomans take it back. How far south of the town the land held went is inferred
+    from: [44.8, 38.3]
+    to: [43.3, 38.22]
+    points: 6
+    km: 163.6
+  - 'n': 106
+    kind: estimate
+    why: >-
+      from the frontier by Lake Tortum west of Id to Azap: the 2nd Turkestan Corps stood by the lake, Sivri Dağ, Kotik and Id by 13 June 1915 (Maslovsky), and
+      the Ottoman attack of 5 January 1916 west of Id was thrown back (BirinciDunyaDoguCephe). The places are given and the line between is inferred
+    from: [41.76, 40.8]
+    to: [42.06, 40.12]
+    points: 7
+    km: 88.7
+  - 'n': 107
+    kind: sourced
+    claim: '010.47'
+    from: [42.06, 40.12]
+    to: [42.02, 39.97]
+    points: 3
+    km: 17.1
+  - 'n': 108
+    kind: estimate
+    why: >-
+      from the frontier west of Id, held until the night of 21 December 1914 (Korsun; Istomin's reports in Maslovsky), the Ottoman troops on the heights
+      south-west of it, over the mountains to Azap (010.47): the towns are given and the line between is inferred
+    from: [41.92, 40.76]
+    to: [42.06, 40.12]
+    points: 7
+    km: 87.2
+  - 'n': 109
+    kind: estimate
+    why: >-
+      from Yüzveren (010.47) south of the Aras to the ridges of Şeryan Dağ and Ala Dağ, with the valleys of Eleşkirt, Diyadin and Bayezid, held from the end of
+      October 1914 (Maslovsky, Korsun), and by Saray and Başkale, the line east of Lake Van in Korsun: the places are given and the line between is inferred
+    from: [42.02, 39.97]
+    to: [43.93, 38]
+    points: 14
+    km: 334.3
+  - 'n': 110
+    kind: estimate
+    why: 'overruns Persia and Russia from south of Başkale by Little Ararat and Sarikamish to the frontier near Oltu: the frontiers cut it'
+    from: [43.93, 38]
+    to: [41.92, 40.76]
+    points: 9
+    km: 533.7
+  - 'n': 111
+    kind: estimate
+    why: 'overruns Russia from the frontier near Oltu to Little Ararat: the frontier cuts it'
+    from: [41.76, 40.8]
+    to: [44.7, 39.7]
+    points: 5
+    km: 286.2
+  - 'n': 112
+    kind: estimate
+    why: >-
+      from Yüzveren (010.47) west of Kara Killisse and of Manzikert, which the Russians left on 26 July 1915 (040.23), east of Kop, taken on 16 July (040.19),
+      to the north shore of Lake Van: inferred from the towns
+    from: [42.02, 39.97]
+    to: [42.62, 38.7]
+    points: 9
+    km: 152.2
+  - 'n': 113
+    kind: estimate
+    why: >-
+      from Yüzveren, before Köprüköy where the front still stood in January 1916 (050.29), west of Kara Killisse (040.32) to Manzikert: what lies between is
+      inferred
+    from: [42.02, 39.97]
+    to: [42.525, 39.155]
+    points: 6
+    km: 100.7
+  - 'n': 114
+    kind: sourced
+    claim: '040.30'
+    from: [42.525, 39.155]
+    to: [42.715, 38.795]
+    points: 2
+    km: 43.3
+  - 'n': 115
+    kind: estimate
+    why: 'over Lake Van from the north shore to its south-east corner: the lake is water, and only its shores are held'
+    from: [42.62, 38.7]
+    to: [43.3, 38.22]
+    points: 4
+    km: 81.2
+  - 'n': 116
+    kind: estimate
+    why: 'over Lake Van from Adilcevaz (040.30) to its south-east corner: the lake is water, and only its shores are held'
+    from: [42.715, 38.795]
+    to: [43.3, 38.22]
+    points: 4
+    km: 82.6
+  - 'n': 117
+    kind: sourced
+    claim: '050.54'
+    feature: kapisre
+    from: [41.2967, 41.3509]
+    to: [41.3606, 41.2144]
+    points: 14
+    km: 19.8
+  - 'n': 118
+    kind: estimate
+    why: 'from the mouth of the Arhavi out to sea and round Hopa to the frontier: the coast cuts it, and it is no border'
+    from: [41.2967, 41.3509]
+    to: [41.44, 41.48]
+    points: 3
+    km: 23.7
+  - 'n': 119
+    kind: estimate
+    why: >-
+      from the head of the Arhavi (050.54) over the mountains, west of Id, to the Kargapazar ridge, taken in late January 1916 (050.31), the Gürcü Boğazı pass
+      Ottoman: inferred
+    from: [41.3606, 41.2144]
+    to: [41.5, 40.14]
+    points: 8
+    km: 123.7
+  - 'n': 120
+    kind: estimate
+    why: >-
+      west of the Kargapazar ridge (050.31) and Hasankale (050.30), east of the forts of Erzurum on the Deveboynu ridge (050.31), and west of Hınıs, which the
+      map design takes from Çakmak, to Manzikert (040.30): what lies between is inferred
+    from: [41.5, 40.14]
+    to: [42.525, 39.155]
+    points: 8
+    km: 177.4
+  - 'n': 121
+    kind: estimate
+    why: 'the coast west of Trabzon, Russian from 18 April 1916 (050.62), out at sea to the frontier: the coast cuts it, and it is no border'
+    from: [39.4, 41.15]
+    to: [41.44, 41.48]
+    points: 6
+    km: 182.3
+  - 'n': 122
+    kind: estimate
+    why: >-
+      from the coast west of Trabzon (050.62), east of Bayburt, Ottoman until 16 July 1916 (060.27), and of Mamahatun, Ottoman from 30 May (060.24), west of
+      Erzurum (050.37) towards Mush: the towns are given and the line between is inferred
+    from: [39.4, 41.15]
+    to: [41.2, 38.95]
+    points: 12
+    km: 309.6
+  - 'n': 123
+    kind: estimate
+    why: 'round Mush and Bitlis, taken in the winter of 1916 (060.38), and south of Lake Van: how far beyond the towns the land held went is inferred'
+    from: [41.2, 38.95]
+    to: [43.3, 38.22]
+    points: 9
+    km: 219.4
+  - 'n': 124
+    kind: estimate
+    why: 'the coast west of Trabzon (060.43), out at sea to the frontier: the coast cuts it, and it is no border'
+    from: [38.85, 41.12]
+    to: [41.44, 41.48]
+    points: 7
+    km: 229.4
+  - 'n': 125
+    kind: estimate
+    why: >-
+      the front of the armistice from the Black Sea west of Trabzon, past Erzincan (060.43) on the way to Kemah, and over the Munzur mountains (080.62): the
+      claim gives the course, and the points between the places are inferred
+    from: [38.85, 41.12]
+    to: [39.5, 39.45]
+    points: 8
+    km: 207.3
+  - 'n': 126
+    kind: estimate
+    why: >-
+      from the Munzur mountains north of Mush, Ottoman from 1 May 1917 (080.65), to Lake Van at Tatvan, north of Bitlis, whose holder is disputed (060.41,
+      080.62): the line between is inferred
+    from: [39.5, 39.45]
+    to: [43.3, 38.22]
+    points: 12
+    km: 368.7
+  - 'n': 127
+    kind: estimate
+    why: 'overruns the Ottoman Empire from the Aras west of Igdir to the Black Sea at Batum: the old frontier cuts it'
+    from: [43.68, 39.7]
+    to: [41.5, 41.87]
+    points: 6
+    km: 367.4
+  - 'n': 128
+    kind: estimate
+    why: >-
+      north of Batum (090.75) and Akhaltsikhe, which Çakmak has the VI Corps take in the middle of May 1918 (BirinciDunyaDoguCephe): the towns are given and the
+      line is inferred
+    from: [41.5, 41.87]
+    to: [43.2, 41.62]
+    points: 7
+    km: 148.8
+  - 'n': 129
+    kind: estimate
+    why: >-
+      north of Ardahan, Kars (090.16) and Alexandropol (090.17) in May 1918, Akhalkalaki left out: no source has it taken yet, and the line is inferred from the
+      towns
+    from: [43.2, 41.62]
+    to: [44.22, 40.65]
+    points: 8
+    km: 154
+  - 'n': 130
+    kind: estimate
+    why: >-
+      round Akhalkalaki, which the treaty with Georgia gave with Akhaltsikhe (article-file-3747621), and Karakilise, both held by 6 August 1918 with Alagöz
+      (BirinciDunyaDoguCephe), to the west of Bash Abaran: the towns are given and the line is inferred. It stands to the armistice by the order of 21 October
+      1918 to leave Akhaltsikhe and Akhalkalaki (article-file-3747621), though Çakmak has Akhalkalaki and Alagöz left on 3 October
+    from: [43.2, 41.62]
+    to: [44.27, 40.62]
+    points: 11
+    km: 203.2
+  - 'n': 131
+    kind: estimate
+    why: >-
+      west of Yerevan, with the stations of Sardarabad, Etchmiadzin and Uluhanlu, under Turkish control from 7 to 9 June 1918 (article-file-777679): the course
+      between is inferred
+    from: [44.27, 40.62]
+    to: [44.5, 40.05]
+    points: 6
+    km: 68
+  - 'n': 132
+    kind: estimate
+    why: >-
+      down the Aras from Uluhanlu by Nakhchivan, taken on 20 July 1918 (article-file-3747621), to Julfa, taken by 6 August (BirinciDunyaDoguCephe): the towns
+      are given, and the strip that joins them is inferred
+    from: [44.5, 40.05]
+    to: [45.8, 38.9]
+    points: 8
+    km: 174.4
+  - 'n': 133
+    kind: estimate
+    why: 'overruns Persia south of the Aras and the Ottoman Empire south of Igdir: the frontiers cut it'
+    from: [45.8, 38.9]
+    to: [43.68, 39.7]
+    points: 5
+    km: 222.5
+  - 'n': 134
+    kind: estimate
+    why: >-
+      where the Ottoman advance was stopped in May 1918, at Bash Abaran and before Sardarabad (090.19), from which the Ottoman battalion was pushed back some 4
+      km (090.20): the line between is inferred
+    from: [44.22, 40.65]
+    to: [43.85, 40.02]
+    points: 6
+    km: 78.3
+  - 'n': 135
+    kind: estimate
+    why: 'from the Aras to the old frontier, west of Igdir: no source gives the southern end of the line of May 1918'
+    from: [43.85, 40.02]
+    to: [43.68, 39.7]
+    points: 3
+    km: 39.2
+  - 'n': 136
+    kind: estimate
+    why: >-
+      round Bash Abaran and Lake Sevan and back along the Aras, with Yerevan inside: no source gives a border, and it is inferred from the places where the
+      Armenians stood in May 1918 (090.19, 090.20)
+    from: [44.22, 40.65]
+    to: [43.85, 40.02]
+    points: 14
+    km: 338.8
+  - 'n': 137
+    kind: estimate
+    why: >-
+      some 25 km each side of the railway from Ganja (090.26) by Goychay and Kurdamir (090.27) to the hills west of Baku: the towns are given and the width is
+      not
+    from: [49.72, 40.5]
+    to: [49.66, 40.28]
+    points: 16
+    km: 653.3
+  - 'n': 138
+    kind: estimate
+    why: 'the Ottoman line before Baku from 26 August 1918, when the Dirty Volcano was taken (090.29): the town is outside, and the course is inferred'
+    from: [49.66, 40.28]
+    to: [49.72, 40.5]
+    points: 4
+    km: 26.2
+  - 'n': 139
+    kind: estimate
+    why: >-
+      round Baku, which fell on 15 September 1918 (090.32), and the peninsula out at sea: the coast cuts it, and where the land held met the sea north and south
+      of the town is inferred
+    from: [49.66, 40.28]
+    to: [49.72, 40.5]
+    points: 10
+    km: 315
+  - 'n': 140
+    kind: estimate
+    why: >-
+      the desert east of the Suez Canal, which the British held: the Ottoman columns came by El Arish and Nekhl (020.30) and by the middle road (020.29) and
+      went back unpursued (020.36). The edge is inferred, and the mountains of southern Sinai are left out
+    from: [32.6, 31.3]
+    to: [35.1, 29.4]
+    points: 10
+    km: 424.6
+  - 'n': 141
+    kind: estimate
+    why: >-
+      east of Romani, the end of the British line (060.49), and past Katia, where the rearguard stood on 5 August 1916 (060.53), with Bir el Abd held to 12
+      August (060.56): the edge south of Katia is inferred
+    from: [32.85, 31.3]
+    to: [35.1, 29.4]
+    points: 10
+    km: 380.5
+  - 'n': 142
+    kind: estimate
+    why: 'overruns the frontier into Palestine and the coast into the sea: the frontier and the coast cut it'
+    from: [35.1, 29.4]
+    to: [32.6, 31.3]
+    points: 5
+    km: 424.7
+  - 'n': 143
+    kind: estimate
+    why: 'overruns the frontier into Palestine and the coast into the sea: the frontier and the coast cut it'
+    from: [35.1, 29.4]
+    to: [32.85, 31.3]
+    points: 5
+    km: 401.1
+  - 'n': 144
+    kind: estimate
+    why: >-
+      east of Mecca, short of Taif, to the coast at Rabegh, Medina Ottoman (060.20): Mecca gave up its last post on 9 July 1916 (060.10) and Jidda on 16 June
+      (060.12). The edges in the desert are inferred
+    from: [39.95, 20.1]
+    to: [38.6, 22.95]
+    points: 12
+    km: 428.3
+  - 'n': 145
+    kind: estimate
+    why: 'the Red Sea off Jidda: the coast cuts it, and it is no border'
+    from: [38.6, 22.95]
+    to: [39.95, 20.1]
+    points: 4
+    km: 383.9
+  - 'n': 146
+    kind: estimate
+    why: >-
+      east of Taif, which fell on 22 September 1916 (060.14), then between the coast by Wejh (070.73) and the railway to Medina (060.20) and Ma'an, both
+      Ottoman, to the north of Aqaba (070.80, 070.83): the strip is inferred
+    from: [39.95, 20.1]
+    to: [34.9, 29.72]
+    points: 20
+    km: 1312.2
+  - 'n': 147
+    kind: estimate
+    why: 'the Gulf of Aqaba and the Red Sea off the Hejaz: the coasts cut it, and it is no border'
+    from: [34.9, 29.72]
+    to: [39.95, 20.1]
+    points: 11
+    km: 1281.4
+zones:
+  ottoman-1914:
+    lines: [1, 2, 3, 6, 7, 9, 16, 17, 18, 19, 22, 26]
+    cut_by: [4, 5, 8, 10, 11, 12, 13, 14, 15]
+    edge_km: 12644
+    sourced_km: 0
+    estimated_km: 5137
+    other_km: 7507
+    inside: {constantinople: ok, adrianople: ok, koprukoy: ok, azap: ok, hopa: ok, id: ok, van: ok, bayezid: ok, basra: ok, fao: ok, mosul: ok, aleppo: ok, jerusalem: ok, gaza: ok, medina: ok, mecca: ok, taif: ok, aqaba: ok, krithia: ok}
+    outside: {sarikamish: ok, bardiz: ok, oltu: ok, ardahan: ok, batum: ok, abadan: ok, kuwait: ok, hail: ok, elArish: ok, nicosia: ok, mudros: ok, rhodes: ok}
+  russia-1914:
+    lines: [1, 2, 14, 20, 21, 24]
+    cut_by: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17]
+    edge_km: 13098
+    sourced_km: 0
+    estimated_km: 1514
+    other_km: 11584
+    inside: {sarikamish: ok, bardiz: ok, oltu: ok, ardahan: ok, kars: ok, batum: ok, baku: ok, yerevan: ok, tiflis: ok, odessa: ok, sevastopol: ok, novorossiysk: ok}
+    outside: {hopa: ok, id: ok, azap: ok, bayezid: ok, tabriz: ok, bucharest: ok}
+  russia-1918:
+    lines: [21, 27, 28]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 8736
+    sourced_km: 0
+    estimated_km: 1319
+    other_km: 7417
+    inside: {novorossiysk: ok}
+    outside: {tiflis: ok, baku: ok, odessa: ok, sevastopol: ok}
+  persia-1914:
+    lines: [2, 17, 18, 19, 20, 21]
+    cut_by: [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    edge_km: 5522
+    sourced_km: 0
+    estimated_km: 2443
+    other_km: 3079
+    inside: {abadan: ok, urmia: ok, tabriz: ok, enzeli: ok}
+    outside: {basra: ok, baku: ok, bayezid: ok}
+  egypt-1914:
+    lines: [22, 23]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 7179
+    sourced_km: 0
+    estimated_km: 1319
+    other_km: 5860
+    inside: {cairo: ok, elArish: ok, nekhl: ok, romani: ok, magdhaba: ok}
+    outside: {gaza: ok, aqaba: ok, benghazi: ok}
+  britain-1914:
+    lines: [10, 11]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16, 17]
+    edge_km: 764
+    sourced_km: 0
+    estimated_km: 764
+    other_km: 0
+    inside: {nicosia: ok, valletta: ok}
+  greece-1914:
+    lines: [5, 7, 8, 9, 25]
+    cut_by: [1, 2, 3, 4, 6, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 8438
+    sourced_km: 0
+    estimated_km: 741
+    other_km: 7697
+    inside: {athens: ok, mudros: ok}
+    outside: {rhodes: ok, krithia: ok, adrianople: ok}
+  italy-1914:
+    lines: [7, 12, 23]
+    cut_by: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17]
+    edge_km: 11421
+    sourced_km: 0
+    estimated_km: 1281
+    other_km: 10140
+    inside: {messina: ok, rhodes: ok, benghazi: ok}
+    outside: {valletta: ok, athens: ok}
+  other-states-1914:
+    lines: [3, 5, 12, 13, 14, 16, 17, 24, 25, 26]
+    cut_by: [1, 2, 4, 6, 7, 8, 9, 10, 11, 15]
+    edge_km: 12945
+    sourced_km: 0
+    estimated_km: 4180
+    other_km: 8765
+    inside: {sofia: ok, bucharest: ok, hail: ok, kuwait: ok}
+    outside: {odessa: ok, medina: ok, adrianople: ok, basra: ok}
+  other-states-1918:
+    lines: [3, 5, 12, 13, 16, 17, 25, 26, 28]
+    cut_by: [1, 2, 4, 6, 7, 8, 9, 10, 11, 14, 15]
+    edge_km: 15627
+    sourced_km: 0
+    estimated_km: 4000
+    other_km: 11627
+    inside: {sofia: ok, bucharest: ok, hail: ok, kuwait: ok, odessa: ok, sevastopol: ok}
+    outside: {novorossiysk: ok, medina: ok, adrianople: ok, basra: ok}
+  britain-gallipoli-1915-04:
+    lines: [29, 30, 33, 34, 35]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 43
+    sourced_km: 5
+    estimated_km: 38
+    other_km: 0
+    inside: {anzac: ok}
+    outside: {krithia: ok, achiBaba: ok, chunukBair: ok, lonePine: ok, gabaTepe: ok}
+  britain-gallipoli-1915-06:
+    lines: [31, 32, 33, 34, 35]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 48
+    sourced_km: 5
+    estimated_km: 43
+    other_km: 0
+    inside: {anzac: ok, secondKrithia: ok}
+    outside: {krithia: ok, achiBaba: ok, chunukBair: ok, lonePine: ok, gabaTepe: ok}
+  britain-gallipoli-1915-08:
+    lines: [31, 32, 36, 37, 38]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 78
+    sourced_km: 0
+    estimated_km: 78
+    other_km: 0
+    inside: {anzac: ok, secondKrithia: ok, lonePine: ok, suvla: ok, greenHill: ok}
+    outside: {krithia: ok, achiBaba: ok, chunukBair: ok, scimitar: ok, tekkeTepe: ok, gabaTepe: ok}
+  britain-iraq-1914:
+    lines: [18, 39, 40, 41]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 444
+    sourced_km: 0
+    estimated_km: 415
+    other_km: 29
+    inside: {fao: ok, basra: ok, shaiba: ok, qurna: ok}
+    outside: {abadan: ok, nasiriya: ok, amara: ok, kuwait: ok}
+  britain-iraq-1915-06:
+    lines: [18, 39, 41, 43, 44, 45, 46, 47]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1075
+    sourced_km: 0
+    estimated_km: 1046
+    other_km: 29
+    inside: {basra: ok, qurna: ok, amara: ok, aliGharbi: ok, nasiriya: ok}
+    outside: {kut: ok, abadan: ok}
+  britain-iraq-1915-09:
+    lines: [18, 39, 41, 43, 45, 46, 47, 48, 49, 50]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1245
+    sourced_km: 0
+    estimated_km: 1217
+    other_km: 28
+    inside: {basra: ok, amara: ok, aliGharbi: ok, nasiriya: ok, kut: ok, hanna: ok}
+    outside: {ctesiphon: ok, baghdad: ok}
+  britain-iraq-1915-12:
+    lines: [18, 39, 41, 43, 45, 46, 47, 48, 49, 51, 52, 55]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1197
+    sourced_km: 0
+    estimated_km: 1169
+    other_km: 28
+    inside: {basra: ok, aliGharbi: ok, nasiriya: ok, kut: ok}
+    outside: {hanna: ok, dujaila: ok, sannaiyat: ok}
+  britain-iraq-1916-04:
+    lines: [18, 39, 41, 43, 45, 46, 47, 48, 49, 53, 54, 55]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1220
+    sourced_km: 0
+    estimated_km: 1191
+    other_km: 29
+    inside: {basra: ok, aliGharbi: ok, nasiriya: ok, kut: ok, hanna: ok}
+    outside: {dujaila: ok, sannaiyat: ok}
+  britain-iraq-1916-05:
+    lines: [18, 39, 41, 43, 45, 46, 47, 48, 49, 53, 54]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1201
+    sourced_km: 0
+    estimated_km: 1172
+    other_km: 29
+    inside: {basra: ok, aliGharbi: ok, nasiriya: ok, hanna: ok}
+    outside: {kut: ok, dujaila: ok, sannaiyat: ok}
+  britain-iraq-1916-12:
+    lines: [18, 39, 41, 43, 45, 46, 47, 48, 49, 53, 56, 57, 58]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1286
+    sourced_km: 41
+    estimated_km: 1217
+    other_km: 28
+    inside: {basra: ok, aliGharbi: ok, nasiriya: ok, dujaila: ok, hanna: ok}
+    outside: {kut: ok, sannaiyat: ok, baghdad: ok}
+  britain-iraq-1917-03:
+    lines: [18, 39, 41, 43, 45, 46, 47, 48, 49, 59, 60, 61]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1556
+    sourced_km: 34
+    estimated_km: 1494
+    other_km: 28
+    inside: {basra: ok, nasiriya: ok, kut: ok, ctesiphon: ok}
+    outside: {baghdad: ok, samarra: ok, falluja: ok}
+  britain-palestine-1917-03:
+    lines: [22, 78, 79, 96]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 76, 77]
+    edge_km: 130
+    sourced_km: 0
+    estimated_km: 98
+    other_km: 32
+    inside: {rafaPlace: ok}
+    outside: {gaza: ok, aliMuntar: ok, sheikhAbbas: ok, beersheba: ok, elArish: ok}
+  britain-1917-04:
+    lines: [18, 22, 39, 41, 43, 47, 48, 62, 65, 66, 67, 70, 80, 81, 82, 95]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42, 76, 77]
+    edge_km: 1770
+    sourced_km: 6
+    estimated_km: 1699
+    other_km: 65
+    inside: {basra: ok, nasiriya: ok, kut: ok, baghdad: ok, samarra: ok, falluja: ok, sheikhAbbas: ok}
+    outside: {tikrit: ok, ramadi: ok, gaza: ok, aliMuntar: ok, hareira: ok, beersheba: ok}
+  britain-1917-09:
+    lines: [18, 22, 39, 41, 43, 47, 48, 63, 65, 66, 68, 70, 80, 81, 82, 95]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42, 76, 77]
+    edge_km: 1904
+    sourced_km: 6
+    estimated_km: 1841
+    other_km: 57
+    inside: {basra: ok, baghdad: ok, samarra: ok, falluja: ok, ramadi: ok, shahraban: ok, baladRuz: ok, mandali: ok, sheikhAbbas: ok}
+    outside: {tikrit: ok, qizilRibat: ok, khaniqin: ok, hit: ok, gaza: ok, hareira: ok, beersheba: ok}
+  britain-iraq-1917-11:
+    lines: [18, 39, 41, 43, 47, 48, 63, 65, 66, 68, 70]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 1760
+    sourced_km: 0
+    estimated_km: 1740
+    other_km: 20
+    inside: {basra: ok, baghdad: ok, samarra: ok, ramadi: ok, shahraban: ok, baladRuz: ok, mandali: ok}
+    outside: {tikrit: ok, khaniqin: ok, kirkuk: ok, gaza: ok}
+  britain-palestine-1917-11-01:
+    lines: [22, 80, 81, 83, 84, 97]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 76, 77]
+    edge_km: 220
+    sourced_km: 6
+    estimated_km: 177
+    other_km: 37
+    inside: {beersheba: ok, sheikhAbbas: ok}
+    outside: {gaza: ok, aliMuntar: ok, hareira: ok, khuweilfe: ok, huj: ok, hebron: ok}
+  britain-palestine-1917-11-09:
+    lines: [22, 84, 85]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 76, 77, 98]
+    edge_km: 271
+    sourced_km: 0
+    estimated_km: 193
+    other_km: 78
+    inside: {gaza: ok, huj: ok, beersheba: ok, hareira: ok}
+    outside: {junction: ok, jaffa: ok, jerusalem: ok, hebron: ok}
+  britain-palestine-1917-11-16:
+    lines: [22, 84, 86, 87, 88]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 76, 77, 99]
+    edge_km: 345
+    sourced_km: 20
+    estimated_km: 214
+    other_km: 111
+    inside: {gaza: ok, beersheba: ok, junction: ok, jaffa: ok}
+    outside: {jerusalem: ok, bethlehem: ok, hebron: ok, tabsor: ok}
+  britain-palestine-1918-02:
+    lines: [22, 89, 90, 91]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 76, 77, 100]
+    edge_km: 462
+    sourced_km: 24
+    estimated_km: 315
+    other_km: 123
+    inside: {gaza: ok, jaffa: ok, jerusalem: ok, hebron: ok, jericho: ok}
+    outside: {tabsor: ok, nablus: ok, esSalt: ok, amman: ok}
+  britain-palestine-1918-09:
+    lines: [22, 91, 92]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 76, 77, 101]
+    edge_km: 688
+    sourced_km: 0
+    estimated_km: 469
+    other_km: 219
+    inside: {jerusalem: ok, nablus: ok, nazareth: ok, beisan: ok, haifa: ok, acre: ok, tiberias: ok, samakh: ok, esSalt: ok, amman: ok}
+    outside: {deraa: ok, damascus: ok}
+  britain-iraq-1918-10:
+    lines: [18, 39, 41, 43, 47, 48, 64, 66, 69, 70, 71, 72, 73, 75]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42]
+    edge_km: 2329
+    sourced_km: 0
+    estimated_km: 2302
+    other_km: 27
+    inside: {baghdad: ok, samarra: ok, ramadi: ok, hit: ok, shahraban: ok, baladRuz: ok, mandali: ok, qizilRibat: ok, khaniqin: ok, kifri: ok, tuz: ok, tikrit: ok, kirkuk: ok, fatha: ok}
+    outside: {sharqat: ok, huwaish: ok, mosul: ok}
+  britain-1918-10:
+    lines: [18, 22, 39, 41, 43, 47, 48, 64, 66, 69, 70, 71, 74, 75, 91, 93, 94]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 42, 76, 77, 102]
+    edge_km: 3848
+    sourced_km: 0
+    estimated_km: 3359
+    other_km: 489
+    inside: {jerusalem: ok, amman: ok, deraa: ok, damascus: ok, beirut: ok, tripoli: ok, homs: ok, hama: ok, aleppo: ok, baghdad: ok, hit: ok, shahraban: ok, baladRuz: ok, mandali: ok, qizilRibat: ok, khaniqin: ok, kifri: ok, tuz: ok, kirkuk: ok, sharqat: ok, huwaish: ok}
+    outside: {mosul: ok, maan: ok, medina: ok}
+  russia-occupied-1914-11:
+    lines: [1, 19, 107, 108, 109, 110]
+    cut_by: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 981
+    sourced_km: 17
+    estimated_km: 966
+    other_km: 0
+    inside: {azap: ok, id: ok, eleskirt: ok, karaKillisse: ok, diyadin: ok, bayezid: ok, saray: ok, baskale: ok}
+    outside: {koprukoy: ok, hasankale: ok, sarikamish: ok, tutak: ok, manzikert: ok, van: ok}
+  russia-occupied-1915-05:
+    lines: [1, 19, 105, 106, 107, 112, 115]
+    cut_by: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 104, 111]
+    edge_km: 966
+    sourced_km: 17
+    estimated_km: 950
+    other_km: 0
+    inside: {azap: ok, id: ok, baskale: ok, karaKillisse: ok, manzikert: ok, adilcevaz: ok, van: ok, bayezid: ok}
+    outside: {koprukoy: ok, kop: ok, mush: ok, bitlis: ok}
+  russia-occupied-1915-08:
+    lines: [1, 19, 105, 106, 107, 113, 114, 116]
+    cut_by: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 104, 111]
+    edge_km: 959
+    sourced_km: 60
+    estimated_km: 900
+    other_km: 0
+    inside: {azap: ok, id: ok, karaKillisse: ok, manzikert: ok, adilcevaz: ok, van: ok, baskale: ok}
+    outside: {koprukoy: ok, kop: ok, mush: ok, bitlis: ok}
+  russia-occupied-1916-02:
+    lines: [1, 19, 103, 105, 114, 116, 117, 118, 119, 120]
+    cut_by: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 104]
+    edge_km: 1194
+    sourced_km: 63
+    estimated_km: 1115
+    other_km: 16
+    inside: {hopa: ok, id: ok, koprukoy: ok, hasankale: ok, hinis: ok, manzikert: ok, adilcevaz: ok, van: ok, baskale: ok}
+    outside: {rize: ok, erzurum: ok, mush: ok, bitlis: ok, trabzon: ok}
+  russia-occupied-1916-05:
+    lines: [1, 19, 103, 105, 121, 122, 123]
+    cut_by: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 104]
+    edge_km: 1454
+    sourced_km: 0
+    estimated_km: 1265
+    other_km: 189
+    inside: {trabzon: ok, rize: ok, erzurum: ok, hasankale: ok, mush: ok, bitlis: ok, manzikert: ok, van: ok, baskale: ok}
+    outside: {bayburt: ok, mamahatun: ok, erzincan: ok}
+  russia-occupied-1917:
+    lines: [1, 19, 103, 105, 124, 125, 126]
+    cut_by: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 104]
+    edge_km: 1545
+    sourced_km: 0
+    estimated_km: 1294
+    other_km: 251
+    inside: {trabzon: ok, bayburt: ok, mamahatun: ok, erzincan: ok, erzurum: ok, manzikert: ok, van: ok, baskale: ok}
+    outside: {mush: ok, bitlis: ok}
+  transcaucasia-1918:
+    lines: [1, 2, 20, 27]
+    cut_by: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 3091
+    sourced_km: 0
+    estimated_km: 1976
+    other_km: 1115
+    inside: {tiflis: ok, batum: ok, kars: ok, yerevan: ok, ganja: ok, baku: ok}
+    outside: {hopa: ok, novorossiysk: ok, tabriz: ok}
+  armenia-1918:
+    lines: [2, 134, 136]
+    cut_by: [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 417
+    sourced_km: 0
+    estimated_km: 421
+    other_km: 0
+    inside: {yerevan: ok, sardarabad: ok, etchmiadzin: ok, bashAbaran: ok}
+    outside: {alexandropol: ok, kars: ok, ganja: ok}
+  ottoman-caucasus-1918-05:
+    lines: [1, 2, 128, 129, 134, 135]
+    cut_by: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 127]
+    edge_km: 765
+    sourced_km: 0
+    estimated_km: 697
+    other_km: 68
+    inside: {batum: ok, ardahan: ok, kars: ok, sarikamish: ok, alexandropol: ok, akhaltsikhe: ok}
+    outside: {sardarabad: ok, karakilise: ok, yerevan: ok, tiflis: ok}
+  ottoman-caucasus-1918-08:
+    lines: [1, 2, 128, 130, 131, 132, 137, 138]
+    cut_by: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 127, 133]
+    edge_km: 1880
+    sourced_km: 0
+    estimated_km: 1634
+    other_km: 246
+    inside: {batum: ok, kars: ok, alexandropol: ok, akhaltsikhe: ok, akhalkalaki: ok, karakilise: ok, sardarabad: ok, etchmiadzin: ok, uluhanlu: ok, nakhchivan: ok, julfa: ok, ganja: ok, goychay: ok, kurdamir: ok}
+    outside: {baku: ok, yerevan: ok, bashAbaran: ok, tiflis: ok}
+  ottoman-caucasus-1918-09:
+    lines: [1, 2, 128, 130, 131, 132, 137, 139]
+    cut_by: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 127, 133]
+    edge_km: 2149
+    sourced_km: 0
+    estimated_km: 1652
+    other_km: 497
+    inside: {batum: ok, kars: ok, alexandropol: ok, akhaltsikhe: ok, akhalkalaki: ok, karakilise: ok, sardarabad: ok, etchmiadzin: ok, uluhanlu: ok, nakhchivan: ok, julfa: ok, ganja: ok, goychay: ok, kurdamir: ok, baku: ok}
+    outside: {yerevan: ok, bashAbaran: ok, tiflis: ok}
+  ottoman-sinai-1915:
+    lines: [22, 140]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 142]
+    edge_km: 820
+    sourced_km: 0
+    estimated_km: 601
+    other_km: 219
+    inside: {elArish: ok, nekhl: ok, katia: ok, magdhaba: ok}
+    outside: {suez: ok, gaza: ok, cairo: ok}
+  ottoman-sinai-1916:
+    lines: [22, 141]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 143]
+    edge_km: 758
+    sourced_km: 0
+    estimated_km: 563
+    other_km: 195
+    inside: {birElAbd: ok, elArish: ok, magdhaba: ok, nekhl: ok}
+    outside: {romani: ok, katia: ok, suez: ok, gaza: ok}
+  sharifate-1916:
+    lines: [144]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 145]
+    edge_km: 786
+    sourced_km: 0
+    estimated_km: 394
+    other_km: 392
+    inside: {mecca: ok, jidda: ok}
+    outside: {taif: ok, medina: ok, yenbo: ok, wejh: ok}
+  sharifate-1917:
+    lines: [146, 147]
+    cut_by: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+    edge_km: 2847
+    sourced_km: 0
+    estimated_km: 1309
+    other_km: 1538
+    inside: {mecca: ok, jidda: ok, taif: ok, rabegh: ok, yenbo: ok, wejh: ok, aqaba: ok}
+    outside: {medina: ok, maan: ok}
+totals:
+  zones: 47
+  sourced_lines: 10
+  estimated_lines: 137
+  sourced_km: 211
+  estimated_km: 32623

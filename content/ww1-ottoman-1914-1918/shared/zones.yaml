@@ -1,0 +1,47 @@
+# The stages of the three states that land held in the war lies over. A zone is cut once for the whole story, by every
+# zone of a lower priority number that shares any page with it (harita docs/zones.md), so one Ottoman zone on every
+# page would lose at once all the land the empire lost from 1914 to 1918. So a page that shows land held lists the
+# entry named for it below in place of the base zone: each entry shares its pages with that land alone. The pages
+# with no such land keep the base zone. The outlines are drawn by content/ww1-ottoman-1914-1918/.plans/zones.mjs.
+#
+# Ottoman Empire. The base, ottoman-1914, is for the pages with no land held over it: goeben-and-breslau, the-black-sea-raid,
+# the-raid-on-the-canal, the-fleet-at-the-dardanelles, van, cape-helles, anzac-cove, romani, rafa, sardarabad, baku
+ottoman-nov-1914: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with russia-occupied-1914-11: the-bergmann-offensive, sarikamish
+ottoman-basra-1914: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1914: fao-and-basra, shaiba
+ottoman-amara-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1915-06: townshend-takes-kut
+ottoman-kut-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1915-09: ctesiphon
+ottoman-hanna-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1915-12: hanna
+ottoman-sannaiyat-1916: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1916-04: kut-surrenders
+ottoman-hai-1916: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1916-12: the-tigris-crossed
+ottoman-diyala-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1917-03: baghdad-falls
+ottoman-beachheads-apr-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-gallipoli-1915-04: first-krithia, krithia-in-summer
+ottoman-beachheads-jun-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-gallipoli-1915-06: sari-bair, suvla-bay
+ottoman-beachheads-aug-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-gallipoli-1915-08: the-allies-leave-gallipoli
+ottoman-van-may-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with russia-occupied-1915-05: manzikert-and-kara-killisse
+ottoman-van-aug-1915: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with russia-occupied-1915-08: the-armenian-genocide, erzurum
+ottoman-arhavi-1916: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with russia-occupied-1916-02: trabzon
+ottoman-bayburt-1916: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with russia-occupied-1916-05: erzincan
+ottoman-munzur-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with russia-occupied-1917: armistice-of-erzincan
+ottoman-mecca-1916: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with sharifate-1916: the-revolt-in-mecca
+ottoman-aqaba-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-1917-04 and sharifate-1917: aqaba
+ottoman-ghazze-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-palestine-1917-03: first-gaza, second-gaza
+ottoman-ramadi-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-1917-09: beersheba
+ottoman-beersheba-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-palestine-1917-11-01: third-gaza
+ottoman-mughar-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-palestine-1917-11-09: mughar-ridge
+ottoman-jaffa-1917: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-palestine-1917-11-16: jerusalem
+ottoman-jordan-1918: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-palestine-1918-02: across-the-jordan, megiddo
+ottoman-amman-1918: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-palestine-1918-09: damascus-and-aleppo
+ottoman-sharqat-1918: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-iraq-1918-10: sharqat
+ottoman-armistice-1918: { zone: ottoman-1914, name: "Ottoman Empire", family: ottoman }  # with britain-1918-10: the-armistice-of-mudros
+#
+# Egypt. The base, egypt-1914, is for the pages with no land held over it: every page but those below
+egypt-sinai-1915: { zone: egypt-1914, name: "Egypt", family: egypt }  # with ottoman-sinai-1915: the-raid-on-the-canal, the-armenian-genocide
+egypt-sinai-1916: { zone: egypt-1914, name: "Egypt", family: egypt }  # with ottoman-sinai-1916: romani
+#
+# Transcaucasia. The base, transcaucasia-1918, is on no page: each page has its own stage
+transcaucasia-may-1918: { zone: transcaucasia-1918, name: "Transcaucasia", family: transcaucasia }  # with ottoman-caucasus-1918-05 and armenia-1918: sardarabad
+transcaucasia-aug-1918: { zone: transcaucasia-1918, name: "Transcaucasia", family: transcaucasia }  # with ottoman-caucasus-1918-08 and armenia-1918: baku
+transcaucasia-sep-1918: { zone: transcaucasia-1918, name: "Transcaucasia", family: transcaucasia }  # with ottoman-caucasus-1918-09 and armenia-1918: the-armistice-of-mudros
+#
+# Armenia. The base, armenia-1918, is for the page of May 1918: sardarabad. From June the Ottoman land cuts it back
+armenia-summer-1918: { zone: armenia-1918, name: "Armenia", family: armenia }  # with ottoman-caucasus-1918-08 and -09, after Sardarabad and Etchmiadzin were lost: baku, the-armistice-of-mudros

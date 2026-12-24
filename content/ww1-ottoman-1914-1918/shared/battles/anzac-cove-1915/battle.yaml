@@ -1,0 +1,20 @@
+lnglat: [26.2772, 40.2367]
+name: "Landing at Anzac Cove"
+date: "25 April 1915"
+result: "The corps holds a small beachhead, and the Ottoman army keeps the heights"
+source: https://en.wikipedia.org/wiki/Landing_at_Anzac_Cove
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Australian and New Zealand Army Corps"
+    color: britain
+    commanders: ["William Birdwood"]
+    strength: "15,000 or 16,000 ashore that day*"
+    casualties: "2,000 or about 4,000*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Mustafa Kemal"]
+    strength: "10,000 to 12,000, or up to 20,000*"
+    casualties: "About 2,000*"

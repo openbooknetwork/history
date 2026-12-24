@@ -1,0 +1,85 @@
+# battles.yaml of section 080: the battle agents and the fact checker read it.
+- id: beersheba-1917
+  page: beersheba
+  phases: false
+  name: Battle of Beersheba
+  date: "31 October 1917"
+  site: Beersheba
+  sides:
+    - name: Egyptian Expeditionary Force
+      family: britain
+      commanders: [Edmund Allenby, Philip Chetwode, Harry Chauvel]
+      strength: "Wavell: 47,500 rifles and 11,000 sabres in the whole wing sent against Beersheba"
+      strength_claims: ["080.8"]
+      casualties: "Falls: 136 killed and 1,010 wounded in the XX Corps, and under 200 casualties in the Desert Mounted Corps"
+      casualties_claims: ["080.15"]
+    - name: Ottoman III Corps
+      family: ottoman
+      commanders: [Friedrich Kress von Kressenstein, İsmet Bey]
+      strength: "Falls: about 5,000 rifles and sabres and 28 guns; Çiçek: 4,400 troops; Wavell: 3,500 to 4,000 rifles and 1,000 sabres"
+      strength_claims: ["080.6"]
+      casualties: "Allenby: about 2,000 taken prisoner and some 500 dead buried on the field"
+      casualties_claims: ["080.16"]
+  outcome: "British victory: the town and most of its wells taken in one day"
+- id: third-gaza-1917
+  page: third-gaza
+  phases: false
+  name: Third Battle of Gaza
+  date: "1 – 8 November 1917"
+  site: Gaza
+  sides:
+    - name: Egyptian Expeditionary Force
+      family: britain
+      commanders: [Edmund Allenby, Edward Bulfin, Philip Chetwode, Harry Chauvel]
+      strength: "Wavell: about 75,000 rifles and 17,000 sabres on the whole front; Falls: about 60,000 infantry and 12,000 cavalry who could fight"
+      strength_claims: ["080.8"]
+      casualties: "Falls: 2,696 at Gaza from 1 to 4 November, and nearly 5,500 in the XX Corps from 31 October to 8 November"
+      casualties_claims: ["080.23", "080.31"]
+    - name: Yildirim Army Group
+      family: ottoman
+      commanders: [Erich von Falkenhayn, Friedrich Kress von Kressenstein, Fevzi Pasha, Refet Bey]
+      strength: "Falls: about 33,000 rifles on the whole front; Wavell: 40,000 to 45,000 rifles"
+      strength_claims: ["080.7"]
+      casualties: "Falls: over 1,000 dead at Gaza on 1 to 2 November; Allenby: 450 prisoners there; Gullett: 650 prisoners there; Falls: 2,177 prisoners taken by the British XX Corps from 31 October to 8 November"
+      casualties_claims: ["080.24", "080.31"]
+  outcome: "British victory: the whole line from Gaza to Beersheba lost by 8 November"
+- id: mughar-ridge-1917
+  page: mughar-ridge
+  phases: false
+  name: Battle of Mughar Ridge
+  date: "13 November 1917"
+  site: Mughar
+  sides:
+    - name: Egyptian Expeditionary Force
+      family: britain
+      commanders: [Edmund Allenby, Edward Bulfin, Harry Chauvel]
+      casualties: "Falls: 616 at Mughar and Qatra"
+      casualties_claims: ["080.37"]
+    - name: Ottoman Eighth Army
+      family: ottoman
+      commanders: [Friedrich Kress von Kressenstein, Refet Bey]
+      strength: "Allenby: probably no more than 20,000 rifles on the whole line before Junction Station"
+      strength_claims: ["080.34"]
+      casualties: "Falls: over 1,000 taken prisoner and over 400 dead at Mughar and Qatra; Wavell: well over 2,000 in all there"
+      casualties_claims: ["080.38"]
+  outcome: "British victory: the ridge taken on 13 November and Junction Station the next morning"
+- id: jerusalem-1917
+  page: jerusalem
+  phases: false
+  name: Battle of Jerusalem
+  date: "17 November – 30 December 1917"
+  site: Jerusalem
+  sides:
+    - name: Egyptian Expeditionary Force
+      family: britain
+      commanders: [Edmund Allenby, Edward Bulfin, Philip Chetwode]
+      casualties: "Falls: 18,928 in the whole campaign, from the end of October to the middle of December; Falls: about 1,000 in the XX Corps from 26 to 30 December"
+      casualties_claims: ["080.57", "080.55"]
+    - name: Yildirim Army Group
+      family: ottoman
+      commanders: [Erich von Falkenhayn, Fevzi Pasha, Ali Fuad Bey]
+      strength: "Wavell: 15,000 to 16,000 in the Seventh Army on 8 December"
+      strength_claims: ["080.67"]
+      casualties: "Falls: 28,443 in the whole campaign, from 31 October to 31 December, by the Ottoman General Staff; Falls: about 1,000 dead and 558 prisoners from 26 to 30 December"
+      casualties_claims: ["080.56", "080.55"]
+  outcome: "British victory: the city surrendered on 9 December, and the attack to win it back failed"

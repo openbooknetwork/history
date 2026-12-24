@@ -1,0 +1,29 @@
+lnglat: [49.79, 40.42]
+name: "Battle of Baku"
+date: "26 August – 15 September 1918"
+result: "The Army of Islam takes the city; the British leave by sea"
+source: "https://en.wikipedia.org/wiki/Battle_of_Baku"
+default_language: en
+images: [nuri-pasha-1918]
+families:
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+  transcaucasia: { color: "#7b9e3a", color_dark: "#b8d77a" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+sides:
+  - name: "Army of Islam"
+    color: ottoman
+    commanders: ["Nuri Pasha"]
+    strength: "8,000 Ottoman soldiers and 6,000 militia, or about 12,000 in the two Ottoman divisions*"
+    casualties: "851 or about 1,000, and probably more*"
+  - name: "Defenders of Baku"
+    color: transcaucasia
+    commanders: []
+    strength: "Fewer than 8,000 or about 10,000, the British among them*"
+    forces:
+      - name: "Troops of the city"
+        color: transcaucasia
+        commanders: []
+      - name: "British force"
+        color: britain
+        commanders: ["Lionel Dunsterville"]
+        casualties: "180 or about 125 on 14 September*"

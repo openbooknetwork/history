@@ -1,0 +1,125 @@
+id: anzac-cove-1915
+name: "Landing at Anzac Cove"
+date: "25 April 1915"
+sources:
+  - file: .references/archive.org-download-in.ernet.dli.2015.210687-2015.210687.Military-Operations-djvu.txt.txt
+    gives: "Aspinall-Oglander: the Ottoman posts at dawn, the landing hour by hour, the attacks of the 27th and 57th Regiments, the line at nightfall and its length, the losses of both sides"
+    claims: ["030.61", "030.62", "030.64", "030.65", "030.66", "030.68", "030.69", "030.70", "030.71", "030.72", "030.73", "030.74", "030.75", "030.76", "030.77", "030.78"]
+  - file: .references/archive.org-download-storyanzacvol1-StoryAnzacVol1-djvu.txt.txt
+    gives: "Bean: where the Ottoman reserves lay, the three battalions of the 57th Regiment, Kemal's orders, the fight for Baby 700, the Ottoman positions at nightfall, the strength of both sides"
+    claims: ["030.62", "030.63", "030.65", "030.68", "030.70", "030.71", "030.72", "030.73", "030.74", "030.77"]
+  - file: .references/archive.org-download-DTIC-AD1031579-DTIC-AD1031579-djvu.txt.txt
+    gives: "Piccirilli: Kemal at Chunuk Bair, the bayonets, the order to die, the 57th Regiment on the slopes of Chunuk Bair and Battleship Hill"
+    claims: ["030.71", "030.72"]
+  - file: .references/ris.cdu.edu.au-ws-portalfiles-portal-22698073-Thesis-CDU-8296-Williams-P.txt
+    gives: "Williams: about 4,000 losses of the corps on the first day"
+    claims: ["030.76"]
+  - file: .references/gutenberg.org-cache-epub-53959-pg53959.txt.txt
+    gives: "Hamilton: his belief that the Ottoman side was brought up to 20,000 men"
+    claims: ["030.63"]
+ground:
+  field: >-
+    The west coast of the Gallipoli peninsula round Ari Burnu, about a mile north of the chosen beach, which lay north
+    of Gaba Tepe (030.61, 030.66). Three ridges stand one behind the other. First Ridge rises straight from the beach
+    (030.68). Second Ridge is the corps' line: from south to north Bolton's Ridge, 400 Plateau, MacLaurin's Hill and the
+    head of Monash Gully, then Pope's Hill, and Walker's Ridge going down to the beach (030.74). Gun (Third) Ridge, with
+    Scrubby Knoll, lies beyond it to the east (030.68, 030.70). In the north the main range of Sari Bair climbs from The
+    Nek over Baby 700 and Battleship Hill to Chunuk Bair (030.61, 030.72, 030.74). Fisherman's Hut stands on the shore at
+    the north end (030.69).
+    The ground file holds the gullies of the field from OpenStreetMap, by their names of today. They place the hills:
+    Owen's Gully cuts into 400 Plateau, Monash Gully runs up below Second Ridge, Victoria Gully reaches the sea south of
+    the cove, Howitzer Gully and Bully Beef Gully reach the cove itself, Malones Gully lies north of The Nek, and Aghyl
+    Dere is the north end of the Ottoman company's post. It holds no shoreline, since the ground tool gives none. The
+    coast the map draws is only three points here, [26.271, 40.231], [26.268, 40.258] and [26.250, 40.280], and lies about
+    600 m west of the mouths of the gullies, which mark the real shore. The tool found no Shrapnel Gully.
+  facing: >-
+    The corps comes in from the sea in the west and faces east, and on its left, on Baby 700, north-east up the range.
+    The Ottoman coast companies face west to the sea. The 27th Regiment attacks west from Gun Ridge (030.70), and the
+    57th comes down the range from Chunuk Bair, from the north-east, on both its slopes (030.72).
+  front: >-
+    Aspinall-Oglander gives the corps' position on the night of the 25th as 6,000 yards long, about 5.5 km, in the
+    paragraph of the quote "Except at the head of Monash Gully, the position" (030.74). At dawn one Ottoman company
+    watched the shore from Aghyl Dere to Ari Burnu and one from Ari Burnu to Gaba Tepe (030.65); no width is given for them.
+  water: true
+  basis: sourced
+sides:                         # each side from south to north
+  - name: "Australian and New Zealand Army Corps"
+    family: britain
+    units:
+      - { id: aus-2-bde, type: infantry, commander: "William Birdwood (Australian and New Zealand Army Corps)", strength: unknown, claim: "030.68" }
+      - { id: aus-3-bde, type: infantry, commander: "William Birdwood (Australian and New Zealand Army Corps)", strength: "4,000 men in the whole covering force (Aspinall-Oglander)", claim: "030.65" }
+      - { id: anzac-left, type: infantry, commander: "William Birdwood (Australian and New Zealand Army Corps)", strength: unknown, claim: "030.72" }
+      - { id: boats-7-bn, type: infantry in boats, commander: "William Birdwood (Australian and New Zealand Army Corps)", strength: "140 men in four boats (Aspinall-Oglander)", claim: "030.69" }
+  - name: "Ottoman Empire"
+    family: ottoman
+    units:
+      - { id: coast-south, type: infantry, strength: "one company of the 2nd Battalion, 27th Regiment", claim: "030.65" }
+      - { id: reg-27-reserve, type: infantry, strength: "two battalions of the 27th Regiment", claim: "030.70" }
+      - { id: reg-77, type: infantry, commander: "Mustafa Kemal (19th Division)", strength: "one regiment", claim: "030.73" }
+      - { id: reg-57-bn-1, type: infantry, commander: "Mustafa Kemal (19th Division)", strength: "one battalion", claim: "030.72" }
+      - { id: reg-57-bn-3, type: infantry, commander: "Mustafa Kemal (19th Division)", strength: "one battalion", claim: "030.72" }
+      - { id: reg-57-bn-2, type: infantry, commander: "Mustafa Kemal (19th Division)", strength: "one battalion", claim: "030.72" }
+      - { id: coast-north, type: infantry, strength: "one company of the 27th Regiment", claim: "030.65" }
+phases:
+  - page: anzac-cove-the-landing
+    title: "Ashore at Ari Burnu"
+    opens: >-
+      About 4.25 a.m., as day breaks. The boats of the Australian 3rd Brigade are off Ari Burnu, about a mile north of the
+      chosen place, clustered round the headland, with part of the 11th Battalion some 200 yards north of it (030.66). The
+      2nd Brigade is still at sea behind them (030.68). One Ottoman company watches the shore from Ari Burnu south to Gaba
+      Tepe and one from Ari Burnu north to Aghyl Dere (030.65). The two reserve battalions of the 27th Regiment, about four
+      miles inland, and the 57th Regiment near Boghali (030.65) are outside the field.
+    moves:
+      - { unit: aus-3-bde, does: "lands round Ari Burnu with its battalions mixed", basis: sourced, claim: "030.66" }
+      - { unit: aus-3-bde, does: "climbs from the beach and clears First Ridge between 5.30 and 6 a.m.", basis: sourced, claim: "030.68" }
+      - { unit: aus-3-bde, does: "goes on to Second Ridge, stops there and digs in, short of its aim on Gun Ridge", basis: sourced, claim: "030.68" }
+      - { unit: aus-3-bde, does: "sends small parties further, one to Scrubby Knoll on Gun Ridge and one to Battleship Hill", basis: sourced, claim: "030.68" }
+      - { unit: boats-7-bn, does: "row to the shore at Fisherman's Hut and are shot down by machine-gun fire; 18 of the 140 men rejoin their battalion that day", basis: sourced, claim: "030.69" }
+      - { unit: coast-north, does: "fires on the four boats from Fisherman's Hut", basis: reconstruction, why: "030.69 gives the fire from the Hut but not the unit; the Hut lies between Ari Burnu and Aghyl Dere, the stretch this company watched (030.65)" }
+      - { unit: aus-2-bde, does: "lands and goes to the right, to 400 Plateau and Bolton's Ridge, not to the left as planned", basis: sourced, claim: "030.68" }
+      - { unit: coast-south, does: "falls back inland from Ari Burnu", basis: sourced, claim: "030.68" }
+    decides: >-
+      The corps is ashore and holds Second Ridge, but stops there. Gun Ridge and Chunuk Bair
+      are not taken before the Ottoman reserves come up (030.68, 030.70, 030.72).
+  - page: anzac-cove-the-counter-attack
+    title: "The Counter-Attack"
+    opens: >-
+      About 9.30 a.m. The corps' line runs along Second Ridge: the 2nd Brigade on Bolton's Ridge and 400 Plateau, the 3rd
+      Brigade north of it to MacLaurin's Hill (030.68, 030.74). On the left small parties stand on Battleship Hill (030.68)
+      and Baby 700 (030.72). The two reserve battalions of the 27th Regiment are on Gun Ridge, opposite 400 Plateau
+      (030.70). The 57th Regiment is on its way from Boghali towards Chunuk Bair, its advance company in front (030.65,
+      030.72). The 77th Regiment is still behind the field, west of Maidos (030.65).
+    moves:
+      - { unit: reg-27-reserve, does: "attacks west from Gun Ridge against 400 Plateau from about 9.30 a.m., fights for it all day and never holds it", basis: sourced, claim: "030.70" }
+      - { unit: aus-3-bde, does: "loses its small parties on Gun Ridge, which fall back, and holds MacLaurin's Hill", basis: sourced, claim: "030.70" }
+      - { unit: aus-2-bde, does: "holds its line on 400 Plateau and Bolton's Ridge", basis: sourced, claim: "030.70" }
+      - { unit: reg-57-bn-1, does: "comes down from Chunuk Bair on the inland side of the range against Baby 700; its advance company meets the Australians near Battleship Hill shortly after 10 a.m.", basis: sourced, claim: "030.72" }
+      - { unit: reg-57-bn-2, does: "crosses to the seaward slope and attacks Baby 700 from there", basis: sourced, claim: "030.72" }
+      - { unit: anzac-left, does: "Australians and New Zealanders fight for Baby 700; the line goes back and forth over the summit five times, and the hill is lost after about 4 p.m.", basis: sourced, claim: "030.72" }
+      - { unit: reg-57-bn-3, does: "comes out of reserve between the other two battalions and stands on The Nek by nightfall", basis: sourced, claim: "030.74" }
+      - { unit: reg-57-bn-1, does: "stands on Mortar Ridge at nightfall", basis: sourced, claim: "030.74" }
+      - { unit: anzac-left, does: "stands at nightfall on Pope's Hill and Walker's Ridge, down to the beach, with gaps round Pope's Hill", basis: sourced, claim: "030.74" }
+      - { unit: reg-77, does: "goes in at dusk between the 27th and the 57th, breaks and scatters in the dark", basis: sourced, claim: "030.73" }
+      - { unit: reg-27-reserve, does: "attacks the line at Bolton's Ridge in the evening and is driven off", basis: sourced, claim: "030.70" }
+    decides: >-
+      The Ottoman side keeps Chunuk Bair and the way to Maidos, and the corps keeps a small beachhead (030.78). In the
+      night Birdwood passes on his generals' wish to take the men off, and Hamilton tells them to dig in (030.75). No
+      victor is named.
+card:
+  site: "Ari Burnu and the ridges above Anzac Cove"
+  sides:
+    - name: "Australian and New Zealand Army Corps"
+      family: britain
+      commanders: ["William Birdwood"]
+      strength: "15,000 (Aspinall-Oglander) or 16,000 (Bean) ashore that day"
+      strength_claims: ["030.62"]
+      casualties: "2,000 (Aspinall-Oglander) or about 4,000 (Williams)"
+      casualties_claims: ["030.76"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Mustafa Kemal"]
+      strength: "10,000 to 12,000 (Bean), or up to 20,000 (Hamilton)"
+      strength_claims: ["030.63"]
+      casualties: "About 2,000 (Aspinall-Oglander, Bean)"
+      casualties_claims: ["030.77"]
+  outcome: "The corps holds a small beachhead, and the Ottoman army keeps the heights"

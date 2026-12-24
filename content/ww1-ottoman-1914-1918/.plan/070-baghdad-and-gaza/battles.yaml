@@ -1,0 +1,107 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: second-kut-1917
+  page: the-tigris-crossed
+  phases: false
+  name: Second Battle of Kut
+  date: "23 – 24 February 1917"
+  site: "Kut, from Sannaiyat to the Shumran bend"
+  sides:
+    - name: "British and Indian force"
+      family: britain
+      commanders: ["Stanley Maude"]
+      strength: "46,000 to 48,000 rifles and sabres, 174 guns (Moberly)"
+      strength_claims: ["070.19"]
+      casualties: "About 350 at the crossing, after 1,332 at Sannaiyat on 22 February (Moberly)"
+      casualties_claims: ["070.12", "070.13"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Halil Pasha", "Kazım Karabekir"]
+      strength: "About 10,300 rifles, 500 sabres and 91 guns, by a British estimate (Moberly)"
+      strength_claims: ["070.20"]
+      casualties: "About 4,000 taken prisoner, 23 to 27 February (Moberly)"
+      casualties_claims: ["070.18"]
+  outcome: "British victory: Kut taken, while the Ottoman corps gets away"
+- id: baghdad-1917
+  page: baghdad-falls
+  phases: false
+  name: Fall of Baghdad
+  date: "8 – 11 March 1917"
+  site: "Baghdad and the Diyala"
+  sides:
+    - name: "British and Indian force"
+      family: britain
+      commanders: ["Stanley Maude"]
+      strength: "About 41,500 rifles, 3,900 sabres and 174 guns (Moberly)"
+      strength_claims: ["070.35"]
+      casualties: "768 on the right bank of the Tigris on 9 March alone (Moberly)"
+      casualties_claims: ["070.86"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Halil Pasha"]
+      strength: "About 9,000 rifles, 500 sabres and 48 guns (Moberly)"
+      strength_claims: ["070.35"]
+  outcome: "British victory: the Ottoman army gives up the city"
+- id: first-gaza-1917
+  page: first-gaza
+  phases: false
+  name: First Battle of Gaza
+  date: "26 – 27 March 1917"
+  site: "Gaza and Ali Muntar"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Archibald Murray", "Charles Dobell", "Philip Chetwode"]
+      strength: "About 22,000 at the front (Gullett)"
+      strength_claims: ["070.58"]
+      casualties: "Just under 4,000 (MacMunn and Falls)"
+      casualties_claims: ["070.55"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Friedrich Kress von Kressenstein", "Major Tiller"]
+      strength: "About 4,000 in Gaza (Gullett); about 16,000 rifles with the forces near it (MacMunn and Falls)"
+      strength_claims: ["070.57"]
+      casualties: "About 2,450 (MacMunn and Falls); or about 1,200 (Cemal Pasha's report, in Çiçek)"
+      casualties_claims: ["070.56"]
+  outcome: "Ottoman victory: Gaza held"
+- id: second-gaza-1917
+  page: second-gaza
+  phases: false
+  name: Second Battle of Gaza
+  date: "17 – 19 April 1917"
+  site: "the line from Gaza to Hareira"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Archibald Murray", "Charles Dobell"]
+      casualties: "About 6,450, 17 to 20 April (MacMunn and Falls)"
+      casualties_claims: ["070.68"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: ["Friedrich Kress von Kressenstein"]
+      strength: "About 18,000 rifles and 101 guns (MacMunn and Falls)"
+      strength_claims: ["070.70"]
+      casualties: "About 2,000, 17 to 20 April (MacMunn and Falls)"
+      casualties_claims: ["070.69"]
+  outcome: "Ottoman victory: the line held"
+- id: aqaba-1917
+  page: aqaba
+  phases: false
+  name: Battle of Aqaba
+  date: "2 – 6 July 1917"
+  site: "Aqaba and the road from Ma'an"
+  sides:
+    - name: "Arab Revolt"
+      family: sharifate
+      commanders: ["Sharif Nasir", "Auda Abu Tayi"]
+      strength: "About 500 at Abu el Lissal, with more before Aqaba (MacMunn and Falls; Lawrence)"
+      strength_claims: ["070.81"]
+      casualties: "Two killed at Abu el Lissal (MacMunn and Falls)"
+      casualties_claims: ["070.78"]
+    - name: "Ottoman Empire"
+      family: ottoman
+      commanders: []
+      strength: "A battalion at Abu el Lissal, and about 300 men at Khadra (MacMunn and Falls)"
+      strength_claims: ["070.76", "070.79"]
+      casualties: "About 300 dead at Abu el Lissal (Lawrence); over 600 prisoners in all (MacMunn and Falls)"
+      casualties_claims: ["070.78", "070.80"]
+  outcome: "Victory of the Arab force: Aqaba taken"

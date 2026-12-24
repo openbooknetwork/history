@@ -1,0 +1,185 @@
+form: 2
+max_pages: 50
+sections:
+  - number: "010"
+    id: the-empire-enters-the-war
+    years: "August – November 1914"
+    first: "1914-08-10"
+    last: "1914-11-06"
+    pages: 4
+    battles:
+      - id: bergmann-1914
+        name: "the Bergmann Offensive"
+        phases: false
+      - id: basra-1914
+        name: "Basra"
+        phases: false
+  - number: "020"
+    id: sarikamish-and-the-straits
+    years: "December 1914 – April 1915"
+    first: "1914-12-22"
+    last: "1915-04-12"
+    pages: 4
+    battles:
+      - id: sarikamish-1914
+        name: "Sarikamish"
+        phases: false
+      - id: suez-canal-1915
+        name: "the raid on the Suez Canal"
+        phases: false
+      - id: dardanelles-1915
+        name: "the naval attack on the Dardanelles"
+        phases: false
+      - id: shaiba-1915
+        name: "Shaiba"
+        phases: false
+  - number: "030"
+    id: van-and-the-landings
+    years: "April 1915"
+    first: "1915-04-20"
+    last: "1915-04-28"
+    pages: 7
+    battles:
+      - id: van-1915
+        name: "the defence of Van"
+        phases: false
+      - id: cape-helles-1915
+        name: "the landing at Cape Helles"
+        phases: false
+      - id: anzac-cove-1915
+        name: "the landing at Anzac Cove"
+        phases: true
+        phase_pages: 2
+      - id: first-krithia-1915
+        name: "the First Battle of Krithia"
+        phases: false
+  - number: "040"
+    id: the-summer-of-1915
+    years: "May – September 1915"
+    first: "1915-05-06"
+    last: "1915-09-28"
+    pages: 7
+    battles:
+      - id: third-krithia-1915
+        name: "the Third Battle of Krithia"
+        phases: false
+      - id: manzikert-1915
+        name: "Manzikert"
+        phases: false
+      - id: sari-bair-1915
+        name: "Sari Bair"
+        phases: true
+        phase_pages: 2
+      - id: suvla-1915
+        name: "the landing at Suvla Bay"
+        phases: false
+      - id: es-sinn-1915
+        name: "Es Sinn"
+        phases: false
+  - number: "050"
+    id: kut-and-erzurum
+    years: "November 1915 – April 1916"
+    first: "1915-11-22"
+    last: "1916-04-29"
+    pages: 6
+    battles:
+      - id: ctesiphon-1915
+        name: "Ctesiphon"
+        phases: false
+      - id: erzurum-1916
+        name: "the Erzurum offensive"
+        phases: false
+      - id: hanna-1916
+        name: "Hanna"
+        phases: false
+      - id: trebizond-1916
+        name: "the Trebizond campaign"
+        phases: false
+      - id: kut-1916
+        name: "the siege of Kut"
+        phases: false
+  - number: "060"
+    id: the-revolt-and-the-desert
+    years: "June 1916 – January 1917"
+    first: "1916-06-10"
+    last: "1917-01-09"
+    pages: 4
+    battles:
+      - id: mecca-1916
+        name: "Mecca"
+        phases: false
+      - id: erzincan-1916
+        name: "Erzincan"
+        phases: false
+      - id: romani-1916
+        name: "Romani"
+        phases: false
+      - id: rafa-1917
+        name: "Rafa"
+        phases: false
+  - number: "070"
+    id: baghdad-and-gaza
+    years: "February – July 1917"
+    first: "1917-02-23"
+    last: "1917-07-06"
+    pages: 5
+    battles:
+      - id: second-kut-1917
+        name: "the Second Battle of Kut"
+        phases: false
+      - id: baghdad-1917
+        name: "the fall of Baghdad"
+        phases: false
+      - id: first-gaza-1917
+        name: "the First Battle of Gaza"
+        phases: false
+      - id: second-gaza-1917
+        name: "the Second Battle of Gaza"
+        phases: false
+      - id: aqaba-1917
+        name: "Aqaba"
+        phases: false
+  - number: "080"
+    id: jerusalem
+    years: "October – December 1917"
+    first: "1917-10-31"
+    last: "1917-12-18"
+    pages: 5
+    battles:
+      - id: beersheba-1917
+        name: "Beersheba"
+        phases: false
+      - id: third-gaza-1917
+        name: "the Third Battle of Gaza"
+        phases: false
+      - id: mughar-ridge-1917
+        name: "Mughar Ridge"
+        phases: false
+      - id: jerusalem-1917
+        name: "Jerusalem"
+        phases: false
+  - number: "090"
+    id: the-last-year
+    years: "March – October 1918"
+    first: "1918-03-21"
+    last: "1918-10-30"
+    pages: 7
+    battles:
+      - id: amman-1918
+        name: "the first attack on Amman"
+        phases: false
+      - id: sardarabad-1918
+        name: "Sardarabad"
+        phases: false
+      - id: baku-1918
+        name: "Baku"
+        phases: false
+      - id: megiddo-1918
+        name: "Megiddo"
+        phases: false
+      - id: damascus-1918
+        name: "Damascus"
+        phases: false
+      - id: sharqat-1918
+        name: "Sharqat"
+        phases: false

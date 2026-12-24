@@ -1,0 +1,142 @@
+# battles.yaml of section 090: the battle agents and the fact checker read it. All six battles have a card alone. A side
+# with no `strength` or `casualties` has none in the claims.
+- id: amman-1918
+  page: across-the-jordan
+  phases: false
+  name: "First attack on Amman"
+  date: "21 March – 2 April 1918"
+  site: Amman
+  sides:
+    - name: British Empire
+      family: britain
+      commanders: [John Shea, Edward Chaytor]
+      strength: "The 60th Division, the Anzac Mounted Division and the Camel Brigade (Falls)"
+      strength_claims: ["090.3"]
+      casualties: "1,348, of them 215 killed (Falls)"
+      casualties_claims: ["090.11"]
+    - name: Ottoman Empire
+      family: ottoman
+      commanders: [Otto Liman von Sanders, Mersinli Cemal Pasha]
+      strength: "About 2,150 rifles and 10 guns at Amman, with some 2,000 more men by 30 March (Falls)"
+      strength_claims: ["090.8"]
+      casualties: "986 taken prisoner, 61 of them Germans (Falls)"
+      casualties_claims: ["090.11"]
+  outcome: "Ottoman victory: Amman and its railway are held"
+- id: sardarabad-1918
+  page: sardarabad
+  phases: false
+  name: Battle of Sardarabad
+  date: "21 – 29 May 1918"
+  site: Sardarabad
+  sides:
+    - name: Ottoman Empire
+      family: ottoman
+      commanders: [Vehip Pasha, Kazım Karabekir, Zihni Bey]
+      strength: "One battalion at Sardarabad on 21 May (Gürbüz)"
+      strength_claims: ["090.20"]
+    - name: Armenians
+      family: armenia
+      commanders: []
+      strength: "600 foot and 250 horse at Sardarabad on 21 May; 2,000 foot, 200 horse and 6 guns on 26 May (Gürbüz)"
+      strength_claims: ["090.20", "090.21"]
+  outcome: "The Ottoman advance is stopped before Yerevan"
+- id: baku-1918
+  page: baku
+  phases: false
+  name: Battle of Baku
+  date: "26 August – 15 September 1918"
+  site: "The lines west of Baku"
+  sides:
+    - name: Army of Islam
+      family: ottoman
+      commanders: [Nuri Pasha]
+      strength: "8,000 Ottoman soldiers and 6,000 militia (Türkmen), or about 12,000 in the two Ottoman divisions (Murgul)"
+      strength_claims: ["090.33"]
+      casualties: "851 or about 1,000, and probably more (Murgul)"
+      casualties_claims: ["090.35"]
+    - name: Defenders of Baku
+      family: transcaucasia
+      commanders: []
+      strength: "Fewer than 8,000 (Murgul) or about 10,000 (Keskin and İlhan Satılmış), the British among them"
+      strength_claims: ["090.34"]
+      forces:
+        - name: Troops of the city
+          family: transcaucasia
+          commanders: []
+        - name: British force
+          family: britain
+          commanders: [Lionel Dunsterville]
+          casualties: "180 (Dunsterville) or about 125 (Moberly) on 14 September"
+          casualties_claims: ["090.36"]
+  outcome: "The Army of Islam takes the city; the British leave by sea"
+- id: megiddo-1918
+  page: megiddo
+  phases: false
+  name: Battle of Megiddo
+  date: "19 – 25 September 1918"
+  site: "The coastal plain north of Tabsor, where the line was broken"
+  sides:
+    - name: British Empire
+      family: britain
+      commanders: [Edmund Allenby, Edward Bulfin, Harry Chauvel, Edward Chaytor]
+      strength: "About 12,000 sabres, 57,000 rifles and 540 guns (Allenby)"
+      strength_claims: ["090.40"]
+      casualties: "5,666 in the whole advance, to the end of October (Falls)"
+      casualties_claims: ["090.49"]
+    - name: Ottoman Empire
+      family: ottoman
+      commanders: [Otto Liman von Sanders, Mustafa Kemal, Cevat Pasha, Mersinli Cemal Pasha]
+      strength: "By British reckoning about 26,000 rifles (Falls) to 32,000 rifles and 400 guns (Allenby)"
+      strength_claims: ["090.39"]
+      casualties: "Over 75,000 taken prisoner in the whole advance, to the end of October (Falls)"
+      casualties_claims: ["090.49"]
+  outcome: "British victory: the Seventh and Eighth Armies are broken and the Fourth retreats"
+- id: damascus-1918
+  page: damascus-and-aleppo
+  phases: false
+  name: Capture of Damascus
+  date: "26 September – 1 October 1918"
+  site: Damascus
+  sides:
+    - name: Allies
+      family: britain
+      commanders: []
+      forces:
+        - name: Desert Mounted Corps
+          family: britain
+          commanders: [Harry Chauvel]
+          strength: "Three mounted divisions (Falls)"
+          strength_claims: ["090.50"]
+        - name: Arab force
+          family: sharifate
+          commanders: [Feisal]
+          strength: "About 4,000, three quarters of them irregulars (Falls)"
+          strength_claims: ["090.52"]
+    - name: Ottoman Empire
+      family: ottoman
+      commanders: [Otto Liman von Sanders, Mersinli Cemal Pasha]
+      casualties: "About 20,000 taken prisoner in and around the city (Falls)"
+      casualties_claims: ["090.56"]
+  outcome: "Allied victory: the city falls to the cavalry and the Arab force"
+- id: sharqat-1918
+  page: sharqat
+  phases: false
+  name: Battle of Sharqat
+  date: "28 – 30 October 1918"
+  site: "The west bank of the Tigris by Sharqat"
+  sides:
+    - name: British Empire
+      family: britain
+      commanders: [Alexander Cobbe, R. A. Cassels]
+      strength: "The 17th and 18th Divisions and the cavalry under Cassels (Moberly)"
+      strength_claims: ["090.62", "090.63"]
+      casualties: "1,886 from 18 to 30 October (Moberly)"
+      casualties_claims: ["090.66"]
+    - name: Ottoman Empire
+      family: ottoman
+      commanders: [İsmail Hakkı Bey]
+      strength: "The Tigris Group of the Sixth Army (Moberly)"
+      strength_claims: ["090.63", "090.67"]
+      casualties: "11,322 taken prisoner and 51 guns lost from 18 to 30 October (Moberly)"
+      casualties_claims: ["090.66"]
+  outcome: "British victory: the whole Tigris Group surrenders"

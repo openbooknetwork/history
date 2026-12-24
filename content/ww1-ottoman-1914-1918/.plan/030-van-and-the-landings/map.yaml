@@ -1,0 +1,221 @@
+van:
+  bbox: [42.3, 37.8, 44.5, 39.3]
+  zones: [ottoman-1914, persia-1914, russia-1914]
+  routes:
+    - id: relief-of-van-1915
+      family: russia
+      stations: ["Bargiri", "Van"]
+      passage: "Çakmak, under 11 and 16 May 1915; Korsun, Alashkertskaya i Khamadanskaya operatsii, on the advance of Nikolaev's Bayazet detachment to Van"
+      basis: reconstruction
+      why: "Çakmak has the Russian brigades that came from Doğubayazıt take Bargiri on 11 May, and Korsun has the Bayazet detachment, with three Armenian volunteer units, go on to Van. The road between the two along the lake is inferred. The troops from Persia get no route, since no claim gives their stations."
+  markers:
+    van-april-1915:
+      name: "Van"
+      what: "the town, whose Armenian quarters were besieged; it waits under the battle's card"
+      note: "Fighting begins at dawn, 20 April 1915"
+      basis: sourced
+      rank: 3
+    aygestan:
+      name: "Aygestan"
+      what: "the garden quarter east of the old town, where most of the besieged Armenians were"
+      note: "Held behind some eighty barricaded posts"
+      basis: sourced
+      rank: 2
+    van-citadel:
+      name: "the citadel of Van"
+      what: "the rock above the walled old town, from which its Armenian quarter was fired on"
+      note: "Guns fire down on the old town from 20 April 1915"
+      basis: sourced
+      rank: 1
+    ercis-april-1915:
+      name: "Erciş"
+      what: "the town north of the lake whose Armenian men were killed"
+      note: "The Armenian men are killed, 19 April 1915"
+      basis: sourced
+    shatakh:
+      name: "Shatakh"
+      what: "the district town south of Van whose Armenians dug in"
+      note: "Attacked in mid-April 1915; its Armenians hold out"
+      basis: sourced
+  unmarked:
+    "Lake Van": "the lake lies in the middle of the frame"
+    "Persia": "the zone shows it; one column of the relief comes from there"
+    "Bargiri": "a station of the relief's route, named in passing"
+the-armenian-genocide:
+  bbox: [27.8, 34.4, 43.6, 42.0]
+  zones: [ottoman-van-aug-1915, russia-1914, russia-occupied-1915-08, persia-1914, greece-1914, britain-1914, other-states-1914, italy-1914, egypt-sinai-1915, ottoman-sinai-1915]
+  routes:
+    - id: deported-erzurum-1915
+      family: armenia
+      stations: ["Erzurum", "Mamahatun", "Erzincan"]
+      passage: "Sciences Po chronology, 16 May 1915"
+      basis: reconstruction
+      why: "The chronology has the villagers of the Erzurum plain sent to Mamahatun in three convoys and killed near Erzincan. The road between the towns is inferred."
+    - id: deported-aleppo-1915
+      family: armenia
+      stations: ["Aleppo", "Ras al-Ayn", "Deir ez-Zor"]
+      passage: "Wikipedia, Armenian genocide, Destination"
+      basis: reconstruction
+      why: "The article has the survivors of the camps round Aleppo marched to Ras al-Ayn in late 1915, and those of Ras al-Ayn sent to Deir ez-Zor in early 1916. The roads between are inferred."
+  markers:
+    constantinople-april-1915:
+      name: "Constantinople"
+      what: "the capital, where the Armenian leaders were arrested"
+      note: "Armenian leaders arrested, night of 24 to 25 April 1915"
+      basis: sourced
+    erzurum-1915:
+      name: "Erzurum"
+      what: "the chief town of one of the three provinces of the order of 23 May"
+      note: "The villagers of its plain are sent off, 16 May 1915"
+      basis: sourced
+    bitlis-1915:
+      name: "Bitlis"
+      what: "the town where Cevdet's men rounded up the Armenian men"
+      note: "The Armenian men are rounded up from 25 June 1915"
+      basis: sourced
+    kemah:
+      name: "the gorge of Kemah"
+      what: "the gorge of the Euphrates south-west of Erzincan"
+      note: "One of the main killing places, May and June 1915"
+      basis: sourced
+    aleppo-1915:
+      name: "Aleppo"
+      what: "the town the convoys that got through came by"
+      note: "The convoys that get through come by here"
+      basis: sourced
+    ras-al-ayn:
+      name: "Ras al-Ayn"
+      what: "a camp of deportees in the Syrian desert"
+      note: "Deportees in the camp are killed from March 1916"
+      basis: sourced
+    deir-ez-zor:
+      name: "Deir ez-Zor"
+      what: "the camp of deportees on the Euphrates"
+      note: "The second wave of killing, summer and autumn 1916"
+      basis: sourced
+  unmarked:
+    "Ayaş": "one of two places where the arrested were held, named in passing; seven icons are the limit"
+    "Çankırı": "the other place where the arrested were held, named in passing; seven icons are the limit"
+    "Van": "the page before marks it; here it is the name of a province and of the reason given"
+    "Mamahatun": "a station of the route from Erzurum"
+    "Erzincan": "the end of the route from Erzurum, beside the marker of Kemah"
+    "Anatolia": "a land the convoys crossed, which the frame shows"
+    "Syria": "the land round the three southern markers"
+    "the Euphrates": "the river of Kemah and Deir ez-Zor, named in passing"
+cape-helles:
+  bbox: [26.1, 39.97, 26.32, 40.14]
+  zones: [ottoman-1914, greece-1914]
+  markers:
+    v-beach:
+      name: "V Beach"
+      what: "the beach below Sedd el Bahr where the River Clyde was run ashore"
+      note: "Under fire all day, and won only on 26 April 1915"
+      basis: sourced
+      rank: 3
+    w-beach:
+      name: "W Beach"
+      what: "the beach of the Lancashire Fusiliers, west of V Beach"
+      note: "The Lancashire Fusiliers break through the wire"
+      basis: sourced
+      rank: 2
+    x-beach:
+      name: "X Beach"
+      what: "the beach of the Royal Fusiliers, north of W Beach on the Aegean shore"
+      note: "Twelve men watch the shore; the landing is easy"
+      basis: sourced
+    y-beach:
+      name: "Y Beach"
+      what: "the beach below the cliffs west of Krithia"
+      note: "Landed on unopposed, given up on 26 April 1915"
+      basis: sourced
+    s-beach:
+      name: "S Beach"
+      what: "the beach at the northern end of Morto Bay, on the straits"
+      note: "Taken with little resistance, 25 April 1915"
+      basis: sourced
+    kum-kale-april-1915:
+      name: "Kum Kale"
+      what: "the place on the Asian shore where a French regiment landed"
+      note: "A French regiment lands as a diversion, 25 April 1915"
+      basis: sourced
+  unmarked:
+    "Achi Baba": "the aim that was not reached; the page of the First Battle of Krithia marks it, and seven icons are the limit"
+    "Bulair": "the feint lies some 60 kilometres to the north-east, and a frame that held it would put the five beaches on one spot"
+    "Sedd el Bahr": "the village and castle stand right above V Beach, whose marker shows the place"
+    "Cape Helles": "the battle's card stands there"
+    "Gallipoli": "the peninsula itself"
+    "Kilid Bahr": "the last aim of the plan, named in passing"
+    "Hill 141": "stands above V Beach, whose marker shows the place"
+    "Krithia": "named in passing; the page of its battle marks it"
+    "the Dardanelles": "the water along the frame"
+anzac-cove:
+  bbox: [26.2, 40.15, 26.42, 40.31]
+  zones: [ottoman-1914, greece-1914]
+  markers:
+    anzac-cove-april-1915:
+      name: "Anzac Cove"
+      what: "the cove by Ari Burnu, about a mile north of the chosen beach, which the landing gave its name; it waits under the battle's card"
+      basis: sourced
+      rank: 2
+    gaba-tepe:
+      name: "Gaba Tepe"
+      what: "the headland south of the chosen beach, with Ottoman trenches and guns"
+      note: "The corps is to land north of this headland"
+      basis: sourced
+    sari-bair-april-1915:
+      name: "Sari Bair"
+      what: "the ridge whose heights were the left of the corps' aim"
+      note: "The heights the corps is to take"
+      basis: sourced
+    maidos:
+      name: "Maidos"
+      what: "the town on the straits towards which the corps was to push"
+      note: "The way across the peninsula leads here"
+      basis: sourced
+    boghali:
+      name: "Boghali"
+      what: "the village near which the Ottoman 19th Division lay"
+      note: "Mustafa Kemal's 19th Division lies in reserve"
+      basis: sourced
+  unmarked:
+    "Ari Burnu": "the headland at Anzac Cove, whose marker shows the place"
+    "Cape Helles": "the other landing of the morning, far to the south of the frame, told in a clause"
+    "Chunuk Bair": "a height of the ridge that the marker of Sari Bair shows; the phase pages have the hills"
+    "Gallipoli": "the peninsula itself"
+    "the Dardanelles": "the water along the frame"
+first-krithia:
+  bbox: [26.13, 40.01, 26.32, 40.14]
+  zones: [ottoman-beachheads-apr-1915, britain-gallipoli-1915-04, greece-1914]
+  markers:
+    krithia-april-1915:
+      name: "Krithia"
+      what: "the village the attack was to take"
+      note: "The aim of the attack, 28 April 1915"
+      basis: sourced
+      rank: 2
+    achi-baba-april-1915:
+      name: "Achi Baba"
+      what: "the height behind Krithia, to be stormed on a later day"
+      note: "The height the Allies hope to storm later"
+      basis: sourced
+    gully-ravine-april-1915:
+      name: "Gully Ravine"
+      what: "the ravine along the left of the attack"
+      note: "The British left advances on both sides of it"
+      basis: sourced
+    cape-helles-april-1915:
+      name: "Cape Helles"
+      what: "the tip of the peninsula, where the Allies landed"
+      note: "The beaches here are joined by 27 April 1915"
+      basis: sourced
+    kereves-dere-april-1915:
+      name: "Kereves Dere"
+      what: "the ravine before the French right"
+      note: "The French push forward to this ravine"
+      basis: sourced
+  unmarked:
+    "Y Beach": "the left was held up near it; the page of the landing marks it"
+    "V Beach": "where the French came ashore, beside the marker of Cape Helles"
+    "Hill 472": "an aim of the plan, named in passing"
+    "Kum Kale": "the page of the landing marks it"
+    "the Dardanelles": "the water along the frame"

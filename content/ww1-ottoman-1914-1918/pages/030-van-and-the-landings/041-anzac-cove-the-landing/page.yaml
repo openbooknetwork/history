@@ -1,0 +1,31 @@
+# Written by content/ww1-ottoman-1914-1918/.plans/anzac-cove-1915.mjs. Change it there and run it again.
+title: "Anzac Cove: Ashore at Ari Burnu"
+date: "25 April 1915"
+when: 1915-04-25
+zones: []
+routes: []
+sources:
+  - "Aspinall-Oglander, Military Operations: Gallipoli, vol. 1"
+  - "Bean, The Story of ANZAC, vol. 1"
+  - "Williams, Z Beach: The Landing of the ANZAC Corps"
+bbox: [26.264, 40.2215, 26.311, 40.2545]
+emblem:
+  kind: battle-plan
+  water:
+    - {area: [[26.2486, 40.2795], [26.2555, 40.2751], [26.263, 40.2699], [26.2692, 40.2646], [26.2743, 40.2593], [26.2774, 40.2554], [26.2802, 40.2514], [26.2811, 40.2497], [26.2818, 40.2472], [26.282, 40.2437], [26.2813, 40.2416], [26.2792, 40.2397], [26.2785, 40.2394], [26.2777, 40.2395], [26.2769, 40.2394], [26.2766, 40.239], [26.2773, 40.2362], [26.2773, 40.2351], [26.2763, 40.2339], [26.276, 40.2331], [26.2759, 40.2323], [26.2764, 40.2313], [26.2765, 40.2295], [26.2788, 40.223], [26.2789, 40.2193], [26.2785, 40.2158], [26.2768, 40.2137], [26.2743, 40.2111], [26.273, 40.2089], [26.268, 40.2071], [26.2687, 40.2044], [26.2712, 40.1992], [26.2714, 40.1963], [26.2705, 40.1928], [26.2671, 40.1907], [26.2629, 40.1847], [26.2614, 40.1815], [26.2524, 40.1731], [26.2422, 40.16], [26.18, 40.16], [26.18, 40.2795]], id: aegean, name: The Aegean Sea}
+    - {path: [[26.28349, 40.23623], [26.28602, 40.23599], [26.28743, 40.23676]], width: 25, id: monash-gully, name: Monash Gully}
+    - {path: [[26.28882, 40.2318], [26.29339, 40.23183]], width: 25, id: owens-gully, name: Owen's Gully}
+  units:
+    - {side: britain, type: infantry, at: [26.2843, 40.2283], width: 900, depth: 140, facing: 118, id: aus-2-bde, name: 'Australian 2nd Brigade of William Birdwood’s corps, sent to the right, on 400 Plateau and Bolton’s Ridge'}
+    - {side: britain, type: infantry, at: [26.2884, 40.2348], width: 480, depth: 140, facing: 100, id: aus-3-bde, name: 'Australian 3rd Brigade of William Birdwood’s corps, the main part of the covering force of 4,000 men, digging in on Second Ridge'}
+    - {side: britain, type: ships, at: [26.2796, 40.2486], width: 330, depth: 130, facing: 95, id: boats-7-bn, name: 'Four boats of the Australian 7th Battalion of William Birdwood’s corps, 140 men', count: 4}
+    - {side: ottoman, type: infantry, at: [26.2856, 40.2499], width: 300, depth: 120, facing: 245, id: coast-north, name: 'A company of the Ottoman 27th Regiment, watching the shore north of Ari Burnu'}
+    - {side: ottoman, type: infantry, at: [26.3032, 40.2335], width: 300, depth: 120, facing: 275, id: coast-south, name: 'A company of the 2nd Battalion, Ottoman 27th Regiment, driven back from Ari Burnu'}
+  arrows:
+    - {side: britain, path: [[26.2688, 40.2392], [26.2768, 40.2384], [26.282, 40.2368], [26.2866, 40.2352]], width: 110, id: aus-3-bde, name: The 3rd Brigade lands round Ari Burnu and climbs over First Ridge to Second Ridge}
+    - {side: britain, path: [[26.2688, 40.2345], [26.2765, 40.2345], [26.28, 40.232], [26.2826, 40.2298]], width: 110, id: aus-2-bde, name: The 2nd Brigade lands and turns to the right}
+    - {side: britain, path: [[26.2912, 40.2358], [26.299, 40.2374], [26.3062, 40.2381]], width: 50, id: party-scrubby-knoll, name: A small party gets as far as Scrubby Knoll}
+    - {side: britain, path: [[26.2828, 40.2408], [26.2905, 40.2424], [26.2955, 40.2442], [26.2998, 40.2458]], width: 50, id: party-battleship-hill, name: A small party gets as far as Battleship Hill}
+    - {side: ottoman, path: [[26.2915, 40.2338], [26.2965, 40.2328], [26.301, 40.2333]], width: 80, id: coast-south, name: The Ottoman company falls back inland, style: dashed}
+    - {side: ottoman, path: [[26.2838, 40.2494], [26.2814, 40.2488]], width: 60, id: fire-at-the-hut, name: Heavy fire on the boats, style: fire}
+markers: [anzac-cove-the-landing-ari-burnu, anzac-cove-the-landing-fishermans-hut, anzac-cove-the-landing-400-plateau, anzac-cove-the-landing-scrubby-knoll, anzac-cove-the-landing-battleship-hill]

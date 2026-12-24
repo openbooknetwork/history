@@ -1,0 +1,37 @@
+# Written by content/ww1-ottoman-1914-1918/.plans/anzac-cove-1915.mjs. Change it there and run it again.
+title: "Anzac Cove: The Counter-Attack"
+date: "25 April 1915"
+when: 1915-04-25
+zones: []
+routes: []
+sources:
+  - "Aspinall-Oglander, Military Operations: Gallipoli, vol. 1"
+  - "Bean, The Story of ANZAC, vol. 1"
+  - "Williams, Z Beach: The Landing of the ANZAC Corps"
+  - "Piccirilli, Mustafa Kemal at Gallipoli: A Leadership Analysis"
+bbox: [26.2772, 40.2235, 26.3088, 40.2535]
+emblem:
+  kind: battle-plan
+  water:
+    - {area: [[26.2486, 40.2795], [26.2555, 40.2751], [26.263, 40.2699], [26.2692, 40.2646], [26.2743, 40.2593], [26.2774, 40.2554], [26.2802, 40.2514], [26.2811, 40.2497], [26.2818, 40.2472], [26.282, 40.2437], [26.2813, 40.2416], [26.2792, 40.2397], [26.2785, 40.2394], [26.2777, 40.2395], [26.2769, 40.2394], [26.2766, 40.239], [26.2773, 40.2362], [26.2773, 40.2351], [26.2763, 40.2339], [26.276, 40.2331], [26.2759, 40.2323], [26.2764, 40.2313], [26.2765, 40.2295], [26.2788, 40.223], [26.2789, 40.2193], [26.2785, 40.2158], [26.2768, 40.2137], [26.2743, 40.2111], [26.273, 40.2089], [26.268, 40.2071], [26.2687, 40.2044], [26.2712, 40.1992], [26.2714, 40.1963], [26.2705, 40.1928], [26.2671, 40.1907], [26.2629, 40.1847], [26.2614, 40.1815], [26.2524, 40.1731], [26.2422, 40.16], [26.18, 40.16], [26.18, 40.2795]], id: aegean, name: The Aegean Sea}
+    - {path: [[26.28349, 40.23623], [26.28602, 40.23599], [26.28743, 40.23676]], width: 25, id: monash-gully, name: Monash Gully}
+    - {path: [[26.28882, 40.2318], [26.29339, 40.23183]], width: 25, id: owens-gully, name: Owen's Gully}
+  units:
+    - {side: britain, type: infantry, at: [26.2843, 40.2283], width: 900, depth: 140, facing: 118, id: aus-2-bde, name: 'Australian 2nd Brigade of William Birdwood’s corps, holding 400 Plateau and Bolton’s Ridge'}
+    - {side: britain, type: infantry, at: [26.2884, 40.2348], width: 480, depth: 140, facing: 100, id: aus-3-bde, name: 'Australian 3rd Brigade of William Birdwood’s corps, holding MacLaurin’s Hill'}
+    - {side: britain, type: infantry, at: [26.2862, 40.2418], width: 520, depth: 130, facing: 45, id: anzac-left, name: 'Australians and New Zealanders of William Birdwood’s corps on Walker’s Ridge and Pope’s Hill, driven off Baby 700'}
+    - {side: ottoman, type: infantry, at: [26.2965, 40.2293], width: 700, depth: 150, facing: 280, id: reg-27-reserve, name: 'Two battalions of the Ottoman 27th Regiment, facing 400 Plateau'}
+    - {side: ottoman, type: infantry, at: [26.3066, 40.2366], width: 400, depth: 140, facing: 270, id: reg-77, name: 'Ottoman 77th Regiment of Mustafa Kemal’s 19th Division, sent in at dusk, broken in the dark and back on Gun Ridge'}
+    - {side: ottoman, type: infantry, at: [26.2952, 40.2398], width: 260, depth: 110, facing: 245, id: reg-57-bn-1, name: '1st Battalion, Ottoman 57th Regiment, of Mustafa Kemal’s 19th Division, on Mortar Ridge'}
+    - {side: ottoman, type: infantry, at: [26.2912, 40.2428], width: 280, depth: 120, facing: 225, id: reg-57-bn-3, name: '3rd Battalion, Ottoman 57th Regiment, of Mustafa Kemal’s 19th Division, on the Nek'}
+    - {side: ottoman, type: infantry, at: [26.29, 40.2465], width: 320, depth: 130, facing: 205, id: reg-57-bn-2, name: '2nd Battalion, Ottoman 57th Regiment, of Mustafa Kemal’s 19th Division, on the seaward slope'}
+  arrows:
+    - {side: ottoman, path: [[26.3055, 40.2318], [26.303, 40.2303], [26.2982, 40.2295]], width: 100, id: reg-27-reserve, name: 'The 27th Regiment attacks from Gun Ridge, from about 9.30 a.m.'}
+    - {side: ottoman, path: [[26.2965, 40.2256], [26.2925, 40.224], [26.2872, 40.2262]], width: 60, id: bolton-attack, name: Men of the 27th Regiment attack Bolton’s Ridge in the evening and are driven off}
+    - {side: ottoman, path: [[26.3078, 40.2508], [26.305, 40.245], [26.2972, 40.2404]], width: 90, id: reg-57-bn-1, name: The 1st Battalion comes down the inland side of the range}
+    - {side: ottoman, path: [[26.3068, 40.2526], [26.2995, 40.2512], [26.2918, 40.2478]], width: 90, id: reg-57-bn-2, name: The 2nd Battalion crosses to the seaward slope}
+    - {side: ottoman, path: [[26.2952, 40.235], [26.3005, 40.2362], [26.3052, 40.2366]], width: 70, id: reg-77, name: The 77th Regiment breaks in the dark and flees to Gun Ridge, style: dashed}
+  clashes:
+    - {at: [26.2934, 40.2442], size: 170}
+    - {at: [26.2902, 40.23], size: 170}
+markers: [anzac-cove-the-counter-attack-birdwood, anzac-cove-the-counter-attack-kemal, anzac-cove-the-counter-attack-400-plateau, anzac-cove-the-counter-attack-chunuk-bair]

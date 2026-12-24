@@ -1,0 +1,111 @@
+# text.yaml of 060 the-revolt-and-the-desert: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "June 1916 – January 1917"
+  opens: "Gallipoli is over and Kut has surrendered, on 29 April 1916. The Russians hold Erzurum, Trabzon, Mush and Bitlis. Ottoman troops still stand in Sinai, and the British on the Suez Canal. The reader knows Yudenich from Sarikamish and Erzurum, Vehip Pasha and Mustafa Kemal from Gallipoli, and Kress von Kressenstein from the raid on the canal in 1915. The Arab lands south of Syria have not been told of yet."
+  introduces: ["Sharif Hussein", "Emir Ali", "Feisal", "Emir Abdullah", "Fahreddin Pasha", "the Arab Revolt", "the Hejaz", "Mecca", "Medina", "Jidda", "Taif", "the Hejaz railway", "the Harb tribe", "the Ottoman Second Army", "Bayburt", "Tatvan", "the Egyptian Expeditionary Force", "Archibald Murray", "Herbert Lawrence", "Harry Chauvel", "Romani", "Katia", "Bir el Abd", "Philip Chetwode", "the Desert Column", "the Camel Brigade", "Magdhaba", "Rafa", "El Magruntein"]
+  hands_on: "Sharif Hussein holds Mecca, Jidda and, since 22 September 1916, Taif; Medina and the railway are Ottoman. The Russians hold Trabzon, Bayburt, Erzurum and Erzincan, and have Mush again; who holds Bitlis is in doubt. The British have Sinai up to the frontier at Rafa, with their base and railhead at El Arish, and Gaza lies ahead. Whether they can break into Palestine is open, and so is what the Arab force can do beyond the Hejaz."
+  left_out:
+    - { event: "The first open fighting in Mecca on 9 June, by one official history (060.3)", why: "rules.md settles the rising in Mecca on 10 June, as two other works have it" }
+    - { event: "The fall of Taif on 22 September 1916 (in 060.14)", why: "It comes ten weeks after the last day of the page. The page leaves Taif under siege, and the page of Aqaba in 070 can look back in a clause, since its map shows Taif with Hussein" }
+    - { event: "The 34,000 Ottoman losses at Erzincan (060.32)", why: "ruled drop in rulings.yaml" }
+    - { event: "The Third Army's 40,000 men left and 13,000 deserters caught (060.33)", why: "one count at third hand, and it would need a note of its own beside that of the card" }
+    - { event: "The Second Army's losses of August and September 1916 (060.42)", why: "most of that fighting is after the page's last day and round places the page does not name; Bitlis and Mush get a line alone" }
+    - { event: "The Russian losses of 12,000 at Erzincan (in 060.34)", why: "Wikipedia alone gives the total. The page says that the Russian regiments lost heavily too, which rests on a Russian account" }
+pages:
+  the-revolt-in-mecca:
+    account: "On 5 June 1916 Ali and Feisal raise the revolt round Medina. What sets it off is the march of fresh Ottoman troops to the Hejaz, which Feisal saw being made ready on his way home, after Cemal Pasha had struck hard at the leaders of the Arab movement in Syria. The brothers' attacks on the posts and the railway are beaten off, the line is cut only for a moment, and new troops reach the town. On 10 June, before dawn, their father Sharif Hussein, the emir of Mecca whom the Ottomans had appointed, opens the attack in Mecca and directs it himself. Only about 1,000 to 1,200 soldiers are there: the governor, Galip Pasha, and most of the garrison have gone up to Taif for the summer. The posts inside the town fall in the first days. The forts and the Jirwal barracks on the road to Jidda hold on. At Jidda the garrison of about 1,500 beats off some 4,000 men of the Harb tribe on 9 June; then British warships and seaplanes bombard it, water runs short, and it surrenders on 16 June. Guns with Egyptian crews are landed there, and two go up to Mecca. The fort of Jiyad is stormed on 7 July, and the Jirwal barracks, hungry, thirsty and on fire, gives up on 9 July. The change of the map: Mecca, Jidda and the coast between are Hussein's. Taif is besieged by his son Abdullah. Medina stays Ottoman: Fahreddin Pasha, who commands the new Hejaz Expeditionary Force, goes over to the attack in late June and early July and drives Feisal's men back from the town. The page closes on what the revolt is and is not: Hussein has Mecca and its port, Jidda, and most Arabs of the empire do not question Ottoman rule."
+    files:
+      - { file: ".references/dergipark.org.tr-tr-download-article-file-1587944.txt", read: "parts 3, 4 and 5, from Hicaz’da İsyanın Başlaması to Medine Müdafaası: the revolt day by day, Mecca, Jidda, Taif and Medina" }
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210672-2015.210672.Military-Operations-djvu.txt.txt", read: "chapter XII, The Outbreak of the Arab Revolt; chapter XIII, The Opening Phase" }
+      - { file: ".references/web.archive.org-8-online.net-article-revolutions-and-rebellions-arab-revolt-ottoman-empiremiddle-east.txt", read: "Introduction and Course of the Revolt" }
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.61335-2015.61335.The-Palestine-Campaigns-djvu.txt.txt", read: "chapter II, the paragraphs on the Hejaz, from the railway to the surrender of Jeddah" }
+    passages: ["Ünal, pages 134 to 138", "MacMunn and Falls, pages 220 and 221, and 225 to 227", "Lawrence, Revolt in the Desert, the paragraph on the Awali suburb"]
+    disputes:
+      - { claim: "060.3", how: "The body has 10 June, which rules.md settles. No note is needed." }
+      - { claim: "060.7", how: "The body says that the posts inside the town fell in the first days, and gives no day and no single scene as sure." }
+      - { claim: "060.14", how: "The body says that Abdullah besieges Taif, and not whether he first tried to storm it." }
+      - { claim: "060.15", how: "The body gives no count, or says two or three thousand men." }
+      - { claim: "060.17", how: "The body says that Fahreddin Pasha attacked in late June and early July and drove the rebels back from the town, with no single day and no 50 kilometres." }
+      - { claim: "060.18", how: "One sentence, told as doubt: the troops sacked the suburb of Awali, by one account with a massacre of the people there. A note may name T. E. Lawrence, who came to the Hejaz later, for the massacre and MacMunn and Falls for the sack." }
+      - { claim: "060.9", how: "The body gives 7 July as the day. It rests on one work, which the card's note names already." }
+      - { claim: "060.10", how: "The body gives 9 July as the last day. It rests on one work; the 4 July of Wikipedia is not told." }
+      - { claim: "060.21", how: "The body says that the number of Hussein's men is not known and that few had modern rifles. The 50,000 is a guess and stays out." }
+      - { claim: "060.78", how: "The body says that most Arabs did not question Ottoman rule. No sentence gives the revolt a decisive part in the war." }
+    sources:
+      - "Levent Ünal, \"The Hejaz Front and Medina Defense in the First World War\", Karadeniz Uluslararası Bilimsel Dergi 49 (2021)"
+      - "George MacMunn and Cyril Falls, Military Operations: Egypt and Palestine, vol. 1 (1928), chapters XII and XIII"
+      - "Alia El Bakri, \"Revolutions and Rebellions: Arab Revolt\", 1914-1918-online"
+      - "A. P. Wavell, The Palestine Campaigns (1928), chapter II"
+      - "T. E. Lawrence, Revolt in the Desert (1927)"
+    images:
+      - { name: sharif-hussein-of-mecca, shows: "Sharif Hussein, emir of Mecca, in a photograph of about 1916", "on": card mecca-1916 }
+      - { name: fahreddin-pasha-medina, shows: "Fahreddin Pasha, the Ottoman commander at Medina, in a photograph of the war years" }
+      - { name: mecca-around-1910, shows: "Mecca with the Great Mosque and the hills round it, in a photograph of about 1910" }
+  erzincan:
+    account: "In late June 1916 Vehip Pasha's Third Army tries to win back Trabzon. It breaks the Russian front and comes within about 20 kilometres of the sea near Of, and there it is held. To make that attack it has weakened its line before Bayburt, and there Yudenich strikes on 2 July. The Russians retake Mamahatun, which Vehip had won back on 30 May, and enter Bayburt on 16 July. Then they come at Erzincan from the north and the east at once, and Siberian Cossacks ride through a gap in the Ottoman line and out onto the road to Sivas behind it. The Ottoman troops leave Erzincan for the Kemah gorge, and the Russians enter on 25 July. The change of the map: the front moves west past Erzincan, the farthest the Russians come in Anatolia, and Trabzon, Erzurum, Bayburt and Erzincan are all behind it. The Russians count up to about 17,000 prisoners, and their own regiments have lost heavily. Then, in a line or two: the Ottoman Second Army, farther south, was to strike at the same time and was not ready. It attacks on 2 August, alone. Its XVI Corps under Mustafa Kemal wins back Mush on 6 or 7 August, and the Russians leave Bitlis, both taken by them in the winter. Later in the month they strike back and have Mush again by about the 24th. The two Ottoman armies have been beaten one after the other."
+    files:
+      - { file: ".references/web.archive.org-d-https-www.msb.gov.tr-Content-Upload-Docs-askeritariharsiv-125-BirinciDunyaDoguCephe.txt", read: "the summary under 2 nci ve 3 ncü Orduların Harekâtı, with Muş Karşı Taarruzu; and Bayburt’un Düşmesi to Erzincan’ın Düşmesi" }
+      - { file: ".references/archive.org-orsunngpervajamirovajavojnanakavkazsk84-korsunngpervajamirovajavojnanakavkazsk84-djvu.txt.txt", read: "the parts on the Erzincan operation, 18 May to 20 July 1916, and on the Ognot operation after it; dates in the old calendar, thirteen days behind" }
+      - { file: ".references/dergipark.org.tr-en-download-article-file-1915719.txt", read: "from Erzincan İşgalini Hazırlayan Süreç ve Mamahatun’un Önemi to the end of Erzincan’ın İşgali" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-caucasus-front.txt", read: "The Situation at the Front in 1916" }
+    passages: ["Çakmak, pages 151 to 155, and 206 to 213", "Korsun, pages 66 to 73", "Maslovsky, the last paragraph of chapter 25, on the losses of the 39th Division"]
+    disputes:
+      - { claim: "060.25", how: "The body gives 2 July, by two works. No note is needed for the 3 July of the third." }
+      - { claim: "060.26", how: "The body says that Mamahatun was retaken before Bayburt, or on 10 or 11 July." }
+      - { claim: "060.38", how: "The body says that both towns were taken in the winter, with no days." }
+      - { claim: "060.40", how: "The body says later in August, and that Mush was Russian again by about the 24th." }
+      - { claim: "060.41", how: "The body says that the accounts do not agree on who then held Bitlis. The map gives no change there." }
+      - { claim: "060.31", how: "The body says up to about 17,000 prisoners by the Russian count." }
+      - { claim: "060.34", how: "The body says that the Russian regiments lost heavily too, with no total." }
+      - { claim: "060.24", how: "The body may give 30 May. It rests on one work." }
+      - { claim: "060.79", how: "On the card alone, as the figures of one Russian corps and of the troops against it, never of the two armies." }
+    sources:
+      - "Fevzi Çakmak, Birinci Dünya Savaşı'nda Doğu Cephesi Harekâtı (lectures of 1935, ed. 2005)"
+      - "N. G. Korsun, Pervaya mirovaya voyna na Kavkazskom fronte (1946), on the Erzincan and Ognot operations"
+      - "E. V. Maslovsky, Mirovaya voyna na Kavkazskom fronte, 1914-1917 (1933), chapters 25 and 26"
+      - "Fatih Mehmet Eşki, \"According to the Russian Press, the Occupation of Erzincan During the First World War\", Yakın Dönem Türkiye Araştırmaları 40 (2021)"
+      - "Tigran Martirosyan, \"Caucasus Front\", 1914-1918-online"
+    images:
+      - { name: vehip-pasha-third-army, shows: "Vehip Pasha, commander of the Ottoman Third Army, in a photograph of the war years", "on": card erzincan-1916 }
+      - { name: russian-troops-erzincan-1916, shows: "Russian troops in or near Erzincan, or on the march in the mountains of the Caucasus front, in the summer of 1916" }
+  romani:
+    account: "Kress von Kressenstein brings about 16,000 men, the Ottoman 3rd Division with a camel regiment and German and Austro-Hungarian gunners, over northern Sinai. He does not mean to cross the canal: he means to take Romani, dig in opposite Qantara and bring the canal under heavy guns. The guns come over the sand on boards and brushwood, and he waits more than a week for them. The British, now the Egyptian Expeditionary Force under Archibald Murray (explain the name here: the British army in Egypt, later in Palestine), hold Romani at the head of their railway, with infantry in redoubts and two brigades of Chauvel's light horse. Herbert Lawrence commands the section from Qantara. In the night of 3 to 4 August the Ottoman force follows a light horse brigade home and attacks the open southern end of the line, among the dunes. From about 3 in the morning the horsemen give ground slowly over Mount Meredith and Wellington Ridge. The attackers stop short of the camps and the railway, with empty water bottles in the growing heat. Late in the afternoon New Zealanders and yeomanry take back Mount Royston, on the outer flank. At daybreak on 5 August the British attack: about 1,500 men surrender round Wellington Ridge, and the rest hold Katia until dark. Heat and thirst break the pursuit. At Bir el Abd on 9 August Chauvel's horsemen are beaten off. Kress leaves the place by 12 August and goes back to El Arish, with all his guns but one mountain battery. Nearly 4,000 of his men are prisoners. The change of the map: it was the last Ottoman attack towards the canal, and from here on the British do the attacking in Sinai."
+    files:
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210672-2015.210672.Military-Operations-djvu.txt.txt", read: "chapter XI, Romani: The Turkish Advance, The Turkish Attack on the 4th August, the counter-attack, The End of the Pursuit and The Results of the Battle" }
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.61335-2015.61335.The-Palestine-Campaigns-djvu.txt.txt", read: "chapter II, Battle of Romani, and the Comments after it" }
+      - { file: ".references/archive.org-download-australianimperi07gulluoft-australianimperi07gulluoft-djvu.txt.txt", read: "chapter XI, The Battle of Romani, and chapter XII for Katia and Bir el Abd" }
+    passages: ["MacMunn and Falls, pages 179 to 200", "Wavell, pages 47 to 50"]
+    disputes:
+      - { claim: "060.45", how: "The body says about 16,000, as two works have it. The card gives the range." }
+      - { claim: "060.58", how: "The body gives the prisoners alone and says that the whole loss is disputed. The card gives the range." }
+      - { claim: "060.47", how: "The body gives the aim as Kress's own plan. It rests on one work, the British official history from Turkish sources." }
+      - { claim: "060.54", how: "The body may give the 800 men who fell out on one march on 6 August. It rests on one work." }
+      - { claim: "060.80", how: "On the card alone, with its day, 22 July, before a second division joined." }
+    sources:
+      - "George MacMunn and Cyril Falls, Military Operations: Egypt and Palestine, vol. 1 (1928), chapter XI"
+      - "A. P. Wavell, The Palestine Campaigns (1928), chapter II"
+      - "H. S. Gullett, The Australian Imperial Force in Sinai and Palestine (1923), chapters XI and XII"
+    images:
+      - { name: kress-von-kressenstein-1916, shows: "Friedrich Kress von Kressenstein in Ottoman service, about 1916", "on": card romani-1916 }
+      - { name: light-horse-romani-1916, shows: "Australian light horsemen at Romani, on or among the dunes, in the summer of 1916" }
+      - { name: ottoman-camel-troops-sinai, shows: "Ottoman camel troops or guns on the march in the Sinai desert, 1915 or 1916" }
+  rafa:
+    account: "The British go forward over Sinai at the pace of a railway and a water pipe. In a line that looks back: they find El Arish empty on 21 December 1916, and on the 23rd Chauvel's mounted troops ride out of it by night and take the garrison of Magdhaba, with 1,282 prisoners. The first train is in El Arish on 4 January 1917. Kress had wanted to give up Sinai altogether, and Cemal Pasha would not, for political reasons: so about 2,000 men, two battalions with mountain guns, stand alone at El Magruntein beside Rafa. On the evening of 8 January Philip Chetwode leads the Desert Column out of El Arish: Australian and New Zealand horsemen, yeomanry and the Camel Brigade. It rides through the night and closes round the position on the 9th. The trenches lie round a keep on a grassy hill, with no wire before them and no cover for the attacker for up to 2,000 yards. By 4 in the afternoon the attack has stopped, and fresh Ottoman troops are coming from Shellal and Khan Yunis. At about 4.30 Chetwode decides to break off. At that moment the New Zealanders take the keep with the bayonet, the Camel Brigade storms the trenches to the south, and the rest give up as darkness falls. About 1,600 are prisoners and about 200 dead; the British have 71 killed and 415 wounded. The change of the map: the last Ottoman troops in Sinai are gone, and the British stand at the frontier of Palestine, with Gaza ahead. Most of the column rides back the same night to Sheikh Zowaiid, since fresh Ottoman troops are near and the railway is not yet close enough for Rafa to be held."
+    files:
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.210672-2015.210672.Military-Operations-djvu.txt.txt", read: "chapter XIV, from the empty El Arish to the capture of Magdhaba; chapter XV, The Action of Rafah" }
+      - { file: ".references/archive.org-download-in.ernet.dli.2015.61335-2015.61335.The-Palestine-Campaigns-djvu.txt.txt", read: "chapter III, Magdhaba and Action of Rafa, with the Comments" }
+      - { file: ".references/archive.org-download-australianimperi07gulluoft-australianimperi07gulluoft-djvu.txt.txt", read: "chapter XIV, Magdhaba, and chapter XV, Rafa" }
+    passages: ["MacMunn and Falls, pages 252 to 258, and 262 to 271", "Wavell, pages 64 to 66"]
+    disputes:
+      - { claim: "060.68", how: "The body says that the column closed round the position on the 9th, with no hour." }
+      - { claim: "060.70", how: "The body says that Chetwode decided to break off, which all have, and not that the order had gone out." }
+      - { claim: "060.72", how: "The body says about 1,600 prisoners. The card gives both counts." }
+      - { claim: "060.77", how: "The body tells it as Kress's advice and Cemal Pasha's refusal. It rests on Kress's own account, as one work gives it." }
+    sources:
+      - "George MacMunn and Cyril Falls, Military Operations: Egypt and Palestine, vol. 1 (1928), chapters XIV and XV"
+      - "A. P. Wavell, The Palestine Campaigns (1928), chapter III"
+      - "H. S. Gullett, The Australian Imperial Force in Sinai and Palestine (1923), chapters XIV and XV"
+    images:
+      - { name: philip-chetwode-desert-column, shows: "Philip Chetwode, commander of the Desert Column, in a photograph of the war years", "on": card rafa-1917 }
+      - { name: sinai-railway-1916, shows: "The laying of the British military railway or the water pipe across Sinai, 1916" }
+      - { name: camel-corps-rafa-1917, shows: "Men of the Imperial Camel Corps in Sinai or at Rafa, about January 1917" }

@@ -1,0 +1,116 @@
+# battles.yaml of 050 kut-and-erzurum: the battle agents and the fact checker read it.
+- id: ctesiphon-1915
+  page: ctesiphon
+  phases: false
+  name: "Battle of Ctesiphon"
+  date: "22 – 25 November 1915"
+  site: "Ctesiphon"
+  sides:
+    - name: "British 6th (Poona) Division"
+      family: britain
+      commanders: ["Charles Townshend"]
+      strength: "Moberly: 13,756 men and 30 guns"
+      strength_claims: ["050.1"]
+      casualties: "Moberly: about 4,600"
+      casualties_claims: ["050.9"]
+    - name: "Ottoman force in Iraq"
+      family: ottoman
+      commanders: ["Nureddin Pasha"]
+      strength: "About 18,000 rifles (Moberly)"
+      strength_claims: ["050.2"]
+      casualties: "Moberly: 6,188 in the fighting, or over 9,500 with those who deserted"
+      casualties_claims: ["050.10"]
+  outcome: "No agreed victor: the British take the first Ottoman line, then fall back to Kut"
+- id: erzurum-1916
+  page: erzurum
+  phases: false
+  name: "Erzurum offensive"
+  date: "10 January – 16 February 1916"
+  site: "Erzurum"
+  sides:
+    - name: "Russian Caucasus Army"
+      family: russia
+      commanders: ["Nikolai Yudenich"]
+      strength: "Çakmak: over 120,000 infantry and 263 guns in February"
+      strength_claims: ["050.34"]
+      casualties: "Maslovsky: 14,450. Korsun: about 17,000. Çakmak: about 40,000 with the pursuit"
+      casualties_claims: ["050.39"]
+    - name: "Ottoman Third Army"
+      family: ottoman
+      commanders: ["Mahmud Kamil Pasha", "Abdülkerim Pasha"]
+      strength: "Çakmak: about 39,000 in February"
+      strength_claims: ["050.33"]
+      casualties: "Çakmak: about 35,500"
+      casualties_claims: ["050.38"]
+  outcome: "Russian victory: the Ottoman Third Army gives up Erzurum"
+- id: hanna-1916
+  page: hanna
+  phases: false
+  name: "Battle of Hanna"
+  date: "21 January 1916"
+  site: "Hanna"
+  sides:
+    - name: "British Tigris Corps"
+      family: britain
+      commanders: ["Fenton Aylmer"]
+      strength: "Moberly: about 7,600 rifles in the attack"
+      strength_claims: ["050.78"]
+      casualties: "Moberly: 2,741"
+      casualties_claims: ["050.46"]
+    - name: "Ottoman force on the Tigris"
+      family: ottoman
+      commanders: ["Halil Pasha"]
+      strength: "Aylmer: about 9,000 infantry"
+      strength_claims: ["050.47"]
+      casualties: "Aylmer: about 2,000. Erickson: 503"
+      casualties_claims: ["050.79"]
+  outcome: "Ottoman victory: the relief of Kut fails"
+- id: trebizond-1916
+  page: trabzon
+  phases: false
+  name: "Trebizond campaign"
+  date: "5 February – 18 April 1916"
+  site: "Trabzon"
+  sides:
+    - name: "Russian coastal force"
+      family: russia
+      commanders: ["Vladimir Lyakhov"]
+      strength: "Korsun: 32,500 in April. Sadık: about 33,000"
+      strength_claims: ["050.58"]
+    - name: "Ottoman Lazistan detachment"
+      family: ottoman
+      commanders: ["Avni Pasha", "Hacı Hamdi Bey"]
+      strength: "Çakmak: about 8,500 fighting men in February"
+      strength_claims: ["050.53"]
+  outcome: "Russian victory: the Russians take the coast as far as Trabzon"
+- id: kut-1916
+  page: kut-surrenders
+  phases: false
+  name: "Siege of Kut"
+  date: "7 December 1915 – 29 April 1916"
+  site: "Kut"
+  sides:
+    - name: "British and Indian troops"
+      family: britain
+      commanders: []
+      forces:
+        - name: "Garrison of Kut"
+          family: britain
+          commanders: ["Charles Townshend"]
+          strength: "Moberly: 8,990 fighting men. Çetinsaya: 11,600"
+          strength_claims: ["050.63"]
+          casualties: "Moberly: 13,309 surrendered, 3,248 of them followers"
+          casualties_claims: ["050.71"]
+        - name: "Tigris Corps"
+          family: britain
+          commanders: ["Fenton Aylmer", "George Gorringe"]
+          casualties: "Over 23,000 from January to April (Moberly)"
+          casualties_claims: ["050.74"]
+    - name: "Ottoman Sixth Army"
+      family: ottoman
+      commanders: ["Colmar von der Goltz", "Nureddin Pasha", "Halil Pasha"]
+      strength: "Moberly: 16,000 to 18,000 rifles in April"
+      strength_claims: ["050.81"]
+      casualties: "Moberly: about 10,000"
+      casualties_claims: ["050.75"]
+  outcome: "Ottoman victory: the garrison surrenders"

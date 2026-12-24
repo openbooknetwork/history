@@ -1,0 +1,53 @@
+- id: ctesiphon
+  title: "Ctesiphon"
+  date: "22 November – 7 December 1915"
+  when: "1915-11-22"
+  until: "1915-12-07"
+  tells: "Townshend's 6th (Poona) Division, about 14,000 men, attacks the trenches of Nureddin's Ottoman force at Ctesiphon, south-east of Baghdad. It takes the first line on 22 November and gets no further. Both sides lose heavily and both start to fall back, then the Ottoman force turns round and follows the British down the Tigris. Townshend comes into Kut on 3 December and stays there, and from 7 December the Ottoman army closes round the town. The page says what each side won and lost, and names no victor."
+  rests_on: ["050.1", "050.2", "050.3", "050.4", "050.5", "050.6", "050.7", "050.8", "050.9", "050.10", "050.11", "050.12", "050.13", "050.14", "050.15", "050.16"]
+  markers: [ctesiphon, baghdad-1915, umm-at-tubul, kut-besieged]
+  battles: [{ id: ctesiphon-1915, phases: false }]
+- id: the-allies-leave-gallipoli
+  title: "The Allies Leave Gallipoli"
+  date: "December 1915 – January 1916"
+  when: "1915-12-08"
+  until: "1916-01-09"
+  tells: "After the failure of August and the storms of late November, London gives up Gallipoli. The order for Suvla and Anzac reaches the peninsula on 8 December; the men are taken off by night in stages, and the last leave before dawn on 20 December. Helles is held a little longer. An Ottoman attack there on 7 January 1916 does not break the line, and the last boat leaves before dawn on 9 January. Ottoman troops are now free for other fronts."
+  rests_on: ["050.17", "050.18", "050.19", "050.20", "050.21", "050.22", "050.23", "050.24", "050.25", "050.26"]
+  markers: [suvla-evacuation, anzac-evacuation, helles-evacuation, imbros-1915]
+  battles: []
+- id: erzurum
+  title: "Erzurum"
+  date: "10 January – 16 February 1916"
+  when: "1916-01-10"
+  until: "1916-02-16"
+  tells: "Yudenich attacks in deep winter, before the Ottoman troops from Gallipoli can reach the Caucasus. The Russian Caucasus Army breaks the line of the Ottoman Third Army at Köprüköy between 10 and 19 January, and the Third Army falls back through Hasankale to the forts of Erzurum. From 11 February the Russians storm the forts on the Deveboynu ridge and come over the mountains north of it, which were thought impassable. They enter Erzurum on 16 February. Köprüköy is told in a line, as the opening of the offensive."
+  rests_on: ["050.26", "050.27", "050.28", "050.29", "050.30", "050.31", "050.32", "050.33", "050.34", "050.35", "050.36", "050.37", "050.38", "050.39", "050.40"]
+  markers: [koprukoy-1916, hasankale-1916, deveboynu, kargapazar, erzurum-1916-falls]
+  battles: [{ id: erzurum-1916, phases: false }]
+- id: hanna
+  title: "Hanna"
+  date: "21 January – 8 March 1916"
+  when: "1916-01-21"
+  until: "1916-03-08"
+  tells: "Aylmer's Tigris Corps comes up the river to free Kut. It has followed the Ottoman force back from Sheikh Saad and the Wadi earlier in January. On 21 January it attacks the trenches at Hanna, on a narrow strip between the Tigris and the marshes, over open and flooded ground, and loses about 2,700 men. On 8 March it tries the other bank, at the Dujaila redoubt, fails again, and Aylmer is replaced by Gorringe. Dujaila is told in a line and has no card."
+  rests_on: ["050.41", "050.42", "050.43", "050.44", "050.45", "050.46", "050.47", "050.48", "050.49", "050.50", "050.51", "050.77", "050.78", "050.79"]
+  markers: [hanna, sheikh-saad, wadi-1916, dujaila, kut-besieged]
+  battles: [{ id: hanna-1916, phases: false }]
+- id: trabzon
+  title: "The Road to Trabzon"
+  date: "5 February – 18 April 1916"
+  when: "1916-02-05"
+  until: "1916-04-18"
+  tells: "Lyakhov's Russian coastal force moves west along the Black Sea, with warships shelling each Ottoman river line and landing troops behind it. It passes the Arhavi river in February, lands at Atina and takes Rize in early March, and is made stronger by sea in April. After the fighting for Sürmene and the Karadere river in the middle of April, the Ottoman troops leave Trabzon, and the Russians enter the port on 18 April."
+  rests_on: ["050.52", "050.53", "050.54", "050.55", "050.56", "050.57", "050.58", "050.59", "050.60", "050.61", "050.62", "050.80"]
+  markers: [arhavi, atina-pazar, rize, surmene, karadere, trabzon-1916]
+  battles: [{ id: trebizond-1916, phases: false }]
+- id: kut-surrenders
+  title: "Kut Surrenders"
+  date: "29 April 1916"
+  when: "1916-04-29"
+  tells: "Kut gives up after a siege that began on 7 December 1915. The page looks back in a line or two over the siege: the attacks of December beaten off, the food running out, and Gorringe's last attempts in April, which end at Sannaiyat on 22 April. On 29 April Townshend surrenders about 13,000 people to Halil Pasha. Many of the prisoners die on the march and in captivity. The relief force has lost far more men than it came to save."
+  rests_on: ["050.14", "050.15", "050.63", "050.64", "050.65", "050.66", "050.67", "050.68", "050.69", "050.70", "050.71", "050.72", "050.73", "050.74", "050.75", "050.76", "050.81", "050.82"]
+  markers: [kut-besieged, sannaiyat, bait-isa]
+  battles: [{ id: kut-1916, phases: false }]

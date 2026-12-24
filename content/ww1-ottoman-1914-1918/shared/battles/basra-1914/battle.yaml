@@ -1,0 +1,21 @@
+lnglat: [48.165, 30.39]
+name: "Battle of Basra"
+date: "11 – 22 November 1914"
+result: "British victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Basra_(1914)
+default_language: en
+images: [arthur-barrett]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["Arthur Barrett", "Walter Delamain", "Charles Fry"]
+    strength: "Two brigades of British and Indian troops at Sahil*"
+    casualties: "62 at Saihan and 489 at Sahil*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: []
+    strength: "At Sahil 1,200 regular infantry, or about 3,500, with Arab tribesmen*"
+    casualties: "About 160 killed and wounded at Saihan and 1,500 to 2,000 at Sahil*"

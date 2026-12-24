@@ -1,0 +1,19 @@
+lnglat: [39.72, 41.0]
+name: "Trebizond campaign"
+date: "5 February – 18 April 1916"
+result: "Russian victory: the Russians take the coast as far as Trabzon"
+source: https://en.wikipedia.org/wiki/Trebizond_Campaign
+default_language: en
+images: [vladimir-lyakhov]
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Russian coastal force"
+    color: russia
+    commanders: ["Vladimir Lyakhov"]
+    strength: "32,500 to about 33,000 in April*"
+  - name: "Ottoman Lazistan detachment"
+    color: ottoman
+    commanders: ["Avni Pasha", "Hacı Hamdi Bey"]
+    strength: "About 8,500 fighting men in February*"

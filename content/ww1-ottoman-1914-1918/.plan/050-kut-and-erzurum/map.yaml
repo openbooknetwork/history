@@ -1,0 +1,291 @@
+# map.yaml of 050 kut-and-erzurum: the cartographer and the map auditor read it. By page id.
+ctesiphon:
+  bbox: [44.1, 32.2, 46.2, 33.6]
+  zones: [britain-iraq-1915-09, ottoman-kut-1915, persia-1914]
+  routes:
+    - id: british-retreat-1915
+      family: britain
+      stations: ["Ctesiphon", "Umm at Tubul", "Kut"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 2, ch. XVI"
+      basis: sourced
+      why: "Townshend left Ctesiphon in the dark of 25 November and came into Kut on 3 December. The line keeps to the left bank of the Tigris. Lajj and Aziziya, where the force halted on the way, get no station."
+    - id: ottoman-pursuit-1915
+      family: ottoman
+      stations: ["the Diyala", "Ctesiphon", "Umm at Tubul", "Kut"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 2, ch. XVI and XVII"
+      basis: sourced
+      why: "The Ottoman force had gone back to the Diyala on 25 November, turned round the same day, caught the British at Umm at Tubul and closed round Kut by 7 December. Draw it a little beside the British line, so that both show."
+  markers:
+    ctesiphon:
+      name: "Ctesiphon"
+      what: "the Ottoman lines Townshend attacked, about 33.09 N 44.57 E by the coordinates of the Wikipedia article. The battle card stands here"
+      note: "British take the first line, 22 November 1915"
+      basis: sourced
+    baghdad-1915:
+      name: "Baghdad"
+      what: "the city Townshend was sent to take, about 35 kilometres north-west of Ctesiphon"
+      note: "The aim of the British advance, November 1915"
+      basis: sourced
+    umm-at-tubul:
+      name: "Umm at Tubul"
+      what: "the camp on the Tigris where the pursuers caught up with the British"
+      note: "Townshend fights off the pursuit, 1 December 1915"
+      basis: reconstruction
+      why: "Moberly puts the camp on the Tigris, some ten miles' march below Aziziya on the road to Kut (vol. 2, ch. XVI), and gives no coordinates."
+    kut-besieged:
+      name: "Kut"
+      what: "the town in a bend of the Tigris where Townshend stopped, about 32.51 N 45.82 E by the coordinates of the Wikipedia article. Pages of three days share this marker, so it has no note"
+      basis: sourced
+  unmarked:
+    London: "Where the advance was agreed to, outside the frame."
+    the Tigris: "The river both armies marched along: the base map draws it."
+    the Diyala: "The river the Ottoman force fell back to: the first station of its route, and a word in the text."
+the-allies-leave-gallipoli:
+  bbox: [25.6, 39.95, 26.75, 40.5]
+  zones: [britain-gallipoli-1915-08, ottoman-beachheads-aug-1915, greece-1914, other-states-1914]
+  routes:
+    - id: suvla-evacuation-1915
+      family: britain
+      stations: ["Suvla Bay", "Imbros"]
+      passage: "Aspinall-Oglander, Military Operations: Gallipoli, vol. 2, ch. XXXI"
+      basis: sourced
+      why: "The ships took the men to Imbros or to Mudros. The line shows Imbros alone, since Mudros lies outside the frame."
+    - id: anzac-evacuation-1915
+      family: britain
+      stations: ["Anzac Cove", "Imbros"]
+      passage: "Aspinall-Oglander, Military Operations: Gallipoli, vol. 2, ch. XXXI"
+      basis: sourced
+      why: "As for Suvla: each ship went back to Imbros or Mudros with its men."
+    - id: helles-evacuation-1916
+      family: britain
+      stations: ["Cape Helles", "Imbros"]
+      passage: "Aspinall-Oglander, Military Operations: Gallipoli, vol. 2, ch. XXXII"
+      basis: reconstruction
+      why: "The chapter has the ships come to Helles on the last evening in two lines, one from Mudros and one from Imbros. The way back to Imbros is inferred from that."
+  markers:
+    suvla-evacuation:
+      name: "Suvla Bay"
+      what: "the northern beaches the Allies left, about 40.31 N 26.23 E by the coordinates of the Wikipedia article on the landing"
+      note: "The last men leave, soon after 5 am, 20 December 1915"
+      basis: sourced
+    anzac-evacuation:
+      name: "Anzac Cove"
+      what: "the beach the last Anzac troops left, about 40.24 N 26.28 E by the coordinates of the Wikipedia article on the landing"
+      note: "The last men leave, about 4 am, 20 December 1915"
+      basis: sourced
+    helles-evacuation:
+      name: "Cape Helles"
+      what: "the southern beaches, left last, about 40.04 N 26.18 E by the coordinates of the Wikipedia article on the landing"
+      note: "The last boat leaves, 3.45 am, 9 January 1916"
+      basis: sourced
+    imbros-1915:
+      name: "Imbros"
+      what: "the island off the peninsula with the British headquarters, where many of the men were taken"
+      note: "Troops from the beaches land here, December 1915"
+      basis: sourced
+  unmarked:
+    London: "Where the decision was made, outside the frame."
+    the Caucasus: "Where seven of the freed divisions were meant to go, outside the frame."
+    Gully Spur: "The place of the Ottoman attack of 7 January, a few kilometres from the marker of Cape Helles: a word in the text."
+    Mudros: "The other harbour the men were taken to, outside the frame: a word in the text."
+    Lemnos: "The island of Mudros, outside the frame."
+    Gallipoli: "The peninsula itself, which the three beaches show."
+erzurum:
+  bbox: [40.9, 39.6, 42.3, 40.4]
+  zones: [russia-occupied-1915-08, ottoman-van-aug-1915, russia-1914]
+  routes:
+    - id: ottoman-retreat-1916
+      family: ottoman
+      stations: ["Köprüköy", "Hasankale", "the Deveboynu ridge"]
+      passage: "Çakmak, Doğu Cephesi Harekâtı, the entries for 16 to 19 January 1916"
+      basis: sourced
+      why: "Abdülkerim ordered the retreat on 16 January, and the army went back to the forts of Erzurum, which stand on this ridge."
+    - id: russian-kargapazar-1916
+      family: russia
+      stations: ["Köprüköy", "Hasankale", "the Kargapazar ridge", "Erzurum"]
+      passage: "Çakmak, Doğu Cephesi Harekâtı, the entries for 17 to 22 January and 11 to 16 February 1916; Korsun, Erzerumskaya operatsiya, the storm of Erzurum"
+      basis: reconstruction
+      why: "The way of the 4th Caucasian Rifle Division: in Köprüköy on 17 January, in Hasankale on the 19th, over the Kargapazar from 11 February, down into the plain north of Erzurum on the 14th. The sources give these places and no line between them. The first troops in the town were Cossacks of the I Caucasian Corps."
+    - id: russian-turkestan-1916
+      family: russia
+      stations: ["the Gürcü Boğazı pass", "Fort Tafet", "Erzurum"]
+      passage: "Çakmak, Doğu Cephesi Harekâtı, the Russian plan and the entries for 11 to 16 February 1916; Korsun, Erzerumskaya operatsiya, the storm of Erzurum"
+      basis: reconstruction
+      why: "The II Turkestan Corps attacked on both sides of the pass and had Fort Tafet, which closed it, on 14 February. That opened the plain of Erzurum from the north. The end of the line at the town is inferred."
+  markers:
+    koprukoy-1916:
+      name: "Köprüköy"
+      what: "where the Russians broke the Ottoman line in January, on the road from Sarikamish to Erzurum"
+      note: "The Russians break the Ottoman line, 10-19 January 1916"
+      basis: sourced
+    hasankale-1916:
+      name: "Hasankale"
+      what: "the town on the road between Köprüköy and Erzurum, today Pasinler"
+      note: "The Russians enter, 19 January 1916"
+      basis: sourced
+    deveboynu:
+      name: "the Deveboynu ridge"
+      what: "the ridge east of Erzurum with the main line of forts, facing east across the road from Hasankale"
+      note: "The forts are given up, evening of 15 February 1916"
+      basis: sourced
+    kargapazar:
+      name: "Kargapazar"
+      what: "the high ridge north-east of the forts, left empty by the Ottoman army and crossed by the Russians"
+      note: "The Russians cross it in snow, February 1916"
+      basis: reconstruction
+      why: "Korsun has the ridge above the left flank of the Deveboynu position, and Çakmak has it north-east of Erzurum. The icon stands in the middle of the ridge, for which no source gives a point."
+    erzurum-1916-falls:
+      name: "Erzurum"
+      what: "the fortress town the Russians took. The battle card stands here"
+      note: "The Russians enter, 16 February 1916"
+      basis: sourced
+  unmarked:
+    the Caucasus: "The front as a whole."
+    Gallipoli: "Where the troops the Ottoman command waited for were, outside the frame."
+    Constantinople: "Where Mahmud Kamil was in January, outside the frame."
+    Anatolia: "The land west of the front as a whole."
+    the Kargapazar ridge: "Marked as Kargapazar."
+    the Gürcü Boğazı pass: "The pass north of the town: the first station of a route, and a word in the text."
+    Fort Tafet: "A station of the route through the pass. The text says that it closed the way from the north."
+    Sarikamish: "Told in section 020, outside the frame."
+hanna:
+  bbox: [45.65, 32.2, 46.8, 32.85]
+  zones: [britain-iraq-1915-12, ottoman-hanna-1915, persia-1914]
+  routes:
+    - id: tigris-corps-1916
+      family: britain
+      stations: ["Ali Gharbi", "Sheikh Saad", "the Wadi", "Hanna"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 2, ch. XX and XXI"
+      basis: sourced
+      why: "The advance of 4 to 21 January up the Tigris, along the river."
+    - id: dujaila-march-1916
+      family: britain
+      stations: ["Hanna", "Dujaila"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 2, ch. XXIII"
+      basis: reconstruction
+      why: "The night march of 7 to 8 March on the right bank. The troops came from the camps before Hanna, two to seven miles from the place they met at. That place has no name in names.yaml, so the line starts on the right bank opposite the Hanna trenches and runs south-west."
+  markers:
+    hanna:
+      name: "Hanna"
+      what: "the Ottoman trenches between the Tigris and the marsh, about 32.65 N 46.12 E by the front line of rough-zones.yaml. The battle card stands here"
+      note: "The British attack fails, 21 January 1916"
+      basis: reconstruction
+      why: "Moberly has the trenches between the river and the marsh, three and a half miles west of the Wadi and well below Sannaiyat: from Fallahiya, behind Hanna, to Sannaiyat alone is near three miles or more (vol. 2, ch. XXI and XXIV). The Wikipedia article's 32.65 N 46.05 E is the place of Sannaiyat. The point follows the front line drawn from that."
+    sheikh-saad:
+      name: "Sheikh Saad"
+      what: "the village on the Tigris where the relief force fought first"
+      note: "The first fight for Kut's relief, 6-9 January 1916"
+      basis: sourced
+    wadi-1916:
+      name: "the Wadi"
+      what: "the stream that runs into the Tigris from the north, some three and a half miles east of the Hanna defile"
+      note: "The Ottoman force slips away at night, 13 January 1916"
+      basis: sourced
+    dujaila:
+      name: "Dujaila redoubt"
+      what: "the Ottoman redoubt on the right bank, about 32.49 N 45.95 E by the coordinates of the Wikipedia article"
+      note: "Aylmer's second attempt fails, 8 March 1916"
+      basis: sourced
+    kut-besieged:
+      name: "Kut"
+      what: "the besieged town, about 32.51 N 45.82 E by the coordinates of the Wikipedia article. Pages of three days share this marker, so it has no note"
+      basis: sourced
+  unmarked:
+    the Tigris: "The river the relief force came up: the base map draws it."
+    Ali Gharbi: "Where the relief force set out: the first station of its route, and a word in the text."
+    the Suwaikiya marsh: "The marsh on the northern flank of the Hanna trenches: the text says so."
+trabzon:
+  bbox: [39.4, 40.6, 41.9, 41.8]
+  zones: [russia-occupied-1916-02, ottoman-arhavi-1916, russia-1914]
+  routes:
+    - id: lyakhov-coast-1916
+      family: russia
+      stations: ["the Arhavi", "Viçe", "Atina", "Mapavri", "Rize", "Of", "Sürmene", "the Karadere", "Trabzon"]
+      passage: "Çakmak, Doğu Cephesi Harekâtı, the coast in February and March 1916 and the entries for 7 to 18 April; Sadık, Akademik Bakış 17:34, pp. 136-140"
+      basis: sourced
+      why: "The land force along the coast road, from the river line of 5 February to the port on 18 April."
+    - id: plastun-convoy-1916
+      family: russia
+      stations: ["Novorossiysk", "Rize", "Sürmene"]
+      passage: "Çakmak, Doğu Cephesi Harekâtı, the entries for 4 to 8 April 1916; Sadık, Akademik Bakış 17:34, p. 139"
+      basis: sourced
+      why: "The convoy of 7 April, by sea. Novorossiysk lies outside the frame, so the line comes in from the north-west. One brigade went on to Sürmene in the night of 7 April."
+  markers:
+    arhavi:
+      name: "the Arhavi"
+      what: "the river where the Ottoman line stood at the start"
+      note: "Russian ships shell the Ottoman line, 5 February 1916"
+      basis: sourced
+    atina-pazar:
+      name: "Atina"
+      what: "the small port, today Pazar, where troops landed behind the Ottoman line"
+      note: "Russian troops land at dawn, 4 March 1916"
+      basis: sourced
+    rize:
+      name: "Rize"
+      what: "the port the Russians took in early March and brought fresh troops to in April"
+      note: "About 18,000 fresh troops land, 7 April 1916"
+      basis: sourced
+    surmene:
+      name: "Sürmene"
+      what: "the coast where one of the new brigades landed"
+      note: "A brigade lands before dawn, 8 April 1916"
+      basis: sourced
+    karadere:
+      name: "the Karadere"
+      what: "the mouth of the river by Araklı, the last strong Ottoman line before Trabzon"
+      note: "The Russians cross the river, 14 April 1916"
+      basis: sourced
+    trabzon-1916:
+      name: "Trabzon"
+      what: "the port the campaign was for. The battle card stands here"
+      note: "The Russians enter, 18 April 1916"
+      basis: sourced
+  unmarked:
+    the Black Sea: "The sea the whole page lies on."
+    Viçe: "A line of a few days, and a station of the route."
+    the Büyükdere: "The river line that the landing at Atina turned: a word in the text."
+    Mapavri: "The second landing, a day after Atina: a station of the route, and a word in the text."
+    Of: "A station of the route, told in half a line."
+    Batum: "Lyakhov's base, at the edge of the frame: a word in the text. The page has seven icons already."
+    Novorossiysk: "Where the April convoy came from, outside the frame."
+    Erzurum: "Told on the page before, outside the frame."
+kut-surrenders:
+  bbox: [45.65, 32.3, 46.3, 32.8]
+  zones: [britain-iraq-1916-04, ottoman-sannaiyat-1916, persia-1914]
+  routes:
+    - id: gorringe-left-bank-1916
+      family: britain
+      stations: ["Hanna", "Sannaiyat"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 2, ch. XXIV and XXV"
+      basis: sourced
+      why: "The Hanna trenches were taken on 5 April. The attacks on Sannaiyat that followed, the last on 22 April, all failed there."
+    - id: gorringe-right-bank-1916
+      family: britain
+      stations: ["Hanna", "Bait Isa"]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 2, ch. XXIV and XXV"
+      basis: reconstruction
+      why: "The 3rd Division went forward on the right bank to Bait Isa on 17 April. The start opposite Hanna is inferred from its place on 5 April."
+  markers:
+    kut-besieged:
+      name: "Kut"
+      what: "the besieged town, about 32.51 N 45.82 E by the coordinates of the Wikipedia article. The battle card stands here. Pages of three days share this marker, so it has no note"
+      basis: sourced
+    sannaiyat:
+      name: "Sannaiyat"
+      what: "the Ottoman lines on the left bank, about 32.65 N 46.05 E by the front line of rough-zones.yaml"
+      note: "The last attack for Kut fails, 22 April 1916"
+      basis: reconstruction
+      why: "Moberly has the lines on the left bank between the Tigris and the marsh, fifteen miles from Kut. The point follows the front line drawn from that."
+    bait-isa:
+      name: "Bait Isa"
+      what: "the Ottoman position on the right bank, about 32.56 N 45.98 E by the front line of rough-zones.yaml"
+      note: "Taken on 17 April 1916, then held back by night attacks"
+      basis: reconstruction
+      why: "Moberly has it on the right bank, about twelve miles from Kut. The point follows the front line drawn from that."
+  unmarked:
+    Constantinople: "Where Townshend was taken, outside the frame."
+    Anatolia: "Where the camps were, outside the frame."
+    the Tigris: "The river of the whole page: the base map draws it."
+    Hanna: "Marked on the page of the January attack: here the start of two routes, and a word in the text."
+    Baghdad: "Where the prisoners were marched first, outside the frame."

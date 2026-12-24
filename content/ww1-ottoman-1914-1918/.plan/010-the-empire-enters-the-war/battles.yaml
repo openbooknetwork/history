@@ -1,0 +1,46 @@
+# battles.yaml of section 010: the battle agents and the fact checker read it. Both battles have a card alone.
+- id: bergmann-1914
+  page: the-bergmann-offensive
+  phases: false
+  name: Bergmann Offensive
+  date: "2 – 21 November 1914"
+  site: Köprüköy
+  sides:
+    - name: Russia
+      family: russia
+      commanders: [Georgy Bergmann, Nikolai Baratov, Mikhail Przhevalsky]
+      strength: "51,700 to 71,700 in the whole Caucasus Army (Martirosyan), or about 100,000 (Alpar)"
+      strength_claims: ["010.48"]
+      casualties: "Up to 6,000 (Korsun), or about 10,000 (Sadigov)"
+      casualties_claims: ["010.51"]
+    - name: Ottoman Empire
+      family: ottoman
+      commanders: [Hasan İzzet Pasha]
+      strength: "118,000 in the whole Third Army (Alpar), or about 150,000 assigned to it (Martirosyan)"
+      strength_claims: ["010.48"]
+      casualties: "Up to 7,000 killed and wounded (Maslovsky), or up to 15,000, 3,000 of them deserters (Korsun)"
+      casualties_claims: ["010.50"]
+  outcome: The Russian advance on Erzurum is stopped
+- id: basra-1914
+  page: fao-and-basra
+  phases: false
+  name: Battle of Basra
+  date: "11 – 22 November 1914"
+  site: Sahil
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [Arthur Barrett, Walter Delamain, Charles Fry]
+      strength: "Two brigades of British and Indian troops at Sahil (Moberly)"
+      strength_claims: ["010.72"]
+      casualties: "62 at Saihan and 489 at Sahil (Moberly)"
+      casualties_claims: ["010.61", "010.64"]
+    - name: Ottoman Empire
+      family: ottoman
+      commanders: []
+      strength: "At Sahil 1,200 regular infantry by Ottoman sources, or about 3,500 by the British estimate, with Arab
+        tribesmen (Moberly)"
+      strength_claims: ["010.63"]
+      casualties: "About 160 killed and wounded at Saihan and 1,500 to 2,000 at Sahil (Moberly)"
+      casualties_claims: ["010.61", "010.64"]
+  outcome: British victory

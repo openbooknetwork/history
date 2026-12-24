@@ -1,0 +1,185 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+the-tigris-crossed:
+  bbox: [45.5, 32.25, 46.25, 32.85]
+  zones: [ottoman-hai-1916, britain-iraq-1916-12, persia-1914]
+  routes:
+    - id: ottoman-retreat-kut-1917
+      family: ottoman
+      stations: [Sannaiyat, Kut, the Shumran bend]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 3, ch. XXXI, the night of 23 February and 24 February"
+      basis: reconstruction
+      why: "Moberly gives the two ends for the Ottoman 51st Division, from Sannaiyat to Qala Shadi, twenty miles west of Kut, all on the left bank, which is the north bank here. The line runs north of Kut and passes north of the bend, whose neck the rear guard held; the track between is inferred."
+  markers:
+    kut-february-1917:
+      name: Kut
+      what: "the town the Ottoman army left; about 32.50 N 45.82 E"
+      note: "The Ottoman army leaves the town, 24 February 1917"
+      basis: sourced
+    shumran-bend:
+      name: the Shumran bend
+      what: "the bend of the Tigris above Kut where the British crossed from the south bank; about 32.53 N 45.70 E"
+      note: "British troops cross the river, 23 February 1917"
+      basis: sourced
+    sannaiyat-february-1917:
+      name: Sannaiyat
+      what: "the Ottoman lines on the left bank below Kut; about 32.62 N 46.05 E"
+      note: "The first two Ottoman lines are taken, 22 February 1917"
+      basis: sourced
+  unmarked:
+    the Hai: "the channel that leaves the Tigris at Kut; a line that looks back passes it"
+    the Tigris: "the river the page follows; the base map draws it"
+    Baghdad: "where the retreat leads; the next page marks it"
+baghdad-falls:
+  bbox: [43.65, 33.0, 44.95, 34.35]
+  zones: [ottoman-diyala-1917, britain-iraq-1917-03]
+  routes:
+    - id: british-right-bank-1917
+      family: britain
+      stations: [Bawi, Baghdad]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 3, ch. XXXIII, 8 to 11 March"
+      basis: sourced
+    - id: british-over-the-diyala-1917
+      family: britain
+      stations: [the Diyala, Baghdad]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 3, ch. XXXIII, 10 and 11 March"
+      basis: sourced
+    - id: british-to-samarra-1917
+      family: britain
+      stations: [Baghdad, Istabulat, Samarra]
+      passage: "Moberly, The Campaign in Mesopotamia, vol. 3, ch. XXXV and XXXVI, to 23 April"
+      basis: reconstruction
+      why: "Moberly gives the fight at Istabulat and the arrival at Samarra station. The line along the right bank between them follows the railway from Baghdad to Samarra."
+  markers:
+    baghdad-march-1917:
+      name: Baghdad
+      what: "the city the Ottoman command gave up; about 33.34 N 44.39 E"
+      note: "British troops enter without a fight, 11 March 1917"
+      basis: sourced
+      rank: 2
+    diyala-mouth:
+      name: the Diyala
+      what: "the river line below Baghdad, near where it meets the Tigris; about 33.22 N 44.51 E"
+      note: "The British 13th Division gets across, 10 March 1917"
+      basis: sourced
+    samarra-1917:
+      name: Samarra
+      what: "the end of the advance and of the finished railway from Baghdad; about 34.20 N 43.87 E"
+      note: "British troops reach the station, 23 April 1917"
+      basis: sourced
+  unmarked:
+    Kut: "the battle of the page before; named in the text only"
+    Bawi: "the boat bridge below Baghdad; the route starts there"
+    Istabulat: "the last fight before Samarra; the route passes it"
+    Tikrit: "where the Ottoman corps went back to, north of the frame"
+    Karind: "far off in Persia; named in the text only"
+    Mosul: "the new Ottoman headquarters, far north of the frame"
+    the Tigris: "the river the page follows; the base map draws it"
+first-gaza:
+  bbox: [34.28, 31.34, 34.62, 31.62]
+  zones: [ottoman-ghazze-1917, britain-palestine-1917-03, egypt-1914]
+  routes:
+    - id: british-infantry-first-gaza
+      family: britain
+      stations: [the Wadi Ghazze, Mansura, Ali Muntar]
+      passage: "MacMunn and Falls, Military Operations: Egypt and Palestine, vol. 1, ch. XVI, the orders of the 53rd Division and its attack"
+      basis: sourced
+    - id: british-mounted-first-gaza
+      family: britain
+      stations: [the Wadi Ghazze, Sheikh Abbas, Gaza]
+      passage: "MacMunn and Falls, Military Operations: Egypt and Palestine, vol. 1, ch. XVI, The Envelopment of Gaza by the Mounted Troops"
+      basis: sourced
+      why: "From Sheikh Abbas the line crosses the road from Gaza to Beersheba and bends round east of Gaza to Jebaliye, 2 miles north-east of the town, and comes into Gaza from the north-east. It never runs straight from Sheikh Abbas to the town."
+  markers:
+    gaza-march-1917:
+      name: Gaza
+      what: "the town the garrison held; about 31.50 N 34.46 E"
+      note: "The garrison holds the town, 26 and 27 March 1917"
+      basis: sourced
+    ali-muntar-march-1917:
+      name: Ali Muntar
+      what: "the height by the south-east side of Gaza, the key to the town; about 31.49 N 34.48 E"
+      note: "Taken at dusk on 26 March 1917, lost the next morning"
+      basis: sourced
+      rank: 2
+    wadi-ghazze-march-1917:
+      name: the Wadi Ghazze
+      what: "the watercourse the British started from and went back over; about 31.42 N 34.42 E"
+      note: "British infantry goes back over it, night of 27 March 1917"
+      basis: sourced
+  unmarked:
+    London: "where Murray sent his report; far outside the frame"
+    Mansura: "the ridge the infantry passed; its route shows it"
+    Sheikh Abbas: "the ridge the mounted troops passed; their route shows it"
+    Hareira: "where some of the help came from, east of the frame"
+    Tel esh Sheria: "where some of the help came from, east of the frame"
+second-gaza:
+  bbox: [34.22, 31.15, 34.88, 31.62]
+  zones: [ottoman-ghazze-1917, britain-palestine-1917-03, egypt-1914]
+  markers:
+    gaza-april-1917:
+      name: Gaza
+      what: "the strong end of the Ottoman line, by the sea; about 31.50 N 34.46 E"
+      note: "The Ottoman line holds, 19 April 1917"
+      basis: sourced
+    sheikh-abbas:
+      name: Sheikh Abbas
+      what: "one of the two ridges the British took first; about 31.44 N 34.50 E"
+      note: "British troops take the ridge, 17 April 1917"
+      basis: sourced
+    hareira-april-1917:
+      name: Hareira
+      what: "the eastern end of the line of redoubts, 12 miles from the sea along the road; about 31.38 N 34.61 E"
+      note: "End of the line of redoubts, April 1917"
+      basis: sourced
+    beersheba-april-1917:
+      name: Beersheba
+      what: "the town beyond the end of the line; about 31.24 N 34.79 E"
+      note: "Lightly held, by two battalions, April 1917"
+      basis: sourced
+  unmarked:
+    Mansura: "the ridge beside Sheikh Abbas, whose icon stands for both"
+    Ali Muntar: "its icon would stand on Gaza's in this frame; the page before marks it"
+    Outpost Hill: "a hill below Ali Muntar, too near Gaza for an icon of its own"
+    Samson Ridge: "a ridge near the sea, too near Gaza for an icon of its own"
+    Tel esh Sheria: "behind the line; named in the text only"
+aqaba:
+  bbox: [34.2, 25.9, 38.9, 31.4]
+  zones: [ottoman-aqaba-1917, egypt-1914, sharifate-1917, britain-1917-04, other-states-1914]
+  routes:
+    - id: arab-ride-to-aqaba-1917
+      family: sharifate
+      stations: [Wejh, the Wadi Sirhan, Abu el Lissal, Guweira, Kethira, Khadra, Aqaba]
+      passage: "MacMunn and Falls, Military Operations: Egypt and Palestine, vol. 1, ch. XIII, 9 May to 6 July 1917; Lawrence, Revolt in the Desert, ch. VII to XI"
+      basis: reconstruction
+      why: "The stations and their order are given, with the railway crossed between Tebuk and Medain Saleh on the way out and south of Ma'an on 28 June on the way back. The line through the desert between them is inferred. Lawrence's own ride north from the Wadi Sirhan is left out."
+  markers:
+    aqaba-july-1917:
+      name: Aqaba
+      what: "the port at the head of the gulf; about 29.53 N 35.00 E"
+      note: "The Arab force marches in, 6 July 1917"
+      basis: sourced
+    abu-el-lissal:
+      name: Abu el Lissal
+      what: "the place on the road from Ma'an to Aqaba where the battalion camped, south-west of Ma'an; about 30.08 N 35.49 E"
+      note: "An Ottoman battalion is destroyed, 2 July 1917"
+      basis: sourced
+      rank: 2
+    maan-july-1917:
+      name: Ma'an
+      what: "the Ottoman town on the Hejaz railway the battalion came from; about 30.19 N 35.73 E"
+      note: "The battalion marches out from here, 1 July 1917"
+      basis: sourced
+    wejh-july-1917:
+      name: Wejh
+      what: "the Red Sea port the ride started from; about 26.23 N 36.46 E"
+      note: "The ride north starts here, 9 May 1917"
+      basis: sourced
+  unmarked:
+    the Wadi: "a part of the names Wadi Sirhan and Wadi Ghazze, and no place of its own"
+    Palestine: "the other front; named in the text only"
+    the Wadi Sirhan: "the way through the desert; the route shows it"
+    Guweira: "a post on the way down to the sea; the route shows it"
+    Kethira: "a post on the way down to the sea; the route shows it"
+    Khadra: "the last post, four miles from Aqaba; the route shows it"
+    the Wadi Ghazze: "the British line, named for the distance alone"
+    Gaza: "the British front, named for the distance alone"

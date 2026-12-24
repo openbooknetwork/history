@@ -1,0 +1,21 @@
+lnglat: [41.87, 39.98]
+name: "Bergmann Offensive"
+date: "2 – 21 November 1914"
+result: "The Russian advance on Erzurum is stopped"
+source: https://en.wikipedia.org/wiki/Bergmann_Offensive
+default_language: en
+images: [hasan-izzet-pasha]
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  ottoman: { color: "#6f153f", color_dark: "#d72d7c" }
+sides:
+  - name: "Russia"
+    color: russia
+    commanders: ["Georgy Bergmann", "Nikolai Baratov", "Mikhail Przhevalsky"]
+    strength: "51,700 to 71,700 in the whole Caucasus Army, or about 100,000*"
+    casualties: "Up to 6,000, or about 10,000*"
+  - name: "Ottoman Empire"
+    color: ottoman
+    commanders: ["Hasan İzzet Pasha"]
+    strength: "118,000 in the whole Third Army, or about 150,000 assigned to it*"
+    casualties: "Up to 7,000 killed and wounded, or up to 15,000, 3,000 of them deserters*"

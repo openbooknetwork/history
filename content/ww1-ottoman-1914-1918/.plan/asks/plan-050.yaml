@@ -1,0 +1,17 @@
+asks:
+  - line: "N3 Imbros"
+    to: names
+    file: names.yaml
+    entry: "places: no entry for Imbros"
+    says: "The list has Lemnos and Mudros and not Imbros. Aspinall-Oglander, Gallipoli, vol. 2, ch. XXXI, has the troop ships of the evacuation take the men of Suvla and Anzac 'to Imbros or Mudros', and the army conference of 9 December 1915 held at Imbros (archive.org-download-gallipoli-v-2-pt-01-p-003-008-GallipoliV2Pt31p440-460-djvu.txt.txt, lines 332 and 881). The page the-allies-leave-gallipoli marks the island and ends three routes there, and the map design names it as Greek. Please add the place `Imbros` (today Gökçeada, Türkiye). Its passage stands with the claim 050.18."
+    answer:
+      ruling: changed
+      reason: "names.yaml has the place `Imbros` (today Gökçeada, Türkiye). It stands under the section 050, since no claim writes the name: the claim 050.18 does not, only the chapter it quotes."
+  - line: "C47 russia-occupied-1916-02 trabzon"
+    to: map-architect
+    file: map-design.yaml
+    entry: "zones: no zone of the family russia-occupied for 5 February 1916; and the sentence of `notes` on the road to Trabzon"
+    says: "The page trabzon runs from 5 February to 18 April 1916. The design gives it russia-occupied-1916-03, which stands from 3 March with its coast at Atina and with Erzurum Russian. The fact checker failed the page for that: a battle's page shows the land held before the battle, and on 5 February the Ottoman line stood on the Arhavi (050.54), Atina fell on 4 March (050.56) and Erzurum on 16 February (050.37). Please add a zone `russia-occupied-1916-02` for the section 050, which stands on 5 February 1916. The coast: from the frontier past Hopa to the right, eastern bank of the Arhavi. Çakmak has the Russians take Arhavi on 14 March 1915 and hold the Ottoman force behind the river from 26 March 1915 (web.archive.org-d-https-www.msb.gov.tr-Content-Upload-Docs-askeritariharsiv-125-BirinciDunyaDoguCephe.txt, lines 4471 to 4475). Sadık has the Ottoman trenches on the river on 5 February 1916 (dergipark.org.tr-tr-download-article-file-3995279.txt, lines 488 to 491). Inland: Hasankale Russian from 19 January (050.30), the Kargapazar ridge from late January (050.31), Kızılkilise from 26 January (Çakmak, lines 6255 to 6256); Erzurum and its forts, the Gürcü Boğazı pass, and Mush and Bitlis still Ottoman. The line between is inferred. Its days: from 26 January 1916, and to 7 February at the least, since Çakmak has the Ottoman force go back to Viçe after three days of fighting (lines 6569 to 6570); Sadık has it leave the river only after 15 February. No other page of 050 or 060 shows russia-occupied-1916-03, so the new zone may take its place in the design. The rough zones then need the new shape too."
+    answer:
+      ruling: changed
+      reason: "map-design.yaml has the zone `russia-occupied-1916-02` for the page trabzon, from 26 January to 7 February 1916, in place of russia-occupied-1916-03, which no other page showed and which is gone. Its coast ends on the eastern bank of the Arhavi. Inland it holds Kızılkilise, the Kargapazar ridge and Hasankale, and also Hınıs, which Çakmak has the Russians enter on 25 January 1916 (line 6689). Erzurum, the Gürcü Boğazı pass, Mush and Bitlis are Ottoman. The sentence of `notes` on the road to Trabzon says the same. The rough zones still need the shape of the new zone."

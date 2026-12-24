@@ -415,12 +415,17 @@ def asked(message, **context):
     return {"status": "ACTION_REQUIRED", "signal_message": message, "signal_context": context}
 
 
+class Raw(str):
+    """An answer of `runnability` that Winslow sends as it is, not as JSON: the text of an error."""
+
+
 FREE = {"dependencies": [], "constraints": [], "can_run": {"name": "can_run", "passed": True}}
 
 
 def waiting_for(*dependencies, active=False):
     """What `runnability` answers for a task with these dependencies open, each a (label, status)."""
-    rows = [{"key": key, "label": key, "status": status, "active": active} for key, status in dependencies]
+    rows = [{"key": key, "label": f"the task {key}", "status": status, "active": active}
+            for key, status in dependencies]
     return {**FREE, "dependencies": rows, "can_run": {"name": "can_run", "passed": None}}
 
 
@@ -443,9 +448,12 @@ def a_winslow(checks, roster=LATE, dry=False, answers=({},), **options):
         if tool == "runnability":
             answer = answers[min(seen[-1], len(answers) - 1)].get(values["task_key"], FREE)
             if isinstance(answer, tuple):
-                turn = turns[seen[-1], values["task_key"]]
-                turns[seen[-1], values["task_key"]] += 1
+                # by the count of checks, not the clamped number: each check starts the turns again
+                turn = turns[len(seen), values["task_key"]]
+                turns[len(seen), values["task_key"]] += 1
                 answer = answer[min(turn, len(answer) - 1)]
+            if isinstance(answer, Raw):
+                return SimpleNamespace(content=[SimpleNamespace(text=str(answer))])
         return SimpleNamespace(content=[SimpleNamespace(text=json.dumps(answer))])
     one = launcher.Launcher(call, "build", "a-story", "s-1", dry, None, **options)
     one.seen, one.ran_keys = seen, ran
@@ -673,7 +681,7 @@ def test_a_wait_names_four_dependencies_and_counts_the_rest():
     ({**FREE, "can_run": {"name": "can_run", "passed": False, "message": "no cover"}},
      "its gate can_run refuses the run: no cover"),
     ({**FREE, "constraints": [{"name": "HasCover", "passed": False, "message": ""}]},
-     "its gate HasCover refuses the run: with no message"),
+     "its gate HasCover refuses the run"),
 ])
 def test_only_an_open_dependency_or_a_gate_that_says_no_holds_a_task(answer, line):
     assert launcher.held(answer) == line
@@ -755,7 +763,11 @@ def test_a_dry_run_names_a_held_task_and_runs_nothing(local, capsys):
     assert "waits: slice-brief is FAILED and cannot run yet" in capsys.readouterr().out
 
 
-@pytest.mark.parametrize("answer", [{"error": "s-1 has ended"}, "Unknown tool: runnability", []])
+NO_ANSWER = [{"error": "s-1 has ended"}, Raw("Unknown tool: runnability"), [], "the task has no dependencies",
+             ["dependencies"], None]
+
+
+@pytest.mark.parametrize("answer", NO_ANSWER)
 def test_an_answer_that_is_no_answer_ends_the_launcher_and_runs_nothing(local, capsys, answer):
     # the incident's own line was the other way to end here: the task run, refused, and called stuck
     one = a_winslow([UNSAID], OWN, answers=[{"slice-brief": answer}])
@@ -806,3 +818,59 @@ def test_a_server_without_the_tool_ends_the_launcher_with_one_line(monkeypatch):
     with pytest.raises(SystemExit) as end:
         asyncio.run(launcher.main())
     assert "has no tool `runnability`" in str(end.value) and "start it again" in str(end.value)
+
+
+@pytest.mark.parametrize("answer", NO_ANSWER[:2])
+def test_no_answer_at_the_last_look_ends_the_launcher(local, capsys, answer):
+    one = a_winslow([BROKEN] * 4, OWN, answers=[{}, {}, {}, {"slice-brief": answer}])
+    assert rounds(one)[-1] is False
+    out = capsys.readouterr().out
+    assert "does not say whether slice-brief can run, so the launcher ends" in out and "done:" not in out
+
+
+def test_no_answer_at_the_second_ask_ends_the_launcher(local, capsys):
+    one = a_winslow([BOTH], TWO, answers=[{"place-images": (PLACE["place-images"], {"error": "s-1 has ended"})}])
+    one.looked = True
+    one.ran["slice-brief"] = launcher.TRIES + 1
+    assert asyncio.run(one.round()) is False
+    out = capsys.readouterr().out
+    assert "does not say whether place-images can run" in out and "done:" not in out
+
+
+@pytest.mark.parametrize("dry, ran", [(True, True), (False, False)])
+def test_the_second_ask_follows_a_run_of_this_round_alone(local, dry, ran):
+    # in a dry run, and in a round that ran nothing, no run can have released a held task
+    checks = BOTH if ran else {**NOTHING, "place-images": BOTH["place-images"]}
+    one = a_winslow([checks], TWO, dry=dry, answers=[{"place-images": (PLACE["place-images"], FREE)}])
+    one.looked = True
+    one.ran["slice-brief"] = launcher.TRIES + 1
+    assert asyncio.run(one.round()) is False
+
+
+def test_a_task_that_is_free_at_each_second_ask_cannot_keep_the_launcher_alive(local, capsys):
+    # slice-brief is FAILED by its check and COMPLETED by its run, every round; place-images waits for it, so it is
+    # held when the round asks and free when the round asks again after the run
+    one = a_winslow([BOTH], TWO, answers=[{"place-images": (PLACE["place-images"], FREE)}])
+    one.looked = True
+    one.ran["slice-brief"] = launcher.TRIES + 1
+    went = rounds(one, most=6)
+    assert went == [True, False], "the second ask found the task free twice in a row and went on twice"
+    assert "waits: place-images is FAILED and cannot run yet" in capsys.readouterr().out
+
+
+def test_the_last_line_names_a_held_task_beside_an_agent_at_its_limit(local, capsys):
+    both = {**WRITER, "slice-brief": UNSAID["slice-brief"]}
+    one = a_winslow([both], OWN, answers=[WAITS])
+    assert rounds(one)[-1] is False
+    last = capsys.readouterr().out.strip().split("\n")[-1]
+    assert last.startswith("stuck: section-writer-020 started no more") and "; slice-brief cannot run yet: " in last
+
+
+def test_the_report_gives_what_the_second_ask_said_of_a_task_still_held(local, capsys):
+    later = waiting_for(("audit-maps-7", "BLOCKED"))
+    one = a_winslow([BOTH], TWO, answers=[{"place-images": (PLACE["place-images"], later)}])
+    one.looked = True
+    one.ran["slice-brief"] = launcher.TRIES + 1
+    assert asyncio.run(one.round()) is False
+    assert "waits: place-images is FAILED and cannot run yet: it waits for audit-maps-7 (BLOCKED)" in (
+        capsys.readouterr().out)

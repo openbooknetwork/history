@@ -190,12 +190,13 @@ def held(answer):
     shut = next((gate for gate in gates if gate.get("passed") is False), None)
     if shut is None:
         return None
-    return f"its gate {shut['name']} refuses the run: {shut.get('message') or 'with no message'}"
+    said = shut.get("message")
+    return f"its gate {shut['name']} refuses the run" + (f": {said}" if said else "")
 
 
 def reasons(answers):
     """The held tasks among those Winslow answered for, each by its key with why it is held."""
-    return {key: why for key, answer in answers.items() if (why := held(answer))}
+    return {key: clause for key, answer in answers.items() if (clause := held(answer))}
 
 
 def moving(answer):
@@ -230,6 +231,10 @@ class Launcher:
         # a last look that found work, with no run and no agent at work since: the next end takes no other look,
         # so a check that answers differently each time cannot keep the launcher alive
         self.looked = False
+        # the held tasks were asked for again after a run, and one could run, with no round that gave the launcher
+        # a reason to go on since: the next such end asks no more, so a task that is free at the second ask and
+        # held again at each first one cannot keep the launcher alive
+        self.again = False
 
     async def batch(self, tool, keys):
         """Submits a check or run batch and returns each task's outcome, by key."""
@@ -366,9 +371,10 @@ class Launcher:
             said = text(await self.call(TOOL, session_id=self.session, task_key=key))
             try:
                 answers[key] = json.loads(said)
-                known = "dependencies" in answers[key]
             except (ValueError, TypeError):
-                known = False
+                answers[key] = None
+            # a string that holds the word would pass a plain `in`
+            known = isinstance(answers[key], dict) and "dependencies" in answers[key]
             if not known:
                 print(f"session {self.session} does not say whether {key} can run, so the launcher ends: "
                       f"{said[:300]}", flush=True)
@@ -406,7 +412,7 @@ class Launcher:
         # a held task is no reason to go on: what it waits for is, an agent, a run, or a batch of another client
         going = any(not self.spent(key) for key in free) or any(map(moving, answers.values()))
         if going:
-            self.looked = False
+            self.looked = self.again = False
         ended = self.ended()
         asking, sent = self.asks(tasks, outcomes)
         begun, started = set(), set()
@@ -456,14 +462,16 @@ class Launcher:
                 self.looked = True
                 print(f"the last look found work, so the launcher goes on: {'; '.join(found)}", flush=True)
                 return True
-        elif why and free and not self.dry:
+        elif why and free and not self.dry and not self.again:
             # no last look follows the run of a spent task, and that run can have completed what a held task
             # waited for: the launcher asks once more for the held tasks, and goes on for one that can run now
             answers = await self.runs(list(why))
             if answers is None:
                 return False
             if set(reasons(answers)) != set(why):
+                self.again = True
                 return True
+            why = reasons(answers)
         limits = {name: self.limit(name, asks) for name, asks in asking.items()}
         spent = [key for key, o in outcomes.items() if o["status"] == "FAILED" and key not in why]
         waiting = [key for key, o in outcomes.items() if o["status"] == "FAILED" and key in why]

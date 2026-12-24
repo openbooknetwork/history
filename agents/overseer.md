@@ -110,9 +110,10 @@ sessions, so end each one you are done with, a dry run's too.
 - A second run does only what is left: each task's check reads the disk and says whether it wants a first run, a
   fix or a review again.
 - A line that begins with `waits:` names a task of Winslow's own that is FAILED and cannot run yet. It is no
-  fault of that task: the line says what it waits for. Follow the tasks named there, by the
-  `BLOCKED` lines the launcher prints, to the first that does not wait for a producer, and put right what stops
-  that one. A line that begins with `stuck:` names a task or an agent that is itself at fault.
+  fault of that task: the line says what holds it. Where it waits for tasks, follow each of them by its own line
+  of the launcher, `BLOCKED`, `stuck:` or `waits:`, to the first that does not wait for another task, and put
+  right what stops that one. Where a gate of its own refuses the run, the line gives the gate's message: put
+  right what the message names. A line that begins with `stuck:` names a task or an agent that is itself at fault.
 - An agent whose tasks ask the same thing after two sessions is started no more. The launcher names it. Read its
   result in `.winslow/local/agents/`, put right what stops it, and run the launcher again with `--session`.
 - You start no agent of a workflow by hand, and you pass no fault from one agent to another: a reviewer writes its

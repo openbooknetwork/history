@@ -3,6 +3,7 @@ story of tests/new_form_story.py keeps every rule and gets none."""
 
 import json
 import shutil
+from pathlib import Path
 
 import pytest
 import yaml
@@ -19,6 +20,7 @@ from tests.new_form_story import BATTLE as FOUGHT
 from tests.new_form_story import NO_PHASES, build, card_alone, dump, island, marked, unplanned, zone
 from workflows.outline.sources import bot_wall
 
+BOOK = Path(__file__).resolve().parent.parent / "content"
 BRIEF, MD, SOURCES, SOURCES_MD, RULINGS = (
     f".plan/{name}" for name in ("brief.yaml", "brief.md", "sources.yaml", "sources.md", "rulings.yaml")
 )
@@ -26,6 +28,8 @@ P010, P020 = ".plan/010-the-march", ".plan/020-the-battle"
 BATTLE, NAMES, DESIGN = f"{P020}/battles/tannenberg-1914.yaml", ".plan/names.yaml", ".plan/map-design.yaml"
 ROUGH, MAP_020 = ".plan/rough-zones.yaml", f"{P020}/map.yaml"
 S020, B020 = {"section": "020"}, {"section": "020", "battle": "tannenberg-1914"}
+ROUTE = {"id": "second-army", "family": "russia", "stations": ["Allenstein", "Tannenberg"],
+         "passage": "From Allenstein to Tannenberg.", "basis": "reconstruction", "why": "No source gives the road."}
 
 
 def every(story):
@@ -896,6 +900,27 @@ CASES = [
         "no `note`, since pages of different `when` share it, for the marker `allenstein` of the page `the-lakes`",
     ),
     (
+        "S9",
+        "plan",
+        S020,
+        put(f"{P010}/map.yaml", "the-road", "routes", [dict(ROUTE, stations=["Berlin", "Allenstein"])]),
+        "no route `second-army`, which the section 010 has too, for the page `tannenberg`",
+    ),
+    (
+        "S9",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "after", "routes", [dict(ROUTE, family="germany")]),
+        "one route only with the id `second-army`, which the page `tannenberg` gives another family or other stations",
+    ),
+    (
+        "S9",
+        "plan",
+        S020,
+        put(f"{P020}/map.yaml", "tannenberg", "routes", ADD, dict(ROUTE)),
+        "the route `second-army` once only, on the page `tannenberg`",
+    ),
+    (
         "S8",
         "plan",
         S020,
@@ -972,10 +997,26 @@ def test_a_story_that_breaks_a_rule_gets_its_line(tmp_path, rule, name, params, 
     assert hits[0].rule == rule, hits[0]
 
 
+def test_one_route_on_two_pages_of_a_section_is_one_route(tmp_path):
+    found = rules.run("plan", build(tmp_path, put(f"{P020}/map.yaml", "after", "routes", [dict(ROUTE, passage="Told again.")])), **S020)
+    assert not [fault for fault in found.faults if fault.rule == "S9"]
+
+
+def test_no_story_of_the_book_has_a_route_id_twice():
+    """The rule came after these plans: one that clashed would turn a finished task to action."""
+    read = 0
+    for story in sorted(path for path in BOOK.iterdir() if (path / ".plan").is_dir()):
+        files = Files(story)
+        for section in files.sections():
+            read += files.map(section).value is not None
+            assert not list(plan_rules.a_route_id_once(files, section)), (story.name, section)
+    assert read > 50  # else the plans did not read, and the rule saw nothing
+
+
 def test_every_rule_of_the_spec_has_a_case():
     ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 30)] + [f"P{n}" for n in range(1, 7)]
     ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 10)]
-    ids += [f"S{n}" for n in range(1, 9)] + [f"B{n}" for n in range(1, 7)]
+    ids += [f"S{n}" for n in range(1, 10)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {
         "O10": "dropped: it refuses right data (the design's review, B1)",
         "O16": "test_a_bot_wall_is_no_page",

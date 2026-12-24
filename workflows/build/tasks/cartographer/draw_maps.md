@@ -41,7 +41,8 @@ In the folder under `pages`:
 - A folder `<nnn>-<page id>/` for each page of `pages.yaml` that is no phase page, with its `page.yaml`: the title,
   `date`, `when`, `bbox`, the ids of its zones, routes and markers, its `battle`, its `tally` where the story has
   one, and its `sources`.
-- The page's `routes/` and its markers in `markers.yaml`.
+- The page's `routes/` and its markers in `markers.yaml`. A route that two pages of your section show is one file,
+  in `content/<story>/shared/routes/`: a route in two pages' folders is defined twice, and the build stops.
 - Your page generator, `content/<story>/.plans/pages<number>.mjs`, where you keep one.
 
 ## Tools
@@ -82,6 +83,8 @@ It lists each stretch of the section's routes that leaves its land or its water.
 
 - Write only the files of "Writes". The battle implementor writes the battle folders and the phase pages, the writer
   the texts, and the map keeper the zones.
+- A route that needs another id goes into your report, with the two plans that give the id: it is a fault of the
+  plan's check, which holds route ids apart, and no cartographer renames a planned route.
 - A marker that needs another id goes into your report. Do not leave the task open over a marker the plan gives to
   pages of different `when`: no other agent renames a planned marker.
 - Take no capture and start no server: the map auditor looks at the pages.

@@ -715,6 +715,45 @@ def a_battle_in_one_section(files, section):
                 yield Fault(f"battles.yaml: no battle `{name}`, which is a battle of the section {number} too", "S8")
 
 
+def a_route_id_once(files, section):
+    """S9: a route id is one route of one section. Ids are the story's and the engine refuses a route defined
+    twice, but each section is planned alone and its cartographer writes its own route files beside the others at
+    work: a clash shows in `build` alone, where nobody may rename a planned route. The later section gets the
+    line, as in S2 and S8. A route of one family through the same stations on two pages of a section is one route
+    shown twice, and stands, whatever passage each page gives it: the family and the stations are what is drawn."""
+    plan = files.map(section).value
+    if plan is None:
+        return
+    first = {}
+
+    def drawn(route):
+        return route.family, list(route.stations)
+
+    for page, entry in plan.pages.items():
+        here = set()
+        for route in entry.routes or ():
+            if route.id in here:
+                yield Fault(f"map.yaml: the route `{route.id}` once only, on the page `{page}`", "S9")
+            elif route.id in first and drawn(first[route.id][1]) != drawn(route):
+                yield Fault(
+                    f"map.yaml: one route only with the id `{route.id}`, which the page `{first[route.id][0]}` "
+                    f"gives another family or other stations, for the page `{page}`",
+                    "S9",
+                )
+            here.add(route.id)
+            first.setdefault(route.id, (page, route))
+    for number in files.before(section):
+        theirs = files.map(number).value
+        taken = {route.id for entry in theirs.pages.values() for route in entry.routes or ()} if theirs else set()
+        for page, entry in plan.pages.items():
+            for route in entry.routes or ():
+                if route.id in taken:
+                    yield Fault(
+                        f"map.yaml: no route `{route.id}`, which the section {number} has too, for the page `{page}`",
+                        "S9",
+                    )
+
+
 validation(
     "plan",
     PageList,
@@ -733,6 +772,7 @@ validation(
         cards_hold,
         a_shared_marker_has_no_note,
         a_battle_in_one_section,
+        a_route_id_once,
     ),
     per=("section",),
     says="the plan of the section {section}",

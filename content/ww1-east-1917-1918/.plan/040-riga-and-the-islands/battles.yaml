@@ -1,0 +1,45 @@
+- id: riga-1917
+  page: riga
+  phases: true
+- id: albion-1917
+  page: osel-landing
+  phases: false
+  name: "Operation Albion"
+  date: "12 – 20 October 1917"
+  site: "Tagga Bay on Ösel, where the landing began"
+  sides:
+    - name: Germany
+      family: germany
+      commanders: ["Oskar von Hutier", "Hugo von Kathen", "Ehrhard Schmidt"]
+      strength: "DiNardo: about 24,000 men and some 300 ships"
+      strength_claims: ["040.43", "040.44"]
+      casualties: "Tschischwitz: about 400 killed, wounded and missing"
+      casualties_claims: ["040.58"]
+    - name: Russia
+      family: russia
+      commanders: ["Rear Admiral Sveshnikov"]
+      strength: "Tschischwitz: one division on Ösel"
+      strength_claims: ["040.45"]
+      casualties: "Tschischwitz: 20,130 taken prisoner and 141 guns lost, on all three islands"
+      casualties_claims: ["040.57"]
+  outcome: "German victory: Ösel is taken by 16 October, and all three islands by 20 October"
+- id: moon-sound-1917
+  page: moon-sound
+  phases: false
+  name: "Battle of Moon Sound"
+  date: "17 October 1917"
+  site: "the southern entrance of Moon Sound, between Moon and Werder"
+  sides:
+    - name: Germany
+      family: germany
+      commanders: ["Paul Behncke"]
+      strength: "Tschischwitz: the battleships König and Kronprinz, with minesweepers"
+      strength_claims: ["040.63", "040.64"]
+    - name: Russia
+      family: russia
+      commanders: ["Mikhail Bakhirev"]
+      strength: "Tschischwitz: two old battleships, some cruisers and gunboats, ten destroyers and many small craft"
+      strength_claims: ["040.61"]
+      casualties: "Tschischwitz: the battleship Slava, blown up by her own side"
+      casualties_claims: ["040.65"]
+  outcome: "German victory: the Slava is lost, and the Russian squadron draws back to the north"

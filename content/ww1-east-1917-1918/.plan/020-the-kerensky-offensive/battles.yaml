@@ -1,0 +1,78 @@
+# battles.yaml of section 020: the battle agents and the fact checker read it. Three battles, each with a card alone.
+- id: zborov-1917
+  page: zborov
+  phases: false
+  name: "Battle of Zborov"
+  date: "1 – 2 July 1917"
+  site: Zborov
+  sides:
+    - name: "Russia and the Czechoslovaks"
+      family: russia
+      commanders: []
+      forces:
+        - name: "Russian Eleventh Army"
+          family: russia
+          commanders: ["Ivan Erdeli"]
+        - name: "Czechoslovak Rifle Brigade"
+          family: czechoslovak
+          commanders: []
+          strength: "Vrábel: 3,530 men"
+          strength_claims: ["020.16"]
+          casualties: "Austrian official history: 159 dead and 1,000 wounded; Vrábel: 185 dead and about 800 wounded"
+          casualties_claims: ["020.17"]
+    - name: "Austria-Hungary"
+      family: austria-hungary
+      commanders: ["Eduard von Böhm-Ermolli"]
+      strength: "Austrian official history: more than 16,000 men in the IX Corps"
+      strength_claims: ["020.20"]
+      casualties: "Austrian official history: more than 14,000 prisoners and 31 guns lost to the Eleventh Army"
+      casualties_claims: ["020.19"]
+  outcome: "The Russians and Czechoslovaks break the line, but the advance stops after about 5 km"
+- id: kalush-1917
+  page: kalush
+  phases: false
+  name: "Battle of Kalush"
+  date: "6 – 16 July 1917"
+  site: Kalush
+  sides:
+    - name: "Russia"
+      family: russia
+      commanders: ["Lavr Kornilov", "Vladimir Cheremisov"]
+      casualties: "Austrian official history: almost 40,000 men"
+      casualties_claims: ["020.38"]
+    - name: "Central Powers"
+      family: austria-hungary
+      commanders: []
+      casualties: "Denikin: about 10,000 prisoners and about 100 guns"
+      casualties_claims: ["020.32"]
+      forces:
+        - name: "Austro-Hungarian Third Army"
+          family: austria-hungary
+          commanders: ["Karl Tersztyánszky", "Karl Křitek"]
+        - name: "German reinforcements"
+          family: germany
+          commanders: ["Karl Litzmann"]
+  outcome: "The Russians take Kalush on 11 July and give it up in the night before 16 July"
+- id: tarnopol-1917
+  page: tarnopol
+  phases: false
+  name: "Battle of Tarnopol"
+  date: "19 July – early August 1917"
+  site: Tarnopol
+  sides:
+    - name: "Central Powers"
+      family: germany
+      commanders: []
+      strength: "Austrian official history: 600 guns and 180 heavy and medium mortars on 19 July"
+      strength_claims: ["020.40"]
+      forces:
+        - name: "German army"
+          family: germany
+          commanders: ["Arnold von Winckler", "Hugo von Kathen", "Felix von Bothmer"]
+        - name: "Austro-Hungarian army"
+          family: austria-hungary
+          commanders: ["Eduard von Böhm-Ermolli", "Karl Křitek"]
+    - name: "Russia"
+      family: russia
+      commanders: ["Aleksei Gutor", "Lavr Kornilov", "Ivan Erdeli"]
+  outcome: "Central Powers victory: the Russians lose almost all of Galicia and the Bukovina"

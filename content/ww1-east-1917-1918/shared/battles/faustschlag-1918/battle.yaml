@@ -1,0 +1,31 @@
+lnglat: [26.52, 55.87]
+name: "Operation Faustschlag"
+date: "18 February – 3 March 1918"
+result: "Victory of the Central Powers: Russia signs the peace of Brest-Litovsk"
+source: https://en.wikipedia.org/wiki/Operation_Faustschlag
+default_language: en
+images: [faustschlag-german-advance-1918]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  ukraine: { color: "#2f7fd6", color_dark: "#5aa0ff" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Central Powers"
+    color: germany
+    commanders: []
+    forces:
+      - name: "German army"
+        color: germany
+        commanders: ["Prince Leopold of Bavaria", "Max Hoffmann", "Günther von Kirchbach", "Hermann von Eichhorn", "Alexander von Linsingen"]
+        strength: "For Ukraine six weak divisions and one cavalry brigade*"
+      - name: "Austro-Hungarian Second Army"
+        color: austria-hungary
+        commanders: ["Eduard von Böhm-Ermolli"]
+      - name: "Ukrainian troops"
+        color: ukraine
+        commanders: []
+  - name: "Soviet Russia"
+    color: russia
+    commanders: ["Nikolai Krylenko"]
+    casualties: "6,800 officers and 57,000 men taken prisoner, by the German count*"

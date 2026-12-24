@@ -1,0 +1,140 @@
+id: riga-1917
+name: "Battle of Riga"
+date: "1 – 3 September 1917"
+sources:
+  - file: .references/armyupress.army.mil-Portals-7-military-review-Archives-English-so25-Battle-of-Riga-Battle-of-Riga-ua.txt
+    gives: >-
+      Noorman, The Battle of Riga (file lines 337-383, 420-512): the Russian corps on both banks and the 186th Rifle
+      Division opposite Uxküll, the three German divisions from left to right, the planned diversion on the west bank,
+      the guns, the crossing and the bridges, the collapse at the river, the Latvian stand on a small river, the entry
+      into Riga
+    claims: ["040.4", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.16", "040.18", "040.19"]
+  - file: .references/kpbc.umk.pl-Content-270168-Magazyn-386-03.txt
+    gives: >-
+      Hoffmann, Aufzeichnungen, vol. 2, pp. 180-182 (file lines 5738-5770): the LI Corps and its three divisions, the
+      hours of 1 September, a bridge for each division, the fire on the eastern bridge, the fight on the Kleiner Jägel,
+      the bridgehead cleared
+    claims: ["040.5", "040.8", "040.9", "040.10", "040.11", "040.12", "040.16", "040.19", "040.23"]
+  - file: .references/archive.org-stream-russianturmoilme00deniuoft-russianturmoilme00deniuoft-djvu.txt.txt
+    gives: >-
+      Denikin, The Russian Turmoil, pp. 313-314 (file lines 13109-13160), in old style dates: the attack along the
+      Mitau road, the line on the Jugla broken in the evening, the turn to the north, the retreat to the Wenden
+      position, the losses
+    claims: ["040.13", "040.15", "040.20", "040.21", "040.23", "040.24"]
+  - file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-latvian-riflemen.txt
+    gives: "Jēkabsons, Latvian Riflemen (file line 33): both Latvian brigades hold the Germans for about twenty-four hours, and the Twelfth Army gets away"
+    claims: ["040.16", "040.18", "040.19", "040.20"]
+  - file: .wikipedia/Battle_of_Jugla.wiki
+    gives: "The Offensive part (file lines 59-68), after Buttar: the roads of the German corps on 2 September, which no other file gives, and the fight on the Jugla"
+    claims: ["040.14", "040.16"]
+ground:
+  field: >-
+    Two rivers. On 1 September the Dvina, 300 to 400 metres wide (Noorman, file line 43), parts the armies near Uxküll,
+    upstream and south-east of Riga: the Germans are on its south-west bank, with forest up to the water (Noorman, file
+    lines 417-419), and the Russians on the north-east bank, on higher ground, in at least two lines of trenches one
+    behind the other (Noorman, file lines 355-362). Noorman has the crossing about twelve miles from Riga and the
+    article about 30 km (040.12): it is drawn at Uxküll, and no text gives one distance as sure. On 2 September the
+    Russian line rests on the Jugla, the small river that Hoffmann calls the Kleiner Jägel (040.16). No source names
+    the spot on it: the fight is drawn on the stretch straight north of Uxküll, between about 24.44 and 24.65 E, a
+    reconstruction from the ground, as this stretch lies across the way from the crossing to the north-east. The Russian bridgehead
+    lies west of the Dvina, before Riga (040.4), across the road from Mitau; no claim gives its line. The
+    ground file battles/riga-1917-ground.geojson has the Dvina ("Daugava") and the Jugla ("Mazā Jugla", also named
+    "Kleine Jägel") from OpenStreetMap, in the box 24.0,56.7,24.8,57.1. Its other pieces ("Lielā Jugla", the arms of
+    the Dvina, the canals, the old beds, the ditch) are named by no source and need no drawing. The shapes are those of today.
+  facing: >-
+    1 September: the Germans face north-east over the Dvina and the Russians south-west. 2 September: the LI Corps
+    faces north and north-east to the Jugla, with the Russians behind the river facing south; the VI Corps faces
+    north-west, down the Dvina to Riga; the Germans before the bridgehead face north-east, to Riga. The directions are
+    read from the courses of the two rivers and from the roads in 040.14 and 040.15.
+  front: "nearly six miles, about 9.5 km, for the three crossings of 1 September (Noorman, 040.12); unknown for the Jugla"
+  water: true
+  basis: sourced
+sides:
+  # Germany on 1 September from its left, downstream, to its right: the divisions. On 2 September the corps, from left
+  # to right. Russia from its right, the bridgehead, to its left.
+  - name: Germany
+    family: germany
+    units:
+      - { id: de-bridgehead, type: infantry, strength: "three divisions (Noorman, as planned)", claim: "040.7" }
+      - { id: de-2nd-guards, type: infantry, commander: "Albert von Berrer, LI Corps", strength: "one division", claim: "040.8" }
+      - { id: de-14th-bavarian, type: infantry, commander: "Albert von Berrer, LI Corps", strength: "one division", claim: "040.8" }
+      - { id: de-19th-reserve, type: infantry, commander: "Albert von Berrer, LI Corps", strength: "one division", claim: "040.8" }
+      - { id: de-guns, type: artillery, commander: Georg Bruchmüller, strength: "more than 1,100 guns, howitzers and mortars (Noorman)", claim: "040.10" }
+      - { id: de-vi-corps, type: infantry, strength: unknown, claim: "040.14" }
+      - { id: de-li-corps, type: infantry, commander: Albert von Berrer, strength: unknown, claim: "040.14" }
+      - { id: de-iii-reserve-corps, type: infantry, strength: unknown, claim: "040.14" }
+  - name: Russia
+    family: russia
+    units:
+      - { id: ru-siberian-corps, type: infantry, strength: "two corps, the II and VI Siberian (Noorman); how many men were still there is in doubt", claim: "040.4" }
+      - { id: ru-186th, type: infantry, commander: "Vasily Boldyrev, XLIII Corps", strength: "one division", claim: "040.4" }
+      - { id: ru-guns, type: artillery, strength: "66 guns in the sector of the breakthrough (Noorman)", claim: "040.10" }
+      - { id: ru-xliii-corps, type: infantry, commander: Vasily Boldyrev, strength: unknown, claim: "040.16" }
+      - { id: ru-latvian-riflemen, type: infantry, strength: "both Latvian brigades (Jēkabsons), or the 2nd Latvian Rifle Brigade (Noorman)", claim: "040.16" }
+phases:
+  - page: riga-the-crossing
+    title: "The Crossing of the Dvina"
+    opens: >-
+      At 4 in the morning of 1 September the three divisions of the LI Corps wait on the south-west bank of the Dvina
+      opposite Uxküll: from left, downstream, to right, the 2nd Guards, the 14th Bavarian and the 19th Reserve (040.8),
+      on nearly six miles (040.12), with Bruchmüller's guns behind them (reconstruction: they fire over the river from
+      this bank). On the other bank the 186th Rifle Division holds the trenches (040.4), with the 66 guns of the sector
+      behind it (040.10; their place is a reconstruction). To the west the II and VI Siberian Corps are in the
+      bridgehead before Riga (040.4), how much of it is in doubt (040.5), and three German divisions stand before it to
+      make a diversion (040.7, a plan: no source says what they did on this day). The XXI Corps is also on the east
+      bank (040.4), but no source says on which stretch: it is not drawn.
+    moves:
+      - { unit: de-guns, does: "open with gas at 4 in the morning, go over to high explosive at about 6, and fire for just over five hours", basis: sourced, claim: "040.11" }
+      - { unit: ru-guns, does: "are almost silenced: only a few still fire, badly, as the Germans cross", basis: reconstruction, why: "Hoffmann, vol. 2, p. 182 (file lines 5754-5756), has only a few enemy guns still firing as the attack began; no claim holds it" }
+      - { unit: de-2nd-guards, does: "crosses on the left from 9.10, first on pontoons, then by its own bridge", basis: sourced, claim: "040.12" }
+      - { unit: de-14th-bavarian, does: "crosses in the centre from 9.10, first on pontoons, then by its own bridge, the middle one", basis: sourced, claim: "040.12" }
+      - { unit: de-19th-reserve, does: "crosses on the right from 9.10, first on pontoons, then by its own bridge", basis: sourced, claim: "040.12" }
+      - { unit: de-19th-reserve, does: "has its bridge under some fire, the only one of the three", basis: reconstruction, why: "Hoffmann has the easternmost bridge alone under fire (040.12), and this division has the right, upstream and so easternmost (040.8)" }
+      - { unit: ru-186th, does: "breaks: a number surrender and most units run, leaving guns behind", basis: sourced, claim: "040.13" }
+      - { unit: ru-siberian-corps, does: "by Hoffmann, clear in haste what they still hold of the bridgehead as the attack begins", basis: sourced, claim: "040.5" }
+    decides: >-
+      The line of the Dvina is broken in a morning's attack. Within twenty-four hours six of nine German divisions are
+      over the river, and the counter-attacks Parsky orders cannot be carried out (040.13). The way to the north, behind
+      Riga, lies open but for the Jugla.
+  - page: riga-the-jugla
+    title: "The Jugla and the Fall of Riga"
+    opens: >-
+      On 2 September the Germans are on the north-east bank of the Dvina about Uxküll (040.13). By one account Hutier
+      now parts them (040.14, the article alone, ruled `doubt`): the VI Corps on the left by the Dvina, the LI Corps in
+      the middle towards the Jugla, the III Reserve Corps on the right, to the east. Boldyrev's XLIII Corps and the
+      Latvian riflemen stand behind the Jugla (040.16; the north bank is a reconstruction: the Germans had to cross to
+      reach them). The Siberian corps are on their way back through Riga (reconstruction from 040.5 and 040.19), and
+      Germans are before what is left of the bridgehead, on the Mitau road (040.15). The article also has the LX Corps
+      before Riga by nightfall (040.14); no source says by which bank it came, so it is not drawn.
+    moves:
+      - { unit: de-bridgehead, does: "attacks along the road from Mitau towards Riga", basis: sourced, claim: "040.15" }
+      - { unit: de-vi-corps, does: "by one account, goes down the Dvina and is before Riga by nightfall", basis: sourced, claim: "040.14" }
+      - { unit: de-iii-reserve-corps, does: "by one account, covers the eastern flank", basis: sourced, claim: "040.14" }
+      - { unit: de-li-corps, does: "by one account, goes north-east to cut off the Russians", basis: sourced, claim: "040.14" }
+      - { unit: ru-xliii-corps, does: "holds the Jugla while the army leaves Riga, then falls back", basis: sourced, claim: "040.16" }
+      - { unit: ru-latvian-riflemen, does: "hold the Germans up on the Jugla, about twenty-four hours by Jēkabsons, with heavy losses", basis: sourced, claim: "040.16" }
+      - { unit: de-li-corps, does: "breaks the line on the Jugla towards evening and turns north, against the Russian way out to Wenden", basis: reconstruction, why: "Denikin gives the breakthrough and the turn to the force from Uxküll and names no corps (040.15); the article sends the LI Corps that way (040.14)" }
+      - { unit: ru-siberian-corps, does: "leave by Riga and go back north-east towards Wenden", basis: reconstruction, why: "the Twelfth Army left Riga and fell back towards Wenden (040.20), and these two corps had been in the bridgehead before the city (040.4); no source follows them by name" }
+      - { unit: ru-latvian-riflemen, does: "fall back to the front near Sigulda", basis: sourced, claim: "040.20" }
+      - { unit: de-vi-corps, does: "enters Riga on 3 September, almost without a fight", basis: reconstruction, why: "Germans entered on 3 September (040.18), no claim says which corps; the VI Corps was before the city the evening before (040.14)" }
+    decides: >-
+      Riga falls on 3 September, almost without a fight (040.18), but the stand on the Jugla has let most of the Twelfth
+      Army out of the trap (040.16, 040.19). It loses about 9,000 prisoners and 81 guns by Denikin (040.21) and stops in
+      the Wenden position on 7 September (040.20). The Germans halt after a few days, to send divisions west and to
+      Italy (040.23), and the road to Petrograd is under threat (040.24).
+card:
+  site: "the Dvina at Uxküll, upstream of Riga"
+  sides:
+    - name: Germany
+      family: germany
+      commanders: ["Oskar von Hutier", "Albert von Berrer"]
+      strength: "Hoffmann: eleven infantry and two cavalry divisions; Noorman: more than 1,100 guns, howitzers and mortars"
+      strength_claims: ["040.9", "040.10"]
+    - name: Russia
+      family: russia
+      commanders: ["Dmitri Parsky", "Vasily Boldyrev"]
+      strength: "Noorman: four corps, with 66 guns where the Germans crossed"
+      strength_claims: ["040.4", "040.10"]
+      casualties: "Denikin: some 9,000 taken prisoner, with 81 guns and 200 machine-guns lost"
+      casualties_claims: ["040.21"]
+  outcome: "German victory: Riga is taken on 3 September, but most of the Russian Twelfth Army escapes"

@@ -1,0 +1,212 @@
+# map.yaml of section 020: the cartographer and the map auditor read it. By page id.
+# OUK is the Austrian official history, Österreich-Ungarns letzter Krieg, vol. 6.
+the-guns-open:
+  bbox: [23.7, 48.7, 26.1, 50.2]
+  zones: [russia-occupied-1917, austria-hungary-1917, russia-1917, central-powers-occupied-1917, romania-1917]
+  markers:
+    tarnopol-july:
+      name: Tarnopol
+      what: "the town behind the Russian front where Kerensky makes his order to attack public"
+      note: "Kerensky orders the offensive, 29 June 1917"
+      basis: sourced
+      why: "020.2, in his own account."
+    lemberg-goal:
+      name: Lemberg
+      what: "the goal of the offensive, held by Austria-Hungary"
+      note: "The goal of the offensive"
+      basis: sourced
+      why: "020.3"
+    zloczow:
+      name: Złoczów
+      what: "the town on the Eleventh Army's way to Lemberg, behind the Austro-Hungarian front"
+      note: "On the Eleventh Army's way to Lemberg"
+      basis: sourced
+      why: "020.3"
+    brzezany:
+      name: Brzeżany
+      what: "the town in front of the Seventh Army, held by the German South Army"
+      note: "The first aim of the Seventh Army"
+      basis: sourced
+      why: "020.3, 020.7"
+    stanislau:
+      name: Stanislau
+      what: "the town of Kornilov's Eighth Army, Russian before the offensive; the front runs west of it. The page
+        kalush shows the same marker, so it has no note"
+      basis: sourced
+      why: "020.5"
+  unmarked:
+    Zborov: "at the front between Tarnopol and Złoczów; the next page marks it"
+    the Dniester: "the river the map shows; it parts the Eighth Army from the two others"
+    the Lomnica: "the valley the Eighth Army is to take; the page kalush marks it"
+zborov:
+  # No route: the ground won is about 5 km deep, and the sources name no two places of names.yaml along it.
+  bbox: [24.7, 49.35, 25.5, 49.85]
+  zones: [russia-occupied-1917, austria-hungary-1917, russia-1917]
+  markers:
+    zborov:
+      name: Zborov
+      what: "the town at the edge of the front; the Czechoslovak brigade breaks the line on the hills by it. The
+        battle's card stands here"
+      note: "The Czechoslovaks break the line, 2 July 1917"
+      basis: sourced
+      why: "020.13"
+      rank: 2
+    koniuchy:
+      name: Koniuchy
+      what: "the village south of Zborov where the Russians break in on the first day"
+      note: "Taken by the Russians, 1 July 1917"
+      basis: sourced
+      why: "020.12"
+      rank: 1
+    brzezany-attack:
+      name: Brzeżany
+      what: "the town the Seventh Army does not reach"
+      note: "The Seventh Army's attack fails, 1 – 3 July 1917"
+      basis: sourced
+      why: "020.21"
+  unmarked:
+    Mogila: "the height by Zborov that falls on 2 July; no source read gives its place, and Zborov carries the event"
+    Lemberg: "the goal the armies do not reach; the page before marks it"
+kalush:
+  bbox: [24.0, 48.75, 25.0, 49.3]
+  zones: [russia-occupied-1917, austria-hungary-1917]
+  routes:
+    - id: eighth-army-1917-halicz
+      family: russia
+      stations: [Stanislau, Halicz]
+      passage: "Denikin, The Russian Turmoil, ch. XXVIII; OUK, p. 270-273"
+      basis: reconstruction
+      why: "Denikin has the right column of Cheremisov's corps, which broke out west of Stanislau, take Halicz on
+        10 July. No source gives its road: the line joins the two towns west of the river Bystrzyca."
+    - id: eighth-army-1917-kalush
+      family: russia
+      stations: [Stanislau, Kalush]
+      passage: "OUK, p. 265-275"
+      basis: sourced
+  markers:
+    stanislau:
+      name: Stanislau
+      what: "the town the attack starts from, Russian since before the offensive"
+      basis: sourced
+      why: "020.5, 020.27"
+    halicz:
+      name: Halicz
+      what: "the town on the Dniester the Russians take"
+      note: "Taken by the Russians, 10 July 1917"
+      basis: sourced
+      why: "020.30"
+    kalush:
+      name: Kalush
+      what: "the town taken and given up again. The battle's card stands here"
+      note: "Taken 11 July, given up in the night before 16 July"
+      basis: sourced
+      why: "020.31, 020.36"
+      rank: 2
+    lomnica:
+      name: "the Lomnica"
+      what: "the river east of Kalush, on its lower course between Kalush and Halicz"
+      note: "In flood after heavy rain, July 1917"
+      basis: sourced
+      why: "020.34, 020.36. The point is any on the lower river that stands clear of Kalush."
+      rank: 1
+  unmarked:
+    Drohobycz: "the oil field behind the front, west of the frame; named as what was in danger"
+    the Dniester: "the river the map shows"
+tarnopol:
+  bbox: [24.3, 48.1, 26.7, 50.0]
+  zones: [russia-occupied-jul-1917, austria-hungary-jul-1917, russia-1917, central-powers-occupied-1917, romania-1917]
+  routes:
+    - id: zloczow-group-1917-tarnopol
+      family: germany
+      stations: [Złoczów, Tarnopol]
+      passage: "OUK, p. 292-309"
+      basis: reconstruction
+      why: "The attack starts from the front of the Złoczów section north of Zborov, crosses the marshes of the upper
+        Seret and turns south-east along the road to Tarnopol. The line passes north of Zborov; its bends between
+        the two towns are inferred."
+    - id: south-army-1917-husiatyn
+      family: germany
+      stations: [Brzeżany, Husiatyn]
+      passage: "OUK, p. 305-314"
+      basis: reconstruction
+      why: "The German South Army follows the retreat from the front at Brzeżany south-east to the Zbrucz, which it
+        reaches at Husiatyn. The towns between, Podhajce, Buczacz and Czortków, are in the passage and show the way."
+    - id: third-army-1917-czernowitz
+      family: austria-hungary
+      stations: [Kalush, Stanislau, Czernowitz]
+      passage: "OUK, p. 309-324"
+      basis: reconstruction
+      why: "The Austro-Hungarian Third Army leaves the Lomnica on 23 July, takes Stanislau on the 24th and Kolomea on
+        the 26th, and enters Czernowitz on 3 August. The line joins these towns down the valley of the Prut."
+  markers:
+    zborov-break:
+      name: Zborov
+      what: "the Russian front breaks north of the town"
+      note: "The Germans break through to the north, 19 July 1917"
+      basis: sourced
+      why: "020.39, 020.41"
+    tarnopol-lost:
+      name: Tarnopol
+      what: "the town the counter-attack aims at. The battle's card stands here"
+      note: "Taken by the Germans, 25 July 1917"
+      basis: sourced
+      why: "020.47"
+    stanislau-lost:
+      name: Stanislau
+      what: "the town the Eighth Army gives up"
+      note: "Given up by the Russians, 24 July 1917"
+      basis: sourced
+      why: "020.46"
+    zbrucz:
+      name: "the Zbrucz"
+      what: "the river of the old border, where the pursuit ends; the point is on the river near Husiatyn"
+      note: "The old border, where the pursuit ends in August 1917"
+      basis: sourced
+      why: "020.49, 020.50"
+    czernowitz-lost:
+      name: Czernowitz
+      what: "the chief town of the Bukovina, Russian until the retreat"
+      note: "Taken by Austria-Hungary, 3 August 1917"
+      basis: sourced
+      why: "020.48"
+  unmarked:
+    Galicia: "the land the page is about; zone russia-occupied-jul-1917 shows what the Russians held of it"
+    the Bukovina: "the land round Czernowitz, which the marker stands for"
+    Złoczów: "where the route of the main attack starts; the page the-guns-open marks it"
+    the Seret: "the river by Tarnopol, which the map shows"
+    the Dniester: "the river the map shows"
+smorgon-and-dvinsk:
+  bbox: [24.6, 54.0, 27.8, 56.1]
+  zones: [central-powers-occupied-1917, russia-1917]
+  markers:
+    krevo:
+      name: Krevo
+      what: "where the main blow of the Russian Tenth Army falls"
+      note: "The Russian Tenth Army attacks, 21 July 1917"
+      basis: sourced
+      why: "020.51"
+      rank: 2
+    smorgon:
+      name: Smorgon
+      what: "the town north of Krevo that gives the attack its name"
+      note: "The attack goes in south of the town, 21 July 1917"
+      basis: sourced
+      why: "020.51"
+      rank: 1
+    dvinsk-attack:
+      name: Dvinsk
+      what: "the town behind the Russian Fifth Army, which attacks south-west of it along the railway to Vilna"
+      note: "The Russian Fifth Army attacks, 23 July 1917"
+      basis: sourced
+      why: "020.55"
+    vilna-goal:
+      name: Vilna
+      what: "the city behind the German front that both attacks point at"
+      note: "The goal of both attacks, held by the Germans"
+      basis: sourced
+      why: "020.51, 020.55"
+  unmarked:
+    Tarnopol: "a name in the text alone, far south of the frame: the page before marks it"
+    Galicia: "far south of the frame: the page before shows it"
+    the Zbrucz: "far south of the frame: the page before marks it"
+    the Stavka: "the headquarters where the commander changes; it lies outside the frame"

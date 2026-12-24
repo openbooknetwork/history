@@ -1,0 +1,52 @@
+- id: riga
+  title: "Before Riga"
+  date: "August – 1 September 1917"
+  when: "1917-09-01"
+  tells: "In August Ludendorff orders an attack on Riga, to push Russia towards peace. Hutier's German Eighth Army faces Parsky's Russian Twelfth Army, which has prepared to give up its bridgehead west of the Dvina; how much of it was already empty is in doubt. Hutier plans to cross the river upstream, near Uxküll, and to close in on Riga before the Twelfth Army can leave it. The page stops on 1 September, before the fighting starts. The crossing, the fight on the Jugla, the entry into Riga, the retreat towards Wenden and what the loss of the city means for Petrograd are the phase pages'."
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.9", "040.10"]
+  markers: [riga-sept-1917, uexkull-sept-1917, dvina-sept-1917, jugla, mitau-sept-1917]
+  battles: [{ id: riga-1917, phases: true }]
+- id: riga-the-crossing
+  title: "The Crossing of the Dvina"
+  date: "1 September 1917"
+  when: "1917-09-01"
+  tells: "At 4 in the morning Bruchmüller's guns open with gas on the Russian positions near Uxküll, above all on the batteries, and then with high explosive on the front lines. From 9.10 three German divisions cross the Dvina in pontoons at three places, the 2nd Guards on the left, the 14th Bavarian in the centre and the 19th Reserve on the right, and a bridge is begun behind each. The Russian defence breaks at once: some surrender, most run and leave their guns. Parsky's counter-attacks come to nothing, and within a day six German divisions are over the river."
+  phase_of: riga-1917
+  markers: []
+  battles: []
+- id: riga-the-jugla
+  title: "The Jugla and the Fall of Riga"
+  date: "2 – 3 September 1917"
+  when: "1917-09-02"
+  until: "1917-09-03"
+  tells: "On 2 September the Germans attack along the Mitau road too, and by one account Hutier sends one corps down the Dvina to Riga and another north-east to close the trap. On the small river Jugla, Boldyrev's corps and the Latvian riflemen hold them up in the one hard fight of the battle, until the line breaks towards evening. That gives the Twelfth Army time to leave Riga. The Germans enter the city on 3 September almost without a fight, but most of the army escapes towards Wenden. It has lost some 9,000 prisoners, and the road to Petrograd is under threat. The Germans soon halt, as divisions are needed in the West and in Italy."
+  phase_of: riga-1917
+  markers: []
+  battles: []
+- id: kornilov-marches
+  title: "Kornilov's March on Petrograd"
+  date: "10 – 13 September 1917"
+  when: "1917-09-10"
+  until: "1917-09-13"
+  tells: "Four days after Riga falls, Kornilov, the commander-in-chief at the Stavka in Mogilev, orders Krymov's troops towards Petrograd. Kerensky dismisses him, he refuses to go, and on 10 September he appeals to the army and the people. Railwaymen hold up the trains, agitators win over the soldiers, and the march ends with almost no fighting. Kornilov is arrested. The soldiers trust their officers still less, and the Bolsheviks gain among them."
+  rests_on: ["040.27", "040.28", "040.29", "040.30", "040.31", "040.32", "040.33", "040.34", "040.35", "040.36", "040.37", "040.38", "040.39", "040.40"]
+  markers: [mogilev-sept-1917, luga-sept-1917, pavlovsk-sept-1917, petrograd-sept-1917, riga-sept-1917]
+  battles: []
+- id: osel-landing
+  title: "The Landing on Ösel"
+  date: "12 – 16 October 1917"
+  when: "1917-10-12"
+  until: "1917-10-16"
+  tells: "Operation Albion: a German fleet lands a reinforced division in Tagga Bay on Ösel at dawn on 12 October, to take the islands that close the Gulf of Riga. Cyclists race east to the causeway at Orissar, which leads to Moon, to cut off the garrison, while other columns march east after it and south to the Sworbe peninsula. The Russians near Orissar are caught between two forces and surrender on 15 October, those on Sworbe on the 16th, and the whole island is in German hands."
+  rests_on: ["040.41", "040.42", "040.43", "040.44", "040.45", "040.46", "040.47", "040.48", "040.49", "040.50", "040.51", "040.52", "040.53", "040.54", "040.55", "040.56", "040.57", "040.58"]
+  markers: [osel-1917, tagga-bay, orissar, arensburg, sworbe, moon-1917]
+  battles: [{ id: albion-1917, phases: false }]
+- id: moon-sound
+  title: "Moon Sound"
+  date: "17 – 20 October 1917"
+  when: "1917-10-17"
+  until: "1917-10-20"
+  tells: "On 17 October Behncke's German battleships attack Bakhirev's Russian squadron at the southern end of Moon Sound. The old battleship Slava is crippled and sunk by her own side, and the squadron draws back to the north and leaves the sound on 19 October. The Germans take Moon on 18 October and then Dagö, and by 20 October hold all three islands."
+  rests_on: ["040.57", "040.58", "040.59", "040.60", "040.61", "040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72"]
+  markers: [moon-sound, moon-1917, osel-1917, dago-1917, gulf-of-riga, werder]
+  battles: [{ id: moon-sound-1917, phases: false }]

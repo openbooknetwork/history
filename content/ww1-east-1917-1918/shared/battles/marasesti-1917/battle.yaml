@@ -1,0 +1,29 @@
+lnglat: [27.226, 45.878]
+name: "Battle of Mărășești"
+date: "6 August – 3 September 1917"
+result: "German advance of 6 to 12 km; Mărășești and Moldavia not taken"
+source: https://en.wikipedia.org/wiki/Battle_of_Mărășești
+default_language: en
+families:
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [marasesti-battle-1917]
+sides:
+  - name: "Romania and Russia"
+    color: romania
+    strength: "Ten divisions, within days perhaps more than eleven*"
+    forces:
+      - name: "Romanian First Army"
+        color: romania
+        commanders: ["Constantin Cristescu", "Eremia Grigorescu"]
+        casualties: "Over 17,000 dead and wounded, nearly 10,000 missing or captured*"
+      - name: "Russian Fourth Army"
+        color: russia
+        commanders: ["Alexander Ragoza"]
+        casualties: "About as many as the Romanians*"
+  - name: "German Ninth Army"
+    color: germany
+    commanders: ["August von Mackensen", "Johannes von Eben"]
+    strength: "Ten divisions, or 12 and a half*"
+    casualties: "Over 16,000 dead and wounded and nearly 1,000 prisoners, or about 65,000 dead and missing*"

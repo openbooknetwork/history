@@ -1,0 +1,549 @@
+# The map of the story. How the zones fit together, and which stage a page takes: `notes`, at the end.
+extent: [14.0, 42.5, 41.0, 61.0]
+land: ["Germany", "Poland", "Russia", "Lithuania", "Latvia", "Estonia", "Finland", "Belarus", "Ukraine", "Moldova", "Romania", "Hungary", "Slovakia", "Czechia", "Austria", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Bulgaria"]
+countries: ["Germany", "Poland", "Russia", "Lithuania", "Latvia", "Estonia", "Finland", "Belarus", "Ukraine", "Moldova", "Romania", "Hungary", "Slovakia", "Czechia", "Austria", "Slovenia", "Croatia", "Bosnia and Herz.", "Serbia", "Bulgaria", "Denmark", "Sweden", "Montenegro", "Kosovo", "Macedonia", "Albania", "Italy", "Turkey", "Georgia"]
+max_zoom: 16
+smoothing: 4
+families:
+  - id: ukraine
+    state: "Ukraine, independent under the Rada from January 1918, and the Ukrainian troops who marched with the Germans to Kiev."
+    priority: 0
+    color: "#2f7fd6"
+    color_dark: "#5aa0ff"
+    aliases: ["ukrainian", "ukrainians", "rada"]
+    sections: ["050", "060"]
+  - id: central-powers-occupied
+    state: "Land of Russia, Ukraine and Romania held by the armies of the Central Powers."
+    priority: 1
+    color: "#6b4f8a"
+    color_dark: "#a98ccf"
+    pattern: cross
+    aliases: ["occupied", "ober-ost"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: russia-occupied
+    state: "Land of Austria-Hungary held by the Russian army to August 1917: eastern Galicia and the Bukovina; in the Russian colour with a hatch."
+    priority: 1
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    pattern: hatch
+    sections: ["010", "020", "030"]
+  - id: germany
+    state: "The German Empire in its border of 1914, as far as the box goes, and the German armies, with those of Bavaria and Württemberg."
+    priority: 2
+    color: "#3d4a5c"
+    color_dark: "#9aa8bd"
+    aliases: ["german", "germans", "prussian", "bavarian", "wurttemberg"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: austria-hungary
+    state: "Austria-Hungary and its armies."
+    priority: 2
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["austro-hungarian", "austrian", "hungarian", "honved", "habsburg"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: finland
+    state: "Finland, independent of Russia from December 1917."
+    priority: 2
+    color: "#a39171"
+    color_dark: "#cbbb93"
+    pattern: dots
+    aliases: ["finnish"]
+    sections: ["050", "060"]
+  - id: russia
+    state: "Russia, under the tsar, the Provisional Government and then the Soviet government, with its armies, the Latvian riflemen and the Red troops among them."
+    priority: 3
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["russian", "russians", "soviet", "soviet-russia", "bolshevik", "latvian", "siberian"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: romania
+    state: "Romania: the land its king and army kept in Moldavia, and from April 1918 Bessarabia."
+    priority: 3
+    color: "#5e4226"
+    color_dark: "#b7824e"
+    aliases: ["romanian", "romanians"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: bulgaria
+    state: "Bulgaria, whose Third Army stood on the lower Danube."
+    priority: 3
+    color: "#24bcbc"
+    color_dark: "#7ae6e6"
+    aliases: ["bulgarian", "bulgarians"]
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: ottoman
+    state: "The Ottoman Empire, whose XV Corps stood in Galicia. Its land lies south of the box: on routes and battle cards only."
+    priority: 4
+    color: "#6f153f"
+    color_dark: "#d72d7c"
+    aliases: ["ottomans", "turkish"]
+    sections: ["010", "020"]
+  - id: czechoslovak
+    state: "The Czechoslovak brigade of the Russian army at Zborov, and the Czechoslovak Legion at Bakhmach: on routes and battle cards only."
+    priority: 4
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["czech", "czechs", "slovak", "czechoslovaks", "czechoslovak-legion"]
+    sections: ["020", "060"]
+zones:
+  - id: germany-1917
+    family: germany
+    land: "The German Empire as far as the box goes, with East and West Prussia, Posen and Silesia."
+    years: "1917 to 1918"
+    stands:
+      - { from: "1917-01" }
+    basis: "The border of 1914, which no claim gives. Land the Germans took is in central-powers-occupied."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: bulgaria-1917
+    family: bulgaria
+    land: "Bulgaria as far as the box goes, without southern Dobruja."
+    years: "1917 to early May 1918"
+    stands:
+      - { from: "1917-01", to: "1918-05-06" }
+    basis: "The border of 1913 with Romania, which no claim gives. The Dobruja it helped to take is in central-powers-occupied."
+    claims: []
+    reconstruction: true
+    sections: ["010", "020", "030", "040", "050", "060"]
+  - id: bulgaria-may-1918
+    family: bulgaria
+    land: "Bulgaria as bulgaria-1917, with southern Dobruja."
+    years: "from 7 May 1918"
+    stands:
+      - { from: "1918-05-07" }
+    basis: "The treaty of Bucharest: Bulgaria gets the south of the Dobruja, the land it had lost to Romania before the war. The new line itself, north of the old border, is inferred."
+    claims: ["060.64"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["the-peace-of-bucharest"] }
+  - id: finland-1917
+    family: finland
+    land: "Finland as far as the box goes, with the Åland Islands."
+    years: "from 6 December 1917"
+    stands:
+      - { from: "1917-12-06" }
+    basis: "Finland in the border it had inside the Russian Empire, near Petrograd on the Karelian isthmus. The day it declared independence stands in the article Baltic States and Finland of 1914-1918-online, and in no claim; the treaty of 3 March names Finland as land the Russians must leave."
+    claims: ["060.37"]
+    reconstruction: true
+    sections: ["050", "060"]
+    pages: { "050": ["the-truce-of-focsani", "the-armistice-of-brest-litovsk", "peace-for-grain"] }
+  - id: russia-occupied-1917
+    family: russia-occupied
+    land: "Eastern Galicia and the Bukovina behind the Russian front of the winter: east of a line from the old border near Brody by the edge of Zborov and north-east of Brzeżany to the Dniester, then west of Stanislau and over the Carpathian foothills to the Bukovina's southern edge. Tarnopol, Stanislau, Kolomea and Czernowitz are Russian; Zborov, Brzeżany, Halicz and Kalush are not."
+    years: "January to early July 1917"
+    stands:
+      - { from: "1917-01", to: "1917-07-09" }
+    basis: "By places: 8 versts north-east of Brzeżany, the Ottoman corps between the Narajówka and the Złota Lipa, west of Stanislau, the first attacks at Koniuchy and Zborov. The course between them and in the Bukovina is inferred."
+    claims: ["010.2", "010.9", "020.5", "020.12", "020.13"]
+    reconstruction: true
+    sections: ["010", "020"]
+    pages: { "020": ["the-guns-open", "zborov", "kalush"] }
+  - id: russia-occupied-jul-1917
+    family: russia-occupied
+    land: "As russia-occupied-1917, with Halicz and the land south of the Dniester to the river Lomnica, and the few kilometres won at Koniuchy and Zborov. Kalush, west of the Lomnica, is given up again."
+    years: "10 July to early August 1917"
+    stands:
+      - { from: "1917-07-10", to: "1917-08-04" }
+    basis: "By places: Halicz taken on 10 July, the halt at the Lomnica, Kalush left in the night before 16 July. It is the front the German counter-attack of 19 July struck; the retreat to the Zbruch, done by early August, is told by routes and not by stages."
+    claims: ["020.30", "020.34", "020.36", "020.39"]
+    reconstruction: true
+    sections: ["020", "030"]
+    pages: { "020": ["tarnopol", "smorgon-and-dvinsk"], "030": ["marasti"] }
+  - id: austria-hungary-1917
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina, without the land of russia-occupied-1917."
+    years: "January to early July 1917"
+    stands:
+      - { from: "1917-01", to: "1917-07-09" }
+    basis: "The border of 1914, which no claim gives; in Galicia and the Bukovina the edge of russia-occupied-1917."
+    claims: ["010.8", "020.5"]
+    reconstruction: true
+    sections: ["010", "020"]
+    pages: { "020": ["the-guns-open", "zborov", "kalush"] }
+  - id: austria-hungary-jul-1917
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina, without the land of russia-occupied-jul-1917."
+    years: "10 July to early August 1917"
+    stands:
+      - { from: "1917-07-10", to: "1917-08-04" }
+    basis: "The border of 1914, which no claim gives; in Galicia and the Bukovina the edge of russia-occupied-jul-1917."
+    claims: ["020.30", "020.34"]
+    reconstruction: true
+    sections: ["020", "030"]
+    pages: { "020": ["tarnopol", "smorgon-and-dvinsk"], "030": ["marasti"] }
+  - id: austria-hungary-aug-1917
+    family: austria-hungary
+    land: "Austria-Hungary as far as the box goes, with Galicia, the Bukovina, Hungary, Transylvania, Croatia and Bosnia and Herzegovina, whole again to the border of 1914 on the Zbruch."
+    years: "August 1917 to early May 1918"
+    stands:
+      - { from: "1917-08-05", to: "1918-05-06" }
+    basis: "The pursuit ended on the Zbruch, the old border, with almost all of Galicia and the Bukovina clear; the treaty with Ukraine keeps the border of 1914. The scraps of land each side still held across it are too small to draw."
+    claims: ["020.49", "050.54", "050.61"]
+    reconstruction: true
+    sections: ["030", "040", "050", "060"]
+    pages: { "030": ["marasesti", "oituz"] }
+  - id: austria-hungary-may-1918
+    family: austria-hungary
+    land: "As austria-hungary-aug-1917, with the strip along the Romanian side of the Carpathians and its passes."
+    years: "from 7 May 1918"
+    stands:
+      - { from: "1918-05-07" }
+    basis: "The treaty of Bucharest: a strip two to ten kilometres wide with the passes. Its course is inferred from that width."
+    claims: ["060.65", "060.66"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["the-peace-of-bucharest"] }
+  - id: central-powers-occupied-1917
+    family: central-powers-occupied
+    land: "Russian land west of the front: Russian Poland, Lithuania, Courland with Mitau, and western Belarus and Volhynia. The Russians keep Riga with a bridgehead west of the Dvina, the bridgehead of Jacobstadt and Dvinsk; the front goes by Lake Naroch, east of Krevo and Baranovichi, by Pinsk and north-west of Dubno to Galicia. In Romania Wallachia with Bucharest and Focșani, and the Dobruja, to the Putna, the Siret and the lower Danube."
+    years: "January to July 1917"
+    stands:
+      - { from: "1917-01", to: "1917-07-31" }
+    basis: "By places: the flanks of the Russian armies in March 1917, the course by Riga, Jacobstadt, Dvinsk, Baranovichi, Pinsk and Dubno, and Mackensen's line on the lower Danube, the Siret and the Putna. The course between them is inferred. The small gains near Riga in January and at Smorgon and Dvinsk in July are not drawn."
+    claims: ["010.1", "010.2", "010.3", "050.29", "050.46"]
+    reconstruction: true
+    sections: ["010", "020", "030"]
+    pages: { "030": ["marasti"] }
+  - id: central-powers-occupied-aug-1917
+    family: central-powers-occupied
+    land: "As central-powers-occupied-1917, without the ground the Romanians won at Mărăști: the basin of Soveja and the land to the upper Putna, about 20 km deep. Panciu and Mărășești are not in it."
+    years: "August to 2 September 1917"
+    stands:
+      - { from: "1917-08-01", to: "1917-09-02" }
+    basis: "By places: Soveja and the upper Putna reached, on a width of 25 to 30 km. It is the front the attacks of 6 and 8 August struck; what they won is in the next stage. How much of the bridgehead west of Riga was left before 1 September is in doubt, and it is drawn Russian as in the winter."
+    claims: ["030.14", "030.15", "030.18", "030.19", "040.4", "040.5"]
+    reconstruction: true
+    sections: ["030", "040"]
+    pages: { "030": ["marasesti", "oituz"] }
+  - id: central-powers-occupied-sep-1917
+    family: central-powers-occupied
+    land: "As central-powers-occupied-aug-1917, with Riga and the land north-east of it between the Dvina and the Gulf of Riga, short of Sigulda and Wenden; in Romania with Soveja and Panciu, and the ground up to the edge of Mărășești, the town itself Romanian. The bridgehead of Jacobstadt is still Russian."
+    years: "3 to 20 September 1917"
+    stands:
+      - { from: "1917-09-03", to: "1917-09-20" }
+    basis: "By places: Riga entered on 3 September, the halt between the Dvina and the gulf, the Latvian regiments near Sigulda and the Wenden position; Panciu taken, Soveja won back, 6 to 8 km gained at Mărășești. The edges are inferred."
+    claims: ["040.18", "040.20", "040.23", "030.38", "030.43", "030.49", "030.70", "030.72"]
+    reconstruction: true
+    sections: ["040"]
+  - id: central-powers-occupied-late-sep-1917
+    family: central-powers-occupied
+    land: "As central-powers-occupied-sep-1917, with the bridgehead of Jacobstadt."
+    years: "21 September to 16 October 1917"
+    stands:
+      - { from: "1917-09-21", to: "1917-10-16" }
+    basis: "The bridgehead of Jacobstadt taken on 21 September; the front then follows the Dvina there. The islands are Russian until Ösel is taken."
+    claims: ["050.61", "040.23"]
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["osel-landing"] }
+  - id: central-powers-occupied-osel-1917
+    family: central-powers-occupied
+    land: "As central-powers-occupied-late-sep-1917, with the island of Ösel. Moon and Dagö are Russian."
+    years: "17 to 19 October 1917"
+    stands:
+      - { from: "1917-10-17", to: "1917-10-19" }
+    basis: "By islands: all Ösel in German hands on 16 October; Moon taken on 18 October and Dagö by 20 October are in the next stage."
+    claims: ["040.54", "040.67", "040.69"]
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["moon-sound"] }
+  - id: central-powers-occupied-armistice-1917
+    family: central-powers-occupied
+    land: "As central-powers-occupied-late-sep-1917, with Ösel, Moon and Dagö, and with the line east of Riga drawn back a little to its permanent positions. This is the front of the armistice, from the Gulf of Riga to the Black Sea."
+    years: "20 October 1917 to 23 February 1918"
+    stands:
+      - { from: "1917-10-20", to: "1918-02-08" }
+      - { from: "1918-02-18", to: "1918-02-23" }
+    basis: "By places: the three islands held by 20 October, Riga and Jacobstadt German, the line of the armistice on each side's own wire where the front stood, the Siret and the Danube in Romania. In February it is the line the advance of 18 February set out from. The course between the places is inferred."
+    claims: ["040.70", "050.16", "050.27", "050.29", "050.45", "050.46", "050.61"]
+    reconstruction: true
+    sections: ["050", "060"]
+    pages: { "050": ["the-guns-stop", "the-truce-of-focsani", "the-armistice-of-brest-litovsk"], "060": ["the-railway-war"] }
+  - id: central-powers-occupied-treaty-1918
+    family: central-powers-occupied
+    land: "As central-powers-occupied-armistice-1917, without the land west of the front that the treaty of 9 February gives to Ukraine: the land of Cholm, and Volhynia with Kovel."
+    years: "9 to 17 February 1918"
+    stands:
+      - { from: "1918-02-09", to: "1918-02-17" }
+    basis: "The land of central-powers-occupied-armistice-1917 outside ukraine-treaty-1918. The troops did not leave that land: the page shows the treaty's Ukraine."
+    claims: ["050.53", "050.16"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["peace-for-grain"] }
+  - id: central-powers-occupied-feb-1918
+    family: central-powers-occupied
+    land: "As central-powers-occupied-armistice-1917, with the land the advance reached by 24 February: Livonia and the south-west of Estonia with Leal, Dvinsk, Minsk, Lutsk and Volhynia to Zhitomir. Reval, Narva, Pskov, Gomel and Kiev are not in it."
+    years: "24 to 28 February 1918"
+    stands:
+      - { from: "1918-02-24", to: "1918-02-28" }
+    basis: "By places: Dvinsk and Lutsk on 18 February, Minsk on 21 February, Zhitomir on 24 February, Leal from the islands after 20 February. No source gives a line: the edge between the places is inferred."
+    claims: ["060.6", "060.10", "060.11", "060.12", "060.13", "060.20"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["reval-and-the-ice"] }
+  - id: central-powers-occupied-mar-1918
+    family: central-powers-occupied
+    land: "As central-powers-occupied-feb-1918, with the land reached by 3 March: all Estonia to the edge of Narva, Pskov, Polotsk, Borisov, Gomel, Kiev, and part of Podolia along the railway to Odessa. Bakhmach is not in it."
+    years: "March and April 1918"
+    stands:
+      - { from: "1918-03-01", to: "1918-04-29" }
+    basis: "By places: Reval on 24 or 25 February, Pskov by 28 February, the troops at or before Narva, Polotsk and Borisov, Gomel by 2 March, Kiev between 1 and 3 March, the Austro-Hungarian army in Podolia from the end of February. The edge between them is inferred."
+    claims: ["060.5", "060.6", "060.21", "060.27", "060.28", "060.31", "060.33", "060.44"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["kiev-and-the-peace"] }
+  - id: central-powers-occupied-apr-1918
+    family: central-powers-occupied
+    land: "As central-powers-occupied-mar-1918, with all Ukraine, Bakhmach, Kharkov, Yekaterinoslav, Kherson and Odessa in it, and the Crimea with Sevastopol. Bessarabia and Rostov on the Don are not in it."
+    years: "30 April to early May 1918"
+    stands:
+      - { from: "1918-04-30", to: "1918-05-06" }
+    basis: "By lands: the Central Powers held Ukraine by May, with the Crimea; Kharkov on 8 April, Sevastopol on 30 April or 1 May. Rostov fell on 8 May, after the story's last page. North of Ukraine the edge of March stands. The eastern border of Ukraine is inferred."
+    claims: ["060.42", "060.53", "060.54", "060.55", "060.56", "060.58", "060.59"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["bakhmach-and-ukraine"] }
+  - id: central-powers-occupied-may-1918
+    family: central-powers-occupied
+    land: "As central-powers-occupied-apr-1918, without southern Dobruja, now Bulgarian, and without the strip of the Carpathian passes, now Austro-Hungarian. Wallachia stays occupied, and northern Dobruja to the St George arm of the Danube is held by the Central Powers together."
+    years: "from 7 May 1918"
+    stands:
+      - { from: "1918-05-07" }
+    basis: "The treaty of Bucharest: Dobruja given up to the St George arm, the south to Bulgaria and the rest to the Central Powers together, and troops left in the occupied part of Romania."
+    claims: ["060.58", "060.64", "060.65", "060.68"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["the-peace-of-bucharest"] }
+  - id: russia-1917
+    family: russia
+    land: "Russia as far as the box goes, east of the front: with Finland, Estonia, Livonia, Riga and its bridgehead, the islands, Dvinsk, Minsk, Ukraine, the Crimea and Bessarabia."
+    years: "January to 2 September 1917"
+    stands:
+      - { from: "1917-01", to: "1917-09-02" }
+    basis: "The border of 1914, which no claim gives, less the land of central-powers-occupied-1917."
+    claims: ["010.1", "010.2"]
+    reconstruction: true
+    sections: ["010", "020", "030", "040"]
+  - id: russia-sep-1917
+    family: russia
+    land: "As russia-1917, without Riga and the land to the front before Sigulda and Wenden."
+    years: "3 to 20 September 1917"
+    stands:
+      - { from: "1917-09-03", to: "1917-09-20" }
+    basis: "The land of Russia outside central-powers-occupied-sep-1917."
+    claims: ["040.18", "040.20", "040.23"]
+    reconstruction: true
+    sections: ["040"]
+  - id: russia-late-sep-1917
+    family: russia
+    land: "As russia-sep-1917, without the bridgehead of Jacobstadt; the islands of the Gulf of Riga are Russian."
+    years: "21 September to 16 October 1917"
+    stands:
+      - { from: "1917-09-21", to: "1917-10-16" }
+    basis: "The land of Russia outside central-powers-occupied-late-sep-1917."
+    claims: ["050.61", "040.47"]
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["osel-landing"] }
+  - id: russia-osel-1917
+    family: russia
+    land: "As russia-late-sep-1917, without Ösel; with Moon and Dagö."
+    years: "17 to 19 October 1917"
+    stands:
+      - { from: "1917-10-17", to: "1917-10-19" }
+    basis: "The land of Russia outside central-powers-occupied-osel-1917."
+    claims: ["040.54", "040.67", "040.69"]
+    reconstruction: true
+    sections: ["040"]
+    pages: { "040": ["moon-sound"] }
+  - id: russia-oct-1917
+    family: russia
+    land: "As russia-osel-1917, without Moon and Dagö; still with Finland."
+    years: "20 October to 5 December 1917"
+    stands:
+      - { from: "1917-10-20", to: "1917-12-05" }
+    basis: "The land of Russia outside central-powers-occupied-armistice-1917."
+    claims: ["040.70", "050.16", "050.61"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["the-guns-stop"] }
+  - id: russia-dec-1917
+    family: russia
+    land: "As russia-oct-1917, without Finland; with Ukraine, the Crimea and Bessarabia."
+    years: "6 December 1917 to 8 February 1918"
+    stands:
+      - { from: "1917-12-06", to: "1918-02-08" }
+    basis: "The land of Russia outside central-powers-occupied-armistice-1917 and finland-1917. Ukraine, independent by its own word in January, is drawn apart from its treaty of 9 February."
+    claims: ["050.16", "050.48", "050.61"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["the-truce-of-focsani", "the-armistice-of-brest-litovsk"] }
+  - id: russia-feb-1918
+    family: russia
+    land: "Russia north and east of Ukraine, east of the armistice line, with Livonia, Estonia, Dvinsk, Minsk and Gomel; and the Crimea and Bessarabia. Without Ukraine and Finland."
+    years: "9 to 23 February 1918"
+    stands:
+      - { from: "1918-02-09", to: "1918-02-23" }
+    basis: "The land of Russia outside central-powers-occupied-armistice-1917, ukraine-treaty-1918 and finland-1917. Who held Bessarabia before April no claim says: it stays with Russia."
+    claims: ["050.16", "050.53", "060.69"]
+    reconstruction: true
+    sections: ["050", "060"]
+    pages: { "050": ["peace-for-grain"], "060": ["the-railway-war"] }
+  - id: russia-late-feb-1918
+    family: russia
+    land: "As russia-feb-1918, without the land of central-powers-occupied-feb-1918: Reval, Narva, Pskov and Gomel are Russian, Dvinsk and Minsk are not."
+    years: "24 to 28 February 1918"
+    stands:
+      - { from: "1918-02-24", to: "1918-02-28" }
+    basis: "The land of Russia outside central-powers-occupied-feb-1918."
+    claims: ["060.10", "060.12", "060.20"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["reval-and-the-ice"] }
+  - id: russia-mar-1918
+    family: russia
+    land: "As russia-late-feb-1918, without Estonia, Pskov, Polotsk, Borisov and Gomel; with Narva, Petrograd, the Crimea and Bessarabia."
+    years: "March and April 1918"
+    stands:
+      - { from: "1918-03-01", to: "1918-04-29" }
+    basis: "The land of Russia outside central-powers-occupied-mar-1918 and Ukraine. The line of the treaty of 3 March runs inside the occupied land and no claim gives its course: it is not drawn."
+    claims: ["060.5", "060.27", "060.28", "060.35", "060.37", "060.44"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["kiev-and-the-peace"] }
+  - id: russia-apr-1918
+    family: russia
+    land: "As russia-mar-1918, without the Crimea and Bessarabia; with Rostov on the Don."
+    years: "from 30 April 1918"
+    stands:
+      - { from: "1918-04-30" }
+    basis: "The land of Russia outside central-powers-occupied-apr-1918 and Bessarabia, which joined Romania in April."
+    claims: ["060.56", "060.58", "060.59", "060.69"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["bakhmach-and-ukraine", "the-peace-of-bucharest"] }
+  - id: ukraine-treaty-1918
+    family: ukraine
+    land: "The provinces of Volhynia, Podolia, Kiev, Kherson, Chernigov, Poltava, Kharkov and Yekaterinoslav and the mainland north of the Crimea, from the front and beyond it: in the west with the land of Cholm, to the line of the treaty by Tarnogród, Biłgoraj, Szczebrzeszyn, Krasnystaw, Radzyń, Międzyrzec, Sarnaki, Mielnik, Vysokoye and Pruzhany."
+    years: "9 to 17 February 1918"
+    stands:
+      - { from: "1918-02-09", to: "1918-02-17" }
+    basis: "The western border by the places of the treaty of 9 February, and with Austria-Hungary the border of 1914. No claim gives the north and the east: they are inferred from the lands the Central Powers later held as Ukraine."
+    claims: ["050.53", "050.54", "060.58"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["peace-for-grain"] }
+  - id: ukraine-feb-1918
+    family: ukraine
+    land: "The provinces of Volhynia, Podolia, Kiev, Kherson, Chernigov, Poltava, Kharkov and Yekaterinoslav and the mainland north of the Crimea, as far as they lie east of the front of the armistice, with Lutsk and Zhitomir."
+    years: "18 to 23 February 1918"
+    stands:
+      - { from: "1918-02-18", to: "1918-02-23" }
+    basis: "The land of ukraine-treaty-1918 outside central-powers-occupied-armistice-1917. Whose land it is by the treaty, not who holds each town: the Bolsheviks had driven the Rada out of Kiev."
+    claims: ["050.49", "050.53", "060.11", "060.30"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["the-railway-war"] }
+  - id: ukraine-late-feb-1918
+    family: ukraine
+    land: "As ukraine-feb-1918, without the land to Zhitomir."
+    years: "24 to 28 February 1918"
+    stands:
+      - { from: "1918-02-24", to: "1918-02-28" }
+    basis: "The land of Ukraine outside central-powers-occupied-feb-1918."
+    claims: ["060.11", "060.13"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["reval-and-the-ice"] }
+  - id: ukraine-mar-1918
+    family: ukraine
+    land: "As ukraine-late-feb-1918, without Kiev and part of Podolia; with Bakhmach, Kharkov and Odessa. By the end of April nothing of it is left outside the occupied land."
+    years: "March and April 1918"
+    stands:
+      - { from: "1918-03-01", to: "1918-04-29" }
+    basis: "The land of Ukraine outside central-powers-occupied-mar-1918."
+    claims: ["060.31", "060.33", "060.58"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["kiev-and-the-peace"] }
+  - id: romania-1917
+    family: romania
+    land: "Moldavia west of the Prut, north of the front on the Putna, the Siret and the lower Danube, with Iași and Mărășești."
+    years: "January to July 1917"
+    stands:
+      - { from: "1917-01", to: "1917-07-31" }
+    basis: "The land of Romania outside central-powers-occupied-1917, with the border of 1914 on the Carpathians and the Prut, which no claim gives."
+    claims: ["010.3", "010.4", "050.29"]
+    reconstruction: true
+    sections: ["010", "020", "030"]
+    pages: { "030": ["marasti"] }
+  - id: romania-aug-1917
+    family: romania
+    land: "As romania-1917, with the basin of Soveja and the land to the upper Putna."
+    years: "August to 2 September 1917"
+    stands:
+      - { from: "1917-08-01", to: "1917-09-02" }
+    basis: "The land of Romania outside central-powers-occupied-aug-1917."
+    claims: ["030.14", "030.15", "030.18"]
+    reconstruction: true
+    sections: ["030", "040"]
+    pages: { "030": ["marasesti", "oituz"] }
+  - id: romania-sep-1917
+    family: romania
+    land: "As romania-1917, without Panciu and the ground to the edge of Mărășești; Soveja is lost again."
+    years: "September 1917 to April 1918"
+    stands:
+      - { from: "1917-09-03", to: "1918-04-29" }
+    basis: "The land of Romania outside central-powers-occupied-sep-1917: after September the front in Romania stands still."
+    claims: ["030.38", "030.49", "030.70", "030.80", "050.29"]
+    reconstruction: true
+    sections: ["040", "050", "060"]
+    pages: { "060": ["the-railway-war", "reval-and-the-ice", "kiev-and-the-peace"] }
+  - id: romania-apr-1918
+    family: romania
+    land: "As romania-sep-1917, with Bessarabia to the Dniester."
+    years: "30 April to early May 1918"
+    stands:
+      - { from: "1918-04-30", to: "1918-05-06" }
+    basis: "Bessarabia joined Romania in April 1918; its border on the Dniester is that of the Russian province, which no claim gives."
+    claims: ["060.69"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["bakhmach-and-ukraine"] }
+  - id: romania-may-1918
+    family: romania
+    land: "As romania-apr-1918, without the strip of the Carpathian passes."
+    years: "from 7 May 1918"
+    stands:
+      - { from: "1918-05-07" }
+    basis: "The treaty of Bucharest: the passes go to Austria-Hungary, Bessarabia stays. The strip's course is inferred from its width."
+    claims: ["060.65", "060.66", "060.69"]
+    reconstruction: true
+    sections: ["060"]
+    pages: { "060": ["the-peace-of-bucharest"] }
+notes: |
+  The box: Vienna in the west, Kharkov, the Crimea and the mouth of the Don in the east, Helsinki and Petrograd in the
+  north, the Dobruja in the south.
+  No two zones of one day share land. Each state is drawn without the land an enemy holds, and that land is a zone of
+  central-powers-occupied or russia-occupied. Each family has one zone on any day, so a page takes from each family the
+  stage of its `when`.
+  A battle page shows the front its battle began on, and its routes show the ground won. Three pages show another day:
+  bakhmach-and-ukraine takes the stages of 30 April (occupied, russia, romania), since it tells the whole occupation, and
+  has no zone of ukraine; kiev-and-the-peace the land reached by 3 March; kalush the front of 6 July.
+  Riga: the page `riga` and the phase of 1 September take the stages of August (central-powers-occupied-aug-1917,
+  russia-1917, romania-aug-1917); the phase of 2 to 3 September takes the same, or those of September where it shows Riga
+  taken: always the occupied and the russian zone of the same stage. austria-hungary-aug-1917 stands beside all of them.
+  The lands the Central Powers demand in January 1918 (050.37, 050.43) are the Russian part of
+  central-powers-occupied-armistice-1917: no zone of their own.
+  Lithuania, Poland, Courland and Estonia have no family: they lie under occupation, and Estonia's independence of
+  24 February was not recognised by the Germans, who came in within a day.
+  Serbia lies in the corner of the box, outside this front, and is left undrawn, as in ww1-east-1914-1916. So are Sweden,
+  Denmark, Italy, Montenegro and Albania.
+  Colours of the states are those of ww1-east-1914-1916. New here: ukraine, finland, czechoslovak.
+read:
+  "010": "edbdec64db4b32b0b539db07ff5714e1ae6adaf8150822d5a68ee4989764f3c5"
+  "020": "8383beec8705c3263290bd131bd779e87b0474e2f8f23be27e8d4737edb15584"
+  "030": "bc95a4a7f4e8bea8bf0e3dae202dd2f36a9dc81efad6b2b0ae31e490a350a037"
+  "040": "55745ce55f0d01c5e4914770046d028dbb54655d70100b3020d3f4fb3fdb2f65"
+  "050": "68e76bbf418873a8ed3f66d3cad3244702511a679bcacf503262ec75de8c1736"
+  "060": "73bc2af8752a4f8a139877f1b0fdf8a7ee5f3a78c10abea654960bd896eb8e39"

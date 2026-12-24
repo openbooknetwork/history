@@ -1,0 +1,29 @@
+lnglat: [32.83, 51.18]
+name: "Battle of Bakhmach"
+date: "8 – 13 March 1918"
+result: "The Legion holds the junction until its trains are through; the Germans then take the town"
+source: https://en.wikipedia.org/wiki/Battle_of_Bakhmach
+default_language: en
+images: [legion-scouts-bakhmach-1918]
+families:
+  czechoslovak: { color: "#c0392b", color_dark: "#ef6b5b" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Czechoslovak Legion and Bolsheviks"
+    color: czechoslovak
+    commanders: []
+    forces:
+      - name: "Czechoslovak Legion"
+        color: czechoslovak
+        commanders: ["Colonel Červinka", "Stanislav Čeček"]
+        strength: "The 6th and 7th Rifle Regiments, later also the 4th and the 1st Reserve Regiment*"
+        casualties: "45 killed or perhaps 145, about 210 wounded and 41 missing*"
+      - name: "Bolsheviks"
+        color: russia
+        commanders: []
+  - name: "German army"
+    color: germany
+    commanders: []
+    strength: "The 91st and 224th Infantry Divisions*"
+    casualties: "About 300 killed and some hundreds wounded*"

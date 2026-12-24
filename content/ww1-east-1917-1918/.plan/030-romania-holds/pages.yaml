@@ -1,0 +1,53 @@
+- id: marasti
+  title: "The Attack at Mărăști"
+  date: "22 July – 1 August 1917"
+  when: "1917-07-22"
+  until: "1917-08-01"
+  tells: >-
+    The guns of the rebuilt Romanian Second Army under Averescu open on 22 July, and on 24 July its infantry attacks
+    near Mărăști with the Russian Fourth Army on its left, against Gerok's group of Germans and Austro-Hungarians.
+    The Romanians break the front, enter the basin of Soveja and reach the upper Putna, about 20 km forward. The
+    defeat in Galicia makes the Romanian headquarters stop the offensive, and the front settles by 1 August.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11",
+    "030.12", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19", "030.20", "030.21", "030.22",
+    "030.23", "030.25", "030.26"]
+  markers: [marasti-village, soveja, upper-putna]
+  battles:
+    - { id: marasti-1917, phases: false }
+- id: marasesti
+  title: "The Line at Mărășești"
+  date: "6 August – 3 September 1917"
+  when: "1917-08-06"
+  until: "1917-09-03"
+  tells: >-
+    Mackensen sends Eben's German Ninth Army north from Focșani along the Siret, to cut off the armies in southern
+    Moldavia while a second attack comes through the Oituz valley. It breaks into the Russian Fourth Army on 6 August,
+    and the Romanian First Army, under Cristescu and from 12 August Grigorescu, comes in to close the gap. The Germans
+    take Panciu, but on 19 August they are stopped at the edge of Mărășești. The last attack, on 28 August, brings
+    little more, and by 3 September the offensive is over: the Germans have gained some 6 to 12 km, as the counts
+    differ, both sides have lost heavily, and Moldavia stays free.
+  rests_on: ["030.27", "030.28", "030.29", "030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36",
+    "030.37", "030.38", "030.39", "030.40", "030.41", "030.42", "030.43", "030.44", "030.45", "030.46", "030.47",
+    "030.48", "030.49", "030.50", "030.51", "030.52", "030.53", "030.54", "030.55", "030.56"]
+  markers: [focsani, panciu, marasesti-town, siret-crossings]
+  battles:
+    - { id: marasesti-1917, phases: false }
+- id: oituz
+  title: "The Pass of Oituz"
+  date: "8 August – September 1917"
+  when: "1917-08-08"
+  until: "1917-09-11"
+  tells: >-
+    On 8 August Gerok's group attacks down the Oituz valley towards Ocna and Onești, behind Averescu's army. It takes
+    ground near Grozești and the heights of Coșna and Cireșoaia, and Romanian and Russian reserves stop it short of
+    Ocna. Averescu's men give up the basin of Soveja, won in July, in the middle of August. Coșna changes hands until
+    the Germans take the whole height again on 19 August, but the road to the Trotuș valley stays closed. The
+    heavy fighting ends on 22 August; the sources end the battle that day or on 11 September, when a last Romanian and
+    Russian attack on Cireșoaia is broken off. The front in Romania
+    then stands still.
+  rests_on: ["030.3", "030.4", "030.28", "030.55", "030.57", "030.58", "030.59", "030.60", "030.61", "030.62",
+    "030.63", "030.64", "030.65", "030.66", "030.67", "030.68", "030.69", "030.70", "030.71", "030.72", "030.73",
+    "030.74", "030.75", "030.76", "030.77", "030.78", "030.80"]
+  markers: [oituz-pass, grozesti, cosna, ciresoaia, targu-ocna, onesti]
+  battles:
+    - { id: oituz-1917, phases: false }

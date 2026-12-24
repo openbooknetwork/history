@@ -1,0 +1,19 @@
+lnglat: [24.5, 56.83]
+name: "Battle of Riga"
+date: "1 – 3 September 1917"
+result: "German victory: Riga is taken on 3 September, but most of the Russian Twelfth Army escapes"
+source: https://en.wikipedia.org/wiki/Battle_of_Jugla
+default_language: en
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Oskar von Hutier", "Albert von Berrer"]
+    strength: "Eleven infantry and two cavalry divisions; more than 1,100 guns, howitzers and mortars*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Dmitri Parsky", "Vasily Boldyrev"]
+    strength: "Four corps, with 66 guns where the Germans crossed*"
+    casualties: "Some 9,000 taken prisoner, with 81 guns and 200 machine-guns lost*"

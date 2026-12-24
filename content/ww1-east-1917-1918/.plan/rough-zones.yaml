@@ -1,0 +1,569 @@
+# The rough zones of the story: shapes for the plan's check, never for the reader. The map keeper draws anew.
+lines:
+  edge-germany:
+    basis: "The edge of the extent. Germany at 14 E, Saxony to Usedom."
+    sure: sure
+    points: [[14, 50.81], [14, 54.1]]
+  coast-germany:
+    basis: "The Baltic coast, a little offshore, to north of Memel."
+    sure: sure
+    points: [[14, 54.1], [15.3, 54.25], [16.2, 54.4], [16.9, 54.7], [17.9, 54.9], [18.5, 54.85], [18.9, 54.6], [19.4, 54.45], [19.85, 54.75], [19.9, 55.0], [20.4, 55.05], [20.85, 55.3], [21.0, 55.7], [21.06, 55.89]]
+  germany-russia:
+    basis: "The border of 1914, no claim: Memel, Lyck, Soldau, Thorn, Posen and Beuthen German; Mlawa, Kalisz and Czestochowa Russian."
+    sure: fair
+    points: [[21.06, 55.89], [21.35, 55.83], [21.6, 55.5], [22.6, 55.07], [22.85, 54.8], [22.7, 54.5], [22.75, 54.1], [22.45, 53.72], [21.2, 53.32], [19.35, 53.12], [18.75, 52.95], [18.35, 52.6], [17.85, 52.35], [17.75, 52.12], [18.05, 51.75], [18.2, 51.3], [18.85, 50.72], [19.05, 50.4], [19.15, 50.24]]
+  germany-austria:
+    basis: "The border of 1914, no claim: Troppau Austrian, the county of Glatz and Zittau German."
+    sure: fair
+    points: [[19.15, 50.24], [19.05, 49.97], [18.6, 49.9], [18.1, 49.95], [17.75, 50.12], [17.65, 50.28], [17.3, 50.33], [16.9, 50.42], [16.85, 50.2], [16.6, 50.13], [16.25, 50.42], [16.42, 50.6], [16.05, 50.63], [15.4, 50.79], [15.0, 51.0], [14.8, 50.87], [14.45, 51.03], [14.3, 50.88], [14, 50.81]]
+  austria-russia-cracow:
+    basis: "The border of 1914, no claim: north of Cracow, the Vistula to Sandomierz, then to south of Tarnogrod."
+    sure: fair
+    points: [[19.15, 50.24], [19.9, 50.18], [20.3, 50.07], [21.1, 50.35], [21.8, 50.64], [22.45, 50.5], [22.7, 50.3]]
+  austria-russia-bug:
+    basis: "The border of 1914: Belz and Sokal Austrian, Tomaszow Russian."
+    sure: fair
+    points: [[22.7, 50.3], [23.1, 50.35], [23.6, 50.4], [24.5, 50.52], [24.7, 50.42], [24.95, 50.27]]
+  austria-russia-brody:
+    basis: "The border of 1914: just north-east of Brody, to the upper Zbruch."
+    sure: fair
+    points: [[24.95, 50.27], [25.2, 50.12], [25.4, 49.97], [25.8, 49.9], [26.05, 49.75]]
+  austria-russia-zbruch:
+    basis: "The Zbruch, the old border (020.49), by Podwoloczyska and Husiatyn."
+    sure: sure
+    points: [[26.05, 49.75], [26.18, 49.52], [26.2, 49.1], [26.25, 48.9]]
+  austria-russia-lower-zbruch:
+    basis: "The Zbruch to the Dniester (020.49)."
+    sure: sure
+    points: [[26.25, 48.9], [26.42, 48.55]]
+  austria-bessarabia:
+    basis: "The border of 1914 of the Bukovina, from the Dniester to Nowosielitza on the Prut."
+    sure: fair
+    points: [[26.42, 48.55], [26.22, 48.42], [26.27, 48.2]]
+  bukovina-romania-east:
+    basis: "The border of 1914: Sereth, Suczawa and Kimpolung in the Bukovina."
+    sure: fair
+    points: [[26.27, 48.2], [26.12, 47.98], [26.38, 47.8], [26.3, 47.64], [26.05, 47.48], [25.8, 47.38], [25.6, 47.25]]
+  bukovina-romania-west:
+    basis: "The border of 1914 south of Dorna Watra."
+    sure: fair
+    points: [[25.6, 47.25], [25.28, 47.13]]
+  carpathians-north:
+    basis: "The border of 1914 on the Carpathians, by Tulghes, Gyimes and the Oituz; the front there is drawn on it."
+    sure: fair
+    points: [[25.28, 47.13], [25.7, 47.05], [25.8, 46.9], [25.9, 46.7], [26.05, 46.5], [26.3, 46.32], [26.45, 46.22], [26.53, 46.14], [26.5, 46.07]]
+  carpathians-south:
+    basis: "The border of 1914 on the Carpathians, by the Predeal, Red Tower and Vulcan passes to Orsova."
+    sure: fair
+    points: [[26.5, 46.07], [26.4, 45.85], [26.1, 45.6], [25.85, 45.45], [25.55, 45.48], [25.3, 45.4], [25.1, 45.57], [24.7, 45.6], [24.28, 45.55], [23.7, 45.45], [23.3, 45.28], [22.9, 45.22], [22.6, 45.05], [22.48, 44.87], [22.45, 44.7]]
+  strip-north:
+    basis: "The Romanian edge of the strip of 1918: about 5 km from the old border, within the two to ten of 060.66."
+    sure: guess
+    points: [[26.59, 46.09], [26.6, 46.15], [26.5, 46.25], [26.35, 46.36], [26.11, 46.53], [25.97, 46.72], [25.87, 46.92], [25.74, 47.09], [25.6, 47.25]]
+  strip-south:
+    basis: "The Romanian edge of the strip of 1918: about 5 km from the old border, within the two to ten of 060.66."
+    sure: guess
+    points: [[26.59, 46.09], [26.46, 45.82], [26.15, 45.57], [25.87, 45.4], [25.56, 45.43], [25.28, 45.35], [25.07, 45.52], [24.7, 45.55], [24.3, 45.5], [23.73, 45.4], [23.33, 45.23], [22.93, 45.17], [22.66, 45.02], [22.55, 44.86], [22.58, 44.62]]
+  danube-orsova:
+    basis: "The Danube below Orsova, Serbian on the south bank."
+    sure: fair
+    points: [[22.45, 44.7], [22.58, 44.62]]
+  danube-serbia:
+    basis: "The Danube between Serbia and Romania, to the mouth of the Timok."
+    sure: sure
+    points: [[22.58, 44.62], [22.75, 44.55], [22.52, 44.45], [22.66, 44.21]]
+  danube-bulgaria:
+    basis: "The Danube between Bulgaria and Romania."
+    sure: sure
+    points: [[22.66, 44.21], [22.95, 43.88], [23.4, 43.85], [24.1, 43.73], [25.0, 43.7], [25.5, 43.67], [25.97, 43.87], [26.38, 44.03]]
+  danube-dobruja:
+    basis: "The Danube by Turtucaia and Silistra to near Rasova."
+    sure: sure
+    points: [[26.38, 44.03], [26.65, 44.08], [27.25, 44.13], [27.6, 44.22], [27.93, 44.24]]
+  bulgaria-romania-1913:
+    basis: "The border of 1913, no claim: west of Turtucaia to the sea between Varna and Balchik."
+    sure: fair
+    points: [[26.38, 44.03], [26.6, 43.85], [27.05, 43.7], [27.6, 43.57], [28.1, 43.35]]
+  dobruja-cut-1918:
+    basis: "The new line of 1918, north of the old border and south of Constanta: Bulgaria gets the south (060.64), no claim gives its course."
+    sure: guess
+    points: [[27.93, 44.24], [28.3, 44.12], [28.72, 44.06]]
+  coast-dobruja-south:
+    basis: "The Black Sea coast, by Cape Kaliakra and Mangalia."
+    sure: sure
+    points: [[28.1, 43.35], [28.55, 43.33], [28.68, 43.7], [28.72, 44.06]]
+  coast-dobruja-north:
+    basis: "The Black Sea coast by Constanta to the St George mouth."
+    sure: sure
+    points: [[28.72, 44.06], [28.75, 44.35], [29.1, 44.7], [29.65, 44.82]]
+  st-george-arm:
+    basis: "The St George arm of the Danube; before 1918 it is taken as the front too."
+    sure: fair
+    points: [[29.65, 44.82], [29.3, 44.95], [29.0, 45.08], [28.72, 45.22]]
+  danube-isaccea:
+    basis: "The lower Danube (010.3), Reni on the north bank."
+    sure: sure
+    points: [[28.72, 45.22], [28.45, 45.29], [28.22, 45.45]]
+  danube-galati:
+    basis: "The lower Danube at Galati, which the Romanians and Russians kept."
+    sure: sure
+    points: [[28.22, 45.45], [28.02, 45.4]]
+  chilia-arm:
+    basis: "The Chilia arm, the border of 1914 between Romania and Russia."
+    sure: fair
+    points: [[28.72, 45.22], [28.85, 45.31], [29.25, 45.43], [29.6, 45.39], [29.8, 45.25]]
+  coast-delta:
+    basis: "The coast of the Danube delta."
+    sure: sure
+    points: [[29.8, 45.25], [29.8, 45.05], [29.65, 44.82]]
+  coast-bulgaria:
+    basis: "The Black Sea coast by Varna and Burgas."
+    sure: sure
+    points: [[28.1, 43.35], [27.98, 43.1], [27.98, 42.75], [27.9, 42.5]]
+  edge-bulgaria:
+    basis: "The edge of the extent."
+    sure: sure
+    points: [[27.9, 42.5], [22.4, 42.5]]
+  serbia-bulgaria:
+    basis: "The border of 1913: Bosilegrad and Tsaribrod Bulgarian, the Timok at the end."
+    sure: fair
+    points: [[22.4, 42.5], [22.6, 42.8], [22.65, 43.05], [22.95, 43.18], [22.7, 43.42], [22.4, 43.75], [22.4, 44.02], [22.66, 44.21]]
+  austria-serbia:
+    basis: "The border of 1914 with Serbia and Montenegro: the Danube, the Sava, the Drina, the edge of Herzegovina."
+    sure: fair
+    points: [[22.45, 44.7], [21.9, 44.63], [21.4, 44.8], [20.9, 44.75], [20.45, 44.83], [19.9, 44.85], [19.36, 44.89], [19.12, 44.4], [19.5, 44.05], [19.3, 43.6], [18.75, 43.3], [18.45, 42.95], [18.5, 42.65], [18.6, 42.5]]
+  edge-austria-south:
+    basis: "The edge of the extent."
+    sure: sure
+    points: [[18.6, 42.5], [18.3, 42.5]]
+  coast-adriatic:
+    basis: "The Adriatic coast, offshore of the Dalmatian islands."
+    sure: sure
+    points: [[18.3, 42.5], [17.4, 42.6], [16.1, 42.85], [15.0, 43.7], [14.3, 44.3], [14, 44.7]]
+  edge-austria-west:
+    basis: "The edge of the extent."
+    sure: sure
+    points: [[14, 44.7], [14, 50.81]]
+  front-brody:
+    basis: "The winter front: west of Brody, which the Russians held since 1916, to north of Zborov."
+    sure: fair
+    points: [[24.95, 50.27], [24.92, 50.1], [25.05, 49.95], [25.22, 49.74]]
+  front-zborov-winter:
+    basis: "The front of January to 1 July: just east of Zborov and Koniuchy, 8 versts from Brzezany (010.2, 020.12, 020.13)."
+    sure: fair
+    points: [[25.22, 49.74], [25.21, 49.64], [25.1, 49.55], [25.03, 49.47]]
+  front-zborov-july:
+    basis: "The few kilometres won at Zborov and Koniuchy (020.12, 020.13); depth guessed."
+    sure: guess
+    points: [[25.22, 49.74], [25.1, 49.69], [25.0, 49.6], [24.97, 49.52], [25.03, 49.47]]
+  front-brzezany:
+    basis: "South-east of Brzezany, across the Zlota Lipa to the Narajowka (010.9)."
+    sure: fair
+    points: [[25.03, 49.47], [24.97, 49.38], [24.88, 49.32], [24.85, 49.2]]
+  front-stanislau-winter:
+    basis: "East of Halicz, over the Dniester, west of Stanislau, by Solotwina (020.5)."
+    sure: fair
+    points: [[24.85, 49.2], [24.86, 49.09], [24.68, 49.0], [24.6, 48.88], [24.43, 48.7], [24.37, 48.55], [24.45, 48.4]]
+  front-lomnica:
+    basis: "North-west of Halicz, then the Lomnica, Kalush outside (020.30, 020.34, 020.36)."
+    sure: fair
+    points: [[24.85, 49.2], [24.66, 49.17], [24.5, 49.06], [24.42, 48.93], [24.2, 48.8], [24.15, 48.62], [24.45, 48.4]]
+  front-bukovina:
+    basis: "Over the foothills and west of Kimpolung to the edge of the Bukovina; no claim gives a place."
+    sure: guess
+    points: [[24.45, 48.4], [24.7, 48.12], [24.95, 47.85], [25.2, 47.6], [25.45, 47.47], [25.6, 47.25]]
+  front-marasti-winter:
+    basis: "The front before 22 July: the Casin, Marasti held by the Germans, to the Putna."
+    sure: fair
+    points: [[26.5, 46.07], [26.68, 46.11], [26.8, 46.07], [26.93, 45.98], [26.97, 45.9]]
+  front-marasti-august:
+    basis: "The front of 1 August: Soveja and the upper Putna by Lepsa Romanian, 20 km deep (030.14, 030.15, 030.18)."
+    sure: fair
+    points: [[26.5, 46.07], [26.54, 45.98], [26.65, 45.91], [26.8, 45.89], [26.97, 45.9]]
+  front-putna:
+    basis: "The Putna between Focsani and Marasesti (010.3)."
+    sure: fair
+    points: [[26.97, 45.9], [27.1, 45.83], [27.22, 45.8], [27.32, 45.72]]
+  front-oituz-strip:
+    basis: "The first kilometres of the front from the old border, cut where the strip of 1918 ends."
+    sure: guess
+    points: [[26.5, 46.07], [26.59, 46.09]]
+  front-marasesti-september:
+    basis: "After August: Cosna, Soveja and Panciu German, to the west edge of Marasesti (030.38, 030.43, 030.70, 030.72)."
+    sure: fair
+    points: [[26.59, 46.09], [26.65, 46.18], [26.7, 46.08], [26.8, 46.02], [26.95, 45.97], [27.12, 45.96], [27.21, 45.89], [27.23, 45.82], [27.32, 45.72]]
+  front-siret:
+    basis: "The lower Putna and the Siret to its mouth (010.3)."
+    sure: fair
+    points: [[27.32, 45.72], [27.42, 45.6], [27.65, 45.53], [28.02, 45.4]]
+  prut:
+    basis: "The Prut, the border of 1914."
+    sure: sure
+    points: [[26.27, 48.2], [26.8, 48.25], [27.2, 47.8], [27.55, 47.4], [28.25, 46.5], [28.13, 46.0], [28.22, 45.45]]
+  dniester:
+    basis: "The Dniester, the edge of Bessarabia (060.69)."
+    sure: sure
+    points: [[26.42, 48.55], [27.0, 48.5], [27.75, 48.45], [28.3, 48.15], [29.2, 47.25], [29.55, 46.8], [30.5, 46.05]]
+  coast-bessarabia:
+    basis: "The Black Sea coast between the Danube and the Dniester."
+    sure: sure
+    points: [[29.8, 45.25], [29.95, 45.65], [30.5, 46.05]]
+  coast-ukraine-black-sea:
+    basis: "The coast by Odessa and the mouth of the Dnieper to Perekop."
+    sure: sure
+    points: [[30.5, 46.05], [30.85, 46.45], [31.4, 46.5], [32.6, 46.05], [33.6, 46.12]]
+  perekop:
+    basis: "The isthmus of Perekop and the Sivash, the edge of the mainland (060.55)."
+    sure: sure
+    points: [[33.6, 46.12], [34.3, 46.05], [35.0, 46.12]]
+  coast-crimea:
+    basis: "The coast of the Crimea, by Sevastopol and Kerch."
+    sure: sure
+    points: [[33.6, 46.12], [33.4, 45.92], [32.45, 45.4], [33.15, 45.05], [33.3, 44.55], [34.4, 44.4], [35.3, 44.9], [36.45, 45.02], [36.55, 45.4], [35.0, 46.12]]
+  coast-azov-ukraine:
+    basis: "The coast of the Sea of Azov by Berdyansk and Mariupol."
+    sure: sure
+    points: [[35.0, 46.12], [35.4, 46.3], [36.7, 46.65], [37.5, 46.98], [38.2, 47.08]]
+  coast-russia-south:
+    basis: "The coast from Taganrog by the Taman to the edge of the box."
+    sure: sure
+    points: [[38.2, 47.08], [39.2, 47.05], [38.2, 46.75], [37.7, 46.3], [36.68, 45.1], [37.6, 44.6], [39.5, 43.45], [41, 42.95]]
+  edge-east:
+    basis: "The edge of the extent."
+    sure: sure
+    points: [[41, 42.95], [41, 61]]
+  edge-north-russia:
+    basis: "The edge of the extent."
+    sure: sure
+    points: [[41, 61], [31.3, 61]]
+  edge-north-finland:
+    basis: "The edge of the extent."
+    sure: sure
+    points: [[31.3, 61], [20.9, 61]]
+  coast-finland:
+    basis: "The Finnish coast, offshore, with the Aland Islands inside."
+    sure: sure
+    points: [[29.95, 60.13], [29.2, 60.13], [28.6, 60.2], [27.0, 60.05], [25.0, 59.95], [23.9, 59.77], [22.9, 59.68], [20.5, 59.75], [19.2, 60.1], [19.3, 60.5], [20.9, 61]]
+  finland-russia:
+    basis: "The border of the Grand Duchy: Beloostrov, over the Karelian isthmus to Lake Ladoga."
+    sure: fair
+    points: [[29.95, 60.13], [30.2, 60.25], [30.55, 60.45], [31.0, 60.7], [31.15, 60.85], [31.3, 61]]
+  coast-courland:
+    basis: "The coast by Libau and Windau to west of Schlok."
+    sure: sure
+    points: [[21.06, 55.89], [20.9, 56.5], [21.3, 57.3], [21.6, 57.62], [22.6, 57.82], [23.05, 57.35], [23.5, 57.02]]
+  coast-riga:
+    basis: "The Gulf of Riga at Riga."
+    sure: sure
+    points: [[23.5, 57.02], [23.95, 57.1], [24.25, 57.15]]
+  coast-livonia-south:
+    basis: "The gulf north-east of Riga."
+    sure: sure
+    points: [[24.25, 57.15], [24.35, 57.35]]
+  coast-livonia:
+    basis: "The gulf coast by Pernau and Werder to north of Leal."
+    sure: sure
+    points: [[24.35, 57.35], [24.3, 57.9], [24.35, 58.3], [23.7, 58.33], [23.48, 58.55], [23.45, 58.85]]
+  coast-estonia:
+    basis: "The coast by Hapsal and Reval to west of Narva."
+    sure: sure
+    points: [[23.45, 58.85], [23.4, 59.2], [24.0, 59.45], [24.8, 59.65], [26.9, 59.55], [27.95, 59.52]]
+  coast-petrograd:
+    basis: "The coast by Kronstadt and Petrograd."
+    sure: sure
+    points: [[27.95, 59.52], [28.2, 59.8], [29.2, 60.02], [30.15, 59.93], [29.95, 60.13]]
+  front-riga-bridgehead:
+    basis: "The bridgehead west of Riga, Mitau German: how much of it was left is in doubt (040.5)."
+    sure: guess
+    points: [[23.5, 57.02], [23.7, 56.85], [23.95, 56.72], [24.25, 56.7], [24.5, 56.8]]
+  front-dvina-uexkull:
+    basis: "The Dvina by Uexkull (040.4)."
+    sure: sure
+    points: [[24.5, 56.8], [24.75, 56.75]]
+  front-dvina-oger:
+    basis: "The Dvina above Oger."
+    sure: sure
+    points: [[24.75, 56.75], [24.95, 56.67]]
+  front-dvina-friedrichstadt:
+    basis: "The Dvina to 10 versts east of Friedrichstadt (010.2)."
+    sure: sure
+    points: [[24.95, 56.67], [25.25, 56.6]]
+  front-riga-september:
+    basis: "The halt of September: between the gulf and the Dvina, short of Sigulda (040.20, 040.23)."
+    sure: guess
+    points: [[24.35, 57.35], [24.6, 57.22], [24.75, 57.0], [24.95, 56.67]]
+  front-riga-armistice:
+    basis: "The permanent positions east of Riga, drawn back a little (050.61)."
+    sure: guess
+    points: [[24.25, 57.15], [24.5, 57.05], [24.65, 56.9], [24.75, 56.75]]
+  front-jacobstadt-bridgehead:
+    basis: "The bridgehead of Jacobstadt, west of the town; its depth is guessed."
+    sure: guess
+    points: [[25.25, 56.6], [25.4, 56.45], [25.75, 56.33], [26.0, 56.27], [26.17, 56.33]]
+  front-dvina-jacobstadt:
+    basis: "The Dvina at Jacobstadt after 21 September (050.61)."
+    sure: sure
+    points: [[25.25, 56.6], [25.6, 56.57], [25.88, 56.51], [26.17, 56.33]]
+  front-dvinsk-pinsk:
+    basis: "West and south of Dvinsk, Lake Naroch, Smorgon, east of Krevo and Baranovichi (010.2) to Lake Vygonovskoye."
+    sure: fair
+    points: [[26.17, 56.33], [26.3, 55.95], [26.45, 55.65], [26.9, 55.05], [26.75, 54.82], [26.4, 54.5], [26.33, 54.28], [26.15, 53.85], [26.2, 53.2], [25.95, 52.68]]
+  front-pinsk-brody:
+    basis: "East of Pinsk, the Stokhod, west of Lutsk, north-west of Dubno (010.2)."
+    sure: fair
+    points: [[25.95, 52.68], [26.05, 52.4], [26.22, 52.1], [25.7, 51.75], [25.35, 51.35], [24.85, 50.95], [24.8, 50.55], [24.95, 50.27]]
+  ukraine-treaty-west:
+    basis: "The treaty of 9 February by its places, to the lake it calls Vydonovsk, taken as Lake Vygonovskoye (050.53)."
+    sure: sure
+    points: [[22.7, 50.3], [22.7, 50.54], [22.98, 50.71], [23.17, 50.99], [22.95, 51.32], [22.62, 51.78], [22.78, 51.98], [22.89, 52.32], [23.37, 52.38], [23.82, 52.41], [24.46, 52.56], [25.95, 52.68]]
+  ukraine-north-west:
+    basis: "North of Volhynia, through the Pripet marshes: no claim gives it."
+    sure: guess
+    points: [[25.95, 52.68], [26.6, 52.35], [27.2, 52.0], [27.8, 51.65], [28.7, 51.5]]
+  ukraine-north-dnieper:
+    basis: "The north edge of the provinces of Volhynia and Kiev, then Chernigov's, Gomel outside."
+    sure: guess
+    points: [[28.7, 51.5], [29.4, 51.4], [30.55, 51.45], [30.75, 51.95], [31.2, 52.15], [31.5, 52.45]]
+  ukraine-north-east:
+    basis: "The edge of the provinces of Chernigov, Kharkov and Yekaterinoslav, Belgorod and Taganrog outside."
+    sure: guess
+    points: [[31.5, 52.45], [31.65, 52.95], [33.3, 52.95], [34.1, 52.2], [34.2, 51.3], [35.5, 50.5], [36.8, 50.33], [38.2, 49.98], [40.0, 49.6], [39.8, 48.6], [39.2, 48.0], [38.2, 47.08]]
+  advance-february-north:
+    basis: "The advance by 24 February: Leal, Dvinsk and Minsk inside; Reval, Pskov, Polotsk and Borisov outside (060.10, 060.12, 060.20)."
+    sure: guess
+    points: [[23.45, 58.85], [24.2, 58.75], [25.3, 58.3], [26.6, 57.75], [27.3, 57.1], [27.6, 56.4], [27.9, 55.6], [28.2, 54.8], [28.1, 54.2], [27.95, 53.3], [28.2, 52.2], [28.7, 51.5]]
+  advance-february-south:
+    basis: "The advance by 24 February: Lutsk and Zhitomir inside (060.11, 060.13)."
+    sure: guess
+    points: [[28.7, 51.5], [28.9, 51.0], [28.87, 50.25], [28.4, 50.05], [27.2, 49.9], [26.05, 49.75]]
+  advance-march-north:
+    basis: "The advance by 3 March: Reval, Pskov, Polotsk, Borisov and Gomel inside, Narva outside (060.6, 060.21, 060.27, 060.28, 060.44)."
+    sure: guess
+    points: [[27.95, 59.52], [28.0, 59.3], [27.45, 58.8], [27.65, 58.2], [28.3, 58.0], [28.6, 57.75], [28.75, 56.2], [29.1, 55.55], [29.2, 54.8], [29.7, 53.4], [30.8, 52.8], [31.5, 52.45]]
+  advance-march-south:
+    basis: "The advance by 3 March: Kiev inside, and Podolia along the railway towards Odessa (060.31, 060.33)."
+    sure: guess
+    points: [[31.5, 52.45], [31.4, 51.7], [30.95, 50.9], [30.85, 50.2], [29.7, 49.7], [28.9, 49.1], [28.4, 48.75], [27.4, 48.8], [26.25, 48.9]]
+  osel:
+    basis: "The coast of Osel, with the Sworbe peninsula."
+    sure: sure
+    points: [[21.8, 58.3], [21.95, 58.15], [21.95, 57.9], [22.15, 57.88], [22.3, 58.15], [22.7, 58.2], [23.0, 58.33], [23.25, 58.38], [23.25, 58.48], [23.08, 58.56], [23.05, 58.63], [22.75, 58.65], [22.4, 58.65], [22.1, 58.57], [21.85, 58.52], [21.7, 58.42], [21.8, 58.3]]
+  moon:
+    basis: "The coast of Moon."
+    sure: sure
+    points: [[23.12, 58.56], [23.25, 58.52], [23.4, 58.55], [23.42, 58.62], [23.35, 58.7], [23.2, 58.72], [23.1, 58.66], [23.12, 58.56]]
+  dago:
+    basis: "The coast of Dago."
+    sure: sure
+    points: [[22.0, 58.93], [22.35, 58.88], [22.45, 58.7], [22.75, 58.72], [23.05, 58.75], [23.12, 58.9], [23.0, 59.02], [22.75, 59.12], [22.5, 59.12], [22.4, 59.0], [22.0, 58.93]]
+zones:
+  germany-1917:
+    design: "605298aa"
+    parts:
+      - [edge-germany, coast-germany, germany-russia, germany-austria]
+  bulgaria-1917:
+    design: "c7f4eac3"
+    parts:
+      - [danube-bulgaria, bulgaria-romania-1913, coast-bulgaria, edge-bulgaria, serbia-bulgaria]
+  bulgaria-may-1918:
+    design: "46e98895"
+    parts:
+      - [danube-bulgaria, danube-dobruja, dobruja-cut-1918, coast-dobruja-south, coast-bulgaria, edge-bulgaria, serbia-bulgaria]
+  finland-1917:
+    design: "335fb82d"
+    parts:
+      - [coast-finland, edge-north-finland, finland-russia]
+  russia-occupied-1917:
+    design: "15bc05fc"
+    parts:
+      - [front-brody, front-zborov-winter, front-brzezany, front-stanislau-winter, front-bukovina, austria-russia-brody, austria-russia-zbruch, austria-russia-lower-zbruch, austria-bessarabia, bukovina-romania-east]
+  russia-occupied-jul-1917:
+    design: "f5281c07"
+    parts:
+      - [front-brody, front-zborov-july, front-brzezany, front-lomnica, front-bukovina, austria-russia-brody, austria-russia-zbruch, austria-russia-lower-zbruch, austria-bessarabia, bukovina-romania-east]
+  austria-hungary-1917:
+    design: "e9551bd1"
+    parts:
+      - [edge-austria-west, germany-austria, austria-russia-cracow, austria-russia-bug, front-brody, front-zborov-winter, front-brzezany, front-stanislau-winter, front-bukovina, bukovina-romania-west, carpathians-north, carpathians-south, austria-serbia, edge-austria-south, coast-adriatic]
+  austria-hungary-jul-1917:
+    design: "aa20718f"
+    parts:
+      - [edge-austria-west, germany-austria, austria-russia-cracow, austria-russia-bug, front-brody, front-zborov-july, front-brzezany, front-lomnica, front-bukovina, bukovina-romania-west, carpathians-north, carpathians-south, austria-serbia, edge-austria-south, coast-adriatic]
+  austria-hungary-aug-1917:
+    design: "9384c332"
+    parts:
+      - [edge-austria-west, germany-austria, austria-russia-cracow, austria-russia-bug, austria-russia-brody, austria-russia-zbruch, austria-russia-lower-zbruch, austria-bessarabia, bukovina-romania-east, bukovina-romania-west, carpathians-north, carpathians-south, austria-serbia, edge-austria-south, coast-adriatic]
+  austria-hungary-may-1918:
+    design: "169ac1df"
+    parts:
+      - [edge-austria-west, germany-austria, austria-russia-cracow, austria-russia-bug, austria-russia-brody, austria-russia-zbruch, austria-russia-lower-zbruch, austria-bessarabia, bukovina-romania-east, strip-north, strip-south, danube-orsova, austria-serbia, edge-austria-south, coast-adriatic]
+  central-powers-occupied-1917:
+    design: "9e13bed4"
+    parts:
+      - [germany-russia, coast-courland, front-riga-bridgehead, front-dvina-uexkull, front-dvina-oger, front-dvina-friedrichstadt, front-jacobstadt-bridgehead, front-dvinsk-pinsk, front-pinsk-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-putna, front-marasti-winter]
+  central-powers-occupied-aug-1917:
+    design: "cd8b54e9"
+    parts:
+      - [germany-russia, coast-courland, front-riga-bridgehead, front-dvina-uexkull, front-dvina-oger, front-dvina-friedrichstadt, front-jacobstadt-bridgehead, front-dvinsk-pinsk, front-pinsk-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-putna, front-marasti-august]
+  central-powers-occupied-sep-1917:
+    design: "96a7fcf1"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, coast-livonia-south, front-riga-september, front-dvina-friedrichstadt, front-jacobstadt-bridgehead, front-dvinsk-pinsk, front-pinsk-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+  central-powers-occupied-late-sep-1917:
+    design: "8feb5b8e"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, coast-livonia-south, front-riga-september, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, front-pinsk-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+  central-powers-occupied-osel-1917:
+    design: "495b90e5"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, coast-livonia-south, front-riga-september, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, front-pinsk-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+      - [osel]
+  central-powers-occupied-armistice-1917:
+    design: "b6cabc69"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, front-riga-armistice, front-dvina-oger, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, front-pinsk-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+      - [osel]
+      - [moon]
+      - [dago]
+  central-powers-occupied-treaty-1918:
+    design: "3a853c2d"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, front-riga-armistice, front-dvina-oger, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, ukraine-treaty-west, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+      - [osel]
+      - [moon]
+      - [dago]
+  central-powers-occupied-feb-1918:
+    design: "4c344b33"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, coast-livonia-south, coast-livonia, advance-february-north, advance-february-south, austria-russia-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+      - [osel]
+      - [moon]
+      - [dago]
+  central-powers-occupied-mar-1918:
+    design: "70bd8763"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, coast-livonia-south, coast-livonia, coast-estonia, advance-march-north, advance-march-south, austria-russia-zbruch, austria-russia-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+      - [osel]
+      - [moon]
+      - [dago]
+  central-powers-occupied-apr-1918:
+    design: "3d118de9"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, coast-livonia-south, coast-livonia, coast-estonia, advance-march-north, ukraine-north-east, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, dniester, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, austria-russia-bug, austria-russia-cracow]
+      - [carpathians-south, danube-orsova, danube-serbia, danube-bulgaria, bulgaria-romania-1913, coast-dobruja-south, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september, front-oituz-strip]
+      - [osel]
+      - [moon]
+      - [dago]
+  central-powers-occupied-may-1918:
+    design: "b36b9b39"
+    parts:
+      - [germany-russia, coast-courland, coast-riga, coast-livonia-south, coast-livonia, coast-estonia, advance-march-north, ukraine-north-east, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, dniester, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, austria-russia-bug, austria-russia-cracow]
+      - [strip-south, danube-serbia, danube-bulgaria, danube-dobruja, dobruja-cut-1918, coast-dobruja-north, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september]
+      - [osel]
+      - [moon]
+      - [dago]
+  russia-1917:
+    design: "033ab73d"
+    parts:
+      - [coast-riga, coast-livonia-south, coast-livonia, coast-estonia, coast-petrograd, coast-finland, edge-north-finland, edge-north-russia, edge-east, coast-russia-south, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, front-riga-bridgehead, front-dvina-uexkull, front-dvina-oger, front-dvina-friedrichstadt, front-jacobstadt-bridgehead, front-dvinsk-pinsk, front-pinsk-brody]
+      - [osel]
+      - [moon]
+      - [dago]
+  russia-sep-1917:
+    design: "fb516ecc"
+    parts:
+      - [coast-livonia, coast-estonia, coast-petrograd, coast-finland, edge-north-finland, edge-north-russia, edge-east, coast-russia-south, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, front-riga-september, front-dvina-friedrichstadt, front-jacobstadt-bridgehead, front-dvinsk-pinsk, front-pinsk-brody]
+      - [osel]
+      - [moon]
+      - [dago]
+  russia-late-sep-1917:
+    design: "669959ad"
+    parts:
+      - [coast-livonia, coast-estonia, coast-petrograd, coast-finland, edge-north-finland, edge-north-russia, edge-east, coast-russia-south, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, front-riga-september, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, front-pinsk-brody]
+      - [osel]
+      - [moon]
+      - [dago]
+  russia-osel-1917:
+    design: "42be55aa"
+    parts:
+      - [coast-livonia, coast-estonia, coast-petrograd, coast-finland, edge-north-finland, edge-north-russia, edge-east, coast-russia-south, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, front-riga-september, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, front-pinsk-brody]
+      - [moon]
+      - [dago]
+  russia-oct-1917:
+    design: "8da76db8"
+    parts:
+      - [coast-livonia-south, coast-livonia, coast-estonia, coast-petrograd, coast-finland, edge-north-finland, edge-north-russia, edge-east, coast-russia-south, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, front-riga-armistice, front-dvina-oger, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, front-pinsk-brody]
+  russia-dec-1917:
+    design: "cf83d47a"
+    parts:
+      - [coast-livonia-south, coast-livonia, coast-estonia, coast-petrograd, finland-russia, edge-north-russia, edge-east, coast-russia-south, coast-azov-ukraine, coast-crimea, coast-ukraine-black-sea, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, front-riga-armistice, front-dvina-oger, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk, front-pinsk-brody]
+  russia-feb-1918:
+    design: "cfcf2a00"
+    parts:
+      - [coast-livonia-south, coast-livonia, coast-estonia, coast-petrograd, finland-russia, edge-north-russia, edge-east, coast-russia-south, ukraine-north-west, ukraine-north-dnieper, ukraine-north-east, front-riga-armistice, front-dvina-oger, front-dvina-friedrichstadt, front-dvina-jacobstadt, front-dvinsk-pinsk]
+      - [perekop, coast-crimea]
+      - [dniester, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia]
+  russia-late-feb-1918:
+    design: "255cb03a"
+    parts:
+      - [coast-estonia, coast-petrograd, finland-russia, edge-north-russia, edge-east, coast-russia-south, ukraine-north-dnieper, ukraine-north-east, advance-february-north]
+      - [perekop, coast-crimea]
+      - [dniester, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia]
+  russia-mar-1918:
+    design: "eb41df9a"
+    parts:
+      - [coast-petrograd, finland-russia, edge-north-russia, edge-east, coast-russia-south, ukraine-north-east, advance-march-north]
+      - [perekop, coast-crimea]
+      - [dniester, coast-bessarabia, chilia-arm, danube-isaccea, prut, austria-bessarabia]
+  russia-apr-1918:
+    design: "71870c28"
+    parts:
+      - [coast-petrograd, finland-russia, edge-north-russia, edge-east, coast-russia-south, ukraine-north-east, advance-march-north]
+  ukraine-treaty-1918:
+    design: "38dca55c"
+    parts:
+      - [ukraine-north-west, ukraine-north-dnieper, ukraine-north-east, coast-azov-ukraine, perekop, coast-ukraine-black-sea, dniester, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, austria-russia-bug, ukraine-treaty-west]
+  ukraine-feb-1918:
+    design: "bea4da7e"
+    parts:
+      - [ukraine-north-west, ukraine-north-dnieper, ukraine-north-east, coast-azov-ukraine, perekop, coast-ukraine-black-sea, dniester, austria-russia-lower-zbruch, austria-russia-zbruch, austria-russia-brody, front-pinsk-brody]
+  ukraine-late-feb-1918:
+    design: "e8798329"
+    parts:
+      - [ukraine-north-dnieper, ukraine-north-east, coast-azov-ukraine, perekop, coast-ukraine-black-sea, dniester, austria-russia-lower-zbruch, austria-russia-zbruch, advance-february-south]
+  ukraine-mar-1918:
+    design: "69dde518"
+    parts:
+      - [ukraine-north-east, coast-azov-ukraine, perekop, coast-ukraine-black-sea, dniester, austria-russia-lower-zbruch, advance-march-south]
+  romania-1917:
+    design: "72e51824"
+    parts:
+      - [bukovina-romania-east, bukovina-romania-west, carpathians-north, prut, danube-galati, front-siret, front-marasti-winter, front-putna]
+      - [chilia-arm, coast-delta, st-george-arm]
+  romania-aug-1917:
+    design: "be0d4670"
+    parts:
+      - [bukovina-romania-east, bukovina-romania-west, carpathians-north, prut, danube-galati, front-siret, front-marasti-august, front-putna]
+      - [chilia-arm, coast-delta, st-george-arm]
+  romania-sep-1917:
+    design: "09fab3c3"
+    parts:
+      - [bukovina-romania-east, bukovina-romania-west, carpathians-north, prut, danube-galati, front-siret, front-oituz-strip, front-marasesti-september]
+      - [chilia-arm, coast-delta, st-george-arm]
+  romania-apr-1918:
+    design: "4b055e85"
+    parts:
+      - [bukovina-romania-east, bukovina-romania-west, carpathians-north, austria-bessarabia, dniester, coast-bessarabia, coast-delta, st-george-arm, danube-isaccea, danube-galati, front-siret, front-oituz-strip, front-marasesti-september]
+  romania-may-1918:
+    design: "9d92cedb"
+    parts:
+      - [bukovina-romania-east, strip-north, austria-bessarabia, dniester, coast-bessarabia, coast-delta, st-george-arm, danube-isaccea, danube-galati, front-siret, front-marasesti-september]

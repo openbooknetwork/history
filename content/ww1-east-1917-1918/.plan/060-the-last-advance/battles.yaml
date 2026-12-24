@@ -1,0 +1,61 @@
+# battles.yaml of section 060: the battle agents and the fact checker read it. No source read gives where the Russian
+# troops stood in Operation Faustschlag, nor how many they were, so that side has no strength.
+- id: faustschlag-1918
+  page: the-railway-war
+  phases: false
+  name: Operation Faustschlag
+  date: "18 February – 3 March 1918"
+  site: "Dvinsk, the first town taken: the operation ran from the Baltic to Ukraine and has no one field"
+  sides:
+    - name: Central Powers
+      family: germany
+      commanders: []
+      forces:
+        - name: German army
+          family: germany
+          commanders: [Prince Leopold of Bavaria, Max Hoffmann, Günther von Kirchbach, Hermann von Eichhorn,
+            Alexander von Linsingen]
+          strength: "For Ukraine six weak divisions and one cavalry brigade (Dornik and Lieb)"
+          strength_claims: ["060.7"]
+        - name: Austro-Hungarian Second Army
+          family: austria-hungary
+          commanders: [Eduard von Böhm-Ermolli]
+        - name: Ukrainian troops
+          family: ukraine
+          commanders: []
+    - name: Soviet Russia
+      family: russia
+      commanders: [Nikolai Krylenko]
+      casualties: "6,800 officers and 57,000 men taken prisoner, by the German count (German army report)"
+      casualties_claims: ["060.18"]
+  outcome: "Victory of the Central Powers: Russia signs the peace of Brest-Litovsk"
+- id: bakhmach-1918
+  page: bakhmach-and-ukraine
+  phases: false
+  name: Battle of Bakhmach
+  date: "8 – 13 March 1918"
+  site: Bakhmach
+  sides:
+    - name: Czechoslovak Legion and Bolsheviks
+      family: czechoslovak
+      commanders: []
+      forces:
+        - name: Czechoslovak Legion
+          family: czechoslovak
+          commanders: [Colonel Červinka, Stanislav Čeček]
+          strength: "The 6th and 7th Rifle Regiments, later also the 4th and the 1st Reserve Regiment (Šefraná)"
+          strength_claims: ["060.45"]
+          casualties: "45 killed (Šefraná) or perhaps 145 (Vojenský historický ústav), about 210 wounded and 41 missing
+            (Šefraná)"
+          casualties_claims: ["060.49"]
+        - name: Bolsheviks
+          family: russia
+          commanders: []
+    - name: German army
+      family: germany
+      commanders: []
+      strength: "The 91st and 224th Infantry Divisions (Šefraná)"
+      strength_claims: ["060.43"]
+      casualties: "About 300 killed and some hundreds wounded (Vojenský historický ústav)"
+      casualties_claims: ["060.50"]
+  outcome: "The Legion holds the junction until its trains are through; the Germans then take the town"

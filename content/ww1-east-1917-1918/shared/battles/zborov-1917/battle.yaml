@@ -1,0 +1,29 @@
+lnglat: [25.15, 49.6667]
+name: "Battle of Zborov"
+date: "1 – 2 July 1917"
+result: "The Russians and Czechoslovaks break the line, but the advance stops after about 5 km"
+source: https://en.wikipedia.org/wiki/Battle_of_Zborov_(1917)
+default_language: en
+images: [czechoslovak-trench-zborov]
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  czechoslovak: { color: "#c0392b", color_dark: "#ef6b5b" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: "Russia and the Czechoslovaks"
+    color: russia
+    commanders: []
+    forces:
+      - name: "Russian Eleventh Army"
+        color: russia
+        commanders: ["Ivan Erdeli"]
+      - name: "Czechoslovak Rifle Brigade"
+        color: czechoslovak
+        commanders: []
+        strength: "3,530 men*"
+        casualties: "159 dead and 1,000 wounded, or 185 dead and about 800 wounded*"
+  - name: "Austria-Hungary"
+    color: austria-hungary
+    commanders: ["Eduard von Böhm-Ermolli"]
+    strength: "More than 16,000 men in the IX Corps*"
+    casualties: "More than 14,000 prisoners and 31 guns lost to the Eleventh Army*"

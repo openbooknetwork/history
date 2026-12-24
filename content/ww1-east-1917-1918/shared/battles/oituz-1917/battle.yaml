@@ -1,0 +1,32 @@
+lnglat: [26.56, 46.175]
+name: "Battle of Oituz"
+date: "8 August – 22 August or 11 September 1917"
+result: "Coșna and Cireșoaia taken by the Central Powers; no way through to the Trotuș valley"
+source: https://en.wikipedia.org/wiki/Third_Battle_of_Oituz
+default_language: en
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+images: [oituz-valley-1917]
+sides:
+  - name: "Central Powers"
+    color: austria-hungary
+    commanders: ["Friedrich von Gerok"]
+    strength: "24,300 rifles and 243 guns*"
+    forces:
+      - name: "Austro-Hungarian VIII Corps"
+        color: austria-hungary
+        commanders: ["Siegmund von Benigni"]
+      - name: "German 117th Division"
+        color: germany
+  - name: "Romania and Russia"
+    color: romania
+    forces:
+      - name: "Romanian Second Army"
+        color: romania
+        commanders: ["Alexandru Averescu"]
+        casualties: "1,600 taken prisoner on 16 August; 1,450 lost in September, about 160 of them dead*"
+      - name: "Russian troops"
+        color: russia

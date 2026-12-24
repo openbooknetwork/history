@@ -1,0 +1,22 @@
+agent: reader
+task: read-story-acf4e7a7
+round: 2
+fixed: {}        # round 1: texts 050: 1, texts 060: 2
+sent_back: {}    # round 1: maps 030: 1, texts 030: 1, texts 060: 2, images 020: 1, images 040: 1; all six are mended
+plan_faults:
+  - "marasesti and oituz run side by side: the first ends on 3 September, the second starts again on 8 August.
+    Proposed: leave the order, since the opening of oituz gives the reader the link."
+  - "reval-and-the-ice runs on to the fleet's arrival in April 1918, and kiev-and-the-peace starts at 1 March.
+    Proposed: leave it, as no later page has a place for the fleet."
+  - "the-peace-of-bucharest starts at the beginning of March 1918, after bakhmach-and-ukraine has ended on 30 April.
+    Proposed: leave it, as the page needs the notice of 2 March and the peace of Buftea as its cause."
+process:
+  - "The images do not load in a local build: they are linked at assets.openhistorybook.org. They were read from
+    shared/images/ instead, beside their captions."
+  - "read_story.md names cutting a clause and changing a title as wording fixes, but story.fingerprint types a cut
+    clause as story-fact and a section title as fact, so such fixes had to be undone and sent back."
+left_over:
+  - "shared/images/wild-division-1917-08e0c9 is still on the disk, though wild-division-1917-f7a21b has replaced it.
+    Proposed: the image finder of 040 removes the folder."
+  - "howitzers-brzezany-1917 and captured-gun-zborov-1917 are offered in .plan/images/020.yaml, and no page places
+    them. the-guns-open shows one image, of Kerensky. Proposed: leave it, as the page reads well without a second."

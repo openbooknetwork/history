@@ -1,0 +1,60 @@
+- id: the-guns-open
+  title: "The Guns Open in Galicia"
+  date: "29 – 30 June 1917"
+  when: "1917-06-29"
+  until: "1917-06-30"
+  tells: "Kerensky comes to Tarnopol and orders the offensive, and the Russian guns open. The Southwestern Front is
+    to take Lemberg from two sides: the Eleventh Army through Zborov and Złoczów, the Seventh through Brzeżany.
+    Kornilov's Eighth Army stands to the south, around Stanislau, which is already in Russian hands."
+  rests_on: ["020.1", "020.2", "020.3", "020.4", "020.5", "020.6", "020.7", "020.8", "020.9", "020.10", "020.11",
+    "020.62", "020.63"]
+  markers: [tarnopol-july, lemberg-goal, zloczow, brzezany, stanislau]
+  battles: []
+- id: zborov
+  title: "Zborov"
+  date: "1 – 6 July 1917"
+  when: "1917-07-01"
+  until: "1917-07-06"
+  tells: "The infantry attacks on 1 July. The Eleventh Army takes Koniuchy, and on 2 July the Czechoslovak brigade
+    breaks the Austro-Hungarian line at Zborov. The Seventh Army gains little at Brzeżany, and the battle there is over
+    by 3 July. The Eleventh fails in its last attack on 6 July and stops too, a few kilometres from where it began."
+  rests_on: ["020.12", "020.13", "020.14", "020.15", "020.16", "020.17", "020.18", "020.19", "020.20", "020.21",
+    "020.22", "020.23", "020.24", "020.25", "020.62"]
+  markers: [zborov, koniuchy, brzezany-attack]
+  battles: [{ id: zborov-1917, phases: false }]
+- id: kalush
+  title: "Kornilov Takes Kalush"
+  date: "6 – 16 July 1917"
+  when: "1917-07-06"
+  until: "1917-07-16"
+  tells: "Kornilov's Eighth Army attacks from Stanislau on 6 July and breaks the front of the Austro-Hungarian Third
+    Army west of the town on 8 July. It takes Halicz on 10 July and Kalush on 11 July. German reinforcements and the
+    flooded Lomnica stop the army, and it gives Kalush up in the night before 16 July."
+  rests_on: ["020.5", "020.26", "020.27", "020.28", "020.29", "020.30", "020.31", "020.32", "020.33", "020.34",
+    "020.35", "020.36", "020.37", "020.38", "020.63"]
+  markers: [stanislau, halicz, kalush, lomnica]
+  battles: [{ id: kalush-1917, phases: false }]
+- id: tarnopol
+  title: "The Counter-Attack at Tarnopol"
+  date: "19 July – 5 August 1917"
+  when: "1917-07-19"
+  until: "1917-08-05"
+  tells: "The Germans break through near Zborov on 19 July and drive south-east. The Eleventh and Seventh Armies give
+    way, and the Eighth has to follow and leaves Stanislau on 24 July. Tarnopol falls on 25 July and Czernowitz on
+    3 August. The Russians stand again at the old border, on the river Zbrucz, and the fighting ends about 5 August."
+  rests_on: ["020.11", "020.39", "020.40", "020.41", "020.42", "020.43", "020.44", "020.45", "020.46", "020.47",
+    "020.48", "020.49", "020.50", "020.62", "020.64", "020.65", "020.66"]
+  markers: [zborov-break, tarnopol-lost, stanislau-lost, zbrucz, czernowitz-lost]
+  battles: [{ id: tarnopol-1917, phases: false }]
+- id: smorgon-and-dvinsk
+  title: "Smorgon and Dvinsk"
+  date: "21 – 31 July 1917"
+  when: "1917-07-21"
+  until: "1917-07-31"
+  tells: "Two other Russian Fronts attack towards Vilna: the Western near Smorgon and Krevo on 21 July, the Northern
+    near Dvinsk on 23 July. Both break in for a moment and fail, since many of the troops will not go forward.
+    Kornilov, given the Southwestern Front in July, takes command of the whole army at the end of the month. The page
+    closes with what the offensive cost, with the losses as the sources differ on them."
+  rests_on: ["020.51", "020.52", "020.53", "020.54", "020.55", "020.56", "020.57", "020.58", "020.59", "020.61"]
+  markers: [smorgon, krevo, dvinsk-attack, vilna-goal]
+  battles: []

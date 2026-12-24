@@ -1,0 +1,126 @@
+# map.yaml of section 010, the winter front: the cartographer and the map auditor read it. By page id.
+the-front-in-january:
+  bbox: [20.0, 44.0, 33.0, 58.5]
+  zones: [russia-1917, central-powers-occupied-1917, russia-occupied-1917, austria-hungary-1917, germany-1917, romania-1917, bulgaria-1917]
+  markers:
+    riga: { name: Riga, what: "north end of the front, with the Russian Twelfth Army", basis: sourced }
+    pskov: { name: Pskov, what: "headquarters of the Northern Front", basis: sourced }
+    minsk: { name: Minsk, what: "headquarters of the Russian Western Front", basis: sourced }
+    mogilev: { name: Mogilev, what: "the Stavka, with the tsar as supreme commander", basis: sourced }
+    kamenets-podolsk: { name: Kamenets-Podolsk, what: "headquarters of the Southwestern Front", basis: sourced }
+    iasi:
+      name: Iași
+      what: "headquarters of the Romanian Front, and the country where the Romanian army is formed anew"
+      note: "The Romanian army trains anew here, winter 1917"
+      basis: sourced
+    black-sea:
+      name: the Black Sea
+      what: "south end of the front"
+      basis: reconstruction
+      why: "The claims end the front at the Black Sea and name no place on the coast. The marker stands on the water off the mouth of the Danube, since the line ran down the lower Danube (010.1, 010.3)."
+  unmarked:
+    Dvinsk: "a place on the line of the front, which the zones show; the page is at the limit of seven icons"
+    Lake Naroch: "a place on the line of the front, which the zones show"
+    Baranovichi: "a place on the line of the front, which the zones show"
+    Dubno: "a place on the line of the front, which the zones show"
+    Brzeżany: "a place on the line of the front, which the zones show"
+    the Danube: "the map draws the river"
+    the Siret: "the map draws the river"
+    the Putna: "a river of the front line, which the zones show"
+    Galicia: "the zones show it, part Russian and part Austro-Hungarian"
+    Moldavia: "the zone of Romania is this land"
+    Transylvania: "the land behind Archduke Joseph's front, in the zone of Austria-Hungary"
+    the Carpathians: "the relief shows them"
+    the Baltic: "the sea at the frame's top left"
+the-christmas-battles:
+  bbox: [23.2, 56.5, 24.5, 57.15]
+  zones: [russia-1917, central-powers-occupied-1917]
+  routes:
+    - id: latvian-riflemen-tirelis-1917
+      family: russia
+      stations: [Babīte, the Tīrelis bog, Machine-Gun Hill]
+      passage: "Military Heritage Tourism, Christmas Battles World War I: the break into the southern part of the bog, and the turn north on 7 January"
+      basis: reconstruction
+      why: "The page gives the break into the southern part of the bog and the turn north to the hill (010.13, 010.21). The start is inferred: it puts the riflemen's own trenches and hospital in the Babīte district."
+    - id: german-counter-attack-tirelis-1917
+      family: germany
+      stations: [Mitau, the Tīrelis bog]
+      passage: "Austrian official history, vol. 6, p. 87: the attack on the Aa on 23 January; Wikipedia, Christmas Battles, January battles: the fresh divisions in Mitau and the attack across the bog"
+      basis: reconstruction
+      why: "The sources have the attack go for the ground lost in the bog (010.24). That it is drawn from Mitau is inferred from the reinforcements sent there; no source gives the roads."
+  markers:
+    riga: { name: Riga, what: "headquarters of the Russian Twelfth Army", basis: sourced }
+    mitau:
+      name: Mitau
+      what: "the goal of the attack, never reached"
+      note: "Goal of the Russian attack, January 1917"
+      basis: sourced
+    lake-babite: { name: Lake Babīte, what: "north end of the ground of the attack, which ran to Olaini", basis: sourced }
+    tirelis-bog:
+      name: the Tīrelis bog
+      what: "the frozen bog where the Latvian brigades broke through"
+      note: "Latvian brigades break through, 5 January 1917"
+      basis: sourced
+      rank: 1
+    machine-gun-hill:
+      name: Machine-Gun Hill
+      what: "the fortified dune, today Ložmetējkalns, in the dunes north of the bog"
+      note: "Taken by Latvians and Siberians, 7 January 1917"
+      basis: sourced
+      rank: 2
+  unmarked:
+    Olaini: "the other end of the ground of the attack; the text only names it"
+    Kalnciems: "the place the Russians did not go on to attack; the text only names it"
+order-no-1:
+  bbox: [21.5, 52.8, 32.5, 60.6]
+  zones: [russia-1917, central-powers-occupied-1917, russia-occupied-1917, austria-hungary-1917, germany-1917, romania-1917]
+  markers:
+    petrograd-order-1:
+      name: Petrograd
+      what: "where the Soviet issues Order No. 1"
+      note: "The Soviet issues Order No. 1, 14 March 1917"
+      basis: sourced
+    pskov-abdication:
+      name: Pskov
+      what: "headquarters of the Northern Front, where the tsar abdicates"
+      note: "The tsar abdicates, 15 March 1917"
+      basis: sourced
+    mogilev: { name: Mogilev, what: "the Stavka, where Alekseyev becomes supreme commander", basis: sourced }
+    riga: { name: Riga, what: "the Twelfth Army, of the Northern Front", basis: sourced }
+    dvinsk: { name: Dvinsk, what: "the Fifth Army, of the Northern Front", basis: sourced }
+    minsk: { name: Minsk, what: "headquarters of the Russian Western Front", basis: sourced }
+kerensky-calls-for-an-attack:
+  bbox: [21.5, 47.0, 32.5, 60.6]
+  zones: [russia-1917, central-powers-occupied-1917, russia-occupied-1917, austria-hungary-1917, germany-1917, romania-1917, bulgaria-1917]
+  markers:
+    petrograd:
+      name: Petrograd
+      what: "the Provisional Government; Kerensky becomes minister of war"
+      note: "Kerensky becomes minister of war, 18 May 1917"
+      basis: sourced
+    kamenets-podolsk-may:
+      name: Kamenets-Podolsk
+      what: "headquarters of the Southwestern Front, where Kerensky speaks to the soldiers' delegates"
+      note: "Kerensky speaks to soldiers' delegates, May 1917"
+      basis: sourced
+    czernowitz:
+      name: Czernowitz
+      what: "headquarters of the Russian Eighth Army, where a storm battalion is raised"
+      note: "A storm battalion is raised in this army, June 1917"
+      basis: sourced
+    mogilev-brusilov:
+      name: Mogilev
+      what: "the Stavka, which Brusilov takes over from Alekseyev"
+      note: "Brusilov takes the supreme command, June 1917"
+      basis: sourced
+    lemberg:
+      name: Lemberg
+      what: "the goal of the main attack"
+      note: "Goal of the main attack planned for the summer"
+      basis: sourced
+  unmarked:
+    Odessa: "a stop of Kerensky's tour that the text only passes through"
+    Sevastopol: "a stop of Kerensky's tour that the text only passes through"
+    Kiev: "a stop of Kerensky's tour that the text only passes through"
+    Galicia: "the zones show it, part Russian and part Austro-Hungarian"
+    Chantilly: "the place in France where the Allies had agreed on the offensive, off the frame"

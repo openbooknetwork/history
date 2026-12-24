@@ -1,0 +1,146 @@
+# map.yaml of section 030, Romania holds: the cartographer and the map auditor read it. By page id.
+marasti:
+  bbox: [26.3, 45.7, 27.4, 46.3]
+  zones: [central-powers-occupied-1917, romania-1917, austria-hungary-jul-1917]
+  routes:
+    - id: romanian-second-army-marasti-1917
+      family: romania
+      stations: ["Mărăști", "Soveja", "the Putna"]
+      passage: "Austrian official history, vol. 6, p. 351 (Mărăști) and p. 353 to 356 (Soveja, the fork of the Lepșa and the Putna); Averescu's diary, 13 and 14 July 1917 in the old style"
+      basis: sourced
+  markers:
+    marasti-village:
+      name: "Mărăști"
+      what: "the fortified village the Romanian 3rd Division took on the morning of 24 July; the card stands on it"
+      note: "Taken by the Romanians, 24 July 1917"
+      basis: sourced
+    soveja:
+      name: "Soveja"
+      what: "the village of the basin behind the broken front, entered on 26 July"
+      note: "Romanian troops enter, 26 July 1917"
+      basis: sourced
+    upper-putna:
+      name: "the Putna"
+      what: "the upper river, by Tulnici and the mouth of the Lepșa, where the advance ended"
+      note: "Reached by the Romanians, 26 and 27 July 1917"
+      basis: sourced
+  unmarked:
+    "Momâia": "the hill the Russians beside Averescu took on 24 July; no source read gives its place"
+    "Măgura Cașinului": "the height of the last assaults; the text names it as the goal not surely reached"
+    "Nămoloasa": "where the First Army's attack was given up; not the page's event, and out of the frame"
+    "the Siret": "named only with Nămoloasa; the next page marks it"
+    "Galicia": "named for the Russian defeat that stops the offensive; far outside the frame"
+    "the Bukovina": "named for the Russian defeat that stops the offensive; far outside the frame"
+    "Moldavia": "the land the army was rebuilt in; the zone shows it"
+marasesti:
+  bbox: [26.7, 45.6, 27.6, 46.1]
+  zones: [central-powers-occupied-aug-1917, romania-aug-1917]
+  routes:
+    - id: german-ninth-army-marasesti-1917
+      family: germany
+      stations: ["Focșani", "Mărășești"]
+      passage: "Austrian official history, vol. 6, p. 360 (the reserves gathered at Focșani, the attack along the west bank of the Siret), p. 367 to 372 and 388"
+      basis: sourced
+    - id: alpine-corps-panciu-1917
+      family: germany
+      stations: ["Focșani", "Panciu", "Muncelu"]
+      passage: "Austrian official history, vol. 6, p. 370 (gathered north-west of Focșani), p. 373 (Panciu, 12 August) and p. 393 (the attack at Muncelu and Irești, 28 August)"
+      basis: reconstruction
+      why: "The history gives the three places and the days, not the roads between them. It does not say that Muncelu itself was taken, so the line ends just short of the village."
+    - id: romanian-first-army-marasesti-1917
+      family: romania
+      stations: ["the Siret", "Mărășești"]
+      passage: "Austrian official history, vol. 6, p. 368: Romanian troops cross to the west bank and close the line by the evening of 6 August"
+      basis: reconstruction
+      why: "The history has them cross from the east bank of the Siret to the line south of Mărășești, and names no crossing. The line is drawn from the river east of the town."
+  markers:
+    focsani:
+      name: "Focșani"
+      what: "where the German Ninth Army gathered and set out"
+      note: "The German attack starts here, 6 August 1917"
+      basis: sourced
+    panciu:
+      name: "Panciu"
+      what: "taken from the Russians by the Alpine Corps"
+      note: "Taken by the Germans, 12 August 1917"
+      basis: sourced
+    marasesti-town:
+      name: "Mărășești"
+      what: "the town the Germans never took; the card stands on it"
+      note: "The Germans are stopped at its edge, 19 August 1917"
+      basis: sourced
+    siret-crossings:
+      name: "the Siret"
+      what: "the river east of the town: bridges burnt on 6 August, the last one blown up on 15 August"
+      note: "The Germans never get across, August 1917"
+      basis: reconstruction
+      why: "The Austrian official history (p. 367 and 385) puts the bridges on the Siret beside the field and by the mouth of the Șușița; the marker stands on the river east of Mărășești."
+  unmarked:
+    "Nămoloasa": "named as the crossing Mackensen first planned; the attack did not go there"
+    "Muncelu": "one of the two villages of the last attack; the route points to it"
+    "Irești": "the other village of the last attack, beside Muncelu"
+    "Oituz": "where the second attack comes from; the next page marks it"
+    "Ocna": "the goal of the second attack; the next page marks it"
+    "Moldavia": "the land that stays free; the zone shows it"
+    "the Prut": "named only for the first plan; east of the frame"
+    "the Isonzo": "named for the troops Germany needs in Italy; far outside the frame"
+oituz:
+  bbox: [26.3, 46.05, 26.95, 46.4]
+  zones: [central-powers-occupied-aug-1917, romania-aug-1917, austria-hungary-aug-1917]
+  routes:
+    - id: benigni-corps-oituz-1917
+      family: austria-hungary
+      stations: ["Oituz", "Grozești"]
+      passage: "Austrian official history, vol. 6, p. 375 to 380: the attack of the VIII Corps along the pass road, 8 to 11 August"
+      basis: sourced
+    - id: german-117th-division-cosna-1917
+      family: germany
+      stations: ["Oituz", "Coșna"]
+      passage: "Austrian official history, vol. 6, p. 375 to 379 (the ridge north of the valley, Coșna on 11 August) and p. 389 (Coșna again on 19 August)"
+      basis: sourced
+    - id: romanian-reserves-oituz-1917
+      family: romania
+      stations: ["Onești", "Grozești"]
+      passage: "Austrian official history, vol. 6, p. 377 to 380: reserves drawn to Onești, and others sent against Grozești on 11 August"
+      basis: reconstruction
+      why: "The history has reserves gathered at Onești on 9 August and fresh troops drive the Honvéd out of Grozești on 11 August. That they came by Onești is inferred from the two."
+  markers:
+    oituz-pass:
+      name: "Oituz"
+      what: "the pass road at the old border, where the attack set out"
+      note: "The attack comes down the pass road, 8 August 1917"
+      basis: reconstruction
+      why: "The Austrian official history gives the pass road and the villages on it, and no point for the start. The marker stands on the road at the old border."
+    grozesti:
+      name: "Grozești"
+      what: "the village at the mouth of the narrows, entered and lost by the Honvéd"
+      note: "Honvéd troops driven out again, 11 August 1917"
+      basis: sourced
+    cosna:
+      name: "Coșna"
+      what: "the height north of the valley: German on 11 August, Romanian on 13 August, German from 19 August"
+      note: "Taken by the Germans for good, 19 August 1917"
+      basis: sourced
+      rank: 2
+    ciresoaia:
+      name: "Cireșoaia"
+      what: "the height the Honvéd took on 11 August and held that month; the German 225th Division held it in September"
+      note: "Taken by Honvéd troops, 11 August 1917"
+      basis: sourced
+    targu-ocna:
+      name: "Ocna"
+      what: "the town on the railway in the Trotuș valley, the goal the attackers saw and did not reach"
+      note: "In sight of the attackers, 11 August 1917"
+      basis: sourced
+    onesti:
+      name: "Onești"
+      what: "the second goal of the attack, and the place the Romanian reserves came through"
+      note: "The goal the attackers never reach, August 1917"
+      basis: sourced
+  unmarked:
+    "Soveja": "given up in the night to 14 August; it lies south of the frame, and marasti marks it"
+    "Panciu": "named for the Russian retreat beside Averescu; marasesti marks it"
+    "Mărășești": "named for the attack two days before; marasesti marks it"
+    "Mărăști": "named for the ground won in July; marasti marks it"
+    "the Trotuș": "the river of the valley; Ocna and Onești stand on it"
+    "Moldavia": "the land that stays free; the zone shows it"

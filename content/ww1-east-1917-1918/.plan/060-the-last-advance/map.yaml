@@ -1,0 +1,296 @@
+# map.yaml of section 060: the cartographer and the map auditor read it. By page id. The point of a marker is the
+# "about N E" of its `what`. "GR" and a date is the German army report of that day, .references/stahlgewitter.com-*.txt.
+the-railway-war:
+  bbox: [23.2, 49.6, 30.2, 57.6]
+  zones: [germany-1917, austria-hungary-aug-1917, central-powers-occupied-armistice-1917, russia-feb-1918, ukraine-feb-1918,
+    romania-sep-1917, finland-1917]
+  routes:
+    - id: livonia-february-1918
+      family: germany
+      stations: [Riga, Wenden]
+      passage: "GR 19 February 1918, the advance from Riga to south of Lutsk; GR 21 February 1918, Wenden passed"
+      basis: sourced
+      why: "The northern group. Its troops went on into Estonia (060.6), and no route shows that."
+    - id: volhynia-february-1918
+      family: germany
+      stations: [Kovel, Lutsk, Zhitomir]
+      passage: "Proceedings of the Brest-Litovsk Peace Conference, note to no. 79, the advance from Kovel; GR 19 and
+        25 February 1918, Lutsk and Zhitomir"
+      basis: sourced
+      why: "The southern group, Linsingen's. The sources give the three towns, and the line between them follows the
+        railway where the cartographer can."
+  markers:
+    dvinsk-falls:
+      name: Dvinsk
+      what: "taken on the first day, with its bridges whole; about 55.87 N 26.52 E. It waits under the battle card"
+      note: "The Germans take it on the first day, 18 February 1918"
+      basis: sourced
+      why: "060.10"
+    minsk-falls:
+      name: Minsk
+      what: "taken by the central group; about 53.90 N 27.56 E"
+      note: "German troops enter on 21 February 1918"
+      basis: sourced
+      why: "060.12"
+    lutsk-falls:
+      name: Lutsk
+      what: "taken without a fight; about 50.75 N 25.33 E"
+      note: "Taken without a fight on 18 February 1918"
+      basis: sourced
+      why: "060.11"
+    zhitomir-falls:
+      name: Zhitomir
+      what: "where the German advance troops meet Ukrainian troops; about 50.25 N 28.66 E"
+      note: "The Germans meet Ukrainian troops here, 24 February 1918"
+      basis: sourced
+      why: "060.13"
+  unmarked:
+    Brest-Litovsk: "where the notice was given; a name in the text, and the marker of a later page"
+    the Dvina: "the river the map shows, at Dvinsk"
+    Livonia: "where the northern group goes in; its route shows it"
+    the Baltic: "the sea at the north end of the advance; the map shows it"
+    the central group's road to Minsk: "no source read says from where it set out, so no route is drawn: Dvinsk and
+      Minsk mark the group"
+reval-and-the-ice:
+  bbox: [22.3, 55.7, 31.0, 60.6]
+  zones: [finland-1917, central-powers-occupied-feb-1918, russia-late-feb-1918, germany-1917, ukraine-late-feb-1918]
+  routes:
+    - id: dvinsk-pskov-1918
+      family: germany
+      stations: [Dvinsk, Pskov]
+      passage: "GR 3 March 1918, the armies of Kirchbach and Eichhorn by Dvinsk and Minsk to Pskov"
+      basis: sourced
+      why: "The report names both towns and no place between them."
+    - id: moon-reval-1918
+      family: germany
+      stations: [Moon, Leal, Reval]
+      passage: "GR 21 February 1918, from Moon over the frozen sound to Leal; GR 26 February 1918, the troops that
+        crossed Moon Sound take Reval"
+      basis: sourced
+    - id: fleet-reval-helsinki-1918
+      family: russia
+      stations: [Reval, Helsinki]
+      passage: "Trotsky, How the Revolution Armed, vol. 1, note 49; Wikipedia, Ice Cruise of the Baltic Fleet, Operation"
+      basis: sourced
+      why: "The way on from Helsinki to Kronstadt is not drawn: the ships went it in April, after the days of this page."
+  markers:
+    reval-falls:
+      name: Reval
+      what: "the naval base the Russian ships leave and the Germans enter; about 59.44 N 24.75 E"
+      note: "The Russian ships leave and the Germans come in, February 1918"
+      basis: sourced
+      why: "060.21, 060.23. The day is in doubt, 24 or 25 February, so the note gives the month."
+    helsinki-fleet:
+      name: Helsinki
+      what: "where the ships from Reval go; about 60.17 N 24.94 E"
+      note: "The ships from Reval gather here, February 1918"
+      basis: sourced
+      why: "060.23"
+    kronstadt-fleet:
+      name: Kronstadt
+      what: "the base by Petrograd the fleet is ordered to; about 60.00 N 29.77 E"
+      note: "The fleet is ordered here on 19 February 1918"
+      basis: sourced
+      why: "060.24"
+    pskov-falls:
+      name: Pskov
+      what: "where the Russians resist; about 57.82 N 28.33 E"
+      note: "Taken after fighting, late February 1918"
+      basis: sourced
+      why: "060.27. The day is in doubt, 25 or 28 February."
+    narva-reached:
+      name: Narva
+      what: "the farthest point on the road to Petrograd; about 59.38 N 28.19 E"
+      note: "The Germans reach the town about the end of February 1918"
+      basis: sourced
+      why: "060.28. Whether it fell by 28 February is in doubt, and the zones leave it Russian."
+  unmarked:
+    Dvinsk: "where the route to Pskov starts; marked on the page before"
+    Minsk: "taken on the page before; named only"
+    Livonia: "occupied as the page opens; the zone shows it"
+    Estonia: "the land the route from Moon crosses; no state of its own on the map"
+    Leal: "a station of the route from Moon"
+    Moon: "where the troops over the ice set out; a station of the route"
+    Petrograd: "the capital the advance threatens; Kronstadt stands beside it"
+    Moscow: "where the government goes in March; outside the frame"
+    Hanko: "where the Germans land in April; named for the fleet's later voyage alone"
+kiev-and-the-peace:
+  bbox: [20.5, 47.8, 32.5, 59.8]
+  zones: [germany-1917, austria-hungary-aug-1917, central-powers-occupied-mar-1918, russia-mar-1918, ukraine-mar-1918,
+    romania-sep-1917, finland-1917, bulgaria-1917]
+  routes:
+    - id: zhitomir-kiev-1918
+      family: germany
+      stations: [Lutsk, Zhitomir, Kiev]
+      passage: "GR 19 February, 25 February and 3 March 1918; Lieb and Dornik, chapter 3a, the advance by railway to Kiev"
+      basis: sourced
+    - id: podolia-1918
+      family: austria-hungary
+      stations: [Czernowitz, Kamenets-Podolsk]
+      passage: "Austro-Hungarian army report of 2 March 1918, Kamenets-Podolsk taken; Lieb and Dornik, chapter 3a, from
+        the borders of Galicia and the Bukovina into Podolia"
+      basis: reconstruction
+      why: "The sources give the Bukovina's border as one start and Kamenets-Podolsk as a town reached. Czernowitz stands
+        for the start, as the chief town of the Bukovina."
+  markers:
+    kiev-falls:
+      name: Kiev
+      what: "the Ukrainian capital, taken by Germans and Ukrainians; about 50.45 N 30.52 E"
+      note: "Germans and Ukrainians take the city, early March 1918"
+      basis: sourced
+      why: "060.31, 060.32. The day is in doubt, 1 to 3 March."
+    brest-litovsk-peace:
+      name: Brest-Litovsk
+      what: "where Russia signs the peace; about 52.10 N 23.70 E"
+      note: "Russia signs the peace on 3 March 1918"
+      basis: sourced
+      why: "060.34"
+  unmarked:
+    the line of the treaty: "no claim gives its course, so it is not drawn"
+    Poland: "among the lands west of the treaty's line; occupied on the map"
+    Lithuania: "as Poland"
+    Courland: "as Poland"
+    Estonia: "land the Russian troops must leave; occupied on the map"
+    Livonia: "as Estonia"
+    Finland: "land the Russian troops must leave; its zone shows it"
+    Kars: "in the Caucasus, far outside the map"
+    Ardahan: "as Kars"
+    Batum: "as Kars"
+    Odessa: "the end of the railway the Austro-Hungarian army follows; marked on the next page"
+    Podolia: "where the Austro-Hungarian army goes in; the route shows it"
+    Orel: "where the Stavka goes; outside the frame"
+bakhmach-and-ukraine:
+  bbox: [28.8, 44.3, 37.2, 52.8]
+  zones: [central-powers-occupied-apr-1918, russia-apr-1918, romania-apr-1918, austria-hungary-aug-1917, bulgaria-1917]
+  bare:
+    ukraine-mar-1918: "The page tells the whole occupation and shows the land as it was on 30 April, as the map design
+      has it: by then no part of Ukraine lay outside the occupied land."
+  routes:
+    - id: gomel-bakhmach-1918
+      family: germany
+      stations: [Gomel, Doch, Bakhmach]
+      passage: "Šefraná, Bachmač, the 224th Infantry Division from Gomel; Czech Ministry of Foreign Affairs, the bridge
+        over the Desna; Wikipedia, Battle of Bakhmach, Doch"
+      basis: reconstruction
+      why: "Gomel and Bakhmach are given for the division. Doch is put between them because the bridge there was fought
+        for and lies on the way."
+    - id: kiev-bakhmach-1918
+      family: germany
+      stations: [Kiev, Bakhmach]
+      passage: "Šefraná, Bachmač, the 91st Infantry Division from Kiev; GR 15 March 1918"
+      basis: sourced
+    - id: kiev-kharkov-1918
+      family: germany
+      stations: [Kiev, Kharkov]
+      passage: "Lieb and Dornik, chapter 3a, the I Corps of the centre towards Kharkov; GR 10 April 1918"
+      basis: reconstruction
+      why: "The sources give Kiev as the base and Kharkov as the goal, and no road for the corps that the names of this
+        story hold. The line joins the two."
+    - id: odessa-sevastopol-1918
+      family: germany
+      stations: [Odessa, Kherson, Perekop, Sevastopol]
+      passage: "Lieb and Dornik, chapter 3a, the 52nd Corps from Romania to the ports of the Black Sea, at Kherson, at
+        Perekop and at Sevastopol"
+      basis: reconstruction
+      why: "The chapter has the corps, or troops of it, at each of the four places; that it went from one to the next in
+        this order is inferred from their days."
+    - id: podolia-odessa-1918
+      family: austria-hungary
+      stations: [Kamenets-Podolsk, Odessa]
+      passage: "Austro-Hungarian army report of 2 March 1918; Lieb and Dornik, chapter 3a, and Rauchensteiner, The 'Bread
+        Peace', the advance along the railway to Odessa"
+      basis: reconstruction
+      why: "Both ends are given. The army went by the railway, whose stations the names of this story do not hold. The
+        start lies west of the frame."
+    - id: legion-konotop-1918
+      family: czechoslovak
+      stations: [Bakhmach, Konotop]
+      passage: "Vojenský historický ústav, Ruské legie v bitvě u Bachmače, the trains towards Konotop"
+      basis: sourced
+  markers:
+    bakhmach:
+      name: Bakhmach
+      what: "the railway junction the Legion holds; about 51.18 N 32.83 E. It waits under the battle card"
+      note: "The Legion holds the junction, 8 to 13 March 1918"
+      basis: sourced
+      why: "060.42"
+    gomel-march:
+      name: Gomel
+      what: "where the German division from the north sets out; about 52.43 N 31.00 E"
+      note: "One German division comes from here, March 1918"
+      basis: sourced
+      why: "060.43, 060.44"
+    odessa-falls:
+      name: Odessa
+      what: "the port German and Austro-Hungarian troops take; about 46.48 N 30.73 E"
+      note: "Taken in the middle of March 1918"
+      basis: sourced
+      why: "060.53. The day is in doubt, 12, 13 or 14 March."
+    kharkov-falls:
+      name: Kharkov
+      what: "taken after a fight; about 49.99 N 36.23 E"
+      note: "The Germans take it after a fight, 8 April 1918"
+      basis: sourced
+      why: "060.54"
+    perekop:
+      name: Perekop
+      what: "the isthmus that leads into the Crimea; about 46.16 N 33.69 E"
+      note: "The Germans break through, 17 to 19 April 1918"
+      basis: sourced
+      why: "060.55"
+    sevastopol-falls:
+      name: Sevastopol
+      what: "the base of the Russian Black Sea Fleet; about 44.61 N 33.52 E"
+      note: "In German hands at the end of April 1918"
+      basis: sourced
+      why: "060.56. The day is in doubt, 30 April or 1 May."
+  unmarked:
+    Kiev: "where the other German division sets out; a station of two routes, marked on the page before. An eighth icon
+      would be one too many"
+    Doch: "the bridge over the Desna; a station of the route from Gomel"
+    the Desna: "the river of the bridge at Doch"
+    the Crimea: "Perekop and Sevastopol mark it"
+    the Black Sea: "the sea the map shows"
+    Vladivostok: "the Legion's far goal, outside the map"
+    Konotop: "where the Legion's trains go; a station of its route"
+    Rostov on the Don: "where the campaign ends on 8 May; outside the frame and after the last page"
+    Novorossiysk: "where part of the Black Sea Fleet goes; outside the frame"
+the-peace-of-bucharest:
+  bbox: [22.3, 43.4, 30.6, 48.5]
+  zones: [austria-hungary-may-1918, bulgaria-may-1918, central-powers-occupied-may-1918, romania-may-1918]
+  markers:
+    bucharest-peace:
+      name: Bucharest
+      what: "where Romania signs, a town under occupation; about 44.43 N 26.10 E"
+      note: "Romania signs the peace on 7 May 1918"
+      basis: sourced
+      why: "060.62"
+    dobruja-ceded:
+      name: Dobruja
+      what: "the land given up as far as the St George arm; about 44.60 N 28.30 E, the middle of the land"
+      note: "Romania gives it up by the treaty of 7 May 1918"
+      basis: sourced
+      why: "060.64"
+    carpathian-passes-ceded:
+      name: the Carpathians
+      what: "the strip of the passes that goes to Austria-Hungary; about 45.45 N 25.55 E, on the old border south of
+        Transylvania"
+      note: "The passes go to Austria-Hungary, 7 May 1918"
+      basis: reconstruction
+      why: "060.65 and 060.66 give the passes and the width of the strip, and name no pass. The point stands for the whole
+        strip and is put on the old border."
+    moldavia-may:
+      name: Moldavia
+      what: "the land the king kept; about 47.16 N 27.59 E, at Iași"
+      note: "Eight small divisions stay here after 7 May 1918"
+      basis: sourced
+      why: "060.67. The point is Iași, the seat of the king and the government."
+  unmarked:
+    the St George arm: "the edge of the land given up; the edge of the occupied zone shows it"
+    the Danube: "the river the map shows"
+    Riga: "the north end of the front that is gone; outside the frame"
+    the Black Sea: "the sea the map shows"
+    Buftea: "where the first peace was signed on 5 March; a few kilometres from Bucharest"
+    Constanța: "the port of the trade route Romania keeps; named only"
+    Bessarabia: "kept by Romania; the zone shows it"
+    Focșani: "the truce that was ended on 2 March; an earlier section marks it"

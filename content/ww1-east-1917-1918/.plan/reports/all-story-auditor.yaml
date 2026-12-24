@@ -1,0 +1,40 @@
+agent: story-auditor
+task: audit-story-f7209041
+round: 1
+fixed:
+  texts 060: 2   # one picture shown twice on a page: the-railway-war, bakhmach-and-ukraine
+sent_back: {}
+plan_faults:
+  - file: .plan/040-riga-and-the-islands/battles/riga-1917.yaml
+    wrong: "The card's strength gives Hoffmann's eleven infantry and two cavalry divisions alone, as a settled figure.
+      Claim 040.9 is disputed: the Wikipedia article has eight infantry and two cavalry divisions."
+    source: "claim 040.9; .references/kpbc.umk.pl-Content-270168-Magazyn-386-03.txt, lines 5738 to 5739"
+    proposed: "Eight or eleven infantry divisions and two of cavalry, with both givers in the note of page riga."
+  - file: .plan/040-riga-and-the-islands/battles/riga-1917.yaml
+    wrong: "The card's losses give Denikin's 9,000 prisoners alone. Claim 040.21 is disputed, and the page
+      riga-the-jugla itself has 'or more by another count' and a note with up to 15,000."
+    source: ".wikipedia/Battle_of_Jugla.wiki, line 24, after Tucker and Oleynikov"
+    proposed: "Some 9,000 or up to 15,000 taken prisoner, with both givers in the note of page riga."
+unresolved:
+  - "Who won the Christmas Battles: the-christmas-battles."
+  - "How much of the bridgehead the Russians had left, and whether they knew the place of the attack: riga."
+  - "What Kornilov and Kerensky each intended: kornilov-marches."
+  - "What the Kerensky offensive cost Russia: smorgon-and-dvinsk."
+  - "The end of the battle of Oituz, 22 August or 11 September 1917: oituz."
+  - "The day Reval fell, and whether Narva was held by the end of February: reval-and-the-ice."
+  - "The day Kiev was taken: kiev-and-the-peace."
+  - "The Legion's dead and the truce at Bakhmach: bakhmach-and-ukraine."
+  - "The strict build passed only with --no-store: the story is not uploaded, and latest.json answers 404."
+notes:
+  - "Images do not load in a local build. They were read as small prints from shared/images/, beside their captions."
+  - "The German losses of the Christmas Battles and of Riga stand on no card: an earlier ruling dropped them (010.31,
+    040.22), so this is no fault here."
+  - "The shared markers of Riga and Mogilev show their image on 4 and 2 pages. Left, as a shared marker keeps its image."
+  - "Text view was captured for six pages; the other texts were read in their files. Sources were opened for
+    selected claims, mainly Riga, and the rest was held against the digest."
+  - "After round 1 the audit is BLOCKED: it waits for edit-story-1ca49c0a to read the change of texts 060."
+process:
+  - "Taking out an @image line counts as a changed figure, because the image's name holds a year. The check then asks
+    for a claim in the `did`. The reader met the same thing. Proposed: story.fingerprint passes image names by."
+  - "The check of images let the same picture stand in a page's text and on its card. The contact sheet lists such
+    cases, and no check stops them. Proposed: check it against the `on` of text.yaml."

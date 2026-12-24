@@ -1,0 +1,20 @@
+lnglat: [23.69, 56.82]
+name: "Christmas Battles"
+date: "5 – 31 January 1917"
+result: "Russian attack wins a few kilometres; a German counter-attack takes most of them back"
+source: https://en.wikipedia.org/wiki/Christmas_Battles
+default_language: en
+images: [latvian-riflemen-tirelis-1917]
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Russia"
+    color: russia
+    commanders: ["Radko Dimitriev"]
+    strength: "Almost 100,000 men at the points of attack, or 189,000*"
+    casualties: "About 19,000 in the attack; 23,000 in the battles, with no days given; 45,000 in the whole month. About 9,000 of the month's losses were Latvian*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Friedrich von Scholtz"]
+    strength: "20,000 men at the points of attack; 22 to 25 battalions on 5 January and 64 to 71 at the most later*"

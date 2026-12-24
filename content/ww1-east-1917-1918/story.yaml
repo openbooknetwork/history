@@ -1,0 +1,25 @@
+# One story: a timeline shown on one map. One of eleven stories on the First World War.
+id: ww1-east-1917-1918
+title: "The Eastern Front, 1917 – 1918: From the Kerensky Offensive to Brest-Litovsk"
+span: "1917 – 1918"
+cover: russian-retreat-galicia-1917-f492fa   # a Russian soldier tries to stop deserters, 1917; shown on the main page
+languages: [en]
+default_language: en
+# A first extent and first lists, for the survey. The map design settles them, and the families.
+extent: [14.0, 42.5, 41.0, 61.0]
+land: [Germany, Poland, Russia, Lithuania, Latvia, Estonia, Finland, Belarus, Ukraine, Moldova, Romania, Hungary, Slovakia, Czechia, Austria, Slovenia, Croatia, Bosnia and Herz., Serbia, Bulgaria]
+countries: [Germany, Poland, Russia, Lithuania, Latvia, Estonia, Finland, Belarus, Ukraine, Moldova, Romania, Hungary, Slovakia, Czechia, Austria, Slovenia, Croatia, Bosnia and Herz., Serbia, Bulgaria, Denmark, Sweden, Montenegro, Kosovo, Macedonia, Albania, Italy, Turkey, Georgia]
+families:
+  germany: {priority: 2, color: '#3d4a5c', color_dark: '#9aa8bd', aliases: [german, germans, prussian, bavarian, wurttemberg]}
+  austria-hungary: {priority: 2, color: '#d4a017', color_dark: '#f2c94c', aliases: [austro-hungarian, austrian, hungarian, honved, habsburg]}
+  russia: {priority: 3, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [russian, russians, soviet, soviet-russia, bolshevik, latvian, siberian]}
+  romania: {priority: 3, color: '#5e4226', color_dark: '#b7824e', aliases: [romanian, romanians]}
+  bulgaria: {priority: 3, color: '#24bcbc', color_dark: '#7ae6e6', aliases: [bulgarian, bulgarians]}
+  central-powers-occupied: {priority: 1, color: '#6b4f8a', color_dark: '#a98ccf', pattern: cross, aliases: [occupied, ober-ost]}
+  ottoman: {priority: 4, color: '#6f153f', color_dark: '#d72d7c', aliases: [ottomans, turkish]}
+  ukraine: {priority: 0, color: '#2f7fd6', color_dark: '#5aa0ff', aliases: [ukrainian, ukrainians, rada]}
+  russia-occupied: {priority: 1, color: '#2e8b57', color_dark: '#5fcf8f', pattern: hatch}
+  finland: {priority: 2, color: '#a39171', color_dark: '#cbbb93', pattern: dots, aliases: [finnish]}
+  czechoslovak: {priority: 4, color: '#c0392b', color_dark: '#ef6b5b', aliases: [czech, czechs, slovak, czechoslovaks, czechoslovak-legion]}
+smoothing: 4
+max_zoom: 16

@@ -1,0 +1,119 @@
+riga:
+  bbox: [23.5, 56.5, 24.95, 57.2]
+  zones: [central-powers-occupied-aug-1917, russia-1917]
+  routes:
+    - id: german-eighth-army-1917-to-uxkull
+      family: germany
+      stations: [Mitau, Uxküll]
+      passage: "Hoffmann, Aufzeichnungen, vol. 2, pp. 180-182: the troops made ready near Mitau, the crossing at Üxküll"
+      basis: reconstruction
+      why: "Hoffmann has the divisions from Galicia assembled near Mitau until the end of August, and Noorman has them cross opposite Üxküll. No source gives the roads between. The line stops on the west bank, before the crossing."
+  markers:
+    riga-sept-1917: { name: Riga, what: "the city the attack aims at, behind the Russian bridgehead; about 56.95 N 24.11 E", basis: sourced, rank: 1 }
+    uexkull-sept-1917: { name: Uxküll, what: "the place Hutier chose for the crossing, upstream of Riga; about 56.83 N 24.50 E", note: "Hutier's chosen crossing, weakly covered by Russian guns", basis: sourced }
+    dvina-sept-1917: { name: the Dvina, what: "the river between the armies upstream of Riga; about 56.87 N 24.27 E", note: "300 to 400 metres wide at the crossing", basis: sourced }
+    jugla: { name: the Jugla, what: "the small river between Uxküll and Riga, where the phase pages have the one hard fight; about 56.91 N 24.42 E", note: "A small river on the way from Uxküll to Riga", basis: reconstruction, why: "The sources name the river and no spot on it. The marker stands on its lower course, between the crossing and the city." }
+    mitau-sept-1917: { name: Mitau, what: "the German divisions gather near here until the end of August; about 56.65 N 23.72 E", note: "German divisions gather near here, late August 1917", basis: sourced }
+  unmarked:
+    Wenden: "the page's `tells` names it as the phase pages' matter; it lies outside the frame"
+    Galicia: "where the German divisions come from, far to the south"
+    Petrograd: "the goal behind Riga, far outside the frame; marked on the next page"
+
+kornilov-marches:
+  bbox: [23.0, 53.4, 32.5, 60.3]
+  zones: [central-powers-occupied-sep-1917, russia-sep-1917, germany-1917, austria-hungary-aug-1917]
+  markers:
+    mogilev-sept-1917: { name: Mogilev, what: "the Stavka, from where Kornilov sends the troops and where he is arrested; about 53.90 N 30.33 E", note: "The Stavka: Kornilov refuses to go, and is arrested here", basis: sourced }
+    luga-sept-1917: { name: Luga, what: "Krymov is met here and brought to Petrograd; about 58.74 N 29.85 E", note: "Krymov is met here and brought to Petrograd", basis: sourced }
+    pavlovsk-sept-1917: { name: Pavlovsk, what: "the head of the march leaves its trains near here, seventeen miles south of Petrograd; about 59.68 N 30.44 E", note: "The head of the march stops near here without a fight", basis: sourced }
+    petrograd-sept-1917: { name: Petrograd, what: "the goal of the march, seat of Kerensky's government and of the Soviet; about 59.94 N 30.31 E", note: "Kornilov's goal: Kerensky's government and the Soviet", basis: sourced, rank: 1 }
+    riga-sept-1917: { name: Riga, what: "in German hands since 3 September; about 56.95 N 24.11 E", basis: sourced }
+  unmarked:
+    Bykhov: "the prison near Mogilev, in one clause; its icon would stand on Mogilev's"
+    Viborg: "in one clause, on what followed for the officers; it lies outside the frame"
+
+osel-landing:
+  bbox: [21.65, 57.85, 23.55, 58.75]
+  zones: [central-powers-occupied-late-sep-1917, russia-late-sep-1917]
+  routes:
+    - id: winterfeld-1917-to-orissar
+      family: germany
+      stations: [Pamerort, Orissar]
+      passage: "Tschischwitz, the landing on 12 October, the part on Winterfeld's group"
+      basis: reconstruction
+      why: "Tschischwitz has the group ride the shortest way, by the coast, to the causeway near Orissar, and names farms on it. The line between them is inferred."
+    - id: german-65th-brigade-1917-to-orissar
+      family: germany
+      stations: [Tagga Bay, Orissar]
+      passage: "Tschischwitz, the marches of 12 to 14 October, with sketches 10 and 11"
+      basis: reconstruction
+      why: "Tschischwitz has the brigade go south-east from the bay and then east, about 40 km in the last march, to the fight at Orissar. One line stands for its columns, and it passes north of Arensburg."
+    - id: german-131st-regiment-1917-to-sworbe
+      family: germany
+      stations: [Tagga Bay, Sworbe]
+      passage: "Tschischwitz, the 131st Regiment on 12 October, and the chapter on Sworbe and the Irben Strait"
+      basis: reconstruction
+      why: "Tschischwitz has the regiment go south from the bay along the west of the island and stand before the neck of Sworbe from 14 October. The course between the villages he names is inferred."
+    - id: russian-garrison-1917-to-orissar
+      family: russia
+      stations: [Arensburg, Orissar]
+      passage: "Tschischwitz, 13 October: what the captured commandant of Arensburg told"
+      basis: reconstruction
+      why: "The commandant had 12,000 men leave Arensburg for Orissar on the evening of 12 October. The line follows the direct way between the two towns."
+  markers:
+    osel-1917: { name: Ösel, what: "the largest of the three islands, the goal of the landing; about 58.42 N 22.65 E", basis: sourced }
+    tagga-bay: { name: Tagga Bay, what: "the landing, at dawn on 12 October; about 58.46 N 22.06 E", note: "The Germans land at dawn, 12 October 1917", basis: sourced }
+    orissar: { name: Orissar, what: "the head of the causeway to Moon, fought over on 13 and 14 October; about 58.56 N 23.08 E", note: "The causeway to Moon is shut by the evening of 14 October", basis: sourced, rank: 1 }
+    arensburg: { name: Arensburg, what: "the island's town, given up by the Russians and taken early on 14 October; about 58.25 N 22.49 E", note: "Taken without a fight early on 14 October 1917", basis: sourced }
+    sworbe: { name: Sworbe, what: "the last Russians on Ösel surrender here on 16 October; about 58.00 N 22.10 E", note: "The last Russians on Ösel give up, 16 October 1917", basis: sourced }
+    moon-1917: { name: Moon, what: "the next island, at the other end of the causeway, still Russian; about 58.60 N 23.24 E", basis: sourced }
+  unmarked:
+    the Gulf of Riga: "the water the islands close; marked on the next page"
+    Libau: "the port the fleet left, far south of the frame"
+    Pamerort: "the cyclists' own landing place, where their route starts"
+    Dagö: "named among the three islands; marked on the next page"
+    Riga: "named as the port the islands cover; outside the frame"
+    Petrograd: "named as the capital the attack threatens; outside the frame"
+
+moon-sound:
+  bbox: [21.7, 57.65, 24.1, 59.15]
+  zones: [central-powers-occupied-osel-1917, russia-osel-1917]
+  routes:
+    - id: behncke-1917-to-moon-sound
+      family: germany
+      stations: [the Irben Strait, Moon Sound]
+      passage: "Tschischwitz, the chapter on Behncke's break into Moon Sound, 16 and 17 October"
+      basis: reconstruction
+      why: "Tschischwitz has the ships come through the Irben Strait on 16 October, turn from the way to Arensburg to Moon Sound, and anchor that evening south of the sound, a little north of the latitude of Arensburg. The track is inferred. It ends at the southern entrance, which the battleships did not pass on 17 October."
+    - id: german-138th-regiment-1917-to-moon
+      family: germany
+      stations: [Orissar, Moon]
+      passage: "Tschischwitz, the chapter on the taking of Moon, 17 and 18 October"
+      basis: sourced
+    - id: german-17th-regiment-1917-to-dago
+      family: germany
+      stations: [Pamerort, Dagö]
+      passage: "Tschischwitz, the chapter on Dagö, 19 and 20 October"
+      basis: reconstruction
+      why: "Tschischwitz has the regiment embark south-west of Pamerort at dawn on 19 October and cross to the south of Dagö. The course over the water is inferred."
+    - id: bakhirev-1917-leaves-moon-sound
+      family: russia
+      stations: [Moon Sound, Worms]
+      passage: "Tschischwitz, the chapter on Dagö and the retreat of the Russian fleet, 17 to 19 October"
+      basis: reconstruction
+      why: "Tschischwitz has the ships draw back north through the dredged channel, wait near Worms and leave the sound on the evening of 19 October. The line stops at Worms: the way on to the Gulf of Finland is outside the frame."
+  markers:
+    moon-sound: { name: Moon Sound, what: "the strait east of Moon, the Russian squadron's way out; about 58.72 N 23.42 E", note: "Bakhirev's squadron leaves by the north, 19 October 1917", basis: sourced }
+    moon-1917: { name: Moon, what: "taken by the Germans on 18 October; about 58.60 N 23.24 E", basis: sourced }
+    osel-1917: { name: Ösel, what: "in German hands since 16 October; about 58.42 N 22.65 E", basis: sourced }
+    dago-1917: { name: Dagö, what: "the last of the three islands, taken by 20 October; about 58.90 N 22.63 E", note: "The last of the three islands, taken by 20 October 1917", basis: sourced }
+    gulf-of-riga: { name: the Gulf of Riga, what: "the water Behncke's ships enter on 16 October; about 57.90 N 23.30 E", note: "Behncke's ships come in from the west, 16 October 1917", basis: sourced }
+    werder: { name: Werder, what: "a Russian heavy battery on the east side of the southern entrance; about 58.57 N 23.51 E", note: "A Russian heavy battery covers the southern entrance", basis: sourced }
+  unmarked:
+    the Irben Strait: "the way into the gulf, where the ships' route starts"
+    Worms: "the island where the Russian ships waited, where their route ends"
+    Woi: "the battery on Moon; its icon would stand on Moon's"
+    Orissar: "marked on the page before; the route to Moon starts there"
+    Riga: "in the name of the gulf alone"
+    Finland: "in the name of the Gulf of Finland alone"
+    the Gulf of Finland: "where the Russian ships went, outside the frame"

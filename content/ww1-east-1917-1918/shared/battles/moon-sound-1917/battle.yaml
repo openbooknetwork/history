@@ -1,0 +1,20 @@
+lnglat: [23.43, 58.48]
+name: "Battle of Moon Sound"
+date: "17 October 1917"
+result: "German victory: the Slava is lost, and the Russian squadron draws back to the north"
+source: https://en.wikipedia.org/wiki/Battle_of_Moon_Sound
+default_language: en
+images: [slava-wreck]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Paul Behncke"]
+    strength: "The battleships König and Kronprinz, with minesweepers*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Mikhail Bakhirev"]
+    strength: "Two old battleships, some cruisers and gunboats, ten destroyers and many small craft*"
+    casualties: "The battleship Slava, blown up by her own side*"

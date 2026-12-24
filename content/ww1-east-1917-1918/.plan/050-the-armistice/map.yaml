@@ -1,0 +1,160 @@
+the-guns-stop:
+  bbox: [19.5, 44.2, 33.5, 60.4]
+  zones: [germany-1917, austria-hungary-aug-1917, central-powers-occupied-armistice-1917, russia-oct-1917,
+    romania-sep-1917, bulgaria-1917]
+  routes:
+    - id: delegation-1917-brest-litovsk
+      family: russia
+      stations: [Petrograd, Dvinsk, Vilna, Brest-Litovsk]
+      passage: "Proceedings of the Brest-Litovsk Peace Conference, no. 6 (Dvinsk, 2 December; Vilna) and no. 8
+        (Brest-Litovsk, 3 December); Rauchensteiner, The First World War, p. 850 (the railway from Dvinsk to Vilna);
+        Österreich-Ungarns letzter Krieg VI, p. 731 (the lines crossed at Dvinsk)"
+      basis: reconstruction
+      why: "The sources give Dvinsk, the railway to Vilna and Brest-Litovsk. That the delegation set out from Petrograd
+        is inferred: it was sent by the government there and came to Dvinsk by train. The line between the stations
+        follows the railway in its general direction."
+  markers:
+    petrograd-november-1917:
+      name: Petrograd
+      what: "where the Bolsheviks take power, and where the delegation is sent from"
+      note: "The Bolsheviks take power, 7 November 1917"
+      basis: sourced
+    mogilev-stavka-1917:
+      name: Mogilev
+      what: "the seat of the Stavka, where Dukhonin refuses to ask for a truce and is killed"
+      note: "Dukhonin is killed at the Stavka, 3 December 1917"
+      basis: sourced
+    dvinsk-envoys:
+      name: Dvinsk
+      what: "the town of the Russian Fifth Army; the envoys of late November and the delegation of 2 December crossed the
+        lines on its front. The icon stands on the town, which the Russians hold, just east of the line"
+      note: "Russian envoys cross the lines, late November 1917"
+      basis: sourced
+    kovel-ceasefire:
+      name: Kovel
+      what: "a town behind the German front, where the Russian Special Army agrees to a ceasefire"
+      note: "Ceasefire agreed with the Russian Special Army, 1 December 1917"
+      basis: sourced
+    soly-ceasefire:
+      name: Soly
+      what: "where a ceasefire is agreed with the Russian Western Front, by one account"
+      note: "Ceasefire with the Russian Western Front, 4 December 1917"
+      basis: sourced
+    brest-litovsk-ceasefire:
+      name: Brest-Litovsk
+      what: "the seat of Ober Ost, where the ceasefire for the whole front is signed"
+      note: "A ceasefire of ten days is signed, 5 December 1917"
+      basis: sourced
+  unmarked:
+    Riga: "the text names it only as one end of the front, and the page of the armistice marks it"
+    the Gulf of Riga: "the northern end of the front, which the edge of the zones shows"
+    Jacobstadt: "a point of the front, which the edge of the zones shows"
+    the Pripyat: "a river that bounds one of the local ceasefires; no event of the page is there"
+    the Baltic: "a sea, an end of the front"
+    the Black Sea: "a sea, an end of the front"
+    Galicia: "a land, named for the course of the front"
+    the Zbrucz: "a river, named for the course of the front"
+    the Siret: "a river, named for the course of the front"
+    Vilna: "the delegation only passes through it, and the route has it as a station"
+the-truce-of-focsani:
+  bbox: [23.8, 43.7, 30.6, 49.0]
+  zones: [romania-sep-1917, central-powers-occupied-armistice-1917, austria-hungary-aug-1917, russia-dec-1917,
+    bulgaria-1917]
+  routes: []
+  markers:
+    focsani-truce:
+      name: Focșani
+      what: "where the truce is signed, behind the German front"
+      note: "The truce is signed, evening of 9 December 1917"
+      basis: sourced
+      rank: 2
+    iasi-crown-council:
+      name: Iași
+      what: "the seat of the king and the government in Moldavia, where the crown council agrees to a truce"
+      note: "The crown council agrees to a truce, December 1917"
+      basis: sourced
+    marasesti-envoys:
+      name: Mărășești
+      what: "where the Russian and Romanian envoys come through the German lines"
+      note: "The envoys cross the German lines, 7 December 1917"
+      basis: sourced
+      rank: 1
+    bucharest-occupied-1917:
+      name: Bucharest
+      what: "the capital, held by the Central Powers since December 1916"
+      note: "Held by the Central Powers since December 1916"
+      basis: sourced
+  unmarked:
+    the Trotuș: "Shcherbachev's letter came through the lines somewhere in this sector, and no claim names the place"
+    the Dniester: "a river, the northern end of the truce's front"
+    the Danube: "a river, whose mouth is the southern end of the truce's front"
+    Moldavia: "the land of the zone of Romania"
+the-armistice-of-brest-litovsk:
+  bbox: [18.0, 44.2, 33.0, 60.4]
+  zones: [germany-1917, austria-hungary-aug-1917, central-powers-occupied-armistice-1917, russia-dec-1917,
+    romania-sep-1917, bulgaria-1917, finland-1917]
+  routes: []
+  markers:
+    brest-litovsk-armistice:
+      name: Brest-Litovsk
+      what: "where the armistice is signed and the peace talks are held"
+      note: "The armistice is signed, 15 December 1917"
+      basis: sourced
+    petrograd-talks:
+      name: Petrograd
+      what: "the seat of the Soviet government, which sends Trotsky to the talks"
+      note: "The government here sends Trotsky, January 1918"
+      basis: sourced
+    riga-occupied-1917:
+      name: Riga
+      what: "in German hands since September 1917; the Germans refuse to leave it"
+      note: "In German hands since September 1917"
+      basis: sourced
+    warsaw-occupied-1917:
+      name: Warsaw
+      what: "in Poland, under German occupation since 1915, one of the lands to be cut off from Russia"
+      note: "Under German occupation since 1915"
+      basis: sourced
+    vilna-occupied-1917:
+      name: Vilna
+      what: "in Lithuania, under Ober Ost since 1915, one of the lands to be cut off from Russia"
+      note: "Under Ober Ost since 1915"
+      basis: sourced
+  unmarked:
+    Courland: "a land, inside the occupied zone"
+    Lithuania: "a land, inside the occupied zone; the marker of Vilna stands in it"
+    Livonia: "a land, of which the German draft names parts"
+    Estonia: "a land, of which the German draft names parts"
+    the Baltic: "a sea, an end of the front"
+    the Black Sea: "a sea, an end of the front"
+    Moon: "one of the islands of Moon Sound"
+    Moon Sound: "its islands lie inside the occupied zone, and the text names them only among the lands demanded"
+peace-for-grain:
+  bbox: [15.5, 44.4, 40.2, 54.5]
+  zones: [ukraine-treaty-1918, central-powers-occupied-treaty-1918, russia-feb-1918, austria-hungary-aug-1917,
+    germany-1917, romania-sep-1917, bulgaria-1917, finland-1917]
+  routes: []
+  markers:
+    brest-litovsk-ukraine-peace:
+      name: Brest-Litovsk
+      what: "where the peace with Ukraine is signed, and where Trotsky leaves the talks a day later"
+      note: "Peace with Ukraine, night of 8 to 9 February 1918"
+      basis: sourced
+    kiev-february-1918:
+      name: Kiev
+      what: "the seat of the Rada, which the Bolsheviks drive out"
+      note: "The Bolsheviks drive the Rada out, 8 February 1918"
+      basis: sourced
+    cholm-1918:
+      name: Chełm
+      what: "the town of the land the treaty gives to Ukraine and the Poles claim"
+      note: "Given to Ukraine by the treaty of 9 February 1918"
+      basis: sourced
+    vienna-1918:
+      name: Vienna
+      what: "the capital of Austria-Hungary, close to having no flour in January 1918"
+      note: "Close to running out of flour, January 1918"
+      basis: sourced
+  unmarked:
+    Galicia: "a land, named for the protests there"
+    Wiener Neustadt: "the hunger strikes began there; the marker of Vienna stands for the hunger"

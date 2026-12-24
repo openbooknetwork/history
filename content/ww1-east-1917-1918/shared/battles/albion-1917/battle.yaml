@@ -1,0 +1,21 @@
+lnglat: [22.06, 58.46]
+name: "Operation Albion"
+date: "12 – 20 October 1917"
+result: "German victory: Ösel is taken by 16 October, and all three islands by 20 October"
+source: https://en.wikipedia.org/wiki/Operation_Albion
+default_language: en
+images: [albion-troops-landing]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Oskar von Hutier", "Hugo von Kathen", "Ehrhard Schmidt"]
+    strength: "About 24,000 men and some 300 ships*"
+    casualties: "About 400 killed, wounded and missing*"
+  - name: "Russia"
+    color: russia
+    commanders: ["Rear Admiral Sveshnikov"]
+    strength: "One division on Ösel*"
+    casualties: "20,130 taken prisoner and 141 guns lost, on all three islands*"

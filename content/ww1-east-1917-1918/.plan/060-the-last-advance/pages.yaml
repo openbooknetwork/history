@@ -1,0 +1,66 @@
+- id: the-railway-war
+  title: "The Railway War"
+  date: "18 – 24 February 1918"
+  when: "1918-02-18"
+  until: "1918-02-24"
+  tells: "The Germans take Trotsky's refusal to sign as the end of the armistice: on 16 February Ober Ost declares that it
+    ends at noon on 18 February. The Germans then advance again in three groups, in the north, the centre and the south.
+    Small parties go from station to station by train. Dvinsk and Lutsk fall on the first day and Minsk on 21 February,
+    and on 24 February the advance troops reach Zhitomir. The Russians offer to sign the peace almost at once,
+    and the Germans go on. How hard the Russians resisted is told as a doubt."
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.10", "060.11",
+    "060.12", "060.13", "060.14", "060.15", "060.16", "060.17", "060.18", "060.19"]
+  markers: [dvinsk-falls, minsk-falls, lutsk-falls, zhitomir-falls]
+  battles: [{ id: faustschlag-1918, phases: false }]
+- id: reval-and-the-ice
+  title: "Reval and the Ice"
+  date: "24 – 28 February 1918"
+  when: "1918-02-24"
+  until: "1918-02-28"
+  tells: "The Germans enter Reval on 24 or 25 February, as the sources differ. Most of the ships of the Russian Baltic
+    Fleet that lay there have left for Helsinki behind icebreakers, and the ships at Helsinki have orders to go on to
+    Kronstadt. There is fighting near Pskov, and by 28 February the Germans hold Pskov. They reach Narva, on the road to
+    Petrograd, though the sources differ on whether it was theirs by then."
+  rests_on: ["060.17", "060.20", "060.21", "060.23", "060.24", "060.25", "060.26", "060.27", "060.28", "060.29"]
+  markers: [reval-falls, helsinki-fleet, kronstadt-fleet, pskov-falls, narva-reached]
+  battles: []
+- id: kiev-and-the-peace
+  title: "Kiev and the Peace of Brest-Litovsk"
+  date: "1 – 3 March 1918"
+  when: "1918-03-01"
+  until: "1918-03-03"
+  tells: "The Germans, called in by the Ukrainian government, take Kiev between 1 and 3 March, as the sources differ
+    on the day. Austria-Hungary joins the advance only at the end of February. On 3 March Russia signs the treaty of
+    Brest-Litovsk and is out of the war. It gives up the lands west of a line on the treaty's map, Poland and
+    Lithuania among them, and must take its troops out of Estonia, Livonia, Finland, Ukraine, Kars, Ardahan and
+    Batum."
+  rests_on: ["060.15", "060.16", "060.30", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36", "060.37",
+    "060.38", "060.39", "060.40", "060.73"]
+  markers: [kiev-falls, brest-litovsk-peace]
+  battles: []
+- id: bakhmach-and-ukraine
+  title: "Bakhmach and the Occupation of Ukraine"
+  date: "8 March – 30 April 1918"
+  when: "1918-03-08"
+  until: "1918-04-30"
+  tells: "Two German divisions, from Gomel and from Kiev, close on the railway junction of Bakhmach. From 8 to 13 March
+    regiments of the Czechoslovak Legion hold it until the Legion's trains are through to the east; the page says what
+    each side won and lost, and the Germans then have the town. The Central Powers go on to occupy Ukraine: Odessa in
+    the middle of March and Kharkov in April. In April the Germans break through at Perekop into the Crimea, and
+    Sevastopol is theirs on 30 April or 1 May."
+  rests_on: ["060.30", "060.33", "060.41", "060.42", "060.43", "060.44", "060.45", "060.46", "060.47", "060.48",
+    "060.49", "060.50", "060.51", "060.52", "060.53", "060.54", "060.55", "060.56", "060.57", "060.58", "060.59",
+    "060.71", "060.72"]
+  markers: [bakhmach, gomel-march, odessa-falls, kharkov-falls, perekop, sevastopol-falls]
+  battles: [{ id: bakhmach-1918, phases: false }]
+- id: the-peace-of-bucharest
+  title: "The Peace of Bucharest"
+  date: "7 May 1918"
+  when: "1918-05-07"
+  tells: "Romania, alone since Russia left the war, had agreed to a preliminary peace in March, and signs the treaty of
+    Bucharest on 7 May. It gives up Dobruja and the passes of the Carpathians and sends most of its army home. The
+    front that ran from Riga to the Black Sea is gone."
+  rests_on: ["060.60", "060.61", "060.62", "060.63", "060.64", "060.65", "060.66", "060.67", "060.68", "060.69",
+    "060.70"]
+  markers: [bucharest-peace, dobruja-ceded, carpathian-passes-ceded, moldavia-may]
+  battles: []

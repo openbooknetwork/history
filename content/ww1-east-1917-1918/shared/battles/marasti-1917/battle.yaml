@@ -1,0 +1,35 @@
+lnglat: [26.845, 46.013]
+name: "Battle of Mărăști"
+date: "22 July – 1 August 1917"
+result: "Romanian and Russian victory: the front broken, about 20 km won"
+source: https://en.wikipedia.org/wiki/Battle_of_Mărăști
+default_language: en
+families:
+  romania: { color: "#5e4226", color_dark: "#b7824e" }
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+images: [marasti-romanian-troops-1917]
+sides:
+  - name: "Romania and Russia"
+    color: romania
+    forces:
+      - name: "Romanian Second Army"
+        color: romania
+        commanders: ["Alexandru Averescu"]
+        strength: "56 battalions; 228 guns or 316 guns*"
+        casualties: "1,469 dead, 3,052 wounded and 367 missing, or nearly 7,000 in all*"
+      - name: "Russian Fourth Army"
+        color: russia
+        commanders: ["Alexander Ragoza"]
+  - name: "Group Gerok"
+    color: germany
+    commanders: ["Friedrich von Gerok"]
+    strength: "28 battalions, 36 squadrons and 142 guns*"
+    casualties: "About 3,000 taken prisoner*"
+    forces:
+      - name: "German troops"
+        color: germany
+      - name: "Austro-Hungarian troops"
+        color: austria-hungary
+        commanders: ["Eugen Ruiz"]

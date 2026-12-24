@@ -1,0 +1,82 @@
+form: 2
+max_pages: 50
+sections:
+  - number: "010"
+    id: the-winter-front
+    years: "January – June 1917"
+    first: "1917-01"
+    last: "1917-05"
+    pages: 4
+    battles:
+      - id: christmas-battles-1917
+        name: "the Christmas Battles"
+        phases: false
+  - number: "020"
+    id: the-kerensky-offensive
+    years: "29 June – August 1917"
+    first: "1917-06-29"
+    last: "1917-07-21"
+    pages: 5
+    battles:
+      - id: zborov-1917
+        name: "Zborov"
+        phases: false
+      - id: kalush-1917
+        name: "Kalush"
+        phases: false
+      - id: tarnopol-1917
+        name: "Tarnopol"
+        phases: false
+  - number: "030"
+    id: romania-holds
+    years: "22 July – September 1917"
+    first: "1917-07-22"
+    last: "1917-08-08"
+    pages: 3
+    battles:
+      - id: marasti-1917
+        name: "Mărăști"
+        phases: false
+      - id: marasesti-1917
+        name: "Mărășești"
+        phases: false
+      - id: oituz-1917
+        name: "Oituz"
+        phases: false
+  - number: "040"
+    id: riga-and-the-islands
+    years: "September – October 1917"
+    first: "1917-09-01"
+    last: "1917-10-17"
+    pages: 6
+    battles:
+      - id: riga-1917
+        name: "Riga"
+        phases: true
+        phase_pages: 2
+      - id: albion-1917
+        name: "Operation Albion"
+        phases: false
+      - id: moon-sound-1917
+        name: "Moon Sound"
+        phases: false
+  - number: "050"
+    id: the-armistice
+    years: "November 1917 – 10 February 1918"
+    first: "1917-11-07"
+    last: "1918-02-09"
+    pages: 4
+    battles: []
+  - number: "060"
+    id: the-last-advance
+    years: "18 February – May 1918"
+    first: "1918-02-18"
+    last: "1918-05-07"
+    pages: 5
+    battles:
+      - id: faustschlag-1918
+        name: "Operation Faustschlag"
+        phases: false
+      - id: bakhmach-1918
+        name: "Bakhmach"
+        phases: false

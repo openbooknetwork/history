@@ -42,7 +42,8 @@ In the folder under `pages`:
   `date`, `when`, `bbox`, the ids of its zones, routes and markers, its `battle`, its `tally` where the story has
   one, and its `sources`.
 - The page's `routes/` and its markers in `markers.yaml`. A route that two pages of your section show is one file,
-  in `content/<story>/shared/routes/`: a route in two pages' folders is defined twice, and the build stops.
+  in `content/<story>/shared/routes/`: a route in two pages' folders is defined twice, and the build stops. A
+  generator you take as your model writes each route into its page's folder: write such a route once, there.
 - Your page generator, `content/<story>/.plans/pages<number>.mjs`, where you keep one.
 
 ## Tools

@@ -744,12 +744,16 @@ def a_route_id_once(files, section):
             first.setdefault(route.id, (page, route))
     for number in files.before(section):
         theirs = files.map(number).value
-        taken = {route.id for entry in theirs.pages.values() for route in entry.routes or ()} if theirs else set()
+        # as written, standing or not: an entry with a fault of its form still takes its id, and the clash would
+        # else show only once that fault is put right, in a section whose plan had passed
+        lists = [entry.routes for entry in theirs.pages.values() if entry.routes is not None] if theirs else []
+        taken = {name for routes in lists for name in routes.written}
         for page, entry in plan.pages.items():
             for route in entry.routes or ():
                 if route.id in taken:
                     yield Fault(
-                        f"map.yaml: no route `{route.id}`, which the section {number} has too, for the page `{page}`",
+                        f"map.yaml: another id for the route `{route.id}`, an id the section {number} has too, for "
+                        f"the page `{page}`",
                         "S9",
                     )
 

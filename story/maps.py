@@ -219,7 +219,17 @@ class SectionMaps:
         a phase page, which are the writers' and the battle implementor's."""
         phases = [page.get("id") for page in self.list.pages if isinstance(page, dict) and page.get("phase_of")]
         inside = str(self.folder.relative_to(ROOT)) in line and "/text/" not in line
+        if any(f"shared/routes/{file.name}" in line for file in self.shared_routes()):
+            return True
         return inside and not any(re.search(rf"/\d{{3}}-{re.escape(p)}/", line) for p in phases)
+
+    def shared_routes(self):
+        """The files of `shared/routes/` that hold a route the section's plan names: the cartographer's too, where
+        two of its pages show one route. A fault in one is the section's to hear of, not the story's last check's."""
+        planned, routes = self.plan("map.yaml"), self.story / "shared" / "routes"
+        named = {r for entry in (planned.values() if isinstance(planned, dict) else ()) if isinstance(entry, dict)
+                 for r in ids(entry.get("routes"))}
+        return [f for f in sorted(routes.glob("*.geojson")) if route_ids_of(f) & named] if routes.is_dir() else []
 
     def check_lacks(self):
         """What the book's checks find in the section's maps, a line each: the engine's check of its pages, the

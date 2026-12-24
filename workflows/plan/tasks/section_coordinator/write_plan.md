@@ -162,7 +162,7 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
    zone under `bare` with the reason, `bare: { <zone id>: "<why the page leaves its land bare>" }`. Give each route
    and marker its basis. A `reconstruction` says in `why` what it is inferred from, and what no source leads to
    stays off the map. Give each route the passage that gives its stations, by its author and its place in the
-   work. A route's id is the story's and not your section's: name it by who moves, the place and the year, such as
+   work. A route's id is the story's and not your section's: name it by who moves, the year and the place, such as
    `second-army-1914-tannenberg`. The check refuses an id an earlier section has. A route two of your pages show
    keeps its id, its family and its stations on both. A marker's `name` and each station of a route is written in
    a form of `names.yaml`.

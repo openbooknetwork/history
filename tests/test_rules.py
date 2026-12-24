@@ -904,7 +904,7 @@ CASES = [
         "plan",
         S020,
         put(f"{P010}/map.yaml", "the-road", "routes", [dict(ROUTE, stations=["Berlin", "Allenstein"])]),
-        "no route `second-army`, which the section 010 has too, for the page `tannenberg`",
+        "another id for the route `second-army`, an id the section 010 has too, for the page `tannenberg`",
     ),
     (
         "S9",
@@ -998,8 +998,15 @@ def test_a_story_that_breaks_a_rule_gets_its_line(tmp_path, rule, name, params, 
 
 
 def test_one_route_on_two_pages_of_a_section_is_one_route(tmp_path):
-    found = rules.run("plan", build(tmp_path, put(f"{P020}/map.yaml", "after", "routes", [dict(ROUTE, passage="Told again.")])), **S020)
+    again = put(f"{P020}/map.yaml", "after", "routes", [dict(ROUTE, passage="Told again.")])
+    found = rules.run("plan", build(tmp_path, again), **S020)
     assert not [fault for fault in found.faults if fault.rule == "S9"]
+
+
+def test_a_route_that_does_not_stand_still_takes_its_id(tmp_path):
+    broken = put(f"{P010}/map.yaml", "the-road", "routes", [{"id": "second-army", "family": "russia"}])
+    found = rules.run("plan", build(tmp_path, broken), **S020)
+    assert [fault.rule for fault in found.faults if "an id the section 010 has too" in fault.line] == ["S9"]
 
 
 def test_no_story_of_the_book_has_a_route_id_twice():

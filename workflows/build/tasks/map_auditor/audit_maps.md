@@ -13,7 +13,8 @@ The context gives the folder of the pages under `pages` and the folder of the se
 - `pages.yaml` and `map.yaml` of the plan: each route with the passage it rests on, and each page's `rests_on`.
 - `content/<story>/.plan/map-design.yaml`.
 - Each page of the section in folder order, each in a folder `<nnn>-<page id>/`: `page.yaml`, `markers.yaml`, its
-  `routes/`, and each zone it lists, in `content/<story>/shared/zones/` or through `shared/zones.yaml`.
+  `routes/`, a route two pages show in `content/<story>/shared/routes/`, and each zone it lists, in
+  `content/<story>/shared/zones/` or through `shared/zones.yaml`.
 - The claims each page's `rests_on` names, in `content/<story>/.plan/research/<number>.yaml`, and the files they
   quote, at what they say of borders, marches and places.
 - `content/<story>/.plan/rules.md`.

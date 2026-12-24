@@ -20,7 +20,7 @@ class DesignMap(StoryTask):
 
     groups = "map-architect"
     agent_name = "map-architect"
-    dependencies = "decide-names"
+    dependencies = ("review-claims", "decide-names")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled,
                                 stands("brief"), stands("claims"), stands("names"))
     success_constraints = validated("map-design")
@@ -55,7 +55,7 @@ class ApplyMap(StoryTask):
 
     groups = "map-architect"
     agent_name = "map-architect"
-    dependencies = DesignMap
+    dependencies = ("review-claims", "design-map")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled,
                                 stands("brief"), stands("map-design"))
 

@@ -108,8 +108,8 @@ def fitting(lists):
 def section_base(task, name, producer):
     """The version of a section's text that the section's own reviewer of that task name last stood for: what a
     seat of the whole story starts from in its first round. It is read from that reviewer's folder, by its name
-    and the producer's section, as round_passed reads one: the `after` of its last file where the file records a
-    change, else its `fingerprint`. NOT_KNOWN where it has no file."""
+    and the producer's section: the `after` of its last file where the file records a change, else its
+    `fingerprint`. NOT_KNOWN where it has no file."""
     key = f"{name}-{identity_digest(name, {'section': producer.section})}"
     folder = ReviewFolder(Path(settings.REVIEWS_DIR) / task.workflow_config.cache_namespace / key)
     try:
@@ -369,18 +369,6 @@ def producer_reviews(producer):
     return files
 
 
-def passed(folder, fingerprints):
-    """True when the last round in the folder has a file for each producer key of `fingerprints`, with that
-    fingerprint and no failure. A round that cannot be read is no passed round."""
-    try:
-        number = folder.last_round
-        files = [folder.file(key, number) for key in fingerprints] if number else []
-    except ReviewCycleError:
-        return False
-    return bool(files) and all(f is not None and f.fingerprint == fingerprints[key] and not f.failures
-                               for f, key in zip(files, fingerprints))
-
-
 def reviewer_passed(reviewer):
     """True when the reviewer passed each producer it reviews, as the work stands now: by its last round, or by a
     typed change since that does not wake it (Winslow's state). A dependency holds back only a task's run, so a task
@@ -394,13 +382,6 @@ def reviewer_passed(reviewer):
     if not (states and all(review.state is ReviewState.PASSED for review in states)):
         return False
     return not wrong_changes(reviewer) and not unchecked(reviewer)
-
-
-def round_passed(task, reviewer, parameters, fingerprints):
-    """The same for a reviewer the task does not depend on, by its name and parameters: `fingerprints` gives each
-    producer's key and the fingerprint of its work now."""
-    key = f"{reviewer}-{identity_digest(reviewer, parameters)}"
-    return passed(ReviewFolder(Path(settings.REVIEWS_DIR) / task.workflow_config.cache_namespace / key), fingerprints)
 
 
 def producer_key(name, parameters):

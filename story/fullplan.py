@@ -107,7 +107,9 @@ def section_plan_lacks(story, page_lists, claims, section, ids):
     data, _ = claims.read() if claims.file.is_file() else (None, None)
     entries = data.get("not_found") if isinstance(data, dict) else None
     not_found = {entry.get("page") for entry in entries or [] if isinstance(entry, dict)}
-    design, _ = MapDesign(story).read()
+    # a gate asks this before the map is designed: no design then, and the plan it would hold is not written either
+    design = MapDesign(story)
+    design, _ = design.read() if design.file.is_file() else (None, None)
     own = section_list_lacks(page_lists, section)
     theirs = set(about(own, phase_pages(pages.pages)))
     design = design if isinstance(design, dict) else {}

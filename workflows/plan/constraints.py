@@ -2,7 +2,7 @@
 
 from winslow import Constraint
 
-from story.reviews import producer_key, round_passed
+from story.reviews import reviewer_passed
 
 from story.claims import Claims
 from story.rulings import Rulings
@@ -29,15 +29,18 @@ class PageListAgreed(Constraint):
 
 
 class ClaimsReviewed(Constraint):
-    """Every section's claims are whole, and their last review passed. The review is asked first, since it costs
-    nothing and the claims check reads every source a claim quotes."""
+    """Every section's claims are whole, and their review passed. Winslow's state of the review says so, asked of
+    the task's own `review-claims` dependencies: a round file compared here by its fingerprint misses a review that
+    stands through the reviewer's own change. So each task that holds this rule names `review-claims` in its
+    dependencies, and a section with no such dependency waits. The review is asked first, since it costs nothing
+    and the claims check reads every source a claim quotes."""
 
     def apply(self, task):
+        reviewers = {t.section: t for t in task.dependent_tasks if t.get_name() == "review-claims"}
         waiting = []
         for pages in task.page_lists.lists:
-            claims, ids = Claims(task.story, pages.number), [p.get("id") for p in pages.pages if "phase_of" not in p]
-            work = {producer_key("write-claims", {"section": pages.number}): claims.fingerprint()}
-            if not round_passed(task, "review-claims", {"section": pages.number}, work) or claims.lacks(ids):
+            reviewer, ids = reviewers.get(pages.number), [p.get("id") for p in pages.pages if "phase_of" not in p]
+            if reviewer is None or not reviewer_passed(reviewer) or Claims(task.story, pages.number).lacks(ids):
                 waiting.append(pages.number)
         self.reject_if(waiting, f"the claims of {len(waiting)} sections are not whole with a passed review")
         return True

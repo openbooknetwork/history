@@ -161,17 +161,6 @@ def test_pages_yaml_is_split_by_its_writers(story):
     assert changed_by(story, file, set_pages(story, phase)) == {("plan", "battle plan")}
 
 
-def test_a_round_passes_the_work_it_read(tmp_path):
-    folder = ReviewFolder(tmp_path / "check-texts-0000")
-    assert not passed(folder, {"write-texts-1": "a"})
-    folder.write_round({"write-texts-1": {"failures": [], "actioned": False, "fingerprint": "a"}})
-    assert passed(folder, {"write-texts-1": "a"})
-    assert not passed(folder, {"write-texts-1": "b"})
-    assert not passed(folder, {"write-texts-1": "a", "write-texts-2": "a"})
-    folder.write_round({"write-texts-1": {"failures": [{"says": "no"}], "actioned": False, "fingerprint": "a"}})
-    assert not passed(folder, {"write-texts-1": "a"})
-
-
 def test_the_index_quotes_every_name_and_leaves_ids_out(story):
     text = index_text(story, PageLists(story))
     entries = [line for line in text.splitlines() if not line.startswith("#")]

@@ -19,7 +19,7 @@ class DrawRoughZones(StoryTask):
 
     groups = "zone-planner"
     agent_name = "zone-planner"
-    dependencies = "design-map"
+    dependencies = ("review-claims", "design-map")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled,
                                 stands("brief"), stands("map-design"))
     success_constraints = validated("rough-zones")

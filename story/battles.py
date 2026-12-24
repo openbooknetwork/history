@@ -45,7 +45,8 @@ class BattlePages:
         design, _ = MapDesign(self.story).read()
         lists = section_list_lacks(PageLists(self.story), self.list.number)
         plan = BattlePlan(self.story, self.list, self.battle)
-        return self.plan_file.is_file() and not plan.lacks(lists, ids, design if isinstance(design, dict) else {})
+        design = design if isinstance(design, dict) else {}
+        return self.plan_file.is_file() and not (plan.lacks(lists, ids, design) or plan.lead_lacks())
 
     def pages(self):
         """The ids of the battle's phase pages, in the order of the plan."""

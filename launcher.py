@@ -35,6 +35,10 @@ session's own workflow folder, which the launcher reads from the manifest Winslo
 
 `--images later` starts a build that finds no image: its pages keep their placeholders, and a later build of the
 story without it finds them. It is an option of the `build` workflow alone, and every agent's dispatch says so.
+
+Two test files drive the launcher, and a change here runs both: tests/test_launcher.py with a scripted Winslow, and
+tests/test_validation_workflows.py, about ten minutes, with a workflow that is loaded for real. A tool the launcher
+calls needs an answer in each of the two stand-ins.
 """
 
 import argparse

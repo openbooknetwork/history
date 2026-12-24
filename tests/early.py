@@ -20,6 +20,7 @@ from winslow.conf import settings
 from winslow.orchestrator import Orchestrator
 from winslow.review.state import ReviewState
 from winslow.session import Session
+from winslow.task.status import unsatisfied
 
 from story import disk
 from tests import new_form_story
@@ -287,7 +288,21 @@ class Live:
                 for task in self.workflow.tasks
             ]
             return SimpleNamespace(content=[SimpleNamespace(text=json.dumps(one)) for one in roster])
-        if tool in ("check_tasks", "run_tasks"):
+        if tool == "runnability":
+            # by Winslow's own rule for a dependency a run would meet; no gate is called, so a gate holds nothing
+            task = next(one for one in self.workflow.tasks if one.identity_key == values["task_key"])
+            current = self.workflow.store.current
+            waited = unsatisfied(task.dependent_tasks, {dep: current[dep.identity_key] for dep in task.dependent_tasks})
+            answer = {
+                "dependencies": [
+                    {"key": dep.identity_key, "label": str(dep), "status": current[dep.identity_key].name,
+                     "active": False}
+                    for dep in waited
+                ],
+                "constraints": [],
+                "can_run": {"name": "can_run", "passed": None},
+            }
+        elif tool in ("check_tasks", "run_tasks"):
             self.last = self.outcomes("check" if tool == "check_tasks" else "run", set(values["keys"]))
             answer = {"batch_uuid": "b"}
         else:

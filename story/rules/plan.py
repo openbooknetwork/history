@@ -16,13 +16,17 @@ for a ruling), and the section coordinator, for the `bbox` of a page that a card
 outside (S6).
 """
 
+import difflib
+import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 
 from story import markdown
 from story.brief import earlier, moment
+from story.disk import ROOT
 from story.forms import prose
 from story.forms.base import Fault
 from story.forms.battle import BattlePlan
@@ -204,7 +208,53 @@ def design_form(files):
     return lines(files.design())
 
 
-validation("map-design", Design, plan("map-design.yaml"), design_form, says="the map design")
+ATLAS = ROOT / "node_modules" / "world-atlas" / "countries-10m.json"
+# The names the engine joins to the country around them, each with that country (harita src/world.mjs, PART_OF): it
+# knows no country by such a name. tests/test_rules.py reads world.mjs and holds the two alike.
+JOINED = {"Baikonur": "Kazakhstan"}
+
+
+@lru_cache(maxsize=1)
+def atlas_names():
+    """The names the engine gives the countries of its atlas, Natural Earth at 1:10m: None where the atlas is not
+    installed. It is read outside `Files` on purpose: it is a file of the tools, the same for every story, and
+    changes with an install alone."""
+    if not ATLAS.is_file():
+        return None
+    countries = json.loads(ATLAS.read_text(encoding="utf-8"))["objects"]["countries"]["geometries"]
+    return frozenset(c["properties"]["name"] for c in countries) - set(JOINED)
+
+
+def countries_are_drawn(files):
+    """M10: each name of `land` stands in `countries`. M11: each name of both is a country of the engine's atlas.
+    The engine cuts the zones to the shapes of the countries it draws, and stops on a name it cannot find: in
+    `build`, where the map architect is no longer at work, unless the plan's check says so first."""
+    design = files.design().value
+    if design is None:
+        return
+    known = atlas_names()
+    if known is None:
+        yield Fault(
+            "map-design.yaml: the engine's atlas, node_modules/world-atlas, to check its countries by: `npm ci` "
+            "installs it, and it is no fault of the design",
+            "M11",
+        )
+        return
+    for name in dict.fromkeys(design.land):
+        # a name the atlas lacks gets the line of M11 alone: "in `countries` too" would ask for a wrong name twice
+        if name in known and name not in design.countries:
+            yield Fault(f"map-design.yaml: `{name}` in `countries` too, since `land` names it", "M10")
+    for field in ("countries", "land"):
+        for name in dict.fromkeys(getattr(design, field)):
+            if name in known:
+                continue
+            # 0.8 and no lower: at the default, `Persia` is told `Serbia` and `Holland` `Poland`
+            close = [JOINED[name]] if name in JOINED else difflib.get_close_matches(name, sorted(known), 3, 0.8)
+            hint = ", such as " + " or ".join(f"`{one}`" for one in close) if close else ""
+            yield Fault(f"map-design.yaml: a name of Natural Earth in place of `{name}`, in `{field}`{hint}", "M11")
+
+
+validation("map-design", Design, plan("map-design.yaml"), design_form, (countries_are_drawn,), says="the map design")
 
 
 # the rough zones

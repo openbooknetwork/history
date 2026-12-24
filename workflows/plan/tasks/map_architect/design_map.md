@@ -27,7 +27,7 @@ family and a zone from it.
 ```yaml
 extent: [-5.5, 42, 8.5, 51.5]          # west, south, east, north: it holds every place of the story
 land: ["France", "Belgium"]            # the countries the zones are clipped to
-countries: ["France", "Belgium", "Spain"]   # the countries drawn with their borders
+countries: ["France", "Belgium", "Spain"]   # the countries drawn with their borders: every name of `land` too
 max_zoom: 16                           # 11 to 16, how far a reader may zoom in
 families:
   - id: english                        # ids in lower case with hyphens, no two alike
@@ -81,6 +81,11 @@ context gives, with every section it holds.
 
 ## How
 
+- **Countries.** `land` and `countries` take the names of today's countries as Natural Earth writes them, such as
+  "Czechia" and "N. Cyprus": the check names each one it does not know. A zone is cut to the countries of `land`, so
+  list every piece of the ground a zone covers: Natural Earth draws some islands and bases as several pieces, as
+  Cyprus with "N. Cyprus", "Cyprus U.N. Buffer Zone", "Akrotiri" and "Dhekelia", and a piece left out is a gap in
+  the zone. Every name of `land` stands in `countries` too.
 - **Families.** Each state, army and people of the story gets a family. The family that lies on top has the lowest
   priority number. Two families that never share land may have the same number. A state another story shows takes
   the colour it has there. Two families whose zones can stand on one page differ clearly in colour, or one takes a

@@ -2,6 +2,7 @@
 story of tests/new_form_story.py keeps every rule and gets none."""
 
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -748,6 +749,34 @@ CASES = [
         "[13.25, 59.5] to [11.875, 59.5], for the part 1 of the zone `germany-1914`",
     ),
     (
+        "M10",
+        "map-design",
+        {},
+        put(DESIGN, "land", ["Germany", "Poland", "Akrotiri"]),
+        "`Akrotiri` in `countries` too, since `land` names it",
+    ),
+    (
+        "M11",
+        "map-design",
+        {},
+        put(DESIGN, "countries", ["Germany", "Poland", "Czech Republic"]),
+        "a name of Natural Earth in place of `Czech Republic`, in `countries`",
+    ),
+    (
+        "M11",
+        "map-design",
+        {},
+        put(DESIGN, "countries", ["Germany", "Poland", "Lithuana"]),
+        "a name of Natural Earth in place of `Lithuana`, in `countries`, such as `Lithuania`",
+    ),
+    (
+        "M11",
+        "map-design",
+        {},
+        put(DESIGN, "countries", ["Germany", "Poland", "Baikonur"]),
+        "a name of Natural Earth in place of `Baikonur`, in `countries`, such as `Kazakhstan`",
+    ),
+    (
         "M9",
         "rough-zones",
         {},
@@ -991,6 +1020,8 @@ CASES = [
     "rule, name, params, change, said", CASES, ids=[f"{case[0]}-{n}" for n, case in enumerate(CASES)]
 )
 def test_a_story_that_breaks_a_rule_gets_its_line(tmp_path, rule, name, params, change, said):
+    if rule in ("M10", "M11"):
+        atlas()
     found = rules.run(name, build(tmp_path, change), **params)
     hits = [fault for fault in found.faults if said in fault.line]
     assert hits, found.lines or found.unwritten
@@ -1020,9 +1051,62 @@ def test_no_story_of_the_book_has_a_route_id_twice():
     assert read > 50  # else the plans did not read, and the rule saw nothing
 
 
+def atlas():
+    """Skips a test that reads the engine's atlas where the book's commands are not installed."""
+    if not plan_rules.ATLAS.is_file():
+        pytest.skip("node_modules/world-atlas is not installed")
+
+
+@pytest.fixture(autouse=True)
+def _a_checkout_without_the_atlas(monkeypatch):
+    """Where the atlas is not installed the story of these tests would get the line that says so, in every test of
+    its design: there the rule knows the two countries of that story, and the tests of the rule itself are skipped."""
+    if not plan_rules.ATLAS.is_file():
+        monkeypatch.setattr(plan_rules, "atlas_names", lambda: frozenset({"Germany", "Poland"}))
+
+
+def test_a_name_the_atlas_lacks_gets_one_line_and_no_wrong_hint(tmp_path):
+    """`Persia` in `land` alone: the line of M11 and not of M10 too, and no hint of `Serbia`."""
+    atlas()
+    found = rules.run("map-design", build(tmp_path, put(DESIGN, "land", ["Germany", "Poland", "Persia"])))
+    assert [(f.rule, f.line) for f in found.faults] == [
+        ("M11", "map-design.yaml: a name of Natural Earth in place of `Persia`, in `land`")]
+
+
+def test_no_design_of_the_book_names_a_country_the_engine_stops_on():
+    """The rules came after these designs: one that broke them would turn a finished task to action."""
+    atlas()
+    designs = [story for story in sorted(BOOK.iterdir()) if (story / ".plan" / "map-design.yaml").is_file()]
+    assert len(designs) > 10
+    for story in designs:
+        assert not list(plan_rules.countries_are_drawn(Files(story))), story.name
+
+
+def test_the_atlas_is_read_as_the_engine_reads_it():
+    """One copy of the atlas, the one the engine resolves, and the names it joins to a neighbour."""
+    atlas()
+    modules = plan_rules.ATLAS.parents[1]
+    assert not (modules / "@openbooknetwork" / "harita" / "node_modules" / "world-atlas").exists()
+    world = (modules / "@openbooknetwork" / "harita" / "src" / "world.mjs").read_text()
+    joined = re.search(r"const PART_OF = \{(.*?)\};", world).group(1)
+    assert dict(re.findall(r"(\w+): '([^']+)'", joined)) == plan_rules.JOINED
+    assert len(plan_rules.atlas_names()) == 254 and "Baikonur" not in plan_rules.atlas_names()
+
+
+def test_without_the_atlas_the_design_gets_one_line_that_names_the_install(tmp_path, monkeypatch):
+    atlas()
+    monkeypatch.setattr(plan_rules, "ATLAS", tmp_path / "no-atlas.json")
+    plan_rules.atlas_names.cache_clear()
+    try:
+        lines = rules.run("map-design", build(tmp_path)).lines
+    finally:
+        plan_rules.atlas_names.cache_clear()
+    assert len(lines) == 1 and "`npm ci` installs it" in lines[0]
+
+
 def test_every_rule_of_the_spec_has_a_case():
     ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 30)] + [f"P{n}" for n in range(1, 7)]
-    ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 10)]
+    ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 12)]
     ids += [f"S{n}" for n in range(1, 10)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {
         "O10": "dropped: it refuses right data (the design's review, B1)",

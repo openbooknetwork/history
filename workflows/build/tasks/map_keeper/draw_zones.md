@@ -95,7 +95,10 @@ as the reason.
 - A failure of the map auditor is put right in the generator or in `zones.yaml`.
 - Write no stage of a zone. A zone is cut once for the whole story, so a zone that loses land page by page needs an
   entry for each cut: the task `stage-zones` makes those by rule, in a block of `zones.yaml` between two lines that
-  name it. Leave that block as it is. Draw each zone whole, as the map design gives it.
+  name it. Leave that block as it is. Draw each zone whole, as the map design gives it. This holds for a story
+  whose session has the task `stage-zones`. A story built before the rule, which `story/stages.py` lists, has no
+  such task: there each stage a page shows is an entry of yours, `<id>: { zone: <outline id>, name: "...",
+  family: ... }`, as its plan names it.
 
 ## Done
 

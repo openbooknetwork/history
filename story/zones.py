@@ -179,9 +179,14 @@ class Zones:
                       for f in CONTENT.rglob("*.geojson") if ".plan" not in f.parts and ".plans" not in f.parts)
         apart = BOOK / "apart.yaml"
         kept = hashlib.sha256(apart.read_bytes()).hexdigest() if apart.is_file() else ""
-        # without the stages: no stage is a zone file, so none can pair with a zone of another story
-        entries = hashlib.sha256(outside(self.entries_file.read_text()).encode()).hexdigest() \
-            if self.entries_file.is_file() else ""
+        # Without the stages, where the rule makes them: no stage is a zone file, so none can pair with a zone of
+        # another story, and a report that takes half an hour is not asked again for one. A story built before
+        # the rule keeps the digest of its file whole, which its kept report was made for.
+        entries = ""
+        if self.entries_file.is_file():
+            ruled = Stages(self.story).ruled
+            entries = hashlib.sha256(outside(self.entries_file.read_text()).encode() if ruled
+                                     else self.entries_file.read_bytes()).hexdigest()
         return hashlib.sha256(json.dumps([self.written(), entries, book, kept], sort_keys=True).encode()).hexdigest()
 
     def harita(self, *args):

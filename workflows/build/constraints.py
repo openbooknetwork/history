@@ -50,11 +50,11 @@ class StagedByRule(Constraint):
 class ZonesStaged(Constraint):
     """Of a task that writes a page's zones: the stages stand as the plan and the outlines give them. The engine
     cuts a zone once for the whole story, so a page shows a zone that loses land as the stage of its own cut, and
-    `.plan/stages.yaml` says which. A page drawn before the record stands lists the wrong id and is drawn twice."""
+    `.plan/stages.yaml` says which. A page drawn before the record stands lists the wrong id and is drawn twice.
+    It passes for a story built before the rule, which has no record."""
 
     valid_types = ConstraintType.CHECKABILITY
 
     def apply(self, task):
-        lacks = Stages(task.story).stale()
-        self.reject_if(lacks, "the stages wait for stage-zones", context={"lacks": first(lacks)})
+        self.reject_if(Stages(task.story).stale(), "the stages wait for stage-zones")
         return True

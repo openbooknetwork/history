@@ -6,6 +6,7 @@ from story.constraints import BriefAgreed, BriefSliced
 from story.disk import first, tally
 from winslow import Producer
 
+from ...constraints import ZonesStaged
 from ..base import BattleTask
 from ..cartographer.tasks import DrawMaps
 
@@ -18,7 +19,8 @@ class BuildBattle(Producer, BattleTask):
     agent_name = "battle-implementor-{section}-{battle}"
     content_types = changes.DECLARED["build-battle"]
     dependencies = DrawMaps
-    checkability_constraints = (BriefAgreed, BriefSliced)
+    # a phase page lists zones of its battle's page, which shows a zone that loses land as its stage
+    checkability_constraints = (BriefAgreed, BriefSliced, ZonesStaged)
 
     def can_check(self):
         # The phase pages take their numbers after the battle's page, so the section's maps stand first. A

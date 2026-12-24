@@ -94,6 +94,9 @@ Read no manual whole and no code of the engine or of a script: what a command do
   your report. So does a page that holds the card and tells part of the fighting: its text is the section writer's.
 - A failure of the battle auditor is put right in the generator, where the generator writes the thing.
 - Start no server and take no capture by hand.
+- A phase page lists no zone, or zones of the battle's own page alone, each by the id that page's `page.yaml` lists.
+  The engine cuts a zone by every zone that shares any page with it, so a zone the battle's page does not show
+  would cut the others on every page of the story. The check names each such zone.
 
 ## Done
 

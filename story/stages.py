@@ -9,6 +9,7 @@ judgment, so no agent makes them. `.plan/stages.yaml` records which page shows w
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 
 import numpy as np
@@ -34,6 +35,7 @@ EARTH = 6371.0088  # km, the mean radius
 START = "# stages: made by the task stage-zones from the plan and the outlines, never by hand"
 END = "# stages: the end"
 HEAD = "# The stages of this story's zones, by the task stage-zones: which page shows which stage. Never by hand.\n"
+WAITS = "the stages, which the task stage-zones makes from the plan and the outlines as they stand"
 
 
 class StageError(Exception):
@@ -52,6 +54,11 @@ def flat(geometry):
     return shapely.transform(geometry, project)
 
 
+def km2(geometry):
+    """The land of a geometry drawn in degrees, in km2."""
+    return 0.0 if geometry.is_empty else flat(geometry).area
+
+
 def split(text):
     """A zones.yaml text as the lines outside the block of the stages and the lines inside it: None for the inside
     where the two lines of the block do not both stand, in their order."""
@@ -64,10 +71,12 @@ def split(text):
 
 
 def outside(text):
-    """A zones.yaml text without the block of the stages: the keeper's own entries, as they were written. A text
-    with no block is given back as it is."""
-    lines, inside = split(text)
-    return text if inside is None else "".join(f"{line}\n" for line in lines)
+    """A zones.yaml text without the block of the stages, in one form whether the block stands or not: the keeper's
+    own lines, without the blank lines at the end, which a run of the task takes away where it writes the block."""
+    lines, _ = split(text)
+    while lines and not lines[-1].strip():
+        lines.pop()
+    return "".join(f"{line}\n" for line in lines)
 
 
 def stage_id(zone, cutters, taken):
@@ -77,38 +86,32 @@ def stage_id(zone, cutters, taken):
     return next(f"{zone}-cut-{digits[:n]}" for n in range(6, 65) if f"{zone}-cut-{digits[:n]}" not in taken)
 
 
-def write(file, text):
-    """Writes a file whole or not at all: a page generator's check copies the folder while a task runs."""
-    file.parent.mkdir(parents=True, exist_ok=True)
-    temporary = file.with_name(f"{file.name}.{os.getpid()}.tmp")
-    temporary.write_text(text)
-    temporary.replace(file)
-
-
-def stages_of(pages, shapes, priority, family):
-    """The rule alone. `pages` gives each page's zone ids in the story's order, `shapes` each zone's outline in km,
-    `family` each zone's family and `priority` each family's number. Returns the stages by id, each with its `zone`,
-    its `cutters` and its `pages`."""
+def stages_of(pages, shapes, priority, family, taken=(), area=lambda geometry: geometry.area):
+    """The rule alone. `pages` gives each page's zone ids in the story's order, `shapes` each zone's outline,
+    `family` each zone's family and `priority` each family's number; `area` measures a geometry in km2, and `taken`
+    holds the ids a stage may not take. The outlines are cut as they are drawn, as the engine cuts them, and only
+    the result is measured: a border two zones share is one line in degrees and not on a projection. Returns the
+    stages by id, each with its `zone`, its `cutters` and its `pages`."""
     over = {}
 
     def lies_over(upper, lower):
         if (upper, lower) not in over:
-            over[(upper, lower)] = shapes[upper].intersection(shapes[lower]).area > SLIVER
+            over[(upper, lower)] = area(shapes[upper].intersection(shapes[lower])) > SLIVER
         return over[(upper, lower)]
 
-    shown = {}
+    shown, order = {}, {page: n for n, page in enumerate(pages)}
     for page, zones in pages.items():
         for zone in zones:
             cutters = tuple(sorted(
                 other for other in zones
                 if other != zone and priority[family[other]] < priority[family[zone]] and lies_over(other, zone)))
             shown.setdefault(zone, {}).setdefault(cutters, []).append(page)
-    taken, found = set(shapes), {}
+    taken, found = set(taken) | set(shapes), {}
     for zone in sorted(shown):
         groups = []  # the land left, the first set of cutters that leaves it, and the pages
         for cutters in sorted(shown[zone]):
             left = shapes[zone].difference(unary_union([shapes[c] for c in cutters])) if cutters else shapes[zone]
-            same = next((g for g in groups if g[0].symmetric_difference(left).area <= SLIVER), None)
+            same = next((g for g in groups if area(g[0].symmetric_difference(left)) <= SLIVER), None)
             if same:
                 same[2].extend(shown[zone][cutters])
             else:
@@ -120,9 +123,18 @@ def stages_of(pages, shapes, priority, family):
                 continue  # the zone itself stands on the pages where nothing lies over it
             ident = stage_id(zone, cutters, taken)
             taken.add(ident)
-            order = {page: n for n, page in enumerate(pages)}
             found[ident] = {"zone": zone, "cutters": list(cutters), "pages": sorted(of, key=order.get)}
     return found
+
+
+def properties(file):
+    """The properties of a GeoJSON Feature, empty where the file does not read as one."""
+    try:
+        feature = json.loads(file.read_text())
+    except (OSError, ValueError):
+        return {}
+    props = feature.get("properties") if isinstance(feature, dict) else None
+    return props if isinstance(props, dict) else {}
 
 
 class Stages:
@@ -134,7 +146,8 @@ class Stages:
         self.entries_file = self.story / "shared" / "zones.yaml"
         self.book = self.story.parent / "shared" / "zones"
         self.record = self.story / ".plan" / "stages.yaml"
-        # the digest of the inputs of the last run, kept out of the record so that it changes with a stage alone
+        # The digests of the inputs of the last run and of the record it wrote. Kept out of the record, which so
+        # changes with a stage alone: every page generator is run again when a file of .plan/ changes.
         self.checked = self.story / ".plan" / "stages.checked"
 
     @property
@@ -147,7 +160,10 @@ class Stages:
 
     def entries(self):
         """The keeper's entries of zones.yaml by id: those outside the block of the stages."""
-        data, _ = read_json_yaml_text(outside(self.text()))
+        try:
+            data = parse_json_rules(outside(self.text()))
+        except Exception:  # noqa: BLE001 - a text that does not parse has no entries, as Zones.entries reads one
+            data = None
         return data if isinstance(data, dict) else {}
 
     def maps(self):
@@ -155,7 +171,8 @@ class Stages:
         return sorted((self.story / ".plan").glob("*/map.yaml"))
 
     def pages(self):
-        """Each page's zone ids as the plan lists them, in the story's order. A phase page is in no map.yaml."""
+        """Each page's zone ids as the plan lists them, in the story's order. A phase page is in no map.yaml: the
+        check of a battle's pages holds it to the zones of its battle's page, so it adds no pair of zones."""
         found = {}
         for file in self.maps():
             data, _ = read_json_yaml(file, copy=False)
@@ -165,31 +182,36 @@ class Stages:
                     found[page] = [z.get("id") if isinstance(z, dict) else z for z in zones]
         return found
 
-    def priorities(self):
-        """Each family's priority number by its id and by each alias, from story.yaml, which the engine reads."""
+    def families(self):
+        """The families of story.yaml, which the engine reads, each with its priority number and its aliases."""
         data, _ = read_json_yaml(self.story / "story.yaml", copy=False) if (self.story / "story.yaml").is_file() \
             else (None, None)
         families = data.get("families") if isinstance(data, dict) else None
-        ids, numbers = {}, {}
-        for ident, entry in (families.items() if isinstance(families, dict) else ()):
-            entry = entry if isinstance(entry, dict) else {}
-            numbers[ident] = entry.get("priority", 0)
-            for name in (ident, *(entry.get("aliases") or [])):
-                ids[name] = ident
-        return ids, numbers
+        return {ident: {"priority": entry.get("priority", 0), "aliases": list(entry.get("aliases") or [])}
+                for ident, entry in (families.items() if isinstance(families, dict) else ())
+                if isinstance(entry, dict)}
 
-    def source(self, ident, entries, seen=()):
-        """How the engine finds a zone: the story's file of the id anywhere under shared/zones/, else the entry of
-        zones.yaml through the zone it names, else the book's zone. The file, the family it or an entry on the way
-        names, and the zone's own `clip`: (None, None, None) where nothing of that id stands."""
-        files = sorted(self.folder.rglob(f"{ident}.geojson")) if self.folder.is_dir() else []
-        if files:
-            props = properties(files[0])
-            return files[0], props.get("family"), props.get("clip")
+    def files(self):
+        """The story's zone files by the id the engine gives each: its `id`, else its name without a number that
+        leads it. A folder whose name starts with a dot is not read."""
+        found = {}
+        for file in sorted(self.folder.rglob("*.geojson")) if self.folder.is_dir() else ():
+            if any(part.startswith(".") for part in file.relative_to(self.folder).parts):
+                continue
+            found.setdefault(properties(file).get("id") or re.sub(r"^\d+-", "", file.stem), file)
+        return found
+
+    def source(self, ident, entries, files, seen=()):
+        """How the engine finds a zone: the story's file of the id, else the entry of zones.yaml through the zone
+        it names, else the book's zone. The file, the family it or an entry on the way names, and the zone's own
+        `clip`: (None, None, None) where nothing of that id stands."""
+        if ident in files:
+            props = properties(files[ident])
+            return files[ident], props.get("family"), props.get("clip")
         entry = entries.get(ident)
         target = entry.get("zone") if isinstance(entry, dict) else None
         if isinstance(target, str) and target not in seen:
-            file, family, _ = self.source(target, entries, (*seen, ident))
+            file, family, _ = self.source(target, entries, files, (*seen, ident))
             if file:
                 return file, entry.get("family") or family, entry.get("clip")
         book = self.book / ident / "zone.geojson"
@@ -199,22 +221,25 @@ class Stages:
         return None, None, None
 
     def inputs(self):
-        """A digest of what the rule reads: the keeper's entries, the outline files, the plan's map.yaml files and
-        the families of story.yaml. Never the block the task writes, so a run leaves it as it found it."""
-        files = [*self.maps(), self.story / "story.yaml"]
-        files += sorted(self.folder.rglob("*.geojson")) if self.folder.is_dir() else []
-        files += sorted(self.book.rglob("zone.geojson")) if self.book.is_dir() else []
-        found = {str(f): hashlib.sha256(f.read_bytes()).hexdigest() for f in files if f.is_file()}
-        return hashlib.sha256(json.dumps([found, outside(self.text())], sort_keys=True).encode()).hexdigest()
+        """A digest of what the rule reads and of nothing else: the keeper's entries, the families, the plan's
+        map.yaml files and the outline of each zone a page lists. Never the block the task writes, so a run leaves
+        it as it found it, and never a path above the book's folder, so another checkout gives the same."""
+        entries, files = self.entries(), self.files()
+        zones = sorted({z for zones in self.pages().values() for z in zones if isinstance(z, str)})
+        read = [*self.maps(), *(file for zone in zones if (file := self.source(zone, entries, files)[0]))]
+        found = {str(f.relative_to(self.story.parent)): hashlib.sha256(f.read_bytes()).hexdigest() for f in read}
+        parts = [found, zones, outside(self.text()), self.families()]
+        return hashlib.sha256(json.dumps(parts, sort_keys=True).encode()).hexdigest()
 
     def compute(self):
         """The stages the rule gives the story as it stands. Raises StageError with a line for each zone of a
-        map.yaml that has no outline the rule can read."""
-        pages, entries = self.pages(), self.entries()
-        ids, numbers = self.priorities()
+        map.yaml that the rule cannot read."""
+        pages, entries, files, families = self.pages(), self.entries(), self.files(), self.families()
+        ids = {name: ident for ident, entry in families.items() for name in (ident, *entry["aliases"])}
+        numbers = {ident: entry["priority"] for ident, entry in families.items()}
         shapes, family, clips, lacks = {}, {}, {}, []
         for zone in sorted({z for zones in pages.values() for z in zones}, key=str):
-            file, named, clip = self.source(zone, entries) if isinstance(zone, str) else (None, None, None)
+            file, named, clip = self.source(zone, entries, files) if isinstance(zone, str) else (None, None, None)
             if file is None:
                 lacks.append(f"the zone `{zone}` of a map.yaml: its file in shared/zones/, or its entry in zones.yaml")
                 continue
@@ -224,7 +249,7 @@ class Stages:
                 polygons = [g for g in getattr(drawn, "geoms", [drawn]) if g.geom_type in ("Polygon", "MultiPolygon")]
                 if not polygons:
                     raise ValueError("no polygon")
-                shapes[zone] = flat(unary_union(polygons))
+                shapes[zone] = unary_union(polygons)
             except Exception as error:  # noqa: BLE001 - whatever stops the reading, the line names the zone
                 lacks.append(f"the zone `{zone}`: an outline that reads as a polygon, not: {error}")
                 continue
@@ -234,7 +259,10 @@ class Stages:
             family[zone], clips[zone] = ids[named], clip
         if lacks:
             raise StageError(lacks)
-        found = stages_of(pages, shapes, numbers, family)
+        try:
+            found = stages_of(pages, shapes, numbers, family, taken={*entries, *files}, area=km2)
+        except shapely.errors.GEOSException as error:
+            raise StageError([f"outlines that can be cut by each other, not: {error}"]) from error
         for stage in found.values():
             if clips.get(stage["zone"]):
                 stage["clip"] = clips[stage["zone"]]
@@ -252,43 +280,61 @@ class Stages:
             return {}
         return {stage["zone"]: ident for ident, stage in self.recorded().items() if page in (stage.get("pages") or ())}
 
-    def base(self, ident):
-        """The zone a stage of the record is a stage of, else the id itself."""
-        stage = self.recorded().get(ident) if self.ruled else None
-        return stage.get("zone", ident) if stage else ident
-
     def block(self, found):
-        """The lines of the block that hold these stages, without its two lines."""
+        """The lines of the block that hold these stages, without its two lines. A stage names its zone and the
+        zone's own clip, and no name or family: the engine takes both from the zone, and a name of its own would
+        be a key of the catalogue for each stage and each language."""
         return [f"{ident}: " + json.dumps({"zone": s["zone"], **({"clip": s["clip"]} if s.get("clip") else {})},
                                           ensure_ascii=False) for ident, s in sorted(found.items())]
 
+    def record_text(self, found):
+        return HEAD + "".join(f"{ident}: {json.dumps(stage, ensure_ascii=False)}\n"
+                              for ident, stage in sorted(found.items()))
+
+    def stand(self, found):
+        """True where the record and the block are those of these stages, to the letter: a record a hand changed
+        would hold a page to a stage that is not its own."""
+        _, inside = split(self.text())
+        return (self.record.is_file() and self.record.read_text() == self.record_text(found)
+                and [line for line in inside or [] if line.strip()] == self.block(found))
+
+    def marks(self):
+        """What `stages.checked` holds where the stages stand: the digest of the inputs, and of the record."""
+        record = hashlib.sha256(self.record.read_bytes()).hexdigest() if self.record.is_file() else ""
+        return json.dumps({"inputs": self.inputs(), "record": record})
+
     def stale(self):
         """What the stages wait for, a line each: nothing where the record and the block are what the rule gives the
-        story as it stands, and nothing for a story built before the rule."""
+        story as it stands, and nothing for a story built before the rule. Where the digests do not say so, as in
+        a new checkout, which has none, the rule is run: stages that stand as it gives them get their digests."""
         if not self.ruled:
             return []
-        if not (self.checked.is_file() and self.checked.read_text() == self.inputs()):
-            return ["the stages, which the task stage-zones makes from the plan and the outlines as they stand"]
-        _, inside = split(self.text())
-        if [line for line in inside or [] if line.strip()] != self.block(self.recorded()):
-            return ["the block of the stages in shared/zones.yaml, as .plan/stages.yaml gives it"]
+        if self.checked.is_file() and self.checked.read_text() == self.marks() and self.stand(self.recorded()):
+            return []
+        try:
+            found = self.compute()
+        except StageError:
+            return [WAITS]
+        if not self.stand(found):
+            return [WAITS]
+        write(self.checked, self.marks(), self.story)
         return []
 
     def settle(self):
-        """Computes the stages and writes the record, the block and the digest: what stopped it, a line each. A
+        """Computes the stages and writes the block, the record and the digests: what stopped it, a line each. A
         story with no stage gets no block, and a file with none is not written."""
         if not self.ruled:
             return []
+        # A stage that stands outside the block, as a block that lost one of its lines or was written twice leaves
+        # it, goes before anything is read: to the rule it would be an entry of the keeper's, whose id no stage may
+        # take, and every stage of that cut would get a longer id. The record says which lines were the block's.
         lines, inside = split(self.text())
-        if inside is None:
-            # A block that lost one of its lines: its entries are taken out by the ids the record names, before
-            # anything is read, so that they are no entries of the keeper's to the rule or to the digest.
-            known = set(self.recorded())
-            kept = [line for line in lines if line.strip() not in (START, END)
-                    and line.split(":", 1)[0].strip() not in known]
-            if kept != lines:
-                write(self.entries_file, "".join(f"{line}\n" for line in kept))
-        inputs = self.inputs()
+        known, form = set(self.recorded()), set(self.block(self.recorded()))
+        kept = [line for line in lines if line.strip() not in form and not (
+            inside is None and (line.strip() in (START, END) or line.split(":", 1)[0].strip() in known))]
+        if kept != lines:
+            block = [] if inside is None else [START, *inside, END]
+            write(self.entries_file, "".join(f"{line}\n" for line in [*kept, *block]), self.story)
         try:
             found = self.compute()
         except StageError as error:
@@ -301,27 +347,17 @@ class Stages:
             block = [START, *self.block(found), END] if found else []
             new = "".join(f"{line}\n" for line in [*lines, *block])
             if new != text:
-                write(self.entries_file, new)
-        record = HEAD + "".join(f"{ident}: {json.dumps(stage, ensure_ascii=False)}\n"
-                                for ident, stage in sorted(found.items()))
-        if not (self.record.is_file() and self.record.read_text() == record):
-            write(self.record, record)
-        write(self.checked, inputs)
+                write(self.entries_file, new, self.story)
+        if not (self.record.is_file() and self.record.read_text() == self.record_text(found)):
+            write(self.record, self.record_text(found), self.story)
+        write(self.checked, self.marks(), self.story)
         return []
 
 
-def properties(file):
-    """The properties of a GeoJSON Feature, empty where the file does not read as one."""
-    try:
-        feature = json.loads(file.read_text())
-    except (OSError, ValueError):
-        return {}
-    return (feature.get("properties") or {}) if isinstance(feature, dict) else {}
-
-
-def read_json_yaml_text(text):
-    """A YAML text as data, and what stops it from parsing."""
-    try:
-        return parse_json_rules(text), None
-    except Exception as error:  # noqa: BLE001 - a text that does not parse has no entries, as Zones.entries reads one
-        return None, str(error)
+def write(file, text, story):
+    """Writes a file whole or not at all. The temporary file is in the story's folder itself: a page generator's
+    check copies `.plan/` and `shared/` while a task runs, and digests every file of `.plan/`."""
+    file.parent.mkdir(parents=True, exist_ok=True)
+    temporary = Path(story) / f".{file.name}.{os.getpid()}.tmp"
+    temporary.write_text(text)
+    temporary.replace(file)

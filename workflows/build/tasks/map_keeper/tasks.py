@@ -156,6 +156,6 @@ class StageZones(StoryTask):
             return True
         if not self.problems:
             return False  # the stages are not those of the story as it stands: Winslow runs the task
-        self.require_action(f"the stages wait for {len(self.problems)} outlines the rule cannot read",
+        self.require_action(f"the stages wait for {len(self.problems)} zones the rule cannot read",
                             context={"lacks": first(self.problems)})
         return True

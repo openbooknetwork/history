@@ -208,7 +208,7 @@ def pick_by_zones(dir_, story, pages, files, wanted):
         """The zone whose outline an entry is drawn on, through each entry on the way: a stage of a zone that takes
         another's outline is two entries from its file. An id with no entry is its own."""
         seen = set()
-        while z not in seen and field(field(entries, z), "zone") is not None:
+        while isinstance(z, str) and z not in seen and isinstance(field(field(entries, z), "zone"), str):
             seen.add(z)
             z = field(field(entries, z), "zone")
         return z
@@ -248,7 +248,7 @@ def pick_by_zones(dir_, story, pages, files, wanted):
             raise TypeError(f"the zones of {files[p]} are no list")
         seen = {}
         for z in listed:
-            for v in (z, field(field(entries, z), "zone") if isinstance(z, str) else None):
+            for v in (z, drawn(z)):
                 if v and isinstance(v, str):
                     seen[v] = (v, fills(field(y, "bbox"), v))
         shows[p] = seen

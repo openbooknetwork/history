@@ -15,4 +15,5 @@ zones against the claims before any section draws on them.
 
 Your task is `draw-zones`. Its file, `workflows/build/tasks/map_keeper/draw_zones.md`, says what to read, gives the
 steps, and says how you answer the map auditor's review. The task `share-zones` is Winslow's own work, and asks you
-only where it fails: `workflows/build/tasks/map_keeper/share_zones.md`.
+only where it fails: `workflows/build/tasks/map_keeper/share_zones.md`. So is the task `stage-zones`, with
+`workflows/build/tasks/map_keeper/stage_zones.md`.

@@ -13,8 +13,10 @@ from types import SimpleNamespace
 
 import pytest
 from shapely.geometry import box
+from winslow.exceptions import ConstraintRejection
 
 from story import stages
+from story.battles import BattlePages
 from story.disk import CONTENT
 from story.maps import SectionMaps
 from story.stages import EARTH, END, START, Stages, flat, outside, stage_id, stages_of
@@ -141,13 +143,29 @@ def test_a_run_writes_the_record_and_the_block_and_a_second_run_changes_nothing(
     before = {f: f.read_bytes() for f in (made.entries_file, made.record)}
     assert made.settle() == [] and {f: f.read_bytes() for f in before} == before
     assert made.of("landing") == {"realm": next(i for i, s in record.items() if s["pages"] == ["landing"])}
-    assert made.of("peace") == {} and made.base(next(iter(record))) == "realm" and made.base("realm") == "realm"
+    assert made.of("peace") == {}
 
 
-def test_a_zone_that_takes_an_outline_is_cut_as_that_outline_and_has_no_stage_alone(story):
-    # realm-later stands on one page: one cut, so no stage, though it reads its outline through an entry
-    Stages(story).settle()
-    assert all(stage["zone"] == "realm" for stage in Stages(story).recorded().values())
+def test_a_zone_is_read_as_the_engine_finds_it(story):
+    """Through an entry that names an entry, with the family an entry on the way gives, by a family's alias, from
+    the book's folder, and from a file that names its own id."""
+    (story / "shared" / "zones.yaml").write_text(
+        KEEPER + "realm-last: { zone: realm-later }\nrebels: { zone: realm, family: held }\n")
+    book = story.parent / "shared" / "zones" / "old-patch"
+    book.mkdir(parents=True)
+    (book / "zone.geojson").write_text(feature("held", 38, 38, 40, 40))
+    (story / "shared" / "zones" / "030-anything.geojson").write_text(feature("the-realm", 30, 30, 40, 40, id="aka"))
+    (story / ".plan" / "010-first" / "map.yaml").write_text(json.dumps({
+        "one": {"zones": ["realm-last", "patch-1914"]}, "two": {"zones": ["realm-last", "old-patch"]},
+        "three": {"zones": ["aka", "rebels"]}, "four": {"zones": ["aka"]}}))
+    made = Stages(story)
+    assert made.settle() == []
+    assert sorted((s["zone"], s["cutters"], s["pages"]) for s in made.recorded().values()) == [
+        ("aka", ["rebels"], ["three"]),  # the entry's own family cuts, though its outline is the realm's
+        ("realm-last", ["old-patch"], ["two"]), ("realm-last", ["patch-1914"], ["one"])]
+    # the stage of a zone that has no file takes that zone's outline through its entries, and no clip of another
+    assert [line for line in made.entries_file.read_text().splitlines() if line.startswith("realm-last-cut")] == [
+        f'{ident}: {{"zone": "realm-last"}}' for ident in sorted(i for i in made.recorded() if "last" in i)]
 
 
 def test_the_block_is_found_by_its_lines_and_put_back_where_a_hand_changed_it(story):
@@ -156,9 +174,9 @@ def test_the_block_is_found_by_its_lines_and_put_back_where_a_hand_changed_it(st
     text = made.entries_file.read_text()
     # share-zones and `harita zones --share` append at the end of the file, after the block
     made.entries_file.write_text(text + 'realm-1920: {"zone": "realm", "name": "Realm"}\n')
-    # a new entry of the keeper's is a new input: the rule runs, and the entry stays where it was put
-    assert made.stale() and made.settle() == [] and not made.stale()
-    # the block is written at the end again, and the keeper's lines are as they were, in their order
+    # an entry no page lists moves no stage: the stages stand, the block is found where it is
+    assert not made.stale() and made.settle() == [] and not made.stale()
+    # a run writes the block at the end again, and the keeper's lines are as they were, in their order
     assert outside(made.entries_file.read_text()) == KEEPER + 'realm-1920: {"zone": "realm", "name": "Realm"}\n'
     assert made.entries_file.read_text().endswith(f"{END}\n")
     stage = next(iter(made.recorded()))
@@ -176,11 +194,83 @@ def test_a_changed_plan_or_outline_makes_the_stages_stale_and_a_stage_that_ends_
     made = Stages(story)
     made.settle()
     (story / "shared" / "zones" / "patch-1915.geojson").write_text(feature("held", 30, 30, 34, 34))
-    assert made.stale() and made.settle() == [] and len(made.recorded()) == 2
+    # a patch that grew moves no page to another stage: the stages stand, and no page generator is woken
+    record = made.record.read_bytes()
+    assert not made.stale() and made.settle() == [] and made.record.read_bytes() == record
     plan = story / ".plan" / "010-first" / "map.yaml"
     plan.write_text(json.dumps({"peace": {"zones": ["realm", "next"]}}))
     assert made.stale() and made.settle() == [] and made.recorded() == {}
     assert made.entries_file.read_text() == KEEPER
+
+
+@pytest.mark.parametrize("end", ["\n\n\n", "", "\n"])
+def test_a_run_leaves_nothing_stale_however_the_keepers_file_ends(story, end, monkeypatch, tmp_path):
+    monkeypatch.setattr("story.changes.SNAPSHOTS", tmp_path / "snapshots")
+    (story / "shared" / "zones.yaml").write_text(KEEPER.rstrip("\n") + end)
+    made, zones = Stages(story), Zones(story)
+    alike, fingerprint = zones.alike_inputs(), zones.fingerprint()
+    assert made.settle() == [] and not made.stale() and START in made.entries_file.read_text()
+    # nor is the report of share-zones thrown away, or the audit of the zones opened
+    assert zones.alike_inputs() == alike and zones.fingerprint() == fingerprint
+
+
+def test_only_what_the_rule_reads_makes_the_stages_stale(story):
+    made = Stages(story)
+    made.settle()
+    marks = made.checked.read_text()
+    data = json.loads((story / "story.yaml").read_text())
+    (story / "story.yaml").write_text(json.dumps({**data, "cover": "an-image", "draft": True}))
+    book = story.parent / "shared" / "zones" / "another-story-s"
+    book.mkdir(parents=True)
+    (book / "zone.geojson").write_text(feature("held", 0, 0, 1, 1))
+    (story / "shared" / "zones" / "unlisted.geojson").write_text(feature("held", 30, 30, 39, 39))
+    assert not made.stale() and made.checked.read_text() == marks
+    data["families"]["held"]["priority"] = 9
+    (story / "story.yaml").write_text(json.dumps(data))
+    assert made.stale() and made.settle() == [] and made.recorded() == {}
+
+
+def test_a_new_checkout_has_no_digest_and_stages_that_stand_get_theirs(story):
+    made = Stages(story)
+    made.settle()
+    made.checked.unlink()
+    assert made.stale() == [] and made.checked.is_file()
+
+
+def test_a_record_a_hand_changed_is_stale_and_a_run_puts_it_back(story):
+    made = Stages(story)
+    made.settle()
+    right = made.record.read_text()
+    made.record.write_text(right.replace('"landing"', '"peace"'))
+    assert made.stale() and made.settle() == [] and made.record.read_text() == right and not made.stale()
+
+
+def test_a_block_that_stands_twice_is_one_block_after_a_run(story):
+    made = Stages(story)
+    made.settle()
+    _, inside = stages.split(made.entries_file.read_text())
+    made.entries_file.write_text(made.entries_file.read_text() + "".join(f"{line}\n" for line in inside))
+    assert made.stale() and made.settle() == [] and not made.stale()
+    assert made.entries_file.read_text().count("-cut-") == 2 and outside(made.entries_file.read_text()) == KEEPER
+
+
+def test_a_border_two_zones_share_is_no_overlap_though_their_points_differ(tmp_path):
+    """One slanted line of a degree, drawn with a middle point by one zone and without it by the other: the same
+    line in degrees, as the engine reads it, and 9 km2 apart on the projection."""
+    story = tmp_path / "content" / "a-new-story"
+    (story / "shared" / "zones").mkdir(parents=True)
+    (story / ".plan" / "010-first").mkdir(parents=True)
+    def zone(family, ring):
+        return json.dumps({"type": "Feature", "properties": {"family": family},
+                           "geometry": {"type": "Polygon", "coordinates": [ring]}})
+    (story / "shared" / "zones" / "west.geojson").write_text(
+        zone("realm", [[30, 40], [31, 41], [30, 41], [30, 40]]))
+    (story / "shared" / "zones" / "east.geojson").write_text(
+        zone("held", [[30, 40], [31, 40], [31, 41], [30.5, 40.5], [30, 40]]))
+    (story / "story.yaml").write_text(json.dumps({"families": {"held": {"priority": 0}, "realm": {"priority": 5}}}))
+    (story / ".plan" / "010-first" / "map.yaml").write_text(json.dumps({
+        "both": {"zones": ["west", "east"]}, "alone": {"zones": ["west"]}}))
+    assert Stages(story).compute() == {}
 
 
 def test_a_story_with_no_stage_gets_no_block_and_its_file_is_not_written(story):
@@ -262,6 +352,74 @@ def test_the_maps_check_holds_a_page_to_its_stage_letter_for_letter(story):
     page = next((story / "pages" / "010-first").glob("*-peace")) / "page.yaml"
     page.write_text(page.read_text().replace('"realm"', f'"{stage}"'))
     assert lacks("peace") == ["the `zones` of map.yaml"]
+
+
+def battle(story, zones):
+    """The phase page of a battle whose own page is `landing`, with these zones."""
+    maps = section(story)
+    (story / ".plan" / "010-first" / "battles.yaml").write_text(json.dumps([{"id": "the-battle", "page": "landing"}]))
+    folder = story / "pages" / "010-first" / "011-landing-the-assault"
+    (folder / "text").mkdir(parents=True)
+    (folder / "page.yaml").write_text(json.dumps({"zones": zones, "emblem": {"kind": "battle-plan", "units": [{}]}}))
+    (folder / "text" / "en.md").write_text("The assault.")
+    (story / ".plans").mkdir()
+    (story / ".plans" / "the-battle.mjs").write_text("")
+    maps.list.pages.append({"id": "landing-the-assault", "phase_of": "the-battle"})
+    return BattlePages(story, maps.list, "the-battle")
+
+
+def test_a_phase_page_lists_no_zone_that_its_battles_page_does_not(story, monkeypatch):
+    """The engine pairs the zones of every page, and the rule reads the pages of map.yaml alone."""
+    assert battle(story, []).lacks() == [] and battle_again(story, ["realm", "patch-1914"]).lacks() == []
+    assert battle_again(story, ["realm", "patch-1915"]).lacks() == [
+        "the phase page `landing-the-assault`: no zone but those of the battle's page `landing`, not `patch-1915`"]
+    monkeypatch.setattr(stages, "BEFORE_STAGES", ("a-new-story",))
+    assert battle_again(story, ["realm", "patch-1915"]).lacks() == []  # a story before the rule is held to nothing new
+
+
+def battle_again(story, zones):
+    shutil.rmtree(story / "pages")
+    shutil.rmtree(story / ".plans")
+    return battle(story, zones)
+
+
+def test_the_gate_of_the_stages_blocks_while_they_are_stale_and_never_a_story_before_the_rule(story, monkeypatch):
+    from workflows.build.constraints import StagedByRule, ZonesStaged
+    task = SimpleNamespace(story=story)
+    with pytest.raises(ConstraintRejection, match="the stages wait for stage-zones"):
+        ZonesStaged(None).apply(task)
+    Stages(story).settle()
+    assert ZonesStaged(None).apply(task) is True and StagedByRule(None).apply(task) is True
+    (story / ".plan" / "010-first" / "map.yaml").write_text(json.dumps({"peace": {"zones": ["realm", "patch-1915"]},
+                                                                        "front": {"zones": ["realm"]}}))
+    with pytest.raises(ConstraintRejection):
+        ZonesStaged(None).apply(task)
+    monkeypatch.setattr(stages, "BEFORE_STAGES", ("a-new-story",))
+    assert ZonesStaged(None).apply(task) is True
+    with pytest.raises(ConstraintRejection, match="before the rule"):
+        StagedByRule(None).apply(task)
+
+
+def test_the_task_fails_its_check_until_its_run_and_asks_the_keeper_for_a_zone_it_cannot_read(story):
+    """The check and the run as Winslow calls them: False sends Winslow to the run, and the check after it passes."""
+    from workflows.build.tasks.map_keeper.tasks import StageZones
+
+    def task():
+        asked = []
+        one = SimpleNamespace(story=story,
+                              require_action=lambda message, context=None: asked.append((message, context)))
+        one.problems = StageZones.problems.fget(one)  # what Winslow reads once for a pass
+        return one, asked
+
+    one, asked = task()
+    assert StageZones.check(one) is False and not asked
+    StageZones.run(one)
+    one, asked = task()
+    assert StageZones.check(one) is True and not asked
+    (story / ".plan" / "010-first" / "map.yaml").write_text(json.dumps({"peace": {"zones": ["realm", "nowhere"]}}))
+    one, asked = task()
+    assert StageZones.check(one) is True and len(asked) == 1
+    assert "1 zones the rule cannot read" in asked[0][0] and "`nowhere`" in asked[0][1]["lacks"][0]
 
 
 EAST = CONTENT / "ww1-east-1914-1916"

@@ -11,7 +11,8 @@ from .fullplan import section_list_lacks
 from .mapdesign import MapDesign
 from .pagelists import PageLists
 from .reviews import digest
-from .maps import SectionMaps, run
+from .stages import Stages
+from .maps import SectionMaps, ids, run
 from .validators.names_check import NamesFileError, names_check
 from .validators.rules_lint import lint
 from .validators.units_check import Unreadable, units_check
@@ -85,6 +86,28 @@ class BattlePages:
                 lacks.append(f"the phase page `{page}`: its text, text/en.md")
         missing = sorted(planned - drawn)
         lacks += [f"the unit `{unit}` of the battle's plan, on one of its phase pages" for unit in missing]
+        return lacks + self.zone_lacks(folders)
+
+    def zone_lacks(self, folders):
+        """The zones a phase page lists that the battle's own page does not, a line each, in a story whose stages
+        are made by rule. The engine cuts a zone by every zone that shares any page with it, a phase page too, and
+        the rule reads the pages of `map.yaml` alone: a phase page that showed a zone beside one its battle's page
+        does not pair them would cut that zone on every page of the story, and no stage would mend it."""
+        if not Stages(self.story).ruled:
+            return []
+        home = next((b.get("page") for b in self.maps.plan("battles.yaml") or []
+                     if isinstance(b, dict) and b.get("id") == self.battle), None)
+        folder = self.maps.page_folder(home) if isinstance(home, str) else None
+        if folder is None:
+            return []  # the section's maps say what its page lacks
+        data, _ = read_json_yaml(folder / "page.yaml") if (folder / "page.yaml").is_file() else (None, None)
+        shown = set(ids(data.get("zones"))) if isinstance(data, dict) else set()
+        lacks = []
+        for page, folder in folders.items():
+            data, _ = read_json_yaml(folder / "page.yaml") if (folder / "page.yaml").is_file() else (None, None)
+            more = [z for z in ids(data.get("zones") if isinstance(data, dict) else None) if z not in shown]
+            lacks += [f"the phase page `{page}`: no zone but those of the battle's page `{home}`, not `{zone}`"
+                      for zone in more]
         return lacks
 
     def written(self):

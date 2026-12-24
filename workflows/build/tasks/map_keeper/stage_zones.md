@@ -23,7 +23,9 @@ outline.
    entry in `zones.yaml`: draw it, or give it its entry. Where the map design does not name it, it is a fault of
    the plan and goes into your report.
 2. An outline that is no polygon is a fault of your generator: put it right there and run it.
-3. Check the task. Winslow then makes the stages.
+3. A zone whose family `story.yaml` does not hold: where the zone's file or entry names the family wrongly, put
+   the name right. Where `story.yaml` lacks the family, it is the plan's to give and goes into your report.
+4. Check the task. Winslow then makes the stages.
 
 ## Limits
 

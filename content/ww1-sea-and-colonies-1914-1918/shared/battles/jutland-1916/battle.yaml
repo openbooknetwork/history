@@ -1,0 +1,20 @@
+lnglat: [5.90, 56.70]
+name: "Battle of Jutland"
+date: "31 May – 1 June 1916"
+result: "Disputed: the Germans sank more ships, and the British blockade stood"
+source: https://en.wikipedia.org/wiki/Battle_of_Jutland
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["John Jellicoe", "David Beatty"]
+    strength: "151 ships, with 28 modern battleships and 9 battlecruisers*"
+    casualties: "14 ships sunk; about 6,100 dead*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Reinhard Scheer", "Franz von Hipper"]
+    strength: "91, 99 or 101 ships, with 16 modern and 6 older battleships and 5 battlecruisers*"
+    casualties: "11 ships sunk; 2,551 dead, or about 2,400*"

@@ -1,0 +1,342 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id.
+the-fleets-miss:
+  bbox: [-4.2, 51.3, 9.0, 59.2]
+  zones: [germany-1914, britain-1914, neutral-1914, belgium-1914, france-1914,
+    austria-hungary-1914, italy-1915, central-powers-occupied-1916-03]
+  routes:
+    - id: high-seas-fleet-1916-sunderland
+      family: germany
+      stations: [the Jade, Terschelling, the North Sea, the Jade]
+      passage: "Newbolt, Naval Operations, vol. 4, chapter II, pp. 33 to 44; Scheer, chapter XI, pp. 180 to 183"
+      basis: reconstruction
+      why: >-
+        Out of the Jade in the evening of 18 August, then west, passing about 60 nautical miles north of Terschelling
+        at 3 to 5 a.m. (not at the island: about 54.4 N 5.0 E). The station the North Sea is the turn of 12.23 p.m. on
+        19 August: the flagship was located at 54.53 N 1.70 E at half past twelve. From there south-east, by 54.23 N
+        2.03 E at 2.45 p.m., then home to the Jade. The points are Newbolt's, the line between them is inferred.
+    - id: grand-fleet-1916-north-sea
+      family: britain
+      stations: [Scapa Flow, the North Sea]
+      passage: "Newbolt, Naval Operations, vol. 4, chapter II, pp. 33 to 43"
+      basis: reconstruction
+      why: >-
+        From Scapa Flow in the afternoon of 18 August to the meeting point at 56.50 N 0.33 E, due at 5 a.m. on the
+        19th; south, north from 7 to shortly after 9 a.m., south again. The line ends where Jellicoe stood at 2 p.m.,
+        about 55.15 N 1.25 E, reckoned from Newbolt's 40 miles north-north-west of the German flagship's place. It
+        leaves out the turn north, too short for the scale, and the way home.
+    - id: harwich-force-1916-brown-ridge
+      family: britain
+      stations: [Harwich, Brown Ridge, the North Sea]
+      passage: "Newbolt, Naval Operations, vol. 4, chapter II, pp. 34 to 40"
+      basis: reconstruction
+      why: >-
+        Harwich at 10.30 p.m. on 18 August, Brown Ridge by 3 a.m., about 52.6 N 3.3 E, then north at 20 knots from
+        shortly before 10 a.m. to 12.45 p.m., when it turned back. No source gives the point of the turn: the end,
+        about 53.5 N 3.0 E, is reckoned from the speed and the hours.
+  markers:
+    scapa-flow-august-1916:
+      name: Scapa Flow
+      what: "the base the Grand Fleet leaves in the afternoon of 18 August; about 58.90 N 3.05 W. Britain colour"
+      note: "The Grand Fleet sails, afternoon of 18 August 1916"
+      basis: sourced
+    jade-august-1916:
+      name: the Jade
+      what: "where the High Seas Fleet puts to sea; the bay of Wilhelmshaven, about 53.60 N 8.15 E. Germany colour"
+      note: "The High Seas Fleet sails, evening of 18 August 1916"
+      basis: sourced
+    harwich-august-1916:
+      name: Harwich
+      what: "the base of Tyrwhitt's light force; about 51.95 N 1.29 E. Britain colour"
+      note: "Tyrwhitt sails at 10:30 p.m. on 18 August 1916"
+      basis: sourced
+    sunderland-august-1916:
+      name: Sunderland
+      what: "the town Scheer means to shell and never reaches; about 54.91 N 1.38 W. Britain colour"
+      note: "Scheer's target, never reached, 19 August 1916"
+      basis: sourced
+    nottingham-sunk:
+      name: cruiser sunk in the North Sea
+      what: "the light cruiser Nottingham, sunk by U-52; about 55.6 N 0.25 E. Britain colour"
+      note: "The Nottingham sinks, 7:10 a.m. on 19 August 1916"
+      basis: reconstruction
+      why: >-
+        No file read gives the exact place. The Royal Navy (2025) has the wreck about 70 miles off the Northumberland
+        coast. Newbolt has Beatty 30 miles south of 56.50 N 0.33 E at 5 a.m. and then steaming south at 18 knots, with
+        the Nottingham in the screen ahead when hit at about 6 a.m. The point fits both. The label names no ship, since
+        names.yaml has no entry for one.
+    falmouth-sunk:
+      name: Flamborough Head
+      what: >-
+        the light cruiser Falmouth, sunk under tow for the Humber; five miles off the shore on the southern side of the
+        head, about 54.03 N 0.02 E. Britain colour
+      note: "The Falmouth sinks off the head, 20 August 1916"
+      basis: sourced
+  unmarked:
+    Jutland: "the battle before this section, named as what came before"
+    the Firth of Forth: "where Beatty's battlecruisers come from: the page shows six markers and its card"
+    Cromarty: "a few ships come from there; passed through"
+    the Humber: "the port the Falmouth is towed for; passed through"
+    Terschelling: "a point on the German course, carried by the route"
+    Brown Ridge: "the Harwich Force's watching place, carried by its route"
+
+tabora:
+  bbox: [29.2, -7.0, 34.6, -1.9]
+  # allies-occupied-1916-08 holds St Michael and Shinyanga since the design's change of 25 December 2026 (050.35, 050.50).
+  zones: [germany-1914, britain-1914, belgium-1914, allies-occupied-1916-08]
+  routes:
+    - id: olsen-1916-tabora
+      family: belgium
+      stations: [Kigoma, the Malagarasi, Usoke, Lulanguru, Tabora]
+      passage: "Delpierre, Tabora 1916, p. 358"
+      basis: sourced
+      why: "Along the central railway: August at the Malagarasi, Usoke on 30 August, Lulanguru from 10 September."
+    - id: molitor-1916-tabora
+      family: belgium
+      stations: [St Michael, Itaga, Tabora]
+      passage: "Delpierre, Tabora 1916, p. 358; Smuts, dispatch in the London Gazette 29906, on the Lake area"
+      basis: sourced
+      why: "St Michael by 22 August, the hills of Itaga from 10 to 12 September, Tabora on the 19th."
+    - id: crewe-1916-shinyanga
+      family: britain
+      stations: [Mwanza, Shinyanga]
+      passage: "Smuts, dispatch in the London Gazette 29906, on the Lake area"
+      basis: sourced
+      why: >-
+        Shinyanga on 30 August. The line stops there: the column reached the railway at Igalulu about a week after 19
+        September, after the last day of the page.
+  markers:
+    tabora-1916:
+      name: Tabora
+      what: "the town the Belgians enter; 5.02 S 32.80 E. Belgium colour. It waits under the card"
+      note: "The Belgians march in, 19 September 1916"
+      basis: sourced
+      rank: 3
+    usoke-1916:
+      name: Usoke
+      what: "the railway station west of Tabora; about 5.1 S 32.3 E, on the railway. Belgium colour"
+      note: "Olsen takes the station, 30 August 1916"
+      basis: sourced
+      rank: 2
+    lulanguru-1916:
+      name: Lulanguru
+      what: "where Olsen's brigade fights west of Tabora; about 5.05 S 32.6 E, on the railway. Belgium colour"
+      note: "Olsen's brigade fights here, 10 to 12 September 1916"
+      basis: reconstruction
+      why: "Delpierre has it west of Tabora on Olsen's way along the railway; no file read gives the distance."
+      rank: 1
+    itaga-1916:
+      name: Itaga
+      what: "the hills where the northern brigade is thrown back; about 4.85 S 32.8 E. Germany colour"
+      note: "Germans dug in on the hills, 10 to 12 September 1916"
+      basis: reconstruction
+      why: "Delpierre has the northern brigade meet the hills on its way, and names.yaml north of Tabora; no distance."
+      rank: 2
+    kigoma-1916:
+      name: Kigoma
+      what: "the end of the railway on Lake Tanganyika, where Olsen starts; about 4.88 S 29.63 E. Belgium colour"
+      note: "In Belgian hands by early August 1916"
+      basis: sourced
+    mwanza-1916:
+      name: Mwanza
+      what: "the port on Lake Victoria from which Crewe comes south; about 2.52 S 32.90 E. Britain colour"
+      note: "The Germans leave the town, 14 July 1916"
+      basis: sourced
+  unmarked:
+    Dar es Salaam: "told in a line and far outside the frame, which is cut for the fight round Tabora"
+    Dodoma: "as Dar es Salaam"
+    Ujiji: "beside Kigoma; passed through"
+    Kigali: "taken in May, before the page; passed through"
+    Lake Tanganyika: "the west edge of the frame; no event of the page is on it"
+    Lake Victoria: "Mwanza stands on its shore"
+    the Malagarasi: "a halt of August, carried by Olsen's route"
+    St Michael: "the start of the northern route, which carries it"
+    Shinyanga: "the end of Crewe's route, which carries it"
+    Igalulu: "reached after the last day of the page"
+    Mahenge: "where Wahle is going; outside the frame, and reached after the page"
+
+raiders-and-turnips:
+  bbox: [-45.0, -40.0, 85.0, 63.0]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, portugal-1914, usa-1914, russia-1914,
+    austria-hungary-1914, italy-1915, neutral-1914, central-powers-occupied-1916-11, allies-occupied-1916-09]
+  routes:
+    - id: moewe-1916-atlantic
+      family: germany
+      stations: [the North Sea, the Faroe Islands, the Atlantic, Kiel]
+      passage: "Newbolt, Naval Operations, vol. 4, chapter VI, pp. 179, 191; Scheer, chapter XV (March 1917)"
+      basis: reconstruction
+      why: >-
+        Up the eastern side of the North Sea, west in about the latitude of the Faroes, and south. The station the
+        Atlantic is the first capture, 41.72 N 36.80 W on 2 December 1916. She went on into the South Atlantic and came
+        home up the middle of the ocean, by the Kattegat to Kiel. No file read gives the port she left, so the line
+        starts at sea in the south-east of the North Sea; the way between the points is inferred.
+    - id: wolf-1916-indian-ocean
+      family: germany
+      stations: [Kiel, the North Sea, the Atlantic, Dassen Island, Cape Agulhas, Colombo, Bombay]
+      passage: "Newbolt, vol. 4, chapter VI, pp. 209 to 214; Nerger, S.M.S. Wolf, Die Ausfahrt; Wikipedia, SMS Wolf (1913)"
+      basis: reconstruction
+      why: >-
+        From Kiel, which the Wikipedia article alone names, by the Skagerrak. Very far to the north, then down the
+        middle of the Atlantic to the Cape: Dassen Island on 16 January 1917, south of Cape Agulhas, and across the open
+        ocean to Colombo. Newbolt gives no day for the mines off Bombay; he names Colombo first and Bombay second. The
+        way between the points is inferred.
+  markers:
+    kiel-march-1917:
+      name: Kiel
+      what: "the port the Möwe comes home to; about 54.32 N 10.14 E. Germany colour"
+      note: "The Möwe is home, 22 March 1917"
+      basis: sourced
+    faroes-1916:
+      name: the Faroe Islands
+      what: "the latitude in which the Möwe turns west into the Atlantic; about 62.0 N 6.9 W. Germany colour"
+      note: "The Möwe turns west near here, November 1916"
+      basis: sourced
+    moewe-atlantic:
+      name: the Atlantic
+      what: "the place of the Möwe's first capture of the cruise, 41.72 N 36.80 W. Germany colour"
+      note: "The Möwe takes its first ship, 2 December 1916"
+      basis: sourced
+      why: "Newbolt, vol. 4, p. 179: the steamer Voltaire, two days after 30 November."
+    dassen-island:
+      name: Dassen Island
+      what: "the Wolf's first minefield, north of Cape Town; about 33.42 S 18.09 E. Germany colour"
+      note: "The Wolf lays its first mines, 16 January 1917"
+      basis: sourced
+    colombo-1917:
+      name: Colombo
+      what: "the port off which the Worcestershire strikes a mine; about 6.95 N 79.80 E. Germany colour"
+      note: "A ship sinks on the Wolf's mines, 17 February 1917"
+      basis: sourced
+    bombay-1917:
+      name: Bombay
+      what: "the port the Wolf mines; about 18.93 N 72.75 E. Germany colour"
+      note: "News of the Wolf's mines, 21 February 1917"
+      basis: sourced
+  unmarked:
+    Cape Town: "Dassen Island beside it carries the event"
+    Cape Agulhas: "the second minefield, carried by the Wolf's route"
+    the Indian Ocean: "Colombo and Bombay carry it"
+    the North Sea: "where the Möwe's route starts and the Wolf's passes"
+
+the-zimmermann-telegram:
+  bbox: [-116.0, 12.0, 24.0, 60.0]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, portugal-1914, usa-1914, mexico-1914, russia-1914,
+    austria-hungary-1914, italy-1915, neutral-1914, central-powers-occupied-1916-11]
+  routes:
+    - id: zimmermann-telegram-1917
+      family: germany
+      stations: [Berlin, Washington, Mexico]
+      passage: "Boghardt, The Zimmermann Telegram, on the sending of 16 January and note 32"
+      basis: reconstruction
+      why: >-
+        Boghardt gives the three ends: cabled from Berlin to Bernstorff in Washington, to be sent on to Eckardt in
+        Mexico City. The way of the cable is not drawn from a source, so the line is a plain curve from end to end.
+  markers:
+    berlin-telegram:
+      name: Berlin
+      what: "where Zimmermann sends the telegram; about 52.52 N 13.38 E. Germany colour"
+      note: "Zimmermann cables his offer, 16 January 1917"
+      basis: sourced
+    london-telegram:
+      name: London
+      what: "where Room 40 reads it; about 51.51 N 0.13 W. Britain colour"
+      note: "Balfour hands over the text, 23 February 1917"
+      basis: sourced
+    washington-telegram:
+      name: Washington
+      what: "where the message passes and where Wilson gets the text; about 38.90 N 77.04 W. Usa colour"
+      note: "Wilson has the text, 24 February 1917"
+      basis: sourced
+    mexico-telegram:
+      name: Mexico
+      what: "Eckardt's post, Mexico City; about 19.43 N 99.13 W. Mexico colour"
+      note: "President Carranza turns the offer down"
+      basis: sourced
+      why: "Boghardt's notes have Eckardt in Mexico City; the label takes the name of the state, as names.yaml has it."
+    texas:
+      name: Texas
+      what: "the middle of the state, about 31.5 N 99.3 W. Usa colour"
+      note: "Offered to Mexico in the telegram, January 1917"
+      basis: sourced
+    new-mexico:
+      name: New Mexico
+      what: "the middle of the state, about 34.4 N 106.1 W. Usa colour"
+      note: "Offered to Mexico in the telegram, January 1917"
+      basis: sourced
+    arizona:
+      name: Arizona
+      what: "the middle of the state, about 34.3 N 111.7 W. Usa colour"
+      note: "Offered to Mexico in the telegram, January 1917"
+      basis: sourced
+  unmarked:
+    Pless: "the Kaiser decided there a week before the page starts; the page has seven markers without it"
+
+unrestricted-war:
+  bbox: [-79.0, 30.0, 22.0, 61.0]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, portugal-1914, usa-1914, mexico-1914, russia-1914,
+    austria-hungary-1914, italy-1915, neutral-1914, central-powers-occupied-1916-11]
+  markers:
+    barred-zone:
+      name: declared war zone
+      what: "the zone round Britain and France; on the sea south-west of Ireland, about 51.5 N 13.0 W. Germany colour"
+      note: "Every ship is sunk on sight from 1 February 1917"
+      basis: reconstruction
+      why: >-
+        Carlisle and Wilson's message give the zone round Britain, Ireland, France and the western coasts of Europe, and
+        no line for its edge: so it is a point and no area. The point is in the western approaches, which Newbolt calls
+        the decisive theatre.
+    mediterranean-zone:
+      name: the Mediterranean
+      what: "the second zone; in the western basin, about 38.5 N 6.0 E. Germany colour"
+      note: "The second zone, from 1 February 1917"
+      basis: sourced
+    washington-february-1917:
+      name: Washington
+      what: "where Wilson breaks with Germany; about 38.90 N 77.04 W. Usa colour"
+      note: "Wilson breaks with Germany, 3 February 1917"
+      basis: sourced
+    housatonic-sunk:
+      name: the Scilly Isles
+      what: "the freighter Housatonic, sunk about 60 miles off the isles; about 49.9 N 7.8 W. Usa colour"
+      note: "U-53 sinks the Housatonic, 3 February 1917"
+      basis: reconstruction
+      why: "Carlisle gives the distance and no bearing; the ship came from the west."
+    vigilancia-sunk:
+      name: 150 miles west of Bishop Rock
+      what: "the freighter Vigilancia, sunk by U-70 on 16 March 1917; about 49.9 N 10.3 W. Usa colour. No note: shared"
+      basis: sourced
+      rank: 2
+  unmarked:
+    the North Sea: "where neutral ships stop sailing; told in a line"
+
+america-declares-war:
+  bbox: [-79.0, 32.0, 18.0, 60.0]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, portugal-1914, usa-1914, russia-1914,
+    austria-hungary-1914, italy-1915, neutral-1914, central-powers-occupied-1917-04]
+  markers:
+    washington-april-1917:
+      name: Washington
+      what: "where Congress votes for war; about 38.90 N 77.04 W. Usa colour"
+      note: "The House votes for war, 6 April 1917"
+      basis: sourced
+      rank: 2
+    vigilancia-sunk:
+      name: 150 miles west of Bishop Rock
+      what: "the freighter Vigilancia, sunk by U-70 on 16 March 1917; about 49.9 N 10.3 W. Usa colour. No note: shared"
+      basis: sourced
+      rank: 2
+    healdton-mined:
+      name: tanker off the Netherlands
+      what: "the tanker Healdton, lost with 21 dead; in the sea off the Dutch coast, about 53.6 N 4.6 E. Usa colour"
+      note: "The Healdton is lost on a mine, 21 March 1917"
+      basis: reconstruction
+      why: "Carlisle has it off the Dutch coast and gives no closer place."
+    berlin-april-1917:
+      name: Berlin
+      what: "the German capital; about 52.52 N 13.38 E. Germany colour"
+      note: "Germany stakes the war on its U-boats"
+      basis: sourced
+    london-april-1917:
+      name: London
+      what: "the British capital; about 51.51 N 0.13 W. Britain colour"
+      note: "Britain is to be starved into peace"
+      basis: sourced

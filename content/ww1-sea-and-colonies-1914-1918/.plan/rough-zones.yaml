@@ -1,0 +1,2032 @@
+# The rough zones of the story: shapes for the plan's check, never for the reader. The map keeper draws anew.
+lines:
+  nl-de:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[6.02, 50.75], [5.9, 51.05], [6.2, 51.4], [6, 51.8], [6.75, 51.95], [7.05, 52.3], [6.75, 52.6], [7.05, 52.65], [7.2, 53.1], [7, 53.45]]
+  nl-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[7, 53.45], [6.2, 53.58], [5, 53.45], [4.6, 52.9], [4, 52], [3.4, 51.6], [3.36, 51.37]]
+  be-nl-west:
+    basis: "The border by the coast; the south bank of the Scheldt is Dutch."
+    sure: sure
+    points: [[3.36, 51.37], [3.45, 51.24]]
+  be-nl-mid:
+    basis: "The same border, past Ghent and Antwerp."
+    sure: sure
+    points: [[3.45, 51.24], [3.95, 51.21], [4.22, 51.37], [4.4, 51.36], [4.5, 51.48], [5.05, 51.48]]
+  be-nl-east:
+    basis: "The same border, round Dutch Limburg."
+    sure: sure
+    points: [[5.05, 51.48], [5.25, 51.26], [5.5, 51.29], [5.83, 51.16], [5.63, 50.83], [6.02, 50.75]]
+  be-de:
+    basis: "The border of 1914: Eupen and Malmedy German."
+    sure: fair
+    points: [[6.02, 50.75], [5.96, 50.6], [5.95, 50.35], [6.13, 50.13]]
+  lux-de:
+    basis: "The Our, the Sauer and the Moselle."
+    sure: sure
+    points: [[6.13, 50.13], [6.2, 49.95], [6.5, 49.75], [6.36, 49.46], [5.97, 49.47]]
+  be-lux:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[6.13, 50.13], [5.75, 49.9], [5.82, 49.54]]
+  fr-lux:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[5.82, 49.54], [5.97, 49.47]]
+  fr-de-north:
+    basis: "The border of 1871 to 1918: Briey French, Thionville and Metz German."
+    sure: fair
+    points: [[5.97, 49.47], [6.01, 49.24], [5.93, 49.08], [6.3, 48.92]]
+  fr-de-south:
+    basis: "The border of 1871 to 1918: along the Vosges, Belfort French."
+    sure: fair
+    points: [[6.3, 48.92], [6.37, 48.78], [6.97, 48.61], [7.15, 48.5], [7.1, 48.3], [6.87, 47.82], [7, 47.6], [7.13, 47.49]]
+  fr-be:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[2.54, 51.1], [2.65, 50.82], [3.15, 50.78], [3.3, 50.5], [3.75, 50.33], [4.2, 49.96], [4.8, 50.15], [4.85, 49.8], [5.45, 49.5], [5.82, 49.54]]
+  be-coast-west:
+    basis: "The Belgian coast behind the Yser."
+    sure: sure
+    points: [[2.54, 51.1], [2.72, 51.17]]
+  be-coast-east:
+    basis: "The coast from Nieuport past Ostend and Zeebrugge."
+    sure: sure
+    points: [[2.72, 51.17], [2.95, 51.29], [3.36, 51.37]]
+  ch-de:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[7.13, 47.49], [7.6, 47.59], [8.57, 47.59], [8.6, 47.8], [8.9, 47.66], [9.55, 47.53]]
+  ch-at:
+    basis: "Switzerland with Austria to the Stelvio: South Tyrol is Austrian in 1914."
+    sure: fair
+    points: [[9.55, 47.53], [9.6, 47.3], [9.5, 47.05], [10.1, 46.85], [10.47, 46.95], [10.4, 46.65], [10.45, 46.53]]
+  ch-it:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[10.45, 46.53], [10.1, 46.25], [9.5, 46.35], [9.3, 46.45], [9, 45.85], [8.7, 46.1], [8.2, 46.3], [7.9, 45.95], [7.05, 45.92]]
+  ch-fr:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[7.05, 45.92], [6.8, 46.15], [6.8, 46.4], [6.2, 46.35], [5.97, 46.15], [6.1, 46.55], [6.45, 46.9], [7, 47.3], [7.13, 47.49]]
+  fr-it:
+    basis: "The border of 1914, near that of today."
+    sure: fair
+    points: [[7.05, 45.92], [6.8, 45.7], [7.1, 45.3], [6.65, 45.1], [6.95, 44.7], [6.95, 44.3], [7.65, 44.1], [7.52, 43.77]]
+  fr-med:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[7.52, 43.77], [6.6, 43.1], [5, 43.2], [3.9, 43.45], [3.1, 43.05], [3.17, 42.43]]
+  fr-es:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[3.17, 42.43], [1.7, 42.5], [0.7, 42.75], [-0.7, 42.9], [-1.8, 43.35]]
+  fr-atlantic:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-1.8, 43.35], [-1.35, 44.5], [-1.3, 45.7], [-2.3, 46.9], [-3.2, 47.4], [-4.7, 47.75], [-5, 48.5], [-3.5, 48.95], [-1.85, 48.75], [-2, 49.75], [-1.2, 49.75], [-0.2, 49.4], [0.1, 49.65], [1.4, 50.15], [1.5, 50.85], [2.54, 51.1]]
+  es-pt:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[-8.9, 41.87], [-8.15, 42], [-6.5, 41.9], [-6.2, 41.6], [-6.9, 41], [-7, 39.7], [-7.4, 39.5], [-7, 39], [-7.1, 38.1], [-7.5, 37.5], [-7.4, 37.1]]
+  pt-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-7.4, 37.1], [-9, 36.95], [-8.9, 38.4], [-9.55, 38.75], [-8.9, 40.2], [-8.9, 41.87]]
+  es-north:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-1.8, 43.35], [-4, 43.55], [-7.8, 43.85], [-9.35, 43.1], [-8.9, 41.87]]
+  es-south:
+    basis: "The coast, round the land of Gibraltar."
+    sure: sure
+    points: [[-7.4, 37.1], [-6.4, 36.7], [-5.6, 35.98], [-5.42, 36.03], [-5.42, 36.165], [-5.3, 36.165], [-4.4, 36.65], [-2.1, 36.7], [-0.6, 37.6], [0.3, 38.75], [-0.2, 39.5], [0.9, 40.8], [3.3, 41.9], [3.17, 42.43]]
+  gibraltar:
+    basis: "The rock."
+    sure: fair
+    points: [[-5.4, 36.1], [-5.38, 36.155], [-5.33, 36.155], [-5.32, 36.1], [-5.36, 36.07], [-5.4, 36.1]]
+  balearics:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[1.2, 38.7], [3, 39.2], [4.4, 39.9], [4, 40.15], [2.3, 39.7], [1.2, 39.1], [1.2, 38.7]]
+  canaries:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-18.2, 27.6], [-15.5, 27.7], [-13.4, 28.8], [-13.4, 29.4], [-16.3, 28.7], [-18, 28.9], [-18.2, 27.6]]
+  corsica:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[8.6, 41.4], [9.3, 41.35], [9.6, 42.1], [9.4, 43.05], [8.5, 42.4], [8.6, 41.4]]
+  sardinia:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[8.4, 38.8], [9.6, 39.1], [9.8, 40.6], [9.2, 41.25], [8.1, 40.9], [8.4, 38.8]]
+  de-north-sea:
+    basis: "The coast from the Ems with the East and North Frisian islands."
+    sure: sure
+    points: [[7, 53.45], [6.62, 53.6], [8, 53.82], [8.6, 54], [8.5, 54.35], [8.25, 54.7], [8.25, 55.1], [8.45, 55.27]]
+  heligoland:
+    basis: "The island."
+    sure: fair
+    points: [[7.83, 54.17], [7.85, 54.2], [7.93, 54.2], [7.93, 54.16], [7.88, 54.15], [7.83, 54.17]]
+  de-dk:
+    basis: "The border of 1864 to 1920: North Schleswig German, Ribe and Kolding Danish."
+    sure: fair
+    points: [[8.45, 55.27], [8.95, 55.33], [9.2, 55.45], [9.7, 55.43]]
+  de-baltic:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[9.7, 55.43], [9.85, 55.15], [10.1, 54.9], [10.3, 54.65], [11.1, 54.55], [11.5, 54.3], [12.4, 54.55], [13.4, 54.75], [14, 54.2], [14.9, 54.1], [16.5, 54.6], [18.3, 54.9], [19.6, 54.5], [20, 55], [20.95, 55.3], [21.05, 55.87]]
+  dk-coast:
+    basis: "Jutland, Funen and Zealand in one outline."
+    sure: sure
+    points: [[8.45, 55.27], [8, 55.6], [8, 56.9], [8.5, 57.2], [10.65, 57.8], [10.6, 57.2], [11.2, 56.65], [12.5, 56.15], [12.7, 55.6], [12.5, 54.95], [11.95, 54.53], [11.3, 54.62], [10.6, 54.68], [10.25, 54.85], [9.95, 55.2], [9.7, 55.43]]
+  bornholm:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[14.65, 55.05], [15.15, 54.97], [15.2, 55.15], [14.8, 55.32], [14.65, 55.05]]
+  de-ru:
+    basis: "The border of 1914: Posen and East Prussia German, Kalisz and Suwalki Russian."
+    sure: fair
+    points: [[21.05, 55.87], [21.6, 55.65], [22.15, 55.2], [22.85, 54.95], [22.8, 54.36], [22.15, 53.55], [21.5, 53.3], [20.15, 53.13], [19.05, 53.1], [18.3, 52.5], [17.7, 52.15], [18.02, 51.76], [18.17, 51.3], [18.8, 50.78], [19.05, 50.42], [19.15, 50.1]]
+  de-at:
+    basis: "The border of 1914: Bohemia and the Austrian rest of Silesia."
+    sure: sure
+    points: [[9.55, 47.53], [10.2, 47.35], [11, 47.4], [12.2, 47.65], [13, 47.5], [12.8, 48.1], [13.5, 48.55], [13.8, 48.8], [12.5, 49.5], [12.15, 50.3], [13, 50.45], [14.35, 50.95], [14.8, 50.85], [15.8, 50.7], [16.4, 50.3], [17, 50.35], [17.7, 50.1], [18.6, 49.95], [19.15, 50.1]]
+  at-it-west:
+    basis: "The border of 1914: Trentino Austrian, past Lake Garda to the Asiago plateau."
+    sure: fair
+    points: [[10.45, 46.53], [10.6, 46.2], [10.5, 45.85], [10.85, 45.7], [11.2, 45.75], [11.5, 45.95]]
+  at-it-east:
+    basis: "The border of 1914: Cortina and Gorizia Austrian."
+    sure: fair
+    points: [[11.5, 45.95], [11.8, 46.05], [11.9, 46.4], [12.35, 46.65], [13.4, 46.55], [13.6, 46.2], [13.45, 45.95], [13.4, 45.72]]
+  it-coast-veneto:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[13.4, 45.72], [12.75, 45.5]]
+  it-coast:
+    basis: "The coast, with Sicily in one outline over the strait."
+    sure: sure
+    points: [[12.75, 45.5], [12.6, 45.1], [12.5, 44.3], [13.6, 43.7], [14, 42.8], [15.1, 42.1], [16.2, 41.95], [17.2, 41.1], [18.6, 40.15], [18.35, 39.75], [17.2, 40.35], [16.7, 39.8], [17.3, 39], [16.6, 38.3], [15.8, 37.8], [15.4, 37.4], [15.1, 36.6], [12.9, 37.4], [12.3, 38], [13.3, 38.3], [15.5, 38.35], [16, 38.7], [15.9, 39.3], [15, 40], [13.9, 40.7], [12.6, 41.3], [11.6, 42.2], [10.1, 42.7], [10.1, 43.9], [9, 44.3], [8.3, 44.1], [7.52, 43.77]]
+  at-coast:
+    basis: "Istria and Dalmatia with the islands, to the frontier south of Cattaro."
+    sure: sure
+    points: [[13.4, 45.72], [13.55, 45.5], [13.4, 45.2], [13.75, 44.75], [14.2, 44.4], [14.9, 43.85], [15.8, 43.4], [16, 42.9], [17, 42.65], [18.4, 42.3], [19.05, 42.15]]
+  at-mne-south:
+    basis: "The border of 1914: Cattaro and Budua Austrian."
+    sure: fair
+    points: [[19.05, 42.15], [18.75, 42.45], [18.5, 42.65]]
+  at-mne-north:
+    basis: "The border of 1914, Montenegro with Herzegovina."
+    sure: fair
+    points: [[18.5, 42.65], [18.65, 43.2], [19.2, 43.5]]
+  at-serbia:
+    basis: "The Drina, the Save and the Danube."
+    sure: fair
+    points: [[19.2, 43.5], [19.5, 44], [19.1, 44.4], [19.4, 44.9], [20.5, 44.85], [21.5, 44.8], [22.45, 44.65]]
+  at-ro-south:
+    basis: "The Carpathians of 1914: Transylvania Hungarian."
+    sure: fair
+    points: [[22.45, 44.65], [22.6, 45.05], [23, 45.3], [24, 45.5], [25.3, 45.45], [26.1, 45.5], [26.4, 46]]
+  at-ro-north:
+    basis: "The Carpathians and Bukovina, Austrian in 1914."
+    sure: fair
+    points: [[26.4, 46], [26, 46.5], [25.6, 47.1], [25.3, 47.5], [26.1, 47.95], [26.3, 48.2]]
+  at-ru-west:
+    basis: "The border of 1914: Galicia Austrian, to the Bug."
+    sure: fair
+    points: [[19.15, 50.1], [19.9, 50.2], [20.5, 50.2], [21.3, 50.45], [21.9, 50.65], [22.6, 50.55], [23.1, 50.38], [24.1, 50.5]]
+  at-ru-east:
+    basis: "The border of 1914: Brody Austrian, then the Zbruch."
+    sure: fair
+    points: [[24.1, 50.5], [25, 50.15], [25.6, 49.8], [26.2, 49.5], [26.2, 48.9], [26.3, 48.2]]
+  ru-ro-north:
+    basis: "The Pruth: Bessarabia Russian."
+    sure: fair
+    points: [[26.3, 48.2], [26.9, 48.2], [27.4, 47.6], [28.1, 46.9], [28.15, 45.9], [28.2, 45.47]]
+  ru-ro-delta:
+    basis: "The Danube and the Kilia arm."
+    sure: fair
+    points: [[28.2, 45.47], [28.9, 45.3], [29.7, 45.2]]
+  ro-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[29.7, 45.2], [29.75, 44.9], [28.8, 44.5], [28.65, 43.75]]
+  ro-bg:
+    basis: "The Danube, then the line of today: southern Dobruja is left bare by the design."
+    sure: fair
+    points: [[28.65, 43.75], [27.3, 44.1], [27, 44.15], [26.5, 44.05], [25.6, 43.65], [24.5, 43.7], [23, 43.8], [22.7, 44.2]]
+  serbia-ro:
+    basis: "The Danube below Orsova."
+    sure: sure
+    points: [[22.7, 44.2], [22.45, 44.65]]
+  front-romania:
+    basis: "The front of the winter of 1916 to 1917 on the Putna and the Sereth."
+    sure: fair
+    points: [[28.2, 45.47], [27.6, 45.5], [27.1, 45.8], [26.4, 46]]
+  serbia-bg-north:
+    basis: "The border of 1913: Tsaribrod and Bosilegrad Bulgarian."
+    sure: fair
+    points: [[22.7, 44.2], [22.4, 43.85], [22.6, 43.4], [22.65, 42.9], [22.45, 42.5], [22.4, 42.3]]
+  serbia-bg-south:
+    basis: "The border of 1913, round the Strumica strip."
+    sure: fair
+    points: [[22.4, 42.3], [22.9, 42], [22.9, 41.75], [22.65, 41.6], [22.75, 41.33]]
+  front-macedonia:
+    basis: "The front of the winter of 1916: Monastir and Koritsa Allied, Ochrid not."
+    sure: fair
+    points: [[22.75, 41.33], [22.4, 41.15], [21.8, 41.2], [21.4, 41.15], [20.95, 40.95], [20.6, 40.75], [20.1, 40.55], [19.7, 40.55]]
+  valona-north:
+    basis: "The edge of the Italian land at Valona, on the Vjosa."
+    sure: guess
+    points: [[19.7, 40.55], [19.3, 40.65]]
+  valona-south:
+    basis: "The Italian land round the bay of Valona, with Saseno offshore. The depth is a guess."
+    sure: guess
+    points: [[19.3, 40.65], [19.2, 40.45], [19.25, 40.25], [19.6, 40.15], [19.75, 40.3], [19.7, 40.55]]
+  albania-coast-south:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[19.3, 40.65], [19.25, 40.9], [19.3, 41.1]]
+  albania-coast-north:
+    basis: "The coast with Durazzo."
+    sure: sure
+    points: [[19.3, 41.1], [19.35, 41.35], [19.5, 41.8], [19.05, 42.15]]
+  front-balkans-1918-10-02:
+    basis: "Between the breakthrough and Uskub: no claim gives the line."
+    sure: guess
+    points: [[22.4, 42.3], [22, 42.25], [21.45, 42.12], [21, 41.9], [20.6, 41.5], [20, 41.2], [19.3, 41.1]]
+  front-balkans-1918-10-21:
+    basis: "Between Nish, freed, and Belgrade, not yet: no claim gives the line."
+    sure: guess
+    points: [[22.45, 44.65], [21.9, 43.95], [21.3, 43.75], [20.5, 43.4], [20, 43.1], [19.4, 42.8], [18.9, 42.7], [18.5, 42.65]]
+  front-piave:
+    basis: "The Asiago plateau, the Grappa and the Piave after Caporetto."
+    sure: fair
+    points: [[11.5, 45.95], [11.75, 45.87], [12.1, 45.9], [12.35, 45.75], [12.75, 45.5]]
+  west-1914-08:
+    basis: "The line of ww1-west-1914-1915, germany-guise-1914; the west of Belgium by the land of the design."
+    sure: fair
+    points: [[5.05, 51.48], [4.8, 51], [4.3, 50.97], [3.8, 50.7], [3.25, 50.45], [2.85, 50.15], [2.65, 49.93], [3.1, 49.77], [3.75, 49.89], [4.38, 49.52], [5.5, 49.31], [5.68, 49.06], [6.3, 48.92]]
+  west-1914-09:
+    basis: "The line of ww1-west-1914-1915, germany-aisne-1914; in Belgium and the north a guess."
+    sure: fair
+    points: [[5.05, 51.48], [4.75, 51.05], [4.2, 50.95], [3.75, 50.75], [3.4, 50.4], [3, 50.1], [2.85, 49.75], [2.91, 49.57], [3.44, 49.39], [3.86, 49.43]]
+  west-champagne-verdun:
+    basis: "The line of ww1-west-1914-1915, germany-winter-1914: Reims and Verdun French, Saint-Mihiel German."
+    sure: fair
+    points: [[3.86, 49.43], [4.2, 49.21], [5.45, 49.28], [5.6, 49.06], [5.53, 48.88], [6.3, 48.92]]
+  west-yser-lens:
+    basis: "The line of ww1-west-1914-1915, germany-winter-1914: Ypres and Armentieres Allied."
+    sure: fair
+    points: [[2.72, 51.17], [2.86, 50.95], [3, 50.85], [2.85, 50.72], [2.8, 50.45]]
+  west-somme-1914:
+    basis: "The line of ww1-west-1914-1915, germany-winter-1914."
+    sure: fair
+    points: [[2.8, 50.45], [2.72, 50.2], [2.8, 49.97], [2.77, 49.65], [2.98, 49.49], [3.86, 49.43]]
+  west-somme-1916:
+    basis: "The line of ww1-west-1917, german-feb-1917: after the Somme."
+    sure: fair
+    points: [[2.8, 50.45], [2.72, 50.15], [2.9, 50.02], [2.77, 49.73], [3.06, 49.47], [3.86, 49.43]]
+  west-siegfried:
+    basis: "The line of ww1-west-1917, german-siegfried-1917: before Saint-Quentin and La Fere."
+    sure: fair
+    points: [[2.8, 50.45], [2.85, 50.28], [3.17, 50.09], [3.22, 49.85], [3.35, 49.65], [3.35, 49.5], [3.86, 49.43]]
+  west-1918-04:
+    basis: "The line of ww1-west-1918, german-held-1918-04-29."
+    sure: fair
+    points: [[2.72, 51.17], [2.92, 50.85], [2.6, 50.63], [2.85, 50.4], [2.7, 50.1], [2.47, 49.8], [2.62, 49.6], [3.05, 49.47], [3.86, 49.43]]
+  west-1918-10-02:
+    basis: "The line of ww1-west-1918, german-held-1918-10-05."
+    sure: fair
+    points: [[2.72, 51.17], [3, 51], [3.06, 50.8], [2.72, 50.72], [2.9, 50.35], [3.2, 50.15], [3.37, 49.85], [3.4, 49.5], [3.82, 49.3], [4.25, 49.2], [5.2, 49.34]]
+  west-1918-10-21:
+    basis: "The line of ww1-west-1918, german-held-1918-10-25; from there to the Dutch border west of Ghent."
+    sure: fair
+    points: [[3.45, 51.24], [3.5, 51.05], [3.4, 50.75], [3.4, 50.45], [3.58, 50.05], [3.5, 49.75], [3.6, 49.6], [4.3, 49.45], [4.9, 49.38], [5.2, 49.34]]
+  west-meuse-1918:
+    basis: "The front after Saint-Mihiel was lost in September 1918."
+    sure: fair
+    points: [[5.2, 49.34], [5.45, 49.28], [5.6, 49.1], [5.85, 49], [6.3, 48.92]]
+  great-britain:
+    basis: "England, Wales and Scotland with the Hebrides, a little offshore."
+    sure: sure
+    points: [[-5.75, 50], [-3.6, 50.15], [-1.2, 50.55], [1, 50.85], [1.45, 51.15], [1, 51.6], [1.65, 52.1], [1.8, 52.6], [1.3, 52.98], [0.4, 53], [0.2, 53.55], [-0.05, 54.1], [-0.4, 54.4], [-1.2, 54.7], [-1.55, 55.6], [-2.5, 56.1], [-1.95, 57.1], [-1.75, 57.6], [-3.5, 57.75], [-3, 58.65], [-5.1, 58.65], [-6.2, 58.55], [-7.6, 57.5], [-7.5, 56.8], [-6.5, 56], [-6.3, 55.6], [-5.6, 55.25], [-4.95, 54.6], [-3.6, 54.5], [-3.1, 53.5], [-4.7, 53.4], [-4.6, 52.7], [-5.4, 51.85], [-4.2, 51.5], [-3.1, 51.35], [-4.3, 51.15], [-5.2, 50.4], [-5.75, 50]]
+  ireland:
+    basis: "All Ireland."
+    sure: sure
+    points: [[-6.3, 52.15], [-9.5, 51.4], [-10.6, 52], [-9.6, 53], [-10.3, 53.6], [-10, 54.35], [-8.7, 54.5], [-8.6, 55], [-7.3, 55.45], [-6, 55.25], [-5.4, 54.4], [-6, 53.5], [-6.3, 52.15]]
+  orkney:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-3.4, 58.75], [-2.8, 58.72], [-2.4, 59.3], [-3, 59.4], [-3.45, 59.05], [-3.4, 58.75]]
+  shetland:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-1.4, 59.82], [-1.1, 60.2], [-0.7, 60.8], [-1.1, 60.85], [-1.8, 60.3], [-1.4, 59.82]]
+  no-se:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[11.1, 59], [11.8, 59.7], [12.4, 60.3], [12.2, 61], [12.3, 62.2], [12.1, 63.5], [14, 64.2], [14.5, 66.1], [16.1, 67.9], [18.1, 68.5], [20.55, 69.06]]
+  no-ru:
+    basis: "Norway with Finland and Petsamo, Russian in 1914."
+    sure: fair
+    points: [[20.55, 69.06], [21.4, 69.25], [23.7, 68.7], [25.7, 69.1], [26, 69.7], [27.9, 69.95], [29.1, 69.65], [28.9, 69.05], [30.8, 69.55], [30.9, 69.8]]
+  no-coast:
+    basis: "The coast, cut by the map's edge at 70 N."
+    sure: sure
+    points: [[30.9, 69.8], [30.5, 70], [18.5, 70], [15.5, 69.2], [12.7, 67.8], [12.3, 66], [10.5, 64.4], [8, 63.5], [5, 62.1], [4.7, 60.8], [5.2, 59.1], [6.6, 57.95], [8.5, 58.1], [10.5, 58.95], [11.1, 59]]
+  se-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[11.1, 59], [11.1, 58.4], [12, 57.3], [12.6, 56.3], [12.85, 55.4], [14.3, 55.4], [16, 56.1], [17.2, 57.4], [16.9, 58.5], [19.2, 59.8], [17.4, 61], [18.3, 62.9], [21.4, 64.5], [22.2, 65.55], [24.1, 65.75]]
+  se-ru:
+    basis: "The Tornea."
+    sure: sure
+    points: [[24.1, 65.75], [23.7, 66.5], [23.5, 67.9], [20.55, 69.06]]
+  gotland:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[18.1, 56.9], [18.8, 57.3], [19.35, 57.95], [18.7, 57.9], [18.05, 57.4], [18.1, 56.9]]
+  iceland:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-22.8, 63.8], [-18.8, 63.35], [-14.5, 64.3], [-13.4, 65.1], [-14.6, 66.4], [-18, 66.2], [-22.5, 66.5], [-24.6, 65.5], [-22.3, 64.6], [-22.8, 63.8]]
+  faroes:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-6.9, 61.35], [-6.2, 61.8], [-6.3, 62.4], [-7.2, 62.35], [-7.5, 62.1], [-6.9, 61.35]]
+  greenland:
+    basis: "The coast, cut by the map's edge at 70 N."
+    sure: fair
+    points: [[-22, 70], [-54.8, 70], [-53.8, 66.5], [-52, 64], [-48.3, 60.8], [-43.8, 59.7], [-42.4, 61.5], [-39.5, 65], [-32, 68], [-22, 70]]
+  ru-courland:
+    basis: "The coast of Courland to the gulf of Riga, west of Riga."
+    sure: sure
+    points: [[21.05, 55.87], [20.95, 56.6], [21.4, 57.5], [22.6, 57.78], [23.2, 57.2], [23.6, 57]]
+  ru-baltic:
+    basis: "Livonia, Estonia with the islands, Finland with Aland."
+    sure: sure
+    points: [[23.6, 57], [24.3, 57.2], [24.4, 58.2], [23.4, 58.5], [21.8, 58.2], [22.1, 59.1], [24.5, 59.6], [28, 59.6], [30, 59.95], [27, 60.35], [23, 59.75], [19.4, 60.1], [21.1, 61], [21, 62.9], [24.1, 65.75]]
+  ru-front-1916:
+    basis: "The front of the winter of 1916, as central-powers-occupied-dec-1916 of ww1-east-1914-1916 draws it."
+    sure: fair
+    points: [[23.6, 57], [24, 56.76], [25.5, 56.6], [26.3, 56.05], [26.4, 55.5], [26.7, 54.85], [26.55, 54.1], [26.15, 53.13], [26.3, 52.1], [25.85, 51.9], [25, 51.1], [24.6, 50.7], [24.1, 50.5]]
+  ru-black-sea:
+    basis: "The coast, with the Sea of Azov inside."
+    sure: sure
+    points: [[29.7, 45.2], [30.8, 46.4], [32.3, 46], [32.4, 45.3], [33.5, 44.4], [35.4, 44.95], [36.6, 44.9], [39, 43.9], [41.4, 42.5], [41.4, 41.4]]
+  ru-south:
+    basis: "The border of 1878 with Kars and Batum, then Persia, over the south of the Caspian, and Afghanistan."
+    sure: fair
+    points: [[41.4, 41.4], [41.9, 40.8], [42.4, 40.1], [43.6, 39.9], [44.8, 39.7], [46.5, 38.9], [48, 39.6], [48.9, 38.4], [53.8, 37.35], [54.8, 37.5], [57, 38.2], [59.3, 37.5], [61.2, 36.6], [61.2, 35.6], [62.3, 35.3], [64.5, 36.3], [66.5, 37.35], [68, 37], [70.3, 37.8], [71.5, 37.9], [71.6, 36.75], [74.8, 37.4]]
+  ru-cn-west:
+    basis: "Russian Turkestan with China."
+    sure: fair
+    points: [[74.8, 37.4], [73.8, 39.6], [76.5, 40.5], [80.2, 42.1], [80.3, 43], [82.5, 45.3], [85.6, 47.2], [87.8, 49.17]]
+  ru-mongolia:
+    basis: "The line of today: Tuva, a protectorate since April 1914, is inside."
+    sure: guess
+    points: [[87.8, 49.17], [92.3, 50.8], [95, 50], [98.3, 50.5], [98.5, 52], [102.2, 51.3], [102.3, 50.5], [108, 49.5], [114.5, 50.2], [117.8, 49.5]]
+  ru-cn-east:
+    basis: "The Argun, the Amur and the Ussuri."
+    sure: fair
+    points: [[117.8, 49.5], [119.2, 50.1], [120, 52.3], [121, 53.3], [125.9, 52.8], [127.5, 50], [130.7, 48.9], [131, 47.7], [134.7, 48.3], [133.2, 45.1], [131, 44.8], [130.5, 42.6]]
+  ru-korea:
+    basis: "The mouth of the Tumen."
+    sure: sure
+    points: [[130.5, 42.6], [130.7, 42.3]]
+  ru-pacific:
+    basis: "The Pacific coast to the map's edge at 180 E."
+    sure: sure
+    points: [[130.7, 42.3], [133, 42.6], [135.6, 44.4], [140.6, 48.4], [141.2, 53.2], [135.2, 54.6], [143, 59.2], [155, 59.2], [160, 61.6], [164, 62.3], [157, 57.9], [155.5, 56.5], [156.6, 50.9], [163.3, 56], [164, 59.8], [170, 59.9], [179, 62.3], [180, 64.9]]
+  ru-arctic:
+    basis: "The map's edges at 180 E and 70 N, and the north coast with the White Sea."
+    sure: sure
+    points: [[180, 64.9], [180, 68.95], [176, 69.8], [160, 70], [69, 70], [68, 68.5], [60, 69], [53, 68.6], [46, 68.2], [44, 68.4], [44, 66.1], [40, 65.6], [40, 64.6], [38, 64], [35, 64.4], [33, 66.6], [40, 66.2], [41.2, 67], [33.5, 69.4], [30.9, 69.8]]
+  ru-chukotka:
+    basis: "The end of Siberia past 180 degrees."
+    sure: sure
+    points: [[-180, 65], [-180, 68.95], [-175, 67.4], [-169.7, 66.1], [-172.5, 64.3], [-176, 65.3], [-180, 65]]
+  sakhalin-north:
+    basis: "North of 50 N, by the treaty of 1905."
+    sure: fair
+    points: [[141.8, 50], [143.8, 50], [143.3, 52.3], [142.9, 54.4], [142.2, 54.3], [141.7, 52.3], [141.8, 50]]
+  cn-mongolia:
+    basis: "Inner Mongolia Chinese, Outer Mongolia bare."
+    sure: fair
+    points: [[117.8, 49.5], [115.7, 47.9], [119.8, 47], [116, 45.5], [112, 44], [110, 42.7], [105, 41.6], [97, 42.7], [91, 45.1], [91, 46.9], [87.8, 49.17]]
+  cn-af:
+    basis: "The end of the Wakhan strip."
+    sure: sure
+    points: [[74.8, 37.4], [74.55, 37.03]]
+  cn-in-west:
+    basis: "Kashmir with Sinkiang and Tibet, as later maps draw it."
+    sure: fair
+    points: [[74.55, 37.03], [76, 35.8], [78, 35.4], [79, 34.3], [78.8, 31.3], [81, 30.2]]
+  cn-nepal:
+    basis: "Tibet with Nepal, which is bare."
+    sure: fair
+    points: [[81, 30.2], [84, 28.9], [86.9, 27.95], [88.1, 27.87]]
+  cn-in-east:
+    basis: "Sikkim, Bhutan taken in, Assam and Burma, as later maps draw it."
+    sure: fair
+    points: [[88.1, 27.87], [90, 28.2], [91.7, 27.8], [94, 29.2], [96.2, 29.3], [97.4, 28.3], [98.7, 27.5], [97.6, 24], [99, 23.1], [99.5, 22.1], [101.15, 21.6]]
+  cn-indochina:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[101.15, 21.6], [102.2, 22.5], [104, 22.7], [105.3, 23.3], [106.7, 22], [108, 21.5]]
+  cn-coast-south:
+    basis: "The coast with Hainan, round Macao and Hong Kong."
+    sure: sure
+    points: [[108, 21.5], [109.2, 21.3], [108.5, 19.3], [109.6, 18.1], [111.1, 19.7], [110.8, 21.1], [113.45, 22], [113.48, 22.25], [113.65, 22.28], [113.84, 22.55], [114.35, 22.6], [116.7, 23], [119.7, 25.3], [122.1, 29.5], [122, 31.7], [119.4, 34.8], [120.1, 35.83]]
+  tsingtao-land:
+    basis: "The leased land of 1898: both shores of the bay's mouth and the Lauschan."
+    sure: fair
+    points: [[120.1, 35.83], [120.03, 36], [120.1, 36.2], [120.22, 36.3], [120.4, 36.33], [120.6, 36.33], [120.72, 36.27]]
+  tsingtao-sea:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[120.72, 36.27], [120.72, 36.12], [120.5, 36], [120.3, 35.93], [120.1, 35.83]]
+  cn-coast-north:
+    basis: "Shantung, Chihli and the Liaotung peninsula."
+    sure: sure
+    points: [[120.72, 36.27], [122.6, 36.85], [122.7, 37.4], [120.8, 37.95], [119, 37.4], [117.7, 38.7], [121, 40.8], [121.1, 38.7], [124.2, 39.8]]
+  cn-korea:
+    basis: "The Yalu and the Tumen."
+    sure: sure
+    points: [[124.2, 39.8], [126.9, 41.7], [128.2, 41.4], [129.8, 42.4], [130.5, 42.6]]
+  korea-coast:
+    basis: "The coast with Quelpart."
+    sure: sure
+    points: [[130.7, 42.3], [129.8, 41], [127.6, 39.5], [129.5, 37], [129.5, 35.2], [127, 33.2], [126.1, 33.2], [125.9, 34.6], [126.1, 36.7], [124.7, 38], [125.1, 39.4], [124.2, 39.8]]
+  japan-main:
+    basis: "Hokkaido, Honshu, Shikoku and Kyushu in one outline."
+    sure: sure
+    points: [[129.4, 33.3], [130, 31.2], [131, 30.9], [132.1, 32.7], [133, 32.6], [134.3, 33.2], [135.8, 33.4], [137, 34.5], [139, 34.5], [140.9, 35.6], [141.1, 37], [142.1, 39.5], [141.6, 41.3], [143.3, 41.9], [145.9, 43.3], [145.3, 44.4], [141.9, 45.6], [141.2, 43.4], [139.7, 42.2], [139.8, 40.5], [139.4, 38.4], [136.8, 37.6], [135.9, 35.9], [133, 35.7], [130.8, 34.4], [129.4, 33.3]]
+  sakhalin-south:
+    basis: "South of 50 N, Japanese by the treaty of 1905."
+    sure: fair
+    points: [[141.9, 49.9], [142, 47], [141.8, 45.9], [143.6, 46.2], [143, 47.5], [144.3, 49], [143.8, 49.9], [141.9, 49.9]]
+  kuriles:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[145.4, 43.7], [147, 43.7], [151, 45.8], [156.4, 50.3], [155.5, 50.8], [150, 46.8], [145.4, 43.7]]
+  ryukyu:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[127.6, 26], [128.4, 26.7], [129.8, 28.2], [129.4, 28.5], [128, 27.1], [127.6, 26]]
+  formosa:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[120.8, 21.85], [121.6, 23.8], [122.1, 25.1], [121.5, 25.35], [120.1, 23.8], [120, 22.9], [120.8, 21.85]]
+  nepal-south:
+    basis: "Nepal with India."
+    sure: fair
+    points: [[81, 30.2], [80.1, 28.8], [82, 27.9], [84.5, 27.2], [88.1, 26.4], [88.1, 27.87]]
+  in-west:
+    basis: "The Durand line and Persian Baluchistan."
+    sure: fair
+    points: [[74.55, 37.03], [71.5, 36.4], [71.2, 34.3], [69.5, 33], [69.3, 31.9], [66.5, 29.9], [60.9, 29.85], [62.8, 27.3], [61.6, 25.1]]
+  in-coast-west:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[61.6, 25.1], [66.5, 25.2], [67.2, 24.2], [68.8, 22.3], [70.3, 20.8], [72.5, 21], [72.7, 19], [73.65, 15.8]]
+  goa-land:
+    basis: "The border of Goa."
+    sure: fair
+    points: [[73.65, 15.8], [74.2, 15.7], [74.3, 15.2], [74.05, 14.88]]
+  goa-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[74.05, 14.88], [73.75, 15.35], [73.65, 15.8]]
+  in-coast-east:
+    basis: "The coast of India and Burma to the Pakchan."
+    sure: sure
+    points: [[74.05, 14.88], [74.6, 13.5], [76.2, 9.5], [77.5, 8], [78.3, 8.7], [80, 10.3], [80.4, 13.4], [80.3, 15.5], [82.4, 16.5], [85.2, 19.4], [87.1, 21.3], [90.5, 21.8], [92, 20.9], [94.1, 18.5], [94.1, 16], [95.5, 15.5], [97, 16.6], [97.6, 14], [98.3, 10.1], [98.6, 10]]
+  ceylon:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[80, 5.95], [81.2, 6.1], [81.95, 7.5], [81.2, 8.7], [80.1, 9.9], [79.7, 8.2], [80, 5.95]]
+  maldives:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[73, -0.7], [73.6, 2], [73.7, 5], [73.1, 7], [72.7, 5], [72.8, 1], [73, -0.7]]
+  andamans:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[92.4, 11.5], [93, 11.6], [93.2, 13.6], [92.7, 13.6], [92.4, 11.5]]
+  burma-laos:
+    basis: "The Mekong."
+    sure: sure
+    points: [[101.15, 21.6], [100.1, 20.35]]
+  burma-siam:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[100.1, 20.35], [97.8, 19.6], [97.5, 18.5], [98.8, 16.3], [98.2, 15], [99.2, 13], [99.6, 11.8], [98.6, 10]]
+  siam-west:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[98.6, 10], [98.1, 8], [99.3, 6.9], [100.1, 6.5]]
+  siam-malaya:
+    basis: "The border of 1909: Kedah and Kelantan British."
+    sure: fair
+    points: [[100.1, 6.5], [101, 5.7], [101.7, 5.8], [102.1, 6.2]]
+  siam-gulf:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[102.1, 6.2], [100.6, 7.2], [99.4, 9.3], [100, 13.3], [101, 12.5], [102.9, 11.6]]
+  siam-indochina:
+    basis: "The border of 1907: Battambang French."
+    sure: fair
+    points: [[102.9, 11.6], [102.4, 13.5], [103, 14.3], [105.5, 14.4], [105.5, 15.5], [104.8, 16.5], [104, 18.3], [102.6, 17.9], [101, 17.6], [101.2, 19.5], [100.1, 20.35]]
+  indochina-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[102.9, 11.6], [103.5, 10.4], [104.7, 8.4], [106.9, 10.2], [109.4, 11.8], [109.4, 13.9], [107.4, 16.7], [105.9, 19], [108, 21.5]]
+  malaya-coast:
+    basis: "The coast with Penang and Singapore."
+    sure: sure
+    points: [[102.1, 6.2], [103.6, 4.5], [104.3, 1.3], [103.6, 1.15], [101.2, 2.8], [100.1, 5.2], [100.1, 6.5]]
+  borneo-border:
+    basis: "Sarawak and North Borneo with the Dutch land."
+    sure: fair
+    points: [[109.6, 2.1], [110, 1.3], [111.5, 1], [113, 1.5], [115, 3], [115.7, 4.35], [117.9, 4.15]]
+  borneo-north:
+    basis: "The coast, with Brunei and Labuan inside."
+    sure: sure
+    points: [[109.6, 2.1], [111.3, 2.7], [113, 3.4], [115.1, 5.5], [116.8, 7.1], [119.3, 5.2], [117.9, 4.15]]
+  borneo-south:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[117.9, 4.15], [119.1, 1], [117.6, 0.6], [116.6, -3.8], [114.5, -4.2], [110.2, -3], [109, 0.4], [109.6, 2.1]]
+  hong-kong:
+    basis: "The colony with the New Territories."
+    sure: fair
+    points: [[113.87, 22.17], [114.25, 22.12], [114.45, 22.3], [114.32, 22.55], [113.95, 22.5], [113.87, 22.17]]
+  macao:
+    basis: "The colony."
+    sure: fair
+    points: [[113.51, 22.1], [113.6, 22.1], [113.6, 22.22], [113.52, 22.22], [113.51, 22.1]]
+  sumatra:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[95.1, 5.7], [97.5, 5.4], [100.5, 2.4], [104, -1], [106.2, -3], [105.9, -5.9], [104.5, -5.9], [102, -4], [100.2, -1], [97, 1.5], [95.1, 5.7]]
+  java:
+    basis: "Java, Madura and Bali."
+    sure: sure
+    points: [[105.1, -6.8], [106.1, -5.8], [108.7, -6.5], [110.9, -6.3], [114.1, -6.8], [115.8, -8.4], [114.6, -8.85], [108.5, -7.9], [105.1, -6.8]]
+  celebes:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[119.3, -5.6], [118.8, -2.8], [119.7, 0.8], [121, 1.4], [125.2, 1.7], [124.3, 0.2], [120.9, 0.4], [121.2, -0.9], [123.4, -0.7], [122.2, -2.5], [123.2, -4.8], [121.5, -5], [120.8, -2.9], [120.4, -5.6], [119.3, -5.6]]
+  moluccas:
+    basis: "Halmahera, Buru and Ceram."
+    sure: fair
+    points: [[125.9, -3.8], [127.3, 0.5], [127.8, 2.4], [128.8, 1.3], [128.5, -1], [130.9, -3.2], [130.8, -3.9], [128, -3.7], [125.9, -3.8]]
+  lesser-sundas:
+    basis: "Lombok to Flores and Sumba."
+    sure: fair
+    points: [[115.85, -8.9], [116.4, -8.15], [119, -8.1], [123, -8.1], [124.8, -8.1], [123, -8.8], [120.9, -10.3], [119, -9.8], [115.85, -8.9]]
+  timor-border:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[124.95, -8.95], [125.15, -9.45]]
+  timor-west:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[125.15, -9.45], [124, -10.4], [123.4, -10.4], [123.6, -9.5], [124.95, -8.95]]
+  timor-east:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[124.95, -8.95], [126, -8.35], [127.4, -8.3], [126.7, -8.9], [125.15, -9.45]]
+  philippines:
+    basis: "The islands in one outline."
+    sure: fair
+    points: [[120.4, 18.7], [122.3, 18.65], [122.2, 16], [124.3, 14], [125.6, 12.4], [126.7, 7.5], [125.4, 5.4], [122, 6.3], [120.9, 5.8], [117.1, 8.1], [119.5, 11.6], [120, 13.8], [119.7, 16.4], [120.4, 18.7]]
+  ng-141-north:
+    basis: "The line of 141 E."
+    sure: sure
+    points: [[141, -2.6], [141, -5]]
+  ng-141-south:
+    basis: "The line of 141 E."
+    sure: sure
+    points: [[141, -5], [141, -9.15]]
+  ng-dutch-coast:
+    basis: "Dutch New Guinea."
+    sure: sure
+    points: [[141, -9.15], [138.8, -8.4], [137.6, -8.4], [138.5, -6.8], [137.7, -5.2], [135, -4.4], [132.8, -4], [132, -2.8], [133.8, -2.3], [130.9, -1], [132.5, -0.3], [134.2, -0.8], [135, -3.2], [137.8, -1.5], [141, -2.6]]
+  ng-german-papua:
+    basis: "From 5 S on 141 E by 6 S on 144 E to 8 S on 147 E, as later maps draw it."
+    sure: fair
+    points: [[141, -5], [144, -6], [147, -8], [147.9, -8]]
+  ng-german-coast:
+    basis: "Kaiser-Wilhelmsland."
+    sure: sure
+    points: [[147.9, -8], [147.1, -7], [147.9, -6.6], [147.9, -5.9], [146.2, -5.3], [146.1, -4.5], [144.3, -3.7], [141, -2.6]]
+  ng-papua-coast:
+    basis: "Papua."
+    sure: sure
+    points: [[147.9, -8], [149.3, -8.9], [151.2, -10.2], [150.8, -10.75], [147.3, -9.7], [146, -8.4], [144.3, -7.8], [143.4, -9.2], [141, -9.15]]
+  papua-islands:
+    basis: "The D'Entrecasteaux and Trobriand islands."
+    sure: fair
+    points: [[150.2, -9.2], [151, -8.3], [151.3, -8.6], [151.3, -10], [150.7, -9.9], [150.2, -9.2]]
+  new-britain:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[148.2, -5.7], [149.2, -5.4], [150, -4.95], [150.9, -5.4], [151.6, -4.7], [151.4, -4.1], [152, -4], [152.4, -4.2], [152.25, -4.75], [152.2, -5.4], [151.2, -6], [150, -6.4], [148.8, -6.15], [148.2, -5.7]]
+  new-ireland:
+    basis: "New Ireland with New Hanover."
+    sure: sure
+    points: [[149.9, -2.6], [150.3, -2.3], [151.2, -2.6], [152.2, -3.4], [153.2, -4.3], [152.9, -4.9], [152.6, -4], [151.4, -3.1], [150.2, -2.8], [149.9, -2.6]]
+  admiralty-islands:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[146.5, -2.1], [147.4, -1.85], [147.6, -2.3], [146.6, -2.4], [146.5, -2.1]]
+  bougainville:
+    basis: "Bougainville with Buka, the German northern Solomons."
+    sure: fair
+    points: [[154.4, -5.3], [154.75, -5], [155.9, -6.4], [155.7, -6.95], [155.1, -6.6], [154.4, -5.3]]
+  solomons:
+    basis: "The British Solomons."
+    sure: fair
+    points: [[156.4, -6.6], [157.7, -7], [161, -8.2], [162.5, -10.6], [161.5, -10.7], [159.5, -9.95], [156.5, -8.2], [155.6, -7.1], [156.4, -6.6]]
+  marianas:
+    basis: "The German Marianas from Rota north."
+    sure: fair
+    points: [[145.05, 14.05], [145.3, 14.1], [146, 15], [146, 18], [145.5, 20.3], [145, 20.3], [145.4, 17], [145.4, 15], [145.05, 14.05]]
+  guam:
+    basis: "American since 1898."
+    sure: fair
+    points: [[144.6, 13.2], [144.75, 13.2], [145, 13.6], [144.85, 13.7], [144.6, 13.2]]
+  palau:
+    basis: "The west Carolines."
+    sure: fair
+    points: [[134, 6.8], [134.4, 6.9], [134.8, 7.7], [134.6, 7.9], [134, 6.8]]
+  yap:
+    basis: "The west Carolines."
+    sure: fair
+    points: [[137.9, 9.4], [138.2, 9.4], [138.3, 9.7], [138, 9.7], [137.9, 9.4]]
+  truk:
+    basis: "The central Carolines."
+    sure: fair
+    points: [[151.4, 7.2], [151.8, 7.1], [152.1, 7.4], [151.8, 7.7], [151.4, 7.6], [151.4, 7.2]]
+  ponape:
+    basis: "The east Carolines."
+    sure: fair
+    points: [[158, 6.75], [158.4, 6.75], [158.4, 7.05], [158.1, 7.05], [158, 6.75]]
+  kusaie:
+    basis: "The east Carolines."
+    sure: fair
+    points: [[162.85, 5.2], [163.1, 5.2], [163.1, 5.4], [162.9, 5.4], [162.85, 5.2]]
+  marshalls:
+    basis: "The two chains in one outline."
+    sure: fair
+    points: [[165.8, 11.3], [167, 8.4], [168, 5.6], [169.8, 5.6], [172.2, 6.2], [171.2, 8.8], [170, 11.3], [167, 11.7], [165.8, 11.3]]
+  nauru:
+    basis: "The island."
+    sure: fair
+    points: [[166.88, -0.56], [166.96, -0.56], [166.97, -0.48], [166.9, -0.48], [166.88, -0.56]]
+  samoa-west:
+    basis: "Savaii and Upolu, German."
+    sure: fair
+    points: [[-172.85, -13.5], [-172.3, -13.4], [-171.9, -13.75], [-171.4, -13.95], [-171.45, -14.1], [-172, -14.1], [-172.6, -13.85], [-172.85, -13.5]]
+  samoa-east:
+    basis: "Tutuila and Manua, American."
+    sure: fair
+    points: [[-170.9, -14.4], [-170.5, -14.2], [-169.4, -14.1], [-169.4, -14.3], [-170.5, -14.4], [-170.9, -14.4]]
+  australia:
+    basis: "The mainland."
+    sure: sure
+    points: [[114, -22], [113.4, -26], [115, -34.4], [118, -35.2], [124, -33.2], [131, -31.6], [135, -34.8], [138, -35.8], [140.6, -38.2], [146.4, -39.2], [150, -37.7], [153.2, -31], [153.6, -26], [149, -20.4], [145.5, -15], [142.6, -10.6], [141.4, -14], [140.5, -17.6], [135.8, -15], [136.8, -12], [132.5, -11.1], [129.8, -14.8], [126.5, -13.9], [122.2, -17.5], [118.5, -20.2], [114, -22]]
+  tasmania:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[144.6, -40.6], [148.3, -40.8], [148.3, -42.2], [147, -43.7], [145.6, -42.8], [144.6, -40.6]]
+  nz-north:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[172.6, -34.4], [175.6, -36.4], [178.6, -37.6], [177, -39.9], [175.3, -41.7], [175, -40.2], [173.7, -39.3], [174.6, -37.9], [172.6, -34.4]]
+  nz-south:
+    basis: "The South Island with Stewart Island."
+    sure: sure
+    points: [[172.7, -40.5], [174.4, -41.3], [172.9, -43.9], [170.8, -46], [168.5, -47.4], [166.4, -46], [170.6, -42.8], [172.7, -40.5]]
+  fiji:
+    basis: "The islands west of 180 E."
+    sure: fair
+    points: [[176.9, -18.3], [177.4, -17.2], [178.9, -16.2], [180, -16], [180, -17], [178.8, -18.3], [178, -19.2], [176.9, -18.3]]
+  gilbert-islands:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[172.7, 3.2], [173.2, 3.3], [175, 0], [177, -2.6], [176.5, -2.8], [174.2, -0.8], [172.7, 3.2]]
+  ellice-islands:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[176, -5.6], [176.4, -5.6], [179.4, -8.6], [179.1, -8.8], [176, -5.6]]
+  tonga:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-175.5, -21.5], [-174.9, -21.5], [-173.8, -18.6], [-174.2, -18.5], [-175.5, -21.5]]
+  cook-islands:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-160, -21.3], [-159.6, -21.3], [-157.6, -20.1], [-159.7, -18.7], [-160, -21.3]]
+  new-caledonia:
+    basis: "With the Loyalty Islands."
+    sure: fair
+    points: [[163.9, -20], [167.3, -20.7], [168.2, -21.6], [167, -22.8], [165.3, -21.8], [163.9, -20]]
+  tahiti:
+    basis: "Tahiti with Moorea."
+    sure: fair
+    points: [[-150, -17.5], [-149.8, -17.42], [-149.4, -17.45], [-149.05, -17.75], [-149.2, -17.95], [-149.65, -17.8], [-150, -17.5]]
+  marquesas:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-140.4, -8.9], [-139.9, -8.7], [-138.6, -9.8], [-138.6, -10.6], [-139.2, -10], [-140.4, -8.9]]
+  hawaii:
+    basis: "The islands in one outline."
+    sure: fair
+    points: [[-160.3, 21.8], [-159.5, 22.4], [-156.5, 21.4], [-154.7, 19.6], [-155.7, 18.8], [-156.3, 19.8], [-158.2, 21.1], [-160.3, 21.8]]
+  maghreb-coast:
+    basis: "Morocco, Algeria and Tunisia; the Spanish zone of Morocco is not in the design."
+    sure: sure
+    points: [[-13.2, 27.67], [-10, 29.5], [-9.9, 31.5], [-6.9, 34.1], [-5.95, 35.9], [-2.9, 35.4], [0, 35.95], [3, 36.95], [7.5, 37.15], [10, 37.4], [11.15, 37.1], [10.7, 35.6], [10.3, 34], [11.55, 33.15]]
+  libya-france:
+    basis: "As later maps draw it: Ghat Libyan."
+    sure: guess
+    points: [[11.55, 33.15], [10.2, 30.3], [9.9, 28], [9.4, 26.2], [10.2, 24.5], [12, 23.5], [14.2, 22.6], [15, 23], [16, 23.45], [24, 19.5]]
+  libya-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[11.55, 33.15], [13.2, 33], [15.3, 32.45], [16.5, 31.3], [19, 30.35], [19.95, 30.9], [19.85, 31.9], [21.6, 33.05], [23.3, 32.35], [25.15, 31.7]]
+  libya-egypt:
+    basis: "The line of 25 E, not fixed in 1914."
+    sure: guess
+    points: [[25.15, 31.7], [24.85, 29.5], [25, 25], [25, 20], [24, 20], [24, 19.5]]
+  france-sudan:
+    basis: "Wadai French, Darfur in the Sudan, as later maps draw it."
+    sure: guess
+    points: [[24, 19.5], [24, 15.7], [22.9, 15.5], [22, 13], [22.9, 11], [24, 8.7], [27.4, 5]]
+  egypt-coast:
+    basis: "Egypt with Sinai, then the Red Sea to Ras Kasar."
+    sure: sure
+    points: [[25.15, 31.7], [29, 31], [31, 31.65], [32.6, 31.35], [34.2, 31.4], [34.9, 29.5], [34.4, 27.7], [35.7, 24], [37.4, 21], [37.6, 18.9], [38.6, 18]]
+  sudan-eritrea:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[38.6, 18], [37, 17.1], [36.4, 14.3]]
+  sudan-ethiopia:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[36.4, 14.3], [35, 11.5], [34.1, 10.6], [34.1, 8.6], [33, 7.9], [35, 5.5], [36, 4.45]]
+  bea-ethiopia:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[36, 4.45], [38, 3.6], [39.5, 3.45], [41.9, 3.98]]
+  juba:
+    basis: "The Juba: Jubaland British until 1925."
+    sure: fair
+    points: [[41.9, 3.98], [42.1, 3], [42.6, 0.5], [42.65, -0.35]]
+  bea-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[42.65, -0.35], [41, -2.1], [40.2, -2.9], [39.75, -4], [39.2, -4.68]]
+  eritrea-ethiopia:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[36.4, 14.3], [37.9, 14.8], [40, 14.5], [42.4, 12.5]]
+  eritrea-djibouti:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[42.4, 12.5], [43.15, 12.7]]
+  eritrea-coast:
+    basis: "The coast with the Dahlak islands."
+    sure: sure
+    points: [[43.15, 12.7], [40.5, 15.8], [39.5, 16], [38.6, 18]]
+  djibouti:
+    basis: "French Somaliland, with Ethiopia."
+    sure: fair
+    points: [[42.4, 12.5], [41.8, 11], [42.9, 10.97]]
+  djibouti-somaliland:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[42.9, 10.97], [43.25, 11.5]]
+  djibouti-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[43.25, 11.5], [43.5, 12], [43.15, 12.7]]
+  somaliland-land:
+    basis: "British Somaliland with Ethiopia."
+    sure: fair
+    points: [[42.9, 10.97], [44, 9], [47, 8], [48, 8]]
+  somaliland-italian:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[48, 8], [49, 9], [48.95, 11.35]]
+  somaliland-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[48.95, 11.35], [47, 11.25], [44.3, 10.55], [43.25, 11.5]]
+  it-somalia-land:
+    basis: "Italian Somaliland with Ethiopia, as later maps draw it."
+    sure: guess
+    points: [[48, 8], [45, 5], [41.9, 3.98]]
+  it-somalia-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[42.65, -0.35], [46, 2.5], [48.3, 4.8], [51.4, 10.4], [51.4, 12], [48.95, 11.35]]
+  aden:
+    basis: "The colony with the land behind it."
+    sure: guess
+    points: [[43.5, 12.65], [45, 12.7], [45.4, 13.1], [45, 13.5], [43.8, 13.3], [43.5, 12.65]]
+  cyprus:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[32.2, 35.05], [32.9, 34.5], [34.1, 34.95], [34.7, 35.7], [33, 35.45], [32.2, 35.05]]
+  malta:
+    basis: "The islands."
+    sure: fair
+    points: [[14.15, 36.05], [14.3, 35.8], [14.6, 35.8], [14.35, 36.1], [14.15, 36.05]]
+  sahara-land:
+    basis: "The Spanish Sahara."
+    sure: fair
+    points: [[-13.2, 27.67], [-8.67, 27.67], [-8.67, 26], [-12, 26], [-12, 23.4], [-13, 23], [-13.1, 21.4], [-17.05, 20.85]]
+  sahara-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-17.05, 20.85], [-16, 23.8], [-14.6, 26], [-13.2, 27.67]]
+  senegal-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-17.05, 20.85], [-16.4, 19], [-16.7, 16], [-17.65, 14.7], [-16.85, 13.6]]
+  gambia-land:
+    basis: "The strip along the river."
+    sure: fair
+    points: [[-16.85, 13.6], [-15, 13.8], [-13.8, 13.45], [-15, 13.25], [-16.85, 13.05]]
+  gambia-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-16.85, 13.05], [-16.95, 13.35], [-16.85, 13.6]]
+  casamance-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-16.85, 13.05], [-16.85, 12.35]]
+  pt-guinea-land:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[-16.85, 12.35], [-13.7, 12.65], [-13.7, 11.7], [-15, 10.9]]
+  pt-guinea-sea:
+    basis: "The coast with the Bissagos."
+    sure: sure
+    points: [[-15, 10.9], [-16.4, 11], [-16.85, 12.35]]
+  guinea-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-15, 10.9], [-13.8, 9.5], [-13.35, 9.05]]
+  sierra-leone-land:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[-13.35, 9.05], [-12.5, 9.9], [-11.2, 10], [-10.3, 8.5]]
+  sierra-leone-liberia:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[-10.3, 8.5], [-11.5, 6.9]]
+  sierra-leone-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-11.5, 6.9], [-13.3, 8.1], [-13.35, 9.05]]
+  france-liberia:
+    basis: "The border of 1911, near that of today."
+    sure: fair
+    points: [[-10.3, 8.5], [-9.3, 7.4], [-8.4, 7.6], [-8.3, 6.3], [-7.5, 5.8], [-7.5, 4.3]]
+  ivory-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-7.5, 4.3], [-5.5, 5], [-3.1, 5.05]]
+  gold-coast-west:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[-3.1, 5.05], [-3.2, 6.5], [-2.5, 8.2], [-2.8, 9.6], [-2.8, 11]]
+  gold-coast-north:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[-2.8, 11], [-0.1, 11.1]]
+  gold-coast-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[1.18, 6.05], [0, 5.4], [-2.1, 4.65], [-3.1, 5.05]]
+  togo-west:
+    basis: "The border of 1914, west of that of today: Ho, Kpandu and Yendi German."
+    sure: fair
+    points: [[1.18, 6.05], [0.6, 6.3], [0.25, 6.9], [0.05, 7.9], [-0.1, 8.4], [-0.4, 9.4], [-0.15, 10.4], [-0.1, 11.1]]
+  togo-east:
+    basis: "The border with Dahomey."
+    sure: fair
+    points: [[-0.1, 11.1], [0.9, 10.98], [1.35, 9.95], [1.62, 9.2], [1.6, 8.2], [1.6, 7], [1.65, 6.15]]
+  togo-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[1.65, 6.15], [1.45, 6.09], [1.3, 6.06], [1.18, 6.05]]
+  dahomey-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[1.65, 6.15], [2.7, 6.3]]
+  nigeria-west:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[2.7, 6.3], [2.75, 9], [3.6, 10], [3.6, 11.7]]
+  nigeria-north:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[3.6, 11.7], [4.1, 13.5], [5.5, 13.85], [7.8, 13.3], [10, 13.3], [13.3, 13.7], [14.1, 13.1]]
+  nigeria-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[8.6, 4.7], [7, 4.3], [6, 4.2], [5, 5.6], [4.3, 6.25], [2.7, 6.3]]
+  kamerun-nigeria-north:
+    basis: "The border of 1913: Dikwa and Mubi German, Yola British."
+    sure: fair
+    points: [[14.1, 13.1], [13.6, 12.4], [13.3, 11.5], [13.2, 10.4], [12.8, 9.4], [12.3, 8.5], [11.7, 7.9]]
+  kamerun-nigeria-south:
+    basis: "The border of 1913: Bamenda and the Gembu plateau German."
+    sure: fair
+    points: [[11.7, 7.9], [10.6, 7], [9.8, 6.8], [8.9, 5.8], [8.6, 4.7]]
+  kamerun-coast-north:
+    basis: "The coast with Buea and Duala."
+    sure: sure
+    points: [[8.6, 4.7], [8.9, 4.05], [9.4, 3.85], [9.6, 3.15]]
+  kamerun-coast-south:
+    basis: "The coast with Kribi."
+    sure: sure
+    points: [[9.6, 3.15], [9.75, 2.3]]
+  muni-land:
+    basis: "Spanish Guinea, with Kamerun on three sides since 1911."
+    sure: sure
+    points: [[9.75, 2.3], [11.35, 2.3], [11.35, 1], [9.55, 0.98]]
+  muni-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[9.55, 0.98], [9.25, 1.15], [9.75, 2.3]]
+  monda-bay:
+    basis: "The German coast south of Spanish Guinea, from 1911."
+    sure: fair
+    points: [[9.55, 0.98], [9.55, 0.65]]
+  gabon-kamerun:
+    basis: "The border of 1911: Ouesso French, then down the Sangha to the Congo."
+    sure: fair
+    points: [[9.55, 0.65], [11.4, 0.75], [12.8, 1.1], [14, 1.4], [15.9, 1.55], [16.05, 1], [16.2, 0.2], [16.5, -0.6], [16.85, -1.15]]
+  sangha-mouth:
+    basis: "Where the German land of 1911 touched the Congo."
+    sure: fair
+    points: [[16.85, -1.15], [17, -1.05]]
+  likouala-kamerun:
+    basis: "The border of 1911 between the two German tongues."
+    sure: fair
+    points: [[17, -1.05], [16.75, -0.2], [16.75, 1], [17.2, 2.4], [17.5, 3.2], [18.5, 3.55]]
+  ubangi-mouth:
+    basis: "Where the German land of 1911 touched the Ubangi."
+    sure: fair
+    points: [[18.5, 3.55], [18.62, 3.75]]
+  ubangi-kamerun-south:
+    basis: "The border of 1911, up the Lobaye."
+    sure: fair
+    points: [[18.62, 3.75], [18, 4], [17.2, 4.6], [16.6, 5.5], [16, 6.5], [15.75, 7]]
+  ubangi-kamerun-north:
+    basis: "The border of 1911, down the Logone to Lake Chad."
+    sure: fair
+    points: [[15.75, 7], [15.6, 7.8], [15.3, 8.8], [15.4, 10], [15.1, 11], [15.05, 12.1], [14.5, 12.8], [14.1, 13.1]]
+  likouala-congo:
+    basis: "The Congo and the Ubangi."
+    sure: fair
+    points: [[17, -1.05], [17.75, -0.5], [17.8, 0.5], [18.05, 2.2], [18.5, 3.55]]
+  ubangi-congo:
+    basis: "The Ubangi and the Mbomu."
+    sure: sure
+    points: [[18.62, 3.75], [18.6, 4.35], [19.5, 5.1], [22.4, 4.1], [24.5, 5.05], [27.4, 5]]
+  gabon-congo:
+    basis: "The Congo below the Sangha."
+    sure: sure
+    points: [[16.85, -1.15], [16.2, -2.2], [15.3, -4.3], [14.4, -4.9], [13.05, -4.6]]
+  gabon-cabinda:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[13.05, -4.6], [12, -5.05]]
+  gabon-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[9.55, 0.65], [9.2, 0.3], [8.65, -0.7], [9.6, -2.5], [11.1, -4], [12, -5.05]]
+  fernando-po:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[8.4, 3.2], [8.7, 3.15], [9, 3.7], [8.7, 3.82], [8.4, 3.2]]
+  sao-tome:
+    basis: "With Principe."
+    sure: fair
+    points: [[6.4, 0], [6.8, 0.1], [7.5, 1.5], [7.3, 1.75], [6.4, 0.4], [6.4, 0]]
+  cape-verde:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-24.8, 14.7], [-23, 14.9], [-22.6, 16.8], [-25.3, 17.2], [-25.4, 16.9], [-24.8, 14.7]]
+  azores:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-31.4, 39.3], [-27.5, 38.3], [-25, 36.9], [-25, 37.9], [-28, 39.2], [-31.2, 39.8], [-31.4, 39.3]]
+  madeira:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-17.3, 32.7], [-16.6, 32.6], [-16.2, 33.1], [-17.2, 32.95], [-17.3, 32.7]]
+  cabinda-congo:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[13.05, -4.6], [12.55, -5.1], [12.5, -5.75], [12.2, -5.78]]
+  cabinda-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[12.2, -5.78], [12, -5.05]]
+  congo-sea:
+    basis: "The mouth of the Congo."
+    sure: sure
+    points: [[12.2, -5.78], [12.3, -6.05]]
+  angola-congo:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[12.3, -6.05], [13.1, -5.9], [16.5, -5.9], [17, -7.5], [19.4, -7.9], [19.6, -7.1], [21.8, -7.3], [21.9, -9.6], [22.3, -11.1], [24, -10.9]]
+  angola-rhodesia:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[24, -10.9], [24, -13], [22, -13], [22, -16.2], [23.4, -17.6]]
+  angola-swa:
+    basis: "The Okavango and the Kunene."
+    sure: fair
+    points: [[23.4, -17.6], [21.4, -17.95], [18.5, -17.4], [14, -17.4], [11.75, -17.25]]
+  angola-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[11.75, -17.25], [11.7, -15.8], [13.3, -12.5], [13.7, -10.7], [12.9, -9], [12.3, -6.05]]
+  caprivi:
+    basis: "The strip to the Zambezi, German since 1890."
+    sure: fair
+    points: [[21, -18.3], [23.4, -18.25], [25.25, -17.8], [24.4, -17.48], [23.4, -17.6]]
+  swa-east-north:
+    basis: "The line of 21 E."
+    sure: sure
+    points: [[21, -20], [21, -18.3]]
+  swa-east-mid:
+    basis: "The lines of 20 and 21 E."
+    sure: sure
+    points: [[20, -22], [21, -22], [21, -20]]
+  swa-east-south:
+    basis: "The line of 20 E."
+    sure: sure
+    points: [[20, -28.4], [20, -25], [20, -22]]
+  swa-south:
+    basis: "The Orange River."
+    sure: sure
+    points: [[16.4, -28.6], [17.4, -28.75], [18.2, -28.9], [20, -28.4]]
+  swa-coast-1:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[11.75, -17.25], [12.05, -18.6], [13.2, -20]]
+  swa-coast-2:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[13.2, -20], [14, -21.9]]
+  swa-coast-3:
+    basis: "The coast with Swakopmund."
+    sure: sure
+    points: [[14, -21.9], [14.42, -22.85]]
+  walvis-land:
+    basis: "The British enclave of Walvis Bay."
+    sure: fair
+    points: [[14.42, -22.85], [14.75, -22.95], [14.75, -23.15], [14.5, -23.2]]
+  walvis-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[14.5, -23.2], [14.38, -23], [14.42, -22.85]]
+  swa-coast-4:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[14.5, -23.2], [14.4, -24.5], [14.85, -26.2]]
+  swa-coast-luderitz:
+    basis: "The coast at Luderitz."
+    sure: sure
+    points: [[14.85, -26.2], [15.05, -26.65], [15.2, -27.1]]
+  swa-coast-5:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[15.2, -27.1], [15.6, -27.9], [16.4, -28.6]]
+  swa-strip-1914-09:
+    basis: "The strip behind Luderitz: its depth is a guess."
+    sure: guess
+    points: [[14.85, -26.2], [15.45, -26.3], [15.6, -26.7], [15.5, -27.05], [15.2, -27.1]]
+  swa-corner-1914-11:
+    basis: "The south-west corner behind Luderitz: its depth is a guess."
+    sure: guess
+    points: [[14.85, -26.2], [15.9, -26.3], [16.2, -26.8], [16.25, -27.6], [16.4, -28.6]]
+  swa-1915-05:
+    basis: "Just north of Karibib and Windhoek; between the places a guess."
+    sure: guess
+    points: [[14, -21.9], [15.9, -21.6], [17, -22], [18.5, -22.2], [20, -22]]
+  swa-1915-07:
+    basis: "Just south of Otavi; to the coast and the east a guess."
+    sure: guess
+    points: [[13.2, -20], [15.5, -19.85], [17, -19.85], [17.6, -19.9], [19, -20.1], [21, -20]]
+  sa-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[32.95, -26.85], [32.5, -28.7], [31, -30.2], [28, -33.2], [25.7, -34.2], [22, -34.3], [19.9, -35], [18.2, -34.4], [17.7, -32.8], [18.1, -31.6], [16.4, -28.6]]
+  mozambique-west:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[34.95, -11.55], [34.7, -13], [35.8, -14.5], [35.8, -16], [35.3, -17.1], [34.3, -15.9], [34.5, -14.5], [33.2, -14], [30.2, -15], [30.4, -15.65], [32.9, -16.7], [33, -17.5], [32.8, -19.5], [32.4, -21.3], [31.3, -22.4], [32, -24.5], [32, -26.8], [32.95, -26.85]]
+  mozambique-coast:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[40.55, -10.45], [40.9, -14.5], [39.9, -16.6], [37, -18], [35, -19.95], [35.7, -22.5], [35.6, -24.2], [33, -25.6], [32.95, -26.85]]
+  congo-rhodesia:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[24, -10.9], [25.3, -11.5], [27.2, -12], [28.5, -12.6], [29.8, -13.4], [29.8, -12.2], [28.5, -11.9], [28.5, -9.2], [28.9, -8.5], [30.75, -8.3]]
+  congo-uganda-sudan:
+    basis: "The line of 1914; the West Nile went to Uganda that year."
+    sure: fair
+    points: [[29.6, -1.35], [29.6, -0.5], [30, 0.8], [31.2, 2.2], [30.85, 3.5], [29.5, 4.4], [27.4, 5]]
+  gea-congo-south:
+    basis: "The middle of Lake Tanganyika."
+    sure: sure
+    points: [[30.75, -8.3], [30, -7.2], [29.4, -5.8]]
+  gea-congo-mid:
+    basis: "Lake Tanganyika, the Rusizi and Lake Kivu."
+    sure: sure
+    points: [[29.4, -5.8], [29.3, -4.45], [29.25, -3.3], [29, -2.7], [29.05, -2.3]]
+  gea-congo-north:
+    basis: "Lake Kivu and the volcanoes."
+    sure: sure
+    points: [[29.05, -2.3], [29.2, -1.7], [29.6, -1.35]]
+  gea-north-uganda-1:
+    basis: "The border of Ruanda with Uganda."
+    sure: fair
+    points: [[29.6, -1.35], [30.5, -1.07]]
+  gea-north-uganda-2:
+    basis: "The line of 1 S over Lake Victoria."
+    sure: sure
+    points: [[30.5, -1.07], [31.8, -1], [33.9, -1]]
+  gea-north-masai:
+    basis: "The straight line from Lake Victoria."
+    sure: sure
+    points: [[33.9, -1], [36, -2.15]]
+  gea-north-kilimanjaro:
+    basis: "The straight line to Kilimanjaro, which is German."
+    sure: sure
+    points: [[36, -2.15], [37.64, -3.05]]
+  gea-taveta:
+    basis: "The border west of Taveta to Lake Jipe."
+    sure: fair
+    points: [[37.64, -3.05], [37.68, -3.2], [37.62, -3.48], [37.75, -3.64]]
+  gea-north-umba:
+    basis: "The straight line to the coast north of Tanga."
+    sure: sure
+    points: [[37.75, -3.64], [39.2, -4.68]]
+  gea-coast-1:
+    basis: "The coast with Tanga and Bagamoyo."
+    sure: sure
+    points: [[39.2, -4.68], [39.25, -5.1], [38.95, -5.7], [38.95, -6.2], [39.05, -6.55]]
+  gea-coast-2:
+    basis: "The coast with Dar es Salaam."
+    sure: sure
+    points: [[39.05, -6.55], [39.4, -6.75], [39.6, -7.1]]
+  gea-coast-3:
+    basis: "The Rufiji with Mafia, Kilwa and Lindi."
+    sure: sure
+    points: [[39.6, -7.1], [39.95, -7.7], [39.65, -8.9], [39.85, -10.3]]
+  gea-coast-4:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[39.85, -10.3], [40.2, -10.2], [40.55, -10.45]]
+  gea-rovuma-east:
+    basis: "The Rovuma below the Lugenda, by claim 060.58."
+    sure: sure
+    points: [[40.55, -10.45], [39.3, -11.1], [38.5, -11.4], [37.6, -11.65]]
+  gea-rovuma-west:
+    basis: "The Rovuma and the line to Lake Nyasa."
+    sure: sure
+    points: [[37.6, -11.65], [36.5, -11.7], [35.5, -11.6], [34.95, -11.55]]
+  gea-south-west:
+    basis: "Lake Nyasa, the Songwe and the line to Lake Tanganyika."
+    sure: fair
+    points: [[34.95, -11.55], [34.4, -10.3], [34, -9.5], [32.9, -9.35], [31.2, -8.6], [30.75, -8.3]]
+  taveta-1914-09:
+    basis: "The strip with Taveta, before Salaita."
+    sure: guess
+    points: [[37.64, -3.05], [37.72, -3.1], [37.76, -3.3], [37.79, -3.55], [37.75, -3.64]]
+  taveta-1914-11:
+    basis: "The strip with Salaita, east of Taveta."
+    sure: guess
+    points: [[37.64, -3.05], [37.76, -3.08], [37.92, -3.3], [37.92, -3.55], [37.75, -3.64]]
+  gea-kondoa-1916-05:
+    basis: "Moshi, Arusha and a tongue to Kondoa Irangi; between the places a guess."
+    sure: guess
+    points: [[37.75, -3.64], [37.4, -3.7], [36.8, -3.9], [36.2, -4.5], [36.05, -5.1], [35.6, -5.1], [35.5, -4.6], [35.8, -3.7], [35.8, -3], [36, -2.15]]
+  gea-kigali-1916-05:
+    basis: "The north of Ruanda, just south of Kigali."
+    sure: guess
+    points: [[29.05, -2.3], [29.5, -2.2], [30.1, -2.15], [30.5, -2], [30.75, -1.6], [30.5, -1.07]]
+  gea-west-1916-08:
+    basis: "By Mwanza, just past Shinyanga and St Michael, by Usoke and south of the railway to the lake; between them a guess."
+    sure: guess
+    points: [[33.9, -1], [33.9, -2.2], [33.75, -3.2], [33.7, -3.75], [33.3, -3.95], [32.6, -4.1], [32.2, -4.5], [32.42, -5], [32.35, -5.3], [31, -5.4], [29.4, -5.8]]
+  gea-east-1916-08:
+    basis: "West of Kondoa Irangi and Dodoma, south of Kilosa and Morogoro, to the coast north of Dar es Salaam."
+    sure: guess
+    points: [[36, -2.15], [35.6, -3.2], [35.2, -4.8], [35.3, -6.2], [35.8, -6.5], [36.6, -7], [37.4, -7.15], [37.9, -7], [38.3, -6.7], [39.05, -6.55]]
+  gea-south-of-railway:
+    basis: "A little south of the Central Railway."
+    sure: guess
+    points: [[39.6, -7.1], [38.5, -7.3], [37.3, -7.4], [36, -7], [34.5, -6.6], [33, -5.9], [31, -5.9], [29.4, -5.8]]
+  gea-south-east-1917:
+    basis: "West and north of Nyangao, Mahiwa and Massassi to the Rovuma."
+    sure: guess
+    points: [[39.85, -10.3], [39.5, -10.15], [39.2, -10.2], [38.7, -10.4], [38.2, -10.8], [37.8, -11.2], [37.6, -11.65]]
+  kamerun-1914-11:
+    basis: "Behind Buea, Duala and Edea: the depth is a guess."
+    sure: guess
+    points: [[8.6, 4.7], [9.1, 4.75], [9.7, 4.65], [10.1, 4.35], [10.4, 3.9], [10.2, 3.45], [9.6, 3.15]]
+  kamerun-1915-07:
+    basis: "South of Ngaundere; between the borders a guess."
+    sure: guess
+    points: [[11.7, 7.9], [12.6, 7.3], [13.5, 7], [14.5, 6.9], [15.75, 7]]
+  mafia:
+    basis: "Mafia Island off the Rufiji, with Jibondo, by claim 030.113; the coast, a little offshore."
+    sure: sure
+    points: [[39.89, -7.63], [39.915, -7.66], [39.91, -7.75], [39.87, -7.84], [39.85, -7.91], [39.8, -7.97], [39.81, -8.02], [39.73, -8.1], [39.69, -8.09], [39.69, -8.01], [39.63, -8], [39.57, -7.95], [39.63, -7.9], [39.69, -7.84], [39.7, -7.8], [39.77, -7.76], [39.84, -7.72], [39.89, -7.63]]
+  mora:
+    basis: "The mountain of Mora, a hole in the Allied land."
+    sure: guess
+    points: [[14, 11], [14.08, 10.93], [14.22, 10.95], [14.28, 11.05], [14.2, 11.13], [14.06, 11.12], [14, 11]]
+  zanzibar:
+    basis: "Zanzibar and Pemba in one outline."
+    sure: fair
+    points: [[39.15, -5.7], [39.6, -4.85], [39.95, -5], [39.8, -5.6], [39.6, -6.5], [39.15, -6.3], [39.15, -5.7]]
+  madagascar:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[49.3, -11.9], [50.6, -15.8], [49.5, -18], [47.2, -25], [45.2, -25.7], [43.5, -23.5], [44.4, -20], [44, -16.8], [46.5, -15.4], [48, -13.4], [49.3, -11.9]]
+  comoros:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[43.1, -11.3], [43.7, -11.6], [45.4, -12.7], [45.1, -13.1], [43.6, -12.5], [43.1, -11.3]]
+  reunion:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[55.2, -21], [55.6, -20.8], [55.9, -21.2], [55.6, -21.4], [55.2, -21]]
+  mauritius:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[57.3, -20.4], [57.6, -19.95], [57.85, -20.2], [57.6, -20.55], [57.3, -20.4]]
+  seychelles:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[55.3, -4.8], [55.6, -4.85], [55.9, -4.3], [55.6, -4.2], [55.3, -4.8]]
+  diego-garcia:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[72.3, -7.45], [72.5, -7.45], [72.5, -7.2], [72.35, -7.2], [72.3, -7.45]]
+  cocos:
+    basis: "The Cocos or Keeling Islands with Direction Island."
+    sure: fair
+    points: [[96.78, -12.22], [96.95, -12.22], [96.95, -12.05], [96.8, -11.8], [96.76, -12.05], [96.78, -12.22]]
+  christmas-island:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[105.5, -10.6], [105.75, -10.55], [105.7, -10.4], [105.55, -10.4], [105.5, -10.6]]
+  st-helena:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-5.8, -16.05], [-5.6, -16.05], [-5.6, -15.9], [-5.8, -15.9], [-5.8, -16.05]]
+  ascension:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-14.45, -8], [-14.28, -8], [-14.28, -7.87], [-14.45, -7.87], [-14.45, -8]]
+  ca-us-west:
+    basis: "The strait of Juan de Fuca, 49 N and the lakes."
+    sure: sure
+    points: [[-124.8, 48.4], [-123.2, 48.3], [-123, 49], [-110, 49], [-95.15, 49], [-93, 48.6], [-89.6, 48], [-88.4, 48.3], [-84.6, 46.5], [-82.5, 45.3], [-82.4, 43], [-83.1, 42], [-79, 42.8], [-79.1, 43.45], [-76.5, 44.1], [-74.7, 45], [-71.5, 45], [-70.3, 46], [-69.2, 47.4], [-67.8, 47.1], [-67.8, 45.7], [-67, 44.8]]
+  us-atlantic:
+    basis: "The coast with the Gulf."
+    sure: sure
+    points: [[-67, 44.8], [-70, 43.4], [-69.9, 41.4], [-74, 40.3], [-75.5, 37.5], [-75.3, 35.2], [-78, 33.7], [-81.1, 31.5], [-79.9, 27], [-80.3, 24.9], [-82, 26], [-82.9, 28.5], [-84, 29.9], [-89.2, 28.9], [-94, 29.4], [-97.1, 27.5], [-97.1, 25.95]]
+  us-mx:
+    basis: "The Rio Grande and the line to the Pacific."
+    sure: sure
+    points: [[-97.1, 25.95], [-99.3, 26.8], [-100.8, 29.2], [-102.5, 29.7], [-103.2, 29], [-104.6, 29.8], [-106.5, 31.75], [-108.2, 31.75], [-108.2, 31.33], [-111.05, 31.33], [-114.8, 32.5], [-117.15, 32.5]]
+  us-pacific:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-117.15, 32.5], [-120.7, 34.4], [-122.6, 37.6], [-124.5, 40.4], [-124.2, 44], [-124.8, 48.4]]
+  ca-alaska:
+    basis: "141 W and the panhandle."
+    sure: sure
+    points: [[-141, 69.65], [-141, 60.3], [-137.5, 59], [-135.5, 59.7], [-130, 56], [-130.1, 54.9]]
+  alaska-coast:
+    basis: "The coast, cut by the map's edge at 70 N."
+    sure: sure
+    points: [[-130.1, 54.9], [-133, 54.7], [-136.5, 57.8], [-139.5, 59.4], [-144, 59.9], [-148, 59.8], [-152, 57], [-158, 55.6], [-165, 54.4], [-157.5, 58.5], [-162, 58.5], [-166, 61.7], [-161, 64.2], [-168, 65.6], [-162.5, 66.6], [-166.6, 68.3], [-162.8, 70], [-145, 70], [-141, 69.65]]
+  aleutians:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-179, 51.2], [-170, 52.4], [-165, 54.2], [-166, 54.3], [-174, 52.5], [-179, 52], [-179, 51.2]]
+  ca-pacific:
+    basis: "The coast with Vancouver Island and the Queen Charlottes."
+    sure: sure
+    points: [[-124.8, 48.4], [-128.5, 50.7], [-131.2, 51.9], [-133.3, 54.1], [-130.1, 54.9]]
+  ca-north-east:
+    basis: "The map's edge at 70 N, Baffin Land, Hudson Bay, Labrador and Nova Scotia."
+    sure: sure
+    points: [[-141, 69.65], [-130, 70], [-67.5, 70], [-61.5, 66.6], [-65, 61.8], [-72, 63.4], [-78, 64.4], [-87, 64], [-94, 61], [-94.5, 58.8], [-88, 56.7], [-82.3, 55.2], [-82, 52.9], [-79, 51.4], [-79.3, 54.7], [-76.8, 56.5], [-78.5, 58.8], [-78, 62.5], [-70, 61.2], [-64.6, 60.4], [-60, 55], [-55.5, 52.5], [-58.7, 51.2], [-66, 50.1], [-64.2, 48.8], [-61, 47.2], [-59.8, 46], [-66, 43.4], [-67, 44.8]]
+  newfoundland:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-59.4, 47.6], [-55.8, 46.75], [-53, 46.6], [-52.6, 47.6], [-53.5, 49.2], [-55.4, 51.7], [-56.8, 51.3], [-58.5, 49], [-59.4, 47.6]]
+  bermuda:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-64.9, 32.22], [-64.65, 32.3], [-64.65, 32.42], [-64.9, 32.33], [-64.9, 32.22]]
+  mx-pacific:
+    basis: "The coast, over the Gulf of California."
+    sure: sure
+    points: [[-117.15, 32.5], [-115.2, 28], [-112.3, 24.7], [-110, 22.7], [-105.8, 20.4], [-102, 17.8], [-97, 15.7], [-94.5, 16], [-92.3, 14.5]]
+  mx-guatemala:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[-92.3, 14.5], [-91.8, 16.05], [-90.5, 16.1], [-91, 17.3], [-91, 17.8], [-89.15, 17.8]]
+  mx-belize:
+    basis: "The Hondo."
+    sure: sure
+    points: [[-89.15, 17.8], [-88.3, 18.45], [-87.8, 18.2]]
+  mx-gulf:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-87.8, 18.2], [-86.7, 21.4], [-90.4, 21.3], [-91, 18.9], [-94.5, 18.3], [-96, 19.3], [-97.6, 22], [-97.1, 25.95]]
+  belize-guatemala:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: sure
+    points: [[-89.15, 17.8], [-89.2, 15.9], [-88.8, 15.9]]
+  belize-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-88.8, 15.9], [-87.7, 17], [-87.8, 18.2]]
+  sa-pacific:
+    basis: "Central America and South America to the Horn."
+    sure: sure
+    points: [[-92.3, 14.5], [-87.8, 12.8], [-85.9, 10.4], [-83, 8], [-80.2, 7.1], [-77.6, 6], [-79, 1.6], [-81.1, -1], [-81.5, -5], [-78.6, -10], [-76.4, -14.3], [-71.2, -18], [-70.7, -23.5], [-71.8, -30], [-73.75, -37.2], [-74.7, -42.5], [-75.8, -48], [-75.1, -52], [-71, -55.3], [-67.2, -56.1], [-63.6, -54.8]]
+  sa-atlantic:
+    basis: "Argentina, Uruguay and Brazil."
+    sure: sure
+    points: [[-63.6, -54.8], [-68.2, -52.6], [-69, -50.5], [-65.6, -47.6], [-65.1, -43], [-62, -41.1], [-62, -39.1], [-57.5, -38.3], [-56.6, -36.3], [-54.9, -35], [-50, -30.5], [-48.3, -28], [-46, -24.2], [-41, -22.3], [-38.8, -16], [-38, -12.5], [-34.6, -8], [-35.1, -5], [-40, -2.6], [-48, -0.4], [-50, 1.8], [-51.6, 4.3]]
+  fr-guiana-brazil:
+    basis: "The Oyapok."
+    sure: fair
+    points: [[-51.6, 4.3], [-52.6, 2.3], [-54.5, 2.3]]
+  fr-guiana-dutch:
+    basis: "The Maroni."
+    sure: fair
+    points: [[-54.5, 2.3], [-54.4, 4], [-54, 5.9]]
+  fr-guiana-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-54, 5.9], [-52.4, 5.1], [-51.6, 4.3]]
+  dutch-guiana-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-54, 5.9], [-57.1, 6.1]]
+  br-guiana-land:
+    basis: "As states of today, which follow the border of 1914 at this scale."
+    sure: fair
+    points: [[-57.1, 6.1], [-58, 4], [-56.6, 2], [-59.5, 1.4], [-60, 4.6], [-61.3, 5.9], [-60, 8.55]]
+  br-guiana-sea:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-60, 8.55], [-58.4, 7.3], [-57.1, 6.1]]
+  sa-caribbean:
+    basis: "Venezuela to Honduras."
+    sure: sure
+    points: [[-60, 8.55], [-61.95, 9.8], [-62.1, 10.85], [-68, 11], [-71.6, 12.5], [-75.5, 11], [-77, 8.7], [-79.5, 9.8], [-82, 9.2], [-83.4, 11], [-83.1, 15.1], [-86, 16.1], [-88.8, 15.9]]
+  trinidad:
+    basis: "With Tobago."
+    sure: fair
+    points: [[-61.9, 10.05], [-61, 10.05], [-60.5, 11.3], [-60.8, 11.3], [-61.8, 10.85], [-61.9, 10.05]]
+  windwards:
+    basis: "St Lucia, St Vincent, Grenada and Barbados."
+    sure: fair
+    points: [[-61.8, 12], [-59.5, 13], [-59.4, 13.35], [-60.8, 14.1], [-61.15, 13.9], [-61.8, 12]]
+  leewards:
+    basis: "St Kitts and Antigua."
+    sure: fair
+    points: [[-62.9, 17.2], [-61.7, 16.95], [-61.6, 17.7], [-62.8, 17.45], [-62.9, 17.2]]
+  dominica:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-61.5, 15.25], [-61.25, 15.2], [-61.2, 15.55], [-61.5, 15.65], [-61.5, 15.25]]
+  martinique:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-61.25, 14.75], [-60.85, 14.4], [-60.8, 14.8], [-61.2, 14.95], [-61.25, 14.75]]
+  guadeloupe:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-61.85, 16.1], [-61.5, 15.9], [-61.1, 16.3], [-61.5, 16.55], [-61.85, 16.1]]
+  jamaica:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-78.4, 18.4], [-77.2, 17.7], [-76.2, 17.9], [-76.9, 18.45], [-78.4, 18.4]]
+  bahamas:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-79.3, 26.7], [-78, 24], [-74, 21], [-73, 21.1], [-74.4, 24.5], [-77, 27], [-79.3, 26.7]]
+  cuba:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-85, 21.9], [-82.3, 23.3], [-79.5, 23], [-74.1, 20.3], [-77.7, 19.8], [-78, 20.7], [-82, 22.3], [-85, 21.9]]
+  hispaniola:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-74.5, 18.4], [-71.6, 17.6], [-68.3, 18.4], [-69.9, 19.8], [-73.2, 20], [-74.5, 18.4]]
+  puerto-rico:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-67.3, 18], [-65.5, 17.95], [-65.4, 18.4], [-67.2, 18.55], [-67.3, 18]]
+  danish-west-indies:
+    basis: "St Thomas, St John and St Croix, sold to the United States in March 1917."
+    sure: fair
+    points: [[-65.05, 18.3], [-64.85, 17.65], [-64.55, 17.7], [-64.65, 18.37], [-65.05, 18.3]]
+  curacao:
+    basis: "With Aruba and Bonaire."
+    sure: fair
+    points: [[-70.1, 12.6], [-69, 12], [-68.2, 12], [-68.3, 12.35], [-70, 12.7], [-70.1, 12.6]]
+  falklands:
+    basis: "The coast, a little offshore."
+    sure: sure
+    points: [[-61.4, -51.8], [-60, -52.4], [-57.7, -51.8], [-58.3, -51.3], [-60.5, -51.2], [-61.4, -51.8]]
+  south-georgia:
+    basis: "The coast, a little offshore."
+    sure: fair
+    points: [[-38.1, -54], [-37, -53.9], [-35.7, -54.7], [-36, -54.95], [-38.1, -54]]
+  juan-fernandez:
+    basis: "Mas a Tierra and Mas Afuera."
+    sure: fair
+    points: [[-80.95, -33.85], [-78.7, -33.75], [-78.7, -33.55], [-80.9, -33.65], [-80.95, -33.85]]
+  easter-island:
+    basis: "Chilean since 1888."
+    sure: fair
+    points: [[-109.5, -27.2], [-109.2, -27.15], [-109.35, -27], [-109.45, -27.05], [-109.5, -27.2]]
+  galapagos:
+    basis: "Ecuador."
+    sure: fair
+    points: [[-91.7, -1.1], [-89.2, -1], [-89.3, -0.6], [-91.4, 0.2], [-91.7, -1.1]]
+zones:
+  germany-1914:
+    design: "935bd574"
+    parts:
+      - [nl-de, de-north-sea, de-dk, de-baltic, de-ru, de-at, ch-de, fr-de-south, fr-de-north, lux-de, be-de]
+      - [heligoland]
+      - [togo-west, togo-east, togo-coast]
+      - [kamerun-nigeria-north, kamerun-nigeria-south, kamerun-coast-north, kamerun-coast-south, muni-land, monda-bay, gabon-kamerun, sangha-mouth, likouala-kamerun, ubangi-mouth, ubangi-kamerun-south, ubangi-kamerun-north]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [gea-congo-south, gea-congo-mid, gea-congo-north, gea-north-uganda-1, gea-north-uganda-2, gea-north-masai, gea-north-kilimanjaro, gea-taveta, gea-north-umba, gea-coast-1, gea-coast-2, gea-coast-3, gea-coast-4, gea-rovuma-east, gea-rovuma-west, gea-south-west]
+      - [tsingtao-land, tsingtao-sea]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [nauru]
+      - [samoa-west]
+  britain-1914:
+    design: "5299d6f9"
+    parts:
+      - [great-britain]
+      - [ireland]
+      - [ca-us-west, ca-pacific, ca-alaska, ca-north-east]
+      - [libya-egypt, france-sudan, congo-uganda-sudan, gea-north-uganda-1, gea-north-uganda-2, gea-north-masai, gea-north-kilimanjaro, gea-taveta, gea-north-umba, bea-coast, juba, bea-ethiopia, sudan-ethiopia, sudan-eritrea, egypt-coast]
+      - [angola-rhodesia, congo-rhodesia, gea-south-west, mozambique-west, sa-coast, swa-south, swa-east-south, swa-east-mid, swa-east-north, caprivi]
+      - [walvis-land, walvis-sea]
+      - [gambia-land, gambia-sea]
+      - [sierra-leone-land, sierra-leone-liberia, sierra-leone-sea]
+      - [gold-coast-west, gold-coast-north, togo-west, gold-coast-sea]
+      - [nigeria-west, nigeria-north, kamerun-nigeria-north, kamerun-nigeria-south, nigeria-sea]
+      - [djibouti-somaliland, somaliland-land, somaliland-italian, somaliland-coast]
+      - [in-west, cn-in-west, nepal-south, cn-in-east, burma-laos, burma-siam, in-coast-east, goa-land, in-coast-west]
+      - [siam-malaya, malaya-coast]
+      - [borneo-border, borneo-north]
+      - [ng-141-south, ng-german-papua, ng-papua-coast]
+      - [belize-guatemala, mx-belize, belize-sea]
+      - [br-guiana-land, br-guiana-sea]
+      - [orkney]
+      - [shetland]
+      - [gibraltar]
+      - [malta]
+      - [cyprus]
+      - [aden]
+      - [newfoundland]
+      - [bermuda]
+      - [trinidad]
+      - [windwards]
+      - [leewards]
+      - [dominica]
+      - [jamaica]
+      - [bahamas]
+      - [falklands]
+      - [south-georgia]
+      - [zanzibar]
+      - [mauritius]
+      - [seychelles]
+      - [diego-garcia]
+      - [cocos]
+      - [christmas-island]
+      - [st-helena]
+      - [ascension]
+      - [ceylon]
+      - [maldives]
+      - [andamans]
+      - [hong-kong]
+      - [papua-islands]
+      - [solomons]
+      - [australia]
+      - [tasmania]
+      - [nz-north]
+      - [nz-south]
+      - [fiji]
+      - [gilbert-islands]
+      - [ellice-islands]
+      - [tonga]
+      - [cook-islands]
+  france-1914:
+    design: "c38da9bc"
+    parts:
+      - [fr-be, fr-lux, fr-de-north, fr-de-south, ch-fr, fr-it, fr-med, fr-es, fr-atlantic]
+      - [maghreb-coast, libya-france, france-sudan, ubangi-congo, ubangi-kamerun-south, ubangi-kamerun-north, nigeria-north, nigeria-west, dahomey-coast, togo-east, gold-coast-north, gold-coast-west, ivory-coast, france-liberia, sierra-leone-land, guinea-coast, pt-guinea-land, casamance-coast, gambia-land, senegal-coast, sahara-land]
+      - [gabon-kamerun, gabon-congo, gabon-cabinda, gabon-coast]
+      - [likouala-kamerun, likouala-congo]
+      - [djibouti, djibouti-somaliland, djibouti-coast, eritrea-djibouti]
+      - [cn-indochina, burma-laos, siam-indochina, indochina-coast]
+      - [fr-guiana-brazil, fr-guiana-dutch, fr-guiana-sea]
+      - [corsica]
+      - [madagascar]
+      - [comoros]
+      - [reunion]
+      - [new-caledonia]
+      - [tahiti]
+      - [marquesas]
+      - [martinique]
+      - [guadeloupe]
+  belgium-1914:
+    design: "d5caa823"
+    parts:
+      - [fr-be, be-coast-west, be-coast-east, be-nl-west, be-nl-mid, be-nl-east, be-de, be-lux]
+      - [congo-sea, cabinda-congo, gabon-congo, sangha-mouth, likouala-congo, ubangi-mouth, ubangi-congo, congo-uganda-sudan, gea-congo-north, gea-congo-mid, gea-congo-south, congo-rhodesia, angola-congo]
+  portugal-1914:
+    design: "1d29242e"
+    parts:
+      - [es-pt, pt-coast]
+      - [gea-rovuma-east, gea-rovuma-west, mozambique-west, mozambique-coast]
+      - [angola-congo, angola-rhodesia, angola-swa, angola-coast]
+      - [cabinda-congo, cabinda-sea, gabon-cabinda]
+      - [pt-guinea-land, pt-guinea-sea]
+      - [goa-land, goa-sea]
+      - [timor-border, timor-east]
+      - [macao]
+      - [madeira]
+      - [azores]
+      - [cape-verde]
+      - [sao-tome]
+  usa-1914:
+    design: "dbdac55a"
+    parts:
+      - [ca-us-west, us-atlantic, us-mx, us-pacific]
+      - [ca-alaska, alaska-coast]
+      - [aleutians]
+      - [hawaii]
+      - [puerto-rico]
+      - [guam]
+      - [samoa-east]
+      - [philippines]
+  mexico-1914:
+    design: "74018642"
+    parts:
+      - [us-mx, mx-pacific, mx-guatemala, mx-belize, mx-gulf]
+  japan-1914:
+    design: "fc58221e"
+    parts:
+      - [japan-main]
+      - [cn-korea, ru-korea, korea-coast]
+      - [formosa]
+      - [sakhalin-south]
+      - [kuriles]
+      - [ryukyu]
+  russia-1914:
+    design: "a50e917e"
+    parts:
+      - [de-ru, at-ru-west, at-ru-east, ru-ro-north, ru-ro-delta, ru-black-sea, ru-south, ru-cn-west, ru-mongolia, ru-cn-east, ru-korea, ru-pacific, ru-arctic, no-ru, se-ru, ru-baltic, ru-courland]
+      - [ru-chukotka]
+      - [sakhalin-north]
+  austria-hungary-1914:
+    design: "f813a4ac"
+    parts:
+      - [de-at, ch-at, at-it-west, at-it-east, at-coast, at-mne-south, at-mne-north, at-serbia, at-ro-south, at-ro-north, at-ru-east, at-ru-west]
+  italy-1914:
+    design: "0039bf24"
+    parts:
+      - [fr-it, ch-it, at-it-west, at-it-east, it-coast-veneto, it-coast]
+      - [sardinia]
+      - [libya-coast, libya-france, libya-egypt]
+      - [sudan-eritrea, eritrea-ethiopia, eritrea-djibouti, eritrea-coast]
+      - [juba, it-somalia-land, somaliland-italian, it-somalia-coast]
+  italy-1915:
+    design: "13cc8a8c"
+    parts:
+      - [fr-it, ch-it, at-it-west, at-it-east, it-coast-veneto, it-coast]
+      - [sardinia]
+      - [libya-coast, libya-france, libya-egypt]
+      - [sudan-eritrea, eritrea-ethiopia, eritrea-djibouti, eritrea-coast]
+      - [juba, it-somalia-land, somaliland-italian, it-somalia-coast]
+      - [valona-north, valona-south]
+  neutral-1914:
+    design: "022bfbf4"
+    parts:
+      - [de-dk, dk-coast]
+      - [no-se, no-ru, no-coast]
+      - [no-se, se-ru, se-coast]
+      - [nl-de, nl-coast, be-nl-west, be-nl-mid, be-nl-east]
+      - [ch-de, ch-at, ch-it, ch-fr]
+      - [fr-es, es-north, es-pt, es-south]
+      - [muni-land, muni-sea]
+      - [sahara-land, sahara-coast]
+      - [bornholm]
+      - [gotland]
+      - [iceland]
+      - [faroes]
+      - [greenland]
+      - [balearics]
+      - [canaries]
+      - [fernando-po]
+      - [mx-guatemala, sa-pacific, sa-atlantic, fr-guiana-brazil, fr-guiana-dutch, dutch-guiana-sea, br-guiana-land, sa-caribbean, belize-guatemala]
+      - [cn-mongolia, ru-cn-west, cn-af, cn-in-west, cn-nepal, cn-in-east, cn-indochina, cn-coast-south, tsingtao-land, cn-coast-north, cn-korea, ru-cn-east]
+      - [burma-siam, siam-west, siam-malaya, siam-gulf, siam-indochina]
+      - [borneo-border, borneo-south]
+      - [ng-141-north, ng-141-south, ng-dutch-coast]
+      - [timor-border, timor-west]
+      - [sumatra]
+      - [java]
+      - [celebes]
+      - [moluccas]
+      - [lesser-sundas]
+      - [cuba]
+      - [hispaniola]
+      - [danish-west-indies]
+      - [curacao]
+      - [juan-fernandez]
+      - [easter-island]
+      - [galapagos]
+  neutral-1917:
+    design: "87c30e34"
+    parts:
+      - [de-dk, dk-coast]
+      - [no-se, no-ru, no-coast]
+      - [no-se, se-ru, se-coast]
+      - [nl-de, nl-coast, be-nl-west, be-nl-mid, be-nl-east]
+      - [ch-de, ch-at, ch-it, ch-fr]
+      - [fr-es, es-north, es-pt, es-south]
+      - [muni-land, muni-sea]
+      - [sahara-land, sahara-coast]
+      - [bornholm]
+      - [gotland]
+      - [iceland]
+      - [faroes]
+      - [greenland]
+      - [balearics]
+      - [canaries]
+      - [fernando-po]
+  central-powers-occupied-1914-08:
+    design: "49689bac"
+    over: [belgium-1914, france-1914]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-nl-east, west-1914-08]
+  central-powers-occupied-1914-09:
+    design: "5ba25e05"
+    over: [belgium-1914, france-1914, britain-1914]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-nl-east, west-1914-09, west-champagne-verdun]
+      - [gea-taveta, taveta-1914-09]
+  central-powers-occupied-1914-11:
+    design: "2ecc67b9"
+    over: [belgium-1914, france-1914, britain-1914]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-coast-east, be-nl-west, be-nl-mid, be-nl-east, west-yser-lens, west-somme-1914, west-champagne-verdun]
+      - [gea-taveta, taveta-1914-11]
+  central-powers-occupied-1916-03:
+    design: "f187c338"
+    over: [belgium-1914, france-1914]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-coast-east, be-nl-west, be-nl-mid, be-nl-east, west-yser-lens, west-somme-1914, west-champagne-verdun]
+  central-powers-occupied-1916-11:
+    design: "88831c78"
+    over: [belgium-1914, france-1914, russia-1914]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-coast-east, be-nl-west, be-nl-mid, be-nl-east, west-yser-lens, west-somme-1916, west-champagne-verdun]
+      - [de-ru, at-ru-west, ru-front-1916, ru-courland]
+      - [at-serbia, at-mne-north, at-mne-south, albania-coast-north, albania-coast-south, valona-north, front-macedonia, serbia-bg-south, serbia-bg-north, serbia-ro]
+      - [at-ro-south, serbia-ro, ro-bg, ro-coast, ru-ro-delta, front-romania]
+  central-powers-occupied-1917-04:
+    design: "a030f2a9"
+    over: [belgium-1914, france-1914, russia-1914]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-coast-east, be-nl-west, be-nl-mid, be-nl-east, west-yser-lens, west-siegfried, west-champagne-verdun]
+      - [de-ru, at-ru-west, ru-front-1916, ru-courland]
+      - [at-serbia, at-mne-north, at-mne-south, albania-coast-north, albania-coast-south, valona-north, front-macedonia, serbia-bg-south, serbia-bg-north, serbia-ro]
+      - [at-ro-south, serbia-ro, ro-bg, ro-coast, ru-ro-delta, front-romania]
+  central-powers-occupied-1918-04:
+    design: "8a15f4aa"
+    over: [belgium-1914, france-1914, italy-1915]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-coast-east, be-nl-west, be-nl-mid, be-nl-east, west-1918-04, west-champagne-verdun]
+      - [at-it-east, it-coast-veneto, front-piave]
+      - [at-serbia, at-mne-north, at-mne-south, albania-coast-north, albania-coast-south, valona-north, front-macedonia, serbia-bg-south, serbia-bg-north, serbia-ro]
+  central-powers-occupied-1918-10-02:
+    design: "25877fb4"
+    over: [belgium-1914, france-1914, italy-1915]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-coast-east, be-nl-west, be-nl-mid, be-nl-east, west-1918-10-02, west-meuse-1918]
+      - [at-it-east, it-coast-veneto, front-piave]
+      - [at-serbia, at-mne-north, at-mne-south, albania-coast-north, front-balkans-1918-10-02, serbia-bg-north, serbia-ro]
+  central-powers-occupied-1918-10-21:
+    design: "07bc046a"
+    over: [belgium-1914, france-1914, italy-1915]
+    parts:
+      - [be-de, lux-de, fr-de-north, be-nl-mid, be-nl-east, west-1918-10-21, west-meuse-1918]
+      - [at-it-east, it-coast-veneto, front-piave]
+      - [at-serbia, at-mne-north, front-balkans-1918-10-21]
+  allies-occupied-1914-08:
+    design: "fba65868"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+  allies-occupied-1914-09:
+    design: "29a9b5bf"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [swa-coast-luderitz, swa-strip-1914-09]
+  allies-occupied-1914-11:
+    design: "04deafd6"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [kamerun-coast-north, kamerun-1914-11]
+      - [swa-corner-1914-11, swa-coast-luderitz, swa-coast-5]
+  allies-occupied-1915-05:
+    design: "71e8c700"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [kamerun-coast-north, kamerun-1914-11]
+      - [swa-1915-05, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3]
+      - [mafia]
+  allies-occupied-1915-07:
+    design: "7c4ee3b5"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [kamerun-coast-north, kamerun-1914-11]
+      - [swa-1915-07, swa-coast-2, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3]
+      - [kamerun-nigeria-north, kamerun-1915-07, ubangi-kamerun-north]
+      - [mora]
+      - [mafia]
+  allies-occupied-1915-07-09:
+    design: "c9166d17"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [kamerun-coast-north, kamerun-1914-11]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [kamerun-nigeria-north, kamerun-1915-07, ubangi-kamerun-north]
+      - [mora]
+      - [mafia]
+  allies-occupied-1916-01:
+    design: "9e09577a"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [nauru]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [kamerun-nigeria-north, kamerun-nigeria-south, kamerun-coast-north, kamerun-coast-south, muni-land, monda-bay, gabon-kamerun, sangha-mouth, likouala-kamerun, ubangi-mouth, ubangi-kamerun-south, ubangi-kamerun-north]
+      - [mora]
+      - [mafia]
+  allies-occupied-1916-05:
+    design: "ddba587a"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [nauru]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [kamerun-nigeria-north, kamerun-nigeria-south, kamerun-coast-north, kamerun-coast-south, muni-land, monda-bay, gabon-kamerun, sangha-mouth, likouala-kamerun, ubangi-mouth, ubangi-kamerun-south, ubangi-kamerun-north]
+      - [gea-north-kilimanjaro, gea-taveta, gea-kondoa-1916-05]
+      - [gea-congo-north, gea-north-uganda-1, gea-kigali-1916-05]
+      - [mafia]
+  allies-occupied-1916-08:
+    design: "9eaa13c8"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [nauru]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [kamerun-nigeria-north, kamerun-nigeria-south, kamerun-coast-north, kamerun-coast-south, muni-land, monda-bay, gabon-kamerun, sangha-mouth, likouala-kamerun, ubangi-mouth, ubangi-kamerun-south, ubangi-kamerun-north]
+      - [gea-congo-mid, gea-congo-north, gea-north-uganda-1, gea-north-uganda-2, gea-west-1916-08]
+      - [gea-north-kilimanjaro, gea-taveta, gea-north-umba, gea-coast-1, gea-east-1916-08]
+      - [mafia]
+  allies-occupied-1916-09:
+    design: "cf2959aa"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [nauru]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [kamerun-nigeria-north, kamerun-nigeria-south, kamerun-coast-north, kamerun-coast-south, muni-land, monda-bay, gabon-kamerun, sangha-mouth, likouala-kamerun, ubangi-mouth, ubangi-kamerun-south, ubangi-kamerun-north]
+      - [gea-congo-mid, gea-congo-north, gea-north-uganda-1, gea-north-uganda-2, gea-north-masai, gea-north-kilimanjaro, gea-taveta, gea-north-umba, gea-coast-1, gea-coast-2, gea-south-of-railway]
+      - [mafia]
+  allies-occupied-1917-10:
+    design: "7708443d"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [nauru]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [kamerun-nigeria-north, kamerun-nigeria-south, kamerun-coast-north, kamerun-coast-south, muni-land, monda-bay, gabon-kamerun, sangha-mouth, likouala-kamerun, ubangi-mouth, ubangi-kamerun-south, ubangi-kamerun-north]
+      - [gea-congo-south, gea-congo-mid, gea-congo-north, gea-north-uganda-1, gea-north-uganda-2, gea-north-masai, gea-north-kilimanjaro, gea-taveta, gea-north-umba, gea-coast-1, gea-coast-2, gea-coast-3, gea-rovuma-west, gea-south-west, gea-south-east-1917]
+  allies-occupied-1917-11:
+    design: "53ffb163"
+    over: [germany-1914]
+    parts:
+      - [togo-west, togo-east, togo-coast]
+      - [samoa-west]
+      - [ng-141-north, ng-german-papua, ng-german-coast]
+      - [new-britain]
+      - [new-ireland]
+      - [admiralty-islands]
+      - [bougainville]
+      - [tsingtao-land, tsingtao-sea]
+      - [marianas]
+      - [palau]
+      - [yap]
+      - [truk]
+      - [ponape]
+      - [kusaie]
+      - [marshalls]
+      - [nauru]
+      - [angola-swa, caprivi, swa-east-north, swa-east-mid, swa-east-south, swa-south, swa-coast-5, swa-coast-luderitz, swa-coast-4, walvis-land, swa-coast-3, swa-coast-2, swa-coast-1]
+      - [kamerun-nigeria-north, kamerun-nigeria-south, kamerun-coast-north, kamerun-coast-south, muni-land, monda-bay, gabon-kamerun, sangha-mouth, likouala-kamerun, ubangi-mouth, ubangi-kamerun-south, ubangi-kamerun-north]
+      - [gea-congo-south, gea-congo-mid, gea-congo-north, gea-north-uganda-1, gea-north-uganda-2, gea-north-masai, gea-north-kilimanjaro, gea-taveta, gea-north-umba, gea-coast-1, gea-coast-2, gea-coast-3, gea-coast-4, gea-rovuma-east, gea-rovuma-west, gea-south-west]

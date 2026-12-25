@@ -1,0 +1,29 @@
+lnglat: [120.3833, 36.0667]
+name: "Siege of Tsingtao"
+date: "27 August – 7 November 1914"
+result: "Japanese and British victory"
+source: "https://en.wikipedia.org/wiki/Siege_of_Tsingtao"
+default_language: en
+images: [kamio-and-barnardiston-1914]
+families:
+  japan: { color: "#b03a7a", color_dark: "#e07ab0" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Japan and Britain"
+    color: japan
+    commanders: []
+    forces:
+      - name: "Japan"
+        color: japan
+        commanders: ["Kamio Mitsuomi"]
+        strength: "About 20,000 to 50,000*"
+      - name: "Britain"
+        color: britain
+        commanders: ["Nathaniel Barnardiston"]
+        strength: "About 1,500*"
+        casualties: "12 killed and 53 wounded*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Alfred Meyer-Waldeck"]
+    strength: "About 4,000 to 5,000*"

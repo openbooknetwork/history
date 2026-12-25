@@ -1,0 +1,21 @@
+lnglat: [39.24, -7.868]
+name: "Battle of the Rufiji Delta"
+date: "6 and 11 July 1915"
+result: "British victory: the attack of 6 July fails, that of 11 July destroys the Königsberg"
+source: https://en.wikipedia.org/wiki/Battle_of_the_Rufiji_Delta
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [konigsberg-wreck-rufiji]
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["H. G. King-Hall", "Eric Fullerton"]
+    strength: "The monitors Severn and Mersey, with aircraft from Mafia Island*"
+    casualties: "Three dead, or six dead, in the Mersey on 6 July*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Max Looff"]
+    strength: "The light cruiser Königsberg"
+    casualties: "The Königsberg destroyed"

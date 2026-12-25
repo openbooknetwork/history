@@ -1,0 +1,21 @@
+lnglat: [-73.8136, -36.9836]
+name: "Battle of Coronel"
+date: "1 November 1914"
+result: "German victory"
+source: "https://en.wikipedia.org/wiki/Battle_of_Coronel"
+default_language: en
+images: [good-hope-armoured-cruiser]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Maximilian von Spee"]
+    strength: "2 armoured cruisers and 3 light cruisers*"
+    casualties: "3 wounded*"
+  - name: "Britain"
+    color: britain
+    commanders: ["Christopher Cradock"]
+    strength: "2 armoured cruisers, 1 light cruiser and 1 armed liner*"
+    casualties: "More than 1,600 dead; 2 armoured cruisers sunk*"

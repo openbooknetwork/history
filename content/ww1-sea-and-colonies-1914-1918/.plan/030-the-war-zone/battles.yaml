@@ -1,0 +1,123 @@
+# battles.yaml of section 030: the battle agents and the fact checker read it.
+- id: dogger-bank-1915
+  page: dogger-bank
+  phases: false
+  name: "Battle of Dogger Bank"
+  date: "24 January 1915"
+  site: Dogger Bank
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [David Beatty, Archibald Moore, Reginald Tyrwhitt]
+      strength: "Five battlecruisers, seven light cruisers and 35 destroyers (Osborne)"
+      strength_claims: ["030.5"]
+      casualties: "At least 14 dead (Corbett); the Lion badly damaged"
+      casualties_claims: ["030.18", "030.12"]
+    - name: Germany
+      family: germany
+      commanders: [Franz von Hipper]
+      strength: "Three battlecruisers, one armoured cruiser, four light cruisers and 18 torpedo boats (Osborne)"
+      strength_claims: ["030.3"]
+      casualties: "The Blücher sunk, with over 1,100 killed, drowned or taken prisoner (Corbett)"
+      casualties_claims: ["030.14", "030.17"]
+  outcome: "British victory: the Blücher sunk, the three German battlecruisers got away"
+- id: second-garua-1915
+  page: the-fort-at-garua
+  phases: false
+  name: "Second Battle of Garua"
+  date: "31 May – 10 June 1915"
+  site: Garua
+  sides:
+    - name: Allies
+      family: britain
+      commanders: [Frederick Hugh Cunliffe]
+      forces:
+        - name: "Nigerian Regiment"
+          family: britain
+          commanders: []
+          strength: "Eight companies of infantry and one of mounted infantry (Njung)"
+          strength_claims: ["030.60"]
+        - name: "French column"
+          family: france
+          commanders: [Colonel Brisset]
+          strength: "Three companies of infantry and a squadron of cavalry (Njung)"
+          strength_claims: ["030.60"]
+    - name: Germany
+      family: germany
+      commanders: [Captain von Crailsheim]
+      strength: "About 40 Germans and 500 Africans (Njung)"
+      strength_claims: ["030.62"]
+      casualties: "37 Germans and 212 Africans taken prisoner, and 50 to 80 drowned (Njung)"
+      casualties_claims: ["030.66", "030.68"]
+  outcome: "Allied victory: the fort surrenders"
+- id: otavi-1915
+  page: south-west-africa-surrenders
+  phases: false
+  name: "Battle of Otavi"
+  date: "1 July 1915"
+  site: Otavi
+  sides:
+    - name: South Africa
+      family: britain
+      commanders: [Louis Botha]
+      strength: "About 3,500 (Stapleton)"
+      strength_claims: ["030.78"]
+      casualties: "Four dead and seven wounded (Garcia)"
+      casualties_claims: ["030.81"]
+    - name: Germany
+      family: germany
+      commanders: [Hermann Ritter]
+      strength: "1,000 (Stapleton), or 3,372 rifles (Garcia)"
+      strength_claims: ["030.78"]
+      casualties: "Three dead (Wikipedia), or ten dead (Garcia)"
+      casualties_claims: ["030.81"]
+  outcome: South African victory
+- id: rufiji-delta-1915
+  page: the-konigsberg-destroyed
+  phases: false
+  name: "Battle of the Rufiji Delta"
+  date: "6 and 11 July 1915"
+  site: the Rufiji
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [H. G. King-Hall, Eric Fullerton]
+      strength: "The monitors Severn and Mersey, with aircraft from Mafia Island (Corbett)"
+      strength_claims: ["030.89", "030.90"]
+      casualties: "Three dead (Corbett), or six dead (Wikipedia), in the Mersey on 6 July"
+      casualties_claims: ["030.92"]
+    - name: Germany
+      family: germany
+      commanders: [Max Looff]
+      strength: "The light cruiser Königsberg"
+      strength_claims: ["030.87"]
+      casualties: "The Königsberg destroyed"
+      casualties_claims: ["030.94", "030.95"]
+  outcome: "British victory: the attack of 6 July fails, that of 11 July destroys the Königsberg"
+- id: lake-tanganyika-1915
+  page: the-boats-of-lake-tanganyika
+  phases: false
+  name: "Battle for Lake Tanganyika"
+  date: "26 December 1915 – 9 February 1916"
+  site: Lake Tanganyika
+  sides:
+    - name: Allies
+      family: britain
+      commanders: []
+      forces:
+        - name: Britain
+          family: britain
+          commanders: [Geoffrey Spicer-Simson]
+          strength: "28 men with the motor boats Mimi and Toutou (Newbolt); later also the captured Fifi"
+          strength_claims: ["030.101", "030.105"]
+        - name: Belgium          # no claim gives its strength
+          family: belgium
+          commanders: []
+    - name: Germany
+      family: germany
+      commanders: [Gustav Zimmer]
+      strength: "Three armed steamers (Newbolt)"
+      strength_claims: ["030.100"]
+      casualties: "The Kingani captured, with three (Newbolt) to 12 dead (Lettow-Vorbeck); the Hedwig von Wissmann sunk, with 20 men picked up (Newbolt)"
+      casualties_claims: ["030.105", "030.106", "030.107", "030.108"]
+  outcome: "Allied victory: the Germans lose the control of the lake"

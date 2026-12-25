@@ -1,0 +1,21 @@
+lnglat: [38.4936, -11.4283]
+name: "Battle of Ngomano"
+date: "25 November 1917"
+result: "German victory: the camp and its stores taken"
+source: "https://en.wikipedia.org/wiki/Battle_of_Ngomano"
+default_language: en
+images: [rovuma-crossing-arriens]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  portugal: { color: "#8d6e63", color_dark: "#c4a69a" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Paul von Lettow-Vorbeck", "Franz Köhl"]
+    strength: "About 2,000 soldiers in the whole force that crossed*"
+    casualties: "Just over 30 killed and wounded*"
+  - name: "Portugal"
+    color: portugal
+    commanders: []
+    strength: "About 900 or about 1,000*"
+    casualties: "187 or about 200 killed; well over 500 captured*"

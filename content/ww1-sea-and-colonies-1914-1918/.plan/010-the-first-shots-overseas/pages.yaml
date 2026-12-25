@@ -1,0 +1,67 @@
+- id: war-at-sea-begins
+  title: "The war at sea begins"
+  date: "4 August 1914"
+  when: "1914-08-04"
+  tells: "On 4 August 1914 the Grand Fleet puts to sea from Scapa Flow and the High Seas Fleet lies ready in the Jade. Britain can close the two ways out of the North Sea, at Dover and between Scotland and Norway. Overseas lie the German colonies with their wireless stations, Spee's cruiser squadron in the Pacific and the light cruiser Königsberg, which left Dar es Salaam on 31 July."
+  rests_on: ["010.1", "010.2", "010.3", "010.4", "010.5", "010.6", "010.7", "010.8", "010.9", "010.10", "010.11", "010.12", "010.13", "010.14", "010.15", "010.113"]
+  markers: [scapa-flow-aug-1914, wilhelmshaven-aug-1914, dover-strait-aug-1914, kamina-station-aug-1914, dar-es-salaam-aug-1914, tsingtao-aug-1914, spee-ponape-aug-1914]
+  battles: []
+- id: togoland-falls
+  title: "Togoland falls"
+  date: "6–26 August 1914"
+  when: "1914-08-06"
+  until: "1914-08-26"
+  tells: "British and French columns enter Togoland from the Gold Coast and Dahomey. The Germans leave Lomé, lose men at Agbeluvoe, hold the river Khra for a day, blow up the wireless station at Kamina in the night of 24 to 25 August and surrender the colony on the 26th."
+  rests_on: ["010.11", "010.12", "010.17", "010.18", "010.19", "010.20", "010.21", "010.22", "010.23", "010.24", "010.25", "010.26", "010.27", "010.28", "010.29", "010.31"]
+  markers: [lome-aug-1914, agbeluvoe-aug-1914, khra-aug-1914, kamina-aug-1914, kete-krachi-aug-1914]
+  battles: [{ id: togoland-1914, phases: false }]
+- id: heligoland-bight
+  title: "The Heligoland Bight"
+  date: "28 August 1914"
+  when: "1914-08-28"
+  tells: "Tyrwhitt's destroyers and Keyes's submarines attack the German patrols off Heligoland. German light cruisers come out one by one, Beatty's battlecruisers arrive in support, and three light cruisers and a torpedo boat are sunk. The Kaiser then holds his fleet back."
+  rests_on: ["010.8", "010.32", "010.33", "010.34", "010.35", "010.36", "010.37", "010.38", "010.39", "010.40", "010.41", "010.42", "010.44", "010.45", "010.46", "010.47", "010.48", "010.113"]
+  markers: [heligoland-aug-1914, harwich-aug-1914, jade-aug-1914, ems-aug-1914]
+  battles: [{ id: heligoland-bight-1914, phases: false }]
+- id: garua-holds
+  title: "Garua holds, Duala falls"
+  date: "30 August – 27 September 1914"
+  when: "1914-08-30"
+  until: "1914-09-27"
+  tells: "A British column from Nigeria attacks the German forts at Garua in northern Kamerun in the night of 30 to 31 August. It takes one fort, is thrown out by a counter-attack and falls back over the border; its commander, Maclear, is killed. On the coast, Duala surrenders to an Allied force from the sea on 27 September."
+  rests_on: ["010.50", "010.51", "010.52", "010.53", "010.54", "010.55", "010.56", "010.58", "010.60", "010.61", "010.62", "010.63", "010.64", "010.65"]
+  markers: [garua-aug-1914, tepe-aug-1914, yola-aug-1914, mora-aug-1914, duala-sep-1914]
+  battles: [{ id: first-garua-1914, phases: false }]
+- id: bita-paka
+  title: "The wireless station at Bita Paka"
+  date: "11–21 September 1914"
+  when: "1914-09-11"
+  until: "1914-09-21"
+  tells: "New Zealand has taken German Samoa at the end of August without a fight. On 11 September the Australians land on New Britain and fight their way along the jungle road from Kabakaul to the wireless station at Bita Paka, against German reservists and Melanesian police. The Germans left on the island go inland to Toma, sign terms on 17 September and lay down their arms on the 21st."
+  rests_on: ["010.10", "010.66", "010.68", "010.69", "010.70", "010.71", "010.72", "010.73", "010.74", "010.75", "010.77", "010.78", "010.79", "010.80"]
+  markers: [bita-paka-sep-1914, kabakaul-sep-1914, herbertshohe-sep-1914, rabaul-sep-1914, toma-sep-1914]
+  battles: [{ id: bita-paka-1914, phases: false }]
+- id: zanzibar
+  title: "The Königsberg at Zanzibar"
+  date: "20 September 1914"
+  when: "1914-09-20"
+  tells: "The light cruiser Königsberg comes out of the Rufiji delta and at dawn surprises the old British cruiser Pegasus, which lies at Zanzibar with her engines under repair. Her guns reach farther, and the Pegasus sinks that day."
+  rests_on: ["010.15", "010.16", "010.81", "010.82", "010.83", "010.84", "010.85", "010.86", "010.87"]
+  markers: [zanzibar-sep-1914, rufiji-sep-1914, dar-es-salaam-sep-1914]
+  battles: [{ id: zanzibar-1914, phases: false }]
+- id: three-cruisers
+  title: "One submarine, three cruisers"
+  date: "22 September 1914"
+  when: "1914-09-22"
+  tells: "Off the Dutch coast the submarine U-9 under Weddigen torpedoes the armoured cruiser Aboukir, then the Hogue and the Cressy as they stop to save the men. All three sink in one morning, and 1,459 British sailors die."
+  rests_on: ["010.88", "010.89", "010.90", "010.91", "010.92", "010.93", "010.94", "010.95", "010.96", "010.97"]
+  markers: [broad-fourteens-sep-1914, harwich-sep-1914, ijmuiden-sep-1914, ostend-sep-1914]
+  battles: [{ id: broad-fourteens-1914, phases: false }]
+- id: sandfontein
+  title: "Sandfontein"
+  date: "26 September 1914"
+  when: "1914-09-26"
+  tells: "Lukin's South African column has crossed the Orange River and holds the wells of Sandfontein, in German South West Africa. Heydebreck's troops surround the small force there, which surrenders in the evening. Maritz, who should have helped from Upington, does not move: he is in touch with the Germans, rises openly on 9 October, and his rebellion stops the invasion."
+  rests_on: ["010.98", "010.99", "010.100", "010.101", "010.102", "010.103", "010.104", "010.105", "010.106", "010.107", "010.108", "010.109", "010.110", "010.111", "010.112"]
+  markers: [sandfontein-sep-1914, ramans-drift-sep-1914, warmbad-sep-1914, port-nolloth-sep-1914]
+  battles: [{ id: sandfontein-1914, phases: false }]

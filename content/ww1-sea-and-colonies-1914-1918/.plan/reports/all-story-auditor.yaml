@@ -1,0 +1,39 @@
+agent: story-auditor
+task: audit-story-f7209041
+round: 1
+fixed:
+  count: 1
+  by_producer: {"texts 010": 1}
+  what:
+    - page: sandfontein
+      did: "'only Lüderitz stays in South African hands' had no source; now 'the invasion comes to a halt' (010.112)."
+sent_back:
+  count: 0
+  by_producer: {}
+faults_of_the_plan:
+  - page: the-landing-at-tanga
+    file: the brief
+    says: "Jassin, 18 and 19 January 1915, is told and marked on the page of November 1914, and the next page goes back
+      to 9 November 1914. The reader reported it too. Proposed: move Jassin to a page of section 030, or drop it."
+  - page: the-first-convoys
+    file: the brief and the page order of section 060
+    says: "The page runs from 10 May to 17 November 1917 and stands before strait-of-otranto, 15 May 1917, so the reader
+      goes back six months. Pages are ordered by their first day. Proposed: tell the second fight in the Heligoland
+      Bight, 17 November, on a later page."
+  - page: raiders-and-turnips
+    file: section plan 050, text.yaml, left_out
+    says: "It asks for the Wolf's return in February 1918, which the rule against looking ahead forbids. The text rightly
+      leaves it out. The reader reported it too. Proposed: cut the line."
+unresolved:
+  - {page: "Jutland pages", says: "Who won. The text names no plain victor."}
+  - {page: the-lusitania, says: "What caused the second explosion."}
+  - {page: raiders-and-turnips, says: "How much of the hunger in Germany the blockade caused."}
+  - {page: the-zimmermann-telegram, says: "How far the telegram moved the United States to war."}
+  - {page: sandfontein, says: "Who was to blame, and how many Germans fought and died."}
+  - {page: heligoland-bight, says: "Whether the Germans were surprised."}
+  - {page: durazzo, says: "How much damage the shelling did."}
+  - {page: "all", says: "The strict build failed only because the store holds no upload of this story (HTTP 404). It
+      passed with --no-store, before and after the fix."}
+unclear:
+  - "The local captures show portraits as broken images, as the images are not in the store. They were judged from their
+    files in shared/images."

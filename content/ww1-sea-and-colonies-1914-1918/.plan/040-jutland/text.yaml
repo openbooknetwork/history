@@ -1,0 +1,94 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "February to June 1916"
+  opens: "Togoland, South West Africa and all of Kamerun but the mountain of Mora are in Allied hands. German East Africa is whole, and the Germans also hold Taveta and Salaita Hill across the border in British East Africa. At sea the two battle fleets have not met: the reader has been told of Dogger Bank in January 1915, the British blockade, the German war zone and the Lusitania."
+  introduces: ["British East Africa", "Salaita Hill", "Taveta", "the Taveta Gap", "Serengeti camp", "New Moshi", "Latema Nek", "Wilfrid Malleson", "Georg Kraut", "Captain Schulz", "P. S. Beves", "Jan Smuts", "Horace Smith-Dorrien", "Jaunde", "Spanish Guinea", "Fernando Po", "Karl Ebermaier", "Carl Heinrich Zimmermann", "Folkestone", "Dieppe", "Boulogne", "Herbert Pustkuchen", "Jacob van Deventer", "Kondoa Irangi", "Arusha", "Dodoma", "the Central Railway", "Captain von Kornatzky", "Lieutenant Colonel von Bock", "Friedrich Boedicker", "Martyn Jerram", "the Skagerrak", "Cromarty", "the Firth of Forth", "Sunderland", "Lowestoft"]
+  hands_on: "All the German colonies but German East Africa are in Allied hands. There the British hold the north to Kondoa Irangi, and the Germans hold the Central Railway and the south. Germany has promised the United States to keep its submarines to prize law, but with a condition that leaves it free to decide anew. After the phase pages of Jutland the German fleet is home and the British blockade stands: whether the fleet or the submarine can still break it is left open."
+  left_out:
+    - { event: "The loss of the whole attacking force at Salaita Hill, 172 men (040.14)", why: "the ruling drops the claim, which rests on Wikipedia alone; the page gives the South African loss" }
+pages:
+  salaita-hill:
+    account: "South African troops have come to British East Africa (today Kenya) for a new offensive into German East Africa. The way in is the Taveta Gap, under Kilimanjaro, and Salaita Hill is the first of the German positions that guard it. On 12 February 1916, before the new commander Jan Smuts has arrived, Brigadier General Wilfrid Malleson sends about 6,000 men against the hill from the Serengeti camp: the 2nd South African Brigade under Beves, new to the country, attacks from the north, and the 1st East African Brigade stands in front of the hill or in reserve. The British are said to expect about 300 men. There are about 1,400 under Major Kraut, with more behind them at Taveta. The guns shell the top and the slopes, but the main trenches are at the foot. The South Africans are stopped by machine guns, and Captain Schulz's companies, ordered up from Taveta by Lettow-Vorbeck, strike their right flank. They fall back in disorder, and the 130th Baluchis, an Indian regiment, stop the pursuit. It is the South Africans' first battle in East Africa, and it fails. Smuts lands on 19 February. In March he goes round the hill by the north, and the Germans give up Salaita and Taveta without a fight; the pass at Latema Nek is taken on 11 and 12 March, in a line. What changes on the map: the strip of British land round Taveta is no longer German, and the way into German East Africa is open. The page tells the whole battle."
+    files:
+      - { file: ".references/upjournals.up.ac.za-index.php-historia-article-download-698-599-2730.txt", read: "from 'The lead-up to the battle of Salaita Hill' to 'Conclusion'" }
+      - { file: ".references/samilitaryhistory.org-vol166as.txt", read: "The Battle of Salaita Hill" }
+      - { file: ".references/gutenberg.org-cache-epub-51746-pg51746.txt.txt", read: "Book II, chapters I and II" }
+      - { file: ".references/archive.org-stream-eastafricanforce00fend-eastafricanforce00fend-djvu.txt.txt", read: "Chapter III, for Salaita, the Baluchis and Latema" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-east-and-central-africa.txt", read: "the paragraph on Smith-Dorrien, Smuts and Salaita" }
+    passages: ["Katz, A clash of military doctrine, pp. 37 to 41", "Lettow-Vorbeck, My Reminiscences of East Africa, book II, chapter I", "Fendall, The East African Force, pp. 61 to 65"]
+    disputes:
+      - { claim: "040.5", how: "the body says about 1,400 on the hill and more behind it; a note gives 600 in reserve by Katz and 1,000 between Salaita and Taveta by Sinclair" }
+      - { claim: "040.6", how: "the body says the British are said to have expected about 300; a note says that Malleson's own report speaks of 2,000 Germans near the hill" }
+      - { claim: "040.7", how: "the body has the South Africans attack from the north and gives the other brigade no sure task; a note gives the turning move of Katz and the frontal attack from the north-east of Sinclair" }
+      - { claim: "040.13", how: "by one account: the note of the card names Katz alone for the German loss" }
+    sources: ["Katz, \"A clash of military doctrine: Malleson and the South Africans at Salaita Hill, February 1916\", Historia 62:1", "Sinclair, \"Witness to Salaita Hill\", Military History Journal 16:6", "Lettow-Vorbeck, My Reminiscences of East Africa, book II, ch. I and II", "Fendall, The East African Force 1915-1919, ch. III", "Samson, \"East and Central Africa\", 1914-1918-online"]
+    images:
+      - { name: salaita-hill-trenches, shows: "Salaita Hill, or the German trenches on it, in 1916", "on": "card salaita-hill-1916" }
+      - { name: smuts-east-africa-1916, shows: "Jan Smuts in uniform, in East Africa in 1916 if there is one" }
+  the-end-in-kamerun:
+    account: "The Germans in Kamerun (today Cameroon) are short of ammunition. On 1 January 1916 the British march into Jaunde (today Yaoundé), the seat of the government, and find it empty: Governor Karl Ebermaier and Colonel Zimmermann, who commands the force, are on their way to Spanish Guinea, the nearest neutral land. By 16 February about 900 Germans, 6,000 African soldiers and 9,000 civilians have crossed, and Spain takes them in to intern them; they are soon moved to the island of Fernando Po. In the far north one post is left. Captain Ernst von Raben's company went up the mountain of Mora in August 1914, beat off the first attack on 27 August, and has held out against every attack since; after Cunliffe's attack of September 1915 the Allies mostly keep the place shut in and shell it. Now Cunliffe offers terms: the officers keep their swords, the African soldiers go home free, the Europeans go to England as prisoners. Raben asks for money to pay his soldiers and is advanced 2,000 pounds. On 18 February 1916 he surrenders with about 155 men. What changes on the map: the last German island in Kamerun is gone, and the whole colony is in Allied hands. The page tells the whole siege in short."
+    files:
+      - { file: ".references/web.archive.org-web-2023id-https-deepblue.lib.umich.edu-bitstream-handle-2027.42-135824-njung-1.txt", read: "pp. 265 to 269, with the heading 'Mora, the end.'; for the siege pp. 176 to 186" }
+      - { file: ".references/web.archive.org-ttps-encyclopedia.1914-1918-online.net-article-colonial-warfare-and-occupation-africa.txt", read: "the paragraphs on Cameroon" }
+      - { file: ".wikipedia/Siege_of_Mora.wiki", read: "Background; First allied attack; 1915; German surrender" }
+    passages: ["Njung, Soldiers of their Own, pp. 265 to 269"]
+    disputes:
+      - { claim: "040.20", how: "each figure with 'about', and a note names Njung, the one source that counts them" }
+      - { claim: "040.21", how: "the body says that Spain takes them in to intern them; a note says that by another account Spain had neither the strength nor the will to do it" }
+      - { claim: "040.84", how: "the card gives the 1,000 and the 120 of November 1914; a note adds the garrison of Wikipedia's article, 14 Europeans and 125 African soldiers at first, and 65 recruited later" }
+    sources: ["Njung, Soldiers of their Own, University of Michigan", "Digre, \"Colonial Warfare and Occupation (Africa)\", 1914-1918-online", "\"Siege of Mora\", Wikipedia"]
+    images:
+      - { name: mora-surrender-1916, shows: "the armistice at Mora on 18 February 1916, or the garrison after it", "on": "card mora-1916" }
+      - { name: mora-mountain-1916, shows: "a view of the mountain of Mora in 1916", "on": "marker mora-mountain" }
+      - { name: kamerun-force-spanish-guinea, shows: "the German force of Kamerun on its way to Spanish Guinea or on Spanish land, early 1916", "on": "route kamerun-force-1916-spanish-guinea" }
+  the-sussex:
+    account: "On 24 March 1916, at about ten to three in the afternoon, the submarine UB-29 of the Flanders flotilla torpedoes the French passenger steamer Sussex without warning, on its way from Folkestone to Dieppe with Americans among its passengers. The bow is blown off, but the ship stays afloat and is towed into Boulogne. About 80 passengers are killed or injured. On 18 April the United States writes that it will break off relations unless Germany gives up its present way of attacking passenger and freight ships. Germany gives in and orders its submarines to keep to prize law: stop and search a merchant ship before sinking it. The order reaches Reinhard Scheer, since January the commander of the High Seas Fleet, while his ships are on their way to shell Lowestoft. He holds that such a war is too dangerous for the boats, calls them back from the trade war around Britain and uses them against warships. In its note of 4 May Germany promises not to sink merchant ships without warning and without saving lives, unless they flee or fight back; if the United States does not bring Britain to respect the law of the sea too, Germany keeps its freedom to decide anew. No border moves: what changes is the war at sea, where the submarines leave the trade round Britain and go back to the fleet."
+    files:
+      - { file: ".references/archive.org-stream-navaloperations03corb-navaloperations03corb-djvu.txt.txt", read: "Chapter XIV, pp. 285 to 287" }
+      - { file: ".references/history.state.gov-historicaldocuments-frus1916Supp-d308.txt" }
+      - { file: ".references/history.state.gov-historicaldocuments-frus1916Supp-d337.txt" }
+      - { file: ".references/archive.org-stream-germanyshighseaf00sche-germanyshighseaf00sche-djvu.txt.txt", read: "Chapter XIII, from 'On March 24, 1916, the steamer Sussex' to the recall of the U-boats" }
+    passages: ["Corbett, Naval Operations, vol. 3, pp. 285 to 287", "Foreign Relations of the United States, 1916, Supplement, documents 308 and 337"]
+    disputes:
+      - { claim: "040.30", how: "a note gives the two explanations of the attack, a troop transport first and a minelayer later; the body names the submarine and says at most that its commander took the ship for a warship or transport" }
+      - { claim: "040.32", how: "the body says about 80 killed or injured, as the American note counts; a note says that Wikipedia's article has about 80 dead" }
+      - { claim: "040.33", how: "the body says more than 300 passengers, or gives no number; a note gives 325 or more in the American note, 380 by Corbett and 300 by Scheer" }
+      - { claim: "040.38", how: "told as fact: the condition stands in the text of the German note itself, which a note of the page names" }
+    sources: ["Corbett, Naval Operations, vol. 3, ch. XIV", "Foreign Relations of the United States, 1916, Supplement, documents 308 and 337", "Scheer, Germany's High Sea Fleet in the World War"]
+    images:
+      - { name: sussex-boulogne-1916, shows: "the Sussex at Boulogne with its bow blown off, March 1916", "on": "marker boulogne" }
+  kondoa-irangi:
+    account: "Jacob van Deventer's South African horsemen have ridden south from Arusha and taken Kondoa Irangi on 19 April 1916. Then the rains cut them off: roads turn to mud, bridges are swept away, and the men live on what the country and porters can bring, weak from sickness. Van Deventer has about 3,000 rifles he can use. Lettow-Vorbeck sees his chance: he moves most of his men from the Usambara Railway to the Central Railway and brings about 4,000 up through Dodoma. By 7 May he is within six miles of the town, two naval guns fire on the camps from the heights to the south, and van Deventer draws his posts into a ring round the town. In the evening of 9 May the Germans advance on low hills south-east of the town that their patrols have found empty, and run in the dark into a defended position just behind them. The 11th South African Infantry bears most of the fighting. Captain von Kornatzky is killed and Lieutenant Colonel von Bock wounded. Before daylight on 10 May the attack is over, and the Germans go back to where they started. No town changes hands. Both sides stay facing each other through the greater part of June: the Germans give up a general attack, and van Deventer lacks horses, healthy men and supplies to advance. The page tells the whole battle, as a German attack beaten off."
+    files:
+      - { file: ".references/thegazette.co.uk-London-issue-29906-data.txt", read: "paragraphs 9 to 15 of the dispatch" }
+      - { file: ".references/gutenberg.org-cache-epub-51746-pg51746.txt.txt", read: "Book II, chapters III and IV" }
+      - { file: ".references/archive.org-stream-eastafricanforce00fend-eastafricanforce00fend-djvu.txt.txt", read: "Chapter III, for the advance and the hunger at Kondoa" }
+    passages: ["Smuts, dispatch, London Gazette 29906, paragraphs 9 to 15", "Lettow-Vorbeck, My Reminiscences of East Africa, book II, chapter IV"]
+    disputes:
+      - { claim: "040.39", how: "told as fact, with the day of Smuts's dispatch, which Wikipedia's article shares" }
+      - { claim: "040.42", how: "both strengths with 'about'; a note says that they are Smuts's own reckoning" }
+      - { claim: "040.43", how: "the body has the Germans within six miles on 7 May and their guns on the heights to the south; a note says that Lettow-Vorbeck has them take the heights, four miles off, at the beginning of May" }
+      - { claim: "040.45", how: "the body gives the night of 9 to 10 May; a note says that Anderson puts the attack in April in a passing line" }
+      - { claim: "040.46", how: "the body tells an attack beaten off; a note says that Wikipedia's article calls it a German victory, against Smuts and against Lettow-Vorbeck himself" }
+      - { claim: "040.47", how: "the body gives both: 61 German dead counted on the ground by the British, and about fifty killed and wounded by the German account; the note names Smuts and Lettow-Vorbeck" }
+      - { claim: "040.48", how: "the body and the card give 6 killed and 18 wounded; the note names Smuts and gives the 60 and 180 of Wikipedia's article" }
+    sources: ["Smuts, dispatch, London Gazette 29906, 17 January 1917", "Lettow-Vorbeck, My Reminiscences of East Africa, book II, ch. III and IV", "Fendall, The East African Force 1915-1919, ch. III"]
+    images:
+      - { name: kondoa-irangi-station, shows: "the German military station at Kondoa Irangi", "on": "card kondoa-irangi-1916" }
+      - { name: van-deventer-1916, shows: "Jacob van Deventer in uniform, about 1916" }
+  the-fleets-sail:
+    account: "Reinhard Scheer has commanded the High Seas Fleet since January 1916 and wants to act more boldly than the commander before him. His fleet is too weak to fight the whole Grand Fleet, so he wants to draw out a part of it and destroy that part. The raid of 25 April, when battlecruisers under Boedicker shelled Lowestoft and wrecked about 200 houses, was one such try, told in a line. Next he means to shell Sunderland, with airships to watch for the British, but the weather keeps the airships down, and on 30 May he chooses the way up the Danish coast to the Skagerrak: Franz von Hipper goes ahead with the battlecruisers to show himself off Norway, and Scheer follows out of sight. The British read enough of the German signals to know that something large is coming, though not what. By 10:30 p.m. on 30 May the whole Grand Fleet is at sea, John Jellicoe from Scapa Flow, Martyn Jerram from Cromarty and David Beatty with his battlecruisers from the Firth of Forth, before the Germans have left the Jade. Hipper sails at 2 a.m. British time on 31 May, and Scheer after him. The British have 151 ships and the Germans about 100; in modern battleships it is 28 to 16, in battlecruisers 9 to 5. Late in the morning the Admiralty tells Jellicoe that the German flagship still seems to be in the Jade. So neither admiral knows that the other's whole fleet is out. What hangs on the day: if Scheer can destroy a part of the Grand Fleet, the two fleets come nearer to equal strength, and the blockade rests on the stronger fleet. The page stops here, before the first ships sight each other in the afternoon: the course, the result and the losses are the phase pages'."
+    files:
+      - { file: ".references/archive.org-stream-navaloperations03corb-navaloperations03corb-djvu.txt.txt", read: "Chapter XV for the Lowestoft raid; chapter XVI, pp. 321 to 326; chapter XVII, pp. 327 to 328, to the turn north" }
+      - { file: ".references/archive.org-stream-germanyshighseaf00sche-germanyshighseaf00sche-djvu.txt.txt", read: "Chapter X, to the heading of the sailing orders and the ships" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-jutland-battle-of.txt", read: "The Battle of Jutland, the first two paragraphs" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-naval-warfare.txt", read: "the paragraphs on Scheer and the strength of the fleets at Jutland" }
+      - { file: ".references/web.archive.org-seapower.navy.gov.au-sites-default-files-documents-Naval-Staff-Monographs-Vol.XVI-opt.txt", read: "the bombardment of Lowestoft, 25 April 1916" }
+    passages: ["Corbett, Naval Operations, vol. 3, pp. 302 to 309 and 321 to 328", "Scheer, Germany's High Sea Fleet in the World War, chapter X"]
+    disputes:
+      - { claim: "040.61", how: "the body says 151 British ships and about 100 German; a note gives the German counts of 91 by Epkenhans, 99 by Wikipedia's article and 101 by Osborne" }
+    sources: ["Corbett, Naval Operations, vol. 3, ch. XV to XVII", "Scheer, Germany's High Sea Fleet in the World War, ch. X", "Epkenhans, \"Jutland, Battle of\", 1914-1918-online", "Osborne, \"Naval Warfare\", 1914-1918-online"]
+    images:
+      - { name: grand-fleet-1916, shows: "battleships of the Grand Fleet at sea or at Scapa Flow, about 1916", "on": "marker scapa-flow-1916" }
+      - { name: scheer-1916, shows: "Reinhard Scheer in uniform, about 1916" }
+      - { name: jellicoe-1916, shows: "John Jellicoe on board his flagship, about 1916" }

@@ -1,0 +1,28 @@
+lnglat: [32.80, -5.02]
+name: "Tabora offensive"
+date: "April – 19 September 1916"
+result: "Belgian victory: Tabora taken, but the German force got away"
+source: https://en.wikipedia.org/wiki/Tabora_offensive
+default_language: en
+families:
+  belgium: { color: "#a69e59", color_dark: "#d2cfac" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [belgians-enter-tabora]
+sides:
+  - name: "Allies"
+    color: belgium
+    commanders: []
+    forces:
+      - name: "Force Publique"
+        color: belgium
+        commanders: ["Charles Tombeur", "Frederik-Valdemar Olsen", "Philippe Molitor"]
+        strength: "11,698 men at the end of May*"
+      - name: "Lake Force"
+        color: britain
+        commanders: ["Charles Crewe"]
+  - name: "Germany"
+    color: germany
+    commanders: ["Kurt Wahle", "Max Wintgens", "Erich von Langenn"]
+    strength: "About 2,400 rifles, or more than 2,500 men, on leaving Tabora*"
+    casualties: "At least 50 Europeans and 300 African soldiers killed; 228 taken prisoner*"

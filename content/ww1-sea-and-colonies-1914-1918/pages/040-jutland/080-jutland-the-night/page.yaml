@@ -1,0 +1,31 @@
+# Written by content/ww1-sea-and-colonies-1914-1918/.plans/jutland-1916.mjs. Change it there and run it again.
+title: "Jutland: the Night"
+date: "31 May – 1 June 1916"
+when: { from: 1916-05-31, to: 1916-06-01 }
+zones: []
+routes: []
+sources:
+  - "Corbett, Naval Operations, vol. 3, ch. XX and XXI"
+  - "Scheer, Germany's High Sea Fleet in the World War, ch. X"
+  - "Epkenhans, \"Jutland, Battle of\", 1914-1918-online"
+  - "Osborne, \"Naval Warfare\", 1914-1918-online"
+bbox: [5.2398, 56.1038, 6.5302, 56.8243]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: britain, type: ships, at: [5.9, 56.33], width: 12964, depth: 13705, facing: 180, count: 24, rows: 4, id: jellicoe, name: 'Jellicoe’s battle fleet, 24 battleships in close columns, steering south'}
+    - {side: britain, type: ships, at: [5.9, 56.4138], width: 7778, depth: 3519, facing: 180, count: 3, rows: 1, id: evan-thomas, name: 'Evan-Thomas’s three fast battleships, at the rear of the battle fleet'}
+    - {side: britain, type: ships, at: [5.9, 56.5009], width: 16668, depth: 5556, facing: 180, count: 14, rows: 2, id: british-destroyers, name: 'The British destroyers, about 9 km behind the battle fleet'}
+    - {side: britain, type: ships, at: [5.5219, 56.2462], width: 5186, depth: 10371, facing: 180, count: 6, rows: 3, id: beatty, name: 'Beatty with six battlecruisers, to the west of the battle fleet'}
+    - {side: germany, type: ships, at: [5.6089, 56.5914], width: 6667, depth: 10001, facing: 140, count: 9, rows: 3, id: scheer, name: 'Scheer with nine modern battleships, now in front'}
+    - {side: germany, type: ships, at: [5.4889, 56.6701], width: 6667, depth: 10001, facing: 140, count: 7, rows: 3, id: scheer-van, name: 'Seven modern battleships, the old van, now second in the line'}
+    - {side: germany, type: ships, at: [5.3869, 56.7388], width: 6667, depth: 6852, facing: 140, count: 6, rows: 2, id: old-battleships, name: 'The six older battleships, the Pommern among them'}
+    - {side: germany, type: ships, at: [5.3028, 56.7958], width: 4445, depth: 6852, facing: 140, count: 4, rows: 2, id: hipper, name: 'Hipper’s four damaged battlecruisers, last in the line'}
+  arrows:
+    - {side: germany, path: [[5.696, 56.5411], [5.855, 56.5143], [6.065, 56.464], [6.2751, 56.3635], [6.3951, 56.2462], [6.5002, 56.1122]], width: 1200, id: scheer-home, name: 'Scheer crosses behind the British and makes for Horns Reef, there by 3:30 a.m. on 1 June'}
+    - {side: britain, path: [[5.9, 56.2529], [5.897, 56.1876], [5.891, 56.1122]], width: 1200, id: jellicoe-south, name: Jellicoe holds on south to meet Scheer at daylight}
+    - {side: britain, path: [[5.5219, 56.1859], [5.5189, 56.1491], [5.5159, 56.1055]], width: 1200, id: beatty-south, name: Beatty steers south too}
+  clashes:
+    - {at: [5.768, 56.5277], size: 2400}
+    - {at: [6.038, 56.4724], size: 2400}
+markers: [jutland-the-night-jellicoe, jutland-the-night-destroyers, jutland-the-night-scheer]

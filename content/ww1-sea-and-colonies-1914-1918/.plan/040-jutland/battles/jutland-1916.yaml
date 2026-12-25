@@ -1,0 +1,177 @@
+# The plan of Jutland. Every hour is Greenwich time, as in Corbett; Scheer's German time is two hours later. A mile is
+# a sea mile. "Corbett" is Naval Operations, vol. 3.
+id: jutland-1916
+name: "Battle of Jutland"
+date: "31 May – 1 June 1916"
+sources:
+  - file: .references/archive.org-stream-navaloperations03corb-navaloperations03corb-djvu.txt.txt
+    gives: >-
+      Corbett, chapters XVII to XXI, pp. 327 to 416: both fleets by the clock, with their courses, bearings and
+      distances, the positions the ships gave, the order of the lines, and the British dead
+    claims: ["040.62", "040.63", "040.64", "040.65", "040.66", "040.67", "040.68", "040.69", "040.70", "040.71", "040.72", "040.73", "040.74", "040.75", "040.76", "040.77", "040.80"]
+  - file: .references/archive.org-stream-germanyshighseaf00sche-germanyshighseaf00sche-djvu.txt.txt
+    gives: >-
+      Scheer, chapter X: the German side of each phase, the turns together, the order to make for Horns Reef by the
+      shortest route, the place of the head of his line that night, the loss of the Pommern, the German dead
+    claims: ["040.63", "040.64", "040.71", "040.73", "040.74", "040.77", "040.81"]
+  - file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-jutland-battle-of.txt
+    gives: >-
+      Epkenhans: the deployment, the two turns away, the night, the count of the ships, the losses and what the battle
+      changed
+    claims: ["040.61", "040.68", "040.69", "040.70", "040.71", "040.72", "040.73", "040.75", "040.78", "040.79", "040.80", "040.81", "040.82"]
+  - file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-naval-warfare.txt
+    gives: "Osborne: the strength of each fleet by kind of ship, the runs south and north, the ships lost, the result"
+    claims: ["040.61", "040.62", "040.64", "040.65", "040.67", "040.69", "040.78", "040.79", "040.82"]
+  - file: .wikipedia/Battle_of_Jutland.wiki
+    gives: "the article, read beside the sources above: a third count of the German ships, and the point of the card"
+    claims: ["040.61", "040.63", "040.66", "040.69", "040.75", "040.76", "040.77", "040.78", "040.79", "040.81", "040.82"]
+ground:
+  field: >-
+    Open sea west of Jutland. No line rests on a coast, a river or a shoal, and no phase has land in its fight; Horns
+    Reef, off the Danish coast, is only where the German fleet is bound in the third phase (040.73). The ships' own
+    positions were some miles in error (Corbett, p. 355), so each point here is "about".
+    Points a source gives: Beatty as he sights Scheer, 56°36' N 6°04' E by his own signal at about 4.40 p.m.
+    (Corbett, p. 349 note), and really some seven miles further west if the error of 6 p.m. held (p. 355), so drawn at
+    about [5.86, 56.60]; Goodenough at 7 p.m., 57°02' N 6°07' E, with the Germans S.S.W. of him (p. 376 note); Beatty
+    at about 9 p.m., 56°42' N 5°37' E, really about five miles further south (p. 387 note); the head of the German
+    line at 9 p.m. Greenwich, the 11 p.m. of Scheer, 56°37' N 5°30' E (Scheer, chapter X); the light cruiser
+    Birmingham at about 11.30 p.m., 56°26' N 5°42' E, with German ships north-east of her (p. 403); the German fleet at
+    2.30 a.m., 55°33' N 6°50' E, sixteen miles from the Horns Reef light-vessel (p. 414 and its note).
+    Points inferred from those by course, speed and time: the opening of fire at 3.45 p.m., Beatty about [5.4, 56.92];
+    the end of the run north at 5.30 p.m., Beatty about [5.75, 56.92]; the deployment at 6.15 p.m., the middle of the
+    British line about [5.95, 57.05].
+  facing: >-
+    First phase: two columns side by side, the British to the west and the Germans to the east, steering south-east,
+    then both north. Second phase: the British line lies across the north and north-east and the Germans come up from
+    the south-west; at the second meeting the British are to the east and the Germans to the west. Third phase: the
+    British steer south, and the Germans come from the north-west and pass behind them to the south-east.
+  front: >-
+    No front: both fleets fight in columns on the move. Ranges a source gives: about 16,000 yards as Beatty and Hipper
+    open fire (Corbett, p. 334), and about 14,000 yards from the German van to Burney at the deployment (p. 362). The
+    length of the lines is unknown.
+  water: false
+  basis: sourced
+sides:                         # each side from the head of its line to the rear, as it stands about 6.30 p.m.
+  - name: "Britain"
+    family: britain
+    units:
+      - { id: hood, type: battlecruisers, commander: "Horace Hood", strength: "3 battlecruisers (Corbett, p. 345)", claim: "040.69" }
+      - { id: beatty, type: battlecruisers, commander: "David Beatty", strength: "6 battlecruisers, 4 after 4.26 p.m.", claim: "040.64" }
+      - { id: jerram, type: battleships, commander: "Martyn Jerram", strength: "8 battleships (Corbett, p. 346)", claim: "040.68" }
+      - { id: jellicoe, type: battleships, commander: "John Jellicoe", strength: "8 battleships in the centre (Corbett, p. 346)", claim: "040.68" }
+      - { id: burney, type: battleships, commander: "Cecil Burney", strength: "8 battleships (Corbett, pp. 345 to 346)", claim: "040.68" }
+      - { id: evan-thomas, type: battleships, commander: "Hugh Evan-Thomas", strength: "4 fast battleships", claim: "040.64" }
+      - { id: goodenough, type: light cruisers, commander: "William Goodenough", strength: "4 light cruisers (Corbett, appendix B)", claim: "040.67" }
+      - { id: galatea, type: light cruiser, strength: "1 ship, with a second in company (Corbett, p. 329)", claim: "040.63" }
+      - { id: defence, type: armoured cruisers, strength: "4 armoured cruisers, of which the Defence and one more run in together (Corbett, pp. 345 and 358)", claim: "040.69" }
+      - { id: british-destroyers, type: destroyers, strength: "unknown for the night; 80 in the whole fleet (Osborne)", claim: "040.73" }
+  - name: "Germany"
+    family: germany
+    units:
+      - { id: hipper, type: battlecruisers, commander: "Franz von Hipper", strength: "5 battlecruisers, 4 after about 6.30 p.m.", claim: "040.64" }
+      - { id: scheer-van, type: battleships, strength: "7 of the 16 modern battleships (Corbett, p. 341)", claim: "040.67" }
+      - { id: scheer, type: battleships, commander: "Reinhard Scheer", strength: "the rest of the 16 modern battleships", claim: "040.62" }
+      - { id: old-battleships, type: older battleships, strength: "6 older battleships", claim: "040.62" }
+      - { id: elbing, type: light cruiser, strength: "1 ship, with three more behind it (Corbett, p. 329)", claim: "040.63" }
+      - { id: german-torpedo-boats, type: torpedo boats, strength: "unknown for the attack; 63 in the whole fleet (Osborne)", claim: "040.71" }
+phases:
+  - page: jutland-the-battlecruisers-meet
+    title: "Jutland: the Battlecruisers Meet"
+    opens: >-
+      About 2.20 p.m. Beatty has just turned north to join Jellicoe, who is some 65 miles to the north and out of the
+      frame; the Galatea is on his eastern wing. Hipper is well to the east of him with the Elbing on his western wing,
+      and Scheer over 50 miles behind Hipper (040.63), to the south (Corbett, p. 328). For the fight itself, about
+      3.45 p.m.: Beatty's six in line, steering south-east to south; Hipper's five on a parallel course about eight
+      miles to the east; Evan-Thomas about six to eight miles behind Beatty, to the north-west (Corbett, pp. 333 to
+      336); Goodenough nearly two miles ahead of Beatty by 4.33 p.m. (p. 340). Scheer comes up from the south-east, his
+      van first and the old battleships last (p. 341).
+    moves:
+      - { unit: galatea, does: "goes to look at a neutral steamer and meets the Elbing, about 2.20 p.m.", basis: sourced, claim: "040.63" }
+      - { unit: elbing, does: "goes to look at the same steamer from the east", basis: sourced, claim: "040.63" }
+      - { unit: hipper, does: "turns back at about 3.33 p.m. (Corbett, p. 332) and runs south-east to draw Beatty towards Scheer; both open fire at about 3.45 p.m.", basis: sourced, claim: "040.64" }
+      - { unit: beatty, does: "steers parallel to Hipper, to the west of him", basis: sourced, claim: "040.64" }
+      - { unit: evan-thomas, does: "follows miles behind Beatty", basis: sourced, claim: "040.64" }
+      - { unit: beatty, does: "loses the Indefatigable a few minutes after 4 p.m., the last ship of the line, and the Queen Mary at 4.26 p.m., the third", basis: sourced, claim: "040.65" }
+      - { unit: goodenough, does: "sights Scheer's whole fleet coming north", basis: sourced, claim: "040.67" }
+      - { unit: scheer-van, does: "comes north at the head of the German battle fleet and fires on Evan-Thomas", basis: sourced, claim: "040.67" }
+      - { unit: scheer, does: "comes north behind his van", basis: sourced, claim: "040.67" }
+      - { unit: beatty, does: "turns back north at 4.40 p.m. to draw the Germans towards Jellicoe", basis: sourced, claim: "040.67" }
+      - { unit: evan-thomas, does: "turns north behind Beatty and covers him, under fire from Hipper and Scheer's van", basis: sourced, claim: "040.67" }
+      - { unit: hipper, does: "turns north ahead of Scheer and follows Beatty", basis: reconstruction, why: "Corbett, pp. 342 to 344: he turns round to take station ahead of the battle fleet and follows north. No claim gives his turn; 040.67 has him firing on Evan-Thomas on the way north" }
+    decides: >-
+      Beatty loses two of six battlecruisers and Hipper no large ship (040.65). But the Germans now follow Beatty north
+      towards Jellicoe (040.67), and Scheer does not know that the Grand Fleet is there.
+  - page: jutland-the-fleets-meet
+    title: "Jutland: the Fleets Meet"
+    opens: >-
+      About 6.10 p.m. Jellicoe comes down from the north-west in six columns side by side (040.68), Jerram's two on the
+      eastern wing, his own two in the centre, Burney's two on the western wing, nearest to the Germans (Corbett, pp.
+      345 to 346 and 361). Beatty crosses close ahead of the columns from west to east, with Evan-Thomas behind him to
+      the south-west (pp. 355 to 363). Hood is out to the east and turning back towards Beatty (p. 364). The Defence
+      runs south between Beatty and the Germans (pp. 358 to 359). Hipper is south-east of Beatty, and Scheer's line
+      comes up from the south-west, steering north-east (040.68), his van first and the old battleships last.
+    moves:
+      - { unit: jerram, does: "leads the deployment: the six columns become one line to the east, away from the Germans, 6.15 p.m.", basis: sourced, claim: "040.68" }
+      - { unit: jellicoe, does: "follows into the line, which closes the way ahead of Scheer", basis: sourced, claim: "040.68" }
+      - { unit: burney, does: "comes into the line as its rear", basis: reconstruction, why: "Corbett, pp. 345 and 361 to 363: his was the starboard wing and the line was formed on the port wing, so he turned last. 040.68 gives the line and not its order" }
+      - { unit: beatty, does: "crosses the front of the battle fleet to the head of the line", basis: reconstruction, why: "Corbett, pp. 355 and 365 to 366; no claim gives it" }
+      - { unit: evan-thomas, does: "falls in behind the rear of the line", basis: reconstruction, why: "Corbett, p. 363; no claim gives it" }
+      - { unit: defence, does: "comes under the fire of the German line, and the Defence blows up at about 6.20 p.m.", basis: sourced, claim: "040.69" }
+      - { unit: hood, does: "is lost with the Invincible, which blows up at about 6.32 p.m.", basis: sourced, claim: "040.69" }
+      - { unit: hipper, does: "has his flagship, the Lützow, put out of the fight", basis: sourced, claim: "040.69" }
+      - { unit: scheer, does: "turns all his ships about at the same time at about 6.35 p.m. and vanishes to the west behind smoke", basis: sourced, claim: "040.70" }
+      - { unit: jellicoe, does: "does not follow, and steers south-east and then south to stand between the Germans and home", basis: sourced, claim: "040.70" }
+      - { unit: scheer-van, does: "comes back east with the fleet and runs again into the British line, now to the east, about 7.10 p.m.", basis: sourced, claim: "040.71" }
+      - { unit: hipper, does: "sends the four battlecruisers left at the British line on Scheer's order", basis: sourced, claim: "040.71" }
+      - { unit: german-torpedo-boats, does: "attack the British line", basis: sourced, claim: "040.71" }
+      - { unit: scheer, does: "turns the battle fleet away to the west a second time, about 7.20 p.m.", basis: sourced, claim: "040.71" }
+      - { unit: jellicoe, does: "turns his battleships away from the torpedo boats' attack and loses touch; no torpedo of it hits", basis: sourced, claim: "040.72" }
+    decides: >-
+      Scheer runs into the whole Grand Fleet twice and gets away twice (040.70, 040.71). Jellicoe has not destroyed
+      him, but as it grows dark the Germans are to the west and the British stand between them and home (040.70,
+      040.72).
+  - page: jutland-the-night
+    title: "Jutland: the Night"
+    opens: >-
+      After 9 p.m. Jellicoe's battle fleet steers south in close columns, with its destroyers five miles behind it
+      (040.73); Jerram, Jellicoe, Burney and Evan-Thomas stand here as one body, though Burney's own division drops
+      some miles behind (Corbett, pp. 389 and 393). Beatty is some twelve to fifteen miles away to the west-south-west
+      of it (pp. 390 and 396). Scheer is to the west (040.73), and north-west of the British, in the order that his
+      turns left: the rest of the modern battleships first, then his old van, then the old battleships, and the
+      battlecruisers last (p. 391).
+    moves:
+      - { unit: jellicoe, does: "steers south to meet Scheer at daylight", basis: sourced, claim: "040.73" }
+      - { unit: british-destroyers, does: "take station five miles behind the battle fleet", basis: sourced, claim: "040.73" }
+      - { unit: beatty, does: "steers south ahead of the battle fleet and to the west of it", basis: reconstruction, why: "Corbett, pp. 389 to 390 and 396; no claim gives it" }
+      - { unit: scheer, does: "turns south-east for home by the shortest way, by Horns Reef", basis: sourced, claim: "040.73" }
+      - { unit: scheer, does: "crosses behind the British battle fleet and breaks through the destroyers in a run of fights at close range, about 11.30 p.m. to 2.30 a.m.", basis: sourced, claim: "040.74" }
+      - { unit: british-destroyers, does: "fight the German line at close range and do not stop it", basis: sourced, claim: "040.74" }
+      - { unit: evan-thomas, does: "sees German battleships from the rear of the fleet, and does not tell Jellicoe", basis: sourced, claim: "040.75" }
+      - { unit: jellicoe, does: "takes the firing astern for an attack by light forces and holds on south", basis: sourced, claim: "040.75" }
+      - { unit: old-battleships, does: "lose the Pommern, torpedoed with its whole crew towards the end of the night", basis: sourced, claim: "040.74" }
+      - { unit: scheer-van, does: "follows across behind the British in the German line", basis: reconstruction, why: "040.74 has the whole fleet cross; its place second in the line is Corbett's, p. 391" }
+      - { unit: hipper, does: "follows with the damaged battlecruisers at the rear, while the Lützow is given up", basis: reconstruction, why: "Corbett, pp. 391 and 415 to 416; 040.69 gives the end of the Lützow, and no claim the place of the others" }
+      - { unit: scheer, does: "is at Horns Reef by 3.30 a.m. on 1 June", basis: sourced, claim: "040.77" }
+    decides: >-
+      The German fleet is home before Jellicoe can fight it by daylight; he learns it at about 4.15 a.m. (040.77). The
+      British have lost 14 ships and about 6,100 dead, the Germans 11 ships and 2,551 dead, or about 2,400 by Scheer
+      (040.78 to 040.81). Who won is disputed: the Germans sank more, their fleet went home, and the British blockade
+      stood (040.82).
+card:
+  site: "the North Sea, west of Jutland"
+  sides:
+    - name: "Britain"
+      family: britain
+      commanders: ["John Jellicoe", "David Beatty"]
+      strength: "151 ships (Epkenhans, Osborne), with 28 modern battleships and 9 battlecruisers (Osborne)"
+      strength_claims: ["040.61", "040.62"]
+      casualties: "14 ships sunk (Epkenhans, Osborne); about 6,100 dead (Epkenhans, Corbett)"
+      casualties_claims: ["040.78", "040.80"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Reinhard Scheer", "Franz von Hipper"]
+      strength: "91 (Epkenhans), 99 (Wikipedia) or 101 ships (Osborne), with 16 modern and 6 older battleships and 5 battlecruisers (Osborne)"
+      strength_claims: ["040.61", "040.62"]
+      casualties: "11 ships sunk (Epkenhans, Osborne); 2,551 dead (Epkenhans) or about 2,400 (Scheer)"
+      casualties_claims: ["040.79", "040.81"]
+  outcome: "Disputed: the Germans sank more ships, and the British blockade stood"

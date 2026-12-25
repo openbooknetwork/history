@@ -1,0 +1,2905 @@
+story: ww1-sea-and-colonies-1914-1918
+made_by: scripts/zones-lib.mjs, from the story's zone generator. Not edited by hand.
+features: []
+standing: []
+lines:
+  - 'n': 1
+    kind: estimate
+    why: >-
+      the French frontier with Germany, 1871 to 1918, Briey, Nancy and Belfort French, Metz, Thionville and Strasbourg German: no claim gives this frontier, and
+      the map design draws it as later maps do
+    from: [5.9, 49.56]
+    to: [7.14, 47.45]
+    points: 32
+    km: 317.4
+  - 'n': 2
+    kind: estimate
+    why: >-
+      the Belgian frontier with Germany to 1920, Eupen, Malmedy and Sankt Vith German, Verviers and Spa Belgian: no claim gives this frontier, and the map
+      design draws it as later maps do
+    from: [5.93, 50.76]
+    to: [6.03, 50.13]
+    points: 6
+    km: 71.1
+  - 'n': 3
+    kind: estimate
+    why: >-
+      the Danish frontier with Germany, 1864 to 1920, Ribe and Kolding Danish, Haderslev and Als German: no claim gives this frontier, and the map design draws
+      it as later maps do
+    from: [8.62, 55.27]
+    to: [9.75, 55.45]
+    points: 7
+    km: 79.7
+  - 'n': 4
+    kind: estimate
+    why: >-
+      the German frontier with Russia, 1815 to 1914, Memel, Tilsit, Lyck, Thorn and Ostrowo German, Suwalki, Mlawa, Kalisz and Czestochowa Russian: no claim
+      gives this frontier, and the map design draws it as later maps do
+    from: [21.07, 55.87]
+    to: [19.17, 50.24]
+    points: 32
+    km: 932.4
+  - 'n': 5
+    kind: estimate
+    why: >-
+      the German frontier with Austrian Silesia, Pless German, Auschwitz and Bielitz Austrian: no claim gives this frontier, and the map design draws it as
+      later maps do
+    from: [19.17, 50.24]
+    to: [18.33, 49.92]
+    points: 6
+    km: 86.7
+  - 'n': 6
+    kind: estimate
+    why: >-
+      the Austro-Hungarian frontier with Russia, Cracow, Brody and Czernowitz Austrian, Sandomierz and Chotin Russian: no claim gives this frontier, and the map
+      design draws it as later maps do
+    from: [19.17, 50.24]
+    to: [26.27, 48.24]
+    points: 23
+    km: 719.5
+  - 'n': 7
+    kind: estimate
+    why: >-
+      the Austro-Hungarian frontier with Romania on the crest of the Carpathians to the Danube at Orsova: no claim gives this frontier, and the map design draws
+      it as later maps do
+    from: [26.27, 48.24]
+    to: [22.47, 44.68]
+    points: 23
+    km: 712.3
+  - 'n': 8
+    kind: estimate
+    why: >-
+      the Austro-Hungarian frontier with Serbia on the Sava and the Danube, Belgrade Serbian, Semlin and Pancevo Hungarian: no claim gives this frontier, and
+      the map design draws it as later maps do
+    from: [19.33, 44.92]
+    to: [21.38, 44.81]
+    points: 12
+    km: 188.8
+  - 'n': 9
+    kind: estimate
+    why: >-
+      the Austro-Hungarian frontier with Montenegro behind Cattaro and Budua: the claims have the base at Cattaro (060.38, 070.52), and no claim gives this
+      frontier, and the map design draws it as later maps do
+    from: [18.5, 42.57]
+    to: [19, 42.05]
+    points: 9
+    km: 80.7
+  - 'n': 10
+    kind: estimate
+    why: >-
+      the Austro-Italian frontier of 1866 round the Trentino, Riva, Rovereto and Cortina Austrian: no claim gives this frontier, and the map design draws it as
+      later maps do
+    from: [10.45, 46.53]
+    to: [12.45, 46.68]
+    points: 15
+    km: 290.6
+  - 'n': 11
+    kind: estimate
+    why: 'closes the cut through Austria to Pontebba, so that the Italian land under the Carnic Alps stays out: it is no border'
+    from: [12.45, 46.68]
+    to: [13.3, 46.52]
+    points: 4
+    km: 106.1
+  - 'n': 12
+    kind: estimate
+    why: >-
+      the Austro-Italian frontier of 1866 from Pontebba to the sea west of Grado, Gorizia Austrian and Udine Italian: no claim gives this frontier, and the map
+      design draws it as later maps do
+    from: [13.3, 46.52]
+    to: [13.22, 45.7]
+    points: 8
+    km: 104
+  - 'n': 13
+    kind: estimate
+    why: >-
+      the Russian frontier with the Ottoman Empire, 1878 to 1918, Kars, Ardahan and Batum Russian, as ww1-ottoman-1914-1918 draws it: no claim gives this
+      frontier, and the map design draws it as later maps do
+    from: [41.44, 41.48]
+    to: [44.47, 39.62]
+    points: 15
+    km: 372.6
+  - 'n': 14
+    kind: estimate
+    why: 'the frontier of 50 degrees north on Sakhalin, the south Japanese: the map design gives Japan southern Sakhalin, and no claim gives the line'
+    from: [141, 50]
+    to: [145.2, 50]
+    points: 3
+    km: 300.2
+  - 'n': 15
+    kind: estimate
+    why: 'the sea between Kamchatka and the northernmost of the Kuriles, which are Japanese as later maps draw 1914: no claim speaks of them'
+    from: [155.3, 51.1]
+    to: [157.3, 50.6]
+    points: 4
+    km: 151.8
+  - 'n': 16
+    kind: estimate
+    why: >-
+      the frontier of Togoland with the Gold Coast, west of that of today: 010.9 gives the German colony a strip of eastern Ghana, Ho, Kpandu and Yendi are
+      taken as German and the start of the British column of 010.21 near Kete Krachi lies on it. No claim gives its course
+    from: [1.22, 6.05]
+    to: [-0.1, 11.2]
+    points: 15
+    km: 647.3
+  - 'n': 17
+    kind: estimate
+    why: >-
+      the frontier of Kamerun with Nigeria, west of that of today: 010.9 gives the German colony a strip of north-eastern Nigeria, and Tepe is a German post on
+      it (010.50), Yola and Gurin Nigerian. No claim gives its course
+    from: [14.1, 13.15]
+    to: [10.62, 7]
+    points: 12
+    km: 818.1
+  - 'n': 18
+    kind: estimate
+    why: >-
+      the southern edge of the land added to Kamerun in 1911, from the coast south of Spanish Guinea to the Congo at the Sangha: the map design draws the land
+      added, and no claim gives its line
+    from: [9.4, 0.8]
+    to: [16.8, -1.3]
+    points: 10
+    km: 1068.5
+  - 'n': 19
+    kind: estimate
+    why: >-
+      the edge of the land added to Kamerun in 1911 between its two tongues, the one to the Congo and the one to the Ubangi: the map design draws the land
+      added, and no claim gives its line
+    from: [17.05, -1.2]
+    to: [18.65, 3.45]
+    points: 6
+    km: 637.3
+  - 'n': 20
+    kind: estimate
+    why: >-
+      the eastern edge of the land added to Kamerun in 1911, from the Ubangi north to the Logone and down it to Lake Chad: the map design draws the land added,
+      and no claim gives its line
+    from: [18.7, 3.72]
+    to: [15.05, 12.08]
+    points: 14
+    km: 1135.1
+  - 'n': 21
+    kind: estimate
+    why: 'the Juba, to which British East Africa reached as later maps draw 1914, the land east of it Italian: no claim speaks of it'
+    from: [41.85, 4.5]
+    to: [42.65, -0.4]
+    points: 13
+    km: 615.9
+  - 'n': 22
+    kind: estimate
+    why: 'the edge of the British land of Walvis Bay, which the map design gives the Union of South Africa: no claim gives it'
+    from: [14.3, -22.86]
+    to: [14.3, -23.17]
+    points: 5
+    km: 116
+  - 'n': 23
+    kind: estimate
+    why: 'the channel between Zanzibar with Pemba, British, and the German coast: the map design gives the islands to Britain, and no claim gives the line'
+    from: [39.35, -4.7]
+    to: [39.75, -6.75]
+    points: 6
+    km: 286.2
+  - 'n': 24
+    kind: estimate
+    why: >-
+      the northern edge of the Spanish Sahara, on the parallel of the frontier of today at 27 degrees 40: Corbett has Rio de Oro Spanish (navaloperations01corb
+      6496-6498), the map design gives Spain the whole land, and no claim gives its edge
+    from: [-14.5, 27.667]
+    to: [-8.6815, 27.661]
+    points: 3
+    km: 573
+  - 'n': 25
+    kind: estimate
+    why: 'the edge of the leased land of Tsingtao with the Lauschan, north of the town: 020.12 names Tsingtao alone, and no claim gives the extent'
+    from: [120.22, 36.2]
+    to: [120.78, 36.27]
+    points: 5
+    km: 52.7
+  - 'n': 26
+    kind: estimate
+    why: 'the edge of the leased land on the south shore of the bay of Tsingtao: 020.12 names Tsingtao alone, and no claim gives the extent'
+    from: [120.2, 36.1]
+    to: [120.14, 35.84]
+    points: 4
+    km: 31.8
+  - 'n': 27
+    kind: estimate
+    why: >-
+      the line between German New Guinea and British Papua and the sea between their islands: 010.10 has the north-east of New Guinea, the Bismarck Archipelago
+      and Bougainville German, and no claim gives the line
+    from: [140.7, -5]
+    to: [156.6, -6.6]
+    points: 9
+    km: 1888.7
+  - 'n': 28
+    kind: estimate
+    why: 'the edge of Portuguese Goa along the bounds of the state of today, which the map design gives Portugal: no claim speaks of it'
+    from: [73.6, 15.74]
+    to: [73.95, 14.85]
+    points: 10
+    km: 184.7
+  - 'n': 29
+    kind: estimate
+    why: 'the British land round the port of Aden: the map design names Aden alone, and how far inland it is drawn is a guess'
+    from: [44.55, 12.95]
+    to: [45.4, 12.98]
+    points: 5
+    km: 116.1
+  - 'n': 30
+    kind: estimate
+    why: >-
+      the Italian land round the bay of Valona, with Saseno offshore: 060.30 has the Italian transports near Valona, ww1-south-1914-1918 has the port held with
+      the land round it, and no source gives the extent
+    from: [19.15, 40.6]
+    to: [19.25, 40.25]
+    points: 7
+    km: 93.9
+  - 'n': 31
+    kind: estimate
+    why: 'closes the cut through Switzerland and Germany: it is no border'
+    from: [7.14, 47.45]
+    to: [5.9, 49.56]
+    points: 6
+    km: 528.5
+  - 'n': 32
+    kind: estimate
+    why: 'closes the cut through Germany: it is no border'
+    from: [6.03, 50.13]
+    to: [5.93, 50.76]
+    points: 4
+    km: 162.6
+  - 'n': 33
+    kind: estimate
+    why: 'closes the cut through the Little Belt, Germany and the North Sea: it is no border'
+    from: [9.75, 55.45]
+    to: [8.62, 55.27]
+    points: 8
+    km: 322.9
+  - 'n': 34
+    kind: estimate
+    why: 'closes the cut through Moravia, Saxony and the Baltic: it is no border'
+    from: [18.33, 49.92]
+    to: [21.07, 55.87]
+    points: 7
+    km: 1374.9
+  - 'n': 35
+    kind: estimate
+    why: 'closes the cut through Serbia, Hungary and Moravia: it is no border'
+    from: [22.47, 44.68]
+    to: [18.33, 49.92]
+    points: 6
+    km: 932.7
+  - 'n': 36
+    kind: estimate
+    why: 'closes the cut through Romania, Hungary and Croatia: it is no border'
+    from: [21.38, 44.81]
+    to: [19.33, 44.92]
+    points: 9
+    km: 584.1
+  - 'n': 37
+    kind: estimate
+    why: 'closes the cut through the Adriatic: it is no border'
+    from: [19, 42.05]
+    to: [18.5, 42.57]
+    points: 4
+    km: 114.2
+  - 'n': 38
+    kind: estimate
+    why: 'closes the cut through the Adriatic, Austria and Switzerland: it is no border'
+    from: [13.22, 45.7]
+    to: [10.45, 46.53]
+    points: 7
+    km: 994.8
+  - 'n': 39
+    kind: estimate
+    why: 'closes the cut through Persia, Armenia, Georgia and the Black Sea: it is no border'
+    from: [44.47, 39.62]
+    to: [41.44, 41.48]
+    points: 7
+    km: 596.8
+  - 'n': 40
+    kind: estimate
+    why: 'closes the cut through the sea round southern Sakhalin: it is no border'
+    from: [145.2, 50]
+    to: [141, 50]
+    points: 4
+    km: 1282.4
+  - 'n': 41
+    kind: estimate
+    why: 'closes the cut through the sea round the Kuriles: it is no border'
+    from: [157.3, 50.6]
+    to: [155.3, 51.1]
+    points: 8
+    km: 2609.4
+  - 'n': 42
+    kind: estimate
+    why: 'closes the cut through French land and the sea: it is no border'
+    from: [-0.1, 11.2]
+    to: [1.22, 6.05]
+    points: 5
+    km: 790.6
+  - 'n': 43
+    kind: estimate
+    why: 'closes the cut through Kamerun: it is no border'
+    from: [10.62, 7]
+    to: [14.1, 13.15]
+    points: 6
+    km: 1222.1
+  - 'n': 44
+    kind: estimate
+    why: 'closes the cut through the Congo: it is no border'
+    from: [16.8, -1.3]
+    to: [17.05, -1.2]
+    points: 3
+    km: 37.6
+  - 'n': 45
+    kind: estimate
+    why: 'closes the cut through the Ubangi: it is no border'
+    from: [18.65, 3.45]
+    to: [18.7, 3.72]
+    points: 3
+    km: 68
+  - 'n': 46
+    kind: estimate
+    why: 'closes the cut through Kamerun and the Gulf of Guinea: it is no border'
+    from: [15.05, 12.08]
+    to: [9.4, 0.8]
+    points: 6
+    km: 1554.2
+  - 'n': 47
+    kind: estimate
+    why: 'closes the cut through Kenya: it is no border'
+    from: [42.65, -0.4]
+    to: [41.85, 4.5]
+    points: 5
+    km: 1328
+  - 'n': 48
+    kind: estimate
+    why: 'closes the cut through the desert and the Atlantic: it is no border'
+    from: [-8.6815, 27.661]
+    to: [-14.5, 27.667]
+    points: 6
+    km: 2427.4
+  - 'n': 49
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [14.3, -23.17]
+    to: [14.3, -22.86]
+    points: 3
+    km: 40.1
+  - 'n': 50
+    kind: estimate
+    why: 'closes the cut through the open sea: it is no border'
+    from: [39.75, -6.75]
+    to: [39.35, -4.7]
+    points: 4
+    km: 372.2
+  - 'n': 51
+    kind: estimate
+    why: 'closes the cut through the Yellow Sea and the bay: it is no border'
+    from: [120.78, 36.27]
+    to: [120.22, 36.2]
+    points: 5
+    km: 111.1
+  - 'n': 52
+    kind: estimate
+    why: 'closes the cut through the mouth of the bay: it is no border'
+    from: [120.14, 35.84]
+    to: [120.2, 36.1]
+    points: 5
+    km: 53.9
+  - 'n': 53
+    kind: estimate
+    why: 'closes the cut through the Pacific: it is no border'
+    from: [156.6, -6.6]
+    to: [140.7, -5]
+    points: 5
+    km: 2820.1
+  - 'n': 54
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [73.95, 14.85]
+    to: [73.6, 15.74]
+    points: 3
+    km: 118.2
+  - 'n': 55
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [45.4, 12.98]
+    to: [44.55, 12.95]
+    points: 4
+    km: 158.9
+  - 'n': 56
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [19.25, 40.25]
+    to: [19.15, 40.6]
+    points: 3
+    km: 43.6
+  - 'n': 57
+    kind: estimate
+    why: >-
+      the border of today between Afghanistan and China, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [74.5441, 37.0209]
+    to: [74.8933, 37.2303]
+    points: 23
+    km: 84.1
+  - 'n': 58
+    kind: estimate
+    why: >-
+      the border of today between Afghanistan and Pakistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [60.846, 29.858]
+    to: [74.5441, 37.0209]
+    points: 308
+    km: 2238.9
+  - 'n': 59
+    kind: estimate
+    why: >-
+      the border of today between Afghanistan and Tajikistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [74.8933, 37.2303]
+    to: [67.7797, 37.1881]
+    points: 251
+    km: 1167.3
+  - 'n': 60
+    kind: estimate
+    why: >-
+      the border of today between Afghanistan and Turkmenistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [61.2708, 35.6177]
+    to: [66.5197, 37.3637]
+    points: 113
+    km: 721.3
+  - 'n': 61
+    kind: estimate
+    why: >-
+      the border of today between Afghanistan and Uzbekistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [67.7797, 37.1881]
+    to: [66.5197, 37.3637]
+    points: 31
+    km: 136
+  - 'n': 62
+    kind: estimate
+    why: >-
+      the border of today between Algeria and Libya, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [11.9683, 23.5174]
+    to: [9.5203, 30.2295]
+    points: 56
+    km: 965.1
+  - 'n': 63
+    kind: estimate
+    why: >-
+      the border of today between Algeria and W. Sahara, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [-8.6815, 27.6611]
+    to: [-8.6815, 27.2846]
+    points: 2
+    km: 41.9
+  - 'n': 64
+    kind: estimate
+    why: >-
+      the border of today between Angola and Congo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.0735, -4.6346]
+    to: [12.0079, -5.0196]
+    points: 26
+    km: 173.2
+  - 'n': 65
+    kind: estimate
+    why: >-
+      the border of today between Angola and Dem. Rep. Congo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [23.9672, -10.8722]
+    to: [13.1851, -5.8571]
+    points: 276
+    km: 2095.6
+  - 'n': 66
+    kind: estimate
+    why: >-
+      the border of today between Angola and Dem. Rep. Congo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [12.2095, -5.7642]
+    to: [13.0735, -4.6346]
+    points: 23
+    km: 207
+  - 'n': 67
+    kind: estimate
+    why: >-
+      the border of today between Angola and Namibia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [11.7667, -17.2533]
+    to: [23.3804, -17.6417]
+    points: 116
+    km: 1328.1
+  - 'n': 68
+    kind: estimate
+    why: >-
+      the border of today between Angola and Zambia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [23.3804, -17.6417]
+    to: [23.9672, -10.8722]
+    points: 79
+    km: 1080.4
+  - 'n': 69
+    kind: estimate
+    why: >-
+      the border of today between Armenia and Iran, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [46.5143, 38.8817]
+    to: [46.1363, 38.8632]
+    points: 6
+    km: 35.2
+  - 'n': 70
+    kind: estimate
+    why: >-
+      the border of today between Armenia and Turkey, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [43.4398, 41.1073]
+    to: [44.7754, 39.7024]
+    points: 52
+    km: 258.1
+  - 'n': 71
+    kind: estimate
+    why: >-
+      the border of today between Austria and Germany, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.8151, 48.7667]
+    to: [9.5491, 47.534]
+    points: 171
+    km: 647.2
+  - 'n': 72
+    kind: estimate
+    why: >-
+      the border of today between Austria and Italy, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.6999, 46.5192]
+    to: [10.4527, 46.8636]
+    points: 73
+    km: 327.6
+  - 'n': 73
+    kind: estimate
+    why: >-
+      the border of today between Austria and Switzerland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [10.4527, 46.8636]
+    to: [9.5815, 47.0561]
+    points: 26
+    km: 100
+  - 'n': 74
+    kind: estimate
+    why: >-
+      the border of today between Austria and Switzerland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [9.5203, 47.2621]
+    to: [9.5491, 47.534]
+    points: 10
+    km: 36.6
+  - 'n': 75
+    kind: estimate
+    why: >-
+      the border of today between Azerbaijan and Iran, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [48.8759, 38.4343]
+    to: [46.5143, 38.8817]
+    points: 73
+    km: 416.9
+  - 'n': 76
+    kind: estimate
+    why: >-
+      the border of today between Azerbaijan and Iran, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [46.1363, 38.8632]
+    to: [44.8078, 39.6399]
+    points: 39
+    km: 167.9
+  - 'n': 77
+    kind: estimate
+    why: >-
+      the border of today between Belgium and France, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [2.5218, 51.0868]
+    to: [5.7907, 49.5383]
+    points: 123
+    km: 461.3
+  - 'n': 78
+    kind: estimate
+    why: >-
+      the border of today between Belgium and Germany, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [6.1183, 50.1209]
+    to: [5.9959, 50.7507]
+    points: 46
+    km: 114.3
+  - 'n': 79
+    kind: estimate
+    why: >-
+      the border of today between Belgium and Luxembourg, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [5.7907, 49.5383]
+    to: [6.1183, 50.1209]
+    points: 45
+    km: 109.5
+  - 'n': 80
+    kind: estimate
+    why: >-
+      the border of today between Belgium and Netherlands, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [3.3498, 51.3755]
+    to: [4.221, 51.3688]
+    points: 21
+    km: 90.1
+  - 'n': 81
+    kind: estimate
+    why: >-
+      the border of today between Belgium and Netherlands, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [4.2606, 51.3688]
+    to: [5.9959, 50.7507]
+    points: 83
+    km: 269.3
+  - 'n': 82
+    kind: estimate
+    why: >-
+      the border of today between Belize and Guatemala, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [-89.1603, 17.815]
+    to: [-88.9155, 15.8934]
+    points: 11
+    km: 250.1
+  - 'n': 83
+    kind: estimate
+    why: >-
+      the border of today between Belize and Mexico, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-88.3035, 18.482]
+    to: [-89.1603, 17.815]
+    points: 31
+    km: 153.6
+  - 'n': 84
+    kind: estimate
+    why: >-
+      the border of today between Benin and Nigeria, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [2.7054, 6.3682]
+    to: [3.5946, 11.6956]
+    points: 119
+    km: 736.6
+  - 'n': 85
+    kind: estimate
+    why: >-
+      the border of today between Benin and Togo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [1.6182, 6.2145]
+    to: [0.9018, 10.9932]
+    points: 63
+    km: 624.1
+  - 'n': 86
+    kind: estimate
+    why: >-
+      the border of today between Bhutan and China, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [91.6335, 27.7591]
+    to: [88.8939, 27.315]
+    points: 84
+    km: 430.3
+  - 'n': 87
+    kind: estimate
+    why: >-
+      the border of today between Bhutan and India, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [88.8939, 27.315]
+    to: [91.6335, 27.7591]
+    points: 114
+    km: 588.3
+  - 'n': 88
+    kind: estimate
+    why: >-
+      the border of today between Bosnia and Herz. and Montenegro, taken as the frontier of 1914: no claim gives its course, and the map design draws the states
+      by those of today.
+    from: [18.4376, 42.5595]
+    to: [19.1936, 43.5321]
+    points: 54
+    km: 204.9
+  - 'n': 89
+    kind: estimate
+    why: >-
+      the border of today between Bosnia and Herz. and Serbia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [19.1936, 43.5321]
+    to: [19.0172, 44.8661]
+    points: 70
+    km: 288.8
+  - 'n': 90
+    kind: estimate
+    why: >-
+      the border of today between Botswana and Namibia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [25.2597, -17.7937]
+    to: [19.982, -24.7523]
+    points: 84
+    km: 1366.8
+  - 'n': 91
+    kind: estimate
+    why: >-
+      the border of today between Brazil and France, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-51.6839, 4.0396]
+    to: [-54.6143, 2.3257]
+    points: 91
+    km: 515.8
+  - 'n': 92
+    kind: estimate
+    why: >-
+      the border of today between Brazil and Guyana, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-56.4828, 1.9424]
+    to: [-60.7416, 5.2014]
+    points: 225
+    km: 1078.4
+  - 'n': 93
+    kind: estimate
+    why: >-
+      the border of today between Burkina Faso and Ghana, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [-0.1674, 11.135]
+    to: [-2.6874, 9.4887]
+    points: 91
+    km: 535.7
+  - 'n': 94
+    kind: estimate
+    why: >-
+      the border of today between Burkina Faso and Togo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [0.9018, 10.9932]
+    to: [-0.1674, 11.135]
+    points: 9
+    km: 128.7
+  - 'n': 95
+    kind: estimate
+    why: >-
+      the border of today between Burundi and Dem. Rep. Congo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [29.0145, -2.7214]
+    to: [29.4033, -4.4505]
+    points: 33
+    km: 219.8
+  - 'n': 96
+    kind: estimate
+    why: >-
+      the border of today between Cambodia and Thailand, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [102.9124, 11.6467]
+    to: [105.1841, 14.345]
+    points: 124
+    km: 663
+  - 'n': 97
+    kind: estimate
+    why: >-
+      the border of today between Cameroon and Central African Rep., taken as the frontier of 1914: no claim gives its course, and the map design draws the
+      states by those of today.
+    from: [16.1984, 2.2362]
+    to: [15.482, 7.5232]
+    points: 120
+    km: 788.9
+  - 'n': 98
+    kind: estimate
+    why: >-
+      the border of today between Cameroon and Chad, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [15.482, 7.5232]
+    to: [14.0635, 13.0786]
+    points: 134
+    km: 1023
+  - 'n': 99
+    kind: estimate
+    why: >-
+      the border of today between Cameroon and Congo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.2931, 2.1602]
+    to: [16.1984, 2.2362]
+    points: 88
+    km: 470.2
+  - 'n': 100
+    kind: estimate
+    why: >-
+      the border of today between Cameroon and Eq. Guinea, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [11.3203, 2.1653]
+    to: [9.8011, 2.3409]
+    points: 9
+    km: 179.8
+  - 'n': 101
+    kind: estimate
+    why: >-
+      the border of today between Cameroon and Gabon, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.2931, 2.1602]
+    to: [11.3203, 2.1653]
+    points: 43
+    km: 250.6
+  - 'n': 102
+    kind: estimate
+    why: >-
+      the border of today between Cameroon and Nigeria, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [14.0635, 13.0786]
+    to: [8.5951, 4.8147]
+    points: 242
+    km: 1586.4
+  - 'n': 103
+    kind: estimate
+    why: >-
+      the border of today between Canada and United States of America, taken as the frontier of 1914: no claim gives its course, and the map design draws the
+      states by those of today.
+    from: [-122.7522, 48.9929]
+    to: [-67.1749, 45.1784]
+    points: 365
+    km: 5735.8
+  - 'n': 104
+    kind: estimate
+    why: >-
+      the border of today between Canada and United States of America, taken as the frontier of 1914: no claim gives its course, and the map design draws the
+      states by those of today.
+    from: [-141.0044, 69.651]
+    to: [-130.0207, 55.9077]
+    points: 135
+    km: 2156.1
+  - 'n': 105
+    kind: estimate
+    why: >-
+      the border of today between Central African Rep. and Dem. Rep. Congo, taken as the frontier of 1914: no claim gives its course, and the map design draws
+      the states by those of today.
+    from: [18.6248, 3.4773]
+    to: [27.4413, 5.0714]
+    points: 315
+    km: 1449.6
+  - 'n': 106
+    kind: estimate
+    why: >-
+      the border of today between Central African Rep. and S. Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the
+      states by those of today.
+    from: [27.4413, 5.0714]
+    to: [24.1688, 8.69]
+    points: 138
+    km: 708
+  - 'n': 107
+    kind: estimate
+    why: >-
+      the border of today between Central African Rep. and Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states
+      by those of today.
+    from: [22.862, 10.9189]
+    to: [24.1688, 8.69]
+    points: 50
+    km: 387.6
+  - 'n': 108
+    kind: estimate
+    why: >-
+      the border of today between Chad and Libya, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [23.9816, 19.4969]
+    to: [14.9815, 22.9956]
+    points: 4
+    km: 1050.5
+  - 'n': 109
+    kind: estimate
+    why: >-
+      the border of today between Chad and Nigeria, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.6063, 13.7034]
+    to: [14.0635, 13.0786]
+    points: 2
+    km: 85.3
+  - 'n': 110
+    kind: estimate
+    why: >-
+      the border of today between Chad and Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [22.862, 10.9189]
+    to: [23.9816, 19.4969]
+    points: 118
+    km: 1295.1
+  - 'n': 111
+    kind: estimate
+    why: >-
+      the border of today between China and India, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [77.7986, 35.4961]
+    to: [80.9954, 30.1974]
+    points: 186
+    km: 1080.9
+  - 'n': 112
+    kind: estimate
+    why: >-
+      the border of today between China and India, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [88.1199, 27.8604]
+    to: [88.8939, 27.315]
+    points: 31
+    km: 174.8
+  - 'n': 113
+    kind: estimate
+    why: >-
+      the border of today between China and India, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [91.6335, 27.7591]
+    to: [97.3252, 28.2167]
+    points: 176
+    km: 945.4
+  - 'n': 114
+    kind: estimate
+    why: >-
+      the border of today between China and Kazakhstan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [80.2106, 42.1897]
+    to: [87.3243, 49.0858]
+    points: 221
+    km: 1500.2
+  - 'n': 115
+    kind: estimate
+    why: >-
+      the border of today between China and Kyrgyzstan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [73.6333, 39.4491]
+    to: [80.2106, 42.1897]
+    points: 140
+    km: 836.3
+  - 'n': 116
+    kind: estimate
+    why: >-
+      the border of today between China and Laos, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [102.1204, 22.3978]
+    to: [101.1592, 21.5519]
+    points: 84
+    km: 362.4
+  - 'n': 117
+    kind: estimate
+    why: >-
+      the border of today between China and Mongolia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [87.8175, 49.1652]
+    to: [116.6826, 49.8237]
+    points: 486
+    km: 4366.5
+  - 'n': 118
+    kind: estimate
+    why: >-
+      the border of today between China and Myanmar, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [101.1592, 21.5519]
+    to: [97.3252, 28.2167]
+    points: 353
+    km: 1700
+  - 'n': 119
+    kind: estimate
+    why: >-
+      the border of today between China and Nepal, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [88.1199, 27.8604]
+    to: [80.9954, 30.1974]
+    points: 259
+    km: 1107.3
+  - 'n': 120
+    kind: estimate
+    why: >-
+      the border of today between China and North Korea, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [130.5319, 42.5308]
+    to: [124.3686, 40.0975]
+    points: 276
+    km: 996.8
+  - 'n': 121
+    kind: estimate
+    why: >-
+      the border of today between China and Pakistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [76.7762, 35.6464]
+    to: [74.5441, 37.0209]
+    points: 66
+    km: 349.6
+  - 'n': 122
+    kind: estimate
+    why: >-
+      the border of today between China and Russia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [87.3243, 49.0858]
+    to: [87.8175, 49.1652]
+    points: 8
+    km: 39.5
+  - 'n': 123
+    kind: estimate
+    why: >-
+      the border of today between China and Russia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [116.6826, 49.8237]
+    to: [130.5319, 42.5308]
+    points: 749
+    km: 3490.5
+  - 'n': 124
+    kind: estimate
+    why: >-
+      the border of today between China and Siachen Glacier, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [77.7986, 35.4961]
+    to: [76.7762, 35.6464]
+    points: 17
+    km: 101.6
+  - 'n': 125
+    kind: estimate
+    why: >-
+      the border of today between China and Tajikistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [74.8933, 37.2303]
+    to: [73.6333, 39.4491]
+    points: 79
+    km: 402.9
+  - 'n': 126
+    kind: estimate
+    why: >-
+      the border of today between China and Vietnam, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [107.9921, 21.486]
+    to: [102.1204, 22.3978]
+    points: 217
+    km: 1046.6
+  - 'n': 127
+    kind: estimate
+    why: >-
+      the border of today between Congo and Dem. Rep. Congo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [18.6248, 3.4773]
+    to: [13.0735, -4.6346]
+    points: 190
+    km: 1471.4
+  - 'n': 128
+    kind: estimate
+    why: >-
+      the border of today between Croatia and Serbia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [19.0172, 44.8661]
+    to: [18.902, 45.9315]
+    points: 71
+    km: 227
+  - 'n': 129
+    kind: estimate
+    why: >-
+      the border of today between Czechia and Germany, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.8151, 48.7667]
+    to: [14.8087, 50.8588]
+    points: 171
+    km: 584.3
+  - 'n': 130
+    kind: estimate
+    why: >-
+      the border of today between Czechia and Poland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [14.8087, 50.8588]
+    to: [18.8336, 49.5096]
+    points: 185
+    km: 594.9
+  - 'n': 131
+    kind: estimate
+    why: >-
+      the border of today between Côte d'Ivoire and Ghana, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [-2.6874, 9.4887]
+    to: [-2.8422, 5.149]
+    points: 94
+    km: 600.5
+  - 'n': 132
+    kind: estimate
+    why: >-
+      the border of today between Côte d'Ivoire and Liberia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [-8.4871, 7.5586]
+    to: [-7.5403, 4.352]
+    points: 136
+    km: 566.4
+  - 'n': 133
+    kind: estimate
+    why: >-
+      the border of today between Dem. Rep. Congo and Rwanda, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [29.5797, -1.3891]
+    to: [29.0145, -2.7214]
+    points: 35
+    km: 203.6
+  - 'n': 134
+    kind: estimate
+    why: >-
+      the border of today between Dem. Rep. Congo and S. Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [30.8397, 3.4908]
+    to: [27.4413, 5.0714]
+    points: 124
+    km: 594.7
+  - 'n': 135
+    kind: estimate
+    why: >-
+      the border of today between Dem. Rep. Congo and Tanzania, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today. It runs down Lake Tanganyika: 030.99 has the Belgian Congo on the west side
+    from: [30.7533, -8.1941]
+    to: [29.4033, -4.4505]
+    points: 33
+    km: 475.6
+  - 'n': 136
+    kind: estimate
+    why: >-
+      the border of today between Dem. Rep. Congo and Uganda, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [30.8397, 3.4908]
+    to: [29.5797, -1.3891]
+    points: 102
+    km: 728.5
+  - 'n': 137
+    kind: estimate
+    why: >-
+      the border of today between Dem. Rep. Congo and Zambia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [30.7533, -8.1941]
+    to: [23.9672, -10.8722]
+    points: 320
+    km: 2037.1
+  - 'n': 138
+    kind: estimate
+    why: >-
+      the border of today between Denmark and Germany, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [8.6599, 54.8962]
+    to: [9.4375, 54.8101]
+    points: 11
+    km: 55.6
+  - 'n': 139
+    kind: estimate
+    why: >-
+      the border of today between Djibouti and Eritrea, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [42.3778, 12.4656]
+    to: [43.1194, 12.7071]
+    points: 17
+    km: 112.1
+  - 'n': 140
+    kind: estimate
+    why: >-
+      the border of today between Djibouti and Ethiopia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [42.3778, 12.4656]
+    to: [42.925, 10.9983]
+    points: 44
+    km: 329.3
+  - 'n': 141
+    kind: estimate
+    why: >-
+      the border of today between Djibouti and Somaliland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [42.925, 10.9983]
+    to: [43.2418, 11.4879]
+    points: 2
+    km: 64.5
+  - 'n': 142
+    kind: estimate
+    why: >-
+      the border of today between Egypt and Israel, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [34.8861, 29.4899]
+    to: [34.2489, 31.2122]
+    points: 16
+    km: 204.1
+  - 'n': 143
+    kind: estimate
+    why: >-
+      the border of today between Egypt and Libya, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [25.1517, 31.6563]
+    to: [24.9824, 21.996]
+    points: 38
+    km: 1102
+  - 'n': 144
+    kind: estimate
+    why: >-
+      the border of today between Eq. Guinea and Gabon, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [9.8047, 0.9985]
+    to: [11.3203, 2.1653]
+    points: 12
+    km: 308.7
+  - 'n': 145
+    kind: estimate
+    why: >-
+      the border of today between Eritrea and Ethiopia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [36.5278, 14.264]
+    to: [42.3778, 12.4656]
+    points: 118
+    km: 891.3
+  - 'n': 146
+    kind: estimate
+    why: >-
+      the border of today between Eritrea and Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [38.6014, 18.0042]
+    to: [36.5278, 14.264]
+    points: 82
+    km: 594.2
+  - 'n': 147
+    kind: estimate
+    why: >-
+      the border of today between Ethiopia and Kenya, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [41.8846, 3.9772]
+    to: [35.9194, 4.6188]
+    points: 84
+    km: 787.5
+  - 'n': 148
+    kind: estimate
+    why: >-
+      the border of today between Ethiopia and S. Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [35.9194, 4.6188]
+    to: [34.0689, 9.4549]
+    points: 139
+    km: 882.7
+  - 'n': 149
+    kind: estimate
+    why: >-
+      the border of today between Ethiopia and Somalia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [47.9795, 7.996]
+    to: [41.8846, 3.9772]
+    points: 24
+    km: 858.2
+  - 'n': 150
+    kind: estimate
+    why: >-
+      the border of today between Ethiopia and Somaliland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [42.925, 10.9983]
+    to: [47.9795, 7.996]
+    points: 43
+    km: 761
+  - 'n': 151
+    kind: estimate
+    why: >-
+      the border of today between Ethiopia and Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [34.0689, 9.4549]
+    to: [36.5278, 14.264]
+    points: 79
+    km: 714.6
+  - 'n': 152
+    kind: estimate
+    why: >-
+      the border of today between Finland and Norway, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [28.9533, 69.0279]
+    to: [20.6228, 69.0364]
+    points: 131
+    km: 675
+  - 'n': 153
+    kind: estimate
+    why: >-
+      the border of today between Finland and Sweden, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [20.6228, 69.0364]
+    to: [24.1616, 65.823]
+    points: 131
+    km: 479.8
+  - 'n': 154
+    kind: estimate
+    why: >-
+      the border of today between France and Germany, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [6.3451, 49.4556]
+    to: [7.5871, 47.5847]
+    points: 101
+    km: 370.9
+  - 'n': 155
+    kind: estimate
+    why: >-
+      the border of today between France and Italy, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [7.0219, 45.9248]
+    to: [7.5007, 43.7921]
+    points: 103
+    km: 401.3
+  - 'n': 156
+    kind: estimate
+    why: >-
+      the border of today between France and Luxembourg, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [5.7907, 49.5383]
+    to: [6.3451, 49.4556]
+    points: 15
+    km: 50.3
+  - 'n': 157
+    kind: estimate
+    why: >-
+      the border of today between France and Spain, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [3.1806, 42.4311]
+    to: [1.7082, 42.502]
+    points: 40
+    km: 150.5
+  - 'n': 158
+    kind: estimate
+    why: >-
+      the border of today between France and Spain, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [1.431, 42.5949]
+    to: [-1.7946, 43.3852]
+    points: 111
+    km: 399.8
+  - 'n': 159
+    kind: estimate
+    why: >-
+      the border of today between France and Suriname, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-54.6143, 2.3257]
+    to: [-54.1715, 5.3483]
+    points: 84
+    km: 420
+  - 'n': 160
+    kind: estimate
+    why: >-
+      the border of today between France and Switzerland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [7.5871, 47.5847]
+    to: [7.0219, 45.9248]
+    points: 118
+    km: 456.3
+  - 'n': 161
+    kind: estimate
+    why: >-
+      the border of today between Gambia and Senegal, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-16.7528, 13.0651]
+    to: [-16.562, 13.5868]
+    points: 83
+    km: 730
+  - 'n': 162
+    kind: estimate
+    why: >-
+      the border of today between Georgia and Turkey, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [43.4398, 41.1073]
+    to: [41.521, 41.5142]
+    points: 52
+    km: 234.8
+  - 'n': 163
+    kind: estimate
+    why: >-
+      the border of today between Germany and Luxembourg, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [6.3451, 49.4556]
+    to: [6.1183, 50.1209]
+    points: 32
+    km: 102
+  - 'n': 164
+    kind: estimate
+    why: >-
+      the border of today between Germany and Netherlands, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [5.9959, 50.7507]
+    to: [7.1947, 53.2448]
+    points: 127
+    km: 475.1
+  - 'n': 165
+    kind: estimate
+    why: >-
+      the border of today between Germany and Poland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [14.2651, 53.7007]
+    to: [14.8087, 50.8588]
+    points: 88
+    km: 381.4
+  - 'n': 166
+    kind: estimate
+    why: >-
+      the border of today between Germany and Switzerland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [9.5491, 47.534]
+    to: [7.5871, 47.5847]
+    points: 76
+    km: 252.7
+  - 'n': 167
+    kind: estimate
+    why: >-
+      the border of today between Ghana and Togo, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [1.1862, 6.0997]
+    to: [-0.1674, 11.135]
+    points: 179
+    km: 852.8
+  - 'n': 168
+    kind: estimate
+    why: >-
+      the border of today between Guatemala and Mexico, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [-92.2455, 14.546]
+    to: [-89.1603, 17.815]
+    points: 108
+    km: 893
+  - 'n': 169
+    kind: estimate
+    why: >-
+      the border of today between Guinea-Bissau and Senegal, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [-13.7287, 12.6733]
+    to: [-16.7276, 12.3322]
+    points: 21
+    km: 336.7
+  - 'n': 170
+    kind: estimate
+    why: >-
+      the border of today between Guinea and Guinea-Bissau, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [-15.0212, 10.9679]
+    to: [-13.7287, 12.6733]
+    points: 65
+    km: 350.9
+  - 'n': 171
+    kind: estimate
+    why: >-
+      the border of today between Guinea and Liberia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-8.4871, 7.5586]
+    to: [-10.2835, 8.484]
+    points: 114
+    km: 464.5
+  - 'n': 172
+    kind: estimate
+    why: >-
+      the border of today between Guinea and Sierra Leone, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [-13.3003, 9.0412]
+    to: [-10.2835, 8.484]
+    points: 110
+    km: 628.2
+  - 'n': 173
+    kind: estimate
+    why: >-
+      the border of today between Guyana and Suriname, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-56.4828, 1.9424]
+    to: [-57.246, 5.4851]
+    points: 147
+    km: 655.9
+  - 'n': 174
+    kind: estimate
+    why: >-
+      the border of today between Guyana and Venezuela, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [-60.7416, 5.2014]
+    to: [-60.0216, 8.5583]
+    points: 102
+    km: 622.7
+  - 'n': 175
+    kind: estimate
+    why: >-
+      the border of today between Hungary and Romania, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [20.2412, 46.1088]
+    to: [22.8764, 47.946]
+    points: 93
+    km: 357.5
+  - 'n': 176
+    kind: estimate
+    why: >-
+      the border of today between Hungary and Serbia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [20.2412, 46.1088]
+    to: [18.902, 45.9315]
+    points: 37
+    km: 130.7
+  - 'n': 177
+    kind: estimate
+    why: >-
+      the border of today between Hungary and Ukraine, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [22.8764, 47.946]
+    to: [22.1312, 48.4053]
+    points: 28
+    km: 97.1
+  - 'n': 178
+    kind: estimate
+    why: >-
+      the border of today between India and Nepal, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [80.9954, 30.1974]
+    to: [88.1199, 27.8604]
+    points: 293
+    km: 1479.1
+  - 'n': 179
+    kind: estimate
+    why: >-
+      the border of today between Indonesia and Malaysia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [109.6445, 2.0826]
+    to: [117.5682, 4.1595]
+    points: 256
+    km: 1473.1
+  - 'n': 180
+    kind: estimate
+    why: >-
+      the border of today between Indonesia and Papua New Guinea, taken as the frontier of 1914: no claim gives its course, and the map design draws the states
+      by those of today.
+    from: [140.9756, -2.5999]
+    to: [140.9756, -9.1059]
+    points: 30
+    km: 751.3
+  - 'n': 181
+    kind: estimate
+    why: >-
+      the border of today between Indonesia and Timor-Leste, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [124.9194, -8.9624]
+    to: [125.0599, -9.4859]
+    points: 30
+    km: 119.2
+  - 'n': 182
+    kind: estimate
+    why: >-
+      the border of today between Indonesia and Timor-Leste, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [124.0302, -9.3423]
+    to: [124.4514, -9.1802]
+    points: 20
+    km: 88.3
+  - 'n': 183
+    kind: estimate
+    why: >-
+      the border of today between Iran and Pakistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [61.5876, 25.2026]
+    to: [60.846, 29.858]
+    points: 108
+    km: 815
+  - 'n': 184
+    kind: estimate
+    why: >-
+      the border of today between Iran and Turkmenistan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [53.9123, 37.3434]
+    to: [61.2708, 35.6177]
+    points: 164
+    km: 955.1
+  - 'n': 185
+    kind: estimate
+    why: >-
+      the border of today between Italy and Slovenia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [13.6999, 46.5192]
+    to: [13.7107, 45.5938]
+    points: 46
+    km: 182.7
+  - 'n': 186
+    kind: estimate
+    why: >-
+      the border of today between Italy and Switzerland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [7.0219, 45.9248]
+    to: [10.4527, 46.8636]
+    points: 156
+    km: 591.9
+  - 'n': 187
+    kind: estimate
+    why: >-
+      the border of today between Kenya and Somalia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [41.5354, -1.6965]
+    to: [41.8846, 3.9772]
+    points: 10
+    km: 687.8
+  - 'n': 188
+    kind: estimate
+    why: >-
+      the border of today between Kenya and Tanzania, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [39.1918, -4.6768]
+    to: [33.9033, -1.0025]
+    points: 26
+    km: 763.1
+  - 'n': 189
+    kind: estimate
+    why: >-
+      the border of today between Laos and Myanmar, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [100.1008, 20.3175]
+    to: [101.1592, 21.5519]
+    points: 37
+    km: 229
+  - 'n': 190
+    kind: estimate
+    why: >-
+      the border of today between Laos and Thailand, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [105.1841, 14.345]
+    to: [100.1008, 20.3175]
+    points: 298
+    km: 1615.9
+  - 'n': 191
+    kind: estimate
+    why: >-
+      the border of today between Liberia and Sierra Leone, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [-10.2835, 8.484]
+    to: [-11.4751, 6.9187]
+    points: 35
+    km: 247.3
+  - 'n': 192
+    kind: estimate
+    why: >-
+      the border of today between Libya and Niger, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [14.9815, 22.9956]
+    to: [11.9683, 23.5174]
+    points: 6
+    km: 346.5
+  - 'n': 193
+    kind: estimate
+    why: >-
+      the border of today between Libya and Sudan, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [24.9824, 21.996]
+    to: [23.9816, 19.4969]
+    points: 4
+    km: 381.9
+  - 'n': 194
+    kind: estimate
+    why: >-
+      the border of today between Libya and Tunisia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [9.5203, 30.2295]
+    to: [11.5039, 33.1811]
+    points: 51
+    km: 449.8
+  - 'n': 195
+    kind: estimate
+    why: >-
+      the border of today between Malawi and Mozambique, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [34.9653, -11.573]
+    to: [33.2013, -14.0146]
+    points: 168
+    km: 1389.5
+  - 'n': 196
+    kind: estimate
+    why: >-
+      the border of today between Malawi and Mozambique, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [34.6953, -12.0002]
+    to: [34.6953, -12.0002]
+    points: 12
+    km: 40
+  - 'n': 197
+    kind: estimate
+    why: >-
+      the border of today between Malawi and Mozambique, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [34.5621, -11.9782]
+    to: [34.5621, -11.9782]
+    points: 10
+    km: 34
+  - 'n': 198
+    kind: estimate
+    why: >-
+      the border of today between Malawi and Tanzania, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [32.9205, -9.4082]
+    to: [34.9653, -11.573]
+    points: 87
+    km: 450.8
+  - 'n': 199
+    kind: estimate
+    why: >-
+      the border of today between Malaysia and Thailand, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [100.126, 6.4425]
+    to: [102.0736, 6.2567]
+    points: 87
+    km: 432.7
+  - 'n': 200
+    kind: estimate
+    why: >-
+      the border of today between Mauritania and W. Sahara, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [-8.6815, 27.2846]
+    to: [-17.0552, 20.7667]
+    points: 27
+    km: 1538.7
+  - 'n': 201
+    kind: estimate
+    why: >-
+      the border of today between Mexico and United States of America, taken as the frontier of 1914: no claim gives its course, and the map design draws the
+      states by those of today.
+    from: [-97.138, 25.9658]
+    to: [-117.1254, 32.531]
+    points: 359
+    km: 2633.1
+  - 'n': 202
+    kind: estimate
+    why: >-
+      the border of today between Moldova and Romania, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [26.6169, 48.2584]
+    to: [28.2009, 45.4621]
+    points: 133
+    km: 424.8
+  - 'n': 203
+    kind: estimate
+    why: >-
+      the border of today between Mongolia and Russia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [87.8175, 49.1652]
+    to: [116.6826, 49.8237]
+    points: 464
+    km: 2902.9
+  - 'n': 204
+    kind: estimate
+    why: >-
+      the border of today between Mozambique and South Africa, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [31.2897, -22.3967]
+    to: [31.9485, -25.9579]
+    points: 27
+    km: 418
+  - 'n': 205
+    kind: estimate
+    why: >-
+      the border of today between Mozambique and South Africa, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [32.1141, -26.8394]
+    to: [32.8917, -26.8461]
+    points: 5
+    km: 77.4
+  - 'n': 206
+    kind: sourced
+    claim: '060.58'
+    from: [40.4374, -10.4754]
+    to: [36.7258, -11.681]
+    points: 73
+    km: 490.4
+  - 'n': 207
+    kind: estimate
+    why: >-
+      the border of today between Mozambique and Tanzania, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [36.7258, -11.681]
+    to: [34.9653, -11.573]
+    points: 43
+    km: 231.7
+  - 'n': 208
+    kind: estimate
+    why: >-
+      the border of today between Mozambique and Zambia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [33.2013, -14.0146]
+    to: [30.3969, -15.6357]
+    points: 24
+    km: 421.7
+  - 'n': 209
+    kind: estimate
+    why: >-
+      the border of today between Mozambique and Zimbabwe, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [30.3969, -15.6357]
+    to: [31.2897, -22.3967]
+    points: 160
+    km: 1191.3
+  - 'n': 210
+    kind: estimate
+    why: >-
+      the border of today between Mozambique and eSwatini, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [32.1141, -26.8394]
+    to: [31.9485, -25.9579]
+    points: 11
+    km: 108.6
+  - 'n': 211
+    kind: estimate
+    why: >-
+      the border of today between Myanmar and Thailand, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [98.7472, 10.3498]
+    to: [100.1008, 20.3175]
+    points: 356
+    km: 1832.9
+  - 'n': 212
+    kind: estimate
+    why: >-
+      the border of today between Namibia and South Africa, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by
+      those of today.
+    from: [19.982, -24.7523]
+    to: [19.8956, -28.4283]
+    points: 4
+    km: 416.6
+  - 'n': 213
+    kind: sourced
+    claim: '010.98'
+    from: [19.8956, -28.4283]
+    to: [16.4864, -28.5735]
+    points: 105
+    km: 523.2
+  - 'n': 214
+    kind: estimate
+    why: >-
+      the border of today between Namibia and Zambia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [23.3804, -17.6417]
+    to: [25.2597, -17.7937]
+    points: 34
+    km: 223.9
+  - 'n': 215
+    kind: estimate
+    why: >-
+      the border of today between Niger and Nigeria, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [3.5946, 11.6956]
+    to: [13.6063, 13.7034]
+    points: 162
+    km: 1445.8
+  - 'n': 216
+    kind: estimate
+    why: >-
+      the border of today between North Korea and Russia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [130.5319, 42.5308]
+    to: [130.7011, 42.2944]
+    points: 8
+    km: 31.5
+  - 'n': 217
+    kind: estimate
+    why: >-
+      the border of today between Norway and Russia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [28.9533, 69.0279]
+    to: [30.8397, 69.8063]
+    points: 44
+    km: 164.1
+  - 'n': 218
+    kind: estimate
+    why: >-
+      the border of today between Poland and Slovakia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [18.8336, 49.5096]
+    to: [22.538, 49.0723]
+    points: 108
+    km: 405.3
+  - 'n': 219
+    kind: estimate
+    why: >-
+      the border of today between Portugal and Spain, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [-7.4143, 37.1932]
+    to: [-8.7499, 41.9685]
+    points: 242
+    km: 1059.7
+  - 'n': 220
+    kind: estimate
+    why: >-
+      the border of today between Romania and Ukraine, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [29.6589, 45.2156]
+    to: [28.2009, 45.4621]
+    points: 42
+    km: 166.4
+  - 'n': 221
+    kind: estimate
+    why: >-
+      the border of today between Romania and Ukraine, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [26.6169, 48.2584]
+    to: [22.8764, 47.946]
+    points: 65
+    km: 347
+  - 'n': 222
+    kind: estimate
+    why: >-
+      the border of today between Rwanda and Uganda, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [29.5797, -1.3891]
+    to: [30.4725, -1.0666]
+    points: 29
+    km: 138.4
+  - 'n': 223
+    kind: estimate
+    why: >-
+      the border of today between Slovakia and Ukraine, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [22.1312, 48.4053]
+    to: [22.538, 49.0723]
+    points: 23
+    km: 86.8
+  - 'n': 224
+    kind: estimate
+    why: >-
+      the border of today between Somalia and Somaliland, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those
+      of today.
+    from: [47.9795, 7.996]
+    to: [48.9407, 11.2499]
+    points: 3
+    km: 393.2
+  - 'n': 225
+    kind: estimate
+    why: >-
+      the border of today between Tanzania and Uganda, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [30.4725, -1.0666]
+    to: [33.9033, -1.0025]
+    points: 10
+    km: 385.8
+  - 'n': 226
+    kind: estimate
+    why: >-
+      the border of today between Tanzania and Zambia, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of
+      today.
+    from: [32.9205, -9.4082]
+    to: [30.7533, -8.1941]
+    points: 49
+    km: 321.1
+  - 'n': 227
+    kind: estimate
+    why: >-
+      the front of 28 to 29 August 1914, as ww1-west-1914-1915 draws it in its zone germany-guise-1914, with Brussels, Cambrai, Peronne and Guise behind it,
+      taken down to few points: no claim of this story gives the front
+    from: [4.98, 51.55]
+    to: [7.25, 48.25]
+    points: 21
+    km: 689.1
+  - 'n': 228
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.25]
+    to: [4.98, 51.55]
+    points: 6
+    km: 626.4
+  - 'n': 229
+    kind: estimate
+    why: >-
+      the front of September 1914 on the Aisne, as ww1-west-1914-1915 draws it in its zone germany-aisne-1914, with Antwerp, Ghent and Ostend Belgian: 010.96
+      has British transports at Ostend, taken down to few points: no claim of this story gives the front
+    from: [4.98, 51.55]
+    to: [7.25, 48.38]
+    points: 23
+    km: 685.2
+  - 'n': 230
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.38]
+    to: [4.98, 51.55]
+    points: 6
+    km: 621.5
+  - 'n': 231
+    kind: estimate
+    why: >-
+      the front from November 1914, as ww1-west-1914-1915 draws it in its zone germany-winter-1914, Ypres, Arras, Reims and Verdun Allied, taken down to few
+      points: no claim of this story gives the front
+    from: [2.55, 51.32]
+    to: [7.25, 48.38]
+    points: 31
+    km: 636.5
+  - 'n': 232
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.38]
+    to: [2.55, 51.32]
+    points: 6
+    km: 734.7
+  - 'n': 233
+    kind: estimate
+    why: >-
+      the front of the winter of 1916 to 1917 after the Somme, as ww1-west-1917 draws it in its zone german-feb-1917, taken down to few points: no claim of this
+      story gives the front
+    from: [2.55, 51.32]
+    to: [7.25, 48.38]
+    points: 32
+    km: 639.6
+  - 'n': 234
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.38]
+    to: [2.55, 51.32]
+    points: 6
+    km: 734.7
+  - 'n': 235
+    kind: estimate
+    why: >-
+      the front of April 1917 on the Hindenburg Line, before Saint-Quentin and La Fere, as ww1-west-1917 draws it in its zone german-siegfried-1917, taken down
+      to few points: the claims have the German destroyers in Flanders (060.1) and no line
+    from: [2.55, 51.32]
+    to: [7.25, 48.38]
+    points: 29
+    km: 611.4
+  - 'n': 236
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.38]
+    to: [2.55, 51.32]
+    points: 6
+    km: 734.7
+  - 'n': 237
+    kind: estimate
+    why: >-
+      the front of the end of April 1918, with the salients before Amiens and on the Lys, as ww1-west-1918 draws it in its zone german-held-1918-04-29, taken
+      down to few points: the claims have Zeebrugge and Ostend as German bases (070.2) and no line
+    from: [2.55, 51.32]
+    to: [7.25, 48.38]
+    points: 30
+    km: 655.3
+  - 'n': 238
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.38]
+    to: [2.55, 51.32]
+    points: 6
+    km: 734.7
+  - 'n': 239
+    kind: estimate
+    why: >-
+      the front at the start of October 1918, as ww1-west-1918 draws it in its zone german-held-1918-10-05, taken down to few points: the claims have Zeebrugge
+      being left in the night of 1 October (070.51) and no line
+    from: [2.55, 51.32]
+    to: [7.25, 48.38]
+    points: 28
+    km: 603
+  - 'n': 240
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.38]
+    to: [2.55, 51.32]
+    points: 6
+    km: 734.7
+  - 'n': 241
+    kind: estimate
+    why: >-
+      the front of the second half of October 1918, after ww1-west-1918 in its zone german-held-1918-10-25 south of Tournai: Newbolt has the coast of Flanders
+      clear and Bruges, Courtrai and Tournai in Allied hands (naval-history.net-WW1Book-RN5b.txt 21505-21511), so the north end runs just east of the three
+      towns. No source has Ghent freed, so it stays German, against the map design, taken down to few points: the claims have the bases in Flanders given up
+      (070.51) and no line
+    from: [3.42, 51.45]
+    to: [7.25, 48.38]
+    points: 20
+    km: 556.2
+  - 'n': 242
+    kind: estimate
+    why: 'closes the cut through Alsace, Germany and the Netherlands: it is no border'
+    from: [7.25, 48.38]
+    to: [3.42, 51.45]
+    points: 6
+    km: 673.6
+  - 'n': 243
+    kind: estimate
+    why: >-
+      the front in Russia of the winter of 1916, as ww1-east-1914-1916 draws it in its zone central-powers-occupied-dec-1916, Dvinsk, Riga and Rovno Russian: no
+      claim gives it, and the map design takes the front of the sister story
+    from: [24.45, 50.2]
+    to: [23.1, 57.95]
+    points: 21
+    km: 1032.7
+  - 'n': 244
+    kind: estimate
+    why: 'closes the cut through the Baltic, Germany and Galicia: it is no border'
+    from: [23.1, 57.95]
+    to: [24.45, 50.2]
+    points: 7
+    km: 1537.9
+  - 'n': 245
+    kind: estimate
+    why: >-
+      the front in Romania of the winter of 1916 to 1917 from the Danube to the Carpathians, as ww1-east-1914-1916 draws it: no claim gives it, and the map
+      design takes the front of the sister story
+    from: [30.3, 45.15]
+    to: [26.3, 46.1]
+    points: 8
+    km: 358.7
+  - 'n': 246
+    kind: estimate
+    why: 'closes the cut through Transylvania, Serbia, Bulgaria and the Black Sea: it is no border'
+    from: [26.3, 46.1]
+    to: [30.3, 45.15]
+    points: 7
+    km: 1390
+  - 'n': 247
+    kind: estimate
+    why: >-
+      the front in Macedonia from November 1916 to September 1918, Monastir on the Allied side, as ww1-south-1914-1918 draws it: no claim gives it, and the map
+      design takes the front of the sister story
+    from: [20.55, 40.85]
+    to: [22.05, 40.98]
+    points: 8
+    km: 141.8
+  - 'n': 248
+    kind: estimate
+    why: 'closes the cut through Greece and Albania: it is no border'
+    from: [22.05, 40.98]
+    to: [20.55, 40.85]
+    points: 4
+    km: 241.9
+  - 'n': 249
+    kind: estimate
+    why: >-
+      the southern edge of the land held in Albania: the map design has it north of the Vjosa and Valona, with Koritsa outside it, 060.36 has the coast guns of
+      Durazzo, and between the sea and Lake Ochrida the line is inferred
+    from: [19, 40.66]
+    to: [20.9, 41.05]
+    points: 7
+    km: 185.8
+  - 'n': 250
+    kind: estimate
+    why: 'closes the cut through Macedonia, Serbia, Montenegro and the Adriatic: it is no border'
+    from: [20.9, 41.05]
+    to: [19, 40.66]
+    points: 5
+    km: 966.6
+  - 'n': 251
+    kind: estimate
+    why: >-
+      the front in Serbia and Albania at the start of October 1918, north of Skopje and south of Durazzo: inferred from Bulgaria having just given up (070.36)
+      and Durazzo being the Austro-Hungarian port on 2 October (070.35), and no claim gives the line
+    from: [22.7, 42.35]
+    to: [19, 41.05]
+    points: 7
+    km: 351.8
+  - 'n': 252
+    kind: estimate
+    why: 'closes the cut through the Adriatic, Bosnia, Hungary and Bulgaria: it is no border'
+    from: [19, 41.05]
+    to: [22.7, 42.35]
+    points: 6
+    km: 1141
+  - 'n': 253
+    kind: estimate
+    why: >-
+      the front in Serbia and Montenegro in the second half of October 1918, Nish freed and Belgrade not yet: the map design calls it a guess between the
+      breakthrough of September and the end, and no claim gives the line
+    from: [22.9, 44.05]
+    to: [18.3, 42.65]
+    points: 8
+    km: 412.3
+  - 'n': 254
+    kind: estimate
+    why: 'closes the cut through Bosnia, Hungary and Romania: it is no border'
+    from: [18.3, 42.65]
+    to: [22.9, 44.05]
+    points: 4
+    km: 766.9
+  - 'n': 255
+    kind: estimate
+    why: >-
+      the front of 1918 on the Piave, over Monte Grappa and the plateau of Asiago to the frontier, as ww1-south-1914-1918 draws it: the map design has the land
+      to the Piave held, and no claim gives the line
+    from: [12.85, 45.42]
+    to: [11.3, 45.89]
+    points: 9
+    km: 142.5
+  - 'n': 256
+    kind: estimate
+    why: 'closes the cut through the Tyrol, Carinthia, the Littoral and the Adriatic: it is no border'
+    from: [11.3, 45.89]
+    to: [12.85, 45.42]
+    points: 6
+    km: 613.6
+  - 'n': 257
+    kind: estimate
+    why: 'the Serbian frontier with Bulgaria west of Tsaribrod, Bulgarian until 1919: no claim gives this frontier, and the map design draws it as later maps do'
+    from: [22.75, 43.2]
+    to: [22.8, 42.88]
+    points: 5
+    km: 54.1
+  - 'n': 258
+    kind: estimate
+    why: 'the Serbian frontier with Bulgaria west of Bosilegrad, Bulgarian until 1919: no claim gives this frontier, and the map design draws it as later maps do'
+    from: [22.55, 42.62]
+    to: [22.4, 42.32]
+    points: 4
+    km: 41.4
+  - 'n': 259
+    kind: estimate
+    why: >-
+      the Serbian frontier with Bulgaria of 1913 round Strumica, Bulgarian until 1919: no claim gives this frontier, and the map design draws it as later maps
+      do
+    from: [22.47, 41.3]
+    to: [22.96, 41.5]
+    points: 7
+    km: 72
+  - 'n': 260
+    kind: estimate
+    why: 'closes the cut through Bulgaria: it is no border'
+    from: [22.8, 42.88]
+    to: [22.75, 43.2]
+    points: 4
+    km: 75.3
+  - 'n': 261
+    kind: estimate
+    why: 'closes the cut through Bulgaria: it is no border'
+    from: [22.4, 42.32]
+    to: [22.55, 42.62]
+    points: 4
+    km: 92.6
+  - 'n': 262
+    kind: estimate
+    why: 'closes the cut through Bulgaria and Greece: it is no border'
+    from: [22.96, 41.5]
+    to: [22.47, 41.3]
+    points: 5
+    km: 147.9
+  - 'n': 263
+    kind: estimate
+    why: >-
+      the edge of the strip with Taveta that the Germans held from August 1914: 040.1 has them on the hill of Salaita before the Taveta Gap, and the depth of
+      the strip is a guess
+    from: [37.55, -2.98]
+    to: [37.72, -3.7]
+    points: 5
+    km: 95.7
+  - 'n': 264
+    kind: estimate
+    why: >-
+      the edge of the strip with Taveta and Salaita Hill, held by the Germans until March 1916 (040.1, 040.16): the hill is inside it, and the depth beyond is a
+      guess
+    from: [37.55, -2.98]
+    to: [37.72, -3.72]
+    points: 5
+    km: 115.8
+  - 'n': 265
+    kind: estimate
+    why: 'the strip of coast round Luderitz, taken on 18 or 19 September 1914 (010.99): its depth is a guess'
+    from: [14.6, -26.2]
+    to: [15, -27.12]
+    points: 5
+    km: 222.7
+  - 'n': 266
+    kind: estimate
+    why: 'the south-west corner of South West Africa behind Luderitz (010.99), to the Orange River: its depth is a guess, and Sandfontein stays German'
+    from: [14.6, -26.2]
+    to: [16.5, -28.75]
+    points: 5
+    km: 412.1
+  - 'n': 267
+    kind: estimate
+    why: >-
+      the land the South Africans held by the end of May 1915, just north of Windhoek (030.72), the Germans gone north along the railway (030.73): between the
+      places the line is a guess
+    from: [13.7, -21.85]
+    to: [21.3, -21.95]
+    points: 6
+    km: 794
+  - 'n': 268
+    kind: estimate
+    why: >-
+      the advance up the railway to just south of Otavi before the fight of 1 July 1915, with the Waterberg (030.76, 030.79): to the coast and the east the line
+      is a guess
+    from: [12.8, -20]
+    to: [21.3, -20]
+    points: 6
+    km: 891.1
+  - 'n': 269
+    kind: estimate
+    why: >-
+      the coast of Kamerun the Allies held with Duala, which surrendered on 27 September 1914 (010.62), Buea and Edea, and inland Nkongsamba with Bare,
+      surrendered on 10 December 1914 and held as the outpost, Dschang left again (njung-1.txt 7574-7583, 7705-7707). It ends south of Edea, since the French
+      failed to clear the coast from there (navaloperations00newbgoog 11215-11219) and Dehane was German in April 1915 (njung-1.txt 7220-7222): the depth of the
+      strip is a guess
+    from: [8.45, 4.75]
+    to: [9.5, 3.5]
+    points: 12
+    km: 461.2
+  - 'n': 270
+    kind: estimate
+    why: >-
+      the ground round the port of Kribi, which the French held in December 1914 and January 1915 against attacks (njung-1.txt 7105-7107, 7150-7154,
+      navaloperations00newbgoog 11223-11230): its depth is a guess. It is in no stage from May 1915, since two companies were withdrawn by February (njung-1.txt
+      7757-7759) and the Allies then evacuated the place on a day no source gives (njung-1.txt 9678-9682)
+    from: [9.6, 3.1]
+    to: [9.6, 2.76]
+    points: 5
+    km: 124.1
+  - 'n': 271
+    kind: estimate
+    why: 'the ground round Kousseri on the Logone, taken by the French from Fort Lamy on 21 September 1914 (njung-1.txt 5614-5622): its depth is a guess'
+    from: [15.25, 11.72]
+    to: [15.1, 12.6]
+    points: 5
+    km: 163.8
+  - 'n': 272
+    kind: estimate
+    why: >-
+      the front of the French and Belgian columns in the east of Kamerun from the winter of 1914: Nola and Carnot taken in October, Batouri and Molundu in
+      December 1914 (njung-1.txt 6313-6355), Bertoua given up again and the line of the Kadei held to May 1915 (njung-1.txt 6512-6518): between the places it is
+      a guess
+    from: [14.55, 1]
+    to: [16.9, 5.6]
+    points: 8
+    km: 766.8
+  - 'n': 273
+    kind: estimate
+    why: >-
+      the front of the French and Belgian columns in the east of Kamerun in the summer of 1915, with Lomie, taken on 24 June (njung-1.txt 6600), and Batouri
+      behind it: Bertoua and Dume, entered on 22 and 25 July (njung-1.txt 6565-6567), are left out for the scale of the stage, and between the places the line
+      is a guess
+    from: [13.3, 1]
+    to: [16.9, 5.6]
+    points: 8
+    km: 778
+  - 'n': 274
+    kind: estimate
+    why: 'the line south of Ngaundere, taken on 28 to 29 June 1915 (030.71), with Garua and the north behind it (030.67, 030.70): between the borders it is a guess'
+    from: [11, 8.1]
+    to: [16.9, 7.1]
+    points: 6
+    km: 679.2
+  - 'n': 275
+    kind: estimate
+    why: 'the mountain of Mora, which held out by itself until 18 February 1916 (030.70, 040.24, 040.27): a ring round it, its width a guess'
+    from: [14, 11]
+    to: [14, 11]
+    points: 7
+    km: 82.7
+  - 'n': 276
+    kind: sourced
+    claim: '030.113'
+    from: [39.95, -7.58]
+    to: [39.95, -7.58]
+    points: 9
+    km: 166.7
+  - 'n': 277
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [15, -27.12]
+    to: [14.6, -26.2]
+    points: 3
+    km: 134.7
+  - 'n': 278
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [16.5, -28.75]
+    to: [14.6, -26.2]
+    points: 4
+    km: 427.3
+  - 'n': 279
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [9.6, 2.76]
+    to: [9.6, 3.1]
+    points: 3
+    km: 44
+  - 'n': 280
+    kind: estimate
+    why: 'closes the cut through French land: it is no border'
+    from: [15.1, 12.6]
+    to: [15.25, 11.72]
+    points: 3
+    km: 110.9
+  - 'n': 281
+    kind: estimate
+    why: 'closes the cut through French land: it is no border'
+    from: [16.9, 5.6]
+    to: [14.55, 1]
+    points: 6
+    km: 1700.1
+  - 'n': 282
+    kind: estimate
+    why: 'closes the cut through French land: it is no border'
+    from: [16.9, 5.6]
+    to: [13.3, 1]
+    points: 6
+    km: 1731.9
+  - 'n': 283
+    kind: estimate
+    why: 'closes the cut through the sea: it is no border'
+    from: [9.5, 3.5]
+    to: [8.45, 4.75]
+    points: 4
+    km: 263
+  - 'n': 284
+    kind: estimate
+    why: 'closes the cut through French land and Nigeria: it is no border'
+    from: [16.9, 7.1]
+    to: [11, 8.1]
+    points: 5
+    km: 1676.6
+  - 'n': 285
+    kind: estimate
+    why: >-
+      the land taken by May 1916 round Moshi and Arusha with a tongue to Kondoa Irangi, taken on 19 April (040.39), the Usambara Railway and the way up from
+      Dodoma German (040.41): between the places the line is a guess
+    from: [37.8, -3.45]
+    to: [35.9, -1.95]
+    points: 12
+    km: 677
+  - 'n': 286
+    kind: estimate
+    why: 'the north of Ruanda just south of Kigali, which fell on 6 May 1916 (050.32): west and east of the town the line is a guess'
+    from: [28.85, -2.25]
+    to: [30.65, -0.95]
+    points: 6
+    km: 306
+  - 'n': 287
+    kind: estimate
+    why: >-
+      the land taken in the west by the end of August 1916: Mwanza (050.34), Shinyanga (050.50) and St Michael (050.35) behind it, then the railway from Kigoma
+      (050.33) to Usoke (050.36), Itaga and Tabora German: between the places the line is a guess
+    from: [34.1, -0.9]
+    to: [29.1, -5.5]
+    points: 13
+    km: 967.9
+  - 'n': 288
+    kind: estimate
+    why: >-
+      the land taken in the east by the end of August 1916: Kondoa Irangi (040.39), Kilimatinde with the railway at Saranda, occupied on 31 July (London Gazette
+      29906, lines 1167-1169), Dodoma (050.51) and the railway to Morogoro, with Tanga, and Dar es Salaam German until 3 September (050.52): between the places
+      the line is a guess
+    from: [35.8, -1.9]
+    to: [39.45, -6.5]
+    points: 13
+    km: 1048.6
+  - 'n': 289
+    kind: estimate
+    why: >-
+      the land of the British force from Nyasaland and Rhodesia by the end of August 1916: the border posts with Neu Langenburg and the country of Bismarckburg
+      from May and June (scientiamilitaria 1162-1178.txt 364-378), Lupembe on 19 August and Iringa on 29 August (London Gazette 29906, lines 1997-2001), Songea
+      German until 20 September: between the places the line is a guess
+    from: [30.3, -7.75]
+    to: [34.3, -10.25]
+    points: 11
+    km: 1025.7
+  - 'n': 290
+    kind: estimate
+    why: >-
+      from the coast a little south of the Central Railway, the whole of which the Allies held from September 1916 with the Germans pushed south of it (050.53),
+      then south between the British force and Mahenge: Iringa and Lupembe were British from August (London Gazette 29906, lines 1997-2001) and Songea from 20
+      September (AndersonPhD.txt 1816-1820). The German column from Tabora fought its way through this land in October and November and left none of it German:
+      no German force was then west of the line from Neu Langenburg to Iringa (AndersonPhD.txt 2410). How far the line stands from the places is a guess
+    from: [39.75, -7.1]
+    to: [36.05, -11.9]
+    points: 10
+    km: 886.2
+  - 'n': 291
+    kind: estimate
+    why: >-
+      the south-eastern corner still German in October 1917: Nyangao, Mahiwa (060.43) and the road to Massassi (060.42) inside it, with Ruangwa, left on 16 to
+      17 October, Lindi and Ruponda outside, Ruponda British from 10 October (London Gazette 30611, lines 1105-1107, 1255-1257), and the Rovuma above the mouth
+      of the Lugenda its end (060.58): between the places the line is a guess
+    from: [40.05, -10.12]
+    to: [37.5, -11.85]
+    points: 9
+    km: 396.5
+  - 'n': 292
+    kind: estimate
+    why: >-
+      the land round Liwale and the Luwegu that the force from Mahenge still held in October 1917, cut off from the corner since Ruponda fell: the British
+      entered Liwale only on 29 October, stood some fifty miles south of it in the middle of the month, and Mahenge was Belgian by the 9th (London Gazette
+      30611, lines 1105-1110, 1274-1282, 1320-1323): a ring, its width a guess
+    from: [36.95, -9.15]
+    to: [36.95, -9.15]
+    points: 9
+    km: 443.4
+  - 'n': 293
+    kind: estimate
+    why: 'closes the cut through British East Africa: it is no border'
+    from: [35.9, -1.95]
+    to: [37.8, -3.45]
+    points: 4
+    km: 308.2
+  - 'n': 294
+    kind: estimate
+    why: 'closes the cut through Uganda and the Congo: it is no border'
+    from: [30.65, -0.95]
+    to: [28.85, -2.25]
+    points: 4
+    km: 323.3
+  - 'n': 295
+    kind: estimate
+    why: 'closes the cut through the Congo and Uganda: it is no border'
+    from: [29.1, -5.5]
+    to: [34.1, -0.9]
+    points: 5
+    km: 1128.2
+  - 'n': 296
+    kind: estimate
+    why: 'closes the cut through the sea and British East Africa: it is no border'
+    from: [39.45, -6.5]
+    to: [35.8, -1.9]
+    points: 4
+    km: 747.6
+  - 'n': 297
+    kind: estimate
+    why: 'closes the cut through Nyasaland, Rhodesia and the Congo: it is no border'
+    from: [34.3, -10.25]
+    to: [30.3, -7.75]
+    points: 4
+    km: 667
+  - 'n': 298
+    kind: estimate
+    why: 'closes the cut through Portuguese East Africa, Nyasaland, the Congo, Uganda, British East Africa and the sea: it is no border'
+    from: [36.05, -11.9]
+    to: [39.75, -7.1]
+    points: 10
+    km: 3448.2
+  - 'n': 299
+    kind: estimate
+    why: 'closes the cut through Mozambique and the sea: it is no border'
+    from: [37.5, -11.85]
+    to: [40.05, -10.12]
+    points: 5
+    km: 587.4
+  - 'n': 300
+    kind: estimate
+    why: 'closes the cut through nothing: the whole map, which only carries the lines of a zone: it is no border'
+    from: [-180, -58]
+    to: [-180, -58]
+    points: 5
+    km: 28910.7
+  - 'n': 301
+    kind: estimate
+    why: 'closes the cut through German East Africa: it is no border'
+    from: [37.72, -3.7]
+    to: [37.55, -2.98]
+    points: 4
+    km: 120.7
+  - 'n': 302
+    kind: estimate
+    why: 'closes the cut through German East Africa: it is no border'
+    from: [37.72, -3.72]
+    to: [37.55, -2.98]
+    points: 4
+    km: 121.5
+  - 'n': 303
+    kind: estimate
+    why: 'closes the cut through the Union, Bechuanaland and the sea: it is no border'
+    from: [21.3, -21.95]
+    to: [13.7, -21.85]
+    points: 4
+    km: 2300.2
+  - 'n': 304
+    kind: estimate
+    why: 'closes the cut through the Union, Bechuanaland and the sea: it is no border'
+    from: [21.3, -20]
+    to: [12.8, -20]
+    points: 4
+    km: 2733.7
+zones:
+  germany-1914:
+    lines: [1, 2, 3, 4, 5, 16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 71, 85, 90, 94, 95, 98, 100, 102, 129, 133, 135, 163, 164, 166, 167, 188, 198, 206, 207, 212, 213, 214, 222, 225, 226]
+    cut_by: [78, 97, 99, 101, 138, 154, 165, 300]
+    edge_km: 35305
+    sourced_km: 1014
+    estimated_km: 16934
+    other_km: 17357
+    inside: {berlin: ok, metz: ok, strasbourg: ok, posen: ok, konigsberg: ok, heligoland: ok, kiel: ok, wilhelmshaven: ok, eupen: ok, schleswig: ok, kamina: ok, lome: ok, khra: ok, garua: ok, mora: ok, duala: ok, ngaundere: ok, tepe: ok, jaunde: ok, windhoek: ok, sandfontein: ok, otavi: ok, luderitz: ok, swakopmund: ok, tanga: ok, dar: ok, tabora: ok, kigoma: ok, mwanza: ok, kigali: ok, usumbura: ok, moshi: ok, massassi: ok, mafia: ok, tsingtao: ok, rabaul: ok, bougainville: ok, ponape: ok, apia: ok}
+    outside: {nancy: ok, belfort: ok, warsaw: ok, trento: ok, yola: ok, walvis: ok, zanzibar: ok, taveta: ok, lukuga: ok, ngomano: ok, portmoresby: ok, copenhagen: ok, bata: ok, lungkow: ok, abercorn: ok, dahomey: ok}
+  britain-1914:
+    lines: [16, 17, 21, 22, 27, 28, 29, 58, 68, 82, 83, 84, 87, 90, 92, 93, 102, 103, 104, 106, 107, 109, 110, 111, 112, 113, 118, 121, 124, 131, 134, 136, 137, 141, 142, 143, 146, 147, 148, 150, 151, 161, 167, 172, 173, 174, 178, 179, 180, 183, 187, 188, 189, 191, 193, 195, 196, 197, 198, 199, 204, 205, 208, 209, 210, 211, 212, 213, 214, 215, 222, 224, 225, 226, 300]
+    edge_km: 211532
+    sourced_km: 523
+    estimated_km: 51888
+    other_km: 159121
+    inside: {london: ok, scapa: ok, dublin: ok, capetown: ok, yola: ok, zanzibar: ok, penang: ok, cocos: ok, stanley: ok, cairo: ok, ottawa: ok, bombay: ok, sydney: ok, walvis: ok, portmoresby: ok, abercorn: ok, nairobi: ok, colombo: ok, aden: ok, taveta: ok, salaita: ok, kismayu: ok}
+    outside: {kamina: ok, tepe: ok, tanga: ok, rabaul: ok, goa: ok, mogadishu: ok, calais: ok, washington: ok, ngomano: ok}
+  france-1914:
+    lines: [1, 18, 19, 20, 24, 62, 63, 64, 77, 84, 85, 91, 93, 94, 96, 98, 105, 106, 107, 108, 109, 110, 116, 126, 127, 131, 132, 139, 140, 141, 155, 156, 157, 158, 159, 160, 161, 169, 170, 171, 172, 189, 190, 192, 194, 200, 215]
+    cut_by: [97, 99, 101, 144, 154, 300]
+    edge_km: 56453
+    sourced_km: 0
+    estimated_km: 26984
+    other_km: 29469
+    inside: {paris: ok, calais: ok, dieppe: ok, verdun: ok, nancy: ok, belfort: ok, papeete: ok, algiers: ok, brazzaville: ok, dahomey: ok, hanoi: ok, tantan: ok}
+    outside: {riodeoro: ok, aaiun: ok, metz: ok, strasbourg: ok, kamina: ok, garua: ok, tripoli: ok, bangkok: ok}
+  belgium-1914:
+    lines: [2, 65, 66, 77, 79, 80, 81, 95, 105, 127, 133, 134, 135, 136, 137]
+    cut_by: [78, 300]
+    edge_km: 10777
+    sourced_km: 0
+    estimated_km: 10472
+    other_km: 305
+    inside: {brussels: ok, ostend: ok, zeebrugge: ok, antwerp: ok, liege: ok, lukuga: ok, elisabethville: ok}
+    outside: {eupen: ok, kigoma: ok, kigali: ok, brazzaville: ok, luxembourg: ok, lille: ok}
+  portugal-1914:
+    lines: [28, 64, 65, 66, 67, 68, 169, 170, 181, 182, 195, 196, 197, 204, 205, 206, 207, 208, 209, 210, 219]
+    cut_by: [300]
+    edge_km: 21174
+    sourced_km: 490
+    estimated_km: 10827
+    other_km: 9857
+    inside: {lisbon: ok, beira: ok, luanda: ok, goa: ok, ngomano: ok}
+    outside: {madrid: ok, massassi: ok, windhoek: ok, bombay: ok}
+  usa-1914:
+    lines: [103, 104, 201]
+    cut_by: [300]
+    edge_km: 64079
+    sourced_km: 0
+    estimated_km: 8188
+    other_km: 55891
+    inside: {washington: ok, honolulu: ok, manila: ok, austin: ok, phoenix: ok, santafe: ok}
+    outside: {mexico: ok, ottawa: ok, havana: ok, apia: ok}
+  mexico-1914:
+    lines: [83, 168, 201]
+    cut_by: [300]
+    edge_km: 15482
+    sourced_km: 0
+    estimated_km: 3351
+    other_km: 12131
+    inside: {mexico: ok}
+    outside: {austin: ok, phoenix: ok, santafe: ok}
+  japan-1914:
+    lines: [14, 120, 216]
+    cut_by: [300]
+    edge_km: 24846
+    sourced_km: 0
+    estimated_km: 1152
+    other_km: 23694
+    inside: {tokyo: ok, seoul: ok, taihoku: ok, toyohara: ok}
+    outside: {tsingtao: ok, vladivostok: ok, peking: ok}
+  russia-1914:
+    lines: [4, 6, 13, 14, 59, 60, 61, 69, 75, 76, 114, 115, 122, 123, 125, 152, 153, 184, 202, 203, 216, 217, 220, 221, 300]
+    cut_by: [70, 130, 162, 165, 177, 218, 223]
+    edge_km: 61789
+    sourced_km: 0
+    estimated_km: 17925
+    other_km: 43864
+    inside: {petrograd: ok, warsaw: ok, riga: ok, kiev: ok, helsinki: ok, kars: ok, tashkent: ok, vladivostok: ok, wilna: ok, baikonur: ok}
+    outside: {konigsberg: ok, posen: ok, lemberg: ok, toyohara: ok, peking: ok}
+  austria-hungary-1914:
+    lines: [5, 6, 7, 8, 9, 10, 12, 71, 72, 73, 74, 88, 89, 129, 130, 185]
+    cut_by: [128, 175, 176, 177, 218, 223, 300]
+    edge_km: 6657
+    sourced_km: 0
+    estimated_km: 4623
+    other_km: 2034
+    inside: {vienna: ok, pola: ok, trieste: ok, cattaro: ok, sarajevo: ok, lemberg: ok, trento: ok, prague: ok, kronstadt: ok}
+    outside: {belgrade: ok, cetinje: ok, udine: ok, venice: ok, warsaw: ok}
+  italy-1914:
+    lines: [10, 12, 21, 62, 72, 108, 139, 143, 145, 146, 149, 155, 185, 186, 187, 192, 193, 194, 224]
+    cut_by: [300]
+    edge_km: 20189
+    sourced_km: 0
+    estimated_km: 8237
+    other_km: 11952
+    inside: {rome: ok, brindisi: ok, venice: ok, udine: ok, tripoli: ok, mogadishu: ok}
+    outside: {trento: ok, trieste: ok, kismayu: ok, valona: ok, cairo: ok}
+  italy-1915:
+    lines: [10, 12, 21, 30, 62, 72, 108, 139, 143, 145, 146, 149, 155, 185, 186, 187, 192, 193, 194, 224]
+    cut_by: [300]
+    edge_km: 20350
+    sourced_km: 0
+    estimated_km: 8303
+    other_km: 12047
+    inside: {rome: ok, brindisi: ok, venice: ok, udine: ok, tripoli: ok, valona: ok}
+    outside: {trento: ok, trieste: ok, durazzo: ok}
+  neutral-1914:
+    lines: [3, 24, 25, 26, 57, 63, 73, 74, 80, 81, 82, 86, 91, 92, 96, 100, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 144, 152, 153, 157, 158, 159, 160, 164, 166, 168, 173, 174, 179, 180, 181, 182, 186, 190, 199, 200, 211, 217, 219]
+    cut_by: [138, 300]
+    edge_km: 180983
+    sourced_km: 0
+    estimated_km: 37998
+    other_km: 142985
+    inside: {copenhagen: ok, ymuiden: ok, oslo: ok, stockholm: ok, bern: ok, madrid: ok, riodeoro: ok, aaiun: ok, bata: ok, fernandopoo: ok, batavia: ok, santiago: ok, masatierra: ok, buenosaires: ok, peking: ok, lungkow: ok, bangkok: ok, havana: ok, reykjavik: ok}
+    outside: {schleswig: ok, tsingtao: ok, mexico: ok, luxembourg: ok, stanley: ok}
+  neutral-1917:
+    lines: [3, 24, 63, 73, 74, 80, 81, 100, 144, 152, 153, 157, 158, 160, 164, 166, 186, 200, 217, 219]
+    cut_by: [138, 300]
+    edge_km: 36978
+    sourced_km: 0
+    estimated_km: 7562
+    other_km: 29416
+    inside: {copenhagen: ok, ymuiden: ok, oslo: ok, stockholm: ok, bern: ok, madrid: ok, riodeoro: ok, aaiun: ok, bata: ok, fernandopoo: ok, reykjavik: ok}
+    outside: {schleswig: ok, batavia: ok, santiago: ok, peking: ok, luxembourg: ok}
+  central-powers-occupied-1914-08:
+    lines: [1, 2, 79, 81, 227]
+    cut_by: [78, 80, 300]
+    edge_km: 1266
+    sourced_km: 0
+    estimated_km: 1129
+    other_km: 137
+    inside: {brussels: ok, liege: ok, namur: ok, luxembourg: ok, cambrai: ok, peronne: ok, guise: ok, sedan: ok}
+    outside: {antwerp: ok, ostend: ok, ghent: ok, lille: ok, arras: ok, verdun: ok, reims: ok, metz: ok, eupen: ok}
+  central-powers-occupied-1914-09:
+    lines: [1, 2, 79, 81, 229, 263]
+    cut_by: [78, 80, 300]
+    edge_km: 1404
+    sourced_km: 0
+    estimated_km: 1165
+    other_km: 239
+    inside: {brussels: ok, liege: ok, luxembourg: ok, sedan: ok, guise: ok, taveta: ok}
+    outside: {antwerp: ok, ostend: ok, ghent: ok, reims: ok, verdun: ok, salaita: ok, nairobi: ok, moshi: ok}
+  central-powers-occupied-1914-11:
+    lines: [1, 2, 79, 80, 81, 231, 264]
+    cut_by: [78, 300]
+    edge_km: 1650
+    sourced_km: 0
+    estimated_km: 1313
+    other_km: 337
+    inside: {brussels: ok, antwerp: ok, ostend: ok, zeebrugge: ok, bruges: ok, lille: ok, luxembourg: ok, noyon: ok, peronne: ok, taveta: ok, salaita: ok}
+    outside: {ypres: ok, arras: ok, amiens: ok, reims: ok, verdun: ok, calais: ok, nairobi: ok, moshi: ok}
+  central-powers-occupied-1916-03:
+    lines: [1, 2, 79, 80, 81, 231]
+    cut_by: [78, 300]
+    edge_km: 1432
+    sourced_km: 0
+    estimated_km: 1205
+    other_km: 227
+    inside: {brussels: ok, antwerp: ok, ostend: ok, zeebrugge: ok, lille: ok, luxembourg: ok, noyon: ok, peronne: ok}
+    outside: {ypres: ok, arras: ok, reims: ok, verdun: ok, calais: ok, taveta: ok, salaita: ok}
+  central-powers-occupied-1916-11:
+    lines: [1, 2, 4, 6, 7, 8, 9, 79, 80, 81, 233, 243, 245, 247, 249, 257, 258, 259]
+    cut_by: [30, 78, 300]
+    edge_km: 7632
+    sourced_km: 0
+    estimated_km: 4768
+    other_km: 2864
+    inside: {brussels: ok, zeebrugge: ok, lille: ok, saintquentin: ok, peronne: ok, warsaw: ok, wilna: ok, brest: ok, kovel: ok, belgrade: ok, nish: ok, skopje: ok, cetinje: ok, durazzo: ok, bucharest: ok, constanza: ok}
+    outside: {ypres: ok, arras: ok, verdun: ok, riga: ok, dvinsk: ok, rovno: ok, monastir: ok, valona: ok, koritsa: ok, jassy: ok, strumica: ok, sofia: ok, athens: ok, cattaro: ok, lemberg: ok, konigsberg: ok}
+  central-powers-occupied-1917-04:
+    lines: [1, 2, 4, 6, 7, 8, 9, 79, 80, 81, 235, 243, 245, 247, 249, 257, 258, 259]
+    cut_by: [30, 78, 300]
+    edge_km: 7604
+    sourced_km: 0
+    estimated_km: 4740
+    other_km: 2864
+    inside: {brussels: ok, zeebrugge: ok, lille: ok, saintquentin: ok, lafere: ok, warsaw: ok, wilna: ok, brest: ok, kovel: ok, belgrade: ok, nish: ok, skopje: ok, cetinje: ok, durazzo: ok, bucharest: ok, constanza: ok}
+    outside: {ypres: ok, arras: ok, peronne: ok, noyon: ok, verdun: ok, riga: ok, dvinsk: ok, rovno: ok, monastir: ok, valona: ok, koritsa: ok, jassy: ok, strumica: ok, sofia: ok, athens: ok, cattaro: ok, lemberg: ok, konigsberg: ok}
+  central-powers-occupied-1918-04:
+    lines: [1, 2, 7, 8, 9, 10, 12, 79, 80, 81, 237, 247, 249, 255, 257, 258, 259]
+    cut_by: [30, 78, 300]
+    edge_km: 4036
+    sourced_km: 0
+    estimated_km: 2237
+    other_km: 1799
+    inside: {brussels: ok, zeebrugge: ok, ostend: ok, bruges: ok, lille: ok, peronne: ok, noyon: ok, udine: ok, belgrade: ok, skopje: ok, cetinje: ok, durazzo: ok}
+    outside: {ypres: ok, amiens: ok, arras: ok, venice: ok, monastir: ok, valona: ok, warsaw: ok, bucharest: ok, trento: ok}
+  central-powers-occupied-1918-10-02:
+    lines: [1, 2, 7, 8, 9, 10, 12, 79, 80, 81, 239, 251, 255, 257, 258]
+    cut_by: [30, 78, 247, 249, 259, 300]
+    edge_km: 3719
+    sourced_km: 0
+    estimated_km: 2172
+    other_km: 1547
+    inside: {brussels: ok, zeebrugge: ok, ostend: ok, lille: ok, luxembourg: ok, udine: ok, belgrade: ok, nish: ok, cetinje: ok, durazzo: ok}
+    outside: {ypres: ok, peronne: ok, saintquentin: ok, venice: ok, skopje: ok, monastir: ok, valona: ok}
+  central-powers-occupied-1918-10-21:
+    lines: [1, 2, 7, 8, 10, 12, 79, 80, 81, 241, 253, 255]
+    cut_by: [9, 30, 78, 247, 249, 257, 258, 259, 300]
+    edge_km: 3090
+    sourced_km: 0
+    estimated_km: 2012
+    other_km: 1078
+    inside: {brussels: ok, antwerp: ok, luxembourg: ok, sedan: ok, udine: ok, belgrade: ok}
+    outside: {zeebrugge: ok, ostend: ok, bruges: ok, courtrai: ok, tournai: ok, lille: ok, cambrai: ok, venice: ok, nish: ok, skopje: ok, durazzo: ok, cetinje: ok}
+  allies-occupied-1914-08:
+    lines: [16, 85, 94, 167]
+    cut_by: [300]
+    edge_km: 1900
+    sourced_km: 0
+    estimated_km: 1411
+    other_km: 489
+    inside: {kamina: ok, lome: ok, apia: ok}
+    outside: {garua: ok, rabaul: ok, tsingtao: ok, dahomey: ok}
+  allies-occupied-1914-09:
+    lines: [16, 27, 85, 94, 167, 265]
+    cut_by: [300]
+    edge_km: 10053
+    sourced_km: 0
+    estimated_km: 2451
+    other_km: 7602
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, luderitz: ok}
+    outside: {duala: ok, tsingtao: ok, ponape: ok, sandfontein: ok, windhoek: ok, portmoresby: ok}
+  allies-occupied-1914-11:
+    lines: [16, 18, 19, 20, 25, 26, 27, 85, 94, 97, 98, 99, 167, 266, 269, 270, 271, 272]
+    cut_by: [17, 22, 67, 90, 100, 101, 102, 212, 213, 214, 300]
+    edge_km: 16952
+    sourced_km: 0
+    estimated_km: 5561
+    other_km: 11391
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, luderitz: ok, duala: ok, buea: ok, edea: ok, nkongsamba: ok, bare: ok, kribi: ok, kousseri: ok, molundu: ok, batouri: ok, nola: ok, carnot: ok}
+    outside: {dschang: ok, dehane: ok, lomie: ok, bertoua: ok, sandfontein: ok, windhoek: ok, garua: ok, jaunde: ok, mafia: ok, tanga: ok}
+  allies-occupied-1915-05:
+    lines: [16, 18, 19, 20, 22, 25, 26, 27, 85, 90, 94, 97, 98, 99, 167, 212, 213, 267, 269, 271, 272, 276]
+    cut_by: [17, 67, 100, 101, 102, 214, 300]
+    edge_km: 19351
+    sourced_km: 547
+    estimated_km: 6774
+    other_km: 12030
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, luderitz: ok, windhoek: ok, sandfontein: ok, swakopmund: ok, duala: ok, nkongsamba: ok, bare: ok, kousseri: ok, molundu: ok, batouri: ok, nola: ok, carnot: ok, mafia: ok}
+    outside: {dschang: ok, dehane: ok, lomie: ok, bertoua: ok, otavi: ok, waterberg: ok, garua: ok, ngaundere: ok, jaunde: ok, dar: ok, walvis: ok}
+  allies-occupied-1915-07:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 85, 90, 94, 97, 98, 99, 101, 102, 167, 212, 213, 268, 269, 273, 274, 275, 276]
+    cut_by: [67, 100, 214, 300]
+    edge_km: 22072
+    sourced_km: 547
+    estimated_km: 9302
+    other_km: 12223
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, waterberg: ok, duala: ok, nkongsamba: ok, bare: ok, kousseri: ok, molundu: ok, lomie: ok, batouri: ok, garua: ok, ngaundere: ok, mafia: ok}
+    outside: {dschang: ok, otavi: ok, tsumeb: ok, khorab: ok, namutoni: ok, mora: ok, jaunde: ok, dar: ok, yola: ok}
+  allies-occupied-1915-07-09:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 85, 90, 94, 97, 98, 99, 101, 102, 167, 212, 213, 214, 269, 273, 274, 275, 276]
+    cut_by: [100, 300]
+    edge_km: 23882
+    sourced_km: 547
+    estimated_km: 10656
+    other_km: 12679
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, otavi: ok, tsumeb: ok, khorab: ok, namutoni: ok, duala: ok, nkongsamba: ok, bare: ok, kousseri: ok, molundu: ok, lomie: ok, batouri: ok, garua: ok, ngaundere: ok, mafia: ok}
+    outside: {dschang: ok, mora: ok, jaunde: ok, dar: ok, walvis: ok}
+  allies-occupied-1916-01:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 85, 90, 94, 98, 100, 102, 167, 212, 213, 214, 275, 276]
+    cut_by: [97, 99, 101, 300]
+    edge_km: 24146
+    sourced_km: 547
+    estimated_km: 10300
+    other_km: 13299
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, tsumeb: ok, duala: ok, garua: ok, jaunde: ok, ngaundere: ok, mafia: ok}
+    outside: {mora: ok, bata: ok, dar: ok, moshi: ok}
+  allies-occupied-1916-05:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 85, 90, 94, 98, 100, 102, 133, 167, 188, 212, 213, 214, 222, 225, 276, 285, 286]
+    cut_by: [95, 97, 99, 101, 135, 198, 206, 207, 226, 300]
+    edge_km: 25562
+    sourced_km: 547
+    estimated_km: 11718
+    other_km: 13297
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, tsumeb: ok, duala: ok, garua: ok, jaunde: ok, ngaundere: ok, mora: ok, mafia: ok, moshi: ok, arusha: ok, kondoa: ok, kigali: ok}
+    outside: {tanga: ok, mwanza: ok, dodoma: ok, tabora: ok, usumbura: ok, dar: ok, taveta: ok}
+  allies-occupied-1916-08:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 85, 90, 94, 95, 98, 100, 102, 133, 135, 167, 188, 198, 212, 213, 214, 222, 225, 226, 276, 287, 288, 289]
+    cut_by: [97, 99, 101, 206, 207, 300]
+    edge_km: 29454
+    sourced_km: 547
+    estimated_km: 15357
+    other_km: 13550
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, tsumeb: ok, duala: ok, garua: ok, jaunde: ok, ngaundere: ok, mafia: ok, kigali: ok, usumbura: ok, kigoma: ok, ujiji: ok, usoke: ok, mwanza: ok, shinyanga: ok, tanga: ok, moshi: ok, kondoa: ok, dodoma: ok, morogoro: ok, kilimatinde: ok, saranda: ok, iringa: ok, lupembe: ok, neulangenburg: ok, bismarckburg: ok}
+    outside: {tabora: ok, itaga: ok, dar: ok, songea: ok, mahenge: ok, zanzibar: ok}
+  allies-occupied-1916-09:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 85, 90, 94, 95, 98, 100, 102, 133, 135, 167, 188, 198, 207, 212, 213, 214, 222, 225, 226, 276, 290]
+    cut_by: [97, 99, 101, 206, 300]
+    edge_km: 28344
+    sourced_km: 547
+    estimated_km: 14150
+    other_km: 13647
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, tsumeb: ok, duala: ok, garua: ok, jaunde: ok, ngaundere: ok, mafia: ok, tabora: ok, igalulu: ok, dodoma: ok, morogoro: ok, dar: ok, kigoma: ok, ujiji: ok, mwanza: ok, tanga: ok, iringa: ok, lupembe: ok, neulangenburg: ok, bismarckburg: ok, songea: ok}
+    outside: {mahenge: ok, liwale: ok, kilwa: ok, lindi: ok, mahiwa: ok}
+  allies-occupied-1917-10:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 85, 90, 94, 95, 98, 100, 102, 133, 135, 167, 188, 198, 206, 207, 212, 213, 214, 222, 225, 226, 291, 292]
+    cut_by: [97, 99, 101, 300]
+    edge_km: 28958
+    sourced_km: 637
+    estimated_km: 14223
+    other_km: 14098
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, tsumeb: ok, duala: ok, garua: ok, jaunde: ok, ngaundere: ok, mafia: ok, tabora: ok, dar: ok, mahenge: ok, kilwa: ok, lindi: ok, ruponda: ok, tunduru: ok, songea: ok}
+    outside: {liwale: ok, ruangwa: ok, mahiwa: ok, massassi: ok, ngomano: ok}
+  allies-occupied-1917-11:
+    lines: [16, 17, 18, 19, 20, 22, 25, 26, 27, 67, 85, 90, 94, 95, 98, 100, 102, 133, 135, 167, 188, 198, 206, 207, 212, 213, 214, 222, 225, 226]
+    cut_by: [97, 99, 101, 300]
+    edge_km: 28604
+    sourced_km: 1014
+    estimated_km: 13407
+    other_km: 14183
+    inside: {kamina: ok, lome: ok, apia: ok, rabaul: ok, bougainville: ok, ponape: ok, tsingtao: ok, windhoek: ok, tsumeb: ok, duala: ok, garua: ok, jaunde: ok, ngaundere: ok, mafia: ok, tabora: ok, dar: ok, mahenge: ok, lindi: ok, mahiwa: ok, massassi: ok}
+    outside: {ngomano: ok, zanzibar: ok, bata: ok}
+totals:
+  zones: 35
+  sourced_lines: 3
+  estimated_lines: 301
+  sourced_km: 1180
+  estimated_km: 171971

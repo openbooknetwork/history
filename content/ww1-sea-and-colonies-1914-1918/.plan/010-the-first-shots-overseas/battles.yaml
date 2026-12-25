@@ -1,0 +1,154 @@
+# battles.yaml of section 010: the battle agents and the fact checker read it.
+- id: togoland-1914
+  page: togoland-falls
+  phases: false
+  name: "Togoland campaign"
+  date: "6 – 26 August 1914"
+  site: "the Khra, where the Germans made their stand"
+  sides:
+    - name: "Allies"
+      family: britain
+      commanders: []
+      strength: "Over 5,000 (Njung); about 2,550 soldiers and at least 2,360 carriers (Wikipedia)"
+      strength_claims: ["010.28"]
+      forces:
+        - name: "British force"
+          family: britain
+          commanders: ["Frederick Bryant"]
+        - name: "French force"
+          family: france
+          commanders: ["Jean Maroix"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Hans-Georg von Doering", "Georg Pfähler"]
+      strength: "Barely 1,200 African police under German officers (Njung); about 1,500 police, reservists and levies (Wikipedia)"
+      strength_claims: ["010.28"]
+  outcome: "Allied victory: Togoland surrenders on 26 August 1914"
+- id: heligoland-bight-1914
+  page: heligoland-bight
+  phases: false
+  name: "Battle of Heligoland Bight"
+  date: "28 August 1914"
+  site: "west of Heligoland"
+  sides:
+    - name: "Britain"
+      family: britain
+      commanders: ["Reginald Tyrwhitt", "Roger Keyes", "David Beatty", "William Goodenough"]
+      strength: "5 battlecruisers, 8 light cruisers and 8 submarines (Corbett), with 31 destroyers (Scheer)"
+      strength_claims: ["010.33"]
+      casualties: "35 killed and about 40 wounded (Corbett); no ship lost (Corbett)"
+      casualties_claims: ["010.40", "010.41"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Leberecht Maass"]
+      casualties: "Over 1,000 killed, wounded and prisoners; 3 light cruisers and 1 torpedo boat sunk (Corbett)"
+      casualties_claims: ["010.40", "010.42"]
+  outcome: "British victory"
+- id: first-garua-1914
+  page: garua-holds
+  phases: false
+  name: "First Battle of Garua"
+  date: "30 – 31 August 1914"
+  site: "Garua"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: []
+      strength: "About 150 askari in the counter-attack (Njung)"
+      strength_claims: ["010.54"]
+      casualties: "1 lieutenant, 2 sergeants and a small number of askari (Njung)"
+      casualties_claims: ["010.58"]
+    - name: "Britain"
+      family: britain
+      commanders: ["P. Maclear"]
+      strength: "About 600 (Njung)"
+      strength_claims: ["010.51"]
+      casualties: "3 officers killed, Maclear among them (Njung); heavy loss among the soldiers (Wikipedia)"
+      casualties_claims: ["010.53", "010.55", "010.56"]
+  outcome: "German victory"
+- id: bita-paka-1914
+  page: bita-paka
+  phases: false
+  name: "Battle of Bita Paka"
+  date: "11 September 1914"
+  site: "the road from Kabakaul to Bita Paka"
+  sides:
+    - name: "Australia"
+      family: britain
+      commanders: ["William Holmes", "George Patey", "Rowland Bowen"]
+      strength: "About 1,500 in the whole expedition (Corbett)"
+      strength_claims: ["010.69"]
+      casualties: "6 killed and 4 wounded (Corbett); 7 killed and 5 wounded (Wikipedia)"
+      casualties_claims: ["010.74"]
+    - name: "Germany"
+      family: germany
+      commanders: []
+      strength: "About 150 armed police under German officers and sergeants (Corbett)"
+      strength_claims: ["010.72"]
+      casualties: "About 30 Melanesians and 3 Germans killed (Australian War Memorial); about 30 Melanesians and 1 German (Wikipedia)"
+      casualties_claims: ["010.75"]
+  outcome: "Australian victory"
+- id: zanzibar-1914
+  page: zanzibar
+  phases: false
+  name: "Battle of Zanzibar"
+  date: "20 September 1914"
+  site: "the harbour of Zanzibar"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Max Looff"]
+      strength: "The light cruiser Königsberg"
+      strength_claims: ["010.84"]
+      casualties: "The Königsberg was not hit"
+      casualties_claims: ["010.86"]
+    - name: "Britain"
+      family: britain
+      commanders: ["John Ingles"]
+      strength: "The old cruiser Pegasus"
+      strength_claims: ["010.81"]
+      casualties: "24 killed, 7 dead of their wounds and 55 wounded (Corbett); 38 dead and 55 wounded (Wikipedia)"
+      casualties_claims: ["010.86"]
+  outcome: "German victory"
+- id: broad-fourteens-1914
+  page: three-cruisers
+  phases: false
+  name: "Action of 22 September 1914"
+  date: "22 September 1914"
+  site: "the Broad Fourteens"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Otto Weddigen"]
+      strength: "1 submarine, the U-9 (Corbett)"
+      strength_claims: ["010.88"]
+    - name: "Britain"
+      family: britain
+      commanders: ["John Drummond"]
+      strength: "3 armoured cruisers: the Aboukir, the Hogue and the Cressy (Corbett)"
+      strength_claims: ["010.88"]
+      casualties: "1,459 dead (Wikipedia); about 60 officers and nearly 1,400 men (Corbett)"
+      casualties_claims: ["010.93"]
+  outcome: "German victory"
+- id: sandfontein-1914
+  page: sandfontein
+  phases: false
+  name: "Battle of Sandfontein"
+  date: "26 September 1914"
+  site: "Sandfontein"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Joachim von Heydebreck"]
+      strength: "About 1,200 (Stapleton); 1,500 rifles and 10 guns (Ploeger); about 2,000 (Garcia)"
+      strength_claims: ["010.107"]
+      casualties: "60, 14 of them killed (the German list, in Ploeger); 23 killed (the South African official history, in Ploeger)"
+      casualties_claims: ["010.109"]
+    - name: "South Africa"
+      family: britain
+      commanders: ["Henry Lukin", "R. C. Grant"]
+      strength: "About 300 (Garcia and Stapleton); 237 of them fighting men, with 2 guns (Ploeger)"
+      strength_claims: ["010.106"]
+      casualties: "16 killed and 51 wounded, all the rest taken prisoner (Ploeger)"
+      casualties_claims: ["010.108"]
+  outcome: "German victory"

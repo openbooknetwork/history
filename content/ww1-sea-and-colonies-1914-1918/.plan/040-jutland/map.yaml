@@ -1,0 +1,186 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+salaita-hill:
+  bbox: [37.25, -3.62, 38.05, -2.98]
+  zones: [britain-1914, germany-1914, central-powers-occupied-1914-11]
+  markers:
+    salaita-hill:
+      name: "Salaita Hill"
+      what: "the German position in British East Africa that Malleson attacked"
+      note: "South African attack fails, 12 February 1916"
+      basis: sourced
+    serengeti-camp:
+      name: "Serengeti camp"
+      what: "the British camp east of the hill, from which the two brigades set out"
+      note: "Two brigades set out at dawn, 12 February 1916"
+      basis: reconstruction
+      why: "The sources give the camp no coordinates. It lies on the road east of Salaita Hill, on the far side of the dry Njoro riverbed, which the brigades reached at 6:45 a.m. after setting out at dawn (Katz)."
+    taveta:
+      name: "Taveta"
+      what: "the town behind the hill, from which the German reserve came"
+      note: "German reserve marches from here, 12 February 1916"
+      basis: sourced
+    latema-nek:
+      name: "Latema Nek"
+      what: "the pass west of Taveta that the British took a month later"
+      note: "British take the pass, 11 to 12 March 1916"
+      basis: sourced
+    kilimanjaro:
+      name: "Kilimanjaro"
+      what: "the mountain north of the gap; a label alone"
+      basis: sourced
+  unmarked:
+    "New Moshi": "Lettow-Vorbeck's headquarters, west of the fighting; named in the text only"
+    "the Taveta Gap": "the way between the two colonies; the markers of Taveta and Latema Nek stand in it"
+the-end-in-kamerun:
+  bbox: [8.4, 0.9, 16.4, 12.0]
+  zones: [germany-1914, allies-occupied-1916-01, britain-1914, france-1914, belgium-1914, portugal-1914, neutral-1914]
+  routes:
+    - id: kamerun-force-1916-spanish-guinea
+      family: germany
+      stations: ["Jaunde", "Spanish Guinea"]
+      passage: "Njung, Soldiers of their Own, pp. 265 to 268"
+      basis: reconstruction
+      why: "Njung has the governor and the force leave Jaunde south-west for the nearest neutral land, 125 miles away, with the last fights south of Ebolowa on the way to the border. The line between is inferred: it runs south by Ebolowa and ends just inside Spanish Guinea."
+  markers:
+    mora-mountain:
+      name: "Mora"
+      what: "the mountain by the town of Mora that Raben's company held from August 1914"
+      note: "Last Germans of Kamerun surrender, 18 February 1916"
+      basis: sourced
+    jaunde-1916:
+      name: "Jaunde"
+      what: "the seat of the German government, left before the British came"
+      note: "British find the town empty, 1 January 1916"
+      basis: sourced
+    spanish-guinea:
+      name: "Spanish Guinea"
+      what: "the neutral Spanish colony into which the governor and the force crossed"
+      note: "Governor and army have crossed by 16 February 1916"
+      basis: reconstruction
+      why: "The sources name the colony and no place: the marker stands inside its border with Kamerun, where the route ends."
+  unmarked:
+    "Fernando Po": "the island the Germans were moved to afterwards; named in the text only"
+the-sussex:
+  bbox: [-0.4, 49.75, 2.9, 51.4]
+  zones: [britain-1914, france-1914, belgium-1914, central-powers-occupied-1916-03]
+  markers:
+    sussex-torpedoed:
+      name: "the English Channel"
+      what: "the place in the Channel where UB-29 torpedoed the French steamer"
+      note: "A U-boat torpedoes the Sussex here, 24 March 1916"
+      basis: reconstruction
+      why: "Corbett has the attack between Dungeness and Boulogne, and the ship found still afloat about fourteen miles west of Boulogne that night. The marker stands there, since the ship's own signal was fifteen miles in error."
+    folkestone:
+      name: "Folkestone"
+      what: "the port the Sussex had left"
+      note: "The Sussex sails from here, 24 March 1916"
+      basis: sourced
+    dieppe:
+      name: "Dieppe"
+      what: "the port the Sussex was bound for; a label alone"
+      basis: sourced
+    boulogne:
+      name: "Boulogne"
+      what: "the port the damaged ship was towed into"
+      note: "The Sussex is towed in with its bow gone, March 1916"
+      basis: sourced
+  unmarked:
+    "Flanders": "the coast from which the submarine's flotilla worked; named in the text only"
+    "Lowestoft": "the town Scheer's fleet was on its way to shell when the order reached him; the page of the fleets marks it"
+kondoa-irangi:
+  bbox: [34.5, -6.6, 37.9, -2.95]
+  zones: [germany-1914, allies-occupied-1916-05, britain-1914]
+  routes:
+    - id: van-deventer-1916-kondoa-irangi
+      family: britain
+      stations: ["Arusha", "Kondoa Irangi"]
+      passage: "Smuts, dispatch, London Gazette 29906, paragraphs 8 to 11; Fendall, The East African Force, chapter III"
+      basis: reconstruction
+      why: "The two ends are given, with Lol Kissale and Ufiome taken on the way between them. The line between follows the way south past those two."
+    - id: lettow-vorbeck-1916-kondoa-irangi
+      family: germany
+      stations: ["Dodoma", "Kondoa Irangi"]
+      passage: "Lettow-Vorbeck, My Reminiscences of East Africa, book II, chapter IV; Smuts, dispatch, London Gazette 29906, paragraph 13"
+      basis: reconstruction
+      why: "The force left the Central Railway at Dodoma and went north by the Burungi Mountains to the heights south of the town. The line between these places is inferred, and it ends on the heights, about four miles south of Kondoa Irangi."
+  markers:
+    kondoa-irangi:
+      name: "Kondoa Irangi"
+      what: "the town van Deventer held, cut off by the rains"
+      note: "South Africans hold the town, 10 May 1916"
+      basis: sourced
+    dodoma:
+      name: "Dodoma"
+      what: "the station of the Central Railway from which the Germans marched north"
+      note: "Germans march north from the railway, spring 1916"
+      basis: sourced
+    arusha:
+      name: "Arusha"
+      what: "the town from which van Deventer's horsemen rode south"
+      note: "South Africans ride south from here, April 1916"
+      basis: sourced
+  unmarked:
+    "the Usambara Railway": "the line in the north-east from which Lettow-Vorbeck moved his men; named in the text only"
+    "the Central Railway": "the line through Dodoma, whose marker stands for it"
+the-fleets-sail:
+  bbox: [-4.4, 52.2, 10.8, 59.2]
+  zones: [britain-1914, germany-1914, neutral-1914, france-1914, belgium-1914, austria-hungary-1914, italy-1915, central-powers-occupied-1916-03]
+  routes:
+    - id: jellicoe-1916-jutland
+      family: britain
+      stations: ["Scapa Flow", "the Skagerrak"]
+      passage: "Corbett, Naval Operations, vol. 3, pp. 324 to 326"
+      basis: reconstruction
+      why: "Corbett gives the meeting place Jellicoe chose off the Skagerrak, 57 degrees 45 minutes north, 4 degrees 15 minutes east, for 2 p.m. on 31 May. The route ends there and goes no further; the line between is inferred."
+    - id: jerram-1916-jutland
+      family: britain
+      stations: ["Cromarty", "the Skagerrak"]
+      passage: "Corbett, Naval Operations, vol. 3, p. 324"
+      basis: reconstruction
+      why: "Jerram was to meet Jellicoe at the same place, 57 degrees 45 minutes north, 4 degrees 15 minutes east. The route ends there; the line between is inferred."
+    - id: beatty-1916-jutland
+      family: britain
+      stations: ["the Firth of Forth", "Jutland"]
+      passage: "Corbett, Naval Operations, vol. 3, pp. 324 to 328"
+      basis: reconstruction
+      why: "Corbett puts Beatty's flagship at noon on 31 May at 56 degrees 46 minutes north, about 3 degrees 36 minutes east, on a course a little south of east towards the Jutland Bank. The route ends in the sea west of Jutland, about 25 miles east of that place, before his turn north at 2:15 p.m."
+    - id: high-seas-fleet-1916-jutland
+      family: germany
+      stations: ["the Jade", "Jutland"]
+      passage: "Corbett, Naval Operations, vol. 3, p. 328; Scheer, Germany's High Sea Fleet in the World War, chapter X"
+      basis: reconstruction
+      why: "One route for Hipper and for Scheer, who followed over fifty miles behind him. Hipper kept out of sight of Horns Reef and the Danish coast, and early in the afternoon he was in the latitude of Beatty's meeting place and about fifty miles east of Beatty's flagship. The route ends there, in the sea west of Jutland; the line between is inferred."
+  markers:
+    scapa-flow-1916:
+      name: "Scapa Flow"
+      what: "the main base of the Grand Fleet, from which Jellicoe sailed"
+      note: "Jellicoe sails with the main fleet, 30 May 1916"
+      basis: sourced
+    cromarty:
+      name: "Cromarty"
+      what: "the base from which Jerram's battleships sailed"
+      note: "Jerram's battleships sail, 30 May 1916"
+      basis: sourced
+    firth-of-forth:
+      name: "the Firth of Forth"
+      what: "the base of Beatty's battlecruisers"
+      note: "Beatty's battlecruisers sail, 30 May 1916"
+      basis: sourced
+    jade:
+      name: "the Jade"
+      what: "the bay of Wilhelmshaven, from which the German fleet sailed"
+      note: "German fleet sails early on 31 May 1916"
+      basis: sourced
+    skagerrak:
+      name: "the Skagerrak"
+      what: "the strait Hipper was sent towards; a label alone"
+      basis: sourced
+    lowestoft-raid:
+      name: "Lowestoft"
+      what: "the town the German battlecruisers shelled a month before"
+      note: "German battlecruisers shell the town, 25 April 1916"
+      basis: sourced
+  unmarked:
+    "Sunderland": "the target of the first plan, which was given up; named in the text only"
+    "Yarmouth": "shelled briefly in the same raid as Lowestoft, whose marker stands for both"
+    "Jutland": "the land the battle is named after; the battle card stands off its coast"

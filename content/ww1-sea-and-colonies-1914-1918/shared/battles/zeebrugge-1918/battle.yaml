@@ -1,0 +1,21 @@
+# The card stands at the mole of Zeebrugge, at the coordinates of the raid's article.
+lnglat: [3.1975, 51.3575]
+name: "Zeebrugge Raid"
+date: "22 – 23 April 1918"
+result: "The canal mouth is blocked only in part and submarines pass within days; the attempt on Ostend fails"
+source: https://en.wikipedia.org/wiki/Zeebrugge_Raid
+images: [zeebrugge-blockships]
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: Britain
+    color: britain
+    commanders: ["Roger Keyes"]
+    strength: "About 1,700 men, those sent to Ostend included*"
+    casualties: "About 200 killed and 400 wounded*"
+  - name: Germany
+    color: germany
+    commanders: ["Ludwig von Schröder"]
+    casualties: "8 killed and 16 wounded*"

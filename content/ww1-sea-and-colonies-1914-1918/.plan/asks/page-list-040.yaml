@@ -1,0 +1,10 @@
+asks:
+  - line: "P6 last"
+    to: overseer
+    file: brief.yaml
+    entry: "the section 040, `last`"
+    says: "1 June 1916 is the day of the third phase page of Jutland, as the ruling 040-last says, and a page list holds no phase page. The last page of this list is the lead page of Jutland, which stops where the fighting starts on 31 May. It opens with the Grand Fleet at sea by 10.30 p.m. on 30 May (Corbett, vol. 3, p. 324). A `when` of 1 June on it would be false and would put it after its own phase pages. `last` should be 1916-05-30; the battle still ends on 1 June, on its phase page."
+    answer:
+      ruling: outline
+      reason: "The brief is wrong. Its `last` is the day the last page of the page list starts, and that list holds no phase page. That page is the lead page of Jutland, which opens with the Grand Fleet at sea by 10.30 p.m. on 30 May (Corbett, vol. 3, p. 324). The outline sets `last` of 040 to 1916-05-30 and rewrites the reason of the ruling 040-last to match. The battle itself stays 31 May to 1 June, and `pages.yaml` keeps its `when`."
+      brief: "9dbbde1b495257fa1ceb0bba3e7de10de8c38e32813a8e1a5f7474bd262921ff"

@@ -1,0 +1,84 @@
+form: 2
+max_pages: 50
+sections:
+  - number: "010"
+    id: the-first-shots-overseas
+    years: "August – September 1914"
+    first: "1914-08-04"
+    last: "1914-09-26"
+    pages: 8
+    battles:
+      - {id: togoland-1914, name: "the Togoland campaign", phases: false}
+      - {id: heligoland-bight-1914, name: "Heligoland Bight", phases: false}
+      - {id: first-garua-1914, name: "the First Battle of Garua", phases: false}
+      - {id: bita-paka-1914, name: "Bita Paka", phases: false}
+      - {id: zanzibar-1914, name: "Zanzibar", phases: false}
+      - {id: broad-fourteens-1914, name: "the action of 22 September 1914", phases: false}
+      - {id: sandfontein-1914, name: "Sandfontein", phases: false}
+  - number: "020"
+    id: the-cruisers-hunted
+    years: "October – December 1914"
+    first: "1914-10-28"
+    last: "1914-12-16"
+    pages: 8
+    battles:
+      - {id: penang-1914, name: "Penang", phases: false}
+      - {id: tsingtao-1914, name: "the siege of Tsingtao", phases: false}
+      - {id: coronel-1914, name: "Coronel", phases: false}
+      - {id: tanga-1914, name: "Tanga", phases: false}
+      - {id: cocos-1914, name: "Cocos", phases: false}
+      - {id: falkland-islands-1914, name: "the Falkland Islands", phases: false}
+      - {id: scarborough-1914, name: "the raid on Scarborough, Hartlepool and Whitby", phases: false}
+  - number: "030"
+    id: the-war-zone
+    years: "1915"
+    first: "1915-01-24"
+    last: "1915-12-26"
+    pages: 7
+    battles:
+      - {id: dogger-bank-1915, name: "Dogger Bank", phases: false}
+      - {id: second-garua-1915, name: "the Second Battle of Garua", phases: false}
+      - {id: otavi-1915, name: "Otavi", phases: false}
+      - {id: rufiji-delta-1915, name: "the Rufiji delta", phases: false}
+      - {id: lake-tanganyika-1915, name: "Lake Tanganyika", phases: false}
+  - number: "040"
+    id: jutland
+    years: "February – June 1916"
+    first: "1916-02-12"
+    last: "1916-05-30"
+    pages: 8
+    battles:
+      - {id: salaita-hill-1916, name: "Salaita Hill", phases: false}
+      - {id: mora-1916, name: "the siege of Mora", phases: false}
+      - {id: kondoa-irangi-1916, name: "Kondoa Irangi", phases: false}
+      - {id: jutland-1916, name: "Jutland", phases: true, phase_pages: 3}
+  - number: "050"
+    id: the-gamble
+    years: "August 1916 – April 1917"
+    first: "1916-08-18"
+    last: "1917-04-06"
+    pages: 6
+    battles:
+      - {id: north-sea-1916, name: "the action of 19 August 1916", phases: false}
+      - {id: tabora-1916, name: "the Tabora offensive", phases: false}
+  - number: "060"
+    id: the-convoys
+    years: "April – November 1917"
+    first: "1917-04-20"
+    last: "1917-11-25"
+    pages: 5
+    battles:
+      - {id: dover-strait-1917, name: "Dover Strait", phases: false}
+      - {id: otranto-1917, name: "the Strait of Otranto", phases: false}
+      - {id: mahiwa-1917, name: "Mahiwa", phases: false}
+      - {id: ngomano-1917, name: "Ngomano", phases: false}
+  - number: "070"
+    id: the-fleets-give-up
+    years: "April – November 1918"
+    first: "1918-04-22"
+    last: "1918-11-25"
+    pages: 7
+    battles:
+      - {id: zeebrugge-1918, name: "the Zeebrugge Raid", phases: false}
+      - {id: lioma-1918, name: "Lioma", phases: false}
+      - {id: durazzo-1918, name: "Durazzo", phases: false}

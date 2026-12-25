@@ -1,0 +1,21 @@
+lnglat: [39.1, -5.0667]
+name: "Battle of Tanga"
+date: "2–5 November 1914"
+result: "German victory"
+source: "https://en.wikipedia.org/wiki/Battle_of_Tanga"
+default_language: en
+images: [lettow-vorbeck-portrait-1914]
+families:
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+sides:
+  - name: "Germany"
+    color: germany
+    commanders: ["Paul von Lettow-Vorbeck"]
+    strength: "About 1,000 to 1,100*"
+    casualties: "About 65 to 70 dead*"
+  - name: "Britain"
+    color: britain
+    commanders: ["Arthur Aitken"]
+    strength: "About 8,000*"
+    casualties: "About 800 to 1,000 killed, wounded and missing*"

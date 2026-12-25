@@ -1,0 +1,28 @@
+lnglat: [29.83, -6.5]
+name: "Battle for Lake Tanganyika"
+date: "26 December 1915 – 9 February 1916"
+result: "Allied victory: the Germans lose the control of the lake"
+source: https://en.wikipedia.org/wiki/Battle_for_Lake_Tanganyika
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  belgium: { color: "#a69e59", color_dark: "#d2cfac" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [mimi-toutou-lake-tanganyika]
+sides:
+  - name: "Allies"
+    color: britain
+    commanders: []
+    forces:
+      - name: "Britain"
+        color: britain
+        commanders: ["Geoffrey Spicer-Simson"]
+        strength: "28 men with the motor boats Mimi and Toutou; later also the captured Fifi*"
+      - name: "Belgium"
+        color: belgium
+        commanders: []
+  - name: "Germany"
+    color: germany
+    commanders: ["Gustav Zimmer"]
+    strength: "Three armed steamers*"
+    casualties: "The Kingani captured, with three to 12 dead; the Hedwig von Wissmann sunk, with 20 men picked up*"

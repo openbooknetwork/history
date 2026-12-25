@@ -1,0 +1,168 @@
+- id: penang-1914
+  page: the-emden-at-penang
+  phases: false
+  name: "Battle of Penang"
+  date: "28 October 1914"
+  site: "Penang"
+  sides:
+    - name: "Russia and France"
+      family: russia
+      commanders: []
+      forces:
+        - name: "Russia"
+          family: russia
+          commanders: []
+          strength: "1 light cruiser, the Zhemchug (Corbett)"
+          strength_claims: ["020.7"]
+          casualties: "About 90 dead (Corbett: 91; Wikipedia: 88); the Zhemchug sunk"
+          casualties_claims: ["020.10", "020.7"]
+        - name: "France"
+          family: france
+          commanders: []
+          strength: "1 gunboat and 3 destroyers (Corbett)"
+          strength_claims: ["020.8"]
+          casualties: "1 destroyer, the Mousquet, sunk (Corbett)"
+          casualties_claims: ["020.9"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Karl von Müller"]
+      strength: "1 light cruiser, the Emden (Corbett)"
+      strength_claims: ["020.7"]
+  outcome: "German victory"
+- id: tsingtao-1914
+  page: the-fall-of-tsingtao
+  phases: false
+  name: "Siege of Tsingtao"
+  date: "27 August – 7 November 1914"
+  site: "Tsingtao"
+  sides:
+    - name: "Japan and Britain"
+      family: japan
+      commanders: []
+      forces:
+        - name: "Japan"
+          family: japan
+          commanders: ["Kamio Mitsuomi"]
+          strength: "About 20,000 to 50,000 (National Army Museum: 20,000 landed; Melzer: nearly 50,000)"
+          strength_claims: ["020.17"]
+        - name: "Britain"
+          family: britain
+          commanders: ["Nathaniel Barnardiston"]
+          strength: "About 1,500 (Melzer; National Army Museum)"
+          strength_claims: ["020.18"]
+          casualties: "12 killed and 53 wounded (National Army Museum)"
+          casualties_claims: ["020.25"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Alfred Meyer-Waldeck"]
+      strength: "About 4,000 to 5,000 (National Army Museum: around 4,000; Melzer: around 5,000)"
+      strength_claims: ["020.16"]
+  outcome: "Japanese and British victory"
+- id: coronel-1914
+  page: coronel
+  phases: false
+  name: "Battle of Coronel"
+  date: "1 November 1914"
+  site: "off Coronel, Chile"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Maximilian von Spee"]
+      strength: "2 armoured cruisers and 3 light cruisers (Corbett)"
+      strength_claims: ["020.28", "020.34"]
+      casualties: "3 wounded (Corbett; Leipold)"
+      casualties_claims: ["020.41"]
+    - name: "Britain"
+      family: britain
+      commanders: ["Christopher Cradock"]
+      strength: "2 armoured cruisers, 1 light cruiser and 1 armed liner (Corbett)"
+      strength_claims: ["020.34", "020.38"]
+      casualties: "More than 1,600 dead (Spencer-Cooper: 1,600; Leipold: more than 1,700); 2 armoured cruisers sunk (Corbett)"
+      casualties_claims: ["020.40", "020.38"]
+  outcome: "German victory"
+- id: tanga-1914
+  page: the-landing-at-tanga
+  phases: false
+  name: "Battle of Tanga"
+  date: "2–5 November 1914"
+  site: "Tanga"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Paul von Lettow-Vorbeck"]
+      strength: "About 1,000 to 1,100 (Lettow-Vorbeck: little more than 1,000; Harvey: 1,100)"
+      strength_claims: ["020.56"]
+      casualties: "About 65 to 70 dead (Harvey: 64; Lettow-Vorbeck: about 69)"
+      casualties_claims: ["020.66"]
+    - name: "Britain"
+      family: britain
+      commanders: ["Arthur Aitken"]
+      strength: "About 8,000 (Harvey; Lettow-Vorbeck)"
+      strength_claims: ["020.56"]
+      casualties: "About 800 to 1,000 killed, wounded and missing (Harvey: 817; Wikipedia: 995)"
+      casualties_claims: ["020.65"]
+  outcome: "German victory"
+- id: cocos-1914
+  page: the-end-of-the-emden
+  phases: false
+  name: "Battle of Cocos"
+  date: "9 November 1914"
+  site: "off North Keeling Island, the Cocos Islands"
+  sides:
+    - name: "Australia"
+      family: britain
+      commanders: ["John Glossop"]
+      strength: "1 light cruiser, the Sydney, with eight 6-inch guns (Corbett)"
+      strength_claims: ["020.72"]
+      casualties: "4 killed and 12 wounded (Corbett)"
+      casualties_claims: ["020.75"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Karl von Müller"]
+      strength: "1 light cruiser, the Emden, with ten 4.1-inch guns (Corbett)"
+      strength_claims: ["020.72"]
+      casualties: "About 115 to 134 dead (Corbett: 115; Wikipedia: 134); the Emden wrecked (Corbett)"
+      casualties_claims: ["020.75", "020.74"]
+  outcome: "Australian victory"
+- id: falkland-islands-1914
+  page: the-falkland-islands
+  phases: false
+  name: "Battle of the Falkland Islands"
+  date: "8 December 1914"
+  site: "south-east of the Falkland Islands"
+  sides:
+    - name: "Britain"
+      family: britain
+      commanders: ["Doveton Sturdee"]
+      strength: "2 battlecruisers, 5 cruisers and 1 armed liner (Halpern)"
+      strength_claims: ["020.99"]
+      casualties: "10 killed (Spencer-Cooper)"
+      casualties_claims: ["020.86"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Maximilian von Spee"]
+      strength: "2 armoured cruisers and 3 light cruisers (Halpern)"
+      strength_claims: ["020.99"]
+      casualties: "About 1,900 to 2,300 dead (Wikipedia: 1,871 killed; Spencer-Cooper: some 2,260 lost); 4 cruisers sunk (Corbett)"
+      casualties_claims: ["020.85", "020.83", "020.84"]
+  outcome: "British victory"
+- id: scarborough-1914
+  page: the-raid-on-the-english-coast
+  phases: false
+  name: "Raid on Scarborough, Hartlepool and Whitby"
+  date: "16 December 1914"
+  site: "Scarborough, Hartlepool and Whitby"
+  sides:
+    - name: "Germany"
+      family: germany
+      commanders: ["Franz von Hipper", "Friedrich von Ingenohl"]
+      strength: "4 battlecruisers and the cruiser Blücher (Corbett), with the High Seas Fleet in support"
+      strength_claims: ["020.89", "020.95"]
+    - name: "Britain"
+      family: britain
+      commanders: ["David Beatty", "George Warrender"]
+      strength: "4 battlecruisers and 6 battleships (Scheer)"
+      strength_claims: ["020.95"]
+      casualties: "More than 100 killed in the three towns, most of them civilians (Czak)"
+      casualties_claims: ["020.92"]
+  outcome: "The towns are shelled; each side misses its chance to trap the other, and the raiders get away"

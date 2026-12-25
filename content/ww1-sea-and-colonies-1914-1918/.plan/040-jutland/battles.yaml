@@ -1,0 +1,71 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: salaita-hill-1916
+  page: salaita-hill
+  phases: false
+  name: "Battle of Salaita Hill"
+  date: "12 February 1916"
+  site: "Salaita Hill"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Wilfrid Malleson", "P. S. Beves"]
+      strength: "About 6,000 (Katz)"
+      strength_claims: ["040.4"]
+      casualties: "138 (Sinclair) or 139 (Katz), in the South African brigade alone"
+      casualties_claims: ["040.12"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Paul von Lettow-Vorbeck", "Georg Kraut", "Captain Schulz"]
+      strength: "About 1,400 on the hill (Katz, Sinclair), and 600 (Katz) or 1,000 (Sinclair) more near it"
+      strength_claims: ["040.5"]
+      casualties: "10 killed and 33 wounded, with the carriers (Katz)"
+      casualties_claims: ["040.13"]
+  outcome: "British attack beaten off"
+- id: mora-1916
+  page: the-end-in-kamerun
+  phases: false
+  name: "Siege of Mora"
+  date: "August 1914 – 18 February 1916"
+  site: "Mora"
+  sides:
+    - name: "Allies"
+      family: britain
+      commanders: []
+      strength: "Some 1,000 in November 1914 (Njung)"
+      strength_claims: ["040.84"]
+      forces:
+        - { name: "Britain", family: britain, commanders: ["Frederick Hugh Cunliffe", "R. W. Fox"] }
+        - { name: "France", family: france, commanders: [] }
+    - name: "Germany"
+      family: germany
+      commanders: ["Ernst von Raben"]
+      strength: "About 120 in November 1914 (Njung)"
+      strength_claims: ["040.84"]
+      casualties: "About 155 surrendered (Njung)"
+      casualties_claims: ["040.28"]
+  outcome: "German garrison surrenders"
+- id: kondoa-irangi-1916
+  page: kondoa-irangi
+  phases: false
+  name: "Battle of Kondoa Irangi"
+  date: "7 – 10 May 1916"
+  site: "Kondoa Irangi"
+  sides:
+    - name: "British Empire"
+      family: britain
+      commanders: ["Jacob van Deventer"]
+      strength: "About 3,000 rifles (Smuts)"
+      strength_claims: ["040.42"]
+      casualties: "6 killed and 18 wounded (Smuts)"
+      casualties_claims: ["040.48"]
+    - name: "Germany"
+      family: germany
+      commanders: ["Paul von Lettow-Vorbeck", "Lieutenant Colonel von Bock", "Captain von Kornatzky"]
+      strength: "About 4,000 (Smuts), of whom about 400 fought in the night attack (Lettow-Vorbeck)"
+      strength_claims: ["040.42", "040.47"]
+      casualties: "61 dead (Smuts), or about 50 killed and wounded (Lettow-Vorbeck)"
+      casualties_claims: ["040.47"]
+  outcome: "German attack beaten off"
+- id: jutland-1916
+  page: the-fleets-sail
+  phases: true

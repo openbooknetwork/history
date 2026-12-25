@@ -1,0 +1,21 @@
+lnglat: [-56.1664, -52.4994]
+name: "Battle of the Falkland Islands"
+date: "8 December 1914"
+result: "British victory"
+source: "https://en.wikipedia.org/wiki/Battle_of_the_Falkland_Islands"
+default_language: en
+images: [sturdee-portrait-1914]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["Doveton Sturdee"]
+    strength: "2 battlecruisers, 5 cruisers and 1 armed liner*"
+    casualties: "10 killed*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Maximilian von Spee"]
+    strength: "2 armoured cruisers and 3 light cruisers*"
+    casualties: "About 1,900 to 2,300 dead; 4 cruisers sunk*"

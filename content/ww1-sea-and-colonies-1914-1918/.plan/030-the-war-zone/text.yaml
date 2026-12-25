@@ -1,0 +1,249 @@
+# text.yaml of section 030: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "1915"
+  opens: "At the start of 1915 the Grand Fleet shuts the North Sea from a distance and the High Seas Fleet stays in port but
+    for raids: the last one shelled the English coast on 16 December 1914. Of the German cruisers abroad only two are
+    left: the Dresden, which got away from the Falkland Islands, and the Königsberg, shut in the delta of the Rufiji.
+    Togoland, Samoa, New Guinea and Tsingtao are in Allied hands. In Kamerun the Allies hold the coast with Duala, and
+    in German South West Africa a strip behind Lüderitz; German East Africa beat off the landing at Tanga. The reader
+    knows Beatty, Tyrwhitt, Hipper, Ingenohl, Looff, Crailsheim and Lettow-Vorbeck, the failed attack on Garua of
+    August 1914, and that the British read German wireless signals."
+  introduces: [Archibald Moore, Hugo von Pohl, Fritz Lüdecke, Walther Schwieger, Woodrow Wilson, Frederick Hugh Cunliffe,
+    Colonel Brisset, Louis Botha, Victor Franke, Hermann Ritter, M. W. Myburgh, Coen Brits, Eric Fullerton,
+    H. G. King-Hall, Geoffrey Spicer-Simson, Gustav Zimmer, Chile, the Belgian Congo, Rosyth, the Shetland Islands,
+    Dieppe, Más a Tierra, the Old Head of Kinsale, Queenstown, the Mediterranean, the Benue, Gurin, Ngaundere, Otavi,
+    Otavifontein, Tsumeb, the Waterberg, Etosha Pan, Namutoni, Gaub, Khorab, Malta, the Red Sea, Mafia Island,
+    Lake Tanganyika, Kigoma, the Thames, Cape Town, Elisabethville, Fungurume, the Lualaba, Lukuga]
+  hands_on: "By February 1916 no German cruiser of 1914 is left on the oceans. All of South West Africa is in South
+    African hands. In Kamerun the north has fallen but for Mora. German East Africa is still German, with the guns and
+    the crew of the Königsberg on land, but it has lost Lake Tanganyika. The U-boats have been called back from the
+    waters west of Britain, and Germany has promised to spare passenger liners. Left unsettled: how long that promise
+    holds, whether the High Seas Fleet comes out again under a new commander, and Mora and German East Africa."
+  left_out:
+    - { event: "the count of the men killed in the turrets of the Seydlitz (030.11)", why: "ruled `drop`: the article alone gives it, with three numbers. The page tells that the crews of both turrets were killed." }
+    - { event: "that the Allies had no serious loss at Garua (030.69)", why: "ruled `drop`: it is no count. The card gives no Allied loss." }
+    - { event: "the 33 Germans buried after the attack of 11 July (030.96)", why: "ruled `drop`: most of them died of disease by the article's own table. The card gives no count of the German dead." }
+pages:
+  dogger-bank:
+    account: "On the evening of 23 January 1915 Hipper took the battlecruisers Seydlitz, Derfflinger and Moltke, the
+      armoured cruiser Blücher, four light cruisers and torpedo boats out to the Dogger Bank (030.1, 030.3). He was to
+      clear it of British fishing boats and patrols, which the Germans took for spies (030.2). The British had read
+      the German signals (030.4). Beatty came from Rosyth with five battlecruisers and Tyrwhitt from Harwich with light
+      cruisers and destroyers, to one meeting point on the north-east of the bank (030.5, 030.6). At dawn on the 24th,
+      7:15 a.m. by British time, the light cruisers Aurora and Kolberg opened fire (030.7). Hipper saw a stronger force
+      and turned for home to the south-east, with Beatty after him (030.8). The Blücher was last in the line and
+      slower, so the range closed (030.9). A shell burned out both after turrets of the Seydlitz and killed their crews;
+      a magazine had to be flooded (030.10). The Lion, Beatty's flagship, was hit until it fell out of the line shortly
+      before 11 a.m. (030.12). His last flag signals were misread: Moore and the other ships took them as an order to
+      attack the Blücher and gave up the chase (030.13). The Blücher sank soon after noon, and the three battlecruisers
+      got away (030.14 to 030.16). The change: Ingenohl lost the command of the High Seas Fleet and the more careful
+      Pohl took it (030.19). Explain `battlecruiser` only where no earlier page has done so."
+    files:
+      - { file: .references/archive.org-stream-navaloperations00newbgoog-navaloperations00newbgoog-djvu.txt.txt, read: "Corbett, vol. 2, chapter V, The Dogger Bank Action, pp. 82 to 102" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-naval-warfare.txt, read: "From Heligoland Bight to the Battle of Dogger Bank; the opening of From Dogger Bank to the Battle of Jutland" }
+      - { file: .references/archive.org-stream-germanyshighseaf00sche-germanyshighseaf00sche-djvu.txt.txt, read: "chapter VI, Battle of Cruisers off the Dogger Bank, pp. 76 to 85" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-room-40.txt, read: "Successes" }
+    passages: ["Corbett, vol. 2, pp. 84 to 102", "Scheer, pp. 76 to 85"]
+    disputes:
+      - { claim: "030.17", how: "the body says that most of the Blücher's crew died and gives no count; the card has Corbett's total of over 1,100 killed, drowned or taken prisoner" }
+      - { claim: "030.7", how: "one time only, the British one: Scheer's clock runs an hour ahead" }
+      - { claim: "030.18", how: "the British dead are \"at least 14\", since one account adds one or two in the Lion" }
+    sources:
+      - "Julian S. Corbett, Naval Operations, vol. 2 (Longmans, Green), ch. V."
+      - "Eric W. Osborne, \"Naval Warfare\", 1914-1918-online. International Encyclopedia of the First World War (2014)."
+      - "Reinhard Scheer, Germany's High Sea Fleet in the World War (Cassell 1920), ch. VI."
+      - "Steven Czak, \"Room 40\", 1914-1918-online (2019)."
+    images:
+      - { name: blucher-capsizing-1915, shows: "the armoured cruiser Blücher turning over, with its crew on the hull, 24 January 1915", "on": card dogger-bank-1915 }
+      - { name: lion-battlecruiser-1915, shows: "the British battlecruiser Lion at sea or damaged after the action" }
+
+  the-war-zone-declared:
+    account: "On 4 February 1915 Germany declared the waters around Great Britain and Ireland, with the whole Channel, a
+      war zone: from 18 February every enemy merchant ship met there would be destroyed (030.20). Neutral ships were
+      warned of a risk, since the British used neutral flags (030.21); the waters north of the Shetland Islands, the
+      east of the North Sea and a strip along the Dutch coast were left out (030.22). The reason given was the British
+      blockade (030.23). The United States protested (030.24), so the start was put off to 22 February (030.25), and
+      the boats were told to spare neutrals, though a neutral flag was not proof enough (030.26). Germany had only some
+      20 to 30 boats for it (030.27). A ship was torpedoed off Dieppe on the 18th (030.28), and in the first week seven
+      British ships were sunk and the neutral tanker Belridge was hit without warning (030.29, 030.30). Ships went down
+      week by week (030.31, 030.32), and on 28 March a U-boat sank the passenger ship Falaba while its boats were being
+      let down; one of the dead was an American (030.33). Britain answered on 11 March by stopping all goods to and from
+      Germany, those through neutral ports too (030.34). In a line, by its date and not as part of the campaign: on 14
+      March the light cruiser Dresden, the last of Spee's ships, was caught at the Chilean island of Más a Tierra,
+      shelled at anchor and blown up by its own captain, Lüdecke (030.35 to 030.37). The change of the map: the seas
+      round Britain are a war zone for merchant ships. Explain `U-boat` only where no earlier page has done so."
+    files:
+      - { file: .references/archive.org-stream-germanyshighseaf00sche-germanyshighseaf00sche-djvu.txt.txt, read: "chapter XIII, the declaration of 4 February 1915 and the orders to the boats, pp. 225 to 231" }
+      - { file: .references/archive.org-stream-navaloperations00newbgoog-navaloperations00newbgoog-djvu.txt.txt, read: "Corbett, vol. 2, chapter XV, \"Blockade\" and the German \"War Zone\", pp. 260 to 285; chapter XIV, the end of the Dresden, pp. 248 to 251" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-atlantic-u-boat-campaign.txt, read: "Submarines and Prize Law; The First U-Boat Campaign" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-naval-blockade-of-germany.txt, read: "The Blockade and the Neutrals; Blockade Policy Execution" }
+    disputes:
+      - { claim: "030.27", how: "the body gives the range of the counts: \"between about 20 and 30 boats\"" }
+      - { claim: "030.31", how: "the body says \"week by week\" and gives no total; where it wants a figure, April's losses in Corbett (030.32) serve" }
+      - { claim: "030.36", how: "the captain had charges set and gave up the ship; the body does not say which explosion sank it" }
+    sources:
+      - "Reinhard Scheer, Germany's High Sea Fleet in the World War (Cassell 1920), ch. XIII."
+      - "Julian S. Corbett, Naval Operations, vol. 2 (Longmans, Green), chs. XIV and XV."
+      - "John Abbatiello, \"Atlantic U-boat Campaign\", 1914-1918-online. International Encyclopedia of the First World War (2016)."
+      - "Alan Kramer, \"Naval Blockade (of Germany)\", 1914-1918-online (2020)."
+    images:
+      - { name: war-zone-map-1915, shows: "a map of 1915 with the German war zone round Great Britain and Ireland", "on": marker war-zone }
+      - { name: dresden-mas-a-tierra, shows: "the light cruiser Dresden at anchor off Más a Tierra with the white flag up, 14 March 1915" }
+
+  the-lusitania:
+    account: "The British liner Lusitania was on its way from New York to Liverpool (030.39). Before it sailed the German
+      embassy had warned Americans in the newspapers not to travel in British ships through the war zone (030.40), and
+      the Admiralty warned the ship of submarines on 6 and 7 May but gave it no escort (030.41). On 7 May, soon after
+      2 p.m., the submarine U-20 under Schwieger torpedoed it without warning, about ten miles off the Old Head of
+      Kinsale (030.38). It sank in about 20 minutes (030.42). About 1,200 people died, some 128 of them Americans
+      (030.43, 030.44); the survivors were landed at Queenstown (030.57). A second explosion followed the hit, and its
+      cause is open (030.45). The ship carried rifle ammunition and shell parts (030.46); whether that made it a lawful
+      target is disputed (030.47). Told in full, since it leads to the American war: Wilson's note of 13 May held
+      Germany to \"a strict accountability\" (030.48), that of 9 June asked for assurances for American lives and ships
+      (030.49), and that of 21 July said that a new act of the kind would be \"deliberately unfriendly\" (030.50). The
+      boats had a secret order to spare large liners (030.51), but on 19 August U-24 sank the liner Arabic without
+      warning, with Americans among the dead (030.52, 030.53). Germany then promised to spare passenger liners
+      (030.54), and on 18 September the boats were called back from the Channel and the waters west of Britain (030.55).
+      They went on in the North Sea under the old rules of search, and in the Mediterranean (030.56). The change: the
+      campaign in the Atlantic stops because of the United States."
+    files:
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-lusitania-sinking-of.txt, read: "The Voyage; Aftermath; Assigning Fault; Influence on US Entry" }
+      - { file: .references/archive.org-stream-navaloperations00newbgoog-navaloperations00newbgoog-djvu.txt.txt, read: "Corbett, vol. 2, chapter XX, the loss of the Lusitania, pp. 390 to 394" }
+      - { file: .references/archive.org-stream-navaloperations03corb-navaloperations03corb-djvu.txt.txt, read: "Corbett, vol. 3, chapter VII, the Arabic and the submarine controversy, pp. 130 to 143" }
+      - { file: .references/history.state.gov-historicaldocuments-frus1915Supp-d575.txt, read: "the whole note of 13 May 1915; the second and third stand beside it as d632 and d692" }
+    passages: ["Corbett, vol. 2, pp. 391 to 394", "Foreign Relations of the United States, 1915, Supplement, documents 575, 632 and 692"]
+    disputes:
+      - { claim: "030.43", how: "the body says \"about 1,200\"" }
+      - { claim: "030.44", how: "the body says \"about 128 of them Americans\"" }
+      - { claim: "030.45", how: "the body says that a second explosion followed and that its cause is not settled: ammunition, coal dust or the boilers; the note names who holds what" }
+      - { claim: "030.47", how: "the body gives both sides: Germany called the ship a lawful target, and it carried ammunition but no guns" }
+      - { claim: "030.42", how: "the body says \"in about 20 minutes\"" }
+      - { claim: "030.57", how: "the body says that the survivors were landed at Queenstown, without the count, which one article alone gives" }
+    sources:
+      - "Chelsea Autumn Medlock, \"Lusitania, Sinking of\", 1914-1918-online. International Encyclopedia of the First World War (2019)."
+      - "Julian S. Corbett, Naval Operations, vol. 2 (Longmans, Green), ch. XX, and vol. 3 (Longmans, Green), ch. VII."
+      - "Papers Relating to the Foreign Relations of the United States, 1915, Supplement, The World War, documents 575, 632 and 692 (Office of the Historian)."
+      - "\"Sinking of the RMS Lusitania\", Wikipedia."
+    images:
+      - { name: lusitania-new-york, shows: "the liner Lusitania in the harbour of New York" }
+      - { name: lusitania-embassy-warning, shows: "the notice of the German embassy in an American newspaper beside the advertisement of the Lusitania, spring of 1915" }
+      - { name: lusitania-funeral-queenstown, shows: "the burial of the Lusitania's dead at Queenstown, May 1915", "on": marker queenstown }
+
+  the-fort-at-garua:
+    account: "After the failed attack of August 1914 the Germans under Captain von Crailsheim made Garua, on the Benue, a
+      strong camp of trenches and shelters (030.58). In April 1915 they raided Gurin in Nigeria (030.59). Cunliffe led
+      the Allied force: Africans of the Nigerian Regiment under British officers, and Brisset's French column with its
+      African soldiers (030.60), with heavy guns brought up (030.61). The garrison was about 40 Germans and 500 Africans,
+      many of them recruits (030.62). From the night of 30 to 31 May the Allies dug their trenches forward in the dark
+      and shelled the fort; by 10 June they were within 1,000 yards (030.63). The African soldiers, under a shelling they
+      could not answer, refused to fight on; in the night of 9 to 10 June men tried to get out to the south and many
+      drowned in the flooded Benue (030.64). On 10 June Crailsheim surrendered without conditions (030.67), with 37
+      Germans and 212 Africans (030.68). Mora alone held out in the north (030.70), and on 28 to 29 June the Allies took
+      Ngaundere in a tornado (030.71). The change: northern Kamerun is Allied but for Mora. Tell of the African soldiers
+      on both sides by what they did."
+    files:
+      - { file: .references/web.archive.org-web-2023id-https-deepblue.lib.umich.edu-bitstream-handle-2027.42-135824-njung-1.txt, read: "pp. 179 to 185, from the command of Cunliffe to the taking of Ngaoundere" }
+      - { file: .references/web.archive.org-ttps-encyclopedia.1914-1918-online.net-article-colonial-warfare-and-occupation-africa.txt, read: "West Africa" }
+      - { file: .wikipedia/Second_Battle_of_Garua.wiki, read: "Background; Siege and battle; Aftermath" }
+    passages: ["Njung, pp. 180 to 184"]
+    disputes:
+      - { claim: "030.65", how: "the body says that men tried to get out to the south, and not who led them: one account has Crailsheim and his men withdraw together, another has groups of deserters" }
+      - { claim: "030.66", how: "the body says \"many drowned\" or \"between 50 and 80\"" }
+      - { claim: "030.61", how: "the body says \"heavy guns\" and no number" }
+      - { claim: "030.59", how: "the raid is told in one clause without a figure: only Wikipedia gives it" }
+    sources:
+      - "George Ndakwena Njung, Soldiers of their Own: Honor, Violence, Resistance and Conscription in Colonial Cameroon during the First World War (dissertation, University of Michigan, 2016), pp. 179 to 185."
+      - "Brian Digre, \"Colonial Warfare and Occupation (Africa)\", 1914-1918-online. International Encyclopedia of the First World War (2017)."
+      - "\"Second Battle of Garua\", Wikipedia."
+    images:
+      - { name: garua-german-trenches, shows: "the German trenches at Garua, 1915", "on": card second-garua-1915 }
+      - { name: garua-allied-entry-1915, shows: "Allied troops entering Garua, June 1915" }
+
+  south-west-africa-surrenders:
+    account: "Windhoek, the capital, had fallen to Botha's South Africans in May (030.72), and the Germans under Franke had
+      gone back north along the railway (030.73). On 18 June Botha moved with about 13,000 men (030.74, 030.75): himself
+      with the centre up the railway, Myburgh wide on the right by the Waterberg, Brits wide on the left by the Etosha
+      Pan (030.76). Ritter was left at Otavi and Otavifontein to hold them up while Franke got ready at Tsumeb (030.77);
+      Otavifontein held the water, and without it Botha would have had to turn back (030.80). On 1 July the South
+      Africans attacked and won in a few hours: Ritter feared for his flanks and fell back north (030.79). The losses
+      were small (030.81). Myburgh beat a small force at Gaub on 2 July and took Tsumeb on the 6th (030.82), and Namutoni
+      surrendered to Brits on the 8th (030.83). Shut in at Khorab, the German force surrendered on 9 July (030.84); 4,740
+      soldiers laid down their arms (030.85). The whole campaign had cost the South Africans 113 killed in action
+      (030.86). The change: all of German South West Africa is in South African hands."
+    files:
+      - { file: .references/web.archive.org-web-2024id-https-scientiamilitaria.journals.ac.za-pub-article-download-1194-1210.txt, read: "Garcia, pp. 108 to 112, from the advance of 18 June 1915 to the surrender" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-union-of-south-africa.txt, read: "South African Invasion of German South West Africa" }
+      - { file: .wikipedia/Battle_of_Otavi.wiki, read: "Background; Battle; Aftermath" }
+    passages: ["Garcia, pp. 109 to 111"]
+    disputes:
+      - { claim: "030.78", how: "the body says that Botha had more men at Otavi and gives no German count; the card has both counts" }
+      - { claim: "030.81", how: "the body says \"four South Africans and between three and ten Germans\"" }
+      - { claim: "030.72", how: "the body says \"in May\"" }
+      - { claim: "030.79", how: "the body says that Ritter fell back north, and names no place" }
+    sources:
+      - "Antonio Garcia, \"A Manoeuvre Warfare Analysis of South Africa's 1914-1915 German South West African Campaign\", Scientia Militaria 45, no. 1 (2017), pp. 90 to 121."
+      - "Timothy J. Stapleton, \"Union of South Africa\", 1914-1918-online. International Encyclopedia of the First World War (2016)."
+      - "\"Battle of Otavi\", Wikipedia."
+    images:
+      - { name: botha-franke-surrender-1915, shows: "Botha and the German commanders at the surrender near Khorab, 9 July 1915", "on": marker khorab }
+      - { name: south-african-mounted-1915, shows: "South African mounted troops on the march in German South West Africa, 1915" }
+
+  the-konigsberg-destroyed:
+    account: "The light cruiser Königsberg had been shut in the delta of the Rufiji since the end of October 1914 (030.87),
+      miles up the river behind channels only ships of shallow draught could use (030.88). The monitors Severn and Mersey,
+      gunboats of shallow draught, were towed from Malta by the Red Sea and reached Mafia Island on 3 June 1915 (030.89).
+      Aircraft from the island were to bomb the cruiser and report where the shells fell (030.90). Fullerton in the Severn
+      led them, under Admiral King-Hall (030.111). On 6 July the Mersey was hit and had to move back, and in the
+      afternoon both left with the Königsberg still firing (030.91, 030.92). On 11 July they came back: the Severn, with
+      an aeroplane to direct its fire, silenced the cruiser's guns one by one, and by 2:20 p.m. it was a burning wreck
+      (030.93). Looff, badly wounded, had the breech-blocks of the guns thrown overboard and the ship blown up (030.94).
+      The change: the sea routes of the Indian Ocean were safe from it (030.95), but the Germans raised all ten guns and
+      used them on land, and the crew joined Lettow-Vorbeck (030.97, 030.98)."
+    files:
+      - { file: .references/archive.org-stream-navaloperations03corb-navaloperations03corb-djvu.txt.txt, read: "Corbett, vol. 3, chapter III, the end of the Königsberg, pp. 63 to 67" }
+      - { file: .references/web.archive.org-web-2023id-https-blog.nationalarchives.gov.uk-sinking-german-cruiser-konigsberg.txt, read: "the whole article, without the comments" }
+      - { file: .references/gutenberg.org-cache-epub-51746-pg51746.txt.txt, read: "Lettow-Vorbeck, first part, chapter IX, the paragraphs on the Königsberg in the Rufiji" }
+    passages: ["Corbett, vol. 3, pp. 63 to 67"]
+    disputes:
+      - { claim: "030.92", how: "the body says that a shell killed men of a gun crew in the Mersey; the card has \"three to six\"" }
+      - { claim: "030.94", how: "the body gives no hour for the blowing up: about 2 p.m. in one account, about sundown in another" }
+      - { claim: "030.88", how: "the body says \"miles up the river\"" }
+    sources:
+      - "Julian S. Corbett, Naval Operations, vol. 3 (Longmans, Green), ch. III."
+      - "Martin Willis, \"Sinking the German cruiser Konigsberg\", The National Archives blog (2015)."
+      - "Paul von Lettow-Vorbeck, My Reminiscences of East Africa (Hurst and Blackett), ch. IX."
+    images:
+      - { name: konigsberg-wreck-rufiji, shows: "the wreck of the light cruiser Königsberg in the Rufiji, 1915", "on": card rufiji-delta-1915 }
+      - { name: monitor-severn-1915, shows: "the monitor Severn or Mersey, about 1914 to 1915" }
+
+  the-boats-of-lake-tanganyika:
+    account: "Since the start of the war the Germans had ruled Lake Tanganyika, between German East Africa and the Belgian
+      Congo, with armed steamers from Kigoma under Zimmer (030.99, 030.112): the Kingani, the Hedwig von Wissmann and,
+      since June 1915, the large Graf von Götzen (030.100). The British sent Spicer-Simson with 28 men and two fast motor
+      boats, the Mimi and the Toutou, 40 feet long with one small gun each (030.101, 030.102). They left the Thames in
+      June 1915, went by sea to Cape Town and by railway through Elisabethville to Fungurume (030.103). Steam tractors
+      and oxen pulled the boats through the bush over nearly 200 bridges built for them, and the Lualaba and two more
+      railways brought them to Lukuga at the end of October (030.104). On 26 December they chased and captured the
+      gunboat Kingani, which was repaired and used as the Fifi (030.105). On 9 February 1916 the flotilla set the Hedwig
+      von Wissmann on fire and sank it, mostly by the Fifi's gun (030.107), and picked up twelve Germans and eight
+      Africans (030.108). The change: the British and the
+      Belgians had won, and the Germans had lost the control of the lake (030.110). The Graf von Götzen,
+      larger and better armed, stayed unbeaten at Kigoma: stop there, and leave its end in July 1916 untold, since that
+      day is after the page and belongs to the time of the Belgian advance (030.109)."
+    files:
+      - { file: .references/archive.org-stream-navaloperations04corb-navaloperations04corb-djvu.txt.txt, read: "Newbolt, vol. 4, chapter IV, East Africa and Lake Tanganyika, pp. 80 to 85" }
+      - { file: .references/web.archive.org-tps-blog.nationalarchives.gov.uk-twickenham-tanganyika-extraordinary-naval-expedition.txt, read: "the whole article, without the comments" }
+      - { file: .references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-east-and-central-africa.txt, read: "Western German East Africa Border 1914-1916" }
+      - { file: .references/gutenberg.org-cache-epub-51746-pg51746.txt.txt, read: "Lettow-Vorbeck, first part, chapter IX, the paragraphs on Lake Tanganyika" }
+    passages: ["Newbolt, vol. 4, pp. 81 to 85"]
+    disputes:
+      - { claim: "030.106", how: "the body says that the Kingani's captain and some of the crew were killed; the card has \"between three and 12\"" }
+      - { claim: "030.107", how: "the body says that the Hedwig von Wissmann was sunk: Lettow-Vorbeck had only heard that it was captured" }
+    sources:
+      - "Henry Newbolt, Naval Operations, vol. 4 (Longmans, Green), ch. IV."
+      - "Ann Chow, Daniel Gilfoyle and Beth Morrison, \"Twickenham to Tanganyika: an extraordinary naval expedition\", The National Archives blog (2015)."
+      - "Anne Samson, \"East and Central Africa\", 1914-1918-online. International Encyclopedia of the First World War (2016)."
+      - "Paul von Lettow-Vorbeck, My Reminiscences of East Africa (Hurst and Blackett), ch. IX."
+    images:
+      - { name: mimi-hauled-congo-1915, shows: "one of the motor boats, the Mimi or the Toutou, pulled overland through the Belgian Congo in 1915", "on": route mimi-and-toutou-1915-lukuga }
+      - { name: mimi-toutou-lake-tanganyika, shows: "the Mimi or the Toutou on Lake Tanganyika, or the captured Kingani", "on": card lake-tanganyika-1915 }

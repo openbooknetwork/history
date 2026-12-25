@@ -1,0 +1,20 @@
+lnglat: [7.51, 54.19]
+name: "Battle of Heligoland Bight"
+date: "28 August 1914"
+result: "British victory"
+source: https://en.wikipedia.org/wiki/Battle_of_Heligoland_Bight_(1914)
+default_language: en
+images: [mainz-sinking]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["Reginald Tyrwhitt", "Roger Keyes", "David Beatty", "William Goodenough"]
+    strength: "5 battlecruisers, 8 light cruisers, 31 destroyers and 8 submarines*"
+    casualties: "35 killed and about 40 wounded; no ship lost*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Leberecht Maass"]
+    casualties: "Over 1,000 killed, wounded and prisoners; 3 light cruisers and 1 torpedo boat sunk*"

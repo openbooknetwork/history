@@ -1,0 +1,50 @@
+# battles.yaml of section 050: the battle agents and the fact checker read it. Both battles have a card alone.
+- id: north-sea-1916
+  page: the-fleets-miss
+  phases: false
+  name: Action of 19 August 1916
+  date: "18–20 August 1916"
+  site: the North Sea off the north-east coast of England, where Scheer turned away
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [John Jellicoe, David Beatty, Reginald Tyrwhitt]
+      strength: "Newbolt: 28 battleships"
+      strength_claims: ["050.9"]
+      casualties: "Newbolt: two light cruisers sunk; Royal Navy (2025): 39 dead"
+      casualties_claims: ["050.12", "050.22"]
+    - name: Germany
+      family: germany
+      commanders: [Reinhard Scheer, Franz von Hipper]
+      strength: "Newbolt: 18 battleships, and three more with the battlecruisers"
+      strength_claims: ["050.9", "050.4"]
+      casualties: "Newbolt: the battleship Westfalen damaged"
+      casualties_claims: ["050.10"]
+  outcome: "Indecisive: the two battle fleets never met"
+- id: tabora-1916
+  page: tabora
+  phases: false
+  name: Tabora offensive
+  date: "April – 19 September 1916"
+  site: Tabora
+  sides:
+    - name: Allies
+      family: belgium
+      commanders: []
+      forces:
+        - name: Force Publique
+          family: belgium
+          commanders: [Charles Tombeur, Frederik-Valdemar Olsen, Philippe Molitor]
+          strength: "Delpierre: 11,698 men at the end of May"
+          strength_claims: ["050.28"]
+        - name: Lake Force
+          family: britain
+          commanders: [Charles Crewe]
+    - name: Germany
+      family: germany
+      commanders: [Kurt Wahle, Max Wintgens, Erich von Langenn]
+      strength: "Delpierre: 2,400 rifles on leaving Tabora; Anderson: more than 2,500"
+      strength_claims: ["050.46"]
+      casualties: "Downes: at least 50 Europeans and 300 African soldiers killed; Delpierre: 228 taken prisoner"
+      casualties_claims: ["050.48"]
+  outcome: "Belgian victory: Tabora taken, but the German force got away"

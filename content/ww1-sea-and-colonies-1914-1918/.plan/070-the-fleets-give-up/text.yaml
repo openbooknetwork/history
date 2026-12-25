@@ -1,0 +1,330 @@
+# text.yaml: the writer, the fact checker, the reviewer and the image finder read it.
+section:
+  years: "April – November 1918"
+  opens: "The convoys have cut the losses of shipping, but German submarines still sail from Bruges by way of Zeebrugge
+    and Ostend, and from Pola and Cattaro. The High Seas Fleet and the Grand Fleet have not met
+    in full since Jutland, and the British blockade stands. The
+    Austro-Hungarian fleet raided the barrage in the Strait of Otranto in force in May 1917. All the German colonies
+    are in Allied hands, and Lettow-Vorbeck's force has lived in Portuguese East Africa since it crossed the Rovuma on
+    25 November 1917. The reader knows Keyes, Scheer, Hipper, Beatty, Horthy, Wilson, van Deventer and Lettow-Vorbeck,
+    the Grand Fleet and the High Seas Fleet, and the words convoy, U-boat, Schutztruppe and askari."
+  introduces: [Ludwig von Schröder, Alfred Carpenter, Luigi Rizzo, George Giffard, Osvaldo Paladini, Howard Kelly,
+    Charles P. Nelson, Hermann Rigele, Wilhelm Souchon, Bruges, Pola, Premuda, Numarroe, Regone, Lioma, Schillig Roads,
+    Hamburg, Fife, Kasama, the Chambezi, Abercorn, Bulgaria, Albania]
+  hands_on: "The war at sea and in the colonies is over, and so is the story. The submarines are called home, the German
+    fleet is in British hands to be interned at Scapa Flow, and the last German force in Africa has laid down its arms
+    at Abercorn. What becomes of the interned fleet and of the colonies is left to the story of the peace."
+  left_out:
+    - event: "The request of a French general for the attack on Durazzo"
+      why: "The claim 070.37 is ruled drop: the article alone gives it."
+    - event: "The commander of the Austro-Hungarian ships at Durazzo"
+      why: "The claim 070.39 is ruled drop, and the story tells Durazzo from the Allied side."
+    - event: "The dead of the cruiser Weymouth"
+      why: "The claim 070.44 is ruled drop. The torpedo hit is told."
+    - event: "The day the last Austro-Hungarian troops leave Durazzo, and the Italian entry"
+      why: "The claim 070.47 is ruled drop, and both days fall after the page."
+    - event: "The Austro-Hungarian losses at Durazzo"
+      why: "The claim 070.82 is ruled drop. The card gives them as not known."
+    - event: "The sinking of the battleship Britannia near Gibraltar on 9 November 1918"
+      why: "It falls after the last day of the page on the recall and would break the order of days, and it changes
+        nothing in the course of the war."
+pages:
+  zeebrugge:
+    account: "The submarines and destroyers based at the inland port of Bruges reach the sea by canals at Zeebrugge and
+      Ostend. The British want to shut both by sinking old ships in the entrances. Vice Admiral Roger Keyes, now
+      commander of the Dover Patrol, plans the raid and leads it from the destroyer Warwick. The ships sail on the
+      afternoon of 22 April 1918. Just before midnight the old cruiser Vindictive, under Captain Alfred Carpenter, comes
+      to the mole with the ferries Iris and Daffodil, to land men and draw the fire away from the blockships. The wind
+      turns and blows the smoke screen off, and the ship comes to rest about 300 yards from its place. The old submarine
+      C3, filled with explosives, blows a gap in the viaduct that joins the mole to the shore. Of three blockships the
+      Thetis grounds short of the canal, and the Intrepid and the Iphigenia are sunk inside its mouth. At Ostend both
+      blockships run aground, because a buoy they steer by has been moved. The canal is not closed: small torpedo boats
+      pass the wrecks the next day, a submarine on 25 April, and from 27 April the usual sailings go on. A second
+      attempt to block Ostend follows in the night of 9 to 10 May. Both sides call the raid a success at the time. Tell
+      what each side won and lost, and name no victor. The change on the map: none lasts, and Flanders stays a German
+      base."
+    files:
+      - { file: ".references/naval-history.net-WW1Book-RN5b.txt", read: "Chapter VII, The Blocking of Zeebrugge, April
+          22‑23, 1918, to the running head The Consequences: Newbolt, vol. 5" }
+      - { file: ".references/history.blog.gov.uk-2018-04-23-the-raids-on-zeebrugge-and-ostend.txt", read: "the whole
+          page" }
+      - { file: ".references/archive.org-stream-cu31924027834153-cu31924027834153-djvu.txt.txt", read: "the second part,
+          chapters I to IX, from The Start to The Material Results: Carpenter" }
+      - { file: ".wikipedia/Zeebrugge_Raid.wiki", read: "Aftermath, with Analysis and Casualties" }
+    passages: ["Newbolt, Naval Operations, vol. 5, ch. VII"]
+    disputes:
+      - { claim: "070.5", how: "the text says about 1,700 men, which fits both counts, and gives no number of ships" }
+      - { claim: "070.12", how: "by the British official history alone: the drop in the traffic in June is not put on
+          the raid, though the wrecks kept Zeebrugge hard to use for destroyers. One sentence, with its source in a
+          note" }
+      - { claim: "070.13", how: "the text says about 200 killed, and a note gives the counts and their authors" }
+      - { claim: "070.14", how: "the text says that the German losses were far smaller, and a note gives eight dead and
+          sixteen wounded with its author" }
+      - { claim: "070.15", how: "one clause, with the government's history blog in a note" }
+    sources:
+      - "Henry Newbolt, Naval Operations, vol. 5 (1931), chapter VII"
+      - "UK Government history blog, \"The raids on Zeebrugge and Ostend\" (2018)"
+      - "A. F. B. Carpenter, The Blocking of Zeebrugge (1922)"
+      - "Eric W. Osborne, \"Naval Warfare\", 1914-1918-online"
+      - "Wikipedia, Zeebrugge Raid"
+    images:
+      - { name: zeebrugge-blockships, shows: "the sunken blockships in the canal mouth of Zeebrugge, from the air,
+          1918",
+          "on": card zeebrugge-1918 }
+      - { name: vindictive-1918, shows: "the damaged cruiser Vindictive after the raid, April 1918" }
+      - { name: roger-keyes, shows: "a portrait of Roger Keyes", "on": marker dover-1918 }
+  szent-istvan:
+    account: "Rear Admiral Horthy, who led the raid of May 1917 and now commands the whole Austro-Hungarian fleet, plans
+      a second and larger attack on the barrage in the Strait of Otranto, to open the way for the submarines. This time
+      battleships are to take part. It is set for 11 June 1918. Horthy leaves Pola on the evening of 8 June with the
+      battleship Viribus Unitis and a sister ship. The battleships Szent István and Tegetthoff follow on the evening of
+      9 June. Before dawn on 10 June, off the island of Premuda, two Italian motor torpedo boats under Luigi Rizzo meet
+      the second group. Rizzo's boat hits the Szent István with two torpedoes, and the other boat misses the Tegetthoff.
+      The Szent István sinks in less than three hours. Horthy holds that the surprise is lost and calls the attack off.
+      The big ships do not come out again. The change of the map: none, and that is the point, since the barrage stands
+      and the strongest Austro-Hungarian ships stay in harbour."
+    files:
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "The Sinking of the Szent István,
+          printed pages 975 to 978: Rauchensteiner" }
+      - { file: ".references/naval-history.net-WW1Book-RN5b.txt", read: "Chapter VIII, The Mediterranean, April to
+          September 1918, the running heads Fruitless Operations and Naval Victory: Newbolt, vol. 5" }
+      - { file: ".references/web.archive.org-ttps-encyclopedia.1914-1918-online.net-article-mediterranean-theater-naval-operations.txt",
+          read: "the part on the Adriatic: Halpern" }
+      - { file: ".wikipedia/SMS_Szent_István.wiki", read: "Otranto Raid" }
+    passages: ["Rauchensteiner, The First World War and the End of the Habsburg Monarchy, pp. 977 to 978"]
+    disputes:
+      - { claim: "070.17", how: "the text follows Rauchensteiner's two groups and two evenings; Newbolt's one sailing on
+          9 June needs no word" }
+      - { claim: "070.21", how: "the text tells the meeting and says that it is not agreed whether the Allies had been
+          warned; a note gives Rauchensteiner on one side and Newbolt on the other" }
+      - { claim: "070.22", how: "89 dead, with a note that the figure is from Wikipedia" }
+      - { claim: "070.23", how: "the only dreadnought battleship sunk in action in the war, by Newbolt, in a note" }
+      - { claim: "070.24", how: "said plainly, with Wikipedia and Rauchensteiner in a note" }
+    sources:
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918 (2014)"
+      - "Henry Newbolt, Naval Operations, vol. 5 (1931), chapter VIII"
+      - "Eric W. Osborne, \"Naval Warfare\", 1914-1918-online"
+      - "Wikipedia, SMS Szent István"
+    images:
+      - { name: szent-istvan-sinking, shows: "the battleship Szent István heeling over and sinking, 10 June 1918", "on":
+          marker premuda }
+      - { name: rizzo-torpedo-boat, shows: "Luigi Rizzo, or the Italian motor torpedo boat MAS 15" }
+      - { name: horthy-1918, shows: "Miklós Horthy as an admiral of the Austro-Hungarian fleet" }
+  lioma:
+    account: "Lettow-Vorbeck's force lives in Portuguese East Africa on what it takes from depots. On 24 August 1918 it
+      reaches Numarroe and drives a British force back towards Regone, a depot with food and ammunition. On 26 August he
+      finds Regone strongly held, does not attack in force and marches north for Lioma. On 30 August he attacks a
+      battalion of the King's African Rifles dug in south of Lioma. The battalion holds, a second one comes up the same
+      day, and the attack is broken off after dark. On 31 August more British battalions attack the Germans on the march
+      from several sides. The force gets away over the hills to the north in disorder, and leaves behind a field
+      hospital, medical stores, ammunition and more than 200 carriers. Colonel George Giffard commands the British
+      column that closes in; van Deventer directs the whole pursuit. No plain victor: the Germans lose men and stores
+      they cannot replace, and the British fail to surround them. Tell what it costs the carriers too, and give no
+      praise. The change of the map: the force moves north again, towards the Rovuma."
+    files:
+      - { file: ".references/theses.gla.ac.uk-5195-1-2001AndersonPhD.txt", read: "Chapter 8, The Operations of 1918,
+          printed pages 309 to 311: Anderson" }
+      - { file: ".references/thegazette.co.uk-London-issue-31069-data.txt", read: "the paragraphs from Numarroe, 24
+          August, to the fight of 31 August: van Deventer" }
+      - { file: ".references/gutenberg.org-cache-epub-51746-pg51746.txt.txt", read: "Part III, chapter VI, Back to the
+          Lurio
+          River: Lettow-Vorbeck" }
+      - { file: ".wikipedia/Battle_of_Lioma.wiki", read: "Opposing forces, Battle and Aftermath" }
+    passages: ["Van Deventer, dispatch, London Gazette 31069", "Lettow-Vorbeck, My Reminiscences of East Africa, Part
+        III, ch. VI"]
+    disputes:
+      - { claim: "070.31", how: "the text gives 667 for the fight of 30 August, with Anderson in a note; the over 1,600
+          of the article stays out" }
+      - { claim: "070.32", how: "about 30 killed, and a note gives the counts of Lettow-Vorbeck, Anderson and van
+          Deventer" }
+      - { claim: "070.33", how: "over 100 killed, wounded and missing; a note says that Anderson's report and the
+          article divide them differently, and that the losses of the other battalions are not known" }
+      - { claim: "070.34", how: "about 50,000 rounds, with van Deventer's nearly 100,000 in a note" }
+      - { claim: "070.83", how: "about 900 in the fight of 30 August, with Anderson in a note; the 3,000 of the article
+          stays out" }
+    sources:
+      - "Ross Anderson, World War I in East Africa, 1916-1918, PhD thesis, University of Glasgow (2001), chapter 8"
+      - "J. L. van Deventer, dispatch on East Africa, London Gazette 31069, December 1918"
+      - "Paul von Lettow-Vorbeck, My Reminiscences of East Africa (1920), Part III, chapter VI"
+      - "Wikipedia, Battle of Lioma"
+    images:
+      - { name: kings-african-rifles, shows: "soldiers of the King's African Rifles in the East African campaign" }
+      - { name: carriers-east-africa-1918, shows: "African carriers on the march in the East African campaign" }
+  durazzo:
+    account: "Durazzo is the port through which the armies of the Central Powers in the Balkans get supplies, and
+      Bulgaria has just given up. On 2 October 1918 an Allied fleet of Italian, British, American and Australian ships
+      comes over from Brindisi to make the port useless. Rear Admiral Osvaldo Paladini leads. His three Italian cruisers
+      shell the port first, then the three British light cruisers of Commodore Howard Kelly, while the American
+      submarine chasers of Captain Charles P. Nelson guard them against submarines. A covering force with the battleship
+      Dante Alighieri waits further north against ships from Cattaro. An Austro-Hungarian submarine under Hermann Rigele
+      torpedoes the light cruiser Weymouth, which is brought back to Brindisi. The British order of the day before calls
+      the operation a demonstration and forbids needless risks. What the shelling did is disputed. Tell it from the
+      Allied side, and give the Austro-Hungarian ships no movement beyond the submarine's attack. The change of the map:
+      none that day."
+    files:
+      - { file: ".references/gutenberg.org-cache-epub-38587-pg38587.txt.txt", read: "Chapter VI, American College Boys
+          and Subchasers, the part on Durazzo: Sims" }
+      - { file: ".references/web.archive.org-l-research-publications-documentary-histories-wwi-october-1918-commodore-w-a-h-kell-0.txt",
+          read: "the memorandum of 1 October 1918: Kelly" }
+      - { file: ".references/web.archive.org-www.history.navy.mil-about-us-leadership-director-directors-corner-h-grams-h-gram-021.txt",
+          read: "the paragraph on Durazzo" }
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "The Sinking of the Szent István,
+          its last paragraph, printed page 978: Rauchensteiner" }
+    passages: ["Sims, The Victory at Sea, ch. VI", "Kelly, memorandum of 1 October 1918"]
+    disputes:
+      - { claim: "070.41", how: "one sentence, with Kelly's memorandum in a note" }
+      - { claim: "070.42", how: "the ships the US Navy's history office names as engaged, two destroyers, a torpedo boat
+          and two submarines; that most of the others had been withdrawn stands only in Wikipedia, so with \"by one
+          account\" or not at all" }
+      - { claim: "070.45", how: "the Americans claimed two submarines sunk, and no later account bears it out; the text
+          gives no submarine as sunk" }
+      - { claim: "070.46", how: "both readings: Sims has the port made useless, Rauchensteiner sees no real effect on
+          it; their names in a note" }
+    sources:
+      - "William S. Sims, The Victory at Sea (1920), chapter VI"
+      - "W. A. Howard Kelly, memorandum on the bombardment of Durazzo, 1 October 1918, Naval History and Heritage
+          Command"
+      - "Charles P. Nelson, orders for the submarine chasers at Durazzo, October 1918, Naval History and Heritage
+          Command"
+      - "Naval History and Heritage Command, H-Gram 021"
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918 (2014)"
+    images:
+      - { name: durazzo-bombardment, shows: "the shelling of Durazzo from the sea, 2 October 1918", "on": card
+          durazzo-1918 }
+      - { name: us-submarine-chaser, shows: "an American submarine chaser of 1918" }
+  submarines-recalled:
+    account: "The ground is already going. At the turn of September to October 1918 the Germans give up the bases in
+      Flanders: the submarines have left in groups, and considerable forces leave Zeebrugge in the night of 1 October.
+      Germany asks President Wilson for an armistice at the start of October. His note of 14 October demands an end to
+      the attacks on passenger ships before any talks. Reinhard Scheer, now head of the naval command, is against it: he
+      holds that sparing passenger ships ends the submarine war in practice. When the government gives way he recalls
+      the boats on 21 October and turns them over to the fleet. The Austro-Hungarian submarines have been ordered to end
+      the war on trade on 17 October. On 26 October the last mines of the barrage between Orkney and Norway are laid,
+      about 70,000 in all, four fifths of them American. On 28 October, as Austria-Hungary falls apart, the German boats
+      at Pola and Cattaro that are ready for sea sail for home, past Gibraltar, and ten that are not ready are blown up.
+      The change of the map: Flanders and the Adriatic are lost as bases, and the war on trade is over. End on the boats
+      that are now free for the fleet: the next page takes up what the command wants with it."
+    files:
+      - { file: ".references/archive.org-stream-germanyshighseaf00sche-germanyshighseaf00sche-djvu.txt.txt", read:
+          "Chapter XVIII, The Navy Command, from the order to abandon Flanders to the recall of the U-boats: Scheer" }
+      - { file: ".references/naval-history.net-WW1Book-RN5b.txt", read: "Chapter X, the running heads The Northern
+          Barrage and The Barrage Criticised; chapter XI, Armistice with Austria; chapter XII, The Evacuation of
+          Flanders: Newbolt, vol. 5" }
+      - { file: ".references/gutenberg.org-cache-epub-74827-pg74827.txt.txt", read: "Chapter Sixteen, The Thirteenth
+          Excursion: Belknap" }
+      - { file: ".references/e-book.fwf.ac.at-api-object-o-539-download.txt", read: "The Sinking of the Szent István,
+          printed page 978, for 17 October: Rauchensteiner" }
+    passages: ["Scheer, Germany's High Sea Fleet in the World War, ch. XVIII", "Belknap, The Yankee Mining Squadron, ch.
+        XVI"]
+    disputes:
+      - { claim: "070.49", how: "21 October, as the story's rules have it, with no word of the other days" }
+      - { claim: "070.53", how: "one clause, with Rauchensteiner in a note" }
+      - { claim: "070.54", how: "26 October, with Belknap in a note" }
+      - { claim: "070.55", how: "about 70,000 mines, four fifths of them American, with Belknap and Sims in a note" }
+      - { claim: "070.56", how: "one sentence says that it is in doubt how many submarines the barrage sank; a note
+          gives Sims's four certain and possibly eight, Newbolt's five in September, and the German view that it was no
+          real obstacle" }
+    sources:
+      - "Reinhard Scheer, Germany's High Sea Fleet in the World War (1920), chapter XVIII"
+      - "Henry Newbolt, Naval Operations, vol. 5 (1931), chapters X to XII"
+      - "Reginald R. Belknap, The Yankee Mining Squadron (1919), chapter XVI"
+      - "William S. Sims, The Victory at Sea (1920)"
+      - "Manfried Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918 (2014)"
+    images:
+      - { name: north-sea-minelayers, shows: "American minelayers at work on the North Sea mine barrage, 1918", "on":
+          marker north-sea-mine-barrage }
+      - { name: scheer-1918, shows: "a portrait of Reinhard Scheer" }
+  the-fleet-refuses:
+    account: "With the submarines back, the naval command wants a last battle. Franz von Hipper, commander of the High
+      Seas Fleet, draws up the plan, and Scheer approves it. The order is known by the day it was issued, 24 October
+      1918. The government is not told. Historians put the plan on the honour of the officers and the wish to save the
+      case for a big fleet, and Scheer himself says that a success at sea would help the terms of peace. The fleet
+      gathers in Schillig Roads, off Wilhelmshaven, on 28 October. The men guess what is planned, and with peace in
+      sight they will not be sacrificed in a battle that can change nothing. On the evening of 29 October crews refuse
+      to get the ships ready, stokers put out the fires, and in the night to the 30th the plan is dropped. Hundreds of
+      men are arrested. Hipper splits the fleet up, and the 3rd Squadron, with some of the most rebellious ships, goes
+      to Kiel. There on 3 November several thousand sailors and civilians march to free the arrested men, and soldiers
+      fire on them. On 4 November the mutiny takes hold of the town, and Admiral Wilhelm Souchon frees the prisoners. It
+      spreads to Hamburg on 6 November and to Berlin on 9 November, the day the Emperor abdicates. The armistice of 11
+      November gets one line. On 21 November about 70 German ships under Rear Admiral Ludwig von Reuter are met by the
+      Grand Fleet under Beatty and led into the Firth of Forth, to be interned at Scapa Flow. What happens there in 1919
+      belongs to another story. The change of the map: the High Seas Fleet leaves the war."
+    files:
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-kiel-mutiny.txt", read:
+          "the whole entry: Jones" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-high-seas-fleet.txt",
+          read: "Last Naval Advance and Revolution: Huck" }
+      - { file: ".references/naval-history.net-WW1Book-RN5b.txt", read: "Chapter XII, the running head The German Plan,
+          then German Ships Interned and The Surrender: Newbolt, vol. 5" }
+      - { file: ".references/archive.org-stream-germanyshighseaf00sche-germanyshighseaf00sche-djvu.txt.txt", read: "the
+          end of chapter XVIII, on the plan of attack and the refusal: Scheer" }
+    passages: ["Scheer, Germany's High Sea Fleet in the World War, ch. XVIII", "Newbolt, Naval Operations, vol. 5, ch.
+        XII"]
+    disputes:
+      - { claim: "070.58", how: "the text calls it the naval order of 24 October; a note says that Scheer and Newbolt
+          have the fleet ordered to make ready on 21 October, and that the dates of the plan and its approval are from
+          Wikipedia" }
+      - { claim: "070.62", how: "28 October, with Scheer in a note" }
+      - { claim: "070.63", how: "the evening of 29 October and the night to the 30th, as Newbolt, Scheer and Jones have
+          it; the days of Osborne and of the article stay out of the text" }
+      - { claim: "070.67", how: "at least seven dead, with Jones's at least nine and Wikipedia's seven in a note" }
+    sources:
+      - "Mark Jones, \"Kiel Mutiny\", 1914-1918-online"
+      - "Stephan Huck, \"High Seas Fleet\", 1914-1918-online"
+      - "Henry Newbolt, Naval Operations, vol. 5 (1931), chapter XII and \"The Enforcement of the Naval Armistice\""
+      - "Reinhard Scheer, Germany's High Sea Fleet in the World War (1920), chapter XVIII"
+      - "Wikipedia, Naval order of 24 October 1918"
+    images:
+      - { name: kiel-november-1918, shows: "sailors and workers in the streets of Kiel, November 1918", "on": marker
+          kiel-1918 }
+      - { name: hipper-portrait-1918, shows: "a portrait of Franz von Hipper" }
+      - { name: german-fleet-surrender-1918, shows: "German ships on the way into the Firth of Forth between the lines
+          of the Grand Fleet, 21 November 1918", "on": marker firth-of-forth-1918 }
+  the-last-surrender:
+    account: "After Lioma Lettow-Vorbeck goes back over the Rovuma into German East Africa on 28 September 1918. The
+      British expect him to go north to Tabora, but he turns west into Northern Rhodesia. Fife is attacked at the start
+      of November and holds. His advance party takes Kasama on 9 November, and the main force comes in on the 12th, a
+      day after the armistice in Europe. A last fight north of the town follows. On 13 November, on the road from Kasama
+      to the Chambezi, he learns of the armistice from the message of a captured British motorcyclist. The terms reach
+      him about midnight, and on the morning of 14 November he meets the British commissioner at the river and accepts
+      them. Van Deventer asks for unconditional surrender; Lettow-Vorbeck protests that the armistice speaks of
+      evacuation only, and gives way. On 25 November 1918, two weeks after the armistice, about 150 Europeans and 1,100
+      to 1,200 askari lay down their arms at Abercorn. Then the balance. The campaign was meant to draw British troops
+      away from Europe, and by one historian's judgement it did not. It cost Africans
+      most: men taken by force as carriers, food taken from the villages, famine, and dead porters and civilians whose
+      number is known only by estimates. End the story there, with no praise and no word on the later borders. The
+      change of the map: the last German force in the colonies is gone."
+    files:
+      - { file: ".references/gutenberg.org-cache-epub-51746-pg51746.txt.txt", read: "Part III, chapters VII to IX, On
+          German Soil Once More to The Armistice and Our Return Home: Lettow-Vorbeck" }
+      - { file: ".references/theses.gla.ac.uk-5195-1-2001AndersonPhD.txt", read: "the end of chapter 8, printed pages
+          316 to 319: Anderson" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-east-and-central-africa.txt",
+          read: "1918, and Themes, Personnel and Feeding the Forces: Samson" }
+      - { file: ".references/web.archive.org-web-2023id-https-encyclopedia.1914-1918-online.net-article-lettow-vorbeck-paul-von.txt",
+          read: "Military Campaign in Africa during the First World War: Michels" }
+      - { file: ".references/web.archive.org-ttps-encyclopedia.1914-1918-online.net-article-colonial-warfare-and-occupation-africa.txt",
+          read: "the parts on East Africa and on requisitioning and famine: Digre" }
+    passages: ["Lettow-Vorbeck, My Reminiscences of East Africa, Part III, ch. VII to IX"]
+    disputes:
+      - { claim: "070.71", how: "28 September, by his own book; Samson's 29 September in a note" }
+      - { claim: "070.73", how: "the advance party on 9 November and the main force on the 12th, which fits the book and
+          Anderson" }
+      - { claim: "070.74", how: "12 November, by Lettow-Vorbeck and Anderson; Samson's 13 November in a note" }
+      - { claim: "070.77", how: "about 150 Europeans and 1,100 to 1,200 askari, with well over 1,000 carriers; a note
+          gives the counts and their authors" }
+      - { claim: "070.78", how: "told as Lettow-Vorbeck's own account, with his book in a note" }
+      - { claim: "070.80", how: "told as doubt: tens of thousands of porters, by estimates; a note gives Samson's 95,000
+          of the British porters and Digre's at least 300,000 civilians in German East Africa, each as an estimate" }
+      - { claim: "070.81", how: "as the judgement of one historian, with Michels in a note" }
+    sources:
+      - "Paul von Lettow-Vorbeck, My Reminiscences of East Africa (1920), Part III, chapters VII to IX"
+      - "Ross Anderson, World War I in East Africa, 1916-1918, PhD thesis, University of Glasgow (2001), chapter 8"
+      - "Anne Samson, \"East and Central Africa\", 1914-1918-online"
+      - "Eckard Michels, \"Lettow-Vorbeck, Paul von\", 1914-1918-online"
+      - "Brian Digre, \"Colonial Warfare and Occupation (Africa)\", 1914-1918-online"
+    images:
+      - { name: abercorn-surrender, shows: "the surrender of the German force at Abercorn, 25 November 1918", "on":
+          marker abercorn-1918 }
+      - { name: chambezi-memorial, shows: "the memorial at the Chambezi where Lettow-Vorbeck heard of the armistice",
+          "on": marker chambezi-ferry }

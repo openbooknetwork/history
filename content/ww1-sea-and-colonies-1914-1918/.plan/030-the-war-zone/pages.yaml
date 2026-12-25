@@ -1,0 +1,110 @@
+- id: dogger-bank
+  title: "Dogger Bank"
+  date: "24 January 1915"
+  when: "1915-01-24"
+  tells: >-
+    Hipper takes three battlecruisers and the armoured cruiser Blücher out to the Dogger Bank against British fishing
+    boats and patrols. The British have read the German signals, and Beatty's five battlecruisers from Rosyth and
+    Tyrwhitt's ships from Harwich wait for him at dawn. Hipper turns for home and is chased to the south-east. Beatty's
+    flagship Lion is put out of action, his signals are misread, and his ships stop to finish the Blücher while the
+    three German battlecruisers get away.
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.12",
+    "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19"]
+  markers: [rosyth, harwich, wilhelmshaven, dogger-bank-battle]
+  battles:
+    - { id: dogger-bank-1915, phases: false }
+- id: the-war-zone-declared
+  title: "The War Zone"
+  date: "February – April 1915"
+  when: "1915-02-04"
+  until: "1915-04"
+  tells: >-
+    On 4 February Germany declares the waters around Great Britain and Ireland, with the whole English Channel, a war
+    zone: from 18 February its U-boats may sink every enemy merchant ship there, and neutral ships run a risk. The
+    United States protests, and the boats start on 22 February with orders to spare neutrals. They are few, but ships
+    are sunk week by week, neutral ones among them, and in March Britain answers by stopping all trade to and from
+    Germany. In a line: on 14 March the light cruiser Dresden, the last of Spee's squadron, is caught at the Chilean
+    island of Más a Tierra and scuttled.
+  rests_on: ["030.20", "030.21", "030.22", "030.23", "030.24", "030.25", "030.26", "030.27", "030.28", "030.29",
+    "030.30", "030.31", "030.32", "030.33", "030.34", "030.35", "030.36", "030.37"]
+  markers: [war-zone, english-channel, dieppe-1915, dover-strait-1915, shetland-islands]
+  battles: []
+- id: the-lusitania
+  title: "The Lusitania"
+  date: "7 May – September 1915"
+  when: "1915-05-07"
+  until: "1915-09-18"
+  tells: >-
+    On 7 May the submarine U-20 torpedoes the British liner Lusitania, on her way from New York to Liverpool, off the
+    Old Head of Kinsale in Ireland. She sinks in about 20 minutes with about 1,200 dead, about 128 of them Americans; a second
+    explosion and her cargo stay in dispute. Wilson sends Germany three notes, on 13 May, 9 June and 21 July. On 19
+    August the liner Arabic is sunk with Americans aboard, Germany promises to spare passenger liners, and on 18
+    September the U-boats are called back from the Channel and the waters west of Britain.
+  rests_on: ["030.38", "030.39", "030.40", "030.41", "030.42", "030.43", "030.44", "030.45", "030.46", "030.47",
+    "030.48", "030.49", "030.50", "030.51", "030.52", "030.53", "030.54", "030.55", "030.56", "030.57"]
+  markers: [lusitania-wreck, queenstown, liverpool]
+  battles: []
+- id: the-fort-at-garua
+  title: "The Fort at Garua"
+  date: "31 May – 29 June 1915"
+  when: "1915-05-31"
+  until: "1915-06-29"
+  tells: >-
+    After the failed attack of August 1914 the Germans under von Crailsheim have made Garua in northern Kamerun a strong
+    fort, and in April they raid Gurin in Nigeria. Cunliffe's British force from Nigeria and Brisset's French force
+    close in on Garua, dig trenches towards it and shell it with heavy guns. The African soldiers of the garrison refuse
+    to fight on, men try to get out to the south, many of them drown in the Benue, and on 10 June the fort surrenders.
+    Mora alone holds out in the north. The Allies push south and take Ngaundere on 28 to 29 June.
+  rests_on: ["030.58", "030.59", "030.60", "030.61", "030.62", "030.63", "030.64", "030.65", "030.66", "030.67",
+    "030.68", "030.70", "030.71"]
+  markers: [garua, gurin, mora, ngaundere]
+  battles:
+    - { id: second-garua-1915, phases: false }
+- id: south-west-africa-surrenders
+  title: "South West Africa Surrenders"
+  date: "1–9 July 1915"
+  when: "1915-07-01"
+  until: "1915-07-09"
+  tells: >-
+    Windhoek has fallen to Botha's South Africans in May, and the Germans under Franke have gone back north along the
+    railway. From 18 June Botha advances with his own force on the railway and the mounted columns of Brits and Myburgh
+    wide on its two sides. On 1 July he drives Ritter's rearguard from the hills at Otavi and Otavifontein. Myburgh
+    takes Tsumeb and Brits takes Namutoni behind the Germans, and at Khorab on 9 July the German force of South West
+    Africa surrenders.
+  rests_on: ["030.72", "030.73", "030.74", "030.75", "030.76", "030.77", "030.78", "030.79", "030.80", "030.81",
+    "030.82", "030.83", "030.84", "030.85", "030.86"]
+  markers: [waterberg, otavi, tsumeb, namutoni, khorab]
+  battles:
+    - { id: otavi-1915, phases: false }
+- id: the-konigsberg-destroyed
+  title: "The End of the Königsberg"
+  date: "6–11 July 1915"
+  when: "1915-07-06"
+  until: "1915-07-11"
+  tells: >-
+    The light cruiser Königsberg has been shut in the delta of the Rufiji in German East Africa since October 1914, too
+    far up its shallow channels for the British cruisers. Two monitors of shallow draught, the Severn and the Mersey, are
+    towed out from Malta, with aircraft on Mafia island to direct their fire. On 6 July they attack and have to break
+    off with the Mersey hit. On 11 July they come back, wreck the ship, and her crew blow her up. The Germans later save
+    her guns, and guns and crew fight on with Lettow-Vorbeck on land.
+  rests_on: ["030.87", "030.88", "030.89", "030.90", "030.91", "030.92", "030.93", "030.94", "030.95", "030.97",
+    "030.98", "030.111"]
+  markers: [rufiji-delta, mafia-island, dar-es-salaam]
+  battles:
+    - { id: rufiji-delta-1915, phases: false }
+- id: the-boats-of-lake-tanganyika
+  title: "The Boats of Lake Tanganyika"
+  date: "26 December 1915 – February 1916"
+  when: "1915-12-26"
+  until: "1916-02-09"
+  tells: >-
+    German armed steamers from Kigoma rule Lake Tanganyika, between German East Africa and the Belgian Congo. Two
+    British motor boats, the Mimi and the Toutou, are brought from the Thames by sea to Cape Town and then by railway,
+    by road through the bush and by river to the Belgian harbour of Lukuga. On 26 December they capture the gunboat
+    Kingani, and on 9 February 1916 the flotilla sinks the Hedwig von Wissmann. The large Graf von Götzen stays in
+    Kigoma, and the Germans have lost the lake.
+  rests_on: ["030.99", "030.100", "030.101", "030.102", "030.103", "030.104", "030.105", "030.106", "030.107",
+    "030.108", "030.109", "030.110", "030.112"]
+  markers: [elisabethville, fungurume, lukuga, kigoma]
+  battles:
+    - { id: lake-tanganyika-1915, phases: false }

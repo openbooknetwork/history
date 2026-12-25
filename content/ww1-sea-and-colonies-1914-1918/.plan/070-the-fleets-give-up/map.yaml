@@ -1,0 +1,288 @@
+# map.yaml: the cartographer and the map auditor read it. By page id.
+zeebrugge:
+  bbox: [1.0, 50.85, 3.9, 51.75]
+  zones: [britain-1914, france-1914, belgium-1914, neutral-1917, central-powers-occupied-1918-04]
+  routes:
+    - id: dover-patrol-1918-zeebrugge
+      family: britain
+      stations: [Dover, the Flanders Bight, Zeebrugge]
+      passage: "Newbolt, Naval Operations, vol. 5, ch. VII, \"The Expedition Sails\""
+      basis: reconstruction
+      why: "Newbolt has Keyes leave Dover in the Warwick at 4 p.m. and lead the main force by 5 p.m. The mole ships came
+        from the Swin in the Thames estuary and joined on the way: that leg is not drawn. He gives no track but a
+        passage through a gap in the Belgian barrage, some 15 miles from the mole. The line stays well off the coast and
+        comes to Zeebrugge from the north-west."
+    - id: blockships-1918-ostend
+      family: britain
+      stations: [the Flanders Bight, Ostend]
+      passage: "Newbolt, Naval Operations, vol. 5, ch. VII, \"The Expedition Sails\""
+      basis: reconstruction
+      why: "The two blockships for Ostend parted from the main force after the halt at the gap in the barrage, some 15
+        miles from the mole of Zeebrugge. The line leaves the first route there. It ends a little east of the harbour
+        entrance of Ostend, where both ran aground."
+  markers:
+    zeebrugge-1918:
+      name: Zeebrugge
+      what: "the mole and the mouth of the canal to Bruges, where the raid lands"
+      note: "Blockships sunk in the canal mouth, 23 April 1918"
+      basis: sourced
+    bruges-1918:
+      name: Bruges
+      what: "the inland port where the submarines are based, joined to the sea by the canal to Zeebrugge"
+      note: "Inland port of the submarines of Flanders"
+      basis: sourced
+    ostend-1918:
+      name: Ostend
+      what: "the second way to the sea, where the blockships run aground"
+      note: "Both blockships run aground, 23 April 1918"
+      basis: sourced
+    dover-1918:
+      name: Dover
+      what: "the base of the Dover Patrol, from which Keyes sails"
+      note: "Keyes sails on the afternoon of 22 April 1918"
+      basis: sourced
+  unmarked:
+    Flanders: "a region: the three marked ports of its coast and canal stand for it"
+szent-istvan:
+  bbox: [12.0, 39.6, 20.6, 45.4]
+  zones: [austria-hungary-1914, italy-1915, germany-1914, central-powers-occupied-1918-04]
+  routes:
+    - id: szent-istvan-1918-premuda
+      family: austria-hungary
+      stations: [Pola, Premuda]
+      passage: "Rauchensteiner, The First World War and the End of the Habsburg Monarchy, \"The Sinking of the Szent
+        István\"; Newbolt, Naval Operations, vol. 5, ch. VIII"
+      basis: reconstruction
+      why: "Rauchensteiner has the Szent István and the Tegetthoff leave Pola on the evening of 9 June, and Newbolt has
+        them off Premuda before dawn. Newbolt has them steer south through the islands of Dalmatia: the line between the
+        two places follows that. It ends at Premuda, since the attack went no further."
+  markers:
+    pola-1918:
+      name: Pola
+      what: "the main base of the Austro-Hungarian fleet, from which both groups sail"
+      note: "The battleships leave on 8 and 9 June 1918"
+      basis: sourced
+    premuda:
+      name: Premuda
+      what: "the island off which the Szent István sinks, about 44.20 N 14.45 E for the wreck by the ship's article"
+      note: "The Szent István sinks, 10 June 1918"
+      basis: sourced
+    otranto-barrage-1918:
+      name: Strait of Otranto
+      what: "the Allied barrage, the target the fleet does not reach, about 40.22 N 18.92 E by the barrage's article"
+      note: "The Allied barrage, never reached by the fleet"
+      basis: sourced
+lioma:
+  bbox: [35.2, -16.9, 38.4, -14.3]
+  zones: [portugal-1914, britain-1914]
+  routes:
+    - id: lettow-vorbeck-1918-lioma
+      family: germany
+      stations: [Numarroe, Regone, Lioma]
+      passage: "Van Deventer, dispatch, London Gazette 31069, the operations of 24 to 31 August 1918; Lettow-Vorbeck, My
+        Reminiscences of East Africa, Part III, ch. VI"
+      basis: reconstruction
+      why: "The dispatch gives the places and the days: Numarroe on 24 August, round Regone in the night of the 26th, on
+        the Lioma road on the 27th, the attack south of Lioma on the 30th. On the 31st it has the force five miles
+        south-east of Lioma, moving north-east, before it broke away to the north. So the line passes Regone and does
+        not enter it, bends round the east of Lioma and runs out a little way to the north. The paths between are
+        inferred."
+  markers:
+    lioma:
+      name: Lioma
+      what: "the place south of which the entrenched battalion is attacked, about 15.18 S 36.80 E by the battle's
+          article"
+      note: "Attack on the entrenched battalion, 30 August 1918"
+      basis: sourced
+    regone:
+      name: Regone
+      what: "the British depot that Lettow-Vorbeck finds too strongly held"
+      note: "British depot, passed by from 26 August 1918"
+      basis: sourced
+    numarroe:
+      name: Numarroe
+      what: "where the Germans drive back a British force"
+      note: "A British force is driven back, 24 August 1918"
+      basis: sourced
+  unmarked:
+    the Rovuma: "far north of the frame, named only as the way the force goes next"
+    Africa: "part of a colony's name"
+durazzo:
+  bbox: [17.0, 40.1, 20.6, 42.6]
+  zones: [austria-hungary-1914, italy-1915, central-powers-occupied-1918-10-02]
+  routes:
+    - id: paladini-1918-durazzo
+      family: italy
+      stations: [Brindisi, Durazzo]
+      passage: "Nelson, orders for the submarine chasers, October 1918, \"Plan of attack\"; Kelly, memorandum of 1
+        October 1918, paragraph 2"
+      basis: reconstruction
+      why: "Nelson has the Italian cruisers leave Brindisi for Durazzo, and both orders have them return there. The
+        firing run is planned from north-west to south-east, at about 12,000 metres from the port. The line of the
+        crossing is inferred, and it stops off the port."
+    - id: kelly-1918-durazzo
+      family: britain
+      stations: [Brindisi, Durazzo]
+      passage: "Kelly, memorandum of 1 October 1918, paragraphs 3 to 5; Sims, The Victory at Sea, ch. VI"
+      basis: reconstruction
+      why: "Sims has all the ships gather at Brindisi, and Kelly's order has his light cruisers shape course for
+        Brindisi after the run. Sims has them come down on the port from the north to take the place of the Italians.
+        The line of the crossing is inferred: it runs a little north of the Italian one and stops off the port."
+  markers:
+    durazzo-1918:
+      name: Durazzo
+      what: "the Austro-Hungarian port in Albania that the fleet shells"
+      note: "Austro-Hungarian port, shelled on 2 October 1918"
+      basis: sourced
+    brindisi-1918:
+      name: Brindisi
+      what: "the Italian port where the Allied ships gather and to which the Weymouth is brought back"
+      note: "Base of the attack; the Weymouth is brought back here"
+      basis: sourced
+  unmarked:
+    Cattaro: "named only as the base the covering force watches; nothing happens there"
+    the Balkans: "a region, named for the armies that Durazzo supplies"
+submarines-recalled:
+  bbox: [-11.0, 35.0, 21.0, 61.5]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, neutral-1917, austria-hungary-1914, italy-1915,
+    portugal-1914, central-powers-occupied-1918-10-21]
+  routes:
+    - id: german-submarines-1918-adriatic
+      family: germany
+      stations: [Pola, Cattaro, the Strait of Otranto, Gibraltar]
+      passage: "Scheer, Germany's High Sea Fleet, ch. XVIII; Newbolt, Naval Operations, vol. 5, ch. XI, \"Armistice with
+        Austria\""
+      basis: reconstruction
+      why: "Scheer has the boats of Pola and Cattaro start for home on 28 October. Newbolt has them pass the barrage at
+        Otranto and the patrols at Gibraltar. The track across the Mediterranean is inferred, and boats of both bases
+        share one line. It ends at Gibraltar: no source read gives the way from there to Germany."
+  markers:
+    north-sea-mine-barrage:
+      name: North Sea mine barrage
+      what: "the mine barrage between Orkney and Norway: put the marker in the middle of the line between the two"
+      note: "Last mines of the barrage laid on 26 October 1918"
+      basis: reconstruction
+      why: "Belknap and the article have the barrage run from Orkney to Norway, and the marker stands for the whole of
+          it."
+    flanders-bases-1918:
+      name: Zeebrugge
+      what: "the bases of Flanders, Zeebrugge, Ostend and Bruges, shown by one marker"
+      note: "Bases of Flanders, given up at the start of October 1918"
+      basis: sourced
+    pola-u-boats-1918:
+      name: Pola
+      what: "a base of the German submarines in the Adriatic"
+      note: "The German submarines start for home, 28 October 1918"
+      basis: sourced
+    cattaro-u-boats-1918:
+      name: Cattaro
+      what: "a base of the German submarines in the Adriatic"
+      note: "Second German submarine base in the Adriatic"
+      basis: sourced
+    gibraltar-1918:
+      name: Gibraltar
+      what: "the way out of the Mediterranean that the boats have to pass"
+      note: "The way home for the boats from the Adriatic"
+      basis: sourced
+  unmarked:
+    Orkney: "one end of the barrage, which has a marker of its own"
+    Flanders: "shown by the marker of its bases at Zeebrugge"
+    the Adriatic: "a sea, shown by the markers of Pola and Cattaro"
+the-fleet-refuses:
+  bbox: [-4.5, 52.6, 11.6, 58.0]
+  zones: [germany-1914, britain-1914, neutral-1917, france-1914, belgium-1914, austria-hungary-1914, italy-1915,
+    central-powers-occupied-1918-10-21]
+  routes:
+    - id: third-squadron-1918-kiel
+      family: germany
+      stations: [Schillig Roads, Kiel]
+      passage: "Newbolt, Naval Operations, vol. 5, ch. XII, \"The German Plan\"; Scheer, Germany's High Sea Fleet, ch.
+        XVIII"
+      basis: reconstruction
+      why: "Newbolt has the 3rd Squadron sent to the Baltic and Scheer has it reach Kiel by 1 November. Neither gives
+        the way. Draw the short one, through the mouth of the Elbe and the canal to Kiel."
+    - id: german-fleet-1918-firth-of-forth
+      family: germany
+      stations: [Heligoland Bight, the Firth of Forth]
+      passage: "Newbolt, Naval Operations, vol. 5, \"German Ships Interned\" and \"The Surrender\""
+      basis: reconstruction
+      why: "Newbolt has the ships pass the Heligoland Bight, stand rather more than 100 miles from May Island at
+        midnight on the 20th, and be led into the Firth of Forth on the 21st. He does not name the harbour they left, so
+        the line starts in the Bight. The track between is inferred."
+  markers:
+    schillig-roads:
+      name: Schillig Roads
+      what: "the outer roads of Wilhelmshaven, where the fleet gathers and the crews refuse"
+      note: "Crews refuse to sail, night of 29 to 30 October 1918"
+      basis: sourced
+      rank: 2
+    wilhelmshaven-1918:
+      name: Wilhelmshaven
+      what: "the base of the High Seas Fleet, where arrested men are held"
+      note: "Base of the fleet, where arrested men are held"
+      basis: sourced
+      rank: 1
+    kiel-1918:
+      name: Kiel
+      what: "the port where the mutiny becomes a rising"
+      note: "Shots at a march on 3 November 1918"
+      basis: sourced
+    firth-of-forth-1918:
+      name: Firth of Forth
+      what: "where the Grand Fleet leads the German ships in"
+      note: "The German ships are led in, 21 November 1918"
+      basis: sourced
+  unmarked:
+    Scapa Flow: "named only as where the ships go next, after the page ends"
+    Berlin: "the rising is told there in a clause"
+    Hamburg: "the rising is told there in a clause"
+the-last-surrender:
+  bbox: [29.3, -13.0, 37.6, -7.4]
+  zones: [germany-1914, allies-occupied-1917-11, britain-1914, belgium-1914, portugal-1914]
+  routes:
+    - id: lettow-vorbeck-1918-abercorn
+      family: germany
+      stations: [the Rovuma, Fife, Kasama, the Chambezi, Kasama, Abercorn]
+      passage: "Lettow-Vorbeck, My Reminiscences of East Africa, Part III, ch. VII to IX"
+      basis: reconstruction
+      why: "The book gives each place and its day: the Rovuma on 28 September, Fife on 1 November, Kasama on the 12th,
+        the Chambezi on the 13th and the 14th, and back through Kasama to Abercorn on the 25th. Between the Rovuma and
+        Fife it gives, in this order, Ssongea passed on the west on 4 October, Pangire on the 14th, Ubena, and Mbozi at
+        the end of the
+        month: the line bends north round Lake Nyassa through these. From Fife to Kasama it runs by the Kajambi mission.
+        The paths between the places are inferred."
+  markers:
+    rovuma-crossing-1918:
+      name: Rovuma
+      what: "where the force goes back into German East Africa"
+      note: "Back over the river, 28 September 1918"
+      basis: reconstruction
+      why: "The book names no ford. It has the force come down from the Luscheringo valley and then march towards
+        Ssongea, so the crossing is put on the river south of that town."
+    fife:
+      name: Fife
+      what: "the British post in Northern Rhodesia that holds"
+      note: "The British post holds, 1 to 2 November 1918"
+      basis: sourced
+    kasama:
+      name: Kasama
+      what: "the supply centre the Germans take"
+      note: "Taken by the advance party, 9 November 1918"
+      basis: sourced
+    chambezi-ferry:
+      name: Chambezi
+      what: "the river crossing where Lettow-Vorbeck accepts the terms"
+      note: "Lettow-Vorbeck accepts the terms, 14 November 1918"
+      basis: reconstruction
+      why: "The book has the ferry and a rubber factory at the river, on the road south from Kasama, and gives no nearer
+        place. The marker stands where that road meets the river."
+    abercorn-1918:
+      name: Abercorn
+      what: "where the force lays down its arms"
+      note: "The force lays down its arms, 25 November 1918"
+      basis: sourced
+  unmarked:
+    Tabora: "named only as where the British expect the force to go"
+    Lioma: "south of the frame, and told on an earlier page"
+    Europe: "named only for the armistice"
+    Africa: "part of a colony's name"

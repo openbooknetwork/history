@@ -1,0 +1,29 @@
+lnglat: [13.4, 9.3]
+name: "Second Battle of Garua"
+date: "31 May – 10 June 1915"
+result: "Allied victory: the fort surrenders"
+source: https://en.wikipedia.org/wiki/Second_Battle_of_Garua
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+images: [garua-german-trenches]
+sides:
+  - name: "Allies"
+    color: britain
+    commanders: ["Frederick Hugh Cunliffe"]
+    forces:
+      - name: "Nigerian Regiment"
+        color: britain
+        commanders: []
+        strength: "Eight companies of infantry and one of mounted infantry*"
+      - name: "French column"
+        color: france
+        commanders: ["Colonel Brisset"]
+        strength: "Three companies of infantry and a squadron of cavalry*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Captain von Crailsheim"]
+    strength: "About 40 Germans and 500 Africans*"
+    casualties: "37 Germans and 212 Africans taken prisoner, and 50 to 80 drowned*"

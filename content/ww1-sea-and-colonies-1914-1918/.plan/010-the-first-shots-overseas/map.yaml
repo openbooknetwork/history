@@ -1,0 +1,253 @@
+# map.yaml of section 010: the cartographer and the map auditor read it. A coordinate after "about" places a marker
+# for the checks and is no claim of a source.
+war-at-sea-begins:
+  bbox: [-20, -36, 172, 63]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, portugal-1914, russia-1914, japan-1914, usa-1914,
+    austria-hungary-1914, italy-1914, neutral-1914]
+  routes: []
+  markers:
+    scapa-flow-aug-1914:
+      name: "Scapa Flow"
+      what: "the northern base, from which the Grand Fleet sails, about 58.90 N 3.05 W"
+      note: "The Grand Fleet puts to sea, 8:30 a.m., 4 August 1914"
+      basis: sourced
+      rank: 3
+    wilhelmshaven-aug-1914:
+      name: "Wilhelmshaven"
+      what: "the chief North Sea base of the High Seas Fleet, on the Jade, about 53.52 N 8.14 E"
+      note: "The High Seas Fleet lies ready in the Jade, 4 August 1914"
+      basis: sourced
+      rank: 2
+    dover-strait-aug-1914:
+      name: "Strait of Dover"
+      what: "the southern way out of the North Sea, about 51.00 N 1.45 E"
+      note: "The southern exit, held by the Dover Patrol, August 1914"
+      basis: sourced
+      rank: 1
+    kamina-station-aug-1914:
+      name: "Kamina"
+      what: "the wireless station in Togoland that spoke with Nauen near Berlin, about 7.47 N 1.13 E"
+      note: "Wireless station in touch with Germany, August 1914"
+      basis: sourced
+    dar-es-salaam-aug-1914:
+      name: "Dar es Salaam"
+      what: "the port of German East Africa that the Königsberg left, about 6.82 S 39.29 E"
+      note: "The light cruiser Königsberg has left, 31 July 1914"
+      basis: sourced
+    tsingtao-aug-1914:
+      name: "Tsingtao"
+      what: "the German base in China, the most important station overseas, about 36.07 N 120.32 E"
+      note: "The most important German base overseas, August 1914"
+      basis: sourced
+    spee-ponape-aug-1914:
+      name: "Ponape"
+      what: "where Spee lies with the Scharnhorst and the Gneisenau, about 6.96 N 158.21 E"
+      note: "Spee waits here with two armoured cruisers, 4 August 1914"
+      basis: sourced
+  unmarked:
+    Orkney: "the northern exit runs between it and Norway; Scapa Flow marks it"
+    Norway: "the far side of the northern exit, named in passing"
+    Harwich: "marked on the page of Heligoland Bight"
+    the Jade: "Wilhelmshaven stands on it"
+    Kiel: "a base named in a list"
+    Cuxhaven: "a base named in a list"
+    Togoland: "a German zone, with Kamina marked in it"
+    Kamerun: "a German zone"
+    German South West Africa: "a German zone"
+    German East Africa: "a German zone, with Dar es Salaam marked in it"
+    German New Guinea: "a German zone"
+    German Samoa: "it lies at 172 degrees west, off the frame, and the map cannot cross the 180th meridian"
+    Windhoek: "a wireless station named in a list"
+    Yap: "a wireless station named in a list"
+    Nauru: "a wireless station named in a list"
+    Apia: "a wireless station named in a list; Samoa is off the frame"
+    the North Sea: "a sea the frame shows, between the three marked places"
+    the Strait of Dover: "marked, as Strait of Dover"
+    the German Bight: "the corner of the North Sea off Wilhelmshaven"
+    Africa: "a continent the frame shows"
+    the Pacific: "an ocean the frame shows"
+    Samoa: "off the frame, as German Samoa"
+    Berlin: "named only to place Nauen"
+    Scotland: "the coast by Scapa Flow"
+    Nauen: "named as the far end of Kamina's link"
+togoland-falls:
+  bbox: [-0.6, 5.9, 2.4, 8.3]
+  zones: [germany-1914, britain-1914, france-1914]
+  routes:
+    - id: bryant-1914-kamina
+      family: britain
+      stations: ["Lomé", "Agbeluvoe", "the Khra", "Kamina"]
+      passage: "Corbett, Naval Operations, vol. 1, ch. IX (pp. 131-132); Wikipedia, Togoland campaign, Advance to Kamina; claims 010.19, 010.21, 010.22, 010.23"
+      basis: sourced
+      why: "Corbett has the column follow the one railway and road inland. The line follows the railway."
+    - id: kete-krachi-column-1914-kamina
+      family: britain
+      stations: ["Kete Krachi", "Kamina"]
+      passage: "Corbett, vol. 1, ch. IX (p. 132); Wikipedia, Togoland campaign, Capture of Lomé and Battle of Khra; claim 010.21"
+      basis: reconstruction
+      why: "The sources give the start, the aim and the direction from the west. The road between them is inferred, and the line is drawn straight."
+    - id: french-1914-dahomey-kamina
+      family: france
+      stations: ["Dahomey", "Kamina"]
+      passage: "Corbett, vol. 1, ch. IX (p. 132); Wikipedia, Togoland campaign, Capture of Lomé (the column of Maroix from Tchetti); claims 010.20, 010.21"
+      basis: reconstruction
+      why: "Corbett has a French column close on Kamina from Dahomey, and the article starts it at Tchetti, north-east of Kamina, about 7.82 N 1.67 E. The line runs straight from there, and the start has no marker."
+  markers:
+    lome-aug-1914: { name: "Lomé", what: "the capital and port, given up on 7 August; the main force lands on 12 August, about 6.13 N 1.22 E", note: "Given up on 7 August 1914; Bryant lands on the 12th", basis: sourced }
+    agbeluvoe-aug-1914: { name: "Agbeluvoe", what: "a railway station where a German party sent by train is beaten, about 6.66 N 1.17 E", note: "Germans sent by train are beaten, mid-August 1914", basis: sourced }
+    khra-aug-1914: { name: "the Khra", what: "the river where the Germans dig in, at the broken railway bridge, 25 miles short of Kamina, about 7.17 N 1.17 E; the battle card stands here", note: "The Germans hold the north bank, about 22 August 1914", basis: reconstruction, why: "Corbett gives 25 miles short of Kamina, and the article the railway bridge: the marker stands where the two meet." }
+    kamina-aug-1914: { name: "Kamina", what: "the wireless station, blown up by the Germans, about 7.47 N 1.13 E", note: "Station blown up in the night of 24 to 25 August 1914", basis: sourced }
+    kete-krachi-aug-1914: { name: "Kete Krachi", what: "the start of the British column from the west, about 7.79 N 0.05 W", note: "A British column sets out from here, August 1914", basis: sourced }
+  unmarked:
+    South America: "named as one end of Kamina's links"
+    the Gold Coast: "a British zone"
+    Dahomey: "a French zone"
+    Togblekove: "one of two places given for the first British shot, named in passing"
+    Nuatja: "the other place given for the first British shot, for a note"
+heligoland-bight:
+  bbox: [0.6, 51.5, 10.2, 55.6]
+  zones: [germany-1914, britain-1914, neutral-1914, belgium-1914, france-1914,
+    central-powers-occupied-1914-08, austria-hungary-1914]
+  routes:
+    - id: harwich-force-1914-heligoland-bight
+      family: britain
+      stations: ["Harwich", "Dogger Bank", "Horns Reef", "the Heligoland Bight"]
+      passage: "Corbett, vol. 1, ch. VII (pp. 100-104); claims 010.32, 010.33, 010.35"
+      basis: reconstruction
+      why: "Corbett gives the plan: to the south-east of the Dogger Bank, by 4 a.m. to 25 miles south-west of the Horns Reef light vessel, then south to 12 miles west of Heligoland by 8 a.m. The line passes those points, not the bank and the reef themselves. The turns of the fight are not drawn."
+    - id: beatty-1914-heligoland-bight
+      family: britain
+      stations: ["the North Sea", "the Heligoland Bight"]
+      passage: "Corbett, vol. 1, ch. VII (from line 5616 of the file); claim 010.38"
+      basis: reconstruction
+      why: "Corbett has Beatty some forty miles to the west-north-west when he turns in at 11:30 a.m. The line starts at that distance from the battle and shows the run in alone."
+    - id: german-cruisers-1914-heligoland-bight
+      family: germany
+      stations: ["the Jade", "the Heligoland Bight"]
+      passage: "Wikipedia, Battle of Heligoland Bight (1914), the cruisers ordered out; Scheer, Germany's High Sea Fleet, The Heligoland Bight Engagement; claim 010.37"
+      basis: reconstruction
+      why: "The sources give the start and the place of the fight, west of Heligoland. One line stands for cruisers that came out one by one."
+    - id: mainz-1914-heligoland-bight
+      family: germany
+      stations: ["the Ems", "the Heligoland Bight"]
+      passage: "Wikipedia, Battle of Heligoland Bight (1914), the cruisers ordered out; Corbett, vol. 1, ch. VII; claims 010.37, 010.39"
+      basis: reconstruction
+      why: "The article has the Mainz lie on the Ems, and Corbett has it meet the British west of Heligoland. The course is inferred."
+  markers:
+    heligoland-aug-1914: { name: "Heligoland", what: "the German island whose guns see nothing in the mist, about 54.18 N 7.89 E", note: "The island's guns see nothing in the mist, 28 August 1914", basis: sourced }
+    harwich-aug-1914: { name: "Harwich", what: "the base of Tyrwhitt's destroyers and Keyes's submarines, about 51.95 N 1.28 E", note: "Base of Tyrwhitt's destroyers and Keyes's submarines", basis: sourced }
+    jade-aug-1914: { name: "the Jade", what: "the bay of Wilhelmshaven, where low water keeps the big ships in, about 53.60 N 8.15 E", note: "Low water keeps the big ships in, 28 August 1914", basis: sourced }
+    ems-aug-1914: { name: "the Ems", what: "the river mouth from which the light cruiser Mainz comes, about 53.50 N 6.90 E", note: "The light cruiser Mainz comes out, 28 August 1914", basis: sourced }
+  unmarked:
+    Wilhelmshaven: "the port on the Jade, which is marked"
+    the German Bight: "the waters the frame shows round Heligoland"
+    the Heligoland Bight: "the battle card stands in it"
+garua-holds:
+  bbox: [7.2, 3.2, 16.2, 11.8]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, portugal-1914, neutral-1914,
+    allies-occupied-1914-08]
+  routes:
+    - id: yola-column-1914-garua
+      family: britain
+      stations: ["Yola", "Tepe", "Garua"]
+      passage: "Njung, Soldiers of their Own, The Yola and Maiduguri Columns (pp. 174-175); claims 010.50, 010.52, 010.54"
+      basis: sourced
+      why: "Njung gives the three places. The way back by Tepe to Yola is the same line, so it is not drawn twice."
+  markers:
+    garua-aug-1914: { name: "Garua", what: "the town with five German forts; the battle card stands here, about 9.30 N 13.40 E", note: "Attack beaten off, night of 30 to 31 August 1914", basis: sourced }
+    tepe-aug-1914: { name: "Tepe", what: "the German border post taken on the way, about 9.45 N 13.05 E", note: "Taken by the Yola column, 25 August 1914", basis: reconstruction, why: "The names have a village near the border with Nigeria, and the sources put it between Yola and Garua. The exact spot is inferred." }
+    yola-aug-1914: { name: "Yola", what: "the Nigerian town the column starts from and falls back to, about 9.21 N 12.48 E", note: "The column starts here and falls back here, August 1914", basis: sourced }
+    mora-aug-1914: { name: "Mora", what: "the mountain in the far north where a second Nigerian column fails, about 11.05 N 14.14 E", note: "A second column is thrown back, 27 August 1914", basis: sourced }
+    duala-sep-1914: { name: "Duala", what: "the chief port, about 4.05 N 9.70 E", note: "Surrenders to a force from the sea, 27 September 1914", basis: sourced }
+  unmarked:
+    Nsanakang: "the third column's defeat, told in a clause"
+    the Cross River: "named only to place Nsanakang"
+    Nigeria: "a British zone"
+bita-paka:
+  bbox: [151.95, -4.62, 152.6, -4.05]
+  zones: [germany-1914]
+  routes:
+    - id: australians-1914-bita-paka
+      family: britain
+      stations: ["Kabakaul", "Bita Paka"]
+      passage: "Corbett, vol. 1, ch. XXI (pp. 284-285); Heness, A hundred years on, Australian War Memorial; claims 010.70, 010.71"
+      basis: sourced
+      why: "Both give the start, the end and the one road, about seven kilometres long. The ways round through the bush are not drawn."
+    - id: australians-1914-toma
+      family: britain
+      stations: ["Herbertshöhe", "Toma"]
+      passage: "Corbett, vol. 1, ch. XXI (p. 285): the advance of 14 September; claim 010.77"
+      basis: reconstruction
+      why: "Corbett names the ridge between Herbertshöhe and Toma, and has the troops draw near before a flag of truce meets them. The start at Herbertshöhe is inferred from that ridge. The line stops short of Toma."
+  markers:
+    bita-paka-sep-1914: { name: "Bita Paka", what: "the wireless station, about 4.42 S 152.33 E; the battle card stands on the road before it", note: "Wireless station taken, evening of 11 September 1914", basis: sourced }
+    kabakaul-sep-1914: { name: "Kabakaul", what: "the landing place at the foot of the road, about 4.36 S 152.35 E", note: "The party for Bita Paka lands, 11 September 1914", basis: sourced }
+    herbertshohe-sep-1914: { name: "Herbertshöhe", what: "the landing place of the other party, about 4.35 S 152.27 E", note: "A second party lands, 11 September 1914", basis: sourced }
+    rabaul-sep-1914: { name: "Rabaul", what: "the chief town on the harbour, about 4.20 S 152.17 E", note: "The Australian ships arrive, dawn of 11 September 1914", basis: sourced }
+    toma-sep-1914: { name: "Toma", what: "where Governor Haber has withdrawn, about 4.45 S 152.16 E", note: "Governor Haber offers to treat, 14 September 1914", basis: reconstruction, why: "Corbett has it ten miles inland, behind a ridge from Herbertshöhe. The spot is placed from that." }
+  unmarked:
+    the Pacific: "an ocean, named in passing"
+    New Britain: "the island the whole frame shows"
+    Apia: "it lies at 172 degrees west, far off the frame; Samoa is told in the text alone"
+    German Samoa: "far off the frame, told in the text alone"
+    Samoa: "far off the frame, told in the text alone"
+zanzibar:
+  bbox: [38.2, -8.4, 40.6, -5.5]
+  zones: [germany-1914, britain-1914]
+  routes:
+    - id: konigsberg-1914-zanzibar
+      family: germany
+      stations: ["the Rufiji", "the South Channel", "Zanzibar"]
+      passage: "Wikipedia, Battle of Zanzibar, Background and Battle; Corbett, vol. 1, ch. XXII (pp. 295-296); claims 010.82, 010.83, 010.84"
+      basis: reconstruction
+      why: "The article gives the start in the delta, and Corbett the South Channel and the opening range of about 9,000 yards. The track along the coast is inferred. It stops short of the harbour, since the Königsberg fired from outside. The way back is not drawn."
+  markers:
+    zanzibar-sep-1914: { name: "Zanzibar", what: "the town off which the Pegasus lies; the battle card stands on its harbour, about 6.16 S 39.19 E", note: "The Pegasus is sunk off the town, 20 September 1914", basis: sourced }
+    rufiji-sep-1914: { name: "the Rufiji", what: "the river delta where the Königsberg hides, about 7.80 S 39.35 E", note: "The Königsberg sails from the delta, 19 September 1914", basis: sourced }
+    dar-es-salaam-sep-1914: { name: "Dar es Salaam", what: "the home port the Königsberg has lost, about 6.82 S 39.29 E", note: "The entrance is blocked since August 1914", basis: sourced }
+  unmarked:
+    the South Channel: "a station of the route, close to Zanzibar"
+three-cruisers:
+  bbox: [0.6, 50.9, 5.8, 53.4]
+  zones: [britain-1914, neutral-1914, belgium-1914, france-1914, germany-1914, central-powers-occupied-1914-09]
+  routes:
+    - id: flora-1914-ijmuiden
+      family: neutral
+      stations: ["the Broad Fourteens", "IJmuiden"]
+      passage: "Corbett, vol. 1, ch. XII (pp. 176-177); claim 010.95"
+      basis: sourced
+      why: "Corbett gives the place of the sinking and the port the Flora hurried to. The line between them is straight."
+  markers:
+    broad-fourteens-sep-1914: { name: "the Broad Fourteens", what: "the patrol ground off the Dutch coast; the battle card stands at the place of the wireless call, 52 degrees 18 minutes north, 3 degrees 41 minutes east, so the marker stands a little north of it, about 52.50 N 3.75 E", note: "Three old cruisers patrol here alone, September 1914", basis: reconstruction, why: "Corbett gives the ground between a German minefield and the Dutch coast. The spot in it is chosen near the card." }
+    harwich-sep-1914: { name: "Harwich", what: "the port the destroyers have gone back to in the storm, about 51.95 N 1.28 E", note: "The destroyers are sent back here by the storm", basis: sourced }
+    ijmuiden-sep-1914: { name: "IJmuiden", what: "the Dutch port where the Flora lands 286 men, about 52.46 N 4.58 E", note: "The Dutch steamer Flora lands 286 men, 22 September 1914", basis: sourced }
+    ostend-sep-1914: { name: "Ostend", what: "where the U-9 had been sent to attack British transports, about 51.23 N 2.92 E", note: "The U-9 was sent against the transports here", basis: sourced }
+  unmarked:
+    Lowestoft: "the home port of two trawlers, named in passing"
+sandfontein:
+  bbox: [16.4, -29.7, 19.7, -27.9]
+  zones: [germany-1914, britain-1914, allies-occupied-1914-09]
+  routes:
+    - id: lukin-1914-sandfontein
+      family: britain
+      stations: ["Port Nolloth", "Raman's Drift", "Sandfontein"]
+      passage: "Garcia, A Manoeuvre Warfare Analysis (pp. 97-100); Ploeger, The Action at Sandfontein, 1 and 2; Stapleton, Union of South Africa; claims 010.98, 010.100, 010.103"
+      basis: reconstruction
+      why: "The three stations are in the sources, with the railway to Steinkopf between the first two. The line passes Steinkopf, about 29.26 S 17.73 E, with no marker, and runs straight between the points."
+    - id: heydebreck-1914-sandfontein
+      family: germany
+      stations: ["Warmbad", "Sandfontein"]
+      passage: "Ploeger, The Action at Sandfontein, 2 (the night of 25 to 26 September); claim 010.102"
+      basis: reconstruction
+      why: "Ploeger has the force march south from Warmbad by two roads. One line stands for both, along the main road."
+  markers:
+    sandfontein-sep-1914: { name: "Sandfontein", what: "the wells and the rocky hill beside them; the battle card stands here, about 28.68 S 18.52 E", note: "The South Africans surrender, evening of 26 September 1914", basis: sourced, rank: 3 }
+    ramans-drift-sep-1914: { name: "Raman's Drift", what: "the crossing of the Orange River, with Lukin's headquarters, about 28.89 S 18.23 E", note: "Crossing of the Orange River, taken by 14 September 1914", basis: sourced, rank: 2 }
+    warmbad-sep-1914: { name: "Warmbad", what: "where Heydebreck gathers his troops, about 28.45 S 18.73 E", note: "Heydebreck gathers his troops, September 1914", basis: sourced, rank: 1 }
+    port-nolloth-sep-1914: { name: "Port Nolloth", what: "where Lukin's force lands from 31 August, about 29.25 S 16.87 E", note: "Lukin's force lands from 31 August 1914", basis: sourced }
+  unmarked:
+    Lüderitz: "taken by another force, off the frame to the north-west: a frame that held it would press Sandfontein, Raman's Drift and Warmbad onto each other"
+    Upington: "where Maritz does not move, off the frame to the east, for the same reason"
+    Africa: "a continent, named in passing"
+    the Orange River: "the frontier; Raman's Drift marks its crossing"
+    Houms Drift: "another crossing, named in passing"

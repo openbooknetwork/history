@@ -1,0 +1,203 @@
+# No marker of this file is shared with a page of another `when`, so each may carry its note.
+the-emden-at-penang:
+  bbox: [68.0, -9.5, 104.0, 18.0]
+  zones: [britain-1914, neutral-1914, france-1914, portugal-1914, russia-1914]
+  routes:
+    - id: emden-1914-penang
+      family: germany
+      stations: [Madras, the Maldives, Diego Garcia, Penang]
+      passage: "Corbett, Naval Operations, vol. 1, ch. XXIV, pp. 332 to 338"
+      basis: reconstruction
+      why: "Corbett gives each station and its days. The line between them is inferred: south round Ceylon to the
+        Maldives, then the Chagos Archipelago, back north past the Maldives, and east by the Nicobars to Penang."
+  markers:
+    penang: { name: Penang, what: "the harbour where the Emden sank the Zhemchug", note: "The Emden sinks two warships, 28 October 1914", basis: sourced }
+    madras: { name: Madras, what: "where the Emden set two oil tanks on fire", note: "The Emden shells the oil tanks, 22 September 1914", basis: sourced }
+    maldives: { name: the Maldives, what: "Felidu Atoll, where the Emden coaled", note: "The Emden takes coal, 28 September to 1 October 1914", basis: sourced }
+    diego-garcia: { name: Diego Garcia, what: "where the Emden coaled and cleaned its hull, 9 to 10 October", note: "The Emden takes coal, 9 and 10 October 1914", basis: sourced }
+  unmarked:
+    the Indian Ocean: "The sea of the whole frame."
+    the Bay of Bengal: "The sea between Madras and Penang."
+    Pagan Island: "Where the Emden left the squadron in August. It lies far east of the frame, in the Marianas."
+    Felidu Atoll: "The marker of the Maldives stands on it."
+    the Chagos Archipelago: "The marker of Diego Garcia stands in it."
+the-fall-of-tsingtao:
+  bbox: [119.4, 35.6, 121.8, 38.0]
+  zones: [germany-1914, neutral-1914]
+  routes:
+    - id: japanese-army-1914-lungkow
+      family: japan
+      stations: [Lungkow, Tsingtao]
+      passage: "Corbett, Naval Operations, vol. 1, ch. XXVI, p. 385"
+      basis: reconstruction
+      why: "Corbett has the first landing north of Tsingtao and the march south across the peninsula by the railway at
+        Kiao-chau, west of the bay. The article names Lungkow. The road between is inferred."
+    - id: japanese-army-1914-laoshan-bay
+      family: japan
+      stations: [Laoshan Bay, Prinz Heinrich Berg, Tsingtao]
+      passage: "Corbett, Naval Operations, vol. 1, ch. XXVI, p. 385"
+      basis: reconstruction
+      why: "Corbett gives the landing of 18 September about fifteen miles north-east of the defences, the hill taken
+        next and the fall of the town. The line between them is inferred."
+  markers:
+    tsingtao: { name: Tsingtao, what: "the German naval base, under its card", note: "The garrison surrenders, 7 November 1914", basis: sourced, rank: 2 }
+    prinz-heinrich-berg: { name: Prinz Heinrich Berg, what: "the hill from which the siege guns were directed", note: "The Japanese direct their siege guns from here", basis: reconstruction, why: "Corbett puts the hill on the right of the German advanced positions, overlooking the whole place. No source gives its coordinates.", rank: 1 }
+    lungkow: { name: Lungkow, what: "the first landing", note: "The Japanese land, 2 September 1914", basis: sourced }
+    laoshan-bay: { name: Laoshan Bay, what: "the second landing, north-east of the defences", note: "The rest of the army lands, 18 September 1914", basis: sourced }
+  unmarked:
+    the Pacific: "Where Spee's ships are, far outside the frame."
+coronel:
+  bbox: [-153.0, -45.0, -69.0, -10.0]
+  zones: [france-1914, neutral-1914, britain-1914, usa-1914, mexico-1914]
+  routes:
+    - id: spee-1914-coronel
+      family: germany
+      stations: [Papeete, Easter Island, Más Afuera, Valparaíso, Coronel]
+      passage: "Corbett, Naval Operations, vol. 1, ch. XXII, p. 300, and ch. XXV, pp. 345 to 346"
+      basis: reconstruction
+      why: "Corbett gives the stations and their days. Spee went from Papeete by the Marquesas, which the line may pass
+        on the north. He did not enter Valparaíso: at noon on 30 October he was fifty miles west of it."
+  markers:
+    papeete: { name: Papeete, what: "the capital of French Tahiti, shelled by Spee", note: "Spee shells the town, 22 September 1914", basis: sourced }
+    easter-island: { name: Easter Island, what: "where Spee gathered five cruisers", note: "Spee gathers his cruisers, 12 to 18 October 1914", basis: sourced }
+    mas-afuera: { name: Más Afuera, what: "Spee's next halt", note: "Spee's squadron here, 27 October 1914", basis: sourced, rank: 1 }
+    valparaiso: { name: Valparaíso, what: "Spee waited out of sight to the west of it", note: "Spee is fifty miles west of here, 30 October 1914", basis: sourced, rank: 2 }
+    coronel: { name: Coronel, what: "the port off which the squadrons met", note: "The squadrons meet at sea west of here, 1 November 1914", basis: sourced, rank: 3 }
+  unmarked:
+    the Pacific: "The sea of the whole frame."
+    Tahiti: "The marker of Papeete stands on it."
+    the Juan Fernández Islands: "Más Afuera is one of them."
+    Chile: "The land of the zone neutral-1914."
+the-north-sea-closed:
+  bbox: [-10.5, 50.6, 8.5, 59.9]
+  zones: [britain-1914, neutral-1914, germany-1914, france-1914, belgium-1914, central-powers-occupied-1914-11, austria-hungary-1914, italy-1914]
+  routes:
+    - id: neutral-ships-1914-north-sea
+      family: neutral
+      stations: [the Strait of Dover, the Farne Islands, Lindesnes]
+      passage: "The Admiralty's declaration of 2 November 1914, in Corbett, Naval Operations, vol. 1, ch. XVII, p. 248"
+      basis: sourced
+  markers:
+    tory-island: { name: Tory Island, what: "off which a mine sank the Audacious", note: "A mine sinks the Audacious, 27 October 1914", basis: sourced }
+    strait-of-dover: { name: the Strait of Dover, what: "where neutral ships got their sailing directions", note: "Neutral ships get their sailing directions here", basis: sourced }
+    farne-islands: { name: the Farne Islands, what: "where the set route left the English coast", note: "The set route leaves the English coast here", basis: sourced }
+    lindesnes: { name: Lindesnes, what: "the lighthouse in Norway where the set route ended", note: "The set route across the North Sea ends here", basis: sourced }
+    kirkwall: { name: Kirkwall, what: "where customs searched the ships that were sent in", note: "Customs men search the cargoes of ships sent in", basis: sourced }
+  unmarked:
+    the North Sea: "The sea in the middle of the frame."
+    the Baltic: "Named only as a place ships were bound for, east of the frame."
+    Ireland: "The land south of the marker of Tory Island."
+    the Channel: "The way to the Strait of Dover, which has the marker."
+    Scotland: "The land behind Kirkwall."
+    Liverpool: "Named only as the end of the trade route from America on which the mines lay."
+    the Hebrides: "One end of the line that ships passed at their own risk, named in the text."
+    the Faroe Islands: "On the same line, north of the frame."
+    Iceland: "The far end of the same line, outside the frame."
+    New York: "Named only for its exports."
+    London: "Named only for the committee that decided on cargoes."
+the-landing-at-tanga:
+  bbox: [36.8, -5.7, 40.3, -2.9]
+  zones: [germany-1914, britain-1914, central-powers-occupied-1914-11]
+  routes:
+    - id: lettow-vorbeck-1914-tanga
+      family: germany
+      stations: [Moshi, Tanga]
+      passage: "Lettow-Vorbeck, My Reminiscences of East Africa, part I, ch. IV"
+      basis: sourced
+      why: "The line of the Usambara Railway, 190 miles from Moshi to Tanga."
+    - id: aitken-1914-tanga
+      family: britain
+      stations: [Mombasa, Tanga]
+      passage: "Harvey, The Battle of Tanga, German East Africa 1914, ch. 4 and 5"
+      basis: sourced
+      why: "The force met off Mombasa and sailed from there for Tanga on 1 November. The course by sea is drawn
+        along the coast. It went back the same way."
+  markers:
+    tanga: { name: Tanga, what: "the port where the landing failed", note: "The British attack fails, 3 and 4 November 1914", basis: sourced }
+    moshi: { name: Moshi, what: "the inland end of the railway", note: "Companies leave by train for Tanga, from 2 November 1914", basis: sourced }
+    mombasa: { name: Mombasa, what: "the British port the force sailed for", note: "The beaten force sails for here, 5 November 1914", basis: sourced }
+    jassin: { name: Jassin, what: "the border post taken in January 1915", note: "The Germans take the post, 19 January 1915", basis: sourced }
+  unmarked:
+    Africa: "The continent of the frame."
+    Kilimanjaro: "Moshi stands at its foot, and the text needs no more."
+the-end-of-the-emden:
+  bbox: [96.0, -12.6, 98.0, -10.8]
+  zones: [britain-1914]
+  routes:
+    - id: emden-1914-cocos
+      family: germany
+      stations: [Direction Island, North Keeling Island]
+      passage: "Corbett, Naval Operations, vol. 1, ch. XXVI, pp. 381 to 383, with its plan of the action"
+      basis: reconstruction
+      why: "Corbett gives the start, the turns and the reef. The Emden steamed north, circled east and doubled back
+        north-west: the line keeps the two ends and leaves out the turns."
+  markers:
+    direction-island: { name: Direction Island, what: "the cable and wireless station", note: "The Emden's men wreck the station, 9 November 1914", basis: sourced }
+    north-keeling-island: { name: North Keeling Island, what: "the reef where the Emden ended", note: "The Emden runs onto the reef, 9 November 1914", basis: sourced }
+    troop-convoy-1914: { name: the troop convoy, what: "the convoy from which the Sydney was sent", note: "The Sydney leaves the convoy shortly before 7 a.m.", basis: reconstruction, why: "Corbett has the convoy about fifty-five miles north of the islands shortly before 7 a.m., after it passed forty miles east of them in the night. The longitude, about 97.2 E, is inferred." }
+  unmarked:
+    the Indian Ocean: "The sea of the whole frame."
+    the Cocos Islands: "The group that holds both marked islands."
+    Tsingtao: "Its fall two days before is one clause; it lies far outside the frame."
+    Penang: "The raid before, named in the opening line, far outside the frame."
+    the Rufiji: "Where the Königsberg lay blockaded, in East Africa, far outside the frame."
+the-falkland-islands:
+  bbox: [-71.5, -56.8, -54.5, -50.3]
+  zones: [britain-1914, neutral-1914]
+  routes:
+    - id: spee-1914-falklands
+      family: germany
+      stations: [Cape Horn, Picton Island, Port Stanley]
+      passage: "Corbett, Naval Operations, vol. 1, ch. XXVIII, p. 411, and ch. XXIX, pp. 414 to 416"
+      basis: reconstruction
+      why: "Corbett gives the days at Cape Horn and Picton Island and the coming to Port Stanley from the south. The
+        course at sea is inferred. The two leading ships alone came close to the harbour."
+  markers:
+    port-stanley: { name: Port Stanley, what: "the harbour where Sturdee's squadron took in coal", note: "Sturdee's squadron takes in coal, 8 December 1914", basis: sourced }
+    picton-island: { name: Picton Island, what: "where Spee halted for a captured cargo of coal", note: "Spee unloads captured coal, 3 to 6 December 1914", basis: sourced, rank: 2 }
+    cape-horn: { name: Cape Horn, what: "which Spee rounded", note: "Spee passes at midnight, 1 to 2 December 1914", basis: sourced, rank: 1 }
+  unmarked:
+    the Falkland Islands: "The markers of Port Stanley and the battle card stand on and beside them."
+    the South Atlantic: "The sea of the frame."
+    Kent: "The name is that of the cruiser, not of the county."
+    Coronel: "The battle before, named in the opening line, far north of the frame."
+the-raid-on-the-english-coast:
+  bbox: [-2.4, 52.3, 9.0, 56.0]
+  zones: [britain-1914, germany-1914, neutral-1914, belgium-1914, central-powers-occupied-1914-11, france-1914, austria-hungary-1914]
+  routes:
+    - id: hipper-1914-scarborough
+      family: germany
+      stations: [the Jade, Scarborough, Whitby]
+      passage: "Corbett, Naval Operations, vol. 2, ch. II, 'The Yorkshire Raid'; Scheer, Germany's High Sea Fleet, ch. VI"
+      basis: reconstruction
+      why: "The Derfflinger and the Von der Tann. The sources give the start, the parting off the coast and the towns in
+        order. The course over the North Sea is inferred."
+    - id: hipper-1914-hartlepool
+      family: germany
+      stations: [the Jade, Hartlepool]
+      passage: "Corbett, Naval Operations, vol. 2, ch. II, 'The Yorkshire Raid'; Scheer, Germany's High Sea Fleet, ch. VI"
+      basis: reconstruction
+      why: "The Seydlitz, the Moltke and the Blücher, which turned north for Hartlepool near the coast. The course over
+        the North Sea is inferred."
+    - id: ingenohl-1914-dogger-bank
+      family: germany
+      stations: [the Jade, Dogger Bank]
+      passage: "Scheer, Germany's High Sea Fleet, ch. VI; Corbett, Naval Operations, vol. 2, ch. II, p. 28"
+      basis: reconstruction
+      why: "The High Seas Fleet met north of Heligoland and steered west-north-west until it turned back before dawn.
+        How near it came to the bank is inferred from the place of the first contact with British destroyers."
+    - id: warrender-1914-dogger-bank
+      family: britain
+      stations: [Orkney, Dogger Bank]
+      passage: "Corbett, Naval Operations, vol. 2, ch. II, pp. 21 to 24"
+      basis: reconstruction
+      why: "Warrender sailed from Scapa Flow in Orkney for a point south-east of the south-west patch of the Dogger
+        Bank, and Beatty, from Cromarty, joined him. The course is inferred."
+  markers:
+    scarborough: { name: Scarborough, what: "shelled by the Derfflinger and the Von der Tann", note: "Shelled from about 8 a.m., 16 December 1914", basis: sourced, rank: 2 }
+    whitby: { name: Whitby, what: "shelled by the same two ships", note: "Shelled a little after 9 a.m., 16 December 1914", basis: sourced, rank: 1 }
+    hartlepool: { name: Hartlepool, what: "a defended port, shelled by three ships", note: "Shelled by three ships, 16 December 1914", basis: sourced, rank: 3 }
+    yarmouth: { name: Yarmouth, what: "the raid of November", note: "Shells fall near the beach, 3 November 1914", basis: sourced }
+    dogger-bank: { name: Dogger Bank, what: "where the British waited", note: "British squadrons wait south-east of it, 16 December 1914", basis: sourced }
+  unmarked:
+    the Jade: "The start of the German routes, at the edge of the frame."

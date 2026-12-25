@@ -1,0 +1,46 @@
+lnglat: [18.9256, 40.2194]
+name: "Battle of the Strait of Otranto"
+date: "15 May 1917"
+result: "Austro-Hungarian success in tactics; nothing larger decided"
+source: "https://en.wikipedia.org/wiki/Battle_of_the_Strait_of_Otranto_(1917)"
+default_language: en
+images: [novara-otranto-1917]
+families:
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+sides:
+  - name: "Austria-Hungary and Germany"
+    color: austria-hungary
+    commanders: []
+    forces:
+      - name: "Austria-Hungary"
+        color: austria-hungary
+        commanders: ["Miklós Horthy"]
+        strength: "3 light cruisers and 2 destroyers in the raid; a heavy cruiser sent to help*"
+        casualties: "No ship lost; the Novara crippled*"
+      - name: "Germany"
+        color: germany
+        commanders: []
+        strength: "The submarine UC-25*"
+  - name: "Allies"
+    color: italy
+    commanders: []
+    forces:
+      - name: "Italy"
+        color: italy
+        commanders: ["Alfredo Acton"]
+        strength: "The Mirabello, the Aquila and destroyers*"
+        casualties: "The destroyer Borea and a munitions steamer sunk*"
+      - name: "Britain"
+        color: britain
+        commanders: []
+        strength: "The light cruisers Dartmouth and Bristol, and 47 drifters*"
+        casualties: "14 drifters sunk; the Dartmouth torpedoed*"
+      - name: "France"
+        color: france
+        commanders: []
+        strength: "Destroyers with the Mirabello, and the Boutefeu*"
+        casualties: "The destroyer Boutefeu sunk by a mine*"

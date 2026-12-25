@@ -1,0 +1,34 @@
+# The card stands off the port of Durazzo, at the coordinates of the battle's article.
+lnglat: [19.3633, 41.3014]
+name: "Bombardment of Durazzo"
+date: "2 October 1918"
+result: "The port is shelled; what the shelling did to it is disputed"
+source: https://en.wikipedia.org/wiki/Battle_of_Durazzo_(1918)
+images: [durazzo-bombardment]
+default_language: en
+families:
+  italy: { color: "#72a31f", color_dark: "#b2e160" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  usa: { color: "#2d7dd2", color_dark: "#6fb6ff" }
+  austria-hungary: { color: "#d4a017", color_dark: "#f2c94c" }
+sides:
+  - name: Allies
+    color: italy
+    forces:
+      - name: Italy
+        color: italy
+        commanders: ["Osvaldo Paladini"]
+        strength: "3 cruisers to shell the port, and a battleship in the covering force*"
+      - name: Britain
+        color: britain
+        commanders: ["Howard Kelly"]
+        strength: "3 light cruisers to shell the port*"
+        casualties: "1 light cruiser torpedoed*"
+      - name: United States
+        color: usa
+        commanders: ["Charles P. Nelson"]
+        strength: "About 12 submarine chasers*"
+  - name: Austria-Hungary
+    color: austria-hungary
+    strength: "2 destroyers, a torpedo boat and 2 submarines*"
+    casualties: "Not known"

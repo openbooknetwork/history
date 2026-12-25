@@ -1,0 +1,21 @@
+lnglat: [35.81, -4.93]
+name: "Battle of Kondoa Irangi"
+date: "7 – 10 May 1916"
+result: "German attack beaten off"
+source: https://en.wikipedia.org/wiki/Battle_of_Kondoa_Irangi
+images: [kondoa-irangi-station]
+default_language: en
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "British Empire"
+    color: britain
+    commanders: ["Jacob van Deventer"]
+    strength: "About 3,000 rifles*"
+    casualties: "6 killed and 18 wounded*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Paul von Lettow-Vorbeck", "Lieutenant Colonel von Bock", "Captain von Kornatzky"]
+    strength: "About 4,000, of whom about 400 fought in the night attack*"
+    casualties: "61 dead, or about 50 killed and wounded*"

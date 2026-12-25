@@ -1,0 +1,83 @@
+- id: zeebrugge
+  title: "The Raid on Zeebrugge"
+  date: "22–23 April 1918"
+  when: "1918-04-22"
+  until: "1918-04-23"
+  tells: "British ships sail to block the canal mouth at Zeebrugge, the way to the sea for the submarines based at
+    Bruges. They storm the mole about midnight and sink blockships, but the canal is open again within days, and the
+    attempt on Ostend the same night fails."
+  rests_on: ["070.1", "070.2", "070.3", "070.4", "070.5", "070.6", "070.7", "070.8", "070.9", "070.10", "070.11",
+      "070.12", "070.13", "070.14", "070.15"]
+  markers: [zeebrugge-1918, bruges-1918, ostend-1918, dover-1918]
+  battles: [{ id: zeebrugge-1918, phases: false }]
+
+- id: szent-istvan
+  title: "The Sinking of the Szent István"
+  date: "8–10 June 1918"
+  when: "1918-06-08"
+  until: "1918-06-10"
+  tells: "The Austro-Hungarian fleet goes south in groups to attack the barrage in the Strait of Otranto. Before dawn
+    on 10 June an Italian torpedo boat sinks the battleship Szent István off Premuda, and the attack is called off."
+  rests_on: ["070.16", "070.17", "070.18", "070.19", "070.20", "070.21", "070.22", "070.23", "070.24"]
+  markers: [pola-1918, premuda, otranto-barrage-1918]
+  battles: []
+
+- id: lioma
+  title: "Nearly Surrounded at Lioma"
+  date: "30–31 August 1918"
+  when: "1918-08-30"
+  until: "1918-08-31"
+  tells: "Lettow-Vorbeck passes by the British depot at Regone and attacks the entrenched battalion at Lioma in
+    Portuguese East Africa. More British columns close in and nearly surround him, but he breaks out to the north with
+    heavy losses."
+  rests_on: ["070.25", "070.26", "070.27", "070.28", "070.29", "070.30", "070.31", "070.32", "070.33", "070.34",
+      "070.83"]
+  markers: [lioma, regone, numarroe]
+  battles: [{ id: lioma-1918, phases: false }]
+
+- id: durazzo
+  title: "The Shelling of Durazzo"
+  date: "2 October 1918"
+  when: "1918-10-02"
+  tells: "An Italian, British, American and Australian fleet shells Durazzo, the Austro-Hungarian port in Albania, to
+    cut the supplies of the armies of the Central Powers in the Balkans."
+  rests_on: ["070.35", "070.36", "070.38", "070.40", "070.41", "070.42", "070.43", "070.45", "070.46"]
+  markers: [durazzo-1918, brindisi-1918]
+  battles: [{ id: durazzo-1918, phases: false }]
+
+- id: submarines-recalled
+  title: "Germany Recalls Its Submarines"
+  date: "21–28 October 1918"
+  when: "1918-10-21"
+  until: "1918-10-28"
+  tells: "President Wilson makes an end to the attacks on passenger ships a condition of the talks on an armistice, and
+    on 21 October the German submarines are ordered home. The bases in Flanders are given up, those in the Adriatic are
+    being cleared, and the last mines of the barrage between Orkney and Norway are laid on 26 October."
+  rests_on: ["070.48", "070.49", "070.50", "070.51", "070.52", "070.53", "070.54", "070.55", "070.56"]
+  markers: [north-sea-mine-barrage, flanders-bases-1918, pola-u-boats-1918, cattaro-u-boats-1918, gibraltar-1918]
+  battles: []
+
+- id: the-fleet-refuses
+  title: "The Fleet Refuses to Sail"
+  date: "24 October – 21 November 1918"
+  when: "1918-10-24"
+  until: "1918-11-21"
+  tells: "The naval command orders the High Seas Fleet out for a last battle without telling the government. Crews off
+    Wilhelmshaven refuse on 29 and 30 October, the plan is dropped, and from 3 November the mutiny takes hold of Kiel
+    and spreads. After the armistice the fleet steams to the Firth of Forth on 21 November, to be interned."
+  rests_on: ["070.58", "070.59", "070.60", "070.61", "070.62", "070.63", "070.64", "070.65", "070.66", "070.67",
+      "070.68", "070.69", "070.70"]
+  markers: [schillig-roads, wilhelmshaven-1918, kiel-1918, firth-of-forth-1918]
+  battles: []
+
+- id: the-last-surrender
+  title: "The Last Surrender"
+  date: "25 November 1918"
+  when: "1918-11-25"
+  tells: "Lettow-Vorbeck has gone back over the Rovuma on 28 September, then west to Kasama and the Chambezi. He
+    learns of the armistice on 13 November and accepts the terms the next morning. On 25 November, two weeks after the
+    armistice, his force surrenders at Abercorn in Northern Rhodesia."
+  rests_on: ["070.71", "070.72", "070.73", "070.74", "070.75", "070.76", "070.77", "070.78", "070.79", "070.80",
+      "070.81"]
+  markers: [rovuma-crossing-1918, fife, kasama, chambezi-ferry, abercorn-1918]
+  battles: []

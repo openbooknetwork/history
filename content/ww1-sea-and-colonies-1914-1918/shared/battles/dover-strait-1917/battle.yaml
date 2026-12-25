@@ -1,0 +1,21 @@
+lnglat: [1.55, 51.13]
+name: "Battle of Dover Strait"
+date: "20 – 21 April 1917"
+result: "British victory: two German destroyers sunk"
+source: "https://en.wikipedia.org/wiki/Battle_of_Dover_Strait_(1917)"
+default_language: en
+images: [broke-rams-g42]
+families:
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Britain"
+    color: britain
+    commanders: ["Ambrose Peck", "Edward Evans"]
+    strength: "2 flotilla leaders, the Swift and the Broke*"
+    casualties: "21 killed and 36 wounded on the Broke, 1 killed and 4 wounded on the Swift*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Theophil Gautier"]
+    strength: "6 destroyers, one of the raid's two groups*"
+    casualties: "2 destroyers sunk; about 140 taken prisoner*"

@@ -1,0 +1,30 @@
+lnglat: [100.3525, 5.4053]
+name: "Battle of Penang"
+date: "28 October 1914"
+result: "German victory"
+source: "https://en.wikipedia.org/wiki/Battle_of_Penang"
+default_language: en
+images: [zhemchug-light-cruiser]
+families:
+  russia: { color: "#2e8b57", color_dark: "#5fcf8f" }
+  france: { color: "#1f4e9c", color_dark: "#5b8ee0" }
+  germany: { color: "#3d4a5c", color_dark: "#9aa8bd" }
+sides:
+  - name: "Russia and France"
+    color: russia
+    commanders: []
+    forces:
+      - name: "Russia"
+        color: russia
+        commanders: []
+        strength: "1 light cruiser, the Zhemchug*"
+        casualties: "About 90 dead; the Zhemchug sunk*"
+      - name: "France"
+        color: france
+        commanders: []
+        strength: "1 gunboat and 3 destroyers*"
+        casualties: "1 destroyer, the Mousquet, sunk*"
+  - name: "Germany"
+    color: germany
+    commanders: ["Karl von Müller"]
+    strength: "1 light cruiser, the Emden*"

@@ -1,0 +1,69 @@
+- id: salaita-hill
+  title: "Salaita Hill"
+  date: "12 February – 12 March 1916"
+  when: "1916-02-12"
+  until: "1916-03-12"
+  tells: "South African troops have come to British East Africa for a new offensive into German East Africa. On 12 February Malleson sends a South African and an East African brigade against Salaita Hill, which guards the gap at Taveta. The attack fails against trenches and a counter-attack from Taveta. Smuts lands a week later to take command, and on 11 and 12 March the pass at Latema Nek is taken, told in a line."
+  rests_on: ["040.1", "040.2", "040.3", "040.4", "040.5", "040.6", "040.7", "040.8", "040.9", "040.10", "040.11", "040.12", "040.13", "040.15", "040.16", "040.17"]
+  markers: [salaita-hill, serengeti-camp, taveta, latema-nek, kilimanjaro]
+  battles: [{ id: salaita-hill-1916, phases: false }]
+- id: the-end-in-kamerun
+  title: "The End in Kamerun"
+  date: "18 February 1916"
+  when: "1916-02-18"
+  tells: "The governor of Kamerun and most of its force have crossed into neutral Spanish Guinea by 16 February, and Spain takes them in to intern them. In the far north Raben's company still holds the mountain of Mora, shut in since August 1914. Offered terms, it surrenders on 18 February, and all of Kamerun is in Allied hands."
+  rests_on: ["040.18", "040.19", "040.20", "040.21", "040.22", "040.23", "040.24", "040.25", "040.26", "040.27", "040.28", "040.84"]
+  markers: [mora-mountain, jaunde-1916, spanish-guinea]
+  battles: [{ id: mora-1916, phases: false }]
+- id: the-sussex
+  title: "The Sussex"
+  date: "24 March – 4 May 1916"
+  when: "1916-03-24"
+  until: "1916-05-04"
+  tells: "On 24 March a German submarine torpedoes the French passenger steamer Sussex without warning, on its way from Folkestone to Dieppe; it stays afloat and is towed in. The United States threatens to break off relations. Germany orders its submarines to keep to prize law, Scheer, the new commander of the High Seas Fleet, calls his boats back from the trade war around Britain, and on 4 May Germany gives its pledge."
+  rests_on: ["040.29", "040.30", "040.31", "040.32", "040.33", "040.34", "040.35", "040.36", "040.37", "040.38"]
+  markers: [sussex-torpedoed, folkestone, dieppe, boulogne]
+  battles: []
+- id: kondoa-irangi
+  title: "Kondoa Irangi"
+  date: "7 – 10 May 1916"
+  when: "1916-05-07"
+  until: "1916-05-10"
+  tells: "Van Deventer's South Africans have ridden deep into German East Africa and hold Kondoa Irangi, cut off by the rains and weak from sickness. Lettow-Vorbeck brings about 4,000 men round by the Central Railway and is six miles from the town on 7 May. His attack in the night of 9 to 10 May is beaten off by the early morning, and both sides stay facing each other."
+  rests_on: ["040.39", "040.40", "040.41", "040.42", "040.43", "040.44", "040.45", "040.46", "040.47", "040.48", "040.49", "040.50"]
+  markers: [kondoa-irangi, dodoma, arusha]
+  battles: [{ id: kondoa-irangi-1916, phases: false }]
+- id: the-fleets-sail
+  title: "The Fleets Sail"
+  date: "30 – 31 May 1916"
+  when: "1916-05-30"
+  until: "1916-05-31"
+  tells: "Scheer wants to draw out a part of the Grand Fleet and destroy it; the raid on Lowestoft of 24 and 25 April, told in a line, was one such try. Now he sends Hipper's battlecruisers towards the Skagerrak and follows with the whole fleet. The British read his signals: Jellicoe from Scapa Flow and Beatty from the Firth of Forth are at sea on the evening of 30 May, before the Germans leave the Jade early on the 31st. The page stops before the first shots."
+  rests_on: ["040.51", "040.52", "040.53", "040.54", "040.55", "040.56", "040.57", "040.58", "040.59", "040.60", "040.61", "040.62"]
+  markers: [scapa-flow-1916, cromarty, firth-of-forth, jade, skagerrak, lowestoft-raid]
+  battles: [{ id: jutland-1916, phases: true }]
+- id: jutland-the-battlecruisers-meet
+  title: "Jutland: the Battlecruisers Meet"
+  date: "31 May 1916, afternoon"
+  when: "1916-05-31"
+  tells: "At about 2:20 p.m. a British and a German light cruiser both go to look at a neutral steamer and find each other. Hipper, with five battlecruisers, turns back south-east to draw Beatty towards Scheer, and Beatty follows with six, his four fast battleships under Evan-Thomas miles behind. The Indefatigable blows up a few minutes after 4 and the Queen Mary at 4:26, with nearly all their men. Then Goodenough's light cruisers sight the whole High Seas Fleet coming north. At 4:40 Beatty turns back to draw it towards Jellicoe, and Evan-Thomas covers him. The page ends with the Germans following north."
+  phase_of: jutland-1916
+  markers: []
+  battles: []
+- id: jutland-the-fleets-meet
+  title: "Jutland: the Fleets Meet"
+  date: "31 May 1916, evening"
+  when: "1916-05-31"
+  tells: "Jellicoe comes down from the north-west in six columns, not knowing just where Scheer is. At 6:15 p.m. he forms one line to the east, across Scheer's way. The Defence and the Invincible blow up, Hood is lost with the second, and Hipper's flagship, the Lützow, is put out of the fight. At about 6:35 Scheer turns all his ships about at once and vanishes behind smoke; Jellicoe does not follow, for fear of torpedoes and mines, and steers to stand between him and home. A little after 7 Scheer runs into the British line again, sends his battlecruisers and torpedo boats at it and turns away a second time. Jellicoe turns away from the torpedoes and loses touch as it grows dark."
+  phase_of: jutland-1916
+  markers: []
+  battles: []
+- id: jutland-the-night
+  title: "Jutland: the Night"
+  date: "31 May – 1 June 1916"
+  when: "1916-05-31"
+  until: "1916-06-01"
+  tells: "Jellicoe will not fight in the dark. He steers south to meet Scheer at daylight, with his destroyers five miles behind the fleet. Scheer takes the shortest way home, by Horns Reef: he crosses behind the British and breaks through the destroyers in a run of fights at close range, and the old battleship Pommern is lost with its whole crew. British ships see the firing and some see German battleships, but nobody tells Jellicoe, and he does not trust the Admiralty's message. By 3:30 a.m. on 1 June the Germans are at Horns Reef. The British have lost 14 ships and about 6,100 men, the Germans 11 ships and about 2,500 men. Who won is disputed: the Germans sank more, their fleet went home, and the blockade stood."
+  phase_of: jutland-1916
+  markers: []
+  battles: []

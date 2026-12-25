@@ -1,0 +1,32 @@
+# Written by content/ww1-sea-and-colonies-1914-1918/.plans/jutland-1916.mjs. Change it there and run it again.
+title: "Jutland: the Battlecruisers Meet"
+date: "31 May 1916, afternoon"
+when: 1916-05-31
+zones: []
+routes: []
+sources:
+  - "Corbett, Naval Operations, vol. 3, ch. XVII"
+  - "Scheer, Germany's High Sea Fleet in the World War, ch. X"
+  - "Osborne, \"Naval Warfare\", 1914-1918-online"
+bbox: [5.2405, 56.3152, 6.2378, 56.8178]
+emblem:
+  kind: battle-plan
+  units:
+    - {side: britain, type: ships, at: [5.2677, 56.7776], width: 1945, depth: 2963, facing: 110, count: 1, rows: 1, id: galatea, name: 'The light cruiser Galatea, with a second in company, at about 2:20 p.m.'}
+    - {side: germany, type: ships, at: [5.4006, 56.7575], width: 1945, depth: 2963, facing: 290, count: 1, rows: 1, id: elbing, name: 'The light cruiser Elbing, on Hipper’s western wing, at about 2:20 p.m.'}
+    - {side: britain, type: ships, at: [5.8298, 56.6251], width: 1945, depth: 9260, facing: 146, count: 4, rows: 4, id: beatty, name: 'Beatty’s battlecruisers: six at first, four after 4:26 p.m.'}
+    - {side: britain, type: ships, at: [5.9386, 56.5397], width: 3704, depth: 4815, facing: 140, count: 4, rows: 2, id: goodenough, name: 'Goodenough’s four light cruisers, sent out ahead of Beatty'}
+    - {side: britain, type: ships, at: [5.5578, 56.7391], width: 1945, depth: 9260, facing: 135, count: 4, rows: 4, id: evan-thomas, name: 'Evan-Thomas’s four fast battleships, far behind Beatty'}
+    - {side: germany, type: ships, at: [6.0716, 56.6419], width: 1945, depth: 11482, facing: 145, count: 5, rows: 5, id: hipper, name: Hipper’s five battlecruisers}
+    - {side: germany, type: ships, at: [6.0836, 56.4593], width: 5556, depth: 7038, facing: 340, count: 7, rows: 3, id: scheer-van, name: 'The van of Scheer’s battle fleet: seven of his sixteen modern battleships'}
+    - {side: germany, type: ships, at: [6.126, 56.3956], width: 5556, depth: 7038, facing: 340, count: 9, rows: 3, id: scheer, name: Scheer with the other nine of his sixteen modern battleships}
+    - {side: germany, type: ships, at: [6.1622, 56.3403], width: 5556, depth: 4630, facing: 340, count: 6, rows: 2, id: old-battleships, name: 'Scheer’s six older battleships, at the rear'}
+  arrows:
+    - {side: britain, path: [[5.588, 56.8346], [5.6726, 56.7759], [5.73, 56.7173], [5.7693, 56.672]], width: 800, id: beatty-south, name: 'Beatty runs south-east beside Hipper, 3:45 to 4:40 p.m.'}
+    - {side: germany, path: [[5.8358, 56.8346], [5.9386, 56.7675], [6.002, 56.7005]], width: 800, id: hipper-south, name: Hipper turns back to draw Beatty towards Scheer}
+    - {side: germany, path: [[6.0564, 56.4995], [6.0383, 56.5263], [6.0202, 56.5564]], width: 800, id: scheer-north, name: Scheer’s battle fleet comes north}
+    - {side: britain, path: [[5.86, 56.5816], [5.7935, 56.5799], [5.7331, 56.6235], [5.727, 56.6838], [5.7814, 56.7508], [5.7875, 56.8245]], width: 800, id: beatty-north, name: 'Beatty turns back north towards Jellicoe, from 4:40 p.m.'}
+    - {side: britain, path: [[5.6152, 56.7005], [5.5699, 56.6804], [5.5034, 56.6905], [5.4671, 56.7273], [5.4641, 56.7944]], width: 800, id: evan-thomas-north, name: Evan-Thomas turns north behind Beatty and covers him}
+  clashes:
+    - {at: [5.3341, 56.7675], size: 1800}
+markers: [jutland-the-battlecruisers-meet-indefatigable, jutland-the-battlecruisers-meet-queen-mary, jutland-the-battlecruisers-meet-beatty, jutland-the-battlecruisers-meet-evan-thomas, jutland-the-battlecruisers-meet-hipper, jutland-the-battlecruisers-meet-scheer]

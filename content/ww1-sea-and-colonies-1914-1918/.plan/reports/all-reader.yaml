@@ -1,0 +1,23 @@
+agent: reader
+task: read-story-acf4e7a7
+round: 2
+# The counts are of round 1. Round 2 fixed nothing and sent nothing back: the four faults sent back are put right.
+fixed:
+  count: 3
+  by_producer: {"texts 040": 1, "texts 060": 1, "texts 070": 1}
+sent_back:
+  count: 4
+  by_producer: {"texts 020": 1, "texts 030": 1, "texts 050": 1, "images 030": 1}
+faults_of_the_plan:
+  - page: the-landing-at-tanga
+    says: "The page of 2 to 5 November 1914 ends with Jassin, 18 and 19 January 1915, and marks it on the map. The next
+      page goes back to 9 November 1914. The brief puts Jassin here, so no failure was written. Proposed: move it to a
+      page of section 030, or drop it."
+  - page: raiders-and-turnips
+    says: "050 text.yaml, left_out, asks for a clause on the Wolf's return in February 1918. The rule that no page looks
+      ahead forbids it. The text was sent back; the plan's line should go too."
+unclear:
+  - "The task calls a cut 'would later' a wording fix, but story.fingerprint types the cut of a whole sentence as
+    story-fact. Two such cuts were undone and sent back."
+  - "The local build shows no images, only their captions, because they are not in the asset store yet. The images were
+    judged from their files in shared/images."

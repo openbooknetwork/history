@@ -1,0 +1,127 @@
+# The battle agents and the fact checker read this file.
+- id: dover-strait-1917
+  page: dover-strait
+  phases: false
+  name: Battle of Dover Strait
+  date: "20 – 21 April 1917"
+  site: "The Strait of Dover, about three miles east of the South Goodwin light vessel"
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [Ambrose Peck, Edward Evans]
+      strength: "Newbolt: 2 flotilla leaders, the Swift and the Broke"
+      strength_claims: ["060.3"]
+      casualties: "Royal Museums Greenwich: 21 killed and 36 wounded on the Broke; Newbolt: 1 killed and 4 wounded on the Swift"
+      casualties_claims: ["060.8"]
+    - name: Germany
+      family: germany
+      commanders: [Theophil Gautier]
+      strength: "Newbolt: 6 destroyers, one of the raid's two groups"
+      strength_claims: ["060.1", "060.3"]
+      casualties: "2 destroyers sunk; about 140 taken prisoner (Royal Museums Greenwich)"
+      casualties_claims: ["060.5", "060.6", "060.9"]
+  outcome: "British victory: two German destroyers sunk"
+- id: otranto-1917
+  page: strait-of-otranto
+  phases: false
+  name: Battle of the Strait of Otranto
+  date: "15 May 1917"
+  site: "The Strait of Otranto and the southern Adriatic"
+  sides:
+    - name: Austria-Hungary and Germany
+      family: austria-hungary
+      commanders: []
+      forces:
+        - name: Austria-Hungary
+          family: austria-hungary
+          commanders: [Miklós Horthy]
+          strength: "Newbolt: 3 light cruisers and 2 destroyers in the raid; a heavy cruiser sent to help"
+          strength_claims: ["060.30", "060.38"]
+          casualties: "No ship lost (Wikipedia); the Novara crippled (Newbolt)"
+          casualties_claims: ["060.37", "060.41"]
+        - name: Germany
+          family: germany
+          commanders: []
+          strength: "The submarine UC-25 (Newbolt)"
+          strength_claims: ["060.39"]
+    - name: Allies
+      family: italy
+      commanders: []
+      forces:
+        - name: Italy
+          family: italy
+          commanders: [Alfredo Acton]
+          strength: "Newbolt: the Mirabello, the Aquila and destroyers"
+          strength_claims: ["060.35", "060.36"]
+          casualties: "Newbolt: the destroyer Borea and a munitions steamer sunk"
+          casualties_claims: ["060.31"]
+        - name: Britain
+          family: britain
+          commanders: []
+          strength: "Newbolt: the light cruisers Dartmouth and Bristol, and 47 drifters"
+          strength_claims: ["060.28", "060.35"]
+          casualties: "Newbolt: 14 drifters sunk; the Dartmouth torpedoed"
+          casualties_claims: ["060.32", "060.39"]
+        - name: France
+          family: france
+          commanders: []
+          strength: "Newbolt: destroyers with the Mirabello, and the Boutefeu"
+          strength_claims: ["060.35", "060.39"]
+          casualties: "Newbolt: the destroyer Boutefeu sunk by a mine"
+          casualties_claims: ["060.39"]
+  outcome: "Austro-Hungarian success in tactics; nothing larger decided"
+- id: mahiwa-1917
+  page: mahiwa
+  phases: false
+  name: Battle of Mahiwa
+  date: "15 – 18 October 1917"
+  site: "Mahiwa and Nyangao, inland of Lindi"
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [P. S. Beves]
+      strength: "Downes: 4,900 infantry"
+      strength_claims: ["060.54"]
+      casualties: "Anderson: 1,455; Stapleton: about 2,000; Downes: 2,700"
+      casualties_claims: ["060.51"]
+      forces:
+        - name: Lindi force
+          family: britain
+          commanders: ["General O'Grady"]
+        - name: Nigerian Brigade
+          family: britain
+          commanders: []
+          strength: "Downes: about 1,750"
+          strength_claims: ["060.53"]
+          casualties: "Downes: 528"
+          casualties_claims: ["060.53"]
+    - name: Germany
+      family: germany
+      commanders: [Paul von Lettow-Vorbeck, Kurt Wahle]
+      strength: "Lettow-Vorbeck: about 1,500"
+      strength_claims: ["060.54"]
+      casualties: "Lettow-Vorbeck: 519; Anderson: 611"
+      casualties_claims: ["060.52"]
+  outcome: "Indecisive: both sides fought to a standstill"
+- id: ngomano-1917
+  page: ngomano
+  phases: false
+  name: Battle of Ngomano
+  date: "25 November 1917"
+  site: "Ngomano, where the Lugenda meets the Rovuma"
+  sides:
+    - name: Germany
+      family: germany
+      commanders: [Paul von Lettow-Vorbeck, Franz Köhl]
+      strength: "Anderson: about 2,000 soldiers in the whole force that crossed"
+      strength_claims: ["060.59"]
+      casualties: "Anderson: just over 30 killed and wounded"
+      casualties_claims: ["060.64"]
+    - name: Portugal
+      family: portugal
+      commanders: []            # who commanded is disputed, 060.60: the note of the page says so
+      strength: "Downes: about 900; Lettow-Vorbeck: about 1,000"
+      strength_claims: ["060.60"]
+      casualties: "Anderson: 187 killed and well over 500 captured; Lettow-Vorbeck: about 200 dead"
+      casualties_claims: ["060.63"]
+  outcome: "German victory: the camp and its stores taken"

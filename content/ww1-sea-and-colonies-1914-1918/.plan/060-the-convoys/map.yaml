@@ -1,0 +1,244 @@
+# The cartographer and the map auditor read this file. By page id.
+dover-strait:
+  bbox: [0.9, 50.75, 3.45, 51.55]
+  zones: [britain-1914, france-1914, belgium-1914, neutral-1917, central-powers-occupied-1917-04]
+  routes:
+    - id: albrecht-1917-calais
+      family: germany
+      stations: [Zeebrugge, Calais]
+      passage: "Newbolt, Naval Operations, vol. 4, p. 374"
+      basis: reconstruction
+      why: >-
+        Newbolt has the group leave harbour in the evening and appear off Calais at about ten past eleven. The harbour,
+        Zeebrugge, is in the article and in the outline of naval-history.net. No source read gives the track between
+        them: the line runs at sea, off the coast of Flanders, and stops off Calais.
+    - id: gautier-1917-dover
+      family: germany
+      stations: [Zeebrugge, Dover, the South Goodwin light vessel]
+      passage: "Newbolt, Naval Operations, vol. 4, pp. 374 to 377"
+      basis: reconstruction
+      why: >-
+        Newbolt gives the stations: out of harbour in the evening, south-east of Dover at about half past eleven, back
+        east to the barrage by a quarter past twelve, then west again towards the Downs until the fight about three
+        miles east of the light vessel. The tracks between them are inferred. The line stays at sea, turns off Dover
+        without touching the town, and ends at the battle card.
+  markers:
+    zeebrugge:
+      name: Zeebrugge
+      what: "The harbour in occupied Belgium that both German destroyer groups leave"
+      note: "Two destroyer groups leave, evening of 20 April 1917"
+      basis: sourced
+    calais:
+      name: Calais
+      what: "The town one group shells for about five minutes"
+      note: "Shelled at about 11:10 p.m., 20 April 1917"
+      basis: sourced
+    dover:
+      name: Dover
+      what: "The town and naval harbour the other group shells"
+      note: "Shelled at about 11:30 p.m., 20 April 1917"
+      basis: sourced
+    south-goodwin:
+      name: South Goodwin
+      what: "The light vessel at the end of the beat of the Swift and the Broke"
+      note: "Light vessel; two British ships on watch, 20 April 1917"
+      basis: reconstruction
+      why: >-
+        Newbolt names the light vessel and gives no coordinates. It lay off the south end of the Goodwin Sands,
+        north-east of Dover. The battle card stands about three miles east of it.
+  unmarked:
+    the Strait of Dover: "the water the whole page is set in; the battle card stands in it"
+    Kent: "the shells for Dover fall in its countryside; the text only names it"
+    the Downs: "where Gautier was heading when he met the British; the text only names it"
+    Dunkirk: "shelled three days later, after the page's days"
+    Flanders: "the coast the raiders came from; Zeebrugge marks it"
+
+the-first-convoys:
+  bbox: [-79.0, 31.0, 13.0, 58.5]
+  zones: [britain-1914, usa-1914, france-1914, germany-1914, belgium-1914, portugal-1914, italy-1915, austria-hungary-1914, russia-1914, neutral-1917, central-powers-occupied-1917-04]
+  routes:
+    - id: gibraltar-convoy-1917
+      family: britain
+      stations: [Gibraltar, Devonport, the Downs]
+      passage: "Newbolt, Naval Operations, vol. 5, ch. I, the first trial convoy"
+      basis: reconstruction
+      why: >-
+        Newbolt gives the stations: out of Gibraltar on 10 May, six destroyers from Devonport met on 18 May, the ships
+        for the east coast in Plymouth on 20 May, of which Devonport is a part, and in the Downs on 22 May. The track
+        across the open sea is inferred; he has the danger zone off Gibraltar end at 11 degrees west, so the line goes
+        well out before it turns north. The ships for the west coast, which parted south of the Scillies, are not drawn.
+    - id: hampton-roads-convoy-1917
+      family: britain
+      stations: [Hampton Roads, Devonport]
+      passage: "Newbolt, Naval Operations, vol. 5, ch. I, the experimental convoy from Hampton Roads"
+      basis: reconstruction
+      why: >-
+        Newbolt gives the start, 24 May, the crossing of 20 degrees west late on 5 June, the meeting with eight
+        destroyers from Devonport the next evening, and the cruiser Roxburgh's course for Plymouth. The line follows
+        the escort. The track over the ocean is inferred, and the parting of the merchant ships is not drawn.
+  markers:
+    gibraltar:
+      name: Gibraltar
+      what: "Where the first trial convoy gathers and sails"
+      note: "Sixteen steamers sail together, 10 May 1917"
+      basis: sourced
+    hampton-roads:
+      name: Hampton Roads
+      what: "Where the first convoy across the Atlantic sails"
+      note: "Twelve ships sail for Britain, 24 May 1917"
+      basis: sourced
+    devonport:
+      name: Devonport
+      what: "The base of the destroyers that bring both trial convoys in"
+      note: "Its destroyers meet both convoys, May and June 1917"
+      basis: sourced
+    heligoland-bight:
+      name: Heligoland Bight
+      what: "Where British ships attack German minesweepers"
+      note: "A British attack decides nothing, 17 November 1917"
+      basis: sourced
+  unmarked:
+    the Downs: "the end of the Gibraltar convoy's route"
+    New York: "a port of the regular convoys from July; the text only names it"
+    Sydney (Nova Scotia): "a port of the regular convoys from July; the text only names it"
+    Halifax: "where two slow ships were sent; the text only names it"
+
+strait-of-otranto:
+  bbox: [16.6, 39.4, 20.6, 42.7]
+  zones: [italy-1915, austria-hungary-1914, central-powers-occupied-1917-04]
+  routes:
+    - id: csepel-1917-valona
+      family: austria-hungary
+      stations: [Cattaro, Valona, Durazzo]
+      passage: "Newbolt, Naval Operations, vol. 4, pp. 297 to 302"
+      basis: reconstruction
+      why: >-
+        Newbolt has the two destroyers strike the convoy about twenty miles south of the entrance to the bay of Valona,
+        steam north, meet Acton's ships, and escape behind the batteries of Durazzo. The way out from Cattaro and the
+        tracks between are inferred. The line passes Valona at sea and does not enter the bay.
+    - id: horthy-1917-otranto
+      family: austria-hungary
+      stations: [Cattaro, the Strait of Otranto, Cattaro]
+      passage: "Newbolt, Naval Operations, vol. 4, pp. 297 to 305"
+      basis: reconstruction
+      why: >-
+        Newbolt has the three cruisers pass through the drifter line, turn, attack it, and steam north until the Novara
+        lay stopped and was towed in by the Saida. The way out and the exact track home are inferred. The way home
+        passes between Brindisi and Durazzo, where the cruiser fight ran on to the north-west.
+    - id: acton-1917-brindisi
+      family: italy
+      stations: [Brindisi, the Adriatic, Brindisi]
+      passage: "Newbolt, Naval Operations, vol. 4, pp. 301 to 305"
+      basis: reconstruction
+      why: >-
+        Newbolt has Acton steam north-east from Brindisi, between it and the Albanian coast by seven, turn on the
+        cruisers, follow them towards Cattaro, and turn back for Brindisi at noon. The turning point is inferred: in
+        the open Adriatic, short of Cattaro. The line is Italian, as its admiral was, though his flagship was British.
+  markers:
+    strait-of-otranto:
+      name: Strait of Otranto
+      what: "The line of drifters and nets across the strait, from the heel of Italy towards the island of Fano"
+      note: "The cruisers sink 14 of 47 drifters, 15 May 1917"
+      basis: sourced
+    brindisi:
+      name: Brindisi
+      what: "The base of the Italian, British and French ships that come out"
+      note: "Acton's ships put to sea, morning of 15 May 1917"
+      basis: sourced
+    cattaro:
+      name: Cattaro
+      what: "The Austro-Hungarian base the raiders return to"
+      note: "Help comes out for the Novara, 15 May 1917"
+      basis: sourced
+    valona:
+      name: Valona
+      what: "The Italian port the convoy was bound for"
+      note: "Two destroyers strike a convoy to the south, 15 May 1917"
+      basis: sourced
+    durazzo:
+      name: Durazzo
+      what: "The port whose coast guns shelter the two destroyers"
+      note: "Its guns shelter the two destroyers, 15 May 1917"
+      basis: sourced
+
+mahiwa:
+  bbox: [38.7, -10.8, 40.0, -9.7]
+  zones: [germany-1914, allies-occupied-1917-10, portugal-1914]
+  routes:
+    - id: nigerian-brigade-1917-mahiwa
+      family: britain
+      stations: [Namupa Mission, Mahiwa, Nyangao]
+      passage: "Anderson, World War I in East Africa, pp. 260 to 265; Downes, With the Nigerians, ch. XII"
+      basis: reconstruction
+      why: >-
+        Anderson gives the stations: Namupa Mission on 14 October, the hill by the Mahiwa river on the 15th, and the
+        march out to Nyangao on the 18th. The paths through the bush are inferred.
+    - id: lindi-force-1917-nyangao
+      family: britain
+      stations: [Lindi, Nyangao]
+      passage: "Anderson, World War I in East Africa, pp. 259 to 265"
+      basis: reconstruction
+      why: >-
+        Anderson has one column advance inland along the road from Lindi and the other go round by the Lukuledi river,
+        until they meet near Mtama on 15 October; O'Grady reaches Nyangao on the 16th. One line, along the road, stands
+        for both. The course of the road is inferred. The line ends a short way south-west of Nyangao, where Wahle held
+        them, and does not reach Mahiwa.
+  markers:
+    lindi:
+      name: Lindi
+      what: "The port the two British columns push inland from"
+      note: "The British push inland from here, October 1917"
+      basis: sourced
+    nyangao:
+      name: Nyangao
+      what: "The village on the road from which the columns attack Wahle"
+      note: "Two columns attack from here, 17 and 18 October 1917"
+      basis: sourced
+    mahiwa:
+      name: Mahiwa
+      what: "Where the Nigerians are surrounded; the battle card stands beside it"
+      note: "The Nigerians are surrounded, 15 to 18 October 1917"
+      basis: sourced
+    namupa-mission:
+      name: Namupa Mission
+      what: "The mission the Nigerian Brigade starts from, and is cut off from"
+      note: "The Nigerian Brigade arrives, 14 October 1917"
+      basis: reconstruction
+      why: "The sources place it on the road north of Mahiwa and Nyangao and give no coordinates."
+  unmarked:
+    Massassi: "where the road leads; the fighting never comes near it"
+
+ngomano:
+  bbox: [37.0, -12.8, 40.1, -10.3]
+  zones: [germany-1914, allies-occupied-1917-11, portugal-1914]
+  routes:
+    - id: lettow-vorbeck-1917-ngomano
+      family: germany
+      stations: [Nambindinga, the Rovuma, Ngomano, the Lugenda]
+      passage: "Lettow-Vorbeck, My Reminiscences of East Africa, part II ch. XII and part III ch. I"
+      basis: reconstruction
+      why: >-
+        Lettow-Vorbeck gives the march: from Nambindinga south to the Rovuma, up the river, across it a little above the
+        mouth of the Lugenda on 25 November, and then up the Lugenda. The paths between are inferred. The line stops on
+        the Lugenda, a few days' march south-west of Ngomano.
+  markers:
+    rovuma:
+      name: Rovuma
+      what: "The river between the two colonies; the mark stands on it downstream of Ngomano, on the way of the march"
+      note: "The border river, crossed on 25 November 1917"
+      basis: reconstruction
+      why: >-
+        The crossing itself lies too close to Ngomano to mark apart. Lettow-Vorbeck has the force march up the river to
+        it, so the mark stands on the river downstream.
+    ngomano:
+      name: Ngomano
+      what: "The Portuguese camp by the mouth of the Lugenda; the battle card stands on it"
+      note: "A Portuguese camp is stormed, 25 November 1917"
+      basis: sourced
+    lugenda:
+      name: Lugenda
+      what: "The river the force marches up in search of food; the mark stands on it south-west of Ngomano"
+      note: "The march goes on up this river, late November 1917"
+      basis: sourced
+  unmarked:
+    Nambindinga: "the start of the route, where the sick and wounded were left on 17 November"

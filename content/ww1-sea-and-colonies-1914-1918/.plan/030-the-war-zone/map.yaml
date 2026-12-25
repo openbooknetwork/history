@@ -1,0 +1,158 @@
+# map.yaml of section 030: the cartographer and the map auditor read it. By page id.
+dogger-bank:
+  bbox: [-4.2, 51.4, 9.2, 56.8]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, neutral-1914, central-powers-occupied-1914-11, austria-hungary-1914, italy-1915]
+  routes:
+    - id: hipper-1915-dogger-bank
+      family: germany
+      stations: [Wilhelmshaven, Dogger Bank, Wilhelmshaven]
+      passage: "Scheer, chapter VI, pp. 76 to 85; Corbett, Naval Operations, vol. 2, chapter V, pp. 84 to 98"
+      basis: reconstruction
+      why: "Corbett has the force leave its anchorage at Wilhelmshaven and Scheer has it at the south-east edge of the bank at daybreak. The way home is the south-easterly chase, past the place where the Blücher sank, 54° 25' N, 5° 25' E (030.15). The line between these points is inferred."
+    - id: beatty-1915-dogger-bank
+      family: britain
+      stations: [Rosyth, Dogger Bank]
+      passage: "Corbett, Naval Operations, vol. 2, chapter V, pp. 84 to 98"
+      basis: reconstruction
+      why: "Corbett gives Rosyth, a course of about south-east round the north of the bank, and the meeting point on its north-east part. The line then follows the chase south-east and ends short of the Blücher's place, since the Lion fell out before it sank."
+    - id: tyrwhitt-1915-dogger-bank
+      family: britain
+      stations: [Harwich, Dogger Bank]
+      passage: "Corbett, Naval Operations, vol. 2, chapter V, pp. 84 to 86"
+      basis: reconstruction
+      why: "Corbett gives Harwich and the meeting point on the north-east part of the bank, and no course between them. The line runs through open sea."
+  markers:
+    rosyth: { name: Rosyth, what: "Beatty's base; about 56.02 N 3.43 W. In the britain colour", note: "Beatty's five battlecruisers sail, 23 January 1915", basis: sourced }
+    harwich: { name: Harwich, what: "Tyrwhitt's base; about 51.95 N 1.29 E. In the britain colour", note: "Tyrwhitt's ships sail in fog, 23 January 1915", basis: sourced }
+    wilhelmshaven: { name: Wilhelmshaven, what: "Hipper's base; about 53.52 N 8.13 E. In the germany colour", note: "Hipper's ships sail, evening of 23 January 1915", basis: sourced }
+    dogger-bank-battle: { name: Dogger Bank, what: "the north-east part of the bank, where the British ships meet and the first shots are fired; about 55.0 N 3.5 E. The card stands apart from it, where the Blücher sank", note: "First shots at dawn, 24 January 1915", basis: reconstruction, why: "Corbett puts the meeting point on the north-east part of the bank and the first gun flashes near it, and gives no coordinates (030.6, 030.7)." }
+  unmarked:
+    Heligoland: "the ships run past it for home; the event does not turn on it"
+
+the-war-zone-declared:
+  bbox: [-12.0, 48.2, 8.0, 61.5]
+  zones: [germany-1914, britain-1914, france-1914, belgium-1914, neutral-1914, central-powers-occupied-1914-11,
+    austria-hungary-1914, italy-1915, portugal-1914]
+  markers:
+    war-zone: { name: the war zone, what: "the waters around Great Britain and Ireland; an icon in the open sea south-west of Ireland, about 50.3 N 9.0 W. In the germany colour", note: "Declared on 4 February 1915, in force on 18 February", basis: reconstruction, why: "The notice names the waters around Great Britain and Ireland with the whole Channel (030.20). An area has no one point: this one lies inside it, clear of the coasts." }
+    english-channel: { name: the Channel, what: "all of it is in the war zone; about 50.1 N 1.8 W. In the germany colour", note: "All of it lies in the war zone", basis: sourced }
+    dieppe-1915: { name: Dieppe, what: "the port off which a ship is torpedoed on the day the zone opens; about 49.93 N 1.08 E. In the france colour", note: "A ship is torpedoed off here, 18 February 1915", basis: sourced }
+    dover-strait-1915: { name: the Strait of Dover, what: "near its approach the Norwegian tanker Belridge is torpedoed; about 51.0 N 1.45 E. In the neutral colour", note: "Neutral tanker Belridge hit near here, February 1915", basis: reconstruction, why: "Corbett has the Belridge hit in the approach to the strait and gives no point (030.29); the icon stands in the strait." }
+    shetland-islands: { name: the Shetland Islands, what: "the north edge: ships north of the islands are not threatened; about 60.35 N 1.25 W. In the britain colour", note: "Ships north of here are not threatened", basis: sourced }
+  unmarked:
+    the North Sea: "named for the part the notice leaves out: the zone lies on both sides of Britain"
+    Ireland: "inside the war zone, and drawn as land of the britain family"
+    Más a Tierra: "off Chile, far outside the frame, and told in a line: a frame that held it would lose the war zone"
+    the Falkland Islands: "outside the frame, named in one clause as the battle the Dresden got away from"
+
+the-lusitania:
+  bbox: [-11.5, 49.6, -1.8, 54.6]
+  zones: [britain-1914, france-1914]
+  routes:
+    - id: lusitania-1915-kinsale
+      family: britain
+      stations: [New York, the Old Head of Kinsale]
+      passage: "Corbett, Naval Operations, vol. 2, chapter XX, pp. 391 to 393"
+      basis: reconstruction
+      why: "Corbett has the ship leave New York, pass wide of the Fastnet, see the Irish coast at Brow Head and run about ten miles off the Old Head of Kinsale. The ocean part is inferred. The line comes in from the west edge of the frame and ends where the ship sank: it never reached Liverpool."
+  markers:
+    lusitania-wreck: { name: the Old Head of Kinsale, what: "where the Lusitania is torpedoed and sinks, about ten miles off the headland; about 51.42 N 8.55 W. In the britain colour", note: "The Lusitania sinks off here, 7 May 1915", basis: sourced, rank: 2 }
+    queenstown: { name: Queenstown, what: "the port where the survivors are landed; about 51.85 N 8.29 W. In the britain colour", note: "The survivors are landed here, 7 May 1915", basis: sourced }
+    liverpool: { name: Liverpool, what: "the port the Lusitania was bound for; about 53.41 N 2.99 W. In the britain colour", note: "The port the Lusitania was bound for", basis: sourced }
+  unmarked:
+    Ireland: "the land of the frame: the Old Head of Kinsale and Queenstown stand for its coast"
+    the North Sea: "outside the frame, named once as the sea the U-boats keep to"
+    the Atlantic: "the open sea of the frame"
+    New York: "outside the frame: the route comes in from there, and a frame that held it would push the wreck, Queenstown and Liverpool into one spot"
+    the Mediterranean: "outside the frame, named once as the sea the U-boats turn to"
+    the Channel: "named once, in the order of 18 September that calls the U-boats back"
+
+the-fort-at-garua:
+  bbox: [11.3, 6.8, 15.7, 11.5]
+  zones: [germany-1914, britain-1914, france-1914, allies-occupied-1915-05]
+  routes:
+    - id: cunliffe-1915-garua
+      family: britain
+      stations: [Gurin, Garua, Ngaundere]
+      passage: "Second Battle of Garua (Wikipedia), Background and Aftermath; Njung, pp. 180 to 184"
+      basis: reconstruction
+      why: "The article has Cunliffe's force at Gurin the day after the raid, then before Garua, then on the way south to Ngaundere; Njung gives the siege and the taking of Ngaundere on 28 to 29 June. The roads between the places are inferred."
+  markers:
+    garua: { name: Garua, what: "the German fort on the Benue; about 9.30 N 13.40 E. It waits under the card. In the germany colour", note: "The fort surrenders on 10 June 1915", basis: sourced }
+    gurin: { name: Gurin, what: "the post in Nigeria that the Germans raid; about 9.1 N 12.8 E, near the border. In the britain colour", note: "Raided by the Germans in April 1915", basis: sourced }
+    mora: { name: Mora, what: "the last German post in the north; about 11.05 N 14.14 E. In the germany colour", note: "The last German post in the north", basis: sourced }
+    ngaundere: { name: Ngaundere, what: "the town on the plateau the Allies take after Garua; about 7.32 N 13.58 E. In the britain colour", note: "Taken by the Allies, 28 to 29 June 1915", basis: sourced }
+  unmarked:
+    the Benue: "the river under Garua, drawn by the map itself: a marker would stand on that of the town"
+
+south-west-africa-surrenders:
+  bbox: [14.8, -21.2, 19.4, -18.2]
+  zones: [germany-1914, britain-1914, portugal-1914, allies-occupied-1915-07]
+  routes:
+    - id: myburgh-1915-tsumeb
+      family: britain
+      stations: [the Waterberg, Gaub, Tsumeb]
+      passage: "Garcia, pp. 109 to 110; Stapleton, Union of South Africa, South African Invasion of German South West Africa"
+      basis: reconstruction
+      why: "Garcia has Myburgh at the Waterberg on 26 June, at Gaub on 2 July and then at Tsumeb. The line between the places is inferred. It starts at the Waterberg and not where the column set out on 18 June: that place is in no form of names.yaml."
+    - id: brits-1915-namutoni
+      family: britain
+      stations: [Etosha Pan, Namutoni]
+      passage: "Garcia, p. 110; Stapleton, Union of South Africa, South African Invasion of German South West Africa"
+      basis: reconstruction
+      why: "Garcia has Brits at Ombika on 3 July and Okakuejo on 4 July, by the Etosha Pan, and at Namutoni on 8 July. The line runs along the south side of the pan from its south-west corner, which is inferred from these places."
+  markers:
+    waterberg: { name: the Waterberg, what: "the plateau Myburgh rides by on the wide way round to Tsumeb; about 20.4 S 17.3 E. In the britain colour", note: "Myburgh's riders are here on 26 June 1915", basis: sourced }
+    otavi: { name: Otavi, what: "the railway town Ritter is to hold; about 19.64 S 17.34 E. It waits under the card. In the germany colour", note: "Botha beats Ritter here, 1 July 1915", basis: sourced }
+    tsumeb: { name: Tsumeb, what: "the end of the railway, where Franke gets ready and Myburgh comes in from the east; about 19.25 S 17.72 E. In the germany colour", note: "Surrenders to Myburgh, 6 July 1915", basis: sourced }
+    namutoni: { name: Namutoni, what: "the German post at the east end of the Etosha Pan; about 18.81 S 16.94 E. In the germany colour", note: "Surrenders to Brits, 8 July 1915", basis: sourced }
+    khorab: { name: Khorab, what: "the farm on the railway north of Otavi where the German force is shut in; about 19.5 S 17.4 E. In the germany colour", note: "The German force surrenders, 9 July 1915", basis: reconstruction, rank: 2, why: "The sources give the name (030.84), and names.yaml puts it north of Otavi. The point, a little up the line from Otavi, is inferred." }
+  unmarked:
+    Africa: "part of the names German South West Africa and South Africa"
+    Otavifontein: "beside Otavi: the card stands there"
+    Gaub: "a small fight on Myburgh's way, on the route"
+    Windhoek: "fallen in May, before the page: south of the frame, since a frame that held it would push Otavi, Khorab and Tsumeb into one spot"
+    Etosha Pan: "the start of Brits's route, passed through"
+
+the-konigsberg-destroyed:
+  bbox: [38.4, -8.7, 40.6, -6.5]
+  # Mafia Island is Allied from 10 to 12 January 1915, the day is disputed (030.113): the stage of 6 July carries it.
+  zones: [germany-1914, britain-1914, allies-occupied-1915-07]
+  routes:
+    - id: monitors-1915-rufiji
+      family: britain
+      stations: [Mafia Island, the Rufiji]
+      passage: "Corbett, Naval Operations, vol. 3, chapter III, pp. 64 to 67"
+      basis: reconstruction
+      why: "Corbett has the monitors lie at Mafia Island, enter a northern mouth of the river and anchor some four miles up. The line over the open water is inferred. It is drawn once for both attacks."
+  markers:
+    rufiji-delta: { name: the Rufiji delta, what: "the northern mouth by which the monitors go in on both days; about 7.7 S 39.37 E. The card stands farther up the river, on the ship. In the germany colour", note: "The monitors go in here, 6 and 11 July 1915", basis: reconstruction, why: "Corbett names a northern mouth of the river (vol. 3, p. 64) and gives no coordinates." }
+    mafia-island: { name: Mafia Island, what: "the British base for the monitors and the aircraft; about 7.85 S 39.78 E. In the britain colour", note: "Base of the monitors and aircraft, June to July 1915", basis: sourced }
+    dar-es-salaam: { name: Dar es Salaam, what: "the port where five of the cruiser's guns are mounted; about 6.82 S 39.29 E. In the germany colour", note: "Five of the Königsberg's guns are mounted here", basis: sourced }
+  unmarked:
+    Africa: "part of the name German East Africa"
+    the Indian Ocean: "the open sea of the frame"
+    Malta: "outside the frame: named as the place the monitors were towed from"
+    the Red Sea: "outside the frame: named as the way they came"
+
+the-boats-of-lake-tanganyika:
+  bbox: [24.4, -12.4, 32.0, -4.0]
+  zones: [germany-1914, belgium-1914, britain-1914, portugal-1914]
+  routes:
+    - id: mimi-and-toutou-1915-lukuga
+      family: britain
+      stations: [Cape Town, Elisabethville, Fungurume, the Lualaba, Lukuga]
+      passage: "Newbolt, Naval Operations, vol. 4, chapter IV, pp. 81 to 82; The National Archives, Twickenham to Tanganyika"
+      basis: reconstruction
+      why: "Newbolt gives the railway to Fungurume, 140 miles of road, the Lualaba and two more railways to Lukuga; the National Archives give Elisabethville. The line between the places is inferred. It comes in from the south edge of the frame."
+  markers:
+    elisabethville: { name: Elisabethville, what: "the town in the Belgian Congo the railway from Cape Town goes through; about 11.66 S 27.48 E. In the belgium colour", note: "The boats come through by railway, summer of 1915", basis: sourced }
+    fungurume: { name: Fungurume, what: "the end of the railway, where the road through the bush starts; about 10.6 S 26.3 E. In the belgium colour", note: "Railway ends, the road starts, August 1915", basis: sourced }
+    lukuga: { name: Lukuga, what: "the Belgian harbour on the west shore from which the boats fight; about 5.93 S 29.19 E. In the belgium colour", note: "The Kingani is captured off here, 26 December 1915", basis: sourced }
+    kigoma: { name: Kigoma, what: "the German base on the east shore; about 4.88 S 29.63 E. In the germany colour", note: "Base of the German steamers", basis: sourced }
+  unmarked:
+    Africa: "part of the names German East Africa and South Africa"
+    Lake Tanganyika: "the lake itself, drawn by the map: the card stands on it"
+    the Thames: "outside the frame: named as the start of the journey"
+    Cape Town: "outside the frame: the route comes in from there, and a frame that held it would leave the lake too small to read"
+    the Lualaba: "the river the boats go down, on the route"

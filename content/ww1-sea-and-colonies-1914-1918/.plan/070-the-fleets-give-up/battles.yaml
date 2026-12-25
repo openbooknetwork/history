@@ -1,0 +1,85 @@
+# battles.yaml: the battle agents and the fact checker read it.
+- id: zeebrugge-1918
+  page: zeebrugge
+  phases: false
+  name: Zeebrugge Raid
+  date: "22 – 23 April 1918"
+  site: Zeebrugge
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [Roger Keyes]
+      strength: "Newbolt: 82 officers and 1,698 seamen and marines, Ostend included; the British government's history
+        blog: 1,700 men in 76 ships"
+      strength_claims: ["070.5"]
+      casualties: "Carpenter: about 170 killed, 400 wounded and 45 missing; the British government's history blog:
+        around 200 killed and 400 wounded"
+      casualties_claims: ["070.13"]
+    - name: Germany
+      family: germany
+      commanders: [Ludwig von Schröder]
+      casualties: "Karau, as the article gives him: 8 dead and 16 wounded; the British government's history blog: 24
+          men"
+      casualties_claims: ["070.14"]
+  outcome: "The canal mouth is blocked only in part and submarines pass within days; the attempt on Ostend fails"
+- id: lioma-1918
+  page: lioma
+  phases: false
+  name: Battle of Lioma
+  date: "30 – 31 August 1918"
+  site: Lioma
+  sides:
+    - name: Britain
+      family: britain
+      commanders: [George Giffard]
+      strength: "Anderson: 900 in the fight of 30 August"
+      strength_claims: ["070.83"]
+      casualties: "Anderson: by a report 5 killed and 133 wounded; the article: 32 killed, 59 wounded and 15 missing in
+        one battalion alone"
+      casualties_claims: ["070.33"]
+    - name: Germany
+      family: germany
+      commanders: [Paul von Lettow-Vorbeck]
+      strength: "Anderson: 667 in the fight of 30 August"
+      strength_claims: ["070.31"]
+      casualties: "Lettow-Vorbeck: 29 killed, 27 wounded, 34 missing and 5 captured; Anderson: 30 killed, 69 wounded and
+        36 captured or missing over the two days"
+      casualties_claims: ["070.32"]
+  outcome: "No plain victor: the attack fails, and the British fail to surround the Germans"
+- id: durazzo-1918
+  page: durazzo
+  phases: false
+  name: Bombardment of Durazzo
+  date: "2 October 1918"
+  site: Durazzo
+  sides:
+    - name: Allies
+      family: italy
+      commanders: []
+      forces:
+        - name: Italy
+          family: italy
+          commanders: [Osvaldo Paladini]
+          strength: "Sims and Kelly: three cruisers to shell the port, and the battleship Dante Alighieri in the
+            covering force"
+          strength_claims: ["070.40"]
+        - name: Britain
+          family: britain
+          commanders: [Howard Kelly]
+          strength: "Sims and Kelly: three light cruisers to shell the port"
+          strength_claims: ["070.40"]
+          casualties: "Rauchensteiner: one light cruiser torpedoed, the Weymouth"
+          casualties_claims: ["070.43"]
+        - name: United States
+          family: usa
+          commanders: [Charles P. Nelson]
+          strength: "12 submarine chasers (US Navy history office)"
+          strength_claims: ["070.35"]
+    - name: Austria-Hungary
+      family: austria-hungary
+      commanders: []
+      strength: "Two destroyers, a torpedo boat and two submarines (US Navy history office)"
+      strength_claims: ["070.42"]
+      casualties: "Not known"
+      casualties_claims: ["070.45"]
+  outcome: "The port is shelled; what the shelling did to it is disputed"

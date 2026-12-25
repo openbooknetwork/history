@@ -1,0 +1,67 @@
+- id: dover-strait
+  title: "Night Fight off Dover"
+  date: "20 – 21 April 1917"
+  when: "1917-04-20"
+  until: "1917-04-21"
+  tells: >-
+    On the evening of 20 April two groups of German destroyers leave Zeebrugge and shell Calais and Dover. Soon after
+    midnight the Swift and the Broke meet one group of six near the Goodwin Sands and sink two of them, one by
+    ramming. It is a small success in the worst month: submarines sink about 860,000 tons of shipping in April.
+  rests_on: ["060.1", "060.2", "060.3", "060.4", "060.5", "060.6", "060.7", "060.8", "060.9", "060.11", "060.12"]
+  markers: [zeebrugge, calais, dover, south-goodwin]
+  battles:
+    - { id: dover-strait-1917, phases: false }
+- id: the-first-convoys
+  title: "The First Convoys"
+  date: "May – November 1917"
+  when: "1917-05-10"
+  until: "1917-11-17"
+  tells: >-
+    On the evening of 10 May sixteen steamers leave Gibraltar together under escort, and on 24 May twelve more leave
+    Hampton Roads for Britain. Both trials work, regular convoys follow, and from the summer the losses fall: of the
+    ships that come home in convoy across the North Atlantic, about one in a hundred is lost. In a line, the second
+    battle of Heligoland Bight of 17 November, a British attack on German minesweepers, decides nothing.
+  rests_on: ["060.12", "060.13", "060.14", "060.15", "060.16", "060.17", "060.18", "060.19", "060.20", "060.21", "060.22", "060.23", "060.24", "060.25", "060.26", "060.27"]
+  markers: [gibraltar, hampton-roads, devonport, heligoland-bight]
+  battles: []
+- id: strait-of-otranto
+  title: "The Raid on the Strait of Otranto"
+  date: "15 May 1917"
+  when: "1917-05-15"
+  tells: >-
+    Before dawn three Austro-Hungarian light cruisers under Horthy sink 14 of the 47 drifters whose nets are meant to
+    shut submarines in the Adriatic, while two destroyers attack an Italian convoy near Valona. British, Italian and
+    French ships from Brindisi cut in and cripple the Novara, but help from Cattaro brings her home, and a submarine
+    torpedoes the Dartmouth. The raid wins in tactics and decides nothing larger: the drifters go on, for a time by
+    day only.
+  rests_on: ["060.28", "060.29", "060.30", "060.31", "060.32", "060.33", "060.34", "060.35", "060.36", "060.37", "060.38", "060.39", "060.40", "060.41"]
+  markers: [strait-of-otranto, brindisi, cattaro, valona, durazzo]
+  battles:
+    - { id: otranto-1917, phases: false }
+- id: mahiwa
+  title: "Four Days at Mahiwa"
+  date: "15 – 18 October 1917"
+  when: "1917-10-15"
+  until: "1917-10-18"
+  tells: >-
+    In the south of German East Africa the British push inland from Lindi, and a Nigerian brigade sent round to cut
+    the road is surrounded at Mahiwa. Lettow-Vorbeck brings up companies to join Wahle, the columns from Lindi attack
+    to reach the Nigerians, and both sides fight to a standstill in the bloodiest battle of the campaign. The British
+    advance from Lindi stops for about three weeks, and the Germans have used up much of their ammunition.
+  rests_on: ["060.42", "060.43", "060.44", "060.45", "060.46", "060.47", "060.48", "060.49", "060.50", "060.51", "060.52", "060.53", "060.54", "060.55", "060.56", "060.69"]
+  markers: [lindi, nyangao, mahiwa, namupa-mission]
+  battles:
+    - { id: mahiwa-1917, phases: false }
+- id: ngomano
+  title: "Across the Rovuma"
+  date: "25 November 1917"
+  when: "1917-11-25"
+  tells: >-
+    Short of food and ammunition, Lettow-Vorbeck crosses the Rovuma into Portuguese East Africa, today Mozambique,
+    and on the same day storms the Portuguese camp at Ngomano. The rifles and about 250,000 rounds taken there arm his
+    force again, and it marches south up the Lugenda in search of food. The Germans have left their colony, and the
+    war in East Africa goes on in a Portuguese one.
+  rests_on: ["060.57", "060.58", "060.59", "060.60", "060.61", "060.62", "060.63", "060.64", "060.65", "060.66", "060.67", "060.68", "060.69"]
+  markers: [rovuma, ngomano, lugenda]
+  battles:
+    - { id: ngomano-1917, phases: false }

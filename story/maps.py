@@ -10,6 +10,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
+from . import zonepatches
 from .disk import ROOT, read_json_yaml
 # The plan and page files are only read here and by the callers of SectionMaps.plan, which build new mappings and
 # digests from them, so the memo's own data is handed out with copy=False.
@@ -182,11 +183,15 @@ class SectionMaps:
         if bbox and not (isinstance(bbox, list) and len(bbox) == 4):
             lacks.append("a `bbox` of four numbers, west, south, east, north")
         # a zone that has a stage on this page is listed as that stage: the engine cuts a zone once for the story
-        stages = Stages(self.story).of(page["id"])
-        zones = [stages.get(zone, zone) for zone in ids(planned.get("zones"))]
-        if sorted(ids(data.get("zones")), key=str) != sorted(zones, key=str):
-            swaps = ", ".join(f"`{stages[zone]}` for `{zone}`" for zone in ids(planned.get("zones")) if zone in stages)
-            lacks.append("the `zones` of map.yaml" + (f", with {swaps}, as .plan/stages.yaml gives" if swaps else ""))
+        stages, listed = Stages(self.story).of(page["id"]), ids(planned.get("zones"))
+        due = zonepatches.joined(listed, zonepatches.recorded(self.story).get(page["id"]))
+        if sorted(ids(data.get("zones")), key=str) != sorted((stages.get(zone, zone) for zone in due), key=str):
+            # each file that gives the page a zone map.yaml does not hold is named: the page is put right from it
+            added = ", ".join(f"`{zone}`" for zone in due[len(listed):])
+            swaps = ", ".join(f"`{stages[zone]}` for `{zone}`" for zone in due if zone in stages)
+            given = [f"with {added} of .plan/{zonepatches.FILE}"] if added else []
+            given += [f"with {swaps}, as .plan/stages.yaml gives"] if swaps else []
+            lacks.append("the `zones` of map.yaml" + (", " + ", and ".join(given) if given else ""))
         if sorted(ids(data.get("routes"))) != sorted(ids(planned.get("routes"))):
             lacks.append("the `routes` of map.yaml")
         if ids(data.get("markers")) != ids(page.get("markers")):

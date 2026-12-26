@@ -209,9 +209,12 @@ launcher again.
 
 **Land left bare, found in `build`.** The plan's check holds each page to the zones whose land lies in its frame.
 In `plan` it reads the zone planner's rough shapes, and once the map keeper has drawn the zones it reads the
-drawings. A drawing can show land in a frame that the rough shape did not: `draw-maps` of that section then waits,
-and its message says "leaves land bare". No task of `build` changes a plan. Run `plan` again, where the section
-coordinator puts each line right, then `build`: change no `map.yaml` yourself.
+drawings. A drawing can show land in a frame that the rough shape did not. Where the map design gives the page
+that zone, the task `stage-zones` adds it by rule, in `.plan/zone-patches.yaml`, and nothing waits. The stop is
+only for a zone the design does not give the page, or one with a rough shape alone: `draw-maps` of that section
+then waits, and its message says "leaves land bare". No task of `build` changes a plan. Run `plan` again, where
+the section coordinator puts each line right, then `build`: change no `map.yaml` and no `zone-patches.yaml`
+yourself.
 
 ## Lean by default
 

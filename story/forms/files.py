@@ -25,7 +25,7 @@ from story.forms.claims import Claims
 from story.forms.design import Design
 from story.forms.names import Names
 from story.forms.pages import PageList
-from story.forms.plan import Battles, PlanMap, PlanText
+from story.forms.plan import ZONE_PATCHES, Battles, PlanMap, PlanText, ZonePatches
 from story.forms.rough import FILE as ROUGH
 from story.forms.rough import Rough, closed
 from story.forms.rulings import Rulings
@@ -254,6 +254,12 @@ class Files:
     def rough(self):
         return self.form(Rough, self.plan / ROUGH)
 
+    def zone_patches(self):
+        """The zones `build` adds to pages. A story has no file while nothing is added: then they read as an empty
+        file, with no line."""
+        file = self.plan / ZONE_PATCHES
+        return self.form(ZonePatches, file) if self.written(file) else read_data(ZonePatches, {}, ZONE_PATCHES)
+
     def closed(self):
         """The rough zones as rings, by zone id, and the lines of M8: closed once for all the rules of a
         validation, which each ask for them."""
@@ -314,6 +320,12 @@ class Files:
                 claims |= {claim.id: claim for claim in found.claims}
                 written |= set(found.claims.written)
         return claims, written
+
+
+def own(files, section):
+    """The pages of a section that are no phase pages, by id."""
+    pages = files.own_pages(section).value
+    return {page.id: page for page in pages.pages} if pages else {}
 
 
 def _pages(data, battle):

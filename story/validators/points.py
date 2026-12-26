@@ -22,7 +22,7 @@ import sys
 import numpy as np
 
 from . import turf
-from .. import yamlread
+from .. import yamlread, zonepatches
 from .common import story_dir
 
 USAGE = ("usage: python -m story.validators.points <story> <section number> [--near <km>] [--cache <dir>], "
@@ -109,13 +109,15 @@ def _section_pages(story, number):
         if not os.path.exists(map_file):
             notes.append(f"note: {folder} has no map.yaml yet, so no page has zones or a frame.\n")
         listed = read(os.path.join(folder, "pages.yaml"))
+        added = zonepatches.recorded(story)  # a page is drawn with them, so a marker in one stands on no bare land
         pages = []
         for p in listed if isinstance(listed, list) else [listed]:
             if not get(p, "id") or get(p, "phase_of"):
                 continue
             entry = get(plan_map, str(p["id"]))
             pages.append({"id": p["id"], "markers": get(p, "markers", []),
-                          "zones": get(entry, "zones", []), "bbox": get(entry, "bbox")})
+                          "zones": zonepatches.joined(get(entry, "zones", []), added.get(str(p["id"]))),
+                          "bbox": get(entry, "bbox")})
         return pages, os.path.join(folder, "pages.yaml"), notes
     name = numbered(os.path.join(story, "pages"), number)
     if not name:

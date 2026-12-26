@@ -4,7 +4,9 @@
 
 Each zone that loses land page by page has a stage for each cut. Winslow makes the stages by itself, by rule, from
 each page's list of zones in the plan and from the outlines: a stage is an entry of `shared/zones.yaml` that takes
-the zone's outline and stands on the pages of one cut alone. You are asked only where the rule could not read an
+the zone's outline and stands on the pages of one cut alone. The same run first writes
+`content/<story>/.plan/zone-patches.yaml`: each zone that the map design gives a page, that has land of its drawing
+in the page's frame and that the page's plan does not list. You are asked only where the rule could not read an
 outline.
 
 ## Reads
@@ -31,6 +33,8 @@ outline.
 
 - Never write a stage, and never edit the block of `zones.yaml` between the two lines that name this task, or
   `content/<story>/.plan/stages.yaml`: a run writes both anew.
+- Never write, edit or delete `content/<story>/.plan/zone-patches.yaml`: a run makes it anew from the plan, the
+  map design and the drawings, and takes it away where no zone is added.
 
 ## Done
 

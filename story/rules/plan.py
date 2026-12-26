@@ -35,7 +35,15 @@ from story.forms.base import Fault
 from story.forms.battle import BattlePlan
 from story.forms.claims import Claims
 from story.forms.design import Design
-from story.forms.files import FETCHED, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, PLANNED_BEFORE_N7, Files, lines
+from story.forms.files import (
+    FETCHED,
+    PLANNED_BEFORE_M7,
+    PLANNED_BEFORE_N6,
+    PLANNED_BEFORE_N7,
+    Files,
+    lines,
+    own,
+)
 from story.forms.names import Names
 from story.forms.pages import PageList
 from story.forms.rough import FILE as ROUGH
@@ -44,10 +52,9 @@ from story.names import named, people_of
 from story.rules import validation
 from story.rules.pre_plan import PAGE_RULES, page_list_form, pages_file
 from story.validators.card_guard import authors, figure_text, places_of
-from story.shapes import Shapes
 from story.validators.names_check import NamesFileError, lower_words, reading, unnamed_in, words
-from story.validators.plan_zones import GRID, SHARE, Shape
-from story.validators.view import OffMap, frames
+from story.validators.plan_zones import Shape
+from story.zonepatches import bare
 
 ARCHITECT, NAMES, OVERSEER, SECTION = "map-architect", "names", "overseer", "section-coordinator"
 PLANNER = "zone-planner"
@@ -456,12 +463,6 @@ def plan_form(files, section):
             yield from lines(files.card(battle.id))
 
 
-def own(files, section):
-    """The pages of a section that are no phase pages, by id."""
-    pages = files.own_pages(section).value
-    return {page.id: page for page in pages.pages} if pages else {}
-
-
 def zones_fit_their_pages(files, section):
     """M2, C47, C48: a page shows a zone of the design for this section, on the pages the design gives it, and
     only where a span of the zone meets the days of the page."""
@@ -534,77 +535,33 @@ def boxes_and_tallies(files, section):
             )
 
 
-def stands_on(design, zone, day):
-    return any(
-        not earlier(day, moment(span.start)) and (span.to is None or not earlier(moment(span.to), day))
-        for span in design.spans(zone)
-    )
-
-
 def no_land_is_left_bare(files, section):
-    """M7: a page lists every zone of the design that stands on its `when` and has land in its frame, on any of the
-    three screens, or a zone of the same family, or names one under `bare`. The page is judged alone, by the day,
-    the design and the shapes, so that the line comes in `plan` and not after the page's neighbours are built. Land
-    under a zone the page lists is coloured, so it counts for no other zone. A family gets one line a page, for
-    its first zone in the design's order, so that the key of an ask holds when a shape moves. No zone is exempt:
-    where the design does not give the zone to the page the line says so, since listing it would break C47 or C48."""
-    design, plan, pages = files.design().value, files.map(section).value, own(files, section)
-    if design is None or plan is None or files.story.name in PLANNED_BEFORE_M7:
-        return
-    shapes, family = Shapes(files, design), {zone.id: zone.family for zone in design.zones}
-    for name, entry in plan.pages.items():
-        page, box, listed = pages.get(name), entry.bbox, list(entry.zones or ())
-        if page is None or not (box[0] < box[2] and box[1] < box[3]):  # M4 says the box
-            continue
-        answered = {family.get(zone) for zone in (*listed, *(entry.bare or {}))}
-        due = [
-            zone
-            for zone in design.zones
-            if zone.family not in answered and stands_on(design, zone, moment(page.when)) and shapes.of(zone.id)[0]
-        ]
-        try:
-            screens = frames(box) if due else ()
-        except OffMap:  # a box that is no place on Earth lies outside the `extent`: M4 says so
-            continue
-        worst = {}
-        for screen in screens:
-            west, south, east, north = screen["box"]
-            xs = west + (east - west) * (np.arange(GRID[0]) + 0.5) / GRID[0]
-            ys = south + (north - south) * (np.arange(GRID[1]) + 0.5) / GRID[1]
-            coloured = np.zeros(GRID, dtype=bool)
-            for zone in listed:
-                shape, _ = shapes.of(zone)
-                if shape is not None:
-                    coloured |= shape.holds(xs, ys)
-            for zone in due:
-                share = (shapes.of(zone.id)[0].holds(xs, ys) & ~coloured).mean()
-                if share >= SHARE and share > worst.get(zone.id, (0, None))[0]:
-                    worst[zone.id] = (share, screen["name"])
-        said = set()
-        for zone in due:
-            if zone.id not in worst or zone.family in said:
-                continue
-            said.add(zone.family)
-            (share, screen), rough = worst[zone.id], shapes.of(zone.id)[1]
-            given = section in zone.sections and (zone.on(section) is None or name in zone.on(section))
-            holds = f"{'its rough shape (a guess) ' if rough else ''}holds {share * 100:.1f}% of a {screen}, bare"
-            where = f"it stands on {page.when} and {holds}, for the page `{name}`"
-            if not given:
-                line = (
-                    f"map.yaml: `{zone.id}` under `bare` with the reason, or an ask to the map architect, who does "
-                    f"not give it to this page: {where}"
-                )
-            else:
-                # a drawing is the last word on where the land lies, so only the zone's days are left to ask about
-                ask = (
-                    "zone planner where its land does not reach the frame" if rough
-                    else "map architect where it does not stand on that day"
-                )
-                line = (
-                    f"map.yaml: `{zone.id}` under `zones`, or under `bare` with the reason, or an ask to the {ask}: "
-                    f"{where}"
-                )
-            yield Fault(line, "M7", PLANNER if given and rough else ARCHITECT, f"M7 {zone.id} {name}")
+    """M7: a page lists every zone of the design that stands on its `when` and has land in its frame, or a zone of
+    the same family, or names one under `bare`. The judgment is `bare` of story/zonepatches.py, which `build`
+    shares, so that the line comes in `plan` and the two never disagree; a zone `build` added by rule counts as
+    listed. No zone is exempt: where the design does not give the zone to the page the line says so, since listing
+    it would break C47 or C48."""
+    for found in bare(files, section, patched=True):
+        zone, name, rough = found.zone, found.page, found.rough
+        guess = "its rough shape (a guess) " if rough else ""
+        holds = f"{guess}holds {found.share * 100:.1f}% of a {found.screen}, bare"
+        where = f"it stands on {found.when} and {holds}, for the page `{name}`"
+        if not found.given:
+            line = (
+                f"map.yaml: `{zone}` under `bare` with the reason, or an ask to the map architect, who does "
+                f"not give it to this page: {where}"
+            )
+        else:
+            # a drawing is the last word on where the land lies, so only the zone's days are left to ask about
+            ask = (
+                "zone planner where its land does not reach the frame" if rough
+                else "map architect where it does not stand on that day"
+            )
+            line = (
+                f"map.yaml: `{zone}` under `zones`, or under `bare` with the reason, or an ask to the {ask}: "
+                f"{where}"
+            )
+        yield Fault(line, "M7", PLANNER if found.given and rough else ARCHITECT, f"M7 {zone} {name}")
 
 
 def places_are_named(files, section):

@@ -123,7 +123,9 @@ class StageZones(StoryTask):
     """Each zone that loses land page by page has its stages: an entry of `shared/zones.yaml` for each cut, and
     `.plan/stages.yaml`, which says which page shows which. The engine cuts a zone once for the whole story, so
     without them a page shows the land a zone loses later as a hole. Winslow makes them itself, by rule, from the
-    plan's zone lists and the outlines: an agent is asked only where an outline cannot be read. It comes after
+    plan's zone lists and the outlines: an agent is asked only where an outline cannot be read. The same run
+    first writes `.plan/zone-patches.yaml`, the zones the map design gives a page and its locked plan does not
+    list, since a zone a page gains can move a stage (story/zonepatches.py). It comes after
     share-zones, which can turn a zone's file into an entry, and before any page is drawn. The stages are no part
     of the fingerprint of draw-zones, so a stage that changes opens no audit of the zones."""
 

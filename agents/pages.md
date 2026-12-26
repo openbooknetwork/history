@@ -91,6 +91,10 @@ These hold for a story whose pages each list their zones.
   zone cut back in stages takes one `zones.yaml` entry per stage. In a story built since 24 December 2026 the task
   `stage-zones` of `build` makes these entries by rule, and `.plan/stages.yaml` says which page lists which: no
   agent writes one, and a plan names the zone alone. `story/stages.py` holds the rule and the stories before it.
+- The same task adds a zone to a page whose plan does not list it, where the map design gives the page that zone
+  and its drawing has land in the page's frame. It writes them into `.plan/zone-patches.yaml`, and no agent does:
+  a page lists the zones of its `map.yaml`, then those of that file. A zone the design does not give the page
+  is not added: `build` stops there, and `plan` runs again.
 - Two icons that would stand on each other at a page's opening view show one at a time. The marker of the higher
   `rank` leads, with a count such as `+1` on its icon, and of equal rank the one the page lists first. The other
   waits under it and comes forward when the reader points at its name in the text, taps the count or zooms in.

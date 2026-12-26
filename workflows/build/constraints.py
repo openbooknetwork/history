@@ -20,8 +20,10 @@ class ImagesFound(Constraint):
 class NoLandBare(Constraint):
     """Of the task that draws a section's pages: no page of the section's plan leaves a zone's land bare, by M7 of
     the validation `plan`. In `plan` the rule read the rough shapes; once the zones are drawn it reads the
-    drawings, and a page can get a line it did not have. No task of the build may change a plan, and a page drawn
-    from a plan with such a line is drawn twice: so the pages wait, and the overseer runs `plan` again."""
+    drawings, and a page can get a line it did not have. A zone the map design gives the page is added by
+    `stage-zones`, so each line left here is one no rule can answer: a zone the design does not give the page, or
+    one with a rough shape alone. No task of the build may change a plan, and a page drawn from a plan with such
+    a line is drawn twice: so the pages wait, and the overseer runs `plan` again."""
 
     valid_types = ConstraintType.CHECKABILITY
 
@@ -51,7 +53,9 @@ class ZonesStaged(Constraint):
     """Of a task that writes a page's zones: the stages stand as the plan and the outlines give them. The engine
     cuts a zone once for the whole story, so a page shows a zone that loses land as the stage of its own cut, and
     `.plan/stages.yaml` says which. A page drawn before the record stands lists the wrong id and is drawn twice.
-    It passes for a story built before the rule, which has no record."""
+    It holds the zones added by rule too: `.plan/zone-patches.yaml` is what the plan, the design and the drawings
+    give as they stand, so a page lists no added zone the rule has since dropped. It passes for a story built
+    before the rule, which has no record."""
 
     valid_types = ConstraintType.CHECKABILITY
 

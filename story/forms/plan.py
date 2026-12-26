@@ -47,6 +47,10 @@ def a_tally(value):
     return value
 
 
+# The file of the zones that `build` adds to pages, in `.plan/`: story/zonepatches.py writes and reads it.
+ZONE_PATCHES = "zone-patches.yaml"
+# A page's zone list, in the plan's `map.yaml` and in the patch file: one type, so both give the same lines.
+ZoneIds = list[Slug]
 On = Annotated[Text, formed(rf"(?:marker|route|card) {SLUG}", "as `marker <id>`, `route <id>` or `card <battle id>`")]
 
 
@@ -92,7 +96,7 @@ class MapPage(Form):
     entry: ClassVar[str] = "the page `{}`"
 
     bbox: Box
-    zones: list[Slug] | None = None
+    zones: ZoneIds | None = None
     routes: Entries[Route] | None = None
     markers: Keyed[Marker] | None = None
     tally: Annotated[Any, AfterValidator(a_tally)] = None
@@ -111,6 +115,20 @@ class PlanMap(RootModel[Keyed[MapPage]]):
     @property
     def pages(self):
         return self.root
+
+
+class PatchPage(Form):
+    entry: ClassVar[str] = "the page `{}`"
+
+    zones: Annotated[ZoneIds, Field(min_length=1)]
+
+
+class ZonePatches(RootModel[Keyed[PatchPage]]):
+    """A `map.yaml` that holds `zones` alone, by page id."""
+
+    def of(self, page):
+        entry = self.root.get(page)
+        return tuple(entry.zones) if entry else ()
 
 
 class LeftOut(Form):

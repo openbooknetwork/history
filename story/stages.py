@@ -4,7 +4,10 @@ would show on each page all the land it loses in the story. A stage is an entry 
 the zone's outline and stands on the pages of one cut alone: the engine then cuts it by those pages' zones only.
 
 The stages follow from the plan's `map.yaml` files, the drawn outlines and the families' priorities, with no
-judgment, so no agent makes them. `.plan/stages.yaml` records which page shows which stage."""
+judgment, so no agent makes them. `.plan/stages.yaml` records which page shows which stage.
+
+A zone that the map design gives a page and a locked plan does not list is added by rule too, in the same run and
+before the stages, since a zone a page gains can move a stage: story/zonepatches.py."""
 
 import hashlib
 import json
@@ -17,7 +20,10 @@ import shapely
 from shapely.geometry import shape
 from shapely.ops import unary_union
 
+from . import zonepatches
 from .disk import parse_json_rules, read_json_yaml
+from .forms.files import Files
+from .forms.rough import FILE as ROUGH
 
 # The stories built before the rule, by folder name. Their stages were made by hand and their plans name them: by
 # the ids those plans list, the rule would move pages of seven of them to new ids, and each moved page opens the
@@ -146,6 +152,7 @@ class Stages:
         self.entries_file = self.story / "shared" / "zones.yaml"
         self.book = self.story.parent / "shared" / "zones"
         self.record = self.story / ".plan" / "stages.yaml"
+        self.patches = self.story / ".plan" / zonepatches.FILE
         # The digests of the inputs of the last run and of the record it wrote. Kept out of the record, which so
         # changes with a stage alone: every page generator is run again when a file of .plan/ changes.
         self.checked = self.story / ".plan" / "stages.checked"
@@ -171,15 +178,17 @@ class Stages:
         return sorted((self.story / ".plan").glob("*/map.yaml"))
 
     def pages(self):
-        """Each page's zone ids as the plan lists them, in the story's order. A phase page is in no map.yaml: the
-        check of a battle's pages holds it to the zones of its battle's page, so it adds no pair of zones."""
-        found = {}
+        """Each page's zone ids as the plan lists them, with the zones added by rule, in the story's order: a page
+        is drawn with both, and the engine cuts by what a page shows. A phase page is in no map.yaml: the check of
+        a battle's pages holds it to the zones of its battle's page, so it adds no pair of zones."""
+        found, added = {}, zonepatches.recorded(self.story)
         for file in self.maps():
             data, _ = read_json_yaml(file, copy=False)
             for page, entry in (data.items() if isinstance(data, dict) else ()):
                 zones = entry.get("zones") if isinstance(entry, dict) else None
-                if isinstance(zones, list):
-                    found[page] = [z.get("id") if isinstance(z, dict) else z for z in zones]
+                listed = [z.get("id") if isinstance(z, dict) else z for z in zones] if isinstance(zones, list) else None
+                if listed is not None or page in added:  # a page that lists no zone can gain one
+                    found[page] = zonepatches.joined(listed, added.get(page))
         return found
 
     def families(self):
@@ -220,14 +229,32 @@ class Stages:
             return book, props.get("family"), props.get("clip")
         return None, None, None
 
+    def designed(self):
+        """The ids of the zones of the map design, none where it does not read: the rule that adds a zone judges
+        each of them, listed by a page or not."""
+        data, _ = read_json_yaml(self.story / ".plan" / "map-design.yaml", copy=False) \
+            if (self.story / ".plan" / "map-design.yaml").is_file() else (None, None)
+        zones = data.get("zones") if isinstance(data, dict) else None
+        return [z["id"] for z in zones if isinstance(z, dict) and isinstance(z.get("id"), str)] \
+            if isinstance(zones, list) else []
+
+    def read(self):
+        """The files the two rules read, those that stand: the plan's map.yaml files and the outline of each zone
+        a page lists, for the stages; and for the added zones the design, the rough zones, each section's slice
+        and page list, and the outline of each zone of the design."""
+        plan, entries, files = self.story / ".plan", self.entries(), self.files()
+        zones = {z for zones in self.pages().values() for z in zones if isinstance(z, str)} | set(self.designed())
+        outlines = [self.source(zone, entries, files)[0] for zone in sorted(zones)]
+        named = [plan / "map-design.yaml", plan / ROUGH, *plan.glob("brief/*.yaml"), *plan.glob("*/pages.yaml")]
+        return sorted({*self.maps(), *(file for file in (*outlines, *named) if file and file.is_file())})
+
     def inputs(self):
-        """A digest of what the rule reads and of nothing else: the keeper's entries, the families, the plan's
-        map.yaml files and the outline of each zone a page lists. Never the block the task writes, so a run leaves
-        it as it found it, and never a path above the book's folder, so another checkout gives the same."""
-        entries, files = self.entries(), self.files()
+        """A digest of what the rules read and of nothing else: the keeper's entries, the families, the listed
+        zones and the files of `read`. Never the block the task writes, so a run leaves it as it found it, and
+        never a path above the book's folder, so another checkout gives the same."""
         zones = sorted({z for zones in self.pages().values() for z in zones if isinstance(z, str)})
-        read = [*self.maps(), *(file for zone in zones if (file := self.source(zone, entries, files)[0]))]
-        found = {str(f.relative_to(self.story.parent)): hashlib.sha256(f.read_bytes()).hexdigest() for f in read}
+        found = {str(f.relative_to(self.story.parent)): hashlib.sha256(f.read_bytes()).hexdigest()
+                 for f in self.read()}
         parts = [found, zones, outside(self.text()), self.families()]
         return hashlib.sha256(json.dumps(parts, sort_keys=True).encode()).hexdigest()
 
@@ -291,17 +318,25 @@ class Stages:
         return HEAD + "".join(f"{ident}: {json.dumps(stage, ensure_ascii=False)}\n"
                               for ident, stage in sorted(found.items()))
 
-    def stand(self, found):
+    def stand(self, found, added=None):
         """True where the record and the block are those of these stages, to the letter: a record a hand changed
-        would hold a page to a stage that is not its own."""
+        would hold a page to a stage that is not its own. With `added`, the zones the rule adds, the file of the
+        added zones is held to them in the same way; without, its digest in `marks` holds it."""
         _, inside = split(self.text())
         return (self.record.is_file() and self.record.read_text() == self.record_text(found)
-                and [line for line in inside or [] if line.strip()] == self.block(found))
+                and [line for line in inside or [] if line.strip()] == self.block(found)
+                and (added is None or self.patched(added)))
+
+    def patched(self, added):
+        """True where the file of the added zones is the one these zones give, and is not there where none is."""
+        return (self.patches.read_text() if self.patches.is_file() else "") == zonepatches.text(added)
 
     def marks(self):
-        """What `stages.checked` holds where the stages stand: the digest of the inputs, and of the record."""
-        record = hashlib.sha256(self.record.read_bytes()).hexdigest() if self.record.is_file() else ""
-        return json.dumps({"inputs": self.inputs(), "record": record})
+        """What `stages.checked` holds where the stages stand: the digest of the inputs, of the record and of the
+        file of the added zones."""
+        record, patches = (hashlib.sha256(file.read_bytes()).hexdigest() if file.is_file() else ""
+                           for file in (self.record, self.patches))
+        return json.dumps({"inputs": self.inputs(), "record": record, "patches": patches})
 
     def stale(self):
         """What the stages wait for, a line each: nothing where the record and the block are what the rule gives the
@@ -311,20 +346,32 @@ class Stages:
             return []
         if self.checked.is_file() and self.checked.read_text() == self.marks() and self.stand(self.recorded()):
             return []
+        # the added zones first: the stages are cut by them, and they are read in seconds where the stages take
+        # minutes
+        added = zonepatches.added(Files(self.story))
+        if not self.patched(added):
+            return [WAITS]
         try:
             found = self.compute()
         except StageError:
             return [WAITS]
-        if not self.stand(found):
+        if not self.stand(found, added):
             return [WAITS]
         write(self.checked, self.marks(), self.story)
         return []
 
     def settle(self):
-        """Computes the stages and writes the block, the record and the digests: what stopped it, a line each. A
-        story with no stage gets no block, and a file with none is not written."""
+        """Writes the file of the added zones, then computes the stages and writes the block, the record and the
+        digests: what stopped it, a line each. A story with no stage gets no block, and a file with none is not
+        written. A story with no added zone has no file of them: one that has emptied is taken away."""
         if not self.ruled:
             return []
+        # before the stages, which are cut by what each page shows
+        patches = zonepatches.text(zonepatches.added(Files(self.story)))
+        if not patches:
+            self.patches.unlink(missing_ok=True)
+        elif not (self.patches.is_file() and self.patches.read_text() == patches):
+            write(self.patches, patches, self.story)
         # A stage that stands outside the block, as a block that lost one of its lines or was written twice leaves
         # it, goes before anything is read: to the rule it would be an entry of the keeper's, whose id no stage may
         # take, and every stage of that cut would get a longer id. The record says which lines were the block's.

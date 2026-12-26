@@ -16,6 +16,8 @@ The context gives the folder of the section's plan under `plan`, and the folder 
 - The story's zones, in `content/<story>/shared/zones/` and `shared/zones.yaml`, and the routes of the section
   before yours, so a march goes on from where it ended.
 - `content/<story>/.plan/stages.yaml`, where it is written: each stage of a zone, with the pages that show it.
+- `content/<story>/.plan/zone-patches.yaml`, where it is written: the zones `build` adds to a page by rule, under
+  the page's id, as `zones`. The map design gives the page each of them, and the plan's list does not hold it.
 - The format of the files you write, and a page generator as a model where you keep one:
 
   ```
@@ -58,9 +60,16 @@ It lists each stretch of the section's routes that leaves its land or its water.
 
 1. **Pages.** A page that already has a folder keeps its id. The phase pages are the battle implementor's: leave a gap
    in the numbers after a battle's page for them.
-2. **Zones.** List on each page the zones `map.yaml` gives it. Where `stages.yaml` names your page under a stage of
-   one of them, list that stage in the zone's place, in the page and in your generator: the engine cuts a zone once
-   for the whole story, and the stage is the zone cut by your page's zones alone. The check names each such swap.
+2. **Zones.** A page's list is made in three steps, in this order, in the page and in your generator:
+   1. the zones `map.yaml` gives the page, in its order;
+   2. then, where `zone-patches.yaml` is written, each zone it gives the page under `zones` that the list does
+      not hold yet;
+   3. then, where `stages.yaml` names your page under a stage of a zone of that list, the stage in the zone's
+      place: the engine cuts a zone once for the whole story, and the stage is the zone cut by your page's zones
+      alone.
+
+   Your generator reads both files where they are written, and runs the same with neither. The check names each
+   added zone and each swap. Never write `zone-patches.yaml` or `stages.yaml`: the task `stage-zones` makes both.
    You draw no zone: one that is missing, or whose border does not fit your page, goes into your report.
 3. **Routes.** Draw each route through the stations `map.yaml` gives it. Keep a sea route on water and a land route on
    land along its whole length, and test it with `route_surface`: put right each stretch it lists, or say in your

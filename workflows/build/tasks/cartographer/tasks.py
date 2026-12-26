@@ -22,7 +22,9 @@ class DrawMaps(Producer, SectionTask):
     # the stages: a page lists a zone that loses land as the stage of its own cut
     dependencies = (AuditZones, StageZones)
     # the section's plan is the plan workflow's: its maps start once it is whole
-    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned, NoLandBare, ZonesStaged)
+    # ZonesStaged before NoLandBare: the first to reject ends the check, and until `stage-zones` has run a zone
+    # it would add reads as bare land that only `plan` could answer
+    checkability_constraints = (BriefAgreed, BriefSliced, SectionPlanned, ZonesStaged, NoLandBare)
 
     def can_check(self):
         # A dependency holds back only a run: the gate waits for the zones' audit.

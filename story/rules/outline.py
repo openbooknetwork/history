@@ -1,14 +1,16 @@
 """The validations of `outline`: the brief, the two lists of addresses, the source map, the rulings and the rules.
-Rule ids are those of the spec: O1 to O31, F11."""
+Rule ids are those of the spec: O1 to O33, F11."""
 
 import re
 from pathlib import Path
 
+from story.articles import Articles
 from story.brief import differ, moment
 from story.forms import prose
 from story.forms.base import SLUG, Fault
+from story.forms.articles import Answers
 from story.forms.brief import Brief
-from story.forms.files import UNDATED, ends_judged, lines
+from story.forms.files import UNDATED, articles_reviewed, ends_judged, lines
 from story.forms.rulings import Rulings
 from story.forms.sources import NONE, SourceMap
 from story.quotes import WORDS, holds, parts, squash
@@ -154,6 +156,60 @@ validation(
     addresses("references.urls", False),
     says="the list of references",
     unit="lines",
+)
+
+
+# the review of the list of articles
+
+
+def answers_form(files):
+    return lines(files.answers())
+
+
+def listed_before(files):
+    """The whole answer for a story of LISTED_BEFORE_REVIEW: nothing, since its list has no review."""
+    return None if articles_reviewed(files.story) else []
+
+
+def answers_are_of_the_list_as_it_stands(files):
+    """O32: `read` is the fingerprint of the list and its articles now. Answers given on an earlier list, or on an
+    article that was fetched again since, say nothing of this one."""
+    answers = files.answers().value
+    if answers is not None and answers.read != Articles(files.story, files.text).fingerprint():
+        yield Fault(
+            "articles.yaml: `read` as the first line of the file the first command writes now: a line of "
+            "wikipedia.urls or a fetched article changed since these answers were given",
+            "O32",
+        )
+
+
+def one_answer_for_each_line(files):
+    """O33: each article of the list has exactly one entry, and no entry is of a title the list lacks."""
+    answers = files.answers().value
+    if answers is None:
+        return
+    titles, given = Articles(files.story, files.text).titles, list(answers.articles.written)
+    for title in dict.fromkeys(titles):
+        if given.count(title) != 1:
+            yield Fault(
+                f"articles.yaml: one entry for the article `{title}` of wikipedia.urls, and it has "
+                f"{given.count(title)}",
+                "O33",
+            )
+    for title in dict.fromkeys(given):
+        if title not in titles:
+            yield Fault(f"articles.yaml: no entry for `{title}`, which no line of wikipedia.urls names", "O33")
+
+
+validation(
+    "article-review",
+    Answers,
+    plan("articles.yaml"),
+    answers_form,
+    (answers_are_of_the_list_as_it_stands, one_answer_for_each_line),
+    says="the review of the articles",
+    unit="articles",
+    stead=listed_before,
 )
 
 

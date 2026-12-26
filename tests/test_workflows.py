@@ -11,7 +11,9 @@ from winslow.review.graph import review_graph
 from story import changes
 from story.constraints import SelfChecked, TypesComputed
 from story.disk import CONTENT
-from story.forms.files import DESIGNED_BEFORE_REVIEW
+from story.forms import files as forms_files
+from story.forms.files import DESIGNED_BEFORE_REVIEW, LISTED_BEFORE_REVIEW
+from story.validators.common import story_dir
 
 STORY = "expedition-of-the-thousand"
 SEATS = {"revise-facts", "revise-wording"}
@@ -424,4 +426,41 @@ def test_each_story_designed_before_the_review_has_a_design_and_is_built():
     assert here
     for story in here:
         assert (story / ".plan" / "map-design.yaml").is_file(), story.name
+        assert any((story / "pages").glob("*/*/text/en.md")), story.name
+
+
+# the review of the list of articles, in `outline`
+
+
+def test_a_story_listed_before_the_review_has_no_review_of_its_articles(monkeypatch):
+    """Its outline is finished: a new reviewer would ask for a first round of the list and hold the source map."""
+    old = load("outline", STORY, monkeypatch)
+    (review,) = [task for task in old.tasks if task.get_name() == "review-articles"]
+    assert not review._check_eligibility()
+    assert "review-articles" not in {task["task"] for task in review_graph(old, {"story": STORY})["reviewers"]}
+    for task in old.tasks:
+        assert "review-articles" not in names(r.identity_key for r in getattr(task, "reviewers", ()))
+
+
+def test_the_list_of_articles_is_reviewed_by_the_source_reviewer_before_a_source_is_found(monkeypatch):
+    monkeypatch.setattr(forms_files, "LISTED_BEFORE_REVIEW", ())
+    found = review_graph(load("outline", STORY, monkeypatch), {"story": STORY})
+    (review,) = found["reviewers"]
+    assert (review["task"], review["agent_name"], review["groups"], review["max_reviews"]) == (
+        "review-articles", "source-reviewer", ["source-reviewer"], 5)
+    (listed,) = found["producers"]
+    assert listed["task"] == "find-articles" and review["reviewed"] == [listed["key"]]
+    assert names(listed["reviewers"]) == {"review-articles"}
+    assert {"find-articles", "fetch-articles"} <= names(review["waits_for"])
+    assert "review-articles" not in names(listed["waits_for"])
+
+
+def test_each_story_listed_before_the_review_has_a_list_and_is_built():
+    """The list names no story that is still in its outline: such a story would get no review of its articles.
+    Four of its stories lie in the group folder `content/ottoman/`, and a story is known by its folder's name."""
+    assert len(LISTED_BEFORE_REVIEW) == len(set(LISTED_BEFORE_REVIEW)) == 27
+    here = [story for story in map(story_dir, LISTED_BEFORE_REVIEW) if story is not None]
+    assert here
+    for story in here:
+        assert (story / "wikipedia.urls").is_file(), story.name
         assert any((story / "pages").glob("*/*/text/en.md")), story.name

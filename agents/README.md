@@ -27,6 +27,7 @@ The roles of `.claude/agents/`. Each role's file names its task files in `workfl
 | Agent | Work |
 |---|---|
 | `research-coordinator` | finds a story's sources, has them fetched, and writes what covers each chapter |
+| `source-reviewer` | says for each listed article whether it is about what its line's note says |
 | `researcher` | researches one chapter and writes its claims |
 | `research-reviewer` | checks a researcher's claims against their quotes |
 | `names` | decides the form of each person's and place's name |

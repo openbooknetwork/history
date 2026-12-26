@@ -14,19 +14,12 @@ import requests
 import yaml
 from pypdf import PdfReader
 
+from story.articles import ADDRESS, title_of, without_notes
 from story.disk import addresses
 
-ADDRESS = re.compile(r"^https?://([a-z-]+)\.wikipedia\.org/wiki/([^?#]+)")
 REDIRECT = re.compile(
     r"^#(?:REDIRECT|PŘESMĚRUJ|PŘESMĚROVÁNÍ|WEITERLEITUNG|PRZEKIERUJ|YÖNLENDİRME)\s*\[\[([^\]#|]+)",
     re.IGNORECASE,
-)
-NOTES = (
-    (r"<!--[\s\S]*?-->", ""),
-    (r"<ref[^>]*/>", ""),
-    (r"<ref[^>]*>[\s\S]*?</ref>", ""),
-    (r"\{\{(?:efn|sfn|sfnm|harvnb|refn)\b[^{}]*\}\}", ""),
-    (r"\n{3,}", "\n\n"),
 )
 BLOCK = re.compile(
     r"</?(?:p|div|section|article|main|header|footer|nav|aside|ul|ol|li|dl|dt|dd|table|tr|h[1-6]|br|hr|blockquote"
@@ -77,12 +70,6 @@ def infobox(text):
                 return text[start.start() : at + 1]
         at += 1
     return None
-
-
-def without_notes(text):
-    for pattern, to in NOTES:
-        text = re.sub(pattern, to, text, flags=re.IGNORECASE)
-    return text
 
 
 def page_text(page):
@@ -140,9 +127,8 @@ class Sources:
 
     def file(self, address):
         """The file an address is saved as, there or not: `.wiki` for an article, else `.pdf` or `.txt`."""
-        article = ADDRESS.match(address)
-        if article:
-            title = re.sub(r'[/\\:*?"<>|]', "_", requests.utils.unquote(article[2]))
+        title = title_of(address)
+        if title:
             return self.folder / f"{title}.wiki"
         base = self.folder / slug(address)
         pdf = base.with_name(f"{base.name}.pdf")
@@ -158,6 +144,22 @@ class Sources:
     def missing(self):
         """The addresses that have no file in the folder."""
         return [address for address in self.addresses if not self.file(address).is_file()]
+
+    @property
+    def left_over(self):
+        """The names of the article files in the folder that no line of the list names. A title taken off the
+        list leaves its files behind, and every reader of the folder takes a file there for a fetched source."""
+        ends = (".wiki", ".infobox.txt")
+        named = {self.file(address).name.removesuffix(".wiki") for address in self.addresses}
+        found = sorted(child.name for child in self.folder.iterdir() if child.is_file()) if self.folder.is_dir() else []
+        return [name for name in found
+                if any(name.endswith(end) and name.removesuffix(end) not in named for end in ends)]
+
+    def clear(self, log):
+        """Takes away each left-over article file."""
+        for name in self.left_over:
+            (self.folder / name).unlink(missing_ok=True)
+            log(f"removed {name}, which no line of {self.name} names")
 
     def by_hand(self, address):
         """The time a page of an address was saved from a browser, as the `.html` beside its file, or nothing."""

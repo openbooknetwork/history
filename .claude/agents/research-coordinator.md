@@ -12,4 +12,8 @@ name, `research-coordinator`.
 Your tasks are those of `workflows/outline/tasks/research_coordinator/`: you find the story's sources, have them
 fetched, and write the source map, what covers each section. Each task's file says what to read and what to write.
 
+The source reviewer holds each fetched article against the note of its line, in the task `review-articles`. Its
+failures come to you in the context of `find-articles`, and the part "The review" of that task's file says how you
+answer them.
+
 You read for coverage. The claims are the researchers'.

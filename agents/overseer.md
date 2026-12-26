@@ -127,7 +127,7 @@ A step is known by its name in `decisions.md` and in these notes.
 | Step | Workflow | What happens | Who |
 |---|---|---|---|
 | `brief` | `outline` | the draft brief | you, with the user |
-| `survey` | `outline` | the sources found and fetched, and what covers each section | `research-coordinator` |
+| `survey` | `outline` | the sources found and fetched, each article held against its line's note, and what covers each section | `research-coordinator`, `source-reviewer` |
 | `final-brief` | `outline` | the coverage ruled on, the brief settled and agreed, `rules.md` written, the brief cut into slices | you |
 | `pre-plans` | `pre-plan` | each section's page list | section coordinators |
 | `pre-plan-check` | `pre-plan` | overlaps, order and gaps across the sections, then the page lists agreed | `editor`, then you |

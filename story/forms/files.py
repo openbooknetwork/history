@@ -17,6 +17,7 @@ from pathlib import Path
 
 from story.disk import load
 from story.forms import prose
+from story.forms.articles import Answers
 from story.forms.base import Fault, Read, parse_text, read_data
 from story.forms.battle import BattlePlan
 from story.forms.brief import Brief, Section
@@ -84,6 +85,23 @@ DESIGNED_BEFORE_REVIEW = (
     "ww1-sea-and-colonies-1914-1918",
     "ww1-south-1914-1918",
 )
+# The stories whose `wikipedia.urls` was listed before `review-articles` held each article against its line's note:
+# each has a list and built pages. A built story is not opened again, so the review is no task of theirs, nothing
+# waits for it, and a file of `.wikipedia/` that no line names stays where it is.
+LISTED_BEFORE_REVIEW = (
+    *DESIGNED_BEFORE_REVIEW,
+    "alexander-the-great",
+    "black-death",
+    "hussite-wars",
+    "joan-of-arc",
+    "maya-civilization",
+    "napoleonic-wars",
+    "ottoman-bayezid-i-mehmed-i",
+    "ottoman-mehmed-ii",
+    "ottoman-murad-ii",
+    "ottoman-osman-orhan-murad-i",
+    "viking-age",
+)
 FETCHED = (".wikipedia", ".references")
 
 
@@ -99,6 +117,12 @@ def old_form(story):
     except Exception:  # noqa: BLE001 - a brief that is no text or no YAML
         return True
     return not isinstance(brief, dict) or "form" not in brief
+
+
+def articles_reviewed(story):
+    """False for a story of LISTED_BEFORE_REVIEW. Every rule of the review asks here, so that a story is in the
+    review for all of them or for none."""
+    return Path(story).name not in LISTED_BEFORE_REVIEW
 
 
 def ends_judged(story, sources):
@@ -224,6 +248,9 @@ class Files:
 
     def sources(self):
         return self.form(SourceMap, self.plan / "sources.yaml")
+
+    def answers(self):
+        return self.form(Answers, self.plan / "articles.yaml")
 
     def rulings(self):
         """The rulings. A story has none until its first ruling: then they read as an empty file, with no line."""

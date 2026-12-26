@@ -10,6 +10,7 @@ from pydantic import Field
 
 from story import yamlread
 from story.disk import ROOT, parse_base, parse_json_rules, tally
+from story.forms.articles import Answers
 from story.forms.asks import Asks
 from story.forms.base import Entries, Flag, Form, Number, Text, Whole, read_text
 from story.forms.battle import BattlePlan
@@ -203,6 +204,7 @@ def test_no_data_makes_a_form_raise(data):
 # of this table, gets a row, or is named in NO_FILE.
 EXAMPLES = (
     ("asks:", Asks),
+    ('read: "3f9c..."', Answers),
     ("form: 2", Brief),
     ("coverage:                  #", SourceMap),
     ("id: granicus-334", BattlePlan),

@@ -50,9 +50,9 @@ def every(story):
 
 
 def test_the_whole_story_gets_no_line(tmp_path):
-    """The input that keeps each rule: sixteen runs of the thirteen validations, no line and no file missing."""
+    """The input that keeps each rule: seventeen runs of the fourteen validations, no line and no file missing."""
     found = every(build(tmp_path))
-    assert len(found) == 16 and len(rules.VALIDATIONS) == 13
+    assert len(found) == 17 and len(rules.VALIDATIONS) == 14
     assert {key: one.lines for key, one in found.items() if one.lines or one.unwritten} == {}
     assert found[("battle-plan", "020", "tannenberg-1914")].notes == (
         "battles/tannenberg-1914.yaml: 1 of the 2 moves of the phase `tannenberg-the-ring` are reconstructions",
@@ -108,7 +108,14 @@ def with_file(path, value="x"):
     return lambda files: files.__setitem__(path, value)
 
 
+def answers(**changed):
+    """The source reviewer's answers for the story's one article, given on another list than the story's."""
+    entry = {"title": "Battle_of_Tannenberg", "about": "A battle.", "answer": "same", **changed}
+    return {"read": "the-fingerprint-of-an-earlier-list", "articles": [entry]}
+
+
 DROP, ADD = object(), object()
+ARTICLES = ".plan/articles.yaml"
 # the frame of every page of the story, on each screen, lies inside this box, and the two rough zones outside it
 FRAME = (17.5, 51.5, 22.5, 56.0)
 GERMANY_LINE = (ROUGH, "lines", "germany-1914")
@@ -151,6 +158,31 @@ CASES = [
     ("F5", "brief", {}, put(BRIEF, "sections", 0, "years", " "), "`years` that is not blank for the section 010"),
     ("F11", "brief", {}, with_file(".plan/090-ghost/pages.yaml"), "a section for the folder `090-ghost`"),
     ("F11", "brief", {}, with_file(".plan/brief/090.yaml"), "a section for the slice `brief/090.yaml`"),
+    ("form", "article-review", {}, with_file(ARTICLES, answers(answer="not-same")), "`why`, since its answer is"),
+    ("form", "article-review", {}, with_file(ARTICLES, answers(why="A reason.")), "no `why`, since its answer is"),
+    ("form", "article-review", {}, with_file(ARTICLES, answers(answer="maybe")), "`answer` as same or not-same"),
+    ("O32", "article-review", {}, with_file(ARTICLES, answers()), "`read` as the first line of the file"),
+    (
+        "O33",
+        "article-review",
+        {},
+        with_file(ARTICLES, answers(title="Battle_of_Gibeon")),
+        "one entry for the article `Battle_of_Tannenberg` of wikipedia.urls, and it has 0",
+    ),
+    (
+        "O33",
+        "article-review",
+        {},
+        with_file(ARTICLES, answers(title="Battle_of_Gibeon")),
+        "no entry for `Battle_of_Gibeon`, which no line of wikipedia.urls names",
+    ),
+    (
+        "O33",
+        "article-review",
+        {},
+        with_file(ARTICLES, {"read": "x", "articles": [*answers()["articles"], *answers()["articles"]]}),
+        "one entry for the article `Battle_of_Tannenberg` of wikipedia.urls, and it has 2",
+    ),
     (
         "O1",
         "brief",
@@ -1220,7 +1252,7 @@ def test_an_engine_that_cannot_be_asked_is_the_fault_atlas_and_never_an_error(tm
 
 
 def test_every_rule_of_the_spec_has_a_case():
-    ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 32)] + [f"P{n}" for n in range(1, 8)]
+    ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 34)] + [f"P{n}" for n in range(1, 8)]
     ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 12)]
     ids += [f"S{n}" for n in range(1, 10)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {

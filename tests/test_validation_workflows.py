@@ -36,9 +36,10 @@ HOLDS = {
         "write-brief": ({"brief"}, set()),
         "find-articles": ({"wikipedia-urls"}, {"brief"}),
         "fetch-articles": (set(), {"wikipedia-urls"}),
-        "find-references": ({"references-urls"}, {"brief", "wikipedia-urls"}),
+        "review-articles": ({"article-review"}, {"wikipedia-urls"}),
+        "find-references": ({"references-urls"}, {"brief", "wikipedia-urls", "article-review"}),
         "fetch-references": (set(), {"references-urls"}),
-        "write-source-map": ({"source-map"}, {"brief", "wikipedia-urls", "references-urls"}),
+        "write-source-map": ({"source-map"}, {"brief", "wikipedia-urls", "references-urls", "article-review"}),
         "agree-coverage": ({"rulings"}, {"brief", "source-map"}),
         "settle-brief": ({"rulings"}, {"brief", "source-map"}),
         "agree-brief": ({"rulings"}, {"brief", "source-map"}),
@@ -1644,7 +1645,8 @@ def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, 
     """Each task of the three early workflows has, for five of the old stories, the status and the message it had
     before this work, but for the one in MEANT. The answer tasks are new, and pass. `draw-rough-zones` is new too:
     it rests on what `apply-map` rests on, so it waits where that waits, and asks nobody for an old story.
-    `check-design` is new, and no task of a story designed before it: it is not eligible, and holds nothing."""
+    `check-design` is new, and no task of a story designed before it: it is not eligible, and holds nothing. The
+    same holds for `review-articles` and a story listed before it."""
     for name in WORKFLOWS:
         now, before = as_recorded(story, name, monkeypatch, tmp_path)
         new = {key: value for key, value in now.items() if key not in before}
@@ -1653,7 +1655,7 @@ def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, 
         drawn = {key: value for key, value in new.items() if key.startswith("draw-rough-zones-")}
         assert all(value == applied or value[0] in early.PASSING for value in drawn.values()), drawn
         assert all(value[0] != ASKS for value in drawn.values()), drawn
-        review = {key: value for key, value in new.items() if key.startswith("check-design-")}
+        review = {key: value for key, value in new.items() if key.startswith(("check-design-", "review-articles-"))}
         assert all(value == ["SKIPPED", None] for value in review.values()), review
         rest = {key: value for key, value in new.items() if key not in drawn and key not in review}
         assert all(key.startswith("answer-") and value[0] in early.PASSING for key, value in rest.items()), rest

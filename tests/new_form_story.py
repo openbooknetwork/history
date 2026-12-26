@@ -571,7 +571,23 @@ def build(root, change=None, slices=True):
         with contextlib.suppress(Exception):  # a brief a test broke on purpose is not cut
             Brief(story).write()
     put(story, stray)  # after the cut, which takes away a slice of no section
+    if ".plan/articles.yaml" not in files:
+        answered(story)
     return story
+
+
+def answered(story, answers=None):
+    """Writes the source reviewer's answers for the list and the articles as they are now: `same` for each article,
+    but for the titles of `answers`, which are `not-same` with that reason. Their `read` is computed, so no test
+    writes it by hand."""
+    from story.articles import Articles
+
+    articles, answers = Articles(story), answers or {}
+    entries = [{"title": title, "about": "What the article is.",
+                **({"answer": "not-same", "why": answers[title]} if title in answers else {"answer": "same"})}
+               for title in dict.fromkeys(articles.titles)]
+    articles.answers.parent.mkdir(parents=True, exist_ok=True)
+    articles.answers.write_text(dump({"read": articles.fingerprint(), "articles": entries}))
 
 
 def put(story, files):

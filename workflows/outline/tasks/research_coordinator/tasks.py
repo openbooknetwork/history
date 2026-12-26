@@ -1,13 +1,19 @@
 """The tasks of the research-coordinator."""
 
+from story.articles import Articles
 from story.constraints import BriefWritten, stands, validated
+from story.disk import ROOT
+from story.forms.files import articles_reviewed
+from winslow import Producer
 
-from ...constraints import ArticlesFetched, ArticlesListed, ReferencesFetched, ReferencesListed
+from ...constraints import ArticlesFetched, ArticlesListed, ArticlesReviewed, ReferencesFetched, ReferencesListed
 from ..base import OutlineTask
 
 
-class FindArticles(OutlineTask):
-    """The Wikipedia articles of the story are found and listed in `wikipedia.urls`."""
+class FindArticles(Producer, OutlineTask):
+    """The Wikipedia articles of the story are found and listed in `wikipedia.urls`. It is the producer of a review
+    cycle: `review-articles` holds each fetched article against its line's note before a source is found from it,
+    and the research coordinator puts its failures right."""
 
     groups = "research-coordinator"
     agent_name = "research-coordinator"
@@ -15,19 +21,25 @@ class FindArticles(OutlineTask):
     checkability_constraints = (BriefWritten, stands("brief"))
     success_constraints = validated("wikipedia-urls")
 
+    def review_fingerprint(self):
+        # Winslow asks at every check, of a built story too: its articles are not read for a review it has not
+        return Articles(self.story).fingerprint() if articles_reviewed(self.story) else ""
+
+    def agent_context(self):
+        # Winslow gives the failures of a review before the task's own check, so every signal names the files
+        return {"instructions": self.instructions, "file": str(self.wikipedia.urls.relative_to(ROOT))}
+
     def check(self):
         found, least = len(self.wikipedia.addresses), self.wikipedia.least
         if found < least:
-            self.require_action(
-                f"wikipedia.urls lists {found} articles of the story and needs at least {least}",
-                context={"instructions": self.instructions},
-            )
+            self.require_action(f"wikipedia.urls lists {found} articles of the story and needs at least {least}")
         return True
 
 
 class FetchArticles(OutlineTask):
-    """Every article of `wikipedia.urls` is in `.wikipedia/`, as `<Title>.wiki`. Once its fetch has tried every
-    address left, the task is blocked and names each with the reason."""
+    """Every article of `wikipedia.urls` is in `.wikipedia/`, as `<Title>.wiki`, and the folder holds no article
+    that left the list. Once its fetch has tried every address left, the task is blocked and names each with the
+    reason."""
 
     groups = "research-coordinator"
     agent_name = "research-coordinator"
@@ -37,6 +49,8 @@ class FetchArticles(OutlineTask):
     populate_missing_context = True
 
     def run(self):
+        if articles_reviewed(self.story):
+            self.wikipedia.clear(self.logger.info)
         self.wikipedia.fetch(self.logger.info)
 
 
@@ -45,9 +59,12 @@ class FindReferences(OutlineTask):
 
     groups = "research-coordinator"
     agent_name = "research-coordinator"
-    dependencies = FetchArticles
-    # Without these the task asks for the action before the articles whose footnotes lead to the sources are on disk.
-    checkability_constraints = (ArticlesListed, ArticlesFetched, stands("brief"), stands("wikipedia-urls"))
+    # `review-articles` by its name, for ArticlesReviewed: its module loads this one
+    dependencies = (FetchArticles, "review-articles")
+    # Without these the task asks for the action before the articles whose footnotes lead to the sources are on disk,
+    # and before each is known to be the article its line means.
+    checkability_constraints = (ArticlesListed, ArticlesFetched, stands("brief"), stands("wikipedia-urls"),
+                                stands("article-review"), ArticlesReviewed)
     success_constraints = validated("references-urls")
 
     def check(self):
@@ -84,10 +101,11 @@ class WriteSourceMap(OutlineTask):
 
     groups = "research-coordinator"
     agent_name = "research-coordinator"
-    dependencies = FetchReferences
-    # Without these the task asks for the map before the sources it describes are listed and on disk.
+    dependencies = (FetchReferences, "review-articles")
+    # Without these the task asks for the map before the sources it describes are listed and on disk, and reviewed.
     checkability_constraints = (ArticlesListed, ArticlesFetched, ReferencesListed, ReferencesFetched,
-                                stands("brief"), stands("wikipedia-urls"), stands("references-urls"))
+                                stands("brief"), stands("wikipedia-urls"), stands("references-urls"),
+                                stands("article-review"), ArticlesReviewed)
     success_constraints = validated("source-map")
 
     def check(self):

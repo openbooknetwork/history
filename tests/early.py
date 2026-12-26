@@ -235,9 +235,19 @@ def drawn_from(design, rough):
 
 def passed(workflow, but=()):
     """Writes a round that passes for each reviewer of a workflow that has not passed the work as it stands. `but`
-    names the reviewers that are left as they are, by the names of their tasks."""
+    names the reviewers that are left as they are, by the names of their tasks. The review of the list of articles
+    passes by its answers alone, so for a story of the tests they are written first, `same` for each article as it
+    is now, and the round is made from them by the reviewer's own tool."""
+    from story.tools import articles
+
     for task in workflow.tasks:
         if task.get_name() in but:
+            continue
+        if task.get_name() == "review-articles":
+            if HOME in task.story.parents and task._check_eligibility():
+                new_form_story.answered(task.story)
+                folder = task.review_folder
+                articles.write_round(task.story, folder.round_path(folder.last_round + 1))
             continue
         if isinstance(task, Reviewer) and not all(r.state is ReviewState.PASSED for r in task.review_states()):
             task.write_review({}, task.get_fingerprints())

@@ -1,0 +1,9 @@
+Öğleye gelindiğinde Taira klanı [Dan-no-ura’daki](@dan-no-ura-antoku) savaşı yitirmiştir. İmparatorun gemisinde, altı yaşındaki, Japon yaş hesabına göre ise sekiz yaşındaki çocuk Antoku ile büyükannesi Taira no Tokiko vardır. Kiyomori’nin dul eşi olan Tokiko’ya İkinci Rütbeden Rahibe denir. Tokiko çocuğu kollarına alır ve bordadan [Shimonoseki Boğazı’nın](@kanmon-sword) sularına adım atar. Anlatılanlara göre çocuğa, dalgaların altında da bir başkent olduğunu söyler. Bir başka anlatıya göre ise imparatoru saraylı bir hanım, Azechi Hanım taşır; rahibe de kılıçla birlikte atlar.
+
+@image nii-no-ama-antoku
+
+Tahtın kutsal emanetlerinden bazıları onlarla birlikte denize gider; ancak hangilerinin ve kimin elinde gittiği farklı farklı anlatılır. Kutsal ayna gemide kurtarılır, mücevher kutusunun içinde yüzerken bulunur. Kılıç ise kaybolur ve bir daha bulunmaz. Orta Çağ metinleri onun ne olduğu konusunda anlaşamaz: Kimileri kaybolan kılıcın bir kopya olduğunu, kimileri yeni bir kılıç yapıldığını, kimileri de eskisinin bir mucizeyle geri döndüğünü söyler. Bugün Atsuta Tapınağı’nda bir kılıç vardır.
+
+Antoku’nun annesi, Kiyomori’nin kızı, eski adıyla Taira no Tokuko olan Kenreimon-in de atlar, ama Minamoto askerleri onu bir kancayla sudan çeker. Tomomori kendini boğar. Bir anlatıya göre o ve sütkardeşi Ienaga ikişer kat zırh giyip birlikte atlar; başka anlatılarda, sonraları da kabuki sahnesinde, bir çapayla dibe iner. Kiyomori’nin kardeşleri Norimori ile Tsunemori suda ölür; Sukemori, Arimori, Yukimori ve Noritsune de öyle. Taira klanının başı Munemori ile oğlu Kiyomune de atlar, ama batmayıp yüzerler ve sudan çıkarılıp esir alınırlar.
+
+Yoshitsune savaşı, bugünkü Shimonoseki olan [Akamagaseki’den](@akamagaseki) birkaç satırla bildirir: “Asiler öğle vakti bozguna uğratıldı. Madde: Eski İmparator boğuldu.” Dan-no-ura, Taira klanının iktidar mücadelesini ve onunla birlikte savaşı bitirir.

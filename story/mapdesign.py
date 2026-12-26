@@ -44,12 +44,18 @@ The file is read with every value as text.
 import re
 
 from story.disk import read_text_yaml, tally, text
+from story.reviews import digest
 
 
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 COLOUR = re.compile(r"#[0-9a-fA-F]{6}")
 PATTERNS = ("hatch", "cross", "dots")
 WHOLE_NUMBER = re.compile(r"[0-9]+")
+# What the review of the design reads (check-design): who holds which land, and when. A colour, a priority, the
+# `sections` and `pages` a zone is given to, the box and `read` stay out, so a change of them asks for no review.
+# `read` is left out since the reviewed claims files already say which claims the design was held against.
+FAMILY_FACTS = ("id", "state")
+ZONE_FACTS = ("id", "family", "land", "years", "stands", "basis", "claims", "same_as", "reconstruction")
 
 
 def number(value):
@@ -91,6 +97,23 @@ class MapDesign:
     def read(self):
         """The file as it parses, with every value as text, and what stops it from parsing."""
         return read_text_yaml(self.file)
+
+    def fingerprint(self):
+        """The fingerprint of the map architect's work as its review reads it: FAMILY_FACTS of each family and
+        ZONE_FACTS of each zone. A file that does not parse into the two lists gives the fingerprint of its text, so
+        that it still changes with the file. Winslow asks for it at every check, so it never raises."""
+        if not self.file.is_file():
+            return digest(parts=None)
+        data, problem = self.read()
+        families, zones = (data.get("families"), data.get("zones")) if isinstance(data, dict) else (None, None)
+        if problem or not (isinstance(families, list) and isinstance(zones, list)):
+            return digest(parts=self.file.read_text(errors="replace"))
+
+        def facts(entries, parts):
+            return [{part: entry[part] for part in parts if part in entry} if isinstance(entry, dict) else entry
+                    for entry in entries]
+
+        return digest(parts={"families": facts(families, FAMILY_FACTS), "zones": facts(zones, ZONE_FACTS)})
 
     def top_lacks(self, data):
         lacks = []

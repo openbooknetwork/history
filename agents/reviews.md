@@ -57,6 +57,7 @@ edit of that work, before you write the round.
    uv run python -m story.fingerprint <story> claims <section>
    uv run python -m story.fingerprint <story> plan <section>
    uv run python -m story.fingerprint <story> battle-plan <section> <battle>
+   uv run python -m story.fingerprint <story> map-design
    ```
 
 8. Write what the line prints as `after` in that producer's file of your round, in double quotes. Write `after` only

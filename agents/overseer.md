@@ -133,7 +133,7 @@ A step is known by its name in `decisions.md` and in these notes.
 | `pre-plan-check` | `pre-plan` | overlaps, order and gaps across the sections, then the page lists agreed | `editor`, then you |
 | `research` | `plan` | each section's claims, reviewed, then the `thin` ones ruled on | researchers, research reviewers, then you |
 | `names` | `plan` | the form of each name | `names` |
-| `map-design` | `plan` | the map's extent, its families and its zones | `map-architect` |
+| `map-design` | `plan` | the map's extent, its families and its zones, then each zone held against the claims | `map-architect`, then `fact-checker` |
 | `rough-zones` | `plan` | a rough shape of each zone of the design, before any section is planned | `zone-planner` |
 | `plans` | `plan` | the full section plans, the battle plans and the cards | section coordinators, battle coordinators |
 | `plan-check` | `plan` | each plan's routes, borders, cards and dates against the sources | fact checkers |

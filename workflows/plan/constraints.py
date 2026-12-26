@@ -5,6 +5,7 @@ from winslow import Constraint
 from story.reviews import reviewer_passed
 
 from story.claims import Claims
+from story.forms.files import DESIGNED_BEFORE_REVIEW
 from story.rulings import Rulings
 
 
@@ -52,4 +53,19 @@ class ThinClaimsRuled(Constraint):
     def apply(self, task):
         waiting = unruled_thin(task)
         self.reject_if(waiting, f"{len(waiting)} claims that rest on wikipedia alone wait for a ruling")
+        return True
+
+
+class DesignReviewed(Constraint):
+    """The map design as it stands passed its review against the claims, and so did the claims it was held
+    against. Winslow's state of the review says so, asked of the task's own `check-design` dependency, as
+    ClaimsReviewed asks `review-claims`: so each task that holds this rule names `check-design` in its dependencies,
+    and holds the rule last, so that it speaks only where no earlier rule does. There is one design and nothing to
+    count, so the reason is plain. It passes for a story of DESIGNED_BEFORE_REVIEW, which has no such review."""
+
+    def apply(self, task):
+        if task.story.name in DESIGNED_BEFORE_REVIEW:
+            return True
+        reviewer = next((t for t in task.dependent_tasks if t.get_name() == "check-design"), None)
+        self.reject_if(reviewer is None or not reviewer_passed(reviewer), "the map design has no passed review")
         return True

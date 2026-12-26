@@ -108,6 +108,32 @@ context gives, with every section it holds.
 - Where the task asks again because claims changed, its message names the sections. Read their claims again, change
   the design where it needs it, and write the new values of those sections under `read`.
 
+## The review
+
+The fact checker holds each zone against the claims, in the task `check-design`: who holds each place the `land`
+names, and from which day. No shape is drawn from the design and no section is planned with it until that review
+has passed. So that it passes:
+
+- Each place and each day that a zone's `basis` states as fact stands in the quote of a claim the zone names under
+  `claims`. Read the quote in the claims file, not `says` alone.
+- A stage of a side has in its `land` every place that the claims give that side by the stage's days, and keeps it
+  in each later stage until a claim gives it lost.
+- `stands.from` of a stage is not before the day the claims give for the change that begins it.
+
+Where the review failed, the context gives the failures under `failures`, each with its `zone`. A failure is
+answered only by a change of the zone's `land`, `stands`, `years`, `basis`, `claims`, `same_as` or
+`reconstruction`: the review reads these and nothing else, so a change of a zone's `sections` or `pages` alone
+answers nothing, and you are asked again. Put each right in the design file, as points 3 to 6 of
+`agents/making.md` say. The fact checker may have added a place to a zone's `land` itself, and lists it under
+`fixed`: keep it.
+
+Where you read a claim in another way than the failure does, do not set `actioned`: that stops the story for a
+person. Write in the zone's `basis` what the claim gives and what you infer from it, and mark the zone
+`reconstruction: true`. That changes the design, so the fact checker reads your reason in its next round.
+
+Where a claim of the standing `open` says that a day is not known, the stage that starts on that day is a
+reconstruction: `reconstruction: true`, and its `basis` says from which claims its start is inferred.
+
 ## Limits
 
 Write the design file and no other. A claim you find wrong is the researcher's: it goes into your report.

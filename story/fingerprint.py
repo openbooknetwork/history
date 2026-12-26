@@ -11,6 +11,7 @@
     uv run python -m story.fingerprint <story> claims <section>
     uv run python -m story.fingerprint <story> plan <section>
     uv run python -m story.fingerprint <story> battle-plan <section> <battle>
+    uv run python -m story.fingerprint <story> map-design
 
 A reviewer of the build or the glossary that changed the work adds `--since <fingerprint> --round <path>`: the
 fingerprint its context gave for the producer's file, and the path its context gives under `write`. The command
@@ -27,7 +28,7 @@ then checks the change before it prints (story.selfcheck):
 The zones, and the entries of a glossary and their images, have no section, so their change is listed and not
 checked. `--since` without `--round` prints this text.
 
-The last four kinds are the work of `pre-plan` and `plan`, whose producers declare no type of change. Their reviewer
+The last five kinds are the work of `pre-plan` and `plan`, whose producers declare no type of change. Their reviewer
 writes what the plain form prints as `after`, with no `changes` (agents/reviews.md). They take no `--since`: the
 command says so and ends with status 1.
 """
@@ -43,6 +44,7 @@ from .disk import CONTENT
 from .fullplan import FullPlan
 from .glossary import Entries, EntryImages
 from .imagelist import SectionImages
+from .mapdesign import MapDesign
 from .maps import SectionMaps
 from .pagelists import PageLists
 from .reviews import producer_key
@@ -69,9 +71,9 @@ def fingerprint(story_id, kind, section=None, battle=None):
 
 
 # The kinds of work of the whole story, which have no section.
-WHOLE = {"zones": Zones, "entries": Entries, "entry-images": EntryImages}
+WHOLE = {"zones": Zones, "entries": Entries, "entry-images": EntryImages, "map-design": MapDesign}
 # The kinds of `pre-plan` and `plan`. Their producers declare no type, so their change has no lines to compute.
-UNTYPED = {"page-list", "claims", "plan", "battle-plan"}
+UNTYPED = {"page-list", "claims", "plan", "battle-plan", "map-design"}
 NO_SINCE = ("{kind} takes no --since: its change is not checked here. Run the line without --since and --round, and "
             "write what it prints as `after`, with no `changes` (agents/reviews.md)")
 # The producer of each kind, by its task's name.

@@ -16,4 +16,7 @@ Your task is `design-map`. Its file, `workflows/plan/tasks/map_architect/design_
 decide and the layout of the design file, `content/<story>/.plan/map-design.yaml`. The task `apply-map` is Winslow's:
 it writes the map fields of `content/<story>/story.yaml` from your design.
 
+The fact checker reviews your design against the claims, in the task `check-design`. Its failures come to you in the
+context of `design-map`, and the part "The review" of your task's file says how you answer them.
+
 You draw nothing: the map keeper draws the zones, and the cartographers the pages.

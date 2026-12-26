@@ -7,7 +7,7 @@ from story.reviews import depended, reviewer_passed
 from winslow import Producer
 
 from story.claims import read_from
-from ...constraints import PageListAgreed, ThinClaimsRuled
+from ...constraints import DesignReviewed, PageListAgreed, ThinClaimsRuled
 from story.forms.files import PLANNED_BEFORE_M7
 from story.forms.rough import FILE as ROUGH
 from story.fullplan import FullPlan, section_plan_lacks
@@ -23,10 +23,10 @@ class WritePlan(Producer, SectionTask):
 
     groups = "section-coordinator"
     agent_name = "section-coordinator-{section}"
-    dependencies = ("review-claims", "decide-names", "design-map", "draw-rough-zones")
+    dependencies = ("review-claims", "decide-names", "design-map", "check-design", "draw-rough-zones")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ThinClaimsRuled, stands("brief"),
                                 stands("claims"), stands("rulings"), stands("names"), stands("map-design"),
-                                stands("rough-zones"))
+                                stands("rough-zones"), DesignReviewed)
     success_constraints = validated("plan")
 
     def can_check(self):

@@ -90,5 +90,13 @@ Write only your claims file, `content/<story>/references.urls`, and the row of a
 The check of the task passes. A research reviewer then reads your claims: each failure names a `claim` or a `page`,
 and you correct the claim or add the claim or the second quote it asks for.
 
+A fact checker also holds the map design against the claims, in the task `check-design`. Its failures in your
+file name a `claim`, or a `place` where no claim exists: claims show a side holding the place, and none gives the
+day it came to hold it. Search the sources for that day and write the claim, with its quote. Where a source says
+that the day is not known, the claim has the standing `open`. Where no source read gives the day and none says it
+is not known, write no claim: there is nothing true to write. Answer the failure with a `reply` that names what you
+searched, and set `actioned: true`, as point 5 of `agents/making.md` says. The story then stops for a person, who
+decides.
+
 Your report: the count of your claims by standing, each claim marked `thin`, each entry of `not_found`,
 and each failure you answered.

@@ -11,12 +11,15 @@ from story.names import Names
 from ...storyfile import StoryFile
 from story.task import StoryTask
 from story.tasks.asks import AnswerAsksTask
+from winslow import Producer
 
 
-class DesignMap(StoryTask):
+class DesignMap(Producer, StoryTask):
     """The map of the story is designed: `map-design.yaml` holds the box it shows, the families of colour and the
     zones each section's maps draw, read from every section's claims as they stand. A claim that comes, goes or
-    says another thing asks for the design again."""
+    says another thing asks for the design again. It is the producer of a review cycle: `check-design` holds each
+    zone against the claims before a shape or a section plan is made from it, and the map architect puts its
+    failures right."""
 
     groups = "map-architect"
     agent_name = "map-architect"
@@ -30,23 +33,27 @@ class DesignMap(StoryTask):
         self.block_if(Names(self.story).lacks(ids, said), "the names are not decided from the claims as they stand")
         return True
 
+    def review_fingerprint(self):
+        return MapDesign(self.story).fingerprint()
+
+    def agent_context(self):
+        # Winslow gives the failures of a review before the task's own check, so every signal names the files
+        said, _ = read_from(self.story, [pages.number for pages in self.page_lists.lists])
+        return {
+            "instructions": self.instructions,
+            "file": str(MapDesign(self.story).file.relative_to(ROOT)),
+            "claims": str((self.story / ".plan" / "research").relative_to(ROOT)),
+            "names": str(Names(self.story).file.relative_to(ROOT)),
+            "read": said,
+        }
+
     def check(self):
         design = MapDesign(self.story)
         said, ids = read_from(self.story, [pages.number for pages in self.page_lists.lists])
         pages = {each.number: [page.get("id") for page in each.pages] for each in self.page_lists.lists}
         lacks = design.lacks(ids, said, pages)
         if lacks:
-            self.require_action(
-                f"the map design lacks: {in_short(lacks)}",
-                context={
-                    "instructions": self.instructions,
-                    "file": str(design.file.relative_to(ROOT)),
-                    "claims": str((self.story / ".plan" / "research").relative_to(ROOT)),
-                    "names": str(Names(self.story).file.relative_to(ROOT)),
-                    "read": said,
-                    "lacks": first(lacks),
-                },
-            )
+            self.require_action(f"the map design lacks: {in_short(lacks)}", context={"lacks": first(lacks)})
         return True
 
 

@@ -11,6 +11,7 @@ from winslow.review.graph import review_graph
 from story import changes
 from story.constraints import SelfChecked, TypesComputed
 from story.disk import CONTENT
+from story.forms.files import DESIGNED_BEFORE_REVIEW
 
 STORY = "expedition-of-the-thousand"
 SEATS = {"revise-facts", "revise-wording"}
@@ -382,3 +383,45 @@ def test_a_type_that_no_producer_class_declares_stays_for_winslow_to_refuse(monk
     editor = next(t for t in tasks if t.get_name() == "edit-story")
     assert _reviewed_types(editor, frozenset({"fact", "secton-fact", "story-fact"})) == {"secton-fact", "story-fact"}
     assert _reviewed_types(editor, None) is None
+
+
+# the review of the map design, in `plan`
+
+
+def test_a_story_designed_before_the_review_has_no_review_of_its_design(monkeypatch):
+    """Its plan is finished: a new reviewer would ask for a first round of the design and hold every section."""
+    old = load("plan", STORY, monkeypatch)
+    (review,) = [task for task in old.tasks if task.get_name() == "check-design"]
+    assert not review._check_eligibility()
+    assert "check-design" not in {task["task"] for task in review_graph(old, {"story": STORY})["reviewers"]}
+    for task in old.tasks:
+        assert "check-design" not in names(r.identity_key for r in getattr(task, "reviewers", ()))
+
+
+def test_the_design_and_each_sections_claims_are_reviewed_by_one_fact_checker(monkeypatch):
+    # each module took the list by name when it was loaded, a workflow's own among them
+    for module in list(sys.modules.values()):
+        if getattr(module, "DESIGNED_BEFORE_REVIEW", None) is not None:
+            monkeypatch.setattr(module, "DESIGNED_BEFORE_REVIEW", ())
+    found = review_graph(load("plan", STORY, monkeypatch), {"story": STORY})
+    (review,) = [task for task in found["reviewers"] if task["task"] == "check-design"]
+    assert (review["agent_name"], review["groups"], review["max_reviews"]) == ("fact-checker", ["fact-checker"], 5)
+    (design,) = [task for task in found["producers"] if task["task"] == "design-map"]
+    claims = [task for task in found["producers"] if task["task"] == "write-claims"]
+    assert len(claims) > 1 and set(review["reviewed"]) == {design["key"], *(task["key"] for task in claims)}
+    assert names(design["reviewers"]) == {"check-design"}
+    assert all(names(task["reviewers"]) == {"review-claims", "check-design"} for task in claims)
+    # the claims' own review alone holds the design back: the review of the design never waits on itself
+    assert "check-design" not in names(design["waits_for"]) and "design-map" in names(review["waits_for"])
+    plans = [task for task in found["producers"] if task["task"] == "write-plan"]
+    assert plans and all("check-design" in names(task["waits_for"]) for task in plans)
+    assert all(task["constraints"]["checkability"][-1] == "DesignReviewed" for task in plans)
+
+
+def test_each_story_designed_before_the_review_has_a_design_and_is_built():
+    """The list names no story that is still in planning: such a story would get no review of its design."""
+    here = [CONTENT / name for name in DESIGNED_BEFORE_REVIEW if (CONTENT / name).is_dir()]
+    assert here
+    for story in here:
+        assert (story / ".plan" / "map-design.yaml").is_file(), story.name
+        assert any((story / "pages").glob("*/*/text/en.md")), story.name

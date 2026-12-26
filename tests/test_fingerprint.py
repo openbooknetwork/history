@@ -10,7 +10,9 @@ from story.battleplan import BattlePlan
 from story.claims import Claims
 from story.disk import CONTENT
 from story.fullplan import FullPlan
+from story.mapdesign import MapDesign
 from story.pagelists import PageLists
+from tests import new_form_story
 
 CLIFF = "content/a-story/pages/050-ichi-no-tani/022-the-cliff/text/en.md"
 ZONES = "content/a-story/shared/zones.yaml"
@@ -143,19 +145,23 @@ def producers_fingerprint(story, kind):
     """As the `review_fingerprint()` of the kind's producer in `pre-plan` and `plan` computes it."""
     pages = PageLists(story).of(SECTION)
     made = {"page-list": pages, "claims": Claims(story, SECTION), "plan": FullPlan(story, pages),
-            "battle-plan": BattlePlan(story, pages, BATTLE)}
+            "battle-plan": BattlePlan(story, pages, BATTLE), "map-design": MapDesign(story)}
     return made[kind].fingerprint()
+
+
+def of_kind(kind):
+    """The arguments that name the work of a kind: the map design is the story's, and has no section."""
+    return [] if kind == "map-design" else [SECTION, *([BATTLE] if kind == "battle-plan" else [])]
 
 
 @pytest.mark.parametrize("kind", sorted(fingerprint.UNTYPED))
 def test_a_kind_of_the_plan_prints_its_producers_fingerprint(planned, capsys, kind):
-    battle = [BATTLE] if kind == "battle-plan" else []
-    fingerprint.main([STORY, kind, SECTION, *battle])
+    fingerprint.main([STORY, kind, *of_kind(kind)])
     assert capsys.readouterr().out == f"{producers_fingerprint(planned, kind)}\n"
 
 
-def test_the_kinds_of_the_plan_are_four_works_of_one_section(planned):
-    assert len({producers_fingerprint(planned, kind) for kind in fingerprint.UNTYPED}) == 4
+def test_the_kinds_of_the_plan_are_five_works(planned):
+    assert len({producers_fingerprint(planned, kind) for kind in fingerprint.UNTYPED}) == 5
 
 
 @pytest.mark.parametrize("kind", sorted(fingerprint.UNTYPED))
@@ -165,12 +171,85 @@ def test_a_kind_of_the_plan_takes_no_since(planned, capsys, monkeypatch, kind):
 
     monkeypatch.setattr(fingerprint, "fingerprint", never)
     monkeypatch.setattr(fingerprint, "checked", never)
-    battle = [BATTLE] if kind == "battle-plan" else []
     with pytest.raises(SystemExit) as stop:
-        fingerprint.main([STORY, kind, SECTION, *battle, "--since", "a", "--round", "reviews/check-plan-1/review-2"])
+        fingerprint.main([STORY, kind, *of_kind(kind), "--since", "a", "--round", "reviews/check-plan-1/review-2"])
     assert stop.value.code == fingerprint.NO_SINCE.format(kind=kind) and kind in stop.value.code
     assert stop.value.code != fingerprint.__doc__ and "no `changes`" in stop.value.code
     assert capsys.readouterr().out == ""
+
+
+# the map design: what its review reads, and nothing else
+
+
+@pytest.fixture
+def designed(tmp_path, monkeypatch):
+    """The story of tests/new_form_story.py, with a way to change its design and read the fingerprint after."""
+    monkeypatch.setattr(changes, "SNAPSHOTS", tmp_path / "snapshots")
+    file = new_form_story.build(tmp_path) / ".plan" / "map-design.yaml"
+    design = MapDesign(file.parent.parent)
+
+    def after(change):
+        data = yaml.safe_load(file.read_text())
+        change(data)
+        file.write_text(new_form_story.dump(data))
+        return design.fingerprint()
+
+    return design, after
+
+
+FACTS = {
+    "land": lambda data: data["zones"][0].update({"land": "Its land, without Allenstein."}),
+    "years": lambda data: data["zones"][0].update({"years": "August 1914"}),
+    "stands": lambda data: data["zones"][0].update({"stands": [{"from": "1914-08"}]}),
+    "basis": lambda data: data["zones"][0].update({"basis": "By the front of 27 August."}),
+    "claims": lambda data: data["zones"][0].update({"claims": ["010.1", "020.1"]}),
+    "reconstruction": lambda data: data["zones"][0].update({"reconstruction": True}),
+    "same_as": lambda data: data["zones"].append({"id": "germany-1915", "family": "germany", "sections": ["020"],
+                                                  "same_as": "germany-1914"}),
+    "the family of a zone": lambda data: data["zones"][0].update({"family": "russia"}),
+    "the state of a family": lambda data: data["families"][0].update({"state": "The German Empire and its allies."}),
+}
+NO_FACTS = {
+    "a colour": lambda data: data["families"][1].update({"color": "#b03a2e", "color_dark": "#ef7b6b"}),
+    "a pattern and a priority": lambda data: data["families"][1].update({"pattern": "hatch", "priority": 3}),
+    "pages": lambda data: data["zones"][0].update({"pages": {"010": ["the-road"]}}),
+    "sections": lambda data: data["zones"][0].update({"sections": ["020"]}),
+    "the sections of a family": lambda data: data["families"][0].update({"sections": ["020"]}),
+    "extent": lambda data: data.update({"extent": [9, 49, 31, 61]}),
+    "read": lambda data: data.update({"read": {"010": "ccc", "020": "ddd"}}),
+    "notes and a tally": lambda data: data.update({"notes": "How the zones fit.", "tally": {"label": "Lost"}}),
+}
+
+
+@pytest.mark.parametrize("part", FACTS)
+def test_the_fingerprint_of_the_design_moves_with_each_fact_of_a_zone_and_a_family(designed, part):
+    design, after = designed
+    before = design.fingerprint()
+    assert after(FACTS[part]) != before
+
+
+@pytest.mark.parametrize("part", NO_FACTS)
+def test_the_fingerprint_of_the_design_stays_for_what_its_review_does_not_read(designed, part):
+    design, after = designed
+    before = design.fingerprint()
+    assert after(NO_FACTS[part]) == before
+
+
+def test_the_fingerprint_of_a_design_that_does_not_parse_is_that_of_its_text_and_never_raises(designed):
+    design, _ = designed
+    whole, found = design.fingerprint(), set()
+    broken = ("zones: [", "zones: [\n", "- a list\n", "families: none\nzones: []\n", "zones: [3, a]\nfamilies: [1]\n")
+    for text in broken:
+        design.file.write_text(text)
+        found.add(design.fingerprint())
+    design.file.unlink()
+    found.add(design.fingerprint())
+    assert len(found) == 6 and whole not in found and all(isinstance(value, str) for value in found)
+
+
+def test_the_command_prints_the_fingerprint_of_the_design_with_no_section(planned, capsys):
+    fingerprint.main([STORY, "map-design"])
+    assert capsys.readouterr().out == f"{MapDesign(planned).fingerprint()}\n"
 
 
 def test_a_battles_plan_with_no_battle_ends_with_the_usage(planned, capsys):

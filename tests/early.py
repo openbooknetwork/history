@@ -233,9 +233,12 @@ def drawn_from(design, rough):
         return
 
 
-def passed(workflow):
-    """Writes a round that passes for each reviewer of a workflow that has not passed the work as it stands."""
+def passed(workflow, but=()):
+    """Writes a round that passes for each reviewer of a workflow that has not passed the work as it stands. `but`
+    names the reviewers that are left as they are, by the names of their tasks."""
     for task in workflow.tasks:
+        if task.get_name() in but:
+            continue
         if isinstance(task, Reviewer) and not all(r.state is ReviewState.PASSED for r in task.review_states()):
             task.write_review({}, task.get_fingerprints())
 

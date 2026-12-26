@@ -9,19 +9,20 @@ from story.mapdesign import MapDesign
 from story.task import StoryTask
 from story.tasks.asks import AnswerAsksTask
 
-from ...constraints import ClaimsReviewed, PageListAgreed, ThinClaimsRuled
+from ...constraints import ClaimsReviewed, DesignReviewed, PageListAgreed, ThinClaimsRuled
 
 
 class DrawRoughZones(StoryTask):
     """Each zone of the map design has a rough shape in `rough-zones.yaml`, drawn from the zone as the design has
     it now: the plan of a section is held to the zones whose land these shapes put in a page's frame, before any
-    zone is drawn. A zone the design adds or changes asks for its shape again."""
+    zone is drawn. A zone the design adds or changes asks for its shape again. A shape is drawn from a zone's
+    `land`, so the task waits until the design has passed its review: a shape of a wrong land is a run lost."""
 
     groups = "zone-planner"
     agent_name = "zone-planner"
-    dependencies = ("review-claims", "design-map")
+    dependencies = ("review-claims", "design-map", "check-design")
     checkability_constraints = (BriefAgreed, BriefSliced, PageListAgreed, ClaimsReviewed, ThinClaimsRuled,
-                                stands("brief"), stands("map-design"))
+                                stands("brief"), stands("map-design"), DesignReviewed)
     success_constraints = validated("rough-zones")
 
     def can_check(self):

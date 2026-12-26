@@ -15,14 +15,14 @@ import yaml
 from winslow import ConstraintType
 
 import launcher
-from story import asks, rules
+from story import asks, fingerprint, rules
 from story.brief import Brief
 from story.constraints import Stands, Validated, stands, validated
 from story.disk import CONTENT
 from story.forms.files import old_form
 from tests import early
 from tests.early import root  # noqa: F401 - the fixture
-from tests.new_form_story import BATTLE, NO_PHASES, card_alone, dump, fresh, island, unplanned
+from tests.new_form_story import BATTLE, NO_PHASES, card_alone, claim, dump, fresh, island, quote, unplanned
 
 WORKFLOWS = ("outline", "pre-plan", "plan")
 OLD = "expedition-of-the-thousand"
@@ -62,6 +62,7 @@ HOLDS = {
         "write-plan": ({"plan"}, {"brief", "claims", "rulings", "names", "map-design", "rough-zones"}),
         "write-battle-plan": ({"battle-plan"}, {"brief", "rulings", "names", "map-design", "plan"}),
         "check-plan": (set(), {"brief", "rulings", "plan", "battle-plan"}),
+        "check-design": (set(), {"brief", "claims", "map-design"}),
         "answer-brief-asks": ({"rulings"}, set()),
         "answer-names-asks": (set(), set()),
         "answer-design-asks": (set(), set()),
@@ -1110,6 +1111,223 @@ def test_the_build_has_no_battle_task_for_a_battle_ruled_no_phases(root, monkeyp
     assert of_battles(card_alone) == []
 
 
+# the review of the map design against the claims
+
+REVIEW = "check-design"
+NO_REVIEW = "the map design has no passed review"
+WAITS = ("draw-rough-zones", "write-plan 010", "write-plan 020")
+
+
+def unreviewed(root, monkeypatch):  # noqa: F811
+    """The workflow `plan` on the story under `root`, each review passed but the review of the design."""
+    workflow = early.load("plan", early.STORY, monkeypatch, root / "content")
+    early.passed(workflow, but=(REVIEW,))
+    return workflow
+
+
+def of(workflow, name, section=None):
+    return next(t for t in workflow.tasks if t.get_name() == name and getattr(t, "section", None) == section)
+
+
+def test_no_zone_is_drawn_and_no_section_planned_before_the_design_is_reviewed(root, monkeypatch):  # noqa: F811
+    """With no round of `check-design` the fact checker of the story is asked for one, with a file for the design
+    and one for each section's claims. The zone planner and the section coordinators wait meanwhile. The map
+    architect's own tasks do not: the design must be free to change."""
+    early.build(root)
+    workflow = unreviewed(root, monkeypatch)
+    found = early.batch(workflow)
+    one = found[REVIEW]
+    assert (one.status, one.message, one.agent) == (ASKS, "the work is not reviewed as it stands", "fact-checker")
+    assert one.context["instructions"].endswith("fact_checker/check_design.md")
+    assert one.context["design"].endswith("content/a-story/.plan/map-design.yaml")
+    assert one.context["claims"].endswith("content/a-story/.plan/research") and one.context["story"] == early.STORY
+    assert set(one.context["files"]) == {"design", "010", "020"} and "review" not in one.context
+    assert one.context["files"]["design"]["file"] == f"{of(workflow, 'design-map').identity_key}.yaml"
+    assert one.context["files"]["020"]["file"] == f"{of(workflow, 'write-claims', '020').identity_key}.yaml"
+    assert {task: (found[task].status, found[task].message) for task in WAITS} == dict.fromkeys(
+        WAITS, (BLOCKED, NO_REVIEW)
+    )
+    assert passing(found).keys() == {REVIEW, *WAITS, "check-plan 010", "check-plan 020"}
+    none_bad(found)
+
+    # a round that passes: nothing waits
+    early.passed(workflow)
+    assert not passing(early.batch(workflow))
+    # a second run of `plan` on the files as they stand asks nobody
+    assert not passing(early.batch(unreviewed(root, monkeypatch)))
+
+
+def test_a_changed_fact_of_a_zone_asks_for_the_review_again_and_a_colour_does_not(root, monkeypatch):  # noqa: F811
+    """A rerun, by itself. A colour, or a zone given to one page more, is nothing the review reads: nobody is asked
+    and nothing waits. A changed `land` asks the fact checker again, and no shape is drawn from it meanwhile."""
+    story = early.build(root)
+    file = story / ".plan" / "map-design.yaml"
+    assert not passing(checked(root, monkeypatch, "plan"))
+
+    def redesign(change):
+        design = yaml.safe_load(file.read_text())
+        change(design)
+        file.write_text(dump(design))
+        return early.batch(unreviewed(root, monkeypatch))
+
+    def other(design):
+        design["zones"][0]["pages"] = {"010": ["the-road"], "020": ["tannenberg"]}
+        design["families"][1]["color"] = "#b03a2e"
+
+    found = redesign(other)
+    assert found[REVIEW].status in early.PASSING and found["draw-rough-zones"].status in early.PASSING
+    assert not [task for task, one in found.items() if one.message == NO_REVIEW or one.agent == "fact-checker"
+                and one.status == ASKS]
+
+    found = redesign(lambda design: design["zones"][0].update({"land": "Its land after the war."}))
+    one = found[REVIEW]
+    assert (one.status, one.message, one.agent) == (ASKS, "the work is not reviewed as it stands", "fact-checker")
+    assert one.context["tasks"] == [found["design-map"].task.identity_key]
+    assert one.context["review"].endswith("review-1") and one.context["write"].endswith("review-2")
+    # the claims files stand as they were read: their entries say nothing changed, by having no `changed`
+    assert "changed" in one.context["files"]["design"] and "changed" not in one.context["files"]["020"]
+    assert (found["draw-rough-zones"].status, found["draw-rough-zones"].message) == (BLOCKED, NO_REVIEW)
+    for task in ("write-plan 010", "write-plan 020"):
+        assert found[task].status == BLOCKED, found[task].message
+    assert not [task for task, one in found.items() if one.status == ASKS and task != REVIEW]
+
+
+def test_a_place_the_fact_checker_adds_to_a_land_asks_for_no_new_round(root, monkeypatch):  # noqa: F811
+    """The reviewer's own fix, named with `after` as the command prints it: the round stands for the design as the
+    fix left it, so nobody reviews it again. The zone planner draws the changed zone, since the review has passed."""
+    story = early.build(root)
+    workflow = unreviewed(root, monkeypatch)
+    reviewer, design = of(workflow, REVIEW), of(workflow, "design-map")
+    read = reviewer.get_fingerprints()
+    file = story / ".plan" / "map-design.yaml"
+    data = yaml.safe_load(file.read_text())
+    data["zones"][0]["land"] = "Its land in 1914, with Berlin."
+    file.write_text(dump(data))
+    round_ = reviewer.write_review({}, read, changes={design.identity_key: []})
+    written = yaml.safe_load((round_ / f"{design.identity_key}.yaml").read_text())
+    assert written["fingerprint"] == read[design.identity_key] != written["after"]
+    assert written["after"] == fingerprint.fingerprint(early.STORY, "map-design")
+    found = early.batch(workflow)
+    assert found[REVIEW].status in early.PASSING and found["design-map"].status in early.PASSING
+    one = found["draw-rough-zones"]
+    assert (one.status, one.message, one.agent) == (ASKS, "the rough zones have 1 fault", "zone-planner")
+    assert not [task for task, each in found.items() if each.message == NO_REVIEW]
+    none_bad(found)
+
+
+def test_a_fault_of_the_claims_asks_its_researcher_and_not_the_architect(root, monkeypatch):  # noqa: F811
+    """Each finding has an owner who may change the file: a failure in the file of a section's claims asks that
+    section's researcher. The map architect is not started for it, and the review waits for the claims."""
+    early.build(root)
+    workflow = unreviewed(root, monkeypatch)
+    reviewer, claims = of(workflow, REVIEW), of(workflow, "write-claims", "020")
+    says = "020.1 has the battle near Allenstein, and no claim gives who held the town on 27 August 1914."
+    failures = {claims.identity_key: [{"place": "Allenstein", "says": says}]}
+    reviewer.write_review(failures, reviewer.get_fingerprints())
+    found = early.batch(workflow)
+    one = found["write-claims 020"]
+    assert (one.status, one.message, one.agent) == (ASKS, "the reviews have failures", "researcher-020")
+    assert one.context["failures"] == {reviewer.identity_key: failures[claims.identity_key]}
+    assert one.context["instructions"].endswith("researcher/write_claims.md")
+    assert found["design-map"].status in early.PASSING and found["write-claims 010"].status in early.PASSING
+    assert [task for task, each in found.items() if each.status == ASKS] == ["write-claims 020"]
+    assert found[REVIEW].status == BLOCKED and found[REVIEW].message.startswith("waiting for producers: write-claims")
+    assert {task: (found[task].status, found[task].message) for task in WAITS} == dict.fromkeys(
+        WAITS, (BLOCKED, NO_REVIEW)
+    )
+    none_bad(found)
+
+
+def test_a_story_designed_before_the_review_is_not_asked_for_it(root, monkeypatch):  # noqa: F811
+    """No built story is opened again: for a story of DESIGNED_BEFORE_REVIEW the review is no task, so with no
+    round of it nobody is asked and nothing waits."""
+    # each module took the list by name when it was loaded, a workflow's own among them
+    for module in list(sys.modules.values()):
+        if getattr(module, "DESIGNED_BEFORE_REVIEW", None) is not None:
+            monkeypatch.setattr(module, "DESIGNED_BEFORE_REVIEW", (early.STORY,))
+    early.build(root)
+    workflow = unreviewed(root, monkeypatch)
+    assert not of(workflow, REVIEW)._check_eligibility()
+    assert not of(workflow, "design-map").reviewers
+    assert [r.get_name() for r in of(workflow, "write-claims", "020").reviewers] == ["review-claims"]
+    assert passing(early.batch(workflow)) == {REVIEW: ("SKIPPED", None)}
+
+
+def test_the_launcher_walks_a_zone_that_the_claims_refuse_back_to_the_architect(root, monkeypatch):  # noqa: F811
+    """The fault of Mafia Island, with the real launcher: the design gives a side a town that a claim gives the
+    other side. The fact checker of the story fails the design before a shape or a plan is made from it, the failure
+    reaches the map architect, who changes the `land`, and a second round passes. Only then is the zone drawn
+    again and the section planned, and the launcher ends with every task done and no file changed by hand."""
+
+    def fault(files):
+        files[".plan/map-design.yaml"]["zones"][0]["land"] = "East Prussia with Allenstein, in 1914."
+        held = "Russian troops held Allenstein from 27 August 1914."
+        files[".plan/research/020.yaml"]["claims"].append(
+            claim("020.4", "Event", held, [quote("book.txt", "scholarly")], ["tannenberg"])
+        )
+        # work for a section coordinator, which must not start while the design has no passed review
+        files[".plan/020-the-battle/map.yaml"]["tannenberg"]["routes"][0].pop("why")
+
+    story = early.build(root, fault)
+    plan = story / ".plan"
+    failure = {"zone": "germany-1914", "claim": "020.4",
+               "says": "020.4 has Russian troops hold Allenstein from 27 August 1914; the land gives it as German."}
+    seen = {}
+
+    def rewrite(file, change):
+        data = yaml.safe_load(file.read_text())
+        change(data)
+        file.write_text(dump(data))
+
+    def fact_checker(live, name, sent):
+        reviewer = of(live.workflow, REVIEW)
+        design = of(live.workflow, "design-map")
+        failures = {} if reviewer.review_folder.last_round else {design.identity_key: [failure]}
+        reviewer.write_review(failures, reviewer.get_fingerprints())
+
+    def map_architect(live, name, sent):
+        seen["context"] = live.context(name)
+        seen["waits"] = {
+            task: (str(live.workflow.store[of(live.workflow, *task)]), live.last[of(live.workflow, *task).identity_key])
+            for task in (("draw-rough-zones",), ("write-plan", "020"))
+        }
+        rewrite(plan / "map-design.yaml", lambda data: data["zones"][0].update({"land": "East Prussia, in 1914."}))
+
+    agents = {
+        "fact-checker": fact_checker,
+        "map-architect": map_architect,
+        "zone-planner": lambda live, name, sent: rewrite(
+            plan / "rough-zones.yaml", lambda data: early.drawn_from(plan / "map-design.yaml", data)
+        ),
+        "section-coordinator": lambda live, name, sent: rewrite(
+            plan / "020-the-battle" / "map.yaml",
+            lambda data: data["tannenberg"]["routes"][0].update({"why": "No source gives the road."}),
+        ),
+        "fact-checker-020": lambda live, name, sent: early.passed(live.workflow),
+    }
+    one = early.Live(unreviewed(root, monkeypatch), monkeypatch, agents).go(14)
+    assert one.names() == [
+        "fact-checker",
+        "map-architect",
+        "fact-checker",
+        "zone-planner",
+        "section-coordinator-020",
+        "fact-checker-020",
+    ], one.started
+    # the failure reached the map architect, with the file that says how to answer it
+    reviewer = of(one.workflow, REVIEW)
+    assert seen["context"]["failures"] == {reviewer.identity_key: [failure]}
+    assert seen["context"]["instructions"].endswith("map_architect/design_map.md")
+    assert seen["context"]["file"].endswith("content/a-story/.plan/map-design.yaml")
+    # while the failure stood, no shape was drawn and no section planned
+    for status, last in seen["waits"].values():
+        assert (status, last["status"], last["signal_message"]) == (BLOCKED, BLOCKED, NO_REVIEW)
+    assert reviewer.review_folder.last_round == 2
+    assert one.rounds[-1] is False
+    left = {key: (o["status"], o["signal_message"]) for key, o in one.last.items() if "COMPLETED" not in o["status"]}
+    assert left == {}
+
+
 # end to end: the checks alone
 
 
@@ -1380,7 +1598,8 @@ def as_recorded(story, name, monkeypatch, tmp_path):
 def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, story):
     """Each task of the three early workflows has, for five of the old stories, the status and the message it had
     before this work, but for the one in MEANT. The answer tasks are new, and pass. `draw-rough-zones` is new too:
-    it rests on what `apply-map` rests on, so it waits where that waits, and asks nobody for an old story."""
+    it rests on what `apply-map` rests on, so it waits where that waits, and asks nobody for an old story.
+    `check-design` is new, and no task of a story designed before it: it is not eligible, and holds nothing."""
     for name in WORKFLOWS:
         now, before = as_recorded(story, name, monkeypatch, tmp_path)
         new = {key: value for key, value in now.items() if key not in before}
@@ -1389,7 +1608,9 @@ def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, 
         drawn = {key: value for key, value in new.items() if key.startswith("draw-rough-zones-")}
         assert all(value == applied or value[0] in early.PASSING for value in drawn.values()), drawn
         assert all(value[0] != ASKS for value in drawn.values()), drawn
-        rest = {key: value for key, value in new.items() if key not in drawn}
+        review = {key: value for key, value in new.items() if key.startswith("check-design-")}
+        assert all(value == ["SKIPPED", None] for value in review.values()), review
+        rest = {key: value for key, value in new.items() if key not in drawn and key not in review}
         assert all(key.startswith("answer-") and value[0] in early.PASSING for key, value in rest.items()), rest
 
 

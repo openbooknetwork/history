@@ -65,6 +65,15 @@ PLANNED_BEFORE_N6 = (
 # story is not opened again, so they get no line of it, need no rough zones, and keep the check they had, which
 # holds a page against its neighbours (story/validators/plan_check.py).
 PLANNED_BEFORE_M7 = PLANNED_BEFORE_N6
+# The stories designed before `check-design` held the map design against the claims: each has a `map-design.yaml`
+# and is built. A built story is not opened again, so the review is no task of theirs and nothing waits for it.
+DESIGNED_BEFORE_REVIEW = (
+    *OLD,
+    "ww1-east-1917-1918",
+    "ww1-ottoman-1914-1918",
+    "ww1-sea-and-colonies-1914-1918",
+    "ww1-south-1914-1918",
+)
 FETCHED = (".wikipedia", ".references")
 
 

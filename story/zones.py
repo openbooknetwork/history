@@ -5,16 +5,34 @@ The generator also writes `.plan/ground.yaml`, the basis of each line it drew.""
 
 import hashlib
 import json
+import os
 import re
 import subprocess
 import tempfile
 
+from . import atlas
 from .disk import CONTENT, ROOT, read_json_yaml
 from .mapdesign import MapDesign
 from .reviews import digest
 from .stages import Stages, outside
 
 BOOK = CONTENT / "shared" / "zones"
+# The package a generator does not open: the map's countries are the engine's, which joins some ground of Natural
+# Earth to the country round it, and the library gives them (scripts/zones-lib.mjs). A generator that reads the
+# files of the atlas itself meets such ground as a country, and a clip by its name stops the build.
+OWN_ATLAS = "world-atlas"
+# The generators written before the library, each of a story that is built: they stay as they are. The list never
+# grows: a new generator draws with the library. tests/test_one_atlas.py holds its length.
+EXEMPT = frozenset({
+    "hussite-wars", "maya-civilization", "napoleonic-wars", "viking-age",
+    "ottoman/ottoman-bayezid-i-mehmed-i", "ottoman/ottoman-mehmed-ii", "ottoman/ottoman-murad-ii",
+    "ottoman/ottoman-osman-orhan-murad-i",
+})
+# In any other code file of a story's `.plans/` the land of the atlas may be read, which holds no names: the files
+# of its countries may not.
+OWN_COUNTRIES = OWN_ATLAS + "/countries"
+# A generator of the first form, in a file of its own name, of a story that is built. This list never grows either.
+OLD_CODE = frozenset({"alexander-the-great/.plans/zones.cjs"})
 
 
 def properties(file):
@@ -62,6 +80,8 @@ class Zones:
         self.pairs = story / ".plan" / "zones.alike"
         # what the task share-zones last did, with the digest of the zones it left
         self.log = story / ".plan" / "zones.shared"
+        # what the engine last said of the zones as the build reads them, with the digest of what it read
+        self.loaded = story / ".plan" / "zones.loaded"
 
     def entries(self):
         """The entries of zones.yaml by id, and what stops the file from parsing."""
@@ -123,6 +143,74 @@ class Zones:
             if family != zone.get("family"):
                 lacks.append(f"the zone `{ident}`: the family `{zone.get('family')}` of the map design, by its id")
         return lacks
+
+    def opens_atlas(self):
+        """What the generator must lose, in one line: nothing unless it names the atlas's package, or a code file
+        beside it, which the generator may load, opens the atlas's countries. A rule of text, which guards against
+        a habit and not against intent. It is no part of `lacks`, which also blocks the tasks that only read the
+        zones: this line is for the one who wrote the generator."""
+        name = self.story.relative_to(CONTENT).as_posix()
+        if name in EXEMPT or not self.generator.parent.is_dir():
+            return []
+        at = []
+        for file in sorted(self.generator.parent.iterdir()):
+            if file.suffix not in (".mjs", ".cjs", ".js") or f"{name}/.plans/{file.name}" in OLD_CODE:
+                continue
+            refused = OWN_ATLAS if file == self.generator else OWN_COUNTRIES
+            at += [f"{file.name}:{number}" for number, line in
+                   enumerate(file.read_text(errors="replace").splitlines(), 1) if refused in line]
+        if not at:
+            return []
+        return [f"a zone generator that does not read the atlas itself, as it does at {', '.join(at)}: take the "
+                "countries from the library, with z.country, z.countries, z.borders and z.border, and land with "
+                "z.landAt"]
+
+    def load_inputs(self):
+        """A digest of what `harita zones --check` reads of this story: the zone files and story.yaml by what they
+        hold, the engine and its atlas by their package.json, and the rest by size and time, as `alike_inputs`
+        reads the book's zones: the zones and the zone lists of the page folders, and the zones of the book a page
+        may name."""
+        held = [self.story / "story.yaml", self.entries_file, *atlas.PACKAGES]
+        found = {str(f): hashlib.sha256(f.read_bytes()).hexdigest() for f in held if f.is_file()}
+        rest = []
+        for top in (self.story, BOOK):
+            for folder, folders, names in os.walk(top):
+                # no zone and no page lies in a folder of working files
+                folders[:] = sorted(name for name in folders if not name.startswith("."))
+                for name in sorted(names):
+                    if name.endswith(".geojson") or name in ("zones.yaml", "page.yaml", "include.yaml"):
+                        stat = os.stat(os.path.join(folder, name))
+                        rest.append((os.path.join(folder, name), stat.st_size, stat.st_mtime_ns))
+        return hashlib.sha256(json.dumps([found, self.written(), rest], sort_keys=True).encode()).hexdigest()
+
+    def loads(self):
+        """What stops the zones from loading as the build reads them, a line each: nothing where they load. The
+        engine itself is asked, `harita zones --check --story <id>`, which cuts nothing and reads a story with no
+        page yet: the build's own check waits for the pages, hours after a zone is drawn. A review cycle's task is
+        checked in every batch, so the answer is kept for as long as nothing the engine read has changed."""
+        inputs = self.load_inputs()
+        try:
+            held = json.loads(self.loaded.read_text())
+        except (OSError, ValueError):
+            held = {}
+        if held.get("inputs") == inputs and isinstance(held.get("lines"), list):
+            return held["lines"]
+        try:
+            run = subprocess.run(["./node_modules/.bin/harita", "zones", "--check", "--story", self.story.name],
+                                 cwd=ROOT, capture_output=True, text=True, timeout=300)
+        except subprocess.TimeoutExpired:
+            return ["a check of the zones by `harita zones --check` that ends within five minutes"]
+        except OSError:
+            return ["./node_modules/.bin/harita, to check that the zones load"]
+        # its faults are lines of stdout with status 1; what stopped the check itself is on stderr
+        faults = [line.strip() for line in run.stdout.splitlines() if line.strip()] if run.returncode else []
+        if run.returncode and (run.returncode != 1 or not faults):
+            said = " ".join((run.stderr.strip() or run.stdout.strip()).splitlines()[-3:])
+            return [f"a check of the zones by `harita zones --check` that ends well, not: {said}"]
+        lines = [f"zones that load as the build reads them, not {fault}" for fault in faults]
+        if self.loaded.parent.is_dir():  # a story with no plan folder is asked each time
+            self.loaded.write_text(json.dumps({"inputs": inputs, "lines": lines}, indent=1) + "\n")
+        return lines
 
     def fingerprint(self):
         """The fingerprint of the map keeper's work: the zones, their entries, the generator and its ground. The

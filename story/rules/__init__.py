@@ -119,6 +119,10 @@ def run(name, story, even_old=False, **params):
         return kept[1]
     files = Files(story)
     found = judged(chosen, files, params)
+    # The fault `atlas` says the engine could not be asked, which no file shows: node off the path, or an ask that
+    # did not end. Kept, it would stand once the engine answers again, until a file of the story changed.
+    if any(fault.rule == "atlas" for fault in found.faults):
+        return found
     with _lock:
         _kept[key] = (dict(files.seen), found)
         _kept.move_to_end(key)

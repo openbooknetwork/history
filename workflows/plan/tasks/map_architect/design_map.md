@@ -78,8 +78,8 @@ context gives, with every section it holds.
   uv run python -m story.tools.countries <west,south,east,north>
   ```
   It lists the countries of today that have ground in a box, by the names `land` and `countries` take, each with
-  its ground there in km2, and after them those within five degrees of the box. Its last line is the first list,
-  to copy.
+  its ground there in km2, and after them those with ground only in the margin the map engine keeps round the
+  box. Its last line is the first list, to copy. The names are the map engine's own: the tool asks it.
 - ```
   ls content/shared/zones/
   ```

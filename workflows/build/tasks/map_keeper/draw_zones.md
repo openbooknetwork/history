@@ -20,7 +20,7 @@ none of their own.
 
   ```
   cat node_modules/@openbooknetwork/harita/docs/zones.md
-  sed -n '1,47p' scripts/zones-lib.mjs
+  sed -n '1,55p' scripts/zones-lib.mjs
   ```
 - A generator as your model, `content/joan-of-arc/.plans/zones.mjs`. Open it with the Read tool: it is too long for
   `cat`, which would show you only its start.
@@ -60,7 +60,13 @@ none of their own.
 - ```
   node content/<story>/.plans/zones.mjs
   ```
-  It writes the zones and `ground.yaml`, and fails on a zone with no line on its edge or a failing test.
+  It writes the zones and `ground.yaml`, and fails on a zone with no line on its edge, a failing test, or a `clip`
+  name the build would refuse.
+- ```
+  ./node_modules/.bin/harita zones --check --story <story>
+  ```
+  It reads the zones as the build reads them, in a second, and prints a line for each fault. The task's check runs
+  it too.
 - ```
   ./node_modules/.bin/harita zones --apart <zone> <zone> --why <text>
   ```
@@ -78,8 +84,13 @@ none of their own.
    `est(why, points)` is a line no source gives: the `why` says what you inferred it from. Give few points and no
    detail the sources lack. The library refuses a shape of bare points, so every coordinate you type is in an
    `est`. Where two zones meet, make the line once and give it to both.
-3. **Tests.** Give each zone the towns and sites its claims put inside it and outside it, as `inside` and `outside`.
-4. **Run.** Run the generator, then check the task. The check runs it once more, and that run must change no file.
+3. **Countries.** The countries of today come from the library, and their names too: `z.countries()` lists every
+   name, `z.country(name)` gives a country's shape, and `z.borders()` and `z.border(a, b)` give the borders two
+   countries share. Write no country name from memory. The generator never opens the package `world-atlas`: the
+   check of the task refuses it. A zone's `clip` takes names that `z.countries()` lists and that `story.yaml` has
+   under `countries`: the library stops on any other name, and says what to write.
+4. **Tests.** Give each zone the towns and sites its claims put inside it and outside it, as `inside` and `outside`.
+5. **Run.** Run the generator, then check the task. The check runs it once more, and that run must change no file.
    A generator that reads a zone file it writes grows that zone on every run: read a base outline from
    `content/<story>/.plans/zones-base/`, or draw from the world's own shapes.
 
@@ -102,7 +113,8 @@ as the reason.
 
 ## Done
 
-The check of the task passes: every zone stands, and a second run of the generator changes no file.
+The check of the task passes: every zone stands, a second run of the generator changes no file, and the zones
+load as the build reads them.
 
 Your report: the totals of `ground.yaml`, the lines sourced and estimated, in count and in km; each zone you left
 undrawn; each feature no server gave; and each zone a page lists that the map design lacks. `ground.yaml` holds each

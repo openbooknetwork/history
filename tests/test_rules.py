@@ -9,8 +9,10 @@ from pathlib import Path
 import pytest
 import yaml
 
+from story import atlas as engine
 from story import rules
 from story.asks import ASKED
+from story.atlas import Atlas
 from story.forms.base import read_data
 from story.forms.files import ENDS_UNNAMED, OLD, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, UNDATED, Files, old_form
 from story.forms.rough import Rough, closed
@@ -1095,17 +1097,19 @@ def test_no_story_of_the_book_has_a_route_id_twice():
 
 
 def atlas():
-    """Skips a test that reads the engine's atlas where the book's commands are not installed."""
-    if not plan_rules.ATLAS.is_file():
-        pytest.skip("node_modules/world-atlas is not installed")
+    """Skips a test that asks the engine for its atlas where the book's commands are not installed."""
+    if plan_rules.the_atlas(Files(BOOK)) is None:
+        pytest.skip("the map engine, node_modules/@openbooknetwork/harita, does not list its countries")
 
 
 @pytest.fixture(autouse=True)
 def _a_checkout_without_the_atlas(monkeypatch):
-    """Where the atlas is not installed the story of these tests would get the line that says so, in every test of
-    its design: there the rule knows the two countries of that story, and the tests of the rule itself are skipped."""
-    if not plan_rules.ATLAS.is_file():
-        monkeypatch.setattr(plan_rules, "atlas_names", lambda files: frozenset({"Germany", "Poland"}))
+    """Where the engine is not installed the story of these tests would get the line that says so, in every test of
+    its design: there the rule knows the two countries of that story and the one name the cases need joined, and
+    the tests of the rule itself are skipped."""
+    if plan_rules.the_atlas(Files(BOOK)) is None:
+        known = Atlas(frozenset({"Germany", "Poland"}), {"Baikonur": "Kazakhstan"})
+        monkeypatch.setattr(plan_rules, "the_atlas", lambda files: known)
 
 
 def test_a_name_the_atlas_lacks_gets_one_line_and_no_wrong_hint(tmp_path):
@@ -1138,26 +1142,71 @@ def test_no_design_of_the_book_names_a_country_the_engine_stops_on():
         assert not list(plan_rules.countries_are_drawn(Files(story))), story.name
 
 
-def test_the_atlas_is_read_as_the_engine_reads_it():
-    """One copy of the atlas, the one the engine resolves, and the names it joins to a neighbour."""
+def test_the_names_are_the_engines_and_a_joined_name_is_told_its_host(tmp_path):
+    """The names come from the engine, with no table of the joins kept here: a name it joined to another is no
+    name of a design, and the line of M11 names the country that holds its ground."""
     atlas()
-    modules = plan_rules.ATLAS.parents[1]
-    assert not (modules / "@openbooknetwork" / "harita" / "node_modules" / "world-atlas").exists()
-    world = (modules / "@openbooknetwork" / "harita" / "src" / "world.mjs").read_text()
-    joined = re.search(r"const PART_OF = \{(.*?)\};", world).group(1)
-    assert dict(re.findall(r"(\w+): '([^']+)'", joined)) == plan_rules.JOINED
-    names = plan_rules.atlas_names(Files(BOOK))
-    assert len(names) > 200 and "Baikonur" not in names and {"Czechia", "N. Cyprus", "Akrotiri"} <= names
+    found = plan_rules.the_atlas(Files(BOOK))
+    asked = engine.ask()
+    assert found.names == frozenset(asked["names"]) and found.joined == asked["joined"] and found.joined
+    assert len(found.names) > 200 and {"Czechia", "N. Cyprus", "Akrotiri"} <= found.names
+    assert not set(found.joined) & found.names and set(found.joined.values()) <= found.names
+    for number, (part, host) in enumerate(found.joined.items()):
+        lines = both_lists(tmp_path / str(number), part)
+        assert lines == [f"map-design.yaml: a name of Natural Earth in place of `{part}`, in `countries` and `land`, "
+                         f"such as `{host}`, which holds it"]
 
 
-def test_without_the_atlas_the_design_gets_one_line_until_the_install(tmp_path, monkeypatch):
-    """The answer is kept by the files it read: the line goes once the atlas stands, with no restart."""
+def test_one_copy_of_the_atlas_is_installed():
+    """The engine reads the atlas the book's own scripts resolve for the land: no second copy under the engine."""
     atlas()
-    there, story = plan_rules.ATLAS, build(tmp_path)
-    monkeypatch.setattr(plan_rules, "ATLAS", tmp_path / "world-atlas" / "countries-10m.json")
+    assert not (engine.MODULES / "@openbooknetwork" / "harita" / "node_modules" / "world-atlas").exists()
+
+
+def test_without_the_engine_the_design_gets_one_line_until_the_install(tmp_path, monkeypatch):
+    """The answer is kept by the files it read: the line goes once the engine stands, with no restart."""
+    atlas()
+    there, story = engine.PACKAGES, build(tmp_path)
+    packages = tuple(tmp_path / "modules" / str(number) / "package.json" for number in (1, 2))
+    monkeypatch.setattr(engine, "PACKAGES", packages)
     found = rules.run("map-design", story)
     assert [fault.rule for fault in found.faults] == ["atlas"] and "`npm ci` installs it" in found.lines[0]
-    shutil.copytree(there.parent, tmp_path / "world-atlas")
+    for package, real in zip(packages, there):
+        package.parent.mkdir(parents=True)
+        shutil.copy(real, package)
+    assert rules.run("map-design", story).lines == []
+
+
+def answering(tmp_path, monkeypatch, script):
+    """An engine of these tests: a program in place of the book's `harita`."""
+    harita = tmp_path / "harita"
+    harita.write_text(f"#!/bin/sh\n{script}\n")
+    harita.chmod(0o755)
+    monkeypatch.setattr(engine, "HARITA", harita)
+    monkeypatch.setattr(engine, "_kept", {})
+
+
+@pytest.mark.parametrize("script, timeout", [
+    (None, 60),                                              # node, or the engine, is not installed
+    ("echo 'usage: harita build | check | dev'; exit 2", 60),   # an engine before 0.20: no such command
+    ("echo 'usage: harita build | check | dev'", 60),        # the same, from one that ends well
+    ("echo '[]'", 60), ("echo '{\"names\": [], \"joined\": {}}'", 60), ("echo '{\"names\": [\"A\"]}'", 60),
+    ("sleep 5", 0.2),                                        # a run that does not end
+])
+def test_an_engine_that_cannot_be_asked_is_the_fault_atlas_and_never_an_error(tmp_path, monkeypatch, script, timeout):
+    """No rule raises: the design gets the one line, and a later check asks the engine again."""
+    story = build(tmp_path / "book")
+    answering(tmp_path, monkeypatch, script or "exit 0")
+    if script is None:
+        monkeypatch.setattr(engine, "HARITA", tmp_path / "none")
+    monkeypatch.setattr(engine, "TIMEOUT", timeout)
+    assert engine.countries("an install") is None and not (engine.ask(1, 2, 3, 4) or {}).get("within")
+    found = rules.run("map-design", story)
+    assert [fault.rule for fault in found.faults] == ["atlas"] and "`npm ci` installs it" in found.lines[0]
+    # A failed answer is not kept, by the reader or by the rules: the engine answers again with the same install
+    # and no file of the story changed, and the line goes with no restart.
+    answering(tmp_path, monkeypatch, """echo '{"names": ["Germany", "Poland"], "joined": {}}'""")
+    assert engine.countries("an install").names == {"Germany", "Poland"}
     assert rules.run("map-design", story).lines == []
 
 

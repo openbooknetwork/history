@@ -14,9 +14,7 @@
 // - What was taken is the zone of the state that lost it, cut by the line of the front. The lines that close such a cut
 //   run through land it does not touch or the sea: they are no border, and stand under `cut_by` in ground.yaml.
 // - The fronts in Europe are those of the sister stories, taken down to few points for the scale of this map.
-import { createRequire } from 'module';
 import { draw } from '../../../scripts/zones-lib.mjs';
-const require = createRequire(import.meta.url), topo = require('topojson-client'), atlas = require('world-atlas/countries-10m.json');
 const z = draw('ww1-sea-and-colonies-1914-1918');
 const T = z.turf, end = l => l.points.at(-1), fc = l => T.featureCollection(l);
 
@@ -153,12 +151,12 @@ const LAND = {
   'austria-hungary/all': [['Austria', 'Hungary', 'Czechia', 'Slovakia', 'Slovenia', 'Croatia', 'Bosnia and Herz.'], ['habsburg', 'voivodina', 'cattaro', 'austrianItaly']],
   'mexico/all': [['Mexico'], []],
   'usa/all': [['United States of America', 'Puerto Rico', 'Guam', 'American Samoa', 'Philippines', 'U.S. Minor Outlying Is.', 'USNB Guantanamo Bay'], []],
-  'russia/all': [['Russia', 'Finland', 'Åland', 'Estonia', 'Latvia', 'Lithuania', 'Belarus', 'Ukraine', 'Moldova', 'Poland', 'Georgia', 'Armenia', 'Azerbaijan', 'Kazakhstan', 'Baikonur', 'Uzbekistan', 'Turkmenistan', 'Kyrgyzstan', 'Tajikistan'], ['kars']],
+  'russia/all': [['Russia', 'Finland', 'Åland', 'Estonia', 'Latvia', 'Lithuania', 'Belarus', 'Ukraine', 'Moldova', 'Poland', 'Georgia', 'Armenia', 'Azerbaijan', 'Kazakhstan', 'Uzbekistan', 'Turkmenistan', 'Kyrgyzstan', 'Tajikistan'], ['kars']],
   'britain/all': [['United Kingdom', 'Ireland', 'Isle of Man', 'Jersey', 'Guernsey', 'Gibraltar', 'Malta', 'Cyprus', 'N. Cyprus', 'Cyprus U.N. Buffer Zone', 'Akrotiri', 'Dhekelia', 'Canada', 'Bermuda', 'Bahamas', 'Turks and Caicos Is.', 'Jamaica', 'Cayman Is.', 'British Virgin Is.', 'Anguilla', 'St. Kitts and Nevis', 'Antigua and Barb.', 'Montserrat', 'Dominica', 'Saint Lucia', 'St. Vin. and Gren.', 'Grenada', 'Barbados', 'Trinidad and Tobago', 'Belize', 'Guyana', 'Falkland Is.', 'S. Geo. and the Is.', 'Saint Helena', 'Egypt', 'Sudan', 'S. Sudan', 'Gambia', 'Sierra Leone', 'Ghana', 'Nigeria', 'Kenya', 'Uganda', 'Somaliland', 'Zambia', 'Zimbabwe', 'Malawi', 'Botswana', 'South Africa', 'Lesotho', 'eSwatini', 'India', 'Pakistan', 'Bangladesh', 'Siachen Glacier', 'Myanmar', 'Sri Lanka', 'Maldives', 'Br. Indian Ocean Ter.', 'Mauritius', 'Seychelles', 'Indian Ocean Ter.', 'Malaysia', 'Singapore', 'Brunei', 'Hong Kong', 'Australia', 'Norfolk Island', 'Papua New Guinea', 'New Zealand', 'Fiji', 'Solomon Is.', 'Kiribati', 'Tuvalu', 'Tonga', 'Cook Is.', 'Niue', 'Pitcairn Is.'], ['juba', 'walvis', 'zanzibar', 'aden']],
   'neutral/europe': [['Denmark', 'Iceland', 'Faeroe Is.', 'Greenland', 'Norway', 'Sweden', 'Netherlands', 'Switzerland', 'Spain', 'Eq. Guinea', 'W. Sahara'], ['sahara']],
   'neutral/overseas': [['Indonesia', 'Suriname', 'Curaçao', 'Aruba', 'Sint Maarten', 'U.S. Virgin Is.', 'Guatemala', 'Honduras', 'El Salvador', 'Nicaragua', 'Costa Rica', 'Panama', 'Cuba', 'Haiti', 'Dominican Rep.', 'Colombia', 'Venezuela', 'Ecuador', 'Peru', 'Brazil', 'Bolivia', 'Paraguay', 'Uruguay', 'Argentina', 'Chile', 'China', 'Thailand'], []],
 };
-const names = atlas.objects.countries.geometries.map(g => g.properties.name);
+const names = z.countries();
 const taken = Object.values(LAND).flatMap(([n]) => n);
 for (const n of taken) if (!names.includes(n) || taken.filter(m => m === n).length > 1) throw new Error(`${n}: no country, or in two lands`);
 const bare = names.filter(n => !taken.includes(n));                          // the states of other stories, by the design's note
@@ -209,14 +207,11 @@ const put = (k, l) => { if (k !== 'bare') (by[k] ??= []).push(l); };
 const SRC = { 'Mozambique|Tanzania': ['060.58', 36.7, 41], 'Namibia|South Africa': ['010.98', 16, 19.9] };   // a river a claim names as the frontier, between two meridians
 const NOTE = { 'Dem. Rep. Congo|Tanzania': ' It runs down Lake Tanganyika: 030.99 has the Belgian Congo on the west side' };
 {
-  const G = atlas.objects.countries, seen = new Map();
-  topo.mesh(atlas, G, (a, b) => { if (a !== b) { const [m, n] = [a.properties.name, b.properties.name].sort(); if (owner(m) !== owner(n)) seen.set(`${m}|${n}`, [m, n]); } return false; });
-  for (const key of [...seen.keys()].sort()) {
-    const [m, n] = seen.get(key);
-    if (TINY.includes(m) || TINY.includes(n)) continue;
+  for (const [m, n] of z.borders()) {
+    const key = `${m}|${n}`;
+    if (owner(m) === owner(n) || TINY.includes(m) || TINY.includes(n)) continue;
     if (key === 'Morocco|W. Sahara') continue;                                  // a line of today inside the Spanish land: SAHARA is the frontier
-    const mesh = topo.mesh(atlas, G, (a, b) => a !== b && [a.properties.name, b.properties.name].sort().join('|') === key);
-    for (const run of mesh.coordinates) {
+    for (const run of z.border(m, n)) {
       const pts = T.simplify(T.lineString(run), { tolerance: 0.004, highQuality: true }).geometry.coordinates.map(p => p.map(x => Math.round(x * 1e4) / 1e4));
       if (pts.length < 2 || T.length(T.lineString(pts)) < 25 || pts.every(p => p[1] > 72)) continue;
       const line = q => z.est(`the border of today between ${m} and ${n}, taken as the frontier of 1914: no claim gives its course, and the map design draws the states by those of today.${NOTE[key] ?? ''}`, q);
@@ -369,7 +364,7 @@ const P = {   // towns and sites, by the plan's markers where they give a place
 function at(names) { return Object.fromEntries(names.map(n => { if (!P[n]) throw new Error(`no place ${n}`); return [n, P[n]]; })); }
 const on = (...ks) => ks.flatMap(k => by[k] ?? []);
 const COL = ['togo', 'kamerun', 'swa', 'gea', 'newGuinea', 'tsingtao', 'islands', 'nauru', 'samoa'].map(k => `germany/${k}`);
-const RUSCLIP = [...LAND['russia/all'][0].filter(n => n !== 'Baikonur'), 'Turkey'];   // the engine joins Baikonur to Kazakhstan, and refuses a clip that names it
+const RUSCLIP = [...LAND['russia/all'][0], 'Turkey'];
 
 zone('germany-1914', 'germany', 'Germany', ['germany/europe', ...COL].map(k => Z[k]), on('germany/europe', ...COL), ['berlin', 'metz', 'strasbourg', 'posen', 'konigsberg', 'heligoland', 'kiel', 'wilhelmshaven', 'eupen', 'schleswig', 'kamina', 'lome', 'khra', 'garua', 'mora', 'duala', 'ngaundere', 'tepe', 'jaunde', 'windhoek', 'sandfontein', 'otavi', 'luderitz', 'swakopmund', 'tanga', 'dar', 'tabora', 'kigoma', 'mwanza', 'kigali', 'usumbura', 'moshi', 'massassi', 'mafia', 'tsingtao', 'rabaul', 'bougainville', 'ponape', 'apia'], ['nancy', 'belfort', 'warsaw', 'trento', 'yola', 'walvis', 'zanzibar', 'taveta', 'lukuga', 'ngomano', 'portmoresby', 'copenhagen', 'bata', 'lungkow', 'abercorn', 'dahomey']);
 zone('britain-1914', 'britain', 'British Empire', [Z['britain/all']], on('britain/all'), ['london', 'scapa', 'dublin', 'capetown', 'yola', 'zanzibar', 'penang', 'cocos', 'stanley', 'cairo', 'ottawa', 'bombay', 'sydney', 'walvis', 'portmoresby', 'abercorn', 'nairobi', 'colombo', 'aden', 'taveta', 'salaita', 'kismayu'], ['kamina', 'tepe', 'tanga', 'rabaul', 'goa', 'mogadishu', 'calais', 'washington', 'ngomano']);

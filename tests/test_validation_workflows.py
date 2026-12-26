@@ -20,6 +20,7 @@ from story.brief import Brief
 from story.constraints import Stands, Validated, stands, validated
 from story.disk import CONTENT
 from story.forms.files import old_form
+from story.zones import Zones
 from tests import early
 from tests.early import root  # noqa: F401 - the fixture
 from tests.new_form_story import BATTLE, NO_PHASES, card_alone, claim, dump, fresh, island, quote, unplanned
@@ -1583,6 +1584,8 @@ def as_recorded(story, name, monkeypatch, tmp_path):
         pytest.skip("the statuses were recorded with no fetched source, as a checkout has the story")
     assert old_form(CONTENT / story)
     monkeypatch.setattr(early.settings, "REVIEWS_DIR", str(tmp_path / "reviews"))
+    # the engine's check of the zones keeps its answer in the story's folder, and these are stories of the book
+    monkeypatch.setattr(Zones, "loads", lambda self: [])
     found = early.batch(early.load(name, story, monkeypatch))
     now = {one.task.identity_key: [one.status, one.message] for one in found.values()}
     before = dict(PINNED[story][name])

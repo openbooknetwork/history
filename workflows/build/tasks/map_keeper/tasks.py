@@ -47,9 +47,11 @@ class DrawZones(Producer, StoryTask):
     def check(self):
         zones = Zones(self.story)
         # The generator runs only once the files stand, and once only for the same inputs: a run of node takes
-        # minutes, and a review cycle task is checked in every run batch. The engine's own check waits for the
-        # pages, which it refuses a story without.
-        lacks = zones.lacks() or (zones.rerun() if zones.rerun_wanted() else [])
+        # minutes, and a review cycle task is checked in every run batch. The engine's own check of the story waits
+        # for the pages, which it refuses a story without, so its check of the zones alone is asked last: a zone
+        # the build would stop on is found here, by the one who drew it, and not by the cartographers.
+        lacks = (zones.lacks() or zones.opens_atlas() or (zones.rerun() if zones.rerun_wanted() else [])
+                 or zones.loads())
         if lacks:
             short = tally(lacks, (r" `[^`]*`|(?<=, not) .*$", ""))
             self.require_action(f"the zones lack: {short}", context={"lacks": first(lacks)})
@@ -153,6 +155,11 @@ class StageZones(StoryTask):
 
     def check(self):
         if not Stages(self.story).stale():
+            # The stages are entries of zones.yaml, each with its zone's clip: they are held as the build reads
+            # them before any page is drawn on them. A block and no ask: what does not load is a zone's file or
+            # its generator, which draw-zones asks its agent for with the same lines.
+            unread = Zones(self.story).loads()
+            self.block_if(unread, f"the zones do not load as the build reads them: {'; '.join(unread[:2])}")
             return True
         if not self.problems:
             return False  # the stages are not those of the story as it stands: Winslow runs the task

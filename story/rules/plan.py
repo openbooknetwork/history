@@ -17,17 +17,14 @@ outside (S6).
 """
 
 import difflib
-import json
 import re
 import unicodedata
-from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 
-from story import markdown
+from story import atlas, markdown
 from story.brief import earlier, moment
-from story.disk import ROOT
 from story.forms import prose
 from story.forms.base import Fault
 from story.forms.battle import BattlePlan
@@ -209,28 +206,16 @@ def design_form(files):
     return lines(files.design())
 
 
-ATLAS = ROOT / "node_modules" / "world-atlas" / "countries-10m.json"
-# The names the engine joins to the country around them, each with that country (harita src/world.mjs, PART_OF): it
-# knows no country by such a name. tests/test_rules.py reads world.mjs and holds the two alike.
-JOINED = {"Baikonur": "Kazakhstan"}
 LISTED = ": `uv run python -m story.tools.countries <west,south,east,north>` lists the names in a box"
 
 
-@lru_cache(maxsize=2)
-def names_of_the_atlas(installed):
-    """The names the engine gives the countries of its atlas, Natural Earth at 1:10m, as harita src/world.mjs reads
-    them. `installed` is the text of the atlas's package.json: a new install is read anew, in a server that runs
-    for days too."""
-    countries = json.loads(ATLAS.read_text(encoding="utf-8"))["objects"]["countries"]["geometries"]
-    return frozenset(c["properties"]["name"] for c in countries) - set(JOINED)
-
-
-def atlas_names(files):
-    """The atlas's names, or None where it is not installed. Its package.json is read through `files`, so that a
-    kept answer is judged anew once the atlas is installed or changed: the atlas itself is a file of the tools,
-    the same for every story, and too long to digest at each check."""
-    installed = files.text(ATLAS.parent / "package.json")
-    return names_of_the_atlas(installed) if installed is not None and ATLAS.is_file() else None
+def the_atlas(files):
+    """The names of the engine's atlas and the names it joins to another, or None where the engine cannot be asked.
+    The two package.json of its install are read through `files`, so that a kept answer is judged anew once the
+    engine is installed or changed: the atlas itself is a file of the tools, the same for every story, and too
+    long to digest at each check."""
+    installed = tuple(files.text(package) for package in atlas.PACKAGES)
+    return None if None in installed else atlas.countries(installed)
 
 
 def alike(name):
@@ -245,15 +230,16 @@ def countries_are_drawn(files):
     design = files.design().value
     if design is None:
         return
-    known = atlas_names(files)
-    if known is None:
+    found = the_atlas(files)
+    if found is None:
         # no fault of the design, and no rule of the spec: the line stands until the install, then goes by itself
         yield Fault(
-            "map-design.yaml: its countries cannot be checked, since the engine's atlas, node_modules/world-atlas, "
-            "is not installed: `npm ci` installs it, and the design has no fault in this. Say so in your report",
+            f"map-design.yaml: its countries cannot be checked, since {atlas.ABSENT}, and the design has no fault "
+            "in this. Say so in your report",
             "atlas",
         )
         return
+    known, joined = found
     for name in dict.fromkeys(design.land):
         # a name the atlas lacks gets the line of M11 alone: "in `countries` too" would ask for a wrong name twice
         if name in known and name not in design.countries:
@@ -263,8 +249,8 @@ def countries_are_drawn(files):
             continue
         where = " and ".join(f"`{field}`" for field in ("countries", "land") if name in getattr(design, field))
         same = sorted(one for one in known if alike(one) == alike(name))
-        if name in JOINED:
-            hint = f", such as `{JOINED[name]}`, which holds it"
+        if name in joined:
+            hint = f", such as `{joined[name]}`, which holds it"
         elif same:
             hint = f": `{same[0]}`, letter for letter, with no space around it"
         else:

@@ -296,9 +296,11 @@ def test_a_story_built_before_the_rule_gets_nothing(story, monkeypatch):
     assert (story / "shared" / "zones.yaml").read_text() == KEEPER and not made.record.exists()
 
 
-def test_every_story_with_a_plan_today_is_a_story_before_the_rule():
+def test_every_story_with_a_plan_today_is_before_the_rule_or_staged_by_it():
+    """A story the rule staged has its record, and is never listed as one built before the rule."""
     planned = {folder.name for folder in CONTENT.iterdir() if (folder / ".plan").is_dir()}
-    assert planned <= set(stages.BEFORE_STAGES)
+    staged = {name for name in planned if (CONTENT / name / ".plan" / "stages.yaml").is_file()}
+    assert planned - staged <= set(stages.BEFORE_STAGES) and not staged & set(stages.BEFORE_STAGES)
 
 
 def test_the_stages_are_no_part_of_the_map_keepers_fingerprint(story, monkeypatch, tmp_path):
@@ -400,13 +402,16 @@ def test_the_gate_of_the_stages_blocks_while_they_are_stale_and_never_a_story_be
         StagedByRule(None).apply(task)
 
 
-def test_the_task_fails_its_check_until_its_run_and_asks_the_keeper_for_a_zone_it_cannot_read(story):
+def test_the_task_fails_its_check_until_its_run_and_asks_the_keeper_for_a_zone_it_cannot_read(story, monkeypatch):
     """The check and the run as Winslow calls them: False sends Winslow to the run, and the check after it passes."""
     from workflows.build.tasks.map_keeper.tasks import StageZones
 
+    unread, blocked = [], []
+    monkeypatch.setattr(Zones, "loads", lambda self: list(unread))  # the engine's check of the zones, tested apart
+
     def task():
         asked = []
-        one = SimpleNamespace(story=story,
+        one = SimpleNamespace(story=story, block_if=lambda lines, message: lines and blocked.append(message),
                               require_action=lambda message, context=None: asked.append((message, context)))
         one.problems = StageZones.problems.fget(one)  # what Winslow reads once for a pass
         return one, asked
@@ -415,7 +420,12 @@ def test_the_task_fails_its_check_until_its_run_and_asks_the_keeper_for_a_zone_i
     assert StageZones.check(one) is False and not asked
     StageZones.run(one)
     one, asked = task()
+    assert StageZones.check(one) is True and not asked and not blocked
+    # stages that stand on zones the build would not read: a block and no ask, since draw-zones asks its agent
+    unread.append("zones that load as the build reads them, not shared/zones.yaml: clip country \"Persia\"")
     assert StageZones.check(one) is True and not asked
+    assert blocked == [f"the zones do not load as the build reads them: {unread[0]}"]
+    unread.clear()
     (story / ".plan" / "010-first" / "map.yaml").write_text(json.dumps({"peace": {"zones": ["realm", "nowhere"]}}))
     one, asked = task()
     assert StageZones.check(one) is True and len(asked) == 1

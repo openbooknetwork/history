@@ -27,7 +27,7 @@
 //   z.area(claim, feature)            a fetched area whole, such as a modern region a source names
 //   z.town(why, [lng, lat], km)       a circle round a place, for a city left out of a zone or held alone
 //   z.mask(points)                    a helper shape that is no border: a box to cut with, a half of the map
-//   z.country(name), z.landAt(point)  a country of Natural Earth, and the piece of land that holds a point
+//   z.country(name), z.landAt(point)  a country of the map, and the piece of land that holds a point
 //   z.standing(id)                    a zone file this generator does not write, to cut by or to meet. A zone the
 //                                     generator writes is never read back: a file that feeds itself grows each run
 //   z.union(a, b, ...), z.diff(a, b, ...), z.inter(a, b, ...), z.grow(a, km)   union refuses a mask: a mask cuts only
@@ -37,6 +37,14 @@
 //   z.write()                         writes shared/zones/<id>.geojson and content/<story>/.plan/ground.yaml
 //   z.back(line)                      a line run the other way
 // draw(story, { out, manifest }) writes the zones and the manifest elsewhere, for a trial that leaves the story as it is.
+// Countries
+//   z.countries()                     every country name of the map, sorted: the names z.country and a clip take
+//   z.borders()                       every pair of countries that share a border, each [a, b], sorted
+//   z.border(a, b)                    the runs of the border the two share, each a list of points for est or src
+// The countries are the map engine's (harita docs/content.md, "Country names"), which joins some ground of Natural
+// Earth to the country round it. A generator never opens `world-atlas` itself: there such ground is a country still.
+// A name of a clip that is no country of the map, or is not among the `countries` of story.yaml, stops the run with
+// the line the build would give.
 //
 // A zone may overrun the coast: the build clips it to the land. Two zones that meet share a line: make the line
 // once and give it to both regions, the second time with z.back(line) where it runs the other way.
@@ -49,6 +57,7 @@ import fs from 'fs';
 import path from 'path';
 import { createRequire } from 'module';
 import * as yaml from 'js-yaml';
+import { atlas, countryNames, noCountry, clipFault } from '@openbooknetwork/harita/world';
 import { storyDir } from './story-dir.mjs';
 
 const require = createRequire(path.resolve('package.json'));
@@ -58,9 +67,26 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
   const dir = storyDir(story);
   if (!dir) throw new Error(`no story folder is named ${story}`);
   const zonesDir = out ?? path.join(dir, 'shared', 'zones'), groundDir = path.join(dir, '.plan', 'ground');
-  const landAtlas = require('world-atlas/land-10m.json'), countryAtlas = require('world-atlas/countries-10m.json');
+  // The land holds no names, so it is read as it is. The countries are the engine's joined atlas and never the raw
+  // file: a second reader of that file would have to know each join, and a clip by a joined name stops the build.
+  const landAtlas = require('world-atlas/land-10m.json'), countryAtlas = atlas();
   const land = turf.flatten(topo.feature(landAtlas, landAtlas.objects.land)).features;
   const countries = topo.feature(countryAtlas, countryAtlas.objects.countries).features;
+  const country_ = (name, where) => {
+    const fault = noCountry(name);
+    if (fault) throw new Error(`${where}: ${fault}`);
+    return name;
+  };
+  const pairOf = (a, b) => [a.properties.name, b.properties.name].sort();
+  // the countries of story.yaml, which the build holds each clip against
+  let listed;
+  const storyCountries = () => {
+    if (listed === undefined) {
+      const data = yaml.load(fs.readFileSync(path.join(dir, 'story.yaml'), 'utf8'));
+      listed = data?.harita?.countries ?? data?.countries ?? null;
+    }
+    return listed;
+  };
 
   const lines = [], zones = new Map(), features = new Set(), read = new Set(), used = new WeakMap();
   // the zones that take their outline from another zone: an entry of the story's shared/zones.yaml, or a zone of the
@@ -204,7 +230,26 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
       const shape = turf.feature(f.geometry); used.set(shape, new Set());
       return shape;
     },
-    country(name) { const f = countries.find(c => c.properties.name === name); if (!f) throw new Error(`no country of Natural Earth is named ${name}`); const shape = turf.feature(f.geometry); used.set(shape, new Set()); return shape; },
+    country(name) {
+      const shape = turf.feature(countries.find(c => c.properties.name === country_(name, 'country')).geometry);
+      used.set(shape, new Set());
+      return shape;
+    },
+    countries() { return countryNames(); },
+    borders() {
+      const seen = new Map();
+      // mesh asks its filter of each arc: it is used to list the pairs, and no line is kept
+      topo.mesh(countryAtlas, countryAtlas.objects.countries, (a, b) => {
+        if (a !== b) seen.set(pairOf(a, b).join('|'), pairOf(a, b));
+        return false;
+      });
+      return [...seen.keys()].sort().map(key => seen.get(key));
+    },
+    border(a, b) {
+      const key = [country_(a, 'border'), country_(b, 'border')].sort().join('|');
+      const shared = (m, n) => m !== n && pairOf(m, n).join('|') === key;
+      return topo.mesh(countryAtlas, countryAtlas.objects.countries, shared).coordinates;
+    },
     landAt(point) { const f = land.find(l => turf.booleanPointInPolygon(point, l)); if (!f) throw new Error(`no land at ${JSON.stringify(point)}`); const shape = turf.feature(f.geometry); used.set(shape, new Set()); return shape; },
     union(...fs_) {
       const have = fs_.filter(Boolean).map(f => known(f, 'union'));
@@ -233,6 +278,12 @@ export function draw(story, { out, manifest: manifestFile } = {}) {
       if (!props?.family || !props?.name) throw new Error(`zone ${id}: give its family and its name`);
       known(shape, `zone ${id}`);
       if (masks.has(shape)) throw new Error(`zone ${id}: a mask is no zone`);
+      // refused here and never read as another name: the build would refuse it too, hours later, once pages stand
+      if (props.clip !== undefined && !(Array.isArray(props.clip) && props.clip.every(n => typeof n === 'string')))
+        throw new Error(`zone ${id}: clip is a list of country names`);
+      for (const n of props.clip ?? []) country_(n, `zone ${id}: clip`);
+      const fault = storyCountries() && clipFault(props.clip, storyCountries(), path.join(dir, 'story.yaml'));
+      if (fault) throw new Error(`zone ${id}: ${fault}`);
       zones.set(id, { props, shape, tests, lines: [...(used.get(shape) ?? [])].sort((a, b) => a - b) });
     },
     write() {

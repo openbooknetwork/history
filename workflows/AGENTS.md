@@ -61,3 +61,14 @@ the two constraints, and `tests/test_validation_workflows.py` lists which task h
 
 A validation's answer is kept for as long as no file it read has changed, by the files' digests (`story/rules/`).
 A rule reads a file through `Files`, or the change of that file is not seen.
+
+## One question, one answer
+
+Where two workflows ask the same question of a story, they give the same answer: one rule, in one place, reading
+one input. Before a workflow gets a check, look for the workflow that already asks that question, and share its
+code. A check that reads another input than its twin, such as a sketch where the other reads the drawing, will
+disagree with it, and the later workflow then stops on work the earlier one passed.
+
+Measure and name a fault by that agreement. A share of a phone or of a screen is no measure of a fault and no
+reason for a fix: the screen is where a reader meets the story, and the pipeline's concern is that its workflows
+agree.

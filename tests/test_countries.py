@@ -45,10 +45,6 @@ def test_the_ground_the_engine_joins_to_a_neighbour_is_that_neighbours():
     assert all("Baikonur" not in group for group in names(50, 40, 80, 55))
 
 
-# harita 0.20.1 mends this: the mark goes once that patch is installed
-@pytest.mark.xfail(strict=True, reason="harita 0.20.0, countriesIn of src/world.mjs, leaves out a country whose "
-                   "ground in the box measures 0 km2, and the atlas draws the Vatican as a line: a fault of the "
-                   "engine, which the tool listed while it measured the atlas itself")
 def test_a_country_drawn_without_area_is_found():
     assert "Vatican" in names(12.3, 41.8, 12.6, 42.0)[0]
 

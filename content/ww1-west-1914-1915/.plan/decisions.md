@@ -69,3 +69,4 @@
   ends the two away rulings above on which card such a page opens. The brief keeps its 48.
 - user's ruling, 2026-12-17, later the same day: Aubers Ridge and Festubert are two battles and get two pages and two
   cards, aubers-ridge and festubert, in place of aubers-ridge-and-festubert. The story has 52 pages.
+- zh-CN: 52 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.

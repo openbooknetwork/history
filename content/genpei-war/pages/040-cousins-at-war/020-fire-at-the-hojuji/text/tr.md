@@ -1,0 +1,9 @@
+Yoshinaka’nın kendisini kaçırmak istediği konusunda uyarılan Go-Shirakawa, [Hiei Dağı](@mount-hiei) ve [Mii-dera](@miidera-1184) manastırlarından savaşçı keşişler ister ve onları Kyoto’nun doğusundaki [Hojuji Sarayı’nda](@hojuji-palace) muhafız olarak toplar. Çocuk imparator Go-Toba da güvenliği için oraya getirilir. Komuta, sarayın polis görevlisi ve Go-Shirakawa’nın gözdesi olan, Yoshinaka’yla daha önce de çatışmış Taira no Tomoyasu’dadır.
+
+İlk darbeyi Yoshinaka vurur. 1 Ocak 1184’te, Japon takvimine göre 11. ayın 19. gününde, saraya saldırır. Bir anlatıya göre sarayı yirmi bin kişi tutar; kaçaklar yüzünden Yoshinaka’nın elinde ise altı ya da yedi bin kişi kalmıştır. Adamları yapıları ateşe verir, savunucular bozulup kılıçtan geçirilir; Yoshinaka hem Go-Shirakawa’yı hem Go-Toba’yı ele geçirir. Aynı anlatıya göre ertesi gün Rokujo’daki nehir yatağına 630 kesik baş dizilir; Tendai başrahibi Meiun’un başı da bunların arasındadır.
+
+@image hojuji-fight
+
+Artık sarayı Yoshinaka yönetir. Naip Fujiwara no Motomichi’yi görevden alıp yerine on iki yaşında bir çocuğu, Fujiwara no Moroie’yi geçirir; elli kadar görevli de makamını yitirir. Ondan korkan Go-Shirakawa, Taira klanının eski topraklarını ona verir ve Şubat 1184 dolayında onu şogun, yani imparatorun barbarlara karşı generali yapar. Aynı günlerde muhafızlarından ikisini gizlice Yoshinaka’nın kuzeni Yoritomo’ya gönderir; doğuyu [Kamakura’dan](@kamakura-1184) yöneten Yoritomo’dan Yoshinaka’ya karşı asker ister.
+
+Yangının haberi ulaştığında Yoritomo’nun üvey kardeşleri Minamoto no Noriyori ile Minamoto no Yoshitsune batıya doğru yola çıkmış bulunur; emir beklemek için dururlar. Bir anlatıya göre beş yüz adamla doğunun o yılki vergilerini başkente götürmektedirler ve [Ise](@ise) eyaletinde dururlar. Bir başkasına göre daha o sırada büyük bir ordunun başındadırlar ve Owari’de, Atsuta yakınında dururlar. Yoritomo’nun Yoshinaka’ya karşı gönderdiği ordunun elli ya da altmış bin kişi olduğu söylenir.

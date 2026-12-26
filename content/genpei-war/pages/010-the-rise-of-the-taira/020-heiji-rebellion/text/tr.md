@@ -1,0 +1,11 @@
+Sarayın iki savaşçı ailesinin önderleri Taira no Kiyomori ile Minamoto no Yoshitomo, 1156’daki Hogen Ayaklanması’nda saray için yan yana savaşmıştır. O zamandan beri sarayın baş danışmanı olan keşiş Fujiwara no Michinori (Shinzei), Kiyomori’yi kayırmış, Yoshitomo’yu ise küçümsemiştir. Yoshitomo, hırslı saray soylusu Fujiwara no Nobuyori’yle birlikte bir komploya katılır. Kiyomori hac için başkentten uzaktayken harekete geçerler. 19 Ocak 1160 gecesi (Japon takvimine göre 1159’un 12. ayında) yaklaşık 500 ila 600 adam [Sanjo Sarayı’na](@sanjo-palace) saldırır, emekli imparator Go-Shirakawa’yı kaçırır ve sarayı yakar. Michinori başkentin güneyinde saklanırken bulunur ve başı kesilir. Nobuyori, Go-Shirakawa’yı genç İmparator Nijo ile birlikte imparatorun kendi sarayına kapatır ve kendini şansölye yapar.
+
+Kiyomori aceleyle [Rokuhara’ya](@rokuhara) döner. Nijo, saraylı bir hanım kılığında kaçıp ona sığınır; Go-Shirakawa da kurtulur. İmparator artık Taira klanının yanında olduğundan, asi durumuna düşen Minamoto klanıdır.
+
+İmparatorun sarayı Minamoto klanının elindedir. Taira klanı saraya saldırır; bir anlatıya göre bu 1.000 kişilik kuvvetin başında Kiyomori’nin en büyük oğlu Taira no Shigemori ile amcası Taira no Yorimori vardır. Yenilmiş gibi geri çekilip Minamoto askerlerini dışarı çeker, sonra dönüp sarayı alırlar. Dışarıda 300 adamla kamp kurmuş olan Minamoto no Yorimasa, Taira klanının tarafına geçer. Minamoto klanının Rokuhara’ya saldırısı ağır kayıplarla başarısız olur ve klan başkentten kaçar.
+
+Yoshitomo yeni asker toplamak için doğuya yönelir; Hiei Dağı keşişlerinin yolu kestiği yerde birçok adamını yitirir. [Owari’de](@owari) onu evine alan bir adamı, kendisini banyodayken öldürür. On üç ya da on dört yaşındaki oğlu Minamoto no Yoritomo yakalanır. Kiyomori’nin üvey annesi onun canının bağışlanması için yalvarır ve Yoritomo [Izu’ya](@izu) sürülür. En küçük oğul, henüz bebek olan Minamoto no Yoshitsune, Kiyomori’nin emriyle [Kurama Tapınağı’na](@kurama-temple) yerleştirilir. Yoshitsune 1174 dolayında, on beş yaşındayken, gizlice kuzeye, [Hiraizumi’ye](@hiraizumi) kaçar; orada Mutsu’nun büyük beyi Fujiwara no Hidehira onu yanına alır.
+
+### Notlar
+
+\* Rakamlar: Murdoch; 500 için Vikipedi.

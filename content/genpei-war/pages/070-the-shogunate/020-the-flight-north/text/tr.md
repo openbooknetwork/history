@@ -1,0 +1,9 @@
+Minamoto no Yoshitsune, kardeşi Yoritomo’nun adamları ve Yoshino keşişleri peşindeyken, bir yıldan uzun süre Yoshino, Nara ve başkent çevresinde saklanır. Sonunda gezgin keşiş kılığında, savaşçı keşiş Benkei ve birkaç adamla yola çıkar ve Japon Denizi kıyısı boyunca kuzeye gider. 1187 ilkbaharında, onu daha önce de barındırmış olan Fujiwara no Hidehira’nın merkezi [Hiraizumi’ye](@hiraizumi-1187) varır. Kuzey Fujiwara klanının üçüncü başı olan Hidehira, Mutsu ve Dewa eyaletlerini neredeyse bağımsız bir bey gibi yönetir ve 1181’den beri sarayın Mutsu valisidir. Bir başka anlatıya göre Yoshitsune, Mutsu’da üç dört yıl geçirir.
+
+Hidehira 1187’de, Yoshitsune’nin gelişinden birkaç ay sonra ölür. Oğullarına konuklarının yanında durmalarını vasiyet etmiştir. Yerine oğlu ve vârisi Fujiwara no Yasuhira geçer. [Kamakura’daki](@kamakura-1188) Yoritomo, 1188’den başlayarak, Yoshitsune’yi öldürmesi ya da teslim etmesi için Yasuhira’yı sıkıştırır. Kendi elçilerini gönderir, saraya aynı yönde emirler gönderttirir ve Yasuhira’yı bizzat cezalandırmak için saraydan izin ister.
+
+Yasuhira boyun eğer. 15 Haziran 1189’da ya da bir başka anlatıya göre bir yıl önce, Yoshitsune’nin [Koromogawa’daki](@koromogawa-no-tachi) evinin üzerine beş yüz kadar süvari gönderir. Yoshitsune ile az sayıdaki adamı bir süre dayanır. Benkei ve son yoldaşları onun için dövüşerek ölür. Bir efsane, Benkei’nin ayakta öldüğünü, öldükten sonra da ayakta kaldığını ve düşmanlarının ona yaklaşmaya korktuğunu söyler. Çıkış yolu kalmayınca Yoshitsune önce karısını ve çocuklarını, sonra kendini öldürür. Otuz yaşlarındadır.
+
+@image benkei-standing-death
+
+Yasuhira’nın gönderdiği kesik baş 7 Temmuz’da Kamakura’ya ulaşır. Bir anlatıya göre, babalarının istediği gibi Yoshitsune’nin yanında durmuş olan Yasuhira’nın öz küçük kardeşinin başı da, Yoritomo’nun öfkesini yumuşatmak için onunla birlikte gönderilir.

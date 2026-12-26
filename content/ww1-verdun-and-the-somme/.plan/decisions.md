@@ -26,3 +26,4 @@
 - 2026-12-10: cover set to mark-i-tank-flers-1916-928449 (Mark I tank before Flers): the sharpest wide image a reader knows 1916 by; the Verdun lorry-convoy drawing was the runner-up, too dark at card size.
 - list-story: ww1-verdun-and-the-somme added last to stories in site.yaml (no series to follow); draft: true taken out of story.yaml, images and cover now stand (2026-12-10)
 - session build-20261210T063300-ef3da3a2: ended on 2026-12-10. 70 tasks completed: 36 pages, 38 images, the reader (round 3) and the story auditor pass. `harita build --strict --no-store`, `harita check`, `rules_lint`, `names_check` and `generated_check` print ok. Cost of the run from scratch: 227.88 usd over 220 agent runs (outline 2.03, pre-plan 5.25, plan 63.55, build 157.05), 6.33 usd a page.
+- zh-CN: 36 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.

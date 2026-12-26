@@ -127,8 +127,8 @@ answers nothing, and you are asked again. Put each right in the design file, as 
 `agents/making.md` say. The fact checker may have added a place to a zone's `land` itself, and lists it under
 `fixed`: keep it.
 
-Where you read a claim in another way than the failure does, do not set `actioned`: that stops the story for a
-person. Write in the zone's `basis` what the claim gives and what you infer from it, and mark the zone
+Where you read a claim in another way than the failure does, do not set `actioned`: that stops your task for a
+ruling of the overseer. Write in the zone's `basis` what the claim gives and what you infer from it, and mark the zone
 `reconstruction: true`. That changes the design, so the fact checker reads your reason in its next round.
 
 Where a claim of the standing `open` says that a day is not known, the stage that starts on that day is a

@@ -51,6 +51,7 @@ HOLDS = {
         "review-page-lists": (set(), {"brief", "page-list"}),
         "agree-page-lists": ({"rulings"}, {"brief", "page-list"}),
         "answer-brief-asks": (set(), set()),
+        "rule-declined": (set(), set()),
     },
     "plan": {
         "write-claims": ({"claims"}, {"brief"}),
@@ -70,6 +71,7 @@ HOLDS = {
         "answer-design-asks": (set(), set()),
         "answer-rough-zones-asks": (set(), set()),
         "answer-plan-asks": (set(), set()),
+        "rule-declined": (set(), set()),
     },
 }
 
@@ -1655,7 +1657,8 @@ def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, 
     before this work, but for the one in MEANT. The answer tasks are new, and pass. `draw-rough-zones` is new too:
     it rests on what `apply-map` rests on, so it waits where that waits, and asks nobody for an old story.
     `check-design` is new, and no task of a story designed before it: it is not eligible, and holds nothing. The
-    same holds for `review-articles` and a story listed before it."""
+    same holds for `review-articles` and a story listed before it. `rule-declined` was added to the record with its
+    task: with no round of any review nothing is declined, and it passes."""
     for name in WORKFLOWS:
         now, before = as_recorded(story, name, monkeypatch, tmp_path)
         new = {key: value for key, value in now.items() if key not in before}

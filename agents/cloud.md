@@ -6,10 +6,12 @@ changes below. Do not stop to ask the user: the run ends with the pull request y
 ## Rulings
 
 Every point where the overseer waits for the user is yours to rule: a section that rests on `wikipedia` alone at
-`survey`, the brief at `final-brief`, the page lists at `pre-plan-check`, a `thin` claim at `research`, and an
-`unsourced` name. Take the careful side: drop a claim no strong source carries, and take phase pages out where
-the positions would be a guess. Write each ruling where its task's file says, and also into `decisions.md` as
-`cloud ruling: <what> — <reason>`, so the review reads them in one place.
+`survey`, the brief at `final-brief`, the page lists at `pre-plan-check`, a `thin` claim at `research`, an
+`unsourced` name, and a failure that a producer declined, at `rule-declined`. Take the careful side: drop a claim
+no strong source carries, take phase pages out where the positions would be a guess, and uphold a declined failure
+where you are in doubt, as `agents/declined.md` says. Write each ruling where its task's file says, and also into
+`decisions.md` as `cloud ruling: <what> — <reason>`, so the review reads them in one place. The tool of
+`rule-declined` writes its own line there, `ruling on a declined failure`, and you add none.
 
 A source of the story's lists that `harita sources` cannot fetch is no ruling of yours: the run is aborted before
 its first launcher, as "Every source, or no run" in `/build-story` says. An address a researcher finds during the

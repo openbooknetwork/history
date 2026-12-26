@@ -167,6 +167,10 @@ it asks. Do them as `agents/winslow.md` says.
 - **`answer-brief-asks`**, in `pre-plan` and in `plan`. A coordinator asks where it finds the brief at fault, and
   waits. Answer each ask as `answer_brief_asks.md` says. No task of the two workflows changes the brief: where it
   must change, you answer `outline`, and run `outline` once, after the launcher has ended.
+- **`rule-declined`**, in `pre-plan`, `plan` and `build`. A producer that holds a failure of its review to be wrong
+  declines it, and waits. Rule on each such failure as `agents/declined.md` says, with its tool: drop it, uphold
+  it, or let it wait. Where the task is `BLOCKED`, a failure waits for the plan or for a person, and its message
+  says which.
 - **`place-images`.** Winslow writes the story's image index. The task asks you for a name that no list of
   images names and for the story's cover in `story.yaml`, as `place_images.md` says.
 - `slice-brief` and `export-plan` are Winslow's own work: the launcher runs them.
@@ -198,6 +202,11 @@ A question the sources leave open, and anything that changes the brief, come to 
 
 Where you correct a file yourself, even one word of a caption, write what you changed and why to `decisions.md`.
 Winslow sees the change and asks the file's reviewers again.
+
+One piece of a producer's work is yours to do, on the task `rule-declined`: a producer declined a failure because
+the fault is real but lies in another producer's file, and the fix is small and needs no new research. Put it
+right in that file and drop the failure, as `agents/declined.md` says. It has a cost: your change names no type, so
+Winslow asks every reviewer of that producer again.
 
 One such step is a repair. The same kind of step a second time is a fault of the process: a rule that is not
 written, a check no script makes, or a job no role holds. Close it with a rule, a script or a role, and not with

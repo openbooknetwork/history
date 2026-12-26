@@ -125,9 +125,9 @@ reconstruction, drop the failure if the reason holds.
   reached or entered, and that the stage of its day leaves out or gives to another side. It does not find a day or
   a place that no claim gives: you read the claims, and not the sources. Such a fault is found later, in the check
   of a section's plan.
-- **A stop for a person.** Where no source read gives the day, and no source says that it is not known, no standing
+- **A stop for a ruling.** Where no source read gives the day, and no source says that it is not known, no standing
   of a claim fits, and the researcher has nothing true to write. It then leaves the claims as they are and says
-  what it searched, and a person decides.
+  what it searched, and the overseer rules on your failure, as `agents/declined.md` says.
 
 ## Done
 

@@ -6,6 +6,7 @@ what a section coordinator asks of the brief. A person gives the ruling, or the 
 from story.constraints import BriefAgreed, BriefSliced, stands, validated
 from story.reviews import depended, reviewer_passed
 from story.tasks.asks import AnswerAsksTask
+from story.tasks.declined import RuleDeclinedTask
 
 from ...constraints import PageListsWritten
 from story.task import StoryTask
@@ -49,3 +50,12 @@ class AnswerBriefAsks(AnswerAsksTask):
     agent_name = "overseer"
     role = "overseer"
     validations = ("page-list",)
+
+
+class RuleDeclined(RuleDeclinedTask):
+    """No failure that a section coordinator declined waits for a ruling."""
+
+    groups = "overseer"
+    agent_name = "overseer"
+    # every reviewer of the pre-plan, by name: tests/test_workflows.py holds the list to the workflow
+    dependencies = ("ReviewPageLists",)

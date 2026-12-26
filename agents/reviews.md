@@ -87,3 +87,6 @@ after: "b81f30aa"         # what the line prints after your last edit
    round never ends.
 10. A failure of yours may carry a `reply`: the producer's reason to leave the work as it is. Where the reason holds,
     drop the failure. Where it does not, write the failure again and say why the reason fails.
+11. Your last file may hold the overseer's rulings on failures a producer declined, as `agents/declined.md` says: a
+    `ruling` with its `reason` on a failure it upheld, and under `ruled` each failure it dropped, with the reason.
+    Read both. A dropped failure is not written again while what it names, such as its page, stands as it was.

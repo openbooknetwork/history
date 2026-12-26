@@ -95,8 +95,8 @@ file name a `claim`, or a `place` where no claim exists: claims show a side hold
 day it came to hold it. Search the sources for that day and write the claim, with its quote. Where a source says
 that the day is not known, the claim has the standing `open`. Where no source read gives the day and none says it
 is not known, write no claim: there is nothing true to write. Answer the failure with a `reply` that names what you
-searched, and set `actioned: true`, as point 5 of `agents/making.md` says. The story then stops for a person, who
-decides.
+searched, and set `actioned: true`, as point 5 of `agents/making.md` says. Your task then waits for the overseer,
+who rules on the failure.
 
 Your report: the count of your claims by standing, each claim marked `thin`, each entry of `not_found`,
 and each failure you answered.

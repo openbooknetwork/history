@@ -4,6 +4,7 @@ reviewers of a text hold the check of their own change (story.constraints.SelfCh
 import sys
 
 import pytest
+from winslow import Reviewer
 from winslow.exceptions import TaskBlock
 from winslow.orchestrator import Orchestrator
 from winslow.review.graph import review_graph
@@ -46,6 +47,17 @@ def story():
 @pytest.mark.parametrize("name", ["outline", "pre-plan", "plan", "build"])
 def test_each_workflow_loads_its_task_graph(name, monkeypatch):
     assert load(name, STORY, monkeypatch).tasks
+
+
+@pytest.mark.parametrize("name", ["pre-plan", "plan", "build"])
+def test_rule_declined_depends_on_every_reviewer_of_its_workflow(name, monkeypatch):
+    """The task reaches the reviews through its dependencies alone (story.declined): a reviewer its list does not
+    name could be declined with nobody asked. Every class counts, eligible for this story or not."""
+    tasks = load(name, STORY, monkeypatch).tasks
+    reviewers = {type(task).__name__ for task in tasks if isinstance(task, Reviewer)}
+    (rule,) = [task for task in tasks if task.get_name() == "rule-declined"]
+    assert reviewers and set(type(rule).dependencies) == reviewers
+    assert rule._check_eligibility() and rule.get_agent_name() == "overseer"
 
 
 def test_the_reviewers_of_a_text_hold_the_self_check(monkeypatch):

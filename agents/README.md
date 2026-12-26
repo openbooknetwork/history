@@ -12,6 +12,7 @@ The notes are split by job. Read the file of each job you were given.
 | Take a story over from another machine, or hand it on | "Packs" in `agents/overseer.md` |
 | Make work that a reviewer reads, and answer its review | `agents/making.md` |
 | Review another agent's work in Winslow | `agents/reviews.md` |
+| Rule on a failure that a producer declined: the overseer | `agents/declined.md` |
 | Check a fix you made of the build's or the glossary's work | `agents/build-fixes.md` |
 | Meet an image placeholder in a page, a text or a card | `agents/placeholders.md` |
 | Start an agent by hand, or work as one: its dispatch and its report | `agents/by-hand.md` |

@@ -11,6 +11,7 @@ from story.names import Names
 from story.reviews import reviewer_passed
 from story.strictbuild import strict_build
 from story.task import StoryTask
+from story.tasks.declined import RuleDeclinedTask
 
 from ...constraints import ImagesFound
 
@@ -138,6 +139,18 @@ class StrictBuild(StoryTask):
         if not self.built.ok:
             self.require_action("the strict build fails", context={"lines": self.built.lines})
         return True
+
+
+class RuleDeclined(RuleDeclinedTask):
+    """No failure that a producer of the build declined waits for a ruling. A build that finds its images later
+    has reviews too, so it holds this task as any other build does."""
+
+    groups = "overseer"
+    agent_name = "overseer"
+    # by name: the modules of these roles import this one for ExportPlan. Every reviewer of the build stands here,
+    # and tests/test_workflows.py holds the list to the workflow.
+    dependencies = ("AuditZones", "AuditMaps", "CheckTexts", "CheckImages", "ReviewTexts", "AuditBattle",
+                    "EditStory", "ReadStory", "AuditStory", "ReviseFacts", "ReviseWording")
 
 
 SITE = ROOT / "site.yaml"

@@ -501,6 +501,42 @@ def test_the_last_look_sees_a_fix_that_no_check_of_its_agent_registered(local, c
     assert asyncio.run(one.round()) is True and set(one.agents) == {"fact-checker-020"}
 
 
+RULED = LATE + [{"key": "rule-declined-1", "groups": ["overseer"], "agent_name": "overseer"}]
+DECLINED = {"status": "BLOCKED", "signal_message": "actioned, but the work is the version that failed"}
+
+
+def test_the_overseer_is_started_for_a_declined_failure_while_its_producer_is_blocked(local, capsys):
+    # 24 Dec 2026, ww1-ottoman-1914-1918: four producers declined a failure, no task asked anybody, and the launcher
+    # ended with blocked tasks. The task `rule-declined` asks the overseer (story.tasks.declined)
+    asks = {"write-texts-1": DECLINED, "edit-story-1": BEHIND,
+            "rule-declined-1": asked("1 declined failure has no ruling", declined=[{"file": "a.yaml"}])}
+    ruled = {"write-texts-1": asked("the reviews have failures"), "edit-story-1": BEHIND, "rule-declined-1": PASSED}
+    one = a_winslow([asks, ruled], RULED)
+    assert asyncio.run(one.round()) is True and set(one.agents) == {"overseer"}
+    one.agents["overseer"].process.returncode = 0
+    # the ruling upheld the failure: the producer is asked again, and by Winslow's own state
+    assert asyncio.run(one.round()) is True and set(one.agents) == {"section-writer-020"}
+    assert "stuck" not in capsys.readouterr().out
+
+
+def test_a_failure_that_waits_ends_the_launcher_with_a_blocked_line_and_nobody_stuck(local, capsys):
+    # a ruling `wait` blocks the task and asks nobody: an ask that stays would be met twice and called stuck
+    waits = {"write-texts-1": DECLINED, "edit-story-1": BEHIND, "rule-declined-1": {
+        "status": "BLOCKED", "signal_message": "1 declined failure waits for the plan"}}
+    one = a_winslow([waits], RULED)
+    assert asyncio.run(one.round()) is False and not local.started
+    said = capsys.readouterr().out
+    assert "BLOCKED rule-declined-1: 1 declined failure waits for the plan" in said and "stuck" not in said
+
+
+def test_a_ruling_that_waits_for_a_quiet_file_holds_the_launcher_and_starts_nobody(local):
+    quiet = {"write-texts-1": DECLINED, "edit-story-1": BEHIND, "rule-declined-1": {
+        "status": "BLOCKED", "signal_message": "a declined review file changed 9 s ago",
+        "signal_context": {"quiet_in": 292}}}
+    one = a_winslow([quiet], RULED)
+    assert asyncio.run(one.round()) is True and not local.started
+
+
 def test_a_last_look_that_changes_nothing_ends_the_launcher(local, capsys):
     left = {"write-texts-1": {"status": "BLOCKED", "signal_message": "the maps do not stand"}, "edit-story-1": BEHIND}
     one = a_winslow([left])

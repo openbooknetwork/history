@@ -14,7 +14,16 @@ from story import rules
 from story.asks import ASKED
 from story.atlas import Atlas
 from story.forms.base import read_data
-from story.forms.files import ENDS_UNNAMED, OLD, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, UNDATED, Files, old_form
+from story.forms.files import (
+    ENDS_UNNAMED,
+    OLD,
+    PLANNED_BEFORE_M7,
+    PLANNED_BEFORE_N6,
+    PLANNED_BEFORE_N7,
+    UNDATED,
+    Files,
+    old_form,
+)
 from story.forms.rough import Rough, closed
 from story.rules import plan as plan_rules
 from story.rules.plan import wikipedia_alone
@@ -1627,6 +1636,267 @@ def test_an_introduction_is_held_against_the_names(tmp_path):
     before = story.with_name(PLANNED_BEFORE_N6[-1])
     shutil.copytree(story, before)
     assert rules.run("plan", before, **S020).lines == []
+
+
+def keyed(found, *wanted):
+    """(rule, ask, key) of each fault of the rules named."""
+    return [(fault.rule, fault.ask, fault.key) for fault in found.faults if fault.rule in wanted]
+
+
+def test_n6_gives_the_lines_it_gave_before_it_was_built_on_the_shared_test(tmp_path, monkeypatch):
+    """N6 was a loop of its own and now calls the test of N7. The lines below are those of the old loop: on items
+    that a sentence's reading would weaken, a quoted word and a full stop inside a name, and on the plans of the
+    stories of the new form, with no story exempt (tests/n6_pin.json, taken before the change)."""
+    items = ['the "Iron" Duke of Wellington', "Thomas J. Green", "Fort St. George of Madras", "Hindenburg"]
+    story = build(tmp_path, put(f"{P020}/text.yaml", "section", "introduces", items))
+    assert [(fault.line, fault.key) for fault in rules.run("plan", story, **S020).faults] == [
+        (
+            "text.yaml: words that names.yaml writes, in place of `Iron`, `Duke`, `Wellington`, for "
+            '`the "Iron" Duke of Wellington` under `introduces`',
+            'N6 the "Iron" Duke of Wellington',
+        ),
+        (
+            "text.yaml: words that names.yaml writes, in place of `Thomas`, `Green`, for `Thomas J. Green` under "
+            "`introduces`",
+            "N6 Thomas J. Green",
+        ),
+        (
+            "text.yaml: words that names.yaml writes, in place of `Fort`, `St`, `George`, `Madras`, for "
+            "`Fort St. George of Madras` under `introduces`",
+            "N6 Fort St. George of Madras",
+        ),
+    ]
+    monkeypatch.setattr(plan_rules, "PLANNED_BEFORE_N6", ())
+    pinned = json.loads(Path(__file__).with_name("n6_pin.json").read_text())
+    assert {"ww1-east-1917-1918", "ww1-ottoman-1914-1918", "ww1-sea-and-colonies-1914-1918"} <= set(pinned)
+    for name, was in pinned.items():
+        real = BOOK / name
+        if not (real / ".plan" / "names.yaml").is_file():
+            continue  # a checkout without the story
+        now = {
+            section: [
+                [fault.line, fault.rule, fault.ask, fault.key]
+                for fault in plan_rules.introductions_are_named(Files(real), section)
+            ]
+            for section in Files(real).sections()
+        }
+        assert {section: lines for section, lines in now.items() if lines} == was, name
+
+
+N7_FIELDS = {
+    "tells": (put(f"{P020}/pages.yaml", 3, "tells", "The page tells how Congress met."), "pages.yaml: words that "
+              "names.yaml writes, in place of `Congress`, in the `tells` of the page `after`"),
+    "account": (put(f"{P020}/text.yaml", "pages", "after", "account", "The army waits for Congress."), "text.yaml: "
+                "words that names.yaml writes, in place of `Congress`, in the `account` of the page `after`"),
+    "opens": (put(f"{P020}/text.yaml", "section", "opens", "The turn comes from Congress."),
+              "text.yaml: words that names.yaml writes, in place of `Congress`, in `opens` of `section`"),
+    "hands_on": (put(f"{P020}/text.yaml", "section", "hands_on", "The end is left to Congress."),
+                 "text.yaml: words that names.yaml writes, in place of `Congress`, in `hands_on` of `section`"),
+    "site": (put(f"{P020}/battles.yaml", 1, "site", "East of Congress."), "battles.yaml: words that names.yaml "
+             "writes, in place of `Congress`, for the site of the battle `lakes-1914`"),
+    "commander": (
+        put(f"{P020}/battles.yaml", 1, "sides", 0, "commanders", ["Paul von Hindenburg", "Sturdee Congress"]),
+        "battles.yaml: words that names.yaml writes, in place of `Sturdee Congress`, for the commander `Sturdee "
+        "Congress` of the battle `lakes-1914`",
+    ),
+    "commander of a force": (
+        put(f"{P020}/battles.yaml", 1, "sides", 2, "forces", 0, "commanders", ["Congress"]),
+        "battles.yaml: words that names.yaml writes, in place of `Congress`, for the commander `Congress` of the "
+        "battle `lakes-1914`",
+    ),
+}
+
+
+@pytest.mark.parametrize("field", N7_FIELDS)
+def test_a_word_of_a_sections_plan_that_the_names_do_not_write(tmp_path, field):
+    """N7, a case for each field it reads: one line, which may be asked of the names, with the word as its key."""
+    change, line = N7_FIELDS[field]
+    story = build(tmp_path, change)
+    found = rules.run("plan", story, **S020)
+    run = "Sturdee Congress" if field == "commander" else "Congress"
+    assert [fault.line for fault in found.faults if fault.rule == "N7"] == [line]
+    assert keyed(found, "N7") == [("N7", "names", f"N7 {run}")]
+    assert not keyed(rules.run("battle-plan", story, **B020), "N8")
+
+
+def test_two_fields_with_one_word_give_two_lines_and_one_key(tmp_path):
+    """One ask of a section covers every field that writes the word: story.asks groups the lines by their key."""
+    found = rules.run("plan", build(tmp_path, both(N7_FIELDS["tells"][0], N7_FIELDS["account"][0])), **S020)
+    assert [fault.line for fault in found.faults] == [N7_FIELDS["tells"][1], N7_FIELDS["account"][1]]
+    assert keyed(found, "N7") == [("N7", "names", "N7 Congress")] * 2
+
+
+def test_the_fields_no_writer_tells_from_are_not_held_to_the_names(tmp_path):
+    """What N7 and N8 leave alone: titles and card labels in title case, citations, what is left out, the words of
+    the map, which N3 holds to a whole form, the figures, which name their author by rule, and the parts of a
+    battle plan that the generator and the auditor read."""
+    plan = BATTLE
+    story = build(
+        tmp_path,
+        both(
+            put(f"{P020}/pages.yaml", 3, "title", "Zorblax Day"),
+            put(f"{P020}/pages.yaml", 1, "title", "Zorblax Ring"),
+            put(f"{P020}/text.yaml", "pages", "after", "disputes", [{"claim": "020.3", "how": "Zorblax gives it."}]),
+            put(f"{P020}/text.yaml", "pages", "after", "sources", ["Zorblax, The War, 1920"]),
+            put(f"{P020}/text.yaml", "pages", "after", "passages", ["Zorblax 1.2"]),
+            put(f"{P020}/text.yaml", "pages", "after", "files", 0, "read", "The Zorblax Chapter"),
+            put(f"{P020}/text.yaml", "section", "left_out", [{"event": "Zorblax fell.", "why": "Zorblax is far."}]),
+            put(f"{P020}/text.yaml", "pages", "after", "images", [{"name": "zorblax", "shows": "Zorblax Castle."}]),
+            put(MAP_020, "tannenberg", "markers", "tannenberg", "what", "The village of Zorblax."),
+            put(MAP_020, "tannenberg", "markers", "tannenberg", "note", "Zorblax names it."),
+            put(MAP_020, "tannenberg", "routes", 0, "why", "Zorblax gives no road."),
+            put(MAP_020, "tannenberg", "routes", 0, "passage", "Zorblax 3.4"),
+            put(f"{P020}/battles.yaml", 1, "name", "The Zorblax Lakes"),
+            put(f"{P020}/battles.yaml", 1, "outcome", "A Zorblax victory."),
+            put(plan, "name", "Zorblax"),
+            put(plan, "ground", "field", "The Zorblax woods."),
+            put(plan, "sources", 0, "gives", "Both sides, by Zorblax."),
+            put(plan, "phases", 0, "title", "The Zorblax Ring"),
+            put(plan, "phases", 0, "moves", 1, "why", "From Zorblax."),
+            put(plan, "card", "outcome", "A Zorblax victory."),
+        ),
+    )
+    assert not keyed(rules.run("plan", story, **S020), "N7", "N8", "raised")
+    assert not keyed(rules.run("battle-plan", story, **B020), "N7", "N8", "raised")
+    assert not keyed(rules.run("names", story), "N9", "raised")
+
+
+N8_FIELDS = {
+    "tells": (put(f"{P020}/pages.yaml", 1, "tells", "The page tells how Sazli fell."), "pages.yaml, a phase page: "
+              "words that names.yaml writes, in place of `Sazli`, in the `tells` of the page `tannenberg-the-ring`"),
+    "prelude": (put(BATTLE, "prelude", "The ring closes on Sazli, after two days of marches."),
+                "battles/tannenberg-1914.yaml: words that names.yaml writes, in place of `Sazli`, in `prelude`"),
+    "opens": (put(BATTLE, "phases", 0, "opens", "On 28 August at Sazli."), "battles/tannenberg-1914.yaml: words that "
+              "names.yaml writes, in place of `Sazli`, in the `opens` of the phase `tannenberg-the-ring`"),
+    "decides": (put(BATTLE, "phases", 0, "decides", "The ring closes at Sazli."), "battles/tannenberg-1914.yaml: "
+                "words that names.yaml writes, in place of `Sazli`, in the `decides` of the phase "
+                "`tannenberg-the-ring`"),
+    "does": (put(BATTLE, "phases", 0, "moves", 1, "does", "The army falls back on Sazli."),
+             "battles/tannenberg-1914.yaml: words that names.yaml writes, in place of `Sazli`, in the `does` of the "
+             "unit `second-army` of the phase `tannenberg-the-ring`"),
+}
+
+
+@pytest.mark.parametrize("field", N8_FIELDS)
+def test_a_word_of_a_battle_plan_that_the_names_do_not_write(tmp_path, field):
+    """N8, a case for each field it reads. A word of a phase page is the battle's line and not the section's."""
+    change, line = N8_FIELDS[field]
+    story = build(tmp_path, change)
+    found = rules.run("battle-plan", story, **B020)
+    assert [fault.line for fault in found.faults] == [line]
+    assert keyed(found, "N8") == [("N8", "names", "N8 Sazli")]
+    assert rules.run("plan", story, **S020).lines == []
+
+
+def test_the_first_word_of_a_sentence_is_held_by_the_words_around_it(tmp_path):
+    """A first word passes where a claim of the story or the prose of the section writes it in lower case. Where
+    nothing does, the line says that the word opens a sentence: it may be a name or a common word, which no code
+    can tell apart, and the ask stays open to its writer."""
+    account = [f"{P020}/text.yaml", "pages", "after", "account"]
+    # "prisoners" is in the claim 020.3, "page" in each `tells`, and "Marching" ends as a common word does
+    story = build(tmp_path, put(*account, "Prisoners were taken. Page after page. Marching went on."))
+    assert rules.run("plan", story, **S020).lines == []
+    (tmp_path / "new").mkdir()
+    story = build(tmp_path / "new", put(*account, "Explain why the army waits. Congress votes for war."))
+    found = rules.run("plan", story, **S020)
+    assert found.lines == [
+        f"text.yaml: `{word}` opens a sentence in the `account` of the page `after`, and no claim or plan text "
+        "writes it in lower case: a word that names.yaml writes, or another first word"
+        for word in ("Explain", "Congress")
+    ]
+    assert keyed(found, "N7") == [("N7", "names", "N7 Explain"), ("N7", "names", "N7 Congress")]
+    # a phase's field is held by the prose of its section too: "what" is in each `tells` of the section
+    (tmp_path / "phase").mkdir()
+    story = build(tmp_path / "phase", put(BATTLE, "phases", 0, "decides", "What the ring holds. Howitzers fire."))
+    assert rules.run("battle-plan", story, **B020).lines == [
+        "battles/tannenberg-1914.yaml: `Howitzers` opens a sentence in the `decides` of the phase "
+        "`tannenberg-the-ring`, and no claim or plan text writes it in lower case: a word that names.yaml writes, "
+        "or another first word"
+    ]
+
+
+HOUSE = "The House of Representatives voted for the reserves."
+N9_FIX = "an entry, a line under `rules`, or the word under `no_names`"
+
+
+def says(number, text):
+    return put(".plan/research/020.yaml", "claims", number, "says", text)
+
+
+def test_a_word_of_a_claim_that_the_names_do_not_write(tmp_path):
+    """N9: the names agent gets the word of a claim in its own validation, before a plan writes it. The line names
+    the first claim that says the word and counts the others, is no ask, and goes once the names write the word."""
+    story = build(tmp_path, both(says(1, HOUSE), says(2, "Wikipedia gives 92,000. Hence the House sat.")))
+    found = rules.run("names", story)
+    assert found.lines == [
+        f"names.yaml: no word writes `House`, which the claim 020.2 and 1 more say: {N9_FIX}",
+        f"names.yaml: no word writes `Representatives`, which the claim 020.2 says: {N9_FIX}",
+        f"names.yaml: `Wikipedia` opens a sentence of the claim 020.3, and no claim writes it in lower case: {N9_FIX}",
+        f"names.yaml: `Hence` opens a sentence of the claim 020.3, and no claim writes it in lower case: {N9_FIX}",
+    ]
+    assert keyed(found, "N9") == [("N9", None, None)] * 4
+    # the plan does not write the words, so its validation has no line: the fault is the names' alone
+    assert rules.run("plan", story, **S020).lines == []
+    names = story / NAMES
+    data = yaml.safe_load(names.read_text())
+    data["rules"].append("The lower house of the parliament is the House of Representatives.")
+    data["no_names"] = ["Wikipedia", "Hence"]
+    names.write_text(dump(data))
+    assert rules.run("names", story).lines == []
+    # a run with a word that is not spared stands whole
+    data["no_names"] = ["Hence"]
+    names.write_text(dump(data))
+    assert [line.split("`")[1] for line in rules.run("names", story).lines] == ["Wikipedia"]
+
+
+def test_a_word_of_no_names_is_no_word_of_the_names(tmp_path):
+    """`no_names` excuses a word of a claim before N9 and nowhere else: it is no part of names.md, so a plan and
+    a text that write the word are refused as before."""
+    from story import markdown
+
+    def change(files):
+        says(2, "Wikipedia gives 92,000.")(files)
+        files[NAMES]["no_names"] = ["Wikipedia"]
+        files[f"{P020}/text.yaml"]["pages"]["after"]["account"] = "The army reads Wikipedia."
+
+    story = build(tmp_path, change)
+    assert rules.run("names", story).lines == []
+    assert "Wikipedia" not in markdown.names(story)
+    assert keyed(rules.run("plan", story, **S020), "N7") == [("N7", "names", "N7 Wikipedia")]
+    # a list that is no list of texts is a line of the form
+    (story / NAMES).write_text((story / NAMES).read_text().replace("- Wikipedia", "- 7"))
+    assert [fault.rule for fault in rules.run("names", story).faults] == ["F1"]
+
+
+def test_the_stories_planned_before_n7_are_these_and_each_would_get_a_line(tmp_path, monkeypatch):
+    """The cap of the exempt tuple. A story is on it only because it is built and would get a line that nobody of
+    `build` could answer: each of the three added has a text for every page of its plan, and gets a line of N7
+    once it is not exempt. One that gets none is exempt for nothing and comes off. A story planned from now on is
+    not added: it gets every line."""
+    added = ("ww1-east-1917-1918", "ww1-ottoman-1914-1918", "ww1-sea-and-colonies-1914-1918")
+    assert PLANNED_BEFORE_N7 == (*PLANNED_BEFORE_N6, *added) and len(set(PLANNED_BEFORE_N7)) == 19
+    assert set(PLANNED_BEFORE_N6) == {*OLD, "alexander-the-great", "joan-of-arc", "napoleonic-wars",
+                                      "ww1-south-1914-1918"}
+    # a story of the tuple gets no line of the three rules
+    change = both(N7_FIELDS["tells"][0], N8_FIELDS["opens"][0], says(1, HOUSE))
+    story = build(tmp_path, change).rename(tmp_path / "content" / added[0])
+    for found in every(story).values():
+        assert not keyed(found, "N7", "N8", "N9"), found.name
+    (tmp_path / "new").mkdir()
+    lines = [keyed(found, "N7", "N8", "N9") for found in every(build(tmp_path / "new", change)).values()]
+    assert sorted(rule for found in lines for rule, _, _ in found) == ["N7", "N8", "N9", "N9"]
+    monkeypatch.setattr(plan_rules, "PLANNED_BEFORE_N7", ())
+    for name in added:
+        real = BOOK / name
+        if not (real / ".plan" / "names.yaml").is_file():
+            continue  # a checkout without the story
+        files = Files(real)
+        for section in files.sections():
+            folder = real / "pages" / files.folder(section).name
+            for page in files.pages(section).value.pages:
+                (text,) = folder.glob(f"[0-9][0-9][0-9]-{page.id}/text/en.md")
+                assert text.read_text().strip(), text
+        assert any(list(plan_rules.words_are_named(Files(real), section)) for section in files.sections()), name
 
 
 def test_the_two_plans_give_lines_on_different_things(tmp_path):

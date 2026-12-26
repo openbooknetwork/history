@@ -198,3 +198,91 @@ def test_a_commander_is_named_where_forms_hold_every_capitalised_word(tmp_path, 
 def test_commanders_reads_a_card_side_that_gives_one_commander_as_a_text():
     plan = {"sides": [], "card": {"sides": [{"commanders": "Emerik Derenčin"}, {"commanders": ["A", "B"]}, "x"]}}
     assert commanders(plan) == ["Emerik Derenčin", "A", "B"]
+
+
+# the test that `plan` and `build` share: `unnamed_in` of story/validators/names_check.py
+
+
+def made_names():
+    from story.validators import names_check as nc
+    from tests.test_names_reading import NAMES
+
+    return nc, nc.Names("names.md", NAMES.encode())
+
+
+def test_the_shared_test_finds_what_the_names_check_finds(tmp_path, monkeypatch):
+    """One test for a text of the build and a field of the plan: on a made story, the words the names check
+    refuses are the runs `unnamed_in` gives for the same texts."""
+    import re
+
+    from tests.test_names_reading import FILES
+
+    nc, names = made_names()
+    story = tmp_path / "content" / "made"
+    for path, text in FILES.items():
+        (story / path).parent.mkdir(parents=True, exist_ok=True)
+        (story / path).write_text(text)
+    monkeypatch.chdir(tmp_path)
+    nc.clear()
+    refused = {run for line in nc.names_check("made") for run in re.findall(r'"([^"]*)" has no row', line)}
+    texts = [(path, text) for path, text in FILES.items() if path.endswith("text/en.md")]
+    assert refused == {run for _, run, _ in nc.unnamed_in(names, texts)} and {"Zorblax", "Quuxville"} <= refused
+    nc.clear()
+
+
+def test_the_first_word_of_a_sentence_counts_where_nothing_writes_it_small():
+    nc, names = made_names()
+    one = [("a", "Explain why Zoran Alfić left. Soldiers came to Valjevo.")]
+    assert nc.unnamed_in(names, one) == [("a", "Explain", True), ("a", "Soldiers", True)]
+    # the piece itself, another piece or the words the caller gives write it in lower case
+    assert nc.unnamed_in(names, [*one, ("b", "The soldiers explain it.")]) == []
+    assert nc.unnamed_in(names, one, {"explain", "soldiers"}) == []
+    # inside a sentence nothing excuses it, and the run does not open the sentence
+    inside = [("a", "The soldiers explain it to Explain and Blorp.")]
+    assert nc.unnamed_in(names, inside) == [("a", "Explain", False), ("a", "Blorp", False)]
+    # a first word the names write opens no run: the run is the unknown word after it
+    assert nc.unnamed_in(names, [("a", "Zoran Blorp left.")]) == [("a", "Blorp", False)]
+
+
+def test_an_item_is_no_sentence():
+    """An item of a list counts its first word, a quoted word and what follows a full stop: N6 held each before
+    it was built on the shared test, and must not grow weaker."""
+    nc, names = made_names()
+    assert nc.unnamed_in(names, [("a", "soldiers came. Soldiers left.")]) == []
+    assert nc.unnamed_in(names, [("a", "Soldiers of Valjevo")], {"soldiers"}, prose=False) == [("a", "Soldiers", False)]
+    assert nc.unnamed_in(names, [("a", 'the "Iron" Duke')], prose=False) == [
+        ("a", "Iron", False),
+        ("a", "Duke", False),
+    ]
+    assert nc.unnamed_in(names, [("a", 'He said "Iron Duke" twice.')]) == []
+    assert nc.unnamed_in(names, [("a", "Thomas J. Green. Blorp")], prose=False) == [("a", "Blorp", False)]
+
+
+def test_what_is_no_name_gives_no_run():
+    """A quoted word, a month, a numeral, a point of the compass and a word of a `who` cell."""
+    from tests.test_names_reading import NAMES
+
+    nc, names = made_names()
+    text = "In March the “Zorblax” of Mira II rode north. The Second Army of the East came on Monday."
+    assert [run for _, run, _ in nc.unnamed_in(names, [("a", text)])] == ["Second Army"]
+    names = nc.Names("names.md", NAMES.replace("the queen", "the queen, with the Second Army").encode())
+    assert nc.unnamed_in(names, [("a", text)]) == []
+    assert nc.unnamed_in(names, [("a", "Mira II of March, the queen")], prose=False) == []
+
+
+def test_the_plans_reading_does_not_drop_the_builds(tmp_path):
+    """names.md may be older than names.yaml. A process that runs both checks then holds two readings of one
+    folder, and neither is built again while its own bytes stand."""
+    nc, _ = made_names()
+    from tests.test_names_reading import NAMES
+
+    nc.clear()
+    old, new = NAMES.encode(), NAMES.replace("the queen", "the old queen").encode()
+    build = nc.reading(tmp_path, "names.md", old)
+    plan = nc.reading(tmp_path, "names.yaml", new, "plan")
+    assert nc.reading(tmp_path, "names.md", old) is build and nc.reading(tmp_path, "names.yaml", new, "plan") is plan
+    # a new reading of one kind drops the old one of that kind alone
+    newer = nc.reading(tmp_path, "names.yaml", old, "plan")
+    assert newer is not build and nc.reading(tmp_path, "names.md", old) is build
+    assert len(nc.READINGS.kept) == 2
+    nc.clear()

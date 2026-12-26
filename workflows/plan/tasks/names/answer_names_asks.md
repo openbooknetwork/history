@@ -2,9 +2,11 @@
 
 ## Goal
 
-Each ask to you has an answer. A section coordinator writes an ask where a marker or a station of a route names a
-place that the names file lacks, or where the `introduces` of its `text.yaml` holds a name with a word that the
-names file does not write. Its task waits until you answer. The context lists the asks under `asks`.
+Each ask to you has an answer. A section coordinator or a battle coordinator writes an ask where a marker or a
+station of a route names a place that the names file lacks, or where its plan writes a word with a capital that the
+names file does not write: in the `introduces` of `text.yaml`, in a page's `tells` or `account`, in the section's
+`opens` or `hands_on`, in a site or a commander of `battles.yaml`, or in the prose of a battle plan. Its task waits
+until you answer. The context lists the asks under `asks`.
 
 ## Reads
 
@@ -20,10 +22,13 @@ names file does not write. Its task waits until you answer. The context lists th
   the form under `also`. Then answer `changed`.
 - The file has the place in another form, or no source names it: answer `stands`, and give in the reason the form the
   asker writes.
-- The section introduces a name the file does not write, and the claims give the name: give it an entry, or a rule
-  under `rules` where it is no person, place or state. Then answer `changed`.
-- The file has that name in another form, or no claim gives it: answer `stands`, and give in the reason the form the
-  asker writes, or say that the item goes.
+- The plan writes a name the file does not write, and the claims give the name: give it an entry, or a line under
+  `rules` where it is no person, place or state. Write the name whole there, with the words the sources add to
+  it: an ask on "House" gets "the House of Representatives". Then answer `changed`.
+- The file has that name in another form, no claim gives it, or the word is no name: answer `stands`, and give in
+  the reason the form the asker writes, or say that the word takes no capital.
+- Answer each ask your context lists before you end, also one your change has already cleared: an ask without an
+  answer on a line that is gone becomes a fault of the asker.
 
 You do not answer `outline`: that ruling is the overseer's.
 

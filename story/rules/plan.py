@@ -10,10 +10,15 @@ held by P1, a battle's phases by B4, and its phase pages are its phases (story/b
 the brief's `pages`, and each says its line to the agent that wrote the pages (tests/test_rules.py).
 
 Each line goes to an agent that may write the file it names, or may be asked of the owner of that file: the names
-(N3, N6), the map architect (M2, M4, M5, C47, C48, and M7 for a zone the design does not give the page or one that
-is drawn), the zone planner (M7, for a zone whose shape is its rough one), the overseer (P3, P5, P6, B4, B7, and S4
-for a ruling), and the section coordinator, for the `bbox` of a page that a card of a battle with phases lies
-outside (S6).
+(N3, N6, N7, N8), the map architect (M2, M4, M5, C47, C48, and M7 for a zone the design does not give the page or
+one that is drawn), the zone planner (M7, for a zone whose shape is its rough one), the overseer (P3, P5, P6, B4,
+B7, and S4 for a ruling), and the section coordinator, for the `bbox` of a page that a card of a battle with phases
+lies outside (S6).
+
+The names agent gets N9 in its own validation, before any plan is written: a word with a capital that a claim says
+and the names do not write. N7 and N8 then hold the prose of a plan to the same test, which is the test of the
+build's names check (story/validators/names_check.py): the build has nobody who may change the names, so a name
+must be refused while the names agent can still be asked.
 """
 
 import difflib
@@ -30,7 +35,7 @@ from story.forms.base import Fault
 from story.forms.battle import BattlePlan
 from story.forms.claims import Claims
 from story.forms.design import Design
-from story.forms.files import FETCHED, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, Files, lines
+from story.forms.files import FETCHED, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, PLANNED_BEFORE_N7, Files, lines
 from story.forms.names import Names
 from story.forms.pages import PageList
 from story.forms.rough import FILE as ROUGH
@@ -40,7 +45,7 @@ from story.rules import validation
 from story.rules.pre_plan import PAGE_RULES, page_list_form, pages_file
 from story.validators.card_guard import authors, figure_text, places_of
 from story.shapes import Shapes
-from story.validators.names_check import capital, take_words, unwritten, words
+from story.validators.names_check import NamesFileError, lower_words, reading, unnamed_in, words
 from story.validators.plan_zones import GRID, SHARE, Shape
 from story.validators.view import OffMap, frames
 
@@ -196,7 +201,62 @@ def named_earlier(files):
                 )
 
 
-validation("names", Names, plan("names.yaml"), names_form, says="the names", unit="entries", notes=named_earlier)
+def names_read(files):
+    """The names as the build's check reads them: the text that export-plan writes from names.yaml, so that a
+    rule of the plan and the build's check give one answer for one word. Nothing where the names do not stand:
+    their own validation has the line."""
+    if files.names_file().value is None:  # also puts names.yaml among the files the answer rests on
+        return None
+    try:
+        return reading(files.story, "names.yaml", markdown.names(files.story).encode(), "plan")
+    except NamesFileError:
+        return None
+
+
+def said_by_claims(files):
+    """The `says` of every claim of the story, in the order of the sections and of their numbers."""
+    claims, _ = files.every_claim()
+    return [(claim.id, claim.says) for claim in sorted(claims.values(), key=lambda one: (one.id[:3], int(one.id[4:])))]
+
+
+def claim_words_are_named(files):
+    """N9: each word with a capital that a claim says is a word the names write, or stands under `no_names`. A
+    writer reads the sources of its claims and writes their names, and the build's names check refuses a name the
+    names do not write: here the names agent meets the word in its own session, before a plan is written.
+
+    Which word of a claim is a name and which is not is the agent's to judge, and `no_names` keeps its answer.
+    The list is no part of names.md, so it excuses a word here and nowhere else."""
+    names, form = names_read(files), files.names_file().value
+    if names is None or files.story.name in PLANNED_BEFORE_N7:
+        return
+    spared = {word for entry in form.no_names for word in words(entry)}
+    found = {}
+    for claim, run, opens in unnamed_in(names, said_by_claims(files)):
+        if not all(word in spared for word in run.split(" ")):
+            found.setdefault(run, []).append((claim, opens))
+    for run, hits in found.items():
+        ids = list(dict.fromkeys(claim for claim, _ in hits))
+        more, fix = len(ids) - 1, "an entry, a line under `rules`, or the word under `no_names`"
+        if all(opens for _, opens in hits):
+            of = f"of the claim {ids[0]}" + (f" and of {more} more" if more else "")
+            yield Fault(
+                f"names.yaml: `{run}` opens a sentence {of}, and no claim writes it in lower case: {fix}", "N9"
+            )
+        else:
+            say = f"the claim {ids[0]} and {more} more say" if more else f"the claim {ids[0]} says"
+            yield Fault(f"names.yaml: no word writes `{run}`, which {say}: {fix}", "N9")
+
+
+validation(
+    "names",
+    Names,
+    plan("names.yaml"),
+    names_form,
+    (claim_words_are_named,),
+    says="the names",
+    unit="entries",
+    notes=named_earlier,
+)
 
 
 # the map design
@@ -571,21 +631,78 @@ def introductions_are_named(files, section):
     """N6: each word with a capital letter in an item of `introduces` is a word the names write. The build's names
     check refuses a text that writes a name the names do not, and no agent of the build may change the names: so
     the test is that check's own, on the names as the build exports them."""
-    names, text = files.names_file().value, files.texts(section).value
+    names, text = names_read(files), files.texts(section).value
     if names is None or text is None or files.story.name in PLANNED_BEFORE_N6:
         return
-    known, stems = set(), set()
-    take_words(markdown.names(files.story), known, stems)
-    for item in text.section.introduces or ():
-        news = unwritten([word for word in words(item) if capital(word)], known, stems)
-        if news:
-            yield Fault(
-                f"text.yaml: words that names.yaml writes, in place of {', '.join(f'`{word}`' for word in news)}, "
-                f"for `{item}` under `introduces`",
-                "N6",
-                NAMES,
-                f"N6 {item}",
-            )
+    news = {}
+    for item, run, _ in unnamed_in(names, [(item, item) for item in text.section.introduces or ()], prose=False):
+        news.setdefault(item, []).extend(run.split(" "))
+    for item, lacking in news.items():
+        yield Fault(
+            f"text.yaml: words that names.yaml writes, in place of {', '.join(f'`{word}`' for word in lacking)}, "
+            f"for `{item}` under `introduces`",
+            "N6",
+            NAMES,
+            f"N6 {item}",
+        )
+
+
+def section_prose(files, section):
+    """What a writer tells the pages of a section from, each as ((file, where), text): the `tells` of each page
+    that is no phase page, each `account`, and the `opens` and `hands_on` of the section."""
+    pages, text = files.own_pages(section).value, files.texts(section).value
+    out = [(("pages.yaml", f"in the `tells` of the page `{page.id}`"), page.tells) for page in pages.pages] \
+        if pages else []
+    if text:
+        out += [(("text.yaml", f"in the `account` of the page `{name}`"), page.account)
+                for name, page in text.pages.items()]
+        out += [(("text.yaml", f"in `{part}` of `section`"), getattr(text.section, part))
+                for part in ("opens", "hands_on")]
+    return out
+
+
+def unnamed_line(file, where, run, opens, rule):
+    """The line of N7 and N8 for one run. A run at the first word of a sentence may be a common word with its
+    capital, which no rule of code can tell from a name: the line then says where it stands, so that its writer
+    sees at once whether to ask for the name or to start the sentence with another word."""
+    if opens:
+        line = (
+            f"{file}: `{run}` opens a sentence {where}, and no claim or plan text writes it in lower case: a word "
+            "that names.yaml writes, or another first word"
+        )
+    else:
+        line = f"{file}: words that names.yaml writes, in place of `{run}`, {where}"
+    return Fault(line, rule, NAMES, f"{rule} {run}")
+
+
+def words_are_named(files, section):
+    """N7: each word with a capital in what a writer tells the section from is a word the names write. The build's
+    names check refuses such a word in a text, and nobody of the build may change the names: so the plan is held
+    to that check's own test, while the names agent can be asked.
+
+    The first word of a sentence passes where the section's prose or a claim of the story writes it in lower
+    case. The claims stand before any plan, so the pool does not move while sections are planned side by side.
+    The site and the commanders of a battle with a card alone are items, held by no other rule."""
+    names = names_read(files)
+    if names is None or files.story.name in PLANNED_BEFORE_N7:
+        return
+    prose_ = section_prose(files, section)
+    said = lower_words(names, [says for _, says in said_by_claims(files)])
+    found = unnamed_in(names, prose_, said)
+    battles, items = files.battles(section).value, []
+    for battle in battles.battles if battles else ():
+        if battle.phases:
+            continue
+        if battle.site:
+            items.append((("battles.yaml", f"for the site of the battle `{battle.id}`"), battle.site))
+        for side in battle.sides or ():
+            for party in (side, *(side.forces or ())):
+                items += [
+                    (("battles.yaml", f"for the commander `{commander}` of the battle `{battle.id}`"), commander)
+                    for commander in party.commanders
+                ]
+    for (file, where), run, opens in (*found, *unnamed_in(names, items, prose=False)):
+        yield unnamed_line(file, where, run, opens, "N7")
 
 
 def images(files, section):
@@ -833,6 +950,7 @@ validation(
         a_shared_marker_has_no_note,
         a_battle_in_one_section,
         a_route_id_once,
+        words_are_named,
     ),
     per=("section",),
     says="the plan of the section {section}",
@@ -967,6 +1085,32 @@ def commanders_take_the_name(files, section, battle):
                 )
 
 
+def battle_words_are_named(files, section, battle):
+    """N8: each word with a capital in what a battle's phase pages are told from is a word the names write, by
+    the test of N7: the `tells` of each phase page, the plan's `prelude`, a phase's `opens` and `decides` and a
+    move's `does`. A commander is held to a whole form by N5 and the task `name-battle-people`."""
+    names = names_read(files)
+    if names is None or files.story.name in PLANNED_BEFORE_N7:
+        return
+    pages, plan = files.phase_pages(section, battle).value, files.battle(section, battle).value
+    file = f"battles/{battle}.yaml"
+    pieces = [
+        (("pages.yaml, a phase page", f"in the `tells` of the page `{page.id}`"), page.tells)
+        for page in (pages.pages if pages else ())
+    ]
+    if plan and plan.prelude:
+        pieces.append(((file, "in `prelude`"), plan.prelude))
+    for phase in plan.phases if plan else ():
+        pieces += [((file, f"in the `{part}` of the phase `{phase.page}`"), getattr(phase, part))
+                   for part in ("opens", "decides")]
+        pieces += [((file, f"in the `does` of the unit `{move.unit}` of the phase `{phase.page}`"), move.does)
+                   for move in phase.moves]
+    said = lower_words(names, [says for _, says in said_by_claims(files)])
+    said |= lower_words(names, [text for _, text in section_prose(files, section)])
+    for (where_file, where), run, opens in unnamed_in(names, pieces, said):
+        yield unnamed_line(where_file, where, run, opens, "N8")
+
+
 def card_figures(files, section, battle):
     plan = files.battle(section, battle).value
     if plan is not None:
@@ -1027,6 +1171,7 @@ validation(
         commanders_take_the_name,
         card_figures,
         its_card_holds,
+        battle_words_are_named,
     ),
     per=("section", "battle"),
     says="the plan of the battle `{battle}`",

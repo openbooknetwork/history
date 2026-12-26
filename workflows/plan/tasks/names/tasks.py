@@ -69,8 +69,9 @@ class NameBattlePeople(StoryTask):
 
 
 class AnswerNamesAsks(AnswerAsksTask):
-    """No ask of a section coordinator on the names waits for the answer of the names role: a place of a map that
-    stands in no form of `names.yaml`."""
+    """No ask of a section coordinator or a battle coordinator on the names waits for the answer of the names role:
+    a place of a map that stands in no form of `names.yaml`, or a word with a capital of a plan that the file does
+    not write."""
 
     groups = "names"
     agent_name = "names"

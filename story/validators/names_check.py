@@ -244,8 +244,8 @@ class NamesFileError(Exception):
 
 
 def take_words(text, known, stems):
-    """The one reading of the names for this check and for N6 of story/rules/plan.py: were there two, the plan
-    could pass a name that the build then refuses."""
+    """The one reading of the names for this check and for the rules of story/rules/plan.py: were there two, the
+    plan could pass a name that the build then refuses."""
     for w in words(text):
         if capital(w):
             known.add(w)
@@ -254,7 +254,7 @@ def take_words(text, known, stems):
 
 
 def unwritten(run, known, stems):
-    """Shared with N6 of story/rules/plan.py, so that the plan refuses no name that this check takes."""
+    """Shared with the rules of story/rules/plan.py, so that the plan refuses no name that this check takes."""
     def is_known(w):
         return (w in known or re.sub(r"n?s?\Z", "", w, count=1) in known
                 or (len(stem(w)) > 3 and stem(w) in stems))
@@ -602,6 +602,80 @@ def clear():
     READINGS.keep(lambda key: False)
 
 
+def reading(story, names_file, data, kind=None):
+    """The kept `Names` of these bytes for a story's folder. Raises NamesFileError where the text has no row.
+
+    The folder is in the key so that two roots which hold a story of one id, two worktrees of one server, do
+    not drop each other's reading on every call. `kind` is None for names.md, the build's reading, and names the
+    reader of any other text: the plan reads the names as names.yaml would export them now, which is not names.md
+    where that file is the older of the two. Were the two readings one kind, a process that runs both checks
+    would drop and build each again on every call, with its table of texts.
+
+    Only the call that built a reading trims the table, so a call that found all it asked for costs no other
+    call a reading. One reading of each kind is kept for a story's folder: that bounds the table with no count
+    and no age. A reading that is dropped while another call holds it stays good for that call, as it is the
+    reading of the bytes that call saw."""
+    digest = hashlib.sha256(data).digest()
+    folder = os.path.abspath(story)
+    key, new_names = (folder, digest) if kind is None else (folder, kind, digest), []
+
+    def read_names():
+        names = Names(names_file, data)
+        new_names.append(names)
+        return names
+
+    names = READINGS.get(key, read_names)
+    if new_names:
+        READINGS.keep(lambda k: k[:-1] != key[:-1] or k == key)
+    return names
+
+
+def opens_plainly(word, common):
+    """The word that opens a sentence has a capital whatever it is. It is taken for a name only when nothing
+    around it writes it in lower case: `common` are those words."""
+    return word.lower() in common or re.sub("-.*", "", word.lower(), count=1) in common or bool(
+        re.search(r"(?:ing|ed|ly)\Z", word))
+
+
+def unnamed(sentence, common):
+    """The runs of one read sentence that the names do not write: the one answer for a text of the build and for
+    a field of the plan. `common` is None for a reader that counts the first word whatever it is."""
+    plainly = common is not None and sentence.first and opens_plainly(sentence.first, common)
+    return sentence.skip if plainly else sentence.keep
+
+
+def unnamed_in(names, pieces, common=frozenset(), prose=True):
+    """[(key, run, opens)] for each run of capitalised words of a piece that the names do not write. `pieces` is
+    [(key, text)], and `opens` says that the run starts at the first word of its sentence, where a common word has
+    a capital too.
+
+    A plan's field is read here as scan() reads a page's text, by the same functions, so that the plan refuses
+    what the build would refuse and no more. The words in lower case that excuse a first word are `common` and
+    those of the pieces themselves, as scan() pools the texts of a story.
+
+    With prose=False each piece is an item of a list. An item is no sentence: its first word counts, a quoted
+    word in it counts, and a full stop does not cut it ("Thomas J. Green")."""
+    if not prose:
+        return [(key, run, False) for key, text in pieces for run in names.read_sentence(clean(text)).keep]
+    read = [(key, names.text(text.encode())) for key, text in pieces]
+    pool = set(common).union(*(text.small for _, text in read))
+    out = []
+    for key, text in read:
+        for sentence in text.sentences:
+            for at, run in enumerate(runs := unnamed(sentence, pool)):
+                # the first run of `keep` is the one that can hold the first word, and holds it where the names
+                # do not write it
+                opens = runs is sentence.keep and at == 0 and run.split(" ")[0] == sentence.first
+                out.append((key, run, opens))
+    return out
+
+
+def lower_words(names, texts):
+    """The words in lower case of some texts, as a pool for the first word of a sentence: read as `Names.text`
+    reads a page's text, without the names of each sentence, which a pool does not need."""
+    return {w for text in texts for s in sentences(clean(text), names.whole) for w in words(s) if not capital(w)}
+
+
 def names_check(name, sections=()):
     """The problems of a story's texts against its names.md, sorted, one a line; [] for none.
     `sections` are the section numbers as given on the command line, such as "030" or "30". Raises
@@ -634,23 +708,7 @@ def scan(name, sections=()):
         raise NamesFileError(f"{names_file}: no such file")
     wanted_sections = {number(s) for s in sections}
 
-    # The folder is in the key so that two roots which hold a story of one id, two worktrees of one server, do
-    # not drop each other's reading on every call.
-    data = file_bytes(names_file)
-    key, new_names = (os.path.abspath(story), hashlib.sha256(data).digest()), []
-
-    def read_names():
-        names = Names(names_file, data)
-        new_names.append(names)
-        return names
-
-    names = READINGS.get(key, read_names)
-    # Only the call that built a reading trims the table, so a call that found all it asked for costs no other
-    # call a reading. One reading of the names is kept for a story's folder, and below the texts of its pages
-    # as they are now: that bounds the table with no count and no age. A reading that is dropped while another
-    # call holds it stays good for that call, as it is the reading of the bytes that call saw.
-    if new_names:
-        READINGS.keep(lambda k: k[0] != key[0] or k == key)
+    names = reading(story, names_file, file_bytes(names_file))
     rows, shared, ordered = names.rows, names.shared, names.ordered
 
     pages_dir = os.path.join(story, "pages")
@@ -676,16 +734,13 @@ def scan(name, sections=()):
         held.add(digest)
         return names.texts.get(digest, build)
 
+    # The texts of the pages as they are now are kept below the reading of the names: that bounds their table.
     texts = [(file, read_text(file)) for file in pages]
     if new_texts:
         names.texts.keep(lambda digest: digest in held)
 
     # the word that opens a sentence is taken for a name only when no text of the story writes it in lower case
     common = set().union(*(text.small for _, text in texts))
-
-    def opener(w):
-        return w.lower() in common or re.sub("-.*", "", w.lower(), count=1) in common or bool(
-            re.search(r"(?:ing|ed|ly)\Z", w))
 
     problems, first_page, unknown = [], {}, {}
     for file, text in texts:
@@ -698,7 +753,7 @@ def scan(name, sections=()):
 
         for sentence in text.sentences:
             # names with no row
-            for news in sentence.skip if sentence.first and opener(sentence.first) else sentence.keep:
+            for news in unnamed(sentence, common):
                 files = unknown.setdefault(news, [])
                 if file not in files:
                     files.append(file)

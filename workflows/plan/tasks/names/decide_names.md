@@ -3,7 +3,8 @@
 ## Goal
 
 The file the context gives under `file` holds one form of each person, place and state of the story for any year of
-it. Coordinators, writers, the cartographer and the translators take each name from there.
+it, and writes every other name a text will write with a capital. Coordinators, writers, the cartographer and the
+translators take each name from there.
 
 ## Reads
 
@@ -52,6 +53,7 @@ checks:
   - phrase: "the Heike"
     within: ["The Tale of the Heike"]
     say: "the Heike is the tale's title; the clan is the Taira"
+no_names: ["Wikipedia", "Hence"]   # words a claim writes with a capital that no text writes outside its notes
 read:
   "010": "<the value of `read` in the context, for each section>"
 ```
@@ -60,7 +62,7 @@ read:
 - One entry for one person, place or state, and a name is once in its list. A person and a place may share a name.
 - `claim` says where the sources first name it, and nothing about the texts: `names.md` shows it as "First named
   in". An entry that stands in no claim, such as the writer of a source, gives the number of its `section` instead.
-- `also`, `other_forms`, `forms`, `works` and `checks` are left out where there are none.
+- `also`, `other_forms`, `forms`, `works`, `checks` and `no_names` are left out where there are none.
 - No `also` and no `other_forms` of an entry is the `name` of another entry of its list. Two entries of one list that
   share a bare form, such as two men called "Charles", have an entry of `checks` with `needs`.
 - An entry's `claim` is of no later section than the first section a claim of which names the entry. No check holds
@@ -87,6 +89,15 @@ read:
   place today's name: here this file comes first, as "Names of the story's years" in `agents/translator.md` does
   for the translations.
 - **States and peoples.** The name of each state, dynasty and people, and the adjective that goes with it.
+- **Bodies and other names.** A parliament, a ministry, a court, a party, a company, a ship or a treaty that the
+  claims name is no person, place or state, and a text still writes it with a capital. Give each a line under
+  `rules` that writes the name whole, as a text writes it: "Bodies of the United States: Congress, with its two
+  houses, the Senate and the House of Representatives." The names check takes a word once an entry or a line
+  under `rules` writes it, and refuses it in a plan and in a text until then.
+- **Words the claims write with a capital.** The check lists each such word that this file does not write.
+  A name a text will write gets an entry, or a line under `rules`. A word no text writes outside its notes,
+  such as the giver of a figure or the first word of a claim's sentence, goes under `no_names`. When you
+  doubt, it is a name: `build` refuses a word of `no_names` in a text.
 - **A form that changes.** Where a person, a place or a state changes its name within the story, it is still one
   entry: `name` is the form of most of the story, and `forms` gives each other form with its years.
 - **Rules.** Which calendar the story's dates follow, how a date known only by season or year is written, and each

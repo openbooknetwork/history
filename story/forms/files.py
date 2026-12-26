@@ -65,6 +65,16 @@ PLANNED_BEFORE_N6 = (
 # story is not opened again, so they get no line of it, need no rough zones, and keep the check they had, which
 # holds a page against its neighbours (story/validators/plan_check.py).
 PLANNED_BEFORE_M7 = PLANNED_BEFORE_N6
+# The stories whose plan was agreed before N7, N8 and N9 held the claims' words and the prose of a plan against the
+# names: a built story is not opened again, and nobody of `build` could answer a line, so they get none of the
+# three. tests/test_rules.py holds the tuple to these names, and each of the three added to a built story that
+# would get a line.
+PLANNED_BEFORE_N7 = (
+    *PLANNED_BEFORE_N6,
+    "ww1-east-1917-1918",
+    "ww1-ottoman-1914-1918",
+    "ww1-sea-and-colonies-1914-1918",
+)
 # The stories designed before `check-design` held the map design against the claims: each has a `map-design.yaml`
 # and is built. A built story is not opened again, so the review is no task of theirs and nothing waits for it.
 DESIGNED_BEFORE_REVIEW = (

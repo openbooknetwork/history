@@ -2,7 +2,7 @@
 
 from typing import ClassVar
 
-from pydantic import ValidationInfo, model_validator
+from pydantic import Field, ValidationInfo, model_validator
 
 from story.forms.base import ClaimId, Entries, Form, Number, Text, sink_of
 from story.names import forms_of
@@ -80,6 +80,9 @@ class Names(Form):
     rules: list[Text]
     works: Entries[Work] = Entries()
     checks: Entries[Check] = Entries()
+    # The words with a capital that a claim says and no text writes outside its notes. Only N9 reads it: it is
+    # kept out of names.md, so `build` still refuses such a word in a text.
+    no_names: list[Text] = Field(default_factory=list)
     read: dict[Number, Text]
 
     @property

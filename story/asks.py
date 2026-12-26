@@ -31,7 +31,7 @@ OUTLINE = "outline"
 ASKED = {
     "page-list": ("overseer",),
     "plan": ("overseer", "names", "map-architect", "zone-planner"),
-    "battle-plan": ("overseer", "section-coordinator"),
+    "battle-plan": ("overseer", "section-coordinator", "names"),
 }
 
 

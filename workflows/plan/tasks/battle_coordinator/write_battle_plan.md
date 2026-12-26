@@ -89,6 +89,10 @@ battle out from the plan, and the battle auditor judges the result by it.
   `claim`, and a move that is a `reconstruction` its `why`. Each `file` of `sources` is a fetched file.
 - A `commander` is the `name` of the man's entry in `names.yaml`, and never a form of its `other_forms`. What says
   who he is, such as his corps or his army, follows a comma or stands in brackets.
+- A word with a capital in `prelude`, in a phase's `opens` or `decides`, in a move's `does` and in the `tells` of a
+  phase page is a word `names.yaml` writes. Where the claims give a name the names lack, the check lists the line
+  under `ask.lines`: write an ask to the names, and do not put other words in place of the name. Where the capital
+  is your own, change the word.
 - An entry in `pages.yaml` for each phase, straight after the battle's page and together, with
   `phase_of: <battle id>` and the seven parts of a page, and no `rests_on`. The plan's `phases` name these pages, one
   for each, in their order: as many as the brief gives the battle, the `phase_pages` of its entry in

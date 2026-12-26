@@ -176,6 +176,9 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
    finds an image for it.
 6. **One fact, one file.** A page's title, date and markers are in `pages.yaml` alone, and the other files name a page
    by its id. Every event of your section's claims is on a page, or under `left_out` in `text.yaml` with its reason.
+7. **Names.** Each word with a capital in a page's `tells` or `account`, in `opens` or `hands_on`, and in a site or
+   a commander of `battles.yaml`, is a word `names.yaml` writes. Start no sentence with an order to the writer:
+   write "The page explains why", not "Explain why".
 
 ## Limits
 
@@ -184,9 +187,13 @@ name, as a placeholder. The card has `lnglat`, a place inside the `bbox` of its 
 - Where the claims lack what a decision of yours needs, do not search for it: say in your report what is missing.
 - Write only the four files of your section's plan, the cards of its battles that have a card alone, and your asks.
   Every card stands before a page that shows it is built.
-- Where the names lack a place or a name of your `introduces`, the map design lacks a zone for your page's days,
-  sets a tally your pages cannot count or has an `extent` too small for a page, or the brief's two dates do not fit
-  the sources, and the earlier file is the one at fault, write an ask.
+- Where the names lack a place, a name of your `introduces`, or a name your claims give and your plan writes, the
+  map design lacks a zone for your page's days, sets a tally your pages cannot count or has an `extent` too small
+  for a page, or the brief's two dates do not fit the sources, and the earlier file is the one at fault, write an
+  ask.
+- A line of the check on a word that `names.yaml` does not write is yours where the word is your own: a capital
+  on a common word. Change it. Where your claims give the word as a name, write the ask, and do not put other
+  words in place of the name: the writer reads the same sources and will write it.
 - The check asks a page for a zone with land in its frame. Three asks answer such a line, and the line names
   the one that fits. To the zone planner, where the zone's rough shape is too large and its land does not reach
   the frame. To the map architect, where the land is drawn and the zone should not stand on the page's day. To

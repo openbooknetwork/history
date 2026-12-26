@@ -1,6 +1,8 @@
 """A small story of the new form, whole: every validation of story.rules gives no line for it. A test changes one
-thing of it and reads the line. `fresh()` gives its files by path, YAML files as data and the others as text;
-`build(root, change)` writes them, after `change` has put a fault in."""
+thing of it and reads the line. So each word with a capital in its plan is a word its names write, or opens a
+sentence with a word that its claims or its plan write in lower case (N7, N8, N9 of story/rules/plan.py).
+`fresh()` gives its files by path, YAML files as data and the others as text; `build(root, change)` writes them,
+after `change` has put a fault in."""
 
 import contextlib
 import copy
@@ -43,7 +45,7 @@ def page(name, when, **more):
         "title": name.title(),
         "date": "August 1914",
         "when": when,
-        "tells": "What happened.",
+        "tells": "The page tells what happened.",
         "markers": [],
         "battles": [],
         "rests_on": ["020.1"],
@@ -360,7 +362,11 @@ def fresh():
             "the-border": map_page(),
         },
         ".plan/010-the-march/text.yaml": {
-            "section": {"years": "August 1914", "opens": "With the order.", "hands_on": "The armies at the border."},
+            "section": {
+                "years": "August 1914",
+                "opens": "The order is given.",
+                "hands_on": "The armies at the border.",
+            },
             "pages": {
                 "mobilisation": text_page(images=[{"name": "the-order", "shows": "The order."}]),
                 "the-road": text_page(),
@@ -409,7 +415,7 @@ def fresh():
             "the-end": map_page(),
         },
         ".plan/020-the-battle/text.yaml": {
-            "section": {"years": "26 August – September 1914", "opens": "With the turn.", "hands_on": "The end."},
+            "section": {"years": "26 August – September 1914", "opens": "The turn comes.", "hands_on": "The end."},
             "pages": {
                 "tannenberg": text_page(
                     images=[
@@ -435,7 +441,7 @@ def fresh():
                 "phases": False,
                 "name": "The Lakes",
                 "date": "September 1914",
-                "site": "The Masurian Lakes.",
+                "site": "East of Allenstein.",
                 "outcome": "The Russians left.",
                 "sides": [GERMANY, RUSSIA, ALLIES],
             },
@@ -444,7 +450,7 @@ def fresh():
             "id": "tannenberg-1914",
             "name": "Tannenberg",
             "date": "26–30 August 1914",
-            "prelude": "Two days of marches before the ring closes on 28 August.",
+            "prelude": "The ring closes on 28 August, after two days of marches.",
             "sources": [{"file": ".wikipedia/Tannenberg.wiki", "gives": "Both sides.", "claims": ["020.1"]}],
             "ground": {"field": "Woods and lakes.", "front": "From north to south.", "water": True},
             "sides": [
@@ -483,7 +489,7 @@ def fresh():
                         {"unit": "eighth-army", "does": "Closes the ring.", "basis": "sourced", "claim": "020.1"},
                         {
                             "unit": "second-army",
-                            "does": "Falls back.",
+                            "does": "The army falls back.",
                             "basis": "reconstruction",
                             "why": "From the outcome.",
                         },
@@ -548,7 +554,7 @@ def card_alone(files):
         "phases": False,
         "name": "Tannenberg",
         "date": "26–30 August 1914",
-        "site": "Near Allenstein.",
+        "site": "Allenstein.",
         "outcome": "A German victory.",
         "sides": [copy.deepcopy(GERMANY), copy.deepcopy(RUSSIA)],
     }

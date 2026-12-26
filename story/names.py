@@ -34,12 +34,14 @@ story. Coordinators, writers, the cartographer and the translators take a name f
       - phrase: "the King"             # written only on a page that writes one of the words of `needs`
         needs: ["Francis", "Victor Emmanuel"]
         say: "name the king: two kings are in this story"
+    no_names: ["Wikipedia", "Hence"]   # words a claim writes with a capital and no text writes; left out where none
     read:                              # for each section, what stands for what its claims said when read
       "010": 3f9a...
 
 An entry that stands in no claim, such as the writer of a source, gives the `section` it belongs to in place of
 `claim`. The file is read with every value as text. story/validators/names_check.py reads `works` and `checks`
-and reports each breach in a text or a marker's note.
+and reports each breach in a text or a marker's note. `no_names` is read by the rule N9 of story/rules/plan.py
+alone and is no part of names.md: a text that writes one of its words is still refused.
 """
 
 import re

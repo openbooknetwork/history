@@ -432,7 +432,10 @@ def section_of_rules():
     from story.maps import SectionMaps
     from story.texts import SectionTexts
     maps, texts = SectionMaps.__new__(SectionMaps), SectionTexts.__new__(SectionTexts)
-    maps.folder, maps.list = ROOT / "content/rules/pages/010-start", SimpleNamespace(pages=[])
+    story = ROOT / "content/rules"
+    # `own` reads the plan's map.yaml for the shared routes the section names: this section has no plan
+    maps.story, maps.folder = story, story / "pages/010-start"
+    maps.list = SimpleNamespace(pages=[], folder=story / ".plan/010-start")
     texts.maps = maps
     return texts, maps
 

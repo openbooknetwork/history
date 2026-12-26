@@ -1,5 +1,5 @@
 """The validation of `pre-plan`: the page list of one section, against its slice of the brief and the lists of the
-sections before it. Rule ids are those of the spec: P1 to P6. The plan's validation runs P1, P3, P5 and P6 again.
+sections before it. Rule ids are those of the spec: P1 to P7. The plan's validation runs P1, P3, P5, P6 and P7 again.
 
 Every rule here reads the pages that are no phase pages: a phase page is its battle's, and the battle plan's
 validation judges it (story/rules/plan.py).
@@ -7,8 +7,9 @@ validation judges it (story/rules/plan.py).
 
 from story.brief import differ, earlier, moment
 from story.forms.base import Fault
-from story.forms.files import Files, lines
+from story.forms.files import Files, ends_judged, lines
 from story.forms.pages import PageList
+from story.forms.sources import NONE
 from story.rules import validation
 
 PLAN = ("map", "text", "battles")
@@ -138,7 +139,53 @@ def ends_are_the_briefs(files, section):
             )
 
 
-PAGE_RULES = (count_is_the_briefs, battles_are_the_briefs, across_sections, ends_are_the_briefs)
+def ends_carry_the_named_battle(files, section):
+    """P7: the first and the last page carry the battle the source map names for that end of `dates`, and carry
+    no battle with phases that it does not name. The outline held the brief's `first` and `last` to the days of the
+    page the source map described (O29, O31): on another page those days are held to the wrong event, and a false
+    `none` let a lead page pass unjudged. A story of ENDS_UNNAMED is not judged."""
+    slice, pages, sources = files.slice(section).value, files.own_pages(section).value, files.sources().value
+    if slice is None or pages is None or not pages.pages or len(pages.root.written) != pages.root.count:
+        return
+    entry = (sources.dates or {}).get(section) if sources else None
+    if entry is None or not ends_judged(files.story, sources):
+        return
+    phased = [battle.id for battle in slice.battles if battle.phases]
+    for key, page, written in (
+        ("first", pages.pages[0], pages.root.written[0]),
+        ("last", pages.pages[-1], pages.root.written[-1]),
+    ):
+        named, carried = getattr(entry, key).battle, page.battles.written
+        if named is None or page.id != written:  # O30 asks for the `battle`; an end page with a fault is not judged
+            continue
+        has = ", ".join(f"`{name}`" for name in carried) or "no battle"
+        if named != NONE and named not in carried:
+            yield Fault(
+                f"pages.yaml: the battle `{named}` on its {key} page, which sources.yaml names for the brief's "
+                f"`{key}`, and `{page.id}` has {has}",
+                "P7",
+                "overseer",
+                f"P7 {key}",
+            )
+            continue
+        for name in carried:
+            if name in phased and name != named:
+                yield Fault(
+                    f"pages.yaml: no battle with phases on its {key} page but the one sources.yaml names for the "
+                    f"brief's `{key}`, which is {named}, and `{page.id}` has `{name}`",
+                    "P7",
+                    "overseer",
+                    f"P7 {key}",
+                )
+
+
+PAGE_RULES = (
+    count_is_the_briefs,
+    battles_are_the_briefs,
+    across_sections,
+    ends_are_the_briefs,
+    ends_carry_the_named_battle,
+)
 
 validation(
     "page-list",

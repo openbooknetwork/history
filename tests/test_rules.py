@@ -12,7 +12,7 @@ import yaml
 from story import rules
 from story.asks import ASKED
 from story.forms.base import read_data
-from story.forms.files import OLD, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, UNDATED, Files, old_form
+from story.forms.files import ENDS_UNNAMED, OLD, PLANNED_BEFORE_M7, PLANNED_BEFORE_N6, UNDATED, Files, old_form
 from story.forms.rough import Rough, closed
 from story.rules import plan as plan_rules
 from story.rules.plan import wikipedia_alone
@@ -127,7 +127,10 @@ def drawing(west, south, east, north):
 
 SIDE = (f"{P020}/battles.yaml", 1, "sides", 0)
 FIRST_020 = (SOURCES, "dates", "020", "first", "sources", 0)
-DATES_010 = {"first": {"opens": "x", "sources": []}, "last": {"opens": "x", "sources": []}}
+DATES_010 = {
+    "first": {"battle": "none", "opens": "x", "sources": []},
+    "last": {"battle": "none", "opens": "x", "sources": []},
+}
 CASES = [
     # (rule, validation, parameters, the change, a part of the line)
     ("F1", "brief", {}, swap(BRIEF, "'010'", "010"), "`number` in quotes: a loader reads 010"),
@@ -1013,6 +1016,46 @@ CASES = [
         put(f"{P020}/pages.yaml", 1, "title", ""),
         "pages.yaml, a phase page: `title` that is not blank",
     ),
+    (
+        "O30",
+        "source-map",
+        {},
+        put(SOURCES, "dates", "020", "last", "battle", DROP),
+        "sources.yaml: `battle`, the id of the battle the section's last page carries, or the word none, under "
+        "`dates` for the `last` of the section 020",
+    ),
+    (
+        "O30",
+        "source-map",
+        {},
+        put(SOURCES, "dates", "010", "first", "battle", "tannenberg-1914"),
+        "a battle of its section in the brief, or the word none, in place of `tannenberg-1914`, as the `battle` "
+        "under `dates` for the `first` of the section 010",
+    ),
+    (
+        "O31",
+        "rulings",
+        {},
+        put(BRIEF, "sections", 1, "first", "1914-08-28"),
+        "brief.yaml: a `first` that a source of the lead page of `tannenberg-1914` gives, one of 1914-08-26, in "
+        "place of 1914-08-28, for the section 020",
+    ),
+    (
+        "P7",
+        "page-list",
+        S020,
+        put(SOURCES, "dates", "020", "last", "battle", "lakes-1914"),
+        "pages.yaml: the battle `lakes-1914` on its last page, which sources.yaml names for the brief's `last`, and "
+        "`the-end` has no battle",
+    ),
+    (
+        "P7",
+        "plan",
+        S020,
+        put(SOURCES, "dates", "020", "first", "battle", "none"),
+        "pages.yaml: no battle with phases on its first page but the one sources.yaml names for the brief's "
+        "`first`, which is none, and `tannenberg` has `tannenberg-1914`",
+    ),
 ]
 
 
@@ -1119,7 +1162,7 @@ def test_without_the_atlas_the_design_gets_one_line_until_the_install(tmp_path, 
 
 
 def test_every_rule_of_the_spec_has_a_case():
-    ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 30)] + [f"P{n}" for n in range(1, 7)]
+    ids = [f"F{n}" for n in (1, 2, 3, 4, 5, 11)] + [f"O{n}" for n in range(1, 32)] + [f"P{n}" for n in range(1, 8)]
     ids += ["L1", "L2"] + [f"N{n}" for n in range(1, 7)] + [f"M{n}" for n in range(1, 12)]
     ids += [f"S{n}" for n in range(1, 10)] + [f"B{n}" for n in range(1, 7)]
     elsewhere = {
@@ -1830,8 +1873,12 @@ def south(first_of_050, last_of_010):
         for number, (key, opens, sources) in SOUTH.items():
             other = "last" if key == "first" else "first"
             dates[number] = {
-                key: {"opens": opens, "sources": [dict(zip(("file", "when", "quote"), one)) for one in sources]},
-                other: {"opens": "Another page", "sources": []},
+                key: {
+                    "battle": "none",
+                    "opens": opens,
+                    "sources": [dict(zip(("file", "when", "quote"), one)) for one in sources],
+                },
+                other: {"battle": "none", "opens": "Another page", "sources": []},
             }
             for name, _, words in sources:
                 kind = "wikipedia" if name.endswith(".wiki") else "scholarly"
@@ -1868,7 +1915,8 @@ def test_the_dates_of_the_south_story_get_their_points(tmp_path):
 
 def test_a_ruled_point_stands_after_the_brief_takes_the_date(tmp_path):
     """A second run: once the point is there and ruled, the overseer sets the brief's date to the source's, and
-    neither the source map nor the rulings are asked for anything."""
+    neither the source map nor the rulings are asked for anything. The end is the lead page of a battle with phases,
+    so until the brief takes the date the ruling alone does not pass (O31)."""
     point = {"id": "020-first", "section": "020", "says": "The book opens the battle on 27 August."}
     ruling = {"point": "020-first", "ruling": "change-brief", "reason": "The book is right."}
     other = both(
@@ -1880,7 +1928,7 @@ def test_a_ruled_point_stands_after_the_brief_takes_the_date(tmp_path):
     ruled = both(other, put(SOURCES, "against-the-brief", ADD, point), put(RULINGS, "against-the-brief", ADD, ruling))
     story = build(tmp_path, ruled)
     judged = ("brief", "source-map", "rulings")
-    assert [rules.run(name, story).lines for name in judged] == [[], [], []]
+    assert [[fault.rule for fault in rules.run(name, story).faults] for name in judged] == [[], [], ["O31"]]
     brief = story / BRIEF
     brief.write_text(brief.read_text().replace("1914-08-26", "1914-08-27"))
     assert yaml.safe_load(brief.read_text())["sections"][1]["first"] == "1914-08-27"
@@ -1898,6 +1946,88 @@ def test_a_story_before_the_dates_is_not_asked_for_them(tmp_path):
     shutil.rmtree(before)
     shutil.copytree(build(tmp_path, put(*FIRST_020, "when", "1914-08-27")), before)
     assert [fault.rule for fault in rules.run("source-map", before).faults] == ["O29"]
+
+
+LAST_020 = (SOURCES, "dates", "020", "last")
+
+
+def test_only_the_lead_page_of_a_battle_with_phases_is_held_to_its_sources(tmp_path):
+    """O31, where it is silent: a day and a month of one date, an end with no source, an end of no battle and an
+    end of a battle with a card alone. Those keep O29, a point and a ruling."""
+
+    def rulings(*changes):
+        return rules.run("rulings", build(tmp_path, both(*changes))).lines
+
+    late = put(BRIEF, "sections", 1, "first", "1914-08-28")
+    assert len(rulings(late)) == 1
+    assert rulings(put(BRIEF, "sections", 1, "first", "1914-08")) == []
+    assert rulings(late, put(*FIRST_020[:-1], [])) == []
+    # a source that names the month alone carries no day: the brief keeps the month, or gets a line
+    month = put(*FIRST_020[:-1], [{"file": "book.txt", "when": "1914-08", "quote": QUOTE}])
+    assert len(rulings(late, month)) == 1
+    assert rulings(put(BRIEF, "sections", 1, "first", "1914-08"), month) == []
+    assert rulings(late, put(*FIRST_020[:-2], "battle", "none")) == []
+    day = {"file": "book.txt", "when": "1914-09-07", "quote": QUOTE}
+    lakes = both(put(*LAST_020, "battle", "lakes-1914"), put(*LAST_020, "sources", [day]))
+    assert rulings(lakes, put(BRIEF, "sections", 1, "last", "1914-09-09")) == []
+    # one source of two gives the brief's day: the other day is a point's (O29)
+    assert rulings(put(*FIRST_020[:-1], ADD, {**day, "when": "1914-08-27"})) == []
+    # each day the sources give is named once
+    (line,) = rulings(late, put(*FIRST_020[:-1], ADD, {**day, "when": "1914-08-27"}))
+    assert "one of 1914-08-26, 1914-08-27, in place of 1914-08-28" in line
+
+
+def test_an_end_page_carries_the_battle_of_its_end(tmp_path):
+    """P7, both ways: the battle the source map names is on the end page, and a battle with phases on an end page
+    is the one it names, so a false `none` has a line. Each goes to the overseer with a key."""
+
+    def found(*changes):
+        faults = rules.run("page-list", build(tmp_path, both(*changes)), **S020).faults
+        return [(fault.rule, fault.ask, fault.key) for fault in faults]
+
+    assert found() == []
+    assert found(put(*FIRST_020[:-2], "battle", "none")) == [("P7", "overseer", "P7 first")]
+    assert found(put(*LAST_020, "battle", "lakes-1914")) == [("P7", "overseer", "P7 last")]
+    # a battle with a card alone on an end page that the source map does not name is not judged
+    lakes_last = both(
+        put(f"{P020}/pages.yaml", 2, "battles", []),
+        put(f"{P020}/pages.yaml", 4, "battles", [{"id": "lakes-1914", "phases": False}]),
+    )
+    assert found(lakes_last) == []
+    assert found(lakes_last, put(*LAST_020, "battle", "lakes-1914")) == []
+    # an end without `battle` is the source map's own line (O30), not a second one here
+    assert found(put(*LAST_020, "battle", DROP)) == []
+
+
+def test_a_story_before_the_battle_of_an_end_is_not_asked_for_it(tmp_path):
+    """A story of ENDS_UNNAMED has ends without `battle`, and gets no line of O30, O31 and P7. Once every end has
+    its `battle`, it is judged as any other story."""
+
+    def unnamed(files):
+        for entry in files[SOURCES]["dates"].values():
+            for end in entry.values():
+                del end["battle"]
+
+    def all_of(story):
+        runs = [("source-map", {}), ("rulings", {}), ("page-list", S020), ("plan", S020)]
+        return [[fault.rule for fault in rules.run(name, story, **params).faults] for name, params in runs]
+
+    assert set(UNDATED) < set(ENDS_UNNAMED) and len(ENDS_UNNAMED) == 4
+    late = put(BRIEF, "sections", 1, "first", "1914-08-28")
+    story = build(tmp_path, both(unnamed, late))
+    assert all_of(story) == [["O29", *["O30"] * 4], [], ["P6"], ["P6"]]  # O29: the book gives another day
+    for name in ENDS_UNNAMED:
+        before = story.with_name(name)
+        shutil.copytree(story, before)
+        assert all_of(before) == [["O29"], [], ["P6"], ["P6"]], name
+        shutil.rmtree(before)
+    false_none = both(late, put(*FIRST_020[:-2], "battle", "none"), put(*LAST_020, "battle", "rawa-1914"))
+    before = story.with_name(ENDS_UNNAMED[-1])
+    shutil.copytree(build(tmp_path, false_none), before)
+    assert all_of(before) == [["O29", "O30"], [], ["P6", "P7", "P7"], ["P6", "P7", "P7"]]
+    shutil.rmtree(before)
+    shutil.copytree(build(tmp_path, late), before)
+    assert all_of(before) == [["O29"], ["O31"], ["P6"], ["P6"]]
 
 
 GARBAGE = [

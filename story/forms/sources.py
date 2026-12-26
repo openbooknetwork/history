@@ -15,25 +15,45 @@ against-the-brief:         # each point where the sources differ from the brief,
 dates:                     # for each section of the brief, what the sources give for its `first` and its `last`
   "020":
     first:
+      battle: tannenberg-1914   # the battle the section's first page carries, by its id in the brief, or none
       opens: Tannenberg    # what the section's first page opens with, in the brief's words
       sources:             # each file that gives the day, or []
         - file: showalter-tannenberg.pdf
           when: "1914-08-26"   # as exact as the file, in the form of the brief's dates
           quote: "the battle opened on 26 August"
     last:
+      battle: none
       opens: The retreat from the lakes
       sources: []
 
 A source map written before `dates` has none, so the form lets the part be missing: story/rules/outline.py asks for
-it (O27), except of the stories named in UNDATED (story/forms/files.py).
+it (O27), except of the stories named in UNDATED (story/forms/files.py). The same holds for the `battle` of an end
+(O30) and the stories named in ENDS_UNNAMED.
 """
 
 import re
-from typing import ClassVar
+from typing import Annotated, ClassVar
 
 from pydantic import ConfigDict, Field, ValidationInfo, model_validator
 
-from story.forms.base import BattleId, Entries, Flag, Form, Kind, Number, Slug, Text, When, sink_of
+from story.forms.base import (
+    SLUG,
+    BattleId,
+    Entries,
+    Flag,
+    Form,
+    Kind,
+    Number,
+    Slug,
+    Text,
+    When,
+    formed,
+    sink_of,
+)
+
+NONE = "none"
+# `none` is no battle id, so an end's `battle` cannot be a BattleId
+Carried = Annotated[Text, formed(SLUG + rf"-\d{{1,4}}|{NONE}", "as a battle id of the brief, `<name>-<year>`, or none")]
 
 
 class Point(Form):
@@ -65,6 +85,7 @@ class Dated(Form):
 
 
 class End(Form):
+    battle: Carried | None = None  # O30
     opens: Text
     sources: list[Dated]
 
@@ -86,6 +107,12 @@ class SourceMap(Form):
     battles: dict[BattleId, BattleSources]
     points: Entries[Point] = Field(alias="against-the-brief")
     dates: dict[Number, SectionDates] | None = None  # O27
+
+    @property
+    def ends(self):
+        """Each end of `dates`: its section's number, `first` or `last`, and the end."""
+        dates = self.dates or {}
+        return [(number, key, getattr(entry, key)) for number, entry in dates.items() for key in ("first", "last")]
 
     @property
     def thin(self):

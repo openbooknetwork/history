@@ -58,6 +58,10 @@ brief: "<the value of `brief` in the context>"
 - Your first page has the `when` your `<number>.yaml` gives as `first`, and your last page the one it gives as
   `last`: the sections were set in time order by these two. A `when` may say more than the brief's, a day where the
   brief has a month. Where your section and its neighbour share a month in the two dates, both need the day.
+- Your first and your last page carry the battles the source map names for them: `battle` under `dates` of your
+  section in `content/<story>/.plan/sources.yaml`, a battle id or `none`. The brief's two dates were set for those
+  pages. A battle with phases has its lead page alone in your list, so where the section ends with such a battle,
+  its lead page is your last page. Where the sources speak against this, write an ask.
 - A page holds one battle at most: two battles get two pages, also where they share a place or a month.
 - The battles of your list are the battles of your `<number>.yaml`, each by its `id` and with its `phases`. You add
   no battle, drop none, and neither give phases nor take them.

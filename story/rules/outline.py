@@ -1,5 +1,5 @@
 """The validations of `outline`: the brief, the two lists of addresses, the source map, the rulings and the rules.
-Rule ids are those of the spec: O1 to O29, F11."""
+Rule ids are those of the spec: O1 to O31, F11."""
 
 import re
 from pathlib import Path
@@ -8,9 +8,9 @@ from story.brief import differ, moment
 from story.forms import prose
 from story.forms.base import SLUG, Fault
 from story.forms.brief import Brief
-from story.forms.files import UNDATED, lines
+from story.forms.files import UNDATED, ends_judged, lines
 from story.forms.rulings import Rulings
-from story.forms.sources import SourceMap
+from story.forms.sources import NONE, SourceMap
 from story.quotes import WORDS, holds, parts, squash
 from story.rules import validation
 
@@ -316,6 +316,29 @@ def a_point_for_each_other_date(files):
                 )
 
 
+def ends_name_their_battle(files):
+    """O30: each end of `dates` names under `battle` the battle its page carries, a battle of its section in the
+    brief, or says `none`. `opens` is free text, which no rule can read: `battle` is all that tells code which page
+    an end is, and O31 and P7 rest on it. A story of ENDS_UNNAMED is not asked for it."""
+    sources, brief = files.sources().value, files.brief().value
+    if sources is None or brief is None or not ends_judged(files.story, sources):
+        return
+    for number, key, end in sources.ends:
+        section, where = brief.section(number), f"under `dates` for the `{key}` of the section {number}"
+        if end.battle is None:
+            yield Fault(
+                f"sources.yaml: `battle`, the id of the battle the section's {key} page carries, or the word none, "
+                f"{where}",
+                "O30",
+            )
+        elif end.battle != NONE and section and end.battle not in section.battles.written:
+            yield Fault(
+                f"sources.yaml: a battle of its section in the brief, or the word none, in place of `{end.battle}`, "
+                f"as the `battle` {where}",
+                "O30",
+            )
+
+
 validation(
     "source-map",
     SourceMap,
@@ -328,6 +351,7 @@ validation(
         a_battle_entry_for_each_battle,
         dates_are_read,
         a_point_for_each_other_date,
+        ends_name_their_battle,
     ),
     says="the source map",
     needs=lambda files: [files.plan / "brief.yaml"],
@@ -409,12 +433,37 @@ def rulings_name_what_exists(files):
             yield Fault(f"rulings.yaml: a claim of the story for the entry {entry.claim} of `thin-claims`", "O25")
 
 
+def a_lead_page_has_its_day(files):
+    """O31: where the page of an end of `dates` carries a battle with `phases: true`, the brief's `first` or `last`
+    is a day one of the end's sources gives, and no more exact than that source: a source that names the month
+    alone carries no day of the brief. A page list holds no phase page, so that
+    end is the battle's lead page: a day of a phase page in the brief passes the outline and fails the page list
+    (P6), and both workflows run again. It is no point, so `keep-brief` cannot pass it. An end with no source is not
+    judged, nor a story of ENDS_UNNAMED."""
+    brief, sources = files.brief().value, files.sources().value
+    if brief is None or sources is None or not ends_judged(files.story, sources):
+        return
+    for number, key, end in sources.ends:
+        section, battle = brief.section(number), brief.battles.get(end.battle)
+        if not (section and battle and battle.phases and end.sources):
+            continue
+        told = getattr(section, key)
+        exact = len(moment(told) or ())
+        if not any(not differ(source.when, told) and len(moment(source.when) or ()) >= exact for source in end.sources):
+            days = ", ".join(dict.fromkeys(source.when for source in end.sources))
+            yield Fault(
+                f"brief.yaml: a `{key}` that a source of the lead page of `{end.battle}` gives, one of {days}, in "
+                f"place of {told}, for the section {number}",
+                "O31",
+            )
+
+
 validation(
     "rulings",
     Rulings,
     plan("rulings.yaml"),
     rulings_form,
-    (phases_rest_on_positions, rulings_name_what_exists),
+    (phases_rest_on_positions, rulings_name_what_exists, a_lead_page_has_its_day),
     says="the rulings",
     unit="entries",
     optional=True,

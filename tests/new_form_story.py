@@ -220,20 +220,24 @@ def fresh():
             "dates": {
                 "010": {
                     "first": {
+                        "battle": "none",
                         "opens": "The order to mobilise",
                         "sources": [dated("book.txt", "1914-08-01", "the order to mobilise on 1 August")],
                     },
                     "last": {
+                        "battle": "none",
                         "opens": "The armies at the border",
                         "sources": [dated("book.txt", "1914-08-20", "reached the border on 20 August")],
                     },
                 },
                 "020": {
                     "first": {
+                        "battle": "tannenberg-1914",
                         "opens": "The battle of Tannenberg",
                         "sources": [dated("book.txt", "1914-08-26", "The battle opened on 26 August")],
                     },
                     "last": {
+                        "battle": "none",
                         "opens": "What came after the battle",
                         "sources": [
                             dated("Tannenberg.wiki", "1914-09", "left East Prussia by the middle of September 1914")

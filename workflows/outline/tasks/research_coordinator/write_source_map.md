@@ -68,6 +68,7 @@ against-the-brief:         # one entry for each point of "Against the brief", or
 dates:                     # one entry for every section of the brief, and no other
   "010":
     first:                 # against the brief's `first`, "1407-11-23"
+      battle: none         # the battle the first page carries, by its id in the brief, or none
       opens: "The murder of the Duke of Orléans in Paris"   # what the first page opens with, in the brief's words
       sources:
         - file: archive.org-download-chroniquesdeperc00cagn-djvu.txt.txt
@@ -77,6 +78,7 @@ dates:                     # one entry for every section of the brief, and no ot
           when: "1407-11-23"
           quote: "L'assassinat fut commis le 23 novembre 1407"
     last:                  # against the brief's `last`, "1424-08": the article's day is of that month, so no point
+      battle: verneuil-1424
       opens: "Verneuil, 1424"
       sources:
         - file: Battle_of_Verneuil.wiki
@@ -84,9 +86,11 @@ dates:                     # one entry for every section of the brief, and no ot
           quote: "fought on 17 August 1424 near Verneuil-sur-Avre"
   "060":
     first:                 # against the brief's `first`, "1430-05"
+      battle: none
       opens: "A prisoner of John of Luxembourg"
       sources: []          # no file gives the date
     last:                  # against the brief's `last`, "1431-05-30"
+      battle: none
       opens: "The Old Market, 30 May 1431"
       sources:             # the article alone gives the day: no point, since 060 rests on wikipedia alone
         - file: Trial_of_Joan_of_Arc.wiki
@@ -106,6 +110,12 @@ dates:                     # one entry for every section of the brief, and no ot
 - `dates` holds the two dates of each section of the brief against the sources. The brief was written before a
   source was read, so its `first` and `last` are guesses. For each, find in the brief's lines what the section's
   first page, or its last page, opens with, and write it under `opens`. Then read which day each source gives.
+- Under `battle`, the id of the battle that page carries, as the brief has it, or `none` where it carries no battle.
+  An end is a page of the page list, which holds no phase page. A battle with `phases: true` has one page in the
+  page list, its lead page: it tells how the battle begins and comes before the phase pages. So for such a battle
+  the end is its lead page: `opens` says what the lead page opens with, and `sources` give the days of that, never
+  of a phase page. Jutland is fought on 31 May and 1 June 1916, and its lead page opens with the fleets putting to
+  sea on 30 May: the end is 30 May, with the sources for the sailing, not 31 May and not 1 June.
 - Under `sources`, one entry for each file that gives the day and is not of the kind `wikipedia`: its `file`, the
   day under `when`, in the form of the brief's dates, and under `quote` four words or more of the file that give
   the day. A file that gives two days has two entries. A `when` is as exact as the file: a month where it names
@@ -119,5 +129,5 @@ dates:                     # one entry for every section of the brief, and no ot
 ## Done
 
 The check passes once both files are whole: a row for every fetched file, a heading, a `coverage` and a `read` for
-every section, an entry for every battle, and both dates of every section under `dates`. `lacks` lists each quote
-that is not found in its file, and each point a date needs.
+every section, an entry for every battle, and both dates of every section under `dates`, each with its `battle`.
+`lacks` lists each quote that is not found in its file, and each point a date needs.

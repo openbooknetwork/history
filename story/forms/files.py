@@ -49,6 +49,9 @@ OLD = (
 # The stories whose source map was agreed before `dates`: a built story is not opened again, so they are not
 # asked for the part. One of them that is given `dates` is judged in full.
 UNDATED = ("ww1-south-1914-1918",)
+# The stories whose source map was agreed before an end of `dates` named its `battle`: a built story is not opened
+# again, so they get no line of O30, O31 and P7. One of them that names the battle of every end is judged in full.
+ENDS_UNNAMED = (*UNDATED, "ww1-east-1917-1918", "ww1-ottoman-1914-1918", "ww1-sea-and-colonies-1914-1918")
 # The stories whose plan was agreed before N6 held the `introduces` of a section against the names: a planned
 # story is not opened again, so they get no line of it.
 PLANNED_BEFORE_N6 = (
@@ -77,6 +80,14 @@ def old_form(story):
     except Exception:  # noqa: BLE001 - a brief that is no text or no YAML
         return True
     return not isinstance(brief, dict) or "form" not in brief
+
+
+def ends_judged(story, sources):
+    """False for a story of ENDS_UNNAMED whose source map does not name the battle of every end of `dates`: the
+    rules that rest on `battle` (O30, O31, P7) then say nothing of it."""
+    if Path(story).name not in ENDS_UNNAMED:
+        return True
+    return bool(sources.ends) and all(end.battle for _, _, end in sources.ends)
 
 
 def content(file):

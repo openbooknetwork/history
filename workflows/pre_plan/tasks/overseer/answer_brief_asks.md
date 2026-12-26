@@ -41,6 +41,11 @@ asks:
   the slices. Then run this workflow again. Where the line still stands on the changed brief, it is the asker's
   again.
 
+An ask on a line `P7` says that an end page of the page list does not carry the battle that `dates` in
+`sources.yaml` names for it. Where the page list is wrong, answer `stands`. Where `battle` in `sources.yaml` is
+wrong, answer `outline`, name `sources.yaml` in the reason, and say so in your report: the file is the research
+coordinator's, and a person has it put right before `outline` runs.
+
 An answer is given once: the asker may not ask a second time on a line you answered. With the user present, show each
 ask with the answer you propose, and ask. With no user present, answer `stands` where the sources carry the brief,
 and `outline` only where they speak against it.

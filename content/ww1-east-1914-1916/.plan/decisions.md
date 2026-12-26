@@ -104,3 +104,4 @@
 - session build-20261218T041229-9717364a: ended
 - left for the user: read the story on a phone; upload it; add it to collections/ww1.yaml; the scope ruling
   (Serbia, the Caucasus, Italy and the sea left out); nine wanted books stayed unread ("Unread" in sources.md).
+- zh-CN: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.

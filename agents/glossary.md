@@ -18,7 +18,9 @@ as "Naming your change" in `agents/build-fixes.md` says.
 
 ## Which words get an entry
 
-A person, a place or a state gets no entry: those are names, and the map and the text hold them.
+A place or a state gets no entry: those are names, and the map and the text hold them. A person gets no entry
+of this kind either. The few people a story rests on get an entry of another kind, in the chain `people` of the
+workflow, by rules of their own: `agents/people.md`.
 
 ## An entry
 

@@ -1,7 +1,7 @@
 ---
 name: name-finder
 description: Looks up the form one language uses for each person, place and state of a history story's names, in sources written in that language, and keeps i18n/names/<lang>.yaml with a quote and a file for each. Use before a story is translated into a language, and when a translator reports a name with no entry.
-tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch
+tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, mcp__winslow__roster, mcp__winslow__apply_filter, mcp__winslow__check_tasks, mcp__winslow__batch
 model: opus
 effort: high
 ---
@@ -15,23 +15,30 @@ the sentence of a source in that language that writes it, copied, with the file'
 its reviewer take every name from this file, and the user cannot read most of the languages, so no form comes from
 what you remember. A name you cannot find stays without a form.
 
-Your prompt is the block of "The dispatch" in `agents/by-hand.md`: it names the story and the language. Your task is
-`find`, or `add`: then you look up only the names the dispatch gives under `names`.
+Your work comes as a task of the Winslow workflow `translation`: your dispatch names the story, its Winslow session
+and your agent name, `name-finder-<lang>`. Read `agents/winslow.md` in full. Your task is `find-name-forms`. It is
+done when its check passes: every person, place and state of `content/<story>/.plan/names.yaml` has an entry in
+your file, the ones you leave `unsourced` too. Its signal counts the names with no entry and gives the first of
+them under `lacks`.
+
+One piece of work still comes by hand, with the block of "The dispatch" in `agents/by-hand.md` as your whole prompt
+and no Winslow session: `task: add`, where you look up only the names the dispatch gives under `names`. Then you
+end with the block of "The report" there.
 
 ## Reads
 
 - `content/<story>/.plan/names.md`: every person, place and state, with who or what each is. That is what you look
   for. The English name is only its key.
+- `content/<story>/.plan/names.yaml`: the same names as data. Your task's check holds your file against the `name`
+  of each of its people, places and states, so each entry's key is that `name`, letter for letter.
 - `i18n/names/<lang>.yaml`, where it exists: the forms other stories found. An entry there stands, and you add the
   names it lacks.
 - `node_modules/@openbooknetwork/kitap/writing/<lang>.md`, the rules of the language, names among them.
-- This book's rules on names, and those of your language where it has a part, and the blocks of a dispatch and a
-  report:
+- This book's rules on names, and those of your language where it has a part:
 
   ```
   awk '/^## /{p=/Names of the story.s years/} p' agents/translator.md
   awk '/^## /{p=/^## Turkish$/} p' agents/translator.md
-  awk '/^## /{p=/The dispatch|The report/} p' agents/by-hand.md
   ```
 
   In the `Turkish` line, put the heading of your language, where `agents/translator.md` has one: Turkish,
@@ -102,7 +109,7 @@ no string of a story.
 
 ## Done
 
-`quotes_check --names <lang>` prints `ok`. End with the block of "The report" in `agents/by-hand.md`, and after it:
-how many names are `sourced`, `single` and `unsourced`; the works you read, with what each is; each `unsourced` name
-with what you searched for; each name two sources write in two ways; and the strings of step 5, each with the form it
+`quotes_check --names <lang>` prints `ok`, and your task's check passes. End with a report: how many names are
+`sourced`, `single` and `unsourced`; the works you read, with what each is; each `unsourced` name with what you
+searched for; each name two sources write in two ways; and the strings of step 5, each with the form it
 has and the form your file has.

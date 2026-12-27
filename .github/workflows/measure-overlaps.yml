@@ -1,0 +1,67 @@
+# A measurement on this branch alone, never merged: today's overlap check beside the new one, on the finished shapes
+# that the last build on main saved. It has no secret, uploads nothing to the site or the store, and saves no cache.
+name: Measure the overlap check
+on:
+  push:
+    branches: [measure-overlap-check]
+permissions:
+  contents: read
+concurrency:
+  group: measure-overlap-check
+  cancel-in-progress: true
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      # no npm cache: the step would save one for this branch, and the cache is full
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci
+      # restore only: the newest entry of main, which holds the shapes of every story
+      - uses: actions/cache/restore@v4
+        with:
+          path: .cache/kitap
+          key: kitap-${{ github.sha }}
+          restore-keys: kitap-
+          fail-on-cache-miss: true
+      - run: node scripts/measure/overlaps.mjs --out measured --shard ${{ matrix.shard }}/12
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-${{ matrix.shard }}
+          path: measured
+          retention-days: 30
+  # one table from the 12 machines: red when a verdict differs or a pair is missing
+  summary:
+    needs: measure
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          path: measured
+      - run: node scripts/measure/overlaps.mjs --out measured --merge
+      - if: always()
+        run: cat measured/summary.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: overlap-check
+          path: measured/summary.md
+          retention-days: 30

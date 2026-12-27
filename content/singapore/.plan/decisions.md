@@ -64,3 +64,6 @@
 - away ruling: the page lists are agreed again, 3, 5, 11, 6 and 6 pages, 31 with the phase pages — the pages of 040
   now stand in the order of their dates and of the brief, and the editor's third round has no failure
 - session pre-plan-20261227T181711-88b26e21: ended, all 9 tasks completed
+- step plan-check: done again, 2026-12-27 — the new order of section 040 passed, all 39 tasks completed; cost so
+  far 107.02 usd
+- session plan-20261227T182656-8eb5ff15: ended

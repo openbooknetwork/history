@@ -97,3 +97,4 @@
 - step story: done 2026-12-24 — harita check prints ok; rules_lint, names_check and generated_check print ok; the
   strict build ends well with --no-store and fails without it on one point alone: the store holds no upload of
   this story. The upload publishes and is the user's. Cost of the run: 248.62 usd, 5.07 usd a page.
+- zh-CN: 49 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.

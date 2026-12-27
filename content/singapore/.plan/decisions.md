@@ -32,5 +32,15 @@
 - step brief: done, 2026-12-27 — `brief.md`, `brief.yaml` and `story.yaml`
 - step survey: done, 2026-12-27 — 119 articles and 62 references fetched, 0 failed; cost so far 7.87 usd
 - session outline-20261227T153830-abc49b0d: ended
+- away ruling: the page lists are agreed, 3, 5, 6, 6 and 6 pages — with the five phase pages of the Slim River and
+  Singapore, which the plan adds, section 030 has the brief's 11 and the story its 31; the editor's second round has
+  no failure
+- away ruling: in 040 the page on housing stands before the election of 13 April 1968, not after the factories as in
+  the brief — the sources read give the savings scheme the year 1968 alone, and a year sorts before a day in it. Where
+  the research finds the month, the order is looked at again
 - left thin by the survey: hunger in the occupation and the return of the British, the green city, the boycotters' own
   reasons in 1968, the years after 2015, and a coastline of the time for section 010
+- step pre-plans: done, 2026-12-27 — five page lists, 26 entries and 31 pages with the phase pages
+- step pre-plan-check: done, 2026-12-27 — the editor passed them in two rounds; cost so far 16.14 usd
+- away ruling: page titles are in title case, now a rule — sections 010 to 030 came in sentence case, 040 and 050 did not
+- session pre-plan-20261227T161824-26d50107: ended

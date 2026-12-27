@@ -7,3 +7,5 @@
 - `settle_brief.md` holds a day that only Wikipedia gives for ids that end in `-first` or `-last` alone; the month of
   Deng's visit was the same case under another id.
 - `find_references.md` asks for the "same least number" of scholarly sources a section and names no number.
+- No note says how a page title is capitalised: the five coordinators split two ways, and the editor passed both.
+- The overseer's agent of `pre-plan` spent 13 minutes on a search that hit its time limit.

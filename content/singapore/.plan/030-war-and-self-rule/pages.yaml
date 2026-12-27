@@ -1,0 +1,48 @@
+- id: landings-in-malaya
+  title: "The landings in Malaya"
+  date: "8 – 13 December 1941"
+  when: "1941-12-08"
+  until: "1941-12-13"
+  tells: "In the first hours of 8 December 1941 Japanese troops land at Kota Bharu in Malaya and at Singora and Patani in Siam. On 10 December Japanese aircraft sink the Prince of Wales and the Repulse, the two capital ships sent to Singapore. The column from Singora comes down the trunk road and beats the 11th Indian Division at Jitra, 11 to 13 December."
+  markers: [kota-bharu, singora, patani-landing, jitra, force-z-sunk, singapore-base]
+  battles: [{ id: jitra-1941, phases: false }]
+- id: slim-river
+  title: "One road to Kuala Lumpur"
+  date: "2 – 6 January 1942"
+  when: "1942-01-02"
+  until: "1942-01-06"
+  tells: "Penang has been given up, and landings on the coast behind it force the 11th Indian Division to leave Kampar. Yamashita sends the 5th Division with a tank battalion down the trunk road towards Kuala Lumpur. Two tired brigades under Paris dig in along the road at Trolak and the Slim River, to win time for the reinforcements on their way to Singapore."
+  markers: [penang, kampar, telok-anson, trolak, slim-river-bridge, tanjong-malim, kuala-lumpur]
+  battles: [{ id: slim-river-1942, phases: true }]
+- id: singapore-besieged
+  title: "The causeway is cut"
+  date: "11 January – 7 February 1942"
+  when: "1942-01-11"
+  until: "1942-02-07"
+  tells: "The Japanese enter Kuala Lumpur, and the retreat goes on through Johore. On the last morning of January the rearguard crosses to Singapore and the causeway is blown up behind it. Percival has to hold the whole coast of the island, and Yamashita gathers three divisions in Johore for the crossing of the strait."
+  markers: [kuala-lumpur, johore-bahru, causeway-gap, singapore-base, singapore-town]
+  battles: [{ id: singapore-1942, phases: true }]
+- id: syonan-to
+  title: "Syonan-to"
+  date: "February 1942 – September 1945"
+  when: "1942-02-18"
+  until: "1945-09-12"
+  tells: "Japan rules Singapore as Syonan-to. In the Sook Ching, from February to March 1942, Chinese men of 18 to 50 are called to screening centres, and those judged anti-Japanese are taken away and killed; the counts of the dead differ widely. Food runs short and the occupation money loses its value. British forces return in September 1945, and the Japanese sign the surrender at the Municipal Building on 12 September."
+  markers: [syonan-to, chinatown-screening, changi-beach, municipal-building]
+  battles: []
+- id: self-government
+  title: "Lee comes to power"
+  date: "30 May – 5 June 1959"
+  when: "1959-05-30"
+  until: "1959-06-05"
+  tells: "Singapore has been a crown colony of its own since 1946, and its chief ministers David Marshall and Lim Yew Hock have bargained with Britain for self-rule. On 30 May 1959 the People's Action Party wins 43 of the 51 seats. The new constitution comes into force on 3 June, and Lee Kuan Yew takes office as prime minister on 5 June; Britain keeps foreign affairs and a share in internal security."
+  markers: [singapore-town, city-hall]
+  battles: []
+- id: malaysia-and-separation
+  title: "Into Malaysia and out"
+  date: "February 1963 – August 1965"
+  when: "1963-02-02"
+  until: "1965-08-09"
+  tells: "After the vote of 1962 for a union with Malaya, Operation Coldstore holds leaders of the left without trial on 2 February 1963; the government calls it a blow against a communist plot, and its critics a blow against the opposition. Singapore joins Malaysia on 16 September 1963. Indonesia opposes the new state, the parties of Singapore and Kuala Lumpur quarrel, and riots between Malays and Chinese break out in July and September 1964. On 9 August 1965 Singapore leaves and is independent."
+  markers: [state-of-singapore, kuala-lumpur, sarawak, sabah, jakarta, geylang]
+  battles: []

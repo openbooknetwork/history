@@ -5,6 +5,8 @@ The rules every agent of this story follows, beyond `agents/`.
 ## Shape
 - **Changes under Lee run by turning point.** Each page of sections 040 and 050 opens at the date the brief gives its
   change; what came before is told as the past of that page, and never as a page of its own.
+- **Page titles are in title case**, as "The Port of Temasek" and not "The port of Temasek". Whoever plans a section
+  puts the titles of its `pages.yaml` right.
 - **Jitra has a card alone.** Only the Slim River and the fall of Singapore have phase pages.
 - **The Slim River's end is not given away.** No earlier page or card tells how the campaign in Malaya ended.
 

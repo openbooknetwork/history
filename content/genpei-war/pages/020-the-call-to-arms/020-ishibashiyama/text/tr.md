@@ -1,4 +1,4 @@
-Babası 1160’ta Minamoto klanını yenilgiye götürmüş olan Minamoto no Yoritomo, yirmi yıldır Izu’daki [Hiru-ga-kojima’da](@hiru-ga-kojima) sürgündedir. Japon takvimine göre 1180’in 5. ayında, yani mayısta ya da haziranda, amcası Yukiie ona Prens Mochihito’nun çağrısını getirir.
+Babası 1160’ta Minamoto klanını yenilgiye götürmüş olan [Minamoto no Yoritomo](#minamoto-no-yoritomo), yirmi yıldır Izu’daki [Hiru-ga-kojima’da](@hiru-ga-kojima) sürgündedir. Japon takvimine göre 1180’in 5. ayında, yani mayısta ya da haziranda, amcası Yukiie ona Prens Mochihito’nun çağrısını getirir.
 
 @image hiru-ga-kojima-site
 

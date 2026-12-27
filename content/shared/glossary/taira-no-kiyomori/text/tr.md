@@ -1,0 +1,11 @@
+Kiyomori, savaşçı bir aileden gelip Japon sarayının en yüksek makamı olan şansölyeliğe yükselen ilk kişiydi. Taira klanı saraya asker olarak hizmet etmişti; onun döneminde saraya hükmeder oldu. Kiyomori’nin yönetimine karşı çıkan ayaklanma büyüyerek Genpei Savaşı’na dönüştü. Bu savaş ailesini yok etti ve savaşçıların yaklaşık yedi yüzyıl sürecek yönetiminin yolunu açtı.
+
+@image taira-no-kiyomori-portrait
+
+Kiyomori 1118’de doğdu ve Ise Taira kolunun başındaki adamın oğlu olarak büyüdü. Bir anlatıya göre gerçek babası emekli imparator Shirakawa’ydı. Seto İç Denizi kıyısındaki Aki’de valilik yaptı ve 1153’ten itibaren ailenin başında bulundu. 1156’daki Hogen Ayaklanması’nda İmparator Go-Shirakawa için, kazanan tarafta savaştı. 1160’ın başında rakip Minamoto klanının ayaklanmasını bastırdı; böylece Taira klanı başkentin en güçlü savaşçı ailesi hâline geldi.
+
+Akrabaları birbiri ardına makamlara geldi; sonunda Taira klanı 66 eyaletin yaklaşık otuzunu yönetiyordu. Kiyomori’nin serveti batıdan ve denizden geliyordu: Bugünkü Kobe’de bulunan Fukuhara’nın limanını geliştirdi, Taira klanı da Song Hanedanı’nın yönettiği Çin’le ticareti büyüttü. 1164’te ailesi, Kiyomori’nin soyunun koruyucusu olarak saygı gösterdiği Itsukushima Tapınağı’na Budist kutsal metinlerinin zengin süslemeli kopyalarını sundu. Kiyomori 1167’de şansölye oldu ve yaklaşık üç ay sonra makamı bıraktı. 1168’de hastalandı ve keşişlik yemini etti, ama gücünü elinde tuttu.
+
+1171’de kızı Tokuko, İmparator Takakura’nın eşi oldu. Artık emekli imparator olan Go-Shirakawa, Taira klanına sırt çevirdi; Kiyomori de 1177’de emekli imparatorun saraylıları arasında kurulan bir komployu dağıttı. 1179’un sonlarında başkente asker soktu, rakiplerini görevden aldı ve Go-Shirakawa’yı bir saraya hapsetti. Ertesi yıl kendi torununu, henüz bebek olan Antoku’yu tahta çıkardı.
+
+Taht sırasında atlanan bir prens, Minamoto klanını ayaklanmaya çağırdı. Kiyomori 1180 yazında sarayı, büyük tapınakların silahlı keşişlerinden uzağa, Fukuhara’ya taşıdı; saray yaklaşık altı ay sonra Kyoto’ya döndü. O sırada doğunun büyük bölümü Minamoto klanının elindeydi. Kiyomori Mart 1181’de, altmış yaşlarındayken hastalıktan öldü ve ailenin başına oğlu Munemori’yi bıraktı. Ölümünü anlatan hikâyede son dileği, Minamoto no Yoritomo’nun kesik başının kendi mezarının önüne konmasıydı.

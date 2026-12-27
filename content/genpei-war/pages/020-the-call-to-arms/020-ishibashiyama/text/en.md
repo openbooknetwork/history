@@ -1,4 +1,4 @@
-Minamoto no Yoritomo, whose father led the Minamoto to defeat in 1160, has lived twenty years in exile at [Hiru-ga-kojima](@hiru-ga-kojima) in Izu. In the 5th month of 1180 by the Japanese count, May or June, his uncle Yukiie brings him Prince Mochihito's summons.
+[Minamoto no Yoritomo](#minamoto-no-yoritomo), whose father led the Minamoto to defeat in 1160, has lived twenty years in exile at [Hiru-ga-kojima](@hiru-ga-kojima) in Izu. In the 5th month of 1180 by the Japanese count, May or June, his uncle Yukiie brings him Prince Mochihito's summons.
 
 @image hiru-ga-kojima-site
 

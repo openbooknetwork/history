@@ -1,0 +1,11 @@
+Go-Shirakawa, 1158’den 1192’ye uzanan yılların çoğunda Japon sarayını tahtın arkasından yönetti; bu sırada güç saraydan savaşçılara geçti. Kendi ordusu yoktu, ama her savaşçı önder, imparator adına savaşmak için onun buyruğuna muhtaçtı. Bu buyrukları önderlere birbiri ardına verdi, sonra da sarayı her birine karşı çevirdi.
+
+@image go-shirakawa-portrait
+
+Go-Shirakawa 1127’de, İmparator Toba’nın dördüncü oğlu olarak doğdu. Gençliğinden beri dönemin halk şarkıları olan imayo’yu sevdi ve derledi. 1155’te, kendi oğlu Nijo yeterince büyüyene dek tahtta kalmak üzere seçilerek imparator oldu. 1156’da kardeşi Sutoku tahtı ele geçirmeye çalıştı ve yenildi. Go-Shirakawa iki yıl sonra tahtı Nijo’ya bıraktı ve emekli imparator olarak hüküm sürmeye başladı.
+
+Ocak 1160’ta asiler onu kaçırıp sarayını yaktı, ama Go-Shirakawa kurtuldu ve Taira no Kiyomori asileri ezdi. Go-Shirakawa yıllarca Kiyomori’nin desteğiyle yönetti ve 1169’da keşişlik yemini etti. Sonra ikisinin arası açıldı. 1177’de Go-Shirakawa, Taira klanına karşı kurulan bir komplodan haberdardı; 1179’un sonlarında Kiyomori onu bir saraya hapsetti. Taira klanı Nara’daki büyük tapınak Todai-ji’yi yaktıktan sonra, Go-Shirakawa tapınağın yeniden yapılmasını destekledi.
+
+Taira klanı 1183’te Kyoto’dan kaçarken Go-Shirakawa onlardan gizlice ayrıldı ve Minamoto no Yoshinaka’ya klanı yok etmesini buyurdu. O yılın eylül ayında torunu Go-Toba’yı, Taira klanının götürdüğü kutsal emanetler, yani tahtın kutsal hazineleri olmadan imparator yaptı. Çok geçmeden Yoshinaka’ya karşı Minamoto no Yoritomo’ya yöneldi. 1184’ün başı dolayında Yoshinaka, Hojuji Sarayı’na saldırıp Go-Shirakawa’yı ele geçirdi, ama Yoritomo’nun ordusu birkaç hafta içinde Yoshinaka’yı kentten sürdü.
+
+Go-Shirakawa ardından Minamoto klanını Taira klanının üzerine gönderdi; Taira klanı 1185’te yok edildi. Aynı yılın ilerleyen aylarında Minamoto no Yoshitsune’ye Yoritomo’ya karşı bir buyruk verdi, ama günler içinde saray bu kez Yoshitsune’nin yakalanmasını emretti. Saray, Yoritomo’nun eyaletlere kendi adamlarını yerleştirmesine de izin vermek zorunda kaldı. Go-Shirakawa yine de Yoritomo’yu şogun yapmayı reddetti. 1192 baharında, Japon sayımına göre altmış altı yaşında, Kyoto’da öldü; Yoritomo unvanı birkaç ay sonra aldı.

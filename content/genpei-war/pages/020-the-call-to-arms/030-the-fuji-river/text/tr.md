@@ -10,7 +10,7 @@ Savaştan önceki gece Taira ordusu bozulur ve çarpışmadan kaçar. Anlatılan
 
 Yoritomo onları Kyoto’ya kadar kovalamak ister, ama subayları önce Kanto’nun güvenceye alınması gerektiğini savunur. Hitachi’deki Satake klanı, kendisi de Minamoto soyundan olduğu hâlde, ona karşı durmaktadır. Yoritomo Kamakura’ya geri döner.
 
-İç kesimde, Shinano’da, kuzeni Minamoto no Yoshinaka prensin çağrısına uyarak ayaklanmıştır. [Kiso](@kiso-1180) tepelerinde büyüyen Yoshinaka, Yoritomo’nun emrinde değil, kendi adına savaşır. 1180’de, kış gelmeden, Shinano’nun Taira valisini yener ve Kozuke’ye ilerler.
+İç kesimde, Shinano’da, kuzeni [Minamoto no Yoshinaka](#minamoto-no-yoshinaka) prensin çağrısına uyarak ayaklanmıştır. [Kiso](@kiso-1180) tepelerinde büyüyen Yoshinaka, Yoritomo’nun emrinde değil, kendi adına savaşır. 1180’de, kış gelmeden, Shinano’nun Taira valisini yener ve Kozuke’ye ilerler.
 
 ### Notlar
 

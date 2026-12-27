@@ -198,6 +198,24 @@ def test_no_data_makes_a_form_raise(data):
     read_text(File, yaml.safe_dump(data), "brief.yaml")
 
 
+@pytest.mark.parametrize(
+    ("value", "stands"),
+    [
+        ("0", True),
+        ("[150, 1000]", True),
+        ("'150 to 1,000'", False),
+        ("[1000, 150]", False),
+        ("[150]", False),
+        ("[true, 2]", False),
+        ("-1", False),
+    ],
+)
+def test_a_tally_has_the_form_the_engine_takes(value, stands):
+    text = f"the-danube:\n  bbox: [19.0, 53.0, 21.0, 54.5]\n  tally: {value}\n"
+    said = [line for line in lines(text, PlanMap) if "tally" in line]
+    assert (not said) == stands, said
+
+
 # The YAML examples of the task files and of agents/making.md: an agent copies the form of its file from them, so
 # each example passes the model of the file it shows. No mark is added to a task file for this, since an agent
 # would read it as a part of the form: a block is told by the line it opens with. A new example opens with a line

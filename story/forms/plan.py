@@ -42,8 +42,12 @@ from story.forms.base import (
 
 
 def a_tally(value):
-    if isinstance(value, bool) or not isinstance(value, (str, int, float)) or value == "":
-        raise refuse("as a text or a number")
+    """The engine's own form of a page's `tally`: `build` holds the page to the plan's value as it stands, so a form
+    that the engine refuses, such as a range in words, would leave the section's maps with no way to pass."""
+    counts = value if isinstance(value, list) and len(value) == 2 else [value]
+    whole = all(isinstance(n, (int, float)) and not isinstance(n, bool) and n >= 0 for n in counts)
+    if not whole or counts != sorted(counts):
+        raise refuse("as a number, or as a range [low, high]")
     return value
 
 

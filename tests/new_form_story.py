@@ -66,7 +66,7 @@ def dated(file, when, words):
 
 
 def map_page(**more):
-    return {"bbox": [19.0, 53.0, 21.0, 54.5], "tally": "none", **more}
+    return {"bbox": [19.0, 53.0, 21.0, 54.5], "tally": 0, **more}
 
 
 def text_page(**more):

@@ -58,7 +58,7 @@ the-danube:
       what: "where the army crossed"
       note: "Arrian's Ister."    # what the map writes beside the icon; left out where the marker has no note
       basis: sourced
-  tally: 0                     # on every page, where the map design sets a tally
+  tally: 0                     # on every page, where the map design sets a tally; [low, high] where counts disagree
 ```
 
 ```yaml

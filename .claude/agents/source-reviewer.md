@@ -2,7 +2,7 @@
 name: source-reviewer
 description: Says for each Wikipedia article listed for one history story whether the fetched article is about what its line's note says. Use once the articles of a story are fetched, and again each time its list changes.
 tools: Read, Write, Bash, mcp__winslow__roster, mcp__winslow__apply_filter, mcp__winslow__check_tasks, mcp__winslow__run_tasks, mcp__winslow__batch
-model: haiku
+model: sonnet
 effort: medium
 ---
 

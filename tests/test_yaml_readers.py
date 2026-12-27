@@ -138,7 +138,7 @@ def differences(js, py, path, out):
     return out
 
 
-def test_harita_and_yamlread_read_every_file_alike():
+def test_harita_and_yamlread_read_the_files_of_two_stories_alike():
     if not JS_YAML.is_dir():
         pytest.skip("harita's js-yaml is not installed: npm install")
     names = files()

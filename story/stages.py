@@ -114,22 +114,17 @@ def stages_of(pages, shapes, priority, family, taken=(), area=lambda geometry: g
             shown.setdefault(zone, {}).setdefault(cutters, []).append(page)
     taken, found = set(taken) | set(shapes), {}
     for zone in sorted(shown):
-        groups = []  # the land left, the first set of cutters that leaves it, the pages, and the land's area
+        groups = []  # the land left, the first set of cutters that leaves it, and the pages
         for cutters in sorted(shown[zone]):
             left = shapes[zone].difference(unary_union([shapes[c] for c in cutters])) if cutters else shapes[zone]
-            size = area(left)
-            # Two lands differ by at least the difference of their areas, so most pairs are told apart by two
-            # numbers. The cut of one land out of the other is the slow part of the rule, kept for the pairs
-            # that the areas cannot tell apart.
-            same = next((g for g in groups if abs(g[3] - size) <= SLIVER
-                         and area(g[0].symmetric_difference(left)) <= SLIVER), None)
+            same = next((g for g in groups if area(g[0].symmetric_difference(left)) <= SLIVER), None)
             if same:
                 same[2].extend(shown[zone][cutters])
             else:
-                groups.append((left, cutters, list(shown[zone][cutters]), size))
+                groups.append((left, cutters, list(shown[zone][cutters])))
         if len(groups) < 2:
             continue
-        for _, cutters, of, _ in groups:
+        for _, cutters, of in groups:
             if not cutters:
                 continue  # the zone itself stands on the pages where nothing lies over it
             ident = stage_id(zone, cutters, taken)

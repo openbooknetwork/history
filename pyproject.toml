@@ -23,12 +23,16 @@ dependencies = [
 # What the tests need. `uv sync` installs it; scripts/test.sh runs them.
 dev = [
     "pytest>=8",
-    "pytest-xdist>=3",
+    # psutil makes `-n auto` the count of real cores: a worker for each logical one ran tests into their timeouts
+    "pytest-xdist[psutil]>=3",
 ]
 
 [tool.pytest.ini_options]
 # the tests import `story` and `workflows` from the repository's root
 pythonpath = ["."]
+testpaths = ["tests"]
+# tests/validators/ takes hours: a file of it runs by its path, and no walk of tests/ goes into it
+norecursedirs = ["validators", ".*", "node_modules", "expected", "images"]
 
 [tool.uv.sources]
 # The glossary's tasks, which every book shares.

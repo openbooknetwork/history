@@ -25,13 +25,13 @@ def port(cwd, *args):
     """The port's (status, stdout, stderr) in a folder."""
     env = {**os.environ, "PYTHONPATH": str(REPO)}
     run = subprocess.run([sys.executable, "-m", "story.tools.placeholders", *args], cwd=cwd, env=env,
-                         capture_output=True, timeout=60)
+                         capture_output=True, timeout=300)
     return run.returncode, run.stdout.decode(), run.stderr.decode()
 
 
 def node(cwd, *args):
     """The script's (status, stdout, stderr) in a folder."""
-    run = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True, timeout=60)
+    run = subprocess.run(["node", str(SCRIPT), *args], cwd=cwd, capture_output=True, timeout=300)
     return run.returncode, run.stdout.decode(), run.stderr.decode()
 
 

@@ -96,7 +96,7 @@ def files(folder):
 def run(command, args, env, out):
     full = {**os.environ, **FAST, **env}
     done = subprocess.run([*command, *args[:1], str(out), *args[1:]] if args else command, cwd=ROOT, env=full,
-                          capture_output=True, text=True, timeout=60)
+                          capture_output=True, text=True, timeout=300)
     return {"code": done.returncode, "stdout": done.stdout, "stderr": done.stderr, "files": files(out)}
 
 

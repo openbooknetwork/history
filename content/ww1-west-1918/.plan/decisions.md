@@ -82,3 +82,5 @@ away ruling: section-writer-060 leaves the montfaucon marker note (pages060.mjs)
 - the same day: the family `italy` joins the map design and story.yaml, for the Italian corps of the Second Marne; the phase maps of the St Quentin Canal and the Second Marne give each unit the family of its army.
 - the same day, facts put right on the cards: the more than 100,000 French of the Meuse-Argonne stand with the American First Army they served in (060.18), and the 31 French divisions count the Fifth Army's too (060.11); Hamel gives the Australian and American losses apart (040.11, Anzac Portal).
 - the same day: over-the-meuse shows germany-1918 too, since its east edge left a strip of Germany bare.
+- zh-CN: 12 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
+- zh-CN: 32 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-27, reviewed by an agent and stamped.

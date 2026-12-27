@@ -440,7 +440,7 @@ requires-dist = [
     { name = "ruamel-yaml", specifier = ">=0.19.1" },
     { name = "shapely", specifier = ">=2.2" },
     { name = "sozluk", git = "https://github.com/openbooknetwork/sozluk?tag=v0.1.1" },
-    { name = "winslow", extras = ["mcp"], specifier = ">=0.14.0" },
+    { name = "winslow", extras = ["mcp"], specifier = ">=0.15.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -1632,7 +1632,7 @@ wheels = [
 
 [[package]]
 name = "winslow"
-version = "0.14.0"
+version = "0.15.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "blinker" },
@@ -1641,9 +1641,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "tomli-w" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/7d/055f42479d41abf635bfc68bc0bddca946437dd2a75ea52cf428096f8d75/winslow-0.14.0.tar.gz", hash = "sha256:c6d32758af8138808d6059bfdf53916f88b2dbae4458da396d384b8ab193c6e8", size = 434374, upload-time = "2026-12-24T18:07:32.429Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/29/12/aa9a9903ec092cb9d775c5068a8020f4310883db49920f6f746f06e4260c/winslow-0.15.0.tar.gz", hash = "sha256:ea80d48fb7edebd22c214ed904d26ef688db6e4d2c1e520a47d898d5cf95b6d1", size = 437041, upload-time = "2026-12-27T09:57:17.925Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/af/bb8e979bca98a63018dd01c37f66e60fc13c1589d6061295c22d0b694fbc/winslow-0.14.0-py3-none-any.whl", hash = "sha256:5367f022510af95c363b3a3ca86f097ee67b55cf43202b1f295574c46c280378", size = 508540, upload-time = "2026-12-24T18:07:31.179Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/45/7c085b3371eacad00ae9a11bb16ce6f861304fce4f9a802702160fca0cce/winslow-0.15.0-py3-none-any.whl", hash = "sha256:5c30a1063a5680e690c6e68f69e3dadb6a77ee27d6c8ef166902d1a4a98c18ec", size = 511311, upload-time = "2026-12-27T09:57:16.733Z" },
 ]
 
 [package.optional-dependencies]

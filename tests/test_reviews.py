@@ -27,7 +27,6 @@ from story.maps import SectionMaps
 from story.pagelists import PageLists
 from story import changes, reviews, selfcheck
 from story.constraints import SelfChecked
-from story.reviews import passed
 from story.texts import SectionTexts
 from story.zones import Zones
 

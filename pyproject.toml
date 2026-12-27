@@ -19,6 +19,17 @@ dependencies = [
     "shapely>=2.2",
 ]
 
+[dependency-groups]
+# What the tests need. `uv sync` installs it; scripts/test.sh runs them.
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3",
+]
+
+[tool.pytest.ini_options]
+# the tests import `story` and `workflows` from the repository's root
+pythonpath = ["."]
+
 [tool.uv.sources]
 # The glossary's tasks, which every book shares.
 sozluk = { git = "https://github.com/openbooknetwork/sozluk", tag = "v0.1.1" }

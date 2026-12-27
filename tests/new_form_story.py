@@ -519,8 +519,16 @@ def fresh():
     return copy.deepcopy(files)
 
 
+class Fast(yaml.CSafeDumper):
+    """The safe dumper in C, with what this module taught the safe dumper to write. It writes the same text five
+    times faster, and the tests write the story some twelve thousand times."""
+
+    yaml_representers = dict(yaml.SafeDumper.yaml_representers)
+    yaml_multi_representers = dict(yaml.SafeDumper.yaml_multi_representers)
+
+
 def dump(data):
-    return yaml.safe_dump(data, allow_unicode=True, sort_keys=False)
+    return yaml.dump(data, Dumper=Fast, allow_unicode=True, sort_keys=False)
 
 
 BATTLE = "tannenberg-1914"

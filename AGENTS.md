@@ -8,6 +8,13 @@ Run every command from the repo root, and the book's commands as `./node_modules
 
 Before you write or change a workflow, read `workflows/AGENTS.md` in full.
 
+## Tests
+
+`scripts/test.sh` runs the tests of `tests/`, on every core at once, in under five minutes. Give it a file or
+`-k <words>` for a part of them. It leaves `tests/validators/` out, which takes hours: run a file of that folder by
+its path, and never the folder whole. A test that takes more than a few seconds is a fault of the test or of the
+code it runs: find the cause, and do not wait for it.
+
 ## For every agent of the pipeline
 
 1. **Stay in the root of the repository.** Never `cd` into another folder. Every path and command in these notes

@@ -89,3 +89,16 @@ def test_a_section_that_ends_before_it_starts_is_refused(tmp_path):
 def test_the_check_the_old_build_calls_says_nothing_of_the_dates(tmp_path, spans):
     """A story of the old form has no `first` and `last`, and its brief lacks nothing for that."""
     assert brief(tmp_path, *spans).lacks() == []
+
+
+def test_a_slice_gives_every_number_in_quotes(tmp_path):
+    """PyYAML leaves `080` and `090` bare, since it reads them as no number, and the book's js-yaml reads them as 80
+    and 90: eight stories had a section whose number was a number in the book and a text in the checks."""
+    spans = [(f"1914-{month:02}-01", f"1914-{month:02}-20") for month in range(1, 10)]
+    story = brief(tmp_path, *spans)
+    story.write()
+    for number in story.numbers:
+        text = (story.folder / f"{number}.yaml").read_text()
+        assert f"number: '{number}'\n" in text
+        assert yaml.safe_load(text)["number"] == number
+    assert not story.stale()

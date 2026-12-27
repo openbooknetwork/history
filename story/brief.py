@@ -37,6 +37,25 @@ import yaml
 from .disk import load, sections, tally
 from .parsecache import parsed
 
+
+class _Slice(yaml.SafeDumper):
+    """The dumper of a slice of the brief. PyYAML leaves a text such as `080` bare, since its own rules read that
+    as no number. The book's reader, js-yaml, reads it as 80: so a section's number was a number in the book and a
+    text in the checks. A text that js-yaml would read as a number is written in quotes, which every reader takes as text."""
+
+
+# What js-yaml reads as a number: digits with any zeros in front, a sign, a point, an exponent, or 0b, 0o and 0x.
+# A little wider than js-yaml's own rule, which costs a pair of quotes and no more.
+_LIKE_A_NUMBER = re.compile(r"[-+]?(0[bB][01]+|0[oO][0-7]+|0[xX][0-9a-fA-F]+|(?=\.?[0-9])[0-9]*\.?[0-9]*([eE][-+]?[0-9]+)?)")
+
+
+def _text(dumper, value):
+    quoted = "'" if _LIKE_A_NUMBER.fullmatch(value) else None
+    return dumper.represent_scalar("tag:yaml.org,2002:str", value, style=quoted)
+
+
+_Slice.add_representer(str, _text)
+
 HEAD = "Slice of brief.md for {number}, cut by the task slice-brief. It is not edited: a change goes into brief.md."
 RANGE = re.compile(r"(\d{3})(?:\s*[–-]\s*(\d{3}))?")
 WHEN = re.compile(r"(-?)(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?")
@@ -201,7 +220,7 @@ class Brief:
         entry = next((entry for entry in self.entries if str(entry.get("number")) == number), {})
         return {
             self.folder / f"{number}.md": cut(text, number),
-            self.folder / f"{number}.yaml": yaml.safe_dump(entry, allow_unicode=True, sort_keys=False),
+            self.folder / f"{number}.yaml": yaml.dump(entry, Dumper=_Slice, allow_unicode=True, sort_keys=False),
         }
 
     def stale(self, numbers=None):

@@ -4,9 +4,9 @@ from winslow import transient_property
 
 from story import constraints
 from story.constraints import counted
-from story.declined import WAITS, declined, listed
+from story.declined import MOST, WAITS, declined, listed
 from story.disk import first
-from story.task import StoryTask
+from story.task import StoryTask, fits
 
 
 class RuleDeclinedTask(StoryTask):
@@ -38,33 +38,51 @@ class RuleDeclinedTask(StoryTask):
     def agent_context(self):
         return {"instructions": self.instructions}
 
+    def fitted(self, build):
+        """The context `build(room)` gives, with the most failures a signal takes: Winslow counts the bytes of a
+        context, and refuses one that is too long with an error of the task that has no message. A count of
+        failures does not bound the bytes, since a failure holds any keys, in any script."""
+        room = MOST
+        while room and not fits({**self.agent_context(), **build(room)}):
+            room //= 2
+        return build(room)
+
     def check(self):
-        found = [one for one in self.found if not one.unread]
-        unread = [{"reviewer": one.pair.reviewer, "producer": one.pair.producer, "error": one.unread}
-                  for one in self.found if one.unread]
+        found = self.found
         open_ = sum(len(one.open) for one in found)
-        if open_ or unread:
-            # one signal for both, as the overseer does both in one sitting
-            asks = []
-            if open_:
-                asks.append(f"{counted(open_, 'declined failure')} {'has' if open_ == 1 else 'have'} no ruling")
-            if unread:
-                asks.append(f"{counted(len(unread), 'review')} cannot be read")
-            self.require_action("; ".join(asks), context={"declined": listed([one for one in found if one.open]),
-                                                          "unread": first(unread)})
-        again = f"uv run python -m story.tools.rule_declined {self.story.name} <file> --again"
-        waiting = [one for one in found if one.waiting]
-        if waiting:
-            # BLOCKED, and no ask: the launcher then ends with a line for the task, and calls nobody stuck
-            waits = [failure["waits"] for one in waiting for failure in one.waiting]
+        unread = [one for one in found if one.unread]
+        waits = [failure["waits"] for one in found for failure in one.waiting]
+        twice = sum(len(one.again) for one in found)
+        clashing = sum(len(one.clashing) for one in found)
+        faulty = [one for one in found if one.faulty]
+        asks, holds = [], []
+        if open_:
+            asks.append(f"{counted(open_, 'declined failure')} {'has' if open_ == 1 else 'have'} no ruling")
+        if unread:
+            asks.append(f"{counted(len(unread), 'review file')} cannot be read")
+        if waits:
             whom = " and ".join(f"for {WAITS.get(wait, wait)}" for wait in dict.fromkeys(waits))
-            self.block(f"{counted(len(waits), 'declined failure')} {'waits' if len(waits) == 1 else 'wait'} {whom}",
-                       context={"declined": listed(waiting), "rule": again})
-        twice = [one for one in found if one.again]
+            holds.append(f"{counted(len(waits), 'declined failure')} {'waits' if len(waits) == 1 else 'wait'} {whom}")
         if twice:
             # no second ruling of the overseer: an upheld failure that is declined again would go round for ever
-            count = sum(len(one.again) for one in twice)
-            self.block(f"{counted(count, 'failure')} {'is' if count == 1 else 'are'} declined again after "
-                       f"{'its' if count == 1 else 'their'} ruling: a person rules with --again",
-                       context={"declined": listed(twice), "rule": again})
+            holds.append(f"{counted(twice, 'failure')} {'is' if twice == 1 else 'are'} declined again after "
+                         f"{'its' if twice == 1 else 'their'} ruling: a person rules with --again")
+        if clashing:
+            holds.append(f"{counted(clashing, 'declined failure')} {'holds' if clashing == 1 else 'hold'} a key "
+                         "`reason` of the reviewer's own, which a ruling would write over: a person rules")
+        if faulty:
+            holds.append(f"{counted(len(faulty), 'review')} cannot be asked for, at no fault of a review file: a "
+                         "person looks at each error")
+        if asks:
+            # One signal ends the check, so the ask says what is held too: whoever reads the task's line reads
+            # both. The context is the overseer's work alone.
+            self.require_action("; ".join(asks + holds), context=self.fitted(lambda room: {
+                "declined": listed([one for one in found if one.open], room),
+                "unread": first([one.error() for one in unread], room)}))
+        if holds:
+            # BLOCKED, and no ask: the launcher then ends with a line for the task, and calls nobody stuck
+            held = [one for one in found if one.waiting or one.again or one.clashing]
+            self.block("; ".join(holds), context=self.fitted(lambda room: {
+                "declined": listed(held, room), "errors": first([one.error() for one in faulty], room),
+                "rule": f"uv run python -m story.tools.rule_declined {self.story.name} <file> --again"}))
         return True

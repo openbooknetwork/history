@@ -24,6 +24,9 @@ The file's `actioned` stays true while a failure of it waits, so the producer is
 Else it becomes false: Winslow then reads a file with no failure as passed, and a file with upheld failures as work
 for the producer.
 
+A failure to which its reviewer gave a key `reason` of its own is refused, since a ruling would write over it: it
+holds its file as a wait does, for a person.
+
 With `--again` an entry may name a failure that carries a ruling or a wait already, and the new ruling takes the
 place of the old. That is how a wait ends, and how a person rules on a failure that was declined a second time.
 
@@ -34,6 +37,7 @@ Winslow reads it, and moved over the old one, so Winslow never reads half a file
 
 import os
 import sys
+import textwrap
 from datetime import date
 from pathlib import Path
 
@@ -44,11 +48,15 @@ from winslow.review import ReviewFile, ReviewFolder
 from winslow.review.files import ROUND_NAME, ReviewLoader
 
 from story import disk
-from story.declined import RULED, WAITS, ruled
+from story.declined import RULED, WAITS, clashes, ruled
 from story.tools import sessions
 from story.validators.common import story_dir
 
 RULINGS = ("drop", "uphold", "wait")
+# The characters of a failure's first value that a line of `decisions.md` names it by.
+NAMED = 60
+# The width the lines of `decisions.md` are wrapped at.
+WIDTH = 120
 SAID = {"drop": "dropped", "uphold": "upheld"}
 
 
@@ -107,7 +115,11 @@ def refusals(entries, failures, again):
             lines.append(f"index {index}: `for` goes with `wait` alone")
         if ruled(failures[index]) and not again:
             lines.append(f"index {index} carries a ruling already: only a call with --again gives it another")
-    left = [at for at, failure in enumerate(failures) if not ruled(failure) and at not in seen]
+        if clashes(failures[index]):
+            lines.append(f"index {index} holds a key `reason` of its reviewer's own, which a ruling would write "
+                         "over: a person gives that key another name first")
+    left = [at for at, failure in enumerate(failures)
+            if not ruled(failure) and not clashes(failure) and at not in seen]
     if left:
         lines.append(f"no entry for {', '.join(map(str, left))}: one call rules on every failure that has no ruling")
     return lines
@@ -120,10 +132,16 @@ def standing(failure):
     return SAID.get(failure.get("ruling"), failure.get("ruling")) if "ruling" in failure else None
 
 
+def flat(text):
+    """A text on one line: a reason given as a YAML block holds line breaks, and a line of `decisions.md` is one
+    list item."""
+    return " ".join(str(text).split())
+
+
 def named(index, failure):
     """A failure as a line names it: by the first key its reviewer gave it, such as `page van`."""
     key = next(iter(failure), None)
-    return f"failure {index}" if key in (None, "says", "reply", *RULED) else f"{key} {failure[key]}"
+    return f"failure {index}" if key in (None, "says", "reply", *RULED) else f"{key} {flat(failure[key])[:NAMED]}"
 
 
 def applied(data, entries, today):
@@ -144,10 +162,12 @@ def applied(data, entries, today):
         else:
             kept.append({**plain, "waits": entry["for"], "reason": reason})
         now = SAID.get(entry["ruling"]) or f"waits for {WAITS[entry['for']]}"
-        was = f" (before: {before}, \"{failure.get('reason')}\")" if before else ""
-        said.append(f"{named(index, failure)}: {now}{was} — {reason}")
-    # a producer is asked for its whole file or not at all: one failure that waits holds the file
-    after = {**data, "failures": kept, "actioned": any("waits" in failure for failure in kept)}
+        was = f" (before: {before}, \"{flat(failure.get('reason'))}\")" if before else ""
+        said.append(f"{named(index, failure)}: {now}{was} — {flat(reason)}")
+    # A producer is asked for its whole file or not at all: one failure that waits holds the file, and so does
+    # one that no call can rule on.
+    held = any("waits" in failure or clashes(failure) for failure in kept)
+    after = {**data, "failures": kept, "actioned": held}
     return ({**after, "ruled": dropped} if dropped else after), said
 
 
@@ -168,7 +188,7 @@ def write(path, number, data):
 def state(data):
     """What Winslow should now read of the pair, for whoever ruled."""
     if data["actioned"]:
-        count = sum("waits" in failure for failure in data["failures"])
+        count = sum("waits" in failure or clashes(failure) for failure in data["failures"])
         return f"declined, as before: {count} of its failures wait, so the producer is not asked"
     if data["failures"]:
         return "fix: the producer is asked again, and reads each ruling with its failure"
@@ -201,7 +221,10 @@ def rule(story, file, rulings, again=False, today=None):
     with decisions.open("a", encoding="utf-8") as record:
         record.write("\n" if held and not held.endswith("\n") else "")
         for line in said:
-            record.write(f"- {day} ruling on a declined failure: {reviewer} on {producer}, {line}\n")
+            # wrapped as the file's other lines are, and still one list item
+            record.write(textwrap.fill(f"- {day} ruling on a declined failure: {reviewer} on {producer}, {line}",
+                                       width=WIDTH, subsequent_indent="  ", break_long_words=False,
+                                       break_on_hyphens=False) + "\n")
     return [*(f"{reviewer} on {producer}, {line}" for line in said), f"the pair should now read {state(after)}"]
 
 

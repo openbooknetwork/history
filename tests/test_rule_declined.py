@@ -15,6 +15,7 @@ from winslow import Reviewer
 from winslow.review import ReviewFile
 
 from story import constraints
+from story.task import fits
 from story.tools import rule_declined
 from tests import early
 from tests.early import root  # noqa: F401 - the fixture
@@ -33,12 +34,15 @@ def lists(root, monkeypatch):  # noqa: F811
     return workflow
 
 
-def failed(workflow, *failures):
-    """The editor's next round, with these failures for the page list of 020. Returns that producer's file."""
+def failed(workflow, *failures, first=()):
+    """The editor's next round, with these failures for the page list of 020, and those of `first` for the list of
+    010. Returns the file of 020, or both files where `first` is given."""
     reviewer = next(task for task in workflow.tasks if isinstance(task, Reviewer))
-    producer = next(task for task in reviewer.reviewed_tasks if task.section == "020")
-    folder = reviewer.write_review({producer.identity_key: list(failures)}, reviewer.get_fingerprints())
-    return folder / f"{producer.identity_key}.yaml"
+    keys = {task.section: task.identity_key for task in reviewer.reviewed_tasks}
+    said = {keys["020"]: list(failures), **({keys["010"]: list(first)} if first else {})}
+    folder = reviewer.write_review(said, reviewer.get_fingerprints())
+    files = [folder / f"{keys[section]}.yaml" for section in ("010", "020")]
+    return files if first else files[1]
 
 
 def decline(file, reply=REPLY):
@@ -78,8 +82,15 @@ def ruled_on(file, rulings, **more):
 
 
 def decisions(lists):
+    """The items of the story's `decisions.md`, each on one line: a wrapped item goes on with two spaces."""
     file = lists.tasks[0].story / ".plan" / "decisions.md"
-    return file.read_text().splitlines() if file.is_file() else []
+    items = []
+    for line in file.read_text().splitlines() if file.is_file() else []:
+        if line.startswith("  "):
+            items[-1] += " " + line.strip()
+        else:
+            items.append(line)
+    return items
 
 
 def test_a_dropped_failure_leaves_the_file_and_the_producer_goes_on(lists):
@@ -176,9 +187,86 @@ def test_a_review_file_that_cannot_be_read_asks_the_overseer(lists):
         f"says: {SAYS}", f"says: {SAYS}\n  reply: The brief: 020 alone: no other."))
     one = early.batch(lists)["rule-declined"]
     # an unread pair must never read as "nothing declined"
-    assert one.status == ASKS and one.message == "1 review cannot be read" and one.context["declined"] == []
+    assert one.status == ASKS and one.message == "1 review file cannot be read" and one.context["declined"] == []
     (unread,) = one.context["unread"]
     assert unread["producer"] == file.stem and str(file) in unread["error"]
+
+
+def unasked(lists, monkeypatch):
+    """A producer class whose fingerprint raises: Winslow gives each of its pairs an error, and no file is at fault."""
+    producer = next(task for task in lists.tasks if task.get_name() == "write-page-list")
+
+    def raises(self):
+        raise RuntimeError("the page list does not parse")
+
+    monkeypatch.setattr(type(producer), "review_fingerprint", raises)
+
+
+def test_an_error_that_is_no_review_files_blocks_and_asks_nobody(lists, monkeypatch):
+    unasked(lists, monkeypatch)
+    one = early.batch(lists)["rule-declined"]
+    # the overseer can mend the form of a review file and nothing else: an ask it cannot answer is met twice
+    assert one.status == BLOCKED
+    assert one.message == "2 reviews cannot be asked for, at no fault of a review file: a person looks at each error"
+    assert [error["error"] for error in one.context["errors"]] == ["RuntimeError: the page list does not parse"] * 2
+
+
+def test_the_launcher_starts_nobody_for_an_error_the_overseer_cannot_mend(lists, monkeypatch, capsys):
+    unasked(lists, monkeypatch)
+    live = early.Live(lists, monkeypatch)
+    while asyncio.run(live.launcher.round()):
+        assert len(live.started) < 4
+    said = capsys.readouterr().out
+    key = next(task.identity_key for task in lists.tasks if task.get_name() == "rule-declined")
+    assert "overseer" not in [name for name, _ in live.started] and "stuck: overseer" not in said
+    assert f"BLOCKED {key}: 2 reviews cannot be asked for" in said
+
+
+def test_an_ask_says_what_is_held_too_and_lists_its_own_work_alone(lists):
+    waits, opens = failed(lists, {"page": "the-march", "says": "It has no end."},
+                          first=[{"page": "the-lakes", "says": SAYS}])
+    decline(waits)
+    decline(opens)
+    ruled_on(waits, [{"index": 0, "ruling": "wait", "for": "plan", "reason": "The plan names no stage."}])
+    one = early.batch(lists)["rule-declined"]
+    # while one failure has no ruling the overseer has work, and the line of the task still names the wait
+    assert one.status == ASKS
+    assert one.message == "1 declined failure has no ruling; 1 declined failure waits for the plan"
+    assert [pair["file"] for pair in one.context["declined"]] == [str(opens.resolve())]
+
+
+def test_a_wait_and_a_second_decline_are_said_in_one_line(lists):
+    waits, twice = failed(lists, {"page": "the-march", "says": "It has no end."},
+                          first=[{"page": "the-lakes", "says": SAYS}])
+    decline(waits)
+    decline(twice)
+    ruled_on(waits, [{"index": 0, "ruling": "wait", "for": "person", "reason": "It needs research."}])
+    ruled_on(twice, [{"index": 0, "ruling": "uphold", "reason": "It holds."}])
+    decline(twice, "It does not.")
+    one = early.batch(lists)["rule-declined"]
+    assert one.status == BLOCKED and one.message == (
+        "1 declined failure waits for a person; 1 failure is declined again after its ruling: a person rules with "
+        "--again")
+    assert len(one.context["declined"]) == 2
+
+
+def test_a_reviewers_own_key_is_not_written_over(lists):
+    file = failed(lists, {"page": "the-lakes", "says": SAYS},
+                  {"page": "the-march", "says": "It has no end.", "reason": "The plan ends it."})
+    decline(file)
+    one = early.batch(lists)["rule-declined"]
+    assert one.status == ASKS and one.message.startswith("1 declined failure has no ruling; 1 declined failure holds")
+    with pytest.raises(rule_declined.Refused, match="index 1 holds a key `reason` of its reviewer's own"):
+        ruled_on(file, [{"index": 0, **DROP}, {"index": 1, **DROP}])
+    ruled_on(file, [{"index": 0, **DROP}])
+    data = yaml.safe_load(file.read_text())
+    # the failure no call can rule on holds the file, as a wait does: its producer is not asked for it
+    assert data["actioned"] is True and data["failures"] == [
+        {"page": "the-march", "says": "It has no end.", "reason": "The plan ends it.", "reply": REPLY}]
+    one = early.batch(lists)["rule-declined"]
+    assert one.status == BLOCKED and one.message == (
+        "1 declined failure holds a key `reason` of the reviewer's own, which a ruling would write over: a person "
+        "rules")
 
 
 def test_the_ruling_waits_until_the_declined_file_is_quiet(lists, monkeypatch):
@@ -222,6 +310,34 @@ def test_a_long_list_is_cut_to_fit_a_signal(lists):
     failures = one.context["declined"][0]["failures"]
     assert len(failures) == 41 and failures[-1] == "and 20 more"
     assert failures[39] == {"index": 39, "page": "page-39", "says": long[:200], "reply": long[:200]}
+
+
+def test_the_list_is_cut_over_all_files_and_a_file_left_out_is_counted(lists):
+    many = [{"page": f"page-{at}", "says": SAYS} for at in range(30)]
+    first, second = failed(lists, *many, first=many)
+    decline(first)
+    decline(second)
+    one, other = early.batch(lists)["rule-declined"].context["declined"]
+    assert len(one["failures"]) == 30 and len(other["failures"]) == 11 and other["failures"][-1] == "and 20 more"
+    first, second = failed(lists, {"page": "the-lakes", "says": SAYS}, first=many + many[:10])
+    decline(first)
+    decline(second)
+    one = early.batch(lists)["rule-declined"]
+    assert one.message == "41 declined failures have no ruling"
+    assert len(one.context["declined"][0]["failures"]) == 40 and one.context["declined"][1:] == ["and 1 more files"]
+
+
+def test_a_list_too_long_in_bytes_is_cut_until_a_signal_takes_it(lists):
+    # a count does not bound the bytes: a failure holds any keys, and a letter of another script takes more bytes
+    long = "ğ" * 300
+    file = failed(lists, *({"page": f"page-{at}", "claim": long, "source": long, "zone": long, "says": long}
+                           for at in range(60)))
+    decline(file, long)
+    one = early.batch(lists)["rule-declined"]
+    assert one.status == ASKS and one.message == "60 declined failures have no ruling"
+    failures = one.context["declined"][0]["failures"]
+    assert 1 < len(failures) < 41 and failures[-1] == f"and {60 - len(failures) + 1} more"
+    assert fits(one.context)
 
 
 # the tool
@@ -281,6 +397,28 @@ def test_a_call_that_cannot_be_carried_out_whole_writes_nothing(lists, rulings, 
     assert file.read_text() == before and not decisions(lists)
 
 
+def test_a_ruling_is_one_wrapped_item_of_decisions_whatever_its_reason_holds(lists):
+    file = failed(lists, {"page": "the-lakes\nand more " + "x" * 90, "says": SAYS})
+    decline(file)
+    rule_declined.rule(early.STORY, str(file), "- index: 0\n  ruling: drop\n  reason: |\n    Line one.\n\n    "
+                       + "Line two is long. " * 12 + "\n")
+    lines = (lists.tasks[0].story / ".plan" / "decisions.md").read_text().splitlines()
+    assert lines[0].startswith("- ") and len(lines) > 1 and all(line.startswith("  ") for line in lines[1:])
+    assert max(map(len, lines)) <= 120
+    (item,) = decisions(lists)
+    assert "page the-lakes and more " + "x" * 41 + ": dropped — Line one. Line two is long." in item
+
+
+def test_a_file_that_would_not_be_read_back_is_not_moved_in(lists, monkeypatch):
+    file = two(lists)
+    before = file.read_text()
+    monkeypatch.setattr(rule_declined.yaml, "safe_dump", lambda *given, **more: "failures: 3\n")
+    with pytest.raises(rule_declined.Refused, match="would not be read, so nothing is changed"):
+        rule_declined.rule(early.STORY, str(file), "[{index: 0, ruling: drop, reason: a}, "
+                                                   "{index: 1, ruling: drop, reason: b}]")
+    assert file.read_text() == before and not list(file.parent.glob(".*")) and not decisions(lists)
+
+
 def test_a_ruling_is_replaced_only_with_again(lists):
     file = two(lists)
     ruled_on(file, [{"index": 0, **UPHOLD}, {"index": 1, "ruling": "wait", "for": "person", "reason": "Later."}])
@@ -315,7 +453,9 @@ def test_only_a_reviewers_last_file_of_the_story_is_ruled_on(lists, tmp_path):
     stray = tmp_path / "a-copy" / new.relative_to(new.parents[3])
     stray.parent.mkdir(parents=True)
     stray.write_text(new.read_text())
-    for path in (stray, new.parent, new.with_name("no-such-producer.yaml")):
+    notes = new.with_suffix(".txt")
+    notes.write_text(new.read_text())
+    for path in (stray, new.parent, new.with_name("no-such-producer.yaml"), notes):
         with pytest.raises(rule_declined.Refused, match="is no file of a producer in a round"):
             ruled_on(path, [{"index": 0, **DROP}, {"index": 1, **DROP}])
     with pytest.raises(rule_declined.Refused, match="no story no-story"):

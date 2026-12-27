@@ -10,8 +10,9 @@ until somebody decides. You decide: the task asks you for a ruling on each such 
 
 The context lists under `declined` each file that waits: its `reviewer`, its `producer`, the `file`, and the
 `failures`. A failure is given with its `index` in the file, the key its reviewer gave it, such as `page`, and the
-first 200 characters of what it `says` and of the `reply`. Read the file itself for the rest. The list may be cut:
-the check gives the rest once these have their ruling.
+first 200 characters of what it `says` and of the `reply`. Read the file itself for the rest. The list may be cut.
+Where a file's own list ends with "and N more", read the file: one call of the tool needs an entry for each of its
+failures. A file that is left out, "and N more files", comes with the next check, once these have their ruling.
 
 Read each failure, its reply, and what both name: the source's line, the rule, the page.
 
@@ -64,11 +65,17 @@ file by hand: the one exception is "A file that cannot be read" below.
 - A file with a failure that waits stays as it is, and the task is `BLOCKED` with what it waits for. Leave it, and
   name it in your report.
 - **A fault of the plan.** You who run the launcher read the `BLOCKED` line when the launcher ends. Change the plan
-  in its own workflow, as "When a plan changes" in `agents/overseer.md` says, and start the build again. Then rule
-  `uphold` on the failure with `--again`: the plan now lets the producer put it right.
+  in its own workflow, as "When a plan changes" in `agents/overseer.md` says, and start the build again. Where the
+  task still shows the failure, rule `uphold` on it with `--again`: the plan now lets the producer put it right.
+  Where the producer's work changed with the plan, nothing is declined any more, and the reviewer reads it again.
 - **Declined again.** A producer may not answer an upheld failure a second time. Where it does, the task is
-  `BLOCKED` with "declined again after their ruling", and you give no second ruling: a person rules, with
+  `BLOCKED` with "declined again after its ruling", and you give no second ruling: a person rules, with
   `--again`.
+- **A key of the reviewer's own.** A ruling writes `ruling`, `waits` and `reason` into a failure. Where a reviewer
+  gave a failure a key `reason` itself, the tool refuses that failure, so that no word of the reviewer is lost,
+  and the task is `BLOCKED` for a person.
+- **An error that is no review file's**, such as a producer whose work cannot be read: the task is `BLOCKED` and
+  lists it under `errors`. Neither a ruling nor a repair of a review file mends it: name it in your report.
 
 `--again` lets an entry name a failure that carries a ruling or a wait already. The new ruling takes the place of
 the old one, and the line in `decisions.md` names both:
@@ -83,11 +90,10 @@ EOF
 
 ## A file that cannot be read
 
-The context lists under `unread` each pair that Winslow could not read, with the `error`. Where the error names a
-review file, its form is broken, as a rule by a `reply` that holds a colon and stands in no quotes. Put right the
-form alone, and no word of a failure or a reply: write the file anew under a name that starts with a dot and does
-not end in `.yaml`, in the same folder, and `mv` it over the old one. Write the file and what you changed to
-`decisions.md`. Any other error is not yours to mend: give it in your report.
+The context lists under `unread` each review file that Winslow could not read, with the `error`. Its form is
+broken, as a rule by a `reply` that holds a colon and stands in no quotes. Put right the form alone, and no word of
+a failure or a reply: write the file anew under a name that starts with a dot and does not end in `.yaml`, in the
+same folder, and `mv` it over the old one. Write the file and what you changed to `decisions.md`.
 
 ## Done
 

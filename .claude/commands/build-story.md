@@ -72,7 +72,9 @@ You are the overseer. Read agents/overseer.md whole, and follow it. In every mod
 - **Left work.** Where the launcher ends with a task left, read its message, put right what stops it, and run the
   launcher again with `--session`. Go on to the next workflow only when every task of this one is completed, and
   end its session first, as "Ending a session" in agents/overseer.md says. The task `strict-build` of `build` may
-  stay `BLOCKED` on the asset store: it waits for the user's upload, and is no work left.
+  stay `BLOCKED` on the asset store: it waits for the user's upload, and is no work left. Where `rule-declined` is
+  left `BLOCKED`, a failure that a producer declined waits for the plan or for a person: do as "What follows" in
+  agents/declined.md says.
 - **State on disk.** As a step ends, add the line `step <name>: done` to `content/$story/.plan/decisions.md`,
   with the date, what it made and the cost so far, summed from `total_cost_usd` in `.winslow/local/agents/*.json`.
 - **After a compaction or a restart.** Read `decisions.md` and `rules.md` again, then run the launcher: its
@@ -95,6 +97,8 @@ The user is at the terminal. Stop for the user at these points and no others:
 - the brief, written with the user where it is missing;
 - each task that waits for a ruling: the coverage of a section that rests on `wikipedia` alone, the brief with
   its page count, the page titles in order, and the `thin` claims in one list once all claims are reviewed;
+- each failure that a producer declined, where the task `rule-declined` asks: show it with its reply and the
+  ruling you propose, as agents/declined.md says;
 - a task the launcher leaves that you cannot clear.
 
 At a stop, say in a few lines what is decided, show what the user has to read, and wait. Between stops do not
@@ -124,7 +128,8 @@ launcher leaves that you cannot clear.
   the user reads them in one place.
 - The rest of agents/cloud.md does not apply: no commit, no push and no pull request. Commits are the
   user's. Leave the work in the working folder.
-- End with the report of every mode, then the `away ruling` lines, and one commit command that names the paths of
+- End with the report of every mode, then the `away ruling` lines and the `ruling on a declined failure` lines
+  that the tool of `rule-declined` wrote, and one commit command that names the paths of
   what changed.
 
 ## Cloud

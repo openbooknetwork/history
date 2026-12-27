@@ -52,9 +52,11 @@ def test_each_workflow_loads_its_task_graph(name, monkeypatch):
 @pytest.mark.parametrize("name", ["pre-plan", "plan", "build"])
 def test_rule_declined_depends_on_every_reviewer_of_its_workflow(name, monkeypatch):
     """The task reaches the reviews through its dependencies alone (story.declined): a reviewer its list does not
-    name could be declined with nobody asked. Every class counts, eligible for this story or not."""
-    tasks = load(name, STORY, monkeypatch).tasks
-    reviewers = {type(task).__name__ for task in tasks if isinstance(task, Reviewer)}
+    name could be declined with nobody asked. Every class of the workflow counts, read from its registry: a class
+    with no task for this story, such as one of a battle where the story has none, would else pass unseen."""
+    workflow = load(name, STORY, monkeypatch)
+    tasks = workflow.tasks
+    reviewers = {kind.__name__ for kind in workflow.registry.classes if issubclass(kind, Reviewer)}
     (rule,) = [task for task in tasks if task.get_name() == "rule-declined"]
     assert reviewers and set(type(rule).dependencies) == reviewers
     assert rule._check_eligibility() and rule.get_agent_name() == "overseer"

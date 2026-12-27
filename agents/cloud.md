@@ -115,8 +115,9 @@ clear, or when you abort after a launcher has run, as "Tools that fail later" in
 2. Open the pull request yourself, into `main`, with the built-in GitHub tools or
    `gh api repos/{owner}/{repo}/pulls`: `gh pr create` is refused in a cloud session. Open it as a draft, always:
    the story has no images yet.
-3. Its text lists every `cloud ruling` of `decisions.md`, what was left out, every task the launcher left with its
-   message, and the two unpack commands, of the transcripts and of the story's packs. It also says:
+3. Its text lists every `cloud ruling` and every `ruling on a declined failure` of `decisions.md`, what was left
+   out, every task the launcher left with its message, and the two unpack commands, of the transcripts and of the
+   story's packs. It also says:
    - the images are still to be found, with the command of "A build that finds its images later" in
      `agents/overseer.md`;
    - `story.yaml` holds `draft: true` until then, and `npm run dev -- --story <story>` shows the story;

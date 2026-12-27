@@ -51,6 +51,9 @@ is a turn you pay for. A command that only sleeps is refused.
   failures" stops: that work is another agent's. So does a task that "does not stand", which waits on the writer
   of the file it names, and a
   task of yours that "waits on" an ask, which waits on the answer: `agents/making.md` says what an ask is.
+  The overseer's task `rule-declined` is `BLOCKED` where a declined failure "waits" for the plan or for a person,
+  was "declined again", or cannot be ruled on by the tool: none of these is yours on the run, as
+  `agents/declined.md` says: report it.
   A review task whose message says that the work "changed" some seconds ago waits until that work has stood
   unchanged for five minutes, and its context gives the seconds left as `quiet_in`. Never wait for it, with `batch`
   or in any other way: end and report. The launcher starts you again when the time is over.

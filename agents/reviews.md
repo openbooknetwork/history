@@ -89,4 +89,7 @@ after: "b81f30aa"         # what the line prints after your last edit
     drop the failure. Where it does not, write the failure again and say why the reason fails.
 11. Your last file may hold the overseer's rulings on failures a producer declined, as `agents/declined.md` says: a
     `ruling` with its `reason` on a failure it upheld, and under `ruled` each failure it dropped, with the reason.
-    Read both. A dropped failure is not written again while what it names, such as its page, stands as it was.
+    Read both. An upheld failure's `reply` is ruled on already: the failure stands until the work puts it right.
+    A dropped failure is not written again while what it names, such as its page, stands as it was. Copy the
+    `ruled` list of your last file into your new file for that producer, as it is, so that each later round still
+    knows what was dropped: Winslow does not read the key.

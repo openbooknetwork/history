@@ -13,6 +13,7 @@ import time
 from dataclasses import dataclass
 
 from winslow import Reviewer
+from winslow.exceptions import ReviewCycleError
 from winslow.model import ReviewPair
 from winslow.review import ReviewState, review_states
 
@@ -39,25 +40,46 @@ def ruled(failure):
     return "ruling" in failure or "waits" in failure
 
 
+def clashes(failure):
+    """True for a failure with no ruling that holds `reason`: the key is its reviewer's own, and a ruling would
+    write its reason over it."""
+    return "reason" in failure and not ruled(failure)
+
+
 @dataclass(frozen=True)
 class Declined:
-    """One pair of a producer and a reviewer that waits for a ruling, as Winslow read it."""
+    """One pair of a producer and a reviewer that waits for a ruling, as Winslow read it. `broken` is true where
+    the reviewer's last file for the producer cannot be read."""
 
     pair: ReviewPair
+    broken: bool = False
 
     @property
     def unread(self):
-        """Why Winslow could not read the pair, or None. Such a pair is never "nothing declined"."""
-        return self.pair.error
+        """Why the reviewer's file could not be read, or None. Its form is broken, which the overseer may mend.
+        Such a pair is never "nothing declined"."""
+        return self.pair.error if self.broken else None
+
+    @property
+    def faulty(self):
+        """Why Winslow could not read the pair though the file reads, or None: a fingerprint that raises, a count.
+        No ruling and no repair of a review file mends that, so it is a person's and never an ask."""
+        return None if self.broken else self.pair.error
 
     @property
     def failures(self):
-        return () if self.unread else self.pair.failures
+        return () if self.pair.error else self.pair.failures
 
     @property
     def open(self):
         """The failures with no ruling: the overseer's to rule on."""
-        return [failure for failure in self.failures if not ruled(failure)]
+        return [failure for failure in self.failures if not ruled(failure) and not clashes(failure)]
+
+    @property
+    def clashing(self):
+        """The failures with no ruling whose reviewer gave them a key that a ruling writes. The tool refuses
+        them, so an ask would stay for ever: they are a person's."""
+        return [failure for failure in self.failures if clashes(failure)]
 
     @property
     def waiting(self):
@@ -68,7 +90,7 @@ class Declined:
     def again(self):
         """The failures of a file whose every failure was upheld, and whose producer declined them a second time. A
         second ruling by the overseer would start a loop, so these are a person's."""
-        return [] if self.open or self.waiting else list(self.failures)
+        return [] if self.open or self.waiting or self.clashing else list(self.failures)
 
     @property
     def age(self):
@@ -83,27 +105,43 @@ class Declined:
         its index in the file, which the tool takes, the keys the reviewer gave it, and the start of `says` and
         `reply`."""
         pair, failures = self.pair, self.failures
-        listed = [{"index": at, **{key: short(value) for key, value in failure.items()}}
-                  for at, failure in enumerate(failures[:room])]
+        shown = [{"index": at, **{key: short(value) for key, value in failure.items()}}
+                 for at, failure in enumerate(failures[:room])]
         more = [f"and {len(failures) - room} more"] if len(failures) > room else []
         return {"reviewer": pair.reviewer, "producer": pair.producer, "file": pair.path, "used": pair.used,
-                "limit": pair.limit, "failures": listed + more}
+                "limit": pair.limit, "failures": shown + more}
+
+    def error(self):
+        """A pair that Winslow could not read, as a signal's context gives it."""
+        return {"reviewer": self.pair.reviewer, "producer": self.pair.producer, "error": self.pair.error}
+
+
+def broken(reviewer, key):
+    """True where the reviewer's last file for the producer of that key cannot be read. The file is read, and no
+    word of an error: an error of a pair can be a fault of the producer's code as well."""
+    try:
+        reviewer.review_folder.last_file(key)
+    except ReviewCycleError:
+        return True
+    return False
 
 
 def declined(task):
     """Each pair of the workflow whose producer declined failures that stand, and each pair Winslow could not read.
     `task` depends on the reviewers of its workflow: a task has no other way to reach them. A pair at its limit is
     left out: it is a person's, as point 6 of `agents/making.md` says."""
-    reviewers = [dep for dep in task.dependent_tasks if isinstance(dep, Reviewer)]
-    producers = list(dict.fromkeys(producer for reviewer in reviewers for producer in reviewed(reviewer)))
+    reviewers = {dep.identity_key: dep for dep in task.dependent_tasks if isinstance(dep, Reviewer)}
+    producers = list(dict.fromkeys(producer for reviewer in reviewers.values() for producer in reviewed(reviewer)))
     # the value: Winslow gives a pair's state as text, and an enum member would match no pair
     pairs = review_states(producers, states={ReviewState.DECLINED.value})
-    return [Declined(pair) for pair in pairs if pair.error or pair.actioned]
+    return [Declined(pair, bool(pair.error) and broken(reviewers[pair.reviewer], pair.producer))
+            for pair in pairs if pair.error or pair.actioned]
 
 
-def listed(found):
-    """The context entries of the pairs, with at most MOST failures over all of them."""
-    room, entries = MOST, []
+def listed(found, room=MOST):
+    """The context entries of the pairs, with at most `room` failures over all of them. A pair with no room left
+    is counted and not listed: the check gives it once the pairs before it are ruled on."""
+    entries = []
     for at, one in enumerate(found):
         if room <= 0:
             entries.append(f"and {len(found) - at} more files")

@@ -10,15 +10,12 @@
     "worktree": "node scripts/worktree.mjs"
   },
   "dependencies": {
-    "@openbooknetwork/harita": "^0.20.1",
+    "@openbooknetwork/harita": "^0.20.2",
     "js-yaml": "^5.4.2"
   },
   "description": "Open History Book: step-through history maps, an educational project",
   "version": "1.34.0",
   "devDependencies": {
     "wrangler": "^4.168.0"
-  },
-  "overrides": {
-    "@openbooknetwork/kitap": "0.15.0"
   }
 }

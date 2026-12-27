@@ -25,7 +25,10 @@ for (const name of fs.existsSync(dir) ? fs.readdirSync(dir).filter(n => n.endsWi
     else { console.log(`${name}: does not apply to ${pkg} ${has}`); failed = true; }
     continue;
   }
-  run();
+  // the dry run passed, and the real one can still fail, as on a file that cannot be written: then the package is
+  // half patched, and that must not read as applied
+  const done = run();
+  if (done.status !== 0) { console.log(`${name}: failed on ${pkg} ${has}: ${(done.stderr || done.stdout || '').trim() || `patch ended with ${done.status}`}`); failed = true; continue; }
   console.log(`${name}: applied to ${pkg} ${has}`);
 }
 process.exitCode = failed ? 1 : 0;

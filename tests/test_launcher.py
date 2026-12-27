@@ -6,6 +6,7 @@ agent that ends leaves a line in the costs file. No test here starts a process o
 import asyncio
 from collections import Counter
 import json
+import os
 import re
 from datetime import UTC, datetime
 from pathlib import Path
@@ -874,3 +875,609 @@ def test_the_report_gives_what_the_second_ask_said_of_a_task_still_held(local, c
     assert asyncio.run(one.round()) is False
     assert "waits: place-images is FAILED and cannot run yet: it waits for audit-maps-7 (BLOCKED)" in (
         capsys.readouterr().out)
+
+
+# The workflow `translation` ------------------------------------------------------------------------------------------
+# What the launcher holds of the stop (lisan): when the day's budget is used up nothing starts, and nothing takes the
+# work over. lisan's own tests hold the gates and `before_agents`; these hold that the launcher makes the calls.
+
+from lisan import doors, launch  # noqa: E402
+from lisan.budget import CardError  # noqa: E402
+from lisan.cloudflare import TOKEN_VARIABLE  # noqa: E402
+
+from story.translation import GlossaryEntries, StoryPages  # noqa: E402
+
+TR = [
+    {"key": "read-budget-1", "groups": ["overseer"], "agent_name": "overseer"},
+    {"key": "translate-pages-cloudflare-1", "groups": ["overseer"], "agent_name": "overseer", "parameters": {"lang": "tr"}},
+    {"key": "translate-strings-claude-1", "groups": ["translator"], "agent_name": "translator-tr", "parameters": {"lang": "tr"}},
+    {"key": "review-translation-1", "groups": ["translation-reviewer"], "agent_name": "translation-reviewer-tr",
+     "parameters": {"lang": "tr"}},
+]
+UNDRAFTED = {"status": "FAILED", "signal_message": None}
+STRINGS = asked("the strings of tr lack 2 things", task="translate-strings-claude")
+REVIEW = asked("1 producer to review", task="review")
+USED_UP = "the run is stopped: nothing starts: today's neuron budget is used up: 9,990 of 10,000 used"
+
+
+def typed(**given):
+    """What a person typed for a translation, as argparse gives it."""
+    return SimpleNamespace(**{"story": "a-story", "session": None, "source": "cloudflare", "languages": ["tr", "de"],
+                              "into_stamped": False, "spend_up_to": None, **given})
+
+
+def a_translation(checks, stops, roster=TR, monkeypatch=None, source="cloudflare", **options):
+    """A launcher of a translation whose Winslow is scripted as `a_winslow` scripts it, and whose question before
+    agents is answered from `stops` in turn, the last of them from then on. `asked_at` holds, for each time the
+    question was asked, how many checks had been made by then."""
+    card = SimpleNamespace(fault=None)
+    one = a_winslow(checks, roster, translation=SimpleNamespace(source=source, languages=["tr"], card=card),
+                    **options)
+    one.asked_at, one.given = [], []
+
+    def before_agents(root, story, source, languages, **more):
+        one.asked_at.append(len(one.seen))
+        one.given.append((Path(root), story, source, list(languages), more))
+        return stops[min(len(one.asked_at) - 1, len(stops) - 1)]
+
+    monkeypatch.setattr(launcher.launch, "before_agents", before_agents)
+    return one
+
+
+def started(local):
+    return [cmd[cmd.index("--agent") + 1] for cmd in local.started]
+
+
+def test_a_translation_is_started_with_its_three_options_always(local):
+    run = SimpleNamespace(source="cloudflare", languages=["tr", "de"], into_stamped=False)
+    # all three, the one left at its default too: a manifest that lacks one cannot be held against a later run
+    assert launcher.start_values("translation", "a-story", None, run) == {
+        "story": "a-story", "source": "cloudflare", "languages": ["tr", "de"], "into_stamped": False}
+    assert launcher.start_values("build", "a-story", "later", run) == {"story": "a-story", "images": "later"}
+    assert launcher.start_values("glossary", "a-story") == {"story": "a-story"}
+    # the chains of a glossary are typed for each new session, and given in one order
+    assert launcher.start_values("glossary", "a-story", kinds=["people", "terms"]) == {
+        "story": "a-story", "kinds": ["terms", "people"]}
+    assert launcher.start_values("build", "a-story", kinds=["people"]) == {"story": "a-story"}
+
+
+def test_a_glossary_with_no_kinds_or_with_people_and_no_list_of_names_is_refused(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    assert launcher.kinds_refused("glossary", "a-story", None) == launcher.NO_KINDS
+    assert launcher.kinds_refused("glossary", "a-story", ["terms"]) is None
+    assert launcher.kinds_refused("glossary", "a-story", ["terms", "people"]) == launcher.NO_NAMES
+    (tmp_path / "content" / "a-story" / ".plan").mkdir(parents=True)
+    (tmp_path / "content" / "a-story" / ".plan" / "names.yaml").write_text("people: []\n")
+    assert launcher.kinds_refused("glossary", "a-story", ["people"]) is None
+    # a session that runs already holds its chains, and no other workflow has any
+    assert launcher.kinds_refused("glossary", "a-story", None, session="s1") is None
+    assert launcher.kinds_refused("build", "a-story", None) is None
+
+
+def test_a_launcher_that_holds_the_token_ends_before_anything(local, monkeypatch):
+    """Every agent inherits the launcher's environment. This holds the launcher's own environment and no more:
+    a launcher started with the variable taken out passes, while the session that started it keeps the token."""
+    with pytest.raises(SystemExit) as end:
+        launcher.translation_of(typed(), {TOKEN_VARIABLE: "FAKE-TOKEN"}, "a-story")
+    assert str(end.value) == launch.TOKEN_IN_SHELL and "FAKE-TOKEN" not in str(end.value)
+    # through main: no connection is made, so no session, no task and no agent is started
+    monkeypatch.setenv(TOKEN_VARIABLE, "FAKE-TOKEN")
+    monkeypatch.setattr(launcher, "branch", lambda: "a-story")
+    monkeypatch.setattr(launcher, "streamable_http_client", lambda url: pytest.fail("the launcher connected"))
+    monkeypatch.setattr("sys.argv", ["launcher.py", "translation", "a-story", "--source", "cloudflare",
+                                     "--languages", "tr"])
+    with pytest.raises(SystemExit) as end:
+        asyncio.run(launcher.main())
+    assert str(end.value) == launch.TOKEN_IN_SHELL
+
+
+def test_a_translation_ends_on_main_and_without_its_source_or_languages(local):
+    with pytest.raises(SystemExit) as end:
+        launcher.translation_of(typed(), SHELL, "main")
+    assert str(end.value) == launch.ON_MAIN
+    for lacking in ({"source": None}, {"languages": None}):
+        with pytest.raises(SystemExit) as end:
+            launcher.translation_of(typed(**lacking), SHELL, "a-story")
+        assert "typed for each run" in str(end.value)
+    with pytest.raises(SystemExit) as end:
+        launcher.translation_of(typed(spend_up_to="lots"), SHELL, "a-story")
+    assert "a whole number above 0" in str(end.value)
+    assert launcher.translation_of(typed(spend_up_to="12000"), SHELL, "a-story").card.limit == 12000
+
+
+@pytest.mark.parametrize("held, given, word", [
+    ({"source": "cloudflare", "languages": ["tr", "de"], "into_stamped": False}, {"source": "claude"}, "source"),
+    ({"source": "cloudflare", "languages": ["tr", "de"], "into_stamped": False}, {"languages": ["tr"]}, "languages"),
+    # an option the manifest does not hold stands at its default there
+    ({"source": "cloudflare", "languages": ["tr", "de"]}, {"into_stamped": True}, "into_stamped"),
+])
+def test_an_option_typed_differently_from_the_sessions_ends_the_launcher(local, held, given, word):
+    file = local.path / "state" / "open" / "s-9" / "manifest.json"
+    file.parent.mkdir(parents=True)
+    file.write_text(json.dumps({"workflow_class": "translation", "workflow_values": {"story": "a-story", **held}}))
+    assert launcher.translation_of(typed(session="s-9"), SHELL, "a-story").source == "cloudflare"
+    with pytest.raises(SystemExit) as end:
+        launcher.translation_of(typed(session="s-9", **given), SHELL, "a-story")
+    assert str(end.value).startswith(f"{word} was typed as") and "nothing is started" in str(end.value)
+
+
+def test_the_card_is_named_as_the_server_looks_for_it_and_a_server_of_another_folder_ends_the_run(
+        local, tmp_path, monkeypatch):
+    """A task of the server looks for the run card under the story and the server's own folder. So the launcher
+    names its card by its own folder, and ends where the server that holds the session runs in another one: a
+    card under another name would be read by nobody, and a limit typed for the run would hold for nothing."""
+    here, elsewhere = tmp_path / "book", tmp_path / "other"
+    here.mkdir(), elsewhere.mkdir()
+    monkeypatch.chdir(here)
+    run = launcher.translation_of(typed(), SHELL, "a-story")
+    assert run.card.name == doors.card_name(Path.cwd(), "a-story") == doors.card_name(here, "a-story")
+    assert run.card.name != doors.card_name(elsewhere, "a-story")
+    # a session taken up whose manifest this folder does not hold: the server runs elsewhere
+    with pytest.raises(SystemExit) as end:
+        launcher.translation_of(typed(session="s-of-another-folder"), SHELL, "a-story")
+    assert "the Winslow server runs from another folder" in str(end.value)
+
+
+class Server:
+    """A Winslow that starts a session and answers one round with nothing to do. `manifest` writes the session's
+    manifest, as a server of this folder does."""
+
+    def __init__(self, local, manifest=True, outcomes=None):
+        self.local, self.manifest, self.values, self.outcomes = local, manifest, None, outcomes or {}
+
+    def client(self):
+        server = self
+
+        class Client:
+            def __init__(self, *streams):
+                pass
+
+            async def __aenter__(self):
+                return self
+
+            async def __aexit__(self, *error):
+                return False
+
+            async def initialize(self):
+                pass
+
+            async def list_tools(self):
+                return SimpleNamespace(tools=[SimpleNamespace(name="runnability")])
+
+            async def call_tool(self, name, values):
+                if name == "start_session":
+                    server.values = values["values"]
+                    if server.manifest:
+                        manifest(server.local.path, "s-new", "translation", "a-story", "translation-a-story-1")
+                    answer = {"session": {"session_id": "s-new"}}
+                elif name == "roster":
+                    return SimpleNamespace(content=[SimpleNamespace(text=json.dumps(
+                        {"key": key, "groups": ["overseer"], "agent_name": "overseer"})) for key in server.outcomes])
+                else:
+                    answer = {"batch_uuid": "b"} if name != "batch" else {"status": "FINISHED",
+                                                                         "tasks": server.outcomes}
+                return SimpleNamespace(content=[SimpleNamespace(text=json.dumps(answer))])
+
+        class Streams(Client):
+            async def __aenter__(self):
+                return None, None
+
+        return Streams, Client
+
+
+def run_main(monkeypatch, local, server, *more):
+    """Runs the launcher's `main` for a translation against a stand-in server, with its cards on tmp_path."""
+    streams, client = server.client()
+    cards, real = [], launch.Card
+
+    def card(root, story, limit):
+        cards.append(real(root, story, limit, dir=local.path / "ledger"))
+        return cards[-1]
+
+    monkeypatch.delenv(TOKEN_VARIABLE, raising=False)
+    monkeypatch.setattr(launcher.launch, "Card", card)
+    monkeypatch.setattr(launcher, "branch", lambda: "a-story")
+    monkeypatch.setattr(launcher, "streamable_http_client", streams)
+    monkeypatch.setattr(launcher, "ClientSession", client)
+    monkeypatch.setattr(launcher.launch, "before_agents", lambda *a, **k: None)
+    monkeypatch.setattr("sys.argv", ["launcher.py", "translation", "a-story", "--source", "cloudflare",
+                                     "--languages", "tr", "de", *more])
+    return cards
+
+
+def test_the_run_card_lives_for_the_run_and_ends_with_it(local, monkeypatch, capsys):
+    server = Server(local, outcomes={"read-budget-1": PASSED})
+    cards = run_main(monkeypatch, local, server, "--spend-up-to", "12000")
+    seen = []
+    file = local.path / "ledger" / "runs" / f"{doors.card_name(Path.cwd(), 'a-story')}.json"
+    original = launcher.Launcher.round
+
+    async def round(self):
+        seen.append(json.loads(file.read_text()))
+        return await original(self)
+
+    monkeypatch.setattr(launcher.Launcher, "round", round)
+    asyncio.run(launcher.main())
+    assert server.values == {"story": "a-story", "source": "cloudflare", "languages": ["tr", "de"],
+                             "into_stamped": False}
+    assert seen[0]["limit"] == 12000 and seen[0]["pid"] == os.getpid()
+    assert cards[0]._thread is not None, "the card is kept on a timer of its own, not once a round"
+    assert not file.exists(), "the limit ends with the run that typed it"
+
+
+def test_the_card_is_removed_when_the_run_ends_on_an_error(local, monkeypatch):
+    server = Server(local, outcomes={"read-budget-1": PASSED})
+    run_main(monkeypatch, local, server)
+    file = local.path / "ledger" / "runs" / f"{doors.card_name(Path.cwd(), 'a-story')}.json"
+
+    async def round(self):
+        assert file.exists()
+        raise RuntimeError("a round broke")
+
+    monkeypatch.setattr(launcher.Launcher, "round", round)
+    with pytest.raises(BaseException):  # noqa: B017, PT011 - whatever form the error leaves in
+        asyncio.run(launcher.main())
+    assert not file.exists()
+
+
+def test_a_session_of_a_server_in_another_folder_ends_the_launcher(local, monkeypatch):
+    server = Server(local, manifest=False)
+    run_main(monkeypatch, local, server)
+    monkeypatch.setattr(launcher.Launcher, "round", lambda self: pytest.fail("a round was made"))
+    with pytest.raises(SystemExit) as end:
+        asyncio.run(launcher.main())
+    assert "s-new has no manifest in this folder" in str(end.value)
+
+
+def test_a_card_that_is_no_longer_the_launchers_ends_the_run(local, monkeypatch, capsys):
+    """lisan's question gives the card's fault back as its line: the launcher ends on it as on any stop."""
+    one = a_translation([{"translate-strings-claude-1": STRINGS}], [None], monkeypatch=monkeypatch)
+    one.translation.card.fault = "stopped: the run card was changed by another process. This run ends."
+    monkeypatch.setattr(launcher.launch, "before_agents",
+                        lambda root, story, source, languages, card=None, **more: card.fault)
+    assert rounds(one) == [False] and not local.started
+    assert capsys.readouterr().out.strip().split("\n")[-1].startswith("waits: stopped: the run card was changed")
+    assert issubclass(CardError, Exception)
+
+
+def test_after_a_round_that_ran_a_task_agents_start_from_a_new_check(local, monkeypatch):
+    """The draft ran in this round. The check from before its run knows nothing of what it wrote: the agents are
+    started from a check made after it, and lisan is asked after that check, with this book's unit."""
+    before = {"translate-pages-cloudflare-1": UNDRAFTED, "translate-strings-claude-1": BEHIND}
+    after = {"translate-pages-cloudflare-1": PASSED, "translate-strings-claude-1": STRINGS}
+    one = a_translation([before, after], [None], monkeypatch=monkeypatch)
+    assert asyncio.run(one.round()) is True
+    assert one.ran_keys == [["translate-pages-cloudflare-1"]] and one.seen == [0, 1]
+    assert one.asked_at == [2], "lisan is asked after the second check, straight before the start"
+    assert started(local) == ["translator"]
+    root, story, source, languages, more = one.given[0]
+    assert (root, story, source, languages) == (Path.cwd(), "a-story", "cloudflare", ["tr"])
+    # both units: a stop of the glossary's draft holds the agents of the pages too
+    assert more["unit_kinds"] == (StoryPages, GlossaryEntries) and more["card"] is one.translation.card
+
+
+def test_no_agent_starts_after_a_stop_and_the_launcher_ends_with_waits(local, monkeypatch, capsys):
+    """The draft met the stop in this round. Winslow's answer still asks for the translator of a language that
+    is drafted whole: lisan reads the disk and says no, and the launcher ends. It does not only skip the start:
+    a launcher that went on would never end."""
+    before = {"translate-pages-cloudflare-1": UNDRAFTED, "translate-strings-claude-1": STRINGS}
+    one = a_translation([before], [USED_UP], monkeypatch=monkeypatch)
+    assert rounds(one) == [False] and not local.started
+    assert one.ran_keys == [["translate-pages-cloudflare-1"]], "the draft is run once, and no second round runs it again"
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert lines[-1] == f"waits: {USED_UP}"
+    assert "FAILED translate-pages-cloudflare-1: None" in lines
+
+
+def test_the_launcher_names_each_entry_a_translation_held_back_before_its_last_line(local, monkeypatch, capsys):
+    """An entry whose term was not found is not translated, and the site shows it in English. The launcher
+    says so itself at each of its ends, a stop and an end with nothing left: the last line stays the one the
+    overseer's notes bind."""
+    held = "held back in tr: corvus: its term is unsourced in i18n/terms/tr.yaml: the site shows this entry in English"
+    monkeypatch.setattr(launcher, "held_entries", lambda root, story, languages: [held] if languages == ["tr"] else [])
+    before = {"translate-pages-cloudflare-1": UNDRAFTED, "translate-strings-claude-1": STRINGS}
+    one = a_translation([before], [USED_UP], monkeypatch=monkeypatch)
+    assert rounds(one) == [False]
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert held in lines and lines[-1] == f"waits: {USED_UP}" and lines.index(held) < lines.index(
+        next(line for line in lines if line.startswith("done:")))
+    done = a_translation([{"read-budget-1": PASSED}], [None], monkeypatch=monkeypatch)
+    assert rounds(done) == [False]
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert held in lines and lines[-1].startswith("done:"), "the last line of an ending is its verdict"
+    # no other workflow reads a glossary's terms
+    other = a_winslow([{"slice-brief": PASSED}], OWN)
+    assert rounds(other) == [False] and held not in capsys.readouterr().out
+
+
+def test_a_stop_lets_an_agent_at_work_end_and_starts_none(local, monkeypatch, capsys):
+    asking = {"translate-pages-cloudflare-1": PASSED, "translate-strings-claude-1": STRINGS, "review-translation-1": BEHIND}
+    one = a_translation([asking], [None, USED_UP], monkeypatch=monkeypatch)
+    assert asyncio.run(one.round()) is True and started(local) == ["translator"]
+    # the stop comes while the translator works: the launcher waits for it, so its cost is written, and starts none
+    assert asyncio.run(one.round()) is True and asyncio.run(one.round()) is True
+    assert capsys.readouterr().out.count("1 agents at work end their work first") == 1
+    one.agents["translator-tr"].process.returncode = 0
+    assert asyncio.run(one.round()) is False and started(local) == ["translator"]
+    assert capsys.readouterr().out.strip().split("\n")[-1] == f"waits: {USED_UP}"
+    assert [line["agent"] for line in costs(local)] == ["translator-tr"]
+
+
+def test_the_last_look_asks_before_it_goes_on(local, monkeypatch, capsys):
+    """The last look can find an ask that leads back to a round. It asks lisan too, and ends on a stop."""
+    quiet = {"translate-pages-cloudflare-1": PASSED, "translate-strings-claude-1": BEHIND}
+    asking = {"translate-pages-cloudflare-1": PASSED, "translate-strings-claude-1": STRINGS}
+    one = a_translation([quiet, asking], [None, USED_UP], monkeypatch=monkeypatch)
+    assert rounds(one) == [False] and not local.started and one.seen == [0, 1]
+    assert capsys.readouterr().out.strip().split("\n")[-1] == f"waits: {USED_UP}"
+
+
+def test_a_translation_with_an_agent_as_its_source_asks_too_and_goes_on(local, monkeypatch):
+    one = a_translation([{"translate-strings-claude-1": STRINGS}], [None], monkeypatch=monkeypatch, source="claude")
+    assert asyncio.run(one.round()) is True and started(local) == ["translator"]
+    assert one.given[0][2] == "claude"
+
+
+def test_a_run_that_is_refused_ends_with_a_line_that_starts_with_waits(local, monkeypatch, capsys):
+    """A refused run leaves every task BLOCKED and none FAILED. The overseer's notes bind it by the word."""
+    refused = {"status": "BLOCKED", "signal_message": "tr has stamps"}
+    one = a_translation([{key: refused for key in ("read-budget-1", "translate-pages-cloudflare-1")}], [None],
+                        monkeypatch=monkeypatch)
+    assert rounds(one) == [False]
+    last = capsys.readouterr().out.strip().split("\n")[-1]
+    assert last.startswith("waits: 2 tasks of the translation are not completed") and "tr has stamps" in last
+    # and a translation that is whole says no such line
+    done = a_translation([{"read-budget-1": PASSED, "translate-pages-cloudflare-1": {"status": "COMPLETED_PREVIOUSLY"}}], [None],
+                         monkeypatch=monkeypatch)
+    assert rounds(done) == [False]
+    assert "waits:" not in capsys.readouterr().out
+    # a workflow that is no translation says the word too, in its own line: the last line is always a verdict
+    other = a_winslow([{"edit-story-1": refused}])
+    assert rounds(other) == [False]
+    assert capsys.readouterr().out.strip().split("\n")[-1] == (
+        "waits: 1 tasks are BLOCKED, and nothing is started for them: the first is edit-story-1: tr has stamps")
+
+
+def test_no_reviewer_starts_while_the_translator_of_its_language_is_at_work(local, monkeypatch):
+    """The translator's task is complete once its files stand, and its agent still runs its last checks."""
+    both = {"translate-strings-claude-1": STRINGS, "review-translation-1": REVIEW}
+    one = a_translation([both, {"translate-strings-claude-1": PASSED, "review-translation-1": REVIEW}], [None],
+                        monkeypatch=monkeypatch)
+    assert asyncio.run(one.round()) is True and started(local) == ["translator"]
+    assert asyncio.run(one.round()) is True and started(local) == ["translator"]
+    assert one.tried["translation-reviewer-tr"] == 0, "a round that waits counts nothing against the reviewer"
+    one.agents["translator-tr"].process.returncode = 0
+    # the round in which the translator ends starts nothing for it; the next one starts the reviewer
+    asyncio.run(one.round())
+    assert asyncio.run(one.round()) is True and started(local) == ["translator", "translation-reviewer"]
+    # one that another launcher started holds the reviewer too
+    one = a_translation([{"review-translation-1": REVIEW}], [None], monkeypatch=monkeypatch)
+    local.ps = "claude -p story: a-story\\012winslow session: s-1\\012agent name: translator-tr\\012\\012Read\n"
+    assert asyncio.run(one.round()) is True and started(local) == ["translator", "translation-reviewer"]
+
+
+GLOSSARY = [
+    {"key": "review-translation-1", "groups": ["translation-reviewer"], "agent_name": "translation-reviewer-tr",
+     "parameters": {"lang": "tr"}},
+    {"key": "finish-entries-claude-1", "groups": ["glossary-translator"], "agent_name": "glossary-translator-tr",
+     "parameters": {"lang": "tr"}},
+    {"key": "review-entries-translation-1", "groups": ["glossary-translation-reviewer"],
+     "agent_name": "glossary-translation-reviewer-tr", "parameters": {"lang": "tr"}},
+]
+
+
+def test_one_agent_at_a_time_writes_the_page_texts_of_a_language(local, monkeypatch):
+    """The glossary's translator lays a link into a page's text, the file the reviewer of the pages fixes. Each
+    of the two is asked at once; the second starts when the first has ended, and the glossary's reviewer after
+    its translator."""
+    entries = asked("the entries of tr lack 2 things", task="finish-entries-claude")
+    asks = {"review-translation-1": REVIEW, "finish-entries-claude-1": entries,
+            "review-entries-translation-1": REVIEW}
+    one = a_translation([asks], [None], roster=GLOSSARY, monkeypatch=monkeypatch)
+    assert asyncio.run(one.round()) is True and started(local) == ["translation-reviewer"]
+    assert asyncio.run(one.round()) is True and started(local) == ["translation-reviewer"]
+    assert one.tried["glossary-translator-tr"] == 0, "a round that waits counts nothing against the agent"
+    one.agents["translation-reviewer-tr"].process.returncode = 0
+    asyncio.run(one.round())
+    asyncio.run(one.round())
+    assert started(local) == ["translation-reviewer", "glossary-translator"]
+    # the glossary's reviewer waits for its translator, as the reviewer of the pages does
+    assert one.waits_for_its_translator("glossary-translation-reviewer-tr")
+    assert one.waits_for_its_translator("translation-reviewer-tr")
+    # an agent of another language waits for none of them, and no other workflow has the rule
+    assert not one.waits_for_its_translator("glossary-translator-de")
+    # The translator of the pages writes the same page files: it waits for the glossary's two agents, and never
+    # for its own reviewer, which Winslow holds while a failure of the translator is open.
+    assert one.waits_for_its_translator("translator-tr"), "the glossary's translator is at work in the pages"
+    one.agents = {"translation-reviewer-tr": one.agents["glossary-translator-tr"]}
+    assert not one.waits_for_its_translator("translator-tr")
+    one.agents = {"glossary-translation-reviewer-tr": one.agents["translation-reviewer-tr"]}
+    assert one.waits_for_its_translator("translator-tr") and not one.waits_for_its_translator("translator-de")
+    other = a_winslow([{}])
+    other.agents = dict(one.agents)
+    assert not other.waits_for_its_translator("glossary-translation-reviewer-tr")
+
+
+def test_the_finder_of_a_glossarys_terms_is_started_as_any_agent_of_the_run_and_not_after_a_stop(local, monkeypatch):
+    """The task `find-entry-terms` asks, and the launcher starts its agent by the task's group. It writes the
+    terms file alone, no page: so it waits for none of the four that write a language's pages. After a stop it
+    is not started, as nothing is."""
+    roster = [*GLOSSARY, {"key": "find-entry-terms-1", "groups": ["glossary-name-finder"],
+                          "agent_name": "glossary-name-finder-tr", "parameters": {"lang": "tr"}}]
+    terms = asked("the terms of tr lack 2 things", task="find-entry-terms")
+    asks = {"review-translation-1": REVIEW, "find-entry-terms-1": terms}
+    one = a_translation([asks], [None], roster=roster, monkeypatch=monkeypatch)
+    assert asyncio.run(one.round()) is True
+    assert sorted(started(local)) == ["glossary-name-finder", "translation-reviewer"]
+    assert not one.waits_for_its_translator("glossary-name-finder-tr")
+    assert launcher.front_matter("glossary-name-finder")["model"] == "opus"
+    local.started.clear()
+    stopped = a_translation([asks], [USED_UP], roster=roster, monkeypatch=monkeypatch)
+    assert asyncio.run(stopped.round()) is False and started(local) == []
+
+
+def test_a_gate_that_raised_holds_a_task_of_a_translation(local, monkeypatch, capsys):
+    """A run of the draft pays a model. A gate that could not answer has not said the day has room for it."""
+    raised = {**FREE, "constraints": [{"name": "RoomForNextText", "passed": None, "error": "OSError: no ledger"}],
+              "can_run": {"name": "can_run", "passed": None}}
+    assert launcher.held(raised) is None
+    assert launcher.held(raised, strict=True) == "its gate RoomForNextText could not be asked: OSError: no ledger"
+    one = a_translation([{"translate-pages-cloudflare-1": UNDRAFTED}], [None], monkeypatch=monkeypatch,
+                        answers=[{"translate-pages-cloudflare-1": raised}])
+    assert rounds(one) == [False] and one.ran_keys == []
+    assert "waits: translate-pages-cloudflare-1 is FAILED and cannot run yet: its gate RoomForNextText could not be asked" in \
+        capsys.readouterr().out
+    # any other workflow runs such a task, as before: its run says what is wrong
+    other = a_winslow([UNSAID], OWN, answers=[{"slice-brief": raised}])
+    asyncio.run(other.round())
+    assert other.ran_keys == [["slice-brief"]]
+
+
+def test_no_agent_is_given_the_token(local, monkeypatch):
+    given = {}
+
+    def popen(cmd, **options):
+        given.update(options["env"])
+        return Process()
+
+    monkeypatch.setenv(TOKEN_VARIABLE, "FAKE-TOKEN")
+    monkeypatch.setenv("SOME_OTHER", "kept")
+    monkeypatch.setattr(launcher.subprocess, "Popen", popen)
+    # in any workflow: the build's agents have no use for it either
+    asyncio.run(a_launcher().round())
+    assert TOKEN_VARIABLE not in given and "FAKE-TOKEN" not in given.values()
+    assert given["SOME_OTHER"] == "kept" and given["WINSLOW_PORT"] == str(launcher.PORT)
+
+
+# What the review of phase 2b found ------------------------------------------------------------------------------
+
+def main_with(monkeypatch, *argv):
+    """The launcher's `main` with these words typed, and no server: a test of a line that ends it before any
+    connection."""
+    monkeypatch.delenv(TOKEN_VARIABLE, raising=False)
+    monkeypatch.setattr(launcher, "branch", lambda: "a-story")
+    monkeypatch.setattr(launcher, "streamable_http_client", lambda url: pytest.fail("the launcher connected"))
+    monkeypatch.setattr("sys.argv", ["launcher.py", *argv])
+    with pytest.raises(SystemExit) as end:
+        asyncio.run(launcher.main())
+    return str(end.value)
+
+
+@pytest.mark.parametrize("held", ["Translation", "translation"])
+def test_a_translations_session_is_not_taken_up_under_another_workflows_word(local, monkeypatch, held):
+    """The word typed decides whether a run is a translation, with its refusals, its question before agents and
+    its strict gates. `launcher.py build <story> --session <a translation's>` would drive the translation's tasks
+    with none of them. Winslow keeps the class's name in the manifest, and a person types the workflow's."""
+    manifest(local.path, "s-9", held, "a-story", "translation-a-story-1")
+    said = main_with(monkeypatch, "build", "a-story", "--session", "s-9")
+    assert said == (f"session s-9 is a session of the workflow {held}, and build was typed: a session is taken up "
+                    "under its own workflow, so nothing is started")
+    assert launcher.not_the_sessions("translation", "a-story", "s-9") is None
+    # the other way round too: a build's session is no translation
+    manifest(local.path, "s-8", "PrePlan", "a-story", "pre-plan-a-story-1")
+    assert launcher.not_the_sessions("pre-plan", "a-story", "s-8") is None
+    assert launcher.not_the_sessions("pre_plan", "a-story", "s-8") is None
+    assert "the workflow PrePlan, and translation was typed" in launcher.not_the_sessions(
+        "translation", "a-story", "s-8")
+
+
+def test_a_session_is_not_taken_up_under_another_story(local, monkeypatch):
+    """The story typed is the one whose disk the launcher reads before it starts agents, and whose name the run
+    card has."""
+    manifest(local.path, "s-9", "Translation", "a-story", "translation-a-story-1")
+    said = main_with(monkeypatch, "translation", "another-story", "--session", "s-9", "--source", "cloudflare",
+                     "--languages", "tr")
+    assert said == ("session s-9 is a session of the story a-story, and another-story was typed: a session is "
+                    "taken up under its own story, so nothing is started")
+    # a session this folder has no manifest of is the translation's own line, as before
+    assert launcher.not_the_sessions("build", "a-story", "s-of-another-folder") is None
+    assert "has no manifest in this folder" in main_with(
+        monkeypatch, "translation", "a-story", "--session", "s-of-another-folder", "--source", "cloudflare",
+        "--languages", "tr")
+
+
+def test_an_option_of_a_translation_is_said_to_be_left_out_for_another_workflow(local, monkeypatch, capsys):
+    """As `--images` is for a workflow that is no build: taken in silence, a person would think it held."""
+    async def no_rounds(args, translation=None):
+        assert translation is None
+
+    monkeypatch.setattr(launcher, "rounds", no_rounds)
+    monkeypatch.setattr("sys.argv", ["launcher.py", "build", "a-story", "--source", "cloudflare", "--languages", "tr",
+                                     "--spend-up-to", "12000"])
+    asyncio.run(launcher.main())
+    assert capsys.readouterr().out.strip() == ("--source, --languages, --spend-up-to are left out: only the "
+                                               "workflow `translation` has such an option")
+    monkeypatch.setattr("sys.argv", ["launcher.py", "build", "a-story"])
+    asyncio.run(launcher.main())
+    assert capsys.readouterr().out == ""
+
+
+def test_a_story_whose_names_are_not_known_starts_no_name_finder(local, monkeypatch, capsys):
+    """The task of such a story's name finder is blocked with the unit's line (tests/test_translation.py), and
+    a blocked task starts nobody: the launcher ends with the line."""
+    roster = [{"key": "find-name-forms-1", "groups": ["name-finder"], "agent_name": "name-finder-tr",
+               "parameters": {"lang": "tr"}}]
+    blocked = {"status": "BLOCKED", "signal_message": "the story has no .plan/names.yaml that can be read"}
+    one = a_translation([{"find-name-forms-1": blocked}], [None], roster=roster, monkeypatch=monkeypatch)
+    assert rounds(one) == [False] and not local.started
+    last = capsys.readouterr().out.strip().split("\n")[-1]
+    assert last.startswith("waits: 1 tasks of the translation are not completed") and "names.yaml" in last
+
+
+def test_the_last_line_of_each_ending_is_its_verdict(local, monkeypatch, capsys):
+    """Whatever else a launcher says at its end, an entry that was held back or a translation that was taken
+    away, the last line is the verdict: `done:`, `waits:` or `stuck:`. The overseer's notes and every script
+    that reads the end of the output bind that line."""
+    retired = "retired in ja: content/shared/glossary/x/text/ja.md: the English of `x` was written again."
+    held = "held back in tr: corvus: its term is unsourced in i18n/terms/tr.yaml: the site shows this entry in English"
+    monkeypatch.setattr(launcher.retire, "unsaid", lambda root: [retired])
+    monkeypatch.setattr(launcher, "held_entries", lambda root, story, languages: [held])
+
+    def ended(run):
+        assert rounds(run) == [False]
+        lines = capsys.readouterr().out.strip().split("\n")
+        assert retired in lines
+        return lines
+
+    # a workflow that is no translation, with nothing left
+    one = a_winslow([{"slice-brief": PASSED}], OWN)
+    lines = ended(one)
+    assert lines[-1].startswith("done:") and held not in lines
+    # a translation with nothing left, and one that stops
+    lines = ended(a_translation([{"read-budget-1": PASSED}], [None], monkeypatch=monkeypatch))
+    assert lines[-1].startswith("done:") and held in lines
+    before = {"translate-pages-cloudflare-1": UNDRAFTED, "translate-strings-claude-1": STRINGS}
+    lines = ended(a_translation([before], [USED_UP], monkeypatch=monkeypatch))
+    assert lines[-1] == f"waits: {USED_UP}" and held in lines
+    assert lines.index(retired) < lines.index(next(line for line in lines if line.startswith("done:")))
+    # a workflow that is no translation, with a task that is BLOCKED and none FAILED
+    blocked = {"status": "BLOCKED", "signal_message": "the story has no names"}
+    lines = ended(a_winslow([{"slice-brief": blocked}], OWN))
+    assert lines[-1] == ("waits: 1 tasks are BLOCKED, and nothing is started for them: the first is slice-brief: "
+                         "the story has no names")
+    assert lines.index(retired) < lines.index(next(line for line in lines if line.startswith("done:")))
+    # and one in ERROR
+    lines = ended(a_winslow([{"slice-brief": {"status": "ERROR", "signal_message": "it raised"}}], OWN))
+    assert lines[-1] == "stuck: slice-brief in ERROR: a person looks at each"
+    # the session gives no answer for a task, or no roster at all: what was retired first, the verdict last
+    lines = ended(a_winslow([UNSAID], OWN, answers=[{"slice-brief": None}]))
+    assert lines[-1].startswith("ended: session ") and "does not say whether slice-brief can run" in lines[-1]
+    gone = a_launcher(roster=[{"error": "session s-1\nis not open"}])
+    assert asyncio.run(gone.round()) is False
+    lines = capsys.readouterr().out.strip().split("\n")
+    assert lines[-1].startswith("ended: session s-1 gives no roster") and lines[-2] == retired
+
+
+# what a launcher's shell holds for a run with Cloudflare as its source: the account's id, made up here
+SHELL = {"CLOUDFLARE_ACCOUNT_ID": "0123456789abcdef0123456789abcdef"}
+
+
+def test_a_translation_with_cloudflare_needs_the_account_in_the_launchers_shell_and_claude_needs_none():
+    """The launcher reads the day's ledger of the account before it starts an agent, so it ends with one line
+    where its shell has no id. A general name does not stand in. With `claude` as the source nothing is asked."""
+    for env in ({}, {"CF_ACCOUNT_ID": "f" * 32}, {"CLOUDFLARE_ACCOUNT_ID": " "}):
+        with pytest.raises(SystemExit, match="CLOUDFLARE_ACCOUNT_ID is not in this shell"):
+            launcher.translation_of(typed(), env, "a-story")
+    with pytest.raises(SystemExit, match="is no id of a Cloudflare account"):
+        launcher.translation_of(typed(), {"CLOUDFLARE_ACCOUNT_ID": "someoneelse"}, "a-story")
+    assert launcher.translation_of(typed(source="claude"), {}, "a-story").source == "claude"

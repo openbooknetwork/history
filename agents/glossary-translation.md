@@ -12,7 +12,9 @@ The shared rules write `kitap <args>`. In this book run `./node_modules/.bin/har
 ## The title
 
 This book keeps `i18n/terms/<lang>.yaml`: the `glossary-name-finder` finds each entry's term in sources of the
-language, before you start. A term the file marks `unsourced`, or does not hold, stops the entry.
+language, in the same run, before you start (the task `find-entry-terms`). A term the file marks `unsourced`,
+or holds with another status than `sourced` or `single`, stops the entry: the workflow holds such an entry
+back, and your signal names it under `held_back`.
 
 A person, a place or a state that an entry names takes its form from `i18n/names/<lang>.yaml`, as in a page's text.
 

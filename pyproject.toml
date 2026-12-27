@@ -6,6 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
     "winslow[mcp]>=0.14.0",
     "sozluk",
+    "lisan",
     "pyyaml>=6",
     "requests>=2.34.2",
     "pypdf>=7.2.0",
@@ -20,8 +21,9 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-# The glossary's tasks, which every book shares.
-sozluk = { git = "https://github.com/openbooknetwork/sozluk", tag = "v0.1.1" }
+# The glossary's tasks and the translation's tasks, which every book shares. Each names a tag.
+sozluk = { git = "https://github.com/openbooknetwork/sozluk", tag = "v0.2.0" }
+lisan = { git = "https://github.com/openbooknetwork/lisan", tag = "v0.1.0" }
 
 [tool.uv]
 # cryptography 46 and later ship no build for Intel Macs, and a build from source needs OpenSSL's headers.

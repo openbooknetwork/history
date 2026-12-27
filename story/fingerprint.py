@@ -7,6 +7,10 @@
     uv run python -m story.fingerprint <story> zones
     uv run python -m story.fingerprint <story> entries
     uv run python -m story.fingerprint <story> entry-images
+    uv run python -m story.fingerprint <story> people
+    uv run python -m story.fingerprint <story> people-names
+    uv run python -m story.fingerprint <story> person-entries
+    uv run python -m story.fingerprint <story> person-images
     uv run python -m story.fingerprint <story> page-list <section>
     uv run python -m story.fingerprint <story> claims <section>
     uv run python -m story.fingerprint <story> plan <section>
@@ -24,8 +28,8 @@ then checks the change before it prints (story.selfcheck):
   the change between the two, computed from their snapshots (story.changes.recorded). A change of a text is named
   with the compartment of the reviewer whose folder `--round` is in: `story-fact` for the editor's.
 
-The zones, and the entries of a glossary and their images, have no section, so their change is listed and not
-checked. `--since` without `--round` prints this text.
+The zones, and the work of a glossary (its entries and their images, and its people: the list, the names, the
+entries and their images), have no section, so their change is listed and not checked. `--since` without `--round` prints this text.
 
 The last four kinds are the work of `pre-plan` and `plan`, whose producers declare no type of change. Their reviewer
 writes what the plain form prints as `after`, with no `changes` (agents/reviews.md). They take no `--since`: the
@@ -41,7 +45,7 @@ from .battles import BattlePages
 from .claims import Claims
 from .disk import CONTENT
 from .fullplan import FullPlan
-from .glossary import Entries, EntryImages
+from .glossary import Entries, EntryImages, People, PeopleNames, PersonEntries, PersonImages
 from .imagelist import SectionImages
 from .maps import SectionMaps
 from .pagelists import PageLists
@@ -69,14 +73,17 @@ def fingerprint(story_id, kind, section=None, battle=None):
 
 
 # The kinds of work of the whole story, which have no section.
-WHOLE = {"zones": Zones, "entries": Entries, "entry-images": EntryImages}
+WHOLE = {"zones": Zones, "entries": Entries, "entry-images": EntryImages,
+         "people": People, "people-names": PeopleNames, "person-entries": PersonEntries, "person-images": PersonImages}
 # The kinds of `pre-plan` and `plan`. Their producers declare no type, so their change has no lines to compute.
 UNTYPED = {"page-list", "claims", "plan", "battle-plan"}
 NO_SINCE = ("{kind} takes no --since: its change is not checked here. Run the line without --since and --round, and "
             "write what it prints as `after`, with no `changes` (agents/reviews.md)")
 # The producer of each kind, by its task's name.
 PRODUCERS = {"texts": "write-texts", "maps": "draw-maps", "images": "find-images", "battle": "build-battle",
-             "zones": "draw-zones", "entries": "write-entries", "entry-images": "find-entry-images"}
+             "zones": "draw-zones", "entries": "write-entries", "entry-images": "find-entry-images",
+             "people": "pick-people", "people-names": "name-people", "person-entries": "write-people",
+             "person-images": "find-person-images"}
 UNKNOWN = "  not known: a snapshot is missing"
 NOT_CHECKED = "not checked: put these right and run again"
 

@@ -23,6 +23,7 @@ one. Battles, maps, zones and images keep the four plain names.
 import hashlib
 import json
 import os
+import threading
 import re
 import time
 from pathlib import Path
@@ -41,7 +42,10 @@ TEXT_TYPES = ("section-fact", "section-wording", "story-fact", "story-wording", 
 DECLARED = {"write-texts": TEXT_TYPES, "find-images": ("fact", "wording"), "draw-maps": ALL,
             "build-battle": ALL, "draw-zones": ("fact", "geometry"),
             # the glossary of a finished story: its entries with the words bound to them, and the entries' images
-            "write-entries": ("fact", "wording"), "find-entry-images": ("fact", "wording")}
+            "write-entries": ("fact", "wording"), "find-entry-images": ("fact", "wording"),
+            # and its people: the list, the names, the entries with the names bound to them, and their images
+            "pick-people": ("fact", "wording"), "name-people": ("fact", "wording"),
+            "write-people": ("fact", "wording"), "find-person-images": ("fact", "wording")}
 # The compartment of each reviewer that may change a text, by its task's name. A reviewer with no entry, such as
 # `check-images` or an auditor of maps or battles, names its changes plain.
 COMPARTMENT = {"check-texts": "section", "review-texts": "section", "edit-story": "story", "read-story": "story",
@@ -100,7 +104,9 @@ def save(fingerprint, parts, paths):
     contents = {"part": json.dumps(parts, sort_keys=True, ensure_ascii=False, default=str),
                 **{name: value for path in paths for name, value in _read(Path(path))}}
     file.parent.mkdir(parents=True, exist_ok=True)
-    temporary = file.with_name(f"{file.name}.{os.getpid()}.tmp")
+    # a name of its own for each thread: two checks of one round may save the same fingerprint at once, and the
+    # second would find its temporary file gone
+    temporary = file.with_name(f"{file.name}.{os.getpid()}.{threading.get_ident()}.tmp")
     temporary.write_text(json.dumps(contents, ensure_ascii=False, sort_keys=True))
     temporary.replace(file)
 

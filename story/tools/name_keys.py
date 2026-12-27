@@ -31,21 +31,36 @@ def keys(story):
     folder = story_dir(story)
     if folder is None:
         sys.exit(f"no story folder is named {story}")
+    return keys_in(folder)
+
+
+def keys_in(folder):
+    """The same for a story's folder, for a caller that has found the folder itself (story.translation)."""
     root = str(folder)
     rows = []
     for file in sorted(glob.glob(os.path.join(root, "**", "markers.yaml"), recursive=True)):
-        for own, marker in (yaml.safe_load(open(file, encoding="utf-8")) or {}).items():
+        for own, marker in (parsed(file) or {}).items():
             label = (marker or {}).get("label")
             if isinstance(label, str) and label.strip():
                 rows.append((os.path.join(root, "i18n", "{lang}.yaml"), f"markers.{own}.label", label))
     for file in sorted(glob.glob(os.path.join(root, "shared", "battles", "*", "battle.yaml"))):
-        battle = yaml.safe_load(open(file, encoding="utf-8")) or {}
+        battle = parsed(file) or {}
         for key, party in parties(battle.get("sides")):
             for j, commander in enumerate(party.get("commanders") or []):
                 if isinstance(commander, str):
                     rows.append((os.path.join(os.path.dirname(file), "i18n", "{lang}.yaml"),
                                  f"battle.{key}.commanders.{j}", commander))
     return rows
+
+
+def parsed(file):
+    """A YAML file as it parses. One that does not parse raises a ValueError that names the file: a task of the
+    translation turns that into a line a person can act on, where a YAML error would end the task as ERROR."""
+    try:
+        with open(file, encoding="utf-8") as text:
+            return yaml.safe_load(text)
+    except yaml.YAMLError as error:
+        raise ValueError(f"{file} cannot be read as YAML: {' '.join(str(error).split())[:200]}") from None
 
 
 def held(file):

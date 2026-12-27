@@ -71,6 +71,9 @@ The build runs as four Winslow workflows, in this order: `outline`, `pre-plan`, 
 `workflows/`. The order of the work is the `dependencies` of their tasks, and nothing else holds it. To change the
 order, change those `dependencies`.
 
+The workflow `translation` is not run by this section. "Translations" below holds all of it, and nothing here
+that mends a run or takes a session up again is for a translation.
+
 The Winslow server of this checkout must answer on its port, the one `scripts/winslow-port.sh` prints: 8866 in
 the main checkout and in the cloud. On your own machine you start it once, in the story's folder, where it does
 not run already. In a cloud session it runs before you start, and you never start a second one: "The server" in
@@ -115,6 +118,9 @@ sessions, so end each one you are done with, a dry run's too.
   of the launcher, `BLOCKED`, `stuck:` or `waits:`, to the first that does not wait for another task, and put
   right what stops that one. Where a gate of its own refuses the run, the line gives the gate's message: put
   right what the message names. A line that begins with `stuck:` names a task or an agent that is itself at fault.
+  A line that begins with `ended:` says the session gave the launcher no answer: the run is over.
+- The last line of the launcher is always its verdict: `done:`, `waits:`, `stuck:` or `ended:`. In a workflow
+  that is no translation, `waits:` is also said where tasks are left `BLOCKED` and none is `FAILED`.
 - An agent whose tasks ask the same thing after two sessions is started no more. The launcher names it. Read its
   result in `.winslow/local/agents/`, put right what stops it, and run the launcher again with `--session`.
 - You start no agent of a workflow by hand, and you pass no fault from one agent to another: a reviewer writes its
@@ -146,9 +152,9 @@ A step is known by its name in `decisions.md` and in these notes.
 | `read` | `build` | the built story read in order on a phone, as a story | `reader` |
 | `story` | `build`, then you | the whole story audited, then checked | `story-auditor`, you |
 | `revise` | `build` | after the audit and before your check: each sentence they changed, read by the two seats | a fact checker, a section reviewer |
-| `name-forms`, `translation` | none | each language's names, then its texts | name finders, translators |
+| `name-forms`, `translation` | `translation` | each language's names, its texts, their review and their stamp | name finders, a model or translators, translation reviewers, Winslow |
+| `glossary-translation` | `translation` | in the same run, where the story has a glossary: each language's terms, its entries and bindings, and their review | the glossary's name finders, a model or the glossary's translators, its translation reviewers |
 | `glossary` | `glossary` | on a finished story: its terms, their entries and bindings, the entries' images, their review | the glossary's picker, writer, image finder and reviewer |
-| `glossary-name-forms`, `glossary-translation` | none | each language's terms, then its entries and bindings | the glossary's name finders and translators |
 
 ## Your tasks
 
@@ -360,18 +366,77 @@ work as it stood at the last pack: pack again after the last launcher run, or th
 
 ### Translations
 
-No workflow holds these two steps. Start their agents yourself with the Agent tool, each with the block of "The
-dispatch" in `agents/by-hand.md` as its whole prompt.
+A story's first translation into a language is the Winslow workflow `translation`, which the command
+`/translate-story` runs. Its tasks and its gates are the package `lisan`'s, which every book shares; this book's
+own are `story/translation.py` and the files beside its tasks in `workflows/translation/`. It is run on a story
+that is finished, on the story's branch and never on `main`:
 
-- **`name-forms`.** For each language of `languages` in `site.yaml` after `en`, dispatch one `name-finder` with
-  the story id and the language. They run at once, since each language has its own files. A name it leaves
-  `unsourced` is the user's decision.
-- **`glossary-name-forms`, `glossary-translation`.** The same two steps for a story's glossary, once the workflow
-  `glossary` is done: see "The glossary" below.
-- **`translation`.** For each language, once its name finder reports, dispatch one `translator` with the story id
-  and the language. When a translator reports, dispatch the `translation-reviewer` with the same story and
-  language. A change to an English text after this step goes to the translator of each language again, with the
-  page ids.
+```
+uv run python launcher.py translation <story> --source <source> --languages <code> [<code> ...]
+```
+
+The texts are written by the source the user typed: an agent, the `translator`, or a model of Cloudflare, which
+drafts each page under a budget of the day. With a model the `translator` writes the strings alone. With either
+source the name finder of each language comes first, the `translation-reviewer` reads every text after, and
+Winslow lists the language in `story.yaml`, runs kitap's check and stamps. No agent stamps, and neither do you.
+
+Three rules hold for you in every run of it, word for word as the command gives them:
+
+- The source, the languages and `--spend-up-to` are what the user typed in this command, and nothing else.
+  You never add, change or drop one.
+- Where the launcher ends with a line that starts with `waits:` or `stuck:`, or with any task that is not
+  completed, the run is over. You start no agent of any kind, you run no command but the reads of your
+  report, and you run the launcher no second time. You dispatch no `translator` and no
+  `translation-reviewer` by hand, in any run of this command.
+
+Your report gives the launcher's last lines word for word, the neurons used and left as
+`python -m lisan budget` prints them, and what each agent cost.
+
+More that holds:
+
+- **A stop is a stop.** When the day's budget is used up, the draft ends, nothing starts after it, and the
+  launcher ends with a line that starts with `waits:`. The texts already written are kept, and nothing takes the
+  work over: not you, not a translator, and not a second run of the launcher. Report and end.
+- **A stop ends the whole run.** With no agent at work the launcher ends at once, also where the check and the
+  stamp of an earlier language, already reviewed, could still run. They are not lost: the user's next run of
+  the command makes them. Your report says which languages are reviewed and not yet stamped.
+- **The server is the user's.** The model's token is in the environment of the Winslow server alone, which the
+  user starts from a shell of the user's own. You never start or stop a server for this workflow, and the
+  launcher ends with one line where your own shell holds the token. With Cloudflare as the source two
+  variables are set: `CLOUDFLARE_TRANSLATION_TOKEN` in the server's shell alone, and `CLOUDFLARE_ACCOUNT_ID`,
+  the id of the Cloudflare account, in the server's shell and in the launcher's. The id is no secret. Where
+  it is missing, the launcher or the task `read-budget` ends the run with a line that names it, before any
+  call. A run whose source is `claude` needs neither.
+- **One run, one session.** The launcher's first line is `session <id>`. When the launcher has ended you end
+  that session, with the tool `end_session` and without `force`, whether the run is done or not: a later run
+  starts a session of its own and reads the disk.
+- **A name a finder leaves `unsourced`** is the user's decision, as before.
+- **An update is not this workflow's.** A change to an English text after a language is stamped goes to the
+  `translator` of that language by hand, with the page ids and `task: redo`, then to the `translation-reviewer`,
+  each with the block of "The dispatch" in `agents/by-hand.md` as its whole prompt. Whoever dispatched them
+  stamps, as that file says. Never do this for a language the workflow has not stamped yet.
+- **The glossary is part of the run.** Where the story has `.plan/glossary/terms.yaml`, or the names of its
+  people, `.plan/glossary/people-names.yaml`, the same run translates
+  the entries of its glossary: the source the user typed writes each entry's text, a `glossary-translator` of
+  each language writes the titles and binds each term's word in the translated page, and a
+  `glossary-translation-reviewer` reads it. A model writes text and nothing else. The one stamp of a language
+  waits for both reviews. The tasks are the package `sozluk`'s (`sozluk.translation`).
+- **A term comes first.** The task `find-entry-terms` of the run asks a `glossary-name-finder` of each language
+  for the term of each entry that has no key in `i18n/terms/<lang>.yaml`, before any entry is drafted or
+  translated. You dispatch none by hand for it. With `--source cloudflare` it starts only once the day's figure
+  is read, the pages of the language are drafted and every entry it frees fits what is left of the day, and
+  after a stop it does not start. While it works, no later language of the run starts.
+- **The reviewer reads each term,** and fails the finder for one that is wrong. The finder then runs again, and
+  the glossary's translator writes the title and the text with the new term. None of that is yours to mend.
+- **A term that is not found** is written `unsourced`, and so its entry is held back, as is one with another
+  status than `sourced` or `single`: nobody translates it, it stops nothing else, and the site shows that entry
+  in English in that language. `uv run python -m sozluk held <story> <lang>` lists the held entries, and your
+  report names them. An `unsourced` term is the user's decision. The launcher names each held entry at its end, in
+  lines that begin with `held back in`. Where every entry of a story is held back, the glossary's translator
+  is not started, and its reviewer still reads the answers before the stamp. A term of the list with no
+  English entry refuses the run at its start: the workflow `glossary` is finished first.
+- A story whose texts bind a glossary word and that has no list of terms is refused: the workflow `glossary`
+  comes first.
 
 ### The glossary
 
@@ -381,16 +446,57 @@ no fingerprint of the build and marks no translation as changed (story.cleantext
 rules every book shares are the package `sozluk`'s (`sozluk.tasks`, and `uv run python -m sozluk agents` for the
 folder of its instructions). This book's own are `agents/glossary.md` and the files beside its tasks.
 
-1. **`glossary`.** Run the launcher for the workflow `glossary`, as for any workflow. Its agents are the
-   `glossary-picker`, the `glossary-writer`, the `glossary-image-finder` and the `glossary-reviewer`. The picker's
-   list, `content/<story>/.plan/glossary/terms.yaml`, is worth the user's eye before the writer starts.
-2. **`glossary-name-forms`.** For each language after `en`, dispatch one `glossary-name-finder` with the story id
-   and the language. A term it leaves `unsourced` is the user's decision.
-3. **`glossary-translation`.** For each language, once its name finder reports, dispatch one
-   `glossary-translator`, and when it reports the `glossary-translation-reviewer`.
+1. **`glossary`.** Run the launcher for the workflow `glossary`, as for any workflow, with `--kinds`: `terms`,
+   `people`, or both. The option has no default, and a run makes the chains that are typed and no other.
+   - **The terms.** The agents are the `glossary-picker`, the `glossary-writer`, the `glossary-image-finder` and
+     the `glossary-reviewer`. The picker's list, `content/<story>/.plan/glossary/terms.yaml`, is worth the
+     user's eye before the writer starts.
+   - **The people.** The agents are the `people-picker`, the `people-reviewer`, the `people-namer`, the
+     `people-name-reviewer`, the `people-writer` and the `people-image-finder`. The rules are `agents/people.md`.
+     The run does not stop for the user: the list has its review before a name is looked up, and the names
+     have theirs before an entry is written. `uv run python -m sozluk people <story>` prints the people as
+     they are named, for your report.
+   - **A translation that is taken away.** Where the people's writer, or the people's reviewer, changes the
+     English of an entry in a run, Winslow's task `retire-people-translations` deletes that entry's
+     translation in every language, after a copy under `.cache/sozluk/retired/`, also in a language that only
+     another story's run makes. The site shows the entry in English there until a run of `translation` writes
+     it. The launcher says each at its end, in lines that begin with `retired in`: put every such line into
+     your report, with the language that owes a run. A change by hand between two runs retires nothing, and
+     so does a run that was stopped: the next launcher then says a line that begins with `dropped the note of
+     an earlier run`, which names each entry whose translation may be out of date. Put that line into your
+     report too. Never delete `.cache/sozluk/retired/` while a run that a line names is still owed: it holds
+     the only copy of what was taken away.
+   - **The people come after the terms.** Where a run makes both, or the story has a list of terms that is not
+     finished, the `people-writer` waits until the terms' review passed and their images are placed: two agents
+     never write one page's text.
+   - **One run of the people at a time** in the book: two stories may tell of the same person, and the second
+     run binds the entry the first made.
+   - **A story with no `.plan/names.yaml`** gets no people: the launcher says so and starts nothing.
+2. **`glossary-translation`.** It is part of the workflow `translation`, which finds each language's terms and
+   translates a story's pages and its entries in one run: "Translations" above holds all of it, and nothing of
+   "The run" is for it. You dispatch no `glossary-name-finder`, no `glossary-translator` and no
+   `glossary-translation-reviewer` by hand for it. A story that was translated before it had a glossary is run
+   again with the same command: its pages are done, the entries are worked on, and the language is stamped
+   again.
 
 The English glossary is whole after step 1 and can go live then: a language without its entries shows the English
-entry, and its pages show no link until step 3.
+entry, and its pages show no link until step 2.
+
+**People, for a story that is translated already.** The people are bound in the English texts, and that is
+pushed. Each language of the story follows when its translation is run, in any order and at any time: until then
+the language shows the people's entries in English, and its stamps hold, since a stamp reads a text without its
+bindings. Before a language is run, `./node_modules/.bin/harita i18n <lang> --story <story> --stale` says
+whether a page of it is stale for another reason: put that right first, by "An update is not this workflow's"
+above. The run then makes each person's term, entry, binding and review, and writes no settled page again.
+Until a language is run, `harita i18n <lang> --story <story> --check` names each person's entry, its catalogue
+and the page that binds it, and ends with status 1: those lines wait for the run and are no fault of a page.
+Nothing of this book runs that check for a language outside a run of `translation`; an agent that updates a
+page of such a language by hand reads the lines of its own pages alone.
+
+**A person another story made.** A second story binds the entry and changes one thing of it: its own name for
+the person goes under `also`. That is a change of the first story's work, so the first story's review of its
+people's entries opens again at its next run of `glossary`: one more round of the `people-reviewer`, and no
+writer.
 
 ## When a plan changes
 

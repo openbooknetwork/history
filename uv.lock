@@ -389,6 +389,7 @@ dependencies = [
     { name = "cryptography", version = "45.0.7", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine == 'x86_64' and sys_platform == 'darwin'" },
     { name = "cryptography", version = "50.0.2", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine != 'x86_64' or sys_platform != 'darwin'" },
     { name = "jsonschema" },
+    { name = "lisan" },
     { name = "numpy" },
     { name = "pillow" },
     { name = "pydantic" },
@@ -406,6 +407,7 @@ dependencies = [
 requires-dist = [
     { name = "cryptography", specifier = ">=45.0.7" },
     { name = "jsonschema", specifier = ">=4.26.0" },
+    { name = "lisan", git = "https://github.com/openbooknetwork/lisan?tag=v0.1.0" },
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pydantic", specifier = ">=2.14" },
@@ -415,7 +417,7 @@ requires-dist = [
     { name = "requests", specifier = ">=2.34.2" },
     { name = "ruamel-yaml", specifier = ">=0.19.1" },
     { name = "shapely", specifier = ">=2.2" },
-    { name = "sozluk", git = "https://github.com/openbooknetwork/sozluk?tag=v0.1.1" },
+    { name = "sozluk", git = "https://github.com/openbooknetwork/sozluk?tag=v0.2.0" },
     { name = "winslow", extras = ["mcp"], specifier = ">=0.14.0" },
 ]
 
@@ -492,6 +494,17 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/19/74/a633ee74eb36c44aa6d1095e7cc5569bebf04342ee146178e2d36600708b/jsonschema_specifications-2025.9.1.tar.gz", hash = "sha256:b540987f239e745613c7a9176f3edb72b832a4ac465cf02712288397832b5e8d", size = 32855, upload-time = "2025-09-08T01:34:59.186Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl", hash = "sha256:98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe", size = 18437, upload-time = "2025-09-08T01:34:57.871Z" },
+]
+
+[[package]]
+name = "lisan"
+version = "0.1.0"
+source = { git = "https://github.com/openbooknetwork/lisan?tag=v0.1.0#26a272dbea0a2d03f8ae213a9edd108eae90eb00" }
+dependencies = [
+    { name = "pyyaml" },
+    { name = "regex" },
+    { name = "requests" },
+    { name = "winslow" },
 ]
 
 [[package]]
@@ -1305,9 +1318,10 @@ wheels = [
 
 [[package]]
 name = "sozluk"
-version = "0.1.1"
-source = { git = "https://github.com/openbooknetwork/sozluk?tag=v0.1.1#198f197fc00990ecc4dea483eaf36d78dec568d5" }
+version = "0.2.0"
+source = { git = "https://github.com/openbooknetwork/sozluk?tag=v0.2.0#75d92821f675bf5975b8262010eaebc30fb98dfa" }
 dependencies = [
+    { name = "lisan" },
     { name = "pyyaml" },
     { name = "winslow" },
 ]

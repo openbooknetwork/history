@@ -22,3 +22,16 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - run: scripts/no-packs.sh
+  # A translation reaches main with its review's stamp: the pull request is red while a text has none.
+  translations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 scripts/no_unreviewed.py
+  # A package built beside this book reaches main by its tag: the pull request is red while pyproject.toml
+  # names a folder, which no other machine has.
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: scripts/no-path-sources.sh

@@ -34,3 +34,12 @@ content/**/.plan/run/*.log
 
 # Working notes kept on this machine only: council prompts and results, drafts of designs
 .notes/
+
+# The record of what a model wrote and no reviewer passed yet (lisan): never in git, and
+# scripts/no_unreviewed.py fails where it is. What lisan keeps of kitap's answers is under .cache/, above.
+# With the two stars: a pattern with a slash inside it is read from this file's folder alone.
+**/i18n/machine/
+
+# Never a home of CLOUDFLARE_TRANSLATION_TOKEN: the token is read from the environment of the Winslow server
+# alone. The line stays so that a file a person makes by old habit cannot reach git.
+.env

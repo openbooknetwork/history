@@ -1,11 +1,18 @@
 # Agents started by hand
 
-No workflow holds the work of the `name-finder`, the `glossary-name-finder`, the `translator`, the
-`translation-reviewer`, the `glossary-translator` and the `glossary-translation-reviewer`. The overseer, or a person,
-starts each with the block of "The dispatch" as its whole prompt, and it ends with the block of "The report".
+An agent started by hand gets the block of "The dispatch" as its whole prompt, from the overseer or a person, and
+ends with the block of "The report".
 
-Whoever dispatched a translation stamps it: once the reviewer of a language reports `pass`, for a story or for its
-glossary, run `./node_modules/.bin/harita i18n <lang> --story <story> --stamp`, as kitap's `translating.md` says.
+A story's first translation is the workflow `translation`, its pages, the terms of its glossary and its entries
+in one run: "Translations" in `agents/overseer.md`. These pieces of a translation still come by hand: a
+`name-finder` or a `glossary-name-finder` that adds named names or terms (`task: add`), and the update of a
+language that is stamped, a `translator`
+with `task: redo` and then the `translation-reviewer`, or for the entries of a glossary a `glossary-translator`
+with `task: redo` and then the `glossary-translation-reviewer`.
+
+Whoever dispatched a translation by hand stamps it: once the reviewer of a language reports `pass`, for an update of
+a story or for its glossary, run `./node_modules/.bin/harita i18n <lang> --story <story> --stamp`, as kitap's
+`translating.md` says. In the workflow `translation` nobody runs that command: Winslow stamps.
 
 ## The dispatch
 
@@ -18,7 +25,7 @@ pages: [the-danube]       # only where the work is named pages and no others
 lang: tr                  # only for an agent that works in one language
 names: [Constantinople]   # only for a name finder that looks up named names
 step: translation         # the step's name, as "Steps" in agents/overseer.md lists them
-task: translate           # one word from the list in the role's definition
+task: redo                # one word from the list in the role's definition
 note: The Turkish names file was checked on 2 March.    # optional
 ```
 
@@ -32,7 +39,7 @@ An agent started by hand ends with this block and at most ten lines after it.
 
 ```yaml
 step: translation       # the step and the task of your dispatch
-task: translate
+task: redo
 status: pass            # pass, faults or blocked
 changed_files: []       # each file of the book this run wrote or changed
 unresolved: []          # each question the sources leave open, and each choice that waits for the user

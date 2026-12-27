@@ -5,6 +5,7 @@ own, which ends when its work is done. Run from the root of the repository, with
     uv run winslow serve --endpoints mcp ws --port "$(scripts/winslow-port.sh)"
     uv run python launcher.py <workflow> <story> [--session <id>] [--every 20] [--most 8] [--dry-run]
                               [--images later] [--note <line>] [--rulings <line>] [--starts 6]
+    uv run python launcher.py translation <story> --source <source> --languages <code> [<code> ...]
 
 Each round it checks every task of the session, runs the tasks Winslow does itself, and starts an agent for each
 agent name that has a task in ACTION_REQUIRED and no agent at work. A role's tools and model are those of its file
@@ -36,6 +37,29 @@ session's own workflow folder, which the launcher reads from the manifest Winslo
 `--images later` starts a build that finds no image: its pages keep their placeholders, and a later build of the
 story without it finds them. It is an option of the `build` workflow alone, and every agent's dispatch says so.
 
+The workflow `translation` (the package lisan) has a stop that this launcher holds its part of: when a model writes
+the texts and the day's budget is used up, nothing starts and nothing takes the work over. For that workflow alone
+the launcher:
+
+- ends with one line, before it starts anything, where its own environment holds the token of the model's service,
+  where the branch is `main`, or where an option typed now differs from what the session was started with;
+- gives no agent that token, in any workflow;
+- keeps the run card of its run, the one thing that holds a limit the owner typed for the run, and ends where the
+  card is no longer its own;
+- checks every task again after a round that ran one, and then asks lisan, which reads the disk and the day's
+  ledger at that moment, whether an agent may start. Where the answer is a line, it starts none, waits for the
+  agents at work to end, and ends with that line after the word `waits:`;
+- starts no translation reviewer of a language while that language's translator is at work;
+- takes a FAILED task whose gate raised an error as held, and never as free to run;
+- ends with a line that starts with `waits:` wherever a task is left and no such line was said.
+
+The options of a translation that only its owner types are in the README of lisan, under "For the owner", and
+not here: every agent learns this script from this comment.
+
+With `--session`, the workflow and the story are the session's own, as its manifest holds them: the launcher ends
+with one line where another workflow or another story was typed. The word typed decides which locks a run gets, so
+a translation's session taken up under another word would run with none of the above.
+
 Two test files drive the launcher, and a change here runs both: tests/test_launcher.py with a scripted Winslow, and
 tests/test_validation_workflows.py, about ten minutes, with a workflow that is loaded for real. A tool the launcher
 calls needs an answer in each of the two stand-ins.
@@ -54,8 +78,13 @@ from glob import escape
 from pathlib import Path
 from types import SimpleNamespace
 
+from lisan import budget as day_budget
+from lisan import launch
 from mcp import ClientSession
+from sozluk import retire
 from mcp.client.streamable_http import streamable_http_client
+
+from story.translation import GlossaryEntries, StoryPages
 
 def port():
     """The port of this checkout's Winslow server: `WINSLOW_PORT`, else the number in the file `.winslow/port`
@@ -181,11 +210,14 @@ OLD = (f"the Winslow server at {URL} has no tool `{TOOL}`: it was started before
        f"Stop it, run `uv sync`, start it again, and run the launcher again.")
 
 
-def held(answer):
+def held(answer, strict=False):
     """Why Winslow would refuse a run of a FAILED task now, as a clause, or None where a run can start. `answer` is
     what the tool `runnability` gave for the task, straight after a check of every task: a dependency's status is
     then the one a run would meet. A gate that was not called, or that raised, holds nothing: the run says so.
-    A dependency is named by its key, as the launcher's `BLOCKED` lines name it."""
+    A dependency is named by its key, as the launcher's `BLOCKED` lines name it.
+
+    With `strict`, a gate that raised holds the task too. A run of a translation's draft pays a model, and a gate
+    that could not answer has not said that the day has room for it."""
     waited = answer.get("dependencies") or []
     if waited:
         named = ", ".join(f"{dep['key']} ({dep['status']})" for dep in waited[:NAMED])
@@ -193,14 +225,15 @@ def held(answer):
     gates = [*(answer.get("constraints") or []), answer.get("can_run") or {}]
     shut = next((gate for gate in gates if gate.get("passed") is False), None)
     if shut is None:
-        return None
+        broken = next((gate for gate in gates if gate.get("error")), None) if strict else None
+        return f"its gate {broken.get('name')} could not be asked: {broken['error']}" if broken else None
     said = shut.get("message")
     return f"its gate {shut['name']} refuses the run" + (f": {said}" if said else "")
 
 
-def reasons(answers):
+def reasons(answers, strict=False):
     """The held tasks among those Winslow answered for, each by its key with why it is held."""
-    return {key: clause for key, answer in answers.items() if (clause := held(answer))}
+    return {key: clause for key, answer in answers.items() if (clause := held(answer, strict))}
 
 
 def moving(answer):
@@ -209,9 +242,30 @@ def moving(answer):
     return any(dep.get("active") for dep in answer.get("dependencies") or [])
 
 
+def held_entries(root, story, languages):
+    """A line for each entry of the story's glossary that a translation holds back in a language, with the
+    reason: such an entry is not translated, and the site shows it in English. The launcher says each at its
+    end, so the owner reads it there and it does not rest on an agent's report alone. It reads files alone."""
+    try:
+        unit = GlossaryEntries(Path(root), story)
+        return [f"held back in {lang}: {reason}: the site shows this entry in English"
+                for lang in languages for reason in unit.held(lang).values()]
+    except LookupError:
+        # no such story in this folder: the run is refused elsewhere, and there is no entry to name
+        return []
+    except (ValueError, OSError) as error:
+        return [f"held back: the entries cannot be read: {error}"]
+
+
 class Launcher:
-    def __init__(self, call, workflow, story, session, dry, note, most=None, alone=(), rulings=None, starts=STARTS):
+    def __init__(self, call, workflow, story, session, dry, note, most=None, alone=(), rulings=None, starts=STARTS,
+                 translation=None):
         self.call, self.story, self.session, self.dry, self.note = call, story, session, dry, note
+        # when this launcher started: what was retired since then is said at its end
+        # the run of the workflow `translation`: its source, its languages and its run card. None in any other
+        self.translation = translation
+        # the stop was said while agents were still at work: it is said once, and again when the launcher ends
+        self.stopped = False
         # a line for the overseer's agent alone, such as who gives the rulings: another agent that read it would rule
         self.rulings = rulings
         # the most agents at work at once, or None for no limit: each builds the story, and a small machine has
@@ -239,6 +293,40 @@ class Launcher:
         # a reason to go on since: the next such end asks no more, so a task that is free at the second ask and
         # held again at each first one cannot keep the launcher alive
         self.again = False
+
+    def reasons(self, answers):
+        return reasons(answers, strict=self.translation is not None)
+
+    def stop(self):
+        """The line that forbids the start of any agent now, or None: lisan's answer for a translation, read from
+        the disk and the day's ledger at this moment. An answer of Winslow's can be older than the run that met
+        the stop."""
+        run = self.translation
+        if run is None:
+            return None
+        return launch.before_agents(Path.cwd(), self.story, run.source, run.languages, card=run.card,
+                                    unit_kinds=UNITS)
+
+    def waits_for_its_translator(self, name):
+        """True for an agent of a language that waits for another agent of that language to end.
+
+        A translator's task is complete as soon as its files stand, and its last steps are two checks and their
+        fixes: a reviewer started then would write the same files, and pass what the translator wrote meanwhile
+        as reviewed. The agents of the glossary lay a link into a page's text, the file the translator and the
+        reviewer of the pages write. So of the four only one works on a language at a time.
+
+        The translator of the pages waits for the two agents of the glossary alone, and never for its own
+        reviewer: Winslow holds that reviewer while its translator has a failure to put right, and a translator
+        that waited for it too could stand still with it."""
+        if self.translation is None:
+            return False
+        for role in ONE_AT_A_TIME:
+            if name.startswith(f"{role}-"):
+                lang = name.removeprefix(f"{role}-")
+                others = OF_THE_GLOSSARY if role == ONE_AT_A_TIME[0] else [o for o in ONE_AT_A_TIME if o != role]
+                return any(f"{other}-{lang}" in self.agents or self.running_elsewhere(f"{other}-{lang}")
+                           for other in others)
+        return False
 
     async def batch(self, tool, keys):
         """Submits a check or run batch and returns each task's outcome, by key."""
@@ -288,9 +376,11 @@ class Launcher:
             # what the agent says of itself goes beside its result, never into it: a warning of Claude Code, such
             # as one of a workspace that is not trusted, would leave the result no JSON
             with result, log.with_suffix(".err").open("w") as said:
-                # the agent is given the server in its command; the port goes with it too, for what it starts itself
+                # the agent is given the server in its command; the port goes with it too, for what it starts itself.
+                # It is never given the token of the model's service: an agent that held it could pay for a draft
                 agent.process = subprocess.Popen(command(role, dispatch), stdin=subprocess.DEVNULL, stdout=result,
-                                                 stderr=said, env={**os.environ, "WINSLOW_PORT": str(PORT)})
+                                                 stderr=said,
+                                                 env={**launch.agent_env(os.environ), "WINSLOW_PORT": str(PORT)})
         except OSError as err:
             # the system refused the command, as with an argument that is too long: the launcher goes on
             self.costs_line(name, agent, {}, None)
@@ -380,8 +470,10 @@ class Launcher:
             # a string that holds the word would pass a plain `in`
             known = isinstance(answers[key], dict) and "dependencies" in answers[key]
             if not known:
-                print(f"session {self.session} does not say whether {key} can run, so the launcher ends: "
-                      f"{said[:300]}", flush=True)
+                # an ending like any other: what was held back or taken away first, and the verdict last
+                self.say_held()
+                print(f"ended: session {self.session} does not say whether {key} can run, so the launcher ends: "
+                      f"{said[:300]}".replace("\n", " "), flush=True)
                 return None
         return answers
 
@@ -393,8 +485,9 @@ class Launcher:
             tasks = {t["key"]: t for t in roster}
         except (ValueError, KeyError, TypeError):
             # no roster: the session is not open, as when its overseer ended it while the launcher ran
-            said = " ".join(str(getattr(part, "text", part)) for part in answer)[:300]
-            print(f"session {self.session} gives no roster, so the launcher ends: {said}", flush=True)
+            said = " ".join(str(getattr(part, "text", part)) for part in answer)[:300].replace("\n", " ")
+            self.say_held()
+            print(f"ended: session {self.session} gives no roster, so the launcher ends: {said}", flush=True)
             return False
         outcomes = await self.batch("check_tasks", list(tasks))
         checked = now()
@@ -402,7 +495,7 @@ class Launcher:
         answers = await self.runs(failed)
         if answers is None:
             return False
-        why = reasons(answers)
+        why = self.reasons(answers)
         free = [key for key in failed if key not in why]
         # a held round keeps the count of a task: built from the tasks run, a task that is held in one round and
         # run in the next would never be spent
@@ -413,16 +506,33 @@ class Launcher:
             outcomes |= ran
             self.said |= {key: ran[key].get("signal_message") for key in free}
             self.ran.update(free)
+            if self.translation is not None:
+                # a run of the draft can have met the stop, and the answers above are from before it: every agent
+                # is started from a check made after the runs
+                outcomes = await self.batch("check_tasks", list(tasks))
+                checked = now()
         # a held task is no reason to go on: what it waits for is, an agent, a run, or a batch of another client
         going = any(not self.spent(key) for key in free) or any(map(moving, answers.values()))
         if going:
             self.looked = self.again = False
         ended = self.ended()
+        stop = self.stop()
+        if stop:
+            if self.agents:
+                # an agent at work ends its work, and its cost is written when it does: nothing new starts
+                if not self.stopped:
+                    print(f"{stop}: {len(self.agents)} agents at work end their work first", flush=True)
+                self.stopped = True
+                return True
+            return self.end_stopped(stop, outcomes)
+        self.stopped = False
         asking, sent = self.asks(tasks, outcomes)
         begun, started = set(), set()
         for name, asks in asking.items():
             # an agent that ended in this round may have worked after the check: its asks wait for the next check
             if name in self.agents or name in ended or self.running_elsewhere(name):
+                continue
+            if self.waits_for_its_translator(name):
                 continue
             # at the limit, the agent waits for a later round: nothing is counted against it
             if self.most and len(self.agents) >= self.most and not self.dry:
@@ -460,8 +570,12 @@ class Launcher:
             answers = await self.runs([key for key, o in outcomes.items() if o["status"] == "FAILED"])
             if answers is None:
                 return False
-            why = reasons(answers)
+            why = self.reasons(answers)
             found = self.work(outcomes, asking, why, answers)
+            # the last look leads back to a round: it asks the same question as a round does before a start
+            stop = self.stop() if found else None
+            if stop:
+                return self.end_stopped(stop, outcomes)
             if found:
                 self.looked = True
                 print(f"the last look found work, so the launcher goes on: {'; '.join(found)}", flush=True)
@@ -472,14 +586,18 @@ class Launcher:
             answers = await self.runs(list(why))
             if answers is None:
                 return False
-            if set(reasons(answers)) != set(why):
+            if set(self.reasons(answers)) != set(why):
                 self.again = True
                 return True
-            why = reasons(answers)
+            why = self.reasons(answers)
         limits = {name: self.limit(name, asks) for name, asks in asking.items()}
         spent = [key for key, o in outcomes.items() if o["status"] == "FAILED" and key not in why]
         waiting = [key for key, o in outcomes.items() if o["status"] == "FAILED" and key in why]
         counts = Counter(o["status"] for o in outcomes.values())
+        # before `done:`: the last line of an ending is always its verdict (`done:`, `stuck:`, `waits:`, or
+        # `ended:` where the session gave no answer), which the overseer's notes and every script that reads the
+        # end of the output bind
+        self.say_held()
         print("done:", dict(counts), flush=True)
         for name, limit in limits.items():
             said = (f"asks the same after {TRIES} sessions" if limit == "same"
@@ -502,6 +620,46 @@ class Launcher:
             print(f"stuck: {'; '.join(left + held_back)}: a person looks at each", flush=True)
         elif waiting:
             print(f"waits: {held_back[0]}: a person looks at what each waits for", flush=True)
+        elif self.translation is not None:
+            # a run that is refused leaves every task BLOCKED and none FAILED: the overseer's notes bind it by the
+            # word `waits:`, so the word is said wherever a task is left
+            line = launch.last_line({key: (o["status"], o.get("signal_message")) for key, o in outcomes.items()})
+            if line:
+                print(line, flush=True)
+        else:
+            # A task that is BLOCKED or in ERROR had its line above, after `done:`. The verdict still comes last,
+            # in every workflow: a task in ERROR is at fault, and a BLOCKED one waits.
+            broken = [key for key, o in outcomes.items() if o["status"] == "ERROR"]
+            held = [key for key, o in outcomes.items() if o["status"] == "BLOCKED"]
+            if broken:
+                print(f"stuck: {', '.join(broken)} in ERROR{f'; {len(held)} tasks BLOCKED' if held else ''}: "
+                      "a person looks at each", flush=True)
+            elif held:
+                print(f"waits: {len(held)} tasks are BLOCKED, and nothing is started for them: the first is "
+                      f"{held[0]}: {outcomes[held[0]].get('signal_message') or 'it says no more'}", flush=True)
+        return False
+
+    def say_held(self):
+        """Before `done:` and the lines after it, which the overseer's notes bind: each entry the translation held
+        back, and each translation that was taken away."""
+        if self.translation is not None:
+            for line in held_entries(Path.cwd(), self.story, self.translation.languages):
+                print(line, flush=True)
+        # Each translation that was taken away because its English was written again, and each note of an
+        # earlier run that was dropped (sozluk.retire): the owner reads here which language owes a run, and
+        # where the copy is. Each line is said once, also one of a run that was killed before its end.
+        for line in retire.unsaid(Path.cwd()):
+            print(line, flush=True)
+
+    def end_stopped(self, stop, outcomes):
+        """Ends the launcher on the stop of a translation: what is left, then the line, after the word the
+        overseer's notes bind it by."""
+        self.say_held()
+        print("done:", dict(Counter(o["status"] for o in outcomes.values())), flush=True)
+        for key, o in outcomes.items():
+            if o["status"] in ("BLOCKED", "ERROR", "FAILED"):
+                print(f"{o['status']} {key}: {self.said.get(key) or o.get('signal_message')}", flush=True)
+        print(f"waits: {stop}", flush=True)
         return False
 
     @staticmethod
@@ -557,13 +715,130 @@ IMAGES_LATER = ("The images of this story are found later, in another build: no 
                 "`agents/placeholders.md` says.")
 
 
-def start_values(workflow, story, images=None):
+TRANSLATION = "translation"
+# The units of a translation's run, as the tasks of `workflows/translation/` name them: lisan's question before
+# any agent starts reads the same texts as the gates.
+UNITS = (StoryPages, GlossaryEntries)
+# The roles that write the page texts of a language. Of their agents only one works on a language at a time.
+ONE_AT_A_TIME = ("translator", "translation-reviewer", "glossary-translator", "glossary-translation-reviewer")
+OF_THE_GLOSSARY = ONE_AT_A_TIME[2:]
+# The options of `translation` alone, by the name each is typed with. Another workflow has no use for them.
+OF_TRANSLATION = {"source": "--source", "languages": "--languages", "into_stamped": "--into-stamped",
+                  "spend_up_to": "--spend-up-to"}
+
+
+GLOSSARY = "glossary"
+# The chains of the glossary a run can make. Neither is a default: each starts agents that write into the texts
+# of a finished story, so a run makes the ones that are typed.
+KINDS = ("terms", "people")
+NO_KINDS = (f"`{GLOSSARY}` takes --kinds: terms, people, or both. It is typed for each new session, and has no "
+            "default: a run makes the chains that are named, and no other")
+NO_NAMES = ("the story has no .plan/names.yaml, the list its people are picked from: the people of a glossary are "
+            "made for a story that has one")
+
+
+def kinds_refused(workflow, story, kinds, session=None):
+    """The line that ends a run of the glossary before a session starts, or None: no chain is named, or the
+    people are asked of a story with no list of its people. A session that runs already holds its chains."""
+    if workflow != GLOSSARY or session:
+        return None
+    if not kinds:
+        return NO_KINDS
+    if "people" in kinds and not (Path("content") / story / ".plan" / "names.yaml").is_file():
+        return NO_NAMES
+    return None
+
+
+def start_values(workflow, story, images=None, translation=None, kinds=None):
     """The values a new session of a workflow starts with. `images` is an option of `build` alone: Winslow refuses
-    a value a workflow has no option for, so the other workflows are not given it."""
+    a value a workflow has no option for, so the other workflows are not given it. A translation is given its
+    three options, always all three: Winslow writes into a session's manifest only what the session was started
+    with, and an option that is not there cannot be held against what is typed later. A glossary is given its
+    chains, in the order of KINDS whatever order they were typed in."""
     values = {"story": story}
     if images and workflow.replace("_", "-") == "build":
         values["images"] = images
+    if workflow == GLOSSARY and kinds:
+        values["kinds"] = [kind for kind in KINDS if kind in kinds]
+    if translation is not None and workflow == TRANSLATION:
+        values |= {"source": translation.source, "languages": list(translation.languages),
+                   "into_stamped": bool(translation.into_stamped)}
     return values
+
+
+def branch():
+    """The branch of this checkout, as git names it."""
+    return subprocess.run(["git", "branch", "--show-current"], capture_output=True, text=True).stdout.strip()
+
+
+def manifest_of(session):
+    """The manifest Winslow keeps of an open session, or None where this folder has none of it: then the server
+    that holds the session runs in another folder."""
+    try:
+        manifest = json.loads((SESSIONS / session / "manifest.json").read_text())
+    except (OSError, ValueError):
+        return None
+    return manifest if isinstance(manifest, dict) else None
+
+
+def manifest_values(session):
+    """The options a session was started with, as its manifest holds them, or None where this folder has no
+    manifest of the session."""
+    manifest = manifest_of(session)
+    return None if manifest is None else manifest.get("workflow_values") or {}
+
+
+def word(name):
+    """A workflow's name as one word: Winslow keeps the class's name, `PrePlan`, and a person types `pre-plan`."""
+    return re.sub(r"[^a-z0-9]", "", str(name).lower())
+
+
+def not_the_sessions(workflow, story, session):
+    """Why a session cannot be taken up under the workflow and the story typed, as one line, or None. The word
+    typed decides whether a run is a translation, with its refusals, its question before agents and its rule
+    for a reviewer: a translation's session under another word would be driven with none of them. And the
+    story typed is the one whose disk is read before agents start.
+
+    A session with no manifest in this folder passes here: for a translation the launcher ends on that a
+    moment later, and no other workflow has a lock that rests on it."""
+    manifest = manifest_of(session)
+    if manifest is None:
+        return None
+    held = manifest.get("workflow_class")
+    if held and word(held) != word(workflow):
+        return (f"session {session} is a session of the workflow {held}, and {workflow} was typed: a session is "
+                "taken up under its own workflow, so nothing is started")
+    of = (manifest.get("workflow_values") or {}).get("story")
+    if of and of != story:
+        return (f"session {session} is a session of the story {of}, and {story} was typed: a session is taken up "
+                "under its own story, so nothing is started")
+    return None
+
+
+NOT_HERE = ("session {session} has no manifest in this folder: the Winslow server runs from another folder, and "
+            "would look for this run's card under another name. Start the server and the launcher from the root "
+            "of the same checkout")
+
+
+def translation_of(args, env, on_branch):
+    """The run of a translation as it was typed, with its run card not yet written. It ends the launcher with one
+    line where the run may not be made: no agent, no task and no session is started before this."""
+    if not args.source or not args.languages:
+        raise SystemExit("a translation names its source and its languages, typed for each run: "
+                         "--source <source> --languages <code> [<code> ...]")
+    typed = {"source": args.source, "languages": list(args.languages), "into_stamped": bool(args.into_stamped)}
+    held = manifest_values(args.session) if args.session else None
+    if args.session and held is None:
+        raise SystemExit(NOT_HERE.format(session=args.session))
+    line = launch.refusal(env, on_branch, typed, held)
+    if line:
+        raise SystemExit(line)
+    try:
+        limit = day_budget.parse_limit(args.spend_up_to)
+    except ValueError as error:
+        raise SystemExit(str(error)) from None
+    # named by the story and this folder, which is where a task of the server looks for it (lisan.doors)
+    return SimpleNamespace(**typed, card=launch.Card(Path.cwd(), args.story, limit))
 
 
 def images_later(session):
@@ -596,8 +871,54 @@ async def main():
                         help="for a new session of `build`: `later` builds the story with its placeholders")
     parser.add_argument("--alone", action="append", default=[], metavar="ROLE",
                         help="a role of which one agent works at a time, such as image-finder; may be given again")
+    parser.add_argument("--source", choices=["claude", "cloudflare"],
+                        help="for `translation`: who writes the texts. Typed for each run")
+    parser.add_argument("--languages", nargs="+", metavar="CODE",
+                        help="for `translation`: the languages of this run, in the order they are worked on")
+    parser.add_argument("--into-stamped", action="store_true",
+                        help="for `translation`: a model may draft a missing text of a language that has stamps")
+    parser.add_argument("--kinds", nargs="+", choices=KINDS, metavar="KIND",
+                        help="for a new session of `glossary`: the chains of this run, `terms`, `people` or both")
+    # no help: an agent that reads `--help` would learn an option only the owner types (the README of lisan)
+    parser.add_argument("--spend-up-to", metavar="NEURONS", help=argparse.SUPPRESS)
     args = parser.parse_args()
+    if args.session:
+        line = not_the_sessions(args.workflow, args.story, args.session)
+        if line:
+            raise SystemExit(line)
+    line = kinds_refused(args.workflow, args.story, args.kinds, args.session)
+    if line:
+        raise SystemExit(line)
+    if args.kinds and args.workflow != GLOSSARY:
+        print(f"--kinds is left out: only the workflow `{GLOSSARY}` has such an option", flush=True)
+    translation = None
+    if args.workflow == TRANSLATION:
+        translation = translation_of(args, os.environ, branch())
+    else:
+        given = [name for option, name in OF_TRANSLATION.items() if getattr(args, option)]
+        if given:
+            print(f"{', '.join(given)} {'is' if len(given) == 1 else 'are'} left out: only the workflow "
+                  f"`{TRANSLATION}` has such an option", flush=True)
+    try:
+        if translation is not None and not args.dry_run:
+            # the card lives two minutes past its last writing, and a task of Winslow runs for longer: a timer of
+            # its own writes it again, whatever the rounds wait for
+            translation.card.open().keep()
+        await rounds(args, translation)
+    except day_budget.CardError as error:
+        raise SystemExit(str(error)) from None
+    finally:
+        if translation is not None:
+            # the limit ends with the run that typed it
+            translation.card.close()
+
+
+async def rounds(args, translation=None):
+    """The rounds of one run of the launcher, over a server that can stop for a moment."""
     launcher, session, done, old = None, args.session, False, False
+    # a line that ends the launcher, said once both connections are closed: an error raised inside them would
+    # come out as a group of exceptions
+    refused = None
     # the server can stop for a moment, as when it restarts: the launcher waits, connects again and goes on with the
     # agents it started, which outlive the connection
     while not done:
@@ -611,10 +932,17 @@ async def main():
                     if not old:
                         call = lambda name, **values: client.call_tool(name, values)  # noqa: E731
                         if not session:
-                            values = start_values(args.workflow, args.story, args.images)
+                            values = start_values(args.workflow, args.story, args.images, translation, args.kinds)
                             started = json.loads(text(await call(
                                 "start_session", workflow=args.workflow, values=values)))
-                            session = started["session"]["session_id"]
+                            if "session" not in started:
+                                refused = (f"the server starts no session of {args.workflow}: "
+                                           f"{json.dumps(started)[:600]}")
+                            else:
+                                session = started["session"]["session_id"]
+                                if translation is not None and manifest_values(session) is None:
+                                    refused = NOT_HERE.format(session=session)
+                    if not old and not refused:
                         if launcher is None:
                             print(f"session {session}", flush=True)
                             # the manifest Winslow wrote at the start: a running session keeps the value it started
@@ -625,7 +953,7 @@ async def main():
                                       f"{'later' if later else 'now'}, as it was started", flush=True)
                             note = with_images(args.note, later)
                             launcher = Launcher(call, args.workflow, args.story, session, args.dry_run, note, args.most,
-                                                args.alone, args.rulings, args.starts)
+                                                args.alone, args.rulings, args.starts, translation)
                         launcher.call = call
                         while await launcher.round() and not args.dry_run:
                             await asyncio.sleep(args.every)
@@ -637,6 +965,8 @@ async def main():
             await asyncio.sleep(RETRY)
     if old:
         raise SystemExit(OLD)
+    if refused:
+        raise SystemExit(refused)
 
 
 RETRY = 10

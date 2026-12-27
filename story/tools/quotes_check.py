@@ -140,9 +140,19 @@ def check_names(lang, kind="names", writer="name-finder"):
     if not os.path.exists(file):
         say("err", f"{file} is missing: the {writer} writes it")
         return 2
+    return checked_names(lang, kind).end()
+
+
+def checked_names(lang, kind="names", only=None):
+    """The check of a language's names file, with its problems, for a caller that prints nothing: the task of
+    the translation's name finder asks with them. `only` is the keys to check, for a story's own names: an
+    entry of another story is that story's work."""
+    file = os.path.join("i18n", kind, f"{lang}.yaml")
     check = Check()
     names = load(read(file))
     for key, entry in (names.items() if isinstance(names, dict) else []):
+        if only is not None and key not in only:
+            continue
         if entry is None:
             raise TypeError(f"the entry {key} is empty")
         entry = entry if isinstance(entry, dict) else {}
@@ -165,7 +175,7 @@ def check_names(lang, kind="names", writer="name-finder"):
                              for s in sources for f in forms):
             check.problems.append(f'{key}: "{entry.get("name")}" is in none of its quotes, write the '
                                   "form a quote has under forms")
-    return check.end()
+    return check
 
 
 def check_digest(story, part_file):

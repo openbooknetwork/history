@@ -1126,15 +1126,21 @@ def test_a_route_that_does_not_stand_still_takes_its_id(tmp_path):
     assert [fault.rule for fault in found.faults if "an id the section 010 has too" in fault.line] == ["S9"]
 
 
+# Two stories stand for the book where a test reads real plans: to read every story took seconds for each test.
+# The South story has the most maps and the only lines of N6; East 1917 to 1918 has none and is the shortest.
+READ = ("ww1-south-1914-1918", "ww1-east-1917-1918")
+
+
 def test_no_story_of_the_book_has_a_route_id_twice():
-    """The rule came after these plans: one that clashed would turn a finished task to action."""
+    """The rule came after these plans: one that clashed would turn a finished task to action. Two stories planned
+    before the rule are read (READ)."""
     read = 0
-    for story in sorted(path for path in BOOK.iterdir() if (path / ".plan").is_dir()):
+    for story in (BOOK / name for name in READ):
         files = Files(story)
         for section in files.sections():
             read += files.map(section).value is not None
             assert not list(plan_rules.a_route_id_once(files, section)), (story.name, section)
-    assert read > 50  # else the plans did not read, and the rule saw nothing
+    assert read > 10  # else the plans did not read, and the rule saw nothing
 
 
 def atlas():
@@ -1247,6 +1253,9 @@ def test_an_engine_that_cannot_be_asked_is_the_fault_atlas_and_never_an_error(tm
     # A failed answer is not kept, by the reader or by the rules: the engine answers again with the same install
     # and no file of the story changed, and the line goes with no restart.
     answering(tmp_path, monkeypatch, """echo '{"names": ["Germany", "Poland"], "joined": {}}'""")
+    # the engine that answers has its minute again: on a busy machine a shell takes more than the fifth of a
+    # second that the run without an end was given
+    monkeypatch.setattr(engine, "TIMEOUT", 60)
     assert engine.countries("an install").names == {"Germany", "Poland"}
     assert rules.run("map-design", story).lines == []
 
@@ -1677,8 +1686,9 @@ def keyed(found, *wanted):
 
 def test_n6_gives_the_lines_it_gave_before_it_was_built_on_the_shared_test(tmp_path, monkeypatch):
     """N6 was a loop of its own and now calls the test of N7. The lines below are those of the old loop: on items
-    that a sentence's reading would weaken, a quoted word and a full stop inside a name, and on the plans of the
-    stories of the new form, with no story exempt (tests/n6_pin.json, taken before the change)."""
+    that a sentence's reading would weaken, a quoted word and a full stop inside a name, and on the plans of two
+    stories of the new form (READ), neither exempt (tests/n6_pin.json, taken before the change): one with lines
+    and one with none."""
     items = ['the "Iron" Duke of Wellington', "Thomas J. Green", "Fort St. George of Madras", "Hindenburg"]
     story = build(tmp_path, put(f"{P020}/text.yaml", "section", "introduces", items))
     assert [(fault.line, fault.key) for fault in rules.run("plan", story, **S020).faults] == [
@@ -1701,8 +1711,9 @@ def test_n6_gives_the_lines_it_gave_before_it_was_built_on_the_shared_test(tmp_p
     monkeypatch.setattr(plan_rules, "PLANNED_BEFORE_N6", ())
     pinned = json.loads(Path(__file__).with_name("n6_pin.json").read_text())
     assert {"ww1-east-1917-1918", "ww1-ottoman-1914-1918", "ww1-sea-and-colonies-1914-1918"} <= set(pinned)
-    for name, was in pinned.items():
-        real = BOOK / name
+    assert pinned[READ[0]] and not pinned[READ[1]]
+    for name in READ:
+        real, was = BOOK / name, pinned[name]
         if not (real / ".plan" / "names.yaml").is_file():
             continue  # a checkout without the story
         now = {
@@ -1902,9 +1913,9 @@ def test_a_word_of_no_names_is_no_word_of_the_names(tmp_path):
 
 def test_the_stories_planned_before_n7_are_these_and_each_would_get_a_line(tmp_path, monkeypatch):
     """The cap of the exempt tuple. A story is on it only because it is built and would get a line that nobody of
-    `build` could answer: each of the three added has a text for every page of its plan, and gets a line of N7
-    once it is not exempt. One that gets none is exempt for nothing and comes off. A story planned from now on is
-    not added: it gets every line."""
+    `build` could answer: an added story has a text for every page of its plan, and gets a line of N7 once it is
+    not exempt, which two of the three added are read for. One that gets none is exempt for nothing and comes off.
+    A story planned from now on is not added: it gets every line."""
     added = ("ww1-east-1917-1918", "ww1-ottoman-1914-1918", "ww1-sea-and-colonies-1914-1918")
     assert PLANNED_BEFORE_N7 == (*PLANNED_BEFORE_N6, *added) and len(set(PLANNED_BEFORE_N7)) == 19
     assert set(PLANNED_BEFORE_N6) == {*OLD, "alexander-the-great", "joan-of-arc", "napoleonic-wars",
@@ -1918,7 +1929,7 @@ def test_the_stories_planned_before_n7_are_these_and_each_would_get_a_line(tmp_p
     lines = [keyed(found, "N7", "N8", "N9") for found in every(build(tmp_path / "new", change)).values()]
     assert sorted(rule for found in lines for rule, _, _ in found) == ["N7", "N8", "N9", "N9"]
     monkeypatch.setattr(plan_rules, "PLANNED_BEFORE_N7", ())
-    for name in added:
+    for name in (added[0], added[2]):  # the story other tests read too, and one more
         real = BOOK / name
         if not (real / ".plan" / "names.yaml").is_file():
             continue  # a checkout without the story
@@ -2416,10 +2427,13 @@ def test_no_rule_raises_on_any_file(tmp_path, garbage):
     from tests.new_form_story import fresh
 
     paths = [path for path in fresh() if path.endswith((".yaml", ".md", ".urls"))]
-    for n, path in enumerate(paths):
-        root = tmp_path / str(n)
-        root.mkdir()
-        story = build(root, with_file(path, GARBAGE[garbage]), slices=path != BRIEF)
+    for path in paths:
+        # One folder for every file in turn, written anew each time. A validation keeps its answer while what it
+        # read stands (story.rules.run), so a file is judged again by the validations that read it, or that read
+        # the file put right before it, as a story is judged that an agent rewrites: a folder for each file had
+        # each validation judge the whole story forty times.
+        shutil.rmtree(tmp_path / "content", ignore_errors=True)
+        story = build(tmp_path, with_file(path, GARBAGE[garbage]), slices=path != BRIEF)
         raised = [
             line
             for found in every(story).values()

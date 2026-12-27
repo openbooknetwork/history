@@ -401,7 +401,9 @@ def test_a_story_designed_before_the_review_has_no_review_of_its_design(monkeypa
 
 
 def test_the_design_and_each_sections_claims_are_reviewed_by_one_fact_checker(monkeypatch):
-    # each module took the list by name when it was loaded, a workflow's own among them
+    # Each module took the list by name when it was loaded, a workflow's own among them. So the workflow is loaded
+    # first: a module loaded after the change would take the empty list and keep it for every test after this.
+    load("plan", STORY, monkeypatch)
     for module in list(sys.modules.values()):
         if getattr(module, "DESIGNED_BEFORE_REVIEW", None) is not None:
             monkeypatch.setattr(module, "DESIGNED_BEFORE_REVIEW", ())

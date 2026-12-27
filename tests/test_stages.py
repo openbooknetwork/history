@@ -109,6 +109,12 @@ def feature(family, west, south, east, north, **more):
 KEEPER = "# the keeper's own entries\nrealm-later: { zone: realm, name: \"Realm\" }\n"
 
 
+def a_book_of_one_story(story, monkeypatch):
+    """The story's own folder of stories is its book. The digest of share-zones lists every zone file of the book,
+    and to list those of `content/` took a second each time, for files that no test of the stages changes."""
+    monkeypatch.setattr("story.zones.CONTENT", story.parent)
+
+
 @pytest.fixture
 def story(tmp_path):
     """A story the rule holds for: a realm, two patches that lie over it on a page each, and a neighbour."""
@@ -206,6 +212,7 @@ def test_a_changed_plan_or_outline_makes_the_stages_stale_and_a_stage_that_ends_
 @pytest.mark.parametrize("end", ["\n\n\n", "", "\n"])
 def test_a_run_leaves_nothing_stale_however_the_keepers_file_ends(story, end, monkeypatch, tmp_path):
     monkeypatch.setattr("story.changes.SNAPSHOTS", tmp_path / "snapshots")
+    a_book_of_one_story(story, monkeypatch)
     (story / "shared" / "zones.yaml").write_text(KEEPER.rstrip("\n") + end)
     made, zones = Stages(story), Zones(story)
     alike, fingerprint = zones.alike_inputs(), zones.fingerprint()
@@ -305,6 +312,7 @@ def test_every_story_with_a_plan_today_is_before_the_rule_or_staged_by_it():
 
 def test_the_stages_are_no_part_of_the_map_keepers_fingerprint(story, monkeypatch, tmp_path):
     monkeypatch.setattr("story.changes.SNAPSHOTS", tmp_path / "snapshots")
+    a_book_of_one_story(story, monkeypatch)
     zones = Zones(story)
     before, alike = zones.fingerprint(), zones.alike_inputs()
     Stages(story).settle()

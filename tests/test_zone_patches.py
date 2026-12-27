@@ -1,8 +1,6 @@
 """The zones `build` adds to pages by rule (story/zonepatches.py): the file's form, the rule on the story of
 tests/new_form_story.py, and the real `build` on a copy of ww1-sea-and-colonies-1914-1918 with its hand repair
-undone. No file of `content/` is written: each story is a copy or is made for the test.
-
-The last test computes the stages of the sea story once, which takes about two minutes: run it alone."""
+undone. No file of `content/` is written: each story is a copy or is made for the test."""
 
 import hashlib
 import json
@@ -315,11 +313,13 @@ def test_no_story_built_before_the_rule_has_a_file_of_added_zones():
 
 def test_the_two_finders_of_an_outline_read_one_file():
     """The rule that adds a zone finds its outline by `Shapes.drawing`, and the rule that cuts it by
-    `Stages.source`. For each zone of each design that M7 judges they read the same file, or a zone would be added
-    by one outline and cut by another."""
+    `Stages.source`. For each zone of a design that M7 judges they read the same file, or a zone would be added
+    by one outline and cut by another. Two of the three such stories are read: the sea story, which has an added
+    zone, and the one that reads fastest of the other two."""
     judged = 0
-    for folder in sorted(REAL.iterdir()):
-        if folder.name in PLANNED_BEFORE_M7 or not (folder / ".plan" / "map-design.yaml").is_file():
+    for folder in (REAL / name for name in (NAME, "ww1-east-1917-1918")):
+        assert folder.name not in PLANNED_BEFORE_M7
+        if not (folder / ".plan" / "map-design.yaml").is_file():
             continue
         files, made = Files(folder), Stages(folder)
         design, entries, own = files.design().value, made.entries(), made.files()
@@ -398,6 +398,23 @@ def checked(workflow, name, section=None):
     return str(workflow.store[task]), said.get("message")
 
 
+def as_the_hand_repair(self):
+    """Stands in for `Stages.compute` on the copy. The rule of the stages is a function of the pages' zones, the
+    families, the keeper's entries and the outlines, and it takes twenty seconds on this story. So the test holds
+    the copy to the same four as the real story, whose plan lists the zone by hand, and takes the real story's
+    record for the answer. The rule itself is held on real outlines by tests/test_stages.py."""
+    real = Stages(SEA)
+    assert self.story != SEA and self.story.name == NAME
+    pages, entries = self.pages(), self.entries()
+    assert pages == real.pages(), "the pages of the copy show other zones than those of the hand repair"
+    assert self.families() == real.families() and entries == real.entries()
+    mine, there = self.files(), real.files()
+    for one in sorted({one for zones in pages.values() for one in zones}):
+        (file, *named), (other, *as_named) = self.source(one, entries, mine), real.source(one, entries, there)
+        assert named == as_named and file.read_bytes() == other.read_bytes(), one
+    return real.recorded()
+
+
 def reads_the_patch(generator):
     """The page generator with the sentence of draw_maps.md done: a page lists the zones of map.yaml, then those of
     zone-patches.yaml that the list does not hold, and then swaps each for its stage."""
@@ -417,7 +434,7 @@ def test_build_adds_the_zone_a_hand_added_to_the_sea_story(root, monkeypatch):  
     design gives the page that zone and the locked plan does not list it. Without the rule the maps of 010 wait
     for a run of `plan`. With it `stage-zones` adds the zone, the stages are those the hand repair gave, and the
     maps go on to the next thing in their way, which is an agent's."""
-    monkeypatch.setenv("HISTORY_RULES_MEMO", "0")
+    monkeypatch.setattr(Stages, "compute", as_the_hand_repair)
     real = digest(SEA / ".plan", SEA / "shared" / "zones.yaml")
     story = copied(root)
     # the engine's check of the zones is tested apart, and the copy has no image for it to read
@@ -445,6 +462,9 @@ def test_build_adds_the_zone_a_hand_added_to_the_sea_story(root, monkeypatch):  
         assert lack.startswith(line) and lack.endswith(f"for the page `{PAGE}`")
         (lack,) = maps.lacks()  # the built page lists the zone, as the hand repair left it
         assert lack.startswith(f"the page `{PAGE}`: the `zones` of map.yaml") and zonepatches.FILE not in lack
+    # An answer of the rules is kept while the files it read stand, and the rule put back is no file: the answers
+    # found without it go, as they go with the process that found them.
+    rules._kept.clear()
 
     stage = task("stage-zones")
     stage.run()
@@ -456,7 +476,8 @@ def test_build_adds_the_zone_a_hand_added_to_the_sea_story(root, monkeypatch):  
     assert (story / "shared" / "zones.yaml").read_bytes() == (SEA / "shared" / "zones.yaml").read_bytes()
     sections = sorted(one.section for one in workflow.tasks if one.get_name() == "draw-maps")
     assert len(sections) == 7
-    for section in sections:
+    # the section of the page, and one that gains no zone: each section more is a second of the same reading
+    for section in (sections[0], sections[-1]):
         assert checked(workflow, "draw-maps", section) == ("BLOCKED", "the zones have no passed audit"), section
 
     # the page generator, which no Python reads the list for

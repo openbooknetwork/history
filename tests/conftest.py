@@ -7,7 +7,7 @@ import winslow.util
 
 from pathlib import Path
 
-from story import constraints
+from story import constraints, strictbuild
 from story.zones import Zones
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,7 +18,11 @@ class OneWalk:
     """Winslow's `os`, with a walk of the repository that is done once. Winslow walks the whole repository for each
     registry it fills, about twenty times for one workflow, and a test that loads a workflow paid four seconds for
     it. No test adds a module to the repository, so the first walk holds for the run. A folder outside the
-    repository, such as a test's own, is walked each time."""
+    repository, such as a test's own, is walked each time.
+
+    Winslow's one walk, in `iter_dir_module_names`, reads the `.py` files of each folder and nothing else. So the
+    walk kept holds the folders with such a file alone, some fifty of thirteen thousand: to go through the others
+    again was most of the time of each test that loads a workflow."""
 
     def __init__(self):
         self.walks = {}
@@ -35,7 +39,10 @@ class OneWalk:
             for root, dirs, files in os.walk(top):
                 # as Winslow prunes: it never goes into a folder with such a name
                 dirs[:] = [name for name in dirs if not name.startswith((".", "_"))]
-                kept.append((root, tuple(dirs), tuple(files)))
+                modules = tuple(name for name in files if name.endswith(".py"))
+                # the top folder always: a walk that is not recursive ends at the first folder that is not the top
+                if modules or root == top:
+                    kept.append((root, tuple(dirs), modules))
             self.walks[top] = kept
         for root, dirs, files in self.walks[top]:
             yield root, list(dirs), list(files)
@@ -45,6 +52,30 @@ class OneWalk:
 def one_walk_of_the_repository():
     with pytest.MonkeyPatch.context() as patch:
         patch.setattr(winslow.util, "os", OneWalk())
+        yield
+
+
+@pytest.fixture(autouse=True, scope="session")
+def one_build_of_a_story_that_is_no_story_of_the_book():
+    """The task `strict-build` starts `harita build` twice in each batch over the build, half a second each. For
+    the story of a test, which is not in `content/`, harita reads no file of the story: it says that the name is
+    no story folder, and lists the stories of the book, which no test changes. So that answer is asked once for a
+    command and given again. Any other answer, as for a story of the book, is never kept."""
+    real, said = strictbuild.run, {}
+
+    def run(command, timeout=900):
+        # the folder the build writes to is a new one each time, and harita ends before it reads it
+        key = tuple(part for at, part in enumerate(command) if not (at and command[at - 1] == "--out"))
+        if key not in said:
+            lines, passed = real(command, timeout)
+            if passed or not any("is not a story folder" in line for line in lines):
+                return lines, passed
+            said[key] = (tuple(lines), passed)
+        lines, passed = said[key]
+        return list(lines), passed
+
+    with pytest.MonkeyPatch.context() as patch:
+        patch.setattr(strictbuild, "run", run)
         yield
 
 

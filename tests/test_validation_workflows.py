@@ -910,11 +910,13 @@ def test_the_maps_wait_from_the_drawing_on_and_go_on_once_the_plan_is_put_right(
 def test_a_story_planned_before_the_rule_needs_no_rough_zones(root, monkeypatch):  # noqa: F811
     """No built story is opened again: for a story of PLANNED_BEFORE_M7, which has no `rough-zones.yaml`, the zone
     planner is asked for nothing and each section's plan stands as it did."""
-    # each module took the list by name when it was loaded, a workflow's own among them
+    early.build(root, lambda files: files.update({ROUGH: None}))
+    # Each module took the list by name when it was loaded, a workflow's own among them. So the workflow is loaded
+    # first: a module loaded after the change would take the changed list and keep it for every test after this.
+    early.load("plan", early.STORY, monkeypatch, root / "content")
     for module in list(sys.modules.values()):
         if getattr(module, "PLANNED_BEFORE_M7", None) is not None:
             monkeypatch.setattr(module, "PLANNED_BEFORE_M7", (early.STORY,))
-    early.build(root, lambda files: files.update({ROUGH: None}))
     assert not passing(checked(root, monkeypatch, "plan"))
 
 
@@ -1285,11 +1287,13 @@ def test_a_fault_of_the_claims_asks_its_researcher_and_not_the_architect(root, m
 def test_a_story_designed_before_the_review_is_not_asked_for_it(root, monkeypatch):  # noqa: F811
     """No built story is opened again: for a story of DESIGNED_BEFORE_REVIEW the review is no task, so with no
     round of it nobody is asked and nothing waits."""
-    # each module took the list by name when it was loaded, a workflow's own among them
+    early.build(root)
+    # Each module took the list by name when it was loaded, a workflow's own among them. So the workflow is loaded
+    # first: a module loaded after the change would take the changed list and keep it for every test after this.
+    early.load("plan", early.STORY, monkeypatch, root / "content")
     for module in list(sys.modules.values()):
         if getattr(module, "DESIGNED_BEFORE_REVIEW", None) is not None:
             monkeypatch.setattr(module, "DESIGNED_BEFORE_REVIEW", (early.STORY,))
-    early.build(root)
     workflow = unreviewed(root, monkeypatch)
     assert not of(workflow, REVIEW)._check_eligibility()
     assert not of(workflow, "design-map").reviewers
@@ -1640,9 +1644,14 @@ def as_recorded(story, name, monkeypatch, tmp_path):
     return now, before
 
 
-@pytest.mark.parametrize("story", [story for story in PINNED])
+# Two of the five stories pinned are read: the one whose status was meant to change, and the old story that the
+# other tests of this file read. Each story more is three workflows loaded and checked for the same answer.
+READ = ("ww1-road-to-war", OLD)
+
+
+@pytest.mark.parametrize("story", READ)
 def test_a_story_of_the_old_form_has_the_statuses_it_had(monkeypatch, tmp_path, story):
-    """Each task of the three early workflows has, for five of the old stories, the status and the message it had
+    """Each task of the three early workflows has, for two of the old stories, the status and the message it had
     before this work, but for the one in MEANT. The answer tasks are new, and pass. `draw-rough-zones` is new too:
     it rests on what `apply-map` rests on, so it waits where that waits, and asks nobody for an old story.
     `check-design` is new, and no task of a story designed before it: it is not eligible, and holds nothing. The

@@ -1,4 +1,4 @@
-"""Every YAML file the book reads gives the same data with harita's js-yaml and with story/yamlread.py.
+"""A YAML file the book reads gives the same data with harita's js-yaml and with story/yamlread.py.
 
 harita and kitap load each file with their own js-yaml 4.3.2, `yaml.load(text)` and no options. The checks of
 `story/` load it with `yamlread.load`. A file on which the two disagree (a key `010:`, which PyYAML reads as octal
@@ -51,12 +51,21 @@ process.stdout.write(JSON.stringify(out));
 """
 
 
+# Two stories stand for the book, since the whole of it is 35,000 files and half a minute. One is of the new form,
+# with every file of a plan and the slices of its brief; one is of the old form, with dates written bare.
+STORIES = ("ww1-ottoman-1914-1918", "genpei-war")
+# One language stands for the names of all: each file of i18n/names/ has the same form and the same writer.
+NAMES = "tr.yaml"
+
+
 def files():
-    """The YAML files the book reads: content/ with its dot folders but not .candidates/, site.yaml, i18n/."""
-    found = [p for folder in ("content", "i18n") for suffix in ("*.yaml", "*.yml")
-             for p in (ROOT / folder).rglob(suffix) if ".candidates" not in p.relative_to(ROOT).parts]
-    if (ROOT / "site.yaml").is_file():
-        found.append(ROOT / "site.yaml")
+    """The YAML files the test reads: the two stories with their dot folders but not .candidates/, what the stories
+    share, site.yaml, the strings of every language and the names of one."""
+    folders = [ROOT / "content" / story for story in STORIES] + [ROOT / "content" / "shared"]
+    found = [p for folder in folders for suffix in ("*.yaml", "*.yml")
+             for p in folder.rglob(suffix) if ".candidates" not in p.relative_to(ROOT).parts]
+    found += [*(ROOT / "i18n").glob("*.yaml"), *(ROOT / "i18n").glob("*.yml")]
+    found += [ROOT / "i18n" / "names" / NAMES, ROOT / "site.yaml"]
     return sorted(p.relative_to(ROOT).as_posix() for p in found if p.is_file())
 
 

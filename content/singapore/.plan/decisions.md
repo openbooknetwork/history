@@ -1,0 +1,36 @@
+# Decisions
+
+- away ruling: the brief is written from the user's wishes and from about 40 articles read on 2026-12-27 — nobody is
+  at the terminal. Two points were not read in a source yet, the park at Suzhou "in the 1990s" and the limits on the
+  foreign press (a wish of the user): the survey has to find both or they go
+- the user, 2026-12-27: phase pages are allowed. This replaces an away ruling of 25 pages with no phases
+- away ruling: three phase pages for `singapore-1942`, a guess until the source map settles the count
+- away ruling: the 11 changes under Lee are ordered by turning point: army 1967, one party 1968, factories 1968,
+  housing 1968, families 1972, water 1977, model 1978, English 1979, airport 1981, clean government 1986, critics 1987
+  — the wishes ask for date order, and no page may start before the page ahead of it
+- the user, 2026-12-27: phases for the Malayan campaign too, the battle not named
+- away ruling: that battle is `slim-river-1942`, with a page and two phase pages, 31 pages in all — of Jitra, Muar and
+  the Slim River it is one fight on one road, with both sides' positions given by the hour in the article read
+- away ruling: the card `malaya-1941` becomes `jitra-1941` — a card of the whole campaign would give its end away
+  before the page of the Slim River
+- away ruling: 020 still ends in 1923, its line now tells 1921, 1923 and 1938 — Kirby dates the approval of the site
+  to February 1923 and the decision in principle to 1921
+- away ruling: who destroyed the settlement in 1613 is left in doubt — Aceh in Borschberg, the Portuguese in
+  Wikipedia
+- away ruling: 050 starts in 1978, not November 1978 — the month rests on Wikipedia alone
+- away ruling: the end of the Malay, Tamil and Chinese schools is told apart, 1979, 1982 and 1987 — Jain and Wee
+- away ruling: the landings of 8 December 1941 and March 1967 stay, and the Coldstore count is a rule — see
+  rulings.yaml
+- away ruling: two phase pages for the Slim River and three for Singapore stay — Kirby gives the first by the hour,
+  the break-through at Trolak and the drive to the bridge, and the second day by day, the landing, the fight for the
+  Jurong Line and Bukit Timah, and the last perimeter
+- the two points of the survey are met: the park at Suzhou is dated to 1994 by the Prime Minister's Office, and the
+  limits on the foreign press are in the Human Rights Watch report of 1989 and the ecoi.net document
+- away ruling: the brief is agreed at 31 pages, 3, 5, 11, 6 and 6 — every point against it is settled, and the page
+  counts did not change
+- step final-brief: done, 2026-12-27 — the brief settled and agreed, `rules.md` written, five slices cut
+- step brief: done, 2026-12-27 — `brief.md`, `brief.yaml` and `story.yaml`
+- step survey: done, 2026-12-27 — 119 articles and 62 references fetched, 0 failed; cost so far 7.87 usd
+- session outline-20261227T153830-abc49b0d: ended
+- left thin by the survey: hunger in the occupation and the return of the British, the green city, the boycotters' own
+  reasons in 1968, the years after 2015, and a coastline of the time for section 010

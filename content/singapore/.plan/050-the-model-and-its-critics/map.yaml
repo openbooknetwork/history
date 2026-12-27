@@ -1,0 +1,130 @@
+# map.yaml of section 050: the cartographer and the map auditor read it. By page id.
+# The shore of every page is the modern one: no source read gives a coastline of these years.
+a-model-for-others:
+  bbox: [98.0, -2.0, 124.0, 34.0]
+  zones: [singapore-1965, malaysia-1963, indonesia-1963, china-1978]
+  markers:
+    singapore-1978:
+      name: Singapore
+      what: "the city, which Deng visits in 1978 and the officials of China come to study; no note, since four pages share it"
+      basis: sourced
+    suzhou-1994:
+      name: Suzhou
+      what: "the industrial park that China and Singapore begin together"
+      note: "The two states begin an industrial park, 1994"
+      basis: sourced
+  tally: 2353600
+english-in-schools:
+  bbox: [103.6, 1.2, 104.1, 1.48]
+  zones: [singapore-1965, malaysia-1963, indonesia-1963]
+  markers:
+    singapore-1978:
+      name: Singapore
+      what: "the city, seat of the government that reforms the schools; no note, since four pages share it"
+      basis: sourced
+    nanyang-university-1979:
+      name: Jurong
+      what: "the campus of Nanyang University, the Chinese-language university, at 1.3428 N, 103.6825 E"
+      note: "Nanyang University, merged in 1980"
+      basis: sourced
+  tally: 2383500
+port-airport-and-metro:
+  bbox: [103.6, 1.2, 104.1, 1.48]
+  zones: [singapore-1965, malaysia-1963, indonesia-1963]
+  routes:
+    - id: singapore-metro-1987-toa-payoh
+      family: singapore
+      stations: [Yio Chu Kang, Toa Payoh]
+      passage: "Wikipedia, History of the Mass Rapid Transit (Singapore), \"Initial opening\"; the same two ends, from the south, in National Heritage Board, The Mass Rapid Transit, \"All aboard!\""
+      basis: reconstruction
+      why: "The source gives the two ends of the first five stations. The course between them is inferred from the railway of today, which still runs between these two stations."
+  markers:
+    changi-airport-1981:
+      name: Changi
+      what: "the new airport, on ground partly won from the sea"
+      note: "The new airport opens, 1 July 1981"
+      basis: sourced
+    paya-lebar-1981:
+      name: Paya Lebar
+      what: "the old airport, which becomes a base of the air force"
+      note: "The old airport closes, night of 30 June 1981"
+      basis: sourced
+    tanjong-pagar-1981:
+      name: Tanjong Pagar
+      what: "the container terminal"
+      note: "Containers land here from 23 June 1972"
+      basis: sourced
+    yio-chu-kang-1987:
+      name: Yio Chu Kang
+      what: "the north end of the first five metro stations"
+      note: "North end of the first metro line, 7 November 1987"
+      basis: sourced
+    toa-payoh-1987:
+      name: Toa Payoh
+      what: "the south end of the first five metro stations"
+      note: "South end of the first metro line, 7 November 1987"
+      basis: sourced
+  tally: 2532835
+  unmarked:
+    Kuala Lumpur: "off the map; only the first flight comes from there"
+clean-government:
+  bbox: [103.6, 1.2, 104.1, 1.48]
+  zones: [singapore-1965, malaysia-1963, indonesia-1963]
+  markers:
+    singapore-1978:
+      name: Singapore
+      what: "the city, seat of the government and of the bureau; no note, since four pages share it"
+      basis: sourced
+    istana-1986:
+      name: Istana Villa
+      what: "where the bureau first questions Teh"
+      note: "The bureau questions Teh, 2 December 1986"
+      basis: reconstruction
+      why: "The source names the villa and gives no address. It is placed in the grounds of the Istana, the president's residence, by its name."
+      rank: 1
+  tally: 2733373
+critics-in-court:
+  bbox: [103.6, 1.2, 104.1, 1.48]
+  zones: [singapore-1965, malaysia-1963, indonesia-1963]
+  markers:
+    anson-1981:
+      name: Anson
+      what: "the seat that Jeyaretnam won in 1981 and lost by his conviction; a point, no district border"
+      note: "Jeyaretnam's seat, won in 1981 and lost in 1986"
+      basis: sourced
+    eunos-1988:
+      name: Eunos
+      what: "a group district of 1988, a point in the place of that name, no district border"
+      note: "The ruling party wins by 1,279 votes, 3 September 1988"
+      basis: reconstruction
+      why: "The sources name the group district and no source read gives its borders. The point is inferred from the place of that name."
+    potong-pasir-1988:
+      name: Potong Pasir
+      what: "the one seat the opposition holds in 1988; a point, no district border"
+      note: "The one opposition seat, 3 September 1988"
+      basis: reconstruction
+      why: "The sources name the district and no source read gives its borders. The point is inferred from the place of that name."
+  tally: 2774789
+  unmarked:
+    Singapore: "the whole page lies on the island, and no one place of the arrests or the courts is in the sources read"
+    London: "off the map; the Privy Council sits there and the government placed the alleged leader there"
+after-lee:
+  bbox: [103.6, 1.2, 104.1, 1.48]
+  zones: [singapore-1965, malaysia-1963, indonesia-1963]
+  markers:
+    singapore-1978:
+      name: Singapore
+      what: "the city, where the office passes from Lee to Goh Chok Tong; no note, since four pages share it"
+      basis: sourced
+    aljunied-2011:
+      name: Aljunied
+      what: "the first group district the ruling party loses; a point, no district border"
+      note: "The first group district lost by the ruling party, 2011"
+      basis: reconstruction
+      why: "The sources name the group district and no source read gives its borders. The point is inferred from the place of that name."
+    changi-airport-2026:
+      name: Changi
+      what: "the airport on ground partly won from the sea"
+      note: "The airport, partly on land won from the sea"
+      basis: sourced
+  tally: 3047132

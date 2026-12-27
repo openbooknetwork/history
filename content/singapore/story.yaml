@@ -6,9 +6,24 @@ span: "1330 – today"
 languages: [en]
 default_language: en
 # A first extent and first lists, for the survey. The map design settles them, and the families.
-extent: [92, -11, 122, 25]
-land: [Singapore, Malaysia, Indonesia, Brunei, Thailand]
-countries: [Singapore, Malaysia, Indonesia, Brunei, Thailand, Myanmar, Laos, Cambodia, Vietnam, Philippines, China, Taiwan, India, Bangladesh]
+extent: [30.0, -12.0, 126.0, 42.0]
+land: [Singapore, Malaysia, Indonesia, Thailand, China, Hong Kong]
+countries: [Afghanistan, Akrotiri, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Br. Indian Ocean Ter., Brunei, Burundi, Cambodia, China, Comoros, Cyprus, Cyprus U.N. Buffer Zone, Dem. Rep. Congo, Dhekelia, Djibouti, Egypt, Eritrea, Ethiopia, Fr. S. Antarctic Lands, Georgia, Hong Kong, India, Indian Ocean Ter., Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kenya, Kuwait, Kyrgyzstan, Laos, Lebanon, Macao, Madagascar, Malawi, Malaysia, Maldives, Mauritius, Mongolia, Mozambique, Myanmar, N. Cyprus, Nepal, North Korea, Oman, Pakistan, Palestine, Philippines, Qatar, Russia, Rwanda, S. Sudan, Saudi Arabia, Scarborough Reef, Seychelles, Siachen Glacier, Singapore, Somalia, Somaliland, South Korea, Spratly Is., Sri Lanka, Sudan, Syria, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Turkey, Turkmenistan, Uganda, United Arab Emirates, Uzbekistan, Vietnam, Yemen, Zambia]
 tally:
   label: "Population of Singapore"
   note: "Estimates before the census of 1824, then censuses and official estimates"
+max_zoom: 16
+families:
+  singapore: {priority: 0, color: '#0e8f83', color_dark: '#4fd6c8', aliases: [singaporean, state-of-singapore]}
+  japan: {priority: 1, color: '#b03a7a', color_dark: '#e07ab0', pattern: cross, aliases: [japanese]}
+  portugal: {priority: 2, color: '#3a4fa0', color_dark: '#7f90dd', pattern: dots, aliases: [portuguese]}
+  britain: {priority: 3, color: '#c0392b', color_dark: '#ef6b5b', aliases: [british, east-india-company, indian-army, australian, australia, commonwealth]}
+  malay-rulers: {priority: 4, color: '#2e8b57', color_dark: '#5fcf8f', aliases: [singapura, malacca-sultanate, johor, temenggong]}
+  aceh: {priority: 5, color: '#5d6d7e', color_dark: '#a9b7c6', pattern: hatch, aliases: [acehnese]}
+  majapahit: {priority: 6, color: '#7d3c98', color_dark: '#c08be0', aliases: [javanese]}
+  siam: {priority: 7, color: '#d4a017', color_dark: '#f2c94c', aliases: [ayutthaya, thailand, xian, patani]}
+  netherlands: {priority: 8, color: '#e8650a', color_dark: '#ff8f40', pattern: hatch, aliases: [dutch]}
+  malaysia: {priority: 9, color: '#2d7dd2', color_dark: '#6fb6ff', aliases: [malaya, malaysian, malayan]}
+  indonesia: {priority: 10, color: '#8d6e63', color_dark: '#c4a69a', pattern: hatch, aliases: [indonesian]}
+  china: {priority: 11, color: '#a8322d', color_dark: '#e88a7d', pattern: dots, aliases: [chinese]}
+  india: {priority: 12, color: '#8a9a2b', color_dark: '#c9d86a', aliases: [indian-migrants]}

@@ -1,0 +1,73 @@
+id: slim-river-1942
+name: "Battle of the Slim River"
+date: "7 January 1942"
+prelude: "From 2 to 6 January 1942 the 11th Indian Division leaves Kampar, holds the Japanese for a day at Tapah and Ayer Kuning, and takes up its position at Trolak and the Slim River; the lead page tells these days."
+sources:
+  - file: .references/archive.org-download-war-against-japan-vol-1-WarAgainstJapanVol1-djvu.txt.txt
+    gives: "Kirby, chapter XVII: the ground, both orders of battle, the movements with their hours, and what was left of the two brigades"
+    claims: ["030.16", "030.17", "030.18", "030.20", "030.21", "030.22", "030.85"]
+  - file: .references/thegazette.co.uk-London-issue-38215-data.txt
+    gives: "Percival, section XXXIII, paragraphs 293 to 297: the break-through, the place where the tanks were stopped, and the losses"
+    claims: ["030.19", "030.20", "030.21", "030.22"]
+ground:
+  field: "One road, the trunk road of 1942, with the railway beside it in the north. From Milestone 60 to a little north of Trolak both run south-east through dense jungle that tanks cannot enter; from there the road runs through rubber estates to Kampong Slim, turns east through the Cluny Estate, and crosses the Slim River by the bridge. Kirby puts Milestone 60 three and a half miles north of Trolak. Places on the map of today, [longitude, latitude], by OpenStreetMap: Trolak [101.3784, 3.891]; Kampong Slim is taken as the town of Slim River [101.4026, 3.8311]; the Cluny Estate about [101.437, 3.844]; the bridge as the crossing of the old road, now the A121, over the river at [101.4778, 3.8506]. Reconstruction, measured along the road of today from Trolak: Milestone 60 about [101.345, 3.927], Milestone 61 about [101.352, 3.913], Milestone 62 about [101.361, 3.901]; the road then passes [101.385, 3.881], [101.385, 3.866], [101.391, 3.855], [101.395, 3.843], [101.404, 3.831], [101.414, 3.833], [101.424, 3.842], [101.437, 3.842], [101.445, 3.854], [101.457, 3.848] and [101.471, 3.850] to the bridge, and turns south by [101.483, 3.847], [101.486, 3.835] and [101.487, 3.825], where the tanks were stopped. The ground file holds the river of today; it has no road, no railway and no stream at Trolak."
+  facing: "The Japanese face south-east down the road. The 12th Brigade faces north-west up the road, one battalion behind the other. The 28th Brigade is at rest or on the march and faces no enemy as the tanks arrive."
+  front: "The width of one road: in the northern sector the road and the railway ran some 400 yards apart, with jungle on both sides (Kirby)"
+  water: true
+  basis: sourced
+sides:
+  - name: "Japan"
+    family: japan
+    units:
+      - { id: tanks, type: "tanks", commander: "Matsui Takuro, 5th Division", strength: "one tank company at the head", claim: "030.85" }
+      - { id: lorried-infantry, type: "infantry in lorries", commander: "Matsui Takuro, 5th Division", strength: "one battalion of the 42nd Regiment", claim: "030.85" }
+  - name: "Britain"
+    family: britain
+    units:
+      - { id: hyderabads, type: "infantry, the 4/19th Hyderabads", commander: "Ian Stewart, 12th Brigade", strength: "one battalion, its men unknown", claim: "030.17" }
+      - { id: punjabis-5-2, type: "infantry, the 5/2nd Punjabis", commander: "Ian Stewart, 12th Brigade", strength: "one battalion, its men unknown", claim: "030.17" }
+      - { id: argylls, type: "infantry, the 2nd Argylls", commander: "Ian Stewart, 12th Brigade", strength: "one battalion, its men unknown", claim: "030.17" }
+      - { id: punjabis-5-14, type: "infantry, the 5/14th Punjabis", commander: "Ian Stewart, 12th Brigade", strength: "one battalion, its men unknown", claim: "030.21" }
+      - { id: brigade-28, type: "infantry, the 28th Brigade at Kampong Slim", commander: "Ray Selby, 28th Brigade", strength: unknown, claim: "030.17" }
+      - { id: gurkhas-cluny, type: "infantry, the Gurkhas of the 28th Brigade in the Cluny Estate", commander: "Ray Selby, 28th Brigade", strength: unknown, claim: "030.21" }
+      - { id: guns-cluny, type: "artillery, the guns in the Cluny Estate", strength: unknown, claim: "030.21" }
+      - { id: howitzer-155, type: "artillery, a howitzer of the 155th Field Regiment", strength: "one howitzer", claim: "030.21" }
+phases:
+  - page: slim-river-trolak
+    title: "Tanks by Moonlight"
+    opens: "The tanks and the infantry in lorries stand on the trunk road north of Milestone 60. The 4/19th Hyderabads are in front at Milestone 60, the 5/2nd Punjabis between Milestones 61 and 62, and the 2nd Argylls behind them near Trolak. The 28th Brigade rests at Kampong Slim, about five miles by road south of Trolak."
+    moves:
+      - { unit: tanks, does: "attack straight down the trunk road from about 3.30 or 3.45 a.m., are held for a time between Milestones 61 and 62, go round by old loops of the road, and by about 7 a.m. are through Trolak, over a bridge that was not blown", basis: sourced, claim: "030.20" }
+      - { unit: lorried-infantry, does: "attacks down the road in lorries with the tanks", basis: sourced, claim: "030.20" }
+      - { unit: hyderabads, does: "are broken through at Milestone 60, and what is left of them falls back along the railway", basis: reconstruction, why: "The claim 030.20 has the tanks pass their place to reach the Punjabis. Kirby, in the text before the quoted words on the bridge, has their forward company overrun and the rest withdraw along the railway line; no claim says it." }
+      - { unit: punjabis-5-2, does: "hold the tanks for a time with their mines between Milestones 61 and 62, until the tanks go round them", basis: sourced, claim: "030.20" }
+      - { unit: argylls, does: "block the road at Trolak, and are passed by about 7 a.m.", basis: sourced, claim: "030.20" }
+    decides: "The northern sector is broken in under four hours, and the tanks have an unbroken bridge and an open road towards the 28th Brigade."
+  - page: slim-river-bridge-taken
+    title: "The Bridge Taken Whole"
+    opens: "The tanks are south of Trolak on the trunk road, with the infantry behind them. The 12th Brigade's forward battalions are broken or cut off round Trolak. The 5/14th Punjabis are on the road north of Kampong Slim, the 28th Brigade is moving into place from Kampong Slim, some of its Gurkhas are on the road in the Cluny Estate, where guns are parked, and the bridge lies to the east, still whole. The 155th Field Regiment is on the road south of the bridge."
+    moves:
+      - { unit: tanks, does: "run on along the road from about 7.30 a.m., through Kampong Slim and the Cluny Estate, take the Slim River bridge whole at about 8.40 a.m., and are stopped at about 9.30 a.m. two miles further on", basis: sourced, claim: "030.21" }
+      - { unit: punjabis-5-14, does: "are struck by the tanks on the road north of Kampong Slim", basis: sourced, claim: "030.21" }
+      - { unit: gurkhas-cluny, does: "are struck by the tanks in the Cluny Estate, before they are in place", basis: sourced, claim: "030.21" }
+      - { unit: guns-cluny, does: "are struck by the tanks in the Cluny Estate", basis: sourced, claim: "030.21" }
+      - { unit: howitzer-155, does: "stops the tanks at about 9.30 a.m., two miles beyond the bridge", basis: sourced, claim: "030.21" }
+      - { unit: brigade-28, does: "takes up its position by Kampong Slim while the tanks drive past", basis: reconstruction, why: "The claim 030.21 has units of the brigade moving into place, and 030.22 has a third of it left. Kirby, in the text around the quotes, has one Gurkha battalion near Kampong Slim and one on the railway take up their positions; no claim says it." }
+      - { unit: lorried-infantry, does: "follows down the road behind the tanks, and is not with them at the bridge", basis: reconstruction, why: "Kirby has the tanks drive on from Trolak without infantry, and Percival has the infantry follow up quickly; both stand in the text around the quotes of 030.21, and no claim says it." }
+    decides: "The Japanese win: the 12th Brigade is destroyed, the 28th keeps a third of its strength, and central Malaya with Kuala Lumpur lies open."
+card:
+  site: "the bridge over the Slim River, east of Kampong Slim"
+  sides:
+    - name: "Japan"
+      family: japan
+      commanders: ["Matsui Takuro"]
+      strength: "Kirby: at the head, one tank company and one infantry battalion in lorries, with some engineers"
+      strength_claims: ["030.85"]
+    - name: "Britain"
+      family: britain
+      commanders: ["Archibald Paris"]
+      strength: "Kirby: two brigades of the 11th Indian Division, the 12th and the 28th"
+      strength_claims: ["030.17", "030.83"]
+      casualties: "Kirby: the 12th Brigade all but destroyed, the 28th reduced to a third of its strength"
+      casualties_claims: ["030.22"]
+  outcome: "Japanese victory"

@@ -1,0 +1,17 @@
+asks:
+  - line: "N3 Municipal Building"
+    to: names
+    file: names.yaml
+    entry: "places: no entry for the Municipal Building, which stands in `rules` alone"
+    says: "Claim 030.57 has the Japanese surrender of 12 September 1945 at the Municipal Building in Singapore, named City Hall in 1951. The page syonan-to marks it, and a marker's name has to be a form of an entry. Proposed: a place with the name City Hall and the form Municipal Building, for the years until 1951."
+    answer:
+      ruling: changed
+      reason: "names.yaml has a place City Hall with the form Municipal Building, for the years until 22 September 1951: the marker of 1945 keeps Municipal Building."
+  - line: "N3 City Hall"
+    to: names
+    file: names.yaml
+    entry: "places: no entry for City Hall, which stands in `rules` alone"
+    says: "Claim 030.64 has Lee Kuan Yew and his ministers take the oath at City Hall on 5 June 1959. It is the only marker of the page self-government, and a marker's name has to be a form of an entry. Proposed: the same entry as for the Municipal Building."
+    answer:
+      ruling: changed
+      reason: "names.yaml has a place City Hall, the name from 22 September 1951: the marker of 1959 keeps City Hall."

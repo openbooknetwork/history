@@ -1,0 +1,217 @@
+landings-in-malaya:
+  bbox: [99.6, 1.0, 105.2, 7.6]
+  zones: [japan-landings-1941, british-malaya-1941, siam-1941, dutch-indies-1941]
+  routes:
+    - id: japan-1941-jitra
+      family: japan
+      stations: ["Songkhla", "Jitra"]
+      passage: "Kirby, The War Against Japan, vol. 1, chapters XI and XII"
+      basis: reconstruction
+      why: "Kirby gives the landing at Singora and the attack down the trunk road on Jitra. The line follows that road over the border."
+    - id: britain-1941-alor-setar
+      family: britain
+      stations: ["Jitra", "Alor Setar"]
+      passage: "Kirby, The War Against Japan, vol. 1, chapter XII; Percival, despatch, section XXII, paragraph 170"
+      basis: sourced
+  markers:
+    kota-bharu:
+      name: "Kota Bharu"
+      what: "where the first Japanese troops landed, on the beaches of Badang and Sabak"
+      note: "First landing in Malaya, just after midnight, 8 December"
+      basis: sourced
+    singora:
+      name: "Songkhla (then Singora)"
+      what: "where the main force landed, with Pattani"
+      note: "The main force lands before dawn, 8 December 1941"
+      basis: sourced
+    patani-landing:
+      name: "Pattani (then Patani)"
+      what: "the second landing in Thailand"
+      note: "Japanese troops land before dawn, 8 December 1941"
+      basis: sourced
+    jitra:
+      name: "Jitra"
+      what: "the town of the battle; it waits under the battle's card"
+      note: "The 11th Indian Division is beaten, 11 to 13 December 1941"
+      basis: sourced
+    force-z-sunk:
+      name: "off Kuantan"
+      what: "where the two capital ships were sunk, in the sea off Kuantan"
+      note: "Prince of Wales and Repulse sunk from the air, 10 December"
+      basis: reconstruction
+      why: "The claims say off Kuantan. Kirby has the ships sixty miles east-north-east of Kuantan at dawn, off the town at 8 a.m., and then on a course to the north and east. No file read gives the point, so the icon stands in the open sea east of Kuantan."
+    singapore-raid-1941:
+      name: "Singapore"
+      what: "the town bombed in the first hours of the war, and the base of the two ships"
+      note: "Bombed before dawn, 8 December 1941"
+      basis: sourced
+  tally: 767700
+  unmarked:
+    Alor Setar: "the route of the withdrawal ends there, and the page has seven icons"
+    Badang: "one of the two beaches at Kota Bharu, which is marked"
+    Sabak: "one of the two beaches at Kota Bharu, which is marked"
+slim-river:
+  bbox: [99.9, 2.9, 102.3, 5.7]
+  zones: [japan-kampar-1942, british-malaya-1941, siam-1941, dutch-indies-1941]
+  routes:
+    - id: japan-1942-teluk-intan
+      family: japan
+      stations: ["Perak River", "Teluk Intan"]
+      passage: "Kirby, The War Against Japan, vol. 1, chapter XIV; Percival, despatch, section XXXIII, paragraph 285"
+      basis: reconstruction
+      why: "Both accounts have the troops come down the Perak River in boats to Telok Anson. The passages do not say where they got into the boats, so the line starts on the lower river."
+    - id: britain-1942-slim-river
+      family: britain
+      stations: ["Kampar", "Tapah", "Trolak", "Slim River"]
+      passage: "Kirby, The War Against Japan, vol. 1, chapters XIV and XVII; Percival, despatch, section XXXIII, paragraph 286"
+      basis: reconstruction
+      why: "The withdrawal from Kampar and the new position at Trolak and the Slim River are given, with a stand north of Tapah on 3 January. The line joins them by the trunk road. The brigades did not all start from Kampar: the line stands for the division."
+  markers:
+    penang:
+      name: "Penang"
+      what: "the island given up in December"
+      note: "Evacuated by the night of 16 to 17 December 1941"
+      basis: sourced
+    kampar:
+      name: "Kampar"
+      what: "the position the 11th Indian Division held for two days and had to leave"
+      note: "Given up in the night of 2 to 3 January 1942"
+      basis: sourced
+    telok-anson:
+      name: "Teluk Intan (then Telok Anson)"
+      what: "the landing behind Kampar"
+      note: "Japanese troops land from boats, 2 January 1942"
+      basis: sourced
+    trolak:
+      name: "Trolak"
+      what: "the northern sector of the new position, held by the 12th Brigade"
+      note: "The 12th Brigade digs in, 4 to 6 January 1942"
+      basis: sourced
+    slim-river-bridge:
+      name: "Slim River"
+      what: "the southern sector of the new position, held by the 28th Brigade, with the road bridge at its east end; it waits under the battle's card"
+      note: "The 28th Brigade rests west of here, 4 to 6 January 1942"
+      basis: sourced
+    kuala-lumpur:
+      name: "Kuala Lumpur"
+      what: "where the trunk road leads, with the airfield the division has to cover"
+      note: "The Japanese 5th Division is ordered here by road"
+      basis: sourced
+  tally: 767700
+  unmarked:
+    Tapah: "a station of the route that the text only passes through, and the page has seven icons"
+    Ayer Kuning: "the text only passes through it"
+    Kampong Slim: "some seven miles by road west of the bridge, where the marker of the Slim River stands; the phase pages show it"
+    Port Klang: "the text only names its airfield"
+    Perak River: "the route of the landing starts on it"
+    Singapore: "far outside the frame"
+singapore-besieged:
+  bbox: [101.2, 1.0, 104.5, 3.5]
+  zones: [japan-kuala-lumpur-1942, british-malaya-1941, dutch-indies-1941]
+  routes:
+    - id: britain-1942-singapore
+      family: britain
+      stations: ["Kuala Lumpur", "Singapore"]
+      passage: "Kirby, The War Against Japan, vol. 1, chapters XVII and XX; Percival, despatch, sections XXXVIII and XXXIX"
+      basis: reconstruction
+      why: "The claims give the start at Kuala Lumpur and the crossing by the causeway. The line joins them by the trunk road through Johor and stands for the whole force, whose parts came down several roads."
+  markers:
+    kuala-lumpur-1942:
+      name: "Kuala Lumpur"
+      what: "the town the Japanese enter as the page opens"
+      note: "Japanese troops enter at 8 p.m., 11 January 1942"
+      basis: sourced
+    causeway-gap:
+      name: "Johor Strait"
+      what: "the causeway between Johor and the island, cut behind the last troops"
+      note: "The causeway is blown up, morning of 31 January 1942"
+      basis: sourced
+      rank: 2
+    singapore-town:
+      name: "Singapore"
+      what: "the town, crowded with refugees, and the garrison round it"
+      note: "Refugees crowd the town by the end of January 1942"
+      basis: sourced
+      rank: 1
+  tally: 767700
+  unmarked:
+    Skudai River: "on this frame it would stand on the causeway's icon; the first phase page shows the crossing"
+    Tebrau River: "on this frame it would stand on the causeway's icon; the phase pages show the crossing"
+    Sembawang: "on this frame it would stand on the causeway's icon"
+    Johor: "the state the retreat runs through, and no single place of the event"
+syonan-to:
+  bbox: [103.58, 1.18, 104.1, 1.5]
+  zones: [japan-syonan-1942]
+  routes: []
+  markers:
+    syonan-to:
+      name: "Singapore (Syonan-to)"
+      what: "the occupied town, by its Japanese name"
+      note: "Ruled by Japan, February 1942 to September 1945"
+      basis: sourced
+      rank: 2
+    changi-beach:
+      name: "Changi"
+      what: "a place on the coast where men were taken to be killed"
+      note: "Chinese men are killed here, February and March 1942"
+      basis: sourced
+    punggol-beach:
+      name: "Punggol"
+      what: "a place on the coast where men were taken to be killed"
+      note: "Chinese men are killed here, February and March 1942"
+      basis: sourced
+    municipal-building:
+      name: "Municipal Building"
+      what: "where the Japanese signed the formal surrender; named City Hall in 1951"
+      note: "The Japanese surrender, 12 September 1945"
+      basis: sourced
+      rank: 1
+  tally: 900000
+self-government:
+  bbox: [103.58, 1.14, 104.1, 1.56]
+  zones: [british-colonies-1946, malaya-1959]
+  routes: []
+  markers:
+    city-hall:
+      name: "City Hall"
+      what: "where Lee Kuan Yew and his ministers took the oath"
+      note: "Lee and his ministers are sworn in, 5 June 1959"
+      basis: sourced
+  tally: 1579600
+  unmarked:
+    Singapore: "City Hall stands in the town, and the two icons would stand on each other"
+    London: "the talks there are told as the past, far outside the frame"
+malaysia-and-separation:
+  bbox: [98.5, -7.0, 119.5, 7.5]
+  zones: [singapore-state-1959, malaysia-1963, indonesia-1963]
+  bare:
+    british-borneo-1959: "The page tells of the Malaysia that Sarawak and Sabah joined in September 1963, and malaysia-1963 covers their land, as the map design says."
+  routes: []
+  markers:
+    state-of-singapore:
+      name: "Singapore"
+      what: "the state that joined Malaysia and left it"
+      note: "In Malaysia from 16 September 1963 to 9 August 1965"
+      basis: sourced
+      rank: 2
+    kuala-lumpur-1965:
+      name: "Kuala Lumpur"
+      what: "the seat of the central government, where the separation was signed"
+      note: "The separation is signed, 7 August 1965"
+      basis: sourced
+    sarawak:
+      name: "Sarawak"
+      what: "a colony that joined Malaysia with Singapore"
+      note: "Joins Malaysia, 16 September 1963"
+      basis: sourced
+    sabah:
+      name: "Sabah (then North Borneo)"
+      what: "a colony that joined Malaysia with Singapore"
+      note: "Joins Malaysia, 16 September 1963"
+      basis: sourced
+    jakarta:
+      name: "Jakarta"
+      what: "the capital of Indonesia, which opposed Malaysia"
+      note: "Indonesia opposes the new Malaysia, 1963"
+      basis: sourced
+  tally: 1795000

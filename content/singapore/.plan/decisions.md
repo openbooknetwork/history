@@ -44,3 +44,16 @@
 - step pre-plan-check: done, 2026-12-27 — the editor passed them in two rounds; cost so far 16.14 usd
 - away ruling: page titles are in title case, now a rule — sections 010 to 030 came in sentence case, 040 and 050 did not
 - session pre-plan-20261227T161824-26d50107: ended
+- away ruling: 020.77, the population in 1923 and 1938, is told with its doubt — the brief wants the tally on every
+  page and no other claim gives these years; this goes past the rule "doubt only where the page has no other claim",
+  so the user should look at it
+- away ruling: 030.23, 030.42, 040.41, 050.7, 050.33, 050.76 and 050.81 are dropped — Wikipedia alone gives them, and
+  each page has other claims to stand on
+- away ruling: 040.40 and 040.46 are dropped too, though the research did not mark them thin — the page `one-party`
+  turned on both, the seven seats with their markers and the government's words on the boycott
+- to do, by the section coordinators in `write-plan`, who may change `tells` and `markers`: `one-party` loses the
+  markers of the seven seats and the sentence on a communist revolution; `after-lee` loses the marker
+  `parliament-house-2015` where nothing else carries it, and tells new land from 050.29 alone
+- step research, names, map-design, rough-zones, plans, plan-check: done, 2026-12-27 — five claim files, names, the map
+  design, five section plans and two battle plans, all 39 tasks completed; cost so far 104.39 usd
+- session plan-20261227T164937-d5007867: ended

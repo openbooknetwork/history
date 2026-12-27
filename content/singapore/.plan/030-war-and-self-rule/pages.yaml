@@ -1,48 +1,97 @@
 - id: landings-in-malaya
-  title: "The landings in Malaya"
+  title: "The Landings in Malaya"
   date: "8 – 13 December 1941"
   when: "1941-12-08"
   until: "1941-12-13"
-  tells: "In the first hours of 8 December 1941 Japanese troops land at Kota Bharu in Malaya and at Singora and Patani in Siam. On 10 December Japanese aircraft sink the Prince of Wales and the Repulse, the two capital ships sent to Singapore. The column from Singora comes down the trunk road and beats the 11th Indian Division at Jitra, 11 to 13 December."
-  markers: [kota-bharu, singora, patani-landing, jitra, force-z-sunk, singapore-base]
+  tells: "In the first hours of 8 December 1941 Japanese troops land at Kota Bharu in Malaya, and before dawn at Songkhla (then Singora) and Pattani (then Patani) in Thailand (Siam). On 10 December Japanese aircraft sink the Prince of Wales and the Repulse, the two capital ships sent to Singapore. The column from Songkhla comes down the trunk road and beats the 11th Indian Division at Jitra, 11 to 13 December."
+  rests_on: ["030.1", "030.2", "030.3", "030.4", "030.5", "030.6", "030.7", "030.8", "030.9", "030.10", "030.11", "030.12", "030.45", "030.81", "030.82", "030.83", "030.84"]
+  markers: [kota-bharu, singora, patani-landing, jitra, force-z-sunk, singapore-raid-1941]
   battles: [{ id: jitra-1941, phases: false }]
 - id: slim-river
-  title: "One road to Kuala Lumpur"
+  title: "One Road to Kuala Lumpur"
   date: "2 – 6 January 1942"
   when: "1942-01-02"
   until: "1942-01-06"
-  tells: "Penang has been given up, and landings on the coast behind it force the 11th Indian Division to leave Kampar. Yamashita sends the 5th Division with a tank battalion down the trunk road towards Kuala Lumpur. Two tired brigades under Paris dig in along the road at Trolak and the Slim River, to win time for the reinforcements on their way to Singapore."
-  markers: [penang, kampar, telok-anson, trolak, slim-river-bridge, tanjong-malim, kuala-lumpur]
+  tells: "Penang has been given up, and landings on the coast behind it force the 11th Indian Division to leave Kampar, in Perak. Yamashita sends the 5th Division with a tank battalion down the trunk road towards Kuala Lumpur. Paris has two tired brigades along the road at Trolak and the Slim River, to win time for the reinforcements on their way to Singapore."
+  rests_on: ["030.5", "030.6", "030.13", "030.14", "030.15", "030.16", "030.17", "030.18", "030.19", "030.45", "030.83", "030.88", "030.89", "030.90", "030.91"]
+  markers: [penang, kampar, telok-anson, trolak, slim-river-bridge, kuala-lumpur]
   battles: [{ id: slim-river-1942, phases: true }]
+- id: slim-river-trolak
+  title: "Tanks by Moonlight"
+  date: "7 January 1942, before dawn"
+  when: "1942-01-07"
+  phase_of: slim-river-1942
+  tells: "From about 3.30 or 3.45 a.m., in moonlight, Japanese tanks with infantry in lorries attack straight down the trunk road. Mines and the 5/2nd Punjabis hold them for a time between Milestones 61 and 62, until they go round by old loops of the road. By about 7 a.m. they have passed the road blocks of the 2nd Argylls, and the bridge at Trolak is not blown."
+  markers: []
+  battles: []
+- id: slim-river-bridge-taken
+  title: "The Bridge Taken Whole"
+  date: "7 January 1942, morning"
+  when: "1942-01-07"
+  phase_of: slim-river-1942
+  tells: "From about 7.30 a.m. the tanks run into troops who are still on the march or moving into place: the 5/14th Punjabis north of Kampong Slim, then the Gurkhas and the guns in the Cluny Estate. At about 8.40 a.m. they take the Slim River bridge whole, and at about 9.30 a.m. a howitzer of the 155th Field Regiment stops them two miles further on. The 12th Brigade is destroyed, the 28th keeps a third of its strength, and central Malaya with Kuala Lumpur lies open."
+  markers: []
+  battles: []
 - id: singapore-besieged
-  title: "The causeway is cut"
+  title: "The Causeway Is Cut"
   date: "11 January – 7 February 1942"
   when: "1942-01-11"
   until: "1942-02-07"
-  tells: "The Japanese enter Kuala Lumpur, and the retreat goes on through Johore. On the last morning of January the rearguard crosses to Singapore and the causeway is blown up behind it. Percival has to hold the whole coast of the island, and Yamashita gathers three divisions in Johore for the crossing of the strait."
-  markers: [kuala-lumpur, johore-bahru, causeway-gap, singapore-base, singapore-town]
+  tells: "The Japanese enter Kuala Lumpur, and the retreat goes on through Johor. On the last morning of January the rearguard crosses to Singapore and the causeway is blown up behind it. Percival has to hold the whole coast of the island, and Yamashita gathers three divisions in Johor for the crossing of the strait."
+  rests_on: ["030.5", "030.6", "030.24", "030.25", "030.26", "030.27", "030.28", "030.29", "030.30", "030.31", "030.43", "030.45", "030.87"]
+  markers: [kuala-lumpur-1942, causeway-gap, singapore-town]
   battles: [{ id: singapore-1942, phases: true }]
+- id: singapore-the-landings
+  title: "The Landings"
+  date: "8 – 10 February 1942"
+  when: "1942-02-08"
+  until: "1942-02-10"
+  tells: "In the night of 8 to 9 February the 18th and 5th Divisions cross the strait and land on the north-west coast, where the 22nd Australian Brigade stands alone. By one account 13,000 men are ashore in that night. The three Australian battalions break up as they fall back in the dark by Ama Keng and Tengah airfield to Bulim, and the brigade is no longer a whole one. The next night the Imperial Guards land west of the causeway. The 27th Australian Brigade withdraws before dawn on 10 February and leaves the causeway end of the trunk road open."
+  phase_of: singapore-1942
+  markers: []
+  battles: []
+- id: singapore-bukit-timah
+  title: "The Road to Bukit Timah"
+  date: "10 – 11 February 1942"
+  when: "1942-02-10"
+  until: "1942-02-11"
+  tells: "The Jurong Line, the defenders' line across the west of the island, is given up on 10 February, before the Japanese main force has attacked it: brigade commanders act on their own reading of an order about a last line round the town. That night the 5th Division comes down the road with tanks and is at Bukit Timah about midnight, while the 18th Division attacks along the Jurong Road. A British counter-attack on 11 February fails."
+  phase_of: singapore-1942
+  markers: []
+  battles: []
+- id: singapore-the-last-perimeter
+  title: "The Last Perimeter"
+  date: "12 – 15 February 1942"
+  when: "1942-02-12"
+  until: "1942-02-15"
+  tells: "In the night of 12 to 13 February the garrison draws back to a line of twenty-eight miles round a town with nearly one million civilians. On 13 February the 18th Division takes The Gap on the Pasir Panjang ridge, and on 14 February the Japanese push on to Alexandra and their tanks reach Mount Pleasant Road. Japanese troops kill staff and patients of the Alexandra Military Hospital, on 14 or 15 February. The reservoirs are lost and the town's water is failing. On 15 February Percival signs the surrender to Yamashita at the Ford factory near Bukit Timah, and the fighting ends at 8.30 p.m."
+  phase_of: singapore-1942
+  markers: []
+  battles: []
 - id: syonan-to
   title: "Syonan-to"
   date: "February 1942 – September 1945"
   when: "1942-02-18"
   until: "1945-09-12"
   tells: "Japan rules Singapore as Syonan-to. In the Sook Ching, from February to March 1942, Chinese men of 18 to 50 are called to screening centres, and those judged anti-Japanese are taken away and killed; the counts of the dead differ widely. Food runs short and the occupation money loses its value. British forces return in September 1945, and the Japanese sign the surrender at the Municipal Building on 12 September."
-  markers: [syonan-to, chinatown-screening, changi-beach, municipal-building]
+  rests_on: ["030.44", "030.45", "030.46", "030.47", "030.48", "030.49", "030.50", "030.51", "030.52", "030.53", "030.54", "030.55", "030.56", "030.57"]
+  markers: [syonan-to, changi-beach, punggol-beach, municipal-building]
   battles: []
 - id: self-government
-  title: "Lee comes to power"
+  title: "Lee Comes to Power"
   date: "30 May – 5 June 1959"
   when: "1959-05-30"
   until: "1959-06-05"
-  tells: "Singapore has been a crown colony of its own since 1946, and its chief ministers David Marshall and Lim Yew Hock have bargained with Britain for self-rule. On 30 May 1959 the People's Action Party wins 43 of the 51 seats. The new constitution comes into force on 3 June, and Lee Kuan Yew takes office as prime minister on 5 June; Britain keeps foreign affairs and a share in internal security."
-  markers: [singapore-town, city-hall]
+  tells: "Singapore has been a crown colony of its own since 1946, and its chief ministers David Marshall and Lim Yew Hock have bargained with Britain for self-rule. On 30 May 1959 the People's Action Party wins 43 of the 51 seats. The new constitution comes into force on 3 June, and Lee Kuan Yew takes office as prime minister on 5 June; Britain keeps defence, foreign affairs and a share in internal security."
+  rests_on: ["030.58", "030.59", "030.60", "030.61", "030.62", "030.63", "030.64", "030.65", "030.66"]
+  markers: [city-hall]
   battles: []
 - id: malaysia-and-separation
-  title: "Into Malaysia and out"
+  title: "Into Malaysia and Out"
   date: "February 1963 – August 1965"
   when: "1963-02-02"
   until: "1965-08-09"
-  tells: "After the vote of 1962 for a union with Malaya, Operation Coldstore holds leaders of the left without trial on 2 February 1963; the government calls it a blow against a communist plot, and its critics a blow against the opposition. Singapore joins Malaysia on 16 September 1963. Indonesia opposes the new state, the parties of Singapore and Kuala Lumpur quarrel, and riots between Malays and Chinese break out in July and September 1964. On 9 August 1965 Singapore leaves and is independent."
-  markers: [state-of-singapore, kuala-lumpur, sarawak, sabah, jakarta, geylang]
+  tells: "After the vote of 1962 for a union with Malaya, Operation Coldstore holds leaders of the left without trial in the first days of February 1963; the arrests are called a blow against communist subversion, and critics call them a blow against the opposition. Singapore joins Malaysia on 16 September 1963. Indonesia opposes the new state, the governments of Singapore and Kuala Lumpur quarrel, and riots between Malays and Chinese break out in July and September 1964. On 9 August 1965 Singapore leaves and is independent."
+  rests_on: ["030.67", "030.68", "030.69", "030.70", "030.71", "030.72", "030.73", "030.74", "030.75", "030.76", "030.77", "030.78", "030.79", "030.80", "030.86"]
+  markers: [state-of-singapore, kuala-lumpur-1965, sarawak, sabah, jakarta]
   battles: []

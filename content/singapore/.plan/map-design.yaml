@@ -1,0 +1,473 @@
+# west, south, east, north: from the Suez Canal to Shanghai, from Beijing to Java
+extent: [30, -12, 126, 42]
+land: ["Singapore", "Malaysia", "Indonesia", "Thailand", "China", "Hong Kong"]
+countries: ["Afghanistan", "Akrotiri", "Armenia", "Azerbaijan", "Bahrain", "Bangladesh", "Bhutan", "Br. Indian Ocean Ter.", "Brunei", "Burundi", "Cambodia", "China", "Comoros", "Cyprus", "Cyprus U.N. Buffer Zone", "Dem. Rep. Congo", "Dhekelia", "Djibouti", "Egypt", "Eritrea", "Ethiopia", "Fr. S. Antarctic Lands", "Georgia", "Hong Kong", "India", "Indian Ocean Ter.", "Indonesia", "Iran", "Iraq", "Israel", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kuwait", "Kyrgyzstan", "Laos", "Lebanon", "Macao", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mauritius", "Mongolia", "Mozambique", "Myanmar", "N. Cyprus", "Nepal", "North Korea", "Oman", "Pakistan", "Palestine", "Philippines", "Qatar", "Russia", "Rwanda", "S. Sudan", "Saudi Arabia", "Scarborough Reef", "Seychelles", "Siachen Glacier", "Singapore", "Somalia", "Somaliland", "South Korea", "Spratly Is.", "Sri Lanka", "Sudan", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "Timor-Leste", "Turkey", "Turkmenistan", "Uganda", "United Arab Emirates", "Uzbekistan", "Vietnam", "Yemen", "Zambia"]
+max_zoom: 16
+families:
+  - id: singapore
+    state: "The State of Singapore: self-governing from June 1959, a state of Malaysia from 1963, independent from 9 August 1965."
+    priority: 0
+    color: "#0e8f83"
+    color_dark: "#4fd6c8"
+    aliases: ["singaporean", "state-of-singapore"]
+    sections: ["030", "040", "050"]
+  - id: japan
+    state: "The Japanese Empire, its 25th Army in Malaya and Singapore and the land it held there from December 1941 to September 1945."
+    priority: 1
+    color: "#b03a7a"
+    color_dark: "#e07ab0"
+    pattern: cross
+    aliases: ["japanese"]
+    sections: ["030"]
+  - id: portugal
+    state: "Portugal, which held Malacca from 1511, and its ships."
+    priority: 2
+    color: "#3a4fa0"
+    color_dark: "#7f90dd"
+    pattern: dots
+    aliases: ["portuguese"]
+    sections: ["010"]
+  - id: britain
+    state: "Britain and the East India Company: Penang, Malacca, Singapore, British Malaya and Hong Kong, the ships, and the British, Indian, Australian and Malayan troops of 1941 and 1942."
+    priority: 3
+    color: "#c0392b"
+    color_dark: "#ef6b5b"
+    aliases: ["british", "east-india-company", "indian-army", "australian", "australia", "commonwealth"]
+    sections: ["020", "030", "040"]
+  - id: malay-rulers
+    state: "The Malay rulers of the island in turn: the kingdom of Singapura, the sultans of Malacca, and the sultanate of Johor with the Temenggong."
+    priority: 4
+    color: "#2e8b57"
+    color_dark: "#5fcf8f"
+    aliases: ["singapura", "malacca-sultanate", "johor", "temenggong"]
+    sections: ["010", "020"]
+  - id: aceh
+    state: "The sultanate of Aceh, at the north end of Sumatra, and its fleet of 1613."
+    priority: 5
+    color: "#5d6d7e"
+    color_dark: "#a9b7c6"
+    pattern: hatch
+    aliases: ["acehnese"]
+    sections: ["010"]
+  - id: majapahit
+    state: "Majapahit, the kingdom on Java that claimed Temasek, and the Javanese ships of the Malay Annals."
+    priority: 6
+    color: "#7d3c98"
+    color_dark: "#c08be0"
+    aliases: ["javanese"]
+    sections: ["010"]
+  - id: siam
+    state: "Siam: the Xian of Wang Dayuan, the kingdom of Ayutthaya with its vassal Patani, and the Siam of December 1941."
+    priority: 7
+    color: "#d4a017"
+    color_dark: "#f2c94c"
+    aliases: ["ayutthaya", "thailand", "xian", "patani"]
+    sections: ["010", "030"]
+  - id: netherlands
+    state: "The Netherlands: Malacca until 1825, Java, Riau and the islands south of the Strait of Singapore."
+    priority: 8
+    color: "#e8650a"
+    color_dark: "#ff8f40"
+    pattern: hatch
+    aliases: ["dutch"]
+    sections: ["010", "020", "030"]
+  - id: malaysia
+    state: "The Federation of Malaya, and from 16 September 1963 Malaysia."
+    priority: 9
+    color: "#2d7dd2"
+    color_dark: "#6fb6ff"
+    aliases: ["malaya", "malaysian", "malayan"]
+    sections: ["030", "040", "050"]
+  - id: indonesia
+    state: "Indonesia, which opposed Malaysia from 1963, and is the neighbour to the south after it."
+    priority: 10
+    color: "#8d6e63"
+    color_dark: "#c4a69a"
+    pattern: hatch
+    aliases: ["indonesian"]
+    sections: ["030", "040", "050"]
+  - id: china
+    state: "China: its traders and migrants, and from 1978 the People's Republic."
+    priority: 11
+    color: "#a8322d"
+    color_dark: "#e88a7d"
+    pattern: dots
+    aliases: ["chinese"]
+    sections: ["010", "020", "050"]
+  - id: india
+    state: "The migrants and convicts who came to Singapore from India. A family of routes and markers, with no zone."
+    priority: 12
+    color: "#8a9a2b"
+    color_dark: "#c9d86a"
+    aliases: ["indian-migrants"]
+    sections: ["020"]
+zones:
+  # ---- 010: Temasek between Siam and Majapahit, then Malacca and Johor
+  - id: singapura-1330
+    family: malay-rulers
+    land: "Singapore Island, with the settlement of Banzu on Fort Canning Hill and the strait of Longyamen off its south shore."
+    years: "About 1330 to about 1400"
+    stands: [{ from: "1330", to: "1400" }]
+    basis: "The claims place the settlement on the hill and the flat ground by the Singapore River, and the strait at the west entrance of Keppel Harbour. None says how far the town's rule went: the whole island is inferred. The start is about the time of Wang Dayuan's voyages, the end about when the hill was left."
+    claims: ["010.1", "010.3", "010.5", "010.33"]
+    reconstruction: true
+    sections: ["010"]
+  - id: majapahit-1330
+    family: majapahit
+    land: "The island of Java. Temasek, which it claimed, is left out."
+    years: "14th century"
+    stands: [{ from: "1330", to: "1400" }]
+    basis: "The claims have Majapahit on Java in the 14th century, and call its hold on Temasek a claim and no proof of rule. No source gives its borders: the whole of Java is inferred, and so are the first and the last year, which are those of the pages."
+    claims: ["010.13", "010.14", "010.21"]
+    reconstruction: true
+    sections: ["010"]
+  - id: siam-1330
+    family: siam
+    land: "The plain of the lower Chao Phraya, round the place of Ayutthaya, down to the head of the Gulf of Siam. Temasek, which Siam claimed at one time or another, is left out."
+    years: "14th century"
+    stands: [{ from: "1330", to: "1395" }]
+    basis: "The claims have Siam north of Temasek in the 14th century, and Wang's Xian as a name later used for Siam. No source gives its land: the plain is inferred from the seat of the later kingdom, Ayutthaya, and the years are those of the page."
+    claims: ["010.12", "010.14"]
+    reconstruction: true
+    sections: ["010"]
+  - id: siam-1396
+    family: siam
+    land: "The plain of the lower Chao Phraya round Ayutthaya, and its vassal Patani on the east coast of the peninsula, with the coast between them."
+    years: "End of the 14th century"
+    stands: [{ from: "1396", to: "1400" }]
+    basis: "The claim has Patani as a vassal of Ayutthaya at the end of the 14th century, with no year: 1396 is the year one account gives for the fall of Singapura. The coast between the two places is inferred, and no source gives a border."
+    claims: ["010.20", "010.30"]
+    reconstruction: true
+    sections: ["010"]
+  - id: portuguese-malacca-1511
+    family: portugal
+    land: "The town of Malacca with the ground close round it."
+    years: "1511 to 1613"
+    stands: [{ from: "1511-08-24", to: "1613" }]
+    basis: "The Portuguese took Malacca in 1511. The day is disputed: 24 August, the later of the two given, is taken. No source gives how far they held the land behind the town: a small ground is inferred. That they held it to 1613 is inferred too, as no claim has them lose it."
+    claims: ["010.37", "010.49"]
+    reconstruction: true
+    sections: ["010"]
+  - id: malacca-singapore-1401
+    family: malay-rulers
+    land: "Singapore Island, held by the sultans of Malacca. Their seats at Malacca, and after 1511 on Bintan, are left out."
+    years: "15th century to 1527"
+    stands: [{ from: "1401", to: "1527" }]
+    basis: "The claims give Singapore to the sultans of Malacca in the 15th century, make it a base of their fleet, and have their admiral live there after 1511. No source read gives the year it came under them: the start is inferred from the end of the zone of Singapura. The end is inferred too, as the last year before Johor was founded in 1528. That the whole island was theirs is inferred. Malacca and Bintan are left out because no claim says how far the sultans' land ran round either seat."
+    claims: ["010.35", "010.36", "010.38", "010.40", "010.41"]
+    reconstruction: true
+    sections: ["010"]
+  - id: johor-1528
+    family: malay-rulers
+    land: "The south end of the peninsula along the Johor River, with Batu Sawar, and Singapore Island."
+    years: "1528 to 1613"
+    stands: [{ from: "1528", to: "1613" }]
+    basis: "The claims date the founding of Johor to 1528, put its capitals along the Johor River and give it Singapore. No source gives its border inland or its islands: the land on both sides of the river is inferred."
+    claims: ["010.40", "010.42"]
+    reconstruction: true
+    sections: ["010"]
+  - id: aceh-1613
+    family: aceh
+    land: "The north end of Sumatra."
+    years: "1613"
+    stands: [{ from: "1613", to: "1613" }]
+    basis: "The claim has the sultan of Aceh attack Johor by sea in 1613. No source read gives the land of Aceh: the north end of Sumatra is inferred from the place of that name. The zone says nothing of who destroyed the settlement at Singapore, which is disputed."
+    claims: ["010.46", "010.47"]
+    reconstruction: true
+    sections: ["010"]
+  # ---- 020: the British post, the straits divided, the settlements and British Malaya
+  - id: british-posts-1819
+    family: britain
+    land: "Penang; Bencoolen on the west coast of Sumatra; and on Singapore Island only the strip of shore from Tanjong Malang to Tanjong Katong, about a mile deep."
+    years: "1819 to 1824"
+    stands: [{ from: "1819-02-06", to: "1824-08-01" }]
+    basis: "Penang was British from 1786, and Raffles governed Bencoolen. The treaty of 6 February 1819 allowed the post and named no limits: the strip is that of the arrangement of 26 June 1819, which one source gives under the February treaty, and it is drawn from February by inference. The treaty ceded no land."
+    claims: ["020.3", "020.13", "020.16", "020.17", "020.22", "020.79"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["raffles-lands", "the-straits-divided"] }
+  - id: british-posts-1824
+    family: britain
+    land: "Penang, Bencoolen on the west coast of Sumatra, and the whole of Singapore Island with the islets close round it."
+    years: "1824 to 1825"
+    stands: [{ from: "1824-08-02", to: "1825-02-28" }]
+    basis: "The sultan and the Temenggong ceded the whole island, with its islets, on 2 August 1824. Bencoolen and Malacca were to change hands on 1 March 1825, so until then Bencoolen is British here and Malacca is Dutch."
+    claims: ["020.22", "020.25", "020.26", "020.28", "020.31", "020.32"]
+    sections: ["020"]
+    pages: { "020": ["the-straits-divided"] }
+  - id: straits-settlements-1825
+    family: britain
+    land: "Penang, the town of Malacca with the ground round it, and the whole of Singapore Island."
+    years: "1825 to 1913"
+    stands: [{ from: "1825-03-01", to: "1913" }]
+    basis: "Malacca was to pass to Britain on 1 March 1825; the three places were joined under one government in 1826 and became a crown colony on 1 April 1867. No claim gives the limits of the ground at Malacca, which is inferred. The zone ends where that of British Malaya begins."
+    claims: ["020.22", "020.25", "020.28", "020.32", "020.36", "020.45"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["the-straits-settlements", "steam-tin-and-rubber"] }
+  - id: johor-1819
+    family: malay-rulers
+    land: "The whole of Singapore Island, and the mainland of Johor across the strait. From 6 February 1819 the British strip of shore lies over it. Riau, which the Dutch controlled, is left out."
+    years: "1819 to 1824"
+    stands: [{ from: "1819-01", to: "1824-08-01" }]
+    basis: "The Temenggong was the Malay chief on the island before the British came. The treaty of 6 February 1819 allowed a trading post and ceded no land, and the Malay rulers were held to own the land even inside the post. So the zone keeps the whole island, and the British strip, which has the lower priority number, lies over it from that day. The claims make the Temenggong an officer of the sultanate of Johor. How far Johor ran inland on the peninsula is in no claim, and is inferred."
+    claims: ["020.9", "020.12", "020.13", "020.16", "020.17", "020.29"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["raffles-lands", "the-straits-divided"] }
+  - id: johor-1824
+    family: malay-rulers
+    land: "The mainland of Johor, north of the Johor Strait, without Singapore Island."
+    years: "1824 to 1913"
+    stands: [{ from: "1824-08-02", to: "1913" }]
+    basis: "The treaty of London left Johor north of the line, on the British side, and the island was ceded on 2 August 1824. The border inland is inferred. The end is inferred too: by the outbreak of the First World War the Malay states were under British rule or protection, and the zone of British Malaya takes them in."
+    claims: ["020.29", "020.31", "020.55"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["the-straits-divided", "the-straits-settlements", "steam-tin-and-rubber"] }
+  - id: dutch-islands-1819
+    family: netherlands
+    land: "The town of Malacca with the ground round it, Java with Batavia, and the Riau islands with Bintan."
+    years: "1819 to 1825"
+    stands: [{ from: "1819-01", to: "1825-02-28" }]
+    basis: "Java was given back to the Dutch in 1816 and Malacca in September 1818, and the ruler at Riau was bound to them in November 1818. Malacca was to change hands on 1 March 1825. Riau stands for the seat of that ruler: which of the islands round it the Dutch controlled is inferred. Other Dutch posts are in no claim and are left out."
+    claims: ["020.1", "020.12", "020.28", "020.30"]
+    reconstruction: true
+    sections: ["020"]
+  - id: dutch-islands-1825
+    family: netherlands
+    land: "Java with Batavia; the islands south of the Strait of Singapore: the Carimon Islands, Batam, Bintan and Lingga; and Bencoolen on Sumatra."
+    years: "1825 to 1913"
+    stands: [{ from: "1825-03-01", to: "1913" }]
+    basis: "By the treaty of London Britain kept out of the islands south of the strait and gave up Bencoolen, with the hand-over set for 1 March 1825. That the Dutch held each of these islands from that day is inferred. Their later spread has no dates in the claims and is not drawn."
+    claims: ["020.26", "020.27", "020.28", "020.29", "020.30", "020.82"]
+    reconstruction: true
+    sections: ["020"]
+    pages: { "020": ["the-straits-settlements", "steam-tin-and-rubber"] }
+  - id: british-malaya-1914
+    family: britain
+    land: "The Malay Peninsula south of the border with Siam, with Penang, Malacca, Johor and Singapore Island; and Hong Kong."
+    years: "1914 to 1941"
+    stands: [{ from: "1914", to: "1941-12-07" }]
+    basis: "The claims have British Malaya under British rule or protection by the outbreak of the First World War, and Hong Kong as British. No claim gives the border with Siam: today's border of Malaysia with Thailand is taken."
+    claims: ["020.32", "020.36", "020.55", "020.65"]
+    reconstruction: true
+    sections: ["020"]
+  - id: dutch-indies-1914
+    family: netherlands
+    land: "The islands of the Indonesia of today: Sumatra, Riau and Lingga, Java, the south of Borneo, Celebes and the islands to the east."
+    years: "1914 to 1941"
+    stands: [{ from: "1914", to: "1941-12-07" }]
+    basis: "The claims name the Dutch islands as a land of rubber by the end of the First World War, and say that the treaty of 1824 let the Dutch spread over a very wide region. None gives the borders or the years of that spread: the Indonesia of today is taken. The same land is carried on whole, as dutch-indies-1941, through the war in Malaya. No claim follows the Dutch islands in that war, so that stage ends by inference on 7 February 1942, the last day of the page before the landing on Singapore, and the islands stand bare after it."
+    claims: ["020.27", "020.30", "020.54", "020.82"]
+    reconstruction: true
+    sections: ["020"]
+  # ---- 030: the campaign, the occupation, self-government and Malaysia
+  - id: british-malaya-1941
+    family: britain
+    land: "The Malay Peninsula south of the border with Siam, with Penang, Malacca and Johor, and Singapore Island. What Japan has taken by the day of a page lies over it."
+    years: "December 1941 to February 1942"
+    stands: [{ from: "1941-12-08", to: "1942-02-15" }]
+    basis: "The land of British Malaya as before the war, by today's border with Thailand, for no claim gives the line. The zone stays whole until the surrender of 15 February 1942, and the land lost shows by the zones of Japan, which have the lower priority number. Hong Kong is left out: no claim follows it in the war."
+    claims: ["020.55", "030.10", "030.25", "030.40"]
+    reconstruction: true
+    sections: ["030"]
+  - id: siam-1941
+    family: siam
+    land: "Siam, as the Thailand of today, with Singora and Patani on its south-east coast. What Japan has taken by the day of a page lies over it."
+    years: "December 1941 to February 1942"
+    stands: [{ from: "1941-12-08", to: "1942-02-15" }]
+    basis: "The claims put Singora and Patani in Siam. None gives its borders, and today's are taken. Singora and Patani stay in the zone after the landings of 8 December 1941, since they are places of Siam: the zones of Japan, which have the lower priority number, lie over them from that day. The end is that of the campaign's pages, by inference."
+    claims: ["030.2"]
+    reconstruction: true
+    sections: ["030"]
+  - id: dutch-indies-1941
+    family: netherlands
+    same_as: dutch-indies-1914
+    years: "December 1941 to February 1942"
+    stands: [{ from: "1941-12-08", to: "1942-02-07" }]
+    claims: ["020.27", "020.30", "020.54", "020.82"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-landings-1941
+    family: japan
+    land: "The landing places at Singora and Patani in Siam, and the beaches of Badang and Sabak at Kota Bharu."
+    years: "8 to 12 December 1941"
+    stands: [{ from: "1941-12-08", to: "1941-12-12" }]
+    basis: "The claims give the landings at Kota Bharu soon after midnight and at Singora and Patani before dawn on 8 December. None says how far inland the troops stood on each day: a small ground round each place is inferred. The advance from Singora to Jitra comes in with the next stage, when the battle of 11 to 13 December was over."
+    claims: ["030.1", "030.2", "030.10"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-jitra-1941
+    family: japan
+    land: "The landing places at Singora and Patani in Siam, the road from Singora down to Jitra, and the beaches at Kota Bharu."
+    years: "13 December 1941 to 1 January 1942"
+    stands: [{ from: "1941-12-13", to: "1942-01-01" }]
+    basis: "The claims give the landings of 8 December and the defeat at Jitra of 11 to 13 December, after which the 11th Indian Division withdrew to Alor Star. The land between these places is inferred. The end is inferred too: no claim read gives a line between Jitra and Kampar. Penang is left out: the claim gives the order to evacuate it by the night of 16 to 17 December, and none gives the day the Japanese came. No page opens between that night and 2 January, so Penang comes in with the next stage."
+    claims: ["030.1", "030.2", "030.10", "030.11", "030.13"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-kampar-1942
+    family: japan
+    land: "The landing places at Singora and Patani with the road from Singora to Jitra, Kota Bharu, and the west side of the peninsula from the border by Jitra, Alor Star and Penang to Kampar and the coast at Telok Anson."
+    years: "January 1942"
+    stands: [{ from: "1942-01-02", to: "1942-01-06" }]
+    basis: "The evacuation of Penang was to be complete by the night of 16 to 17 December 1941. No claim gives the day the Japanese came there, so it is taken with this stage, the first that a page opens on after that night. Japanese troops landed at Telok Anson early on 2 January 1942, and the 11th Indian Division gave up Kampar in the night of 2 to 3 January, so the stage starts on 2 January and shows the end of that day. By nightfall on 2 January the 12th Indian Brigade held the road some seven miles east of Telok Anson, so the ground at Telok Anson ends short of that. On 3 January the Japanese were held at Tapah and Ayer Kuning: the road beyond Kampar comes in with the next stage, that of the Slim River. The line between the places is inferred. The east side is left out but for Kota Bharu, as no claim follows it."
+    claims: ["030.1", "030.2", "030.10", "030.13", "030.14", "030.88", "030.89", "030.90", "030.91"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-slim-river-1942
+    family: japan
+    land: "The land of the stage before, and the trunk road on by Trolak and Kampong Slim to the Slim River bridge and two miles beyond it."
+    years: "7 to 10 January 1942"
+    stands: [{ from: "1942-01-07", to: "1942-01-10" }]
+    basis: "The claims give the tanks past Trolak by about 7 a.m., at the bridge at about 8.40 a.m. and stopped two miles further on. The width of the ground beside the road is inferred. No line is read for the days until Kuala Lumpur."
+    claims: ["030.13", "030.14", "030.20", "030.21", "030.22"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-kuala-lumpur-1942
+    family: japan
+    land: "The land of the stage before, and the west side of the peninsula down to Kuala Lumpur, with Kuala Lumpur."
+    years: "11 to 30 January 1942"
+    stands: [{ from: "1942-01-11", to: "1942-01-30" }]
+    basis: "Japanese troops entered Kuala Lumpur at 8 p.m. on 11 January. The line beside the town is inferred, and no claim gives one for the retreat through Johore, so the stage stands until the last troops had left the mainland."
+    claims: ["030.22", "030.24", "030.25"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-johore-1942
+    family: japan
+    land: "The whole Malay Peninsula south of the border with Siam, with Penang, Malacca and Johor to the shore of the Johore Strait, and the landing places at Singora and Patani with the road from Singora to Jitra. Singapore Island is left out."
+    years: "31 January to 8 February 1942"
+    stands: [{ from: "1942-01-31", to: "1942-02-08" }]
+    basis: "The last British troops crossed to Singapore on the morning of 31 January and the causeway was blown up. The strait is the line. That Japan held all the land behind it, the east side too, is inferred."
+    claims: ["030.2", "030.25", "030.31"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-tengah-1942
+    family: japan
+    land: "The whole Malay Peninsula south of the border with Siam, with the landing places at Singora and Patani with the road from Singora to Jitra, and the north-west of Singapore Island to Ama Keng, Tengah airfield and the edge of Bulim."
+    years: "9 to 10 February 1942"
+    stands: [{ from: "1942-02-09", to: "1942-02-10" }]
+    basis: "The landing of the night of 8 to 9 February on the north-west coast, and the places to which the 22nd Australian Brigade fell back on 9 February. The line between them is inferred. It is kept for 10 February: the causeway end and the Jurong Line, given up on that day, come in with the next stage, which waits for Bukit Timah."
+    claims: ["030.2", "030.25", "030.32", "030.35", "030.36"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-bukit-timah-1942
+    family: japan
+    land: "The whole Malay Peninsula south of the border with Siam, with the landing places at Singora and Patani with the road from Singora to Jitra; and on Singapore Island the west with the Jurong Line, the south end of the causeway, and the trunk road to Bukit Timah."
+    years: "11 to 13 February 1942"
+    stands: [{ from: "1942-02-11", to: "1942-02-13" }]
+    basis: "The Imperial Guards landed west of the causeway in the night of 9 to 10 February, the Jurong Line was given up on 10 February, and the 5th Division was at Bukit Timah about midnight, in the night of 10 to 11 February. The stage waits for Bukit Timah, the last of these places to fall, and so starts on 11 February: it shows where the second phase of the battle, of 10 and 11 February, ended. The line between the places is inferred. It is kept through 13 February, for the next stage waits for the ground lost on 14 February."
+    claims: ["030.2", "030.25", "030.32", "030.35", "030.36"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-perimeter-1942
+    family: japan
+    land: "The whole Malay Peninsula south of the border with Siam, with the landing places at Singora and Patani with the road from Singora to Jitra; and all of Singapore Island, with the reservoirs, outside the last perimeter round the town: from Kallang by Paya Lebar, Mount Pleasant Road and Adam Road to Alexandra, with The Gap and the Pasir Panjang ridge in Japanese hands."
+    years: "14 to 15 February 1942"
+    stands: [{ from: "1942-02-14", to: "1942-02-15" }]
+    basis: "The claims give the perimeter by its places. The garrison drew back to it in the night of 12 to 13 February, and lost The Gap on 13 February. The reservoirs were in Japanese hands by 14 February; the passage of the source puts their loss by midday on the 13th. On 14 February the Japanese pushed on to Alexandra and their tanks reached Mount Pleasant Road. The stage waits for these two places, since its line runs by them, and so starts on 14 February: what was lost on 13 February comes in with it, and the map shows the last line of the battle. The line between the places is inferred. The east of the island beyond Paya Lebar is given to Japan because the garrison had drawn back from it."
+    claims: ["030.2", "030.25", "030.37", "030.38", "030.40"]
+    reconstruction: true
+    sections: ["030"]
+  - id: japan-syonan-1942
+    family: japan
+    land: "The Malay Peninsula south of the border with Siam, with Penang, Malacca and Johor, and the whole of Singapore Island, then Syonan-to."
+    years: "1942 to 1945"
+    stands: [{ from: "1942-02-16", to: "1945-09-04" }]
+    basis: "Fighting ended at 8.30 p.m. on 15 February 1942, so the zone starts on the next day. The government's report counts the occupation until 5 September 1945, and the British fleet came on 4 September. That Japan held the peninsula as long as the island is inferred. Singora and Patani, in Siam, are left out, as no claim follows them after the landings."
+    claims: ["030.25", "030.40", "030.44", "030.56"]
+    reconstruction: true
+    sections: ["030"]
+  - id: british-singapore-1945
+    family: britain
+    land: "Singapore Island."
+    years: "September 1945 to March 1946"
+    stands: [{ from: "1945-09-05", to: "1946-03-31" }]
+    basis: "British forces came back in the first days of September 1945: the fleet arrived on 4 September, by one source, and the government's report counts the occupation until 5 September. The later day is taken for the start, by inference. The zone ends on the eve of civil government, which came back on 1 April 1946. Malaya and the Borneo colonies are left out, as no claim says who held them in these months."
+    claims: ["030.56", "030.57", "030.58"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["syonan-to"] }
+  - id: british-colonies-1946
+    family: britain
+    land: "Singapore Island, a crown colony of its own; and on Borneo the colonies of Sarawak and North Borneo."
+    years: "1946 to 1959"
+    stands: [{ from: "1946-04-01", to: "1959-06-02" }]
+    basis: "Singapore became a crown colony of its own in 1946, with civil government from 1 April. Sarawak and North Borneo are called colonies in the treaty of Malaysia of 1963, and are drawn in the years before it by inference. The zone ends on the eve of self-government in Singapore. The two others stayed colonies until they passed into Malaysia on 16 September 1963, and the next stage, british-borneo-1959, holds them until then."
+    claims: ["030.58", "030.63", "030.65", "030.72"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["self-government"] }
+  - id: british-borneo-1959
+    family: britain
+    land: "The colonies of Sarawak and North Borneo, on Borneo. Singapore, self-governing, is left out."
+    years: "1959 to 1963"
+    stands: [{ from: "1959-06-03", to: "1963-09-15" }]
+    basis: "The treaty of 1963 still calls North Borneo and Sarawak colonies, and they passed into Malaysia on 16 September 1963. The start is the day Singapore's new constitution came into force and its own zone begins. The borders are those of today's Sarawak and Sabah, by inference, Brunei left out."
+    claims: ["030.63", "030.72"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["self-government"] }
+  - id: malaya-1959
+    family: malaysia
+    land: "The Federation of Malaya: the peninsula south of the border with Thailand, with Penang and Malacca, without Singapore."
+    years: "1959 to 1963"
+    stands: [{ from: "1959-05-30", to: "1963-09-15" }]
+    basis: "The claims name the Federation of Malaya and its existing states in the treaty of 1963, and Malaya as a party to the talks of 1957. The start is the day the page opens, by inference, and the border is today's."
+    claims: ["030.58", "030.60", "030.72"]
+    reconstruction: true
+    sections: ["030"]
+    pages: { "030": ["self-government"] }
+  - id: singapore-state-1959
+    family: singapore
+    land: "Singapore Island with its islets."
+    years: "1959 to 1965"
+    stands: [{ from: "1959-06-03", to: "1965-08-08" }]
+    basis: "Self-governing from the constitution of 3 June 1959, with defence and foreign affairs left to Britain, and a state of Malaysia from 16 September 1963. It keeps a colour of its own inside Malaysia because the story is about it. The shore is today's, though land has been won from the sea."
+    claims: ["030.63", "030.65", "030.72", "030.79"]
+    sections: ["030"]
+    pages: { "030": ["malaysia-and-separation"] }
+  - id: malaysia-1963
+    family: malaysia
+    land: "Malaysia without Singapore: the states of the peninsula, Sarawak, and Sabah, the former North Borneo."
+    years: "From 1963"
+    stands: [{ from: "1963-09-16" }]
+    basis: "The claims name the members on 16 September 1963. Singapore was one of them until 9 August 1965 and lies over this zone in its own colour. The borders are those of today, Brunei left out."
+    claims: ["030.72", "030.79"]
+    sections: ["030", "040", "050"]
+  - id: indonesia-1963
+    family: indonesia
+    land: "The Indonesia of today as far east as the map goes: Sumatra with the Riau islands, Java, the south of Borneo, Celebes and the islands to the east, without Timor-Leste."
+    years: "From 1963"
+    stands: [{ from: "1963-01-20" }]
+    basis: "The claims have Indonesia as a state that opposed Malaysia from 20 January 1963, and give no borders: today's are taken."
+    claims: ["030.73"]
+    reconstruction: true
+    sections: ["030", "040", "050"]
+  # ---- 040 and 050: the republic
+  - id: singapore-1965
+    family: singapore
+    same_as: singapore-state-1959
+    years: "From 1965"
+    stands: [{ from: "1965-08-09" }]
+    claims: ["030.79"]
+    sections: ["040", "050"]
+  - id: china-1978
+    family: china
+    land: "The mainland of the People's Republic of China, with Beijing and Suzhou, without Taiwan, Hong Kong and Macao."
+    years: "From 1978"
+    stands: [{ from: "1978" }]
+    basis: "The claims have Deng Xiaoping, China's leader, visit in 1978, and the park at Suzhou begun by the two states in 1994. None gives borders: today's are taken, and the places whose standing no claim gives are left out."
+    claims: ["050.1", "050.2", "050.6"]
+    reconstruction: true
+    sections: ["050"]
+    pages: { "050": ["a-model-for-others"] }
+tally: { label: "Population of Singapore", note: "Estimates before the census of 1824, then censuses and official estimates" }
+notes: "The box runs from the Suez Canal to Shanghai and north to Beijing, since pages of 020 and 050 mark those places. The campaign of 1941 and 1942 is drawn by the stages of Japan over one British zone. A page shows one stage of a family: where two stand in its days, the page takes the one of its opening day or, for a battle's phase, the one of its end. So the page the-straits-divided shows british-posts-1819 with johor-1819, the holders until the cession on its last day, and not british-posts-1824 with johor-1824; and the page steam-tin-and-rubber shows straits-settlements-1825, johor-1824 and dutch-islands-1825, the holders of 1869, and not british-malaya-1914 and dutch-indies-1914. Two pages differ. The page malacca-and-johor takes johor-1528, which holds Singapore too, and not malacca-singapore-1401. The page malaysia-and-separation shows malaysia-1963, the Malaysia it tells of, and leaves out british-borneo-1959, which would lie over Sarawak and Sabah there. Left bare on purpose, as no claim gives their holder with a line: the Malay states of the peninsula before 1914 but for Johor, Siam between 1400 and 1941 and after February 1942, India, the Malacca and Bintan of the sultans before 1528, Brunei, Sarawak and North Borneo before 1946, the peninsula from 5 September 1945 to 29 May 1959, and the Dutch islands from 8 February 1942 until Indonesia in 1963. Migrants and ships are routes in the colour of their people. The districts of 1988 and the British bases of 1967 are markers. The shore is the modern one: no source read gives a coastline of the 14th century."
+read:
+  "010": "b9ee70547a30e7642238e7d9e231c2437d3b0797ba818f7a1a1489033d977f49"
+  "020": "e904cad706f6a06f805719366f083917e111c6e6822ff7304ce8196688cad72e"
+  "030": "f70c551d31e6a733d2f82557ec7b2ba449ef897a9ce8ea2932e31788a8ea8d6f"
+  "040": "95b42e167a258267282510b9e564c90fada56b5986303c61af165f6524de2c85"
+  "050": "083f66ae9e270e0f32781c8354aaae25661887497e61d68dcc37132f324d80da"

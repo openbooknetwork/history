@@ -1,0 +1,17 @@
+asks:
+  - line: "N3 Jurong Port"
+    to: names
+    file: names.yaml
+    entry: "`places`, which has no Jurong Port"
+    says: "The claim 040.55 gives Jurong Port as a place, at work since 1965, and the page factories-at-jurong marks it. The names write it only in the rule on firms and works, so no entry of `places` holds the marker's name."
+    answer:
+      ruling: changed
+      reason: "`places` has the entry Jurong Port, from 1965, on the claim 040.55: the marker keeps its name."
+  - line: "N3 National Iron and Steel Mills"
+    to: names
+    file: names.yaml
+    entry: "`places`, which has no National Iron and Steel Mills"
+    says: "The claim 040.54 gives the National Iron and Steel Mills at Jurong, with the first stone of 1 September 1962, and the page factories-at-jurong marks them. The names write them only in the rule on firms and works, so no entry holds the marker's name."
+    answer:
+      ruling: changed
+      reason: "`places` has the entry National Iron and Steel Mills, from 1962, on the claim 040.54: the marker keeps its name."

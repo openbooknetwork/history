@@ -1,0 +1,170 @@
+id: singapore-1942
+name: "Fall of Singapore"
+date: "8 – 15 February 1942"
+prelude: "From 11 to 31 January 1942 the British side falls back through Johor to the island, and in the first week of February Yamashita gathers his three divisions behind the strait: the crossing, and with it the battle for the island, has not begun."
+sources:
+  - file: .references/archive.org-download-war-against-japan-vol-1-WarAgainstJapanVol1-djvu.txt.txt
+    gives: "Kirby, The War Against Japan, vol. 1, chapters XXII to XXIV (file lines 22060-25560): the areas of the defence, the Japanese plan of attack, the landings, the Jurong Line, Bukit Timah, the perimeter and the surrender, unit by unit"
+    claims: ["030.5", "030.6", "030.27", "030.29", "030.31", "030.32", "030.34", "030.35", "030.36", "030.37", "030.38", "030.39", "030.40", "030.41", "030.87"]
+  - file: .references/thegazette.co.uk-London-issue-38215-data.txt
+    gives: "Percival, despatch, sections L to LVI (file lines 10650-12125): the fronts of the three Australian battalions, the hour of the first landing and the 13,000 men of the first night, the perimeter, and the last line on 15 February"
+    claims: ["030.5", "030.6", "030.27", "030.28", "030.29", "030.32", "030.33", "030.34", "030.36", "030.37", "030.38", "030.39", "030.40"]
+  - file: .wikipedia/Fall_of_Singapore.wiki
+    gives: "the commanders of the three Japanese divisions, the lower count of the Japanese force, and the point the card stands on (file line 13)"
+    claims: ["030.28", "030.87"]
+ground:
+  field: >-
+    Singapore Island, taken from the north-west to the town in the south. The Johor Strait parts the armies on 8
+    February; the defence rests on the north-west coast, from the Kranji River in the north to the Berih River in the
+    south (Percival, paragraph 490). Behind that coast lies a neck of about 3,000 yards between the heads of the two
+    rivers, with Ama Keng on it and Tengah airfield to the south. The Jurong Line crosses the west of the island between
+    the heads of the Kranji River and the Jurong River (Percival, paragraph 510). Two roads lead east from there and
+    meet at Bukit Timah: the trunk road from the causeway, which the road from Tengah joins at Bukit Panjang, and the
+    Jurong Road. From Bukit Timah one road runs south-east to the town. The reservoirs lie in forest east of the trunk
+    road. The last line is a ring round the town, from Kallang by Paya Lebar and Adam Road to Pasir Panjang (030.37),
+    whose south-west end rests on the Pasir Panjang ridge. The ground file battles/singapore-1942-ground.geojson has,
+    from OpenStreetMap, the Kranji River (named there "Kranji Reservoir"; its upper arm is "Sungei Peng Siang"), the
+    Berih, Jurong, Skudai and Tebrau Rivers, and the MacRitchie, Lower Peirce and Upper Seletar reservoirs. Draw
+    the Kranji as a line and leave out the area "Kranji Reservoir": its mouth was dammed for the scheme completed in 1975 (040.92). The
+    shapes, and the coast the map draws, are those of today: land has been won from the sea since.
+  facing: >-
+    8 February: the 18th and 5th Divisions face south-east over the strait, and the Australians north-west. The
+    Imperial Guards face south, west of the causeway. 10 and 11 February: the Japanese face east to Bukit Timah and the
+    defenders west. 12 to 15 February: the defenders face outward on the ring, the Japanese inward, from the south-west
+    round to the north. The directions are read from the coast, the roads and the places in 030.32, 030.35, 030.36 and
+    030.37.
+  front: "8 February: four and a half miles for the main attack (Kirby, chapter XXII), against a brigade front of 16,000 yards (Percival, paragraph 490). 10 February: unknown for the Jurong Line. 13 February: twenty-eight miles for the perimeter (030.37)"
+  water: true
+  basis: sourced
+sides:
+  # Japan from its right, the south-west, to its left. Britain from its left, the south-west, to its right, the east.
+  # The three battalions are the 22nd Australian Brigade on 8 February: the brigade's own block stands only after them.
+  - name: "Japan"
+    family: japan
+    units:
+      - { id: jp-18th-division, type: infantry, commander: "Mutaguchi Renya", strength: "one division", claim: "030.87" }
+      - { id: jp-5th-division, type: infantry, commander: "Matsui Takuro", strength: "one division", claim: "030.87" }
+      - { id: jp-tanks, type: tanks, strength: "about 40 on the night of 10 February (Percival)", claim: "030.36" }
+      - { id: jp-imperial-guards, type: infantry, commander: "Nishimura Takuma", strength: "one division", claim: "030.87" }
+  - name: "Britain"
+    family: britain
+    units:
+      - { id: my-1st-malaya-brigade, type: infantry, commander: "Keith Simmons, Southern Area", strength: "one brigade", claim: "030.29" }
+      - { id: in-44th-brigade, type: infantry, commander: "Gordon Bennett, Western Area", strength: "one brigade", claim: "030.29" }
+      - { id: au-2-19th-battalion, type: infantry, commander: "Gordon Bennett, Western Area", strength: "one battalion", claim: "030.32" }
+      - { id: au-2-18th-battalion, type: infantry, commander: "Gordon Bennett, Western Area", strength: "one battalion", claim: "030.32" }
+      - { id: au-2-20th-battalion, type: infantry, commander: "Gordon Bennett, Western Area", strength: "one battalion", claim: "030.32" }
+      - { id: au-22nd-brigade, type: infantry, commander: "Gordon Bennett, Western Area", strength: "what is left of the three battalions", claim: "030.32" }
+      - { id: in-15th-brigade, type: infantry, commander: "Gordon Bennett, Western Area", strength: "one brigade, about 1,500 men on 10 February (Kirby, chapter XXIII, p. 390)" }
+      - { id: in-12th-brigade, type: infantry, commander: "Archibald Paris", strength: "one brigade, the Command Reserve", claim: "030.29" }
+      - { id: br-counter-attack-force, type: infantry, commander: "Gordon Bennett, Western Area", strength: "three battalions (Kirby)", claim: "030.36" }
+      - { id: au-27th-brigade, type: infantry, commander: "Gordon Bennett, Western Area", strength: "one brigade", claim: "030.35" }
+      - { id: in-11th-division, type: infantry, commander: "Lewis Heath, Northern Area", strength: "one division", claim: "030.29" }
+      - { id: br-18th-division, type: infantry, commander: "Lewis Heath, Northern Area", strength: "one division", claim: "030.29" }
+      - { id: my-2nd-malaya-brigade, type: infantry, commander: "Keith Simmons, Southern Area", strength: "one brigade", claim: "030.29" }
+phases:
+  - page: singapore-the-landings
+    title: "The Landings"
+    opens: >-
+      On the evening of 8 February the 18th and 5th Divisions wait on the Johor side of the strait, in the area of
+      the Skudai River, the 18th on the right and the 5th on the left (030.31, 030.32). The Imperial Guards
+      Division is to the east, in the area of the Tebrau River (030.31); its own
+      crossing a night later starts from the Skudai River (reconstruction: the official history, chapter XXIII, p. 382). On the island the 22nd Australian Brigade alone holds the
+      north-west coast: the 2/20th Battalion on the right, from the Kranji River, the 2/18th in the centre, the 2/19th
+      on the left (030.32). The 27th Australian Brigade holds the coast from the Kranji River to the causeway (030.35), and east
+      of the causeway stands the 11th Indian Division (030.29). The 44th Indian Brigade is on the coast south-west of the Australians
+      (reconstruction from 030.29), and the 12th Indian Brigade is the reserve, inland (030.29; its place is a
+      reconstruction).
+    moves:
+      - { unit: jp-5th-division, does: "crosses the strait on the left in the night of 8 to 9 February and lands on the north-west coast", basis: sourced, claim: "030.32" }
+      - { unit: jp-18th-division, does: "crosses on the right in the same hours and lands south of the 5th Division", basis: sourced, claim: "030.32" }
+      - { unit: au-2-20th-battalion, does: "leaves the coast in the dark and breaks up on the way south; parties reach Bulim", basis: reconstruction, why: "030.32 gives the way back of the brigade; Kirby, chapter XXIII, p. 377, gives that of the battalion" }
+      - { unit: au-2-18th-battalion, does: "falls back to Ama Keng, and on the morning of 9 February to Tengah airfield", basis: reconstruction, why: "030.32 gives the way back of the brigade; Kirby, chapter XXIII, p. 377, gives that of the battalion" }
+      - { unit: au-2-19th-battalion, does: "is surrounded and cuts its way out with heavy loss; scattered parties reach Tengah airfield", basis: sourced, claim: "030.32" }
+      - { unit: au-22nd-brigade, does: "what is left of the brigade draws back from Tengah to a line at Bulim on 9 February", basis: sourced, claim: "030.32" }
+      - { unit: jp-5th-division, does: "takes Tengah airfield by the afternoon of 9 February", basis: reconstruction, why: "Kirby, chapter XXIV, has the Japanese on the airfield by the afternoon of the 9th and names no division; chapter XXIII has the 5th Division near it on the 10th" }
+      - { unit: in-12th-brigade, does: "comes up from the reserve on 9 February to the north end of the Jurong Line", basis: reconstruction, why: "Kirby, chapter XXIII, p. 378, has it astride the road there from about 1.30 p.m.; no claim holds the move" }
+      - { unit: in-44th-brigade, does: "leaves the coast on the evening of 9 February for the south end of the Jurong Line", basis: reconstruction, why: "Kirby, chapter XXIII, pp. 379-380 and 384-385; no claim holds the move" }
+      - { unit: jp-imperial-guards, does: "lands west of the causeway in the night of 9 to 10 February", basis: sourced, claim: "030.35" }
+      - { unit: au-27th-brigade, does: "withdraws from the coast before dawn on 10 February", basis: sourced, claim: "030.35" }
+    decides: >-
+      The coast that Percival meant to hold is lost in two nights. The 22nd Australian Brigade is no longer a whole
+      brigade (030.32), and the causeway end of the trunk road lies open (030.35).
+  - page: singapore-bukit-timah
+    title: "The Road to Bukit Timah"
+    opens: >-
+      At dawn on 10 February the 5th Division is by Tengah and the 18th Division south of it, towards the Jurong Road
+      (reconstruction from 030.32 and 030.36). The Imperial Guards hold the ground at the causeway (030.35). The Jurong Line crosses
+      the west of the island, facing west: from north to south the 12th Indian Brigade, a part of the 22nd Australian Brigade, the
+      15th Indian Brigade north of the Jurong Road and the 44th Indian Brigade south of it (reconstruction). The 27th
+      Australian Brigade stands east of the trunk road, south of the causeway, with the 11th Indian Division on
+      its right (reconstruction).
+    moves:
+      - { unit: in-12th-brigade, does: "leaves the north end of the Jurong Line on 10 February, on its commander's own decision, to block the trunk road at Bukit Panjang", basis: sourced, claim: "030.36" }
+      - { unit: au-22nd-brigade, does: "goes back on 10 February to a line south of Bukit Timah", basis: reconstruction, why: "Kirby, chapter XXIII, p. 384: the brigadier took the order for the perimeter as an order to go there at once; 030.36 gives the misreading and not the place" }
+      - { unit: in-44th-brigade, does: "goes back on 10 February to Pasir Panjang, and that evening a little north again, to the left of the Australians", basis: reconstruction, why: "Kirby, chapter XXIII, pp. 386 and 397; 030.36 gives the loss of the line and not the places" }
+      - { unit: in-15th-brigade, does: "falls back east along the Jurong Road on 10 February, and is driven off it to the south-east the next morning", basis: reconstruction, why: "Kirby, chapter XXIII, pp. 386 and 393; no claim names the brigade" }
+      - { unit: jp-5th-division, does: "comes down the road by Bukit Panjang in the evening of 10 February and is at Bukit Timah about midnight", basis: sourced, claim: "030.36" }
+      - { unit: jp-tanks, does: "lead the 5th Division down the road and halt at Bukit Timah", basis: sourced, claim: "030.36" }
+      - { unit: jp-18th-division, does: "attacks along the Jurong Road in the same night", basis: sourced, claim: "030.36" }
+      - { unit: br-counter-attack-force, does: "attacks along the road towards Bukit Timah on 11 February and fails", basis: sourced, claim: "030.36" }
+      - { unit: au-27th-brigade, does: "breaks up into its battalions and goes back south and east on 11 February", basis: reconstruction, why: "Kirby, chapter XXIII, p. 396: one battalion reaches Tanglin, the other goes east through the forest; no claim holds the move" }
+      - { unit: in-11th-division, does: "gives up the naval base by the evening of 11 February and swings its left back to the east", basis: reconstruction, why: "Kirby, chapter XXIII, p. 397; no claim holds the move" }
+    decides: >-
+      The Jurong Line is given up before the Japanese main force has attacked it, and the road junction at Bukit Timah
+      is lost and not won back (030.36). The next line is at the town itself.
+  - page: singapore-the-last-perimeter
+    title: "The Last Perimeter"
+    opens: >-
+      On the morning of 12 February the 5th Division, with tanks, stands at Bukit Timah on the road to the town, and the
+      18th Division south-west of it (reconstruction from 030.36). The Imperial Guards come south from the causeway
+      (reconstruction from 030.35 and 030.87). The force of the counter-attack holds the road east of Bukit Timah, with
+      the 22nd Australian Brigade south of it, then the 44th Indian and the 1st Malaya Brigades down to the coast at
+      Pasir Panjang (reconstruction). The 11th Indian Division is still in the north of the island and the 18th
+      British Division on the north-east coast (030.29). The 2nd Malaya Brigade is on the coast in the east (reconstruction: 030.29
+      gives the Southern Area as far as Changi, and 030.37 this brigade the east of the perimeter).
+    moves:
+      - { unit: jp-5th-division, does: "attacks along the road from Bukit Timah towards the town on 12 February", basis: reconstruction, why: "Kirby, chapter XXIII, p. 398, and Percival, paragraph 539, give the attack with tanks and name no division; the 5th Division had come down this road (030.36)" }
+      - { unit: jp-imperial-guards, does: "fails to break through the 11th Indian Division from the north, and sends two battalions south through the forest by the reservoirs", basis: sourced, claim: "030.87" }
+      - { unit: my-2nd-malaya-brigade, does: "draws back in the night of 12 to 13 February to the east of the perimeter, from Kallang to Paya Lebar", basis: sourced, claim: "030.37" }
+      - { unit: in-11th-division, does: "draws back in the same night to the north-east of the perimeter", basis: sourced, claim: "030.37" }
+      - { unit: br-18th-division, does: "draws back to the north of the perimeter, as far as Adam Road", basis: sourced, claim: "030.37" }
+      - { unit: br-counter-attack-force, does: "falls back on 12 February to Adam Road and passes into the 18th British Division", basis: reconstruction, why: "Kirby, chapter XXIII, pp. 398-400; no claim holds the move" }
+      - { unit: au-22nd-brigade, does: "draws back to Tanglin, where the Australians gather", basis: sourced, claim: "030.37" }
+      - { unit: in-44th-brigade, does: "draws back to the south-west of the perimeter", basis: sourced, claim: "030.37" }
+      - { unit: jp-18th-division, does: "attacks along the Pasir Panjang ridge on 13 February and takes The Gap, then pushes on to Alexandra on 14 February", basis: sourced, claim: "030.37" }
+      - { unit: my-1st-malaya-brigade, does: "holds the Pasir Panjang ridge through 13 February, and is driven back to Alexandra", basis: sourced, claim: "030.37" }
+      - { unit: jp-tanks, does: "reach Mount Pleasant Road on 14 February and are held up there", basis: sourced, claim: "030.37" }
+    decides: >-
+      The reservoirs are in Japanese hands and the town's water is failing (030.38). On 15 February Percival gives up
+      the fight: he signs the surrender at the Ford factory near Bukit Timah at 6.10 p.m., and the fighting ends at 8.30
+      p.m. (030.40).
+card:
+  site: "Singapore Island"
+  sides:
+    - name: "Japan"
+      family: japan
+      commanders: ["Yamashita Tomoyuki", "Matsui Takuro", "Mutaguchi Renya", "Nishimura Takuma"]
+      strength: "Percival: at least 100,000 on the island or in south Malaya; Wikipedia: just over 30,000 for the attack"
+      strength_claims: ["030.28"]
+      casualties: "Kirby: 9,824 in the whole campaign of Malaya and Singapore"
+      casualties_claims: ["030.41"]
+    - name: "Britain"
+      family: britain
+      commanders: ["Arthur Percival"]
+      strength: "Kirby: about 85,000, some 15,000 of them in base and administrative units"
+      strength_claims: ["030.27"]
+      casualties: "Kirby: 138,708 in the whole campaign of Malaya and Singapore, more than 130,000 of them prisoners"
+      casualties_claims: ["030.41"]
+      forces:
+        - name: "British, Indian and Malay troops"
+          family: britain
+          commanders: ["Lewis Heath", "Keith Simmons"]
+          strength: "Kirby: 13 British, 17 Indian and 2 Malay infantry battalions"
+          strength_claims: ["030.27"]
+        - name: "Australian troops"
+          family: britain
+          commanders: ["Gordon Bennett"]
+          strength: "Kirby: 6 infantry battalions"
+          strength_claims: ["030.27"]
+  outcome: "Japanese victory; Singapore surrenders on 15 February 1942"

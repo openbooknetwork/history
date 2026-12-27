@@ -1,0 +1,41 @@
+asks:
+  - line: "C48 british-posts-1819 the-straits-divided"
+    to: map-architect
+    file: map-design.yaml
+    entry: "the zones british-posts-1819 and british-posts-1824, `pages`"
+    says: "The page opens on 17 March 1824 and runs to 2 August. Until that last day the British held only the strip of shore (020.16, 020.17), and the island is British from the treaty of 2 August (020.31, 020.32). british-posts-1819 stands to 1 August 1824, and the design's note has a page take the stage of its opening day. Proposed: give british-posts-1819 to the page the-straits-divided as well. british-posts-1824 then has no page. If the page should show the end of its days instead, answer `stands` and name it in `notes` as an exception, with the reason."
+    answer:
+      ruling: changed
+      reason: "british-posts-1819 is given to the page the-straits-divided too, as the stage of its opening day. british-posts-1824 keeps the page, since it stands on its last day, but `notes` say that the page shows the stage of 1819: list british-posts-1819 alone of the two."
+  - line: "C48 johor-1819 the-straits-divided"
+    to: map-architect
+    file: map-design.yaml
+    entry: "the zones johor-1819 and johor-1824, `pages`"
+    says: "The same case as british-posts-1819: until 2 August 1824 the rest of Singapore Island was the Malay rulers' (020.17), and johor-1819 stands to 1 August 1824. Proposed: give johor-1819 to the page the-straits-divided, and take the page off johor-1824. Both zones have to change together, or the island has two holders or none."
+    answer:
+      ruling: changed
+      reason: "johor-1819 is given to the page the-straits-divided too. johor-1824 is not taken off it, since it stands on the page's last day, but `notes` say that the page shows johor-1819 with british-posts-1819: list johor-1819 alone of the two."
+  - line: "C48 straits-settlements-1825 steam-tin-and-rubber"
+    to: map-architect
+    file: map-design.yaml
+    entry: "the zone straits-settlements-1825, `pages`"
+    says: "The page opens in 1869 and runs to 1918. british-malaya-1914 stands from 1914 and shows the whole peninsula as British, which the claim 020.55 gives only by the outbreak of the First World War. straits-settlements-1825 stands from 1825 to 1913 and is the stage of the opening day. Proposed: give it to the page steam-tin-and-rubber as well. If the page should show 1914 instead, answer `stands` and name it in `notes` as an exception, with the reason."
+    answer:
+      ruling: changed
+      reason: "straits-settlements-1825 is given to the page steam-tin-and-rubber too, as the stage of 1869. `notes` say that the page does not show british-malaya-1914."
+  - line: "C48 johor-1824 steam-tin-and-rubber"
+    to: map-architect
+    file: map-design.yaml
+    entry: "the zone johor-1824, `pages`"
+    says: "The page opens in 1869, and johor-1824 has Johor with the Malay rulers from 1824 to 1913. With straits-settlements-1825 on the page, Johor would lie bare without it. Proposed: give johor-1824 to the page steam-tin-and-rubber as well."
+    answer:
+      ruling: changed
+      reason: "johor-1824 is given to the page steam-tin-and-rubber too, beside straits-settlements-1825."
+  - line: "C48 dutch-islands-1825 steam-tin-and-rubber"
+    to: map-architect
+    file: map-design.yaml
+    entry: "the zone dutch-islands-1825, `pages`"
+    says: "The page opens in 1869. dutch-indies-1914 stands from 1914, and the claim 020.82 gives the Dutch spread no date. dutch-islands-1825 stands from 1825 to 1913 and is the stage of the opening day. Proposed: give it to the page steam-tin-and-rubber as well."
+    answer:
+      ruling: changed
+      reason: "dutch-islands-1825 is given to the page steam-tin-and-rubber too, as the stage of 1869. `notes` say that the page does not show dutch-indies-1914."

@@ -1,0 +1,29 @@
+lnglat: [103.769, 1.3525]
+name: "Fall of Singapore"
+date: "8 – 15 February 1942"
+result: "Japanese victory; Singapore surrenders on 15 February 1942"
+source: https://en.wikipedia.org/wiki/Fall_of_Singapore
+default_language: en
+families:
+  japan: { color: "#b03a7a", color_dark: "#e07ab0" }
+  britain: { color: "#c0392b", color_dark: "#ef6b5b" }
+sides:
+  - name: "Japan"
+    color: japan
+    commanders: ["Yamashita Tomoyuki", "Matsui Takuro", "Mutaguchi Renya", "Nishimura Takuma"]
+    strength: "At least 100,000 on the island or in south Malaya, or just over 30,000 for the attack*"
+    casualties: "9,824 in the whole campaign of Malaya and Singapore*"
+  - name: "Britain"
+    color: britain
+    commanders: ["Arthur Percival"]
+    strength: "About 85,000, some 15,000 of them in base and administrative units*"
+    casualties: "138,708 in the whole campaign of Malaya and Singapore, more than 130,000 of them prisoners*"
+    forces:
+      - name: "British, Indian and Malay troops"
+        color: britain
+        commanders: ["Lewis Heath", "Keith Simmons"]
+        strength: "13 British, 17 Indian and 2 Malay infantry battalions*"
+      - name: "Australian troops"
+        color: britain
+        commanders: ["Gordon Bennett"]
+        strength: "6 infantry battalions*"

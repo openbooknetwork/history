@@ -1,0 +1,541 @@
+# Rough zones: which land each zone of map-design.yaml covers. The map keeper draws the exact ones anew.
+lines:
+  johor-strait-west:
+    basis: "The Johor Strait, from its west mouth to the west shore of the island."
+    sure: sure
+    points: [[103.595, 1.245], [103.605, 1.3], [103.632, 1.345]]
+  johor-strait-north-west:
+    basis: "The Johor Strait off the landing coast of February 1942, to the Kranji River."
+    sure: sure
+    points: [[103.632, 1.345], [103.652, 1.38], [103.668, 1.41], [103.69, 1.437], [103.725, 1.453]]
+  johor-strait-causeway:
+    basis: "The Johor Strait at the causeway."
+    sure: sure
+    points: [[103.725, 1.453], [103.745, 1.456], [103.769, 1.453], [103.785, 1.461]]
+  johor-strait-east:
+    basis: "The Johor Strait east of the causeway, north of Ubin and Tekong, to the sea by Pengerang."
+    sure: sure
+    points: [[103.785, 1.461], [103.805, 1.471], [103.827, 1.476], [103.85, 1.465], [103.87, 1.445], [103.89, 1.43], [103.92, 1.428], [103.96, 1.427], [104.0, 1.43], [104.04, 1.445], [104.08, 1.436], [104.095, 1.405], [104.085, 1.38], [104.07, 1.355]]
+  singapore-shore-east:
+    basis: "The shore of the island from Changi to Tanjong Katong, a little offshore."
+    sure: sure
+    points: [[104.07, 1.355], [104.05, 1.305], [104.0, 1.3], [103.95, 1.295], [103.905, 1.29]]
+  singapore-shore-katong:
+    basis: "The shore from Tanjong Katong to Kallang."
+    sure: fair
+    points: [[103.905, 1.29], [103.888, 1.287]]
+  singapore-shore-town:
+    basis: "The shore of the town from Kallang to Tanjong Malang."
+    sure: fair
+    points: [[103.888, 1.287], [103.87, 1.28], [103.85, 1.262]]
+  singapore-shore-south:
+    basis: "Offshore from Tanjong Malang round Sentosa and the islets to Pasir Panjang."
+    sure: fair
+    points: [[103.85, 1.262], [103.868, 1.225], [103.85, 1.205], [103.82, 1.225], [103.79, 1.245]]
+  singapore-shore-pandan:
+    basis: "Offshore from Pasir Panjang to the islets off the Pandan and Jurong rivers."
+    sure: fair
+    points: [[103.79, 1.245], [103.765, 1.215], [103.74, 1.21]]
+  singapore-shore-south-west:
+    basis: "Offshore from the Jurong islets to the west mouth of the strait."
+    sure: fair
+    points: [[103.74, 1.21], [103.69, 1.2], [103.64, 1.21], [103.595, 1.245]]
+  strip-1819:
+    basis: "Claims 020.16 and 020.79: from Tanjong Malang to Tanjong Katong, about one mile inland."
+    sure: fair
+    points: [[103.85, 1.262], [103.841, 1.272], [103.835, 1.284], [103.834, 1.296], [103.839, 1.306], [103.847, 1.314], [103.857, 1.32], [103.868, 1.322], [103.879, 1.321], [103.889, 1.317], [103.898, 1.31], [103.904, 1.3], [103.905, 1.29]]
+  front-tengah-1942:
+    basis: "By Ama Keng, Tengah airfield and the edge of Bulim, claim 030.32; the course between them and to the shores is inferred."
+    sure: guess
+    points: [[103.632, 1.345], [103.665, 1.357], [103.695, 1.363], [103.72, 1.37], [103.727, 1.385], [103.722, 1.405], [103.72, 1.43], [103.725, 1.453]]
+  front-bukit-timah-1942:
+    basis: "East of the causeway and the trunk road to Bukit Timah, then to the shore by Pandan, claims 030.35 and 030.36; the course between is inferred."
+    sure: guess
+    points: [[103.785, 1.461], [103.782, 1.435], [103.779, 1.405], [103.779, 1.375], [103.788, 1.35], [103.788, 1.337], [103.775, 1.325], [103.76, 1.31], [103.752, 1.285], [103.745, 1.25], [103.74, 1.21]]
+  perimeter-1942:
+    basis: "Kallang, Paya Lebar, Mount Pleasant Road, Adam Road, Alexandra, claim 030.37; the course between is inferred."
+    sure: fair
+    points: [[103.888, 1.287], [103.89, 1.31], [103.893, 1.335], [103.885, 1.352], [103.865, 1.35], [103.848, 1.338], [103.835, 1.328], [103.815, 1.326], [103.806, 1.315], [103.803, 1.3], [103.803, 1.285], [103.797, 1.268], [103.79, 1.245]]
+  siam-malaya-west:
+    basis: "Today's border of Malaysia and Thailand, north of Langkawi and round Perlis to the trunk road."
+    sure: fair
+    points: [[99.62, 6.47], [99.95, 6.5], [100.11, 6.43], [100.17, 6.55], [100.18, 6.69], [100.35, 6.62]]
+  siam-malaya-road:
+    basis: "Today's border where the road from Singora to Jitra crosses it."
+    sure: fair
+    points: [[100.35, 6.62], [100.42, 6.53], [100.52, 6.49]]
+  siam-malaya-kedah:
+    basis: "Today's border along Kedah to the west side of the Betong salient."
+    sure: fair
+    points: [[100.52, 6.49], [100.7, 6.46], [100.83, 6.27], [101.06, 6.24], [101.08, 6.05], [101.0, 5.8]]
+  siam-malaya-east:
+    basis: "Today's border from the Betong salient by the hills and the Golok River to the sea."
+    sure: fair
+    points: [[101.0, 5.8], [101.15, 5.66], [101.26, 5.8], [101.55, 5.91], [101.7, 5.77], [101.83, 5.76], [101.95, 5.98], [102.08, 6.1], [102.12, 6.29]]
+  malaya-coast-golok:
+    basis: "The coast from the Golok River to the landing beaches."
+    sure: sure
+    points: [[102.12, 6.29], [102.2, 6.27]]
+  malaya-coast-kota-bharu:
+    basis: "The coast by the beaches of Badang and Sabak."
+    sure: sure
+    points: [[102.2, 6.27], [102.32, 6.23], [102.42, 6.14]]
+  malaya-coast-east:
+    basis: "The east coast from Kota Bharu to the Endau River."
+    sure: sure
+    points: [[102.42, 6.14], [102.75, 5.93], [103.17, 5.38], [103.44, 4.8], [103.48, 4.2], [103.38, 3.82], [103.48, 3.45], [103.52, 2.85], [103.68, 2.7]]
+  johor-coast-north-east:
+    basis: "The east coast of Johor from the Endau River to Sedili."
+    sure: sure
+    points: [[103.68, 2.7], [103.9, 2.45], [104.05, 2.2], [104.2, 1.95]]
+  johor-coast-south-east:
+    basis: "The coast from Sedili to Pengerang."
+    sure: sure
+    points: [[104.2, 1.95], [104.3, 1.6], [104.31, 1.36], [104.2, 1.32], [104.11, 1.335], [104.07, 1.355]]
+  johor-coast-west:
+    basis: "The coast from the strait to the Kesang River."
+    sure: sure
+    points: [[103.595, 1.245], [103.5, 1.23], [103.4, 1.33], [103.15, 1.55], [102.87, 1.76], [102.65, 1.93], [102.47, 2.05]]
+  malaya-coast-malacca:
+    basis: "The coast from the Kesang River to the Klang islands."
+    sure: sure
+    points: [[102.47, 2.05], [102.24, 2.15], [102.0, 2.27], [101.82, 2.38], [101.72, 2.52], [101.4, 2.77], [101.17, 2.97]]
+  malaya-coast-selangor:
+    basis: "The coast from Klang to the mouth of the Perak River."
+    sure: sure
+    points: [[101.17, 2.97], [101.17, 3.35], [100.85, 3.7], [100.68, 3.93]]
+  malaya-coast-north-west:
+    basis: "The coast from the Perak River round Penang and Langkawi."
+    sure: sure
+    points: [[100.68, 3.93], [100.52, 4.15], [100.54, 4.75], [100.3, 5.12], [100.15, 5.25], [100.16, 5.5], [100.3, 5.8], [100.22, 6.1], [99.95, 6.17], [99.65, 6.2], [99.62, 6.47]]
+  johor-inland:
+    basis: "The Kesang River, then north of Segamat to the Endau River, as today's Johor; no claim gives it."
+    sure: guess
+    points: [[102.47, 2.05], [102.52, 2.2], [102.6, 2.4], [102.73, 2.6], [102.9, 2.65], [103.05, 2.52], [103.3, 2.52], [103.45, 2.62], [103.68, 2.7]]
+  johor-1528-inland:
+    basis: "Round the Johor River and Batu Sawar, by claim 010.40; how far inland is inferred."
+    sure: guess
+    points: [[103.725, 1.453], [103.7, 1.55], [103.7, 1.7], [103.75, 1.85], [103.87, 1.95], [104.02, 1.99], [104.2, 1.95]]
+  penang-island:
+    basis: "The island of Penang."
+    sure: sure
+    points: [[100.16, 5.27], [100.16, 5.36], [100.17, 5.44], [100.19, 5.49], [100.24, 5.49], [100.29, 5.485], [100.325, 5.45], [100.355, 5.42], [100.35, 5.39], [100.33, 5.36], [100.33, 5.32], [100.33, 5.28], [100.3, 5.25], [100.26, 5.255], [100.22, 5.27], [100.19, 5.25], [100.16, 5.27]]
+  malacca-town:
+    basis: "Malacca with a small ground round it; no source gives its limits."
+    sure: guess
+    points: [[102.12, 2.21], [102.12, 2.25], [102.14, 2.29], [102.18, 2.32], [102.23, 2.33], [102.28, 2.33], [102.33, 2.31], [102.36, 2.27], [102.37, 2.23], [102.37, 2.18], [102.36, 2.13], [102.32, 2.14], [102.28, 2.15], [102.24, 2.17], [102.2, 2.18], [102.16, 2.19], [102.12, 2.21]]
+  singora-ground-1941:
+    basis: "A small ground round Singora; its depth is inferred."
+    sure: guess
+    points: [[100.51, 7.3], [100.48, 7.24], [100.47, 7.18], [100.48, 7.12], [100.51, 7.08], [100.55, 7.05], [100.6, 7.03], [100.65, 7.03], [100.7, 7.05], [100.72, 7.09], [100.68, 7.13], [100.65, 7.17], [100.63, 7.21], [100.6, 7.25], [100.57, 7.29], [100.54, 7.32], [100.51, 7.3]]
+  patani-ground-1941:
+    basis: "A small ground round Patani; its depth is inferred."
+    sure: guess
+    points: [[101.14, 6.92], [101.13, 6.86], [101.15, 6.81], [101.19, 6.78], [101.24, 6.76], [101.29, 6.76], [101.34, 6.78], [101.38, 6.81], [101.4, 6.86], [101.4, 6.91], [101.36, 6.94], [101.32, 6.97], [101.27, 6.98], [101.23, 6.96], [101.2, 6.94], [101.17, 6.94], [101.14, 6.92]]
+  kota-bharu-ground-1941:
+    basis: "A small ground behind the beaches of Badang and Sabak, with Kota Bharu; its depth is inferred."
+    sure: guess
+    points: [[102.2, 6.27], [102.17, 6.22], [102.16, 6.17], [102.17, 6.12], [102.19, 6.08], [102.22, 6.06], [102.26, 6.05], [102.3, 6.05], [102.34, 6.06], [102.37, 6.08], [102.4, 6.1], [102.41, 6.12], [102.42, 6.14]]
+  singora-road-1941:
+    basis: "Singora and the road by Haad Yai and Sadao to the border; the width is inferred."
+    sure: guess
+    points: [[100.35, 6.62], [100.33, 6.75], [100.37, 6.88], [100.39, 7.02], [100.46, 7.12], [100.48, 7.24], [100.52, 7.31], [100.6, 7.25], [100.65, 7.17], [100.72, 7.09], [100.68, 7.02], [100.58, 6.98], [100.52, 6.9], [100.5, 6.75], [100.51, 6.6], [100.52, 6.49]]
+  jitra-ground-1941:
+    basis: "The road from the border to Jitra; the width is inferred."
+    sure: guess
+    points: [[100.52, 6.49], [100.51, 6.38], [100.49, 6.28], [100.44, 6.23], [100.38, 6.24], [100.35, 6.3], [100.35, 6.45], [100.35, 6.62]]
+  front-perak-north-1942:
+    basis: "From the border down the hills east of the Perak River to Kampar; inferred."
+    sure: guess
+    points: [[101.0, 5.8], [101.05, 5.5], [101.1, 5.15], [101.2, 4.8], [101.24, 4.55], [101.21, 4.36]]
+  front-kampar-1942:
+    basis: "Round the south of Kampar."
+    sure: guess
+    points: [[101.21, 4.36], [101.19, 4.28], [101.12, 4.24]]
+  front-telok-anson-1942:
+    basis: "Short of Ayer Kuning and of the road seven miles east of Telok Anson, claims 030.90 and 030.91, then to the coast."
+    sure: fair
+    points: [[101.12, 4.24], [101.08, 4.16], [101.075, 4.05], [101.05, 3.97], [100.9, 3.93], [100.68, 3.93]]
+  slim-road-1942:
+    basis: "The trunk road by Trolak and Kampong Slim to two miles past the bridge, claims 030.20 and 030.21; the width is inferred."
+    sure: guess
+    points: [[101.21, 4.36], [101.31, 4.24], [101.33, 4.1], [101.36, 3.99], [101.42, 3.91], [101.5, 3.88], [101.53, 3.83], [101.5, 3.79], [101.42, 3.8], [101.34, 3.86], [101.28, 3.95], [101.25, 4.06], [101.2, 4.16], [101.12, 4.24]]
+  front-kuala-lumpur-1942:
+    basis: "Down the hills to the east of the trunk road, round Kuala Lumpur, claim 030.24, and to the coast; the course is inferred."
+    sure: guess
+    points: [[101.21, 4.36], [101.37, 4.22], [101.45, 4.03], [101.6, 3.88], [101.71, 3.68], [101.77, 3.45], [101.8, 3.25], [101.77, 3.1], [101.68, 3.05], [101.55, 3.03], [101.38, 2.97], [101.17, 2.97]]
+  siam-plain-inland:
+    basis: "Round the plain of the lower Chao Phraya; no source gives it."
+    sure: guess
+    points: [[100.96, 13.3], [101.15, 13.6], [101.2, 14.0], [101.05, 14.4], [100.95, 14.8], [100.8, 15.2], [100.45, 15.5], [100.1, 15.5], [99.85, 15.2], [99.75, 14.8], [99.7, 14.3], [99.65, 13.8], [99.65, 13.2]]
+  siam-plain-south-west:
+    basis: "The south-west corner of the plain, where the coast to Patani begins."
+    sure: guess
+    points: [[99.65, 13.2], [99.85, 13.1], [100.03, 13.1]]
+  gulf-head:
+    basis: "The head of the Gulf of Siam."
+    sure: sure
+    points: [[100.96, 13.3], [100.9, 13.46], [100.6, 13.47], [100.3, 13.46], [100.05, 13.33], [100.03, 13.1]]
+  gulf-west-coast:
+    basis: "The coast from the head of the gulf by Singora to Patani, with Samui."
+    sure: sure
+    points: [[100.03, 13.1], [100.05, 12.55], [99.85, 11.8], [99.58, 11.2], [99.32, 10.6], [99.27, 10.0], [99.4, 9.6], [100.05, 9.8], [100.12, 9.4], [99.98, 9.2], [100.3, 8.5], [100.33, 8.1], [100.48, 7.5], [100.63, 7.24], [100.82, 7.0], [101.0, 6.94], [101.25, 6.99], [101.42, 6.92], [101.62, 6.8]]
+  narathiwat-coast:
+    basis: "The coast from Patani to the Golok River."
+    sure: sure
+    points: [[101.62, 6.8], [101.88, 6.47], [102.12, 6.29]]
+  patani-inland-1396:
+    basis: "Inland of the coast from Patani to the plain; its depth is inferred."
+    sure: guess
+    points: [[101.62, 6.8], [101.5, 6.58], [101.2, 6.52], [100.9, 6.68], [100.55, 6.87], [100.25, 7.2], [100.02, 7.7], [99.8, 8.2], [99.55, 8.7], [99.15, 9.1], [99.0, 9.6], [98.98, 10.2], [99.1, 10.65], [99.3, 11.2], [99.5, 11.7], [99.6, 12.2], [99.6, 12.7], [99.65, 13.2]]
+  siam-coast-east:
+    basis: "The coast from the border with Cambodia to the head of the gulf."
+    sure: sure
+    points: [[102.9, 11.7], [102.3, 12.0], [101.9, 12.55], [101.0, 12.5], [100.8, 12.75], [100.96, 13.3]]
+  siam-inland:
+    basis: "Today's borders of Thailand with Cambodia, Laos and Burma, and the Andaman coast; the claims give none."
+    sure: fair
+    points: [[102.9, 11.7], [102.5, 12.7], [102.35, 13.4], [103.0, 14.23], [104.3, 14.4], [105.2, 14.3], [105.55, 14.75], [105.6, 15.55], [104.78, 16.45], [104.72, 17.43], [103.95, 18.25], [103.2, 18.31], [103.0, 17.96], [102.1, 18.15], [101.1, 17.55], [101.05, 18.4], [101.28, 19.46], [100.6, 19.51], [100.5, 20.15], [100.1, 20.4], [99.5, 20.15], [98.96, 19.75], [98.2, 19.7], [97.75, 18.6], [97.4, 18.45], [97.85, 17.57], [98.5, 16.8], [98.85, 16.15], [98.55, 15.35], [98.2, 15.1], [98.45, 14.6], [99.1, 13.8], [99.2, 12.8], [99.6, 11.85], [99.0, 10.95], [98.75, 10.35], [98.45, 9.8], [98.2, 9.0], [98.15, 8.3], [98.25, 7.7], [98.8, 7.6], [99.0, 7.4], [99.55, 6.8], [99.62, 6.47]]
+  java:
+    basis: "The coast of Java, with Madura."
+    sure: sure
+    points: [[105.1, -6.8], [105.75, -6.35], [105.85, -5.9], [106.1, -5.85], [106.7, -5.95], [107.0, -5.85], [107.6, -6.1], [108.35, -6.2], [108.65, -6.7], [109.2, -6.8], [110.35, -6.85], [110.7, -6.38], [111.05, -6.38], [111.5, -6.6], [112.5, -6.8], [113.2, -6.82], [114.15, -6.85], [114.15, -7.15], [113.7, -7.35], [113.8, -7.65], [114.35, -7.68], [114.41, -8.1], [114.36, -8.5], [114.62, -8.8], [113.8, -8.68], [112.7, -8.5], [111.7, -8.42], [110.8, -8.28], [110.2, -8.08], [109.2, -7.82], [108.4, -7.87], [107.7, -7.8], [106.8, -7.5], [106.35, -7.45], [106.4, -7.05], [105.6, -6.92], [105.1, -6.8]]
+  batam-bintan:
+    basis: "Batam, Rempang, Galang and Bintan in one outline."
+    sure: fair
+    points: [[103.85, 1.08], [103.93, 1.18], [104.03, 1.215], [104.13, 1.21], [104.23, 1.12], [104.32, 1.21], [104.45, 1.25], [104.6, 1.24], [104.7, 1.0], [104.65, 0.82], [104.5, 0.75], [104.35, 0.6], [104.2, 0.55], [104.05, 0.65], [103.95, 0.8], [103.85, 0.95], [103.85, 1.08]]
+  carimon-islands:
+    basis: "The Carimon Islands with Kundur."
+    sure: fair
+    points: [[103.28, 0.95], [103.29, 1.05], [103.32, 1.13], [103.38, 1.17], [103.44, 1.15], [103.47, 1.08], [103.5, 0.98], [103.52, 0.88], [103.55, 0.75], [103.52, 0.62], [103.45, 0.55], [103.38, 0.57], [103.32, 0.63], [103.28, 0.72], [103.27, 0.8], [103.27, 0.88], [103.28, 0.95]]
+  lingga:
+    basis: "Lingga and Singkep in one outline."
+    sure: fair
+    points: [[104.5, 0.05], [104.62, 0.08], [104.8, -0.02], [104.92, -0.15], [105.02, -0.27], [104.95, -0.35], [104.75, -0.38], [104.6, -0.42], [104.62, -0.55], [104.5, -0.65], [104.35, -0.65], [104.23, -0.55], [104.22, -0.42], [104.35, -0.3], [104.42, -0.15], [104.45, -0.03], [104.5, 0.05]]
+  bencoolen-ground:
+    basis: "Bencoolen with a small ground round it; no source gives its limits."
+    sure: guess
+    points: [[102.12, -3.64], [102.16, -3.6], [102.21, -3.58], [102.27, -3.59], [102.33, -3.62], [102.38, -3.67], [102.42, -3.73], [102.45, -3.8], [102.46, -3.87], [102.45, -3.93], [102.4, -3.98], [102.34, -3.96], [102.29, -3.91], [102.25, -3.86], [102.22, -3.81], [102.18, -3.73], [102.12, -3.64]]
+  aceh-coast:
+    basis: "The coast round the north end of Sumatra."
+    sure: sure
+    points: [[96.1, 4.0], [95.8, 4.2], [95.5, 4.6], [95.35, 4.95], [95.2, 5.25], [95.1, 5.55], [95.15, 5.85], [95.3, 5.95], [95.45, 5.75], [95.65, 5.65], [95.95, 5.45], [96.3, 5.27], [96.6, 5.27], [96.9, 5.3], [97.2, 5.3], [97.5, 5.3]]
+  aceh-inland-1613:
+    basis: "Across the north end of Sumatra; no source gives the land of Aceh."
+    sure: guess
+    points: [[97.5, 5.3], [97.35, 5.0], [97.1, 4.7], [96.75, 4.45], [96.4, 4.2], [96.1, 4.0]]
+  sumatra-coast:
+    basis: "The coast of Sumatra south of Aceh, with Bangka and the islands of the east shore."
+    sure: fair
+    points: [[96.1, 4.0], [97.1, 3.2], [97.7, 2.2], [98.65, 1.65], [99.05, 0.4], [100.25, -0.95], [100.75, -1.95], [101.4, -2.9], [102.2, -3.85], [102.85, -4.5], [103.85, -5.25], [104.55, -5.95], [105.75, -5.88], [105.92, -5.0], [105.9, -4.0], [106.1, -3.25], [106.75, -3.15], [106.9, -2.75], [106.3, -2.2], [106.0, -1.6], [105.35, -1.6], [104.9, -2.1], [104.45, -1.65], [104.4, -1.0], [103.75, -0.95], [103.5, -0.6], [103.85, -0.2], [103.75, 0.25], [103.15, 0.5], [103.12, 0.95], [102.5, 1.45], [101.8, 2.1], [101.3, 2.05], [100.8, 2.35], [100.2, 2.7], [99.5, 3.35], [98.75, 3.85], [98.3, 4.4], [97.95, 5.05], [97.5, 5.3]]
+  nias:
+    basis: "Nias."
+    sure: fair
+    points: [[97.05, 1.4], [97.4, 1.52], [97.95, 0.95], [97.85, 0.5], [97.4, 0.95], [97.05, 1.4]]
+  mentawai:
+    basis: "The Mentawai Islands in one outline."
+    sure: fair
+    points: [[98.55, -0.95], [98.95, -0.9], [99.4, -1.6], [99.95, -2.3], [100.5, -3.0], [100.45, -3.4], [99.95, -2.95], [99.5, -2.2], [98.8, -1.7], [98.55, -0.95]]
+  billiton:
+    basis: "Billiton."
+    sure: fair
+    points: [[107.55, -2.55], [108.05, -2.5], [108.35, -2.9], [108.1, -3.3], [107.6, -3.2], [107.55, -2.55]]
+  natuna:
+    basis: "The Natuna Islands."
+    sure: fair
+    points: [[107.9, 3.95], [108.1, 4.25], [108.45, 3.95], [108.35, 3.6], [108.0, 3.6], [107.9, 3.95]]
+  borneo-border:
+    basis: "Today's border of Sarawak and Sabah with Indonesia, from Tanjung Datu to Sebatik."
+    sure: fair
+    points: [[109.62, 2.1], [109.55, 1.85], [109.68, 1.58], [109.95, 1.35], [110.4, 0.97], [110.6, 0.87], [110.9, 1.03], [111.4, 1.02], [111.9, 1.1], [112.2, 1.42], [112.9, 1.57], [113.1, 1.42], [113.65, 1.23], [114.1, 1.45], [114.55, 1.45], [114.85, 1.92], [114.8, 2.25], [115.15, 2.6], [115.15, 2.85], [115.55, 3.05], [115.6, 3.9], [115.87, 4.33], [116.6, 4.32], [117.2, 4.3], [117.6, 4.17], [118.0, 4.1]]
+  sarawak-north-borneo-coast:
+    basis: "The coast of Sarawak and Sabah, with today's border round Brunei, which is left out."
+    sure: fair
+    points: [[109.62, 2.1], [110.3, 1.82], [110.75, 1.6], [111.2, 1.65], [111.1, 2.35], [111.4, 2.75], [112.2, 2.98], [113.0, 3.25], [113.9, 4.15], [113.95, 4.6], [114.08, 4.62], [114.3, 4.27], [114.65, 4.02], [114.82, 4.15], [114.78, 4.45], [114.86, 4.7], [114.99, 4.87], [115.03, 4.8], [115.05, 4.5], [115.13, 4.33], [115.27, 4.33], [115.33, 4.6], [115.17, 4.92], [115.13, 5.35], [115.5, 5.65], [116.0, 6.15], [116.7, 7.05], [117.1, 7.4], [117.4, 7.2], [117.35, 6.75], [117.75, 6.45], [118.15, 5.95], [119.3, 5.3], [119.25, 5.05], [118.35, 4.9], [118.7, 4.5], [118.0, 4.1]]
+  kalimantan-coast:
+    basis: "The coast of Borneo in the Indonesia of today."
+    sure: fair
+    points: [[118.0, 4.1], [117.7, 3.4], [118.1, 2.3], [118.1, 1.9], [119.05, 1.05], [118.0, 0.75], [117.6, 0.2], [117.6, -0.75], [116.9, -1.35], [116.45, -1.9], [116.6, -3.0], [116.35, -4.1], [115.8, -3.9], [114.65, -4.22], [114.4, -3.5], [113.6, -3.5], [113.0, -3.3], [111.75, -3.6], [111.3, -3.05], [110.2, -3.0], [109.9, -1.3], [109.1, -0.7], [109.05, 0.1], [108.85, 0.8], [109.0, 1.5], [109.35, 1.98], [109.62, 2.1]]
+  celebes:
+    basis: "Celebes with Buton."
+    sure: fair
+    points: [[119.7, -0.1], [119.85, 0.6], [120.75, 1.4], [121.5, 1.1], [122.9, 1.0], [124.0, 1.0], [124.95, 1.75], [125.3, 1.5], [124.4, 0.3], [123.2, 0.25], [121.0, 0.4], [120.15, 0.2], [120.15, -0.85], [120.7, -1.35], [121.2, -0.85], [122.4, -0.7], [123.4, -0.55], [123.4, -1.05], [122.3, -1.6], [121.6, -1.9], [122.4, -3.2], [122.7, -4.1], [123.25, -4.6], [122.9, -5.7], [122.4, -5.6], [121.45, -4.7], [121.5, -4.05], [120.95, -3.5], [121.05, -2.75], [120.4, -2.95], [120.4, -4.3], [120.5, -5.65], [119.45, -5.65], [119.45, -3.6], [118.85, -3.6], [118.7, -2.7], [119.25, -1.9], [119.35, -1.1], [119.7, -0.1]]
+  bali-sumbawa:
+    basis: "Bali, Lombok and Sumbawa in one outline."
+    sure: fair
+    points: [[114.44, -8.1], [115.2, -8.02], [115.75, -8.3], [116.4, -8.18], [117.0, -8.35], [117.6, -8.05], [118.7, -8.2], [119.2, -8.5], [119.1, -8.85], [118.2, -8.95], [117.0, -9.18], [116.3, -9.0], [115.6, -8.88], [115.1, -8.92], [114.7, -8.48], [114.44, -8.1]]
+  flores-alor:
+    basis: "Flores and the islands to Alor in one outline."
+    sure: fair
+    points: [[119.35, -8.55], [119.8, -8.4], [120.4, -8.2], [121.5, -8.45], [122.8, -8.0], [123.6, -8.1], [124.6, -8.08], [125.18, -8.12], [125.15, -8.42], [124.3, -8.5], [123.4, -8.68], [122.4, -8.8], [121.5, -8.98], [120.3, -8.95], [119.6, -8.88], [119.35, -8.55]]
+  sumba:
+    basis: "Sumba."
+    sure: fair
+    points: [[118.9, -9.4], [119.9, -9.25], [120.85, -9.95], [120.55, -10.35], [119.9, -10.0], [119.1, -9.8], [118.9, -9.4]]
+  west-timor:
+    basis: "The west of Timor to today's border with Timor-Leste, with Roti; Oecussi is left out."
+    sure: fair
+    points: [[122.8, -10.7], [123.4, -10.2], [123.7, -9.65], [124.02, -9.3], [124.1, -9.48], [124.45, -9.4], [124.48, -9.15], [124.95, -8.93], [125.1, -9.2], [125.08, -9.55], [124.4, -10.18], [123.5, -10.45], [122.95, -10.95], [122.8, -10.7]]
+  sula-islands:
+    basis: "The Sula Islands to the edge of the map."
+    sure: fair
+    points: [[124.3, -1.65], [125.2, -1.65], [126.0, -1.75], [126.0, -2.5], [125.8, -2.45], [125.75, -2.05], [124.4, -2.05], [124.3, -1.65]]
+  wetar:
+    basis: "The west end of Wetar, to the edge of the map."
+    sure: fair
+    points: [[125.72, -7.8], [126.0, -7.65], [126.0, -8.0], [125.8, -8.0], [125.72, -7.8]]
+  hong-kong-land:
+    basis: "The border of the New Territories, by Deep Bay and the Shenzhen River to Mirs Bay."
+    sure: fair
+    points: [[113.9, 22.46], [113.98, 22.5], [114.05, 22.51], [114.12, 22.54], [114.2, 22.56], [114.3, 22.57], [114.45, 22.55]]
+  hong-kong-sea:
+    basis: "The sea limit of Hong Kong, round Lantau and the islands."
+    sure: fair
+    points: [[114.45, 22.55], [114.47, 22.42], [114.42, 22.3], [114.35, 22.18], [114.25, 22.14], [114.12, 22.14], [114.0, 22.15], [113.88, 22.16], [113.82, 22.22], [113.83, 22.35], [113.9, 22.46]]
+  china-coast-south:
+    basis: "The coast from Hong Kong west to the border with Vietnam, with Hainan; Macao is left out."
+    sure: fair
+    points: [[113.9, 22.46], [113.75, 22.6], [113.62, 22.4], [113.6, 22.23], [113.54, 22.215], [113.52, 22.1], [113.35, 21.93], [112.6, 21.65], [111.6, 21.45], [110.6, 21.1], [110.65, 20.35], [111.1, 19.7], [110.4, 18.5], [109.5, 18.1], [108.6, 18.5], [108.6, 19.3], [109.5, 20.3], [109.6, 21.3], [108.6, 21.55], [108.05, 21.52]]
+  china-coast-east:
+    basis: "The coast from Hong Kong to the Yalu, closed along the east and north edges of the map."
+    sure: fair
+    points: [[114.45, 22.55], [114.7, 22.5], [115.6, 22.65], [116.6, 23.05], [118.1, 24.2], [119.7, 25.4], [120.6, 27.1], [121.8, 28.5], [122.4, 29.8], [122.0, 31.5], [120.95, 32.8], [120.3, 34.3], [119.3, 34.85], [120.9, 36.3], [122.7, 36.9], [122.5, 37.5], [120.8, 37.9], [119.1, 37.4], [118.9, 38.1], [117.75, 38.6], [118.9, 39.1], [121.0, 40.8], [121.9, 40.6], [121.1, 38.75], [124.2, 39.8], [124.9, 40.45], [126.0, 40.95], [126.0, 42.0], [106.3, 42.0]]
+  china-inland:
+    basis: "Today's borders with Mongolia, along the north edge of the map, and from Kyrgyzstan to Vietnam; in the Himalaya the line each side holds."
+    sure: fair
+    points: [[106.3, 42.0], [105.0, 41.6], [102.9, 42.0], [80.05, 42.0], [78.4, 41.45], [76.8, 41.0], [76.4, 40.4], [75.5, 40.6], [73.8, 39.9], [73.6, 39.4], [74.85, 38.4], [75.1, 37.2], [76.1, 35.9], [77.8, 35.5], [78.3, 34.6], [78.8, 33.6], [78.7, 31.6], [81.1, 30.1], [82.2, 30.2], [84.2, 28.9], [86.0, 28.0], [88.1, 27.9], [88.95, 27.35], [89.6, 28.2], [91.6, 27.85], [92.5, 27.9], [94.2, 29.1], [96.1, 29.4], [97.35, 28.25], [98.65, 27.5], [98.65, 25.9], [97.6, 24.8], [97.6, 23.95], [98.65, 24.05], [98.9, 23.15], [99.5, 22.95], [99.2, 22.1], [100.1, 21.5], [101.15, 21.75], [101.75, 21.2], [101.7, 22.4], [102.7, 22.7], [104.5, 22.8], [105.35, 23.33], [106.7, 22.85], [106.6, 22.0], [108.05, 21.52]]
+zones:
+  singapura-1330:
+    design: "6f87f08c"
+    parts:
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  majapahit-1330:
+    design: "b94a010b"
+    parts:
+      - [java]
+  siam-1330:
+    design: "9179d288"
+    parts:
+      - [siam-plain-inland, siam-plain-south-west, gulf-head]
+  siam-1396:
+    design: "105a19de"
+    parts:
+      - [siam-plain-inland, patani-inland-1396, gulf-west-coast, gulf-head]
+  portuguese-malacca-1511:
+    design: "a75c4cdd"
+    parts:
+      - [malacca-town]
+  malacca-singapore-1401:
+    design: "fd669da0"
+    parts:
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  johor-1528:
+    design: "79758c7c"
+    parts:
+      - [johor-1528-inland, johor-coast-south-east, johor-strait-east, johor-strait-causeway]
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  aceh-1613:
+    design: "f10341f1"
+    parts:
+      - [aceh-coast, aceh-inland-1613]
+  british-posts-1819:
+    design: "af674227"
+    over: [johor-1819]
+    parts:
+      - [strip-1819, singapore-shore-katong, singapore-shore-town]
+      - [penang-island]
+      - [bencoolen-ground]
+  british-posts-1824:
+    design: "c05828a5"
+    parts:
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+      - [penang-island]
+      - [bencoolen-ground]
+  straits-settlements-1825:
+    design: "c49c7d77"
+    parts:
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+      - [penang-island]
+      - [malacca-town]
+  johor-1819:
+    design: "f8e78099"
+    parts:
+      - [johor-inland, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west]
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  johor-1824:
+    design: "4f5cf57c"
+    parts:
+      - [johor-inland, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west]
+  dutch-islands-1819:
+    design: "73dfcc97"
+    parts:
+      - [java]
+      - [malacca-town]
+      - [batam-bintan]
+  dutch-islands-1825:
+    design: "cb7c0aa9"
+    parts:
+      - [java]
+      - [carimon-islands]
+      - [batam-bintan]
+      - [lingga]
+      - [bencoolen-ground]
+  british-malaya-1914:
+    design: "bc187e52"
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+      - [hong-kong-land, hong-kong-sea]
+  dutch-indies-1914:
+    design: "ff90f59f"
+    parts:
+      - [aceh-coast, sumatra-coast]
+      - [java]
+      - [borneo-border, kalimantan-coast]
+      - [celebes]
+      - [batam-bintan]
+      - [carimon-islands]
+      - [lingga]
+      - [nias]
+      - [mentawai]
+      - [billiton]
+      - [natuna]
+      - [bali-sumbawa]
+      - [flores-alor]
+      - [sumba]
+      - [west-timor]
+      - [sula-islands]
+      - [wetar]
+  british-malaya-1941:
+    design: "1d9e951d"
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  siam-1941:
+    design: "44420125"
+    parts:
+      - [siam-inland, siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, narathiwat-coast, gulf-west-coast, gulf-head, siam-coast-east]
+  japan-landings-1941:
+    design: "8150d1c9"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [singora-ground-1941]
+      - [patani-ground-1941]
+      - [malaya-coast-kota-bharu, kota-bharu-ground-1941]
+  japan-jitra-1941:
+    design: "44e0c35d"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [singora-road-1941, jitra-ground-1941]
+      - [patani-ground-1941]
+      - [malaya-coast-kota-bharu, kota-bharu-ground-1941]
+  japan-kampar-1942:
+    design: "8435ef0c"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, front-perak-north-1942, front-kampar-1942, front-telok-anson-1942, malaya-coast-north-west]
+      - [singora-road-1941, siam-malaya-road]
+      - [patani-ground-1941]
+      - [malaya-coast-kota-bharu, kota-bharu-ground-1941]
+  japan-slim-river-1942:
+    design: "f89484eb"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, front-perak-north-1942, slim-road-1942, front-telok-anson-1942, malaya-coast-north-west]
+      - [singora-road-1941, siam-malaya-road]
+      - [patani-ground-1941]
+      - [malaya-coast-kota-bharu, kota-bharu-ground-1941]
+  japan-kuala-lumpur-1942:
+    design: "56ffc872"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, front-perak-north-1942, front-kuala-lumpur-1942, malaya-coast-selangor, malaya-coast-north-west]
+      - [singora-road-1941, siam-malaya-road]
+      - [patani-ground-1941]
+      - [malaya-coast-kota-bharu, kota-bharu-ground-1941]
+  japan-johore-1942:
+    design: "347d9334"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [singora-road-1941, siam-malaya-road]
+      - [patani-ground-1941]
+  japan-tengah-1942:
+    design: "b47928b7"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [johor-strait-north-west, front-tengah-1942]
+      - [singora-road-1941, siam-malaya-road]
+      - [patani-ground-1941]
+  japan-bukit-timah-1942:
+    design: "4585a3e0"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, front-bukit-timah-1942, singapore-shore-south-west]
+      - [singora-road-1941, siam-malaya-road]
+      - [patani-ground-1941]
+  japan-perimeter-1942:
+    design: "1b6d8c3c"
+    over: [british-malaya-1941, siam-1941]
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, perimeter-1942, singapore-shore-pandan, singapore-shore-south-west]
+      - [singora-road-1941, siam-malaya-road]
+      - [patani-ground-1941]
+  japan-syonan-1942:
+    design: "ddbf4eac"
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  british-singapore-1945:
+    design: "d38868ea"
+    parts:
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  british-colonies-1946:
+    design: "2368cea8"
+    parts:
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+      - [borneo-border, sarawak-north-borneo-coast]
+  british-borneo-1959:
+    design: "64954c23"
+    parts:
+      - [borneo-border, sarawak-north-borneo-coast]
+  malaya-1959:
+    design: "fa01ea17"
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+  singapore-state-1959:
+    design: "07c7e52d"
+    parts:
+      - [johor-strait-west, johor-strait-north-west, johor-strait-causeway, johor-strait-east, singapore-shore-east, singapore-shore-katong, singapore-shore-town, singapore-shore-south, singapore-shore-pandan, singapore-shore-south-west]
+  malaysia-1963:
+    design: "b99a5d48"
+    parts:
+      - [siam-malaya-west, siam-malaya-road, siam-malaya-kedah, siam-malaya-east, malaya-coast-golok, malaya-coast-kota-bharu, malaya-coast-east, johor-coast-north-east, johor-coast-south-east, johor-strait-east, johor-strait-causeway, johor-strait-north-west, johor-strait-west, johor-coast-west, malaya-coast-malacca, malaya-coast-selangor, malaya-coast-north-west]
+      - [borneo-border, sarawak-north-borneo-coast]
+  indonesia-1963:
+    design: "d44108fc"
+    parts:
+      - [aceh-coast, sumatra-coast]
+      - [java]
+      - [borneo-border, kalimantan-coast]
+      - [celebes]
+      - [batam-bintan]
+      - [carimon-islands]
+      - [lingga]
+      - [nias]
+      - [mentawai]
+      - [billiton]
+      - [natuna]
+      - [bali-sumbawa]
+      - [flores-alor]
+      - [sumba]
+      - [west-timor]
+      - [sula-islands]
+      - [wetar]
+  china-1978:
+    design: "496274cc"
+    parts:
+      - [china-coast-south, hong-kong-land, china-coast-east, china-inland]

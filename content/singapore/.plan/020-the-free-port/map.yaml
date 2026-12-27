@@ -1,0 +1,164 @@
+# The tally is the last count inside the days of each page. A range is two counts that disagree.
+raffles-lands:
+  bbox: [99.8, 0.4, 105.0, 5.9]
+  zones: [british-posts-1819, johor-1819, dutch-islands-1819]
+  routes:
+    - id: raffles-1819-singapore
+      family: britain
+      stations: ["Penang", "Karimun Islands", "St John's Island", "Singapore"]
+      passage: "One Hundred Years of Singapore, vol. 1, pp. 7 and 8 (lines 735 to 766 of the file); Buckley on the voyage of January 1819 (lines 2353 to 2365)"
+      basis: sourced
+  markers:
+    singapore-1819: { name: "Singapore", what: "the town by the river, where Raffles landed and the treaty was signed; shared by all five pages, so it has no note", basis: sourced, rank: 2 }
+    trading-post-1819:
+      name: "Tanjong Katong"
+      what: "the east end of the strip of shore the British held, which ran from Tanjong Malang, by the town, and was about a mile deep; a few kilometres from the town, so it waits under the icon of Singapore at the opening view, and the text links it"
+      note: "The east end of the British strip of shore, 1819"
+      basis: sourced
+      rank: 1
+    penang-1819: { name: "Penang", what: "British since 1786; Raffles's ships left it on 19 January 1819", basis: sourced }
+    carimon-islands-1819: { name: "Karimun Islands", what: "looked at first, on Farquhar's advice, and found unsuitable", basis: sourced }
+    riau-1819: { name: "Riau", what: "seat of the viceroy of Johor-Riau, bound to the Dutch by the treaty of November 1818; Hussein was living there. It stands on Bintan, as the zone of the map design has it", basis: sourced }
+    malacca-1819: { name: "Malacca", what: "handed back to the Dutch in September 1818", basis: sourced }
+  unmarked:
+    Bengkulu: "Raffles's own post on Sumatra, named to say who he is; the page of 1824 marks it"
+    "St John's Island": "the anchorage, a station of the route a few kilometres from the town"
+    Tanjong Malang: "the west end of the strip, too close to the town for this frame; Tanjong Katong marks the strip"
+    India: "named for the Governor-General alone"
+    Johor: "the sultanate, shown by its zone"
+  tally: "150 to 1,000"
+the-straits-divided:
+  bbox: [99.5, -7.0, 108.5, 6.0]
+  zones: [british-posts-1819, johor-1819, dutch-islands-1819]
+  markers:
+    singapore-1819: { name: "Singapore", what: "the island ceded whole on 2 August 1824", basis: sourced, rank: 2 }
+    malacca-1819: { name: "Malacca", what: "given to Britain by the Treaty of London, to change hands on 1 March 1825, so still Dutch on this page", basis: sourced }
+    bencoolen-1824:
+      name: "Bengkulu (then Bencoolen)"
+      what: "the British post on Sumatra, given up in the Treaty of London, to change hands on 1 March 1825, so still British on this page"
+      note: "Given up by Britain in the treaty of March 1824"
+      basis: sourced
+    penang-1819: { name: "Penang", what: "British since 1786, and stays so", basis: sourced }
+    riau-1819: { name: "Riau", what: "south of the line, on the Dutch side", basis: sourced, rank: 1 }
+    carimon-islands-1819: { name: "Karimun Islands", what: "named in the treaty among the islands where Britain may not settle", basis: sourced }
+    batavia-1824: { name: "Jakarta (then Batavia)", what: "on Java, in Dutch hands again from 1816", basis: sourced }
+  unmarked:
+    London: "where the treaty was signed, far outside the frame"
+    Singapore Strait: "the line between the two sides; it runs between the markers of Singapore and Riau"
+    Batam: "one name of the treaty's list; Riau and the Karimun Islands stand for the islands south of the strait"
+    Bintan: "one name of the same list; the marker of Riau stands on it"
+    Lingga: "one name of the same list"
+    Sumatra: "the island where Bengkulu lies"
+    Java: "marked by its chief town"
+    Johor: "shown by its zone"
+    Malay Peninsula: "the land the Dutch agreed to stay out of, plain from Malacca and Johor"
+  tally: 10683
+the-straits-settlements:
+  bbox: [87.0, -0.5, 105.5, 23.5]
+  zones: [straits-settlements-1825, johor-1824, dutch-islands-1825]
+  markers:
+    singapore-1819: { name: "Singapore", what: "the seat of the government from 1832", basis: sourced, rank: 2 }
+    penang-1819: { name: "Penang", what: "the first seat of the joint government, from 1826 to 1832", basis: sourced }
+    malacca-1819: { name: "Malacca", what: "the third of the settlements", basis: sourced }
+    calcutta-1826:
+      name: "Kolkata (then Calcutta)"
+      what: "seat of the Governor-General, to whom the settlements answered until the transfer"
+      note: "The settlements answer to India until 1867"
+      basis: sourced
+  unmarked:
+    Bengkulu: "where the first Indian convicts were moved from in 1825, outside the frame"
+    Xiamen: "the migrants of 1853 came from it; far outside the frame, and marked on the next page"
+    London: "seat of the Colonial Office, far outside the frame"
+    Bengal: "the government that ruled from Kolkata, which is marked"
+    India: "marked by Kolkata"
+    China: "where traders and migrants came from, outside the frame"
+    Siam: "one name in a list of the traders' homelands"
+    Burma: "one name in the same list"
+    Malaya: "one name in the same list"
+  tally: 81734
+steam-tin-and-rubber:
+  bbox: [30.5, -8.5, 123.5, 33.0]
+  zones: [straits-settlements-1825, johor-1824, dutch-islands-1825]
+  routes:
+    - id: indian-migrants-1869-singapore
+      family: india
+      stations: ["India", "Strait of Malacca", "Singapore"]
+      passage: "Wong, p. 62 (lines 926 to 930 of the file), on labour from India; One Hundred Years of Singapore, vol. 1 (line 14184), on famine and migration"
+      basis: reconstruction
+      why: "The sources give India and Singapore and no port of departure. The start in the south is inferred from the Madras convicts of 1825 and the Tamil labourers of the naval base, and the way by the Strait of Malacca from the lie of the land."
+    - id: chinese-migrants-1869-singapore
+      family: china
+      stations: ["Xiamen", "Shantou", "Singapore"]
+      passage: "Colony of Singapore Annual Report 1959, p. 28 (lines 1686 to 1697 of the file)"
+      basis: reconstruction
+      why: "The report names Shantou, Guangzhou and Xiamen as the ports the migrants left from, and no ship's course. One line down the coast by two of them stands for all."
+    - id: steamships-1869-shanghai
+      family: britain
+      stations: ["Suez Canal", "Strait of Malacca", "Singapore", "Shanghai"]
+      passage: "Wong, p. 68 (lines 1641 to 1661 of the file)"
+      basis: sourced
+      why: "Wong has the lines hug the coast of southern Asia, pass down the Strait of Malacca into the sea off South China, and run between Suez and Shanghai. British ships had the largest share of the tonnage, so the route has the family of Britain."
+  markers:
+    singapore-1819: { name: "Singapore", what: "the port of call and the market between Suez and Shanghai", basis: sourced, rank: 2 }
+    suez-canal-1869: { name: "Suez Canal", what: "opened on 17 November 1869", note: "Opens on 17 November 1869", basis: sourced }
+    shanghai-1869: { name: "Shanghai", what: "the far end of the steamship route from Suez", note: "The far end of the steamship route from Suez", basis: sourced }
+    batavia-1824: { name: "Jakarta (then Batavia)", what: "the Dutch port from which the steamship lines were drawn away to Singapore", basis: sourced }
+    malay-peninsula-1869:
+      name: "Malay Peninsula"
+      what: "the land behind the port, where the tin and the rubber came from"
+      note: "Its tin and rubber go out through Singapore"
+      basis: reconstruction
+      why: "No claim names a mine or an estate. The marker stands for the whole peninsula, near its middle, and far enough from Singapore for the two icons to stand apart."
+    south-china-1869:
+      name: "Xiamen (then Amoy)"
+      what: "one of the three ports of the south of China that the migrants left from"
+      note: "A port that migrants to Singapore sail from"
+      basis: sourced
+    south-india-1869:
+      name: "India"
+      what: "the home of the Indian migrants; the marker stands in the south"
+      note: "Migrants leave for Malaya and Singapore"
+      basis: reconstruction
+      why: "No claim gives a port or a district. The south is inferred from the Madras convicts of 1825 and the Tamil labourers of the naval base."
+  unmarked:
+    Shantou: "a port close to Xiamen, a station of the migrants' route"
+    Guangzhou: "the third of these ports; Xiamen stands for them"
+    Boat Quay: "inside the town, too close to it for this frame"
+    Keppel Harbour: "a few kilometres from the town, too close for this frame; the next page marks it"
+    Strait of Malacca: "a station of the steamship route"
+    Malacca: "named here in the name of the strait alone"
+    Sunda Strait: "the way the steamers did not take, close to Jakarta"
+    Java: "marked by Jakarta"
+    Penang: "nothing of this page happens there, and an eighth icon is one too many"
+    China: "marked by Xiamen and Shanghai"
+    Malaya: "the land of the marker Malay Peninsula; it was all under British rule or protection only by 1914, so the zones of 1869 leave most of it bare"
+  tally: "303,321 to 311,303"
+a-base-without-a-fleet:
+  bbox: [103.58, 1.18, 104.08, 1.5]
+  zones: [british-malaya-1914, dutch-indies-1914]
+  markers:
+    singapore-1819: { name: "Singapore", what: "the town, in the south of the island", basis: sourced, rank: 2 }
+    naval-base-1923:
+      name: "Sembawang"
+      what: "the naval base on the north shore of the island, opened on 14 February 1938"
+      note: "The naval base opens on 14 February 1938"
+      basis: sourced
+      rank: 1
+    keppel-harbour-1923:
+      name: "Keppel Harbour"
+      what: "the commercial port in the south, the site that was not chosen"
+      note: "The other site: busier, and more open to attack"
+      basis: sourced
+    johore-strait-1923:
+      name: "Johor Strait"
+      what: "the water between the island and Johor; the marker stands in the strait, clear of the icon of Sembawang"
+      note: "Approved as the site in February 1923"
+      basis: sourced
+  unmarked:
+    Hong Kong: "the older base, which the text passes through; with it in the frame the two sites on the island would fall on one point"
+    Sydney: "the place Singapore was preferred to, far outside the frame"
+    Manchuria: "a cause of the faster pace, far outside the frame"
+    Shanghai: "named with Manchuria, far outside the frame"
+    Johor: "the mainland across the strait, shown by the zone"
+    India: "where many of the workers came from, outside the frame"
+  tally: 571900

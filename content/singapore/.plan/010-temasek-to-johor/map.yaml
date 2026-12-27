@@ -1,0 +1,188 @@
+# The frames of the first two pages run from the seat of Siam to Java, since both powers claim or attack the island.
+# tally: 0 on every page: no source gives a population before 1819 (claim 010.19), and the map hides a figure of 0.
+temasek:
+  bbox: [99.0, -8.6, 113.6, 15.2]
+  zones: [singapura-1330, majapahit-1330, siam-1330]
+  routes:
+    - id: xian-1330-temasek
+      family: siam
+      stations: [Siam, Temasek]
+      passage: "Wang Dayuan, Daoyi zhilüe, the entry on Xian, in Rockhill's translation (1915)"
+      basis: reconstruction
+      why: "Wang gives the attackers, the men of Xian, their seventy odd junks and the town they attacked, and no course. The line runs by sea from the head of the Gulf of Siam down the east side of the peninsula to the island. It shows the way there alone: Wang does not say where they went after they drew off."
+  markers:
+    temasek:
+      name: Temasek
+      what: "the island and its port, between Siam and Majapahit"
+      note: "A port of the 14th century, claimed by two powers"
+      basis: sourced
+      rank: 3
+    banzu:
+      name: Banzu
+      what: "the settlement on Fort Canning Hill, about 1.294 N 103.847 E, and on the flat ground between it and the sea"
+      note: "Houses on terraces round a hill, under a chieftain"
+      basis: sourced
+      rank: 2
+    longyamen:
+      name: Longyamen
+      what: "the strait at the western entrance of Keppel Harbour, between Labrador Point and Sentosa"
+      note: "Boats come out to attack junks on their way home"
+      basis: sourced
+      rank: 1
+    xian:
+      name: Siam
+      what: "the land of the men of Xian, who attacked Temasek; the marker stands in the zone siam-1330, by its coast"
+      note: "Its men besiege Temasek for a month, before 1349"
+      basis: reconstruction
+      why: "Wang names the people and no town. The place follows the zone of the map design, which is inferred from the seat of the later kingdom, Ayutthaya."
+    majapahit:
+      name: Majapahit
+      what: "the seat of the kingdom, at Trowulan in the east of Java"
+      note: "A court poem of 1365 claims Temasek as a vassal"
+      basis: sourced
+    palembang:
+      name: Palembang
+      what: "the home of the prince of the legend, on Sumatra"
+      note: "In legend, the home of the founder of Singapura"
+      basis: sourced
+  unmarked:
+    Singapore River: "it bounds the settlement of Banzu, and its marker would stand on that of Banzu."
+    Fort Canning Hill: "Banzu stands for it."
+    Bintan: "the legend only passes through it."
+    Singapore: "the island; Temasek is its name on this page."
+    Keppel Harbour: "Longyamen stands for it."
+    Quanzhou: "the pottery's harbour in China lies far outside the frame."
+    Guangzhou: "a source of the pottery, far outside the frame."
+  tally: 0
+the-last-king:
+  bbox: [99.0, -8.6, 113.6, 15.2]
+  zones: [singapura-1330, majapahit-1330, siam-1396]
+  routes:
+    - id: majapahit-1396-singapura
+      family: majapahit
+      stations: [Majapahit, Singapura]
+      passage: "Malay Annals, Brown's translation, ch. VI, pp. 50-51"
+      basis: reconstruction
+      why: "The Annals have the fleet set out from Majapahit and reach Singapura, and give no course. The line runs by sea from the east of Java to the island. It is the attack of one account; patani-1396-singapura is that of the other, and the two are drawn alike."
+    - id: patani-1396-singapura
+      family: siam
+      stations: [Patani, Singapura]
+      passage: "Pires, Suma Oriental, account of Malacca, p. 232; Miksic, General Background, History of Precolonial Singapore"
+      basis: reconstruction
+      why: "Pires has the king of Siam send a great man of Patani with the force, and Miksic says the Portuguese heard that the attack was launched from Patani. Neither gives the course: the line runs by sea down the east coast. It ends off the island, since the ruler fled before the force came."
+    - id: parameswara-1390s-singapura
+      family: malay-rulers
+      stations: [Palembang, Singapura]
+      passage: "Pires, Suma Oriental, account of Malacca, pp. 231-232"
+      basis: reconstruction
+      why: "Pires has him board his junks in the river at Palembang and sail to Singapore, and gives no course. By Pires he had been there five years when he fled, so this voyage comes before the day of the page."
+    - id: last-king-1396-malacca
+      family: malay-rulers
+      stations: [Singapura, Seletar, Muar, Malacca]
+      passage: "Malay Annals, Brown's translation, ch. VI, pp. 51-52; Pires, Suma Oriental, account of Malacca, pp. 232 and after"
+      basis: reconstruction
+      why: "Both accounts take the ruler from Singapura to Muar and on to Malacca. Seletar is in the Annals alone. The line between the places is inferred, and the stops of the Annals inland between Muar and Malacca are left out."
+  markers:
+    singapura:
+      name: Singapura
+      what: "the town that is attacked and that its last king leaves"
+      note: "Attacked in the 1390s; its last king flees north"
+      basis: sourced
+      rank: 3
+    majapahit-1396:
+      name: Majapahit
+      what: "the seat of the kingdom, at Trowulan in the east of Java; the attacker in the Malay Annals"
+      note: "By one account, its fleet takes Singapura"
+      basis: sourced
+    ayutthaya:
+      name: Ayutthaya
+      what: "the seat of the Thai kingdom, whose vassal Patani was"
+      note: "The Thai kingdom, overlord of Patani"
+      basis: sourced
+    patani:
+      name: Patani
+      what: "the vassal of Ayutthaya from where the attack came, as the Portuguese heard"
+      note: "By another account, the attack comes from here"
+      basis: sourced
+    palembang-1396:
+      name: Palembang
+      what: "the town Parameswara had fled from, on Sumatra"
+      note: "Parameswara had come from here with his junks"
+      basis: sourced
+    muar:
+      name: Muar
+      what: "the first refuge of the last king, by the Muar River"
+      note: "The king's first refuge, in both accounts"
+      basis: sourced
+      rank: 1
+    malacca:
+      name: Malacca
+      what: "the city the last king founds, about 2.2 N 102.25 E"
+      note: "The king founds a new city, about 1400"
+      basis: sourced
+      rank: 2
+  unmarked:
+    Seletar: "the king passes by it; the route runs through it, and its marker would stand on that of Singapura."
+    Muar River: "the marker of Muar stands for it."
+    Bertam River: "the river of Malacca in the Malay Annals; the marker of Malacca stands for it."
+    Fort Canning Hill: "it lies under the marker of Singapura in this frame."
+    Java: "Majapahit stands for it."
+    Sumatra: "Palembang stands for it."
+  tally: 0
+malacca-and-johor:
+  bbox: [95.0, 0.4, 105.0, 6.2]
+  zones: [portuguese-malacca-1511, johor-1528, aceh-1613]
+  routes:
+    - id: mahmud-shah-1511-bintan
+      family: malay-rulers
+      stations: [Malacca, Muar, Pahang, Bintan]
+      passage: "Malay Annals, Brown's translation, ch. XXIII; Pires, Suma Oriental, account of Malacca, p. 281"
+      basis: reconstruction
+      why: "Both accounts give the stops in this order and neither gives the way. The line goes up the Muar River, over the peninsula to Pahang, and by sea down the east coast to Bintan: the crossing by land is inferred from the stops."
+    - id: aceh-1613-batu-sawar
+      family: aceh
+      stations: [Aceh, Johor River, Batu Sawar]
+      passage: "Borschberg, Urban Impermanence (2021), section 3, Acehnese Yoke"
+      basis: reconstruction
+      why: "Borschberg gives a seaborne attack of Aceh on Johor at the end of June 1613 and the burning of Batu Sawar, and no course. The line runs down the Strait of Malacca and up the Johor River. It passes Singapore without a stop, since who destroyed the settlement there is disputed: no route, marker or note gives that to Aceh or to the Portuguese."
+  markers:
+    singapore:
+      name: Singapore
+      what: "the settlement on the south side of the island, with the harbour master of Johor; it stands on the south shore between the Singapore River and the Kallang River"
+      note: "The settlement and its port are destroyed in 1613"
+      basis: reconstruction
+      why: "The sources put the settlement on the south side, at the Singapore River or by the mouth of the Kallang River, and its exact place is not known (claim 010.43)."
+      rank: 2
+    malacca-1511:
+      name: Malacca
+      what: "the city the Portuguese take, about 2.2 N 102.25 E"
+      note: "Taken by the Portuguese in 1511"
+      basis: sourced
+    bintan:
+      name: Bintan
+      what: "the island where the sultan who fled from Malacca set up his court"
+      note: "Court of the sultan who fled from Malacca"
+      basis: sourced
+    batu-sawar:
+      name: Batu Sawar
+      what: "the capital of Johor from 1587, about 35 km up the Johor River from the sea"
+      note: "Capital of Johor from 1587, burnt in 1613"
+      basis: sourced
+      rank: 1
+    aceh:
+      name: Aceh
+      what: "the seat of the sultanate, at the north end of Sumatra"
+      note: "Its fleet attacks Johor in June 1613"
+      basis: reconstruction
+      why: "The claims give the sultanate and no town. The marker stands in the zone aceh-1613, by the place of that name at the north end of Sumatra."
+  unmarked:
+    Johor River: "Batu Sawar stands on it, and the route of Aceh runs up it."
+    Johor: "its zone shows it, and Batu Sawar is its capital."
+    Muar: "the sultan only passes through it; the route shows it."
+    Pahang: "the sultan only passes through it; the route shows it."
+    Kampar (Sumatra): "the sultan's death there is a clause of the text."
+    Sumatra: "Aceh stands at its north end."
+    Kallang: "the text names the river alone."
+    Kallang River: "one of two places where the harbour master may have been; the marker of Singapore stands for both."
+    Singapore River: "one of two places where the harbour master may have been; the marker of Singapore stands for both."
+  tally: 0

@@ -42,7 +42,8 @@
   reasons in 1968, the years after 2015, and a coastline of the time for section 010
 - step pre-plans: done, 2026-12-27 — five page lists, 26 entries and 31 pages with the phase pages
 - step pre-plan-check: done, 2026-12-27 — the editor passed them in two rounds; cost so far 16.14 usd
-- away ruling: page titles are in title case, now a rule — sections 010 to 030 came in sentence case, 040 and 050 did not
+- away ruling: page titles are in title case, now a rule — sections 010 to 030 came in sentence case,
+  040 and 050 did not
 - session pre-plan-20261227T161824-26d50107: ended
 - away ruling: 020.77, the population in 1923 and 1938, is told with its doubt — the brief wants the tally on every
   page and no other claim gives these years; this goes past the rule "doubt only where the page has no other claim",
@@ -54,6 +55,12 @@
 - to do, by the section coordinators in `write-plan`, who may change `tells` and `markers`: `one-party` loses the
   markers of the seven seats and the sentence on a communist revolution; `after-lee` loses the marker
   `parliament-house-2015` where nothing else carries it, and tells new land from 050.29 alone
-- step research, names, map-design, rough-zones, plans, plan-check: done, 2026-12-27 — five claim files, names, the map
-  design, five section plans and two battle plans, all 39 tasks completed; cost so far 104.39 usd
+- step research, names, map-design, rough-zones, plans, plan-check: done, 2026-12-27 — five claim files, names,
+  the map design, five section plans and two battle plans, all 39 tasks completed; cost so far 104.39 usd
 - session plan-20261227T164937-d5007867: ended
+- away ruling: `homes-to-buy` moves behind `factories-at-jurong`, and the order is the brief's again — the research
+  dates the housing scheme to September 1968 (claim 040.26, Infopedia), after the election of April
+  and the corporation of June; `pre-plan` and `plan` run again for what this changes
+- away ruling: the page lists are agreed again, 3, 5, 11, 6 and 6 pages, 31 with the phase pages — the pages of 040
+  now stand in the order of their dates and of the brief, and the editor's third round has no failure
+- session pre-plan-20261227T181711-88b26e21: ended, all 9 tasks completed

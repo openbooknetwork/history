@@ -67,3 +67,6 @@
 - step plan-check: done again, 2026-12-27 — the new order of section 040 passed, all 39 tasks completed; cost so
   far 107.02 usd
 - session plan-20261227T182656-8eb5ff15: ended
+- the build stopped at `draw-maps` of 020, cost so far 194.79 usd: the plan wrote two tallies as ranges in words,
+  which the engine refuses. The overseer changed them to `[150, 1000]` and `[303321, 311303]`, the same figures, and
+  one line of `.plans/pages020.mjs` that reads them; `plan` runs again for 020 before `build`

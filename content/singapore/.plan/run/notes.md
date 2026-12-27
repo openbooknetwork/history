@@ -12,3 +12,8 @@
 - The research found a month that changes the order of two pages, and no task of `plan` moved the page: every check
   passed with a page of September 1968 before one of April. The overseer moved it by hand and ran `pre-plan` again.
 - The fact checker proposes that `plan_check` compare the `when` of each page with that of the page before it.
+- The plan's form took a tally as text and refused a list, the engine takes a number or `[low, high]`, and the build
+  wants the two equal: a range could never pass, and three sessions of the cartographer of 020 ended on it. Fixed in
+  `story/forms/plan.py`, with a test and a line in `write_plan.md`. `main` has the same fault.
+- A check of `build-battle` failed once on `election-1968-968d87/image.jpg`, which another agent's image work had not
+  written yet or had taken away. The next check passed.

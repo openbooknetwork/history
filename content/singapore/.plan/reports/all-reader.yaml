@@ -1,0 +1,25 @@
+agent: reader
+task: read-story-acf4e7a7
+round: 2     # the counts are those of round 1; round 2 fixed nothing and sent nothing back
+fixed:
+  texts 020: 1
+  texts 030: 1
+  texts 050: 3
+  images 010: 1
+sent_back:
+  images 030: 1   # landings-in-malaya: the card of Jitra shows a picture of the later Battle of Kampar. Mended: round 2 passes it
+plan_faults:
+  - pages: [an-army, factories-at-jurong]
+    says: "Both pages tell that the British bases close and that unemployment then falls. an-army runs to 1971, and
+      factories-at-jurong starts again in June 1968. Proposed: leave it, as the story's rules order these sections by
+      turning point."
+  - pages: [one-party, critics-in-court]
+    says: "one-party runs on to Jeyaretnam's win at Anson in 1981, which critics-in-court needs again as its
+      background. critics-in-court now gives it one clause."
+notes:
+  - "Every image came out broken in the captures of the local build. The image files were read from shared/images
+    instead, so no image was seen in its place on a page."
+  - "matsui-takuro-portrait is offered for the card jitra-1941, whose images still hold jitra-tanks-1941 alone, so the
+    reader does not see it. Someone who may change the card has to add it or drop the offer."
+  - "The placeholder jitra-tanks-1941 now holds a picture of Indian troops: the reader does not see the name. The folder
+    shared/images/jitra-tanks-1941-2be93c is still on the disk and no list names it."

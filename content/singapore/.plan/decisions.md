@@ -74,3 +74,9 @@
   server of this worktree was started again, with the user's yes
 - step plan-check: done again, 2026-12-28 — the two ranges of section 020 stand, all 39 tasks completed
 - session plan-20261228T011301-4509acd4: ended
+- away ruling: the cover is `singapore-skyline-2025-df7fd6` — it is wide, a reader knows Singapore by it, and it
+  shows what the story ends in; the river boats of 1976 are the second choice
+- step maps, texts, phases, images, facts, edit, read, story, revise: done, 2026-12-28 — 31 pages, 52 of 53 tasks
+  completed and `strict-build` blocked on the upload alone; `harita check`, `rules_lint`, `names_check` and
+  `generated_check` print `ok`; cost so far 229.62 usd
+- session build-20261228T012102-4e2ae36c: ended

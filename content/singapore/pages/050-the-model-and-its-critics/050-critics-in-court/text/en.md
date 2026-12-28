@@ -4,7 +4,7 @@ All but Cheng are free by December. In April 1988 nine publicly deny the plot an
 
 In 1987 the government limits three foreign papers it accuses of taking part in politics: the *Asian Wall Street Journal* to 400 copies, *Asiaweek* and the *Far Eastern Economic Review* to 500 each. It claims a right of reply. The *Journal* answers that its duty to print letters has limits.
 
-J. B. Jeyaretnam, a lawyer and head of the Workers' Party, wins [Anson](@anson-1981) in 1981, the first opposition politician elected since independence. Convicted over his party's accounts, he loses the seat in 1986 and the right to practise law in 1987. In 1988 the Privy Council in London restores that right and finds him not guilty, but cannot undo the convictions.
+J. B. Jeyaretnam, a lawyer and head of the Workers' Party, won the seat of [Anson](@anson-1981) for the opposition in 1981. Convicted over his party's accounts, he lost the seat in 1986, and he loses the right to practise law in 1987. In 1988 the Privy Council in London restores that right and finds him not guilty, but cannot undo the convictions.
 
 @image jeyaretnam-portrait
 

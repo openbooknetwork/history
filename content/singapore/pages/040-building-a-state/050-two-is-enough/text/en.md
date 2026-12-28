@@ -3,7 +3,7 @@ Singapore Family Planning and Population Board, set up in January 1966 to bring 
 government fears that too many births will swallow the gains of the economy. In 1968 Lee Kuan Yew, the prime minister,
 warned against "dragging ourselves to the ground by having too many in the family to care for".
 
-@image two-is-enough-poster
+@image stop-at-two-posters
 
 The board's message comes with penalties. Paid maternity leave ends after the second child, and tax relief after the
 third. A fourth child is put further back in the queue for a school from 1973, and only the sterilisation of a parent

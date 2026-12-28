@@ -45,12 +45,13 @@ const P = {
 
 const routes = {
   'raffles-lands': {
-    // out by the south channel of Penang and down the middle of the Strait of Malacca, past the north of the Karimun
-    // Islands to the anchorage off St John's Island and in to the river
+    // out by the south channel of Penang and down the middle of the Strait of Malacca, round the north of Great
+    // Karimun to its east shore, since the sources have the ships put in there, then out to the anchorage off St
+    // John's Island and in to the river
     'raffles-1819-singapore': ["Stamford Raffles's ships sail from Penang to Singapore, January 1819", 'britain',
       [P.penang, [100.355, 5.40], [100.33, 5.27], [100.22, 5.05], [100.3, 4.4], [100.6, 3.4], [101.1, 2.75],
-        [101.7, 2.3], [102.2, 2.0], [102.9, 1.58], [103.25, 1.28], [103.4, 1.19], [103.6, 1.16], [103.84, 1.205],
-        [103.866, 1.25], P.singapore]],
+        [101.7, 2.3], [102.2, 2.0], [102.9, 1.58], [103.22, 1.27], [103.35, 1.165], [103.405, 1.13],
+        [103.412, 1.06], [103.45, 1.09], [103.6, 1.15], [103.84, 1.205], [103.866, 1.25], P.singapore]],
   },
   'steam-tin-and-rubber': {
     // from the coast of the Tamil country across the Bay of Bengal, between Great Nicobar and Sumatra, and down the

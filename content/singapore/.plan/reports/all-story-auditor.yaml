@@ -1,0 +1,57 @@
+agent: story-auditor
+task: audit-story-f7209041
+round: 2     # round 2 only undoes a fix of round 1, on the-last-king
+fixed:
+  texts 030: 1   # landings-in-malaya: the picture of the 5th Division now stands under the landing it made
+  texts 040: 1   # two-is-enough: the page named a picture that shows nothing; it now names the one offered for it
+sent_back: {}
+undone:
+  - "the-last-king: round 1 took 'In the 1390s' out of the first sentence. The section's text.yaml rules that wording,
+    so round 2 put it back word for word. The question is the first plan fault below."
+plan_faults:
+  - file: .plan/010-temasek-to-johor/text.yaml, pages.yaml and map.yaml
+    pages: [the-last-king]
+    says: "The body, the page's date and the notes of the map put the fall of Singapura in the 1390s. Claim 010.20 is
+      disputed: about 1377, about 1396, 1398, or the start of the 15th century. Proposed: 'late in the 14th century or
+      soon after, about 1396 by one reckoning' in the body, and the same in the notes of the map."
+  - file: .plan/010-temasek-to-johor/map.yaml
+    pages: [malacca-and-johor]
+    says: "The note of the marker singapore says 'destroyed in 1613'. Claim 010.47 has the year in dispute too, 1611 by
+      some writers, which the page's own note tells. Proposed: 'destroyed about 1613'."
+  - file: .plan/020-the-free-port/pages.yaml
+    pages: [raffles-lands, the-straits-divided, the-straits-settlements]
+    says: "One marker, malacca-1819, serves a Dutch Malacca on two pages and a British one on the third. One id has one
+      colour, so it has none, and the map then draws it in a red close to Britain's while the Dutch hold it (claims
+      020.1 and 020.28). Proposed: a second id for the British page, and the colour netherlands on the first two.
+      carimon-islands-1819 has no colour either and shows the same red."
+  - file: .plan/map-design.yaml
+    pages: [steam-tin-and-rubber]
+    says: "The page runs to 1918 and its map shows the Straits Settlements and Johor alone. Claim 020.55 has the
+      whole peninsula under British rule or protection by the outbreak of the First World War. The zone
+      british-malaya-1914 exists and starts one page later. Proposed: show it on this page."
+  - file: .plan/map-design.yaml
+    pages: [self-government]
+    says: "The Dutch islands, later Indonesia, are blank here and coloured on the next page. Proposed: give the page the
+      zone of Indonesia."
+  - file: .plan/research/050.yaml
+    pages: [after-lee]
+    says: "The page runs to today and names no prime minister after Lee Hsien Loong. Only a Wikipedia article tells the
+      change of 2024, and rules.md keeps a living person from resting on Wikipedia alone. Proposed: one stronger
+      source and a claim."
+notes:
+  - "civilian-war-memorial is planned for syonan-to and was found, but the text does not use it."
+  - "matsui-takuro-portrait is offered for the card jitra-1941 and unused. No list names the folder
+    shared/images/jitra-tanks-1941-2be93c. The reader's report has both."
+  - "Images do not load in the captures of a local build, so no image was seen in its place on a page."
+unresolved:
+  - { page: temasek, says: "Who founded Singapura." }
+  - { page: the-last-king, says: "Who the last king was, who attacked him, and in which year." }
+  - { page: malacca-and-johor, says: "Whether Aceh or the Portuguese destroyed the settlement, and in which year." }
+  - { page: raffles-lands, says: "Who chose Singapore for the British post." }
+  - { page: singapore-besieged, says: "How large the Japanese force was." }
+  - { page: syonan-to, says: "How many people the Sook Ching killed." }
+  - { page: malaysia-and-separation, says: "How many were arrested in Operation Coldstore and why, what caused the riots
+      of 1964, and who wanted the separation." }
+  - { page: critics-in-court, says: "Whether there was a Marxist conspiracy in 1987." }
+  - { page: after-lee, says: "What the success cost." }
+  - "The strict build passes only with --no-store: the story is not uploaded yet."

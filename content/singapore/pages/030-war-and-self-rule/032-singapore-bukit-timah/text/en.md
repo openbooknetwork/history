@@ -5,8 +5,9 @@ petrol.
 
 The line is lost through a piece of paper. Arthur Percival, who commands the garrison, has written a secret plan for a
 last line round the town, in case the worst happens. It reaches the brigades as an order, and some commanders think they
-must go back at once. [Archibald Paris](@singapore-bukit-timah-paris) sees another danger: nobody is guarding the trunk
-road from the causeway. On his own decision he takes the 12th Indian Brigade out of the line to block the road at [Bukit
+must go back at once. [Archibald Paris](@singapore-bukit-timah-paris), who now commands the 12th Indian Brigade, sees
+another danger: nobody is guarding the trunk road from the causeway. His brigade is weak, with only two battalions left.
+On his own decision he takes it out of the line to block the road at [Bukit
 Panjang](@singapore-bukit-timah-bukit-panjang). By evening the whole line has been given up, and the main Japanese force
 has not yet attacked it.
 

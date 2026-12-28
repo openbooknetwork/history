@@ -1,0 +1,41 @@
+# ru strings for the battle "ardennes-1914".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# France
+battle.sides.0.name: "Франция"
+
+# 361,000 (Third Army 168,000, Fourth Army 193,000)*
+battle.sides.0.strength: "361 000 (3‑я армия — 168 000, 4‑я армия — 193 000)*"
+
+# 10,520 of the 3rd Colonial Division at Rossignol alone*
+battle.sides.0.casualties: "10 520 только в 3‑й колониальной дивизии у Россиньоля*"
+
+# Germany
+battle.sides.1.name: "Германия"
+
+# 380,000 (Fourth Army 180,000, Fifth Army 200,000)*
+battle.sides.1.strength: "380 000 (4‑я армия — 180 000, 5‑я армия — 200 000)*"
+
+# Battle of the Ardennes
+battle.name: "Битва в Арденнах"
+
+# 21 – 23 August 1914
+battle.date: "21–23 августа 1914 года"
+
+# German victory
+battle.result: "Победа Германии"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Pierre Ruffey
+battle.sides.0.commanders.0: "Пьер Рюффе"
+
+# Fernand de Langle de Cary
+battle.sides.0.commanders.1: "Фернан де Лангль де Кари"
+
+# Albrecht of Württemberg
+battle.sides.1.commanders.0: "Альбрехт Вюртембергский"
+
+# Crown Prince Wilhelm
+battle.sides.1.commanders.1: "Кронпринц Вильгельм"

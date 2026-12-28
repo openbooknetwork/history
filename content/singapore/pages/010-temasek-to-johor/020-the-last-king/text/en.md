@@ -1,5 +1,6 @@
-In the 1390s, about 1396 by one reckoning, [Singapura](@singapura) is attacked, and its last king flees. This port on
-the island of Singapore is also called Temasek. Two accounts of its fall agree on little but the end.
+Late in the 14th century or soon after, about 1396 by one reckoning, [Singapura](@singapura) is attacked, and its
+last king flees. This port on the island of Singapore is also called Temasek. Two accounts of its fall agree on little
+but the end.
 
 In the Malay account the king is Iskandar Shah.\* The daughter of his treasury officer, Sang Ranjuna Tapa, is accused
 of misconduct, and the king has her shamed in public at the market. Her father writes to the ruler of

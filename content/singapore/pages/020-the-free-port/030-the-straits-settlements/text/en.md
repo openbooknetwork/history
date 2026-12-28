@@ -1,4 +1,4 @@
-In 1826 the East India Company joins [Penang](@penang-1819), [Malacca](@malacca-1819) and [Singapore](@singapore-1819)
+In 1826 the East India Company joins [Penang](@penang-1819), [Malacca](@malacca-1826) and [Singapore](@singapore-1819)
 under one government, seated at Penang. Together they are the Straits Settlements. In 1830 this separate government is
 abolished to save money, and the three are put under the government of Bengal, in India. In 1832 their seat moves to
 Singapore, because its trade has made it the most important of them.

@@ -95,3 +95,9 @@
 - session pre-plan-20261228T032102-e42a4b25: ended, all 9 tasks completed
 - step plan-check: done again, 2026-12-28 — the four corrections stand against their claims, all 39 tasks completed
 - session plan-20261228T032715-7a64e6a7: ended
+- step maps, texts, phases, images, facts, edit, read, story, revise: done again, 2026-12-28 — the four corrections are
+  on their pages; 52 of 53 tasks completed and `strict-build` blocked on the upload alone; `harita check`,
+  `rules_lint`, `names_check` and `generated_check` print `ok`; cost so far 247.13 usd
+- session build-20261228T034445-7a3da520: ended
+- the user wants more figures in the tally, 2026-12-28: GDP per person, infant deaths and births per woman from about
+  1960; upper secondary and public housing go into the page text. It waits for a harita release with `tally-figures`

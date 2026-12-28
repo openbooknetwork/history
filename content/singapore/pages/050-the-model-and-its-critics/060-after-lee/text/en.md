@@ -4,7 +4,7 @@ On 28 November 1990 Lee Kuan Yew hands the office of prime minister of [Singapor
 
 In 2011 the People's Action Party for the first time loses a group district, where voters choose a whole team of members at once. [Aljunied](@aljunied-2011) goes to the Workers' Party. With 60.1 per cent of the votes, the ruling party still holds 81 of the 87 seats.
 
-Lee Kuan Yew dies on 23 March 2015, aged 91. In September of that year his party wins 83 of 89 seats, with 69.9 per cent of the votes. It owes a part of this gain to his death and to the 50th anniversary of independence.\* On 3 May 2025 it wins 87 of 97 seats with 65.6 per cent, and the Workers' Party keeps its 10.
+Lee Kuan Yew dies on 23 March 2015, aged 91. In September of that year his party wins 83 of 89 seats, with 69.9 per cent of the votes. It owes a part of this gain to his death and to the 50th anniversary of independence.\* Lee Hsien Loong leaves office on 15 May 2024, and Lawrence Wong becomes the country's fourth prime minister. On 3 May 2025 the ruling party wins 87 of 97 seats with 65.6 per cent, and the Workers' Party keeps its 10.
 
 @image lee-kuan-yew-late
 

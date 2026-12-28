@@ -21,3 +21,5 @@
   overseer's first fix changed one, and two sessions of the coordinator of 020 ended on the other.
 - The server keeps the code of `story/` from its start: a fix of the pipeline needs the server started again, and no
   note says so.
+- The section reviewer of 030 left an empty `.cache/` in `pages/030-war-and-self-rule/`, and the built page list
+  showed it as a heading. Eight later sessions name the folder, none took it away, and no check finds it.

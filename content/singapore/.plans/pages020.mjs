@@ -82,15 +82,16 @@ const routes = {
 };
 
 // An id that several pages show is written once, in shared/markers.yaml, with a label and no note, since their `when`
-// differs. Every other marker is written in its page's folder. Malacca, the Karimun Islands and the
-// places no family of the story holds take no colour, since who held them changes between the pages or is not told.
+// differs. Every other marker is written in its page's folder. Malacca passes from the Dutch to the British in 1825, so
+// it has an id for each holder. The Karimun Islands and the places no family of the story holds take no colour.
 const markers = {
   'singapore-1819': { lnglat: P.singapore, icon: 'anchor', color: 'britain' },
   'trading-post-1819': { lnglat: P.tanjongKatong, icon: 'flag', color: 'britain' },
   'penang-1819': { lnglat: P.penang, icon: 'flag', color: 'britain' },
   'carimon-islands-1819': { lnglat: P.karimun, icon: 'map-pin' },
   'riau-1819': { lnglat: P.riau, icon: 'crown', color: 'netherlands' },
-  'malacca-1819': { lnglat: P.malacca, icon: 'landmark' },
+  'malacca-1819': { lnglat: P.malacca, icon: 'landmark', color: 'netherlands' },
+  'malacca-1826': { lnglat: P.malacca, icon: 'landmark', color: 'britain' },
   'bencoolen-1824': { lnglat: P.bengkulu, icon: 'flag', color: 'britain' },
   'batavia-1824': { lnglat: P.jakarta, icon: 'landmark', color: 'netherlands' },
   'calcutta-1826': { lnglat: P.kolkata, icon: 'landmark', color: 'britain' },

@@ -57,21 +57,21 @@ const pages = [
     routeFiles: {
       // from the coast of east Java nearest the seat, north-west over the Java Sea, between Belitung and Borneo, and
       // round the north of Bintan
-      'majapahit-1396-singapura': route('By one account, a fleet of Majapahit sails to Singapura, 1390s', 'majapahit',
+      'majapahit-1396-singapura': route('By one account, a fleet of Majapahit sails to Singapura, late 14th century – about 1400', 'majapahit',
         [[112.5, -6.75], [111.2, -6.1], [109.6, -4.6], [109.0, -2.6], [107.5, -0.5], [105.5, 0.9], [104.85, 1.27],
           [104.42, 1.27], [104.15, 1.24], [103.95, 1.24], [103.868, 1.272]]),
       // from Patani down the east coast, outside Tioman; it stops off the island, since the ruler fled before it came
-      'patani-1396-singapura': route('By another account, a fleet of Siam sails from Patani for Singapura, 1390s', 'siam',
+      'patani-1396-singapura': route('By another account, a fleet of Siam sails from Patani for Singapura, late 14th century – about 1400', 'siam',
         [[101.28, 6.98], [101.9, 6.8], [102.7, 6.55], [103.9, 5.3], [104.55, 4.0], [104.75, 2.7], [104.62, 1.8],
           [104.4, 1.31], [104.12, 1.305]]),
       // down the Musi River to the sea, north off the coast of Sumatra and through the Durian Strait
-      'parameswara-1390s-singapura': route('Parameswara sails from Palembang to Singapura, 1390s', 'malay-rulers',
+      'parameswara-1390s-singapura': route('Parameswara sails from Palembang to Singapura, late 14th century', 'malay-rulers',
         [[104.77, -2.985], [104.87, -2.9], [104.94, -2.7], [104.93, -2.45], [104.96, -2.2], [104.95, -1.8],
           [104.72, -1.2], [104.12, -0.6], [104.02, 0.1], [103.62, 0.55], [103.6, 1.0], [103.68, 1.18], [103.8, 1.235],
           [103.848, 1.27]]),
       // over the island to Seletar on its north shore, west through the Johor Strait and by sea up the coast to Muar
       // and Malacca; the stops give the order, and the way by water between them is inferred
-      'last-king-1396-malacca': route('The last king of Singapura flees by Seletar and Muar to Malacca, 1390s – about 1400',
+      'last-king-1396-malacca': route('The last king of Singapura flees by Seletar and Muar to Malacca, late 14th century – about 1400',
         'malay-rulers',
         [[103.85, 1.295], [103.868, 1.41], [103.82, 1.462], [103.74, 1.441], [103.69, 1.434], [103.655, 1.388],
           [103.62, 1.33], [103.59, 1.25], [103.5, 1.22], [103.36, 1.3], [103.0, 1.6], [102.6, 1.9], [102.54, 2.03],
@@ -79,17 +79,17 @@ const pages = [
     },
     markers: {
       singapura: { lnglat: P.port, icon: 'crown', color: 'malay-rulers', label: 'Singapura', rank: 3,
-        note: 'Attacked in the 1390s; its last king flees north' },
+        note: 'Attacked about 1396 by one reckoning; its king flees north' },
       'majapahit-1396': { lnglat: P.trowulan, icon: 'crown', color: 'majapahit', label: 'Majapahit',
-        note: 'By one account, its fleet takes Singapura in the 1390s' },
+        note: 'By one account, its fleet takes Singapura' },
       ayutthaya: { lnglat: P.ayutthaya, icon: 'crown', color: 'siam', label: 'Ayutthaya',
         note: 'Ayutthaya, a Thai kingdom, is the overlord of Patani' },
       patani: { lnglat: P.patani, icon: 'flag', color: 'siam', label: 'Patani',
-        note: 'By one account, the attack of the 1390s comes from here' },
+        note: 'By one account, the attack on Singapura comes from here' },
       'palembang-1396': { lnglat: P.palembang, icon: 'ship', label: 'Palembang',
         note: 'Parameswara had come from here with his junks' },
       muar: { lnglat: P.muar, icon: 'tent', color: 'malay-rulers', label: 'Muar', rank: 1,
-        note: 'First refuge of the last king of Singapura, 1390s' },
+        note: 'First refuge of the last king of Singapura' },
       malacca: { lnglat: P.malacca, icon: 'landmark', color: 'malay-rulers', label: 'Malacca', rank: 2,
         note: 'The last king of Singapura founds it, about 1400' },
     } },
@@ -110,7 +110,7 @@ const pages = [
     },
     markers: {
       singapore: { lnglat: P.settlement1613, icon: 'flame', color: 'malay-rulers', label: 'Singapore', rank: 2,
-        note: 'The settlement and its port are destroyed in 1613' },
+        note: 'The settlement and its port are destroyed about 1613' },
       'malacca-1511': { lnglat: P.malacca, icon: 'castle', color: 'portugal', label: 'Malacca',
         note: 'Taken by the Portuguese in 1511' },
       bintan: { lnglat: P.bintan, icon: 'crown', color: 'malay-rulers', label: 'Bintan',

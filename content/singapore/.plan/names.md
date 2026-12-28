@@ -59,7 +59,8 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 | Vincent Cheng; Cheng | church worker arrested on 21 May 1987, named by the government as the leader in Singapore of the alleged conspiracy | 050 (050.48) |  |
 | Wong Hong Toy; Wong | chairman of the Workers' Party, convicted with Jeyaretnam; "Wong" alone is this person | 050 (050.60) |  |
 | Goh Chok Tong | prime minister of Singapore from 28 November 1990 to August 2004 | 050 (050.72) |  |
-| Lee Hsien Loong | son of Lee Kuan Yew, prime minister from August 2004 and in office in 2015 | 050 (050.74) |  |
+| Lee Hsien Loong | son of Lee Kuan Yew, prime minister of Singapore from 12 August 2004 to 15 May 2024 | 050 (050.74) |  |
+| Lawrence Wong | prime minister of Singapore since 15 May 2024; always written whole, since Wong alone is Wong Hong Toy | 050 (050.86) |  |
 
 ## Places
 

@@ -1,6 +1,6 @@
 agent: reader
 task: read-story-acf4e7a7
-round: 4     # the counts are those of round 1; rounds 2 to 4 fixed nothing and sent nothing back
+round: 5     # the counts are those of round 1; rounds 2 to 5 fixed nothing and sent nothing back
 fixed:
   texts 020: 1
   texts 030: 1
@@ -23,7 +23,7 @@ notes:
     reader does not see it. Someone who may change the card has to add it or drop the offer."
   - "The placeholder jitra-tanks-1941 now holds a picture of Indian troops: the reader does not see the name. The folder
     shared/images/jitra-tanks-1941-2be93c is still on the disk and no list names it."
-  - "raffles-lands: the tally shows \"150–1 thousand\", which reads as 150 thousand to 1 thousand. The data is right,
-    tally: [150, 1000], as the text gives about 150 and about 1,000 people. The fault is in how harita shows a range
-    whose two ends have different units. Proposed: harita shows both figures in full, 150–1,000. No producer of the
-    story can mend it, so it is no failure."
+  - "raffles-lands: the tally now shows \"150–1,000\". The fault that earlier rounds noted in how harita shows this range
+    is gone."
+  - "Round 5 read every page again with the new tally. The captures show its box closed; the three added figures and
+    their notes were read from the page itself, so their layout when open was not seen."

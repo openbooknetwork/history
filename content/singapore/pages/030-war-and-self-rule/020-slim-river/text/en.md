@@ -1,6 +1,6 @@
 The Japanese have pushed the 11th Indian Division down the west of Malaya for three weeks, and the British have given up the island of [Penang](@penang). Archibald Paris, a brigadier who knows how to fight in the jungle, has led the division since 24 December 1941. At [Kampar](@kampar) it has held for two days against strong attacks from the north.
 
-Early on 2 January 1942 the danger appears behind it. Japanese troops land at [Teluk Intan (then Telok Anson)](@telok-anson), which they have reached by boat along the Perak River. The 12th Brigade falls back before them, towards the trunk road that the whole division needs. That evening Paris gives the order to leave Kampar. On 3 January the Japanese are held at Tapah and Ayer Kuning while the division gets away.
+Early on 2 January 1942 the division is in danger from behind as well. Japanese troops land at [Teluk Intan (then Telok Anson)](@telok-anson), which they have reached by boat along the Perak River. The 12th Brigade falls back before them, towards the trunk road that the whole division needs. That evening Paris gives the order to leave Kampar. On 3 January the Japanese are held at Tapah and Ayer Kuning while the division gets away.
 
 @image malaya-retreat-1942
 

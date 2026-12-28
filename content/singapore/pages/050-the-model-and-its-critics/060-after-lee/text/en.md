@@ -8,7 +8,7 @@ Lee Kuan Yew dies on 23 March 2015, aged 91. In September of that year his party
 
 @image lee-kuan-yew-late
 
-About 6.04 million people live in Singapore in 2024, foreigners counted, more than twice as many as in 1978. In 2025 the port handles 44.66 million containers of standard size, more than ever before. The airport at [Changi](@changi-airport-2026) stands on ground partly won from the sea.
+About 6.04 million people live in Singapore in 2024, foreigners counted, more than twice as many as in 1978. About 80 per cent of those aged 25 and over have finished upper secondary school, against 17 per cent in 1980. In March 2025, 76 per cent of citizens and permanent residents live in flats of the state housing board. In 2025 the port handles 44.66 million containers of standard size, more than ever before. The airport at [Changi](@changi-airport-2026) stands on ground partly won from the sea.
 
 @image singapore-skyline-today
 

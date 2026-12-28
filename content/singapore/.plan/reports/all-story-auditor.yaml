@@ -1,17 +1,23 @@
 agent: story-auditor
 task: audit-story-f7209041
-round: 3     # the round after the plan was corrected
-fixed:
-  maps 010: 1    # the-last-king: three marker notes no longer date the attack, which claim 010.20 leaves open
+round: 4     # the round after the tally got GDP per person, infant deaths and births per woman
+fixed: {}
 fixed_in_earlier_rounds:
+  maps 010: 1    # the-last-king: three marker notes no longer date the attack, which claim 010.20 leaves open
   texts 030: 1   # landings-in-malaya: the picture of the 5th Division now stands under the landing it made
   texts 040: 1   # two-is-enough: the page named a picture that shows nothing; it now names the one offered for it
 sent_back: {}
-plan_faults: []
+plan_faults:
+  - file: content/singapore/.plan/map-design.yaml   # lines 469 to 471, and from there story.yaml
+    says: "The notes of the three new figures of the tally end in 'by the World Bank'. agents/text.md, 'Notes', lets no
+      tally name who gives a figure. Proposed: 'In US dollars at the prices of 2015', 'Children who die before the age
+      of one' and 'The total fertility rate'. The sources of each page that shows the figures name the World Bank."
 plan_faults_settled:   # the six of round 2, ruled on in decisions.md
   - "the-last-king, malacca-and-johor, the markers of Malacca in 020 and after-lee: put right in the plan and the pages."
   - "steam-tin-and-rubber and self-government: the overseer keeps the map design as it is."
 notes:
+  - "Every tally figure from malaysia-and-separation on was read against the World Bank files, for the year its page
+    starts in, and 2024 on the last page. All agree. The box was also captured open, in both themes, and can be read."
   - "civilian-war-memorial is planned for syonan-to and was found, but the text does not use it."
   - "matsui-takuro-portrait is offered for the card jitra-1941 and unused. No list names the folder
     shared/images/jitra-tanks-1941-2be93c. The reader's report has both."

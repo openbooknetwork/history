@@ -265,6 +265,7 @@ Made from `.plan/names.yaml` by the task export-plan. It is not edited: a change
 - Campaigns: 'Girl or Boy, Two Is Enough', the Garden City campaign, Tree Planting Day, the Speak Mandarin Campaign.
 - The church of the arrests of 1987: the Geylang Catholic Centre and the Justice and Peace Commission. The charge is the alleged Marxist conspiracy, never a Marxist conspiracy as a fact. The US State Department reported on the case.
 - Sums of Singapore are in Singapore dollars, S$; those of 1819 and 1824 are in Spanish dollars.
+- Figures of the tally, from the World Bank: GDP per person, always in capitals and in US dollars at the prices of 2015; infant deaths per 1,000 births, with a capital only where it opens a label or a sentence, 'Infant deaths'; births per woman.
 
 ## Works
 

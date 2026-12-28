@@ -119,3 +119,8 @@
 - session plan-20261228T190310-e12b5684: ended, all 39 tasks completed
 - step research, design, plan: done again, 2026-12-28, the claims of the new figures reviewed and the four figures
   written into `story.yaml`; 257.45 usd so far
+- session build-20261228T192350-f2fa2ed9: ended, 52 of 53 tasks completed, `strict-build` waits for the upload alone
+- step maps, texts, phases, images, facts, edit, read, story, revise: done again, 2026-12-28, the four figures on the
+  pages; 279.05 usd so far
+- away ruling: the notes of the three new figures no longer name the World Bank — the story's auditor found it against
+  the rule of notes in agents/text.md; the sources of each page name it

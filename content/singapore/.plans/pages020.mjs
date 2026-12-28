@@ -105,7 +105,6 @@ const markers = {
   'johore-strait-1923': { lnglat: P.johorStrait, icon: 'waves' },
 };
 
-// The plan writes a range as words, "150 to 1,000", and the engine takes a list of two numbers.
 // a page's figures by id, as the plan gives them: a number, or a range [low, high]
 const tallyOf = figures => `{ ${Object.entries(figures).map(([id, n]) => `${id}: ${Array.isArray(n) ? `[${n.join(', ')}]` : n}`).join(', ')} }`;
 

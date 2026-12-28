@@ -23,3 +23,7 @@
   note says so.
 - The section reviewer of 030 left an empty `.cache/` in `pages/030-war-and-self-rule/`, and the built page list
   showed it as a heading. Eight later sessions name the folder, none took it away, and no check finds it.
+- Two checks of one server wrote `.stages.checked.<pid>.tmp` at once (`story/stages.py`), one failed on the missing file
+  and `draw-maps` of 040 stayed `COMPLETED_WITH_ERROR`: the temporary name needs the thread too.
+- The overseer wrote tally notes that name their source, against agents/text.md, "Notes". No check found it before the
+  story's auditor, after the whole build.

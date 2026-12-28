@@ -125,3 +125,8 @@
 - away ruling: the notes of the three new figures no longer name the World Bank — the story's auditor found it against
   the rule of notes in agents/text.md; the sources of each page name it
 - session plan-20261228T203057-11199638: ended, all 39 tasks completed; no agent had to run for the changed notes
+- session build-20261228T203242-453c5e02: ended, every task completed but `strict-build`, which waits for the upload
+- step story: checked again, 2026-12-28 — `harita check`, `rules_lint`, `names_check` and `generated_check` print ok,
+  and `harita build --strict --no-store` passes; 279.05 usd in all
+- away ruling: the story is not pushed to `main` before its images are in the store — the strict build of every
+  release would fail on it. The upload needs `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`, which are the user's

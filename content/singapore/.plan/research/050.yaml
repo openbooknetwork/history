@@ -1172,7 +1172,7 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-NY.GDP.PCAP.KD-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>2024</wb:date><wb:value>68129.6960402288</wb:value> … <wb:date>1987</wb:date><wb:value>18986.7527003627</wb:value> … <wb:date>1986</wb:date><wb:value>17396.0281363675</wb:value> … <wb:date>1981</wb:date><wb:value>14737.3005854209</wb:value> … <wb:date>1979</wb:date><wb:value>12834.1600895857</wb:value> … <wb:date>1978</wb:date><wb:value>11863.6939677002</wb:value>"
+        quote: "GDP per capita (constant 2015 US$) … <wb:date>2024</wb:date><wb:value>68129.6960402288</wb:value> … <wb:date>1987</wb:date><wb:value>18986.7527003627</wb:value> … <wb:date>1986</wb:date><wb:value>17396.0281363675</wb:value> … <wb:date>1981</wb:date><wb:value>14737.3005854209</wb:value> … <wb:date>1979</wb:date><wb:value>12834.1600895857</wb:value> … <wb:date>1978</wb:date><wb:value>11863.6939677002</wb:value>"
   - id: "050.88"
     type: Figure
     says: "Infant deaths per 1,000 live births in Singapore, children who died before the age of one, were 12.2 in 1978, 12.2 in 1979, 11.4 in 1981, 8.3 in 1986, 7.8 in 1987, 2.2 in 2024."
@@ -1181,16 +1181,19 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.IMRT.IN-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>2024</wb:date><wb:value>2.2</wb:value> … <wb:date>1987</wb:date><wb:value>7.8</wb:value> … <wb:date>1986</wb:date><wb:value>8.3</wb:value> … <wb:date>1981</wb:date><wb:value>11.4</wb:value> … <wb:date>1979</wb:date><wb:value>12.2</wb:value> … <wb:date>1978</wb:date><wb:value>12.2</wb:value>"
+        quote: "Mortality rate, infant (per 1,000 live births) … <wb:date>2024</wb:date><wb:value>2.2</wb:value> … <wb:date>1987</wb:date><wb:value>7.8</wb:value> … <wb:date>1986</wb:date><wb:value>8.3</wb:value> … <wb:date>1981</wb:date><wb:value>11.4</wb:value> … <wb:date>1979</wb:date><wb:value>12.2</wb:value> … <wb:date>1978</wb:date><wb:value>12.2</wb:value>"
   - id: "050.89"
     type: Figure
-    says: "Births per woman in Singapore, the total fertility rate, were 1.79 in 1978, 1.79 in 1979, 1.78 in 1981, 1.43 in 1986, 1.62 in 1987, 0.97 in 2024."
-    standing: single
+    says: "Births per woman in Singapore, the total fertility rate, were 1.79 in 1978, 1.79 in 1979, 1.78 in 1981, 1.43 in 1986, 1.62 in 1987, 0.97 in 2024, by the World Bank. For 1986 the National Library's journal gives 1.42."
+    standing: disputed
     pages: [a-model-for-others, english-in-schools, port-airport-and-metro, clean-government, critics-in-court, after-lee]
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.TFRT.IN-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>2024</wb:date><wb:value>0.97</wb:value> … <wb:date>1987</wb:date><wb:value>1.62</wb:value> … <wb:date>1986</wb:date><wb:value>1.43</wb:value> … <wb:date>1981</wb:date><wb:value>1.78</wb:value> … <wb:date>1979</wb:date><wb:value>1.79</wb:value> … <wb:date>1978</wb:date><wb:value>1.79</wb:value>"
+        quote: "Fertility rate, total (births per woman) … <wb:date>2024</wb:date><wb:value>0.97</wb:value> … <wb:date>1987</wb:date><wb:value>1.62</wb:value> … <wb:date>1986</wb:date><wb:value>1.43</wb:value> … <wb:date>1981</wb:date><wb:value>1.78</wb:value> … <wb:date>1979</wb:date><wb:value>1.79</wb:value> … <wb:date>1978</wb:date><wb:value>1.79</wb:value>"
+      - file: "biblioasia.nlb.gov.sg-vol-18-issue-3-oct-dec-2022-family-planning-singapore.txt"
+        kind: institution
+        quote: "Its work done, the SFPPB closed in 1986. That year, Singapore’s total fertility rate (the average number of births per women) fell to 1.42"
   - id: "050.90"
     type: Figure
     says: "Of the people of Singapore aged 25 and over, 16.9 per cent had finished upper secondary school or more in 1980, and 79.7 per cent in 2024."
@@ -1209,4 +1212,10 @@ claims:
       - file: "hdb.gov.sg-media-hdb-pulse-reports-annual-reports-and-financial-statements-HDB-Key-Statistics-2025.txt"
         kind: institution
         quote: "Percentage of Singapore resident population living in HDB flats1             76.0       76.4"
+      - file: "hdb.gov.sg-media-hdb-pulse-reports-annual-reports-and-financial-statements-HDB-Key-Statistics-2025.txt"
+        kind: institution
+        quote: "Data is at end-March 2025 and 2024 for FY2024 and FY2023 respectively"
+      - file: "hdb.gov.sg-media-hdb-pulse-reports-annual-reports-and-financial-statements-HDB-Key-Statistics-2025.txt"
+        kind: institution
+        quote: "Resident population comprises Singapore citizens and permanent residents."
 not_found: []

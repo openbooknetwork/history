@@ -116,3 +116,6 @@
   battle changed
 - session pre-plan-20261228T190104-33b35349: ended, all 9 tasks completed
 - step pre-plan: done again, 2026-12-28, the page lists with the new tally, 31 pages; 250.26 usd so far
+- session plan-20261228T190310-e12b5684: ended, all 39 tasks completed
+- step research, design, plan: done again, 2026-12-28, the claims of the new figures reviewed and the four figures
+  written into `story.yaml`; 257.45 usd so far

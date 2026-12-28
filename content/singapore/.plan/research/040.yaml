@@ -1151,7 +1151,7 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-NY.GDP.PCAP.KD-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>1977</wb:date><wb:value>11141.5797970038</wb:value> … <wb:date>1972</wb:date><wb:value>8590.60864812538</wb:value> … <wb:date>1968</wb:date><wb:value>5562.32007695611</wb:value> … <wb:date>1967</wb:date><wb:value>4984.78417700352</wb:value>"
+        quote: "GDP per capita (constant 2015 US$) … <wb:date>1977</wb:date><wb:value>11141.5797970038</wb:value> … <wb:date>1972</wb:date><wb:value>8590.60864812538</wb:value> … <wb:date>1968</wb:date><wb:value>5562.32007695611</wb:value> … <wb:date>1967</wb:date><wb:value>4984.78417700352</wb:value>"
   - id: "040.111"
     type: Figure
     says: "Infant deaths per 1,000 live births in Singapore, children who died before the age of one, were 25.1 in 1967, 24 in 1968, 19.3 in 1972, 12.5 in 1977."
@@ -1160,7 +1160,10 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.IMRT.IN-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>1977</wb:date><wb:value>12.5</wb:value> … <wb:date>1972</wb:date><wb:value>19.3</wb:value> … <wb:date>1968</wb:date><wb:value>24</wb:value> … <wb:date>1967</wb:date><wb:value>25.1</wb:value>"
+        quote: "Mortality rate, infant (per 1,000 live births) … <wb:date>1977</wb:date><wb:value>12.5</wb:value> … <wb:date>1972</wb:date><wb:value>19.3</wb:value> … <wb:date>1968</wb:date><wb:value>24</wb:value> … <wb:date>1967</wb:date><wb:value>25.1</wb:value>"
+      - file: archive.org-stream-singapore-annual-report-1959-SingaporeAnnualReport1959-djvu.txt.txt
+        kind: primary
+        quote: "The rate is the number of deaths under | year of age per 1,000 live-births"
   - id: "040.112"
     type: Figure
     says: "Births per woman in Singapore, the total fertility rate, were 3.91 in 1967, 3.53 in 1968, 3.04 in 1972, 1.82 in 1977."
@@ -1169,5 +1172,5 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.TFRT.IN-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>1977</wb:date><wb:value>1.82</wb:value> … <wb:date>1972</wb:date><wb:value>3.04</wb:value> … <wb:date>1968</wb:date><wb:value>3.53</wb:value> … <wb:date>1967</wb:date><wb:value>3.91</wb:value>"
+        quote: "Fertility rate, total (births per woman) … <wb:date>1977</wb:date><wb:value>1.82</wb:value> … <wb:date>1972</wb:date><wb:value>3.04</wb:value> … <wb:date>1968</wb:date><wb:value>3.53</wb:value> … <wb:date>1967</wb:date><wb:value>3.91</wb:value>"
 not_found: []

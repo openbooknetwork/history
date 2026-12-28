@@ -1191,7 +1191,7 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-NY.GDP.PCAP.KD-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>1963</wb:date><wb:value>4239.9926615122</wb:value>"
+        quote: "<wb:indicator id=\"NY.GDP.PCAP.KD\">GDP per capita (constant 2015 US$)</wb:indicator><wb:country id=\"SG\">Singapore</wb:country><wb:countryiso3code>SGP</wb:countryiso3code><wb:date>1963</wb:date><wb:value>4239.9926615122</wb:value>"
   - id: "030.93"
     type: Figure
     says: "Infant deaths per 1,000 live births in Singapore, children who died before the age of one, were 29.3 in 1963."
@@ -1200,7 +1200,7 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.IMRT.IN-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>1963</wb:date><wb:value>29.3</wb:value>"
+        quote: "<wb:indicator id=\"SP.DYN.IMRT.IN\">Mortality rate, infant (per 1,000 live births)</wb:indicator><wb:country id=\"SG\">Singapore</wb:country><wb:countryiso3code>SGP</wb:countryiso3code><wb:date>1963</wb:date><wb:value>29.3</wb:value>"
   - id: "030.94"
     type: Figure
     says: "Births per woman in Singapore, the total fertility rate, were 5.16 in 1963."
@@ -1209,5 +1209,5 @@ claims:
     quotes:
       - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.TFRT.IN-date-1960-2024-per-page-100-format-xml.txt"
         kind: institution
-        quote: "<wb:date>1963</wb:date><wb:value>5.16</wb:value>"
+        quote: "<wb:indicator id=\"SP.DYN.TFRT.IN\">Fertility rate, total (births per woman)</wb:indicator><wb:country id=\"SG\">Singapore</wb:country><wb:countryiso3code>SGP</wb:countryiso3code><wb:date>1963</wb:date><wb:value>5.16</wb:value>"
 not_found: []

@@ -80,3 +80,16 @@
   completed and `strict-build` blocked on the upload alone; `harita check`, `rules_lint`, `names_check` and
   `generated_check` print `ok`; cost so far 229.62 usd
 - session build-20261228T012102-4e2ae36c: ended
+- after the build the story auditor passed on six faults of the plan. The build passed with them; four are put
+  right, since the pages say more than their claims do, or stop short of today, and `plan` and `build` run again:
+- away ruling: `the-last-king` says "late in the 14th century or soon after, about 1396 by one reckoning", and no more
+  "in the 1390s" — claim 010.20 has the year in dispute, from about 1377 to the early 15th century
+- away ruling: the marker of Singapore on `malacca-and-johor` says "about 1613" — claim 010.47, 1611 by some writers
+- away ruling: Malacca has two markers in 020, `malacca-1819` in the Dutch colour and `malacca-1826` in the British
+  one — one id has one colour, and the map drew the Dutch town in red
+- away ruling: `after-lee` names Lawrence Wong, prime minister since 15 May 2024 — claim 050.86, from the speech of the
+  president at the swearing-in, which the overseer added to `references.urls` and read
+- away ruling: `steam-tin-and-rubber` keeps the map of 1869, its opening day, and leaves out british-malaya-1914 —
+  the map design rules it, and the zone is on the next page
+- away ruling: Indonesia stays blank on `self-government` — the map design leaves it bare until 1963
+- session pre-plan-20261228T032102-e42a4b25: ended, all 9 tasks completed

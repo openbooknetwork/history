@@ -93,3 +93,5 @@
   the map design rules it, and the zone is on the next page
 - away ruling: Indonesia stays blank on `self-government` — the map design leaves it bare until 1963
 - session pre-plan-20261228T032102-e42a4b25: ended, all 9 tasks completed
+- step plan-check: done again, 2026-12-28 — the four corrections stand against their claims, all 39 tasks completed
+- session plan-20261228T032715-7a64e6a7: ended

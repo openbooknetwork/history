@@ -13,6 +13,7 @@ constraints = [
     { name = "cryptography", marker = "platform_machine != 'x86_64' or sys_platform != 'darwin'", specifier = ">=46" },
     { name = "cryptography", marker = "platform_machine == 'x86_64' and sys_platform == 'darwin'", specifier = "<46" },
 ]
+overrides = [{ name = "lisan", git = "https://github.com/openbooknetwork/lisan?tag=v0.1.1" }]
 
 [[package]]
 name = "annotated-types"
@@ -431,7 +432,7 @@ dev = [
 requires-dist = [
     { name = "cryptography", specifier = ">=45.0.7" },
     { name = "jsonschema", specifier = ">=4.26.0" },
-    { name = "lisan", git = "https://github.com/openbooknetwork/lisan?tag=v0.1.0" },
+    { name = "lisan", git = "https://github.com/openbooknetwork/lisan?tag=v0.1.1" },
     { name = "numpy", specifier = ">=2.5.5" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pydantic", specifier = ">=2.14" },
@@ -537,8 +538,8 @@ wheels = [
 
 [[package]]
 name = "lisan"
-version = "0.1.0"
-source = { git = "https://github.com/openbooknetwork/lisan?tag=v0.1.0#26a272dbea0a2d03f8ae213a9edd108eae90eb00" }
+version = "0.1.1"
+source = { git = "https://github.com/openbooknetwork/lisan?tag=v0.1.1#ac5498e92e81b1ebe73f5fe656e2242f2ad5941a" }
 dependencies = [
     { name = "pyyaml" },
     { name = "regex" },

@@ -103,10 +103,16 @@
     }
    },
    "tally": {
+    "description": "a number, or a range [low, high] where two counts disagree: the engine takes no other form",
     "type": [
-     "string",
-     "number"
-    ]
+     "number",
+     "array"
+    ],
+    "items": {
+     "type": "number"
+    },
+    "minItems": 2,
+    "maxItems": 2
    },
    "bare": {
     "type": "object",

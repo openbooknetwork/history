@@ -70,3 +70,7 @@
 - the build stopped at `draw-maps` of 020, cost so far 194.79 usd: the plan wrote two tallies as ranges in words,
   which the engine refuses. The overseer changed them to `[150, 1000]` and `[303321, 311303]`, the same figures, and
   one line of `.plans/pages020.mjs` that reads them; `plan` runs again for 020 before `build`
+- session build-20261227T183438-c8ab8716: ended unfinished, 2026-12-28, to load the fix of the tally; the Winslow
+  server of this worktree was started again, with the user's yes
+- step plan-check: done again, 2026-12-28 — the two ranges of section 020 stand, all 39 tasks completed
+- session plan-20261228T011301-4509acd4: ended

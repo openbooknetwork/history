@@ -17,3 +17,7 @@
   `story/forms/plan.py`, with a test and a line in `write_plan.md`. `main` has the same fault.
 - A check of `build-battle` failed once on `election-1968-968d87/image.jpg`, which another agent's image work had not
   written yet or had taken away. The next check passed.
+- The form of the tally stood in two places, `story/forms/plan.py` and `scripts/plan-schemas/map.schema.json`: the
+  overseer's first fix changed one, and two sessions of the coordinator of 020 ended on the other.
+- The server keeps the code of `story/` from its start: a fix of the pipeline needs the server started again, and no
+  note says so.

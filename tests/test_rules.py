@@ -1,6 +1,7 @@
 """The rules of story.rules, one by one: for each rule of the spec a story that breaks it and gets its line. The
 story of tests/new_form_story.py keeps every rule and gets none."""
 
+import copy
 import json
 import re
 import shutil
@@ -2552,3 +2553,53 @@ def test_a_ruling_of_no_phases_answers_the_missing_positions(tmp_path):
     positions = put(SOURCES, "battles", FOUGHT, "positions", False)
     assert [fault.rule for fault in rules.run("rulings", build(tmp_path, positions)).faults] == ["O24"]
     assert rules.run("rulings", build(tmp_path, both(card_alone, positions))).faults == ()
+
+
+FIGURES = {"figures": [
+    {"id": "dead", "label": "Dead", "note": "By author."},
+    {"id": "cost", "label": "Cost", "note": "By author.", "currency": "USD", "digits": 3, "from": "tannenberg"},
+]}
+
+
+def counted(change=lambda files: None, design=FIGURES):
+    """The story with two figures in its tally, the second from the first page of 020, and one change."""
+    def counts(files):
+        files[DESIGN]["tally"] = copy.deepcopy(design)
+        for folder, given in ((P010, {"dead": 1}), (P020, {"dead": 1, "cost": 2.5})):
+            for page in files[f"{folder}/map.yaml"].values():
+                page["tally"] = dict(given)
+        change(files)
+    return counts
+
+
+@pytest.mark.parametrize(
+    ("section", "change", "said"),
+    [
+        ("020", lambda files: None, None),
+        ("010", lambda files: None, None),
+        ("020", put(MAP_020, "after", "tally", {"dead": 1}), "the figure `cost` in its `tally`"),
+        ("010", put(f"{P010}/map.yaml", "the-road", "tally", {"dead": 1, "cost": 2}), "no `cost` in its `tally`"),
+        ("020", put(MAP_020, "after", "tally", 5), "its `tally` by the ids of the map design's `figures`"),
+        ("020", put(MAP_020, "after", "tally", DROP), "the figure `dead` in its `tally`"),
+        ("020", put(MAP_020, "after", "tally", {"dead": 1, "cost": 2, "lost": 3}), "no `lost` in its `tally`, which"),
+        ("020", put(DESIGN, "tally", "figures", 1, "from", "no-such-page"), "the `from` of the figure `cost`"),
+    ],
+)
+def test_each_figure_of_a_tally_stands_from_its_first_page(tmp_path, section, change, said):
+    """M5 of a tally with several figures, as the engine holds it in `build`."""
+    found = rules.run("plan", build(tmp_path, counted(change)), section=section).lines
+    if said is None:
+        assert found == []
+    else:
+        assert found and all("map.yaml: " in line for line in found) and any(said in line for line in found), found
+
+
+def test_a_page_of_a_tally_of_one_count_gives_one(tmp_path):
+    story = build(tmp_path, put(MAP_020, "after", "tally", {"dead": 1}))
+    assert ["as one number or range" in line for line in rules.run("plan", story, **S020).lines] == [True]
+
+
+def test_the_engine_gets_the_digits_of_a_figure_as_a_number(tmp_path):
+    from story.mapdesign import MapDesign
+
+    assert MapDesign(build(tmp_path, counted())).story_fields()["tally"] == FIGURES

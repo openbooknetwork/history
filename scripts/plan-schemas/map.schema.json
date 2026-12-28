@@ -103,11 +103,23 @@
     }
    },
    "tally": {
-    "description": "a number, or a range [low, high] where two counts disagree: the engine takes no other form",
+    "description": "a number, or a range [low, high] where two counts disagree, or each of the design's figures by its id: the engine takes no other form",
     "type": [
      "number",
-     "array"
+     "array",
+     "object"
     ],
+    "additionalProperties": {
+     "type": [
+      "number",
+      "array"
+     ],
+     "items": {
+      "type": "number"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
     "items": {
      "type": "number"
     },

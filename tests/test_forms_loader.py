@@ -16,7 +16,7 @@ from story.forms.base import Entries, Flag, Form, Number, Text, Whole, read_text
 from story.forms.battle import BattlePlan
 from story.forms.brief import Brief
 from story.forms.claims import Claims
-from story.forms.design import Design
+from story.forms.design import Design, Tally
 from story.forms.names import Names
 from story.forms.pages import PageList
 from story.forms.plan import Battles, PlanMap, PlanText
@@ -208,6 +208,9 @@ def test_no_data_makes_a_form_raise(data):
         ("[150]", False),
         ("[true, 2]", False),
         ("-1", False),
+        ("{ people: 5, births: [1.5, 2] }", True),
+        ("{ people: many }", False),
+        ("{ people: { men: 5 } }", False),
     ],
 )
 def test_a_tally_has_the_form_the_engine_takes(value, stands):
@@ -220,6 +223,10 @@ def test_a_tally_has_the_form_the_engine_takes(value, stands):
 # each example passes the model of the file it shows. No mark is added to a task file for this, since an agent
 # would read it as a part of the form: a block is told by the line it opens with. A new example opens with a line
 # of this table, gets a row, or is named in NO_FILE.
+class DesignTally(Form):
+    tally: Tally
+
+
 EXAMPLES = (
     ("asks:", Asks),
     ('read: "3f9c..."', Answers),
@@ -227,6 +234,7 @@ EXAMPLES = (
     ("coverage:                  #", SourceMap),
     ("id: granicus-334", BattlePlan),
     ("extent:", Design),
+    ("tally:\n", DesignTally),  # a part of `map-design.yaml`
     ("lines:", Rough),
     ("people:", Names),
     ("claims:", Claims),

@@ -510,6 +510,50 @@ def zones_fit_their_pages(files, section):
                 )
 
 
+def the_tally_it_lacks(files, section, tally, page, given):
+    """What a page's `tally` lacks of the design's, or None. Of several figures each stands from the page it starts on,
+    and on none before, as the engine wants it: said here, since in `build` nobody may change the plan."""
+    if not tally:
+        return None
+    if tally.figures is None:
+        if isinstance(given, dict):
+            return "its `tally` as one number or range, since the map design counts one thing"
+        return "its `tally`, since the map design sets one" if given is None else None
+    if not tally.figures.whole:
+        return None
+    if given is not None and not isinstance(given, dict):
+        return "its `tally` by the ids of the map design's `figures`"
+    given = given or {}
+    unknown = [name for name in given if name not in tally.figures.written]
+    if unknown:
+        return f"no `{unknown[0]}` in its `tally`, which is no figure of the map design"
+    for one in tally.figures:
+        stands = one.start is None or has_begun(files, section, page, one.start)
+        if stands is None:
+            return f"its tally: `{one.start}`, the `from` of the figure `{one.id}` in map-design.yaml, is no page"
+        if stands and one.id not in given:
+            return f"the figure `{one.id}` in its `tally`, since the map design sets one"
+        if not stands and one.id in given:
+            return f"no `{one.id}` in its `tally`, since the figure starts on the page `{one.start}`"
+    return None
+
+
+def has_begun(files, section, page, start):
+    """Whether `page` of `section` is `start` or comes after it, and None where no page of the story is `start`. A page
+    list that does not stand has lines of its own, so nothing is said of the order until then."""
+    brief = files.brief().value
+    if brief is None:
+        return True
+    lists = {number: files.pages(number).value for number in sorted(part.number for part in brief.sections)}
+    if None in lists.values():
+        return True
+    order = [(number, one.id) for number, pages in lists.items() for one in pages.pages]
+    at = next((place for place, (_, name) in enumerate(order) if name == start), None)
+    if at is None:
+        return None
+    return (section, page) in order[at:]
+
+
 def boxes_and_tallies(files, section):
     """M4, its second half, and M5: a page's `bbox` lies inside the design's `extent`, and each page has its
     `tally` where the design sets one."""
@@ -526,13 +570,9 @@ def boxes_and_tallies(files, section):
                 ARCHITECT,
                 f"M4 {name}",
             )
-        if design.tally and entry.tally is None:
-            yield Fault(
-                f"map.yaml: its `tally`, since the map design sets one, for the page `{name}`",
-                "M5",
-                ARCHITECT,
-                f"M5 {name}",
-            )
+        said = the_tally_it_lacks(files, section, design.tally, name, entry.tally)
+        if said:
+            yield Fault(f"map.yaml: {said}, for the page `{name}`", "M5", ARCHITECT, f"M5 {name}")
 
 
 def no_land_is_left_bare(files, section):

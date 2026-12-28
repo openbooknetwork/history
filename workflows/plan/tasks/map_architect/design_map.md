@@ -70,7 +70,8 @@ context gives, with every section it holds.
 
 - A zone with `years` has `stands`. In a span `to` is not before `from`, and no two spans of a zone overlap. A page
   may show a zone only where a span meets the days of the page, from its `when` to its `until`.
-- Where the design sets a `tally`, every page of every section's `map.yaml` has its `tally`.
+- Where the design sets a `tally`, every page of every section's `map.yaml` has its `tally`. Of several figures a page
+  has each one from the page it starts on.
 
 ## Tools
 
@@ -104,7 +105,21 @@ context gives, with every section it holds.
 - **The basis.** Each zone says in a line how the sources give its edge. Where no source gives a line and the zone is
   inferred, it is a reconstruction, and its basis says from what.
 - **A tally.** Where the story counts something page by page, such as the dead, what it counts and the source of its
-  figures.
+  figures. Where it counts several things, four at most, the tally lists them in the order the map shows them:
+
+  ```yaml
+  tally:
+    figures:
+      - { id: population, label: "Population", note: "What it counts, and whose count it is." }
+      - id: income
+        label: "Income per person"
+        note: "At the prices of one year, and whose count it is."
+        currency: USD                    # for money alone
+        digits: 3                        # how many significant digits show, 2 where it is left out
+        from: the-first-page             # the id of the page it starts on; left out where every page does
+  ```
+
+  Every page after the `from` of a figure has it, so start a figure where its source starts.
 - Where the task asks again because claims changed, its message names the sections. Read their claims again, change
   the design where it needs it, and write the new values of those sections under `read`.
 

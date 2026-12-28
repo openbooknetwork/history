@@ -70,6 +70,14 @@ def texts(value, least=1):
     return isinstance(value, list) and len(value) >= least and all(text(item) for item in value)
 
 
+def engine_tally(tally):
+    """The tally with its `digits` as numbers: `read` gives every value as text, which the engine refuses there."""
+    if "figures" not in tally:
+        return dict(tally)
+    return {"figures": [one | {"digits": int(one["digits"])} if "digits" in one else dict(one)
+                        for one in tally["figures"]]}
+
+
 class MapDesign:
     """The map design of one story. It holds no state: every answer is read from the story's folder."""
 
@@ -92,7 +100,7 @@ class MapDesign:
             entry |= {"aliases": list(family["aliases"])} if "aliases" in family else {}
             families[family["id"]] = entry
         tally = data.get("tally")
-        return fields | {"families": families} | ({"tally": dict(tally)} if isinstance(tally, dict) else {})
+        return fields | {"families": families} | ({"tally": engine_tally(tally)} if isinstance(tally, dict) else {})
 
     def read(self):
         """The file as it parses, with every value as text, and what stops it from parsing."""
@@ -130,8 +138,11 @@ class MapDesign:
         if isinstance(zoom, str) and WHOLE_NUMBER.fullmatch(zoom) and not 11 <= int(zoom) <= 16:
             lacks.append("a `max_zoom` from 11 to 16")
         tally = data.get("tally")
-        if "tally" in data and not (isinstance(tally, dict) and text(tally.get("label")) and text(tally.get("note"))):
-            lacks.append("`tally` with its `label` and its `note`")
+        figures = tally.get("figures", [tally]) if isinstance(tally, dict) else None
+        said = isinstance(figures, list) and figures and all(
+            isinstance(one, dict) and text(one.get("label")) and text(one.get("note")) for one in figures)
+        if "tally" in data and not said:
+            lacks.append("`tally` with its `label` and its `note`, or with `figures` that each have them")
         return lacks
 
     def family_lacks(self, family, sections):

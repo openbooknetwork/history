@@ -14,7 +14,7 @@ the same text.
 """
 
 import math
-from typing import ClassVar
+from typing import Annotated, ClassVar
 
 from pydantic import ConfigDict, Field, ValidationInfo, model_validator
 
@@ -32,10 +32,12 @@ from story.forms.base import (
     Text,
     When,
     Whole,
+    formed,
     one_of,
     sink_of,
 )
 
+MOST_FIGURES = 4  # the engine's own limit
 ALIKE = 30  # harita's DE_MIN: two fills nearer than this were hard to tell apart
 
 
@@ -64,9 +66,38 @@ class Span(Form):
     to: When | None = None
 
 
-class Tally(Form):
+class Figure(Form):
+    entry: ClassVar[str] = "the figure `{}` of the tally"
+
+    id: Slug
     label: Text
     note: Text
+    currency: Annotated[Text, formed(r"[A-Z]{3}", "as three capitals, such as USD")] | None = None
+    digits: Annotated[Whole, Field(ge=1, le=6)] | None = None
+    start: Slug | None = Field(default=None, alias="from")  # the page it starts on, the first when left out
+
+
+class Tally(Form):
+    """What the story counts: one thing, or `figures`, several with an id each, as the engine takes them."""
+
+    label: Text | None = None
+    note: Text | None = None
+    figures: Entries[Figure] | None = None
+
+    @model_validator(mode="after")
+    def one_or_several(self, info: ValidationInfo):
+        say = sink_of(info).say
+        if self.figures is None:
+            if not (self.label and self.note):
+                say("`tally` with its `label` and its `note`, or with its `figures`,", entry="the map")
+            return self
+        if self.label or self.note:
+            say("`tally` with `figures` alone, each with its own `label` and `note`,", entry="the map")
+        if not 1 <= self.figures.count <= MOST_FIGURES:
+            say(f"one to {MOST_FIGURES} `figures` in `tally`,", entry="the map")
+        if len(set(self.figures.written)) != self.figures.count:
+            say("an id of its own for each of the `figures` of `tally`,", entry="the map")
+        return self
 
 
 class Family(Form):

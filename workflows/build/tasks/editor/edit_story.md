@@ -78,7 +78,8 @@ changes: [story-wording]
 - **Hand over.** Each section's `opens` is what the section before it `hands_on`, and the last page of a section and
   the first of the next read as one story.
 - **The map.** A border that differs between two pages changed on a page between them. A family keeps its state, and a
-  zone its id, across sections. The tally rises or stays from page to page.
+  zone its id, across sections. A tally that counts up, such as the dead so far,
+  rises or stays from page to page.
 - **Causes.** An event that the story says led to another comes before it, and the later page names it.
 - **Images.** No image shows in two places of the story, and two images of one kind sit in different sections. Run the
   contact sheet, and open every sheet.

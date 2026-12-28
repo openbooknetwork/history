@@ -41,9 +41,19 @@ from story.forms.base import (
 )
 
 
+def a_figure(value):
+    """A figure in a mapping of figures is a number or a range, and no mapping again."""
+    if isinstance(value, dict):
+        raise refuse("as a number, or as a range [low, high]")
+    return True
+
+
 def a_tally(value):
     """The engine's own form of a page's `tally`: `build` holds the page to the plan's value as it stands, so a form
-    that the engine refuses, such as a range in words, would leave the section's maps with no way to pass."""
+    that the engine refuses, such as a range in words, would leave the section's maps with no way to pass. Where the
+    design counts several figures, the page gives each by its id."""
+    if isinstance(value, dict):
+        return {name: a_tally(count) for name, count in value.items() if a_figure(count)}
     counts = value if isinstance(value, list) and len(value) == 2 else [value]
     whole = all(isinstance(n, (int, float)) and not isinstance(n, bool) and n >= 0 for n in counts)
     if not whole or counts != sorted(counts):

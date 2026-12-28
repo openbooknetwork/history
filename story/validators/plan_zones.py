@@ -4,8 +4,9 @@ scripts/plan-zones.mjs, which scripts/plan-check.mjs called; both are retired.
 For each page of a section's map.yaml it lays a grid of points over the page's frame on each screen of view.py.
 A point a neighbour colours and the page leaves bare counts against the neighbour's zone that holds it, and a zone
 with at least 0.2% of the frame's points is reported, once, for the screen that shows most of it. A zone's shape is
-the one the last build cut, .cache/kitap/stories/<story>/zones.json, else its drawing under a zones folder, else
-the drawing a zones.yaml entry names.
+the one the last build cut, .cache/kitap/stories/<story>/zones.topo.json (story/savedzones.py), else its drawing
+under a zones folder, else the drawing a zones.yaml entry names. A story with no build is tested on its drawings, and
+a note says so. A build's file that cannot be read raises BrokenZones.
 
 The script tests each point against each zone in turn. This tests a whole grid against a zone at once with numpy,
 by the same arithmetic on the same doubles, so each point falls on the same side of each edge as in the script."""
@@ -18,6 +19,7 @@ import re
 import numpy as np
 
 from .. import yamlread
+from ..savedzones import saved_zones
 from .view import frames
 
 GRID, SHARE = (48, 30), 0.002
@@ -120,10 +122,11 @@ def state(ident):
     return re.sub(r"-[0-9]+(-[0-9]{2}){0,2}[a-z]?\Z", "", str(ident), count=1)
 
 
-def bare_land(story, pages, before, after, cache=os.path.join(".cache", "kitap")):
+def bare_land(story, pages, before, after, notes, cache=os.path.join(".cache", "kitap")):
     """Land each page of a section would leave bare that a neighbour colours: [{page, zone, neighbour, screen,
     share}]. story: the story's folder. pages: the section's pages in order, each {id, bbox, zones, bare}.
-    before, after: the neighbour of the first and of the last page, {id, zones}, or None."""
+    before, after: the neighbour of the first and of the last page, {id, zones}, or None. notes:
+    a list that takes a line where a drawing stands in for a zone because the story has no build."""
     files, alias = {}, {}
     for f in walk(story, lambda n, full: n.endswith(".geojson") and "zones" in full.split("/")):
         files.setdefault(os.path.basename(f)[:-len(".geojson")], f)
@@ -132,12 +135,8 @@ def bare_land(story, pages, before, after, cache=os.path.join(".cache", "kitap")
         for k, v in doc.items() if isinstance(doc, dict) else []:
             if _get(v, "zone") and k not in alias:
                 alias[k] = v["zone"]
-    built = {}
-    try:
-        file = os.path.join(cache, "stories", os.path.basename(story), "zones.json")
-        built = parse_json(yamlread.read(file)).get("shapes") or {}
-    except Exception:
-        pass  # no build yet
+    file, saved = saved_zones(cache, story)
+    built = {} if saved is None else saved["shapes"]
     shapes = {}
 
     def shape(ident, seen=None):
@@ -152,6 +151,11 @@ def bare_land(story, pages, before, after, cache=os.path.join(".cache", "kitap")
             rings = rings_of(geometry)
             s = Shape(rings) if rings else None
         elif ident in files:
+            if saved is None:
+                note = (f"note: {file} is missing, so land left bare is tested on the zones' drawings, uncut. "
+                        "Build the story to test what the reader sees.")
+                if note not in notes:
+                    notes.append(note)
             try:
                 doc = parse_json(yamlread.read(files[ident]))
                 parts = doc["features"] if doc.get("type") == "FeatureCollection" else [doc]

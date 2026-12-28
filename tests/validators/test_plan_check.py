@@ -1,7 +1,7 @@
 """story/validators/plan_check.py against what the retired scripts/plan-check.mjs answered: on the made-up stories
 in a temporary content/ folder, for the branches the real stories do not reach, their stdout, stderr and exit status
-must be what the script gave, byte for byte, kept under expected/test_plan_check/ (see recorded.py). The port writes
-no file. On a sample of the real stories, and on a copy of joan-of-arc whose maps leave out zones, it is run alone
+must be what the script gave, byte for byte, kept under expected/test_plan_check/ (see recorded.py). One line is the port's own:
+the note that a story has no build, added by hand to the answer on `places`. The port writes no file. On a sample of the real stories, and on a copy of joan-of-arc whose maps leave out zones, it is run alone
 and must run to an end. Run from the root:
 
     UV_NO_SYNC=1 uv run --with pytest python -m pytest tests/validators/test_plan_check.py

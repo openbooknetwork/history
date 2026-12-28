@@ -28,6 +28,7 @@ from .. import rules, yamlread
 from ..forms.files import PLANNED_BEFORE_M7, old_form
 from ..leadpage import accounts_of, early, late
 from ..rulings import Rulings
+from ..savedzones import BrokenZones
 from .common import say, story_dir
 from .plan_zones import bare_land, built_neighbour, parse_json, walk
 from .view import OffMap, crowded
@@ -376,7 +377,8 @@ class Checker:
             if not get(p, "phase_of") and isinstance(entry, dict):
                 planned.append({"id": get(p, "id"), "bbox": entry.get("bbox"),
                                 "zones": entry.get("zones") or [], "bare": entry.get("bare")})
-        for b in bare_land(self.dir, planned, built_neighbour(self.dir, name, -1), built_neighbour(self.dir, name, 1)):
+        for b in bare_land(self.dir, planned, built_neighbour(self.dir, name, -1), built_neighbour(self.dir, name, 1),
+                           self.notes):
             zone = b["zone"]
             self.problems.append(
                 f"{f('map.yaml')}: {show(b['page'])} leaves bare {b['share']:g}% of what a "
@@ -574,7 +576,7 @@ def main(argv):
     said, faults = standing(argv[0], argv[1:])
     try:
         notes, problems = check(argv[0], argv[1:])
-    except (Stop, OffMap) as e:
+    except (Stop, OffMap, BrokenZones) as e:
         # a story of the new form with no section planned yet still has its brief and its sources to hold
         if said is None or not str(e).endswith("holds no section folder"):
             say("err", str(e))

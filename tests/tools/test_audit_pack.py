@@ -3,7 +3,8 @@ stories in a temporary folder and on two quick cases of a real story, and assert
 and files written.
 
 What node answered is kept under expected/audit_pack/<case>.json, so that a normal run needs no node. With
-RECORD_NODE=1 the script is run again, its answer is written there and the port is compared with it at once.
+RECORD_NODE=1 the script is run again, its answer is written there and the port is compared with it at once. The
+file a build writes its zones to is named there as it is now, zones.topo.json.
 
 A made-up story has no node_modules beside it, so its build cannot start and fails at once, as each check that
 reads the build does: the pack runs every check of its kind in a second or two. The time each check took, the

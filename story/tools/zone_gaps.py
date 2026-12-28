@@ -3,9 +3,9 @@ Ported from scripts/zone-gaps.mjs. Run from the repo root, after a build of the 
 
     python -m story.tools.zone_gaps <story> [--min <percent>] [--reach <pages>] [--cache <dir>]
 
-It reads the shapes the build drew, .cache/kitap/stories/<story>/zones.json, where each zone is already cut by
-the zones that outrank it. So it tests what the reader sees, not which ids a page lists: land that another
-state's zone colours is not bare, and a zone a page lists but the build cut away there is.
+It reads the shapes the build drew, .cache/kitap/stories/<story>/zones.topo.json (story/savedzones.py), where each
+zone is already cut by the zones that outrank it. So it tests what the reader sees, not which ids a page lists: land
+that another state's zone colours is not bare, and a zone a page lists but the build cut away there is.
 
 For each page it lays a grid over the page's frame and takes the points no zone of the page colours. The frame
 is wider than the page's bbox: a screen shows the bbox whole and whatever else its shape leaves room for, so the
@@ -22,7 +22,6 @@ The zones are simplified as turf.simplify does it (tolerance 0.01, not high qual
 a point is tested as turf.booleanPointInPolygon tests it. The test runs on every point of a page's grid at once,
 with numpy."""
 
-import json
 import math
 import os
 import sys
@@ -30,6 +29,7 @@ from fractions import Fraction
 
 import numpy as np
 
+from story.savedzones import BrokenZones, saved_zones
 from story.validators.common import story_dir
 from story.yamlread import YamlError, load, read
 from story.validators.turf import _CCW_ERRBOUND_A, bbox as turf_bbox
@@ -399,11 +399,10 @@ def run(argv):
     if not story:
         raise Stop(f"{names[0]}: no story folder has that name")
     story = str(story)
-    file = os.path.join(opts["cache"], "stories", os.path.basename(story), "zones.json")
-    if not os.path.exists(file):
+    file, saved = saved_zones(opts["cache"], story)
+    if saved is None:
         raise Stop(f"{file} is missing: build the story first, the build writes its zones there")
-    with open(file, encoding="utf-8") as f:
-        shapes = json.load(f)["shapes"]
+    shapes = saved["shapes"]
     pages = read_pages(story)
     unknown = list(dict.fromkeys(z for p in pages for z in p["zones"]))
     unknown = [z for z in unknown if not shapes.get(z)]
@@ -442,7 +441,7 @@ def run(argv):
 def main(argv=None):
     try:
         lines = run(sys.argv[1:] if argv is None else argv)
-    except (Stop, OffMap) as stop:
+    except (Stop, OffMap, BrokenZones) as stop:
         sys.stderr.buffer.write((str(stop) + "\n").encode())
         return 2
     except YamlError as error:

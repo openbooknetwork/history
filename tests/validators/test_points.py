@@ -1,6 +1,7 @@
 """Runs story/validators/points.py, the port of the retired scripts/points.mjs, on a made-up story in a temporary
 folder for the branches the real stories do not reach, and asserts the same stdout, stderr and exit code as the
-script gave, kept under expected/test_points/ (see recorded.py). On a sample of the real stories it asserts only
+script gave, kept under expected/test_points/ (see recorded.py), with the file a build writes named as it is now,
+zones.topo.json. On a sample of the real stories it asserts only
 that the port runs to an end. Where node threw, its stack trace is not ported: the port prints the line of it that
 names the error."""
 

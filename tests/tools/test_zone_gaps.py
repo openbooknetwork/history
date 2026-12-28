@@ -1,16 +1,21 @@
 """Runs story/tools/zone_gaps.py, the port of scripts/zone-gaps.mjs, on made-up stories in a temporary folder and
 on one real story, and asserts the same exit code, stdout and stderr as the script gave. What the script gave is
 kept under expected/zone_gaps/, one JSON file a case, so that a normal run needs no node; with RECORD_NODE=1 the
-script is run and the files are written again. The script writes no file, so only its output is compared. Its
-usage line names node and the port's names Python; that line is the one difference allowed."""
+script is run and the files are written again. The script writes no file, so only its output is compared. The
+file a missing build would write is named as it is now, zones.topo.json. Its usage line names node and the port's
+names Python; that line is the one difference allowed."""
 
+import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
 
 import pytest
+
+from story.savedzones import saved_zones
 
 REPO = Path(__file__).resolve().parents[2]
 SCRIPT = REPO / "scripts" / "zone-gaps.mjs"
@@ -170,17 +175,17 @@ def test_ok(tmp_path):
 # --- a real story ----------------------------------------------------------------------------------------------
 
 def fingerprint(story):
-    """What the script's answer on a real story rests on: the zones the build drew and each page.yaml."""
-    import hashlib
+    """What the answer on a real story rests on: the zones the build drew, in whichever form they are saved, and each
+    page.yaml. None for a story with no build. A file of zones the reader does not see, or cannot read, fails."""
     digest = hashlib.sha1()
-    zones = REPO / ".cache" / "kitap" / "stories" / story.name / "zones.json"
-    if not zones.exists():
+    folder = REPO / ".cache" / "kitap" / "stories" / story.name
+    _, saved = saved_zones(REPO / ".cache" / "kitap", story.name)
+    if saved is None:
+        assert not list(folder.glob("zones*")), f"{folder} holds zones that story/savedzones.py does not see"
         return None
-    digest.update(zones.read_bytes())
-    digest.update(str(zones.stat().st_mtime_ns).encode())
+    digest.update(json.dumps(saved["shapes"]).encode())
     for file in sorted(story.rglob("page.yaml")) + [story / "story.yaml"]:
         digest.update(str(file.relative_to(story)).encode() + file.read_bytes())
-        digest.update(str(file.stat().st_mtime_ns).encode())
     return digest.hexdigest()
 
 
@@ -190,4 +195,7 @@ def test_real_story(name):
     stamp = fingerprint(story) if story.is_dir() else None
     if stamp is None:
         pytest.skip(f"{name} has no build to read")
-    assert_same(f"real-{name}", REPO, [name], fingerprint=stamp)
+    status, out, err = port(REPO, [name])
+    # the note on a page changed after the build follows the files' times, which a checkout sets anew
+    out = re.sub(rb"\Anote: [^\n]*\n\n", b"", out)
+    assert (status, out, err) == node(f"real-{name}", REPO, [name], stamp)

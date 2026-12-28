@@ -5,8 +5,8 @@ the repository root:
 
 The places are the markers of the section's plan, .plan/<number>-<id>/pages.yaml, with the zones and the frame of
 each page from map.yaml beside it, or, with no such plan, those of each page.yaml under pages/<number>-<id>/. A
-zone's shape is the one the build drew, <cache>/stories/<story>/zones.json, else its drawing in a zones folder,
-"uncut". One line per place and page, the places nearest a border first:
+zone's shape is the one the build drew, <cache>/stories/<story>/zones.topo.json (story/savedzones.py), else its
+drawing in a zones folder, "uncut". One line per place and page, the places nearest a border first:
 
     <km>  <place>  <page>: in <zone>, <km> from its edge[, the coast], <km> from <the nearest other zone>
 
@@ -23,6 +23,7 @@ import numpy as np
 
 from . import turf
 from .. import yamlread, zonepatches
+from ..savedzones import BrokenZones, saved_zones
 from .common import story_dir
 
 USAGE = ("usage: python -m story.validators.points <story> <section number> [--near <km>] [--cache <dir>], "
@@ -146,10 +147,11 @@ class _Story:
             for ident, m in markers.items() if isinstance(markers, dict) else []:
                 if isinstance(get(m, "lnglat"), list):
                     self.points.setdefault(ident, m["lnglat"])
-        self.cache_file = os.path.join(cache, "stories", os.path.basename(story), "zones.json")
-        self.built = None
-        if os.path.exists(self.cache_file):
-            self.built = get(read_json(self.cache_file), "shapes", {})
+        try:
+            self.cache_file, saved = saved_zones(cache, story)
+        except BrokenZones as error:
+            raise Unreadable(str(error)) from error
+        self.built = None if saved is None else saved["shapes"]
         self.drawings = self.aliases = None
         story_file = read(os.path.join(story, "story.yaml"))
         self.families = get(get(story_file, "harita"), "families", get(story_file, "families", {}))

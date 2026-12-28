@@ -101,3 +101,13 @@
 - session build-20261228T034445-7a3da520: ended
 - the user wants more figures in the tally, 2026-12-28: GDP per person, infant deaths and births per woman from about
   1960; upper secondary and public housing go into the page text. It waits for a harita release with `tally-figures`
+- the user's word, 2026-12-28: release everything. harita 0.23.0 is out, with a tally of up to four figures
+- away ruling: from `malaysia-and-separation` on the tally adds GDP per person, infant deaths and births per woman —
+  the World Bank gives them from 1960, and the page before is of 1959
+- away ruling: the last page shows the figures of 2024 and not of 1990 — it runs to today, and 2024 is the latest year
+  that has all four
+- away ruling: 76 per cent live in flats of the housing board, March 2025 — the board's own count, against the "about
+  80" of the user's list, which was a lead
+- away ruling: the brief is agreed again at 31 pages, 3, 5, 11, 6 and 6 — the paragraph on the tally alone changed, as
+  the user asked, and the sections, battles and page counts did not
+- session outline-20261228T185950-23ae62d1: ended, all 12 tasks completed; the changed brief is cut into its slices

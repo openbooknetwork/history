@@ -85,3 +85,4 @@
 - second run: the four sessions of this run on port 8868 stay open; the overseer's Winslow tools reach port 8866 and cannot end them.
 - user's ruling, 2026-12-17: one battle a page — a page opens one battle card, so two battles need two pages. The page `kumanovo-and-lule-burgas` of 040 is split into `kumanovo` (23 October 1912, Macedonia) and `lule-burgas` (28 October 1912, Thrace), each with its own card, and the story goes from 39 pages to 40. Kirk Kilisse and the siege of Edirne are Thrace's and go to `lule-burgas`, with no card; the fall of Skopje goes to `kumanovo`. The claims 040.59 to 040.66 are new and rest on files the story already had.
 - zh-CN: 40 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-26, reviewed by an agent and stamped.
+- ru: 40 texts drafted by the model @cf/google/gemma-4-26b-a4b-it on 2026-12-28, reviewed by an agent and stamped.

@@ -1,0 +1,44 @@
+# ru strings for the battle "verdun-december-1916".
+# Keys are stable ids, the comment above each one is the source text. Empty values fall back to the
+# default language, and kitap build --strict reports them. Regenerate with: kitap i18n ru
+
+# France
+battle.sides.0.name: "Франция"
+
+# 4 divisions in the attack and 4 in reserve, 740 heavy guns*
+battle.sides.0.strength: "4 дивизии в атаке и 4 в резерве, 740 тяжёлых орудий*"
+
+# Germany
+battle.sides.1.name: "Германия"
+
+# 5 divisions, about 21,000 men in the front divisions, 533 guns*
+battle.sides.1.strength: "5 дивизий, около 21 000 человек в дивизиях на передовой, 533 орудия*"
+
+# 13,500 of the 21,000, most taken prisoner, or 11,387 prisoners and 115 guns*
+battle.sides.1.casualties: "13 500 из 21 000, большинство взято в плен, или 11 387 пленных и 115 орудий*"
+
+# Verdun: the attack of 15 December
+battle.name: "Верден: атака 15 декабря"
+
+# 15 – 17 December 1916
+battle.date: "15–17 декабря 1916 года"
+
+# French victory: a new French line from Bezonvaux to the Côte du Poivre
+battle.result: "Победа французов: новая французская линия от Безонво до высоты Пуавр"
+
+# Names, citations and credits with their own form in this language. Any other shows as written in the source.
+
+# Charles Mangin
+battle.sides.0.commanders.0: "Шарль Манжен"
+
+# Robert Nivelle
+battle.sides.0.commanders.1: "Робер Нивель"
+
+# Philippe Pétain
+battle.sides.0.commanders.2: "Филипп Петен"
+
+# Ewald von Lochow
+battle.sides.1.commanders.0: "Эвальд фон Лохов"
+
+# Hans von Zwehl
+battle.sides.1.commanders.1: "Ганс фон Цвель"

@@ -111,3 +111,8 @@
 - away ruling: the brief is agreed again at 31 pages, 3, 5, 11, 6 and 6 — the paragraph on the tally alone changed, as
   the user asked, and the sections, battles and page counts did not
 - session outline-20261228T185950-23ae62d1: ended, all 12 tasks completed; the changed brief is cut into its slices
+- away ruling: the page lists are agreed again, 3, 5, 11, 6 and 6 pages, 31 with the phase pages — since the last
+  agreement they gained the claims of the new tally figures and the corrections ruled on above; no page, order or
+  battle changed
+- session pre-plan-20261228T190104-33b35349: ended, all 9 tasks completed
+- step pre-plan: done again, 2026-12-28, the page lists with the new tally, 31 pages; 250.26 usd so far

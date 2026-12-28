@@ -22,7 +22,9 @@ The coast has moved: much land was reclaimed from the sea. A page uses a sourced
 the map shows the modern one. The electoral districts of 1988 are drawn only where their borders are sourced, and are
 markers otherwise.
 
-The tally shows the population of Singapore on every page. No other statistic has a tally.
+The tally shows the population of Singapore on every page. From the page `malaysia-and-separation` on it also shows GDP
+per person, infant deaths per 1,000 births and births per woman. Each figure is that of the year the page starts in.
+The last page shows 2024, the latest year that has all four.
 
 ## Sections
 

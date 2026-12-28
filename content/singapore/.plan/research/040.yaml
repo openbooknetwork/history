@@ -1143,4 +1143,31 @@ claims:
       - file: "clc.gov.sg-docs-default-source-urban-systems-studies-uss-industrial-infrastructure.txt"
         kind: institution
         quote: "prepared land and generic standard factories"
+  - id: "040.110"
+    type: Figure
+    says: "GDP per person of Singapore, at the prices of 2015, was 4,985 US dollars in 1967, 5,562 US dollars in 1968, 8,591 US dollars in 1972, 11,142 US dollars in 1977."
+    standing: single
+    pages: [an-army, one-party, factories-at-jurong, homes-to-buy, two-is-enough, clean-rivers]
+    quotes:
+      - file: "api.worldbank.org-v2-country-SGP-indicator-NY.GDP.PCAP.KD-date-1960-2024-per-page-100-format-xml.txt"
+        kind: institution
+        quote: "<wb:date>1977</wb:date><wb:value>11141.5797970038</wb:value> … <wb:date>1972</wb:date><wb:value>8590.60864812538</wb:value> … <wb:date>1968</wb:date><wb:value>5562.32007695611</wb:value> … <wb:date>1967</wb:date><wb:value>4984.78417700352</wb:value>"
+  - id: "040.111"
+    type: Figure
+    says: "Infant deaths per 1,000 live births in Singapore, children who died before the age of one, were 25.1 in 1967, 24 in 1968, 19.3 in 1972, 12.5 in 1977."
+    standing: single
+    pages: [an-army, one-party, factories-at-jurong, homes-to-buy, two-is-enough, clean-rivers]
+    quotes:
+      - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.IMRT.IN-date-1960-2024-per-page-100-format-xml.txt"
+        kind: institution
+        quote: "<wb:date>1977</wb:date><wb:value>12.5</wb:value> … <wb:date>1972</wb:date><wb:value>19.3</wb:value> … <wb:date>1968</wb:date><wb:value>24</wb:value> … <wb:date>1967</wb:date><wb:value>25.1</wb:value>"
+  - id: "040.112"
+    type: Figure
+    says: "Births per woman in Singapore, the total fertility rate, were 3.91 in 1967, 3.53 in 1968, 3.04 in 1972, 1.82 in 1977."
+    standing: single
+    pages: [an-army, one-party, factories-at-jurong, homes-to-buy, two-is-enough, clean-rivers]
+    quotes:
+      - file: "api.worldbank.org-v2-country-SGP-indicator-SP.DYN.TFRT.IN-date-1960-2024-per-page-100-format-xml.txt"
+        kind: institution
+        quote: "<wb:date>1977</wb:date><wb:value>1.82</wb:value> … <wb:date>1972</wb:date><wb:value>3.04</wb:value> … <wb:date>1968</wb:date><wb:value>3.53</wb:value> … <wb:date>1967</wb:date><wb:value>3.91</wb:value>"
 not_found: []

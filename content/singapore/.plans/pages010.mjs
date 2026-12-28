@@ -148,6 +148,8 @@ const yamlMarker = (id, m, image) => {
 
 fs.mkdirSync(SEC, { recursive: true });
 fs.writeFileSync(path.join(SEC, 'group.yaml'), HEAD + 'title: "From Temasek to Johor"\n');
+// a page's figures by id, as the plan gives them: a number, or a range [low, high]
+const tallyOf = figures => `{ ${Object.entries(figures).map(([id, n]) => `${id}: ${Array.isArray(n) ? `[${n.join(', ')}]` : n}`).join(', ')} }`;
 for (const p of pages) {
   const pp = pagePlan.find(x => x.id === p.id), mp = mapPlan[p.id], ids = Object.keys(p.markers);
   if (ids.join() !== pp.markers.join()) throw new Error(`${p.id}: markers differ from the plan`);
@@ -160,7 +162,7 @@ for (const p of pages) {
   fs.mkdirSync(path.join(dir, 'routes'), { recursive: true });
   let y = HEAD + `title: ${q(pp.title)}\ndate: ${q(pp.date)}\nwhen: { from: ${pp.when}, to: ${pp.until} }\n` +
     `bbox: ${list(mp.bbox)}\nzones: ${list(zonesOf(p.id))}\nroutes: ${list(routes)}\nmarkers: ${list(ids)}\n` +
-    `tally: ${mp.tally}\n`;
+    `tally: ${tallyOf(mp.tally)}\n`;
   // The writer or a reviewer may fill the sources in page.yaml: a rerun keeps the lines already there.
   const file = path.join(dir, 'page.yaml');
   const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';

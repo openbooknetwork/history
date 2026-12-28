@@ -26,7 +26,7 @@ raffles-lands:
     Tanjong Malang: "the west end of the strip, too close to the town for this frame; Tanjong Katong marks the strip"
     India: "named for the Governor-General alone"
     Johor: "the sultanate, shown by its zone"
-  tally: [150, 1000]
+  tally: { population: [150, 1000] }
 the-straits-divided:
   bbox: [99.5, -7.0, 108.5, 6.0]
   zones: [british-posts-1819, johor-1819, dutch-islands-1819]
@@ -52,7 +52,7 @@ the-straits-divided:
     Java: "marked by its chief town"
     Johor: "shown by its zone"
     Malay Peninsula: "the land the Dutch agreed to stay out of, plain from Malacca and Johor"
-  tally: 10683
+  tally: { population: 10683 }
 the-straits-settlements:
   bbox: [87.0, -0.5, 105.5, 23.5]
   zones: [straits-settlements-1825, johor-1824, dutch-islands-1825]
@@ -75,7 +75,7 @@ the-straits-settlements:
     Siam: "one name in a list of the traders' homelands"
     Burma: "one name in the same list"
     Malaya: "one name in the same list"
-  tally: 81734
+  tally: { population: 81734 }
 steam-tin-and-rubber:
   bbox: [30.5, -8.5, 123.5, 33.0]
   zones: [straits-settlements-1825, johor-1824, dutch-islands-1825]
@@ -132,7 +132,7 @@ steam-tin-and-rubber:
     Penang: "nothing of this page happens there, and an eighth icon is one too many"
     China: "marked by Xiamen and Shanghai"
     Malaya: "the land of the marker Malay Peninsula; it was all under British rule or protection only by 1914, so the zones of 1869 leave most of it bare"
-  tally: [303321, 311303]
+  tally: { population: [303321, 311303] }
 a-base-without-a-fleet:
   bbox: [103.58, 1.18, 104.08, 1.5]
   zones: [british-malaya-1914, dutch-indies-1914]
@@ -161,4 +161,4 @@ a-base-without-a-fleet:
     Shanghai: "named with Manchuria, far outside the frame"
     Johor: "the mainland across the strait, shown by the zone"
     India: "where many of the workers came from, outside the frame"
-  tally: 571900
+  tally: { population: 571900 }

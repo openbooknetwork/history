@@ -120,6 +120,8 @@ const list = a => `[${a.join(', ')}]`;
 
 fs.mkdirSync(SEC, { recursive: true });
 fs.writeFileSync(`${SEC}/group.yaml`, HEAD + 'title: "War and Self-Rule"\n');
+// a page's figures by id, as the plan gives them: a number, or a range [low, high]
+const tallyOf = figures => `{ ${Object.entries(figures).map(([id, n]) => `${id}: ${Array.isArray(n) ? `[${n.join(', ')}]` : n}`).join(', ')} }`;
 for (const [id, page] of Object.entries(pages)) {
   const plan = planned.find(p => p.id === id), map = maps[id], dir = `${SEC}/${page.dir}-${id}`;
   const file = `${dir}/page.yaml`;
@@ -129,7 +131,7 @@ for (const [id, page] of Object.entries(pages)) {
   fs.writeFileSync(file, HEAD
     + `title: ${q(plan.title)}\ndate: ${q(plan.date)}\nwhen: { from: ${plan.when}, to: ${plan.until} }\n`
     + `bbox: ${list(map.bbox)}\nzones: ${list(zonesOf(id))}\nroutes: ${list(map.routes.map(r => r.id))}\n`
-    + `markers: ${list(plan.markers)}\n` + (battles[id] ? `battle: ${battles[id]}\n` : '') + `tally: ${map.tally}\n`
+    + `markers: ${list(plan.markers)}\n` + (battles[id] ? `battle: ${battles[id]}\n` : '') + `tally: ${tallyOf(map.tally)}\n`
     + (kept || 'sources:\n' + texts[id].sources.map(s => `  - ${q(s)}\n`).join(''))
     + (page.credit ? 'map_sources:\n' + OSM(page.credit).map(s => `  - text: ${q(s.text)}\n    url: ${s.url}\n`).join('') : ''));
 

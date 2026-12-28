@@ -64,6 +64,8 @@ const zonesOf = id => {
 };
 
 fs.mkdirSync(SEC, { recursive: true });
+// a page's figures by id, as the plan gives them: a number, or a range [low, high]
+const tallyOf = figures => `{ ${Object.entries(figures).map(([id, n]) => `${id}: ${Array.isArray(n) ? `[${n.join(', ')}]` : n}`).join(', ')} }`;
 fs.writeFileSync(path.join(SEC, 'group.yaml'), HEAD + 'title: "Building a State"\n');
 pages.forEach((p, i) => {
   const dir = path.join(SEC, `${String((i + 1) * 10).padStart(3, '0')}-${p.id}`);
@@ -71,7 +73,7 @@ pages.forEach((p, i) => {
   const map = maps[p.id];
   let y = HEAD + `title: ${q(p.title)}\ndate: ${q(p.date)}\nwhen: { from: ${q(p.when)}, to: ${q(p.until)} }\n` +
     `bbox: [${map.bbox.join(', ')}]\nzones: [${zonesOf(p.id).join(', ')}]\nroutes: []\n` +
-    `markers: [${p.markers.join(', ')}]\ntally: ${map.tally}\n`;
+    `markers: [${p.markers.join(', ')}]\ntally: ${tallyOf(map.tally)}\n`;
   // The section's writer may fill the sources in page.yaml: a rerun keeps the lines already there.
   const file = path.join(dir, 'page.yaml');
   const sources = read(file)?.sources ?? text[p.id].sources;

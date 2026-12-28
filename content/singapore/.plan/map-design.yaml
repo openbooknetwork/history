@@ -463,7 +463,12 @@ zones:
     reconstruction: true
     sections: ["050"]
     pages: { "050": ["a-model-for-others"] }
-tally: { label: "Population of Singapore", note: "Estimates before the census of 1824, then censuses and official estimates" }
+tally:
+  figures:
+    - { id: population, label: "Population of Singapore", note: "Estimates before the census of 1824, then censuses and official estimates" }
+    - { id: gdp, label: "GDP per person", note: "In US dollars at the prices of 2015, by the World Bank", currency: USD, digits: 3, from: malaysia-and-separation }
+    - { id: infant-deaths, label: "Infant deaths per 1,000 births", note: "Children who die before the age of one, by the World Bank", digits: 3, from: malaysia-and-separation }
+    - { id: births, label: "Births per woman", note: "The total fertility rate, by the World Bank", digits: 3, from: malaysia-and-separation }
 notes: "The box runs from the Suez Canal to Shanghai and north to Beijing, since pages of 020 and 050 mark those places. The campaign of 1941 and 1942 is drawn by the stages of Japan over one British zone. A page shows one stage of a family: where two stand in its days, the page takes the one of its opening day or, for a battle's phase, the one of its end. So the page the-straits-divided shows british-posts-1819 with johor-1819, the holders until the cession on its last day, and not british-posts-1824 with johor-1824; and the page steam-tin-and-rubber shows straits-settlements-1825, johor-1824 and dutch-islands-1825, the holders of 1869, and not british-malaya-1914 and dutch-indies-1914. Two pages differ. The page malacca-and-johor takes johor-1528, which holds Singapore too, and not malacca-singapore-1401. The page malaysia-and-separation shows malaysia-1963, the Malaysia it tells of, and leaves out british-borneo-1959, which would lie over Sarawak and Sabah there. Left bare on purpose, as no claim gives their holder with a line: the Malay states of the peninsula before 1914 but for Johor, Siam between 1400 and 1941 and after February 1942, India, the Malacca and Bintan of the sultans before 1528, Brunei, Sarawak and North Borneo before 1946, the peninsula from 5 September 1945 to 29 May 1959, and the Dutch islands from 8 February 1942 until Indonesia in 1963. Migrants and ships are routes in the colour of their people. The districts of 1988 and the British bases of 1967 are markers. The shore is the modern one: no source read gives a coastline of the 14th century."
 read:
   "010": "b9ee70547a30e7642238e7d9e231c2437d3b0797ba818f7a1a1489033d977f49"

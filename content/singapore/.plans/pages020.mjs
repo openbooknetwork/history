@@ -106,7 +106,8 @@ const markers = {
 };
 
 // The plan writes a range as words, "150 to 1,000", and the engine takes a list of two numbers.
-const tallyOf = value => Array.isArray(value) ? `[${value.join(', ')}]` : value;
+// a page's figures by id, as the plan gives them: a number, or a range [low, high]
+const tallyOf = figures => `{ ${Object.entries(figures).map(([id, n]) => `${id}: ${Array.isArray(n) ? `[${n.join(', ')}]` : n}`).join(', ')} }`;
 
 fs.mkdirSync(SEC, { recursive: true });
 fs.writeFileSync(path.join(SEC, 'group.yaml'), HEAD + 'title: "The Free Port"\n');

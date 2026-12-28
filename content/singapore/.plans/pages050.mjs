@@ -37,7 +37,7 @@ const ZONES = ['singapore-1965', 'malaysia-1963', 'indonesia-1963'];
 const pages = [
   { dir: '010-a-model-for-others', id: 'a-model-for-others',
     title: 'A Model for Others', date: '1978 – 1994', from: '1978', to: '1994',
-    bbox: [98.0, -2.0, 124.0, 34.0], zones: [...ZONES, 'china-1978'], tally: 2353600,
+    bbox: [98.0, -2.0, 124.0, 34.0], zones: [...ZONES, 'china-1978'],
     show: ['singapore-1978', 'suzhou-1994'],
     markers: {
       'suzhou-1994': { lnglat: P.suzhouPark, icon: 'factory', color: 'china', image: 'suzhou-industrial-park',
@@ -45,7 +45,7 @@ const pages = [
     }, },
   { dir: '020-english-in-schools', id: 'english-in-schools',
     title: 'English in the Schools', date: '1979 – 1987', from: '1979', to: '1987',
-    bbox: ISLAND, zones: ZONES, tally: 2383500,
+    bbox: ISLAND, zones: ZONES,
     show: ['singapore-1978', 'nanyang-university-1979'],
     markers: {
       'nanyang-university-1979': { lnglat: P.nanyangUniversity, icon: 'graduation-cap', color: 'singapore',
@@ -53,7 +53,7 @@ const pages = [
     } },
   { dir: '030-port-airport-and-metro', id: 'port-airport-and-metro',
     title: 'Port, Airport and Metro', date: '1 July 1981 – 7 November 1987', from: '1981-07-01', to: '1987-11-07',
-    bbox: ISLAND, zones: ZONES, tally: 2532835,
+    bbox: ISLAND, zones: ZONES,
     routes: {
       // the sources give the two ends and the count of five stations; the line runs through the five stations that
       // stand between them on the railway of today. No arrows: it is a railway line, not a march.
@@ -79,7 +79,7 @@ const pages = [
     } },
   { dir: '040-clean-government', id: 'clean-government',
     title: 'Clean Government', date: 'November 1986 – December 1987', from: '1986-11', to: '1987-12-18',
-    bbox: ISLAND, zones: ZONES, tally: 2733373,
+    bbox: ISLAND, zones: ZONES,
     show: ['singapore-1978', 'istana-1986'],
     markers: {
       'istana-1986': { lnglat: P.istana, icon: 'search', color: 'singapore', label: 'Istana Villa',
@@ -87,7 +87,7 @@ const pages = [
     } },
   { dir: '050-critics-in-court', id: 'critics-in-court',
     title: 'The Critics', date: '21 May 1987 – 1990', from: '1987-05-21', to: '1990',
-    bbox: ISLAND, zones: ZONES, tally: 2774789,
+    bbox: ISLAND, zones: ZONES,
     show: ['anson-1981', 'eunos-1988', 'potong-pasir-1988'],
     markers: {
       'anson-1981': { lnglat: P.anson, icon: 'vote', color: 'singapore', image: 'jeyaretnam-portrait',
@@ -99,7 +99,7 @@ const pages = [
     } },
   { dir: '060-after-lee', id: 'after-lee',
     title: 'After Lee', date: '28 November 1990 – today', from: '1990-11-28', to: '2026',
-    bbox: ISLAND, zones: ZONES, tally: 3047132,
+    bbox: ISLAND, zones: ZONES,
     show: ['singapore-1978', 'aljunied-2011', 'changi-airport-2026'],
     markers: {
       'aljunied-2011': { lnglat: P.aljunied, icon: 'vote', color: 'singapore', label: 'Aljunied',
@@ -124,6 +124,7 @@ const patches = read(`${STORY}/.plan/zone-patches.yaml`);
 const stages = read(`${STORY}/.plan/stages.yaml`);
 const texts = read(`${STORY}/.plan/050-the-model-and-its-critics/text.yaml`);
 const planned = texts.pages ?? texts;
+const maps = read(`${STORY}/.plan/050-the-model-and-its-critics/map.yaml`);
 
 // the plan's zones, then the patches, then each stage in its zone's place
 function zonesOf(page) {
@@ -135,6 +136,8 @@ function zonesOf(page) {
 
 fs.mkdirSync(SEC, { recursive: true });
 fs.writeFileSync(path.join(SEC, 'group.yaml'), `${HEAD}title: "The Model and Its Critics"\n`);
+// a page's figures by id, as the plan gives them: a number, or a range [low, high]
+const tallyOf = figures => `{ ${Object.entries(figures).map(([id, n]) => `${id}: ${Array.isArray(n) ? `[${n.join(', ')}]` : n}`).join(', ')} }`;
 for (const page of pages) {
   const dir = path.join(SEC, page.dir);
   fs.mkdirSync(dir, { recursive: true });
@@ -148,7 +151,7 @@ for (const page of pages) {
     `zones: [${zonesOf(page).join(', ')}]`,
     `routes: [${Object.keys(routes).join(', ')}]`,
     `markers: [${page.show.join(', ')}]`,
-    `tally: ${page.tally}`,
+    `tally: ${tallyOf(maps[page.id].tally)}`,
     'sources:', ...sources.map(s => `  - ${q(s)}`), ''].join('\n'));
   fs.writeFileSync(path.join(dir, 'markers.yaml'),
     HEAD + Object.entries(page.markers).map(([id, m]) => markerBlock(id, m)).join('\n') + '\n');
